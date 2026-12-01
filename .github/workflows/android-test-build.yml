@@ -42,7 +42,13 @@ jobs:
         working-directory: mobile/android
         run: |
           chmod +x gradlew
-          ./gradlew assembleDebug --no-daemon --stacktrace
+          # The package server sometimes answers "too many requests"; try up to three times.
+          for attempt in 1 2 3; do
+            if ./gradlew assembleDebug --no-daemon; then exit 0; fi
+            echo "Build attempt $attempt failed; waiting before trying again"
+            sleep 45
+          done
+          exit 1
 
       - name: Keep the install file
         uses: actions/upload-artifact@v4
