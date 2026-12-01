@@ -174,6 +174,21 @@ function Toast({ msg }) {
 
 // ─── Login ──────────────────────────────────────────────────────────────────
 
+// A teacher can hold several class assignments. One row per class-section,
+// class-teacher rows first, then in class order.
+const CLASS_ORDER = ["Nursery","LKG","UKG","1","2","3","4","5","6","7","8","9","10"];
+function normaliseAssignments(rows) {
+  const byKey = {};
+  (rows||[]).forEach(r=>{
+    if (!r || !r.class || !r.section) return;
+    const k = r.class + "|" + r.section;
+    if (!byKey[k] || r.role === "Class Teacher") byKey[k] = { class:r.class, section:r.section, role:r.role };
+  });
+  const rank = c => { const i = CLASS_ORDER.indexOf(String(c)); return i < 0 ? 99 : i; };
+  return Object.values(byKey).sort((a,b)=>
+    (a.role==="Class Teacher"?0:1) - (b.role==="Class Teacher"?0:1) || rank(a.class) - rank(b.class) || String(a.section).localeCompare(String(b.section)));
+}
+
 function LoginScreen({ onLogin }) {
   const [loginId, setLoginId]= useState("");
   const [pwd,     setPwd]    = useState("");
@@ -214,24 +229,24 @@ function LoginScreen({ onLogin }) {
 
     const role = roleRaw; // title-case from INITCAP: 'Teacher', 'Principal', 'Parent', 'Student'
 
-    let assignment = null;
+    let assignments = [];
     if (role === 'Teacher') {
       const { data: asgn, error: asgnErr } = await db
         .from('teacher_assignments')
         .select('class, section, role')
         .eq('auth_user_id', authData.session.user.id)
-        .eq('is_active', true)
-        .single();
-      if (asgnErr || !asgn) {
+        .eq('is_active', true);
+      assignments = asgnErr ? [] : normaliseAssignments(asgn);
+      if (asgnErr || assignments.length === 0) {
+        if (asgnErr) console.error("[login assignments]", asgnErr);
         await db.auth.signOut();
         setError("No active class assignment found. Contact your administrator.");
         setLoading(false); return;
       }
-      assignment = asgn;
     }
 
     setLoading(false);
-    onLogin(role, assignment);
+    onLogin(role, assignments);
   };
 
   return (
@@ -2584,7 +2599,310 @@ function HomeworkTab({ assignment, role, showToast, leaveGuardRef }) {
   );
 }
 
-function AdminPanel({ students, setStudents, housePoints, setHousePoints, events, setEvents, assignment }) {
+// ─── Syllabus tab (teacher raises change requests; principal reads) ──────
+// Rules are enforced in the database (migration 036): a teacher can request
+// changes only for classes they are assigned to, and nothing changes until
+// the principal approves in the AgentEdge dashboard.
+function partsToText(parts) {
+  return (parts||[]).map(p=>(p.part ? p.part + ": " : "") + (p.title||"")).join("\n");
+}
+function textToParts(text) {
+  const lines = String(text||"").split("\n").map(l=>l.trim()).filter(Boolean);
+  if (!lines.length) return null;
+  return lines.map((l,i)=>{
+    const m = l.match(/^([A-Za-z0-9]{1,3})\s*[:.)-]\s*(.+)$/);
+    return m ? { part:m[1].toUpperCase(), title:m[2].trim() } : { part:String.fromCharCode(65+i), title:l };
+  });
+}
+function dbErrText(err) {
+  if (!err) return "Something went wrong. Please try again.";
+  return (err.message || "Something went wrong.") + (err.code ? " (" + err.code + ")" : "");
+}
+const REQ_STATUS = {
+  pending:   { label:"Waiting for principal", color:"#B7791F", bg:"#FFFBEB" },
+  approved:  { label:"Approved",              color:"#2F855A", bg:"#F0FFF4" },
+  rejected:  { label:"Rejected",              color:"#C53030", bg:"#FFF5F5" },
+  cancelled: { label:"Cancelled",             color:"#64748b", bg:"#f1f5f9" },
+};
+
+function SyllabusTab({ assignment, role, showToast }) {
+  const isTeacher = role === "Teacher";
+  const [klass, setKlass]     = useState(assignment ? String(assignment.class) : "9");
+  const [rows, setRows]       = useState(null);
+  const [reqs, setReqs]       = useState([]);
+  const [loadErr, setLoadErr] = useState("");
+  const [subject, setSubject] = useState(null);
+  const [view, setView]       = useState("chapters");   // chapters | requests
+  const [form, setForm]       = useState(null);
+  const [formErr, setFormErr] = useState("");
+  const [busy, setBusy]       = useState(false);
+  const [tick, setTick]       = useState(0);
+
+  useEffect(()=>{ if (assignment) { setKlass(String(assignment.class)); setSubject(null); } }, [assignment]);
+
+  const hasSyllabus = SYLLABUS_CLASSES.includes(String(klass));
+
+  useEffect(()=>{
+    let alive = true;
+    (async ()=>{
+      if (!hasSyllabus) { setRows([]); setReqs([]); setLoadErr(""); return; }
+      try {
+        const [syl, rq] = await Promise.all([
+          db.rpc("get_syllabus", { p_class: Number(klass) }),
+          db.from("syllabus_change_requests").select("*").eq("class", Number(klass))
+            .order("requested_at", { ascending:false }).limit(100),
+        ]);
+        if (!alive) return;
+        if (syl.error || rq.error) {
+          console.error("[syllabus load]", syl.error || rq.error);
+          setLoadErr(dbErrText(syl.error || rq.error)); return;
+        }
+        setRows(syl.data || []); setReqs(rq.data || []); setLoadErr("");
+      } catch(e) {
+        console.error("[syllabus load]", e);
+        if (alive) setLoadErr("Could not load the syllabus. Check your connection.");
+      }
+    })();
+    return ()=>{ alive = false; };
+  }, [klass, tick, hasSyllabus]);
+
+  const syllabus  = rows ? buildSyllabus(rows) : {};
+  const subjects  = Object.keys(syllabus);
+  const curSub    = subject && syllabus[subject] ? subject : (subjects[0] || null);
+  const sd        = curSub ? syllabus[curSub] : null;
+  const chapters  = sd ? sd.sections.flatMap(s=>s.chapters) : [];
+  const pendingBy = {};
+  reqs.forEach(r=>{ if (r.status==="pending" && r.chapter_id) pendingBy[r.chapter_id] = r; });
+  const pendingCount = reqs.filter(r=>r.status==="pending").length;
+
+  const openAdd = ()=>{
+    const nextNo = chapters.reduce((m,c)=>Math.max(m,c.no),0) + 1;
+    setFormErr(""); setForm({ mode:"add", ch:null, no:String(nextNo), title:"", translit:"", unit:"", partsText:"", reason:"" });
+  };
+  const openEdit = (ch)=>{
+    setFormErr("");
+    setForm({ mode:"edit", ch, no:String(ch.no), title:ch.title, translit:ch.translit, unit:ch.unit,
+      partsText:partsToText(ch.parts), reason:"" });
+  };
+  const setF = (k,v)=>{ setFormErr(""); setForm(f=>({ ...f, [k]:v })); };
+
+  const submit = async ()=>{
+    if (busy || !form) return;
+    let action = form.mode, payload = {};
+    const no = Number(form.no);
+    if (action !== "delete") {
+      if (!form.title.trim()) { setFormErr("The chapter needs a title."); return; }
+      if (!Number.isInteger(no) || no < 1 || no > 99) { setFormErr("Chapter number must be between 1 and 99."); return; }
+    }
+    if (action === "add") {
+      payload = { class:Number(klass), subject:curSub, chapter_no:no, chapter_name:form.title.trim() };
+      if (form.translit.trim()) payload.chapter_name_translit = form.translit.trim();
+      if (form.unit.trim())     payload.unit_title = form.unit.trim();
+      const p = textToParts(form.partsText); if (p) payload.parts = p;
+    } else if (action === "edit") {
+      const ch = form.ch;
+      if (no !== ch.no)                          payload.chapter_no = no;
+      if (form.title.trim() !== ch.title)        payload.chapter_name = form.title.trim();
+      if (form.translit.trim() !== ch.translit)  payload.chapter_name_translit = form.translit.trim() || null;
+      if (form.unit.trim() !== ch.unit)          payload.unit_title = form.unit.trim() || null;
+      const p = textToParts(form.partsText);
+      if (JSON.stringify(p||[]) !== JSON.stringify(ch.parts||[])) payload.parts = p;
+      if (Object.keys(payload).length === 0) { setFormErr("Nothing has been changed."); return; }
+    } else if (!form.reason.trim()) { setFormErr("Please say why this chapter should be removed."); return; }
+
+    setBusy(true); setFormErr("");
+    try {
+      const { error } = await db.rpc("submit_syllabus_change", {
+        p_action: action, p_chapter_id: form.ch ? form.ch.id : null,
+        p_payload: payload, p_reason: form.reason.trim() || null });
+      setBusy(false);
+      if (error) { console.error("[syllabus request]", error); setFormErr(dbErrText(error)); return; }
+      setForm(null); setView("requests"); setTick(t=>t+1);
+      showToast("Sent to the principal for approval");
+    } catch(e) {
+      console.error("[syllabus request]", e);
+      setBusy(false); setFormErr("Could not send the request. Please try again.");
+    }
+  };
+
+  const cancelReq = async (id)=>{
+    if (busy) return;
+    setBusy(true);
+    try {
+      const { error } = await db.rpc("cancel_syllabus_change", { p_request_id:id });
+      setBusy(false);
+      if (error) { console.error("[syllabus cancel]", error); showToast(dbErrText(error)); return; }
+      setTick(t=>t+1); showToast("Request cancelled");
+    } catch(e) { console.error("[syllabus cancel]", e); setBusy(false); showToast("Could not cancel. Try again."); }
+  };
+
+  const chapterLabel = (r)=>{
+    if (r.action === "add") return "Add chapter " + (r.payload.chapter_no||"") + ": " + (r.payload.chapter_name||"");
+    const ch = Object.values(syllabus).flatMap(s=>s.sections.flatMap(x=>x.chapters)).find(c=>c.id===r.chapter_id);
+    const name = ch ? "Chapter " + ch.no + ": " + ch.title : "a chapter";
+    return (r.action === "edit" ? "Edit " : "Delete ") + name;
+  };
+  const inputStyle = { padding:"11px 12px", borderRadius:10, border:"1.5px solid #e2e8f0", fontSize:13,
+    fontFamily:font, outline:"none", color:"#1e293b", background:"#f8fafc", width:"100%", boxSizing:"border-box" };
+
+  return (
+    <div style={{ display:"flex", flexDirection:"column", gap:12 }}>
+      <Card>
+        <Ttl>📘 Syllabus — Class {klass}</Ttl>
+        {!isTeacher && (
+          <Sel label="Class" value={klass} onChange={e=>{ setKlass(e.target.value); setSubject(null); }}
+            options={SYLLABUS_CLASSES.map(c=>({ value:c, label:"Class " + c }))} />
+        )}
+        <div style={{ fontSize:11, color:"#64748b", marginTop:isTeacher?0:10, lineHeight:1.5 }}>
+          {isTeacher
+            ? "Tap a chapter to suggest a change. Nothing changes until the principal approves."
+            : "Teachers suggest changes here. You approve or reject them in the AgentEdge dashboard."}
+        </div>
+      </Card>
+
+      {!hasSyllabus && (
+        <Card><div style={{ fontSize:13, color:"#64748b" }}>The syllabus is loaded for Classes 6 to 10 only.</div></Card>
+      )}
+      {loadErr && <Card style={{ background:"#FFF5F5" }}><div style={{ fontSize:13, color:"#C53030" }}>⚠️ {loadErr}</div></Card>}
+      {hasSyllabus && !loadErr && rows===null && <Card><div style={{ fontSize:13, color:"#94a3b8" }}>Loading syllabus…</div></Card>}
+
+      {hasSyllabus && !loadErr && rows!==null && (
+        <>
+          <div style={{ display:"flex", gap:6 }}>
+            {[["chapters","Chapters"],["requests","Requests" + (pendingCount ? " (" + pendingCount + ")" : "")]].map(([id,l])=>(
+              <button key={id} onClick={()=>setView(id)} style={{ flex:1, padding:"9px 0", borderRadius:12, border:"none",
+                cursor:"pointer", background:view===id?"#1a1a2e":"#f1f5f9", color:view===id?"white":"#64748b",
+                fontWeight:700, fontSize:12, fontFamily:font }}>{l}</button>
+            ))}
+          </div>
+
+          {view==="chapters" && (
+            <>
+              <div style={{ display:"flex", gap:6, overflowX:"auto", paddingBottom:2 }}>
+                {subjects.map(s=>(
+                  <button key={s} onClick={()=>setSubject(s)} style={{ padding:"7px 12px", borderRadius:20, border:"none",
+                    cursor:"pointer", whiteSpace:"nowrap", fontFamily:font, fontWeight:700, fontSize:11,
+                    background:curSub===s?syllabus[s].color:"#f1f5f9", color:curSub===s?"white":"#64748b" }}>
+                    {syllabus[s].icon} {s}
+                  </button>
+                ))}
+              </div>
+              {sd && sd.exam && <div style={{ fontSize:11, color:"#94a3b8", fontWeight:700 }}>{sd.exam}</div>}
+              {sd && sd.sections.map(sec=>(
+                <div key={sec.title} style={{ display:"flex", flexDirection:"column", gap:8 }}>
+                  {sd.sections.length>1 && (
+                    <div style={{ fontSize:11, fontWeight:800, color:"#94a3b8", textTransform:"uppercase", letterSpacing:0.5, marginTop:4 }}>{sec.title}</div>
+                  )}
+                  {sec.chapters.map(ch=>{
+                    const pend = pendingBy[ch.id];
+                    const canTap = isTeacher && !pend;
+                    return (
+                      <div key={ch.id} onClick={()=>{ if (canTap) openEdit(ch); }}
+                        style={{ background:"white", borderRadius:12, padding:"11px 13px", cursor:canTap?"pointer":"default",
+                          boxShadow:"0 1px 6px rgba(0,0,0,0.06)", display:"flex", alignItems:"flex-start", gap:11,
+                          border:"1.5px solid " + sd.light }}>
+                        <div style={{ width:30, height:30, borderRadius:8, background:sd.light, color:sd.color, flexShrink:0,
+                          display:"flex", alignItems:"center", justifyContent:"center", fontSize:12, fontWeight:800 }}>{ch.no}</div>
+                        <div style={{ flex:1, minWidth:0 }}>
+                          <div style={{ fontSize:13, fontWeight:800, color:"#1e293b" }}>{ch.title}</div>
+                          {ch.translit && <div style={{ fontSize:11, color:"#64748b", marginTop:1 }}>{ch.translit}</div>}
+                          {ch.parts.length>0 && (
+                            <div style={{ fontSize:11, color:"#94a3b8", marginTop:3, lineHeight:1.5 }}>{partsToText(ch.parts).split("\n").join(" · ")}</div>
+                          )}
+                        </div>
+                        {pend ? <Badge text="Waiting" color="#B7791F" bg="#FFFBEB" /> : (canTap && <div style={{ fontSize:16, color:"#94a3b8" }}>›</div>)}
+                      </div>
+                    );
+                  })}
+                </div>
+              ))}
+              {subjects.length===0 && <Card><div style={{ fontSize:13, color:"#94a3b8" }}>No chapters loaded for this class yet.</div></Card>}
+              {isTeacher && curSub && <Btn onClick={openAdd}>+ Suggest a new chapter in {curSub}</Btn>}
+            </>
+          )}
+
+          {view==="requests" && (
+            <>
+              {reqs.length===0 && <Card><div style={{ fontSize:13, color:"#94a3b8" }}>No requests for this class yet.</div></Card>}
+              {reqs.map(r=>{
+                const st = REQ_STATUS[r.status] || REQ_STATUS.cancelled;
+                return (
+                  <Card key={r.id} style={{ padding:13 }}>
+                    <div style={{ display:"flex", alignItems:"flex-start", gap:8 }}>
+                      <div style={{ flex:1, fontSize:13, fontWeight:800, color:"#1e293b" }}>{chapterLabel(r)}</div>
+                      <Badge text={st.label} color={st.color} bg={st.bg} />
+                    </div>
+                    <div style={{ fontSize:11, color:"#94a3b8", marginTop:3 }}>
+                      {r.subject} · {new Date(r.requested_at).toLocaleDateString("en-IN", { day:"numeric", month:"short" })}
+                    </div>
+                    {r.reason && <div style={{ fontSize:12, color:"#475569", marginTop:6 }}>Reason: {r.reason}</div>}
+                    {r.decision_note && (
+                      <div style={{ fontSize:12, color:r.status==="rejected"?"#C53030":"#475569", marginTop:6 }}>Principal: {r.decision_note}</div>
+                    )}
+                    {isTeacher && r.status==="pending" && (
+                      <button onClick={()=>cancelReq(r.id)} disabled={busy} style={{ marginTop:9, padding:"7px 12px", borderRadius:10,
+                        border:"1.5px solid #e2e8f0", background:"white", color:"#64748b", fontWeight:700, fontSize:11,
+                        cursor:"pointer", fontFamily:font }}>Cancel request</button>
+                    )}
+                  </Card>
+                );
+              })}
+            </>
+          )}
+        </>
+      )}
+
+      {form && (
+        <div style={{ position:"fixed", inset:0, zIndex:300, display:"flex", alignItems:"flex-end", justifyContent:"center" }}>
+          <div onClick={()=>{ if (!busy) setForm(null); }} style={{ position:"absolute", inset:0, background:"rgba(0,0,0,0.45)" }} />
+          <div style={{ position:"relative", width:"100%", maxWidth:420, maxHeight:"92vh", overflowY:"auto", background:"white",
+            borderRadius:"18px 18px 0 0", padding:"16px 16px 22px", display:"flex", flexDirection:"column", gap:11, fontFamily:font }}>
+            <div style={{ display:"flex", alignItems:"center" }}>
+              <div style={{ flex:1, fontSize:15, fontWeight:800, color:"#1e293b" }}>
+                {form.mode==="add" ? "New chapter in " + curSub : form.mode==="edit" ? "Edit chapter " + form.ch.no : "Remove chapter " + form.ch.no}
+              </div>
+              <span onClick={()=>{ if (!busy) setForm(null); }} style={{ fontSize:22, color:"#94a3b8", cursor:"pointer" }}>×</span>
+            </div>
+
+            {form.mode==="delete" ? (
+              <div style={{ fontSize:12, color:"#744210", background:"#FFFBEB", borderRadius:10, padding:"10px 12px", lineHeight:1.5 }}>
+                “{form.ch.title}” will be hidden from this school's syllabus once the principal approves. It can be brought back later.
+              </div>
+            ) : (
+              <>
+                <div style={{ display:"flex", gap:8 }}>
+                  <div style={{ width:90 }}><Inp label="No." type="number" value={form.no} onChange={e=>setF("no", e.target.value)} /></div>
+                  <div style={{ flex:1 }}><Inp label="Title *" value={form.title} onChange={e=>setF("title", e.target.value)} /></div>
+                </div>
+                <Inp label="Title in English letters (for Telugu / Hindi)" value={form.translit} onChange={e=>setF("translit", e.target.value)} />
+                <Inp label="Unit / theme" value={form.unit} onChange={e=>setF("unit", e.target.value)} />
+                <div style={{ display:"flex", flexDirection:"column", gap:4 }}>
+                  <label style={{ fontSize:11, fontWeight:700, color:"#64748b", textTransform:"uppercase", letterSpacing:0.5 }}>Readings / parts (one per line)</label>
+                  <textarea value={form.partsText} onChange={e=>setF("partsText", e.target.value)} rows={3}
+                    placeholder={"A: First reading\nB: Poem"} style={{ ...inputStyle, resize:"vertical" }} />
+                </div>
+              </>
+            )}
+            <Inp label={form.mode==="delete" ? "Reason *" : "Reason (optional)"} value={form.reason} onChange={e=>setF("reason", e.target.value)} />
+
+            {formErr && (
+              <div style={{ background:"#FFF5F5", border:"1px solid #FEB2B2", borderRadius:10, padding:"9px 12px",
+                color:"#C53030", fontSize:12, fontWeight:600 }}>⚠️ {formErr}</div>
+            )}
+            <Btn onClick={submit} bg={form.mode==="delete" ? "#C53030" : "#1a1a2e"}>{busy ? "Sending…" : "Send to principal"}</Btn>
+            {form.mode==="edit" && (
+              <button onClick={()=>{ setFormErr(""); setForm(f=>({ ...f, mode:"delete", reason:"" })); }} disabled={busy}
+                style={{ padding:"11px", borderRadius:12, border:"1.5px solid #FEB2B2", background:"white", color:"#C53030",
+                  fontWeight:800, fontSize:13, cursor:"pointer", fontFamily:font }}>Remove this chapter instead</button>
+            )}
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+function AdminPanel({ students, setStudents, housePoints, setHousePoints, events, setEvents, assignment, assignments=[], asgIdx=0, onPickAssignment, role }) {
   const [tab, setTab]     = useState("marks");
   const [toast, setToast] = useState("");
 
@@ -2601,6 +2919,14 @@ function AdminPanel({ students, setStudents, housePoints, setHousePoints, events
     else if (tab === "marks" && marksLeaveGuardRef.current)  marksLeaveGuardRef.current(() => setTab(newTabId));
     else if (tab === "homework" && homeworkLeaveGuardRef.current) homeworkLeaveGuardRef.current(() => setTab(newTabId));
     else setTab(newTabId);
+  };
+  // Teachers with several classes switch here; unsaved edits get the same confirm dialog as a tab switch.
+  const requestAssignmentChange = (i) => {
+    if (i === asgIdx || !onPickAssignment) return;
+    if (tab === "attend" && leaveGuardRef.current)           leaveGuardRef.current(() => onPickAssignment(i));
+    else if (tab === "marks" && marksLeaveGuardRef.current)  marksLeaveGuardRef.current(() => onPickAssignment(i));
+    else if (tab === "homework" && homeworkLeaveGuardRef.current) homeworkLeaveGuardRef.current(() => onPickAssignment(i));
+    else onPickAssignment(i);
   };
 
   // House points
@@ -2632,6 +2958,7 @@ function AdminPanel({ students, setStudents, housePoints, setHousePoints, events
     {id:"marks",  icon:"📝", label:"Marks"},
     {id:"attend", icon:"📅", label:"Attend."},
     {id:"homework", icon:"📚", label:"Homework"},
+    {id:"syllabus", icon:"📘", label:"Syllabus"},
     {id:"house",  icon:"🏆", label:"House Pts"},
     {id:"spts",   icon:"⭐", label:"Stu. Pts"},
     {id:"events", icon:"🎯", label:"Events"},
@@ -2655,6 +2982,23 @@ function AdminPanel({ students, setStudents, housePoints, setHousePoints, events
             <div style={{ fontSize:11, opacity:0.6 }}>St. Stephen's · Manage Live Data</div>
           </div>
         </div>
+        {assignments.length>1 && (
+          <div style={{ marginBottom:14 }}>
+            <div style={{ fontSize:10, opacity:0.6, fontWeight:700, textTransform:"uppercase", letterSpacing:0.5, marginBottom:5 }}>Working on</div>
+            <select value={asgIdx} onChange={e=>requestAssignmentChange(Number(e.target.value))}
+              style={{ width:"100%", padding:"10px 12px", borderRadius:10, border:"1.5px solid rgba(255,255,255,0.2)",
+                background:"rgba(255,255,255,0.1)", color:"white", fontSize:13, fontWeight:700, fontFamily:font, outline:"none" }}>
+              {assignments.map((a,i)=>(
+                <option key={a.class+"-"+a.section} value={i} style={{ color:"#1e293b" }}>
+                  Class {a.class}-{a.section}{a.role==="Class Teacher" ? " (class teacher)" : ""}
+                </option>
+              ))}
+            </select>
+          </div>
+        )}
+        {assignments.length===1 && (
+          <div style={{ fontSize:12, fontWeight:700, opacity:0.8, marginBottom:12 }}>Class {assignment.class}-{assignment.section}</div>
+        )}
         <div style={{ display:"flex", gap:8 }}>
           {[[`${students.length}`,"Students","👩‍🎓"],
             [`${Object.values(housePoints).reduce((a,b)=>a+b,0).toLocaleString()}`,"Total Pts","🏆"],
@@ -2683,7 +3027,7 @@ function AdminPanel({ students, setStudents, housePoints, setHousePoints, events
       {tab==="marks" && (
         <MarksTab
           assignment={assignment}
-          role={assignment ? "Teacher" : "Principal"}
+          role={role}
           showToast={showToast}
           leaveGuardRef={marksLeaveGuardRef} />
       )}
@@ -2692,7 +3036,7 @@ function AdminPanel({ students, setStudents, housePoints, setHousePoints, events
       {tab==="attend" && (
         <AttendanceTab
           assignment={assignment}
-          role={assignment ? "Teacher" : "Principal"}
+          role={role}
           showToast={showToast}
           leaveGuardRef={leaveGuardRef} />
       )}
@@ -2701,9 +3045,14 @@ function AdminPanel({ students, setStudents, housePoints, setHousePoints, events
       {tab==="homework" && (
         <HomeworkTab
           assignment={assignment}
-          role={assignment ? "Teacher" : "Principal"}
+          role={role}
           showToast={showToast}
           leaveGuardRef={homeworkLeaveGuardRef} />
+      )}
+
+      {/* SYLLABUS — Stage 7: database syllabus + change requests */}
+      {tab==="syllabus" && (
+        <SyllabusTab assignment={assignment} role={role} showToast={showToast} />
       )}
 
       {/* HOUSE POINTS */}
@@ -2806,733 +3155,60 @@ function AdminPanel({ students, setStudents, housePoints, setHousePoints, events
 
 // ─── Study / Learn Screen ─────────────────────────────────────────────────────
 
-const SYLLABUS = {
-  Mathematics: {
-    icon:"📐", color:"#3182CE", light:"#EBF8FF",
-    exam:"Paper I (Algebra & Geometry) + Paper II (Arithmetic & Advanced Topics) | 100 marks | 3 hrs each",
-    sections:[
-      {
-        title:"Paper I — Algebra, Coordinate Geometry & Triangles",
-        chapters:[
-          { id:"M1", title:"Real Numbers",
-            topics:["Properties of real numbers","Rational & irrational numbers","Decimal expansions","Euclid's Division Lemma","Fundamental Theorem of Arithmetic"],
-            ytQuery:"class 9 real numbers telangana state board english medium",
-            notes:"Real Numbers form the foundation of Class 9 Maths. Key areas: understanding rational vs irrational numbers (e.g. √2 is irrational), decimal expansions (terminating, non-terminating repeating), Euclid's Division Lemma (a = bq + r), and the Fundamental Theorem of Arithmetic (every number has a unique prime factorisation). Practise converting decimals to fractions and proving irrationality."
-          },
-          { id:"M2", title:"Polynomials and Factorisation",
-            topics:["Zeroes of a polynomial","Remainder theorem","Factor theorem","Algebraic identities","Factorisation methods"],
-            ytQuery:"class 9 polynomials factorisation remainder factor theorem telangana",
-            notes:"A polynomial is an expression like 3x² + 2x − 5. Key concepts: zero of a polynomial (value of x that makes it 0), Remainder Theorem (remainder when p(x) is divided by (x−a) is p(a)), Factor Theorem (if p(a)=0 then (x−a) is a factor). Learn the standard identities: (a+b)², (a−b)², (a+b)³, (a³−b³) etc. Practise factorisation by splitting middle term."
-          },
-          { id:"M3", title:"Coordinate Geometry",
-            topics:["Cartesian plane","Plotting points","Distance formula","Section formula","Midpoint formula"],
-            ytQuery:"class 9 coordinate geometry distance formula section formula telangana",
-            notes:"Coordinate Geometry links algebra with geometry on the XY plane. Key skills: plotting points (x,y), Distance formula d=√[(x₂−x₁)²+(y₂−y₁)²], Section formula for dividing a line in ratio m:n, Midpoint formula M=((x₁+x₂)/2, (y₁+y₂)/2). Learn to find collinearity of three points using distance formula. Very important for both Papers."
-          },
-          { id:"M4", title:"Linear Equations in Two Variables",
-            topics:["Graphical method","Substitution method","Elimination method","Cross multiplication","Conditions for consistency"],
-            ytQuery:"class 9 linear equations two variables graphical substitution elimination telangana",
-            notes:"Linear equations of the form ax+by+c=0 represent straight lines on a graph. Two equations form a system — solve by: (1) Graphical method (intersection point), (2) Substitution, (3) Elimination, (4) Cross multiplication. Three possibilities: unique solution (lines intersect), no solution (parallel lines), infinite solutions (same line). Conditions: a₁/a₂ ≠ b₁/b₂ for unique solution."
-          },
-          { id:"M5", title:"Triangles",
-            topics:["Congruence criteria (SSS,SAS,ASA,RHS)","Similarity criteria (AA,SSS,SAS)","Basic Proportionality Theorem","Pythagoras Theorem","Angle Bisector Theorem"],
-            ytQuery:"class 9 triangles congruence similarity BPT pythagoras telangana",
-            notes:"Two triangles are congruent if they are identical in shape and size (CPCT). Criteria: SSS, SAS, ASA, AAS, RHS. Two triangles are similar if angles are equal and sides are proportional. Basic Proportionality Theorem (Thales): a line parallel to one side of a triangle divides the other two sides proportionally. Pythagoras: In a right triangle, hypotenuse² = base² + height²."
-          },
-          { id:"M6", title:"Quadrilaterals and Areas",
-            topics:["Properties of parallelogram","Rectangle, Rhombus, Square","Trapezium","Mid-Point Theorem","Area theorems"],
-            ytQuery:"class 9 quadrilaterals parallelogram properties mid point theorem telangana",
-            notes:"A quadrilateral has 4 sides. Special ones: Parallelogram (opposite sides parallel & equal), Rectangle (all angles 90°), Rhombus (all sides equal), Square (all sides equal + all angles 90°), Trapezium (one pair parallel). Mid-Point Theorem: Line joining midpoints of two sides of a triangle is parallel to 3rd side and half its length. Triangles on same base and between same parallels have equal area."
-          },
-        ]
-      },
-      {
-        title:"Paper II — Statistics, Mensuration & Trigonometry",
-        chapters:[
-          { id:"M7", title:"Statistics",
-            topics:["Mean (direct, assumed mean, step deviation)","Median (grouped data)","Mode (grouped data)","Frequency distribution table","Histograms and Ogives"],
-            ytQuery:"class 9 statistics mean median mode frequency distribution histogram telangana",
-            notes:"Statistics deals with data collection and analysis. Mean = Σfx/Σf (for grouped data, use midpoints). Median for grouped data uses the formula: L + ((n/2−cf)/f)×h. Mode = L + ((f₁−f₀)/(2f₁−f₀−f₂))×h. Draw histograms for frequency distribution and ogive (cumulative frequency curve) for median. These are high-scoring topics — practise all three types of problems."
-          },
-          { id:"M8", title:"Surface Areas and Volumes",
-            topics:["Cuboid and Cube","Right circular cylinder","Right circular cone","Sphere and hemisphere","Combined solids"],
-            ytQuery:"class 9 surface area volume cylinder cone sphere cuboid telangana",
-            notes:"Formulae to memorise — Cuboid: LSA=2h(l+b), TSA=2(lb+bh+hl), V=lbh. Cylinder: CSA=2πrh, TSA=2πr(r+h), V=πr²h. Cone: CSA=πrl, TSA=πr(r+l), V=⅓πr²h where l=slant height=√(r²+h²). Sphere: SA=4πr², V=4/3πr³. Hemisphere: CSA=2πr², TSA=3πr², V=2/3πr³. For combined solids, add or subtract volumes as needed."
-          },
-          { id:"M9", title:"Circles",
-            topics:["Chord properties","Equal chords and distances","Angle subtended by arc","Cyclic quadrilateral","Tangents to circle"],
-            ytQuery:"class 9 circles chords tangent cyclic quadrilateral theorems telangana",
-            notes:"Key circle theorems: Equal chords are equidistant from centre. Angle subtended by an arc at centre is double the angle at any point on the remaining part. Angles in the same segment are equal. Opposite angles of a cyclic quadrilateral are supplementary (add to 180°). Tangent is perpendicular to radius at point of contact. Two tangents from an external point are equal in length."
-          },
-          { id:"M10", title:"Introduction to Trigonometry",
-            topics:["Trigonometric ratios (sin,cos,tan)","Reciprocal ratios (cosec,sec,cot)","Trigonometric identities","Values of standard angles (0°,30°,45°,60°,90°)","Applications — heights & distances"],
-            ytQuery:"class 9 trigonometry ratios identities standard angles heights distances telangana",
-            notes:"Trigonometry studies relationships between sides and angles of right triangles. sin θ = opposite/hypotenuse, cos θ = adjacent/hypotenuse, tan θ = opposite/adjacent. Reciprocals: cosec, sec, cot. Key identity: sin²θ + cos²θ = 1. Standard values: sin30°=1/2, sin45°=1/√2, sin60°=√3/2, sin90°=1. Use these for heights & distances problems (angle of elevation/depression)."
-          },
-          { id:"M11", title:"Mathematical Modelling",
-            topics:["Real-life problem solving","Formulating mathematical models","Interpreting solutions","Limitations of models"],
-            ytQuery:"class 9 mathematical modelling real life problems telangana",
-            notes:"Mathematical modelling is the process of translating a real-world problem into a mathematical form, solving it, and interpreting results back in context. Steps: (1) Identify the problem, (2) Formulate mathematical equations, (3) Solve, (4) Interpret, (5) Validate. Example: predicting population growth, calculating cost optimisation. This chapter develops analytical thinking."
-          },
-          { id:"M12", title:"Proofs in Mathematics",
-            topics:["Mathematical statements","Direct proof","Indirect proof (contradiction)","Proof by cases","Counterexamples"],
-            ytQuery:"class 9 proofs in mathematics direct indirect proof contradiction telangana",
-            notes:"A mathematical proof is a logical argument that establishes truth. Direct proof: assume the hypothesis and derive the conclusion step by step. Indirect proof (contradiction): assume the conclusion is false and derive a contradiction. Counterexample: a single example that disproves a universal statement. Understanding proofs is essential for higher mathematics — practise writing proofs for theorems you have studied."
-          },
-        ]
-      },
-    ]
-  },
-
-  "Physical Science": {
-    icon:"⚗️", color:"#38A169", light:"#F0FFF4",
-    exam:"Paper I | 50 marks | 2.5 hrs",
-    sections:[
-      {
-        title:"Physics",
-        chapters:[
-          { id:"PS1", title:"Motion",
-            topics:["Distance vs Displacement","Speed vs Velocity","Acceleration","Distance-Time and Velocity-Time graphs","Equations of motion","Uniform circular motion"],
-            ytQuery:"class 9 motion distance displacement velocity acceleration equations telangana",
-            notes:"Motion is the change in position of an object with time. Distance (scalar) vs Displacement (vector — shortest path). Speed = Distance/Time; Velocity = Displacement/Time. Acceleration = Change in velocity/Time. Three equations of motion: v=u+at, s=ut+½at², v²=u²+2as. Graphs: Distance-Time (slope=speed), Velocity-Time (slope=acceleration, area=displacement). Uniform circular motion has constant speed but changing direction."
-          },
-          { id:"PS2", title:"Laws of Motion",
-            topics:["Newton's First Law — Inertia","Newton's Second Law — F=ma","Newton's Third Law — Action-Reaction","Linear momentum","Impulse","Conservation of momentum"],
-            ytQuery:"class 9 Newton laws of motion momentum impulse telangana physics",
-            notes:"Newton's 1st Law: An object remains at rest or in uniform motion unless acted upon by an external force (Law of Inertia). 2nd Law: Force = mass × acceleration (F=ma) — defines force quantitatively. 3rd Law: Every action has an equal and opposite reaction. Momentum p = mv. Impulse = F×t = change in momentum. Conservation of momentum: In absence of external force, total momentum of system remains constant."
-          },
-          { id:"PS3", title:"Gravitation",
-            topics:["Universal Law of Gravitation (F=Gm₁m₂/r²)","Acceleration due to gravity (g=9.8 m/s²)","Free fall","Mass vs Weight","Orbital motion of planets","Escape velocity"],
-            ytQuery:"class 9 gravitation universal law free fall weight mass telangana",
-            notes:"Newton's Universal Law: F = Gm₁m₂/r² where G = 6.67×10⁻¹¹ Nm²/kg². Every object attracts every other object. g = GM/R² ≈ 9.8 m/s² on Earth's surface. Free fall: only gravity acts (air resistance neglected). Weight W = mg (varies with location); Mass is constant. Moon's gravity = g/6. Orbital motion: satellite in circular orbit — gravitational force provides centripetal force."
-          },
-          { id:"PS4", title:"Refraction of Light at Plane Surfaces",
-            topics:["Refraction phenomenon","Snell's Law (n₁sinθ₁=n₂sinθ₂)","Refractive index","Total Internal Reflection (TIR)","Critical angle","Optical fibres"],
-            ytQuery:"class 9 refraction light snell's law refractive index TIR telangana",
-            notes:"Refraction is the bending of light as it passes from one medium to another due to change in speed. Snell's Law: n₁sinθ₁ = n₂sinθ₂. Refractive index n = speed of light in vacuum / speed of light in medium. When light goes from denser to rarer medium and angle of incidence exceeds critical angle, TIR occurs (no refraction — total reflection). Applications: optical fibres, diamonds, mirages."
-          },
-          { id:"PS5", title:"Floating Bodies",
-            topics:["Thrust and Pressure","Pressure in fluids","Archimedes' Principle","Buoyancy and upthrust","Law of floatation","Relative density"],
-            ytQuery:"class 9 floating bodies Archimedes principle buoyancy pressure fluids telangana",
-            notes:"Pressure = Force/Area (Pa). Fluid pressure increases with depth: P = ρgh. Archimedes' Principle: When a body is immersed in a fluid, it experiences an upward force (buoyancy) equal to the weight of fluid displaced. Law of Floatation: an object floats when buoyant force = weight of object. Objects with density less than water float. Relative density = density of substance / density of water."
-          },
-          { id:"PS6", title:"Work and Energy",
-            topics:["Work done (W=Fs cosθ)","Kinetic Energy (KE=½mv²)","Potential Energy (PE=mgh)","Work-Energy theorem","Law of Conservation of Energy","Power (P=W/t)"],
-            ytQuery:"class 9 work energy power kinetic potential conservation telangana",
-            notes:"Work = Force × displacement × cosθ (SI unit: Joule). No work if force and displacement are perpendicular. KE = ½mv². PE = mgh (gravitational). Work-Energy Theorem: Net work done = change in KE. Law of Conservation of Energy: Energy can neither be created nor destroyed — only converted. Power = Work/Time (Watt). 1 kWh = 3.6×10⁶ J (commercial unit of energy)."
-          },
-          { id:"PS7", title:"Heat",
-            topics:["Temperature scales","Thermal expansion (solid,liquid,gas)","Specific heat capacity","Calorimetry","Latent heat","Change of state"],
-            ytQuery:"class 9 heat temperature thermal expansion specific heat latent heat telangana",
-            notes:"Heat is a form of energy (Joule); Temperature measures degree of hotness (Kelvin, Celsius). Thermal expansion: solids expand least, gases expand most. Specific heat c = heat required to raise 1 kg by 1°C. Calorimetry: heat gained = heat lost (Q = mcΔT). Latent heat: heat absorbed/released during change of state at constant temperature. Latent heat of fusion (ice→water) = 3.36×10⁵ J/kg."
-          },
-          { id:"PS8", title:"Sound",
-            topics:["Production and propagation of sound","Longitudinal waves","Amplitude, Frequency, Wavelength","Speed of sound in different media","Echo and reverberation","SONAR","Human ear"],
-            ytQuery:"class 9 sound waves echo SONAR characteristics speed telangana",
-            notes:"Sound is a longitudinal mechanical wave — needs a medium to travel. Speed: fastest in solids > liquids > gases. At 25°C, speed in air ≈ 346 m/s. Wave terms: Frequency (Hz), Amplitude (loudness), Wavelength (λ), v=fλ. Echo: sound reflected after 0.1s (minimum distance = 17.2m). Reverberation: persistence of sound. SONAR uses ultrasound to detect underwater objects. Audible range: 20 Hz–20,000 Hz."
-          },
-        ]
-      },
-      {
-        title:"Chemistry",
-        chapters:[
-          { id:"CH1", title:"Matter Around Us",
-            topics:["States of matter — solid,liquid,gas","Interconversion of states","Effect of temperature and pressure","Plasma state","Bose-Einstein Condensate (BEC)"],
-            ytQuery:"class 9 matter states solid liquid gas plasma BEC interconversion telangana",
-            notes:"Matter exists in 5 states. Solid: fixed shape & volume (strong intermolecular forces). Liquid: fixed volume, no fixed shape. Gas: no fixed shape or volume. Changes of state: melting, freezing, evaporation, condensation, sublimation (direct solid↔gas). Plasma: ionised gas at very high temperatures (sun, lightning). BEC: formed near absolute zero (−273°C) — 5th state discovered in 1995. Pressure and temperature affect state changes."
-          },
-          { id:"CH2", title:"Is Matter Pure?",
-            topics:["Pure substances vs Mixtures","Homogeneous and heterogeneous mixtures","Solutions — solute & solvent","Colloids and suspensions","Separation techniques"],
-            ytQuery:"class 9 pure substances mixtures solutions colloids separation techniques telangana",
-            notes:"Pure substance: has definite composition (element or compound). Mixture: two or more substances combined, no fixed ratio. Homogeneous (same composition throughout — e.g. salt solution) vs Heterogeneous (different parts visible — e.g. sand+water). Solution: solute dissolved in solvent. Colloid: particle size 1–1000 nm (e.g. milk, fog) — shows Tyndall effect. Suspensions: large particles, settle on standing. Separation: distillation, evaporation, chromatography, centrifugation."
-          },
-          { id:"CH3", title:"Atoms and Molecules",
-            topics:["Laws of chemical combination (Law of Conservation of Mass, Law of Definite Proportions)","Dalton's Atomic Theory","Atomic mass and molecular mass","Chemical formulae","Mole concept (1 mole = 6.022×10²³)"],
-            ytQuery:"class 9 atoms molecules mole concept Dalton atomic mass chemical formula telangana",
-            notes:"Law of Conservation of Mass: matter is neither created nor destroyed in a chemical reaction. Law of Definite Proportions: a compound always contains same elements in same mass ratio. Dalton's theory: all matter made of indivisible atoms. Atomic mass unit (amu). Molecular formula gives exact number of atoms. Mole concept: 1 mole = 6.022×10²³ particles (Avogadro's number). Molar mass = mass of 1 mole in grams = atomic/molecular mass in grams."
-          },
-          { id:"CH4", title:"What Is Inside the Atom?",
-            topics:["Subatomic particles — proton, neutron, electron","Thomson's Plum Pudding model","Rutherford's Nuclear model","Bohr's model of atom","Atomic number and Mass number","Isotopes and Isobars","Valency and electron configuration"],
-            ytQuery:"class 9 atomic structure Thomson Rutherford Bohr model isotopes isobars telangana",
-            notes:"Atom has nucleus (protons + neutrons) and electrons orbiting outside. Thomson: positive sphere with electrons embedded ('plum pudding'). Rutherford (gold foil experiment): small, dense, positive nucleus. Bohr: electrons in fixed orbits (shells K,L,M,N). Atomic number (Z) = number of protons. Mass number (A) = protons + neutrons. Isotopes: same Z, different A (e.g. ¹²C and ¹⁴C). Isobars: same A, different Z. Valency = electrons in outermost shell (or 8−outermost electrons)."
-          },
-        ]
-      },
-    ]
-  },
-
-  "Biological Science": {
-    icon:"🧬", color:"#805AD5", light:"#FAF5FF",
-    exam:"Paper II | 50 marks | 2.5 hrs",
-    sections:[
-      {
-        title:"Cell Biology & Tissues",
-        chapters:[
-          { id:"B1", title:"Cell — Its Structure and Functions",
-            topics:["Prokaryotic vs Eukaryotic cells","Cell organelles — nucleus, mitochondria, chloroplast, Golgi body, ER","Cell wall and cell membrane","Vacuoles and lysosomes","Differences between plant and animal cells"],
-            ytQuery:"class 9 cell structure functions organelles prokaryotic eukaryotic telangana",
-            notes:"Cell is the basic structural and functional unit of life. Prokaryotes (bacteria) have no membrane-bound nucleus. Eukaryotes (plants, animals) have true nucleus. Key organelles: Nucleus (control centre, contains DNA), Mitochondria ('powerhouse' — produces ATP), Chloroplast (photosynthesis in plants), Ribosome (protein synthesis), ER (transport), Golgi body (packaging). Plant cells have: cell wall (cellulose), chloroplasts, large central vacuole. Animal cells have: centrioles, small vacuoles."
-          },
-          { id:"B2", title:"Plasma Membrane",
-            topics:["Fluid mosaic model","Osmosis and diffusion","Hypotonic, Hypertonic, Isotonic solutions","Plasmolysis","Active transport vs Passive transport"],
-            ytQuery:"class 9 plasma membrane osmosis diffusion active passive transport telangana",
-            notes:"Plasma membrane is selectively permeable — allows some substances to pass. Fluid Mosaic Model: phospholipid bilayer with embedded proteins. Diffusion: movement of molecules from high to low concentration (no energy). Osmosis: movement of water from high water concentration to low water concentration through semi-permeable membrane. Hypotonic solution → cell swells (endosmosis). Hypertonic → cell shrinks (exosmosis/plasmolysis). Active transport: against concentration gradient, requires energy (ATP)."
-          },
-          { id:"B3", title:"Plant Tissues",
-            topics:["Meristematic tissues (Apical, Lateral, Intercalary)","Permanent tissues — Simple (Parenchyma, Collenchyma, Sclerenchyma)","Complex tissues — Xylem and Phloem","Protective tissues — Epidermis"],
-            ytQuery:"class 9 plant tissues meristematic permanent xylem phloem telangana",
-            notes:"Meristematic tissues: actively dividing, found at root tip (apical), cambium (lateral), internodes (intercalary). Permanent tissues — Simple: Parenchyma (packing, photosynthesis), Collenchyma (flexibility), Sclerenchyma (strength, dead cells). Complex tissues — Xylem (transports water upward; tracheids, vessels, xylem fibres, xylem parenchyma), Phloem (transports food; sieve tubes, companion cells, phloem fibres). Epidermis: protective outer layer; has stomata in leaves for gaseous exchange."
-          },
-          { id:"B4", title:"Animal Tissues",
-            topics:["Epithelial tissues (Squamous, Cuboidal, Columnar, Ciliated)","Connective tissues (Blood, Bone, Cartilage, Adipose)","Muscular tissues (Striated, Smooth, Cardiac)","Nervous tissue (Neurons, Neuroglia)"],
-            ytQuery:"class 9 animal tissues epithelial connective muscular nervous telangana",
-            notes:"Epithelial: covers body surfaces and lines organs. Types: Squamous (skin), Cuboidal (kidney tubules), Columnar (intestine), Ciliated (respiratory tract). Connective: binds and supports. Blood (liquid connective tissue), Bone (rigid), Cartilage (flexible), Adipose (fat storage). Muscle: Striated/Skeletal (voluntary, attached to bones), Smooth/Unstriated (involuntary, in organs), Cardiac (involuntary, only in heart, rhythmic). Nervous: Neurons (nerve cells — dendrites, cell body, axon) transmit impulses; Neuroglia (support cells)."
-          },
-        ]
-      },
-      {
-        title:"Diversity & Ecosystems",
-        chapters:[
-          { id:"B5", title:"Diversity in Living Organisms",
-            topics:["Need for classification","Whittaker's Five Kingdom Classification (Monera,Protista,Fungi,Plantae,Animalia)","Hierarchy — Kingdom to Species","Binomial Nomenclature","Major phyla of animals","Major divisions of plants"],
-            ytQuery:"class 9 diversity living organisms five kingdom classification Whittaker telangana",
-            notes:"Classification helps us study the enormous variety of life forms systematically. Whittaker (1969) proposed 5 kingdoms: Monera (bacteria — prokaryotes), Protista (unicellular eukaryotes — Amoeba, Paramecium), Fungi (saprophytes — mushrooms, yeast), Plantae (multicellular, photosynthetic), Animalia (multicellular, heterotrophic). Hierarchy: Kingdom → Phylum → Class → Order → Family → Genus → Species. Binomial Nomenclature (Linnaeus): each organism has two-part Latin name (Genus species), e.g. Homo sapiens."
-          },
-          { id:"B6", title:"Adaptations in Different Ecosystems",
-            topics:["Desert adaptations (xerophytes, camels)","Aquatic adaptations (fish, aquatic plants)","Forest adaptations","Grassland adaptations","Polar adaptations"],
-            ytQuery:"class 9 adaptations ecosystems desert aquatic forest animals plants telangana",
-            notes:"Adaptation is any feature that helps an organism survive in its environment. Desert: plants (cacti) have thick stems to store water, spines instead of leaves to reduce water loss; animals (camel) have humps (fat storage), can tolerate dehydration. Aquatic: fish have streamlined bodies, gills, fins; aquatic plants have aerenchyma (air spaces). Forest: trees grow tall for sunlight, epiphytes grow on other plants. Polar: thick fur/blubber in animals like polar bears, seals."
-          },
-        ]
-      },
-      {
-        title:"Life Processes & Coordination",
-        chapters:[
-          { id:"B7", title:"Food — Why Do We Need It?",
-            topics:["Macronutrients — Carbohydrates, Proteins, Fats","Micronutrients — Vitamins, Minerals","Balanced diet","Deficiency diseases","Autotrophic vs Heterotrophic nutrition","Photosynthesis overview"],
-            ytQuery:"class 9 food nutrition balanced diet deficiency diseases photosynthesis telangana",
-            notes:"Food provides energy and raw materials for growth and repair. Macronutrients: Carbohydrates (energy — glucose, starch), Proteins (growth/repair — amino acids), Fats (energy storage, insulation). Micronutrients: Vitamins (A,B,C,D,E,K — various functions), Minerals (Ca, Fe, I — structural and enzymatic). Deficiency diseases: Vitamin C → Scurvy, Vitamin D → Rickets, Iron → Anaemia, Iodine → Goitre. Photosynthesis: 6CO₂+6H₂O → C₆H₁₂O₆+6O₂ (in presence of sunlight and chlorophyll)."
-          },
-          { id:"B8", title:"Respiration",
-            topics:["Aerobic vs Anaerobic respiration","Glycolysis (in cytoplasm)","Krebs cycle — introduction (in mitochondria)","ATP production","Breathing mechanism in humans","Exchange of gases"],
-            ytQuery:"class 9 respiration aerobic anaerobic glycolysis Krebs cycle ATP telangana",
-            notes:"Respiration releases energy from food. Aerobic: C₆H₁₂O₆+6O₂ → 6CO₂+6H₂O+38ATP (efficient, uses oxygen). Anaerobic: no oxygen — in yeast: glucose→ethanol+CO₂; in muscles: glucose→lactic acid (causes cramps). Glycolysis occurs in cytoplasm (glucose→pyruvate, 2ATP). Krebs cycle in mitochondria matrix. Breathing: diaphragm contracts (inhalation, lungs expand), relaxes (exhalation). Exchange of gases in alveoli by diffusion."
-          },
-          { id:"B9", title:"Transportation",
-            topics:["Blood composition (RBC, WBC, Platelets, Plasma)","Structure of heart (4 chambers)","Blood circulation — pulmonary and systemic","Blood vessels — arteries, veins, capillaries","Lymphatic system","Transport in plants — xylem and phloem"],
-            ytQuery:"class 9 transportation blood heart circulation lymph xylem phloem telangana",
-            notes:"Blood: Plasma (55% — liquid), RBC (haemoglobin, carries O₂), WBC (immunity), Platelets (clotting). Heart has 4 chambers: Right Atrium, Right Ventricle, Left Atrium, Left Ventricle. Pulmonary circulation: heart→lungs→heart. Systemic: heart→body→heart. Blood pressure: systolic (contraction)/diastolic (relaxation) — normal 120/80 mmHg. Arteries carry oxygenated blood (except pulmonary artery). Veins carry deoxygenated blood (except pulmonary vein). Lymph drains tissue fluid. In plants: xylem (water up by transpiration pull), phloem (food by pressure flow)."
-          },
-          { id:"B10", title:"Excretion",
-            topics:["Excretory organs in humans","Structure of kidney — nephron","Urine formation (filtration, reabsorption, secretion)","Haemodialysis","Excretion in plants (stomata, bark, leaves)"],
-            ytQuery:"class 9 excretion kidney nephron urine formation haemodialysis telangana",
-            notes:"Excretion removes metabolic waste. Human excretory organs: Kidneys (main — remove urea), Lungs (CO₂), Skin (sweat — water, salts), Liver (bile pigments). Kidney structure: cortex, medulla, pelvis. Functional unit: Nephron (Bowman's capsule, glomerulus, tubules). Urine formation: Filtration (blood filtered in Bowman's capsule), Reabsorption (useful substances taken back), Secretion (additional waste added). Haemodialysis: artificial kidney for patients with kidney failure. Plants excrete: O₂ and water vapour through stomata, CO₂ and excess water through stomata, stored wastes in leaves (shed) and bark."
-          },
-          { id:"B11", title:"Coordination",
-            topics:["Nervous system — CNS (brain,spinal cord) and PNS","Neuron structure and nerve impulse","Reflex action and reflex arc","Brain — cerebrum, cerebellum, medulla","Endocrine system — hormones","Major endocrine glands and hormones"],
-            ytQuery:"class 9 coordination nervous system neuron reflex arc endocrine hormones telangana",
-            notes:"Nervous system: CNS (brain + spinal cord) + PNS (spinal and cranial nerves). Neuron: dendrites (receive impulse) → cell body → axon → synapse → next neuron. Reflex action: automatic, involuntary response (spinal cord in charge). Reflex arc: receptor→sensory nerve→spinal cord→motor nerve→effector. Brain: Cerebrum (thinking, memory), Cerebellum (balance, posture), Medulla Oblongata (heart rate, breathing). Endocrine glands: Pituitary (master gland), Thyroid (thyroxine — metabolism), Adrenal (adrenaline — fight/flight), Pancreas (insulin/glucagon — blood sugar), Gonads (sex hormones)."
-          },
-        ]
-      },
-    ]
-  },
-
-  "Social Studies": {
-    icon:"🌍", color:"#D69E2E", light:"#FFFFF0",
-    exam:"Single Paper | 100 marks | 3 hrs",
-    sections:[
-      {
-        title:"History",
-        chapters:[
-          { id:"H1", title:"The French Revolution",
-            topics:["Causes — social inequality, financial crisis, weak monarchy","Events of 1789 — Estates General, Bastille, Declaration of Rights","Reign of Terror — Robespierre","Rise of Napoleon Bonaparte","Impact on the world"],
-            ytQuery:"class 9 french revolution causes events 1789 Napoleon telangana social studies",
-            notes:"French Revolution (1789) was a period of radical political and social transformation. Causes: Old Regime — three Estates (clergy, nobility, commoners), inequality and heavy taxes on Third Estate; financial crisis; weak King Louis XVI. Key events: Estates General (May 1789), Fall of Bastille (July 14, 1789 — symbolised fall of tyranny), Declaration of Rights of Man (liberty, equality, fraternity). Reign of Terror (1793–94): Robespierre executed thousands. Napoleon Bonaparte rose to power — modernised France but became a military dictator. Impact: spread ideas of liberty, nationalism, democracy across Europe."
-          },
-          { id:"H2", title:"Industrial Revolution",
-            topics:["Why Britain first?","New inventions — steam engine, spinning jenny","Factory system and urbanisation","Social changes — new classes, child labour","Spread to Europe and America"],
-            ytQuery:"class 9 industrial revolution Britain inventions factory system social changes telangana",
-            notes:"Industrial Revolution (18th–19th century) began in Britain. Reasons: coal/iron resources, colonial markets, stable government, agricultural revolution freed labour. Key inventions: James Watt's steam engine (1769), Spinning Jenny (Hargreaves), Power Loom. Factory system replaced cottage industries — workers moved to cities (urbanisation). New social classes emerged: capitalists (owners) and proletariat (workers). Child labour was rampant. Terrible living conditions in industrial cities. Spread to Belgium, France, Germany, USA by early 1800s."
-          },
-          { id:"H3", title:"Nationalism in Europe",
-            topics:["Meaning of nationalism","Unification of Germany — Bismarck","Unification of Italy — Garibaldi and Cavour","Decline of Ottoman and Habsburg Empires","Romantic movement and nationalism"],
-            ytQuery:"class 9 nationalism Europe unification Germany Italy Bismarck Garibaldi telangana",
-            notes:"Nationalism: people with shared language, culture and history form a nation-state. German Unification: led by Prussia under Chancellor Bismarck ('blood and iron' policy) — unified 39 states into German Empire by 1871. Italian Unification (Risorgimento): Cavour (diplomat), Garibaldi (military — Red Shirts), Mazzini (idealist) — unified Italy by 1871. Habsburg and Ottoman Empires declined as nationalist movements demanded independence. Romantic movement celebrated folk culture, local language and history — fuelled nationalist sentiment."
-          },
-          { id:"H4", title:"Rise of Nationalism in India",
-            topics:["Early nationalist movements — Moderates and Extremists","Role of Indian National Congress (INC — 1885)","Partition of Bengal (1905) and Swadeshi Movement","Non-Cooperation Movement","Key leaders — Tilak, Gokhale, Gandhi"],
-            ytQuery:"class 9 nationalism India INC partition Bengal swadeshi non-cooperation movement telangana",
-            notes:"Indian nationalism grew in response to British exploitation. INC founded 1885 — initially Moderates (Gokhale — petitions, Dadabhai Naoroji). Extremists (Tilak — 'Swaraj is my birthright') demanded complete independence. Lord Curzon's Partition of Bengal (1905) sparked massive protests — Swadeshi (use Indian goods), boycott of British goods. Gandhi emerged with mass movements: Non-Cooperation (1920–22), Civil Disobedience (1930 — Salt March), Quit India (1942). Key events: Jallianwala Bagh massacre (1919), Rowlatt Act, Montagu-Chelmsford Reforms."
-          },
-          { id:"H5", title:"India and the Contemporary World",
-            topics:["British economic policies","Drain of wealth (Dadabhai Naoroji)","De-industrialisation of India","Impact on agriculture — indigo, opium cultivation","Role of railways and telegraph"],
-            ytQuery:"class 9 British economic policies drain of wealth deindustrialisation India telangana",
-            notes:"British policies transformed India's economy negatively. Drain of Wealth: India's resources, raw materials and wealth flowed to Britain — Dadabhai Naoroji estimated the annual drain. De-industrialisation: British machine-made goods destroyed Indian handicrafts (especially textiles — Dhaka muslin declined). Agriculture: peasants forced to grow indigo and opium (export crops) instead of food — led to famines. Railways: built primarily to extract resources to ports, not for Indian development. However, railways inadvertently unified India and spread nationalist ideas."
-          },
-          { id:"H6", title:"Forest, Society and Colonialism",
-            topics:["Traditional forest use by tribals and peasants","British Forest Acts — Indian Forest Act 1878","Scientific forestry vs community needs","Forest-based resistance movements (Birsa Munda)","Impact on tribal communities"],
-            ytQuery:"class 9 forest colonialism Indian Forest Act tribals Birsa Munda telangana",
-            notes:"Before colonialism, forests were used by tribal communities for food, fuel, and livelihood. British introduced 'scientific forestry' to exploit timber commercially. Indian Forest Act (1878): Reserved Forests (no community rights), Protected Forests, Village Forests. Villagers lost rights to graze, collect firewood, or practice shifting cultivation. Resulted in rebellions: Birsa Munda's Ulgulan (Great Tumult) in Jharkhand (1899–1900). Forest communities were pushed to the margins. Today, Forest Rights Act (2006) recognises tribal land rights."
-          },
-          { id:"H7", title:"Pastoralists in the Modern World",
-            topics:["Nomadic pastoral communities in India (Gujjars, Raikas, Dhangars)","Pastoral communities in Africa (Maasai)","Impact of colonial land laws on pastoralists","Restrictions on movement and grazing","Adaptation strategies of modern pastoralists"],
-            ytQuery:"class 9 pastoralists modern world nomads Maasai India colonial policies telangana",
-            notes:"Pastoralists are communities that move seasonally with their livestock for pasture. India: Gujjars (Himalayas to plains), Raikas (Rajasthan), Dhangars (Maharashtra). Africa: Maasai of Kenya/Tanzania. Colonial policies disrupted pastoral life: Waste Land Acts (uncultivated land taken), Forest Acts (restricted movement), Criminal Tribes Act (nomads declared criminals). Pastoralists adapted by reducing herd sizes, sending children to school, taking up alternative work. Many now permanently settled due to shrinking grazing lands."
-          },
-        ]
-      },
-      {
-        title:"Geography",
-        chapters:[
-          { id:"G1", title:"India — Size, Location and Physical Features",
-            topics:["Location — 8°N to 37°N, 68°E to 97°E","Area — 3.28 million km²","Himalayan Mountains — ranges, passes, rivers","Northern Plains — formation, significance","Peninsular Plateau — Deccan, Western and Eastern Ghats","Coastal plains and Islands"],
-            ytQuery:"class 9 India size location physical features Himalayas plains plateau telangana geography",
-            notes:"India lies between 8°4'N to 37°6'N and 68°7'E to 97°25'E. Area: 3.28 million km² (7th largest). Himalayas: 3 parallel ranges — Greater Himalayas (Himadri), Lesser Himalayas (Himachal), Outer Himalayas (Shiwaliks). Northern Plains: formed by alluvial deposits of Indus, Ganga, Brahmaputra — most fertile land. Peninsular Plateau: ancient landmass (Gondwana), average height 600–900m, Western Ghats (higher, steep) vs Eastern Ghats (lower, discontinuous). Thar Desert in NW. Coastal plains: Konkan (West), Coromandel (East). Islands: Andaman & Nicobar (Bay of Bengal), Lakshadweep (Arabian Sea)."
-          },
-          { id:"G2", title:"Drainage Systems of India",
-            topics:["Himalayan rivers — Indus, Ganga, Brahmaputra (perennial)","Peninsular rivers — Mahanadi, Godavari, Krishna, Cauvery (seasonal)","River basins and watersheds","Difference between Himalayan and Peninsular rivers","Major lakes of India"],
-            ytQuery:"class 9 drainage rivers India Himalayan peninsular Ganga Godavari Krishna telangana",
-            notes:"India has two river systems. Himalayan Rivers: originate in glaciers — perennial (flow throughout year), young rivers — Indus, Ganga (longest Indian river — 2525 km), Brahmaputra. They form large floodplains and deltas. Peninsular Rivers: originate in Western Ghats — seasonal (dependent on monsoon), older and shallower — Mahanadi, Godavari (largest in South — 'Ganga of South'), Krishna, Cauvery. East-flowing rivers form deltas; West-flowing (Narmada, Tapi) form estuaries. Lakes: Dal (J&K), Vembanad (Kerala), Chilika (Odisha — largest brackish water lake)."
-          },
-          { id:"G3", title:"Climate of India",
-            topics:["Factors affecting climate — latitude, altitude, distance from sea","Monsoon mechanism — ITCZ, jet streams","Four seasons in India","South-West and North-East monsoons","Regional climate variations","Variability of rainfall"],
-            ytQuery:"class 9 climate India monsoon mechanism seasons rainfall distribution telangana",
-            notes:"India has a monsoon-type climate. Influencing factors: Himalayas (block cold Siberian winds), Thar Desert (creates low pressure), Distance from sea (continental effect), Altitude. Mechanism: ITCZ shifts north in summer creating low pressure over NW India — moist SW monsoon winds blow in (June–September, 75% of annual rainfall). Retreating monsoon (Oct–Dec) — NE monsoon brings rain to Tamil Nadu. 4 seasons: Winter (Dec–Feb), Hot Weather (Mar–May), Southwest Monsoon (Jun–Sep), Retreating Monsoon (Oct–Nov). Mawsynram (Meghalaya) — wettest place on earth."
-          },
-          { id:"G4", title:"Natural Vegetation and Wildlife",
-            topics:["Tropical Rainforests","Tropical Deciduous (Monsoon) Forests","Tropical Thorn Forests","Mangrove Forests","Mountain forests","Biosphere Reserves and National Parks","Endangered species"],
-            ytQuery:"class 9 natural vegetation wildlife forest types biosphere reserves India telangana",
-            notes:"India has 5 types of natural vegetation. Tropical Rainforests: heavy rainfall areas (NE India, Western Ghats) — dense, evergreen, ebony, rosewood. Tropical Deciduous (most common): moderate rainfall — teak, sal, sandalwood (divided into moist and dry deciduous). Tropical Thorn: arid regions (Rajasthan) — khair, babul, cacti. Mangroves: coastal areas, deltas — Sundarbans (largest mangrove — Bengal). Mountain forests: altitude-based — temperate (oak, chestnut), coniferous (pine, deodar). Wildlife: Project Tiger, Project Elephant. Biosphere reserves protect entire ecosystems."
-          },
-          { id:"G5", title:"Agriculture in India",
-            topics:["Types of farming — subsistence and commercial","Kharif and Rabi crops","Major crops — rice, wheat, cotton, jute, tea","Green Revolution — HYV seeds, irrigation, fertilisers","Challenges — small landholdings, debt, water scarcity"],
-            ytQuery:"class 9 agriculture India kharif rabi crops green revolution challenges telangana",
-            notes:"Agriculture employs 54% of India's workforce. Subsistence farming: for family use. Commercial: for market. Kharif crops: sown in summer (June), harvested in autumn (Sep–Oct) — rice, cotton, jowar, bajra, sugarcane. Rabi crops: sown in winter (Oct), harvested in spring (Mar–Apr) — wheat, mustard, peas, gram. Zaid crops: short season between Kharif and Rabi (watermelon, cucumber). Green Revolution (1960s): HYV seeds (Borlaug), increased irrigation, chemical fertilisers — doubled wheat and rice production in Punjab, Haryana. Challenges: fragmented landholdings, farmer debt, soil degradation, water scarcity, climate change."
-          },
-          { id:"G6", title:"Population",
-            topics:["Population distribution and density","Factors affecting distribution","Population growth rate — birth rate, death rate, migration","Age-sex composition","Literacy rate and work force","Population policy"],
-            ytQuery:"class 9 population India distribution density growth migration literacy telangana",
-            notes:"India's population (2011 census): 1.21 billion — 2nd largest. Density: 382 persons/km². Uneven distribution: dense in UP, Bihar, West Bengal (fertile plains); sparse in Rajasthan, Arunachal Pradesh (harsh terrain). Growth: Birth rate – Death rate + Migration. India's population growth slowed (rate decreased from 2.5% to 1.6%). Demographic transition: high birth+death → high birth+low death → low birth+low death. Age structure: young population (dividend or burden?). Literacy rate (2011): 74.04% (male 82%, female 65.46%). Population policy: National Population Policy 2000 aimed at stabilising population."
-          },
-        ]
-      },
-      {
-        title:"Political Science (Civics)",
-        chapters:[
-          { id:"C1", title:"Democracy — What and Why?",
-            topics:["Definition and features of democracy","Types of democracy — direct and representative","Why democracy over other forms of government?","Arguments for and against democracy","Examples of democratic and non-democratic countries"],
-            ytQuery:"class 9 democracy definition features representative democracy political science telangana",
-            notes:"Democracy: government elected by the people, for the people and of the people (Lincoln). Features: Universal Adult Franchise, Free and Fair Elections, Rule of Law, Protection of Fundamental Rights, Independent Judiciary, Multi-party system. Direct democracy (ancient Athens): people vote on every law. Representative democracy (modern): elect representatives to govern. Arguments for democracy: respects human dignity, better decisions through debate, peaceful change of government. Against: slow decisions, majority can oppress minority. Non-democratic: military rule (Myanmar), monarchy (Saudi Arabia), single-party rule (China)."
-          },
-          { id:"C2", title:"Constitutional Design",
-            topics:["Why do we need a constitution?","Making of Indian Constitution — Constituent Assembly","Key figures — Dr. B.R. Ambedkar, Jawaharlal Nehru","Preamble — WE THE PEOPLE, Sovereign Socialist Secular Democratic Republic","Fundamental Rights (Part III)","Directive Principles of State Policy"],
-            ytQuery:"class 9 constitutional design Constituent Assembly preamble fundamental rights DPSP telangana",
-            notes:"Constitution is the supreme law defining the structure, powers, and limitations of government and rights of citizens. Constituent Assembly (1946–49): 299 members, chaired by Dr. Rajendra Prasad, drafting committee headed by Dr. B.R. Ambedkar (chief architect). Adopted on Nov 26, 1949, came into force Jan 26, 1950. Preamble: India is Sovereign (independent), Socialist (equal distribution), Secular (no state religion), Democratic (elected government), Republic (elected head). Fundamental Rights (Part III): Right to Equality, Freedom, Against Exploitation, to Religion, Cultural/Educational, Constitutional Remedies (most important — 'heart of constitution'). DPSP: non-justiciable but guide state policy."
-          },
-          { id:"C3", title:"Electoral Politics",
-            topics:["Why elections are necessary","Election process in India","Election Commission of India (ECI)","Model Code of Conduct","Significance of universal adult franchise","Challenges to free and fair elections"],
-            ytQuery:"class 9 electoral politics election process India ECI Model Code of Conduct telangana",
-            notes:"Elections allow citizens to choose their representatives. Indian elections: world's largest democracy. Lok Sabha (every 5 years), State Assemblies. Election Commission of India: independent constitutional body — supervises, controls and conducts elections. Appointment: President appoints CEC. Model Code of Conduct: party in power cannot misuse government machinery during elections. Universal Adult Franchise: every citizen above 18 has the right to vote (regardless of caste, religion, gender). NOTA option introduced in 2013. Challenges: money power, muscle power, caste-based voting, fake news."
-          },
-          { id:"C4", title:"Working of Institutions",
-            topics:["Parliament — Lok Sabha and Rajya Sabha","Powers of Parliament","Prime Minister and Council of Ministers","President of India — role and powers","Supreme Court and High Courts — Judicial Review"],
-            ytQuery:"class 9 working institutions Parliament President Prime Minister Supreme Court India telangana",
-            notes:"Legislature (Parliament) makes laws: Lok Sabha (House of People — 543 elected + 2 nominated, max 5-year term), Rajya Sabha (Council of States — 245 members, permanent house). Money Bills originate only in Lok Sabha. Executive: President (constitutional head, elected indirectly, 5-year term), Prime Minister (real executive, leader of majority party). PM appoints Council of Ministers — responsible to Lok Sabha. Judiciary: Supreme Court (highest court — original, appellate, advisory jurisdiction), Judicial Review (can strike down laws that violate Constitution), High Courts in each state, District Courts. Independence of judiciary ensured through security of tenure."
-          },
-          { id:"C5", title:"Democratic Rights",
-            topics:["Fundamental Rights under Part III","Right to Equality (Art 14–18)","Right to Freedom (Art 19–22)","Right Against Exploitation (Art 23–24)","Right to Constitutional Remedies (Art 32) — Writs","National Human Rights Commission (NHRC)"],
-            ytQuery:"class 9 democratic rights fundamental rights Constitution India NHRC writs telangana",
-            notes:"Six Fundamental Rights: (1) Right to Equality (Art 14–18): equality before law, no discrimination, abolition of untouchability. (2) Right to Freedom (Art 19–22): speech, assembly, movement, profession — with reasonable restrictions. (3) Right Against Exploitation (Art 23–24): prohibits bonded labour and child labour (<14 years). (4) Right to Freedom of Religion (Art 25–28). (5) Cultural & Educational Rights (Art 29–30): minorities can preserve culture. (6) Right to Constitutional Remedies (Art 32): Dr. Ambedkar called it 'heart and soul of Constitution' — can approach SC directly. Writs: Habeas Corpus, Mandamus, Prohibition, Certiorari, Quo Warranto. NHRC: independent commission protecting human rights."
-          },
-        ]
-      },
-      {
-        title:"Economics",
-        chapters:[
-          { id:"E1", title:"The Story of Village Palampur",
-            topics:["Production activities in a village","Factors of production — land, labour, capital, human capital","Farming in Palampur — modern farming methods","Non-farm activities — small-scale manufacturing, trade, transport","Limitations of land and capital"],
-            ytQuery:"class 9 village Palampur production factors land labour capital economics telangana",
-            notes:"Palampur is a hypothetical village that illustrates economic activities. Main activity: farming (75% of families — but most are landless labourers). Factors of production: Land (fixed resource in Palampur), Labour (landless workers work for wages), Physical Capital (tools, machines, raw materials, money), Human Capital (education and skills). Modern farming: HYV seeds, chemical fertilisers, irrigation (electric tube wells). Non-farm: small manufacturers (jaggery, leather goods), shopkeepers, transport workers. Limitation: land area is fixed — cannot expand farming; educated youth preferred non-farm work."
-          },
-          { id:"E2", title:"People as Resource",
-            topics:["Human capital formation","Education and its role in development","Health and productivity","Unemployment — types (open, disguised)","Women and economic development","Economic activities — primary, secondary, tertiary"],
-            ytQuery:"class 9 people as resource human capital education health unemployment economics telangana",
-            notes:"People are not just consumers but also productive resources (human capital). Human capital formation: investment in education, health, on-the-job training, migration. Education: increases productivity, improves quality of life, reduces poverty. Health: healthy worker more productive. Unemployment: Open unemployment (no work available), Disguised unemployment (more workers than needed — common in Indian agriculture — 3 workers doing work of 2). Women's work: undervalued and unpaid household work not counted in GDP. Economic activities: Primary (agriculture, mining), Secondary (manufacturing), Tertiary (services — largest employer in India today)."
-          },
-          { id:"E3", title:"Poverty as a Challenge",
-            topics:["Poverty line — caloric method","Poverty in India — rural vs urban","Social groups vulnerable to poverty (SC, ST, female-headed households)","Causes of poverty","Government anti-poverty programmes — MGNREGA, PDS","Global poverty"],
-            ytQuery:"class 9 poverty India poverty line causes MGNREGA PDS government programmes telangana",
-            notes:"Poverty line in India: based on caloric requirement — Rural: 2400 kcal/day (₹816/month in 2011), Urban: 2100 kcal/day (₹1000/month). About 22% of Indians below poverty line (2011–12). Vulnerable groups: SC, ST, casual labourers, female-headed households, migrants. Causes: low agricultural productivity, lack of education and healthcare, population growth, unemployment, social inequality. Government initiatives: MGNREGA (100 days guaranteed wage employment in rural areas), PM Garib Kalyan Yojana, National Food Security Act. Global poverty: World Bank defines poverty as living on less than $2.15/day (2022)."
-          },
-          { id:"E4", title:"Food Security in India",
-            topics:["What is food security? — Availability, Access, Absorption","Buffer stock","Public Distribution System (PDS) — FCI, fair price shops","Food Security Act 2013","Green Revolution and food surplus","Challenges to food security"],
-            ytQuery:"class 9 food security India buffer stock PDS Food Security Act FCI telangana",
-            notes:"Food security means: (1) Availability (enough food produced), (2) Access (people can buy/obtain food), (3) Absorption (nutritious food with clean water and sanitation). Food insecure: landless labourers, small farmers, urban poor, disaster-affected. Buffer stock: surplus food grains procured by government through FCI (Food Corporation of India) for distribution during scarcity. PDS: Government provides subsidised food grains through fair price shops (ration shops) — wheat, rice, sugar, kerosene. National Food Security Act 2013: legal right to food — 75% rural and 50% urban population entitled to subsidised grains (5 kg/person/month). Challenge: storage losses, corruption in PDS, hunger despite surplus production."
-          },
-        ]
-      },
-    ]
-  },
-
-  English: {
-    icon:"📗", color:"#2D9CDB", light:"#E8F4FD",
-    exam:"Single Paper | 100 marks | 3 hrs",
-    sections:[
-      {
-        title:"Prose Lessons",
-        chapters:[
-          { id:"EN1", title:"The Snake and the Mirror — Ruskin Bond",
-            topics:["Plot summary — doctor's encounter with a cobra","Theme — humour and suspense, overcoming fear","Character — the vain young doctor","Literary devices — irony, first-person narration","Vocabulary — relevant words"],
-            ytQuery:"class 9 English Snake and Mirror Ruskin Bond explanation telangana",
-            notes:"A young doctor is alone at night when a cobra drops onto his shoulder. His vanity about his appearance ironically saves him — the snake is fascinated by the mirror! The story uses first-person narration, vivid description, and gentle humour. Themes: the unpredictability of life, the absurdity of human vanity, and the power of calm in crisis. Ruskin Bond's light narrative style — short sentences for tension. Key vocabulary: nimble, veranda, slithered, fascination."
-          },
-          { id:"EN2", title:"True Height — David Naster",
-            topics:["Theme — perseverance, self-belief, overcoming failure","Character — the high jumper Michael","Message — never give up despite obstacles","Inspirational narrative style","Personal reflection"],
-            ytQuery:"class 9 English True Height David Naster explanation perseverance telangana",
-            notes:"Michael, a high jumper who fails repeatedly, learns the life lesson that true height is measured not by how high you jump but by how many times you get up when you fall. The story is deeply motivational and relevant to students. Themes: resilience, self-belief, redefining success. The story teaches students that failure is not the opposite of success — it is part of it. Note the extended metaphor of physical height vs personal growth."
-          },
-          { id:"EN3", title:"Swami Is Expelled from School — R.K. Narayan",
-            topics:["Character — Swaminathan (Swami)","Setting — Malgudi (fictional South Indian town)","Theme — childhood, school fear, innocence","Humour in everyday situations","First-person child narrator"],
-            ytQuery:"class 9 English Swami expelled school RK Narayan Malgudi explanation telangana",
-            notes:"R.K. Narayan's beloved character Swaminathan faces school troubles in the fictional Malgudi. The story captures childhood anxiety, authority, and innocent mischief with gentle humour. Themes: school life, adult-child relationship, small-town India. Narayan's simple, conversational prose makes complex emotions accessible. The story is part of the 'Swami and Friends' series. Focus on: how Swami's perspective differs from adults, comic situations arising from misunderstanding."
-          },
-          { id:"EN4", title:"What Is Man Without the Beasts? — Chief Seattle",
-            topics:["Environmental theme — humans are part of nature, not superior","Chief Seattle's speech to the US government","Interconnectedness of all living things","Poetic prose — metaphors, rhetorical questions","Message of conservation"],
-            ytQuery:"class 9 English Chief Seattle speech environment nature conservation telangana",
-            notes:"Chief Seattle's speech (1854) is a powerful environmental plea. The Native American chief argues that humans cannot own the earth — we are part of nature. Every element (air, water, animals) is connected. Prophetically warns that if all animals disappear, humans will die of loneliness. Themes: environmental conservation, human greed, indigenous wisdom, interconnectedness. Literary features: extended metaphors (earth as mother), rhetorical questions, repetition for emphasis. Very relevant today given climate change."
-          },
-          { id:"EN5", title:"A Havoc of Flood",
-            topics:["Disaster narrative — flood experience","Themes — survival, community, loss","Descriptive writing — powerful imagery","Journalistic style","Emotional impact on affected communities"],
-            ytQuery:"class 9 English Havoc of Flood disaster narrative explanation telangana",
-            notes:"This prose describes the devastating impact of flooding — loss of life, property, and livelihood. Themes: natural disaster, human resilience, community solidarity, and government response. Literary techniques: vivid descriptive language, emotive vocabulary, contrast between before and after. The narrative puts a human face on statistics. Key for writing skills: how to describe disaster effectively using sensory details. Discuss: role of government, NGOs, and ordinary citizens during disasters."
-          },
-          { id:"EN6", title:"A Long Walk to Freedom — Nelson Mandela",
-            topics:["Extract from Mandela's autobiography","Theme — freedom, apartheid, sacrifice","Historical context — apartheid in South Africa","Mandela's journey from prisoner to president","Inspiration and perseverance"],
-            ytQuery:"class 9 English Long Walk Freedom Nelson Mandela apartheid explanation telangana",
-            notes:"Extract from Mandela's autobiography describing his inauguration as President of South Africa — the culmination of his long struggle against apartheid. Apartheid: the racist policy of racial segregation in South Africa. Mandela spent 27 years in prison but emerged without bitterness. Themes: freedom as both a right and a responsibility, the price of freedom, hope and dignity. Important quotes: 'I have walked that long road to freedom.' Connection to Indian freedom struggle — both fought for human dignity."
-          },
-          { id:"EN7", title:"A Trip to Space",
-            topics:["Science and technology theme","Human space exploration","Challenges of life in space","Future of space travel","Scientific vocabulary"],
-            ytQuery:"class 9 English Trip to Space science technology explanation telangana",
-            notes:"This informative prose explores human space travel — challenges, achievements, and the future. Topics: microgravity effects on the human body, importance of spacesuits, the ISS (International Space Station), ISRO's achievements (Chandrayaan, Mangalyaan). Themes: human curiosity, scientific progress, international cooperation in space. Build vocabulary: orbit, astronaut/cosmonaut/vyomanaut, trajectory, module, docking. Connect to current events: India's Gaganyaan mission."
-          },
-          { id:"EN8", title:"The Last Lesson — Alphonse Daudet",
-            topics:["Theme — language, identity, patriotism","Setting — French village under German occupation","Character — Franz (student) and M. Hamel (teacher)","Irony — Franz values French only when it is forbidden","Message about mother tongue and cultural identity"],
-            ytQuery:"class 9 English Last Lesson Alphonse Daudet explanation theme telangana",
-            notes:"Set during the Franco-Prussian War (1870–71) — France loses Alsace and Lorraine to Germany. German orders replace French with German in schools. M. Hamel gives his last French lesson. Franz, who hated French, suddenly realises its value. Themes: importance of mother tongue, language as cultural identity, patriotism, the loss of freedom. Irony: Franz values French only when it is taken away. Hamel's final act — writing 'Vive La France!' on the blackboard — symbolises resistance. Connect to India: English vs regional languages debate."
-          },
-        ]
-      },
-      {
-        title:"Poetry",
-        chapters:[
-          { id:"EP1", title:"The Road Not Taken — Robert Frost",
-            topics:["Theme — making choices and their consequences","Extended metaphor — road as life choices","Tone — reflective, nostalgic","Symbolism","Rhyme scheme — ABAAB"],
-            ytQuery:"class 9 English Road Not Taken Robert Frost explanation theme meaning telangana",
-            notes:"The speaker stands at a fork in a wood and must choose between two paths. He chooses the less-travelled path and imagines telling the story 'with a sigh' in the future. Theme: the significance of choices we make in life, and how we rationalise them later. The poem is often misread as about individuality — actually it's about the uncertainty of choices and the human tendency to wonder 'what if.' Rhyme scheme: ABAAB. Key line: 'Two roads diverged in a wood, and I — I took the one less travelled by.'"
-          },
-          { id:"EP2", title:"Wind — Subramania Bharati",
-            topics:["Theme — strength, resilience, overcoming adversity","Extended metaphor — wind as challenges of life","Tone — challenging, defiant","Free verse — no rhyme scheme","Message — be strong to face difficulties"],
-            ytQuery:"class 9 English Wind Subramania Bharati explanation theme Tamil poem telangana",
-            notes:"Translated from Tamil. The wind is personified as a powerful, destructive force that breaks weak things — doors, rafters, weak people. But the poet argues: be strong like the wind! Theme: only the strong survive — build strong bodies, minds and friendships. The wind doesn't bother those who are strong (it actually befriends them). Free verse: no fixed rhyme scheme. The poem was originally written in Tamil — Bharati was a Tamil nationalist poet. Connection: prepare yourself for life's challenges rather than fearing them."
-          },
-          { id:"EP3", title:"Rain on the Roof — Coates Kinney",
-            topics:["Theme — nostalgia, memory, comfort","Imagery — rain as trigger for memories","Tone — warm, melancholy, nostalgic","Rhyme scheme","Personification of rain"],
-            ytQuery:"class 9 English Rain on Roof Coates Kinney explanation nostalgia memory telangana",
-            notes:"The poet lies in bed listening to rain on the roof and is transported back to memories of his mother. The sound of rain triggers deeply personal, nostalgic recollections. Theme: the power of sensory experiences to revive memory; the comfort of home and mother's love. Tone: warm, melancholy, meditative. Rhyme scheme: regular — provides musical quality mimicking the rhythm of rain. Key literary devices: imagery (auditory — the patter of rain), personification, alliteration."
-          },
-          { id:"EP4", title:"A Legend of the Northland — Phoebe Cary",
-            topics:["Ballad form — ABCB rhyme scheme","Theme — generosity and consequences, greed punished","Story of Saint Peter and the selfish woman","Transformation as punishment","Moral lesson"],
-            ytQuery:"class 9 English Legend Northland Phoebe Cary ballad Saint Peter explanation telangana",
-            notes:"A ballad (narrative poem) from the Northland. Saint Peter, fasting, asks a little woman for a cake. She is selfish and gives him nothing. As punishment, she is transformed into a woodpecker (bird pecking for food in wood). Theme: selfishness and greed are punished; generosity is a virtue. Ballad features: ABCB rhyme scheme, regular rhythm, narrative structure, simple language. Moral: those who don't give willingly will spend their lives searching for bare necessities (like a woodpecker)."
-          },
-          { id:"EP5", title:"On Killing a Tree — Gieve Patel",
-            topics:["Theme — destruction of nature, environmental message","Ironic title — poem about how NOT easy it is to kill a tree","Imagery of tree's resilience","Free verse","The root as source of life"],
-            ytQuery:"class 9 English On Killing Tree Gieve Patel explanation theme environment telangana",
-            notes:"The poem describes in chilling detail the effort required to actually kill a tree — a simple jab won't do it; you must destroy the roots. Ironically, this gruesome description actually celebrates the tree's extraordinary resilience. Theme: trees are living organisms worthy of respect; destruction of nature is a violent act. The tree's root, 'the source, white and wet,' must be killed for the tree to die. Environmental message: we should appreciate trees' tenacity rather than destroy them. Free verse with enjambment."
-          },
-          { id:"EP6", title:"The Snake Trying — W.W.E. Ross",
-            topics:["Theme — beauty of nature, human aggression towards wildlife","A snake trying to escape, not attack","Plea for conservation","Free verse","Vivid visual imagery"],
-            ytQuery:"class 9 English Snake Trying WWE Ross explanation nature conservation telangana",
-            notes:"A green snake is chased by a man with a stick. The poet admires the snake's graceful escape — its beautiful sinuous form. Plea: let the harmless creature go into the water! Theme: humans' irrational fear and aggression towards all snakes (many are harmless), need for wildlife compassion and conservation. Free verse — the flowing lines mirror the snake's movement. Contrast: man's aggression vs snake's harmless grace. Connect to conservation: most snake bites occur when people try to kill snakes, not when left alone."
-          },
-          { id:"EP7", title:"A Slumber Did My Spirit Seal — William Wordsworth",
-            topics:["Lucy poem — grief after death of a loved one","Theme — mortality, nature, grief","Two stanzas — before and after death","Imagery of nature","No fears of death vs reality of death"],
-            ytQuery:"class 9 English Slumber Spirit Seal Wordsworth Lucy poem explanation telangana",
-            notes:"One of Wordsworth's 'Lucy poems.' Two stanzas: In the first, the speaker in a dream-like state had no fear of death for his beloved. In the second, she is dead — now part of nature (rocks, stones, trees), rolled along with Earth's motion. Theme: death makes humans part of impersonal nature; contrast between romantic illusion and the reality of mortality. Tone: eerily calm in grief — no tears, just a quiet statement of loss. Wordsworth believed nature was eternal, and in death we merge with it."
-          },
-        ]
-      },
-      {
-        title:"Grammar & Writing Skills",
-        chapters:[
-          { id:"EG1", title:"Grammar Topics",
-            topics:["Tenses (Simple, Continuous, Perfect, Perfect Continuous)","Active and Passive Voice","Direct and Indirect Speech","Modals (can, could, may, might, shall, should, will, would, must)","Articles (a, an, the)","Prepositions","Conjunctions","Question Tags","Subject-Verb Agreement","Transformation of Sentences"],
-            ytQuery:"class 9 English grammar tenses active passive direct indirect speech modals telangana",
-            notes:"Grammar is the backbone of English. Tenses: Learn 12 tenses — when to use each. Active voice: 'She ate the apple.' Passive: 'The apple was eaten by her.' Direct speech: 'He said, I am tired.' Indirect: 'He said that he was tired.' (Note tense change.) Modals: can (ability), may (permission), should (advice), must (obligation), would (polite request). Articles: 'a' (first mention, consonant), 'an' (vowel sound), 'the' (specific, unique). Question tags: 'She is coming, isn't she?' Subject-Verb Agreement: singular subject → singular verb."
-          },
-          { id:"EG2", title:"Writing Skills",
-            topics:["Formal Letter (complaint, request, application)","Informal Letter (to friend/family)","Paragraph Writing","Descriptive Writing","Summary Writing","Dialogue Writing","Notice Writing"],
-            ytQuery:"class 9 English writing skills formal informal letter notice dialogue summary telangana",
-            notes:"Formal Letter format: Sender's address, Date, Receiver's address, Subject, Salutation (Dear Sir/Madam), Body (3 paragraphs), Closing (Yours faithfully). Informal Letter: more relaxed, personal tone (Dear Priya, Yours lovingly). Notice: Heading (NOTICE), Name of organisation, Date, Title, Body (5 W's — who, what, where, when, why), Signature. Summary: 1/3 of original length, own words, no personal opinion, present tense. Paragraph writing: Topic sentence → Supporting details → Concluding sentence. For exams: practise each format at least 5 times."
-          },
-        ]
-      },
-    ]
-  },
-
-  Hindi: {
-    icon:"📕", color:"#E53E3E", light:"#FFF5F5",
-    exam:"Single Paper | 100 marks | 3 hrs",
-    sections:[
-      {
-        title:"Gadya (Prose Lessons)",
-        chapters:[
-          { id:"HN1", title:"Do Bailon Ki Katha — Premchand",
-            topics:["कहानी का सारांश — हीरा और मोती के माध्यम से स्वतंत्रता का संदेश","विषय — स्वतंत्रता, मित्रता, अत्याचार का विरोध","प्रेमचंद की लेखन शैली","पशुओं के माध्यम से मानवीय भावनाओं का चित्रण"],
-            ytQuery:"class 9 Hindi Do Bailon Ki Katha Premchand explanation सारांश telangana",
-            notes:"प्रेमचंद की यह कहानी हीरा और मोती नामक दो बैलों के माध्यम से स्वतंत्रता की भावना को दर्शाती है। मुख्य विषय: पशुओं में भी स्वाभिमान होता है; अत्याचार के विरुद्ध संघर्ष करना चाहिए; सच्ची मित्रता परिस्थितियों में काम आती है। गया (कंजूस मालिक) के घर से भागना, गांधी जी के आंदोलन का प्रतीक माना जाता है। शैली: सरल हिंदी, ग्रामीण परिवेश, व्यंग्य और भावुकता का मिश्रण।"
-          },
-          { id:"HN2", title:"Lhasa Ki Or — Rahul Sankrityayan",
-            topics:["यात्रा वृत्तांत — तिब्बत की यात्रा","विषय — साहस, जिज्ञासा, यात्रा का आनंद","तिब्बती समाज और संस्कृति का वर्णन","यात्रा में आई कठिनाइयाँ"],
-            ytQuery:"class 9 Hindi Lhasa Ki Or Rahul Sankrityayan travel yatra explanation telangana",
-            notes:"राहुल सांकृत्यायन का यात्रा वृत्तांत तिब्बत की रोमांचक यात्रा का विवरण देता है। लेखक ने भिखारी के वेश में यात्रा की (उस समय भारतीयों को तिब्बत जाने की अनुमति नहीं थी)। मुख्य विषय: साहसिक यात्रा की भावना, जिज्ञासा और ज्ञान की प्यास, विभिन्न संस्कृतियों को समझना। तिब्बती रीति-रिवाज, खानपान, मठों का वर्णन। शैली: वर्णनात्मक, रोचक, विवरणात्मक।"
-          },
-          { id:"HN3", title:"Saanwale Sapnon Ki Yaad — Jabir Hussain",
-            topics:["संस्मरण — जिम कॉर्बेट की याद","विषय — प्रकृति प्रेम, संरक्षण, श्रद्धांजलि","कॉर्बेट की शिकार-से-संरक्षण की यात्रा","भावपूर्ण लेखन शैली"],
-            ytQuery:"class 9 Hindi Saanwale Sapnon Ki Yaad Jim Corbett explanation telangana",
-            notes:"जिम कॉर्बेट (1875–1955) — प्रसिद्ध शिकारी जो बाद में वन्यजीव संरक्षक बन गए। लेखक ने उनकी मृत्यु पर श्रद्धांजलि स्वरूप यह संस्मरण लिखा। मुख्य विषय: प्रकृति के प्रति प्रेम; मनुष्य और वन्यजीव का सह-अस्तित्व; जीवन में परिवर्तन और आत्म-साक्षात्कार। कॉर्बेट नेशनल पार्क उन्हीं के नाम पर है। शैली: भावपूर्ण, संस्मरणात्मक, काव्यात्मक।"
-          },
-          { id:"HN4", title:"Nana Sahab Ki Putri Devi Maina — Chapala Devi",
-            topics:["1857 की क्रांति की पृष्ठभूमि","मैना का बलिदान — देशभक्ति का प्रतीक","अंग्रेजों की क्रूरता का चित्रण","भाषाई विशेषताएं"],
-            ytQuery:"class 9 Hindi Nana Sahab Putri Maina 1857 explanation patriotism telangana",
-            notes:"1857 की क्रांति की पृष्ठभूमि पर आधारित — नाना साहब की बेटी मैना का बिठूर का महल अंग्रेज जलाना चाहते थे। मैना ने जनरल आउट्रम से विनती की पर बाद में उसे पकड़ कर फाँसी दे दी गई। मुख्य विषय: देशभक्ति, बलिदान, अंग्रेजों की क्रूरता। एक 12-वर्षीय लड़की का साहस और देशप्रेम। ऐतिहासिक महत्व: 1857 की क्रांति में महिलाओं की भूमिका।"
-          },
-          { id:"HN5", title:"Premchand Ke Phate Joote — Harishankar Parsai",
-            topics:["व्यंग्य निबंध — प्रेमचंद के फटे जूते का प्रतीक","विषय — आदर्शवाद vs भौतिकवाद","व्यंग्य शैली का परिचय","प्रेमचंद के जीवन मूल्यों की प्रासंगिकता"],
-            ytQuery:"class 9 Hindi Premchand Ke Phate Joote Harishankar Parsai vyangya explanation telangana",
-            notes:"हरिशंकर परसाई व्यंग्यकार हैं। प्रेमचंद की एक प्रसिद्ध तस्वीर में उनके जूते फटे हैं — लेखक इसी पर व्यंग्य करते हुए कहते हैं कि उन्होंने जमाने के साथ समझौता नहीं किया। मुख्य विषय: आदर्शवाद की कीमत; सच्चे लेखक को भौतिक सुख नहीं मिलता; समझौता करने वाले लोगों पर व्यंग्य। व्यंग्य शैली: हास्य के माध्यम से गहरी बात कहना।"
-          },
-          { id:"HN6", title:"Mere Bachpan Ke Din — Mahadevi Verma",
-            topics:["आत्मकथात्मक संस्मरण — बचपन की यादें","क्रांतिकारी परिवार का प्रभाव","महादेवी वर्मा की शिक्षा और लेखन प्रेरणा","स्त्री-शिक्षा का महत्व"],
-            ytQuery:"class 9 Hindi Mere Bachpan Ke Din Mahadevi Verma autobiography explanation telangana",
-            notes:"महादेवी वर्मा (1907–1987) — हिंदी की महान कवयित्री, छायावाद की स्तंभ। यह संस्मरण उनके बचपन की यादों पर आधारित है। परिवार में स्वतंत्रता-प्रेम; दादाजी ने फ़ारसी सिखाई; माँ धार्मिक थीं। 9 वर्ष की आयु में विवाह लेकिन अपनी शिक्षा जारी रखी। मुख्य विषय: स्त्री-शिक्षा, पारिवारिक संस्कार, आत्म-निर्भरता।"
-          },
-          { id:"HN7", title:"Ek Kutta Aur Ek Maina — Hazari Prasad Dwivedi",
-            topics:["विषय — पशु-पक्षियों के प्रति संवेदनशीलता","रवींद्रनाथ टैगोर और उनके पालतू जानवर","दार्शनिक निबंध शैली","जीव-प्रेम और मानवता"],
-            ytQuery:"class 9 Hindi Ek Kutta Ek Maina Hazari Prasad Dwivedi Tagore explanation telangana",
-            notes:"हजारी प्रसाद द्विवेदी ने रवींद्रनाथ टैगोर के एक कुत्ते और एक मैना पक्षी के साथ संबंध का वर्णन किया है। मुख्य विषय: पशु-पक्षियों में भी भावनाएँ होती हैं; टैगोर का सभी जीवों के प्रति प्रेम; मानव और प्रकृति का संबंध। दार्शनिक प्रश्न: क्या हमारे आसपास जो जीव हैं वे भी कुछ समझते हैं? शैली: ललित निबंध — भावपूर्ण और चिंतनशील।"
-          },
-        ]
-      },
-      {
-        title:"Kavya (Poetry)",
-        chapters:[
-          { id:"HV1", title:"Kabir Ke Dohe — Kabir Das",
-            topics:["दोहा छंद का परिचय","विषय — ईश्वर-भक्ति, मानवता, सामाजिक कुरीतियों का विरोध","कबीर के दर्शन — निर्गुण भक्ति","प्रमुख दोहों का अर्थ"],
-            ytQuery:"class 9 Hindi Kabir Dohe meaning explanation nirgun bhakti telangana",
-            notes:"कबीरदास (15वीं सदी) — निर्गुण भक्ति शाखा के महाकवि। दोहा: 2 पंक्तियों का छंद। प्रमुख विषय: ईश्वर सब में है, मंदिर-मस्जिद में नहीं; गुरु का महत्व ('गुरु गोविंद दोउ खड़े...'); जात-पात का विरोध; मृत्यु की सच्चाई। प्रसिद्ध दोहे याद करें: 'बुरा जो देखन मैं चला...', 'दुख में सुमिरन सब करे...' आदि।"
-          },
-          { id:"HV2", title:"Lal Ded — Vakh",
-            topics:["कश्मीरी मध्यकालीन कवयित्री","विषय — आत्म-चिंतन, ईश्वर-प्राप्ति, भौतिकवाद की निरर्थकता","रहस्यवादी कविता","अनुवाद की चुनौतियाँ"],
-            ytQuery:"class 9 Hindi Lal Ded Vakh Kashmiri mystic poetry explanation telangana",
-            notes:"लल देद (14वीं सदी) — कश्मीर की रहस्यवादी कवयित्री। 'वाख' उनकी काव्य-विधा का नाम है। मुख्य विषय: आत्मा की खोज; ईश्वर को बाहर नहीं, अपने भीतर खोजो; भौतिक जीवन नश्वर है; साधना और ध्यान से मुक्ति। महिला संत-कवयित्रियों की परंपरा — मीराबाई, अक्का महादेवी आदि से तुलना करें।"
-          },
-          { id:"HV3", title:"Raskhan — Savaiye",
-            topics:["भक्ति काव्य — कृष्ण भक्ति","सवैया छंद का परिचय","रसखान की कृष्ण-भक्ति की तीव्रता","अगले जन्म में कृष्ण के पास रहने की इच्छा"],
-            ytQuery:"class 9 Hindi Raskhan Savaiye Krishna bhakti explanation chhanda telangana",
-            notes:"रसखान (16वीं–17वीं सदी) — मुस्लिम होते हुए भी कृष्ण के परम भक्त। सवैया छंद में लिखी कविताएँ। प्रमुख भाव: अगले जन्म में कृष्ण के पास ही रहना चाहते हैं — चाहे पत्थर बनें (गोवर्धन के), पशु बनें (ब्रज के), या पक्षी बनें (यमुना के किनारे के)। यह सगुण भक्ति का उत्कृष्ट उदाहरण है। भाषा: ब्रजभाषा।"
-          },
-          { id:"HV4", title:"Makhanlal Chaturvedi — Pushp Ki Abhilasha",
-            topics:["देशभक्ति कविता","फूल की इच्छा — वीरों के चरणों में चढ़ना","विषय — बलिदान, देशप्रेम, क्रांतिकारी भावना","प्रतीकात्मकता — फूल = नवयुवक"],
-            ytQuery:"class 9 Hindi Pushp Ki Abhilasha Makhanlal Chaturvedi desh bhakti explanation telangana",
-            notes:"माखनलाल चतुर्वेदी की अमर देशभक्ति कविता। फूल को देव-पूजा, प्रिया के बालों, राजाओं के हार में चढ़ने की इच्छा नहीं — बस वह चाहता है कि देश के लिए बलिदान होने वाले वीरों के मार्ग में कुचला जाए। फूल देश के युवाओं का प्रतीक है जो देश के लिए अपनी जान देने को तैयार हैं। स्वतंत्रता संग्राम के समय लिखी — क्रांतिकारियों को प्रेरणा दी।"
-          },
-          { id:"HV5", title:"Sumitranandan Pant — Gram Shri",
-            topics:["प्रकृति कविता — ग्रामीण भारत का चित्रण","शरद ऋतु का वर्णन","छायावादी काव्य शैली","प्रकृति के विभिन्न चित्र — फसलें, नदियाँ, पक्षी"],
-            ytQuery:"class 9 Hindi Gram Shri Sumitranandan Pant nature poem Chhayavad explanation telangana",
-            notes:"सुमित्रानंदन पंत (1900–1977) — छायावाद के प्रमुख कवि। ग्राम श्री में शरद ऋतु में एक सुंदर गाँव का चित्रण। हरे-भरे खेत, लहलहाती फसलें, तालाब, झरने, पक्षियों का कलरव — सब मिलकर प्रकृति की अनुपम छटा प्रस्तुत करते हैं। मुख्य विषय: ग्रामीण भारत की सुंदरता, प्रकृति और मनुष्य का संबंध। शैली: सुकोमल, चित्रात्मक, संगीतात्मक।"
-          },
-        ]
-      },
-      {
-        title:"व्याकरण (Grammar) & Writing",
-        chapters:[
-          { id:"HG1", title:"हिंदी व्याकरण",
-            topics:["संज्ञा (Nouns) — 5 भेद","सर्वनाम (Pronouns) — 6 भेद","विशेषण (Adjectives) — 4 भेद","क्रिया (Verbs) — सकर्मक, अकर्मक","काल (Tense) — भूत, वर्तमान, भविष्य","वचन (Number) — एकवचन, बहुवचन","लिंग (Gender)","संधि और समास","मुहावरे और लोकोक्तियाँ"],
-            ytQuery:"class 9 Hindi vyakaran sangya sarvanam visheshan kriya kaal sandhi samas telangana",
-            notes:"संज्ञा: व्यक्तिवाचक (Ram), जातिवाचक (लड़का), भाववाचक (सुंदरता), समूहवाचक (झुंड), द्रव्यवाचक (पानी)। सर्वनाम: पुरुषवाचक, निजवाचक, निश्चयवाचक, अनिश्चयवाचक, संबंधवाचक, प्रश्नवाचक। विशेषण: गुणवाचक, संख्यावाचक, परिमाणवाचक, सार्वनामिक। क्रिया: सकर्मक (object लेती है), अकर्मक (नहीं लेती)। संधि: दो शब्दों की ध्वनियों का मेल — स्वर संधि, व्यंजन संधि, विसर्ग संधि। समास: शब्दों का संक्षेप। मुहावरे: सीधे अर्थ से भिन्न। परीक्षा में महत्वपूर्ण।"
-          },
-          { id:"HG2", title:"लेखन कौशल",
-            topics:["पत्र लेखन — औपचारिक और अनौपचारिक","निबंध लेखन — विभिन्न प्रकार","अनुच्छेद लेखन","संवाद लेखन","सारांश लेखन","विज्ञापन लेखन"],
-            ytQuery:"class 9 Hindi patra lekhan nibandh anuched samvad saranas lekhan telangana",
-            notes:"पत्र लेखन: औपचारिक (प्रधानाचार्य, सरकारी) — पता, दिनांक, विषय, संबोधन (महोदय/महोदया), मुख्य भाग, समापन (भवदीय), हस्ताक्षर। अनौपचारिक (मित्र, परिवार) — अधिक स्वाभाविक भाषा। निबंध: परिचय → मुख्य भाग → उपसंहार। अनुच्छेद: एक ही विषय पर 8–10 वाक्य। सारांश: मूल का ⅓ भाग, मुख्य बातें, अपने शब्दों में। परीक्षा में पत्र और निबंध के लिए 10-10 अंक — अच्छे अंक पाने का अवसर।"
-          },
-        ]
-      },
-    ]
-  },
-
-  Telugu: {
-    icon:"📜", color:"#D69E2E", light:"#FFFFF0",
-    exam:"Single Paper | 100 marks | 3 hrs",
-    sections:[
-      {
-        title:"Gadyam (Prose Lessons)",
-        chapters:[
-          { id:"TL1", title:"Matrubhumi (మాతృభూమి)",
-            topics:["మాతృభూమి పట్ల ప్రేమ మరియు విధి","దేశభక్తి భావాలు","గద్య శైలి మరియు భాషా లక్షణాలు","ముఖ్య పదాలు మరియు అర్థాలు"],
-            ytQuery:"class 9 Telugu Matrubhumi lesson explanation 9th class Telangana state board",
-            notes:"మాతృభూమి పాఠం మన దేశం పట్ల ప్రేమను, దేశ సేవ యొక్క విధిని బోధిస్తుంది. ముఖ్య విషయాలు: జాతీయ భావాలు, దేశభక్తి, స్వయంసమృద్ధి. భాషా విశేషాలు: సంస్కృత పదాల వినియోగం, గంభీరమైన వచన శైలి. పరీక్షకు: ముఖ్య వాక్యాలు, పాఠ్య పాఠం నుండి ప్రశ్నలు, పదాల అర్థాలు."
-          },
-          { id:"TL2", title:"Vemana Satakam (వేమన శతకం)",
-            topics:["వేమన పరిచయం — 17వ శతాబ్దం","ఆటవెలది పద్యాలు","సామాజిక విమర్శ మరియు నీతి","ముఖ్య పద్యాల అర్థ వివరణ","వేమన తత్వశాస్త్రం"],
-            ytQuery:"class 9 Telugu Vemana Satakam padyam meaning explanation Telangana",
-            notes:"వేమన (17వ శతాబ్దం) — ఆంధ్ర తత్వవేత్త, కవి. ఆటవెలది పద్యాల్లో సమాజంలోని లోపాలను, మూఢనమ్మకాలను విమర్శించారు. ప్రసిద్ధ పద్యాలు: 'తల్లిదండ్రులు...', 'అల్పుడెప్పుడు...' మొదలైనవి. ముఖ్య విషయాలు: సత్యం, నీతి, జ్ఞానం, విద్యావిలువలు. పరీక్షకు: పద్యాల అర్థాలు, ప్రతిపద్యార్థం, వేమన జీవిత వివరాలు."
-          },
-          { id:"TL3", title:"Palle Seema (పల్లె సీమ)",
-            topics:["గ్రామీణ జీవన చిత్రణ","ప్రకృతి వర్ణన — పొలాలు, నదులు, పక్షులు","గ్రామ సంస్కృతి మరియు సంప్రదాయాలు","నగర జీవనంతో పోలిక"],
-            ytQuery:"class 9 Telugu Palle Seema village life lesson explanation Telangana board",
-            notes:"పల్లె సీమ పాఠం గ్రామీణ తెలంగాణ జీవనాన్ని అందంగా చిత్రిస్తుంది. సేద్యం, పొలాలు, పశువులు, జానపద సంగీతం, సామూహిక జీవనం — ఇవన్నీ గ్రామ జీవనంలో ఉండే విలువలు. ముఖ్య విషయాలు: ప్రకృతి ప్రేమ, గ్రామ సేవ, సాంప్రదాయిక విలువలు."
-          },
-          { id:"TL4", title:"Neellu – Nijam (నీళ్ళు – నిజం)",
-            topics:["నీటి ప్రాముఖ్యత — జీవనాధారం","నీటి కొరత సమస్య","పర్యావరణ సందేశం","నీటి సంరక్షణ అవసరం"],
-            ytQuery:"class 9 Telugu Neellu Nijam water conservation lesson explanation Telangana",
-            notes:"నీళ్ళు – నిజం పాఠం నీటి ప్రాముఖ్యతను, కొరతను వివరిస్తుంది. ముఖ్య సందేశం: నీరు జీవనాధారం; వ్యర్థం చేయకూడదు; రాబోయే తరాలకు కాపాడాలి. వాతావరణ మార్పుల వల్ల నీటి సంక్షోభం; వ్యవసాయంలో నీటి వినియోగం; భూగర్భ జలాల తగ్గుదల. పర్యావరణ అంశాలకు అనుసంధానం."
-          },
-          { id:"TL5", title:"Paryavaranam (పర్యావరణం)",
-            topics:["పర్యావరణ కాలుష్యం","జీవులు మరియు వాతావరణం","పర్యావరణ సంరక్షణ","మానవ కార్యకలాపాల ప్రభావం"],
-            ytQuery:"class 9 Telugu Paryavaranam environment lesson explanation Telangana board",
-            notes:"పర్యావరణం పాఠం మానవ చర్యల వల్ల పర్యావరణానికి కలిగే హానిని వివరిస్తుంది. వాయు కాలుష్యం, జల కాలుష్యం, భూ కాలుష్యం — కారణాలు మరియు పరిష్కారాలు. అడవుల నరికివేత, పారిశ్రామిక వ్యర్థాలు, ప్లాస్టిక్ వాడకం. పర్యావరణ చట్టాలు, ప్రభుత్వ చొరవలు."
-          },
-        ]
-      },
-      {
-        title:"Padyam (Poetry)",
-        chapters:[
-          { id:"TP1", title:"Bharata Varnana (భారత వర్ణన)",
-            topics:["భారతదేశ వైభవ వర్ణన","కావ్య శైలి — కందపద్యాలు లేదా సీస పద్యాలు","దేశభక్తి భావాలు","ప్రకృతి వర్ణన"],
-            ytQuery:"class 9 Telugu Bharata Varnana padyam meaning explanation patriotic poem Telangana",
-            notes:"భారత వర్ణన పద్యాలు భారతదేశ అందాన్ని, వైభవాన్ని వర్ణిస్తాయి. హిమాలయాలు, నదులు, పవిత్ర స్థలాలు, వైవిధ్యమైన సంస్కృతి — ఇవన్నీ కలిసి భారతదేశాన్ని అద్భుతంగా చేస్తాయి. పరీక్షకు: పద్యార్థాలు, ప్రతిపదార్థాలు, భావాలు."
-          },
-          { id:"TP2", title:"Potana Bhagavatam (పోతన భాగవతం)",
-            topics:["పోతన పరిచయం — 15వ శతాబ్దం","భక్తి కావ్యం","ప్రసిద్ధ ఘట్టాలు — గజేంద్ర మోక్షం","తెలుగు సాహిత్యంలో స్థానం"],
-            ytQuery:"class 9 Telugu Potana Bhagavatam padyam explanation bhakti kavyam Telangana",
-            notes:"బమ్మెర పోతన (15వ శతాబ్దం) — ఆంధ్ర మహాభాగవతం రచించిన మహాకవి. 'ఇచ్చగించి పలుకు' — స్వతంత్ర రచన. గజేంద్ర మోక్షం, ప్రహ్లాద చరిత్ర ప్రసిద్ధ ఘట్టాలు. నిర్వచన శైలి, భక్తి రసం ప్రధానం. పోతన ఏ రాజునకూ అంకితమివ్వలేదు — 'ఇచ్చగించి' రాశారు భగవంతుడికే."
-          },
-          { id:"TP3", title:"Sumati Satakam (సుమతీ శతకం)",
-            topics:["నీతి శతకం","కందపద్యాలు","సామాజిక విలువలు మరియు నీతి","ముఖ్య పద్యాల అర్థాలు"],
-            ytQuery:"class 9 Telugu Sumati Satakam niti padyam meaning explanation Telangana",
-            notes:"సుమతీ శతకం — బద్దెన రచించిన నీతి శతకం. కందపద్యాలు. ముఖ్య విషయాలు: మంచి స్నేహం, పని చేయడం, దుర్వ్యసనాలు వదలడం, మాటలో జాగ్రత్త. ప్రసిద్ధ పద్యాలు: 'పరులకు హితమును...' మొదలైనవి. పరీక్షకు: పద్యాల ప్రతిపదార్థాలు, భావాలు, సుమతీ శతకకారుని పరిచయం."
-          },
-        ]
-      },
-      {
-        title:"వ్యాకరణం (Grammar) & Writing",
-        chapters:[
-          { id:"TG1", title:"తెలుగు వ్యాకరణం",
-            topics:["సంధులు — స్వర సంధులు, వ్యంజన సంధులు","సమాసాలు — తత్పురుష, బహువ్రీహి, ద్వంద్వ, కర్మధారయ","అలంకారాలు — ఉపమ, రూపకం, ఉత్ప్రేక్ష","క్రియలు — సకర్మక, అకర్మక","వాక్య నిర్మాణం","పర్యాయ పదాలు మరియు వ్యతిరేక పదాలు","ఛందస్సు — ఆటవెలది, కందం, ఉత్పలమాల"],
-            ytQuery:"class 9 Telugu vyakaranam sandhulu samasalu alankaralu cchandas Telangana",
-            notes:"సంధులు: రెండు పదాల కలయికలో ధ్వని మార్పు. స్వర సంధులు (అ+అ=ఆ మొ.), తత్సమ సంధులు, ఆదేశ సంధులు. సమాసాలు: రెండు పదాల సంక్షేపం. అలంకారాలు: ఉపమ (పోలిక), రూపకం (సమంగా చెప్పడం), ఉత్ప్రేక్ష (ఊహించి చెప్పడం). ఛందస్సు: ఆటవెలది (వేమన), కందం (పోతన), ఉత్పలమాల. పరీక్షలో వ్యాకరణ భాగానికి 25 మార్కులు."
-          },
-          { id:"TG2", title:"రచనా నైపుణ్యాలు",
-            topics:["వ్యాస రచన","లేఖ రచన — అధికారిక మరియు అనధికారిక","సారాంశ రచన","పాఠ్య ప్రశ్నలు — స్వల్ప మరియు దీర్ఘ సమాధాన","పద్య వ్యాఖ్య"],
-            ytQuery:"class 9 Telugu essay letter writing rachana naipunyalu Telangana",
-            notes:"వ్యాస రచన: పరిచయం → ముఖ్య విషయాలు → ముగింపు. అధికారిక లేఖ: పంపిన వారి చిరునామా, తేది, పొందిన వారి చిరునామా, విషయం, అభివాదన, విషయ వివరణ, ముగింపు. అనధికారిక: స్నేహితుడికి, కుటుంబానికి — సరళమైన భాష. సారాంశం: మూలంలో ⅓ పాళ్ళు, స్వంత మాటలలో, ముఖ్య అంశాలే. పద్య వ్యాఖ్య: ప్రతిపదార్థం + తాత్పర్యం + విశేషాంశాలు."
-          },
-        ]
-      },
-    ]
-  },
+// ─── Syllabus (database-driven) ───────────────────────────────────────────
+// Chapter lists come from the database through biz_001.get_syllabus(), which
+// returns this school's effective syllabus: the shared SCERT library plus any
+// changes the principal has approved. Only the look of each subject lives here.
+const SUBJECT_STYLE = {
+  "Telugu":             { icon:"📜", color:"#D69E2E", light:"#FFFFF0" },
+  "Hindi":              { icon:"📕", color:"#E53E3E", light:"#FFF5F5" },
+  "English":            { icon:"📗", color:"#2D9CDB", light:"#E8F4FD" },
+  "Mathematics":        { icon:"📐", color:"#3182CE", light:"#EBF8FF" },
+  "General Science":    { icon:"🔬", color:"#38A169", light:"#F0FFF4" },
+  "Physical Science":   { icon:"⚗️", color:"#38A169", light:"#F0FFF4" },
+  "Biological Science": { icon:"🧬", color:"#805AD5", light:"#FAF5FF" },
+  "Social Studies":     { icon:"🌍", color:"#D69E2E", light:"#FFFFF0" },
 };
+const SUBJECT_ORDER = ["Telugu","Telugu (Supplementary Reader)","Hindi","Hindi (Supplementary Reader)","English",
+  "Mathematics","General Science","Physical Science","Biological Science","Social Studies"];
+const SYLLABUS_CLASSES = ["6","7","8","9","10"];
 
-const MOCK_QUESTIONS = {
-  Mathematics:[
-    { q:"Which of the following is NOT a rational number?", opts:["3/4","0.333...","√5","−7"], ans:2 },
-    { q:"If p(x) = x² − 5x + 6 and p(2) = 0, then (x − 2) is a:", opts:["Factor of p(x)","Zero of p(x)","Remainder","Coefficient"], ans:0 },
-    { q:"The distance between points (1,2) and (4,6) is:", opts:["5 units","7 units","3 units","6 units"], ans:0 },
-    { q:"For the pair 2x+3y=5 and 4x+6y=10, the system has:", opts:["Unique solution","No solution","Infinite solutions","Two solutions"], ans:2 },
-    { q:"Basic Proportionality Theorem is also known as:", opts:["Pythagoras Theorem","Thales Theorem","Angle Bisector Theorem","Mid-Point Theorem"], ans:1 },
-    { q:"Total Surface Area of a cylinder with radius r and height h is:", opts:["2πrh","πr²h","2πr(r+h)","πr(r+h)"], ans:2 },
-    { q:"sin²θ + cos²θ equals:", opts:["0","2","sin2θ","1"], ans:3 },
-    { q:"The value of sin 30° is:", opts:["√3/2","1/2","1/√2","1"], ans:1 },
-    { q:"In a frequency distribution, Mode = L + [(f₁−f₀)/(2f₁−f₀−f₂)] × h. Here 'L' stands for:", opts:["Upper limit","Lower limit of modal class","Frequency","Class width"], ans:1 },
-    { q:"Euclid's Division Lemma states that for integers a and b (b>0):", opts:["a = bq only","a = bq + r where 0 ≤ r < b","a = b + q + r","a × b = q + r"], ans:1 },
-  ],
-  "Physical Science":[
-    { q:"A body is thrown vertically upward. At the highest point, its velocity is:", opts:["Maximum","Equal to initial velocity","Zero","9.8 m/s"], ans:2 },
-    { q:"Newton's Second Law of Motion gives the definition of:", opts:["Inertia","Force","Momentum","Impulse"], ans:1 },
-    { q:"The SI unit of pressure is:", opts:["Newton","Joule","Pascal","Watt"], ans:2 },
-    { q:"Archimedes' Principle states that the upward force equals:", opts:["Weight of the object","Weight of fluid displaced","Mass of fluid","Volume of object"], ans:1 },
-    { q:"Total Internal Reflection occurs when light travels from:", opts:["Rarer to denser medium","Denser to rarer medium beyond critical angle","Air to water","Glass to denser glass"], ans:1 },
-    { q:"The phenomenon used in optical fibres is:", opts:["Refraction","Diffraction","Total Internal Reflection","Dispersion"], ans:2 },
-    { q:"Work done is zero when the angle between force and displacement is:", opts:["0°","45°","90°","180°"], ans:2 },
-    { q:"Mole concept: 1 mole of any substance contains:", opts:["6.022×10²³ particles","1000 particles","1 gram","6.022×10¹⁰ particles"], ans:0 },
-    { q:"Which of these is a homogeneous mixture?", opts:["Sand and water","Oil and water","Salt solution","Smoke"], ans:2 },
-    { q:"The subatomic particle NOT found in the nucleus is:", opts:["Proton","Neutron","Electron","None of these"], ans:2 },
-  ],
-  "Biological Science":[
-    { q:"The 'powerhouse' of the cell is:", opts:["Nucleus","Ribosome","Mitochondria","Chloroplast"], ans:2 },
-    { q:"Osmosis is the movement of:", opts:["Solute molecules from low to high concentration","Water molecules from high to low water concentration through semi-permeable membrane","Proteins through the membrane","All molecules equally"], ans:1 },
-    { q:"Xylem transports:", opts:["Food from leaves","Water and minerals upward","Hormones","Oxygen only"], ans:1 },
-    { q:"Which tissue is called the 'fluid connective tissue'?", opts:["Cartilage","Bone","Blood","Adipose"], ans:2 },
-    { q:"The Five Kingdom classification was proposed by:", opts:["Linnaeus","Darwin","Whittaker","Mendel"], ans:2 },
-    { q:"Anaerobic respiration in muscles produces:", opts:["Ethanol + CO₂","Lactic acid","ATP only","Water"], ans:1 },
-    { q:"The functional unit of the kidney is:", opts:["Neuron","Nephron","Alveolus","Villus"], ans:1 },
-    { q:"Reflex action is controlled by:", opts:["Brain","Spinal cord","Pituitary gland","Heart"], ans:1 },
-    { q:"Photosynthesis occurs in:", opts:["Mitochondria","Ribosome","Chloroplast","Nucleus"], ans:2 },
-    { q:"Which gland is known as the 'master gland'?", opts:["Thyroid","Adrenal","Pituitary","Pancreas"], ans:2 },
-  ],
-  "Social Studies":[
-    { q:"The Bastille was stormed on:", opts:["July 4, 1776","July 14, 1789","August 15, 1947","November 7, 1917"], ans:1 },
-    { q:"'Blood and Iron' policy is associated with:", opts:["Napoleon","Garibaldi","Bismarck","Mazzini"], ans:2 },
-    { q:"The Indian National Congress was founded in:", opts:["1857","1885","1905","1920"], ans:1 },
-    { q:"The longest river entirely within India is:", opts:["Ganga","Godavari","Indus","Narmada"], ans:1 },
-    { q:"India's climate is mainly governed by:", opts:["Trade winds","Monsoon","Westerlies","Polar winds"], ans:1 },
-    { q:"Mawsynram, the wettest place on Earth, is in:", opts:["Kerala","Assam","Meghalaya","Himachal Pradesh"], ans:2 },
-    { q:"The Preamble declares India as a:", opts:["Theocratic Federal Republic","Sovereign Socialist Secular Democratic Republic","Constitutional Monarchy","Federal Democratic State"], ans:1 },
-    { q:"Article 32 of the Indian Constitution is related to:", opts:["Right to Education","Right to Constitutional Remedies","Right to Equality","Right to Freedom"], ans:1 },
-    { q:"MGNREGA guarantees how many days of employment per year?", opts:["50 days","75 days","100 days","150 days"], ans:2 },
-    { q:"FCI stands for:", opts:["Food Conservation Institute","Food Corporation of India","Federal Commerce Institution","Food Credit Index"], ans:1 },
-  ],
-  English:[
-    { q:"'The Road Not Taken' is written by:", opts:["John Keats","William Wordsworth","Robert Frost","P.B. Shelley"], ans:2 },
-    { q:"In 'The Snake and the Mirror', what saved the doctor from the cobra?", opts:["He ran away","He called for help","The snake was fascinated by its own reflection","He killed the snake"], ans:2 },
-    { q:"'What Is Man Without the Beasts?' is a speech by:", opts:["Nelson Mandela","Chief Seattle","Ruskin Bond","Alphonse Daudet"], ans:1 },
-    { q:"In 'The Last Lesson', the order was that _____ must be taught instead of French.", opts:["English","German","Latin","Russian"], ans:1 },
-    { q:"'Wind' poem was originally written in:", opts:["Hindi","Telugu","Tamil","Bengali"], ans:2 },
-    { q:"Passive voice of 'She writes a letter' is:", opts:["A letter writes by her","A letter is written by her","A letter was written by her","She is writing a letter"], ans:1 },
-    { q:"'On Killing a Tree' poem argues that to kill a tree you must destroy:", opts:["Its leaves","Its branches","Its bark","Its root"], ans:3 },
-    { q:"A Slumber Did My Spirit Seal is part of Wordsworth's:", opts:["Daffodils series","Lucy poems","Prelude poems","Tintern Abbey series"], ans:1 },
-    { q:"A 'formal letter' should end with:", opts:["Yours lovingly","Yours truly/faithfully","Yours affectionately","With love"], ans:1 },
-    { q:"'A Legend of the Northland' is a:", opts:["Sonnet","Ballad","Free verse","Ode"], ans:1 },
-  ],
-  Hindi:[
-    { q:"'दो बैलों की कथा' के लेखक कौन हैं?", opts:["हजारी प्रसाद द्विवेदी","माखनलाल चतुर्वेदी","प्रेमचंद","महादेवी वर्मा"], ans:2 },
-    { q:"'ल्हासा की ओर' किस विधा की रचना है?", opts:["कविता","नाटक","यात्रा वृत्तांत","आत्मकथा"], ans:2 },
-    { q:"'पुष्प की अभिलाषा' में फूल कहाँ चढ़ाया जाना चाहता है?", opts:["देवालय में","प्रिया के बालों में","वीरों के मार्ग में","राजाओं के हार में"], ans:2 },
-    { q:"संज्ञा के कितने भेद होते हैं?", opts:["3","4","5","6"], ans:2 },
-    { q:"'ग्राम श्री' कविता किस ऋतु का वर्णन करती है?", opts:["वर्षा","शरद","ग्रीष्म","वसंत"], ans:1 },
-    { q:"रसखान किस भाषा में लिखते थे?", opts:["अवधी","खड़ी बोली","ब्रजभाषा","मैथिली"], ans:2 },
-    { q:"'मेरे बचपन के दिन' किसने लिखा?", opts:["महादेवी वर्मा","सुभद्रा कुमारी चौहान","मीराबाई","भारतेंदु हरिश्चंद्र"], ans:0 },
-    { q:"कबीर किस भक्ति शाखा के कवि थे?", opts:["सगुण भक्ति","निर्गुण भक्ति","वैष्णव भक्ति","शैव भक्ति"], ans:1 },
-    { q:"'प्रेमचंद के फटे जूते' किस विधा की रचना है?", opts:["कहानी","व्यंग्य निबंध","जीवनी","रिपोर्ताज"], ans:1 },
-    { q:"औपचारिक पत्र में 'समाप्ति' में क्या लिखते हैं?", opts:["आपका मित्र","तुम्हारा","भवदीय/भवदीया","प्रिय मित्र"], ans:2 },
-  ],
-  Telugu:[
-    { q:"వేమన శతకం ఏ ఛందంలో రాయబడింది?", opts:["ఉత్పలమాల","కందం","ఆటవెలది","సీసం"], ans:2 },
-    { q:"పోతన ఏ గ్రంథాన్ని రాశారు?", opts:["రామాయణం","మహాభాగవతం","భారతం","రఘువంశం"], ans:1 },
-    { q:"సంధి అనగా:", opts:["పదాల విభజన","రెండు పదాల ధ్వని కలయిక","వాక్యం","అలంకారం"], ans:1 },
-    { q:"ఉపమ అలంకారం ఎప్పుడు ఉంటుంది?", opts:["పోలిక స్పష్టంగా చెప్పినప్పుడు","రూపకంగా చెప్పినప్పుడు","ఊహించినప్పుడు","విరుద్ధంగా చెప్పినప్పుడు"], ans:0 },
-    { q:"'మాతృభూమి' పాఠంలో ముఖ్య విషయం:", opts:["వ్యాపారం","దేశభక్తి","ప్రేమ","విద్య"], ans:1 },
-    { q:"సుమతీ శతకం ఎవరు రాశారు?", opts:["వేమన","పోతన","బద్దెన","తిక్కన"], ans:2 },
-    { q:"ద్వంద్వ సమాసంలో:", opts:["ముందు పదం ప్రధానం","రెండు పదాలూ సమానం","చివరి పదం ప్రధానం","వేరే పదం ప్రధానం"], ans:1 },
-    { q:"'పర్యావరణం' పాఠం ముఖ్య సందేశం:", opts:["నీటి వినియోగం","పర్యావరణ సంరక్షణ","వ్యవసాయం","పారిశ్రామికీకరణ"], ans:1 },
-    { q:"లేఖలో అధికారిక లేఖను ఏమని ముగిస్తారు?", opts:["మీ స్నేహితుడు","మీ విధేయుడు","మీ ప్రేమతో","మీ సోదరుడు"], ans:1 },
-    { q:"కందపద్యం ఏ కవి ఎక్కువగా వాడారు?", opts:["వేమన","పోతన","నన్నయ","తిక్కన"], ans:1 },
-  ],
-};
+function subjectStyle(name) {
+  const base = String(name).replace(" (Supplementary Reader)", "");
+  return SUBJECT_STYLE[base] || { icon:"📘", color:"#475569", light:"#F1F5F9" };
+}
+function sortSubjects(names) {
+  return names.slice().sort((a,b)=>{
+    const ia = SUBJECT_ORDER.indexOf(a), ib = SUBJECT_ORDER.indexOf(b);
+    return (ia<0?99:ia) - (ib<0?99:ib) || a.localeCompare(b);
+  });
+}
+// Turns get_syllabus rows into { subject: { icon, color, light, exam, sections:[{title, chapters:[...]}] } }
+function buildSyllabus(rows) {
+  const out = {};
+  const sorted = (rows||[]).slice().sort((a,b)=>a.chapter_no-b.chapter_no);
+  sortSubjects([...new Set(sorted.map(r=>r.subject))]).forEach(sub=>{
+    const st = subjectStyle(sub);
+    const mine = sorted.filter(r=>r.subject===sub);
+    const sections = [];
+    mine.forEach(r=>{
+      const title = r.unit_title && !/^Unit \d+$/.test(r.unit_title) ? r.unit_title : "Chapters";
+      let sec = sections.find(s=>s.title===title);
+      if (!sec) { sec = { title, chapters:[] }; sections.push(sec); }
+      sec.chapters.push({
+        id: r.chapter_id, no: r.chapter_no, title: r.chapter_name,
+        translit: r.chapter_name_translit || "", unit: r.unit_title || "",
+        parts: r.parts || [], topics: (r.parts||[]).map(p=>p.title), notes: "",
+      });
+    });
+    out[sub] = { ...st, exam: (mine.find(r=>r.textbook_title)||{}).textbook_title || "", sections };
+  });
+  return out;
+}
+
+// Practice quizzes are not loaded yet. The earlier sample questions were written
+// for a different syllabus and have been removed.
+const MOCK_QUESTIONS = {};
 
 function StudyScreen({ student }) {
   const [subject, setSubject]       = useState(null);
@@ -3547,9 +3223,49 @@ function StudyScreen({ student }) {
   const [aiOpen,  setAiOpen]        = useState(false);
   const [aiInput, setAiInput]       = useState("");
   const [aiMsgs,  setAiMsgs]        = useState([
-    { role:"assistant", content:`Hi Thanmaya! 👋 I'm your AI Tutor for Class 9, Telangana State Board. I can help you with Maths, Physical Science, Biological Science, Social Studies, English, Hindi, and Telugu. Ask me anything — in English or Telugu! 😊` }
+    { role:"assistant", content:`Hi! 👋 I'm your AI Tutor for the Telangana State Board syllabus. I can help you with Maths, Physical Science, Biological Science, Social Studies, English, Hindi, and Telugu. Ask me anything — in English or Telugu! 😊` }
   ]);
   const [aiLoading,setAiLoading]    = useState(false);
+
+  // Syllabus for the signed-in student's class. A parent sees each child's class;
+  // an account with no linked student gets a class picker.
+  const [klass,    setKlass]        = useState(null);
+  const [classes,  setClasses]      = useState([]);
+  const [syllabus, setSyllabus]     = useState(null);
+  const [studyErr, setStudyErr]     = useState("");
+  useEffect(()=>{
+    let alive = true;
+    (async ()=>{
+      let list = [];
+      try {
+        const { data, error } = await db.from("student_profiles").select("class");
+        if (error) console.error("[study class]", error);
+        else list = [...new Set((data||[]).map(r=>String(r.class)))];
+      } catch(e) { console.error("[study class]", e); }
+      if (!alive) return;
+      if (list.length === 0) list = SYLLABUS_CLASSES.slice();
+      setClasses(list); setKlass(list[0]);
+    })();
+    return ()=>{ alive = false; };
+  }, []);
+  useEffect(()=>{
+    if (!klass) return;
+    let alive = true;
+    setSyllabus(null); setStudyErr("");
+    (async ()=>{
+      if (!SYLLABUS_CLASSES.includes(String(klass))) { setSyllabus({}); return; }
+      try {
+        const { data, error } = await db.rpc("get_syllabus", { p_class: Number(klass) });
+        if (!alive) return;
+        if (error) { console.error("[study syllabus]", error); setStudyErr(dbErrText(error)); return; }
+        setSyllabus(buildSyllabus(data));
+      } catch(e) {
+        console.error("[study syllabus]", e);
+        if (alive) setStudyErr("Could not load the syllabus. Check your connection.");
+      }
+    })();
+    return ()=>{ alive = false; };
+  }, [klass]);
 
   const resetQuiz = () => { setQuizIdx(0); setSelected(null); setAnswered(false); setScore(0); setQuizDone(false); };
 
@@ -3564,7 +3280,7 @@ function StudyScreen({ student }) {
         headers:{"Content-Type":"application/json"},
         body:JSON.stringify({
           model:"claude-sonnet-4-20250514", max_tokens:1000,
-          system:`You are a friendly AI tutor for Koppula Thanmaya Sri, Class 9 student at St. Stephen's School, Telangana State Board. 
+          system:`You are a friendly AI tutor for a Class ${klass} student at St. Stephen's School, Telangana State Board. 
 Subjects: Mathematics, Physical Science (Physics+Chemistry), Biological Science, Social Studies, English, Hindi, Telugu.
 Keep explanations simple and age-appropriate (14 years). Use examples from daily life. Be warm and encouraging.
 For Maths/Science: break into clear numbered steps. For languages: explain meaning, literary devices, context.
@@ -3583,27 +3299,36 @@ Always end with one encouraging line.`,
     setAiLoading(false);
   };
 
-  const subjectList = Object.keys(SYLLABUS);
+  if (studyErr) return (
+    <div style={{padding:"16px 16px 80px"}}><Card style={{background:"#FFF5F5"}}><div style={{fontSize:13,color:"#C53030"}}>⚠️ {studyErr}</div></Card></div>
+  );
+  if (!syllabus) return (
+    <div style={{padding:"16px 16px 80px"}}><Card><div style={{fontSize:13,color:"#94a3b8"}}>Loading your syllabus…</div></Card></div>
+  );
+  const subjectList = Object.keys(syllabus);
 
   // ── Subject Selection ──────────────────────────────────────────────────────
   if (!subject) return (
     <div style={{padding:"16px 16px 80px",display:"flex",flexDirection:"column",gap:14}}>
       <div style={{fontSize:20,fontWeight:900,color:"#1e293b",fontFamily:font}}>📖 Study & Learn</div>
       <Card style={{background:"linear-gradient(135deg,#1a1a2e,#16213e)",color:"white"}}>
-        <div style={{fontSize:14,fontWeight:800}}>📚 Class 9 — Telangana State Board 2025–26</div>
-        <div style={{fontSize:11,opacity:0.6,marginTop:4}}>7 subjects · Official SCERT Curriculum · Tap to explore</div>
-        <div style={{display:"flex",gap:6,marginTop:12,flexWrap:"wrap"}}>
-          {[["100","Telugu"],["100","Hindi"],["100","English"],["100","Maths"],["50","Phy.Sci"],["50","Bio.Sci"],["100","Soc.St"]].map(([m,s])=>(
-            <div key={s} style={{background:"rgba(255,255,255,0.1)",borderRadius:8,padding:"4px 8px",textAlign:"center"}}>
-              <div style={{fontSize:11,fontWeight:800,color:"#e2b96f"}}>{m}</div>
-              <div style={{fontSize:9,opacity:0.7}}>{s}</div>
-            </div>
-          ))}
+        <div style={{fontSize:14,fontWeight:800}}>📚 Class {klass} — Telangana State Board</div>
+        <div style={{fontSize:11,opacity:0.6,marginTop:4}}>
+          {subjectList.length>0 ? subjectList.length + " books · SCERT textbooks · Tap to explore" : "The syllabus for this class is not loaded yet"}
         </div>
+        {classes.length>1 && (
+          <div style={{display:"flex",gap:6,marginTop:12,flexWrap:"wrap"}}>
+            {classes.map(c=>(
+              <div key={c} onClick={()=>{ setKlass(c); setSubject(null); setChapter(null); }}
+                style={{background:c===klass?"#e2b96f":"rgba(255,255,255,0.1)",color:c===klass?"#1a1a2e":"white",
+                  borderRadius:8,padding:"5px 11px",fontSize:11,fontWeight:800,cursor:"pointer"}}>Class {c}</div>
+            ))}
+          </div>
+        )}
       </Card>
       <div style={{display:"flex",flexDirection:"column",gap:10}}>
         {subjectList.map(sub=>{
-          const sd=SYLLABUS[sub];
+          const sd=syllabus[sub];
           const chapCount = sd.sections.reduce((t,s)=>t+s.chapters.length,0);
           return (
             <div key={sub} onClick={()=>{setSubject(sub);setSecIdx(0);setChapter(null);}}
@@ -3614,8 +3339,8 @@ Always end with one encouraging line.`,
                 display:"flex",alignItems:"center",justifyContent:"center",fontSize:26,flexShrink:0}}>{sd.icon}</div>
               <div style={{flex:1}}>
                 <div style={{fontSize:15,fontWeight:800,color:"#1e293b"}}>{sub}</div>
-                <div style={{fontSize:11,color:"#94a3b8",marginTop:2}}>{sd.sections.length} sections · {chapCount} chapters</div>
-                <div style={{fontSize:10,color:sd.color,fontWeight:700,marginTop:2}}>{sd.exam.split("|")[0].trim()}</div>
+                <div style={{fontSize:11,color:"#94a3b8",marginTop:2}}>{chapCount} {chapCount===1?"chapter":"chapters"}</div>
+                {sd.exam && <div style={{fontSize:10,color:sd.color,fontWeight:700,marginTop:2}}>{sd.exam}</div>}
               </div>
               <div style={{fontSize:20,color:"#94a3b8"}}>›</div>
             </div>
@@ -3627,7 +3352,7 @@ Always end with one encouraging line.`,
     </div>
   );
 
-  const sd = SYLLABUS[subject];
+  const sd = syllabus[subject];
   const sections = sd.sections;
   const curSec = sections[secIdx];
 
@@ -3639,7 +3364,7 @@ Always end with one encouraging line.`,
         <div style={{fontSize:17,fontWeight:900,color:"#1e293b",fontFamily:font}}>{sd.icon} {subject}</div>
       </div>
       <Card style={{background:`linear-gradient(135deg,${sd.color}cc,${sd.color})`,color:"white"}}>
-        <div style={{fontSize:12,fontWeight:800}}>{sd.exam}</div>
+        <div style={{fontSize:12,fontWeight:800}}>{sd.exam || ("Class " + klass + " · " + subject)}</div>
       </Card>
       {sections.length>1&&(
         <div style={{display:"flex",gap:6,overflowX:"auto"}}>
@@ -3657,10 +3382,10 @@ Always end with one encouraging line.`,
             boxShadow:"0 2px 8px rgba(0,0,0,0.06)",border:`1.5px solid ${sd.light}`}}>
           <div style={{display:"flex",alignItems:"flex-start",gap:12}}>
             <div style={{width:34,height:34,borderRadius:8,background:sd.light,display:"flex",
-              alignItems:"center",justifyContent:"center",fontSize:13,fontWeight:800,color:sd.color,flexShrink:0}}>{i+1}</div>
+              alignItems:"center",justifyContent:"center",fontSize:13,fontWeight:800,color:sd.color,flexShrink:0}}>{ch.no}</div>
             <div style={{flex:1}}>
               <div style={{fontSize:14,fontWeight:800,color:"#1e293b"}}>{ch.title}</div>
-              <div style={{fontSize:11,color:"#94a3b8",marginTop:4,lineHeight:1.5}}>{ch.topics.slice(0,3).join(" · ")}{ch.topics.length>3?"...":""}</div>
+              <div style={{fontSize:11,color:"#94a3b8",marginTop:4,lineHeight:1.5}}>{[ch.translit, ch.topics.slice(0,3).join(" · ")].filter(Boolean).join(" · ")}</div>
             </div>
             <div style={{fontSize:18,color:"#94a3b8"}}>›</div>
           </div>
@@ -3682,20 +3407,22 @@ Always end with one encouraging line.`,
         <div style={{fontSize:14,fontWeight:800,color:"#1e293b",flex:1,fontFamily:font,lineHeight:1.3}}>{chapter.title}</div>
       </div>
 
-      {/* Topics chips */}
-      <Card style={{background:sd.light,border:`1.5px solid ${sd.color}33`}}>
-        <div style={{fontSize:10,fontWeight:800,color:sd.color,marginBottom:8,textTransform:"uppercase",letterSpacing:1}}>Topics</div>
-        <div style={{display:"flex",gap:6,flexWrap:"wrap"}}>
-          {chapter.topics.map(t=>(
-            <span key={t} style={{background:"white",color:sd.color,fontSize:11,fontWeight:700,
-              padding:"4px 10px",borderRadius:20,border:`1px solid ${sd.color}44`}}>{t}</span>
-          ))}
-        </div>
-      </Card>
+      {/* Readings / parts of this chapter */}
+      {chapter.topics.length>0 && (
+        <Card style={{background:sd.light,border:`1.5px solid ${sd.color}33`}}>
+          <div style={{fontSize:10,fontWeight:800,color:sd.color,marginBottom:8,textTransform:"uppercase",letterSpacing:1}}>In this unit</div>
+          <div style={{display:"flex",gap:6,flexWrap:"wrap"}}>
+            {chapter.parts.map(pt=>(
+              <span key={pt.part+pt.title} style={{background:"white",color:sd.color,fontSize:11,fontWeight:700,
+                padding:"4px 10px",borderRadius:20,border:`1px solid ${sd.color}44`}}>{pt.part ? pt.part + ": " : ""}{pt.title}</span>
+            ))}
+          </div>
+        </Card>
+      )}
 
       {/* Tab switcher */}
       <div style={{display:"flex",gap:6}}>
-        {[["notes","📝 Notes"],["videos","🎥 Videos"],["quiz","✏️ Quiz"]].map(([t,l])=>(
+        {[["notes","📖 Chapter"],["videos","🎥 Videos"]].map(([t,l])=>(
           <button key={t} onClick={()=>{setTab(t);if(t==="quiz")resetQuiz();}}
             style={{flex:1,padding:"10px 0",borderRadius:12,border:"none",cursor:"pointer",
               background:tab===t?sd.color:"#f1f5f9",color:tab===t?"white":"#64748b",
@@ -3707,8 +3434,10 @@ Always end with one encouraging line.`,
       {tab==="notes"&&(
         <div style={{display:"flex",flexDirection:"column",gap:12}}>
           <Card style={{background:sd.light,border:`1.5px solid ${sd.color}33`}}>
-            <div style={{fontSize:14,fontWeight:800,color:sd.color,marginBottom:12}}>📝 Study Notes</div>
-            <div style={{fontSize:13,color:"#334155",lineHeight:1.8,whiteSpace:"pre-wrap"}}>{chapter.notes}</div>
+            <div style={{fontSize:14,fontWeight:800,color:sd.color,marginBottom:8}}>Chapter {chapter.no} · {subject}</div>
+            {chapter.translit && <div style={{fontSize:13,color:"#334155",marginBottom:6}}>{chapter.translit}</div>}
+            {chapter.unit && <div style={{fontSize:12,color:"#64748b",marginBottom:6}}>{chapter.unit}</div>}
+            <div style={{fontSize:12,color:"#64748b",lineHeight:1.6}}>Study notes for this chapter have not been added yet. Use the videos tab or ask the AI Tutor.</div>
           </Card>
           <div onClick={()=>setAiOpen(true)} style={{background:`linear-gradient(135deg,${sd.color},${sd.color}cc)`,
             borderRadius:12,padding:"14px",textAlign:"center",cursor:"pointer",color:"white",fontWeight:800,fontSize:13,fontFamily:font}}>
@@ -3724,11 +3453,11 @@ Always end with one encouraging line.`,
             <div style={{fontSize:12,fontWeight:700,color:"#64748b"}}>🎥 Tap any card to search YouTube for this topic</div>
           </Card>
           {[
-            {label:"Telugu Medium Explanation",q:`${chapter.title} class 9 Telugu medium Telangana state board`},
-            {label:"English Medium Full Lesson",q:`${chapter.title} class 9 English medium Telangana SCERT`},
-            {label:"Concept Made Easy",q:`${chapter.title} class 9 easy explanation animated`},
-            {label:"Practice Problems & Solutions",q:`${chapter.title} class 9 solved problems exercises`},
-            {label:"Revision & Quick Summary",q:`${chapter.title} class 9 revision quick notes`},
+            {label:"Telugu Medium Explanation",q:`${chapter.title} class ${klass} Telugu medium Telangana state board`},
+            {label:"English Medium Full Lesson",q:`${chapter.title} class ${klass} English medium Telangana SCERT`},
+            {label:"Concept Made Easy",q:`${chapter.title} class ${klass} easy explanation animated`},
+            {label:"Practice Problems & Solutions",q:`${chapter.title} class ${klass} solved problems exercises`},
+            {label:"Revision & Quick Summary",q:`${chapter.title} class ${klass} revision quick notes`},
           ].map((v,i)=>(
             <a key={i} href={`https://www.youtube.com/results?search_query=${encodeURIComponent(v.q)}`}
               target="_blank" rel="noreferrer" style={{textDecoration:"none"}}>
@@ -3740,7 +3469,7 @@ Always end with one encouraging line.`,
                 </div>
                 <div style={{flex:1}}>
                   <div style={{fontSize:13,fontWeight:700,color:"#1e293b"}}>{v.label}</div>
-                  <div style={{fontSize:11,color:"#64748b",marginTop:2}}>{chapter.title} · Class 9</div>
+                  <div style={{fontSize:11,color:"#64748b",marginTop:2}}>{chapter.title} · Class {klass}</div>
                   <div style={{fontSize:10,color:"#E53E3E",fontWeight:700,marginTop:2}}>▶ Open YouTube</div>
                 </div>
               </Card>
@@ -3849,7 +3578,7 @@ function AiTutorModal({messages,input,setInput,onSend,loading,onClose}){
             display:"flex",alignItems:"center",justifyContent:"center",fontSize:20}}>🤖</div>
           <div style={{flex:1}}>
             <div style={{fontSize:14,fontWeight:800,color:"#1e293b",fontFamily:font}}>AI Tutor</div>
-            <div style={{fontSize:11,color:"#38A169",fontWeight:600}}>● Class 9 · Telangana Board · All Subjects</div>
+            <div style={{fontSize:11,color:"#38A169",fontWeight:600}}>● Telangana Board · All Subjects</div>
           </div>
           <button onClick={onClose} style={{background:"#f1f5f9",border:"none",borderRadius:20,
             width:32,height:32,cursor:"pointer",fontSize:16,fontFamily:font}}>✕</button>
@@ -3895,7 +3624,10 @@ function App() {
   const [screen, setScreen]           = useState("login");
   const [role, setRole]               = useState("Student");
   const roleRef = useRef(role);
-  const [assignment, setAssignment]   = useState(null);
+  const [assignments, setAssignments] = useState([]);   // every class-section this teacher holds
+  const [asgIdx, setAsgIdx]           = useState(0);
+  const assignment = assignments[asgIdx] || null;       // the one being worked on (null for Principal)
+  const setAssignment = (list) => { setAssignments(list || []); setAsgIdx(0); };
   const [activeTab, setActiveTab]     = useState("home");
   const [students, setStudents]       = useState(INITIAL_STUDENTS);
   const [housePoints, setHousePoints] = useState(INITIAL_HOUSE_POINTS);
@@ -3911,17 +3643,16 @@ function App() {
       const { data: roleRaw, error: roleErr } = await db.rpc('get_user_role');
       if (roleErr) return null;
       if (!roleRaw) return null;
-      let assignment = null;
+      let assignment = [];
       if (roleRaw === 'Teacher') {
         const { data: asgn, error: asgnErr } = await db
           .from('teacher_assignments')
           .select('class, section, role')
           .eq('auth_user_id', userId)
-          .eq('is_active', true)
-          .single();
+          .eq('is_active', true);
         if (asgnErr) return null;
-        if (!asgn) return null;
-        assignment = asgn;
+        assignment = normaliseAssignments(asgn);
+        if (assignment.length === 0) return null;
       }
       return { role: roleRaw, assignment };
     }
@@ -4047,7 +3778,8 @@ function App() {
       return <AdminPanel students={students} setStudents={setStudents}
         housePoints={housePoints} setHousePoints={setHousePoints}
         events={events} setEvents={setEvents}
-        assignment={assignment} />;
+        assignment={assignment} assignments={assignments} asgIdx={asgIdx}
+        onPickAssignment={setAsgIdx} role={role} />;
     }
   };
 
