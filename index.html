@@ -2989,6 +2989,32 @@ async function sakhaFlush(plugin, sessionId) {
   }
   return left;
 }
+// "Add a topic" picker: the teacher chooses a chapter first, then sees only that chapter's
+// topics. The chapter Sakha matched is offered first.
+function sakhaChapterKey(t) { return t.subject + "|" + t.chapter_no; }
+function sakhaDetectedChapters(review) {
+  const topics = (review && review.topics) || [];
+  const keys = [];
+  ((review && review.proposed) || []).forEach(p=>{
+    const t = topics.find(x=>x.sub_concept_id===p.sub_concept_id);
+    if (t && keys.indexOf(sakhaChapterKey(t)) < 0) keys.push(sakhaChapterKey(t));
+  });
+  return keys;
+}
+function sakhaChapterOptions(review) {
+  const topics = (review && review.topics) || [];
+  const manySubjects = topics.some(t=>t.subject !== (topics[0] && topics[0].subject));
+  const detected = sakhaDetectedChapters(review);
+  const seen = {}, list = [];
+  topics.forEach(t=>{
+    const k = sakhaChapterKey(t);
+    if (seen[k]) return;
+    seen[k] = true;
+    list.push({ value:k, hit:detected.indexOf(k) >= 0,
+      label:(manySubjects ? t.subject + " · " : "") + "Ch " + t.chapter_no + " · " + t.chapter_name });
+  });
+  return list.filter(c=>c.hit).concat(list.filter(c=>!c.hit));
+}
 async function sakhaSendForProcessing(sessionId) {
   try {
     const res = await db.functions.invoke("sakha-process", { body:{ session_id:sessionId } });
@@ -3222,7 +3248,7 @@ function SakhaTab({ assignment, role, showToast }) {
       if (rev.error) { console.error("[sakha review]", rev.error); return fail(dbErrText(rev.error)); }
       const verdicts = {};
       (rev.data.proposed||[]).forEach(p=>{ if (p.verdict !== "pending") verdicts[p.id] = p.verdict === "covered"; });
-      setOpen({ session:s, review:rev.data, verdicts, added:[], addPick:"", transcript:(tr && tr.data) || null, showText:false, audioUrl:"", audioErr:"" });
+      setOpen({ session:s, review:rev.data, verdicts, added:[], addPick:"", addChapter:(sakhaDetectedChapters(rev.data)[0] || ""), transcript:(tr && tr.data) || null, showText:false, audioUrl:"", audioErr:"" });
       setBusy("");
     } catch(e) { console.error("[sakha open]", e); fail("Could not open the recording."); }
   };
@@ -3306,7 +3332,9 @@ function SakhaTab({ assignment, role, showToast }) {
     const s = open.session;
     const proposed = open.review.proposed || [];
     const canReview = s.is_mine && s.status === "needs_review";
+    const chapterOpts = sakhaChapterOptions(open.review);
     const addable = (open.review.topics||[]).filter(t=>
+      sakhaChapterKey(t) === open.addChapter &&
       !proposed.some(p=>p.sub_concept_id===t.sub_concept_id) && open.added.indexOf(t.sub_concept_id) < 0);
     const topicName = (id) => { const t = (open.review.topics||[]).find(x=>x.sub_concept_id===id); return t ? "Ch " + t.chapter_no + " · " + t.topic : id; };
     return (
@@ -3361,9 +3389,17 @@ function SakhaTab({ assignment, role, showToast }) {
           </div>
           {canReview && (
             <div style={{ display:"flex", flexDirection:"column", gap:8, marginTop:12 }}>
-              <Sel label="Add a topic Sakha missed" value={open.addPick}
-                onChange={e=>{ const id = e.target.value; if (id) setOpen(o=>({ ...o, added:o.added.concat([id]), addPick:"" })); }}
-                options={[{ value:"", label:"Choose a topic…" }].concat(addable.map(t=>({ value:t.sub_concept_id, label:"Ch " + t.chapter_no + " · " + t.topic })))} />
+              <div style={{ fontSize:12, fontWeight:800, color:"#1e293b" }}>Add a topic Sakha missed</div>
+              <Sel label="Chapter" value={open.addChapter}
+                onChange={e=>{ const k = e.target.value; setOpen(o=>({ ...o, addChapter:k, addPick:"" })); }}
+                options={[{ value:"", label:"Choose a chapter…" }].concat(chapterOpts.map(c=>({ value:c.value, label:c.label })))} />
+              {open.addChapter && (addable.length > 0 ? (
+                <Sel label="Topic in this chapter" value={open.addPick}
+                  onChange={e=>{ const id = e.target.value; if (id) setOpen(o=>({ ...o, added:o.added.concat([id]), addPick:"" })); }}
+                  options={[{ value:"", label:"Choose a topic…" }].concat(addable.map(t=>({ value:t.sub_concept_id, label:t.topic })))} />
+              ) : (
+                <div style={{ fontSize:12, color:"#64748b" }}>Every topic in this chapter is already listed above.</div>
+              ))}
               {err && note(err, "bad")}
               <Btn onClick={confirmReview}>{busy || "Confirm this period"}</Btn>
             </div>
