@@ -33,6 +33,8 @@ GTM constraint: Telugu AI tutor content tied to SCERT syllabus. School product i
 
 - **Stage 7 (2026-12-02)**: Syllabus is database-driven. The hardcoded Class 9 `SYLLABUS` object (which was not the SCERT Telangana syllabus) and the sample quiz questions are removed. Study tab reads `db.rpc('get_syllabus')` for the student's class. New teacher **Syllabus** tab raises change requests (`submit_syllabus_change`); the principal approves in AgentEdge Unified. Teacher sign-in no longer uses `.single()` on `teacher_assignments`: a teacher with several class-sections gets a class picker in the Admin panel. `AdminPanel` receives the real `role` instead of inferring it from `assignment`.
 
+- **Stage 8 (2026-12-02, branch `stage-8-sakha`, NOT merged)**: Sakha inside Pathshala. Teacher **Sakha** tab records a period, uploads it and confirms the topics covered; the principal keeps the consent register and can open every recording. Recording needs the Android app in `mobile/` (Capacitor shell + native `SakhaRecorder` plugin: foreground service, 16 kHz mono AAC/ADTS in one-minute files). In a browser the tab offers a single-file test upload instead. Processing is the Supabase Edge Function `sakha-process` (source in `supabase/functions/sakha-process/`): audio + the class topic list go to Gemini, which returns a transcript and proposed topics; the teacher's yes/no is the record. Needs the Edge Function secret `GEMINI_API_KEY`. **Not yet run on a real phone or against the real Gemini API.**
+
 ### Still on mock data
 - ClassOverview / Performance / Insights tabs (teacher view)
 - Parent dashboard (all tabs)
@@ -218,6 +220,10 @@ All migrations live in `sql/` in this repo. **Several migrations (M016, M017, M0
 | 035 | `035_student_change_requests.sql` | 2026-12-01 | Admin raises add / edit / remove student requests; principal approves. `admin_team` loses direct write on `student_profiles` (SELECT only). Functions superseded by 037. | — |
 | 036 | `036_syllabus_change_requests.sql` | 2026-12-02 | Teacher raises syllabus change requests for own classes; principal approves. Changes land in `biz_001.syllabus_local` (this school only); the shared library is never modified. `get_syllabus()` now returns the school's effective syllabus. | — |
 | 037 | `037_student_request_new_parent_and_login_id.sql` | 2026-12-02 | Add-student request can carry a new parent; approved new students get a login ID in the existing format (initials + admission number). | — |
+| 038 | `038_seed_class9_sub_concepts.sql` | 2026-12-02 | 672 Class 9 topics (sub-concepts) drafted from general syllabus knowledge, all `unverified`; adds `verification_status` to `ae_curriculum.sub_concepts`. Telugu/Hindi are a lesson-structure template only. | — |
+| 039 | `039_sakha_sessions.sql` | 2026-12-02 | Sakha tables (`sakha_consents`, `sakha_sessions`, `sakha_transcripts`, `sakha_coverage`, `sakha_questions`), consent gate, start/finish/discard/confirm functions, private `sakha-audio` bucket. | — |
+| 040 | `040_sakha_family_playback.sql` | 2026-12-02 | Parents and students can play confirmed recordings of their own class-section (audio only). | — |
+| 041 | `041_sakha_processing_and_screens.sql` | 2026-12-02 | Screen RPCs (`sakha_my_subjects`, `sakha_my_sessions`, `sakha_session_review`, `sakha_consent_register`) and service-role-only processing RPCs (`sakha_begin_processing`, `sakha_store_result`, `sakha_fail_processing`). | — |
 
 ## Open Backlog
 

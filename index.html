@@ -2902,6 +2902,631 @@ function SyllabusTab({ assignment, role, showToast }) {
   );
 }
 
+// ─── Sakha — Stage 8: record a period, upload it, confirm what was covered ─────
+// Recording itself happens in the Pathshala Android app (native recorder plugin).
+// In a browser this tab still shows recordings, reviews and, for testing, lets a
+// teacher upload one audio file in place of a live recording.
+
+const SAKHA_BUCKET = "sakha-audio";
+const SAKHA_STATUS = {
+  recording:    { label:"Recording",            color:"#C53030", bg:"#FFF5F5" },
+  uploaded:     { label:"Uploaded",             color:"#2B6CB0", bg:"#EBF8FF" },
+  processing:   { label:"Sakha is listening…",  color:"#B7791F", bg:"#FFFBEB" },
+  needs_review: { label:"Needs your review",    color:"#6B46C1", bg:"#FAF5FF" },
+  confirmed:    { label:"Confirmed",            color:"#2F855A", bg:"#F0FFF4" },
+  failed:       { label:"Could not process",    color:"#C53030", bg:"#FFF5F5" },
+  discarded:    { label:"Discarded",            color:"#64748b", bg:"#f1f5f9" },
+};
+
+// The Android app's recorder. The page is plain HTML (no Capacitor JS library), so when
+// the bridge has not built a plugin object we call the native side directly.
+const SAKHA_NATIVE_METHODS = ["ensurePermission","start","stop","getState","getMeta","listChunks","readChunk","deleteChunk","clearSession"];
+let sakhaPluginCache = null;
+function sakhaPlugin() {
+  try {
+    const cap = window.Capacitor;
+    if (!cap || !cap.isNativePlatform || !cap.isNativePlatform()) return null;
+    if (cap.Plugins && cap.Plugins.SakhaRecorder) return cap.Plugins.SakhaRecorder;
+    if (!cap.nativePromise) return null;
+    if (!sakhaPluginCache) {
+      sakhaPluginCache = {};
+      SAKHA_NATIVE_METHODS.forEach(m=>{ sakhaPluginCache[m] = (args)=>cap.nativePromise("SakhaRecorder", m, args || {}); });
+    }
+    return sakhaPluginCache;
+  } catch(e) { console.error("[sakha plugin]", e); }
+  return null;
+}
+function sakhaFmtDur(sec) {
+  const s = Math.max(0, Math.floor(Number(sec)||0));
+  const m = Math.floor(s/60), r = s%60;
+  return m + ":" + (r<10 ? "0" : "") + r;
+}
+function sakhaFmtWhen(iso) {
+  try {
+    return new Date(iso).toLocaleString("en-IN", { day:"numeric", month:"short", hour:"numeric", minute:"2-digit" });
+  } catch(e) { return String(iso||""); }
+}
+function sakhaB64ToBytes(b64) {
+  const bin = atob(b64);
+  const out = new Uint8Array(bin.length);
+  for (let i=0; i<bin.length; i++) out[i] = bin.charCodeAt(i);
+  return out;
+}
+// Upload progress survives an app restart: how many chunks and bytes reached the server.
+function sakhaTally(sessionId) {
+  try { return JSON.parse(localStorage.getItem("sakha_up_" + sessionId) || "null") || { chunks:0, bytes:0 }; }
+  catch(e) { return { chunks:0, bytes:0 }; }
+}
+function sakhaSetTally(sessionId, t) {
+  try { localStorage.setItem("sakha_up_" + sessionId, JSON.stringify(t)); } catch(e) { console.error("[sakha tally]", e); }
+}
+function sakhaClearTally(sessionId) {
+  try { localStorage.removeItem("sakha_up_" + sessionId); } catch(e) { console.error("[sakha tally]", e); }
+}
+async function sakhaUploadOne(sessionId, name, blob, contentType) {
+  const res = await db.storage.from(SAKHA_BUCKET).upload(sessionId + "/" + name, blob, { contentType, upsert:false });
+  if (!res.error) return true;
+  const msg = String(res.error.message||"");
+  // Already on the server from an earlier try: count it as done.
+  if (String(res.error.statusCode||"") === "409" || /exists|duplicate/i.test(msg)) return true;
+  console.error("[sakha upload]", name, res.error);
+  return false;
+}
+// Sends every finished chunk the phone is still holding. Returns how many are left.
+async function sakhaFlush(plugin, sessionId) {
+  const listed = await plugin.listChunks({ sessionId });
+  const chunks = (listed && listed.chunks) || [];
+  let left = chunks.length;
+  for (const c of chunks) {
+    const got = await plugin.readChunk({ sessionId, name:c.name });
+    const bytes = sakhaB64ToBytes(got.data);
+    const ok = await sakhaUploadOne(sessionId, c.name, new Blob([bytes], { type:"audio/aac" }), "audio/aac");
+    if (!ok) break;
+    const t = sakhaTally(sessionId);
+    sakhaSetTally(sessionId, { chunks:t.chunks+1, bytes:t.bytes+bytes.length });
+    await plugin.deleteChunk({ sessionId, name:c.name });
+    left -= 1;
+  }
+  return left;
+}
+async function sakhaSendForProcessing(sessionId) {
+  try {
+    const res = await db.functions.invoke("sakha-process", { body:{ session_id:sessionId } });
+    if (!res.error) return "";
+    let msg = res.error.message || "Could not start processing.";
+    try {
+      const ctx = res.error.context;
+      if (ctx && ctx.json) { const j = await ctx.json(); if (j && j.error) msg = j.error; }
+    } catch(e) { console.error("[sakha process body]", e); }
+    return msg;
+  } catch(e) { console.error("[sakha process]", e); return "Could not reach the server. Try again."; }
+}
+
+function SakhaTab({ assignment, role, showToast }) {
+  const isTeacher   = role === "Teacher";
+  const isPrincipal = role === "Principal";
+  const plugin      = sakhaPlugin();
+
+  const [sessions, setSessions] = useState(null);
+  const [subjects, setSubjects] = useState([]);
+  const [subjectId, setSubjectId] = useState("");
+  const [consent, setConsent]   = useState(null);     // null = loading, false = none, object = on file
+  const [register, setRegister] = useState([]);
+  const [loadErr, setLoadErr]   = useState("");
+  const [busy, setBusy]         = useState("");
+  const [err, setErr]           = useState("");
+  const [tick, setTick]         = useState(0);
+  const [live, setLive]         = useState(null);     // { sessionId, startedAt, pending, uploaded }
+  const [open, setOpen]         = useState(null);     // { session, review, verdicts, added, transcript, audioUrl }
+  const [consentForm, setConsentForm] = useState(null);
+  const fileRef = useRef(null);
+  const liveRef = useRef(null);
+  liveRef.current = live;
+
+  const klass   = assignment ? String(assignment.class) : "";
+  const section = assignment ? String(assignment.section) : "";
+
+  // Lists: recordings, this teacher's subjects for the class, consent state.
+  useEffect(()=>{
+    let alive = true;
+    (async ()=>{
+      try {
+        const calls = [db.rpc("sakha_my_sessions")];
+        if (isTeacher && klass) {
+          calls.push(db.rpc("sakha_my_subjects", { p_class:klass, p_section:section }));
+          calls.push(db.from("sakha_consents").select("id, consent_version, signed_on").is("revoked_at", null).limit(1));
+        }
+        if (isPrincipal) calls.push(db.rpc("sakha_consent_register"));
+        const out = await Promise.all(calls);
+        if (!alive) return;
+        const bad = out.find(o=>o.error);
+        if (bad) { console.error("[sakha load]", bad.error); setLoadErr(dbErrText(bad.error)); return; }
+        setLoadErr("");
+        setSessions(out[0].data || []);
+        if (isTeacher && klass) {
+          const subs = out[1].data || [];
+          setSubjects(subs);
+          setSubjectId(prev => subs.some(s=>s.subject_id===prev) ? prev : (subs[0] ? subs[0].subject_id : ""));
+          setConsent((out[2].data && out[2].data[0]) || false);
+        }
+        if (isPrincipal) setRegister(out[out.length-1].data || []);
+      } catch(e) { console.error("[sakha load]", e); if (alive) setLoadErr("Could not load Sakha. Check your connection."); }
+    })();
+    return ()=>{ alive = false; };
+  }, [klass, section, role, tick]);
+
+  // While Sakha is working on a recording, refresh the list every few seconds.
+  useEffect(()=>{
+    if (!sessions || !sessions.some(s=>s.status==="processing")) return;
+    const t = setTimeout(()=>setTick(x=>x+1), 8000);
+    return ()=>clearTimeout(t);
+  }, [sessions]);
+
+  // If the app was closed mid-recording, pick the recording back up.
+  useEffect(()=>{
+    if (!plugin || !sessions || live) return;
+    const mine = sessions.find(s=>s.is_mine && s.status==="recording");
+    if (!mine) return;
+    (async ()=>{
+      try {
+        const st = await plugin.getState();
+        if (st && st.recording && st.sessionId === mine.id) {
+          setLive({ sessionId:mine.id, startedAt:Number(st.startedAt)||Date.now(), pending:0, uploaded:sakhaTally(mine.id).chunks });
+        }
+      } catch(e) { console.error("[sakha resume]", e); }
+    })();
+  }, [sessions]);
+
+  // During a recording: upload finished chunks and keep the clock moving.
+  useEffect(()=>{
+    if (!live || !plugin) return;
+    let stop = false;
+    const loop = async ()=>{
+      if (stop) return;
+      try {
+        const left = await sakhaFlush(plugin, live.sessionId);
+        if (!stop) setLive(l => l ? { ...l, pending:left, uploaded:sakhaTally(l.sessionId).chunks, now:Date.now() } : l);
+      } catch(e) { console.error("[sakha upload loop]", e); }
+      if (!stop) setTimeout(loop, 5000);
+    };
+    loop();
+    return ()=>{ stop = true; };
+  }, [live && live.sessionId]);
+
+  const fail = (msg) => { setBusy(""); setErr(msg); };
+
+  const startRecording = async ()=>{
+    if (!plugin || busy) return;
+    setErr(""); setBusy("Starting…");
+    try {
+      const perm = await plugin.ensurePermission();
+      if (!perm || !perm.granted) return fail("Allow the microphone for Pathshala in your phone settings, then try again.");
+      const started = await db.rpc("sakha_start_session", {
+        p_class:klass, p_section:section, p_subject_id:subjectId,
+        p_device:{ platform:"android", agent:String(navigator.userAgent||"").slice(0,200) },
+      });
+      if (started.error) { console.error("[sakha start]", started.error); return fail(dbErrText(started.error)); }
+      const sessionId = started.data;
+      try {
+        await plugin.start({ sessionId });
+      } catch(e) {
+        console.error("[sakha native start]", e);
+        await db.rpc("sakha_discard_session", { p_session_id:sessionId, p_reason:"Recorder did not start" });
+        return fail("The recorder did not start: " + (e && e.message ? e.message : "unknown error"));
+      }
+      sakhaSetTally(sessionId, { chunks:0, bytes:0 });
+      setLive({ sessionId, startedAt:Date.now(), pending:0, uploaded:0 });
+      setBusy(""); setTick(x=>x+1);
+    } catch(e) { console.error("[sakha start]", e); fail("Could not start. Check your connection."); }
+  };
+
+  // Stop, send what is left, close the recording, hand it to Sakha.
+  const finishRecording = async (sessionId, alreadyStopped)=>{
+    if (!plugin || busy) return;
+    setErr(""); setBusy("Stopping…");
+    try {
+      let meta = null;
+      if (!alreadyStopped) {
+        try { meta = await plugin.stop(); } catch(e) { console.error("[sakha stop]", e); }
+      }
+      if (!meta) meta = await plugin.getMeta({ sessionId });
+      setBusy("Uploading the last part…");
+      let left = 1, tries = 0;
+      while (left > 0 && tries < 4) { left = await sakhaFlush(plugin, sessionId); tries += 1; }
+      if (left > 0) {
+        setLive(null);
+        return fail("Some audio is still on this phone. Connect to Wi-Fi and tap Finish upload.");
+      }
+      const t = sakhaTally(sessionId);
+      if (t.chunks < 1) {
+        await db.rpc("sakha_discard_session", { p_session_id:sessionId, p_reason:"Nothing was recorded" });
+        sakhaClearTally(sessionId); setLive(null); setTick(x=>x+1);
+        return fail("Nothing was recorded, so this recording was discarded.");
+      }
+      const done = await db.rpc("sakha_finish_session", {
+        p_session_id:sessionId,
+        p_duration_seconds:Math.round(Number(meta && meta.durationSeconds)||0),
+        p_audio_chunks:t.chunks, p_audio_bytes:t.bytes,
+        p_interruptions:(meta && meta.interruptions) || [],
+      });
+      if (done.error) { console.error("[sakha finish]", done.error); return fail(dbErrText(done.error)); }
+      try { await plugin.clearSession({ sessionId }); } catch(e) { console.error("[sakha clear]", e); }
+      sakhaClearTally(sessionId); setLive(null);
+      setBusy("Sending to Sakha…");
+      const why = await sakhaSendForProcessing(sessionId);
+      setBusy(""); setTick(x=>x+1);
+      if (why) setErr(why); else showToast("Uploaded. Sakha is listening.");
+    } catch(e) { console.error("[sakha finish]", e); fail("Could not finish. Your audio is safe on this phone. Try again."); }
+  };
+
+  // Browser-only test path: one audio file stands in for a live recording.
+  const uploadTestFile = async (file)=>{
+    if (!file || busy) return;
+    setErr(""); setBusy("Uploading the file…");
+    try {
+      const ext = (String(file.name||"").split(".").pop() || "").toLowerCase();
+      if (["aac","mp3","wav","ogg","flac","m4a","mp4"].indexOf(ext) < 0) return fail("Use an mp3, m4a, aac, wav, ogg or flac file.");
+      if (file.size > 14*1024*1024) return fail("That file is over 14 MB. Use a shorter clip.");
+      const started = await db.rpc("sakha_start_session", {
+        p_class:klass, p_section:section, p_subject_id:subjectId, p_device:{ platform:"web-test-upload" },
+      });
+      if (started.error) { console.error("[sakha start]", started.error); return fail(dbErrText(started.error)); }
+      const sessionId = started.data;
+      const ok = await sakhaUploadOne(sessionId, "audio." + ext, file, file.type || "application/octet-stream");
+      if (!ok) {
+        await db.rpc("sakha_discard_session", { p_session_id:sessionId, p_reason:"Test upload failed" });
+        setTick(x=>x+1); return fail("The upload failed. Try again.");
+      }
+      const done = await db.rpc("sakha_finish_session", {
+        p_session_id:sessionId, p_duration_seconds:0, p_audio_chunks:1, p_audio_bytes:file.size, p_interruptions:[],
+      });
+      if (done.error) { console.error("[sakha finish]", done.error); return fail(dbErrText(done.error)); }
+      setBusy("Sending to Sakha…");
+      const why = await sakhaSendForProcessing(sessionId);
+      setBusy(""); setTick(x=>x+1);
+      if (why) setErr(why); else showToast("Uploaded. Sakha is listening.");
+    } catch(e) { console.error("[sakha test upload]", e); fail("Could not upload. Check your connection."); }
+  };
+
+  const retryProcessing = async (s)=>{
+    if (busy) return;
+    setErr(""); setBusy("Sending to Sakha…");
+    const why = await sakhaSendForProcessing(s.id);
+    setBusy(""); setTick(x=>x+1);
+    if (why) setErr(why); else showToast("Sakha is listening.");
+  };
+
+  const discard = async (s)=>{
+    if (busy) return;
+    if (!window.confirm("Discard this recording? It will not count as a period.")) return;
+    setErr(""); setBusy("Discarding…");
+    try {
+      if (plugin && liveRef.current && liveRef.current.sessionId === s.id) {
+        try { await plugin.stop(); } catch(e) { console.error("[sakha stop]", e); }
+        setLive(null);
+      }
+      const res = await db.rpc("sakha_discard_session", { p_session_id:s.id, p_reason:"Discarded by teacher" });
+      if (res.error) { console.error("[sakha discard]", res.error); return fail(dbErrText(res.error)); }
+      if (plugin) { try { await plugin.clearSession({ sessionId:s.id }); } catch(e) { console.error("[sakha clear]", e); } }
+      sakhaClearTally(s.id); setBusy(""); setTick(x=>x+1);
+    } catch(e) { console.error("[sakha discard]", e); fail("Could not discard. Try again."); }
+  };
+
+  const openSession = async (s)=>{
+    setErr(""); setBusy("Opening…");
+    try {
+      const [rev, tr] = await Promise.all([
+        db.rpc("sakha_session_review", { p_session_id:s.id }),
+        db.from("sakha_transcripts").select("transcript, language, provider").eq("session_id", s.id).maybeSingle(),
+      ]);
+      if (rev.error) { console.error("[sakha review]", rev.error); return fail(dbErrText(rev.error)); }
+      const verdicts = {};
+      (rev.data.proposed||[]).forEach(p=>{ if (p.verdict !== "pending") verdicts[p.id] = p.verdict === "covered"; });
+      setOpen({ session:s, review:rev.data, verdicts, added:[], addPick:"", transcript:(tr && tr.data) || null, showText:false, audioUrl:"", audioErr:"" });
+      setBusy("");
+    } catch(e) { console.error("[sakha open]", e); fail("Could not open the recording."); }
+  };
+
+  const loadAudio = async ()=>{
+    if (!open || busy) return;
+    setBusy("Loading audio…");
+    try {
+      const sid = open.session.id;
+      const listed = await db.storage.from(SAKHA_BUCKET).list(sid, { limit:1000 });
+      if (listed.error) throw listed.error;
+      const names = (listed.data||[]).map(o=>o.name).filter(Boolean)
+        .sort((a,b)=>a.localeCompare(b, "en", { numeric:true }));
+      if (!names.length) { setBusy(""); setOpen(o=>o ? { ...o, audioErr:"No audio is stored for this recording." } : o); return; }
+      const parts = [];
+      for (const n of names) {
+        const dl = await db.storage.from(SAKHA_BUCKET).download(sid + "/" + n);
+        if (dl.error) throw dl.error;
+        parts.push(dl.data);
+      }
+      const ext = (names[0].split(".").pop()||"").toLowerCase();
+      const type = ext === "aac" ? "audio/aac" : (parts[0].type || "audio/mpeg");
+      const url = URL.createObjectURL(new Blob(parts, { type }));
+      setBusy(""); setOpen(o=>o ? { ...o, audioUrl:url, audioErr:"" } : o);
+    } catch(e) {
+      console.error("[sakha audio]", e); setBusy("");
+      setOpen(o=>o ? { ...o, audioErr:"Could not load the audio." } : o);
+    }
+  };
+
+  const confirmReview = async ()=>{
+    if (!open || busy) return;
+    const proposed = open.review.proposed || [];
+    const pending = proposed.filter(p=>p.verdict === "pending");
+    if (pending.some(p=>open.verdicts[p.id] === undefined)) return setErr("Mark every topic Yes or No first.");
+    setErr(""); setBusy("Saving…");
+    try {
+      const res = await db.rpc("sakha_confirm_coverage", {
+        p_session_id:open.session.id,
+        p_verdicts:pending.map(p=>({ id:p.id, covered:!!open.verdicts[p.id] })),
+        p_added:open.added,
+      });
+      if (res.error) { console.error("[sakha confirm]", res.error); return fail(dbErrText(res.error)); }
+      setBusy(""); setOpen(null); setTick(x=>x+1);
+      showToast("Period confirmed: " + (res.data && res.data.topics_covered) + " topic(s)");
+    } catch(e) { console.error("[sakha confirm]", e); fail("Could not save. Try again."); }
+  };
+
+  const saveConsent = async ()=>{
+    if (!consentForm || busy) return;
+    setErr(""); setBusy("Saving…");
+    try {
+      const res = consentForm.withdraw
+        ? await db.rpc("revoke_sakha_consent", { p_teacher_id:consentForm.teacher_id, p_reason:consentForm.reason || null })
+        : await db.rpc("record_sakha_consent", { p_teacher_id:consentForm.teacher_id, p_consent_version:consentForm.version,
+            p_signed_on:consentForm.signed_on, p_document_ref:consentForm.ref || null });
+      if (res.error) { console.error("[sakha consent]", res.error); return fail(dbErrText(res.error)); }
+      setBusy(""); setConsentForm(null); setTick(x=>x+1);
+      showToast(consentForm.withdraw ? "Consent withdrawn" : "Consent recorded");
+    } catch(e) { console.error("[sakha consent]", e); fail("Could not save. Try again."); }
+  };
+
+  const chip = (status) => {
+    const st = SAKHA_STATUS[status] || { label:status, color:"#64748b", bg:"#f1f5f9" };
+    return <Badge text={st.label} color={st.color} bg={st.bg} />;
+  };
+  const smallBtn = (label, onClick, color) => (
+    <button onClick={onClick} disabled={!!busy}
+      style={{ padding:"7px 12px", borderRadius:10, border:"1.5px solid " + (color||"#1a1a2e"), background:"white",
+        color:color||"#1a1a2e", fontWeight:800, fontSize:12, cursor:"pointer", fontFamily:font }}>{label}</button>
+  );
+  const note = (text, tone) => (
+    <div style={{ background:tone==="bad" ? "#FFF5F5" : "#FFFBEB", border:"1px solid " + (tone==="bad" ? "#FEB2B2" : "#F6E05E"),
+      borderRadius:10, padding:"9px 12px", color:tone==="bad" ? "#C53030" : "#975A16", fontSize:12, fontWeight:600 }}>{text}</div>
+  );
+
+  if (!isTeacher && !isPrincipal) return <Card><Ttl>🎙️ Sakha</Ttl>{note("Sakha is available to teachers and the principal.")}</Card>;
+
+  // ── One recording opened: topics, transcript, audio ─────────────────────────
+  if (open) {
+    const s = open.session;
+    const proposed = open.review.proposed || [];
+    const canReview = s.is_mine && s.status === "needs_review";
+    const addable = (open.review.topics||[]).filter(t=>
+      !proposed.some(p=>p.sub_concept_id===t.sub_concept_id) && open.added.indexOf(t.sub_concept_id) < 0);
+    const topicName = (id) => { const t = (open.review.topics||[]).find(x=>x.sub_concept_id===id); return t ? "Ch " + t.chapter_no + " · " + t.topic : id; };
+    return (
+      <div style={{ display:"flex", flexDirection:"column", gap:12 }}>
+        <Card>
+          <div style={{ display:"flex", justifyContent:"space-between", alignItems:"center", marginBottom:8 }}>
+            <button onClick={()=>{ if (open.audioUrl) URL.revokeObjectURL(open.audioUrl); setOpen(null); setErr(""); }}
+              style={{ border:"none", background:"none", color:"#4338CA", fontWeight:800, fontSize:13, cursor:"pointer", fontFamily:font, padding:0 }}>← Back</button>
+            {chip(s.status)}
+          </div>
+          <div style={{ fontSize:15, fontWeight:800, color:"#1e293b" }}>{s.subject_name} · Class {s.class}-{s.section}</div>
+          <div style={{ fontSize:12, color:"#64748b", marginTop:2 }}>
+            {sakhaFmtWhen(s.started_at)}{s.duration_seconds ? " · " + sakhaFmtDur(s.duration_seconds) + " min" : ""}{isPrincipal ? " · " + s.teacher_name : ""}
+          </div>
+        </Card>
+
+        <Card>
+          <Ttl>{canReview ? "Did you cover these?" : "Topics"}</Ttl>
+          {proposed.length===0 && open.added.length===0 && (
+            <div style={{ fontSize:12, color:"#64748b" }}>{canReview ? "Sakha could not match this period to a topic. Add what you covered below." : "No topics recorded."}</div>
+          )}
+          <div style={{ display:"flex", flexDirection:"column", gap:8 }}>
+            {proposed.map(p=>{
+              const v = p.verdict === "pending" ? open.verdicts[p.id] : p.verdict === "covered";
+              return (
+                <div key={p.id} style={{ border:"1.5px solid #e2e8f0", borderRadius:12, padding:"10px 12px" }}>
+                  <div style={{ fontSize:11, color:"#64748b", fontWeight:700 }}>Chapter {p.chapter_no}: {p.chapter_name}</div>
+                  <div style={{ fontSize:13, fontWeight:700, color:"#1e293b", margin:"2px 0 8px" }}>{p.topic}</div>
+                  {canReview && p.verdict === "pending" ? (
+                    <div style={{ display:"flex", gap:8 }}>
+                      {[[true,"Yes, covered","#2F855A"],[false,"No","#C53030"]].map(([val,label,color])=>(
+                        <button key={label} onClick={()=>setOpen(o=>({ ...o, verdicts:{ ...o.verdicts, [p.id]:val } }))}
+                          style={{ flex:1, padding:"9px", borderRadius:10, border:"1.5px solid " + color, cursor:"pointer", fontFamily:font,
+                            fontWeight:800, fontSize:12, background:v===val ? color : "white", color:v===val ? "white" : color }}>{label}</button>
+                      ))}
+                    </div>
+                  ) : (
+                    <Badge text={v ? "Covered" : (p.verdict==="pending" ? "Not reviewed yet" : "Not covered")}
+                      color={v ? "#2F855A" : "#64748b"} bg={v ? "#F0FFF4" : "#f1f5f9"} />
+                  )}
+                </div>
+              );
+            })}
+            {open.added.map(id=>(
+              <div key={id} style={{ border:"1.5px solid #C6F6D5", background:"#F0FFF4", borderRadius:12, padding:"10px 12px",
+                display:"flex", justifyContent:"space-between", alignItems:"center", gap:8 }}>
+                <div style={{ fontSize:13, fontWeight:700, color:"#1e293b" }}>{topicName(id)}</div>
+                <button onClick={()=>setOpen(o=>({ ...o, added:o.added.filter(x=>x!==id) }))}
+                  style={{ border:"none", background:"none", color:"#C53030", fontWeight:800, cursor:"pointer", fontFamily:font }}>Remove</button>
+              </div>
+            ))}
+          </div>
+          {canReview && (
+            <div style={{ display:"flex", flexDirection:"column", gap:8, marginTop:12 }}>
+              <Sel label="Add a topic Sakha missed" value={open.addPick}
+                onChange={e=>{ const id = e.target.value; if (id) setOpen(o=>({ ...o, added:o.added.concat([id]), addPick:"" })); }}
+                options={[{ value:"", label:"Choose a topic…" }].concat(addable.map(t=>({ value:t.sub_concept_id, label:"Ch " + t.chapter_no + " · " + t.topic })))} />
+              {err && note(err, "bad")}
+              <Btn onClick={confirmReview}>{busy || "Confirm this period"}</Btn>
+            </div>
+          )}
+        </Card>
+
+        <Card>
+          <Ttl>Recording</Ttl>
+          {open.audioUrl
+            ? <audio controls src={open.audioUrl} style={{ width:"100%" }} />
+            : smallBtn(busy==="Loading audio…" ? "Loading…" : "▶ Play the recording", loadAudio)}
+          {open.audioErr && <div style={{ marginTop:8 }}>{note(open.audioErr, "bad")}</div>}
+          <div style={{ marginTop:12 }}>
+            {open.transcript && open.transcript.transcript
+              ? smallBtn(open.showText ? "Hide what was said" : "Show what was said", ()=>setOpen(o=>({ ...o, showText:!o.showText })))
+              : <div style={{ fontSize:12, color:"#64748b" }}>No transcript yet.</div>}
+          </div>
+          {open.showText && open.transcript && (
+            <div style={{ marginTop:10 }}>
+              {note("Written by AI from the audio. It can contain wrong words; the recording is the record.")}
+              <div style={{ marginTop:8, fontSize:12, lineHeight:1.6, color:"#1e293b", whiteSpace:"pre-wrap", maxHeight:320, overflowY:"auto",
+                background:"#f8fafc", borderRadius:10, padding:12 }}>{open.transcript.transcript}</div>
+            </div>
+          )}
+        </Card>
+      </div>
+    );
+  }
+
+  const mineOpen = (sessions||[]).find(s=>s.is_mine && s.status==="recording");
+  const canStart = isTeacher && klass && consent && subjectId && !mineOpen && !live;
+  const elapsed  = live ? Math.floor(((live.now||Date.now()) - live.startedAt)/1000) : 0;
+
+  return (
+    <div style={{ display:"flex", flexDirection:"column", gap:12 }}>
+      {loadErr && note(loadErr, "bad")}
+
+      {/* Teacher: record a period */}
+      {isTeacher && (
+        <Card>
+          <Ttl>🎙️ Sakha · Class {klass}-{section}</Ttl>
+          {consent===false && note("Recording is switched off until the principal records your signed consent form.")}
+          {consent && subjects.length===0 && note("No subject is mapped to you for this class. Ask the office to fix your subject list.")}
+
+          {live ? (
+            <div style={{ display:"flex", flexDirection:"column", gap:10 }}>
+              <div style={{ textAlign:"center", padding:"8px 0" }}>
+                <div style={{ fontSize:12, fontWeight:800, color:"#C53030" }}>● RECORDING</div>
+                <div style={{ fontSize:38, fontWeight:900, color:"#1e293b" }}>{sakhaFmtDur(elapsed)}</div>
+                <div style={{ fontSize:11, color:"#64748b" }}>{live.uploaded} part(s) sent{live.pending ? " · " + live.pending + " waiting for network" : ""}</div>
+              </div>
+              {note("You can lock the phone. Keep Do Not Disturb on so calls do not interrupt the class.")}
+              {err && note(err, "bad")}
+              <Btn onClick={()=>finishRecording(live.sessionId, false)} bg="#C53030">{busy || "■ Stop and send to Sakha"}</Btn>
+            </div>
+          ) : mineOpen ? (
+            <div style={{ display:"flex", flexDirection:"column", gap:10 }}>
+              {note("A recording from " + sakhaFmtWhen(mineOpen.started_at) + " was not finished.")}
+              {err && note(err, "bad")}
+              {plugin && <Btn onClick={()=>finishRecording(mineOpen.id, true)}>{busy || "Finish upload"}</Btn>}
+              {smallBtn("Discard it", ()=>discard(mineOpen), "#C53030")}
+            </div>
+          ) : (
+            <div style={{ display:"flex", flexDirection:"column", gap:10 }}>
+              {subjects.length>0 && (
+                <Sel label="Subject for this period" value={subjectId} onChange={e=>setSubjectId(e.target.value)}
+                  options={subjects.map(s=>({ value:s.subject_id, label:s.subject_name }))} />
+              )}
+              {err && note(err, "bad")}
+              {plugin ? (
+                canStart && <Btn onClick={startRecording} bg="#C53030">{busy || "● Start recording"}</Btn>
+              ) : (
+                <>
+                  {note("Live recording works in the Pathshala Android app. In a browser you can upload one audio file to test Sakha.")}
+                  {canStart && (
+                    <>
+                      <input ref={fileRef} type="file" accept="audio/*,.aac,.m4a,.mp3,.wav,.ogg,.flac" style={{ display:"none" }}
+                        onChange={e=>{ const f = e.target.files && e.target.files[0]; e.target.value = ""; uploadTestFile(f); }} />
+                      <Btn onClick={()=>{ if (fileRef.current) fileRef.current.click(); }}>{busy || "Upload an audio file (test)"}</Btn>
+                    </>
+                  )}
+                </>
+              )}
+            </div>
+          )}
+        </Card>
+      )}
+
+      {/* Principal: consent register */}
+      {isPrincipal && (
+        <Card>
+          <Ttl>📝 Recording consent</Ttl>
+          <div style={{ fontSize:12, color:"#64748b", marginBottom:10 }}>A teacher can record only after her signed consent form is entered here.</div>
+          {consentForm ? (
+            <div style={{ display:"flex", flexDirection:"column", gap:10 }}>
+              <div style={{ fontSize:13, fontWeight:800, color:"#1e293b" }}>{consentForm.teacher_name}</div>
+              {consentForm.withdraw ? (
+                <Inp label="Reason (optional)" value={consentForm.reason} onChange={e=>setConsentForm(f=>({ ...f, reason:e.target.value }))} />
+              ) : (
+                <>
+                  <Inp label="Consent form version" value={consentForm.version} onChange={e=>setConsentForm(f=>({ ...f, version:e.target.value }))} />
+                  <Inp label="Date signed" type="date" value={consentForm.signed_on} onChange={e=>setConsentForm(f=>({ ...f, signed_on:e.target.value }))} />
+                  <Inp label="Where the signed form is kept (optional)" value={consentForm.ref} onChange={e=>setConsentForm(f=>({ ...f, ref:e.target.value }))} />
+                </>
+              )}
+              {err && note(err, "bad")}
+              <Btn onClick={saveConsent} bg={consentForm.withdraw ? "#C53030" : "#1a1a2e"}>{busy || (consentForm.withdraw ? "Withdraw consent" : "Record consent")}</Btn>
+              {smallBtn("Cancel", ()=>{ setConsentForm(null); setErr(""); })}
+            </div>
+          ) : (
+            <div style={{ display:"flex", flexDirection:"column", gap:6, maxHeight:340, overflowY:"auto" }}>
+              {register.map(t=>(
+                <div key={t.teacher_id} style={{ display:"flex", justifyContent:"space-between", alignItems:"center", gap:8,
+                  padding:"8px 10px", border:"1.5px solid #e2e8f0", borderRadius:10 }}>
+                  <div style={{ minWidth:0 }}>
+                    <div style={{ fontSize:13, fontWeight:700, color:"#1e293b" }}>{t.teacher_name}</div>
+                    <div style={{ fontSize:10, color:"#64748b", overflow:"hidden", textOverflow:"ellipsis", whiteSpace:"nowrap" }}>
+                      {t.consent_id ? "Signed " + t.signed_on + " · " + t.consent_version : t.classes}
+                    </div>
+                  </div>
+                  {t.consent_id
+                    ? smallBtn("Withdraw", ()=>setConsentForm({ withdraw:true, teacher_id:t.teacher_id, teacher_name:t.teacher_name, reason:"" }), "#C53030")
+                    : smallBtn("Record", ()=>setConsentForm({ teacher_id:t.teacher_id, teacher_name:t.teacher_name, version:"v1",
+                        signed_on:new Date().toISOString().slice(0,10), ref:"" }))}
+                </div>
+              ))}
+            </div>
+          )}
+        </Card>
+      )}
+
+      {/* Recordings */}
+      <Card>
+        <Ttl>{isPrincipal ? "All recordings" : "My recordings"}</Ttl>
+        {sessions===null && !loadErr && <div style={{ fontSize:12, color:"#64748b" }}>Loading…</div>}
+        {sessions && sessions.length===0 && <div style={{ fontSize:12, color:"#64748b" }}>No recordings yet.</div>}
+        {!open && !live && !mineOpen && err && isPrincipal && !consentForm && note(err, "bad")}
+        <div style={{ display:"flex", flexDirection:"column", gap:8 }}>
+          {(sessions||[]).filter(s=>s.status!=="recording").map(s=>(
+            <div key={s.id} style={{ border:"1.5px solid #e2e8f0", borderRadius:12, padding:"10px 12px" }}>
+              <div style={{ display:"flex", justifyContent:"space-between", alignItems:"center", gap:8 }}>
+                <div style={{ fontSize:13, fontWeight:800, color:"#1e293b" }}>{s.subject_name} · {s.class}-{s.section}</div>
+                {chip(s.status)}
+              </div>
+              <div style={{ fontSize:11, color:"#64748b", margin:"2px 0 8px" }}>
+                {sakhaFmtWhen(s.started_at)}{s.duration_seconds ? " · " + sakhaFmtDur(s.duration_seconds) + " min" : ""}
+                {isPrincipal ? " · " + s.teacher_name : ""}{s.status==="confirmed" ? " · " + s.topics_covered + " topic(s)" : ""}
+              </div>
+              {s.status==="failed" && s.failure_reason && <div style={{ marginBottom:8 }}>{note(s.failure_reason, "bad")}</div>}
+              <div style={{ display:"flex", gap:8, flexWrap:"wrap" }}>
+                {(s.status==="needs_review" || s.status==="confirmed") && smallBtn(s.status==="needs_review" && s.is_mine ? "Review" : "Open", ()=>openSession(s))}
+                {s.is_mine && (s.status==="failed" || s.status==="uploaded") && smallBtn("Send to Sakha again", ()=>retryProcessing(s))}
+                {isPrincipal && !s.is_mine && (s.status==="failed" || s.status==="uploaded" || s.status==="processing") && smallBtn("Open", ()=>openSession(s))}
+                {s.is_mine && (s.status==="failed" || s.status==="uploaded" || s.status==="needs_review") && smallBtn("Discard", ()=>discard(s), "#C53030")}
+              </div>
+            </div>
+          ))}
+        </div>
+      </Card>
+    </div>
+  );
+}
+
 function AdminPanel({ students, setStudents, housePoints, setHousePoints, events, setEvents, assignment, assignments=[], asgIdx=0, onPickAssignment, role }) {
   const [tab, setTab]     = useState("marks");
   const [toast, setToast] = useState("");
@@ -2959,6 +3584,7 @@ function AdminPanel({ students, setStudents, housePoints, setHousePoints, events
     {id:"attend", icon:"📅", label:"Attend."},
     {id:"homework", icon:"📚", label:"Homework"},
     {id:"syllabus", icon:"📘", label:"Syllabus"},
+    {id:"sakha",  icon:"🎙️", label:"Sakha"},
     {id:"house",  icon:"🏆", label:"House Pts"},
     {id:"spts",   icon:"⭐", label:"Stu. Pts"},
     {id:"events", icon:"🎯", label:"Events"},
@@ -3053,6 +3679,11 @@ function AdminPanel({ students, setStudents, housePoints, setHousePoints, events
       {/* SYLLABUS — Stage 7: database syllabus + change requests */}
       {tab==="syllabus" && (
         <SyllabusTab assignment={assignment} role={role} showToast={showToast} />
+      )}
+
+      {/* SAKHA — Stage 8: record a period, confirm what was covered */}
+      {tab==="sakha" && (
+        <SakhaTab assignment={assignment} role={role} showToast={showToast} />
       )}
 
       {/* HOUSE POINTS */}
