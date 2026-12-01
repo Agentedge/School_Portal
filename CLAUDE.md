@@ -31,6 +31,8 @@ GTM constraint: Telugu AI tutor content tied to SCERT syllabus. School product i
 - **Stage 5**: MarksTab live-wired to `biz_001.marks`. Three-branch UX (fresh / silent-load / make-up). Merged via PR #2 (commit `b883c74`).
 - **Stage 6**: HomeworkTab live-wired to `biz_001.homework` + `biz_001.homework_submissions`. View, grade, and create. M024 auto-cascade trigger validated end-to-end via UI insert. Merged via PR #3 (commit `c2b81ad`). **Production verification still PENDING at time of writing.**
 
+- **Stage 7 (2026-12-02)**: Syllabus is database-driven. The hardcoded Class 9 `SYLLABUS` object (which was not the SCERT Telangana syllabus) and the sample quiz questions are removed. Study tab reads `db.rpc('get_syllabus')` for the student's class. New teacher **Syllabus** tab raises change requests (`submit_syllabus_change`); the principal approves in AgentEdge Unified. Teacher sign-in no longer uses `.single()` on `teacher_assignments`: a teacher with several class-sections gets a class picker in the Admin panel. `AdminPanel` receives the real `role` instead of inferring it from `assignment`.
+
 ### Still on mock data
 - ClassOverview / Performance / Insights tabs (teacher view)
 - Parent dashboard (all tabs)
@@ -209,6 +211,13 @@ All migrations live in `sql/` in this repo. **Several migrations (M016, M017, M0
 | 022 | `022_seed_student_data.sql` | 2026-05-16 | Seed 8 Class 9A students (STU001–STU008) | — |
 | 023 | `023_backfill_not_submitted.sql` | 2026-05-16 | Backfill `homework_submissions` with 'Not Submitted' rows for existing homework | — |
 | 024 | `024_homework_submission_autocreate_trigger.sql` | 2026-05-16 | Trigger on `homework` INSERT that auto-cascades a `homework_submissions` row per enrolled student in the target class. Validated end-to-end via Stage 6 UI insert. | — |
+| 025–026 | `025_service_role_grant_biz_001.sql`, `026_add_login_id.sql` | 2026-06/07 | In `sql/` but never logged here. | — |
+| 027–032 | *(not in repo)* | 2026-07 | Run from chat sessions (student/teacher master load); the scripts were never committed. | — |
+| 033 | `033_curriculum_syllabus_columns.sql` | 2026-12-01 | `ae_curriculum.chapters` gains `unit_title`, `chapter_name_translit`, `textbook_title`, `parts`, `verification_status`. Adds `biz_001.get_syllabus()` (superseded by 036). | — |
+| 034 | `034_seed_syllabus_classes_6_10.sql` | 2026-12-01 | Loads the SCERT Telangana chapter lists for Classes 6–10: 470 chapters, 38 textbooks, all `unverified` until teachers confirm against the printed books. | — |
+| 035 | `035_student_change_requests.sql` | 2026-12-01 | Admin raises add / edit / remove student requests; principal approves. `admin_team` loses direct write on `student_profiles` (SELECT only). Functions superseded by 037. | — |
+| 036 | `036_syllabus_change_requests.sql` | 2026-12-02 | Teacher raises syllabus change requests for own classes; principal approves. Changes land in `biz_001.syllabus_local` (this school only); the shared library is never modified. `get_syllabus()` now returns the school's effective syllabus. | — |
+| 037 | `037_student_request_new_parent_and_login_id.sql` | 2026-12-02 | Add-student request can carry a new parent; approved new students get a login ID in the existing format (initials + admission number). | — |
 
 ## Open Backlog
 
