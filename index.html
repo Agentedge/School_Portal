@@ -3758,16 +3758,14 @@ function SakhaTab({ assignment, role, showToast }) {
 }
 
 // ─── Exams — Stage 9: paper setup and printable answer sheets ────────────────
-// The sheet geometry below is layout version AE1, and "AE1" is printed inside every QR code.
-// The reader that comes later finds the marks box and the code circles from these numbers.
-// Change any of them and the prefix must become AE2, or old printed sheets will be misread.
-const EXAM_SHEET = { left:18, right:192, firstTop:84, nextTop:38, bottom:281, gap:3, strip:13, line:8.5, maxLines:21 };
-const EXAM_LINE_CHOICES = [
-  { value:3,  label:"Short answer (3 lines)" },
-  { value:6,  label:"Medium (6 lines)" },
-  { value:12, label:"Long (12 lines)" },
-  { value:20, label:"Very long (20 lines)" },
-];
+// Students answer on the school's own ruled paper, in any order, writing the question number
+// themselves. We print only a front page per student: name, QR code and a marks table with one
+// row per question (marks box + one circle per error code). Only this page is scanned later.
+// The geometry below is layout version AE2, and "AE2" is printed inside every QR code. The
+// reader finds the marks boxes and circles from these numbers: change any of them and the
+// prefix must become AE3, or old printed sheets will be misread. (AE1 was the first design,
+// with a fixed answer box per question; it was never used with students.)
+const EXAM_SHEET = { layout:"AE2", left:18, right:192, firstTop:84, nextTop:38, bottom:281, row:9, head:6 };
 const EXAM_QR_SRC = "https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js";
 const EXAM_PRINT_CSS =
   "@page { size: A4; margin: 0; } " +
@@ -3779,22 +3777,20 @@ const EXAM_PRINT_CSS =
   "@media print { body > *:not(#exam-print) { display: none !important; } #exam-print { display: block !important; } " +
   "html, body { background: #fff !important; margin: 0 !important; padding: 0 !important; } }";
 
-function examLines(q) { return Math.max(2, Math.min(EXAM_SHEET.maxLines, Number(q.answer_lines) || 6)); }
-function examBlockHeight(q) { return EXAM_SHEET.strip + examLines(q) * EXAM_SHEET.line + 2; }
-// Places every question on a page. Returns [[{ q, top, height }]], positions in millimetres.
+// Places one table row per question, then a Total row. Returns [[{ q, top } | { total:true, top }]],
+// positions in millimetres. Each page starts with a column-header band of height EXAM_SHEET.head.
 function examPaginate(questions) {
-  const pages = [[]];
-  let y = EXAM_SHEET.firstTop;
-  (questions || []).forEach(q=>{
-    const h = examBlockHeight(q);
-    if (y + h > EXAM_SHEET.bottom && pages[pages.length-1].length > 0) { pages.push([]); y = EXAM_SHEET.nextTop; }
-    pages[pages.length-1].push({ q, top:y, height:h });
-    y += h + EXAM_SHEET.gap;
+  const S = EXAM_SHEET, pages = [[]];
+  let y = S.firstTop + S.head;
+  (questions || []).map(q=>({ q })).concat([{ total:true }]).forEach(item=>{
+    if (y + S.row > S.bottom && pages[pages.length-1].length > 0) { pages.push([]); y = S.nextTop + S.head; }
+    pages[pages.length-1].push({ ...item, top:y });
+    y += S.row;
   });
   return pages;
 }
 function examQrText(paperNo, studentId, pageNo, pageCount) {
-  return "AE1:" + paperNo + ":" + studentId + ":" + pageNo + ":" + pageCount;
+  return EXAM_SHEET.layout + ":" + paperNo + ":" + studentId + ":" + pageNo + ":" + pageCount;
 }
 function examQrPath(text) {
   try {
@@ -3864,7 +3860,7 @@ function ExamSheetPage({ data, student, blocks, pageNo, pageCount }) {
             <div style={{ fontSize:"15pt", fontWeight:700 }}>St. Stephen's School</div>
             <div style={{ fontSize:"12pt", fontWeight:700, marginTop:"1.5mm" }}>{p.title}</div>
             <div style={{ fontSize:"9pt", marginTop:"1.5mm" }}>{meta}</div>
-            <div style={{ fontSize:"8pt", marginTop:"1.5mm" }}>Answer sheet · write each answer in its own box · do not write in the grey strips</div>
+            <div style={{ fontSize:"8pt", marginTop:"1.5mm" }}>STUDENT: write your answers on the ruled sheets, in any order. Write the question number in the margin before each answer. Do not write on this page.</div>
           </div>
           <div style={{ position:"absolute", left:mm(S.left), top:"42mm", width:mm(S.right - S.left), height:"9mm", border:"0.3mm solid #000",
             display:"flex", alignItems:"center", fontSize:"10pt", padding:"0 2mm" }}>
@@ -3873,7 +3869,7 @@ function ExamSheetPage({ data, student, blocks, pageNo, pageCount }) {
             <div style={{ width:"36mm" }}>Adm no: <b>{student.admission_number || ""}</b></div>
           </div>
           <div style={{ position:"absolute", left:mm(S.left), top:"54mm", width:mm(S.right - S.left), height:"26mm", border:"0.3mm solid #000", padding:"1.5mm 2mm" }}>
-            <div style={{ fontSize:"8pt", fontWeight:700 }}>FOR THE TEACHER — write the marks in the box and fill ONE circle: the main mistake in that answer. Full marks: leave the circles empty.</div>
+            <div style={{ fontSize:"8pt", fontWeight:700 }}>FOR THE TEACHER — for each question write the marks in the box and fill ONE circle: the main mistake in that answer. Full marks: leave the circles empty.</div>
             <div style={{ display:"flex", flexWrap:"wrap", marginTop:"1mm" }}>
               {data.codes.map(c=>(
                 <div key={c.code} style={{ width:"33.3%", fontSize:"7.5pt", lineHeight:"5.4mm", overflow:"hidden", whiteSpace:"nowrap" }}>
@@ -3890,24 +3886,33 @@ function ExamSheetPage({ data, student, blocks, pageNo, pageCount }) {
           <div style={{ fontSize:"8pt", marginTop:"1.5mm" }}>Codes: {data.codes.map(c=>c.code).join(" · ")}</div>
         </div>
       )}
-      {blocks.map(b=>(
-        <div key={b.q.q_no} style={{ position:"absolute", left:mm(S.left), top:mm(b.top), width:mm(S.right - S.left), height:mm(b.height), border:"0.3mm solid #000" }}>
-          <div style={{ height:mm(S.strip), background:"#e8e8e8", borderBottom:"0.3mm solid #000", display:"flex", alignItems:"center" }}>
-            <div style={{ width:"22mm", paddingLeft:"2mm", fontSize:"12pt", fontWeight:700, overflow:"hidden", whiteSpace:"nowrap" }}>Q {b.q.label}</div>
-            <div style={{ width:"34mm", display:"flex", alignItems:"center", fontSize:"9pt" }}>
-              <div style={{ width:"15mm", height:"9mm", border:"0.4mm solid #000", background:"#fff" }} />
-              <div style={{ marginLeft:"1.5mm" }}>/ {Number(b.q.max_marks)}</div>
+      {blocks.length > 0 && (
+        <div style={{ position:"absolute", left:mm(S.left), top:mm(blocks[0].top - S.head), width:mm(S.right - S.left), height:mm(S.head),
+          border:"0.3mm solid #000", background:"#d9d9d9", display:"flex", alignItems:"center", fontSize:"7.5pt", fontWeight:700 }}>
+          <div style={{ width:"24mm", paddingLeft:"2mm" }}>Question</div>
+          <div style={{ width:"34mm" }}>Marks given</div>
+          <div style={{ flex:1 }}>Main mistake — fill one circle</div>
+        </div>
+      )}
+      {blocks.map((b, i)=>b.total ? (
+        <div key="total" style={{ position:"absolute", left:mm(S.left), top:mm(b.top), width:mm(S.right - S.left), height:mm(S.row),
+          border:"0.3mm solid #000", borderTop:"none", display:"flex", alignItems:"center", fontSize:"10pt", fontWeight:700 }}>
+          <div style={{ width:"24mm", paddingLeft:"2mm" }}>Total</div>
+          <div style={{ width:"18mm", height:"7mm", border:"0.4mm solid #000" }} />
+          <div style={{ width:"16mm", paddingLeft:"1.5mm", fontWeight:400, fontSize:"9pt" }}>/ {examTotal(data.questions)}</div>
+          <div style={{ flex:1, fontWeight:400, fontSize:"8pt" }}>Teacher's signature:</div>
+        </div>
+      ) : (
+        <div key={b.q.q_no} style={{ position:"absolute", left:mm(S.left), top:mm(b.top), width:mm(S.right - S.left), height:mm(S.row),
+          border:"0.3mm solid #000", borderTop:"none", background:i % 2 ? "#f2f2f2" : "#fff", display:"flex", alignItems:"center" }}>
+          <div style={{ width:"24mm", paddingLeft:"2mm", fontSize:"11pt", fontWeight:700, overflow:"hidden", whiteSpace:"nowrap" }}>Q {b.q.label}</div>
+          <div style={{ width:"18mm", height:"7mm", border:"0.4mm solid #000", background:"#fff" }} />
+          <div style={{ width:"16mm", paddingLeft:"1.5mm", fontSize:"9pt" }}>/ {Number(b.q.max_marks)}</div>
+          {data.codes.map(c=>(
+            <div key={c.code} style={{ width:"12mm", textAlign:"center" }}>
+              <div style={{ width:"4.4mm", height:"4.4mm", border:"0.35mm solid #000", borderRadius:"50%", background:"#fff", margin:"0 auto" }} />
+              <div style={{ fontSize:"5.5pt", marginTop:"0.4mm", fontWeight:700, lineHeight:1 }}>{c.code}</div>
             </div>
-            {data.codes.map(c=>(
-              <div key={c.code} style={{ width:"11.5mm", textAlign:"center" }}>
-                <div style={{ width:"4.6mm", height:"4.6mm", border:"0.35mm solid #000", borderRadius:"50%", background:"#fff", margin:"0 auto" }} />
-                <div style={{ fontSize:"6pt", marginTop:"0.6mm", fontWeight:700 }}>{c.code}</div>
-              </div>
-            ))}
-            <div style={{ flex:1, fontSize:"6pt", textAlign:"center", alignSelf:"flex-end", paddingBottom:"1mm" }}>Sign</div>
-          </div>
-          {Array.from({ length:examLines(b.q) }).map((_, i)=>(
-            <div key={i} style={{ height:mm(S.line), margin:"0 2mm", borderBottom:"0.2mm solid #999" }} />
           ))}
         </div>
       ))}
@@ -4004,7 +4009,7 @@ function ExamsTab({ assignment, role, showToast }) {
     <div style={{ background:tone==="bad" ? "#FFF5F5" : "#FFFBEB", border:"1px solid " + (tone==="bad" ? "#FEB2B2" : "#F6E05E"),
       borderRadius:10, padding:"9px 12px", color:tone==="bad" ? "#C53030" : "#975A16", fontSize:12, fontWeight:600 }}>{text}</div>
   );
-  const blankQ = (prev) => ({ label:"", max_marks:"", chapter:prev ? prev.chapter : "", sub_concept_id:"", answer_lines:prev ? prev.answer_lines : 6 });
+  const blankQ = (prev) => ({ label:"", max_marks:"", chapter:prev ? prev.chapter : "", sub_concept_id:"" });
 
   if (!isTeacher && !isPrincipal) return <Card><Ttl>🧾 Exams</Ttl>{note("Exam papers are available to teachers and the principal.")}</Card>;
 
@@ -4019,7 +4024,7 @@ function ExamsTab({ assignment, role, showToast }) {
       if (res.error) { console.error("[exam open]", res.error); setErr(dbErrText(res.error)); return; }
       const d = res.data;
       setForm({ id:d.paper.id, subjectId:d.paper.subject_id, examType:d.paper.exam_type, examDate:d.paper.exam_date, title:d.paper.title, askLock:false,
-        questions:d.questions.map(q=>({ label:q.label, max_marks:String(Number(q.max_marks)), chapter:q.chapter_id || "", sub_concept_id:q.sub_concept_id || "", answer_lines:q.answer_lines })) });
+        questions:d.questions.map(q=>({ label:q.label, max_marks:String(Number(q.max_marks)), chapter:q.chapter_id || "", sub_concept_id:q.sub_concept_id || "" })) });
     } catch(e) { console.error("[exam open]", e); setErr("Could not open the paper. Try again."); }
     finally { setBusy(""); }
   };
@@ -4037,7 +4042,7 @@ function ExamsTab({ assignment, role, showToast }) {
       const res = await db.rpc("exam_paper_save", { p_paper_id:form.id, p_class:klass, p_section:section, p_subject_id:form.subjectId,
         p_exam_type:form.examType, p_exam_date:form.examDate, p_title:form.title.trim(),
         p_questions:form.questions.map((q, i)=>({ label:(q.label || "").trim() || String(i + 1), max_marks:Number(q.max_marks),
-          sub_concept_id:q.sub_concept_id || null, answer_lines:Number(q.answer_lines) || 6 })) });
+          sub_concept_id:q.sub_concept_id || null })) });
       if (res.error) { console.error("[exam save]", res.error); setErr(dbErrText(res.error)); return ""; }
       setForm(f=>f ? { ...f, id:res.data } : f);
       setTick(t=>t + 1);
@@ -4095,7 +4100,7 @@ function ExamsTab({ assignment, role, showToast }) {
         <style>{EXAM_PRINT_CSS}</style>
         <Card>
           <div style={{ display:"flex", justifyContent:"space-between", alignItems:"center", marginBottom:10 }}>
-            <Ttl>🧾 Answer sheets</Ttl>
+            <Ttl>🧾 Front pages</Ttl>
             {smallBtn("← Back", ()=>setSheets(null))}
           </div>
           <div style={{ fontSize:14, fontWeight:800, color:"#1e293b" }}>{d.paper.title}</div>
@@ -4103,7 +4108,7 @@ function ExamsTab({ assignment, role, showToast }) {
             Class {d.paper.class}{d.paper.section} · {d.paper.subject_name} · {d.paper.exam_type} · {examFmtDate(d.paper.exam_date)} · {examTotal(d.questions)} marks
           </div>
           <div style={{ fontSize:12, color:"#1e293b", marginTop:10, fontWeight:700 }}>
-            {d.students.length} student(s) × {pages.length} page(s) = {d.students.length * pages.length} page(s) to print
+            {d.students.length} student(s) × {pages.length} front page(s) = {d.students.length * pages.length} page(s) to print
           </div>
           <div style={{ display:"flex", flexDirection:"column", gap:10, marginTop:12 }}>
             {!sheets.qrReady && note("The QR code maker could not be loaded, so sheets cannot be printed now. Check the internet connection and open this screen again.", "bad")}
@@ -4113,7 +4118,7 @@ function ExamsTab({ assignment, role, showToast }) {
             {inApp
               ? note("Printing does not work inside the phone app. Open Pathshala in a browser on a computer, sign in, and print from this screen.")
               : (sheets.qrReady && d.students.length > 0 && <Btn onClick={()=>{ try { window.print(); } catch(e) { console.error("[exam print]", e); } }}>Print or save as PDF</Btn>)}
-            {!inApp && <div style={{ fontSize:11, color:"#64748b" }}>In the print window choose paper size A4, margins "None" and scale 100%. Print on one side only.</div>}
+            {!inApp && <div style={{ fontSize:11, color:"#64748b" }}>In the print window choose paper size A4, margins "None" and scale 100%. Print on one side only. Staple each front page on top of that student's answer sheets.</div>}
           </div>
         </Card>
         <Card>
@@ -4124,7 +4129,7 @@ function ExamsTab({ assignment, role, showToast }) {
               <div style={{ color:"#64748b", marginTop:2 }}>Ch {q.chapter_no} · {q.chapter_name} → {q.topic}</div>
             </div>
           ))}
-          <div style={{ fontSize:11, color:"#64748b", marginTop:8 }}>Topics are not printed on the sheet. Error codes on this sheet: {d.codes.map(c=>c.code).join(", ")}</div>
+          <div style={{ fontSize:11, color:"#64748b", marginTop:8 }}>Topics are not printed. Error codes on the front page: {d.codes.map(c=>c.code).join(", ")}</div>
         </Card>
         {sheets.qrReady && sample && (
           <Card>
@@ -4185,7 +4190,6 @@ function ExamsTab({ assignment, role, showToast }) {
                   <Sel label="Topic this question tests" value={q.sub_concept_id} onChange={e=>setQ(i, { sub_concept_id:e.target.value })}
                     options={[{ value:"", label:"Choose a topic…" }].concat(inChapter.map(t=>({ value:t.sub_concept_id, label:t.topic })))} />
                 )}
-                <Sel label="Space for the answer" value={q.answer_lines} onChange={e=>setQ(i, { answer_lines:Number(e.target.value) })} options={EXAM_LINE_CHOICES} />
               </div>
             </Card>
           );
@@ -4195,13 +4199,13 @@ function ExamsTab({ assignment, role, showToast }) {
             <div style={{ display:"flex", flexDirection:"column", gap:10 }}>
               {form.questions.length < 60 && smallBtn("+ Add a question", ()=>setForm(f=>({ ...f, askLock:false, questions:f.questions.concat([blankQ(f.questions[f.questions.length - 1])]) })))}
               <div style={{ fontSize:12, color:"#1e293b", fontWeight:700 }}>
-                {form.questions.length} question(s) · {examTotal(form.questions)} marks · {examPaginate(form.questions).length} page(s) per student
+                {form.questions.length} question(s) · {examTotal(form.questions)} marks · {examPaginate(form.questions).length} front page(s) per student
               </div>
               <div style={{ fontSize:11, color:"#64748b" }}>Error codes printed for this subject: {setup.codes.map(c=>c.code).join(", ")}</div>
               {err && note(err, "bad")}
               {form.askLock && note("After locking, the questions, marks and topics cannot be changed, because printed sheets depend on them. Tap Lock again to confirm.")}
               <Btn onClick={()=>{ if (!busy) saveDraft(false); }} bg="#475569">{busy || "Save draft"}</Btn>
-              <Btn onClick={()=>{ if (!busy) lockPaper(); }}>{form.askLock ? "Lock — yes, the paper is final" : "Lock paper and make answer sheets"}</Btn>
+              <Btn onClick={()=>{ if (!busy) lockPaper(); }}>{form.askLock ? "Lock — yes, the paper is final" : "Lock paper and make front pages"}</Btn>
             </div>
           </Card>
         )}
@@ -4216,7 +4220,7 @@ function ExamsTab({ assignment, role, showToast }) {
       <Card>
         <Ttl>🧾 Exam papers{isTeacher && klass ? " · Class " + klass + section : ""}</Ttl>
         <div style={{ fontSize:12, color:"#64748b", marginBottom:12 }}>
-          Set up a paper once: each question, its marks and the topic it tests. Then print one answer sheet per student, with a QR code and the error codes of the subject.
+          Set up a paper once: each question, its marks and the topic it tests. Then print one front page per student, with a QR code and a marks table. Students answer on the school's ruled paper, in any order.
         </div>
         {loadErr && note(loadErr, "bad")}
         {err && <div style={{ marginBottom:10 }}>{note(err, "bad")}</div>}
@@ -4240,7 +4244,7 @@ function ExamsTab({ assignment, role, showToast }) {
           </div>
           <div style={{ display:"flex", gap:8, marginTop:10, flexWrap:"wrap" }}>
             {p.status === "draft" && p.can_edit && smallBtn("Edit", ()=>openDraft(p))}
-            {p.status === "locked" && smallBtn("Answer sheets", ()=>openSheets(p.id))}
+            {p.status === "locked" && smallBtn("Front pages", ()=>openSheets(p.id))}
             {p.can_edit && smallBtn(askDiscard === p.id ? "Tap again to discard" : "Discard", ()=>discard(p), "#C53030")}
           </div>
         </Card>
