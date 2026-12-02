@@ -16,7 +16,20 @@ android {
             ignoreAssetsPattern '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
+    // Test builds only. One fixed key so each new test build installs over the last one.
+    // This key is public on purpose; a real release must be signed with a private key.
+    signingConfigs {
+        debug {
+            storeFile file('sakha-test.keystore')
+            storePassword 'android'
+            keyAlias 'sakhatest'
+            keyPassword 'android'
+        }
+    }
     buildTypes {
+        debug {
+            signingConfig signingConfigs.debug
+        }
         release {
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
