@@ -3045,6 +3045,11 @@ function SakhaTab({ assignment, role, showToast }) {
   const [live, setLive]         = useState(null);     // { sessionId, startedAt, pending, uploaded }
   const [open, setOpen]         = useState(null);     // { session, review, verdicts, added, transcript, audioUrl }
   const [consentForm, setConsentForm] = useState(null);
+  const [prep, setPrep]         = useState(null);     // { setup_done, chapters, next, revise }
+  const [plan, setPlan]         = useState([]);       // topic ids ticked for this period
+  const [briefs, setBriefs]     = useState({});       // topic id -> "loading" | { note } | brief
+  const [openBrief, setOpenBrief] = useState("");
+  const [chaptersEdit, setChaptersEdit] = useState(null);   // null = not editing, else chapter ids ticked
   const fileRef = useRef(null);
   const liveRef = useRef(null);
   liveRef.current = live;
@@ -3080,6 +3085,24 @@ function SakhaTab({ assignment, role, showToast }) {
     })();
     return ()=>{ alive = false; };
   }, [klass, section, role, tick]);
+
+  // A different class or subject starts a fresh plan.
+  useEffect(()=>{ setPlan([]); setChaptersEdit(null); setOpenBrief(""); setPrep(null); }, [klass, section, subjectId]);
+
+  // What to teach: finished chapters, next topics, revise list.
+  useEffect(()=>{
+    if (!isTeacher || !klass || !subjectId) return;
+    let alive = true;
+    (async ()=>{
+      try {
+        const res = await db.rpc("sakha_prep", { p_class:klass, p_section:section, p_subject_id:subjectId });
+        if (!alive) return;
+        if (res.error) { console.error("[sakha prep]", res.error); setPrep(null); return; }
+        setPrep(res.data);
+      } catch(e) { console.error("[sakha prep]", e); }
+    })();
+    return ()=>{ alive = false; };
+  }, [klass, section, subjectId, tick]);
 
   // While Sakha is working on a recording, refresh the list every few seconds.
   useEffect(()=>{
@@ -3121,6 +3144,49 @@ function SakhaTab({ assignment, role, showToast }) {
 
   const fail = (msg) => { setBusy(""); setErr(msg); };
 
+  // The plan is saved against the recording as soon as it starts. A failure here must not
+  // stop the class from being recorded.
+  const savePlan = async (sessionId)=>{
+    if (!plan.length) return;
+    try {
+      const res = await db.rpc("sakha_set_plan", { p_session_id:sessionId, p_planned:plan });
+      if (res.error) console.error("[sakha plan]", res.error);
+    } catch(e) { console.error("[sakha plan]", e); }
+  };
+
+  const saveChapters = async ()=>{
+    if (busy || !prep) return;
+    const ids = chaptersEdit !== null ? chaptersEdit : (prep.chapters||[]).filter(c=>c.done).map(c=>c.chapter_id);
+    setErr(""); setBusy("Saving…");
+    try {
+      const res = await db.rpc("sakha_set_chapters_done", { p_class:klass, p_section:section, p_subject_id:subjectId, p_chapter_ids:ids });
+      if (res.error) { console.error("[sakha chapters]", res.error); return fail(dbErrText(res.error)); }
+      setBusy(""); setChaptersEdit(null); setPlan([]); setTick(x=>x+1);
+      showToast("Saved. " + res.data + " chapter(s) marked finished");
+    } catch(e) { console.error("[sakha chapters]", e); fail("Could not save. Try again."); }
+  };
+
+  const toggleBrief = async (id)=>{
+    if (openBrief === id) { setOpenBrief(""); return; }
+    setOpenBrief(id);
+    if (briefs[id] && briefs[id] !== "loading") return;
+    setBriefs(b=>({ ...b, [id]:"loading" }));
+    let out = { note:"Could not load talking points. Try again." };
+    try {
+      const res = await db.functions.invoke("sakha-brief", { body:{ sub_concept_ids:[id] } });
+      if (res.error) {
+        console.error("[sakha brief]", res.error);
+      } else {
+        const d = res.data || {};
+        const hit = (d.briefs||[]).find(x=>x.sub_concept_id === id);
+        if (hit && hit.brief) out = hit.brief;
+        else if ((d.unavailable||[]).indexOf(id) >= 0) out = { note:"Talking points are not available for language lessons yet." };
+        else if (d.note) out = { note:d.note };
+      }
+    } catch(e) { console.error("[sakha brief]", e); }
+    setBriefs(b=>({ ...b, [id]:out }));
+  };
+
   const startRecording = async ()=>{
     if (!plugin || busy) return;
     setErr(""); setBusy("Starting…");
@@ -3133,6 +3199,7 @@ function SakhaTab({ assignment, role, showToast }) {
       });
       if (started.error) { console.error("[sakha start]", started.error); return fail(dbErrText(started.error)); }
       const sessionId = started.data;
+      await savePlan(sessionId);
       try {
         await plugin.start({ sessionId });
       } catch(e) {
@@ -3142,7 +3209,7 @@ function SakhaTab({ assignment, role, showToast }) {
       }
       sakhaSetTally(sessionId, { chunks:0, bytes:0 });
       setLive({ sessionId, startedAt:Date.now(), pending:0, uploaded:0 });
-      setBusy(""); setTick(x=>x+1);
+      setPlan([]); setBusy(""); setTick(x=>x+1);
     } catch(e) { console.error("[sakha start]", e); fail("Could not start. Check your connection."); }
   };
 
@@ -3198,6 +3265,7 @@ function SakhaTab({ assignment, role, showToast }) {
       });
       if (started.error) { console.error("[sakha start]", started.error); return fail(dbErrText(started.error)); }
       const sessionId = started.data;
+      await savePlan(sessionId);
       const ok = await sakhaUploadOne(sessionId, "audio." + ext, file, file.type || "application/octet-stream");
       if (!ok) {
         await db.rpc("sakha_discard_session", { p_session_id:sessionId, p_reason:"Test upload failed" });
@@ -3248,7 +3316,7 @@ function SakhaTab({ assignment, role, showToast }) {
       if (rev.error) { console.error("[sakha review]", rev.error); return fail(dbErrText(rev.error)); }
       const verdicts = {};
       (rev.data.proposed||[]).forEach(p=>{ if (p.verdict !== "pending") verdicts[p.id] = p.verdict === "covered"; });
-      setOpen({ session:s, review:rev.data, verdicts, added:[], addPick:"", addChapter:(sakhaDetectedChapters(rev.data)[0] || ""), transcript:(tr && tr.data) || null, showText:false, audioUrl:"", audioErr:"" });
+      setOpen({ session:s, review:rev.data, verdicts, added:[], addPick:"", addChapter:(sakhaDetectedChapters(rev.data)[0] || ""), plannedVerdicts:{}, transcript:(tr && tr.data) || null, showText:false, audioUrl:"", audioErr:"" });
       setBusy("");
     } catch(e) { console.error("[sakha open]", e); fail("Could not open the recording."); }
   };
@@ -3283,13 +3351,17 @@ function SakhaTab({ assignment, role, showToast }) {
     if (!open || busy) return;
     const proposed = open.review.proposed || [];
     const pending = proposed.filter(p=>p.verdict === "pending");
-    if (pending.some(p=>open.verdicts[p.id] === undefined)) return setErr("Mark every topic Yes or No first.");
+    const plannedOnly = (open.review.planned||[]).filter(p=>!proposed.some(x=>x.sub_concept_id===p.sub_concept_id));
+    if (pending.some(p=>open.verdicts[p.id] === undefined)
+        || plannedOnly.some(p=>open.plannedVerdicts[p.sub_concept_id] === undefined)) return setErr("Mark every topic Yes or No first.");
+    const addedAll = open.added.concat(plannedOnly.filter(p=>open.plannedVerdicts[p.sub_concept_id] === true)
+      .map(p=>p.sub_concept_id).filter(id=>open.added.indexOf(id) < 0));
     setErr(""); setBusy("Saving…");
     try {
       const res = await db.rpc("sakha_confirm_coverage", {
         p_session_id:open.session.id,
         p_verdicts:pending.map(p=>({ id:p.id, covered:!!open.verdicts[p.id] })),
-        p_added:open.added,
+        p_added:addedAll,
       });
       if (res.error) { console.error("[sakha confirm]", res.error); return fail(dbErrText(res.error)); }
       setBusy(""); setOpen(null); setTick(x=>x+1);
@@ -3333,8 +3405,12 @@ function SakhaTab({ assignment, role, showToast }) {
     const proposed = open.review.proposed || [];
     const canReview = s.is_mine && s.status === "needs_review";
     const chapterOpts = sakhaChapterOptions(open.review);
+    const planned = open.review.planned || [];
+    const plannedOnly = planned.filter(p=>!proposed.some(x=>x.sub_concept_id===p.sub_concept_id));
+    const coveredIds = proposed.filter(p=>p.verdict==="covered").map(p=>p.sub_concept_id);
     const addable = (open.review.topics||[]).filter(t=>
       sakhaChapterKey(t) === open.addChapter &&
+      !plannedOnly.some(p=>p.sub_concept_id===t.sub_concept_id) &&
       !proposed.some(p=>p.sub_concept_id===t.sub_concept_id) && open.added.indexOf(t.sub_concept_id) < 0);
     const topicName = (id) => { const t = (open.review.topics||[]).find(x=>x.sub_concept_id===id); return t ? "Ch " + t.chapter_no + " · " + t.topic : id; };
     return (
@@ -3387,6 +3463,43 @@ function SakhaTab({ assignment, role, showToast }) {
               </div>
             ))}
           </div>
+          {canReview && plannedOnly.length > 0 && (
+            <div style={{ marginTop:12 }}>
+              <div style={{ fontSize:12, fontWeight:800, color:"#1e293b", marginBottom:6 }}>You planned these, but Sakha did not hear them</div>
+              <div style={{ display:"flex", flexDirection:"column", gap:8 }}>
+                {plannedOnly.map(p=>{
+                  const v = open.plannedVerdicts[p.sub_concept_id];
+                  return (
+                    <div key={p.sub_concept_id} style={{ border:"1.5px solid #FBD38D", background:"#FFFAF0", borderRadius:12, padding:"10px 12px" }}>
+                      <div style={{ fontSize:11, color:"#64748b", fontWeight:700 }}>Chapter {p.chapter_no}: {p.chapter_name}</div>
+                      <div style={{ fontSize:13, fontWeight:700, color:"#1e293b", margin:"2px 0 8px" }}>{p.topic}</div>
+                      <div style={{ display:"flex", gap:8 }}>
+                        {[[true,"I covered it","#2F855A"],[false,"Not covered","#C53030"]].map(([val,label,color])=>(
+                          <button key={label} onClick={()=>setOpen(o=>({ ...o, plannedVerdicts:{ ...o.plannedVerdicts, [p.sub_concept_id]:val } }))}
+                            style={{ flex:1, padding:"9px", borderRadius:10, border:"1.5px solid " + color, cursor:"pointer", fontFamily:font,
+                              fontWeight:800, fontSize:12, background:v===val ? color : "white", color:v===val ? "white" : color }}>{label}</button>
+                        ))}
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+          {!canReview && planned.length > 0 && (
+            <div style={{ marginTop:12 }}>
+              <div style={{ fontSize:12, fontWeight:800, color:"#1e293b", marginBottom:6 }}>Planned for this period</div>
+              {planned.map(p=>{
+                const hit = coveredIds.indexOf(p.sub_concept_id) >= 0;
+                return (
+                  <div key={p.sub_concept_id} style={{ display:"flex", justifyContent:"space-between", alignItems:"center", gap:8, padding:"6px 0", borderTop:"1px solid #f1f5f9" }}>
+                    <div style={{ fontSize:12, color:"#1e293b" }}>Ch {p.chapter_no} · {p.topic}</div>
+                    <Badge text={hit ? "Covered" : (s.status==="confirmed" ? "Not covered" : "Waiting")} color={hit ? "#2F855A" : "#C53030"} bg={hit ? "#F0FFF4" : "#FFF5F5"} />
+                  </div>
+                );
+              })}
+            </div>
+          )}
           {canReview && (
             <div style={{ display:"flex", flexDirection:"column", gap:8, marginTop:12 }}>
               <div style={{ fontSize:12, fontWeight:800, color:"#1e293b" }}>Add a topic Sakha missed</div>
@@ -3429,6 +3542,45 @@ function SakhaTab({ assignment, role, showToast }) {
     );
   }
 
+  const doneDraft = chaptersEdit !== null ? chaptersEdit : [];
+  const manySubjects = !!(prep && (prep.chapters||[]).some(c=>c.subject !== prep.chapters[0].subject));
+  const briefView = (b)=>{
+    if (!b || b === "loading") return <div style={{ fontSize:12, color:"#64748b", padding:"6px 0" }}>Writing talking points…</div>;
+    if (b.note) return <div style={{ marginTop:6 }}>{note(b.note)}</div>;
+    const line = { fontSize:12, color:"#1e293b", lineHeight:1.5 };
+    const head = { fontSize:10, fontWeight:800, color:"#64748b", textTransform:"uppercase", letterSpacing:0.5, marginTop:8 };
+    return (
+      <div style={{ background:"#f8fafc", borderRadius:10, padding:10, marginTop:6 }}>
+        <div style={{ ...head, marginTop:0 }}>Key points</div>
+        {(b.points||[]).map((x,i)=><div key={i} style={line}>{(i+1) + ". " + x}</div>)}
+        {b.example && <><div style={head}>Example</div><div style={line}>{b.example}</div></>}
+        {(b.questions||[]).length > 0 && <><div style={head}>Ask the class</div>{b.questions.map((x,i)=><div key={i} style={line}>{"• " + x}</div>)}</>}
+        {b.mistake && <><div style={head}>Common mistake</div><div style={line}>{b.mistake}</div></>}
+        <div style={{ fontSize:10, color:"#975A16", marginTop:8 }}>Written by AI, not checked by a teacher. Use your textbook as the authority.</div>
+      </div>
+    );
+  };
+  const planRow = (t, reason)=>{
+    const id = t.sub_concept_id;
+    const on = plan.indexOf(id) >= 0;
+    return (
+      <div key={id} style={{ borderTop:"1px solid #f1f5f9", padding:"8px 0" }}>
+        <label style={{ display:"flex", gap:8, alignItems:"flex-start", fontSize:13, color:"#1e293b" }}>
+          <input type="checkbox" checked={on} style={{ marginTop:3 }}
+            onChange={()=>setPlan(pl=>on ? pl.filter(x=>x!==id) : pl.concat([id]))} />
+          <span>
+            <span style={{ color:"#64748b", fontSize:11, fontWeight:700 }}>Ch {t.chapter_no} · </span>{t.topic}
+            {reason && <span style={{ display:"block", fontSize:11, color:"#B7791F", fontWeight:700 }}>{reason}</span>}
+          </span>
+        </label>
+        <button onClick={()=>toggleBrief(id)}
+          style={{ border:"none", background:"none", color:"#4338CA", fontWeight:800, fontSize:11, cursor:"pointer", fontFamily:font, padding:"4px 0 0 24px" }}>
+          {openBrief === id ? "Hide talking points" : "Talking points"}
+        </button>
+        {openBrief === id && briefView(briefs[id])}
+      </div>
+    );
+  };
   const mineOpen = (sessions||[]).find(s=>s.is_mine && s.status==="recording");
   const canStart = isTeacher && klass && consent && subjectId && !mineOpen && !live;
   const elapsed  = live ? Math.floor(((live.now||Date.now()) - live.startedAt)/1000) : 0;
@@ -3467,6 +3619,48 @@ function SakhaTab({ assignment, role, showToast }) {
               {subjects.length>0 && (
                 <Sel label="Subject for this period" value={subjectId} onChange={e=>setSubjectId(e.target.value)}
                   options={subjects.map(s=>({ value:s.subject_id, label:s.subject_name }))} />
+              )}
+              {consent && prep && subjectId && (chaptersEdit !== null || !prep.setup_done) && (
+                <div style={{ border:"1.5px solid #e2e8f0", borderRadius:12, padding:12 }}>
+                  <div style={{ fontSize:13, fontWeight:800, color:"#1e293b" }}>Where is this class now?</div>
+                  <div style={{ fontSize:11, color:"#64748b", margin:"2px 0 8px" }}>Tick the chapters you have already finished. Sakha will then suggest what comes next.</div>
+                  <div style={{ display:"flex", flexDirection:"column", maxHeight:260, overflowY:"auto" }}>
+                    {(prep.chapters||[]).map(c=>{
+                      const on = doneDraft.indexOf(c.chapter_id) >= 0;
+                      return (
+                        <label key={c.chapter_id} style={{ display:"flex", gap:8, alignItems:"center", fontSize:12, color:"#1e293b", padding:"5px 0" }}>
+                          <input type="checkbox" checked={on}
+                            onChange={()=>setChaptersEdit(on ? doneDraft.filter(x=>x!==c.chapter_id) : doneDraft.concat([c.chapter_id]))} />
+                          <span>{manySubjects ? c.subject + " · " : ""}Ch {c.chapter_no} · {c.chapter_name}</span>
+                        </label>
+                      );
+                    })}
+                  </div>
+                  <div style={{ display:"flex", gap:8, marginTop:10 }}>
+                    {smallBtn(busy==="Saving…" ? "Saving…" : "Save finished chapters", saveChapters)}
+                    {prep.setup_done && smallBtn("Cancel", ()=>setChaptersEdit(null), "#64748b")}
+                  </div>
+                </div>
+              )}
+              {consent && prep && subjectId && prep.setup_done && chaptersEdit === null && (
+                <div style={{ border:"1.5px solid #e2e8f0", borderRadius:12, padding:12 }}>
+                  <div style={{ fontSize:13, fontWeight:800, color:"#1e293b" }}>What to teach this period</div>
+                  <div style={{ fontSize:11, color:"#64748b", margin:"2px 0 6px" }}>Tick what you plan to cover. After class Sakha shows planned against covered.</div>
+                  {(prep.revise||[]).length > 0 && (
+                    <>
+                      <div style={{ fontSize:10, fontWeight:800, color:"#B7791F", textTransform:"uppercase", letterSpacing:0.5, marginTop:6 }}>Revise or carry over</div>
+                      {prep.revise.map(t=>planRow(t, t.reason))}
+                    </>
+                  )}
+                  <div style={{ fontSize:10, fontWeight:800, color:"#64748b", textTransform:"uppercase", letterSpacing:0.5, marginTop:8 }}>Next in the book</div>
+                  {(prep.next||[]).length === 0
+                    ? <div style={{ fontSize:12, color:"#64748b", padding:"6px 0" }}>Every topic in this subject is marked covered.</div>
+                    : prep.next.map(t=>planRow(t, ""))}
+                  <button onClick={()=>setChaptersEdit((prep.chapters||[]).filter(c=>c.done).map(c=>c.chapter_id))}
+                    style={{ border:"none", background:"none", color:"#4338CA", fontWeight:800, fontSize:12, cursor:"pointer", fontFamily:font, padding:"8px 0 0" }}>
+                    Update finished chapters
+                  </button>
+                </div>
               )}
               {err && note(err, "bad")}
               {plugin ? (
