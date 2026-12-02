@@ -3757,6 +3757,498 @@ function SakhaTab({ assignment, role, showToast }) {
   );
 }
 
+// ─── Exams — Stage 9: paper setup and printable answer sheets ────────────────
+// The sheet geometry below is layout version AE1, and "AE1" is printed inside every QR code.
+// The reader that comes later finds the marks box and the code circles from these numbers.
+// Change any of them and the prefix must become AE2, or old printed sheets will be misread.
+const EXAM_SHEET = { left:18, right:192, firstTop:84, nextTop:38, bottom:281, gap:3, strip:13, line:8.5, maxLines:21 };
+const EXAM_LINE_CHOICES = [
+  { value:3,  label:"Short answer (3 lines)" },
+  { value:6,  label:"Medium (6 lines)" },
+  { value:12, label:"Long (12 lines)" },
+  { value:20, label:"Very long (20 lines)" },
+];
+const EXAM_QR_SRC = "https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js";
+const EXAM_PRINT_CSS =
+  "@page { size: A4; margin: 0; } " +
+  "#exam-print { display: none; } " +
+  ".exam-page { width: 210mm; height: 297mm; position: relative; overflow: hidden; background: #fff; color: #000; " +
+  "font-family: Arial, Helvetica, sans-serif; box-sizing: border-box; page-break-after: always; break-after: page; " +
+  "-webkit-print-color-adjust: exact; print-color-adjust: exact; } " +
+  ".exam-page * { box-sizing: border-box; } " +
+  "@media print { body > *:not(#exam-print) { display: none !important; } #exam-print { display: block !important; } " +
+  "html, body { background: #fff !important; margin: 0 !important; padding: 0 !important; } }";
+
+function examLines(q) { return Math.max(2, Math.min(EXAM_SHEET.maxLines, Number(q.answer_lines) || 6)); }
+function examBlockHeight(q) { return EXAM_SHEET.strip + examLines(q) * EXAM_SHEET.line + 2; }
+// Places every question on a page. Returns [[{ q, top, height }]], positions in millimetres.
+function examPaginate(questions) {
+  const pages = [[]];
+  let y = EXAM_SHEET.firstTop;
+  (questions || []).forEach(q=>{
+    const h = examBlockHeight(q);
+    if (y + h > EXAM_SHEET.bottom && pages[pages.length-1].length > 0) { pages.push([]); y = EXAM_SHEET.nextTop; }
+    pages[pages.length-1].push({ q, top:y, height:h });
+    y += h + EXAM_SHEET.gap;
+  });
+  return pages;
+}
+function examQrText(paperNo, studentId, pageNo, pageCount) {
+  return "AE1:" + paperNo + ":" + studentId + ":" + pageNo + ":" + pageCount;
+}
+function examQrPath(text) {
+  try {
+    if (!window.qrcode) return null;
+    const qr = window.qrcode(0, "M");
+    qr.addData(text);
+    qr.make();
+    const n = qr.getModuleCount();
+    let d = "";
+    for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (qr.isDark(r, c)) d += "M" + c + " " + r + "h1v1h-1z";
+    return { n, d };
+  } catch(e) { console.error("[exam qr]", e); return null; }
+}
+function examLoadQr() {
+  return new Promise((resolve, reject)=>{
+    if (window.qrcode) { resolve(); return; }
+    const s = document.createElement("script");
+    s.src = EXAM_QR_SRC;
+    s.onload = ()=>resolve();
+    s.onerror = ()=>reject(new Error("Could not load the QR code maker. Check the internet connection and try again."));
+    document.head.appendChild(s);
+  });
+}
+function examFmtDate(d) {
+  if (!d) return "";
+  const p = String(d).slice(0,10).split("-");
+  const m = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][Number(p[1])-1] || "";
+  return Number(p[2]) + " " + m + " " + p[0];
+}
+function examTotal(questions) {
+  return (questions || []).reduce((a,q)=>a + (Number(q.max_marks) || 0), 0);
+}
+function examChapterOptions(topics) {
+  const many = (topics || []).some(t=>t.subject !== topics[0].subject);
+  const seen = {}, list = [];
+  (topics || []).forEach(t=>{
+    if (seen[t.chapter_id]) return;
+    seen[t.chapter_id] = true;
+    list.push({ value:t.chapter_id, label:(many ? t.subject + " · " : "") + "Ch " + t.chapter_no + " · " + t.chapter_name });
+  });
+  return list;
+}
+
+function ExamSheetPage({ data, student, blocks, pageNo, pageCount }) {
+  const S = EXAM_SHEET, p = data.paper, first = pageNo === 1;
+  const mm = (n)=>n + "mm";
+  const qr = examQrPath(examQrText(p.paper_no, student.student_id, pageNo, pageCount));
+  const qrSize = first ? 28 : 22;
+  const corner = (x, y)=>(
+    <svg style={{ position:"absolute", left:mm(x), top:mm(y), width:"7mm", height:"7mm" }} viewBox="0 0 1 1"><rect width="1" height="1" fill="#000" /></svg>
+  );
+  const meta = "Class " + p.class + p.section + " · " + p.subject_name + " · " + p.exam_type + " · " + examFmtDate(p.exam_date) +
+    " · Max marks " + examTotal(data.questions);
+  return (
+    <div className="exam-page">
+      {corner(8, 8)}{corner(195, 8)}{corner(8, 282)}{corner(195, 282)}
+      <div style={{ position:"absolute", left:mm(S.right - qrSize), top:"11mm", width:mm(qrSize), height:mm(qrSize) }}>
+        {qr && (
+          <svg viewBox={"-4 -4 " + (qr.n + 8) + " " + (qr.n + 8)} style={{ width:"100%", height:"100%" }} shapeRendering="crispEdges">
+            <rect x="-4" y="-4" width={qr.n + 8} height={qr.n + 8} fill="#fff" /><path d={qr.d} fill="#000" />
+          </svg>
+        )}
+      </div>
+      {first ? (
+        <React.Fragment>
+          <div style={{ position:"absolute", left:mm(S.left), top:"12mm", width:"142mm" }}>
+            <div style={{ fontSize:"15pt", fontWeight:700 }}>St. Stephen's School</div>
+            <div style={{ fontSize:"12pt", fontWeight:700, marginTop:"1.5mm" }}>{p.title}</div>
+            <div style={{ fontSize:"9pt", marginTop:"1.5mm" }}>{meta}</div>
+            <div style={{ fontSize:"8pt", marginTop:"1.5mm" }}>Answer sheet · write each answer in its own box · do not write in the grey strips</div>
+          </div>
+          <div style={{ position:"absolute", left:mm(S.left), top:"42mm", width:mm(S.right - S.left), height:"9mm", border:"0.3mm solid #000",
+            display:"flex", alignItems:"center", fontSize:"10pt", padding:"0 2mm" }}>
+            <div style={{ flex:1, overflow:"hidden", whiteSpace:"nowrap" }}>Name: <b>{student.name}</b></div>
+            <div style={{ width:"32mm" }}>Roll no: <b>{student.roll_number || ""}</b></div>
+            <div style={{ width:"36mm" }}>Adm no: <b>{student.admission_number || ""}</b></div>
+          </div>
+          <div style={{ position:"absolute", left:mm(S.left), top:"54mm", width:mm(S.right - S.left), height:"26mm", border:"0.3mm solid #000", padding:"1.5mm 2mm" }}>
+            <div style={{ fontSize:"8pt", fontWeight:700 }}>FOR THE TEACHER — write the marks in the box and fill ONE circle: the main mistake in that answer. Full marks: leave the circles empty.</div>
+            <div style={{ display:"flex", flexWrap:"wrap", marginTop:"1mm" }}>
+              {data.codes.map(c=>(
+                <div key={c.code} style={{ width:"33.3%", fontSize:"7.5pt", lineHeight:"5.4mm", overflow:"hidden", whiteSpace:"nowrap" }}>
+                  <b>{c.code}</b> {c.meaning}
+                </div>
+              ))}
+            </div>
+          </div>
+        </React.Fragment>
+      ) : (
+        <div style={{ position:"absolute", left:mm(S.left), top:"14mm", width:"146mm" }}>
+          <div style={{ fontSize:"10pt" }}>Name: <b>{student.name}</b> · Roll no: <b>{student.roll_number || ""}</b></div>
+          <div style={{ fontSize:"9pt", marginTop:"1.5mm" }}>{p.title} · {p.subject_name} · Class {p.class}{p.section}</div>
+          <div style={{ fontSize:"8pt", marginTop:"1.5mm" }}>Codes: {data.codes.map(c=>c.code).join(" · ")}</div>
+        </div>
+      )}
+      {blocks.map(b=>(
+        <div key={b.q.q_no} style={{ position:"absolute", left:mm(S.left), top:mm(b.top), width:mm(S.right - S.left), height:mm(b.height), border:"0.3mm solid #000" }}>
+          <div style={{ height:mm(S.strip), background:"#e8e8e8", borderBottom:"0.3mm solid #000", display:"flex", alignItems:"center" }}>
+            <div style={{ width:"22mm", paddingLeft:"2mm", fontSize:"12pt", fontWeight:700, overflow:"hidden", whiteSpace:"nowrap" }}>Q {b.q.label}</div>
+            <div style={{ width:"34mm", display:"flex", alignItems:"center", fontSize:"9pt" }}>
+              <div style={{ width:"15mm", height:"9mm", border:"0.4mm solid #000", background:"#fff" }} />
+              <div style={{ marginLeft:"1.5mm" }}>/ {Number(b.q.max_marks)}</div>
+            </div>
+            {data.codes.map(c=>(
+              <div key={c.code} style={{ width:"11.5mm", textAlign:"center" }}>
+                <div style={{ width:"4.6mm", height:"4.6mm", border:"0.35mm solid #000", borderRadius:"50%", background:"#fff", margin:"0 auto" }} />
+                <div style={{ fontSize:"6pt", marginTop:"0.6mm", fontWeight:700 }}>{c.code}</div>
+              </div>
+            ))}
+            <div style={{ flex:1, fontSize:"6pt", textAlign:"center", alignSelf:"flex-end", paddingBottom:"1mm" }}>Sign</div>
+          </div>
+          {Array.from({ length:examLines(b.q) }).map((_, i)=>(
+            <div key={i} style={{ height:mm(S.line), margin:"0 2mm", borderBottom:"0.2mm solid #999" }} />
+          ))}
+        </div>
+      ))}
+      <div style={{ position:"absolute", left:"20mm", right:"20mm", top:"284mm", textAlign:"center", fontSize:"7pt" }}>
+        Paper {p.paper_no} · {student.name} · Page {pageNo} of {pageCount}
+      </div>
+    </div>
+  );
+}
+
+function ExamSheets({ data, students }) {
+  const pages = examPaginate(data.questions);
+  return (
+    <React.Fragment>
+      {students.map(st=>pages.map((blocks, i)=>(
+        <ExamSheetPage key={st.student_id + "-" + i} data={data} student={st} blocks={blocks} pageNo={i + 1} pageCount={pages.length} />
+      )))}
+    </React.Fragment>
+  );
+}
+
+function ExamsTab({ assignment, role, showToast }) {
+  const isTeacher   = role === "Teacher";
+  const isPrincipal = role === "Principal";
+  const klass   = assignment ? String(assignment.class) : "";
+  const section = assignment ? String(assignment.section) : "";
+  const inApp   = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
+
+  const [papers, setPapers]     = useState(null);
+  const [subjects, setSubjects] = useState([]);
+  const [loadErr, setLoadErr]   = useState("");
+  const [busy, setBusy]         = useState("");
+  const [err, setErr]           = useState("");
+  const [tick, setTick]         = useState(0);
+  const [form, setForm]         = useState(null);    // { id, subjectId, examType, examDate, title, questions, askLock }
+  const [setup, setSetup]       = useState(null);    // { topics, codes } of the form's subject
+  const [sheets, setSheets]     = useState(null);    // { data, only, qrReady }
+  const [askDiscard, setAskDiscard] = useState("");
+  const [host, setHost]         = useState(null);
+
+  useEffect(()=>{
+    let alive = true;
+    (async ()=>{
+      try {
+        if (!isTeacher && !isPrincipal) return;
+        if (isTeacher && !klass) { setPapers([]); return; }
+        const calls = isPrincipal
+          ? [db.rpc("exam_all_papers")]
+          : [db.rpc("exam_my_papers", { p_class:klass, p_section:section }), db.rpc("sakha_my_subjects", { p_class:klass, p_section:section })];
+        const out = await Promise.all(calls);
+        if (!alive) return;
+        const bad = out.find(o=>o.error);
+        if (bad) { console.error("[exams load]", bad.error); setLoadErr(dbErrText(bad.error)); return; }
+        setLoadErr("");
+        setPapers(out[0].data || []);
+        if (!isPrincipal) setSubjects(out[1].data || []);
+      } catch(e) { console.error("[exams load]", e); if (alive) setLoadErr("Could not load exam papers. Try again."); }
+    })();
+    return ()=>{ alive = false; };
+  }, [klass, section, role, tick]);
+
+  // Topics and error codes of the subject chosen in the form.
+  const formSubject = form ? form.subjectId : "";
+  useEffect(()=>{
+    let alive = true;
+    if (!formSubject) { setSetup(null); return; }
+    setSetup(null);
+    (async ()=>{
+      try {
+        const res = await db.rpc("exam_setup", { p_class:klass, p_section:section, p_subject_id:formSubject });
+        if (!alive) return;
+        if (res.error) { console.error("[exam setup]", res.error); setErr(dbErrText(res.error)); return; }
+        setSetup(res.data || { topics:[], codes:[] });
+      } catch(e) { console.error("[exam setup]", e); if (alive) setErr("Could not load the topics. Try again."); }
+    })();
+    return ()=>{ alive = false; };
+  }, [formSubject, klass, section]);
+
+  // A holder outside the app for the pages that go to the printer.
+  useEffect(()=>{
+    const el = document.createElement("div");
+    el.id = "exam-print";
+    document.body.appendChild(el);
+    setHost(el);
+    return ()=>{ try { document.body.removeChild(el); } catch(e) { console.error("[exam print holder]", e); } };
+  }, []);
+
+  const smallBtn = (label, onClick, color) => (
+    <button onClick={onClick} disabled={!!busy}
+      style={{ padding:"7px 12px", borderRadius:10, border:"1.5px solid " + (color||"#1a1a2e"), background:"white",
+        color:color||"#1a1a2e", fontWeight:800, fontSize:12, cursor:"pointer", fontFamily:font }}>{label}</button>
+  );
+  const note = (text, tone) => (
+    <div style={{ background:tone==="bad" ? "#FFF5F5" : "#FFFBEB", border:"1px solid " + (tone==="bad" ? "#FEB2B2" : "#F6E05E"),
+      borderRadius:10, padding:"9px 12px", color:tone==="bad" ? "#C53030" : "#975A16", fontSize:12, fontWeight:600 }}>{text}</div>
+  );
+  const blankQ = (prev) => ({ label:"", max_marks:"", chapter:prev ? prev.chapter : "", sub_concept_id:"", answer_lines:prev ? prev.answer_lines : 6 });
+
+  if (!isTeacher && !isPrincipal) return <Card><Ttl>🧾 Exams</Ttl>{note("Exam papers are available to teachers and the principal.")}</Card>;
+
+  const startNew = () => {
+    setErr("");
+    setForm({ id:null, subjectId:subjects[0] ? subjects[0].subject_id : "", examType:"Class Test", examDate:"", title:"", questions:[blankQ(null)], askLock:false });
+  };
+  const openDraft = async (p) => {
+    setErr(""); setBusy("Opening…");
+    try {
+      const res = await db.rpc("exam_paper_data", { p_paper_id:p.id, p_with_students:false });
+      if (res.error) { console.error("[exam open]", res.error); setErr(dbErrText(res.error)); return; }
+      const d = res.data;
+      setForm({ id:d.paper.id, subjectId:d.paper.subject_id, examType:d.paper.exam_type, examDate:d.paper.exam_date, title:d.paper.title, askLock:false,
+        questions:d.questions.map(q=>({ label:q.label, max_marks:String(Number(q.max_marks)), chapter:q.chapter_id || "", sub_concept_id:q.sub_concept_id || "", answer_lines:q.answer_lines })) });
+    } catch(e) { console.error("[exam open]", e); setErr("Could not open the paper. Try again."); }
+    finally { setBusy(""); }
+  };
+  const setQ = (i, patch) => setForm(f=>({ ...f, askLock:false, questions:f.questions.map((q, j)=>j === i ? { ...q, ...patch } : q) }));
+
+  // Saves the draft. Returns the paper id, or "" when something is wrong.
+  const saveDraft = async (quiet) => {
+    setErr("");
+    if (!form.subjectId) { setErr("Choose a subject."); return ""; }
+    if (!form.title.trim() || !form.examDate) { setErr("Give the paper a title and an exam date."); return ""; }
+    const badMarks = form.questions.findIndex(q=>!(Number(q.max_marks) > 0) || Number(q.max_marks) > 100);
+    if (badMarks >= 0) { setErr("Question " + (badMarks + 1) + ": enter the marks (more than 0)."); return ""; }
+    setBusy("Saving…");
+    try {
+      const res = await db.rpc("exam_paper_save", { p_paper_id:form.id, p_class:klass, p_section:section, p_subject_id:form.subjectId,
+        p_exam_type:form.examType, p_exam_date:form.examDate, p_title:form.title.trim(),
+        p_questions:form.questions.map((q, i)=>({ label:(q.label || "").trim() || String(i + 1), max_marks:Number(q.max_marks),
+          sub_concept_id:q.sub_concept_id || null, answer_lines:Number(q.answer_lines) || 6 })) });
+      if (res.error) { console.error("[exam save]", res.error); setErr(dbErrText(res.error)); return ""; }
+      setForm(f=>f ? { ...f, id:res.data } : f);
+      setTick(t=>t + 1);
+      if (!quiet) showToast("Draft saved");
+      return res.data;
+    } catch(e) { console.error("[exam save]", e); setErr("Could not save. Try again."); return ""; }
+    finally { setBusy(""); }
+  };
+  const openSheets = async (paperId) => {
+    setErr(""); setBusy("Preparing sheets…");
+    try {
+      const res = await db.rpc("exam_paper_data", { p_paper_id:paperId, p_with_students:true });
+      if (res.error) { console.error("[exam sheets]", res.error); setErr(dbErrText(res.error)); return; }
+      let qrReady = true;
+      try { await examLoadQr(); } catch(e) { console.error("[exam qr load]", e); qrReady = false; }
+      setForm(null);
+      setSheets({ data:res.data, only:"", qrReady });
+    } catch(e) { console.error("[exam sheets]", e); setErr("Could not prepare the sheets. Try again."); }
+    finally { setBusy(""); }
+  };
+  const lockPaper = async () => {
+    const missing = form.questions.findIndex(q=>!q.sub_concept_id);
+    if (missing >= 0) { setErr("Question " + (missing + 1) + " has no topic yet. Every question needs a topic before locking."); return; }
+    if (!form.askLock) { setErr(""); setForm(f=>({ ...f, askLock:true })); return; }
+    const id = await saveDraft(true);
+    if (!id) return;
+    setBusy("Locking…");
+    try {
+      const res = await db.rpc("exam_paper_lock", { p_paper_id:id });
+      if (res.error) { console.error("[exam lock]", res.error); setErr(dbErrText(res.error)); return; }
+      showToast("Paper locked");
+      setTick(t=>t + 1);
+    } catch(e) { console.error("[exam lock]", e); setErr("Could not lock the paper. Try again."); return; }
+    finally { setBusy(""); }
+    await openSheets(id);
+  };
+  const discard = async (p) => {
+    if (askDiscard !== p.id) { setAskDiscard(p.id); return; }
+    setErr(""); setBusy("Discarding…");
+    try {
+      const res = await db.rpc("exam_paper_discard", { p_paper_id:p.id });
+      if (res.error) { console.error("[exam discard]", res.error); setErr(dbErrText(res.error)); return; }
+      setAskDiscard(""); setTick(t=>t + 1); showToast("Paper discarded");
+    } catch(e) { console.error("[exam discard]", e); setErr("Could not discard. Try again."); }
+    finally { setBusy(""); }
+  };
+
+  // ── Answer sheets for one locked paper ──
+  if (sheets) {
+    const d = sheets.data, pages = examPaginate(d.questions);
+    const chosen = sheets.only ? d.students.filter(s=>s.student_id === sheets.only) : d.students;
+    const sample = d.students[0];
+    return (
+      <div style={{ display:"flex", flexDirection:"column", gap:12 }}>
+        <style>{EXAM_PRINT_CSS}</style>
+        <Card>
+          <div style={{ display:"flex", justifyContent:"space-between", alignItems:"center", marginBottom:10 }}>
+            <Ttl>🧾 Answer sheets</Ttl>
+            {smallBtn("← Back", ()=>setSheets(null))}
+          </div>
+          <div style={{ fontSize:14, fontWeight:800, color:"#1e293b" }}>{d.paper.title}</div>
+          <div style={{ fontSize:12, color:"#64748b", marginTop:2 }}>
+            Class {d.paper.class}{d.paper.section} · {d.paper.subject_name} · {d.paper.exam_type} · {examFmtDate(d.paper.exam_date)} · {examTotal(d.questions)} marks
+          </div>
+          <div style={{ fontSize:12, color:"#1e293b", marginTop:10, fontWeight:700 }}>
+            {d.students.length} student(s) × {pages.length} page(s) = {d.students.length * pages.length} page(s) to print
+          </div>
+          <div style={{ display:"flex", flexDirection:"column", gap:10, marginTop:12 }}>
+            {!sheets.qrReady && note("The QR code maker could not be loaded, so sheets cannot be printed now. Check the internet connection and open this screen again.", "bad")}
+            {d.students.length === 0 && note("No enrolled students found in this class.", "bad")}
+            <Sel label="Print for" value={sheets.only} onChange={e=>{ const v = e.target.value; setSheets(s=>({ ...s, only:v })); }}
+              options={[{ value:"", label:"All students" }].concat(d.students.map(s=>({ value:s.student_id, label:(s.roll_number ? s.roll_number + " · " : "") + s.name })))} />
+            {inApp
+              ? note("Printing does not work inside the phone app. Open Pathshala in a browser on a computer, sign in, and print from this screen.")
+              : (sheets.qrReady && d.students.length > 0 && <Btn onClick={()=>{ try { window.print(); } catch(e) { console.error("[exam print]", e); } }}>Print or save as PDF</Btn>)}
+            {!inApp && <div style={{ fontSize:11, color:"#64748b" }}>In the print window choose paper size A4, margins "None" and scale 100%. Print on one side only.</div>}
+          </div>
+        </Card>
+        <Card>
+          <Ttl>Questions and their topics</Ttl>
+          {d.questions.map(q=>(
+            <div key={q.q_no} style={{ padding:"8px 0", borderBottom:"1px solid #f1f5f9", fontSize:12, color:"#1e293b" }}>
+              <b>Q {q.label}</b> · {Number(q.max_marks)} marks
+              <div style={{ color:"#64748b", marginTop:2 }}>Ch {q.chapter_no} · {q.chapter_name} → {q.topic}</div>
+            </div>
+          ))}
+          <div style={{ fontSize:11, color:"#64748b", marginTop:8 }}>Topics are not printed on the sheet. Error codes on this sheet: {d.codes.map(c=>c.code).join(", ")}</div>
+        </Card>
+        {sheets.qrReady && sample && (
+          <Card>
+            <Ttl>Preview — first page</Ttl>
+            <div style={{ width:"100%", overflow:"hidden", border:"1px solid #e2e8f0", borderRadius:8, height:440 }}>
+              <div style={{ transform:"scale(0.39)", transformOrigin:"top left", width:"210mm" }}>
+                <ExamSheetPage data={d} student={sample} blocks={pages[0]} pageNo={1} pageCount={pages.length} />
+              </div>
+            </div>
+          </Card>
+        )}
+        {host && sheets.qrReady && ReactDOM.createPortal(<ExamSheets data={d} students={chosen} />, host)}
+      </div>
+    );
+  }
+
+  // ── Paper form ──
+  if (form) {
+    const topics = (setup && setup.topics) || [];
+    const chapterOpts = examChapterOptions(topics);
+    return (
+      <div style={{ display:"flex", flexDirection:"column", gap:12 }}>
+        <Card>
+          <div style={{ display:"flex", justifyContent:"space-between", alignItems:"center", marginBottom:10 }}>
+            <Ttl>{form.id ? "Edit exam paper" : "New exam paper"}</Ttl>
+            {smallBtn("← Back", ()=>{ setForm(null); setErr(""); })}
+          </div>
+          <div style={{ display:"flex", flexDirection:"column", gap:10 }}>
+            {form.id
+              ? <div style={{ fontSize:12, color:"#64748b" }}>Class {klass}{section} · {(subjects.find(s=>s.subject_id === form.subjectId) || {}).subject_name || ""}</div>
+              : <Sel label={"Subject · Class " + klass + section} value={form.subjectId}
+                  onChange={e=>{ const v = e.target.value; setForm(f=>({ ...f, subjectId:v, questions:f.questions.map(q=>({ ...q, chapter:"", sub_concept_id:"" })) })); }}
+                  options={subjects.map(s=>({ value:s.subject_id, label:s.subject_name }))} />}
+            <Sel label="Exam" value={form.examType} onChange={e=>{ const v = e.target.value; setForm(f=>({ ...f, examType:v })); }} options={EXAM_TYPES} />
+            <Inp label="Exam date" type="date" value={form.examDate} onChange={e=>{ const v = e.target.value; setForm(f=>({ ...f, examDate:v })); }} />
+            <Inp label="Title printed on the sheet" value={form.title} placeholder="e.g. Class Test 3 — French Revolution"
+              onChange={e=>{ const v = e.target.value; setForm(f=>({ ...f, title:v })); }} />
+          </div>
+        </Card>
+        {!setup && !err && <Card><div style={{ fontSize:12, color:"#64748b" }}>Loading topics…</div></Card>}
+        {setup && topics.length === 0 && <Card>{note("No topics are loaded for this subject yet, so questions cannot be linked to topics.", "bad")}</Card>}
+        {setup && form.questions.map((q, i)=>{
+          const inChapter = topics.filter(t=>t.chapter_id === q.chapter);
+          return (
+            <Card key={i}>
+              <div style={{ display:"flex", justifyContent:"space-between", alignItems:"center", marginBottom:8 }}>
+                <div style={{ fontSize:13, fontWeight:800, color:"#1e293b" }}>Question {i + 1}</div>
+                {form.questions.length > 1 && smallBtn("Remove", ()=>setForm(f=>({ ...f, askLock:false, questions:f.questions.filter((_, j)=>j !== i) })), "#C53030")}
+              </div>
+              <div style={{ display:"flex", flexDirection:"column", gap:8 }}>
+                <div style={{ display:"flex", gap:8 }}>
+                  <div style={{ flex:1 }}><Inp label="Number on paper" value={q.label} placeholder={String(i + 1)} onChange={e=>setQ(i, { label:e.target.value.slice(0, 12) })} /></div>
+                  <div style={{ flex:1 }}><Inp label="Marks" type="number" value={q.max_marks} onChange={e=>setQ(i, { max_marks:e.target.value })} /></div>
+                </div>
+                <Sel label="Chapter" value={q.chapter} onChange={e=>setQ(i, { chapter:e.target.value, sub_concept_id:"" })}
+                  options={[{ value:"", label:"Choose a chapter…" }].concat(chapterOpts)} />
+                {q.chapter && (
+                  <Sel label="Topic this question tests" value={q.sub_concept_id} onChange={e=>setQ(i, { sub_concept_id:e.target.value })}
+                    options={[{ value:"", label:"Choose a topic…" }].concat(inChapter.map(t=>({ value:t.sub_concept_id, label:t.topic })))} />
+                )}
+                <Sel label="Space for the answer" value={q.answer_lines} onChange={e=>setQ(i, { answer_lines:Number(e.target.value) })} options={EXAM_LINE_CHOICES} />
+              </div>
+            </Card>
+          );
+        })}
+        {setup && (
+          <Card>
+            <div style={{ display:"flex", flexDirection:"column", gap:10 }}>
+              {form.questions.length < 60 && smallBtn("+ Add a question", ()=>setForm(f=>({ ...f, askLock:false, questions:f.questions.concat([blankQ(f.questions[f.questions.length - 1])]) })))}
+              <div style={{ fontSize:12, color:"#1e293b", fontWeight:700 }}>
+                {form.questions.length} question(s) · {examTotal(form.questions)} marks · {examPaginate(form.questions).length} page(s) per student
+              </div>
+              <div style={{ fontSize:11, color:"#64748b" }}>Error codes printed for this subject: {setup.codes.map(c=>c.code).join(", ")}</div>
+              {err && note(err, "bad")}
+              {form.askLock && note("After locking, the questions, marks and topics cannot be changed, because printed sheets depend on them. Tap Lock again to confirm.")}
+              <Btn onClick={()=>{ if (!busy) saveDraft(false); }} bg="#475569">{busy || "Save draft"}</Btn>
+              <Btn onClick={()=>{ if (!busy) lockPaper(); }}>{form.askLock ? "Lock — yes, the paper is final" : "Lock paper and make answer sheets"}</Btn>
+            </div>
+          </Card>
+        )}
+        {!setup && err && <Card>{note(err, "bad")}</Card>}
+      </div>
+    );
+  }
+
+  // ── List ──
+  return (
+    <div style={{ display:"flex", flexDirection:"column", gap:12 }}>
+      <Card>
+        <Ttl>🧾 Exam papers{isTeacher && klass ? " · Class " + klass + section : ""}</Ttl>
+        <div style={{ fontSize:12, color:"#64748b", marginBottom:12 }}>
+          Set up a paper once: each question, its marks and the topic it tests. Then print one answer sheet per student, with a QR code and the error codes of the subject.
+        </div>
+        {loadErr && note(loadErr, "bad")}
+        {err && <div style={{ marginBottom:10 }}>{note(err, "bad")}</div>}
+        {isTeacher && !klass && note("Choose a class first.")}
+        {isTeacher && klass && subjects.length === 0 && papers !== null && !loadErr &&
+          note("You are not listed as teaching a subject in Class " + klass + section + ", so you cannot set a paper here.")}
+        {isTeacher && subjects.length > 0 && <Btn onClick={startNew}>+ New exam paper</Btn>}
+      </Card>
+      {papers === null && !loadErr && <Card><div style={{ fontSize:12, color:"#64748b" }}>Loading…</div></Card>}
+      {papers !== null && papers.length === 0 && !loadErr && <Card><div style={{ fontSize:12, color:"#64748b" }}>No exam papers yet.</div></Card>}
+      {(papers || []).map(p=>(
+        <Card key={p.id}>
+          <div style={{ display:"flex", justifyContent:"space-between", alignItems:"flex-start", gap:8 }}>
+            <div>
+              <div style={{ fontSize:13, fontWeight:800, color:"#1e293b" }}>{p.title}</div>
+              <div style={{ fontSize:12, color:"#64748b", marginTop:2 }}>
+                {isPrincipal ? "Class " + p.class + p.section + " · " : ""}{p.subject_name} · {p.exam_type} · {examFmtDate(p.exam_date)} · {p.question_count} question(s) · {Number(p.total_marks)} marks
+              </div>
+            </div>
+            {p.status === "locked" ? <Badge text="Locked" color="#2F855A" bg="#F0FFF4" /> : <Badge text="Draft" color="#B7791F" bg="#FFFBEB" />}
+          </div>
+          <div style={{ display:"flex", gap:8, marginTop:10, flexWrap:"wrap" }}>
+            {p.status === "draft" && p.can_edit && smallBtn("Edit", ()=>openDraft(p))}
+            {p.status === "locked" && smallBtn("Answer sheets", ()=>openSheets(p.id))}
+            {p.can_edit && smallBtn(askDiscard === p.id ? "Tap again to discard" : "Discard", ()=>discard(p), "#C53030")}
+          </div>
+        </Card>
+      ))}
+    </div>
+  );
+}
+
 function AdminPanel({ students, setStudents, housePoints, setHousePoints, events, setEvents, assignment, assignments=[], asgIdx=0, onPickAssignment, role }) {
   const [tab, setTab]     = useState("marks");
   const [toast, setToast] = useState("");
@@ -3815,6 +4307,7 @@ function AdminPanel({ students, setStudents, housePoints, setHousePoints, events
     {id:"homework", icon:"📚", label:"Homework"},
     {id:"syllabus", icon:"📘", label:"Syllabus"},
     {id:"sakha",  icon:"🎙️", label:"Sakha"},
+    {id:"exams",  icon:"🧾", label:"Exams"},
     {id:"house",  icon:"🏆", label:"House Pts"},
     {id:"spts",   icon:"⭐", label:"Stu. Pts"},
     {id:"events", icon:"🎯", label:"Events"},
@@ -3914,6 +4407,11 @@ function AdminPanel({ students, setStudents, housePoints, setHousePoints, events
       {/* SAKHA — Stage 8: record a period, confirm what was covered */}
       {tab==="sakha" && (
         <SakhaTab assignment={assignment} role={role} showToast={showToast} />
+      )}
+
+      {/* EXAMS — Stage 9: paper setup and printable answer sheets */}
+      {tab==="exams" && (
+        <ExamsTab assignment={assignment} role={role} showToast={showToast} />
       )}
 
       {/* HOUSE POINTS */}
