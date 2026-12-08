@@ -498,131 +498,356 @@ function FamilyHome({ role }) {
           );
         })}
       </Card>
+
+      <FamilyRecordings />
     </React.Fragment>
   );
 }
 function StudentHome() { return <FamilyHome role="Student" />; }
+function ParentHome() { return <FamilyHome role="Parent" />; }
 
-function StudentHouses({ housePoints, students }) {
-  const sorted = Object.entries(housePoints).sort((a,b)=>b[1]-a[1]);
-  const max = sorted[0][1];
+// ─── Houses and events — Stage 12: saved in the database, same for everyone ───
+const HOUSE_NAMES = ["Red","Blue","Green","Yellow"];
+const POINT_CATEGORIES = ["Academic","Sports","Cultural","Behaviour","Other"];
+function HouseBoard({ refresh }) {
+  const [board, setBoard] = useState(null);
+  const [err, setErr] = useState("");
+  useEffect(()=>{
+    let alive = true;
+    (async ()=>{
+      try {
+        const res = await db.rpc("house_board");
+        if (!alive) return;
+        if (res.error) { console.error("[house board]", res.error); setErr(dbErrText(res.error)); return; }
+        setErr(""); setBoard(res.data || { totals:[], top_students:[], recent:[] });
+      } catch(e) { console.error("[house board]", e); if (alive) setErr("Could not load the house board."); }
+    })();
+    return ()=>{ alive = false; };
+  }, [refresh]);
+  if (err) return <Card><div style={{ fontSize:12, color:"#C53030", fontWeight:600 }}>{err}</div></Card>;
+  if (!board) return <Card><div style={{ fontSize:12, color:"#64748b" }}>Loading…</div></Card>;
+  const totals = (board.totals || []).slice().sort((a, b)=>Number(b.points) - Number(a.points));
+  const max = Math.max(1, ...totals.map(t=>Number(t.points)));
+  const any = totals.some(t=>Number(t.points) > 0);
   const medals = ["🥇","🥈","🥉","🏅"];
-  const top = [...students].sort((a,b)=>b.points-a.points);
-
+  return (
+    <React.Fragment>
+      <Card style={{ background:"linear-gradient(135deg,#1a1a2e,#16213e)" }}>
+        <div style={{ textAlign:"center", color:"rgba(255,255,255,0.5)", fontSize:11, fontWeight:700, letterSpacing:2, textTransform:"uppercase", marginBottom:14 }}>House standings</div>
+        {!any && <div style={{ color:"rgba(255,255,255,0.7)", fontSize:12, textAlign:"center", marginBottom:10 }}>No house points have been awarded yet.</div>}
+        {totals.map((t, i)=>{
+          const h = HOUSES[t.house] || {};
+          return (
+            <div key={t.house} style={{ marginBottom:10 }}>
+              <div style={{ display:"flex", justifyContent:"space-between", color:"white", fontSize:13, fontWeight:800, marginBottom:4 }}>
+                <span>{any ? medals[i] + " " : ""}{h.emoji || ""} {t.house}</span><span>{Number(t.points)}</span>
+              </div>
+              <div style={{ height:8, borderRadius:4, background:"rgba(255,255,255,0.12)" }}>
+                <div style={{ height:8, borderRadius:4, width:Math.round(100 * Number(t.points) / max) + "%", background:h.color || "#94a3b8" }} />
+              </div>
+            </div>
+          );
+        })}
+      </Card>
+      {(board.top_students || []).length > 0 && (
+        <Card>
+          <Ttl>⭐ Top students</Ttl>
+          {board.top_students.map((s, i)=>(
+            <div key={i} style={{ display:"flex", justifyContent:"space-between", padding:"6px 0", borderBottom:"1px solid #f1f5f9", fontSize:12, color:"#1e293b" }}>
+              <span>{i + 1}. {s.name} · {s.class}{s.section}{s.house ? " · " + s.house : ""}</span><b>{Number(s.points)}</b>
+            </div>
+          ))}
+        </Card>
+      )}
+      {(board.recent || []).length > 0 && (
+        <Card>
+          <Ttl>Latest points</Ttl>
+          {board.recent.map((p, i)=>(
+            <div key={i} style={{ padding:"6px 0", borderBottom:"1px solid #f1f5f9", fontSize:12, color:"#1e293b" }}>
+              <b>+{Number(p.points)} {p.house}</b>{p.student ? " · " + p.student : ""}
+              <div style={{ fontSize:11, color:"#64748b", marginTop:2 }}>{p.reason} · {p.category} · {examFmtDate(p.date)}</div>
+            </div>
+          ))}
+        </Card>
+      )}
+    </React.Fragment>
+  );
+}
+function StudentHouses() {
   return (
     <div style={{ padding:"16px 16px 80px", display:"flex", flexDirection:"column", gap:14 }}>
-      <div style={{ fontSize:20, fontWeight:900, color:"#1e293b", fontFamily:font }}>🏆 House Leaderboard</div>
-
-      <Card style={{ background:"linear-gradient(135deg,#1a1a2e,#16213e)" }}>
-        <div style={{ textAlign:"center", color:"rgba(255,255,255,0.5)", fontSize:11, fontWeight:700,
-          letterSpacing:2, textTransform:"uppercase", marginBottom:16 }}>Live Standings</div>
-        {sorted.map(([name,pts],i)=>{
-          const h=HOUSES[name];
-          return (
-            <div key={name} style={{ display:"flex", alignItems:"center", gap:10, marginBottom:10 }}>
-              <div style={{ fontSize:18, width:24 }}>{medals[i]}</div>
-              <div style={{ width:70, color:"white", fontWeight:800, fontSize:12 }}>{h.emoji} {name}</div>
-              <div style={{ flex:1, background:"rgba(255,255,255,0.1)", borderRadius:8, height:28, overflow:"hidden" }}>
-                <div style={{ height:"100%", width:`${(pts/max)*100}%`, background:h.gradient, borderRadius:8,
-                  display:"flex", alignItems:"center", justifyContent:"flex-end", paddingRight:8 }}>
-                  <span style={{ color:"white", fontSize:11, fontWeight:800 }}>{pts.toLocaleString()}</span>
-                </div>
-              </div>
-            </div>
-          );
-        })}
-      </Card>
-
-      <div style={{ display:"grid", gridTemplateColumns:"1fr 1fr", gap:10 }}>
-        {sorted.map(([name,pts],i)=>{
-          const h=HOUSES[name];
-          return (
-            <Card key={name} style={{ border:`2px solid ${h.accent}`, background:h.light }}>
-              <div style={{ textAlign:"center" }}>
-                <div style={{ fontSize:28 }}>{h.emoji}</div>
-                <div style={{ fontSize:13, fontWeight:800, color:h.color }}>{name}</div>
-                <div style={{ fontSize:22, fontWeight:900, color:h.color, margin:"6px 0" }}>{pts.toLocaleString()}</div>
-                <div style={{ fontSize:10, color:"#94a3b8" }}>points</div>
-                {i===0&&<div style={{ marginTop:6, fontSize:10, fontWeight:800, color:h.color }}>👑 LEADING</div>}
-              </div>
-            </Card>
-          );
-        })}
-      </div>
-
-      <Card>
-        <Ttl>⭐ Top Point Earners</Ttl>
-        {top.map((s,i)=>{
-          const h=HOUSES[s.house];
-          return (
-            <div key={s.id} style={{ display:"flex", alignItems:"center", gap:10, padding:"10px 0",
-              borderBottom:i<top.length-1?"1px solid #f1f5f9":"none" }}>
-              <div style={{ fontSize:16, width:24, textAlign:"center" }}>{medals[i]||`${i+1}`}</div>
-              <Avatar initials={s.avatar} house={s.house} size={36} />
-              <div style={{ flex:1 }}>
-                <div style={{ fontSize:13, fontWeight:700, color:"#1e293b" }}>{s.name}</div>
-                <div style={{ fontSize:11, color:"#94a3b8" }}>Class {s.class} · {h.emoji} {s.house}</div>
-              </div>
-              <div style={{ fontSize:14, fontWeight:800, color:h.color }}>{s.points} pts</div>
-            </div>
-          );
-        })}
-      </Card>
+      <div style={{ fontSize:20, fontWeight:900, color:"#1e293b", fontFamily:font }}>🏆 Houses</div>
+      <HouseBoard refresh={0} />
     </div>
   );
 }
 
-function StudentEvents({ events }) {
-  const [filter, setFilter] = useState("All");
-  const cats = ["All","Academic","Sports","Cultural"];
-  const filtered = filter==="All"?events:events.filter(e=>e.category===filter);
-  const cc = { Academic:{bg:"#EBF8FF",color:"#3182CE"}, Sports:{bg:"#F0FFF4",color:"#38A169"}, Cultural:{bg:"#FAF5FF",color:"#805AD5"} };
-
+function PointsAdmin({ assignment, showToast }) {
+  const [mode, setMode]       = useState("house");
+  const [house, setHouse]     = useState("Red");
+  const [points, setPoints]   = useState("5");
+  const [category, setCategory] = useState("Academic");
+  const [reason, setReason]   = useState("");
+  const [sections, setSections] = useState([]);
+  const [cs, setCs]           = useState(assignment ? assignment.class + "|" + assignment.section : "");
+  const [students, setStudents] = useState([]);
+  const [sid, setSid]         = useState("");
+  const [busy, setBusy]       = useState(false);
+  const [err, setErr]         = useState("");
+  const [refresh, setRefresh] = useState(0);
+  useEffect(()=>{
+    let alive = true;
+    (async ()=>{
+      try {
+        const res = await db.rpc("staff_class_sections");
+        if (!alive) return;
+        if (res.error) { console.error("[points classes]", res.error); return; }
+        setSections(res.data || []);
+        if (!cs && res.data && res.data[0]) setCs(res.data[0].class + "|" + res.data[0].section);
+      } catch(e) { console.error("[points classes]", e); }
+    })();
+    return ()=>{ alive = false; };
+  }, []);
+  useEffect(()=>{
+    let alive = true;
+    if (!cs) { setStudents([]); return; }
+    (async ()=>{
+      try {
+        const p = cs.split("|");
+        const res = await db.rpc("staff_class_students", { p_class:p[0], p_section:p[1] });
+        if (!alive) return;
+        if (res.error) { console.error("[points students]", res.error); setErr(dbErrText(res.error)); return; }
+        setStudents(res.data || []);
+      } catch(e) { console.error("[points students]", e); }
+    })();
+    return ()=>{ alive = false; };
+  }, [cs, refresh]);
+  const student = students.find(s=>s.student_id === sid) || null;
+  const setHouseFor = async (h) => {
+    if (busy) return;
+    setBusy(true); setErr("");
+    try {
+      const res = await db.rpc("student_house_set", { p_student_id:sid, p_house:h });
+      if (res.error) { console.error("[house set]", res.error); setErr(dbErrText(res.error)); return; }
+      showToast(student.name + " is now in " + h + " House"); setRefresh(r=>r + 1);
+    } catch(e) { console.error("[house set]", e); setErr("Could not set the house. Try again."); }
+    finally { setBusy(false); }
+  };
+  const award = async () => {
+    if (busy) return;
+    const n = Number(points);
+    if (!(n >= 1 && n <= 100) || Math.floor(n) !== n) { setErr("Points must be a whole number from 1 to 100."); return; }
+    if (reason.trim().length < 3) { setErr("Write the reason for the points."); return; }
+    if (mode === "student" && !student) { setErr("Choose a student."); return; }
+    if (mode === "student" && !student.house) { setErr("This student has no house yet. Set the house first."); return; }
+    setBusy(true); setErr("");
+    try {
+      const res = await db.rpc("house_points_award", { p_house:mode === "house" ? house : null, p_points:n, p_reason:reason.trim(),
+        p_category:category, p_student_id:mode === "student" ? sid : null });
+      if (res.error) { console.error("[points award]", res.error); setErr(dbErrText(res.error)); return; }
+      showToast("+" + n + " points to " + (mode === "house" ? house + " House" : student.name + " (" + student.house + ")"));
+      setReason(""); setRefresh(r=>r + 1);
+    } catch(e) { console.error("[points award]", e); setErr("Could not save the points. Try again."); }
+    finally { setBusy(false); }
+  };
+  const chip = (on, label, onClick, key)=>(
+    <button key={key || label} onClick={onClick} style={{ padding:"8px 14px", borderRadius:20, cursor:"pointer", fontFamily:font, fontWeight:800, fontSize:12,
+      border:"1.5px solid " + (on ? "#1a1a2e" : "#e2e8f0"), background:on ? "#1a1a2e" : "white", color:on ? "white" : "#475569" }}>{label}</button>
+  );
   return (
-    <div style={{ padding:"16px 16px 80px", display:"flex", flexDirection:"column", gap:14 }}>
-      <div style={{ fontSize:20, fontWeight:900, color:"#1e293b", fontFamily:font }}>📅 Events & Activities</div>
-      <div style={{ display:"flex", gap:8, overflowX:"auto" }}>
-        {cats.map(c=>(
-          <button key={c} onClick={()=>setFilter(c)} style={{ padding:"8px 16px", borderRadius:20, border:"none",
-            cursor:"pointer", whiteSpace:"nowrap", background:filter===c?"#1a1a2e":"#f1f5f9",
-            color:filter===c?"white":"#64748b", fontWeight:700, fontSize:12, fontFamily:font }}>{c}</button>
+    <React.Fragment>
+      <Card>
+        <Ttl>🏆 Award points</Ttl>
+        <div style={{ display:"flex", flexDirection:"column", gap:10 }}>
+          <div style={{ display:"flex", gap:8 }}>{chip(mode === "house", "To a house", ()=>{ setMode("house"); setErr(""); })}{chip(mode === "student", "To a student", ()=>{ setMode("student"); setErr(""); })}</div>
+          {mode === "house" ? (
+            <div style={{ display:"flex", gap:8, flexWrap:"wrap" }}>{HOUSE_NAMES.map(h=>chip(house === h, (HOUSES[h] ? HOUSES[h].emoji + " " : "") + h, ()=>setHouse(h), h))}</div>
+          ) : (
+            <React.Fragment>
+              {sections.length > 1 && <Sel label="Class" value={cs} onChange={e=>{ setCs(e.target.value); setSid(""); }}
+                options={sections.map(x=>({ value:x.class + "|" + x.section, label:"Class " + x.class + x.section }))} />}
+              <Sel label="Student" value={sid} onChange={e=>{ setSid(e.target.value); setErr(""); }}
+                options={[{ value:"", label:"Choose a student…" }].concat(students.map(s=>({ value:s.student_id,
+                  label:(s.roll_number ? s.roll_number + " · " : "") + s.name + (s.house ? " · " + s.house : " · no house") + (Number(s.points) ? " · " + Number(s.points) + " pts" : "") })))} />
+              {student && !student.house && (
+                <div style={{ background:"#FFFBEB", border:"1px solid #F6E05E", borderRadius:10, padding:"9px 12px" }}>
+                  <div style={{ fontSize:12, fontWeight:700, color:"#975A16", marginBottom:8 }}>{student.name} has no house yet. Which house?</div>
+                  <div style={{ display:"flex", gap:8, flexWrap:"wrap" }}>{HOUSE_NAMES.map(h=>chip(false, "Set " + h, ()=>setHouseFor(h), "set" + h))}</div>
+                </div>
+              )}
+            </React.Fragment>
+          )}
+          <div style={{ display:"flex", gap:8 }}>
+            <div style={{ flex:1 }}><Inp label="Points" type="number" value={points} onChange={e=>setPoints(e.target.value)} /></div>
+            <div style={{ flex:2 }}><Sel label="For" value={category} onChange={e=>setCategory(e.target.value)} options={POINT_CATEGORIES} /></div>
+          </div>
+          <Inp label="Reason" value={reason} placeholder="e.g. Won the quiz competition" onChange={e=>setReason(e.target.value)} />
+          {err && <div style={{ fontSize:12, color:"#C53030", fontWeight:600 }}>{err}</div>}
+          <Btn onClick={award}>{busy ? "Saving…" : "Award points"}</Btn>
+        </div>
+      </Card>
+      <HouseBoard refresh={refresh} />
+    </React.Fragment>
+  );
+}
+
+function EventsList({ canAdd, showToast }) {
+  const [events, setEvents] = useState(null);
+  const [err, setErr]       = useState("");
+  const [filter, setFilter] = useState("All");
+  const [tick, setTick]     = useState(0);
+  const [busy, setBusy]     = useState(false);
+  const [ev, setEv]         = useState({ title:"", date:"", category:"Academic", desc:"" });
+  useEffect(()=>{
+    let alive = true;
+    (async ()=>{
+      try {
+        const res = await db.rpc("school_events_list");
+        if (!alive) return;
+        if (res.error) { console.error("[events]", res.error); setErr(dbErrText(res.error)); return; }
+        setErr(""); setEvents(res.data || []);
+      } catch(e) { console.error("[events]", e); if (alive) setErr("Could not load the events."); }
+    })();
+    return ()=>{ alive = false; };
+  }, [tick]);
+  const add = async () => {
+    if (busy) return;
+    if (ev.title.trim().length < 3 || !ev.date) { setErr("Give the event a title and a date."); return; }
+    setBusy(true); setErr("");
+    try {
+      const icon = ev.category === "Sports" ? "🏅" : ev.category === "Cultural" ? "🎭" : "🎯";
+      const res = await db.rpc("school_event_add", { p_title:ev.title.trim(), p_date:ev.date, p_category:ev.category, p_description:ev.desc.trim() || null, p_icon:icon });
+      if (res.error) { console.error("[event add]", res.error); setErr(dbErrText(res.error)); return; }
+      setEv({ title:"", date:"", category:"Academic", desc:"" }); setTick(t=>t + 1);
+      if (showToast) showToast("Event added");
+    } catch(e) { console.error("[event add]", e); setErr("Could not add the event. Try again."); }
+    finally { setBusy(false); }
+  };
+  const cancel = async (e) => {
+    if (busy) return;
+    setBusy(true); setErr("");
+    try {
+      const res = await db.rpc("school_event_cancel", { p_id:e.id });
+      if (res.error) { console.error("[event cancel]", res.error); setErr(dbErrText(res.error)); return; }
+      setTick(t=>t + 1); if (showToast) showToast("Event removed");
+    } catch(x) { console.error("[event cancel]", x); setErr("Could not remove the event. Try again."); }
+    finally { setBusy(false); }
+  };
+  const cc = { Academic:["#3182CE","#EBF8FF"], Sports:["#38A169","#F0FFF4"], Cultural:["#805AD5","#FAF5FF"] };
+  const shown = (events || []).filter(e=>filter === "All" || e.category === filter);
+  return (
+    <React.Fragment>
+      {canAdd && (
+        <Card>
+          <Ttl>🎯 Add an event</Ttl>
+          <div style={{ display:"flex", flexDirection:"column", gap:10 }}>
+            <Inp label="Title" value={ev.title} onChange={e=>{ const v = e.target.value; setEv(p=>({ ...p, title:v })); }} />
+            <Inp label="Date" type="date" value={ev.date} onChange={e=>{ const v = e.target.value; setEv(p=>({ ...p, date:v })); }} />
+            <Sel label="Kind" value={ev.category} onChange={e=>{ const v = e.target.value; setEv(p=>({ ...p, category:v })); }} options={["Academic","Sports","Cultural"]} />
+            <Inp label="Details (optional)" value={ev.desc} onChange={e=>{ const v = e.target.value; setEv(p=>({ ...p, desc:v })); }} />
+            <Btn onClick={add}>{busy ? "Saving…" : "Add event"}</Btn>
+          </div>
+        </Card>
+      )}
+      {err && <Card><div style={{ fontSize:12, color:"#C53030", fontWeight:600 }}>{err}</div></Card>}
+      <div style={{ display:"flex", gap:8, flexWrap:"wrap" }}>
+        {["All","Academic","Sports","Cultural"].map(c=>(
+          <button key={c} onClick={()=>setFilter(c)} style={{ padding:"7px 14px", borderRadius:20, cursor:"pointer", fontFamily:font, fontWeight:700, fontSize:12,
+            border:"none", background:filter === c ? "#1a1a2e" : "#e2e8f0", color:filter === c ? "white" : "#475569" }}>{c}</button>
         ))}
       </div>
-      {filtered.map(ev=>{
-        const c=cc[ev.category]||{bg:"#f1f5f9",color:"#64748b"};
+      {events === null && !err && <Card><div style={{ fontSize:12, color:"#64748b" }}>Loading…</div></Card>}
+      {events !== null && shown.length === 0 && <Card><div style={{ fontSize:12, color:"#64748b" }}>No events have been added yet.</div></Card>}
+      {shown.map(e=>{
+        const tone = cc[e.category] || cc.Academic;
         return (
-          <Card key={ev.id}>
-            <div style={{ display:"flex", gap:12 }}>
-              <div style={{ width:52, height:52, borderRadius:14, background:c.bg,
-                display:"flex", alignItems:"center", justifyContent:"center", fontSize:24, flexShrink:0 }}>{ev.icon}</div>
+          <Card key={e.id}>
+            <div style={{ display:"flex", gap:12, alignItems:"flex-start" }}>
+              <div style={{ fontSize:26 }}>{e.icon}</div>
               <div style={{ flex:1 }}>
-                <div style={{ display:"flex", justifyContent:"space-between", alignItems:"flex-start" }}>
-                  <div style={{ fontSize:14, fontWeight:800, color:"#1e293b", flex:1 }}>{ev.title}</div>
-                  <Badge text={ev.category} color={c.color} bg={c.bg} />
-                </div>
-                <div style={{ fontSize:12, color:"#94a3b8", marginTop:2 }}>📆 {ev.date}</div>
-                <div style={{ fontSize:12, color:"#64748b", marginTop:4 }}>{ev.desc}</div>
+                <div style={{ fontSize:14, fontWeight:800, color:"#1e293b" }}>{e.title}</div>
+                <div style={{ fontSize:12, color:"#64748b", marginTop:2 }}>{examFmtDate(e.event_date)}</div>
+                {e.description && <div style={{ fontSize:12, color:"#475569", marginTop:6 }}>{e.description}</div>}
+                <div style={{ marginTop:6 }}><Badge text={e.category} color={tone[0]} bg={tone[1]} /></div>
               </div>
-            </div>
-            <div style={{ marginTop:12, display:"flex", gap:8 }}>
-              <button style={{ flex:1, padding:"9px", borderRadius:10, background:"#1a1a2e", color:"white",
-                border:"none", cursor:"pointer", fontWeight:700, fontSize:12, fontFamily:font }}>Register</button>
-              <button style={{ padding:"9px 16px", borderRadius:10, background:"#f1f5f9", color:"#64748b",
-                border:"none", cursor:"pointer", fontWeight:700, fontSize:12, fontFamily:font }}>Details</button>
+              {canAdd && e.can_cancel && (
+                <button onClick={()=>cancel(e)} style={{ background:"#FFF5F5", border:"none", color:"#E53E3E", borderRadius:8, padding:"4px 8px",
+                  cursor:"pointer", fontFamily:font, fontWeight:700, fontSize:11 }}>Remove</button>
+              )}
             </div>
           </Card>
         );
       })}
+    </React.Fragment>
+  );
+}
+function StudentEvents() {
+  return (
+    <div style={{ padding:"16px 16px 80px", display:"flex", flexDirection:"column", gap:14 }}>
+      <div style={{ fontSize:20, fontWeight:900, color:"#1e293b", fontFamily:font }}>📅 Events</div>
+      <EventsList canAdd={false} />
     </div>
   );
 }
+function ParentEvents() { return <StudentEvents />; }
 
-// ─── PARENT SCREENS ─────────────────────────────────────────────────────────
-
-function ParentHome() { return <FamilyHome role="Parent" />; }
-
-function ParentEvents({ events }) {
-  return <StudentEvents events={events} />;
+// Confirmed recordings of the family's own class. Audio only.
+function FamilyRecordings() {
+  const [list, setList] = useState(null);
+  const [play, setPlay] = useState({});   // session id -> "loading" | url | { error }
+  useEffect(()=>{
+    let alive = true;
+    (async ()=>{
+      try {
+        const res = await db.rpc("sakha_family_sessions");
+        if (!alive) return;
+        if (res.error) { console.error("[family recordings]", res.error); setList([]); return; }
+        setList(res.data || []);
+      } catch(e) { console.error("[family recordings]", e); if (alive) setList([]); }
+    })();
+    return ()=>{ alive = false; };
+  }, []);
+  const load = async (sid) => {
+    if (play[sid]) return;
+    setPlay(p=>({ ...p, [sid]:"loading" }));
+    try {
+      const listed = await db.storage.from("sakha-audio").list(sid, { limit:1000 });
+      if (listed.error) throw listed.error;
+      const names = (listed.data || []).map(o=>o.name).filter(Boolean).sort((a, b)=>a.localeCompare(b, "en", { numeric:true }));
+      if (!names.length) { setPlay(p=>({ ...p, [sid]:{ error:"No audio is stored for this recording." } })); return; }
+      const parts = [];
+      for (const n of names) {
+        const dl = await db.storage.from("sakha-audio").download(sid + "/" + n);
+        if (dl.error) throw dl.error;
+        parts.push(dl.data);
+      }
+      const ext = (names[0].split(".").pop() || "").toLowerCase();
+      const url = URL.createObjectURL(new Blob(parts, { type:ext === "aac" ? "audio/aac" : (parts[0].type || "audio/mpeg") }));
+      setPlay(p=>({ ...p, [sid]:url }));
+    } catch(e) { console.error("[family audio]", e); setPlay(p=>({ ...p, [sid]:{ error:"Could not load the audio. Try again later." } })); }
+  };
+  if (!list || list.length === 0) return null;
+  return (
+    <Card>
+      <Ttl>🎧 Class recordings</Ttl>
+      <div style={{ fontSize:11, color:"#64748b", marginBottom:8 }}>Periods recorded in class. Listen again to revise.</div>
+      {list.map(s=>{
+        const st = play[s.id];
+        return (
+          <div key={s.id} style={{ padding:"8px 0", borderBottom:"1px solid #f1f5f9" }}>
+            <div style={{ fontSize:13, fontWeight:700, color:"#1e293b" }}>{s.subject_name} · {examFmtDate(s.started_at)}</div>
+            <div style={{ fontSize:11, color:"#64748b", marginTop:2 }}>Class {s.class}{s.section}{s.duration_seconds ? " · " + Math.max(1, Math.round(s.duration_seconds / 60)) + " min" : ""}{s.topics ? " · " + s.topics : ""}</div>
+            <div style={{ marginTop:6 }}>
+              {typeof st === "string" && st !== "loading" ? <audio controls src={st} style={{ width:"100%" }} />
+                : st && st.error ? <div style={{ fontSize:11, color:"#C53030" }}>{st.error}</div>
+                : <button onClick={()=>load(s.id)} style={{ padding:"6px 12px", borderRadius:10, border:"1.5px solid #1a1a2e", background:"white", color:"#1a1a2e",
+                    fontWeight:800, fontSize:12, cursor:"pointer", fontFamily:font }}>{st === "loading" ? "Loading…" : "▶ Play"}</button>}
+            </div>
+          </div>
+        );
+      })}
+    </Card>
+  );
 }
 
 // ─── TEACHER / ADMIN SCREENS ─────────────────────────────────────────────────
@@ -3053,6 +3278,22 @@ function SakhaTab({ assignment, role, showToast }) {
   const fileRef = useRef(null);
   const liveRef = useRef(null);
   liveRef.current = live;
+  // A recording that was uploaded but never sent for processing is sent again by itself, once.
+  const retried = useRef({});
+  useEffect(()=>{
+    if (!isTeacher || !sessions || live || busy) return;
+    const stuck = sessions.filter(x=>x.is_mine && x.status === "uploaded" && !retried.current[x.id]
+      && Date.now() - new Date(x.started_at).getTime() > 5 * 60 * 1000);
+    if (!stuck.length) return;
+    stuck.forEach(x=>{ retried.current[x.id] = true; });
+    (async ()=>{
+      for (const x of stuck) {
+        const why = await sakhaSendForProcessing(x.id);
+        if (why) console.error("[sakha auto retry]", x.id, why);
+      }
+      setTick(t=>t + 1);
+    })();
+  }, [sessions, live, busy]);
 
   const klass   = assignment ? String(assignment.class) : "";
   const section = assignment ? String(assignment.section) : "";
@@ -4533,8 +4774,7 @@ function AdminPanel({ students, setStudents, housePoints, setHousePoints, events
     {id:"syllabus", icon:"📘", label:"Syllabus"},
     {id:"sakha",  icon:"🎙️", label:"Sakha"},
     {id:"exams",  icon:"🧾", label:"Exams"},
-    {id:"house",  icon:"🏆", label:"House Pts"},
-    {id:"spts",   icon:"⭐", label:"Stu. Pts"},
+    {id:"house",  icon:"🏆", label:"Points"},
     {id:"events", icon:"🎯", label:"Events"},
   ];
 
@@ -4573,17 +4813,6 @@ function AdminPanel({ students, setStudents, housePoints, setHousePoints, events
         {assignments.length===1 && (
           <div style={{ fontSize:12, fontWeight:700, opacity:0.8, marginBottom:12 }}>Class {assignment.class}-{assignment.section}</div>
         )}
-        <div style={{ display:"flex", gap:8 }}>
-          {[[`${students.length}`,"Students","👩‍🎓"],
-            [`${Object.values(housePoints).reduce((a,b)=>a+b,0).toLocaleString()}`,"Total Pts","🏆"],
-            [`${events.length}`,"Events","📅"]].map(([v,l,icon])=>(
-            <div key={l} style={{ flex:1, background:"rgba(255,255,255,0.08)", borderRadius:10, padding:"8px", textAlign:"center" }}>
-              <div style={{ fontSize:14 }}>{icon}</div>
-              <div style={{ fontSize:15, fontWeight:900, marginTop:2 }}>{v}</div>
-              <div style={{ fontSize:9, opacity:0.6, fontWeight:700 }}>{l}</div>
-            </div>
-          ))}
-        </div>
       </Card>
 
       {/* Sub-tabs */}
@@ -4639,99 +4868,11 @@ function AdminPanel({ students, setStudents, housePoints, setHousePoints, events
         <ExamsTab assignment={assignment} role={role} showToast={showToast} />
       )}
 
-      {/* HOUSE POINTS */}
-      {tab==="house" && (
-        <Card>
-          <Ttl>🏆 Award House Points</Ttl>
-          <div style={{ display:"flex", flexDirection:"column", gap:10 }}>
-            {Object.entries(housePoints).map(([name,pts])=>{
-              const h=HOUSES[name];
-              return (
-                <div key={name} style={{ background:h.light, borderRadius:12, padding:12, border:`1.5px solid ${h.accent}` }}>
-                  <div style={{ display:"flex", justifyContent:"space-between", alignItems:"center", marginBottom:8 }}>
-                    <div style={{ fontSize:14, fontWeight:800, color:h.color }}>{h.emoji} {name} House</div>
-                    <div style={{ fontSize:18, fontWeight:900, color:h.color }}>{pts.toLocaleString()}</div>
-                  </div>
-                  <div style={{ display:"flex", gap:8, alignItems:"center" }}>
-                    <input type="number" placeholder="+ Add points" value={houseAdd[name]||""}
-                      onChange={e=>setHouseAdd(p=>({...p,[name]:e.target.value}))}
-                      style={{ flex:1, padding:"9px 10px", borderRadius:8, border:`1.5px solid ${h.accent}`,
-                        fontSize:14, fontFamily:font, color:h.color, fontWeight:800, background:"white" }} />
-                    <span style={{ fontSize:12, fontWeight:700, color:h.color }}>pts</span>
-                  </div>
-                </div>
-              );
-            })}
-            <Btn onClick={saveHouse}>Save House Points ✓</Btn>
-          </div>
-        </Card>
-      )}
+      {/* POINTS — Stage 12: saved to the database */}
+      {tab==="house" && <PointsAdmin assignment={assignment} showToast={showToast} />}
 
-      {/* STUDENT POINTS */}
-      {tab==="spts" && (
-        <Card>
-          <Ttl>⭐ Award Student Points</Ttl>
-          <div style={{ display:"flex", flexDirection:"column", gap:12 }}>
-            <Sel label="Select Student" value={ptId} onChange={e=>setPtId(e.target.value)} options={studentOpts} />
-            <div style={{ background:HOUSES[ptStudent.house].light, borderRadius:10, padding:12,
-              border:`1.5px solid ${HOUSES[ptStudent.house].accent}` }}>
-              <div style={{ display:"flex", justifyContent:"space-between" }}>
-                <span style={{ fontSize:13, fontWeight:700 }}>{ptStudent.name}</span>
-                <span style={{ fontSize:16, fontWeight:900, color:HOUSES[ptStudent.house].color }}>{ptStudent.points} pts</span>
-              </div>
-            </div>
-            <Inp label="Points to Award" type="number" value={ptAdd} onChange={e=>setPtAdd(e.target.value)} placeholder="e.g. 10" />
-            <Inp label="Reason" value={ptReason} onChange={e=>setPtReason(e.target.value)} placeholder="e.g. Won science quiz" />
-            <Btn onClick={savePt} bg="#38A169">Award Points ✓</Btn>
-          </div>
-          <div style={{ marginTop:18 }}>
-            <div style={{ fontSize:11, fontWeight:800, color:"#94a3b8", marginBottom:10, textTransform:"uppercase", letterSpacing:1 }}>Current Rankings</div>
-            {[...students].sort((a,b)=>b.points-a.points).map((s,i)=>{
-              const h=HOUSES[s.house];
-              return (
-                <div key={s.id} style={{ display:"flex", alignItems:"center", gap:8, padding:"8px 0",
-                  borderBottom:i<students.length-1?"1px solid #f1f5f9":"none" }}>
-                  <div style={{ fontSize:14, width:22 }}>{medals[i]||`${i+1}.`}</div>
-                  <div style={{ flex:1, fontSize:12, fontWeight:700, color:"#1e293b" }}>{s.name}</div>
-                  <Badge text={`${h.emoji} ${s.house}`} color={h.color} bg={h.light} />
-                  <div style={{ fontSize:13, fontWeight:800, color:h.color }}>{s.points}</div>
-                </div>
-              );
-            })}
-          </div>
-        </Card>
-      )}
-
-      {/* EVENTS */}
-      {tab==="events" && (
-        <Card>
-          <Ttl>🎯 Add New Event</Ttl>
-          <div style={{ display:"flex", flexDirection:"column", gap:12 }}>
-            <Inp label="Event Title" value={ev.title} onChange={e=>setEv(p=>({...p,title:e.target.value}))} placeholder="e.g. Annual Sports Day" />
-            <Inp label="Date" type="date" value={ev.date} onChange={e=>setEv(p=>({...p,date:e.target.value}))} />
-            <Sel label="Category" value={ev.category} onChange={e=>setEv(p=>({...p,category:e.target.value}))} options={["Academic","Sports","Cultural"]} />
-            <Inp label="Description" value={ev.desc} onChange={e=>setEv(p=>({...p,desc:e.target.value}))} placeholder="Short description" />
-            <Sel label="Icon" value={ev.icon} onChange={e=>setEv(p=>({...p,icon:e.target.value}))} options={["🎯","🔬","🏏","🎭","📐","🏃","🎨","🎵","🏀","🌍"]} />
-            <Btn onClick={addEvent} bg="#3182CE">Add Event ✓</Btn>
-          </div>
-          <div style={{ marginTop:18 }}>
-            <div style={{ fontSize:11, fontWeight:800, color:"#94a3b8", marginBottom:10, textTransform:"uppercase", letterSpacing:1 }}>All Events ({events.length})</div>
-            {events.map((e,i)=>(
-              <div key={e.id} style={{ display:"flex", gap:10, padding:"10px 0",
-                borderBottom:i<events.length-1?"1px solid #f1f5f9":"none", alignItems:"center" }}>
-                <div style={{ fontSize:22 }}>{e.icon}</div>
-                <div style={{ flex:1 }}>
-                  <div style={{ fontSize:13, fontWeight:700, color:"#1e293b" }}>{e.title}</div>
-                  <div style={{ fontSize:11, color:"#94a3b8" }}>{e.date} · {e.category}</div>
-                </div>
-                <button onClick={()=>setEvents(p=>p.filter(x=>x.id!==e.id))}
-                  style={{ background:"#FFF5F5", border:"none", color:"#E53E3E", borderRadius:8,
-                    padding:"4px 8px", cursor:"pointer", fontFamily:font, fontWeight:700, fontSize:11 }}>✕</button>
-              </div>
-            ))}
-          </div>
-        </Card>
-      )}
+      {/* EVENTS — Stage 12: saved to the database */}
+      {tab==="events" && <EventsList canAdd={true} showToast={showToast} />}
     </div>
   );
 }
@@ -5341,14 +5482,14 @@ function App() {
   const renderContent = () => {
     if (role==="Student") {
       if (activeTab==="home")   return <StudentHome />;
-      if (activeTab==="houses") return <StudentHouses housePoints={housePoints} students={students} />;
+      if (activeTab==="houses") return <StudentHouses />;
       if (activeTab==="learn")  return <StudyScreen student={students[0]} />;
-      if (activeTab==="events") return <StudentEvents events={events} />;
+      if (activeTab==="events") return <StudentEvents />;
     }
     if (role==="Parent") {
       if (activeTab==="home")   return <ParentHome />;
       if (activeTab==="learn")  return <StudyScreen student={students[0]} />;
-      if (activeTab==="events") return <ParentEvents events={events} />;
+      if (activeTab==="events") return <ParentEvents />;
     }
     if (role==="Teacher" || role==="Principal") {
       return <AdminPanel students={students} setStudents={setStudents}
