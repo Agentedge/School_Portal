@@ -43,6 +43,8 @@ GTM constraint: Telugu AI tutor content tied to SCERT syllabus. School product i
 
 - **Stage 12 (2026-12-09)**: House points, student points and events are **saved in the database** (`house_points`, and `events` with `event_type = 'school_event'`). Admin **Points** tab awards to a house or to a student; a student's points go to the student's own house, and a student with no house must be given one first (`student_house_set`, own class only). Students and parents see the real house board and events; the invented totals and sample events are no longer shown. Families get **Class recordings** on the home screen (`sakha_family_sessions`, confirmed recordings of their own class-section, audio only). Sakha re-sends by itself a recording left at "uploaded" for over five minutes. `tests/chk.js` now also fails when a screen piece is used but not defined. Leftover: `AdminPanel` still carries unused on-screen state (`INITIAL_HOUSE_POINTS`, `INITIAL_EVENTS`, `INITIAL_STUDENTS`); nothing displays it.
 
+- **Stage 13 (2026-12-09)**: A red **no-internet notice** at the top of every screen while the device is offline. Teacher and principal screens widen to 760px on a computer; family screens stay phone-width. Not checked by eye on a real computer screen.
+
 ### Still on mock data
 - ClassOverview / Performance / Insights tabs (teacher view)
 - Study tab quizzes: empty ("coming soon")
