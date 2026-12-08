@@ -41,10 +41,10 @@ GTM constraint: Telugu AI tutor content tied to SCERT syllabus. School product i
 
 - **Stage 11 (2026-12-09)**: Exam results loop, answer-sheet method steps 4 and 5. In **Exams**, a locked paper has **Enter marks**: one student at a time, marks per question plus the mistake code (the nine circles), a Full button, Absent, partial saves. Results live in `exam_results` (`source` typed or scanned; the photo reader, still NOT built, will write `scanned` rows to the same table). When every question of a student is entered the total is upserted into `biz_001.marks` (same exam_type and exam_date), so Marks and Exams are one entry. The Marks screen shows question averages, the most common mistake and topics where the class scored under 60% (5+ results). Those topics also enter Sakha's revise list (`sakha_prep`, third source). Student and parent home screens show **Where to improve** (`family_exam_feedback`, own child only). A paper can be copied to another section the teacher teaches (`exam_paper_copy`). A paper with marks cannot be discarded.
 
+- **Stage 12 (2026-12-09)**: House points, student points and events are **saved in the database** (`house_points`, and `events` with `event_type = 'school_event'`). Admin **Points** tab awards to a house or to a student; a student's points go to the student's own house, and a student with no house must be given one first (`student_house_set`, own class only). Students and parents see the real house board and events; the invented totals and sample events are no longer shown. Families get **Class recordings** on the home screen (`sakha_family_sessions`, confirmed recordings of their own class-section, audio only). Sakha re-sends by itself a recording left at "uploaded" for over five minutes. `tests/chk.js` now also fails when a screen piece is used but not defined. Leftover: `AdminPanel` still carries unused on-screen state (`INITIAL_HOUSE_POINTS`, `INITIAL_EVENTS`, `INITIAL_STUDENTS`); nothing displays it.
+
 ### Still on mock data
 - ClassOverview / Performance / Insights tabs (teacher view)
-- Student **Houses** and **Events** tabs, parent **Events** tab (invented house totals and events)
-- Admin House Pts / Stu. Pts / Events tabs: held on screen only, lost on refresh
 - Study tab quizzes: empty ("coming soon")
 - The teacher's homework UI is wired; parent/student READ-only homework views are filed as **B-43 (MEDIUM)** — Phase 2 work.
 
@@ -235,6 +235,7 @@ All migrations live in `sql/` in this repo. **Several migrations (M016, M017, M0
 | 043 | `043_exam_papers_and_answer_sheets.sql` | 2026-12-02 | `exam_papers`, `exam_paper_questions`, shared `ae_curriculum.error_codes` (39 rows: 6 subject groups x 6 + 3 universal). Functions `exam_setup`, `exam_paper_save`, `exam_paper_lock`, `exam_paper_discard`, `exam_my_papers`, `exam_all_papers`, `exam_paper_data`. Only a teacher who teaches the subject to that class-section can set a paper; the principal can read and print. | — |
 | 044 | `044_family_overview.sql` | 2026-12-09 | `family_overview()`: one read-only function for the student and parent home screens. Student gets own record, parent gets linked children, everyone else an empty list. | — |
 | 045 | `045_exam_results.sql` | 2026-12-09 | `exam_results`, `exam_absentees`; `exam_results_save` (rolls totals into `marks`), `exam_results_sheet`, `family_exam_feedback`, `exam_copy_targets`, `exam_paper_copy`; `exam_paper_discard` refuses a paper with marks; `sakha_prep` revise list gains exam topics. | — |
+| 046 | `046_houses_events_family_recordings.sql` | 2026-12-09 | Functions only: `house_points_award`, `house_board`, `student_house_set`, `staff_class_sections`, `staff_class_students`, `school_events_list` / `_add` / `_cancel`, `sakha_family_sessions`. No direct table writes from the app. | — |
 
 ## Open Backlog
 

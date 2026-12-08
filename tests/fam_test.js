@@ -5,8 +5,8 @@ const React=require('react'), RDC=require('react-dom/client'), ReactDOM=require(
 const src=fs.readFileSync(require('path').join(__dirname,'..','index.html'),'utf8').match(/<script type="text\/babel">([\s\S]*?)<\/script>/)[1];
 const ui=src.slice(src.indexOf('const font '), src.indexOf('// ─── Change password'));
 const pwd=src.slice(src.indexOf('// ─── Change password'), src.indexOf('function LoginScreen'));
-const fam=src.slice(src.indexOf('// ─── Family home'), src.indexOf('function StudentHouses('));
-const par=src.slice(src.indexOf('function ParentHome()'), src.indexOf('function ParentEvents('));
+const fam=src.slice(src.indexOf('// ─── Family home'), src.indexOf('// ─── Houses and events'));
+const par='function FamilyRecordings(){ return null; }\n';
 const err=src.slice(src.indexOf('function dbErrText'), src.indexOf('const REQ_STATUS'));
 const fmt=src.slice(src.indexOf('function examFmtDate'), src.indexOf('function examTotal'));
 const study=src.slice(src.indexOf('const SUBJECT_STYLE'), src.indexOf('function App('));
