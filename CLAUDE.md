@@ -37,10 +37,13 @@ GTM constraint: Telugu AI tutor content tied to SCERT syllabus. School product i
 
 - **Stage 9 (2026-12-02, merged to main together with Stage 8)**: Answer-sheet method, steps 1 and 2 of 5. Teacher **Exams** tab: set up a paper (each question, its marks, the topic it tests), lock it, then print one **front page** per student. Decided 2026-12-02: students answer on the school's own ruled paper, in any order, writing the question number themselves; we do not print answer space. The front page has four corner marks, a QR code (`AE2:<paper_no>:<student entity id>:<page>:<pages>`) and a marks table: one row per question with a marks box and one circle per error code (six subject codes + INC, NIL, OTH from `ae_curriculum.error_codes`), then a Total row. 20 questions fit on one page. Only this page is scanned later. Sheet geometry is the constant `EXAM_SHEET` in `index.html` = layout version AE2; any change to it must bump the QR prefix. `exam_paper_questions.answer_lines` is left over from the first design (AE1) and is unused. Printing works from a desktop browser only (not inside the Android app). Tested: database access rules, simulated screens, a 25-page PDF rendered in Chrome with QR codes read back. NOT tested: a real printer, a real phone photo. NOT built: reading scanned front pages, per-question results, exam mistakes into Sakha's revise list.
 
+- **Stage 10 (2026-12-09)**: Student and parent **home screens read real records** through `family_overview()` (own record for a student, every linked child for a parent): attendance summary by period, marks grouped by exam, homework with status. The sample student/parent (`PARENTS`, `ATT_TREND`) is removed. **AI Tutor** now goes through the Edge Function `tutor` (Gemini, same `GEMINI_API_KEY`); the old code called a model API from the browser with no key and always failed. The tutor is sent the class, open subject/chapter and chat text only, never the student's name or id. **Change password** (🔑 in the top bar) for every role via `db.auth.updateUser`. A role without a Pathshala screen (e.g. `Admin_team`) gets a page pointing to AgentEdge Unified instead of a crash. NOT tested live: the `tutor` function has not been called from a real session. As of this date there is one test student login and one test parent login, and neither is linked to a student record, so no real family can sign in yet.
+
 ### Still on mock data
 - ClassOverview / Performance / Insights tabs (teacher view)
-- Parent dashboard (all tabs)
-- Student dashboard (all tabs)
+- Student **Houses** and **Events** tabs, parent **Events** tab (invented house totals and events)
+- Admin House Pts / Stu. Pts / Events tabs: held on screen only, lost on refresh
+- Study tab quizzes: empty ("coming soon")
 - The teacher's homework UI is wired; parent/student READ-only homework views are filed as **B-43 (MEDIUM)** — Phase 2 work.
 
 ### Active blockers
@@ -228,6 +231,7 @@ All migrations live in `sql/` in this repo. **Several migrations (M016, M017, M0
 | 041 | `041_sakha_processing_and_screens.sql` | 2026-12-02 | Screen RPCs (`sakha_my_subjects`, `sakha_my_sessions`, `sakha_session_review`, `sakha_consent_register`) and service-role-only processing RPCs (`sakha_begin_processing`, `sakha_store_result`, `sakha_fail_processing`). | — |
 | 042 | `042_sakha_period_planning.sql` | 2026-12-02 | Finished chapters per class-subject (`sakha_chapter_done`), plan per recording (`sakha_session_plan`), `sakha_prep` (next topics + revise list from carried-over plans and quiz mistakes), AI talking points cache (`ae_curriculum.sub_concept_briefs`). Exams are not in the revise list: `marks` has no topic. | — |
 | 043 | `043_exam_papers_and_answer_sheets.sql` | 2026-12-02 | `exam_papers`, `exam_paper_questions`, shared `ae_curriculum.error_codes` (39 rows: 6 subject groups x 6 + 3 universal). Functions `exam_setup`, `exam_paper_save`, `exam_paper_lock`, `exam_paper_discard`, `exam_my_papers`, `exam_all_papers`, `exam_paper_data`. Only a teacher who teaches the subject to that class-section can set a paper; the principal can read and print. | — |
+| 044 | `044_family_overview.sql` | 2026-12-09 | `family_overview()`: one read-only function for the student and parent home screens. Student gets own record, parent gets linked children, everyone else an empty list. | — |
 
 ## Open Backlog
 

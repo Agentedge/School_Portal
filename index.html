@@ -83,16 +83,6 @@ const INITIAL_STUDENTS = [
 ];
 
 // PAR002 (Muddam Shankar) has two children — Divya & Manoj
-const PARENTS = [
-  { id:"PAR001", name:"Mr. Koppula Chandraiah", children:[1] },
-  { id:"PAR002", name:"Mr. Muddam Shankar",     children:[2,5] },
-  { id:"PAR003", name:"Mr. Gaddam Sridhar",     children:[3] },
-  { id:"PAR004", name:"Mrs. O. Muthyalu",       children:[4] },
-  { id:"PAR005", name:"Mr. M. Venkateshwarlu",  children:[6] },
-  { id:"PAR006", name:"Mr. Gaddam Srinivas",    children:[7] },
-  { id:"PAR007", name:"Mr. Derangala Ooshanna", children:[8] },
-];
-
 const INITIAL_HOUSE_POINTS = { Red:1842, Blue:1756, Green:1923, Yellow:1601 };
 
 const INITIAL_EVENTS = [
@@ -102,8 +92,6 @@ const INITIAL_EVENTS = [
   { id:4, title:"Math Olympiad",          date:"Mar 25, 2026", category:"Academic", desc:"Inter-school math competition",        icon:"📐" },
 ];
 
-const MONTHS    = ["Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec","Jan","Feb","Mar"];
-const ATT_TREND = [85,92,78,95,88,90,87,93,76,88,91,85];
 const font      = "'Nunito', sans-serif";
 
 // ─── Shared UI ──────────────────────────────────────────────────────────────
@@ -187,6 +175,48 @@ function normaliseAssignments(rows) {
   const rank = c => { const i = CLASS_ORDER.indexOf(String(c)); return i < 0 ? 99 : i; };
   return Object.values(byKey).sort((a,b)=>
     (a.role==="Class Teacher"?0:1) - (b.role==="Class Teacher"?0:1) || rank(a.class) - rank(b.class) || String(a.section).localeCompare(String(b.section)));
+}
+
+// ─── Change password — Stage 10 ──────────────────────────────────────────────
+function ChangePassword({ onClose }) {
+  const [a, setA] = useState("");
+  const [b, setB] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [msg, setMsg]   = useState("");
+  const [done, setDone] = useState(false);
+  const save = async () => {
+    if (busy) return;
+    if (a.length < 8) { setMsg("Use at least 8 characters."); return; }
+    if (a !== b) { setMsg("The two passwords do not match."); return; }
+    setBusy(true); setMsg("");
+    try {
+      const res = await db.auth.updateUser({ password:a });
+      if (res.error) { console.error("[password]", res.error); setMsg(res.error.message || "Could not change the password."); return; }
+      setDone(true);
+    } catch(e) { console.error("[password]", e); setMsg("Could not change the password. Try again."); }
+    finally { setBusy(false); }
+  };
+  return (
+    <div style={{ position:"fixed", inset:0, zIndex:600, background:"rgba(0,0,0,0.5)", display:"flex", alignItems:"center", justifyContent:"center", padding:16 }}>
+      <div style={{ background:"white", borderRadius:16, padding:18, width:"100%", maxWidth:360, fontFamily:font }}>
+        <Ttl>🔑 Change password</Ttl>
+        {done ? (
+          <div style={{ display:"flex", flexDirection:"column", gap:12 }}>
+            <div style={{ fontSize:13, color:"#2F855A", fontWeight:700 }}>Password changed. Use the new one next time you sign in.</div>
+            <Btn onClick={onClose}>Done</Btn>
+          </div>
+        ) : (
+          <div style={{ display:"flex", flexDirection:"column", gap:10 }}>
+            <Inp label="New password" type="password" value={a} onChange={e=>setA(e.target.value)} />
+            <Inp label="Type it again" type="password" value={b} onChange={e=>setB(e.target.value)} />
+            {msg && <div style={{ fontSize:12, color:"#C53030", fontWeight:600 }}>{msg}</div>}
+            <Btn onClick={save}>{busy ? "Saving…" : "Save new password"}</Btn>
+            <Btn onClick={onClose} bg="#94a3b8">Cancel</Btn>
+          </div>
+        )}
+      </div>
+    </div>
+  );
 }
 
 function LoginScreen({ onLogin }) {
@@ -309,84 +339,146 @@ function LoginScreen({ onLogin }) {
 
 // ─── STUDENT SCREENS ────────────────────────────────────────────────────────
 
-function StudentHome({ students }) {
-  const s = students[0];
+// ─── Family home — Stage 10: the signed-in student's or parent's real records ──
+// One read (family_overview). A student sees their own record; a parent sees each linked child.
+function familyPct(a) { return a && a.periods > 0 ? Math.round(100 * a.present / a.periods) : null; }
+function familyMonthLabel(ym) {
+  const p = String(ym).split("-");
+  return (["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][Number(p[1]) - 1] || "") + " " + String(p[0]).slice(2);
+}
+function familyExamGroups(marks) {
+  const groups = [], byKey = {};
+  (marks || []).forEach(m=>{
+    const k = m.exam_type + "|" + m.exam_date;
+    if (!byKey[k]) { byKey[k] = { key:k, exam_type:m.exam_type, exam_date:m.exam_date, rows:[] }; groups.push(byKey[k]); }
+    byKey[k].rows.push(m);
+  });
+  return groups;
+}
+function FamilyHome({ role }) {
+  const [data, setData] = useState(null);
+  const [err, setErr]   = useState("");
+  const [sel, setSel]   = useState(0);
+  const [tick, setTick] = useState(0);
+  useEffect(()=>{
+    let alive = true;
+    (async ()=>{
+      try {
+        const res = await db.rpc("family_overview");
+        if (!alive) return;
+        if (res.error) { console.error("[family load]", res.error); setErr(dbErrText(res.error)); return; }
+        setErr(""); setData(res.data || { children:[] });
+      } catch(e) { console.error("[family load]", e); if (alive) setErr("Could not load. Check the internet connection and try again."); }
+    })();
+    return ()=>{ alive = false; };
+  }, [tick]);
+
+  const wrap = (children)=><div style={{ padding:"16px 16px 80px", display:"flex", flexDirection:"column", gap:14 }}>{children}</div>;
+  const quiet = (text)=><div style={{ fontSize:12, color:"#64748b" }}>{text}</div>;
+  if (err) return wrap(<Card><Ttl>Could not load</Ttl><div style={{ fontSize:12, color:"#C53030", fontWeight:600, marginBottom:12 }}>{err}</div><Btn onClick={()=>setTick(t=>t + 1)}>Try again</Btn></Card>);
+  if (!data) return wrap(<Card>{quiet("Loading…")}</Card>);
+  const kids = data.children || [];
+  if (kids.length === 0) return wrap(
+    <Card><Ttl>{role === "Parent" ? "No child linked yet" : "No student record linked yet"}</Ttl>
+      {quiet("This login is not linked to a student record yet. Please ask the school office to link it.")}</Card>);
+
+  const s = kids[Math.min(sel, kids.length - 1)];
   const h = HOUSES[s.house];
-  const avg = Math.round(Object.values(s.academics).reduce((a,b)=>a+b,0)/Object.values(s.academics).length);
+  const att = s.attendance || {}, pct = familyPct(att);
+  const first = (s.name || "").split(" ")[0];
+  const exams = familyExamGroups(s.marks);
+  const statusTone = { "Graded":["#2F855A","#F0FFF4"], "Submitted":["#2B6CB0","#EBF8FF"], "Late":["#B7791F","#FFFBEB"], "Not Submitted":["#C53030","#FFF5F5"] };
 
-  return (
-    <div style={{ padding:"16px 16px 80px", display:"flex", flexDirection:"column", gap:14 }}>
-
-      {/* Profile card */}
-      <Card style={{ background:h.gradient, color:"white" }}>
-        <div style={{ display:"flex", alignItems:"center", gap:12 }}>
-          <Avatar initials={s.avatar} house={s.house} size={52} />
-          <div style={{ flex:1 }}>
-            <div style={{ fontSize:18, fontWeight:800 }}>Hi, {s.name.split(" ")[1]}! 👋</div>
-            <div style={{ fontSize:12, opacity:0.85 }}>Class {s.class} · Roll No: {s.rollNo}</div>
-            <div style={{ display:"inline-flex", alignItems:"center", gap:4,
-              background:"rgba(255,255,255,0.2)", borderRadius:20, padding:"2px 10px", marginTop:4, fontSize:11, fontWeight:700 }}>
-              {h.emoji} {s.house} House
-            </div>
-          </div>
-        </div>
-      </Card>
-
-      {/* Stats */}
-      <Card>
-        <div style={{ display:"flex", justifyContent:"space-around" }}>
-          {[["Avg Score",`${avg}%`,"#3182CE"],["House Pts",s.points,h.color],["Attendance",`${s.attendance}%`,"#38A169"]].map(([l,v,c])=>(
-            <div key={l} style={{ textAlign:"center" }}>
-              <div style={{ fontSize:22, fontWeight:800, color:c, fontFamily:font }}>{v}</div>
-              <div style={{ fontSize:10, color:"#94a3b8", fontWeight:600, textTransform:"uppercase" }}>{l}</div>
-            </div>
-          ))}
-        </div>
-      </Card>
-
-      {/* Academics */}
-      <Card>
-        <Ttl>📚 Academic Performance</Ttl>
-        {Object.entries(s.academics).map(([sub,score])=>(
-          <div key={sub} style={{ marginBottom:10 }}>
-            <div style={{ display:"flex", justifyContent:"space-between", marginBottom:4 }}>
-              <span style={{ fontSize:12, fontWeight:700, color:"#475569" }}>{sub}</span>
-              <span style={{ fontSize:12, fontWeight:800, color:score>=90?"#38A169":score>=75?"#3182CE":"#E53E3E" }}>{score}%</span>
-            </div>
-            <div style={{ background:"#f1f5f9", borderRadius:6, height:7 }}>
-              <div style={{ height:"100%", borderRadius:6, width:`${score}%`, background:score>=90?"#38A169":score>=75?"#3182CE":"#E53E3E" }} />
-            </div>
-          </div>
-        ))}
-      </Card>
-
-      {/* Attendance trend */}
-      <Card>
-        <Ttl>📅 Attendance Trend</Ttl>
-        <div style={{ display:"flex", alignItems:"flex-end", gap:4, height:65 }}>
-          {ATT_TREND.map((val,i)=>(
-            <div key={i} style={{ flex:1, display:"flex", flexDirection:"column", alignItems:"center", gap:3 }}>
-              <div style={{ width:"100%", height:`${(val/100)*50}px`, borderRadius:"3px 3px 0 0",
-                background:val>=90?"#38A169":val>=80?"#D69E2E":"#E53E3E", opacity:i===11?1:0.5 }} />
-              <div style={{ fontSize:7, color:"#94a3b8", fontWeight:600 }}>{MONTHS[i]}</div>
-            </div>
-          ))}
-        </div>
-      </Card>
-
-      {/* Activities */}
-      <Card>
-        <Ttl>🎯 My Activities</Ttl>
+  return wrap(
+    <React.Fragment>
+      {kids.length > 1 && (
         <div style={{ display:"flex", gap:8, flexWrap:"wrap" }}>
-          {s.activities.map(a=>(
-            <div key={a} style={{ padding:"8px 14px", borderRadius:20, background:h.light,
-              color:h.color, fontSize:12, fontWeight:700, border:`1.5px solid ${h.accent}` }}>{a}</div>
+          {kids.map((k, i)=>(
+            <button key={k.student_id} onClick={()=>setSel(i)} style={{ padding:"8px 14px", borderRadius:20, cursor:"pointer", fontFamily:font,
+              fontWeight:800, fontSize:12, border:"1.5px solid " + (i === sel ? "#1a1a2e" : "#e2e8f0"),
+              background:i === sel ? "#1a1a2e" : "white", color:i === sel ? "white" : "#475569" }}>{(k.name || "").split(" ")[0]} · {k.class}{k.section}</button>
           ))}
         </div>
+      )}
+      <Card style={{ background:h ? h.gradient : "linear-gradient(135deg,#1a1a2e,#0f3460)", color:"white" }}>
+        <div style={{ fontSize:18, fontWeight:800 }}>{role === "Student" ? "Hi, " + first + "! 👋" : s.name}</div>
+        <div style={{ fontSize:12, opacity:0.85, marginTop:2 }}>
+          Class {s.class}{s.section}{s.roll_number ? " · Roll no " + s.roll_number : ""}{s.admission_number ? " · Adm no " + s.admission_number : ""}
+        </div>
+        {h && <div style={{ display:"inline-flex", background:"rgba(255,255,255,0.2)", borderRadius:20, padding:"2px 10px", marginTop:6, fontSize:11, fontWeight:700 }}>
+          {h.emoji} {s.house} House{Number(s.house_points) ? " · " + Number(s.house_points) + " points earned" : ""}</div>}
       </Card>
-    </div>
+
+      <Card>
+        <Ttl>📅 Attendance</Ttl>
+        {pct === null ? quiet("No attendance has been marked yet.") : (
+          <div>
+            <div style={{ display:"flex", alignItems:"baseline", gap:10 }}>
+              <div style={{ fontSize:30, fontWeight:900, color:pct >= 85 ? "#2F855A" : pct >= 75 ? "#B7791F" : "#C53030" }}>{pct}%</div>
+              <div style={{ fontSize:12, color:"#475569" }}>present in {att.present} of {att.periods} periods</div>
+            </div>
+            <div style={{ fontSize:12, color:"#64748b", marginTop:4 }}>
+              {att.absent} absent · {att.late} late · {att.leave} on leave · {att.days} day(s) marked · last on {examFmtDate(att.last_date)}
+            </div>
+            {(s.attendance_months || []).length > 1 && (
+              <div style={{ display:"flex", gap:8, alignItems:"flex-end", marginTop:12 }}>
+                {s.attendance_months.map(m=>{
+                  const p = m.periods > 0 ? Math.round(100 * m.present / m.periods) : 0;
+                  return (
+                    <div key={m.month} style={{ flex:1, textAlign:"center" }}>
+                      <div style={{ fontSize:10, fontWeight:700, color:"#475569" }}>{p}%</div>
+                      <div style={{ height:Math.max(4, Math.round(p * 0.5)), background:p >= 85 ? "#48BB78" : p >= 75 ? "#ECC94B" : "#F56565", borderRadius:4, marginTop:2 }} />
+                      <div style={{ fontSize:9, color:"#94a3b8", marginTop:3 }}>{familyMonthLabel(m.month)}</div>
+                    </div>
+                  );
+                })}
+              </div>
+            )}
+          </div>
+        )}
+      </Card>
+
+      <Card>
+        <Ttl>📝 Marks</Ttl>
+        {exams.length === 0 ? quiet("No marks have been entered yet.") : exams.map(g=>{
+          const got = g.rows.reduce((a, m)=>a + Number(m.score), 0), max = g.rows.reduce((a, m)=>a + Number(m.max_marks), 0);
+          return (
+            <div key={g.key} style={{ marginBottom:12 }}>
+              <div style={{ display:"flex", justifyContent:"space-between", fontSize:12, fontWeight:800, color:"#1e293b", marginBottom:4 }}>
+                <span>{g.exam_type} · {examFmtDate(g.exam_date)}</span><span>{got} / {max}</span>
+              </div>
+              {g.rows.map(m=>(
+                <div key={m.subject} style={{ display:"flex", justifyContent:"space-between", fontSize:12, color:"#475569", padding:"4px 0", borderBottom:"1px solid #f1f5f9" }}>
+                  <span>{m.subject}</span><span style={{ fontWeight:700 }}>{Number(m.score)} / {Number(m.max_marks)}</span>
+                </div>
+              ))}
+            </div>
+          );
+        })}
+      </Card>
+
+      <Card>
+        <Ttl>📚 Homework</Ttl>
+        {(s.homework || []).length === 0 ? quiet("No homework has been given yet.") : s.homework.map(w=>{
+          const tone = statusTone[w.status] || ["#475569","#f1f5f9"];
+          return (
+            <div key={w.homework_id} style={{ padding:"8px 0", borderBottom:"1px solid #f1f5f9" }}>
+              <div style={{ display:"flex", justifyContent:"space-between", gap:8, alignItems:"flex-start" }}>
+                <div style={{ fontSize:13, fontWeight:700, color:"#1e293b" }}>{w.title}</div>
+                <Badge text={w.status} color={tone[0]} bg={tone[1]} />
+              </div>
+              <div style={{ fontSize:11, color:"#64748b", marginTop:2 }}>
+                {w.subject || "General"}{w.due_date ? " · due " + examFmtDate(w.due_date) : ""}
+                {w.score !== null && w.score !== undefined ? " · " + Number(w.score) + (w.max_score ? " / " + Number(w.max_score) : "") + " marks" : ""}
+              </div>
+            </div>
+          );
+        })}
+      </Card>
+    </React.Fragment>
   );
 }
+function StudentHome() { return <FamilyHome role="Student" />; }
 
 function StudentHouses({ housePoints, students }) {
   const sorted = Object.entries(housePoints).sort((a,b)=>b[1]-a[1]);
@@ -504,122 +596,7 @@ function StudentEvents({ events }) {
 
 // ─── PARENT SCREENS ─────────────────────────────────────────────────────────
 
-function ParentHome({ parent, students }) {
-  const myChildren = students.filter(s=>parent.children.includes(s.id));
-  const [sel, setSel] = useState(0);
-  const s = myChildren[sel];
-  const h = HOUSES[s.house];
-  const avg = Math.round(Object.values(s.academics).reduce((a,b)=>a+b,0)/Object.values(s.academics).length);
-
-  const notices = [
-    { icon:"📢", text:"Term 2 report cards are now available for download", time:"Today" },
-    { icon:"💰", text:"Fee payment due by March 20, 2026", time:"2 days ago" },
-    { icon:"📅", text:"Parent-Teacher Meeting scheduled for March 28, 2026", time:"3 days ago" },
-  ];
-
-  return (
-    <div style={{ padding:"16px 16px 80px", display:"flex", flexDirection:"column", gap:14 }}>
-
-      {/* Welcome */}
-      <Card style={{ background:"linear-gradient(135deg,#1a1a2e,#16213e)", color:"white" }}>
-        <div style={{ fontSize:16, fontWeight:800 }}>Welcome, {parent.name.split(" ")[1]}! 👋</div>
-        <div style={{ fontSize:12, opacity:0.6, marginTop:2 }}>St. Stephen's Parent Portal</div>
-      </Card>
-
-      {/* Child selector — only shows if more than 1 child */}
-      {myChildren.length > 1 && (
-        <Card>
-          <div style={{ fontSize:11, fontWeight:700, color:"#94a3b8", marginBottom:10, textTransform:"uppercase", letterSpacing:1 }}>My Children</div>
-          <div style={{ display:"flex", gap:8 }}>
-            {myChildren.map((child,i)=>(
-              <div key={child.id} onClick={()=>setSel(i)} style={{ padding:"8px 16px", borderRadius:12, cursor:"pointer",
-                background:sel===i?HOUSES[child.house].gradient:"#f8fafc",
-                color:sel===i?"white":"#64748b", fontWeight:700, fontSize:13,
-                border:sel===i?"none":"1.5px solid #e2e8f0", fontFamily:font, transition:"all 0.3s" }}>
-                {child.name.split(" ")[1]}
-              </div>
-            ))}
-          </div>
-        </Card>
-      )}
-
-      {/* Child summary */}
-      <Card style={{ background:h.gradient, color:"white" }}>
-        <div style={{ display:"flex", alignItems:"center", gap:12 }}>
-          <Avatar initials={s.avatar} house={s.house} size={52} />
-          <div>
-            <div style={{ fontSize:17, fontWeight:800 }}>{s.name}</div>
-            <div style={{ fontSize:12, opacity:0.85 }}>Class {s.class} · {h.emoji} {s.house} House</div>
-            <div style={{ fontSize:11, opacity:0.7 }}>Roll No: {s.rollNo}</div>
-          </div>
-        </div>
-        <div style={{ display:"flex", justifyContent:"space-around", marginTop:16,
-          paddingTop:16, borderTop:"1px solid rgba(255,255,255,0.2)" }}>
-          {[["Avg Score",`${avg}%`],["Attendance",`${s.attendance}%`],["House Pts",s.points]].map(([l,v])=>(
-            <div key={l} style={{ textAlign:"center" }}>
-              <div style={{ fontSize:20, fontWeight:900 }}>{v}</div>
-              <div style={{ fontSize:10, opacity:0.7 }}>{l}</div>
-            </div>
-          ))}
-        </div>
-      </Card>
-
-      {/* Scores */}
-      <Card>
-        <Ttl>📊 Subject Scores</Ttl>
-        <div style={{ display:"grid", gridTemplateColumns:"1fr 1fr 1fr", gap:8 }}>
-          {Object.entries(s.academics).map(([sub,score])=>(
-            <div key={sub} style={{ background:score>=90?"#F0FFF4":score>=75?"#EBF8FF":"#FFF5F5",
-              borderRadius:10, padding:"10px 8px", textAlign:"center" }}>
-              <div style={{ fontSize:18, fontWeight:900, color:score>=90?"#38A169":score>=75?"#3182CE":"#E53E3E" }}>{score}</div>
-              <div style={{ fontSize:10, color:"#94a3b8", fontWeight:600 }}>{sub}</div>
-            </div>
-          ))}
-        </div>
-      </Card>
-
-      {/* Activities */}
-      <Card>
-        <Ttl>🎯 Enrolled Activities</Ttl>
-        <div style={{ display:"flex", gap:8, flexWrap:"wrap" }}>
-          {s.activities.map(a=>(
-            <div key={a} style={{ padding:"8px 14px", borderRadius:20, background:h.light,
-              color:h.color, fontSize:12, fontWeight:700, border:`1.5px solid ${h.accent}` }}>{a}</div>
-          ))}
-        </div>
-      </Card>
-
-      {/* Notices */}
-      <Card>
-        <Ttl>🔔 School Notices</Ttl>
-        {notices.map((n,i)=>(
-          <div key={i} style={{ display:"flex", gap:10, padding:"10px 0",
-            borderBottom:i<notices.length-1?"1px solid #f1f5f9":"none" }}>
-            <div style={{ fontSize:20 }}>{n.icon}</div>
-            <div style={{ flex:1 }}>
-              <div style={{ fontSize:12, color:"#1e293b", fontWeight:600 }}>{n.text}</div>
-              <div style={{ fontSize:10, color:"#94a3b8", marginTop:2 }}>{n.time}</div>
-            </div>
-          </div>
-        ))}
-      </Card>
-
-      {/* Quick Actions */}
-      <Card>
-        <Ttl>⚡ Quick Actions</Ttl>
-        <div style={{ display:"grid", gridTemplateColumns:"1fr 1fr", gap:10 }}>
-          {[["📄","Download Report"],["💳","Pay Fees"],["📞","Contact Teacher"],["📅","Book PTM Slot"]].map(([icon,label])=>(
-            <button key={label} style={{ padding:"14px 10px", borderRadius:12, border:"1.5px solid #e2e8f0",
-              background:"#f8fafc", cursor:"pointer", fontFamily:font }}>
-              <div style={{ fontSize:22 }}>{icon}</div>
-              <div style={{ fontSize:11, fontWeight:700, color:"#475569", marginTop:4 }}>{label}</div>
-            </button>
-          ))}
-        </div>
-      </Card>
-    </div>
-  );
-}
+function ParentHome() { return <FamilyHome role="Parent" />; }
 
 function ParentEvents({ events }) {
   return <StudentEvents events={events} />;
@@ -4638,26 +4615,19 @@ function StudyScreen({ student }) {
     setAiMsgs(p=>[...p,{role:"user",content:msg}]);
     setAiLoading(true);
     try {
-      const res = await fetch("https://api.anthropic.com/v1/messages",{
-        method:"POST",
-        headers:{"Content-Type":"application/json"},
-        body:JSON.stringify({
-          model:"claude-sonnet-4-20250514", max_tokens:1000,
-          system:`You are a friendly AI tutor for a Class ${klass} student at St. Stephen's School, Telangana State Board. 
-Subjects: Mathematics, Physical Science (Physics+Chemistry), Biological Science, Social Studies, English, Hindi, Telugu.
-Keep explanations simple and age-appropriate (14 years). Use examples from daily life. Be warm and encouraging.
-For Maths/Science: break into clear numbered steps. For languages: explain meaning, literary devices, context.
-Keep responses concise (4–6 sentences) unless a detailed explanation is genuinely needed.
-If the student writes in Telugu script, reply in Telugu. If in Hindi, reply in Hindi. Otherwise English.
-Always end with one encouraging line.`,
-          messages:[...aiMsgs.filter(m=>m.role!=="system").slice(-10),{role:"user",content:msg}]
-        })
-      });
-      const data = await res.json();
-      const reply = data.content?.[0]?.text || "Sorry, I had trouble connecting. Please try again!";
+      const res = await db.functions.invoke("tutor", { body:{ class:klass, subject:subject || "", chapter:chapter ? chapter.title : "",
+        messages:aiMsgs.slice(1).slice(-10).concat([{ role:"user", content:msg }]) } });
+      let reply = "";
+      if (res.error) {
+        console.error("[tutor]", res.error);
+        reply = "Sorry, the tutor could not be reached. Check the internet connection and try again.";
+      } else {
+        reply = (res.data && (res.data.reply || res.data.error)) || "Sorry, the tutor had no answer. Please try again.";
+      }
       setAiMsgs(p=>[...p,{role:"assistant",content:reply}]);
     } catch(e) {
-      setAiMsgs(p=>[...p,{role:"assistant",content:"Sorry, I'm having trouble connecting right now. Please try again in a moment! 🙏"}]);
+      console.error("[tutor]", e);
+      setAiMsgs(p=>[...p,{role:"assistant",content:"Sorry, the tutor could not be reached. Please try again in a moment."}]);
     }
     setAiLoading(false);
   };
@@ -4996,6 +4966,7 @@ function App() {
   const [housePoints, setHousePoints] = useState(INITIAL_HOUSE_POINTS);
   const [events, setEvents]           = useState(INITIAL_EVENTS);
   const [sessionLoading, setSessionLoading] = useState(true);
+  const [pwdOpen, setPwdOpen] = useState(false);
 
   useEffect(() => {
     let cancelled = false;
@@ -5076,8 +5047,6 @@ function App() {
   // Pre-Wave-1 #12: keep roleRef in sync with role state — read by the SIGNED_IN guard inside the auth useEffect
   useEffect(() => { roleRef.current = role; }, [role]);
 
-  // Demo: student = Koppula Thanmaya Sri, parent = Muddam Shankar (has 2 kids: Divya & Manoj)
-  const loggedParent = PARENTS[1];
 
   const handleLogin = (role, assignment) => {
     setRole(role);
@@ -5127,13 +5096,13 @@ function App() {
 
   const renderContent = () => {
     if (role==="Student") {
-      if (activeTab==="home")   return <StudentHome students={students} />;
+      if (activeTab==="home")   return <StudentHome />;
       if (activeTab==="houses") return <StudentHouses housePoints={housePoints} students={students} />;
       if (activeTab==="learn")  return <StudyScreen student={students[0]} />;
       if (activeTab==="events") return <StudentEvents events={events} />;
     }
     if (role==="Parent") {
-      if (activeTab==="home")   return <ParentHome parent={loggedParent} students={students} />;
+      if (activeTab==="home")   return <ParentHome />;
       if (activeTab==="learn")  return <StudyScreen student={students[0]} />;
       if (activeTab==="events") return <ParentEvents events={events} />;
     }
@@ -5154,6 +5123,26 @@ function App() {
 
   if (screen==="login") return <LoginScreen onLogin={handleLogin} />;
 
+  // Office staff and any other role without a Pathshala screen: say so instead of a blank page.
+  if (!tabs) return (
+    <div style={{ maxWidth:420, margin:"0 auto", background:"#f8fafc", minHeight:"100vh", fontFamily:font, padding:16 }}>
+      <Card>
+        <Ttl>St. Stephen's · {String(role).replace("_", " ")}</Ttl>
+        <div style={{ fontSize:13, color:"#475569", lineHeight:1.6, marginBottom:14 }}>
+          This login is for the school office. Pathshala is the app for teachers, parents and students.
+          Office work is done in AgentEdge Unified.
+        </div>
+        <div style={{ display:"flex", flexDirection:"column", gap:10 }}>
+          <a href="https://agent-edge-unified.vercel.app" style={{ padding:12, borderRadius:12, background:"#1a1a2e", color:"white",
+            fontWeight:800, fontSize:14, textAlign:"center", textDecoration:"none" }}>Open AgentEdge Unified</a>
+          <Btn onClick={()=>setPwdOpen(true)} bg="#475569">Change password</Btn>
+          <Btn onClick={handleLogout} bg="#94a3b8">Logout</Btn>
+        </div>
+      </Card>
+      {pwdOpen && <ChangePassword onClose={()=>setPwdOpen(false)} />}
+    </div>
+  );
+
   return (
     <div style={{ maxWidth:420, margin:"0 auto", background:"#f8fafc", minHeight:"100vh", fontFamily:font }}>
 
@@ -5172,12 +5161,15 @@ function App() {
             <div key={h.emoji} style={{ width:8, height:8, borderRadius:"50%", background:h.color }} />
           ))}
         </div>
+        <button onClick={()=>setPwdOpen(true)} title="Change password" style={{ padding:"6px 10px", borderRadius:20,
+          border:"1.5px solid #e2e8f0", background:"#f8fafc", cursor:"pointer", fontSize:12, marginRight:6 }}>🔑</button>
         <button onClick={handleLogout} style={{ padding:"6px 12px", borderRadius:20,
           border:"1.5px solid #e2e8f0", background:"#f8fafc", color:"#64748b",
           fontWeight:700, fontSize:11, cursor:"pointer", fontFamily:font }}>Logout</button>
       </div>
 
       {renderContent()}
+      {pwdOpen && <ChangePassword onClose={()=>setPwdOpen(false)} />}
 
       {/* Bottom nav */}
       <div style={{ position:"fixed", bottom:0, left:"50%", transform:"translateX(-50%)",
