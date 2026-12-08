@@ -5352,6 +5352,15 @@ function App() {
   const [events, setEvents]           = useState(INITIAL_EVENTS);
   const [sessionLoading, setSessionLoading] = useState(true);
   const [pwdOpen, setPwdOpen] = useState(false);
+  // No internet: say so at the top instead of letting each screen fail in its own way.
+  const [online, setOnline] = useState(typeof navigator === "undefined" || navigator.onLine !== false);
+  useEffect(()=>{
+    const up = ()=>setOnline(true), down = ()=>setOnline(false);
+    window.addEventListener("online", up); window.addEventListener("offline", down);
+    return ()=>{ window.removeEventListener("online", up); window.removeEventListener("offline", down); };
+  }, []);
+  // Staff screens get more room on a computer; family screens stay phone-width.
+  const pageWidth = role === "Teacher" || role === "Principal" ? 760 : 420;
 
   useEffect(() => {
     let cancelled = false;
@@ -5529,7 +5538,12 @@ function App() {
   );
 
   return (
-    <div style={{ maxWidth:420, margin:"0 auto", background:"#f8fafc", minHeight:"100vh", fontFamily:font }}>
+    <div style={{ maxWidth:pageWidth, margin:"0 auto", background:"#f8fafc", minHeight:"100vh", fontFamily:font }}>
+      {!online && (
+        <div role="status" style={{ background:"#C53030", color:"white", fontSize:12, fontWeight:700, padding:"8px 14px", textAlign:"center" }}>
+          No internet connection. Nothing can be saved or loaded until it is back.
+        </div>
+      )}
 
       {/* Top bar */}
       <div style={{ position:"sticky", top:0, zIndex:100, background:"white",
@@ -5558,7 +5572,7 @@ function App() {
 
       {/* Bottom nav */}
       <div style={{ position:"fixed", bottom:0, left:"50%", transform:"translateX(-50%)",
-        width:"100%", maxWidth:420, background:"white", borderTop:"1px solid #f1f5f9",
+        width:"100%", maxWidth:pageWidth, background:"white", borderTop:"1px solid #f1f5f9",
         display:"flex", boxShadow:"0 -4px 20px rgba(0,0,0,0.08)", zIndex:100 }}>
         {tabs.map(t=>(
           <button key={t.id} onClick={()=>setActiveTab(t.id)} style={{ flex:1, padding:"10px 0 8px",
