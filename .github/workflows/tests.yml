@@ -1,0 +1,23 @@
+name: Screen checks
+
+on:
+  push:
+    paths: ["index.html", "tests/**", ".github/workflows/tests.yml"]
+  pull_request:
+    paths: ["index.html", "tests/**"]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install
+        working-directory: tests
+        run: npm ci
+      - name: Run
+        working-directory: tests
+        run: npm test
