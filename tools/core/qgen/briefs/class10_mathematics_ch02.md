@@ -37,13 +37,14 @@ gap and the worked answers make the meaning clear in most places. Where they do 
 | C | 14 | 2.6.2b | Disjoint sets | 12 questions drafted |
 | C | 15 | 2.6.3a | Difference of sets: A - B and B - A | 12 questions drafted |
 | C | 16 | 2.6a | Results that link the operations (union and intersection with the empty set, union when one set is a subset of the other, B ∪ A, A - B against B - A) | 12 questions drafted |
-| D | 17 | 2.7a | Equal sets | to write |
-| D | 18 | 2.7b | Equal sets through subsets: each is a subset of the other | to write |
-| D | 19 | 2.8a | Finite and infinite sets | to write |
-| D | 20 | 2.9a | Cardinal number n(A) of a finite set | to write |
-| D | 21 | 2.9b | n(A ∪ B) and n(A ∩ B): counting the elements of a union | to write |
+| D | 17 | 2.7a | Equal sets | 12 questions drafted |
+| D | 18 | 2.7b | Equal sets through subsets: each is a subset of the other | 12 questions drafted |
+| D | 19 | 2.8a | Finite and infinite sets | 12 questions drafted |
+| D | 20 | 2.9a | Cardinal number n(A) of a finite set | 12 questions drafted |
+| D | 21 | 2.9b | n(A ∪ B) and n(A ∩ B): counting the elements of a union | 12 questions drafted |
 
 At 5 Easy + 4 Medium + 3 Hard, the 20 topics that can be written without pictures are 240 questions.
+All 240 are drafted (Blocks A, B, C and D). Only topic 2.5a (Venn diagrams) is left, and it waits for pictures.
 
 Notes for the later blocks (from the first reading; re-read the pages before writing):
 - Section 2.5 (p. 38) is all drawn figures. Examples 3, 5 and 6 also say "by Venn diagram", but their sets and
@@ -305,3 +306,101 @@ For a teacher to confirm from the printed book:
 - Medium tests: Try This with A inside B, {0, 2, 4} with { } and with itself, what A ∪ B = A says about B, A ∩ B against B ∩ A.
 - Hard tests: judging "A - B and B - A can never be equal", joining A - B with A ∩ B to get A back, judging "the unions are equal, so the differences are equal too".
 - Named mistakes: EMPTYMIX, SUBMIX, ORDER, ZERO, CALC, ONECASE.
+
+## Block D briefs
+
+Textbook facts used (pp. 43-48 and the summary on p. 49): the cricketers A = {Sachin, Dravid, Kohli},
+B = {Dravid, Sachin, Dhoni}, C = {Kohli, Dravid, Sachin} (A and C are equal, A and B are not); "two sets A and C are
+said to be equal if every element in A belongs to C" and the other way round; the line that writes this with subsets
+(C is a subset of A and A is a subset of C, "if and only if", A = C) and the note that the sign there is "the symbol for
+two way implication"; Example 7 (A = {p, q, r}, B = {q, p, r}, equal); Example 8 (A = {1, 2, 3, ...} and the natural
+numbers, equal); Example 9 (A = {1, 2, 3}, B = {1, 2, 3, 4}, not equal); Example 10 (primes smaller than 6 and prime
+factors of 30, both {2, 3, 5}); Example 11 (letters of ASSASSINATION and of STATION, both {A, S, I, N, T, O});
+Example 12 (A = {1, 3}, B = {1, 5, 9}, C = {1, 3, 5, 7, 9}: the empty set is a subset of B, A is not a subset of B,
+A is a subset of C, B is a subset of C); Exercise 2.3 items 1 (FOLLOW, FLOW, WOLF), 3 ({a, b, c, d} and {d, c, a, b};
+{4, 8, 12, 16} and {8, 4, 16, 18}; {2, 4, 6, 8, 10} and the positive even integers below 10; the multiples of 10 and
+{10, 15, 20, 25, 30, ...}) and 4 ({1, 2, ..., 10} with 1 < x < 10; {5, 15, 30, 45} with the multiples of 15);
+section 2.8 (A = the students of your school, L = {2, 3, 5, 7}, B = the even numbers, J = the multiples of 7; a set is
+finite when the number of its elements is a definite whole number; the days of the week and the solutions of
+x² - 16 = 0 are finite; the points on a line and the integers are infinite); Example 13 ((x - 1)(x - 2) = 0 gives
+{1, 2}; x² = 4 gives {2} for natural numbers; 2x + 2 = 0; the primes and the odd numbers are infinite); Do This p. 47
+(x < 100, x < 5, the squares, {1, 2, 3, 4}, the days of the week; "tick the set which is infinite": whole numbers,
+primes, integers less than 10, factors of 10); section 2.9 (A = {1, 2, 4}, n(A) = 3; B = {6, 7, 8, 9, 10}, n(B) = 5;
+the letters of INDIA, 4 elements; "the number of elements in a finite set is called the cardinal number of the set";
+a null set has no elements and its cardinal number is 0); Example 14 (A = {1, 2, 3, 4, 5}, B = {2, 4, 6, 8}: the union
+{1, 2, 3, 4, 5, 6, 8} "does not contain 9 elements and it contains only 7"); the two Think and Discuss boxes on p. 48;
+Exercise 2.4 item 2 (months in a year, {1, 2, ..., 100}, primes smaller than 99, letters of the alphabet, multiples
+of 5); the survey project on p. 49.
+
+For a teacher to confirm from the printed book:
+1. The online copy has lost the signs for "is a subset of", "is not a subset of", "is not equal to", the two way
+   implication, the empty set inside n( ), and union and intersection in Example 14. The questions say "is a subset
+   of" and "is not equal to" in words and type ∪ and ∩ as in Block C.
+2. Example 9's answer reads "A B but B A then A B" online. It is taken as: A is a subset of B, B is not a subset
+   of A, so A is not equal to B (2.7b question 4).
+3. Exercise 2.3 item 4 ("state the reasons") has lost the sign between each pair of sets. 2.7b question 7 takes
+   item (iii) as "{5, 15, 30, 45} is not a subset of the multiples of 15" and question 8 takes item (i) as "not equal".
+   Items (ii) and (iv) are not used. Item 2 (fill in = or the other sign) is not used either.
+4. Example 13 has lost the name of the number set in all five items, and item (iii) prints "x = 1" where the working
+   needs x = -1. The questions name the number set in words: (x - 1)(x - 2) = 0 and x² = 4 over the natural numbers,
+   2x + 2 = 0 over the integers with the answer {-1} (2.8a questions 6 and 8).
+5. "An empty set is a finite set: true or false?" is a Think and Discuss item with no printed answer. The questions
+   take it as true: the null set has 0 elements (p. 47) and a set is finite when the number of its elements is a
+   definite whole number (2.8a questions 1 and 10).
+6. Do This p. 47 item 1(iii) reads C = {12, 22, 32, ...} online. It is taken as the squares 1², 2², 3², ... and
+   written {1, 4, 9, 16, ...} in 2.8a question 9.
+7. Do This p. 47 item 2 has no printed answer. "The set of integers less than 10" is taken as the infinite one, because
+   the negative integers never end (2.8a questions 5 and 11).
+8. The sentence that says when a set is finite could be read only in outline (the number of elements is a definite
+   whole number), which matches the summary on p. 49. Please check the wording of 2.8a question 1 against the book.
+9. The book writes "x is an even number" and "x is a multiple of 7" without naming a number set. The questions add
+   "natural number" or "integer" so that each set is exact.
+10. The book does not state a rule for n(A ∪ B). It only asks, after Example 14, how n(A), n(B), n(A ∪ B) and
+    n(A ∩ B) are related and how to find n(A ∪ B) for disjoint sets. Every 2.9b question can be done by listing and
+    counting. Question 5 gives "add n(A) and n(B)" as the answer for disjoint sets, question 10 works backwards from
+    n(A ∪ B) = 8, and question 11 tests the claim "always add" on two pairs of sets.
+11. Not used: lines through a point, lines parallel to the X-axis, circles through the origin (section 2.8 and
+    Exercise 2.4). They are geometry facts and are left for a teacher to add if wanted.
+12. Many questions use new sets of the same kind as the book's (LETTER and LATER, BANANA, factors of 12, 18, 20 and
+    24, a missing element or limit k, a class survey with invented names in 2.9b question 12). Every such answer is
+    recomputed by the checker.
+
+### 2.7a Equal sets
+- Core idea: two sets are equal when they have exactly the same elements: every element of each is in the other.
+- Must know: the order of the elements and repeated letters in a word do not matter; the same number of elements is not enough; some common elements are not enough; a set given by a rule can equal a set given as a list, so write both in roster form before comparing.
+- Easy tests: the meaning, the cricketers, Example 7, two pairs from Exercise 2.3 item 3, ASSASSINATION and STATION.
+- Medium tests: Example 10, {2, 4, 6, 8, 10} against the positive even integers below 10, FOLLOW / FLOW / WOLF, the multiples of 10 against {10, 15, 20, ...}.
+- Hard tests: finding m and n so that {3, m, 8} = {8, 5, n}, judging P = Q = R for x² = 9 over the integers and over the natural numbers, judging the limit k that makes a rule equal to {2, 4, 6, 8}.
+- Named mistakes: ORDER, COUNT, SOME, FORM, MISS.
+
+### 2.7b Equal sets through subsets
+- Core idea: A = B exactly when A is a subset of B and B is a subset of A. Both directions must be checked.
+- Must know: "if and only if" works both ways; one direction alone does not prove that two sets are equal; a subset need not be smaller, so two sets can be subsets of each other; one element outside is enough to say "not a subset".
+- Easy tests: the statement with subsets, the meaning of "if and only if", Example 7, Example 9, what is left to check after one direction.
+- Medium tests: Example 12, {5, 15, 30, 45} against the multiples of 15, {1, ..., 10} against 1 < x < 10, the factors of 6 against {1, 2, 3, 6} and {1, 2, 3}.
+- Hard tests: a chain A inside B inside C inside A, judging a proof that shows one direction only (factors of 12 and of 24), the values of k that make {1, 3, k} a subset of {1, 3, 5, 7} and why the two sets are still never equal.
+- Named mistakes: ONEWAY, REVERSE, NEVER, ELEMENT.
+
+### 2.8a Finite and infinite sets
+- Core idea: a set is finite when the number of its elements is a definite whole number. A set that is not finite is infinite.
+- Must know: a big set is still finite if the count ends; the condition decides, not the kind of number named in the rule; the integers go on without end below zero, so "less than 10" does not make a set of integers finite; three dots with a last element written (1, 2, ..., 100) do not mean "for ever"; the empty set has 0 elements and is finite.
+- Easy tests: the meaning, L = {2, 3, 5, 7} against the even numbers, days of the week against points on a line, {1, 2, ..., 100}, the integers less than 10.
+- Medium tests: Example 13 (i), picking the infinite set from Exercise 2.4 item 2, three rules of the kind in Example 13, x < 100 against the squares.
+- Hard tests: judging "x < 5 and x > 7 is not finite because there is nothing to count", three look-alike rules with the limit 10, judging "a rule that says integer always gives an infinite set".
+- Named mistakes: LARGE, PARENT, ONESIDE, DOTS, EMPTY, SOLVE.
+
+### 2.9a Cardinal number n(A)
+- Core idea: n(A) is the number of elements of a finite set A. Write the set in roster form, then count.
+- Must know: count, do not add; a repeated letter is counted once; n({ }) = 0 and n({0}) = 1; the end values of a rule change the count.
+- Easy tests: the meaning, {1, 2, 4}, {6, 7, 8, 9, 10}, the letters of INDIA, the null set.
+- Medium tests: the letters of ASSASSINATION, the factors of 20, comparing three cardinal numbers, { } against {0} against the natural numbers below 1.
+- Hard tests: finding the limit k from n(A) = 5, judging "the longer word gives the greater cardinal number" (LETTER and LATER), n(A) - n(B) for x² < 10 over the integers and over the natural numbers.
+- Named mistakes: REPEAT, VALUE, ZERO, BOUND, NOTATION.
+
+### 2.9b n(A ∪ B) and n(A ∩ B)
+- Core idea: to find n(A ∪ B), write the union and count. An element that is in both sets is counted once, so the answer is not always n(A) + n(B).
+- Must know: n(A) + n(B) counts the common elements twice; when the sets are disjoint the two counts simply add; n(A ∩ B) counts only the common elements; when B is a subset of A, n(A ∪ B) = n(A).
+- Easy tests: Example 14, why the answer is 7 and not 9, n(A ∩ B) for the same sets, two disjoint sets, the rule for disjoint sets.
+- Medium tests: the Do This sets of Block C, factors of 12 and of 18, a set and its subset (the vowels), multiples of 2 and of 3 up to 20.
+- Hard tests: working back from n(A ∪ B) = 8 to the number of common elements, judging "always add" on two pairs of sets, a class survey (at least one game, only cricket).
+- Named mistakes: ADD, MIX, ONLY, DISJ, MISS.
