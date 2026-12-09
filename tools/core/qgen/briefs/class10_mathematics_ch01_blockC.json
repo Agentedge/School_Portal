@@ -1,0 +1,92 @@
+{
+  "class": 10, "subject": "Mathematics", "chapter_no": 1, "chapter_name": "Real Numbers",
+  "block": "C - rational numbers and their decimal expansions",
+  "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), sections 1.2.1 and 1.2.2, Theorems 1.3 to 1.5, Examples 5 and 6, Exercise 1.3 (pp. 10-14). The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+  "topics": [
+    { "code": "1.2.1a", "name": "Terminating decimal to p/q form", "seq": 9,
+      "brief": {
+        "core_idea": "A terminating decimal is a fraction whose denominator is a power of 10. Cancel the common factors to get p/q in lowest terms.",
+        "must_know": ["The number of decimal places tells the power of 10: 3 places means 1000.", "Lowest terms means p and q have no common factor.", "The whole-number part stays in the numerator: 1.04 = 104/100, not 4/100.", "After cancelling, the denominator has no prime factor other than 2 and 5."],
+        "textbook_facts": ["0.375 = 375/1000 = 3/8", "1.04 = 104/100 = 26/25", "0.0875 = 875/10000 = 7/80", "12.5 = 125/10 = 25/2", "Do This: write 15.265, 0.1255, 0.4, 23.34 and 1215.8 in p/q form and give the prime factors of q"],
+        "easy_tests": "one- and two-place decimals to p/q, picking the right power of 10, spotting the lowest-terms form",
+        "medium_tests": "three- and four-place decimals, decimals with a whole part, decimals with zeros after the point, the prime factors of q",
+        "hard_tests": "working backwards from p/q to the decimal, comparing two students' conversions, what q can and cannot be, a word problem with measurements",
+        "notation": "Write fractions as 7/80. Write powers as 2³ × 5²."
+      },
+      "mistakes": [
+        { "code": "NUM-REAL-TDEC-PLACES", "short": "STEP", "text": "Uses the wrong power of 10 for the number of decimal places (0.0875 written as 875/1000)" },
+        { "code": "NUM-REAL-TDEC-NOTLOWEST", "short": "STEP", "text": "Stops before the fraction is in lowest terms, or cancels only part of the common factor" },
+        { "code": "NUM-REAL-TDEC-WHOLEDROP", "short": "CON", "text": "Leaves out or mishandles the whole-number part (1.04 written as 4/100)" },
+        { "code": "NUM-REAL-TDEC-INVERT", "short": "NOT", "text": "Writes the fraction upside down (q/p instead of p/q)" },
+        { "code": "NUM-REAL-TDEC-CALC", "short": "CE", "text": "Slip while cancelling or dividing" }
+      ] },
+    { "code": "1.2.1b", "name": "Which rational numbers terminate: denominator of the form 2^n × 5^m (Theorems 1.3, 1.4)", "seq": 10,
+      "brief": {
+        "core_idea": "A rational number p/q in lowest terms has a terminating decimal exactly when the prime factorisation of q is of the form 2^n × 5^m, where n and m are non-negative integers.",
+        "must_know": ["Reduce to lowest terms first: 9/15 = 3/5 terminates, 77/210 = 11/30 does not.", "q may have only 2s, only 5s, or both. n or m can be 0.", "The numerator does not decide it.", "One other prime factor in q (3, 7, 11, 13 ...) is enough to stop it terminating.", "Theorem 1.3: a terminating decimal can be written as p/q with q = 2^n × 5^m. Theorem 1.4 is its converse.", "The question is answered without doing the division."],
+        "textbook_facts": ["Example 5: 16/125 terminates (125 = 5³); 25/32 terminates (32 = 2⁵); 100/81 does not (81 = 3⁴); 41/75 does not (75 = 3 × 5²)", "Exercise 1.3: 13/3125 yes (5⁵); 11/12 no; 64/455 no (455 = 5 × 7 × 13); 15/1600 = 3/320 yes (320 = 2⁶ × 5); 29/343 no (7³); 23/(2³ × 5²) yes; 129/(2² × 5⁷ × 7) no; 9/15 yes; 36/100 yes; 77/210 no"],
+        "easy_tests": "the condition in words, deciding for small denominators, picking the denominator that gives a terminating decimal",
+        "medium_tests": "fractions that must be reduced first, denominators given in factor form, which statement of the theorem is correct",
+        "hard_tests": "finding the smallest number to multiply or cancel so that the decimal terminates, judging a student's reasoning, the converse, a denominator with an extra prime that cancels with the numerator",
+        "notation": "Write powers as 2³ × 5² or 2^n × 5^m."
+      },
+      "mistakes": [
+        { "code": "NUM-REAL-TERM-NOREDUCE", "short": "STEP", "text": "Decides from the denominator as written, without first reducing the fraction to lowest terms" },
+        { "code": "NUM-REAL-TERM-BOTH", "short": "CON", "text": "Believes the denominator must contain both 2 and 5 for the decimal to terminate" },
+        { "code": "NUM-REAL-TERM-NUMER", "short": "CON", "text": "Looks at the prime factors of the numerator instead of the denominator" },
+        { "code": "NUM-REAL-TERM-ANY25", "short": "CON", "text": "Thinks it terminates whenever 2 or 5 is among the factors of the denominator, even when another prime is there too" },
+        { "code": "NUM-REAL-TERM-FACTOR", "short": "CE", "text": "Slip in the prime factorisation of the denominator" }
+      ] },
+    { "code": "1.2.1c", "name": "Writing p/(2^n × 5^m) as a decimal; number of decimal places", "seq": 11,
+      "brief": {
+        "core_idea": "Multiply the numerator and the denominator by the power of 2 or 5 that turns the denominator into a power of 10. The decimal can then be read off.",
+        "must_know": ["Multiply top and bottom by the same number.", "For a fraction in lowest terms with q = 2^n × 5^m, the decimal has as many places as the larger of n and m.", "Reduce first: 35/50 = 7/10 has one decimal place, not two."],
+        "textbook_facts": ["Example 6: 35/50 = 7/10 = 0.7; 21/25 = 84/100 = 0.84; 7/8 = 875/1000 = 0.875", "Exercise 1.3: 13/25 = 0.52; 15/16 = 0.9375; 23/(2³ × 5²) = 0.115; 143/110 = 13/10 = 1.3; 3/8 = 0.375; 229/400 = 0.5725; 14/5 = 2.8; 8/125 = 0.064", "Do This: 3/4, 7/25, 51/64, 14/25, 80/100"],
+        "easy_tests": "what to multiply by, simple conversions with denominators 4, 5, 20, 25, 50",
+        "medium_tests": "denominators 8, 16, 40, 125, 400, counting decimal places without converting, denominators given in factor form",
+        "hard_tests": "after how many places the decimal ends for a larger denominator, working backwards from the number of places, a fraction that must be reduced first, comparing two fractions' decimal lengths",
+        "notation": "Write powers as 2³ × 5². Write fractions as 7/8."
+      },
+      "mistakes": [
+        { "code": "NUM-REAL-PLACES-SUM", "short": "CON", "text": "Adds the powers of 2 and 5 to get the number of decimal places" },
+        { "code": "NUM-REAL-PLACES-MIN", "short": "CON", "text": "Takes the smaller of the two powers as the number of decimal places" },
+        { "code": "NUM-REAL-PLACES-NOREDUCE", "short": "STEP", "text": "Does not reduce the fraction first, so counts too many places or uses the wrong denominator" },
+        { "code": "NUM-REAL-PLACES-ONESIDE", "short": "STEP", "text": "Multiplies only the denominator (or uses the wrong multiplier), so the value of the fraction changes" },
+        { "code": "NUM-REAL-PLACES-CALC", "short": "CE", "text": "Slip in the multiplication or in placing the decimal point" }
+      ] },
+    { "code": "1.2.2a", "name": "Non-terminating recurring decimals and the repeating block (Theorem 1.5)", "seq": 12,
+      "brief": {
+        "core_idea": "If p/q is in lowest terms and q has a prime factor other than 2 and 5, the decimal never ends and a block of digits repeats. Every rational number is either terminating or non-terminating recurring.",
+        "must_know": ["The repeating block is the shortest group of digits that repeats.", "A recurring decimal is still a rational number.", "In the long division a remainder comes back, and from there the digits repeat; the remainder is never 0.", "Reduce to lowest terms before deciding."],
+        "textbook_facts": ["1/3 = 0.3333... (block 3)", "2/7 = 0.285714285714... (block 285714, six digits)", "5/11 = 0.4545... (block 45)", "10/13 = 0.769230769230... (block 769230)", "2/11 = 0.1818... (block 18)", "1/7 = 0.142857142857... (block 142857)", "Example 5: 100/81 and 41/75 are non-terminating recurring", "Exercise 1.3: 11/12, 64/455, 29/343, 77/210 are non-terminating recurring"],
+        "easy_tests": "naming the kind of decimal, reading the repeating block, simple divisions by 3, 9 and 11",
+        "medium_tests": "blocks for sevenths and elevenths, finding a given digit after the point, deciding without dividing, a decimal with non-repeating digits first (1/6 = 0.1666...)",
+        "hard_tests": "the 20th or 50th digit of 2/7 or 1/7, why the remainders must repeat, judging a claim made from a calculator display, sorting a mixed list",
+        "notation": "Never use a bar. Write a recurring decimal by showing the block at least twice and then three dots: 0.4545..."
+      },
+      "mistakes": [
+        { "code": "NUM-REAL-REC-BLOCK", "short": "STEP", "text": "Takes the wrong repeating block: too few or too many digits, or starts it at the wrong place" },
+        { "code": "NUM-REAL-REC-TERMINATES", "short": "CON", "text": "Says the decimal terminates because the division or the calculator display was stopped after a few digits" },
+        { "code": "NUM-REAL-REC-IRRATIONAL", "short": "CON", "text": "Calls a non-terminating recurring decimal irrational because it never ends" },
+        { "code": "NUM-REAL-REC-NOREDUCE", "short": "STEP", "text": "Decides from the denominator as written, without reducing to lowest terms" },
+        { "code": "NUM-REAL-REC-DIV", "short": "CE", "text": "Slip in the long division or in counting digit positions" }
+      ] },
+    { "code": "1.2.2b", "name": "Recurring decimal to p/q form; telling a rational decimal from one that is not", "seq": 13,
+      "brief": {
+        "core_idea": "Call the decimal x, multiply by the power of 10 that moves one whole block past the point, and subtract. The repeating part cancels, leaving p/q. Its denominator has a prime factor other than 2 and 5.",
+        "must_know": ["One repeating digit: multiply by 10. Two repeating digits: multiply by 100. Three: by 1000.", "Reduce the answer to lowest terms.", "A decimal that neither ends nor repeats (0.120120012000120000...) is not rational and cannot be written as p/q.", "A terminating decimal such as 43.123456789 is rational and its q is of the form 2^n × 5^m."],
+        "textbook_facts": ["0.3333... = 1/3", "0.6363... = 63/99 = 7/11", "0.4545... = 45/99 = 5/11", "0.1818... = 18/99 = 2/11", "0.6666... = 2/3", "1.2727... = 126/99 = 14/11", "0.1666... = 1/6", "0.8333... = 5/6", "Exercise 1.3 item 4: decide whether 43.123456789, 0.120120012000120000... and 43.123456789123456789... are rational, and what the prime factors of q are"],
+        "easy_tests": "which power of 10 to multiply by, one-digit blocks, recognising a decimal that is not rational",
+        "medium_tests": "two-digit blocks, a recurring decimal with a whole part, the prime factors of q, finding the wrong step in a conversion",
+        "hard_tests": "a decimal with a non-repeating digit before the block (0.1666..., 0.8333...), adding two recurring decimals as fractions, judging a student's method, what the form of q tells about the decimal",
+        "notation": "Never use a bar. Write a recurring decimal by showing the block at least twice and then three dots: 0.6363... Avoid 0.9999..."
+      },
+      "mistakes": [
+        { "code": "NUM-REAL-RTOF-POWER", "short": "STEP", "text": "Multiplies by the wrong power of 10 for the length of the repeating block" },
+        { "code": "NUM-REAL-RTOF-TENS", "short": "CON", "text": "Treats the recurring decimal as if it ended: puts the block over 10, 100 or 1000 (0.6363... written as 63/100)" },
+        { "code": "NUM-REAL-RTOF-NOTLOWEST", "short": "STEP", "text": "Leaves the fraction unreduced or cancels wrongly" },
+        { "code": "NUM-REAL-RTOF-NONREC", "short": "CON", "text": "Takes a decimal with a pattern but no repeating block as rational, or a recurring one as not rational" },
+        { "code": "NUM-REAL-RTOF-CALC", "short": "CE", "text": "Slip in the subtraction or the final division" }
+      ] }
+  ]
+}

@@ -50,8 +50,36 @@ Every run starts by reading this file. If a rule here and a chat disagree, this 
 
 `opts` has exactly four entries in display order (A to D). `null` marks the correct one.
 
+## Who writes what (added 2026-12-09)
+
+- **Briefs, topic lists and named mistakes** are written by Claude from the textbook (`briefs/*.json`).
+- **Questions** are written by the generator: Edge Function `qgen` (Gemini 3.7 Flash), one topic per call,
+  from the brief. Chosen after a measured test on 9 Dec 2026: Gemini 2.5 Flash broke the rules in 16 of 36
+  questions, Gemini 3.7 Flash in 0 of 36. Blocks A and B were written by hand before the generator existed.
+- **Three checks before a person reads anything:** (1) the rules above, checked inside the function, with a
+  rejected set sent back to the model up to 3 times; (2) a blind solve: the model answers the questions
+  without the key, and any disagreement marks the topic `disputed`; (3) `validate_batch.py` when a batch file is
+  written. None of these replaces rule 11.
+- `check` lines written by the generator use plain arithmetic only (numbers, + - * / // % **, comparisons,
+  and/or/not, gcd, lcm, abs, min, max, int), so the function and the Python checker give the same verdict.
+- The generator's rows live in `ae_curriculum.qgen_runs` (status, tries, problems, blind-solve result, token use).
+
+## Running the generator
+
+1. Write `briefs/<chapter block>.json` from the textbook (same shape as `class10_mathematics_ch01_blockC.json`).
+2. `python3 queue_sql.py briefs/<file>.json > queue.sql` and run the SQL on the database.
+3. Run `select ae_curriculum.qgen_dispatch('https://<project>.supabase.co/functions/v1/qgen', 5);`
+   Repeat every two minutes or so until every row is `passed`, `disputed` or `rejected`. Each call sends out
+   the next step for up to 5 topics (write, then blind solve) and puts back anything stuck for 6 minutes.
+4. Look at `disputed` and `rejected` rows by hand. Fix the brief and queue again, or correct the question.
+5. Export: save the rows as JSON, `python3 export_batch.py briefs/<file>.json rows.json batches/<out>.json`,
+   then `validate_batch.py` and `build_review.py`. Mark the rows `exported`.
+   (Step 5 passes every question through a chat. At full scale the loader should read `qgen_runs` directly.)
+
 ## Tools
 
 - `python3 validate_batch.py batches/<file>.json` checks every rule that a machine can check.
 - `python3 build_review.py batches/<file>.json out.html` makes the sheet a person reviews.
+- `python3 queue_sql.py`, `python3 export_batch.py`: see Running the generator.
+- `node tests/qgen_test.mjs` (Node 22.18 or newer) tests the generator's rule checker with planted faults.
 - Loading into the database is by a checked function, written once the first batch is reviewed.
