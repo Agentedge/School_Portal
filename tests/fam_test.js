@@ -11,7 +11,7 @@ const err=src.slice(src.indexOf('function dbErrText'), src.indexOf('const REQ_ST
 const fmt=src.slice(src.indexOf('function examFmtDate'), src.indexOf('function examTotal'));
 const study=src.slice(src.indexOf('const SUBJECT_STYLE'), src.indexOf('function App('));
 const HOUSES=src.slice(src.indexOf('const HOUSES = {'), src.indexOf('const INITIAL_STUDENTS'));
-const code=babel.transformSync(ui.replace(HOUSES,'')+HOUSES+pwd+fam+par+err+fmt+study+'\nmodule.exports={StudentHome,ParentHome,ChangePassword,StudyScreen};',{presets:[['@babel/preset-react',{runtime:'classic'}]]}).code;
+const code=babel.transformSync(ui.replace(HOUSES,'')+HOUSES+pwd+fam+par+err+fmt+study+'\nmodule.exports={StudentHome,ParentHome,ChangePassword,StudyScreen,weekCardSvg,weekRange,weekDayState};',{presets:[['@babel/preset-react',{runtime:'classic'}]]}).code;
 function load(db){ const mod={exports:{}}; new Function('React','ReactDOM','useState','useRef','useEffect','db','module','window','document','setTimeout','clearTimeout',code)(React,ReactDOM,React.useState,React.useRef,React.useEffect,db,mod,dom.window,document,setTimeout,clearTimeout); return mod.exports; }
 const wait=()=>act(async()=>{ await new Promise(r=>setTimeout(r,30)); });
 async function mount(db,name,props){ const M=load(db); const el=document.createElement('div'); document.body.appendChild(el); const root=RDC.createRoot(el);
@@ -27,7 +27,7 @@ const kid=(o)=>Object.assign({student_id:'s1',name:'Asha Rao',class:'9',section:
     marks:[{subject:'Mathematics',exam_type:'Class Test',exam_date:'2026-12-01',score:18,max_marks:25},{subject:'English',exam_type:'Class Test',exam_date:'2026-12-01',score:20,max_marks:25}],
     homework:[{homework_id:'h1',title:'Worksheet 3',subject:'Mathematics',due_date:'2026-12-10',status:'Graded',score:8,max_score:10},{homework_id:'h2',title:'Essay',subject:null,due_date:null,status:'Not Submitted',score:null,max_score:null}]})]},error:null}); } };
   let el=await mount(db,'StudentHome'); let t=el.textContent;
-  assert.deepEqual(calls,['family_overview','family_exam_feedback']);
+  assert.deepEqual(calls,['family_overview','family_exam_feedback','family_week']);
   for (const x of ['Hi, Asha','Class 9A · Roll no 4 · Adm no 1446','Red House · 10 points earned','90%','present in 36 of 40 periods','3 absent · 2 late · 1 on leave · 6 day(s) marked · last on 8 Dec 2026','75%','Nov 26','Class Test · 1 Dec 2026','38 / 50','Mathematics18 / 25','Worksheet 3','Graded','Mathematics · due 10 Dec 2026 · 8 / 10 marks','Essay','Not Submitted','General','Where to improve','Social Studies · Time zones3 / 5','Class Test 3 · 1 Dec 2026 · Q 1 · Ch 1 Our Earth','Main mistake: Factual error']) assert.ok(t.includes(x),'missing: '+x+'\n'+t);
   assert.ok(!t.includes('Thanmaya') && !t.includes('report cards') && !t.includes('Other child'),'no sample data, no other child');
   console.log('1 ok  student sees own attendance, marks, homework');
@@ -61,5 +61,38 @@ const kid=(o)=>Object.assign({student_id:'s1',name:'Asha Rao',class:'9',section:
   const body=study.slice(study.indexOf('const sendAI'), study.indexOf('setAiLoading(false);'));
   assert.ok(!src.includes('api.anthropic.com'),'no direct model call from the browser'); assert.ok(body.includes('db.functions.invoke("tutor"'));
   console.log('5 ok  tutor no longer calls the model from the browser');
+  // 6. Stage 14: today's message, this week's report card, the house race.
+  const wkKid=(o)=>Object.assign({student_id:'s1',name:'Asha Rao',class:'9',section:'A',house:'Blue',
+    today_message:"St. Stephen's School · Wed 9 Dec\nAsha · Class 9A\nAttendance: absent in period 3. Present in 6 of 7.\nHomework given today:\n• Mathematics: Exercise 3.2 (due Fri 11 Dec)",
+    days:[{date:'2026-12-07',periods:7,present:7,absent:0},{date:'2026-12-08',periods:7,present:5,absent:2},{date:'2026-12-09',periods:7,present:0,absent:7},
+      {date:'2026-12-10',periods:0,present:0,absent:0},{date:'2026-12-11',periods:0,present:0,absent:0},{date:'2026-12-12',periods:0,present:0,absent:0}],
+    homework_given:3,homework_done:2,marks:[{subject:'Mathematics',exam_type:'Class Test',score:18,max_marks:25}],house_points:5,recordings:2},o);
+  const week={today:'2026-12-09',week_start:'2026-12-07',week_end:'2026-12-12',school:"St. Stephen's School",children:[wkKid({}),wkKid({student_id:'zz',name:'Other Child'})]};
+  const over=(role,totals,house)=>({role,house_totals:totals,children:[kid({house})]});
+  db={ rpc:(n)=>Promise.resolve({data:n==='family_week'?week:n==='family_exam_feedback'?{}:over('Student',[{house:'Green',points:40},{house:'Blue',points:28},{house:'Red',points:28}],'Blue'),error:null}) };
+  el=await mount(db,'StudentHome'); t=el.textContent;
+  for (const x of ['📩 Today','Attendance: absent in period 3. Present in 6 of 7.','• Mathematics: Exercise 3.2 (due Fri 11 Dec)','This week · 7 to 12 Dec 2026','Present in 12 of 21 periods marked','Homework: 2 of 3 handed in',
+    'Mathematics · Class Test: 18 / 25','House points earned: +5','Class recordings to listen to: 2','Share this week\'s report','🏁 House race','Blue · your house','Your house is 2nd, 12 points behind Green.'])
+    assert.ok(t.includes(x),'missing: '+x+'\n'+t);
+  assert.ok(!t.includes('Other Child') && !t.includes("St. Stephen's School · Wed 9 Dec") && !t.includes('It will also come on WhatsApp'),'own record only; header lines dropped; the WhatsApp note is for parents');
+  assert.ok(t.indexOf('Yellow')>t.indexOf('Red'),'a house with no points is still listed, last');
+  db={ rpc:(n)=>Promise.resolve({data:n==='family_week'?week:n==='family_exam_feedback'?{}:over('Parent',[{house:'Green',points:40}],'Blue'),error:null}) };
+  el=await mount(db,'ParentHome'); t=el.textContent;
+  assert.ok(t.includes('It will also come on WhatsApp once the school turns that on') && !t.includes('House race'),'parents get the note, the race is on the student home');
+  db={ rpc:(n)=>Promise.resolve({data:n==='family_week'?null:n==='family_exam_feedback'?{}:over('Student',[],'Blue'),error:null}) };
+  el=await mount(db,'StudentHome'); assert.ok(!el.textContent.includes('This week') && !el.textContent.includes('House race') && el.textContent.includes('Hi, Asha'),'nothing invented when there is no week or no points');
+  db={ rpc:(n)=>Promise.resolve({data:n==='family_week'?week:n==='family_exam_feedback'?{}:over('Student',[{house:'Blue',points:30},{house:'Red',points:10}],'Blue'),error:null}) };
+  el=await mount(db,'StudentHome'); assert.ok(el.textContent.includes('Your house is in the lead by 20 points.'));
+  const M=load({});
+  assert.deepEqual(week.children[0].days.map(M.weekDayState),['present','part','absent','none','none','none']);
+  assert.equal(M.weekRange('2026-11-30','2026-12-05'),'30 Nov to 5 Dec 2026');
+  const svg=M.weekCardSvg(week.school, wkKid({name:'Asha <Rao> & "Co"'}), week.week_start, week.week_end);
+  const doc=new dom.window.DOMParser().parseFromString(svg,'image/svg+xml');
+  assert.equal(doc.getElementsByTagName('parsererror').length,0,'the report card picture is well-formed'); assert.equal(doc.documentElement.getAttribute('width'),'720');
+  const txt=[...doc.getElementsByTagName('text')].map(x=>x.textContent);
+  for (const x of ["St. Stephen's School",'Weekly report · 7 to 12 Dec 2026','Asha <Rao> & "Co"','Class 9A · Blue House','Present in 12 of 21 periods marked','Homework: 2 of 3 handed in','Mathematics · Class Test: 18 / 25','House points earned: +5'])
+    assert.ok(txt.includes(x),'picture is missing: '+x+'\n'+txt.join('|'));
+  assert.deepEqual([...doc.getElementsByTagName('circle')].map(c=>c.getAttribute('fill')),['#38A169','#D69E2E','#E53E3E','#CBD5E0','#CBD5E0','#CBD5E0']);
+  console.log('6 ok  today card, week report card (and its picture), house race');
   process.exit(0);
 })().catch(e=>{ console.error('FAILED',e); process.exit(1); });
