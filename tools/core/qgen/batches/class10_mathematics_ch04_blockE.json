@@ -1,0 +1,1364 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 4,
+ "chapter_name": "Pair of Linear Equations in Two Variables",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014): section 4.3.2 Elimination method with Example 7, the Do This and the Try This on p. 93, Examples 8, 9 and 10 (pp. 92-96) and Exercise 4.2 items 2, 4, 5 and 8 (pp. 96-97). The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "E - the elimination method and word problems about notes, marks, taxi fare, pages, ages, digits and fractions",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "4.3.2a",
+   "name": "Elimination method: making the coefficients of one variable equal; when to add and when to subtract",
+   "seq": 19,
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ-ELIMPREP-ADDSUB",
+     "short": "CON",
+     "text": "Adds when the equal coefficients have the same sign, or subtracts when they have opposite signs, so the variable does not go"
+    },
+    {
+     "code": "ALG-LINEQ-ELIMPREP-PARTMULT",
+     "short": "CE",
+     "text": "Multiplies only some of the terms of an equation: leaves out the right side or one of the terms"
+    },
+    {
+     "code": "ALG-LINEQ-ELIMPREP-WRONGMULT",
+     "short": "CON",
+     "text": "Picks multipliers that do not make the coefficients of the chosen variable equal: each equation by its own coefficient, the two multipliers the wrong way round, or the multipliers for the other variable"
+    },
+    {
+     "code": "ALG-LINEQ-ELIMPREP-SUBSIGN",
+     "short": "SE",
+     "text": "Sign slip when the equations are added or subtracted: adds one column and subtracts another, or gets a - (-b) wrong"
+    },
+    {
+     "code": "ALG-LINEQ-ELIMPREP-NOTELIM",
+     "short": "CON",
+     "text": "Does not see what elimination does: thinks both variables go at once, that a variable can simply be crossed out, or that multiplying an equation changes its solutions"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In the elimination method, what does it mean to 'eliminate' a variable?",
+     "hint": "After this step only one variable is left in the equation.",
+     "opts": [
+      [
+       "To cross out the variable with the bigger coefficient in each equation",
+       "ALG-LINEQ-ELIMPREP-NOTELIM"
+      ],
+      [
+       "To remove one variable by adding or subtracting the two equations, so that an equation in the other variable is left",
+       null
+      ],
+      [
+       "To multiply the two equations by each other",
+       "ALG-LINEQ-ELIMPREP-WRONGMULT"
+      ],
+      [
+       "To remove both variables at the same time",
+       "ALG-LINEQ-ELIMPREP-NOTELIM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For 3x + 2y = 11 ... (1) and 2x + 3y = 4 ... (2), the book eliminates y by multiplying (1) by 3 and (2) by 2. Which two equations come?",
+     "hint": "Every term is multiplied, on both sides.",
+     "check": "3*3 == 9 and 3*2 == 6 and 3*11 == 33 and 2*2 == 4 and 2*3 == 6 and 2*4 == 8 and 2*3 == 6 and 2*2 == 4 and 2*11 == 22 and 3*3 == 9 and 3*4 == 12",
+     "opts": [
+      [
+       "9x + 6y = 33 and 4x + 6y = 8",
+       null
+      ],
+      [
+       "9x + 6y = 11 and 4x + 6y = 4",
+       "ALG-LINEQ-ELIMPREP-PARTMULT"
+      ],
+      [
+       "6x + 4y = 22 and 6x + 9y = 12",
+       "ALG-LINEQ-ELIMPREP-WRONGMULT"
+      ],
+      [
+       "9x + 2y = 33 and 4x + 3y = 8",
+       "ALG-LINEQ-ELIMPREP-PARTMULT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The equations 9x + 6y = 33 and 4x + 6y = 8 both have 6y. To eliminate y, what is done, and what comes?",
+     "hint": "The two 6y terms have the same sign. 6y - 6y = 0.",
+     "check": "9 - 4 == 5 and 6 - 6 == 0 and 33 - 8 == 25 and 9 + 4 == 13 and 33 + 8 == 41 and 6 + 6 != 0",
+     "opts": [
+      [
+       "They are added, which gives 13x = 41",
+       "ALG-LINEQ-ELIMPREP-ADDSUB"
+      ],
+      [
+       "They are subtracted, which gives 5x = 41",
+       "ALG-LINEQ-ELIMPREP-SUBSIGN"
+      ],
+      [
+       "They are subtracted, which gives 5x = 25",
+       null
+      ],
+      [
+       "They are subtracted, which gives 13x = 25",
+       "ALG-LINEQ-ELIMPREP-SUBSIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "The coefficients of one variable have been made equal in size. In one equation the term is +12y and in the other it is -12y. What is done next?",
+     "hint": "+12y and -12y: which of adding and subtracting gives 0?",
+     "opts": [
+      [
+       "Subtract one equation from the other",
+       "ALG-LINEQ-ELIMPREP-ADDSUB"
+      ],
+      [
+       "Multiply the two equations",
+       "ALG-LINEQ-ELIMPREP-WRONGMULT"
+      ],
+      [
+       "Nothing can be done; the other variable must be chosen",
+       "ALG-LINEQ-ELIMPREP-NOTELIM"
+      ],
+      [
+       "Add the two equations",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For 3x + 4y = 25 ... (1) and 5x - 6y = -9 ... (2), y is to be eliminated. With the smallest numbers, by what is each equation multiplied?",
+     "hint": "The coefficients of y are 4 and 6. Their LCM is 12.",
+     "check": "lcm(4, 6) == 12 and 3*4 == 12 and 2*6 == 12 and 4*4 != 6*6 and 2*4 != 3*6 and 5*4 != 3*6 and 5*3 == 3*5",
+     "opts": [
+      [
+       "(1) by 4 and (2) by 6",
+       "ALG-LINEQ-ELIMPREP-WRONGMULT"
+      ],
+      [
+       "(1) by 3 and (2) by 2",
+       null
+      ],
+      [
+       "(1) by 2 and (2) by 3",
+       "ALG-LINEQ-ELIMPREP-WRONGMULT"
+      ],
+      [
+       "(1) by 5 and (2) by 3",
+       "ALG-LINEQ-ELIMPREP-WRONGMULT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "For 3x + 4y = 25 and 5x - 6y = -9, multiplying gives 9x + 12y = 75 and 10x - 12y = -18. What is done to eliminate y, and what comes?",
+     "hint": "+12y and -12y have opposite signs. Take care with 75 + (-18).",
+     "check": "3*3 == 9 and 3*4 == 12 and 3*25 == 75 and 2*5 == 10 and 2*(-6) == -12 and 2*(-9) == -18 and 9 + 10 == 19 and 12 + (-12) == 0 and 75 + (-18) == 57 and 75 - (-18) == 93 and 9 - 10 == -1 and 12 - (-12) != 0",
+     "opts": [
+      [
+       "Add: 19x = 57",
+       null
+      ],
+      [
+       "Subtract: -x = 93",
+       "ALG-LINEQ-ELIMPREP-ADDSUB"
+      ],
+      [
+       "Add: 19x = 93",
+       "ALG-LINEQ-ELIMPREP-SUBSIGN"
+      ],
+      [
+       "Add: 19x + 24y = 57",
+       "ALG-LINEQ-ELIMPREP-SUBSIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "For 8x + 5y = 9 ... (1) and 3x + 2y = 4 ... (2), x is to be eliminated. (1) is multiplied by 3 and (2) by 8. Which two equations come?",
+     "hint": "3 × 8x and 8 × 3x are both 24x. Multiply the other terms and the right sides as well.",
+     "check": "3*8 == 24 and 3*5 == 15 and 3*9 == 27 and 8*3 == 24 and 8*2 == 16 and 8*4 == 32 and 8*8 == 64 and 8*5 == 40 and 8*9 == 72 and 3*3 == 9 and 3*2 == 6 and 3*4 == 12",
+     "opts": [
+      [
+       "24x + 5y = 9 and 24x + 2y = 4",
+       "ALG-LINEQ-ELIMPREP-PARTMULT"
+      ],
+      [
+       "64x + 40y = 72 and 9x + 6y = 12",
+       "ALG-LINEQ-ELIMPREP-WRONGMULT"
+      ],
+      [
+       "24x + 15y = 27 and 24x + 16y = 32",
+       null
+      ],
+      [
+       "24x + 15y = 27 and 24x + 16y = 4",
+       "ALG-LINEQ-ELIMPREP-PARTMULT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A pair is x - 7y = -42 and x - 3y = 6. Which is the right way to eliminate x, and what comes?",
+     "hint": "Both equations have 1x, with the same sign. Then -7y - (-3y) and -42 - 6.",
+     "check": "-7 - (-3) == -4 and -42 - 6 == -48 and -7 + (-3) == -10 and -42 + 6 == -36 and 1 + 1 == 2 and 42 - 7*12 == -42 and 42 - 3*12 == 6 and -4*12 == -48",
+     "opts": [
+      [
+       "Add the equations: 2x - 10y = -36, and x is gone",
+       "ALG-LINEQ-ELIMPREP-ADDSUB"
+      ],
+      [
+       "Subtract the second from the first: -10y = -36",
+       "ALG-LINEQ-ELIMPREP-SUBSIGN"
+      ],
+      [
+       "Subtract the second from the first: -4y = -36",
+       "ALG-LINEQ-ELIMPREP-SUBSIGN"
+      ],
+      [
+       "Subtract the second from the first: -4y = -48",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In the elimination method every term of an equation is multiplied by the same non-zero number. Why is this allowed?",
+     "hint": "Compare 3x + 2y = 11 with 9x + 6y = 33. Does x = 5, y = -2 fit both?",
+     "opts": [
+      [
+       "The new equation has exactly the same solutions as the old one",
+       null
+      ],
+      [
+       "It changes the solutions into easier whole numbers",
+       "ALG-LINEQ-ELIMPREP-NOTELIM"
+      ],
+      [
+       "It is allowed only when the left side alone is multiplied and the right side is kept",
+       "ALG-LINEQ-ELIMPREP-PARTMULT"
+      ],
+      [
+       "It makes one variable go away by itself, without adding or subtracting",
+       "ALG-LINEQ-ELIMPREP-NOTELIM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For 3x + 2y = 11 and 2x + 3y = 4, Ravi multiplies by 3 and by 2 and subtracts: 5x = 25. Sita multiplies by 2 and by 3, gets 6x + 4y = 22 and 6x + 9y = 12, and subtracts: -5y = 10. Judge their work.",
+     "hint": "Either variable may be eliminated. Check Sita's subtraction: 4y - 9y and 22 - 12.",
+     "check": "9 - 4 == 5 and 33 - 8 == 25 and 6 - 6 == 0 and 4 - 9 == -5 and 22 - 12 == 10 and -5*(-2) == 10 and 3*5 + 2*(-2) == 11 and 2*5 + 3*(-2) == 4 and 4 + 9 == 13 and 22 + 12 == 34",
+     "opts": [
+      [
+       "Only Ravi is right: y must always be eliminated first",
+       "ALG-LINEQ-ELIMPREP-NOTELIM"
+      ],
+      [
+       "Sita is wrong: subtracting gives 13y = 34",
+       "ALG-LINEQ-ELIMPREP-ADDSUB"
+      ],
+      [
+       "Both are right: Ravi gets x = 5 and Sita gets y = -2, the same solution",
+       null
+      ],
+      [
+       "Sita is wrong: 4y - 9y = 5y, so she should get 5y = 10",
+       "ALG-LINEQ-ELIMPREP-SUBSIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For the pair 2x + 3y = 8 and 4x + 6y = 7, the first equation is multiplied by 2 and the second is subtracted from it. What comes, and what does it tell?",
+     "hint": "4x + 6y = 16 and 4x + 6y = 7. Both variables go. Can the statement that is left be true?",
+     "check": "2*2 == 4 and 2*3 == 6 and 2*8 == 16 and 4 - 4 == 0 and 6 - 6 == 0 and 16 - 7 == 9 and 2*6 == 4*3 and 2*7 != 4*8 and 8 - 7 == 1 and 4 + 4 == 8 and 6 + 6 == 12 and 16 + 7 == 23",
+     "opts": [
+      [
+       "8x + 12y = 23, so the working must go on",
+       "ALG-LINEQ-ELIMPREP-ADDSUB"
+      ],
+      [
+       "0 = 1, so x = 0 and y = 1",
+       "ALG-LINEQ-ELIMPREP-PARTMULT"
+      ],
+      [
+       "0 = 9, so x = 0 and y = 9",
+       "ALG-LINEQ-ELIMPREP-NOTELIM"
+      ],
+      [
+       "0 = 9, which is never true: the pair has no solution (the lines are parallel)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For the pair 3x + 2y = 11 and 5x + ky = 3, a student multiplied the first equation by 3 and the second by 2 and then ADDED them. This eliminated y. What is k?",
+     "hint": "After multiplying, the y terms are 6y and 2ky. Adding must give 0.",
+     "check": "3*2 + 2*(-3) == 0 and 3*2 + 2*3 != 0 and 3*2 - 2*3 == 0 and 3*2 + (-6) == 0 and 3*2 + 2*(-6) != 0 and 3*2 + 2*(-2) != 0",
+     "opts": [
+      [
+       "k = 3",
+       "ALG-LINEQ-ELIMPREP-ADDSUB"
+      ],
+      [
+       "k = -3",
+       null
+      ],
+      [
+       "k = -6",
+       "ALG-LINEQ-ELIMPREP-PARTMULT"
+      ],
+      [
+       "k = -2",
+       "ALG-LINEQ-ELIMPREP-WRONGMULT"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.3.2b",
+   "name": "Solving a pair by elimination",
+   "seq": 20,
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ-ELIMSOL-ADDSUB",
+     "short": "CON",
+     "text": "Adds where the equations must be subtracted (or subtracts where they must be added) and carries on as if the variable had gone"
+    },
+    {
+     "code": "ALG-LINEQ-ELIMSOL-SUBSIGN",
+     "short": "SE",
+     "text": "Sign slip in the subtraction or in finding the second variable: 11 - 15 taken as 4, or a wrong sign on the answer"
+    },
+    {
+     "code": "ALG-LINEQ-ELIMSOL-SWAP",
+     "short": "NOT",
+     "text": "Writes the two values the wrong way round: the value of y as x and the value of x as y"
+    },
+    {
+     "code": "ALG-LINEQ-ELIMSOL-ONEEQ",
+     "short": "STEP",
+     "text": "Does not check in both equations: accepts values that fit one equation only"
+    },
+    {
+     "code": "ALG-LINEQ-ELIMSOL-MULTSLIP",
+     "short": "CE",
+     "text": "Slip in the arithmetic: the right side not multiplied with the rest, or the last division left out"
+    },
+    {
+     "code": "ALG-LINEQ-ELIMSOL-NOSOL",
+     "short": "CON",
+     "text": "Misreads the end of the working: gives values when a false statement such as 0 = 9 is left, or says 'any value' or 'no solution' when one solution exists"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Solve by elimination: 3x + 2y = 11 and 2x + 3y = 4.",
+     "hint": "Multiply the first by 3 and the second by 2. Subtract: 5x = 25.",
+     "check": "3*5 + 2*(-2) == 11 and 2*5 + 3*(-2) == 4 and 3*3 + 2*1 == 11 and 2*3 + 3*1 != 4 and 3*5 + 2*2 != 11 and 3*(-2) + 2*5 != 11",
+     "opts": [
+      [
+       "x = 5, y = 2",
+       "ALG-LINEQ-ELIMSOL-SUBSIGN"
+      ],
+      [
+       "x = -2, y = 5",
+       "ALG-LINEQ-ELIMSOL-SWAP"
+      ],
+      [
+       "x = 3, y = 1",
+       "ALG-LINEQ-ELIMSOL-ONEEQ"
+      ],
+      [
+       "x = 5, y = -2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For 3x + 2y = 11 and 2x + 3y = 4, elimination gives x = 5. This is put in 3x + 2y = 11. What is y?",
+     "hint": "15 + 2y = 11, so 2y = 11 - 15.",
+     "check": "3*5 + 2*(-2) == 11 and 11 - 15 == -4 and -4 // 2 == -2 and 11 + 15 == 26 and 26 // 2 == 13",
+     "opts": [
+      [
+       "y = -2",
+       null
+      ],
+      [
+       "y = 2",
+       "ALG-LINEQ-ELIMSOL-SUBSIGN"
+      ],
+      [
+       "y = 13",
+       "ALG-LINEQ-ELIMSOL-SUBSIGN"
+      ],
+      [
+       "y = -4",
+       "ALG-LINEQ-ELIMSOL-MULTSLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For x + y = 25 ... (1) and 50x + 100y = 2000 ... (2), equation (1) is multiplied by 50 and the result is subtracted from (2). What comes?",
+     "hint": "50 × (1) is 50x + 50y = 1250. Then 100y - 50y and 2000 - 1250.",
+     "check": "50*25 == 1250 and 50 - 50 == 0 and 100 - 50 == 50 and 2000 - 1250 == 750 and 100 + 50 == 150 and 2000 + 1250 == 3250 and 2000 - 25 == 1975",
+     "opts": [
+      [
+       "150y = 3250",
+       "ALG-LINEQ-ELIMSOL-ADDSUB"
+      ],
+      [
+       "50y = 750",
+       null
+      ],
+      [
+       "50y = 3250",
+       "ALG-LINEQ-ELIMSOL-SUBSIGN"
+      ],
+      [
+       "50y = 1975",
+       "ALG-LINEQ-ELIMSOL-MULTSLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Solve by elimination: x - 7y = -42 and x - 3y = 6.",
+     "hint": "Subtract the second from the first: -4y = -48.",
+     "check": "42 - 7*12 == -42 and 42 - 3*12 == 6 and 33 - 3*9 == 6 and 33 - 7*9 != -42 and 0 - 7*6 == -42 and 0 - 3*6 != 6 and 12 - 7*42 != -42",
+     "opts": [
+      [
+       "x = 12, y = 42",
+       "ALG-LINEQ-ELIMSOL-SWAP"
+      ],
+      [
+       "x = 33, y = 9",
+       "ALG-LINEQ-ELIMSOL-SUBSIGN"
+      ],
+      [
+       "x = 42, y = 12",
+       null
+      ],
+      [
+       "x = 0, y = 6",
+       "ALG-LINEQ-ELIMSOL-ONEEQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Solve by elimination: 2x + y = 7 and x - y = 2.",
+     "hint": "+y and -y: add the equations. 3x = 9.",
+     "check": "2*3 + 1 == 7 and 3 - 1 == 2 and 2 + 1 == 3 and 7 + 2 == 9 and 2*5 + (-3) == 7 and 5 - (-3) != 2 and 2*3 + (-1) != 7 and 2*1 + 3 != 7",
+     "opts": [
+      [
+       "x = 1, y = 3",
+       "ALG-LINEQ-ELIMSOL-SWAP"
+      ],
+      [
+       "x = 5, y = -3",
+       "ALG-LINEQ-ELIMSOL-ADDSUB"
+      ],
+      [
+       "x = 3, y = -1",
+       "ALG-LINEQ-ELIMSOL-SUBSIGN"
+      ],
+      [
+       "x = 3, y = 1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Solve by elimination: 8x + 5y = 9 and 3x + 2y = 4.",
+     "hint": "To eliminate x: 24x + 15y = 27 and 24x + 16y = 32. Subtract.",
+     "check": "8*(-2) + 5*5 == 9 and 3*(-2) + 2*5 == 4 and 3*2 + 2*(-1) == 4 and 8*2 + 5*(-1) != 9 and 8*5 + 5*(-2) != 9 and 8*(-2) + 5*(-5) != 9",
+     "opts": [
+      [
+       "x = -2, y = 5",
+       null
+      ],
+      [
+       "x = 5, y = -2",
+       "ALG-LINEQ-ELIMSOL-SWAP"
+      ],
+      [
+       "x = 2, y = -1",
+       "ALG-LINEQ-ELIMSOL-ONEEQ"
+      ],
+      [
+       "x = -2, y = -5",
+       "ALG-LINEQ-ELIMSOL-SUBSIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Solve by elimination: 3x + 4y = 25 and 5x - 6y = -9.",
+     "hint": "9x + 12y = 75 and 10x - 12y = -18. Add them.",
+     "check": "3*3 + 4*4 == 25 and 5*3 - 6*4 == -9 and 3*7 + 4*1 == 25 and 5*7 - 6*1 != -9 and 3*4 + 4*3 != 25 and 9 - 10 == -1 and 75 - (-18) == 93 and 3*(-93) + 4*76 == 25 and 5*(-93) - 6*76 != -9",
+     "opts": [
+      [
+       "x = 7, y = 1",
+       "ALG-LINEQ-ELIMSOL-ONEEQ"
+      ],
+      [
+       "x = 4, y = 3",
+       "ALG-LINEQ-ELIMSOL-SWAP"
+      ],
+      [
+       "x = 3, y = 4",
+       null
+      ],
+      [
+       "x = -93, y = 76",
+       "ALG-LINEQ-ELIMSOL-ADDSUB"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For 3x + 2y = 11 and 2x + 3y = 4, a student writes 9x + 6y = 33 and 4x + 6y = 4, subtracts and gets 5x = 29. Judge the working.",
+     "hint": "The second equation was multiplied by 2. Look at its right side.",
+     "check": "3*11 == 33 and 2*4 == 8 and 33 - 8 == 25 and 33 - 4 == 29 and 3*5 + 2*(-2) == 11 and 2*5 + 3*(-2) == 4 and 33 + 4 == 37",
+     "opts": [
+      [
+       "Right: x = 29/5",
+       "ALG-LINEQ-ELIMSOL-MULTSLIP"
+      ],
+      [
+       "Wrong: the equations should be added, which gives 13x = 37",
+       "ALG-LINEQ-ELIMSOL-ADDSUB"
+      ],
+      [
+       "Wrong: 4 on the right must also be multiplied by 2. Then 4x + 6y = 8, 5x = 25 and x = 5",
+       null
+      ],
+      [
+       "Right so far; and since y has gone, y can be any number",
+       "ALG-LINEQ-ELIMSOL-NOSOL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Solve by elimination: 2x + 3y = 8 and 4x + 6y = 7.",
+     "hint": "Multiply the first by 2: 4x + 6y = 16. Compare it with the second equation.",
+     "check": "2*2 == 4 and 2*3 == 6 and 2*8 == 16 and 16 != 7 and 2*6 == 4*3 and 2*7 != 4*8 and 2*1 + 3*2 == 8 and 4*1 + 6*2 != 7 and 2*0 + 3*9 != 8",
+     "opts": [
+      [
+       "x = 0, y = 9",
+       "ALG-LINEQ-ELIMSOL-NOSOL"
+      ],
+      [
+       "There is no solution: 4x + 6y cannot be 16 and 7 at the same time",
+       null
+      ],
+      [
+       "x = 1, y = 2",
+       "ALG-LINEQ-ELIMSOL-ONEEQ"
+      ],
+      [
+       "There are infinitely many solutions",
+       "ALG-LINEQ-ELIMSOL-NOSOL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The book's Try This has the pair (a - b)x + (a + b)y = a² - 2ab - b² and (a + b)(x + y) = a² + b². With a = 3 and b = 1 it becomes 2x + 4y = 2 and 4x + 4y = 10. Solve this pair.",
+     "hint": "Both equations have 4y. Subtract the first from the second: 2x = 8.",
+     "check": "3 - 1 == 2 and 3 + 1 == 4 and 3**2 - 2*3*1 - 1**2 == 2 and 3**2 + 1**2 == 10 and 2*4 + 4*(-1.5) == 2 and 4*4 + 4*(-1.5) == 10 and 10 + 2 == 12 and 2*6 + 4*(-2.5) == 2 and 4*6 + 4*(-2.5) != 10 and 2*1 + 4*0 == 2 and 4*1 + 4*0 != 10 and 2*(-1.5) + 4*4 != 2",
+     "opts": [
+      [
+       "x = 6, y = -5/2",
+       "ALG-LINEQ-ELIMSOL-SUBSIGN"
+      ],
+      [
+       "x = -3/2, y = 4",
+       "ALG-LINEQ-ELIMSOL-SWAP"
+      ],
+      [
+       "x = 1, y = 0",
+       "ALG-LINEQ-ELIMSOL-ONEEQ"
+      ],
+      [
+       "x = 4, y = -3/2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For 3x - y = 40 and 4x - 2y = 50, a student multiplies the first by 2: 6x - 2y = 80. He says: 'Both equations have -2y. Minus and minus make plus, so I add them.' He gets 10x - 4y = 130. Judge.",
+     "hint": "The two terms -2y have the same sign. Which of adding and subtracting makes them go?",
+     "check": "2*3 == 6 and 2*40 == 80 and 6 - 4 == 2 and -2 - (-2) == 0 and 80 - 50 == 30 and 3*15 - 5 == 40 and 4*15 - 2*5 == 50 and 6 + 4 == 10 and 80 + 50 == 130 and -2 + (-2) == -4",
+     "opts": [
+      [
+       "Right: adding eliminates y",
+       "ALG-LINEQ-ELIMSOL-ADDSUB"
+      ],
+      [
+       "Wrong: equal terms with the same sign are subtracted. 6x - 4x = 2x and 80 - 50 = 30, so x = 15 and y = 5",
+       null
+      ],
+      [
+       "Wrong: he should subtract, which gives 2x = 130",
+       "ALG-LINEQ-ELIMSOL-SUBSIGN"
+      ],
+      [
+       "Wrong: he should subtract, which gives 2x - 4y = 30",
+       "ALG-LINEQ-ELIMSOL-SUBSIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For the pair 3x + 2y = 11 and 2x + 3y = c, the first equation was multiplied by 3 and the second by 2. Subtracting gave 5x = 25. What is c?",
+     "hint": "The right sides are 33 and 2c. 33 - 2c = 25.",
+     "check": "3*11 - 2*4 == 25 and 9 - 4 == 5 and 6 - 6 == 0 and 33 - 8 == 25 and 33 + 2*(-4) == 25 and 2*29 - 33 == 25",
+     "opts": [
+      [
+       "c = 8",
+       "ALG-LINEQ-ELIMSOL-MULTSLIP"
+      ],
+      [
+       "c = -4",
+       "ALG-LINEQ-ELIMSOL-ADDSUB"
+      ],
+      [
+       "c = 4",
+       null
+      ],
+      [
+       "c = 29",
+       "ALG-LINEQ-ELIMSOL-SUBSIGN"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.3.2c",
+   "name": "Word problems: notes, marks, taxi fare, pages",
+   "seq": 21,
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ-NOTESFARE-COUNTVAL",
+     "short": "CON",
+     "text": "Mixes up how many things there are and what they are worth: puts the number of notes equal to the money, or the number of questions equal to the marks"
+    },
+    {
+     "code": "ALG-LINEQ-NOTESFARE-NEGMARK",
+     "short": "SE",
+     "text": "Handles the marks taken away for wrong answers wrongly: adds them, or takes the wrong answers from the right ones"
+    },
+    {
+     "code": "ALG-LINEQ-NOTESFARE-FIXEDKM",
+     "short": "CON",
+     "text": "Handles the fixed charge of the taxi wrongly: forgets that it already covers the first 3 km, leaves it out, or treats the fare as so much for every km"
+    },
+    {
+     "code": "ALG-LINEQ-NOTESFARE-SWAP",
+     "short": "CON",
+     "text": "Gives the two answers the wrong way round, or puts each number against the wrong thing"
+    },
+    {
+     "code": "ALG-LINEQ-NOTESFARE-NOTASKED",
+     "short": "STEP",
+     "text": "Does not answer what was asked: stops at a middle step, or gives one part where the total is wanted"
+    },
+    {
+     "code": "ALG-LINEQ-NOTESFARE-MOREPART",
+     "short": "CON",
+     "text": "Handles '64 more than' wrongly: halves the total first and then adds the 64"
+    },
+    {
+     "code": "ALG-LINEQ-NOTESFARE-ONECOND",
+     "short": "STEP",
+     "text": "Uses or checks only one of the two conditions: gives numbers that fit one condition but not the other"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Rubina drew ₹2000 from the bank in ₹50 and ₹100 notes only. She got 25 notes in all. Let x be the number of ₹50 notes and y the number of ₹100 notes. Which pair of equations fits?",
+     "hint": "One equation counts the notes. The other counts the rupees.",
+     "opts": [
+      [
+       "x + y = 2000 and 50x + 100y = 25",
+       "ALG-LINEQ-NOTESFARE-COUNTVAL"
+      ],
+      [
+       "x + y = 25 and 100x + 50y = 2000",
+       "ALG-LINEQ-NOTESFARE-SWAP"
+      ],
+      [
+       "x + y = 25 and 50x + 100y = 2000",
+       null
+      ],
+      [
+       "x + y = 25 and 150(x + y) = 2000",
+       "ALG-LINEQ-NOTESFARE-COUNTVAL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Rubina drew ₹2000 from the bank in ₹50 and ₹100 notes only. She got 25 notes in all. How many notes of each kind did she get?",
+     "hint": "The notes must number 25 and be worth ₹2000. Test each answer in both.",
+     "check": "10 + 15 == 25 and 50*10 + 100*15 == 2000 and 50*15 + 100*10 != 2000 and 50*20 + 100*10 == 2000 and 20 + 10 != 25 and 5 + 20 == 25 and 50*5 + 100*20 != 2000",
+     "opts": [
+      [
+       "10 notes of ₹50 and 15 notes of ₹100",
+       null
+      ],
+      [
+       "15 notes of ₹50 and 10 notes of ₹100",
+       "ALG-LINEQ-NOTESFARE-SWAP"
+      ],
+      [
+       "20 notes of ₹50 and 10 notes of ₹100",
+       "ALG-LINEQ-NOTESFARE-ONECOND"
+      ],
+      [
+       "5 notes of ₹50 and 20 notes of ₹100",
+       "ALG-LINEQ-NOTESFARE-ONECOND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A dictionary has 1382 pages in all. It is in two parts, and the second part has 64 pages more than the first part. How many pages does each part have?",
+     "hint": "x + y = 1382 and y = x + 64. So 2x + 64 = 1382.",
+     "check": "659 + 723 == 1382 and 723 - 659 == 64 and 1382 // 2 == 691 and 691 + 64 == 755 and 691 + 755 != 1382 and 691 + 691 == 1382",
+     "opts": [
+      [
+       "First part 691, second part 755",
+       "ALG-LINEQ-NOTESFARE-MOREPART"
+      ],
+      [
+       "First part 723, second part 659",
+       "ALG-LINEQ-NOTESFARE-SWAP"
+      ],
+      [
+       "First part 691, second part 691",
+       "ALG-LINEQ-NOTESFARE-ONECOND"
+      ],
+      [
+       "First part 659, second part 723",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In a test 3 marks are given for every correct answer and 1 mark is taken away for every wrong answer. Madhu has x correct answers and y wrong answers and scores 40 marks. Which equation fits?",
+     "hint": "Marks gained are 3x. Marks lost are y.",
+     "opts": [
+      [
+       "3x + y = 40",
+       "ALG-LINEQ-NOTESFARE-NEGMARK"
+      ],
+      [
+       "3x - y = 40",
+       null
+      ],
+      [
+       "x - 3y = 40",
+       "ALG-LINEQ-NOTESFARE-SWAP"
+      ],
+      [
+       "x + y = 40",
+       "ALG-LINEQ-NOTESFARE-COUNTVAL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In a test Madhu answered every question. He had 15 correct answers and 5 wrong answers. How many questions were there in the test?",
+     "hint": "Every question was answered, either correctly or wrongly.",
+     "check": "15 + 5 == 20 and 15 - 5 == 10 and 3*15 - 5 == 40",
+     "opts": [
+      [
+       "15",
+       "ALG-LINEQ-NOTESFARE-NOTASKED"
+      ],
+      [
+       "10",
+       "ALG-LINEQ-NOTESFARE-NEGMARK"
+      ],
+      [
+       "20",
+       null
+      ],
+      [
+       "40",
+       "ALG-LINEQ-NOTESFARE-NOTASKED"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In a test 3 marks are given for every correct answer and 1 mark is taken away for every wrong answer; Madhu scored 40. If 4 marks had been given for every correct answer and 2 taken away for every wrong answer, he would have scored 50. How many correct and how many wrong answers did he have?",
+     "hint": "3x - y = 40 and 4x - 2y = 50. Multiply the first by 2 and subtract.",
+     "check": "3*15 - 5 == 40 and 4*15 - 2*5 == 50 and 3*14 - 2 == 40 and 4*14 - 2*2 != 50 and 4*13 - 2*1 == 50 and 3*13 - 1 != 40 and 3*5 - 15 != 40",
+     "opts": [
+      [
+       "14 correct and 2 wrong",
+       "ALG-LINEQ-NOTESFARE-ONECOND"
+      ],
+      [
+       "5 correct and 15 wrong",
+       "ALG-LINEQ-NOTESFARE-SWAP"
+      ],
+      [
+       "13 correct and 1 wrong",
+       "ALG-LINEQ-NOTESFARE-ONECOND"
+      ],
+      [
+       "15 correct and 5 wrong",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A taxi fare is a fixed charge, which covers the first 3 km, and then a charge for each km after that. A ride of 10 km costs ₹166 and a ride of 15 km costs ₹256. What are the fixed charge and the charge per km?",
+     "hint": "A 10 km ride has 7 km after the first 3 km: x + 7y = 166. A 15 km ride: x + 12y = 256.",
+     "check": "40 + 7*18 == 166 and 40 + 12*18 == 256 and 18 + 7*40 != 166 and abs(10*16.6 - 166) < 1e-9 and abs(15*16.6 - 256) > 1 and 112 + 3*18 == 166 and 112 + 7*18 != 166",
+     "opts": [
+      [
+       "Fixed charge ₹40, and ₹18 for each km after 3 km",
+       null
+      ],
+      [
+       "Fixed charge ₹18, and ₹40 for each km after 3 km",
+       "ALG-LINEQ-NOTESFARE-SWAP"
+      ],
+      [
+       "No fixed charge, and ₹16.60 for each km",
+       "ALG-LINEQ-NOTESFARE-FIXEDKM"
+      ],
+      [
+       "Fixed charge ₹112, and ₹18 for each km after 3 km",
+       "ALG-LINEQ-NOTESFARE-FIXEDKM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A taxi has a fixed charge of ₹40, which covers the first 3 km, and then charges ₹18 for each km after that. What is the fare for a ride of 25 km?",
+     "hint": "How many km are there after the first 3 km?",
+     "check": "40 + (25 - 3)*18 == 436 and 40 + 25*18 == 490 and (25 - 3)*18 == 396 and 166 + 256 == 422 and 40 + 7*18 == 166 and 40 + 12*18 == 256",
+     "opts": [
+      [
+       "₹490",
+       "ALG-LINEQ-NOTESFARE-FIXEDKM"
+      ],
+      [
+       "₹436",
+       null
+      ],
+      [
+       "₹396",
+       "ALG-LINEQ-NOTESFARE-NOTASKED"
+      ],
+      [
+       "₹422",
+       "ALG-LINEQ-NOTESFARE-FIXEDKM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Rubina has 25 notes, some of ₹50 and the rest of ₹100, worth ₹2000 in all. Sita reasons: 'If all 25 were ₹50 notes, they would be worth ₹1250. That is ₹750 short. Each ₹100 note in place of a ₹50 note adds ₹50.' How many ₹100 notes does this give?",
+     "hint": "How many times does ₹50 go into the ₹750 that is short?",
+     "check": "25*50 == 1250 and 2000 - 1250 == 750 and 750 // 50 == 15 and 25 - 15 == 10 and 750 // 25 == 30 and 2000 // 100 == 20 and 50*10 + 100*15 == 2000",
+     "opts": [
+      [
+       "10",
+       "ALG-LINEQ-NOTESFARE-SWAP"
+      ],
+      [
+       "30",
+       "ALG-LINEQ-NOTESFARE-COUNTVAL"
+      ],
+      [
+       "15",
+       null
+      ],
+      [
+       "20",
+       "ALG-LINEQ-NOTESFARE-ONECOND"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A test has 20 questions. 3 marks are given for every correct answer and 1 mark is taken away for every wrong answer. Ravi answered all the questions and scored 28 marks. How many of his answers were correct?",
+     "hint": "x + y = 20 and 3x - y = 28. Add the two equations.",
+     "check": "12 + 8 == 20 and 3*12 - 8 == 28 and 4 + 16 == 20 and 3*4 + 16 == 28 and 28 % 3 != 0",
+     "opts": [
+      [
+       "12",
+       null
+      ],
+      [
+       "8",
+       "ALG-LINEQ-NOTESFARE-SWAP"
+      ],
+      [
+       "4",
+       "ALG-LINEQ-NOTESFARE-NEGMARK"
+      ],
+      [
+       "It cannot be found, because 28 is not a multiple of 3",
+       "ALG-LINEQ-NOTESFARE-ONECOND"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A taxi fare is a fixed charge, which covers the first 3 km, and then a charge for each km after that. 10 km cost ₹166 and 15 km cost ₹256. A student writes x + 10y = 166 and x + 15y = 256 and gets y = 18 and x = -14. Judge.",
+     "hint": "The fixed charge already pays for the first 3 km. For how many km is the extra charge paid in a 10 km ride?",
+     "check": "40 + 7*18 == 166 and 40 + 12*18 == 256 and -14 + 10*18 == 166 and -14 + 15*18 == 256 and 256 - 166 == 90 and 90 // 5 == 18",
+     "opts": [
+      [
+       "Right: the fixed charge is -₹14, a discount",
+       "ALG-LINEQ-NOTESFARE-FIXEDKM"
+      ],
+      [
+       "Wrong: the equations should be 10x + y = 166 and 15x + y = 256",
+       "ALG-LINEQ-NOTESFARE-SWAP"
+      ],
+      [
+       "Wrong: 256 - 166 = 90, so the fixed charge is ₹90",
+       "ALG-LINEQ-NOTESFARE-NOTASKED"
+      ],
+      [
+       "The ₹18 per km is right, but the km after the first 3 are 7 and 12: x + 7y = 166 and x + 12y = 256, so the fixed charge is ₹40",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Rubina's ₹2000 came as 25 notes of ₹50 and ₹100. Could a bank give ₹2000 as exactly 25 notes using only ₹50 notes and ₹200 notes?",
+     "hint": "x + y = 25 and 50x + 200y = 2000. Multiply the first by 50 and subtract.",
+     "check": "20 + 5 == 25 and 50*20 + 200*5 == 2000 and 50*5 + 200*20 != 2000 and 10 + 15 == 25 and 50*10 + 200*15 != 2000 and 2000 // 25 == 80",
+     "opts": [
+      [
+       "Yes: 5 notes of ₹50 and 20 notes of ₹200",
+       "ALG-LINEQ-NOTESFARE-SWAP"
+      ],
+      [
+       "Yes: 20 notes of ₹50 and 5 notes of ₹200",
+       null
+      ],
+      [
+       "Yes: 10 notes of ₹50 and 15 notes of ₹200",
+       "ALG-LINEQ-NOTESFARE-ONECOND"
+      ],
+      [
+       "No: 2000 ÷ 25 = 80, and there is no ₹80 note",
+       "ALG-LINEQ-NOTESFARE-COUNTVAL"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.3.2d",
+   "name": "Word problems: ages, digits of a number, fractions",
+   "seq": 22,
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ-AGEDIGIT-TIMESHIFT",
+     "short": "CON",
+     "text": "Moves only one person in time: takes 7 years from Mary's age but not from her daughter's, or gives the ages of another year in place of the present ages"
+    },
+    {
+     "code": "ALG-LINEQ-AGEDIGIT-PLACEVAL",
+     "short": "CON",
+     "text": "Forgets place value: writes a two-digit number with digits x and y as x + y or xy in place of 10x + y, or reads a condition on the digits as a condition on the numbers"
+    },
+    {
+     "code": "ALG-LINEQ-AGEDIGIT-FRACBOTH",
+     "short": "CON",
+     "text": "Changes only the numerator or only the denominator when the story changes both, or thinks taking the same number from both leaves the fraction unchanged"
+    },
+    {
+     "code": "ALG-LINEQ-AGEDIGIT-SWAP",
+     "short": "CON",
+     "text": "Gives the values the wrong way round: the daughter's age as Mary's, the fraction upside down, or the digits not reversed"
+    },
+    {
+     "code": "ALG-LINEQ-AGEDIGIT-ONECOND",
+     "short": "STEP",
+     "text": "Uses or checks only one fact of the story: gives values that fit one condition but not the other"
+    },
+    {
+     "code": "ALG-LINEQ-AGEDIGIT-ALLCASES",
+     "short": "STEP",
+     "text": "Misses a case: gives one number where two fit, because 'the digits differ by 2' was read one way only"
+    },
+    {
+     "code": "ALG-LINEQ-AGEDIGIT-SIGN",
+     "short": "SE",
+     "text": "Sign slip: adds for 'years ago' or subtracts for 'years from now', or gets a sign wrong when a bracket is multiplied out and the terms are collected"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Mary is x years old now and her daughter is y years old. Seven years ago Mary was seven times as old as her daughter was then. Which equation fits?",
+     "hint": "Seven years ago both of them were 7 years younger.",
+     "opts": [
+      [
+       "x - 7 = 7(y - 7)",
+       null
+      ],
+      [
+       "x - 7 = 7y",
+       "ALG-LINEQ-AGEDIGIT-TIMESHIFT"
+      ],
+      [
+       "x + 7 = 7(y + 7)",
+       "ALG-LINEQ-AGEDIGIT-SIGN"
+      ],
+      [
+       "x = 7(y - 7)",
+       "ALG-LINEQ-AGEDIGIT-TIMESHIFT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Three years from now Mary will be three times as old as her daughter: x + 3 = 3(y + 3). Which equation is this when it is simplified?",
+     "hint": "x + 3 = 3y + 9. Bring everything to the left.",
+     "check": "all(x + 3 - 3*(y + 3) == x - 3*y - 6 for x in range(0, 60) for y in range(0, 30)) and 42 - 3*12 - 6 == 0",
+     "opts": [
+      [
+       "x - 3y + 6 = 0",
+       "ALG-LINEQ-AGEDIGIT-SIGN"
+      ],
+      [
+       "x - 3y = 0",
+       "ALG-LINEQ-AGEDIGIT-TIMESHIFT"
+      ],
+      [
+       "x - 3y + 12 = 0",
+       "ALG-LINEQ-AGEDIGIT-SIGN"
+      ],
+      [
+       "x - 3y - 6 = 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Mary is 42 years old and her daughter is 12. Which working checks the sentence 'Seven years ago Mary was seven times as old as her daughter'?",
+     "hint": "Find both ages seven years ago first.",
+     "check": "42 - 7 == 35 and 12 - 7 == 5 and 35 == 7*5 and 7*12 == 84 and 42 + 3 == 3*(12 + 3)",
+     "opts": [
+      [
+       "42 - 7 = 35 and 7 × 12 = 84, so the sentence fails",
+       "ALG-LINEQ-AGEDIGIT-TIMESHIFT"
+      ],
+      [
+       "42 - 7 = 35 and 12 - 7 = 5, and 35 = 7 × 5",
+       null
+      ],
+      [
+       "42 + 7 = 49 and 12 + 7 = 19",
+       "ALG-LINEQ-AGEDIGIT-SIGN"
+      ],
+      [
+       "42 + 3 = 45 and 12 + 3 = 15, and 45 = 3 × 15",
+       "ALG-LINEQ-AGEDIGIT-ONECOND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A two-digit number has the digit x in the tens place and the digit y in the units place. What is the number?",
+     "hint": "Think of 42: it is 4 tens and 2 units.",
+     "opts": [
+      [
+       "x + y",
+       "ALG-LINEQ-AGEDIGIT-PLACEVAL"
+      ],
+      [
+       "xy, that is x times y",
+       "ALG-LINEQ-AGEDIGIT-PLACEVAL"
+      ],
+      [
+       "10x + y",
+       null
+      ],
+      [
+       "10y + x",
+       "ALG-LINEQ-AGEDIGIT-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A fraction is x/y. When 1 is added to both the numerator and the denominator, the fraction becomes 4/5. Which equation fits?",
+     "hint": "Both the top and the bottom go up by 1.",
+     "opts": [
+      [
+       "(x + 1)/y = 4/5",
+       "ALG-LINEQ-AGEDIGIT-FRACBOTH"
+      ],
+      [
+       "x/y + 1 = 4/5",
+       "ALG-LINEQ-AGEDIGIT-FRACBOTH"
+      ],
+      [
+       "(y + 1)/(x + 1) = 4/5",
+       "ALG-LINEQ-AGEDIGIT-SWAP"
+      ],
+      [
+       "(x + 1)/(y + 1) = 4/5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Seven years ago Mary was seven times as old as her daughter. Three years from now she will be three times as old as her daughter. What are their ages now?",
+     "hint": "x - 7 = 7(y - 7) and x + 3 = 3(y + 3). These become x - 7y = -42 and x - 3y = 6.",
+     "check": "42 - 7 == 7*(12 - 7) and 42 + 3 == 3*(12 + 3) and 35 + 7 == 42 and 5 + 7 == 12 and 45 - 3 == 42 and 15 - 3 == 12 and 33 + 3 == 3*(9 + 3) and 33 - 7 != 7*(9 - 7)",
+     "opts": [
+      [
+       "Mary 35, daughter 5",
+       "ALG-LINEQ-AGEDIGIT-TIMESHIFT"
+      ],
+      [
+       "Mary 42, daughter 12",
+       null
+      ],
+      [
+       "Mary 45, daughter 15",
+       "ALG-LINEQ-AGEDIGIT-TIMESHIFT"
+      ],
+      [
+       "Mary 33, daughter 9",
+       "ALG-LINEQ-AGEDIGIT-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A fraction becomes 4/5 when 1 is added to both its numerator and its denominator. It becomes 1/2 when 5 is subtracted from both. What is the fraction?",
+     "hint": "5(x + 1) = 4(y + 1) and 2(x - 5) = y - 5. Or test each answer in both conditions.",
+     "check": "5*(7 + 1) == 4*(9 + 1) and 2*(7 - 5) == 9 - 5 and 5*(3 + 1) == 4*(4 + 1) and 2*(3 - 5) != 4 - 5 and 2*(6 - 5) == 7 - 5 and 5*(6 + 1) != 4*(7 + 1) and 5*(9 + 1) != 4*(7 + 1)",
+     "opts": [
+      [
+       "7/9",
+       null
+      ],
+      [
+       "9/7",
+       "ALG-LINEQ-AGEDIGIT-SWAP"
+      ],
+      [
+       "3/4",
+       "ALG-LINEQ-AGEDIGIT-ONECOND"
+      ],
+      [
+       "6/7",
+       "ALG-LINEQ-AGEDIGIT-ONECOND"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The sum of a two-digit number and the number got by reversing its digits is 66. What is the sum of the two digits?",
+     "hint": "(10x + y) + (10y + x) = 11x + 11y.",
+     "check": "all((10*x + y) + (10*y + x) == 11*(x + y) for x in range(1, 10) for y in range(0, 10)) and 66 // 11 == 6 and 66 // 2 == 33",
+     "opts": [
+      [
+       "33",
+       "ALG-LINEQ-AGEDIGIT-PLACEVAL"
+      ],
+      [
+       "66",
+       "ALG-LINEQ-AGEDIGIT-PLACEVAL"
+      ],
+      [
+       "6",
+       null
+      ],
+      [
+       "2",
+       "ALG-LINEQ-AGEDIGIT-ONECOND"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The sum of a two-digit number and the number got by reversing its digits is 66. The digits of the number differ by 2. Find the number. How many such numbers are there?",
+     "hint": "x + y = 6. 'Differ by 2' can mean x - y = 2 or y - x = 2.",
+     "check": "42 + 24 == 66 and 4 - 2 == 2 and 51 + 15 == 66 and 5 - 1 != 2 and 34 + 32 == 66 and sum(1 for n in range(10, 100) if n + (n % 10)*10 + n // 10 == 66 and abs(n // 10 - n % 10) == 2) == 2",
+     "opts": [
+      [
+       "Only 42, because the tens digit must be the bigger one",
+       "ALG-LINEQ-AGEDIGIT-ALLCASES"
+      ],
+      [
+       "42, 24, 51 and 15: four numbers",
+       "ALG-LINEQ-AGEDIGIT-ONECOND"
+      ],
+      [
+       "34 and 32, which add up to 66 and differ by 2",
+       "ALG-LINEQ-AGEDIGIT-PLACEVAL"
+      ],
+      [
+       "42 and 24: two numbers",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Mary is 42 years old now and her daughter is 12. After how many years will Mary be exactly twice as old as her daughter?",
+     "hint": "After t years both are t years older: 42 + t = 2(12 + t).",
+     "check": "42 + 18 == 2*(12 + 18) and 42 == 2*(12 + 9) and 42 + 9 != 2*(12 + 9) and 42 - 12 == 30 and 12 - 18 < 0",
+     "opts": [
+      [
+       "After 9 years",
+       "ALG-LINEQ-AGEDIGIT-TIMESHIFT"
+      ],
+      [
+       "It has already happened, 18 years ago",
+       "ALG-LINEQ-AGEDIGIT-SIGN"
+      ],
+      [
+       "After 18 years",
+       null
+      ],
+      [
+       "Never, because Mary is always 30 years older",
+       "ALG-LINEQ-AGEDIGIT-ONECOND"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "The sum of a two-digit number and the number got by reversing its digits is 66. A student takes the digits as x and y and writes (x + y) + (y + x) = 66, so x + y = 33. Judge.",
+     "hint": "Can two digits add up to 33? How is the number 42 made from 4 and 2?",
+     "check": "all((10*x + y) + (10*y + x) == 11*(x + y) for x in range(1, 10) for y in range(0, 10)) and 66 // 11 == 6 and 42 + 24 == 66 and 9 + 9 < 33",
+     "opts": [
+      [
+       "Right: the digits add up to 33",
+       "ALG-LINEQ-AGEDIGIT-PLACEVAL"
+      ],
+      [
+       "Wrong: the equation should be xy + yx = 66",
+       "ALG-LINEQ-AGEDIGIT-PLACEVAL"
+      ],
+      [
+       "Wrong: the number is 10x + y and the reversed number is 10y + x, so 11(x + y) = 66 and x + y = 6",
+       null
+      ],
+      [
+       "Wrong: the equation should be (10x + y) + (10x + y) = 66",
+       "ALG-LINEQ-AGEDIGIT-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A fraction becomes 4/5 when 1 is added to both its numerator and its denominator, and 1/2 when 5 is subtracted from both. What does the fraction become when 3 is subtracted from both its numerator and its denominator?",
+     "hint": "First find the fraction. Then take 3 from the top and from the bottom, and reduce.",
+     "check": "5*(7 + 1) == 4*(9 + 1) and 2*(7 - 5) == 9 - 5 and 3*(7 - 3) == 2*(9 - 3) and 7 - 3 == 4 and 9*(7 - 3) != 7*(9 - 3)",
+     "opts": [
+      [
+       "2/3",
+       null
+      ],
+      [
+       "3/2",
+       "ALG-LINEQ-AGEDIGIT-SWAP"
+      ],
+      [
+       "4/9",
+       "ALG-LINEQ-AGEDIGIT-FRACBOTH"
+      ],
+      [
+       "It stays the same, because the same number is taken from the top and the bottom",
+       "ALG-LINEQ-AGEDIGIT-FRACBOTH"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

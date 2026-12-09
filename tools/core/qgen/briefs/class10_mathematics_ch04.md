@@ -42,10 +42,10 @@ The online copy prints no answers for the exercises of this chapter.
 | D | 16 | 4.2.3g | Word problems about prices and rectangles (Example 5, Exercise 4.1 items 5, 6, 8) | 12 questions drafted |
 | D | 17 | 4.3.1a | Substitution method: writing one variable in terms of the other and putting it into the other equation | 12 questions drafted |
 | D | 18 | 4.3.1b | Solving a pair by substitution and checking the answer (Example 6, Do This p. 92) | 12 questions drafted |
-| E | 19 | 4.3.2a | Elimination method: making the coefficients of one variable equal; when to add and when to subtract | to write |
-| E | 20 | 4.3.2b | Solving a pair by elimination (Example 7, Do This p. 93) | to write |
-| E | 21 | 4.3.2c | Word problems: notes, marks, taxi fare, pages (Examples 8 and 9, Exercise 4.2 items 4 and 8) | to write |
-| E | 22 | 4.3.2d | Word problems: ages, digits of a number, fractions (Example 10, Exercise 4.2 items 2 and 5) | to write |
+| E | 19 | 4.3.2a | Elimination method: making the coefficients of one variable equal; when to add and when to subtract | 12 questions drafted |
+| E | 20 | 4.3.2b | Solving a pair by elimination (Example 7, Do This p. 93) | 12 questions drafted |
+| E | 21 | 4.3.2c | Word problems: notes, marks, taxi fare, pages (Examples 8 and 9, Exercise 4.2 items 4 and 8) | 12 questions drafted |
+| E | 22 | 4.3.2d | Word problems: ages, digits of a number, fractions (Example 10, Exercise 4.2 items 2 and 5) | 12 questions drafted |
 | F | 23 | 4.3.2e | Word problems: incomes in a ratio, break-even point, mixtures, interest (Example 11, Exercise 4.2 items 1, 9, 10) | to write |
 | F | 24 | 4.3.2f | Word problems: angles and speeds (Exercise 4.2 items 3, 6, 7) | to write |
 | F | 25 | 4.4a | Equations with 1/x and 1/y: putting p = 1/x and q = 1/y (Example 12) | to write |
@@ -54,7 +54,7 @@ The online copy prints no answers for the exercises of this chapter.
 | G | 28 | 4.4d | Speed, distance and time: train and car (Example 14, Exercise 4.3 item 2 ii) | to write |
 | G | 29 | 4.4e | Boat going upstream and downstream (Exercise 4.3 item 2 i) | to write |
 
-At 5 Easy + 4 Medium + 3 Hard, 29 topics are 348 questions. Blocks A (60), B (48), C (60) and D (48) are drafted: 216 questions. Blocks E to G are still to write.
+At 5 Easy + 4 Medium + 3 Hard, 29 topics are 348 questions. Blocks A (60), B (48), C (60), D (48) and E (48) are drafted: 264 questions. Blocks F and G are still to write.
 No topic of this chapter is blocked for pictures: the book prints the tables of values beside its graphs, so the
 graph questions can be asked from the tables and in words. Drawing a graph itself cannot be tested by these questions.
 
@@ -434,3 +434,91 @@ For a teacher to confirm from the printed book:
 - Medium tests: Do This items 2 and 3, judging a bracket slip, a pair with the solution (5/4, 3/4).
 - Hard tests: finding x and k from y = -2, judging a check done in one equation, the pair of Example 7 by substitution.
 - Named mistakes: SIGN, HALF, SWAP, NOCHECK, CALC.
+
+## Block E briefs
+
+Textbook facts used (pp. 92-97): the five steps of the elimination method in 4.3.2 (write both equations as
+ax + by = c; multiply so that the coefficients of one variable are equal; subtract when that variable has the same
+sign in both, add when the signs are opposite; solve; substitute to find the other variable); Example 7
+(3x + 2y = 11 and 2x + 3y = 4: multiply by 3 and by 2, 9x + 6y = 33 and 4x + 6y = 8, subtract, 5x = 25, x = 5,
+y = -2); Do This p. 93 items 1, 2 and 3; Try This p. 93 (the pair with a and b); Example 8 (Rubina's ₹2000 in 25
+notes of ₹50 and ₹100: x + y = 25 and 50x + 100y = 2000; ten ₹50 notes and fifteen ₹100 notes, by both methods);
+Example 9 (3 marks for a correct answer and 1 taken away for a wrong one give 40; 4 and 2 would give 50;
+3x - y = 40 and 4x - 2y = 50; 15 correct, 5 wrong, 20 questions); Example 10 (Mary and her daughter:
+x - 7 = 7(y - 7) and x + 3 = 3(y + 3), that is x - 7y + 42 = 0 and x - 3y - 6 = 0; 42 and 12); Exercise 4.2
+item 2 (a two-digit number and its reverse add up to 66, digits differ by 2), item 4 (taxi fare), item 5
+(a fraction) and item 8 (a dictionary of 1382 pages).
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for the Do This and the Try This on p. 93 or for Exercise 4.2. The answers used
+   here are worked out and recomputed by the checker: Do This item 1, x = -2 and y = 5; item 2, no solution;
+   item 3, x = 3 and y = 4; Try This, x = a + b and y = -2ab/(a + b); Exercise 4.2 item 2, 42 and 24 (two numbers);
+   item 4, fixed charge ₹40, ₹18 per km and ₹436 for 25 km; item 5, the fraction 7/9; item 8, 659 and 723 pages.
+   Please compare with the book's answer page.
+2. Example 7 prints "2y = 11 15 = 4" online: two minus signs are lost. It is taken as 2y = 11 - 15 = -4, which
+   gives the printed answer y = -2.
+3. The question sentence of Example 9 is garbled online. It is taken as "how many questions were there in the
+   test?", with Madhu answering every question; the printed answer is 20.
+4. The taxi item (Exercise 4.2 item 4) is read as: a fixed charge that covers the first 3 km, then a charge for
+   each km after that; 10 km cost ₹166 and 15 km cost ₹256. This gives x + 7y = 166 and x + 12y = 256. The other
+   reading (x + 10y = 166 and x + 15y = 256) gives a fixed charge of -₹14, which cannot be meant. Please check the
+   wording on the printed page. 4.3.2c question 11 uses the other reading as a student's mistake.
+5. The powers in the Try This are small raised numbers online. The pair is read as (a - b)x + (a + b)y =
+   a² - 2ab - b² and (a + b)(x + y) = a² + b²; the answer x = a + b, y = -2ab/(a + b) fits both, which supports
+   the reading. Only the case a = 3, b = 1 is asked (4.3.2b question 10).
+6. Do This item 2 (2x + 3y = 8 and 4x + 6y = 7) has no solution. Section 4.3.2 does not show what the elimination
+   working looks like then (0 = 9). 4.3.2a question 11 and 4.3.2b question 9 ask it, leaning on section 4.2.3
+   (parallel lines, no solution). Hold these two back if the class has not talked about it.
+7. 4.3.2a question 9 says that multiplying every term of an equation by the same non-zero number keeps its
+   solutions. The book uses this in step 2 without giving the reason.
+8. 4.3.2c question 9 puts Method II of Example 8 into words ("if all 25 were ₹50 notes ..."). The book does not
+   say it this way.
+9. Exercise 4.2 item 2 asks "how many such numbers are there?". "Differ by 2" is taken both ways, so the answer
+   used is two numbers, 42 and 24 (4.3.2d question 9).
+10. New questions of the same kind as the book's, with our own numbers, all recomputed: 2x + y = 7 and x - y = 2;
+    5x + ky = 3 with k to find; 2x + 3y = c with c to find; a test of 20 questions with a score of 28
+    (12 correct); ₹2000 as 25 notes of ₹50 and ₹200 (20 and 5); the fare for 25 km when the charges are given;
+    after how many years Mary is twice as old as her daughter (18); the fraction 7/9 with 3 taken from top and
+    bottom (2/3). x - 7y = -42 and x - 3y = 6 is the pair of Example 10 written with the constants on the right.
+11. The rupee sign ₹, the raised 2 (a²) and the signs × and ÷ are typed as special characters. Check that they
+    show properly on the school's phones.
+12. Many questions use the same few pairs and stories, and one can give away another: nearly all questions on
+    Example 7 (4.3.2a questions 2, 3, 10 and 12; 4.3.2b questions 1, 2, 8 and 12); 4.3.2a questions 5 and 6 with
+    4.3.2b question 7; 4.3.2a question 7 with 4.3.2b question 6; 4.3.2a question 11 with 4.3.2b question 9;
+    4.3.2a question 8 with 4.3.2b question 4 and 4.3.2d questions 3, 6 and 10 (Mary); 4.3.2b question 3 with
+    4.3.2c questions 1, 2, 9 and 12 (Rubina); 4.3.2b question 11 with 4.3.2c questions 4, 5, 6 and 10 (the test);
+    4.3.2c questions 7, 8 and 11 (taxi); 4.3.2d questions 7 and 12 (fraction); questions 8, 9 and 11 (digits).
+    Block D question 12 of 4.3.1b also solves the pair of Example 7. The quiz picker must not serve two of them in
+    one sitting.
+
+### 4.3.2a Elimination method: making the coefficients equal; when to add and when to subtract
+- Core idea: multiply the equations so that one variable has the same coefficient in both; subtract if the two terms have the same sign, add if the signs are opposite; one variable is left.
+- Must know: every term on both sides is multiplied; the LCM of the two coefficients gives the smallest multipliers; either variable may be eliminated; take care with signs when subtracting; the multiplied equation has the same solutions.
+- Easy tests: what eliminating means, the multiplied equations of Example 7, subtracting them, the rule for +12y and -12y, the multipliers for Do This item 3.
+- Medium tests: adding in Do This item 3, the multiplied equations of Do This item 1, a pair that needs no multiplying, why multiplying is allowed.
+- Hard tests: judging two students who eliminate different variables, what 0 = 9 tells, finding k so that adding eliminates y.
+- Named mistakes: ADDSUB, PARTMULT, WRONGMULT, SUBSIGN, NOTELIM.
+
+### 4.3.2b Solving a pair by elimination
+- Core idea: eliminate one variable, solve for the other, put the value back into one of the given equations, and check in both.
+- Must know: multiply the right side too; finish the division; keep the signs in the back-substitution; a false statement such as 0 = 9 means no solution; write x and y the right way round.
+- Easy tests: Example 7, y from x = 5, the subtraction of Example 8, the pair of Example 10, a pair that only needs adding.
+- Medium tests: Do This items 1 and 3, judging a right side that was not multiplied, Do This item 2.
+- Hard tests: the Try This with a = 3 and b = 1, judging "minus and minus make plus, so I add", finding c from 5x = 25.
+- Named mistakes: ADDSUB, SUBSIGN, SWAP, ONEEQ, MULTSLIP, NOSOL.
+
+### 4.3.2c Word problems: notes, marks, taxi fare, pages
+- Core idea: two unknown numbers and two facts; one equation often counts things and the other counts their worth.
+- Must know: the number of notes and the value of the notes are different equations; marks for wrong answers are taken away; the taxi's fixed charge already covers the first 3 km; "64 more" is a difference, not a share; answer what is asked (the total number of questions, the fare for 25 km).
+- Easy tests: Rubina's equations, Rubina's notes, the dictionary, the marks equation, the number of questions.
+- Medium tests: Example 9, the taxi charges, the fare for 25 km, the "all ₹50 notes" reasoning.
+- Hard tests: a test of 20 questions with a score of 28, judging x + 10y = 166, ₹50 and ₹200 notes.
+- Named mistakes: COUNTVAL, NEGMARK, FIXEDKM, SWAP, NOTASKED, MOREPART, ONECOND.
+
+### 4.3.2d Word problems: ages, digits of a number, fractions
+- Core idea: write each sentence with both unknowns: both ages move in time together; a two-digit number is 10x + y; a change to a fraction is made to the top and the bottom as the story says.
+- Must know: "seven years ago" takes 7 from both ages; the reversed number is 10y + x, so the sum is 11(x + y); "differ by 2" can go both ways; cross-multiply with care; the answer is the present ages, the number, the fraction.
+- Easy tests: Mary's first equation, simplifying the second, checking 42 and 12, the number 10x + y, the fraction equation.
+- Medium tests: Example 10, the fraction of item 5, the sum of the digits, the numbers of item 2.
+- Hard tests: when Mary is twice as old, judging x + y = 33, the fraction with 3 taken from both.
+- Named mistakes: TIMESHIFT, PLACEVAL, FRACBOTH, SWAP, ONECOND, ALLCASES, SIGN.
