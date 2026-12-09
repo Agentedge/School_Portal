@@ -26,11 +26,11 @@ gap and the worked answers make the meaning clear in most places. Where they do 
 | A | 3 | 2.2c | Roster form: listing the elements; order and repeated elements | 12 questions drafted |
 | A | 4 | 2.2d | Set-builder form: reading the rule and writing the roster form | 12 questions drafted |
 | A | 5 | 2.2e | Writing a set-builder rule for a set given in roster form | 12 questions drafted |
-| B | 6 | 2.3a | Empty set: recognising it; the empty set is not {0} | to write |
-| B | 7 | 2.4a | Universal set | to write |
-| B | 8 | 2.4.1a | Subsets: the definition and the two symbols (is a subset, is not a subset) | to write |
-| B | 9 | 2.4.1b | Every set is a subset of itself; the empty set is a subset of every set; proper subsets; N, W, Z, Q, R as a chain | to write |
-| B | 10 | 2.4.1c | Listing all the subsets of a set | to write |
+| B | 6 | 2.3a | Empty set: recognising it; the empty set is not {0} | 12 questions drafted |
+| B | 7 | 2.4a | Universal set | 12 questions drafted |
+| B | 8 | 2.4.1a | Subsets: the definition and the two symbols (is a subset, is not a subset) | 12 questions drafted |
+| B | 9 | 2.4.1b | Every set is a subset of itself; the empty set is a subset of every set; proper subsets; N, W, Z, Q, R as a chain | 12 questions drafted |
+| B | 10 | 2.4.1c | Listing all the subsets of a set | 12 questions drafted |
 | V | 11 | 2.5a | Venn diagrams | blocked: every question needs a picture |
 | C | 12 | 2.6.1a | Union of sets | to write |
 | C | 13 | 2.6.2a | Intersection of sets | to write |
@@ -50,7 +50,8 @@ Notes for the later blocks (from the first reading; re-read the pages before wri
   answers are printed in words, so the operations themselves can be asked without a picture.
 - The formula n(A ∪ B) = n(A) + n(B) - n(A ∩ B) is not stated on pp. 47-48. It is only asked as a
   Think and Discuss question after Example 14. Topic 2.9b must stay with counting from the listed sets.
-- The book does not seem to state that a set with n elements has 2^n subsets. Check before topic 2.4.1c uses it.
+- The book does not state that a set with n elements has 2^n subsets (checked again for Block B: pp. 36-37 only ask
+  "how many sets can you form" and list them). Topic 2.4.1c counts subsets by listing them and never uses the rule.
 - Operators are missing in Do This p. 40 item 3 and in Exercise 2.2 items 2 and 5 (union or intersection cannot be told).
 
 ## Block A briefs
@@ -127,3 +128,88 @@ For a teacher to confirm from the printed book:
 - Medium tests: {2, 4, 8, 16, 32}, {1, 4, 9, ..., 100}, {1, 1/2, ..., 1/5}, {3, -3}.
 - Hard tests: three correct rules for {2, 3}, {2, 5, 10, 17} against a rule that fits only the first two, judging 9n + 8 for the digit-sum-8 set.
 - Named mistakes: TOOWIDE, TOONARROW, PATTERN, FORM, UNIQUE, CHECK.
+
+## Block B briefs
+
+Textbook facts used (pp. 34-37, 45, 48): "a set which does not contain any element is called an empty set, or a Null
+set, or a void set", written with a symbol or as { }; the book's empty sets (natural numbers smaller than 1; odd numbers
+divisible by 2; natural numbers x with 1 < x < 2; x² - 2 = 0 with x rational; x² = 4 with x odd); the empty set and {0}
+are two different sets, because {0} has the element 0; Do This p. 34 (integers between 2 and 3; natural numbers smaller
+than 1; odd numbers with remainder zero on division by 2); Try This p. 35 (x² = 4 and 3x = 9; triangles with angle sum
+less than 180°); the whole set of teeth is the universal set of incisors, canines, premolars and molars; all people in
+Telangana or in India as the universal set for groups of people; the universal set is written with a symbol "and
+sometimes by U" and is usually drawn as a rectangle; the natural numbers as the universal set for the even numbers, and
+the question whether they are also one for the odd numbers; the sets that can be formed from A = {1, 2, 3}: { }, {1},
+{2}, {3}, {1, 2}, {2, 3}, {1, 3}, {1, 2, 3}; "if all elements of set A are present in B, then A is said to be subset of
+B"; "Null set is a subset of every set"; "Every set is a subset of itself"; the natural numbers are a subset of the
+whole numbers; V = {a, e, i, o, u} is a proper subset of the set of all letters, because every element of V is a letter
+and there are letters that are not in V; Do This p. 37 (A = {1, 2, 3, 4}, B = {2, 4}, C = {1, 2, 3, 4, 7}, F = { });
+Try This p. 37 (quadrilaterals; all subsets of {a, b, c, d}; factors of 5, 25 and 125; primes, odd numbers and even
+numbers less than 10); Exercise 2.3 item 5 (list all subsets of {p, q}, {x, y, z}, {a, b, c, d}, {1, 4, 9, 16},
+{10, 100, 1000}); Exercise 2.4 item 1 (lines through a point; odd natural numbers divisible by 2; x < 5 and x > 7;
+common point of two parallel lines; even prime numbers).
+
+For a teacher to confirm from the printed book:
+1. Every sign in these sections is missing in the online copy: the sign for the empty set, for the universal set, for
+   "is a subset of", for "is a proper subset of" and for "is not a subset of". The questions write { } for the empty
+   set, U for the universal set, and say "is a subset of" and "is a proper subset of" in words. The sign ⊆ is used in
+   three questions only (2.4.1a questions 1 and 2, 2.4.1b question 8), each time with its meaning in words beside it.
+   Check which sign the printed book uses for "subset" and which for "proper subset", and change those three if needed.
+2. The book says one sign is for "proper subset" and another for "subset", but explains "proper subset" only through
+   the vowels example. The questions take a proper subset to be a subset that is not the whole set, so { } is a proper
+   subset of every set that has an element (2.4.1b questions 5 and 11 rest on this).
+3. On p. 36 only "natural numbers are a subset of whole numbers" and "W is a subset of ..." can be read. The line that
+   lists the relations among the number sets is unreadable. The questions use N, W, Z and Q only, with relations that
+   follow from the meanings of these sets on p. 29. No question uses the real numbers or the irrational numbers.
+4. The book does not say how many subsets a set has. The questions count subsets by listing them. 2.4.1c question 11
+   shows a student guessing from a pattern and another student counting the full list; the list wins.
+5. The book speaks of "the" universal set. Several questions ask "which of these can be the universal set" and accept
+   any set that holds every element of the sets in the problem. Check that this is how it is taught in class.
+6. Do This p. 37 item 2 (three statements about the empty set, 0 and {0}) is partly unreadable. 2.3a question 9 asks
+   the same idea with statements written afresh.
+7. The book's reason why the empty set is a subset of every set is partly unreadable. 2.4.1b question 7 words it as
+   "{ } has no element that is missing from A".
+8. Not used: triangles with angle sum less than 180°, lines through a point, parallel lines (Try This p. 35 and
+   Exercise 2.4): they are geometry facts and are left for a teacher to add if wanted.
+9. Many questions use new sets of the same kind as the book's (for example factors of 12 and 18, multiples of 3 and 6).
+   Every such answer is recomputed by the checker.
+
+### 2.3a Empty set
+- Core idea: a set with no elements is the empty set (null set, void set), written { }. It is still a set.
+- Must know: { } and {0} are different, because {0} has one element; a rule can be clear and still have no number that passes it; a number must pass every condition joined by "and"; the kind of number named in the rule matters (0 is not natural, √2 is not rational).
+- Easy tests: the name, how it is written, { } against {0}, natural numbers smaller than 1, integers between 2 and 3.
+- Medium tests: x < 5 and x > 7, x² - 2 = 0 over the rational numbers, picking the one set that is not empty (even primes), 0 against {0} against { }.
+- Hard tests: judging three answers for x² = 4 and 3x = 9, a set with a limit k that is empty for one k and not the next, three look-alike rules of which only one gives an empty set.
+- Named mistakes: ZERO, NOSET, COND, DOMAIN, NOTATION.
+
+### 2.4a Universal set
+- Core idea: the universal set holds every element of all the sets in the discussion. It is chosen for the problem.
+- Must know: it is sometimes written U and usually drawn as a rectangle; one element left outside is enough to rule a set out; the same set (N) can serve for several sets at once; it is not the set of common elements.
+- Easy tests: the meaning, the rectangle, the teeth, the people of India, N for the odd natural numbers.
+- Medium tests: 0 against N and W, a different U in a different problem, the primes below 12 against the numbers up to 10, choosing a U for the multiples of 3 and of 4.
+- Hard tests: N against Z when one set has -1, finding the smallest limit k that works, judging "a universal set goes with one set only".
+- Named mistakes: PART, FIXED, REVERSE, NOTATION, CHECK.
+
+### 2.4.1a Subsets: the definition
+- Core idea: A is a subset of B when every element of A is also an element of B.
+- Must know: one element of A outside B is enough to say no; the order of the two sets matters; an element is not a subset (2 is an element of A, {2} is a subset of A); the number of elements does not decide it.
+- Easy tests: the definition, the Do This sets A, B and C, a set with one element outside, element against subset.
+- Medium tests: factors of 5, 25 and 125, primes against odd numbers, quadrilaterals, factors of 12 against factors of 18.
+- Hard tests: finding the values of k that keep {2, 4, k} inside a set, three sets tested pair by pair, judging "P is a subset of Q, so Q is a subset of P".
+- Named mistakes: REVERSE, SOME, ELEMENT, SIZE, CHECK.
+
+### 2.4.1b Special subsets and the number sets
+- Core idea: every set is a subset of itself; the empty set is a subset of every set; a proper subset leaves out at least one element of the bigger set.
+- Must know: a set is never a proper subset of itself; { } is not {0}; N is a subset of W, W of Z and Z of Q, never the other way round.
+- Easy tests: the rule for { }, a set and itself, why the vowels are a proper subset of the letters, N and W, the one subset of {1, 2, 3} that is not proper.
+- Medium tests: the Do This sets with F = { }, the reason { } is a subset, the chain N, W, Z, Q, two equal sets written in different forms.
+- Hard tests: judging two claims about N and W, four statements about { } and {0}, counting the sets B that lie between {1, 2} and {1, 2, 3}.
+- Named mistakes: SELF, EMPTY, PROPER, CHAIN, ZERO.
+
+### 2.4.1c Listing all the subsets
+- Core idea: list the subsets by size: the empty set, the one-element sets, the two-element sets, and so on up to the set itself.
+- Must know: { } and the set itself are both in the list; {1, 2} and {2, 1} are one subset; subsets are sets, not elements; count by listing (the book gives no rule for the number of subsets).
+- Easy tests: the book's eight subsets of {1, 2, 3}, a set that is not a subset, order of elements, two-element subsets of {1, 2, 3}, all subsets of {p, q}.
+- Medium tests: counting the subsets of {x, y, z}, two-element subsets of {a, b, c, d}, finding the missing subset of {1, 4, 9}, subsets of {10, 100, 1000} that contain 10.
+- Hard tests: all 16 subsets of {a, b, c, d} and those with more than two elements, a guessed pattern against a full list, subsets of {1, 2, 3, 4} that contain 4.
+- Named mistakes: NOEMPTY, NOSELF, MISS, REPEAT, ELEMENTS.
