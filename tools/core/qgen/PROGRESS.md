@@ -15,7 +15,7 @@ and Social Studies wait for the textbooks from the school.
 | 1 Real Numbers | B | 1.2a-1.2e | drafted (60) |
 | 1 Real Numbers | C | 1.2.1a-1.2.2b | drafted (60, written by the generator) |
 | 1 Real Numbers | D | 1.3a-1.3d | drafted (48) |
-| 1 Real Numbers | E | 1.4a, 1.4.1a-1.4.1e | to do |
+| 1 Real Numbers | E | 1.4a, 1.4.1a-1.4.1e | drafted (72) |
 | 2 Sets | - | topic list not made yet | to do |
 | 3 Polynomials | - | topic list not made yet | to do |
 | 4 Pair of Linear Equations in Two Variables | - | topic list not made yet | to do |
@@ -64,6 +64,7 @@ and Social Studies wait for the textbooks from the school.
 
 ## Run log (newest first; one line per run: date, block, questions, anything a person must look at)
 
+- 2026-12-09: Maths Ch 1 Block E, 72 questions. Chapter 1 is now fully drafted (276). Blind solve by a separate agent agreed 72 of 72. The online copy loses symbols on pp. 17-27: see the six points for a teacher under "Block E briefs" in `briefs/class10_mathematics_ch01.md`.
 - 2026-12-09: Maths Ch 1 Block D, 48 questions. No independent blind solve was run on this block.
 - 2026-12-09: Maths Ch 1 Block C, 60 questions, by the generator; blind solve 60 of 60.
 - 2026-12-09: Maths Ch 1 Blocks A and B, 96 questions.

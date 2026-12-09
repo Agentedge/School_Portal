@@ -35,14 +35,14 @@ Note: this chapter is NOT the same as the NCERT chapter. The state book includes
 | D | 1.3b | If a prime p divides a^2 then p divides a (Theorem 1.6) | 12 questions drafted |
 | D | 1.3c | Proving that the square root of a prime is irrational (proof by contradiction) | 12 questions drafted |
 | D | 1.3d | Sums and products of a rational and an irrational number | 12 questions drafted |
-| E | 1.4a | Laws of exponents (revision) | to do |
-| E | 1.4.1a | Logarithm and exponential forms: a^x = N and log_a N = x | to do |
-| E | 1.4.1b | Evaluating logarithms; log 1, log_a a; why log of 0 does not exist | to do |
-| E | 1.4.1c | Product rule: log xy = log x + log y | to do |
-| E | 1.4.1d | Quotient rule: log (x/y) = log x - log y | to do |
-| E | 1.4.1e | Power rule: log x^m = m log x; expanding and combining logs | to do |
+| E | 1.4a | Laws of exponents (revision) | 12 questions drafted |
+| E | 1.4.1a | Logarithm and exponential forms: a^x = N and log_a N = x | 12 questions drafted |
+| E | 1.4.1b | Evaluating logarithms; log 1, log_a a; why log of 0 does not exist | 12 questions drafted |
+| E | 1.4.1c | Product rule: log xy = log x + log y | 12 questions drafted |
+| E | 1.4.1d | Quotient rule: log (x/y) = log x - log y | 12 questions drafted |
+| E | 1.4.1e | Power rule: log x^m = m log x; expanding and combining logs | 12 questions drafted |
 
-At 5 Easy + 4 Medium + 3 Hard, this chapter is about 276 questions.
+At 5 Easy + 4 Medium + 3 Hard, this chapter is 276 questions. All 23 topics are now drafted (Blocks A to E).
 
 ## Block A briefs
 
@@ -139,3 +139,76 @@ Exercise 1.4 item 2 was garbled in the online copy (it read "p√q"; the printed
 ### 1.3d Rational with irrational
 - Core idea: rational ± irrational is irrational; non-zero rational × irrational is irrational; two irrationals can give a rational.
 - Named mistakes: IRRIRR, RATKILL, ZERO, ROOTADD, ISOLATE.
+
+## Block E briefs
+
+Textbook facts used (pp. 17-27): the seven laws of exponents for non-zero a, b and integers m, n; the Do This on p. 17
+(2^1, (4.73)^0, (-1)^4, (0.25)^-1; 16 x 64, 25 x 125, 128 / 32 in exponential form); 2^x = 4, 3^y = 81, 10^z = 100000; the table
+and curve of y = 2^x (x from -3 to 3) and the reading that x in 2^x = 5 lies between 2 and 3 and is called log_2 5; the
+definition "log_a N = x means a^x = N, for positive a and N with a not equal to 1"; base 10 is the common logarithm and is
+written without a base; the Do This and Try This on changing forms (7 = 2^x, 10 = 5^b, 100 = 10^z, log_10 100 = 2,
+log_5 25 = 2, log_2 2 = 1, log_2 32, log_5 625, log_10 10000); Think and Discuss (does log_2 0 exist; log_b b = 1;
+log_b 1 = 0; log_b b^x = x; log_x 16 = 2 gives x = 4); the product, quotient and power rules with their proofs;
+log_10 100000 from 1000 x 100; log_2 32 from 2^5; 2^x = 3^5 gives x = 5 log_2 3; a raised to log_a N is N;
+Examples 11 to 14; Exercise 1.5 items 1 to 5 and 9, and log_10 2 = 0.3010 from the Optional Exercise.
+
+For a teacher to confirm from the printed book (the online copy loses many symbols on these pages):
+1. Law (iii) reads "(ab)^m = a^m a^m" in the online copy. It is taken as (ab)^m = a^m b^m.
+2. The signs for "not equal to" are missing, so "a is not 1" in the definition and in the three rules is read from the
+   summary on p. 27 and from the standard definition.
+3. These items could not be read and NO question uses them: Do This p. 17 items (vi) and (vii); Do This p. 21 items 1(iii),
+   1(v) and 2(iv); the Do This after the power rule (p. 24, four items); Try This p. 24 item (iv); Exercise 1.5 items
+   1(viii), 1(ix), 2(iii) to 2(v), 6 and 8; Optional Exercise item 3.
+4. Example 13 prints as "3x = 5x2" and is taken as 3^x = 5^(x-2). No question copies it; 1.4.1e has one question of the
+   same kind with other numbers (2^(x+1) = 3^x).
+5. The value log 3 = 0.4771 is given inside one question (1.4.1c); it is not printed in this chapter.
+6. Small raised and lowered letters (as in a^m, log_a) are typed as special characters in the batch file. Check that they
+   show properly on the school's phones before these questions reach students.
+
+### 1.4a Laws of exponents (revision)
+- Core idea: for the same base, multiplying adds the exponents, dividing subtracts them, a power of a power multiplies them.
+- Must know: a^0 = 1 for non-zero a; a^-m = 1/a^m (a reciprocal, not a negative number); (ab)^m and (a/b)^m give the exponent to every part; write numbers to the same base before using a law.
+- Easy tests: the product law, a^0, a negative exponent, one-step values.
+- Medium tests: writing numbers as powers of one base, two laws in a row, a fraction with a negative exponent, spotting the expression that is not equal.
+- Hard tests: finding an unknown exponent, judging a three-step working, two bases with a negative exponent in the denominator.
+- Named mistakes: MULTEXP, ADDPOW, DIVEXP, ZERO, NEGSIGN, BASEEXP, PARTPOW, CALC.
+
+### 1.4.1a Logarithm and exponential forms
+- Core idea: log_a N = x says the same thing as a^x = N. The logarithm is the exponent.
+- Must know: which of the three numbers is the base, the exponent and the number; a and N are positive and a is not 1; log with no base means base 10; a logarithm need not be a whole number (log_2 5 lies between 2 and 3).
+- Easy tests: the definition, changing one form into the other, the base of a common logarithm.
+- Medium tests: a negative exponent and a fraction, finding the number from the logarithm, where the logarithm is not defined.
+- Hard tests: two statements in a chain, judging "log_2 5 has no value", a fraction as the base.
+- Named mistakes: SWAPNX, SWAPBASE, EXPBASE, BASETEN, TIMES, DOMAIN, WHOLEONLY, SIGN.
+
+### 1.4.1b Evaluating logarithms
+- Core idea: to find log_a N, ask "a raised to which power gives N?".
+- Must know: log_a a = 1 and log_a 1 = 0; the logarithm of 0 does not exist because no power of a positive base is 0; a number between 0 and 1 has a negative logarithm (base above 1); a root gives a fraction (log_25 5 = 1/2); a base is never negative.
+- Easy tests: whole-number values, log 1 and log_a a, why log_2 0 does not exist.
+- Medium tests: negative values, a fractional value, log_x 16 = 2.
+- Hard tests: log_27 9 through a common base, solving log_a (2x - 5) = 0, judging "the reciprocal has the reciprocal logarithm".
+- Named mistakes: DIVIDE, ONEZERO, ZEROLOG, NEGLOG, INVERT, NEGBASE, CALC.
+
+### 1.4.1c Product rule
+- Core idea: log_a (xy) = log_a x + log_a y, because a^m x a^n = a^(m+n).
+- Must know: it is for a product, never for a sum; the bases must be the same; it works both ways (expanding and joining).
+- Easy tests: the rule, one expansion, log 2 + log 5, spotting a correct use.
+- Medium tests: log_2 15 from log_2 3 and log_2 5, three terms, the key line of the proof, log 6 from given values.
+- Hard tests: solving log_2 x + log_2 4 = 5, judging log (2 + 3) = log 2 + log 3, log_2 60.
+- Named mistakes: SUMLOG, MULTLOG, ADDARG, MINUS, BASEMIX, EXPLAW, NOLOG, CALC.
+
+### 1.4.1d Quotient rule
+- Core idea: log_a (x/y) = log_a x - log_a y, because a^m / a^n = a^(m-n).
+- Must know: the top number's logarithm comes first; log x / log y is not log (x/y); log x - log y is not log (x - y).
+- Easy tests: the rule, one expansion, log_2 16 - log_2 2, spotting a correct use.
+- Medium tests: log_2 (5/3) in terms of x and y, two subtractions, the key line of the proof, log 5 from log 2.
+- Hard tests: log_2 7.5 (product and quotient together), judging log_2 8 / log_2 2, solving log x - log 5 = 1.
+- Named mistakes: DIVLOG, SUBARG, ORDER, PLUS, NOLOG, CALC.
+
+### 1.4.1e Power rule; expanding and combining
+- Core idea: log_a x^m = m log_a x. With the product and quotient rules it expands any product of powers and joins any sum of multiples.
+- Must know: the exponent becomes a multiplier of the logarithm, not of the number; an exponent belongs only to its own letter; (1/2) log x is the logarithm of the square root; a raised to log_a N is N.
+- Easy tests: the rule, one expansion, 3 log 2 as one logarithm, log_2 32 from 2^5, 2 raised to log_2 7.
+- Medium tests: log (8/27), 2 log 3 - 3 log 2, log (x^2 y^3 z^4), finding x as in Example 14.
+- Hard tests: solving 2^(x+1) = 3^x, judging log (xy^2) = 2 log (xy), the identity from x^2 + y^2 = 25xy (Exercise 1.5 item 5).
+- Named mistakes: POWLOG, COEFIN, DROPCOEF, ALLPOW, SIGN, RATIO, INVERSE, CALC.
