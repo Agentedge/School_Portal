@@ -1,0 +1,69 @@
+# Question bank progress
+
+One line per block. A run takes the FIRST line marked `to do`, does it, and changes the line in the same pull request.
+Statuses: `to do`, `drafted` (in `batches/`, checker PASS, not read by a teacher), `blocked` (say why).
+
+Decision (9 Dec 2026): Class 10 is written by Claude by hand. Classes 6 to 9 will use the generator (Claude briefs,
+Gemini questions). Class 10 order: Mathematics, then Physical Science, then Biological Science. Telugu, Hindi, English
+and Social Studies wait for the textbooks from the school.
+
+## Class 10 Mathematics (textbook: https://scert.telangana.gov.in/pdf/publication/ebooks/10%20mathematics%20em%202024-25.pdf)
+
+| Chapter | Block | Topics | Status |
+|---|---|---|---|
+| 1 Real Numbers | A | 1.1a-1.1c | drafted (36) |
+| 1 Real Numbers | B | 1.2a-1.2e | drafted (60) |
+| 1 Real Numbers | C | 1.2.1a-1.2.2b | drafted (60, written by the generator) |
+| 1 Real Numbers | D | 1.3a-1.3d | drafted (48) |
+| 1 Real Numbers | E | 1.4a, 1.4.1a-1.4.1e | to do |
+| 2 Sets | - | topic list not made yet | to do |
+| 3 Polynomials | - | topic list not made yet | to do |
+| 4 Pair of Linear Equations in Two Variables | - | topic list not made yet | to do |
+| 5 Quadratic Equations | - | topic list not made yet | to do |
+| 6 Progressions | - | topic list not made yet | to do |
+| 7 Coordinate Geometry | - | topic list not made yet | to do |
+| 8 Similar Triangles | - | topic list not made yet | to do |
+| 9 Tangents and Secants to a Circle | - | topic list not made yet | to do |
+| 10 Mensuration | - | topic list not made yet | to do |
+| 11 Trigonometry | - | topic list not made yet | to do |
+| 12 Applications of Trigonometry | - | topic list not made yet | to do |
+| 13 Probability | - | topic list not made yet | to do |
+| 14 Statistics | - | topic list not made yet | to do |
+
+## Class 10 Physical Science (textbook: https://scert.telangana.gov.in/pdf/publication/ebooks2019/10%20physics%20em%202021.pdf)
+
+| Chapter | Block | Topics | Status |
+|---|---|---|---|
+| 1 Reflection of light at curved surfaces | - | topic list not made yet | to do |
+| 2 Chemical Equations | - | topic list not made yet | to do |
+| 3 Acids, Bases and Salts | - | topic list not made yet | to do |
+| 4 Refraction of Light at Curved Surfaces | - | topic list not made yet | to do |
+| 5 Human Eye and Colourful world | - | topic list not made yet | to do |
+| 6 Structure of Atom | - | topic list not made yet | to do |
+| 7 Classification of Elements - The Periodic Table | - | topic list not made yet | to do |
+| 8 Chemical Bonding | - | topic list not made yet | to do |
+| 9 Electric Current | - | topic list not made yet | to do |
+| 10 Electromagnetism | - | topic list not made yet | to do |
+| 11 Principles of Metallurgy | - | topic list not made yet | to do |
+| 12 Carbon and its Compounds | - | topic list not made yet | to do |
+
+## Class 10 Biological Science (textbook: https://scert.telangana.gov.in/pdf/publication/ebooks2019/x%20biology%20em.pdf)
+
+| Chapter | Block | Topics | Status |
+|---|---|---|---|
+| 1 Nutrition - Food supplying system | - | topic list not made yet | to do |
+| 2 Respiration - The energy releasing system | - | topic list not made yet | to do |
+| 3 Transportation - The circulatory system | - | topic list not made yet | to do |
+| 4 Excretion - The wastage disposing system | - | topic list not made yet | to do |
+| 5 Coordination - The linking system | - | topic list not made yet | to do |
+| 6 Reproduction - The generating system | - | topic list not made yet | to do |
+| 7 Coordination in life processes | - | topic list not made yet | to do |
+| 8 Heredity - From parent to progeny | - | topic list not made yet | to do |
+| 9 Our environment - Our concern | - | topic list not made yet | to do |
+| 10 Natural resources | - | topic list not made yet | to do |
+
+## Run log (newest first; one line per run: date, block, questions, anything a person must look at)
+
+- 2026-12-09: Maths Ch 1 Block D, 48 questions. No independent blind solve was run on this block.
+- 2026-12-09: Maths Ch 1 Block C, 60 questions, by the generator; blind solve 60 of 60.
+- 2026-12-09: Maths Ch 1 Blocks A and B, 96 questions.
