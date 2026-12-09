@@ -40,14 +40,14 @@ do not, the item is listed under "for a teacher to confirm" and no question copi
 | C | 15 | 3.5c | Forming a quadratic polynomial from the sum and product of its zeroes, or from the zeroes | 12 questions drafted |
 | C | 16 | 3.6a | Cubic polynomial: sum of the zeroes, sum of the products in pairs, product of the zeroes | 12 questions drafted |
 | C | 17 | 3.6b | Verifying the zeroes of a cubic polynomial and the relationship with its coefficients | 12 questions drafted |
-| D | 18 | 3.7a | Dividing one polynomial by another: quotient and remainder | to write |
-| D | 19 | 3.7b | The division algorithm p(x) = g(x) q(x) + r(x) and the degree of the remainder | to write |
-| D | 20 | 3.7c | Checking whether one polynomial is a factor of another (remainder zero) | to write |
-| D | 21 | 3.7d | Finding all the zeroes when some zeroes are given | to write |
-| D | 22 | 3.7e | Using the division algorithm backwards: finding the divisor or the dividend | to write |
+| D | 18 | 3.7a | Dividing one polynomial by another: quotient and remainder | 12 questions drafted |
+| D | 19 | 3.7b | The division algorithm p(x) = g(x) q(x) + r(x) and the degree of the remainder | 12 questions drafted |
+| D | 20 | 3.7c | Checking whether one polynomial is a factor of another (remainder zero) | 12 questions drafted |
+| D | 21 | 3.7d | Finding all the zeroes when some zeroes are given | 12 questions drafted |
+| D | 22 | 3.7e | Using the division algorithm backwards: finding the divisor or the dividend | 12 questions drafted |
 
 At 5 Easy + 4 Medium + 3 Hard, the 21 topics that can be written without pictures are 252 questions.
-Blocks A (60), B (72) and C (60) are drafted. Block D (60) is still to write.
+Blocks A (60), B (72), C (60) and D (60) are drafted: 252 questions. Only topic 3.4a (pictures) is left.
 
 Notes for the later blocks (from the first reading; re-read the pages before writing):
 - Section 3.4 is full of drawn graphs. The tables of values are printed (Table 3.1: y = 2x + 3; Table 3.2:
@@ -323,3 +323,98 @@ For a teacher to confirm from the printed book:
 - Medium tests: the products in pairs of Example 7, checking 1, -1 and 3 in x³ - 3x² - x + 3, its products in pairs, all three relationships for 2x³ + x² - 5x + 2.
 - Hard tests: judging "two relationships are enough", deciding between 1/3 and -1/3, finding k from the zeroes.
 - Named mistakes: NEG, METHOD, SIGNS, PAIRS, VALUE.
+
+## Block D briefs
+
+Textbook facts used (pp. 71-76): section 3.7 opens with a cubic polynomial of which one zero, 1, is known; then x - 1
+is a factor, dividing by x - 1 gives the quotient x² - 2x - 3 = (x + 1)(x - 3), and
+x³ - 3x² - x + 3 = (x - 1)(x + 1)(x - 3), so the zeroes are 1, -1 and 3; Example 8 (2x² + 3x + 1 divided by x + 2:
+quotient 2x - 1, remainder 3, checked by (2x - 1)(x + 2) + 3); the rule that the division stops when the remainder is
+0 or its degree is less than the degree of the divisor; Example 9 (3x³ + x² + 2x + 5 divided by 1 + 2x + x², first
+written as x² + 2x + 1: first term 3x leaves -5x² - x + 5, second term -5 leaves 9x + 10; quotient 3x - 5, remainder
+9x + 10); the division algorithm (for p(x) and a non-zero g(x) there are q(x) and r(x) with
+p(x) = g(x) × q(x) + r(x), where r(x) = 0 or the degree of r(x) is less than the degree of g(x)); the four results on
+p. 73 (a linear divisor gives a constant remainder; for a linear divisor the degree of p(x) is 1 more than the degree
+of q(x); dividing p(x) by x - a leaves the remainder p(a); if the remainder is 0 the division is exact and gives
+factors); Example 10 (3x² - x³ - 3x + 5 divided by x - 1 - x², first written as -x³ + 3x² - 3x + 5 and -x² + x - 1:
+quotient x - 2, remainder 3); Example 11 (two zeroes of 2x⁴ - 3x³ - 3x² + 6x - 2 are √2 and -√2; dividing by
+x² - 2 gives 2x² - 3x + 1 = (2x - 1)(x - 1); all the zeroes are √2, -√2, 1 and 1/2); Exercise 3.4 items 1(i) to
+1(iii), 2(i) to 2(iii), 4 and 5; Optional Exercise item 4; point 7 of "What we have discussed" (p. 76).
+
+For a teacher to confirm from the printed book:
+1. The cubic that opens the section is printed online in two ways: x³ + 3x² - x - 3 in one line and
+   x³ - 3x² - x + 3 = (x - 1)(x² - 2x - 3) in the next. Both have the zero 1. The first has the zeroes 1, -1, -3
+   (quotient x² + 4x + 3) and the second 1, -1, 3. The questions print the polynomial in full each time and both
+   are used (3.7d questions 1 to 3), so no answer depends on which one the book has.
+2. Root signs are lost online. Example 11 is taken as the zeroes √2 and -√2 (the book divides by x² - 2 and the
+   division is exact). Optional Exercise item 4 is taken as 2 + √3 and 2 - √3 (x² - 4x + 1 divides exactly, quotient
+   x² - 2x - 35, other zeroes 7 and -5).
+3. Exercise 3.4 item 3 (3x⁴ + 6x³ - 2x² - 10x - 5) has lost its root sign too. The item is not copied. One question
+   (3.7d question 9) gives the factor 3x² - 5 and the quotient x² + 2x + 1 in full and asks for the two equal zeroes.
+4. Optional Exercise item 5 reads online as x⁴ - 6x³ - 16x² + 25x + 10 divided by x² - 2x + k with the remainder
+   x + a. With those signs k = 12 and a = 442, which is not likely to be what the book means; signs are probably
+   lost. Not used. 3.7e question 12 is a smaller question of the same kind with its own numbers
+   (x³ + 2x² + kx + 7 divided by x² + 1, remainder 3x + a: k = 4, a = 5).
+5. The online copy prints no answers for Exercise 3.4. The answers used here are worked out and recomputed by the
+   checker: 1(i) quotient x - 3, remainder 7x - 9; 1(ii) quotient x² + x - 3, remainder 8; 1(iii) quotient -x² - 2,
+   remainder -5x + 10; 2(i) a factor (quotient 2t² + 3t + 4); 2(ii) a factor (quotient 3x² - 4x + 2); 2(iii) not a
+   factor (quotient x² - 1, remainder 2); item 4: g(x) = x² - x + 1. Please compare with the book's answer page.
+6. The sign after g(x) in the division algorithm is lost online. It is taken as "g(x) is not zero", as in point 7 of
+   the summary.
+7. The book gives "dividing p(x) by x - a leaves the remainder p(a)" in one line on p. 73 and does not practise it.
+   It is used in 3.7b questions 6 and 12, 3.7c questions 5 and 10 and 3.7e question 10. If the class does not teach
+   it at this point, those five questions should be held back.
+8. Result (iv) on p. 73 reads online as "q(x) is a factor of p(x)" when the remainder is 0. The questions say that
+   the divisor and the quotient are both factors, which is what the product p(x) = g(x) × q(x) shows.
+9. Exercise 3.4 item 5 asks the student to make up examples. The examples in the questions are ours: g(x) = 2 for
+   "the quotient has the same degree as p(x)"; p(x) = x³ + 2x + 3 with g(x) = x² for "the quotient and the remainder
+   have the same degree"; a non-zero number remainder for "the remainder has degree 0".
+10. The book has no word for what is left in the middle of a division. The questions say "what is left".
+11. New questions of the same kind as the book's, all recomputed: x⁴ - x³ - 5x² + 3x + 6 with the zeroes √3 and
+    -√3; x⁴ + x³ - 7x² - x + 6 with the zeroes 1 and 2; 2x³ - 5x² - 14x + 8 (p. 69) with the zero 4; the value of
+    k that makes x - 2 a factor of x³ - 3x² + x + k; the same division with the constant term changed by 2; finding
+    the dividend from the first step of a division; wrong divisions to be judged (adding where one must subtract,
+    dividing by x² + 2, forgetting to take the remainder away).
+12. As in Blocks B and C, some questions of one topic use the same division (2x² + 3x + 1 by x + 2; Example 9;
+    Example 11; Exercise 3.4 item 4), and one question can give away another (3.7a questions 3 and 11; 3.7d
+    questions 5 and 6; 3.7e questions 4 and 6). The quiz picker must not serve two of them in one sitting.
+
+### 3.7a Dividing one polynomial by another
+- Core idea: write both polynomials in decreasing order of degree, divide the highest term by the highest term, multiply, subtract, and repeat until the remainder is 0 or has a smaller degree than the divisor.
+- Must know: every term of the line being subtracted changes sign; a missing term needs its own place; the names dividend, divisor, quotient, remainder; the answer is checked by divisor × quotient + remainder.
+- Easy tests: what to do first, the first term of the quotient, Example 8, when the division stops, the first subtraction of Example 9.
+- Medium tests: Example 9, Example 10, Exercise 3.4 item 1(i), a division of item 1(iii) that was stopped too early.
+- Hard tests: Exercise 3.4 item 1(ii), judging a division done by adding, finding the dividend from the first step.
+- Named mistakes: SUBSIGN, ORDER, STOP, SWAP, FIRST.
+
+### 3.7b The division algorithm and the degree of the remainder
+- Core idea: p(x) = g(x) × q(x) + r(x), with g(x) not zero and r(x) = 0 or of smaller degree than g(x).
+- Must know: the remainder is compared with the divisor, not with the quotient or the dividend; a linear divisor gives a number as remainder; degree of quotient = degree of dividend - degree of divisor; dividing by x - a leaves p(a); degree 0 means a non-zero number, not 0.
+- Easy tests: the statement, the rule for r(x), a linear divisor, Example 8 written as the algorithm, the degree of a quotient.
+- Medium tests: the remainder as p(-2), why Example 9 stops at 9x + 10, a remainder of too high a degree, when the quotient has the degree of p(x).
+- Hard tests: an example where quotient and remainder have the same degree, what a remainder of degree 0 means, judging p(-2) used for the divisor x - 2.
+- Named mistakes: FORM, RDEG, RCONST, QDEG, DEGZERO, REMNUM, VALUE.
+
+### 3.7c Checking whether one polynomial is a factor of another
+- Core idea: g(x) is a factor of p(x) exactly when the remainder on dividing p(x) by g(x) is 0.
+- Must know: a number remainder that is not 0 still means "not a factor"; when the remainder is 0 the quotient is a factor too; the degree or the look of the divisor decides nothing; if p(a) = 0 then x - a is a factor.
+- Easy tests: the rule, reading a product, a remainder that is not 0, Example 8, p(1) = 0.
+- Medium tests: Exercise 3.4 items 2(i), 2(ii) and 2(iii), another factor from the quotient of Example 11.
+- Hard tests: finding k so that x - 2 is a factor, judging "the quotient must factorise", the effect of changing the constant term by 2.
+- Named mistakes: REMNZ, LOOKS, QUOT, SIGN, STOP.
+
+### 3.7d Finding all the zeroes when some zeroes are given
+- Core idea: a given zero a gives the factor x - a (two zeroes √2 and -√2 give x² - 2); divide by it, then find the zeroes of the quotient; the full list is the given zeroes and the new ones.
+- Must know: (x - √2)(x + √2) = x² - 2, not x² + 2; the coefficients of the quotient are not its zeroes; the factor 2x - 1 gives the zero 1/2; equal zeroes are counted twice.
+- Easy tests: which divisor to use, the zeroes of the quotient, the full list for a cubic, the factor from √2 and -√2, the step after the division.
+- Medium tests: Example 11, a second polynomial with √3 and -√3, a cubic with the zero 4, two equal zeroes.
+- Hard tests: Optional Exercise item 4, judging a division by x² + 2, two whole-number zeroes given for a degree 4 polynomial.
+- Named mistakes: FACTOR, QZERO, MISS, SPLIT.
+
+### 3.7e Using the division algorithm backwards
+- Core idea: dividend = divisor × quotient + remainder; so divisor = (dividend - remainder) ÷ quotient.
+- Must know: the remainder is added when building the dividend and taken away before finding the divisor; both terms of the remainder change sign when it is subtracted; p(x) - r(x) is exactly divisible by the divisor.
+- Easy tests: the rule in words, the dividend of Example 8, how g(x) is found, p(x) - r(x) for item 4, the dividend of Example 11.
+- Medium tests: Exercise 3.4 item 4, the dividend of Example 9, the dividend of item 1(ii), the remainder of p(x) - 3.
+- Hard tests: the remainder on dividing by x - 1 after building p(x), judging a divisor found without taking the remainder away, finding k and a from a remainder (the kind of Optional Exercise item 5).
+- Named mistakes: NOREM, REMSIGN, EXPAND, ROLE.

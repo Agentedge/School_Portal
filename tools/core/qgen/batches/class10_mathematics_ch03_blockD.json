@@ -1,0 +1,1673 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 3,
+ "chapter_name": "Polynomials",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 3.7 Division algorithm for polynomials, Examples 8 to 11, Exercise 3.4 and Optional Exercise items 4 and 5 (pp. 71-76). The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "D - division algorithm for polynomials",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "3.7a",
+   "name": "Dividing one polynomial by another: quotient and remainder",
+   "seq": 18,
+   "mistakes": [
+    {
+     "code": "ALG-POLY-DIV-SUBSIGN",
+     "short": "SE",
+     "text": "In the subtraction step of a division does not change the sign of every term of the line being subtracted, or adds the line instead of subtracting it"
+    },
+    {
+     "code": "ALG-POLY-DIV-ORDER",
+     "short": "STEP",
+     "text": "Does not first write the dividend and the divisor in decreasing order of degree, or leaves no place for a missing term, so terms of different degree get mixed"
+    },
+    {
+     "code": "ALG-POLY-DIV-STOP",
+     "short": "STEP",
+     "text": "Stops the division at the wrong point: too early, while the degree of what is left is not yet less than the degree of the divisor, or thinks it stops only when nothing is left"
+    },
+    {
+     "code": "ALG-POLY-DIV-SWAP",
+     "short": "CON",
+     "text": "Mixes up the dividend, the divisor, the quotient and the remainder"
+    },
+    {
+     "code": "ALG-POLY-DIV-FIRST",
+     "short": "CE",
+     "text": "Gets a term of the quotient wrong: keeps or raises the power instead of lowering it, loses a sign, or uses a wrong term for the next step"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "3x³ + x² + 2x + 5 is to be divided by 1 + 2x + x². What is done first?",
+     "hint": "Both polynomials must be in decreasing order of degree before dividing.",
+     "opts": [
+      [
+       "Write the divisor in decreasing order of degree: x² + 2x + 1",
+       null
+      ],
+      [
+       "Divide 3x³ by 1, the first term written in the divisor",
+       "ALG-POLY-DIV-ORDER"
+      ],
+      [
+       "Divide 1 + 2x + x² by 3x³ + x² + 2x + 5",
+       "ALG-POLY-DIV-SWAP"
+      ],
+      [
+       "Divide 5 by 1, the two numbers without x",
+       "ALG-POLY-DIV-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In dividing 3x³ + x² + 2x + 5 by x² + 2x + 1, what is the first term of the quotient?",
+     "hint": "Divide the highest degree term of the dividend by the highest degree term of the divisor.",
+     "check": "3 / 1 == 3 and 3 - 2 == 1 and all(3*x * x**2 == 3*x**3 for x in range(-6, 7))",
+     "opts": [
+      [
+       "3x²",
+       "ALG-POLY-DIV-FIRST"
+      ],
+      [
+       "3x",
+       null
+      ],
+      [
+       "3x⁵",
+       "ALG-POLY-DIV-FIRST"
+      ],
+      [
+       "3x³",
+       "ALG-POLY-DIV-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Divide 2x² + 3x + 1 by x + 2. What are the quotient and the remainder?",
+     "hint": "First term: 2x² ÷ x = 2x. Subtract 2x(x + 2), then divide again.",
+     "check": "all((x + 2)*(2*x - 1) + 3 == 2*x*x + 3*x + 1 for x in range(-6, 7)) and 3 + 4 == 7 and 1 + 14 == 15 and 1 - 2 == -1",
+     "opts": [
+      [
+       "Quotient 2x + 7, remainder 15",
+       "ALG-POLY-DIV-SUBSIGN"
+      ],
+      [
+       "Quotient 3, remainder 2x - 1",
+       "ALG-POLY-DIV-SWAP"
+      ],
+      [
+       "Quotient 2x - 1, remainder 3",
+       null
+      ],
+      [
+       "Quotient 2x - 1, remainder -1",
+       "ALG-POLY-DIV-SUBSIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "When does the division of one polynomial by another stop?",
+     "hint": "Look at the degree of what is left after each subtraction.",
+     "opts": [
+      [
+       "When what is left has the same degree as the divisor",
+       "ALG-POLY-DIV-STOP"
+      ],
+      [
+       "Only when nothing is left",
+       "ALG-POLY-DIV-STOP"
+      ],
+      [
+       "When the quotient has as many terms as the divisor",
+       "ALG-POLY-DIV-SWAP"
+      ],
+      [
+       "When the remainder is 0 or its degree is less than the degree of the divisor",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In dividing 3x³ + x² + 2x + 5 by x² + 2x + 1, the first step subtracts 3x(x² + 2x + 1) from the dividend. What is left?",
+     "hint": "3x(x² + 2x + 1) = 3x³ + 6x² + 3x. Change the sign of every term when you subtract.",
+     "check": "all(3*x**3 + x*x + 2*x + 5 - 3*x*(x*x + 2*x + 1) == -5*x*x - x + 5 for x in range(-6, 7)) and all(3*x**3 + x*x + 2*x + 5 - 3*(x*x + 2*x + 1) == 3*x**3 - 2*x*x - 4*x + 2 for x in range(-6, 7))",
+     "opts": [
+      [
+       "-5x² - x + 5",
+       null
+      ],
+      [
+       "7x² + 5x + 5",
+       "ALG-POLY-DIV-SUBSIGN"
+      ],
+      [
+       "-5x² + 5x + 5",
+       "ALG-POLY-DIV-SUBSIGN"
+      ],
+      [
+       "3x³ - 2x² - 4x + 2",
+       "ALG-POLY-DIV-FIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Divide 3x³ + x² + 2x + 5 by x² + 2x + 1. What are the quotient and the remainder?",
+     "hint": "After the first step -5x² - x + 5 is left. The next term of the quotient is -5.",
+     "check": "all((x*x + 2*x + 1)*(3*x - 5) + 9*x + 10 == 3*x**3 + x*x + 2*x + 5 for x in range(-6, 7)) and -1 - 10 == -11 and 5 - 5 == 0",
+     "opts": [
+      [
+       "Quotient 3x - 5, remainder -11x",
+       "ALG-POLY-DIV-SUBSIGN"
+      ],
+      [
+       "Quotient 3x - 5, remainder 9x + 10",
+       null
+      ],
+      [
+       "Quotient 3x, remainder -5x² - x + 5",
+       "ALG-POLY-DIV-STOP"
+      ],
+      [
+       "Quotient 9x + 10, remainder 3x - 5",
+       "ALG-POLY-DIV-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Divide 3x² - x³ - 3x + 5 by x - 1 - x². What are the quotient and the remainder?",
+     "hint": "First write them as -x³ + 3x² - 3x + 5 and -x² + x - 1.",
+     "check": "all((-x*x + x - 1)*(x - 2) + 3 == -x**3 + 3*x*x - 3*x + 5 for x in range(-6, 7)) and all(3*x*x - x**3 - 3*x + 5 - 3*x*(x - 1 - x*x) == 2*x**3 + 5 for x in range(-6, 7)) and 5 + 2 == 7",
+     "opts": [
+      [
+       "Quotient 3x, remainder 2x³ + 5",
+       "ALG-POLY-DIV-ORDER"
+      ],
+      [
+       "Quotient -x + 2, remainder 3",
+       "ALG-POLY-DIV-FIRST"
+      ],
+      [
+       "Quotient x - 2, remainder 7",
+       "ALG-POLY-DIV-SUBSIGN"
+      ],
+      [
+       "Quotient x - 2, remainder 3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Divide x³ - 3x² + 5x - 3 by x² - 2. What are the quotient and the remainder?",
+     "hint": "The divisor has no x term. Keep -2 in the column of the numbers: x(x² - 2) = x³ - 2x.",
+     "check": "all((x*x - 2)*(x - 3) + 7*x - 9 == x**3 - 3*x*x + 5*x - 3 for x in range(-6, 7)) and all((x*x - 2*x)*(x - 1) + 3*x - 3 == x**3 - 3*x*x + 5*x - 3 for x in range(-6, 7)) and all((x*x - 2)*x - 3*x*x + 7*x - 3 == x**3 - 3*x*x + 5*x - 3 for x in range(-6, 7))",
+     "opts": [
+      [
+       "Quotient x - 3, remainder 7x - 9",
+       null
+      ],
+      [
+       "Quotient x - 3, remainder 3x - 9",
+       "ALG-POLY-DIV-SUBSIGN"
+      ],
+      [
+       "Quotient x - 1, remainder 3x - 3",
+       "ALG-POLY-DIV-ORDER"
+      ],
+      [
+       "Quotient x, remainder -3x² + 7x - 3",
+       "ALG-POLY-DIV-STOP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A student divides x⁴ - 5x + 6 by 2 - x². He writes the divisor as -x² + 2, gets the quotient -x² and stops with 2x² - 5x + 6 left. What should he be told?",
+     "hint": "Compare the degree of 2x² - 5x + 6 with the degree of the divisor.",
+     "check": "all((2 - x*x)*(-x*x - 2) + (-5*x + 10) == x**4 - 5*x + 6 for x in range(-6, 7)) and all(x**4 - 5*x + 6 - (-x*x)*(2 - x*x) == 2*x*x - 5*x + 6 for x in range(-6, 7)) and 6 - 4 == 2",
+     "opts": [
+      [
+       "It is finished: what is left has a smaller degree than the dividend",
+       "ALG-POLY-DIV-STOP"
+      ],
+      [
+       "Not finished: one more step gives the quotient -x² - 2 and the remainder -5x + 2",
+       "ALG-POLY-DIV-SUBSIGN"
+      ],
+      [
+       "Not finished: what is left has degree 2, the same as the divisor. One more step gives the quotient -x² - 2 and the remainder -5x + 10",
+       null
+      ],
+      [
+       "The division cannot be done, because the divisor begins with the number 2",
+       "ALG-POLY-DIV-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Divide x⁴ - 3x² + 4x + 5 by x² + 1 - x. What are the quotient and the remainder?",
+     "hint": "Write the divisor as x² - x + 1 and leave a place for the missing x³ term of the dividend.",
+     "check": "all((x*x - x + 1)*(x*x + x - 3) + 8 == x**4 - 3*x*x + 4*x + 5 for x in range(-6, 7)) and all((x*x - x + 1)*(x*x + x) - 3*x*x + 3*x + 5 == x**4 - 3*x*x + 4*x + 5 for x in range(-6, 7))",
+     "opts": [
+      [
+       "Quotient x² - x - 5, remainder 10",
+       "ALG-POLY-DIV-SUBSIGN"
+      ],
+      [
+       "Quotient x² + x - 3, remainder 8",
+       null
+      ],
+      [
+       "Quotient x² + x, remainder -3x² + 3x + 5",
+       "ALG-POLY-DIV-STOP"
+      ],
+      [
+       "Quotient 8, remainder x² + x - 3",
+       "ALG-POLY-DIV-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi divides 2x² + 3x + 1 by x + 2 and gets the quotient 2x + 7 and the remainder 15. Judge his answer.",
+     "hint": "Work out (x + 2)(2x + 7) + 15 and compare it with 2x² + 3x + 1.",
+     "check": "all((x + 2)*(2*x + 7) + 15 == 2*x*x + 11*x + 29 for x in range(-6, 7)) and all((x + 2)*(2*x - 1) + 3 == 2*x*x + 3*x + 1 for x in range(-6, 7))",
+     "opts": [
+      [
+       "Right: 15 is a number, so its degree is less than the degree of x + 2",
+       "ALG-POLY-DIV-STOP"
+      ],
+      [
+       "Wrong: the quotient is 2x - 1 and the remainder is -1",
+       "ALG-POLY-DIV-SUBSIGN"
+      ],
+      [
+       "Wrong: the quotient is 3 and the remainder is 2x - 1",
+       "ALG-POLY-DIV-SWAP"
+      ],
+      [
+       "Wrong: (x + 2)(2x + 7) + 15 = 2x² + 11x + 29. He added where he should subtract. The quotient is 2x - 1 and the remainder is 3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A polynomial is divided by x² - 2. The first term of the quotient is x, and after the first subtraction -3x² + 7x - 3 is left. What was the dividend?",
+     "hint": "Work backwards: add x(x² - 2) to what was left.",
+     "check": "all(x*(x*x - 2) + (-3*x*x + 7*x - 3) == x**3 - 3*x*x + 5*x - 3 for x in range(-6, 7))",
+     "opts": [
+      [
+       "x³ - 3x² + 5x - 3",
+       null
+      ],
+      [
+       "x³ - 3x² + 9x - 3",
+       "ALG-POLY-DIV-SUBSIGN"
+      ],
+      [
+       "x³ - 5x² + 7x - 3",
+       "ALG-POLY-DIV-ORDER"
+      ],
+      [
+       "-3x³ + 7x² - 3x",
+       "ALG-POLY-DIV-FIRST"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "3.7b",
+   "name": "The division algorithm p(x) = g(x) q(x) + r(x) and the degree of the remainder",
+   "seq": 19,
+   "mistakes": [
+    {
+     "code": "ALG-POLY-DALG-FORM",
+     "short": "CON",
+     "text": "Writes the division algorithm wrongly: adds where it must multiply, subtracts the remainder, or puts the polynomials in the wrong places"
+    },
+    {
+     "code": "ALG-POLY-DALG-RDEG",
+     "short": "CON",
+     "text": "Gets the rule for the remainder wrong: compares its degree with the quotient or the dividend, allows the same degree as the divisor, or counts terms instead of the degree"
+    },
+    {
+     "code": "ALG-POLY-DALG-RCONST",
+     "short": "CON",
+     "text": "Thinks the remainder is always a number or always 0, or that a number remainder can come only from a linear divisor"
+    },
+    {
+     "code": "ALG-POLY-DALG-QDEG",
+     "short": "CON",
+     "text": "Gets the degree of the quotient wrong: it is the degree of the dividend minus the degree of the divisor"
+    },
+    {
+     "code": "ALG-POLY-DALG-DEGZERO",
+     "short": "CON",
+     "text": "Mixes up 'the remainder is 0' with 'the remainder has degree 0' (a non-zero number), or takes the degree of a non-zero number as 1"
+    },
+    {
+     "code": "ALG-POLY-DALG-REMNUM",
+     "short": "SE",
+     "text": "To find the remainder on dividing by x - a puts in the wrong number: -a in place of a (for x + 2 puts in 2), or gives the number put in as the remainder"
+    },
+    {
+     "code": "ALG-POLY-DALG-VALUE",
+     "short": "CE",
+     "text": "Slip in working out p(a): a wrong sign on a term, or the square of a negative number taken as negative"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "p(x) is divided by g(x), which is not zero. The quotient is q(x) and the remainder is r(x). The division algorithm says that p(x) =",
+     "hint": "Dividend = divisor × quotient + remainder.",
+     "opts": [
+      [
+       "g(x) + q(x) × r(x)",
+       "ALG-POLY-DALG-FORM"
+      ],
+      [
+       "g(x) × q(x) - r(x)",
+       "ALG-POLY-DALG-FORM"
+      ],
+      [
+       "g(x) × q(x) + r(x)",
+       null
+      ],
+      [
+       "q(x) × r(x) + g(x)",
+       "ALG-POLY-DALG-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In the division algorithm p(x) = g(x) × q(x) + r(x), what must be true of r(x)?",
+     "hint": "The remainder is compared with the divisor g(x).",
+     "opts": [
+      [
+       "r(x) = 0, or the degree of r(x) is less than the degree of g(x)",
+       null
+      ],
+      [
+       "r(x) = 0, or the degree of r(x) is less than the degree of q(x)",
+       "ALG-POLY-DALG-RDEG"
+      ],
+      [
+       "r(x) = 0, or the degree of r(x) is equal to the degree of g(x)",
+       "ALG-POLY-DALG-RDEG"
+      ],
+      [
+       "r(x) is always a number",
+       "ALG-POLY-DALG-RCONST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A polynomial p(x) is divided by a linear polynomial. What can the remainder be?",
+     "hint": "The remainder is 0 or has a degree less than 1.",
+     "opts": [
+      [
+       "A linear polynomial",
+       "ALG-POLY-DALG-RDEG"
+      ],
+      [
+       "A constant (a number)",
+       null
+      ],
+      [
+       "A polynomial with one degree less than p(x)",
+       "ALG-POLY-DALG-QDEG"
+      ],
+      [
+       "Always 0 and nothing else",
+       "ALG-POLY-DALG-RCONST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "2x² + 3x + 1 divided by x + 2 gives the quotient 2x - 1 and the remainder 3. Which line writes this as the division algorithm?",
+     "hint": "Dividend = divisor × quotient + remainder.",
+     "check": "all((x + 2)*(2*x - 1) + 3 == 2*x*x + 3*x + 1 for x in range(-6, 7))",
+     "opts": [
+      [
+       "2x² + 3x + 1 = (x + 2) + (2x - 1) × 3",
+       "ALG-POLY-DALG-FORM"
+      ],
+      [
+       "2x² + 3x + 1 = (x + 2)(2x - 1) - 3",
+       "ALG-POLY-DALG-FORM"
+      ],
+      [
+       "x + 2 = (2x² + 3x + 1)(2x - 1) + 3",
+       "ALG-POLY-DALG-FORM"
+      ],
+      [
+       "2x² + 3x + 1 = (x + 2)(2x - 1) + 3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A polynomial of degree 3 is divided by a polynomial of degree 1. What is the degree of the quotient?",
+     "hint": "For a linear divisor: degree of p(x) = 1 + degree of q(x).",
+     "check": "3 - 1 == 2 and 1 + 2 == 3",
+     "opts": [
+      [
+       "3",
+       "ALG-POLY-DALG-QDEG"
+      ],
+      [
+       "2",
+       null
+      ],
+      [
+       "4",
+       "ALG-POLY-DALG-QDEG"
+      ],
+      [
+       "0",
+       "ALG-POLY-DALG-RDEG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "When p(x) is divided by x - a, the remainder is p(a). What is the remainder when 2x² + 3x + 1 is divided by x + 2?",
+     "hint": "x + 2 = x - (-2), so put x = -2.",
+     "check": "2*(-2)**2 + 3*(-2) + 1 == 3 and 2*2**2 + 3*2 + 1 == 15 and -8 - 6 + 1 == -13 and all((x + 2)*(2*x - 1) + 3 == 2*x*x + 3*x + 1 for x in range(-6, 7))",
+     "opts": [
+      [
+       "15",
+       "ALG-POLY-DALG-REMNUM"
+      ],
+      [
+       "-13",
+       "ALG-POLY-DALG-VALUE"
+      ],
+      [
+       "3",
+       null
+      ],
+      [
+       "-2",
+       "ALG-POLY-DALG-REMNUM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "3x³ + x² + 2x + 5 is divided by x² + 2x + 1. After two steps 9x + 10 is left and the division stops. Why?",
+     "hint": "Compare the degree of 9x + 10 with the degree of the divisor.",
+     "check": "all((x*x + 2*x + 1)*(3*x - 5) + 9*x + 10 == 3*x**3 + x*x + 2*x + 5 for x in range(-6, 7)) and 1 < 2",
+     "opts": [
+      [
+       "Because the degree of 9x + 10 is 1, which is less than 2, the degree of the divisor",
+       null
+      ],
+      [
+       "Because 9x + 10 has only two terms and the divisor has three",
+       "ALG-POLY-DALG-RDEG"
+      ],
+      [
+       "Because the degree of 9x + 10 is less than 3, the degree of the dividend",
+       "ALG-POLY-DALG-RDEG"
+      ],
+      [
+       "It should not stop: the remainder must be a number",
+       "ALG-POLY-DALG-RCONST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A student divides a polynomial by x² + 2x + 1 and gives the remainder as x² + 3. Can this be the final remainder?",
+     "hint": "The divisor has degree 2. What degrees are allowed for the remainder?",
+     "check": "not (2 < 2) and all(x*x + 3 - 1*(x*x + 2*x + 1) == -2*x + 2 for x in range(-6, 7))",
+     "opts": [
+      [
+       "Yes: x² + 3 has fewer terms than x² + 2x + 1",
+       "ALG-POLY-DALG-RDEG"
+      ],
+      [
+       "Yes: any remainder is allowed if dividend = divisor × quotient + remainder holds",
+       "ALG-POLY-DALG-RDEG"
+      ],
+      [
+       "No: with this divisor the remainder must be a number",
+       "ALG-POLY-DALG-RCONST"
+      ],
+      [
+       "No: the remainder must be 0 or have degree less than 2, so the division is not finished",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "p(x) = g(x) × q(x) + r(x). For which divisor g(x) does the quotient q(x) have the same degree as p(x)?",
+     "hint": "Try p(x) = 2x² + 4x + 6 and g(x) = 2.",
+     "check": "2 - 0 == 2 and all(2*(x*x + 2*x + 3) + 0 == 2*x*x + 4*x + 6 for x in range(-6, 7))",
+     "opts": [
+      [
+       "g(x) = x",
+       "ALG-POLY-DALG-QDEG"
+      ],
+      [
+       "A non-zero number, such as g(x) = 2",
+       null
+      ],
+      [
+       "g(x) = p(x)",
+       "ALG-POLY-DALG-QDEG"
+      ],
+      [
+       "No divisor: the quotient always has a smaller degree than p(x)",
+       "ALG-POLY-DALG-QDEG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Which of these is a correct use of the division algorithm in which the quotient q(x) and the remainder r(x) have the same degree?",
+     "hint": "Check two things: the remainder rule against g(x), then the two degrees.",
+     "check": "all(x*x*x + 2*x + 3 == x**3 + 2*x + 3 for x in range(-6, 7)) and 1 == 1 and 1 < 2 and all(x*(x + 1) + x + 1 == x*x + 2*x + 1 for x in range(-6, 7)) and not (1 < 1)",
+     "opts": [
+      [
+       "p(x) = x³ + 2x + 3, g(x) = x², q(x) = x, r(x) = 2x + 3",
+       null
+      ],
+      [
+       "p(x) = x² + 2x + 1, g(x) = x, q(x) = x + 1, r(x) = x + 1",
+       "ALG-POLY-DALG-RDEG"
+      ],
+      [
+       "p(x) = x² + 1, g(x) = x, q(x) = x, r(x) = 1",
+       "ALG-POLY-DALG-DEGZERO"
+      ],
+      [
+       "p(x) = x² + 2x + 3, g(x) = x², q(x) = 1, r(x) = 2x + 3",
+       "ALG-POLY-DALG-DEGZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "p(x) is divided by g(x), and the remainder has degree 0. What does this tell us?",
+     "hint": "A polynomial of degree 0 is a non-zero number, such as 3.",
+     "check": "all((-x*x + x - 1)*(x - 2) + 3 == -x**3 + 3*x*x - 3*x + 5 for x in range(-6, 7)) and 3 != 0",
+     "opts": [
+      [
+       "The remainder is 0, so g(x) is a factor of p(x)",
+       "ALG-POLY-DALG-DEGZERO"
+      ],
+      [
+       "g(x) must be a linear polynomial",
+       "ALG-POLY-DALG-RCONST"
+      ],
+      [
+       "The remainder is a non-zero number, so g(x) is not a factor of p(x)",
+       null
+      ],
+      [
+       "The quotient also has degree 0",
+       "ALG-POLY-DALG-QDEG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Meena says: \"When x³ - 3x² + x + 2 is divided by x - 2, the remainder is p(-2) = -20.\" Judge her answer.",
+     "hint": "For the divisor x - a the remainder is p(a). Here a = 2.",
+     "check": "2**3 - 3*2**2 + 2 + 2 == 0 and (-2)**3 - 3*(-2)**2 + (-2) + 2 == -20 and all((x - 2)*(x*x - x - 1) == x**3 - 3*x*x + x + 2 for x in range(-6, 7))",
+     "opts": [
+      [
+       "Right: for the divisor x - 2 we put x = -2",
+       "ALG-POLY-DALG-REMNUM"
+      ],
+      [
+       "Wrong: the remainder is p(2) = 8 + 12 + 2 + 2 = 24",
+       "ALG-POLY-DALG-VALUE"
+      ],
+      [
+       "Right, and because -20 is not 0 the remainder has degree 1",
+       "ALG-POLY-DALG-DEGZERO"
+      ],
+      [
+       "Wrong: the remainder is p(2) = 8 - 12 + 2 + 2 = 0, so x - 2 divides the polynomial exactly",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "3.7c",
+   "name": "Checking whether one polynomial is a factor of another (remainder zero)",
+   "seq": 20,
+   "mistakes": [
+    {
+     "code": "ALG-POLY-FAC-REMNZ",
+     "short": "CON",
+     "text": "Calls the divisor a factor although the remainder is not 0 (thinks a number remainder does not matter), or ignores the remainder"
+    },
+    {
+     "code": "ALG-POLY-FAC-LOOKS",
+     "short": "CON",
+     "text": "Decides by looks instead of by the remainder: by the degrees, by the constant terms, or by a part of the divisor"
+    },
+    {
+     "code": "ALG-POLY-FAC-QUOT",
+     "short": "CON",
+     "text": "Misreads the quotient: thinks only the divisor is a factor when the remainder is 0, or decides by the quotient instead of the remainder"
+    },
+    {
+     "code": "ALG-POLY-FAC-SIGN",
+     "short": "SE",
+     "text": "Sign slip: in a subtraction step of the division, in solving for k, or in matching the zero a with the factor x - a"
+    },
+    {
+     "code": "ALG-POLY-FAC-STOP",
+     "short": "STEP",
+     "text": "Stops the division too early and takes what is left at that point as the remainder"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "g(x) is a factor of p(x) when the remainder on dividing p(x) by g(x) is",
+     "hint": "A factor divides exactly.",
+     "opts": [
+      [
+       "any number",
+       "ALG-POLY-FAC-REMNZ"
+      ],
+      [
+       "0",
+       null
+      ],
+      [
+       "1",
+       "ALG-POLY-FAC-REMNZ"
+      ],
+      [
+       "any polynomial of degree less than the degree of g(x)",
+       "ALG-POLY-FAC-LOOKS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "2t⁴ + 3t³ - 2t² - 9t - 12 = (t² - 3)(2t² + 3t + 4). What does this show?",
+     "hint": "The remainder is 0, so the polynomial is a product of the divisor and the quotient.",
+     "check": "all((x*x - 3)*(2*x*x + 3*x + 4) == 2*x**4 + 3*x**3 - 2*x*x - 9*x - 12 for x in range(-6, 7))",
+     "opts": [
+      [
+       "t² - 3 and 2t² + 3t + 4 are both factors of 2t⁴ + 3t³ - 2t² - 9t - 12",
+       null
+      ],
+      [
+       "Only t² - 3 is a factor; 2t² + 3t + 4 is just the quotient",
+       "ALG-POLY-FAC-QUOT"
+      ],
+      [
+       "t² - 3 is not a factor, because 2t² + 3t + 4 is left over",
+       "ALG-POLY-FAC-QUOT"
+      ],
+      [
+       "Nothing can be said until the degrees are compared",
+       "ALG-POLY-FAC-LOOKS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "On dividing x³ - 3x² + 5x - 3 by x² - 2, the quotient is x - 3 and the remainder is 7x - 9. So x² - 2 is",
+     "hint": "Is the remainder 0?",
+     "check": "all((x*x - 2)*(x - 3) + 7*x - 9 == x**3 - 3*x*x + 5*x - 3 for x in range(-6, 7))",
+     "opts": [
+      [
+       "a factor, because the degree of the remainder is less than the degree of x² - 2",
+       "ALG-POLY-FAC-LOOKS"
+      ],
+      [
+       "a factor, because the quotient x - 3 has no fractions",
+       "ALG-POLY-FAC-QUOT"
+      ],
+      [
+       "a factor, because the remainder can be left out",
+       "ALG-POLY-FAC-REMNZ"
+      ],
+      [
+       "not a factor, because the remainder is not 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "2x² + 3x + 1 is divided by x + 2. What is the remainder, and is x + 2 a factor of 2x² + 3x + 1?",
+     "hint": "The quotient is 2x - 1. What is left at the end?",
+     "check": "all((x + 2)*(2*x - 1) + 3 == 2*x*x + 3*x + 1 for x in range(-6, 7)) and 1 - 2 == -1",
+     "opts": [
+      [
+       "Remainder 3, but x + 2 is still a factor because 3 is only a number",
+       "ALG-POLY-FAC-REMNZ"
+      ],
+      [
+       "Remainder -1; not a factor",
+       "ALG-POLY-FAC-SIGN"
+      ],
+      [
+       "Remainder 3; not a factor",
+       null
+      ],
+      [
+       "No need to divide: x + 2 has a smaller degree, so it is a factor",
+       "ALG-POLY-FAC-LOOKS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For p(x) = x³ - 3x² - x + 3, p(1) = 0. What does this tell us?",
+     "hint": "When p(x) is divided by x - a the remainder is p(a).",
+     "check": "1 - 3 - 1 + 3 == 0 and all((x - 1)*(x*x - 2*x - 3) == x**3 - 3*x*x - x + 3 for x in range(-6, 7))",
+     "opts": [
+      [
+       "x - 1 is a factor of p(x)",
+       null
+      ],
+      [
+       "x + 1 is a factor of p(x), and x - 1 is not",
+       "ALG-POLY-FAC-SIGN"
+      ],
+      [
+       "1 is the remainder when p(x) is divided by x",
+       "ALG-POLY-FAC-REMNZ"
+      ],
+      [
+       "p(x) has no factors",
+       "ALG-POLY-FAC-LOOKS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Divide 2t⁴ + 3t³ - 2t² - 9t - 12 by t² - 3. What do you find?",
+     "hint": "2t²(t² - 3) = 2t⁴ - 6t². Subtracting gives -2t² + 6t² = 4t².",
+     "check": "all((x*x - 3)*(2*x*x + 3*x + 4) == 2*x**4 + 3*x**3 - 2*x*x - 9*x - 12 for x in range(-6, 7)) and all((x*x - 3)*(2*x*x + 3*x) + 4*x*x - 12 == 2*x**4 + 3*x**3 - 2*x*x - 9*x - 12 for x in range(-6, 7)) and -2 - 6 == -8 and -12 - 24 == -36 and -12 - 12 == -24",
+     "opts": [
+      [
+       "Quotient 2t² + 3t - 8, remainder -36: not a factor",
+       "ALG-POLY-FAC-SIGN"
+      ],
+      [
+       "Quotient 2t² + 3t + 4, remainder 0: t² - 3 is a factor",
+       null
+      ],
+      [
+       "Quotient 2t² + 3t, remainder 4t² - 12: not a factor",
+       "ALG-POLY-FAC-STOP"
+      ],
+      [
+       "Quotient 2t² + 3t + 4, remainder -24: not a factor",
+       "ALG-POLY-FAC-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Is x² + 3x + 1 a factor of 3x⁴ + 5x³ - 7x² + 2x + 2? Divide and decide.",
+     "hint": "The quotient begins 3x² - 4x. Carry on until the degree of what is left is less than 2.",
+     "check": "all((x*x + 3*x + 1)*(3*x*x - 4*x + 2) == 3*x**4 + 5*x**3 - 7*x*x + 2*x + 2 for x in range(-6, 7)) and all((x*x + 3*x + 1)*(3*x*x - 4*x) + 2*x*x + 6*x + 2 == 3*x**4 + 5*x**3 - 7*x*x + 2*x + 2 for x in range(-6, 7)) and 2 + 2 == 4",
+     "opts": [
+      [
+       "No: the quotient is 3x² - 4x and the remainder is 2x² + 6x + 2",
+       "ALG-POLY-FAC-STOP"
+      ],
+      [
+       "No: the quotient is 3x² - 4x + 2 and the remainder is 4",
+       "ALG-POLY-FAC-SIGN"
+      ],
+      [
+       "Yes: the quotient is 3x² - 4x + 2 and the remainder is 0",
+       null
+      ],
+      [
+       "Yes, without dividing: the constant term 2 can be divided by 1",
+       "ALG-POLY-FAC-LOOKS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Is x³ - 3x + 1 a factor of x⁵ - 4x³ + x² + 3x + 1? Divide and decide.",
+     "hint": "After the first step -x³ + 3x + 1 is left. The next term of the quotient is -1.",
+     "check": "all((x**3 - 3*x + 1)*(x*x - 1) + 2 == x**5 - 4*x**3 + x*x + 3*x + 1 for x in range(-6, 7)) and 1 - (-1) == 2 and 1 - 1 == 0",
+     "opts": [
+      [
+       "Yes: the quotient is x² - 1 and the remainder is 0",
+       "ALG-POLY-FAC-SIGN"
+      ],
+      [
+       "Yes: the remainder 2 is only a number",
+       "ALG-POLY-FAC-REMNZ"
+      ],
+      [
+       "No: the quotient is x² and the remainder is -x³ + 3x + 1",
+       "ALG-POLY-FAC-STOP"
+      ],
+      [
+       "No: the quotient is x² - 1 and the remainder is 2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "x² - 2 divides 2x⁴ - 3x³ - 3x² + 6x - 2 exactly, and the quotient is 2x² - 3x + 1. Which of these is also a factor of 2x⁴ - 3x³ - 3x² + 6x - 2?",
+     "hint": "The quotient is a factor too. Factorise 2x² - 3x + 1.",
+     "check": "all((x*x - 2)*(2*x - 1)*(x - 1) == 2*x**4 - 3*x**3 - 3*x*x + 6*x - 2 for x in range(-6, 7)) and 2 + 3 - 3 - 6 - 2 != 0 and 2*16 - 3*8 - 3*4 + 12 - 2 != 0",
+     "opts": [
+      [
+       "x - 1",
+       null
+      ],
+      [
+       "x + 1",
+       "ALG-POLY-FAC-SIGN"
+      ],
+      [
+       "x - 2",
+       "ALG-POLY-FAC-LOOKS"
+      ],
+      [
+       "None: x² - 2 is the only factor",
+       "ALG-POLY-FAC-QUOT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For which value of k is x - 2 a factor of x³ - 3x² + x + k?",
+     "hint": "The remainder on dividing by x - 2 is p(2). It must be 0.",
+     "check": "2**3 - 3*2**2 + 2 + 2 == 0 and (-2)**3 - 3*(-2)**2 + (-2) + 22 == 0 and 8 - 12 + 2 == -2",
+     "opts": [
+      [
+       "-2",
+       "ALG-POLY-FAC-SIGN"
+      ],
+      [
+       "22",
+       "ALG-POLY-FAC-SIGN"
+      ],
+      [
+       "0",
+       "ALG-POLY-FAC-LOOKS"
+      ],
+      [
+       "2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Dividing 3x⁴ + 5x³ - 7x² + 2x + 2 by x² + 3x + 1 gives the quotient 3x² - 4x + 2 and the remainder 0. Sita says: \"3x² - 4x + 2 cannot be split into factors with whole numbers, so x² + 3x + 1 is not really a factor.\" Judge this.",
+     "hint": "What decides a factor: the quotient or the remainder?",
+     "check": "all((x*x + 3*x + 1)*(3*x*x - 4*x + 2) == 3*x**4 + 5*x**3 - 7*x*x + 2*x + 2 for x in range(-6, 7)) and (-4)**2 - 4*3*2 < 0",
+     "opts": [
+      [
+       "Sita is right: a factor must give a quotient that can be factorised",
+       "ALG-POLY-FAC-QUOT"
+      ],
+      [
+       "Sita is wrong: the remainder is 0, so x² + 3x + 1 is a factor. The quotient does not have to factorise",
+       null
+      ],
+      [
+       "Sita is right, because the division stops with 2x² + 6x + 2 left",
+       "ALG-POLY-FAC-STOP"
+      ],
+      [
+       "Sita is wrong, but only because x² + 3x + 1 has a smaller degree than the dividend",
+       "ALG-POLY-FAC-LOOKS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "t² - 3 is a factor of 2t⁴ + 3t³ - 2t² - 9t - 12. Is t² - 3 also a factor of 2t⁴ + 3t³ - 2t² - 9t - 10?",
+     "hint": "The new polynomial is the old one plus 2. What happens to the remainder?",
+     "check": "all((x*x - 3)*(2*x*x + 3*x + 4) + 2 == 2*x**4 + 3*x**3 - 2*x*x - 9*x - 10 for x in range(-6, 7)) and -10 - (-12) == 2",
+     "opts": [
+      [
+       "Yes: only the constant term changed, and that does not matter in a division",
+       "ALG-POLY-FAC-LOOKS"
+      ],
+      [
+       "Yes: the quotient 2t² + 3t + 4 is the same, so the remainder is still 0",
+       "ALG-POLY-FAC-QUOT"
+      ],
+      [
+       "No: the remainder is now 2",
+       null
+      ],
+      [
+       "No: the remainder is now -2",
+       "ALG-POLY-FAC-SIGN"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "3.7d",
+   "name": "Finding all the zeroes when some zeroes are given",
+   "seq": 21,
+   "mistakes": [
+    {
+     "code": "ALG-POLY-ALLZ-FACTOR",
+     "short": "SE",
+     "text": "Makes the wrong factor from the given zeroes: x + 1 for the zero 1, x² + 2 or x² - 4 or x - 2 for the zeroes √2 and -√2, or reads the divisor wrongly"
+    },
+    {
+     "code": "ALG-POLY-ALLZ-QZERO",
+     "short": "CON",
+     "text": "Does not find the zeroes of the quotient: stops at the quotient, or reads its coefficients as the zeroes"
+    },
+    {
+     "code": "ALG-POLY-ALLZ-MISS",
+     "short": "STEP",
+     "text": "Leaves the given zeroes out of the final list, so too few zeroes are given"
+    },
+    {
+     "code": "ALG-POLY-ALLZ-SPLIT",
+     "short": "CE",
+     "text": "Factorises the quotient wrongly or reads the zeroes from its factors wrongly (signs changed, or 2 from the factor 2x - 1)"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "1 is a zero of x³ - 3x² - x + 3. To find the other zeroes, by which polynomial do we divide x³ - 3x² - x + 3?",
+     "hint": "If a is a zero, then x - a is a factor.",
+     "check": "1 - 3 - 1 + 3 == 0",
+     "opts": [
+      [
+       "x + 1",
+       "ALG-POLY-ALLZ-FACTOR"
+      ],
+      [
+       "x - 1",
+       null
+      ],
+      [
+       "1",
+       "ALG-POLY-ALLZ-FACTOR"
+      ],
+      [
+       "x² - 2x - 3",
+       "ALG-POLY-ALLZ-QZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "x³ - 3x² - x + 3 = (x - 1)(x² - 2x - 3). What are the zeroes of the quotient x² - 2x - 3?",
+     "hint": "x² - 2x - 3 = (x + 1)(x - 3).",
+     "check": "[x for x in range(-30, 31) if x*x - 2*x - 3 == 0] == [-1, 3] and all((x - 1)*(x*x - 2*x - 3) == x**3 - 3*x*x - x + 3 for x in range(-6, 7))",
+     "opts": [
+      [
+       "1 and -3",
+       "ALG-POLY-ALLZ-SPLIT"
+      ],
+      [
+       "-2 and -3",
+       "ALG-POLY-ALLZ-QZERO"
+      ],
+      [
+       "-1 and 3",
+       null
+      ],
+      [
+       "1 and 3",
+       "ALG-POLY-ALLZ-SPLIT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "1 is a zero of x³ + 3x² - x - 3, and dividing by x - 1 gives the quotient x² + 4x + 3. What are all the zeroes of x³ + 3x² - x - 3?",
+     "hint": "x² + 4x + 3 = (x + 1)(x + 3). Do not forget the zero you started with.",
+     "check": "[x for x in range(-30, 31) if x**3 + 3*x*x - x - 3 == 0] == [-3, -1, 1] and all((x - 1)*(x*x + 4*x + 3) == x**3 + 3*x*x - x - 3 for x in range(-6, 7))",
+     "opts": [
+      [
+       "-1 and -3 only",
+       "ALG-POLY-ALLZ-MISS"
+      ],
+      [
+       "1, 1 and 3",
+       "ALG-POLY-ALLZ-SPLIT"
+      ],
+      [
+       "1, 4 and 3",
+       "ALG-POLY-ALLZ-QZERO"
+      ],
+      [
+       "1, -1 and -3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Two zeroes of a polynomial are √2 and -√2. Which polynomial must be a factor of it?",
+     "hint": "Multiply (x - √2)(x + √2).",
+     "check": "isclose(sqrt(2)*(-sqrt(2)), -2) and sqrt(2) + (-sqrt(2)) == 0",
+     "opts": [
+      [
+       "x² - 2",
+       null
+      ],
+      [
+       "x² + 2",
+       "ALG-POLY-ALLZ-FACTOR"
+      ],
+      [
+       "x² - 4",
+       "ALG-POLY-ALLZ-FACTOR"
+      ],
+      [
+       "x - 2",
+       "ALG-POLY-ALLZ-FACTOR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Two zeroes of 2x⁴ - 3x³ - 3x² + 6x - 2 are √2 and -√2. Dividing by x² - 2 gives the quotient 2x² - 3x + 1 and the remainder 0. What is done next?",
+     "hint": "The other zeroes are hidden in the quotient.",
+     "check": "all((x*x - 2)*(2*x*x - 3*x + 1) == 2*x**4 - 3*x**3 - 3*x*x + 6*x - 2 for x in range(-6, 7))",
+     "opts": [
+      [
+       "Nothing: the quotient 2x² - 3x + 1 is the answer",
+       "ALG-POLY-ALLZ-QZERO"
+      ],
+      [
+       "Take 2, -3 and 1 as the other zeroes",
+       "ALG-POLY-ALLZ-QZERO"
+      ],
+      [
+       "Find the zeroes of 2x² - 3x + 1; they are the other two zeroes",
+       null
+      ],
+      [
+       "Take 2 and -2 as the other zeroes, from x² - 2",
+       "ALG-POLY-ALLZ-FACTOR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Two zeroes of 2x⁴ - 3x³ - 3x² + 6x - 2 are √2 and -√2. Find the other two zeroes.",
+     "hint": "Divide by x² - 2. The quotient is 2x² - 3x + 1 = (2x - 1)(x - 1).",
+     "check": "all((x*x - 2)*(2*x - 1)*(x - 1) == 2*x**4 - 3*x**3 - 3*x*x + 6*x - 2 for x in range(-6, 7)) and 2*(1/2)**2 - 3*(1/2) + 1 == 0 and 2 - 3 + 1 == 0",
+     "opts": [
+      [
+       "-1/2 and -1",
+       "ALG-POLY-ALLZ-SPLIT"
+      ],
+      [
+       "1/2 and 1",
+       null
+      ],
+      [
+       "2 and 1",
+       "ALG-POLY-ALLZ-SPLIT"
+      ],
+      [
+       "-3 and 1",
+       "ALG-POLY-ALLZ-QZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Two zeroes of x⁴ - x³ - 5x² + 3x + 6 are √3 and -√3. Find the other two zeroes.",
+     "hint": "(x - √3)(x + √3) = x² - 3. Divide by it, then factorise the quotient.",
+     "check": "all((x*x - 3)*(x*x - x - 2) == x**4 - x**3 - 5*x*x + 3*x + 6 for x in range(-6, 7)) and [x for x in range(-30, 31) if x*x - x - 2 == 0] == [-1, 2]",
+     "opts": [
+      [
+       "-2 and 1",
+       "ALG-POLY-ALLZ-SPLIT"
+      ],
+      [
+       "-1 and -2",
+       "ALG-POLY-ALLZ-QZERO"
+      ],
+      [
+       "3 and -3",
+       "ALG-POLY-ALLZ-FACTOR"
+      ],
+      [
+       "2 and -1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "4 is a zero of 2x³ - 5x² - 14x + 8. Divide by x - 4 and find the other two zeroes.",
+     "hint": "The quotient is 2x² + 3x - 2 = (2x - 1)(x + 2).",
+     "check": "all((x - 4)*(2*x*x + 3*x - 2) == 2*x**3 - 5*x*x - 14*x + 8 for x in range(-6, 7)) and 2*(-2)**2 + 3*(-2) - 2 == 0 and 2*(1/2)**2 + 3*(1/2) - 2 == 0",
+     "opts": [
+      [
+       "-2 and 1/2",
+       null
+      ],
+      [
+       "2 and -1/2",
+       "ALG-POLY-ALLZ-SPLIT"
+      ],
+      [
+       "3 and -2",
+       "ALG-POLY-ALLZ-QZERO"
+      ],
+      [
+       "-2 and 2",
+       "ALG-POLY-ALLZ-SPLIT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "3x² - 5 is a factor of 3x⁴ + 6x³ - 2x² - 10x - 5, and the quotient is x² + 2x + 1. Apart from the two zeroes of 3x² - 5, what are the other two zeroes of 3x⁴ + 6x³ - 2x² - 10x - 5?",
+     "hint": "x² + 2x + 1 = (x + 1)(x + 1).",
+     "check": "all((3*x*x - 5)*(x*x + 2*x + 1) == 3*x**4 + 6*x**3 - 2*x*x - 10*x - 5 for x in range(-6, 7)) and (-1)**2 + 2*(-1) + 1 == 0",
+     "opts": [
+      [
+       "1 and 1",
+       "ALG-POLY-ALLZ-SPLIT"
+      ],
+      [
+       "2 and 1",
+       "ALG-POLY-ALLZ-QZERO"
+      ],
+      [
+       "-1 and -1 (two equal zeroes)",
+       null
+      ],
+      [
+       "5/3 and -5/3",
+       "ALG-POLY-ALLZ-FACTOR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Two zeroes of x⁴ - 6x³ - 26x² + 138x - 35 are 2 + √3 and 2 - √3. Their sum is 4 and their product is 1, so x² - 4x + 1 is a factor. Find the other two zeroes.",
+     "hint": "Divide by x² - 4x + 1. The quotient is x² - 2x - 35.",
+     "check": "all((x*x - 4*x + 1)*(x - 7)*(x + 5) == x**4 - 6*x**3 - 26*x*x + 138*x - 35 for x in range(-6, 7)) and isclose((2 + sqrt(3))*(2 - sqrt(3)), 1) and isclose((2 + sqrt(3)) + (2 - sqrt(3)), 4)",
+     "opts": [
+      [
+       "-7 and 5",
+       "ALG-POLY-ALLZ-SPLIT"
+      ],
+      [
+       "-2 and -35",
+       "ALG-POLY-ALLZ-QZERO"
+      ],
+      [
+       "4 and 1",
+       "ALG-POLY-ALLZ-FACTOR"
+      ],
+      [
+       "7 and -5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Two zeroes of 2x⁴ - 3x³ - 3x² + 6x - 2 are √2 and -√2. To find the other zeroes, a student divides the polynomial by x² + 2. Judge his method.",
+     "hint": "Multiply (x - √2)(x + √2) carefully.",
+     "check": "all((x*x + 2)*(2*x*x - 3*x - 7) + 12*x + 12 == 2*x**4 - 3*x**3 - 3*x*x + 6*x - 2 for x in range(-6, 7)) and all((x*x - 2)*(2*x*x - 3*x + 1) == 2*x**4 - 3*x**3 - 3*x*x + 6*x - 2 for x in range(-6, 7))",
+     "opts": [
+      [
+       "Right: √2 × √2 = 2, so the factor is x² + 2",
+       "ALG-POLY-ALLZ-FACTOR"
+      ],
+      [
+       "Wrong: (x - √2)(x + √2) = x² - 2. Dividing by x² + 2 leaves the remainder 12x + 12, so x² + 2 is not a factor and gives no zeroes",
+       null
+      ],
+      [
+       "Right, and the other zeroes come from his quotient 2x² - 3x - 7",
+       "ALG-POLY-ALLZ-QZERO"
+      ],
+      [
+       "Wrong: he should divide by x - 2",
+       "ALG-POLY-ALLZ-FACTOR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Two zeroes of x⁴ + x³ - 7x² - x + 6 are 1 and 2. Find the other two zeroes.",
+     "hint": "(x - 1)(x - 2) = x² - 3x + 2 is a factor. Divide by it, then factorise the quotient.",
+     "check": "[x for x in range(-30, 31) if x**4 + x**3 - 7*x*x - x + 6 == 0] == [-3, -1, 1, 2] and all((x*x - 3*x + 2)*(x*x + 4*x + 3) == x**4 + x**3 - 7*x*x - x + 6 for x in range(-6, 7))",
+     "opts": [
+      [
+       "-1 and -3",
+       null
+      ],
+      [
+       "1 and 3",
+       "ALG-POLY-ALLZ-SPLIT"
+      ],
+      [
+       "4 and 3",
+       "ALG-POLY-ALLZ-QZERO"
+      ],
+      [
+       "-1 and -2",
+       "ALG-POLY-ALLZ-FACTOR"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "3.7e",
+   "name": "Using the division algorithm backwards: finding the divisor or the dividend",
+   "seq": 22,
+   "mistakes": [
+    {
+     "code": "ALG-POLY-BACK-NOREM",
+     "short": "STEP",
+     "text": "Leaves the remainder out: takes the dividend as divisor × quotient, or divides p(x) by q(x) without first taking the remainder away"
+    },
+    {
+     "code": "ALG-POLY-BACK-REMSIGN",
+     "short": "SE",
+     "text": "Uses the remainder with the wrong sign: subtracts it where it must be added, adds it where it must be subtracted, or changes the sign of only one of its terms"
+    },
+    {
+     "code": "ALG-POLY-BACK-EXPAND",
+     "short": "CE",
+     "text": "Slip in multiplying out divisor × quotient or in the division: a term lost or a sign wrong"
+    },
+    {
+     "code": "ALG-POLY-BACK-ROLE",
+     "short": "CON",
+     "text": "Mixes up the parts: adds the divisor and the quotient, takes the remainder as the divisor, or reads the remainder straight off the dividend"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "The divisor, the quotient and the remainder are known. How is the dividend found?",
+     "hint": "This is the division algorithm read from right to left.",
+     "opts": [
+      [
+       "divisor × quotient",
+       "ALG-POLY-BACK-NOREM"
+      ],
+      [
+       "divisor × quotient - remainder",
+       "ALG-POLY-BACK-REMSIGN"
+      ],
+      [
+       "divisor + quotient + remainder",
+       "ALG-POLY-BACK-ROLE"
+      ],
+      [
+       "divisor × quotient + remainder",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The divisor is x + 2, the quotient is 2x - 1 and the remainder is 3. What is the dividend?",
+     "hint": "Work out (x + 2)(2x - 1), then add 3.",
+     "check": "all((x + 2)*(2*x - 1) + 3 == 2*x*x + 3*x + 1 for x in range(-6, 7)) and all((x + 2)*(2*x - 1) == 2*x*x + 3*x - 2 for x in range(-6, 7))",
+     "opts": [
+      [
+       "2x² + 3x + 1",
+       null
+      ],
+      [
+       "2x² + 3x - 2",
+       "ALG-POLY-BACK-NOREM"
+      ],
+      [
+       "2x² + 3x - 5",
+       "ALG-POLY-BACK-REMSIGN"
+      ],
+      [
+       "2x² + 5x + 1",
+       "ALG-POLY-BACK-EXPAND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "p(x) = g(x) × q(x) + r(x). p(x), q(x) and r(x) are known. How is g(x) found?",
+     "hint": "First p(x) - r(x) = g(x) × q(x).",
+     "opts": [
+      [
+       "Divide p(x) by q(x)",
+       "ALG-POLY-BACK-NOREM"
+      ],
+      [
+       "Divide p(x) - r(x) by q(x)",
+       null
+      ],
+      [
+       "Divide p(x) + r(x) by q(x)",
+       "ALG-POLY-BACK-REMSIGN"
+      ],
+      [
+       "Divide p(x) - q(x) by r(x)",
+       "ALG-POLY-BACK-ROLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "p(x) = x³ - 3x² + x + 2 and r(x) = -2x + 4. What is p(x) - r(x)?",
+     "hint": "Change the sign of both terms of r(x): +2x and -4.",
+     "check": "all(x**3 - 3*x*x + x + 2 - (-2*x + 4) == x**3 - 3*x*x + 3*x - 2 for x in range(-6, 7)) and all(x**3 - 3*x*x + x + 2 + (-2*x + 4) == x**3 - 3*x*x - x + 6 for x in range(-6, 7))",
+     "opts": [
+      [
+       "x³ - 3x² - x + 6",
+       "ALG-POLY-BACK-REMSIGN"
+      ],
+      [
+       "x³ - 3x² + 3x + 6",
+       "ALG-POLY-BACK-REMSIGN"
+      ],
+      [
+       "x³ - 3x² + 3x - 2",
+       null
+      ],
+      [
+       "x³ - 3x² + x + 2",
+       "ALG-POLY-BACK-NOREM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The divisor is x² - 2, the quotient is 2x² - 3x + 1 and the remainder is 0. What is the dividend?",
+     "hint": "Multiply every term of 2x² - 3x + 1 by x² and then by -2.",
+     "check": "all((x*x - 2)*(2*x*x - 3*x + 1) == 2*x**4 - 3*x**3 - 3*x*x + 6*x - 2 for x in range(-6, 7)) and all((x*x - 2) + (2*x*x - 3*x + 1) == 3*x*x - 3*x - 1 for x in range(-6, 7))",
+     "opts": [
+      [
+       "2x⁴ - 3x³ + x² - 2",
+       "ALG-POLY-BACK-EXPAND"
+      ],
+      [
+       "2x⁴ - 3x³ - 3x² - 6x - 2",
+       "ALG-POLY-BACK-EXPAND"
+      ],
+      [
+       "3x² - 3x - 1",
+       "ALG-POLY-BACK-ROLE"
+      ],
+      [
+       "2x⁴ - 3x³ - 3x² + 6x - 2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "On dividing x³ - 3x² + x + 2 by a polynomial g(x), the quotient is x - 2 and the remainder is -2x + 4. Find g(x).",
+     "hint": "Take the remainder away first: x³ - 3x² + 3x - 2. Then divide by x - 2.",
+     "check": "all((x*x - x + 1)*(x - 2) + (-2*x + 4) == x**3 - 3*x*x + x + 2 for x in range(-6, 7)) and all((x*x - x - 1)*(x - 2) == x**3 - 3*x*x + x + 2 for x in range(-6, 7)) and all((x*x - x - 3)*(x - 2) == x**3 - 3*x*x + x + 2 + (-2*x + 4) for x in range(-6, 7))",
+     "opts": [
+      [
+       "x² - x - 1",
+       "ALG-POLY-BACK-NOREM"
+      ],
+      [
+       "x² - x - 3",
+       "ALG-POLY-BACK-REMSIGN"
+      ],
+      [
+       "x² - x + 1",
+       null
+      ],
+      [
+       "x² + x + 1",
+       "ALG-POLY-BACK-EXPAND"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The divisor is x² + 2x + 1, the quotient is 3x - 5 and the remainder is 9x + 10. What is the dividend?",
+     "hint": "(x² + 2x + 1)(3x - 5) = 3x³ + x² - 7x - 5. Then add the remainder.",
+     "check": "all((x*x + 2*x + 1)*(3*x - 5) + 9*x + 10 == 3*x**3 + x*x + 2*x + 5 for x in range(-6, 7)) and all((x*x + 2*x + 1)*(3*x - 5) - (9*x + 10) == 3*x**3 + x*x - 16*x - 15 for x in range(-6, 7)) and all((x*x + 2*x + 1)*(3*x + 5) + 9*x + 10 == 3*x**3 + 11*x*x + 22*x + 15 for x in range(-6, 7))",
+     "opts": [
+      [
+       "3x³ + x² + 2x + 5",
+       null
+      ],
+      [
+       "3x³ + x² - 7x - 5",
+       "ALG-POLY-BACK-NOREM"
+      ],
+      [
+       "3x³ + x² - 16x - 15",
+       "ALG-POLY-BACK-REMSIGN"
+      ],
+      [
+       "3x³ + 11x² + 22x + 15",
+       "ALG-POLY-BACK-EXPAND"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "On dividing p(x) by x² - x + 1, the quotient is x² + x - 3 and the remainder is 8. Find p(x).",
+     "hint": "(x² - x + 1)(x² + x - 3) = x⁴ - 3x² + 4x - 3. Then add 8.",
+     "check": "all((x*x - x + 1)*(x*x + x - 3) + 8 == x**4 - 3*x*x + 4*x + 5 for x in range(-6, 7))",
+     "opts": [
+      [
+       "x⁴ - 3x² + 4x - 3",
+       "ALG-POLY-BACK-NOREM"
+      ],
+      [
+       "x⁴ - 3x² + 4x - 11",
+       "ALG-POLY-BACK-REMSIGN"
+      ],
+      [
+       "x⁴ - 4x² + 4x + 5",
+       "ALG-POLY-BACK-EXPAND"
+      ],
+      [
+       "x⁴ - 3x² + 4x + 5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A polynomial p(x) leaves the remainder 3 when it is divided by x + 2. What is the remainder when p(x) - 3 is divided by x + 2?",
+     "hint": "Write p(x) = (x + 2) × q(x) + 3 and take 3 from both sides.",
+     "check": "all(2*x*x + 3*x + 1 - 3 == (x + 2)*(2*x - 1) for x in range(-6, 7)) and 3 - 3 == 0 and 3 + 3 == 6",
+     "opts": [
+      [
+       "3: the remainder does not change",
+       "ALG-POLY-BACK-NOREM"
+      ],
+      [
+       "0, so x + 2 is a factor of p(x) - 3",
+       null
+      ],
+      [
+       "6",
+       "ALG-POLY-BACK-REMSIGN"
+      ],
+      [
+       "x + 2, the divisor itself",
+       "ALG-POLY-BACK-ROLE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "When p(x) is divided by x² - 2, the quotient is x - 3 and the remainder is 7x - 9. What is the remainder when p(x) is divided by x - 1?",
+     "hint": "First build p(x) = (x² - 2)(x - 3) + 7x - 9. Then find p(1).",
+     "check": "(1 - 2)*(1 - 3) + 7 - 9 == 0 and (1 - 2)*(1 - 3) == 2 and (1 - 2)*(1 - 3) - (7 - 9) == 4 and 7 - 9 == -2 and all((x*x - 2)*(x - 3) + 7*x - 9 == x**3 - 3*x*x + 5*x - 3 for x in range(-6, 7))",
+     "opts": [
+      [
+       "2",
+       "ALG-POLY-BACK-NOREM"
+      ],
+      [
+       "4",
+       "ALG-POLY-BACK-REMSIGN"
+      ],
+      [
+       "0",
+       null
+      ],
+      [
+       "-2",
+       "ALG-POLY-BACK-ROLE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "On dividing 3x³ + x² + 2x + 5 by g(x), the quotient is 3x - 5 and the remainder is 9x + 10. A student finds g(x) by dividing 3x³ + x² + 2x + 5 by 3x - 5. He gets x² + 2x + 4 with 25 left over, and says g(x) = x² + 2x + 4. Judge his work.",
+     "hint": "g(x) × (3x - 5) is equal to the dividend minus the remainder.",
+     "check": "all((3*x - 5)*(x*x + 2*x + 1) + 9*x + 10 == 3*x**3 + x*x + 2*x + 5 for x in range(-6, 7)) and all((3*x - 5)*(x*x + 2*x + 4) + 25 == 3*x**3 + x*x + 2*x + 5 for x in range(-6, 7))",
+     "opts": [
+      [
+       "Right: g(x) = x² + 2x + 4, and the 25 left over can be dropped",
+       "ALG-POLY-BACK-NOREM"
+      ],
+      [
+       "Wrong: he must add the remainder first and divide 3x³ + x² + 11x + 15 by 3x - 5",
+       "ALG-POLY-BACK-REMSIGN"
+      ],
+      [
+       "Wrong: g(x) = 9x + 10, because that is what was left",
+       "ALG-POLY-BACK-ROLE"
+      ],
+      [
+       "Wrong: he must take the remainder away first. (3x³ + x² - 7x - 5) ÷ (3x - 5) = x² + 2x + 1, so g(x) = x² + 2x + 1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "When x³ + 2x² + kx + 7 is divided by x² + 1, the remainder is 3x + a. Find k and a.",
+     "hint": "The quotient is x + 2. Work out the remainder with k in it, then compare it with 3x + a.",
+     "check": "all((x*x + 1)*(x + 2) + 3*x + 5 == x**3 + 2*x*x + 4*x + 7 for x in range(-6, 7)) and 4 - 1 == 3 and 7 - 2 == 5 and 2 + 1 == 3 and 7 + 2 == 9",
+     "opts": [
+      [
+       "k = 3 and a = 7",
+       "ALG-POLY-BACK-ROLE"
+      ],
+      [
+       "k = 4 and a = 5",
+       null
+      ],
+      [
+       "k = 2 and a = 9",
+       "ALG-POLY-BACK-REMSIGN"
+      ],
+      [
+       "k = 4 and a = 7",
+       "ALG-POLY-BACK-EXPAND"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
