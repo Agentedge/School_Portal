@@ -17,7 +17,7 @@ and Social Studies wait for the textbooks from the school.
 | 1 Real Numbers | D | 1.3a-1.3d | drafted (48) |
 | 1 Real Numbers | E | 1.4a, 1.4.1a-1.4.1e | drafted (72) |
 | 2 Sets | A | 2.2a-2.2e | drafted (60) |
-| 2 Sets | B | 2.3a, 2.4a, 2.4.1a-2.4.1c | to do |
+| 2 Sets | B | 2.3a, 2.4a, 2.4.1a-2.4.1c | drafted (60) |
 | 2 Sets | V | 2.5a (Venn diagrams) | blocked: every question needs a picture, and nothing draws pictures yet |
 | 2 Sets | C | 2.6.1a, 2.6.2a, 2.6.2b, 2.6.3a, 2.6a | to do |
 | 2 Sets | D | 2.7a, 2.7b, 2.8a, 2.9a, 2.9b | to do |
@@ -68,6 +68,7 @@ and Social Studies wait for the textbooks from the school.
 
 ## Run log (newest first; one line per run: date, block, questions, anything a person must look at)
 
+- 2026-12-09: Maths Ch 2 Block B (empty set, universal set, subsets), 60 questions. Blind solve by a separate agent agreed 60 of 60; three wordings it found unclear were fixed. The online copy loses every sign for the empty set, the universal set and subsets, so the questions say these in words: see the nine points for a teacher under "Block B briefs" in `briefs/class10_mathematics_ch02.md`.
 - 2026-12-09: Maths Ch 2 (Sets) topic list made (21 topics, 4 blocks to write + 1 blocked) and Block A, 60 questions. Blind solve by a separate agent agreed 60 of 60. The online copy loses almost every set symbol in this chapter: see the seven points for a teacher under "Block A briefs" in `briefs/class10_mathematics_ch02.md`. Topic 2.5a (Venn diagrams) is marked blocked because it needs pictures.
 - 2026-12-09: Maths Ch 1 Block E, 72 questions. Chapter 1 is now fully drafted (276). Blind solve by a separate agent agreed 72 of 72. The online copy loses symbols on pp. 17-27: see the six points for a teacher under "Block E briefs" in `briefs/class10_mathematics_ch01.md`.
 - 2026-12-09: Maths Ch 1 Block D, 48 questions. No independent blind solve was run on this block.
