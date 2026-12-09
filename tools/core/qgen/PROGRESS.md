@@ -25,7 +25,7 @@ and Social Studies wait for the textbooks from the school.
 | 3 Polynomials | B | 3.3a, 3.4.1a, 3.4.2a, 3.4.2b, 3.4.3a, 3.4.3b | drafted (72) |
 | 3 Polynomials | G | 3.4a (reading zeroes from a drawn graph) | blocked: every question needs a picture, and nothing draws pictures yet |
 | 3 Polynomials | C | 3.5a, 3.5b, 3.5c, 3.6a, 3.6b | drafted (60) |
-| 3 Polynomials | D | 3.7a-3.7e | to do |
+| 3 Polynomials | D | 3.7a-3.7e | drafted (60) |
 | 4 Pair of Linear Equations in Two Variables | - | topic list not made yet | to do |
 | 5 Quadratic Equations | - | topic list not made yet | to do |
 | 6 Progressions | - | topic list not made yet | to do |
@@ -72,6 +72,7 @@ and Social Studies wait for the textbooks from the school.
 
 ## Run log (newest first; one line per run: date, block, questions, anything a person must look at)
 
+- 2026-12-09: Maths Ch 3 Block D (division of polynomials: quotient and remainder, the division algorithm, checking a factor, finding all the zeroes, working backwards), 60 questions. Chapter 3 is now drafted except reading zeroes from a drawn graph (252 questions; 3.4a still waits for pictures). Blind solve by a separate agent agreed 60 of 60; one wording it found loose was fixed. The online copy prints the opening cubic of section 3.7 in two ways, loses the root signs in Example 11, Exercise 3.4 item 3 and Optional Exercise item 4, prints no answers for Exercise 3.4, and Optional Exercise item 5 looks to have lost signs (not used): see the twelve points for a teacher under "Block D briefs" in `briefs/class10_mathematics_ch03.md`.
 - 2026-12-09: Maths Ch 3 Block C (zeroes and coefficients of quadratic and cubic polynomials: sum and product, factorising and verifying, forming a polynomial), 60 questions. Blind solve by a separate agent agreed 60 of 60; six wordings it found loose were fixed. The online copy loses the Greek letters, many minus signs and root signs on pp. 65-71, and prints the third zero in Example 7 as 1/3 where it is -1/3; three book items with no real zeroes were left out: see the twelve points for a teacher under "Block C briefs" in `briefs/class10_mathematics_ch03.md`.
 - 2026-12-09: Maths Ch 3 Block B (zero of a linear polynomial, graphs and the number of zeroes of linear, quadratic and cubic polynomials, finding zeroes without a graph), 72 questions. Blind solve by a separate agent agreed 72 of 72; two questions it found to have a second defensible option and three loose wordings were fixed. Every graph in section 3.4 is a picture, so the questions use the printed tables and words; the online copy loses minus signs on pp. 54-56 and prints the zero of 2x + 1 as 1/2: see the twelve points for a teacher under "Block B briefs" in `briefs/class10_mathematics_ch03.md`.
 - 2026-12-09: Maths Ch 3 (Polynomials) topic list made (22 topics, 4 blocks to write + 1 blocked) and Block A (what a polynomial is, degree, coefficients, value, zeroes), 60 questions. Blind solve by a separate agent agreed 60 of 60; five wordings it found loose were fixed. The online copy loses the table of polynomials on p. 52, parts of Exercise 3.1 and many powers and signs: see the eleven points for a teacher under "Block A briefs" in `briefs/class10_mathematics_ch03.md`. Topic 3.4a (reading zeroes from a drawn graph) is marked blocked because it needs pictures.
