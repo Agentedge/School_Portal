@@ -29,10 +29,10 @@ The online copy prints no answers for the exercises of this chapter.
 | A | 3 | 4.1.2a | The model method: making one item equal in both purchases and comparing the bills | 12 questions drafted |
 | A | 4 | 4.1.2b | What a linear equation in two variables is: ax + by + c = 0, with a and b not both zero | 12 questions drafted |
 | A | 5 | 4.2a | Solution of a pair of linear equations: a pair of values that satisfies both equations | 12 questions drafted |
-| B | 6 | 4.2.1a | Points on the line of a linear equation: making a table of values | to write |
-| B | 7 | 4.2.1b | Two lines in a plane: intersecting, parallel or coincident, and how many solutions each gives | to write |
-| B | 8 | 4.2.1c | The words consistent, inconsistent, dependent and independent | to write |
-| B | 9 | 4.2.1d | Finding the solution from the two tables of values (the common point) and checking it | to write |
+| B | 6 | 4.2.1a | Points on the line of a linear equation: making a table of values | 12 questions drafted |
+| B | 7 | 4.2.1b | Two lines in a plane: intersecting, parallel or coincident, and how many solutions each gives | 12 questions drafted |
+| B | 8 | 4.2.1c | The words consistent, inconsistent, dependent and independent | 12 questions drafted |
+| B | 9 | 4.2.1d | Finding the solution from the two tables of values (the common point) and checking it | 12 questions drafted |
 | C | 10 | 4.2.3a | Writing both equations in the form ax + by + c = 0 and finding the ratios a1/a2, b1/b2, c1/c2 | to write |
 | C | 11 | 4.2.3b | From the ratios to the lines: intersecting, parallel or coincident | to write |
 | C | 12 | 4.2.3c | From the ratios to consistent or inconsistent and the number of solutions | to write |
@@ -54,7 +54,7 @@ The online copy prints no answers for the exercises of this chapter.
 | G | 28 | 4.4d | Speed, distance and time: train and car (Example 14, Exercise 4.3 item 2 ii) | to write |
 | G | 29 | 4.4e | Boat going upstream and downstream (Exercise 4.3 item 2 i) | to write |
 
-At 5 Easy + 4 Medium + 3 Hard, 29 topics are 348 questions. Block A (60) is drafted. Blocks B to G are still to write.
+At 5 Easy + 4 Medium + 3 Hard, 29 topics are 348 questions. Blocks A (60) and B (48) are drafted: 108 questions. Blocks C to G are still to write.
 No topic of this chapter is blocked for pictures: the book prints the tables of values beside its graphs, so the
 graph questions can be asked from the tables and in words. Drawing a graph itself cannot be tested by these questions.
 
@@ -169,3 +169,83 @@ For a teacher to confirm from the printed book:
 - Medium tests: Do This p. 83 item (i), finding k from a given solution, a student who left out the constants, counting solutions among four pairs.
 - Hard tests: finding a and b from a given solution, two different solutions of x + y = 5 and 2x + 2y = 10, finding m in two steps.
 - Named mistakes: ONEEQ, ORDER, SIGN, ONEVALUE, NOTZERO, ARITH, ONLYONE.
+
+## Block B briefs
+
+Textbook facts used (pp. 80-89): "the graph of a linear equation in two variables is a straight line; points on the
+line are solutions of the equation and points not on the line are not"; two lines in a plane can lie in three ways
+(they intersect at one point, they are parallel, they are coincident); the tables of values on pp. 81-83
+(3x + 2y = 80 with y = (80 - 3x)/2: (0, 40), (10, 25), (20, 10), (30, -5); 4x + 3y = 110 with y = (110 - 4x)/3:
+(-10, 50), (20, 10), (50, -30); x + 2y = 30: (0, 15), (2, 14), (4, 13), (6, 12); 2x + 4y = 66: (1, 16), (3, 15),
+(5, 14), (7, 13); 3x + 6y = 3900 and x + 2y = 1300: (100, 600), (200, 550), (300, 500), (400, 450) for both);
+notebooks and pens: the lines meet at (20, 10), one solution, "consistent and independent", "always a unique
+solution"; potatoes and tomatoes: parallel lines, no solution, "inconsistent"; bats and balls: the lines coincide,
+every point of the line is a solution, infinitely many solutions, the equations are equivalent, "consistent and
+dependent"; "a system with at least one solution is called consistent"; Think and Discuss p. 83 (is a dependent pair
+always consistent?); Do This p. 83 (x - 2y = 0 and 3x + 4y = 20; x + y = 2 and 2x + 2y = 4; 2x - y = 4 and
+4x - 2y = 6; x + 2y - 4 = 0 and 2x + 4y - 12 = 0); the tables and common points of Example 1 ((2, 1)), Example 2
+(same points for both equations), Example 3 (parallel), Example 4 ((4, 3): 4 bees and 3 flowers) and Example 5
+((10, 6): length 10 m, breadth 6 m); Do This p. 87 item (i) (2x + 3y = 1 and 3x - y = 7).
+
+For a teacher to confirm from the printed book:
+1. Every graph of this section is a picture. The questions use the printed tables of values and say in words how
+   the lines lie. Drawing the graph itself, choosing a scale and reading a point off a drawn graph are not tested.
+2. The online copy loses some minus signs in the formulas beside the tables of Examples 1 and 2 (for example
+   y = (3x - 4)/2). The table values were recomputed and agree with the equations.
+3. The book prints no answers to the Do This boxes. The answers used here are worked out and recomputed: p. 83
+   item 1(i) meets at (4, 2); 1(ii) is the same line; 1(iii) is parallel; item 2 is parallel; p. 87 item (i) meets
+   at (2, -1). Please compare with the class's own graphs.
+4. The tables in 4.2.1d questions 6 and 7 and the changed tables in 4.2.1b question 11 and 4.2.1d question 8 (with
+   the common point left out on purpose) are ours; every point in them is recomputed by the checker.
+5. The book does not answer its Think and Discuss on p. 83. The answer taken here is "yes": a dependent pair has
+   infinitely many solutions, so it has at least one and is consistent (4.2.1c question 6).
+6. The book uses "independent" only together with "consistent" (a unique solution), and says of potatoes and
+   tomatoes that the prices changed "independently". No question asks whether an inconsistent pair is dependent
+   or independent.
+7. "Two lines with two common points are the same line" is used in 4.2.1b questions 7 and 8 and 4.2.1c
+   question 10. The book says it only through the three cases on p. 81. It is a Class 9 fact (one line through
+   two points).
+8. Questions that look at the constants of two equations with the same left-hand multiples (4.2.1b questions 6, 9,
+   10 and 12; 4.2.1c questions 8, 11 and 12) do so by doubling one equation, not by the ratios a1/a2, b1/b2, c1/c2.
+   The ratios come in section 4.2.3 (Block C).
+9. 4.2.1a question 12 uses the word "integers" (the book's tables have negative values); 4.2.1d question 10 has a
+   crossing point that is not at whole numbers ((7/3, 8/3)), which the book mentions only on p. 91.
+10. Many questions use the same few pairs, and one can give away another: the point (20, 10) is stated in 4.2.1b
+    questions 2 and 11, 4.2.1c question 3 and 4.2.1d question 5, which gives away 4.2.1d question 8; 4.2.1d
+    question 12 states (10, 6), which gives away 4.2.1d questions 4 and 9; 4.2.1d question 11 states (4, 3), which
+    gives away 4.2.1d question 3. The quiz picker must not serve two of them in one sitting. The same pairs are
+    also used in Block A.
+11. The blind solve found two loose wordings (4.2.1a question 12 said "whole number" where a value is negative;
+    4.2.1b question 8 asked "what must be true" of something impossible). Both were reworded.
+
+### 4.2.1a Points on the line of a linear equation: making a table of values
+- Core idea: choose x, work out y from the equation; each pair (x, y) is a point of the line, and every point of the line is a solution.
+- Must know: divide by the coefficient of y at the end; take care with signs and negative answers; x is written first; the table shows only a few of the points; negative and fractional values are points of the line too.
+- Easy tests: the graph is a straight line, what "on the line" means, y at x = 10, y at x = 50, a point on x + 2y = 30.
+- Medium tests: y on 3x - 2y = 4, a row of y values for Example 1, the pattern in a table, "only four solutions".
+- Hard tests: finding the equation from two points of its table, a point carried from one line to another, judging "only even x gives an integer y".
+- Named mistakes: NODIV, SIGN, SWAPXY, ONLINE, CURVE, ARITH, NEG, ONEPT.
+
+### 4.2.1b Two lines in a plane and the number of solutions
+- Core idea: two lines meet at one point (one solution), are parallel (no solution) or are the same line (infinitely many solutions).
+- Must know: a solution of the pair is a common point; parallel and coincident are different cases; two different lines cannot share two points; a table shows only a few points, so "no common entry" proves nothing.
+- Easy tests: the three ways, one common point, parallel lines, the same line, the name for lines with no common point.
+- Medium tests: the constant gap between x + 2y = 30 and 2x + 4y = 66, three shared points, judging "two common points", y = 2x - 4 and y = 2x - 3.
+- Hard tests: Do This p. 83 item 2, judging "no point is in both tables", the lines x + 2y = 30 and 2x + 4y = c for c = 60 and c = 66.
+- Named mistakes: PARINF, TWOPTS, COINMISS, TABLEONLY, SOLPT, ALWAYSMEET.
+
+### 4.2.1c The words consistent, inconsistent, dependent and independent
+- Core idea: consistent = at least one solution; inconsistent = no solution; consistent and independent = exactly one; consistent and dependent = infinitely many.
+- Must know: a dependent pair is consistent; parallel lines are not "dependent" just because the left sides are multiples; the constants must be multiples too.
+- Easy tests: the name for no solution, for at least one solution, the three opening situations.
+- Medium tests: the Think and Discuss, Example 2, Example 3, a description that can never be true.
+- Hard tests: a pair with two different solutions, judging "dependent" for potatoes and tomatoes, the values of c that make a pair consistent.
+- Named mistakes: CONSINC, DEPINC, CONSONE, DEPIND, PARDEP.
+
+### 4.2.1d Finding the solution from the two tables and checking it
+- Core idea: the solution is the point common to both lines; read it, then check it in both equations and say what it means in the story.
+- Must know: a point of one table only is not the solution; x comes first; a point read roughly must still fit both equations exactly; the answer to the story may need one more step.
+- Easy tests: which point gives the solution, Example 1, Example 4, Example 5, how (20, 10) is checked.
+- Medium tests: Do This p. 83 item 1(i), Do This p. 87 item (i), tables with no common entry, the area of the plot.
+- Hard tests: judging a point read roughly, a third line through the crossing point, judging length and breadth given the wrong way round.
+- Named mistakes: ONETABLE, AXISPT, SWAPXY, NOCHECK, MEANING, ARITH, NOCOMMON.

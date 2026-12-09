@@ -1,0 +1,1363 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 4,
+ "chapter_name": "Pair of Linear Equations in Two Variables",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 4.2.1 Graphical method of finding solution of a pair of linear equations (pp. 80-83), with the tables of values and the common points printed with Examples 1 to 5 (pp. 84-89) and the Do This boxes on pp. 83 and 87. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "B - the graphical method in words: tables of values, how two lines can lie, consistent and inconsistent pairs, reading the solution",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "4.2.1a",
+   "name": "Points on the line of a linear equation: making a table of values",
+   "seq": 6,
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ-TABLE-NODIV",
+     "short": "STEP",
+     "text": "Forgets to divide by the coefficient of y: gives the value of 2y (or 3y, 4y) as y"
+    },
+    {
+     "code": "ALG-LINEQ-TABLE-SIGN",
+     "short": "SE",
+     "text": "Sign slip when a term is moved or a negative value comes in: uses 80 + 3x for 80 - 3x, or loses the minus of a negative answer"
+    },
+    {
+     "code": "ALG-LINEQ-TABLE-SWAPXY",
+     "short": "NOT",
+     "text": "Writes the point the wrong way round, (y, x), or puts the given value in place of the other letter"
+    },
+    {
+     "code": "ALG-LINEQ-TABLE-ONLINE",
+     "short": "CON",
+     "text": "Mixes up what the line means: thinks only the points listed in the table are solutions, or that a point on the line need not satisfy the equation"
+    },
+    {
+     "code": "ALG-LINEQ-TABLE-CURVE",
+     "short": "CON",
+     "text": "Thinks the graph of a linear equation in two variables is a single point or a bending curve, or that the equation has just one or two solutions"
+    },
+    {
+     "code": "ALG-LINEQ-TABLE-ARITH",
+     "short": "CE",
+     "text": "Slip in the working: forgets to multiply x by its coefficient, or changes y by the wrong amount"
+    },
+    {
+     "code": "ALG-LINEQ-TABLE-NEG",
+     "short": "CON",
+     "text": "Refuses a point with a negative or a fractional value as a point of the line"
+    },
+    {
+     "code": "ALG-LINEQ-TABLE-ONEPT",
+     "short": "STEP",
+     "text": "Tests only one of the given points when the equation of a table is to be found"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the graph of a linear equation in two variables?",
+     "hint": "The word 'linear' tells you.",
+     "opts": [
+      [
+       "A single point",
+       "ALG-LINEQ-TABLE-CURVE"
+      ],
+      [
+       "A straight line",
+       null
+      ],
+      [
+       "A curve that bends, like a parabola",
+       "ALG-LINEQ-TABLE-CURVE"
+      ],
+      [
+       "Only the few points listed in its table of values",
+       "ALG-LINEQ-TABLE-ONLINE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A point lies on the line of 3x + 2y = 80. What does that tell us about the point?",
+     "hint": "Every point of the line is a solution of the equation.",
+     "opts": [
+      [
+       "Its values satisfy the equation only if the point is also in the table of values",
+       "ALG-LINEQ-TABLE-ONLINE"
+      ],
+      [
+       "Its y value put for x and its x value put for y satisfy the equation",
+       "ALG-LINEQ-TABLE-SWAPXY"
+      ],
+      [
+       "It is the only solution of the equation",
+       "ALG-LINEQ-TABLE-CURVE"
+      ],
+      [
+       "Its x and y values satisfy 3x + 2y = 80",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For 3x + 2y = 80 the book uses y = (80 - 3x)/2 to fill the table. What is y when x = 10?",
+     "hint": "80 - 30 = 50. Then divide by 2.",
+     "check": "(80 - 3*10)/2 == 25 and 80 - 3*10 == 50 and (80 + 3*10)/2 == 55 and (80 - 10)/2 == 35 and 3*10 + 2*25 == 80",
+     "opts": [
+      [
+       "25",
+       null
+      ],
+      [
+       "50",
+       "ALG-LINEQ-TABLE-NODIV"
+      ],
+      [
+       "55",
+       "ALG-LINEQ-TABLE-SIGN"
+      ],
+      [
+       "35",
+       "ALG-LINEQ-TABLE-ARITH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For 4x + 3y = 110 the book uses y = (110 - 4x)/3. What is y when x = 50?",
+     "hint": "110 - 200 is a negative number.",
+     "check": "(110 - 4*50)/3 == -30 and 110 - 4*50 == -90 and (110 - 50)/3 == 20 and 4*50 + 3*(-30) == 110",
+     "opts": [
+      [
+       "30",
+       "ALG-LINEQ-TABLE-SIGN"
+      ],
+      [
+       "-90",
+       "ALG-LINEQ-TABLE-NODIV"
+      ],
+      [
+       "-30",
+       null
+      ],
+      [
+       "20",
+       "ALG-LINEQ-TABLE-ARITH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these points lies on the line x + 2y = 30?",
+     "hint": "Put the first number for x and the second for y. The left side must come to 30.",
+     "check": "4 + 2*13 == 30 and 13 + 2*4 != 30 and 4 + 2*26 != 30 and 4 + 2*17 != 30 and 30 - 4 == 26 and (30 + 4)/2 == 17",
+     "opts": [
+      [
+       "(13, 4)",
+       "ALG-LINEQ-TABLE-SWAPXY"
+      ],
+      [
+       "(4, 13)",
+       null
+      ],
+      [
+       "(4, 26)",
+       "ALG-LINEQ-TABLE-NODIV"
+      ],
+      [
+       "(4, 17)",
+       "ALG-LINEQ-TABLE-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "For the line 3x - 2y = 4, what is y when x = 4?",
+     "hint": "12 - 2y = 4, so 2y = 8.",
+     "check": "3*4 - 2*4 == 4 and 3*4 - 4 == 8 and 4 - 2*0 == 4 and 3*4 - 2*(-4) != 4",
+     "opts": [
+      [
+       "-4",
+       "ALG-LINEQ-TABLE-SIGN"
+      ],
+      [
+       "8",
+       "ALG-LINEQ-TABLE-NODIV"
+      ],
+      [
+       "0",
+       "ALG-LINEQ-TABLE-ARITH"
+      ],
+      [
+       "4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A table is made for 2x + y - 5 = 0 with x = 0, 1, 2, 3. Which row of y values is right?",
+     "hint": "y = 5 - 2x. Each time x goes up by 1, y goes down by 2.",
+     "check": "[5 - 2*x for x in range(4)] == [5, 3, 1, -1] and [5 + 2*x for x in range(4)] == [5, 7, 9, 11] and [5 - x for x in range(4)] == [5, 4, 3, 2] and [(5 - y)/2 for y in range(4)] == [2.5, 2, 1.5, 1]",
+     "opts": [
+      [
+       "5, 7, 9, 11",
+       "ALG-LINEQ-TABLE-SIGN"
+      ],
+      [
+       "5, 4, 3, 2",
+       "ALG-LINEQ-TABLE-ARITH"
+      ],
+      [
+       "5, 3, 1, -1",
+       null
+      ],
+      [
+       "2.5, 2, 1.5, 1",
+       "ALG-LINEQ-TABLE-SWAPXY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The table of x + 2y = 30 has the points (0, 15), (2, 14), (4, 13) and (6, 12). Each time x goes up by 2, what happens to y, and what is y when x = 10?",
+     "hint": "Follow the pattern in the table, then check with y = (30 - x)/2.",
+     "check": "(30 - 10)/2 == 10 and all((30 - (x + 2))/2 - (30 - x)/2 == -1 for x in range(0, 30)) and 30 - 10 == 20",
+     "opts": [
+      [
+       "y goes down by 1; y = 10",
+       null
+      ],
+      [
+       "y goes up by 1; y = 17",
+       "ALG-LINEQ-TABLE-SIGN"
+      ],
+      [
+       "y goes down by 2; y = 20",
+       "ALG-LINEQ-TABLE-NODIV"
+      ],
+      [
+       "y goes down by 1; y = 11",
+       "ALG-LINEQ-TABLE-ARITH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A student says: 'The table of 3x + 2y = 80 has only (0, 40), (10, 25), (20, 10) and (30, -5), so the equation has four solutions.' What is right?",
+     "hint": "Try x = 2, or x = 40. Do you get a y?",
+     "check": "3*2 + 2*37 == 80 and 3*40 + 2*(-20) == 80 and 3*30 + 2*(-5) == 80 and 3*0 + 2*40 == 80",
+     "opts": [
+      [
+       "The student is right: it has exactly these four solutions",
+       "ALG-LINEQ-TABLE-ONLINE"
+      ],
+      [
+       "The table shows only a few points. Every point of the line is a solution, for example (2, 37) and (40, -20)",
+       null
+      ],
+      [
+       "It has three solutions: (30, -5) does not count, because -5 is negative",
+       "ALG-LINEQ-TABLE-NEG"
+      ],
+      [
+       "It has two solutions, the two points that are needed to draw the line",
+       "ALG-LINEQ-TABLE-CURVE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The table of a linear equation has the points (0, 40) and (20, 10). Which equation is it?",
+     "hint": "Both points must fit the equation. Test both, not one.",
+     "check": "3*0 + 2*40 == 80 and 3*20 + 2*10 == 80 and 4*20 + 3*10 == 110 and 4*0 + 3*40 != 110 and 2*40 + 3*0 == 80 and 2*10 + 3*20 == 80 and 2*0 + 3*40 != 80 and 0 + 2*40 == 80 and 20 + 2*10 != 80",
+     "opts": [
+      [
+       "4x + 3y = 110",
+       "ALG-LINEQ-TABLE-ONEPT"
+      ],
+      [
+       "2x + 3y = 80",
+       "ALG-LINEQ-TABLE-SWAPXY"
+      ],
+      [
+       "3x + 2y = 80",
+       null
+      ],
+      [
+       "x + 2y = 80",
+       "ALG-LINEQ-TABLE-ONEPT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The point (a, 14) lies on the line x + 2y = 30. The point (a + 3, b) lies on the line 2x + 4y = 66. What is b?",
+     "hint": "Find a from the first line. Then x = a + 3 goes into the second equation.",
+     "check": "2 + 2*14 == 30 and 2*5 + 4*14 == 66 and 66 - 2*5 == 56 and (66 + 2*5)/4 == 19 and 14 + 2*8 == 30 and 2*11 + 4*11 == 66",
+     "opts": [
+      [
+       "56",
+       "ALG-LINEQ-TABLE-NODIV"
+      ],
+      [
+       "19",
+       "ALG-LINEQ-TABLE-SIGN"
+      ],
+      [
+       "11",
+       "ALG-LINEQ-TABLE-SWAPXY"
+      ],
+      [
+       "14",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "To draw the line 3x - 2y = 4, a student wants points whose values are integers. She says: 'Only even values of x give an integer for y.' Judge.",
+     "hint": "y = (3x - 4)/2. When is 3x - 4 an even number?",
+     "check": "all(((3*x - 4) % 2 == 0) == (x % 2 == 0) for x in range(-10, 11)) and [(3*x - 4)/2 for x in (0, 2, 4)] == [-2, 1, 4] and (3*1 - 4)/2 == -0.5 and 3*1 - 2*(-0.5) == 4",
+     "opts": [
+      [
+       "She is right: 3x - 4 is even only when x is even; x = 0, 2, 4 give y = -2, 1, 4",
+       null
+      ],
+      [
+       "She is right, and so a point with odd x, such as (1, -0.5), is not on the line",
+       "ALG-LINEQ-TABLE-NEG"
+      ],
+      [
+       "She is wrong: x = 1 gives y = -1, an integer",
+       "ALG-LINEQ-TABLE-ARITH"
+      ],
+      [
+       "She is wrong: every integer x gives an integer y, because 3x - 4 is always an integer",
+       "ALG-LINEQ-TABLE-NODIV"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.2.1b",
+   "name": "Two lines in a plane: intersecting, parallel or coincident, and how many solutions each gives",
+   "seq": 7,
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ-LINES-PARINF",
+     "short": "CON",
+     "text": "Mixes up parallel and coincident lines: gives parallel lines infinitely many solutions, or coincident lines none"
+    },
+    {
+     "code": "ALG-LINEQ-LINES-TWOPTS",
+     "short": "CON",
+     "text": "Thinks two different straight lines can meet at two points, or counts x and y as two solutions"
+    },
+    {
+     "code": "ALG-LINEQ-LINES-COINMISS",
+     "short": "CON",
+     "text": "Forgets the coincident case, or says 'only one line, so one solution'"
+    },
+    {
+     "code": "ALG-LINEQ-LINES-TABLEONLY",
+     "short": "CON",
+     "text": "Judges from the few entries of the tables instead of the whole lines: counts the listed common points, or compares the rows side by side"
+    },
+    {
+     "code": "ALG-LINEQ-LINES-SOLPT",
+     "short": "CON",
+     "text": "Does not link the common point with the solution: takes points of one line, or all points of both lines, as solutions of the pair"
+    },
+    {
+     "code": "ALG-LINEQ-LINES-ALWAYSMEET",
+     "short": "CON",
+     "text": "Thinks two lines always meet at exactly one point, forgetting parallel lines and coincident lines"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In how many ways can two lines in a plane lie with respect to each other?",
+     "hint": "Think of how many points they can share: one, none, or all.",
+     "opts": [
+      [
+       "Two: they meet at one point, or they are parallel",
+       "ALG-LINEQ-LINES-COINMISS"
+      ],
+      [
+       "Four: the three ways of the book, and meeting at two points",
+       "ALG-LINEQ-LINES-TWOPTS"
+      ],
+      [
+       "Three: they meet at one point, they are parallel, or they are the same line",
+       null
+      ],
+      [
+       "One: two lines always meet at one point",
+       "ALG-LINEQ-LINES-ALWAYSMEET"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The lines of 3x + 2y = 80 and 4x + 3y = 110 meet at one point, (20, 10). How many solutions does the pair of equations have?",
+     "hint": "A solution of the pair is a point that lies on both lines.",
+     "opts": [
+      [
+       "One: x = 20, y = 10",
+       null
+      ],
+      [
+       "Two: x = 20 is one solution and y = 10 is the other",
+       "ALG-LINEQ-LINES-TWOPTS"
+      ],
+      [
+       "Infinitely many: every point on either line",
+       "ALG-LINEQ-LINES-SOLPT"
+      ],
+      [
+       "As many as there are points in the two tables",
+       "ALG-LINEQ-LINES-TABLEONLY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The lines of x + 2y = 30 and 2x + 4y = 66 are parallel. So the pair of equations has",
+     "hint": "Parallel lines have no common point.",
+     "opts": [
+      [
+       "infinitely many solutions",
+       "ALG-LINEQ-LINES-PARINF"
+      ],
+      [
+       "one solution, somewhere off the graph paper",
+       "ALG-LINEQ-LINES-ALWAYSMEET"
+      ],
+      [
+       "two solutions",
+       "ALG-LINEQ-LINES-TWOPTS"
+      ],
+      [
+       "no solution",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "3x + 6y = 3900 and x + 2y = 1300 give the same line. So the pair of equations has",
+     "hint": "Every point of that line lies on 'both' lines.",
+     "opts": [
+      [
+       "no solution",
+       "ALG-LINEQ-LINES-PARINF"
+      ],
+      [
+       "infinitely many solutions",
+       null
+      ],
+      [
+       "one solution, because there is only one line",
+       "ALG-LINEQ-LINES-COINMISS"
+      ],
+      [
+       "four solutions, the four points in the table",
+       "ALG-LINEQ-LINES-TABLEONLY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Two lines in a plane have no point in common. What are they called?",
+     "hint": "Railway tracks are like this.",
+     "opts": [
+      [
+       "Parallel lines",
+       null
+      ],
+      [
+       "Coincident lines",
+       "ALG-LINEQ-LINES-PARINF"
+      ],
+      [
+       "Intersecting lines",
+       "ALG-LINEQ-LINES-ALWAYSMEET"
+      ],
+      [
+       "Coincident or parallel lines: the two words mean the same",
+       "ALG-LINEQ-LINES-PARINF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "For x + 2y = 30, y = (30 - x)/2. For 2x + 4y = 66, y = (66 - 2x)/4. For the same x, how far is the y of the second line from the y of the first, and what does that show?",
+     "hint": "Try x = 0 and x = 2 in both. Is the gap the same each time?",
+     "check": "all((66 - 2*x)/4 - (30 - x)/2 == 1.5 for x in range(-30, 31))",
+     "opts": [
+      [
+       "The gap becomes 0 for some x, so the lines meet once",
+       "ALG-LINEQ-LINES-ALWAYSMEET"
+      ],
+      [
+       "Always 0, so they are the same line",
+       "ALG-LINEQ-LINES-PARINF"
+      ],
+      [
+       "Always 1.5 more, so the lines never meet",
+       null
+      ],
+      [
+       "1 more, as the table rows 15 and 16, 14 and 15 show",
+       "ALG-LINEQ-LINES-TABLEONLY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The points (0, 2), (1, 1) and (2, 0) lie on the line x + y = 2. Do they lie on the line 2x + 2y = 4, and what follows?",
+     "hint": "Put each point into 2x + 2y = 4. Two lines that share more than one point are the same line.",
+     "check": "all(2*x + 2*y == 4 for x, y in [(0, 2), (1, 1), (2, 0)]) and all((x + y == 2) == (2*x + 2*y == 4) for x in range(-9, 10) for y in range(-9, 10))",
+     "opts": [
+      [
+       "All three do, so the pair has exactly three solutions",
+       "ALG-LINEQ-LINES-TABLEONLY"
+      ],
+      [
+       "All three do. The two equations give the same line, so the pair has infinitely many solutions",
+       null
+      ],
+      [
+       "None of them does, so the lines are parallel",
+       "ALG-LINEQ-LINES-PARINF"
+      ],
+      [
+       "Only (1, 1) does, so the lines meet at (1, 1)",
+       "ALG-LINEQ-LINES-ALWAYSMEET"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Someone says: 'These two different straight lines have exactly two points in common.' Judge.",
+     "hint": "How many straight lines can be drawn through two given points?",
+     "check": "all((not (a*0 + b*2 == c and a*2 + b*0 == c)) or (a == b and c == 2*a) for a in range(-6, 7) for b in range(-6, 7) for c in range(-14, 15))",
+     "opts": [
+      [
+       "That can happen, and then the pair of equations has exactly two solutions",
+       "ALG-LINEQ-LINES-TWOPTS"
+      ],
+      [
+       "That can happen when the lines are parallel",
+       "ALG-LINEQ-LINES-PARINF"
+      ],
+      [
+       "That always happens: any two lines meet at two points",
+       "ALG-LINEQ-LINES-ALWAYSMEET"
+      ],
+      [
+       "That cannot happen: lines with two common points are one and the same line",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "2x - y = 4 gives y = 2x - 4, and 4x - 2y = 6 gives y = 2x - 3. What does this tell about the two lines?",
+     "hint": "For the same x, compare the two values of y.",
+     "check": "all((4*x - 6)/2 - (2*x - 4) == 1 for x in range(-20, 21)) and all(not (2*x - y == 4 and 4*x - 2*y == 6) for x in range(-20, 21) for y in range(-50, 51))",
+     "opts": [
+      [
+       "For every x the second y is 1 more, so the lines are parallel and there is no solution",
+       null
+      ],
+      [
+       "They are the same line, so there are infinitely many solutions",
+       "ALG-LINEQ-LINES-PARINF"
+      ],
+      [
+       "They meet at the one point where 2x - 4 = 2x - 3",
+       "ALG-LINEQ-LINES-ALWAYSMEET"
+      ],
+      [
+       "Nothing can be said until both tables list a common point",
+       "ALG-LINEQ-LINES-TABLEONLY"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For x + 2y - 4 = 0 and 2x + 4y - 12 = 0: two times the first equation is 2x + 4y - 8 = 0. How do the two lines lie, and how many solutions does the pair have?",
+     "hint": "Can 2x + 4y be 8 and 12 at the same point?",
+     "check": "all(not (x + 2*y - 4 == 0 and 2*x + 4*y - 12 == 0) for x in range(-30, 31) for y in range(-30, 31)) and 4 + 2*0 - 4 == 0 and 2*4 + 4*0 - 12 != 0",
+     "opts": [
+      [
+       "They coincide, because the second is two times the first; infinitely many solutions",
+       "ALG-LINEQ-LINES-PARINF"
+      ],
+      [
+       "They are parallel; the pair has no solution",
+       null
+      ],
+      [
+       "They meet at one point; one solution",
+       "ALG-LINEQ-LINES-ALWAYSMEET"
+      ],
+      [
+       "They meet at (4, 0), which is on the first line; one solution",
+       "ALG-LINEQ-LINES-SOLPT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A student makes these tables. 3x + 2y = 80: (0, 40), (10, 25), (30, -5). 4x + 3y = 110: (-10, 50), (5, 30), (50, -30). She says: 'No point is in both tables, so the lines are parallel and there is no solution.' Judge.",
+     "hint": "A table lists only a few points of a line. Test (20, 10) in both equations.",
+     "check": "3*20 + 2*10 == 80 and 4*20 + 3*10 == 110 and 4*5 + 3*30 == 110 and 4*(-10) + 3*50 == 110 and 4*50 + 3*(-30) == 110 and 3*10 + 2*25 == 80 and 3*30 + 2*(-5) == 80",
+     "opts": [
+      [
+       "She is right: no common point in the tables means parallel lines",
+       "ALG-LINEQ-LINES-TABLEONLY"
+      ],
+      [
+       "She is wrong: no common entry means the lines coincide",
+       "ALG-LINEQ-LINES-PARINF"
+      ],
+      [
+       "She is wrong: the tables show only a few points. The lines meet at (20, 10), which fits both equations",
+       null
+      ],
+      [
+       "She is wrong: the lines meet at two points, (0, 40) and (-10, 50)",
+       "ALG-LINEQ-LINES-TWOPTS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Take the lines x + 2y = 30 and 2x + 4y = c. How do they lie when c = 60, and when c = 66?",
+     "hint": "Two times the first equation is 2x + 4y = 60.",
+     "check": "all((2*x + 4*y == 60) == (x + 2*y == 30) for x in range(-10, 41) for y in range(-10, 31)) and all(not (x + 2*y == 30 and 2*x + 4*y == 66) for x in range(-10, 41) for y in range(-10, 31))",
+     "opts": [
+      [
+       "c = 60: parallel lines. c = 66: the same line",
+       "ALG-LINEQ-LINES-PARINF"
+      ],
+      [
+       "In both cases they meet at exactly one point",
+       "ALG-LINEQ-LINES-ALWAYSMEET"
+      ],
+      [
+       "c = 60: one solution, because there is really only one line. c = 66: no solution",
+       "ALG-LINEQ-LINES-COINMISS"
+      ],
+      [
+       "c = 60: the same line, infinitely many solutions. c = 66: parallel lines, no solution",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.2.1c",
+   "name": "The words consistent, inconsistent, dependent and independent",
+   "seq": 8,
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ-WORDS-CONSINC",
+     "short": "CON",
+     "text": "Swaps consistent and inconsistent: calls a pair with no solution consistent, or a pair with a solution inconsistent"
+    },
+    {
+     "code": "ALG-LINEQ-WORDS-DEPINC",
+     "short": "CON",
+     "text": "Takes 'dependent' to mean inconsistent: thinks a dependent pair has no solution"
+    },
+    {
+     "code": "ALG-LINEQ-WORDS-CONSONE",
+     "short": "CON",
+     "text": "Thinks 'consistent' means exactly one solution, so a pair with infinitely many solutions is not consistent"
+    },
+    {
+     "code": "ALG-LINEQ-WORDS-DEPIND",
+     "short": "CON",
+     "text": "Swaps dependent and independent: calls a pair with a unique solution dependent, or a pair with infinitely many solutions independent"
+    },
+    {
+     "code": "ALG-LINEQ-WORDS-PARDEP",
+     "short": "CON",
+     "text": "Calls parallel lines 'dependent' because the left sides are multiples of each other, without looking at the constants"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "A pair of linear equations that has no solution is called",
+     "hint": "The two equations do not agree with each other.",
+     "opts": [
+      [
+       "consistent",
+       "ALG-LINEQ-WORDS-CONSINC"
+      ],
+      [
+       "inconsistent",
+       null
+      ],
+      [
+       "dependent",
+       "ALG-LINEQ-WORDS-DEPINC"
+      ],
+      [
+       "consistent and dependent",
+       "ALG-LINEQ-WORDS-PARDEP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "A pair of linear equations that has at least one solution is called",
+     "hint": "One solution or many: the word is the same.",
+     "opts": [
+      [
+       "inconsistent",
+       "ALG-LINEQ-WORDS-CONSINC"
+      ],
+      [
+       "consistent only when the solution is exactly one; otherwise it has no name",
+       "ALG-LINEQ-WORDS-CONSONE"
+      ],
+      [
+       "dependent, whatever the number of solutions",
+       "ALG-LINEQ-WORDS-DEPIND"
+      ],
+      [
+       "consistent",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "3x + 2y = 80 and 4x + 3y = 110 have exactly one solution, (20, 10). What is this pair called?",
+     "hint": "It has a solution, and only one.",
+     "opts": [
+      [
+       "Consistent and independent",
+       null
+      ],
+      [
+       "Consistent and dependent",
+       "ALG-LINEQ-WORDS-DEPIND"
+      ],
+      [
+       "Inconsistent",
+       "ALG-LINEQ-WORDS-CONSINC"
+      ],
+      [
+       "Dependent, and so not consistent",
+       "ALG-LINEQ-WORDS-DEPINC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "3x + 6y = 3900 and x + 2y = 1300 have infinitely many solutions. What is this pair called?",
+     "hint": "It has solutions, and the two equations say the same thing.",
+     "opts": [
+      [
+       "Consistent and independent",
+       "ALG-LINEQ-WORDS-DEPIND"
+      ],
+      [
+       "Inconsistent",
+       "ALG-LINEQ-WORDS-DEPINC"
+      ],
+      [
+       "Consistent and dependent",
+       null
+      ],
+      [
+       "Not consistent, because a consistent pair has only one solution",
+       "ALG-LINEQ-WORDS-CONSONE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The lines of x + 2y = 30 and 2x + 4y = 66 are parallel. What is this pair of equations called?",
+     "hint": "Parallel lines: how many common points?",
+     "opts": [
+      [
+       "Consistent and dependent",
+       "ALG-LINEQ-WORDS-PARDEP"
+      ],
+      [
+       "Inconsistent",
+       null
+      ],
+      [
+       "Consistent",
+       "ALG-LINEQ-WORDS-CONSINC"
+      ],
+      [
+       "Independent, so it has a unique solution",
+       "ALG-LINEQ-WORDS-DEPIND"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Is a dependent pair of linear equations always consistent?",
+     "hint": "How many solutions does a dependent pair have? Is that 'at least one'?",
+     "opts": [
+      [
+       "No: dependent means there is no solution",
+       "ALG-LINEQ-WORDS-DEPINC"
+      ],
+      [
+       "No: consistent means exactly one solution",
+       "ALG-LINEQ-WORDS-CONSONE"
+      ],
+      [
+       "Yes, because a dependent pair has exactly one solution",
+       "ALG-LINEQ-WORDS-DEPIND"
+      ],
+      [
+       "Yes: a dependent pair has infinitely many solutions, so it has at least one",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The tables of 3x + 4y = 2 and 6x + 8y = 4 both give the points (0, 1/2), (2, -1), (4, -2.5) and (6, -4). What is this pair called?",
+     "hint": "The second equation is two times the first, constant and all.",
+     "check": "all((6*x + 8*y == 4) == (3*x + 4*y == 2) for x in range(-8, 9) for y in [k/2 for k in range(-16, 17)]) and all(3*x + 4*y == 2 for x, y in [(0, 0.5), (2, -1), (4, -2.5), (6, -4)])",
+     "opts": [
+      [
+       "Consistent and dependent",
+       null
+      ],
+      [
+       "Consistent and independent, with four solutions",
+       "ALG-LINEQ-WORDS-DEPIND"
+      ],
+      [
+       "Inconsistent",
+       "ALG-LINEQ-WORDS-DEPINC"
+      ],
+      [
+       "Not consistent, because it has more than one solution",
+       "ALG-LINEQ-WORDS-CONSONE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "For 2x - 3y = 5 and 4x - 6y = 15: two times the first equation is 4x - 6y = 10. What is this pair called?",
+     "hint": "Can 4x - 6y be 10 and 15 for the same x and y?",
+     "check": "all(not (2*x - 3*y == 5 and 4*x - 6*y == 15) for x in range(-40, 41) for y in range(-40, 41)) and 2*5 == 10 and 10 != 15",
+     "opts": [
+      [
+       "Consistent and dependent, because the left sides are multiples",
+       "ALG-LINEQ-WORDS-PARDEP"
+      ],
+      [
+       "Consistent and independent",
+       "ALG-LINEQ-WORDS-CONSINC"
+      ],
+      [
+       "Inconsistent",
+       null
+      ],
+      [
+       "Independent, so it has a unique solution",
+       "ALG-LINEQ-WORDS-DEPIND"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which of these can NEVER be true of a pair of linear equations?",
+     "hint": "Go through the three pictures: meeting lines, parallel lines, the same line.",
+     "check": "all(not (x + 2*y == 30 and 2*x + 4*y == 66) for x in range(-40, 41) for y in range(-40, 41)) and 3*20 + 2*10 == 80 and 4*20 + 3*10 == 110 and all((3*x + 6*y == 3900) == (x + 2*y == 1300) for x in range(0, 500, 50) for y in range(0, 700, 25))",
+     "opts": [
+      [
+       "It is consistent and dependent",
+       "ALG-LINEQ-WORDS-CONSONE"
+      ],
+      [
+       "Its lines are parallel and it is consistent",
+       null
+      ],
+      [
+       "It is consistent and independent",
+       "ALG-LINEQ-WORDS-DEPIND"
+      ],
+      [
+       "Its lines are parallel and it is inconsistent",
+       "ALG-LINEQ-WORDS-CONSINC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A pair of linear equations is known to have two different solutions. Which description fits it?",
+     "hint": "Two common points: what does that make the two lines?",
+     "check": "all((not (a*0 + b*15 == c and a*2 + b*14 == c)) or (b == 2*a and c == 30*a) for a in range(-6, 7) for b in range(-13, 14) for c in range(-200, 201))",
+     "opts": [
+      [
+       "Consistent and independent, with exactly two solutions",
+       "ALG-LINEQ-WORDS-DEPIND"
+      ],
+      [
+       "Inconsistent, because two solutions do not agree",
+       "ALG-LINEQ-WORDS-CONSINC"
+      ],
+      [
+       "Not consistent, because a consistent pair has only one solution",
+       "ALG-LINEQ-WORDS-CONSONE"
+      ],
+      [
+       "Consistent and dependent: the lines are the same, so there are infinitely many solutions",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For x + 2y = 30 and 2x + 4y = 66 a student says: 'The left side of the second is two times the left side of the first, so the equations depend on each other. The pair is consistent and dependent.' Judge.",
+     "hint": "Multiply the whole first equation by 2, the 30 too.",
+     "check": "2*30 == 60 and 60 != 66 and all(not (x + 2*y == 30 and 2*x + 4*y == 66) for x in range(-40, 41) for y in range(-40, 41))",
+     "opts": [
+      [
+       "Wrong: two times the first is 2x + 4y = 60, not 66. No values fit both, so the pair is inconsistent",
+       null
+      ],
+      [
+       "Right: the pair is consistent and dependent",
+       "ALG-LINEQ-WORDS-PARDEP"
+      ],
+      [
+       "Wrong: the pair is consistent and independent",
+       "ALG-LINEQ-WORDS-CONSINC"
+      ],
+      [
+       "Half right: it is dependent, and a dependent pair has no solution",
+       "ALG-LINEQ-WORDS-DEPINC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Take the pair x + 2y = 30 and 2x + 4y = c. For which values of c is the pair consistent?",
+     "hint": "The left sides give lines with the same direction. When do such lines have a common point?",
+     "check": "all((2*x + 4*y == 60) == (x + 2*y == 30) for x in range(-10, 41) for y in range(-10, 31)) and all(not (x + 2*y == 30 and 2*x + 4*y == c) for c in (59, 61, 66) for x in range(-10, 41) for y in range(-10, 31))",
+     "opts": [
+      [
+       "For every value of c except 60",
+       "ALG-LINEQ-WORDS-CONSINC"
+      ],
+      [
+       "For every value of c, because the left sides are multiples",
+       "ALG-LINEQ-WORDS-PARDEP"
+      ],
+      [
+       "Only for c = 60, and then it is dependent",
+       null
+      ],
+      [
+       "For no value of c, because it can never have exactly one solution",
+       "ALG-LINEQ-WORDS-CONSONE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.2.1d",
+   "name": "Finding the solution from the two tables of values (the common point) and checking it",
+   "seq": 9,
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ-GRAPH-ONETABLE",
+     "short": "CON",
+     "text": "Takes a point of one line only (a point from one table) as the solution, or tests one condition only"
+    },
+    {
+     "code": "ALG-LINEQ-GRAPH-AXISPT",
+     "short": "CON",
+     "text": "Takes the point where a line cuts an axis (x = 0 or y = 0) as the solution"
+    },
+    {
+     "code": "ALG-LINEQ-GRAPH-SWAPXY",
+     "short": "NOT",
+     "text": "Reads the common point the wrong way round: gives (y, x), or gives the x value for the thing y stands for"
+    },
+    {
+     "code": "ALG-LINEQ-GRAPH-NOCHECK",
+     "short": "STEP",
+     "text": "Does not check the point in both equations, or accepts a point read off roughly from the graph"
+    },
+    {
+     "code": "ALG-LINEQ-GRAPH-MEANING",
+     "short": "CON",
+     "text": "Reads the answer of the word problem wrongly from the point: adds the two values or gives another quantity"
+    },
+    {
+     "code": "ALG-LINEQ-GRAPH-ARITH",
+     "short": "CE",
+     "text": "Slip in working out a value: loses a minus sign, forgets to multiply or forgets to divide"
+    },
+    {
+     "code": "ALG-LINEQ-GRAPH-NOCOMMON",
+     "short": "CON",
+     "text": "Says there is no solution because the two tables list no common point; a table shows only a few points of a line"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In the graphical method, which point gives the solution of a pair of linear equations?",
+     "hint": "The solution has to fit both equations.",
+     "opts": [
+      [
+       "The point where the first line cuts the x-axis",
+       "ALG-LINEQ-GRAPH-AXISPT"
+      ],
+      [
+       "Any point on either of the lines",
+       "ALG-LINEQ-GRAPH-ONETABLE"
+      ],
+      [
+       "The point that lies on both lines",
+       null
+      ],
+      [
+       "Any point close to where the lines seem to cross",
+       "ALG-LINEQ-GRAPH-NOCHECK"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Table for 2x + y = 5: (0, 5), (1, 3), (2, 1), (3, -1), (4, -3). Table for 3x - 2y = 4: (0, -2), (2, 1), (4, 4). What is the solution of the pair?",
+     "hint": "Look for the point that is in both tables.",
+     "check": "2*2 + 1 == 5 and 3*2 - 2*1 == 4 and 2*1 + 2 != 5 and 2*0 + 5 == 5 and 3*0 - 2*5 != 4 and 3*4 - 2*4 == 4 and 2*4 + 4 != 5",
+     "opts": [
+      [
+       "x = 2, y = 1",
+       null
+      ],
+      [
+       "x = 1, y = 2",
+       "ALG-LINEQ-GRAPH-SWAPXY"
+      ],
+      [
+       "x = 0, y = 5",
+       "ALG-LINEQ-GRAPH-AXISPT"
+      ],
+      [
+       "x = 4, y = 4",
+       "ALG-LINEQ-GRAPH-ONETABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "x is the number of bees and y the number of flowers. Table for x - y - 1 = 0: (0, -1), (1, 0), (2, 1), (3, 2), (4, 3). Table for x - 2y + 2 = 0: (0, 1), (2, 2), (4, 3), (6, 4). How many bees and how many flowers are there?",
+     "hint": "Find the point common to both tables. The first number is x.",
+     "check": "4 - 3 - 1 == 0 and 4 - 2*3 + 2 == 0 and 2 - 2*2 + 2 == 0 and 2 - 2 - 1 != 0 and 1 - 0 - 1 == 0 and 1 - 2*0 + 2 != 0 and 3 - 4 - 1 != 0",
+     "opts": [
+      [
+       "3 bees and 4 flowers",
+       "ALG-LINEQ-GRAPH-SWAPXY"
+      ],
+      [
+       "2 bees and 2 flowers",
+       "ALG-LINEQ-GRAPH-ONETABLE"
+      ],
+      [
+       "1 bee and 0 flowers",
+       "ALG-LINEQ-GRAPH-AXISPT"
+      ],
+      [
+       "4 bees and 3 flowers",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "l is the length and b the breadth of a plot, in metres, and points are written (l, b). Table for l + b - 16 = 0: (6, 10), (8, 8), (10, 6), (12, 4), (14, 2). Table for l - 2b + 2 = 0: (6, 4), (8, 5), (10, 6), (12, 7), (14, 8). What are the length and the breadth of the plot?",
+     "hint": "Which point is in both tables? The first number is the length.",
+     "check": "10 + 6 - 16 == 0 and 10 - 2*6 + 2 == 0 and 6 - 2*10 + 2 != 0 and 8 + 8 - 16 == 0 and 8 - 2*8 + 2 != 0 and 12 - 2*7 + 2 == 0 and 12 + 7 - 16 != 0",
+     "opts": [
+      [
+       "Length 6 m and breadth 10 m",
+       "ALG-LINEQ-GRAPH-SWAPXY"
+      ],
+      [
+       "Length 10 m and breadth 6 m",
+       null
+      ],
+      [
+       "Length 8 m and breadth 8 m",
+       "ALG-LINEQ-GRAPH-ONETABLE"
+      ],
+      [
+       "Length 12 m and breadth 7 m",
+       "ALG-LINEQ-GRAPH-ONETABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The point (20, 10) is read from the graph of 3x + 2y = 80 and 4x + 3y = 110. How is it checked?",
+     "hint": "A solution of the pair must fit both equations.",
+     "check": "3*20 + 2*10 == 80 and 4*20 + 3*10 == 110 and 3*10 + 2*20 != 80",
+     "opts": [
+      [
+       "Put x = 20 and y = 10 into the first equation only",
+       "ALG-LINEQ-GRAPH-NOCHECK"
+      ],
+      [
+       "Put x = 10 and y = 20 into both equations",
+       "ALG-LINEQ-GRAPH-SWAPXY"
+      ],
+      [
+       "Put x = 20 and y = 10 into both equations: 60 + 20 = 80 and 80 + 30 = 110",
+       null
+      ],
+      [
+       "See that (20, 10) is in the table of the first equation",
+       "ALG-LINEQ-GRAPH-ONETABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Table for x - 2y = 0: (0, 0), (2, 1), (4, 2), (6, 3). Table for 3x + 4y = 20: (0, 5), (4, 2), (8, -1). What is the solution of the pair?",
+     "hint": "Which point is in both tables? Check it in both equations.",
+     "check": "4 - 2*2 == 0 and 3*4 + 4*2 == 20 and 3*0 + 4*5 == 20 and 3*8 + 4*(-1) == 20 and 6 - 2*3 == 0 and 2 - 2*1 == 0 and 3*0 + 4*0 != 20 and 8 - 2*(-1) != 0",
+     "opts": [
+      [
+       "x = 2, y = 4",
+       "ALG-LINEQ-GRAPH-SWAPXY"
+      ],
+      [
+       "x = 4, y = 2",
+       null
+      ],
+      [
+       "x = 0, y = 0",
+       "ALG-LINEQ-GRAPH-AXISPT"
+      ],
+      [
+       "x = 8, y = -1",
+       "ALG-LINEQ-GRAPH-ONETABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Table for 2x + 3y = 1: (-1, 1), (2, -1), (5, -3). Table for 3x - y = 7: (0, -7), (2, -1), (3, 2). What is the solution of the pair?",
+     "hint": "Take care with the minus signs when you read the common point.",
+     "check": "2*(-1) + 3*1 == 1 and 2*2 + 3*(-1) == 1 and 2*5 + 3*(-3) == 1 and 3*0 - (-7) == 7 and 3*2 - (-1) == 7 and 3*3 - 2 == 7 and 2*2 + 3*1 != 1 and 2*0 + 3*(-7) != 1",
+     "opts": [
+      [
+       "x = -1, y = 2",
+       "ALG-LINEQ-GRAPH-SWAPXY"
+      ],
+      [
+       "x = 2, y = 1",
+       "ALG-LINEQ-GRAPH-ARITH"
+      ],
+      [
+       "x = 0, y = -7",
+       "ALG-LINEQ-GRAPH-AXISPT"
+      ],
+      [
+       "x = 2, y = -1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Table for 3x + 2y = 80: (0, 40), (10, 25), (30, -5). Table for 4x + 3y = 110: (-10, 50), (5, 30), (50, -30). No point is in both tables. When the lines are drawn they cross where x = 20. What is the solution?",
+     "hint": "Put x = 20 into either equation and find y.",
+     "check": "(80 - 3*20)/2 == 10 and (110 - 4*20)/3 == 10 and (80 - 20)/2 == 30 and 3*10 + 2*20 != 80",
+     "opts": [
+      [
+       "x = 20, y = 10",
+       null
+      ],
+      [
+       "There is no solution, because the tables have no common point",
+       "ALG-LINEQ-GRAPH-NOCOMMON"
+      ],
+      [
+       "x = 10, y = 20",
+       "ALG-LINEQ-GRAPH-SWAPXY"
+      ],
+      [
+       "x = 20, y = 30",
+       "ALG-LINEQ-GRAPH-ARITH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "l is the length and b the breadth of a plot, in metres, and points are written (l, b). Table for l + b - 16 = 0: (6, 10), (8, 8), (10, 6), (12, 4), (14, 2). Table for l - 2b + 2 = 0: (6, 4), (8, 5), (10, 6), (12, 7), (14, 8). What is the area of the plot?",
+     "hint": "First find the common point. Area = length × breadth.",
+     "check": "10 + 6 - 16 == 0 and 10 - 2*6 + 2 == 0 and 10*6 == 60 and 10 + 6 == 16 and 8*8 == 64 and 2*(10 + 6) == 32",
+     "opts": [
+      [
+       "16 square metres",
+       "ALG-LINEQ-GRAPH-MEANING"
+      ],
+      [
+       "64 square metres",
+       "ALG-LINEQ-GRAPH-ONETABLE"
+      ],
+      [
+       "60 square metres",
+       null
+      ],
+      [
+       "32 square metres",
+       "ALG-LINEQ-GRAPH-MEANING"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For x + y = 5 and 2x - y = 2 a student draws the lines and reads the crossing point as (2, 3). He says the solution is x = 2, y = 3. Judge.",
+     "hint": "Test (2, 3) in both equations.",
+     "check": "2 + 3 == 5 and 2*2 - 3 == 1 and 7 + 8 == 3*5 and 2*7 - 8 == 3*2",
+     "opts": [
+      [
+       "It is the solution, because it was read from the graph",
+       "ALG-LINEQ-GRAPH-NOCHECK"
+      ],
+      [
+       "Not the solution: (2, 3) fits x + y = 5, but 2(2) - 3 = 1, not 2. The lines cross near (2, 3), not at it",
+       null
+      ],
+      [
+       "It is the solution, because 2 + 3 = 5",
+       "ALG-LINEQ-GRAPH-ONETABLE"
+      ],
+      [
+       "The pair has no solution, because (2, 3) fails",
+       "ALG-LINEQ-GRAPH-NOCOMMON"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The lines x - y = 1 and x - 2y = -2 cross at (4, 3). The line 2x + ky = 17 passes through the same point. What is k?",
+     "hint": "The crossing point must fit the third equation too: 2(4) + k(3) = 17.",
+     "check": "4 - 3 == 1 and 4 - 2*3 == -2 and 2*4 + 3*3 == 17 and 2*3 + (11/4)*4 == 17 and 17 - 2*4 == 9 and 2*2 + 6.5*2 == 17 and 2 - 2*2 == -2",
+     "opts": [
+      [
+       "k = 11/4",
+       "ALG-LINEQ-GRAPH-SWAPXY"
+      ],
+      [
+       "k = 9",
+       "ALG-LINEQ-GRAPH-ARITH"
+      ],
+      [
+       "k = 6.5",
+       "ALG-LINEQ-GRAPH-ONETABLE"
+      ],
+      [
+       "k = 3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "The perimeter of a plot is 32 m. If its length is increased by 2 m and its breadth is decreased by 1 m, the area stays the same. The lines l + b - 16 = 0 and l - 2b + 2 = 0 cross at (l, b) = (10, 6). Ravi answers: 'Length 6 m and breadth 10 m. It makes no difference, because 6 + 10 is 16 too.' Judge.",
+     "hint": "Test Ravi's answer in the second condition: (l + 2)(b - 1) should equal lb.",
+     "check": "(10 + 2)*(6 - 1) == 10*6 and (6 + 2)*(10 - 1) == 72 and 72 != 6*10 and 6 + 10 == 16 and 10 - 2*6 + 2 == 0 and 6 - 2*10 + 2 != 0",
+     "opts": [
+      [
+       "Wrong: with length 6 and breadth 10 the new area is 8 × 9 = 72, not 60. The length is 10 m and the breadth 6 m",
+       null
+      ],
+      [
+       "Right: both orders give a perimeter of 32 m, and that is the test",
+       "ALG-LINEQ-GRAPH-ONETABLE"
+      ],
+      [
+       "Right: both orders give the same area, 60 square metres, so both are solutions",
+       "ALG-LINEQ-GRAPH-SWAPXY"
+      ],
+      [
+       "Wrong: the length is 16 m, the value in the first equation",
+       "ALG-LINEQ-GRAPH-MEANING"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
