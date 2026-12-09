@@ -355,12 +355,181 @@ function familyExamGroups(marks) {
   });
   return groups;
 }
+// ── Stage 14: today's message, this week's report card, the house race ───────
+const WEEK_LETTERS = ["Mon","Tue","Wed","Thu","Fri","Sat"];
+const WEEK_TONE = { present:"#38A169", part:"#D69E2E", absent:"#E53E3E", none:"#CBD5E0" };
+const WEEK_MARK = { present:"✓", part:"½", absent:"✕", none:"–" };   // so the days do not depend on colour alone
+function weekDayState(d) {
+  const n = Number(d && d.periods) || 0, a = Number(d && d.absent) || 0;
+  return n === 0 ? "none" : a === 0 ? "present" : a >= n ? "absent" : "part";
+}
+function weekRange(a, b) {
+  const mon = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  const pa = String(a || "").slice(0, 10).split("-"), pb = String(b || "").slice(0, 10).split("-");
+  if (pa.length < 3 || pb.length < 3) return "";
+  const left = Number(pa[2]) + (pa[1] !== pb[1] ? " " + mon[Number(pa[1]) - 1] : "");
+  return left + " to " + Number(pb[2]) + " " + mon[Number(pb[1]) - 1] + " " + pb[0];
+}
+function weekTotals(child) {
+  const days = (child && child.days) || [];
+  return { periods:days.reduce((s, d)=>s + (Number(d.periods) || 0), 0), present:days.reduce((s, d)=>s + (Number(d.present) || 0), 0) };
+}
+function weekXml(s) {
+  return String(s === null || s === undefined ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+// The weekly report card as a picture (SVG text). One fixed layout, so it reads the same on every phone.
+function weekCardSvg(school, child, start, end) {
+  const t = weekTotals(child), days = (child.days || []).slice(0, 6), marks = (child.marks || []).slice(0, 5);
+  const out = [];
+  const text = (x, y, size, weight, fill, str, anchor)=>out.push('<text x="' + x + '" y="' + y + '" font-family="Arial, Helvetica, sans-serif" font-size="' + size +
+    '" font-weight="' + weight + '" fill="' + fill + '"' + (anchor ? ' text-anchor="' + anchor + '"' : "") + ">" + weekXml(str) + "</text>");
+  out.push('<svg xmlns="http://www.w3.org/2000/svg" width="720" height="900" viewBox="0 0 720 900">');
+  out.push('<rect width="720" height="900" fill="#f8fafc"/><rect width="720" height="170" fill="#1a1a2e"/>');
+  text(40, 70, 34, 800, "#ffffff", school || "School");
+  text(40, 118, 24, 600, "#e2b96f", "Weekly report · " + weekRange(start, end));
+  text(40, 235, 36, 800, "#1e293b", child.name || "");
+  text(40, 275, 24, 600, "#64748b", "Class " + (child.class || "") + (child.section || "") + (child.house ? " · " + child.house + " House" : ""));
+  text(40, 345, 22, 800, "#64748b", "ATTENDANCE");
+  days.forEach((d, i)=>{
+    const cx = 85 + i * 110;
+    out.push('<circle cx="' + cx + '" cy="410" r="36" fill="' + WEEK_TONE[weekDayState(d)] + '"/>');
+    text(cx, 407, 18, 800, "#ffffff", WEEK_LETTERS[i], "middle");
+    text(cx, 430, 18, 800, "#ffffff", WEEK_MARK[weekDayState(d)], "middle");
+  });
+  text(40, 500, 26, 700, "#1e293b", t.periods > 0 ? "Present in " + t.present + " of " + t.periods + " periods marked" : "Attendance was not marked this week");
+  text(40, 530, 18, 600, "#64748b", "✓ present all day · ½ missed some periods · ✕ absent · – not marked");
+  let y = 600;
+  text(40, y, 26, 700, "#1e293b", Number(child.homework_given) > 0
+    ? "Homework: " + Number(child.homework_done) + " of " + Number(child.homework_given) + " handed in"
+    : "Homework: none given this week");
+  y += 50;
+  if (marks.length) {
+    text(40, y, 22, 800, "#64748b", "MARKS THIS WEEK"); y += 38;
+    marks.forEach(m=>{ text(40, y, 24, 600, "#1e293b", m.subject + " · " + m.exam_type + ": " + Number(m.score) + " / " + Number(m.max_marks)); y += 34; });
+    y += 12;
+  }
+  if (Number(child.house_points) > 0) { text(40, y, 26, 700, "#1e293b", "House points earned: +" + Number(child.house_points)); y += 46; }
+  if (Number(child.recordings) > 0) { text(40, y, 26, 700, "#1e293b", "Class recordings to listen to: " + Number(child.recordings)); y += 46; }
+  text(40, 870, 18, 600, "#94a3b8", "From Pathshala, the school app");
+  out.push("</svg>");
+  return out.join("");
+}
+// Turn the picture into a PNG and hand it to the phone's share sheet (WhatsApp is in that list).
+// If the phone cannot share a file, it is downloaded instead.
+async function weekCardShare(svg, name) {
+  const svgBlob = new window.Blob([svg], { type:"image/svg+xml;charset=utf-8" });
+  let png = null;
+  try {
+    png = await new Promise((resolve, reject)=>{
+      const url = window.URL.createObjectURL(svgBlob), img = new window.Image();
+      img.onload = ()=>{
+        try {
+          const c = document.createElement("canvas"); c.width = 1440; c.height = 1800;
+          c.getContext("2d").drawImage(img, 0, 0, 1440, 1800);
+          c.toBlob(b=>{ window.URL.revokeObjectURL(url); if (b) resolve(b); else reject(new Error("no picture")); }, "image/png");
+        } catch(e) { reject(e); }
+      };
+      img.onerror = ()=>{ window.URL.revokeObjectURL(url); reject(new Error("could not draw the picture")); };
+      img.src = url;
+    });
+  } catch(e) { console.error("[week card]", e); }
+  const blob = png || svgBlob, file = name + (png ? ".png" : ".svg");
+  try {
+    const f = new window.File([blob], file, { type:blob.type });
+    if (window.navigator.canShare && window.navigator.canShare({ files:[f] })) {
+      await window.navigator.share({ files:[f], title:"Weekly report" });
+      return "shared";
+    }
+  } catch(e) {
+    if (e && e.name === "AbortError") return "cancelled";
+    console.error("[week card share]", e);
+  }
+  try {
+    const a = document.createElement("a"); a.href = window.URL.createObjectURL(blob); a.download = file;
+    document.body.appendChild(a); a.click(); a.remove();
+    return "downloaded";
+  } catch(e) { console.error("[week card download]", e); return "failed"; }
+}
+function FamilyWeek({ wk, child, role }) {
+  const [said, setSaid] = useState("");
+  const [busy, setBusy] = useState(false);
+  if (!wk || !wk.week_start || !child || !Array.isArray(child.days)) return null;
+  const t = weekTotals(child);
+  const lines = String(child.today_message || "").split("\n").slice(2);   // the first two lines are the school and the child
+  const share = async ()=>{
+    if (busy) return;
+    setBusy(true); setSaid("");
+    try {
+      const how = await weekCardShare(weekCardSvg(wk.school, child, wk.week_start, wk.week_end),
+        "weekly-report-" + String(child.name || "student").toLowerCase().replace(/[^a-z0-9]+/g, "-") + "-" + wk.week_start);
+      setSaid(how === "shared" ? "Shared." : how === "downloaded" ? "Saved to this device. Send it from your gallery or files." : how === "failed" ? "Could not make the picture on this device." : "");
+    } finally { setBusy(false); }
+  };
+  return (
+    <React.Fragment>
+      {lines.length > 0 && (
+        <Card>
+          <Ttl>📩 Today</Ttl>
+          <div style={{ background:"#E7F8E9", borderRadius:"4px 14px 14px 14px", padding:"10px 12px", fontSize:13, color:"#1e293b", whiteSpace:"pre-wrap", lineHeight:1.5 }}>{lines.join("\n")}</div>
+          {role === "Parent" && <div style={{ fontSize:11, color:"#64748b", marginTop:8 }}>This is the school's daily message. It will also come on WhatsApp once the school turns that on.</div>}
+        </Card>
+      )}
+      <Card>
+        <Ttl>🗓️ This week · {weekRange(wk.week_start, wk.week_end)}</Ttl>
+        <div style={{ display:"flex", gap:6, marginBottom:10 }}>
+          {child.days.slice(0, 6).map((d, i)=>(
+            <div key={i} style={{ flex:1, textAlign:"center" }}>
+              <div title={weekDayState(d)} style={{ height:34, borderRadius:10, background:WEEK_TONE[weekDayState(d)], color:"white", fontSize:11, fontWeight:800, display:"flex", alignItems:"center", justifyContent:"center" }}>{WEEK_LETTERS[i]} {WEEK_MARK[weekDayState(d)]}</div>
+            </div>
+          ))}
+        </div>
+        <div style={{ fontSize:12, color:"#475569", lineHeight:1.8 }}>
+          <div>{t.periods > 0 ? "Present in " + t.present + " of " + t.periods + " periods marked" : "Attendance was not marked this week"}</div>
+          <div>{Number(child.homework_given) > 0 ? "Homework: " + Number(child.homework_done) + " of " + Number(child.homework_given) + " handed in" : "Homework: none given this week"}</div>
+          {(child.marks || []).map((m, i)=><div key={i}>{m.subject} · {m.exam_type}: {Number(m.score)} / {Number(m.max_marks)}</div>)}
+          {Number(child.house_points) > 0 && <div>House points earned: +{Number(child.house_points)}</div>}
+          {Number(child.recordings) > 0 && <div>Class recordings to listen to: {Number(child.recordings)}</div>}
+        </div>
+        <div style={{ fontSize:10, color:"#64748b", margin:"8px 0 10px" }}>✓ present all day · ½ missed some periods · ✕ absent · – not marked</div>
+        <Btn onClick={share}>{busy ? "Making the picture…" : "Share this week's report"}</Btn>
+        {said && <div style={{ fontSize:12, color:"#475569", fontWeight:600, marginTop:8 }}>{said}</div>}
+      </Card>
+    </React.Fragment>
+  );
+}
+function FamilyHouseRace({ totals, house }) {
+  const rows = Object.keys(HOUSES).map(h=>({ house:h, points:Number(((totals || []).find(x=>x.house === h) || {}).points || 0) }))
+    .sort((a, b)=>b.points - a.points);
+  if (!rows.some(r=>r.points > 0)) return null;
+  const max = Math.max(1, rows[0].points), me = rows.find(r=>r.house === house);
+  const ahead = me ? rows.filter(r=>r.points > me.points).length : 0;
+  const line = !me ? "You are not in a house yet. Ask your class teacher."
+    : ahead === 0 ? (rows[1] && rows[1].points === me.points ? "Your house is level at the top." : "Your house is in the lead by " + (me.points - rows[1].points) + " points.")
+    : "Your house is " + ["", "2nd", "3rd", "4th"][ahead] + ", " + (rows[0].points - me.points) + " points behind " + rows[0].house + ".";
+  return (
+    <Card>
+      <Ttl>🏁 House race</Ttl>
+      {rows.map(r=>(
+        <div key={r.house} style={{ marginBottom:8 }}>
+          <div style={{ display:"flex", justifyContent:"space-between", fontSize:12, fontWeight:r.house === house ? 900 : 700, color:"#1e293b", marginBottom:3 }}>
+            <span>{HOUSES[r.house].emoji} {r.house}{r.house === house ? " · your house" : ""}</span><span>{r.points}</span>
+          </div>
+          <div style={{ height:r.house === house ? 12 : 8, borderRadius:6, background:"#f1f5f9" }}>
+            <div style={{ height:"100%", borderRadius:6, width:Math.round(100 * r.points / max) + "%", background:HOUSES[r.house].color }} />
+          </div>
+        </div>
+      ))}
+      <div style={{ fontSize:12, color:"#475569", fontWeight:700, marginTop:6 }}>{line}</div>
+    </Card>
+  );
+}
 function FamilyHome({ role }) {
   const [data, setData] = useState(null);
   const [err, setErr]   = useState("");
   const [sel, setSel]   = useState(0);
   const [tick, setTick] = useState(0);
   const [feedback, setFeedback] = useState({});
+  const [week, setWeek] = useState(null);
   useEffect(()=>{
     let alive = true;
     (async ()=>{
@@ -373,6 +542,10 @@ function FamilyHome({ role }) {
         const fb = await db.rpc("family_exam_feedback");
         if (!alive) return;
         if (fb.error) console.error("[family feedback]", fb.error); else setFeedback(fb.data || {});
+        // Today's message and this week's report card. Also optional.
+        const wk = await db.rpc("family_week");
+        if (!alive) return;
+        if (wk.error) console.error("[family week]", wk.error); else setWeek(wk.data || null);
       } catch(e) { console.error("[family load]", e); if (alive) setErr("Could not load. Check the internet connection and try again."); }
     })();
     return ()=>{ alive = false; };
@@ -413,6 +586,9 @@ function FamilyHome({ role }) {
         {h && <div style={{ display:"inline-flex", background:"rgba(255,255,255,0.2)", borderRadius:20, padding:"2px 10px", marginTop:6, fontSize:11, fontWeight:700 }}>
           {h.emoji} {s.house} House{Number(s.house_points) ? " · " + Number(s.house_points) + " points earned" : ""}</div>}
       </Card>
+
+      <FamilyWeek wk={week} role={role} child={((week && week.children) || []).find(c=>c.student_id === s.student_id)} />
+      {role === "Student" && <FamilyHouseRace totals={data.house_totals} house={s.house} />}
 
       <Card>
         <Ttl>📅 Attendance</Ttl>
@@ -4715,8 +4891,8 @@ function ExamsTab({ assignment, role, showToast }) {
   );
 }
 
-function AdminPanel({ students, setStudents, housePoints, setHousePoints, events, setEvents, assignment, assignments=[], asgIdx=0, onPickAssignment, role }) {
-  const [tab, setTab]     = useState("marks");
+function AdminPanel({ students, setStudents, housePoints, setHousePoints, events, setEvents, assignment, assignments=[], asgIdx=0, onPickAssignment, role, initialTab, navGuardRef }) {
+  const [tab, setTab]     = useState(initialTab || "marks");
   const [toast, setToast] = useState("");
 
   const showToast = (msg) => { setToast(msg); setTimeout(()=>setToast(""),2500); };
@@ -4741,6 +4917,18 @@ function AdminPanel({ students, setStudents, housePoints, setHousePoints, events
     else if (tab === "homework" && homeworkLeaveGuardRef.current) homeworkLeaveGuardRef.current(() => onPickAssignment(i));
     else onPickAssignment(i);
   };
+
+  // Stage 14: leaving the tools from the bottom bar with unsaved edits asks first, like a tab switch.
+  useEffect(()=>{
+    if (!navGuardRef) return;
+    navGuardRef.current = (commit) => {
+      if (tab === "attend" && leaveGuardRef.current)           leaveGuardRef.current(commit);
+      else if (tab === "marks" && marksLeaveGuardRef.current)  marksLeaveGuardRef.current(commit);
+      else if (tab === "homework" && homeworkLeaveGuardRef.current) homeworkLeaveGuardRef.current(commit);
+      else commit();
+    };
+    return ()=>{ navGuardRef.current = null; };
+  }, [tab, navGuardRef]);
 
   // House points
   const [houseAdd, setHouseAdd] = useState({Red:0,Blue:0,Green:0,Yellow:0});
@@ -4877,6 +5065,745 @@ function AdminPanel({ students, setStudents, housePoints, setHousePoints, events
   );
 }
 
+
+// ─── Day screens — Stage 14: Today for the teacher, Needs attention for the principal ───
+// Screens here are shaped around the day, not around the tables. The older tabs stay under "All tools".
+const DAY_NAMES = ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+const DAY_MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+function dayTodayISO() {
+  const d = new Date();
+  return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+}
+function dayParse(iso) {
+  const d = new Date(String(iso || "").slice(0, 10) + "T00:00:00");
+  return isNaN(d.getTime()) ? null : d;
+}
+function dayLong(iso) {
+  const d = dayParse(iso);
+  if (!d) return String(iso || "");
+  return ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"][d.getDay()] + ", " + d.getDate() + " " + DAY_MONTHS[d.getMonth()];
+}
+function dayMaxPeriod(iso) {
+  const d = dayParse(iso);
+  if (!d) return 7;
+  return d.getDay() === 0 ? 0 : d.getDay() === 6 ? 4 : 7;
+}
+function dayAgo(ts) {
+  if (!ts) return "never signed in";
+  const t = new Date(ts).getTime();
+  if (isNaN(t)) return "never signed in";
+  const days = Math.floor((Date.now() - t) / 86400000);
+  return days <= 0 ? "today" : days === 1 ? "yesterday" : days + " days ago";
+}
+
+// Things kept on the phone. Every read and write is guarded: storage can be full, off or blocked.
+const ATT_QUEUE_KEY    = "pathshala.attendanceQueue.v1";
+const ROSTER_CACHE_KEY = "pathshala.classLists.v1";
+const DAY_GUIDE_KEY    = "pathshala.todayGuideSeen.v1";
+function lsGet(key, fallback) {
+  try { const v = window.localStorage.getItem(key); return v ? JSON.parse(v) : fallback; }
+  catch(e) { return fallback; }
+}
+function lsSet(key, value) {
+  try { window.localStorage.setItem(key, JSON.stringify(value)); return true; }
+  catch(e) { console.error("[phone storage]", e); return false; }
+}
+function lsDrop(key) {
+  try { window.localStorage.removeItem(key); } catch(e) { console.error("[phone storage]", e); }
+}
+// A save that failed only because there was no internet. Database refusals always carry a code.
+function dayIsNetErr(err) {
+  if (window.navigator && window.navigator.onLine === false) return true;
+  if (!err || err.code) return false;
+  return /fetch|network|load failed|timed? ?out/i.test(String(err.message || err));
+}
+async function dayRpc(name, args) {
+  try { return await db.rpc(name, args); }
+  catch(e) { return { data:null, error:{ message:String((e && e.message) || e) } }; }
+}
+
+// Attendance saved on the phone while there was no internet. Each entry is one whole period
+// for one class, exactly as it would have been sent; sending it twice gives the same result.
+function attQueueAll() { const q = lsGet(ATT_QUEUE_KEY, []); return Array.isArray(q) ? q : []; }
+function attQueueKey(a) { return [a.p_class, a.p_section, a.p_date, a.p_period].join("|"); }
+function attQueueMine(uid) { return attQueueAll().filter(x=>x.uid === uid); }
+function attQueuePut(uid, args) {
+  const key = attQueueKey(args);
+  const q = attQueueAll().filter(x=>!(x.uid === uid && x.key === key));
+  q.push({ id:key + "@" + Date.now(), key, uid, args, savedAt:Date.now() });
+  return lsSet(ATT_QUEUE_KEY, q);
+}
+function attQueueRemove(uid, key) {
+  const q = attQueueAll();
+  const next = q.filter(x=>!(x.uid === uid && x.key === key));
+  if (next.length !== q.length) lsSet(ATT_QUEUE_KEY, next);
+}
+async function attQueueFlush(uid) {
+  const done = {}; const dropped = []; let sent = 0;
+  if (window.navigator && window.navigator.onLine === false) return { sent:0, dropped:[], left:attQueueMine(uid).length };
+  for (const item of attQueueMine(uid)) {
+    const res = await dayRpc("attendance_quick_mark", item.args);
+    if (!res.error) { sent++; done[item.id] = true; continue; }
+    if (dayIsNetErr(res.error)) break;
+    console.error("[attendance waiting to send]", res.error);
+    dropped.push({ key:item.key, reason:dbErrText(res.error) }); done[item.id] = true;
+  }
+  if (Object.keys(done).length) lsSet(ATT_QUEUE_KEY, attQueueAll().filter(x=>!done[x.id]));
+  return { sent, dropped, left:attQueueMine(uid).length };
+}
+
+function BigBtn({ children, onClick, bg="#1a1a2e", color="white", disabled=false, style={} }) {
+  return (
+    <button onClick={onClick} disabled={disabled} style={{ minHeight:48, padding:"12px 14px", borderRadius:12, border:"none",
+      cursor:disabled ? "not-allowed" : "pointer", background:bg, color, fontWeight:800, fontSize:14, fontFamily:font,
+      opacity:disabled ? 0.55 : 1, ...style }}>{children}</button>
+  );
+}
+function DayNote({ tone="info", children }) {
+  const t = { info:["#2B6CB0","#EBF8FF"], warn:["#975A16","#FFFBEB"], bad:["#C53030","#FFF5F5"], good:["#276749","#F0FFF4"] }[tone];
+  return <div style={{ background:t[1], color:t[0], borderRadius:10, padding:"10px 12px", fontSize:12, fontWeight:600, lineHeight:1.5 }}>{children}</div>;
+}
+
+// ── Attendance for one period: everyone is present until tapped ───────────────
+const QUICK_TONE = {
+  "Present":  { bg:"white",   border:"#C6F6D5", color:"#1e293b", tag:"" },
+  "Absent":   { bg:"#E53E3E", border:"#E53E3E", color:"white",   tag:"Absent" },
+  "Late":     { bg:"#D69E2E", border:"#D69E2E", color:"white",   tag:"Late" },
+  "Half Day": { bg:"#3182CE", border:"#3182CE", color:"white",   tag:"Half day" },
+  "Leave":    { bg:"#94a3b8", border:"#94a3b8", color:"white",   tag:"Leave" },
+};
+function QuickAttendance({ cls, section, date, period, subject, uid, pickPeriod=false, onClose, showToast }) {
+  const [p, setP]         = useState(period || 1);
+  const [sheet, setSheet] = useState(null);
+  const [marks, setMarks] = useState({});      // student id -> status, only for those not Present
+  const [note, setNote]   = useState("");      // "" | "offline" | "waiting"
+  const [err, setErr]     = useState("");
+  const [busy, setBusy]   = useState(false);
+  const [dirty, setDirty] = useState(false);
+  const [ask, setAsk]     = useState(false);
+  const cacheKey = uid + "|" + cls + "|" + section;
+  const maxP = dayMaxPeriod(date);
+
+  useEffect(()=>{
+    let alive = true;
+    (async ()=>{
+      setSheet(null); setErr(""); setNote(""); setDirty(false); setAsk(false);
+      const args = { p_class:cls, p_section:section, p_date:date, p_period:p };
+      const waiting = attQueueMine(uid).find(x=>x.key === attQueueKey(args));
+      const res = await dayRpc("attendance_period_sheet", args);
+      if (!alive) return;
+      if (res.error) {
+        const cached = (lsGet(ROSTER_CACHE_KEY, {}) || {})[cacheKey];
+        if (dayIsNetErr(res.error) && cached && Array.isArray(cached.students)) {
+          setSheet({ students:cached.students.map(s=>Object.assign({}, s, { status:null })), marked:0, can_save:true });
+          setMarks(waiting ? Object.assign({}, waiting.args.p_marks) : {});
+          setNote(waiting ? "waiting" : "offline");
+          return;
+        }
+        console.error("[attendance sheet]", res.error);
+        setErr(dayIsNetErr(res.error)
+          ? "No internet, and this class list is not on this phone yet. Open it once with internet and it will work without it afterwards."
+          : dbErrText(res.error));
+        return;
+      }
+      const d = res.data || { students:[] };
+      const all = lsGet(ROSTER_CACHE_KEY, {}) || {};
+      all[cacheKey] = { students:(d.students || []).map(s=>({ student_id:s.student_id, name:s.name, roll_number:s.roll_number })) };
+      lsSet(ROSTER_CACHE_KEY, all);
+      const m = {};
+      (d.students || []).forEach(s=>{ if (s.status && s.status !== "Present") m[s.student_id] = s.status; });
+      setSheet(d);
+      setMarks(waiting ? Object.assign({}, waiting.args.p_marks) : m);
+      setNote(waiting ? "waiting" : "");
+    })();
+    return ()=>{ alive = false; };
+  }, [p]);
+
+  const students = (sheet && sheet.students) || [];
+  const canSave = !!(sheet && sheet.can_save);
+  const count = (st)=>students.filter(s=>(marks[s.student_id] || "Present") === st).length;
+  const tap = (id)=>{
+    if (!canSave || busy) return;
+    setDirty(true);
+    setMarks(prev=>{
+      const cur = prev[id] || "Present";
+      const next = cur === "Present" ? "Absent" : cur === "Absent" ? "Late" : "Present";
+      const n = Object.assign({}, prev);
+      if (next === "Present") delete n[id]; else n[id] = next;
+      return n;
+    });
+  };
+  const save = async ()=>{
+    if (busy || !canSave) return;
+    setBusy(true); setErr("");
+    const args = { p_class:cls, p_section:section, p_date:date, p_period:p, p_marks:marks };
+    const keepOnPhone = ()=>{
+      if (!attQueuePut(uid, args)) { setErr("Could not keep this on the phone. Try again when the internet is back."); return; }
+      showToast("Kept on this phone. It will be sent when the internet is back.");
+      onClose(true);
+    };
+    try {
+      if (window.navigator && window.navigator.onLine === false) { keepOnPhone(); return; }
+      const res = await dayRpc("attendance_quick_mark", args);
+      if (res.error) {
+        if (dayIsNetErr(res.error)) { keepOnPhone(); return; }
+        console.error("[attendance save]", res.error); setErr(dbErrText(res.error)); return;
+      }
+      attQueueRemove(uid, attQueueKey(args));
+      const r = res.data || {};
+      showToast("Attendance saved: " + Number(r.present || 0) + " present, " + Number(r.absent || 0) + " absent" + (Number(r.late) ? ", " + Number(r.late) + " late" : ""));
+      onClose(true);
+    } finally { setBusy(false); }
+  };
+  const back = ()=>{ if (dirty) setAsk(true); else onClose(false); };
+
+  return (
+    <div style={{ padding:"16px 16px 150px", display:"flex", flexDirection:"column", gap:12, fontFamily:font }}>
+      <div style={{ display:"flex", alignItems:"center", gap:10 }}>
+        <button onClick={back} aria-label="Back" style={{ minWidth:48, minHeight:48, borderRadius:12, border:"1.5px solid #e2e8f0", background:"white", fontSize:18, cursor:"pointer" }}>←</button>
+        <div>
+          <div style={{ fontSize:17, fontWeight:900, color:"#1e293b" }}>Class {cls}-{section} · Period {p}</div>
+          <div style={{ fontSize:12, color:"#64748b" }}>{dayLong(date)}{subject ? " · " + subject : ""}</div>
+        </div>
+      </div>
+
+      {pickPeriod && maxP > 0 && (
+        <div style={{ display:"flex", gap:6, flexWrap:"wrap" }}>
+          {Array.from({ length:maxP }, (_, i)=>i + 1).map(n=>(
+            <button key={n} onClick={()=>{ if (!dirty) setP(n); }} disabled={dirty && n !== p} style={{ minWidth:44, minHeight:44, borderRadius:10, cursor:dirty && n !== p ? "not-allowed" : "pointer",
+              border:"1.5px solid " + (n === p ? "#1a1a2e" : "#e2e8f0"), background:n === p ? "#1a1a2e" : "white", color:n === p ? "white" : "#475569",
+              fontWeight:800, fontSize:13, fontFamily:font, opacity:dirty && n !== p ? 0.4 : 1 }}>P{n}</button>
+          ))}
+        </div>
+      )}
+
+      {ask && (
+        <Card>
+          <div style={{ fontSize:13, fontWeight:800, color:"#1e293b", marginBottom:10 }}>This attendance is not saved yet.</div>
+          <div style={{ display:"flex", gap:8 }}>
+            <BigBtn onClick={()=>setAsk(false)} style={{ flex:1 }}>Keep working</BigBtn>
+            <BigBtn onClick={()=>onClose(false)} bg="#94a3b8" style={{ flex:1 }}>Leave without saving</BigBtn>
+          </div>
+        </Card>
+      )}
+      {err && <DayNote tone="bad">{err}</DayNote>}
+      {note === "offline" && <DayNote tone="warn">No internet. This is the class list kept on this phone. You can still take attendance; it is sent when the internet is back.</DayNote>}
+      {note === "waiting" && <DayNote tone="warn">This period was taken without internet and has not been sent yet. Change it here if needed and save again.</DayNote>}
+      {!sheet && !err && <Card><div style={{ fontSize:12, color:"#64748b" }}>Loading the class list…</div></Card>}
+
+      {sheet && students.length === 0 && <DayNote tone="warn">No students are enrolled in Class {cls}-{section}.</DayNote>}
+      {sheet && students.length > 0 && (
+        <React.Fragment>
+          {!canSave && <DayNote>You can read this attendance. Only the class's teachers can change it.</DayNote>}
+          {canSave && Number(sheet.marked) > 0 && note === "" && <DayNote tone="good">Already taken for this period. Tap to change it, then save again.</DayNote>}
+          {canSave && Number(sheet.marked) === 0 && note === "" && <DayNote>Everyone starts as present. Tap only the students who are absent. Tap again for late.</DayNote>}
+          <div style={{ display:"grid", gridTemplateColumns:"repeat(auto-fill,minmax(150px,1fr))", gap:8 }}>
+            {students.map(s=>{
+              const st = marks[s.student_id] || "Present";
+              const t = QUICK_TONE[st] || QUICK_TONE.Present;
+              return (
+                <button key={s.student_id} onClick={()=>tap(s.student_id)} aria-pressed={st !== "Present"} style={{ minHeight:58, padding:"8px 10px", borderRadius:12,
+                  border:"2px solid " + t.border, background:t.bg, color:t.color, textAlign:"left", cursor:canSave ? "pointer" : "default", fontFamily:font }}>
+                  <div style={{ fontSize:13, fontWeight:800, lineHeight:1.25 }}>{s.roll_number ? s.roll_number + ". " : ""}{s.name}</div>
+                  <div style={{ fontSize:11, fontWeight:700, opacity:0.9, marginTop:2 }}>{t.tag || "Present"}</div>
+                </button>
+              );
+            })}
+          </div>
+          <div style={{ position:"sticky", bottom:66, background:"white", borderRadius:14, padding:12, boxShadow:"0 -2px 16px rgba(0,0,0,0.12)", display:"flex", flexDirection:"column", gap:8 }}>
+            <div style={{ fontSize:13, fontWeight:800, color:"#1e293b" }}>
+              {count("Present")} present · {count("Absent")} absent{count("Late") ? " · " + count("Late") + " late" : ""}
+              {count("Leave") + count("Half Day") ? " · " + (count("Leave") + count("Half Day")) + " on leave" : ""} · {students.length} in class
+            </div>
+            {canSave && (
+              <div style={{ display:"flex", gap:8 }}>
+                <BigBtn onClick={save} disabled={busy} bg="#2F855A" style={{ flex:2 }}>{busy ? "Saving…" : "Save attendance"}</BigBtn>
+                {Object.keys(marks).length > 0 && <BigBtn onClick={()=>{ setMarks({}); setDirty(true); }} bg="#e2e8f0" color="#1e293b" style={{ flex:1 }}>All present</BigBtn>}
+              </div>
+            )}
+          </div>
+        </React.Fragment>
+      )}
+    </div>
+  );
+}
+
+// ── The teacher's week, set once ─────────────────────────────────────────────
+function TimetableEditor({ onClose, showToast }) {
+  const [week, setWeek] = useState(null);
+  const [day, setDay]   = useState(()=>{ const d = new Date().getDay(); return d === 0 ? 1 : d; });
+  const [err, setErr]   = useState("");
+  const [busy, setBusy] = useState("");
+  const load = async ()=>{
+    const res = await dayRpc("timetable_my_week");
+    if (res.error) { console.error("[timetable]", res.error); setErr(dbErrText(res.error)); return; }
+    setWeek(res.data || { slots:[], teachables:[] });
+  };
+  useEffect(()=>{ load(); }, []);
+  const optKey = (o)=>o.class + "|" + o.section + "|" + (o.subject_id || "");
+  const optLabel = (o)=>"Class " + o.class + "-" + o.section + (o.subject_name ? " · " + o.subject_name : "");
+  const pick = async (period, value)=>{
+    setErr(""); setBusy(day + "-" + period);
+    const o = value ? (week.teachables || []).find(t=>optKey(t) === value) : null;
+    const res = await dayRpc("timetable_set_slot", { p_weekday:day, p_period:period,
+      p_class:o ? o.class : null, p_section:o ? o.section : null, p_subject_id:o ? (o.subject_id || null) : null });
+    setBusy("");
+    if (res.error) { console.error("[timetable save]", res.error); setErr(dbErrText(res.error)); return; }
+    await load();
+    showToast(o ? DAY_NAMES[day - 1] + " period " + period + " set" : DAY_NAMES[day - 1] + " period " + period + " is free");
+  };
+  const slots = (week && week.slots) || [];
+  const periods = Array.from({ length:day === 6 ? 4 : 7 }, (_, i)=>i + 1);
+  return (
+    <div style={{ padding:"16px 16px 90px", display:"flex", flexDirection:"column", gap:12, fontFamily:font }}>
+      <div style={{ display:"flex", alignItems:"center", gap:10 }}>
+        <button onClick={onClose} aria-label="Back" style={{ minWidth:48, minHeight:48, borderRadius:12, border:"1.5px solid #e2e8f0", background:"white", fontSize:18, cursor:"pointer" }}>←</button>
+        <div>
+          <div style={{ fontSize:17, fontWeight:900, color:"#1e293b" }}>My timetable</div>
+          <div style={{ fontSize:12, color:"#64748b" }}>Set it once. Today then shows your periods in order. {slots.length} period(s) set.</div>
+        </div>
+      </div>
+      {err && <DayNote tone="bad">{err}</DayNote>}
+      {!week && !err && <Card><div style={{ fontSize:12, color:"#64748b" }}>Loading…</div></Card>}
+      {week && (week.teachables || []).length === 0 && <DayNote tone="warn">No class is assigned to your login yet. Ask the school office.</DayNote>}
+      {week && (week.teachables || []).length > 0 && (
+        <React.Fragment>
+          <div style={{ display:"flex", gap:6, flexWrap:"wrap" }}>
+            {DAY_NAMES.map((n, i)=>{
+              const has = slots.filter(s=>s.weekday === i + 1).length;
+              return (
+                <button key={n} onClick={()=>setDay(i + 1)} style={{ minHeight:44, padding:"8px 12px", borderRadius:10, cursor:"pointer",
+                  border:"1.5px solid " + (day === i + 1 ? "#1a1a2e" : "#e2e8f0"), background:day === i + 1 ? "#1a1a2e" : "white",
+                  color:day === i + 1 ? "white" : "#475569", fontWeight:800, fontSize:12, fontFamily:font }}>{n.slice(0, 3)}{has ? " · " + has : ""}</button>
+              );
+            })}
+          </div>
+          <Card>
+            <Ttl>{DAY_NAMES[day - 1]}</Ttl>
+            {periods.map(p=>{
+              const s = slots.find(x=>x.weekday === day && x.period === p);
+              return (
+                <div key={p} style={{ display:"flex", alignItems:"center", gap:10, padding:"6px 0", borderBottom:"1px solid #f1f5f9" }}>
+                  <div style={{ width:64, fontSize:13, fontWeight:800, color:"#1e293b" }}>Period {p}</div>
+                  <select aria-label={"Period " + p} value={s ? optKey(s) : ""} disabled={busy !== ""} onChange={e=>pick(p, e.target.value)}
+                    style={{ flex:1, minHeight:46, padding:"10px 12px", borderRadius:10, border:"1.5px solid #e2e8f0", fontSize:13, fontFamily:font,
+                      color:"#1e293b", background:s ? "#F0FFF4" : "#f8fafc" }}>
+                    <option value="">Free</option>
+                    {(week.teachables || []).map(o=><option key={optKey(o)} value={optKey(o)}>{optLabel(o)}</option>)}
+                  </select>
+                </div>
+              );
+            })}
+          </Card>
+        </React.Fragment>
+      )}
+    </div>
+  );
+}
+
+// ── The daily message each parent would get. Preview only: nothing is sent. ──
+function ParentMessages({ cls, section, onClose }) {
+  const [sections, setSections] = useState(null);
+  const [sel, setSel]   = useState(cls && section ? cls + "|" + section : "");
+  const [data, setData] = useState(null);
+  const [err, setErr]   = useState("");
+  useEffect(()=>{
+    let alive = true;
+    (async ()=>{
+      const res = await dayRpc("staff_class_sections");
+      if (!alive) return;
+      if (res.error) { console.error("[parent messages]", res.error); setErr(dbErrText(res.error)); return; }
+      const list = res.data || [];
+      setSections(list);
+      if (!sel && list.length) setSel(list[0].class + "|" + list[0].section);
+    })();
+    return ()=>{ alive = false; };
+  }, []);
+  useEffect(()=>{
+    if (!sel) return;
+    let alive = true;
+    (async ()=>{
+      setData(null); setErr("");
+      const parts = sel.split("|");
+      const res = await dayRpc("parent_messages_preview", { p_class:parts[0], p_section:parts[1], p_date:dayTodayISO() });
+      if (!alive) return;
+      if (res.error) { console.error("[parent messages]", res.error); setErr(dbErrText(res.error)); return; }
+      setData(res.data || { messages:[] });
+    })();
+    return ()=>{ alive = false; };
+  }, [sel]);
+  const msgs = (data && data.messages) || [];
+  const noNumber = msgs.filter(m=>!m.has_number).length;
+  return (
+    <div style={{ padding:"16px 16px 90px", display:"flex", flexDirection:"column", gap:12, fontFamily:font }}>
+      <div style={{ display:"flex", alignItems:"center", gap:10 }}>
+        <button onClick={onClose} aria-label="Back" style={{ minWidth:48, minHeight:48, borderRadius:12, border:"1.5px solid #e2e8f0", background:"white", fontSize:18, cursor:"pointer" }}>←</button>
+        <div>
+          <div style={{ fontSize:17, fontWeight:900, color:"#1e293b" }}>Today's message to parents</div>
+          <div style={{ fontSize:12, color:"#64748b" }}>{data ? dayLong(data.date) : "One message per child, at the end of the day"}</div>
+        </div>
+      </div>
+      <DayNote tone="warn">Preview only. Nothing is sent to any parent yet. Sending starts after the school's WhatsApp Business account is connected.</DayNote>
+      {sections && sections.length > 1 && (
+        <Sel label="Class" value={sel} onChange={e=>setSel(e.target.value)}
+          options={sections.map(s=>({ value:s.class + "|" + s.section, label:"Class " + s.class + "-" + s.section }))} />
+      )}
+      {err && <DayNote tone="bad">{err}</DayNote>}
+      {!data && !err && <Card><div style={{ fontSize:12, color:"#64748b" }}>Loading…</div></Card>}
+      {data && (
+        <div style={{ fontSize:12, color:"#475569", fontWeight:700 }}>
+          {msgs.length} message(s){noNumber ? " · " + noNumber + " parent(s) have no phone number on record" : ""}
+        </div>
+      )}
+      {msgs.map(m=>(
+        <Card key={m.student_id}>
+          <div style={{ display:"flex", justifyContent:"space-between", gap:8, alignItems:"flex-start", marginBottom:8 }}>
+            <div style={{ fontSize:13, fontWeight:800, color:"#1e293b" }}>{m.student}</div>
+            {!m.has_number && <Badge text="No number" color="#C53030" bg="#FFF5F5" />}
+          </div>
+          <div style={{ fontSize:11, color:"#64748b", marginBottom:6 }}>To: {m.parent || "parent not recorded"}</div>
+          <div style={{ background:"#E7F8E9", borderRadius:"4px 14px 14px 14px", padding:"10px 12px", fontSize:13, color:"#1e293b", whiteSpace:"pre-wrap", lineHeight:1.5 }}>{m.text}</div>
+        </Card>
+      ))}
+    </div>
+  );
+}
+
+// ── Teacher: Today ───────────────────────────────────────────────────────────
+const SAKHA_SHORT = { recording:"Recording now", uploaded:"Uploaded", processing:"Being read", needs_review:"Needs your yes/no", confirmed:"Confirmed", failed:"Failed" };
+function TeacherToday({ onOpenTool }) {
+  const [uid, setUid]     = useState(null);
+  const [data, setData]   = useState(null);
+  const [err, setErr]     = useState("");
+  const [tick, setTick]   = useState(0);
+  const [view, setView]   = useState(null);    // null | { kind:"attendance", ... } | { kind:"timetable" } | { kind:"messages", ... }
+  const [toast, setToast] = useState("");
+  const [waiting, setWaiting] = useState(0);
+  const [dropped, setDropped] = useState([]);
+  const [guide, setGuide] = useState(()=>!lsGet(DAY_GUIDE_KEY, false));
+  const [more, setMore]   = useState(false);
+  const showToast = (m)=>{ setToast(m); setTimeout(()=>setToast(""), 3000); };
+  const date = dayTodayISO();
+
+  const sendWaiting = async (id)=>{
+    if (!id || attQueueMine(id).length === 0) { setWaiting(0); return; }
+    const r = await attQueueFlush(id);
+    setWaiting(r.left);
+    if (r.dropped.length) setDropped(r.dropped);
+    if (r.sent) { showToast(r.sent + " attendance save(s) sent"); setTick(t=>t + 1); }
+  };
+  useEffect(()=>{
+    let alive = true;
+    (async ()=>{
+      try {
+        const s = await db.auth.getSession();
+        const id = s && s.data && s.data.session ? s.data.session.user.id : null;
+        if (!alive) return;
+        setUid(id || "unknown"); setWaiting(id ? attQueueMine(id).length : 0);
+        if (id) sendWaiting(id);
+      } catch(e) { console.error("[today session]", e); if (alive) setUid("unknown"); }
+    })();
+    return ()=>{ alive = false; };
+  }, []);
+  useEffect(()=>{
+    if (!uid) return;
+    const up = ()=>{ sendWaiting(uid); };
+    window.addEventListener("online", up);
+    return ()=>window.removeEventListener("online", up);
+  }, [uid]);
+  useEffect(()=>{
+    if (!uid) return;       // wait until we know whose phone storage to use
+    let alive = true;
+    (async ()=>{
+      const res = await dayRpc("teacher_today", { p_date:date });
+      if (!alive) return;
+      if (res.error) {
+        console.error("[today]", res.error);
+        setErr(dayIsNetErr(res.error) ? "No internet. Today's list could not be loaded." : dbErrText(res.error)); return;
+      }
+      setErr(""); setData(res.data || { periods:[], classes:[] });
+    })();
+    return ()=>{ alive = false; };
+  }, [tick, uid]);
+
+  const closeView = (changed)=>{ setView(null); if (uid) setWaiting(attQueueMine(uid).length); if (changed) setTick(t=>t + 1); };
+  if (view && view.kind === "attendance") return (
+    <React.Fragment><Toast msg={toast} />
+      <QuickAttendance cls={view.cls} section={view.section} date={date} period={view.period} subject={view.subject} uid={uid}
+        pickPeriod={!!view.pickPeriod} onClose={closeView} showToast={showToast} /></React.Fragment>);
+  if (view && view.kind === "timetable") return (
+    <React.Fragment><Toast msg={toast} /><TimetableEditor onClose={()=>closeView(true)} showToast={showToast} /></React.Fragment>);
+  if (view && view.kind === "messages") return <ParentMessages cls={view.cls} section={view.section} onClose={()=>closeView(false)} />;
+
+  const periods = (data && data.periods) || [];
+  const classes = (data && data.classes) || [];
+  const sunday = data && Number(data.max_period) === 0;
+  const noTimetable = data && Number(data.timetable_slots) === 0;
+  const nextIdx = periods.findIndex(p=>Number(p.marked) === 0);
+  const isWaiting = (cls, section, period)=>!!uid && attQueueMine(uid).some(x=>x.key === [cls, section, date, period].join("|"));
+  const chip = (ok, text)=>(
+    <span style={{ fontSize:11, fontWeight:700, padding:"3px 9px", borderRadius:20, background:ok ? "#F0FFF4" : "#f1f5f9", color:ok ? "#276749" : "#64748b" }}>{text}</span>);
+
+  return (
+    <div style={{ padding:"16px 16px 90px", display:"flex", flexDirection:"column", gap:12, fontFamily:font }}>
+      <Toast msg={toast} />
+      <div>
+        <div style={{ fontSize:20, fontWeight:900, color:"#1e293b" }}>Today</div>
+        <div style={{ fontSize:13, color:"#64748b" }}>{dayLong(data ? data.date : date)}</div>
+      </div>
+
+      {waiting > 0 && (
+        <DayNote tone="warn">
+          {waiting} attendance save(s) are on this phone and not sent yet.
+          <div style={{ marginTop:8 }}><BigBtn onClick={()=>sendWaiting(uid)} bg="#975A16">Send now</BigBtn></div>
+        </DayNote>
+      )}
+      {dropped.length > 0 && (
+        <DayNote tone="bad">
+          {dropped.length} attendance save(s) kept on this phone were refused and removed. Please take them again:
+          {dropped.map((d, i)=><div key={i}>· Class {d.key.split("|")[0]}-{d.key.split("|")[1]}, {dayLong(d.key.split("|")[2])}, period {d.key.split("|")[3]}: {d.reason}</div>)}
+          <div style={{ marginTop:8 }}><BigBtn onClick={()=>setDropped([])} bg="#C53030">OK</BigBtn></div>
+        </DayNote>
+      )}
+      {err && <Card><div style={{ fontSize:12, color:"#C53030", fontWeight:600, marginBottom:10 }}>{err}</div><BigBtn onClick={()=>setTick(t=>t + 1)}>Try again</BigBtn></Card>}
+      {!data && !err && <Card><div style={{ fontSize:12, color:"#64748b" }}>Loading your day…</div></Card>}
+
+      {data && guide && (
+        <Card style={{ border:"1.5px solid #e2b96f" }}>
+          <Ttl>How this screen works</Ttl>
+          <div style={{ fontSize:12, color:"#475569", lineHeight:1.7 }}>
+            1. Your periods for today are listed in order.<br />
+            2. Tap <b>Take attendance</b>. Everyone is present. Tap only the absent students and save.<br />
+            3. Sakha, homework and marks for that class are one tap from the same card.<br />
+            4. Everything else is under <b>All tools</b> at the bottom.
+          </div>
+          <div style={{ marginTop:10 }}><BigBtn onClick={()=>{ lsSet(DAY_GUIDE_KEY, true); setGuide(false); }} bg="#c9943a">Got it</BigBtn></div>
+        </Card>
+      )}
+
+      {data && sunday && <DayNote>It is Sunday. No periods today.</DayNote>}
+
+      {data && !sunday && noTimetable && (
+        <Card>
+          <Ttl>Set your timetable once</Ttl>
+          <div style={{ fontSize:12, color:"#475569", lineHeight:1.6, marginBottom:10 }}>
+            Tell Pathshala which class you have in which period. After that, this screen opens on your day: one card per period, in order.
+          </div>
+          <BigBtn onClick={()=>setView({ kind:"timetable" })} style={{ width:"100%" }}>Set my timetable</BigBtn>
+        </Card>
+      )}
+      {data && !sunday && !noTimetable && periods.length === 0 && <DayNote>No periods in your timetable for today.</DayNote>}
+
+      {data && !sunday && periods.map((p, i)=>{
+        const marked = Number(p.marked) > 0, wait = isWaiting(p.class, p.section, p.period);
+        return (
+          <Card key={p.period} style={i === nextIdx ? { border:"2px solid #1a1a2e" } : {}}>
+            <div style={{ display:"flex", justifyContent:"space-between", alignItems:"flex-start", gap:8 }}>
+              <div>
+                <div style={{ fontSize:11, fontWeight:800, color:"#64748b", letterSpacing:0.5, textTransform:"uppercase" }}>Period {p.period}</div>
+                <div style={{ fontSize:17, fontWeight:900, color:"#1e293b" }}>Class {p.class}-{p.section}</div>
+                <div style={{ fontSize:12, color:"#475569" }}>{p.subject_name || "Subject not set"} · {Number(p.students)} students</div>
+              </div>
+              {i === nextIdx && <Badge text="Next" color="white" bg="#1a1a2e" />}
+            </div>
+            <div style={{ display:"flex", gap:6, flexWrap:"wrap", margin:"10px 0" }}>
+              {wait ? chip(false, "Attendance on this phone, not sent")
+                : marked ? chip(true, "Attendance: " + (Number(p.marked) - Number(p.absent)) + " present · " + Number(p.absent) + " absent")
+                : chip(false, "Attendance not taken")}
+              {Number(p.homework_today) > 0 && chip(true, Number(p.homework_today) + " homework given today")}
+              {p.recording && chip(p.recording === "confirmed", "Sakha: " + (SAKHA_SHORT[p.recording] || p.recording))}
+            </div>
+            <div style={{ display:"flex", flexDirection:"column", gap:8 }}>
+              <BigBtn onClick={()=>setView({ kind:"attendance", cls:p.class, section:p.section, period:p.period, subject:p.subject_name })}
+                bg={marked || wait ? "#e2e8f0" : "#2F855A"} color={marked || wait ? "#1e293b" : "white"}>{marked || wait ? "Change attendance" : "Take attendance"}</BigBtn>
+              <div style={{ display:"flex", gap:8 }}>
+                <BigBtn onClick={()=>onOpenTool("sakha", p.class, p.section)} bg="#f1f5f9" color="#1e293b" style={{ flex:1, fontSize:13, padding:"12px 4px" }}>🎙️ Sakha</BigBtn>
+                <BigBtn onClick={()=>onOpenTool("homework", p.class, p.section)} bg="#f1f5f9" color="#1e293b" style={{ flex:1.3, fontSize:13, padding:"12px 4px", whiteSpace:"nowrap" }}>📚 Homework</BigBtn>
+                <BigBtn onClick={()=>onOpenTool("marks", p.class, p.section)} bg="#f1f5f9" color="#1e293b" style={{ flex:1, fontSize:13, padding:"12px 4px" }}>📝 Marks</BigBtn>
+              </div>
+            </div>
+          </Card>
+        );
+      })}
+
+      {data && Number(data.to_review) > 0 && (
+        <Card>
+          <div style={{ fontSize:13, fontWeight:800, color:"#1e293b", marginBottom:8 }}>{Number(data.to_review)} recording(s) are waiting for your yes or no on the topics.</div>
+          <BigBtn onClick={()=>onOpenTool("sakha", null, null)} style={{ width:"100%" }}>Open Sakha</BigBtn>
+        </Card>
+      )}
+
+      {data && !sunday && classes.length > 0 && (noTimetable || more) && (
+        <Card>
+          <Ttl>{noTimetable ? "Your classes" : "Another class or period"}</Ttl>
+          <div style={{ fontSize:11, color:"#64748b", marginBottom:8 }}>Tap a period to take its attendance. A tick means it is already taken today.</div>
+          {classes.map(c=>(
+            <div key={c.class + "-" + c.section} style={{ padding:"8px 0", borderBottom:"1px solid #f1f5f9" }}>
+              <div style={{ fontSize:13, fontWeight:800, color:"#1e293b", marginBottom:6 }}>Class {c.class}-{c.section} <span style={{ fontWeight:600, color:"#64748b", fontSize:11 }}>· {Number(c.students)} students</span></div>
+              <div style={{ display:"flex", gap:6, flexWrap:"wrap" }}>
+                {Array.from({ length:Number(data.max_period) || 0 }, (_, i)=>i + 1).map(n=>{
+                  const done = (c.periods_marked || []).indexOf(n) >= 0;
+                  return (
+                    <button key={n} aria-label={"Class " + c.class + "-" + c.section + " period " + n} onClick={()=>setView({ kind:"attendance", cls:c.class, section:c.section, period:n, pickPeriod:true })}
+                      style={{ minWidth:46, minHeight:46, borderRadius:10, border:"1.5px solid " + (done ? "#C6F6D5" : "#e2e8f0"), background:done ? "#F0FFF4" : "white",
+                        color:done ? "#276749" : "#475569", fontWeight:800, fontSize:12, cursor:"pointer", fontFamily:font }}>{done ? "✓ " : ""}P{n}</button>
+                  );
+                })}
+              </div>
+            </div>
+          ))}
+        </Card>
+      )}
+
+      {data && !sunday && (
+        <div style={{ display:"flex", flexDirection:"column", gap:8 }}>
+          {!noTimetable && !more && classes.length > 0 && <BigBtn onClick={()=>setMore(true)} bg="#f1f5f9" color="#1e293b">Another class or period</BigBtn>}
+          {!noTimetable && <BigBtn onClick={()=>setView({ kind:"timetable" })} bg="#f1f5f9" color="#1e293b">Change my timetable</BigBtn>}
+          {classes.length > 0 && <BigBtn onClick={()=>setView({ kind:"messages", cls:classes[0].class, section:classes[0].section })} bg="#f1f5f9" color="#1e293b">See today's message to parents</BigBtn>}
+        </div>
+      )}
+    </div>
+  );
+}
+
+// ── Principal: only what needs attention ─────────────────────────────────────
+function PrincipalToday({ onOpenTool }) {
+  const [data, setData] = useState(null);
+  const [err, setErr]   = useState("");
+  const [tick, setTick] = useState(0);
+  const [view, setView] = useState(null);     // null | { kind:"messages" }
+  const [open, setOpen] = useState({});
+  const date = dayTodayISO();
+  useEffect(()=>{
+    let alive = true;
+    (async ()=>{
+      const res = await dayRpc("principal_today", { p_date:date });
+      if (!alive) return;
+      if (res.error) { console.error("[needs attention]", res.error); setErr(dayIsNetErr(res.error) ? "No internet. The list could not be loaded." : dbErrText(res.error)); return; }
+      setErr(""); setData(res.data || {});
+    })();
+    return ()=>{ alive = false; };
+  }, [tick]);
+  if (view && view.kind === "messages") return <ParentMessages onClose={()=>setView(null)} />;
+
+  const d = data || {};
+  const missing = d.attendance_missing || [], streak = d.absent_streak || [], away = d.teachers_absent || [];
+  const ap = d.approvals || {}, rec = d.recordings || {}, fees = d.fees_overdue || {}, use = d.usage || { rows:[] };
+  const approvals = Number(ap.students || 0) + Number(ap.syllabus || 0);
+  const recProblems = Number(rec.failed || 0) + Number(rec.stuck || 0);
+  const total = Number(d.sections_total || 0);
+  const items = (missing.length ? 1 : 0) + (streak.length ? 1 : 0) + (away.length ? 1 : 0) + (approvals ? 1 : 0) + (recProblems ? 1 : 0) + (Number(fees.students) ? 1 : 0);
+  const head = (n, title, tone)=>(
+    <div style={{ display:"flex", alignItems:"center", gap:10, marginBottom:8 }}>
+      <div style={{ minWidth:40, height:40, borderRadius:12, background:tone, color:"white", display:"flex", alignItems:"center", justifyContent:"center", fontWeight:900, fontSize:16, padding:"0 8px" }}>{n}</div>
+      <div style={{ fontSize:14, fontWeight:800, color:"#1e293b" }}>{title}</div>
+    </div>);
+  const toggle = (k)=>setOpen(o=>Object.assign({}, o, { [k]:!o[k] }));
+  const never = (use.rows || []).filter(r=>!r.last_sign_in).length;
+
+  return (
+    <div style={{ padding:"16px 16px 90px", display:"flex", flexDirection:"column", gap:12, fontFamily:font }}>
+      <div>
+        <div style={{ fontSize:20, fontWeight:900, color:"#1e293b" }}>Needs attention</div>
+        <div style={{ fontSize:13, color:"#64748b" }}>{dayLong(d.date || date)}</div>
+      </div>
+      {err && <Card><div style={{ fontSize:12, color:"#C53030", fontWeight:600, marginBottom:10 }}>{err}</div><BigBtn onClick={()=>setTick(t=>t + 1)}>Try again</BigBtn></Card>}
+      {!data && !err && <Card><div style={{ fontSize:12, color:"#64748b" }}>Loading…</div></Card>}
+      {data && items === 0 && <DayNote tone="good">Nothing needs you right now.{d.school_day === false ? " It is Sunday." : ""}</DayNote>}
+
+      {data && missing.length > 0 && (
+        <Card>
+          {head(missing.length, "class(es) with no attendance today, of " + total, "#C53030")}
+          <div style={{ display:"flex", gap:6, flexWrap:"wrap" }}>
+            {(open.missing ? missing : missing.slice(0, 8)).map(m=>(
+              <span key={m.class + "-" + m.section} style={{ fontSize:12, fontWeight:700, padding:"6px 10px", borderRadius:10, background:"#FFF5F5", color:"#C53030" }}>{m.class}-{m.section}</span>
+            ))}
+          </div>
+          {missing.length > 8 && <button onClick={()=>toggle("missing")} style={{ marginTop:8, minHeight:44, border:"none", background:"transparent", color:"#2B6CB0", fontWeight:800, fontSize:12, cursor:"pointer", fontFamily:font }}>{open.missing ? "Show fewer" : "Show all " + missing.length}</button>}
+        </Card>
+      )}
+
+      {data && streak.length > 0 && (
+        <Card>
+          {head(streak.length, "student(s) absent 3 or more days in a row", "#C53030")}
+          {streak.map(s=>(
+            <div key={s.student_id} style={{ display:"flex", justifyContent:"space-between", gap:8, padding:"7px 0", borderBottom:"1px solid #f1f5f9", fontSize:13, color:"#1e293b" }}>
+              <span><b>{s.name}</b> · {s.class}-{s.section}</span><span style={{ color:"#C53030", fontWeight:800 }}>{Number(s.days)} days</span>
+            </div>
+          ))}
+        </Card>
+      )}
+
+      {data && away.length > 0 && (
+        <Card>
+          {head(away.length, "teacher(s) away today", "#B7791F")}
+          {away.map((t, i)=><div key={i} style={{ fontSize:13, color:"#1e293b", padding:"5px 0" }}>{t.name} · {t.status}</div>)}
+        </Card>
+      )}
+
+      {data && approvals > 0 && (
+        <Card>
+          {head(approvals, "request(s) waiting for your approval", "#2B6CB0")}
+          <div style={{ fontSize:12, color:"#475569", marginBottom:10 }}>
+            {Number(ap.students || 0)} student change(s) from the office · {Number(ap.syllabus || 0)} syllabus change(s) from teachers
+          </div>
+          <a href="https://agent-edge-unified.vercel.app" style={{ display:"block", minHeight:48, lineHeight:"24px", padding:12, borderRadius:12, background:"#1a1a2e", color:"white", fontWeight:800, fontSize:14, textAlign:"center", textDecoration:"none" }}>Approve in AgentEdge Unified</a>
+        </Card>
+      )}
+
+      {data && recProblems > 0 && (
+        <Card>
+          {head(recProblems, "class recording(s) did not go through", "#B7791F")}
+          <div style={{ fontSize:12, color:"#475569", marginBottom:10 }}>{Number(rec.failed || 0)} failed · {Number(rec.stuck || 0)} not processed for over an hour</div>
+          <BigBtn onClick={()=>onOpenTool("sakha", null, null)} style={{ width:"100%" }}>Open Sakha recordings</BigBtn>
+        </Card>
+      )}
+
+      {data && Number(fees.students) > 0 && (
+        <Card>
+          {head(Number(fees.students), "student(s) with fees past the due date", "#B7791F")}
+          <div style={{ fontSize:12, color:"#475569", marginBottom:10 }}>{Number(fees.installments || 0)} instalment(s) overdue. Amounts and follow-up are in AgentEdge Unified.</div>
+          <a href="https://agent-edge-unified.vercel.app" style={{ display:"block", minHeight:48, lineHeight:"24px", padding:12, borderRadius:12, background:"#1a1a2e", color:"white", fontWeight:800, fontSize:14, textAlign:"center", textDecoration:"none" }}>Open fees in AgentEdge Unified</a>
+        </Card>
+      )}
+
+      {data && (
+        <Card>
+          <Ttl>Is it being used?</Ttl>
+          <div style={{ display:"flex", gap:8, marginBottom:10 }}>
+            {[[Number(use.signed_in_week || 0) + " of " + Number(use.teachers || 0), "teachers signed in this week"],
+              [Number(use.timetable_set || 0) + " of " + Number(use.teachers || 0), "have set a timetable"],
+              [Number(d.absent_today || 0), "students marked absent today"]].map((x, i)=>(
+              <div key={i} style={{ flex:1, background:"#f8fafc", borderRadius:12, padding:10, textAlign:"center" }}>
+                <div style={{ fontSize:17, fontWeight:900, color:"#1e293b" }}>{x[0]}</div>
+                <div style={{ fontSize:10, color:"#64748b", fontWeight:700, marginTop:2 }}>{x[1]}</div>
+              </div>
+            ))}
+          </div>
+          {never > 0 && <div style={{ fontSize:12, color:"#C53030", fontWeight:700, marginBottom:6 }}>{never} teacher(s) have never signed in.</div>}
+          <button onClick={()=>toggle("usage")} style={{ minHeight:44, border:"none", background:"transparent", color:"#2B6CB0", fontWeight:800, fontSize:12, cursor:"pointer", fontFamily:font, padding:0 }}>{open.usage ? "Hide the list" : "Show each teacher"}</button>
+          {open.usage && (use.rows || []).map((r, i)=>(
+            <div key={i} style={{ padding:"7px 0", borderBottom:"1px solid #f1f5f9" }}>
+              <div style={{ display:"flex", justifyContent:"space-between", gap:8, fontSize:13, color:"#1e293b" }}>
+                <b>{r.name}</b><span style={{ color:r.last_sign_in ? "#475569" : "#C53030", fontSize:12 }}>{dayAgo(r.last_sign_in)}</span>
+              </div>
+              <div style={{ fontSize:11, color:"#64748b", marginTop:2 }}>
+                Last 7 days: {Number(r.attendance_periods)} period(s) of attendance · {Number(r.homework)} homework · {Number(r.recordings)} recording(s){r.timetable_set ? "" : " · no timetable"}
+              </div>
+            </div>
+          ))}
+        </Card>
+      )}
+
+      {data && (
+        <div style={{ display:"flex", flexDirection:"column", gap:8 }}>
+          <BigBtn onClick={()=>setView({ kind:"messages" })} bg="#f1f5f9" color="#1e293b">See today's message to parents</BigBtn>
+          <BigBtn onClick={()=>setTick(t=>t + 1)} bg="#f1f5f9" color="#1e293b">Refresh</BigBtn>
+        </div>
+      )}
+    </div>
+  );
+}
 
 // ─── Study / Learn Screen ─────────────────────────────────────────────────────
 
@@ -5352,6 +6279,21 @@ function App() {
   const [events, setEvents]           = useState(INITIAL_EVENTS);
   const [sessionLoading, setSessionLoading] = useState(true);
   const [pwdOpen, setPwdOpen] = useState(false);
+  // Stage 14: Today (teacher) and Needs attention (principal) are the home screens; the older tabs
+  // are under "tools". A shortcut on the home screen opens a tool on the right class.
+  const [toolJump, setToolJump] = useState({ tab:null, n:0 });
+  const toolsGuardRef = useRef(null);
+  const openTool = (tab, cls, section) => {
+    const i = assignments.findIndex(a=>a.class === cls && a.section === section);
+    if (i >= 0) setAsgIdx(i);
+    setToolJump(j=>({ tab, n:j.n + 1 }));
+    setActiveTab("tools");
+  };
+  const goTab = (id) => {
+    if (id === activeTab) return;
+    if (activeTab === "tools" && toolsGuardRef.current) toolsGuardRef.current(()=>setActiveTab(id));
+    else setActiveTab(id);
+  };
   // No internet: say so at the top instead of letting each screen fail in its own way.
   const [online, setOnline] = useState(typeof navigator === "undefined" || navigator.onLine !== false);
   useEffect(()=>{
@@ -5450,6 +6392,7 @@ function App() {
   };
 
   const handleLogout = async () => {
+    lsDrop(ROSTER_CACHE_KEY);   // class lists kept for offline attendance leave the phone with the teacher
     await db.auth.signOut();
     setRole("Student");
     setAssignment(null);
@@ -5469,13 +6412,15 @@ function App() {
       {id:"events", icon:"📅", label:"Events"},
     ],
     Teacher: [
-      {id:"home",   icon:"📋", label:"Admin"},
+      {id:"home",   icon:"☀️", label:"Today"},
+      {id:"tools",  icon:"🧰", label:"All tools"},
     ],
     // STAGE 2: Principal shares AdminPanel with Teacher (unscoped via
     // assignment=null). Stage 4 will add a dedicated Principal view
     // with school-wide dashboards.
     Principal: [
-      {id:"home",   icon:"🏫", label:"Admin"},
+      {id:"home",   icon:"🔔", label:"Attention"},
+      {id:"tools",  icon:"🏫", label:"School"},
     ],
   };
 
@@ -5484,7 +6429,7 @@ function App() {
   const roleLabels = {
     Student:   "👤 Student View",
     Parent:    "👨‍👩‍👧 Parent View",
-    Teacher:   "🔐 Teacher Admin",
+    Teacher:   "👩‍🏫 Teacher",
     Principal: "🏫 Principal View",
   };
 
@@ -5501,7 +6446,9 @@ function App() {
       if (activeTab==="events") return <ParentEvents />;
     }
     if (role==="Teacher" || role==="Principal") {
-      return <AdminPanel students={students} setStudents={setStudents}
+      if (activeTab==="home") return role==="Teacher" ? <TeacherToday onOpenTool={openTool} /> : <PrincipalToday onOpenTool={openTool} />;
+      return <AdminPanel key={"tools-" + toolJump.n} initialTab={toolJump.tab} navGuardRef={toolsGuardRef}
+        students={students} setStudents={setStudents}
         housePoints={housePoints} setHousePoints={setHousePoints}
         events={events} setEvents={setEvents}
         assignment={assignment} assignments={assignments} asgIdx={asgIdx}
@@ -5575,7 +6522,7 @@ function App() {
         width:"100%", maxWidth:pageWidth, background:"white", borderTop:"1px solid #f1f5f9",
         display:"flex", boxShadow:"0 -4px 20px rgba(0,0,0,0.08)", zIndex:100 }}>
         {tabs.map(t=>(
-          <button key={t.id} onClick={()=>setActiveTab(t.id)} style={{ flex:1, padding:"10px 0 8px",
+          <button key={t.id} onClick={()=>goTab(t.id)} style={{ flex:1, padding:"10px 0 8px",
             border:"none", background:"transparent", cursor:"pointer",
             display:"flex", flexDirection:"column", alignItems:"center", gap:2, fontFamily:font,
             borderTop:activeTab===t.id?"2.5px solid #1a1a2e":"2.5px solid transparent" }}>
