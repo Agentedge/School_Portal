@@ -26,11 +26,11 @@ Note: this chapter is NOT the same as the NCERT chapter. The state book includes
 | B | 1.2c | LCM by prime factorisation | 12 questions drafted |
 | B | 1.2d | HCF x LCM = product of the two numbers | 12 questions drafted |
 | B | 1.2e | Last-digit and composite-number arguments (can 6^n end in 0?) | 12 questions drafted |
-| C | 1.2.1a | Terminating decimal to p/q form | to do |
-| C | 1.2.1b | Terminating decimals: denominator of the form 2^n 5^m (Theorems 1.3, 1.4) | to do |
-| C | 1.2.1c | Number of decimal places from the powers of 2 and 5 | to do |
-| C | 1.2.2a | Non-terminating recurring decimals and the repeating block (Theorem 1.5) | to do |
-| C | 1.2.2b | Recurring decimal to p/q form | to do |
+| C | 1.2.1a | Terminating decimal to p/q form | 12 questions written by the generator |
+| C | 1.2.1b | Terminating decimals: denominator of the form 2^n 5^m (Theorems 1.3, 1.4) | 12 questions written by the generator |
+| C | 1.2.1c | Number of decimal places from the powers of 2 and 5 | 12 questions written by the generator |
+| C | 1.2.2a | Non-terminating recurring decimals and the repeating block (Theorem 1.5) | 12 questions written by the generator |
+| C | 1.2.2b | Recurring decimal to p/q form | 12 questions written by the generator |
 | D | 1.3a | Telling rational from irrational numbers | to do |
 | D | 1.3b | If a prime p divides a^2 then p divides a (Theorem 1.6) | to do |
 | D | 1.3c | Proving that the square root of a prime is irrational (proof by contradiction) | to do |
@@ -105,3 +105,12 @@ missing in the online copy. It is taken as 3^n x 4^m here. A teacher should conf
 - Core idea: a number ends in 0 only if 2 and 5 are both prime factors; a sum with a common factor is composite.
 - Must know: reason from the prime factors, not from trying values; "product of primes plus a prime" is composite only when the added prime is a factor of the product.
 - Named mistakes: NEEDFIVE, TRYFEW, SUMPRIME, ODDPRIME, CALC.
+
+## Block C briefs
+
+Kept as data in `class10_mathematics_ch01_blockC.json` (the generator reads briefs as JSON). Textbook facts used:
+Theorems 1.3 to 1.5, Examples 5 and 6, the Do This items on pp. 11-12 and Exercise 1.3 (pp. 10-14).
+Two things for a teacher to confirm from the printed book: (1) the rule "decimal places = the larger of the powers
+of 2 and 5" is used in topic 1.2.1c as a consequence of the book's method; one generated hint calls it "the theorem
+from the textbook"; (2) Exercise 1.3 item 4 was garbled in the online copy and is taken as 43.123456789,
+0.120120012000120000... and 43.123456789 recurring.

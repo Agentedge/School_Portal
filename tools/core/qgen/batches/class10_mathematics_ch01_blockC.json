@@ -1,0 +1,1669 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 1,
+ "chapter_name": "Real Numbers",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), sections 1.2.1 and 1.2.2, Theorems 1.3 to 1.5, Examples 5 and 6, Exercise 1.3 (pp. 10-14). The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "C - rational numbers and their decimal expansions",
+ "written_by": "generator (supabase/functions/qgen), rules-checked and blind-solved; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "1.2.1a",
+   "name": "Terminating decimal to p/q form",
+   "seq": 9,
+   "mistakes": [
+    {
+     "code": "NUM-REAL-TDEC-PLACES",
+     "short": "STEP",
+     "text": "Uses the wrong power of 10 for the number of decimal places (0.0875 written as 875/1000)"
+    },
+    {
+     "code": "NUM-REAL-TDEC-NOTLOWEST",
+     "short": "STEP",
+     "text": "Stops before the fraction is in lowest terms, or cancels only part of the common factor"
+    },
+    {
+     "code": "NUM-REAL-TDEC-WHOLEDROP",
+     "short": "CON",
+     "text": "Leaves out or mishandles the whole-number part (1.04 written as 4/100)"
+    },
+    {
+     "code": "NUM-REAL-TDEC-INVERT",
+     "short": "NOT",
+     "text": "Writes the fraction upside down (q/p instead of p/q)"
+    },
+    {
+     "code": "NUM-REAL-TDEC-CALC",
+     "short": "CE",
+     "text": "Slip while cancelling or dividing"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Express the terminating decimal 0.4 as a rational number p/q in its lowest terms.",
+     "hint": "Write the decimal with 10 in the denominator and divide numerator and denominator by their common factor.",
+     "check": "4/10 == 2/5 and gcd(2, 5) == 1",
+     "opts": [
+      [
+       "4/10",
+       "NUM-REAL-TDEC-NOTLOWEST"
+      ],
+      [
+       "2/5",
+       null
+      ],
+      [
+       "1/25",
+       "NUM-REAL-TDEC-PLACES"
+      ],
+      [
+       "5/2",
+       "NUM-REAL-TDEC-INVERT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A tailor in Hyderabad uses a piece of lace of length 0.75 metres. What is this length expressed as a fraction p/q in lowest terms?",
+     "hint": "Two decimal places correspond to a denominator of 100. Simplify by dividing by 25.",
+     "check": "75/100 == 3/4 and gcd(3, 4) == 1",
+     "opts": [
+      [
+       "3/4",
+       null
+      ],
+      [
+       "15/20",
+       "NUM-REAL-TDEC-NOTLOWEST"
+      ],
+      [
+       "4/3",
+       "NUM-REAL-TDEC-INVERT"
+      ],
+      [
+       "3/40",
+       "NUM-REAL-TDEC-PLACES"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A bottle contains 2.5 litres of mango juice produced in Jagtial. Express this volume as a fraction p/q in lowest terms.",
+     "hint": "Include the whole number 2 in the numerator as 25/10 before simplifying.",
+     "check": "25/10 == 5/2 and gcd(5, 2) == 1",
+     "opts": [
+      [
+       "1/2",
+       "NUM-REAL-TDEC-WHOLEDROP"
+      ],
+      [
+       "25/10",
+       "NUM-REAL-TDEC-NOTLOWEST"
+      ],
+      [
+       "5/2",
+       null
+      ],
+      [
+       "2/5",
+       "NUM-REAL-TDEC-INVERT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "When the decimal 0.08 is written in the form p/q such that p and q have no common factor other than 1, which fraction is obtained?",
+     "hint": "Count the two decimal places to write the denominator as 100, then cancel the common factor 4.",
+     "check": "8/100 == 2/25 and gcd(2, 25) == 1",
+     "opts": [
+      [
+       "4/50",
+       "NUM-REAL-TDEC-NOTLOWEST"
+      ],
+      [
+       "2/250",
+       "NUM-REAL-TDEC-PLACES"
+      ],
+      [
+       "25/2",
+       "NUM-REAL-TDEC-INVERT"
+      ],
+      [
+       "2/25",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Express 1.6 as a rational number p/q in lowest terms.",
+     "hint": "Write 1.6 as 16/10 and divide both numerator and denominator by 2.",
+     "check": "16/10 == 8/5 and gcd(8, 5) == 1",
+     "opts": [
+      [
+       "8/5",
+       null
+      ],
+      [
+       "3/5",
+       "NUM-REAL-TDEC-WHOLEDROP"
+      ],
+      [
+       "16/10",
+       "NUM-REAL-TDEC-NOTLOWEST"
+      ],
+      [
+       "5/8",
+       "NUM-REAL-TDEC-INVERT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Express the terminating decimal 0.375 as a rational number p/q in its simplest form.",
+     "hint": "Three decimal places mean the denominator is 1000. Cancel the highest common factor 125.",
+     "check": "375/1000 == 3/8 and gcd(3, 8) == 1",
+     "opts": [
+      [
+       "75/200",
+       "NUM-REAL-TDEC-NOTLOWEST"
+      ],
+      [
+       "3/8",
+       null
+      ],
+      [
+       "3/80",
+       "NUM-REAL-TDEC-PLACES"
+      ],
+      [
+       "3/7",
+       "NUM-REAL-TDEC-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A farmer in Medak harvested 3.25 quintals of paddy from a test plot. What is this quantity in quintals written in the form p/q in lowest terms?",
+     "hint": "Keep the whole number as part of the numerator: 325/100, then cancel common factors.",
+     "check": "325/100 == 13/4 and gcd(13, 4) == 1",
+     "opts": [
+      [
+       "1/4",
+       "NUM-REAL-TDEC-WHOLEDROP"
+      ],
+      [
+       "13/40",
+       "NUM-REAL-TDEC-PLACES"
+      ],
+      [
+       "13/4",
+       null
+      ],
+      [
+       "65/20",
+       "NUM-REAL-TDEC-NOTLOWEST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In converting the decimal 0.0875 to p/q form, a student begins by writing 875/10000. Which fraction represents this number after dividing numerator and denominator completely by their common factors?",
+     "hint": "Find the greatest common factor of 875 and 10000, which is 125.",
+     "check": "875/10000 == 7/80 and gcd(7, 80) == 1 and 875 // 125 == 7 and 10000 // 125 == 80",
+     "opts": [
+      [
+       "7/8",
+       "NUM-REAL-TDEC-PLACES"
+      ],
+      [
+       "35/400",
+       "NUM-REAL-TDEC-NOTLOWEST"
+      ],
+      [
+       "80/7",
+       "NUM-REAL-TDEC-INVERT"
+      ],
+      [
+       "7/80",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A gold merchant in Warangal measures the mass of a small ring as 2.05 grams. Express this mass as a fraction p/q in lowest terms.",
+     "hint": "Write the decimal as 205/100 and divide both numerator and denominator by 5.",
+     "check": "205/100 == 41/20 and gcd(41, 20) == 1",
+     "opts": [
+      [
+       "41/20",
+       null
+      ],
+      [
+       "1/20",
+       "NUM-REAL-TDEC-WHOLEDROP"
+      ],
+      [
+       "41/200",
+       "NUM-REAL-TDEC-PLACES"
+      ],
+      [
+       "43/20",
+       "NUM-REAL-TDEC-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "During a revision test in Nizamabad, a student was asked to convert 12.04 into p/q form in lowest terms. The student mistakenly wrote 1/25 by dropping the whole-number part. What is the correct fraction p/q in lowest terms?",
+     "hint": "Include 12 in the numerator to get 1204/100, then cancel the common factor 4.",
+     "check": "1204/100 == 301/25 and gcd(301, 25) == 1 and 4/100 == 1/25",
+     "opts": [
+      [
+       "301/250",
+       "NUM-REAL-TDEC-PLACES"
+      ],
+      [
+       "301/25",
+       null
+      ],
+      [
+       "1/25",
+       "NUM-REAL-TDEC-WHOLEDROP"
+      ],
+      [
+       "303/25",
+       "NUM-REAL-TDEC-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A water tanker supplied 4.375 kilolitres of drinking water to a village in Mahabubnagar. What is this volume in kilolitres expressed as a fraction p/q in lowest terms?",
+     "hint": "Write 4375/1000 and divide both numerator and denominator by their greatest common factor, 125.",
+     "check": "4375/1000 == 35/8 and gcd(35, 8) == 1 and 4375 // 125 == 35 and 1000 // 125 == 8",
+     "opts": [
+      [
+       "3/8",
+       "NUM-REAL-TDEC-WHOLEDROP"
+      ],
+      [
+       "175/40",
+       "NUM-REAL-TDEC-NOTLOWEST"
+      ],
+      [
+       "8/35",
+       "NUM-REAL-TDEC-INVERT"
+      ],
+      [
+       "35/8",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "In a physics experiment at a college in Karimnagar, the diameter of a thin wire is measured as 0.0128 cm. Which of the following fractions in lowest terms correctly represents this measurement in cm?",
+     "hint": "Four decimal places give a denominator of 10000. Cancel the common factor 16.",
+     "check": "128/10000 == 8/625 and gcd(8, 625) == 1 and 128 // 16 == 8 and 10000 // 16 == 625",
+     "opts": [
+      [
+       "8/625",
+       null
+      ],
+      [
+       "16/125",
+       "NUM-REAL-TDEC-PLACES"
+      ],
+      [
+       "32/2500",
+       "NUM-REAL-TDEC-NOTLOWEST"
+      ],
+      [
+       "8/615",
+       "NUM-REAL-TDEC-CALC"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "1.2.1b",
+   "name": "Which rational numbers terminate: denominator of the form 2^n × 5^m (Theorems 1.3, 1.4)",
+   "seq": 10,
+   "mistakes": [
+    {
+     "code": "NUM-REAL-TERM-NOREDUCE",
+     "short": "STEP",
+     "text": "Decides from the denominator as written, without first reducing the fraction to lowest terms"
+    },
+    {
+     "code": "NUM-REAL-TERM-BOTH",
+     "short": "CON",
+     "text": "Believes the denominator must contain both 2 and 5 for the decimal to terminate"
+    },
+    {
+     "code": "NUM-REAL-TERM-NUMER",
+     "short": "CON",
+     "text": "Looks at the prime factors of the numerator instead of the denominator"
+    },
+    {
+     "code": "NUM-REAL-TERM-ANY25",
+     "short": "CON",
+     "text": "Thinks it terminates whenever 2 or 5 is among the factors of the denominator, even when another prime is there too"
+    },
+    {
+     "code": "NUM-REAL-TERM-FACTOR",
+     "short": "CE",
+     "text": "Slip in the prime factorisation of the denominator"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "According to Theorem 1.4, a rational number p/q in lowest terms has a terminating decimal expansion if the prime factorisation of q is of the form:",
+     "hint": "Recall the condition on the prime factors of the denominator for a terminating decimal.",
+     "opts": [
+      [
+       "2^n × 5^m, where n and m are non-negative integers",
+       null
+      ],
+      [
+       "2^n × 5^m, where both n and m must be positive integers",
+       "NUM-REAL-TERM-BOTH"
+      ],
+      [
+       "2^n × 3^k × 5^m, where n or m is at least 1",
+       "NUM-REAL-TERM-ANY25"
+      ],
+      [
+       "2^n × 5^m in the prime factorisation of p, regardless of q",
+       "NUM-REAL-TERM-NUMER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of the following correctly explains why the decimal expansion of 13/125 terminates?",
+     "hint": "Express the denominator in prime factor form.",
+     "opts": [
+      [
+       "It does not terminate because 125 has a factor of 3",
+       "NUM-REAL-TERM-FACTOR"
+      ],
+      [
+       "It does not terminate because its denominator lacks the prime factor 2",
+       "NUM-REAL-TERM-BOTH"
+      ],
+      [
+       "It terminates because its denominator 125 = 5³ = 2⁰ × 5³, which is of the form 2^n × 5^m",
+       null
+      ],
+      [
+       "It terminates because the numerator 13 is a prime number",
+       "NUM-REAL-TERM-NUMER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Pravallika wants to identify which of the following rational numbers has a terminating decimal expansion without actual division. Which one should she choose?",
+     "hint": "Find the prime factorisation of each denominator and check which one contains only 2s and 5s.",
+     "check": "40 == 2**3 * 5 and 30 == 2 * 3 * 5 and 24 == 2**3 * 3",
+     "opts": [
+      [
+       "13/40",
+       null
+      ],
+      [
+       "11/30",
+       "NUM-REAL-TERM-ANY25"
+      ],
+      [
+       "17/24",
+       "NUM-REAL-TERM-FACTOR"
+      ],
+      [
+       "16/21",
+       "NUM-REAL-TERM-NUMER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Consider the rational number 23/32. Why does its decimal expansion terminate?",
+     "hint": "Look at the prime factors of 32 and recall that exponents can be zero.",
+     "opts": [
+      [
+       "It terminates because any denominator having 2 as a prime factor terminates, even if other primes are present",
+       "NUM-REAL-TERM-ANY25"
+      ],
+      [
+       "It does not terminate because the denominator must contain both 2 and 5",
+       "NUM-REAL-TERM-BOTH"
+      ],
+      [
+       "It terminates because the numerator 23 is a prime number not divisible by 2 or 5",
+       "NUM-REAL-TERM-NUMER"
+      ],
+      [
+       "It terminates because 32 = 2⁵ = 2⁵ × 5⁰, which is of the form 2^n × 5^m with m = 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Does the fraction 6/15 have a terminating or non-terminating repeating decimal expansion?",
+     "hint": "Always reduce the fraction to its lowest terms before examining the denominator.",
+     "check": "6 / 15 == 2 / 5 and 15 == 3 * 5",
+     "opts": [
+      [
+       "Non-terminating repeating, because the denominator 15 = 3 × 5 contains the prime factor 3",
+       "NUM-REAL-TERM-NOREDUCE"
+      ],
+      [
+       "Terminating, because in lowest terms 6/15 = 2/5 and the denominator is 5 = 2⁰ × 5¹",
+       null
+      ],
+      [
+       "Non-terminating repeating, because 5 alone is not enough; both 2 and 5 must be present in the denominator",
+       "NUM-REAL-TERM-BOTH"
+      ],
+      [
+       "Terminating, because 15 has 5 as a prime factor, and any denominator containing 5 terminates",
+       "NUM-REAL-TERM-ANY25"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In a class activity in Khammam, a teacher writes the rational number 33/660 on the board and asks the class to describe its decimal expansion. Which statement is correct?",
+     "hint": "Cancel common factors between numerator and denominator first.",
+     "check": "33 / 660 == 1 / 20 and 20 == 2**2 * 5 and 660 == 2**2 * 3 * 5 * 11",
+     "opts": [
+      [
+       "Non-terminating repeating, because 660 = 2² × 3 × 5 × 11 contains the prime factors 3 and 11",
+       "NUM-REAL-TERM-NOREDUCE"
+      ],
+      [
+       "Non-terminating repeating, because the numerator 33 has prime factors 3 and 11",
+       "NUM-REAL-TERM-NUMER"
+      ],
+      [
+       "Terminating, because in lowest terms 33/660 = 1/20 and 20 = 2² × 5¹",
+       null
+      ],
+      [
+       "Terminating, because 660 has 2 and 5 among its prime factors",
+       "NUM-REAL-TERM-ANY25"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Chandana was asked to check if 21/112 has a terminating decimal expansion. What is the correct conclusion?",
+     "hint": "Check if 21 and 112 share any common factor before factorising the denominator.",
+     "opts": [
+      [
+       "Non-terminating repeating, because 112 = 2⁴ × 7 contains the prime factor 7",
+       "NUM-REAL-TERM-NOREDUCE"
+      ],
+      [
+       "Terminating, because in lowest terms the fraction is 3/16 and 16 = 2⁴ × 5⁰",
+       null
+      ],
+      [
+       "Non-terminating repeating, because 16 = 2⁴ does not contain the prime factor 5",
+       "NUM-REAL-TERM-BOTH"
+      ],
+      [
+       "Non-terminating repeating, because the numerator 21 has prime factors 3 and 7",
+       "NUM-REAL-TERM-NUMER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Consider the fraction 441/(2² × 5³ × 7²). Does its decimal expansion terminate, and why?",
+     "hint": "Factorise the numerator 441 to see if any prime factors in the denominator cancel out.",
+     "check": "441 == 9 * 7**2 and 2**2 * 5**3 == 500",
+     "opts": [
+      [
+       "It terminates because 7² cancels with 441, leaving the denominator as 2² × 5³",
+       null
+      ],
+      [
+       "It does not terminate because the denominator contains the prime factor 7²",
+       "NUM-REAL-TERM-NOREDUCE"
+      ],
+      [
+       "It does not terminate because the numerator 441 has prime factor 3",
+       "NUM-REAL-TERM-NUMER"
+      ],
+      [
+       "It does not terminate because 441 = 7 × 63, so only one factor of 7 cancels out",
+       "NUM-REAL-TERM-FACTOR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A student was asked whether 27/150 has a terminating decimal expansion:\nStep 1: 150 = 2 × 3 × 5²\nStep 2: Since 2 and 5 are factors of the denominator, the decimal terminates.\nWhat is the error in the student's reasoning?",
+     "hint": "Think about what an extra prime factor like 3 does, and what step was skipped.",
+     "check": "150 == 2 * 3 * 5**2 and 27 / 150 == 9 / 50 and 50 == 2 * 5**2",
+     "opts": [
+      [
+       "The prime factorisation of 150 is incorrect; 150 is actually 2² × 3 × 5",
+       "NUM-REAL-TERM-FACTOR"
+      ],
+      [
+       "The student should have checked the prime factors of the numerator 27 instead of 150",
+       "NUM-REAL-TERM-NUMER"
+      ],
+      [
+       "The decimal terminates only if the powers of 2 and 5 in the denominator are equal",
+       "NUM-REAL-TERM-BOTH"
+      ],
+      [
+       "The student assumed it terminates because 2 and 5 are present, ignoring the extra prime factor 3 without reducing the fraction first",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "What is the smallest natural number k such that (13 × k)/360 has a terminating decimal expansion?",
+     "hint": "Factorise 360 and find which prime factors must be cancelled by the numerator.",
+     "check": "360 == 2**3 * 3**2 * 5 and 360 // 9 == 40 and 40 == 2**3 * 5",
+     "opts": [
+      [
+       "1",
+       "NUM-REAL-TERM-ANY25"
+      ],
+      [
+       "9",
+       null
+      ],
+      [
+       "3",
+       "NUM-REAL-TERM-FACTOR"
+      ],
+      [
+       "13",
+       "NUM-REAL-TERM-NUMER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Raju simplifies the fraction N = 51 / (2⁴ × 3 × 5² × 17) and claims that N has a terminating decimal expansion. Which of the following is the correct evaluation of his claim?",
+     "hint": "Factorise 51 and cancel common factors with the denominator.",
+     "check": "51 == 3 * 17 and (2**4 * 3 * 5**2 * 17) // 51 == 2**4 * 5**2",
+     "opts": [
+      [
+       "His claim is correct; after cancelling 3 × 17 = 51, the denominator becomes 2⁴ × 5², which is of the form 2^n × 5^m",
+       null
+      ],
+      [
+       "His claim is incorrect; the denominator as given contains 3 and 17, so the decimal expansion must be non-terminating repeating",
+       "NUM-REAL-TERM-NOREDUCE"
+      ],
+      [
+       "His claim is correct; any fraction whose denominator contains both 2 and 5 terminates regardless of other prime factors",
+       "NUM-REAL-TERM-ANY25"
+      ],
+      [
+       "His claim is incorrect; after cancelling, the numerator is 1, which lacks prime factors of 2 or 5",
+       "NUM-REAL-TERM-NUMER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Two students, Anitha and Bhanu, are discussing the rational number 63/252.\nAnitha says: '252 = 2² × 3² × 7, so it does not terminate because of the prime factors 3 and 7.'\nBhanu says: 'In lowest terms 63/252 = 1/4 = 1/2², so it terminates.'\nWho is correct, and why?",
+     "hint": "Check whether the theorem condition requires the fraction to be in lowest terms first.",
+     "check": "63 == 3**2 * 7 and 252 == 2**2 * 3**2 * 7 and 252 // 63 == 4",
+     "opts": [
+      [
+       "Anitha is correct; the condition on the denominator must be checked on the original fraction before any simplification",
+       "NUM-REAL-TERM-NOREDUCE"
+      ],
+      [
+       "Neither is correct; even 1/4 does not terminate because the denominator must contain both 2 and 5",
+       "NUM-REAL-TERM-BOTH"
+      ],
+      [
+       "Bhanu is correct; the rational number must be in lowest terms before checking if the denominator is of the form 2^n × 5^m",
+       null
+      ],
+      [
+       "Anitha is correct; the numerator 63 contains prime factors 3 and 7 which prevent the decimal from terminating",
+       "NUM-REAL-TERM-NUMER"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "1.2.1c",
+   "name": "Writing p/(2^n × 5^m) as a decimal; number of decimal places",
+   "seq": 11,
+   "mistakes": [
+    {
+     "code": "NUM-REAL-PLACES-SUM",
+     "short": "CON",
+     "text": "Adds the powers of 2 and 5 to get the number of decimal places"
+    },
+    {
+     "code": "NUM-REAL-PLACES-MIN",
+     "short": "CON",
+     "text": "Takes the smaller of the two powers as the number of decimal places"
+    },
+    {
+     "code": "NUM-REAL-PLACES-NOREDUCE",
+     "short": "STEP",
+     "text": "Does not reduce the fraction first, so counts too many places or uses the wrong denominator"
+    },
+    {
+     "code": "NUM-REAL-PLACES-ONESIDE",
+     "short": "STEP",
+     "text": "Multiplies only the denominator (or uses the wrong multiplier), so the value of the fraction changes"
+    },
+    {
+     "code": "NUM-REAL-PLACES-CALC",
+     "short": "CE",
+     "text": "Slip in the multiplication or in placing the decimal point"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Express the fraction 7/20 in decimal form.",
+     "hint": "Find a power of 5 to multiply both the numerator and the denominator so the denominator becomes a power of 10.",
+     "check": "7 * 5 == 35 and 20 * 5 == 100 and 35 / 100 == 0.35",
+     "opts": [
+      [
+       "0.07",
+       "NUM-REAL-PLACES-ONESIDE"
+      ],
+      [
+       "0.035",
+       "NUM-REAL-PLACES-CALC"
+      ],
+      [
+       "0.35",
+       null
+      ],
+      [
+       "0.7",
+       "NUM-REAL-PLACES-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "After how many decimal places does the decimal expansion of 13/(2³ × 5¹) terminate?",
+     "hint": "For a fraction in simplest form, the number of decimal places equals the greater exponent among the prime factors 2 and 5.",
+     "check": "max(3, 1) == 3 and 3 + 1 == 4 and min(3, 1) == 1",
+     "opts": [
+      [
+       "3",
+       null
+      ],
+      [
+       "4",
+       "NUM-REAL-PLACES-SUM"
+      ],
+      [
+       "1",
+       "NUM-REAL-PLACES-MIN"
+      ],
+      [
+       "2",
+       "NUM-REAL-PLACES-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Sravani bought 3/4 kg of sweets from a shop in Warangal. What is this weight in decimal form?",
+     "hint": "Multiply both numerator and denominator by 5² = 25 to make the denominator 100.",
+     "check": "3 * 25 == 75 and 4 * 25 == 100 and 75 / 100 == 0.75",
+     "opts": [
+      [
+       "0.03",
+       "NUM-REAL-PLACES-ONESIDE"
+      ],
+      [
+       "0.75",
+       null
+      ],
+      [
+       "0.075",
+       "NUM-REAL-PLACES-CALC"
+      ],
+      [
+       "7.5",
+       "NUM-REAL-PLACES-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of the following is the decimal representation of 21/25?",
+     "hint": "Denominator 25 needs to be multiplied by 4 to become 100; multiply the numerator by the same number.",
+     "check": "21 * 4 == 84 and 25 * 4 == 100 and 84 / 100 == 0.84",
+     "opts": [
+      [
+       "0.21",
+       "NUM-REAL-PLACES-ONESIDE"
+      ],
+      [
+       "0.084",
+       "NUM-REAL-PLACES-CALC"
+      ],
+      [
+       "8.4",
+       "NUM-REAL-PLACES-CALC"
+      ],
+      [
+       "0.84",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "If a rational number p/q in its simplest form has q = 2^n × 5^m, where n and m are non-negative integers, then its decimal expansion terminates after how many decimal places?",
+     "hint": "Recall the theorem from the textbook relating the exponents of 2 and 5 to the number of decimal places.",
+     "opts": [
+      [
+       "n + m places",
+       "NUM-REAL-PLACES-SUM"
+      ],
+      [
+       "Minimum of n and m places",
+       "NUM-REAL-PLACES-MIN"
+      ],
+      [
+       "Maximum of n and m places",
+       null
+      ],
+      [
+       "n × m places",
+       "NUM-REAL-PLACES-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "After how many places of decimals will the decimal expansion of 12/160 terminate?",
+     "hint": "First reduce the fraction to its lowest terms before finding the prime factorization of the denominator.",
+     "check": "gcd(12, 160) == 4 and 160 // 4 == 40 and 40 == 2**3 * 5**1 and max(3, 1) == 3 and max(5, 1) == 5",
+     "opts": [
+      [
+       "3",
+       null
+      ],
+      [
+       "5",
+       "NUM-REAL-PLACES-NOREDUCE"
+      ],
+      [
+       "6",
+       "NUM-REAL-PLACES-SUM"
+      ],
+      [
+       "1",
+       "NUM-REAL-PLACES-MIN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A farmer in Nizamabad packs 229/400 quintals of turmeric. What is this quantity expressed in decimal form?",
+     "hint": "Factorize 400 as 2⁴ × 5² and multiply both numerator and denominator by 5² = 25.",
+     "check": "400 == 2**4 * 5**2 and 229 * 25 == 5725 and 5725 / 10000 == 0.5725",
+     "opts": [
+      [
+       "0.0229",
+       "NUM-REAL-PLACES-ONESIDE"
+      ],
+      [
+       "0.5725",
+       null
+      ],
+      [
+       "0.05725",
+       "NUM-REAL-PLACES-CALC"
+      ],
+      [
+       "5.725",
+       "NUM-REAL-PLACES-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Consider the rational number 37/(2² × 5⁵). Without actual division, how many digits are there after the decimal point in its decimal expansion?",
+     "hint": "Check if the fraction is in lowest terms, then identify the larger exponent between 2 and 5.",
+     "check": "max(2, 5) == 5 and 2 + 5 == 7 and min(2, 5) == 2",
+     "opts": [
+      [
+       "7",
+       "NUM-REAL-PLACES-SUM"
+      ],
+      [
+       "2",
+       "NUM-REAL-PLACES-MIN"
+      ],
+      [
+       "10",
+       "NUM-REAL-PLACES-CALC"
+      ],
+      [
+       "5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the decimal expansion of 8/125?",
+     "hint": "Write 125 as 5³ and multiply both numerator and denominator by 2³ = 8.",
+     "check": "125 == 5**3 and 8 * 8 == 64 and 125 * 8 == 1000 and 64 / 1000 == 0.064",
+     "opts": [
+      [
+       "0.064",
+       null
+      ],
+      [
+       "0.008",
+       "NUM-REAL-PLACES-ONESIDE"
+      ],
+      [
+       "0.64",
+       "NUM-REAL-PLACES-CALC"
+      ],
+      [
+       "0.0064",
+       "NUM-REAL-PLACES-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The decimal expansion of the rational number 51/(2³ × 5^k) terminates after exactly 4 decimal places, where k is a positive integer. What is the value of k?",
+     "hint": "Since 51 is not divisible by 2 or 5, the number of decimal places is max(3, k).",
+     "check": "gcd(51, 10) == 1 and max(3, 4) == 4 and 4 - 3 == 1",
+     "opts": [
+      [
+       "1",
+       "NUM-REAL-PLACES-SUM"
+      ],
+      [
+       "4",
+       null
+      ],
+      [
+       "3",
+       "NUM-REAL-PLACES-MIN"
+      ],
+      [
+       "7",
+       "NUM-REAL-PLACES-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Radhika compares the terminating decimal expansions of two rational numbers: P = 28/320 and Q = 13/(2² × 5³). Let p and q be the number of decimal places of P and Q respectively. What are the values of p and q?",
+     "hint": "Be sure to simplify P to its lowest terms before counting its decimal places.",
+     "check": "gcd(28, 320) == 4 and 320 // 4 == 80 and 80 == 2**4 * 5**1 and max(4, 1) == 4 and max(2, 3) == 3",
+     "opts": [
+      [
+       "p = 6 and q = 3",
+       "NUM-REAL-PLACES-NOREDUCE"
+      ],
+      [
+       "p = 4 and q = 5",
+       "NUM-REAL-PLACES-SUM"
+      ],
+      [
+       "p = 4 and q = 3",
+       null
+      ],
+      [
+       "p = 4 and q = 2",
+       "NUM-REAL-PLACES-MIN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Four students in Karimnagar were asked to find the number of decimal places after which the decimal expansion of 36/(2⁵ × 3² × 5¹) terminates. Rajesh says 3, Mahesh says 5, Suresh says 6, and Naresh says 1. Who is correct?",
+     "hint": "Simplify the fraction completely by cancelling all common factors from both the numerator and denominator.",
+     "check": "36 == 2**2 * 3**2 and (2**5 * 3**2 * 5**1) // 36 == 2**3 * 5**1 and max(3, 1) == 3 and max(5, 1) == 5",
+     "opts": [
+      [
+       "Mahesh",
+       "NUM-REAL-PLACES-NOREDUCE"
+      ],
+      [
+       "Suresh",
+       "NUM-REAL-PLACES-SUM"
+      ],
+      [
+       "Naresh",
+       "NUM-REAL-PLACES-MIN"
+      ],
+      [
+       "Rajesh",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "1.2.2a",
+   "name": "Non-terminating recurring decimals and the repeating block (Theorem 1.5)",
+   "seq": 12,
+   "mistakes": [
+    {
+     "code": "NUM-REAL-REC-BLOCK",
+     "short": "STEP",
+     "text": "Takes the wrong repeating block: too few or too many digits, or starts it at the wrong place"
+    },
+    {
+     "code": "NUM-REAL-REC-TERMINATES",
+     "short": "CON",
+     "text": "Says the decimal terminates because the division or the calculator display was stopped after a few digits"
+    },
+    {
+     "code": "NUM-REAL-REC-IRRATIONAL",
+     "short": "CON",
+     "text": "Calls a non-terminating recurring decimal irrational because it never ends"
+    },
+    {
+     "code": "NUM-REAL-REC-NOREDUCE",
+     "short": "STEP",
+     "text": "Decides from the denominator as written, without reducing to lowest terms"
+    },
+    {
+     "code": "NUM-REAL-REC-DIV",
+     "short": "CE",
+     "text": "Slip in the long division or in counting digit positions"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which of the following statements is true about the decimal number 0.4545...?",
+     "hint": "Recall the definition of rational numbers and repeating decimals.",
+     "opts": [
+      [
+       "It is a rational number because its decimal expansion is non-terminating recurring.",
+       null
+      ],
+      [
+       "It is an irrational number because its decimal expansion never ends.",
+       "NUM-REAL-REC-IRRATIONAL"
+      ],
+      [
+       "It is a terminating decimal because it has only two distinct digits.",
+       "NUM-REAL-REC-TERMINATES"
+      ],
+      [
+       "It is a non-terminating recurring decimal with repeating block 454.",
+       "NUM-REAL-REC-BLOCK"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The fraction 2/11 can be written as 0.1818... What is the repeating block of this decimal expansion?",
+     "hint": "Look for the shortest group of digits that repeats after the decimal point.",
+     "opts": [
+      [
+       "1818",
+       "NUM-REAL-REC-BLOCK"
+      ],
+      [
+       "18",
+       null
+      ],
+      [
+       "81",
+       "NUM-REAL-REC-BLOCK"
+      ],
+      [
+       "0.18",
+       "NUM-REAL-REC-TERMINATES"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the decimal expansion of 5/9 obtained by long division?",
+     "hint": "Divide 5 by 9 and observe the remainder at each step.",
+     "check": "5 / 9 > 0.555 and 5 % 9 == 5",
+     "opts": [
+      [
+       "0.55",
+       "NUM-REAL-REC-TERMINATES"
+      ],
+      [
+       "0.4545...",
+       "NUM-REAL-REC-DIV"
+      ],
+      [
+       "0.5555...",
+       null
+      ],
+      [
+       "An irrational number that cannot be written with recurring digits",
+       "NUM-REAL-REC-IRRATIONAL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Swathi wants to find whether 6/15 has a terminating or a non-terminating recurring decimal expansion. Which of the following is correct?",
+     "hint": "Always reduce the fraction to its lowest terms before checking the prime factors of the denominator.",
+     "check": "6 / 15 == 2 / 5 and 2 / 5 == 0.4",
+     "opts": [
+      [
+       "Non-terminating recurring, because the denominator 15 contains the prime factor 3.",
+       "NUM-REAL-REC-NOREDUCE"
+      ],
+      [
+       "Non-terminating recurring, with repeating block 4.",
+       "NUM-REAL-REC-BLOCK"
+      ],
+      [
+       "An irrational number, because 3 divides the denominator.",
+       "NUM-REAL-REC-IRRATIONAL"
+      ],
+      [
+       "Terminating decimal, because 6/15 simplifies to 2/5 whose denominator has only 5 as a prime factor.",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "When converting 1/3 into a decimal by long division, why does the division never end?",
+     "hint": "Think about what remainder appears at each subtraction step.",
+     "opts": [
+      [
+       "The remainder is always 1 and never becomes 0, so the digit 3 repeats endlessly.",
+       null
+      ],
+      [
+       "The division terminates after three steps because 3 decimal places are enough.",
+       "NUM-REAL-REC-TERMINATES"
+      ],
+      [
+       "The repeating block must be written as 33 rather than 3.",
+       "NUM-REAL-REC-BLOCK"
+      ],
+      [
+       "Because the division never stops, 1/3 cannot be a rational number.",
+       "NUM-REAL-REC-IRRATIONAL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the decimal expansion and the repeating block of the rational number 1/6?",
+     "hint": "Divide 1 by 6 and identify the shortest block of digits that repeats.",
+     "check": "1 / 6 > 0.166 and 10 % 6 == 4 and 40 % 6 == 4",
+     "opts": [
+      [
+       "0.1666... with repeating block 16",
+       "NUM-REAL-REC-BLOCK"
+      ],
+      [
+       "0.1666... with repeating block 6",
+       null
+      ],
+      [
+       "0.166 (terminating)",
+       "NUM-REAL-REC-TERMINATES"
+      ],
+      [
+       "0.1555... with repeating block 5",
+       "NUM-REAL-REC-DIV"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The decimal expansion of 2/7 is 0.285714285714... What is the 20th digit after the decimal point?",
+     "hint": "Find the length of the repeating block and compute the remainder of 20 divided by that length.",
+     "check": "20 == 3 * 6 + 2 and 20 % 6 == 2",
+     "opts": [
+      [
+       "5",
+       "NUM-REAL-REC-DIV"
+      ],
+      [
+       "4",
+       "NUM-REAL-REC-BLOCK"
+      ],
+      [
+       "8",
+       null
+      ],
+      [
+       "0",
+       "NUM-REAL-REC-TERMINATES"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Suresh wants to determine whether 77/210 has a terminating or a non-terminating recurring decimal expansion. Which conclusion is correct?",
+     "hint": "Check if 77 and 210 share any common factors before factoring the denominator.",
+     "opts": [
+      [
+       "In lowest terms, 77/210 = 11/30; since 30 = 2 × 3 × 5 contains the prime factor 3, it is non-terminating recurring.",
+       null
+      ],
+      [
+       "Looking at 210 directly, because 210 has a factor 7, 77/210 must be non-terminating without reducing.",
+       "NUM-REAL-REC-NOREDUCE"
+      ],
+      [
+       "77/210 is terminating because long division stops after 4 digits on paper.",
+       "NUM-REAL-REC-TERMINATES"
+      ],
+      [
+       "77/210 simplifies to 11/35, so its prime factors are 5 and 7.",
+       "NUM-REAL-REC-DIV"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "For the rational number 41/75, what is its decimal expansion and its repeating block?",
+     "hint": "Divide 41 by 75 to see which digit repeats.",
+     "check": "410 - 5 * 75 == 35 and 350 - 4 * 75 == 50 and 500 - 6 * 75 == 50",
+     "opts": [
+      [
+       "0.54666... with repeating block 546",
+       "NUM-REAL-REC-BLOCK"
+      ],
+      [
+       "0.546 (terminating decimal)",
+       "NUM-REAL-REC-TERMINATES"
+      ],
+      [
+       "0.55666... with repeating block 6",
+       "NUM-REAL-REC-DIV"
+      ],
+      [
+       "0.54666... with repeating block 6",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi enters 10/13 into a calculator with an 8-digit screen. The screen shows 0.7692307. Ravi claims: '10/13 is terminating because the digits end on the screen, and if it never ended it would be irrational.' How should this claim be evaluated?",
+     "hint": "Consider the actual repeating block of 10/13 and whether non-terminating recurring decimals are rational.",
+     "check": "10 / 13 > 0.7692307 and 10 / 13 < 0.7692308",
+     "opts": [
+      [
+       "Ravi is correct that the decimal terminates because the calculator display has no remainder.",
+       "NUM-REAL-REC-TERMINATES"
+      ],
+      [
+       "Ravi is incorrect on both counts: 10/13 is rational with non-terminating recurring expansion 0.769230769230..., and the display stopped only due to screen size.",
+       null
+      ],
+      [
+       "Ravi is correct that a decimal which does not terminate must be irrational.",
+       "NUM-REAL-REC-IRRATIONAL"
+      ],
+      [
+       "Ravi is incorrect only because the repeating block has 7 digits: 7692307.",
+       "NUM-REAL-REC-BLOCK"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "What is the 50th digit after the decimal point in the decimal expansion of 1/7 = 0.142857142857...?",
+     "hint": "Find the remainder when 50 is divided by the length of the repeating block.",
+     "check": "50 == 8 * 6 + 2 and 50 % 6 == 2",
+     "opts": [
+      [
+       "1",
+       "NUM-REAL-REC-BLOCK"
+      ],
+      [
+       "2",
+       "NUM-REAL-REC-DIV"
+      ],
+      [
+       "4",
+       null
+      ],
+      [
+       "0",
+       "NUM-REAL-REC-TERMINATES"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In the long division of a rational number p/q in lowest terms, why is the decimal expansion guaranteed to repeat if the remainder never becomes 0?",
+     "hint": "Consider the number of possible remainders when dividing by q.",
+     "check": "7 - 1 == 6 and 6 < 7",
+     "opts": [
+      [
+       "When dividing by q, there are at most q - 1 possible non-zero remainders, so one must repeat, making the quotient digits repeat from that point on.",
+       null
+      ],
+      [
+       "The division must always terminate within q - 1 steps because remainders get used up.",
+       "NUM-REAL-REC-TERMINATES"
+      ],
+      [
+       "The repeating block must always have length q digits, starting from the ones place.",
+       "NUM-REAL-REC-BLOCK"
+      ],
+      [
+       "Because the remainders never repeat, the number becomes irrational.",
+       "NUM-REAL-REC-IRRATIONAL"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "1.2.2b",
+   "name": "Recurring decimal to p/q form; telling a rational decimal from one that is not",
+   "seq": 13,
+   "mistakes": [
+    {
+     "code": "NUM-REAL-RTOF-POWER",
+     "short": "STEP",
+     "text": "Multiplies by the wrong power of 10 for the length of the repeating block"
+    },
+    {
+     "code": "NUM-REAL-RTOF-TENS",
+     "short": "CON",
+     "text": "Treats the recurring decimal as if it ended: puts the block over 10, 100 or 1000 (0.6363... written as 63/100)"
+    },
+    {
+     "code": "NUM-REAL-RTOF-NOTLOWEST",
+     "short": "STEP",
+     "text": "Leaves the fraction unreduced or cancels wrongly"
+    },
+    {
+     "code": "NUM-REAL-RTOF-NONREC",
+     "short": "CON",
+     "text": "Takes a decimal with a pattern but no repeating block as rational, or a recurring one as not rational"
+    },
+    {
+     "code": "NUM-REAL-RTOF-CALC",
+     "short": "CE",
+     "text": "Slip in the subtraction or the final division"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "To convert the recurring decimal x = 0.5555... into p/q form, by which power of 10 should both sides of the equation x = 0.5555... be multiplied?",
+     "hint": "Count the number of repeating digits in the recurring block.",
+     "opts": [
+      [
+       "10",
+       null
+      ],
+      [
+       "100",
+       "NUM-REAL-RTOF-POWER"
+      ],
+      [
+       "1000",
+       "NUM-REAL-RTOF-POWER"
+      ],
+      [
+       "9",
+       "NUM-REAL-RTOF-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the rational form p/q of the recurring decimal 0.4444...?",
+     "hint": "Set x = 0.4444..., multiply by 10, and subtract x.",
+     "check": "10 * 4 - 4 == 36 and 36 // 9 == 4 and 9 * 4 == 36",
+     "opts": [
+      [
+       "4/10",
+       "NUM-REAL-RTOF-TENS"
+      ],
+      [
+       "4/9",
+       null
+      ],
+      [
+       "4/99",
+       "NUM-REAL-RTOF-POWER"
+      ],
+      [
+       "4/8",
+       "NUM-REAL-RTOF-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of the following decimal expansions represents an irrational number that cannot be written in p/q form?",
+     "hint": "Recall the condition for a decimal to be irrational: it must be non-terminating and non-recurring.",
+     "opts": [
+      [
+       "0.1212...",
+       "NUM-REAL-RTOF-NONREC"
+      ],
+      [
+       "0.125",
+       "NUM-REAL-RTOF-NONREC"
+      ],
+      [
+       "0.120120012000120000...",
+       null
+      ],
+      [
+       "3.1414...",
+       "NUM-REAL-RTOF-NONREC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Raju writes the recurring decimal 0.7777... as a fraction in p/q form. What is the correct fraction?",
+     "hint": "Subtract x from 10x to eliminate the repeating decimal.",
+     "check": "10 * 7 - 7 == 63 and 63 == 9 * 7 and 63 // 9 == 7",
+     "opts": [
+      [
+       "7/10",
+       "NUM-REAL-RTOF-TENS"
+      ],
+      [
+       "7/90",
+       "NUM-REAL-RTOF-POWER"
+      ],
+      [
+       "7/8",
+       "NUM-REAL-RTOF-CALC"
+      ],
+      [
+       "7/9",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Consider the terminating decimal 43.123456789. When it is expressed in the rational form p/q in lowest terms, what can be concluded about the prime factors of q?",
+     "hint": "Recall the theorem relating terminating decimals to the prime factorisation of their denominator.",
+     "opts": [
+      [
+       "q has prime factors other than 2 and 5",
+       "NUM-REAL-RTOF-NONREC"
+      ],
+      [
+       "q has only 2 or 5 or both as prime factors",
+       null
+      ],
+      [
+       "q cannot be factored because the number is irrational",
+       "NUM-REAL-RTOF-NONREC"
+      ],
+      [
+       "q must have 3 as a prime factor",
+       "NUM-REAL-RTOF-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Express the recurring decimal 0.4545... as a fraction in simplest p/q form.",
+     "hint": "Multiply by 100, subtract x, and reduce the resulting fraction to lowest terms.",
+     "check": "100 * 45 - 45 == 4455 and 4455 == 99 * 45 and 45 // 9 == 5 and 99 // 9 == 11 and gcd(5, 11) == 1",
+     "opts": [
+      [
+       "45/100",
+       "NUM-REAL-RTOF-TENS"
+      ],
+      [
+       "45/99",
+       "NUM-REAL-RTOF-NOTLOWEST"
+      ],
+      [
+       "5/11",
+       null
+      ],
+      [
+       "45/90",
+       "NUM-REAL-RTOF-POWER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Convert 1.2727... into p/q form in lowest terms.",
+     "hint": "Let x = 1.2727..., multiply by 100, subtract x, and divide numerator and denominator by their greatest common divisor.",
+     "check": "127 - 1 == 126 and 126 // 9 == 14 and 99 // 9 == 11 and gcd(14, 11) == 1",
+     "opts": [
+      [
+       "126/99",
+       "NUM-REAL-RTOF-NOTLOWEST"
+      ],
+      [
+       "127/100",
+       "NUM-REAL-RTOF-TENS"
+      ],
+      [
+       "127/99",
+       "NUM-REAL-RTOF-CALC"
+      ],
+      [
+       "14/11",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A student tries to convert 0.6363... into p/q form as follows:\nStep 1: Let x = 0.6363...\nStep 2: 10x = 6.3636...\nStep 3: 10x - x = 6.3636... - 0.6363... = 5.7273...\nStep 4: x = 5.7273 / 9\nWhere did the student make the first mistake?",
+     "hint": "Look at the number of repeating digits to decide the appropriate multiplier.",
+     "check": "(100 - 1) * 7 == 63 * 11 and 100 * 63 - 63 == 6237 and 6237 == 99 * 63",
+     "opts": [
+      [
+       "In Step 2, the student should have multiplied by 100 because the repeating block has two digits",
+       null
+      ],
+      [
+       "In Step 2, the student should have multiplied by 1000",
+       "NUM-REAL-RTOF-POWER"
+      ],
+      [
+       "In Step 1, because 0.6363... is irrational and cannot be written as p/q",
+       "NUM-REAL-RTOF-NONREC"
+      ],
+      [
+       "In Step 3, because 10x - x equals 8x",
+       "NUM-REAL-RTOF-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Sneha in Warangal converts 0.1818... into p/q form in lowest terms. What is the value of p + q?",
+     "hint": "First find the fraction 18/99, simplify it to lowest terms p/q, then add p and q.",
+     "check": "18 // 9 == 2 and 99 // 9 == 11 and gcd(2, 11) == 1 and 2 + 11 == 13",
+     "opts": [
+      [
+       "117",
+       "NUM-REAL-RTOF-NOTLOWEST"
+      ],
+      [
+       "13",
+       null
+      ],
+      [
+       "59",
+       "NUM-REAL-RTOF-TENS"
+      ],
+      [
+       "6",
+       "NUM-REAL-RTOF-POWER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Convert the mixed recurring decimal 0.1666... into simplest p/q form.",
+     "hint": "Multiply by 100 and by 10, then subtract the two equations.",
+     "check": "100 - 10 == 90 and 16 - 1 == 15 and 15 // 15 == 1 and 90 // 15 == 6 and gcd(1, 6) == 1",
+     "opts": [
+      [
+       "1/6",
+       null
+      ],
+      [
+       "15/90",
+       "NUM-REAL-RTOF-NOTLOWEST"
+      ],
+      [
+       "4/25",
+       "NUM-REAL-RTOF-TENS"
+      ],
+      [
+       "16/99",
+       "NUM-REAL-RTOF-POWER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Find the sum of 0.3333... and 0.8333... as a single fraction in lowest terms.",
+     "hint": "Convert each recurring decimal to its simplest rational form p/q before adding.",
+     "check": "10 - 1 == 9 and 3 // 3 == 1 and 9 // 3 == 3 and 83 - 8 == 75 and 75 // 15 == 5 and 90 // 15 == 6 and 1 * 2 + 5 == 7 and gcd(7, 6) == 1",
+     "opts": [
+      [
+       "116/99",
+       "NUM-REAL-RTOF-POWER"
+      ],
+      [
+       "29/25",
+       "NUM-REAL-RTOF-TENS"
+      ],
+      [
+       "7/6",
+       null
+      ],
+      [
+       "14/12",
+       "NUM-REAL-RTOF-NOTLOWEST"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A mathematics teacher in Nizamabad asks students to examine three decimal numbers:\nNumber I: 43.123456789\nNumber II: 0.120120012000120000...\nNumber III: 43.123456789123456789...\nA student claims: 'All three are rational numbers because each has a distinct pattern, and in every case the denominator q has only 2 and 5 as prime factors.'\nWhich of the following is the correct evaluation of the student's claim?",
+     "hint": "Distinguish between terminating, recurring, and non-terminating non-recurring decimals, and consider what each implies about q.",
+     "check": "10**9 == (2**9) * (5**9) and 999999999 % 3 == 0 and 3 != 2 and 3 != 5",
+     "opts": [
+      [
+       "The claim is correct because any decimal with an identifiable pattern is rational.",
+       "NUM-REAL-RTOF-NONREC"
+      ],
+      [
+       "Number II is rational, but its denominator q has prime factors other than 2 and 5.",
+       "NUM-REAL-RTOF-NONREC"
+      ],
+      [
+       "Number III is terminating, so the prime factors of its denominator q are only 2 and 5.",
+       "NUM-REAL-RTOF-TENS"
+      ],
+      [
+       "The claim is incorrect: Number I has q of the form 2^n × 5^m, Number II is not rational, and Number III has prime factors of q other than 2 and 5.",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
