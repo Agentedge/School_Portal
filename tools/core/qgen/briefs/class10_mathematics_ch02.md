@@ -32,11 +32,11 @@ gap and the worked answers make the meaning clear in most places. Where they do 
 | B | 9 | 2.4.1b | Every set is a subset of itself; the empty set is a subset of every set; proper subsets; N, W, Z, Q, R as a chain | 12 questions drafted |
 | B | 10 | 2.4.1c | Listing all the subsets of a set | 12 questions drafted |
 | V | 11 | 2.5a | Venn diagrams | blocked: every question needs a picture |
-| C | 12 | 2.6.1a | Union of sets | to write |
-| C | 13 | 2.6.2a | Intersection of sets | to write |
-| C | 14 | 2.6.2b | Disjoint sets | to write |
-| C | 15 | 2.6.3a | Difference of sets: A - B and B - A | to write |
-| C | 16 | 2.6a | Results that link the operations (union and intersection with the empty set, union when one set is a subset of the other, B ∪ A, A - B against B - A) | to write |
+| C | 12 | 2.6.1a | Union of sets | 12 questions drafted |
+| C | 13 | 2.6.2a | Intersection of sets | 12 questions drafted |
+| C | 14 | 2.6.2b | Disjoint sets | 12 questions drafted |
+| C | 15 | 2.6.3a | Difference of sets: A - B and B - A | 12 questions drafted |
+| C | 16 | 2.6a | Results that link the operations (union and intersection with the empty set, union when one set is a subset of the other, B ∪ A, A - B against B - A) | 12 questions drafted |
 | D | 17 | 2.7a | Equal sets | to write |
 | D | 18 | 2.7b | Equal sets through subsets: each is a subset of the other | to write |
 | D | 19 | 2.8a | Finite and infinite sets | to write |
@@ -213,3 +213,95 @@ For a teacher to confirm from the printed book:
 - Medium tests: counting the subsets of {x, y, z}, two-element subsets of {a, b, c, d}, finding the missing subset of {1, 4, 9}, subsets of {10, 100, 1000} that contain 10.
 - Hard tests: all 16 subsets of {a, b, c, d} and those with more than two elements, a guessed pattern against a full list, subsets of {1, 2, 3, 4} that contain 4.
 - Named mistakes: NOEMPTY, NOSELF, MISS, REPEAT, ELEMENTS.
+
+## Block C briefs
+
+Textbook facts used (pp. 38-42 and the summary on p. 49; the page headers of the online copy are out of order here, so
+a page number may be one page off): the absent students (A = {Roja, Ramu, Ravi} absent on Tuesday,
+B = {Ramu, Preethi, Haneef} absent on Wednesday; K = {Roja, Ramu, Ravi, Haneef, Preethi} absent on either day;
+L = {Ramu} absent on both days); "the union of A and B is the set which consists of all the elements of A or B", with
+the rule {x : x is in A or x is in B}; Example 1 (A = {2, 5, 6, 8}, B = {5, 7, 9, 1}, union {1, 2, 5, 6, 7, 8, 9}, "the
+common element 5 was taken only once"); Example 2 (A = {a, e, i, o, u}, B = {a, i, u}, the union is A: "union of a set A
+and its subset B is the set A itself"); Example 3 (A = {1, 2, 3, 4}, B = {2, 4, 6, 8}, union {1, 2, 3, 4, 6, 8});
+the intersection is "the set of all elements which are common in both A and B", with the rule {x : x is in A and x is
+in B}; Example 4 (A = {5, 6, 7, 8}, B = {7, 8, 9, 10}, intersection {7, 8}); Example 5 (A = {1, 2, 3}, B = {3, 4, 5},
+intersection {3}); disjoint sets (A = {1, 3, 5, 7} and B = {2, 4, 6, 8} have no common elements, "such sets are known as
+disjoint sets"); Do This p. 40 (A = {2, 4, 6, 8, 10, 12} and B = {3, 6, 9, 12, 15}; A = {6, 9, 11} with the empty set;
+A = {1, 2, ..., 10} and B = {2, 3, 5, 7}; A = {4, 5, 6} and B = {7, 8}: show that A ∪ B = B ∪ A); Try This p. 40
+(A = {2, 3, 5} with the empty set; A = {1, 2, 3, 4} and B = {1, 2, ..., 8}: what do you notice; A = {1, ..., 6} and
+B = {2, 4, 6, 8, 10}); Think and Discuss p. 41 (why the intersection of two disjoint sets is the null set);
+the difference A - B is "the set of elements which belong to A but do not belong to B"; the opening example
+A = {1, 3, 5, 7, 9}, B = {3, 5, 7}, A - B = {1, 9}; Example 6 (A = {1, 2, 3, 4, 5}, B = {4, 5, 6, 7}, A - B = {1, 2, 3},
+B - A = {6, 7}); Do This p. 42 (V = {4, 5, 6, 7, 8, 9} and B = {1, 4, 9, 16, 25}); Think and Discuss p. 42 (A - B, B - A
+and the intersection are mutually disjoint); Exercise 2.2 items 1 (A = {1, 2, 3, 4}, B = {1, 2, 3, 5, 6}), 2
+(A = {0, 2, 4}), 3 (A = {2, 4, 6, 8, 10}, B = {3, 6, 9, 12, 15}), 6 (A = {3, 6, ..., 21}, D = {5, 10, 15, 20}) and
+7 (which pairs are disjoint).
+
+For a teacher to confirm from the printed book:
+1. The signs for union, intersection and the empty set are missing in the online copy almost everywhere. The questions
+   type the usual signs ∪ and ∩ as special characters, write the difference as A - B with an ordinary minus sign, and
+   write { } for the empty set. Check that ∪ and ∩ show properly on the school's phones before these reach students.
+2. The book says the union has "all the elements of A or B". The questions spell this out as "in A, or in B, or in both".
+3. On p. 41 the book calls B "the prime numbers less than 10" but prints B = {3, 5, 7}, without 2 (this is how the online
+   copy reads; please look at the printed page). The answer A - B = {1, 9} is the same either way. 2.6.3a question 2
+   uses the two sets as printed and does not call B the primes. 2.6.3a question 10 uses the full set {2, 3, 5, 7}, so
+   that B - A = {2}.
+4. The Note after the definition of A - B has lost its sign. It is taken as "A - B is not equal to B - A", which is what
+   Example 6 shows. 2.6a question 10 goes one step further than the book: when A and B are the same set, both
+   differences are { }, so "never equal" is too strong.
+5. The book states only one linking result as a rule: the union of a set and its subset is the set itself (after
+   Example 2). The others (union and intersection with the empty set, A ∪ B = B ∪ A, the intersection of a set and its
+   subset, the three mutually disjoint parts) are only set as Do This, Try This, Think and Discuss or exercise items.
+   Topic 2.6a asks them on given sets, and every answer is recomputed by the checker. 2.6a question 8 asks the idea of
+   Example 2 backwards (if A ∪ B = A, what does that say about B).
+6. The operation sign cannot be read in Do This p. 40 items 2 and 3, Try This p. 40 item 2 and Exercise 2.2 items 1, 2,
+   4 and 5. The questions use the same sets with an operation chosen here: {6, 9, 11} with the empty set as a union
+   (2.6a question 1), {2, 3, 5} with the empty set as an intersection (2.6a question 2), {0, 2, 4} as intersections
+   (2.6a question 7), Exercise 2.2 item 1 as intersections both ways round (2.6a question 9). Exercise 2.2 item 5
+   (natural, even, odd and prime numbers) is not used.
+7. The book explains disjoint sets by one example and the words "no common elements". That their intersection is the
+   empty set comes from the figure beside the example and the Think and Discuss item. 2.6.2b questions 5 and 11 rest on it.
+8. The Venn diagrams of Examples 3, 5 and 6 are not used. Their sets and printed answers are.
+9. Many questions use new sets of the same kind as the book's (factors of 12, 18, 24 and 36, multiples of 2, 3, 4, 5 and
+   6, a missing element k, finding a set from its union, intersection or difference). Every such answer is recomputed by
+   the checker.
+
+### 2.6.1a Union of sets
+- Core idea: A ∪ B has every element that is in A or in B. An element that is in both is written once.
+- Must know: "or" takes in the elements that are in both sets; the union is not the list of common elements; the number of elements of A ∪ B is not always the two counts added.
+- Easy tests: the meaning, the absent students, Example 1, counting the union of Example 3, what "x is in A ∪ B" tells us.
+- Medium tests: the Do This sets, factors of 6 and of 8, finding B from A and A ∪ B, correcting a union written with repeats.
+- Hard tests: the numbers from 1 to 12 that are outside the union of the multiples of 2 and of 3, counting the three-element sets B that give a known union, judging "4 elements and 5 elements, so 9".
+- Named mistakes: COMMON, REPEAT, ONLY, ONESET, MISS.
+
+### 2.6.2a Intersection of sets
+- Core idea: A ∩ B has only the elements that are in A and also in B. It is a set, even when it has one element.
+- Must know: "and" means both conditions; {3} is a set and 3 is a number; the intersection can be the whole of one set; 1 is a common factor of any two numbers.
+- Easy tests: the meaning, the absent students, Example 4, Example 5, the rule in words.
+- Medium tests: the Do This sets, factors of 12 and of 18, finding B from A and A ∩ B, the multiples of 2 and of 3 up to 20.
+- Hard tests: a missing element k that must make a second common element, judging two claims when A is inside B, the common factors of 24 and 36 (how many, and the largest).
+- Named mistakes: UNION, ONESET, MISS, BRACES, SMALLER.
+
+### 2.6.2b Disjoint sets
+- Core idea: two sets are disjoint when no element is in both. Their intersection is the empty set { }.
+- Must know: one common element is enough to say "not disjoint"; "different sets" does not mean "disjoint"; the size or the look of the sets decides nothing; { } is not {0}.
+- Easy tests: the meaning, the book's example, picking the disjoint pair (Exercise 2.2 item 7), a pair with one common element, the intersection of disjoint sets.
+- Medium tests: even numbers against primes (2 is in both), choosing a set disjoint from {3, 6, 9, 12}, the values of k that keep two sets disjoint, why multiples of 4 and odd numbers are disjoint.
+- Hard tests: the largest limit k that keeps multiples of 3 and multiples of 5 disjoint, judging { } against {0}, the three parts "only in A", "only in B" and "in both" tested two at a time.
+- Named mistakes: DIFFERENT, ZERO, MISS, LOOK, REVERSE.
+
+### 2.6.3a Difference of sets
+- Core idea: A - B has the elements of A that are not in B. Start with the first set and take out what the second set also has.
+- Must know: the order matters (A - B and B - A are found from different sets); it is not subtraction of numbers or of counts; when the sets have no common element nothing is taken out.
+- Easy tests: the meaning, the book's opening example, Example 6 both ways round, the rule in words.
+- Medium tests: Exercise 2.2 item 3, the Do This sets V and B, counting A - D from Exercise 2.2 item 6, finding B from A and A - B.
+- Hard tests: odd numbers against prime numbers less than 10 (both differences), judging "A - B always has fewer elements than A" with disjoint sets, rebuilding A and B from A - B, B - A and A ∩ B.
+- Named mistakes: SWAP, COMMON, BOTH, SUBTRACT, MISS.
+
+### 2.6a Results that link the operations
+- Core idea: a few results save work: joining the empty set changes nothing, the intersection with the empty set is empty, the union of a set and its subset is the bigger set, and the order of the two sets does not matter in a union or an intersection but does matter in a difference.
+- Must know: the union with { } is the set itself and the intersection with { } is { } (not the other way round); when A is a subset of B, A ∪ B = B and A ∩ B = A; { } is not {0}; one example cannot prove a rule for all sets.
+- Easy tests: {6, 9, 11} joined with { }, {2, 3, 5} intersected with { }, Example 2, A ∪ B against B ∪ A for {4, 5, 6} and {7, 8}, A - B against B - A for Example 6.
+- Medium tests: Try This with A inside B, {0, 2, 4} with { } and with itself, what A ∪ B = A says about B, A ∩ B against B ∩ A.
+- Hard tests: judging "A - B and B - A can never be equal", joining A - B with A ∩ B to get A back, judging "the unions are equal, so the differences are equal too".
+- Named mistakes: EMPTYMIX, SUBMIX, ORDER, ZERO, CALC, ONECASE.
