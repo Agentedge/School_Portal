@@ -38,10 +38,10 @@ The online copy prints no answers for the exercises of this chapter.
 | C | 12 | 4.2.3c | From the ratios to consistent or inconsistent and the number of solutions | 12 questions drafted |
 | C | 13 | 4.2.3d | Finding k or p so that a pair has a unique solution, no solution or infinitely many (Try This p. 87) | 12 questions drafted |
 | C | 14 | 4.2.3e | Writing a second equation so that the lines intersect, are parallel or coincide (Exercise 4.1 item 7) | 12 questions drafted |
-| D | 15 | 4.2.3f | Word problems about counts: bees and flowers, benches, quiz, pants and skirts (Example 4, Exercise 4.1 items 3, 4, 9) | to write |
-| D | 16 | 4.2.3g | Word problems about prices and rectangles (Example 5, Exercise 4.1 items 5, 6, 8) | to write |
-| D | 17 | 4.3.1a | Substitution method: writing one variable in terms of the other and putting it into the other equation | to write |
-| D | 18 | 4.3.1b | Solving a pair by substitution and checking the answer (Example 6, Do This p. 92) | to write |
+| D | 15 | 4.2.3f | Word problems about counts: bees and flowers, benches, quiz, pants and skirts (Example 4, Exercise 4.1 items 3, 4, 9) | 12 questions drafted |
+| D | 16 | 4.2.3g | Word problems about prices and rectangles (Example 5, Exercise 4.1 items 5, 6, 8) | 12 questions drafted |
+| D | 17 | 4.3.1a | Substitution method: writing one variable in terms of the other and putting it into the other equation | 12 questions drafted |
+| D | 18 | 4.3.1b | Solving a pair by substitution and checking the answer (Example 6, Do This p. 92) | 12 questions drafted |
 | E | 19 | 4.3.2a | Elimination method: making the coefficients of one variable equal; when to add and when to subtract | to write |
 | E | 20 | 4.3.2b | Solving a pair by elimination (Example 7, Do This p. 93) | to write |
 | E | 21 | 4.3.2c | Word problems: notes, marks, taxi fare, pages (Examples 8 and 9, Exercise 4.2 items 4 and 8) | to write |
@@ -54,7 +54,7 @@ The online copy prints no answers for the exercises of this chapter.
 | G | 28 | 4.4d | Speed, distance and time: train and car (Example 14, Exercise 4.3 item 2 ii) | to write |
 | G | 29 | 4.4e | Boat going upstream and downstream (Exercise 4.3 item 2 i) | to write |
 
-At 5 Easy + 4 Medium + 3 Hard, 29 topics are 348 questions. Blocks A (60), B (48) and C (60) are drafted: 168 questions. Blocks D to G are still to write.
+At 5 Easy + 4 Medium + 3 Hard, 29 topics are 348 questions. Blocks A (60), B (48), C (60) and D (48) are drafted: 216 questions. Blocks E to G are still to write.
 No topic of this chapter is blocked for pictures: the book prints the tables of values beside its graphs, so the
 graph questions can be asked from the tables and in words. Drawing a graph itself cannot be tested by these questions.
 
@@ -343,3 +343,94 @@ For a teacher to confirm from the printed book:
 - Medium tests: a parallel line with a given x number, a pair with exactly one solution, a "parallel" line that is the same line, a pair with no solution.
 - Hard tests: a parallel line through (1, 1), judging three equations written for Exercise 4.1 item 7, the lines for different values of c.
 - Named mistakes: ALLMULT, PARTMULT, CONSTCHG, LOOKDIFF, RATIOERR.
+
+## Block D briefs
+
+Textbook facts used (pp. 87-92): Example 4 (bees and flowers: one bee on each flower leaves one bee over, two bees
+on each flower leave one flower empty; x - y - 1 = 0 with the points (0, -1), (1, 0), (2, 1), (3, 2), (4, 3) and
+x - 2y + 2 = 0 with the points (0, 1), (2, 2), (4, 3), (6, 4); 4 bees and 3 flowers); Example 5 (a plot with
+perimeter 32 m; length + 2 m and breadth - 1 m keep the area; l + b = 16 with (6, 10), (8, 8), (10, 6), (12, 4),
+(14, 2) and l - 2b + 2 = 0 with (6, 4), (8, 5), (10, 6), (12, 7), (14, 8); length 10 m and breadth 6 m);
+Exercise 4.1 item 3 (Neha's pants and skirts), item 4 (10 students in a quiz, girls 4 more than boys), item 5
+(5 pencils and 7 pens for ₹50, 7 pencils and 5 pens for ₹46), item 6 (half the perimeter 36 m, length 4 m more
+than the width), item 8 (length - 5 and breadth + 2: area 80 less; length + 10 and breadth - 5: area 50 more) and
+item 9 (3 on a bench leaves 1 student, 4 on a bench leaves 1 bench empty); section 4.3 (a graph is not convenient
+for points such as (-1.75, 3.3) or (4/13, 1/19)); the five steps of the substitution method in 4.3.1; Example 6
+(2x - y = 5 and 3x + 2y = 11: y = 2x - 5, 3x + 2(2x - 5) = 11, 7x = 21, x = 3, y = 1, checked); Do This p. 92
+items 1, 2 and 3; from p. 93, the pair of Example 7 (3x + 2y = 11 and 2x + 3y = 4, solution (5, -2)), used once
+as a pair to solve by substitution.
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 4.1 or for the Do This on p. 92. The answers used here are worked
+   out and recomputed by the checker: item 3, 1 pair of pants and no skirt; item 4, 7 girls and 3 boys; item 5,
+   pencil ₹3 and pen ₹5; item 6, 20 m by 16 m; item 8, length 40 and breadth 30; item 9, 5 benches and 16 students;
+   Do This item 1, x = -2 and y = -1; item 2, x = 3 and y = -2; item 3, x = -21 and y = 17. Please compare with the
+   book's answer page.
+2. Do This p. 92 items 4, 5 and 6 are garbled online (fractions and a sign lost; item 5 prints "13" where 1.3 is
+   likely). They are not used.
+3. Item 3 has the answer "no skirt". The book's story says Neha went to buy pants and skirts; our wording does not
+   say she bought some of each, because the blind solver pointed out that this would make "no answer is possible"
+   defensible. 4.2.3f question 7 has that as a wrong option (a count can be 0). Please say if the class treats this
+   differently.
+4. The book solves Examples 4 and 5 and Exercise 4.1 by drawing graphs. A graph cannot be asked for here, so the
+   questions give the book's tables, or ask the student to test the answers against the story. A student may also
+   solve them by algebra; the answer is the same.
+5. Exercise 4.1 item 9 is read as "3 students on each bench leaves 1 student; 4 students on each bench leaves
+   1 bench empty". Please check the wording on the printed page.
+6. New situations of the same kind as the book's, with our own numbers, all recomputed: a hall where 5 in a row
+   leaves 3 children standing and 6 in a row leaves one row empty (9 rows, 48 children); a garden with 6 bees
+   (4 flowers, 2 bees left over); the quiz told another way (2 girls replaced by 2 boys makes the numbers equal);
+   a plot with perimeter 44 m (14 m by 8 m, area 112 m²); the cost of 2 pencils and 3 pens (₹21); which of a
+   pencil and a pen costs more (a pen, by ₹2); the pair x + y = 2 and 2x - 2y = 1 (x = 5/4, y = 3/4), chosen
+   because its solution is not a whole-number point, which is the book's reason for algebra; 3x + 2y = k and
+   2x - 3y = k with one value given (working backwards).
+7. 4.2.3g question 12 compares the two bills without finding the prices (the first bill has 2 more pens and 2 fewer
+   pencils and is ₹4 more). This is the thinking of the model method (pp. 79-80), not of the graph.
+8. 4.3.1a question 8 asks what happens when the expression is put back into the equation it came from (5 = 5, which
+   tells nothing). The book does not show this; it only says "substitute in the other equation". The question does
+   NOT say that a true statement always means "nothing new": a dependent pair also ends in a true statement, and
+   the book does not treat that case in 4.3.1. No question asks about it.
+9. 4.3.1a questions 9 and 11 say that the variable with coefficient 1 or -1 is the easy one to start with, and that
+   either equation may be used first. The book does this in Example 6 without saying it in words.
+10. 4.3.1a question 10 and 4.3.1b questions 7 and 12 have fractions in the working ((11 - 3x)/2, (9 - 3y)/2).
+    Example 6 has none. Hold them back if the class has only done pairs like Example 6.
+11. The rupee sign ₹, the raised 2 in m² and the multiplication sign × are typed as special characters. Check that
+    they show properly on the school's phones.
+12. Many questions use the same few stories and pairs, and one can give away another: 4.2.3f questions 3, 9 and 10
+    (bees); questions 4 and 12 (quiz); questions 5, 6 and 11 (benches); 4.2.3g questions 1, 2 and 9 (the plot);
+    questions 3 and 11 (the garden); questions 4, 8 and 12 (pencils and pens); nearly all of 4.3.1a with 4.3.1b
+    questions 1, 2, 3 and 8 (Example 6); 4.3.1b questions 5 and 11; questions 6 and 10. They also overlap with
+    Block A (4.1a questions 5 to 8, 10 and 11 ask for the equations of the same stories). The quiz picker must not
+    serve two of them in one sitting.
+
+### 4.2.3f Word problems about counts
+- Core idea: each sentence of the story is one condition; the answer is the pair of counts that fits both, and it is checked against the story, not only against the equations.
+- Must know: "one left over" adds 1 to the side that has more; "one flower (bench) left empty" takes a whole flower (bench) away, so 2(y - 1), not 2y - 1; a count is a whole number and can be 0, never negative; an answer that fits one condition only is not an answer.
+- Easy tests: saying the bee condition in words, bees for 3 flowers, the common point of the book's two tables, the quiz, students for 5 benches.
+- Medium tests: benches, pants and skirts, rows in a hall, judging an answer checked in one condition only.
+- Hard tests: a garden with 6 bees (working backwards), judging three equations for the benches, the quiz told another way.
+- Named mistakes: LEFTSIDE, EMPTY, ONECOND, SWAP, ADDCMP, COUNTVAL, ARITH.
+
+### 4.2.3g Word problems about prices and rectangles
+- Core idea: perimeter gives one linear condition; an area condition becomes linear when the product is multiplied out and lb goes from both sides; two bills give two conditions on two prices.
+- Must know: half the perimeter is l + b; "reduced by 80" means the new area is lb - 80; the first number of a point is the length; answer what is asked (an area, a cost), not a middle step.
+- Easy tests: the common point of the book's tables, the check of the area condition, the garden, the prices that fit both bills, the expression for the new area.
+- Medium tests: item 8 by testing, the second condition of item 8 as a linear equation, the cost of 2 pencils and 3 pens, judging "12 m and 4 m".
+- Hard tests: the area of a plot with perimeter 44 m, judging l + w = 72, which of pencil and pen costs more and by how much.
+- Named mistakes: PERIM, EXPAND, DIRECTION, SWAP, ONECOND, NOTASKED.
+
+### 4.3.1a Substitution method: one variable in terms of the other, put into the other equation
+- Core idea: from one equation write one variable in terms of the other; put that expression, in a bracket, into the OTHER equation; one variable is left.
+- Must know: a term moved across changes sign; divide every term by the coefficient; keep the bracket and multiply all of it; the expression never goes back into its own equation; algebra is used because a graph cannot be read exactly for points such as (4/13, 1/19).
+- Easy tests: why algebra, the first step, y from 2x - y = 5, the substituted equation of Example 6, x from x + 2y = -1.
+- Medium tests: x from 2x + 3y = 9, substituting x = y - 1, putting the expression back into its own equation, which variable to start with.
+- Hard tests: starting from the second equation of Example 6 (fractions), judging two students' ways, finding k and y from x = 4.
+- Named mistakes: SIGN, WRONGPLACE, NOBRACKET, NODIV, ORDER, PURPOSE.
+
+### 4.3.1b Solving a pair by substitution and checking the answer
+- Core idea: solve the one-variable equation, put the value back to get the other variable, then check both values in both given equations.
+- Must know: multiply out the bracket fully; find both variables; write x and y the right way round; a pair of values that fits one equation only is not the solution; the solution need not be whole numbers.
+- Easy tests: Example 6, x from 3x + 2(2x - 5) = 11, y from x = 3, how to check, Do This item 1.
+- Medium tests: Do This items 2 and 3, judging a bracket slip, a pair with the solution (5/4, 3/4).
+- Hard tests: finding x and k from y = -2, judging a check done in one equation, the pair of Example 7 by substitution.
+- Named mistakes: SIGN, HALF, SWAP, NOCHECK, CALC.

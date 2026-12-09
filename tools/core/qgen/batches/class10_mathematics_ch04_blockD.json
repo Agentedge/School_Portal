@@ -1,0 +1,1361 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 4,
+ "chapter_name": "Pair of Linear Equations in Two Variables",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014): Example 4 and Example 5 (pp. 87-89), Exercise 4.1 items 3, 4, 5, 6, 8 and 9 (pp. 90-91), section 4.3 Algebraic methods and 4.3.1 Substitution method with Example 6 and the Do This on p. 92 (pp. 91-92). The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "D - word problems about counts, prices and rectangles, and the substitution method",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "4.2.3f",
+   "name": "Word problems about counts: bees and flowers, benches, quiz, pants and skirts",
+   "seq": 15,
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ-COUNTS-LEFTSIDE",
+     "short": "CON",
+     "text": "Handles 'left over' or 'more than' wrongly: puts it on the wrong side (x = y - 1 for one bee left over) or leaves it out"
+    },
+    {
+     "code": "ALG-LINEQ-COUNTS-EMPTY",
+     "short": "CON",
+     "text": "Reads 'one flower (or bench, or row) is left empty' wrongly: forgets the empty one, adds one instead of taking one away, or takes 1 from the product (2y - 1 in place of 2(y - 1))"
+    },
+    {
+     "code": "ALG-LINEQ-COUNTS-ONECOND",
+     "short": "STEP",
+     "text": "Uses or checks only one of the two conditions: gives numbers that fit one condition but not the other"
+    },
+    {
+     "code": "ALG-LINEQ-COUNTS-SWAP",
+     "short": "CON",
+     "text": "Gives the two numbers the wrong way round (the number of flowers as the number of bees)"
+    },
+    {
+     "code": "ALG-LINEQ-COUNTS-ADDCMP",
+     "short": "CON",
+     "text": "Adds the two numbers when the story compares them, or compares them when the story gives a total"
+    },
+    {
+     "code": "ALG-LINEQ-COUNTS-COUNTVAL",
+     "short": "CON",
+     "text": "Forgets what a count can be: refuses 0 as a number of things, or accepts a negative number or a fraction as a count"
+    },
+    {
+     "code": "ALG-LINEQ-COUNTS-ARITH",
+     "short": "CE",
+     "text": "Slip in the working: an expansion such as 4(b - 1), or the last step of finding the second number"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Some bees come to some flowers. One bee sits on each flower, and one bee is left over. Which sentence says the same thing?",
+     "hint": "Every flower has a bee, and there is still a bee without a flower.",
+     "opts": [
+      [
+       "The number of bees is one more than the number of flowers",
+       null
+      ],
+      [
+       "The number of flowers is one more than the number of bees",
+       "ALG-LINEQ-COUNTS-LEFTSIDE"
+      ],
+      [
+       "The bees and the flowers together are 1",
+       "ALG-LINEQ-COUNTS-ADDCMP"
+      ],
+      [
+       "The number of bees is two less than twice the number of flowers",
+       "ALG-LINEQ-COUNTS-ONECOND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "There are 3 flowers. Two bees sit on each flower, but one flower is left empty. How many bees are there?",
+     "hint": "Only 3 - 1 = 2 flowers have bees on them.",
+     "check": "2*(3 - 1) == 4 and 2*3 - 1 == 5 and 2*3 == 6 and 2*3 + 1 == 7",
+     "opts": [
+      [
+       "5",
+       "ALG-LINEQ-COUNTS-EMPTY"
+      ],
+      [
+       "4",
+       null
+      ],
+      [
+       "6",
+       "ALG-LINEQ-COUNTS-EMPTY"
+      ],
+      [
+       "7",
+       "ALG-LINEQ-COUNTS-LEFTSIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For the bees (x) and flowers (y) the book gets x - y - 1 = 0 and x - 2y + 2 = 0. Its tables give the points (0, -1), (1, 0), (2, 1), (3, 2), (4, 3) for the first line and (0, 1), (2, 2), (4, 3), (6, 4) for the second. How many bees and flowers are there?",
+     "hint": "Look for the point that is in both tables.",
+     "check": "4 - 3 - 1 == 0 and 4 - 2*3 + 2 == 0 and 2 - 1 - 1 == 0 and 2 - 2*1 + 2 != 0 and 6 - 2*4 + 2 == 0 and 6 - 4 - 1 != 0 and 3 - 4 - 1 != 0",
+     "opts": [
+      [
+       "2 bees and 1 flower",
+       "ALG-LINEQ-COUNTS-ONECOND"
+      ],
+      [
+       "3 bees and 4 flowers",
+       "ALG-LINEQ-COUNTS-SWAP"
+      ],
+      [
+       "4 bees and 3 flowers",
+       null
+      ],
+      [
+       "6 bees and 4 flowers",
+       "ALG-LINEQ-COUNTS-ONECOND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "10 students took part in a quiz. The number of girls is 4 more than the number of boys. How many girls and how many boys took part?",
+     "hint": "The two numbers must add up to 10 and differ by 4.",
+     "check": "7 + 3 == 10 and 7 - 3 == 4 and 6 + 4 == 10 and 6 - 4 != 4 and 9 - 5 == 4 and 9 + 5 != 10 and 3 - 7 != 4",
+     "opts": [
+      [
+       "6 girls and 4 boys",
+       "ALG-LINEQ-COUNTS-ONECOND"
+      ],
+      [
+       "3 girls and 7 boys",
+       "ALG-LINEQ-COUNTS-SWAP"
+      ],
+      [
+       "9 girls and 5 boys",
+       "ALG-LINEQ-COUNTS-ONECOND"
+      ],
+      [
+       "7 girls and 3 boys",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A classroom has 5 benches. When 3 students sit on each bench, 1 student is left without a seat. How many students are there?",
+     "hint": "Seats taken: 3 on each of 5 benches. Then add the student who is left.",
+     "check": "3*5 + 1 == 16 and 3*5 - 1 == 14 and 3*5 == 15 and 5 + 3 == 8",
+     "opts": [
+      [
+       "16",
+       null
+      ],
+      [
+       "14",
+       "ALG-LINEQ-COUNTS-LEFTSIDE"
+      ],
+      [
+       "15",
+       "ALG-LINEQ-COUNTS-LEFTSIDE"
+      ],
+      [
+       "8",
+       "ALG-LINEQ-COUNTS-ADDCMP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In a classroom, if 3 students sit on each bench, 1 student is left without a seat. If 4 students sit on each bench, 1 bench is left empty. How many benches and how many students are there?",
+     "hint": "With b benches: students = 3b + 1, and also students = 4(b - 1). Test each answer in both.",
+     "check": "16 == 3*5 + 1 and 16 == 4*(5 - 1) and 13 == 3*4 + 1 and 13 != 4*(4 - 1) and 7 == 3*2 + 1 and 7 == 4*2 - 1 and 7 != 4*(2 - 1) and 8 == 3*3 - 1 and 8 != 3*3 + 1",
+     "opts": [
+      [
+       "4 benches and 13 students",
+       "ALG-LINEQ-COUNTS-ONECOND"
+      ],
+      [
+       "5 benches and 16 students",
+       null
+      ],
+      [
+       "2 benches and 7 students",
+       "ALG-LINEQ-COUNTS-EMPTY"
+      ],
+      [
+       "3 benches and 8 students",
+       "ALG-LINEQ-COUNTS-LEFTSIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Neha went to a sale to buy pants and skirts. Asked how many of each she bought, she said: 'The number of skirts is two less than twice the number of pants. It is also four less than four times the number of pants.' What did she buy?",
+     "hint": "With p pants: skirts = 2p - 2 and skirts = 4p - 4. Try p = 1.",
+     "check": "0 == 2*1 - 2 and 0 == 4*1 - 4 and 2 == 2*2 - 2 and 2 != 4*2 - 4 and 1 != 2*0 - 2",
+     "opts": [
+      [
+       "No answer is possible, because a number of skirts cannot be 0",
+       "ALG-LINEQ-COUNTS-COUNTVAL"
+      ],
+      [
+       "2 pants and 2 skirts",
+       "ALG-LINEQ-COUNTS-ONECOND"
+      ],
+      [
+       "No pants and 1 skirt",
+       "ALG-LINEQ-COUNTS-SWAP"
+      ],
+      [
+       "1 pair of pants and no skirt",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In a hall, if 5 children sit in each row, 3 children are left standing. If 6 children sit in each row, one row is left empty. How many rows and how many children are there?",
+     "hint": "With r rows: children = 5r + 3 and children = 6(r - 1).",
+     "check": "48 == 5*9 + 3 and 48 == 6*(9 - 1) and 23 == 5*4 + 3 and 23 == 6*4 - 1 and 23 != 6*(4 - 1) and 12 == 5*3 - 3 and 12 == 6*(3 - 1) and 12 != 5*3 + 3 and 5*9 == 45",
+     "opts": [
+      [
+       "9 rows and 48 children",
+       null
+      ],
+      [
+       "4 rows and 23 children",
+       "ALG-LINEQ-COUNTS-EMPTY"
+      ],
+      [
+       "3 rows and 12 children",
+       "ALG-LINEQ-COUNTS-LEFTSIDE"
+      ],
+      [
+       "9 rows and 45 children",
+       "ALG-LINEQ-COUNTS-ARITH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For the bees and flowers (one bee on each flower leaves one bee over; two bees on each flower leave one flower empty) a student answers '2 bees and 1 flower'. He says: 'I checked. With one bee on the flower, one bee is left over.' What is wrong?",
+     "hint": "Now try the second condition with 2 bees and 1 flower.",
+     "check": "2 == 1 + 1 and 2 != 2*(1 - 1) and 4 == 3 + 1 and 4 == 2*(3 - 1) and 1 != 2 + 1",
+     "opts": [
+      [
+       "Nothing is wrong: the answer fits the story",
+       "ALG-LINEQ-COUNTS-ONECOND"
+      ],
+      [
+       "The first condition fails: with 2 bees and 1 flower no bee is left over",
+       "ALG-LINEQ-COUNTS-ARITH"
+      ],
+      [
+       "Only the first condition was checked. Two bees on the one flower leave no flower empty, so the second condition fails",
+       null
+      ],
+      [
+       "The numbers are the wrong way round: it should be 1 bee and 2 flowers",
+       "ALG-LINEQ-COUNTS-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In another garden there are 6 bees. When one bee sits on each flower, some bees are left over. When two bees sit on each flower, one flower is left empty. How many flowers are there, and how many bees were left over the first time?",
+     "hint": "Use the second condition first: 6 = 2 × (flowers - 1).",
+     "check": "6 == 2*(4 - 1) and 6 - 4 == 2 and 6 == 2*3 and 6 - 3 == 3 and 6 + 4 == 10",
+     "opts": [
+      [
+       "3 flowers, and 3 bees were left over",
+       "ALG-LINEQ-COUNTS-EMPTY"
+      ],
+      [
+       "4 flowers, and 1 bee was left over",
+       "ALG-LINEQ-COUNTS-ONECOND"
+      ],
+      [
+       "4 flowers, and 10 bees were left over",
+       "ALG-LINEQ-COUNTS-ADDCMP"
+      ],
+      [
+       "4 flowers, and 2 bees were left over",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "In a classroom, when 4 students sit on each bench, 1 bench is left empty. For b benches and s students Ravi writes s = 4(b - 1), Sita writes s = 4b - 4 and Kiran writes s = 4b - 1. Who is right?",
+     "hint": "An empty bench takes away 4 seats, not 1. Multiply out 4(b - 1).",
+     "check": "all(4*(b - 1) == 4*b - 4 for b in range(1, 20)) and 4*(5 - 1) == 16 and 4*5 - 1 != 16 and 4*(5 + 1) != 16",
+     "opts": [
+      [
+       "Only Ravi: 4(b - 1) and 4b - 4 are different equations",
+       "ALG-LINEQ-COUNTS-ARITH"
+      ],
+      [
+       "Ravi and Sita: their equations are the same, and Kiran takes away 1 seat where a whole bench of 4 seats is empty",
+       null
+      ],
+      [
+       "Only Kiran: one bench empty means one less",
+       "ALG-LINEQ-COUNTS-EMPTY"
+      ],
+      [
+       "None of them: it should be s = 4(b + 1)",
+       "ALG-LINEQ-COUNTS-EMPTY"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "10 students took part in a quiz. If 2 of the girls had been replaced by 2 boys, the number of girls and the number of boys would have been equal. How many girls and how many boys took part?",
+     "hint": "Girls - 2 = boys + 2, so the girls are 4 more than the boys. The total is still 10.",
+     "check": "7 + 3 == 10 and 7 - 2 == 3 + 2 and 6 + 4 == 10 and 6 - 2 != 4 + 2 and 9 - 2 == 5 + 2 and 9 + 5 != 10 and 3 - 2 != 7 + 2",
+     "opts": [
+      [
+       "6 girls and 4 boys",
+       "ALG-LINEQ-COUNTS-ONECOND"
+      ],
+      [
+       "7 girls and 3 boys",
+       null
+      ],
+      [
+       "3 girls and 7 boys",
+       "ALG-LINEQ-COUNTS-SWAP"
+      ],
+      [
+       "9 girls and 5 boys",
+       "ALG-LINEQ-COUNTS-ONECOND"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.2.3g",
+   "name": "Word problems about prices and rectangles",
+   "seq": 16,
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ-PRICERECT-PERIM",
+     "short": "CON",
+     "text": "Mixes up perimeter, half the perimeter and area: takes l + b as the whole perimeter, halves or doubles once too often, or adds the sides where the area is wanted"
+    },
+    {
+     "code": "ALG-LINEQ-PRICERECT-EXPAND",
+     "short": "CE",
+     "text": "Slip in multiplying out a product such as (l + 10)(b - 5): loses a term or a sign"
+    },
+    {
+     "code": "ALG-LINEQ-PRICERECT-DIRECTION",
+     "short": "CON",
+     "text": "Changes a side the wrong way (adds where the story takes away), or puts 'reduced by' and 'increased by' on the wrong side of the area equation"
+    },
+    {
+     "code": "ALG-LINEQ-PRICERECT-SWAP",
+     "short": "CON",
+     "text": "Gives the two values the wrong way round: the length as the breadth, or the price of a pen as the price of a pencil"
+    },
+    {
+     "code": "ALG-LINEQ-PRICERECT-ONECOND",
+     "short": "STEP",
+     "text": "Uses or checks only one of the two conditions: gives values that fit one condition but not the other"
+    },
+    {
+     "code": "ALG-LINEQ-PRICERECT-NOTASKED",
+     "short": "STEP",
+     "text": "Does not answer what was asked: stops at a middle step, or gives another quantity (the cost of one of each, the sum l + b) in place of the one wanted"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A rectangular plot has length l and breadth b, in metres. The book gets l + b = 16 and l - 2b + 2 = 0. Its tables give (6, 10), (8, 8), (10, 6), (12, 4), (14, 2) for the first line and (6, 4), (8, 5), (10, 6), (12, 7), (14, 8) for the second. What are the length and the breadth?",
+     "hint": "Which point is in both tables? The first number is l.",
+     "check": "10 + 6 == 16 and 10 - 2*6 + 2 == 0 and 6 - 2*10 + 2 != 0 and 8 + 8 == 16 and 8 - 2*8 + 2 != 0 and 12 - 2*7 + 2 == 0 and 12 + 7 != 16",
+     "opts": [
+      [
+       "Length 10 m, breadth 6 m",
+       null
+      ],
+      [
+       "Length 6 m, breadth 10 m",
+       "ALG-LINEQ-PRICERECT-SWAP"
+      ],
+      [
+       "Length 8 m, breadth 8 m",
+       "ALG-LINEQ-PRICERECT-ONECOND"
+      ],
+      [
+       "Length 12 m, breadth 7 m",
+       "ALG-LINEQ-PRICERECT-ONECOND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A plot is 10 m long and 6 m broad. The story says: 'If the length is increased by 2 m and the breadth is decreased by 1 m, the area stays the same.' Which working checks this condition?",
+     "hint": "Find the new length and the new breadth, then compare the two areas.",
+     "check": "(10 + 2)*(6 - 1) == 10*6 and 12*7 == 84 and 2*(12 + 5) == 34 and 2*(10 + 6) == 32",
+     "opts": [
+      [
+       "10 + 6 = 16, half of the perimeter 32",
+       "ALG-LINEQ-PRICERECT-ONECOND"
+      ],
+      [
+       "12 × 7 = 84 and 10 × 6 = 60",
+       "ALG-LINEQ-PRICERECT-DIRECTION"
+      ],
+      [
+       "2 × (12 + 5) = 34 and 2 × (10 + 6) = 32",
+       "ALG-LINEQ-PRICERECT-PERIM"
+      ],
+      [
+       "12 × 5 = 60 and 10 × 6 = 60",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Half the perimeter of a rectangular garden is 36 m. Its length is 4 m more than its width. What are the length and the width?",
+     "hint": "Half the perimeter is length + width. The two numbers add up to 36 and differ by 4.",
+     "check": "20 + 16 == 36 and 20 - 16 == 4 and 11 + 7 == 18 and 11 - 7 == 4 and 18 + 18 == 36 and 16 - 20 != 4",
+     "opts": [
+      [
+       "Length 11 m, width 7 m",
+       "ALG-LINEQ-PRICERECT-PERIM"
+      ],
+      [
+       "Length 20 m, width 16 m",
+       null
+      ],
+      [
+       "Length 16 m, width 20 m",
+       "ALG-LINEQ-PRICERECT-SWAP"
+      ],
+      [
+       "Length 18 m, width 18 m",
+       "ALG-LINEQ-PRICERECT-ONECOND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "5 pencils and 7 pens together cost ₹50. 7 pencils and 5 pens of the same kinds together cost ₹46. Which prices fit both bills?",
+     "hint": "Work out both bills for each answer.",
+     "check": "5*3 + 7*5 == 50 and 7*3 + 5*5 == 46 and 5*5 + 7*3 == 46 and 5*6.5 + 7*2.5 == 50 and 7*6.5 + 5*2.5 != 46 and abs(7*4 + 5*3.6 - 46) < 1e-9 and abs(5*4 + 7*3.6 - 50) > 0.1",
+     "opts": [
+      [
+       "Pencil ₹5, pen ₹3",
+       "ALG-LINEQ-PRICERECT-SWAP"
+      ],
+      [
+       "Pencil ₹6.50, pen ₹2.50",
+       "ALG-LINEQ-PRICERECT-ONECOND"
+      ],
+      [
+       "Pencil ₹3, pen ₹5",
+       null
+      ],
+      [
+       "Pencil ₹4, pen ₹3.60",
+       "ALG-LINEQ-PRICERECT-ONECOND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A plot has length l and breadth b. The length is increased by 2 m and the breadth is decreased by 1 m. Which expression is the area of the new plot?",
+     "hint": "Area = new length × new breadth.",
+     "opts": [
+      [
+       "(l + 2) + (b - 1)",
+       "ALG-LINEQ-PRICERECT-PERIM"
+      ],
+      [
+       "(l - 2)(b + 1)",
+       "ALG-LINEQ-PRICERECT-DIRECTION"
+      ],
+      [
+       "(l + 2)(b - 1)",
+       null
+      ],
+      [
+       "lb + 2 - 1",
+       "ALG-LINEQ-PRICERECT-EXPAND"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In a rectangle, if the length is reduced by 5 units and the breadth is increased by 2 units, the area is reduced by 80 square units. If the length is increased by 10 units and the breadth is decreased by 5 units, the area is increased by 50 square units. Which length and breadth fit both conditions?",
+     "hint": "For each answer find the old area and the two new areas.",
+     "check": "(40 - 5)*(30 + 2) == 40*30 - 80 and (40 + 10)*(30 - 5) == 40*30 + 50 and (30 - 5)*(40 + 2) != 30*40 - 80 and (15 - 5)*(20 + 2) == 15*20 - 80 and (15 + 10)*(20 - 5) != 15*20 + 50 and (20 + 10)*(20 - 5) == 20*20 + 50 and (20 - 5)*(20 + 2) != 20*20 - 80",
+     "opts": [
+      [
+       "Length 15, breadth 20",
+       "ALG-LINEQ-PRICERECT-ONECOND"
+      ],
+      [
+       "Length 30, breadth 40",
+       "ALG-LINEQ-PRICERECT-SWAP"
+      ],
+      [
+       "Length 20, breadth 20",
+       "ALG-LINEQ-PRICERECT-ONECOND"
+      ],
+      [
+       "Length 40, breadth 30",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In a rectangle with length l and breadth b, if the length is increased by 10 units and the breadth is decreased by 5 units, the area is increased by 50 square units. Which linear equation does this give?",
+     "hint": "(l + 10)(b - 5) = lb + 50. Multiply out; lb goes from both sides.",
+     "check": "all((l + 10)*(b - 5) - (l*b + 50) == -5*(l - 2*b + 20) for l in range(1, 30) for b in range(1, 30)) and all((l + 10)*(b - 5) - (l*b - 50) == -5*(l - 2*b) for l in range(1, 30) for b in range(1, 30))",
+     "opts": [
+      [
+       "l - 2b = -20",
+       null
+      ],
+      [
+       "l - 2b = 0",
+       "ALG-LINEQ-PRICERECT-DIRECTION"
+      ],
+      [
+       "l - 2b = -10",
+       "ALG-LINEQ-PRICERECT-EXPAND"
+      ],
+      [
+       "l - 2b = 20",
+       "ALG-LINEQ-PRICERECT-EXPAND"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "5 pencils and 7 pens together cost ₹50. 7 pencils and 5 pens of the same kinds together cost ₹46. What do 2 pencils and 3 pens cost?",
+     "hint": "First find the price of one pencil and of one pen (try small whole numbers in both bills).",
+     "check": "5*3 + 7*5 == 50 and 7*3 + 5*5 == 46 and 2*3 + 3*5 == 21 and 2*5 + 3*3 == 19 and 3 + 5 == 8 and 2*6.5 + 3*2.5 == 20.5",
+     "opts": [
+      [
+       "₹19",
+       "ALG-LINEQ-PRICERECT-SWAP"
+      ],
+      [
+       "₹21",
+       null
+      ],
+      [
+       "₹8",
+       "ALG-LINEQ-PRICERECT-NOTASKED"
+      ],
+      [
+       "₹20.50",
+       "ALG-LINEQ-PRICERECT-ONECOND"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A rectangular plot has a perimeter of 32 m. If its length is increased by 2 m and its breadth is decreased by 1 m, the area stays the same. A student answers 'length 12 m, breadth 4 m, because 12 + 4 = 16'. Judge the answer.",
+     "hint": "The perimeter fits. Now compare the areas 12 × 4 and 14 × 3.",
+     "check": "2*(12 + 4) == 32 and (12 + 2)*(4 - 1) == 42 and 12*4 == 48 and (10 + 2)*(6 - 1) == 10*6",
+     "opts": [
+      [
+       "Right: the perimeter is 2 × 16 = 32 m",
+       "ALG-LINEQ-PRICERECT-ONECOND"
+      ],
+      [
+       "Wrong: 12 + 4 = 16, so the perimeter is 16 m and not 32 m",
+       "ALG-LINEQ-PRICERECT-PERIM"
+      ],
+      [
+       "Wrong: the new area is 14 × 3 = 42 m², not 12 × 4 = 48 m², so the area changes",
+       null
+      ],
+      [
+       "Wrong: the new area is 14 × 5 = 70 m²",
+       "ALG-LINEQ-PRICERECT-DIRECTION"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A rectangular plot has a perimeter of 44 m. If its length is increased by 2 m and its breadth is decreased by 1 m, the area stays the same. What is the area of the plot?",
+     "hint": "l + b = 22, and (l + 2)(b - 1) = lb gives l = 2b - 2. Find l and b first.",
+     "check": "2*(14 + 8) == 44 and (14 + 2)*(8 - 1) == 14*8 and 14*8 == 112 and (10 + 2)*(6 - 1) == 10*6 and 2*(10 + 6) != 44 and 2*(12 + 10) == 44 and (12 + 2)*(10 - 1) != 12*10 and 12*10 == 120",
+     "opts": [
+      [
+       "60 m²",
+       "ALG-LINEQ-PRICERECT-ONECOND"
+      ],
+      [
+       "120 m²",
+       "ALG-LINEQ-PRICERECT-ONECOND"
+      ],
+      [
+       "22 m²",
+       "ALG-LINEQ-PRICERECT-NOTASKED"
+      ],
+      [
+       "112 m²",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Half the perimeter of a rectangular garden is 36 m, and its length is 4 m more than its width. A student says: 'The perimeter is 2 × 36, so l + w = 72.' He gets length 38 m and width 34 m. Judge.",
+     "hint": "What does half the perimeter of a rectangle equal?",
+     "check": "20 + 16 == 36 and 20 - 16 == 4 and 38 + 34 == 72 and 38 - 34 == 4 and 11 + 7 == 18",
+     "opts": [
+      [
+       "Right: length 38 m and width 34 m",
+       "ALG-LINEQ-PRICERECT-PERIM"
+      ],
+      [
+       "Wrong: l + w = 18, so the garden is 11 m by 7 m",
+       "ALG-LINEQ-PRICERECT-PERIM"
+      ],
+      [
+       "Wrong: half the perimeter is already l + w = 36, so the garden is 20 m by 16 m",
+       null
+      ],
+      [
+       "Wrong: the width is the bigger side, so the length is 16 m and the width 20 m",
+       "ALG-LINEQ-PRICERECT-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "5 pencils and 7 pens together cost ₹50. 7 pencils and 5 pens of the same kinds together cost ₹46. Which costs more, a pencil or a pen, and by how much?",
+     "hint": "The first bill has 2 more pens and 2 fewer pencils than the second, and it is ₹4 more.",
+     "check": "5*3 + 7*5 == 50 and 7*3 + 5*5 == 46 and 5 - 3 == 2 and 50 - 46 == 4 and 3 + 5 == 8",
+     "opts": [
+      [
+       "A pen, by ₹2",
+       null
+      ],
+      [
+       "A pencil, by ₹2",
+       "ALG-LINEQ-PRICERECT-SWAP"
+      ],
+      [
+       "A pen, by ₹4",
+       "ALG-LINEQ-PRICERECT-NOTASKED"
+      ],
+      [
+       "A pen, by ₹8",
+       "ALG-LINEQ-PRICERECT-NOTASKED"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.3.1a",
+   "name": "Substitution method: writing one variable in terms of the other and putting it into the other equation",
+   "seq": 17,
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ-SUBEXP-SIGN",
+     "short": "SE",
+     "text": "Sign slip when a term is moved across or a minus sign stands before a bracket: from 2x - y = 5 writes y = 5 - 2x or y = 2x + 5"
+    },
+    {
+     "code": "ALG-LINEQ-SUBEXP-WRONGPLACE",
+     "short": "STEP",
+     "text": "Puts the expression in the wrong place: back into the equation it came from, or in place of the other letter"
+    },
+    {
+     "code": "ALG-LINEQ-SUBEXP-NOBRACKET",
+     "short": "CE",
+     "text": "Does not multiply the whole expression: writes 2(2x - 5) as 4x - 5, or multiplies only one side of an equation"
+    },
+    {
+     "code": "ALG-LINEQ-SUBEXP-NODIV",
+     "short": "CE",
+     "text": "Handles the coefficient wrongly when making one letter the subject: from 2x + 3y = 9 writes x = 9 - 3y, or divides only one term"
+    },
+    {
+     "code": "ALG-LINEQ-SUBEXP-ORDER",
+     "short": "STEP",
+     "text": "Does not know the order of the steps: starts by adding the equations or by checking, or mixes this method up with another"
+    },
+    {
+     "code": "ALG-LINEQ-SUBEXP-PURPOSE",
+     "short": "CON",
+     "text": "Does not see what the method is for: thinks a graph always gives exact values, or that the answer depends on which equation is used first"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Why does the book turn from graphs to algebraic methods for solving a pair of linear equations?",
+     "hint": "Think of plotting a point like (4/13, 1/19) on graph paper.",
+     "opts": [
+      [
+       "A graph gives a wrong answer for every pair of equations",
+       "ALG-LINEQ-SUBEXP-PURPOSE"
+      ],
+      [
+       "The graph is not convenient when the solution is a point such as (-1.75, 3.3) or (4/13, 1/19), which cannot be read exactly",
+       null
+      ],
+      [
+       "Algebra can be used only when the solution is made of whole numbers",
+       "ALG-LINEQ-SUBEXP-PURPOSE"
+      ],
+      [
+       "The two lines of a pair can never be drawn on one graph paper",
+       "ALG-LINEQ-SUBEXP-PURPOSE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the first step of the substitution method?",
+     "hint": "Something is 'substituted'. First it has to be made.",
+     "opts": [
+      [
+       "Add the two equations",
+       "ALG-LINEQ-SUBEXP-ORDER"
+      ],
+      [
+       "Check the solution in both equations",
+       "ALG-LINEQ-SUBEXP-ORDER"
+      ],
+      [
+       "Put the value of x into the first equation",
+       "ALG-LINEQ-SUBEXP-ORDER"
+      ],
+      [
+       "From one equation, write one variable in terms of the other",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "From 2x - y = 5, write y in terms of x.",
+     "hint": "Take y to the right and 5 to the left.",
+     "check": "all(2*x - (2*x - 5) == 5 for x in range(-6, 7)) and 2*1 - (5 - 2*1) != 5 and 2*1 - (2*1 + 5) != 5 and 2*1 - (1 - 5/2) != 5",
+     "opts": [
+      [
+       "y = 2x - 5",
+       null
+      ],
+      [
+       "y = 5 - 2x",
+       "ALG-LINEQ-SUBEXP-SIGN"
+      ],
+      [
+       "y = 2x + 5",
+       "ALG-LINEQ-SUBEXP-SIGN"
+      ],
+      [
+       "y = x - 5/2",
+       "ALG-LINEQ-SUBEXP-NODIV"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For the pair 2x - y = 5 and 3x + 2y = 11, the first equation gives y = 2x - 5. Which equation comes when this is substituted in the second equation?",
+     "hint": "Write (2x - 5) in place of y in 3x + 2y = 11. Keep the bracket.",
+     "check": "all(3*x + 2*(2*x - 5) == 7*x - 10 for x in range(-6, 7)) and 3*3 + 2*(2*3 - 5) == 11",
+     "opts": [
+      [
+       "3x + 2x - 5 = 11",
+       "ALG-LINEQ-SUBEXP-NOBRACKET"
+      ],
+      [
+       "2x - (2x - 5) = 5",
+       "ALG-LINEQ-SUBEXP-WRONGPLACE"
+      ],
+      [
+       "3x + 2(2x - 5) = 11",
+       null
+      ],
+      [
+       "3(2x - 5) + 2y = 11",
+       "ALG-LINEQ-SUBEXP-WRONGPLACE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "From x + 2y = -1, write x in terms of y.",
+     "hint": "Take 2y to the right side. Its sign changes.",
+     "check": "all((-1 - 2*y) + 2*y == -1 for y in range(-6, 7)) and (-1 + 2*1) + 2*1 != -1 and (1 - 2*1) + 2*1 != -1 and (-1 - 1)/2 + 2*1 != -1",
+     "opts": [
+      [
+       "x = -1 + 2y",
+       "ALG-LINEQ-SUBEXP-SIGN"
+      ],
+      [
+       "x = -1 - 2y",
+       null
+      ],
+      [
+       "x = 1 - 2y",
+       "ALG-LINEQ-SUBEXP-SIGN"
+      ],
+      [
+       "x = (-1 - y)/2",
+       "ALG-LINEQ-SUBEXP-NODIV"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "From 2x + 3y = 9, write x in terms of y.",
+     "hint": "First 2x = 9 - 3y. Then divide the whole right side by 2.",
+     "check": "all(2*((9 - 3*y)/2) + 3*y == 9 for y in range(-6, 7)) and 2*(9 - 3*1) + 3*1 != 9 and 2*((9 + 3*1)/2) + 3*1 != 9 and 2*(9/2 - 3*1) + 3*1 != 9",
+     "opts": [
+      [
+       "x = 9 - 3y",
+       "ALG-LINEQ-SUBEXP-NODIV"
+      ],
+      [
+       "x = (9 + 3y)/2",
+       "ALG-LINEQ-SUBEXP-SIGN"
+      ],
+      [
+       "x = 9/2 - 3y",
+       "ALG-LINEQ-SUBEXP-NODIV"
+      ],
+      [
+       "x = (9 - 3y)/2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "For the pair 3x - 5y = -1 and x - y = -1, the second equation gives x = y - 1. This is substituted in the first equation and the left side is simplified. Which equation comes?",
+     "hint": "3(y - 1) - 5y = -1. Multiply out the bracket, then collect the y terms.",
+     "check": "all(3*(y - 1) - 5*y == -2*y - 3 for y in range(-6, 7)) and all((y - 1) - y == -1 for y in range(-6, 7)) and 3*(-2) - 5*(-1) == -1",
+     "opts": [
+      [
+       "-2y - 3 = -1",
+       null
+      ],
+      [
+       "-2y - 1 = -1",
+       "ALG-LINEQ-SUBEXP-NOBRACKET"
+      ],
+      [
+       "8y - 3 = -1",
+       "ALG-LINEQ-SUBEXP-SIGN"
+      ],
+      [
+       "-1 = -1",
+       "ALG-LINEQ-SUBEXP-WRONGPLACE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For the pair 2x - y = 5 and 3x + 2y = 11, a student gets y = 2x - 5 from the first equation and substitutes it back in the first equation. What does she get, and what does it tell her?",
+     "hint": "2x - (2x - 5) = ? Is there any x left?",
+     "check": "all(2*x - (2*x - 5) == 5 for x in range(-6, 7)) and 2*3 - 1 == 5 and 3*3 + 2*1 == 11 and 2*3 != 3*(-1)",
+     "opts": [
+      [
+       "5 = 5, so the pair has infinitely many solutions",
+       "ALG-LINEQ-SUBEXP-WRONGPLACE"
+      ],
+      [
+       "-5 = 5, so the pair has no solution",
+       "ALG-LINEQ-SUBEXP-SIGN"
+      ],
+      [
+       "5 = 5, which is true for every x and tells nothing new; the expression must go into the other equation",
+       null
+      ],
+      [
+       "x = 3 at once, so the second equation is not needed",
+       "ALG-LINEQ-SUBEXP-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "For the pair 3x - 5y = -1 and x - y = -1, which first step gives the easiest working in the substitution method?",
+     "hint": "Look for a variable whose coefficient is 1 or -1.",
+     "opts": [
+      [
+       "Write x from the first equation, because the first equation must always be used first",
+       "ALG-LINEQ-SUBEXP-ORDER"
+      ],
+      [
+       "Write x (or y) from the second equation, because its coefficients are 1 and -1 and no fractions come",
+       null
+      ],
+      [
+       "Multiply the second equation by 3 first, so that the coefficients of x are equal",
+       "ALG-LINEQ-SUBEXP-ORDER"
+      ],
+      [
+       "It does not matter, because the two equations will give different solutions anyway",
+       "ALG-LINEQ-SUBEXP-PURPOSE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For the pair 2x - y = 5 and 3x + 2y = 11, a student starts with the second equation: y = (11 - 3x)/2. He substitutes this in 2x - y = 5 and multiplies the whole equation by 2. Which equation should he get?",
+     "hint": "2x - (11 - 3x)/2 = 5. Every term is multiplied by 2, and the minus sign stands before the whole bracket.",
+     "check": "all(2*(2*x - (11 - 3*x)/2) == 4*x - 11 + 3*x for x in range(-6, 7)) and 4*3 - 11 + 3*3 == 10 and 2*3 - 1 == 5 and 3*3 + 2*1 == 11",
+     "opts": [
+      [
+       "4x - 11 - 3x = 10",
+       "ALG-LINEQ-SUBEXP-SIGN"
+      ],
+      [
+       "4x - 11 + 3x = 5",
+       "ALG-LINEQ-SUBEXP-NOBRACKET"
+      ],
+      [
+       "2x - 11 + 3x = 5",
+       "ALG-LINEQ-SUBEXP-NODIV"
+      ],
+      [
+       "4x - 11 + 3x = 10",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For the pair 2x - y = 5 ... (1) and 3x + 2y = 11 ... (2), Asha writes y = 2x - 5 from (1) and puts it in (2). Bala writes x = (11 - 2y)/3 from (2) and puts it in (1). Judge the two ways.",
+     "hint": "The pair has one solution, whichever way it is found. Which way has fractions?",
+     "check": "2*3 - 1 == 5 and 3*3 + 2*1 == 11 and 1 == 2*3 - 5 and 3 == (11 - 2*1)/3",
+     "opts": [
+      [
+       "Both are right and both lead to x = 3, y = 1; Asha's way has no fractions, so it is easier",
+       null
+      ],
+      [
+       "Only Asha is right: equation (1) must always be used first",
+       "ALG-LINEQ-SUBEXP-ORDER"
+      ],
+      [
+       "They will get different solutions, because they started from different equations",
+       "ALG-LINEQ-SUBEXP-PURPOSE"
+      ],
+      [
+       "Both are wrong: the expression must be put back into the equation it came from",
+       "ALG-LINEQ-SUBEXP-WRONGPLACE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For the pair 2x - y = 5 and 3x + 2y = k, the first equation gives y = 2x - 5. The solution of the pair has x = 4. Find y and k.",
+     "hint": "Find y from y = 2x - 5 first. Then work out 3x + 2y.",
+     "check": "2*4 - 3 == 5 and 3*4 + 2*3 == 18 and 3*4 + 4*4 - 5 == 23 and 2*4 + 5 == 13 and 3*4 + 2*13 == 38 and 5 - 2*4 == -3 and 3*4 + 2*(-3) == 6",
+     "opts": [
+      [
+       "y = 3 and k = 23",
+       "ALG-LINEQ-SUBEXP-NOBRACKET"
+      ],
+      [
+       "y = 3 and k = 18",
+       null
+      ],
+      [
+       "y = 13 and k = 38",
+       "ALG-LINEQ-SUBEXP-SIGN"
+      ],
+      [
+       "y = -3 and k = 6",
+       "ALG-LINEQ-SUBEXP-SIGN"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.3.1b",
+   "name": "Solving a pair by substitution and checking the answer",
+   "seq": 18,
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ-SUBSOL-SIGN",
+     "short": "SE",
+     "text": "Sign slip in the working: a wrong sign when a bracket is multiplied out, when a term is moved, or in the value found"
+    },
+    {
+     "code": "ALG-LINEQ-SUBSOL-HALF",
+     "short": "STEP",
+     "text": "Stops half way: finds one variable only, or uses the value of one variable for the other as well"
+    },
+    {
+     "code": "ALG-LINEQ-SUBSOL-SWAP",
+     "short": "NOT",
+     "text": "Writes the two values the wrong way round: the value of y as x and the value of x as y"
+    },
+    {
+     "code": "ALG-LINEQ-SUBSOL-NOCHECK",
+     "short": "STEP",
+     "text": "Does not check in both equations: accepts values that fit one equation only, or says no check is needed"
+    },
+    {
+     "code": "ALG-LINEQ-SUBSOL-CALC",
+     "short": "CE",
+     "text": "Slip in the arithmetic: a bracket not fully multiplied out, one side not multiplied, or the last division left out"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Solve by substitution: 2x - y = 5 and 3x + 2y = 11.",
+     "hint": "y = 2x - 5. Then 3x + 2(2x - 5) = 11.",
+     "check": "2*3 - 1 == 5 and 3*3 + 2*1 == 11 and 2*4 - 3 == 5 and 3*4 + 2*3 != 11 and 2*1 - 3 != 5 and 2*3 + 1 != 5",
+     "opts": [
+      [
+       "x = 1, y = 3",
+       "ALG-LINEQ-SUBSOL-SWAP"
+      ],
+      [
+       "x = 3, y = -1",
+       "ALG-LINEQ-SUBSOL-SIGN"
+      ],
+      [
+       "x = 3, y = 1",
+       null
+      ],
+      [
+       "x = 4, y = 3",
+       "ALG-LINEQ-SUBSOL-NOCHECK"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In solving a pair, substitution gives 3x + 2(2x - 5) = 11. What is x?",
+     "hint": "3x + 4x - 10 = 11, so 7x = 21.",
+     "check": "3*3 + 2*(2*3 - 5) == 11 and 7*3 == 21 and 11 + 5 == 16 and 11 - 10 == 1",
+     "opts": [
+      [
+       "x = 3",
+       null
+      ],
+      [
+       "x = 16/7",
+       "ALG-LINEQ-SUBSOL-CALC"
+      ],
+      [
+       "x = 1/7",
+       "ALG-LINEQ-SUBSOL-SIGN"
+      ],
+      [
+       "x = 21",
+       "ALG-LINEQ-SUBSOL-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For the pair 2x - y = 5 and 3x + 2y = 11, the working gives y = 2x - 5 and then x = 3. What is y?",
+     "hint": "Put x = 3 in y = 2x - 5.",
+     "check": "2*3 - 5 == 1 and 5 - 2*3 == -1 and 2*3 + 5 == 11 and 2*3 - 1 == 5",
+     "opts": [
+      [
+       "y = -1",
+       "ALG-LINEQ-SUBSOL-SIGN"
+      ],
+      [
+       "y = 11",
+       "ALG-LINEQ-SUBSOL-SIGN"
+      ],
+      [
+       "y = 3",
+       "ALG-LINEQ-SUBSOL-HALF"
+      ],
+      [
+       "y = 1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In the substitution method, how is the solution checked at the end?",
+     "hint": "A solution of a pair must satisfy each one of the equations.",
+     "opts": [
+      [
+       "Put the values in the equation that was used in the first step only",
+       "ALG-LINEQ-SUBSOL-NOCHECK"
+      ],
+      [
+       "Put both values in both of the given equations",
+       null
+      ],
+      [
+       "Check the value of x only; y then takes care of itself",
+       "ALG-LINEQ-SUBSOL-HALF"
+      ],
+      [
+       "No check is needed when every step follows from the one before",
+       "ALG-LINEQ-SUBSOL-NOCHECK"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Solve by substitution: 3x - 5y = -1 and x - y = -1.",
+     "hint": "x = y - 1. Then 3(y - 1) - 5y = -1.",
+     "check": "3*(-2) - 5*(-1) == -1 and (-2) - (-1) == -1 and 3*3 - 5*2 == -1 and 3 - 2 != -1 and 3*2 - 5*1 != -1 and 3*(-1) - 5*(-2) != -1",
+     "opts": [
+      [
+       "x = 3, y = 2",
+       "ALG-LINEQ-SUBSOL-NOCHECK"
+      ],
+      [
+       "x = 2, y = 1",
+       "ALG-LINEQ-SUBSOL-SIGN"
+      ],
+      [
+       "x = -1, y = -2",
+       "ALG-LINEQ-SUBSOL-SWAP"
+      ],
+      [
+       "x = -2, y = -1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Solve by substitution: x + 2y = -1 and 2x - 3y = 12.",
+     "hint": "x = -1 - 2y. Then 2(-1 - 2y) - 3y = 12.",
+     "check": "3 + 2*(-2) == -1 and 2*3 - 3*(-2) == 12 and (-5) + 2*2 == -1 and 2*(-5) - 3*2 != 12 and 3 + 2*2 != -1 and (-2) + 2*3 != -1",
+     "opts": [
+      [
+       "x = -2, y = 3",
+       "ALG-LINEQ-SUBSOL-SWAP"
+      ],
+      [
+       "x = 3, y = -2",
+       null
+      ],
+      [
+       "x = 3, y = 2",
+       "ALG-LINEQ-SUBSOL-SIGN"
+      ],
+      [
+       "x = -5, y = 2",
+       "ALG-LINEQ-SUBSOL-NOCHECK"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Solve by substitution: 2x + 3y = 9 and 3x + 4y = 5.",
+     "hint": "x = (9 - 3y)/2. Put it in the second equation and multiply the whole equation by 2.",
+     "check": "2*(-21) + 3*17 == 9 and 3*(-21) + 4*17 == 5 and 2*3 + 3*1 == 9 and 3*3 + 4*1 != 5 and 2*21 + 3*(-17) != 9 and 2*17 + 3*(-21) != 9",
+     "opts": [
+      [
+       "x = 3, y = 1",
+       "ALG-LINEQ-SUBSOL-NOCHECK"
+      ],
+      [
+       "x = 21, y = -17",
+       "ALG-LINEQ-SUBSOL-SIGN"
+      ],
+      [
+       "x = -21, y = 17",
+       null
+      ],
+      [
+       "x = 17, y = -21",
+       "ALG-LINEQ-SUBSOL-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For the pair 2x - y = 5 and 3x + 2y = 11, a student writes: 3x + 2(2x - 5) = 11, then 3x + 4x - 5 = 11, then 7x = 16 and x = 16/7. Judge the working.",
+     "hint": "Multiply out 2(2x - 5) yourself.",
+     "check": "all(3*x + 2*(2*x - 5) == 7*x - 10 for x in range(-6, 7)) and 7*3 - 10 == 11 and 2*3 - 1 == 5 and 3*3 + 2*1 == 11",
+     "opts": [
+      [
+       "Right: x = 16/7",
+       "ALG-LINEQ-SUBSOL-CALC"
+      ],
+      [
+       "Wrong: the bracket gives 4x + 10, so 7x = 1",
+       "ALG-LINEQ-SUBSOL-SIGN"
+      ],
+      [
+       "Right, and no check is needed because each line follows from the one before",
+       "ALG-LINEQ-SUBSOL-NOCHECK"
+      ],
+      [
+       "Wrong: 2 × 5 was not multiplied; the line should be 3x + 4x - 10 = 11, so 7x = 21 and x = 3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Solve by substitution: x + y = 2 and 2x - 2y = 1.",
+     "hint": "x = 2 - y. Then 2(2 - y) - 2y = 1, so 4 - 4y = 1.",
+     "check": "5/4 + 3/4 == 2 and 2*5/4 - 2*3/4 == 1 and 1 + 1 == 2 and 2*1 - 2*1 != 1 and 2*3/4 - 2*5/4 != 1 and 3/4 + 3/4 != 2",
+     "opts": [
+      [
+       "x = 5/4, y = 3/4",
+       null
+      ],
+      [
+       "x = 3/4, y = 5/4",
+       "ALG-LINEQ-SUBSOL-SWAP"
+      ],
+      [
+       "x = 1, y = 1",
+       "ALG-LINEQ-SUBSOL-NOCHECK"
+      ],
+      [
+       "x = 3/4, y = 3/4",
+       "ALG-LINEQ-SUBSOL-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The pair x + 2y = -1 and 2x - 3y = k has a solution in which y = -2. Find x and k.",
+     "hint": "Put y = -2 in the first equation to get x. Then work out 2x - 3y.",
+     "check": "3 + 2*(-2) == -1 and 2*3 - 3*(-2) == 12 and -1 - 4 == -5 and 2*(-5) - 3*(-2) == -4 and 2*3 + 3*(-2) == 0",
+     "opts": [
+      [
+       "x = -5 and k = -4",
+       "ALG-LINEQ-SUBSOL-SIGN"
+      ],
+      [
+       "x = 3 and k = 0",
+       "ALG-LINEQ-SUBSOL-SIGN"
+      ],
+      [
+       "x = 3 and k = 12",
+       null
+      ],
+      [
+       "x = 3, but k cannot be found from one value",
+       "ALG-LINEQ-SUBSOL-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For the pair 3x - 5y = -1 and x - y = -1, a student finds x = 3, y = 2. He checks: 3(3) - 5(2) = 9 - 10 = -1, and says the solution is correct. Judge.",
+     "hint": "He has checked one equation. Try the other one.",
+     "check": "3*3 - 5*2 == -1 and 3 - 2 != -1 and 3*(-2) - 5*(-1) == -1 and (-2) - (-1) == -1 and 3*2 - 5*3 != -1",
+     "opts": [
+      [
+       "Right: the check works, so x = 3, y = 2 is the solution",
+       "ALG-LINEQ-SUBSOL-NOCHECK"
+      ],
+      [
+       "Not correct: in the second equation 3 - 2 = 1, not -1. The solution is x = -2, y = -1, which fits both",
+       null
+      ],
+      [
+       "Not correct: the values are the wrong way round; the solution is x = 2, y = 3",
+       "ALG-LINEQ-SUBSOL-SWAP"
+      ],
+      [
+       "Not correct: his check is worked out wrongly, because 9 - 10 = 1",
+       "ALG-LINEQ-SUBSOL-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Solve by substitution: 3x + 2y = 11 and 2x + 3y = 4.",
+     "hint": "y = (11 - 3x)/2. Then 2x + 3(11 - 3x)/2 = 4; multiply every term by 2.",
+     "check": "3*5 + 2*(-2) == 11 and 2*5 + 3*(-2) == 4 and 3*5 + 2*2 != 11 and 3*(-2) + 2*5 != 11 and 4*29 + 3*(55 - 3*29) == 4*5 and abs(3*29/5 + 2*(-16/5) - 11) < 1e-9 and abs(2*29/5 + 3*(-16/5) - 4) > 0.1",
+     "opts": [
+      [
+       "x = 5, y = 2",
+       "ALG-LINEQ-SUBSOL-SIGN"
+      ],
+      [
+       "x = 29/5, y = -16/5",
+       "ALG-LINEQ-SUBSOL-CALC"
+      ],
+      [
+       "x = -2, y = 5",
+       "ALG-LINEQ-SUBSOL-SWAP"
+      ],
+      [
+       "x = 5, y = -2",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
