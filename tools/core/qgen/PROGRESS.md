@@ -22,7 +22,7 @@ and Social Studies wait for the textbooks from the school.
 | 2 Sets | C | 2.6.1a, 2.6.2a, 2.6.2b, 2.6.3a, 2.6a | drafted (60) |
 | 2 Sets | D | 2.7a, 2.7b, 2.8a, 2.9a, 2.9b | drafted (60) |
 | 3 Polynomials | A | 3.2a, 3.2.1a, 3.2.1b, 3.2.2a, 3.2.3a | drafted (60) |
-| 3 Polynomials | B | 3.3a, 3.4.1a, 3.4.2a, 3.4.2b, 3.4.3a, 3.4.3b | to do |
+| 3 Polynomials | B | 3.3a, 3.4.1a, 3.4.2a, 3.4.2b, 3.4.3a, 3.4.3b | drafted (72) |
 | 3 Polynomials | G | 3.4a (reading zeroes from a drawn graph) | blocked: every question needs a picture, and nothing draws pictures yet |
 | 3 Polynomials | C | 3.5a, 3.5b, 3.5c, 3.6a, 3.6b | to do |
 | 3 Polynomials | D | 3.7a-3.7e | to do |
@@ -72,6 +72,7 @@ and Social Studies wait for the textbooks from the school.
 
 ## Run log (newest first; one line per run: date, block, questions, anything a person must look at)
 
+- 2026-12-09: Maths Ch 3 Block B (zero of a linear polynomial, graphs and the number of zeroes of linear, quadratic and cubic polynomials, finding zeroes without a graph), 72 questions. Blind solve by a separate agent agreed 72 of 72; two questions it found to have a second defensible option and three loose wordings were fixed. Every graph in section 3.4 is a picture, so the questions use the printed tables and words; the online copy loses minus signs on pp. 54-56 and prints the zero of 2x + 1 as 1/2: see the twelve points for a teacher under "Block B briefs" in `briefs/class10_mathematics_ch03.md`.
 - 2026-12-09: Maths Ch 3 (Polynomials) topic list made (22 topics, 4 blocks to write + 1 blocked) and Block A (what a polynomial is, degree, coefficients, value, zeroes), 60 questions. Blind solve by a separate agent agreed 60 of 60; five wordings it found loose were fixed. The online copy loses the table of polynomials on p. 52, parts of Exercise 3.1 and many powers and signs: see the eleven points for a teacher under "Block A briefs" in `briefs/class10_mathematics_ch03.md`. Topic 3.4a (reading zeroes from a drawn graph) is marked blocked because it needs pictures.
 - 2026-12-09: Maths Ch 2 Block D (equal sets, finite and infinite sets, cardinal number), 60 questions. Chapter 2 is now drafted except Venn diagrams (240 questions; 2.5a still waits for pictures). Blind solve by a separate agent agreed 60 of 60; one wording it found loose was fixed. The online copy loses the signs for subset, not equal, the empty set, union and intersection on pp. 43-48, and three answers the book does not print are taken here (the empty set is finite; the integers less than 10 are infinite; for disjoint sets the counts add): see the twelve points for a teacher under "Block D briefs" in `briefs/class10_mathematics_ch02.md`.
 - 2026-12-09: Maths Ch 2 Block C (union, intersection, disjoint sets, difference), 60 questions. Blind solve by a separate agent agreed 60 of 60; three wordings it found unclear were fixed. The online copy loses the signs for union and intersection and some operation signs in the exercises, and on p. 41 it prints the primes less than 10 without 2: see the nine points for a teacher under "Block C briefs" in `briefs/class10_mathematics_ch02.md`.
