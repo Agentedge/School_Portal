@@ -1,6 +1,6 @@
 # How one run works (Class 10, written by Claude)
 
-Read `CONTRACT.md` first. It wins over this file and over any chat. One run = one block. Do not do more.
+Read `CONTRACT.md` first. It wins over this file and over any chat. One run = up to three blocks of the same chapter, each finished and merged before the next starts. Do not start a new block more than 30 minutes into the run.
 
 1. `git fetch origin main` and start a branch `qbank-class10-<subject>-ch<NN>-block<X>` from `origin/main`.
 2. Open `PROGRESS.md`. Take the first line marked `to do`.
