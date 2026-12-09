@@ -20,7 +20,7 @@ and Social Studies wait for the textbooks from the school.
 | 2 Sets | B | 2.3a, 2.4a, 2.4.1a-2.4.1c | drafted (60) |
 | 2 Sets | V | 2.5a (Venn diagrams) | blocked: every question needs a picture, and nothing draws pictures yet |
 | 2 Sets | C | 2.6.1a, 2.6.2a, 2.6.2b, 2.6.3a, 2.6a | drafted (60) |
-| 2 Sets | D | 2.7a, 2.7b, 2.8a, 2.9a, 2.9b | to do |
+| 2 Sets | D | 2.7a, 2.7b, 2.8a, 2.9a, 2.9b | drafted (60) |
 | 3 Polynomials | - | topic list not made yet | to do |
 | 4 Pair of Linear Equations in Two Variables | - | topic list not made yet | to do |
 | 5 Quadratic Equations | - | topic list not made yet | to do |
@@ -68,6 +68,7 @@ and Social Studies wait for the textbooks from the school.
 
 ## Run log (newest first; one line per run: date, block, questions, anything a person must look at)
 
+- 2026-12-09: Maths Ch 2 Block D (equal sets, finite and infinite sets, cardinal number), 60 questions. Chapter 2 is now drafted except Venn diagrams (240 questions; 2.5a still waits for pictures). Blind solve by a separate agent agreed 60 of 60; one wording it found loose was fixed. The online copy loses the signs for subset, not equal, the empty set, union and intersection on pp. 43-48, and three answers the book does not print are taken here (the empty set is finite; the integers less than 10 are infinite; for disjoint sets the counts add): see the twelve points for a teacher under "Block D briefs" in `briefs/class10_mathematics_ch02.md`.
 - 2026-12-09: Maths Ch 2 Block C (union, intersection, disjoint sets, difference), 60 questions. Blind solve by a separate agent agreed 60 of 60; three wordings it found unclear were fixed. The online copy loses the signs for union and intersection and some operation signs in the exercises, and on p. 41 it prints the primes less than 10 without 2: see the nine points for a teacher under "Block C briefs" in `briefs/class10_mathematics_ch02.md`.
 - 2026-12-09: Maths Ch 2 Block B (empty set, universal set, subsets), 60 questions. Blind solve by a separate agent agreed 60 of 60; three wordings it found unclear were fixed. The online copy loses every sign for the empty set, the universal set and subsets, so the questions say these in words: see the nine points for a teacher under "Block B briefs" in `briefs/class10_mathematics_ch02.md`.
 - 2026-12-09: Maths Ch 2 (Sets) topic list made (21 topics, 4 blocks to write + 1 blocked) and Block A, 60 questions. Blind solve by a separate agent agreed 60 of 60. The online copy loses almost every set symbol in this chapter: see the seven points for a teacher under "Block A briefs" in `briefs/class10_mathematics_ch02.md`. Topic 2.5a (Venn diagrams) is marked blocked because it needs pictures.
