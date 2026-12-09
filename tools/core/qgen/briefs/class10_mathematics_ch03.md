@@ -35,11 +35,11 @@ do not, the item is listed under "for a teacher to confirm" and no question copi
 | B | 10 | 3.4.3a | Zeroes of a cubic polynomial; a polynomial of degree n has at most n zeroes | 12 questions drafted |
 | B | 11 | 3.4.3b | Finding zeroes without drawing the graph (Example 2, Try This p. 61, Exercise 3.2 item 2) | 12 questions drafted |
 | G | 12 | 3.4a | Reading the number of zeroes from a drawn graph (Example 1, Exercise 3.2 item 1) | blocked: every question needs a picture |
-| C | 13 | 3.5a | Sum and product of the zeroes of a quadratic polynomial from its coefficients | to write |
-| C | 14 | 3.5b | Finding the zeroes of a quadratic polynomial by factorising and verifying the relationship | to write |
-| C | 15 | 3.5c | Forming a quadratic polynomial from the sum and product of its zeroes, or from the zeroes | to write |
-| C | 16 | 3.6a | Cubic polynomial: sum of the zeroes, sum of the products in pairs, product of the zeroes | to write |
-| C | 17 | 3.6b | Verifying the zeroes of a cubic polynomial and the relationship with its coefficients | to write |
+| C | 13 | 3.5a | Sum and product of the zeroes of a quadratic polynomial from its coefficients | 12 questions drafted |
+| C | 14 | 3.5b | Finding the zeroes of a quadratic polynomial by factorising and verifying the relationship | 12 questions drafted |
+| C | 15 | 3.5c | Forming a quadratic polynomial from the sum and product of its zeroes, or from the zeroes | 12 questions drafted |
+| C | 16 | 3.6a | Cubic polynomial: sum of the zeroes, sum of the products in pairs, product of the zeroes | 12 questions drafted |
+| C | 17 | 3.6b | Verifying the zeroes of a cubic polynomial and the relationship with its coefficients | 12 questions drafted |
 | D | 18 | 3.7a | Dividing one polynomial by another: quotient and remainder | to write |
 | D | 19 | 3.7b | The division algorithm p(x) = g(x) q(x) + r(x) and the degree of the remainder | to write |
 | D | 20 | 3.7c | Checking whether one polynomial is a factor of another (remainder zero) | to write |
@@ -47,7 +47,7 @@ do not, the item is listed under "for a teacher to confirm" and no question copi
 | D | 22 | 3.7e | Using the division algorithm backwards: finding the divisor or the dividend | to write |
 
 At 5 Easy + 4 Medium + 3 Hard, the 21 topics that can be written without pictures are 252 questions.
-Blocks A (60) and B (72) are drafted. Blocks C (60) and D (60) are still to write.
+Blocks A (60), B (72) and C (60) are drafted. Block D (60) is still to write.
 
 Notes for the later blocks (from the first reading; re-read the pages before writing):
 - Section 3.4 is full of drawn graphs. The tables of values are printed (Table 3.1: y = 2x + 3; Table 3.2:
@@ -236,3 +236,90 @@ For a teacher to confirm from the printed book:
 - Medium tests: x² - x³, x³ - 5x² + 6x, x⁴ - 16, 4x² + 3x - 1 from its factors.
 - Hard tests: picking the polynomial with the zeroes 0, 2 and 3, judging a working that divides by x, why x⁴ - 16 has only two real zeroes.
 - Named mistakes: FSIGN, DROPX, ROOT, SOLVE, COUNT.
+
+## Block C briefs
+
+Textbook facts used (pp. 65-71, 75): 2x² - 8x + 6 is factorised by splitting -8x as -6x - 2x (the product of the two
+coefficients is 12 = 2 × 6), giving 2(x - 1)(x - 3), zeroes 1 and 3, sum 4 = -(coefficient of x)/(coefficient of x²),
+product 3 = (constant term)/(coefficient of x²); 3x² + 5x - 2 = (3x - 1)(x + 2), zeroes 1/3 and -2, sum -5/3,
+product -2/3; Do This p. 66 (x² - x - 6, x² - 4x + 3, x² - 4, x² + 2x + 1); if α and β are the zeroes of
+ax² + bx + c then ax² + bx + c = k(x - α)(x - β), so α + β = -b/a and αβ = c/a; Example 3 (x² + 7x + 10 =
+(x + 2)(x + 5), zeroes -2 and -5, sum -7, product 10); Example 4 (x² - 3, zeroes √3 and -√3, sum 0, product -3);
+Example 5 (sum -3 and product 2 give x² + 3x + 2, and kx² + 3kx + 2k for any k); Example 6 (zeroes 2 and -1/3 give
+k[x² - (5/3)x - 2/3]: 3x² - 5x - 2 for k = 3 and 6x² - 10x - 4 for k = 6); Try This p. 68 item (i) (zeroes 2 and 1/3);
+section 3.6: 2x³ - 5x² - 14x + 8 has the zeroes 4, -2 and 1/2, with sum 5/2, sum of the products in pairs -7 and
+product -4; for ax³ + bx² + cx + d with zeroes α, β, γ: α + β + γ = -b/a, αβ + βγ + γα = c/a, αβγ = -d/a;
+Do This p. 70 (x³ + 3x² - x - 2, 4x³ + 8x² - 6x - 2); Example 7 (3x³ - 5x² - 11x - 3 with zeroes 3, -1 and -1/3:
+p(3) = 81 - 45 - 33 - 3 = 0, p(-1) = -3 - 5 + 11 - 3 = 0, sum 5/3, pairs -11/3, product 1); Exercise 3.3 items 1,
+2(i), 3(i), 3(iv) and 4; Optional Exercise items 1(i) (2x³ + x² - 5x + 2 with zeroes 1/2, 1, -2) and 2 (sum 2,
+sum of the products in pairs -7, product -14).
+
+For a teacher to confirm from the printed book:
+1. The Greek letters for the zeroes are lost in the online copy. They are taken as α, β and γ, the usual letters,
+   and are typed as special characters in the batch file. Check them against the book and on the school's phones.
+2. Minus signs are lost online in the sum and product for 3x² + 5x - 2 (taken as -5/3 and -2/3), in the product in
+   Example 6 (-2/3), in the three values for 2x³ - 5x² - 14x + 8 (5/2, -7, -4) and in αβγ = -d/a. Each is fixed by
+   calculation from the printed zeroes, and the checker recomputes it.
+3. Example 7 prints the third zero as "1/3" online. By calculation it is -1/3: p(-1/3) = 0 and p(1/3) is not 0.
+   Topic 3.6b question 11 asks exactly this.
+4. Root signs are lost in Example 4 (√3), in Exercise 3.3 item 1(v) (zeroes of t² - 15 are √15 and -√15) and in items
+   2(ii), 2(iii) and 3(ii). Items 2(ii), 2(iii), 2(vi) and 3(ii) are not used.
+5. Try This p. 68 item (ii): the sign of the sum cannot be read. Not used.
+6. Exercise 3.3 item 4 reads online as x³ - 3x² - x + 3 with the zeroes 1, -1 and 3. That set is correct by
+   calculation, but the printed book may have x³ + 3x² - x - 3 with 1, -1 and -3. The questions print the polynomial
+   and the zeroes in full, so their answers do not depend on which one the book has.
+7. Left out on purpose: Exercise 3.3 items 2(iv) (sum 1, product 1) and 2(v) (sum -1/4, product 1/4) give
+   polynomials with no real zeroes, and Do This p. 70 row 4 (x³ + 5x² + 4) has only one real zero. For the
+   "missing x term" idea, 3.6a question 9 uses x³ - 3x² + 4 = (x + 1)(x - 2)² in its place. Do This row 3
+   (x³ + 4x² - 5x - 2) is not used.
+8. Example 5 says the leading coefficient "can be any real number k". It must not be 0; the questions say k ≠ 0.
+9. Optional Exercise item 1(ii): the three printed zeroes of x³ - 4x² + 5x - 2 cannot be read. Not used.
+10. The book has no name for "α + β" beyond "sum of zeroes", and calls αβ + βγ + γα the sum of the products of the
+    zeroes taken two at a time. The questions say "sum of the products in pairs" or "taken two at a time".
+11. New questions of the same kind as the book's, all recomputed: finding b and c from the sum and product; finding
+    the second zero from the sum; the zeroes of x² - 7x + 10 from those of x² + 7x + 10; a wrong factorisation of
+    3x² - x - 4 caught by the sum; the polynomial with zeroes 3 and 4; the polynomial with zeroes 2 and -1/3 and
+    constant term -4; a cubic with zeroes 1, 2 and 3; finding the third zero from the sum or the product;
+    x³ - 6x² + 11x - 5, where the numbers 1, 2 and 3 fit two relationships but are not zeroes (p(1) = 1).
+12. As in Block B, some questions of one topic use the same polynomial (2x² - 8x + 6 in 3.5a; 3x³ - 5x² - 11x - 3
+    in 3.6b). The quiz picker must not serve two of them in one sitting.
+
+### 3.5a Sum and product of the zeroes of a quadratic polynomial
+- Core idea: for ax² + bx + c with zeroes α and β, α + β = -b/a and αβ = c/a.
+- Must know: the sum carries a minus sign and the product does not; both are divided by a; put the polynomial in the order ax² + bx + c before reading a, b, c; a missing term has coefficient 0.
+- Easy tests: the two rules, the sum and product for 2x² - 8x + 6, the sum in words.
+- Medium tests: 3x² - x - 4, a polynomial out of order (6x² - 3 - 7x), no x term (x² - 4), no constant term (4u² + 8u).
+- Hard tests: finding b and c from the sum and product, judging a sum with the wrong sign, finding the other zero from the sum.
+- Named mistakes: SUMSIGN, PRODSIGN, NODIV, SWAP, ORDER.
+
+### 3.5b Finding zeroes by factorising and verifying
+- Core idea: split the middle term into two terms whose coefficients add up to b and multiply to a × c, factorise, set each factor to 0, then check the zeroes against -b/a and c/a.
+- Must know: the factor (x + 2) gives the zero -2; the factor (3x - 1) gives 1/3; x² - 3 has the zeroes √3 and -√3; a perfect square gives two equal zeroes; both relationships are checked.
+- Easy tests: zeroes from the factors of x² + 7x + 10, splitting 7x, the line that verifies the sum, x² - 3, x² - 2x - 8.
+- Medium tests: splitting -8x in 2x² - 8x + 6, 3x² + 5x - 2 from its factors, 4s² - 4s + 1, 6x² - 3 - 7x.
+- Hard tests: t² - 15 with both checks, a wrong factorisation caught by the sum, x² - 7x + 10 from x² + 7x + 10.
+- Named mistakes: FSIGN, SPLIT, LEAD, ROOT, VERIFY.
+
+### 3.5c Forming a quadratic polynomial
+- Core idea: a quadratic polynomial with zeroes α and β is k[x² - (α + β)x + αβ] for any k that is not 0.
+- Must know: minus before the sum, plus before the product; the sum goes with x and the product is the constant term; to clear fractions multiply every term; every non-zero multiple has the same zeroes.
+- Easy tests: the form, sum -3 and product 2, zeroes 2 and -1, zeroes 3 and 4, another polynomial with the same zeroes.
+- Medium tests: zeroes 2 and -1/3, zeroes 2 and 1/3, sum 1/4 and product -1, what k = 3 and k = 6 give.
+- Hard tests: zeroes 1/2 and 3/2, judging a work with the wrong sign on the sum, fixing k from the constant term.
+- Named mistakes: SUMSIGN, PRODSIGN, SWAP, CLEAR, UNIQUE.
+
+### 3.6a Cubic polynomial: the three relationships
+- Core idea: for ax³ + bx² + cx + d with zeroes α, β, γ: α + β + γ = -b/a, αβ + βγ + γα = c/a, αβγ = -d/a.
+- Must know: the signs go minus, plus, minus; each is divided by a; there are three products in pairs; a missing term has coefficient 0.
+- Easy tests: the three rules, the sum and the product for 2x³ - 5x² - 14x + 8.
+- Medium tests: the products in pairs for 4, -2 and 1/2, two rows of the Do This table, a cubic with no x term.
+- Hard tests: the third zero from the sum, b, c and d from the zeroes 1, 2, 3, a cubic from the three values (Optional Exercise).
+- Named mistakes: SIGNS, MIX, NODIV, MISSING, PAIRS.
+
+### 3.6b Verifying the zeroes of a cubic polynomial
+- Core idea: a number is a zero when it makes p(x) equal to 0; then the three relationships are checked one by one.
+- Must know: the cube of a negative number is negative and its square is positive; all three relationships must hold; the relationships alone do not replace putting the number in p(x).
+- Easy tests: what must be shown, p(3) and p(-1) of Example 7, the sum and the product of its zeroes.
+- Medium tests: the products in pairs of Example 7, checking 1, -1 and 3 in x³ - 3x² - x + 3, its products in pairs, all three relationships for 2x³ + x² - 5x + 2.
+- Hard tests: judging "two relationships are enough", deciding between 1/3 and -1/3, finding k from the zeroes.
+- Named mistakes: NEG, METHOD, SIGNS, PAIRS, VALUE.
