@@ -1,0 +1,1363 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 4,
+ "chapter_name": "Pair of Linear Equations in Two Variables",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014): Example 11 (p. 96), Exercise 4.2 items 1, 3, 6, 7, 9 and 10 (pp. 96-97), section 4.4 Equations reducible to a pair of linear equations in two variables with Example 12 (pp. 97-98) and Exercise 4.3 item 1 (iv) and (vi) (p. 101). The denominators of Exercise 4.3 items 1 (i), (v), (vii) and (viii) cannot be read in the online copy; the 1/(x + y) questions use our own numbers. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "F - word problems about ratios, break-even, mixtures, interest, angles and speeds; equations reducible to linear ones",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "4.3.2e",
+   "name": "Word problems: incomes in a ratio, break-even point, mixtures, interest",
+   "seq": 23,
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ-RATIOMIX-RATIOVAL",
+     "short": "CON",
+     "text": "Takes the numbers of a ratio as the amounts themselves, or uses one multiplier for two different ratios (incomes 9x, 7x and expenditures 4x, 3x)"
+    },
+    {
+     "code": "ALG-LINEQ-RATIOMIX-SAVE",
+     "short": "CON",
+     "text": "Gets 'saving = income - expenditure' wrong: adds the expenditure to the income"
+    },
+    {
+     "code": "ALG-LINEQ-RATIOMIX-DECIMAL",
+     "short": "CE",
+     "text": "Slip with a percent or a decimal: writes 50x + 80y = 68 with x + y = 100, uses a percent as an amount, or puts a decimal point in the wrong place"
+    },
+    {
+     "code": "ALG-LINEQ-RATIOMIX-BREAKEVEN",
+     "short": "CON",
+     "text": "Mixes up cost, income and the gain on each book: leaves out the fixed cost, or divides the fixed cost by the price in place of the gain per book"
+    },
+    {
+     "code": "ALG-LINEQ-RATIOMIX-EQUALMIX",
+     "short": "CON",
+     "text": "Thinks the two parts of a mixture or of an investment must be equal, or simply averages the two percentages"
+    },
+    {
+     "code": "ALG-LINEQ-RATIOMIX-SWAP",
+     "short": "CON",
+     "text": "Gives the two amounts the wrong way round, or puts each number against the wrong thing"
+    },
+    {
+     "code": "ALG-LINEQ-RATIOMIX-NOTASKED",
+     "short": "STEP",
+     "text": "Does not answer what was asked: gives the multipliers x and y, the expenditures, the total or the income where something else is wanted"
+    },
+    {
+     "code": "ALG-LINEQ-RATIOMIX-ONECOND",
+     "short": "STEP",
+     "text": "Uses or checks only one of the two conditions: gives amounts that fit one condition but not the other"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The incomes of two persons are in the ratio 9 : 7. How can the two incomes be written?",
+     "hint": "A ratio 9 : 7 means 9 parts and 7 parts of the same size.",
+     "opts": [
+      [
+       "₹9 and ₹7",
+       "ALG-LINEQ-RATIOMIX-RATIOVAL"
+      ],
+      [
+       "₹9x and ₹7x, for some number x",
+       null
+      ],
+      [
+       "₹(x + 9) and ₹(x + 7), for some number x",
+       "ALG-LINEQ-RATIOMIX-RATIOVAL"
+      ],
+      [
+       "₹9x and ₹7y, for two different numbers x and y",
+       "ALG-LINEQ-RATIOMIX-RATIOVAL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A publisher has fixed costs of ₹320000 for a book and it costs ₹31.25 to produce each copy. If y is the total cost in rupees of producing x books, which equation fits?",
+     "hint": "The fixed cost is paid once. The other cost is paid for every book.",
+     "opts": [
+      [
+       "y = 31.25x",
+       "ALG-LINEQ-RATIOMIX-BREAKEVEN"
+      ],
+      [
+       "y = 320000x + 31.25",
+       "ALG-LINEQ-RATIOMIX-SWAP"
+      ],
+      [
+       "y = 43.75x",
+       "ALG-LINEQ-RATIOMIX-BREAKEVEN"
+      ],
+      [
+       "y = 320000 + 31.25x",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For a book the total cost is y = 320000 + 31.25x and the money from selling x books is y = 43.75x. At the break-even point the two are equal. How many books is that?",
+     "hint": "43.75x - 31.25x = 320000, so 12.5x = 320000.",
+     "check": "12.5*25600 == 320000 and 43.75*25600 == 320000 + 31.25*25600 and 320000 / 31.25 == 10240 and int(320000 / 43.75) == 7314 and 12.5*2560 != 320000",
+     "opts": [
+      [
+       "25600 books",
+       null
+      ],
+      [
+       "10240 books",
+       "ALG-LINEQ-RATIOMIX-BREAKEVEN"
+      ],
+      [
+       "About 7314 books",
+       "ALG-LINEQ-RATIOMIX-BREAKEVEN"
+      ],
+      [
+       "2560 books",
+       "ALG-LINEQ-RATIOMIX-DECIMAL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A chemist mixes x ml of a 50% acid solution with y ml of an 80% acid solution to make 100 ml of a 68% acid solution. Which pair of equations fits?",
+     "hint": "One equation is for the ml of solution. The other is for the ml of pure acid: 68% of 100 ml is 68 ml.",
+     "opts": [
+      [
+       "x + y = 100 and 50x + 80y = 68",
+       "ALG-LINEQ-RATIOMIX-DECIMAL"
+      ],
+      [
+       "x + y = 68 and 0.5x + 0.8y = 100",
+       "ALG-LINEQ-RATIOMIX-SWAP"
+      ],
+      [
+       "x + y = 100 and 0.5x + 0.8y = 68",
+       null
+      ],
+      [
+       "x + y = 100 and 0.5x + 0.8y = 0.68",
+       "ALG-LINEQ-RATIOMIX-DECIMAL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "40 ml of a 50% acid solution is mixed with 60 ml of an 80% acid solution. How much pure acid is in the mixture?",
+     "hint": "50% of 40 ml, and 80% of 60 ml. Add the two.",
+     "check": "50*40 + 80*60 == 68*100 and (50 + 80) // 2 == 65 and 40 + 60 == 100 and 50 + 80 == 130",
+     "opts": [
+      [
+       "65 ml",
+       "ALG-LINEQ-RATIOMIX-EQUALMIX"
+      ],
+      [
+       "100 ml",
+       "ALG-LINEQ-RATIOMIX-NOTASKED"
+      ],
+      [
+       "130 ml",
+       "ALG-LINEQ-RATIOMIX-DECIMAL"
+      ],
+      [
+       "68 ml",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A chemist has one solution with 50% acid and another with 80% acid. How much of each should be mixed to make 100 ml of a solution with 68% acid?",
+     "hint": "x + y = 100 and 0.5x + 0.8y = 68. Or test each answer: find the ml of pure acid.",
+     "check": "40 + 60 == 100 and 50*40 + 80*60 == 68*100 and 50*60 + 80*40 != 68*100 and 50*50 + 80*50 != 68*100 and 68 + 32 == 100 and 50*68 + 80*32 != 68*100",
+     "opts": [
+      [
+       "60 ml of the 50% solution and 40 ml of the 80% solution",
+       "ALG-LINEQ-RATIOMIX-SWAP"
+      ],
+      [
+       "40 ml of the 50% solution and 60 ml of the 80% solution",
+       null
+      ],
+      [
+       "50 ml of each",
+       "ALG-LINEQ-RATIOMIX-EQUALMIX"
+      ],
+      [
+       "68 ml of the 50% solution and 32 ml of the 80% solution",
+       "ALG-LINEQ-RATIOMIX-ONECOND"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The incomes of two persons are in the ratio 9 : 7 and their expenditures are in the ratio 4 : 3. Each of them saves ₹2000 a month. What are their monthly incomes?",
+     "hint": "Incomes 9x and 7x, expenditures 4y and 3y. Then 9x - 4y = 2000 and 7x - 3y = 2000.",
+     "check": "9*2000 - 4*4000 == 2000 and 7*2000 - 3*4000 == 2000 and 9*2000 == 18000 and 7*2000 == 14000 and 4*4000 == 16000 and 3*4000 == 12000 and 9000*7 == 7000*9 and 3*(9000 - 2000) != 4*(7000 - 2000)",
+     "opts": [
+      [
+       "₹16000 and ₹12000",
+       "ALG-LINEQ-RATIOMIX-NOTASKED"
+      ],
+      [
+       "₹9000 and ₹7000",
+       "ALG-LINEQ-RATIOMIX-RATIOVAL"
+      ],
+      [
+       "₹18000 and ₹14000",
+       null
+      ],
+      [
+       "₹2000 and ₹4000",
+       "ALG-LINEQ-RATIOMIX-NOTASKED"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "₹12000 is to be put into two schemes, one paying 10% a year and the other 15% a year, so that the return on the whole ₹12000 is 12% a year. How much goes into each scheme?",
+     "hint": "x + y = 12000. The return is 10% of x plus 15% of y, and it must be 12% of 12000 = ₹1440.",
+     "check": "7200 + 4800 == 12000 and 10*7200 + 15*4800 == 12*12000 and 10*4800 + 15*7200 != 12*12000 and 10*6000 + 15*6000 != 12*12000 and 10*9600 + 15*3200 == 12*12000 and 9600 + 3200 != 12000",
+     "opts": [
+      [
+       "₹4800 at 10% and ₹7200 at 15%",
+       "ALG-LINEQ-RATIOMIX-SWAP"
+      ],
+      [
+       "₹6000 in each scheme",
+       "ALG-LINEQ-RATIOMIX-EQUALMIX"
+      ],
+      [
+       "₹9600 at 10% and ₹3200 at 15%",
+       "ALG-LINEQ-RATIOMIX-ONECOND"
+      ],
+      [
+       "₹7200 at 10% and ₹4800 at 15%",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Incomes are in the ratio 9 : 7, expenditures in the ratio 4 : 3, and each person saves ₹2000. A student takes the incomes as 9x and 7x and the expenditures as 4x and 3x, and writes 9x - 4x = 2000 and 7x - 3x = 2000. Judge.",
+     "hint": "Solve each of his equations for x. Do they agree?",
+     "check": "5*400 == 2000 and 4*400 != 2000 and 4*500 == 2000 and 5*500 != 2000 and 9*2000 - 4*4000 == 2000 and 7*2000 - 3*4000 == 2000",
+     "opts": [
+      [
+       "Wrong: the two ratios need two different multipliers (9x, 7x and 4y, 3y). With one letter the first equation gives x = 400 and the second gives x = 500",
+       null
+      ],
+      [
+       "Right: x = 400, so the incomes are ₹3600 and ₹2800",
+       "ALG-LINEQ-RATIOMIX-RATIOVAL"
+      ],
+      [
+       "Right: x = 500, so the incomes are ₹4500 and ₹3500",
+       "ALG-LINEQ-RATIOMIX-ONECOND"
+      ],
+      [
+       "Wrong: saving is income plus expenditure, so 9x + 4x = 2000 and 7x + 3x = 2000",
+       "ALG-LINEQ-RATIOMIX-SAVE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A publisher has fixed costs of ₹320000 for a book. Each copy costs ₹31.25 to produce and is sold for ₹43.75. The break-even point is 25600 books. What is the profit if 30000 books are produced and sold?",
+     "hint": "After the break-even point every book adds 43.75 - 31.25 = ₹12.50 of profit.",
+     "check": "43.75*30000 - (320000 + 31.25*30000) == 55000 and (30000 - 25600)*12.5 == 55000 and 12.5*30000 == 375000 and 43.75*30000 == 1312500 and (30000 - 25600)*43.75 == 192500",
+     "opts": [
+      [
+       "₹375000",
+       "ALG-LINEQ-RATIOMIX-BREAKEVEN"
+      ],
+      [
+       "₹55000",
+       null
+      ],
+      [
+       "₹1312500",
+       "ALG-LINEQ-RATIOMIX-NOTASKED"
+      ],
+      [
+       "₹192500",
+       "ALG-LINEQ-RATIOMIX-BREAKEVEN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "₹12000 is to be put into two schemes paying 10% and 15% a year so that the return on the whole is 12%. Before solving, a student says: '12% is nearer to 10% than to 15%, so more of the money must go into the 10% scheme.' Judge.",
+     "hint": "Solve x + y = 12000 and 10x + 15y = 12 × 12000, and compare with what he says.",
+     "check": "7200 + 4800 == 12000 and 10*7200 + 15*4800 == 12*12000 and 10*7200 == 100*720 and 15*4800 == 100*720 and 10*6000 + 15*6000 != 12*12000 and 10*4800 + 15*7200 != 12*12000 and 4800*15 == 7200*10",
+     "opts": [
+      [
+       "Wrong: 12% is about the middle, so ₹6000 goes into each scheme",
+       "ALG-LINEQ-RATIOMIX-EQUALMIX"
+      ],
+      [
+       "Wrong: more must go into the 15% scheme: ₹4800 at 10% and ₹7200 at 15%",
+       "ALG-LINEQ-RATIOMIX-SWAP"
+      ],
+      [
+       "Right: ₹7200 goes at 10% and ₹4800 at 15%; the returns are ₹720 and ₹720, which is ₹1440 = 12% of ₹12000",
+       null
+      ],
+      [
+       "Wrong: the money must be shared in the ratio 10 : 15, that is ₹4800 and ₹7200",
+       "ALG-LINEQ-RATIOMIX-RATIOVAL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A chemist has a 50% acid solution and an 80% acid solution. 40 ml and 60 ml of them make 100 ml of a 68% solution. How much of each is needed to make 100 ml of a 65% solution instead?",
+     "hint": "x + y = 100 and 0.5x + 0.8y = 65. The answer need not be 40 and 60 again.",
+     "check": "50 + 50 == 100 and 50*50 + 80*50 == 65*100 and 50*40 + 80*60 != 65*100 and 50*35 + 80*65 != 65*100 and 50*65 + 80*35 != 65*100",
+     "opts": [
+      [
+       "40 ml of the 50% solution and 60 ml of the 80% solution",
+       "ALG-LINEQ-RATIOMIX-ONECOND"
+      ],
+      [
+       "35 ml of the 50% solution and 65 ml of the 80% solution",
+       "ALG-LINEQ-RATIOMIX-DECIMAL"
+      ],
+      [
+       "65 ml of the 50% solution and 35 ml of the 80% solution",
+       "ALG-LINEQ-RATIOMIX-DECIMAL"
+      ],
+      [
+       "50 ml of each",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.3.2f",
+   "name": "Word problems: angles and speeds",
+   "seq": 24,
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ-ANGSPEED-SUPCOMP",
+     "short": "CON",
+     "text": "Mixes up supplementary (sum 180°) and complementary (sum 90°), or takes the sum as 360°"
+    },
+    {
+     "code": "ALG-LINEQ-ANGSPEED-EXCEED",
+     "short": "CON",
+     "text": "Reads 'exceeds by 18°' or '3° less than twice' wrongly: takes the 18° as one of the angles, writes 2(y - 3) for 2y - 3, or writes a difference where a sum is meant"
+    },
+    {
+     "code": "ALG-LINEQ-ANGSPEED-RELSPEED",
+     "short": "CON",
+     "text": "Uses the wrong closing speed: the sum of the speeds for the same direction, the difference for opposite directions, one speed only, or forgets the time"
+    },
+    {
+     "code": "ALG-LINEQ-ANGSPEED-SWAP",
+     "short": "CON",
+     "text": "Gives the two values the wrong way round, or writes the relation for the wrong one of the two"
+    },
+    {
+     "code": "ALG-LINEQ-ANGSPEED-ONECOND",
+     "short": "STEP",
+     "text": "Uses or checks only one of the two conditions: gives values that fit one condition but not the other"
+    },
+    {
+     "code": "ALG-LINEQ-ANGSPEED-HALF",
+     "short": "CE",
+     "text": "Halves the total and then adds and takes away the whole difference (90° + 18° and 90° - 18°), so the two answers differ by twice as much"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Two angles x° and y° are supplementary. Which equation fits?",
+     "hint": "Supplementary angles make a straight angle together.",
+     "opts": [
+      [
+       "x + y = 180",
+       null
+      ],
+      [
+       "x + y = 90",
+       "ALG-LINEQ-ANGSPEED-SUPCOMP"
+      ],
+      [
+       "x + y = 360",
+       "ALG-LINEQ-ANGSPEED-SUPCOMP"
+      ],
+      [
+       "x - y = 180",
+       "ALG-LINEQ-ANGSPEED-EXCEED"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The larger of two supplementary angles exceeds the smaller by 18°. Find the two angles.",
+     "hint": "x + y = 180 and x - y = 18. Add the two equations.",
+     "check": "99 + 81 == 180 and 99 - 81 == 18 and 54 + 36 == 90 and 54 - 36 == 18 and 108 + 72 == 180 and 108 - 72 != 18 and 162 + 18 == 180 and 162 - 18 != 18",
+     "opts": [
+      [
+       "54° and 36°",
+       "ALG-LINEQ-ANGSPEED-SUPCOMP"
+      ],
+      [
+       "108° and 72°",
+       "ALG-LINEQ-ANGSPEED-HALF"
+      ],
+      [
+       "99° and 81°",
+       null
+      ],
+      [
+       "162° and 18°",
+       "ALG-LINEQ-ANGSPEED-EXCEED"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Of two angles, the larger is x° and the smaller is y°. 'The larger angle is 3° less than twice the smaller angle.' Which equation says this?",
+     "hint": "Twice the smaller is 2y. Then take 3 away.",
+     "opts": [
+      [
+       "x = 2(y - 3)",
+       "ALG-LINEQ-ANGSPEED-EXCEED"
+      ],
+      [
+       "x = 2y - 3",
+       null
+      ],
+      [
+       "x = 3 - 2y",
+       "ALG-LINEQ-ANGSPEED-EXCEED"
+      ],
+      [
+       "y = 2x - 3",
+       "ALG-LINEQ-ANGSPEED-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Two angles are complementary. The larger angle is 3° less than twice the smaller angle. Find the two angles.",
+     "hint": "x + y = 90 and x = 2y - 3. Substitute: 2y - 3 + y = 90.",
+     "check": "59 + 31 == 90 and 59 == 2*31 - 3 and 119 + 61 == 180 and 119 == 2*61 - 3 and 58 + 32 == 90 and 58 == 2*(32 - 3) and 58 != 2*32 - 3 and 57 == 2*30 - 3 and 57 + 30 != 90",
+     "opts": [
+      [
+       "119° and 61°",
+       "ALG-LINEQ-ANGSPEED-SUPCOMP"
+      ],
+      [
+       "58° and 32°",
+       "ALG-LINEQ-ANGSPEED-EXCEED"
+      ],
+      [
+       "57° and 30°",
+       "ALG-LINEQ-ANGSPEED-ONECOND"
+      ],
+      [
+       "59° and 31°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Two cars travel towards each other on a highway at x km/h and y km/h. By how many km does the distance between them become less in one hour?",
+     "hint": "In one hour one car covers x km and the other covers y km, both towards the gap.",
+     "opts": [
+      [
+       "x - y",
+       "ALG-LINEQ-ANGSPEED-RELSPEED"
+      ],
+      [
+       "x only, the speed of the faster car",
+       "ALG-LINEQ-ANGSPEED-RELSPEED"
+      ],
+      [
+       "x + y",
+       null
+      ],
+      [
+       "(x + y)/2",
+       "ALG-LINEQ-ANGSPEED-RELSPEED"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Places A and B are 100 km apart on a highway. One car starts from A and another from B at the same time. If they travel in the same direction at different speeds, they meet in 5 hours. If they travel towards each other, they meet in 1 hour. What are the speeds of the two cars?",
+     "hint": "Same direction: 5(x - y) = 100. Towards each other: 1(x + y) = 100.",
+     "check": "5*(60 - 40) == 100 and 1*(60 + 40) == 100 and 50 + 50 == 100 and 5*(50 - 50) != 100 and 100 - 0 == 100 and 5*(100 - 0) != 100 and 5*(30 - 10) == 100 and 30 + 10 != 100",
+     "opts": [
+      [
+       "60 km/h and 40 km/h",
+       null
+      ],
+      [
+       "50 km/h and 50 km/h",
+       "ALG-LINEQ-ANGSPEED-ONECOND"
+      ],
+      [
+       "100 km/h and 0 km/h",
+       "ALG-LINEQ-ANGSPEED-RELSPEED"
+      ],
+      [
+       "30 km/h and 10 km/h",
+       "ALG-LINEQ-ANGSPEED-ONECOND"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Two cars are 100 km apart on a highway and travel in the same direction, the faster one behind. Their speeds are 60 km/h and 40 km/h. After how long does the faster car catch up with the slower one?",
+     "hint": "Each hour the gap becomes 60 - 40 = 20 km less.",
+     "check": "100 // (60 - 40) == 5 and 100 // (60 + 40) == 1 and 100 / 40 == 2.5 and 100 * 60 // 60 == 100 and 100 == 60 + 40",
+     "opts": [
+      [
+       "1 hour",
+       "ALG-LINEQ-ANGSPEED-RELSPEED"
+      ],
+      [
+       "5 hours",
+       null
+      ],
+      [
+       "2 hours 30 minutes",
+       "ALG-LINEQ-ANGSPEED-RELSPEED"
+      ],
+      [
+       "1 hour 40 minutes",
+       "ALG-LINEQ-ANGSPEED-RELSPEED"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The larger of two complementary angles exceeds the smaller by 18°. Find the two angles.",
+     "hint": "x + y = 90 and x - y = 18.",
+     "check": "54 + 36 == 90 and 54 - 36 == 18 and 99 + 81 == 180 and 72 + 18 == 90 and 72 - 18 != 18 and 63 + 27 == 90 and 63 - 27 != 18 and 45 + 18 == 63",
+     "opts": [
+      [
+       "99° and 81°",
+       "ALG-LINEQ-ANGSPEED-SUPCOMP"
+      ],
+      [
+       "72° and 18°",
+       "ALG-LINEQ-ANGSPEED-EXCEED"
+      ],
+      [
+       "54° and 36°",
+       null
+      ],
+      [
+       "63° and 27°",
+       "ALG-LINEQ-ANGSPEED-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The larger of two supplementary angles exceeds the smaller by 18°. A student says: 'Half of 180° is 90°. So the larger angle is 90° + 18° = 108° and the smaller is 90° - 18° = 72°.' Judge.",
+     "hint": "By how much do 108° and 72° differ?",
+     "check": "108 + 72 == 180 and 108 - 72 == 36 and 99 - 81 == 18 and 99 + 81 == 180 and 90 + 9 == 99 and 90 - 9 == 81",
+     "opts": [
+      [
+       "Right: 108° and 72° add up to 180°",
+       "ALG-LINEQ-ANGSPEED-HALF"
+      ],
+      [
+       "Wrong: 18° is the smaller angle, so the angles are 162° and 18°",
+       "ALG-LINEQ-ANGSPEED-EXCEED"
+      ],
+      [
+       "Wrong: supplementary angles add up to 90°, so the angles are 54° and 36°",
+       "ALG-LINEQ-ANGSPEED-SUPCOMP"
+      ],
+      [
+       "Wrong: 108° and 72° differ by 36°. Each angle is only 9° away from 90°: 99° and 81°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Places A and B are 100 km apart. A car leaves A at 60 km/h and, at the same time, another leaves B at 40 km/h. They travel towards each other. How far from A do they meet?",
+     "hint": "They close 100 km at 60 + 40 km each hour, so they meet in 1 hour. How far has the car from A gone?",
+     "check": "100 // (60 + 40) == 1 and 60*1 == 60 and 40*1 == 40 and 60 + 40 == 100 and 100 // (60 - 40) == 5 and 60*5 == 300",
+     "opts": [
+      [
+       "40 km from A",
+       "ALG-LINEQ-ANGSPEED-SWAP"
+      ],
+      [
+       "50 km from A, half way",
+       "ALG-LINEQ-ANGSPEED-ONECOND"
+      ],
+      [
+       "60 km from A",
+       null
+      ],
+      [
+       "300 km from A",
+       "ALG-LINEQ-ANGSPEED-RELSPEED"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Two angles are complementary, and the larger is 3° less than twice the smaller. With x for the larger and y for the smaller, Asha writes x = 2y - 3 and gets 59° and 31°. Bala writes x = 2(y - 3) and gets 58° and 32°. Who is right?",
+     "hint": "'Twice the smaller' is worked out first; then 3° is taken away. Test 59 and 31, then 58 and 32, in the sentence.",
+     "check": "59 + 31 == 90 and 59 == 2*31 - 3 and 58 + 32 == 90 and 58 == 2*(32 - 3) and 2*32 - 3 == 61 and 58 != 2*32 - 3",
+     "opts": [
+      [
+       "Bala: 'less' means the 3 is taken away before doubling",
+       "ALG-LINEQ-ANGSPEED-EXCEED"
+      ],
+      [
+       "Asha: twice 31° is 62°, and 3° less is 59°. With Bala's angles, twice 32° less 3° is 61°, not 58°",
+       null
+      ],
+      [
+       "Both: 2y - 3 and 2(y - 3) are the same thing",
+       "ALG-LINEQ-ANGSPEED-EXCEED"
+      ],
+      [
+       "Neither: complementary angles add up to 180°",
+       "ALG-LINEQ-ANGSPEED-SUPCOMP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Two cars with speeds 70 km/h and 50 km/h start at the same time from two places on a highway. Travelling towards each other they meet in 1 hour. If they had travelled in the same direction, with the faster car behind, after how long would it have caught up?",
+     "hint": "First find how far apart the places are: (70 + 50) × 1. Then the gap closes at 70 - 50 km each hour.",
+     "check": "(70 + 50)*1 == 120 and 120 // (70 - 50) == 6 and 120 * 60 // 50 == 144 and 144 == 2*60 + 24",
+     "opts": [
+      [
+       "1 hour, the same as before",
+       "ALG-LINEQ-ANGSPEED-RELSPEED"
+      ],
+      [
+       "2 hours 24 minutes",
+       "ALG-LINEQ-ANGSPEED-RELSPEED"
+      ],
+      [
+       "It cannot be found, because the distance between the places is not given",
+       "ALG-LINEQ-ANGSPEED-ONECOND"
+      ],
+      [
+       "6 hours",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.4a",
+   "name": "Equations with 1/x and 1/y: putting p = 1/x and q = 1/y",
+   "seq": 25,
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ-RECIP-NOBACK",
+     "short": "STEP",
+     "text": "Stops at p and q: gives the values of p and q as x and y, without going back through 1/x = p and 1/y = q"
+    },
+    {
+     "code": "ALG-LINEQ-RECIP-INVERT",
+     "short": "CON",
+     "text": "Handles the reciprocal wrongly: with p = 1/x writes 2/x as p/2 or 2/p, puts x where 1/x is needed, or treats 1/x as 1 - x"
+    },
+    {
+     "code": "ALG-LINEQ-RECIP-LINEAR",
+     "short": "CON",
+     "text": "Does not see what is and is not linear: calls 2/x + 3/y = 13 linear, thinks clearing the fractions makes it linear, or says such a pair cannot be solved"
+    },
+    {
+     "code": "ALG-LINEQ-RECIP-SWAP",
+     "short": "NOT",
+     "text": "Writes the two values the wrong way round: the value of y as x and the value of x as y"
+    },
+    {
+     "code": "ALG-LINEQ-RECIP-SIGN",
+     "short": "SE",
+     "text": "Sign slip in the working: 52 + (-6) taken as 58, a lost minus sign, or a wrong sign on the answer"
+    },
+    {
+     "code": "ALG-LINEQ-RECIP-ONEEQ",
+     "short": "STEP",
+     "text": "Checks in one equation only, or carries over the answer of another pair without testing it"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why is 2/x + 3/y = 13 not a linear equation in x and y?",
+     "hint": "In a linear equation the variables appear as ax and by, not under a division.",
+     "opts": [
+      [
+       "Because it has two variables",
+       "ALG-LINEQ-RECIP-LINEAR"
+      ],
+      [
+       "It is linear, because it has no squares",
+       "ALG-LINEQ-RECIP-LINEAR"
+      ],
+      [
+       "Because the right side is not 0",
+       "ALG-LINEQ-RECIP-LINEAR"
+      ],
+      [
+       "Because x and y are in the denominators",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In the pair 2/x + 3/y = 13 and 5/x - 4/y = -2 we put p = 1/x and q = 1/y. What does the first equation become?",
+     "hint": "2/x is 2 × (1/x).",
+     "check": "2*2 + 3*3 == 13 and 5*2 - 4*3 == -2 and abs(2/(1/2) + 3/(1/3) - 13) < 1e-9",
+     "opts": [
+      [
+       "2p + 3q = 13",
+       null
+      ],
+      [
+       "p/2 + q/3 = 13",
+       "ALG-LINEQ-RECIP-INVERT"
+      ],
+      [
+       "2/p + 3/q = 13",
+       "ALG-LINEQ-RECIP-INVERT"
+      ],
+      [
+       "2p + 3q = 1/13",
+       "ALG-LINEQ-RECIP-INVERT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "With p = 1/x, the working gives p = 2. What is x?",
+     "hint": "1/x = 2. Which number has the reciprocal 2?",
+     "check": "1 / (1/2) == 2 and 1 / 2 == 0.5 and 1 - 2 == -1",
+     "opts": [
+      [
+       "x = 2",
+       "ALG-LINEQ-RECIP-NOBACK"
+      ],
+      [
+       "x = -2",
+       "ALG-LINEQ-RECIP-SIGN"
+      ],
+      [
+       "x = 1/2",
+       null
+      ],
+      [
+       "x = -1",
+       "ALG-LINEQ-RECIP-INVERT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For 2p + 3q = 13 and 5p - 4q = -2, the first is multiplied by 4 and the second by 3: 8p + 12q = 52 and 15p - 12q = -6. The two are added. What comes?",
+     "hint": "+12q and -12q go. Take care with 52 + (-6).",
+     "check": "4*2 == 8 and 4*3 == 12 and 4*13 == 52 and 3*5 == 15 and 3*(-4) == -12 and 3*(-2) == -6 and 8 + 15 == 23 and 12 + (-12) == 0 and 52 + (-6) == 46 and 52 + 6 == 58 and 15 - 8 == 7",
+     "opts": [
+      [
+       "23p = 58",
+       "ALG-LINEQ-RECIP-SIGN"
+      ],
+      [
+       "23p = 46",
+       null
+      ],
+      [
+       "7p = 46",
+       "ALG-LINEQ-RECIP-SIGN"
+      ],
+      [
+       "23p + 24q = 46",
+       "ALG-LINEQ-RECIP-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "A pair with 1/x and 1/y has been solved for p = 1/x and q = 1/y. What is the last step?",
+     "hint": "The question asks for x and y, not for p and q.",
+     "opts": [
+      [
+       "Nothing more: p and q are the answer",
+       "ALG-LINEQ-RECIP-NOBACK"
+      ],
+      [
+       "Write x = p and y = q",
+       "ALG-LINEQ-RECIP-NOBACK"
+      ],
+      [
+       "Write x = q and y = p",
+       "ALG-LINEQ-RECIP-SWAP"
+      ],
+      [
+       "Find x and y from 1/x = p and 1/y = q",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Solve: 2/x + 3/y = 13 and 5/x - 4/y = -2.",
+     "hint": "Put p = 1/x and q = 1/y: 2p + 3q = 13 and 5p - 4q = -2. Solve, then go back to x and y.",
+     "check": "2*2 + 3*3 == 13 and 5*2 - 4*3 == -2 and abs(2/(1/2) + 3/(1/3) - 13) < 1e-9 and abs(5/(1/2) - 4/(1/3) + 2) < 1e-9 and 2/2 + 3/3 != 13 and abs(2/(1/3) + 3/(1/2) - 13) > 0.5 and abs(2/(-1/2) + 3/(-1/3) - 13) > 0.5",
+     "opts": [
+      [
+       "x = 2, y = 3",
+       "ALG-LINEQ-RECIP-NOBACK"
+      ],
+      [
+       "x = 1/3, y = 1/2",
+       "ALG-LINEQ-RECIP-SWAP"
+      ],
+      [
+       "x = 1/2, y = 1/3",
+       null
+      ],
+      [
+       "x = -1/2, y = -1/3",
+       "ALG-LINEQ-RECIP-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Solve: 1/x + 1/y = 5 and 3/x - 2/y = 5.",
+     "hint": "With p = 1/x and q = 1/y: p + q = 5 and 3p - 2q = 5.",
+     "check": "3 + 2 == 5 and 3*3 - 2*2 == 5 and abs(1/(1/3) + 1/(1/2) - 5) < 1e-9 and abs(3/(1/3) - 2/(1/2) - 5) < 1e-9 and abs(3/(1/2) - 2/(1/3) - 5) > 0.5 and 1/3 + 1/2 != 5",
+     "opts": [
+      [
+       "x = 1/3, y = 1/2",
+       null
+      ],
+      [
+       "x = 3, y = 2",
+       "ALG-LINEQ-RECIP-NOBACK"
+      ],
+      [
+       "x = 1/2, y = 1/3",
+       "ALG-LINEQ-RECIP-SWAP"
+      ],
+      [
+       "It cannot be solved, because the equations are not linear",
+       "ALG-LINEQ-RECIP-LINEAR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "x = 1/2 and y = 1/3 are to be checked in 5/x - 4/y = -2. Which working is right?",
+     "hint": "5 ÷ (1/2) is 5 × 2.",
+     "check": "5*2 - 4*3 == -2 and abs(5/(1/2) - 4/(1/3) + 2) < 1e-9 and abs(5*(1/2) - 4*(1/3) - 7/6) < 1e-9 and 2*2 + 3*3 == 13",
+     "opts": [
+      [
+       "5 × 1/2 - 4 × 1/3 = 7/6, so the values do not fit",
+       "ALG-LINEQ-RECIP-INVERT"
+      ],
+      [
+       "5 × 2 - 4 × 3 = 10 - 12 = -2, so the values fit",
+       null
+      ],
+      [
+       "5 × 2 - 4 × 3 = 10 - 12 = 2, so the values do not fit",
+       "ALG-LINEQ-RECIP-SIGN"
+      ],
+      [
+       "2 × 2 + 3 × 3 = 13 in the first equation, so the second need not be checked",
+       "ALG-LINEQ-RECIP-ONEEQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "To remove the fractions from 2/x + 3/y = 13 a student multiplies every term by xy and gets 2y + 3x = 13xy. He says: 'Now there are no fractions, so the equation is linear.' Judge.",
+     "hint": "Look at the right side. Is 13xy a term of the form ax or by?",
+     "check": "all(abs((2/x + 3/y)*x*y - (2*y + 3*x)) < 1e-9 for x in range(1, 6) for y in range(1, 6)) and all(abs(13*x*y - (2*y + 3*x) - (13 - 2/x - 3/y)*x*y) < 1e-9 for x in range(1, 6) for y in range(1, 6)) and 2*2 + 3*3 == 13",
+     "opts": [
+      [
+       "Right: an equation without fractions is linear",
+       "ALG-LINEQ-RECIP-LINEAR"
+      ],
+      [
+       "Right, and the ratios a1/a2 and b1/b2 can now be compared",
+       "ALG-LINEQ-RECIP-LINEAR"
+      ],
+      [
+       "Wrong: multiplying by xy gives 2x + 3y = 13",
+       "ALG-LINEQ-RECIP-INVERT"
+      ],
+      [
+       "Wrong: the term 13xy has the product of x and y, so it is still not linear. Putting p = 1/x and q = 1/y gives the linear equation 2p + 3q = 13",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Solve: 4/x + 3/y = 1 and 2/x - 3/y = 2.",
+     "hint": "With p = 1/x and q = 1/y: 4p + 3q = 1 and 2p - 3q = 2. Add them. One of p and q is negative.",
+     "check": "4/2 + 3/(-3) == 1 and 2/2 - 3/(-3) == 2 and 4/2 + 3/3 != 1 and abs(4/(-3) + 3/2 - 1) > 0.1 and abs(4/(1/2) + 3/(-1/3) - 1) > 0.5 and 4*(1/2) + 3*(-1/3) == 1",
+     "opts": [
+      [
+       "x = 2, y = -3",
+       null
+      ],
+      [
+       "x = 1/2, y = -1/3",
+       "ALG-LINEQ-RECIP-NOBACK"
+      ],
+      [
+       "x = 2, y = 3",
+       "ALG-LINEQ-RECIP-SIGN"
+      ],
+      [
+       "x = -3, y = 2",
+       "ALG-LINEQ-RECIP-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For 2/x + 3/y = 13 and 5/x - 4/y = -2, Ravi puts p = 1/x and q = 1/y, finds p = 2 and q = 3, and writes 'x = 2, y = 3'. He checks: 2(2) + 3(3) = 13 and 5(2) - 4(3) = -2. 'Correct,' he says. Judge.",
+     "hint": "Which equations did he check: the given ones, or the ones in p and q? Put x = 2 and y = 3 in 2/x + 3/y.",
+     "check": "2*2 + 3*3 == 13 and 5*2 - 4*3 == -2 and 2/2 + 3/3 == 2 and abs(2/(1/2) + 3/(1/3) - 13) < 1e-9 and abs(5/(1/2) - 4/(1/3) + 2) < 1e-9 and 2/3 + 3/2 != 13",
+     "opts": [
+      [
+       "Right: both checks work",
+       "ALG-LINEQ-RECIP-NOBACK"
+      ],
+      [
+       "Wrong: his second check fails, because 5(2) - 4(3) = 2",
+       "ALG-LINEQ-RECIP-SIGN"
+      ],
+      [
+       "Wrong: he checked the equations in p and q. In the given equation 2/2 + 3/3 = 2, not 13. The solution is x = 1/2, y = 1/3",
+       null
+      ],
+      [
+       "Wrong: the values are the wrong way round; the solution is x = 3, y = 2",
+       "ALG-LINEQ-RECIP-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The pair 2/x + 3/y = 13 and 5/x - 4/y = k has a solution in which x = 1/5. Find y and k.",
+     "hint": "x = 1/5 means 1/x = 5. Put this in the first equation to get 1/y. Then work out 5/x - 4/y.",
+     "check": "2*5 + 3*1 == 13 and 5*5 - 4*1 == 21 and 5*5 + 4*1 == 29 and 5/5 - 4*1 == -3 and 1 / (1/5) == 5 and 2*5 + 3*3 != 13",
+     "opts": [
+      [
+       "y = 1 and k = -3",
+       "ALG-LINEQ-RECIP-INVERT"
+      ],
+      [
+       "y = 1 and k = 29",
+       "ALG-LINEQ-RECIP-SIGN"
+      ],
+      [
+       "y = 1/3 and k = -2",
+       "ALG-LINEQ-RECIP-ONEEQ"
+      ],
+      [
+       "y = 1 and k = 21",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.4b",
+   "name": "Equations with 1/(x + y) and 1/(x - y), and equations to be divided by xy",
+   "seq": 26,
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ-REDUCE-XYDIV",
+     "short": "CE",
+     "text": "Divides by xy wrongly: writes 6x/xy as 6/x in place of 6/y, leaves one side undivided, or multiplies where dividing is needed"
+    },
+    {
+     "code": "ALG-LINEQ-REDUCE-STOPPQ",
+     "short": "STEP",
+     "text": "Stops too early: gives p and q, or the values of x + y and x - y, as x and y"
+    },
+    {
+     "code": "ALG-LINEQ-REDUCE-LASTSTEP",
+     "short": "CE",
+     "text": "Slip in the last steps: x + y = 4 and x - y = 2 solved without halving or with the two mixed up, or a final multiplication turned into a division"
+    },
+    {
+     "code": "ALG-LINEQ-REDUCE-RECIP",
+     "short": "CON",
+     "text": "Handles 1/(x + y) wrongly: takes it as 1/x + 1/y, puts p = x + y in place of p = 1/(x + y), or writes 4/(x + y) as p/4 or 4/p"
+    },
+    {
+     "code": "ALG-LINEQ-REDUCE-SWAP",
+     "short": "NOT",
+     "text": "Writes the two values the wrong way round"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Both equations of a pair have the terms 1/(x + y) and 1/(x - y). Which substitution turns the pair into a pair of linear equations?",
+     "hint": "Give a new letter to each thing that sits under a division.",
+     "opts": [
+      [
+       "p = 1/x and q = 1/y",
+       "ALG-LINEQ-REDUCE-RECIP"
+      ],
+      [
+       "p = x + y and q = x - y",
+       "ALG-LINEQ-REDUCE-RECIP"
+      ],
+      [
+       "p = 1/(x + y) and q = 1/(x - y)",
+       null
+      ],
+      [
+       "Multiply both equations by xy",
+       "ALG-LINEQ-REDUCE-XYDIV"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "We put p = 1/(x + y) and q = 1/(x - y). What does 4/(x + y) + 4/(x - y) = 3 become?",
+     "hint": "4/(x + y) is 4 × 1/(x + y).",
+     "check": "4*(1/4) + 4*(1/2) == 3 and 4/(3 + 1) + 4/(3 - 1) == 3",
+     "opts": [
+      [
+       "4/p + 4/q = 3",
+       "ALG-LINEQ-REDUCE-RECIP"
+      ],
+      [
+       "4p + 4q = 3",
+       null
+      ],
+      [
+       "p/4 + q/4 = 3",
+       "ALG-LINEQ-REDUCE-RECIP"
+      ],
+      [
+       "4p + 4q = 1/3",
+       "ALG-LINEQ-REDUCE-RECIP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "With p = 1/(x + y), the working gives p = 1/4. What does this tell about x and y?",
+     "hint": "1/(x + y) = 1/4.",
+     "check": "1 / (1/4) == 4 and 1 - 1/4 == 3/4",
+     "opts": [
+      [
+       "x + y = 4",
+       null
+      ],
+      [
+       "x + y = 1/4",
+       "ALG-LINEQ-REDUCE-STOPPQ"
+      ],
+      [
+       "x = 4 and y = 4",
+       "ALG-LINEQ-REDUCE-RECIP"
+      ],
+      [
+       "x + y = 3/4",
+       "ALG-LINEQ-REDUCE-RECIP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The working gives x + y = 4 and x - y = 2. What are x and y?",
+     "hint": "Add the two equations: 2x = 6.",
+     "check": "3 + 1 == 4 and 3 - 1 == 2 and 1 - 3 != 2 and 6 + 2 != 4 and 4 + 2 != 4 and 4 + 2 == 6",
+     "opts": [
+      [
+       "x = 1, y = 3",
+       "ALG-LINEQ-REDUCE-SWAP"
+      ],
+      [
+       "x = 6, y = 2",
+       "ALG-LINEQ-REDUCE-LASTSTEP"
+      ],
+      [
+       "x = 4, y = 2",
+       "ALG-LINEQ-REDUCE-STOPPQ"
+      ],
+      [
+       "x = 3, y = 1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "x and y are not zero. Every term of 6x + 3y = 6xy is divided by xy. What comes?",
+     "hint": "6x ÷ xy = 6/y, because the x cancels.",
+     "check": "all(abs((6*x + 3*y)/(x*y) - (6/y + 3/x)) < 1e-9 for x in range(1, 8) for y in range(1, 8)) and 6*1 + 3*2 == 6*1*2 and abs((6*2 + 3*3)/(2*3) - (6/2 + 3/3)) > 0.1",
+     "opts": [
+      [
+       "6/x + 3/y = 6",
+       "ALG-LINEQ-REDUCE-XYDIV"
+      ],
+      [
+       "6/y + 3/x = 6xy",
+       "ALG-LINEQ-REDUCE-XYDIV"
+      ],
+      [
+       "6/y + 3/x = 6",
+       null
+      ],
+      [
+       "6x + 3y = 6",
+       "ALG-LINEQ-REDUCE-XYDIV"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Solve: 4/(x + y) + 4/(x - y) = 3 and 8/(x + y) - 2/(x - y) = 1.",
+     "hint": "With p = 1/(x + y) and q = 1/(x - y): 4p + 4q = 3 and 8p - 2q = 1. Find p and q, then x + y and x - y, then x and y.",
+     "check": "4/(3 + 1) + 4/(3 - 1) == 3 and 8/(3 + 1) - 2/(3 - 1) == 1 and 4/(1 + 3) + 4/(1 - 3) != 3 and abs(4/(4 + 2) + 4/(4 - 2) - 3) > 0.1 and 4*(1/4) + 4*(1/2) == 3 and 8*(1/4) - 2*(1/2) == 1",
+     "opts": [
+      [
+       "x = 3, y = 1",
+       null
+      ],
+      [
+       "x = 1/4, y = 1/2",
+       "ALG-LINEQ-REDUCE-STOPPQ"
+      ],
+      [
+       "x = 4, y = 2",
+       "ALG-LINEQ-REDUCE-STOPPQ"
+      ],
+      [
+       "x = 1, y = 3",
+       "ALG-LINEQ-REDUCE-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "x and y are not zero. Solve: 6x + 3y = 6xy and 2x + 4y = 5xy.",
+     "hint": "Divide every term by xy: 6/y + 3/x = 6 and 2/y + 4/x = 5. Then put p = 1/x and q = 1/y.",
+     "check": "6*1 + 3*2 == 6*1*2 and 2*1 + 4*2 == 5*1*2 and 6*2 + 3*1 != 6*2*1 and 6*1 + 3*0.5 != 6*1*0.5 and 6*0.5 + 3*1 != 6*0.5*1 and 3*1 + 6*0.5 == 6 and 4*1 + 2*0.5 == 5",
+     "opts": [
+      [
+       "x = 2, y = 1",
+       "ALG-LINEQ-REDUCE-XYDIV"
+      ],
+      [
+       "x = 1, y = 1/2",
+       "ALG-LINEQ-REDUCE-STOPPQ"
+      ],
+      [
+       "x = 1, y = 2",
+       null
+      ],
+      [
+       "x = 1/2, y = 1",
+       "ALG-LINEQ-REDUCE-STOPPQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "For the pair 16/(x + y) + 2/(x - y) = 3 and 8/(x + y) - 4/(x - y) = -1, find x + y and x - y.",
+     "hint": "With p = 1/(x + y) and q = 1/(x - y): 16p + 2q = 3 and 8p - 4q = -1. Multiply the first by 2 and add.",
+     "check": "16/8 + 2/2 == 3 and 8/8 - 4/2 == -1 and 16*(1/8) + 2*(1/2) == 3 and 8*(1/8) - 4*(1/2) == -1 and 16/2 + 2/8 != 3 and 16/5 + 2/3 != 3 and 5 + 3 == 8 and 5 - 3 == 2",
+     "opts": [
+      [
+       "x + y = 1/8 and x - y = 1/2",
+       "ALG-LINEQ-REDUCE-STOPPQ"
+      ],
+      [
+       "x + y = 2 and x - y = 8",
+       "ALG-LINEQ-REDUCE-SWAP"
+      ],
+      [
+       "x + y = 5 and x - y = 3",
+       "ALG-LINEQ-REDUCE-LASTSTEP"
+      ],
+      [
+       "x + y = 8 and x - y = 2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In a pair with 4/(x + y), a student writes 4/(x + y) as 4/x + 4/y and then puts p = 1/x and q = 1/y. Judge, using x = 3 and y = 1.",
+     "hint": "Work out 4/(3 + 1), and then 4/3 + 4/1.",
+     "check": "4/(3 + 1) == 1 and abs(4/3 + 4/1 - 16/3) < 1e-9 and 4/(3 + 1) != 4/3 + 4/1 and 4/(3 + 1) != 4*3 + 4*1",
+     "opts": [
+      [
+       "Right: a fraction can be split over a sum in its denominator",
+       "ALG-LINEQ-REDUCE-RECIP"
+      ],
+      [
+       "Wrong: 4/(3 + 1) = 1, but 4/3 + 4/1 = 16/3. The whole of x + y is one denominator, so p = 1/(x + y)",
+       null
+      ],
+      [
+       "Wrong: 4/(x + y) is the same as 4x + 4y",
+       "ALG-LINEQ-REDUCE-RECIP"
+      ],
+      [
+       "Right, as long as x and y are both positive",
+       "ALG-LINEQ-REDUCE-RECIP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Solve: 10/(x + y) + 3/(x - y) = 3 and 5/(x + y) - 6/(x - y) = -1.",
+     "hint": "10p + 3q = 3 and 5p - 6q = -1. Multiply the first by 2 and add: 25p = 5.",
+     "check": "10/(4 + 1) + 3/(4 - 1) == 3 and 5/(4 + 1) - 6/(4 - 1) == -1 and 10/(5 + 3) + 3/(5 - 3) != 3 and 10/(8 + 2) + 3/(8 - 2) != 3 and 10*(1/5) + 3*(1/3) == 3 and 4 + 1 == 5 and 4 - 1 == 3 and 5 + 3 == 8 and 5 - 3 == 2",
+     "opts": [
+      [
+       "x = 5, y = 3",
+       "ALG-LINEQ-REDUCE-STOPPQ"
+      ],
+      [
+       "x = 1/5, y = 1/3",
+       "ALG-LINEQ-REDUCE-STOPPQ"
+      ],
+      [
+       "x = 4, y = 1",
+       null
+      ],
+      [
+       "x = 8, y = 2",
+       "ALG-LINEQ-REDUCE-LASTSTEP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "x and y are not zero. To reduce 6x + 3y = 6xy, a student divides every term by xy and writes 6/x + 3/y = 6. Judge.",
+     "hint": "In 6x ÷ xy, which letter cancels and which letter stays below?",
+     "check": "all(abs((6*x + 3*y)/(x*y) - (6/y + 3/x)) < 1e-9 for x in range(1, 8) for y in range(1, 8)) and abs((6*2 + 3*3)/(2*3) - (6/2 + 3/3)) > 0.1 and 6/2 + 3/1 == 6 and 6/1 + 3/2 != 6",
+     "opts": [
+      [
+       "Right: 6/x + 3/y = 6",
+       "ALG-LINEQ-REDUCE-XYDIV"
+      ],
+      [
+       "Wrong: dividing by xy gives 6x + 3y = 6",
+       "ALG-LINEQ-REDUCE-XYDIV"
+      ],
+      [
+       "Wrong: dividing by xy gives 1/x + 1/y = 1",
+       "ALG-LINEQ-REDUCE-XYDIV"
+      ],
+      [
+       "Wrong: 6x ÷ xy = 6/y and 3y ÷ xy = 3/x, so the equation is 6/y + 3/x = 6",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The pair a/(x + y) + 2/(x - y) = 3 and 8/(x + y) - 4/(x - y) = -1 has the solution x = 5, y = 3. What is a?",
+     "hint": "x + y = 8 and x - y = 2. Put these in the first equation: a/8 + 2/2 = 3.",
+     "check": "16/(5 + 3) + 2/(5 - 3) == 3 and 8/(5 + 3) - 4/(5 - 3) == -1 and 32/(3 + 5) + 2/(3 - 5) == 3 and abs((15/4)/5 + (15/4)/3 + 2/(5 - 3) - 3) < 1e-9 and 2/8 == 1/4",
+     "opts": [
+      [
+       "a = 32",
+       "ALG-LINEQ-REDUCE-SWAP"
+      ],
+      [
+       "a = 16",
+       null
+      ],
+      [
+       "a = 15/4",
+       "ALG-LINEQ-REDUCE-RECIP"
+      ],
+      [
+       "a = 1/4",
+       "ALG-LINEQ-REDUCE-LASTSTEP"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
