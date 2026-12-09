@@ -2,8 +2,9 @@
 
 Source: SCERT Telangana, *Mathematics, Class X*, first published 2014, 2024-25 impression, pp. 1-27.
 Official copy: https://scert.telangana.gov.in/pdf/publication/ebooks/10%20mathematics%20em%202024-25.pdf
-Read on 2026-12-09. The 2026-27 print has not been compared page by page; a teacher should check
-this topic list against the contents and section headings of the book used in class.
+Read on 2026-12-09. No 2026-27 dated copy could be found online. The school (Stephen) confirmed on
+9 Dec 2026 that the syllabus is unchanged for 2026-27. That is his word, not a page-by-page comparison;
+a teacher should still check this topic list against the book used in class.
 
 Textbook sections: 1.1 Introduction (division algorithm, Euclid's algorithm, Exercise 1.1);
 1.2 The Fundamental Theorem of Arithmetic (Exercise 1.2); 1.2.1 Rational numbers and their decimal
@@ -20,11 +21,11 @@ Note: this chapter is NOT the same as the NCERT chapter. The state book includes
 | A | 1.1a | Division algorithm: a = bq + r with 0 <= r < b | 12 questions drafted |
 | A | 1.1b | HCF of two numbers by Euclid's algorithm | 12 questions drafted |
 | A | 1.1c | Forms of positive integers from the division algorithm; squares and cubes | 12 questions drafted |
-| B | 1.2a | Prime factorisation and the Fundamental Theorem of Arithmetic | to do |
-| B | 1.2b | HCF by prime factorisation | to do |
-| B | 1.2c | LCM by prime factorisation | to do |
-| B | 1.2d | HCF x LCM = product of the two numbers | to do |
-| B | 1.2e | Last-digit and composite-number arguments (can 6^n end in 0?) | to do |
+| B | 1.2a | Prime factorisation and the Fundamental Theorem of Arithmetic | 12 questions drafted |
+| B | 1.2b | HCF by prime factorisation | 12 questions drafted |
+| B | 1.2c | LCM by prime factorisation | 12 questions drafted |
+| B | 1.2d | HCF x LCM = product of the two numbers | 12 questions drafted |
+| B | 1.2e | Last-digit and composite-number arguments (can 6^n end in 0?) | 12 questions drafted |
 | C | 1.2.1a | Terminating decimal to p/q form | to do |
 | C | 1.2.1b | Terminating decimals: denominator of the form 2^n 5^m (Theorems 1.3, 1.4) | to do |
 | C | 1.2.1c | Number of decimal places from the powers of 2 and 5 | to do |
@@ -68,3 +69,39 @@ At 5 Easy + 4 Medium + 3 Hard, this chapter is about 276 questions.
 - Medium tests: remainder of a square, forms of squares, odd integers as 6q + 1, 6q + 3, 6q + 5.
 - Hard tests: forms of cubes, exactly one of n, n + 2, n + 4 divisible by 3, judging an incomplete proof.
 - Named mistakes: REMRANGE, ODDEVEN, ONECASE, SAMEREM, QDEP, SQEXP, CALC.
+
+## Block B briefs
+
+Textbook facts used: Theorem 1.2; Example 3 (4^n cannot end in 0); Example 4 (HCF and LCM of 12 and 18);
+HCF = product of the smallest power of each common prime factor; LCM = product of the greatest power of
+each prime factor; "for any two positive integers a and b, HCF(a, b) x LCM(a, b) = a x b" (the book states
+it for two numbers and does not discuss three); Do This (2310; 120 and 90; 50 and 60; 37 and 49);
+Exercise 1.2 (140, 156, 3825, 5005, 7429; 12, 15, 21; 17, 23, 29; 8, 9, 25; 72, 108; 306, 657; 6^n;
+7 x 11 x 13 + 13; 7 x 6 x 5 x 4 x 3 x 2 x 1 + 5; (17 x 11 x 2) + (17 x 11 x 1 x 5); units digit of 6^100).
+The Try This item prints as "3n 4m cannot end with the digit 0 or 5"; the sign between the two powers is
+missing in the online copy. It is taken as 3^n x 4^m here. A teacher should confirm from the printed book.
+
+### 1.2a Prime factorisation and the theorem
+- Core idea: every composite number is a product of primes in exactly one way, apart from order.
+- Must know: every factor must be prime; 1 is not a prime; repeated primes are written as powers.
+- Named mistakes: NONPRIME, ONEPRIME, MISSREP, ORDER, PRIMECOMP, CALC.
+
+### 1.2b HCF by prime factorisation
+- Core idea: HCF = product of the smallest power of each common prime factor.
+- Must know: only common primes count; no common prime means HCF = 1; the HCF cannot exceed the numbers.
+- Named mistakes: GREATEST, ALLPRIMES, NOPOWER, NOCOMMON, CALC.
+
+### 1.2c LCM by prime factorisation
+- Core idea: LCM = product of the greatest power of each prime factor of the numbers.
+- Must know: primes in only one number still count; the LCM is the product only when no prime is shared.
+- Named mistakes: SMALLEST, PRODUCT, NOPOWER, COMMONONLY, CALC.
+
+### 1.2d HCF x LCM = product
+- Core idea: for two positive integers, HCF x LCM = product of the numbers.
+- Must know: it is for two numbers; rearranging it finds a missing LCM, HCF or number; a failed check means a wrong value.
+- Named mistakes: THREE, INVERT, SWAP, ADD, RESTRICT, CALC.
+
+### 1.2e Using the theorem
+- Core idea: a number ends in 0 only if 2 and 5 are both prime factors; a sum with a common factor is composite.
+- Must know: reason from the prime factors, not from trying values; "product of primes plus a prime" is composite only when the added prime is a factor of the product.
+- Named mistakes: NEEDFIVE, TRYFEW, SUMPRIME, ODDPRIME, CALC.
