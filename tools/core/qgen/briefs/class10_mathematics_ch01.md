@@ -31,10 +31,10 @@ Note: this chapter is NOT the same as the NCERT chapter. The state book includes
 | C | 1.2.1c | Number of decimal places from the powers of 2 and 5 | 12 questions written by the generator |
 | C | 1.2.2a | Non-terminating recurring decimals and the repeating block (Theorem 1.5) | 12 questions written by the generator |
 | C | 1.2.2b | Recurring decimal to p/q form | 12 questions written by the generator |
-| D | 1.3a | Telling rational from irrational numbers | to do |
-| D | 1.3b | If a prime p divides a^2 then p divides a (Theorem 1.6) | to do |
-| D | 1.3c | Proving that the square root of a prime is irrational (proof by contradiction) | to do |
-| D | 1.3d | Sums and products of a rational and an irrational number | to do |
+| D | 1.3a | Telling rational from irrational numbers | 12 questions drafted |
+| D | 1.3b | If a prime p divides a^2 then p divides a (Theorem 1.6) | 12 questions drafted |
+| D | 1.3c | Proving that the square root of a prime is irrational (proof by contradiction) | 12 questions drafted |
+| D | 1.3d | Sums and products of a rational and an irrational number | 12 questions drafted |
 | E | 1.4a | Laws of exponents (revision) | to do |
 | E | 1.4.1a | Logarithm and exponential forms: a^x = N and log_a N = x | to do |
 | E | 1.4.1b | Evaluating logarithms; log 1, log_a a; why log of 0 does not exist | to do |
@@ -114,3 +114,28 @@ Two things for a teacher to confirm from the printed book: (1) the rule "decimal
 of 2 and 5" is used in topic 1.2.1c as a consequence of the book's method; one generated hint calls it "the theorem
 from the textbook"; (2) Exercise 1.3 item 4 was garbled in the online copy and is taken as 43.123456789,
 0.120120012000120000... and 43.123456789 recurring.
+
+## Block D briefs
+
+Textbook facts used (pp. 14-17): definition of an irrational number; examples √2, √3, √15, π, 0.10110111011110...;
+Theorem 1.6 (a prime p dividing a² divides a) and its Do This (p = 2, 3, 5, 7 against a² = 1, 4, 9, 25, 36, 49, 64, 81);
+√d is irrational when d is a positive integer that is not a perfect square (√6, √8, √15, √24); Example 7 (√2),
+Example 8 (5 - √3), Example 9 (3√2), Example 10 (√2 + √3); the note that √2 + (-√2) = 0 and √2 × 3√2 = 6;
+Exercise 1.4 (1/√2, 3 + √5, 6 + √2, √5, 3 + 2√5).
+Exercise 1.4 item 2 was garbled in the online copy (it read "p√q"; the printed book most likely has √p + √q). No question uses it.
+
+### 1.3a Telling rational from irrational
+- Core idea: irrational means it cannot be written as p/q. In decimals: non-terminating and non-recurring.
+- Named mistakes: ROOTALL, ENDLESS, PATTERN, PIFRAC, SQUARE.
+
+### 1.3b Theorem 1.6
+- Core idea: if a prime p divides a², then p divides a. It can fail for a number that is not prime (4 divides 36 but not 6).
+- Named mistakes: COMPOSITE, SQUAREP, REVERSE, CALC.
+
+### 1.3c Proof by contradiction
+- Core idea: assume √p = a/b with no common factor; get p divides a, then p divides b; that contradicts the assumption.
+- Named mistakes: NOCOPRIME, ORDER, ASSUME, EXAMPLE, SQUARE.
+
+### 1.3d Rational with irrational
+- Core idea: rational ± irrational is irrational; non-zero rational × irrational is irrational; two irrationals can give a rational.
+- Named mistakes: IRRIRR, RATKILL, ZERO, ROOTADD, ISOLATE.

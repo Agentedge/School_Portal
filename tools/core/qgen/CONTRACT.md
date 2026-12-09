@@ -52,6 +52,10 @@ Every run starts by reading this file. If a rule here and a chat disagree, this 
 
 ## Who writes what (added 2026-12-09)
 
+- **Class 10 is written by Claude by hand** (decided 9 Dec 2026, after the generator was built). The generator is for
+  Classes 6 to 9. `RUNBOOK.md` is the procedure for a Class 10 run and `PROGRESS.md` is the list of what is left.
+  The rest of this section describes the generator.
+
 - **Briefs, topic lists and named mistakes** are written by Claude from the textbook (`briefs/*.json`).
 - **Questions** are written by the generator: Edge Function `qgen` (Gemini 3.7 Flash), one topic per call,
   from the brief. Chosen after a measured test on 9 Dec 2026: Gemini 2.5 Flash broke the rules in 16 of 36
