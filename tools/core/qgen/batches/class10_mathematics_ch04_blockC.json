@@ -1,0 +1,1686 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 4,
+ "chapter_name": "Pair of Linear Equations in Two Variables",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 4.2.3 Relation between coefficients and nature of system of equations: the table on p. 84, Examples 1 to 3, the Do This and Try This on p. 87, Exercise 4.1 items 1, 2 and 7 (pp. 83-91) and point 5 of What we have discussed (p. 104). The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "C - the ratios a1/a2, b1/b2, c1/c2 and what they tell about the lines and the solutions",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "4.2.3a",
+   "name": "Writing both equations in the form ax + by + c = 0 and finding the ratios a1/a2, b1/b2, c1/c2",
+   "seq": 10,
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ-RATIO-CSIGN",
+     "short": "SE",
+     "text": "Loses or adds a minus sign: takes c from the right-hand side without changing its sign, or drops the minus of a coefficient"
+    },
+    {
+     "code": "ALG-LINEQ-RATIO-INVERT",
+     "short": "NOT",
+     "text": "Turns a ratio upside down (a2/a1), or pairs the coefficients the wrong way (a1/b1 in place of a1/a2)"
+    },
+    {
+     "code": "ALG-LINEQ-RATIO-NOSIMP",
+     "short": "CE",
+     "text": "Slip with the fractions: reduces a ratio wrongly, multiplies where it must divide, or compares two fractions wrongly"
+    },
+    {
+     "code": "ALG-LINEQ-RATIO-MIXFORM",
+     "short": "STEP",
+     "text": "Reads the numbers before both equations are in the same form: moves the constant of one equation only, or reads a number from the wrong place"
+    },
+    {
+     "code": "ALG-LINEQ-RATIO-ONECOEF",
+     "short": "CON",
+     "text": "Reads a term wrongly: takes an unwritten coefficient 1 as 0, or says a constant is 0 because nothing stands on that side"
+    },
+    {
+     "code": "ALG-LINEQ-RATIO-NOC",
+     "short": "CON",
+     "text": "Leaves the constants out: thinks only a1/a2 and b1/b2 are ever compared"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "A pair of linear equations is written as a1x + b1y + c1 = 0 and a2x + b2y + c2 = 0. Which three ratios does the book compare?",
+     "hint": "Each number of the first equation is put over the number in the same place of the second.",
+     "opts": [
+      [
+       "a1/b1, a2/b2 and c1/c2",
+       "ALG-LINEQ-RATIO-INVERT"
+      ],
+      [
+       "a1/a2, b1/b2 and c1/c2",
+       null
+      ],
+      [
+       "a1/a2 and b1/b2 only; the constants are never compared",
+       "ALG-LINEQ-RATIO-NOC"
+      ],
+      [
+       "a2/a1, b1/b2 and c1/c2",
+       "ALG-LINEQ-RATIO-INVERT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For 3x + 2y - 80 = 0 and 4x + 3y - 110 = 0, what are a1/a2 and b1/b2?",
+     "hint": "a is the number with x, b the number with y. First equation on top.",
+     "check": "3*3 != 4*2 and 3/4 != 2/3",
+     "opts": [
+      [
+       "4/3 and 3/2",
+       "ALG-LINEQ-RATIO-INVERT"
+      ],
+      [
+       "3/2 and 4/3",
+       "ALG-LINEQ-RATIO-INVERT"
+      ],
+      [
+       "3/4 and 2/3, which are equal",
+       "ALG-LINEQ-RATIO-NOSIMP"
+      ],
+      [
+       "3/4 and 2/3, which are not equal",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For x + 2y - 30 = 0 and 2x + 4y - 66 = 0, what is c1/c2 in its lowest terms?",
+     "hint": "-30 over -66. Two minus signs make a plus. Then divide top and bottom by 6.",
+     "check": "(-30)*11 == (-66)*5 and gcd(5, 11) == 1 and gcd(15, 33) == 3 and (-30)*(-11) != (-66)*5",
+     "opts": [
+      [
+       "5/11",
+       null
+      ],
+      [
+       "11/5",
+       "ALG-LINEQ-RATIO-INVERT"
+      ],
+      [
+       "15/33",
+       "ALG-LINEQ-RATIO-NOSIMP"
+      ],
+      [
+       "-5/11",
+       "ALG-LINEQ-RATIO-CSIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "3x + 4y = 2 and 6x + 8y = 4 are first written as 3x + 4y - 2 = 0 and 6x + 8y - 4 = 0. What are c1 and c2?",
+     "hint": "c is the constant term once everything is on the left side.",
+     "check": "all((3*x + 4*y == 2) == (3*x + 4*y - 2 == 0) for x in range(-6, 7) for y in range(-6, 7)) and (-2)*8 == (-4)*4",
+     "opts": [
+      [
+       "c1 = 2 and c2 = 4",
+       "ALG-LINEQ-RATIO-CSIGN"
+      ],
+      [
+       "c1 = -2 and c2 = 4",
+       "ALG-LINEQ-RATIO-MIXFORM"
+      ],
+      [
+       "c1 = -2 and c2 = -4",
+       null
+      ],
+      [
+       "c1 = 0 and c2 = 0",
+       "ALG-LINEQ-RATIO-ONECOEF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For 2x + y - 5 = 0 and 3x - 2y - 4 = 0, what is b1/b2?",
+     "hint": "The number with y in the first equation is 1. In the second it is -2.",
+     "check": "1/(-2) == -0.5 and (-2)/1 == -2 and 0/(-2) == 0",
+     "opts": [
+      [
+       "1/2",
+       "ALG-LINEQ-RATIO-CSIGN"
+      ],
+      [
+       "-1/2",
+       null
+      ],
+      [
+       "-2",
+       "ALG-LINEQ-RATIO-INVERT"
+      ],
+      [
+       "0",
+       "ALG-LINEQ-RATIO-ONECOEF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "For 2x - 3y = 5 and 4x - 6y = 15, taken in this order, what are a1/a2, b1/b2 and c1/c2 in lowest terms?",
+     "hint": "Write them as 2x - 3y - 5 = 0 and 4x - 6y - 15 = 0 first.",
+     "check": "2*2 == 4*1 and (-3)*2 == (-6)*1 and (-5)*3 == (-15)*1 and (-5)*2 != (-15)*1",
+     "opts": [
+      [
+       "1/2, 1/2 and -1/3",
+       "ALG-LINEQ-RATIO-CSIGN"
+      ],
+      [
+       "2, 2 and 3",
+       "ALG-LINEQ-RATIO-INVERT"
+      ],
+      [
+       "1/2, 1/2 and 1/3",
+       null
+      ],
+      [
+       "1/2, 1/2 and 1/2",
+       "ALG-LINEQ-RATIO-NOSIMP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "For 5x - 3y = 11 and -10x + 6y = -22, written as 5x - 3y - 11 = 0 and -10x + 6y + 22 = 0, what are the three ratios?",
+     "hint": "Keep every sign: 5 over -10, -3 over 6, -11 over 22.",
+     "check": "5*2 == (-10)*(-1) and (-3)*2 == 6*(-1) and (-11)*2 == 22*(-1) and (-11)*2 != (-22)*(-1)",
+     "opts": [
+      [
+       "All three are -1/2",
+       null
+      ],
+      [
+       "-1/2, -1/2 and 1/2",
+       "ALG-LINEQ-RATIO-MIXFORM"
+      ],
+      [
+       "All three are 1/2",
+       "ALG-LINEQ-RATIO-CSIGN"
+      ],
+      [
+       "All three are -2",
+       "ALG-LINEQ-RATIO-INVERT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For (4/3)x + 2y = 8 and 2x + 3y = 12, what are a1/a2, b1/b2 and c1/c2?",
+     "hint": "4/3 divided by 2 is 4/6.",
+     "check": "4*3 == 2*3*2 and 2*3 == 3*2 and (-8)*3 == (-12)*2 and 4*2 == 8 and isclose((4/3)/2, 2/3)",
+     "opts": [
+      [
+       "8/3, 2/3 and 2/3",
+       "ALG-LINEQ-RATIO-NOSIMP"
+      ],
+      [
+       "All three are 3/2",
+       "ALG-LINEQ-RATIO-INVERT"
+      ],
+      [
+       "2/3, 2/3 and -2/3",
+       "ALG-LINEQ-RATIO-CSIGN"
+      ],
+      [
+       "All three are 2/3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For x - y = 8 and 3x - 3y - 16 = 0 a student writes a1/a2 = 1/3, b1/b2 = 1/3 and c1/c2 = 8/(-16) = -1/2. What should c1/c2 be?",
+     "hint": "The two equations are not in the same form yet. Write the first as x - y - 8 = 0.",
+     "check": "all((x - y == 8) == (x - y - 8 == 0) for x in range(-12, 13) for y in range(-12, 13)) and (-8)*2 == (-16)*1 and 8*2 != (-16)*1",
+     "opts": [
+      [
+       "-1/2, as the student wrote",
+       "ALG-LINEQ-RATIO-MIXFORM"
+      ],
+      [
+       "1/2, because c1 = -8 once the first equation is written as x - y - 8 = 0",
+       null
+      ],
+      [
+       "2",
+       "ALG-LINEQ-RATIO-INVERT"
+      ],
+      [
+       "0, because the first equation has no constant on its left side",
+       "ALG-LINEQ-RATIO-ONECOEF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For 2x + y - 6 = 0 and 4x - 2y - 4 = 0, which statement about the ratios is true?",
+     "hint": "Find a1/a2 and b1/b2 with their signs before you compare.",
+     "check": "2*2 == 4*1 and 1*2 == (-2)*(-1) and 1*2 != (-2)*1 and (-6)*2 == (-4)*3",
+     "opts": [
+      [
+       "a1/a2 = 1/2 and b1/b2 = -1/2, so these two are not equal",
+       null
+      ],
+      [
+       "a1/a2 = b1/b2 = 1/2, and c1/c2 = 3/2",
+       "ALG-LINEQ-RATIO-CSIGN"
+      ],
+      [
+       "a1/a2 = 2 and b1/b2 = -2",
+       "ALG-LINEQ-RATIO-INVERT"
+      ],
+      [
+       "a1/a2 = 1/2 and b1/b2 = 0",
+       "ALG-LINEQ-RATIO-ONECOEF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi takes 2x - 3y - 5 = 0 first and 4x - 6y - 15 = 0 second, and gets the ratios 1/2, 1/2 and 1/3. Sita takes them in the other order and gets 2, 2 and 3. Judge.",
+     "hint": "Changing the order turns every ratio upside down. Does it change which ratios are equal?",
+     "check": "2*2 == 4*1 and (-3)*2 == (-6)*1 and (-5)*3 == (-15)*1 and 4 == 2*2 and (-6) == 2*(-3) and (-15) == 3*(-5)",
+     "opts": [
+      [
+       "Only Ravi is right: the equation with the smaller numbers must come first",
+       "ALG-LINEQ-RATIO-INVERT"
+      ],
+      [
+       "Neither is right: the third ratio must be negative",
+       "ALG-LINEQ-RATIO-CSIGN"
+      ],
+      [
+       "Both are right: in both orders the first two ratios are equal and the third is different",
+       null
+      ],
+      [
+       "Both are right, but they reach different results, because 1/3 is less than 1/2 while 3 is more than 2",
+       "ALG-LINEQ-RATIO-NOSIMP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For x/2 + y/3 = 1 and 3x + 2y = 12, what are a1/a2, b1/b2 and c1/c2?",
+     "hint": "a1 = 1/2 and a2 = 3, so a1/a2 = 1/2 ÷ 3. Write both equations with 0 on the right first.",
+     "check": "isclose((1/2)/3, 1/6) and isclose((1/3)/2, 1/6) and isclose((-1)/(-12), 1/12) and isclose((1/2)*3, 3/2) and isclose((1/3)*2, 2/3)",
+     "opts": [
+      [
+       "3/2, 2/3 and 1/12",
+       "ALG-LINEQ-RATIO-NOSIMP"
+      ],
+      [
+       "1/6, 1/6 and -1/12",
+       "ALG-LINEQ-RATIO-MIXFORM"
+      ],
+      [
+       "6, 6 and 12",
+       "ALG-LINEQ-RATIO-INVERT"
+      ],
+      [
+       "1/6, 1/6 and 1/12",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.2.3b",
+   "name": "From the ratios to the lines: intersecting, parallel or coincident",
+   "seq": 11,
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ-NATURE-PARCOIN",
+     "short": "CON",
+     "text": "Mixes up the two cases with a1/a2 = b1/b2: calls the lines coincident when c1/c2 is different, or parallel when all three are equal"
+    },
+    {
+     "code": "ALG-LINEQ-NATURE-NOCCHECK",
+     "short": "STEP",
+     "text": "Stops at a1/a2 = b1/b2 and does not look at c1/c2, or says the constants make no difference"
+    },
+    {
+     "code": "ALG-LINEQ-NATURE-ALLDIFF",
+     "short": "CON",
+     "text": "Brings c1/c2 into the first test: thinks a different c1/c2 makes lines intersect, or that intersecting lines need all three ratios different"
+    },
+    {
+     "code": "ALG-LINEQ-NATURE-INTEQ",
+     "short": "CON",
+     "text": "Turns the first test round: calls the lines intersecting when a1/a2 = b1/b2, or parallel when a1/a2 and b1/b2 differ"
+    },
+    {
+     "code": "ALG-LINEQ-NATURE-SIGNR",
+     "short": "SE",
+     "text": "Loses a minus sign in a ratio, or misreads what a negative ratio means, so equal ratios look different or different ones look equal"
+    },
+    {
+     "code": "ALG-LINEQ-NATURE-CONSTONLY",
+     "short": "CON",
+     "text": "Looks at the constants alone: 'the same constant, so the same line'"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "A pair of linear equations is written as a1x + b1y + c1 = 0 and a2x + b2y + c2 = 0. If a1/a2 is not equal to b1/b2, the two lines",
+     "hint": "This is the first row of the book's table (notebooks and pens).",
+     "opts": [
+      [
+       "are parallel",
+       "ALG-LINEQ-NATURE-INTEQ"
+      ],
+      [
+       "are coincident",
+       "ALG-LINEQ-NATURE-PARCOIN"
+      ],
+      [
+       "intersect at one point",
+       null
+      ],
+      [
+       "cannot be placed until c1/c2 is known",
+       "ALG-LINEQ-NATURE-ALLDIFF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "A pair of linear equations is written as a1x + b1y + c1 = 0 and a2x + b2y + c2 = 0. If a1/a2 = b1/b2 but c1/c2 is different, the two lines",
+     "hint": "This is the second row of the book's table (potatoes and tomatoes).",
+     "opts": [
+      [
+       "are parallel",
+       null
+      ],
+      [
+       "are coincident",
+       "ALG-LINEQ-NATURE-PARCOIN"
+      ],
+      [
+       "intersect at one point",
+       "ALG-LINEQ-NATURE-INTEQ"
+      ],
+      [
+       "are parallel or coincident; the ratios cannot tell which",
+       "ALG-LINEQ-NATURE-NOCCHECK"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "A pair of linear equations is written as a1x + b1y + c1 = 0 and a2x + b2y + c2 = 0. If a1/a2 = b1/b2 = c1/c2, the two lines",
+     "hint": "This is the third row of the book's table (bats and balls).",
+     "opts": [
+      [
+       "are parallel",
+       "ALG-LINEQ-NATURE-PARCOIN"
+      ],
+      [
+       "intersect at one point",
+       "ALG-LINEQ-NATURE-INTEQ"
+      ],
+      [
+       "are parallel or coincident; the ratios cannot tell which",
+       "ALG-LINEQ-NATURE-NOCCHECK"
+      ],
+      [
+       "are coincident",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "How do the lines 5x - 4y + 8 = 0 and 7x + 6y - 9 = 0 lie?",
+     "hint": "Compare 5/7 with -4/6.",
+     "check": "5*6 != 7*(-4)",
+     "opts": [
+      [
+       "They are parallel",
+       "ALG-LINEQ-NATURE-INTEQ"
+      ],
+      [
+       "They intersect at one point",
+       null
+      ],
+      [
+       "They are coincident",
+       "ALG-LINEQ-NATURE-PARCOIN"
+      ],
+      [
+       "It cannot be said until c1/c2 is compared with both",
+       "ALG-LINEQ-NATURE-ALLDIFF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "How do the lines 9x + 3y + 12 = 0 and 18x + 6y + 24 = 0 lie?",
+     "hint": "9/18, 3/6 and 12/24: reduce each.",
+     "check": "9*6 == 18*3 and 3*24 == 6*12",
+     "opts": [
+      [
+       "They are parallel",
+       "ALG-LINEQ-NATURE-PARCOIN"
+      ],
+      [
+       "They intersect at one point",
+       "ALG-LINEQ-NATURE-INTEQ"
+      ],
+      [
+       "They are coincident",
+       null
+      ],
+      [
+       "They are parallel or coincident; it cannot be said which",
+       "ALG-LINEQ-NATURE-NOCCHECK"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "How do the lines 6x - 3y + 10 = 0 and 2x - y + 9 = 0 lie?",
+     "hint": "6/2 = 3 and -3/-1 = 3. Now look at 10/9.",
+     "check": "6*(-1) == 2*(-3) and (-3)*9 != (-1)*10",
+     "opts": [
+      [
+       "They are parallel",
+       null
+      ],
+      [
+       "They are coincident",
+       "ALG-LINEQ-NATURE-PARCOIN"
+      ],
+      [
+       "They intersect, because 10/9 is different from the other ratios",
+       "ALG-LINEQ-NATURE-ALLDIFF"
+      ],
+      [
+       "They intersect, because 6/2 = 3 and -3/-1 = -3",
+       "ALG-LINEQ-NATURE-SIGNR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "How do the lines 2x + y - 6 = 0 and 4x - 2y - 4 = 0 lie?",
+     "hint": "a1/a2 = 2/4. b1/b2 = 1/(-2). Keep the minus sign.",
+     "check": "2*(-2) != 4*1",
+     "opts": [
+      [
+       "They are parallel: a1/a2 = b1/b2 = 1/2 and c1/c2 = 3/2",
+       "ALG-LINEQ-NATURE-SIGNR"
+      ],
+      [
+       "They are coincident",
+       "ALG-LINEQ-NATURE-PARCOIN"
+      ],
+      [
+       "They are parallel, because a1/a2 and b1/b2 are different",
+       "ALG-LINEQ-NATURE-INTEQ"
+      ],
+      [
+       "They intersect at one point",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "How do the lines 2x - 2y - 2 = 0 and 4x - 4y - 5 = 0 lie?",
+     "hint": "2/4 and -2/-4 are both 1/2. Is -2/-5 also 1/2?",
+     "check": "2*(-4) == 4*(-2) and (-2)*(-5) != (-4)*(-2)",
+     "opts": [
+      [
+       "They are coincident, because a1/a2 = b1/b2",
+       "ALG-LINEQ-NATURE-NOCCHECK"
+      ],
+      [
+       "They are parallel",
+       null
+      ],
+      [
+       "They intersect, because c1/c2 = 2/5 is different",
+       "ALG-LINEQ-NATURE-ALLDIFF"
+      ],
+      [
+       "They are coincident, because 2/5 is nearly 1/2",
+       "ALG-LINEQ-NATURE-PARCOIN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which of these pairs gives parallel lines?",
+     "hint": "For parallel lines the x and y ratios are equal and the constant ratio is different. Watch the signs.",
+     "check": "1*4 == 2*2 and 2*(-12) != 4*(-4) and 2*(-12) == 4*(-6) and 2*(-1) != 3*3 and 2*(-2) != 4*1",
+     "opts": [
+      [
+       "x + 2y - 6 = 0 and 2x + 4y - 12 = 0",
+       "ALG-LINEQ-NATURE-PARCOIN"
+      ],
+      [
+       "2x + 3y - 1 = 0 and 3x - y - 7 = 0",
+       "ALG-LINEQ-NATURE-INTEQ"
+      ],
+      [
+       "x + 2y - 4 = 0 and 2x + 4y - 12 = 0",
+       null
+      ],
+      [
+       "2x + y - 6 = 0 and 4x - 2y - 4 = 0",
+       "ALG-LINEQ-NATURE-SIGNR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Take the three lines L1: 3x + 2y = 6, L2: 6x + 4y = 18 and L3: 9x + 6y = 18. Which statement is true?",
+     "hint": "Compare L1 with L3, then L1 with L2, using all three ratios each time.",
+     "check": "3*6 == 9*2 and 2*(-18) == 6*(-6) and 3*4 == 6*2 and 2*(-18) != 4*(-6) and 6*6 == 9*4 and 4*(-18) != 6*(-18)",
+     "opts": [
+      [
+       "All three are parallel to each other, and no two are the same",
+       "ALG-LINEQ-NATURE-NOCCHECK"
+      ],
+      [
+       "All three are the same line",
+       "ALG-LINEQ-NATURE-PARCOIN"
+      ],
+      [
+       "L2 and L3 are the same line, because both have 18",
+       "ALG-LINEQ-NATURE-CONSTONLY"
+      ],
+      [
+       "L1 and L3 are the same line, and L2 is parallel to it",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For 5x - 3y - 11 = 0 and -10x + 6y + 22 = 0 a student says: 'a1/a2 = -1/2 is negative, so the lines run opposite ways and must intersect.' Judge.",
+     "hint": "Work out all three ratios. A ratio may be negative; what matters is whether the ratios are equal.",
+     "check": "5*6 == (-10)*(-3) and (-3)*22 == 6*(-11)",
+     "opts": [
+      [
+       "Wrong: all three ratios are -1/2, so the lines are coincident",
+       null
+      ],
+      [
+       "Right: a negative ratio means the lines intersect",
+       "ALG-LINEQ-NATURE-SIGNR"
+      ],
+      [
+       "Wrong: the lines are parallel, because a1/a2 = b1/b2",
+       "ALG-LINEQ-NATURE-PARCOIN"
+      ],
+      [
+       "The lines do intersect, but the reason is that a1/a2 = b1/b2",
+       "ALG-LINEQ-NATURE-INTEQ"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The lines 2x + 3y - 8 = 0 and 4x + 6y - 16 = 0 are coincident. The constant of the second is changed, giving 4x + 6y - 15 = 0. How do the two lines lie now?",
+     "hint": "a1/a2 and b1/b2 have not changed. What has happened to c1/c2?",
+     "check": "2*6 == 4*3 and 3*(-16) == 6*(-8) and 3*(-15) != 6*(-8)",
+     "opts": [
+      [
+       "They are still coincident, because the constants make no difference",
+       "ALG-LINEQ-NATURE-NOCCHECK"
+      ],
+      [
+       "They are parallel",
+       null
+      ],
+      [
+       "They intersect at one point, because c1/c2 is now different",
+       "ALG-LINEQ-NATURE-ALLDIFF"
+      ],
+      [
+       "They are still coincident, because a1/a2 = b1/b2 is the test for coincident lines",
+       "ALG-LINEQ-NATURE-PARCOIN"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.2.3c",
+   "name": "From the ratios to consistent or inconsistent and the number of solutions",
+   "seq": 12,
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ-CONSIS-INCUNIQ",
+     "short": "CON",
+     "text": "Turns the first case round: takes a1/a2 not equal to b1/b2 as 'no solution', or takes equal ratios as 'unique solution'"
+    },
+    {
+     "code": "ALG-LINEQ-CONSIS-PARMANY",
+     "short": "CON",
+     "text": "Mixes up the two cases with a1/a2 = b1/b2: no solution when all three are equal, or infinitely many when c1/c2 is different"
+    },
+    {
+     "code": "ALG-LINEQ-CONSIS-DEPINCON",
+     "short": "CON",
+     "text": "Calls a pair with infinitely many solutions 'not consistent', because it has no single solution"
+    },
+    {
+     "code": "ALG-LINEQ-CONSIS-USEC",
+     "short": "STEP",
+     "text": "Mishandles c1/c2: does not look at it when a1/a2 = b1/b2, or waits for it when a1/a2 and b1/b2 already differ"
+    },
+    {
+     "code": "ALG-LINEQ-CONSIS-SIGNC",
+     "short": "SE",
+     "text": "Sign slip in a ratio that changes the verdict"
+    },
+    {
+     "code": "ALG-LINEQ-CONSIS-FORMC",
+     "short": "STEP",
+     "text": "Compares the constants as they stand when the two equations are not in the same form"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "A pair of linear equations is written as a1x + b1y + c1 = 0 and a2x + b2y + c2 = 0. If a1/a2 is not equal to b1/b2, the pair",
+     "hint": "Intersecting lines have one common point.",
+     "opts": [
+      [
+       "is inconsistent and has no solution",
+       "ALG-LINEQ-CONSIS-INCUNIQ"
+      ],
+      [
+       "has infinitely many solutions",
+       "ALG-LINEQ-CONSIS-PARMANY"
+      ],
+      [
+       "has no solution or one solution, depending on c1/c2",
+       "ALG-LINEQ-CONSIS-USEC"
+      ],
+      [
+       "is consistent and has a unique solution",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "A pair of linear equations is written as a1x + b1y + c1 = 0 and a2x + b2y + c2 = 0. If a1/a2 = b1/b2 but c1/c2 is different, the pair",
+     "hint": "Parallel lines have no common point.",
+     "opts": [
+      [
+       "is consistent and dependent, with infinitely many solutions",
+       "ALG-LINEQ-CONSIS-PARMANY"
+      ],
+      [
+       "is inconsistent and has no solution",
+       null
+      ],
+      [
+       "is consistent, with a unique solution",
+       "ALG-LINEQ-CONSIS-INCUNIQ"
+      ],
+      [
+       "is consistent and dependent, whatever c1/c2 is",
+       "ALG-LINEQ-CONSIS-USEC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "A pair of linear equations is written as a1x + b1y + c1 = 0 and a2x + b2y + c2 = 0. If a1/a2 = b1/b2 = c1/c2, the pair",
+     "hint": "The two equations give the same line.",
+     "opts": [
+      [
+       "is consistent and dependent, with infinitely many solutions",
+       null
+      ],
+      [
+       "is inconsistent, with no solution",
+       "ALG-LINEQ-CONSIS-PARMANY"
+      ],
+      [
+       "is not consistent, because it has no single solution",
+       "ALG-LINEQ-CONSIS-DEPINCON"
+      ],
+      [
+       "is consistent and independent, with a unique solution",
+       "ALG-LINEQ-CONSIS-INCUNIQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Is the pair 3x + 2y = 5 and 2x - 3y = 7 consistent?",
+     "hint": "Compare 3/2 with 2/(-3). If they differ, nothing more is needed.",
+     "check": "3*(-3) != 2*2",
+     "opts": [
+      [
+       "No: a1/a2 and b1/b2 are different, so there is no solution",
+       "ALG-LINEQ-CONSIS-INCUNIQ"
+      ],
+      [
+       "Yes, with infinitely many solutions",
+       "ALG-LINEQ-CONSIS-PARMANY"
+      ],
+      [
+       "Yes: a1/a2 and b1/b2 are different, so there is a unique solution",
+       null
+      ],
+      [
+       "It cannot be said until c1/c2 is found",
+       "ALG-LINEQ-CONSIS-USEC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Is the pair x + y = 5 and 2x + 2y = 10 consistent?",
+     "hint": "1/2, 1/2 and 5/10.",
+     "check": "1*2 == 2*1 and 1*(-10) == 2*(-5)",
+     "opts": [
+      [
+       "No: equal ratios mean no solution",
+       "ALG-LINEQ-CONSIS-PARMANY"
+      ],
+      [
+       "Yes: all three ratios are 1/2, so there are infinitely many solutions",
+       null
+      ],
+      [
+       "Yes, with a unique solution",
+       "ALG-LINEQ-CONSIS-INCUNIQ"
+      ],
+      [
+       "No: it has no single solution, so it is not consistent",
+       "ALG-LINEQ-CONSIS-DEPINCON"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What can be said of the pair 2x - 3y = 8 and 4x - 6y = 9?",
+     "hint": "2/4 = 1/2 and -3/-6 = 1/2. Then compare 8/9.",
+     "check": "2*(-6) == 4*(-3) and (-3)*(-9) != (-6)*(-8)",
+     "opts": [
+      [
+       "It is consistent and dependent, because a1/a2 = b1/b2",
+       "ALG-LINEQ-CONSIS-USEC"
+      ],
+      [
+       "It has a unique solution, because 1/2 and -1/2 are different",
+       "ALG-LINEQ-CONSIS-SIGNC"
+      ],
+      [
+       "It is consistent and dependent, because 8/9 is not equal to 1/2",
+       "ALG-LINEQ-CONSIS-PARMANY"
+      ],
+      [
+       "It is inconsistent: no solution",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What can be said of the pair 5x - 3y = 11 and -10x + 6y = -22?",
+     "hint": "Written with 0 on the right: 5x - 3y - 11 = 0 and -10x + 6y + 22 = 0. Find all three ratios with their signs.",
+     "check": "5*6 == (-10)*(-3) and (-3)*22 == 6*(-11)",
+     "opts": [
+      [
+       "It is consistent and dependent: infinitely many solutions",
+       null
+      ],
+      [
+       "It is inconsistent, because the ratios are negative",
+       "ALG-LINEQ-CONSIS-SIGNC"
+      ],
+      [
+       "It has a unique solution",
+       "ALG-LINEQ-CONSIS-INCUNIQ"
+      ],
+      [
+       "It is inconsistent, because a1/a2 = b1/b2",
+       "ALG-LINEQ-CONSIS-PARMANY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which of these pairs has no solution? (i) 2x + 3y = 1 and 3x - y = 7. (ii) x + 2y = 6 and 2x + 4y = 12. (iii) 3x + 2y = 6 and 6x + 4y = 18.",
+     "hint": "Find the three ratios for each pair. 'No solution' needs two equal ratios and a different third.",
+     "check": "2*(-1) != 3*3 and 1*4 == 2*2 and 2*(-12) == 4*(-6) and 3*4 == 6*2 and 2*(-18) != 4*(-6)",
+     "opts": [
+      [
+       "Only (ii)",
+       "ALG-LINEQ-CONSIS-PARMANY"
+      ],
+      [
+       "(ii) and (iii)",
+       "ALG-LINEQ-CONSIS-USEC"
+      ],
+      [
+       "Only (iii)",
+       null
+      ],
+      [
+       "Only (i)",
+       "ALG-LINEQ-CONSIS-INCUNIQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For 2x + 3y = 8 and 4x + 6y - 16 = 0 a student writes a1/a2 = 1/2, b1/b2 = 1/2 and c1/c2 = 8/(-16) = -1/2, and says the pair is inconsistent. Judge.",
+     "hint": "Are the two equations written in the same form?",
+     "check": "2*6 == 4*3 and 3*(-16) == 6*(-8) and all((2*x + 3*y == 8) == (4*x + 6*y - 16 == 0) for x in range(-12, 13) for y in range(-12, 13))",
+     "opts": [
+      [
+       "Right: the pair is inconsistent",
+       "ALG-LINEQ-CONSIS-FORMC"
+      ],
+      [
+       "Wrong: the first is 2x + 3y - 8 = 0, so c1/c2 = 1/2 too. The pair is consistent and dependent",
+       null
+      ],
+      [
+       "Wrong: the pair has a unique solution",
+       "ALG-LINEQ-CONSIS-INCUNIQ"
+      ],
+      [
+       "Wrong about c1/c2, but the pair is still not consistent, because it has many solutions",
+       "ALG-LINEQ-CONSIS-DEPINCON"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Which of these pairs are consistent? P: 3x + 2y = 5 and 2x - 3y = 7. Q: 2x - 3y = 8 and 4x - 6y = 9. R: x + y = 5 and 2x + 2y = 10. S: x - y = 8 and 3x - 3y = 16.",
+     "hint": "Consistent means at least one solution: one, or infinitely many.",
+     "check": "3*(-3) != 2*2 and (2*(-6) == 4*(-3) and (-3)*(-9) != (-6)*(-8)) and (1*2 == 2*1 and 1*(-10) == 2*(-5)) and (1*(-3) == 3*(-1) and (-1)*(-16) != (-3)*(-8))",
+     "opts": [
+      [
+       "P and R",
+       null
+      ],
+      [
+       "P only",
+       "ALG-LINEQ-CONSIS-DEPINCON"
+      ],
+      [
+       "P, Q and S",
+       "ALG-LINEQ-CONSIS-PARMANY"
+      ],
+      [
+       "R only",
+       "ALG-LINEQ-CONSIS-INCUNIQ"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For 3x + 2y = 6 and 6x + 4y = 18 a student says: 'a1/a2 = b1/b2 = 1/2, so the pair is dependent and has infinitely many solutions.' Judge.",
+     "hint": "He has compared two ratios. There are three.",
+     "check": "3*4 == 6*2 and 2*(-18) != 4*(-6) and all(not (3*x + 2*y == 6 and 6*x + 4*y == 18) for x in range(-30, 31) for y in range(-30, 31))",
+     "opts": [
+      [
+       "Right: equal a1/a2 and b1/b2 are enough",
+       "ALG-LINEQ-CONSIS-USEC"
+      ],
+      [
+       "Wrong: the pair has a unique solution",
+       "ALG-LINEQ-CONSIS-INCUNIQ"
+      ],
+      [
+       "Wrong: the pair is not consistent, because a dependent pair has no single solution",
+       "ALG-LINEQ-CONSIS-DEPINCON"
+      ],
+      [
+       "Wrong: c1/c2 = 6/18 = 1/3 is different, so the pair is inconsistent and has no solution",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Take the pair 2x + 3y = 8 and 4x + 6y = d. For which values of d is the pair consistent?",
+     "hint": "a1/a2 = b1/b2 = 1/2 whatever d is. What must c1/c2 be?",
+     "check": "all((4*x + 6*y == 16) == (2*x + 3*y == 8) for x in range(-20, 21) for y in range(-20, 21)) and all(not (2*x + 3*y == 8 and 4*x + 6*y == d) for d in (8, 15, 17) for x in range(-20, 21) for y in range(-20, 21))",
+     "opts": [
+      [
+       "For every value of d",
+       "ALG-LINEQ-CONSIS-USEC"
+      ],
+      [
+       "For no value of d",
+       "ALG-LINEQ-CONSIS-DEPINCON"
+      ],
+      [
+       "Only for d = 16",
+       null
+      ],
+      [
+       "For every value of d except 16",
+       "ALG-LINEQ-CONSIS-PARMANY"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.2.3d",
+   "name": "Finding k or p so that a pair has a unique solution, no solution or infinitely many",
+   "seq": 13,
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ-FINDK-EQNE",
+     "short": "CON",
+     "text": "Mixes up 'equal' and 'not equal': gives the one value that must be avoided as the answer, or 'every value except' when one value is wanted"
+    },
+    {
+     "code": "ALG-LINEQ-FINDK-KSIGN",
+     "short": "SE",
+     "text": "Loses the minus sign of a coefficient or of the answer when the ratios are set equal"
+    },
+    {
+     "code": "ALG-LINEQ-FINDK-CROSS",
+     "short": "CE",
+     "text": "Slip in solving the proportion: turns a ratio upside down, matches the wrong pair of ratios, or forgets the square root"
+    },
+    {
+     "code": "ALG-LINEQ-FINDK-NOTHIRD",
+     "short": "STEP",
+     "text": "Does not check the third ratio or the extra condition: keeps a value for which the constants do not fit, or keeps both values when one is asked"
+    },
+    {
+     "code": "ALG-LINEQ-FINDK-WRONGCASE",
+     "short": "CON",
+     "text": "Uses the condition of another case: all three ratios equal for parallel lines, or the value for infinitely many solutions when 'no solution' is asked"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "A pair of linear equations is written as a1x + b1y + c1 = 0 and a2x + b2y + c2 = 0. A letter in the pair is to be found so that the pair has a unique solution. Which condition is used?",
+     "hint": "A unique solution means intersecting lines.",
+     "opts": [
+      [
+       "a1/a2 is not equal to b1/b2",
+       null
+      ],
+      [
+       "a1/a2 = b1/b2",
+       "ALG-LINEQ-FINDK-EQNE"
+      ],
+      [
+       "a1/a2 = b1/b2 = c1/c2",
+       "ALG-LINEQ-FINDK-WRONGCASE"
+      ],
+      [
+       "a1/a2 = b1/b2, with c1/c2 different",
+       "ALG-LINEQ-FINDK-WRONGCASE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For what value of k do 3x + 4y + 2 = 0 and 9x + 12y + k = 0 give coincident lines?",
+     "hint": "3/9 = 4/12 = 1/3. So 2/k must be 1/3 as well.",
+     "check": "3*12 == 9*4 and 4*6 == 12*2 and 4*(-6) != 12*2",
+     "opts": [
+      [
+       "k = -6",
+       "ALG-LINEQ-FINDK-KSIGN"
+      ],
+      [
+       "k = 2/3",
+       "ALG-LINEQ-FINDK-CROSS"
+      ],
+      [
+       "k = 6",
+       null
+      ],
+      [
+       "Every value of k except 6",
+       "ALG-LINEQ-FINDK-EQNE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For what values of p does the pair 2x + py = -5 and 3x + 3y = -6 have a unique solution?",
+     "hint": "Unique solution: 2/3 must NOT be equal to p/3.",
+     "check": "2*3 == 3*2 and 2*3 != 3*(-2) and 2*3 != 3*4.5",
+     "opts": [
+      [
+       "p = 2 only",
+       "ALG-LINEQ-FINDK-EQNE"
+      ],
+      [
+       "Every value of p except -2",
+       "ALG-LINEQ-FINDK-KSIGN"
+      ],
+      [
+       "Every value of p except 9/2",
+       "ALG-LINEQ-FINDK-CROSS"
+      ],
+      [
+       "Every value of p except 2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For what value of k do 2x - ky + 3 = 0 and 4x + 6y - 5 = 0 give parallel lines?",
+     "hint": "b1 is -k. Set 2/4 = -k/6.",
+     "check": "2*6 == 4*(-(-3)) and (-(-3))*(-5) != 6*3 and 2*6 != 4*(-3) and 2*6 != 4*12",
+     "opts": [
+      [
+       "k = 3",
+       "ALG-LINEQ-FINDK-KSIGN"
+      ],
+      [
+       "k = -3",
+       null
+      ],
+      [
+       "k = -12",
+       "ALG-LINEQ-FINDK-CROSS"
+      ],
+      [
+       "Every value of k except -3",
+       "ALG-LINEQ-FINDK-EQNE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For what value of k does the pair x + 2y = 3 and 2x + ky = 6 have infinitely many solutions?",
+     "hint": "1/2 = 2/k = 3/6.",
+     "check": "1*4 == 2*2 and 2*(-6) == 4*(-3) and 1*1 != 2*2",
+     "opts": [
+      [
+       "k = 4",
+       null
+      ],
+      [
+       "k = 1",
+       "ALG-LINEQ-FINDK-CROSS"
+      ],
+      [
+       "k = -4",
+       "ALG-LINEQ-FINDK-KSIGN"
+      ],
+      [
+       "Every value of k except 4",
+       "ALG-LINEQ-FINDK-EQNE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "For what positive value of p does the pair px + 3y - (p - 3) = 0 and 12x + py - p = 0 have infinitely many solutions?",
+     "hint": "p/12 = 3/p gives p² = 36. Then check the constants: (p - 3)/p.",
+     "check": "6*6 == 12*3 and 3*(-6) == 6*(-(6 - 3)) and (-6)*(-6) == 12*3 and 3*(-(-6)) != (-6)*(-((-6) - 3))",
+     "opts": [
+      [
+       "p = -6",
+       "ALG-LINEQ-FINDK-KSIGN"
+      ],
+      [
+       "p = 36",
+       "ALG-LINEQ-FINDK-CROSS"
+      ],
+      [
+       "p = 6",
+       null
+      ],
+      [
+       "p = 6 and p = -6",
+       "ALG-LINEQ-FINDK-NOTHIRD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "For what value of k does the pair kx + 3y = k - 3 and 12x + ky = k have NO solution?",
+     "hint": "k/12 = 3/k gives two values of k. For 'no solution' the constant ratio must be different: test both.",
+     "check": "(-6)*(-6) == 12*3 and 3*(-(-6)) != (-6)*(-((-6) - 3)) and 6*6 == 12*3 and 3*(-6) == 6*(-(6 - 3))",
+     "opts": [
+      [
+       "k = 6",
+       "ALG-LINEQ-FINDK-WRONGCASE"
+      ],
+      [
+       "k = 6 and k = -6",
+       "ALG-LINEQ-FINDK-NOTHIRD"
+      ],
+      [
+       "k = 36",
+       "ALG-LINEQ-FINDK-CROSS"
+      ],
+      [
+       "k = -6",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For which value of k does the pair 2x + ky = 1 and 3x - 6y = 7 NOT have a unique solution?",
+     "hint": "It fails to have a unique solution when 2/3 = k/(-6).",
+     "check": "2*(-6) == 3*(-4) and 2*(-6) != 3*4 and 2*(-6) != 3*(-9)",
+     "opts": [
+      [
+       "k = 4",
+       "ALG-LINEQ-FINDK-KSIGN"
+      ],
+      [
+       "k = -4",
+       null
+      ],
+      [
+       "Every value of k except -4",
+       "ALG-LINEQ-FINDK-EQNE"
+      ],
+      [
+       "k = -9",
+       "ALG-LINEQ-FINDK-CROSS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "3x + 4y + 2 = 0 and 9x + 12y + k = 0 give coincident lines when k = 6. What happens for every other value of k?",
+     "hint": "3/9 and 4/12 stay equal. Only 2/k changes.",
+     "check": "3*12 == 9*4 and all(4*k != 12*2 for k in range(-20, 21) if k != 6)",
+     "opts": [
+      [
+       "The lines are parallel and the pair has no solution",
+       null
+      ],
+      [
+       "The lines intersect and the pair has a unique solution",
+       "ALG-LINEQ-FINDK-WRONGCASE"
+      ],
+      [
+       "The lines stay coincident",
+       "ALG-LINEQ-FINDK-NOTHIRD"
+      ],
+      [
+       "The lines are parallel only when k = -6; otherwise they intersect",
+       "ALG-LINEQ-FINDK-KSIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The pair 2x + 3y = 7 and (a - b)x + (a + b)y = 3a + b - 2 has infinitely many solutions. Find a and b.",
+     "hint": "Set 2/(a - b) = 3/(a + b) = 7/(3a + b - 2). The first two give a = 5b.",
+     "check": "2*(5 + 1) == 3*(5 - 1) and 3*(3*5 + 1 - 2) == 7*(5 + 1) and 2*(10 + 2) == 3*(10 - 2) and 3*(3*10 + 2 - 2) != 7*(10 + 2) and 2*(1 + 5) != 3*(1 - 5) and 3*(3*(-5) + (-1) - 2) != 7*((-5) + (-1))",
+     "opts": [
+      [
+       "a = 1 and b = 5",
+       "ALG-LINEQ-FINDK-CROSS"
+      ],
+      [
+       "a = 5 and b = 1",
+       null
+      ],
+      [
+       "a = 10 and b = 2",
+       "ALG-LINEQ-FINDK-NOTHIRD"
+      ],
+      [
+       "a = -5 and b = -1",
+       "ALG-LINEQ-FINDK-KSIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "To make 2x - ky + 3 = 0 and 4x + 6y - 5 = 0 parallel, a student sets 2/4 = k/6 and gets k = 3. Judge.",
+     "hint": "What is b1 in the first equation: k or -k?",
+     "check": "2*6 == 4*(-(-3)) and 3*(-5) != 6*3 and 2*6 != 4*(-3)",
+     "opts": [
+      [
+       "Right: k = 3",
+       "ALG-LINEQ-FINDK-KSIGN"
+      ],
+      [
+       "Wrong: for parallel lines all three ratios must be equal, so no k will do",
+       "ALG-LINEQ-FINDK-WRONGCASE"
+      ],
+      [
+       "Wrong: 2/4 = k/6 gives k = 12",
+       "ALG-LINEQ-FINDK-CROSS"
+      ],
+      [
+       "Wrong: b1 is -k, so 2/4 = -k/6 and k = -3; then c1/c2 = -3/5 is different, as it must be",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For which value of k does the pair x + 2y = 3 and 2x + ky = 7 have infinitely many solutions?",
+     "hint": "k = 4 makes a1/a2 = b1/b2. Now look at 3/7.",
+     "check": "1*4 == 2*2 and 2*(-7) != 4*(-3) and 1*(-7) != 2*(-3)",
+     "opts": [
+      [
+       "k = 4",
+       "ALG-LINEQ-FINDK-NOTHIRD"
+      ],
+      [
+       "Every value of k except 4",
+       "ALG-LINEQ-FINDK-EQNE"
+      ],
+      [
+       "For no value of k",
+       null
+      ],
+      [
+       "k = 14/3",
+       "ALG-LINEQ-FINDK-CROSS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.2.3e",
+   "name": "Writing a second equation so that the lines intersect, are parallel or coincide",
+   "seq": 14,
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ-MAKE-ALLMULT",
+     "short": "CON",
+     "text": "For a parallel line multiplies the whole equation, the constant too, which gives the same line; or mixes up which change gives which line"
+    },
+    {
+     "code": "ALG-LINEQ-MAKE-PARTMULT",
+     "short": "STEP",
+     "text": "For a coincident line multiplies only some of the terms"
+    },
+    {
+     "code": "ALG-LINEQ-MAKE-CONSTCHG",
+     "short": "CON",
+     "text": "Mixes up what changing only the constant does: it gives a parallel line, never an intersecting one"
+    },
+    {
+     "code": "ALG-LINEQ-MAKE-LOOKDIFF",
+     "short": "CON",
+     "text": "Judges by the look of the numbers: thinks changed signs or bigger numbers must give a different line or an intersecting line"
+    },
+    {
+     "code": "ALG-LINEQ-MAKE-RATIOERR",
+     "short": "CE",
+     "text": "Slip in the working: a coefficient or a sign comes out wrong, or the coefficients of x and y are swapped"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "How can another equation of the same line as 2x + 3y - 8 = 0 be written?",
+     "hint": "All three ratios must come out equal.",
+     "opts": [
+      [
+       "Multiply only the x and y terms by the same number",
+       "ALG-LINEQ-MAKE-PARTMULT"
+      ],
+      [
+       "Change only the constant term",
+       "ALG-LINEQ-MAKE-CONSTCHG"
+      ],
+      [
+       "Add the same number to every coefficient",
+       "ALG-LINEQ-MAKE-RATIOERR"
+      ],
+      [
+       "Multiply every term by the same non-zero number",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which equation gives a line coincident with 2x + 3y - 8 = 0?",
+     "hint": "Every term must be multiplied by the same number.",
+     "check": "2*6 == 4*3 and 3*(-16) == 6*(-8) and 3*(-8) != 6*(-8) and 2*9 != 4*3 and 3*(-16) != 3*(-8)",
+     "opts": [
+      [
+       "4x + 6y - 8 = 0",
+       "ALG-LINEQ-MAKE-PARTMULT"
+      ],
+      [
+       "4x + 6y - 16 = 0",
+       null
+      ],
+      [
+       "2x + 3y - 16 = 0",
+       "ALG-LINEQ-MAKE-CONSTCHG"
+      ],
+      [
+       "4x + 9y - 16 = 0",
+       "ALG-LINEQ-MAKE-RATIOERR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which equation gives a line parallel to 2x + 3y - 8 = 0 (and not the same line)?",
+     "hint": "Keep the x and y numbers in the same ratio, but not the constant.",
+     "check": "2*6 == 4*3 and 3*(-10) != 6*(-8) and 3*(-16) == 6*(-8) and 2*2 != 3*3 and 2*(-3) == (-2)*3 and 3*8 == (-3)*(-8)",
+     "opts": [
+      [
+       "4x + 6y - 16 = 0",
+       "ALG-LINEQ-MAKE-ALLMULT"
+      ],
+      [
+       "3x + 2y - 8 = 0",
+       "ALG-LINEQ-MAKE-RATIOERR"
+      ],
+      [
+       "4x + 6y - 10 = 0",
+       null
+      ],
+      [
+       "-2x - 3y + 8 = 0",
+       "ALG-LINEQ-MAKE-LOOKDIFF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which equation gives a line that intersects 2x + 3y - 8 = 0 at one point?",
+     "hint": "The x and y numbers must NOT be in the ratio 2 to 3.",
+     "check": "2*2 != 3*3 and 2*3 == 2*3 and 2*6 == 4*3 and 2*(-3) == (-2)*3",
+     "opts": [
+      [
+       "3x + 2y - 8 = 0",
+       null
+      ],
+      [
+       "2x + 3y - 5 = 0",
+       "ALG-LINEQ-MAKE-CONSTCHG"
+      ],
+      [
+       "4x + 6y - 16 = 0",
+       "ALG-LINEQ-MAKE-ALLMULT"
+      ],
+      [
+       "-2x - 3y - 8 = 0",
+       "ALG-LINEQ-MAKE-LOOKDIFF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "For which values of c is the line 2x + 3y + c = 0 parallel to 2x + 3y - 8 = 0 and not the same line?",
+     "hint": "The x and y parts are the same. What must the constant not be?",
+     "opts": [
+      [
+       "Only c = -8",
+       "ALG-LINEQ-MAKE-ALLMULT"
+      ],
+      [
+       "Every value of c other than -8",
+       null
+      ],
+      [
+       "Only c = 8",
+       "ALG-LINEQ-MAKE-LOOKDIFF"
+      ],
+      [
+       "No value of c: changing the constant makes the lines intersect",
+       "ALG-LINEQ-MAKE-CONSTCHG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which equation, with 2 as the number with x, gives a line parallel to 6x - 3y + 10 = 0 and not the same line?",
+     "hint": "6x and -3y divided by 3 are 2x and -y. The constant must not be 10/3.",
+     "check": "6*(-1) == 2*(-3) and (-3)*9 != (-1)*10 and isclose((-3)*(10/3), (-1)*10) and 6*(-3) != 2*(-3) and 6*1 != 2*(-3)",
+     "opts": [
+      [
+       "2x - y + 10/3 = 0",
+       "ALG-LINEQ-MAKE-ALLMULT"
+      ],
+      [
+       "2x - 3y + 10 = 0",
+       "ALG-LINEQ-MAKE-PARTMULT"
+      ],
+      [
+       "2x + y + 9 = 0",
+       "ALG-LINEQ-MAKE-RATIOERR"
+      ],
+      [
+       "2x - y + 9 = 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which second equation makes, with 2x + 3y - 8 = 0, a pair that has exactly one solution?",
+     "hint": "Exactly one solution means intersecting lines: a1/a2 different from b1/b2.",
+     "check": "2*(-3) != 2*3 and 2*9 == 6*3 and 3*(-24) == 9*(-8) and 3*(-8) != 9*(-8)",
+     "opts": [
+      [
+       "2x - 3y - 8 = 0",
+       null
+      ],
+      [
+       "6x + 9y - 24 = 0",
+       "ALG-LINEQ-MAKE-ALLMULT"
+      ],
+      [
+       "6x + 9y - 8 = 0",
+       "ALG-LINEQ-MAKE-PARTMULT"
+      ],
+      [
+       "2x + 3y + 8 = 0",
+       "ALG-LINEQ-MAKE-CONSTCHG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A student wants a line parallel to x + 2y - 4 = 0 and writes 2x + 4y - 8 = 0. What has he written?",
+     "hint": "Find the three ratios.",
+     "check": "1*4 == 2*2 and 2*(-8) == 4*(-4) and 2*(-12) != 4*(-4)",
+     "opts": [
+      [
+       "A parallel line, as he wanted",
+       "ALG-LINEQ-MAKE-ALLMULT"
+      ],
+      [
+       "An intersecting line, because all the numbers are different now",
+       "ALG-LINEQ-MAKE-LOOKDIFF"
+      ],
+      [
+       "The same line: all three ratios are 1/2. For a parallel line the constant must not be doubled, as in 2x + 4y - 12 = 0",
+       null
+      ],
+      [
+       "A parallel line, because -8 is not equal to -4",
+       "ALG-LINEQ-MAKE-ALLMULT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which second equation makes, with 2x + 3y - 8 = 0, a pair that has NO solution?",
+     "hint": "No solution means parallel lines: same ratio for x and y, a different one for the constant.",
+     "check": "2*9 == 6*3 and 3*(-20) != 9*(-8) and 3*(-24) == 9*(-8) and 2*2 != 3*3 and 3*8 == (-3)*(-8)",
+     "opts": [
+      [
+       "6x + 9y - 24 = 0",
+       "ALG-LINEQ-MAKE-ALLMULT"
+      ],
+      [
+       "6x + 9y - 20 = 0",
+       null
+      ],
+      [
+       "3x + 2y - 8 = 0",
+       "ALG-LINEQ-MAKE-RATIOERR"
+      ],
+      [
+       "-2x - 3y + 8 = 0",
+       "ALG-LINEQ-MAKE-LOOKDIFF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A line is parallel to 2x + 3y - 8 = 0 and passes through the point (1, 1). Which is its equation?",
+     "hint": "A parallel line is 2x + 3y + c = 0. Put x = 1, y = 1 to find c.",
+     "check": "2*1 + 3*1 - 5 == 0 and 2*1 + 3*1 + 5 != 0 and 3*1 + 2*1 - 5 == 0 and 2*2 != 3*3 and 4*1 + 6*1 - 16 != 0 and 3*(-5) != 3*(-8)",
+     "opts": [
+      [
+       "2x + 3y - 5 = 0",
+       null
+      ],
+      [
+       "2x + 3y + 5 = 0",
+       "ALG-LINEQ-MAKE-RATIOERR"
+      ],
+      [
+       "3x + 2y - 5 = 0",
+       "ALG-LINEQ-MAKE-RATIOERR"
+      ],
+      [
+       "4x + 6y - 16 = 0",
+       "ALG-LINEQ-MAKE-ALLMULT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For 2x + 3y - 8 = 0 a student writes three equations. For intersecting lines: 3x + 2y - 8 = 0. For parallel lines: 2x + 3y - 12 = 0. For coincident lines: 4x + 6y - 8 = 0. Judge.",
+     "hint": "Find the three ratios for each of his equations.",
+     "check": "2*2 != 3*3 and 2*3 == 2*3 and 3*(-12) != 3*(-8) and 2*6 == 4*3 and 3*(-8) != 6*(-8) and 3*(-16) == 6*(-8)",
+     "opts": [
+      [
+       "All three are right",
+       "ALG-LINEQ-MAKE-PARTMULT"
+      ],
+      [
+       "The first and the third are right. The second is wrong, because changing only the constant gives an intersecting line",
+       "ALG-LINEQ-MAKE-CONSTCHG"
+      ],
+      [
+       "Only the third is right, because only it is made of multiples of the given equation",
+       "ALG-LINEQ-MAKE-LOOKDIFF"
+      ],
+      [
+       "The first two are right. The third gives a parallel line; a coincident one is 4x + 6y - 16 = 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The first equation is 5x - 3y - 11 = 0 and the second is -10x + 6y + c = 0. How do the lines lie for different values of c?",
+     "hint": "5/(-10) and -3/6 are both -1/2. For which c is -11/c also -1/2?",
+     "check": "5*6 == (-10)*(-3) and (-3)*22 == 6*(-11) and (-3)*(-22) != 6*(-11)",
+     "opts": [
+      [
+       "c = -22: the same line. Any other c: parallel lines",
+       "ALG-LINEQ-MAKE-RATIOERR"
+      ],
+      [
+       "c = 22: parallel lines. Any other c: the same line",
+       "ALG-LINEQ-MAKE-ALLMULT"
+      ],
+      [
+       "c = 22: the same line. Any other c: parallel lines",
+       null
+      ],
+      [
+       "They intersect for every c, because the signs of the x and y terms are changed",
+       "ALG-LINEQ-MAKE-LOOKDIFF"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
