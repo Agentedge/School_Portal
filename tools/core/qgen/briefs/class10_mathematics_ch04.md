@@ -46,15 +46,15 @@ The online copy prints no answers for the exercises of this chapter.
 | E | 20 | 4.3.2b | Solving a pair by elimination (Example 7, Do This p. 93) | 12 questions drafted |
 | E | 21 | 4.3.2c | Word problems: notes, marks, taxi fare, pages (Examples 8 and 9, Exercise 4.2 items 4 and 8) | 12 questions drafted |
 | E | 22 | 4.3.2d | Word problems: ages, digits of a number, fractions (Example 10, Exercise 4.2 items 2 and 5) | 12 questions drafted |
-| F | 23 | 4.3.2e | Word problems: incomes in a ratio, break-even point, mixtures, interest (Example 11, Exercise 4.2 items 1, 9, 10) | to write |
-| F | 24 | 4.3.2f | Word problems: angles and speeds (Exercise 4.2 items 3, 6, 7) | to write |
-| F | 25 | 4.4a | Equations with 1/x and 1/y: putting p = 1/x and q = 1/y (Example 12) | to write |
-| F | 26 | 4.4b | Equations with 1/(x + y) and 1/(x - y), and equations to be divided by xy (Exercise 4.3 item 1) | to write |
+| F | 23 | 4.3.2e | Word problems: incomes in a ratio, break-even point, mixtures, interest (Example 11, Exercise 4.2 items 1, 9, 10) | 12 questions drafted |
+| F | 24 | 4.3.2f | Word problems: angles and speeds (Exercise 4.2 items 3, 6, 7) | 12 questions drafted |
+| F | 25 | 4.4a | Equations with 1/x and 1/y: putting p = 1/x and q = 1/y (Example 12) | 12 questions drafted |
+| F | 26 | 4.4b | Equations with 1/(x + y) and 1/(x - y), and equations to be divided by xy (Exercise 4.3 item 1) | 12 questions drafted |
 | G | 27 | 4.4c | Work done in days by men and women (Example 13, Exercise 4.3 item 2 iii) | to write |
 | G | 28 | 4.4d | Speed, distance and time: train and car (Example 14, Exercise 4.3 item 2 ii) | to write |
 | G | 29 | 4.4e | Boat going upstream and downstream (Exercise 4.3 item 2 i) | to write |
 
-At 5 Easy + 4 Medium + 3 Hard, 29 topics are 348 questions. Blocks A (60), B (48), C (60), D (48) and E (48) are drafted: 264 questions. Blocks F and G are still to write.
+At 5 Easy + 4 Medium + 3 Hard, 29 topics are 348 questions. Blocks A (60), B (48), C (60), D (48), E (48) and F (48) are drafted: 312 questions. Block G is still to write.
 No topic of this chapter is blocked for pictures: the book prints the tables of values beside its graphs, so the
 graph questions can be asked from the tables and in words. Drawing a graph itself cannot be tested by these questions.
 
@@ -522,3 +522,89 @@ For a teacher to confirm from the printed book:
 - Medium tests: Example 10, the fraction of item 5, the sum of the digits, the numbers of item 2.
 - Hard tests: when Mary is twice as old, judging x + y = 33, the fraction with 3 taken from both.
 - Named mistakes: TIMESHIFT, PLACEVAL, FRACBOTH, SWAP, ONECOND, ALLCASES, SIGN.
+
+## Block F briefs
+
+Textbook facts used (pp. 96-98 and p. 101): Example 11 (a publisher: fixed costs ₹320000, ₹31.25 to produce a
+book, sold at ₹43.75; cost y = 320000 + 31.25x, income y = 43.75x; 12.5x = 320000; break-even at 25600 books);
+Exercise 4.2 item 1 (incomes 9 : 7, expenditures 4 : 3, each saves ₹2000), item 3 (supplementary angles, the larger
+exceeds the smaller by 18°), item 6 (places A and B 100 km apart; two cars meet in 5 hours going the same way and in
+1 hour going towards each other), item 7 (complementary angles, the larger 3° less than twice the smaller), item 9
+(50% and 80% acid solutions to make 100 ml of 68%) and item 10 (₹12000 in schemes at 10% and 15% for a return of
+12%); section 4.4 (pairs that are not linear but can be reduced to linear form by a substitution); Example 12
+(2/x + 3/y = 13 and 5/x - 4/y = -2; p = 1/x and q = 1/y give 2p + 3q = 13 and 5p - 4q = -2; multiply by 4 and by 3,
+8p + 12q = 52 and 15p - 12q = -6, add, 23p = 46, p = 2, q = 3, x = 1/2, y = 1/3); Exercise 4.3 item 1 (iv)
+(6x + 3y = 6xy and 2x + 4y = 5xy) and (vi) (the pair of Example 12).
+
+For a teacher to confirm from the printed book:
+1. PLEASE CHECK FIRST. In the online copy Exercise 4.3 item 1 has lost the denominators and some signs of
+   sub-items (i), (ii), (iii), (v), (vii) and (viii). Only (iv) and (vi) can be read. In (v) and (vii) the
+   denominators print as "x y" with the sign between the letters lost; they are taken to be x + y and x - y, which
+   is how the topic was named at the first reading. No question copies these sub-items. Every 1/(x + y) question
+   in 4.4b uses a pair with our own numbers: 4/(x + y) + 4/(x - y) = 3 with 8/(x + y) - 2/(x - y) = 1 (x = 3,
+   y = 1); 16/(x + y) + 2/(x - y) = 3 with 8/(x + y) - 4/(x - y) = -1 (x = 5, y = 3); 10/(x + y) + 3/(x - y) = 3
+   with 5/(x + y) - 6/(x - y) = -1 (x = 4, y = 1). If the printed exercise has no pairs of this kind, hold back
+   4.4b questions 1, 2, 3, 4, 6, 8, 9, 10 and 12. Sub-items (i), (ii), (iii) and (viii) (other denominators, and
+   perhaps root signs) have no questions at all; they can be added once someone reads them from the printed page.
+2. The online copy prints no answers for Exercises 4.2 and 4.3. The answers used here are worked out and
+   recomputed by the checker: Exercise 4.2 item 1, ₹18000 and ₹14000; item 3, 99° and 81°; item 6, 60 km/h and
+   40 km/h; item 7, 59° and 31°; item 9, 40 ml of the 50% solution and 60 ml of the 80% solution; item 10, ₹7200
+   at 10% and ₹4800 at 15%; Exercise 4.3 item 1 (iv), x = 1 and y = 2. Please compare with the book's answer page.
+3. Exercise 4.3 item 1 (iv) is also satisfied by x = 0, y = 0. Dividing by xy is allowed only when x and y are not
+   zero, so every question on this pair says "x and y are not zero". The book does not say this.
+4. Example 12 asks why the pair is not linear and prints no answer. 4.4a question 1 takes the answer as "x and y
+   are in the denominators".
+5. 4.4a question 9 (multiplying 2/x + 3/y = 13 by xy gives 2y + 3x = 13xy, still not linear) is not in the book.
+   Hold it back if the class has not talked about it.
+6. Exercise 4.2 item 6 does not say which car is faster. The questions ask only for the two speeds. 4.3.2f
+   question 10 (our own) says the 60 km/h car starts from A; questions 7 and 12 say the faster car is behind.
+7. Exercise 4.2 item 10 is read as: the yearly return on the whole ₹12000 is 12%, that is ₹1440. Please check
+   the wording on the printed page.
+8. 4.3.2e question 4 writes the percents as decimals (0.5x + 0.8y = 68). The book prints no working for item 9;
+   a teacher may prefer 50x/100 + 80y/100 = 68.
+9. New questions of the same kind as the book's, with our own numbers, all recomputed: the profit on 30000 books
+   (₹55000); 100 ml of a 65% solution (50 ml of each); complementary angles where the larger exceeds the smaller
+   by 18° (54° and 36°); where two cars meet (60 km from A); cars at 70 km/h and 50 km/h (6 hours); 1/x + 1/y = 5
+   with 3/x - 2/y = 5 (x = 1/3, y = 1/2); 4/x + 3/y = 1 with 2/x - 3/y = 2 (x = 2, y = -3, a negative value);
+   2/x + 3/y = 13 with 5/x - 4/y = k and x = 1/5 (y = 1, k = 21); finding a in a/(x + y) + 2/(x - y) = 3.
+10. 4.3.2e question 11 judges a guess made before solving ("12% is nearer to 10%, so more money goes at 10%").
+    The book does not reason this way; the answer is checked by the equations.
+11. The rupee sign ₹, the degree sign ° and the signs × and ÷ are typed as special characters. Check that they
+    show properly on the school's phones.
+12. Many questions use the same few stories and pairs, and one can give away another: 4.3.2e questions 4, 5, 6
+    and 12 (acid); questions 1, 7 and 9 (incomes); questions 2, 3 and 10 (publisher); questions 8 and 11 (schemes);
+    4.3.2f questions 2, 8 and 9 (18°); questions 3, 4 and 11 (3° less than twice); questions 6, 7 and 10 (cars);
+    4.4a questions 2, 3, 4, 6, 8, 9, 11 and 12 (Example 12); 4.4b questions 2, 3, 4 and 6; questions 5, 7 and 11;
+    questions 8 and 12. The quiz picker must not serve two of them in one sitting.
+
+### 4.3.2e Word problems: incomes in a ratio, break-even point, mixtures, interest
+- Core idea: name two unknowns and write one equation for each fact: a ratio gives multiples of one letter; a mixture or an investment gives one equation for the total and one for the acid or the return; break-even means cost = income.
+- Must know: two different ratios need two different letters; saving = income - expenditure; 68% of 100 ml is 68 ml of acid; the fixed cost is paid once; the two parts need not be equal; answer what is asked.
+- Easy tests: writing incomes in a ratio, the cost equation, the break-even point, the acid equations, the acid in a mixture.
+- Medium tests: the acid mixture, the incomes, the two schemes, judging one multiplier for two ratios.
+- Hard tests: the profit on 30000 books, judging "nearer to 10%", a 65% mixture.
+- Named mistakes: RATIOVAL, SAVE, DECIMAL, BREAKEVEN, EQUALMIX, SWAP, NOTASKED, ONECOND.
+
+### 4.3.2f Word problems: angles and speeds
+- Core idea: supplementary angles add up to 180° and complementary angles to 90°; cars going towards each other close the gap at the sum of their speeds, and cars going the same way at the difference.
+- Must know: "exceeds by 18°" is a difference of 18°; "3° less than twice" is 2y - 3; distance = closing speed × time; both conditions must hold.
+- Easy tests: the supplementary equation, item 3, the "3° less than twice" equation, item 7, the closing speed.
+- Medium tests: item 6, the time to catch up, complementary angles differing by 18°, judging 108° and 72°.
+- Hard tests: where the cars meet, judging 2y - 3 against 2(y - 3), cars at 70 km/h and 50 km/h.
+- Named mistakes: SUPCOMP, EXCEED, RELSPEED, SWAP, ONECOND, HALF.
+
+### 4.4a Equations with 1/x and 1/y
+- Core idea: put p = 1/x and q = 1/y; the pair becomes linear in p and q; solve it; then go back: x = 1/p and y = 1/q.
+- Must know: 2/x is 2p, not p/2; the pair in x and y is not linear, and clearing fractions does not make it linear; p and q are not the answer; check in the given equations, not in the p, q equations.
+- Easy tests: why the equation is not linear, the equation in p and q, x from p = 2, adding in Example 12, the last step.
+- Medium tests: Example 12, a second pair, checking the answer, judging "no fractions, so linear".
+- Hard tests: a pair with a negative value, judging a check made in p and q, finding y and k from x = 1/5.
+- Named mistakes: NOBACK, INVERT, LINEAR, SWAP, SIGN, ONEEQ.
+
+### 4.4b Equations with 1/(x + y) and 1/(x - y), and equations to be divided by xy
+- Core idea: give a letter to each whole denominator (p = 1/(x + y), q = 1/(x - y)); solve for p and q; get x + y and x - y; then x and y. A pair with xy on one side is divided by xy first (x and y not zero).
+- Must know: 1/(x + y) is not 1/x + 1/y; 6x ÷ xy = 6/y; there are three stages (p and q, then x + y and x - y, then x and y) and the answer is the last one.
+- Easy tests: the substitution, the equation in p and q, x + y from p, x and y from the sum and difference, dividing by xy.
+- Medium tests: a pair with 1/(x + y), item 1 (iv), finding x + y and x - y, judging 4/x + 4/y.
+- Hard tests: a second pair, judging a wrong division by xy, finding a.
+- Named mistakes: XYDIV, STOPPQ, LASTSTEP, RECIP, SWAP.
