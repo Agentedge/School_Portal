@@ -1,0 +1,1736 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 4,
+ "chapter_name": "Pair of Linear Equations in Two Variables",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), sections 4.1 Introduction, 4.1.1, 4.1.2 (with the Try This on pp. 79-80) and 4.2 (pp. 77-81); the solutions printed with Examples 1, 4, 5, 6 and 7 and the word situations of Exercise 4.1 items 4, 5, 6 and 8 (pp. 84-93) are used only for writing equations and testing values. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "A - two unknowns, guesses, the model method, what a linear equation in two variables is, what a solution of a pair is",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "4.1a",
+   "name": "Two unknowns in one situation: writing a pair of linear equations from words",
+   "seq": 1,
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ-FORM-SWAP",
+     "short": "CON",
+     "text": "Puts the numbers with the wrong unknowns: swaps the coefficients of x and y, or swaps what x and y stand for"
+    },
+    {
+     "code": "ALG-LINEQ-FORM-MIXROW",
+     "short": "STEP",
+     "text": "Mixes the two occasions: takes a quantity or a total from the other purchase or the other condition"
+    },
+    {
+     "code": "ALG-LINEQ-FORM-ADDALL",
+     "short": "CON",
+     "text": "Ignores how many of each were bought and writes x + y = total"
+    },
+    {
+     "code": "ALG-LINEQ-FORM-ONEVAR",
+     "short": "NOT",
+     "text": "Uses one letter for two different unknowns, as if both prices were equal"
+    },
+    {
+     "code": "ALG-LINEQ-FORM-UNKNOWN",
+     "short": "CON",
+     "text": "Takes the wrong thing as the unknown: the number bought or the amount paid instead of the price of one"
+    },
+    {
+     "code": "ALG-LINEQ-FORM-RELREV",
+     "short": "CON",
+     "text": "Turns a comparison the wrong way round: writes y = x + 4 for 'x is 4 more than y', or puts the left-over on the wrong side"
+    },
+    {
+     "code": "ALG-LINEQ-FORM-RELOP",
+     "short": "CON",
+     "text": "Uses the wrong operation or the wrong order for a comparison: 'times' for 'more than', 2(x - 2) for 'two less than twice x', or equal sides for equal areas"
+    },
+    {
+     "code": "ALG-LINEQ-FORM-MISREAD",
+     "short": "STEP",
+     "text": "Misses a word that changes the amount ('half the perimeter', 'one flower is left') and writes the equation for a different amount"
+    },
+    {
+     "code": "ALG-LINEQ-FORM-EXPAND",
+     "short": "CE",
+     "text": "Slip in multiplying out the brackets when an area condition is turned into a linear equation: a term lost or a sign wrong"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Siri bought 3 notebooks and 2 pens for ₹80. Let x be the price of a notebook and y the price of a pen, in rupees. What does 3x stand for?",
+     "hint": "x is the price of ONE notebook. How many notebooks did she buy?",
+     "opts": [
+      [
+       "The number of notebooks she bought",
+       "ALG-LINEQ-FORM-UNKNOWN"
+      ],
+      [
+       "The cost of the 3 notebooks",
+       null
+      ],
+      [
+       "The cost of 3 pens",
+       "ALG-LINEQ-FORM-SWAP"
+      ],
+      [
+       "The cost of any 3 of the things she bought",
+       "ALG-LINEQ-FORM-ONEVAR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Siri bought 3 notebooks and 2 pens for ₹80. Laxmi bought 4 notebooks and 3 pens of the same kinds for ₹110. Let x be the price of a notebook and y the price of a pen, in rupees. Which equation shows Siri's purchase?",
+     "hint": "3 notebooks cost 3x and 2 pens cost 2y. Together they cost what Siri paid.",
+     "check": "3*20 + 2*10 == 80 and 2*20 + 3*10 != 80 and 3*20 + 2*10 != 110 and 5*20 != 80",
+     "opts": [
+      [
+       "2x + 3y = 80",
+       "ALG-LINEQ-FORM-SWAP"
+      ],
+      [
+       "3x + 2y = 110",
+       "ALG-LINEQ-FORM-MIXROW"
+      ],
+      [
+       "5x = 80",
+       "ALG-LINEQ-FORM-ONEVAR"
+      ],
+      [
+       "3x + 2y = 80",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "On one day 1 kg of potatoes and 2 kg of tomatoes cost ₹30. Two days later 2 kg of potatoes and 4 kg of tomatoes cost ₹66. Let x be the price of 1 kg of potatoes and y the price of 1 kg of tomatoes, in rupees. Which pair of equations shows the two purchases?",
+     "hint": "Write one equation for each day: kilograms × price, added, equals the bill of that day.",
+     "opts": [
+      [
+       "x + 2y = 30 and 2x + 4y = 66",
+       null
+      ],
+      [
+       "2x + y = 30 and 4x + 2y = 66",
+       "ALG-LINEQ-FORM-SWAP"
+      ],
+      [
+       "x + 2y = 66 and 2x + 4y = 30",
+       "ALG-LINEQ-FORM-MIXROW"
+      ],
+      [
+       "x + y = 30 and x + y = 66",
+       "ALG-LINEQ-FORM-ADDALL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A coach buys 3 bats and 6 balls for ₹3900. Later he buys 1 bat and 2 balls of the same kinds for ₹1300. Let x be the price of a bat and y the price of a ball, in rupees. Which pair of equations shows the two purchases?",
+     "hint": "Each purchase gives one equation. Keep the bats with x and the balls with y.",
+     "opts": [
+      [
+       "6x + 3y = 3900 and 2x + y = 1300",
+       "ALG-LINEQ-FORM-SWAP"
+      ],
+      [
+       "3x + 2y = 3900 and x + 6y = 1300",
+       "ALG-LINEQ-FORM-MIXROW"
+      ],
+      [
+       "3x + 6y = 3900 and x + 2y = 1300",
+       null
+      ],
+      [
+       "9x = 3900 and 3x = 1300",
+       "ALG-LINEQ-FORM-ONEVAR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "10 students took part in a quiz. The number of girls is 4 more than the number of boys. Let x be the number of girls and y the number of boys. Which pair of equations fits?",
+     "hint": "Girls and boys together are 10. The girls are the bigger group.",
+     "check": "7 + 3 == 10 and 7 == 3 + 4 and 3 != 7 + 4 and 7 != 4*3",
+     "opts": [
+      [
+       "x + y = 10 and y = x + 4",
+       "ALG-LINEQ-FORM-RELREV"
+      ],
+      [
+       "x + y = 10 and x = y + 4",
+       null
+      ],
+      [
+       "x + y = 10 and x = 4y",
+       "ALG-LINEQ-FORM-RELOP"
+      ],
+      [
+       "x + y = 4 and x - y = 10",
+       "ALG-LINEQ-FORM-MIXROW"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "5 pencils and 7 pens cost ₹50. 7 pencils and 5 pens of the same kinds cost ₹46. Let x be the price of a pencil and y the price of a pen, in rupees. Which pair of equations fits?",
+     "hint": "In each purchase, the number of pencils goes with x and the number of pens goes with y.",
+     "check": "5*3 + 7*5 == 50 and 7*3 + 5*5 == 46 and 7*3 + 5*5 != 50",
+     "opts": [
+      [
+       "7x + 5y = 50 and 5x + 7y = 46",
+       "ALG-LINEQ-FORM-SWAP"
+      ],
+      [
+       "5x + 5y = 50 and 7x + 7y = 46",
+       "ALG-LINEQ-FORM-MIXROW"
+      ],
+      [
+       "5x + 7y = 50 and 7x + 5y = 46",
+       null
+      ],
+      [
+       "12x = 50 and 12x = 46",
+       "ALG-LINEQ-FORM-ONEVAR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Half the perimeter of a rectangular garden is 36 m. Its length is 4 m more than its width. Let l be the length and w the width, in metres. Which pair of equations fits?",
+     "hint": "Half the perimeter of a rectangle is length + width.",
+     "check": "20 + 16 == 36 and 20 == 16 + 4 and 2*(20 + 16) != 36",
+     "opts": [
+      [
+       "l + w = 36 and l = w + 4",
+       null
+      ],
+      [
+       "2(l + w) = 36 and l = w + 4",
+       "ALG-LINEQ-FORM-MISREAD"
+      ],
+      [
+       "l + w = 36 and w = l + 4",
+       "ALG-LINEQ-FORM-RELREV"
+      ],
+      [
+       "l + w = 36 and l = 4w",
+       "ALG-LINEQ-FORM-RELOP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Some bees come to some flowers. If one bee sits on each flower, one bee is left over. If two bees sit on each flower, one flower is left over. Let x be the number of bees and y the number of flowers. Which pair of equations fits?",
+     "hint": "One bee left over: there is one more bee than flowers. One flower left over: the bees fill only y - 1 flowers, two on each.",
+     "check": "4 == 3 + 1 and 4 == 2*(3 - 1) and 4 != 2*3 - 1 and 4 != 3 - 1",
+     "opts": [
+      [
+       "y = x + 1 and y = 2(x - 1)",
+       "ALG-LINEQ-FORM-SWAP"
+      ],
+      [
+       "x = y + 1 and x = 2y - 1",
+       "ALG-LINEQ-FORM-MISREAD"
+      ],
+      [
+       "x = y - 1 and x = 2(y + 1)",
+       "ALG-LINEQ-FORM-RELREV"
+      ],
+      [
+       "x = y + 1 and x = 2(y - 1)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For Siri's purchase of 3 notebooks and 2 pens for ₹80, a student writes 3x + 2x = 80 and gets x = 16. What is wrong with this?",
+     "hint": "Does the book say that a notebook and a pen cost the same?",
+     "check": "3*16 + 2*16 == 80 and 4*16 + 3*16 != 110 and 3*20 + 2*10 == 80 and 4*20 + 3*10 == 110",
+     "opts": [
+      [
+       "Nothing is wrong: it shows that a notebook and a pen cost ₹16 each",
+       "ALG-LINEQ-FORM-ONEVAR"
+      ],
+      [
+       "One letter is used for two different prices. The pen needs its own letter: 3x + 2y = 80",
+       null
+      ],
+      [
+       "The numbers are in the wrong places: it should be 2x + 3x = 80",
+       "ALG-LINEQ-FORM-SWAP"
+      ],
+      [
+       "The 3 and the 2 should not be there: it should be x + x = 80",
+       "ALG-LINEQ-FORM-ADDALL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The perimeter of a rectangular plot is 32 m. If the length is increased by 2 m and the breadth is decreased by 1 m, the area stays the same. Let l be the length and b the breadth, in metres. Which pair of linear equations fits?",
+     "hint": "Half the perimeter is l + b. For the area, write (l + 2)(b - 1) = lb and multiply out; the lb goes away.",
+     "check": "10 + 6 == 16 and (10 + 2)*(6 - 1) == 10*6 and 10 - 2*6 + 2 == 0 and all(((l + 2)*(b - 1) == l*b) == (l - 2*b + 2 == 0) for l in range(1, 30) for b in range(1, 30))",
+     "opts": [
+      [
+       "l + b = 32 and l - 2b + 2 = 0",
+       "ALG-LINEQ-FORM-MISREAD"
+      ],
+      [
+       "l + b = 16 and l + 2 = b - 1",
+       "ALG-LINEQ-FORM-RELOP"
+      ],
+      [
+       "l + b = 16 and l - 2b + 2 = 0",
+       null
+      ],
+      [
+       "l + b = 16 and 2l - b + 2 = 0",
+       "ALG-LINEQ-FORM-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In a rectangle, if the length is reduced by 5 units and the breadth is increased by 2 units, the area is reduced by 80 square units. Let l be the length and b the breadth. Which linear equation does this condition give?",
+     "hint": "Write (l - 5)(b + 2) = lb - 80. Multiply out with care: there are four products.",
+     "check": "all(((l - 5)*(b + 2) == l*b - 80) == (2*l - 5*b == -70) for l in range(1, 60) for b in range(1, 60)) and (40 - 5)*(30 + 2) == 40*30 - 80 and 2*40 - 5*30 == -70",
+     "opts": [
+      [
+       "2l - 5b = -70",
+       null
+      ],
+      [
+       "2l - 5b = -80",
+       "ALG-LINEQ-FORM-EXPAND"
+      ],
+      [
+       "2l - 5b = 90",
+       "ALG-LINEQ-FORM-RELREV"
+      ],
+      [
+       "5l - 2b = -70",
+       "ALG-LINEQ-FORM-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Siri bought 3 notebooks and 2 pens for ₹80. Laxmi bought 4 notebooks and 3 pens of the same kinds for ₹110. A student uses one letter only. He lets x be the price of a notebook and says: 'Then, from Siri's bill, a pen costs (80 - 3x)/2.' For Laxmi's bill he writes 4x + 3(80 - 3x)/2 = 110. Judge his equation.",
+     "hint": "Where does (80 - 3x)/2 come from? Try x = 20 in his equation.",
+     "check": "4*20 + 3*(80 - 3*20)/2 == 110 and (80 - 3*20)/2 == 10 and 3*20 + 2*10 == 80",
+     "opts": [
+      [
+       "It is right, and it shows that a notebook and a pen cost the same",
+       "ALG-LINEQ-FORM-ONEVAR"
+      ],
+      [
+       "It is wrong: from Siri's bill a pen costs (80 - 2x)/3",
+       "ALG-LINEQ-FORM-SWAP"
+      ],
+      [
+       "It is wrong: the right-hand side must be 80, the amount Siri paid",
+       "ALG-LINEQ-FORM-MIXROW"
+      ],
+      [
+       "It is right: the pen's price is taken from Siri's bill, so both purchases are used, and x = 20 fits it",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.1.1a",
+   "name": "One equation with two unknowns has many solutions; a guess must fit both conditions",
+   "seq": 2,
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ-GUESS-ONEFIT",
+     "short": "CON",
+     "text": "Accepts a pair of values because it fits one of the two conditions, without testing the other"
+    },
+    {
+     "code": "ALG-LINEQ-GUESS-NEAR",
+     "short": "CON",
+     "text": "Accepts a guess that comes close to the second amount, or covers it; a solution must fit exactly"
+    },
+    {
+     "code": "ALG-LINEQ-GUESS-UNIQUE",
+     "short": "CON",
+     "text": "Thinks one equation in two unknowns (or two equations that say the same thing) fixes both values: takes the first pair that fits as the only one"
+    },
+    {
+     "code": "ALG-LINEQ-GUESS-COUNT",
+     "short": "CON",
+     "text": "Counts solutions by the number of unknowns or equations: 'two unknowns, so two solutions', 'two equations, so always exactly one solution'"
+    },
+    {
+     "code": "ALG-LINEQ-GUESS-NOSOL",
+     "short": "CON",
+     "text": "Thinks an equation with two unknowns cannot be worked with, or that no values fit, when values do fit"
+    },
+    {
+     "code": "ALG-LINEQ-GUESS-STOP",
+     "short": "STEP",
+     "text": "Stops one step early: gives the cost of all the pens (or the value of 2y) as the price of one"
+    },
+    {
+     "code": "ALG-LINEQ-GUESS-SWAPVAL",
+     "short": "CON",
+     "text": "Puts a value with the wrong unknown: uses the notebook's price for the pen, or x for y"
+    },
+    {
+     "code": "ALG-LINEQ-GUESS-CALC",
+     "short": "CE",
+     "text": "Slip in the working: uses one item where there are several, forgets to multiply, or misses one of the pairs"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "How many solutions does one linear equation in two variables, such as x - 4y = 5, have?",
+     "hint": "Choose any value for y. Can you always find an x to go with it?",
+     "opts": [
+      [
+       "No solution",
+       "ALG-LINEQ-GUESS-NOSOL"
+      ],
+      [
+       "A unique solution",
+       "ALG-LINEQ-GUESS-UNIQUE"
+      ],
+      [
+       "Infinitely many solutions",
+       null
+      ],
+      [
+       "Two solutions",
+       "ALG-LINEQ-GUESS-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Siri bought 3 notebooks and 2 pens for ₹80. Rubina guesses that a notebook costs ₹25. If she is right, what must one pen cost?",
+     "hint": "3 notebooks would cost ₹75. What is left for the 2 pens?",
+     "check": "(80 - 3*25)/2 == 2.5 and 80 - 3*25 == 5 and (80 - 2*25)/3 == 10 and (80 - 25)/2 == 27.5",
+     "opts": [
+      [
+       "₹2.50",
+       null
+      ],
+      [
+       "₹5",
+       "ALG-LINEQ-GUESS-STOP"
+      ],
+      [
+       "₹10",
+       "ALG-LINEQ-GUESS-SWAPVAL"
+      ],
+      [
+       "₹27.50",
+       "ALG-LINEQ-GUESS-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Rubina's guess is ₹25 for a notebook and ₹2.50 for a pen. With these prices, what would Laxmi's 4 notebooks and 3 pens cost?",
+     "hint": "4 × 25, and 3 × 2.50. Add the two.",
+     "check": "4*25 + 3*2.5 == 107.5 and 4*2.5 + 3*25 == 85 and 4*25 + 2.5 == 102.5",
+     "opts": [
+      [
+       "₹110",
+       "ALG-LINEQ-GUESS-ONEFIT"
+      ],
+      [
+       "₹85",
+       "ALG-LINEQ-GUESS-SWAPVAL"
+      ],
+      [
+       "₹102.50",
+       "ALG-LINEQ-GUESS-CALC"
+      ],
+      [
+       "₹107.50",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Rubina's guess (notebook ₹25, pen ₹2.50) gives exactly ₹80 for Siri's bill, but ₹107.50 for Laxmi's bill, which was ₹110. What follows?",
+     "hint": "The same notebooks and pens were bought by both girls.",
+     "check": "3*25 + 2*2.5 == 80 and 4*25 + 3*2.5 != 110 and 3*20 + 2*10 == 80 and 4*20 + 3*10 == 110",
+     "opts": [
+      [
+       "The guess is right, because it fits Siri's bill exactly",
+       "ALG-LINEQ-GUESS-ONEFIT"
+      ],
+      [
+       "The guess is wrong: the right prices must fit both bills exactly",
+       null
+      ],
+      [
+       "The guess is right, because ₹107.50 is close enough to ₹110",
+       "ALG-LINEQ-GUESS-NEAR"
+      ],
+      [
+       "No prices can fit both bills",
+       "ALG-LINEQ-GUESS-NOSOL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In 3x + 2y = 80, x is taken as 10. What is y?",
+     "hint": "Put 10 in place of x. Then 2y = 80 - 30.",
+     "check": "3*10 + 2*25 == 80 and 80 - 3*10 == 50 and 3*20 + 2*10 == 80 and (80 - 10)/2 == 35",
+     "opts": [
+      [
+       "50",
+       "ALG-LINEQ-GUESS-STOP"
+      ],
+      [
+       "20",
+       "ALG-LINEQ-GUESS-SWAPVAL"
+      ],
+      [
+       "25",
+       null
+      ],
+      [
+       "35",
+       "ALG-LINEQ-GUESS-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Why can the two prices not be found from Siri's purchase alone (3 notebooks and 2 pens for ₹80)?",
+     "hint": "₹25 and ₹2.50 fit her bill. So do ₹16 and ₹16.",
+     "check": "3*25 + 2*2.5 == 80 and 3*16 + 2*16 == 80 and 3*20 + 2*10 == 80",
+     "opts": [
+      [
+       "One equation with two unknowns has no solution",
+       "ALG-LINEQ-GUESS-NOSOL"
+      ],
+      [
+       "It has exactly one solution, but it cannot be found without a graph",
+       "ALG-LINEQ-GUESS-UNIQUE"
+      ],
+      [
+       "It has exactly two solutions, one for each unknown",
+       "ALG-LINEQ-GUESS-COUNT"
+      ],
+      [
+       "One equation with two unknowns has many solutions, so many pairs of prices fit her bill",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Siri's bill gives 3x + 2y = 80 and Laxmi's bill gives 4x + 3y = 110, where x and y are the prices in rupees of a notebook and a pen. Which prices fit both bills?",
+     "hint": "Try each pair in both equations, not in one only.",
+     "check": "3*20 + 2*10 == 80 and 4*20 + 3*10 == 110 and 3*16 + 2*16 == 80 and 4*16 + 3*16 != 110 and 3*10 + 2*20 != 80",
+     "opts": [
+      [
+       "x = 16 and y = 16",
+       "ALG-LINEQ-GUESS-ONEFIT"
+      ],
+      [
+       "x = 20 and y = 10",
+       null
+      ],
+      [
+       "x = 10 and y = 20",
+       "ALG-LINEQ-GUESS-SWAPVAL"
+      ],
+      [
+       "No prices fit both bills",
+       "ALG-LINEQ-GUESS-NOSOL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A coach buys 3 bats and 6 balls for ₹3900. A guess is made that a bat costs ₹300. If the guess is right, what must one ball cost?",
+     "hint": "3 bats would cost ₹900. What is left is the cost of 6 balls.",
+     "check": "(3900 - 3*300)/6 == 500 and 3900 - 3*300 == 3000 and (3900 - 6*300)/3 == 700 and (3900 - 300)/6 == 600",
+     "opts": [
+      [
+       "₹500",
+       null
+      ],
+      [
+       "₹3000",
+       "ALG-LINEQ-GUESS-STOP"
+      ],
+      [
+       "₹700",
+       "ALG-LINEQ-GUESS-SWAPVAL"
+      ],
+      [
+       "₹600",
+       "ALG-LINEQ-GUESS-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Laxmi's bill gives 4x + 3y = 110. Three guesses are made for (x, y): (20, 10), (26, 2) and (14, 18). Which of them fit Laxmi's bill?",
+     "hint": "Work out 4x + 3y for each guess.",
+     "check": "4*20 + 3*10 == 110 and 4*26 + 3*2 == 110 and 4*14 + 3*18 == 110",
+     "opts": [
+      [
+       "Only (20, 10), because an equation has only one solution",
+       "ALG-LINEQ-GUESS-UNIQUE"
+      ],
+      [
+       "Only (20, 10) and (26, 2)",
+       "ALG-LINEQ-GUESS-CALC"
+      ],
+      [
+       "All three",
+       null
+      ],
+      [
+       "None of them",
+       "ALG-LINEQ-GUESS-NOSOL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A coach buys 3 bats and 6 balls for ₹3900, and later 1 bat and 2 balls of the same kinds for ₹1300. The guess 'bat ₹300, ball ₹500' fits both purchases. So does the guess 'bat ₹500, ball ₹400'. What does this show?",
+     "hint": "Divide everything in the first purchase by 3. What do you get?",
+     "check": "3*300 + 6*500 == 3900 and 300 + 2*500 == 1300 and 3*500 + 6*400 == 3900 and 500 + 2*400 == 1300 and 3900 == 3*1300",
+     "opts": [
+      [
+       "The second purchase says nothing new (it is the first divided by 3), so the prices cannot be fixed from these two purchases",
+       null
+      ],
+      [
+       "A bat costs ₹300 and a ball ₹500, because that guess was found first and it fits both purchases",
+       "ALG-LINEQ-GUESS-UNIQUE"
+      ],
+      [
+       "Two equations always have exactly one solution, so one of the two guesses must have a slip in it",
+       "ALG-LINEQ-GUESS-COUNT"
+      ],
+      [
+       "No prices fit both purchases",
+       "ALG-LINEQ-GUESS-NOSOL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Rubina says: 'My guess of ₹25 for a notebook and ₹2.50 for a pen gives exactly ₹80 for Siri's bill, so it is right.' Joseph says: 'A guess is right only if it also gives exactly ₹110 for Laxmi's bill.' Rubina's guess gives ₹107.50 for Laxmi's bill. Joseph's own guess of ₹16 for each gives ₹80 and ₹112. Judge.",
+     "hint": "Apply Joseph's rule to both guesses, his own too.",
+     "check": "3*25 + 2*2.5 == 80 and 4*25 + 3*2.5 == 107.5 and 5*16 == 80 and 7*16 == 112 and 3*20 + 2*10 == 80 and 4*20 + 3*10 == 110",
+     "opts": [
+      [
+       "Rubina is right: fitting Siri's bill exactly is enough",
+       "ALG-LINEQ-GUESS-ONEFIT"
+      ],
+      [
+       "Joseph's rule is right and his own guess passes it, because ₹112 covers the ₹110 that was paid",
+       "ALG-LINEQ-GUESS-NEAR"
+      ],
+      [
+       "Both guesses fail, so no prices can fit both bills",
+       "ALG-LINEQ-GUESS-NOSOL"
+      ],
+      [
+       "Joseph's rule is right, and by that rule both guesses are wrong",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "1 kg of potatoes and 2 kg of tomatoes cost ₹30. A second purchase of 2 kg of potatoes and 4 kg of tomatoes is made at the same prices. Which statement is true?",
+     "hint": "The second purchase is exactly two times the first.",
+     "check": "all(2*x + 4*((30 - x)/2) == 60 for x in range(0, 31)) and 10 + 2*10 == 30 and 6 + 2*12 == 30",
+     "opts": [
+      [
+       "It will fix the two prices, because now there are two equations for two unknowns",
+       "ALG-LINEQ-GUESS-COUNT"
+      ],
+      [
+       "It must cost ₹60 whatever the two prices are, so it cannot help to find them",
+       null
+      ],
+      [
+       "It costs ₹60 only if potatoes and tomatoes both cost ₹10 a kg",
+       "ALG-LINEQ-GUESS-UNIQUE"
+      ],
+      [
+       "Its cost cannot be worked out until each price is known",
+       "ALG-LINEQ-GUESS-NOSOL"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.1.2a",
+   "name": "The model method: making one item equal in both purchases and comparing the bills",
+   "seq": 3,
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ-MODEL-NOSCALE",
+     "short": "STEP",
+     "text": "Multiplies the things bought but not the amount paid, or only some of the things"
+    },
+    {
+     "code": "ALG-LINEQ-MODEL-WRONGMULT",
+     "short": "STEP",
+     "text": "Chooses multipliers that do not make any item equal in the two purchases"
+    },
+    {
+     "code": "ALG-LINEQ-MODEL-RAWDIFF",
+     "short": "CON",
+     "text": "Compares or adds the purchases as they are, without making one item equal, and takes the result as the price of one item"
+    },
+    {
+     "code": "ALG-LINEQ-MODEL-DIFFALL",
+     "short": "CON",
+     "text": "After making one item equal, takes the difference of the bills as the price of the wrong thing, or does not share it among the extra items"
+    },
+    {
+     "code": "ALG-LINEQ-MODEL-NOBACK",
+     "short": "STEP",
+     "text": "Slips in going back for the second price: stops at the cost of all of them, gives the price of the item that was not asked, or leaves the second item out"
+    },
+    {
+     "code": "ALG-LINEQ-MODEL-IGNOREOTHER",
+     "short": "CON",
+     "text": "Divides a bill by the number of one item, forgetting that the other item is in the bill too"
+    },
+    {
+     "code": "ALG-LINEQ-MODEL-CALC",
+     "short": "CE",
+     "text": "Slip in multiplying or subtracting: adds where it must multiply, or uses one item where there are three"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Siri bought 3 notebooks and 2 pens for ₹80. Laxmi bought 4 notebooks and 3 pens of the same kinds for ₹110. In the model method the number of pens is made the same in both purchases. How?",
+     "hint": "Siri has 2 pens and Laxmi has 3. Which number can both reach?",
+     "opts": [
+      [
+       "Take Siri's purchase 2 times and Laxmi's purchase 3 times",
+       "ALG-LINEQ-MODEL-WRONGMULT"
+      ],
+      [
+       "Change only the pens to 6 and 6; leave the notebooks and the bills as they are",
+       "ALG-LINEQ-MODEL-NOSCALE"
+      ],
+      [
+       "Nothing needs to be done: subtract the two bills as they are",
+       "ALG-LINEQ-MODEL-RAWDIFF"
+      ],
+      [
+       "Take Siri's purchase 3 times and Laxmi's purchase 2 times: 6 pens in each",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Siri bought 3 notebooks and 2 pens for ₹80. What is 3 times this purchase?",
+     "hint": "Everything is taken 3 times: the notebooks, the pens and the money.",
+     "check": "3*3 == 9 and 2*3 == 6 and 80*3 == 240 and 3 + 3 == 6 and 2 + 3 == 5 and 80 + 3 == 83",
+     "opts": [
+      [
+       "9 notebooks and 6 pens for ₹80",
+       "ALG-LINEQ-MODEL-NOSCALE"
+      ],
+      [
+       "9 notebooks and 6 pens for ₹240",
+       null
+      ],
+      [
+       "6 notebooks and 6 pens for ₹240",
+       "ALG-LINEQ-MODEL-WRONGMULT"
+      ],
+      [
+       "6 notebooks and 5 pens for ₹83",
+       "ALG-LINEQ-MODEL-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Siri's 3 notebooks and 2 pens for ₹80, taken 3 times, are 9 notebooks and 6 pens for ₹240. Laxmi's 4 notebooks and 3 pens for ₹110, taken 2 times, are 8 notebooks and 6 pens for ₹220. What does one notebook cost?",
+     "hint": "The pens are equal now. What is the only difference between the two lots?",
+     "check": "240 - 220 == 20 and 9 - 8 == 1 and 110 - 80 == 30 and 220/8 == 27.5 and round(20/6, 2) == 3.33",
+     "opts": [
+      [
+       "₹20",
+       null
+      ],
+      [
+       "₹30",
+       "ALG-LINEQ-MODEL-RAWDIFF"
+      ],
+      [
+       "₹27.50",
+       "ALG-LINEQ-MODEL-IGNOREOTHER"
+      ],
+      [
+       "About ₹3.33",
+       "ALG-LINEQ-MODEL-DIFFALL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A notebook costs ₹20. Siri's 3 notebooks and 2 pens cost ₹80. What does one pen cost?",
+     "hint": "Take away the cost of the 3 notebooks. What is left is for 2 pens.",
+     "check": "(80 - 3*20)/2 == 10 and 80 - 3*20 == 20 and (80 - 20)/2 == 30 and 80/2 == 40",
+     "opts": [
+      [
+       "₹20",
+       "ALG-LINEQ-MODEL-NOBACK"
+      ],
+      [
+       "₹30",
+       "ALG-LINEQ-MODEL-CALC"
+      ],
+      [
+       "₹10",
+       null
+      ],
+      [
+       "₹40",
+       "ALG-LINEQ-MODEL-IGNOREOTHER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "2 pencils and 1 eraser cost ₹13. 2 pencils and 3 erasers of the same kinds cost ₹19. What does one eraser cost?",
+     "hint": "The pencils are already equal. How many more erasers are in the second purchase?",
+     "check": "(19 - 13)/(3 - 1) == 3 and 19 - 13 == 6 and round(19/3, 2) == 6.33 and (13 - 3)/2 == 5 and 2*5 + 3 == 13 and 2*5 + 3*3 == 19",
+     "opts": [
+      [
+       "₹6",
+       "ALG-LINEQ-MODEL-DIFFALL"
+      ],
+      [
+       "₹3",
+       null
+      ],
+      [
+       "About ₹6.33",
+       "ALG-LINEQ-MODEL-IGNOREOTHER"
+      ],
+      [
+       "₹5",
+       "ALG-LINEQ-MODEL-NOBACK"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Siri bought 3 notebooks and 2 pens for ₹80. Laxmi bought 4 notebooks and 3 pens of the same kinds for ₹110. This time the notebooks are made equal: Siri's purchase is taken 4 times and Laxmi's 3 times. What are the two bills now, and what does their difference give?",
+     "hint": "Both lots now have 12 notebooks. Count the pens in each lot.",
+     "check": "80*4 == 320 and 110*3 == 330 and 3*4 == 4*3 and 3*3 - 2*4 == 1 and 330 - 320 == 10 and 3*20 + 2*10 == 80 and 4*20 + 3*10 == 110",
+     "opts": [
+      [
+       "₹320 and ₹330; the difference of ₹10 is the price of one notebook",
+       "ALG-LINEQ-MODEL-DIFFALL"
+      ],
+      [
+       "₹80 and ₹110; the difference of ₹30 is the price of one pen",
+       "ALG-LINEQ-MODEL-NOSCALE"
+      ],
+      [
+       "₹320 and ₹330; the difference of ₹10 is the price of one pen",
+       null
+      ],
+      [
+       "₹240 and ₹220; the difference of ₹20 is the price of one pen",
+       "ALG-LINEQ-MODEL-WRONGMULT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "2 pens and 3 pencils cost ₹31. 3 pens and 4 pencils of the same kinds cost ₹44. Use the model method, making the pens equal. What does one pencil cost?",
+     "hint": "Take the first purchase 3 times and the second 2 times. Both have 6 pens then.",
+     "check": "31*3 - 44*2 == 5 and 3*3 - 4*2 == 1 and 44 - 31 == 13 and 31*3 - 44 == 49 and round(31/3, 2) == 10.33 and 2*8 + 3*5 == 31 and 3*8 + 4*5 == 44",
+     "opts": [
+      [
+       "₹5",
+       null
+      ],
+      [
+       "₹13",
+       "ALG-LINEQ-MODEL-RAWDIFF"
+      ],
+      [
+       "₹49",
+       "ALG-LINEQ-MODEL-NOSCALE"
+      ],
+      [
+       "About ₹10.33",
+       "ALG-LINEQ-MODEL-IGNOREOTHER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "5 pencils and 7 pens cost ₹50. 7 pencils and 5 pens of the same kinds cost ₹46. To make the pencils equal, the first purchase is taken 7 times (35 pencils, 49 pens, ₹350) and the second 5 times (35 pencils, 25 pens, ₹230). What does one pen cost?",
+     "hint": "How many more pens are in the first lot? They cost the difference of the bills.",
+     "check": "(350 - 230)/(49 - 25) == 5 and 350 - 230 == 120 and 50 - 46 == 4 and round(350/49, 2) == 7.14 and 5*3 + 7*5 == 50 and 7*3 + 5*5 == 46",
+     "opts": [
+      [
+       "₹120",
+       "ALG-LINEQ-MODEL-DIFFALL"
+      ],
+      [
+       "₹4",
+       "ALG-LINEQ-MODEL-RAWDIFF"
+      ],
+      [
+       "About ₹7.14",
+       "ALG-LINEQ-MODEL-IGNOREOTHER"
+      ],
+      [
+       "₹5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A student takes Siri's purchase (3 notebooks, 2 pens, ₹80) 3 times and writes '9 notebooks and 6 pens cost ₹80'. He takes Laxmi's purchase (4 notebooks, 3 pens, ₹110) 2 times and writes '8 notebooks and 6 pens cost ₹110'. He finds that the extra notebook costs 80 - 110 = -30 rupees. What went wrong?",
+     "hint": "If you buy three times as much, what happens to the bill?",
+     "check": "80*3 == 240 and 110*2 == 220 and 240 - 220 == 20 and 3*20 + 2*10 == 80 and 4*20 + 3*10 == 110",
+     "opts": [
+      [
+       "Only the order of subtraction: a notebook costs 110 - 80 = ₹30",
+       "ALG-LINEQ-MODEL-RAWDIFF"
+      ],
+      [
+       "He multiplied the things bought but not the bills. The bills are ₹240 and ₹220, so a notebook costs ₹20",
+       null
+      ],
+      [
+       "The multipliers: Siri's purchase should be taken 2 times and Laxmi's 3 times",
+       "ALG-LINEQ-MODEL-WRONGMULT"
+      ],
+      [
+       "The pens are equal, so the difference is the price of the 6 pens, not of a notebook",
+       "ALG-LINEQ-MODEL-DIFFALL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "1 kg of potatoes and 2 kg of tomatoes cost ₹30 on one day. Two days later 2 kg of potatoes and 4 kg of tomatoes cost ₹66. The model method is tried: the first purchase is taken 2 times. What does it show?",
+     "hint": "After doubling, compare what was bought and what was paid.",
+     "check": "2*30 == 60 and 60 != 66 and 66 - 60 == 6 and 66 - 30 == 36 and 66/2 == 33",
+     "opts": [
+      [
+       "The difference of ₹6 is the price of 1 kg of potatoes",
+       "ALG-LINEQ-MODEL-DIFFALL"
+      ],
+      [
+       "The second purchase has 1 kg of potatoes and 2 kg of tomatoes more and costs ₹36 more, so that much costs ₹36",
+       "ALG-LINEQ-MODEL-RAWDIFF"
+      ],
+      [
+       "Both lots are now 2 kg of potatoes and 4 kg of tomatoes, but the bills are ₹60 and ₹66. The same prices cannot give both, so no prices are found",
+       null
+      ],
+      [
+       "Potatoes cost 66 ÷ 2 = ₹33 a kg",
+       "ALG-LINEQ-MODEL-IGNOREOTHER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "4 pens and 3 pencils cost ₹47. 3 pens and 2 pencils of the same kinds cost ₹34. What would 5 pens and 5 pencils cost?",
+     "hint": "Find both prices first: make the pencils (or the pens) equal. A quicker way: what do one pen and one pencil cost together?",
+     "check": "4*8 + 3*5 == 47 and 3*8 + 2*5 == 34 and 5*8 + 5*5 == 65 and 47 - 34 == 13 and 5*13 == 65 and 5*8 == 40 and 47 + 34 == 81 and 47/4*5 == 58.75",
+     "opts": [
+      [
+       "₹40",
+       "ALG-LINEQ-MODEL-NOBACK"
+      ],
+      [
+       "₹81",
+       "ALG-LINEQ-MODEL-RAWDIFF"
+      ],
+      [
+       "₹58.75",
+       "ALG-LINEQ-MODEL-IGNOREOTHER"
+      ],
+      [
+       "₹65",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Siri bought 3 notebooks and 2 pens for ₹80. Laxmi bought 4 notebooks and 3 pens of the same kinds for ₹110. Laxmi has one notebook and one pen more than Siri, and paid ₹30 more. Ravi says: 'So a notebook costs ₹30.' Sita says: 'So a notebook and a pen together cost ₹30. Then 2 notebooks and 2 pens cost ₹60, and Siri's third notebook costs 80 - 60 = ₹20.' Judge.",
+     "hint": "What exactly does the extra ₹30 pay for? Then follow Sita's steps one by one.",
+     "check": "110 - 80 == 30 and 2*30 == 60 and 80 - 60 == 20 and 30 - 20 == 10 and 3*20 + 2*10 == 80 and 4*20 + 3*10 == 110 and round(80/3, 2) == 26.67",
+     "opts": [
+      [
+       "Sita is right: a notebook costs ₹20, and then a pen costs ₹10",
+       null
+      ],
+      [
+       "Ravi is right: a notebook costs ₹30",
+       "ALG-LINEQ-MODEL-RAWDIFF"
+      ],
+      [
+       "Both are wrong: a notebook costs 80 ÷ 3, about ₹26.67",
+       "ALG-LINEQ-MODEL-IGNOREOTHER"
+      ],
+      [
+       "Sita's steps are right, but the ₹20 she is left with is the price of a pen, not of a notebook",
+       "ALG-LINEQ-MODEL-DIFFALL"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.1.2b",
+   "name": "What a linear equation in two variables is: ax + by + c = 0, with a and b not both zero",
+   "seq": 4,
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ-DEF-SQUARE",
+     "short": "CON",
+     "text": "Calls an equation linear when a variable is squared or has a higher power"
+    },
+    {
+     "code": "ALG-LINEQ-DEF-RECIP",
+     "short": "CON",
+     "text": "Calls an equation linear when two variables are multiplied together (xy) or a variable is in a denominator (1/x)"
+    },
+    {
+     "code": "ALG-LINEQ-DEF-LOOKS",
+     "short": "CON",
+     "text": "Judges by the look: refuses a linear equation because terms are on both sides, the coefficients are fractions or roots, or it is not yet written as ax + by + c = 0, without simplifying first"
+    },
+    {
+     "code": "ALG-LINEQ-DEF-VARCOUNT",
+     "short": "CON",
+     "text": "Miscounts the variables: takes an equation in one variable for one in two (or the other way), or thinks letters on both sides cancel"
+    },
+    {
+     "code": "ALG-LINEQ-DEF-ABZERO",
+     "short": "CON",
+     "text": "Gets the condition wrong: thinks none of a, b, c may be zero, when the rule is only that a and b are not both zero"
+    },
+    {
+     "code": "ALG-LINEQ-DEF-SIGN",
+     "short": "SE",
+     "text": "Sign slip when moving a term to the other side, or mixing up the sign of a number with the sign of its square"
+    },
+    {
+     "code": "ALG-LINEQ-DEF-COEFF",
+     "short": "NOT",
+     "text": "Reads a, b and c wrongly: takes the 0 on the right as c, takes a number without moving it, or takes the coefficient of another term"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which is the general form of a linear equation in two variables x and y?",
+     "hint": "Two letters, each to the power 1, and a constant.",
+     "opts": [
+      [
+       "ax + by + c = 0, where a, b, c are real numbers and a and b are not both zero",
+       null
+      ],
+      [
+       "ax² + bx + c = 0, where a is not zero",
+       "ALG-LINEQ-DEF-SQUARE"
+      ],
+      [
+       "ax + by + c = 0, where none of a, b and c may be zero",
+       "ALG-LINEQ-DEF-ABZERO"
+      ],
+      [
+       "ax + b = 0, where a is not zero",
+       "ALG-LINEQ-DEF-VARCOUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is NOT a linear equation?",
+     "hint": "Look for a letter with a power other than 1.",
+     "opts": [
+      [
+       "5 + 4x = y + 3",
+       "ALG-LINEQ-DEF-LOOKS"
+      ],
+      [
+       "x + 2y = y - x",
+       "ALG-LINEQ-DEF-VARCOUNT"
+      ],
+      [
+       "3 - x = y² + 4",
+       null
+      ],
+      [
+       "x + y = 0",
+       "ALG-LINEQ-DEF-ABZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is a linear equation in two variables?",
+     "hint": "It must have two different letters, each to the power 1, and no letter multiplied by a letter.",
+     "opts": [
+      [
+       "2x - 1 = x²",
+       "ALG-LINEQ-DEF-SQUARE"
+      ],
+      [
+       "x² - x + 1 = 0",
+       "ALG-LINEQ-DEF-SQUARE"
+      ],
+      [
+       "xy = 6",
+       "ALG-LINEQ-DEF-RECIP"
+      ],
+      [
+       "2x + 1 = y - 3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "When 3x + 2y = 80 is written as 3x + 2y + c = 0, what is c?",
+     "hint": "Bring the 80 to the left side. What happens to its sign?",
+     "check": "all((3*x + 2*y == 80) == (3*x + 2*y - 80 == 0) for x in range(0, 30) for y in range(0, 45)) and 3*20 + 2*10 - 80 == 0 and 3*20 + 2*10 + 80 != 0",
+     "opts": [
+      [
+       "80",
+       "ALG-LINEQ-DEF-SIGN"
+      ],
+      [
+       "-80",
+       null
+      ],
+      [
+       "0",
+       "ALG-LINEQ-DEF-COEFF"
+      ],
+      [
+       "It cannot be written this way",
+       "ALG-LINEQ-DEF-LOOKS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In ax + by + c = 0 the book adds the condition that a² + b² is not 0. What does this condition say?",
+     "hint": "A square is never negative. When can two squares add up to 0?",
+     "opts": [
+      [
+       "a and b are not both zero",
+       null
+      ],
+      [
+       "Neither a nor b can be zero",
+       "ALG-LINEQ-DEF-ABZERO"
+      ],
+      [
+       "The equation contains x² and y²",
+       "ALG-LINEQ-DEF-SQUARE"
+      ],
+      [
+       "a and b are both positive",
+       "ALG-LINEQ-DEF-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "x + 2y = y - x is written in the form ax + by + c = 0. Which equation is it?",
+     "hint": "Bring y and -x to the left side, changing their signs.",
+     "check": "all((x + 2*y == y - x) == (2*x + y == 0) for x in range(-6, 7) for y in range(-12, 13))",
+     "opts": [
+      [
+       "2x + 3y = 0",
+       "ALG-LINEQ-DEF-SIGN"
+      ],
+      [
+       "0 = 0, because the letters on the two sides cancel",
+       "ALG-LINEQ-DEF-VARCOUNT"
+      ],
+      [
+       "2x + y = 0",
+       null
+      ],
+      [
+       "It cannot be written in that form",
+       "ALG-LINEQ-DEF-LOOKS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which of these becomes a linear equation in ONE variable when it is simplified?",
+     "hint": "Simplify each. In which one does a letter go away, leaving the other with power 1?",
+     "check": "all((2*x + y == y + 6) == (x == 3) for x in range(-6, 7) for y in range(-6, 7))",
+     "opts": [
+      [
+       "2x + y = 6",
+       "ALG-LINEQ-DEF-VARCOUNT"
+      ],
+      [
+       "2x + y = y + 6",
+       null
+      ],
+      [
+       "x² = 9",
+       "ALG-LINEQ-DEF-SQUARE"
+      ],
+      [
+       "x(y + 1) = 5",
+       "ALG-LINEQ-DEF-RECIP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "ax + by + c = 0 is a linear equation in two variables only when a² + b² is not 0. For which values of a and b is it NOT one?",
+     "hint": "Work out a² + b² for each pair.",
+     "check": "0**2 + 0**2 == 0 and 0**2 + 5**2 != 0 and 1**2 + (-1)**2 != 0 and 2 + (1/2)**2 != 0",
+     "opts": [
+      [
+       "a = 0 and b = 5",
+       "ALG-LINEQ-DEF-ABZERO"
+      ],
+      [
+       "a = 1 and b = -1",
+       "ALG-LINEQ-DEF-SIGN"
+      ],
+      [
+       "a = √2 and b = 1/2",
+       "ALG-LINEQ-DEF-LOOKS"
+      ],
+      [
+       "a = 0 and b = 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "5 + 4x = y + 3 is written as 4x + by + c = 0. What are b and c?",
+     "hint": "Bring y and 3 to the left side. Both change sign.",
+     "check": "all((5 + 4*x == y + 3) == (4*x - y + 2 == 0) for x in range(-6, 7) for y in range(-30, 35))",
+     "opts": [
+      [
+       "b = -1 and c = 2",
+       null
+      ],
+      [
+       "b = 1 and c = 2",
+       "ALG-LINEQ-DEF-SIGN"
+      ],
+      [
+       "b = -1 and c = 5",
+       "ALG-LINEQ-DEF-COEFF"
+      ],
+      [
+       "This cannot be done, because x and y are on different sides",
+       "ALG-LINEQ-DEF-LOOKS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Which of these is a linear equation in two variables once it is simplified?",
+     "hint": "Multiply out the brackets before you decide.",
+     "check": "all(((x + 2)*(y - 1) == x*y) == (x - 2*y + 2 == 0) for x in range(-8, 9) for y in range(-8, 9))",
+     "opts": [
+      [
+       "(x + 2)(y - 1) = xy",
+       null
+      ],
+      [
+       "x(x + 1) = y",
+       "ALG-LINEQ-DEF-SQUARE"
+      ],
+      [
+       "2/x + 3/y = 13",
+       "ALG-LINEQ-DEF-RECIP"
+      ],
+      [
+       "None of them: each has a product, a square or a letter in a denominator",
+       "ALG-LINEQ-DEF-LOOKS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For which value of k is (k - 3)x² + 2x + ky = 7 a linear equation in two variables?",
+     "hint": "The x² term must go, and y must stay.",
+     "check": "(3 - 3) == 0 and 3 != 0 and (-3 - 3) != 0 and (0 - 3) != 0",
+     "opts": [
+      [
+       "k = -3",
+       "ALG-LINEQ-DEF-SIGN"
+      ],
+      [
+       "Every value of k",
+       "ALG-LINEQ-DEF-SQUARE"
+      ],
+      [
+       "k = 3",
+       null
+      ],
+      [
+       "k = 0",
+       "ALG-LINEQ-DEF-COEFF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A student looks at P: y = 2x - 5, Q: x/2 + y/3 = 1 and R: y = x² - 5. She says: 'Only P is a linear equation in two variables. Q has fractions, so it is not.' Judge.",
+     "hint": "Multiply Q by 6. The book lets a, b and c be any real numbers.",
+     "check": "all((x/2 + y/3 == 1) == (3*x + 2*y - 6 == 0) for x in range(-6, 7, 2) for y in range(-9, 10, 3)) and all((y == 2*x - 5) == (2*x - y - 5 == 0) for x in range(-5, 6) for y in range(-20, 10))",
+     "opts": [
+      [
+       "She is right: only P is linear",
+       "ALG-LINEQ-DEF-LOOKS"
+      ],
+      [
+       "She is wrong about Q: it is 3x + 2y - 6 = 0. P and Q are linear; R is not",
+       null
+      ],
+      [
+       "She is wrong about Q and R: all three are linear",
+       "ALG-LINEQ-DEF-SQUARE"
+      ],
+      [
+       "P and Q are linear, and so is R, written as -x² + y + 5 = 0 with a = -1",
+       "ALG-LINEQ-DEF-COEFF"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.2a",
+   "name": "Solution of a pair of linear equations: a pair of values that satisfies both equations",
+   "seq": 5,
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ-SOL-ONEEQ",
+     "short": "CON",
+     "text": "Tests the pair of values in only one of the two equations and calls it a solution of the pair"
+    },
+    {
+     "code": "ALG-LINEQ-SOL-ORDER",
+     "short": "NOT",
+     "text": "Puts the values in the wrong places: the x-value for y and the y-value for x"
+    },
+    {
+     "code": "ALG-LINEQ-SOL-SIGN",
+     "short": "SE",
+     "text": "Sign slip when putting in a negative value or a subtracted term, or when moving a term"
+    },
+    {
+     "code": "ALG-LINEQ-SOL-ONEVALUE",
+     "short": "CON",
+     "text": "Does not treat a solution as one pair that goes together: gives a value of x alone, takes x from one equation and y from the other, or calls one right value 'half a solution'"
+    },
+    {
+     "code": "ALG-LINEQ-SOL-NOTZERO",
+     "short": "CON",
+     "text": "Forgets the constant term on the left of an equation written as ... + c = 0: works out ax + by only, or takes the constant with the wrong sign"
+    },
+    {
+     "code": "ALG-LINEQ-SOL-ARITH",
+     "short": "CE",
+     "text": "Slip in working out the value of one side"
+    },
+    {
+     "code": "ALG-LINEQ-SOL-ONLYONE",
+     "short": "CON",
+     "text": "Thinks a pair of linear equations always has exactly one solution"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is a solution of a pair of linear equations in x and y?",
+     "hint": "The word 'pair' is used twice: a pair of values for a pair of equations.",
+     "opts": [
+      [
+       "A pair of values of x and y that satisfies at least one of the equations",
+       "ALG-LINEQ-SOL-ONEEQ"
+      ],
+      [
+       "A value of x that satisfies both equations; y is not part of the solution",
+       "ALG-LINEQ-SOL-ONEVALUE"
+      ],
+      [
+       "A value of x from the first equation together with a value of y from the second",
+       "ALG-LINEQ-SOL-ONEVALUE"
+      ],
+      [
+       "A pair of values of x and y that satisfies both equations",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these is the solution of the pair 2x + y - 5 = 0 and 3x - 2y - 4 = 0?",
+     "hint": "Put each pair into both equations. Both must come to 0.",
+     "check": "2*2 + 1 - 5 == 0 and 3*2 - 2*1 - 4 == 0 and 2*1 + 2 - 5 != 0 and 2*1 + 3 - 5 == 0 and 3*1 - 2*3 - 4 != 0 and 2*(-2) + (-1) == -5 and 3*(-2) - 2*(-1) == -4 and 2*(-2) + (-1) - 5 != 0",
+     "opts": [
+      [
+       "x = 2, y = 1",
+       null
+      ],
+      [
+       "x = 1, y = 2",
+       "ALG-LINEQ-SOL-ORDER"
+      ],
+      [
+       "x = 1, y = 3",
+       "ALG-LINEQ-SOL-ONEEQ"
+      ],
+      [
+       "x = -2, y = -1",
+       "ALG-LINEQ-SOL-NOTZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "x = 3 and y = 1 are put into the left sides of 2x - y = 5 and 3x + 2y = 11. What do the left sides come to, and what does that show?",
+     "hint": "2 × 3 - 1, and 3 × 3 + 2 × 1.",
+     "check": "2*3 - 1 == 5 and 3*3 + 2*1 == 11 and 2*3 + 1 == 7 and 2*1 - 3 == -1 and 3*1 + 2*3 == 9",
+     "opts": [
+      [
+       "7 and 11, so it is not a solution",
+       "ALG-LINEQ-SOL-SIGN"
+      ],
+      [
+       "-1 and 9, so it is not a solution",
+       "ALG-LINEQ-SOL-ORDER"
+      ],
+      [
+       "5 and 11, so x = 3, y = 1 is a solution of the pair",
+       null
+      ],
+      [
+       "5 for the first, and that is enough: it is a solution",
+       "ALG-LINEQ-SOL-ONEEQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "x = 0, y = 40 satisfies 3x + 2y = 80 but does not satisfy 4x + 3y = 110. For the pair of equations, x = 0, y = 40 is",
+     "hint": "A solution of the pair has to pass both tests.",
+     "check": "3*0 + 2*40 == 80 and 4*0 + 3*40 != 110 and 3*40 + 2*0 != 80",
+     "opts": [
+      [
+       "a solution of the pair",
+       "ALG-LINEQ-SOL-ONEEQ"
+      ],
+      [
+       "a solution of the first equation only, not of the pair",
+       null
+      ],
+      [
+       "a solution of the pair once the two values are swapped",
+       "ALG-LINEQ-SOL-ORDER"
+      ],
+      [
+       "half a solution of the pair, because one of the two values is right",
+       "ALG-LINEQ-SOL-ONEVALUE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Is x = 5, y = -2 a solution of the pair 3x + 2y = 11 and 2x + 3y = 4?",
+     "hint": "Take care with the negative value: 2 × (-2) = -4 and 3 × (-2) = -6.",
+     "check": "3*5 + 2*(-2) == 11 and 2*5 + 3*(-2) == 4 and 3*5 + 2*2 == 19 and 3*(-2) + 2*5 == 4",
+     "opts": [
+      [
+       "No: 3(5) + 2(-2) = 19, which is not 11",
+       "ALG-LINEQ-SOL-SIGN"
+      ],
+      [
+       "No: 3(-2) + 2(5) = 4, which is not 11",
+       "ALG-LINEQ-SOL-ORDER"
+      ],
+      [
+       "Yes: 3(5) + 2(-2) = 11, and the second equation need not be tested",
+       "ALG-LINEQ-SOL-ONEEQ"
+      ],
+      [
+       "Yes: 3(5) + 2(-2) = 11 and 2(5) + 3(-2) = 4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which of these is the solution of the pair x - 2y = 0 and 3x + 4y = 20?",
+     "hint": "From the first equation x is twice y. Then test the second.",
+     "check": "4 - 2*2 == 0 and 3*4 + 4*2 == 20 and 2 - 2*4 != 0 and 2 - 2*1 == 0 and 3*2 + 4*1 != 20 and -4 - 2*(-2) == 0 and 3*(-4) + 4*(-2) == -20",
+     "opts": [
+      [
+       "x = 2, y = 4",
+       "ALG-LINEQ-SOL-ORDER"
+      ],
+      [
+       "x = 4, y = 2",
+       null
+      ],
+      [
+       "x = 2, y = 1",
+       "ALG-LINEQ-SOL-ONEEQ"
+      ],
+      [
+       "x = -4, y = -2",
+       "ALG-LINEQ-SOL-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "x = 2, y = 1 is a solution of the pair 2x + y = 5 and 3x - ky = 4. What is k?",
+     "hint": "The pair of values must also fit the second equation: 3(2) - k(1) = 4.",
+     "check": "2*2 + 1 == 5 and 3*2 - 2*1 == 4 and 3*2 - (-2)*1 != 4 and 3*1 - (-0.5)*2 == 4",
+     "opts": [
+      [
+       "k = -2",
+       "ALG-LINEQ-SOL-SIGN"
+      ],
+      [
+       "k = -1/2",
+       "ALG-LINEQ-SOL-ORDER"
+      ],
+      [
+       "k = 2",
+       null
+      ],
+      [
+       "k can be any number, because x = 2, y = 1 already fits the first equation",
+       "ALG-LINEQ-SOL-ONEEQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A student tests x = 4, y = 3 in the pair x - y - 1 = 0 and x - 2y + 2 = 0. He writes '4 - 3 = 1 and 4 - 6 = -2. Neither is 0, so it is not a solution.' What went wrong?",
+     "hint": "Read each left side again, right to its end.",
+     "check": "4 - 3 - 1 == 0 and 4 - 2*3 + 2 == 0 and 3 - 4 - 1 != 0",
+     "opts": [
+      [
+       "He left out the constant terms: 4 - 3 - 1 = 0 and 4 - 6 + 2 = 0, so it is a solution",
+       null
+      ],
+      [
+       "Nothing went wrong: it is not a solution",
+       "ALG-LINEQ-SOL-NOTZERO"
+      ],
+      [
+       "He should have put x = 3 and y = 4",
+       "ALG-LINEQ-SOL-ORDER"
+      ],
+      [
+       "Only the first equation has to come to 0, and it comes to 1",
+       "ALG-LINEQ-SOL-ONEEQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Take each of (0, 16), (10, 6), (16, 0) and (6, 10) as (l, b). How many of them are solutions of the pair l + b - 16 = 0 and l - 2b + 2 = 0?",
+     "hint": "All four fit the first equation. Test each one in the second.",
+     "check": "sum(1 for l, b in [(0, 16), (10, 6), (16, 0), (6, 10)] if l + b - 16 == 0 and l - 2*b + 2 == 0) == 1 and all(l + b - 16 == 0 for l, b in [(0, 16), (10, 6), (16, 0), (6, 10)]) and 10 - 2*6 + 2 == 0",
+     "opts": [
+      [
+       "Four",
+       "ALG-LINEQ-SOL-ONEEQ"
+      ],
+      [
+       "Two",
+       "ALG-LINEQ-SOL-ORDER"
+      ],
+      [
+       "None",
+       "ALG-LINEQ-SOL-NOTZERO"
+      ],
+      [
+       "One",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "x = 2, y = 3 is a solution of the pair ax + by = 13 and bx + ay = 12. Which values of a and b make this true?",
+     "hint": "Put x = 2 and y = 3 into both equations, then test each choice in both.",
+     "check": "2*2 + 3*3 == 13 and 3*2 + 2*3 == 12 and 3*2 + 2*3 != 13 and 5*2 + 1*3 == 13 and 1*2 + 5*3 != 12 and (-2)*2 + (-3)*3 == -13",
+     "opts": [
+      [
+       "a = 3 and b = 2",
+       "ALG-LINEQ-SOL-ORDER"
+      ],
+      [
+       "a = 5 and b = 1",
+       "ALG-LINEQ-SOL-ONEEQ"
+      ],
+      [
+       "a = 2 and b = 3",
+       null
+      ],
+      [
+       "a = -2 and b = -3",
+       "ALG-LINEQ-SOL-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For the pair x + y = 5 and 2x + 2y = 10, Ravi says x = 2, y = 3 is a solution. Sita says x = 4, y = 1 is a solution. Judge.",
+     "hint": "Test each of the two in both equations. Do not decide before testing.",
+     "check": "2 + 3 == 5 and 2*2 + 2*3 == 10 and 4 + 1 == 5 and 2*4 + 2*1 == 10",
+     "opts": [
+      [
+       "Both are right: each pair of values satisfies both equations, so this pair of equations has more than one solution",
+       null
+      ],
+      [
+       "Only one of them can be right, because a pair of equations has exactly one solution",
+       "ALG-LINEQ-SOL-ONLYONE"
+      ],
+      [
+       "Neither is right: 2(2) + 2(3) and 2(4) + 2(1) both come to 12, not 10",
+       "ALG-LINEQ-SOL-ARITH"
+      ],
+      [
+       "Ravi is right, but Sita has the values in the wrong order: it should be x = 1, y = 4",
+       "ALG-LINEQ-SOL-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "x = 2, y = k is a solution of 2x + y - 5 = 0, and the same pair of values is a solution of 3x - 2y - m = 0. What is m?",
+     "hint": "Find k from the first equation. Then put x = 2 and y = k into the second.",
+     "check": "2*2 + 1 - 5 == 0 and 3*2 - 2*1 - 4 == 0 and 2*2 + (-9) == -5 and 3*2 - 2*(-9) == 24 and 2*1.5 + 2 - 5 == 0 and 3*1.5 - 2*2 == 0.5",
+     "opts": [
+      [
+       "m = -4",
+       "ALG-LINEQ-SOL-SIGN"
+      ],
+      [
+       "m = 4",
+       null
+      ],
+      [
+       "m = 24",
+       "ALG-LINEQ-SOL-NOTZERO"
+      ],
+      [
+       "m = 0.5",
+       "ALG-LINEQ-SOL-ORDER"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
