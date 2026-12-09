@@ -33,11 +33,11 @@ The online copy prints no answers for the exercises of this chapter.
 | B | 7 | 4.2.1b | Two lines in a plane: intersecting, parallel or coincident, and how many solutions each gives | 12 questions drafted |
 | B | 8 | 4.2.1c | The words consistent, inconsistent, dependent and independent | 12 questions drafted |
 | B | 9 | 4.2.1d | Finding the solution from the two tables of values (the common point) and checking it | 12 questions drafted |
-| C | 10 | 4.2.3a | Writing both equations in the form ax + by + c = 0 and finding the ratios a1/a2, b1/b2, c1/c2 | to write |
-| C | 11 | 4.2.3b | From the ratios to the lines: intersecting, parallel or coincident | to write |
-| C | 12 | 4.2.3c | From the ratios to consistent or inconsistent and the number of solutions | to write |
-| C | 13 | 4.2.3d | Finding k or p so that a pair has a unique solution, no solution or infinitely many (Try This p. 87) | to write |
-| C | 14 | 4.2.3e | Writing a second equation so that the lines intersect, are parallel or coincide (Exercise 4.1 item 7) | to write |
+| C | 10 | 4.2.3a | Writing both equations in the form ax + by + c = 0 and finding the ratios a1/a2, b1/b2, c1/c2 | 12 questions drafted |
+| C | 11 | 4.2.3b | From the ratios to the lines: intersecting, parallel or coincident | 12 questions drafted |
+| C | 12 | 4.2.3c | From the ratios to consistent or inconsistent and the number of solutions | 12 questions drafted |
+| C | 13 | 4.2.3d | Finding k or p so that a pair has a unique solution, no solution or infinitely many (Try This p. 87) | 12 questions drafted |
+| C | 14 | 4.2.3e | Writing a second equation so that the lines intersect, are parallel or coincide (Exercise 4.1 item 7) | 12 questions drafted |
 | D | 15 | 4.2.3f | Word problems about counts: bees and flowers, benches, quiz, pants and skirts (Example 4, Exercise 4.1 items 3, 4, 9) | to write |
 | D | 16 | 4.2.3g | Word problems about prices and rectangles (Example 5, Exercise 4.1 items 5, 6, 8) | to write |
 | D | 17 | 4.3.1a | Substitution method: writing one variable in terms of the other and putting it into the other equation | to write |
@@ -54,7 +54,7 @@ The online copy prints no answers for the exercises of this chapter.
 | G | 28 | 4.4d | Speed, distance and time: train and car (Example 14, Exercise 4.3 item 2 ii) | to write |
 | G | 29 | 4.4e | Boat going upstream and downstream (Exercise 4.3 item 2 i) | to write |
 
-At 5 Easy + 4 Medium + 3 Hard, 29 topics are 348 questions. Blocks A (60) and B (48) are drafted: 108 questions. Blocks C to G are still to write.
+At 5 Easy + 4 Medium + 3 Hard, 29 topics are 348 questions. Blocks A (60), B (48) and C (60) are drafted: 168 questions. Blocks D to G are still to write.
 No topic of this chapter is blocked for pictures: the book prints the tables of values beside its graphs, so the
 graph questions can be asked from the tables and in words. Drawing a graph itself cannot be tested by these questions.
 
@@ -65,7 +65,7 @@ Notes for the later blocks (from the first reading; re-read the pages before wri
 - p. 84: the table of ratios has three rows (the three opening situations). Row 3 prints "3x+6y=3900=0" online.
 - Examples 1 to 5: (2, 1); coincident; parallel; 4 bees and 3 flowers; length 10 m and breadth 6 m.
 - Do This p. 92 items 4, 5 and 6 are garbled online (fractions and a sign lost). Do not copy them.
-- Exercise 4.1 item 2(c) and 2(e), Exercise 4.3 items 1(i), 1(ii), 1(viii) and most of the Optional Exercise are
+- Exercise 4.1 item 2(c), Exercise 4.3 items 1(i), 1(ii), 1(viii) and most of the Optional Exercise are
   garbled online. Do not copy them; write the same kind of question with other numbers.
 - Example 14: 4 hours 18 minutes is written as 43/10 hours. Example 13 gives 140 days and 280 days.
 - Try This p. 93 has letters as coefficients ((a - b)x + (a + b)y = a² - 2ab - b² and (a + b)(x + y) = a² + b²).
@@ -249,3 +249,97 @@ For a teacher to confirm from the printed book:
 - Medium tests: Do This p. 83 item 1(i), Do This p. 87 item (i), tables with no common entry, the area of the plot.
 - Hard tests: judging a point read roughly, a third line through the crossing point, judging length and breadth given the wrong way round.
 - Named mistakes: ONETABLE, AXISPT, SWAPXY, NOCHECK, MEANING, ARITH, NOCOMMON.
+
+## Block C briefs
+
+Textbook facts used (pp. 83-91 and p. 104): section 4.2.3 takes a1, b1, c1 and a2, b2, c2 as the coefficients of the
+pair a1x + b1y + c1 = 0 and a2x + b2y + c2 = 0 and compares a1/a2, b1/b2 and c1/c2; the table on p. 84 (3x + 2y - 80
+= 0 and 4x + 3y - 110 = 0: 3/4 and 2/3 are different, intersecting, consistent and independent, one solution;
+x + 2y - 30 = 0 and 2x + 4y - 66 = 0: 1/2, 2/4 and 30/66, parallel, inconsistent, no solution; 3x + 6y - 3900 = 0
+and x + 2y - 1300 = 0: 3/1, 6/2 and 3900/1300, coincident, consistent and dependent, infinitely many solutions);
+Example 1 (2x + y - 5 = 0 and 3x - 2y - 4 = 0: 2/3 and 1/(-2) differ, intersecting, consistent, solution (2, 1));
+Example 2 (3x + 4y = 2 and 6x + 8y = 4, first written with 0 on the right: all three ratios 1/2, coincident,
+consistent and dependent); Example 3 (2x - 3y = 5 and 4x - 6y = 15, written with 0 on the right and taken in the
+other order: 2, 2 and 3, parallel, inconsistent); Do This p. 87 (2x + 3y = 1 and 3x - y = 7; x + 2y = 6 and
+2x + 4y = 12; 3x + 2y = 6 and 6x + 4y = 18); Try This p. 87 items 1 to 4; Exercise 4.1 item 1 (a, b, c),
+item 2 (a, b, d, e, f, g, h, i) and item 7; point 5 of "What we have discussed".
+
+For a teacher to confirm from the printed book:
+1. The "not equal to" sign is lost everywhere online (the table on p. 84, Examples 1 and 3, point 5 on p. 104).
+   The three cases are taken from the words beside them (intersecting, parallel, coincident), which are clear.
+2. The table on p. 84 prints the constant ratios without signs (80/110, 30/66, 3900/1300) and row 3 reads
+   "3x+6y=3900=0". The questions write the equations with 0 on the right and keep the signs; the values of the
+   ratios are the same.
+3. Example 1 prints b1/b2 as "1/2" and c1/c2 as "5/4" online; the minus sign of b2 = -2 is lost. By calculation
+   b1/b2 = -1/2 (4.2.3a question 5).
+4. The book prints no answers online for the Do This, the Try This or Exercise 4.1. The answers used here are
+   worked out and recomputed by the checker. Try This: item 1, every p except 2; item 2, k = -3; item 3, k = 6;
+   item 4, p = 6. Exercise 4.1 item 1: (a) intersecting, (b) coincident, (c) parallel. Item 2: (a) consistent,
+   unique; (b) inconsistent; (d) consistent, dependent; (e) consistent, dependent; (f) consistent, dependent;
+   (g) inconsistent; (h) consistent, unique; (i) inconsistent. Do This p. 87: (i) unique, (ii) infinitely many,
+   (iii) none. Please compare with the book's answer page.
+5. Exercise 4.1 item 2(c) has lost a sign between its two terms online ((3/2)x ? (5/3)y = 7 with 9x - 10y = 12).
+   It is not used. Item 2(e) reads online as (4/3)x + 2y = 8 with 2x + 3y = 12 and is used (4.2.3a question 8);
+   it has a fraction, so please check it against the printed page.
+6. Try This item 4 asks for the "positive value of p". The blind solver pointed out that p = -6 does not give
+   infinitely many solutions at all (it gives no solution), so the word "positive" gives part of the answer away.
+   The book's wording is kept in 4.2.3d question 6; question 7 asks the matching "no solution" question (k = -6),
+   which is ours.
+7. Point 5 on p. 104 calls the first case "consistent" only, and the third "dependent and consistent"; the table
+   on p. 84 says "consistent and independent" and "consistent and dependent". The questions use the table's words.
+8. Example 3 takes the equations in the other order (4x - 6y - 15 = 0 first). 4.2.3a question 11 asks whether the
+   order matters (it does not: every ratio is turned upside down).
+9. New questions of the same kind as the book's, all recomputed: the three lines 3x + 2y = 6, 6x + 4y = 18 and
+   9x + 6y = 18; x/2 + y/3 = 1 with 3x + 2y = 12; x + 2y = 3 with 2x + ky = 6 and with 2x + ky = 7; 2x + ky = 1
+   with 3x - 6y = 7; kx + 3y = k - 3 with 12x + ky = k; 2x + 3y = 7 with (a - b)x + (a + b)y = 3a + b - 2
+   (a = 5, b = 1; letters as coefficients are met in the Try This on p. 93); 2x + 3y = 8 with 4x + 6y = d; the
+   lines made for Exercise 4.1 item 7 (4x + 6y - 16 = 0, 4x + 6y - 10 = 0, 3x + 2y - 8 = 0 and others); a line
+   parallel to 2x + 3y - 8 = 0 through the point (1, 1), which the book does not ask.
+10. Exercise 4.1 item 7 has many right answers. Each question of 4.2.3e gives four equations and only one of them
+    fits; a student's own equation cannot be marked by these questions.
+11. A ratio such as 3/1 is written as 3, and ratios with a zero in them do not come up: no question has a
+    coefficient 0 in the second equation.
+12. Many questions use the same few pairs (2x + 3y - 8 = 0; Exercise 4.1 items 1 and 2; the Try This pairs), and
+    one can give away another (4.2.3d questions 2 and 9; 4.2.3d questions 4 and 11; 4.2.3d questions 6 and 7;
+    4.2.3a question 7 with 4.2.3b question 11 and 4.2.3c question 7; 4.2.3e questions 2, 3, 4, 7, 9 and 11).
+    The quiz picker must not serve two of them in one sitting.
+
+### 4.2.3a Writing both equations as ax + by + c = 0 and finding the ratios
+- Core idea: bring both equations to the form ax + by + c = 0, then put each number of the first over the number in the same place of the second.
+- Must know: a constant moved to the left changes sign; both equations must be in the same form; keep every minus sign; an unwritten coefficient is 1; reduce the fractions before comparing; the order of the two equations does not matter as long as it is kept.
+- Easy tests: which ratios, the first row of the table, c1/c2 for potatoes and tomatoes, c1 and c2 in Example 2, b1/b2 in Example 1.
+- Medium tests: Example 3, Exercise 4.1 item 2(d), item 2(e) with a fraction, item 2(g) given in two forms.
+- Hard tests: item 2(h), judging the two orders of Example 3, x/2 + y/3 = 1 with 3x + 2y = 12.
+- Named mistakes: CSIGN, INVERT, NOSIMP, MIXFORM, ONECOEF, NOC.
+
+### 4.2.3b From the ratios to the lines
+- Core idea: a1/a2 different from b1/b2: intersecting; equal but c1/c2 different: parallel; all three equal: coincident.
+- Must know: c1/c2 is looked at only after a1/a2 = b1/b2; a negative ratio is as good as a positive one; the same constant does not make the same line.
+- Easy tests: the three rows of the table, Exercise 4.1 items 1(a) and 1(b).
+- Medium tests: item 1(c), item 2(h), item 2(i), picking the parallel pair.
+- Hard tests: three lines compared, judging "a negative ratio means intersecting", changing one constant of a coincident pair.
+- Named mistakes: PARCOIN, NOCCHECK, ALLDIFF, INTEQ, SIGNR, CONSTONLY.
+
+### 4.2.3c From the ratios to consistent or inconsistent and the number of solutions
+- Core idea: different a1/a2 and b1/b2: consistent, unique solution; equal with c1/c2 different: inconsistent, no solution; all equal: consistent and dependent, infinitely many solutions.
+- Must know: consistent covers "one" and "infinitely many"; both equations in the same form before the constants are compared.
+- Easy tests: the three cases, Exercise 4.1 items 2(a) and 2(f).
+- Medium tests: item 2(b), item 2(d), the Do This on p. 87, a pair given in two forms.
+- Hard tests: picking the consistent pairs out of four, judging "two equal ratios are enough", the values of d that make a pair consistent.
+- Named mistakes: INCUNIQ, PARMANY, DEPINCON, USEC, SIGNC, FORMC.
+
+### 4.2.3d Finding k or p
+- Core idea: write the condition for the case asked (not equal for a unique solution; equal for parallel or coincident) and solve it for the letter; then check the third ratio.
+- Must know: "unique solution" gives every value except one; the sign of a coefficient such as -k; p² = 36 gives two values, and the third ratio or the word "positive" decides between them; some pairs can never be dependent.
+- Easy tests: which condition, Try This items 3, 1 and 2, a pair with infinitely many solutions.
+- Medium tests: Try This item 4, the matching "no solution" question, a pair that fails to have a unique solution, what happens for the other values of k.
+- Hard tests: finding a and b, judging a lost minus sign in Try This item 2, a pair that is dependent for no value of k.
+- Named mistakes: EQNE, KSIGN, CROSS, NOTHIRD, WRONGCASE.
+
+### 4.2.3e Writing a second equation
+- Core idea: multiply every term by one number for the same line; keep the x and y numbers in ratio and change the constant ratio for a parallel line; break the ratio of the x and y numbers for an intersecting line.
+- Must know: changing only the constant gives a parallel line; multiplying by -1 gives the same line; the look of the numbers decides nothing, the ratios do.
+- Easy tests: how to write the same line, a coincident line, a parallel line, an intersecting line, the values of c.
+- Medium tests: a parallel line with a given x number, a pair with exactly one solution, a "parallel" line that is the same line, a pair with no solution.
+- Hard tests: a parallel line through (1, 1), judging three equations written for Exercise 4.1 item 7, the lines for different values of c.
+- Named mistakes: ALLMULT, PARTMULT, CONSTCHG, LOOKDIFF, RATIOERR.
