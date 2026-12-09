@@ -26,7 +26,13 @@ and Social Studies wait for the textbooks from the school.
 | 3 Polynomials | G | 3.4a (reading zeroes from a drawn graph) | blocked: every question needs a picture, and nothing draws pictures yet |
 | 3 Polynomials | C | 3.5a, 3.5b, 3.5c, 3.6a, 3.6b | drafted (60) |
 | 3 Polynomials | D | 3.7a-3.7e | drafted (60) |
-| 4 Pair of Linear Equations in Two Variables | - | topic list not made yet | to do |
+| 4 Pair of Linear Equations in Two Variables | A | 4.1a, 4.1.1a, 4.1.2a, 4.1.2b, 4.2a | drafted (60) |
+| 4 Pair of Linear Equations in Two Variables | B | 4.2.1a-4.2.1d | to do |
+| 4 Pair of Linear Equations in Two Variables | C | 4.2.3a-4.2.3e | to do |
+| 4 Pair of Linear Equations in Two Variables | D | 4.2.3f, 4.2.3g, 4.3.1a, 4.3.1b | to do |
+| 4 Pair of Linear Equations in Two Variables | E | 4.3.2a-4.3.2d | to do |
+| 4 Pair of Linear Equations in Two Variables | F | 4.3.2e, 4.3.2f, 4.4a, 4.4b | to do |
+| 4 Pair of Linear Equations in Two Variables | G | 4.4c-4.4e | to do |
 | 5 Quadratic Equations | - | topic list not made yet | to do |
 | 6 Progressions | - | topic list not made yet | to do |
 | 7 Coordinate Geometry | - | topic list not made yet | to do |
@@ -72,6 +78,7 @@ and Social Studies wait for the textbooks from the school.
 
 ## Run log (newest first; one line per run: date, block, questions, anything a person must look at)
 
+- 2026-12-09: Maths Ch 4 (Pair of Linear Equations in Two Variables) topic list made (29 topics, 7 blocks, none blocked for pictures) and Block A (writing equations from words, guesses that must fit both conditions, the model method, what a linear equation in two variables is, what a solution of a pair is), 60 questions. Blind solve by a separate agent agreed 60 of 60; one question it found to have a second defensible option was fixed. The online copy prints no answers for this chapter's exercises, reads Joseph's guess unclearly and has a Try This option that looks to have lost a sign (not used): see the thirteen points for a teacher under "Block A briefs" in `briefs/class10_mathematics_ch04.md`.
 - 2026-12-09: Maths Ch 3 Block D (division of polynomials: quotient and remainder, the division algorithm, checking a factor, finding all the zeroes, working backwards), 60 questions. Chapter 3 is now drafted except reading zeroes from a drawn graph (252 questions; 3.4a still waits for pictures). Blind solve by a separate agent agreed 60 of 60; one wording it found loose was fixed. The online copy prints the opening cubic of section 3.7 in two ways, loses the root signs in Example 11, Exercise 3.4 item 3 and Optional Exercise item 4, prints no answers for Exercise 3.4, and Optional Exercise item 5 looks to have lost signs (not used): see the twelve points for a teacher under "Block D briefs" in `briefs/class10_mathematics_ch03.md`.
 - 2026-12-09: Maths Ch 3 Block C (zeroes and coefficients of quadratic and cubic polynomials: sum and product, factorising and verifying, forming a polynomial), 60 questions. Blind solve by a separate agent agreed 60 of 60; six wordings it found loose were fixed. The online copy loses the Greek letters, many minus signs and root signs on pp. 65-71, and prints the third zero in Example 7 as 1/3 where it is -1/3; three book items with no real zeroes were left out: see the twelve points for a teacher under "Block C briefs" in `briefs/class10_mathematics_ch03.md`.
 - 2026-12-09: Maths Ch 3 Block B (zero of a linear polynomial, graphs and the number of zeroes of linear, quadratic and cubic polynomials, finding zeroes without a graph), 72 questions. Blind solve by a separate agent agreed 72 of 72; two questions it found to have a second defensible option and three loose wordings were fixed. Every graph in section 3.4 is a picture, so the questions use the printed tables and words; the online copy loses minus signs on pp. 54-56 and prints the zero of 2x + 1 as 1/2: see the twelve points for a teacher under "Block B briefs" in `briefs/class10_mathematics_ch03.md`.
