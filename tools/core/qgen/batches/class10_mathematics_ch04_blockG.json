@@ -1,0 +1,1025 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 4,
+ "chapter_name": "Pair of Linear Equations in Two Variables",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014): section 4.4 Equations reducible to a pair of linear equations in two variables, Example 13 (men and women finishing a work), Example 14 (a journey by train and car) and Exercise 4.3 item 2 (i), (ii) and (iii) (pp. 98-103). The book does not explain upstream and downstream speeds in this chapter; the boat questions state the rule. The online copy prints no answers for Exercise 4.3. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "G - word problems that reduce to linear equations: work done in days, a journey by train and car, a boat upstream and downstream",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "4.4c",
+   "name": "Work done in days by men and women",
+   "seq": 27,
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ-WORK-DIRECT",
+     "short": "CON",
+     "text": "Mixes up workers and days: writes 8x + 12y = 10 as if days added like prices, or uses the count of workers (8 + 12 = 20) where the days are needed"
+    },
+    {
+     "code": "ALG-LINEQ-WORK-RATE",
+     "short": "CON",
+     "text": "Gets the work of one day wrong: x in place of 1/x, x/8 in place of 8/x, 10 in place of 1/10, or the work left over (9/10)"
+    },
+    {
+     "code": "ALG-LINEQ-WORK-NOBACK",
+     "short": "STEP",
+     "text": "Mixes up the new letter and the old one: gives u = 1/140 as the number of days, or writes v = 280 when 280v = 1"
+    },
+    {
+     "code": "ALG-LINEQ-WORK-SWAP",
+     "short": "NOT",
+     "text": "Answers for the wrong person or group: the man's days for the woman's, or the days a whole group takes when one person is asked"
+    },
+    {
+     "code": "ALG-LINEQ-WORK-TOGETHER",
+     "short": "CON",
+     "text": "Thinks the days of people working together add up (or average out): 18 days and 36 days give 54 days, or more workers need more days"
+    },
+    {
+     "code": "ALG-LINEQ-WORK-ARITH",
+     "short": "CE",
+     "text": "Slip in the arithmetic: adds where it should subtract, forgets to multiply the right side, drops the 2 of 2v, or simplifies a fraction wrongly"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "One man alone can finish a work in x days. What part of the work do 8 men do in one day?",
+     "hint": "One man does 1/x of the work in a day. Eight men do eight times as much.",
+     "opts": [
+      [
+       "8x of the work",
+       "ALG-LINEQ-WORK-DIRECT"
+      ],
+      [
+       "8/x of the work",
+       null
+      ],
+      [
+       "x/8 of the work",
+       "ALG-LINEQ-WORK-RATE"
+      ],
+      [
+       "1/(8x) of the work",
+       "ALG-LINEQ-WORK-TOGETHER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "8 men and 12 women together can finish a work in 10 days. What part of the work do they do together in one day?",
+     "hint": "A work that takes 10 equal days: one day is one of the 10 parts.",
+     "check": "10 * 1 == 10 and 8 + 12 == 20 and 10 - 1 == 9",
+     "opts": [
+      [
+       "10 of the work",
+       "ALG-LINEQ-WORK-RATE"
+      ],
+      [
+       "1/20 of the work",
+       "ALG-LINEQ-WORK-DIRECT"
+      ],
+      [
+       "9/10 of the work",
+       "ALG-LINEQ-WORK-RATE"
+      ],
+      [
+       "1/10 of the work",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "One man alone takes x days and one woman alone takes y days to finish a work. 8 men and 12 women together finish it in 10 days. Which equation says this?",
+     "hint": "Add the work done in ONE day: 8 men do 8/x, 12 women do 12/y, and together they do 1/10.",
+     "check": "8*280 + 12*140 == 140*280//10 and 8*140 + 12*280 != 10 and abs(8/140 + 12/280 - 10) > 1 and abs(140/8 + 280/12 - 10) > 1",
+     "opts": [
+      [
+       "8/x + 12/y = 1/10",
+       null
+      ],
+      [
+       "8x + 12y = 10",
+       "ALG-LINEQ-WORK-DIRECT"
+      ],
+      [
+       "8/x + 12/y = 10",
+       "ALG-LINEQ-WORK-RATE"
+      ],
+      [
+       "x/8 + y/12 = 10",
+       "ALG-LINEQ-WORK-TOGETHER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In Example 13, x is the number of days one man alone takes, and u = 1/x. The working gives u = 1/140. How many days does one man alone take?",
+     "hint": "u = 1/x and u = 1/140. So what is x?",
+     "check": "80*280 + 120*140 == 140*280 and 84*280 + 112*140 == 140*280",
+     "opts": [
+      [
+       "1/140 of a day",
+       "ALG-LINEQ-WORK-NOBACK"
+      ],
+      [
+       "14 days",
+       "ALG-LINEQ-WORK-ARITH"
+      ],
+      [
+       "140 days",
+       null
+      ],
+      [
+       "280 days",
+       "ALG-LINEQ-WORK-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In Example 13, one man alone takes 140 days and one woman alone takes 280 days for the same work. Who does more of the work in one day?",
+     "hint": "Write the work each one does in one day: 1/140 and 1/280. Which fraction is bigger?",
+     "opts": [
+      [
+       "The man: he does 1/140 of the work in a day and she does 1/280",
+       null
+      ],
+      [
+       "The woman, because 280 is more than 140",
+       "ALG-LINEQ-WORK-RATE"
+      ],
+      [
+       "The woman, because 1/280 is more than 1/140",
+       "ALG-LINEQ-WORK-ARITH"
+      ],
+      [
+       "The woman: she is the one who takes 140 days",
+       "ALG-LINEQ-WORK-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "6 men and 8 women can finish a work in 14 days. 8 men and 12 women can finish the same work in 10 days. How many days does one man alone take, and how many does one woman alone take?",
+     "hint": "Let them take x and y days. Then 6/x + 8/y = 1/14 and 8/x + 12/y = 1/10. Put u = 1/x and v = 1/y, solve, and go back to x and y.",
+     "check": "8*280 + 12*140 == 140*280//10 and 6*280 + 8*140 == 140*280//14 and 8*140 + 12*280 != 140*280//10 and 8*280 + 12*160 != 160*280//10",
+     "opts": [
+      [
+       "One man 280 days, one woman 140 days",
+       "ALG-LINEQ-WORK-SWAP"
+      ],
+      [
+       "One man 1/140 of a day, one woman 1/280 of a day",
+       "ALG-LINEQ-WORK-NOBACK"
+      ],
+      [
+       "One man 160 days, one woman 280 days",
+       "ALG-LINEQ-WORK-ARITH"
+      ],
+      [
+       "One man 140 days, one woman 280 days",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "2 women and 5 men can together finish an embroidery work in 4 days. 3 women and 6 men can finish it in 3 days. Find the time one woman alone takes and the time one man alone takes.",
+     "hint": "Let a woman take x days and a man y days: 2/x + 5/y = 1/4 and 3/x + 6/y = 1/3. Put u = 1/x and v = 1/y.",
+     "check": "2*36 + 5*18 == 18*36//4 and 3*36 + 6*18 == 18*36//3 and 2*18 + 5*36 != 18*36//4 and 2*36 + 5*12 != 12*36//4",
+     "opts": [
+      [
+       "One woman 36 days, one man 18 days",
+       "ALG-LINEQ-WORK-SWAP"
+      ],
+      [
+       "One woman 18 days, one man 36 days",
+       null
+      ],
+      [
+       "One woman 1/18 of a day, one man 1/36 of a day",
+       "ALG-LINEQ-WORK-NOBACK"
+      ],
+      [
+       "One woman 12 days, one man 36 days",
+       "ALG-LINEQ-WORK-ARITH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In Example 13 the equations are 80u + 120v = 1 and 84u + 112v = 1. To remove u, the first is multiplied by 21 and the second by 20, and the second is subtracted from the first. What is the result?",
+     "hint": "21 × 80 and 20 × 84 are both 1680. Multiply the right sides too: 21 and 20. Then 2520v - 2240v = 21 - 20.",
+     "check": "21*80 == 20*84 and 21*120 - 20*112 == 280 and 21 - 20 == 1 and 21*120 + 20*112 == 4760 and 21 + 20 == 41",
+     "opts": [
+      [
+       "280v = 1, so v = 280",
+       "ALG-LINEQ-WORK-NOBACK"
+      ],
+      [
+       "280v = 0, so v = 0",
+       "ALG-LINEQ-WORK-ARITH"
+      ],
+      [
+       "280v = 1, so v = 1/280",
+       null
+      ],
+      [
+       "4760v = 41, so v = 41/4760",
+       "ALG-LINEQ-WORK-ARITH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "8 men and 12 women finish a work in 10 days, and 6 men and 8 women finish it in 14 days. Sita lets x and y be the days one man and one woman take alone, and writes 8x + 12y = 10 and 6x + 8y = 14. What is wrong?",
+     "hint": "Days do not add like prices. What adds is the work done in one day. Test her first equation with x = 140 and y = 280.",
+     "check": "8*140 + 12*280 != 10 and 8*280 + 12*140 == 140*280//10 and 6*280 + 8*140 == 140*280//14 and abs(8/140 + 12/280 - 10) > 1",
+     "opts": [
+      [
+       "It is the work of one day that adds: 8/x + 12/y = 1/10 and 6/x + 8/y = 1/14",
+       null
+      ],
+      [
+       "Nothing is wrong: these are the two linear equations",
+       "ALG-LINEQ-WORK-DIRECT"
+      ],
+      [
+       "Only the right sides: it should be 8/x + 12/y = 10 and 6/x + 8/y = 14",
+       "ALG-LINEQ-WORK-RATE"
+      ],
+      [
+       "Only the letters: x should be for a woman and y for a man",
+       "ALG-LINEQ-WORK-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In Example 13, one man alone takes 140 days and one woman alone takes 280 days for a work. In how many days will 7 men and 14 women together finish it?",
+     "hint": "Work of one day: 7/140 + 14/280. Add the two fractions. If they do 1/n of the work in a day, they take n days.",
+     "check": "7*280 + 14*140 == 140*280//10 and 7*140 + 14*280 == 4900 and 140//7 + 280//14 == 40",
+     "opts": [
+      [
+       "1/10 of a day",
+       "ALG-LINEQ-WORK-NOBACK"
+      ],
+      [
+       "4900 days",
+       "ALG-LINEQ-WORK-DIRECT"
+      ],
+      [
+       "10 days",
+       null
+      ],
+      [
+       "40 days",
+       "ALG-LINEQ-WORK-TOGETHER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For an embroidery work, one woman alone takes 18 days and one man alone takes 36 days. Ravi says: 'So one woman and one man working together take 18 + 36 = 54 days.' Judge.",
+     "hint": "Two people together finish sooner than either one alone. Add the work of one day: 1/18 + 1/36.",
+     "check": "18 + 36 == 54 and 12*(36 + 18) == 18*36 and (18 + 36)//2 == 27 and 12 < 18",
+     "opts": [
+      [
+       "Right: the days add up, 18 + 36 = 54",
+       "ALG-LINEQ-WORK-TOGETHER"
+      ],
+      [
+       "Wrong: together they take 27 days, the average of 18 and 36",
+       "ALG-LINEQ-WORK-TOGETHER"
+      ],
+      [
+       "Wrong: together they take 1/12 of a day",
+       "ALG-LINEQ-WORK-NOBACK"
+      ],
+      [
+       "Wrong: together they do 1/18 + 1/36 = 1/12 of the work in a day, so they take 12 days",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "8 men and 12 women together finish a work in 10 days. One man alone would take 140 days. How many days would one woman alone take?",
+     "hint": "8/140 + 12/y = 1/10. Find 12/y first: 1/10 - 8/140 = 7/70 - 4/70. Then find y.",
+     "check": "8*280 + 12*140 == 140*280//10 and 7 - 4 == 3 and 12*70 == 3*280 and 3*70 == 210 and 8*300 + 12*140 != 140*300//10",
+     "opts": [
+      [
+       "1/280 of a day",
+       "ALG-LINEQ-WORK-NOBACK"
+      ],
+      [
+       "280 days",
+       null
+      ],
+      [
+       "23 1/3 days",
+       "ALG-LINEQ-WORK-SWAP"
+      ],
+      [
+       "300 days",
+       "ALG-LINEQ-WORK-ARITH"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.4d",
+   "name": "Speed, distance and time: a journey by train and car",
+   "seq": 28,
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ-TRAINCAR-TIME",
+     "short": "CON",
+     "text": "Uses the wrong rule for time: distance × speed or speed ÷ distance in place of distance ÷ speed, or divides each part of the journey by the whole time"
+    },
+    {
+     "code": "ALG-LINEQ-TRAINCAR-REST",
+     "short": "STEP",
+     "text": "Forgets the other part of the journey: does not work out 'the rest by car' again for the second trip, or leaves the car's part out"
+    },
+    {
+     "code": "ALG-LINEQ-TRAINCAR-MIN",
+     "short": "UNIT",
+     "text": "Handles the minutes wrongly: 4 hours 18 minutes written as 4.18 hours, '18 minutes more' taken as the whole time, or 2.5 hours read as 2 hours 50 minutes"
+    },
+    {
+     "code": "ALG-LINEQ-TRAINCAR-NOBACK",
+     "short": "STEP",
+     "text": "Mixes up the new letter and the old one: gives a = 1/100 as the speed, or writes a = 100 when 370a = 37/10"
+    },
+    {
+     "code": "ALG-LINEQ-TRAINCAR-SWAP",
+     "short": "NOT",
+     "text": "Gives the train's value for the car and the car's value for the train"
+    },
+    {
+     "code": "ALG-LINEQ-TRAINCAR-ARITH",
+     "short": "CE",
+     "text": "Slip in the arithmetic: adds where it should subtract, divides by 10 in place of 100, or takes a coefficient for the answer"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A train goes 250 km at 100 km/h. How long does it take?",
+     "hint": "Time = distance ÷ speed. Half an hour is 30 minutes.",
+     "check": "250/100 == 2.5 and 0.5*60 == 30 and 100/250 == 0.4 and 250/10 == 25",
+     "opts": [
+      [
+       "2 hours 50 minutes",
+       "ALG-LINEQ-TRAINCAR-MIN"
+      ],
+      [
+       "2/5 of an hour",
+       "ALG-LINEQ-TRAINCAR-TIME"
+      ],
+      [
+       "2 hours 30 minutes",
+       null
+      ],
+      [
+       "25 hours",
+       "ALG-LINEQ-TRAINCAR-ARITH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A man travels 370 km, partly by train and partly by car. If he goes 250 km by train, how many km does he go by car?",
+     "hint": "The two parts together make 370 km.",
+     "check": "370 - 250 == 120 and 370 + 250 == 620 and 370 - 130 == 240",
+     "opts": [
+      [
+       "120 km",
+       null
+      ],
+      [
+       "370 km",
+       "ALG-LINEQ-TRAINCAR-REST"
+      ],
+      [
+       "620 km",
+       "ALG-LINEQ-TRAINCAR-ARITH"
+      ],
+      [
+       "240 km",
+       "ALG-LINEQ-TRAINCAR-REST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In Example 14 the second journey takes 4 hours 18 minutes. How is this written in hours?",
+     "hint": "18 minutes is 18/60 of an hour, which is 3/10. Add the 4 hours.",
+     "check": "4*10 + 3 == 43 and 18*10 == 3*60 and 20*3 == 60",
+     "opts": [
+      [
+       "4.18 hours",
+       "ALG-LINEQ-TRAINCAR-MIN"
+      ],
+      [
+       "3/10 hour",
+       "ALG-LINEQ-TRAINCAR-MIN"
+      ],
+      [
+       "4 1/3 hours",
+       "ALG-LINEQ-TRAINCAR-ARITH"
+      ],
+      [
+       "43/10 hours",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The speed of a train is x km/h and the speed of a car is y km/h. A man goes 250 km by train and 120 km by car, and takes 4 hours in all. Which equation says this?",
+     "hint": "Time by train + time by car = 4 hours, and time = distance ÷ speed.",
+     "check": "250/100 + 120/80 == 4 and 250*100 + 120*80 != 4 and 100/250 + 80/120 != 4 and 250/100 + 370/80 != 4",
+     "opts": [
+      [
+       "250x + 120y = 4",
+       "ALG-LINEQ-TRAINCAR-TIME"
+      ],
+      [
+       "250/x + 120/y = 4",
+       null
+      ],
+      [
+       "x/250 + y/120 = 4",
+       "ALG-LINEQ-TRAINCAR-TIME"
+      ],
+      [
+       "250/x + 370/y = 4",
+       "ALG-LINEQ-TRAINCAR-REST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In Example 14, x km/h is the speed of the train and y km/h the speed of the car. With a = 1/x and b = 1/y the working gives a = 1/100 and b = 1/80. What are the two speeds?",
+     "hint": "a = 1/x, so x is the number whose reciprocal is 1/100. Keep the train with a and the car with b.",
+     "check": "250/100 + 120/80 == 4 and abs(130/100 + 240/80 - 43/10) < 1e-9 and 250/80 + 120/100 != 4 and 250/10 + 120/8 != 4",
+     "opts": [
+      [
+       "Train 1/100 km/h, car 1/80 km/h",
+       "ALG-LINEQ-TRAINCAR-NOBACK"
+      ],
+      [
+       "Train 80 km/h, car 100 km/h",
+       "ALG-LINEQ-TRAINCAR-SWAP"
+      ],
+      [
+       "Train 10 km/h, car 8 km/h",
+       "ALG-LINEQ-TRAINCAR-ARITH"
+      ],
+      [
+       "Train 100 km/h, car 80 km/h",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A man travels 370 km, partly by train and partly by car. If he covers 250 km by train and the rest by car, it takes him 4 hours. If he covers 130 km by train and the rest by car, it takes 18 minutes more. Find the speed of the train and the speed of the car.",
+     "hint": "250/x + 120/y = 4 and 130/x + 240/y = 43/10. Put a = 1/x and b = 1/y. Multiply the first equation by 4 and subtract.",
+     "check": "250/100 + 120/80 == 4 and abs(130/100 + 240/80 - 43/10) < 1e-9 and 250/80 + 120/100 != 4 and 250/100 + 120/60 != 4",
+     "opts": [
+      [
+       "Train 100 km/h, car 80 km/h",
+       null
+      ],
+      [
+       "Train 80 km/h, car 100 km/h",
+       "ALG-LINEQ-TRAINCAR-SWAP"
+      ],
+      [
+       "Train 1/100 km/h, car 1/80 km/h",
+       "ALG-LINEQ-TRAINCAR-NOBACK"
+      ],
+      [
+       "Train 100 km/h, car 60 km/h",
+       "ALG-LINEQ-TRAINCAR-ARITH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Rahim travels 600 km to his home, partly by train and partly by car. He takes 8 hours if he travels 120 km by train and the rest by car. He takes 20 minutes more if he travels 200 km by train and the rest by car. Find the speed of the train and the speed of the car.",
+     "hint": "The rest is 480 km the first time and 400 km the second time. 8 hours 20 minutes is 25/3 hours. 120/x + 480/y = 8 and 200/x + 400/y = 25/3.",
+     "check": "120/60 + 480/80 == 8 and abs(200/60 + 400/80 - (8 + 20/60)) < 1e-9 and 120/80 + 480/60 != 8 and 120/8 == 15 and 480/8 == 60 and 120/15 + 480/60 != 8",
+     "opts": [
+      [
+       "Train 80 km/h, car 60 km/h",
+       "ALG-LINEQ-TRAINCAR-SWAP"
+      ],
+      [
+       "Train 1/60 km/h, car 1/80 km/h",
+       "ALG-LINEQ-TRAINCAR-NOBACK"
+      ],
+      [
+       "Train 60 km/h, car 80 km/h",
+       null
+      ],
+      [
+       "Train 15 km/h, car 60 km/h",
+       "ALG-LINEQ-TRAINCAR-TIME"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In Example 14 the equations are 125a + 60b = 2 and 130a + 240b = 43/10. The first is multiplied by 4 and the second is subtracted from it. What is a?",
+     "hint": "500a + 240b = 8. Subtracting leaves 370a = 8 - 43/10 = 37/10.",
+     "check": "4*125 - 130 == 370 and 4*60 == 240 and 80 - 43 == 37 and 37*100 == 370*10 and 80 + 43 == 123",
+     "opts": [
+      [
+       "a = 100",
+       "ALG-LINEQ-TRAINCAR-NOBACK"
+      ],
+      [
+       "a = 1/100",
+       null
+      ],
+      [
+       "a = 1/10",
+       "ALG-LINEQ-TRAINCAR-ARITH"
+      ],
+      [
+       "a = 123/3700",
+       "ALG-LINEQ-TRAINCAR-ARITH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In Example 14 the man travels 370 km. On the second trip he goes 130 km by train and the rest by car, and takes 18 minutes more than 4 hours. Kiran writes 130/x + 120/y = 4.18. What is wrong?",
+     "hint": "Work out the rest again: 370 - 130. And 18 minutes is 18/60 of an hour.",
+     "check": "370 - 130 == 240 and 4*10 + 3 == 43 and 18*10 == 3*60 and abs(130/100 + 240/80 - 43/10) < 1e-9 and abs(130/100 + 120/80 - 4.18) > 0.5",
+     "opts": [
+      [
+       "Only the time: it should be 43/10. The car's 120 km is right",
+       "ALG-LINEQ-TRAINCAR-REST"
+      ],
+      [
+       "Two things: the car goes 370 - 130 = 240 km, and 4 hours 18 minutes is 43/10 hours",
+       null
+      ],
+      [
+       "Only the car's distance: it should be 240 km. 4.18 hours is right",
+       "ALG-LINEQ-TRAINCAR-MIN"
+      ],
+      [
+       "The whole form: it should be 130x + 240y = 43/10",
+       "ALG-LINEQ-TRAINCAR-TIME"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In Example 14 the train goes at 100 km/h and the car at 80 km/h. The man travels the 370 km again, partly by train and the rest by car, and takes exactly 4 hours 9 minutes. How many km did he go by train?",
+     "hint": "Let the train part be t km. Then t/100 + (370 - t)/80 = 4 hours 9 minutes. Write 9 minutes as 9/60 of an hour.",
+     "check": "abs(190/100 + (370 - 190)/80 - (4 + 9/60)) < 1e-9 and 370 - 190 == 180 and abs(214/100 + (370 - 214)/80 - 4.09) < 1e-9 and abs(100*(4 + 9/60) - 415) < 1e-9",
+     "opts": [
+      [
+       "180 km",
+       "ALG-LINEQ-TRAINCAR-SWAP"
+      ],
+      [
+       "214 km",
+       "ALG-LINEQ-TRAINCAR-MIN"
+      ],
+      [
+       "415 km",
+       "ALG-LINEQ-TRAINCAR-TIME"
+      ],
+      [
+       "190 km",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "In Example 14, the trip with 130 km by train takes 18 minutes more than the trip with 250 km by train. The whole journey is 370 km both times. Before solving, Latha says: 'So the train must be faster than the car.' Judge.",
+     "hint": "From the first trip to the second, 120 km moves from the train to the car. Did that make the journey longer or shorter?",
+     "check": "250 - 130 == 120 and 240 - 120 == 120 and abs(120/80 - 120/100 - 18/60) < 1e-9 and 100 > 80 and 100 - 80 != 18",
+     "opts": [
+      [
+       "Right: moving 120 km from the train to the car added 18 minutes, so the car is slower. Solving gives train 100 km/h and car 80 km/h",
+       null
+      ],
+      [
+       "Wrong: the trip with less train takes longer, so the train is the slower one",
+       "ALG-LINEQ-TRAINCAR-SWAP"
+      ],
+      [
+       "Wrong: the car goes the same distance on both trips, so nothing can be said",
+       "ALG-LINEQ-TRAINCAR-REST"
+      ],
+      [
+       "Right, and it shows more: the train is faster by exactly 18 km/h",
+       "ALG-LINEQ-TRAINCAR-MIN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Rahim's car goes at 80 km/h. One day he travels 600 km to his home, 120 km by train and the rest by car, but the train runs late and the journey takes 9 hours. What was the speed of the train that day?",
+     "hint": "The car part is 480 km and takes 480/80 hours. The time left is for the 120 km by train.",
+     "check": "600 - 120 == 480 and 480/80 == 6 and 120/40 + 480/80 == 9 and 120*3 == 360 and 3*120 == 9*40",
+     "opts": [
+      [
+       "1/40 km/h",
+       "ALG-LINEQ-TRAINCAR-NOBACK"
+      ],
+      [
+       "360 km/h",
+       "ALG-LINEQ-TRAINCAR-TIME"
+      ],
+      [
+       "40 km/h",
+       null
+      ],
+      [
+       "13 1/3 km/h",
+       "ALG-LINEQ-TRAINCAR-REST"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.4e",
+   "name": "A boat going upstream and downstream",
+   "seq": 29,
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ-BOAT-UPDOWN",
+     "short": "CON",
+     "text": "Mixes up the two directions: adds the speed of the stream going upstream and subtracts it going downstream"
+    },
+    {
+     "code": "ALG-LINEQ-BOAT-STILL",
+     "short": "CON",
+     "text": "Ignores what the stream does: uses the still-water speed for both directions, keeps the two speeds apart (30/x + 44/y), or takes the two directions to need the same time"
+    },
+    {
+     "code": "ALG-LINEQ-BOAT-TIME",
+     "short": "CON",
+     "text": "Uses distance × speed for the time in place of distance ÷ speed"
+    },
+    {
+     "code": "ALG-LINEQ-BOAT-STOP",
+     "short": "STEP",
+     "text": "Stops at the wrong stage: gives u and v, or the upstream and downstream speeds (5 and 11), as the speeds of the boat and the stream, or writes u = 5 when x - y = 5"
+    },
+    {
+     "code": "ALG-LINEQ-BOAT-SWAP",
+     "short": "NOT",
+     "text": "Gives the stream's speed for the boat and the boat's speed for the stream"
+    },
+    {
+     "code": "ALG-LINEQ-BOAT-ARITH",
+     "short": "CE",
+     "text": "Slip in the last step: from x - y = 5 and x + y = 11 gets x = 16 or y = 6 by forgetting to halve, or multiplies the two speeds"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A boat goes at x km/h in still water. The stream flows at y km/h. What is the speed of the boat when it goes upstream (against the stream)?",
+     "hint": "Going against the stream, the water pushes the boat back.",
+     "opts": [
+      [
+       "(x - y) km/h",
+       null
+      ],
+      [
+       "(x + y) km/h",
+       "ALG-LINEQ-BOAT-UPDOWN"
+      ],
+      [
+       "x km/h",
+       "ALG-LINEQ-BOAT-STILL"
+      ],
+      [
+       "(y - x) km/h",
+       "ALG-LINEQ-BOAT-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A boat goes at 8 km/h in still water and the stream flows at 3 km/h. What is the speed of the boat when it goes downstream (with the stream)?",
+     "hint": "Going with the stream, the water carries the boat along: the speeds add.",
+     "check": "8 + 3 == 11 and 8 - 3 == 5 and 8*3 == 24",
+     "opts": [
+      [
+       "5 km/h",
+       "ALG-LINEQ-BOAT-UPDOWN"
+      ],
+      [
+       "8 km/h",
+       "ALG-LINEQ-BOAT-STILL"
+      ],
+      [
+       "11 km/h",
+       null
+      ],
+      [
+       "24 km/h",
+       "ALG-LINEQ-BOAT-ARITH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A boat goes at 8 km/h in still water and the stream flows at 3 km/h. How long does the boat take to go 30 km upstream?",
+     "hint": "Upstream speed = 8 - 3. Time = distance ÷ speed.",
+     "check": "30/(8 - 3) == 6 and 30*11 == (2*11 + 8)*11 and 30/8 == 3.75 and 30*(8 - 3) == 150",
+     "opts": [
+      [
+       "2 8/11 hours",
+       "ALG-LINEQ-BOAT-UPDOWN"
+      ],
+      [
+       "6 hours",
+       null
+      ],
+      [
+       "3 3/4 hours",
+       "ALG-LINEQ-BOAT-STILL"
+      ],
+      [
+       "150 hours",
+       "ALG-LINEQ-BOAT-TIME"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A boat goes at x km/h in still water and the stream flows at y km/h. The boat goes 30 km upstream and 44 km downstream in 10 hours. Which equation says this?",
+     "hint": "Time upstream + time downstream = 10. Upstream the speed is x - y, downstream it is x + y.",
+     "check": "30/(8 - 3) + 44/(8 + 3) == 10 and 30/(8 + 3) + 44/(8 - 3) != 10 and 30/8 + 44/3 != 10 and 30*(8 - 3) + 44*(8 + 3) != 10",
+     "opts": [
+      [
+       "30/(x + y) + 44/(x - y) = 10",
+       "ALG-LINEQ-BOAT-UPDOWN"
+      ],
+      [
+       "30/x + 44/y = 10",
+       "ALG-LINEQ-BOAT-STILL"
+      ],
+      [
+       "30(x - y) + 44(x + y) = 10",
+       "ALG-LINEQ-BOAT-TIME"
+      ],
+      [
+       "30/(x - y) + 44/(x + y) = 10",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For a boat, the working gives x - y = 5 and x + y = 11, where x km/h is the speed of the boat in still water and y km/h is the speed of the stream. Find x and y.",
+     "hint": "Add the two equations to get 2x. Subtract them to get 2y.",
+     "check": "8 - 3 == 5 and 8 + 3 == 11 and (5 + 11)//2 == 8 and (11 - 5)//2 == 3",
+     "opts": [
+      [
+       "x = 3 and y = 8",
+       "ALG-LINEQ-BOAT-SWAP"
+      ],
+      [
+       "x = 16 and y = 6",
+       "ALG-LINEQ-BOAT-ARITH"
+      ],
+      [
+       "x = 8 and y = 3",
+       null
+      ],
+      [
+       "x = 5 and y = 11",
+       "ALG-LINEQ-BOAT-STOP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A boat goes 30 km upstream and 44 km downstream in 10 hours. In 13 hours it can go 40 km upstream and 55 km downstream. Find the speed of the boat in still water and the speed of the stream.",
+     "hint": "30/(x - y) + 44/(x + y) = 10 and 40/(x - y) + 55/(x + y) = 13. Put u = 1/(x - y) and v = 1/(x + y); find u and v, then x - y and x + y, then x and y.",
+     "check": "30/(8 - 3) + 44/(8 + 3) == 10 and 40/(8 - 3) + 55/(8 + 3) == 13 and 30/(3 - 8) + 44/(3 + 8) != 10 and 30/(11 - 5) + 44/(11 + 5) != 10 and 30/(16 - 6) + 44/(16 + 6) != 10",
+     "opts": [
+      [
+       "Boat 3 km/h, stream 8 km/h",
+       "ALG-LINEQ-BOAT-SWAP"
+      ],
+      [
+       "Boat 8 km/h, stream 3 km/h",
+       null
+      ],
+      [
+       "Boat 11 km/h, stream 5 km/h",
+       "ALG-LINEQ-BOAT-STOP"
+      ],
+      [
+       "Boat 16 km/h, stream 6 km/h",
+       "ALG-LINEQ-BOAT-ARITH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "For a boat: 30/(x - y) + 44/(x + y) = 10 and 40/(x - y) + 55/(x + y) = 13. We put u = 1/(x - y) and v = 1/(x + y). What are u and v?",
+     "hint": "30u + 44v = 10 and 40u + 55v = 13. Multiply the first by 4 and the second by 3, then subtract.",
+     "check": "30*11 + 44*5 == 10*55 and 40*11 + 55*5 == 13*55 and 30*5 + 44*11 != 10*55 and 4*30 == 3*40 and 4*44 - 3*55 == 11 and 4*10 - 3*13 == 1",
+     "opts": [
+      [
+       "u = 5 and v = 11",
+       "ALG-LINEQ-BOAT-STOP"
+      ],
+      [
+       "u = 1/11 and v = 1/5",
+       "ALG-LINEQ-BOAT-UPDOWN"
+      ],
+      [
+       "u = 1/8 and v = 1/3",
+       "ALG-LINEQ-BOAT-STOP"
+      ],
+      [
+       "u = 1/5 and v = 1/11",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A boat takes 6 hours to go 30 km upstream and 4 hours to go 44 km downstream. Find the speed of the stream.",
+     "hint": "Find the two speeds: 30 ÷ 6 and 44 ÷ 4. Then x - y = 5 and x + y = 11.",
+     "check": "30/6 == 5 and 44/4 == 11 and (11 - 5)/2 == 3 and (11 + 5)/2 == 8 and 11 - 5 == 6",
+     "opts": [
+      [
+       "3 km/h",
+       null
+      ],
+      [
+       "8 km/h",
+       "ALG-LINEQ-BOAT-SWAP"
+      ],
+      [
+       "6 km/h",
+       "ALG-LINEQ-BOAT-ARITH"
+      ],
+      [
+       "5 km/h",
+       "ALG-LINEQ-BOAT-STOP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A boat goes 30 km upstream and 44 km downstream in 10 hours. Hari says: 'The stream slows the boat one way and helps it the other way, so it cancels out', and writes 74/x = 10, where x km/h is the speed of the boat in still water. The real speeds are: boat 8 km/h, stream 3 km/h. Judge his equation.",
+     "hint": "Put x = 8 in 74/x. Then work out the real time: 30 km at 5 km/h and 44 km at 11 km/h.",
+     "check": "30 + 44 == 74 and 74/8 == 9.25 and 30/(8 - 3) + 44/(8 + 3) == 10 and 30/(8 + 3) + 44/(8 - 3) != 10 and 74*8 != 10",
+     "opts": [
+      [
+       "Right: the stream cancels out, so 74/x = 10",
+       "ALG-LINEQ-BOAT-STILL"
+      ],
+      [
+       "Wrong: it should be 74x = 10",
+       "ALG-LINEQ-BOAT-TIME"
+      ],
+      [
+       "Wrong: it should be 30/(x + y) + 44/(x - y) = 10",
+       "ALG-LINEQ-BOAT-UPDOWN"
+      ],
+      [
+       "Wrong: 74/8 is 9 1/4 hours, not 10. Each part has its own speed: 30/(x - y) + 44/(x + y) = 10",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A boat goes at 8 km/h in still water and the stream flows at 3 km/h. The boat goes some distance upstream and comes back the same distance downstream. The whole trip takes 16 hours. How far upstream did it go?",
+     "hint": "Let the distance be d km. Time up is d/5 and time down is d/11. Together they make 16 hours.",
+     "check": "55/(8 - 3) + 55/(8 + 3) == 16 and 2*64/8 == 16 and (8 - 3)*(16//2) == 40 and 1*(8 - 3) + 1*(8 + 3) == 16",
+     "opts": [
+      [
+       "64 km",
+       "ALG-LINEQ-BOAT-STILL"
+      ],
+      [
+       "55 km",
+       null
+      ],
+      [
+       "40 km",
+       "ALG-LINEQ-BOAT-STILL"
+      ],
+      [
+       "1 km",
+       "ALG-LINEQ-BOAT-TIME"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A boat goes 30 km upstream and 44 km downstream in 10 hours, and 40 km upstream and 55 km downstream in 13 hours. Meena writes 30/(x + y) + 44/(x - y) = 10 and 40/(x + y) + 55/(x - y) = 13, where x km/h is the speed of the boat in still water and y km/h the speed of the stream. She solves them correctly and gets x = 8 and y = -3. What does her answer show?",
+     "hint": "The stream cannot flow at a negative speed here. Look at which speed she used for upstream.",
+     "check": "30/(8 + (-3)) + 44/(8 - (-3)) == 10 and 40/(8 + (-3)) + 55/(8 - (-3)) == 13 and 30/(8 - 3) + 44/(8 + 3) == 10 and 40/(8 - 3) + 55/(8 + 3) == 13",
+     "opts": [
+      [
+       "Her answer is right: the stream flows at -3 km/h",
+       "ALG-LINEQ-BOAT-UPDOWN"
+      ],
+      [
+       "The values are the wrong way round: the boat goes at 3 km/h and the stream at 8 km/h",
+       "ALG-LINEQ-BOAT-SWAP"
+      ],
+      [
+       "She exchanged the two directions: upstream is x - y and downstream is x + y. The boat goes at 8 km/h and the stream at 3 km/h",
+       null
+      ],
+      [
+       "Her equations are right; she should have stopped at x + y = 5 and x - y = 11",
+       "ALG-LINEQ-BOAT-STOP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A boat goes at 8 km/h in still water. On a river it goes 24 km downstream in 2 hours. How long will it take to come back the same 24 km upstream?",
+     "hint": "Downstream speed = 24 ÷ 2. Take away the boat's own 8 km/h to get the stream. Then find the upstream speed.",
+     "check": "24/2 == 12 and 12 - 8 == 4 and 8 - 4 == 4 and 24/(8 - 4) == 6 and 24/(12 + 4) == 1.5 and 24*4 == 96",
+     "opts": [
+      [
+       "6 hours",
+       null
+      ],
+      [
+       "2 hours",
+       "ALG-LINEQ-BOAT-STILL"
+      ],
+      [
+       "1 1/2 hours",
+       "ALG-LINEQ-BOAT-UPDOWN"
+      ],
+      [
+       "96 hours",
+       "ALG-LINEQ-BOAT-TIME"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
