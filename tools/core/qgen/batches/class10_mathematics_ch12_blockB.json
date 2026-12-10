@@ -1,0 +1,1012 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 12,
+ "chapter_name": "Applications of Trigonometry",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 12.2 Example 5 (p. 302), Exercise 12.1 items 2, 3, 5 to 10 (pp. 302-303) and Optional Exercise item 5 (p. 308). The online copy prints no answers for Exercise 12.1 or the Optional Exercise (the answers used are worked out here). The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "B - one triangle with an angle of depression, lengths along a slope, two steps in one figure",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "12.2d",
+   "seq": 5,
+   "name": "One right triangle with an angle of depression: the line of sight, the distance along the ground or the height (Example 5; Exercise 12.1 item 6)",
+   "mistakes": [
+    {
+     "code": "HTD-DEP-ALT",
+     "short": "CON",
+     "text": "Puts the angle of depression at the top, inside the triangle, so uses 90 degrees minus it at the point on the ground (the angle at the ground point equals the angle of depression)"
+    },
+    {
+     "code": "HTD-DEP-TAN",
+     "short": "CON",
+     "text": "Uses tan when the line of sight (the distance from the observer) is known or wanted, so gets the distance along the ground instead"
+    },
+    {
+     "code": "HTD-DEP-SINCOS",
+     "short": "CON",
+     "text": "Uses sin or cos when only the height and the distance along the ground are involved (so finds the line of sight), or picks the wrong one of sin and cos"
+    },
+    {
+     "code": "HTD-DEP-INV",
+     "short": "STEP",
+     "text": "Solves a sin or cos equation upside down: from sin 60 degrees = 6/L writes L = 6 x sin 60 degrees"
+    },
+    {
+     "code": "HTD-DEP-TABLE",
+     "short": "SE",
+     "text": "Uses a wrong value from Table 11.1, such as sin 45 degrees = 1/2, tan 45 degrees = square root of 3, tan 60 degrees = 1 or tan 30 degrees = 1"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 5: a helicopter is 500 m above the ground, and Rajender in it sees a person on the ground at an angle of depression of 45 degrees. How far is the person from Rajender?",
+     "hint": "The angle at the person is 45 degrees; 500 m is opposite it and the distance wanted is the hypotenuse: sin 45 degrees = 500/x.",
+     "check": "isclose(500/(1/sqrt(2)), 500*sqrt(2)) and isclose(500/1, 500) and isclose(500*(1/sqrt(2)), 250*sqrt(2)) and isclose(500/0.5, 1000)",
+     "opts": [
+      [
+       "500 m",
+       "HTD-DEP-TAN"
+      ],
+      [
+       "250 x (square root of 2) m",
+       "HTD-DEP-INV"
+      ],
+      [
+       "1000 m",
+       "HTD-DEP-TABLE"
+      ],
+      [
+       "500 x (square root of 2) m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The same helicopter (500 m up, person seen at an angle of depression of 45 degrees). How far is the person from the point on the ground straight below the helicopter?",
+     "hint": "Now the height and the distance along the ground are used: tan 45 degrees = 500/d.",
+     "check": "isclose(500/1, 500) and isclose(500/(1/sqrt(2)), 500*sqrt(2)) and isclose(500/sqrt(3), 500/sqrt(3)) and isclose(500/(1/sqrt(3)), 500*sqrt(3))",
+     "opts": [
+      [
+       "500 m",
+       null
+      ],
+      [
+       "500 x (square root of 2) m",
+       "HTD-DEP-SINCOS"
+      ],
+      [
+       "500/(square root of 3) m",
+       "HTD-DEP-TABLE"
+      ],
+      [
+       "500 x (square root of 3) m",
+       "HTD-DEP-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 12.1 item 6: an arrow is shot from the top of a 6 m building to a target on the ground; the angle of depression of the target is 60 degrees. How far does the arrow travel (in a straight line)?",
+     "hint": "The angle at the target is 60 degrees and the arrow's path is the hypotenuse: sin 60 degrees = 6/L.",
+     "check": "isclose(6/(sqrt(3)/2), 4*sqrt(3)) and isclose(6/0.5, 12) and isclose(6/sqrt(3), 2*sqrt(3)) and isclose(6*sqrt(3)/2, 3*sqrt(3))",
+     "opts": [
+      [
+       "12 m",
+       "HTD-DEP-ALT"
+      ],
+      [
+       "4 x (square root of 3) m",
+       null
+      ],
+      [
+       "2 x (square root of 3) m",
+       "HTD-DEP-TAN"
+      ],
+      [
+       "3 x (square root of 3) m",
+       "HTD-DEP-INV"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "From the top of a cliff 40 m high, a boat is seen at an angle of depression of 30 degrees. How far is the boat from the foot of the cliff?",
+     "hint": "The angle at the boat is 30 degrees: tan 30 degrees = 40/d.",
+     "check": "isclose(40/(1/sqrt(3)), 40*sqrt(3)) and isclose(40/sqrt(3), 40/sqrt(3)*1) and isclose(40/0.5, 80) and isclose(40/1, 40)",
+     "opts": [
+      [
+       "40 x (square root of 3) m",
+       null
+      ],
+      [
+       "40/(square root of 3) m",
+       "HTD-DEP-ALT"
+      ],
+      [
+       "80 m",
+       "HTD-DEP-SINCOS"
+      ],
+      [
+       "40 m",
+       "HTD-DEP-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "From the top of a lighthouse 50 m high, a boat is seen at an angle of depression of 45 degrees. How long is the line of sight from the top of the lighthouse to the boat?",
+     "hint": "sin 45 degrees = 50 / (line of sight).",
+     "check": "isclose(50/(1/sqrt(2)), 50*sqrt(2)) and isclose(50*(1/sqrt(2)), 25*sqrt(2)) and isclose(50/0.5, 100)",
+     "opts": [
+      [
+       "50 m",
+       "HTD-DEP-TAN"
+      ],
+      [
+       "25 x (square root of 2) m",
+       "HTD-DEP-INV"
+      ],
+      [
+       "100 m",
+       "HTD-DEP-TABLE"
+      ],
+      [
+       "50 x (square root of 2) m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Rajender's helicopter is 500 m above the ground. He now sees another person at an angle of depression of 30 degrees. How far is this person from Rajender?",
+     "hint": "The angle at the person is 30 degrees: sin 30 degrees = 500/x.",
+     "check": "isclose(500/0.5, 1000) and isclose(500/(sqrt(3)/2), 1000/sqrt(3)) and isclose(500*0.5, 250) and isclose(500/(1/sqrt(3)), 500*sqrt(3))",
+     "opts": [
+      [
+       "1000/(square root of 3) m",
+       "HTD-DEP-ALT"
+      ],
+      [
+       "250 m",
+       "HTD-DEP-INV"
+      ],
+      [
+       "500 x (square root of 3) m",
+       "HTD-DEP-TAN"
+      ],
+      [
+       "1000 m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "From the top of a building 10 x (square root of 3) m high, a car on the road is seen at an angle of depression of 60 degrees. How far is the car from the foot of the building?",
+     "hint": "tan 60 degrees = 10 x (square root of 3) / d.",
+     "check": "isclose(10*sqrt(3)/sqrt(3), 10) and isclose(10*sqrt(3)/(1/sqrt(3)), 30) and isclose(10*sqrt(3)/(sqrt(3)/2), 20) and isclose(10*sqrt(3)/1, 10*sqrt(3))",
+     "opts": [
+      [
+       "30 m",
+       "HTD-DEP-ALT"
+      ],
+      [
+       "20 m",
+       "HTD-DEP-SINCOS"
+      ],
+      [
+       "10 m",
+       null
+      ],
+      [
+       "10 x (square root of 3) m",
+       "HTD-DEP-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "From the top of a tower, a point P on the ground 30 m from the foot of the tower is seen at an angle of depression of 30 degrees. How tall is the tower?",
+     "hint": "The angle at P is 30 degrees: tan 30 degrees = h/30.",
+     "check": "isclose(30/sqrt(3), 10*sqrt(3)) and isclose(30*sqrt(3), 30/(1/sqrt(3))) and isclose(30*0.5, 15) and isclose(30*1, 30)",
+     "opts": [
+      [
+       "10 x (square root of 3) m",
+       null
+      ],
+      [
+       "30 x (square root of 3) m",
+       "HTD-DEP-ALT"
+      ],
+      [
+       "15 m",
+       "HTD-DEP-SINCOS"
+      ],
+      [
+       "30 m",
+       "HTD-DEP-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A man on the top of a 20 m building sees a car on the road. His line of sight to the car is 40 m long. What is the angle of depression?",
+     "hint": "At the car, 20 m is opposite the angle and 40 m is the hypotenuse.",
+     "check": "isclose(20/40, 0.5) and 90 - 30 == 60",
+     "opts": [
+      [
+       "sin theta = 1/2, but the angle of depression is the angle at the top, so it is 60 degrees",
+       "HTD-DEP-ALT"
+      ],
+      [
+       "sin theta = 1/2, so theta = 30 degrees",
+       null
+      ],
+      [
+       "cos theta = 1/2, so theta = 60 degrees",
+       "HTD-DEP-SINCOS"
+      ],
+      [
+       "sin theta = 1/2, so theta = 45 degrees",
+       "HTD-DEP-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Working back from Example 5: from a helicopter, a person on the ground is seen at an angle of depression of 45 degrees, and the person is 300 x (square root of 2) m from the helicopter. How high is the helicopter?",
+     "hint": "sin 45 degrees = h / (300 x square root of 2), so h = 300 x (square root of 2) x sin 45 degrees.",
+     "check": "isclose(300*sqrt(2)/sqrt(2), 300) and isclose(300*sqrt(2)*sqrt(2), 600) and isclose(300*sqrt(2)*1, 300*sqrt(2)) and isclose(300*sqrt(2)*0.5, 150*sqrt(2))",
+     "opts": [
+      [
+       "600 m",
+       "HTD-DEP-INV"
+      ],
+      [
+       "300 m",
+       null
+      ],
+      [
+       "300 x (square root of 2) m",
+       "HTD-DEP-TAN"
+      ],
+      [
+       "150 x (square root of 2) m",
+       "HTD-DEP-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A problem like Exercise 12.1 item 6, with a 9 m building: an arrow goes from its top to a target seen at an angle of depression of 60 degrees. Kiran writes: 'tan 60 degrees = 9/L, so the arrow travels L = 9/(square root of 3) = 3 x (square root of 3) m.' Which judgement is right?",
+     "hint": "The arrow's path L joins the top of the building to the target. Is it next to the 60 degree angle, or the hypotenuse?",
+     "check": "isclose(9/(sqrt(3)/2), 6*sqrt(3)) and isclose(9/sqrt(3), 3*sqrt(3)) and isclose(9/0.5, 18) and isclose(9/(1/sqrt(3)), 9*sqrt(3))",
+     "opts": [
+      [
+       "He is right: tan links the height and the arrow's path",
+       "HTD-DEP-TAN"
+      ],
+      [
+       "He is wrong: the angle at the target is 30 degrees, so sin 30 degrees = 9/L and L = 18 m",
+       "HTD-DEP-ALT"
+      ],
+      [
+       "He is wrong: L is the hypotenuse, so sin 60 degrees = 9/L and L = 6 x (square root of 3) m",
+       null
+      ],
+      [
+       "He is wrong only in the value: tan 60 degrees = 1/(square root of 3), so L = 9 x (square root of 3) m",
+       "HTD-DEP-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "From the top of a 15 m building, a car is seen at an angle of depression of 60 degrees. Find (i) the line of sight to the car and (ii) the distance of the car from the foot of the building.",
+     "hint": "Use sin 60 degrees for the line of sight and tan 60 degrees for the distance along the ground; the angle at the car is 60 degrees.",
+     "check": "isclose(15/(sqrt(3)/2), 10*sqrt(3)) and isclose(15/sqrt(3), 5*sqrt(3)) and isclose(15/0.5, 30) and isclose(15/(1/sqrt(3)), 15*sqrt(3)) and isclose(15*sqrt(3)/2, 15*sqrt(3)/2)",
+     "opts": [
+      [
+       "(i) 30 m; (ii) 15 x (square root of 3) m",
+       "HTD-DEP-ALT"
+      ],
+      [
+       "(i) 5 x (square root of 3) m; (ii) 5 x (square root of 3) m",
+       "HTD-DEP-TAN"
+      ],
+      [
+       "(i) 10 x (square root of 3) m; (ii) 5 x (square root of 3) m",
+       null
+      ],
+      [
+       "(i) 15 x (square root of 3)/2 m; (ii) 5 x (square root of 3) m",
+       "HTD-DEP-INV"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "12.2e",
+   "seq": 6,
+   "name": "Lengths along a slope: slides, ropes, ladders and a boat's path (Exercise 12.1 items 3, 5, 7 and 8)",
+   "mistakes": [
+    {
+     "code": "HTD-SLOPE-SWAP",
+     "short": "CON",
+     "text": "Swaps sin and cos: uses cos for the height and the slanting length, or sin for the distance along the ground and the slanting length"
+    },
+    {
+     "code": "HTD-SLOPE-TAN",
+     "short": "CON",
+     "text": "Uses tan with the slanting length (the slide, rope, ladder or path), so finds another side instead"
+    },
+    {
+     "code": "HTD-SLOPE-INV",
+     "short": "STEP",
+     "text": "Multiplies where it should divide, or divides where it should multiply: from sin 30 degrees = 2/L writes L = 2 x sin 30 degrees"
+    },
+    {
+     "code": "HTD-SLOPE-ANG",
+     "short": "CON",
+     "text": "Uses the angle with the ground when the angle is given with the upright pole or wall (or the other way round), so works with the other acute angle"
+    },
+    {
+     "code": "HTD-SLOPE-PART",
+     "short": "STEP",
+     "text": "Uses the wrong height: the whole pole when the ladder reaches only part of it, or forgets to add back the part above"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 12.1 item 3: a contractor sets up a slide whose top is 2 m above the ground; the slide makes 30 degrees with the ground. How long is the slide?",
+     "hint": "sin 30 degrees = 2/L.",
+     "check": "isclose(2/0.5, 4) and isclose(2*0.5, 1) and isclose(2/(1/sqrt(3)), 2*sqrt(3)) and isclose(2/(sqrt(3)/2), 4/sqrt(3))",
+     "opts": [
+      [
+       "1 m",
+       "HTD-SLOPE-INV"
+      ],
+      [
+       "2 x (square root of 3) m",
+       "HTD-SLOPE-TAN"
+      ],
+      [
+       "4/(square root of 3) m",
+       "HTD-SLOPE-SWAP"
+      ],
+      [
+       "4 m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 12.1 item 8: a boat crosses a river along a straight path 600 m long that makes 60 degrees with the bank. How wide is the river?",
+     "hint": "The width is opposite the 60 degree angle and the path is the hypotenuse: w = 600 x sin 60 degrees.",
+     "check": "isclose(600*sqrt(3)/2, 300*sqrt(3)) and isclose(600*0.5, 300) and isclose(600*sqrt(3), 600*sqrt(3)) and isclose(600/(sqrt(3)/2), 400*sqrt(3))",
+     "opts": [
+      [
+       "300 m",
+       "HTD-SLOPE-SWAP"
+      ],
+      [
+       "300 x (square root of 3) m",
+       null
+      ],
+      [
+       "600 x (square root of 3) m",
+       "HTD-SLOPE-TAN"
+      ],
+      [
+       "400 x (square root of 3) m",
+       "HTD-SLOPE-INV"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 12.1 item 5: a 10 m pole is held upright by ropes from its top to the ground, each rope making 30 degrees with the pole. How long is each rope?",
+     "hint": "The 30 degree angle is at the top, between the pole and the rope; the pole is next to it: cos 30 degrees = 10/L.",
+     "check": "isclose(10/(sqrt(3)/2), 20/sqrt(3)) and isclose(10/0.5, 20) and isclose(10*sqrt(3)/2, 5*sqrt(3)) and isclose(10*(1/sqrt(3)), 10/sqrt(3))",
+     "opts": [
+      [
+       "20 m",
+       "HTD-SLOPE-ANG"
+      ],
+      [
+       "5 x (square root of 3) m",
+       "HTD-SLOPE-INV"
+      ],
+      [
+       "10/(square root of 3) m",
+       "HTD-SLOPE-TAN"
+      ],
+      [
+       "20/(square root of 3) m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A 10 m ladder leans against a wall and makes 60 degrees with the ground. How high up the wall does it reach?",
+     "hint": "h = 10 x sin 60 degrees.",
+     "check": "isclose(10*sqrt(3)/2, 5*sqrt(3)) and isclose(10*0.5, 5) and isclose(10*sqrt(3), 10*sqrt(3)) and isclose(10/(sqrt(3)/2), 20/sqrt(3))",
+     "opts": [
+      [
+       "5 m",
+       "HTD-SLOPE-SWAP"
+      ],
+      [
+       "10 x (square root of 3) m",
+       "HTD-SLOPE-TAN"
+      ],
+      [
+       "20/(square root of 3) m",
+       "HTD-SLOPE-INV"
+      ],
+      [
+       "5 x (square root of 3) m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "An 8 m ladder leans against a wall and makes 60 degrees with the ground. How far is its foot from the wall?",
+     "hint": "d = 8 x cos 60 degrees.",
+     "check": "isclose(8*0.5, 4) and isclose(8*sqrt(3)/2, 4*sqrt(3)) and isclose(8/0.5, 16) and isclose(8*sqrt(3), 8*sqrt(3))",
+     "opts": [
+      [
+       "4 x (square root of 3) m",
+       "HTD-SLOPE-SWAP"
+      ],
+      [
+       "16 m",
+       "HTD-SLOPE-INV"
+      ],
+      [
+       "4 m",
+       null
+      ],
+      [
+       "8 x (square root of 3) m",
+       "HTD-SLOPE-TAN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 12.1 item 7: a pole is 9 m high. An electrician must reach a point 1.8 m below its top with a ladder that makes 60 degrees with the ground. How long must the ladder be?",
+     "hint": "The ladder reaches 9 - 1.8 = 7.2 m up, so sin 60 degrees = 7.2/L.",
+     "check": "isclose(9 - 1.8, 7.2) and isclose(7.2/(sqrt(3)/2), 4.8*sqrt(3)) and isclose(4.8*sqrt(3), 8.31, abs_tol=0.005) and isclose(9/(sqrt(3)/2), 6*sqrt(3)) and isclose(6*sqrt(3), 10.39, abs_tol=0.005) and isclose(7.2*sqrt(3)/2, 3.6*sqrt(3)) and isclose(3.6*sqrt(3), 6.24, abs_tol=0.005) and isclose(7.2/0.5, 14.4)",
+     "opts": [
+      [
+       "4.8 x (square root of 3) m, about 8.31 m",
+       null
+      ],
+      [
+       "6 x (square root of 3) m, about 10.39 m",
+       "HTD-SLOPE-PART"
+      ],
+      [
+       "3.6 x (square root of 3) m, about 6.24 m",
+       "HTD-SLOPE-INV"
+      ],
+      [
+       "14.4 m",
+       "HTD-SLOPE-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A slide is 5 m long and its top is 2.5 m above the ground. What angle does the slide make with the ground?",
+     "hint": "The slide is the hypotenuse and 2.5 m is opposite the angle at the ground.",
+     "check": "isclose(2.5/5, 0.5) and isclose(sqrt(3)/3, 1/sqrt(3)) and not isclose(1/sqrt(3), 0.5)",
+     "opts": [
+      [
+       "sin theta = 1/2, so theta = 30 degrees",
+       null
+      ],
+      [
+       "cos theta = 1/2, so theta = 60 degrees",
+       "HTD-SLOPE-SWAP"
+      ],
+      [
+       "sin theta = 1/2, so the angle with the ground is 60 degrees",
+       "HTD-SLOPE-ANG"
+      ],
+      [
+       "tan theta = 1/2, so theta = 30 degrees",
+       "HTD-SLOPE-TAN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In Exercise 12.1 item 8 the boat goes 600 m along a path at 60 degrees to the bank. How far downstream, along the bank, does it land from the point straight across from where it started?",
+     "hint": "The distance along the bank is next to the 60 degree angle: 600 x cos 60 degrees.",
+     "check": "isclose(600*0.5, 300) and isclose(600*sqrt(3)/2, 300*sqrt(3)) and isclose(600/0.5, 1200) and isclose(600/sqrt(3), 200*sqrt(3))",
+     "opts": [
+      [
+       "300 x (square root of 3) m",
+       "HTD-SLOPE-SWAP"
+      ],
+      [
+       "300 m",
+       null
+      ],
+      [
+       "1200 m",
+       "HTD-SLOPE-INV"
+      ],
+      [
+       "200 x (square root of 3) m",
+       "HTD-SLOPE-TAN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The foot of a ladder is 3 m from a wall, and the ladder makes 30 degrees with the ground. How long is the ladder?",
+     "hint": "The 3 m is next to the 30 degree angle and the ladder is the hypotenuse: cos 30 degrees = 3/L.",
+     "check": "isclose(3/(sqrt(3)/2), 2*sqrt(3)) and isclose(3/0.5, 6) and isclose(3*sqrt(3)/2, 3*sqrt(3)/2) and isclose(3*(1/sqrt(3)), sqrt(3))",
+     "opts": [
+      [
+       "6 m",
+       "HTD-SLOPE-SWAP"
+      ],
+      [
+       "3 x (square root of 3)/2 m",
+       "HTD-SLOPE-INV"
+      ],
+      [
+       "2 x (square root of 3) m",
+       null
+      ],
+      [
+       "(square root of 3) m",
+       "HTD-SLOPE-TAN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Working back, in the style of Exercise 12.1 item 7: a ladder at 60 degrees to the ground reaches a point 2 m below the top of a pole, and its foot is 3 x (square root of 3) m from the pole. How tall is the pole?",
+     "hint": "First the height the ladder reaches: tan 60 degrees = h / (3 x square root of 3). Then add the 2 m above it.",
+     "check": "isclose(3*sqrt(3)*sqrt(3), 9) and isclose(9 + 2, 11) and isclose(9 - 2, 7) and isclose(3*sqrt(3)*(1/sqrt(3)) + 2, 5)",
+     "opts": [
+      [
+       "9 m",
+       "HTD-SLOPE-PART"
+      ],
+      [
+       "11 m",
+       null
+      ],
+      [
+       "7 m",
+       "HTD-SLOPE-PART"
+      ],
+      [
+       "5 m",
+       "HTD-SLOPE-ANG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A problem like Exercise 12.1 item 5, with a 12 m pole whose ropes each make 30 degrees with the pole. Gopi writes: 'sin 30 degrees = 12/L, so each rope is 24 m long.' Which judgement is right?",
+     "hint": "Where is the 30 degree angle, and which side is next to it there?",
+     "check": "isclose(12/(sqrt(3)/2), 8*sqrt(3)) and isclose(12/0.5, 24) and isclose(12/(1/sqrt(3)), 12*sqrt(3)) and isclose(12*0.5, 6)",
+     "opts": [
+      [
+       "He is right: the pole is opposite the angle, so sin 30 degrees = 12/L",
+       "HTD-SLOPE-ANG"
+      ],
+      [
+       "He is wrong: he should use tan 30 degrees = 12/L, so L = 12 x (square root of 3) m",
+       "HTD-SLOPE-TAN"
+      ],
+      [
+       "He is wrong: the 30 degrees is at the top, beside the pole, so cos 30 degrees = 12/L and L = 8 x (square root of 3) m",
+       null
+      ],
+      [
+       "He is wrong: L = 12 x sin 30 degrees = 6 m",
+       "HTD-SLOPE-INV"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A contractor puts up two slides, each with its top 3 m above the ground: one for small children at 30 degrees to the ground and one for older children at 60 degrees. Which is right?",
+     "hint": "Each slide is a hypotenuse: L = 3 / sin (angle). Work out both, then compare.",
+     "check": "isclose(3/0.5 - 3/(sqrt(3)/2), 6 - 2*sqrt(3)) and isclose(6 - 2*sqrt(3), 2.54, abs_tol=0.005) and isclose(3/(sqrt(3)/2), 2*sqrt(3)) and isclose(3/0.5, 6) and isclose(3/(1/sqrt(3)) - 3/sqrt(3), 2*sqrt(3)) and isclose(2*sqrt(3), 3.46, abs_tol=0.005) and isclose(3*sqrt(3)/2 - 3*0.5, 1.5*sqrt(3) - 1.5) and isclose(1.5*sqrt(3) - 1.5, 1.10, abs_tol=0.005)",
+     "opts": [
+      [
+       "The first slide is longer, by 6 - 2 x (square root of 3) m (about 2.54 m)",
+       null
+      ],
+      [
+       "The second slide is longer, by 6 - 2 x (square root of 3) m (about 2.54 m)",
+       "HTD-SLOPE-SWAP"
+      ],
+      [
+       "The first slide is longer, by 2 x (square root of 3) m (about 3.46 m)",
+       "HTD-SLOPE-TAN"
+      ],
+      [
+       "The second slide is longer, by 1.5 x (square root of 3) - 1.5 m (about 1.10 m)",
+       "HTD-SLOPE-INV"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "12.2f",
+   "seq": 7,
+   "name": "Two steps in one figure: the broken tree, the observer's height, the height of a triangle for its area (Exercise 12.1 items 2, 9, 10; Optional Exercise item 5)",
+   "mistakes": [
+    {
+     "code": "HTD-TWO-PART",
+     "short": "STEP",
+     "text": "Works with the wrong part: gives only the standing part or only the broken part of the tree (or the part above the eye line) instead of adding them, or gives the other part from the one asked"
+    },
+    {
+     "code": "HTD-TWO-EYE",
+     "short": "STEP",
+     "text": "Handles the observer's eye height wrongly: forgets to add it, subtracts it instead of adding, or adds it to a distance along the ground"
+    },
+    {
+     "code": "HTD-TWO-RATIO",
+     "short": "CON",
+     "text": "Finds one of the lengths with the wrong ratio or the wrong operation: uses tan or sin where cos is needed for the broken part, or takes the broken part (a hypotenuse) as equal to the distance on the ground, or takes the line of sight for a height"
+    },
+    {
+     "code": "HTD-TWO-HALF",
+     "short": "STEP",
+     "text": "Gets the halves wrong in an area: forgets the 1/2, uses the 1/2 twice (half the base and then 1/2 again), or uses the slanting side itself as the height (forgets to multiply by sin of the angle)"
+    },
+    {
+     "code": "HTD-TWO-TABLE",
+     "short": "SE",
+     "text": "Uses a wrong value from Table 11.1, such as tan 30 degrees = square root of 3, cos 30 degrees = 1/2, cos 60 degrees = (square root of 3)/2 or tan 60 degrees = 1/(square root of 3)"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 12.1 item 9: an observer whose eye is 1.8 m above the ground stands 13.2 m from a palm tree and sees its top at an angle of elevation of 45 degrees from his eye. How tall is the tree?",
+     "hint": "The part above his eye is 13.2 x tan 45 degrees; then add his 1.8 m.",
+     "check": "isclose(13.2*1 + 1.8, 15) and isclose(13.2 - 1.8, 11.4) and isclose(13.2*sqrt(2) + 1.8, 20.5, abs_tol=0.05)",
+     "opts": [
+      [
+       "15 m",
+       null
+      ],
+      [
+       "13.2 m",
+       "HTD-TWO-EYE"
+      ],
+      [
+       "11.4 m",
+       "HTD-TWO-EYE"
+      ],
+      [
+       "13.2 x (square root of 2) + 1.8 m, about 20.5 m",
+       "HTD-TWO-RATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A tree breaks in a storm and its top touches the ground 10 m from its foot, the broken part making 30 degrees with the ground. How tall is the part still standing?",
+     "hint": "The standing part is opposite the 30 degree angle and the 10 m is next to it: tan 30 degrees = h/10.",
+     "check": "isclose(10/sqrt(3), 10*(1/sqrt(3))) and isclose(10*sqrt(3), 10*sqrt(3)) and isclose(10/(sqrt(3)/2), 20/sqrt(3)) and isclose(10*0.5, 5)",
+     "opts": [
+      [
+       "10 x (square root of 3) m",
+       "HTD-TWO-TABLE"
+      ],
+      [
+       "10/(square root of 3) m",
+       null
+      ],
+      [
+       "20/(square root of 3) m",
+       "HTD-TWO-PART"
+      ],
+      [
+       "5 m",
+       "HTD-TWO-RATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A tree breaks and its top touches the ground 8 m from its foot; the broken part makes 60 degrees with the ground. How long is the broken part?",
+     "hint": "The broken part is the hypotenuse and the 8 m is next to the 60 degree angle: cos 60 degrees = 8/L.",
+     "check": "isclose(8/0.5, 16) and isclose(8*sqrt(3), 8*sqrt(3)) and isclose(8/(sqrt(3)/2), 16/sqrt(3)) and isclose(8*sqrt(3)/2, 4*sqrt(3))",
+     "opts": [
+      [
+       "8 x (square root of 3) m",
+       "HTD-TWO-PART"
+      ],
+      [
+       "16 m",
+       null
+      ],
+      [
+       "16/(square root of 3) m",
+       "HTD-TWO-TABLE"
+      ],
+      [
+       "4 x (square root of 3) m",
+       "HTD-TWO-RATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 12.1 item 10: in triangle ABC, AC = 6 cm, AB = 5 cm and angle BAC = 30 degrees. What is the area of the triangle?",
+     "hint": "The height from B to AC is 5 x sin 30 degrees = 2.5 cm. Area = 1/2 x base x height.",
+     "check": "isclose(0.5*6*5*0.5, 7.5) and isclose(6*5*0.5, 15) and isclose(0.5*6*5*sqrt(3)/2, 7.5*sqrt(3)) and 6*5 == 30",
+     "opts": [
+      [
+       "15 square cm",
+       "HTD-TWO-HALF"
+      ],
+      [
+       "7.5 x (square root of 3) square cm",
+       "HTD-TWO-RATIO"
+      ],
+      [
+       "30 square cm",
+       "HTD-TWO-HALF"
+      ],
+      [
+       "7.5 square cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Optional Exercise item 5 begins with an isosceles triangle whose two equal sides are a and whose base angles are theta. What is its height, from the top down to the base?",
+     "hint": "The height is opposite the base angle theta, and a is the hypotenuse of the half triangle.",
+     "opts": [
+      [
+       "a x cos theta",
+       "HTD-TWO-RATIO"
+      ],
+      [
+       "a x tan theta",
+       "HTD-TWO-RATIO"
+      ],
+      [
+       "a x sin theta",
+       null
+      ],
+      [
+       "a",
+       "HTD-TWO-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 12.1 item 2: a tree breaks in a storm; its top touches the ground 6 m from the foot of the tree, the broken part making 30 degrees with the ground. How tall was the tree before it broke?",
+     "hint": "Standing part = 6 x tan 30 degrees; broken part = 6 / cos 30 degrees; add them.",
+     "check": "isclose(6/sqrt(3) + 6/(sqrt(3)/2), 6*sqrt(3)) and isclose(6*sqrt(3), 10.39, abs_tol=0.005) and isclose(6/(sqrt(3)/2), 4*sqrt(3)) and isclose(4*sqrt(3), 6.93, abs_tol=0.005) and isclose(6*sqrt(3) + 6/(sqrt(3)/2), 10*sqrt(3)) and isclose(10*sqrt(3), 17.32, abs_tol=0.005) and isclose(6 + 2*sqrt(3), 9.46, abs_tol=0.005)",
+     "opts": [
+      [
+       "6 x (square root of 3) m, about 10.39 m",
+       null
+      ],
+      [
+       "4 x (square root of 3) m, about 6.93 m",
+       "HTD-TWO-PART"
+      ],
+      [
+       "10 x (square root of 3) m, about 17.32 m",
+       "HTD-TWO-TABLE"
+      ],
+      [
+       "6 + 2 x (square root of 3) m, about 9.46 m",
+       "HTD-TWO-RATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A girl whose eye is 1.5 m above the ground stands 20 m from a building and sees its top at an angle of elevation of 60 degrees. How tall is the building?",
+     "hint": "The part above her eye is 20 x tan 60 degrees; then add 1.5 m.",
+     "check": "isclose(20*sqrt(3) + 1.5, 36.1, abs_tol=0.05) and isclose(20*sqrt(3), 34.6, abs_tol=0.05) and isclose(20*sqrt(3) - 1.5, 33.1, abs_tol=0.05) and isclose(20/sqrt(3) + 1.5, 13.0, abs_tol=0.05)",
+     "opts": [
+      [
+       "20 x (square root of 3) m, about 34.6 m",
+       "HTD-TWO-EYE"
+      ],
+      [
+       "20 x (square root of 3) + 1.5 m, about 36.1 m",
+       null
+      ],
+      [
+       "20 x (square root of 3) - 1.5 m, about 33.1 m",
+       "HTD-TWO-EYE"
+      ],
+      [
+       "20/(square root of 3) + 1.5 m, about 13.0 m",
+       "HTD-TWO-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Two sides of a triangle are 10 cm and 8 cm, and the angle between them is 60 degrees. What is the area of the triangle?",
+     "hint": "Take 10 cm as the base. The height is 8 x sin 60 degrees. Area = 1/2 x base x height.",
+     "check": "isclose(0.5*10*8*sqrt(3)/2, 20*sqrt(3)) and isclose(10*8*sqrt(3)/2, 40*sqrt(3)) and isclose(0.5*10*8*0.5, 20) and isclose(0.5*10*8, 40)",
+     "opts": [
+      [
+       "40 x (square root of 3) square cm",
+       "HTD-TWO-HALF"
+      ],
+      [
+       "20 square cm",
+       "HTD-TWO-RATIO"
+      ],
+      [
+       "40 square cm",
+       "HTD-TWO-HALF"
+      ],
+      [
+       "20 x (square root of 3) square cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Optional Exercise item 5 says the area of an isosceles triangle with equal sides a and base angles theta is a x a x sin theta x cos theta. Use it (or work it out) for a = 10 cm and theta = 30 degrees.",
+     "hint": "Height = 10 x sin 30 degrees = 5; half the base = 10 x cos 30 degrees = 5 x (square root of 3); area = half base x height.",
+     "check": "isclose(10*10*0.5*sqrt(3)/2, 25*sqrt(3)) and isclose(10*0.5*10*sqrt(3)/2, 25*sqrt(3)) and isclose(2*25*sqrt(3), 50*sqrt(3)) and isclose(0.5*5*sqrt(3)*5, 12.5*sqrt(3)) and isclose(10*10*0.5*0.5, 25)",
+     "opts": [
+      [
+       "50 x (square root of 3) square cm",
+       "HTD-TWO-HALF"
+      ],
+      [
+       "12.5 x (square root of 3) square cm",
+       "HTD-TWO-HALF"
+      ],
+      [
+       "25 x (square root of 3) square cm",
+       null
+      ],
+      [
+       "25 square cm",
+       "HTD-TWO-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Working back from Exercise 12.1 item 9: a boy whose eye is 1.6 m above the ground sees the top of a tree 21.6 m tall at an angle of elevation of 45 degrees from his eye. How far is he from the tree?",
+     "hint": "The part of the tree above his eye is 21.6 - 1.6 = 20 m; at 45 degrees the distance equals that part.",
+     "check": "isclose((21.6 - 1.6)/1, 20) and isclose(21.6 + 1.6, 23.2) and isclose(20/(1/sqrt(2)), 20*sqrt(2))",
+     "opts": [
+      [
+       "21.6 m",
+       "HTD-TWO-EYE"
+      ],
+      [
+       "23.2 m",
+       "HTD-TWO-EYE"
+      ],
+      [
+       "20 m",
+       null
+      ],
+      [
+       "20 x (square root of 2) m",
+       "HTD-TWO-RATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A tree breaks and its top touches the ground 12 m from the foot, the broken part making 30 degrees with the ground. Bhanu writes: 'tan 30 degrees = h/12, so the tree was 4 x (square root of 3) m tall.' Which judgement is right?",
+     "hint": "What has Bhanu found: the whole tree, or one part of it?",
+     "check": "isclose(12/sqrt(3), 4*sqrt(3)) and isclose(12/(sqrt(3)/2), 8*sqrt(3)) and isclose(4*sqrt(3) + 8*sqrt(3), 12*sqrt(3)) and isclose(12*0.5, 6)",
+     "opts": [
+      [
+       "He is wrong: that is only the standing part; with the broken part added, the tree was 12 x (square root of 3) m",
+       null
+      ],
+      [
+       "He is right: the angle and the distance on the ground give the height of the tree",
+       "HTD-TWO-PART"
+      ],
+      [
+       "He is wrong: he should use sin 30 degrees = h/12, so the tree was 6 m",
+       "HTD-TWO-RATIO"
+      ],
+      [
+       "He is wrong: he must add the 12 m on the ground, so the tree was 12 + 4 x (square root of 3) m",
+       "HTD-TWO-RATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Working backwards: after a storm the part of a tree still standing is 3 m tall, and the broken part makes 30 degrees with the ground, its top touching the ground. How tall was the tree?",
+     "hint": "The broken part is the hypotenuse and the 3 m is opposite the 30 degree angle: sin 30 degrees = 3/L. Then add the standing part.",
+     "check": "isclose(3/0.5 + 3, 9) and isclose(3/0.5, 6) and isclose(3/(1/sqrt(3)), 3*sqrt(3)) and isclose(3*0.5 + 3, 4.5)",
+     "opts": [
+      [
+       "6 m",
+       "HTD-TWO-PART"
+      ],
+      [
+       "3 + 3 x (square root of 3) m",
+       "HTD-TWO-RATIO"
+      ],
+      [
+       "4.5 m",
+       "HTD-TWO-RATIO"
+      ],
+      [
+       "9 m",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
