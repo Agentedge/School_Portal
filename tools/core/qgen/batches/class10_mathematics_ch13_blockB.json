@@ -1,0 +1,1656 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 13,
+ "chapter_name": "Probability",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), sections 13.4.1 (Example 3) to 13.6 (pp. 314-319), Exercise 13.1 items 1, 3 to 8 (pp. 319-320) and Exercise 13.2 items 6 and 7 (p. 324). The online copy loses the bar of 'not E' and the suit signs, and prints no answers for the Do This, Try This, Think and Discuss or exercise items (the answers used are worked out here). The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "B - events with several outcomes, complementary events, impossible and sure events, a full deck of cards, cards taken out",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "13.4.1b",
+   "seq": 6,
+   "name": "Events with several outcomes on one die, coin or bag: list the favourable outcomes, then divide (Example 3; Exercise 13.1 item 7; Think and Discuss 3 (ii); pp. 314-316, 320)",
+   "mistakes": [
+    {
+     "code": "PRB-EVT-ONE",
+     "short": "CON",
+     "text": "Counts only one favourable outcome for an event that has several (gives 1/6 for 'a number greater than 4' on a die)"
+    },
+    {
+     "code": "PRB-EVT-BOUND",
+     "short": "CE",
+     "text": "Gets the end numbers wrong: counts 4 in 'greater than 4', or 2 and 6 in 'between 2 and 6', or leaves out an end number that belongs"
+    },
+    {
+     "code": "PRB-EVT-LIST",
+     "short": "CE",
+     "text": "Lists the numbers of the event wrongly: counts 1 as a prime, forgets that 2 is prime, or misses a multiple"
+    },
+    {
+     "code": "PRB-EVT-TWOWAY",
+     "short": "CON",
+     "text": "Thinks an event and its opposite always have 1/2 each ('odd or even', 'greater or not'), without counting the equally likely outcomes"
+    },
+    {
+     "code": "PRB-EVT-OTHER",
+     "short": "CON",
+     "text": "Finds the probability of the other part (the outcomes NOT in the event) instead of the event asked"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "One die is thrown (Example 3). What is the probability of getting a number greater than 4?",
+     "hint": "Greater than 4 means 5 or 6.",
+     "check": "len([n for n in range(1, 7) if n > 4]) * 3 == 6",
+     "opts": [
+      [
+       "1/2",
+       "PRB-EVT-BOUND"
+      ],
+      [
+       "1/3",
+       null
+      ],
+      [
+       "1/6",
+       "PRB-EVT-ONE"
+      ],
+      [
+       "2/3",
+       "PRB-EVT-OTHER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "One die is thrown (Example 3). What is the probability of getting a number less than or equal to 4?",
+     "hint": "1, 2, 3 and 4.",
+     "check": "len([n for n in range(1, 7) if n <= 4]) * 3 == 6 * 2",
+     "opts": [
+      [
+       "1/3",
+       "PRB-EVT-OTHER"
+      ],
+      [
+       "1/6",
+       "PRB-EVT-ONE"
+      ],
+      [
+       "1/2",
+       "PRB-EVT-BOUND"
+      ],
+      [
+       "2/3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "One die is rolled (Exercise 13.1 item 7). What is the probability of getting a prime number?",
+     "hint": "The primes on a die are 2, 3 and 5.",
+     "check": "[n for n in range(2, 7) if all(n % k for k in range(2, n))] == [2, 3, 5]",
+     "opts": [
+      [
+       "1/2",
+       null
+      ],
+      [
+       "2/3",
+       "PRB-EVT-LIST"
+      ],
+      [
+       "1/3",
+       "PRB-EVT-LIST"
+      ],
+      [
+       "1/6",
+       "PRB-EVT-ONE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "One die is thrown. What is the probability of getting a number less than 3?",
+     "hint": "Less than 3 means 1 or 2.",
+     "check": "len([n for n in range(1, 7) if n < 3]) * 3 == 6",
+     "opts": [
+      [
+       "1/2",
+       "PRB-EVT-BOUND"
+      ],
+      [
+       "2/3",
+       "PRB-EVT-OTHER"
+      ],
+      [
+       "1/3",
+       null
+      ],
+      [
+       "1/6",
+       "PRB-EVT-ONE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Think and Discuss: 'A die has two outcomes, odd and even, so the probability of an odd number is 1/2.' Is this argument correct?",
+     "hint": "What are the equally likely outcomes of a die?",
+     "opts": [
+      [
+       "Yes: an event and its opposite always have 1/2 each",
+       "PRB-EVT-TWOWAY"
+      ],
+      [
+       "No: the answer 1/2 is right, but only because 3 of the 6 equally likely faces are odd",
+       null
+      ],
+      [
+       "No: the probability is 1/6, because 'odd' is one result",
+       "PRB-EVT-ONE"
+      ],
+      [
+       "No: the probability is 1/3, because only 3 and 5 are odd",
+       "PRB-EVT-LIST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "One die is rolled (Exercise 13.1 item 7). What is the probability of getting a number between 2 and 6 (2 and 6 themselves not counted)?",
+     "hint": "Between 2 and 6: 3, 4 and 5.",
+     "check": "len([n for n in range(1, 7) if 2 < n < 6]) * 2 == 6",
+     "opts": [
+      [
+       "5/6",
+       "PRB-EVT-BOUND"
+      ],
+      [
+       "2/3",
+       "PRB-EVT-BOUND"
+      ],
+      [
+       "1/6",
+       "PRB-EVT-ONE"
+      ],
+      [
+       "1/2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A bag has 8 cards numbered 1 to 8. One card is drawn at random. What is the probability that its number is greater than 5?",
+     "hint": "6, 7 and 8.",
+     "check": "len([n for n in range(1, 9) if n > 5]) == 3",
+     "opts": [
+      [
+       "3/8",
+       null
+      ],
+      [
+       "1/2",
+       "PRB-EVT-BOUND"
+      ],
+      [
+       "5/8",
+       "PRB-EVT-OTHER"
+      ],
+      [
+       "1/8",
+       "PRB-EVT-ONE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "One die is thrown. What is the probability of getting a multiple of 3?",
+     "hint": "3 and 6.",
+     "check": "len([n for n in range(1, 7) if n % 3 == 0]) * 3 == 6",
+     "opts": [
+      [
+       "1/6",
+       "PRB-EVT-ONE"
+      ],
+      [
+       "1/2, a multiple of 3 or not",
+       "PRB-EVT-TWOWAY"
+      ],
+      [
+       "1/3",
+       null
+      ],
+      [
+       "2/3",
+       "PRB-EVT-OTHER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "One die is thrown. Which event has the same probability as 'getting a prime number'?",
+     "hint": "Find P(prime) first, then the others.",
+     "check": "len([2, 3, 5]) == len([1, 3, 5]) and len([3, 5]) == 2 and len([1, 2, 3, 4]) == 4",
+     "opts": [
+      [
+       "Getting 3 or 5",
+       "PRB-EVT-LIST"
+      ],
+      [
+       "Getting 5",
+       "PRB-EVT-ONE"
+      ],
+      [
+       "Getting a number less than 5",
+       "PRB-EVT-LIST"
+      ],
+      [
+       "Getting an odd number",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A box has 12 cards numbered 1 to 12. One card is drawn at random. What is the probability that its number is prime?",
+     "hint": "List the primes up to 12; 1 is not prime.",
+     "check": "[n for n in range(2, 13) if all(n % k for k in range(2, n))] == [2, 3, 5, 7, 11] and 6 * 2 == 12 and 4 * 3 == 12",
+     "opts": [
+      [
+       "1/12",
+       "PRB-EVT-ONE"
+      ],
+      [
+       "1/2",
+       "PRB-EVT-LIST"
+      ],
+      [
+       "1/3",
+       "PRB-EVT-LIST"
+      ],
+      [
+       "5/12",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi says: 'When a die is thrown, the probability of a number between 2 and 6 (not counting 2 and 6) is 5/6, because the numbers are 2, 3, 4, 5, 6.' Judge his answer.",
+     "hint": "Does 'between 2 and 6' include 2 and 6?",
+     "check": "len([n for n in range(1, 7) if 2 < n < 6]) * 2 == 6 and len([2, 3, 4, 5, 6]) == 5",
+     "opts": [
+      [
+       "Wrong: 'between 2 and 6' means 3, 4, 5, so it is 1/2",
+       null
+      ],
+      [
+       "Right: there are five such numbers",
+       "PRB-EVT-BOUND"
+      ],
+      [
+       "Wrong: it is 1/6, since the event is one result",
+       "PRB-EVT-ONE"
+      ],
+      [
+       "Wrong: it is 1/6, the chance of the one number left over, 1",
+       "PRB-EVT-OTHER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "One die is thrown. What is the probability that the number is odd AND greater than 3?",
+     "hint": "Odd: 1, 3, 5. Which of these are greater than 3?",
+     "check": "[n for n in range(1, 7) if n % 2 == 1 and n > 3] == [5]",
+     "opts": [
+      [
+       "1/3",
+       "PRB-EVT-BOUND"
+      ],
+      [
+       "1/2, odd or not",
+       "PRB-EVT-TWOWAY"
+      ],
+      [
+       "1/6",
+       null
+      ],
+      [
+       "5/6",
+       "PRB-EVT-OTHER"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "13.4.2a",
+   "seq": 7,
+   "name": "Complementary events and P(not E) = 1 - P(E) (Do This p. 315; Examples 5 and 6; Exercise 13.1 items 1 (i), 3 and 6)",
+   "mistakes": [
+    {
+     "code": "PRB-CMP-SAME",
+     "short": "CON",
+     "text": "Mixes up P(E) and P(not E): gives P(E) when P(not E) is asked, or thinks complementary events must have equal (or must have different) probabilities"
+    },
+    {
+     "code": "PRB-CMP-NOTALL",
+     "short": "CON",
+     "text": "Calls two events complementary though together they do not cover every outcome ('getting 1' and 'getting 6'), or takes 'not E' to be only part of what is left"
+    },
+    {
+     "code": "PRB-CMP-SUB",
+     "short": "CE",
+     "text": "Slips in the subtraction from 1 with decimals or fractions (1 - 0.62 = 0.48, 1 - 0.992 = 0.08), or adds instead of subtracting"
+    },
+    {
+     "code": "PRB-CMP-HUNDRED",
+     "short": "CON",
+     "text": "Subtracts from 100 or from the number of outcomes instead of from 1 (100 - 0.62), or mixes counts and probabilities (gives 0.4 where a number of boys is asked)"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "For any event E, P(E) + P(not E) = ? (Exercise 13.1 item 1 (i))",
+     "hint": "E and not E together cover every outcome.",
+     "opts": [
+      [
+       "100",
+       "PRB-CMP-HUNDRED"
+      ],
+      [
+       "1",
+       null
+      ],
+      [
+       "2 x P(E)",
+       "PRB-CMP-SAME"
+      ],
+      [
+       "the number of possible outcomes",
+       "PRB-CMP-HUNDRED"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "If P(E) = 0.05, what is the probability of 'not E'? (Exercise 13.1 item 3)",
+     "hint": "1 - 0.05.",
+     "check": "isclose(1 - 0.05, 0.95)",
+     "opts": [
+      [
+       "0.05",
+       "PRB-CMP-SAME"
+      ],
+      [
+       "99.95",
+       "PRB-CMP-HUNDRED"
+      ],
+      [
+       "1.05",
+       "PRB-CMP-SUB"
+      ],
+      [
+       "0.95",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Sangeeta and Reshma play tennis. The probability that Sangeeta wins is 0.62 (Example 5). What is the probability that Reshma wins?",
+     "hint": "One of them must win; the two events are complementary.",
+     "check": "isclose(1 - 0.62, 0.38)",
+     "opts": [
+      [
+       "0.38",
+       null
+      ],
+      [
+       "0.62",
+       "PRB-CMP-SAME"
+      ],
+      [
+       "0.48",
+       "PRB-CMP-SUB"
+      ],
+      [
+       "99.38",
+       "PRB-CMP-HUNDRED"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A coin is tossed once (Do This p. 315). Is 'getting a head' the complement of 'getting a tail'?",
+     "hint": "Does one toss give exactly one of them, every time?",
+     "opts": [
+      [
+       "Yes, and so P(head) + P(tail) = 100",
+       "PRB-CMP-HUNDRED"
+      ],
+      [
+       "No: complementary events must have different probabilities, and both are 1/2",
+       "PRB-CMP-SAME"
+      ],
+      [
+       "Yes: every toss gives exactly one of them, and together they cover both outcomes",
+       null
+      ],
+      [
+       "Yes, and in the same way 'getting 1' and 'getting 2' on a die are complementary",
+       "PRB-CMP-NOTALL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A die is thrown (Do This p. 315). What is the complement of 'getting 1'?",
+     "hint": "Every other outcome.",
+     "opts": [
+      [
+       "Getting 6",
+       "PRB-CMP-NOTALL"
+      ],
+      [
+       "Getting 2, 3, 4, 5 or 6",
+       null
+      ],
+      [
+       "Getting 2",
+       "PRB-CMP-NOTALL"
+      ],
+      [
+       "Getting 1 again, since complementary events have the same probability",
+       "PRB-CMP-SAME"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In a group of 3 students, the probability that 2 students do not have the same birthday is 0.992 (Exercise 13.1 item 6). What is the probability that 2 students have the same birthday?",
+     "hint": "The two events are complementary.",
+     "check": "isclose(1 - 0.992, 0.008)",
+     "opts": [
+      [
+       "0.08",
+       "PRB-CMP-SUB"
+      ],
+      [
+       "0.992",
+       "PRB-CMP-SAME"
+      ],
+      [
+       "0.008",
+       null
+      ],
+      [
+       "99.008",
+       "PRB-CMP-HUNDRED"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Ignoring leap years, the probability that Sarada and Hamida have different birthdays is 364/365 (Example 6). What is the probability that they have the same birthday?",
+     "hint": "1 - 364/365.",
+     "check": "365 - 364 == 1",
+     "opts": [
+      [
+       "364/365",
+       "PRB-CMP-SAME"
+      ],
+      [
+       "1/364",
+       "PRB-CMP-SUB"
+      ],
+      [
+       "364",
+       "PRB-CMP-HUNDRED"
+      ],
+      [
+       "1/365",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "One die is thrown. E is 'a number greater than 4'. What is P(not E)?",
+     "hint": "Not E is 1, 2, 3 or 4.",
+     "check": "6 - 2 == 4 and isclose(1 - 2/6, 4/6)",
+     "opts": [
+      [
+       "1/3",
+       "PRB-CMP-SAME"
+      ],
+      [
+       "2/3",
+       null
+      ],
+      [
+       "1/2, the numbers less than 4",
+       "PRB-CMP-NOTALL"
+      ],
+      [
+       "4",
+       "PRB-CMP-HUNDRED"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "One die is thrown. Which pair of events is complementary?",
+     "hint": "No shared outcome, and together all six numbers.",
+     "check": "set([2, 4, 6]) | set([1, 3, 5]) == set(range(1, 7)) and set([2, 4, 6]) & set([1, 3, 5]) == set() and 3 not in set([1, 2]) | set([4, 5, 6])",
+     "opts": [
+      [
+       "'A prime number' and 'an even number'",
+       "PRB-CMP-NOTALL"
+      ],
+      [
+       "'A number less than 3' and 'a number more than 3'",
+       "PRB-CMP-NOTALL"
+      ],
+      [
+       "'Getting 6' and 'getting 1'",
+       "PRB-CMP-NOTALL"
+      ],
+      [
+       "'An even number' and 'an odd number'",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A class has 40 students. The probability that a student chosen at random is a girl is 0.6. How many boys are in the class?",
+     "hint": "P(boy) = 1 - 0.6; then a part of 40.",
+     "check": "round(40 * (1 - 0.6)) == 16 and round(40 * 0.6) == 24",
+     "opts": [
+      [
+       "24",
+       "PRB-CMP-SAME"
+      ],
+      [
+       "16",
+       null
+      ],
+      [
+       "0.4",
+       "PRB-CMP-HUNDRED"
+      ],
+      [
+       "39.4",
+       "PRB-CMP-HUNDRED"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Meena says: 'The probability of rain tomorrow is 0.3, so the probability of no rain is also 0.3, because the two events are complementary.' Judge her answer.",
+     "hint": "Complementary probabilities add up to 1.",
+     "check": "isclose(1 - 0.3, 0.7)",
+     "opts": [
+      [
+       "Right: complementary events have equal probabilities",
+       "PRB-CMP-SAME"
+      ],
+      [
+       "Wrong: it is 1 - 0.3 = 0.7",
+       null
+      ],
+      [
+       "Wrong: it is 100 - 0.3 = 99.7",
+       "PRB-CMP-HUNDRED"
+      ],
+      [
+       "Wrong: it is 0.6, twice the probability of rain",
+       "PRB-CMP-SUB"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "An experiment has only three outcomes A, B and C, and no two can happen together. P(A) = 0.2 and P(B) = 0.5. What is P(not C)?",
+     "hint": "Find P(C) first; 'not C' means A or B.",
+     "check": "isclose(1 - (1 - 0.2 - 0.5), 0.7) and isclose(1 - 0.2 - 0.5, 0.3)",
+     "opts": [
+      [
+       "0.3",
+       "PRB-CMP-SAME"
+      ],
+      [
+       "0.5",
+       "PRB-CMP-NOTALL"
+      ],
+      [
+       "99.3",
+       "PRB-CMP-HUNDRED"
+      ],
+      [
+       "0.7",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "13.4.3a",
+   "seq": 8,
+   "name": "Impossible and sure events; 0 <= P(E) <= 1; which numbers can be probabilities (Try This and Think and Discuss p. 316; Exercise 13.1 items 1 and 4)",
+   "mistakes": [
+    {
+     "code": "PRB-IMP-SWAP",
+     "short": "CON",
+     "text": "Swaps the two ends: gives an impossible event probability 1 or a sure event probability 0"
+    },
+    {
+     "code": "PRB-IMP-RANGE",
+     "short": "CON",
+     "text": "Accepts a number above 1 or below 0 as a probability (2.3, -1.5, 7/2), or gives a count as a probability"
+    },
+    {
+     "code": "PRB-IMP-PERCENT",
+     "short": "NOT",
+     "text": "Mishandles percentages: rejects 15% as not a probability, reads 15% as 15, writes a sure event as 100, or thinks a probability must be written as a percentage"
+    },
+    {
+     "code": "PRB-IMP-SMALL",
+     "short": "CON",
+     "text": "Mixes up 'very unlikely' with 'impossible' and 'almost always' with 'sure': gives an impossible event a tiny number like 0.01, or calls an event that misses one outcome sure"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the probability of an event that cannot happen (an impossible event)?",
+     "hint": "No outcome is favourable.",
+     "opts": [
+      [
+       "1",
+       "PRB-IMP-SWAP"
+      ],
+      [
+       "-1",
+       "PRB-IMP-RANGE"
+      ],
+      [
+       "0",
+       null
+      ],
+      [
+       "0.01, a very small number",
+       "PRB-IMP-SMALL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "One die is thrown. What is the probability of getting 7?",
+     "hint": "No face shows 7.",
+     "check": "len([n for n in range(1, 7) if n == 7]) == 0",
+     "opts": [
+      [
+       "1",
+       "PRB-IMP-SWAP"
+      ],
+      [
+       "1/7",
+       "PRB-IMP-SMALL"
+      ],
+      [
+       "7/6",
+       "PRB-IMP-RANGE"
+      ],
+      [
+       "0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "One die is thrown. What is the probability of getting 6 or a number less than 6?",
+     "hint": "Every face is favourable.",
+     "check": "len([n for n in range(1, 7) if n <= 6]) == 6",
+     "opts": [
+      [
+       "1",
+       null
+      ],
+      [
+       "0",
+       "PRB-IMP-SWAP"
+      ],
+      [
+       "0.99, since nothing is ever certain",
+       "PRB-IMP-SMALL"
+      ],
+      [
+       "6",
+       "PRB-IMP-RANGE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which list contains only numbers that can be probabilities? (Try This p. 316: 2.3, -1.5, 15%, 0.7)",
+     "hint": "A probability lies from 0 to 1; 15% = 0.15.",
+     "opts": [
+      [
+       "2.3 and 0.7",
+       "PRB-IMP-RANGE"
+      ],
+      [
+       "15% and 0.7",
+       null
+      ],
+      [
+       "-1.5 and 0.7",
+       "PRB-IMP-RANGE"
+      ],
+      [
+       "0.7 only, because 15% is a percentage, not a probability",
+       "PRB-IMP-PERCENT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A bag contains lemon-flavoured candies only. Malini takes out one candy without looking (Exercise 13.1 item 4). What is the probability that it is orange-flavoured?",
+     "hint": "There are no orange candies.",
+     "opts": [
+      [
+       "1",
+       "PRB-IMP-SWAP"
+      ],
+      [
+       "0",
+       null
+      ],
+      [
+       "A very small number, because it is very unlikely",
+       "PRB-IMP-SMALL"
+      ],
+      [
+       "-1, because it cannot happen at all",
+       "PRB-IMP-RANGE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Can 7/2 be the probability of an event? (Think and Discuss p. 316)",
+     "hint": "Can favourable outcomes be more than all outcomes?",
+     "opts": [
+      [
+       "Yes: any fraction can be a probability",
+       "PRB-IMP-RANGE"
+      ],
+      [
+       "Yes: 7 favourable outcomes out of 2",
+       "PRB-IMP-RANGE"
+      ],
+      [
+       "No: a probability must be written as a percentage",
+       "PRB-IMP-PERCENT"
+      ],
+      [
+       "No: it is more than 1, and the favourable outcomes cannot outnumber all the outcomes",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The bag has lemon-flavoured candies only (Exercise 13.1 item 4). What is the probability that Malini's candy is lemon-flavoured?",
+     "hint": "Every candy is lemon.",
+     "check": "10 / 10 == 1",
+     "opts": [
+      [
+       "0",
+       "PRB-IMP-SWAP"
+      ],
+      [
+       "0.99",
+       "PRB-IMP-SMALL"
+      ],
+      [
+       "1",
+       null
+      ],
+      [
+       "100",
+       "PRB-IMP-PERCENT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "One die is thrown. Which of these is a sure event?",
+     "hint": "It must happen on every throw.",
+     "check": "all(n < 7 for n in range(1, 7)) and set([2, 4, 6]) | set([2, 3, 5]) == {2, 3, 4, 5, 6}",
+     "opts": [
+      [
+       "A number less than 7",
+       null
+      ],
+      [
+       "Getting 7",
+       "PRB-IMP-SWAP"
+      ],
+      [
+       "A number less than 6, which happens almost every time",
+       "PRB-IMP-SMALL"
+      ],
+      [
+       "An even number or a prime number",
+       "PRB-IMP-SMALL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "For which value of k can (k - 2)/5 be the probability of an event?",
+     "hint": "It must lie from 0 to 1, so k - 2 is from 0 to 5.",
+     "check": "0 <= (5 - 2)/5 <= 1 and (1 - 2)/5 < 0 and (8 - 2)/5 > 1 and (12 - 2)/5 > 1",
+     "opts": [
+      [
+       "k = 1",
+       "PRB-IMP-RANGE"
+      ],
+      [
+       "k = 8",
+       "PRB-IMP-RANGE"
+      ],
+      [
+       "k = 5",
+       null
+      ],
+      [
+       "k = 12",
+       "PRB-IMP-RANGE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A bag has 4 red balls and nothing else. One ball is drawn. What are P(red) and P(blue)?",
+     "hint": "One is sure, the other impossible.",
+     "check": "4 / 4 == 1 and 0 / 4 == 0",
+     "opts": [
+      [
+       "0 and 1",
+       "PRB-IMP-SWAP"
+      ],
+      [
+       "0.99 and 0.01",
+       "PRB-IMP-SMALL"
+      ],
+      [
+       "4 and 0",
+       "PRB-IMP-RANGE"
+      ],
+      [
+       "1 and 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Sudha says: 'When a die is thrown, the probability of getting 8 is 0.0001 and the probability of getting a number from 1 to 6 is 0.9999, because nothing is ever completely certain.' Judge her answer.",
+     "hint": "Count the favourable outcomes for each.",
+     "check": "len([n for n in range(1, 7) if n == 8]) == 0 and len(range(1, 7)) / 6 == 1",
+     "opts": [
+      [
+       "Right: no event is ever completely certain or impossible",
+       "PRB-IMP-SMALL"
+      ],
+      [
+       "Wrong: getting 8 is impossible, so its probability is 0, and a number from 1 to 6 is sure, so 1",
+       null
+      ],
+      [
+       "Wrong: getting 8 has probability 1 and a number from 1 to 6 has probability 0",
+       "PRB-IMP-SWAP"
+      ],
+      [
+       "Wrong: getting 8 has probability -1, because it cannot happen",
+       "PRB-IMP-RANGE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Which statement is true for every event E?",
+     "hint": "Think of the impossible and the sure event.",
+     "check": "all(0 <= k / 6 <= 1 for k in range(7))",
+     "opts": [
+      [
+       "0 < P(E) < 1",
+       "PRB-IMP-SMALL"
+      ],
+      [
+       "P(E) can be any positive number",
+       "PRB-IMP-RANGE"
+      ],
+      [
+       "0 <= P(E) <= 1",
+       null
+      ],
+      [
+       "0 <= P(E) <= 100",
+       "PRB-IMP-PERCENT"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "13.5a",
+   "seq": 9,
+   "name": "One card from a full deck of 52: suits, colours, face cards (Example 4; Try This pp. 317-318; Exercise 13.1 item 8; Exercise 13.2 item 6)",
+   "mistakes": [
+    {
+     "code": "PRB-CRD-SUIT",
+     "short": "CON",
+     "text": "Works inside one suit instead of the whole deck: divides by 13 instead of by 52, or counts the cards of one suit only"
+    },
+    {
+     "code": "PRB-CRD-ONECARD",
+     "short": "CE",
+     "text": "Miscounts how many cards of a kind there are: counts one ace, one queen or one face card per suit where there are more, or all four jacks where only the jack of hearts is meant"
+    },
+    {
+     "code": "PRB-CRD-ACEFACE",
+     "short": "CON",
+     "text": "Counts the aces as face cards (16 face cards instead of 12)"
+    },
+    {
+     "code": "PRB-CRD-COLOUR",
+     "short": "CON",
+     "text": "Mixes up the colours: counts all four kings as red, takes all black cards as spades, or counts all face cards as red"
+    },
+    {
+     "code": "PRB-CRD-NOT",
+     "short": "CON",
+     "text": "Gives the probability of the opposite event: 'not an ace' when 'an ace' is asked, or the reverse"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "How many face cards are there in a deck of 52 playing cards?",
+     "hint": "King, queen and jack in each of the four suits.",
+     "opts": [
+      [
+       "12",
+       null
+      ],
+      [
+       "4",
+       "PRB-CRD-ONECARD"
+      ],
+      [
+       "16",
+       "PRB-CRD-ACEFACE"
+      ],
+      [
+       "3",
+       "PRB-CRD-SUIT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "One card is drawn from a well-shuffled deck of 52 cards (Example 4). What is the probability that it is an ace?",
+     "hint": "There are 4 aces.",
+     "check": "4 * 13 == 52",
+     "opts": [
+      [
+       "4/13",
+       "PRB-CRD-SUIT"
+      ],
+      [
+       "1/52",
+       "PRB-CRD-ONECARD"
+      ],
+      [
+       "1/13",
+       null
+      ],
+      [
+       "12/13",
+       "PRB-CRD-NOT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "One card is drawn from a well-shuffled deck of 52 cards (Example 4). What is the probability that it is not an ace?",
+     "hint": "52 - 4 cards are not aces.",
+     "check": "(52 - 4) * 13 == 12 * 52 and 13 - 4 == 9",
+     "opts": [
+      [
+       "1/13",
+       "PRB-CRD-NOT"
+      ],
+      [
+       "12/13",
+       null
+      ],
+      [
+       "51/52",
+       "PRB-CRD-ONECARD"
+      ],
+      [
+       "9/13",
+       "PRB-CRD-SUIT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "One card is drawn from a well-shuffled deck of 52 cards (Try This p. 317). What is the probability that it is a queen?",
+     "hint": "One queen in each suit.",
+     "check": "4 * 13 == 52",
+     "opts": [
+      [
+       "1/52",
+       "PRB-CRD-ONECARD"
+      ],
+      [
+       "4/13",
+       "PRB-CRD-SUIT"
+      ],
+      [
+       "12/13",
+       "PRB-CRD-NOT"
+      ],
+      [
+       "1/13",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "One card is drawn from a well-shuffled deck of 52 cards (Try This p. 318). What is the probability that it is a spade?",
+     "hint": "13 spades.",
+     "check": "13 * 4 == 52",
+     "opts": [
+      [
+       "1/2",
+       "PRB-CRD-COLOUR"
+      ],
+      [
+       "1/4",
+       null
+      ],
+      [
+       "1/52",
+       "PRB-CRD-ONECARD"
+      ],
+      [
+       "3/4",
+       "PRB-CRD-NOT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "One card is drawn from a well-shuffled deck of 52 cards (Try This p. 317). What is the probability that it is a face card?",
+     "hint": "12 face cards.",
+     "check": "12 * 13 == 3 * 52 and 16 * 13 == 4 * 52",
+     "opts": [
+      [
+       "3/13",
+       null
+      ],
+      [
+       "1/13",
+       "PRB-CRD-ONECARD"
+      ],
+      [
+       "4/13",
+       "PRB-CRD-ACEFACE"
+      ],
+      [
+       "10/13",
+       "PRB-CRD-NOT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "One card is drawn from a well-shuffled deck of 52 cards (Exercise 13.1 item 8). What is the probability that it is a red king?",
+     "hint": "Kings of hearts and diamonds.",
+     "check": "2 * 26 == 52",
+     "opts": [
+      [
+       "1/13",
+       "PRB-CRD-COLOUR"
+      ],
+      [
+       "1/52",
+       "PRB-CRD-ONECARD"
+      ],
+      [
+       "1/26",
+       null
+      ],
+      [
+       "2/13",
+       "PRB-CRD-SUIT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "One card is drawn from a well-shuffled deck of 52 cards (Try This p. 318). What is the probability that it is a face card of spades?",
+     "hint": "King, queen and jack of spades.",
+     "check": "4 * 13 == 52",
+     "opts": [
+      [
+       "3/13",
+       "PRB-CRD-SUIT"
+      ],
+      [
+       "1/52",
+       "PRB-CRD-ONECARD"
+      ],
+      [
+       "1/13",
+       "PRB-CRD-ACEFACE"
+      ],
+      [
+       "3/52",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "One card is drawn from a well-shuffled deck of 52 cards (Try This p. 318). What is the probability that it is not a face card?",
+     "hint": "52 - 12 cards.",
+     "check": "(52 - 12) * 13 == 10 * 52 and (52 - 16) * 13 == 9 * 52 and (52 - 4) * 13 == 12 * 52",
+     "opts": [
+      [
+       "3/13",
+       "PRB-CRD-NOT"
+      ],
+      [
+       "10/13",
+       null
+      ],
+      [
+       "9/13",
+       "PRB-CRD-ACEFACE"
+      ],
+      [
+       "12/13",
+       "PRB-CRD-ONECARD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "One card is drawn from a well-shuffled deck of 52 cards (Exercise 13.2 item 6). What is the probability that it is a red face card?",
+     "hint": "Hearts and diamonds each have 3 face cards.",
+     "check": "6 * 26 == 3 * 52 and 8 * 13 == 2 * 52",
+     "opts": [
+      [
+       "3/13",
+       "PRB-CRD-COLOUR"
+      ],
+      [
+       "1/26",
+       "PRB-CRD-ONECARD"
+      ],
+      [
+       "3/26",
+       null
+      ],
+      [
+       "2/13",
+       "PRB-CRD-ACEFACE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "One card is drawn from a well-shuffled deck of 52 cards. What is the probability that it is a black card that is not a face card?",
+     "hint": "26 black cards, of which 6 are face cards.",
+     "check": "(26 - 6) * 13 == 5 * 52 and (26 - 2) * 13 == 6 * 52 and (26 - 8) * 26 == 9 * 52 and (13 - 3) * 26 == 5 * 52",
+     "opts": [
+      [
+       "6/13",
+       "PRB-CRD-ONECARD"
+      ],
+      [
+       "5/13",
+       null
+      ],
+      [
+       "9/26",
+       "PRB-CRD-ACEFACE"
+      ],
+      [
+       "5/26",
+       "PRB-CRD-COLOUR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Sita says the probability of drawing the jack of hearts from a full deck is 1/13, because there are 13 hearts. Judge her answer.",
+     "hint": "How many jacks of hearts are there among 52 cards?",
+     "check": "4 * 13 == 52",
+     "opts": [
+      [
+       "Right: one jack among the 13 hearts",
+       "PRB-CRD-SUIT"
+      ],
+      [
+       "Wrong: there are 4 jacks, so it is 4/52",
+       "PRB-CRD-ONECARD"
+      ],
+      [
+       "Wrong: there is one jack of hearts in 52 cards, so it is 1/52",
+       null
+      ],
+      [
+       "Wrong: the jacks of hearts and diamonds are both red, so it is 2/52",
+       "PRB-CRD-COLOUR"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "13.5b",
+   "seq": 10,
+   "name": "Cards taken out or set aside: count what is left before dividing (Exercise 13.1 item 5; Exercise 13.2 item 7)",
+   "mistakes": [
+    {
+     "code": "PRB-RMV-TOTAL",
+     "short": "STEP",
+     "text": "Keeps the old number of cards (52, or 5) as the total after some cards have been taken out or set aside"
+    },
+    {
+     "code": "PRB-RMV-KEEP",
+     "short": "CON",
+     "text": "Still counts a card that was taken out or set aside as a favourable outcome (the ace of hearts after the hearts are removed)"
+    },
+    {
+     "code": "PRB-RMV-FULL",
+     "short": "CON",
+     "text": "Gives the answer for the full deck as if nothing had been taken out (1/4 for a diamond, 1/13 for a queen of the five diamond cards)"
+    },
+    {
+     "code": "PRB-RMV-COUNT",
+     "short": "CE",
+     "text": "Miscounts the cards left: 52 - 13 taken as 40, 5 - 1 taken as 3, or the wrong number of cards removed"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Rahim removes all the hearts from a deck of 52 cards (Exercise 13.1 item 5). How many cards are left?",
+     "hint": "There are 13 hearts.",
+     "check": "52 - 13 == 39",
+     "opts": [
+      [
+       "40",
+       "PRB-RMV-COUNT"
+      ],
+      [
+       "52",
+       "PRB-RMV-TOTAL"
+      ],
+      [
+       "39",
+       null
+      ],
+      [
+       "48",
+       "PRB-RMV-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "After Rahim removes all the hearts, one card is drawn from the remaining cards. What is the probability that it is a red card?",
+     "hint": "Only the diamonds are red now.",
+     "check": "13 * 3 == 39",
+     "opts": [
+      [
+       "1/2",
+       "PRB-RMV-FULL"
+      ],
+      [
+       "26/39",
+       "PRB-RMV-KEEP"
+      ],
+      [
+       "1/3",
+       null
+      ],
+      [
+       "13/52",
+       "PRB-RMV-TOTAL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "After Rahim removes all the hearts, one card is drawn from the remaining cards (Exercise 13.1 item 5). What is the probability that it is an ace?",
+     "hint": "The ace of hearts is gone.",
+     "check": "3 * 13 == 39",
+     "opts": [
+      [
+       "1/13",
+       null
+      ],
+      [
+       "4/39",
+       "PRB-RMV-KEEP"
+      ],
+      [
+       "3/52",
+       "PRB-RMV-TOTAL"
+      ],
+      [
+       "3/40",
+       "PRB-RMV-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "After all the hearts are removed from a deck, which probability is the SAME as for the full deck?",
+     "hint": "Work out each one both ways.",
+     "check": "3 * 52 == 4 * 39 and 13 * 52 != 13 * 39 and 26 * 39 != 13 * 52",
+     "opts": [
+      [
+       "P(a diamond)",
+       "PRB-RMV-FULL"
+      ],
+      [
+       "P(the ace of hearts)",
+       "PRB-RMV-FULL"
+      ],
+      [
+       "P(a red card)",
+       "PRB-RMV-FULL"
+      ],
+      [
+       "P(an ace)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "After Rahim removes all the hearts, what is the probability of drawing the ace of hearts (Exercise 13.1 item 5)?",
+     "hint": "Is the card still in the pack?",
+     "opts": [
+      [
+       "1/52, as for any single card",
+       "PRB-RMV-FULL"
+      ],
+      [
+       "1/39, one card among the 39 left",
+       "PRB-RMV-KEEP"
+      ],
+      [
+       "0, because the ace of hearts is no longer in the pack",
+       null
+      ],
+      [
+       "1/40, one card among the cards left",
+       "PRB-RMV-KEEP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Five cards, the ten, jack, queen, king and ace of diamonds, are shuffled face down and one is picked (Exercise 13.2 item 7). What is the probability that it is the queen?",
+     "hint": "1 queen among 5 cards.",
+     "check": "5 * 1 == 5",
+     "opts": [
+      [
+       "1/13",
+       "PRB-RMV-FULL"
+      ],
+      [
+       "5/52",
+       "PRB-RMV-TOTAL"
+      ],
+      [
+       "1/5",
+       null
+      ],
+      [
+       "1/4",
+       "PRB-RMV-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The queen is drawn from the five diamond cards and put aside. A second card is picked from the rest (Exercise 13.2 item 7). What is the probability that it is the ace?",
+     "hint": "4 cards are left.",
+     "check": "5 - 1 == 4",
+     "opts": [
+      [
+       "1/5",
+       "PRB-RMV-TOTAL"
+      ],
+      [
+       "1/4",
+       null
+      ],
+      [
+       "1/13",
+       "PRB-RMV-FULL"
+      ],
+      [
+       "1/3",
+       "PRB-RMV-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The queen is put aside and a second card is picked from the other four (Exercise 13.2 item 7). What is the probability that the second card is the queen?",
+     "hint": "Where is the queen now?",
+     "check": "5 - 1 == 4",
+     "opts": [
+      [
+       "1/5",
+       "PRB-RMV-FULL"
+      ],
+      [
+       "1/4",
+       "PRB-RMV-KEEP"
+      ],
+      [
+       "0",
+       null
+      ],
+      [
+       "1/13",
+       "PRB-RMV-FULL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "All four kings are removed from a deck of 52 cards and one card is drawn. What is the probability that it is a face card?",
+     "hint": "8 face cards among 48 cards.",
+     "check": "8 * 6 == 48 and 12 * 4 == 48 and 8 * 13 == 2 * 52",
+     "opts": [
+      [
+       "1/4",
+       "PRB-RMV-KEEP"
+      ],
+      [
+       "2/13",
+       "PRB-RMV-TOTAL"
+      ],
+      [
+       "3/13",
+       "PRB-RMV-FULL"
+      ],
+      [
+       "1/6",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "All 12 face cards are removed from a deck of 52 cards, and one card is drawn from the rest. What is the probability that it is a red number card (2 to 10)?",
+     "hint": "Red number cards: 9 hearts and 9 diamonds; how many cards are left?",
+     "check": "18 * 20 == 9 * 40 and 18 * 26 == 9 * 52 and 26 * 20 == 13 * 40 and 18 * 7 == 3 * 42",
+     "opts": [
+      [
+       "9/20",
+       null
+      ],
+      [
+       "9/26",
+       "PRB-RMV-TOTAL"
+      ],
+      [
+       "13/20",
+       "PRB-RMV-KEEP"
+      ],
+      [
+       "3/7",
+       "PRB-RMV-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "All the hearts are removed from a deck. Ravi says the probability of drawing a diamond is still 1/4. Meena says it is 13/39 = 1/3. Who is right?",
+     "hint": "How many cards are left, and how many are diamonds?",
+     "check": "13 * 3 == 39",
+     "opts": [
+      [
+       "Ravi: taking out hearts does not change the chance of a diamond",
+       "PRB-RMV-FULL"
+      ],
+      [
+       "Neither: it is 13/40",
+       "PRB-RMV-COUNT"
+      ],
+      [
+       "Neither: it is 26/39, because hearts and diamonds are both red",
+       "PRB-RMV-KEEP"
+      ],
+      [
+       "Meena",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The four aces are removed from a deck of 52 cards and one card is drawn from the rest. What are the probability of a spade and the probability of an ace?",
+     "hint": "48 cards are left, 12 of them spades.",
+     "check": "12 * 4 == 48 and 52 - 4 == 48",
+     "opts": [
+      [
+       "13/48 and 0",
+       "PRB-RMV-KEEP"
+      ],
+      [
+       "1/4 and 1/13",
+       "PRB-RMV-FULL"
+      ],
+      [
+       "1/4 and 0",
+       null
+      ],
+      [
+       "12/52 and 0",
+       "PRB-RMV-TOTAL"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
