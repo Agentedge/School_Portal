@@ -1,0 +1,160 @@
+# Class 10 Mathematics, Chapter 7: Coordinate Geometry
+
+Source: SCERT Telangana, *Mathematics, Class X*, first published 2014, 2024-25 impression, pp. 163-194.
+Official copy: https://scert.telangana.gov.in/pdf/publication/ebooks/10%20mathematics%20em%202024-25.pdf
+Read on 2026-12-10. No 2026-27 dated copy could be found online. The school (Stephen) confirmed on
+9 Dec 2026 that the syllabus is unchanged for 2026-27. That is his word, not a page-by-page comparison;
+a teacher should still check this topic list against the book used in class.
+
+Textbook sections (page numbers as far as the online copy shows them; they may be off by a page):
+7.1 Introduction (the knight's moves on a chess board, Do This, p. 163); 7.2 Distance between two points
+(points on the X-axis and on the Y-axis, Do This, Try This, Think and Discuss, pp. 164-165); 7.3 Distance between
+two points on a line parallel to an axis (Examples 1 and 2, Do This, the right triangle AOB, Do This, Try This,
+pp. 165-166); 7.4 Distance between any two points (Ramu's Think and Discuss, the distance formula, Example 3, Do This,
+Try This, Sridhar's Think and Discuss, Examples 4 to 9, Exercise 7.1 pp. 167-172); 7.5 Section formula (the relay
+tower between two towns, the formula, the ratio k : 1, the mid-point, Examples 10 and 11, Do This, pp. 173-175);
+7.6 Points of trisection (Example 12, Do This, Try This on medians, p. 176-177); 7.7 Centroid (formula, Examples 13
+to 17, Think and Discuss, Exercise 7.2 pp. 177-181); 7.8 Area of a triangle (pp. 182-188: the formula, Examples 18 to
+20, 7.8.1 collinearity, Examples 21 and 22, 7.8.2 Heron's formula, Exercise 7.3); 7.9 Straight lines (2x + 3y = 12,
+7.9.1 slope, 7.9.2 slope of the line joining two points, Examples 23 and 24, Exercise 7.4 pp. 188-193); Optional
+Exercise (p. 193); What we have discussed (p. 194). Chapter 8 (Similar Triangles) starts on p. 195.
+
+The online copy loses a great many minus signs in this chapter, and some root signs and fraction bars. Where the
+printed working makes a sign certain, the item is used and the answer is recomputed by the checker. Where it does not,
+the numbers are used only as our own and the question does not name the book's item. The online copy prints no answers
+for Exercises 7.1 to 7.4.
+
+## Topic list (22 topics, all unverified)
+
+| Block | Seq | Code | Topic | Status |
+|---|---|---|---|---|
+| A | 1 | 7.2a | Distance between two points on the same axis: \|x₂ - x₁\| on the X-axis, \|y₂ - y₁\| on the Y-axis (Do This, Try This pp. 164-165) | 12 questions drafted |
+| A | 2 | 7.3a | Distance between two points on a line parallel to an axis (Examples 1 and 2, Do This p. 166) | 12 questions drafted |
+| A | 3 | 7.3b | A point on the X-axis and a point on the Y-axis; distance from the origin √(x² + y²) (triangle AOB, Do This, Try This p. 166; Ramu p. 167) | 12 questions drafted |
+| A | 4 | 7.4a | The distance formula for any two points (Example 3, Do This, Try This, Think and Discuss p. 168; Exercise 7.1 items 1 and 2) | 12 questions drafted |
+| B | 5 | 7.4b | Collinear or a triangle? Using AB + BC = AC (Examples 4, 5 and 7; Exercise 7.1 items 3 and 13) | to do |
+| B | 6 | 7.4c | Which triangle or quadrilateral? Isosceles, equilateral, square, rhombus, parallelogram from the side and diagonal lengths (Example 6; Exercise 7.1 items 4 to 8) | to do |
+| B | 7 | 7.4d | An unknown coordinate from a given distance; the radius of a circle (Exercise 7.1 items 10 to 12) | to do |
+| B | 8 | 7.4e | Equidistant points: the relation between x and y, a point on an axis equally far from two points (Examples 8 and 9; Exercise 7.1 items 9, 14 and 16) | to do |
+| C | 9 | 7.5a | The section formula: the point dividing AB internally in m₁ : m₂, and in k : 1 (the relay tower, Example 10, Do This p. 175; Exercise 7.2 item 1) | to do |
+| C | 10 | 7.5b | The mid-point; finding an end of a segment from its mid-point (Example 11, Do This p. 175; Exercise 7.2 item 5) | to do |
+| C | 11 | 7.6a | Points of trisection; dividing a segment into four equal parts; AP = (3/7) AB (Example 12, Do This p. 176; Exercise 7.2 items 2, 6, 7 and 8) | to do |
+| D | 12 | 7.6b | Finding the ratio; where a segment meets an axis; working back to an end point (Examples 14 and 15; Exercise 7.2 items 3, 11 and 12) | to do |
+| D | 13 | 7.7a | Medians and the centroid ((x₁ + x₂ + x₃)/3, (y₁ + y₂ + y₃)/3), dividing each median 2 : 1 (Try This p. 177, Example 13, Do This; Exercise 7.2 item 10) | to do |
+| D | 14 | 7.7b | A parallelogram from diagonals that bisect each other; finding a missing vertex (Examples 16 and 17; Exercise 7.2 item 4) | to do |
+| E | 15 | 7.8a | Area of a triangle: base and height for O, a point on each axis; the formula ½ \|x₁(y₂ - y₃) + x₂(y₃ - y₁) + x₃(y₁ - y₂)\| (Examples 18 and 19, Do This p. 184; Exercise 7.3 item 1) | to do |
+| E | 16 | 7.8b | Area of a quadrilateral by cutting it into two triangles; the triangle of mid-points (Example 20, Try This p. 185; Exercise 7.3 items 3 and 4) | to do |
+| E | 17 | 7.8.1a | Collinear points give zero area; finding k so that three points are collinear (Think and Discuss p. 185, Examples 21 and 22, Do This p. 186; Exercise 7.3 item 2) | to do |
+| E | 18 | 7.8.2a | Heron's formula, s = (a + b + c)/2 (worked example 12 m, 9 m, 15 m, Do This p. 187) | to do |
+| F | 19 | 7.9a | A linear equation is a straight line: points on 2x + 3y = 12, where a line meets the axes (section 7.9, Do This, Think and Discuss p. 190) | to do |
+| F | 20 | 7.9.1a | Slope as change in y ÷ change in x; the steeper line has the greater slope; m = tan θ (activity pp. 190-191) | to do |
+| F | 21 | 7.9.2a | Slope of the line joining two points (Example 23, Do This p. 192; Exercise 7.4) | to do |
+| F | 22 | 7.9.2b | Lines parallel to the axes (slope 0, slope not defined); an unknown coordinate from a given slope (Try This, Think and Discuss p. 192, Example 24) | to do |
+
+At 5 Easy + 4 Medium + 3 Hard, 22 topics are 264 questions: A 48, B 48, C 36, D 36, E 48, F 48.
+Block A is drafted (48). None is loaded and none has been read by a teacher.
+No topic is blocked for pictures so far. Section 7.1 (the knight's moves) is not used: its points are read from a
+picture of a chess board. Exercise 7.1 item 15 (four friends on a grid) is not used: its coordinates are only in a
+picture.
+
+Notes for the later blocks (from the first reading; re-read the pages before writing, and expect lost minus signs):
+- 7.4: Example 4 (A(4, 2), B(7, 5), C(9, 7): AB = 3√2, BC = 2√2, AC = 5√2, collinear; the signs agree with the
+  working); Example 5 (P, Q, R printed as (3, 2), (2, 3), (2, 3): signs lost; the printed lengths are about 7.07, 7.21
+  and 1.41, a scalene triangle); Example 6 (the square: sides √34, diagonals √68; signs lost); Example 7 (desks
+  A(3, 1), B(6, 4), C(8, 6): 3√2 + 2√2 = 5√2, in a line); Example 8 ((x, y) equally far from (7, 1) and (3, 5):
+  x - y = 2); Example 9 (on the Y-axis, equally far from A(6, 5) and B(-4, 3): (0, 9), both distances √52).
+  Exercise 7.1 has 16 items; many have lost signs (item 1, item 5, item 8 and others); item 16 repeats Example 8.
+- 7.5 to 7.7: the relay tower P(12, 5) on the way from A(0, 0) to B(36, 15), dividing it 1 : 2; Example 10 (printed
+  answer (7, 3) for the points (4, 3) and (8, 5) in 3 : 1, so a sign is lost: (4, -3) gives (7, 3)); Example 11 (mid-point
+  of (3, 0) and (-1, 4) is (1, 2)); Example 12 (trisection, signs lost); Example 13 (centroid printed as (2, 1); signs are
+  lost: the vertices (3, -5), (-7, 4), (10, -2) would give (2, -1), so check the printed page); Example 14 ((-4, 6) divides A(-6, 10) and B(3, -8) in 2 : 7);
+  Example 15 (the Y-axis divides the join in 5 : 1; the points are garbled); Examples 16 and 17 (parallelogram, mid-points
+  of the diagonals (15/2, 5/2), p = 7). Exercise 7.2 has 12 items.
+- 7.8: A(0, 4), B(6, 0), O: area 12; Example 18 (printed (1, 1), (4, 6), (3, 5) with answer 24: signs lost, probably
+  (1, -1), (-4, 6), (-3, -5)); Example 19 (answer 2); Example 20 (quadrilateral, 53 + 19 = 72); Example 22 (b = -1,
+  from 4b + 4 = 0); Heron: sides 12, 9, 15 give s = 18 and area 54 m². Exercise 7.3 item 5 is garbled.
+- 7.9: Meena's table for 2x + 3y = 12 ((0, 4), (3, 2), (6, 0), (-3, 6)); Example 23 (slope of (2, 3) to (4, 5) is 1);
+  Example 24 (slope of P(2, 5) to Q(x, 3) is 2: printed x = 1). Exercise 7.4 has eight pairs; (vii) is garbled.
+
+## Block A briefs
+
+Textbook facts used (pp. 164-168): points on the X-axis have y = 0 and the distance between A(x₁, 0) and B(x₂, 0) is
+|x₂ - x₁| (A(2, 0), B(6, 0): 4 units); on the Y-axis |y₂ - y₁| (A(0, 2), B(0, 7): 5 units); Do This p. 164 (where
+(4, 0), (2, 0), (6, 0), (8, 0) lie; (4, 0) and (6, 0); (-4, 0) and (-8, 0)); Try This p. 165 ((0, 3) and (0, 6);
+(0, -3) and (0, -8)); section 7.3 (points with the same y-coordinate lie on a line parallel to the X-axis, distance
+|x₂ - x₁|; same x-coordinate, parallel to the Y-axis, |y₂ - y₁|); Example 2; the right triangle AOB with A(4, 0),
+B(0, 3): AB = 5; Do This p. 166 (A(2, 0), B(0, 4); P(0, 5), Q(12, 0)); Try This p. 166 (O and A(7, 4)); Ramu's two
+Think and Discuss items p. 167 (OP = √(x₁² + y₁²); AB = √((x₁ - x₂)² + (y₁ - y₂)²)); the distance formula; Example 3
+(A(4, 3), B(8, 6): 5 units); Try This p. 168 (A(1, 3), B(4, 4) to two decimal places); the second Think and Discuss
+p. 168 (P(4, 1) and Q(-5, -2)); Exercise 7.1 item 2 ((0, 0) and (36, 15)).
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for these items. The answers used here are worked out and recomputed by the
+   checker: (-4, 0) and (-8, 0): 4; (0, 3) and (0, 6): 3; (0, -3) and (0, -8): 5;
+   A(2, 0), B(0, 4): 2√5; P(0, 5), Q(12, 0): 13; O and (7, 4): √65; A(1, 3), B(4, 4): √10 = 3.16; P(4, 1), Q(-5, -2):
+   √90 = 3√10, about 9.5; (0, 0) and (36, 15): 39.
+2. Example 2 prints A(8, 3), B(4, 3) but its working reads |4 [sign lost] 8| = 12 and says the points are in different
+   quadrants, so 7.3a question 6 reads it as A(8, 3) and B(-4, 3) (12 units) and does not name it as Example 2.
+3. Sridhar's Think and Discuss (p. 168) prints T(5, 2) and R(4, 1) with his answer 9.5, which cannot be right as printed
+   (signs are lost). It is not used. Its second half, P(4, 1) and Q(-5, -2), is printed with signs and is 7.4a
+   question 7; its answer is ours (3√10, about 9.5, which matches Sridhar's 9.5).
+4. The Do This lists on p. 166 ((3, 8), (6, 8); (4, 3), (8, 3); (3, 4), (3, 8); (5, 8), (5, 12)) and on p. 168 ((7, 8)
+   and (2, 3); (8, 6) and (2, 0)) and Exercise 7.1 item 1 may have lost minus signs. Where they are used (7.3a questions
+   2, 3 and 5; 7.4a questions 6 and 9) they are our own numbers and the question does not name the book's item.
+5. Our own numbers, all recomputed: (-3, 0) and (5, 0); P on the Y-axis 5 from (0, 2); A(-6, 0) with AB = 10;
+   P(-2, 0), Q(3, 0), R(9, 0); Ravi's (-5, 0) and (-9, 0); (-2, -5) and (-2, 4); A(-3, 6), B(4, 6); P(2, -1) with
+   PQ = 6; Shyam's (7, -2) and (7, 6); A(-3, 2), B(5, 2), C(5, k); A(6, 0), B(0, 8); (8, 15); (-5, 12); (-6, -8);
+   A(a, 0), B(0, 6) with AB = 10; Kiran's (-9, 12); O, A(9, 0), B(0, 12); Meena's A(-3, 4), B(5, -2); (a, b) and
+   (-a, -b) (the book's Exercise 7.1 item 1 (iv) probably asks this, but its signs are lost); (1, 2) and (4, 6);
+   A(1, 1), P(4, 5), Q(-4, 1).
+6. Rani (7.2a question 9), Ravi, Shyam, Kiran and Meena are our own names; Ramu is the book's.
+7. 7.3b question 9 asks why Ramu's formula is right; the answer (Pythagoras in the right triangle with legs |x₁| and |y₁|)
+   is ours, written from the book's derivation of the distance formula.
+8. The page numbers in this file come from the online copy and may be off by one. The questions name sections
+   (section 7.2, section 7.3) rather than pages.
+9. The small 1 and 2 in x₁, y₂, the raised 2 (x²) and the root sign √ are typed as special characters. Check that they
+   show properly on the school's phones.
+10. The blind solver (a separate agent, without the key) agreed with the key on 48 of 48 and found no question with no
+    correct option or two defensible ones. Points it raised and what was done: the key letters were in the same order in
+    every topic (now a different order in each); 7.3a question 1 had an option ("the X-axis, but only when y₁ = 0") that
+    a strict student could argue about (replaced); 7.4a question 12 assumed one point was nearer (the question now asks
+    "or are they equally far?") and one wrong option there made little sense (now "AQ = 25 units", the forgotten root);
+    7.2a question 11 used the same points as question 4 (now (-5, 0) and (-9, 0)); 7.3b question 3 asked the formula
+    that question 9 gives away (question 3 is now the distance of (8, 15) from the origin). The changed questions were
+    solved again here, not by the separate agent.
+11. Questions that give away one another (the quiz picker must not serve them in one sitting): 7.4a question 5 with
+    question 1 (the formula is printed in question 5); 7.3a question 11 with question 4 (|y₂ - y₁|); 7.2a question 9
+    with questions 3 and 6 (the method |7 - 2|); 7.2a question 5 with question 2. Across topics: 7.3b question 9 with
+    7.4a question 1 (both rest on Pythagoras).
+
+### 7.2a Distance between two points on the same axis
+- Core idea: two points on the X-axis differ only in x, so the distance is |x₂ - x₁|; on the Y-axis it is |y₂ - y₁|.
+- Must know: a point with y = 0 is on the X-axis; subtract, do not add; take the absolute value (a distance is never negative); -8 - (-4) = -4; there are two points at a given distance, one on each side.
+- Easy tests: where the Do This points lie, A(2, 0) to B(6, 0), (0, 3) to (0, 6), (-4, 0) to (-8, 0), the general rule.
+- Medium tests: (0, -3) to (0, -8), (-3, 0) to (5, 0), the two points 5 from (0, 2), Rani's -5.
+- Hard tests: B from A(-6, 0) and AB = 10, judging Ravi's 14, PQ + QR = PR.
+- Named mistakes: NOABS, ADD, NEGSUB, WRONGCOORD, WHERE, FROMORIGIN.
+
+### 7.3a Distance between two points on a line parallel to an axis
+- Core idea: when the y-coordinates are equal the line is parallel to the X-axis and the distance is |x₂ - x₁|; when the x-coordinates are equal it is parallel to the Y-axis and the distance is |y₂ - y₁|.
+- Must know: subtract the coordinates that change, not the equal ones; same y means parallel to the X-axis (not the Y-axis); |-4 - 8| = 12.
+- Easy tests: which axis, (3, 8) to (6, 8), (3, 4) to (3, 8), the rule for equal x, (5, 8) to (5, 12).
+- Medium tests: A(8, 3) to B(-4, 3), (-2, -5) to (-2, 4), which pair is parallel to the Y-axis, A(-3, 6) and B(4, 6).
+- Hard tests: Q from P(2, -1), judging Shyam's 0, finding k from BC = AB.
+- Named mistakes: WRONGPAIR, SIGN, WHICHLINE, NOABS, ADD.
+
+### 7.3b A point on each axis; distance from the origin
+- Core idea: O, a point on the X-axis and a point on the Y-axis make a right triangle, so the distance is √(a² + b²); in the same way OP = √(x² + y²).
+- Must know: square, add, then take the root; (-5)² = 25; √20 = 2√5; working backwards gives two answers, one on each side.
+- Easy tests: A(4, 0) to B(0, 3), P(0, 5) to Q(12, 0), (8, 15) from O, (7, 4) from O, A(6, 0) to B(0, 8).
+- Medium tests: A(2, 0) to B(0, 4), (-5, 12), (-6, -8), why Ramu's formula is right.
+- Hard tests: a from AB = 10, judging Kiran's √63, the perimeter of OAB.
+- Named mistakes: NOSQRT, ADDLEGS, DIFFSQ, NEGSQ.
+
+### 7.4a The distance formula for any two points
+- Core idea: AB = √((x₂ - x₁)² + (y₂ - y₁)²), from Pythagoras in the right triangle whose other sides are parallel to the axes.
+- Must know: x with x, y with y; the order of subtraction does not matter once squared; 5 - (-3) = 8; do not forget the root; √50 = 5√2, √72 = 6√2.
+- Easy tests: the formula, Example 3, Exercise 7.1 item 2, Try This (3.16), why Ramu's order also works.
+- Medium tests: (7, 8) to (2, 3), P(4, 1) to Q(-5, -2), the pair as far apart as (1, 2) and (4, 6), (8, 6) to (2, 0).
+- Hard tests: judging Meena's 2√10, (a, b) to (-a, -b), which of P and Q is nearer to A(1, 1).
+- Named mistakes: MIXPAIR, NOSQRT, ADDDIFF, SIGN, SUBSQ, SURD.
