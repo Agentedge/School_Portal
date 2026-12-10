@@ -1,0 +1,122 @@
+# Class 10 Mathematics, Chapter 12: Applications of Trigonometry
+
+Source: SCERT Telangana, *Mathematics, Class X*, first published 2014, 2024-25 impression, pp. 298-308.
+Official copy: https://scert.telangana.gov.in/pdf/publication/ebooks/10%20mathematics%20em%202024-25.pdf
+Read on 2026-12-10. No 2026-27 dated copy could be found online. The school (Stephen) confirmed on
+9 Dec 2026 that the syllabus is unchanged for 2026-27. That is his word, not a page-by-page comparison;
+a teacher should still check this topic list against the book used in class.
+
+Textbook sections (page numbers as far as the online copy shows them; they may be off by a page):
+12.1 Introduction (Mount Everest 8848 m, the Kuntala waterfall in Adilabad district 147 feet; Vijaya and the palm tree:
+the line of sight, the horizontal line and the tree make a right triangle, and she needs one side and one angle;
+line of sight, horizontal line, angle of elevation, angle of depression with the borewell seen from the school
+building, pp. 298-299; the theodolite and the Great Trigonometric Survey, p. 299);
+12.2 Drawing figures to solve problems (the three assumptions: objects as lines, angles from the horizontal line, the
+observer's height neglected when not given, p. 299; Examples 1 to 3, figures only: the clock tower, Rinky's balcony,
+the balloon and its rope, pp. 299-300; Do This: the kite, the river seen from a tree; Think and Discuss: which ratio
+for the school building and for the ladder, p. 301; Example 4, the electric pole, 8 m and 60 degrees, answer 8 x root 3 m;
+Example 5, the helicopter at 500 m and 45 degrees, answer 500 x root 2 m, pp. 301-302); Exercise 12.1, ten items
+(pp. 302-303); 12.3 Problems with two right triangles (the palm tree from two points 11 m apart at 30 and 45 degrees,
+height 11/(root 3 - 1) m, and adding the girl's height, p. 304; Example 6, the 30 m temple seen from both sides at 30
+and 60 degrees, answer 40 x root 3 m; Example 7, the car and the tower, depression from 30 to 60 degrees in 6 seconds,
+answer 3 seconds, pp. 305-306); Exercise 12.2, ten items (pp. 306-307); Optional Exercise, six items (pp. 307-308);
+What we have discussed and the clinometer project (p. 308).
+
+The online copy loses the theta signs in Examples 1 to 3, the Do This and the Think and Discuss, prints the 60 of
+Exercise 12.2 item 1 as "600", loses the minus sign in the palm-tree answer 11/(root 3 - 1) and part of Optional
+Exercise item 6, and prints no answers for any exercise, Do This or Think and Discuss item; only Examples 4 to 7 and the
+palm tree have printed answers.
+
+## Topic list (13 topics, all unverified)
+
+| Block | Seq | Code | Topic | Status |
+|---|---|---|---|---|
+| A | 1 | 12.1a | Line of sight, horizontal line, angle of elevation and angle of depression; one side and one angle are needed (pp. 298-299) | 12 questions drafted |
+| A | 2 | 12.2a | Drawing the figure: the three assumptions, where the right angle and the angles go, angle of depression = angle of elevation at the other end (Examples 1 to 3, Do This; pp. 299-301) | 12 questions drafted |
+| A | 3 | 12.2b | Choosing the ratio that links the known side and the side wanted (Think and Discuss p. 301; the method of Examples 4 and 5) | 12 questions drafted |
+| A | 4 | 12.2c | One right triangle with an angle of elevation: height, distance, or the angle from two sides (Example 4; Exercise 12.1 items 1 and 4) | 12 questions drafted |
+| B | 5 | 12.2d | One right triangle with an angle of depression (Example 5; Exercise 12.1 item 6) | to do |
+| B | 6 | 12.2e | Lengths along a slope: slides, ropes, ladders, boats (Exercise 12.1 items 3, 5, 7, 8) | to do |
+| B | 7 | 12.2f | Two steps in one figure: the broken tree, the observer's height, the height of a triangle for its area (Exercise 12.1 items 2, 9, 10; Optional Exercise item 5) | to do |
+| C | 8 | 12.3a | Two points on the same side of one object: the palm tree (11 m, 30 and 45 degrees); Exercise 12.2 items 1 and 2 | to do |
+| C | 9 | 12.3b | Observers on both sides, or a point between two objects: Example 6; Exercise 12.2 item 7 | to do |
+| C | 10 | 12.3c | Two angles from one point: elevation and depression from a building top, the statue on a pedestal (Exercise 12.2 items 3, 4) | to do |
+| D | 11 | 12.3d | A moving object, time and speed: Example 7; Exercise 12.2 item 9; Optional Exercise item 1 | to do |
+| D | 12 | 12.3e | Two heights from two angles: the tower and the building (Exercise 12.2 items 6, 10) | to do |
+| D | 13 | 12.3f | The wire cut shorter, complementary angles, the cone from the iron ball (Exercise 12.2 items 5, 8; Optional Exercise item 4) | to do |
+
+Not used: Examples 1 to 3 and the Do This ask only for figures (used as words in 12.2a, not drawn); Optional Exercise
+item 2 (the lighthouse with angles a, 2a and 3a) and item 3 (the cupboard, whose angle is not a table angle) go beyond
+what the chapter's worked examples teach; Optional Exercise item 6 is too garbled online to be read with certainty; the
+clinometer project (p. 308).
+
+## Block A briefs
+
+Textbook facts used (pp. 298-303): Vijaya imagines the line from the top of the palm tree to her eye and the
+horizontal line from her eye to the tree; with the tree they make a right triangle, and she needs one side and one
+angle (p. 298). The line of sight joins the eye to the point viewed; the horizontal line is the level line from the
+eye; the angle of elevation is between the line of sight and the horizontal line when the object is above it (the
+head is raised); the angle of depression when it is below (the head is lowered; the borewell seen from the school
+building) (pp. 298-299). Assumptions: towers, trees, buildings, ships and mountains are taken as lines; angles are
+measured from the horizontal line; the observer's height is neglected if not given (p. 299). Example 2: Rinky on the
+first floor, x m high, sees a flower at depression theta, and angle DAC = angle BCA (why?) (p. 300). Example 3: the
+balloon seen at elevation theta1 and the foot of its rope at depression theta2 from a building h feet high, angle ADB =
+angle DAE (why?) (p. 300). Do This: the kite and its thread; the tree of height h by a river of width d, banks seen at
+depressions theta1 < theta2 (p. 301). Think and Discuss: which ratio for the height of the school building from d
+metres; which ratio for the height a ladder of length x reaches (p. 301). Example 4: OB = 8 m, angle AOB = 60 degrees,
+tan 60 degrees = h/8, h = 8 x root 3 m; Example 5: OA = 500 m, depression 45 degrees, sin 45 degrees = 500/x,
+x = 500 x root 2 m (pp. 301-302). Exercise 12.1 items 1 (15 m, 45 degrees), 4 (15 m pole, shadow 15 x root 3 m),
+5 (10 m pole, ropes at 30 degrees to the pole), 6 (6 m building, arrow at depression 60 degrees), 7 (9 m pole, 1.8 m
+below the top, ladder at 60 degrees), 8 (boat 600 m at 60 degrees to the bank) (pp. 302-303).
+
+Core ideas and must-knows:
+- 12.1a: the line of sight goes from the eye to the object; both angles are measured from the horizontal line at the
+  eye, never from the upright line; looking up gives an angle of elevation, looking down an angle of depression; one
+  side and one angle of the right triangle give the rest; walking nearer makes the angle of elevation larger.
+- 12.2a: the object is a line and stands upright, so the right angle is at its foot; the angle of depression from the
+  top equals the angle of elevation at the bottom (alternate angles between parallel horizontal lines); a thread,
+  ladder, rope or line of sight is the hypotenuse; the observer's height is added only when it is given; the nearer
+  point is seen at the larger angle.
+- 12.2b: height and ground distance: tan; height and the slanting length: sin; ground distance and the slanting
+  length: cos; write the ratio the right way up (tan = opposite / adjacent).
+- 12.2c: h = d x tan theta and d = h / tan theta; tan theta = h/d gives the angle, with tan 30 degrees = 1/root 3,
+  tan 45 degrees = 1, tan 60 degrees = root 3; the line of sight is found with sin or cos, or by Pythagoras.
+
+Named mistakes: in the batch file `batches/class10_mathematics_ch12_blockA.json` (5 for 12.1a, 5 for 12.2a, 4 for
+12.2b, 5 for 12.2c), each with its detailed code and the Mathematics short code.
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 12.1. The answers used are worked out here: item 1: 15 m; item 4:
+   30 degrees; item 5: the rope is 20/(root 3) m; item 6: 4 x root 3 m; item 7: the ladder is 4.8 x root 3 m (about
+   8.31 m) and its foot is 2.4 x root 3 m (about 4.16 m) from the pole; item 8: 300 x root 3 m. In this block items 5
+   to 8 are used only to ask which equation to write (12.2b); the lengths themselves come in Block B.
+2. Exercise 12.1 item 5 is read as "each rope makes 30 degrees with the pole", so the angle is at the top of the pole
+   and the pole is the side next to it (cos 30 degrees = 10/L). If the printed book says "with the ground", 12.2b
+   question 6 must change.
+3. The theta signs of Examples 1 to 3 and the Do This are lost online; the questions write "theta", "theta1" and
+   "theta2" as the book's figures name them (from the printed working "angle ADB = angle DAE").
+4. In Example 3 the questions take the rope as straight and upright, and name E as the point of the rope level with
+   the top of the building, as the printed working suggests.
+5. Our own numbers, all recomputed by the checker: Ravi's line of sight at 60 degrees to the vertical, Meena's 10 m
+   building and 25 m tower, Vijaya 20 m from the tree walking 5 m nearer, Ravi's kite at 40 degrees, Meena and Ravi at
+   35 degrees, Rinky's balcony at 6 m and 30 degrees, the balloon figure with 20 m, 30 and 45 degrees, the 60 m kite
+   thread with the hand 1 m up, the 30 m kite, the 20 m tower at 30 degrees, the 18 m wire, the 20 m tower at 60
+   degrees, the 30 m tower, the 30 m tree distance, the 20 x root 3 m tower, the 24 m tower, the 10 x root 3 m tree,
+   the shadow 5 x root 3 m, the 12 m pole distance.
+6. Every name not in the book (Ravi, Sita, Hari, Meena, Arun, Lalitha, Sudha) is ours; Vijaya, Rinky and Rajender are
+   the book's.
+7. For the quiz picker: 12.2b questions 2 and 3 (one ladder) go together; 12.2c question 11 extends question 1
+   (Example 4) and question 10 works back from question 4 (Exercise 12.1 item 4), so do not show them one after the
+   other.
+8. Blind checks by separate agents (CONTRACT rule 15): blind solve 48 of 48 agreed; tag check 139 of 144 agreed, and all
+   five differences were fixed: 12.1a question 1 option C ("the vertical line through her eye") is now tagged
+   HTD-DEF-LINE, whose description now names the upright line; 12.2b question 11 option B is now tagged HTD-RAT-SINCOS;
+   12.2c questions 1 and 5 have a new option in place of one that two mistakes could explain (8 m from tan 60 degrees
+   taken as 1; 15 m from 30 x sin 30 degrees); 12.2c question 11 option B (16/root 3 m) is now tagged HTD-ELEV-TABLE
+   (cos 60 degrees taken as root 3 / 2), and that mistake's description now says so. Also fixed after the solve:
+   12.2a question 8 had two options saying "the far bank" (one is now "both banks at the same angle"); 12.2c question
+   10 had a length (15 m) among the angle options (all four options now give the pole and the angle); 12.1a question 5
+   had a right option much longer than the others; 12.2b question 5 had a made-up ratio as an option (now cos theta =
+   h/s); 12.2a question 10 now says the person's height is not given. The changed options were checked again here, not
+   by the agents. Kept as it is: 12.2a question 12 option B (30 x root 3 + 1 m) is tagged HTD-FIG-SIDE (the ground
+   distance taken as the height); the agent noted it could also come from using the angle at the kite.
