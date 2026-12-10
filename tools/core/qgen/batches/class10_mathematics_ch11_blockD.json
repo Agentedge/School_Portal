@@ -1,0 +1,1010 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 11,
+ "chapter_name": "Trigonometry",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 11.3 Examples 4 to 7 and the Think and Discuss on p. 288 (pp. 286-288) and Exercise 11.2 items 5 and 6 (p. 289). The online copy loses the root signs in Examples 4 and 5 (Example 5 prints a garbled line before its clear answer, chord = 6 cm) and prints no answers for Exercise 11.2 or the Think and Discuss (the answers used are worked out here). The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "D - finding sides from a known angle, finding angles from sides, two angles from two equations",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "11.3e",
+   "seq": 11,
+   "name": "Finding sides from a known angle: Examples 4 and 5; Exercise 11.2 item 5 (pp. 286-289)",
+   "mistakes": [
+    {
+     "code": "TRIG-SIDE-RATIO",
+     "short": "CON",
+     "text": "Picks a ratio that does not link the known side and the side wanted, for example uses sin when neither side is the hypotenuse, or treats a leg as the hypotenuse"
+    },
+    {
+     "code": "TRIG-SIDE-ANGLE",
+     "short": "CON",
+     "text": "Reads the sides from the other acute angle, so uses tan 60° where tan 30° is needed (or the other way round)"
+    },
+    {
+     "code": "TRIG-SIDE-INVERT",
+     "short": "STEP",
+     "text": "Solves the equation upside down: from 5/BC = 1/(square root of 3) writes BC = 5/(square root of 3), or from 1/2 = 5/AC writes AC = 5/2"
+    },
+    {
+     "code": "TRIG-SIDE-TABLE",
+     "short": "SE",
+     "text": "Uses a wrong value from Table 11.1, for example sin 30° = (square root of 3)/2 or tan 30° = 2/(square root of 3)"
+    },
+    {
+     "code": "TRIG-SIDE-CHORD",
+     "short": "STEP",
+     "text": "In the chord of Example 5, forgets that the perpendicular from the centre halves the angle and the chord: uses 60° in place of 30°, gives half the chord, or puts the whole chord where half is meant"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 4: in triangle ABC the right angle is at B, AB = 5 cm and angle ACB = 30°. Find AC.",
+     "hint": "AB is opposite angle C and AC is the hypotenuse, so sin 30° = AB/AC.",
+     "check": "isclose(5/0.5, 10) and isclose(5*0.5, 5/2) and isclose(5/(sqrt(3)/2), 10/sqrt(3)) and isclose(5/(1/sqrt(3)), 5*sqrt(3))",
+     "opts": [
+      [
+       "10 cm",
+       null
+      ],
+      [
+       "5/2 cm",
+       "TRIG-SIDE-INVERT"
+      ],
+      [
+       "10/(square root of 3) cm",
+       "TRIG-SIDE-TABLE"
+      ],
+      [
+       "5 x (square root of 3) cm",
+       "TRIG-SIDE-RATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 4: in triangle ABC the right angle is at B, AB = 5 cm and angle ACB = 30°. Find BC.",
+     "hint": "AB is opposite angle C and BC is next to it, so tan 30° = AB/BC = 5/BC.",
+     "check": "isclose(5/(1/sqrt(3)), 5*sqrt(3)) and isclose(5/sqrt(3), 5*sqrt(3)/3) and isclose(5/0.5, 10) and isclose(5/(2/sqrt(3)), 5*sqrt(3)/2)",
+     "opts": [
+      [
+       "5/(square root of 3) cm",
+       "TRIG-SIDE-ANGLE"
+      ],
+      [
+       "10 cm",
+       "TRIG-SIDE-RATIO"
+      ],
+      [
+       "5 x (square root of 3) cm",
+       null
+      ],
+      [
+       "(5 x square root of 3)/2 cm",
+       "TRIG-SIDE-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In triangle ABC with the right angle at B, angle C is known. Which ratio of angle C is equal to AB/BC?",
+     "hint": "For angle C, AB is the opposite side and BC is the adjacent side.",
+     "opts": [
+      [
+       "sin C",
+       "TRIG-SIDE-RATIO"
+      ],
+      [
+       "cot C",
+       "TRIG-SIDE-INVERT"
+      ],
+      [
+       "cos C",
+       "TRIG-SIDE-RATIO"
+      ],
+      [
+       "tan C",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 11.2 item 5: in triangle PQR the right angle is at Q, PQ = 6 cm and angle RPQ = 60°. Find QR.",
+     "hint": "QR is opposite the 60° angle at P and PQ is next to it, so tan 60° = QR/PQ.",
+     "check": "isclose(6*sqrt(3), 6*sqrt(3)) and isclose(6*(1/sqrt(3)), 2*sqrt(3)) and isclose(6*sqrt(3)/2, 3*sqrt(3)) and isclose(6/0.5, 12)",
+     "opts": [
+      [
+       "2 x (square root of 3) cm",
+       "TRIG-SIDE-ANGLE"
+      ],
+      [
+       "6 x (square root of 3) cm",
+       null
+      ],
+      [
+       "3 x (square root of 3) cm",
+       "TRIG-SIDE-RATIO"
+      ],
+      [
+       "12 cm",
+       "TRIG-SIDE-RATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 11.2 item 5: in triangle PQR the right angle is at Q, PQ = 6 cm and angle RPQ = 60°. Find PR.",
+     "hint": "PQ is next to the 60° angle and PR is the hypotenuse, so cos 60° = PQ/PR.",
+     "check": "isclose(6/0.5, 12) and isclose(6*0.5, 3) and isclose(6/(sqrt(3)/2), 4*sqrt(3)) and isclose((6*sqrt(3))**2 + 6**2, 12**2)",
+     "opts": [
+      [
+       "3 cm",
+       "TRIG-SIDE-INVERT"
+      ],
+      [
+       "4 x (square root of 3) cm",
+       "TRIG-SIDE-TABLE"
+      ],
+      [
+       "12 cm",
+       null
+      ],
+      [
+       "6 x (square root of 3) cm",
+       "TRIG-SIDE-RATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Example 5: in a circle with centre O and radius 6 cm, the chord AB makes an angle AOB = 60° at the centre. OC is drawn perpendicular to AB. Find the length of the chord AB.",
+     "hint": "OC halves angle AOB, so angle COB = 30° and sin 30° = BC/OB. Then AB = 2 x BC.",
+     "check": "isclose(2*6*0.5, 6) and isclose(6*0.5, 3) and isclose(2*6*sqrt(3)/2, 6*sqrt(3)) and isclose(2*6/0.5, 24)",
+     "opts": [
+      [
+       "6 cm",
+       null
+      ],
+      [
+       "3 cm",
+       "TRIG-SIDE-CHORD"
+      ],
+      [
+       "6 x (square root of 3) cm",
+       "TRIG-SIDE-CHORD"
+      ],
+      [
+       "24 cm",
+       "TRIG-SIDE-INVERT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Example 5 again (radius 6 cm, angle AOB = 60°, OC perpendicular to the chord AB). How far is the chord from the centre, that is, what is OC?",
+     "hint": "In right triangle OCB, angle COB = 30° and OB = 6 cm is the hypotenuse; OC is next to the 30° angle.",
+     "check": "isclose(6*sqrt(3)/2, 3*sqrt(3)) and isclose((3*sqrt(3))**2 + 3**2, 36) and isclose(6*0.5, 3) and isclose(6/(sqrt(3)/2), 4*sqrt(3)) and isclose(6*(1/sqrt(3)), 2*sqrt(3))",
+     "opts": [
+      [
+       "3 cm",
+       "TRIG-SIDE-RATIO"
+      ],
+      [
+       "4 x (square root of 3) cm",
+       "TRIG-SIDE-INVERT"
+      ],
+      [
+       "2 x (square root of 3) cm",
+       "TRIG-SIDE-TABLE"
+      ],
+      [
+       "3 x (square root of 3) cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A ladder 8 m long leans against a wall and makes an angle of 60° with the ground. How high up the wall does it reach?",
+     "hint": "The ladder is the hypotenuse and the height is opposite the 60° angle, so sin 60° = height/8.",
+     "check": "isclose(8*sqrt(3)/2, 4*sqrt(3)) and isclose(4*sqrt(3), 6.93, abs_tol=0.005) and isclose(8*0.5, 4) and isclose(8*sqrt(3), 13.86, abs_tol=0.005) and isclose(8/(sqrt(3)/2), 16/sqrt(3)) and isclose(16/sqrt(3), 9.24, abs_tol=0.005)",
+     "opts": [
+      [
+       "4 m",
+       "TRIG-SIDE-ANGLE"
+      ],
+      [
+       "4 x (square root of 3) m, about 6.93 m",
+       null
+      ],
+      [
+       "8 x (square root of 3) m, about 13.86 m",
+       "TRIG-SIDE-RATIO"
+      ],
+      [
+       "16/(square root of 3) m, about 9.24 m",
+       "TRIG-SIDE-INVERT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Think and Discuss (p. 288), our numbers: in triangle ABC the right angle is at B, the hypotenuse AC = 12 cm and angle A = 30°. Find BC and AB.",
+     "hint": "BC is opposite angle A and AB is next to it; use sin 30° and cos 30° with the hypotenuse 12 cm.",
+     "check": "isclose(12*0.5, 6) and isclose(12*sqrt(3)/2, 6*sqrt(3)) and isclose(6**2 + (6*sqrt(3))**2, 144) and isclose(12/0.5, 24) and isclose(12/(sqrt(3)/2), 8*sqrt(3)) and isclose(12*(1/sqrt(3)), 4*sqrt(3))",
+     "opts": [
+      [
+       "BC = 6 x (square root of 3) cm and AB = 6 cm",
+       "TRIG-SIDE-ANGLE"
+      ],
+      [
+       "BC = 24 cm and AB = 8 x (square root of 3) cm",
+       "TRIG-SIDE-INVERT"
+      ],
+      [
+       "BC = 6 cm and AB = 6 x (square root of 3) cm",
+       null
+      ],
+      [
+       "BC = 4 x (square root of 3) cm and AB = 12 cm",
+       "TRIG-SIDE-RATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Example 4 taken one step further (right angle at B, AB = 5 cm, angle ACB = 30°): find the perimeter of triangle ABC.",
+     "hint": "Find BC with tan 30° and AC with sin 30° first, then add all three sides.",
+     "check": "isclose(5 + 5*sqrt(3) + 10, 15 + 5*sqrt(3)) and isclose(15 + 5*sqrt(3), 23.7, abs_tol=0.05) and isclose(5 + 5/sqrt(3) + 5/(sqrt(3)/2), 5 + 5*sqrt(3)) and isclose(5 + 5*sqrt(3), 13.7, abs_tol=0.05) and isclose(15 + 5/sqrt(3), 17.9, abs_tol=0.05) and isclose(5 + 5*sqrt(3) + 10/sqrt(3), 19.4, abs_tol=0.05)",
+     "opts": [
+      [
+       "5 + 5 x (square root of 3) cm, about 13.7 cm",
+       "TRIG-SIDE-ANGLE"
+      ],
+      [
+       "15 + 5/(square root of 3) cm, about 17.9 cm",
+       "TRIG-SIDE-INVERT"
+      ],
+      [
+       "5 + 5 x (square root of 3) + 10/(square root of 3) cm, about 19.4 cm",
+       "TRIG-SIDE-TABLE"
+      ],
+      [
+       "15 + 5 x (square root of 3) cm, about 23.7 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Kiran works on Exercise 11.2 item 5 (right angle at Q, PQ = 6 cm, angle RPQ = 60°) like this: 'sin 60° = QR/PQ, so QR = 6 x (square root of 3)/2 = 3 x (square root of 3) cm.' Which judgement is right?",
+     "hint": "Which side is the hypotenuse here? Is PQ opposite the right angle?",
+     "check": "isclose(6*sqrt(3), 6*sqrt(3)) and isclose(6*sqrt(3)/2, 3*sqrt(3)) and isclose(6/sqrt(3), 2*sqrt(3)) and isclose(6*0.5, 3)",
+     "opts": [
+      [
+       "Kiran is wrong: PQ is not the hypotenuse, so QR/PQ is tan 60°, and QR = 6 x (square root of 3) cm",
+       null
+      ],
+      [
+       "Kiran is right: QR is opposite the 60° angle, so sin 60° = QR/PQ and QR = 3 x (square root of 3) cm",
+       "TRIG-SIDE-RATIO"
+      ],
+      [
+       "Kiran is wrong: QR goes with the angle at R, so he should use tan 30° and get QR = 2 x (square root of 3) cm",
+       "TRIG-SIDE-ANGLE"
+      ],
+      [
+       "Kiran is wrong only in the value: his ratio is right, but sin 60° = 1/2, so QR = 3 cm",
+       "TRIG-SIDE-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Working back from Example 5: a chord AB of a circle with centre O makes an angle AOB = 60° at the centre, and the chord is 9 cm long. OC is perpendicular to AB. What is the radius of the circle?",
+     "hint": "OC halves the chord and the angle: BC = 4.5 cm and angle COB = 30°. Then sin 30° = BC/OB.",
+     "check": "isclose(4.5/0.5, 9) and isclose(9/0.5, 18) and isclose(4.5*0.5, 2.25) and isclose(4.5/(sqrt(3)/2), 3*sqrt(3))",
+     "opts": [
+      [
+       "18 cm",
+       "TRIG-SIDE-CHORD"
+      ],
+      [
+       "9 cm",
+       null
+      ],
+      [
+       "2.25 cm",
+       "TRIG-SIDE-INVERT"
+      ],
+      [
+       "3 x (square root of 3) cm",
+       "TRIG-SIDE-ANGLE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "11.3f",
+   "seq": 12,
+   "name": "Finding angles from sides: Example 6; Exercise 11.2 item 6; Think and Discuss p. 288",
+   "mistakes": [
+    {
+     "code": "TRIG-ANG-RATIO",
+     "short": "CON",
+     "text": "Forms the ratio with the wrong sides (for example takes adjacent/hypotenuse as the sine), and so gets the other acute angle"
+    },
+    {
+     "code": "TRIG-ANG-TABLE",
+     "short": "SE",
+     "text": "Matches the value with the wrong angle in Table 11.1, for example reads 1/2 as sin 60° or 1/(square root of 3) as tan 45°"
+    },
+    {
+     "code": "TRIG-ANG-NAME",
+     "short": "NOT",
+     "text": "Reads the angle name wrongly: angle QPR is the angle at P (the middle letter), but the student gives the angle at another vertex"
+    },
+    {
+     "code": "TRIG-ANG-SUM",
+     "short": "STEP",
+     "text": "Finds the second acute angle wrongly: takes 180° minus the first angle without taking off the right angle"
+    },
+    {
+     "code": "TRIG-ANG-PROP",
+     "short": "CON",
+     "text": "Thinks the angles go in the same proportion as the sides: a side ratio of 1/2 gives half of 90°, or twice the side means twice the angle"
+    },
+    {
+     "code": "TRIG-ANG-NEED",
+     "short": "CON",
+     "text": "Misjudges what must be known: thinks two sides (or one side and an acute angle) are not enough, or that the angles alone fix the lengths of the sides"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 6: in triangle PQR the right angle is at Q, PQ = 3 cm and PR = 6 cm. Find angle PRQ.",
+     "hint": "For the angle at R, PQ is the opposite side and PR is the hypotenuse: sin R = 3/6.",
+     "check": "3/6 == 0.5 and isclose(0.5*90, 45)",
+     "opts": [
+      [
+       "60°",
+       "TRIG-ANG-TABLE"
+      ],
+      [
+       "30°",
+       null
+      ],
+      [
+       "45°",
+       "TRIG-ANG-PROP"
+      ],
+      [
+       "It cannot be found without the third side",
+       "TRIG-ANG-NEED"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 6: in triangle PQR the right angle is at Q, PQ = 3 cm and PR = 6 cm. Find angle QPR.",
+     "hint": "Angle QPR is the angle at P. For it, PQ is the adjacent side and PR the hypotenuse: cos P = 3/6.",
+     "check": "180 - 90 - 30 == 60 and 180 - 30 == 150",
+     "opts": [
+      [
+       "30°",
+       "TRIG-ANG-NAME"
+      ],
+      [
+       "150°",
+       "TRIG-ANG-SUM"
+      ],
+      [
+       "45°",
+       "TRIG-ANG-PROP"
+      ],
+      [
+       "60°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 11.2 item 6: in triangle XYZ the right angle is at Y, YZ = x and XZ = 2x. Find angle YXZ.",
+     "hint": "For the angle at X, YZ is the opposite side and XZ is the hypotenuse: sin X = x/(2x).",
+     "check": "all(isclose(x/(2*x), 0.5) for x in (1, 3, 7.5))",
+     "opts": [
+      [
+       "30°",
+       null
+      ],
+      [
+       "60°",
+       "TRIG-ANG-RATIO"
+      ],
+      [
+       "45°",
+       "TRIG-ANG-PROP"
+      ],
+      [
+       "It cannot be found because x is not known",
+       "TRIG-ANG-NEED"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 11.2 item 6: in triangle XYZ the right angle is at Y, YZ = x and XZ = 2x. Find angle YZX.",
+     "hint": "Angle YZX is the angle at Z. Angle YXZ = 30°, and the three angles add to 180°.",
+     "check": "180 - 90 - 30 == 60 and 180 - 30 == 150",
+     "opts": [
+      [
+       "30°",
+       "TRIG-ANG-NAME"
+      ],
+      [
+       "150°",
+       "TRIG-ANG-SUM"
+      ],
+      [
+       "60°",
+       null
+      ],
+      [
+       "90°",
+       "TRIG-ANG-NAME"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Think and Discuss (p. 288): in a right triangle we know one side and one more part (an acute angle or another side). Can we find the other sides and angles?",
+     "hint": "Think of Examples 4 and 6: one side and an angle in Example 4, two sides in Example 6.",
+     "opts": [
+      [
+       "No: all three sides must be known before any ratio can be used",
+       "TRIG-ANG-NEED"
+      ],
+      [
+       "Only if the known side is the hypotenuse, since every ratio uses it",
+       "TRIG-ANG-NEED"
+      ],
+      [
+       "Yes: a ratio links the known parts to an unknown one, and the angles add to 180°",
+       null
+      ],
+      [
+       "Only the angles can be found, since the ratios give no lengths",
+       "TRIG-ANG-NEED"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Our numbers: in triangle ABC the right angle is at B, AB = 4 x (square root of 3) cm and BC = 4 cm. Find angle A.",
+     "hint": "For the angle at A, BC is opposite and AB is next to it: tan A = BC/AB.",
+     "check": "isclose(4/(4*sqrt(3)), 1/sqrt(3)) and isclose(4*sqrt(3)/4, sqrt(3))",
+     "opts": [
+      [
+       "30°",
+       null
+      ],
+      [
+       "60°",
+       "TRIG-ANG-RATIO"
+      ],
+      [
+       "45°",
+       "TRIG-ANG-TABLE"
+      ],
+      [
+       "It cannot be found without the hypotenuse",
+       "TRIG-ANG-NEED"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Our numbers: in triangle PQR the right angle is at Q, PQ = 5 cm and QR = 5 x (square root of 3) cm. Find angle QPR and angle QRP.",
+     "hint": "Angle QPR is at P. For it, QR is opposite and PQ is next to it: tan P = QR/PQ.",
+     "check": "isclose(5*sqrt(3)/5, sqrt(3)) and 180 - 90 - 60 == 30 and 180 - 60 == 120",
+     "opts": [
+      [
+       "Angle QPR = 30° and angle QRP = 60°",
+       "TRIG-ANG-NAME"
+      ],
+      [
+       "Angle QPR = 60° and angle QRP = 30°",
+       null
+      ],
+      [
+       "Angle QPR = 60° and angle QRP = 120°",
+       "TRIG-ANG-SUM"
+      ],
+      [
+       "Angle QPR = 45° and angle QRP = 45°",
+       "TRIG-ANG-PROP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A ladder 10 m long leans against a wall, and its top is 5 m above the ground. What angle does the ladder make with the ground?",
+     "hint": "The ladder is the hypotenuse and the height is opposite the angle at the ground: sin = 5/10.",
+     "check": "5/10 == 0.5 and isclose(0.5*90, 45)",
+     "opts": [
+      [
+       "60°",
+       "TRIG-ANG-RATIO"
+      ],
+      [
+       "45°",
+       "TRIG-ANG-PROP"
+      ],
+      [
+       "It cannot be found without the distance of the foot from the wall",
+       "TRIG-ANG-NEED"
+      ],
+      [
+       "30°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In each triangle below the right angle is at B. In which one is angle A = 60°?",
+     "hint": "Work out a ratio of angle A in each, using the sides as they lie around A.",
+     "check": "3/6 == 0.5 and 3/3 == 1 and isclose(3/(3*sqrt(3)), 1/sqrt(3))",
+     "opts": [
+      [
+       "BC = 3 cm and AC = 6 cm",
+       "TRIG-ANG-TABLE"
+      ],
+      [
+       "AB = 3 cm and AC = 6 cm",
+       null
+      ],
+      [
+       "AB = 3 cm and BC = 3 cm",
+       "TRIG-ANG-PROP"
+      ],
+      [
+       "AB = 3 x (square root of 3) cm and BC = 3 cm",
+       "TRIG-ANG-RATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Our numbers: in triangle ABC the right angle is at B, AB = 4 cm and the hypotenuse AC = 8 cm. Find angle A and the side BC.",
+     "hint": "First cos A = AB/AC gives the angle; then use tan A (or Pythagoras) for BC.",
+     "check": "4/8 == 0.5 and isclose(4*sqrt(3), 4*sqrt(3)) and isclose(4**2 + (4*sqrt(3))**2, 64) and isclose(4/sqrt(3), 4*sqrt(3)/3)",
+     "opts": [
+      [
+       "A = 30° and BC = 4 x (square root of 3) cm",
+       "TRIG-ANG-RATIO"
+      ],
+      [
+       "A = 45° and BC = 4 cm",
+       "TRIG-ANG-PROP"
+      ],
+      [
+       "A = 60° and BC = 4 x (square root of 3) cm",
+       null
+      ],
+      [
+       "A = 60° and BC = 4/(square root of 3) cm",
+       "TRIG-ANG-RATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "After Exercise 11.2 item 6 (right angle at Y, YZ = x, XZ = 2x), Hari says: 'The angles are 30° and 60°. The longest side faces the largest angle, so XZ = 2x faces the 60° angle.' Which judgement is right?",
+     "hint": "Which angle of the triangle is the largest? Which side is opposite it?",
+     "check": "isclose((2*1)**2 - 1**2, (sqrt(3))**2) and 180 - 90 - 30 == 60",
+     "opts": [
+      [
+       "Hari is wrong: XZ = 2x faces the right angle at Y; the side facing the 60° angle at Z is XY = x times (square root of 3)",
+       null
+      ],
+      [
+       "Hari is right: 60° is the largest angle he found, so the longest side XZ = 2x faces it",
+       "TRIG-ANG-NAME"
+      ],
+      [
+       "Hari is wrong: the angles are 45° and 45°, since only the ratio x : 2x is known and not the sides",
+       "TRIG-ANG-PROP"
+      ],
+      [
+       "Hari is wrong: the side facing the 60° angle is 3x, since 60° is twice 30° and so its side is longer",
+       "TRIG-ANG-PROP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Think and Discuss (p. 288), our wording: Meena says, 'If I know that the two acute angles of a right triangle are 30° and 60°, I can find all three of its sides.' Which judgement is right?",
+     "hint": "Draw two right triangles with angles 30° and 60°, one small and one large. Are their sides equal?",
+     "check": "isclose(2/1, 4/2) and isclose(sqrt(3)/1, 2*sqrt(3)/2)",
+     "opts": [
+      [
+       "Meena is right: such a triangle always has sides 1, square root of 3 and 2 units, as in the book",
+       "TRIG-ANG-NEED"
+      ],
+      [
+       "Meena is right: the sides must be 30, 60 and 90 units, in the same ratio as the angles",
+       "TRIG-ANG-PROP"
+      ],
+      [
+       "Meena is wrong: knowing the angles never helps to find sides, even when one side is known",
+       "TRIG-ANG-NEED"
+      ],
+      [
+       "Meena is wrong: the angles fix only the ratios of the sides; at least one side must also be known",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "11.3g",
+   "seq": 13,
+   "name": "Two angles from two equations: Example 7 (sin(A - B) = 1/2, cos(A + B) = 1/2) (p. 288)",
+   "mistakes": [
+    {
+     "code": "TRIG-EQN-TABLE",
+     "short": "SE",
+     "text": "Matches the value with the wrong angle, for example reads sin(A - B) = 1/2 as A - B = 60° or cos(A + B) = 1/2 as A + B = 30°"
+    },
+    {
+     "code": "TRIG-EQN-SPLIT",
+     "short": "CON",
+     "text": "Treats sin(A - B) as sin A - sin B (or cos(A + B) as cos A + cos B) instead of first reading off the angle A - B"
+    },
+    {
+     "code": "TRIG-EQN-SOLVE",
+     "short": "CE",
+     "text": "Slips in solving the pair: adds the two equations but forgets to halve, or takes A as the sum A + B itself"
+    },
+    {
+     "code": "TRIG-EQN-CHECK",
+     "short": "STEP",
+     "text": "Ignores the given conditions (A > B, A + B between 0° and 90°) and does not check the answer in both equations, so swaps A and B or accepts a pair that fits only one equation"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 7: sin(A - B) = 1/2, where A - B is an acute angle. What is A - B?",
+     "hint": "Which angle in Table 11.1 has sine 1/2?",
+     "check": "isclose(0.5, 1/2) and not isclose(sqrt(3)/2, 0.5)",
+     "opts": [
+      [
+       "60°",
+       "TRIG-EQN-TABLE"
+      ],
+      [
+       "45°",
+       "TRIG-EQN-TABLE"
+      ],
+      [
+       "30°",
+       null
+      ],
+      [
+       "It cannot be found until sin A and sin B are known",
+       "TRIG-EQN-SPLIT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 7: cos(A + B) = 1/2, where 0° < A + B < 90°. What is A + B?",
+     "hint": "Which angle in Table 11.1 has cosine 1/2?",
+     "check": "isclose(0.5, 1/2) and not isclose(sqrt(3)/2, 0.5)",
+     "opts": [
+      [
+       "30°",
+       "TRIG-EQN-TABLE"
+      ],
+      [
+       "60°",
+       null
+      ],
+      [
+       "0°",
+       "TRIG-EQN-TABLE"
+      ],
+      [
+       "120°, since cos A + cos B = 1/2",
+       "TRIG-EQN-SPLIT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 7: sin(A - B) = 1/2 and cos(A + B) = 1/2, where 0° < A + B < 90° and A > B. Find A.",
+     "hint": "Read A - B and A + B from the table, then add the two equations to get 2A.",
+     "check": "(30 + 60)/2 == 45 and 30 + 60 == 90 and (60 - 30)/2 == 15",
+     "opts": [
+      [
+       "90°",
+       "TRIG-EQN-SOLVE"
+      ],
+      [
+       "15°",
+       "TRIG-EQN-CHECK"
+      ],
+      [
+       "60°",
+       "TRIG-EQN-SOLVE"
+      ],
+      [
+       "45°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 7: sin(A - B) = 1/2 and cos(A + B) = 1/2, where 0° < A + B < 90° and A > B. Find B.",
+     "hint": "Read A - B and A + B from the table, then take the first away from the second to get 2B.",
+     "check": "(60 - 30)/2 == 15 and 60 - 30 == 30 and (60 - 60)/2 == 0",
+     "opts": [
+      [
+       "15°",
+       null
+      ],
+      [
+       "30°",
+       "TRIG-EQN-SOLVE"
+      ],
+      [
+       "45°",
+       "TRIG-EQN-CHECK"
+      ],
+      [
+       "0°",
+       "TRIG-EQN-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In Example 7, why does sin(A - B) = 1/2 give A - B = 30°?",
+     "hint": "Look at the sine row of Table 11.1.",
+     "opts": [
+      [
+       "Because sin A - sin B = 1/2 means A - B = 30°",
+       "TRIG-EQN-SPLIT"
+      ],
+      [
+       "Because sin 60° = 1/2, and half of 60° is 30°",
+       "TRIG-EQN-TABLE"
+      ],
+      [
+       "Because A - B is always half of A + B",
+       "TRIG-EQN-SOLVE"
+      ],
+      [
+       "Because sin 30° = 1/2, and A - B is an acute angle",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Our numbers: sin(A + B) = 1 and cos(A - B) = 1/2, where A + B is between 0° and 90° (90° allowed) and A > B. Find A and B.",
+     "hint": "sin 90° = 1 and cos 60° = 1/2. Then add and take away.",
+     "check": "(90 + 60)/2 == 75 and (90 - 60)/2 == 15 and 90 + 60 == 150 and 90 - 60 == 30 and (90 + 30)/2 == 60 and (90 - 30)/2 == 30",
+     "opts": [
+      [
+       "A = 75° and B = 15°",
+       null
+      ],
+      [
+       "A = 15° and B = 75°",
+       "TRIG-EQN-CHECK"
+      ],
+      [
+       "A = 150° and B = 30°",
+       "TRIG-EQN-SOLVE"
+      ],
+      [
+       "A = 60° and B = 30°",
+       "TRIG-EQN-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Our numbers: tan(A + B) = square root of 3 and tan(A - B) = 1, where 0° < A + B < 90° and A > B. Find A and B.",
+     "hint": "tan 60° = square root of 3 and tan 45° = 1.",
+     "check": "(60 + 45)/2 == 52.5 and (60 - 45)/2 == 7.5 and 60 + 45 == 105 and 60 - 45 == 15 and (30 + 45)/2 == 37.5 and (30 - 45)/2 == -7.5",
+     "opts": [
+      [
+       "A = 7.5° and B = 52.5°",
+       "TRIG-EQN-CHECK"
+      ],
+      [
+       "A = 105° and B = 15°",
+       "TRIG-EQN-SOLVE"
+      ],
+      [
+       "A = 52.5° and B = 7.5°",
+       null
+      ],
+      [
+       "A = 37.5° and B = -7.5°",
+       "TRIG-EQN-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Our numbers: cos(A + B) = 0 and sin(A - B) = 1/2, where A + B is between 0° and 90° (90° allowed) and A > B. Find A and B.",
+     "hint": "Which angle has cosine 0 (section 11.3.3)? Which has sine 1/2?",
+     "check": "(90 + 30)/2 == 60 and (90 - 30)/2 == 30 and 90 + 30 == 120 and 90 - 30 == 60 and (90 + 60)/2 == 75 and (90 - 60)/2 == 15",
+     "opts": [
+      [
+       "A = 75° and B = 15°",
+       "TRIG-EQN-TABLE"
+      ],
+      [
+       "A = 60° and B = 30°",
+       null
+      ],
+      [
+       "A = 120° and B = 60°",
+       "TRIG-EQN-SOLVE"
+      ],
+      [
+       "A = 30° and B = 60°",
+       "TRIG-EQN-CHECK"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Sita says A = 50° and B = 20° fit Example 7 (sin(A - B) = 1/2 and cos(A + B) = 1/2). Check her answer.",
+     "hint": "Put her values into each equation separately.",
+     "check": "50 - 20 == 30 and 50 + 20 == 70 and 70 != 60",
+     "opts": [
+      [
+       "They do not fit: A - B = 30° works, but A + B = 70° and cos 70° is not 1/2",
+       null
+      ],
+      [
+       "They fit both equations",
+       "TRIG-EQN-CHECK"
+      ],
+      [
+       "They do not fit: A - B should be 60°",
+       "TRIG-EQN-TABLE"
+      ],
+      [
+       "They fit, because sin 50° - sin 20° = sin 30° = 1/2",
+       "TRIG-EQN-SPLIT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Our numbers: cos(A - B) = 1 and sin(A + B) = 1, where A + B and A - B are both between 0° and 90° (0° and 90° allowed) and A is not less than B. Find A and B.",
+     "hint": "cos 0° = 1 and sin 90° = 1 (section 11.3.3). Then add and take away.",
+     "check": "(90 + 0)/2 == 45 and (90 - 0)/2 == 45 and 90 + 0 == 90 and (90 + 90)/2 == 90 and (90 - 90)/2 == 0",
+     "opts": [
+      [
+       "A = 90° and B = 90°",
+       "TRIG-EQN-SOLVE"
+      ],
+      [
+       "A = 90° and B = 0°",
+       "TRIG-EQN-TABLE"
+      ],
+      [
+       "A = 45° and B = 45°",
+       null
+      ],
+      [
+       "There are no such A and B, because A - B cannot be 0°",
+       "TRIG-EQN-CHECK"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Kiran starts Example 7 like this: 'sin(A - B) = 1/2, so sin A - sin B = 1/2. And cos(A + B) = 1/2, so cos A + cos B = 1/2.' Which judgement is right?",
+     "hint": "Is sin(A - B) the same as sin A - sin B? Remember Exercise 11.2 item 7.",
+     "check": "(60 + 30)/2 == 45 and (60 - 30)/2 == 15 and isclose((sqrt(6) - sqrt(2))/4, 0.2588, abs_tol=0.0001) and not isclose(sqrt(2)/2 - (sqrt(6) - sqrt(2))/4, 0.5)",
+     "opts": [
+      [
+       "Kiran is right: the sine of a difference is the difference of the sines, so his two equations are true",
+       "TRIG-EQN-SPLIT"
+      ],
+      [
+       "Kiran is wrong: sin(A - B) is not sin A - sin B; first read A - B = 30° and A + B = 60° from the table",
+       null
+      ],
+      [
+       "Kiran is wrong only in the value: sin(A - B) = 1/2 gives A - B = 60°, and A + B = 30°",
+       "TRIG-EQN-TABLE"
+      ],
+      [
+       "Kiran is right, and he should now add his two equations to get A straight away",
+       "TRIG-EQN-SOLVE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Our numbers: sin(A + B) = (square root of 3)/2 and sin(A - B) = 1/2, where A + B is acute and A > B. What is tan A?",
+     "hint": "First find A + B and A - B from the table, then A, then tan A.",
+     "check": "(60 + 30)/2 == 45 and (30 + 30)/2 == 30 and 60 + 30 == 90",
+     "opts": [
+      [
+       "1",
+       null
+      ],
+      [
+       "1/(square root of 3)",
+       "TRIG-EQN-TABLE"
+      ],
+      [
+       "square root of 3",
+       "TRIG-EQN-SOLVE"
+      ],
+      [
+       "Not defined",
+       "TRIG-EQN-SOLVE"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
