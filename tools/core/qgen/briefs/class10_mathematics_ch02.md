@@ -445,3 +445,12 @@ For a teacher to confirm from the printed book:
 - Kept: 2.6.3a q12 C (A = {1, 2, 4, 5, 7}) stays BOTH, though the agent said MISS: it puts both differences into A.
 - Kept: 2.6a q9 A (A ∩ B = {4}, B ∩ A = {5, 6}) stays ORDER, though the agent said CALC: its point is that swapping the sets changes the result.
 - Kept: 2.6a q11 D (B) stays ORDER, though the agent said CALC: it uses B - A in place of A - B, as if the two were the same.
+
+### Block D (10 Dec 2026): tag check 173 of 180, 5 options or tags changed (the blind solve was done when the block was written)
+- 2.7a q9 C ("B is just A written as a list"): tag FORM to MISS. It writes A's list wrongly (multiples of 5 for multiples of 10); FORM is about a rule and a list never being equal.
+- 2.7a q10 D: option "m = 3 and n = 5" (no named mistake gives it) replaced by "m = 5, and n is 3 or 8: 5 and 8 are then in both sets" (SOME). Check line updated.
+- 2.7b: ONEWAY description widened to "or reads 'if and only if' one way only", so q2 B stays ONEWAY, though the agent found no match.
+- 2.8a q5 B (the integers less than 10 are 0 to 9): tag SOLVE to ONESIDE. It forgets the negative integers; D (1 to 9, natural numbers only) keeps SOLVE.
+- 2.9b q5 C (the larger of n(A) and n(B)): tag DISJ to MISS. It counts only one of the sets; B keeps DISJ.
+- 2.9b q10 C: option "4: every element of B must be in A" (no named mistake gives it) replaced by "1: A ∪ B holds only the elements that are in one set, and 5 + 3 = 8" (ONLY). Check line updated.
+- Kept: 2.7a q8 A (only B and C are equal) stays ORDER, though the agent said COUNT: B = C is true; the slip is leaving out FOLLOW because of its repeated letters.
