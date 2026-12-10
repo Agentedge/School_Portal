@@ -46,17 +46,17 @@
          "opts": [["17 × 437", "NUM-REAL-PF-NONPRIME"], ["7429 is itself a prime number", "NUM-REAL-PF-PRIMECOMP"], ["13 × 19 × 31", "NUM-REAL-PF-CALC"], ["17 × 19 × 23", null]]},
         {"d": "Medium", "b": "Apply", "q": "How many times does the prime 2 appear in the prime factorisation of 96?",
          "hint": "Halve 96 again and again until you reach an odd number.", "check": "96 == 2**5 * 3 and 2**3 * 12 == 96",
-         "opts": [["3", "NUM-REAL-PF-NONPRIME"], ["4", "NUM-REAL-PF-MISSREP"], ["5", null], ["6", "NUM-REAL-PF-CALC"]]},
+         "opts": [["3", "NUM-REAL-PF-MISSREP"], ["4", "NUM-REAL-PF-MISSREP"], ["5", null], ["6", "NUM-REAL-PF-CALC"]]},
 
         {"d": "Hard", "b": "Evaluate", "q": "One student writes 1001 = 7 × 11 × 13. Another writes 1001 = 7 × 143. A third says: \"1001 has two different prime factorisations, so the Fundamental Theorem of Arithmetic fails.\" Which judgement is right?",
          "hint": "Is every factor in both lines a prime?", "check": "7*11*13 == 1001 and 7*143 == 1001 and 143 == 11*13",
-         "opts": [["The third student is right; the theorem fails for 1001", "NUM-REAL-PF-NONPRIME"], ["7 × 143 is not a prime factorisation, because 143 = 11 × 13; the theorem holds", null], ["7 × 11 × 13 is wrong, because 13 is not a prime", "NUM-REAL-PF-PRIMECOMP"], ["Both are prime factorisations, and they count as different because the factors are different", "NUM-REAL-PF-ORDER"]]},
+         "opts": [["The third student is right; the theorem fails for 1001", "NUM-REAL-PF-NONPRIME"], ["7 × 143 is not a prime factorisation, because 143 = 11 × 13; the theorem holds", null], ["7 × 11 × 13 is wrong, because 13 is not a prime", "NUM-REAL-PF-PRIMECOMP"], ["Both are prime factorisations, and they count as different because the factors are different", "NUM-REAL-PF-NONPRIME"]]},
         {"d": "Hard", "b": "Analyze", "q": "The product of two numbers is 2³ × 3 × 5². One of the numbers is 2 × 3 × 5. What is the prime factorisation of the other number?",
          "hint": "Divide: take away the primes of the known number from the product.", "check": "(2**3 * 3 * 5**2) // (2*3*5) == 20 and (2**3 * 3 * 5**2) % (2*3*5) == 0 and 2**2 * 5 == 20",
          "opts": [["4 × 5", "NUM-REAL-PF-NONPRIME"], ["1 × 2² × 5", "NUM-REAL-PF-ONEPRIME"], ["2² × 5²", "NUM-REAL-PF-CALC"], ["2² × 5", null]]},
         {"d": "Hard", "b": "Evaluate", "q": "A student says: \"1 is a prime number, so 6 = 1 × 2 × 3 and 6 = 1 × 1 × 2 × 3 are both prime factorisations of 6.\" What does this show?",
          "hint": "What would happen to 'exactly one way' if 1 were allowed?", "check": "1*2*3 == 6 and 1*1*2*3 == 6",
-         "opts": [["If 1 were counted as a prime, factorisations would not be unique; so 1 is not a prime and is left out", null], ["Both lines are valid prime factorisations of 6", "NUM-REAL-PF-ONEPRIME"], ["6 has no prime factorisation at all", "NUM-REAL-PF-PRIMECOMP"], ["The two lines are the same, because order does not matter", "NUM-REAL-PF-ORDER"]]}
+         "opts": [["If 1 were counted as a prime, factorisations would not be unique; so 1 is not a prime and is left out", null], ["Both lines are valid prime factorisations of 6", "NUM-REAL-PF-ONEPRIME"], ["6 has no prime factorisation, because 6 is itself a prime", "NUM-REAL-PF-PRIMECOMP"], ["Nothing new: 2 × 3 and 3 × 2 already show that 6 has more than one prime factorisation", "NUM-REAL-PF-ORDER"]]}
       ]
     },
     {
@@ -68,6 +68,8 @@
         {"code": "NUM-REAL-HCF-ALLPRIMES", "short": "CON", "text": "Includes primes that are not common to all the numbers"},
         {"code": "NUM-REAL-HCF-NOPOWER", "short": "STEP", "text": "Takes each common prime only once and ignores its power"},
         {"code": "NUM-REAL-HCF-NOCOMMON", "short": "CON", "text": "When there is no common prime factor, says the HCF is 0 or does not exist, instead of 1"},
+        {"code": "NUM-REAL-HCF-ATLEAST", "short": "CON", "text": "Thinks the HCF only has to divide both numbers, so a larger power or any common factor also counts"},
+        {"code": "NUM-REAL-HCF-PRODUCT", "short": "CON", "text": "Multiplies the numbers (adds the powers of each prime) instead of choosing the smaller power"},
         {"code": "NUM-REAL-HCF-CALC", "short": "CE", "text": "Slip in factorising or in multiplying the chosen primes"}
       ],
       "questions": [
@@ -102,10 +104,10 @@
 
         {"d": "Hard", "b": "Analyze", "q": "The HCF of 2³ × 3ᵏ × 5 and 2² × 3³ × 7 is 36. What is k?",
          "hint": "36 = 2² × 3². The HCF takes the smaller power of 3.", "check": "gcd(2**3 * 3**2 * 5, 2**2 * 3**3 * 7) == 36 and gcd(2**3 * 3**3 * 5, 2**2 * 3**3 * 7) == 108 and gcd(2**3 * 3 * 5, 2**2 * 3**3 * 7) == 12",
-         "opts": [["k = 3", "NUM-REAL-HCF-GREATEST"], ["k = 1", "NUM-REAL-HCF-NOPOWER"], ["Any k from 2 upwards", "NUM-REAL-HCF-CALC"], ["k = 2", null]]},
+         "opts": [["No value of k works: the HCF always has 2³ in it", "NUM-REAL-HCF-GREATEST"], ["No value of k works: the HCF is always 2 × 3 = 6", "NUM-REAL-HCF-NOPOWER"], ["Any k from 2 upwards", "NUM-REAL-HCF-ATLEAST"], ["k = 2", null]]},
         {"d": "Hard", "b": "Analyze", "q": "a = p² × q³ and b = p³ × q, where p and q are different primes. What is the HCF of a and b?",
          "hint": "Take the smaller power of p and the smaller power of q.", "check": "all(gcd(p**2 * q**3, p**3 * q) == p**2 * q for p, q in ((2, 3), (3, 5), (5, 7), (7, 2)))",
-         "opts": [["p³ × q³", "NUM-REAL-HCF-GREATEST"], ["p² × q", null], ["p × q", "NUM-REAL-HCF-NOPOWER"], ["p⁵ × q⁴", "NUM-REAL-HCF-CALC"]]},
+         "opts": [["p³ × q³", "NUM-REAL-HCF-GREATEST"], ["p² × q", null], ["p × q", "NUM-REAL-HCF-NOPOWER"], ["p⁵ × q⁴", "NUM-REAL-HCF-PRODUCT"]]},
         {"d": "Hard", "b": "Evaluate", "q": "To find the HCF of 84 and 90, Raj writes 84 = 2² × 3 × 7 and 90 = 2 × 3² × 5, and gives HCF = 2 × 3 × 5 × 7 = 210. Which judgement is right?",
          "hint": "An HCF can never be bigger than the numbers themselves.", "check": "gcd(84, 90) == 6 and 2**2 * 3 * 7 == 84 and 2 * 3**2 * 5 == 90 and lcm(84, 90) == 1260",
          "opts": [["Wrong: 5 and 7 are not common to both; HCF = 2 × 3 = 6", null], ["Correct", "NUM-REAL-HCF-ALLPRIMES"], ["Wrong: HCF = 2² × 3² = 36", "NUM-REAL-HCF-GREATEST"], ["Wrong: HCF = 2² × 3² × 5 × 7 = 1260", "NUM-REAL-HCF-GREATEST"]]}
@@ -136,8 +138,8 @@
          "hint": "Do not forget the 3, even though only 60 has it.", "check": "lcm(50, 60) == 300 and gcd(50, 60) == 10 and 50*60 == 3000 and 2**2 * 5**2 == 100",
          "opts": [["100", "NUM-REAL-LCM-COMMONONLY"], ["10", "NUM-REAL-LCM-SMALLEST"], ["3000", "NUM-REAL-LCM-PRODUCT"], ["300", null]]},
         {"d": "Easy", "b": "Understand", "q": "37 is a prime and 49 = 7². What is the LCM of 37 and 49?",
-         "hint": "They share no prime, so the LCM needs all of 37 and all of 7².", "check": "lcm(37, 49) == 1813 and 37*7 == 259 and 37 + 49 == 86",
-         "opts": [["1813", null], ["1", "NUM-REAL-LCM-SMALLEST"], ["259", "NUM-REAL-LCM-NOPOWER"], ["86", "NUM-REAL-LCM-CALC"]]},
+         "hint": "They share no prime, so the LCM needs all of 37 and all of 7².", "check": "lcm(37, 49) == 1813 and 37*7 == 259",
+         "opts": [["1813", null], ["1", "NUM-REAL-LCM-SMALLEST"], ["259", "NUM-REAL-LCM-NOPOWER"], ["There is no LCM, because 37 and 49 have no common prime", "NUM-REAL-LCM-COMMONONLY"]]},
 
         {"d": "Medium", "b": "Apply", "q": "Find the LCM of 12, 15 and 21 by prime factorisation.",
          "hint": "12 = 2² × 3, 15 = 3 × 5, 21 = 3 × 7.", "check": "lcm(12, 15, 21) == 420 and 12*15*21 == 3780 and 2*3*5*7 == 210",
@@ -154,7 +156,7 @@
 
         {"d": "Hard", "b": "Analyze", "q": "The LCM of 2³ × 3 × 5 and 2ᵏ × 3² is 720. What is k?",
          "hint": "720 = 2⁴ × 3² × 5. The LCM takes the greater power of 2.", "check": "lcm(2**3 * 3 * 5, 2**4 * 3**2) == 720 and lcm(2**3 * 3 * 5, 2**3 * 3**2) == 360 and lcm(2**3 * 3 * 5, 2 * 3**2) == 360",
-         "opts": [["k = 1", "NUM-REAL-LCM-PRODUCT"], ["k = 3", "NUM-REAL-LCM-SMALLEST"], ["k = 4", null], ["k = 2", "NUM-REAL-LCM-CALC"]]},
+         "opts": [["k = 1", "NUM-REAL-LCM-PRODUCT"], ["k = 3", "NUM-REAL-LCM-CALC"], ["k = 4", null], ["No value of k works: the LCM can have at most 2³", "NUM-REAL-LCM-SMALLEST"]]},
         {"d": "Hard", "b": "Analyze", "q": "a = p² × q³ and b = p³ × q, where p and q are different primes. What is the LCM of a and b?",
          "hint": "Take the greater power of p and the greater power of q.", "check": "all(lcm(p**2 * q**3, p**3 * q) == p**3 * q**3 for p, q in ((2, 3), (3, 5), (5, 7), (7, 2)))",
          "opts": [["p² × q", "NUM-REAL-LCM-SMALLEST"], ["p⁵ × q⁴", "NUM-REAL-LCM-PRODUCT"], ["p × q", "NUM-REAL-LCM-NOPOWER"], ["p³ × q³", null]]},
@@ -178,7 +180,7 @@
       "questions": [
         {"d": "Easy", "b": "Remember", "q": "For any two positive integers a and b, HCF(a, b) × LCM(a, b) is equal to",
          "hint": "Test it with 12 and 18: HCF 6, LCM 36.",
-         "opts": [["a + b", "NUM-REAL-HL-ADD"], ["a ÷ b", "NUM-REAL-HL-INVERT"], ["a × b", null], ["a² × b²", "NUM-REAL-HL-CALC"]]},
+         "opts": [["a + b", "NUM-REAL-HL-ADD"], ["a ÷ b", "NUM-REAL-HL-INVERT"], ["a × b", null], ["a × b, but only when a and b are both prime", "NUM-REAL-HL-RESTRICT"]]},
         {"d": "Easy", "b": "Apply", "q": "The HCF of 12 and 18 is 6. Use HCF × LCM = product to find their LCM.",
          "hint": "LCM = (12 × 18) ÷ 6.", "check": "12*18 // 6 == 36 and lcm(12, 18) == 36 and 12*18*6 == 1296 and (12 + 18) // 6 == 5",
          "opts": [["36", null], ["1296", "NUM-REAL-HL-INVERT"], ["5", "NUM-REAL-HL-ADD"], ["3", "NUM-REAL-HL-CALC"]]},
@@ -203,17 +205,17 @@
          "opts": [["560", "NUM-REAL-HL-SWAP"], ["80", null], ["22400", "NUM-REAL-HL-INVERT"], ["160", "NUM-REAL-HL-CALC"]]},
         {"d": "Medium", "b": "Analyze", "q": "For 6, 8 and 12, Ravi finds HCF = 2 and LCM = 24. He sees that 2 × 24 = 48 but 6 × 8 × 12 = 576, and decides his HCF must be wrong. What is the right conclusion?",
          "hint": "How many numbers is the relation meant for?", "check": "gcd(gcd(6, 8), 12) == 2 and lcm(6, 8, 12) == 24 and 6*8*12 == 576 and 576 // 12 == 48",
-         "opts": [["The HCF must be 24, so that 24 × 24 = 576", "NUM-REAL-HL-THREE"], ["The LCM must be 288, so that 2 × 288 = 576", "NUM-REAL-HL-THREE"], ["His HCF and LCM are right; the relation is for two numbers, not three", null], ["He should divide the product by 12 first, and then the relation holds for any three numbers", "NUM-REAL-HL-INVERT"]]},
+         "opts": [["The HCF must be 24, so that 24 × 24 = 576", "NUM-REAL-HL-THREE"], ["The LCM must be 288, so that 2 × 288 = 576", "NUM-REAL-HL-THREE"], ["His HCF and LCM are right; the relation is for two numbers, not three", null], ["He should divide the product by 12 first, and then the relation holds for any three numbers", "NUM-REAL-HL-THREE"]]},
 
         {"d": "Hard", "b": "Analyze", "q": "Two numbers are in the ratio 3 : 4 and their LCM is 84. What is their HCF?",
          "hint": "Write the numbers as 3k and 4k. Their LCM is 12k.", "check": "lcm(21, 28) == 84 and gcd(21, 28) == 7 and 21*4 == 28*3 and 84 // 7 == 12 and 84*7 == 588",
-         "opts": [["21", "NUM-REAL-HL-SWAP"], ["12", "NUM-REAL-HL-CALC"], ["588", "NUM-REAL-HL-INVERT"], ["7", null]]},
+         "opts": [["21", "NUM-REAL-HL-SWAP"], ["12", "NUM-REAL-HL-SWAP"], ["588", "NUM-REAL-HL-INVERT"], ["7", null]]},
         {"d": "Hard", "b": "Analyze", "q": "h is the HCF and l is the LCM of two positive integers a and b. Which statement is always true?",
          "hint": "The HCF divides both numbers, and both numbers divide the LCM.", "check": "all(lcm(a, b) % gcd(a, b) == 0 and gcd(a, b) * lcm(a, b) == a*b for a in range(1, 60) for b in range(1, 60)) and gcd(4, 6) * lcm(4, 6) != 4 + 6",
          "opts": [["h is a factor of l, and h × l = a × b", null], ["l is a factor of h, and h × l = a × b", "NUM-REAL-HL-SWAP"], ["h × l = a + b", "NUM-REAL-HL-ADD"], ["h × l = a × b only when a and b are primes", "NUM-REAL-HL-RESTRICT"]]},
         {"d": "Hard", "b": "Evaluate", "q": "For 15 and 20, Divya finds HCF = 5 and LCM = 40. She checks: 5 × 40 = 200, but 15 × 20 = 300. What should she conclude?",
          "hint": "For two numbers the relation always holds, so a failed check means a wrong value.", "check": "gcd(15, 20) == 5 and lcm(15, 20) == 60 and 5*60 == 300 and 15*20 == 300 and 5*40 == 200",
-         "opts": [["The relation does not always work for two numbers", "NUM-REAL-HL-RESTRICT"], ["Her HCF is wrong; it should be 7.5, so that 7.5 × 40 = 300", "NUM-REAL-HL-CALC"], ["Her LCM is wrong: it is 60, and 5 × 60 = 300", null], ["The check should use 15 + 20 = 35, so nothing is wrong", "NUM-REAL-HL-ADD"]]}
+         "opts": [["The relation does not always work for two numbers", "NUM-REAL-HL-RESTRICT"], ["Her HCF is wrong; it should be 7.5, so that 7.5 × 40 = 300", "NUM-REAL-HL-SWAP"], ["Her LCM is wrong: it is 60, and 5 × 60 = 300", null], ["The check should use 15 + 20 = 35, so nothing is wrong", "NUM-REAL-HL-ADD"]]}
       ]
     },
     {
@@ -225,6 +227,7 @@
         {"code": "NUM-REAL-FTA-TRYFEW", "short": "STEP", "text": "Decides by trying a few values, or says it cannot be known, instead of reasoning from the prime factors"},
         {"code": "NUM-REAL-FTA-SUMPRIME", "short": "CON", "text": "Thinks a sum of products cannot be factorised, and misses the common factor"},
         {"code": "NUM-REAL-FTA-ODDPRIME", "short": "CON", "text": "Assumes an odd number, or one with no small factors, must be prime"},
+        {"code": "NUM-REAL-FTA-EXPFIVE", "short": "CON", "text": "Thinks a power whose exponent is 5 (or a multiple of 5) has 5 as a prime factor"},
         {"code": "NUM-REAL-FTA-CALC", "short": "CE", "text": "Slip in arithmetic or in the pattern of last digits"}
       ],
       "questions": [
@@ -236,7 +239,7 @@
          "opts": [["No: 4ⁿ = 2²ⁿ has no prime factor 5", null], ["Yes, for a large enough n", "NUM-REAL-FTA-TRYFEW"], ["Yes, because 4ⁿ is always even", "NUM-REAL-FTA-NEEDFIVE"], ["No, because 4ⁿ always ends in 4", "NUM-REAL-FTA-CALC"]]},
         {"d": "Easy", "b": "Apply", "q": "What is the units digit of 6⁵?",
          "hint": "Work out 6², then 6³, and look at the last digit each time.", "check": "(6**5) % 10 == 6 and 6**5 == 7776",
-         "opts": [["0", "NUM-REAL-FTA-NEEDFIVE"], ["2", "NUM-REAL-FTA-CALC"], ["6", null], ["4", "NUM-REAL-FTA-CALC"]]},
+         "opts": [["0", "NUM-REAL-FTA-EXPFIVE"], ["2", "NUM-REAL-FTA-CALC"], ["6", null], ["4", "NUM-REAL-FTA-CALC"]]},
         {"d": "Easy", "b": "Understand", "q": "Why is 7 × 11 × 13 + 13 a composite number?",
          "hint": "Both parts contain 13.", "check": "7*11*13 + 13 == 13 * (7*11 + 1) == 13 * 78",
          "opts": [["It is not composite; it is prime because 7, 11 and 13 are primes", "NUM-REAL-FTA-SUMPRIME"], ["It is not composite; adding 13 removes the factors 7 and 11", "NUM-REAL-FTA-SUMPRIME"], ["13 is a common factor: 13 × (7 × 11 + 1) = 13 × 78", null], ["It cannot be decided without multiplying everything out", "NUM-REAL-FTA-TRYFEW"]]},
@@ -246,10 +249,10 @@
 
         {"d": "Medium", "b": "Apply", "q": "Can 6ⁿ end with the digit 0 for any natural number n?",
          "hint": "6ⁿ = 2ⁿ × 3ⁿ.", "check": "all((6**n) % 10 == 6 for n in range(1, 200))",
-         "opts": [["Yes, because 6ⁿ is even and a multiple of 3", "NUM-REAL-FTA-NEEDFIVE"], ["Yes, when n = 5, because then 5 appears", "NUM-REAL-FTA-NEEDFIVE"], ["No, because 6ⁿ always ends in 2", "NUM-REAL-FTA-CALC"], ["No: 6ⁿ = 2ⁿ × 3ⁿ has no prime factor 5", null]]},
+         "opts": [["Yes, because 6ⁿ is even and a multiple of 3", "NUM-REAL-FTA-NEEDFIVE"], ["Yes, when n = 5, because then 5 appears", "NUM-REAL-FTA-EXPFIVE"], ["No, because 6ⁿ always ends in 2", "NUM-REAL-FTA-CALC"], ["No: 6ⁿ = 2ⁿ × 3ⁿ has no prime factor 5", null]]},
         {"d": "Medium", "b": "Apply", "q": "Which digit is in the units place of 6¹⁰⁰?",
          "hint": "Look at the units digits of 6, 36, 216, ...", "check": "pow(6, 100, 10) == 6",
-         "opts": [["6", null], ["0", "NUM-REAL-FTA-NEEDFIVE"], ["4", "NUM-REAL-FTA-CALC"], ["It cannot be found without working out 6¹⁰⁰", "NUM-REAL-FTA-TRYFEW"]]},
+         "opts": [["6", null], ["0", "NUM-REAL-FTA-EXPFIVE"], ["4", "NUM-REAL-FTA-CALC"], ["It cannot be found without working out 6¹⁰⁰", "NUM-REAL-FTA-TRYFEW"]]},
         {"d": "Medium", "b": "Analyze", "q": "Which statement about 7 × 6 × 5 × 4 × 3 × 2 × 1 + 5 is right?",
          "hint": "The big product contains 5, and so does the number added.", "check": "7*6*5*4*3*2*1 + 5 == 5045 == 5 * 1009 and 5045 % 2 == 1 and 7*6*4*3*2*1 + 1 == 1009",
          "opts": [["It is composite because it is an even number", "NUM-REAL-FTA-CALC"], ["It is composite: 5 is a common factor, giving 5 × (7 × 6 × 4 × 3 × 2 × 1 + 1) = 5 × 1009", null], ["It is prime: 5045 is odd", "NUM-REAL-FTA-ODDPRIME"], ["It is prime: a product plus a prime is always prime", "NUM-REAL-FTA-SUMPRIME"]]},
@@ -259,10 +262,10 @@
 
         {"d": "Hard", "b": "Analyze", "q": "For which natural numbers n does 12ⁿ end with the digit 0?",
          "hint": "12ⁿ = 2²ⁿ × 3ⁿ.", "check": "all((12**n) % 10 != 0 for n in range(1, 300))",
-         "opts": [["When n is a multiple of 5", "NUM-REAL-FTA-NEEDFIVE"], ["For every even n", "NUM-REAL-FTA-NEEDFIVE"], ["It may happen for a very large n; small values cannot rule it out", "NUM-REAL-FTA-TRYFEW"], ["For no value of n", null]]},
+         "opts": [["When n is a multiple of 5", "NUM-REAL-FTA-EXPFIVE"], ["For every even n", "NUM-REAL-FTA-NEEDFIVE"], ["It may happen for a very large n; small values cannot rule it out", "NUM-REAL-FTA-TRYFEW"], ["For no value of n", null]]},
         {"d": "Hard", "b": "Evaluate", "q": "Claim: \"3ⁿ × 4ᵐ cannot end with the digit 0 or the digit 5, for any natural numbers n and m.\" Which judgement is right?",
          "hint": "A number ending in 0 or 5 is a multiple of 5.", "check": "all((3**n * 4**m) % 5 != 0 for n in range(1, 40) for m in range(1, 40))",
-         "opts": [["True: its only prime factors are 2 and 3, so 5 is never a factor", null], ["False: it ends in 0 when n and m are both large", "NUM-REAL-FTA-TRYFEW"], ["False: it ends in 5 when n = 5", "NUM-REAL-FTA-NEEDFIVE"], ["True for 0 only: an odd factor like 3ⁿ can make it end in 5", "NUM-REAL-FTA-NEEDFIVE"]]},
+         "opts": [["True: its only prime factors are 2 and 3, so 5 is never a factor", null], ["False: it ends in 0 when n and m are both large", "NUM-REAL-FTA-TRYFEW"], ["False: it ends in 5 when n = 5", "NUM-REAL-FTA-EXPFIVE"], ["True for 0 only: an odd factor like 3ⁿ can make it end in 5", "NUM-REAL-FTA-NEEDFIVE"]]},
         {"d": "Hard", "b": "Evaluate", "q": "Sanjay says: \"A product of primes plus a prime is always composite, just like 7 × 11 × 13 + 13.\" Test his claim on 2 × 3 × 5 + 7.",
          "hint": "Is 7 a factor of 2 × 3 × 5?", "check": "2*3*5 + 7 == 37 and all(37 % p != 0 for p in (2, 3, 5)) and 7*7 > 37",
          "opts": [["The claim is true: 37 is composite", "NUM-REAL-FTA-CALC"], ["The claim is false, because a product of primes plus a prime is always prime", "NUM-REAL-FTA-SUMPRIME"], ["The claim is false only because 37 is odd, and odd numbers are always prime", "NUM-REAL-FTA-ODDPRIME"], ["The claim is false: 2 × 3 × 5 + 7 = 37 is prime. The method works only when the added prime is also a factor of the product", null]]}

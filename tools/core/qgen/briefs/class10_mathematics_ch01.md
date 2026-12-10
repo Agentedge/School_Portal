@@ -89,7 +89,7 @@ missing in the online copy. It is taken as 3^n x 4^m here. A teacher should conf
 ### 1.2b HCF by prime factorisation
 - Core idea: HCF = product of the smallest power of each common prime factor.
 - Must know: only common primes count; no common prime means HCF = 1; the HCF cannot exceed the numbers.
-- Named mistakes: GREATEST, ALLPRIMES, NOPOWER, NOCOMMON, CALC.
+- Named mistakes: GREATEST, ALLPRIMES, NOPOWER, NOCOMMON, ATLEAST and PRODUCT (both added in the back-check: thinks the HCF only has to divide both numbers; multiplies the numbers), CALC.
 
 ### 1.2c LCM by prime factorisation
 - Core idea: LCM = product of the greatest power of each prime factor of the numbers.
@@ -104,7 +104,7 @@ missing in the online copy. It is taken as 3^n x 4^m here. A teacher should conf
 ### 1.2e Using the theorem
 - Core idea: a number ends in 0 only if 2 and 5 are both prime factors; a sum with a common factor is composite.
 - Must know: reason from the prime factors, not from trying values; "product of primes plus a prime" is composite only when the added prime is a factor of the product.
-- Named mistakes: NEEDFIVE, TRYFEW, SUMPRIME, ODDPRIME, CALC.
+- Named mistakes: NEEDFIVE, TRYFEW, SUMPRIME, ODDPRIME, EXPFIVE (added in the back-check: thinks an exponent of 5, or a multiple of 5, brings in the prime factor 5), CALC.
 
 ## Block C briefs
 
@@ -228,3 +228,19 @@ For a teacher to confirm from the printed book (the online copy loses many symbo
 - 1.1c q7 D: option "3m + 1 or 3m + 2" (tagged CALC, needed two mistakes at once) replaced by "3m + 1 only" (REMRANGE: leaves remainder 0 out, so only 3q + 1 and 3q + 2 are squared).
 - Kept: 1.1c q2 B (2q + 2) stays REMRANGE, though the agent said ODDEVEN. 2q + 2 is not a division-algorithm form at all (remainder 2 equals the divisor), and A (2q) already carries ODDEVEN.
 - Kept, from the solver's notes: 1.1c q1 B and q9 D list true but redundant forms (2q + 2, 6q + 7). The stems say "using the division algorithm", which needs 0 ≤ r < b, so they are not its forms; the solver also chose the keyed answer.
+
+### Block B (10 Dec 2026): blind solve 60 of 60; tag check 158 of 180, 20 changed
+- 1.2a q9 A (2 appears 3 times in 96): tag NONPRIME to MISSREP. The answer is a power that is too small, which is what MISSREP describes.
+- 1.2a q10 D ("both are prime factorisations"): tag ORDER to NONPRIME. It accepts 7 × 143; the order of primes plays no part.
+- 1.2a q12 C and D: options replaced; no named mistake led to "6 has no prime factorisation at all" or "the two lines are the same". New C: "6 is itself a prime" (PRIMECOMP). New D: "2 × 3 and 3 × 2 already show more than one factorisation" (ORDER).
+- 1.2b q10 A, B, C: options k = 3, k = 1 and "any k from 2 upwards" had no named mistake behind them. New A: "the HCF always has 2³" (GREATEST). New B: "the HCF is always 2 × 3 = 6" (NOPOWER). C kept, now tagged with a new named mistake NUM-REAL-HCF-ATLEAST (CON): thinks the HCF only has to divide both numbers. Key (k = 2) unchanged; the check line shows k = 3 gives 108.
+- 1.2b q11 D (p⁵ × q⁴): new named mistake NUM-REAL-HCF-PRODUCT (CON): multiplies the numbers. It was tagged CALC.
+- 1.2c q5 D: option 86 (adding the numbers; no named mistake) replaced by "There is no LCM, because 37 and 49 have no common prime" (COMMONONLY). Check line trimmed to match.
+- 1.2c q10 B (k = 3): tag SMALLEST to CALC (720 factorised with only 2³). SMALLEST cannot give any k here.
+- 1.2c q10 D: option k = 2 (no named mistake) replaced by "No value of k works: the LCM can have at most 2³" (SMALLEST).
+- 1.2d q1 D: option a² × b² (no named mistake) replaced by "a × b, but only when a and b are both prime" (RESTRICT).
+- 1.2d q9 D ("divide by 12 first, then it holds for three numbers"): tag INVERT to THREE. The belief behind it is that the relation can be made to work for three numbers.
+- 1.2d q10 B (HCF 12) and q12 B (HCF 7.5): tag CALC to SWAP. Both report the wrong quantity (12 is 3 × 4; 7.5 blames the HCF when the LCM is wrong); neither has an arithmetic slip.
+- 1.2e q3 A, q6 B, q7 B, q10 A, q11 C: tag NEEDFIVE to a new named mistake NUM-REAL-FTA-EXPFIVE (CON): thinks an exponent of 5 or a multiple of 5 brings in the factor 5. NEEDFIVE (forgetting that both 2 and 5 are needed) does not lead to these options.
+- Kept: 1.2a q7 C (5 × 11 × 91) stays PRIMECOMP, though the agent said NONPRIME. 91 is the number students most often take for a prime, so the misjudgement is the cause; B (5 × 7 × 143) carries NONPRIME.
+- Kept: 1.2b q7 D (HCF 18 for 306 and 657) stays ALLPRIMES, though the agent said CALC. 18 = 2 × 3² is the HCF with the non-common prime 2 added, which is what ALLPRIMES describes.
