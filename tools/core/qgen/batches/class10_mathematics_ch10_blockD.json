@@ -1,0 +1,1711 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 10,
+ "chapter_name": "Mensuration",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 10.4 with the candle (p. 266), Examples 14 to 19 (pp. 266-271), Do This (p. 267), Exercise 10.4 items 1 to 8 (pp. 271-272), Optional Exercise items 3 and 4 (p. 272) and the Try This of section 10.3 (p. 261). The online copy loses every pi sign and prints no answers for Exercise 10.4, the Do This, the Try This or the Optional Exercise (the answers used are worked out here). The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "D - conversion of solids: recasting, drawing into wire, hollow shells and pouring, counting pieces, digging and overflowing",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "10.4a",
+   "seq": 15,
+   "name": "Recasting keeps the volume: a cone made into a sphere (Example 14), a sphere into a cylinder (Exercise 10.4 item 1), three spheres into one (item 2), three cubes into one (Optional Exercise item 3); the sphere and the cube with equal surface areas (Try This p. 261) (pp. 261, 266, 271-272)",
+   "mistakes": [
+    {
+     "code": "MEN-REC-AREA",
+     "short": "CON",
+     "text": "Makes the surface areas equal instead of the volumes when a solid is melted and made into another"
+    },
+    {
+     "code": "MEN-REC-ADDR",
+     "short": "CON",
+     "text": "Adds or carries over lengths (radii, edges) instead of working with volumes"
+    },
+    {
+     "code": "MEN-REC-THIRD",
+     "short": "CE",
+     "text": "Drops the 1/3 of the cone or the 4/3 of the sphere when the two volumes are made equal"
+    },
+    {
+     "code": "MEN-REC-ROOT",
+     "short": "CE",
+     "text": "Stops at r³ (or a³) and gives it as the length, or takes the square root instead of the cube root"
+    },
+    {
+     "code": "MEN-REC-DIAM",
+     "short": "CE",
+     "text": "Uses the diameter in place of the radius, or gives the diameter when the radius is asked"
+    },
+    {
+     "code": "MEN-REC-DIAG",
+     "short": "CON",
+     "text": "Gives the edge, or the diagonal of a face (a x square root of 2), when the diagonal of the cube (a x square root of 3) is asked"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Section 10.4 (p. 266): a cylindrical candle is melted and the wax is poured into a spherical mould to make a new candle. What is the same for the old candle and the new one?",
+     "hint": "Nothing is added and nothing is lost; only the shape changes.",
+     "opts": [
+      [
+       "The radius",
+       "MEN-REC-ADDR"
+      ],
+      [
+       "The surface area",
+       "MEN-REC-AREA"
+      ],
+      [
+       "The volume",
+       null
+      ],
+      [
+       "Both the volume and the surface area",
+       "MEN-REC-AREA"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 14 (p. 266): a cone of modelling clay has height 24 cm and base radius 6 cm. What is its volume, in terms of pi?",
+     "hint": "1/3 pi r² h with r = 6.",
+     "check": "6*6*24/3 == 288 and 6*6*24 == 864 and 12*12*24/3 == 1152 and 12*12*24 == 3456",
+     "opts": [
+      [
+       "864 pi cm³",
+       "MEN-REC-THIRD"
+      ],
+      [
+       "1152 pi cm³",
+       "MEN-REC-DIAM"
+      ],
+      [
+       "3456 pi cm³",
+       "MEN-REC-DIAM"
+      ],
+      [
+       "288 pi cm³",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 14 (p. 266): a cone of height 24 cm and base radius 6 cm is reshaped into a sphere. Find the radius of the sphere.",
+     "hint": "1/3 pi x 6 x 6 x 24 = 4/3 pi r³, so r³ = 216.",
+     "check": "isclose(6*6*24/3*3/4, 216) and 6**3 == 216 and isclose(sqrt(216), 14.70, abs_tol=0.005)",
+     "opts": [
+      [
+       "6 cm",
+       null
+      ],
+      [
+       "216 cm",
+       "MEN-REC-ROOT"
+      ],
+      [
+       "About 14.70 cm",
+       "MEN-REC-ROOT"
+      ],
+      [
+       "12 cm",
+       "MEN-REC-DIAM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 10.4 item 2 (p. 271): metal spheres of radii 6 cm, 8 cm and 10 cm are melted to form one solid sphere. Find its radius.",
+     "hint": "Add the volumes: r³ = 6³ + 8³ + 10³.",
+     "check": "6**3 + 8**3 + 10**3 == 1728 and 12**3 == 1728 and 6 + 8 + 10 == 24 and isclose(sqrt(36 + 64 + 100), 14.14, abs_tol=0.005)",
+     "opts": [
+      [
+       "24 cm",
+       "MEN-REC-ADDR"
+      ],
+      [
+       "12 cm",
+       null
+      ],
+      [
+       "1728 cm",
+       "MEN-REC-ROOT"
+      ],
+      [
+       "About 14.14 cm",
+       "MEN-REC-AREA"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 10.4 item 1 (p. 271): a metallic sphere of radius 4.2 cm is melted and recast into a cylinder of radius 6 cm. Find the height of the cylinder.",
+     "hint": "4/3 pi (4.2)³ = pi x 6² x h; pi cancels.",
+     "check": "isclose(4/3*4.2**3/36, 2.744) and isclose(4.2**3/36, 2.058) and isclose(4/3*4.2**3/144, 0.686) and isclose(4*4.2**2/(2*6), 5.88)",
+     "opts": [
+      [
+       "About 2.06 cm",
+       "MEN-REC-THIRD"
+      ],
+      [
+       "About 0.69 cm",
+       "MEN-REC-DIAM"
+      ],
+      [
+       "5.88 cm",
+       "MEN-REC-AREA"
+      ],
+      [
+       "2.744 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Optional Exercise item 3 (p. 272): metallic cubes with edges 15 cm, 12 cm and 9 cm are melted to form a single cube. Find the edge of the new cube.",
+     "hint": "Add the volumes, then take the cube root.",
+     "check": "15**3 + 12**3 + 9**3 == 5832 and 18**3 == 5832 and 15 + 12 + 9 == 36 and isclose(sqrt(225 + 144 + 81), 21.21, abs_tol=0.005)",
+     "opts": [
+      [
+       "36 cm",
+       "MEN-REC-ADDR"
+      ],
+      [
+       "5832 cm",
+       "MEN-REC-ROOT"
+      ],
+      [
+       "18 cm",
+       null
+      ],
+      [
+       "About 21.21 cm",
+       "MEN-REC-AREA"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Optional Exercise item 3 (p. 272): metallic cubes with edges 15 cm, 12 cm and 9 cm are melted to form a single cube. Find the diagonal of the new cube.",
+     "hint": "First the edge a of the new cube; the diagonal of a cube is a x square root of 3.",
+     "check": "18**3 == 15**3 + 12**3 + 9**3 and isclose(sqrt(18**2 + 18**2 + 18**2), 18*sqrt(3)) and isclose(18*sqrt(3), 31.18, abs_tol=0.005) and isclose(18*sqrt(2), 25.46, abs_tol=0.005) and isclose(36*sqrt(3), 62.35, abs_tol=0.005)",
+     "opts": [
+      [
+       "18 cm",
+       "MEN-REC-DIAG"
+      ],
+      [
+       "18 x square root of 2 cm (about 25.46 cm)",
+       "MEN-REC-DIAG"
+      ],
+      [
+       "36 x square root of 3 cm (about 62.35 cm)",
+       "MEN-REC-ADDR"
+      ],
+      [
+       "18 x square root of 3 cm (about 31.18 cm)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A solid sphere of radius 3 cm is melted and recast into a cone whose base radius is also 3 cm. Find the height of the cone.",
+     "hint": "4/3 pi x 3³ = 1/3 pi x 3² x h.",
+     "check": "isclose(4/3*27/(9/3), 12) and isclose(4/3*27/9, 4) and isclose(27/(9/3), 9) and isclose(4/3*27/(36/3), 3)",
+     "opts": [
+      [
+       "12 cm",
+       null
+      ],
+      [
+       "4 cm",
+       "MEN-REC-THIRD"
+      ],
+      [
+       "9 cm",
+       "MEN-REC-THIRD"
+      ],
+      [
+       "3 cm",
+       "MEN-REC-DIAM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A solid sphere of radius 6 cm is melted and recast into a cylinder of diameter 12 cm. Find the height of the cylinder.",
+     "hint": "The cylinder's radius is 6 cm: 4/3 pi x 6³ = pi x 6² x h.",
+     "check": "isclose(4/3*216/36, 8) and isclose(216/36, 6) and isclose(4*36/(2*6), 12) and isclose(4/3*216/144, 2)",
+     "opts": [
+      [
+       "6 cm",
+       "MEN-REC-THIRD"
+      ],
+      [
+       "8 cm",
+       null
+      ],
+      [
+       "12 cm",
+       "MEN-REC-AREA"
+      ],
+      [
+       "2 cm",
+       "MEN-REC-DIAM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Try This (p. 261): a sphere and a cube have equal surface areas. Find the ratio of the volume of the sphere to the volume of the cube.",
+     "hint": "4 pi r² = 6a² gives a in terms of r; then compare 4/3 pi r³ with a³.",
+     "check": "isclose((4/3*(22/7))/((2*(22/7)/3)**1.5), sqrt(6/(22/7))) and isclose(sqrt(6/(22/7)), 1.38, abs_tol=0.005) and isclose(4*(22/7)*1**2, 6*sqrt(2*(22/7)/3)**2)",
+     "opts": [
+      [
+       "1 : 1",
+       "MEN-REC-AREA"
+      ],
+      [
+       "Square root of 6 : square root of pi (about 1.38 : 1)",
+       null
+      ],
+      [
+       "4 pi : 3",
+       "MEN-REC-ADDR"
+      ],
+      [
+       "6 : pi",
+       "MEN-REC-ROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Metal cubes of edges 3 cm, 4 cm and x cm are melted to form one cube of edge 6 cm. Find x.",
+     "hint": "Work backwards: x³ = 6³ - 3³ - 4³.",
+     "check": "6**3 - 3**3 - 4**3 == 125 and 5**3 == 125 and isclose(sqrt(36 - 9 - 16), 3.32, abs_tol=0.005)",
+     "opts": [
+      [
+       "x = 6 - 3 - 4 is negative, so this cannot be done",
+       "MEN-REC-ADDR"
+      ],
+      [
+       "About 3.32 cm",
+       "MEN-REC-AREA"
+      ],
+      [
+       "125 cm",
+       "MEN-REC-ROOT"
+      ],
+      [
+       "5 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Two solid spheres, each of radius 3 cm, are melted and made into one sphere. Gita says the new sphere has radius 6 cm. Which judgement is right?",
+     "hint": "What is kept when metal is melted and recast?",
+     "check": "3**3 + 3**3 == 54 and isclose(54**(1/3), 3.78, abs_tol=0.005) and isclose(sqrt(54), 7.35, abs_tol=0.005) and isclose(sqrt(18), 4.24, abs_tol=0.005) and 6**3 != 54",
+     "opts": [
+      [
+       "Gita is wrong: the volumes add, so r³ = 54 and r = square root of 54, about 7.35 cm",
+       "MEN-REC-ROOT"
+      ],
+      [
+       "Gita is wrong: the volumes add, so r³ = 54 and r = cube root of 54, about 3.78 cm",
+       null
+      ],
+      [
+       "Gita is right: the metal of both spheres is used, so the radii add",
+       "MEN-REC-ADDR"
+      ],
+      [
+       "Gita is wrong: the surfaces add, so r² = 18 and r = square root of 18, about 4.24 cm",
+       "MEN-REC-AREA"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "10.4b",
+   "seq": 16,
+   "name": "Drawing a solid into a wire: the sphere drawn into a wire (Example 17), the copper rod (Do This p. 267), the wire made 5% thinner (Try This p. 261) (pp. 261, 267, 269)",
+   "mistakes": [
+    {
+     "code": "MEN-WIRE-DIAM",
+     "short": "CE",
+     "text": "Uses the diameter of the sphere or rod in place of its radius"
+    },
+    {
+     "code": "MEN-WIRE-THICK",
+     "short": "CON",
+     "text": "Takes the wire's thickness (its diameter) as its radius, or gives the radius when the thickness is asked"
+    },
+    {
+     "code": "MEN-WIRE-UNIT",
+     "short": "UNIT",
+     "text": "Mixes metres and centimetres: uses the wire's length in metres with a radius in centimetres, or converts the answer wrongly"
+    },
+    {
+     "code": "MEN-WIRE-RSQ",
+     "short": "CE",
+     "text": "Forgets to square the radius of the wire (uses pi r l for its volume)"
+    },
+    {
+     "code": "MEN-WIRE-LINEAR",
+     "short": "CON",
+     "text": "Thinks the length changes in the same proportion as the diameter, or stays the same, or takes the fall in the cross-section's area as the rise in length"
+    },
+    {
+     "code": "MEN-WIRE-FORM",
+     "short": "CE",
+     "text": "Uses a wrong volume formula: for a sphere drops the 4/3 or uses 4 pi r³ or 4 pi r²; for a rod puts in the cone's 1/3"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Example 17 (p. 269): a metallic sphere 6 cm in diameter is melted and drawn into a wire 0.2 cm in diameter. Which equation gives the length l (in cm) of the wire?",
+     "hint": "Radius of the sphere 3 cm; radius of the wire 0.1 cm; the volumes are equal.",
+     "opts": [
+      [
+       "4/3 pi (3)³ = pi (0.2)² l",
+       "MEN-WIRE-THICK"
+      ],
+      [
+       "4/3 pi (6)³ = pi (0.1)² l",
+       "MEN-WIRE-DIAM"
+      ],
+      [
+       "4 pi (3)² = pi (0.1)² l",
+       "MEN-WIRE-FORM"
+      ],
+      [
+       "4/3 pi (3)³ = pi (0.1)² l",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 17 (p. 269): find the volume of a metallic sphere 6 cm in diameter, in terms of pi.",
+     "hint": "r = 3 cm; 4/3 pi r³.",
+     "check": "isclose(4/3*27, 36) and isclose(4/3*216, 288) and 3**3 == 27 and 4*27 == 108",
+     "opts": [
+      [
+       "36 pi cm³",
+       null
+      ],
+      [
+       "288 pi cm³",
+       "MEN-WIRE-DIAM"
+      ],
+      [
+       "27 pi cm³",
+       "MEN-WIRE-FORM"
+      ],
+      [
+       "108 pi cm³",
+       "MEN-WIRE-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 17 (p. 269): a metallic sphere 6 cm in diameter is melted and drawn into a wire 0.2 cm in diameter. Find the length of the wire in metres.",
+     "hint": "36 pi = pi x (0.1)² x l gives l in cm; 100 cm = 1 m.",
+     "check": "isclose(36/0.1**2, 3600) and isclose(3600/100, 36) and isclose(36/0.2**2/100, 9) and isclose(36/0.1/100, 3.6)",
+     "opts": [
+      [
+       "9 m",
+       "MEN-WIRE-THICK"
+      ],
+      [
+       "36 m",
+       null
+      ],
+      [
+       "3.6 m",
+       "MEN-WIRE-RSQ"
+      ],
+      [
+       "3600 m",
+       "MEN-WIRE-UNIT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Do This (p. 267): a copper rod is 1 cm in diameter and 8 cm long. Find its volume, in terms of pi.",
+     "hint": "The rod is a cylinder of radius 0.5 cm.",
+     "check": "isclose(0.5**2*8, 2) and 1**2*8 == 8 and isclose(0.5*8, 4) and isclose(0.5**2*8/3, 2/3)",
+     "opts": [
+      [
+       "8 pi cm³",
+       "MEN-WIRE-DIAM"
+      ],
+      [
+       "4 pi cm³",
+       "MEN-WIRE-RSQ"
+      ],
+      [
+       "2 pi cm³",
+       null
+      ],
+      [
+       "2 pi/3 cm³",
+       "MEN-WIRE-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A wire is 0.2 cm thick and 50 m long. Find its volume, in terms of pi.",
+     "hint": "The radius is 0.1 cm; write 50 m as 5000 cm.",
+     "check": "isclose(0.1**2*5000, 50) and isclose(0.1**2*50, 0.5) and isclose(0.2**2*5000, 200) and isclose(0.1*5000, 500)",
+     "opts": [
+      [
+       "0.5 pi cm³",
+       "MEN-WIRE-UNIT"
+      ],
+      [
+       "200 pi cm³",
+       "MEN-WIRE-THICK"
+      ],
+      [
+       "500 pi cm³",
+       "MEN-WIRE-RSQ"
+      ],
+      [
+       "50 pi cm³",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Do This (p. 267): a copper rod of diameter 1 cm and length 8 cm is drawn into a wire of length 18 m of uniform thickness. Find the thickness (the diameter) of the wire.",
+     "hint": "pi x (0.5)² x 8 = pi x r² x 1800; the thickness is 2r.",
+     "check": "isclose(0.25*8/1800, (1/30)**2) and isclose(2*(1/30), 1/15) and isclose(2*sqrt(0.25*8/18), 2/3) and isclose(2*(0.25*8/1800), 1/450)",
+     "opts": [
+      [
+       "1/30 cm",
+       "MEN-WIRE-THICK"
+      ],
+      [
+       "1/15 cm",
+       null
+      ],
+      [
+       "2/3 cm",
+       "MEN-WIRE-UNIT"
+      ],
+      [
+       "1/450 cm",
+       "MEN-WIRE-RSQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Try This (p. 261): the diameter of the cross-section of a wire is decreased by 5%. By what percentage must its length be increased so that its volume stays the same?",
+     "hint": "The area of the cross-section goes with the square of the diameter: it becomes 0.95² of what it was.",
+     "check": "isclose(0.95**2, 0.9025) and isclose((1/0.9025 - 1)*100, 10.80, abs_tol=0.005) and isclose((1/0.95 - 1)*100, 5.26, abs_tol=0.005) and isclose((1 - 0.9025)*100, 9.75)",
+     "opts": [
+      [
+       "5%",
+       "MEN-WIRE-LINEAR"
+      ],
+      [
+       "About 5.26%",
+       "MEN-WIRE-RSQ"
+      ],
+      [
+       "About 10.80%",
+       null
+      ],
+      [
+       "9.75%",
+       "MEN-WIRE-LINEAR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A solid metal sphere of radius 6 cm is drawn into a wire 0.4 cm thick. Find the length of the wire in metres.",
+     "hint": "4/3 pi x 6³ = pi x (0.2)² x l; then change cm to m.",
+     "check": "isclose(4/3*216/0.2**2/100, 72) and isclose(4/3*216/0.4**2/100, 18) and isclose(4/3*216/0.2**2, 7200) and isclose(216/0.2**2/100, 54)",
+     "opts": [
+      [
+       "72 m",
+       null
+      ],
+      [
+       "18 m",
+       "MEN-WIRE-THICK"
+      ],
+      [
+       "7200 m",
+       "MEN-WIRE-UNIT"
+      ],
+      [
+       "54 m",
+       "MEN-WIRE-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A wire 0.2 cm thick and 288 m long is melted and made into a solid sphere. Find the radius of the sphere.",
+     "hint": "The wire's radius is 0.1 cm and its length 28800 cm; pi x 0.01 x 28800 = 4/3 pi r³.",
+     "check": "isclose(0.01*28800*3/4, 216) and 6**3 == 216 and isclose((0.01*288*3/4)**(1/3), 1.29, abs_tol=0.005) and isclose((0.04*28800*3/4)**(1/3), 9.52, abs_tol=0.005) and isclose((0.01*28800)**(1/3), 6.60, abs_tol=0.005)",
+     "opts": [
+      [
+       "About 1.29 cm",
+       "MEN-WIRE-UNIT"
+      ],
+      [
+       "About 9.52 cm",
+       "MEN-WIRE-THICK"
+      ],
+      [
+       "6 cm",
+       null
+      ],
+      [
+       "About 6.60 cm",
+       "MEN-WIRE-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A wire 3 mm thick and 10 m long is melted and drawn again into a wire 1 mm thick. How long is the new wire?",
+     "hint": "Same volume; the area of the cross-section goes with the square of the thickness.",
+     "check": "isclose(1.5**2*10/0.5**2, 90) and isclose(1.5*10/0.5, 30) and isclose(10/3, 3.33, abs_tol=0.005)",
+     "opts": [
+      [
+       "30 m",
+       "MEN-WIRE-RSQ"
+      ],
+      [
+       "About 3.33 m",
+       "MEN-WIRE-LINEAR"
+      ],
+      [
+       "10 m",
+       "MEN-WIRE-LINEAR"
+      ],
+      [
+       "90 m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A copper rod of diameter 2 cm and length 10 cm is drawn into a wire 0.2 cm thick, which is then cut into pieces 25 cm long. How many pieces are there?",
+     "hint": "Rod: pi x 1² x 10; wire radius 0.1 cm; length of wire ÷ 25.",
+     "check": "isclose(1*10/0.1**2/25, 40) and isclose(1*10/0.2**2/25, 10) and isclose(4*10/0.1**2/25, 160) and isclose(1*10/0.1/25, 4)",
+     "opts": [
+      [
+       "40",
+       null
+      ],
+      [
+       "10",
+       "MEN-WIRE-THICK"
+      ],
+      [
+       "160",
+       "MEN-WIRE-DIAM"
+      ],
+      [
+       "4",
+       "MEN-WIRE-RSQ"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Kiran says: when a wire is drawn out until its diameter is half of what it was, it becomes twice as long. Which judgement is right?",
+     "hint": "The volume stays the same. What happens to the area of the cross-section when the diameter is halved?",
+     "check": "isclose(0.5**2, 0.25) and isclose(1/0.5**2, 4)",
+     "opts": [
+      [
+       "Kiran is right: the volume is pi r l, so halving r doubles l",
+       "MEN-WIRE-RSQ"
+      ],
+      [
+       "Kiran is wrong: the volume does not change, so the length does not change either",
+       "MEN-WIRE-LINEAR"
+      ],
+      [
+       "Kiran is wrong: halving the diameter makes the cross-section a quarter, so the wire is 4 times as long",
+       null
+      ],
+      [
+       "Kiran is wrong: a thinner wire is shorter, so it becomes half as long",
+       "MEN-WIRE-LINEAR"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "10.4c",
+   "seq": 17,
+   "name": "Hollow shells and pouring a liquid: the hollow hemisphere recast as a cylinder (Example 15), the bowl and the bottles (Example 16), Pravali's tank and sump (Do This p. 267), the bowl of Optional Exercise item 4 (pp. 267-269, 272)",
+   "mistakes": [
+    {
+     "code": "MEN-SHELL-OUTER",
+     "short": "CON",
+     "text": "Uses only the outer (or only the inner) radius for a hollow shell instead of R³ - r³"
+    },
+    {
+     "code": "MEN-SHELL-CUBEDIFF",
+     "short": "CE",
+     "text": "Cubes the thickness, (R - r)³, instead of taking R³ - r³"
+    },
+    {
+     "code": "MEN-SHELL-HEMI",
+     "short": "CE",
+     "text": "Uses the whole sphere's 4/3 (or a cone's 1/3) for a hemisphere instead of 2/3"
+    },
+    {
+     "code": "MEN-SHELL-DIAM",
+     "short": "CE",
+     "text": "Uses the diameter in place of the radius"
+    },
+    {
+     "code": "MEN-SHELL-UNIT",
+     "short": "UNIT",
+     "text": "Mixes centimetres and metres (the tank in cm, the sump in m) or converts cm³ to m³ wrongly"
+    },
+    {
+     "code": "MEN-SHELL-LEFT",
+     "short": "STEP",
+     "text": "Gives the water taken out when the water left is asked (or the reverse), takes away heights instead of volumes, or rounds down the number of bottles when a part bottle is still needed"
+    },
+    {
+     "code": "MEN-SHELL-FORM",
+     "short": "CE",
+     "text": "Uses a wrong formula for a cylinder: 2 pi r h (the curved surface) or 1/3 pi r² h"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Example 15 (p. 267): a hollow hemispherical shell has outer radius R and inner radius r. Which expression gives the volume of metal in it?",
+     "hint": "The metal is the big hemisphere with the small hemisphere taken out.",
+     "opts": [
+      [
+       "2/3 pi (R - r)³",
+       "MEN-SHELL-CUBEDIFF"
+      ],
+      [
+       "2/3 pi R³",
+       "MEN-SHELL-OUTER"
+      ],
+      [
+       "2/3 pi (R³ - r³)",
+       null
+      ],
+      [
+       "4/3 pi (R³ - r³)",
+       "MEN-SHELL-HEMI"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 15 (p. 267): a hollow hemispherical shell has internal diameter 6 cm and external diameter 10 cm. Find the volume of metal in it, in terms of pi.",
+     "hint": "R = 5 cm, r = 3 cm; 2/3 pi (R³ - r³).",
+     "check": "isclose(2/3*(125 - 27), 196/3) and isclose(2/3*(5 - 3)**3, 16/3) and isclose(2/3*125, 250/3) and isclose(4/3*(125 - 27), 392/3)",
+     "opts": [
+      [
+       "196 pi/3 cm³",
+       null
+      ],
+      [
+       "16 pi/3 cm³",
+       "MEN-SHELL-CUBEDIFF"
+      ],
+      [
+       "250 pi/3 cm³",
+       "MEN-SHELL-OUTER"
+      ],
+      [
+       "392 pi/3 cm³",
+       "MEN-SHELL-HEMI"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 16 (p. 268): a hemispherical bowl has internal radius 15 cm. Find the volume of liquid it holds when full, in terms of pi.",
+     "hint": "2/3 pi r³.",
+     "check": "isclose(2/3*15**3, 2250) and isclose(4/3*15**3, 4500) and isclose(1/3*15**3, 1125) and isclose(2/3*30**3, 18000)",
+     "opts": [
+      [
+       "4500 pi cm³",
+       "MEN-SHELL-HEMI"
+      ],
+      [
+       "1125 pi cm³",
+       "MEN-SHELL-HEMI"
+      ],
+      [
+       "18000 pi cm³",
+       "MEN-SHELL-DIAM"
+      ],
+      [
+       "2250 pi cm³",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Optional Exercise item 4 (p. 272): a cylindrical bottle has radius 3 cm and height 6 cm. Find its volume, in terms of pi.",
+     "hint": "pi r² h.",
+     "check": "9*6 == 54 and 2*3*6 == 36 and 36*6 == 216 and isclose(9*6/3, 18)",
+     "opts": [
+      [
+       "36 pi cm³",
+       "MEN-SHELL-FORM"
+      ],
+      [
+       "54 pi cm³",
+       null
+      ],
+      [
+       "216 pi cm³",
+       "MEN-SHELL-DIAM"
+      ],
+      [
+       "18 pi cm³",
+       "MEN-SHELL-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Do This (p. 267): Pravali's cylindrical water tank has radius 60 cm and height 95 cm. Find its volume in cubic metres. (Use pi = 3.14.)",
+     "hint": "Change to metres first: r = 0.6 m, h = 0.95 m.",
+     "check": "isclose(3.14*0.6**2*0.95, 1.07388) and isclose(3.14*60**2*95, 1073880) and isclose(3.14*60**2*95/100000, 10.7388) and isclose(2*3.14*0.6*0.95, 3.5796)",
+     "opts": [
+      [
+       "1073880 m³",
+       "MEN-SHELL-UNIT"
+      ],
+      [
+       "10.7388 m³",
+       "MEN-SHELL-UNIT"
+      ],
+      [
+       "1.07388 m³",
+       null
+      ],
+      [
+       "3.5796 m³",
+       "MEN-SHELL-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Example 15 (pp. 267-268): a hollow hemispherical shell of internal diameter 6 cm and external diameter 10 cm is melted and made into a solid cylinder of diameter 14 cm. Find the height of the cylinder.",
+     "hint": "2/3 pi (5³ - 3³) = pi x 7² x h.",
+     "check": "isclose(2/3*(125 - 27)/49, 4/3) and isclose(2/3*8/49, 0.11, abs_tol=0.005) and isclose(2/3*125/49, 1.70, abs_tol=0.005) and isclose(2/3*(125 - 27)/196, 0.33, abs_tol=0.005)",
+     "opts": [
+      [
+       "About 0.11 cm",
+       "MEN-SHELL-CUBEDIFF"
+      ],
+      [
+       "About 1.70 cm",
+       "MEN-SHELL-OUTER"
+      ],
+      [
+       "About 0.33 cm",
+       "MEN-SHELL-DIAM"
+      ],
+      [
+       "About 1.33 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Optional Exercise item 4 (p. 272): a hemispherical bowl of internal diameter 36 cm is full of liquid. The liquid is filled into cylindrical bottles of radius 3 cm and height 6 cm. How many bottles are needed to empty the bowl?",
+     "hint": "Bowl: 2/3 pi x 18³; one bottle: pi x 3² x 6.",
+     "check": "isclose(2/3*18**3/54, 72) and isclose(2/3*36**3/54, 576) and isclose(4/3*18**3/54, 144) and isclose(2/3*18**3/36, 108)",
+     "opts": [
+      [
+       "72",
+       null
+      ],
+      [
+       "576",
+       "MEN-SHELL-DIAM"
+      ],
+      [
+       "144",
+       "MEN-SHELL-HEMI"
+      ],
+      [
+       "108",
+       "MEN-SHELL-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Do This (p. 267): Pravali's cylindrical tank (radius 60 cm, height 95 cm) is filled from a full cuboid sump 1.57 m x 1.44 m x 1.5 m. Find the height of the water left in the sump after the tank is full. (Use pi = 3.14.)",
+     "hint": "Tank 1.07388 m³; base of the sump 1.57 x 1.44 m²; the water taken out lowers the level by tank ÷ base.",
+     "check": "isclose(1.5 - 3.14*0.36*0.95/(1.57*1.44), 1.025) and isclose(3.14*0.36*0.95/(1.57*1.44), 0.475) and isclose(1.5 - 0.95, 0.55) and 3.14*1.2**2*0.95 > 1.57*1.44*1.5",
+     "opts": [
+      [
+       "0.475 m",
+       "MEN-SHELL-LEFT"
+      ],
+      [
+       "1.025 m",
+       null
+      ],
+      [
+       "0.55 m",
+       "MEN-SHELL-LEFT"
+      ],
+      [
+       "The sump runs dry before the tank is full",
+       "MEN-SHELL-DIAM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Do This (p. 267): compare the capacity of Pravali's sump (1.57 m x 1.44 m x 1.5 m) with that of her tank (radius 60 cm, height 95 cm). About how many times the tank does the sump hold? (Use pi = 3.14.)",
+     "hint": "Sump volume ÷ tank volume, both in m³.",
+     "check": "isclose(1.57*1.44*1.5, 3.3912) and isclose(3.3912/1.07388, 3.16, abs_tol=0.005) and isclose((3.3912 - 1.07388)/1.07388, 2.16, abs_tol=0.005) and isclose(3.3912/(3.14*1.44*0.95), 0.79, abs_tol=0.005) and isclose(3.3912/(2*3.14*0.6*0.95), 0.95, abs_tol=0.005)",
+     "opts": [
+      [
+       "About 2.16 times",
+       "MEN-SHELL-LEFT"
+      ],
+      [
+       "About 0.79 times",
+       "MEN-SHELL-DIAM"
+      ],
+      [
+       "About 0.95 times",
+       "MEN-SHELL-FORM"
+      ],
+      [
+       "About 3.16 times",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A hollow hemispherical shell has outer radius 6 cm. It is melted and made into a solid cylinder of radius 3 cm and height 14 cm. Find the inner radius of the shell.",
+     "hint": "Work backwards: 2/3 pi (6³ - r³) = pi x 3² x 14.",
+     "check": "isclose(216 - 9*14*3/2, 27) and 3**3 == 27 and isclose(6 - (9*14*3/2)**(1/3), 0.26, abs_tol=0.005) and isclose((216 - 9*14*3/4)**(1/3), 4.95, abs_tol=0.005) and isclose((216 - 2*3*14*3/2)**(1/3), 4.48, abs_tol=0.005)",
+     "opts": [
+      [
+       "About 0.26 cm",
+       "MEN-SHELL-CUBEDIFF"
+      ],
+      [
+       "3 cm",
+       null
+      ],
+      [
+       "About 4.95 cm",
+       "MEN-SHELL-HEMI"
+      ],
+      [
+       "About 4.48 cm",
+       "MEN-SHELL-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A hemispherical bowl of internal radius 9 cm is full of oil. The oil is poured into cylindrical bottles of radius 2 cm and height 5 cm. How many bottles are needed to empty the bowl?",
+     "hint": "2/3 pi x 9³ = 486 pi; one bottle holds 20 pi. If the division is not whole, one more bottle takes the rest.",
+     "check": "isclose(2/3*9**3, 486) and isclose(486/20, 24.3) and isclose(4/3*729/20, 48.6) and isclose(486/(20/3), 72.9)",
+     "opts": [
+      [
+       "24",
+       "MEN-SHELL-LEFT"
+      ],
+      [
+       "49",
+       "MEN-SHELL-HEMI"
+      ],
+      [
+       "73",
+       "MEN-SHELL-FORM"
+      ],
+      [
+       "25",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A hollow hemispherical shell has outer radius 4 cm and inner radius 2 cm. Ravi says the metal in it is the same as in a solid hemisphere of radius 2 cm, because the shell is 2 cm thick. Which judgement is right?",
+     "hint": "The metal is the big hemisphere minus the hollow inside it.",
+     "check": "isclose(2/3*(64 - 8), 112/3) and isclose((112/3)/(16/3), 7) and isclose(2/3*64, 128/3) and isclose(4/3*56, 224/3)",
+     "opts": [
+      [
+       "Ravi is right: the thickness is 2 cm, so 2/3 pi x 2³ = 16 pi/3 cm³ is the metal",
+       "MEN-SHELL-CUBEDIFF"
+      ],
+      [
+       "Ravi is wrong: the metal is 2/3 pi x 4³ = 128 pi/3 cm³, the whole outer hemisphere",
+       "MEN-SHELL-OUTER"
+      ],
+      [
+       "Ravi is wrong: the metal is 4/3 pi (4³ - 2³) = 224 pi/3 cm³",
+       "MEN-SHELL-HEMI"
+      ],
+      [
+       "Ravi is wrong: the metal is 2/3 pi (4³ - 2³) = 112 pi/3 cm³",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "10.4d",
+   "seq": 18,
+   "name": "How many pieces: balls from a lead cube (Example 18), candles from a wax block (Example 19), cones of ice cream from a cylinder (Exercise 10.4 item 5), coins melted into a cuboid (item 6), cones from a sphere (item 8) (pp. 270-272)",
+   "mistakes": [
+    {
+     "code": "MEN-PCS-FLIP",
+     "short": "STEP",
+     "text": "Divides the small piece's volume by the big solid's, or multiplies the two"
+    },
+    {
+     "code": "MEN-PCS-DIAM",
+     "short": "CE",
+     "text": "Uses the diameter in place of the radius"
+    },
+    {
+     "code": "MEN-PCS-UNIT",
+     "short": "UNIT",
+     "text": "Leaves the coin's thickness in mm while the other lengths are in cm"
+    },
+    {
+     "code": "MEN-PCS-PART",
+     "short": "CON",
+     "text": "Leaves out a part of each piece (the cone or the hemisphere on top of it)"
+    },
+    {
+     "code": "MEN-PCS-THIRD",
+     "short": "CE",
+     "text": "Forgets the 1/3 of a cone or the 4/3 of a sphere, or puts a 1/3 into a cylinder's volume"
+    },
+    {
+     "code": "MEN-PCS-MIXED",
+     "short": "CE",
+     "text": "Reads the mixed number 4 2/3 as 4 x 2/3 = 8/3"
+    },
+    {
+     "code": "MEN-PCS-LEN",
+     "short": "CON",
+     "text": "Divides lengths or surface areas instead of volumes"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A big solid is melted and made into many equal small pieces, with nothing wasted. How is the number of pieces found?",
+     "hint": "All the metal of the big solid is shared among the pieces.",
+     "opts": [
+      [
+       "Volume of the big solid ÷ volume of one piece",
+       null
+      ],
+      [
+       "Volume of one piece ÷ volume of the big solid",
+       "MEN-PCS-FLIP"
+      ],
+      [
+       "Volume of the big solid x volume of one piece",
+       "MEN-PCS-FLIP"
+      ],
+      [
+       "Length of the big solid ÷ length of one piece",
+       "MEN-PCS-LEN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 18 (p. 270): find the volume of a lead ball of diameter 4 cm. (Use pi = 22/7.)",
+     "hint": "r = 2 cm; 4/3 pi r³.",
+     "check": "isclose(4/3*22/7*8, 704/21) and isclose(704/21, 33.52, abs_tol=0.005) and isclose(4/3*22/7*64, 268.19, abs_tol=0.005) and isclose(22/7*8, 25.14, abs_tol=0.005) and isclose(4*22/7*4, 50.29, abs_tol=0.005)",
+     "opts": [
+      [
+       "About 268.19 cm³",
+       "MEN-PCS-DIAM"
+      ],
+      [
+       "About 33.52 cm³",
+       null
+      ],
+      [
+       "About 25.14 cm³",
+       "MEN-PCS-THIRD"
+      ],
+      [
+       "About 50.29 cm³",
+       "MEN-PCS-LEN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 18 (p. 270): how many spherical lead balls, each 4 cm in diameter, can be made from a solid cube of lead of edge 44 cm? (Use pi = 22/7.)",
+     "hint": "44³ ÷ (4/3 x 22/7 x 2³).",
+     "check": "44**3 == 85184 and isclose(85184/(704/21), 2541) and isclose(85184/(4/3*22/7*64), 317.6, abs_tol=0.05) and isclose(85184/(22/7*8), 3388) and (44//4)**3 == 1331",
+     "opts": [
+      [
+       "About 318",
+       "MEN-PCS-DIAM"
+      ],
+      [
+       "3388",
+       "MEN-PCS-THIRD"
+      ],
+      [
+       "2541",
+       null
+      ],
+      [
+       "1331",
+       "MEN-PCS-LEN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 19 (p. 270): a candle is a cylinder of diameter 4.2 cm and height 2.8 cm. Find its volume. (Use pi = 22/7.)",
+     "hint": "r = 2.1 cm; pi r² h.",
+     "check": "isclose(22/7*2.1**2*2.8, 38.808) and isclose(22/7*4.2**2*2.8, 155.232) and isclose(2*22/7*2.1*2.8, 36.96) and isclose(22/7*2.1**2*2.8/3, 12.936)",
+     "opts": [
+      [
+       "38.808 cm³",
+       null
+      ],
+      [
+       "155.232 cm³",
+       "MEN-PCS-DIAM"
+      ],
+      [
+       "36.96 cm³",
+       "MEN-PCS-LEN"
+      ],
+      [
+       "12.936 cm³",
+       "MEN-PCS-THIRD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 10.4 item 6 (p. 271): a silver coin is 1.75 cm in diameter and 2 mm thick. Find its volume in cm³. (Use pi = 22/7.)",
+     "hint": "r = 0.875 cm and h = 0.2 cm.",
+     "check": "isclose(22/7*0.875**2*0.2, 0.48125) and isclose(22/7*0.875**2*2, 4.8125) and isclose(22/7*1.75**2*0.2, 1.925) and isclose(22/7*0.875**2*0.2/3, 0.160, abs_tol=0.0005)",
+     "opts": [
+      [
+       "4.8125 cm³",
+       "MEN-PCS-UNIT"
+      ],
+      [
+       "1.925 cm³",
+       "MEN-PCS-DIAM"
+      ],
+      [
+       "About 0.160 cm³",
+       "MEN-PCS-THIRD"
+      ],
+      [
+       "0.48125 cm³",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Example 19 (pp. 270-271): a cuboidal block of wax 66 cm x 42 cm x 21 cm is used to make cylindrical candles of diameter 4.2 cm and height 2.8 cm. How many candles can be made? (Use pi = 22/7.)",
+     "hint": "66 x 42 x 21 ÷ (22/7 x 2.1² x 2.8).",
+     "check": "66*42*21 == 58212 and isclose(58212/38.808, 1500) and isclose(58212/155.232, 375) and isclose(58212/12.936, 4500) and isclose(58212/36.96, 1575)",
+     "opts": [
+      [
+       "375",
+       "MEN-PCS-DIAM"
+      ],
+      [
+       "4500",
+       "MEN-PCS-THIRD"
+      ],
+      [
+       "1575",
+       "MEN-PCS-LEN"
+      ],
+      [
+       "1500",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 10.4 item 6 (p. 271): how many silver coins, 1.75 cm in diameter and 2 mm thick, must be melted to form a cuboid 5.5 cm x 10 cm x 3.5 cm? (Use pi = 22/7.)",
+     "hint": "Cuboid volume ÷ volume of one coin (thickness 0.2 cm).",
+     "check": "isclose(5.5*10*3.5, 192.5) and isclose(192.5/0.48125, 400) and isclose(192.5/4.8125, 40) and isclose(192.5/1.925, 100) and isclose(192.5/(0.48125/3), 1200)",
+     "opts": [
+      [
+       "400",
+       null
+      ],
+      [
+       "40",
+       "MEN-PCS-UNIT"
+      ],
+      [
+       "100",
+       "MEN-PCS-DIAM"
+      ],
+      [
+       "1200",
+       "MEN-PCS-THIRD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 10.4 item 5 (p. 271): a cylindrical container of diameter 12 cm and height 15 cm is full of ice cream. It is filled into cones of height 12 cm and diameter 6 cm, each with a hemispherical top. How many cones can be filled?",
+     "hint": "Container: pi x 6² x 15; each cone with its top: 1/3 pi x 3² x 12 + 2/3 pi x 3³.",
+     "check": "isclose(36*15/(9*12/3 + 2/3*27), 10) and isclose(36*15/(9*12/3), 15) and isclose(144*15/(9*12/3 + 2/3*27), 40) and isclose(36*15/(9*12 + 2/3*27), 4.29, abs_tol=0.005)",
+     "opts": [
+      [
+       "15",
+       "MEN-PCS-PART"
+      ],
+      [
+       "10",
+       null
+      ],
+      [
+       "40",
+       "MEN-PCS-DIAM"
+      ],
+      [
+       "About 4.3, so 4 cones",
+       "MEN-PCS-THIRD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 10.4 item 8 (p. 272): a solid metallic sphere of diameter 28 cm is melted and recast into smaller cones, each of diameter 4 2/3 cm and height 3 cm. Find the number of cones.",
+     "hint": "Sphere radius 14 cm; cone radius 7/3 cm; 4/3 pi x 14³ ÷ (1/3 pi x (7/3)² x 3).",
+     "check": "isclose(4/3*14**3/((7/3)**2*3/3), 672) and isclose(4/3*14**3/((14/3)**2*3/3), 168) and isclose(4/3*14**3/((7/3)**2*3), 224) and isclose(4/3*14**3/((4/3)**2*3/3), 2058)",
+     "opts": [
+      [
+       "168",
+       "MEN-PCS-DIAM"
+      ],
+      [
+       "224",
+       "MEN-PCS-THIRD"
+      ],
+      [
+       "672",
+       null
+      ],
+      [
+       "2058",
+       "MEN-PCS-MIXED"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A solid lead cube of edge 11 cm is melted and made into 2541 equal spherical balls. Find the diameter of each ball. (Use pi = 22/7.)",
+     "hint": "Work backwards: one ball is 1331 ÷ 2541 cm³ = 4/3 x 22/7 x r³; the diameter is 2r.",
+     "check": "isclose(1331/2541/(4/3*22/7), 0.5**3) and isclose(2*0.5, 1) and isclose(2*(1331/2541/(22/7))**(1/3), 1.10, abs_tol=0.005) and isclose(11/2541**(1/3), 0.81, abs_tol=0.005)",
+     "opts": [
+      [
+       "0.5 cm",
+       "MEN-PCS-DIAM"
+      ],
+      [
+       "1 cm",
+       null
+      ],
+      [
+       "About 1.10 cm",
+       "MEN-PCS-THIRD"
+      ],
+      [
+       "About 0.81 cm",
+       "MEN-PCS-LEN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "How many silver coins, 1.75 cm in diameter and 2 mm thick, must be melted to make a solid cylinder 3.5 cm in diameter and 10 cm high? (Use pi = 22/7.)",
+     "hint": "Cylinder: 22/7 x 1.75² x 10; coin: 22/7 x 0.875² x 0.2.",
+     "check": "isclose(22/7*1.75**2*10, 96.25) and isclose(96.25/0.48125, 200) and isclose(96.25/4.8125, 20) and isclose(10/0.2, 50) and isclose(96.25/(0.48125/3), 600)",
+     "opts": [
+      [
+       "20",
+       "MEN-PCS-UNIT"
+      ],
+      [
+       "50",
+       "MEN-PCS-LEN"
+      ],
+      [
+       "600",
+       "MEN-PCS-THIRD"
+      ],
+      [
+       "200",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A solid ball of radius 6 cm is melted and made into balls of radius 3 cm. Meena says she will get 2 balls, because 6 ÷ 3 = 2. Which judgement is right?",
+     "hint": "Volumes of spheres go with the cube of the radius.",
+     "check": "isclose((4/3*6**3)/(4/3*3**3), 8) and (6//3)**2 == 4 and (12//3)**3 == 64",
+     "opts": [
+      [
+       "Meena is right: the number of balls is the ratio of the radii",
+       "MEN-PCS-LEN"
+      ],
+      [
+       "Meena is wrong: the surfaces go with r², so she gets (6/3)² = 4 balls",
+       "MEN-PCS-LEN"
+      ],
+      [
+       "Meena is wrong: the volumes go with r³, so she gets (6/3)³ = 8 balls",
+       null
+      ],
+      [
+       "Meena is wrong: with the diameter 12 cm she gets (12/3)³ = 64 balls",
+       "MEN-PCS-DIAM"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "10.4e",
+   "seq": 19,
+   "name": "Digging and overflowing: earth from a well spread as a platform (Exercise 10.4 item 3) or as an embankment around the well (item 4); lead shots dropped into a cone of water until a quarter overflows (item 7) (pp. 271-272)",
+   "mistakes": [
+    {
+     "code": "MEN-DIG-RING",
+     "short": "CON",
+     "text": "Uses a full circle (of the outer radius, or with the width as its radius) for the embankment instead of the ring between the outer and inner circles"
+    },
+    {
+     "code": "MEN-DIG-OUTR",
+     "short": "CON",
+     "text": "Takes the embankment's outer radius wrongly: the width alone, or the well's radius plus half the width"
+    },
+    {
+     "code": "MEN-DIG-DIAM",
+     "short": "CE",
+     "text": "Uses the diameter in place of the radius"
+    },
+    {
+     "code": "MEN-DIG-QUART",
+     "short": "CON",
+     "text": "Mixes up the whole of the water with the quarter that overflows, or uses three quarters"
+    },
+    {
+     "code": "MEN-DIG-THIRD",
+     "short": "CE",
+     "text": "Forgets the 1/3 of a cone or the 4/3 of a sphere, or puts a 1/3 into a cylinder's volume"
+    },
+    {
+     "code": "MEN-DIG-AREA",
+     "short": "STEP",
+     "text": "Divides by the wrong area or length (the well's own opening, one side of the platform), or uses an area where a volume is needed"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Exercise 10.4 items 3 and 4 (p. 271): the earth dug out of a well is spread to make a platform or an embankment. The amount of earth is",
+     "hint": "The hole left in the ground is a cylinder.",
+     "opts": [
+      [
+       "the volume of a cone with the well's radius and depth",
+       "MEN-DIG-THIRD"
+      ],
+      [
+       "the volume of a cylinder with the well's radius and depth",
+       null
+      ],
+      [
+       "the volume of a cylinder with the well's diameter as its radius",
+       "MEN-DIG-DIAM"
+      ],
+      [
+       "the area of the well's opening",
+       "MEN-DIG-AREA"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 10.4 item 3 (p. 271): a well 20 m deep and 7 m in diameter is dug. Find the volume of earth taken out. (Use pi = 22/7.)",
+     "hint": "r = 3.5 m; pi r² h.",
+     "check": "isclose(22/7*3.5**2*20, 770) and isclose(22/7*49*20, 3080) and isclose(770/3, 256.67, abs_tol=0.005) and isclose(22/7*3.5**2, 38.5)",
+     "opts": [
+      [
+       "3080 m³",
+       "MEN-DIG-DIAM"
+      ],
+      [
+       "770 m³",
+       null
+      ],
+      [
+       "About 256.67 m³",
+       "MEN-DIG-THIRD"
+      ],
+      [
+       "38.5 m³",
+       "MEN-DIG-AREA"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 10.4 item 4 (p. 271): a well of diameter 14 m is dug 15 m deep. Find the volume of earth taken out. (Use pi = 22/7.)",
+     "hint": "r = 7 m; pi r² h.",
+     "check": "isclose(22/7*49*15, 2310) and isclose(22/7*196*15, 9240) and isclose(2310/3, 770) and isclose(22/7*49, 154)",
+     "opts": [
+      [
+       "9240 m³",
+       "MEN-DIG-DIAM"
+      ],
+      [
+       "770 m³",
+       "MEN-DIG-THIRD"
+      ],
+      [
+       "154 m³",
+       "MEN-DIG-AREA"
+      ],
+      [
+       "2310 m³",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 10.4 item 4 (p. 271): a circular embankment 7 m wide is made all around a well of diameter 14 m. Find the area of the top of the embankment. (Use pi = 22/7.)",
+     "hint": "The embankment is a ring: outer radius 7 + 7 = 14 m, inner radius 7 m.",
+     "check": "isclose(22/7*(14**2 - 7**2), 462) and isclose(22/7*14**2, 616) and isclose(22/7*7**2, 154) and isclose(22/7*(10.5**2 - 7**2), 192.5)",
+     "opts": [
+      [
+       "462 m²",
+       null
+      ],
+      [
+       "616 m²",
+       "MEN-DIG-RING"
+      ],
+      [
+       "154 m²",
+       "MEN-DIG-RING"
+      ],
+      [
+       "192.5 m²",
+       "MEN-DIG-OUTR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 10.4 item 7 (p. 272): a vessel is an inverted cone of height 8 cm with radius 5 cm at its top, full of water to the brim. Find the volume of the water. (Use pi = 22/7.)",
+     "hint": "1/3 pi r² h.",
+     "check": "isclose(22/7*25*8/3, 209.52, abs_tol=0.005) and isclose(22/7*25*8, 628.57, abs_tol=0.005) and isclose(22/7*100*8/3, 838.10, abs_tol=0.005) and isclose(22/7*25*8/3/4, 52.38, abs_tol=0.005)",
+     "opts": [
+      [
+       "About 628.57 cm³",
+       "MEN-DIG-THIRD"
+      ],
+      [
+       "About 838.10 cm³",
+       "MEN-DIG-DIAM"
+      ],
+      [
+       "About 209.52 cm³",
+       null
+      ],
+      [
+       "About 52.38 cm³",
+       "MEN-DIG-QUART"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 10.4 item 3 (p. 271): a well 20 m deep and 7 m in diameter is dug, and the earth is spread evenly to form a platform with base 22 m by 14 m. Find the height of the platform. (Use pi = 22/7.)",
+     "hint": "770 m³ of earth ÷ the platform's base area.",
+     "check": "isclose(770/(22*14), 2.5) and isclose(3080/(22*14), 10) and isclose(770/3/(22*14), 0.83, abs_tol=0.005) and isclose(770/22, 35)",
+     "opts": [
+      [
+       "2.5 m",
+       null
+      ],
+      [
+       "10 m",
+       "MEN-DIG-DIAM"
+      ],
+      [
+       "About 0.83 m",
+       "MEN-DIG-THIRD"
+      ],
+      [
+       "35 m",
+       "MEN-DIG-AREA"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 10.4 item 4 (p. 271): a well of diameter 14 m is dug 15 m deep. The earth is spread evenly to form a circular embankment 7 m wide all around it. Find the height of the embankment. (Use pi = 22/7.)",
+     "hint": "Earth 2310 m³ ÷ area of the ring (outer radius 14 m, inner 7 m).",
+     "check": "isclose(2310/462, 5) and isclose(2310/616, 3.75) and isclose(2310/192.5, 12) and isclose(2310/154, 15)",
+     "opts": [
+      [
+       "3.75 m",
+       "MEN-DIG-RING"
+      ],
+      [
+       "12 m",
+       "MEN-DIG-OUTR"
+      ],
+      [
+       "5 m",
+       null
+      ],
+      [
+       "15 m",
+       "MEN-DIG-AREA"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 10.4 item 7 (p. 272): find the volume of one lead shot, a sphere of radius 0.5 cm. (Use pi = 22/7.)",
+     "hint": "4/3 pi r³ with r = 0.5.",
+     "check": "isclose(4/3*22/7*0.125, 0.52, abs_tol=0.005) and isclose(4/3*22/7, 4.19, abs_tol=0.005) and isclose(22/7*0.125, 0.39, abs_tol=0.005) and isclose(4*22/7*0.25, 3.14, abs_tol=0.005)",
+     "opts": [
+      [
+       "About 4.19 cm³",
+       "MEN-DIG-DIAM"
+      ],
+      [
+       "About 0.39 cm³",
+       "MEN-DIG-THIRD"
+      ],
+      [
+       "About 3.14 cm³",
+       "MEN-DIG-AREA"
+      ],
+      [
+       "About 0.52 cm³",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 10.4 item 7 (p. 272): an inverted cone of height 8 cm and top radius 5 cm is full of water. Lead shots, each a sphere of radius 0.5 cm, are dropped in until one fourth of the water flows out. Find the number of shots.",
+     "hint": "The shots take the place of the water that flows out: 1/4 x 1/3 pi x 5² x 8 = n x 4/3 pi x 0.5³.",
+     "check": "isclose((25*8/3/4)/(4/3*0.125), 100) and isclose((25*8/3)/(4/3*0.125), 400) and isclose((25*8/3/4)/0.125, 133.33, abs_tol=0.005) and isclose((25*8/3/4)/(4/3), 12.5)",
+     "opts": [
+      [
+       "400",
+       "MEN-DIG-QUART"
+      ],
+      [
+       "100",
+       null
+      ],
+      [
+       "About 133",
+       "MEN-DIG-THIRD"
+      ],
+      [
+       "12.5, so 12 shots",
+       "MEN-DIG-DIAM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A well 7 m in diameter is dug, and the earth is spread evenly on a platform 22 m by 14 m, which rises by 2 m. How deep is the well? (Use pi = 22/7.)",
+     "hint": "Work backwards: earth = 22 x 14 x 2 m³ = 22/7 x 3.5² x depth.",
+     "check": "isclose(22*14*2/(22/7*3.5**2), 16) and isclose(22*14*2/(22/7*49), 4) and isclose(22*14*2/(22/7*3.5**2/3), 48) and isclose(22*14/(22/7*3.5**2), 8)",
+     "opts": [
+      [
+       "4 m",
+       "MEN-DIG-DIAM"
+      ],
+      [
+       "48 m",
+       "MEN-DIG-THIRD"
+      ],
+      [
+       "16 m",
+       null
+      ],
+      [
+       "8 m",
+       "MEN-DIG-AREA"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A well of diameter 7 m is dug 12 m deep. The earth is spread evenly to form an embankment 3.5 m wide all around the well. Find the height of the embankment. (Use pi = 22/7.)",
+     "hint": "Earth: 22/7 x 3.5² x 12; ring: outer radius 3.5 + 3.5 = 7 m, inner 3.5 m.",
+     "check": "isclose(22/7*3.5**2*12, 462) and isclose(462/(22/7*(49 - 12.25)), 4) and isclose(462/(22/7*49), 3) and isclose(462/(22/7*(5.25**2 - 12.25)), 9.6) and isclose(462/(22/7*12.25), 12)",
+     "opts": [
+      [
+       "4 m",
+       null
+      ],
+      [
+       "3 m",
+       "MEN-DIG-RING"
+      ],
+      [
+       "9.6 m",
+       "MEN-DIG-OUTR"
+      ],
+      [
+       "12 m",
+       "MEN-DIG-AREA"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A vessel like the one in Exercise 10.4 item 7 is an inverted cone of height 9 cm and top radius 4 cm, full of water. Lead shots of radius 0.5 cm are dropped in until one fourth of the water flows out. Lata says the number of shots is (1/3 pi x 4² x 9) ÷ (4/3 pi x 0.5³) = 288. Which judgement is right?",
+     "hint": "Which water do the shots take the place of?",
+     "check": "isclose((16*9/3)/(4/3*0.125), 288) and isclose(288/4, 72) and isclose(288*3/4, 216) and isclose((16*9)/(4/3*0.125), 864)",
+     "opts": [
+      [
+       "Lata is right: the shots take the place of all the water in the cone, so 288",
+       "MEN-DIG-QUART"
+      ],
+      [
+       "Lata is wrong: three quarters of the water stays, so the shots are 3/4 of it: 216",
+       "MEN-DIG-QUART"
+      ],
+      [
+       "Lata is wrong: she should leave out the 1/3 for the cone, which gives 864",
+       "MEN-DIG-THIRD"
+      ],
+      [
+       "Lata is wrong: only a quarter flows out, so the shots are 1/4 of the water: 72",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
