@@ -142,7 +142,7 @@ Exercise 1.4 item 2 was garbled in the online copy (it read "p√q"; the printed
 
 ### 1.3d Rational with irrational
 - Core idea: rational ± irrational is irrational; non-zero rational × irrational is irrational; two irrationals can give a rational.
-- Named mistakes: IRRIRR, RATKILL, ZERO, ROOTADD, ISOLATE.
+- Named mistakes: IRRIRR, RATKILL, ZERO, ROOTADD, ISOLATE, APPROX (added in the back-check: treats a decimal value of a root, such as √3 = 1.7, as exact).
 
 ## Block E briefs
 
@@ -266,3 +266,24 @@ For a teacher to confirm from the printed book (the online copy loses many symbo
 - 1.2.2b q5 A and D: new named mistake NUM-REAL-RTOF-DENOM (CON): mixes up the rules and thinks a terminating decimal's denominator can have other primes. They were tagged NONREC and CALC, which do not lead there. The answer space is small, so both carry it.
 - Kept: 1.2.2a q2 D (0.18 as the repeating block) stays TERMINATES, though the agent said BLOCK. The digits of the block are right; the option is the decimal cut off after one block, as if it ended.
 - Kept: 1.2.2a q4 B ("non-terminating recurring, with block 4") stays BLOCK, though the agent said NOREDUCE. A already carries NOREDUCE; B reads 0.4 as 0.444..., a block where there is none.
+
+### Block D (10 Dec 2026): blind solve 48 of 48 (first solve by a separate agent); tag check 122 of 144, 13 options or tags changed
+- 1.3a: two descriptions widened so that they say what the options really test. ENDLESS now includes "not a real number at all" (q3 D). SQUARE (the CE code) now includes slips in taking a root, such as halving or squaring instead (q4 C: 24.5; q8 B: 16/81). Tags kept.
+- 1.3a q7 D: option "x irrational and y rational" (needed two opposite beliefs at once) replaced by "Both are rational, because in y the block 45 keeps coming back" (PATTERN). It shares its conclusion with B; the answer space here has only four shapes and the fourth has no single mistake behind it.
+- 1.3b q2 D (36 divides 6): tag REVERSE to COMPOSITE. It uses the theorem with 36, which is not prime.
+- 1.3b q3 B (n = 6, a = 6) and D (n = 4, a = 8): tags COMPOSITE and CALC to REVERSE. Both are cases where the result holds, picked as failures, which is what REVERSE describes.
+- 1.3b q5 D (p must be a perfect square): tag SQUAREP to COMPOSITE. Any wrong answer to "p must be" misses that p must be prime; SQUAREP is about p² dividing a.
+- 1.3b q6 D: option "14 divides a" (no named mistake) replaced by "√7 divides a" (CALC: slip in taking a square root). Check line trimmed to match.
+- 1.3b q9 A: option "only 2, because only 2 is squared in a" (no named mistake) replaced by "It cannot be decided: Theorem 1.6 only goes from a² to a" (REVERSE: reads the theorem's direction wrongly).
+- 1.3b q10 D (p⁴ divides a²): tag CALC to SQUAREP. If p² divided a, p⁴ would divide a²; it follows from SQUAREP, not from a slip.
+- 1.3b q11 C (her conclusion is false): tag COMPOSITE to REVERSE. It denies a true conclusion.
+- 1.3c q4 D (a and b have no common factor, as the next step): tag NOCOPRIME to ORDER. It puts the assumption at the wrong place.
+- 1.3c q6 D (Q, S, T; P and R not needed): tag NOCOPRIME to ORDER. It stops and concludes at the wrong line, the same reasoning as q5 A, which stays ORDER.
+- 1.3c q7 D (a² = 3c²): tag ORDER to SQUARE. It is a wrong substitution.
+- 1.3c: SQUARE description now includes "drops or misplaces the root sign", so q2 C (assume 2 = a/b) stays SQUARE, though the agent said ASSUME; A already carries ASSUME.
+- 1.3d q2 D (5 - 1.7 = 3.3): new named mistake NUM-REAL-OPS-APPROX (CON): treats a decimal value of a root as exact. It was tagged ROOTADD.
+- Kept: 1.3a q11 A ("both right") stays ROOTALL, though the agent said SQUARE: a student who thinks every root is irrational agrees with both; C and D carry SQUARE.
+- Kept: 1.3b q12 C (144) stays SQUAREP, though the agent said CALC: taking 12² to divide a gives 144 as the smallest a.
+- Kept: 1.3c q5 A ("2 divides a" as the contradiction) stays ORDER, though the agent said NOCOPRIME: it concludes at the wrong line; C carries NOCOPRIME.
+- Kept: 1.3d q8 B (0 × √7 = √7) stays ROOTADD (a root multiplied wrongly), though the agent said ZERO; A and D carry ZERO.
+- Kept: 1.3d q12 C (√8 × √2) stays ROOTADD, though the agent said IRRIRR: it catches √8 × √2 taken as √10; A already tests the product form of IRRIRR.
