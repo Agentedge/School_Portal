@@ -213,7 +213,7 @@ For a teacher to confirm from the printed book:
 - Easy tests: the book's eight subsets of {1, 2, 3}, a set that is not a subset, order of elements, two-element subsets of {1, 2, 3}, all subsets of {p, q}.
 - Medium tests: counting the subsets of {x, y, z}, two-element subsets of {a, b, c, d}, finding the missing subset of {1, 4, 9}, subsets of {10, 100, 1000} that contain 10.
 - Hard tests: all 16 subsets of {a, b, c, d} and those with more than two elements, a guessed pattern against a full list, subsets of {1, 2, 3, 4} that contain 4.
-- Named mistakes: NOEMPTY, NOSELF, MISS, REPEAT, ELEMENTS.
+- Named mistakes: NOEMPTY, NOSELF, MISS, REPEAT, ELEMENTS, PATTERN (added at the back-check).
 
 ## Block C briefs
 
@@ -417,3 +417,19 @@ For a teacher to confirm from the printed book:
 - 2.2e: PATTERN description widened to name "x² = 3 for x² = 9", so q9 D stays PATTERN, though the agent said CHECK: the rule is built on the number instead of its square.
 - Kept: 2.2a q5 D (the vowels are not a set) stays NUMBERS, though the agent found no match: a student who thinks only numbers form a set rejects the vowels; A carries UNKNOWN.
 - Kept: 2.2b q12 A (3) stays SWAP, though the agent said TEST: 3 is in B, so only a student who reads n ∉ B as n ∈ B picks it; B and D carry TEST.
+
+### Block B (10 Dec 2026): tag check 165 of 180, 13 options or tags changed (the blind solve was done when the block was written)
+- 2.3a q3 C ("two ways of writing the empty set"): tag NOTATION to ZERO. It takes {0} for the empty set; NOTATION is about the number 0.
+- 2.3a: COND description widened to "or turns the signs < and > round", so q6 A ({6}, read as between 5 and 7) stays COND, though the agent found no match.
+- 2.3a q7 C: option {2} (a slip in solving x² = 2; no named mistake) replaced by "B is not a set, because no rational number passes the test" (NOSET). Check line updated.
+- 2.4a q2 B (small circle inside the other sets): tag REVERSE to NOTATION. The question is about how U is drawn.
+- 2.4a q2 D (the letter N, whatever the sets are): tag NOTATION to FIXED. It takes U to be always N.
+- 2.4a: PART description sharpened to "built from only some of the sets or from a smaller group, or thinks U need hold only some of their elements"; CHECK widened to "misses 0, a negative number, a fraction or the largest element".
+- 2.4a q5 B ({-1, 1, 3}) and q5 D ({1/2, 1, 3/2}): tag PART to CHECK. The student misses the negative number or the fraction when checking against N.
+- 2.4a q6 C ({1, 2, ..., 7}): tag PART to CHECK. It misses 0.
+- 2.4a q11 C: option 5 (no named mistake gives it) replaced by "No value of k: A and B have no element in common" (REVERSE). Check line updated.
+- 2.4.1a q12 D ("every multiple of 3 is a multiple of 6"): tag CHECK to REVERSE. It turns the true relation round.
+- 2.4.1b q5 B and C: options {2} and {1, 3} (no named mistake makes them fail) replaced by "None of them: {1, 2, 3} is a proper subset of A too" and "{3, 1}, because its elements are not written in order" (both PROPER: a set taken as a proper subset of itself; 'proper' taken to mean correctly written). Check line updated.
+- 2.4.1b q12 B ("B must be smaller than {1, 2, 3}"): tag PROPER to SELF. Its reason is SELF's description word for word.
+- 2.4.1c q11 A (Ravi's 12): new named mistake SET-SETS-LIST-PATTERN (STEP): guesses the number of subsets from a pattern in the first few counts instead of listing them all. It was tagged MISS.
+- Kept: 2.4.1a q6 D (P is a subset of R, picked as false) stays CHECK, though the agent said REVERSE: a student who writes the factors of 125 without 5 finds P not inside R; A and B carry REVERSE.
