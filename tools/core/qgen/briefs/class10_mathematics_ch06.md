@@ -46,12 +46,13 @@ checker. Where they do not, no question copies it.
 | E | 19 | 6.5a | What a GP is: a, ar, ar², ... and the common ratio r (the examples of section 6.5) | 12 questions drafted |
 | E | 20 | 6.5b | Is the list a GP? Finding r (Do This p. 153, Examples 18 and 19, Exercise 6.4 item 3) | 12 questions drafted |
 | E | 21 | 6.5c | Writing a GP from a and r; GPs in situations (Examples 16 and 17, Exercise 6.4 items 1, 2 and 4) | 12 questions drafted |
-| F | 22 | 6.6a | The nth term of a GP: aₙ = arⁿ⁻¹ (bacteria, Example 20, Exercise 6.5 items 1 to 3) | to do |
-| F | 23 | 6.6b | Which term of a GP is a given number? (Example 21, Exercise 6.5 item 4) | to do |
-| F | 24 | 6.6c | Finding the GP from two of its terms (Example 22, Exercise 6.5 items 5 to 7) | to do |
+| F | 22 | 6.6a | The nth term of a GP: aₙ = arⁿ⁻¹ (bacteria, Example 20, Exercise 6.5 items 1 to 3) | 12 questions drafted |
+| F | 23 | 6.6b | Which term of a GP is a given number? (Example 21, Exercise 6.5 item 4) | 12 questions drafted |
+| F | 24 | 6.6c | Finding the GP from two of its terms (Example 22, Exercise 6.5 items 5 to 7) | 12 questions drafted |
 
 At 5 Easy + 4 Medium + 3 Hard, 24 topics are 288 questions: A 60, B 60, C 60, D 36, E 36, F 36.
-Blocks A (60), B (60), C (60), D (36) and E (36) are drafted: 252 questions. Block F is left.
+All six blocks are drafted: A (60), B (60), C (60), D (36), E (36) and F (36), 288 questions. None is loaded and none
+has been read by a teacher.
 No topic is blocked for pictures so far. Exercise 6.3 item 12 (the spiral of semicircles), item 13 (the logs)
 and item 14 (the bucket-and-ball race) come with pictures; in Block D they are used because the words alone carry
 every number (see point 3 under "Block D briefs"). The matchstick activity on p. 133 gives no numbers
@@ -477,3 +478,63 @@ For a teacher to confirm from the printed book:
 - Medium tests: item 1 (i), item 1 (iii), item 4, the pendulum.
 - Hard tests: compound interest to year 5, judging Joseph's 5, 1/5, 1/25, r and the 2nd term from a and the 3rd term.
 - Named mistakes: ADDR, SKIPA, DIV, PERCENT, APGP, HALFSIDE, SQUAREEQ, RASTERM.
+
+## Block F briefs
+
+Textbook facts used (pp. 157-160): the bacteria (30 at the 1st hour, tripling every hour: 90, 270, 810, ...; 30 × 3¹⁹
+at the 20th hour); the general term aₙ = arⁿ⁻¹; Examples 20 (5/2, 5/4, 5/8, ...: r = 1/2, a₂₀ = (5/2)(1/2)¹⁹),
+21 (2, 2√2, 4, ...: 128 is the 13th term) and 22 (a₃ = 24, a₆ = 192: r = 2, a = 6, a₁₀ = 3072); Exercise 6.5 items
+1 (i) to (iii), 2, 3 (i), 4 (i) to (iii), 5, 6 and 7.
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 6.5. The answers used here are worked out and recomputed by the
+   checker: item 1 (i) r = 1/2, aₙ = (3/2)(1/2)ⁿ⁻¹; (ii) r = 3, aₙ = 2 × 3ⁿ⁻¹; (iii) r = 3, aₙ = 3ⁿ⁻¹; item 2:
+   a₁₀ = 5¹⁰, aₙ = 5ⁿ; item 3 (i) a₇ = 1/81; item 4 (i) the 5th term, (ii) the 11th term, (iii) the 7th term; item 5:
+   3072; item 6: 9/4, 3/2, 1, 2/3, ... (r = 2/3); item 7: n = 5 (both 5th terms are 2).
+2. Not used because the online copy garbles them: item 1 (iv) (prints 4/5, 2, 8/25, which has no fixed ratio; a
+   fraction is probably lost) and item 3 (ii) (the sign of a or r cannot be read, and here the sign changes the answer).
+   Item 3 (i) is used: its sign is also unclear online, but a₇ = 9 × r⁶ is 1/81 whether r is 1/3 or -1/3.
+3. Example 21 and item 4 (ii) lose their root signs online ("2 2" and "3 3"). The working of Example 21 (r = √2,
+   n = 13) makes the list 2, 2√2, 4, ... certain; item 4 (ii) is read as 3, 3√3, 9, ... (6.6b question 6 adds the
+   third term 9, which the book does not print), because with 3, 3 the list could never reach 729.
+4. Example 20's fractions are jumbled online, but 5/2, 5/4, 5/8 with r = 1/2 fits all its working; the book gives
+   a₂₀ only as (5/2)(1/2)¹⁹, and "5 ÷ 2²⁰" is our simplification.
+5. Our own numbers, all recomputed: the bacteria at the 4th hour (810) and when they reach 2430 (5th hour); Suresh's
+   3⁴ = 12; whether 100 is a term of 2, 8, 32, ... (no); 640 in 5, 10, 20, ... (8th); 64 in 1/4, 1/2, 1, ... (9th);
+   the first term of 3, 6, 12, ... over 1000 (10th, 1536); Ravi's 1024 (not a term); a₂ = 6, a₅ = 162 (r = 3, a = 2);
+   a₂ = 1/2, a₅ = 4 (a₈ = 32).
+6. The raised powers (3¹⁹, rⁿ⁻¹, 2²⁰), subscripts (a₁₀) and root signs (√2, √3) are typed as special characters. Check
+   that they show properly on the school's phones.
+7. The blind solver (a separate agent, without the key) agreed with the key on 36 of 36 and found no question with no
+   correct option or two defensible options. Its one wording point was taken: "3/2ⁿ" and "5/2²⁰" are now written
+   "3 ÷ 2ⁿ" and "5 ÷ 2²⁰", so they cannot be read as (3/2)ⁿ.
+8. Questions that give away one another (the quiz picker must not serve them in one sitting): 6.6a questions 2, 3 and
+   11 and 6.6b question 5 (the bacteria); 6.6a questions 5 and 6 (5, 25, 125, ...); 6.6a question 9 with question 12
+   (2, 6, 18, ...); 6.6b question 2 with question 10 (Example 21); 6.6b question 1 with questions 7 and 12 (2, 8, 32,
+   ...); 6.6c questions 1, 2, 3, 5 and 10 (Example 22); 6.6c questions 6, 7 and 12 (item 6); 6.6c question 3 with
+   question 4 (both 3072). Across blocks: Block E's 6.5b question 5 also uses 2, 6, 18, ... and 6.5a question 3 uses
+   30, 90, 270, ... (the bacteria numbers).
+
+### 6.6a The nth term of a GP: aₙ = arⁿ⁻¹
+- Core idea: the nth term has (n - 1) factors of r after the first term, so aₙ = arⁿ⁻¹.
+- Must know: rⁿ⁻¹, not rⁿ; raise r to the power first, then multiply by a (not (ar)ⁿ⁻¹); r = a term ÷ the term before it; 3⁴ = 81, not 12; the 1st hour is term 1.
+- Easy tests: the formula, the bacteria at the 4th and 20th hours, item 1 (iii), item 2 (10th term).
+- Medium tests: item 2 (nth term), item 1 (i), item 3 (i), item 1 (ii).
+- Hard tests: Example 20, judging Latha's 30 × 3²⁰, judging Suresh's 3⁴ = 12.
+- Named mistakes: NPOW, MULTFIRST, RINV, ADDN, POWCALC.
+
+### 6.6b Which term of a GP is a given number?
+- Core idea: put arⁿ⁻¹ equal to the number, divide by a, write the result as a power of r, and add 1 to the power.
+- Must know: divide by a first; (√2)¹² = 2⁶ = 64; add 1 after finding n - 1; a number between two terms is not a term.
+- Easy tests: item 4 (i), Example 21, item 4 (iii), the equation to solve, the bacteria reaching 2430.
+- Medium tests: item 4 (ii), 100 in 2, 8, 32, ..., 640 in 5, 10, 20, ..., 64 in 1/4, 1/2, 1, ...
+- Hard tests: judging Priya on Example 21, the first term over 1000, judging Ravi's 1024.
+- Named mistakes: PLUSONE, DIVA, POWMATCH, ROOT, NPOW, NOTTERM.
+
+### 6.6c Finding the GP from two of its terms
+- Core idea: divide the later term by the earlier one; a cancels and r to the number of steps is left; then go back to a.
+- Must know: a₃ to a₆ is 3 steps; divide, do not subtract; take the cube root of r³ (8/27 gives 2/3); dividing by a fraction is multiplying by its reciprocal; a = aₖ ÷ rᵏ⁻¹.
+- Easy tests: Example 22 (r, a and a₁₀), item 5, why divide.
+- Medium tests: item 6 (r and the GP), a₂ = 6 with a₅ = 162, item 7.
+- Hard tests: judging Lata's r⁴ = 8, a₈ from a₂ and a₅, judging Kamal's fraction division.
+- Named mistakes: STEPS, SUBTR, ROOTR, BACKA, INVR, FRACDIV, EQUAL.
