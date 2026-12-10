@@ -466,3 +466,21 @@ For a teacher to confirm from the printed book:
 - 3.6b q12 B: option k = -1 (PAIRS does not involve k) replaced by k = 1 (NEG: (-1)³ taken as 1 in p(-1)). Check line extended.
 - Kept: 3.5b q4 D ("0 and 3" for x² - 3) stays SPLIT, though the agent said NONE; SPLIT widened to "or factorises as if a number term were an x term (x² - 3 as x(x - 3))".
 - Kept: 3.6b q12 D (k = 5) stays VALUE, though the agent said NEG: it is p(-1) with the sign of the term -x lost, which VALUE names; NEG would fit too.
+
+### Block D (10 Dec 2026): tag check 164 of 180, 13 options or tags changed (the blind solve was done when the block was written)
+- 3.7a q2 D (3x³ as the first quotient term): tag ORDER to FIRST. The terms are already in order; the student keeps the power, which FIRST names.
+- 3.7a q4 C: option "When the quotient has as many terms as the divisor" (two slips at once) replaced by "When the degree of the quotient is less than the degree of the divisor" (SWAP: the quotient put where the remainder belongs).
+- 3.7a q11 A ("Right: 15 is a number"): tag STOP to SUBSIGN. A student who adds the line instead of subtracting it gets Ravi's answer and calls it right; the stopping point is not the issue.
+- 3.7a q12 D (-3x³ + 7x² - 3x): tag FIRST to SWAP. The student multiplies the quotient term by what is left, in place of the divisor.
+- 3.7b q3 C ("one degree less than p(x)"): tag QDEG to RDEG. It compares the remainder with the dividend, which RDEG names word for word.
+- 3.7b q9 D ("No divisor: the quotient always has a smaller degree"): tag QDEG to DEGZERO. A student who takes the degree of a number as 1 expects every division to lower the degree.
+- 3.7c q1 D ("any polynomial of degree less than the degree of g(x)"): tag LOOKS to REMNZ. It calls g(x) a factor whatever the remainder is.
+- 3.7c q5 C: option "1 is the remainder when p(x) is divided by x" (no named mistake) replaced by "x - 1 and x - 2 are both factors of p(x), because p(2) = -3 is only a number" (REMNZ). Check line extended.
+- 3.7c q5 D: option "p(x) has no factors" (no named mistake) replaced by "x + 3 is a factor of p(x), because the constant term of p(x) is +3" (LOOKS). Check line shows p(-3) is not 0.
+- 3.7c q10 C: option k = 0 (no named mistake) replaced by "Every value of k, because the remainder k - 2 is only a number" (REMNZ).
+- 3.7d q1 D (divide by x² - 2x - 3): tag QZERO to FACTOR. Dividing by the quotient is reading the divisor wrongly, which FACTOR names.
+- 3.7d q11 C: option "Right, and the other zeroes come from his quotient 2x² - 3x - 7" (needed FACTOR and more) replaced by "Wrong: he should divide by x² - 2, which gives the quotient 2x² - 3x + 1, so the other zeroes are -3 and 1" (QZERO: the coefficients read as zeroes).
+- 3.7e q12 C: option "k = 2 and a = 9" (no single named mistake) replaced by "k = -2 and a = -5" (REMSIGN: the remainder subtracted where it must be added). Check line extended.
+- Kept: 3.7b q5 D (degree 0 for the quotient) stays RDEG, though the agent said QDEG: the student gives the remainder's degree (a number) for the quotient's. RDEG widened to say so.
+- Kept: 3.7c q3 A ("a factor, because the degree of the remainder is less...") stays LOOKS, though the agent said REMNZ: it decides by the degrees, as LOOKS names; C carries REMNZ.
+- Kept: 3.7d q7 B (-1 and -2 for the quotient x² - x - 2) stays QZERO, though the agent said SPLIT: -1 and -2 are the coefficients of the quotient, which QZERO names; A carries SPLIT.
