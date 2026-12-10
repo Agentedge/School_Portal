@@ -41,9 +41,9 @@ palm tree have printed answers.
 | C | 8 | 12.3a | Two points on the same side of one object: the palm tree (11 m, 30 and 45 degrees); Exercise 12.2 items 1 and 2 | 12 questions drafted |
 | C | 9 | 12.3b | Observers on both sides, or a point between two objects: Example 6; Exercise 12.2 item 7 | 12 questions drafted |
 | C | 10 | 12.3c | Two angles from one point: elevation and depression from a building top, the statue on a pedestal (Exercise 12.2 items 3, 4) | 12 questions drafted |
-| D | 11 | 12.3d | A moving object, time and speed: Example 7; Exercise 12.2 item 9; Optional Exercise item 1 | to do |
-| D | 12 | 12.3e | Two heights from two angles: the tower and the building (Exercise 12.2 items 6, 10) | to do |
-| D | 13 | 12.3f | The wire cut shorter, complementary angles, the cone from the iron ball (Exercise 12.2 items 5, 8; Optional Exercise item 4) | to do |
+| D | 11 | 12.3d | A moving object, time and speed: Example 7; Exercise 12.2 item 9; Optional Exercise item 1 | 12 questions drafted |
+| D | 12 | 12.3e | Two heights from two angles: the tower and the building (Exercise 12.2 items 6, 10) | 12 questions drafted |
+| D | 13 | 12.3f | The wire cut shorter, complementary angles, the cone from the iron ball (Exercise 12.2 items 5, 8; Optional Exercise item 4) | 12 questions drafted |
 
 Not used: Examples 1 to 3 and the Do This ask only for figures (used as words in 12.2a, not drawn); Optional Exercise
 item 2 (the lighthouse with angles a, 2a and 3a) and item 3 (the cupboard, whose angle is not a table angle) go beyond
@@ -235,3 +235,76 @@ For a teacher to confirm from the printed book:
    fit one mistake only. Also fixed after the solve: "x" as a times sign next to the distance x is now "times" in
    12.3a; two right options that were much longer than the others were shortened (12.3a question 1, 12.3c question 10).
    The changed options were checked again here, not by the agents.
+
+## Block D briefs
+
+Textbook facts used (pp. 305-308): Example 7: Ramaiah on top of a tower sees a car on a straight highway at an angle of
+depression of 30 degrees; 6 seconds later it is 60 degrees; AB = x (covered in 6 seconds), BC = d, CD = h, AC = x + d;
+angle ADP = angle DAB = 30 degrees and angle BDP = angle DBC = 60 degrees (why?); tan 60 degrees = h/d gives h = d x root 3;
+tan 30 degrees = h/(x + d) gives x + d = h x root 3; so x + d = 3d, x = 2d, and d takes 3 seconds (printed answer:
+3 seconds) (pp. 305-306). Exercise 12.2 items 5 (an 18 m wire tied to an electric pole at an angle of elevation of 30
+degrees with the ground, cut and tied again at 60 degrees; how much is cut), 6 (from the foot of a tower the top of a
+building is seen at 30 degrees, from the foot of the building the top of the tower at 60 degrees; the tower is 30 m;
+the building's height), 8 (angles of elevation of a tower's top from two points 4 m and 9 m from its base, on one line
+with it, are complementary; the height), 9 (a jet seen from A at 60 degrees, after 15 seconds at 30 degrees, flying at
+a constant height of 1500 x root 3 m; the speed; the book gives root 3 = 1.732), 10 (from the foot of a building the top
+of a tower is seen at 30 degrees, from the foot of the tower the top of the building at 60 degrees; the ratio of the
+tower's height to the building's) (pp. 306-307). Optional Exercise items 1 (a girl 1.2 m tall, a balloon moving level
+at 88.2 m above the ground, elevation from her eyes 60 degrees then 30 degrees; the distance it travels) and 4 (an iron
+ball of volume 232848 cubic cm melted into a solid cone with a vertical angle of 120 degrees; the height and the
+diameter of the base) (pp. 307-308). Chapter 11 (tan (90 degrees - theta) = cot theta) and Chapter 10 (volume of a cone =
+(1/3) x pi x r x r x h) are used for items 8 and 4.
+
+Core ideas and must-knows:
+- 12.3d: the object (or its foot) moves along a line through the foot: the distance moved is the difference of the two
+  distances to the foot; at a uniform speed, time goes with distance, not with the change of angle; speed = distance
+  moved / time; take away the observer's eye height first.
+- 12.3e: when each top is seen from the other's foot, both triangles share the distance between the feet; the angle
+  seen from a foot gives the OTHER object's height; the ratio of the heights is the ratio of the tans (1/root 3 : root 3
+  = 1 : 3), and it does not depend on the distance.
+- 12.3f: a wire retied at the same point on the pole keeps its height on the pole (height = length x sin of the angle with
+  the ground); for complementary angles tan theta x tan (90 degrees - theta) = 1, so h x h = (one distance) x (the other);
+  a vertical angle of 120 degrees means 60 degrees between the height and the slant side at the vertex, so r = root 3 x h
+  and the volume is pi x h x h x h.
+
+Named mistakes: in the batch file `batches/class10_mathematics_ch12_blockD.json` (7 for 12.3d, 5 for 12.3e, 11 for 12.3f,
+which has three parts), each with its detailed code and the Mathematics short code.
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 12.2 or the Optional Exercise. The answers used are worked out here:
+   item 5: 18 - 6 x root 3 m (about 7.61 m) is cut, the new wire is 6 x root 3 m; item 6: 10 m; item 8: 6 m; item 9:
+   3000 m in 15 seconds, 200 m per second (720 km per hour); item 10: 1 : 3; Optional item 1: 58 x root 3 m (about
+   100.46 m); Optional item 4: height 42 cm, diameter 84 x root 3 cm (about 145.49 cm), with pi = 22/7.
+2. Item 5 does not say which end of the wire stays; it is read as the end on the pole staying at the same point (9 m up).
+   If the book means the foot on the ground stays, 12.3f questions 1 to 4 and 11 must change.
+3. Item 8 does not say whether the two points are on the same side; the height is 6 m either way (12.3f question 12 asks
+   exactly this). Item 9 is read as the jet flying away from A (the angle falls from 60 to 30 degrees).
+4. Optional item 4 prints no value of pi; 22/7 is used because it makes h x h x h = 74088 = 42 x 42 x 42 exactly.
+5. The root signs in Example 7's working and in item 9's height (1500 x root 3 m) are lost online and are read from the
+   working and the answer 3 seconds.
+6. Our own numbers, all recomputed by the checker: the car at 30 to 45 degrees in 10 seconds; the plane at 1000 m, 45 to
+   30 degrees in 10 seconds; the tower of Example 7 taken as 30 m; the plane at 100 m per second for 20 seconds; the 45 m
+   tower; the tower and building 20 m apart at 45 and 60 degrees; the 24 m building; the tower 20 m taller than the
+   building; the building 3 times the tower; the 15 m tower with one point 9 m away. Every name not in the book (Lalitha,
+   Ravi, Kiran, Asha) is ours; Ramaiah is the book's.
+7. For the quiz picker: these questions follow the book's working step by step and print each other's steps, so serve
+   each chain together in order or not in the same quiz: 12.3d questions 3 and 11 (Example 7), 4 and 5 (item 9: question
+   5 prints question 4's 1500 m), 6 and 10 (Optional item 1: question 10's option D is question 6's answer); 12.3e
+   questions 3 and 4 (item 6), 5, 8 and 9 (item 10: 8 and 9 print the 1 : 3), 11 (item 6 again); 12.3f questions 2, 3,
+   4 and 11 (item 5), 5, 6 and 12 (item 8), 8, 9 and 10 (Optional item 4: question 9 prints r = root 3 x h).
+8. Blind checks by separate agents (CONTRACT rule 15): blind solve 36 of 36 agreed and found no maths errors; tag check
+   102 of 108 agreed. The six differences, all worked out: four options that two mistakes could explain were replaced or
+   the overlapping value was taken out of a description (12.3e question 4 option B: "tan 30 degrees as root 3" removed
+   from HTD-TWOH-TABLE, so 12.3e question 12 option D now gives tan = 3/2; 12.3e question 4 option D: "tan 30 degrees
+   as 1" removed from that description, and questions 5 and 8 now use tan 30 degrees = 1/2; 12.3e question 6 option A is
+   now 30 m from tan 60 degrees taken as root 3/2; 12.3f question 2 option C is now 18 m from sin 30 degrees taken as 1;
+   12.3f question 3 option B, 18 m, is now tagged HTD-CUT-FIX, the agent's reading); 12.3e question 9 option C was
+   reworded so it plainly puts the 60 degrees with the wrong object. 12.3f question 10 option B (about 100.88 cm) comes
+   both from putting the 60 degrees at the base (r = h/root 3) and from leaving out the 1/3 in the volume, the same number
+   either way; HTD-CONE-VOL no longer names the 1/3, so the option is tagged HTD-CONE-HALF only, and 12.3f question 9
+   option C is now about 272.19 cm (the square root of 74088 taken instead of the cube root). The changed options were
+   tagged again by a third separate agent: 26 of 27 agreed, and the one difference (12.3e question 4 option B) led to
+   the change above. Also from the solve: 12.3d questions 8 and 12 now say the plane flies away from the point; 12.3f
+   question 5 no longer has a right option much longer than the others. Kept as it is: in 12.3e question 5 option A
+   (3 : 1) both turning the ratio round and swapping the angles give the same answer; it is tagged HTD-TWOH-RATIO, which
+   both agents chose. HTD-CUT-TABLE (tan 60 degrees taken as 1) is used for the cone in 12.3f questions 8 and 10 as well.
