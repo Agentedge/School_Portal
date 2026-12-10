@@ -1,0 +1,1008 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 13,
+ "chapter_name": "Probability",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), Examples 7, 8 and 12 (pp. 319-323) and Exercise 13.2 items 1 to 5, 8 to 10 and 12 (pp. 323-325). The online copy prints the rupee sign as '`' (written here as 'Rs') and prints no answers for Exercise 13.2 (the answers used are worked out here). The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "C - one draw from several kinds, good and defective items, numbered spinners and discs",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "13.7a",
+   "seq": 11,
+   "name": "One draw from a collection of several kinds: students, marbles, balls, coins, fish (Examples 7 and 8; Exercise 13.2 items 1 to 4; pp. 319-321, 323-324)",
+   "mistakes": [
+    {
+     "code": "PRB-KND-ONEKIND",
+     "short": "CON",
+     "text": "Divides by the number of the other kind(s) instead of by the total (3 red and 5 black gives 3/5 for red)"
+    },
+    {
+     "code": "PRB-KND-KINDS",
+     "short": "CON",
+     "text": "Counts kinds instead of objects: 1/2 for red with red and black balls, 1/3 with three colours, 1/4 with four kinds of coins"
+    },
+    {
+     "code": "PRB-KND-NOTSWAP",
+     "short": "CON",
+     "text": "Gets 'not X' wrong: gives P(X) for P(not X) or the reverse, or counts only one of the other kinds as 'not X' (not green taken as white only)"
+    },
+    {
+     "code": "PRB-KND-ADD",
+     "short": "CE",
+     "text": "Gets the total wrong: adds the counts wrongly, or forgets to change the total (or the favourable count) when objects are added"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A bag contains 3 red balls and 5 black balls. A ball is drawn at random (Exercise 13.2 item 1). What is the probability that it is red?",
+     "hint": "3 red out of 3 + 5 balls.",
+     "check": "3 + 5 == 8",
+     "opts": [
+      [
+       "3/5",
+       "PRB-KND-ONEKIND"
+      ],
+      [
+       "1/2",
+       "PRB-KND-KINDS"
+      ],
+      [
+       "3/8",
+       null
+      ],
+      [
+       "5/8",
+       "PRB-KND-NOTSWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The bag has 3 red and 5 black balls (Exercise 13.2 item 1). What is the probability that the ball drawn is not red?",
+     "hint": "Not red = black here.",
+     "check": "8 - 3 == 5",
+     "opts": [
+      [
+       "5/8",
+       null
+      ],
+      [
+       "3/8",
+       "PRB-KND-NOTSWAP"
+      ],
+      [
+       "5/3",
+       "PRB-KND-ONEKIND"
+      ],
+      [
+       "1/2",
+       "PRB-KND-KINDS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A box contains 3 blue, 2 white and 4 red marbles. One marble is taken out at random (Example 8). What is the probability that it is white?",
+     "hint": "2 white out of 9 marbles.",
+     "check": "3 + 2 + 4 == 9",
+     "opts": [
+      [
+       "1/3",
+       "PRB-KND-KINDS"
+      ],
+      [
+       "2/7",
+       "PRB-KND-ONEKIND"
+      ],
+      [
+       "2/9",
+       null
+      ],
+      [
+       "2/8",
+       "PRB-KND-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Class X has 40 students: 25 girls and 15 boys. One name card is drawn at random (Example 7). What is the probability that it is a girl's name?",
+     "hint": "25 out of 40.",
+     "check": "25 * 8 == 5 * 40",
+     "opts": [
+      [
+       "5/3",
+       "PRB-KND-ONEKIND"
+      ],
+      [
+       "1/2",
+       "PRB-KND-KINDS"
+      ],
+      [
+       "3/8",
+       "PRB-KND-NOTSWAP"
+      ],
+      [
+       "5/8",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A tank has 5 male fish and 8 female fish. A fish is taken out at random (Exercise 13.2 item 4). What is the probability that it is male?",
+     "hint": "5 out of 13.",
+     "check": "5 + 8 == 13",
+     "opts": [
+      [
+       "5/13",
+       null
+      ],
+      [
+       "5/8",
+       "PRB-KND-ONEKIND"
+      ],
+      [
+       "1/2",
+       "PRB-KND-KINDS"
+      ],
+      [
+       "8/13",
+       "PRB-KND-NOTSWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A box contains 5 red, 8 white and 4 green marbles. One marble is taken out at random (Exercise 13.2 item 2). What is the probability that it is white?",
+     "hint": "Total = 5 + 8 + 4.",
+     "check": "5 + 8 + 4 == 17 and 5 + 4 == 9",
+     "opts": [
+      [
+       "8/9",
+       "PRB-KND-ONEKIND"
+      ],
+      [
+       "8/17",
+       null
+      ],
+      [
+       "1/3",
+       "PRB-KND-KINDS"
+      ],
+      [
+       "8/16",
+       "PRB-KND-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The box has 5 red, 8 white and 4 green marbles (Exercise 13.2 item 2). What is the probability that the marble is not green?",
+     "hint": "Not green = red or white.",
+     "check": "5 + 8 == 13 and 5 + 8 + 4 == 17",
+     "opts": [
+      [
+       "8/17",
+       "PRB-KND-NOTSWAP"
+      ],
+      [
+       "4/17",
+       "PRB-KND-NOTSWAP"
+      ],
+      [
+       "13/16",
+       "PRB-KND-ADD"
+      ],
+      [
+       "13/17",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A kiddy bank has one hundred 50p coins, fifty Rs 1 coins, twenty Rs 2 coins and ten Rs 5 coins. One coin falls out when the bank is turned upside down (Exercise 13.2 item 3). What is the probability that it is a 50p coin?",
+     "hint": "Total coins = 100 + 50 + 20 + 10.",
+     "check": "100 + 50 + 20 + 10 == 180 and 100 * 9 == 5 * 180 and 100 * 4 == 5 * 80 and 100 * 17 == 10 * 170",
+     "opts": [
+      [
+       "1/4",
+       "PRB-KND-KINDS"
+      ],
+      [
+       "10/17",
+       "PRB-KND-ADD"
+      ],
+      [
+       "5/4",
+       "PRB-KND-ONEKIND"
+      ],
+      [
+       "5/9",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "For the same kiddy bank (100 coins of 50p, 50 of Rs 1, 20 of Rs 2, 10 of Rs 5), what is the probability that the coin is not a Rs 5 coin (Exercise 13.2 item 3)?",
+     "hint": "180 - 10 coins are not Rs 5.",
+     "check": "(180 - 10) * 18 == 17 * 180 and 170 / 10 == 17",
+     "opts": [
+      [
+       "1/18",
+       "PRB-KND-NOTSWAP"
+      ],
+      [
+       "3/4",
+       "PRB-KND-KINDS"
+      ],
+      [
+       "17",
+       "PRB-KND-ONEKIND"
+      ],
+      [
+       "17/18",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A bag has 3 red and 5 black balls. Two more red balls are put into the bag. What is the probability of drawing a red ball now?",
+     "hint": "Both the red count and the total change.",
+     "check": "(3 + 2) * 2 == 3 + 5 + 2 and (3 + 2) == 5",
+     "opts": [
+      [
+       "5/8",
+       "PRB-KND-ADD"
+      ],
+      [
+       "1/2",
+       null
+      ],
+      [
+       "1",
+       "PRB-KND-ONEKIND"
+      ],
+      [
+       "3/10",
+       "PRB-KND-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "In Example 7 (25 girls and 15 boys), Ravi says the probability of drawing a boy's name is 15/25 = 3/5. Judge his answer.",
+     "hint": "Divide by all the students.",
+     "check": "15 * 8 == 3 * 40 and 15 * 5 == 3 * 25",
+     "opts": [
+      [
+       "Right: 15 boys against 25 girls",
+       "PRB-KND-ONEKIND"
+      ],
+      [
+       "Wrong: a name is a boy's or a girl's, so it is 1/2",
+       "PRB-KND-KINDS"
+      ],
+      [
+       "Wrong: it is 15/40 = 3/8",
+       null
+      ],
+      [
+       "Wrong: it is 25/40 = 5/8",
+       "PRB-KND-NOTSWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In the kiddy bank (100 coins of 50p, 50 of Rs 1, 20 of Rs 2, 10 of Rs 5), which is more likely to fall out: a Rs 1 coin, or a coin of Rs 2 or Rs 5?",
+     "hint": "Compare 50 out of 180 with (20 + 10) out of 180.",
+     "check": "50 > 20 + 10",
+     "opts": [
+      [
+       "A Rs 2 or Rs 5 coin: two kinds against one",
+       "PRB-KND-KINDS"
+      ],
+      [
+       "A Rs 1 coin: 50 coins against 30",
+       null
+      ],
+      [
+       "Equally likely: each is a quarter of the kinds of coins",
+       "PRB-KND-KINDS"
+      ],
+      [
+       "A Rs 2 or Rs 5 coin: 20 + 10 = 60 coins against 50",
+       "PRB-KND-ADD"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "13.7b",
+   "seq": 12,
+   "name": "Good and defective items, and the next draw when the first item is not put back (Example 12; Exercise 13.2 items 8, 9 and 12; pp. 322-325)",
+   "mistakes": [
+    {
+     "code": "PRB-DEF-RATIO",
+     "short": "CON",
+     "text": "Divides one group by the other instead of by all the items (defective / good: 12/132)"
+    },
+    {
+     "code": "PRB-DEF-WHICH",
+     "short": "CON",
+     "text": "Answers for the wrong group: the defective items when good ones are asked, or forgets who accepts what (Sujatha also takes shirts with minor defects, Jhony does not)"
+    },
+    {
+     "code": "PRB-DEF-REPLACE",
+     "short": "CON",
+     "text": "After an item is taken out and not put back, keeps the old total or the old counts, or takes it out of the wrong group"
+    },
+    {
+     "code": "PRB-DEF-CALC",
+     "short": "CE",
+     "text": "Gets the total wrong: adds the defective items to a total that already includes them (20 bulbs with 4 defective taken as 24)"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A carton has 100 shirts: 88 good, 8 with minor defects and 4 with major defects. Jhony accepts only good shirts. What is the probability that a shirt taken at random is acceptable to Jhony (Example 12)?",
+     "hint": "Only the 88 good shirts.",
+     "check": "88 / 100 == 0.88",
+     "opts": [
+      [
+       "0.96",
+       "PRB-DEF-WHICH"
+      ],
+      [
+       "0.88",
+       null
+      ],
+      [
+       "0.12",
+       "PRB-DEF-WHICH"
+      ],
+      [
+       "88/12",
+       "PRB-DEF-RATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In the same carton (88 good, 8 minor defects, 4 major defects), Sujatha rejects only shirts with major defects. What is the probability that a shirt is acceptable to her (Example 12)?",
+     "hint": "She accepts 88 + 8 shirts.",
+     "check": "(88 + 8) / 100 == 0.96",
+     "opts": [
+      [
+       "0.88",
+       "PRB-DEF-WHICH"
+      ],
+      [
+       "0.04",
+       "PRB-DEF-WHICH"
+      ],
+      [
+       "0.96",
+       null
+      ],
+      [
+       "96/4",
+       "PRB-DEF-RATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "12 defective pens are mixed with 132 good ones. One pen is taken out at random (Exercise 13.2 item 8). What is the probability that it is good?",
+     "hint": "132 out of 12 + 132.",
+     "check": "132 * 12 == 11 * 144 and 132 / 12 == 11",
+     "opts": [
+      [
+       "11",
+       "PRB-DEF-RATIO"
+      ],
+      [
+       "1/12",
+       "PRB-DEF-WHICH"
+      ],
+      [
+       "11/12",
+       null
+      ],
+      [
+       "132/156",
+       "PRB-DEF-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A lot of 20 bulbs contains 4 defective ones. One bulb is drawn at random (Exercise 13.2 item 9). What is the probability that it is defective?",
+     "hint": "4 out of 20.",
+     "check": "4 * 5 == 20 and 4 * 4 == 20 - 4 and 4 * 6 == 20 + 4",
+     "opts": [
+      [
+       "1/5",
+       null
+      ],
+      [
+       "1/4",
+       "PRB-DEF-RATIO"
+      ],
+      [
+       "4/5",
+       "PRB-DEF-WHICH"
+      ],
+      [
+       "1/6",
+       "PRB-DEF-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A lot has 144 ball pens, 20 of them defective. Sudha buys a pen only if it is good. A pen is taken out at random (Exercise 13.2 item 12). What is the probability that she buys it?",
+     "hint": "144 - 20 good pens.",
+     "check": "(144 - 20) * 36 == 31 * 144 and 124 * 41 == 31 * 164",
+     "opts": [
+      [
+       "5/36",
+       "PRB-DEF-WHICH"
+      ],
+      [
+       "31/5",
+       "PRB-DEF-RATIO"
+      ],
+      [
+       "31/41",
+       "PRB-DEF-CALC"
+      ],
+      [
+       "31/36",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In the same lot (144 pens, 20 defective), what is the probability that Sudha does not buy the pen (Exercise 13.2 item 12)?",
+     "hint": "She does not buy a defective pen.",
+     "check": "20 * 36 == 5 * 144 and 20 * 31 == 5 * 124 and 20 * 41 == 5 * 164",
+     "opts": [
+      [
+       "5/36",
+       null
+      ],
+      [
+       "31/36",
+       "PRB-DEF-WHICH"
+      ],
+      [
+       "5/31",
+       "PRB-DEF-RATIO"
+      ],
+      [
+       "5/41",
+       "PRB-DEF-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "From 20 bulbs with 4 defective, one bulb is drawn: it is not defective and is not put back. One more bulb is drawn from the rest (Exercise 13.2 item 9). What is the probability that it is not defective?",
+     "hint": "19 bulbs are left, 15 of them good.",
+     "check": "20 - 1 == 19 and 16 - 1 == 15",
+     "opts": [
+      [
+       "15/19",
+       null
+      ],
+      [
+       "16/20",
+       "PRB-DEF-REPLACE"
+      ],
+      [
+       "16/19",
+       "PRB-DEF-REPLACE"
+      ],
+      [
+       "4/19",
+       "PRB-DEF-WHICH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "As before, a good bulb has been taken from the 20 (4 defective) and not put back. What is the probability that the next bulb is defective?",
+     "hint": "4 defective among 19.",
+     "check": "20 - 1 == 19",
+     "opts": [
+      [
+       "4/20",
+       "PRB-DEF-REPLACE"
+      ],
+      [
+       "3/19",
+       "PRB-DEF-REPLACE"
+      ],
+      [
+       "4/19",
+       null
+      ],
+      [
+       "15/19",
+       "PRB-DEF-WHICH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In the carton of 100 shirts (88 good, 8 minor defects, 4 major defects), what is the probability that a shirt taken at random has a major defect?",
+     "hint": "Only the 4 with major defects.",
+     "check": "4 / 100 == 0.04 and 8 + 4 == 12",
+     "opts": [
+      [
+       "0.12",
+       "PRB-DEF-WHICH"
+      ],
+      [
+       "4/96",
+       "PRB-DEF-RATIO"
+      ],
+      [
+       "0.04",
+       null
+      ],
+      [
+       "0.96",
+       "PRB-DEF-WHICH"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A tray has 50 eggs, 5 of which are bad. One good egg is taken and used. What is the probability that the next egg taken at random is bad?",
+     "hint": "49 eggs are left; how many are bad?",
+     "check": "50 - 1 == 49 and 5 * 10 == 50 and 45 - 1 == 44",
+     "opts": [
+      [
+       "5/49",
+       null
+      ],
+      [
+       "1/10",
+       "PRB-DEF-REPLACE"
+      ],
+      [
+       "4/49",
+       "PRB-DEF-REPLACE"
+      ],
+      [
+       "5/44",
+       "PRB-DEF-RATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "In the lot of 144 pens with 20 defective, Kiran says the probability of a defective pen is 20/124 = 5/31. Judge his answer.",
+     "hint": "Divide by all the pens.",
+     "check": "20 * 36 == 5 * 144 and 20 * 31 == 5 * 124",
+     "opts": [
+      [
+       "Right: 20 defective against 124 good",
+       "PRB-DEF-RATIO"
+      ],
+      [
+       "Wrong: it is 124/144 = 31/36",
+       "PRB-DEF-WHICH"
+      ],
+      [
+       "Wrong: it is 20/164 = 5/41",
+       "PRB-DEF-CALC"
+      ],
+      [
+       "Wrong: it is 20/144 = 5/36",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "From 20 bulbs with 4 defective, two good bulbs are taken out one after the other and not put back. What is the probability that the third bulb is defective?",
+     "hint": "18 bulbs are left; the 4 defective are all still there.",
+     "check": "4 * 9 == 2 * 18 and 2 * 9 == 18 and 4 * 7 == 2 * 14",
+     "opts": [
+      [
+       "1/5",
+       "PRB-DEF-REPLACE"
+      ],
+      [
+       "2/9",
+       null
+      ],
+      [
+       "1/9",
+       "PRB-DEF-REPLACE"
+      ],
+      [
+       "2/7",
+       "PRB-DEF-RATIO"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "13.7c",
+   "seq": 13,
+   "name": "Numbered spinners and discs: counting the numbers that fit (Exercise 13.2 items 5 and 10; p. 324)",
+   "mistakes": [
+    {
+     "code": "PRB-NUM-COUNT",
+     "short": "CE",
+     "text": "Miscounts the numbers that fit: 80 two-digit numbers up to 90, only the multiples of 10 as divisible by 5, 1 counted as prime, or one odd number missed"
+    },
+    {
+     "code": "PRB-NUM-SQUARE",
+     "short": "CE",
+     "text": "Miscounts the perfect squares: leaves out 1, counts 100, or counts the single-digit squares when only two-digit ones are asked"
+    },
+    {
+     "code": "PRB-NUM-BOUND",
+     "short": "CE",
+     "text": "Gets an end number wrong: counts 2 in 'greater than 2' or leaves 3 out, adds 0 to the spinner, leaves 8 out of 'less than 9', or leaves out the last disc"
+    },
+    {
+     "code": "PRB-NUM-SURE",
+     "short": "CON",
+     "text": "Mixes up the sure and the impossible: says 'less than 9' cannot happen because 9 is not on the spinner, gives 0 for an event that can happen, or gives a count as the probability"
+    },
+    {
+     "code": "PRB-NUM-OTHER",
+     "short": "CON",
+     "text": "Gives the probability of the other part (the numbers that do NOT fit) instead of the event asked"
+    },
+    {
+     "code": "PRB-NUM-ONECOND",
+     "short": "STEP",
+     "text": "Uses only one of two conditions: takes 'odd and greater than 2' as just 'odd'"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A spinner points to one of the numbers 1 to 8, all equally likely (Exercise 13.2 item 5). What is the probability that it points at 8?",
+     "hint": "One number out of 8.",
+     "check": "len(range(1, 9)) == 8",
+     "opts": [
+      [
+       "1/8",
+       null
+      ],
+      [
+       "0",
+       "PRB-NUM-SURE"
+      ],
+      [
+       "1/9",
+       "PRB-NUM-BOUND"
+      ],
+      [
+       "7/8",
+       "PRB-NUM-OTHER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "On the same spinner (1 to 8), what is the probability that it points at an odd number (Exercise 13.2 item 5)?",
+     "hint": "1, 3, 5, 7.",
+     "check": "len([n for n in range(1, 9) if n % 2 == 1]) * 2 == 8",
+     "opts": [
+      [
+       "1/2",
+       null
+      ],
+      [
+       "3/8",
+       "PRB-NUM-COUNT"
+      ],
+      [
+       "5/8",
+       "PRB-NUM-COUNT"
+      ],
+      [
+       "4",
+       "PRB-NUM-SURE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "On the same spinner (1 to 8), what is the probability that it points at a number greater than 2 (Exercise 13.2 item 5)?",
+     "hint": "3, 4, 5, 6, 7, 8.",
+     "check": "len([n for n in range(1, 9) if n > 2]) * 4 == 3 * 8",
+     "opts": [
+      [
+       "7/8",
+       "PRB-NUM-BOUND"
+      ],
+      [
+       "1/4",
+       "PRB-NUM-OTHER"
+      ],
+      [
+       "3/4",
+       null
+      ],
+      [
+       "5/8",
+       "PRB-NUM-BOUND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "On the same spinner (1 to 8), what is the probability that it points at a number less than 9 (Exercise 13.2 item 5)?",
+     "hint": "Which numbers on the spinner are less than 9?",
+     "check": "len([n for n in range(1, 9) if n < 9]) == 8",
+     "opts": [
+      [
+       "7/8",
+       "PRB-NUM-BOUND"
+      ],
+      [
+       "0",
+       "PRB-NUM-SURE"
+      ],
+      [
+       "8",
+       "PRB-NUM-SURE"
+      ],
+      [
+       "1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A box has 90 discs numbered 1 to 90. One disc is drawn at random (Exercise 13.2 item 10). What is the probability that it bears a two-digit number?",
+     "hint": "Two-digit numbers here: 10 to 90.",
+     "check": "len(range(10, 91)) == 81 and 81 * 10 == 9 * 90 and 80 * 9 == 8 * 90",
+     "opts": [
+      [
+       "8/9",
+       "PRB-NUM-COUNT"
+      ],
+      [
+       "9/10",
+       null
+      ],
+      [
+       "81",
+       "PRB-NUM-SURE"
+      ],
+      [
+       "1/10",
+       "PRB-NUM-OTHER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "From the 90 discs numbered 1 to 90, what is the probability that the disc bears a perfect square (Exercise 13.2 item 10)?",
+     "hint": "1, 4, 9, ..., 81.",
+     "check": "len([n for n in range(1, 91) if int(n ** 0.5) ** 2 == n]) == 9 and 10 * 9 == 90 and 8 * 45 == 4 * 90",
+     "opts": [
+      [
+       "1/9",
+       "PRB-NUM-SQUARE"
+      ],
+      [
+       "9/10",
+       "PRB-NUM-OTHER"
+      ],
+      [
+       "4/45",
+       "PRB-NUM-SQUARE"
+      ],
+      [
+       "1/10",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "From the 90 discs numbered 1 to 90, what is the probability that the number is divisible by 5 (Exercise 13.2 item 10)?",
+     "hint": "5, 10, 15, ..., 90.",
+     "check": "len([n for n in range(1, 91) if n % 5 == 0]) * 5 == 90",
+     "opts": [
+      [
+       "1/10",
+       "PRB-NUM-COUNT"
+      ],
+      [
+       "17/90",
+       "PRB-NUM-BOUND"
+      ],
+      [
+       "1/5",
+       null
+      ],
+      [
+       "4/5",
+       "PRB-NUM-OTHER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "On the spinner numbered 1 to 8, what is the probability that it points at a prime number?",
+     "hint": "2, 3, 5, 7.",
+     "check": "[n for n in range(2, 9) if all(n % k for k in range(2, n))] == [2, 3, 5, 7]",
+     "opts": [
+      [
+       "5/8",
+       "PRB-NUM-COUNT"
+      ],
+      [
+       "1/2",
+       null
+      ],
+      [
+       "3/8",
+       "PRB-NUM-COUNT"
+      ],
+      [
+       "4",
+       "PRB-NUM-SURE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "From the 90 discs numbered 1 to 90, what is the probability that the disc bears a two-digit perfect square?",
+     "hint": "16, 25, 36, 49, 64, 81.",
+     "check": "len([n for n in range(10, 91) if int(n ** 0.5) ** 2 == n]) * 15 == 90",
+     "opts": [
+      [
+       "1/10",
+       "PRB-NUM-SQUARE"
+      ],
+      [
+       "1/15",
+       null
+      ],
+      [
+       "7/90",
+       "PRB-NUM-SQUARE"
+      ],
+      [
+       "14/15",
+       "PRB-NUM-OTHER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "On the spinner numbered 1 to 8, what is the probability that it points at a number that is odd AND greater than 2?",
+     "hint": "Odd: 1, 3, 5, 7. Which are greater than 2?",
+     "check": "len([n for n in range(1, 9) if n % 2 == 1 and n > 2]) == 3",
+     "opts": [
+      [
+       "1/2",
+       "PRB-NUM-ONECOND"
+      ],
+      [
+       "3/8",
+       null
+      ],
+      [
+       "1/4",
+       "PRB-NUM-BOUND"
+      ],
+      [
+       "5/8",
+       "PRB-NUM-OTHER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "From the discs numbered 1 to 90, Lata says the probability of a number divisible by 5 is 9/90 = 1/10, because the numbers are 10, 20, ..., 90. Judge her answer.",
+     "hint": "Is 15 divisible by 5?",
+     "check": "len([n for n in range(1, 91) if n % 5 == 0]) == 18 and len([n for n in range(1, 91) if n % 10 == 0]) == 9",
+     "opts": [
+      [
+       "Right: those are the numbers divisible by 5",
+       "PRB-NUM-COUNT"
+      ],
+      [
+       "Wrong: 5, 15, 25, ... count too: 18 discs, so 1/5",
+       null
+      ],
+      [
+       "Wrong: it is 81/90 = 9/10",
+       "PRB-NUM-OTHER"
+      ],
+      [
+       "Wrong: it is 17/90, since the last disc, 90, is left out",
+       "PRB-NUM-BOUND"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The spinner shows 1 to 8. Which statement about 'a number less than 9' and 'a number greater than 8' is correct?",
+     "hint": "Check every number on the spinner.",
+     "check": "all(n < 9 for n in range(1, 9)) and not any(n > 8 for n in range(1, 9))",
+     "opts": [
+      [
+       "'Less than 9' is impossible, because 9 is not on the spinner",
+       "PRB-NUM-SURE"
+      ],
+      [
+       "'Less than 9' has probability 7/8 (8 left out), and 'greater than 8' has probability 1/8 (8 counted)",
+       "PRB-NUM-BOUND"
+      ],
+      [
+       "'Less than 9' is sure (probability 1) and 'greater than 8' is impossible (probability 0)",
+       null
+      ],
+      [
+       "'Greater than 8' is sure, because 8 is the largest number on the spinner",
+       "PRB-NUM-SURE"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
