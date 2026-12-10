@@ -1,0 +1,1013 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 7,
+ "chapter_name": "Coordinate Geometry",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), sections 7.5 and 7.6 (pp. 173-176): the section formula, the ratio k : 1, the mid-point, points of trisection and quarter points; the relay tower, Examples 10 to 12, the Do This items of those pages, and Exercise 7.2 item 9. The online copy loses minus signs in Examples 10 and 12 and in Exercise 7.2 items 1, 2 and 5 to 8: Example 10 is read from its working as A(4, -3), B(8, 5) and Example 12 as A(2, -2), B(-7, 4); the exercise items are not named as the book's and our own numbers are used. The online copy prints no answers for Exercise 7.2; the answers used are worked out and recomputed. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "C - the section formula, the mid-point, points of trisection and quarter points",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "7.5a",
+   "name": "The section formula: the point dividing AB internally in m₁ : m₂, and in k : 1 (the relay tower, Example 10, Do This in section 7.5)",
+   "seq": 9,
+   "mistakes": [
+    {
+     "code": "GEO-COORD-SEC-SWAP",
+     "short": "CON",
+     "text": "Pairs m₁ with the first point instead of the second: (m₁x₁ + m₂x₂)/(m₁ + m₂), which is the point dividing AB in m₂ : m₁"
+    },
+    {
+     "code": "GEO-COORD-SEC-DENOM",
+     "short": "CE",
+     "text": "Divides by the wrong number (2, or m₁ alone) or forgets to divide by m₁ + m₂"
+    },
+    {
+     "code": "GEO-COORD-SEC-RATIOREAD",
+     "short": "CON",
+     "text": "Reads the ratio the wrong way round: \"P is twice as far from B as from A\" as 2 : 1, or 1 : 3 as one third of AB"
+    },
+    {
+     "code": "GEO-COORD-SEC-SIGN",
+     "short": "SE",
+     "text": "Slips with the sign of a negative coordinate"
+    },
+    {
+     "code": "GEO-COORD-SEC-AVERAGE",
+     "short": "CON",
+     "text": "Takes the mid-point whatever the ratio"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Section 7.5: P divides the join of A(x₁, y₁) and B(x₂, y₂) internally in the ratio m₁ : m₂. What is the x-coordinate of P?",
+     "hint": "m₁ is the part next to A, so it multiplies the far end's coordinate x₂.",
+     "opts": [
+      [
+       "(m₁x₁ + m₂x₂)/(m₁ + m₂)",
+       "GEO-COORD-SEC-SWAP"
+      ],
+      [
+       "(m₁x₂ + m₂x₁)/2",
+       "GEO-COORD-SEC-DENOM"
+      ],
+      [
+       "(x₁ + x₂)/2",
+       "GEO-COORD-SEC-AVERAGE"
+      ],
+      [
+       "(m₁x₂ + m₂x₁)/(m₁ + m₂)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Section 7.5: town A is at (0, 0) and town B at (36, 15). The relay tower P on AB divides it in the ratio 1 : 2 (AP : PB). Find P.",
+     "hint": "P = ((1 × 36 + 2 × 0)/3, (1 × 15 + 2 × 0)/3).",
+     "check": "(1*36+2*0)/3 == 12 and (1*15+2*0)/3 == 5 and (1*0+2*36)/3 == 24 and (2*15)/3 == 10 and 36/2 == 18 and 1*36+2*0 == 36",
+     "opts": [
+      [
+       "(24, 10)",
+       "GEO-COORD-SEC-SWAP"
+      ],
+      [
+       "(12, 5)",
+       null
+      ],
+      [
+       "(18, 7.5)",
+       "GEO-COORD-SEC-AVERAGE"
+      ],
+      [
+       "(36, 15)",
+       "GEO-COORD-SEC-DENOM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Section 7.5: towns A and B are joined by a straight road AB. A relay tower P stands on AB, and its distance from B is twice its distance from A. In what ratio does P divide AB (AP : PB)?",
+     "hint": "PB = 2 × AP.",
+     "opts": [
+      [
+       "1 : 2",
+       null
+      ],
+      [
+       "2 : 1",
+       "GEO-COORD-SEC-RATIOREAD"
+      ],
+      [
+       "1 : 1",
+       "GEO-COORD-SEC-AVERAGE"
+      ],
+      [
+       "1 : 3",
+       "GEO-COORD-SEC-RATIOREAD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the point that divides the join of (3, 5) and (8, 10) internally in the ratio 2 : 3.",
+     "hint": "x = (2 × 8 + 3 × 3)/5.",
+     "check": "(2*8+3*3)/5 == 5 and (2*10+3*5)/5 == 7 and (2*3+3*8)/5 == 6 and (2*5+3*10)/5 == 8 and (2*8+3*3)/2 == 12.5 and (2*10+3*5)/2 == 17.5",
+     "opts": [
+      [
+       "(6, 8)",
+       "GEO-COORD-SEC-SWAP"
+      ],
+      [
+       "(5.5, 7.5)",
+       "GEO-COORD-SEC-AVERAGE"
+      ],
+      [
+       "(5, 7)",
+       null
+      ],
+      [
+       "(12.5, 17.5)",
+       "GEO-COORD-SEC-DENOM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the point that divides the join of A(1, 2) and B(7, 8) internally in the ratio 2 : 1.",
+     "hint": "In the form k : 1 with k = 2: ((2 × 7 + 1)/3, (2 × 8 + 2)/3).",
+     "check": "(2*7+1)/3 == 5 and (2*8+2)/3 == 6 and (2*1+7)/3 == 3 and (2*2+8)/3 == 4 and 2*7+1 == 15 and 2*8+2 == 18",
+     "opts": [
+      [
+       "(3, 4)",
+       "GEO-COORD-SEC-SWAP"
+      ],
+      [
+       "(5, 6)",
+       null
+      ],
+      [
+       "(4, 5)",
+       "GEO-COORD-SEC-AVERAGE"
+      ],
+      [
+       "(15, 18)",
+       "GEO-COORD-SEC-DENOM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the point that divides the join of A(4, -3) and B(8, 5) internally in the ratio 3 : 1.",
+     "hint": "y = (3 × 5 + 1 × (-3))/4 = 12/4.",
+     "check": "(3*8+1*4)/4 == 7 and (3*5+1*(-3))/4 == 3 and (3*5+3)/4 == 4.5 and (3*4+8)/4 == 5 and (3*(-3)+5)/4 == -1",
+     "opts": [
+      [
+       "(7, 4.5)",
+       "GEO-COORD-SEC-SIGN"
+      ],
+      [
+       "(5, -1)",
+       "GEO-COORD-SEC-SWAP"
+      ],
+      [
+       "(7, 3)",
+       null
+      ],
+      [
+       "(6, 1)",
+       "GEO-COORD-SEC-AVERAGE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the point that divides the join of (-1, 7) and (4, -3) internally in the ratio 2 : 3.",
+     "hint": "x = (2 × 4 + 3 × (-1))/5 and y = (2 × (-3) + 3 × 7)/5.",
+     "check": "(2*4+3*(-1))/5 == 1 and (2*(-3)+3*7)/5 == 3 and (2*(-1)+3*4)/5 == 2 and (2*7+3*(-3))/5 == 1 and (2*4+3*1)/5 == 11/5",
+     "opts": [
+      [
+       "(2, 1)",
+       "GEO-COORD-SEC-SWAP"
+      ],
+      [
+       "(11/5, 3)",
+       "GEO-COORD-SEC-SIGN"
+      ],
+      [
+       "(1.5, 2)",
+       "GEO-COORD-SEC-AVERAGE"
+      ],
+      [
+       "(1, 3)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "P divides AB internally in the ratio 1 : 3. What fraction of AB is AP?",
+     "hint": "The ratio 1 : 3 cuts AB into 1 + 3 = 4 equal parts.",
+     "check": "1/(1+3) == 0.25 and 3/(1+3) == 0.75",
+     "opts": [
+      [
+       "1/4",
+       null
+      ],
+      [
+       "1/3",
+       "GEO-COORD-SEC-RATIOREAD"
+      ],
+      [
+       "3/4",
+       "GEO-COORD-SEC-SWAP"
+      ],
+      [
+       "1/2",
+       "GEO-COORD-SEC-AVERAGE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "P divides the join of A(-2, 4) and B(6, 0) internally in the ratio 3 : 1. Find P.",
+     "hint": "P = ((3 × 6 + (-2))/4, (3 × 0 + 4)/4).",
+     "check": "(3*6+(-2))/4 == 4 and (3*0+4)/4 == 1 and (3*(-2)+6)/4 == 0 and (3*4+0)/4 == 3 and (3*6+2)/4 == 5 and (3*6-2)/3 == 16/3",
+     "opts": [
+      [
+       "(4, 1)",
+       null
+      ],
+      [
+       "(0, 3)",
+       "GEO-COORD-SEC-SWAP"
+      ],
+      [
+       "(5, 1)",
+       "GEO-COORD-SEC-SIGN"
+      ],
+      [
+       "(16/3, 4/3)",
+       "GEO-COORD-SEC-DENOM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For A(1, 1) and B(10, 7), Lata finds the point dividing AB in the ratio 1 : 2 as ((1 × 1 + 2 × 10)/3, (1 × 1 + 2 × 7)/3) = (7, 5). Judge this.",
+     "hint": "Which end should the 1 multiply?",
+     "check": "(1*10+2*1)/3 == 4 and (1*7+2*1)/3 == 3 and (1*1+2*10)/3 == 7 and (1*1+2*7)/3 == 5 and (1+10)/2 == 5.5 and (1+7)/2 == 4",
+     "opts": [
+      [
+       "Right",
+       "GEO-COORD-SEC-SWAP"
+      ],
+      [
+       "Wrong: P is the mid-point (5.5, 4)",
+       "GEO-COORD-SEC-AVERAGE"
+      ],
+      [
+       "Wrong: m₁ = 1 goes with B, so P = ((1 × 10 + 2 × 1)/3, (1 × 7 + 2 × 1)/3) = (4, 3)",
+       null
+      ],
+      [
+       "Wrong: P = (1 × 10 + 2 × 1, 1 × 7 + 2 × 1) = (12, 9)",
+       "GEO-COORD-SEC-DENOM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A is (-3, 5) and B is (9, -1). P lies on AB and AP is twice PB. Find P.",
+     "hint": "AP = 2 × PB means AP : PB = 2 : 1.",
+     "check": "(2*9+1*(-3))/3 == 5 and (2*(-1)+1*5)/3 == 1 and (1*9+2*(-3))/3 == 1 and (1*(-1)+2*5)/3 == 3 and (2*9+3)/3 == 7",
+     "opts": [
+      [
+       "(1, 3)",
+       "GEO-COORD-SEC-RATIOREAD"
+      ],
+      [
+       "(3, 2)",
+       "GEO-COORD-SEC-AVERAGE"
+      ],
+      [
+       "(7, 1)",
+       "GEO-COORD-SEC-SIGN"
+      ],
+      [
+       "(5, 1)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Exercise 7.2 item 9: find the point that divides the join of (a + b, a - b) and (a - b, a + b) internally in the ratio 3 : 2.",
+     "hint": "x = (3(a - b) + 2(a + b))/5; collect the a's and the b's.",
+     "check": "all((3*(a-b)+2*(a+b))*1 == 5*a-b and (3*(a+b)+2*(a-b)) == 5*a+b for a in range(-3, 4) for b in range(-3, 4))",
+     "opts": [
+      [
+       "((5a + b)/5, (5a - b)/5)",
+       "GEO-COORD-SEC-SWAP"
+      ],
+      [
+       "((5a - b)/5, (5a + b)/5)",
+       null
+      ],
+      [
+       "(a, a)",
+       "GEO-COORD-SEC-AVERAGE"
+      ],
+      [
+       "((5a - b)/2, (5a + b)/2)",
+       "GEO-COORD-SEC-DENOM"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.5b",
+   "name": "The mid-point; finding one end of a segment from its mid-point and the other end (Example 11, Do This in section 7.5)",
+   "seq": 10,
+   "mistakes": [
+    {
+     "code": "GEO-COORD-MID-SUBTR",
+     "short": "CON",
+     "text": "Subtracts the coordinates and halves: ((x₂ - x₁)/2, (y₂ - y₁)/2)"
+    },
+    {
+     "code": "GEO-COORD-MID-NOHALF",
+     "short": "STEP",
+     "text": "Adds the coordinates but forgets to halve, or adds where it should double and subtract"
+    },
+    {
+     "code": "GEO-COORD-MID-ENDPOINT",
+     "short": "CON",
+     "text": "Works back to an end wrongly: averages the mid-point and the known end, or takes B - M, instead of A = 2M - B"
+    },
+    {
+     "code": "GEO-COORD-MID-SIGN",
+     "short": "SE",
+     "text": "Slips with the sign of a negative coordinate"
+    },
+    {
+     "code": "GEO-COORD-MID-MIXXY",
+     "short": "CON",
+     "text": "Adds an x-coordinate to a y-coordinate"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Section 7.5: what is the mid-point of the join of (x₁, y₁) and (x₂, y₂)?",
+     "hint": "The mid-point divides the segment in the ratio 1 : 1.",
+     "opts": [
+      [
+       "((x₁ + x₂)/2, (y₁ + y₂)/2)",
+       null
+      ],
+      [
+       "((x₂ - x₁)/2, (y₂ - y₁)/2)",
+       "GEO-COORD-MID-SUBTR"
+      ],
+      [
+       "(x₁ + x₂, y₁ + y₂)",
+       "GEO-COORD-MID-NOHALF"
+      ],
+      [
+       "((x₁ + y₁)/2, (x₂ + y₂)/2)",
+       "GEO-COORD-MID-MIXXY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Section 7.5, Example 11: find the mid-point of the join of (3, 0) and (-1, 4).",
+     "hint": "(3 + (-1))/2 and (0 + 4)/2.",
+     "check": "(3+(-1))/2 == 1 and (0+4)/2 == 2 and (3+1)/2 == 2 and (-1-3)/2 == -2 and 3+(-1) == 2",
+     "opts": [
+      [
+       "(2, 2)",
+       "GEO-COORD-MID-SIGN"
+      ],
+      [
+       "(-2, 2)",
+       "GEO-COORD-MID-SUBTR"
+      ],
+      [
+       "(1, 2)",
+       null
+      ],
+      [
+       "(2, 4)",
+       "GEO-COORD-MID-NOHALF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Section 7.5, Do This: find the mid-point of the join of (2, 7) and (12, 7).",
+     "hint": "Add the x's and halve; add the y's and halve.",
+     "check": "(2+12)/2 == 7 and (7+7)/2 == 7 and (12-2)/2 == 5 and (2+7)/2 == 4.5 and (12+7)/2 == 9.5",
+     "opts": [
+      [
+       "(5, 0)",
+       "GEO-COORD-MID-SUBTR"
+      ],
+      [
+       "(14, 14)",
+       "GEO-COORD-MID-NOHALF"
+      ],
+      [
+       "(4.5, 9.5)",
+       "GEO-COORD-MID-MIXXY"
+      ],
+      [
+       "(7, 7)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the mid-point of the join of (-4, -6) and (2, 8).",
+     "hint": "(-4 + 2)/2 and (-6 + 8)/2.",
+     "check": "(-4+2)/2 == -1 and (-6+8)/2 == 1 and (2-(-4))/2 == 3 and (8-(-6))/2 == 7 and (4+2)/2 == 3",
+     "opts": [
+      [
+       "(3, 7)",
+       "GEO-COORD-MID-SUBTR"
+      ],
+      [
+       "(-1, 1)",
+       null
+      ],
+      [
+       "(-2, 2)",
+       "GEO-COORD-MID-NOHALF"
+      ],
+      [
+       "(3, 1)",
+       "GEO-COORD-MID-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the mid-point of the join of (0, 6) and (8, 0).",
+     "hint": "(0 + 8)/2 and (6 + 0)/2.",
+     "check": "(0+8)/2 == 4 and (6+0)/2 == 3 and (0-6)/2 == -3 and (0+6)/2 == 3 and (8+0)/2 == 4",
+     "opts": [
+      [
+       "(4, -3)",
+       "GEO-COORD-MID-SUBTR"
+      ],
+      [
+       "(8, 6)",
+       "GEO-COORD-MID-NOHALF"
+      ],
+      [
+       "(4, 3)",
+       null
+      ],
+      [
+       "(3, 4)",
+       "GEO-COORD-MID-MIXXY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "AB is a diameter of a circle with centre (2, -3), and B is (1, 4). Find A.",
+     "hint": "The centre is the mid-point of AB, so A = (2 × 2 - 1, 2 × (-3) - 4).",
+     "check": "(3+1)/2 == 2 and (-10+4)/2 == -3 and (2+1)/2 == 1.5 and (-3+4)/2 == 0.5 and -6+4 == -2 and 1-2 == -1 and 4-(-3) == 7",
+     "opts": [
+      [
+       "(3, -10)",
+       null
+      ],
+      [
+       "(1.5, 0.5)",
+       "GEO-COORD-MID-ENDPOINT"
+      ],
+      [
+       "(3, -2)",
+       "GEO-COORD-MID-SIGN"
+      ],
+      [
+       "(-1, 7)",
+       "GEO-COORD-MID-ENDPOINT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "M(4, -1) is the mid-point of AB, and A is (7, 3). Find B.",
+     "hint": "B = (2 × 4 - 7, 2 × (-1) - 3).",
+     "check": "(7+1)/2 == 4 and (3+(-5))/2 == -1 and (4+7)/2 == 5.5 and (-1+3)/2 == 1 and -2+3 == 1 and 7-4 == 3 and 3-(-1) == 4",
+     "opts": [
+      [
+       "(5.5, 1)",
+       "GEO-COORD-MID-ENDPOINT"
+      ],
+      [
+       "(1, -5)",
+       null
+      ],
+      [
+       "(1, 1)",
+       "GEO-COORD-MID-SIGN"
+      ],
+      [
+       "(3, 4)",
+       "GEO-COORD-MID-ENDPOINT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which point is the mid-point of P(-3, 5) and Q(7, -1)?",
+     "hint": "Work out ((-3 + 7)/2, (5 + (-1))/2).",
+     "check": "(-3+7)/2 == 2 and (5-1)/2 == 2 and (7-(-3))/2 == 5 and (-1-5)/2 == -3 and -3+7 == 4 and 5-1 == 4 and (-3+5)/2 == 1 and (7-1)/2 == 3",
+     "opts": [
+      [
+       "(5, -3)",
+       "GEO-COORD-MID-SUBTR"
+      ],
+      [
+       "(4, 4)",
+       "GEO-COORD-MID-NOHALF"
+      ],
+      [
+       "(1, 3)",
+       "GEO-COORD-MID-MIXXY"
+      ],
+      [
+       "(2, 2)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The mid-point of A(a, 4) and B(6, b) is (5, 1). Find a and b.",
+     "hint": "(a + 6)/2 = 5 and (4 + b)/2 = 1.",
+     "check": "(4+6)/2 == 5 and (4+(-2))/2 == 1 and (5+6)/2 == 5.5 and (1+4)/2 == 2.5 and 5-6 == -1 and 1-4 == -3",
+     "opts": [
+      [
+       "a = 5.5, b = 2.5",
+       "GEO-COORD-MID-ENDPOINT"
+      ],
+      [
+       "a = 4, b = 2",
+       "GEO-COORD-MID-SIGN"
+      ],
+      [
+       "a = -1, b = -3",
+       "GEO-COORD-MID-NOHALF"
+      ],
+      [
+       "a = 4, b = -2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi says the mid-point of (-2, 3) and (6, -5) is (-2 + 6, 3 - 5) = (4, -2). Judge this.",
+     "hint": "What did he forget to do with the sums?",
+     "check": "(-2+6)/2 == 2 and (3-5)/2 == -1 and (6-(-2))/2 == 4 and (-5-3)/2 == -4 and (-2+3)/2 == 0.5 and (6-5)/2 == 0.5",
+     "opts": [
+      [
+       "Right",
+       "GEO-COORD-MID-NOHALF"
+      ],
+      [
+       "Wrong: the sums must be halved, so the mid-point is (2, -1)",
+       null
+      ],
+      [
+       "Wrong: it is (4, -4), half of the differences",
+       "GEO-COORD-MID-SUBTR"
+      ],
+      [
+       "Wrong: it is (0.5, 0.5)",
+       "GEO-COORD-MID-MIXXY"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A is (1, -2) and the mid-point of AB is M(3, 1). Find B and the length AB.",
+     "hint": "B = (2 × 3 - 1, 2 × 1 - (-2)); then use the distance formula.",
+     "check": "(1+5)/2 == 3 and (-2+4)/2 == 1 and (5-1)**2+(4+2)**2 == 52 and 52 == 4*13 and (2-1)**2+(-0.5+2)**2 == 13/4 and (5-1)**2+(0+2)**2 == 20 and (4-1)**2+(-1+2)**2 == 10",
+     "opts": [
+      [
+       "B(5, 4) and AB = 2√13",
+       null
+      ],
+      [
+       "B(2, -0.5) and AB = √13/2",
+       "GEO-COORD-MID-ENDPOINT"
+      ],
+      [
+       "B(5, 0) and AB = 2√5",
+       "GEO-COORD-MID-SIGN"
+      ],
+      [
+       "B(4, -1) and AB = √10",
+       "GEO-COORD-MID-NOHALF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The mid-point of the join of (2a, 4) and (-2, 3b) is (1, 2a + 1). Find a and b.",
+     "hint": "First (2a - 2)/2 = 1 gives a; then (4 + 3b)/2 = 2a + 1 gives b.",
+     "check": "(2*2-2)/2 == 1 and (4+3*2)/2 == 2*2+1 and 2*1.5-2 == 1 and 4+3*0 == 2*1.5+1 and (2*0+2)/2 == 1 and abs((4+3*(-2/3))/2 - 1) < 1e-9 and (-2-2*(-2))/2 == 1 and abs((3*(-2/3)-4)/2 - (2*(-2)+1)) < 1e-9",
+     "opts": [
+      [
+       "a = 1.5, b = 0",
+       "GEO-COORD-MID-NOHALF"
+      ],
+      [
+       "a = 0, b = -2/3",
+       "GEO-COORD-MID-SIGN"
+      ],
+      [
+       "a = 2, b = 2",
+       null
+      ],
+      [
+       "a = -2, b = -2/3",
+       "GEO-COORD-MID-SUBTR"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.6a",
+   "name": "Points of trisection; dividing a segment into four equal parts; a point with AP = (3/7) AB (Example 12, Do This in section 7.6; Exercise 7.2 items 2, 6, 7 and 8)",
+   "seq": 11,
+   "mistakes": [
+    {
+     "code": "GEO-COORD-TRI-HALF",
+     "short": "CON",
+     "text": "Uses the mid-point, as if the segment were cut into two parts"
+    },
+    {
+     "code": "GEO-COORD-TRI-ONEPT",
+     "short": "CON",
+     "text": "Thinks a segment has only one point of trisection"
+    },
+    {
+     "code": "GEO-COORD-TRI-RATIO",
+     "short": "CON",
+     "text": "Uses the wrong ratios: 1 : 3 and 3 : 1 for trisection, or 1 : 2 and 2 : 1 for quarters"
+    },
+    {
+     "code": "GEO-COORD-TRI-SWAP",
+     "short": "CON",
+     "text": "Puts the ratio with the wrong end, so the point nearer B is given as the point nearer A"
+    },
+    {
+     "code": "GEO-COORD-TRI-SIGN",
+     "short": "SE",
+     "text": "Slips with the sign of a negative coordinate"
+    },
+    {
+     "code": "GEO-COORD-TRI-FRAC",
+     "short": "CE",
+     "text": "Reads AP = (3/7) AB as the ratio 3 : 7 instead of 3 : 4"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Section 7.6: the two points of trisection of AB divide it in which ratios?",
+     "hint": "Trisection cuts AB into three equal parts.",
+     "opts": [
+      [
+       "1 : 3 and 3 : 1",
+       "GEO-COORD-TRI-RATIO"
+      ],
+      [
+       "1 : 1 only",
+       "GEO-COORD-TRI-HALF"
+      ],
+      [
+       "1 : 2 and 2 : 1",
+       null
+      ],
+      [
+       "1 : 2 only",
+       "GEO-COORD-TRI-ONEPT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the points of trisection of the join of A(1, 2) and B(7, 5).",
+     "hint": "Each third of AB is a step of (2, 1).",
+     "check": "(1*7+2*1)/3 == 3 and (1*5+2*2)/3 == 3 and (2*7+1)/3 == 5 and (2*5+2)/3 == 4 and (1+7)/2 == 4 and (1*7+3*1)/4 == 2.5 and (1*5+3*2)/4 == 2.75 and (3*7+1)/4 == 5.5 and (3*5+2)/4 == 4.25",
+     "opts": [
+      [
+       "(4, 3.5) only",
+       "GEO-COORD-TRI-HALF"
+      ],
+      [
+       "(3, 3) only",
+       "GEO-COORD-TRI-ONEPT"
+      ],
+      [
+       "(2.5, 2.75) and (5.5, 4.25)",
+       "GEO-COORD-TRI-RATIO"
+      ],
+      [
+       "(3, 3) and (5, 4)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A is (2, -2) and B is (-7, 4). P divides AB in the ratio 1 : 2. Find P.",
+     "hint": "P = ((1 × (-7) + 2 × 2)/3, (1 × 4 + 2 × (-2))/3).",
+     "check": "(1*(-7)+2*2)/3 == -1 and (1*4+2*(-2))/3 == 0 and (2*(-7)+2)/3 == -4 and (2*4-2)/3 == 2 and (2-7)/2 == -2.5 and (7+4)/3 == 11/3",
+     "opts": [
+      [
+       "(-4, 2)",
+       "GEO-COORD-TRI-SWAP"
+      ],
+      [
+       "(-1, 0)",
+       null
+      ],
+      [
+       "(-2.5, 1)",
+       "GEO-COORD-TRI-HALF"
+      ],
+      [
+       "(11/3, 0)",
+       "GEO-COORD-TRI-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Three points divide AB into four equal parts. In which ratios do they divide AB?",
+     "hint": "Count the equal parts on each side of each point.",
+     "opts": [
+      [
+       "1 : 3, 1 : 1 and 3 : 1",
+       null
+      ],
+      [
+       "1 : 4, 2 : 4 and 3 : 4",
+       "GEO-COORD-TRI-RATIO"
+      ],
+      [
+       "1 : 2 and 2 : 1",
+       "GEO-COORD-TRI-RATIO"
+      ],
+      [
+       "1 : 1 only",
+       "GEO-COORD-TRI-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the points that divide the join of A(0, 0) and B(8, 4) into four equal parts.",
+     "hint": "Each quarter of AB is a step of (2, 1).",
+     "check": "8/4 == 2 and 4/4 == 1 and 8/3 == 8/3 and 8/5 == 1.6 and 4/5 == 0.8",
+     "opts": [
+      [
+       "(4, 2) only",
+       "GEO-COORD-TRI-HALF"
+      ],
+      [
+       "(8/3, 4/3) and (16/3, 8/3)",
+       "GEO-COORD-TRI-RATIO"
+      ],
+      [
+       "(1.6, 0.8), (3.2, 1.6) and (4.8, 2.4)",
+       "GEO-COORD-TRI-RATIO"
+      ],
+      [
+       "(2, 1), (4, 2) and (6, 3)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the points of trisection of the join of A(-3, 4) and B(6, -2).",
+     "hint": "Each third of AB is a step of (3, -2).",
+     "check": "(1*6+2*(-3))/3 == 0 and (1*(-2)+2*4)/3 == 2 and (2*6+(-3))/3 == 3 and (2*(-2)+4)/3 == 0 and (6+6)/3 == 4 and (12+3)/3 == 5 and (6+3*(-3))/4 == -0.75 and (-2+3*4)/4 == 2.5 and (18-3)/4 == 3.75 and (-6+4)/4 == -0.5",
+     "opts": [
+      [
+       "(1.5, 1) only",
+       "GEO-COORD-TRI-HALF"
+      ],
+      [
+       "(0, 2) and (3, 0)",
+       null
+      ],
+      [
+       "(4, 2) and (5, 0)",
+       "GEO-COORD-TRI-SIGN"
+      ],
+      [
+       "(-0.75, 2.5) and (3.75, -0.5)",
+       "GEO-COORD-TRI-RATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A is (0, 0) and B is (14, 7). P lies on AB with AP = (3/7) AB. Find P.",
+     "hint": "AP = (3/7) AB leaves PB = (4/7) AB, so AP : PB = 3 : 4.",
+     "check": "(3*14+4*0)/7 == 6 and (3*7)/7 == 3 and (3*14)/10 == 4.2 and (3*7)/10 == 2.1 and (4*14)/7 == 8 and (4*7)/7 == 4",
+     "opts": [
+      [
+       "(6, 3)",
+       null
+      ],
+      [
+       "(4.2, 2.1)",
+       "GEO-COORD-TRI-FRAC"
+      ],
+      [
+       "(8, 4)",
+       "GEO-COORD-TRI-SWAP"
+      ],
+      [
+       "(7, 3.5)",
+       "GEO-COORD-TRI-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A is (0, 3) and B is (9, 0). Q is the point of trisection nearer to B. Find Q.",
+     "hint": "Nearer to B means AQ : QB = 2 : 1.",
+     "check": "(2*9+1*0)/3 == 6 and (2*0+1*3)/3 == 1 and (1*9)/3 == 3 and (3*2)/3 == 2 and 9/2 == 4.5 and (3*9)/4 == 6.75 and 3/4 == 0.75",
+     "opts": [
+      [
+       "(3, 2)",
+       "GEO-COORD-TRI-SWAP"
+      ],
+      [
+       "(4.5, 1.5)",
+       "GEO-COORD-TRI-HALF"
+      ],
+      [
+       "(6, 1)",
+       null
+      ],
+      [
+       "(6.75, 0.75)",
+       "GEO-COORD-TRI-RATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Find the points that divide the join of A(-2, 2) and B(2, 8) into four equal parts.",
+     "hint": "Each quarter of AB is a step of (1, 1.5).",
+     "check": "(2-(-2))/4 == 1 and (8-2)/4 == 1.5 and -2+1 == -1 and 2+1.5 == 3.5 and -2+3 == 1 and 2+4.5 == 6.5 and (2-(-2))/3 == 4/3 and 2+2 == 4",
+     "opts": [
+      [
+       "(0, 5) only",
+       "GEO-COORD-TRI-HALF"
+      ],
+      [
+       "(-1, 3.5), (0, 5) and (1, 6.5)",
+       null
+      ],
+      [
+       "(-2/3, 4) and (2/3, 6)",
+       "GEO-COORD-TRI-RATIO"
+      ],
+      [
+       "(2, 3.5), (2, 5) and (2, 6.5)",
+       "GEO-COORD-TRI-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For A(1, 1) and B(10, 4), Sita says: \"The point of trisection of AB is (4, 2).\" Judge this.",
+     "hint": "How many points cut a segment into three equal parts?",
+     "check": "(10+2*1)/3 == 4 and (4+2*1)/3 == 2 and (2*10+1)/3 == 7 and (2*4+1)/3 == 3 and (1+10)/2 == 5.5 and (10+3)/4 == 3.25 and (4+3)/4 == 1.75 and (30+1)/4 == 7.75 and (12+1)/4 == 3.25",
+     "opts": [
+      [
+       "Wrong: there are two points of trisection, (4, 2) and (7, 3)",
+       null
+      ],
+      [
+       "Right",
+       "GEO-COORD-TRI-ONEPT"
+      ],
+      [
+       "Wrong: the point of trisection is (5.5, 2.5)",
+       "GEO-COORD-TRI-HALF"
+      ],
+      [
+       "Wrong: they are (3.25, 1.75) and (7.75, 3.25)",
+       "GEO-COORD-TRI-RATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "P and Q are the points of trisection of AB, with P nearer to A. P is (2, 1) and Q is (4, 3). Find A and B.",
+     "hint": "P is the mid-point of A and Q; Q is the mid-point of P and B.",
+     "check": "(0+4)/2 == 2 and (-1+3)/2 == 1 and (2+6)/2 == 4 and (1+5)/2 == 3 and (1*6+2*0)/3 == 2 and (1*5+2*(-1))/3 == 1 and (1+3)/2 != 1",
+     "opts": [
+      [
+       "A(6, 5) and B(0, -1)",
+       "GEO-COORD-TRI-SWAP"
+      ],
+      [
+       "A(1, 0) and B(5, 4)",
+       "GEO-COORD-TRI-HALF"
+      ],
+      [
+       "A(0, -1) and B(6, 5)",
+       null
+      ],
+      [
+       "A(0, 1) and B(6, 5)",
+       "GEO-COORD-TRI-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Three points divide AB into four equal parts. What else is the middle one of them called, and why?",
+     "hint": "Count the equal parts on each side of it.",
+     "check": "2/(2+2) == 0.5 and 2/4 != 1",
+     "opts": [
+      [
+       "The point that divides AB in 2 : 4, because it is the second of four parts",
+       "GEO-COORD-TRI-RATIO"
+      ],
+      [
+       "A point of trisection, because it is one of the points inside AB",
+       "GEO-COORD-TRI-RATIO"
+      ],
+      [
+       "The point of trisection nearer to B, because two parts lie before it",
+       "GEO-COORD-TRI-SWAP"
+      ],
+      [
+       "The mid-point of AB, because it has two of the four equal parts on each side",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
