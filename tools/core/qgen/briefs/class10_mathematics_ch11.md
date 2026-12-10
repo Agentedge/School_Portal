@@ -43,10 +43,10 @@ printed answers.
 | D | 11 | 11.3e | Finding sides from a known angle: Examples 4 and 5; Exercise 11.2 item 5 | 12 questions drafted |
 | D | 12 | 11.3f | Finding angles from sides: Example 6; Exercise 11.2 item 6; Think and Discuss p. 288 | 12 questions drafted |
 | D | 13 | 11.3g | Two angles from two equations: Example 7 (sin(A - B) = 1/2, cos(A + B) = 1/2) | 12 questions drafted |
-| E | 14 | 11.4a | The six complementary-angle relations and where they come from (pp. 289-290) | to do |
-| E | 15 | 11.4b | Evaluating with complementary angles: Example 8; Exercise 11.3 items 1 and 2; Try This p. 294 | to do |
-| E | 16 | 11.4c | Finding an angle from tan 2A = cot(A - 18) and the like; sin A = cos B gives A + B = 90 (Examples 9, 10; Exercise 11.3 items 3, 4) | to do |
-| E | 17 | 11.4d | Writing in angles between 0 and 45 degrees; half angles in a triangle (Examples 11, 12; Exercise 11.3 items 5, 6) | to do |
+| E | 14 | 11.4a | The six complementary-angle relations and where they come from (pp. 289-290) | 12 questions drafted |
+| E | 15 | 11.4b | Evaluating with complementary angles: Example 8; Exercise 11.3 items 1 and 2 (the Try This on p. 294 needs sin²A + cos²A = 1 and moves to Block F) | 12 questions drafted |
+| E | 16 | 11.4c | Finding an angle from tan 2A = cot(A - 18) and the like; sin A = cos B gives A + B = 90 (Examples 9, 10; Exercise 11.3 items 3, 4) | 12 questions drafted |
+| E | 17 | 11.4d | Writing in angles between 0 and 45 degrees; half angles in a triangle (Examples 11, 12; Exercise 11.3 items 5, 6) | 12 questions drafted |
 | F | 18 | 11.5a | The three identities, how each comes from Pythagoras, cos²A not cos A², where each holds (pp. 293-294) | to do |
 | F | 19 | 11.5b | Using identities to find ratios: Do This p. 294; sec + tan = p; cosec + cot = k (Exercise 11.4 items 9, 10) | to do |
 | F | 20 | 11.5c | Simplifying expressions: Example 14; Exercise 11.4 items 1, 6, 8 | to do |
@@ -256,3 +256,54 @@ For a teacher to confirm from the printed book:
    repeat 11.3e question 9; one option in 11.3e question 3 that was not a ratio of angle C is replaced; and the wrong
    options of the judgement questions now carry reasons, so the right one is no longer the only long one. The changed
    questions were solved again here, not by the agent.
+
+## Block E briefs
+
+Textbook facts used (pp. 289-292): two angles are complementary when their sum is 90°; in triangle ABC with the
+right angle at B, A + C = 90°, so C = 90° - A; for angle x = A, BC is opposite and AB adjacent; for 90° - x, AB is
+opposite and BC adjacent; the six relations sin(90° - A) = cos A, cos(90° - A) = sin A, tan(90° - A) = cot A,
+cot(90° - A) = tan A, sec(90° - A) = cosec A, cosec(90° - A) = sec A; Think and Discuss: check them for angles
+between 0° and 90° (pp. 289-290). Example 8 (sec 35° / cosec 55° = 1), Example 9 (cos 7A = sin(A - 6°), 7A acute:
+90° - 7A = A - 6°, A = 12°), Example 10 (sin A = cos B gives A + B = 90°), Example 11 (sin 81° + tan 81° =
+cos 9° + cot 9°), Example 12 (sin((B + C)/2) = cos(A/2)) (pp. 291-292). Exercise 11.3 items 1 to 6 (p. 292).
+
+Core ideas and must-knows:
+- 11.4a: the partners are sin-cos, tan-cot, sec-cosec; the relations come from naming the sides from angle C instead
+  of angle A, with the same hypotenuse; complementary means adding to 90°, not 180°, and not being equal.
+- 11.4b: look for two angles that add to 90°, change one ratio to its partner of the other angle, and then the two are
+  equal: they divide to 1 and subtract to 0. Complementary partners are equal, not reciprocals.
+- 11.4c: change to the same ratio first (cos 7A = sin(90° - 7A)), then set the acute angles equal and solve;
+  the angles must be acute so that equal sines mean equal angles; sin A = cos B gives A + B = 90°.
+- 11.4d: change both the ratio and the angle (sin 81° = cos 9°); in a triangle, halve A + B + C = 180° to get
+  (B + C)/2 = 90° - A/2.
+
+Named mistakes: in the batch file `batches/class10_mathematics_ch11_blockE.json` (4 for each topic), each with its detailed
+code and the Mathematics short code.
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 11.3. The answers used are worked out here: item 1 (i) 1,
+   (ii) 0, (iii) 0, (iv) 1, (v) 1 (see point 2); item 3: A = 36° (see point 3); item 6: cos 15° + sin 25°.
+2. The online copy loses the sign between the two ratios in Exercise 11.3 item 1 (ii) to (v) and in item 2. The
+   questions say "whose sign is not clear online" and write the sign out: minus in (ii) and (iii), times in (iv) and
+   (v) and in item 2 (i), and cos 36° cos 54° - sin 36° sin 54° in item 2 (ii), where the online copy also prints
+   "sin 360°" for sin 36°. If the printed book has other signs, these questions must change.
+3. Exercise 11.3 item 3 loses its sign online: the question uses tan 2A = cot(A - 18°), so A = 36°. If the book prints
+   "+", A = 24°; no option of that question is 24°.
+4. Example 9 loses its minus signs online; it is read as cos 7A = sin(A - 6°) from the printed working 8A = 96°,
+   A = 12°. Example 10 prints "sin4 A", read as sin A.
+5. The words "whose sign is not clear online" and "our wording" in some questions are notes for a teacher; they
+   should be removed before a student sees the question (the same is true of Block C).
+6. The Try This on p. 294 (evaluate (sin²15° + sin²75°)/(cos²36° + cos²54°), sin 5° cos 85° + cos 5° sin 85°, and
+   a third item whose signs are all lost online) needs sin²A + cos²A = 1 from section 11.5, so it is left for Block F.
+7. Our own numbers, all recomputed by the checker: the 5-12-13 and 8-15-17 triangles; sin 20°/cos 70° +
+   cot 40°/tan 50°; 2 x (tan 25°/cot 65°) - 3 x (sec 10°/cosec 80°); sec 70°/cosec x = 1; sin 3A = cos(A + 10°),
+   sin 2A = cos 3A, sec 4A = cosec(A - 20°), cosec A = sec 34°, sin 5A = cos 4A, sin 4A = cos(A + k);
+   cos 72°, tan 68° + sec 68°, cosec 54° + cot 87°, sin 85° + cos 15° + tan 50°; the triangles with B = 60° and
+   with A = 50°, B = 70°. Every name (Ravi, Sita, Meena, Hari) is ours.
+8. For the quiz picker: some questions give the answers of others when shown together: 11.4a question 10 (the side
+   opposite C is AB: question 5); 11.4b question 11 (tan 36°/cot 54° = 1: question 2); 11.4c question 11
+   (A + B = 90°: question 2); 11.4d question 11 ((B + C)/2 = 90° - A/2 and cos(A/2): questions 5 and 6).
+9. Blind solve by a separate agent: 48 of 48 agreed and it found no maths errors. Fixed after it: an option with
+   sin 170° (an angle beyond Class 10) is replaced, and the wrong options of four judgement questions and of
+   11.4c question 8 now carry full reasons, so the right one no longer stands out by length. The changed options
+   were checked again here, not by the agent.
