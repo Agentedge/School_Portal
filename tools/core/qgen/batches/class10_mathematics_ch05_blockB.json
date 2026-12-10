@@ -1,0 +1,1704 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 5,
+ "chapter_name": "Quadratic Equations",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 5.3 Solution of a quadratic equation by factorisation with the Try This and Do This on p. 111, Examples 3, 4 and 5 and Exercise 5.2 item 1 (i), (ii), (v), (vi), (vii) and (ix) (pp. 110-113); the stories of sections 5.1 and 5.2 (pp. 105-110) are used again in topic 5.3e. The online copy prints no answers for Exercise 5.2. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "B - root of a quadratic equation, splitting the middle term, solving by factorisation, putting an equation in standard form first, leaving out a root that does not fit the story",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "5.3a",
+   "name": "Root of a quadratic equation: a value that satisfies it; checking by putting the value in",
+   "seq": 6,
+   "mistakes": [
+    {
+     "code": "ALG-QUAD-ROOT-SIGNSUB",
+     "short": "SE",
+     "text": "Sign slip when a value is put in: (-2)² taken as -4, -5 × (-2) taken as -10, or a minus sign in the equation read as plus"
+    },
+    {
+     "code": "ALG-QUAD-ROOT-SQUARE",
+     "short": "CE",
+     "text": "Works out 2x² as (2x)², or doubles the value where it should be squared"
+    },
+    {
+     "code": "ALG-QUAD-ROOT-ONEONLY",
+     "short": "CON",
+     "text": "Thinks a quadratic equation can have only one root, so a second value cannot also be a root"
+    },
+    {
+     "code": "ALG-QUAD-ROOT-NOTZERO",
+     "short": "CON",
+     "text": "Does not test against 0: calls a value a root when the left side comes to some other number, or does not see that coming to 0 is what makes it a root"
+    },
+    {
+     "code": "ALG-QUAD-ROOT-COEFFROOT",
+     "short": "CON",
+     "text": "Reads a 'root' off the equation without putting it in: takes a coefficient, the constant term or the root itself for the number asked"
+    },
+    {
+     "code": "ALG-QUAD-ROOT-KIND",
+     "short": "CON",
+     "text": "Thinks a root must be a positive whole number, so a fraction or a negative number cannot be a root"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "When is a real number called a root of the quadratic equation ax² + bx + c = 0?",
+     "hint": "A root 'satisfies' the equation. What must the left side come to?",
+     "opts": [
+      [
+       "When it is equal to c, the term without x",
+       "ALG-QUAD-ROOT-COEFFROOT"
+      ],
+      [
+       "When putting it in place of x makes ax² + bx + c equal to 0",
+       null
+      ],
+      [
+       "When putting it in place of x makes ax² + bx + c equal to 1",
+       "ALG-QUAD-ROOT-NOTZERO"
+      ],
+      [
+       "When it is equal to a, the coefficient of x²",
+       "ALG-QUAD-ROOT-COEFFROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The book puts x = 1 in 2x² - 3x + 1. What does it get, and what does that show?",
+     "hint": "2 × 1² = 2 and 3 × 1 = 3. Work out 2 - 3 + 1.",
+     "check": "2*1**2 - 3*1 + 1 == 0 and (2*1)**2 - 3*1 + 1 == 2 and 2 + 3 + 1 == 6",
+     "opts": [
+      [
+       "0, so 1 is a root of 2x² - 3x + 1 = 0",
+       null
+      ],
+      [
+       "2, so 1 is not a root of 2x² - 3x + 1 = 0",
+       "ALG-QUAD-ROOT-SQUARE"
+      ],
+      [
+       "6, so 1 is not a root of 2x² - 3x + 1 = 0",
+       "ALG-QUAD-ROOT-SIGNSUB"
+      ],
+      [
+       "0, so 2x² - 3x + 1 = 0 has no root",
+       "ALG-QUAD-ROOT-NOTZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Is 3/2 a root of 2x² - 5x + 3 = 0?",
+     "hint": "(3/2)² = 9/4, so 2x² = 9/2. And 5 × 3/2 = 15/2.",
+     "check": "2*(3/2)**2 - 5*(3/2) + 3 == 0 and 2*1 - 5*1 + 3 == 0 and (2*(3/2))**2 == 9",
+     "opts": [
+      [
+       "No, because a root cannot be a fraction",
+       "ALG-QUAD-ROOT-KIND"
+      ],
+      [
+       "No: 2x² comes to 9, and 9 - 15/2 + 3 is not 0",
+       "ALG-QUAD-ROOT-SQUARE"
+      ],
+      [
+       "No: 1 is a root, and there can be only one",
+       "ALG-QUAD-ROOT-ONEONLY"
+      ],
+      [
+       "Yes: 9/2 - 15/2 + 3 = 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these numbers is a root of x² - 5x + 6 = 0?",
+     "hint": "Put each number in place of x. Which one makes x² - 5x + 6 equal to 0?",
+     "check": "2*2 - 5*2 + 6 == 0 and all(v*v - 5*v + 6 != 0 for v in (-2, 6, 5))",
+     "opts": [
+      [
+       "-2",
+       "ALG-QUAD-ROOT-SIGNSUB"
+      ],
+      [
+       "6",
+       "ALG-QUAD-ROOT-COEFFROOT"
+      ],
+      [
+       "2",
+       null
+      ],
+      [
+       "5",
+       "ALG-QUAD-ROOT-COEFFROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The book says that x = 1 'satisfies' the equation 2x² - 3x + 1 = 0. What does this mean?",
+     "hint": "The book uses three wordings for the same thing: root, solution, satisfies.",
+     "opts": [
+      [
+       "1 is the only value that x can ever take",
+       "ALG-QUAD-ROOT-ONEONLY"
+      ],
+      [
+       "The left side comes to 1 when x = 1",
+       "ALG-QUAD-ROOT-NOTZERO"
+      ],
+      [
+       "The coefficient of x² becomes 1",
+       "ALG-QUAD-ROOT-COEFFROOT"
+      ],
+      [
+       "1 is a root (a solution) of the equation",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Is -2 a root of 2x² + x - 6 = 0?",
+     "hint": "(-2)² = 4, so 2x² = 8. Then add x, which is -2, and take away 6.",
+     "check": "2*(-2)**2 + (-2) - 6 == 0 and (2*(-2))**2 == 16 and -8 - 2 - 6 == -16",
+     "opts": [
+      [
+       "No: -8 - 2 - 6 = -16",
+       "ALG-QUAD-ROOT-SIGNSUB"
+      ],
+      [
+       "Yes: 8 - 2 - 6 = 0",
+       null
+      ],
+      [
+       "No: 16 - 2 - 6 = 8",
+       "ALG-QUAD-ROOT-SQUARE"
+      ],
+      [
+       "No, because a root cannot be negative",
+       "ALG-QUAD-ROOT-KIND"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which statement about 2x² - 5x + 3 = 0 is true?",
+     "hint": "Put 1, then 3/2, then 3 in place of x and see which of them give 0.",
+     "check": "2*1 - 5*1 + 3 == 0 and 2*(3/2)**2 - 5*(3/2) + 3 == 0 and 2*9 - 5*3 + 3 != 0",
+     "opts": [
+      [
+       "1 is a root, but 3/2 is not",
+       "ALG-QUAD-ROOT-KIND"
+      ],
+      [
+       "3 is a root, because the last term is 3",
+       "ALG-QUAD-ROOT-COEFFROOT"
+      ],
+      [
+       "1 and 3/2 are both roots",
+       null
+      ],
+      [
+       "3/2 is a root, so 1 cannot be one",
+       "ALG-QUAD-ROOT-ONEONLY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For which value of k is x = 3 a root of x² - kx + 6 = 0?",
+     "hint": "Put x = 3: 9 - 3k + 6 must be 0.",
+     "check": "3*3 - 5*3 + 6 == 0 and 3*3 - (-5)*3 + 6 != 0 and 3*3 - 4*3 + 6 != 0 and 2*3 - 4*3 + 6 == 0 and 3*3 - 3*3 + 6 != 0",
+     "opts": [
+      [
+       "k = 5",
+       null
+      ],
+      [
+       "k = -5",
+       "ALG-QUAD-ROOT-SIGNSUB"
+      ],
+      [
+       "k = 4",
+       "ALG-QUAD-ROOT-SQUARE"
+      ],
+      [
+       "k = 3",
+       "ALG-QUAD-ROOT-COEFFROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "x = 1 is a root of ax² + bx + c = 0. What must be true of a, b and c?",
+     "hint": "Put x = 1 in ax² + bx + c. What does each term become?",
+     "check": "2 - 3 + 1 == 0 and 2 - 5 + 3 == 0 and 2 + 45 - 47 == 0 and all((a*1*1 + b*1 + c == 0) == (a + b + c == 0) for a in range(1, 5) for b in range(-6, 7) for c in range(-6, 7))",
+     "opts": [
+      [
+       "c = 1",
+       "ALG-QUAD-ROOT-COEFFROOT"
+      ],
+      [
+       "a - b + c = 0",
+       "ALG-QUAD-ROOT-SIGNSUB"
+      ],
+      [
+       "a + b + c = 1",
+       "ALG-QUAD-ROOT-NOTZERO"
+      ],
+      [
+       "a + b + c = 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "One root of 2x² + kx - 6 = 0 is -2. Find k. Is 3/2 also a root of the equation?",
+     "hint": "Put x = -2: 8 - 2k - 6 = 0. Then put x = 3/2 in the equation you get.",
+     "check": "2*(-2)**2 + 1*(-2) - 6 == 0 and 2*(3/2)**2 + 1*(3/2) - 6 == 0 and 2*(3/2)**2 - (3/2) - 6 != 0 and (2*(-2))**2 + 5*(-2) - 6 == 0",
+     "opts": [
+      [
+       "k = 1, and 3/2 is not a root because it is a fraction",
+       "ALG-QUAD-ROOT-KIND"
+      ],
+      [
+       "k = -1, and 3/2 is not a root",
+       "ALG-QUAD-ROOT-SIGNSUB"
+      ],
+      [
+       "k = 1, and 3/2 is also a root",
+       null
+      ],
+      [
+       "k = 5, and 3/2 is not a root",
+       "ALG-QUAD-ROOT-SQUARE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A student puts x = -1 in x² - 5x - 6 and writes: '(-1)² = -1 and -5 × (-1) = 5, so I get -1 + 5 - 6 = -2. So -1 is not a root of x² - 5x - 6 = 0.' Judge.",
+     "hint": "What is (-1) × (-1)?",
+     "check": "(-1)**2 - 5*(-1) - 6 == 0 and (-1)*(-1) == 1 and -5*(-1) == 5",
+     "opts": [
+      [
+       "He is right: -2 is not 0, so -1 is not a root",
+       "ALG-QUAD-ROOT-SIGNSUB"
+      ],
+      [
+       "He is wrong: (-1)² = 1, so he should get 1 + 5 - 6 = 0, and -1 is a root",
+       null
+      ],
+      [
+       "He is wrong about -5 × (-1): it is -5. He should get -1 - 5 - 6 = -12, so -1 is still not a root",
+       "ALG-QUAD-ROOT-SIGNSUB"
+      ],
+      [
+       "He is right, because a negative number cannot be a root",
+       "ALG-QUAD-ROOT-KIND"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A student says: 'x = 3 is a root of x² - 5x + 6 = 0, so x = 2 cannot also be a root.' Judge.",
+     "hint": "Put x = 2 in x² - 5x + 6 and see.",
+     "check": "3*3 - 5*3 + 6 == 0 and 2*2 - 5*2 + 6 == 0",
+     "opts": [
+      [
+       "He is right: an equation has only one root",
+       "ALG-QUAD-ROOT-ONEONLY"
+      ],
+      [
+       "He is wrong: 2 is a root and 3 is not, because 3 gives 6 - 15 + 6",
+       "ALG-QUAD-ROOT-SQUARE"
+      ],
+      [
+       "He is right: 2 gives 4 + 10 + 6 = 20",
+       "ALG-QUAD-ROOT-SIGNSUB"
+      ],
+      [
+       "He is wrong: 2 gives 4 - 10 + 6 = 0, so both are roots",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.3b",
+   "name": "Splitting the middle term: two numbers p and q with p + q = b and pq = ac",
+   "seq": 7,
+   "mistakes": [
+    {
+     "code": "ALG-QUAD-SPLIT-PQC",
+     "short": "CON",
+     "text": "Looks for pq = c and forgets to multiply by a (this works only when a = 1)"
+    },
+    {
+     "code": "ALG-QUAD-SPLIT-SUMPROD",
+     "short": "CON",
+     "text": "Mixes up the two conditions: wants the sum to be ac and the product to be b, or multiplies the wrong coefficients"
+    },
+    {
+     "code": "ALG-QUAD-SPLIT-SIGN",
+     "short": "SE",
+     "text": "Finds numbers of the right size with the wrong signs"
+    },
+    {
+     "code": "ALG-QUAD-SPLIT-PAIR",
+     "short": "CE",
+     "text": "Picks a pair with the right product but the wrong sum, or the right sum but the wrong product"
+    },
+    {
+     "code": "ALG-QUAD-SPLIT-GROUP",
+     "short": "STEP",
+     "text": "Slip when the common factor is taken out of each pair of terms: -3x + 3 written as -3(x + 1), or two different brackets left"
+    },
+    {
+     "code": "ALG-QUAD-SPLIT-PQDIRECT",
+     "short": "CON",
+     "text": "Uses p and q themselves as the numbers in the brackets, as in (x + p)(x + q), though a is not 1"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "To factorise ax² + bx + c by splitting the middle term, which two numbers p and q do we look for?",
+     "hint": "They add up to the coefficient of x. Their product uses both a and c.",
+     "opts": [
+      [
+       "p + q = b and pq = c",
+       "ALG-QUAD-SPLIT-PQC"
+      ],
+      [
+       "p + q = ac and pq = b",
+       "ALG-QUAD-SPLIT-SUMPROD"
+      ],
+      [
+       "p + q = b and pq = ac",
+       null
+      ],
+      [
+       "p + q = a and pq = bc",
+       "ALG-QUAD-SPLIT-SUMPROD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For 2x² - 5x + 3 the book looks for p and q with p + q = -5. What must pq be?",
+     "hint": "pq = a × c. Here a = 2 and c = 3.",
+     "check": "2*3 == 6 and (-2) + (-3) == -5 and (-2)*(-3) == 6",
+     "opts": [
+      [
+       "3",
+       "ALG-QUAD-SPLIT-PQC"
+      ],
+      [
+       "6",
+       null
+      ],
+      [
+       "-6",
+       "ALG-QUAD-SPLIT-SIGN"
+      ],
+      [
+       "-10",
+       "ALG-QUAD-SPLIT-SUMPROD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For 2x² - 5x + 3 we need p + q = -5 and pq = 6. Which pair does the book choose?",
+     "hint": "Both numbers must be negative: the product is positive and the sum is negative.",
+     "check": "-2 + -3 == -5 and (-2)*(-3) == 6 and 2 + 3 != -5 and -1 + -6 != -5 and 1*(-6) != 6",
+     "opts": [
+      [
+       "-2 and -3",
+       null
+      ],
+      [
+       "2 and 3",
+       "ALG-QUAD-SPLIT-SIGN"
+      ],
+      [
+       "-1 and -6",
+       "ALG-QUAD-SPLIT-PAIR"
+      ],
+      [
+       "1 and -6",
+       "ALG-QUAD-SPLIT-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "To factorise 2x² - 5x + 3, how is the middle term -5x split so that the terms can be grouped?",
+     "hint": "Use the pair -2 and -3: their sum is -5 and their product is 6.",
+     "check": "all(-2*x - 3*x == -5*x for x in range(-6, 7)) and (-2)*(-3) == 2*3 and (-6)*1 != 2*3 and all(2*x*x - 2*x - 3*x + 3 == (2*x - 3)*(x - 1) for x in range(-6, 7))",
+     "opts": [
+      [
+       "2x + 3x",
+       "ALG-QUAD-SPLIT-SIGN"
+      ],
+      [
+       "-x - 6x",
+       "ALG-QUAD-SPLIT-PAIR"
+      ],
+      [
+       "-6x + x",
+       "ALG-QUAD-SPLIT-PAIR"
+      ],
+      [
+       "-2x - 3x",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The book writes 2x² - 5x + 3 as 2x² - 2x - 3x + 3. What does it get when it takes the common factor out of each pair of terms?",
+     "hint": "From 2x² - 2x take out 2x. From -3x + 3 take out -3. The two brackets must be the same.",
+     "check": "all(2*x*x - 2*x - 3*x + 3 == 2*x*(x - 1) - 3*(x - 1) for x in range(-6, 7)) and any(2*x*x - 2*x - 3*x + 3 != 2*x*(x - 1) - 3*(x + 1) for x in range(-6, 7))",
+     "opts": [
+      [
+       "2x(x - 1) - 3(x + 1)",
+       "ALG-QUAD-SPLIT-GROUP"
+      ],
+      [
+       "2x(x - 1) - 3(x - 1)",
+       null
+      ],
+      [
+       "2x(x - 2) - 3(x - 3)",
+       "ALG-QUAD-SPLIT-GROUP"
+      ],
+      [
+       "x(2x - 2 - 3) + 3",
+       "ALG-QUAD-SPLIT-GROUP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "For 6x² - x - 2 we need p + q = -1 and pq = 6 × (-2) = -12. Which pair fits?",
+     "hint": "The product is negative, so the two numbers have different signs. The sum is -1, so the bigger one is negative.",
+     "check": "3 + (-4) == -1 and 3*(-4) == 6*(-2) and -3 + 4 != -1 and 1*(-2) != -12 and 2 + (-6) != -1 and all(6*x*x + 3*x - 4*x - 2 == (3*x - 2)*(2*x + 1) for x in range(-6, 7))",
+     "opts": [
+      [
+       "-3 and 4",
+       "ALG-QUAD-SPLIT-SIGN"
+      ],
+      [
+       "1 and -2",
+       "ALG-QUAD-SPLIT-PQC"
+      ],
+      [
+       "3 and -4",
+       null
+      ],
+      [
+       "2 and -6",
+       "ALG-QUAD-SPLIT-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "To factorise 2x² + 45x - 47, how does the book split 45x?",
+     "hint": "p + q = 45 and pq = 2 × (-47) = -94.",
+     "check": "-2 + 47 == 45 and (-2)*47 == 2*(-47) and 2 - 47 != 45 and -1 + 47 != 45 and 1*44 != -94 and all(2*x*x - 2*x + 47*x - 47 == (x - 1)*(2*x + 47) for x in range(-6, 7))",
+     "opts": [
+      [
+       "-2x + 47x",
+       null
+      ],
+      [
+       "2x - 47x",
+       "ALG-QUAD-SPLIT-SIGN"
+      ],
+      [
+       "-x + 47x",
+       "ALG-QUAD-SPLIT-PQC"
+      ],
+      [
+       "x + 44x",
+       "ALG-QUAD-SPLIT-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What are the factors of 3x² - 5x + 2?",
+     "hint": "p + q = -5 and pq = 3 × 2 = 6, so split -5x as -3x - 2x and group.",
+     "check": "all((3*x - 2)*(x - 1) == 3*x*x - 5*x + 2 for x in range(-6, 7)) and all((3*x - 1)*(x - 2) == 3*x*x - 7*x + 2 for x in range(-6, 7)) and all((x - 2)*(x - 3) == x*x - 5*x + 6 for x in range(-6, 7)) and all((3*x + 2)*(x + 1) == 3*x*x + 5*x + 2 for x in range(-6, 7))",
+     "opts": [
+      [
+       "(3x + 2)(x + 1)",
+       "ALG-QUAD-SPLIT-SIGN"
+      ],
+      [
+       "(3x - 1)(x - 2)",
+       "ALG-QUAD-SPLIT-PAIR"
+      ],
+      [
+       "(x - 2)(x - 3)",
+       "ALG-QUAD-SPLIT-PQDIRECT"
+      ],
+      [
+       "(3x - 2)(x - 1)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For x² + 5x - 6 we need p + q = 5 and pq = -6. Which pair fits, and why will 2 and 3 not do?",
+     "hint": "2 + 3 = 5, but what is 2 × 3?",
+     "check": "6 + (-1) == 5 and 6*(-1) == -6 and 2*3 != -6 and -6 + 1 != 5 and 3 + (-2) != 5 and all((x + 6)*(x - 1) == x*x + 5*x - 6 for x in range(-6, 7))",
+     "opts": [
+      [
+       "2 and 3 will do, because 2 + 3 = 5",
+       "ALG-QUAD-SPLIT-PAIR"
+      ],
+      [
+       "6 and -1; the product of 2 and 3 is 6, not -6",
+       null
+      ],
+      [
+       "-6 and 1; the product of 2 and 3 is 6, not -6",
+       "ALG-QUAD-SPLIT-SIGN"
+      ],
+      [
+       "3 and -2, because 3 × (-2) = -6",
+       "ALG-QUAD-SPLIT-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "100x² - 20x + 1 is to be factorised by splitting the middle term. Which pair p, q is used, and what are the factors?",
+     "hint": "p + q = -20 and pq = 100 × 1 = 100. The two numbers can be equal.",
+     "check": "all((10*x - 1)**2 == 100*x*x - 20*x + 1 for x in range(-6, 7)) and -10 + -10 == -20 and (-10)*(-10) == 100*1 and all((x - 10)**2 == x*x - 20*x + 100 for x in range(-6, 7))",
+     "opts": [
+      [
+       "-10 and -10; the factors are (10x - 1)(10x - 1)",
+       null
+      ],
+      [
+       "It cannot be done: no two numbers have the sum -20 and the product 1",
+       "ALG-QUAD-SPLIT-PQC"
+      ],
+      [
+       "10 and 10; the factors are (10x + 1)(10x + 1)",
+       "ALG-QUAD-SPLIT-SIGN"
+      ],
+      [
+       "-10 and -10; the factors are (x - 10)(x - 10)",
+       "ALG-QUAD-SPLIT-PQDIRECT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A student factorises 2x² + bx + 3 by splitting bx as -6x - x, and the grouping works. What is b, and what are the factors?",
+     "hint": "b is the sum of -6 and -1. Then group: 2x² - 6x and -x + 3.",
+     "check": "-6 + -1 == -7 and (-6)*(-1) == 2*3 and all(2*x*x - 6*x - x + 3 == (2*x - 1)*(x - 3) for x in range(-6, 7)) and any(2*x*x - 7*x + 3 != (2*x + 1)*(x - 3) for x in range(-6, 7))",
+     "opts": [
+      [
+       "b = 6, and the factors are (2x - 6)(x - 1)",
+       "ALG-QUAD-SPLIT-SUMPROD"
+      ],
+      [
+       "b = -7, and the factors are (x - 6)(x - 1)",
+       "ALG-QUAD-SPLIT-PQDIRECT"
+      ],
+      [
+       "b = -7, and the factors are (2x + 1)(x - 3)",
+       "ALG-QUAD-SPLIT-GROUP"
+      ],
+      [
+       "b = -7, and the factors are (2x - 1)(x - 3)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "To factorise 2x² + x - 6 a student says: 'I need two numbers with the sum 1 and the product -6. They are 3 and -2. So 2x² + x - 6 = (x + 3)(x - 2).' Judge her work.",
+     "hint": "Multiply (x + 3)(x - 2) out. Do you get 2x²? What should the product pq be when a = 2?",
+     "check": "all((2*x - 3)*(x + 2) == 2*x*x + x - 6 for x in range(-6, 7)) and 4 + (-3) == 1 and 4*(-3) == 2*(-6) and any((x + 3)*(x - 2) != 2*x*x + x - 6 for x in range(-6, 7))",
+     "opts": [
+      [
+       "She is right: 3 + (-2) = 1 and 3 × (-2) = -6, so the factors are (x + 3)(x - 2)",
+       "ALG-QUAD-SPLIT-PQC"
+      ],
+      [
+       "She is wrong: the product must be -12, so the factors are (2x - 3)(x + 2)",
+       null
+      ],
+      [
+       "She is wrong only in the signs: the factors are (x - 3)(x + 2)",
+       "ALG-QUAD-SPLIT-SIGN"
+      ],
+      [
+       "She is wrong: the sum must be -6 and the product must be 1",
+       "ALG-QUAD-SPLIT-SUMPROD"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.3c",
+   "name": "Solving by factorisation: each factor equal to zero",
+   "seq": 8,
+   "mistakes": [
+    {
+     "code": "ALG-QUAD-FACT-SIGNROOT",
+     "short": "SE",
+     "text": "Reads the root with the wrong sign: takes -5 from the factor (x - 5)"
+    },
+    {
+     "code": "ALG-QUAD-FACT-COEFROOT",
+     "short": "STEP",
+     "text": "Does not divide by the coefficient of x, or turns the fraction over: from 2x - 3 = 0 takes x = 3 or x = 2/3"
+    },
+    {
+     "code": "ALG-QUAD-FACT-ONEROOT",
+     "short": "STEP",
+     "text": "Stops after one factor and gives one root only"
+    },
+    {
+     "code": "ALG-QUAD-FACT-FACTOR",
+     "short": "CE",
+     "text": "Factorises wrongly: the factors used multiply out to a different polynomial"
+    },
+    {
+     "code": "ALG-QUAD-FACT-BOTHZERO",
+     "short": "CON",
+     "text": "Misunderstands why each factor is put equal to 0: thinks both factors must be 0 together, that x must be 0, or that the factors are equal"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "From (2x - 3)(x - 1) = 0 the book writes '2x - 3 = 0 or x - 1 = 0'. Why can it do this?",
+     "hint": "When is a product of two numbers equal to 0?",
+     "opts": [
+      [
+       "Because both factors must be 0 for the same value of x",
+       "ALG-QUAD-FACT-BOTHZERO"
+      ],
+      [
+       "Because x itself must be 0",
+       "ALG-QUAD-FACT-BOTHZERO"
+      ],
+      [
+       "Because a product is 0 only when at least one of its factors is 0",
+       null
+      ],
+      [
+       "Because the two factors are always equal to each other",
+       "ALG-QUAD-FACT-BOTHZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What are the roots of (2x - 3)(x - 1) = 0?",
+     "hint": "2x - 3 = 0 gives 2x = 3. x - 1 = 0 gives x = 1.",
+     "check": "(2*(3/2) - 3)*((3/2) - 1) == 0 and (2*1 - 3)*(1 - 1) == 0 and (2*3 - 3)*(3 - 1) != 0 and (2*(-1) - 3)*(-1 - 1) != 0",
+     "opts": [
+      [
+       "3/2 and 1",
+       null
+      ],
+      [
+       "-3/2 and -1",
+       "ALG-QUAD-FACT-SIGNROOT"
+      ],
+      [
+       "3 and 1",
+       "ALG-QUAD-FACT-COEFROOT"
+      ],
+      [
+       "2/3 and 1",
+       "ALG-QUAD-FACT-COEFROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the roots of x² - 5x + 6 = 0 by factorisation.",
+     "hint": "Two numbers with the sum -5 and the product 6 are -2 and -3, so the factors are (x - 2)(x - 3).",
+     "check": "all((x - 2)*(x - 3) == x*x - 5*x + 6 for x in range(-6, 7)) and 2*2 - 5*2 + 6 == 0 and 3*3 - 5*3 + 6 == 0 and 36 - 30 + 6 != 0",
+     "opts": [
+      [
+       "-2 and -3",
+       "ALG-QUAD-FACT-SIGNROOT"
+      ],
+      [
+       "6 and -1",
+       "ALG-QUAD-FACT-FACTOR"
+      ],
+      [
+       "2 only",
+       "ALG-QUAD-FACT-ONEROOT"
+      ],
+      [
+       "2 and 3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the roots of x² - 3x - 10 = 0 by factorisation.",
+     "hint": "Two numbers with the sum -3 and the product -10 are -5 and 2, so the factors are (x - 5)(x + 2).",
+     "check": "all((x - 5)*(x + 2) == x*x - 3*x - 10 for x in range(-6, 7)) and 25 - 15 - 10 == 0 and 4 + 6 - 10 == 0 and all((x - 5)*(x - 2) == x*x - 7*x + 10 for x in range(-6, 7))",
+     "opts": [
+      [
+       "-5 and 2",
+       "ALG-QUAD-FACT-SIGNROOT"
+      ],
+      [
+       "5 and -2",
+       null
+      ],
+      [
+       "5 and 2",
+       "ALG-QUAD-FACT-FACTOR"
+      ],
+      [
+       "5 only",
+       "ALG-QUAD-FACT-ONEROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the roots of x² + 5x - 6 = 0 by factorisation.",
+     "hint": "Two numbers with the sum 5 and the product -6 are 6 and -1, so the factors are (x + 6)(x - 1).",
+     "check": "all((x + 6)*(x - 1) == x*x + 5*x - 6 for x in range(-6, 7)) and 36 - 30 - 6 == 0 and 1 + 5 - 6 == 0 and 4 + 10 - 6 != 0 and 4 - 10 - 6 != 0",
+     "opts": [
+      [
+       "6 and -1",
+       "ALG-QUAD-FACT-SIGNROOT"
+      ],
+      [
+       "-2 and -3",
+       "ALG-QUAD-FACT-FACTOR"
+      ],
+      [
+       "-6 and 1",
+       null
+      ],
+      [
+       "2 and 3",
+       "ALG-QUAD-FACT-FACTOR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the roots of 2x² + x - 6 = 0 by factorisation.",
+     "hint": "pq = 2 × (-6) = -12 and p + q = 1: use 4 and -3. 2x² + 4x - 3x - 6 = (2x - 3)(x + 2).",
+     "check": "all((2*x - 3)*(x + 2) == 2*x*x + x - 6 for x in range(-6, 7)) and 2*(3/2)**2 + (3/2) - 6 == 0 and 2*4 - 2 - 6 == 0 and 2*9 + 3 - 6 != 0",
+     "opts": [
+      [
+       "3 and -2",
+       "ALG-QUAD-FACT-COEFROOT"
+      ],
+      [
+       "-3/2 and 2",
+       "ALG-QUAD-FACT-SIGNROOT"
+      ],
+      [
+       "2 and -3",
+       "ALG-QUAD-FACT-FACTOR"
+      ],
+      [
+       "3/2 and -2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the roots of 3x² - 5x + 2 = 0 by factorisation.",
+     "hint": "3x² - 3x - 2x + 2 = 3x(x - 1) - 2(x - 1) = (3x - 2)(x - 1).",
+     "check": "all((3*x - 2)*(x - 1) == 3*x*x - 5*x + 2 for x in range(-6, 7)) and 3*(2/3) - 2 == 0 and 3 - 5 + 2 == 0 and 3*4 - 10 + 2 != 0",
+     "opts": [
+      [
+       "2/3 and 1",
+       null
+      ],
+      [
+       "2 and 1",
+       "ALG-QUAD-FACT-COEFROOT"
+      ],
+      [
+       "-2/3 and -1",
+       "ALG-QUAD-FACT-SIGNROOT"
+      ],
+      [
+       "3/2 and 1",
+       "ALG-QUAD-FACT-COEFROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the roots of 100x² - 20x + 1 = 0 by factorisation.",
+     "hint": "100x² - 10x - 10x + 1 = 10x(10x - 1) - 1(10x - 1) = (10x - 1)(10x - 1). Both factors give the same value.",
+     "check": "all((10*x - 1)**2 == 100*x*x - 20*x + 1 for x in range(-6, 7)) and 10*(1/10) - 1 == 0 and all((10*x - 1)*(10*x + 1) == 100*x*x - 1 for x in range(-6, 7))",
+     "opts": [
+      [
+       "10, taken twice",
+       "ALG-QUAD-FACT-COEFROOT"
+      ],
+      [
+       "-1/10, taken twice",
+       "ALG-QUAD-FACT-SIGNROOT"
+      ],
+      [
+       "1/10, taken twice",
+       null
+      ],
+      [
+       "1/10 and -1/10",
+       "ALG-QUAD-FACT-FACTOR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The roots of a quadratic equation are 6 and -1. Which of these can be the equation?",
+     "hint": "A root makes one of the factors 0. Which factor is 0 when x = 6? Which is 0 when x = -1?",
+     "check": "(6 - 6)*(6 + 1) == 0 and (-1 - 6)*(-1 + 1) == 0 and (6 + 6)*(6 - 1) != 0 and (-1 - 6)*(-1 - 1) != 0 and (6*6 - 1)*(6 + 1) != 0",
+     "opts": [
+      [
+       "(x + 6)(x - 1) = 0",
+       "ALG-QUAD-FACT-SIGNROOT"
+      ],
+      [
+       "(x - 6)(x + 1) = 0",
+       null
+      ],
+      [
+       "(x - 6)(x - 1) = 0",
+       "ALG-QUAD-FACT-SIGNROOT"
+      ],
+      [
+       "(6x - 1)(x + 1) = 0",
+       "ALG-QUAD-FACT-COEFROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Which root do 2x² - 5x + 3 = 0 and 3x² - 5x + 2 = 0 have in common?",
+     "hint": "Factorise both: (2x - 3)(x - 1) and (3x - 2)(x - 1).",
+     "check": "2 - 5 + 3 == 0 and 3 - 5 + 2 == 0 and 3*(3/2)**2 - 5*(3/2) + 2 != 0 and 2 + 5 + 3 != 0 and all((2*x - 3)*(x - 1) == 2*x*x - 5*x + 3 and (3*x - 2)*(x - 1) == 3*x*x - 5*x + 2 for x in range(-6, 7))",
+     "opts": [
+      [
+       "3/2",
+       "ALG-QUAD-FACT-COEFROOT"
+      ],
+      [
+       "Both roots: the two equations are made of the same numbers 2, 3 and 5",
+       "ALG-QUAD-FACT-FACTOR"
+      ],
+      [
+       "-1",
+       "ALG-QUAD-FACT-SIGNROOT"
+      ],
+      [
+       "1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A student solves (2x - 3)(x + 2) = 0 and writes: 'x + 2 = 0 gives x = -2. 2x - 3 = 0 gives x = 3.' Judge.",
+     "hint": "Solve 2x - 3 = 0 step by step: 2x = 3, so x = ?",
+     "check": "(2*(3/2) - 3) == 0 and (2*3 - 3)*(3 + 2) != 0 and (2*(-2) - 3)*(-2 + 2) == 0",
+     "opts": [
+      [
+       "Both roots are right",
+       "ALG-QUAD-FACT-COEFROOT"
+      ],
+      [
+       "Both are wrong: the roots are 2 and -3/2",
+       "ALG-QUAD-FACT-SIGNROOT"
+      ],
+      [
+       "-2 is right. The second root is wrong: 2x = 3 gives x = 3/2",
+       null
+      ],
+      [
+       "-2 is right, and it is the only root: once one factor is 0, the other is not needed",
+       "ALG-QUAD-FACT-ONEROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The quadratic equation x² + bx + c = 0 has the roots 5 and -2. What are b and c?",
+     "hint": "Work backwards: the factors are (x - 5)(x + 2). Multiply them out.",
+     "check": "all((x - 5)*(x + 2) == x*x - 3*x - 10 for x in range(-6, 7)) and 25 - 15 - 10 == 0 and 4 + 6 - 10 == 0 and 25 + 15 - 10 != 0 and 25 + 25 - 2 != 0",
+     "opts": [
+      [
+       "b = -3 and c = -10",
+       null
+      ],
+      [
+       "b = 3 and c = -10",
+       "ALG-QUAD-FACT-SIGNROOT"
+      ],
+      [
+       "b = -7 and c = 10",
+       "ALG-QUAD-FACT-SIGNROOT"
+      ],
+      [
+       "b = 5 and c = -2",
+       "ALG-QUAD-FACT-FACTOR"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.3d",
+   "name": "Equations to be put in standard form before factorising",
+   "seq": 9,
+   "mistakes": [
+    {
+     "code": "ALG-QUAD-REARR-ZEROPROD",
+     "short": "CON",
+     "text": "Uses 'each factor = 0' when the right side is not 0: puts each factor equal to the number on the right, or ignores that number"
+    },
+    {
+     "code": "ALG-QUAD-REARR-CLEAR",
+     "short": "STEP",
+     "text": "Multiplies only some of the terms when a fraction is cleared"
+    },
+    {
+     "code": "ALG-QUAD-REARR-SIGN",
+     "short": "SE",
+     "text": "Sign slip when terms are taken to one side, when going back from y to x, or in reading a root"
+    },
+    {
+     "code": "ALG-QUAD-REARR-EXPAND",
+     "short": "CE",
+     "text": "Slip in multiplying out: (x - 4)² taken as x² - 16, or x(x + 4) not multiplied fully"
+    },
+    {
+     "code": "ALG-QUAD-REARR-BACK",
+     "short": "STEP",
+     "text": "Solves for a new letter (y = x - 4) and gives its values as the roots, without going back to x"
+    },
+    {
+     "code": "ALG-QUAD-REARR-DIVX",
+     "short": "CON",
+     "text": "Divides both sides by x and loses the root x = 0"
+    },
+    {
+     "code": "ALG-QUAD-REARR-COEF",
+     "short": "STEP",
+     "text": "Does not divide by the coefficient of x, or turns a fraction over"
+    },
+    {
+     "code": "ALG-QUAD-REARR-COND",
+     "short": "CON",
+     "text": "Misreads the condition 'x is not 0': takes it to rule out negative values"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Before it can be factorised, x(x + 4) = 12 is written in standard form. Which equation is it?",
+     "hint": "Multiply out the left side, then take 12 to the left.",
+     "check": "all((x*(x + 4) == 12) == (x*x + 4*x - 12 == 0) for x in range(-12, 13))",
+     "opts": [
+      [
+       "x² + 4x + 12 = 0",
+       "ALG-QUAD-REARR-SIGN"
+      ],
+      [
+       "x² + 4x - 12 = 0",
+       null
+      ],
+      [
+       "x² - 8 = 0",
+       "ALG-QUAD-REARR-EXPAND"
+      ],
+      [
+       "2x - 8 = 0",
+       "ALG-QUAD-REARR-EXPAND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What are the roots of x(x + 4) = 12?",
+     "hint": "In standard form it is x² + 4x - 12 = 0, which is (x + 6)(x - 2) = 0.",
+     "check": "-6*(-6 + 4) == 12 and 2*(2 + 4) == 12 and 12*(12 + 4) != 12 and 8*12 != 12 and 6*10 != 12 and 0*4 != 12",
+     "opts": [
+      [
+       "12 and 8",
+       "ALG-QUAD-REARR-ZEROPROD"
+      ],
+      [
+       "6 and -2",
+       "ALG-QUAD-REARR-SIGN"
+      ],
+      [
+       "0 and -4",
+       "ALG-QUAD-REARR-ZEROPROD"
+      ],
+      [
+       "-6 and 2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "For x(x + 4) = 12 a student writes 'x = 12 or x + 4 = 12'. Judge this step.",
+     "hint": "'One of the factors is 0' is true only when the product is 0.",
+     "opts": [
+      [
+       "It is correct: the roots are 12 and 8",
+       "ALG-QUAD-REARR-ZEROPROD"
+      ],
+      [
+       "It is not correct: this step can be used only when the product is 0",
+       null
+      ],
+      [
+       "It is correct, but only the root x = 8 is kept",
+       "ALG-QUAD-REARR-ZEROPROD"
+      ],
+      [
+       "It is not correct: the 12 is halved first, x = 6 or x + 4 = 6",
+       "ALG-QUAD-REARR-ZEROPROD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The book solves x - 1/(3x) = 1/6, where x is not 0. Every term is multiplied by 6x and the terms are taken to one side. Which equation comes?",
+     "hint": "x × 6x = 6x², 1/(3x) × 6x = 2, and 1/6 × 6x = x.",
+     "check": "isclose(2/3 - 1/(3*(2/3)), 1/6) and isclose(-1/2 - 1/(3*(-1/2)), 1/6) and all((3*x - 2)*(2*x + 1) == 6*x*x - x - 2 for x in range(-6, 7)) and 3*(2/3) - 2 == 0 and 2*(-1/2) + 1 == 0",
+     "opts": [
+      [
+       "6x² - x - 2 = 0",
+       null
+      ],
+      [
+       "6x² - 3 = 0",
+       "ALG-QUAD-REARR-CLEAR"
+      ],
+      [
+       "6x² + x - 2 = 0",
+       "ALG-QUAD-REARR-SIGN"
+      ],
+      [
+       "6x² - x + 2 = 0",
+       "ALG-QUAD-REARR-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The book factorises 6x² - x - 2 = 0 as (3x - 2)(2x + 1) = 0. What are the roots?",
+     "hint": "3x - 2 = 0 gives 3x = 2. 2x + 1 = 0 gives 2x = -1.",
+     "check": "3*(2/3) - 2 == 0 and 2*(-1/2) + 1 == 0 and 2*(1/2) + 1 != 0 and (3*2 - 2)*(2*2 + 1) != 0 and all((3*x - 2)*(2*x + 1) == 6*x*x - x - 2 for x in range(-6, 7))",
+     "opts": [
+      [
+       "2/3 and 1/2",
+       "ALG-QUAD-REARR-SIGN"
+      ],
+      [
+       "2 and -1",
+       "ALG-QUAD-REARR-COEF"
+      ],
+      [
+       "2/3 and -1/2",
+       null
+      ],
+      [
+       "3/2 and -2",
+       "ALG-QUAD-REARR-COEF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "To solve 3(x - 4)² - 5(x - 4) = 12, put y = x - 4. Then 3y² - 5y - 12 = 0, which is (3y + 4)(y - 3) = 0, so y = 3 or y = -4/3. What are the roots of the given equation?",
+     "hint": "The question is about x. Since y = x - 4, x = y + 4.",
+     "check": "3*(7 - 4)**2 - 5*(7 - 4) == 12 and isclose(3*(8/3 - 4)**2 - 5*(8/3 - 4), 12) and all((3*y + 4)*(y - 3) == 3*y*y - 5*y - 12 for y in range(-6, 7)) and 3 + 4 == 7 and isclose(-4/3 + 4, 8/3)",
+     "opts": [
+      [
+       "3 and -4/3",
+       "ALG-QUAD-REARR-BACK"
+      ],
+      [
+       "-1 and -16/3",
+       "ALG-QUAD-REARR-SIGN"
+      ],
+      [
+       "7 and 8/3",
+       null
+      ],
+      [
+       "7 and 16/3",
+       "ALG-QUAD-REARR-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "3(x - 4)² - 5(x - 4) = 12 is multiplied out and written in standard form. Which equation is it?",
+     "hint": "(x - 4)² = x² - 8x + 16. And -5 × (-4) = +20.",
+     "check": "all(3*(x - 4)**2 - 5*(x - 4) - 12 == 3*x*x - 29*x + 56 for x in range(-10, 11)) and all((3*x - 8)*(x - 7) == 3*x*x - 29*x + 56 for x in range(-10, 11)) and 48 + 20 - 12 == 56",
+     "opts": [
+      [
+       "3x² - 29x + 56 = 0",
+       null
+      ],
+      [
+       "3x² - 5x - 40 = 0",
+       "ALG-QUAD-REARR-EXPAND"
+      ],
+      [
+       "3x² - 29x + 80 = 0",
+       "ALG-QUAD-REARR-SIGN"
+      ],
+      [
+       "3x² - 29x + 16 = 0",
+       "ALG-QUAD-REARR-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "To solve 7x = 2x² a student divides both sides by x and gets 7 = 2x, so x = 7/2. What has gone wrong?",
+     "hint": "Write 2x² - 7x = 0 and take x out as a common factor.",
+     "check": "7*0 == 2*0**2 and 7*(7/2) == 2*(7/2)**2 and all(2*x*x - 7*x == x*(2*x - 7) for x in range(-6, 7)) and 7*(-7/2) != 2*(-7/2)**2",
+     "opts": [
+      [
+       "Nothing has gone wrong: 7/2 is the only root",
+       "ALG-QUAD-REARR-DIVX"
+      ],
+      [
+       "He should get x = 2/7",
+       "ALG-QUAD-REARR-COEF"
+      ],
+      [
+       "The roots are 7/2 and -7/2",
+       "ALG-QUAD-REARR-SIGN"
+      ],
+      [
+       "He has lost a root: the roots are 0 and 7/2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What are the roots of x + 6/x = 5, where x is not 0?",
+     "hint": "Multiply every term by x: x² + 6 = 5x. Then write it in standard form and factorise.",
+     "check": "2 + 6/2 == 5 and 3 + 6/3 == 5 and -2 + 6/(-2) != 5 and 6 + 6/6 != 5 and all((x - 2)*(x - 3) == x*x - 5*x + 6 for x in range(-6, 7))",
+     "opts": [
+      [
+       "-2 and -3",
+       "ALG-QUAD-REARR-SIGN"
+      ],
+      [
+       "2 and 3",
+       null
+      ],
+      [
+       "3/2 only",
+       "ALG-QUAD-REARR-CLEAR"
+      ],
+      [
+       "6 and -1",
+       "ALG-QUAD-REARR-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A student wants to know whether -1/2 is a root of x - 1/(3x) = 1/6 (x is not 0). She puts x = -1/2 in x - 1/(3x). What should she get, and what does it show?",
+     "hint": "3x = -3/2, so 1/(3x) = -2/3. Taking away -2/3 is the same as adding 2/3.",
+     "check": "isclose(-1/2 - 1/(3*(-1/2)), 1/6) and isclose(-1/2 - 2/3, -7/6) and isclose(-1/2 + 3/2, 1)",
+     "opts": [
+      [
+       "-7/6, so -1/2 is not a root",
+       "ALG-QUAD-REARR-SIGN"
+      ],
+      [
+       "1/6, so -1/2 is a root",
+       null
+      ],
+      [
+       "1, so -1/2 is not a root",
+       "ALG-QUAD-REARR-COEF"
+      ],
+      [
+       "It need not be worked out: 'x is not 0' means that a negative value is not allowed",
+       "ALG-QUAD-REARR-COND"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "To solve (x + 1)(x - 2) = 4 a student writes 'x + 1 = 4 or x - 2 = 4, so x = 3 or x = 6'. He checks x = 3: 4 × 1 = 4, which is correct. Judge his work.",
+     "hint": "Check x = 6 as well. Then solve properly: x² - x - 2 = 4, so x² - x - 6 = 0.",
+     "check": "(3 + 1)*(3 - 2) == 4 and (6 + 1)*(6 - 2) != 4 and (-2 + 1)*(-2 - 2) == 4 and (-3 + 1)*(-3 - 2) != 4 and all(((x + 1)*(x - 2) == 4) == (x*x - x - 6 == 0) for x in range(-10, 11))",
+     "opts": [
+      [
+       "His work is right: 3 and 6 are the roots",
+       "ALG-QUAD-REARR-ZEROPROD"
+      ],
+      [
+       "His method is right, but only x = 3 should be kept",
+       "ALG-QUAD-REARR-ZEROPROD"
+      ],
+      [
+       "His method is wrong, and the roots are -3 and 2",
+       "ALG-QUAD-REARR-SIGN"
+      ],
+      [
+       "His method is wrong, and the roots are 3 and -2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Two students solve 3(x - 4)² - 5(x - 4) = 12. Asha multiplies out and gets 3x² - 29x + 56 = 0, which is (3x - 8)(x - 7) = 0. Bina puts y = x - 4, solves 3y² - 5y - 12 = 0 and says: 'The roots of the given equation are 3 and -4/3.' Judge.",
+     "hint": "Asha's roots are 8/3 and 7. Bina's values are values of y. What is x when y = 3?",
+     "check": "3*49 - 29*7 + 56 == 0 and isclose(3*(8/3)**2 - 29*(8/3) + 56, 0, abs_tol=1e-9) and 3*9 - 5*3 - 12 == 0 and all((3*x - 8)*(x - 7) == 3*x*x - 29*x + 56 for x in range(-10, 11))",
+     "opts": [
+      [
+       "Both are right: the two methods give different roots",
+       "ALG-QUAD-REARR-BACK"
+      ],
+      [
+       "Asha is right. Bina's method is right but not finished: x = y + 4 gives 7 and 8/3, the same roots as Asha's",
+       null
+      ],
+      [
+       "Bina is right. Asha is wrong: multiplying out gives 3x² - 5x - 40 = 0",
+       "ALG-QUAD-REARR-EXPAND"
+      ],
+      [
+       "Asha is right. Bina should go back with x = y - 4, which gives -1 and -16/3",
+       "ALG-QUAD-REARR-SIGN"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.3e",
+   "name": "A root that does not fit the story is left out",
+   "seq": 10,
+   "mistakes": [
+    {
+     "code": "ALG-QUAD-FIT-KEEPBOTH",
+     "short": "CON",
+     "text": "Keeps both roots as answers though one of them cannot be: a negative length, or a value the story rules out"
+    },
+    {
+     "code": "ALG-QUAD-FIT-NOANS",
+     "short": "CON",
+     "text": "Thinks that one root that does not fit means the problem has no answer at all"
+    },
+    {
+     "code": "ALG-QUAD-FIT-WRONGDROP",
+     "short": "CON",
+     "text": "Leaves out or keeps a root for the wrong reason (it is a fraction, the smaller one, the first one found, 'negative roots always go') without testing it in the story"
+    },
+    {
+     "code": "ALG-QUAD-FIT-SIGNFLIP",
+     "short": "SE",
+     "text": "Drops the minus sign of the root that does not fit and uses it as the answer"
+    },
+    {
+     "code": "ALG-QUAD-FIT-NOTASKED",
+     "short": "STEP",
+     "text": "Gives the value of x, or the two roots, when the story asks for something else"
+    },
+    {
+     "code": "ALG-QUAD-FIT-CALC",
+     "short": "CE",
+     "text": "Slip in getting the root from a factor or in the arithmetic: a wrong root, a product of two negatives taken as negative, or thinking a true root does not satisfy the equation"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "For the Kho-Kho court the book gets 2x² + 45x - 47 = 0, where x metres is the width of the space, and finds x = 1 or x = -47/2. Why does it take x = 1?",
+     "hint": "What does x stand for? Can that be negative?",
+     "opts": [
+      [
+       "Because 1 is a whole number and -47/2 is a fraction",
+       "ALG-QUAD-FIT-WRONGDROP"
+      ],
+      [
+       "Because -47/2 does not satisfy the equation",
+       "ALG-QUAD-FIT-CALC"
+      ],
+      [
+       "Because x is a width, and a width cannot be negative",
+       null
+      ],
+      [
+       "Because the root found first is always the answer",
+       "ALG-QUAD-FIT-WRONGDROP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The book writes 2x² + 45x - 47 = 0 as (x - 1)(2x + 47) = 0. One root is 1. What is the other root?",
+     "hint": "2x + 47 = 0 gives 2x = -47.",
+     "check": "2*(-47/2) + 47 == 0 and all((x - 1)*(2*x + 47) == 2*x*x + 45*x - 47 for x in range(-6, 7)) and 2*(47/2) + 47 != 0 and 2*(-47) + 47 != 0",
+     "opts": [
+      [
+       "-47/2",
+       null
+      ],
+      [
+       "47/2",
+       "ALG-QUAD-FIT-SIGNFLIP"
+      ],
+      [
+       "-47",
+       "ALG-QUAD-FIT-CALC"
+      ],
+      [
+       "-2/47",
+       "ALG-QUAD-FIT-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The equation of a story has the roots 1 and -47/2, where x is a width in metres. A student answers: 'The width is 1 m or -47/2 m.' What is wrong with this?",
+     "hint": "Both values satisfy the equation. Do both make sense as a width?",
+     "opts": [
+      [
+       "Nothing: a quadratic equation has two roots, so the story has two answers",
+       "ALG-QUAD-FIT-KEEPBOTH"
+      ],
+      [
+       "The answer should be 47/2 m, because a width is positive",
+       "ALG-QUAD-FIT-SIGNFLIP"
+      ],
+      [
+       "There is no answer at all, because one root is negative",
+       "ALG-QUAD-FIT-NOANS"
+      ],
+      [
+       "A width cannot be negative, so the only answer is 1 m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The hypotenuse of a right triangle is 25 cm and the other two sides are x cm and (x + 5) cm. This gives x² + 5x - 300 = 0, which is (x + 20)(x - 15) = 0. How long is the smaller of these two sides?",
+     "hint": "The roots are -20 and 15. x is the length of a side.",
+     "check": "15*15 + 5*15 - 300 == 0 and (-20)**2 + 5*(-20) - 300 == 0 and 15**2 + 20**2 == 25**2 and all((x + 20)*(x - 15) == x*x + 5*x - 300 for x in range(-6, 7))",
+     "opts": [
+      [
+       "15 cm or -20 cm",
+       "ALG-QUAD-FIT-KEEPBOTH"
+      ],
+      [
+       "15 cm",
+       null
+      ],
+      [
+       "20 cm",
+       "ALG-QUAD-FIT-SIGNFLIP"
+      ],
+      [
+       "No length fits: there is no such triangle",
+       "ALG-QUAD-FIT-NOANS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The product of two consecutive positive integers is 306. With the smaller one as x this gives x² + x - 306 = 0, which is (x + 18)(x - 17) = 0. Which are the two integers?",
+     "hint": "The roots are 17 and -18. The story says 'positive', and the second integer is x + 1.",
+     "check": "17*18 == 306 and 17*17 + 17 - 306 == 0 and (-18)**2 + (-18) - 306 == 0 and 18*19 != 306 and all((x + 18)*(x - 17) == x*x + x - 306 for x in range(-6, 7))",
+     "opts": [
+      [
+       "17 and 18, or -18 and -17",
+       "ALG-QUAD-FIT-KEEPBOTH"
+      ],
+      [
+       "17 and -18",
+       "ALG-QUAD-FIT-NOTASKED"
+      ],
+      [
+       "18 and 19",
+       "ALG-QUAD-FIT-CALC"
+      ],
+      [
+       "17 and 18",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Rani cuts a square of side 9 cm from each corner of a square sheet of side x cm and folds up the sides to make a box of 144 cm³. This gives x² - 36x + 308 = 0, which is (x - 22)(x - 14) = 0. What is the side of the sheet?",
+     "hint": "Both roots are positive. The side of the base of the box is x - 18. Test each root in that.",
+     "check": "22*22 - 36*22 + 308 == 0 and 14*14 - 36*14 + 308 == 0 and 22 - 18 > 0 and 14 - 18 < 0 and 9*(22 - 18)**2 == 144",
+     "opts": [
+      [
+       "14 cm or 22 cm, because both roots are positive and both are more than 9",
+       "ALG-QUAD-FIT-KEEPBOTH"
+      ],
+      [
+       "14 cm, because the smaller root is taken and 14 - 9 is positive",
+       "ALG-QUAD-FIT-WRONGDROP"
+      ],
+      [
+       "22 cm, because 14 - 18 is negative and a side of the base cannot be negative",
+       null
+      ],
+      [
+       "Neither: the equation has two positive roots, so the story has no answer",
+       "ALG-QUAD-FIT-NOANS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Sridhar and Rajendar together have 45 marbles. Both lose 5 each, and the product of the numbers they now have is 124. With x as the number Sridhar had, x² - 45x + 324 = 0, which is (x - 36)(x - 9) = 0. Which statement is right?",
+     "hint": "Test both roots in the story. If Sridhar had 9, how many did Rajendar have?",
+     "check": "(36 - 5)*(9 - 5) == 124 and (9 - 5)*(36 - 5) == 124 and 36 + 9 == 45 and all((x - 36)*(x - 9) == x*x - 45*x + 324 for x in range(0, 46))",
+     "opts": [
+      [
+       "Both roots fit: Sridhar had 36 and Rajendar 9, or Sridhar had 9 and Rajendar 36",
+       null
+      ],
+      [
+       "Only 36 fits, because the bigger root is always taken",
+       "ALG-QUAD-FIT-WRONGDROP"
+      ],
+      [
+       "Only 9 fits, because the smaller root is always taken",
+       "ALG-QUAD-FIT-WRONGDROP"
+      ],
+      [
+       "Neither fits, because a story must have one answer",
+       "ALG-QUAD-FIT-NOANS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Rohan's mother is 26 years older than him. After 3 years the product of their ages (in years) will be 360. With Rohan's present age as x this gives x² + 32x - 273 = 0, which is (x + 39)(x - 7) = 0. What is Rohan's present age?",
+     "hint": "The roots are 7 and -39. An age cannot be negative. Which age is asked?",
+     "check": "7*7 + 32*7 - 273 == 0 and (-39)**2 + 32*(-39) - 273 == 0 and (7 + 3)*(7 + 29) == 360 and 7 + 26 == 33 and all((x + 39)*(x - 7) == x*x + 32*x - 273 for x in range(-6, 7))",
+     "opts": [
+      [
+       "39 years",
+       "ALG-QUAD-FIT-SIGNFLIP"
+      ],
+      [
+       "7 years or -39 years",
+       "ALG-QUAD-FIT-KEEPBOTH"
+      ],
+      [
+       "33 years",
+       "ALG-QUAD-FIT-NOTASKED"
+      ],
+      [
+       "7 years",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The area of a rectangular plot is 528 m², and its length is one metre more than twice its breadth. With the breadth as x metres this gives 2x² + x - 528 = 0, which is (2x + 33)(x - 16) = 0. What is the LENGTH of the plot?",
+     "hint": "The breadth is the root that fits. The length is 2x + 1.",
+     "check": "all((2*x + 33)*(x - 16) == 2*x*x + x - 528 for x in range(-20, 21)) and 2*16 + 1 == 33 and 16*33 == 528 and 2*(-33/2) + 33 == 0",
+     "opts": [
+      [
+       "16 m",
+       "ALG-QUAD-FIT-NOTASKED"
+      ],
+      [
+       "33 m",
+       null
+      ],
+      [
+       "33/2 m",
+       "ALG-QUAD-FIT-SIGNFLIP"
+      ],
+      [
+       "16 m or -33/2 m",
+       "ALG-QUAD-FIT-KEEPBOTH"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A lawn of 20 m by 12 m has a path x metres wide all round it. The lawn and the path together cover 384 m². This gives x² + 16x - 36 = 0, which is (x + 18)(x - 2) = 0. What are the length and the breadth of the lawn together with its path?",
+     "hint": "Take the root that can be a width. The length with the path is 20 + 2x and the breadth with the path is 12 + 2x.",
+     "check": "2*2 + 16*2 - 36 == 0 and (-18)**2 + 16*(-18) - 36 == 0 and (20 + 2*2)*(12 + 2*2) == 384 and 20 + 2*18 == 56 and 12 + 2*18 == 48 and all((x + 18)*(x - 2) == x*x + 16*x - 36 for x in range(-6, 7))",
+     "opts": [
+      [
+       "2 m by 18 m",
+       "ALG-QUAD-FIT-NOTASKED"
+      ],
+      [
+       "56 m by 48 m",
+       "ALG-QUAD-FIT-SIGNFLIP"
+      ],
+      [
+       "There is no such path, because one root is negative",
+       "ALG-QUAD-FIT-NOANS"
+      ],
+      [
+       "24 m by 16 m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A student says: 'A root is left out only when it is negative. Every positive root is an answer to the story.' Test her rule on Rani's box: the sheet has the side x cm, a square of side 9 cm is cut from each corner, and x² - 36x + 308 = 0 has the roots 14 and 22.",
+     "hint": "With x = 14, what is the side of the base, x - 18?",
+     "check": "14 - 18 < 0 and 22 - 18 == 4 and 9*4*4 == 144 and 14*14 - 36*14 + 308 == 0 and 22*22 - 36*22 + 308 == 0",
+     "opts": [
+      [
+       "Her rule is right: 14 and 22 are both positive, so both are answers",
+       "ALG-QUAD-FIT-KEEPBOTH"
+      ],
+      [
+       "Her rule is wrong: the bigger root is the one left out, so only 14 cm fits",
+       "ALG-QUAD-FIT-WRONGDROP"
+      ],
+      [
+       "Her rule is wrong: 14 is positive, but 14 - 18 is negative, so only 22 cm fits",
+       null
+      ],
+      [
+       "Her rule is right, and this box has no answer because 14 - 18 is negative",
+       "ALG-QUAD-FIT-NOANS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The product of two consecutive integers is 306. This time the story does NOT say 'positive'. With the smaller integer as x, the roots of x² + x - 306 = 0 are 17 and -18. Which pairs of integers answer the story?",
+     "hint": "Test both roots: the next integer after -18 is -17. What is (-18) × (-17)?",
+     "check": "(-18)*(-17) == 306 and 17*18 == 306 and (-18)**2 + (-18) - 306 == 0 and 17*17 + 17 - 306 == 0 and 17*(-18) != 306",
+     "opts": [
+      [
+       "Only 17 and 18, because a negative root is always left out",
+       "ALG-QUAD-FIT-WRONGDROP"
+      ],
+      [
+       "17 and 18, and also -18 and -17",
+       null
+      ],
+      [
+       "17 and -18",
+       "ALG-QUAD-FIT-NOTASKED"
+      ],
+      [
+       "Only 17 and 18, because (-18) × (-17) = -306",
+       "ALG-QUAD-FIT-CALC"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
