@@ -1,0 +1,1026 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 8,
+ "chapter_name": "Similar Triangles",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 8.6 Pythagoras theorem and section 8.7 Different forms of theoretical statements (pp. 221-227): Example 12 (medians: 4(BL² + CM²) = 5BC², p. 221), Example 14 (10, 24 and 26 m, p. 223), Example 15 (pc = ab and 1/p² = 1/a² + 1/b², pp. 223-224); Exercise 8.4 items 10 to 14 (p. 225); section 8.7 (negation, converse, proof by contradiction, pp. 225-226); Optional Exercise item 6 (p. 227). The online copy prints no answers for Exercise 8.4 or the Optional Exercise (the answers used are worked out here). The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "G - Pythagoras with algebra, areas of similar figures on the sides of a right triangle, and statements (negation, converse, proof by contradiction)",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "8.6e",
+   "name": "Pythagoras with algebra: sides in x (Example 14), cp = ab and 1/p² = 1/a² + 1/b² (Example 15), medians and points dividing sides (Example 12; Exercise 8.4 items 10 and 11; Optional Exercise item 6)",
+   "seq": 25,
+   "mistakes": [
+    {
+     "code": "GEO-SIM-PALG-SIDE",
+     "short": "SE",
+     "text": "Takes the wrong side as the hypotenuse, or treats a triangle as right-angled at the wrong vertex"
+    },
+    {
+     "code": "GEO-SIM-PALG-SQ",
+     "short": "CE",
+     "text": "Squares a bracket term by term ((2x + 6)² as 4x² + 36), or adds lengths where squares are needed"
+    },
+    {
+     "code": "GEO-SIM-PALG-WORDS",
+     "short": "SE",
+     "text": "Misreads the words: 'less than' as 'more than', or 'twice' as 'two more'"
+    },
+    {
+     "code": "GEO-SIM-PALG-NEG",
+     "short": "CON",
+     "text": "Keeps a negative or zero root as a length"
+    },
+    {
+     "code": "GEO-SIM-PALG-AREA",
+     "short": "CON",
+     "text": "Writes the area of the triangle wrongly: pairs the perpendicular with a side that is not its base, or loses the halves (pa = bc, pc = 2ab)"
+    },
+    {
+     "code": "GEO-SIM-PALG-RECIP",
+     "short": "CE",
+     "text": "Drops the squares in 1/p² = 1/a² + 1/b² and uses 1/p = 1/a + 1/b"
+    },
+    {
+     "code": "GEO-SIM-PALG-PART",
+     "short": "STEP",
+     "text": "Uses the whole side instead of the part cut off by the mid-point or point of trisection, or the wrong part (one third where two thirds is meant)"
+    },
+    {
+     "code": "GEO-SIM-PALG-FACTOR",
+     "short": "CE",
+     "text": "Drops or swaps a number when clearing fractions: forgets to divide by 4, 8 or 9, or swaps 3 and 5, or 7 and 9"
+    },
+    {
+     "code": "GEO-SIM-PALG-ASKED",
+     "short": "STEP",
+     "text": "Stops at an in-between value (x alone, a square, the hypotenuse) instead of the length or sum asked"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 14: the hypotenuse of a right triangle is 6 m more than twice the shortest side, and the third side is 2 m less than the hypotenuse. If the shortest side is x m, which equation is right?",
+     "hint": "Hypotenuse = 2x + 6, third side = (2x + 6) - 2. The hypotenuse goes alone on one side.",
+     "check": "26**2 == 10**2 + 24**2 and 2*10 + 6 != 10 + (2*10 + 4)",
+     "opts": [
+      [
+       "(2x + 6)² = x² + (2x + 4)²",
+       null
+      ],
+      [
+       "x² = (2x + 6)² + (2x + 4)²",
+       "GEO-SIM-PALG-SIDE"
+      ],
+      [
+       "2x + 6 = x + (2x + 4)",
+       "GEO-SIM-PALG-SQ"
+      ],
+      [
+       "(2x + 6)² = x² + (2x + 8)²",
+       "GEO-SIM-PALG-WORDS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In Example 14, the equation (2x + 6)² = x² + (2x + 4)² is expanded and simplified. Which equation do you get?",
+     "hint": "(2x + 6)² = 4x² + 24x + 36 and (2x + 4)² = 4x² + 16x + 16.",
+     "check": "all((2*x + 6)**2 - x**2 - (2*x + 4)**2 == -(x**2 - 8*x - 20) for x in range(-5, 15)) and all(36 - x**2 - 16 == -(x**2 - 20) for x in range(-5, 15)) and all((2*x + 6)**2 - x**2 - (2*x + 8)**2 == -(x**2 + 8*x + 28) for x in range(-5, 15))",
+     "opts": [
+      [
+       "x² - 20 = 0",
+       "GEO-SIM-PALG-SQ"
+      ],
+      [
+       "x² + 8x + 28 = 0",
+       "GEO-SIM-PALG-WORDS"
+      ],
+      [
+       "x² - 8x - 20 = 0",
+       null
+      ],
+      [
+       "x - 2 = 0",
+       "GEO-SIM-PALG-SQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In ΔABC, right-angled at C, BC = a, CA = b and AB = c. p is the length of the perpendicular from C to AB. Which is true (Example 15)?",
+     "hint": "Find the area of ΔABC in two ways: with base AB and with the two legs.",
+     "opts": [
+      [
+       "pa = bc",
+       "GEO-SIM-PALG-AREA"
+      ],
+      [
+       "pc = ab",
+       null
+      ],
+      [
+       "pc = 2ab",
+       "GEO-SIM-PALG-AREA"
+      ],
+      [
+       "1/p = 1/a + 1/b",
+       "GEO-SIM-PALG-RECIP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The two shorter sides of a right triangle are 6 cm and 8 cm. Find the length of the perpendicular from the right angle to the hypotenuse.",
+     "hint": "The hypotenuse is 10 cm. Then p x 10 = 6 x 8.",
+     "check": "isclose(6*8/sqrt(6**2 + 8**2), 4.8) and isclose(1/(1/6 + 1/8), 24/7) and isclose(2*6*8/10, 9.6) and sqrt(6**2 + 8**2) == 10",
+     "opts": [
+      [
+       "24/7 cm",
+       "GEO-SIM-PALG-RECIP"
+      ],
+      [
+       "9.6 cm",
+       "GEO-SIM-PALG-AREA"
+      ],
+      [
+       "10 cm",
+       "GEO-SIM-PALG-ASKED"
+      ],
+      [
+       "4.8 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Example 12: ΔABC is right-angled at A, and L is the mid-point of AC, so BL is a median. Which is true in ΔABL?",
+     "hint": "ΔABL is right-angled at A, and AL = AC/2, so AL² = AC²/4.",
+     "opts": [
+      [
+       "BL² = AB² + AC²",
+       "GEO-SIM-PALG-PART"
+      ],
+      [
+       "4BL² = 4AB² + AC²",
+       null
+      ],
+      [
+       "4BL² = AB² + 4AC²",
+       "GEO-SIM-PALG-PART"
+      ],
+      [
+       "BL = AB + AC/2",
+       "GEO-SIM-PALG-SQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "ΔABC is right-angled at A, with AB = 6 cm and AC = 8 cm. BL and CM are its medians. Find BL² + CM².",
+     "hint": "BL² = AB² + (AC/2)² and CM² = AC² + (AB/2)². Check with 4(BL² + CM²) = 5BC².",
+     "check": "6**2 + (8/2)**2 == 52 and 8**2 + (6/2)**2 == 73 and 52 + 73 == 125 and 4*125 == 5*(6**2 + 8**2) and 2*(6**2 + 8**2) == 200 and 4*100/5 == 80 and 6**2 + 8**2 == 100",
+     "opts": [
+      [
+       "125 cm²",
+       null
+      ],
+      [
+       "200 cm²",
+       "GEO-SIM-PALG-PART"
+      ],
+      [
+       "80 cm²",
+       "GEO-SIM-PALG-FACTOR"
+      ],
+      [
+       "100 cm²",
+       "GEO-SIM-PALG-FACTOR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "ABC is an equilateral triangle with side 6 cm. D is on BC with BD = 2 cm (one third of BC). Find AD (Exercise 8.4 item 10).",
+     "hint": "Draw the altitude from A. It meets BC at its mid-point, 3 cm from B, so D is 1 cm from its foot.",
+     "check": "6**2 - 3**2 == 27 and isclose(sqrt(27 + 1**2), 2*sqrt(7)) and 9*28 == 7*6**2 and isclose(sqrt(6**2 + 2**2), 2*sqrt(10)) and isclose(sqrt(27), 3*sqrt(3)) and isclose(sqrt(9*6**2/7), 18*sqrt(7)/7)",
+     "opts": [
+      [
+       "18√7/7 cm",
+       "GEO-SIM-PALG-FACTOR"
+      ],
+      [
+       "3√3 cm",
+       "GEO-SIM-PALG-PART"
+      ],
+      [
+       "2√10 cm",
+       "GEO-SIM-PALG-SIDE"
+      ],
+      [
+       "2√7 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In ΔABC, right-angled at C, the perpendicular from C to AB is 12 cm and BC = 20 cm. Find CA.",
+     "hint": "Use 1/p² = 1/a² + 1/b² (Example 15): 1/b² = 1/144 - 1/400.",
+     "check": "isclose(1/12**2, 1/20**2 + 1/15**2) and 15*20 == 12*25 and sqrt(20**2 - 12**2) == 16 and isclose(1/(1/12 - 1/20), 30)",
+     "opts": [
+      [
+       "16 cm",
+       "GEO-SIM-PALG-SIDE"
+      ],
+      [
+       "225 cm",
+       "GEO-SIM-PALG-ASKED"
+      ],
+      [
+       "15 cm",
+       null
+      ],
+      [
+       "30 cm",
+       "GEO-SIM-PALG-RECIP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "ΔABC is right-angled at B. D and E trisect BC, with D nearer to B, so 8AE² = 3AC² + 5AD² (Exercise 8.4 item 11). If AC² = 97 and AD² = 25, find AE².",
+     "hint": "Put the numbers into 8AE² = 3AC² + 5AD², then divide by 8.",
+     "check": "4**2 + 9**2 == 97 and 4**2 + 3**2 == 25 and 4**2 + 6**2 == 52 and 8*52 == 3*97 + 5*25 and (5*97 + 3*25)/8 == 70 and isclose(sqrt(52), 2*sqrt(13))",
+     "opts": [
+      [
+       "416",
+       "GEO-SIM-PALG-FACTOR"
+      ],
+      [
+       "70",
+       "GEO-SIM-PALG-FACTOR"
+      ],
+      [
+       "52",
+       null
+      ],
+      [
+       "2√13",
+       "GEO-SIM-PALG-ASKED"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "ΔABC is right-angled at C, with AC = 6 cm and BC = 9 cm. P is on CA with CP = 2/3 of CA, and Q is on CB with CQ = 2/3 of CB. Find AQ² + BP² (Optional Exercise item 6).",
+     "hint": "CP = 4 cm and CQ = 6 cm. AQ² = AC² + CQ² and BP² = BC² + CP². Check with 9(AQ² + BP²) = 13AB².",
+     "check": "6**2 + 6**2 == 72 and 9**2 + 4**2 == 97 and 72 + 97 == 169 and 9*169 == 13*(6**2 + 9**2) and 6**2 + 3**2 + 9**2 + 2**2 == 130 and 6**2 + 9**2 == 117 and 6**2 + 6**2 + 9**2 + 2**2 == 157",
+     "opts": [
+      [
+       "169 cm²",
+       null
+      ],
+      [
+       "130 cm²",
+       "GEO-SIM-PALG-PART"
+      ],
+      [
+       "117 cm²",
+       "GEO-SIM-PALG-FACTOR"
+      ],
+      [
+       "157 cm²",
+       "GEO-SIM-PALG-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Example 14 again: the hypotenuse is 6 m more than twice the shortest side x, and the third side is 2 m less than the hypotenuse. Asha solves x² - 8x - 20 = 0, gets x = 10 or x = -2, and writes: 'There are two possible triangles.' Which judgement is correct?",
+     "hint": "A length cannot be negative. Put x = -2 into the three sides and see what you get.",
+     "check": "10**2 - 8*10 - 20 == 0 and (-2)**2 - 8*(-2) - 20 == 0 and 2*(-2) + 4 == 0 and 26**2 == 10**2 + 24**2 and 26**2 != 10**2 + 28**2",
+     "opts": [
+      [
+       "Asha is right: both roots of the equation give a triangle.",
+       "GEO-SIM-PALG-NEG"
+      ],
+      [
+       "Asha is wrong: there is one triangle, and its sides are 10 m, 26 m and 28 m.",
+       "GEO-SIM-PALG-WORDS"
+      ],
+      [
+       "Asha is wrong: the answer is just 10 m.",
+       "GEO-SIM-PALG-ASKED"
+      ],
+      [
+       "Asha is wrong: x = -2 is not a length, so there is one triangle, with sides 10 m, 24 m and 26 m.",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "ABC is an equilateral triangle. D is on BC with BD = 1/3 of BC, and AD = √21 cm. Find the side of the triangle.",
+     "hint": "Exercise 8.4 item 10: 9AD² = 7AB². Work backwards from AD.",
+     "check": "isclose(sqrt(9*21/7), 3*sqrt(3)) and 9*21 == 7*27 and isclose(sqrt(7*21/9), 7*sqrt(3)/3) and isclose(sqrt(4*21/3), 2*sqrt(7))",
+     "opts": [
+      [
+       "27 cm",
+       "GEO-SIM-PALG-ASKED"
+      ],
+      [
+       "3√3 cm",
+       null
+      ],
+      [
+       "7√3/3 cm",
+       "GEO-SIM-PALG-FACTOR"
+      ],
+      [
+       "2√7 cm",
+       "GEO-SIM-PALG-PART"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.6f",
+   "name": "Areas of similar figures on the sides of a right triangle: equilateral triangles on the sides; on the side and the diagonal of a square; similar triangles on AB and AC (Exercise 8.4 items 12 to 14)",
+   "seq": 26,
+   "mistakes": [
+    {
+     "code": "GEO-SIM-ONSIDE-NOSQ",
+     "short": "CON",
+     "text": "Uses the ratio of the sides as the ratio of the areas (forgets to square), or squares or takes a square root where none is needed"
+    },
+    {
+     "code": "GEO-SIM-ONSIDE-REV",
+     "short": "SE",
+     "text": "Turns the relation the wrong way: ratio upside down, or the figure on the hypotenuse as the difference of the other two"
+    },
+    {
+     "code": "GEO-SIM-ONSIDE-DIAG",
+     "short": "CE",
+     "text": "Takes the diagonal of a square as 2 x side, or AC = 2AB in an isosceles right triangle, instead of √2 x side"
+    },
+    {
+     "code": "GEO-SIM-ONSIDE-PERIM",
+     "short": "CON",
+     "text": "Carries the area result over to sides or perimeters: takes the hypotenuse as the sum of the other two sides"
+    },
+    {
+     "code": "GEO-SIM-ONSIDE-NOTSIM",
+     "short": "CON",
+     "text": "Uses the rule for figures that are not similar, or thinks it holds only in a special case (isosceles right triangle, equilateral only)"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Equilateral triangles are drawn on the three sides of a right-angled triangle. Which is true (Exercise 8.4 item 13)?",
+     "hint": "Equilateral triangles are similar, so their areas are in the ratio of the squares of their sides.",
+     "opts": [
+      [
+       "The perimeter of the triangle on the hypotenuse equals the sum of the perimeters of the other two.",
+       "GEO-SIM-ONSIDE-PERIM"
+      ],
+      [
+       "The area of the triangle on the hypotenuse equals the sum of the areas of the triangles on the other two sides.",
+       null
+      ],
+      [
+       "The side of the triangle on the hypotenuse equals the sum of the sides of the other two.",
+       "GEO-SIM-ONSIDE-PERIM"
+      ],
+      [
+       "This is true only when the right triangle is isosceles.",
+       "GEO-SIM-ONSIDE-NOTSIM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why can Theorem 8.6 (areas of similar triangles) be used for equilateral triangles drawn on the sides of a right triangle?",
+     "hint": "Look at the angles of an equilateral triangle.",
+     "opts": [
+      [
+       "Because the right triangle is isosceles.",
+       "GEO-SIM-ONSIDE-NOTSIM"
+      ],
+      [
+       "Because the three equilateral triangles are congruent.",
+       "GEO-SIM-ONSIDE-NOTSIM"
+      ],
+      [
+       "Because any two triangles are similar.",
+       "GEO-SIM-ONSIDE-NOTSIM"
+      ],
+      [
+       "All equilateral triangles have angles 60°, 60°, 60°, so any two of them are similar.",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Equilateral triangles are drawn on the sides of a right triangle whose shorter sides are 3 cm and 4 cm. The triangles on these two sides have areas 9√3/4 cm² and 4√3 cm². Find the area of the triangle on the hypotenuse.",
+     "hint": "Exercise 8.4 item 13: add the two areas. 4√3 = 16√3/4.",
+     "check": "isclose(9*sqrt(3)/4 + 4*sqrt(3), 25*sqrt(3)/4) and isclose((25/9)*9*sqrt(3)/4, 25*sqrt(3)/4) and isclose(4*sqrt(3) - 9*sqrt(3)/4, 7*sqrt(3)/4) and isclose((49/9)*9*sqrt(3)/4, 49*sqrt(3)/4)",
+     "opts": [
+      [
+       "25√3/4 cm²",
+       null
+      ],
+      [
+       "49√3/4 cm²",
+       "GEO-SIM-ONSIDE-PERIM"
+      ],
+      [
+       "5√3/4 cm²",
+       "GEO-SIM-ONSIDE-NOSQ"
+      ],
+      [
+       "7√3/4 cm²",
+       "GEO-SIM-ONSIDE-REV"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The equilateral triangle drawn on a side of a square has area 9 cm². Find the area of the equilateral triangle drawn on its diagonal (Exercise 8.4 item 14).",
+     "hint": "Diagonal = √2 x side, so the ratio of areas is (√2)² : 1.",
+     "check": "isclose(9*sqrt(2)**2, 18) and isclose(9*sqrt(2), 12.727922061357855) and 9/2 == 4.5 and 9*2**2 == 36",
+     "opts": [
+      [
+       "9√2 cm²",
+       "GEO-SIM-ONSIDE-NOSQ"
+      ],
+      [
+       "4.5 cm²",
+       "GEO-SIM-ONSIDE-REV"
+      ],
+      [
+       "18 cm²",
+       null
+      ],
+      [
+       "36 cm²",
+       "GEO-SIM-ONSIDE-DIAG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Equilateral triangles are drawn on the sides of a right triangle. The ones on the two shorter sides have areas 12 cm² and 5 cm². Find the area of the one on the hypotenuse.",
+     "hint": "Areas are in the ratio of the squares of the sides, and the square of the hypotenuse is the sum of the other two squares. So just add the areas.",
+     "check": "12 + 5 == 17 and sqrt(12**2 + 5**2) == 13 and 12 - 5 == 7 and isclose(sqrt(17)**2, 17)",
+     "opts": [
+      [
+       "13 cm²",
+       "GEO-SIM-ONSIDE-NOSQ"
+      ],
+      [
+       "7 cm²",
+       "GEO-SIM-ONSIDE-REV"
+      ],
+      [
+       "√17 cm²",
+       "GEO-SIM-ONSIDE-NOSQ"
+      ],
+      [
+       "17 cm²",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "ABC is an isosceles triangle, right-angled at B, with AB = 5 cm. Similar triangles ABE and ACD are drawn on AB and AC, with AB and AC as corresponding sides. Find area(ΔABE) : area(ΔACD) (Exercise 8.4 item 12).",
+     "hint": "AC² = AB² + BC² = 2AB². Areas are in the ratio AB² : AC².",
+     "check": "isclose((5/(5*sqrt(2)))**2, 1/2) and isclose(5/(5*sqrt(2)), 1/sqrt(2)) and (5/10)**2 == 1/4 and 5**2 + 5**2 == 50",
+     "opts": [
+      [
+       "1 : 2",
+       null
+      ],
+      [
+       "2 : 1",
+       "GEO-SIM-ONSIDE-REV"
+      ],
+      [
+       "1 : √2",
+       "GEO-SIM-ONSIDE-NOSQ"
+      ],
+      [
+       "1 : 4",
+       "GEO-SIM-ONSIDE-DIAG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Equilateral triangles are drawn on the sides of a right triangle. The one on the hypotenuse has area 50 cm² and the one on one shorter side has area 14 cm². Find the area of the one on the other shorter side.",
+     "hint": "Area on the hypotenuse = sum of the other two areas. Work backwards.",
+     "check": "50 - 14 == 36 and 50 + 14 == 64 and sqrt(50**2 - 14**2) == 48 and sqrt(36) == 6",
+     "opts": [
+      [
+       "64 cm²",
+       "GEO-SIM-ONSIDE-REV"
+      ],
+      [
+       "6 cm²",
+       "GEO-SIM-ONSIDE-NOSQ"
+      ],
+      [
+       "36 cm²",
+       null
+      ],
+      [
+       "48 cm²",
+       "GEO-SIM-ONSIDE-NOSQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A right triangle has shorter sides 6 cm and 8 cm. Equilateral triangles are drawn on all three sides. Find area of the triangle on the hypotenuse : area of the triangle on the 6 cm side.",
+     "hint": "Find the hypotenuse first. Then square the ratio of the sides.",
+     "check": "sqrt(6**2 + 8**2) == 10 and 10**2 * 9 == 6**2 * 25 and 10*3 == 6*5 and (6 + 8)**2 * 9 == 6**2 * 49",
+     "opts": [
+      [
+       "5 : 3",
+       "GEO-SIM-ONSIDE-NOSQ"
+      ],
+      [
+       "25 : 9",
+       null
+      ],
+      [
+       "9 : 25",
+       "GEO-SIM-ONSIDE-REV"
+      ],
+      [
+       "49 : 9",
+       "GEO-SIM-ONSIDE-PERIM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "ΔPQR is right-angled at Q. Similar triangles PQX, QRY and PRZ are drawn on PQ, QR and PR, with PQ, QR and PR as corresponding sides. Which is true?",
+     "hint": "Each area is a fixed number times the square of its side, and PR² = PQ² + QR².",
+     "opts": [
+      [
+       "area(PQX) = area(QRY) + area(PRZ)",
+       "GEO-SIM-ONSIDE-REV"
+      ],
+      [
+       "It is true only if the three triangles are equilateral.",
+       "GEO-SIM-ONSIDE-NOTSIM"
+      ],
+      [
+       "PR = PQ + QR",
+       "GEO-SIM-ONSIDE-PERIM"
+      ],
+      [
+       "area(PRZ) = area(PQX) + area(QRY)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A right triangle has sides 3 cm, 4 cm and 5 cm. Rani draws on each side an isosceles triangle of height 4 cm (the three are not similar). She says: 'The area on the hypotenuse equals the sum of the other two areas.' Which judgement is correct?",
+     "hint": "Area = 1/2 x base x height for each. Theorem 8.6 needs similar triangles.",
+     "check": "0.5*3*4 == 6 and 0.5*4*4 == 8 and 0.5*5*4 == 10 and 6 + 8 != 10 and 6**2 + 8**2 == 10**2",
+     "opts": [
+      [
+       "Rani is right: Theorem 8.6 works for any triangles drawn on the sides.",
+       "GEO-SIM-ONSIDE-NOTSIM"
+      ],
+      [
+       "Rani is wrong: the areas are 6, 8 and 10 cm², and 6 + 8 is not 10; the rule needs similar triangles.",
+       null
+      ],
+      [
+       "Rani is right, because 6² + 8² = 10².",
+       "GEO-SIM-ONSIDE-NOSQ"
+      ],
+      [
+       "Rani is wrong: the area on the hypotenuse is 6 + 8 = 14 cm², not 10 cm².",
+       "GEO-SIM-ONSIDE-PERIM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "ABC is isosceles and right-angled at B. Equilateral triangles are drawn on AB, BC and AC. The one on AC has area 20 cm². Find the area of the one on AB.",
+     "hint": "AC² = 2AB², and the areas are in the ratio of the squares of the sides.",
+     "check": "isclose(20/(sqrt(2))**2, 10) and isclose(20/sqrt(2), 10*sqrt(2)) and 20/2**2 == 5 and 20*2 == 40",
+     "opts": [
+      [
+       "10√2 cm²",
+       "GEO-SIM-ONSIDE-NOSQ"
+      ],
+      [
+       "5 cm²",
+       "GEO-SIM-ONSIDE-DIAG"
+      ],
+      [
+       "10 cm²",
+       null
+      ],
+      [
+       "40 cm²",
+       "GEO-SIM-ONSIDE-REV"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A square has side 4 cm. Find the area of the equilateral triangle drawn on its diagonal.",
+     "hint": "The diagonal is 4√2 cm. The altitude of an equilateral triangle of side a is (√3/2)a (3a² = 4h²). Or find the triangle on the side first and use item 14.",
+     "check": "isclose(sqrt(3)/4*(4*sqrt(2))**2, 8*sqrt(3)) and isclose(0.5*4*sqrt(2)*(sqrt(3)/2)*4*sqrt(2), 8*sqrt(3)) and isclose(sqrt(3)/4*8**2, 16*sqrt(3)) and isclose(sqrt(3)/4*16*sqrt(2), 4*sqrt(6)) and isclose(sqrt(3)/4*16/2, 2*sqrt(3))",
+     "opts": [
+      [
+       "8√3 cm²",
+       null
+      ],
+      [
+       "16√3 cm²",
+       "GEO-SIM-ONSIDE-DIAG"
+      ],
+      [
+       "4√6 cm²",
+       "GEO-SIM-ONSIDE-NOSQ"
+      ],
+      [
+       "2√3 cm²",
+       "GEO-SIM-ONSIDE-REV"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.7a",
+   "name": "Statements: negation, converse of an implication, proof by contradiction (section 8.7)",
+   "seq": 27,
+   "mistakes": [
+    {
+     "code": "GEO-SIM-STMT-OPP",
+     "short": "CON",
+     "text": "Writes an opposite or a different statement instead of the negation (negation of 'equilateral' as 'scalene', of '>' as '<'), forgetting the cases in between"
+    },
+    {
+     "code": "GEO-SIM-STMT-TRUTH",
+     "short": "CON",
+     "text": "Thinks a statement and its negation can have the same truth value"
+    },
+    {
+     "code": "GEO-SIM-STMT-SWAP",
+     "short": "SE",
+     "text": "Forms the converse wrongly: puts 'not' into the parts instead of swapping them, keeps the order, or swaps only part"
+    },
+    {
+     "code": "GEO-SIM-STMT-CONVTRUE",
+     "short": "CON",
+     "text": "Thinks the converse of a true statement is always true (or always false)"
+    },
+    {
+     "code": "GEO-SIM-STMT-ASSUME",
+     "short": "STEP",
+     "text": "Starts a proof by contradiction from the wrong assumption: the statement itself, its converse, or one example"
+    },
+    {
+     "code": "GEO-SIM-STMT-STOP",
+     "short": "STEP",
+     "text": "Reaches the contradiction but draws the wrong conclusion (that the statement is false, or that the assumption is true)"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "p: 'ΔABC is equilateral.' What is the negation of p?",
+     "hint": "Section 8.7: put 'not' into the statement.",
+     "opts": [
+      [
+       "ΔABC is isosceles.",
+       "GEO-SIM-STMT-OPP"
+      ],
+      [
+       "ΔABC is scalene.",
+       "GEO-SIM-STMT-OPP"
+      ],
+      [
+       "ΔABC is not equilateral.",
+       null
+      ],
+      [
+       "ΔABC is a right triangle.",
+       "GEO-SIM-STMT-OPP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "s: '2 + 2 = 4', which is true. What can you say about its negation, '2 + 2 ≠ 4'?",
+     "hint": "When a statement is true, its negation is false, and when it is false, its negation is true.",
+     "opts": [
+      [
+       "It is false.",
+       null
+      ],
+      [
+       "It is also true.",
+       "GEO-SIM-STMT-TRUTH"
+      ],
+      [
+       "It can be true or false; we cannot say.",
+       "GEO-SIM-STMT-TRUTH"
+      ],
+      [
+       "It is the converse of s, so it is true.",
+       "GEO-SIM-STMT-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "p ⇒ q is an implication ('if p, then q'). What is its converse?",
+     "hint": "The converse swaps p and q.",
+     "opts": [
+      [
+       "p ⇒ q",
+       "GEO-SIM-STMT-SWAP"
+      ],
+      [
+       "not p ⇒ not q",
+       "GEO-SIM-STMT-SWAP"
+      ],
+      [
+       "p and q",
+       "GEO-SIM-STMT-SWAP"
+      ],
+      [
+       "q ⇒ p",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "p ⇒ q: 'In ΔABC, if AB = AC, then ∠C = ∠B.' What is its converse?",
+     "hint": "Swap the 'if' part and the 'then' part. Do not add 'not'.",
+     "opts": [
+      [
+       "In ΔABC, if AB ≠ AC, then ∠C ≠ ∠B.",
+       "GEO-SIM-STMT-SWAP"
+      ],
+      [
+       "In ΔABC, if ∠C = ∠B, then AB = AC.",
+       null
+      ],
+      [
+       "In ΔABC, if AB = AC, then ∠C ≠ ∠B.",
+       "GEO-SIM-STMT-SWAP"
+      ],
+      [
+       "In ΔABC, if ∠C = ∠B, then AB ≠ AC.",
+       "GEO-SIM-STMT-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In a proof by contradiction, what do we assume first?",
+     "hint": "Section 8.7: we start from the opposite of what we want to prove.",
+     "opts": [
+      [
+       "That the statement is true.",
+       "GEO-SIM-STMT-ASSUME"
+      ],
+      [
+       "That the converse of the statement is true.",
+       "GEO-SIM-STMT-ASSUME"
+      ],
+      [
+       "That the negation of the statement is true.",
+       null
+      ],
+      [
+       "Nothing; we check the statement with one example.",
+       "GEO-SIM-STMT-ASSUME"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In a proof by contradiction, the assumption leads to a contradiction. What do we conclude?",
+     "hint": "The assumption was the negation of the statement.",
+     "opts": [
+      [
+       "The statement is false.",
+       "GEO-SIM-STMT-STOP"
+      ],
+      [
+       "The negation is false, so the statement is true.",
+       null
+      ],
+      [
+       "The statement and its negation are both true.",
+       "GEO-SIM-STMT-TRUTH"
+      ],
+      [
+       "The converse of the statement is true.",
+       "GEO-SIM-STMT-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "p: 'The triangle with sides 3 cm, 4 cm and 5 cm is right-angled.' Which is the negation of p, and is it true or false?",
+     "hint": "Check p with Theorem 8.9 first. The negation has the opposite truth value.",
+     "check": "3**2 + 4**2 == 5**2",
+     "opts": [
+      [
+       "'The triangle with sides 3 cm, 4 cm and 5 cm is not right-angled'; false.",
+       null
+      ],
+      [
+       "'The triangle with sides 3 cm, 4 cm and 5 cm is not right-angled'; true.",
+       "GEO-SIM-STMT-TRUTH"
+      ],
+      [
+       "'The triangle with sides 3 cm, 4 cm and 5 cm is acute-angled'; false.",
+       "GEO-SIM-STMT-OPP"
+      ],
+      [
+       "'The triangle with sides 3 cm, 4 cm and 5 cm is obtuse-angled'; true.",
+       "GEO-SIM-STMT-OPP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Theorem 8.8 says: 'In a triangle, if one angle is a right angle, then the square of the side opposite it equals the sum of the squares of the other two sides.' Which statement is its converse?",
+     "hint": "Swap the 'if' part and the 'then' part.",
+     "opts": [
+      [
+       "In a triangle, if no angle is a right angle, then the square of no side equals the sum of the squares of the other two.",
+       "GEO-SIM-STMT-SWAP"
+      ],
+      [
+       "In a triangle, if one angle is a right angle, then the square of the side opposite it equals the sum of the squares of the other two sides.",
+       "GEO-SIM-STMT-SWAP"
+      ],
+      [
+       "In a triangle, if the square of one side is not the sum of the squares of the other two, then no angle is a right angle.",
+       "GEO-SIM-STMT-SWAP"
+      ],
+      [
+       "In a triangle, if the square of one side equals the sum of the squares of the other two, then the angle opposite that side is a right angle.",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "p ⇒ q: 'If x = 3, then x² = 9.' Which is its converse, and is the converse true?",
+     "hint": "Swap the two parts. Then try x = -3.",
+     "check": "(-3)**2 == 9 and 3**2 == 9 and -3 != 3",
+     "opts": [
+      [
+       "'If x² = 9, then x = 3'; true, because the statement is true.",
+       "GEO-SIM-STMT-CONVTRUE"
+      ],
+      [
+       "'If x ≠ 3, then x² ≠ 9'; true.",
+       "GEO-SIM-STMT-SWAP"
+      ],
+      [
+       "'If x² = 9, then x = 3'; not true, because x = -3 also gives x² = 9.",
+       null
+      ],
+      [
+       "'If x = 3, then x² = 9'; true.",
+       "GEO-SIM-STMT-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "p ⇒ q: 'If ΔABC is equilateral, then AB = AC.' This is true. Kiran says: 'So its converse is true too.' Which judgement is correct?",
+     "hint": "Write the converse, then look for a triangle with AB = AC that is not equilateral.",
+     "check": "5 == 5 and 5 != 6 and 5 + 5 > 6 and 5 + 6 > 5",
+     "opts": [
+      [
+       "Kiran is wrong: the converse is 'If AB = AC, then ΔABC is equilateral', and a triangle with sides 5 cm, 5 cm and 6 cm has AB = AC but is not equilateral.",
+       null
+      ],
+      [
+       "Kiran is right: the converse of a true statement is always true.",
+       "GEO-SIM-STMT-CONVTRUE"
+      ],
+      [
+       "Kiran is wrong: the converse is 'If ΔABC is not equilateral, then AB ≠ AC'.",
+       "GEO-SIM-STMT-SWAP"
+      ],
+      [
+       "Kiran is wrong: the converse of a true statement is always false.",
+       "GEO-SIM-STMT-CONVTRUE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "You want to prove by contradiction that a triangle with sides 4 cm, 5 cm and 7 cm is not right-angled. Which is a correct proof?",
+     "hint": "Start from the negation. If it were right-angled, the longest side would be the hypotenuse (Theorem 8.8).",
+     "check": "7**2 == 49 and 4**2 + 5**2 == 41 and 49 != 41",
+     "opts": [
+      [
+       "Assume it is not right-angled. Then 7² ≠ 4² + 5², so it is not right-angled.",
+       "GEO-SIM-STMT-ASSUME"
+      ],
+      [
+       "Assume it is right-angled. Then 7² = 4² + 5², that is 49 = 41, which is false. So the triangle is right-angled.",
+       "GEO-SIM-STMT-STOP"
+      ],
+      [
+       "Assume the converse: if a triangle is not right-angled, its sides are 4 cm, 5 cm and 7 cm. So it is not right-angled.",
+       "GEO-SIM-STMT-ASSUME"
+      ],
+      [
+       "Assume it is right-angled. Then 7² = 4² + 5², that is 49 = 41, which is false. So the assumption is wrong and the triangle is not right-angled.",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "p: 'In ΔPQR, PQ² + QR² > PR².' For PQ = 6 cm, QR = 8 cm and PR = 10 cm, which is the negation of p, and which of the two is true?",
+     "hint": "The negation adds 'not'. 'Not greater than' also allows 'equal to'. Then work out both sides.",
+     "check": "6**2 + 8**2 == 10**2 and not (6**2 + 8**2 > 10**2) and not (6**2 + 8**2 < 10**2)",
+     "opts": [
+      [
+       "Negation: 'PQ² + QR² < PR²'. Here it is true.",
+       "GEO-SIM-STMT-OPP"
+      ],
+      [
+       "Negation: 'PQ² + QR² is not greater than PR²'. Here 100 = 100, so the negation is true and p is false.",
+       null
+      ],
+      [
+       "Negation: 'PQ² + QR² is not greater than PR²'. Here p and its negation are both false.",
+       "GEO-SIM-STMT-TRUTH"
+      ],
+      [
+       "Negation: 'PQ² + QR² < PR²'. Here p and its negation are both false.",
+       "GEO-SIM-STMT-OPP"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -57,7 +57,7 @@ and Social Studies wait for the textbooks from the school.
 | 8 Similar Triangles | D | 8.4f-8.4h | drafted (36) |
 | 8 Similar Triangles | E | 8.5a-8.5c | drafted (36) |
 | 8 Similar Triangles | F | 8.6a-8.6d | drafted (48) |
-| 8 Similar Triangles | G | 8.6e, 8.6f, 8.7a | to do |
+| 8 Similar Triangles | G | 8.6e, 8.6f, 8.7a | drafted (36) |
 | 9 Tangents and Secants to a Circle | - | topic list not made yet | to do |
 | 10 Mensuration | - | topic list not made yet | to do |
 | 11 Trigonometry | - | topic list not made yet | to do |
@@ -98,6 +98,8 @@ and Social Studies wait for the textbooks from the school.
 | 10 Natural resources | - | topic list not made yet | to do |
 
 ## Run log (newest first; one line per run: date, block, questions, anything a person must look at)
+
+- 2026-12-10: Maths Ch 8 Block G (Pythagoras with algebra: Example 14, pc = ab and 1/p² = 1/a² + 1/b², medians, points dividing sides; areas of similar triangles on the sides of a right triangle and on the side and diagonal of a square; statements: negation, converse, proof by contradiction), 36 questions. Chapter 8 is now fully drafted: 324 questions, none loaded, none read by a teacher. Blind solve by a separate agent agreed 36 of 36; one question that reused another's triangle was given its own numbers and three options that could be ruled out by their units were replaced. A PERSON MUST LOOK: no answers are printed for Exercise 8.4 or the Optional Exercise (the answers used are worked out here); Exercise 8.4 item 11 and Optional Exercise item 6 are stated in words in the only way their results hold (D nearer to B; CP and CQ two thirds from C); section 8.7 has no worked example and does not say a converse can be false, so 8.7a questions 9 and 10 test that with our own statements; the online copy's negation of "All irrational numbers are real numbers" looks wrong and is not used. See the ten points for a teacher under "Block G briefs" in `briefs/class10_mathematics_ch08.md`. Next is Chapter 9 (Tangents and Secants to a Circle), which needs its topic list first.
 
 - 2026-12-10: Maths Ch 8 Block F (the perpendicular to the hypotenuse, AB² = AD·AC and PM² = QM·MR; Pythagoras theorem: ladders, the street, the wire, two poles, the aeroplanes; the converse and Pythagorean triples; Pythagoras in a rhombus, an equilateral triangle, an isosceles right triangle and a rectangle), 48 questions. Chapter 8 has 288 questions so far; Block G is left. Blind solve by a separate agent agreed 48 of 48; two questions that reused another's numbers were changed and one option made easier to read. A PERSON MUST LOOK: no answers are printed for Exercise 8.4, the Do This items or the Optional Exercise (the answers used are worked out here); the Think and Discuss on p. 219 has no printed answer (we use "at least one side is even"); Exercise 8.4 item 7 loses its minus signs online and Do This item 1 is garbled (not used). See the seven points for a teacher under "Block F briefs" in `briefs/class10_mathematics_ch08.md`. This run did Blocks D, E and F of Chapter 8.
 

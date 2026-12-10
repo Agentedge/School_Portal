@@ -56,12 +56,12 @@ Do This and Try This items or the Optional Exercise; only the worked examples ha
 | F | 22 | 8.6b | Pythagoras theorem (Theorem 8.8, Baudhayana): finding a side; the ladder, the street, the wire, two poles, two aeroplanes (Example 11, Do This item 2, Exercise 8.4 items 8 and 9, Optional Exercise item 5) | 12 questions drafted |
 | F | 23 | 8.6c | The converse (Theorem 8.9): is the triangle right-angled, and where is the right angle; Pythagorean triples; Think and Discuss on an even side | 12 questions drafted |
 | F | 24 | 8.6d | Pythagoras in shapes: rhombus and its diagonals, altitude of an equilateral triangle (3a² = 4h²), isosceles right triangle (AB² = 2AC²), a point inside a rectangle (Example 13; Exercise 8.4 items 1, 3 and 6) | 12 questions drafted |
-| G | 25 | 8.6e | Pythagoras with algebra: sides in x (Example 14), cp = ab and 1/p² = 1/a² + 1/b² (Example 15), points dividing sides (Example 12; Exercise 8.4 items 10 and 11; Optional Exercise item 6) | to do |
-| G | 26 | 8.6f | Areas of similar figures on the sides of a right triangle: equilateral triangles on the sides; on the side and the diagonal of a square (Exercise 8.4 items 12 to 14) | to do |
-| G | 27 | 8.7a | Statements: negation, converse, proof by contradiction (section 8.7) | to do |
+| G | 25 | 8.6e | Pythagoras with algebra: sides in x (Example 14), cp = ab and 1/p² = 1/a² + 1/b² (Example 15), points dividing sides (Example 12; Exercise 8.4 items 10 and 11; Optional Exercise item 6) | 12 questions drafted |
+| G | 26 | 8.6f | Areas of similar figures on the sides of a right triangle: equilateral triangles on the sides; on the side and the diagonal of a square (Exercise 8.4 items 12 to 14) | 12 questions drafted |
+| G | 27 | 8.7a | Statements: negation, converse, proof by contradiction (section 8.7) | 12 questions drafted |
 
 At 5 Easy + 4 Medium + 3 Hard, 27 topics are 324 questions: A 48, B 60, C 60, D 36, E 36, F 48, G 36.
-Drafted so far: A (48), B (60), C (60), D (36), E (36) and F (48), 288 questions. None is loaded and none has been read by a teacher.
+All seven blocks are drafted: A (48), B (60), C (60), D (36), E (36), F (48) and G (36), 324 questions. None is loaded and none has been read by a teacher.
 No topic is blocked for pictures so far: every topic can be asked in words. If a later block finds that its items need
 the picture to make sense, that topic is marked blocked then. Not used at all: the stretched car pictures (p. 196), Try
 This 1 and 2 of section 8.4 (eight and six figure pairs whose numbers are only in the pictures, p. 211), the Try This
@@ -532,3 +532,80 @@ For a teacher to confirm from the printed book:
 - Medium tests: the other diagonal from 13 and 24, item 1 with side 5, OD from 3, 4, 5, the side from altitude 6.
 - Hard tests: the other diagonal from perimeter 40, judging Sunita, the area of side 4√3.
 - Named mistakes: HALF, SUMSIDES, NOROOT, FACTOR, PAIR.
+
+## Block G briefs
+
+Textbook facts used (pp. 221-227): Example 12 (BL and CM are medians of ΔABC right-angled at A: 4BL² = AC² + 4AB²,
+4CM² = 4AC² + AB², so 4(BL² + CM²) = 5BC², p. 221); Example 14 (the hypotenuse is 6 m more than twice the shortest
+side x, the third side is 2 m less than the hypotenuse: (2x + 6)² = x² + (2x + 4)², x² - 8x - 20 = 0, x = 10 since a
+length cannot be negative, sides 10, 24 and 26 m, p. 223); Example 15 (ΔABC right-angled at C, BC = a, CA = b, AB = c,
+p the perpendicular from C to AB: the area two ways gives pc = ab, and with c² = a² + b², 1/p² = 1/a² + 1/b²,
+pp. 223-224); Exercise 8.4 items 10 (equilateral ABC, BD = 1/3 BC: 9AD² = 7AB²), 11 (right-angled at B, D and E trisect
+BC: 8AE² = 3AC² + 5AD²), 12 (ABC isosceles, right-angled at B, similar triangles ACD and ABE on AC and AB: the ratio of
+areas of ABE and ACD), 13 (equilateral triangles on the sides of a right triangle: the one on the hypotenuse equals the
+sum of the other two) and 14 (the equilateral triangle on a side of a square is half the one on its diagonal), p. 225;
+section 8.7 (negation: put "not" into the statement; "ABC is equilateral" and "Triangle ABC is not equilateral"; when a
+statement is true its negation is false and the other way round; "2 + 2 = 4" is true and its negation false; an
+implication p ⇒ q and its converse q ⇒ p; "In ΔABC, if AB = AC then ∠C = ∠B" and its converse; proof by contradiction:
+assume the negation, reach a contradiction, so the statement is true, pp. 225-226); Optional Exercise item 6 (ΔABC
+right-angled at C, P on AC and Q on CB dividing them in the ratio 2 : 1: 9AQ² = 9AC² + 4BC², 9BP² = 9BC² + 4AC²,
+9(AQ² + BP²) = 13AB², p. 227).
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 8.4 or the Optional Exercise. The answers used here are worked out
+   and recomputed by the checker: item 12: 1 : 2; item 14: half. The printed answers of Examples 12, 14 and 15 are used
+   as printed.
+2. Exercise 8.4 item 11 does not say online which of D and E is nearer to B (the figure labels are scrambled). The
+   result 8AE² = 3AC² + 5AD² holds only with D nearer to B, so 8.6e question 9 says so in words.
+3. Optional Exercise item 6 says P and Q divide AC and CB "in the ratio 2 : 1". The results hold only with CP = 2/3 of
+   CA and CQ = 2/3 of CB (measured from C), so 8.6e question 10 says this in words. Hold it back if the book's figure
+   differs.
+4. Section 8.7 is short. It has no worked example of a proof by contradiction, no Do This or Try This, and it does not
+   say that a converse can be false. 8.7a uses the book's definitions on statements from this chapter (Theorems 8.8 and
+   8.9, the triangles 3, 4, 5 and 4, 5, 7) and two of our own (x = 3 gives x² = 9; the triangle 5, 5, 6). Questions 9
+   and 10 of 8.7a test that a converse need not be true; hold them back if this is not taught.
+5. The online copy prints the negation of "All irrational numbers are real numbers" as "All irrational numbers are not
+   real numbers". This is not the usual negation ("Some irrational numbers are not real numbers"). It is NOT used, and
+   no question asks for the negation of an "all" statement. A teacher should check the printed book.
+6. The book's symbol for "negation of p" cannot be read online, so the questions say "the negation of p" in words.
+   The questions write the implication as p ⇒ q.
+7. 8.6f uses Theorem 8.6 (areas of similar triangles) and the fact that all equilateral triangles are similar (8.2a).
+   8.6f question 9 extends item 13 to any similar triangles drawn on the sides with corresponding sides on the right
+   triangle; question 12 needs the altitude of an equilateral triangle (3a² = 4h², item 3).
+8. Our own numbers, all recomputed: legs 6 and 8 with p = 4.8; AB = 6 and AC = 8 with the medians (125); side 6 with
+   BD = 2 (2√7); p = 12 and BC = 20 (15); AC² = 97 and AD² = 25 (52); AC = 6 and BC = 9 with P and Q (169); AD = √21
+   (3√3); the areas 9√3/4 and 4√3, 9, 12 and 5, 50 and 14, 20; AB = 5; legs 6 and 8 (25 : 9); Rani's 3, 4, 5 with height
+   4; the square of side 4 (8√3); 3, 4, 5; x = 3; 5, 5, 6; 4, 5, 7; 6, 8, 10. The names Asha, Rani and Kiran are ours.
+9. The blind solver (a separate agent, without the key) agreed with the key on 36 of 36 and found no question with no
+   correct option or two defensible ones. Its points were taken: 8.6e question 12 used question 7's triangle at half
+   size (it now has AD = √21); three wrong options could be ruled out by their units alone (8.6e question 6 option D,
+   question 7 option A, question 10 option D) and were replaced. The changed questions were solved again here, not by
+   the agent.
+10. Questions that give away one another (the quiz picker must not serve them in one sitting): 8.6e question 2 prints
+    the answer of question 1, and question 11 prints the answer of question 2; 8.6e question 3 (pc = ab) helps with
+    questions 4 and 8; 8.6f question 4 (half) helps with question 12; 8.7a question 11 (its correct option says "the
+    assumption is wrong") helps with question 6; 8.7a question 8 prints Theorem 8.9, which 8.6c tests.
+
+### 8.6e Pythagoras with algebra
+- Core idea: write the sides in terms of an unknown or of the given sides, apply Pythagoras theorem in the right triangle, and simplify; the area of a right triangle found in two ways gives pc = ab.
+- Must know: the hypotenuse goes alone on one side; (2x + 6)² is not 4x² + 36; a negative root is not a length; a median or a point of trisection gives half or a third of the side; clear fractions with the right factor; 1/p² = 1/a² + 1/b², not 1/p = 1/a + 1/b.
+- Easy tests: the equation of Example 14 and its simplified form, pc = ab, p from legs 6 and 8, 4BL² = 4AB² + AC².
+- Medium tests: BL² + CM² from 6 and 8, AD from item 10, CA from p and BC, AE² from item 11.
+- Hard tests: AQ² + BP² from Optional item 6, judging Asha's two triangles, the side from AD backwards.
+- Named mistakes: SIDE, SQ, WORDS, NEG, AREA, RECIP, PART, FACTOR, ASKED.
+
+### 8.6f Areas of similar figures on the sides of a right triangle
+- Core idea: similar triangles drawn on the sides of a right triangle have areas in the ratio of the squares of the sides, so the one on the hypotenuse equals the sum of the other two; the diagonal of a square is √2 times its side, so the triangle on it is twice the one on the side.
+- Must know: square the ratio of sides; the rule needs similar figures; it is about areas, not sides or perimeters; the diagonal is √2 x side, not 2 x side; keep the ratio in the order asked.
+- Easy tests: item 13, why equilateral triangles are similar, adding two areas, item 14 with 9 cm², 12 and 5.
+- Medium tests: item 12 with AB = 5, the other leg's area backwards, the ratio for legs 6 and 8, any similar triangles on the sides.
+- Hard tests: judging Rani's triangles that are not similar, the isosceles right triangle backwards, the square of side 4.
+- Named mistakes: NOSQ, REV, DIAG, PERIM, NOTSIM.
+
+### 8.7a Statements: negation, converse, proof by contradiction
+- Core idea: the negation puts "not" into a statement and has the opposite truth value; the converse of p ⇒ q is q ⇒ p; a proof by contradiction assumes the negation, reaches a contradiction and concludes that the statement is true.
+- Must know: the negation is not an opposite statement ("not equilateral" is not "scalene"; "not greater than" allows "equal to"); a statement and its negation never have the same truth value; for the converse swap the parts, do not add "not"; the converse of a true statement need not be true; start a proof by contradiction from the negation.
+- Easy tests: the negation of "ΔABC is equilateral", the truth value of the negation of 2 + 2 = 4, the converse of p ⇒ q, the book's isosceles converse, the first step of a proof by contradiction.
+- Medium tests: what the contradiction shows, the negation of the 3, 4, 5 statement, the converse of Theorem 8.8, the converse of "if x = 3 then x² = 9".
+- Hard tests: judging Kiran's converse, a proof by contradiction for 4, 5, 7, the negation of an inequality with 6, 8, 10.
+- Named mistakes: OPP, TRUTH, SWAP, CONVTRUE, ASSUME, STOP.
