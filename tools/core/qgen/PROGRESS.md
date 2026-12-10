@@ -55,7 +55,7 @@ and Social Studies wait for the textbooks from the school.
 | 8 Similar Triangles | B | 8.3.1a-8.3.1d, 8.3.2a | drafted (60) |
 | 8 Similar Triangles | C | 8.4a-8.4e | drafted (60) |
 | 8 Similar Triangles | D | 8.4f-8.4h | drafted (36) |
-| 8 Similar Triangles | E | 8.5a-8.5c | to do |
+| 8 Similar Triangles | E | 8.5a-8.5c | drafted (36) |
 | 8 Similar Triangles | F | 8.6a-8.6d | to do |
 | 8 Similar Triangles | G | 8.6e, 8.6f, 8.7a | to do |
 | 9 Tangents and Secants to a Circle | - | topic list not made yet | to do |
@@ -98,6 +98,8 @@ and Social Studies wait for the textbooks from the school.
 | 10 Natural resources | - | topic list not made yet | to do |
 
 ## Run log (newest first; one line per run: date, block, questions, anything a person must look at)
+
+- 2026-12-10: Maths Ch 8 Block E (areas of similar triangles: Theorem 8.6, from sides to areas and back; altitudes, medians, the triangle of mid-points and equal areas; parallel lines, the line that halves the area and trapeziums), 36 questions. Chapter 8 has 240 questions so far; Blocks F and G are left. Blind solve by a separate agent agreed 36 of 36; one question that shared a trapezium with another was given its own numbers. A PERSON MUST LOOK: no answers are printed for Exercise 8.3 (the answers used are worked out here); item 2 does not say online on which sides X and Y lie (taken as X on AB and Y on BC). See the seven points for a teacher under "Block E briefs" in `briefs/class10_mathematics_ch08.md`.
 
 - 2026-12-10: Maths Ch 8 Block D (shadows: the lamp post, the flag pole, the girl walking away, Ravi and the tree; heights by a mirror and Gopal's fence; medians, altitudes and angle bisectors of similar triangles and 1/x + 1/y = 1/z), 36 questions. Chapter 8 has 204 questions so far; Blocks E to G are left. Blind solve by a separate agent agreed 36 of 36; one question that printed another's result was reworded. A PERSON MUST LOOK: the online copy does not name the points of Example 7's figure (Gopal's fence), so the layout is read from its working and four fence questions describe it in words (hold them back if the book's figure differs); Exercise 8.2 item 7 does not say online where P is (taken as the crossing of AD and BC); no answers are printed for Exercise 8.2 or the Optional Exercise (the answers used are worked out here). See the ten points for a teacher under "Block D briefs" in `briefs/class10_mathematics_ch08.md`.
 

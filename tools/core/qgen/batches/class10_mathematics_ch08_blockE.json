@@ -1,0 +1,1022 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 8,
+ "chapter_name": "Similar Triangles",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 8.5 Areas of similar triangles (pp. 215-218): Theorem 8.6 and its proof with the altitudes AM and PN; Example 8 (equal areas mean congruent), Example 9 (64 and 121 cm², EF = 15.4 cm: BC = 11.2 cm), Example 10 (AB = 2 CD: 4 : 1); Exercise 8.3 items 1 to 6. The online copy prints no answers for Exercise 8.3 (the answers used are worked out here) and does not say on which sides X and Y of item 2 lie (taken as X on AB and Y on BC). The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "E - areas of similar triangles: from sides to areas and back, altitudes, medians and mid-points, parallel lines and trapeziums",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "8.5a",
+   "name": "Theorem 8.6: the ratio of areas is the square of the ratio of sides; areas from sides and sides from areas (Example 9; Exercise 8.3 item 4)",
+   "seq": 18,
+   "mistakes": [
+    {
+     "code": "GEO-SIM-AREA-NOSQ",
+     "short": "CON",
+     "text": "Takes the ratio of the areas to be the ratio of the sides (does not square)"
+    },
+    {
+     "code": "GEO-SIM-AREA-NOROOT",
+     "short": "STEP",
+     "text": "Mixes up square and square root: goes from areas to sides without taking the square root, or takes a root where a square is needed"
+    },
+    {
+     "code": "GEO-SIM-AREA-INVERT",
+     "short": "CE",
+     "text": "Uses the ratio upside down"
+    },
+    {
+     "code": "GEO-SIM-AREA-DOUBLE",
+     "short": "CE",
+     "text": "Doubles the ratio instead of squaring it"
+    },
+    {
+     "code": "GEO-SIM-AREA-ADD",
+     "short": "CON",
+     "text": "Adds or subtracts instead of using the ratio (adds the difference of the sides, or shares a total equally)"
+    },
+    {
+     "code": "GEO-SIM-AREA-WHICH",
+     "short": "SE",
+     "text": "Gives the matching length or area of the other triangle, not the one asked"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Theorem 8.6 says: the ratio of the areas of two similar triangles is equal to",
+     "hint": "Look at the theorem's statement in section 8.5.",
+     "opts": [
+      [
+       "the ratio of their corresponding sides",
+       "GEO-SIM-AREA-NOSQ"
+      ],
+      [
+       "twice the ratio of their corresponding sides",
+       "GEO-SIM-AREA-DOUBLE"
+      ],
+      [
+       "the ratio of the squares of their corresponding sides",
+       null
+      ],
+      [
+       "the square root of the ratio of their corresponding sides",
+       "GEO-SIM-AREA-NOROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Two similar triangles have corresponding sides in the ratio 2 : 3. What is the ratio of their areas?",
+     "hint": "Square each number of the ratio.",
+     "check": "(2/3)**2 == 4/9 and 4/6 == 2/3",
+     "opts": [
+      [
+       "4 : 9",
+       null
+      ],
+      [
+       "2 : 3",
+       "GEO-SIM-AREA-NOSQ"
+      ],
+      [
+       "4 : 6",
+       "GEO-SIM-AREA-DOUBLE"
+      ],
+      [
+       "9 : 4",
+       "GEO-SIM-AREA-INVERT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "ΔABC ~ ΔDEF. The area of ΔABC is 64 cm² and the area of ΔDEF is 121 cm². EF = 15.4 cm. Find BC (Example 9).",
+     "hint": "64/121 = (BC/15.4)², so BC/15.4 = 8/11.",
+     "check": "isclose(8*15.4/11, 11.2) and abs(15.4*64/121 - 8.15) < 0.01 and isclose(15.4*11/8, 21.175) and isclose(15.4 - (11 - 8), 12.4) and isclose((11.2/15.4)**2, 64/121)",
+     "opts": [
+      [
+       "about 8.15 cm",
+       "GEO-SIM-AREA-NOROOT"
+      ],
+      [
+       "21.175 cm",
+       "GEO-SIM-AREA-INVERT"
+      ],
+      [
+       "12.4 cm",
+       "GEO-SIM-AREA-ADD"
+      ],
+      [
+       "11.2 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "ΔABC ~ ΔDEF, BC = 3 cm, EF = 4 cm and the area of ΔABC is 54 cm². Find the area of ΔDEF (Exercise 8.3 item 4).",
+     "hint": "ar(DEF)/ar(ABC) = (4/3)².",
+     "check": "isclose(54*(4/3)**2, 96) and isclose(54*4/3, 72) and isclose(54*(3/4)**2, 30.375) and isclose(54*2*4/3, 144)",
+     "opts": [
+      [
+       "72 cm²",
+       "GEO-SIM-AREA-NOSQ"
+      ],
+      [
+       "96 cm²",
+       null
+      ],
+      [
+       "30.375 cm²",
+       "GEO-SIM-AREA-INVERT"
+      ],
+      [
+       "144 cm²",
+       "GEO-SIM-AREA-DOUBLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "ΔABC ~ ΔPQR and PQ = 3 AB. The area of ΔPQR is 45 cm². Find the area of ΔABC.",
+     "hint": "The sides are in the ratio 1 : 3, so the areas are in the ratio 1 : 9.",
+     "check": "45/9 == 5 and 45/3 == 15 and 45/6 == 7.5 and 45*9 == 405",
+     "opts": [
+      [
+       "15 cm²",
+       "GEO-SIM-AREA-NOSQ"
+      ],
+      [
+       "7.5 cm²",
+       "GEO-SIM-AREA-DOUBLE"
+      ],
+      [
+       "5 cm²",
+       null
+      ],
+      [
+       "405 cm²",
+       "GEO-SIM-AREA-INVERT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Two similar triangles have areas 25 cm² and 36 cm². A side of the first is 10 cm. Find the corresponding side of the second.",
+     "hint": "The ratio of the sides is the square root of 25/36, that is 5/6.",
+     "check": "isclose(10*6/5, 12) and isclose(10*36/25, 14.4) and abs(10*5/6 - 8.33) < 0.01 and 10 + 1 == 11 and isclose((10/12)**2, 25/36)",
+     "opts": [
+      [
+       "14.4 cm",
+       "GEO-SIM-AREA-NOROOT"
+      ],
+      [
+       "12 cm",
+       null
+      ],
+      [
+       "about 8.33 cm",
+       "GEO-SIM-AREA-INVERT"
+      ],
+      [
+       "11 cm",
+       "GEO-SIM-AREA-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The areas of two similar triangles are in the ratio 16 : 81. What is the ratio of their corresponding sides?",
+     "hint": "Take the square root of each number.",
+     "check": "(4/9)**2 == 16/81 and 8/40.5 == 16/81",
+     "opts": [
+      [
+       "16 : 81",
+       "GEO-SIM-AREA-NOROOT"
+      ],
+      [
+       "8 : 40.5",
+       "GEO-SIM-AREA-DOUBLE"
+      ],
+      [
+       "4 : 9",
+       null
+      ],
+      [
+       "9 : 4",
+       "GEO-SIM-AREA-INVERT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Every side of a triangle is made 3 times as long, so that the new triangle is similar to the old one. How does the area change?",
+     "hint": "Area ratio = (ratio of sides)².",
+     "opts": [
+      [
+       "It becomes 3 times as large.",
+       "GEO-SIM-AREA-NOSQ"
+      ],
+      [
+       "It becomes 6 times as large.",
+       "GEO-SIM-AREA-DOUBLE"
+      ],
+      [
+       "It becomes 1/9 of the old area.",
+       "GEO-SIM-AREA-INVERT"
+      ],
+      [
+       "It becomes 9 times as large.",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "ΔABC ~ ΔDEF and the area of ΔABC is 2.25 times the area of ΔDEF. DE = 6 cm. Find AB.",
+     "hint": "AB/DE is the square root of 2.25.",
+     "check": "isclose(6*sqrt(2.25), 9) and isclose(6*2.25, 13.5) and isclose(6/1.5, 4) and isclose(6 + 2.25, 8.25)",
+     "opts": [
+      [
+       "9 cm",
+       null
+      ],
+      [
+       "13.5 cm",
+       "GEO-SIM-AREA-NOROOT"
+      ],
+      [
+       "4 cm",
+       "GEO-SIM-AREA-INVERT"
+      ],
+      [
+       "8.25 cm",
+       "GEO-SIM-AREA-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Two similar triangles have areas 48 cm² and 75 cm². A side of the larger triangle is 2 cm longer than the corresponding side of the smaller. Find that side of the smaller triangle.",
+     "hint": "The ratio of the sides is the square root of 48/75, that is 4/5. So s/(s + 2) = 4/5.",
+     "check": "isclose(sqrt(48/75), 4/5) and isclose(8/(8 + 2), 4/5) and isclose((32/9)/(32/9 + 2), 48/75) and isclose(-10/(-10 + 2), 5/4)",
+     "opts": [
+      [
+       "32/9 cm",
+       "GEO-SIM-AREA-NOROOT"
+      ],
+      [
+       "10 cm",
+       "GEO-SIM-AREA-WHICH"
+      ],
+      [
+       "8 cm",
+       null
+      ],
+      [
+       "There is no such triangle: the side comes out negative.",
+       "GEO-SIM-AREA-INVERT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "ΔABC ~ ΔDEF, AB = 4 cm, DE = 6 cm and the area of ΔABC is 20 cm². Sameer says: 'The area of ΔDEF is 20 x 6/4 = 30 cm².' Which judgement is correct?",
+     "hint": "Theorem 8.6: the areas go with the squares of the sides.",
+     "check": "isclose(20*(6/4)**2, 45) and isclose(20*6/4, 30) and isclose(20*(4/6)**2, 80/9)",
+     "opts": [
+      [
+       "Sameer is wrong: the area is 20 x (6/4)² = 45 cm².",
+       null
+      ],
+      [
+       "Sameer is right.",
+       "GEO-SIM-AREA-NOSQ"
+      ],
+      [
+       "Sameer is wrong: the area is 20 x 2 = 40 cm².",
+       "GEO-SIM-AREA-DOUBLE"
+      ],
+      [
+       "Sameer is wrong: the area is 20 x (4/6)² = 80/9 cm².",
+       "GEO-SIM-AREA-INVERT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Two similar triangles have corresponding sides 6 cm and 8 cm. The sum of their areas is 75 cm². Find the area of the smaller triangle.",
+     "hint": "The areas are in the ratio 36 : 64 = 9 : 16. Share 75 in that ratio.",
+     "check": "isclose(75*9/25, 27) and isclose(75*16/25, 48) and abs(75*6/14 - 32.14) < 0.01 and 75/2 == 37.5 and isclose(27/48, (6/8)**2)",
+     "opts": [
+      [
+       "about 32.14 cm²",
+       "GEO-SIM-AREA-NOSQ"
+      ],
+      [
+       "27 cm²",
+       null
+      ],
+      [
+       "48 cm²",
+       "GEO-SIM-AREA-WHICH"
+      ],
+      [
+       "37.5 cm²",
+       "GEO-SIM-AREA-ADD"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.5b",
+   "name": "Areas and other lengths: altitudes and medians, the triangle of mid-points, equal areas mean congruent (Example 8; Exercise 8.3 items 1, 3 and 6)",
+   "seq": 19,
+   "mistakes": [
+    {
+     "code": "GEO-SIM-AREAL-NOSQ",
+     "short": "CON",
+     "text": "Takes the ratio of the areas to be the ratio of the altitudes or medians (does not square)"
+    },
+    {
+     "code": "GEO-SIM-AREAL-NOROOT",
+     "short": "STEP",
+     "text": "Goes from the ratio of the areas to the ratio of altitudes or medians without taking the square root"
+    },
+    {
+     "code": "GEO-SIM-AREAL-INVERT",
+     "short": "CE",
+     "text": "Uses the ratio upside down"
+    },
+    {
+     "code": "GEO-SIM-AREAL-MIDPT",
+     "short": "CON",
+     "text": "Thinks the triangle of mid-points has half the area, compares it with the rest instead of the whole, or halves twice"
+    },
+    {
+     "code": "GEO-SIM-AREAL-CONGR",
+     "short": "CON",
+     "text": "Is unsure what equal areas mean: thinks similar triangles with equal areas need not be congruent, or that any two triangles with equal areas are congruent"
+    },
+    {
+     "code": "GEO-SIM-AREAL-ONLYSIDES",
+     "short": "CON",
+     "text": "Thinks the square rule links the areas only to the sides, not to the altitudes or medians, so believes those cannot be found from the areas"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "D, E and F are the mid-points of the sides BC, CA and AB of ΔABC. Find the ratio of the areas of ΔDEF and ΔABC (Exercise 8.3 item 1).",
+     "hint": "Each side of ΔDEF is half the side of ΔABC parallel to it.",
+     "check": "(1/2)**2 == 1/4 and 1/(4 - 1) == 1/3",
+     "opts": [
+      [
+       "1 : 2",
+       "GEO-SIM-AREAL-NOSQ"
+      ],
+      [
+       "1 : 3",
+       "GEO-SIM-AREAL-MIDPT"
+      ],
+      [
+       "4 : 1",
+       "GEO-SIM-AREAL-INVERT"
+      ],
+      [
+       "1 : 4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Two similar triangles have areas 81 cm² and 49 cm². The altitude of the bigger triangle is 4.5 cm. Find the corresponding altitude of the smaller triangle (Exercise 8.3 item 6).",
+     "hint": "The altitudes are in the ratio of the square roots of the areas: 9 : 7.",
+     "check": "isclose(4.5*7/9, 3.5) and abs(4.5*49/81 - 2.72) < 0.01 and abs(4.5*9/7 - 5.79) < 0.01",
+     "opts": [
+      [
+       "3.5 cm",
+       null
+      ],
+      [
+       "about 2.72 cm",
+       "GEO-SIM-AREAL-NOROOT"
+      ],
+      [
+       "about 5.79 cm",
+       "GEO-SIM-AREAL-INVERT"
+      ],
+      [
+       "It cannot be found: the areas give only the sides.",
+       "GEO-SIM-AREAL-ONLYSIDES"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Two similar triangles have equal areas. What can we say (Example 8)?",
+     "hint": "If the ratio of the areas is 1, what is each ratio of the sides?",
+     "opts": [
+      [
+       "They need not be congruent: equal areas say nothing about the sides.",
+       "GEO-SIM-AREAL-CONGR"
+      ],
+      [
+       "They are congruent: each ratio of sides, squared, is 1, so the sides are equal (SSS).",
+       null
+      ],
+      [
+       "Any two triangles with equal areas are congruent, similar or not.",
+       "GEO-SIM-AREAL-CONGR"
+      ],
+      [
+       "Their altitudes are equal, but their sides may still be different.",
+       "GEO-SIM-AREAL-ONLYSIDES"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "The ratio of the areas of two similar triangles is equal to (Exercise 8.3 item 3)",
+     "hint": "Medians of similar triangles are in the ratio of the sides.",
+     "opts": [
+      [
+       "the ratio of their corresponding medians",
+       "GEO-SIM-AREAL-NOSQ"
+      ],
+      [
+       "the square root of the ratio of their corresponding medians",
+       "GEO-SIM-AREAL-NOROOT"
+      ],
+      [
+       "the square of the ratio of their corresponding medians",
+       null
+      ],
+      [
+       "the square of the ratio of their sides, but it has nothing to do with the medians",
+       "GEO-SIM-AREAL-ONLYSIDES"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The corresponding altitudes of two similar triangles are 3 cm and 5 cm. Find the ratio of their areas.",
+     "hint": "Altitudes are in the ratio of the sides, so square the ratio of the altitudes.",
+     "check": "(3/5)**2 == 9/25",
+     "opts": [
+      [
+       "3 : 5",
+       "GEO-SIM-AREAL-NOSQ"
+      ],
+      [
+       "9 : 25",
+       null
+      ],
+      [
+       "25 : 9",
+       "GEO-SIM-AREAL-INVERT"
+      ],
+      [
+       "3 : 5, because the square rule is only for sides",
+       "GEO-SIM-AREAL-ONLYSIDES"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Two similar triangles have areas 100 cm² and 64 cm². A median of the larger triangle is 15 cm. Find the corresponding median of the smaller.",
+     "hint": "The medians are in the ratio 10 : 8.",
+     "check": "isclose(15*8/10, 12) and isclose(15*64/100, 9.6) and isclose(15*10/8, 18.75)",
+     "opts": [
+      [
+       "9.6 cm",
+       "GEO-SIM-AREAL-NOROOT"
+      ],
+      [
+       "18.75 cm",
+       "GEO-SIM-AREAL-INVERT"
+      ],
+      [
+       "It cannot be found: the areas are linked to the sides, not the medians.",
+       "GEO-SIM-AREAL-ONLYSIDES"
+      ],
+      [
+       "12 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "D, E and F are the mid-points of the sides of ΔABC, whose area is 64 cm². Find the area of ΔDEF.",
+     "hint": "The ratio of the areas is 1 : 4.",
+     "check": "64/4 == 16 and 64/2 == 32 and 64 - 16 == 48 and 64*4 == 256",
+     "opts": [
+      [
+       "32 cm²",
+       "GEO-SIM-AREAL-MIDPT"
+      ],
+      [
+       "16 cm²",
+       null
+      ],
+      [
+       "48 cm²",
+       "GEO-SIM-AREAL-MIDPT"
+      ],
+      [
+       "256 cm²",
+       "GEO-SIM-AREAL-INVERT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The areas of two similar triangles are 50 cm² and 18 cm². Find the ratio of their corresponding altitudes.",
+     "hint": "50 : 18 = 25 : 9. Take square roots.",
+     "check": "50/18 == 25/9 and isclose(sqrt(25/9), 5/3)",
+     "opts": [
+      [
+       "25 : 9",
+       "GEO-SIM-AREAL-NOROOT"
+      ],
+      [
+       "3 : 5",
+       "GEO-SIM-AREAL-INVERT"
+      ],
+      [
+       "5 : 3",
+       null
+      ],
+      [
+       "It cannot be found without the bases.",
+       "GEO-SIM-AREAL-ONLYSIDES"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In the proof of Theorem 8.6, ΔABC ~ ΔPQR and the altitudes AM and PN are drawn. Why is AM/PN = AB/PQ?",
+     "hint": "Look at ΔABM and ΔPQN.",
+     "opts": [
+      [
+       "Because ΔABM ≅ ΔPQN.",
+       "GEO-SIM-AREAL-CONGR"
+      ],
+      [
+       "Because AM and PN are medians.",
+       "GEO-SIM-AREAL-MIDPT"
+      ],
+      [
+       "Because the areas of ΔABC and ΔPQR are equal.",
+       "GEO-SIM-AREAL-CONGR"
+      ],
+      [
+       "Because ΔABM ~ ΔPQN by AA: ∠B = ∠Q and the angles at M and N are right angles.",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "D, E and F are the mid-points of the sides of ΔABC, whose area is 160 cm². Then G, H and I are the mid-points of the sides of ΔDEF. Find the area of ΔGHI.",
+     "hint": "Each step of joining mid-points gives a quarter of the area.",
+     "check": "160/4/4 == 10 and 160/4 == 40 and 160/2/2 == 40 and 160/2/4 == 20 and 160*16 == 2560",
+     "opts": [
+      [
+       "40 cm²",
+       "GEO-SIM-AREAL-MIDPT"
+      ],
+      [
+       "10 cm²",
+       null
+      ],
+      [
+       "20 cm²",
+       "GEO-SIM-AREAL-MIDPT"
+      ],
+      [
+       "2560 cm²",
+       "GEO-SIM-AREAL-INVERT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Two similar triangles have areas 36 cm² and 9 cm². Ramu says: 'A median of the bigger triangle is 4 times the corresponding median of the smaller one.' Which judgement is correct?",
+     "hint": "The medians are in the ratio of the square roots of the areas.",
+     "check": "36/9 == 4 and isclose(sqrt(36/9), 2)",
+     "opts": [
+      [
+       "Ramu is right: 36 is 4 times 9.",
+       "GEO-SIM-AREAL-NOROOT"
+      ],
+      [
+       "Ramu is wrong: it is half as long.",
+       "GEO-SIM-AREAL-INVERT"
+      ],
+      [
+       "Ramu is wrong: the median is twice as long, because the square root of 4 is 2.",
+       null
+      ],
+      [
+       "Ramu is wrong: medians do not change with the area, only the sides do.",
+       "GEO-SIM-AREAL-ONLYSIDES"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Two similar triangles have areas 16 cm² and 25 cm². Their corresponding altitudes are x cm and (x + 3) cm. Find x.",
+     "hint": "x/(x + 3) is the square root of 16/25, that is 4/5.",
+     "check": "isclose(12/(12 + 3), 4/5) and isclose((16/3)/(16/3 + 3), 16/25) and isclose(-15/(-15 + 3), 5/4)",
+     "opts": [
+      [
+       "16/3",
+       "GEO-SIM-AREAL-NOROOT"
+      ],
+      [
+       "There are no such triangles: x comes out negative.",
+       "GEO-SIM-AREAL-INVERT"
+      ],
+      [
+       "It cannot be found: the areas give only the sides.",
+       "GEO-SIM-AREAL-ONLYSIDES"
+      ],
+      [
+       "12",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.5c",
+   "name": "Areas with parallel lines and trapeziums: AB = 2CD gives 4 : 1; the cut-off triangle; the line that halves the area (Example 10; Exercise 8.3 items 2 and 5)",
+   "seq": 20,
+   "mistakes": [
+    {
+     "code": "GEO-SIM-AREAP-NOSQ",
+     "short": "CON",
+     "text": "Takes the ratio of the areas to be the ratio of the sides (does not square)"
+    },
+    {
+     "code": "GEO-SIM-AREAP-NOROOT",
+     "short": "STEP",
+     "text": "Mixes square and root: goes from areas to lengths without the square root, or squares again"
+    },
+    {
+     "code": "GEO-SIM-AREAP-PIECE",
+     "short": "SE",
+     "text": "Uses piece over piece (AP/PB) where piece over whole (AP/AB) is needed, or gives the other piece of the side"
+    },
+    {
+     "code": "GEO-SIM-AREAP-REST",
+     "short": "STEP",
+     "text": "Mixes up a part and the rest: gives the area of the trapezium left over, or compares the small triangle with the rest instead of the whole"
+    },
+    {
+     "code": "GEO-SIM-AREAP-HALF",
+     "short": "CON",
+     "text": "Thinks halving is involved: that half the area needs half the side, or that the diagonals of a trapezium bisect each other"
+    },
+    {
+     "code": "GEO-SIM-AREAP-INVERT",
+     "short": "CE",
+     "text": "Uses the ratio upside down"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In trapezium ABCD, AB ∥ DC and AB = 2 CD. The diagonals meet at O. Find the ratio of the areas of ΔAOB and ΔCOD (Example 10).",
+     "hint": "ΔAOB ~ ΔCOD, and AB/CD = 2.",
+     "check": "2**2 == 4",
+     "opts": [
+      [
+       "2 : 1",
+       "GEO-SIM-AREAP-NOSQ"
+      ],
+      [
+       "4 : 1",
+       null
+      ],
+      [
+       "1 : 4",
+       "GEO-SIM-AREAP-INVERT"
+      ],
+      [
+       "1 : 2",
+       "GEO-SIM-AREAP-INVERT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In ΔABC, P is on AB and Q is on AC with AP = 1 cm, PB = 3 cm, AQ = 1.5 cm and QC = 4.5 cm. Find ar(ΔAPQ) : ar(ΔABC) (Exercise 8.3 item 5).",
+     "hint": "AP/PB = AQ/QC, so PQ ∥ BC and ΔAPQ ~ ΔABC with AP/AB = 1/4.",
+     "check": "1/3 == 1.5/4.5 and (1/(1 + 3))**2 == 1/16 and (1.5/6)**2 == 1/16 and (1/3)**2 == 1/9 and 16 - 1 == 15",
+     "opts": [
+      [
+       "1 : 9",
+       "GEO-SIM-AREAP-PIECE"
+      ],
+      [
+       "1 : 4",
+       "GEO-SIM-AREAP-NOSQ"
+      ],
+      [
+       "1 : 15",
+       "GEO-SIM-AREAP-REST"
+      ],
+      [
+       "1 : 16",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In ΔABC, DE ∥ BC with D on AB and E on AC. AD = 2 cm, AB = 6 cm and the area of ΔABC is 54 cm². Find the area of ΔADE.",
+     "hint": "ar(ADE)/ar(ABC) = (AD/AB)² = (2/6)².",
+     "check": "isclose(54*(2/6)**2, 6) and isclose(54*2/6, 18) and isclose(54*(2/4)**2, 13.5) and isclose(54 - 6, 48)",
+     "opts": [
+      [
+       "6 cm²",
+       null
+      ],
+      [
+       "18 cm²",
+       "GEO-SIM-AREAP-NOSQ"
+      ],
+      [
+       "13.5 cm²",
+       "GEO-SIM-AREAP-PIECE"
+      ],
+      [
+       "48 cm²",
+       "GEO-SIM-AREAP-REST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A line DE parallel to BC (D on AB, E on AC) cuts ΔABC into two parts of equal area. What is AD/AB?",
+     "hint": "ΔADE has half the area of ΔABC, so (AD/AB)² = 1/2.",
+     "opts": [
+      [
+       "1/2",
+       "GEO-SIM-AREAP-HALF"
+      ],
+      [
+       "1/√2",
+       null
+      ],
+      [
+       "1/4",
+       "GEO-SIM-AREAP-NOROOT"
+      ],
+      [
+       "√2",
+       "GEO-SIM-AREAP-INVERT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In trapezium ABCD, AB ∥ DC and AB = 3 CD. The diagonals meet at O. The area of ΔCOD is 5 cm². Find the area of ΔAOB.",
+     "hint": "ΔAOB ~ ΔCOD with ratio of sides 3.",
+     "check": "5*3**2 == 45 and 5*3 == 15 and isclose(5/3**2, 5/9) and 45 + 5 == 50",
+     "opts": [
+      [
+       "15 cm²",
+       "GEO-SIM-AREAP-NOSQ"
+      ],
+      [
+       "5/9 cm²",
+       "GEO-SIM-AREAP-INVERT"
+      ],
+      [
+       "45 cm²",
+       null
+      ],
+      [
+       "50 cm²",
+       "GEO-SIM-AREAP-REST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In ΔABC, X is on AB and Y is on BC with XY ∥ AC, and XY divides the triangle into two parts of equal area. Find AX : XB (Exercise 8.3 item 2).",
+     "hint": "ΔXBY ~ ΔABC with half the area, so XB/AB = 1/√2. Then AX = AB - XB.",
+     "check": "isclose((1 - 1/sqrt(2))/(1/sqrt(2)), sqrt(2) - 1) and isclose((1/sqrt(2))**2, 1/2) and isclose(1/(sqrt(2) - 1), sqrt(2) + 1)",
+     "opts": [
+      [
+       "1 : 1",
+       "GEO-SIM-AREAP-HALF"
+      ],
+      [
+       "(√2 - 1) : 1",
+       null
+      ],
+      [
+       "1 : √2",
+       "GEO-SIM-AREAP-PIECE"
+      ],
+      [
+       "(√2 + 1) : 1",
+       "GEO-SIM-AREAP-INVERT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In ΔABC, DE ∥ BC with D on AB. The area of ΔADE is 4 cm² and the area of the trapezium DBCE is 5 cm². Find AD/AB.",
+     "hint": "First the whole: ar(ABC) = 4 + 5 = 9 cm². Then AD/AB is the square root of 4/9.",
+     "check": "isclose(sqrt(4/(4 + 5)), 2/3) and abs(sqrt(4/5) - 0.89) < 0.01 and isclose((2/3)/(1 - 2/3), 2)",
+     "opts": [
+      [
+       "4/9",
+       "GEO-SIM-AREAP-NOROOT"
+      ],
+      [
+       "about 0.89",
+       "GEO-SIM-AREAP-REST"
+      ],
+      [
+       "2",
+       "GEO-SIM-AREAP-PIECE"
+      ],
+      [
+       "2/3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In ΔABC, DE ∥ BC with D on AB. The area of ΔADE and the area of the trapezium DBCE are in the ratio 1 : 3. Find AD : DB.",
+     "hint": "ar(ADE) : ar(ABC) = 1 : 4, so AD : AB = 1 : 2.",
+     "check": "isclose(sqrt(1/(1 + 3)), 1/2) and isclose(0.5/(1 - 0.5), 1)",
+     "opts": [
+      [
+       "1 : 3",
+       "GEO-SIM-AREAP-NOROOT"
+      ],
+      [
+       "1 : 1",
+       null
+      ],
+      [
+       "1 : √3",
+       "GEO-SIM-AREAP-REST"
+      ],
+      [
+       "1 : 2",
+       "GEO-SIM-AREAP-PIECE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In trapezium ABCD, AB ∥ DC, AB = 10 cm and CD = 6 cm. The diagonals meet at O. The area of ΔAOB is 50 cm². Find the area of ΔCOD.",
+     "hint": "ar(COD)/ar(AOB) = (6/10)².",
+     "check": "isclose(50*(6/10)**2, 18) and isclose(50*6/10, 30) and abs(50*(10/6)**2 - 138.9) < 0.1 and isclose(50 - 18, 32)",
+     "opts": [
+      [
+       "18 cm²",
+       null
+      ],
+      [
+       "30 cm²",
+       "GEO-SIM-AREAP-NOSQ"
+      ],
+      [
+       "about 138.9 cm²",
+       "GEO-SIM-AREAP-INVERT"
+      ],
+      [
+       "32 cm²",
+       "GEO-SIM-AREAP-REST"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In ΔABC, AB = 10 cm. A line parallel to BC meets AB at D and AC at E so that ΔADE has half the area of ΔABC. Find AD.",
+     "hint": "(AD/AB)² = 1/2, so AD = 10/√2.",
+     "check": "isclose(10/sqrt(2), 5*sqrt(2)) and abs(5*sqrt(2) - 7.07) < 0.01 and isclose(10/4, 2.5) and abs(10 - 5*sqrt(2) - 2.93) < 0.01",
+     "opts": [
+      [
+       "5 cm",
+       "GEO-SIM-AREAP-HALF"
+      ],
+      [
+       "2.5 cm",
+       "GEO-SIM-AREAP-NOROOT"
+      ],
+      [
+       "5√2 cm (about 7.07 cm)",
+       null
+      ],
+      [
+       "about 2.93 cm",
+       "GEO-SIM-AREAP-PIECE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "In trapezium ABCD, AB ∥ DC and AB = 1.5 CD; the diagonals meet at O. Lalitha says: 'ΔAOB has 1.5 times the area of ΔCOD, because AB is 1.5 times CD.' Which judgement is correct?",
+     "hint": "ΔAOB ~ ΔCOD. What does Theorem 8.6 say about their areas?",
+     "check": "1.5**2 == 2.25 and isclose(1/1.5, 2/3)",
+     "opts": [
+      [
+       "Lalitha is right.",
+       "GEO-SIM-AREAP-NOSQ"
+      ],
+      [
+       "Lalitha is wrong: ΔAOB has 2.25 times the area of ΔCOD.",
+       null
+      ],
+      [
+       "Lalitha is wrong: ΔAOB has 2/3 of the area of ΔCOD.",
+       "GEO-SIM-AREAP-INVERT"
+      ],
+      [
+       "Lalitha is wrong: the two areas are equal, because the diagonals bisect each other.",
+       "GEO-SIM-AREAP-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In ΔABC, D and F are on AB with AD = DF = FB. Lines through D and F parallel to BC cut ΔABC into a small triangle and two strips. The area of ΔABC is 90 cm². Find the area of the strip next to BC.",
+     "hint": "The triangle cut off at F has (2/3)² of the area. The strip next to BC is the rest.",
+     "check": "isclose(90*(2/3)**2, 40) and isclose(90 - 40, 50) and isclose(90*(1/3)**2, 10) and 90/3 == 30 and 90 - 10 == 80",
+     "opts": [
+      [
+       "50 cm²",
+       null
+      ],
+      [
+       "30 cm²",
+       "GEO-SIM-AREAP-NOSQ"
+      ],
+      [
+       "40 cm²",
+       "GEO-SIM-AREAP-REST"
+      ],
+      [
+       "80 cm²",
+       "GEO-SIM-AREAP-PIECE"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

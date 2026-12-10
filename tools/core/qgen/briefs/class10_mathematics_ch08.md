@@ -49,9 +49,9 @@ Do This and Try This items or the Optional Exercise; only the worked examples ha
 | D | 15 | 8.4f | Shadows: the person and the lamp post, the flag pole and the building, the girl walking away, Ravi and the tree (Example 5; Exercise 8.2 items 4 and 8; Optional Exercise item 2) | 12 questions drafted |
 | D | 16 | 8.4g | The mirror and the fence: heights by reflection (Snigdha p. 195, Example 6, Example 7) | 12 questions drafted |
 | D | 17 | 8.4h | Medians, altitudes and angle bisectors of similar triangles are in the ratio of the sides; 1/x + 1/y = 1/z (Exercise 8.2 items 5, 7, 9 and 10) | 12 questions drafted |
-| E | 18 | 8.5a | Theorem 8.6: the ratio of areas is the square of the ratio of sides; areas from sides and sides from areas (Example 9; Exercise 8.3 item 4) | to do |
-| E | 19 | 8.5b | Areas and other lengths: altitudes and medians, the triangle of mid-points, equal areas mean congruent (Example 8; Exercise 8.3 items 1, 3 and 6) | to do |
-| E | 20 | 8.5c | Areas with parallel lines and trapeziums: AB = 2CD gives 4 : 1; the cut-off triangle; the line that halves the area (Example 10; Exercise 8.3 items 2 and 5) | to do |
+| E | 18 | 8.5a | Theorem 8.6: the ratio of areas is the square of the ratio of sides; areas from sides and sides from areas (Example 9; Exercise 8.3 item 4) | 12 questions drafted |
+| E | 19 | 8.5b | Areas and other lengths: altitudes and medians, the triangle of mid-points, equal areas mean congruent (Example 8; Exercise 8.3 items 1, 3 and 6) | 12 questions drafted |
+| E | 20 | 8.5c | Areas with parallel lines and trapeziums: AB = 2CD gives 4 : 1; the cut-off triangle; the line that halves the area (Example 10; Exercise 8.3 items 2 and 5) | 12 questions drafted |
 | F | 21 | 8.6a | Theorem 8.7: the perpendicular from the right angle to the hypotenuse makes triangles similar to the whole and to each other; AB² = AD·AC, PM² = QM·MR (Exercise 8.4 items 4 and 5) | to do |
 | F | 22 | 8.6b | Pythagoras theorem (Theorem 8.8, Baudhayana): finding a side; the ladder, the street, the wire, two poles, two aeroplanes (Example 11, Do This item 2, Exercise 8.4 items 8 and 9, Optional Exercise item 5) | to do |
 | F | 23 | 8.6c | The converse (Theorem 8.9): is the triangle right-angled, and where is the right angle; Pythagorean triples; Think and Discuss on an even side | to do |
@@ -61,7 +61,7 @@ Do This and Try This items or the Optional Exercise; only the worked examples ha
 | G | 27 | 8.7a | Statements: negation, converse, proof by contradiction (section 8.7) | to do |
 
 At 5 Easy + 4 Medium + 3 Hard, 27 topics are 324 questions: A 48, B 60, C 60, D 36, E 36, F 48, G 36.
-Drafted so far: A (48), B (60), C (60) and D (36), 204 questions. None is loaded and none has been read by a teacher.
+Drafted so far: A (48), B (60), C (60), D (36) and E (36), 240 questions. None is loaded and none has been read by a teacher.
 No topic is blocked for pictures so far: every topic can be asked in words. If a later block finds that its items need
 the picture to make sense, that topic is marked blocked then. Not used at all: the stretched car pictures (p. 196), Try
 This 1 and 2 of section 8.4 (eight and six figure pairs whose numbers are only in the pictures, p. 211), the Try This
@@ -398,3 +398,64 @@ For a teacher to confirm from the printed book:
 - Medium tests: a median from the perimeters; PQ from 6 and 3; FE from two bisectors; why PQ/AB = DQ/DB.
 - Hard tests: CD from PQ = 2.4 and AB = 4; judging Priya's 9 : 16; PQ from two medians and AM.
 - Named mistakes: SQUARE, INVERT, ADD, MATCH, RECIP, NEEDMORE.
+
+## Block E briefs
+
+Textbook facts used (pp. 215-218): the opening activity (pairs of similar figures: the ratio of the areas is the square
+of the scale factor); Theorem 8.6 (the ratio of the areas of two similar triangles is equal to the ratio of the squares
+of their corresponding sides) and its proof (altitudes AM ⊥ BC and PN ⊥ QR; ar(ABC)/ar(PQR) = (BC × AM)/(QR × PN);
+ΔABM ~ ΔPQN by AA because ∠B = ∠Q and ∠M = ∠N = 90°, so AM/PN = AB/PQ; with AB/PQ = BC/QR = CA/RP the ratio is
+(AB/PQ)²); Example 8 (similar triangles with equal areas are congruent: every ratio of sides squared is 1, SSS);
+Example 9 (ΔABC ~ ΔDEF, 64 and 121 cm², EF = 15.4 cm: BC = 11.2 cm); Example 10 (trapezium ABCD, AB ∥ DC, AB = 2 CD,
+diagonals meet at O: ∠AOB = ∠COD vertically opposite, alternate angles, ΔAOB ~ ΔCOD, 4 : 1); Exercise 8.3 items 1
+(mid-points D, E, F: ar(DEF) : ar(ABC)), 2 (XY ∥ AC divides the triangle into two equal areas: AX/XB), 3 (areas and
+medians), 4 (BC = 3, EF = 4, ar(ABC) = 54), 5 (AP = 1, PB = 3, AQ = 1.5, QC = 4.5: ar(APQ) = ar(ABC)/16) and 6 (81 and
+49 cm², altitude 4.5 cm).
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 8.3. The answers used here are worked out and recomputed by the
+   checker: item 1: 1 : 4; item 2: AX : XB = (√2 - 1) : 1; item 4: 96 cm²; item 6: 3.5 cm. The printed answers of
+   Examples 9 and 10 (11.2 cm, 4 : 1) are used as printed.
+2. Exercise 8.3 item 2 does not say online on which sides X and Y lie. The question takes X on AB and Y on BC (the only
+   reading in which XY ∥ AC cuts off a triangle at B). If the book's figure differs, hold back 8.5c question 6.
+3. 8.5b questions 2, 5, 6, 8, 11 and 12 use the result of Exercise 8.2 item 10 (altitudes are in the ratio of the
+   sides) and of Exercise 8.3 item 3 (medians); the book sets these as proofs, the questions only use the results.
+4. 8.5c questions 4 and 10 (the line that halves the area, AD/AB = 1/√2) go one step beyond Exercise 8.3 item 2; the
+   reasoning is in their hints.
+5. Our own numbers, all recomputed: 2 : 3; 45 with PQ = 3 AB; 25, 36 and 10; 16 : 81; 3 times; 2.25 and 6; 48, 75 and
+   2 cm longer; Sameer's 4, 6 and 20; 6, 8 and a total of 75; altitudes 3 and 5; 100, 64 and 15; 64; 50 and 18; 160
+   with mid-points twice; Ramu's 36 and 9; 16, 25, x and x + 3; AD = 2, AB = 6, 54; AB = 3 CD with 5; 4 and 5; 1 : 3;
+   AB = 10, CD = 6, 50; AB = 10 halved; Lalitha's 1.5; AD = DF = FB with 90. The names Sameer, Ramu and Lalitha are ours.
+6. The blind solver (a separate agent, without the key) agreed with the key on 36 of 36 and found no question with no
+   correct option or two defensible ones. Its point was taken: 8.5c question 11 (Lalitha) used the same trapezium as
+   question 1 (AB = 2 CD) and now has AB = 1.5 CD. The changed question was checked again here, not by the agent. It
+   also noted that in the "which judgement" questions each option shows its working, which makes them a little easier
+   than Hard; this was left as it is.
+7. Questions that give away one another (the quiz picker must not serve them in one sitting): 8.5c question 4 with
+   question 10 (AD/AB = 1/√2); 8.5b question 1 with questions 7 and 10 (the mid-point triangle is 1 : 4); 8.5a question 1
+   with 8.5b question 4 (the statement); 8.5a question 10 with 8.5b question 12 (the same method with x); 8.5c question
+   7 with question 8 (the whole is the triangle plus the trapezium).
+
+### 8.5a Theorem 8.6: areas and sides
+- Core idea: the ratio of the areas of two similar triangles is the square of the ratio of their corresponding sides; going back from areas to sides takes a square root.
+- Must know: square, do not double; take the root when going from areas to sides; keep the ratio the right way up; share a total in the ratio of the squares.
+- Easy tests: the statement, 2 : 3, Example 9, Exercise 8.3 item 4, PQ = 3 AB.
+- Medium tests: a side from 25 and 36, the side ratio from 16 : 81, sides made 3 times as long, AB from 2.25 times the area.
+- Hard tests: a side 2 cm longer with areas 48 and 75; judging Sameer; sharing a total area of 75.
+- Named mistakes: NOSQ, NOROOT, INVERT, DOUBLE, ADD, WHICH.
+
+### 8.5b Areas, altitudes, medians and mid-points
+- Core idea: altitudes and medians of similar triangles are in the ratio of the sides, so the areas are also in the ratio of their squares; the triangle of mid-points has a quarter of the area; similar triangles with equal areas are congruent.
+- Must know: square the ratio of altitudes or medians; take the root to go back; the triangle of mid-points is 1 : 4 of the whole (1 : 3 of the rest); joining mid-points again gives a quarter again; why AM/PN = AB/PQ in the proof.
+- Easy tests: Exercise 8.3 items 1, 6 and 3, Example 8, altitudes 3 and 5.
+- Medium tests: a median from 100 and 64, the mid-point triangle of 64, altitudes from 50 and 18, the step of the proof.
+- Hard tests: mid-points twice, judging Ramu, x from 16 and 25.
+- Named mistakes: NOSQ, NOROOT, INVERT, MIDPT, CONGR, ONLYSIDES.
+
+### 8.5c Parallel lines and trapeziums
+- Core idea: a line parallel to a side cuts off a triangle similar to the whole, and in a trapezium the triangles on the parallel sides are similar, so their areas go with the squares of the matching lengths.
+- Must know: use piece over whole (AP/AB) for the similar triangles; the trapezium left over is the whole minus the small triangle; half the area needs 1/√2 of the side, not half; the diagonals of a trapezium do not bisect each other.
+- Easy tests: Example 10, Exercise 8.3 item 5, AD = 2 with AB = 6, the halving line, AB = 3 CD.
+- Medium tests: Exercise 8.3 item 2, AD/AB from 4 and 5, AD : DB from 1 : 3, AB = 10 and CD = 6.
+- Hard tests: AD for half the area, judging Lalitha, the strip next to BC.
+- Named mistakes: NOSQ, NOROOT, PIECE, REST, HALF, INVERT.
