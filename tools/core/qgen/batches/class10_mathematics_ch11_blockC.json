@@ -1,0 +1,1006 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 11,
+ "chapter_name": "Trigonometry",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), sections 11.3.2 and 11.3.3 with their Do This, Try This and Think and Discuss items (pp. 282-286), Table 11.1 (p. 286) and Exercise 11.2 items 1 to 4 and 7 (pp. 288-289). The online copy loses many root signs (the table is read with them put back) and some plus or minus signs in Exercise 11.2 item 2, and prints no answers for Exercise 11.2 or the Do This, Try This and Think and Discuss items (the answers used are worked out here). The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "C - the ratios of 30 and 60 degrees, 0 and 90 degrees, the table and evaluating expressions",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "11.3b",
+   "seq": 8,
+   "name": "The ratios of 30 and 60 degrees from the equilateral triangle of side 2a: the perpendicular AD halves angle A and side BC, BD = a, AD = a x (square root of 3) (section 11.3.2, pp. 282-283, Do This, Try This)",
+   "mistakes": [
+    {
+     "code": "TRIG-3060-BD",
+     "short": "CE",
+     "text": "Takes BD as 2a (the whole side) instead of a (half of it)"
+    },
+    {
+     "code": "TRIG-3060-ALT",
+     "short": "CE",
+     "text": "Finds the height AD wrongly: subtracts the sides (2a - a = a), adds the squares, or leaves out the square root"
+    },
+    {
+     "code": "TRIG-3060-SWAP",
+     "short": "CON",
+     "text": "Mixes up the values of 30° and 60°, or mixes sin with tan for these angles"
+    },
+    {
+     "code": "TRIG-3060-RECIP",
+     "short": "SE",
+     "text": "Gives cosec, sec or cot without turning the ratio over, or gives a ratio's reciprocal in its place"
+    },
+    {
+     "code": "TRIG-3060-ANGLE",
+     "short": "CON",
+     "text": "Does not see that AD halves the 60° angle at A, so takes angle BAD as 60° (or 45°)"
+    },
+    {
+     "code": "TRIG-3060-DOUBLE",
+     "short": "CON",
+     "text": "Thinks doubling the angle doubles the ratio (sin 60° = 2 sin 30°)"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Section 11.3.2 (p. 282): ABC is an equilateral triangle with sides 2a, and AD is drawn perpendicular to BC. What are angle BAD and BD?",
+     "hint": "In an equilateral triangle the perpendicular from A halves both the angle at A and the side BC.",
+     "opts": [
+      [
+       "Angle BAD = 30° and BD = a",
+       null
+      ],
+      [
+       "Angle BAD = 60° and BD = a",
+       "TRIG-3060-ANGLE"
+      ],
+      [
+       "Angle BAD = 30° and BD = 2a",
+       "TRIG-3060-BD"
+      ],
+      [
+       "Angle BAD = 45° and BD = a",
+       "TRIG-3060-ANGLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Section 11.3.2 (p. 283): in triangle ABD, AB = 2a, BD = a and angle D = 90°. Find AD.",
+     "hint": "AD² = (2a)² - a².",
+     "check": "isclose(sqrt(2**2 - 1**2), sqrt(3)) and 2 - 1 == 1 and isclose(sqrt(2**2 + 1**2), sqrt(5)) and 2**2 - 1**2 == 3",
+     "opts": [
+      [
+       "a x (square root of 3)",
+       null
+      ],
+      [
+       "a",
+       "TRIG-3060-ALT"
+      ],
+      [
+       "a x (square root of 5)",
+       "TRIG-3060-ALT"
+      ],
+      [
+       "3a²",
+       "TRIG-3060-ALT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Section 11.3.2 (p. 283): sin 60° is:",
+     "hint": "sin 60° = AD ÷ AB = (a x square root of 3) ÷ 2a.",
+     "opts": [
+      [
+       "1/2",
+       "TRIG-3060-SWAP"
+      ],
+      [
+       "2/(square root of 3)",
+       "TRIG-3060-RECIP"
+      ],
+      [
+       "square root of 3",
+       "TRIG-3060-SWAP"
+      ],
+      [
+       "(square root of 3)/2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Section 11.3.2 (p. 283): cos 60° is:",
+     "hint": "cos 60° = BD ÷ AB = a ÷ 2a.",
+     "opts": [
+      [
+       "1/2",
+       null
+      ],
+      [
+       "(square root of 3)/2",
+       "TRIG-3060-SWAP"
+      ],
+      [
+       "2",
+       "TRIG-3060-RECIP"
+      ],
+      [
+       "1/(square root of 3)",
+       "TRIG-3060-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Try This (p. 283): tan 30° is:",
+     "hint": "For angle BAD = 30°, the opposite side is BD = a and the adjacent side is AD = a x square root of 3.",
+     "check": "isclose(1/sqrt(3), (1/2)/(sqrt(3)/2))",
+     "opts": [
+      [
+       "square root of 3",
+       "TRIG-3060-RECIP"
+      ],
+      [
+       "1/(square root of 3)",
+       null
+      ],
+      [
+       "(square root of 3)/2",
+       "TRIG-3060-SWAP"
+      ],
+      [
+       "1/2",
+       "TRIG-3060-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Do This (p. 283): find cosec 60°, sec 60° and cot 60°, in that order.",
+     "hint": "Turn over sin 60°, cos 60° and tan 60°.",
+     "check": "isclose(1/(sqrt(3)/2), 2/sqrt(3)) and isclose(1/(1/2), 2) and isclose(1/sqrt(3), 1/sqrt(3))",
+     "opts": [
+      [
+       "(square root of 3)/2, 1/2, square root of 3",
+       "TRIG-3060-RECIP"
+      ],
+      [
+       "2, 2/(square root of 3), square root of 3",
+       "TRIG-3060-SWAP"
+      ],
+      [
+       "2/(square root of 3), 2, square root of 3",
+       "TRIG-3060-RECIP"
+      ],
+      [
+       "2/(square root of 3), 2, 1/(square root of 3)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "An equilateral triangle has sides of 6 cm. Find its height.",
+     "hint": "The perpendicular meets the base at its mid-point, 3 cm from each end. Height² = 6² - 3².",
+     "check": "isclose(sqrt(6**2 - 3**2), 3*sqrt(3)) and isclose(3*sqrt(3), 5.20, abs_tol=0.005) and isclose(sqrt(6**2 + 3**2), 6.71, abs_tol=0.005) and 6**2 - 3**2 == 27",
+     "opts": [
+      [
+       "3 cm",
+       "TRIG-3060-ALT"
+      ],
+      [
+       "3 x (square root of 3) cm, about 5.20 cm",
+       null
+      ],
+      [
+       "About 6.71 cm",
+       "TRIG-3060-ALT"
+      ],
+      [
+       "27 cm",
+       "TRIG-3060-ALT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In triangle ABD of section 11.3.2 (angle B = 60°, angle BAD = 30°, angle D = 90°), why is sin 30° equal to cos 60°?",
+     "hint": "Which side is opposite angle BAD? Which side is next to angle B?",
+     "opts": [
+      [
+       "Both are AD ÷ AB: AD is opposite the 30° angle and next to the 60° angle",
+       "TRIG-3060-SWAP"
+      ],
+      [
+       "Both are BD ÷ AD: BD is opposite the 30° angle and AD is next to it",
+       "TRIG-3060-SWAP"
+      ],
+      [
+       "Both are BD ÷ AB: BD is opposite the 30° angle and next to the 60° angle",
+       null
+      ],
+      [
+       "Both are AB ÷ BD = 2: the hypotenuse over the shortest side",
+       "TRIG-3060-RECIP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find sin 30° + cos 60°.",
+     "hint": "Both are 1/2.",
+     "check": "0.5 + 0.5 == 1 and isclose(sqrt(3)/2 + sqrt(3)/2, sqrt(3)) and 2 + 2 == 4",
+     "opts": [
+      [
+       "square root of 3",
+       "TRIG-3060-SWAP"
+      ],
+      [
+       "1",
+       null
+      ],
+      [
+       "4",
+       "TRIG-3060-RECIP"
+      ],
+      [
+       "(1 + square root of 3)/2",
+       "TRIG-3060-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "An equilateral triangle has sides of 10 cm. Use sin 60° to find its height, and then its area (1/2 x base x height).",
+     "hint": "Height = 10 x sin 60°. Area = 1/2 x 10 x height.",
+     "check": "isclose(10*sqrt(3)/2, 5*sqrt(3)) and isclose(0.5*10*5*sqrt(3), 43.30, abs_tol=0.005) and isclose(10*sqrt(3), 17.32, abs_tol=0.005) and isclose(0.5*10*10*sqrt(3), 86.60, abs_tol=0.005) and isclose(10*2/sqrt(3), 11.55, abs_tol=0.005) and isclose(0.5*10*10*2/sqrt(3), 57.74, abs_tol=0.005) and 0.5*10*5 == 25",
+     "opts": [
+      [
+       "Height 5 cm; area 25 cm²",
+       "TRIG-3060-SWAP"
+      ],
+      [
+       "Height 10 x (square root of 3) cm, about 17.32 cm; area about 86.60 cm²",
+       "TRIG-3060-BD"
+      ],
+      [
+       "Height 10 ÷ sin 60°, about 11.55 cm; area about 57.74 cm²",
+       "TRIG-3060-RECIP"
+      ],
+      [
+       "Height 5 x (square root of 3) cm; area 25 x (square root of 3) cm², about 43.30 cm²",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Sita says: 'In the equilateral triangle ABC of side 2a, the perpendicular AD makes angle BAD = 60°, so sin 60° = BD ÷ AB = 1/2.' Which judgement is right?",
+     "hint": "What does AD do to the 60° angle at A?",
+     "check": "isclose(sqrt(2**2 - 1**2)/2, sqrt(3)/2) and 1/2 == 0.5",
+     "opts": [
+      [
+       "Sita is right: AD is perpendicular to BC, so it keeps the whole 60° angle at A, and BD ÷ AB = 1/2 is sin 60°",
+       "TRIG-3060-ANGLE"
+      ],
+      [
+       "Sita is wrong: BD = 2a, so sin 60° = 1",
+       "TRIG-3060-BD"
+      ],
+      [
+       "Sita is wrong: AD halves the angle at A, so angle BAD = 30°; BD ÷ AB = 1/2 is sin 30°, and sin 60° = AD ÷ AB = (square root of 3)/2",
+       null
+      ],
+      [
+       "Sita is wrong: sin 60° = AD ÷ BD = square root of 3",
+       "TRIG-3060-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Hari says: '60° is twice 30°, so sin 60° = 2 x sin 30° = 1.' Which judgement is right?",
+     "hint": "Compare with the value from the equilateral triangle.",
+     "check": "isclose(sqrt(3)/2, 0.866, abs_tol=0.0005) and 2*0.5 == 1 and isclose(2*sqrt(3)/2, sqrt(3))",
+     "opts": [
+      [
+       "Hari is right: the sine grows in step with the angle, so twice the angle gives twice the sine, 2 x 1/2 = 1",
+       "TRIG-3060-DOUBLE"
+      ],
+      [
+       "Hari is right, and in the same way cos 60° = 2 x cos 30° = square root of 3",
+       "TRIG-3060-DOUBLE"
+      ],
+      [
+       "Hari is wrong: sin 60° = (square root of 3)/2, about 0.866, not 1",
+       null
+      ],
+      [
+       "Hari is wrong: sin 60° = 1/2, the same as sin 30°",
+       "TRIG-3060-SWAP"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "11.3c",
+   "seq": 9,
+   "name": "0 and 90 degrees: what happens to the sides as the angle shrinks to 0 or grows to 90, which ratios are not defined, and how sin and cos change from 0 to 90 degrees (section 11.3.3, pp. 283-286, Think and Discuss, Try This)",
+   "mistakes": [
+    {
+     "code": "TRIG-090-SWAP",
+     "short": "CON",
+     "text": "Swaps the values of 0° and 90°: takes sin 0° = 1 and cos 0° = 0, or the other way at 90°"
+    },
+    {
+     "code": "TRIG-090-UNDEF",
+     "short": "CON",
+     "text": "Treats division by zero as a number (1/0 = 0 or 1), or calls a ratio that is defined 'not defined'"
+    },
+    {
+     "code": "TRIG-090-TREND",
+     "short": "CON",
+     "text": "Gets the direction of change wrong: thinks cos grows or sin falls as the angle grows from 0° to 90°"
+    },
+    {
+     "code": "TRIG-090-ZEROALL",
+     "short": "CON",
+     "text": "Thinks a 0° angle makes every ratio 0, or that no ratio of 0° exists because the angle is 0"
+    },
+    {
+     "code": "TRIG-090-LIMIT",
+     "short": "CON",
+     "text": "Misreads the shrinking triangle: thinks the hypotenuse becomes 0, or the wrong side becomes 0"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Section 11.3.3 (p. 283): sin 0° and cos 0° are, in that order:",
+     "hint": "At 0° the height BC is 0 and the base AB is the whole length r.",
+     "opts": [
+      [
+       "1 and 0",
+       "TRIG-090-SWAP"
+      ],
+      [
+       "0 and 1",
+       null
+      ],
+      [
+       "0 and 0",
+       "TRIG-090-ZEROALL"
+      ],
+      [
+       "0 and not defined",
+       "TRIG-090-UNDEF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Section 11.3.3 (p. 284): sin 90° and cos 90° are, in that order:",
+     "hint": "At 90° the base AB is 0 and the height BC is the whole length r.",
+     "opts": [
+      [
+       "0 and 1",
+       "TRIG-090-SWAP"
+      ],
+      [
+       "1 and 0",
+       null
+      ],
+      [
+       "1 and not defined",
+       "TRIG-090-UNDEF"
+      ],
+      [
+       "Not defined and 0",
+       "TRIG-090-UNDEF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Think and Discuss (p. 285): is cosec 0° = 1/sin 0° defined?",
+     "hint": "What is sin 0°? Can we divide by it?",
+     "opts": [
+      [
+       "Yes: cosec 0° = 0",
+       "TRIG-090-UNDEF"
+      ],
+      [
+       "Yes: cosec 0° = 1, because sin 0° = 1",
+       "TRIG-090-SWAP"
+      ],
+      [
+       "No: sin 0° = 0, and 1 ÷ 0 cannot be done",
+       null
+      ],
+      [
+       "Yes: cosec 0° = 1, because 1 ÷ 0 = 1",
+       "TRIG-090-UNDEF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Think and Discuss (p. 286): as angle A grows from 0° to 90°, what happens to sin A and cos A?",
+     "hint": "Look at the table: sin 0°, 30°, 45°, 60°, 90° and cos at the same angles.",
+     "opts": [
+      [
+       "Both grow",
+       "TRIG-090-TREND"
+      ],
+      [
+       "sin A falls from 1 to 0 and cos A grows from 0 to 1",
+       "TRIG-090-TREND"
+      ],
+      [
+       "Neither changes; both stay between 0 and 1",
+       "TRIG-090-TREND"
+      ],
+      [
+       "sin A grows from 0 to 1 and cos A falls from 1 to 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Section 11.3.3 (p. 283): tan 0° = sin 0° ÷ cos 0°. What is it?",
+     "hint": "Put in sin 0° = 0 and cos 0° = 1.",
+     "check": "0/1 == 0",
+     "opts": [
+      [
+       "0",
+       null
+      ],
+      [
+       "Not defined, because 0 ÷ 1 cannot be done",
+       "TRIG-090-UNDEF"
+      ],
+      [
+       "Not defined, because cos 0° = 0",
+       "TRIG-090-SWAP"
+      ],
+      [
+       "Not defined, because an angle of 0° has no ratios",
+       "TRIG-090-ZEROALL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Try This (p. 285): find tan 90°, cosec 90°, sec 90° and cot 90°, in that order.",
+     "hint": "sin 90° = 1 and cos 90° = 0. Dividing by 0 is not defined.",
+     "check": "1/1 == 1 and 0/1 == 0",
+     "opts": [
+      [
+       "Not defined, 1, not defined, 0",
+       null
+      ],
+      [
+       "0, 1, 0, not defined",
+       "TRIG-090-UNDEF"
+      ],
+      [
+       "0, not defined, 1, not defined",
+       "TRIG-090-SWAP"
+      ],
+      [
+       "Not defined, not defined, 1, 0",
+       "TRIG-090-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Think and Discuss (p. 285): why is sec 0° = 1?",
+     "hint": "sec is 1 ÷ cos.",
+     "opts": [
+      [
+       "Because sec 0° = 1 ÷ sin 0°, and sin 0° = 1",
+       "TRIG-090-SWAP"
+      ],
+      [
+       "Because 1 ÷ 0 = 1",
+       "TRIG-090-UNDEF"
+      ],
+      [
+       "Because at 0° the hypotenuse becomes 1",
+       "TRIG-090-LIMIT"
+      ],
+      [
+       "Because sec 0° = 1 ÷ cos 0° = 1 ÷ 1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Section 11.3.3 (p. 283): a segment AC of length r makes angle A with the ray AB, and BC is perpendicular to AB. As angle A becomes smaller and smaller, towards 0°, what happens?",
+     "hint": "Picture AC lying down along AB.",
+     "opts": [
+      [
+       "BC becomes r and AB becomes 0",
+       "TRIG-090-LIMIT"
+      ],
+      [
+       "BC and AB both become 0",
+       "TRIG-090-LIMIT"
+      ],
+      [
+       "BC becomes 0 and AB becomes r",
+       null
+      ],
+      [
+       "AC becomes 0",
+       "TRIG-090-LIMIT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Think and Discuss (p. 286): compare sin 30° with sin 60°, and cos 30° with cos 60°.",
+     "hint": "Take the values from Table 11.1.",
+     "check": "sqrt(3)/2 > 1/2",
+     "opts": [
+      [
+       "sin 30° is larger than sin 60°, and cos 60° is larger than cos 30°",
+       "TRIG-090-TREND"
+      ],
+      [
+       "sin 60° is larger than sin 30°, and cos 30° is larger than cos 60°",
+       null
+      ],
+      [
+       "sin 60° is larger than sin 30°, and cos 60° is larger than cos 30°",
+       "TRIG-090-TREND"
+      ],
+      [
+       "sin 30° is larger than sin 60°, and cos 30° is larger than cos 60°",
+       "TRIG-090-TREND"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi says: 'If A is larger than B (both between 0° and 90°), then cos A is larger than cos B, just as sin A is larger than sin B.' Which judgement is right?",
+     "hint": "Test with A = 60° and B = 30°.",
+     "check": "0.5 < sqrt(3)/2",
+     "opts": [
+      [
+       "Ravi is right: as the angle grows, the triangle opens up, so both sin and cos grow",
+       "TRIG-090-TREND"
+      ],
+      [
+       "Ravi is wrong about both: sin and cos both fall as the angle grows",
+       "TRIG-090-TREND"
+      ],
+      [
+       "Ravi is wrong: sin and cos do not change with the angle",
+       "TRIG-090-TREND"
+      ],
+      [
+       "Ravi is wrong about cos: cos falls as the angle grows, for example cos 60° = 1/2 is smaller than cos 30° = (square root of 3)/2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Which one of these is NOT defined?",
+     "hint": "Work out each one; look for a division by 0.",
+     "check": "1/1 + 1/1 == 2 and 0/1 == 0",
+     "opts": [
+      [
+       "tan 90° + 1",
+       null
+      ],
+      [
+       "sec 0° + cosec 90°",
+       "TRIG-090-UNDEF"
+      ],
+      [
+       "sin 0° ÷ cos 0°",
+       "TRIG-090-SWAP"
+      ],
+      [
+       "cot 90°",
+       "TRIG-090-UNDEF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Think and Discuss (p. 285): Meena writes: 'cot 0° = 1 ÷ tan 0° = 1 ÷ 0 = 0.' Which judgement is right?",
+     "hint": "What is tan 0°? If 1 ÷ 0 were 0, then 0 x 0 would be 1.",
+     "check": "0*5 == 0 and 0*0 != 1",
+     "opts": [
+      [
+       "Meena is right: dividing anything by 0 gives 0, so cot 0° = 0",
+       "TRIG-090-UNDEF"
+      ],
+      [
+       "Meena is wrong: 1 ÷ 0 = 1, so cot 0° = 1, the same as sec 0°",
+       "TRIG-090-UNDEF"
+      ],
+      [
+       "Meena is wrong: tan 0° = 0, and no number multiplied by 0 gives 1, so cot 0° is not defined",
+       null
+      ],
+      [
+       "Meena is right, because cot 0° = cos 0° ÷ sin 0° = 0 ÷ 1 = 0",
+       "TRIG-090-SWAP"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "11.3d",
+   "seq": 10,
+   "name": "Table 11.1 and evaluating expressions; sin(A + B) is not sin A + sin B (Exercise 11.2 items 1 to 4 and 7, pp. 286-289)",
+   "mistakes": [
+    {
+     "code": "TRIG-VAL-TABLE",
+     "short": "CON",
+     "text": "Uses a wrong value from the table, usually the value of the other angle (30° for 60°)"
+    },
+    {
+     "code": "TRIG-VAL-SQ",
+     "short": "CE",
+     "text": "Squares wrongly: takes tan²45° as 2 tan 45°, or squares only the top of a fraction"
+    },
+    {
+     "code": "TRIG-VAL-SPLIT",
+     "short": "CON",
+     "text": "Treats sin(A + B) as sin A + sin B (or as sin A x sin B), and the same for cos"
+    },
+    {
+     "code": "TRIG-VAL-RECIP",
+     "short": "SE",
+     "text": "Uses a ratio in place of its reciprocal (for example sec 30° as (square root of 3)/2)"
+    },
+    {
+     "code": "TRIG-VAL-ARITH",
+     "short": "CE",
+     "text": "Slips in the arithmetic with roots, fractions or signs, for example 1/(square root of 2) + 1/(square root of 2) = 2/(square root of 4) = 1"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 11.2 item 1 (i): evaluate sin 45° + cos 45°.",
+     "hint": "Each is 1/(square root of 2); two of them make 2/(square root of 2).",
+     "check": "isclose(2/sqrt(2), sqrt(2)) and isclose(sqrt(2) + sqrt(2), 2*sqrt(2)) and isclose(0.5 + sqrt(3)/2, (1 + sqrt(3))/2)",
+     "opts": [
+      [
+       "1",
+       "TRIG-VAL-ARITH"
+      ],
+      [
+       "(1 + square root of 3)/2",
+       "TRIG-VAL-TABLE"
+      ],
+      [
+       "square root of 2",
+       null
+      ],
+      [
+       "2 x (square root of 2)",
+       "TRIG-VAL-RECIP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 11.2 item 1 (iv): evaluate 2 tan²45° + cos²30° - sin²60°.",
+     "hint": "tan²45° = 1; cos²30° and sin²60° are both 3/4.",
+     "check": "isclose(2*1 + 3/4 - 3/4, 2) and isclose(2*2 + 3/4 - 3/4, 4) and isclose(2 + 1/4 - 3/4, 3/2) and isclose(2 + 3/2 - 3/4, 11/4)",
+     "opts": [
+      [
+       "4",
+       "TRIG-VAL-SQ"
+      ],
+      [
+       "2",
+       null
+      ],
+      [
+       "3/2",
+       "TRIG-VAL-TABLE"
+      ],
+      [
+       "11/4",
+       "TRIG-VAL-SQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 11.2 item 3: evaluate sin 60° cos 30° + sin 30° cos 60°.",
+     "hint": "(square root of 3/2)(square root of 3/2) + (1/2)(1/2).",
+     "check": "isclose((sqrt(3)/2)**2 + 0.25, 1) and isclose((sqrt(3)/2)*0.5 + 0.5*(sqrt(3)/2), sqrt(3)/2) and isclose(3/2 + 1/4, 7/4)",
+     "opts": [
+      [
+       "(square root of 3)/2",
+       "TRIG-VAL-TABLE"
+      ],
+      [
+       "1/2",
+       "TRIG-VAL-ARITH"
+      ],
+      [
+       "1",
+       null
+      ],
+      [
+       "7/4",
+       "TRIG-VAL-SQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Table 11.1 (p. 286): tan 60° is:",
+     "hint": "tan 60° = sin 60° ÷ cos 60°.",
+     "opts": [
+      [
+       "square root of 3",
+       null
+      ],
+      [
+       "1/(square root of 3)",
+       "TRIG-VAL-TABLE"
+      ],
+      [
+       "(square root of 3)/2",
+       "TRIG-VAL-TABLE"
+      ],
+      [
+       "2/(square root of 3)",
+       "TRIG-VAL-RECIP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Exercise 11.2 item 7: is sin(A + B) = sin A + sin B? Test it with A = B = 30°.",
+     "hint": "sin 60° against sin 30° + sin 30°.",
+     "opts": [
+      [
+       "Yes, always",
+       "TRIG-VAL-SPLIT"
+      ],
+      [
+       "Yes, at least for 30° and 30°",
+       "TRIG-VAL-SPLIT"
+      ],
+      [
+       "No, but only because sin 60° = 1/2",
+       "TRIG-VAL-TABLE"
+      ],
+      [
+       "No: sin 60° = (square root of 3)/2, about 0.87, but sin 30° + sin 30° = 1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 11.2 item 1 (v): evaluate (sec²60° - tan²60°) ÷ (sin²30° + cos²30°).",
+     "hint": "sec 60° = 2 and tan 60° = square root of 3; the bottom is 1/4 + 3/4.",
+     "check": "isclose((4 - 3)/(0.25 + 0.75), 1) and isclose((0.25 - 3)/1, -11/4) and isclose(1/(0.25 + 1.5), 4/7)",
+     "opts": [
+      [
+       "-11/4",
+       "TRIG-VAL-RECIP"
+      ],
+      [
+       "1",
+       null
+      ],
+      [
+       "1/2",
+       "TRIG-VAL-ARITH"
+      ],
+      [
+       "4/7",
+       "TRIG-VAL-SQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 11.2 item 1 (iii): evaluate (sin 30° x tan 45° x cosec 60°) ÷ (cot 45° x cos 60° x sec 30°).",
+     "hint": "sin 30° = cos 60° = 1/2, tan 45° = cot 45° = 1, and cosec 60° = sec 30° = 2/(square root of 3).",
+     "check": "isclose((0.5*1*2/sqrt(3))/(1*0.5*2/sqrt(3)), 1) and isclose((0.5*1*2/sqrt(3))/(1*(sqrt(3)/2)*2/sqrt(3)), 1/sqrt(3)) and isclose((0.5*1*sqrt(3)/2)/(1*0.5*2/sqrt(3)), 3/4)",
+     "opts": [
+      [
+       "1/(square root of 3)",
+       "TRIG-VAL-TABLE"
+      ],
+      [
+       "1",
+       null
+      ],
+      [
+       "3/4",
+       "TRIG-VAL-RECIP"
+      ],
+      [
+       "0",
+       "TRIG-VAL-ARITH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Based on Exercise 11.2 item 1 (ii), whose sign between sec 30° and cosec 60° is not clear in the online copy: evaluate cos 45° ÷ (sec 30° x cosec 60°).",
+     "hint": "sec 30° = cosec 60° = 2/(square root of 3), so the bottom is 4/3.",
+     "check": "isclose((1/sqrt(2))/((2/sqrt(3))**2), 3*sqrt(2)/8) and isclose(3*sqrt(2)/8, 0.53, abs_tol=0.005) and isclose((1/sqrt(2))/(3/4), 2*sqrt(2)/3) and isclose((1/sqrt(2))/4, sqrt(2)/8) and isclose((4/3)/(1/sqrt(2)), 4*sqrt(2)/3) and isclose(4*sqrt(2)/3, 1.89, abs_tol=0.005)",
+     "opts": [
+      [
+       "3 x (square root of 2)/8, about 0.53",
+       null
+      ],
+      [
+       "2 x (square root of 2)/3, about 0.94",
+       "TRIG-VAL-RECIP"
+      ],
+      [
+       "(square root of 2)/8, about 0.18",
+       "TRIG-VAL-TABLE"
+      ],
+      [
+       "4 x (square root of 2)/3, about 1.89",
+       "TRIG-VAL-ARITH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 11.2 item 2 (our wording): 2 tan 30° ÷ (1 + tan²30°) is equal to:",
+     "hint": "tan 30° = 1/(square root of 3), tan²30° = 1/3. Work out the value and match it with the table.",
+     "check": "isclose((2/sqrt(3))/(1 + 1/3), sqrt(3)/2) and isclose((2/sqrt(3))/(1 - 1/3), sqrt(3))",
+     "opts": [
+      [
+       "tan 60°",
+       "TRIG-VAL-ARITH"
+      ],
+      [
+       "cos 60°",
+       "TRIG-VAL-TABLE"
+      ],
+      [
+       "sin 60°",
+       null
+      ],
+      [
+       "sin 30°",
+       "TRIG-VAL-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Exercise 11.2 item 4: is it right to say cos(60° + 30°) = cos 60° cos 30° - sin 60° sin 30°?",
+     "hint": "Work out both sides separately.",
+     "check": "isclose(0.5*sqrt(3)/2 - (sqrt(3)/2)*0.5, 0) and isclose(0.5*sqrt(3)/2 + (sqrt(3)/2)*0.5, sqrt(3)/2)",
+     "opts": [
+      [
+       "Yes: both sides are 0 here",
+       null
+      ],
+      [
+       "No: the left side is 0 but the right side is (square root of 3)/2",
+       "TRIG-VAL-ARITH"
+      ],
+      [
+       "No: cos 90° = cos 60° + cos 30° = (1 + square root of 3)/2",
+       "TRIG-VAL-SPLIT"
+      ],
+      [
+       "No: the left side is 1 but the right side is 0",
+       "TRIG-VAL-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Exercise 11.2 item 2 (our wording): evaluate (1 - tan²45°) ÷ (1 + tan²45°).",
+     "hint": "tan 45° = 1, so tan²45° = 1.",
+     "check": "(1 - 1)/(1 + 1) == 0 and isclose((1 - 2)/(1 + 2), -1/3) and isclose((1 - 0.5)/(1 + 0.5), 1/3)",
+     "opts": [
+      [
+       "-1/3",
+       "TRIG-VAL-SQ"
+      ],
+      [
+       "1/3",
+       "TRIG-VAL-TABLE"
+      ],
+      [
+       "1",
+       "TRIG-VAL-ARITH"
+      ],
+      [
+       "0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi writes: 'sin(30° + 60°) = sin 30° + sin 60° = (1 + square root of 3)/2.' Which judgement is right?",
+     "hint": "What is sin 90°? Can a sine be more than 1?",
+     "check": "isclose((1 + sqrt(3))/2, 1.37, abs_tol=0.005) and isclose(0.5*sqrt(3)/2, sqrt(3)/4)",
+     "opts": [
+      [
+       "Ravi is right: the sine of a sum of two angles is the sum of their sines",
+       "TRIG-VAL-SPLIT"
+      ],
+      [
+       "Ravi is wrong: sin 90° = 0",
+       "TRIG-VAL-TABLE"
+      ],
+      [
+       "Ravi is wrong: sin(30° + 60°) = sin 30° x sin 60° = (square root of 3)/4",
+       "TRIG-VAL-SPLIT"
+      ],
+      [
+       "Ravi is wrong: sin 90° = 1, while (1 + square root of 3)/2 is about 1.37, more than any sine can be",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

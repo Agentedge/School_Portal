@@ -37,9 +37,9 @@ printed answers.
 | B | 5 | 11.2.1c | From one ratio to all the others: Example 1; Exercise 11.1 items 2, 4 and 5; the Do This on p. 294 | 12 questions drafted |
 | B | 6 | 11.2.1d | Values of expressions from a given ratio: Example 3 (i) and (ii); Exercise 11.1 items 7 and 8 | 12 questions drafted |
 | B | 7 | 11.3a | The ratios of 45 degrees from the isosceles right triangle (p. 282) | 12 questions drafted |
-| C | 8 | 11.3b | The ratios of 30 and 60 degrees from the equilateral triangle of side 2a (pp. 282-283) | to do |
-| C | 9 | 11.3c | 0 and 90 degrees: the limits, what is not defined, how sin and cos change from 0 to 90 degrees (pp. 283-286) | to do |
-| C | 10 | 11.3d | Table 11.1 and evaluating expressions; sin(A + B) is not sin A + sin B (Exercise 11.2 items 1 to 4 and 7) | to do |
+| C | 8 | 11.3b | The ratios of 30 and 60 degrees from the equilateral triangle of side 2a (pp. 282-283) | 12 questions drafted |
+| C | 9 | 11.3c | 0 and 90 degrees: the limits, what is not defined, how sin and cos change from 0 to 90 degrees (pp. 283-286) | 12 questions drafted |
+| C | 10 | 11.3d | Table 11.1 and evaluating expressions; sin(A + B) is not sin A + sin B (Exercise 11.2 items 1 to 4 and 7) | 12 questions drafted |
 | D | 11 | 11.3e | Finding sides from a known angle: Examples 4 and 5; Exercise 11.2 item 5 | to do |
 | D | 12 | 11.3f | Finding angles from sides: Example 6; Exercise 11.2 item 6; Think and Discuss p. 288 | to do |
 | D | 13 | 11.3g | Two angles from two equations: Example 7 (sin(A - B) = 1/2, cos(A + B) = 1/2) | to do |
@@ -152,3 +152,51 @@ For a teacher to confirm from the printed book:
    6 and 12, 7 and 11 (both come to 1); 11.3a questions 2, 3 and 6 with 11, and 4 with 12.
 8. Blind solve by a separate agent: 36 of 36 agreed and it found no maths errors. It raised only the give-aways in
    point 7 and asked whether p. 294 is right for the Do This (it is: that Do This sits in section 11.5).
+
+## Block C briefs
+
+Textbook facts used (pp. 282-289): the equilateral triangle ABC of side 2a; AD perpendicular to BC bisects angle A
+(angle BAD = 30°) and BC (BD = a); AD² = (2a)² - a² = 3a², AD = a x (square root of 3); sin 60° = (square root of 3)/2,
+cos 60° = 1/2, tan 60° = square root of 3; Do This: cosec 60°, sec 60°, cot 60°; Try This: the six ratios of 30°
+(pp. 282-283). Section 11.3.3: the segment AC of length r; as angle A shrinks, BC goes to 0 and AB to r: sin 0° = 0,
+cos 0° = 1, tan 0° = 0; as A grows to 90°, AB goes to 0 and BC to r: sin 90° = 1, cos 90° = 0 (pp. 283-284); Think and
+Discuss: is cosec 0° defined, is cot 0° defined, why sec 0° = 1; Try This: tan 90°, cosec 90°, sec 90°, cot 90°
+(p. 285). Table 11.1 and the Think and Discuss on how sin A and cos A change from 0° to 90° and whether A > B gives
+sin A > sin B and cos A > cos B (p. 286). Exercise 11.2 items 1 (i) to (v), 2 (choose the right option), 3, 4 and 7
+(pp. 288-289).
+
+Core ideas and must-knows:
+- 11.3b: AD halves the 60° angle and the base: BD = a, AD = a x (square root of 3); sin 30° = cos 60° = 1/2,
+  cos 30° = sin 60° = (square root of 3)/2, tan 30° = 1/(square root of 3), tan 60° = square root of 3; the reciprocals
+  turn these over; doubling the angle does not double the ratio.
+- 11.3c: sin 0° = 0, cos 0° = 1, sin 90° = 1, cos 90° = 0; any ratio that divides by 0 (cosec 0°, cot 0°, tan 90°,
+  sec 90°) is not defined, and "not defined" is not the same as 0; from 0° to 90°, sin grows from 0 to 1 and cos falls
+  from 1 to 0.
+- 11.3d: put in the table values carefully and square the whole value; sec 30° = cosec 60° = 2/(square root of 3);
+  sin(A + B) is not sin A + sin B (a sine can never be more than 1).
+
+Named mistakes: in the batch file `batches/class10_mathematics_ch11_blockC.json` (6 for 11.3b, 5 for 11.3c, 5 for 11.3d),
+each with its detailed code and the Mathematics short code.
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 11.2 or the Do This, Try This and Think and Discuss items. The
+   answers used are worked out here: item 1 (i) square root of 2, (ii) 3 x (square root of 2)/8 (see point 2),
+   (iii) 1, (iv) 2, (v) 1; item 3: 1, the same as sin 90°; item 4: yes, both sides are 0; item 7: no.
+2. Exercise 11.2 item 1 (ii) reads "cos 45° / (sec 30° cosec 60°)" online, with the sign between sec 30° and
+   cosec 60° not clear. The question writes "x" and says the sign is unclear. If the printed book has "+", the value
+   is (square root of 6)/8, about 0.31, and this question must be changed before use.
+3. Exercise 11.2 item 2 loses its plus and minus signs online, and item (iii) has two options that would be right
+   with one sign or the other. The two questions on it say "our wording" and write the signs out:
+   2 tan 30° ÷ (1 + tan²30°) = sin 60° and (1 - tan²45°) ÷ (1 + tan²45°) = 0.
+4. Table 11.1 loses its root signs online; they are put back from the working on pp. 282-283.
+5. Our own numbers, all recomputed by the checker: the equilateral triangles of side 6 cm and 10 cm, sin 30° + cos 60°,
+   the test with A = B = 30° in item 7, and the list of four expressions of which one is not defined.
+6. Every name in the questions (Sita, Hari, Ravi, Meena) is ours.
+7. For the quiz picker: 11.3c questions 3 and 12 (cosec 0° and cot 0° are not defined, for the same reason) and
+   11.3d questions 5 and 12 (sin(A + B) is not sin A + sin B) go together.
+8. Blind solve by a separate agent: 36 of 36 agreed and it found no maths errors. Fixed after it: the sign in
+   point 2 is now flagged in the question and the option that matched the plus-sign reading is replaced; 11.3c
+   question 12 now asks about cot 0° instead of repeating question 3; one option was reworded so all four start alike;
+   the wrong options of five judgement questions now carry a reason, so the right one is no longer the only long one.
+   The same length pattern is still there in some judgement questions of Blocks A and B; a reviewer may want to even
+   it out.
