@@ -62,7 +62,10 @@ and Social Studies wait for the textbooks from the school.
 | 9 Tangents and Secants to a Circle | B | 9.2.1a, 9.3a, 9.3b, 9.3.1a | drafted (48) |
 | 9 Tangents and Secants to a Circle | C | 9.3c-9.3e | drafted (36) |
 | 9 Tangents and Secants to a Circle | D | 9.4a, 9.4.1a-9.4.1c | drafted (48) |
-| 10 Mensuration | - | topic list not made yet | to do |
+| 10 Mensuration | A | 10.1a-10.1f | drafted (72) |
+| 10 Mensuration | B | 10.2a-10.2d | to do |
+| 10 Mensuration | C | 10.3a-10.3d | to do |
+| 10 Mensuration | D | 10.4a-10.4e | to do |
 | 11 Trigonometry | - | topic list not made yet | to do |
 | 12 Applications of Trigonometry | - | topic list not made yet | to do |
 | 13 Probability | - | topic list not made yet | to do |
@@ -101,6 +104,8 @@ and Social Studies wait for the textbooks from the school.
 | 10 Natural resources | - | topic list not made yet | to do |
 
 ## Run log (newest first; one line per run: date, block, questions, anything a person must look at)
+
+- 2026-12-10: Maths Ch 10 (Mensuration) topic list made (19 topics, 4 blocks, none blocked for pictures; the barrels on p. 266 are left out) and Block A (surface area or volume and the units; the formula table for the cuboid, cube, prism and pyramid; the cylinder, the cone, the sphere and hemisphere; the sphere, cylinder and cone with the same radius and height), 72 questions. Blind solve by a separate agent agreed 72 of 72; it found questions that gave away others (given new numbers) and one 'which pair' question whose right option was the only detailed one (fixed). A PERSON MUST LOOK: the online copy loses every pi sign and prints no answers for Exercise 10.1 (the answers used are worked out here); Example 3 seems to print 4 : 4 : 5 where 4 : 4 : (square root of 5) is meant; Exercise 10.1 item 2 is asked with the cylinders closed at both ends; topic 10.1b uses only the table on p. 250 with our own numbers. See the nine points for a teacher under "Block A briefs" in `briefs/class10_mathematics_ch10.md`. Blocks B to D are left.
 
 - 2026-12-10: Maths Ch 9 Block D (secant, chord, minor and major segment, semicircle and pictures made of known shapes; area of a sector and the minute hand; area of a segment = sector - triangle, Example 1 and the major segment; combined figures: Example 2, the hexagon table top, the wipers and Exercise 9.3 items 4 to 8 asked in words), 48 questions. Chapter 9 is now fully drafted: 180 questions, none loaded, none read by a teacher. Blind solve by a separate agent agreed 48 of 48; it found two rounding points (Example 2 now 161.54; Example 3 now says to round the hexagon as the book does), three questions that gave away another's answer (given new numbers or reworded), one question that needed the washbasin picture (now in words) and one Evaluate question whose right option was the only reasoned one (fixed). A PERSON MUST LOOK: no answers are printed for the Do This items or Exercise 9.3 (worked out here); the figures of Exercise 9.3 items 4 to 8 cannot be read online, so the shaded region is said in words as we take it to be (hold a question back if the book shades a different one); Example 2's printed 161.53 rounds to 161.54. See the seven points for a teacher under "Block D briefs" in `briefs/class10_mathematics_ch09.md`. Next is Chapter 10 (Mensuration), which needs its topic list first.
 

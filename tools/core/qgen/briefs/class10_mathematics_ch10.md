@@ -1,0 +1,109 @@
+# Class 10 Mathematics, Chapter 10: Mensuration
+
+Source: SCERT Telangana, *Mathematics, Class X*, first published 2014, 2024-25 impression, pp. 249-272.
+Official copy: https://scert.telangana.gov.in/pdf/publication/ebooks/10%20mathematics%20em%202024-25.pdf
+Read on 2026-12-10. No 2026-27 dated copy could be found online. The school (Stephen) confirmed on
+9 Dec 2026 that the syllabus is unchanged for 2026-27. That is his word, not a page-by-page comparison;
+a teacher should still check this topic list against the book used in class.
+
+Textbook sections (page numbers as far as the online copy shows them; they may be off by a page):
+10.1 Introduction (surface area for whitewashing a room, volume for storing grain; Try This: volume or surface area for
+water in a bottle, canvas for a tent, bags in a lorry, gas in a cylinder, match sticks in a box, paper for a gift pack,
+p. 249); pictures of combined objects (houses on pillars, a water tank on a cuboid base, a cricket bat; Try This, p. 250);
+the table of formulas for the cuboid, cube, right prism, right circular cylinder, right pyramid, right circular cone,
+sphere and hemisphere (p. 250); Examples 1 to 7 (the conical tent, the oil drums, the sphere, cylinder and cone of the
+same radius and height, the 1000 basins, the cylinder of radius 14 cm, the sphere of radius 2.1 cm, the hemisphere of
+radius 3.5 cm, pp. 251-254); Exercise 10.1 (pp. 254-255); 10.2 Surface area of the combination of solids (the ice-cream
+cone and the tanker; Think and Discuss: Saniya's toy; the toy made of a cone and a hemisphere; Try This; Think and
+Discuss: a sphere inside a cylinder, pp. 255-256); Examples 8 (the top) and 9 (the rocket, pp. 257-259); Exercise 10.2
+(p. 259); 10.3 Volume of combination of solids (the shed with machinery and workers, p. 260; Try This: the wire 5%
+thinner, the sphere and the cube with equal surfaces, p. 261); Examples 10 to 13 (the toy, the ice cream shared by
+10 children, the solid in the cylinder of water, the pencil, pp. 261-264); Exercise 10.3 (pp. 264-265); 10.4 Conversion
+of solid from one shape to another (the candle, p. 265; Think and Discuss: the barrels, p. 266); Examples 14 to 19
+(cone into sphere, hollow hemisphere into cylinder, the bowl and the bottles, sphere into wire, the lead cube and the
+balls, the wax block and the candles, pp. 266-271); Do This (the copper rod, Pravali's sump, p. 267); Exercise 10.4
+(pp. 271-272); Optional Exercise and What we have discussed (p. 272). Chapter 11 (Trigonometry) starts on p. 273.
+
+The online copy loses every pi sign in this chapter and prints no answers for any exercise, Try This, Do This or
+Think and Discuss item; only the worked examples have printed answers.
+
+## Topic list (19 topics, all unverified)
+
+| Block | Seq | Code | Topic | Status |
+|---|---|---|---|---|
+| A | 1 | 10.1a | Surface area or volume? Choosing what a situation needs, the units, and seeing an object as known solids (pp. 249-250, Try This items) | 12 questions drafted |
+| A | 2 | 10.1b | Cuboid, cube, right prism and right pyramid from the formula table (p. 250) | 12 questions drafted |
+| A | 3 | 10.1c | Right circular cylinder: base area, curved and total surface, volume (Examples 2 and 5; Exercise 10.1 items 2 and 7) | 12 questions drafted |
+| A | 4 | 10.1d | Right circular cone: slant height, curved and total surface, volume (Example 1; Exercise 10.1 items 1, 3, 5, 8, 9) | 12 questions drafted |
+| A | 5 | 10.1e | Sphere and hemisphere: surface areas and volumes (Examples 4, 6, 7) | 12 questions drafted |
+| A | 6 | 10.1f | Sphere, cylinder and cone with the same radius and height: ratios (Example 3; Exercise 10.1 items 4 and 6; Exercise 10.2 item 6; Think and Discuss p. 256) | 12 questions drafted |
+| B | 7 | 10.2a | Why surface areas do not simply add: the hidden faces; Saniya's toy, the tanker, the cone-and-hemisphere toy (pp. 255-256) | to do |
+| B | 8 | 10.2b | A cone on a hemisphere: the top of Example 8, Exercise 10.2 item 1 | to do |
+| B | 9 | 10.2c | A cylinder with hemispheres or a cone at its ends: Exercise 10.2 items 2, 3 (capsule) and 5 (tank) | to do |
+| B | 10 | 10.2d | Unequal joins and pieces taken out: the rocket (Example 9), two cubes (item 4), a hemisphere cut from a cube (item 7), hemispheres scooped from a cylinder (item 8), the golf ball (Optional item 1) | to do |
+| C | 11 | 10.3a | Volumes add: the shed, the air left after machinery and workers; the iron pillar and its weight (p. 260; Exercise 10.3 item 1) | to do |
+| C | 12 | 10.3b | Toys of three solids and sharing out: Examples 10 and 11; Exercise 10.3 item 2 | to do |
+| C | 13 | 10.3c | Volume taken away: the pencil (Example 13), conical holes (item 5), the pen stand (item 7), the largest cone from a cube (item 3) | to do |
+| C | 14 | 10.3d | Water left or water risen: Example 12; Exercise 10.3 items 4 and 6; Optional item 2 | to do |
+| D | 15 | 10.4a | Recasting keeps the volume: cone into sphere (Example 14), sphere into cylinder, three spheres into one, three cubes into one; the sphere and cube of equal surface (Try This p. 261) | to do |
+| D | 16 | 10.4b | Drawing into wire: the sphere into wire (Example 17), the copper rod (Do This), the wire 5% thinner (Try This p. 261) | to do |
+| D | 17 | 10.4c | Hollow shells and pouring liquid: Examples 15 and 16; Pravali's sump (Do This); Optional item 4 | to do |
+| D | 18 | 10.4d | How many pieces: balls from a cube, candles from wax (Examples 18, 19), cones of ice cream, coins, cones from a sphere (Exercise 10.4 items 5, 6, 8) | to do |
+| D | 19 | 10.4e | Digging and overflowing: earth from a well into a platform or an embankment, lead shots in a cone of water (Exercise 10.4 items 3, 4, 7) | to do |
+
+Not used: the Think and Discuss on p. 266 (the barrels; its numbers are only in the figure) and the Suggested Project
+on p. 272.
+
+## Block A briefs
+
+Textbook facts used (pp. 249-256, 259): surface area for covering (whitewashing, canvas, paper), volume for holding
+(water, grain, gas); the Try This list on p. 249; combined objects on p. 250 (a cricket bat with a cylindrical handle,
+a tank on a cuboid base); the table on p. 250: cuboid 2h(l + b), 2(lb + bh + hl), lbh; cube 4a², 6a², a³; right prism:
+perimeter of base x height, lateral + 2 x area of end, area of base x height; cylinder 2 pi r h, 2 pi r(r + h), pi r² h;
+right pyramid 1/2 x perimeter of base x slant height, lateral + area of base, 1/3 x area of base x height; cone pi r l,
+pi r(l + r), 1/3 pi r² h; sphere 4 pi r², 4/3 pi r³; hemisphere 2 pi r² (curved), 3 pi r² (total), 2/3 pi r³. Example 1
+(tent r = 7 m, h = 10 m, l = square root of 149, about 12.2 m; area 268.4 m²; canvas 2 m wide: 134.2 m). Example 2
+(drum diameter 2 m, height 7 m, 2 pi r(r + h) = 352/7 = 50.28 m², Rs 3 per m², 10 drums: Rs 1508.40). Example 3
+(sphere, cylinder, cone with radius r and height 2r; l = (square root of 5) r; 4 pi r², 4 pi r², (square root of 5) pi r²).
+Example 4 (1000 basins, r = 21 cm, 2 pi r² = 2772 cm², 277.2 m²). Example 5 (r = 14 cm, h = 21 cm: 616, 1848, 3080 cm²,
+12936 cm³). Example 6 (r = 2.1 cm: 55.44 cm², 38.808 cm³). Example 7 (r = 3.5 cm: 89.83 cm³, 115.5 cm²).
+Exercise 10.1 items 1 to 9; Exercise 10.2 item 6; the Think and Discuss on p. 256 (a sphere inside a cylinder).
+
+Core ideas and must-knows:
+- 10.1a: cover = area (square units), hold = volume (cubic units); 1 m² = 10000 cm²; name every solid in an object
+  (the tanker has two hemispheres; the shed has half a cylinder).
+- 10.1b: lateral surface leaves out the ends; total adds them (a prism has two ends, a pyramid one base); the pyramid's
+  volume has 1/3 and uses the height, its lateral surface uses the slant height.
+- 10.1c: radius, not diameter; curved 2 pi r h, total adds two circles; volume pi r² h; multiply by the number of
+  objects and by the rate last; work backwards from a volume or a total surface.
+- 10.1d: l is the square root of r² + h²; a cap or a tent is the curved surface only; volume has 1/3 and uses h.
+- 10.1e: sphere 4 pi r² and 4/3 pi r³; a solid hemisphere 3 pi r², an open bowl 2 pi r², volume 2/3 pi r³; doubling r
+  makes the volume 8 times.
+- 10.1f: same radius and height 2r: curved surfaces 4 : 4 : square root of 5; volumes 2 : 3 : 1; cylinder : cone = 3 : 1
+  for the same r and h; equal curved surfaces of a cylinder and a cone with the same r give l = 2h.
+
+Named mistakes: in the batch file `batches/class10_mathematics_ch10_blockA.json` (4 for 10.1a, 6 for 10.1b, 5 for 10.1c,
+6 for 10.1d, 7 for 10.1e, 5 for 10.1f), each with its detailed code and the Mathematics short code.
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 10.1, the Try This items, the Think and Discuss on p. 256 or Exercise
+   10.2 item 6. The answers used are worked out here: Exercise 10.1 item 1: 5500 cm²; item 2: 184800 cm² (see point 4);
+   item 3: 264 cm³; item 4: 1 : 2; item 5: 21 caps; item 6: 3 : 1; item 7: 21175 cm³; item 8: 301.44 m³ and 188.4 m²;
+   item 9: 37 cm. Exercise 10.2 item 6: 2 : 3 : 1. The sphere inside a cylinder: surfaces 2 : 3, volumes 2 : 3.
+2. The online copy loses every pi sign; the formulas are read from the table and the working.
+3. Example 3 prints the slant height as "5 r" and the ratio as "4 : 4 : 5"; the root sign looks lost, so it is read as
+   4 : 4 : (square root of 5). In 10.1f "4 : 4 : 5" is a wrong option (the mistake of dropping the root). Please check the
+   printed book.
+4. Exercise 10.1 item 2 does not say whether the shuttlecock cylinders are closed. The question says "closed at both
+   ends" (184800 cm²); the curved surface alone is 154000 cm² and is a wrong option. Hold it back if the book means open.
+5. Example 2 rounds 352/7 to 50.28 m² (it is 50.2857), so its answer is Rs 1508.40, not Rs 1508.57. The question tells
+   the student to use 50.28. Example 1 takes the square root of 149 as 12.2; the question says so too.
+6. The book has no worked example for the cuboid, cube, prism or pyramid in this chapter; topic 10.1b uses only the
+   table on p. 250 with our own numbers, and the slant height of a pyramid by Pythagoras (Class 9).
+7. Our own questions beyond the book's items, all recomputed by the checker: the unit changes (10.1a), working backwards
+   for a height, a radius, a side or a volume (10.1b question 8, 10.1c questions 9 and 11, 10.1e questions 8 and 11),
+   the weight of iron rods at 7.5 g per cm³ (the rate is from Exercise 10.3 item 1), the room to whitewash, the open
+   basins of radius 14 cm, the sphere of radius 5 cm and 10 cm, the cone 3 times as tall as the cylinder.
+8. Every name in the questions (Ravi, Meena, Raju, Lalitha, Sita, Gita, Hari, Chandu) is ours.
+9. For the quiz picker: 10.1c questions 5 and 6 (one rod, 50 rods), 10.1d questions 4 and 6 (one cap, 10 caps) and
+   10.1d questions 9 and 10 (the same rice heap) go together; 10.1f questions 2 and 3 lead to question 5.
