@@ -433,3 +433,15 @@ For a teacher to confirm from the printed book:
 - 2.4.1b q12 B ("B must be smaller than {1, 2, 3}"): tag PROPER to SELF. Its reason is SELF's description word for word.
 - 2.4.1c q11 A (Ravi's 12): new named mistake SET-SETS-LIST-PATTERN (STEP): guesses the number of subsets from a pattern in the first few counts instead of listing them all. It was tagged MISS.
 - Kept: 2.4.1a q6 D (P is a subset of R, picked as false) stays CHECK, though the agent said REVERSE: a student who writes the factors of 125 without 5 finds P not inside R; A and B carry REVERSE.
+
+### Block C (10 Dec 2026): tag check 170 of 180, 5 options or tags changed (the blind solve was done when the block was written)
+- 2.6.1a q11 D: option "20: any three of the six elements of A ∪ B will do" (no named mistake gives it) replaced by "3: B has 5 and 6 and one of 1, 2, 3" (MISS: drops 4 from the possible answers). Check line updated.
+- 2.6.2b q3 A ({2, 3, 4, 5} and {3, 6}): tag DIFFERENT to MISS. The 3 is easy to overlook; D, where the shared 3 is plain to see, keeps DIFFERENT.
+- 2.6.2b q3 B (the vowels and {a, b, c, d}): tag MISS to LOOK. It judges by the kind of letters.
+- 2.6.2b q6 A ("a prime number is never even"): tag MISS to LOOK. Its reason is the kind of number, not a search.
+- 2.6.2b q10 D (multiples of 3 and of 5 are "different numbers"): tag DIFFERENT to LOOK. It judges by the kind of number without looking for 15.
+- Kept: 2.6.2a q10 A (any natural number other than 2, 4, 6) stays ONESET, though the agent found no match: it looks only at A and never at B.
+- Kept: 2.6.2b q7 D ({12, 15, 18, 21}) stays MISS, though the agent said DIFFERENT: 12 sits at the end of A and the start of D and is easy to overlook; C carries DIFFERENT.
+- Kept: 2.6.3a q12 C (A = {1, 2, 4, 5, 7}) stays BOTH, though the agent said MISS: it puts both differences into A.
+- Kept: 2.6a q9 A (A ∩ B = {4}, B ∩ A = {5, 6}) stays ORDER, though the agent said CALC: its point is that swapping the sets changes the result.
+- Kept: 2.6a q11 D (B) stays ORDER, though the agent said CALC: it uses B - A in place of A - B, as if the two were the same.
