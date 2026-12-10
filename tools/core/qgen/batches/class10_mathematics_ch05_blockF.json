@@ -1,0 +1,1686 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 5,
+ "chapter_name": "Quadratic Equations",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 5.5 Nature of roots (pp. 124-127): the three cases of b² - 4ac and what the curve does in each, the name discriminant, Examples 14, 15 and 16, the Try This on p. 126 and Exercise 5.4 items 1 (i), 1 (iii), 2, 3, 4 and 5; Example 11 (pp. 120-121) is used for two questions. The three curves of pp. 124-125 are pictures and were not seen; the questions use the book's sentences about them. The online copy prints no answers for Exercise 5.4; the answers used are worked out and recomputed. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "F - the discriminant, the nature of roots, what the three cases mean for the curve, finding k for equal roots, deciding whether a situation is possible",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "5.5a",
+   "name": "The discriminant b² - 4ac: working it out",
+   "seq": 25,
+   "mistakes": [
+    {
+     "code": "ALG-QUAD-DISC-SIGNC",
+     "short": "SE",
+     "text": "Gets the sign of the 4ac part wrong: for a negative c subtracts where it should add, or turns the subtraction round"
+    },
+    {
+     "code": "ALG-QUAD-DISC-BSQ",
+     "short": "SE",
+     "text": "Handles the sign of b wrongly when squaring: takes (-4)² as -16, or forgets that b and -b have the same square"
+    },
+    {
+     "code": "ALG-QUAD-DISC-PLUS",
+     "short": "CE",
+     "text": "Uses b² + 4ac, or leaves the 4 out of 4ac"
+    },
+    {
+     "code": "ALG-QUAD-DISC-STDFORM",
+     "short": "STEP",
+     "text": "Reads a, b and c before the equation is in standard form, or takes a missing term as 1"
+    },
+    {
+     "code": "ALG-QUAD-DISC-WHAT",
+     "short": "CON",
+     "text": "Mixes the discriminant up with something else: a root, its own square root, b², or a part of the formula"
+    },
+    {
+     "code": "ALG-QUAD-DISC-FRAC",
+     "short": "CE",
+     "text": "Slips with a fraction: works out 4 × 3 × 1/3 as 36"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which expression is called the discriminant of the quadratic equation ax² + bx + c = 0?",
+     "hint": "It is the part of the quadratic formula that sits under the root sign.",
+     "opts": [
+      [
+       "b² + 4ac",
+       "ALG-QUAD-DISC-PLUS"
+      ],
+      [
+       "√(b² - 4ac)",
+       "ALG-QUAD-DISC-WHAT"
+      ],
+      [
+       "b² - 4ac",
+       null
+      ],
+      [
+       "-b/(2a)",
+       "ALG-QUAD-DISC-WHAT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 14: find the discriminant of 2x² - 4x + 3 = 0.",
+     "hint": "a = 2, b = -4, c = 3. (-4)² = 16 and 4 × 2 × 3 = 24.",
+     "check": "(-4)**2 - 4*2*3 == -8 and -16 - 24 == -40 and 16 + 24 == 40 and 16 - 2*3 == 10",
+     "opts": [
+      [
+       "-8",
+       null
+      ],
+      [
+       "-40",
+       "ALG-QUAD-DISC-BSQ"
+      ],
+      [
+       "40",
+       "ALG-QUAD-DISC-PLUS"
+      ],
+      [
+       "10",
+       "ALG-QUAD-DISC-PLUS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the discriminant of x² + 7x - 60 = 0.",
+     "hint": "a = 1, b = 7, c = -60. So b² - 4ac = 49 - 4 × 1 × (-60).",
+     "check": "7*7 - 4*1*(-60) == 289 and 49 - 240 == -191 and 49 + 60 == 109 and 17*17 == 289",
+     "opts": [
+      [
+       "-191",
+       "ALG-QUAD-DISC-SIGNC"
+      ],
+      [
+       "109",
+       "ALG-QUAD-DISC-PLUS"
+      ],
+      [
+       "17",
+       "ALG-QUAD-DISC-WHAT"
+      ],
+      [
+       "289",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why does the book call b² - 4ac the discriminant of a quadratic equation?",
+     "hint": "What does its value let us decide about the roots?",
+     "opts": [
+      [
+       "Because it is one of the two roots",
+       "ALG-QUAD-DISC-WHAT"
+      ],
+      [
+       "Because it determines whether the equation has real roots or not",
+       null
+      ],
+      [
+       "Because it is the same as b²",
+       "ALG-QUAD-DISC-WHAT"
+      ],
+      [
+       "Because it is the square root in the formula",
+       "ALG-QUAD-DISC-WHAT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the discriminant of 2x² - 3x + 5 = 0.",
+     "hint": "a = 2, b = -3, c = 5. (-3)² = 9 and 4 × 2 × 5 = 40.",
+     "check": "(-3)**2 - 4*2*5 == -31 and -9 - 40 == -49 and 9 + 40 == 49 and 9 - 2*5 == -1",
+     "opts": [
+      [
+       "-49",
+       "ALG-QUAD-DISC-BSQ"
+      ],
+      [
+       "-31",
+       null
+      ],
+      [
+       "49",
+       "ALG-QUAD-DISC-PLUS"
+      ],
+      [
+       "-1",
+       "ALG-QUAD-DISC-PLUS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Example 16: find the discriminant of 3x² - 2x + 1/3 = 0.",
+     "hint": "a = 3, b = -2, c = 1/3. 4 × 3 × 1/3 = 4.",
+     "check": "isclose((-2)**2 - 4*3*(1/3), 0, abs_tol=1e-12) and -4 - 4 == -8 and 4 + 4 == 8 and 4 - 36 == -32",
+     "opts": [
+      [
+       "-8",
+       "ALG-QUAD-DISC-BSQ"
+      ],
+      [
+       "8",
+       "ALG-QUAD-DISC-PLUS"
+      ],
+      [
+       "-32",
+       "ALG-QUAD-DISC-FRAC"
+      ],
+      [
+       "0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the discriminant of 3x(x - 2) + 6 = 0.",
+     "hint": "First multiply out: 3x² - 6x + 6 = 0. Then a = 3, b = -6, c = 6.",
+     "check": "all(3*x*(x - 2) + 6 == 3*x*x - 6*x + 6 for x in range(-6, 7)) and (-6)**2 - 4*3*6 == -36 and (-2)**2 - 4*3*6 == -68 and 36 + 72 == 108 and -36 - 72 == -108",
+     "opts": [
+      [
+       "-36",
+       null
+      ],
+      [
+       "-68",
+       "ALG-QUAD-DISC-STDFORM"
+      ],
+      [
+       "108",
+       "ALG-QUAD-DISC-PLUS"
+      ],
+      [
+       "-108",
+       "ALG-QUAD-DISC-BSQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the discriminant of 2x² - 800 = 0.",
+     "hint": "There is no x term, so b = 0. a = 2 and c = -800.",
+     "check": "0*0 - 4*2*(-800) == 6400 and 0 - 4*2*800 == -6400 and 1 - 4*2*(-800) == 6401 and 2*800 == 1600",
+     "opts": [
+      [
+       "-6400",
+       "ALG-QUAD-DISC-SIGNC"
+      ],
+      [
+       "6401",
+       "ALG-QUAD-DISC-STDFORM"
+      ],
+      [
+       "6400",
+       null
+      ],
+      [
+       "1600",
+       "ALG-QUAD-DISC-PLUS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Compare the discriminants of x² + 7x - 60 = 0 and x² - 7x - 60 = 0.",
+     "hint": "The only change is the sign of b. What happens to b²?",
+     "check": "7*7 - 4*1*(-60) == 289 and (-7)**2 - 4*1*(-60) == 289 and -49 + 240 == 191 and 49 - 240 == -191",
+     "opts": [
+      [
+       "They are equal: both are 289",
+       null
+      ],
+      [
+       "They are 289 and 191",
+       "ALG-QUAD-DISC-BSQ"
+      ],
+      [
+       "They are 289 and -289",
+       "ALG-QUAD-DISC-BSQ"
+      ],
+      [
+       "They are equal: both are -191",
+       "ALG-QUAD-DISC-SIGNC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The discriminant of 2x² + bx + 3 = 0 is 25. What can b be?",
+     "hint": "b² - 4 × 2 × 3 = 25, so b² = 49.",
+     "check": "7*7 - 4*2*3 == 25 and (-7)**2 - 4*2*3 == 25 and 1 - 24 != 25 and 25 - 24 == 1 and 49*49 - 24 != 25",
+     "opts": [
+      [
+       "7 only",
+       "ALG-QUAD-DISC-BSQ"
+      ],
+      [
+       "1 or -1",
+       "ALG-QUAD-DISC-SIGNC"
+      ],
+      [
+       "7 or -7",
+       null
+      ],
+      [
+       "49",
+       "ALG-QUAD-DISC-WHAT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For 2x² - 4x + 3 = 0 a student writes: '(-4)² = -16, so the discriminant is -16 - 24 = -40. It is negative, so there are no real roots.' Judge.",
+     "hint": "What is (-4) × (-4)?",
+     "check": "(-4)**2 == 16 and 16 - 24 == -8 and -8 < 0 and 16 + 24 == 40 and 24 - 16 == 8",
+     "opts": [
+      [
+       "Everything is right: the discriminant is -40",
+       "ALG-QUAD-DISC-BSQ"
+      ],
+      [
+       "The conclusion is right, but the value is wrong: (-4)² = 16, so the discriminant is -8",
+       null
+      ],
+      [
+       "The conclusion is wrong: the discriminant is 16 + 24 = 40, so there are real roots",
+       "ALG-QUAD-DISC-PLUS"
+      ],
+      [
+       "The conclusion is wrong: the discriminant is 24 - 16 = 8, so there are real roots",
+       "ALG-QUAD-DISC-SIGNC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Write kx(x - 2) + 6 = 0 in standard form. What is its discriminant in terms of k?",
+     "hint": "kx² - 2kx + 6 = 0, so a = k, b = -2k and c = 6.",
+     "check": "all(k*x*(x - 2) + 6 == k*x*x - 2*k*x + 6 for x in range(-6, 7) for k in range(-6, 7)) and all((-2*k)**2 - 4*k*6 == 4*k*k - 24*k for k in range(-6, 7))",
+     "opts": [
+      [
+       "4k² + 24k",
+       "ALG-QUAD-DISC-SIGNC"
+      ],
+      [
+       "4 - 24k",
+       "ALG-QUAD-DISC-STDFORM"
+      ],
+      [
+       "k² - 24k",
+       "ALG-QUAD-DISC-STDFORM"
+      ],
+      [
+       "4k² - 24k",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.5b",
+   "name": "Nature of roots from the discriminant: two distinct real roots, two equal roots, no real roots",
+   "seq": 26,
+   "mistakes": [
+    {
+     "code": "ALG-QUAD-NAT-SWAP",
+     "short": "CON",
+     "text": "Matches the discriminant to the wrong case: takes 0 as 'no real roots', or a positive value as 'equal roots'"
+    },
+    {
+     "code": "ALG-QUAD-NAT-SIGNROOT",
+     "short": "CON",
+     "text": "Takes the sign of the discriminant for the sign of the roots: positive roots, negative roots"
+    },
+    {
+     "code": "ALG-QUAD-NAT-CALC",
+     "short": "CE",
+     "text": "Works out the discriminant wrongly, or does not see how its sign follows from the signs of a, b and c"
+    },
+    {
+     "code": "ALG-QUAD-NAT-EQUALVAL",
+     "short": "CE",
+     "text": "Gives the wrong value for the equal roots: b/(2a), -b/a or 0 in place of -b/(2a)"
+    },
+    {
+     "code": "ALG-QUAD-NAT-PERFECT",
+     "short": "CON",
+     "text": "Looks for perfect squares in the wrong place: thinks the discriminant must be a perfect square, or that a perfect-square number in the equation means equal roots"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What does the book say about the roots of a quadratic equation when b² - 4ac is greater than 0?",
+     "hint": "A positive number has two different square roots, one with + and one with -.",
+     "opts": [
+      [
+       "There are two equal real roots",
+       "ALG-QUAD-NAT-SWAP"
+      ],
+      [
+       "There are two distinct real roots",
+       null
+      ],
+      [
+       "There are no real roots",
+       "ALG-QUAD-NAT-SWAP"
+      ],
+      [
+       "Both roots are positive",
+       "ALG-QUAD-NAT-SIGNROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What does the book say about the roots of a quadratic equation when b² - 4ac is equal to 0?",
+     "hint": "With 0 under the root, + and - give the same value.",
+     "opts": [
+      [
+       "There are no real roots",
+       "ALG-QUAD-NAT-SWAP"
+      ],
+      [
+       "Both roots are equal to 0",
+       "ALG-QUAD-NAT-EQUALVAL"
+      ],
+      [
+       "There are two distinct real roots",
+       "ALG-QUAD-NAT-SWAP"
+      ],
+      [
+       "There are two equal real roots",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 14: the discriminant of 2x² - 4x + 3 = 0 is -8. What is the nature of its roots?",
+     "hint": "The discriminant is negative. Can its square root be a real number?",
+     "check": "(-4)**2 - 4*2*3 == -8 and all(2*x*x - 4*x + 3 > 0 for x in range(-50, 51))",
+     "opts": [
+      [
+       "It has no real roots",
+       null
+      ],
+      [
+       "It has two distinct real roots",
+       "ALG-QUAD-NAT-CALC"
+      ],
+      [
+       "It has two equal real roots",
+       "ALG-QUAD-NAT-SWAP"
+      ],
+      [
+       "It has two negative real roots",
+       "ALG-QUAD-NAT-SIGNROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "When b² - 4ac = 0, the two roots of ax² + bx + c = 0 are equal. What is each of them?",
+     "hint": "Put 0 in place of the root in the quadratic formula.",
+     "opts": [
+      [
+       "b/(2a)",
+       "ALG-QUAD-NAT-EQUALVAL"
+      ],
+      [
+       "-b/a",
+       "ALG-QUAD-NAT-EQUALVAL"
+      ],
+      [
+       "-b/(2a)",
+       null
+      ],
+      [
+       "0",
+       "ALG-QUAD-NAT-EQUALVAL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 16: the discriminant of 3x² - 2x + 1/3 = 0 is 0. What are its roots?",
+     "hint": "Each root is -b/(2a), with b = -2 and a = 3.",
+     "check": "isclose(3*(1/3)**2 - 2*(1/3) + 1/3, 0, abs_tol=1e-12) and isclose(-(-2)/(2*3), 1/3) and abs(3*(-1/3)**2 - 2*(-1/3) + 1/3) > 0.5 and abs(3*(2/3)**2 - 2*(2/3) + 1/3) > 0.2",
+     "opts": [
+      [
+       "-1/3 and -1/3",
+       "ALG-QUAD-NAT-EQUALVAL"
+      ],
+      [
+       "2/3 and 2/3",
+       "ALG-QUAD-NAT-EQUALVAL"
+      ],
+      [
+       "1/3 and 1/3",
+       null
+      ],
+      [
+       "It has no real roots",
+       "ALG-QUAD-NAT-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the nature of the roots of 2x² - 6x + 3 = 0. If real roots exist, find them.",
+     "hint": "b² - 4ac = 36 - 24 = 12, and √12 = 2√3. So x = (6 ± 2√3)/4.",
+     "check": "(-6)**2 - 4*2*3 == 12 and isclose(2*((3 + sqrt(3))/2)**2 - 6*((3 + sqrt(3))/2) + 3, 0, abs_tol=1e-9) and isclose(2*((3 - sqrt(3))/2)**2 - 6*((3 - sqrt(3))/2) + 3, 0, abs_tol=1e-9) and 2*(3/2)**2 - 6*(3/2) + 3 != 0",
+     "opts": [
+      [
+       "Two distinct real roots: (3 + √3)/2 and (3 - √3)/2",
+       null
+      ],
+      [
+       "No real roots: the discriminant is -60",
+       "ALG-QUAD-NAT-CALC"
+      ],
+      [
+       "Two equal real roots: each is 3/2",
+       "ALG-QUAD-NAT-SWAP"
+      ],
+      [
+       "No real roots: 12 is not a perfect square",
+       "ALG-QUAD-NAT-PERFECT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the nature of the roots of 2x² - 3x + 5 = 0.",
+     "hint": "b² - 4ac = 9 - 40.",
+     "check": "(-3)**2 - 4*2*5 == -31 and all(2*x*x - 3*x + 5 > 0 for x in range(-50, 51)) and 9 + 40 == 49",
+     "opts": [
+      [
+       "Two distinct real roots: the discriminant is 49",
+       "ALG-QUAD-NAT-CALC"
+      ],
+      [
+       "Two negative real roots: the discriminant is -31",
+       "ALG-QUAD-NAT-SIGNROOT"
+      ],
+      [
+       "Two equal real roots: each is 3/4",
+       "ALG-QUAD-NAT-SWAP"
+      ],
+      [
+       "No real roots: the discriminant is -31",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The book asks for a quadratic equation that has exactly one real solution (that is, two equal real roots). Which of these is one?",
+     "hint": "Exactly one solution means two equal roots, so the discriminant must be 0.",
+     "check": "36 - 4*9 == 0 and 36 - 4*8 == 4 and 36 - 4*10 == -4 and 0 - 4*(-9) == 36 and 9 - 18 + 9 == 0",
+     "opts": [
+      [
+       "x² - 6x + 8 = 0",
+       "ALG-QUAD-NAT-SWAP"
+      ],
+      [
+       "x² - 6x + 9 = 0",
+       null
+      ],
+      [
+       "x² - 6x + 10 = 0",
+       "ALG-QUAD-NAT-SWAP"
+      ],
+      [
+       "x² - 9 = 0",
+       "ALG-QUAD-NAT-PERFECT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "What is the nature of the roots of 2x² - 2√2 x + 1 = 0?",
+     "hint": "b = -2√2, so b² = 4 × 2 = 8. And 4ac = 4 × 2 × 1.",
+     "check": "isclose((-2*sqrt(2))**2, 8) and isclose((-2*sqrt(2))**2 - 4*2*1, 0, abs_tol=1e-9) and isclose(2*(sqrt(2)/2)**2 - 2*sqrt(2)*(sqrt(2)/2) + 1, 0, abs_tol=1e-9)",
+     "opts": [
+      [
+       "No real roots: b² - 4ac = 4 - 8",
+       "ALG-QUAD-NAT-CALC"
+      ],
+      [
+       "Two distinct real roots: b² - 4ac = 16 - 8",
+       "ALG-QUAD-NAT-CALC"
+      ],
+      [
+       "No real roots, because √2 is not a rational number",
+       "ALG-QUAD-NAT-PERFECT"
+      ],
+      [
+       "Two equal real roots: b² - 4ac = 8 - 8",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Look at x² + bx + 9 = 0 for b = 6, b = 7 and b = 5. What is the nature of the roots in each case?",
+     "hint": "The discriminant is b² - 36. Work it out for 6, 7 and 5.",
+     "check": "36 - 36 == 0 and 49 - 36 > 0 and 25 - 36 < 0",
+     "opts": [
+      [
+       "Equal roots for b = 6, no real roots for b = 7, two distinct real roots for b = 5",
+       "ALG-QUAD-NAT-SWAP"
+      ],
+      [
+       "Equal roots for b = 6, two distinct real roots for b = 7, no real roots for b = 5",
+       null
+      ],
+      [
+       "Two distinct real roots for all three, because b is positive each time",
+       "ALG-QUAD-NAT-SIGNROOT"
+      ],
+      [
+       "Equal roots for all three, because 9 is a perfect square",
+       "ALG-QUAD-NAT-PERFECT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "The discriminant of x² + 7x - 60 = 0 is 289. A student says: 'It is positive, so both roots are positive.' Judge.",
+     "hint": "Find the roots: x = (-7 ± 17)/2.",
+     "check": "49 + 240 == 289 and 17*17 == 289 and 25 + 35 - 60 == 0 and 144 - 84 - 60 == 0 and (-7 + 17)/2 == 5 and (-7 - 17)/2 == -12",
+     "opts": [
+      [
+       "Right: a positive discriminant gives positive roots",
+       "ALG-QUAD-NAT-SIGNROOT"
+      ],
+      [
+       "Wrong: 289 is a perfect square, so the two roots are equal",
+       "ALG-QUAD-NAT-PERFECT"
+      ],
+      [
+       "Wrong: a positive discriminant only says the roots are real and different; here one root is negative",
+       null
+      ],
+      [
+       "Wrong: the discriminant is -191, so there are no real roots",
+       "ALG-QUAD-NAT-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In ax² + bx + c = 0 the numbers a and c have opposite signs (one is positive and the other negative). What can be said about the roots?",
+     "hint": "If a and c have opposite signs, ac is negative, so -4ac is positive. Add b², which is never negative.",
+     "check": "all(b*b - 4*a*c > 0 for a in range(1, 6) for c in range(-5, 0) for b in range(-6, 7)) and all(b*b - 4*a*c > 0 for a in range(-5, 0) for c in range(1, 6) for b in range(-6, 7))",
+     "opts": [
+      [
+       "There are always two distinct real roots",
+       null
+      ],
+      [
+       "There are never any real roots, because one of a and c is negative",
+       "ALG-QUAD-NAT-SIGNROOT"
+      ],
+      [
+       "There are always two equal real roots",
+       "ALG-QUAD-NAT-SWAP"
+      ],
+      [
+       "Nothing can be said without the value of b",
+       "ALG-QUAD-NAT-CALC"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.5c",
+   "name": "What the three cases mean for the curve: cuts the X-axis at two points, touches it, or does neither",
+   "seq": 27,
+   "mistakes": [
+    {
+     "code": "ALG-QUAD-CURVE-SWAPCASE",
+     "short": "CON",
+     "text": "Matches the wrong picture to the case: mixes up cutting at two points, touching at one point and not meeting the X-axis"
+    },
+    {
+     "code": "ALG-QUAD-CURVE-YAXIS",
+     "short": "CON",
+     "text": "Looks at the Y-axis in place of the X-axis, or takes the constant term (where the curve meets the Y-axis) as a root"
+    },
+    {
+     "code": "ALG-QUAD-CURVE-COUNT",
+     "short": "CON",
+     "text": "Gives a wrong number of common points: counts a touching point twice, or reads a number of the equation as the count"
+    },
+    {
+     "code": "ALG-QUAD-CURVE-LINK",
+     "short": "CON",
+     "text": "Does not link the roots with the curve: thinks that with no real roots there is no curve, or that the roots have nothing to do with the graph"
+    },
+    {
+     "code": "ALG-QUAD-CURVE-DISCVAL",
+     "short": "CE",
+     "text": "Works out the discriminant wrongly and so chooses the wrong picture"
+    },
+    {
+     "code": "ALG-QUAD-CURVE-TURN",
+     "short": "CON",
+     "text": "Takes the lowest or highest point of the curve as the root"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Where on the curve of y = ax² + bx + c do we find the real roots of ax² + bx + c = 0?",
+     "hint": "At a root the value of the polynomial is 0. On which axis is y = 0?",
+     "opts": [
+      [
+       "Where the curve meets the X-axis",
+       null
+      ],
+      [
+       "Where the curve meets the Y-axis",
+       "ALG-QUAD-CURVE-YAXIS"
+      ],
+      [
+       "At the lowest or highest point of the curve",
+       "ALG-QUAD-CURVE-TURN"
+      ],
+      [
+       "Nowhere: the roots have nothing to do with the curve",
+       "ALG-QUAD-CURVE-LINK"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "When b² - 4ac is greater than 0, what does the book say about the curve of the quadratic equation?",
+     "hint": "Two distinct real roots mean two different points with y = 0.",
+     "opts": [
+      [
+       "It touches the X-axis at one point",
+       "ALG-QUAD-CURVE-SWAPCASE"
+      ],
+      [
+       "It cuts the X-axis at two distinct points",
+       null
+      ],
+      [
+       "It neither cuts nor touches the X-axis",
+       "ALG-QUAD-CURVE-SWAPCASE"
+      ],
+      [
+       "It cuts the Y-axis at two distinct points",
+       "ALG-QUAD-CURVE-YAXIS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "When b² - 4ac is equal to 0, what does the book say about the curve of the quadratic equation?",
+     "hint": "The two roots are equal, so the two meeting points fall together.",
+     "opts": [
+      [
+       "It cuts the X-axis at two distinct points",
+       "ALG-QUAD-CURVE-SWAPCASE"
+      ],
+      [
+       "It neither cuts nor touches the X-axis",
+       "ALG-QUAD-CURVE-SWAPCASE"
+      ],
+      [
+       "It touches the X-axis at one point",
+       null
+      ],
+      [
+       "It touches the X-axis at two points",
+       "ALG-QUAD-CURVE-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "When b² - 4ac is less than 0, what does the book say about the curve of the quadratic equation?",
+     "hint": "No real roots means there is no point on the curve with y = 0.",
+     "opts": [
+      [
+       "It touches the X-axis at one point",
+       "ALG-QUAD-CURVE-SWAPCASE"
+      ],
+      [
+       "There is no curve to draw",
+       "ALG-QUAD-CURVE-LINK"
+      ],
+      [
+       "It cuts the X-axis at two points on the negative side",
+       "ALG-QUAD-CURVE-SWAPCASE"
+      ],
+      [
+       "It neither cuts nor touches the X-axis",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The discriminant of 2x² - 4x + 3 = 0 is -8 (Example 14). What does this say about the curve y = 2x² - 4x + 3?",
+     "hint": "A negative discriminant means no real roots.",
+     "check": "(-4)**2 - 4*2*3 == -8 and all(2*x*x - 4*x + 3 > 0 for x in range(-50, 51)) and 2*0 - 4*0 + 3 == 3",
+     "opts": [
+      [
+       "It cuts the X-axis at two distinct points",
+       "ALG-QUAD-CURVE-DISCVAL"
+      ],
+      [
+       "It touches the X-axis at one point",
+       "ALG-QUAD-CURVE-SWAPCASE"
+      ],
+      [
+       "It does not meet the Y-axis at all",
+       "ALG-QUAD-CURVE-YAXIS"
+      ],
+      [
+       "It does not meet the X-axis at all",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "How does the curve y = x² - 6x + 9 meet the X-axis?",
+     "hint": "b² - 4ac = 36 - 36 = 0, and the equal roots are -b/(2a) = 3.",
+     "check": "(-6)**2 - 4*1*9 == 0 and 9 - 18 + 9 == 0 and all(x*x - 6*x + 9 >= 0 for x in range(-50, 51)) and (-3)**2 - 6*(-3) + 9 != 0 and 0 - 0 + 9 == 9 and -36 - 36 == -72",
+     "opts": [
+      [
+       "It cuts the X-axis at two points, where x = 3 and x = -3",
+       "ALG-QUAD-CURVE-COUNT"
+      ],
+      [
+       "It does not meet the X-axis, because the discriminant is -72",
+       "ALG-QUAD-CURVE-DISCVAL"
+      ],
+      [
+       "It touches the X-axis at one point, where x = 3",
+       null
+      ],
+      [
+       "It touches the X-axis at one point, where x = 9",
+       "ALG-QUAD-CURVE-YAXIS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "How does the curve y = x² + 7x - 60 meet the X-axis?",
+     "hint": "b² - 4ac = 49 + 240 = 289 = 17², so the roots are (-7 ± 17)/2.",
+     "check": "49 - 4*1*(-60) == 289 and 25 + 35 - 60 == 0 and 144 - 84 - 60 == 0 and 49 - 240 == -191 and 0 + 0 - 60 == -60",
+     "opts": [
+      [
+       "It touches the X-axis at one point",
+       "ALG-QUAD-CURVE-SWAPCASE"
+      ],
+      [
+       "It cuts the X-axis at two points, where x = 5 and x = -12",
+       null
+      ],
+      [
+       "It does not meet the X-axis, because the discriminant is -191",
+       "ALG-QUAD-CURVE-DISCVAL"
+      ],
+      [
+       "It cuts the X-axis at one point, where x = -60",
+       "ALG-QUAD-CURVE-YAXIS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The whole curve of y = ax² + bx + c lies above the X-axis and never reaches it. What does this tell us about ax² + bx + c = 0?",
+     "hint": "If the curve never reaches the X-axis, y is never 0.",
+     "check": "all(x*x + 4*x + 5 > 0 for x in range(-50, 51)) and 16 - 4*1*5 < 0 and 36 - 4*1*9 == 0 and 9 - 18 + 9 == 0 and 49 + 240 > 0 and 25 + 35 - 60 == 0",
+     "opts": [
+      [
+       "It has no real roots, so b² - 4ac is less than 0",
+       null
+      ],
+      [
+       "It has two equal real roots, so b² - 4ac = 0",
+       "ALG-QUAD-CURVE-SWAPCASE"
+      ],
+      [
+       "It has two distinct positive roots, because the curve is above the axis",
+       "ALG-QUAD-CURVE-SWAPCASE"
+      ],
+      [
+       "Nothing: such a curve has no discriminant",
+       "ALG-QUAD-CURVE-LINK"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "How many points does the curve y = 2x² - 6x + 3 have in common with the X-axis?",
+     "hint": "b² - 4ac = 36 - 24 = 12. Which case is this?",
+     "check": "(-6)**2 - 4*2*3 == 12 and isclose(2*((3 + sqrt(3))/2)**2 - 6*((3 + sqrt(3))/2) + 3, 0, abs_tol=1e-9) and isclose(2*((3 - sqrt(3))/2)**2 - 6*((3 - sqrt(3))/2) + 3, 0, abs_tol=1e-9) and -36 - 24 < 0",
+     "opts": [
+      [
+       "1",
+       "ALG-QUAD-CURVE-SWAPCASE"
+      ],
+      [
+       "2",
+       null
+      ],
+      [
+       "0",
+       "ALG-QUAD-CURVE-DISCVAL"
+      ],
+      [
+       "3",
+       "ALG-QUAD-CURVE-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The curve y = x² - 4x + c touches the X-axis at one point. What is c?",
+     "hint": "Touching at one point means b² - 4ac = 0, that is 16 - 4c = 0.",
+     "check": "(-4)**2 - 4*1*4 == 0 and 4 - 8 + 4 == 0 and 16 - 4*16 != 0 and 16 - 4*(-4) != 0 and 16 - 4*0 > 0",
+     "opts": [
+      [
+       "4",
+       null
+      ],
+      [
+       "16",
+       "ALG-QUAD-CURVE-DISCVAL"
+      ],
+      [
+       "-4",
+       "ALG-QUAD-CURVE-DISCVAL"
+      ],
+      [
+       "0",
+       "ALG-QUAD-CURVE-SWAPCASE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A student says: 'x² + 4x + 5 = 0 has no real roots, so the curve y = x² + 4x + 5 cannot be drawn.' Judge.",
+     "hint": "Find y for x = 0, x = -1 and x = -2. Are these points you can plot?",
+     "check": "16 - 4*5 == -4 and all(x*x + 4*x + 5 >= 1 for x in range(-50, 51)) and 0 + 0 + 5 == 5 and 4 - 8 + 5 == 1 and 1 - 4 + 5 == 2",
+     "opts": [
+      [
+       "Right: without real roots there are no points to plot",
+       "ALG-QUAD-CURVE-LINK"
+      ],
+      [
+       "Wrong: the curve touches the X-axis where x = -2",
+       "ALG-QUAD-CURVE-TURN"
+      ],
+      [
+       "Wrong: the curve cuts the X-axis where x = 5",
+       "ALG-QUAD-CURVE-YAXIS"
+      ],
+      [
+       "Wrong: the curve can be drawn, but it never meets the X-axis",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The curve y = x² + bx + 9 cuts the X-axis at two distinct points. Which of these values can b have?",
+     "hint": "Two distinct points need b² - 36 to be greater than 0.",
+     "check": "49 - 36 > 0 and 36 - 36 == 0 and 25 - 36 < 0 and 9 - 36 < 0",
+     "opts": [
+      [
+       "6",
+       "ALG-QUAD-CURVE-SWAPCASE"
+      ],
+      [
+       "5",
+       "ALG-QUAD-CURVE-SWAPCASE"
+      ],
+      [
+       "7",
+       null
+      ],
+      [
+       "3",
+       "ALG-QUAD-CURVE-DISCVAL"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.5d",
+   "name": "Finding k so that the roots are equal",
+   "seq": 28,
+   "mistakes": [
+    {
+     "code": "ALG-QUAD-FINDK-COND",
+     "short": "CON",
+     "text": "Uses the wrong condition for equal roots, or reads the sign of the discriminant the wrong way round"
+    },
+    {
+     "code": "ALG-QUAD-FINDK-ONEK",
+     "short": "CON",
+     "text": "Handles the two signs wrongly: gives only the positive k where both fit, or adds a negative k that does not fit"
+    },
+    {
+     "code": "ALG-QUAD-FINDK-KZERO",
+     "short": "CON",
+     "text": "Keeps a k that makes the equation no longer quadratic, or throws out a k that is allowed"
+    },
+    {
+     "code": "ALG-QUAD-FINDK-EXPAND",
+     "short": "STEP",
+     "text": "Does not multiply out to standard form correctly, so reads b wrongly"
+    },
+    {
+     "code": "ALG-QUAD-FINDK-ARITH",
+     "short": "CE",
+     "text": "Slips in the arithmetic: the 4ac part, the square root, a sign, or the value of the equal root"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which condition makes the two roots of ax² + bx + c = 0 equal?",
+     "hint": "The two roots differ only in ± the root of the discriminant.",
+     "opts": [
+      [
+       "b² - 4ac > 0",
+       "ALG-QUAD-FINDK-COND"
+      ],
+      [
+       "b² - 4ac < 0",
+       "ALG-QUAD-FINDK-COND"
+      ],
+      [
+       "b = c",
+       "ALG-QUAD-FINDK-COND"
+      ],
+      [
+       "b² - 4ac = 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the discriminant of 2x² + kx + 3 = 0 in terms of k?",
+     "hint": "a = 2, b = k, c = 3. So b² - 4ac = k² - 4 × 2 × 3.",
+     "check": "all(k*k - 4*2*3 == k*k - 24 for k in range(-6, 7)) and 4*2*3 == 24",
+     "opts": [
+      [
+       "k² + 24",
+       "ALG-QUAD-FINDK-ARITH"
+      ],
+      [
+       "k - 24",
+       "ALG-QUAD-FINDK-ARITH"
+      ],
+      [
+       "k² - 24",
+       null
+      ],
+      [
+       "k² - 12",
+       "ALG-QUAD-FINDK-ARITH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "2x² + kx + 3 = 0 has two equal roots when k² - 24 = 0. What are the values of k?",
+     "hint": "k² = 24, and √24 = 2√6. Remember both signs.",
+     "check": "isclose((2*sqrt(6))**2, 24) and isclose((-2*sqrt(6))**2, 24) and 12*12 != 24 and 24*24 != 24",
+     "opts": [
+      [
+       "2√6 only",
+       "ALG-QUAD-FINDK-ONEK"
+      ],
+      [
+       "2√6 or -2√6",
+       null
+      ],
+      [
+       "12 or -12",
+       "ALG-QUAD-FINDK-ARITH"
+      ],
+      [
+       "24 or -24",
+       "ALG-QUAD-FINDK-ARITH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For which values of k does x² + kx + 9 = 0 have two equal roots?",
+     "hint": "k² - 4 × 1 × 9 = 0, so k² = 36.",
+     "check": "6*6 - 36 == 0 and (-6)**2 - 36 == 0 and 3*3 - 36 != 0 and 36*36 - 36 != 0",
+     "opts": [
+      [
+       "6 or -6",
+       null
+      ],
+      [
+       "6 only",
+       "ALG-QUAD-FINDK-ONEK"
+      ],
+      [
+       "3 or -3",
+       "ALG-QUAD-FINDK-ARITH"
+      ],
+      [
+       "36 or -36",
+       "ALG-QUAD-FINDK-ARITH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is kx(x - 2) + 6 = 0 in standard form?",
+     "hint": "Multiply kx by x and by -2.",
+     "check": "all(k*x*(x - 2) + 6 == k*x*x - 2*k*x + 6 for x in range(-6, 7) for k in range(-6, 7))",
+     "opts": [
+      [
+       "kx² - 2kx + 6 = 0",
+       null
+      ],
+      [
+       "kx² - 2x + 6 = 0",
+       "ALG-QUAD-FINDK-EXPAND"
+      ],
+      [
+       "kx² - 2k + 6 = 0",
+       "ALG-QUAD-FINDK-EXPAND"
+      ],
+      [
+       "kx - 2kx + 6 = 0",
+       "ALG-QUAD-FINDK-EXPAND"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "For which value of k does kx(x - 2) + 6 = 0 have two equal roots? (k is not 0.)",
+     "hint": "kx² - 2kx + 6 = 0: the discriminant is 4k² - 24k = 4k(k - 6).",
+     "check": "(-2*6)**2 - 4*6*6 == 0 and all(((-2*k)**2 - 4*k*6 == 0) == (k in (0, 6)) for k in range(-20, 21)) and isclose(4 - 24*(1/6), 0, abs_tol=1e-12) and (12)**2 - 4*(-6)*6 != 0",
+     "opts": [
+      [
+       "0 or 6",
+       "ALG-QUAD-FINDK-KZERO"
+      ],
+      [
+       "6",
+       null
+      ],
+      [
+       "1/6",
+       "ALG-QUAD-FINDK-EXPAND"
+      ],
+      [
+       "6 or -6",
+       "ALG-QUAD-FINDK-ONEK"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "x² + kx + 9 = 0 has equal roots for k = 6 and for k = -6. What is the equal root in each case?",
+     "hint": "The equal root is -b/(2a) = -k/2.",
+     "check": "9 - 18 + 9 == 0 and (-3)**2 + 6*(-3) + 9 == 0 and 3*3 - 6*3 + 9 == 0 and 3*3 + 6*3 + 9 != 0",
+     "opts": [
+      [
+       "3 when k = 6, and -3 when k = -6",
+       "ALG-QUAD-FINDK-ARITH"
+      ],
+      [
+       "3 in both cases",
+       "ALG-QUAD-FINDK-ONEK"
+      ],
+      [
+       "-3 when k = 6, and 3 when k = -6",
+       null
+      ],
+      [
+       "9 in both cases",
+       "ALG-QUAD-FINDK-ARITH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "For which value of k does kx² - 12x + 9 = 0 have two equal roots?",
+     "hint": "(-12)² - 4 × k × 9 = 0, so 144 = 36k.",
+     "check": "(-12)**2 - 4*4*9 == 0 and 144 - 4*(-4)*9 != 0 and 144 - 4*16*9 != 0 and all((2*x - 3)**2 == 4*x*x - 12*x + 9 for x in range(-6, 7))",
+     "opts": [
+      [
+       "-4",
+       "ALG-QUAD-FINDK-ARITH"
+      ],
+      [
+       "16",
+       "ALG-QUAD-FINDK-ARITH"
+      ],
+      [
+       "4 or -4",
+       "ALG-QUAD-FINDK-ONEK"
+      ],
+      [
+       "4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For which k does x² - 4x + k = 0 have two equal roots, and what is each root?",
+     "hint": "16 - 4k = 0 gives k. Then each root is -b/(2a) = 4/2.",
+     "check": "16 - 4*4 == 0 and 4 - 8 + 4 == 0 and (-2)**2 - 4*(-2) + 4 != 0 and 16 - 4*(-4) != 0 and 16 - 4*16 != 0",
+     "opts": [
+      [
+       "k = -4; each root is 2",
+       "ALG-QUAD-FINDK-ARITH"
+      ],
+      [
+       "k = 16; each root is 4",
+       "ALG-QUAD-FINDK-ARITH"
+      ],
+      [
+       "k = 4; each root is 2",
+       null
+      ],
+      [
+       "k = 4 or -4; each root is 2",
+       "ALG-QUAD-FINDK-ONEK"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For kx(x - 2) + 6 = 0 a student sets the discriminant 4k² - 24k equal to 0 and answers: 'k = 0 or k = 6.' Judge.",
+     "hint": "Put k = 0 into kx(x - 2) + 6 = 0. What is left?",
+     "check": "all(((-2*k)**2 - 4*k*6 == 0) == (k in (0, 6)) for k in range(-20, 21)) and 0*5*(5 - 2) + 6 == 6 and 6*1*(1 - 2) + 6 == 0",
+     "opts": [
+      [
+       "Right: both values make the discriminant 0, so both fit",
+       "ALG-QUAD-FINDK-KZERO"
+      ],
+      [
+       "Wrong: only k = 0 fits, because then both roots are 0",
+       "ALG-QUAD-FINDK-KZERO"
+      ],
+      [
+       "Wrong: equal roots need 4k² - 24k to be greater than 0",
+       "ALG-QUAD-FINDK-COND"
+      ],
+      [
+       "Wrong: with k = 0 the equation is not quadratic. Only k = 6 fits",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For which values of k does (k + 1)x² - 2(k - 1)x + 1 = 0 have two equal roots? (k is not -1.)",
+     "hint": "b² - 4ac = 4(k - 1)² - 4(k + 1) = 4(k² - 3k).",
+     "check": "all(((-2*(k - 1))**2 - 4*(k + 1)*1 == 0) == (k in (0, 3)) for k in range(-20, 21)) and all((-2*(k - 1))**2 - 4*(k + 1) == 4*(k*k - 3*k) for k in range(-6, 7)) and all((x + 1)**2 == x*x + 2*x + 1 for x in range(-6, 7)) and all((2*x - 1)**2 == 4*x*x - 4*x + 1 for x in range(-6, 7))",
+     "opts": [
+      [
+       "0 or 3",
+       null
+      ],
+      [
+       "3 only",
+       "ALG-QUAD-FINDK-KZERO"
+      ],
+      [
+       "1 or -1",
+       "ALG-QUAD-FINDK-EXPAND"
+      ],
+      [
+       "0 or -3",
+       "ALG-QUAD-FINDK-ARITH"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "2x² + kx + 3 = 0 has equal roots when k² = 24. What is the nature of its roots when k = 5, and when k = 4?",
+     "hint": "Work out k² - 24 for k = 5 and for k = 4.",
+     "check": "25 - 24 > 0 and 16 - 24 < 0 and 2 - 5 + 3 == 0 and all(2*x*x + 4*x + 3 > 0 for x in range(-50, 51))",
+     "opts": [
+      [
+       "No real roots for k = 5; two distinct real roots for k = 4",
+       "ALG-QUAD-FINDK-COND"
+      ],
+      [
+       "Two distinct real roots for k = 5; no real roots for k = 4",
+       null
+      ],
+      [
+       "Equal roots for both, because 5 and 4 are close to √24",
+       "ALG-QUAD-FINDK-ARITH"
+      ],
+      [
+       "Two distinct real roots for both, because k is positive",
+       "ALG-QUAD-FINDK-COND"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.5e",
+   "name": "Is the situation possible? Using the discriminant on a story",
+   "seq": 29,
+   "mistakes": [
+    {
+     "code": "ALG-QUAD-POSS-NOCHECK",
+     "short": "CON",
+     "text": "Answers without working out the discriminant: assumes every story has an answer, guesses numbers, or copies the result of another story"
+    },
+    {
+     "code": "ALG-QUAD-POSS-CASE",
+     "short": "CON",
+     "text": "Reads the discriminant wrongly for the story: takes 0 as impossible, a negative value as possible, or two roots as two different answers when they are equal"
+    },
+    {
+     "code": "ALG-QUAD-POSS-SETUP",
+     "short": "CON",
+     "text": "Writes the story wrongly: the whole perimeter in place of half, the wrong side as hypotenuse, only one age moved back by 4 years"
+    },
+    {
+     "code": "ALG-QUAD-POSS-CALC",
+     "short": "CE",
+     "text": "Slips in the arithmetic of the equation or of the discriminant"
+    },
+    {
+     "code": "ALG-QUAD-POSS-KEEPNEG",
+     "short": "CON",
+     "text": "Does not test the roots against the story: accepts a negative distance or drops its minus sign"
+    },
+    {
+     "code": "ALG-QUAD-POSS-NOTASKED",
+     "short": "STEP",
+     "text": "Gives a quantity that was not asked"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 15: gates A and B are at the two ends of a diameter of a circular park, and AB = 13 m. A pole P on the boundary is x m from B and (x + 7) m from A. The angle at P is 90°. Which equation follows?",
+     "hint": "AB is the hypotenuse of the right triangle APB.",
+     "check": "5*5 + 12*12 == 13*13 and 5 + 12 != 13 and 5*5 + 12*12 != 13 and 5*5 + 13*13 != 12*12",
+     "opts": [
+      [
+       "x + (x + 7) = 13",
+       "ALG-QUAD-POSS-SETUP"
+      ],
+      [
+       "x² + (x + 7)² = 13",
+       "ALG-QUAD-POSS-SETUP"
+      ],
+      [
+       "x² + (x + 7)² = 13²",
+       null
+      ],
+      [
+       "x² + 13² = (x + 7)²",
+       "ALG-QUAD-POSS-SETUP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In Example 15 the equation becomes x² + 7x - 60 = 0. Is it possible to place the pole as asked?",
+     "hint": "b² - 4ac = 49 + 240. Is it negative, zero or positive?",
+     "check": "all(x*x + (x + 7)**2 - 169 == 2*(x*x + 7*x - 60) for x in range(-6, 7)) and 49 - 4*1*(-60) == 289 and 49 - 240 == -191",
+     "opts": [
+      [
+       "No: the discriminant is -191, which is negative",
+       "ALG-QUAD-POSS-CALC"
+      ],
+      [
+       "Yes: the discriminant is 289, so there are real roots, and one of them is positive",
+       null
+      ],
+      [
+       "No: the discriminant is 289, which is not 0",
+       "ALG-QUAD-POSS-CASE"
+      ],
+      [
+       "Yes: every story has an answer, so no check is needed",
+       "ALG-QUAD-POSS-NOCHECK"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In Example 15, x m is the distance of the pole from gate B and (x + 7) m is its distance from gate A. The roots of x² + 7x - 60 = 0 are 5 and -12. How far is the pole from each gate?",
+     "hint": "A distance cannot be negative. Then add 7 for the other gate.",
+     "check": "25 + 35 - 60 == 0 and 144 - 84 - 60 == 0 and 5*5 + 12*12 == 169 and 12 - 5 == 7",
+     "opts": [
+      [
+       "12 m from B and 19 m from A",
+       "ALG-QUAD-POSS-KEEPNEG"
+      ],
+      [
+       "5 m from B and 7 m from A",
+       "ALG-QUAD-POSS-NOTASKED"
+      ],
+      [
+       "5 m from B and 13 m from A",
+       "ALG-QUAD-POSS-SETUP"
+      ],
+      [
+       "5 m from B and 12 m from A",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A rectangular mango grove is to have its length twice its breadth and an area of 800 m². If the breadth is x m, which equation says this?",
+     "hint": "Length = 2x. Area = length × breadth.",
+     "check": "20*(2*20) == 800 and 20*20 != 800 and 20 + 2*20 != 800 and 2*(20 + 40) != 800",
+     "opts": [
+      [
+       "2x² = 800",
+       null
+      ],
+      [
+       "x² = 800",
+       "ALG-QUAD-POSS-SETUP"
+      ],
+      [
+       "3x = 800",
+       "ALG-QUAD-POSS-SETUP"
+      ],
+      [
+       "6x = 800",
+       "ALG-QUAD-POSS-SETUP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Is it possible to design a rectangular mango grove whose length is twice its breadth and whose area is 800 m²? If so, what are its breadth and length?",
+     "hint": "2x² - 800 = 0 has a = 2, b = 0, c = -800, so the discriminant is 6400. Then x² = 400.",
+     "check": "0*0 - 4*2*(-800) == 6400 and 20*40 == 800 and 40 == 2*20 and 400*800 != 800",
+     "opts": [
+      [
+       "Yes: breadth 400 m and length 800 m",
+       "ALG-QUAD-POSS-CALC"
+      ],
+      [
+       "Yes: breadth 20 m and length 40 m",
+       null
+      ],
+      [
+       "No: the discriminant is -6400",
+       "ALG-QUAD-POSS-CALC"
+      ],
+      [
+       "Yes: breadth 40 m and length 20 m",
+       "ALG-QUAD-POSS-SETUP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The sum of the ages of two friends is 20 years. Four years ago the product of their ages (in years) was 48. If one friend is x years old now, which equation says this?",
+     "hint": "The other friend is 20 - x now. Four years ago they were x - 4 and 20 - x - 4.",
+     "check": "all((x - 4)*(16 - x) - 48 == -(x*x - 20*x + 112) for x in range(-6, 7)) and (20 - 7) - 4 == 16 - 7",
+     "opts": [
+      [
+       "(x - 4)(16 - x) = 48",
+       null
+      ],
+      [
+       "(x - 4)(20 - x) = 48",
+       "ALG-QUAD-POSS-SETUP"
+      ],
+      [
+       "x(20 - x) = 48",
+       "ALG-QUAD-POSS-SETUP"
+      ],
+      [
+       "(x - 4)(24 - x) = 48",
+       "ALG-QUAD-POSS-SETUP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For the two friends, (x - 4)(16 - x) = 48 becomes x² - 20x + 112 = 0. Is the situation possible?",
+     "hint": "b² - 4ac = 400 - 448.",
+     "check": "(-20)**2 - 4*1*112 == -48 and all(x*x - 20*x + 112 > 0 for x in range(-50, 51)) and 400 + 448 == 848",
+     "opts": [
+      [
+       "Yes: the discriminant is 848, so there are two real roots",
+       "ALG-QUAD-POSS-CALC"
+      ],
+      [
+       "Yes: two ages can always be found for a given sum and product",
+       "ALG-QUAD-POSS-NOCHECK"
+      ],
+      [
+       "No: the discriminant is -48, so there are no real roots",
+       null
+      ],
+      [
+       "Yes: the discriminant is -48, and a negative discriminant gives two ages",
+       "ALG-QUAD-POSS-CASE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A rectangular park is to have a perimeter of 80 m and an area of 400 m². If its length is x m, which equation says this?",
+     "hint": "Length + breadth is half the perimeter, so the breadth is 40 - x.",
+     "check": "2*(20 + 20) == 80 and 20*(40 - 20) == 400 and 20*(80 - 20) != 400 and 20*(40 + 20) != 400 and 2*20*(40 - 20) != 400",
+     "opts": [
+      [
+       "x(80 - x) = 400",
+       "ALG-QUAD-POSS-SETUP"
+      ],
+      [
+       "x(40 + x) = 400",
+       "ALG-QUAD-POSS-SETUP"
+      ],
+      [
+       "2x(40 - x) = 400",
+       "ALG-QUAD-POSS-SETUP"
+      ],
+      [
+       "x(40 - x) = 400",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For the park with a perimeter of 80 m and an area of 400 m², x(40 - x) = 400 becomes x² - 40x + 400 = 0. Is such a park possible?",
+     "hint": "b² - 4ac = 1600 - 1600 = 0, so the two roots are equal: x = 20.",
+     "check": "(-40)**2 - 4*1*400 == 0 and 400 - 800 + 400 == 0 and 2*(20 + 20) == 80 and 20*20 == 400 and 2*(40 + 10) != 80",
+     "opts": [
+      [
+       "No: the discriminant is 0, so there are no roots",
+       "ALG-QUAD-POSS-CASE"
+      ],
+      [
+       "Yes: length 40 m and breadth 10 m",
+       "ALG-QUAD-POSS-NOCHECK"
+      ],
+      [
+       "Yes: there are two different parks, because a quadratic equation has two roots",
+       "ALG-QUAD-POSS-CASE"
+      ],
+      [
+       "Yes: length 20 m and breadth 20 m, so the park is a square",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The sum of the ages of two friends is 20 years. Four years ago the product of their ages was 32. Is this possible? If so, what are their ages now?",
+     "hint": "(x - 4)(16 - x) = 32 becomes x² - 20x + 96 = 0. Its discriminant is 400 - 384.",
+     "check": "all((x - 4)*(16 - x) - 32 == -(x*x - 20*x + 96) for x in range(-6, 7)) and 400 - 4*96 == 16 and 144 - 240 + 96 == 0 and 64 - 160 + 96 == 0 and (12 - 4)*(8 - 4) == 32 and (16 - 4)*(4 - 4) != 32",
+     "opts": [
+      [
+       "No: for two friends with a sum of 20 the discriminant is always negative",
+       "ALG-QUAD-POSS-NOCHECK"
+      ],
+      [
+       "Yes: 16 years and 4 years",
+       "ALG-QUAD-POSS-CALC"
+      ],
+      [
+       "Yes: 12 years and 8 years",
+       null
+      ],
+      [
+       "Yes: 8 years and 4 years",
+       "ALG-QUAD-POSS-NOTASKED"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A rectangular park must have a perimeter of 80 m. For which areas A (in m²) is such a park possible?",
+     "hint": "x(40 - x) = A gives x² - 40x + A = 0. Real roots need 1600 - 4A to be 0 or more.",
+     "check": "all(((-40)**2 - 4*A >= 0) == (A <= 400) for A in range(1, 1000)) and 1600 - 4*400 == 0 and 1600 - 4*300 > 0 and 1600 - 4*500 < 0 and 30*10 == 300 and 2*(30 + 10) == 80",
+     "opts": [
+      [
+       "For every area greater than 0 and up to 400 m², and for none above it",
+       null
+      ],
+      [
+       "Only for an area of exactly 400 m²",
+       "ALG-QUAD-POSS-CASE"
+      ],
+      [
+       "For every area: a larger area only needs longer sides",
+       "ALG-QUAD-POSS-NOCHECK"
+      ],
+      [
+       "Only for areas above 400 m²",
+       "ALG-QUAD-POSS-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "In the park of Example 15 (diameter AB = 13 m) the pole is now wanted with its distances from the two gates differing by 14 m. With x m the distance from B, x² + (x + 14)² = 13² becomes 2x² + 28x + 27 = 0, and its discriminant is 568. A student says: 'The discriminant is positive, so it is possible.' Judge.",
+     "hint": "The sum of the two roots is -28/2 = -14 and their product is 27/2. What does that say about their signs?",
+     "check": "all(x*x + (x + 14)**2 - 169 == 2*x*x + 28*x + 27 for x in range(-6, 7)) and 28*28 - 4*2*27 == 568 and (-28 + sqrt(568))/4 < 0 and (-28 - sqrt(568))/4 < 0 and 784 + 216 == 1000",
+     "opts": [
+      [
+       "Right: a positive discriminant always means the situation is possible",
+       "ALG-QUAD-POSS-KEEPNEG"
+      ],
+      [
+       "Wrong: both roots are negative, and a distance cannot be negative, so it is not possible",
+       null
+      ],
+      [
+       "Wrong: the discriminant is really negative, so there are no real roots",
+       "ALG-QUAD-POSS-CALC"
+      ],
+      [
+       "Wrong: it is possible only if two poles are used, one for each root",
+       "ALG-QUAD-POSS-CASE"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
