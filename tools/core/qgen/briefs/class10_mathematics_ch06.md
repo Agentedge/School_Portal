@@ -30,11 +30,11 @@ checker. Where they do not, no question copies it.
 | A | 3 | 6.2b | Finding the common difference: later term minus the term before it; d positive, negative or zero (Exercise 6.1 item 3) | 12 questions drafted |
 | A | 4 | 6.2c | Writing an AP from a and d (section 6.2.2, Exercise 6.1 item 2) | 12 questions drafted |
 | A | 5 | 6.2d | Is the list an AP? Checking every difference and writing the next terms (Example 2, Try This p. 132, Exercise 6.1 item 4) | 12 questions drafted |
-| B | 6 | 6.2e | APs in situations: lists (a) to (e) of section 6.2, taxi fare, well digging, air pump, compound interest (Exercise 6.1 item 1) | to do |
-| B | 7 | 6.2f | Finite and infinite APs; adding, subtracting, multiplying or dividing every term by the same number (Do This pp. 134 and 136) | to do |
-| B | 8 | 6.3a | The nth term: aₙ = a + (n - 1)d (Usha's salary, Example 3, Exercise 6.2 items 1 and 2) | to do |
-| B | 9 | 6.3b | Which term is a given number? Is a number a term at all? (Examples 4 and 6, Exercise 6.2 items 4 and 6) | to do |
-| B | 10 | 6.3c | Finding the AP from two of its terms (Example 5, Exercise 6.2 item 3 and similar) | to do |
+| B | 6 | 6.2e | APs in situations: lists (a) to (e) of section 6.2, taxi fare, well digging, air pump, compound interest (Exercise 6.1 item 1) | 12 questions drafted |
+| B | 7 | 6.2f | Finite and infinite APs; adding, subtracting, multiplying or dividing every term by the same number (Do This pp. 134 and 136) | 12 questions drafted |
+| B | 8 | 6.3a | The nth term: aₙ = a + (n - 1)d (Usha's salary, Example 3, Exercise 6.2 items 1 and 2) | 12 questions drafted |
+| B | 9 | 6.3b | Which term is a given number? Is a number a term at all? (Examples 4 and 6, Exercise 6.2 items 4 and 6) | 12 questions drafted |
+| B | 10 | 6.3c | Finding the AP from two of its terms (Example 5, Exercise 6.2 item 3 and similar) | 12 questions drafted |
 | C | 11 | 6.3d | How many terms? Multiples in a range (Examples 7 and 10, Exercise 6.2 item 5 and similar) | to do |
 | C | 12 | 6.3e | The term counted from the end (Example 8) | to do |
 | C | 13 | 6.3f | Word problems on the nth term: interest, salary, rows of plants (Examples 9 and 10, Exercise 6.2 item 17 and similar) | to do |
@@ -51,6 +51,7 @@ checker. Where they do not, no question copies it.
 | F | 24 | 6.6c | Finding the GP from two of its terms (Example 22, Exercise 6.5 items 5 to 7) | to do |
 
 At 5 Easy + 4 Medium + 3 Hard, 24 topics are 288 questions: A 60, B 60, C 60, D 36, E 36, F 36.
+Blocks A (60) and B (60) are drafted: 120 questions. Blocks C to F are left.
 No topic is blocked for pictures so far. Exercise 6.3 item 12 (the spiral of semicircles), item 13 (the logs)
 and item 14 (the bucket-and-ball race) come with pictures; when Block D is reached, use them only if the words
 alone carry the numbers, otherwise leave those items out. The matchstick activity on p. 133 gives no numbers
@@ -163,3 +164,90 @@ For a teacher to confirm from the printed book:
 - Medium tests: item 4 (vi), (iii), (x), (xi).
 - Hard tests: Try This p. 132, judging "2, 4, 8, 16 is an AP with d = 2", finding k in 5, 8, k, 14.
 - Named mistakes: FIRSTPAIR, ALTSIGN, GP, NEXTD, LETTER, DECPAT, AVERAGE.
+
+## Block B briefs
+
+Textbook facts used (pp. 133-144): the lists (c) (a loan of ₹1000 paid back at 5% of ₹1000 a month: 950, 900, 850,
+..., 50) and (d) (prizes for Classes I to XII: 200, 250, 300, ..., 750) of section 6.2; finite and infinite APs and
+the Do This boxes (write finite and infinite APs; add, subtract, multiply or divide every term by a fixed number and
+check whether the new list is an AP); Exercise 6.1 item 1 (i) to (iv) (taxi ₹20 for the first km and ₹8 for each
+further km; a pump removing 1/4 of the air left; a well at ₹150 for the first metre rising by ₹50 a metre; ₹10000
+at 8% compound interest); Usha's salary (₹8000, rising ₹500 a year: ₹15000 in year 15, ₹20000 in year 25); the
+formula aₙ = a + (n - 1)d and the remark that aₙ is the general term; Examples 3 (a₁₀ of 5, 1, -3, -7 is -31),
+4 (-81 is the 35th term of 21, 18, 15, ...; 0 is the 8th), 5 (a₃ = 5, a₇ = 9 give a = 3, d = 1) and 6 (301 is not
+a term of 5, 11, 17, 23, ...); Exercise 6.2 items 1 (ii) to (v), 2 (i), 3 (i) to (iii), 4, 6, 7, 8, 9, 10, 13, 14
+and 16.
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercises 6.1 and 6.2. The answers used here are worked out and recomputed
+   by the checker: Exercise 6.1 item 1 (i) AP (20, 28, 36, ...), (ii) not an AP, (iii) AP (150, 200, 250, ...),
+   (iv) not an AP; Exercise 6.2 item 1 (ii) d = 2, (iii) a = 46, (iv) n = 10, (v) aₙ = 3.5; item 2 (i) -77;
+   item 3 (i) 14, (ii) 18 and 8, (iii) 6½ and 8; item 4: the 16th term; item 6: no; item 7: 178; item 8: the 5th
+   term; item 9: d = 1; item 10: 100; item 13: n = 13; item 14: 4, 10, 16, 22; item 16: -13, -8, -3.
+2. The online copy loses the sign of d in Exercise 6.2 item 1 (i) and (iv). Row (i) is not used. Row (iv) is used
+   with d = 2.5, because only d = +2.5 gives a whole number of terms (n = 10); please check the printed sign.
+3. Not used because the online copy loses signs or fractions: Exercise 6.2 item 2 (ii) (a list of fractions), item
+   3 (iv) (prints a₁ = 4, a₆ = 6; a minus sign may be lost) and item 3 (v) (prints a₂ = 38, a₆ = 22; a minus sign may
+   be lost). Item 3 (iii) prints "9½" partly garbled; 9½ is used. Item 5 (ii) is cut off online.
+4. Exercise 6.1 item 1 (iii) is read as "each later metre costs ₹50 more than the metre before it", so each term is
+   the cost of one metre; the taxi list is read as the whole fare for that many km. 6.2e questions 11 and 12 rest on
+   this difference (term against total); please check the book's wording of both items.
+5. Do This in section 6.2 asks the students to state their own conclusion. The conclusions used here are ours:
+   adding or subtracting the same number keeps d; multiplying or dividing every term by k gives the new d = kd
+   (or d/k); squaring does not keep an AP (6.2f question 11, our own example, 1, 2, 3, 4).
+6. New situations with our own numbers, all recomputed: a cylinder of 1600 cm³ of air (6.2e question 10);
+   the taxi for 10 km (₹92); 3 km by taxi against 3 metres of the well; 2, 5, 8, 11 and 10, 7, 4, 1 changed term by
+   term; every prize raised by ₹100; aₙ = 7 - 3n; Rani's salary (₹6000 rising ₹1000 a year, equal to Usha's in
+   year 5 at ₹10000); 5, 11, 17, ... and 185; -7, -4, -1, ... and 41; 4, 9, 14, ... and 100; a₅ = 3, a₁₂ = -18.
+7. 6.3a question 10 and 6.3c question 7 use the general form for terms that are not next to each other
+   (a₂₀ from a₁₀). This is in the spirit of Exercise 6.2 items 7 and 8.
+8. The small 1 to 31 in a₁ to a₃₁ (subscripts), the fractions ½, ⅓, ⅔, ⅛, ¼ and the ₹ sign are typed as special
+   characters. Check that they show properly on the school's phones.
+9. The blind solver (a separate agent, without the key) agreed with the key on 60 of 60 and found no question with
+   two defensible options and no unclear wording.
+10. Questions that give away one another (the quiz picker must not serve them in one sitting): 6.2e question 12
+    with questions 1 and 3 (taxi and well lists); 6.2f question 9 with 6.2e question 5 (12 prizes); 6.3a question 10
+    with 6.3a question 3 (a₁₀ = -31); 6.3b question 11 with 6.3b question 3 (0 is the 8th term); 6.3b question 12
+    with 6.3b question 5 (299 and 305); 6.3c question 11 with 6.3c question 4 (Example 5); more weakly, 6.2e
+    question 10 with question 2 (the pump) and 6.2e question 9 with question 4 (compound interest). Block A's
+    6.1a questions 5 and 7 (Hema) do not clash with this block.
+
+### 6.2e APs in situations
+- Core idea: a situation gives an AP when the same amount is added (or taken away) at every step; taking away a fixed fraction of what is left, or compound interest, does not.
+- Must know: the first km or metre may have its own price; a falling amount has a negative d; 5% of ₹1000 is ₹50; Classes I to XII are 12 classes; a term may be one unit's cost (the well) or the total so far (the taxi).
+- Easy tests: the four items of Exercise 6.1 item 1, the prizes.
+- Medium tests: the loan, picking the AP among four situations, the taxi for 10 km, compound interest for two years.
+- Hard tests: the pump with 1600 cm³, judging "5 metres cost ₹350", taxi against well for 3 units.
+- Named mistakes: FIRSTKM, PART, COMPOUND, WHY, COUNT, READ, SIGN, TOTAL.
+
+### 6.2f Finite and infinite APs; changing every term
+- Core idea: a finite AP has a last term, an infinite one goes on; adding or subtracting the same number to every term keeps d, multiplying or dividing every term by k makes the new d equal to kd (or d/k); the new list is still an AP.
+- Must know: '...' at the end means the list goes on; every term must be changed, not only the first; squaring every term does not keep an AP.
+- Easy tests: picking the finite AP, what makes an AP finite, adding 4, multiplying by 3, subtracting 1.
+- Medium tests: dividing by 10, kd in letters, adding k in letters, raising every prize by ₹100.
+- Hard tests: multiply by 50 then add 150, judging Ramya on squaring, judging Kumar on finite and infinite.
+- Named mistakes: LAST, ADDD, MULTD, NOTAP, SQUARE, ADDFIRST.
+
+### 6.3a The nth term: aₙ = a + (n - 1)d
+- Core idea: the nth term has (n - 1) steps of d after the first term, so aₙ = a + (n - 1)d; given three of a, d, n and aₙ, the fourth can be found.
+- Must know: (n - 1), not n; multiply before adding; keep the sign of d; a formula like 7 - 3n gives a = a₁ by putting n = 1.
+- Easy tests: the formula, Usha in year 15, Example 3, Exercise 6.2 item 2 (i), item 1 (v).
+- Medium tests: Exercise 6.2 item 1 (ii), (iii), (iv), a and d from aₙ = 7 - 3n.
+- Hard tests: a₂₀ from a and a₁₀, judging a₈ = 21 + 8 × (-3), Usha against Rani.
+- Named mistakes: NMINUS, SIGND, ORDEROP, DREAD, LASTL, MULTA, COMPARE.
+
+### 6.3b Which term is a given number? Is a number a term at all?
+- Core idea: put the number equal to a + (n - 1)d and solve for n; the number is a term only if n is a positive whole number.
+- Must know: add 1 after finding n - 1; never round n; negative numbers and 0 can be terms of a falling AP; take a away before dividing by d.
+- Easy tests: Exercise 6.2 item 4, Example 4 (-81 and 0), when a number is not a term, Example 6.
+- Medium tests: Exercise 6.2 item 6, 185 in 5, 11, 17, ..., Exercise 6.2 item 13, 41 in -7, -4, -1, ...
+- Hard tests: the first term of 4, 9, 14, ... beyond 100, judging Sneha's "7th term", judging Ravi's "close enough".
+- Named mistakes: PLUSONE, NOTINT, SIGNW, DIVA, NEGN, SOLVE.
+
+### 6.3c Finding the AP from two of its terms
+- Core idea: two terms aₚ and a_q are q - p steps apart, so a_q - aₚ = (q - p)d; with d known, go back to a.
+- Must know: count steps, not terms (a₃ to a₇ is 4 steps); subtract in the same order on both sides; two APs with the same d keep the same gap for ever.
+- Easy tests: Exercise 6.2 item 3 (i), (ii), (iii), item 9, Example 5.
+- Medium tests: Exercise 6.2 items 7, 8, 14 and 10.
+- Hard tests: Exercise 6.2 item 16, judging Lata's d = 4 for Example 5, a₂₀ from a₅ and a₁₂.
+- Named mistakes: STEPS, SUBTR, BACK, NOTD, HALF, WHICHN, GAPGROW.
