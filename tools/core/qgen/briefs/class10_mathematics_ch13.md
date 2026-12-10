@@ -49,9 +49,9 @@ Try This, Think and Discuss, Exercise 13.1, Exercise 13.2 or the Optional Exerci
 | B | 8 | 13.4.3a | Impossible and sure events; 0 <= P(E) <= 1; which numbers can be probabilities (Try This and Think and Discuss p. 316; Exercise 13.1 items 1 and 4) | 12 questions drafted |
 | B | 9 | 13.5a | A full deck of cards: suits, colours, face cards (Example 4; Try This pp. 317-318; Exercise 13.1 item 8; Exercise 13.2 item 6) | 12 questions drafted |
 | B | 10 | 13.5b | Cards taken out or set aside (Exercise 13.1 item 5; Exercise 13.2 item 7) | 12 questions drafted |
-| C | 11 | 13.7a | One draw from a collection of several kinds: students, marbles, coins, fish (Examples 7 and 8; Exercise 13.2 items 1 to 4) | to do |
-| C | 12 | 13.7b | Good and defective items, and the next draw when one is not put back (Example 12; Exercise 13.2 items 8, 9, 12) | to do |
-| C | 13 | 13.7c | Numbered spinners and discs (Exercise 13.2 items 5 and 10) | to do |
+| C | 11 | 13.7a | One draw from a collection of several kinds: students, marbles, coins, fish (Examples 7 and 8; Exercise 13.2 items 1 to 4) | 12 questions drafted |
+| C | 12 | 13.7b | Good and defective items, and the next draw when one is not put back (Example 12; Exercise 13.2 items 8, 9, 12) | 12 questions drafted |
+| C | 13 | 13.7c | Numbered spinners and discs (Exercise 13.2 items 5 and 10) | 12 questions drafted |
 | D | 14 | 13.7d | Two or three coins tossed together (Example 9; Think and Discuss 3 (i); Exercise 13.2 item 14) | to do |
 | D | 15 | 13.7e | Two dice, or a die thrown twice, and two people choosing days (Example 13; Exercise 13.2 items 13 and 15; Optional Exercise item 1) | to do |
 | D | 16 | 13.7f | Working back from a probability to a number of balls or marbles (Optional Exercise items 2 to 4) | to do |
@@ -178,3 +178,47 @@ For a teacher to confirm from the printed book:
    twelve changed questions again (34 of 36) and solved the rewritten one (1 of 1). Kept as they are, both causes fit:
    13.5b question 4 option B (the ace of hearts "unchanged") is tagged PRB-RMV-FULL, the third agent chose PRB-RMV-KEEP;
    13.5b question 5 option D (1/40) is tagged PRB-RMV-KEEP and also needs a miscount (PRB-RMV-COUNT).
+
+## Block C briefs
+
+Textbook facts used (pp. 319-325): Example 7, Class X of 40 students, 25 girls and 15 boys, P(girl) = 25/40 = 5/8 and
+P(boy) = 3/8 (p. 319); Example 8, a box of 3 blue, 2 white and 4 red marbles, P(W) = 2/9, P(B) = 1/3, P(R) = 4/9, adding up
+to 1 (p. 321); Example 12, a carton of 100 shirts, 88 good, 8 with minor and 4 with major defects, Jhony accepts only good
+shirts (0.88), Sujatha rejects only major defects (0.96) (pp. 322-323); Exercise 13.2 items 1 (3 red, 5 black balls), 2
+(5 red, 8 white, 4 green marbles), 3 (the kiddy bank: one hundred 50p coins, fifty Rs 1, twenty Rs 2, ten Rs 5), 4 (5 male
+and 8 female fish), 5 (the spinner 1 to 8: 8, odd, greater than 2, less than 9), 8 (12 defective and 132 good pens), 9 (20
+bulbs, 4 defective; the next bulb after a good one is not put back), 10 (discs 1 to 90: two-digit, perfect square,
+divisible by 5), 12 (144 ball pens, 20 defective, Sudha buys only good ones) (pp. 323-325).
+
+Core ideas and must-knows:
+- 13.7a: divide by ALL the objects, never by the other kind or by the number of kinds; "not X" is every other object;
+  adding objects changes the total.
+- 13.7b: good / all, defective / all; read who accepts what; after a draw without putting back, both the total and the
+  group it came from go down by one.
+- 13.7c: count carefully what fits (two-digit 10 to 90 = 81; squares 1 to 81 = 9; multiples of 5 up to 90 = 18; primes up to
+  8 = 2, 3, 5, 7); "less than 9" on a 1-to-8 spinner is sure; both conditions of "odd and greater than 2" must hold.
+
+Named mistakes: in the batch file `batches/class10_mathematics_ch13_blockC.json` (4 for 13.7a, 4 for 13.7b, 6 for 13.7c),
+each with its detailed code and the Mathematics short code.
+
+For a teacher to confirm from the printed book:
+1. No answers are printed for Exercise 13.2. The answers used are worked out here: item 1: 3/8 and 5/8; item 2: 5/17,
+   8/17, 13/17; item 3: 5/9 and 17/18; item 4: 5/13; item 5: 1/8, 1/2, 3/4, 1; item 8: 11/12; item 9: 1/5, then 15/19;
+   item 10: 9/10, 1/10, 1/5; item 12: 31/36 and 5/36.
+2. The rupee sign of item 3 is lost online; the questions write "Rs 1", "Rs 2", "Rs 5".
+3. Item 9 (ii) is read as "the first bulb drawn was not defective and is not put back"; 13.7b questions 7 and 8 rest on it.
+4. Our own numbers: two red balls added, the 50 eggs with 5 bad, two good bulbs taken out, the spinner primes, two-digit
+   squares and "odd and greater than 2", the comparison of coins. Names not in the book (Ravi, Kiran, Lata) are ours;
+   Jhony, Sujatha and Sudha are the book's.
+5. Several wrong options are more than 1 (for example 17, 11, 5/3): they are what the named mistake "divides by the other
+   kind" really gives, but a student who knows that a probability is at most 1 can rule them out at once.
+6. For the quiz picker: 13.7a questions 1, 2 and 10 share one bag, 6 and 7 one box, 8, 9 and 12 the kiddy bank; 13.7b
+   questions 1, 2 and 9 share the carton, 5, 6 and 11 the pens, 4, 7, 8 and 12 the bulbs; 13.7c questions 1 to 4, 8, 10 and
+   12 share the spinner and 5 to 7, 9 and 11 the discs; show them apart.
+7. Blind checks by separate agents (CONTRACT rule 15): blind solve 36 of 36 agreed; tag check 101 of 108 agreed. All seven
+   differences were in 13.7c and were worked out: a new mistake PRB-NUM-ONECOND (using one of two conditions) now carries
+   question 10 option A; PRB-NUM-BOUND now names adding 0 and leaving 3 out, and questions 1, 3 and 10 are retagged to it;
+   question 5 option C ("1") was replaced by "81" (a count for a probability); question 12 options B and D were reworded or
+   replaced. A third agent tagged the five changed questions again: 14 of 15 agreed; the one left (question 12 option D)
+   was replaced by "'greater than 8' is sure, because 8 is the largest number" (PRB-NUM-SURE), checked here, not by an
+   agent. The answer key was moved in four questions so no letter holds more than 35 percent.
