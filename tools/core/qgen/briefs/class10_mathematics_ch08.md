@@ -41,11 +41,11 @@ Do This and Try This items or the Optional Exercise; only the worked examples ha
 | B | 7 | 8.3.1c | The converse (Theorem 8.2): is EF parallel to QR? The mid-point results (Try This p. 202 item 1; Exercise 8.1 items 1, 4 and 5) | 12 questions drafted |
 | B | 8 | 8.3.1d | The theorem in a trapezium and with chains of parallel lines: AO/OC = BO/OD, AE/ED = BF/FC (Examples 3 and 4; Exercise 8.1 items 2, 3, 6, 7 and 8, in words) | 12 questions drafted |
 | B | 9 | 8.3.2a | Dividing a line segment in a given ratio by construction (steps pp. 202-203; Exercise 8.1 item 9) | 12 questions drafted |
-| C | 10 | 8.4a | AA (AAA) criterion: equal angles, the third angle from the angle sum, finding the correspondence (activity 40°, 60°, 80°; Theorem 8.3 and the note, pp. 207-208) | to do |
-| C | 11 | 8.4b | SSS criterion: sides in the same ratio, matching shortest with shortest (activity 3, 6, 8 and 4.5, 9, 12; Theorem 8.4) | to do |
-| C | 12 | 8.4c | SAS criterion: the equal angle must lie between the two proportional sides (activity 2 cm, 50°, 4 cm and 3 cm, 50°, 6 cm; Theorem 8.5) | to do |
-| C | 13 | 8.4d | Finding unknown sides once triangles are known to be similar; perimeters in the same ratio (Exercise 8.2 items 1, 2 and 3) | to do |
-| C | 14 | 8.4e | Constructing a triangle similar to a given one with a given scale factor (steps p. 212; Exercise 8.2 items 11 to 13) | to do |
+| C | 10 | 8.4a | AA (AAA) criterion: equal angles, the third angle from the angle sum, finding the correspondence (activity 40°, 60°, 80°; Theorem 8.3 and the note, pp. 207-208) | 12 questions drafted |
+| C | 11 | 8.4b | SSS criterion: sides in the same ratio, matching shortest with shortest (activity 3, 6, 8 and 4.5, 9, 12; Theorem 8.4) | 12 questions drafted |
+| C | 12 | 8.4c | SAS criterion: the equal angle must lie between the two proportional sides (activity 2 cm, 50°, 4 cm and 3 cm, 50°, 6 cm; Theorem 8.5) | 12 questions drafted |
+| C | 13 | 8.4d | Finding unknown sides once triangles are known to be similar; perimeters in the same ratio (Exercise 8.2 items 1, 2 and 3) | 12 questions drafted |
+| C | 14 | 8.4e | Constructing a triangle similar to a given one with a given scale factor (steps p. 212; Exercise 8.2 items 11 to 13) | 12 questions drafted |
 | D | 15 | 8.4f | Shadows: the person and the lamp post, the flag pole and the building, the girl walking away, Ravi and the tree (Example 5; Exercise 8.2 items 4 and 8; Optional Exercise item 2) | to do |
 | D | 16 | 8.4g | The mirror and the fence: heights by reflection (Snigdha p. 195, Example 6, Example 7) | to do |
 | D | 17 | 8.4h | Medians, altitudes and angle bisectors of similar triangles are in the ratio of the sides; 1/x + 1/y = 1/z (Exercise 8.2 items 5, 7, 9 and 10) | to do |
@@ -61,7 +61,7 @@ Do This and Try This items or the Optional Exercise; only the worked examples ha
 | G | 27 | 8.7a | Statements: negation, converse, proof by contradiction (section 8.7) | to do |
 
 At 5 Easy + 4 Medium + 3 Hard, 27 topics are 324 questions: A 48, B 60, C 60, D 36, E 36, F 48, G 36.
-Drafted so far: A (48) and B (60), 108 questions. None is loaded and none has been read by a teacher.
+Drafted so far: A (48), B (60) and C (60), 168 questions. None is loaded and none has been read by a teacher.
 No topic is blocked for pictures so far: every topic can be asked in words. If a later block finds that its items need
 the picture to make sense, that topic is marked blocked then. Not used at all: the stretched car pictures (p. 196), Try
 This 1 and 2 of section 8.4 (eight and six figure pairs whose numbers are only in the pictures, p. 211), the Try This
@@ -244,3 +244,83 @@ For a teacher to confirm from the printed book:
 - Medium tests: the steps must be equal, 9 cm in 4 : 5, Sudha's parallel through A₅, the plan for 3 : 4.
 - Hard tests: Kiran's parallel through A₂, judging Rani, AB from AC = 2.4 cm in 3 : 5.
 - Named mistakes: POINTS, JOINWRONG, PARWRONG, EQUALSTEP, LENGTH.
+
+## Block C briefs
+
+Textbook facts used (pp. 207-215): the activity with two triangles of angles 40° and 60° (the third angle is 80°);
+Theorem 8.3 (if the corresponding angles are equal, the corresponding sides are in proportion and the triangles are
+similar) and the note that two equal angles are enough, because the third angles are then equal by the angle sum; the
+SSS activity (AB = 3, BC = 6, CA = 8 cm and DE = 4.5, EF = 9, FD = 12 cm, every ratio 2/3, the angles found equal) and
+Theorem 8.4; the SAS activity (AB = 2 cm, ∠A = 50°, AC = 4 cm and DE = 3 cm, ∠D = 50°, DF = 6 cm) and Theorem 8.5 (one
+angle equal and the sides including it proportional); the construction of a triangle similar to ΔABC with scale factor
+3/4 (ray BX at an acute angle to BC on the side opposite A; B₁ to B₄ at equal steps; join B₄C; a parallel through B₃
+meets BC at C′; a parallel to CA through C′ meets AB at A′); Exercise 8.2 items 1 (ii) (AD = 3.8, AE = 3.6, BE = 2.1,
+BC = 4.2 cm), 2 (perimeters 30 and 20 cm, a side of 12 cm), 11 (scale factor 5/3), 12 (sides 4, 5, 6 cm, scale factor
+2/3) and 13 (isosceles, base 8 cm, altitude 4 cm, scale factor 1½).
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 8.2. The answers used here are worked out and recomputed by the
+   checker: item 2: 8 cm; item 12: 8/3, 10/3 and 4 cm; item 13: base 12 cm and altitude 6 cm.
+2. Exercise 8.2 item 1 does not say online where D and E lie (it reads "[sign missing] CBA"). 8.4d question 10 uses its
+   numbers with D on AC, E on AB and ∠ADE = ∠ABC, which gives AB = 5.7 cm and DE = 2.8 cm. Please check this against
+   the book's figure; if D and E are placed differently, hold the question back.
+3. Exercise 8.2 item 3 (AB ∥ CD ∥ EF, x and y) needs its figure and is not used. Try This 1 and 2 of section 8.4 (eight
+   and six figure pairs) are not used.
+4. The book shows the construction for a scale factor less than 1 (3/4). Exercise 8.2 items 11 and 13 ask for scale
+   factors more than 1 (5/3, 1½); our questions on them ask only for the new lengths, not for the steps.
+5. 8.4e question 10 (the altitude grows by the same factor) uses a fact the book proves later, in Exercise 8.2 item 10;
+   the hint says it.
+6. Our own numbers, all recomputed: 50°, 70° and 50°, 60°; 45°, 75° with AB = 4, DE = 6, BC = 5; 35° and 55°; 70°, 50°
+   with 6, 8, 7 and DE = 9; Ravi's 40° triangles; ∠B = 30°; 2, 3, 4 and 5, 7.5, 10; 4, 6, 8 and 6, 9, 12; 5, 7, 10 and
+   7.5, 10.5, 16; 6, 9, 12 and 8, 6, 4; 3, 4, 5; 4, 5, 6; Meena's 2, 3, 4 and 6, 4, 8; 65° and 45°; 4, 60°, 6 and 6, 60°,
+   9; 5, 8, 40° and 10, 16; 3, 5, 4.5; 2, 6, 3, 9, 12; 4, 50°, 6 and 9, 50°, 6; 3, 4, 8, 6; Vinay's 4, 5, 60°; 2x, 6, 9,
+   12; 5, 7.5, 6; 24 and 1.5; 2, 4, 9; 3, 6, 4; 6, 8, 10 and 36; 27, 45, 10; 3, 6, 8; Sunil's 40 and 60; 4, 6, x + 1,
+   2x - 1, 5; BC = 8 with 3/4; 3, 4.5, 6 with 5/3; Lakshmi's 3/5; Ravi's B₁. The names are ours.
+7. The blind solver (a separate agent, without the key) agreed with the key on 60 of 60 and found no question with no
+   correct option or two defensible ones. Its points were taken: a weak option in 8.4b question 5 was replaced; the
+   right option of 8.4e question 12 no longer gives away question 6.
+8. Questions that give away one another (the quiz picker must not serve them in one sitting): in 8.4e, question 3 with
+   question 2 (B₄ is joined to C); question 12 with questions 1 and 2; question 11 with questions 1, 2, 3 and 7 (it
+   prints the whole method); question 5 with question 3 (C′A′ ∥ CA). Also 8.4a question 6 with 8.4d question 5 (DE ∥ BC
+   gives ΔADE ~ ΔABC); 8.4a question 7 with 8.4d questions 6 and 12 (the crossing segments); 8.4d question 9 with
+   question 10 (the same figure).
+
+### 8.4a AA criterion
+- Core idea: if two angles of one triangle equal two angles of another, the third angles are equal too, and the triangles are similar.
+- Must know: the third angle is 180° minus the other two; match each vertex with the vertex that has the equal angle, not by the letters; one pair of equal angles is not enough; equal angles do not make the triangles congruent.
+- Easy tests: Theorem 8.3, why AA is enough, the third angle in the activity, 50°, 70° and 50°, 60°, only one equal angle.
+- Medium tests: DE ∥ BC gives ΔADE ~ ΔABC; crossing segments with AB ∥ DC; ∠F and EF; two right triangles.
+- Hard tests: EF with the correspondence found from the angles; judging Ravi's isosceles triangles; the altitude to the hypotenuse with ∠B = 30°.
+- Named mistakes: ANGSUM, MATCH, ONEANGLE, NEEDSIDES, CONG.
+
+### 8.4b SSS criterion
+- Core idea: if all three pairs of corresponding sides are in the same ratio, the corresponding angles are equal and the triangles are similar.
+- Must know: sort both sets of sides and match shortest with shortest; check all three ratios exactly; ratios, not differences; the matching angles are opposite the matching sides.
+- Easy tests: Theorem 8.4, the activity, 2, 3, 4 and 5, 7.5, 10, how to match the sides, 4, 6, 8 and 6, 9, 12.
+- Medium tests: 5, 7, 10 and 7.5, 10.5, 16; writing the correspondence for unsorted sides; which triangle is similar to 3, 4, 5; what the angles show.
+- Hard tests: which triangle is similar to 4, 5, 6; judging Meena; ∠C from ∠B and ∠D.
+- Named mistakes: NOSORT, ROUND, TWOSIDES, DIFF, ANGLEWRONG.
+
+### 8.4c SAS criterion
+- Core idea: one equal angle and the two sides that include it in the same ratio make the triangles similar.
+- Must know: the angle must be between the two sides; pair the sides around the equal angle correctly; both ratios must be checked; the sides are proportional, not equal.
+- Easy tests: Theorem 8.5, the activity, which sides for ∠A = ∠D, 4, 60°, 6 and 6, 60°, 9, where the angle must be.
+- Medium tests: an angle that is not included, DF from 3, 5, 4.5, DE inside ΔABC, writing ΔABC ~ ΔZYX.
+- Hard tests: ΔAPQ ~ ΔACB, judging Vinay, finding x.
+- Named mistakes: NOTINCL, SIDEPAIR, ONERATIO, DIFF, CONG.
+
+### 8.4d Finding sides and perimeters
+- Core idea: once two triangles are similar, every pair of matching lengths, the perimeters too, is in the same ratio.
+- Must know: match the sides by the equal angles; keep the ratio the right way up; multiply, do not add; in overlapping triangles use the whole side of the big triangle.
+- Easy tests: Exercise 8.2 item 2, the ratio of perimeters, PR from 5, 7.5, 6, a perimeter from DE/AB = 1.5, DE from 2, 4, 9.
+- Medium tests: crossing segments with AB ∥ CD, the longest side from the perimeter, BC from the perimeters, AE when ∠ADE = ∠ABC.
+- Hard tests: Exercise 8.2 item 1 (ii) numbers, judging Sunil, x and CD with crossing segments.
+- Named mistakes: INVERT, NONCORR, PERIM, ADD, WHOLE.
+
+### 8.4e Constructing a similar triangle
+- Core idea: for scale factor m/n (m < n), mark n equal steps on a ray BX, join Bₙ to C, draw a parallel through Bₘ to meet BC at C′, and a parallel to CA through C′; the new triangle is similar by AA.
+- Must know: the larger number of steps; join the last point to C; the first parallel through the m-th point; the second parallel to CA; the ray on the side opposite A at an acute angle; new lengths = old lengths × m/n.
+- Easy tests: the number of steps for 3/4, the point joined to C, the side for the second parallel, Exercise 8.2 item 12 lengths, why the triangles are similar.
+- Medium tests: BC′ for BC = 8 cm, the plan for 2/3, Exercise 8.2 item 11 lengths, where the ray goes.
+- Hard tests: Exercise 8.2 item 13 base and altitude, judging Lakshmi, Ravi's parallel through B₁.
+- Named mistakes: POINTS, JOINWRONG, PARWRONG, SECONDPAR, FACTOR, RAY.

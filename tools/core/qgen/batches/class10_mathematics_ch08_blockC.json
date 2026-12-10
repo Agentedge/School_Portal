@@ -1,0 +1,1669 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 8,
+ "chapter_name": "Similar Triangles",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 8.4 (pp. 207-215): the activity with angles 40°, 60° and 80°; Theorem 8.3 (AAA) and the note that AA is enough; the SSS activity (3, 6, 8 cm and 4.5, 9, 12 cm) and Theorem 8.4; the SAS activity (2 cm, 50°, 4 cm and 3 cm, 50°, 6 cm) and Theorem 8.5 (the including sides); the construction of a triangle similar to a given one with scale factor 3/4 (p. 212); Exercise 8.2 items 1 (ii) (its numbers, with our placement of D and E), 2, 11, 12 and 13. The online copy prints no answers for Exercise 8.2 (the answers used are worked out here); item 1 does not say where D and E lie, item 3 needs its figure and is not used. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "C - AA, SSS and SAS criteria, finding sides and perimeters, constructing a similar triangle",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "8.4a",
+   "name": "AA (AAA) criterion: equal angles, the third angle from the angle sum, finding the correspondence (activity 40°, 60°, 80°; Theorem 8.3 and the note, pp. 207-208)",
+   "seq": 10,
+   "mistakes": [
+    {
+     "code": "GEO-SIM-AA-ANGSUM",
+     "short": "CE",
+     "text": "Works out the third angle wrongly (adds the two angles, or subtracts from 90° or 360°)"
+    },
+    {
+     "code": "GEO-SIM-AA-MATCH",
+     "short": "SE",
+     "text": "Matches the vertices by their letters or positions, not by which angles are equal"
+    },
+    {
+     "code": "GEO-SIM-AA-ONEANGLE",
+     "short": "CON",
+     "text": "Thinks one pair of equal angles is enough, or that it is never enough"
+    },
+    {
+     "code": "GEO-SIM-AA-NEEDSIDES",
+     "short": "CON",
+     "text": "Thinks equal angles are not enough and the sides must also be measured"
+    },
+    {
+     "code": "GEO-SIM-AA-CONG",
+     "short": "CON",
+     "text": "Thinks triangles with equal angles are congruent (the same size)"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Complete Theorem 8.3: 'If in two triangles the corresponding angles are equal, then ...'",
+     "hint": "This is the AAA criterion.",
+     "opts": [
+      [
+       "their corresponding sides are in proportion, and so the triangles are similar",
+       null
+      ],
+      [
+       "the triangles are congruent",
+       "GEO-SIM-AA-CONG"
+      ],
+      [
+       "their corresponding sides are equal",
+       "GEO-SIM-AA-CONG"
+      ],
+      [
+       "the triangles are similar only if one pair of sides is also equal",
+       "GEO-SIM-AA-NEEDSIDES"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why is it enough to check two pairs of angles (AA) to show two triangles are similar?",
+     "hint": "What do the three angles of a triangle add up to?",
+     "opts": [
+      [
+       "Because two equal angles make the triangles congruent",
+       "GEO-SIM-AA-CONG"
+      ],
+      [
+       "Because one pair of equal angles is already enough",
+       "GEO-SIM-AA-ONEANGLE"
+      ],
+      [
+       "It is not enough: the sides must be measured as well",
+       "GEO-SIM-AA-NEEDSIDES"
+      ],
+      [
+       "Because the third angles must then be equal too, by the angle sum of a triangle",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In the book's activity, two triangles each have angles of 40° and 60°. What is the third angle of each?",
+     "hint": "180° - 40° - 60°.",
+     "check": "180 - 40 - 60 == 80 and 40 + 60 == 100 and 60 - 40 == 20",
+     "opts": [
+      [
+       "100° in both",
+       "GEO-SIM-AA-ANGSUM"
+      ],
+      [
+       "80° in both",
+       null
+      ],
+      [
+       "20° in both",
+       "GEO-SIM-AA-ANGSUM"
+      ],
+      [
+       "It cannot be found without the sides",
+       "GEO-SIM-AA-NEEDSIDES"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In ΔABC, ∠A = 50° and ∠B = 70°. In ΔPQR, ∠P = 50° and ∠R = 60°. Are the triangles similar?",
+     "hint": "Find ∠C and ∠Q first.",
+     "check": "180 - 50 - 70 == 60 and 180 - 50 - 60 == 70",
+     "opts": [
+      [
+       "No, because ∠B is not equal to ∠R",
+       "GEO-SIM-AA-MATCH"
+      ],
+      [
+       "We cannot tell without the sides",
+       "GEO-SIM-AA-NEEDSIDES"
+      ],
+      [
+       "Yes: ∠C = 60° = ∠R and ∠B = 70° = ∠Q, so ΔABC ~ ΔPQR",
+       null
+      ],
+      [
+       "Yes, and ΔABC ~ ΔPRQ",
+       "GEO-SIM-AA-MATCH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In ΔABC and ΔDEF, the only thing known is ∠A = ∠D = 40°. Are the triangles similar?",
+     "hint": "How many pairs of equal angles does AA need?",
+     "opts": [
+      [
+       "Yes: one pair of equal angles is enough",
+       "GEO-SIM-AA-ONEANGLE"
+      ],
+      [
+       "Yes: they are congruent",
+       "GEO-SIM-AA-CONG"
+      ],
+      [
+       "Not necessarily: one pair of equal angles is not enough",
+       null
+      ],
+      [
+       "Yes, as soon as one pair of sides is also in some ratio",
+       "GEO-SIM-AA-NEEDSIDES"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In ΔABC, D is on AB and E is on AC with DE ∥ BC. Which statement is correct?",
+     "hint": "∠A is common. DE ∥ BC gives corresponding angles ∠ADE = ∠ABC.",
+     "opts": [
+      [
+       "ΔADE ~ ΔABC by AA",
+       null
+      ],
+      [
+       "ΔADE ~ ΔACB by AA",
+       "GEO-SIM-AA-MATCH"
+      ],
+      [
+       "ΔADE ≅ ΔABC",
+       "GEO-SIM-AA-CONG"
+      ],
+      [
+       "They are not similar: only ∠A is common",
+       "GEO-SIM-AA-ONEANGLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "AB ∥ DC, and the segments AC and BD meet at O. Which statement is correct?",
+     "hint": "∠AOB = ∠COD (vertically opposite). ∠OAB = ∠OCD (alternate angles).",
+     "opts": [
+      [
+       "ΔOAB ~ ΔODC by AA",
+       "GEO-SIM-AA-MATCH"
+      ],
+      [
+       "ΔOAB ~ ΔOCD by AA",
+       null
+      ],
+      [
+       "ΔOAB ≅ ΔOCD",
+       "GEO-SIM-AA-CONG"
+      ],
+      [
+       "They are not similar: only the angles at O are equal",
+       "GEO-SIM-AA-ONEANGLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In ΔABC and ΔDEF, ∠A = ∠D = 45° and ∠B = ∠E = 75°. AB = 4 cm, DE = 6 cm and BC = 5 cm. Find ∠F and EF.",
+     "hint": "AA gives ΔABC ~ ΔDEF. ∠F = ∠C. EF/BC = DE/AB.",
+     "check": "180 - 45 - 75 == 60 and 5*6/4 == 7.5 and 45 + 75 == 120",
+     "opts": [
+      [
+       "∠F = 75° and EF = 7.5 cm",
+       "GEO-SIM-AA-MATCH"
+      ],
+      [
+       "∠F = 60° and EF = 5 cm",
+       "GEO-SIM-AA-CONG"
+      ],
+      [
+       "∠F = 120° and EF = 7.5 cm",
+       "GEO-SIM-AA-ANGSUM"
+      ],
+      [
+       "∠F = 60° and EF = 7.5 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "ΔABC has a right angle at B and ∠A = 35°. ΔPQR has a right angle at Q and ∠R = 55°. Which statement is correct?",
+     "hint": "Find ∠C and ∠P first.",
+     "check": "180 - 90 - 35 == 55 and 180 - 90 - 55 == 35",
+     "opts": [
+      [
+       "ΔABC ~ ΔRQP",
+       "GEO-SIM-AA-MATCH"
+      ],
+      [
+       "ΔABC ~ ΔPQR",
+       null
+      ],
+      [
+       "They are not similar: only the right angles are known to be equal",
+       "GEO-SIM-AA-ONEANGLE"
+      ],
+      [
+       "We cannot tell without the sides",
+       "GEO-SIM-AA-NEEDSIDES"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In ΔABC, ∠A = 70° and ∠B = 50°; AB = 6 cm, BC = 8 cm and CA = 7 cm. In ΔDEF, ∠D = 50° and ∠F = 60°, and DE = 9 cm. Find EF.",
+     "hint": "Find all the angles. A matches the vertex with 70°, B the one with 50°. Then use DE and the side of ΔABC that matches it.",
+     "check": "180 - 70 - 50 == 60 and 180 - 50 - 60 == 70 and 9/6 == 1.5 and 7*1.5 == 10.5 and 8*1.5 == 12 and 6*1.5 == 9",
+     "opts": [
+      [
+       "12 cm",
+       "GEO-SIM-AA-MATCH"
+      ],
+      [
+       "9 cm",
+       "GEO-SIM-AA-MATCH"
+      ],
+      [
+       "7 cm",
+       "GEO-SIM-AA-CONG"
+      ],
+      [
+       "10.5 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi says: 'Two isosceles triangles, each with the angle between the equal sides 40°, are always similar.' Which judgement is correct?",
+     "hint": "Find the other two angles of each triangle.",
+     "check": "(180 - 40)/2 == 70",
+     "opts": [
+      [
+       "Ravi is right: each base angle is 70°, so the angles are equal and AA applies.",
+       null
+      ],
+      [
+       "Ravi is wrong: the sides must be checked as well.",
+       "GEO-SIM-AA-NEEDSIDES"
+      ],
+      [
+       "Ravi is wrong: one equal angle is not enough.",
+       "GEO-SIM-AA-ONEANGLE"
+      ],
+      [
+       "Ravi is right only if the triangles are congruent.",
+       "GEO-SIM-AA-CONG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "ΔABC has a right angle at A, and AD is drawn perpendicular to BC. ∠B = 30°. Find ∠BAD and say which triangles are similar.",
+     "hint": "In ΔDBA, ∠D = 90° and ∠B = 30°. ΔDBA and ΔABC share ∠B and each has a right angle.",
+     "check": "180 - 90 - 30 == 60 and 90 + 30 == 120",
+     "opts": [
+      [
+       "∠BAD = 30°, and ΔDBA ~ ΔACB",
+       "GEO-SIM-AA-MATCH"
+      ],
+      [
+       "∠BAD = 60°, and ΔABD ≅ ΔACD",
+       "GEO-SIM-AA-CONG"
+      ],
+      [
+       "∠BAD = 60°, and ΔDBA ~ ΔABC",
+       null
+      ],
+      [
+       "∠BAD = 120°, and ΔDBA ~ ΔABC",
+       "GEO-SIM-AA-ANGSUM"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.4b",
+   "name": "SSS criterion: all three sides in the same ratio, matching shortest with shortest (activity 3, 6, 8 and 4.5, 9, 12; Theorem 8.4, pp. 208-209)",
+   "seq": 11,
+   "mistakes": [
+    {
+     "code": "GEO-SIM-SSS-NOSORT",
+     "short": "SE",
+     "text": "Matches the sides in the order they are listed instead of shortest with shortest, longest with longest"
+    },
+    {
+     "code": "GEO-SIM-SSS-ROUND",
+     "short": "CE",
+     "text": "Calls ratios equal because they are close, or rounds an exact ratio and calls it different"
+    },
+    {
+     "code": "GEO-SIM-SSS-TWOSIDES",
+     "short": "STEP",
+     "text": "Checks only two of the three ratios"
+    },
+    {
+     "code": "GEO-SIM-SSS-DIFF",
+     "short": "CON",
+     "text": "Compares differences or sizes of the sides instead of their ratios"
+    },
+    {
+     "code": "GEO-SIM-SSS-ANGLEWRONG",
+     "short": "CON",
+     "text": "Gets the angles wrong: thinks they change with the sides, or matches an angle that is not opposite the matching side"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Complete Theorem 8.4: 'If in two triangles the corresponding sides are proportional, then ...'",
+     "hint": "This is the SSS criterion.",
+     "opts": [
+      [
+       "the triangles are similar only if two of the ratios are equal",
+       "GEO-SIM-SSS-TWOSIDES"
+      ],
+      [
+       "their corresponding sides differ by the same amount",
+       "GEO-SIM-SSS-DIFF"
+      ],
+      [
+       "their corresponding angles are equal, and so the triangles are similar",
+       null
+      ],
+      [
+       "their angles are in the same ratio as the sides",
+       "GEO-SIM-SSS-ANGLEWRONG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In the book's activity, ΔABC has AB = 3 cm, BC = 6 cm, CA = 8 cm and ΔDEF has DE = 4.5 cm, EF = 9 cm, FD = 12 cm. Are they similar?",
+     "hint": "Work out AB/DE, BC/EF and CA/FD.",
+     "check": "3/4.5 == 6/9 == 8/12 == 2/3 and 3/12 != 8/4.5",
+     "opts": [
+      [
+       "No: the sides differ by 1.5, 3 and 4 cm.",
+       "GEO-SIM-SSS-DIFF"
+      ],
+      [
+       "Yes: every ratio is 2/3.",
+       null
+      ],
+      [
+       "No: 3/12 is not equal to 8/4.5.",
+       "GEO-SIM-SSS-NOSORT"
+      ],
+      [
+       "Yes, because 3/4.5 = 6/9; the third ratio need not be checked.",
+       "GEO-SIM-SSS-TWOSIDES"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A triangle has sides 2, 3 and 4 cm; another has sides 5, 7.5 and 10 cm. Are they similar?",
+     "hint": "Divide each side of the first by the matching side of the second.",
+     "check": "2/5 == 3/7.5 == 4/10 and 2/10 != 3/7.5",
+     "opts": [
+      [
+       "No: the sides differ by 3, 4.5 and 6 cm.",
+       "GEO-SIM-SSS-DIFF"
+      ],
+      [
+       "No: 2/10 is not equal to 3/7.5.",
+       "GEO-SIM-SSS-NOSORT"
+      ],
+      [
+       "Yes, because 2/5 = 3/7.5; the third ratio need not be checked.",
+       "GEO-SIM-SSS-TWOSIDES"
+      ],
+      [
+       "Yes: every ratio is 2/5.",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Two triangles have their sides given but not labelled. To test SSS, how should the sides be matched?",
+     "hint": "A side matches the side of the same 'rank' in the other triangle.",
+     "opts": [
+      [
+       "Shortest with shortest, middle with middle, longest with longest",
+       null
+      ],
+      [
+       "In the order in which they are listed",
+       "GEO-SIM-SSS-NOSORT"
+      ],
+      [
+       "In any order, since the ratio does not depend on the order",
+       "GEO-SIM-SSS-NOSORT"
+      ],
+      [
+       "Longest with shortest",
+       "GEO-SIM-SSS-NOSORT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A triangle has sides 4, 6 and 8 cm; another has sides 6, 9 and 12 cm. Are they similar?",
+     "hint": "Work out all three ratios exactly.",
+     "check": "4/6 == 6/9 == 8/12 and 4/12 != 8/6",
+     "opts": [
+      [
+       "Yes: every ratio is 2/3.",
+       null
+      ],
+      [
+       "No: 4/12 is not equal to 8/6.",
+       "GEO-SIM-SSS-NOSORT"
+      ],
+      [
+       "Yes, because 4/6 = 6/9; one more ratio is not needed.",
+       "GEO-SIM-SSS-TWOSIDES"
+      ],
+      [
+       "No: the sides differ by 2, 3 and 4 cm.",
+       "GEO-SIM-SSS-DIFF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A triangle has sides 5, 7 and 10 cm; another has sides 7.5, 10.5 and 16 cm. Are they similar?",
+     "hint": "Work out all three ratios exactly.",
+     "check": "5/7.5 == 7/10.5 and 10/16 == 5/8 and 10/16 != 2/3",
+     "opts": [
+      [
+       "Yes: 5/7.5 = 7/10.5, and two ratios are enough.",
+       "GEO-SIM-SSS-TWOSIDES"
+      ],
+      [
+       "No: 5/7.5 = 7/10.5 = 2/3 but 10/16 = 5/8.",
+       null
+      ],
+      [
+       "Yes: all three ratios are about 2/3.",
+       "GEO-SIM-SSS-ROUND"
+      ],
+      [
+       "Yes: each side of the second is longer than the matching side of the first.",
+       "GEO-SIM-SSS-DIFF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "ΔABC has AB = 6 cm, BC = 9 cm, CA = 12 cm. ΔPQR has PQ = 8 cm, QR = 6 cm, RP = 4 cm. Which statement is correct?",
+     "hint": "Match shortest with shortest. AB matches RP, BC matches QR, CA matches PQ. A is where AB and CA meet; which vertex of ΔPQR joins RP and PQ?",
+     "check": "6/4 == 9/6 == 12/8 and 6/8 != 9/6",
+     "opts": [
+      [
+       "ΔABC ~ ΔPQR",
+       "GEO-SIM-SSS-NOSORT"
+      ],
+      [
+       "They are not similar, because 6/8 is not equal to 9/6.",
+       "GEO-SIM-SSS-NOSORT"
+      ],
+      [
+       "ΔABC ~ ΔPRQ",
+       null
+      ],
+      [
+       "ΔABC ~ ΔQRP",
+       "GEO-SIM-SSS-ANGLEWRONG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which triangle is similar to a triangle with sides 3, 4 and 5 cm?",
+     "hint": "Each side must be the same number of times 3, 4 and 5.",
+     "check": "9/3 == 12/4 == 15/5 and 4 - 3 == 5 - 4 and 6/3 == 8/4 and 11/5 != 2 and 4.5/3 == 6/4 and 7.4/5 != 1.5",
+     "opts": [
+      [
+       "4, 5 and 6 cm",
+       "GEO-SIM-SSS-DIFF"
+      ],
+      [
+       "6, 8 and 11 cm",
+       "GEO-SIM-SSS-TWOSIDES"
+      ],
+      [
+       "4.5, 6 and 7.4 cm",
+       "GEO-SIM-SSS-ROUND"
+      ],
+      [
+       "9, 12 and 15 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In the SSS activity, the sides of ΔDEF are 3/2 times the matching sides of ΔABC. What do we find when we measure the angles?",
+     "hint": "Similar triangles have the same shape.",
+     "opts": [
+      [
+       "Each angle of ΔDEF is 3/2 times the matching angle of ΔABC",
+       "GEO-SIM-SSS-ANGLEWRONG"
+      ],
+      [
+       "∠A = ∠E, ∠B = ∠F and ∠C = ∠D",
+       "GEO-SIM-SSS-ANGLEWRONG"
+      ],
+      [
+       "The angles are different, because the triangles are of different sizes",
+       "GEO-SIM-SSS-ANGLEWRONG"
+      ],
+      [
+       "∠A = ∠D, ∠B = ∠E and ∠C = ∠F",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A triangle has sides 4, 5 and 6 cm. Which of these triangles is similar to it?",
+     "hint": "Test all three ratios exactly.",
+     "check": "6/4 == 7.5/5 == 9/6 and 8/4 == 10/5 and 11/6 != 2 and isclose(2.8/4, 3.5/5) and not isclose(4.4/6, 0.7)",
+     "opts": [
+      [
+       "5, 6 and 7 cm",
+       "GEO-SIM-SSS-DIFF"
+      ],
+      [
+       "8, 10 and 11 cm",
+       "GEO-SIM-SSS-TWOSIDES"
+      ],
+      [
+       "6, 7.5 and 9 cm",
+       null
+      ],
+      [
+       "2.8, 3.5 and 4.4 cm",
+       "GEO-SIM-SSS-ROUND"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Meena compares triangles with sides 2, 3, 4 cm and 6, 4, 8 cm. She pairs 2 with 6, 3 with 4 and 4 with 8, finds the ratios 1/3, 3/4 and 1/2, and says they are not similar. Which judgement is correct?",
+     "hint": "Put both sets of sides in order first.",
+     "check": "2/4 == 3/6 == 4/8 == 1/2 and 2/6 != 3/4",
+     "opts": [
+      [
+       "Meena is right: her three ratios are different.",
+       "GEO-SIM-SSS-NOSORT"
+      ],
+      [
+       "Meena is wrong: in order the sides are 2, 3, 4 and 4, 6, 8, every ratio is 1/2, so the triangles are similar.",
+       null
+      ],
+      [
+       "Meena is right: the sides differ by different amounts.",
+       "GEO-SIM-SSS-DIFF"
+      ],
+      [
+       "Meena is wrong: 4/8 = 2/4, and that one equal pair is enough.",
+       "GEO-SIM-SSS-TWOSIDES"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "ΔABC and ΔDEF have AB/DE = BC/EF = CA/FD. ∠B = 65° and ∠D = 45°. Find ∠C.",
+     "hint": "SSS gives ∠A = ∠D, ∠B = ∠E, ∠C = ∠F.",
+     "check": "180 - 65 - 45 == 70",
+     "opts": [
+      [
+       "70°",
+       null
+      ],
+      [
+       "65°",
+       "GEO-SIM-SSS-ANGLEWRONG"
+      ],
+      [
+       "45°",
+       "GEO-SIM-SSS-ANGLEWRONG"
+      ],
+      [
+       "It cannot be found: SSS tells nothing about the angles",
+       "GEO-SIM-SSS-ANGLEWRONG"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.4c",
+   "name": "SAS criterion: the equal angle must lie between the two proportional sides (activity 2 cm, 50°, 4 cm and 3 cm, 50°, 6 cm; Theorem 8.5, p. 210)",
+   "seq": 12,
+   "mistakes": [
+    {
+     "code": "GEO-SIM-SAS-NOTINCL",
+     "short": "CON",
+     "text": "Uses an equal angle that is not between the two proportional sides"
+    },
+    {
+     "code": "GEO-SIM-SAS-SIDEPAIR",
+     "short": "SE",
+     "text": "Pairs the sides wrongly or turns a ratio upside down"
+    },
+    {
+     "code": "GEO-SIM-SAS-ONERATIO",
+     "short": "STEP",
+     "text": "Checks only one pair of sides (or only the angle) and stops"
+    },
+    {
+     "code": "GEO-SIM-SAS-DIFF",
+     "short": "CON",
+     "text": "Compares differences of the sides instead of their ratios"
+    },
+    {
+     "code": "GEO-SIM-SAS-CONG",
+     "short": "CON",
+     "text": "Mixes SAS similarity with SAS congruence: thinks the sides must be equal"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Complete Theorem 8.5: 'If one angle of a triangle is equal to one angle of another triangle and ...'",
+     "hint": "The sides must hold the equal angle between them.",
+     "opts": [
+      [
+       "any two sides are proportional, then the triangles are similar",
+       "GEO-SIM-SAS-NOTINCL"
+      ],
+      [
+       "the sides including these angles are proportional, then the triangles are similar",
+       null
+      ],
+      [
+       "one pair of sides is proportional, then the triangles are similar",
+       "GEO-SIM-SAS-ONERATIO"
+      ],
+      [
+       "the sides including these angles are equal, then the triangles are similar",
+       "GEO-SIM-SAS-CONG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In the book's activity, ΔABC has AB = 2 cm, ∠A = 50°, AC = 4 cm and ΔDEF has DE = 3 cm, ∠D = 50°, DF = 6 cm. Are they similar?",
+     "hint": "Compare AB/DE with AC/DF. Where is the 50° angle?",
+     "check": "2/3 == 4/6",
+     "opts": [
+      [
+       "No: 3 - 2 is not equal to 6 - 4.",
+       "GEO-SIM-SAS-DIFF"
+      ],
+      [
+       "No: for SAS the sides must be equal.",
+       "GEO-SIM-SAS-CONG"
+      ],
+      [
+       "Yes: AB/DE = AC/DF = 2/3 and the equal angles lie between these sides.",
+       null
+      ],
+      [
+       "Yes: AB/DE = 2/3 and the angle is equal; that is enough.",
+       "GEO-SIM-SAS-ONERATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "For ΔABC and ΔDEF, ∠A = ∠D. Which sides must be proportional for SAS?",
+     "hint": "Which two sides of ΔABC meet at A?",
+     "opts": [
+      [
+       "AB/DE = AC/DF",
+       null
+      ],
+      [
+       "AB/DE = BC/EF",
+       "GEO-SIM-SAS-NOTINCL"
+      ],
+      [
+       "BC/EF = AC/DF",
+       "GEO-SIM-SAS-NOTINCL"
+      ],
+      [
+       "AB/DF = AC/DE",
+       "GEO-SIM-SAS-SIDEPAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "ΔPQR has PQ = 4 cm, ∠Q = 60°, QR = 6 cm. ΔXYZ has XY = 6 cm, ∠Y = 60°, YZ = 9 cm. Are they similar?",
+     "hint": "Compare PQ/XY with QR/YZ.",
+     "check": "4/6 == 6/9 and 4/9 != 6/6",
+     "opts": [
+      [
+       "No: the sides differ by 2 cm and by 3 cm.",
+       "GEO-SIM-SAS-DIFF"
+      ],
+      [
+       "No: 4/9 is not equal to 6/6.",
+       "GEO-SIM-SAS-SIDEPAIR"
+      ],
+      [
+       "We cannot say: SAS needs equal sides.",
+       "GEO-SIM-SAS-CONG"
+      ],
+      [
+       "Yes, by SAS: 4/6 = 6/9 and ∠Q = ∠Y.",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In the SAS criterion, where must the equal angle be?",
+     "hint": "Think of 'including' sides.",
+     "opts": [
+      [
+       "Opposite one of the two sides",
+       "GEO-SIM-SAS-NOTINCL"
+      ],
+      [
+       "Anywhere in the triangle",
+       "GEO-SIM-SAS-NOTINCL"
+      ],
+      [
+       "It must be the largest angle",
+       "GEO-SIM-SAS-NOTINCL"
+      ],
+      [
+       "Between the two sides that are proportional",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "ΔABC has AB = 5 cm, AC = 8 cm and ∠A = 40°. ΔDEF has DE = 10 cm, DF = 16 cm and ∠E = 40°. Can SAS be used to say they are similar?",
+     "hint": "Which angle lies between DE and DF?",
+     "check": "5/10 == 8/16",
+     "opts": [
+      [
+       "No: the 40° angle of ΔDEF is at E, which is not between DE and DF.",
+       null
+      ],
+      [
+       "Yes: 5/10 = 8/16 and each has a 40° angle.",
+       "GEO-SIM-SAS-NOTINCL"
+      ],
+      [
+       "Yes: 5/10 = 1/2 and one angle is equal.",
+       "GEO-SIM-SAS-ONERATIO"
+      ],
+      [
+       "Yes: in fact they are congruent.",
+       "GEO-SIM-SAS-CONG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "ΔABC ~ ΔDEF by SAS with ∠A = ∠D, AB = 3 cm, AC = 5 cm and DE = 4.5 cm. Find DF.",
+     "hint": "DF/AC = DE/AB.",
+     "check": "5*4.5/3 == 7.5 and 5 + 1.5 == 6.5 and abs(5*3/4.5 - 10/3) < 1e-9",
+     "opts": [
+      [
+       "6.5 cm",
+       "GEO-SIM-SAS-DIFF"
+      ],
+      [
+       "10/3 cm",
+       "GEO-SIM-SAS-SIDEPAIR"
+      ],
+      [
+       "7.5 cm",
+       null
+      ],
+      [
+       "5 cm",
+       "GEO-SIM-SAS-CONG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In ΔABC, D is on AB and E is on AC with AD = 2 cm, AB = 6 cm, AE = 3 cm and AC = 9 cm. BC = 12 cm. Find DE.",
+     "hint": "∠A is common and AD/AB = AE/AC, so ΔADE ~ ΔABC by SAS.",
+     "check": "2/6 == 3/9 and 12*2/6 == 4 and 12 - (6 - 2) == 8 and 12*6/2 == 36 and abs(12*2/9 - 8/3) < 1e-9",
+     "opts": [
+      [
+       "8 cm",
+       "GEO-SIM-SAS-DIFF"
+      ],
+      [
+       "4 cm",
+       null
+      ],
+      [
+       "36 cm",
+       "GEO-SIM-SAS-SIDEPAIR"
+      ],
+      [
+       "8/3 cm",
+       "GEO-SIM-SAS-SIDEPAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "ΔABC has AB = 4 cm, ∠B = 50°, BC = 6 cm. ΔXYZ has XY = 9 cm, ∠Y = 50°, YZ = 6 cm. Which statement is correct?",
+     "hint": "Pair the shorter side at B with the shorter side at Y.",
+     "check": "4/6 == 6/9 and 4/9 != 6/6",
+     "opts": [
+      [
+       "ΔABC ~ ΔXYZ, because ∠B = ∠Y",
+       "GEO-SIM-SAS-SIDEPAIR"
+      ],
+      [
+       "They are not similar, because 4/9 is not equal to 6/6",
+       "GEO-SIM-SAS-SIDEPAIR"
+      ],
+      [
+       "ΔABC ~ ΔZYX, because AB/YZ = BC/YX = 2/3 and ∠B = ∠Y",
+       null
+      ],
+      [
+       "They are similar because ∠B = ∠Y; the sides need not be checked",
+       "GEO-SIM-SAS-ONERATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In ΔABC, P is on AB and Q is on AC with AP = 3 cm, AQ = 4 cm, AB = 8 cm and AC = 6 cm. Which statement is correct?",
+     "hint": "Try AP/AC and AQ/AB as well as AP/AB and AQ/AC.",
+     "check": "3/6 == 4/8 == 1/2 and 3/8 != 4/6",
+     "opts": [
+      [
+       "ΔAPQ ~ ΔABC, because ∠A is common",
+       "GEO-SIM-SAS-ONERATIO"
+      ],
+      [
+       "ΔAPQ ~ ΔACB, because AP/AC = AQ/AB = 1/2 and ∠A is common",
+       null
+      ],
+      [
+       "They are not similar, because AP/AB is not equal to AQ/AC",
+       "GEO-SIM-SAS-SIDEPAIR"
+      ],
+      [
+       "They are not similar, because 8 - 3 is not equal to 6 - 4",
+       "GEO-SIM-SAS-DIFF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "ΔABC has AB = 4 cm, BC = 5 cm and ∠A = 60°. ΔDEF has DE = 8 cm, EF = 10 cm and ∠D = 60°. Vinay says they are similar by SAS. Which judgement is correct?",
+     "hint": "Which angle lies between AB and BC?",
+     "check": "4/8 == 5/10",
+     "opts": [
+      [
+       "Vinay is right: 4/8 = 5/10 and ∠A = ∠D.",
+       "GEO-SIM-SAS-NOTINCL"
+      ],
+      [
+       "Vinay is wrong: for SAS the sides must be equal.",
+       "GEO-SIM-SAS-CONG"
+      ],
+      [
+       "Vinay is right: 4/8 = 1/2 with an equal angle is enough.",
+       "GEO-SIM-SAS-ONERATIO"
+      ],
+      [
+       "Vinay is wrong: the angle between AB and BC is ∠B, not ∠A, so SAS cannot be used.",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In ΔABC and ΔPQR, ∠A = ∠P = 45°, AB = 2x cm, AC = 6 cm, PQ = 9 cm and PR = 12 cm. For what value of x is ΔABC ~ ΔPQR by SAS?",
+     "hint": "AB/PQ = AC/PR.",
+     "check": "2*2.25/9 == 6/12 and 2*4/12 == 6/9 and 2*1.5 - 9 == 6 - 12 and 2*4.5 == 9",
+     "opts": [
+      [
+       "x = 2.25",
+       null
+      ],
+      [
+       "x = 4",
+       "GEO-SIM-SAS-SIDEPAIR"
+      ],
+      [
+       "x = 1.5",
+       "GEO-SIM-SAS-DIFF"
+      ],
+      [
+       "x = 4.5",
+       "GEO-SIM-SAS-CONG"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.4d",
+   "name": "Finding unknown sides once triangles are known to be similar; perimeters in the same ratio (Exercise 8.2 items 1 and 2)",
+   "seq": 13,
+   "mistakes": [
+    {
+     "code": "GEO-SIM-FIND-INVERT",
+     "short": "CE",
+     "text": "Uses the ratio upside down"
+    },
+    {
+     "code": "GEO-SIM-FIND-NONCORR",
+     "short": "SE",
+     "text": "Uses a side that does not correspond (does not match the equal angles)"
+    },
+    {
+     "code": "GEO-SIM-FIND-PERIM",
+     "short": "CON",
+     "text": "Thinks the perimeters are not in the ratio of the sides (squares the ratio, for example)"
+    },
+    {
+     "code": "GEO-SIM-FIND-ADD",
+     "short": "CON",
+     "text": "Adds or subtracts a difference instead of multiplying by the ratio"
+    },
+    {
+     "code": "GEO-SIM-FIND-WHOLE",
+     "short": "STEP",
+     "text": "Uses a piece of a side where the whole side of the bigger triangle is needed (or the other way)"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The perimeters of two similar triangles are 30 cm and 20 cm. One side of the first triangle is 12 cm. Find the matching side of the second (Exercise 8.2 item 2).",
+     "hint": "The sides are in the same ratio as the perimeters, 20/30.",
+     "check": "12*20/30 == 8 and 12*30/20 == 18 and 12 - 10 == 2 and abs(12*(20/30)**2 - 16/3) < 1e-9",
+     "opts": [
+      [
+       "18 cm",
+       "GEO-SIM-FIND-INVERT"
+      ],
+      [
+       "2 cm",
+       "GEO-SIM-FIND-ADD"
+      ],
+      [
+       "16/3 cm",
+       "GEO-SIM-FIND-PERIM"
+      ],
+      [
+       "8 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "For two similar triangles, the ratio of their perimeters is equal to",
+     "hint": "Every side is multiplied by the same number.",
+     "opts": [
+      [
+       "the ratio of their corresponding sides",
+       null
+      ],
+      [
+       "the square of the ratio of their corresponding sides",
+       "GEO-SIM-FIND-PERIM"
+      ],
+      [
+       "the difference of their corresponding sides",
+       "GEO-SIM-FIND-ADD"
+      ],
+      [
+       "the ratio of two sides of the same triangle",
+       "GEO-SIM-FIND-NONCORR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "ΔABC ~ ΔPQR. AB = 5 cm, PQ = 7.5 cm and AC = 6 cm. Find PR.",
+     "hint": "PR/AC = PQ/AB.",
+     "check": "6*7.5/5 == 9 and 6*5/7.5 == 4 and 6 + 2.5 == 8.5 and 6*6/5 == 7.2",
+     "opts": [
+      [
+       "4 cm",
+       "GEO-SIM-FIND-INVERT"
+      ],
+      [
+       "8.5 cm",
+       "GEO-SIM-FIND-ADD"
+      ],
+      [
+       "9 cm",
+       null
+      ],
+      [
+       "7.2 cm",
+       "GEO-SIM-FIND-NONCORR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "ΔABC ~ ΔDEF. The perimeter of ΔABC is 24 cm and DE/AB = 1.5. Find the perimeter of ΔDEF.",
+     "hint": "Perimeters are in the ratio of the sides.",
+     "check": "24*1.5 == 36 and 24/1.5 == 16 and 24 + 1.5 == 25.5 and 24*1.5**2 == 54",
+     "opts": [
+      [
+       "16 cm",
+       "GEO-SIM-FIND-INVERT"
+      ],
+      [
+       "36 cm",
+       null
+      ],
+      [
+       "25.5 cm",
+       "GEO-SIM-FIND-ADD"
+      ],
+      [
+       "54 cm",
+       "GEO-SIM-FIND-PERIM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In ΔABC, DE ∥ BC with D on AB and E on AC. AD = 2 cm, DB = 4 cm and BC = 9 cm. Find DE.",
+     "hint": "ΔADE ~ ΔABC, so DE/BC = AD/AB, and AB = 6 cm.",
+     "check": "9*2/6 == 3 and 9*2/4 == 4.5 and 9*6/2 == 27 and 9 - 2 == 7",
+     "opts": [
+      [
+       "4.5 cm",
+       "GEO-SIM-FIND-WHOLE"
+      ],
+      [
+       "3 cm",
+       null
+      ],
+      [
+       "27 cm",
+       "GEO-SIM-FIND-INVERT"
+      ],
+      [
+       "7 cm",
+       "GEO-SIM-FIND-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "AB ∥ CD, and the segments AD and BC meet at O. OA = 3 cm, OD = 6 cm and AB = 4 cm. Find CD.",
+     "hint": "ΔOAB ~ ΔODC by AA, so CD/AB = OD/OA.",
+     "check": "4*6/3 == 8 and 4*3/6 == 2 and 4 + 3 == 7 and 4*9/3 == 12",
+     "opts": [
+      [
+       "2 cm",
+       "GEO-SIM-FIND-INVERT"
+      ],
+      [
+       "7 cm",
+       "GEO-SIM-FIND-ADD"
+      ],
+      [
+       "8 cm",
+       null
+      ],
+      [
+       "12 cm",
+       "GEO-SIM-FIND-WHOLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "ΔABC ~ ΔDEF. AB = 6 cm, BC = 8 cm, CA = 10 cm, and the perimeter of ΔDEF is 36 cm. Find the longest side of ΔDEF.",
+     "hint": "The perimeter of ΔABC is 24 cm, so each side of ΔDEF is 36/24 times as long.",
+     "check": "6+8+10 == 24 and 10*36/24 == 15 and 10 + 12/3 == 14 and abs(10*24/36 - 20/3) < 1e-9 and 8*36/24 == 12",
+     "opts": [
+      [
+       "14 cm",
+       "GEO-SIM-FIND-ADD"
+      ],
+      [
+       "20/3 cm",
+       "GEO-SIM-FIND-INVERT"
+      ],
+      [
+       "12 cm",
+       "GEO-SIM-FIND-NONCORR"
+      ],
+      [
+       "15 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "ΔABC ~ ΔPQR. Their perimeters are 27 cm and 45 cm, and QR = 10 cm. Find BC.",
+     "hint": "BC/QR = 27/45.",
+     "check": "10*27/45 == 6 and abs(10*45/27 - 50/3) < 1e-9 and isclose(10*(27/45)**2, 3.6) and 10 - (45 - 27)/3 == 4",
+     "opts": [
+      [
+       "6 cm",
+       null
+      ],
+      [
+       "50/3 cm",
+       "GEO-SIM-FIND-INVERT"
+      ],
+      [
+       "3.6 cm",
+       "GEO-SIM-FIND-PERIM"
+      ],
+      [
+       "4 cm",
+       "GEO-SIM-FIND-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In ΔABC, D is on AC and E is on AB, and ∠ADE = ∠ABC. AD = 3 cm, AB = 6 cm and AC = 8 cm. Find AE.",
+     "hint": "∠A is common, so ΔADE ~ ΔABC with D matching B and E matching C. Then AD/AB = AE/AC.",
+     "check": "8*3/6 == 4 and 6*3/8 == 2.25 and 8*6/3 == 16 and 8 - 3 == 5",
+     "opts": [
+      [
+       "4 cm",
+       null
+      ],
+      [
+       "2.25 cm",
+       "GEO-SIM-FIND-NONCORR"
+      ],
+      [
+       "16 cm",
+       "GEO-SIM-FIND-INVERT"
+      ],
+      [
+       "5 cm",
+       "GEO-SIM-FIND-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In ΔABC, D is on AC and E is on AB, and ∠ADE = ∠ABC. AD = 3.8 cm, AE = 3.6 cm, EB = 2.1 cm and BC = 4.2 cm. Find DE.",
+     "hint": "ΔADE ~ ΔABC with D matching B. AB = AE + EB. Then DE/BC = AD/AB.",
+     "check": "isclose(3.6 + 2.1, 5.7) and isclose(4.2*3.8/5.7, 2.8) and isclose(4.2*3.8/2.1, 7.6) and isclose(4.2*5.7/3.8, 6.3) and abs(4.2*3.6/5.7 - 2.65) < 0.01",
+     "opts": [
+      [
+       "7.6 cm",
+       "GEO-SIM-FIND-WHOLE"
+      ],
+      [
+       "6.3 cm",
+       "GEO-SIM-FIND-INVERT"
+      ],
+      [
+       "about 2.65 cm",
+       "GEO-SIM-FIND-NONCORR"
+      ],
+      [
+       "2.8 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "ΔABC ~ ΔDEF, with perimeters 40 cm and 60 cm. Sunil says: 'Each side of ΔDEF is 20/3 cm longer than the matching side of ΔABC.' Which judgement is correct?",
+     "hint": "What number turns 40 into 60?",
+     "check": "60/40 == 1.5 and 1.5**2 == 2.25 and abs(20/3*3 - 20) < 1e-9",
+     "opts": [
+      [
+       "Sunil is right.",
+       "GEO-SIM-FIND-ADD"
+      ],
+      [
+       "Sunil is wrong: each side is 2.25 times as long.",
+       "GEO-SIM-FIND-PERIM"
+      ],
+      [
+       "Sunil is wrong: each side of ΔDEF is 1.5 times the matching side of ΔABC.",
+       null
+      ],
+      [
+       "Sunil is wrong: each side is 2/3 times as long.",
+       "GEO-SIM-FIND-INVERT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "AB ∥ CD, and the segments AD and BC meet at O. OA = 4 cm, OD = 6 cm, OB = (x + 1) cm, OC = (2x - 1) cm and AB = 5 cm. Find x and CD.",
+     "hint": "ΔOAB ~ ΔODC (A matches D, B matches C). So OA/OD = OB/OC = AB/DC.",
+     "check": "4*(2*5 - 1) == 6*(5 + 1) and 5*6/4 == 7.5 and abs(5*4/6 - 10/3) < 1e-9 and 4*(1.25 + 1) == 6*(2*1.25 - 1) and 5 + 2 == 7",
+     "opts": [
+      [
+       "x = 5 and CD = 10/3 cm",
+       "GEO-SIM-FIND-INVERT"
+      ],
+      [
+       "x = 5 and CD = 7.5 cm",
+       null
+      ],
+      [
+       "x = 1.25 and CD = 7.5 cm",
+       "GEO-SIM-FIND-NONCORR"
+      ],
+      [
+       "x = 5 and CD = 7 cm",
+       "GEO-SIM-FIND-ADD"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.4e",
+   "name": "Constructing a triangle similar to a given one with a given scale factor (steps p. 212; Exercise 8.2 items 11 to 13)",
+   "seq": 14,
+   "mistakes": [
+    {
+     "code": "GEO-SIM-CONS-POINTS",
+     "short": "CON",
+     "text": "Marks the wrong number of equal steps on BX (the smaller number, or the sum of the two numbers)"
+    },
+    {
+     "code": "GEO-SIM-CONS-JOINWRONG",
+     "short": "STEP",
+     "text": "Joins the wrong marked point to C"
+    },
+    {
+     "code": "GEO-SIM-CONS-PARWRONG",
+     "short": "STEP",
+     "text": "Draws the first parallel through the wrong marked point"
+    },
+    {
+     "code": "GEO-SIM-CONS-SECONDPAR",
+     "short": "STEP",
+     "text": "Draws the second parallel to the wrong side (to AB or BC instead of CA)"
+    },
+    {
+     "code": "GEO-SIM-CONS-FACTOR",
+     "short": "CE",
+     "text": "Works out the new lengths wrongly: divides by the scale factor, adds or subtracts, or leaves a length unchanged"
+    },
+    {
+     "code": "GEO-SIM-CONS-RAY",
+     "short": "CON",
+     "text": "Thinks the ray BX must be at a set angle or on the same side as A, or that the step length matters"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "To construct a triangle similar to ΔABC with scale factor 3/4, how many equal steps are marked on the ray BX?",
+     "hint": "The larger of the two numbers in 3/4.",
+     "opts": [
+      [
+       "4",
+       null
+      ],
+      [
+       "3",
+       "GEO-SIM-CONS-POINTS"
+      ],
+      [
+       "7",
+       "GEO-SIM-CONS-POINTS"
+      ],
+      [
+       "12",
+       "GEO-SIM-CONS-POINTS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "For scale factor 3/4, points B₁, B₂, B₃, B₄ are marked on BX. Which point is joined to C?",
+     "hint": "The last marked point.",
+     "opts": [
+      [
+       "B₃",
+       "GEO-SIM-CONS-JOINWRONG"
+      ],
+      [
+       "B₁",
+       "GEO-SIM-CONS-JOINWRONG"
+      ],
+      [
+       "B₄",
+       null
+      ],
+      [
+       "B₇",
+       "GEO-SIM-CONS-POINTS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "For scale factor 3/4, a line through B₃ parallel to B₄C meets BC at C′. The next line, through C′, is drawn parallel to which side, to meet AB at A′?",
+     "hint": "The new side A′C′ must be parallel to the old side it matches.",
+     "opts": [
+      [
+       "AB",
+       "GEO-SIM-CONS-SECONDPAR"
+      ],
+      [
+       "CA",
+       null
+      ],
+      [
+       "BC",
+       "GEO-SIM-CONS-SECONDPAR"
+      ],
+      [
+       "B₄C",
+       "GEO-SIM-CONS-SECONDPAR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A triangle has sides 4, 5 and 6 cm. A similar triangle has sides 2/3 of these (Exercise 8.2 item 12). What are its sides?",
+     "hint": "Multiply each side by 2/3.",
+     "check": "abs(4*2/3 - 8/3) < 1e-9 and abs(5*2/3 - 10/3) < 1e-9 and 6*2/3 == 4 and 4*3/2 == 6 and 4 - 2 == 2",
+     "opts": [
+      [
+       "6, 7.5 and 9 cm",
+       "GEO-SIM-CONS-FACTOR"
+      ],
+      [
+       "2, 3 and 4 cm",
+       "GEO-SIM-CONS-FACTOR"
+      ],
+      [
+       "4, 5 and 6 cm",
+       "GEO-SIM-CONS-FACTOR"
+      ],
+      [
+       "8/3, 10/3 and 4 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In the construction for scale factor 3/4, why is ΔA′BC′ similar to ΔABC?",
+     "hint": "Look at the angles at B, C′ and C.",
+     "opts": [
+      [
+       "Because the ray BX makes an acute angle with BC",
+       "GEO-SIM-CONS-RAY"
+      ],
+      [
+       "Because A′C′ = AC",
+       "GEO-SIM-CONS-FACTOR"
+      ],
+      [
+       "Because B₃ is joined to C",
+       "GEO-SIM-CONS-JOINWRONG"
+      ],
+      [
+       "C′A′ ∥ CA, so the corresponding angles are equal and ∠B is common: AA",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In ΔABC, BC = 8 cm. A similar triangle A′BC′ is constructed with scale factor 3/4. How long is BC′?",
+     "hint": "BC′ = 3/4 of BC.",
+     "check": "8*3/4 == 6 and abs(8*4/3 - 32/3) < 1e-9 and 8 - 3 == 5 and 8/4 == 2",
+     "opts": [
+      [
+       "32/3 cm",
+       "GEO-SIM-CONS-FACTOR"
+      ],
+      [
+       "6 cm",
+       null
+      ],
+      [
+       "5 cm",
+       "GEO-SIM-CONS-FACTOR"
+      ],
+      [
+       "2 cm",
+       "GEO-SIM-CONS-PARWRONG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "To construct a triangle with sides 2/3 of the sides of ΔABC (Exercise 8.2 item 12), how many steps are marked, which point is joined to C, and through which point is the parallel drawn?",
+     "hint": "Steps = the larger number; join the last; parallel through the smaller number.",
+     "check": "2 < 3",
+     "opts": [
+      [
+       "3 steps; join B₃C; parallel through B₂",
+       null
+      ],
+      [
+       "2 steps; join B₂C; parallel through B₁",
+       "GEO-SIM-CONS-POINTS"
+      ],
+      [
+       "3 steps; join B₂C; parallel through B₃",
+       "GEO-SIM-CONS-JOINWRONG"
+      ],
+      [
+       "3 steps; join B₃C; parallel through B₁",
+       "GEO-SIM-CONS-PARWRONG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "ΔABC has sides 3, 4.5 and 6 cm. A similar triangle has sides 5/3 times these (Exercise 8.2 item 11). What are its sides?",
+     "hint": "Multiply each side by 5/3.",
+     "check": "3*5/3 == 5 and 4.5*5/3 == 7.5 and 6*5/3 == 10 and isclose(3*3/5, 1.8) and isclose(4.5*3/5, 2.7) and isclose(6*3/5, 3.6)",
+     "opts": [
+      [
+       "1.8, 2.7 and 3.6 cm",
+       "GEO-SIM-CONS-FACTOR"
+      ],
+      [
+       "5, 6.5 and 8 cm",
+       "GEO-SIM-CONS-FACTOR"
+      ],
+      [
+       "5, 7.5 and 10 cm",
+       null
+      ],
+      [
+       "8, 9.5 and 11 cm",
+       "GEO-SIM-CONS-FACTOR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Where is the ray BX drawn in this construction?",
+     "hint": "See step 1 of the construction.",
+     "opts": [
+      [
+       "At right angles to BC",
+       "GEO-SIM-CONS-RAY"
+      ],
+      [
+       "On the same side as A, along BA",
+       "GEO-SIM-CONS-RAY"
+      ],
+      [
+       "On the side of BC opposite to A, making an acute angle with BC",
+       null
+      ],
+      [
+       "At any angle more than 90° to BC",
+       "GEO-SIM-CONS-RAY"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "An isosceles triangle has base 8 cm and altitude 4 cm (Exercise 8.2 item 13). A similar triangle has sides 1½ times as long. What are its base and altitude?",
+     "hint": "Every length of the triangle, its altitude too, grows by the same factor.",
+     "check": "8*1.5 == 12 and 4*1.5 == 6 and 8 + 1.5 == 9.5 and abs(8/1.5 - 16/3) < 1e-9",
+     "opts": [
+      [
+       "Base 12 cm, altitude 6 cm",
+       null
+      ],
+      [
+       "Base 12 cm, altitude 4 cm",
+       "GEO-SIM-CONS-FACTOR"
+      ],
+      [
+       "Base 9.5 cm, altitude 5.5 cm",
+       "GEO-SIM-CONS-FACTOR"
+      ],
+      [
+       "Base 16/3 cm, altitude 8/3 cm",
+       "GEO-SIM-CONS-FACTOR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Lakshmi constructs a triangle similar to ΔABC with scale factor 3/5. She marks B₁ to B₅ on BX, joins B₅C, draws a parallel through B₃ meeting BC at C′, and then through C′ draws a line parallel to AB. Which judgement is correct?",
+     "hint": "The second parallel must meet AB.",
+     "check": "3 < 5",
+     "opts": [
+      [
+       "Lakshmi is right.",
+       "GEO-SIM-CONS-SECONDPAR"
+      ],
+      [
+       "Lakshmi is wrong: she should join B₃C, not B₅C.",
+       "GEO-SIM-CONS-JOINWRONG"
+      ],
+      [
+       "Lakshmi is wrong: she should mark only 3 steps.",
+       "GEO-SIM-CONS-POINTS"
+      ],
+      [
+       "Lakshmi is wrong at the last step: the line through C′ must be parallel to CA, to meet AB at A′.",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Ravi wants a triangle with scale factor 3/4. BC = 8 cm. He marks B₁ to B₄, joins B₄C, but draws the parallel through B₁, and gets BC′ = 2 cm. What scale factor did he get?",
+     "hint": "BC′/BC = BB₁/BB₄.",
+     "check": "2/8 == 1/4 and 8*3/4 == 6 and 8/2 == 4",
+     "opts": [
+      [
+       "3/4, because he marked 4 steps",
+       "GEO-SIM-CONS-PARWRONG"
+      ],
+      [
+       "1/4",
+       null
+      ],
+      [
+       "1/3",
+       "GEO-SIM-CONS-FACTOR"
+      ],
+      [
+       "4, because 8 ÷ 2 = 4",
+       "GEO-SIM-CONS-FACTOR"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

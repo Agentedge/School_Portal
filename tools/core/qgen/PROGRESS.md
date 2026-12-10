@@ -53,7 +53,7 @@ and Social Studies wait for the textbooks from the school.
 | 7 Coordinate Geometry | F | 7.9a, 7.9.1a, 7.9.2a, 7.9.2b | drafted (48) |
 | 8 Similar Triangles | A | 8.2a-8.2c, 8.3a | drafted (48) |
 | 8 Similar Triangles | B | 8.3.1a-8.3.1d, 8.3.2a | drafted (60) |
-| 8 Similar Triangles | C | 8.4a-8.4e | to do |
+| 8 Similar Triangles | C | 8.4a-8.4e | drafted (60) |
 | 8 Similar Triangles | D | 8.4f-8.4h | to do |
 | 8 Similar Triangles | E | 8.5a-8.5c | to do |
 | 8 Similar Triangles | F | 8.6a-8.6d | to do |
@@ -98,6 +98,8 @@ and Social Studies wait for the textbooks from the school.
 | 10 Natural resources | - | topic list not made yet | to do |
 
 ## Run log (newest first; one line per run: date, block, questions, anything a person must look at)
+
+- 2026-12-10: Maths Ch 8 Block C (the AA, SSS and SAS criteria; finding sides and perimeters of similar triangles; constructing a triangle similar to a given one), 60 questions. Chapter 8 has 168 questions so far; Blocks D to G are left. Blind solve by a separate agent agreed 60 of 60; one weak option and one give-away were fixed. A PERSON MUST LOOK: no answers are printed for Exercise 8.2 (the answers used are worked out here); Exercise 8.2 item 1 does not say online where D and E lie, so 8.4d question 10 uses its numbers with D on AC and E on AB (hold it back if the book's figure differs); item 3 needs its figure and is not used; the book shows the construction only for a scale factor below 1. See the eight points for a teacher under "Block C briefs" in `briefs/class10_mathematics_ch08.md`. This run did Blocks A, B and C of Chapter 8.
 
 - 2026-12-10: Maths Ch 8 Block B (the basic proportionality theorem and why its proof works; its other forms and equations in x; the converse and the mid-point results; trapeziums and chains of parallel lines; dividing a segment in a ratio by construction), 60 questions. Chapter 8 has 108 questions so far; Blocks C to G are left. Blind solve by a separate agent agreed 60 of 60; it found one question with two defensible options (8.3.2a question 4, now fixed) and three wording points (fixed). A PERSON MUST LOOK: no answers are printed for Try This item 1, the Do This items on p. 204 or Exercise 8.1 (the answers used are worked out here); Try This item 1 (iii) is misprinted online (PE longer than PQ) and is not used; Example 2 loses its minus signs online and is read from its working; Exercise 8.1 items 2, 3 and 7 have figures and are asked in words with our own numbers. See the nine points for a teacher under "Block B briefs" in `briefs/class10_mathematics_ch08.md`.
 
