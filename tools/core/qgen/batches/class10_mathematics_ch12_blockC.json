@@ -1,0 +1,1007 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 12,
+ "chapter_name": "Applications of Trigonometry",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 12.3: the palm tree (p. 304), Example 6 (p. 305) and Exercise 12.2 items 1 to 4 and 7 (pp. 306-307). The online copy prints the 60 of Exercise 12.2 item 1 as '600', loses the minus sign in the palm-tree answer 11/(root 3 - 1), and prints no answers for Exercise 12.2 (the answers used are worked out here). The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "C - two points on the same side, observers on both sides, two angles from one point",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "12.3a",
+   "seq": 8,
+   "name": "Two points on the same side of one object: the palm tree from 11 m apart at 30 and 45 degrees; Exercise 12.2 items 1 and 2 (pp. 304, 306)",
+   "mistakes": [
+    {
+     "code": "HTD-SAME-ADD",
+     "short": "STEP",
+     "text": "Uses the gap between the two points as the whole distance from the farther point, forgetting the distance x from the nearer point (writes tan 30 degrees = h/11 instead of h/(11 + x)), or subtracts where it should add"
+    },
+    {
+     "code": "HTD-SAME-SWAP",
+     "short": "CON",
+     "text": "Gives the larger angle to the farther point, or thinks both points see the top at the same angle"
+    },
+    {
+     "code": "HTD-SAME-ONE",
+     "short": "STEP",
+     "text": "Stops after one triangle: gives the distance x, or the distance from one of the two points, as the final answer"
+    },
+    {
+     "code": "HTD-SAME-RAT",
+     "short": "STEP",
+     "text": "Makes an algebra slip in solving the two equations: from (square root of 3) x h = 11 + h writes h = 11/((square root of 3) + 1), or from x + 10 = 3x writes x = 10/4"
+    },
+    {
+     "code": "HTD-SAME-EYE",
+     "short": "STEP",
+     "text": "Forgets the observer's eye height: uses the whole height of the object instead of the part above the eye, or does not add the eye height back, or subtracts it instead of adding"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Section 12.3: a girl sees the top of a palm tree first from A and then from B, 11 m nearer to the tree, at angles of elevation of 30 degrees and 45 degrees. Which is right?",
+     "hint": "The nearer you stand, the more you raise your head.",
+     "opts": [
+      [
+       "The angle at B is 45 degrees and the angle at A is 30 degrees",
+       null
+      ],
+      [
+       "The angle at A is 45 degrees, because A is farther away",
+       "HTD-SAME-SWAP"
+      ],
+      [
+       "Both angles are the same, because the tree is the same",
+       "HTD-SAME-SWAP"
+      ],
+      [
+       "The angle at B is 45 degrees, so the gap AB = 11 m equals the height",
+       "HTD-SAME-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In the palm-tree problem, C is the foot of the tree, BC = x and the height is h. What does triangle BDC (angle 45 degrees at B) give?",
+     "hint": "tan 45 degrees = 1.",
+     "opts": [
+      [
+       "x = h times (square root of 3)",
+       "HTD-SAME-SWAP"
+      ],
+      [
+       "x = 11 + h",
+       "HTD-SAME-ADD"
+      ],
+      [
+       "x = 11",
+       "HTD-SAME-ADD"
+      ],
+      [
+       "x = h",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In the same problem, A is 11 m farther from the tree than B. Which equation does triangle ADC (angle 30 degrees at A) give?",
+     "hint": "The distance from A to the foot of the tree is AB + BC.",
+     "opts": [
+      [
+       "tan 30 degrees = h/11",
+       "HTD-SAME-ADD"
+      ],
+      [
+       "tan 30 degrees = h/x",
+       "HTD-SAME-ADD"
+      ],
+      [
+       "tan 30 degrees = h/(11 + x)",
+       null
+      ],
+      [
+       "tan 45 degrees = h/(11 + x)",
+       "HTD-SAME-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The two triangles of the palm-tree problem lead to (square root of 3) times h = 11 + h. What is h?",
+     "hint": "Bring the h terms together: (square root of 3) times h - h = 11.",
+     "check": "isclose(sqrt(3)*(11/(sqrt(3)-1)), 11 + 11/(sqrt(3)-1)) and not isclose(11/(sqrt(3)+1), 11/(sqrt(3)-1)) and not isclose(11*sqrt(3) - 11, 11/(sqrt(3)-1))",
+     "opts": [
+      [
+       "11/((square root of 3) + 1) m",
+       "HTD-SAME-RAT"
+      ],
+      [
+       "11/((square root of 3) - 1) m",
+       null
+      ],
+      [
+       "11/(square root of 3) m",
+       "HTD-SAME-RAT"
+      ],
+      [
+       "11 x (square root of 3) - 11 m",
+       "HTD-SAME-RAT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Two points 20 m apart on the same side of a tree see its top at 30 degrees and 45 degrees, and the same steps as the palm tree give (square root of 3) times h = 20 + h. Taking square root of 3 = 1.732, about how tall is the tree?",
+     "hint": "h = 20/(1.732 - 1). Work out 1.732 - 1 first, then divide 20 by it.",
+     "check": "isclose(20/(1.732-1), 27.32, abs_tol=0.005) and isclose(20/(1.732+1), 7.32, abs_tol=0.005) and isclose(20/1.732, 11.55, abs_tol=0.005) and isclose(20*(1.732-1), 14.64, abs_tol=0.005)",
+     "opts": [
+      [
+       "About 27.32 m",
+       null
+      ],
+      [
+       "About 7.32 m",
+       "HTD-SAME-RAT"
+      ],
+      [
+       "About 11.55 m",
+       "HTD-SAME-RAT"
+      ],
+      [
+       "About 14.64 m",
+       "HTD-SAME-RAT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 12.2 item 1: a TV tower stands on one side of a road. From a point on the other side, straight opposite, the angle of elevation of its top is 60 degrees. From another point 10 m farther away, on the same line, it is 30 degrees. Find the height of the tower and the width of the road.",
+     "hint": "With width w: h = w times (square root of 3) and h = (w + 10)/(square root of 3). So 3w = w + 10.",
+     "check": "isclose(5*sqrt(3), (5 + 10)/sqrt(3)) and isclose(2.5*sqrt(3), 2.5*sqrt(3)) and isclose(10/sqrt(3), 10*(1/sqrt(3)))",
+     "opts": [
+      [
+       "Height 5 x (square root of 3) m, width 5 m",
+       null
+      ],
+      [
+       "Height 2.5 x (square root of 3) m, width 2.5 m",
+       "HTD-SAME-RAT"
+      ],
+      [
+       "Height 10/(square root of 3) m, width 10 m",
+       "HTD-SAME-ADD"
+      ],
+      [
+       "Height 5 x (square root of 3) m, width 15 m",
+       "HTD-SAME-ONE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 12.2 item 2: a boy whose eye is 1.5 m above the ground looks at the top of a 30 m temple. As he walks towards it, the angle of elevation from his eye goes from 30 degrees to 60 degrees. How far does he walk?",
+     "hint": "The part of the temple above his eye is 28.5 m. Distances: 28.5 x (square root of 3) and 28.5/(square root of 3). Subtract.",
+     "check": "isclose(28.5*sqrt(3) - 28.5/sqrt(3), 19*sqrt(3)) and isclose(19*sqrt(3), 32.9, abs_tol=0.05) and isclose(30*sqrt(3) - 30/sqrt(3), 20*sqrt(3)) and isclose(20*sqrt(3), 34.6, abs_tol=0.05) and isclose(28.5*sqrt(3), 49.4, abs_tol=0.05) and isclose(28.5/sqrt(3), 9.5*sqrt(3)) and isclose(9.5*sqrt(3), 16.5, abs_tol=0.05)",
+     "opts": [
+      [
+       "20 x (square root of 3) m, about 34.6 m",
+       "HTD-SAME-EYE"
+      ],
+      [
+       "19 x (square root of 3) m, about 32.9 m",
+       null
+      ],
+      [
+       "28.5 x (square root of 3) m, about 49.4 m",
+       "HTD-SAME-ONE"
+      ],
+      [
+       "9.5 x (square root of 3) m, about 16.5 m",
+       "HTD-SAME-ONE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "From a point B the top of a tower is seen at 60 degrees, and from a point A, 20 m farther from the tower on the same line, at 30 degrees. How tall is the tower?",
+     "hint": "With BC = x: h = x times (square root of 3) and h = (20 + x)/(square root of 3), so 3x = 20 + x.",
+     "check": "isclose(10*sqrt(3), (20 + 10)/sqrt(3)) and isclose(10*sqrt(3), 10*sqrt(3)) and isclose(20/sqrt(3), 20*(1/sqrt(3))) and isclose(5*sqrt(3)*sqrt(3), 15)",
+     "opts": [
+      [
+       "20/(square root of 3) m",
+       "HTD-SAME-ADD"
+      ],
+      [
+       "10 m",
+       "HTD-SAME-ONE"
+      ],
+      [
+       "5 x (square root of 3) m",
+       "HTD-SAME-RAT"
+      ],
+      [
+       "10 x (square root of 3) m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "From a point B the top of a tree is seen at 60 degrees, and from a point A, 10 m farther from the tree on the same line, at 45 degrees. How tall is the tree?",
+     "hint": "With BC = x: h = x times (square root of 3) and h = 10 + x. So x = 10/((square root of 3) - 1) = 5((square root of 3) + 1).",
+     "check": "isclose(10/(sqrt(3)-1), 5*(sqrt(3)+1)) and isclose(5*(sqrt(3)+1)*sqrt(3), 15 + 5*sqrt(3)) and isclose(15 + 5*sqrt(3), 10 + 5*(sqrt(3)+1)) and isclose(15 + 5*sqrt(3), 23.66, abs_tol=0.005) and isclose(5*sqrt(3) + 5, 13.66, abs_tol=0.005) and isclose(10/(sqrt(3)+1)*sqrt(3), 15 - 5*sqrt(3)) and isclose(15 - 5*sqrt(3), 6.34, abs_tol=0.005)",
+     "opts": [
+      [
+       "10 m",
+       "HTD-SAME-ADD"
+      ],
+      [
+       "15 + 5 x (square root of 3) m, about 23.66 m",
+       null
+      ],
+      [
+       "5 x (square root of 3) + 5 m, about 13.66 m",
+       "HTD-SAME-ONE"
+      ],
+      [
+       "15 - 5 x (square root of 3) m, about 6.34 m",
+       "HTD-SAME-RAT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The book adds, after the palm tree: the total height is the part above the girl's eye plus her own height. If her eye is 1.5 m above the ground, about how tall is the palm tree? (Part above her eye: 11/((square root of 3) - 1) m; take square root of 3 = 1.732.)",
+     "hint": "Work out the part above her eye (about 15.03 m), then add her 1.5 m.",
+     "check": "isclose(11/(1.732-1) + 1.5, 16.53, abs_tol=0.005) and isclose(11/(1.732-1), 15.03, abs_tol=0.005) and isclose(11/(1.732-1) - 1.5, 13.53, abs_tol=0.005) and isclose(11/(1.732+1) + 1.5, 5.53, abs_tol=0.005)",
+     "opts": [
+      [
+       "About 15.03 m",
+       "HTD-SAME-EYE"
+      ],
+      [
+       "About 13.53 m",
+       "HTD-SAME-EYE"
+      ],
+      [
+       "About 16.53 m",
+       null
+      ],
+      [
+       "About 5.53 m",
+       "HTD-SAME-RAT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A boy whose eye is 1.2 m above the ground looks at the top of a 25.2 m tower; walking towards it, the angle of elevation from his eye goes from 30 degrees to 60 degrees. Sneha works it out as 25.2 x (square root of 3) - 25.2/(square root of 3) = 16.8 x (square root of 3) m. Which judgement is right?",
+     "hint": "Is the 25.2 m the height of the right triangles that start at his eye?",
+     "check": "isclose(24*sqrt(3) - 24/sqrt(3), 16*sqrt(3)) and isclose(25.2*sqrt(3) - 25.2/sqrt(3), 16.8*sqrt(3)) and isclose(26.4*sqrt(3) - 26.4/sqrt(3), 17.6*sqrt(3)) and isclose(25.2 - 1.2, 24)",
+     "opts": [
+      [
+       "She is right: the tower is 25.2 m tall",
+       "HTD-SAME-EYE"
+      ],
+      [
+       "She is wrong: she must add his eye height and use 26.4 m, so he walks 17.6 x (square root of 3) m",
+       "HTD-SAME-EYE"
+      ],
+      [
+       "She is wrong: the triangles start at his eye, so she must use 24 m, and he walks 16 x (square root of 3) m",
+       null
+      ],
+      [
+       "She is wrong: he walks the whole first distance, 24 x (square root of 3) m",
+       "HTD-SAME-ONE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Working backwards: a tower is 15 m tall. From two points on the same side of it, in line with its foot, its top is seen at 45 degrees and at 30 degrees. How far apart are the two points?",
+     "hint": "Find each point's distance from the foot (15/tan 45 degrees and 15/tan 30 degrees), then subtract.",
+     "check": "isclose(15*sqrt(3) - 15, 15*(sqrt(3) - 1)) and isclose(15*(sqrt(3)-1), 10.98, abs_tol=0.005) and isclose(15*sqrt(3), 25.98, abs_tol=0.005) and isclose(15*(sqrt(3)+1), 40.98, abs_tol=0.005)",
+     "opts": [
+      [
+       "15 x (square root of 3) m, about 25.98 m",
+       "HTD-SAME-ONE"
+      ],
+      [
+       "15 x ((square root of 3) + 1) m, about 40.98 m",
+       "HTD-SAME-ADD"
+      ],
+      [
+       "15 m",
+       "HTD-SAME-ONE"
+      ],
+      [
+       "15 x ((square root of 3) - 1) m, about 10.98 m",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "12.3b",
+   "seq": 9,
+   "name": "Observers on both sides of one object, or a point between two objects: Example 6 (the 30 m temple); Exercise 12.2 item 7 (pp. 305-307)",
+   "mistakes": [
+    {
+     "code": "HTD-BOTH-SUB",
+     "short": "STEP",
+     "text": "Subtracts the two distances when the points are on opposite sides of the object (they add), or adds them when they should be subtracted"
+    },
+    {
+     "code": "HTD-BOTH-ONE",
+     "short": "STEP",
+     "text": "Gives only one of the two distances, or uses one distance for the whole gap"
+    },
+    {
+     "code": "HTD-BOTH-ANG",
+     "short": "CON",
+     "text": "Puts the angles on the wrong sides: uses tan 60 degrees for the side seen at 30 degrees (or the other way round), so the nearer and farther points change places"
+    },
+    {
+     "code": "HTD-BOTH-EQ",
+     "short": "STEP",
+     "text": "Makes a slip in solving the equation for the point between two objects: from 3x = 120 - x writes x = 120/3 (forgets to move the x across)"
+    },
+    {
+     "code": "HTD-BOTH-HALF",
+     "short": "CON",
+     "text": "Assumes the two distances are equal (the point is in the middle) because the heights are equal, although the angles are different"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 6: two men on opposite sides of a 30 m temple see its top at angles of elevation of 30 degrees and 60 degrees. How far apart are they?",
+     "hint": "Distances: 30/tan 30 degrees and 30/tan 60 degrees. On opposite sides, add them.",
+     "check": "isclose(30*sqrt(3) + 30/sqrt(3), 40*sqrt(3)) and isclose(30*sqrt(3) - 30/sqrt(3), 20*sqrt(3)) and isclose(30/sqrt(3), 10*sqrt(3))",
+     "opts": [
+      [
+       "40 x (square root of 3) m",
+       null
+      ],
+      [
+       "20 x (square root of 3) m",
+       "HTD-BOTH-SUB"
+      ],
+      [
+       "30 x (square root of 3) m",
+       "HTD-BOTH-ONE"
+      ],
+      [
+       "10 x (square root of 3) m",
+       "HTD-BOTH-ONE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Two men stand on opposite sides of a 20 m tower and see its top at angles of elevation of 45 degrees and 60 degrees. How far is the man who sees it at 45 degrees from the foot of the tower?",
+     "hint": "tan 45 degrees = 20/d.",
+     "check": "isclose(20/1, 20) and isclose(20/sqrt(3), 20*(1/sqrt(3)))",
+     "opts": [
+      [
+       "20/(square root of 3) m",
+       "HTD-BOTH-ANG"
+      ],
+      [
+       "20 + 20/(square root of 3) m",
+       "HTD-BOTH-ONE"
+      ],
+      [
+       "20 - 20/(square root of 3) m",
+       "HTD-BOTH-SUB"
+      ],
+      [
+       "20 m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Two men stand on opposite sides of a temple, in line with it. How do you get the distance between them?",
+     "hint": "Draw the temple in the middle and one man on each side.",
+     "opts": [
+      [
+       "Subtract the smaller distance from the larger",
+       "HTD-BOTH-SUB"
+      ],
+      [
+       "Take the larger of the two distances",
+       "HTD-BOTH-ONE"
+      ],
+      [
+       "Double the smaller distance",
+       "HTD-BOTH-HALF"
+      ],
+      [
+       "Add the two distances from the foot of the temple",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Exercise 12.2 item 7: two poles of equal height stand on opposite sides of a road 120 feet wide. A point P on the road between them is x feet from the first pole. How far is P from the second pole?",
+     "hint": "The two distances together make the width of the road.",
+     "opts": [
+      [
+       "120 - x feet",
+       null
+      ],
+      [
+       "x feet, because the poles are equal",
+       "HTD-BOTH-HALF"
+      ],
+      [
+       "120 + x feet",
+       "HTD-BOTH-SUB"
+      ],
+      [
+       "120 feet",
+       "HTD-BOTH-ONE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Two men on opposite sides of a 12 m tower see its top at angles of elevation of 30 degrees and 60 degrees. How far apart are they?",
+     "hint": "12 x (square root of 3) + 12/(square root of 3).",
+     "check": "isclose(12*sqrt(3) + 12/sqrt(3), 16*sqrt(3)) and isclose(12*sqrt(3) - 12/sqrt(3), 8*sqrt(3)) and isclose(2*12*sqrt(3), 24*sqrt(3))",
+     "opts": [
+      [
+       "8 x (square root of 3) m",
+       "HTD-BOTH-SUB"
+      ],
+      [
+       "16 x (square root of 3) m",
+       null
+      ],
+      [
+       "12 x (square root of 3) m",
+       "HTD-BOTH-ONE"
+      ],
+      [
+       "24 x (square root of 3) m",
+       "HTD-BOTH-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Two poles of equal height stand on opposite sides of a road 80 m wide. From a point between them on the road, the tops are seen at 60 degrees and 30 degrees. How far is the point from the pole seen at 60 degrees?",
+     "hint": "With x from that pole: h = x times (square root of 3) = (80 - x)/(square root of 3), so 3x = 80 - x.",
+     "check": "isclose(20*sqrt(3), (80 - 20)/sqrt(3)) and isclose(80/2, 40) and 80 - 20 == 60",
+     "opts": [
+      [
+       "20 m",
+       null
+      ],
+      [
+       "80/3 m",
+       "HTD-BOTH-EQ"
+      ],
+      [
+       "40 m",
+       "HTD-BOTH-HALF"
+      ],
+      [
+       "60 m",
+       "HTD-BOTH-ANG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Two poles of equal height stand on opposite sides of a road 60 m wide. From a point between them on the road, the tops are seen at 60 degrees and 30 degrees. How tall are the poles?",
+     "hint": "With x from the pole seen at 60 degrees: 3x = 60 - x, so x = 15; then h = x times (square root of 3).",
+     "check": "isclose(15*sqrt(3), (60 - 15)/sqrt(3)) and isclose(60/3*sqrt(3), 20*sqrt(3)) and isclose(30*sqrt(3), 30*sqrt(3)) and isclose(45*sqrt(3), (60-15)*sqrt(3))",
+     "opts": [
+      [
+       "20 x (square root of 3) m",
+       "HTD-BOTH-EQ"
+      ],
+      [
+       "30 x (square root of 3) m",
+       "HTD-BOTH-HALF"
+      ],
+      [
+       "15 x (square root of 3) m",
+       null
+      ],
+      [
+       "45 x (square root of 3) m",
+       "HTD-BOTH-ANG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Working back from Example 6: two men on opposite sides of a temple see its top at 30 degrees and 60 degrees, and they are 20 x (square root of 3) m apart. How tall is the temple?",
+     "hint": "h x (square root of 3) + h/(square root of 3) = 4h/(square root of 3) = 20 x (square root of 3).",
+     "check": "isclose(15*sqrt(3) + 15/sqrt(3), 20*sqrt(3)) and isclose(30*sqrt(3) - 30/sqrt(3), 20*sqrt(3)) and isclose(20*sqrt(3), 20*sqrt(3)) and isclose(2*10*sqrt(3), 20*sqrt(3))",
+     "opts": [
+      [
+       "30 m",
+       "HTD-BOTH-SUB"
+      ],
+      [
+       "20 m",
+       "HTD-BOTH-ONE"
+      ],
+      [
+       "15 m",
+       null
+      ],
+      [
+       "10 m",
+       "HTD-BOTH-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Two men on opposite sides of a 10 m pole see its top at 45 degrees and 30 degrees. How far apart are they?",
+     "hint": "10/tan 45 degrees + 10/tan 30 degrees.",
+     "check": "isclose(10/1 + 10/(1/sqrt(3)), 10 + 10*sqrt(3)) and isclose(10*sqrt(3) - 10, 10*(sqrt(3) - 1)) and isclose(10 + 10/sqrt(3), 10 + 10*(1/sqrt(3)))",
+     "opts": [
+      [
+       "10 x (square root of 3) - 10 m",
+       "HTD-BOTH-SUB"
+      ],
+      [
+       "10 x (square root of 3) m",
+       "HTD-BOTH-ONE"
+      ],
+      [
+       "10 + 10/(square root of 3) m",
+       "HTD-BOTH-ANG"
+      ],
+      [
+       "10 + 10 x (square root of 3) m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Two men on opposite sides of a tower, 100 m apart, see its top at 30 degrees and 45 degrees. How tall is the tower?",
+     "hint": "h x (square root of 3) + h = 100, so h = 100/((square root of 3) + 1) = 50((square root of 3) - 1).",
+     "check": "isclose(50*(sqrt(3)-1)*sqrt(3) + 50*(sqrt(3)-1), 100) and isclose(50*(sqrt(3)-1), 36.6, abs_tol=0.05) and isclose(50*(sqrt(3)+1)*sqrt(3) - 50*(sqrt(3)+1), 100) and isclose(50*(sqrt(3)+1), 136.6, abs_tol=0.05) and isclose(100/sqrt(3), 57.7, abs_tol=0.05)",
+     "opts": [
+      [
+       "50 x ((square root of 3) + 1) m, about 136.6 m",
+       "HTD-BOTH-SUB"
+      ],
+      [
+       "100/(square root of 3) m, about 57.7 m",
+       "HTD-BOTH-ONE"
+      ],
+      [
+       "50 x ((square root of 3) - 1) m, about 36.6 m",
+       null
+      ],
+      [
+       "50 m",
+       "HTD-BOTH-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Exercise 12.2 item 7 (equal poles on opposite sides of a 120 feet road; from a point P between them the tops are seen at 60 degrees and 30 degrees). Ramu says: 'The poles are equal, so P is in the middle, 60 feet from each.' Which judgement is right?",
+     "hint": "Equal heights but different angles: the larger angle means the nearer pole.",
+     "check": "isclose(30*sqrt(3), 90/sqrt(3)) and 30 + 90 == 120 and not isclose(60*sqrt(3), 60/sqrt(3)) and not isclose(40*sqrt(3), 80/sqrt(3))",
+     "opts": [
+      [
+       "He is right: equal poles mean equal distances",
+       "HTD-BOTH-HALF"
+      ],
+      [
+       "He is wrong: P is 30 feet from the pole seen at 60 degrees and 90 feet from the other",
+       null
+      ],
+      [
+       "He is wrong: P is 30 feet from the pole seen at 30 degrees and 90 feet from the other",
+       "HTD-BOTH-ANG"
+      ],
+      [
+       "He is wrong: P is 40 feet from the pole seen at 60 degrees and 80 feet from the other",
+       "HTD-BOTH-EQ"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Example 6 goes on: the 30 m temple, the first man seeing its top at 30 degrees and the second, on the other side, at 60 degrees. The first man walks straight towards the temple until he also sees the top at 60 degrees. How far apart are the two men now?",
+     "hint": "Now both are at the distance that goes with 60 degrees, 30/(square root of 3) = 10 x (square root of 3), on opposite sides.",
+     "check": "isclose(2*30/sqrt(3), 20*sqrt(3)) and isclose(30/sqrt(3), 10*sqrt(3)) and isclose(2*30*sqrt(3), 60*sqrt(3))",
+     "opts": [
+      [
+       "0 m, because they are the same distance from the temple",
+       "HTD-BOTH-SUB"
+      ],
+      [
+       "20 x (square root of 3) m",
+       null
+      ],
+      [
+       "10 x (square root of 3) m",
+       "HTD-BOTH-ONE"
+      ],
+      [
+       "60 x (square root of 3) m",
+       "HTD-BOTH-ANG"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "12.3c",
+   "seq": 10,
+   "name": "Two angles from one point: the statue on a pedestal, elevation and depression from a building top (Exercise 12.2 items 3 and 4; p. 306)",
+   "mistakes": [
+    {
+     "code": "HTD-PT-WHOLE",
+     "short": "STEP",
+     "text": "Gives the wrong part of the height: the whole height (statue and pedestal, or the part above the roof) when only one part is asked, or forgets to add the part below the eye line"
+    },
+    {
+     "code": "HTD-PT-SWAP",
+     "short": "CON",
+     "text": "Gives the larger angle to the lower point (the pedestal or the foot of the tower), so swaps the two angles"
+    },
+    {
+     "code": "HTD-PT-DIST",
+     "short": "STEP",
+     "text": "Uses the wrong common distance: takes a line of sight as the distance along the ground, or does not see that both triangles share the same distance along the ground"
+    },
+    {
+     "code": "HTD-PT-TABLE",
+     "short": "SE",
+     "text": "Uses a wrong value from Table 11.1: tan 60 degrees = 1/(square root of 3) (the value of tan 30 degrees), or tan 45 degrees = 1/(square root of 3)"
+    },
+    {
+     "code": "HTD-PT-ALG",
+     "short": "STEP",
+     "text": "Makes a slip in solving p x (square root of 3) = p + 4 or in a ratio: divides by (square root of 3) + 1 instead of (square root of 3) - 1, or turns the ratio round"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 12.2 item 3: a statue stands on a 2 m pedestal. From a point on the ground the top of the pedestal is seen at 45 degrees and the top of the statue at 60 degrees. How far is the point from the foot of the pedestal?",
+     "hint": "Use the pedestal: tan 45 degrees = 2/d.",
+     "check": "isclose(2/1, 2) and isclose(2/sqrt(3), 2*(1/sqrt(3))) and isclose(2/(1/sqrt(2)), 2*sqrt(2)) and isclose(2/(1/sqrt(3)), 2*sqrt(3))",
+     "opts": [
+      [
+       "2/(square root of 3) m",
+       "HTD-PT-SWAP"
+      ],
+      [
+       "2 m",
+       null
+      ],
+      [
+       "2 x (square root of 2) m",
+       "HTD-PT-DIST"
+      ],
+      [
+       "2 x (square root of 3) m",
+       "HTD-PT-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 12.2 item 3 (2 m pedestal; from one point, pedestal top at 45 degrees and statue top at 60 degrees): how tall is the statue?",
+     "hint": "The point is 2 m from the foot. Statue top: 2 x tan 60 degrees = 2 x (square root of 3) above the ground. Take away the pedestal.",
+     "check": "isclose(2*sqrt(3) - 2, 1.46, abs_tol=0.005) and isclose(2*sqrt(3), 3.46, abs_tol=0.005) and isclose(2*sqrt(2)*sqrt(3), 2*sqrt(6)) and isclose(2*sqrt(6) - 2, 2.90, abs_tol=0.005) and isclose(2*sqrt(3) + 2, 5.46, abs_tol=0.005)",
+     "opts": [
+      [
+       "2 x (square root of 3) m, about 3.46 m",
+       "HTD-PT-WHOLE"
+      ],
+      [
+       "2 x (square root of 6) - 2 m, about 2.90 m",
+       "HTD-PT-DIST"
+      ],
+      [
+       "2 x (square root of 3) - 2 m, about 1.46 m",
+       null
+      ],
+      [
+       "2 x (square root of 3) + 2 m, about 5.46 m",
+       "HTD-PT-WHOLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "From the top of a building, the foot of a tower 12 m away is seen at an angle of depression of 45 degrees. How tall is the building?",
+     "hint": "tan 45 degrees = height / 12.",
+     "check": "isclose(12*1, 12) and isclose(12*sqrt(3), 12*sqrt(3)) and isclose(12/(1/sqrt(2)), 12*sqrt(2)) and isclose(12/sqrt(3), 12*(1/sqrt(3)))",
+     "opts": [
+      [
+       "12 x (square root of 3) m",
+       "HTD-PT-SWAP"
+      ],
+      [
+       "12 x (square root of 2) m",
+       "HTD-PT-DIST"
+      ],
+      [
+       "12/(square root of 3) m",
+       "HTD-PT-TABLE"
+      ],
+      [
+       "12 m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 12.2 item 4: from the top of a building, the top of a cell tower is seen at an angle of elevation of 60 degrees and its foot at an angle of depression of 45 degrees. The building and the tower are 7 m apart. How tall is the tower?",
+     "hint": "The building is 7 m tall (45 degrees). The part of the tower above the roof line is 7 x tan 60 degrees. Add.",
+     "check": "isclose(7 + 7*sqrt(3), 19.12, abs_tol=0.005) and isclose(7*sqrt(3), 12.12, abs_tol=0.005) and isclose(7 + 7*sqrt(2)*sqrt(3), 24.15, abs_tol=0.005) and isclose(7*sqrt(3) + 7, 7 + 7*sqrt(3)) and isclose(7 + 7/sqrt(3), 11.04, abs_tol=0.005)",
+     "opts": [
+      [
+       "7 + 7 x (square root of 3) m, about 19.12 m",
+       null
+      ],
+      [
+       "7 x (square root of 3) m, about 12.12 m",
+       "HTD-PT-WHOLE"
+      ],
+      [
+       "7 + 7 x (square root of 6) m, about 24.15 m",
+       "HTD-PT-DIST"
+      ],
+      [
+       "7 + 7/(square root of 3) m, about 11.04 m",
+       "HTD-PT-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In Exercise 12.2 item 3 there are two right triangles: one to the top of the pedestal and one to the top of the statue. Which length belongs to both?",
+     "hint": "Both tops are straight above the same foot.",
+     "opts": [
+      [
+       "The line of sight to the top of the pedestal",
+       "HTD-PT-DIST"
+      ],
+      [
+       "The line of sight to the top of the statue",
+       "HTD-PT-DIST"
+      ],
+      [
+       "None: each triangle has its own distance along the ground",
+       "HTD-PT-DIST"
+      ],
+      [
+       "The distance along the ground from the point to the foot of the pedestal",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A flagpole stands on a building 10 m high. From a point on the ground, the top of the building is seen at 30 degrees and the top of the flagpole at 45 degrees. How tall is the flagpole?",
+     "hint": "Distance: 10/tan 30 degrees = 10 x (square root of 3). Flag top: that distance x tan 45 degrees. Take away the building.",
+     "check": "isclose(10/(1/sqrt(3)), 10*sqrt(3)) and isclose(10*sqrt(3) - 10, 7.32, abs_tol=0.005) and isclose(10*sqrt(3), 17.32, abs_tol=0.005) and isclose(10*sqrt(3) + 10, 27.32, abs_tol=0.005) and isclose(10/0.5 - 10, 10)",
+     "opts": [
+      [
+       "10 x (square root of 3) m, about 17.32 m",
+       "HTD-PT-WHOLE"
+      ],
+      [
+       "10 x (square root of 3) + 10 m, about 27.32 m",
+       "HTD-PT-WHOLE"
+      ],
+      [
+       "10 m",
+       "HTD-PT-DIST"
+      ],
+      [
+       "10 x (square root of 3) - 10 m, about 7.32 m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "From the top of a 15 m building, the foot of a tower is seen at an angle of depression of 30 degrees and its top at an angle of elevation of 60 degrees. How tall is the tower?",
+     "hint": "Distance: 15/tan 30 degrees = 15 x (square root of 3). Part above the roof line: that distance x tan 60 degrees = 45. Add 15.",
+     "check": "isclose(15/(1/sqrt(3))*sqrt(3) + 15, 60) and isclose(15*sqrt(3)*sqrt(3), 45) and isclose(15/sqrt(3)*(1/sqrt(3)) + 15, 20) and isclose(15*sqrt(3)*(1/sqrt(3)) + 15, 30)",
+     "opts": [
+      [
+       "45 m",
+       "HTD-PT-WHOLE"
+      ],
+      [
+       "20 m",
+       "HTD-PT-SWAP"
+      ],
+      [
+       "60 m",
+       null
+      ],
+      [
+       "30 m",
+       "HTD-PT-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "From a window 10 m above the ground, the top of a building across the road is seen at an angle of elevation of 30 degrees and its foot at an angle of depression of 45 degrees. How tall is the building?",
+     "hint": "Road width: 10 (45 degrees). Part above the window: 10 x tan 30 degrees. Add the 10 m below.",
+     "check": "isclose(10 + 10/sqrt(3), 15.77, abs_tol=0.005) and isclose(10/sqrt(3), 5.77, abs_tol=0.005) and isclose(10*sqrt(3)*1 + 10, 10 + 10*sqrt(3)) and isclose(10 + 10*sqrt(3), 27.32, abs_tol=0.005) and isclose(10/(1/sqrt(3))/sqrt(3) + 10, 20)",
+     "opts": [
+      [
+       "10/(square root of 3) m, about 5.77 m",
+       "HTD-PT-WHOLE"
+      ],
+      [
+       "10 + 10/(square root of 3) m, about 15.77 m",
+       null
+      ],
+      [
+       "10 + 10 x (square root of 3) m, about 27.32 m",
+       "HTD-PT-SWAP"
+      ],
+      [
+       "20 m",
+       "HTD-PT-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Working backwards from Exercise 12.2 item 3: a statue 4 m tall stands on a pedestal. From a point on the ground the top of the pedestal is seen at 45 degrees and the top of the statue at 60 degrees. How tall is the pedestal?",
+     "hint": "With pedestal p, the distance is p (45 degrees), so p x (square root of 3) = p + 4.",
+     "check": "isclose(2*(sqrt(3)+1)*sqrt(3), 2*(sqrt(3)+1) + 4) and isclose(2*(sqrt(3)+1), 5.46, abs_tol=0.005) and isclose(2*(sqrt(3)+1) + 4, 2*sqrt(3) + 6) and isclose(2*sqrt(3) + 6, 9.46, abs_tol=0.005) and isclose(4/(sqrt(3)+1), 2*(sqrt(3)-1)) and isclose(2*(sqrt(3)-1), 1.46, abs_tol=0.005)",
+     "opts": [
+      [
+       "2 x ((square root of 3) + 1) m, about 5.46 m",
+       null
+      ],
+      [
+       "2 x (square root of 3) + 6 m, about 9.46 m",
+       "HTD-PT-WHOLE"
+      ],
+      [
+       "2 x ((square root of 3) - 1) m, about 1.46 m",
+       "HTD-PT-ALG"
+      ],
+      [
+       "4 m",
+       "HTD-PT-WHOLE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "From the top of a building, the foot of a tower 9 m away is seen at an angle of depression of 45 degrees and its top at an angle of elevation of 60 degrees. Lata writes: 'tan 60 degrees = h/9, so the tower is 9 x (square root of 3) m tall.' Which judgement is right?",
+     "hint": "Where does the 60 degree triangle start: at the ground, or at the roof of the building?",
+     "check": "isclose(9*1 + 9*sqrt(3), 9 + 9*sqrt(3)) and isclose(9*1, 9) and isclose(9 + 9*(1/sqrt(3)), 9 + 9/sqrt(3))",
+     "opts": [
+      [
+       "She is wrong: that is only the part above the roof; the tower is 9 + 9 x (square root of 3) m",
+       null
+      ],
+      [
+       "She is right: the angle of elevation and the distance give the tower's height",
+       "HTD-PT-WHOLE"
+      ],
+      [
+       "She is wrong: the tower goes with the 45 degree angle, tan 45 degrees = h/9, so the tower is 9 m",
+       "HTD-PT-WHOLE"
+      ],
+      [
+       "She is wrong: tan 60 degrees = 1/(square root of 3), so the tower is 9 + 9/(square root of 3) m",
+       "HTD-PT-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "From the top of a cliff 30 m high, the top of a tower is seen at an angle of elevation of 30 degrees and its foot at an angle of depression of 60 degrees. How tall is the tower?",
+     "hint": "Distance: 30/tan 60 degrees = 10 x (square root of 3). Part above the cliff top: that x tan 30 degrees = 10. Add 30.",
+     "check": "isclose(30/sqrt(3)*(1/sqrt(3)) + 30, 40) and isclose(30/sqrt(3)*(1/sqrt(3)), 10) and isclose(30*sqrt(3)*sqrt(3) + 30, 120) and isclose(30/sqrt(3)*sqrt(3) + 30, 60)",
+     "opts": [
+      [
+       "10 m",
+       "HTD-PT-WHOLE"
+      ],
+      [
+       "120 m",
+       "HTD-PT-SWAP"
+      ],
+      [
+       "40 m",
+       null
+      ],
+      [
+       "60 m",
+       "HTD-PT-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A statue stands on a pedestal. From one point on the ground the top of the pedestal is seen at 45 degrees and the top of the statue at 60 degrees. What is the ratio of the statue's height to the pedestal's height?",
+     "hint": "Take the distance as d: pedestal = d, statue top = d x (square root of 3), so statue = d x ((square root of 3) - 1).",
+     "check": "isclose((1*sqrt(3) - 1)/1, sqrt(3) - 1) and not isclose(sqrt(3) - 1, 1/(sqrt(3) - 1))",
+     "opts": [
+      [
+       "(square root of 3) : 1",
+       "HTD-PT-WHOLE"
+      ],
+      [
+       "((square root of 3) - 1) : 1",
+       null
+      ],
+      [
+       "1 : ((square root of 3) - 1)",
+       "HTD-PT-ALG"
+      ],
+      [
+       "((square root of 3) + 1) : 1",
+       "HTD-PT-ALG"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

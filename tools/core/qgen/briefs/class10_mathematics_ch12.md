@@ -38,9 +38,9 @@ palm tree have printed answers.
 | B | 5 | 12.2d | One right triangle with an angle of depression (Example 5; Exercise 12.1 item 6) | 12 questions drafted |
 | B | 6 | 12.2e | Lengths along a slope: slides, ropes, ladders, boats (Exercise 12.1 items 3, 5, 7, 8) | 12 questions drafted |
 | B | 7 | 12.2f | Two steps in one figure: the broken tree, the observer's height, the height of a triangle for its area (Exercise 12.1 items 2, 9, 10; Optional Exercise item 5) | 12 questions drafted |
-| C | 8 | 12.3a | Two points on the same side of one object: the palm tree (11 m, 30 and 45 degrees); Exercise 12.2 items 1 and 2 | to do |
-| C | 9 | 12.3b | Observers on both sides, or a point between two objects: Example 6; Exercise 12.2 item 7 | to do |
-| C | 10 | 12.3c | Two angles from one point: elevation and depression from a building top, the statue on a pedestal (Exercise 12.2 items 3, 4) | to do |
+| C | 8 | 12.3a | Two points on the same side of one object: the palm tree (11 m, 30 and 45 degrees); Exercise 12.2 items 1 and 2 | 12 questions drafted |
+| C | 9 | 12.3b | Observers on both sides, or a point between two objects: Example 6; Exercise 12.2 item 7 | 12 questions drafted |
+| C | 10 | 12.3c | Two angles from one point: elevation and depression from a building top, the statue on a pedestal (Exercise 12.2 items 3, 4) | 12 questions drafted |
 | D | 11 | 12.3d | A moving object, time and speed: Example 7; Exercise 12.2 item 9; Optional Exercise item 1 | to do |
 | D | 12 | 12.3e | Two heights from two angles: the tower and the building (Exercise 12.2 items 6, 10) | to do |
 | D | 13 | 12.3f | The wire cut shorter, complementary angles, the cone from the iron ball (Exercise 12.2 items 5, 8; Optional Exercise item 4) | to do |
@@ -180,3 +180,58 @@ For a teacher to confirm from the printed book:
    by the agents. Kept as they are: in 12.2e, SWAP and ANG give the same number when an angle and its complement are
    swapped (cos x = sin (90 - x)); the tags follow what the question names (an angle with the ground: SWAP; an angle
    with the pole: ANG).
+
+## Block C briefs
+
+Textbook facts used (pp. 304-307): the palm tree: AB = 11 m, angle CAD = 30 degrees, angle CBD = 45 degrees, CD = h,
+BC = x, AC = 11 + x; tan 45 degrees = h/x gives x = h (why?); tan 30 degrees = h/(11 + x); height 11/(root 3 - 1) m; the
+total height is CD + CE, where CE = AF is the girl's height (p. 304). Example 6: the temple BD = 30 m, the men at A
+(30 degrees) and C (60 degrees) on opposite sides, AD = 30 x root 3, CD = 30/(root 3), the men are 40 x root 3 m apart
+(p. 305). Exercise 12.2 items 1 (the TV tower: 60 degrees from straight opposite, 30 degrees from a point 10 m away on
+the same line), 2 (the boy 1.5 m tall, the 30 m temple, 30 to 60 degrees), 3 (the statue on a 2 m pedestal, 60 and 45
+degrees), 4 (the cell tower 7 m from the building, elevation 60 degrees, depression 45 degrees), 7 (two equal poles on
+opposite sides of a road 120 feet wide, 60 and 30 degrees from a point between them) (pp. 306-307).
+
+Core ideas and must-knows:
+- 12.3a: two points on one side: the farther distance is the gap plus the nearer distance; write one equation per
+  triangle and solve them together; the nearer point has the larger angle; subtract the eye height from the object
+  first and add it back at the end.
+- 12.3b: points on opposite sides: the gap is the sum of the two distances; a point between two equal poles is nearer
+  the pole seen at the larger angle; write the two heights equal and solve for the distance.
+- 12.3c: from one point, both tops are above the same foot, so both triangles share the distance along the ground;
+  from a building top, the angle of depression of the foot gives the distance or the building's height, and the
+  angle of elevation gives only the part above the roof, so add the building.
+
+Named mistakes: in the batch file `batches/class10_mathematics_ch12_blockC.json` (5 for 12.3a, 5 for 12.3b, 5 for
+12.3c), each with its detailed code and the Mathematics short code.
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 12.2. The answers used are worked out here: item 1: height 5 x root 3 m
+   (about 8.66 m), road 5 m; item 2: 19 x root 3 m (about 32.9 m); item 3: 2 x root 3 - 2 m (about 1.46 m); item 4:
+   7 + 7 x root 3 m (about 19.12 m); item 7: the poles 30 x root 3 feet (about 51.96 feet), the point 30 feet and 90 feet
+   from them.
+2. Exercise 12.2 item 1 prints the first angle as "600"; it is read as 60 degrees. The second point is "10 m away
+   from this point on the line joining this point to the foot"; read online it could mean nearer, but a nearer point
+   could not see the top at the smaller angle of 30 degrees, so it is read as 10 m farther from the tower.
+3. The palm-tree answer prints 11/(root 3 [sign lost] 1); it is read as 11/(root 3 - 1), which is what the two
+   equations give. The book says the girl's height is added but gives no number for it; 1.5 m in 12.3a question 10 is ours.
+4. Our own numbers, all recomputed by the checker: the two points 20 m apart (30 and 45 degrees; 30 and 60 degrees), the
+   tree with points 10 m apart (45 and 60 degrees), the boy 1.2 m tall and the 25.2 m tower, the 15 m tower, the 20 m
+   and 12 m towers and the 10 m pole seen from both sides, the roads 80 m and 60 m wide, the temple with the men
+   20 x root 3 m apart, the tower with the men 100 m apart, the 12 m and 9 m gaps, the flagpole on a 10 m building, the
+   15 m building, the window 10 m up, the 4 m statue, the 30 m cliff.
+5. Every name not in the book (Sneha, Ramu, Lata) is ours.
+6. For the quiz picker: 12.3a questions 1 to 4 and 10 follow the book's palm-tree working step by step and print each
+   other's steps (question 4 prints the equation that questions 2 and 3 lead to; question 10 prints the answer of
+   question 4), so serve them together in that order or not in the same quiz. 12.3b questions 4 and 11 both use
+   Exercise 12.2 item 7.
+7. Blind checks by separate agents (CONTRACT rule 15): blind solve 36 of 36 agreed; tag check 101 of 108 agreed. The
+   seven differences: 12.3a questions 4 and 5 option C (dropping the h on the right-hand side) are now tagged
+   HTD-SAME-RAT, the agent's reading; question 5 also got new numbers (20 m apart) so that it no longer prints question
+   4's answer; two options that two mistakes could explain were replaced: 12.3a question 6 (now "width 15 m", the farther
+   distance given as the width) and 12.3c question 6 (now 10 x root 3 + 10 m, adding instead of taking away); 12.3c
+   question 8 option D (which needed tan 30 degrees = 1/3) is now 20 m; the descriptions of HTD-BOTH-EQ and HTD-PT-TABLE
+   were narrowed so that 12.3b question 10 option A (SUB), 12.3c question 3 option A and question 8 option C (SWAP) each
+   fit one mistake only. Also fixed after the solve: "x" as a times sign next to the distance x is now "times" in
+   12.3a; two right options that were much longer than the others were shortened (12.3a question 1, 12.3c question 10).
+   The changed options were checked again here, not by the agents.
