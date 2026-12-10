@@ -454,3 +454,15 @@ For a teacher to confirm from the printed book:
 - Kept: 3.4.3a q1 D ("at least three zeroes") and q2 B ("at least n zeroes") stay OVER, though the agent said EXACT. OVER sharpened to "for example reads 'at most n' as 'at least n'"; A carries EXACT in both.
 - Kept: 3.4.3b q3 D ("Only one zero: 3" for z³) stays COUNT, though the agent said NONE; COUNT widened to "or takes the degree 3 itself as a zero".
 - Kept: 3.4.3b q10 D (x³ - 5x² + 6) stays SOLVE, though the agent said NONE: it is x(x - 2)(x - 3) multiplied out with the last x dropped; SOLVE widened to "in multiplying out the factors".
+
+### Block C (10 Dec 2026): tag check 170 of 180, 8 options or tags changed (the blind solve was done when the block was written)
+- 3.5a q8 A ("Sum -4, product 0" for x² - 4): tag ORDER to SWAP. It is c/a taken for the sum and -b/a for the product; ORDER gives D (sum 4, product 0).
+- 3.5a q10 D: option "b = 6, c = -8" (no named mistake) replaced by "b = -6, c = 8" (SWAP: 4 = c/2 and 3 = -b/2). Check line extended.
+- 3.5a q11 B: option "The sum is right; the product should be 2/3" (needed SUMSIGN and PRODSIGN at once) replaced by "Both are wrong: the sum should be -5/3 and the product 2/3" (PRODSIGN).
+- 3.5b q2 D (-2x - 5x): tag FSIGN to SPLIT. The pair has the right product and the wrong sum, which is SPLIT word for word.
+- 3.5c q11 C: option "Wrong only in the second line: it should be 4x² - 3x - 4" (needed SUMSIGN and a second slip) replaced by "Wrong in the first line: it should be x² + (3/4)x - 1/4, which becomes 4x² + 3x - 1/4" (CLEAR).
+- 3.5c q11 D: option "the constant term should be +1/4, which gives 4x² - 3x + 1" (needed SUMSIGN and PRODSIGN at once) replaced by "Wrong in the first line: it should be x² + (3/4)x + 1/4, which becomes 4x² + 3x + 1" (PRODSIGN).
+- 3.6b q5 D: option "The product is 3, and -d/a = 3" (two slips, neither in working out p(k)) replaced by "The product is -1, and -d/a = 1, so the relationship fails" (NEG).
+- 3.6b q12 B: option k = -1 (PAIRS does not involve k) replaced by k = 1 (NEG: (-1)³ taken as 1 in p(-1)). Check line extended.
+- Kept: 3.5b q4 D ("0 and 3" for x² - 3) stays SPLIT, though the agent said NONE; SPLIT widened to "or factorises as if a number term were an x term (x² - 3 as x(x - 3))".
+- Kept: 3.6b q12 D (k = 5) stays VALUE, though the agent said NEG: it is p(-1) with the sign of the term -x lost, which VALUE names; NEG would fit too.
