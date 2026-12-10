@@ -66,7 +66,12 @@ and Social Studies wait for the textbooks from the school.
 | 10 Mensuration | B | 10.2a-10.2d | drafted (48) |
 | 10 Mensuration | C | 10.3a-10.3d | drafted (48) |
 | 10 Mensuration | D | 10.4a-10.4e | drafted (60) |
-| 11 Trigonometry | - | topic list not made yet | to do |
+| 11 Trigonometry | A | 11.1a, 11.2a, 11.2.1a, 11.2.1b | drafted (48) |
+| 11 Trigonometry | B | 11.2.1c, 11.2.1d, 11.3a | to do |
+| 11 Trigonometry | C | 11.3b-11.3d | to do |
+| 11 Trigonometry | D | 11.3e-11.3g | to do |
+| 11 Trigonometry | E | 11.4a-11.4d | to do |
+| 11 Trigonometry | F | 11.5a-11.5d | to do |
 | 12 Applications of Trigonometry | - | topic list not made yet | to do |
 | 13 Probability | - | topic list not made yet | to do |
 | 14 Statistics | - | topic list not made yet | to do |
@@ -105,6 +110,7 @@ and Social Studies wait for the textbooks from the school.
 
 ## Run log (newest first; one line per run: date, block, questions, anything a person must look at)
 
+- 2026-12-10: Maths Ch 11 (Trigonometry) topic list made (21 topics, 6 blocks, none blocked for pictures; Exercise 11.4 items 3 to 5 and Optional items 1, 4, 5 are too garbled online and left out) and Block A (naming the hypotenuse, opposite and adjacent sides and the ladder; the activity: the ratio depends only on the angle, equal sines mean equal angles; sin, cos and tan from the sides; cosec, sec, cot, tan = sin/cos and why sin and cos are less than 1), 48 questions. Blind solve by a separate agent agreed 48 of 48; one untrue proof step and four give-aways it found were fixed. A PERSON MUST LOOK: no answers are printed for Exercise 11.1 or the Do This and Try This items, and Do This 2 prints 17 m and 15 cm: see the eight points under "Block A briefs" in `briefs/class10_mathematics_ch11.md`.
 - 2026-12-10: Maths Ch 10 Block D (conversion of solids: the cone made into a sphere, spheres and cubes melted into one, the sphere and cube with equal surfaces; drawing into wire: Example 17, the copper rod, the wire 5% thinner; hollow shells and pouring: Examples 15 and 16, Pravali's tank and sump, the bowl and bottles; counting pieces: balls, candles, ice-cream cones, coins, cones from a sphere; digging and overflowing: the platform, the embankment, the lead shots), 60 questions. Chapter 10 is now fully drafted: 228 questions, none loaded, none read by a teacher. Blind solve by a separate agent agreed 60 of 60; it found one question that printed another's answer (Lata's cone, now given its own numbers), four right options written differently from the wrong ones (evened out) and 'thickness' open to two readings (now says diameter). A PERSON MUST LOOK: no answers are printed for Exercise 10.4, the Do This, the Try This on p. 261 or the Optional Exercise (the answers used are worked out here); item 8's cone diameter is read as 4 2/3 = 14/3 cm; item 4's embankment is read as 7 m wide all around (outer radius 14 m). See the nine points for a teacher under "Block D briefs" in `briefs/class10_mathematics_ch10.md`. Next is Chapter 11 (Trigonometry), which needs its topic list first.
 
 - 2026-12-10: Maths Ch 10 Block C (volumes of joined solids: the shed with machinery and workers and the iron pillar; the toy of Example 10 and the ice cream shared in Example 11; volume taken away: the pencil, conical holes, the pen stand, the largest cone in a cube; water left or risen: Example 12, the mug, the marbles, the iron ball), 48 questions. Chapter 10 has 168 questions so far; Block D (conversion of solids) is left. Blind solve by a separate agent agreed 48 of 48; one 'which judgement' question whose right option alone showed the formula was evened out, and three stems that printed another question's answer were reworded. A PERSON MUST LOOK: no answers are printed for Exercise 10.3 or the Optional Exercise (the answers used are worked out here); Exercise 10.3 item 2 is garbled online and not used; items 5 and 7 have figures and are asked in words. See the seven points for a teacher under "Block C briefs" in `briefs/class10_mathematics_ch10.md`. This run did Blocks A, B and C of Chapter 10.
