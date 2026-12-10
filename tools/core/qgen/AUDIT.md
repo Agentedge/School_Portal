@@ -17,7 +17,7 @@ so the run does both checks on it; on every other block it does the tag check on
 | Mathematics | 1 Real Numbers | D | `class10_mathematics_ch01_blockD.json` | 48 | 144 | solve too + tags | checked (tags 122 of 144 agree; 13 fixed; solve 48 of 48) |
 | Mathematics | 1 Real Numbers | E | `class10_mathematics_ch01_blockE.json` | 72 | 216 | tags | checked (tags 197 of 216 agree; 9 fixed) |
 | Mathematics | 2 Sets | A | `class10_mathematics_ch02_blockA.json` | 60 | 180 | tags | checked (tags 171 of 180 agree; 5 fixed) |
-| Mathematics | 2 Sets | B | `class10_mathematics_ch02_blockB.json` | 60 | 180 | tags | to do |
+| Mathematics | 2 Sets | B | `class10_mathematics_ch02_blockB.json` | 60 | 180 | tags | checked (tags 165 of 180 agree; 13 fixed) |
 | Mathematics | 2 Sets | C | `class10_mathematics_ch02_blockC.json` | 60 | 180 | tags | to do |
 | Mathematics | 2 Sets | D | `class10_mathematics_ch02_blockD.json` | 60 | 180 | tags | to do |
 | Mathematics | 3 Polynomials | A | `class10_mathematics_ch03_blockA.json` | 60 | 180 | tags | to do |
@@ -75,6 +75,7 @@ so the run does both checks on it; on every other block it does the tag check on
 
 ## Run log (newest first; one line per block: date, block, results, what was fixed, anything a person must look at)
 
+- 2026-12-10: Maths Ch 2 Block B. Tag check 165 of 180; 13 options or tags changed: 8 tags corrected, 4 options replaced (2.4.1b q5 B and C reworked), 1 new named mistake (LIST-PATTERN); 3 descriptions widened or sharpened; 1 tag kept with a reason. More than 10 changes: a teacher should look at 2.4.1b q5 and 2.4a q11 first.
 - 2026-12-10: Maths Ch 2 Block A. Tag check 171 of 180; 5 options or tags changed: 2 tags corrected, 2 options replaced, 1 new named mistake (MEM-ISSET); 2 descriptions widened; 2 tags kept with reasons. Nothing for a person beyond the usual teacher review.
 - 2026-12-10: Maths Ch 1 Block E. Tag check 197 of 216; 9 options or tags changed: 3 tags corrected, 6 options replaced, 1 new named mistake (LOGVAL-ZEROEXP); 2 descriptions widened; 8 tags kept with reasons. Nothing for a person beyond the usual teacher review.
 - 2026-12-10: Maths Ch 1 Block D. Blind solve 48 of 48. Tag check 122 of 144; 13 options or tags changed: 10 tags corrected, 3 options replaced, 1 new named mistake (OPS-APPROX); 3 descriptions widened; 6 tags kept with reasons. More than 10 changes: a teacher should look at 1.3a q7 and 1.3b q9 first.
