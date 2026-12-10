@@ -48,17 +48,18 @@ teacher to confirm" and no question copies it. The online copy prints no answers
 | E | 22 | 5.4h | Word problems: integers, marks, areas and fields (Examples 9 and 10, Exercise 5.3 items 5, 6, 7, 11) | 12 questions drafted |
 | E | 23 | 5.4i | Word problems: boats and trains (Example 13, Exercise 5.3 items 8 and 10) | 12 questions drafted |
 | E | 24 | 5.4j | Word problems: ages, taps, a thrown object, diagonals of a polygon (Exercise 5.3 items 4, 9, 12, 13) | 12 questions drafted |
-| F | 25 | 5.5a | The discriminant b² - 4ac: working it out | to do |
-| F | 26 | 5.5b | Nature of roots from the discriminant: two distinct real roots, two equal roots, no real roots (Examples 11, 14, 16, Exercise 5.4 item 1) | to do |
-| F | 27 | 5.5c | What the three cases mean for the curve: cuts the X-axis at two points, touches it, or does neither (in words) | to do |
-| F | 28 | 5.5d | Finding k so that the roots are equal (Exercise 5.4 item 2) | to do |
-| F | 29 | 5.5e | Is the situation possible? Using the discriminant on a story (Example 15, Exercise 5.4 items 3, 4, 5) | to do |
+| F | 25 | 5.5a | The discriminant b² - 4ac: working it out | 12 questions drafted |
+| F | 26 | 5.5b | Nature of roots from the discriminant: two distinct real roots, two equal roots, no real roots (Examples 11, 14, 16, Exercise 5.4 item 1) | 12 questions drafted |
+| F | 27 | 5.5c | What the three cases mean for the curve: cuts the X-axis at two points, touches it, or does neither (in words) | 12 questions drafted |
+| F | 28 | 5.5d | Finding k so that the roots are equal (Exercise 5.4 item 2) | 12 questions drafted |
+| F | 29 | 5.5e | Is the situation possible? Using the discriminant on a story (Example 15, Exercise 5.4 items 3, 4, 5) | 12 questions drafted |
 
-At 5 Easy + 4 Medium + 3 Hard, 29 topics are 348 questions. Blocks A (60), B (60), C (48), D (60) and E (60) are
-drafted: 288 questions. Block F (60) is left.
+At 5 Easy + 4 Medium + 3 Hard, 29 topics are 348 questions. Blocks A (60), B (60), C (48), D (60), E (60) and
+F (60) are all drafted: 348 questions. Nothing of this chapter is left to write.
 No topic of this chapter is blocked for pictures so far. Section 5.5 shows three small pictures of curves (two
 points, one point, no point on the X-axis); topic 5.5c can be asked in words. If the pictures on the printed page
-carry more than that, mark 5.5c blocked when Block F is reached.
+carry more than that, mark 5.5c blocked when Block F is reached. (Block F, 10 Dec 2026: the book states each
+case in a sentence, so 5.5c was written in words; the pictures themselves were not seen.)
 
 Notes for the later blocks (from the first reading; re-read the pages before writing):
 - p. 111: root: a real number alpha with a(alpha)² + b(alpha) + c = 0 (the Greek letter is lost online). Try This:
@@ -614,3 +615,115 @@ For a teacher to confirm from the printed book:
 - Medium tests: 65 diagonals, 50 diagonals, the equation of the two taps, the time of each tap.
 - Hard tests: the time between passing the roof again and reaching the ground, judging "both roots are positive, so both fit", a polygon with 4 times as many diagonals as sides.
 - Named mistakes: RECIP, SETUP, CLEAR, KEEPNEG, NOTASKED, INTEGER.
+
+## Block F briefs
+
+Textbook facts used (pp. 124-127): the roots of ax² + bx + c = 0 are given by the quadratic formula, and the
+section studies their nature in three cases. Case 1, b² - 4ac greater than 0: two distinct real roots; the zeroes
+are the points where the curve cuts the X-axis, and the curve of the quadratic equation cuts the X-axis at two
+distinct points. Case 2, b² - 4ac = 0: the two roots are -b/(2a) and -b/(2a); the curve touches the X-axis at one
+point. Case 3, b² - 4ac less than 0: there are no real roots; the curve neither intersects nor touches the X-axis.
+Since b² - 4ac determines whether the equation has real roots or not, it is called the discriminant. Summary:
+two distinct real roots if b² - 4ac > 0, two equal real roots if b² - 4ac = 0, no real roots if b² - 4ac < 0.
+Example 14 (2x² - 4x + 3 = 0: discriminant 16 - 24 = -8, no real roots); Example 15 (a pole on the boundary of a
+circular park of diameter 13 m, its distances from two opposite gates A and B to differ by 7 m: BP = x, AP = x + 7,
+the angle at P is 90°, (x + 7)² + x² = 13², x² + 7x - 60 = 0, discriminant 289, x = 5 or -12, so 5 m from B and
+12 m from A); Example 16 (3x² - 2x + 1/3 = 0: discriminant 4 - 4 = 0, roots 1/3 and 1/3); the Try This on p. 126
+(why find the discriminant first; write equations with two distinct real solutions, no real solution, exactly one
+real solution); Exercise 5.4 item 1 (i) 2x² - 3x + 5 = 0 and (iii) 2x² - 6x + 3 = 0, item 2 (i) 2x² + kx + 3 = 0
+and (ii) kx(x - 2) + 6 = 0, item 3 (a mango grove with length twice its breadth and area 800 m²), item 4 (two
+friends: ages add up to 20, four years ago the product was 48) and item 5 (a park with perimeter 80 m and area
+400 m²). From pp. 120-121, Example 11: x² + 4x + 5 = 0 (discriminant -4) and 2x² - 2√2 x + 1 = 0 (8 - 8 = 0).
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 5.4. The answers used here are worked out and recomputed by the
+   checker: item 1 (i) discriminant -31, no real roots; (iii) discriminant 12, roots (3 + √3)/2 and (3 - √3)/2;
+   item 2 (i) k = 2√6 or -2√6; (ii) k = 6; item 3, yes, breadth 20 m and length 40 m; item 4, not possible
+   (discriminant -48); item 5, yes, a square of side 20 m. Please compare with the book's answer page.
+2. THE THREE CURVES on pp. 124-125 are pictures and could not be seen. Topic 5.5c uses only the book's sentences
+   (cuts the X-axis at two distinct points; touches it at one point; neither intersects nor touches it). No
+   question asks a student to read a drawn curve. If the class is to read such pictures, those questions must be
+   added when pictures can be shown. 5.5c question 8 speaks of a curve lying wholly above the X-axis; please
+   check that this matches what the pictures show (a curve may also lie wholly below it).
+3. For b² - 4ac less than 0 the book also says "Roots are imaginary". No question uses the word.
+4. In Case 2 the minus sign of -b/(2a) is lost online. It is read from Example 16, where b = -2, a = 3 and the
+   roots are 1/3. The online copy shows "two equal real roots" in the summary on p. 125 and "two equal roots" on
+   p. 128; the questions say "two equal real roots".
+5. Example 16 prints online as loose numbers. It is read as 3x² - 2x + 1/3 = 0 from the values a = 3, b = -2,
+   c = 1/3 that the book gives next.
+6. Example 11 (ii): the root signs are lost online and the root prints as 1/2. From the working (8 - 8 = 0) the
+   equation is read as 2x² - 2√2 x + 1 = 0. 5.5b question 9 asks only for the nature of its roots (equal), not
+   their value. Please confirm the equation.
+7. Exercise 5.4 item 1 (ii) has a root sign and is unreadable online; it is not used. In item 2 (ii) the sign in
+   "(k is not 0)" is lost; the questions say "k is not 0".
+8. Example 15: the book asks "Why?" at the 90° angle (an angle in a semicircle). 5.5e question 1 states the
+   right angle in the question. The book writes "pole B" once where the pole P is meant.
+9. Item 5 asks the student to "comment on the answer". 5.5e question 9 keys "the park is a square".
+10. Our own questions of the same kind, all recomputed: 3x(x - 2) + 6 = 0; x² - 7x - 60 = 0 beside the book's
+    x² + 7x - 60 = 0; 2x² + bx + 3 = 0 with discriminant 25; x² - 6x + 9, + 8 and + 10; x² + bx + 9 = 0 for
+    b = 5, 6, 7 and for k = 6 and -6; kx² - 12x + 9 = 0 (k = 4); x² - 4x + k = 0 (k = 4); (k + 1)x² - 2(k - 1)x + 1 = 0
+    (k = 0 or 3); 2x² + kx + 3 = 0 with k = 5 and k = 4; the two friends with a product of 32 (12 and 8 years); the
+    areas possible for a park of perimeter 80 m (up to 400 m²).
+11. Questions that go beyond the book's words. Hold them back if they are too much: 5.5b question 12 (a and c of
+    opposite signs always give two distinct real roots); 5.5e question 11 (every area up to 400 m²); 5.5e
+    question 12 (the pole with a difference of 14 m: the discriminant is positive but both roots are negative, so
+    it is not possible; the book never shows a case where a positive discriminant is not enough); 5.5d
+    question 11 (k = 0 is allowed there, while in the book's item 2 (ii) k = 0 is not).
+12. The special characters used: the raised 2 (²), √ and ×. Check that they show properly on the school's phones.
+13. The blind solver (a separate agent, without the key) agreed with the key on 60 of 60. It found no wrong
+    number, no question without a right option and none with a second defensible option. Five wordings it found
+    loose were changed: 5.5e question 2 (the right option now also says that one root is positive, so that it
+    does not clash with question 12); 5.5e question 11 ("every area greater than 0 and up to 400 m²"); 5.5b
+    question 11 and 5.5d question 10 (the right option was the longest); 5.5b question 8 ("exactly one real
+    solution" now adds "that is, two equal real roots"). It also noted that in 5.5d question 6 the words "k is
+    not 0", which are the book's own, make the wrong option "0 or 6" easy to rule out; this was left as it is.
+14. Each equation or story is used for several questions, and one can give away another: Example 14 (5.5a
+    questions 2 and 11; 5.5b question 3; 5.5c question 5); x² + 7x - 60 = 0 (5.5a questions 3 and 9; 5.5b
+    question 11; 5.5c question 7; 5.5e questions 1, 2, 3 and 12); 2x² - 3x + 5 = 0 (5.5a question 5; 5.5b
+    question 7); Example 16 (5.5a question 6; 5.5b question 5); 2x² - 6x + 3 = 0 (5.5b question 6; 5.5c
+    question 9); kx(x - 2) + 6 = 0 (5.5a question 12; 5.5d questions 5, 6 and 10); 2x² + kx + 3 = 0 (5.5d
+    questions 2, 3 and 12); x² + kx + 9 = 0 (5.5b question 10; 5.5c question 12; 5.5d questions 4 and 7);
+    x² - 6x + 9 = 0 (5.5b question 8; 5.5c question 6); x² - 4x + c = 0 (5.5c question 10; 5.5d question 9);
+    the mango grove (5.5a question 8; 5.5e questions 4 and 5); the friends (5.5e questions 6, 7 and 10); the park
+    (5.5e questions 8, 9 and 11). The three "Remember" questions on the cases (5.5b questions 1 and 2; 5.5c
+    questions 2, 3 and 4) answer one another. The quiz picker must not serve two of them in one sitting.
+
+### 5.5a The discriminant b² - 4ac: working it out
+- Core idea: the discriminant of ax² + bx + c = 0 is the number b² - 4ac; it is worked out from a, b and c with their signs, after the equation is in standard form.
+- Must know: (-4)² = 16; a negative c makes -4ac positive; a missing x term means b = 0; multiply out first; b and -b give the same discriminant; a fraction for c is handled like any number.
+- Easy tests: naming the expression, Example 14, x² + 7x - 60 = 0, why it is called the discriminant, 2x² - 3x + 5 = 0.
+- Medium tests: Example 16, 3x(x - 2) + 6 = 0, 2x² - 800 = 0, changing the sign of b.
+- Hard tests: b from a discriminant of 25, judging "(-4)² = -16", the discriminant of kx(x - 2) + 6 = 0 in terms of k.
+- Named mistakes: SIGNC, BSQ, PLUS, STDFORM, WHAT, FRAC.
+
+### 5.5b Nature of roots from the discriminant: two distinct real roots, two equal roots, no real roots
+- Core idea: the sign of the discriminant tells the nature of the roots before they are found: positive, two distinct real roots; zero, two equal real roots, each -b/(2a); negative, no real roots.
+- Must know: the three cases by heart; the sign of the discriminant is not the sign of the roots; the discriminant need not be a perfect square; "exactly one real solution" means equal roots.
+- Easy tests: the case greater than 0, the case equal to 0, Example 14, the value of equal roots, Example 16.
+- Medium tests: 2x² - 6x + 3 = 0, 2x² - 3x + 5 = 0, choosing an equation with exactly one solution, 2x² - 2√2 x + 1 = 0.
+- Hard tests: x² + bx + 9 = 0 for three values of b, judging "positive discriminant, so positive roots", a and c of opposite signs.
+- Named mistakes: SWAP, SIGNROOT, CALC, EQUALVAL, PERFECT.
+
+### 5.5c What the three cases mean for the curve: cuts the X-axis at two points, touches it, or does neither
+- Core idea: the real roots are the places where the curve of y = ax² + bx + c meets the X-axis, so the three cases are three pictures: cuts at two distinct points, touches at one point, does not meet the axis.
+- Must know: it is the X-axis, not the Y-axis; the constant term is where the curve meets the Y-axis, not a root; a curve with no real roots still exists; touching counts as one point.
+- Easy tests: where the roots are found, each of the three cases, the curve of Example 14.
+- Medium tests: y = x² - 6x + 9, y = x² + 7x - 60, a curve wholly above the axis, the number of common points of y = 2x² - 6x + 3.
+- Hard tests: c so that y = x² - 4x + c touches the axis, judging "no real roots, so no curve", b so that y = x² + bx + 9 cuts the axis twice.
+- Named mistakes: SWAPCASE, YAXIS, COUNT, LINK, DISCVAL, TURN.
+
+### 5.5d Finding k so that the roots are equal
+- Core idea: write the equation in standard form, put its discriminant equal to 0, and solve the equation in k that results; then check that each k leaves a quadratic equation.
+- Must know: equal roots mean b² - 4ac = 0; k² = 24 gives two values, 2√6 and -2√6; kx(x - 2) + 6 = 0 is kx² - 2kx + 6 = 0, so b = -2k; k = 0 is thrown out only when it removes the x² term; the equal root is -b/(2a).
+- Easy tests: the condition, the discriminant of 2x² + kx + 3 = 0, its k, the k of x² + kx + 9 = 0, the standard form of kx(x - 2) + 6 = 0.
+- Medium tests: its k, the equal root for k = 6 and k = -6, kx² - 12x + 9 = 0, x² - 4x + k = 0 with its root.
+- Hard tests: judging "k = 0 or k = 6", (k + 1)x² - 2(k - 1)x + 1 = 0, the nature of the roots for k = 5 and k = 4.
+- Named mistakes: COND, ONEK, KZERO, EXPAND, ARITH.
+
+### 5.5e Is the situation possible? Using the discriminant on a story
+- Core idea: write the story as a quadratic equation; if its discriminant is negative the situation is not possible; if it is 0 or positive, find the roots and keep those that fit the story.
+- Must know: the angle in a semicircle is 90°, so the diameter is the hypotenuse; length + breadth is half the perimeter; both ages go back by 4 years; a discriminant of 0 gives one answer (the square park); a positive discriminant still needs a root that fits.
+- Easy tests: the equation of Example 15, whether the pole can be placed, its two distances, the equation of the mango grove, its measures.
+- Medium tests: the friends' equation, whether their story is possible, the park's equation, whether the park is possible.
+- Hard tests: the friends with a product of 32, the areas possible for a perimeter of 80 m, judging the pole with a difference of 14 m.
+- Named mistakes: NOCHECK, CASE, SETUP, CALC, KEEPNEG, NOTASKED.
