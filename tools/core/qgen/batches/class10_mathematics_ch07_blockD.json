@@ -1,0 +1,1018 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 7,
+ "chapter_name": "Coordinate Geometry",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), sections 7.6 and 7.7 (pp. 176-181): the ratio in which a point or an axis divides a segment, the Try This on medians, the centroid and the 2 : 1 ratio on each median, a parallelogram from diagonals that bisect each other; Examples 14, 16 and 17 as printed, the Try This (A(4, 2), B(6, 5), C(1, 4)) as printed, and Exercise 7.2 items 4, 10 (i), 11 and 12 as the online copy shows them. The online copy loses minus signs in Examples 13 and 15, the Do This after Example 13, the Think and Discuss after Example 14 and Exercise 7.2 item 3; these are not named as the book's and our own numbers are used. The online copy prints no answers for Exercise 7.2; the answers used are worked out and recomputed. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "D - finding the ratio, medians and the centroid, a parallelogram from its diagonals",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "7.6b",
+   "name": "Finding the ratio in which a point or an axis divides a segment; working back to an end point (Examples 14 and 15; Exercise 7.2 items 3, 11 and 12)",
+   "seq": 12,
+   "mistakes": [
+    {
+     "code": "GEO-COORD-RAT-REV",
+     "short": "CON",
+     "text": "Reads the ratio from the wrong end, giving PB : AP (for example 7 : 2 instead of 2 : 7)"
+    },
+    {
+     "code": "GEO-COORD-RAT-AXIS",
+     "short": "CON",
+     "text": "Puts the wrong coordinate equal to 0 (y = 0 for the Y-axis, x = 0 for the X-axis) or writes the point on the wrong axis"
+    },
+    {
+     "code": "GEO-COORD-RAT-SIGN",
+     "short": "SE",
+     "text": "Slips with the sign of a negative coordinate when finding the steps AP and PB"
+    },
+    {
+     "code": "GEO-COORD-RAT-MIDPT",
+     "short": "CON",
+     "text": "Takes the dividing point to be the mid-point, so uses the ratio 1 : 1"
+    },
+    {
+     "code": "GEO-COORD-RAT-BACKSTEP",
+     "short": "STEP",
+     "text": "Working back to an end point, puts the ratio's parts with the wrong ends in the section formula"
+    },
+    {
+     "code": "GEO-COORD-RAT-FULLLEN",
+     "short": "CON",
+     "text": "Compares AP with the whole of AB, so gives AP : AB instead of AP : PB"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "To find the ratio in which the Y-axis divides the join of two points, which coordinate of the dividing point do you put equal to 0, and why?",
+     "hint": "Think of any point on the Y-axis, such as (0, 4).",
+     "opts": [
+      [
+       "The y-coordinate, because the point lies on the Y-axis",
+       "GEO-COORD-RAT-AXIS"
+      ],
+      [
+       "The x-coordinate, because every point on the Y-axis has x = 0",
+       null
+      ],
+      [
+       "Both coordinates, because the point lies on an axis",
+       "GEO-COORD-RAT-AXIS"
+      ],
+      [
+       "Neither: an axis always cuts a segment in the ratio 1 : 1",
+       "GEO-COORD-RAT-MIDPT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In what ratio does the point (-4, 6) divide the join of A(-6, 10) and B(3, -8)?",
+     "hint": "Compare the x-steps: from -6 to -4, and from -4 to 3.",
+     "check": "(2*3+7*(-6))/9 == -4 and (2*(-8)+7*10)/9 == 6 and -4-(-6) == 2 and 3-(-4) == 7 and 3-(-6) == 9 and abs(-4-6) == 10",
+     "opts": [
+      [
+       "7 : 2",
+       "GEO-COORD-RAT-REV"
+      ],
+      [
+       "2 : 9",
+       "GEO-COORD-RAT-FULLLEN"
+      ],
+      [
+       "10 : 7",
+       "GEO-COORD-RAT-SIGN"
+      ],
+      [
+       "2 : 7",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In what ratio does the Y-axis divide the join of (5, 6) and (-1, 4)?",
+     "hint": "Take the ratio k : 1 and put the x-coordinate (k × (-1) + 1 × 5)/(k + 1) equal to 0.",
+     "check": "(5*(-1)+1*5)/6 == 0 and (5*4+6)/6 == 13/3 and (-3/2)*4+6 == 0",
+     "opts": [
+      [
+       "5 : 1",
+       null
+      ],
+      [
+       "1 : 5",
+       "GEO-COORD-RAT-REV"
+      ],
+      [
+       "3 : 2",
+       "GEO-COORD-RAT-AXIS"
+      ],
+      [
+       "1 : 1",
+       "GEO-COORD-RAT-MIDPT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A is (1, 2), B is (7, 8) and P(3, 4) lies on AB. Find AP : PB.",
+     "hint": "Compare the x-steps from A to P and from P to B.",
+     "check": "3-1 == 2 and 7-3 == 4 and (1*7+2*1)/3 == 3 and (1*8+2*2)/3 == 4 and 7-1 == 6",
+     "opts": [
+      [
+       "2 : 1",
+       "GEO-COORD-RAT-REV"
+      ],
+      [
+       "1 : 3",
+       "GEO-COORD-RAT-FULLLEN"
+      ],
+      [
+       "1 : 2",
+       null
+      ],
+      [
+       "1 : 1",
+       "GEO-COORD-RAT-MIDPT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In what ratio does the X-axis divide the join of A(2, -3) and B(5, 6)?",
+     "hint": "On the X-axis y = 0. Take k : 1 and put (6k - 3)/(k + 1) equal to 0.",
+     "check": "(1*6+2*(-3))/3 == 0 and (1*5+2*2)/3 == 3 and (5*(-2/5)+2) == 0 and 6-(-3) == 9 and 0-(-3) == 3",
+     "opts": [
+      [
+       "2 : 1",
+       "GEO-COORD-RAT-REV"
+      ],
+      [
+       "2 : 5",
+       "GEO-COORD-RAT-AXIS"
+      ],
+      [
+       "1 : 2",
+       null
+      ],
+      [
+       "1 : 3",
+       "GEO-COORD-RAT-FULLLEN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The Y-axis cuts the join of A(-3, 2) and B(6, 8). Find the point where it cuts.",
+     "hint": "First find the ratio from x = 0, then use it for the y-coordinate.",
+     "check": "(1*6+2*(-3))/3 == 0 and (1*8+2*2)/3 == 4 and (2*8+1*2)/3 == 6 and (2+8)/2 == 5",
+     "opts": [
+      [
+       "(0, 4)",
+       null
+      ],
+      [
+       "(0, 6)",
+       "GEO-COORD-RAT-REV"
+      ],
+      [
+       "(0, 5)",
+       "GEO-COORD-RAT-MIDPT"
+      ],
+      [
+       "(4, 0)",
+       "GEO-COORD-RAT-AXIS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In what ratio does the point (-1, 4) divide the join of A(-4, 7) and B(8, -5)?",
+     "hint": "Compare the x-steps: from -4 to -1, and from -1 to 8.",
+     "check": "(1*8+3*(-4))/4 == -1 and (1*(-5)+3*7)/4 == 4 and -1-(-4) == 3 and 8-(-1) == 9 and 8-(-4) == 12 and 8-1 == 7",
+     "opts": [
+      [
+       "3 : 1",
+       "GEO-COORD-RAT-REV"
+      ],
+      [
+       "1 : 4",
+       "GEO-COORD-RAT-FULLLEN"
+      ],
+      [
+       "3 : 7",
+       "GEO-COORD-RAT-SIGN"
+      ],
+      [
+       "1 : 3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "P(2, k) lies on the join of A(-1, 3) and B(8, 9). Find AP : PB and k.",
+     "hint": "The x-coordinates give the ratio; then use the section formula for the y-coordinate.",
+     "check": "2-(-1) == 3 and 8-2 == 6 and (1*8+2*(-1))/3 == 2 and (1*9+2*3)/3 == 5 and (2*9+3)/3 == 7 and (9+3*3)/4 == 4.5 and (3+9)/2 == 6",
+     "opts": [
+      [
+       "2 : 1 and k = 7",
+       "GEO-COORD-RAT-REV"
+      ],
+      [
+       "1 : 2 and k = 5",
+       null
+      ],
+      [
+       "1 : 3 and k = 4.5",
+       "GEO-COORD-RAT-FULLLEN"
+      ],
+      [
+       "1 : 1 and k = 6",
+       "GEO-COORD-RAT-MIDPT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "C(3, 6) divides AB in the ratio AC : CB = 2 : 3, and B is (-5, 8). Find A(x, y).",
+     "hint": "Write 3 = (2 × (-5) + 3x)/5 and 6 = (2 × 8 + 3y)/5.",
+     "check": "(2*(-5)+3*(25/3))/5 == 3 and (2*8+3*(14/3))/5 == 6 and (3*(-5)+2*15)/5 == 3 and (3*8+2*3)/5 == 6 and 2*3-(-5) == 11 and 2*6-8 == 4 and (15-10)/3 == 5/3",
+     "opts": [
+      [
+       "(25/3, 14/3)",
+       null
+      ],
+      [
+       "(15, 3)",
+       "GEO-COORD-RAT-BACKSTEP"
+      ],
+      [
+       "(11, 4)",
+       "GEO-COORD-RAT-MIDPT"
+      ],
+      [
+       "(5/3, 14/3)",
+       "GEO-COORD-RAT-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A segment AB meets the X-axis at A and the Y-axis at B. P(3, 6) divides AB in the ratio AP : PB = 2 : 3. Find A and B.",
+     "hint": "Take A(a, 0) and B(0, b). Then 3 = (2 × 0 + 3a)/5 and 6 = (2b + 3 × 0)/5.",
+     "check": "(2*0+3*5)/5 == 3 and (2*15+3*0)/5 == 6 and (3*0+2*7.5)/5 == 3 and (3*10+2*0)/5 == 6 and (6+0)/2 == 3 and (0+12)/2 == 6",
+     "opts": [
+      [
+       "A(7.5, 0) and B(0, 10)",
+       "GEO-COORD-RAT-BACKSTEP"
+      ],
+      [
+       "A(0, 5) and B(15, 0)",
+       "GEO-COORD-RAT-AXIS"
+      ],
+      [
+       "A(5, 0) and B(0, 15)",
+       null
+      ],
+      [
+       "A(6, 0) and B(0, 12)",
+       "GEO-COORD-RAT-MIDPT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi says: \"The X-axis divides the join of A(3, -4) and B(-2, 6) in the ratio 3 : 2. I put x = 0 to find it.\" Judge this.",
+     "hint": "Which coordinate is 0 for every point on the X-axis?",
+     "check": "(2*6+3*(-4))/5 == 0 and (2*(-2)+3*3)/5 == 1 and (3*(-2)+2*3)/5 == 0 and 0-(-4) == 4 and 6-(-4) == 10",
+     "opts": [
+      [
+       "Right",
+       "GEO-COORD-RAT-AXIS"
+      ],
+      [
+       "Wrong: the X-axis cuts it in half, so the ratio is 1 : 1",
+       "GEO-COORD-RAT-MIDPT"
+      ],
+      [
+       "Wrong: the ratio is 2 : 5",
+       "GEO-COORD-RAT-FULLLEN"
+      ],
+      [
+       "Wrong: on the X-axis y = 0, which gives 2 : 3, and the point is (1, 0)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A is (6, 9) and B is (-6, -9). Find the ratios AO : OB, AP : PB and AQ : QB for O(0, 0), P(2, 3) and Q(-2, -3). What are P and Q called?",
+     "hint": "Compare the x-steps from A to each point and from each point to B.",
+     "check": "6-0 == 6 and 0-(-6) == 6 and 6-2 == 4 and 2-(-6) == 8 and 6-(-2) == 8 and -2-(-6) == 4 and (1*(-6)+2*6)/3 == 2 and (1*(-9)+2*9)/3 == 3 and (2*(-6)+6)/3 == -2 and (2*(-9)+9)/3 == -3 and 6-(-6) == 12 and abs(2-6) == 4",
+     "opts": [
+      [
+       "O: 1 : 1; P: 2 : 1; Q: 1 : 2; P and Q are the points of trisection",
+       "GEO-COORD-RAT-REV"
+      ],
+      [
+       "O: 1 : 1 (the mid-point); P: 1 : 2; Q: 2 : 1; P and Q are the points of trisection",
+       null
+      ],
+      [
+       "O: 1 : 1; P: 1 : 3; Q: 3 : 1; P and Q are quarter points",
+       "GEO-COORD-RAT-FULLLEN"
+      ],
+      [
+       "O: 1 : 1; P: 1 : 1; Q: 1 : 1; all three are mid-points",
+       "GEO-COORD-RAT-SIGN"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.7a",
+   "name": "Medians and the centroid: ((x₁ + x₂ + x₃)/3, (y₁ + y₂ + y₃)/3), which divides each median in 2 : 1 (Try This in section 7.6, Example 13, Do This; Exercise 7.2 item 10)",
+   "seq": 13,
+   "mistakes": [
+    {
+     "code": "GEO-COORD-CEN-DIV",
+     "short": "CON",
+     "text": "Mixes the mid-point and centroid rules: divides by 2 where 3 is needed, or by 3 where 2 is needed"
+    },
+    {
+     "code": "GEO-COORD-CEN-NODIV",
+     "short": "STEP",
+     "text": "Adds the coordinates but forgets to divide"
+    },
+    {
+     "code": "GEO-COORD-CEN-RATIO",
+     "short": "CON",
+     "text": "Thinks the centroid divides a median in 1 : 2 from the vertex, or halves it"
+    },
+    {
+     "code": "GEO-COORD-CEN-SIGN",
+     "short": "SE",
+     "text": "Slips with the sign of a negative coordinate when adding"
+    },
+    {
+     "code": "GEO-COORD-CEN-MEDIAN",
+     "short": "CON",
+     "text": "Takes the wrong point for a median: the mid-point of the wrong side, or the foot of the median as the centroid"
+    },
+    {
+     "code": "GEO-COORD-CEN-BACK",
+     "short": "STEP",
+     "text": "Working back from the centroid, forgets to multiply it by 3 before taking away the known vertices"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Section 7.7: what are the coordinates of the centroid of the triangle with vertices (x₁, y₁), (x₂, y₂) and (x₃, y₃)?",
+     "hint": "Add the three x-coordinates and the three y-coordinates; then divide each sum by the number of vertices.",
+     "opts": [
+      [
+       "((x₁ + x₂ + x₃)/2, (y₁ + y₂ + y₃)/2)",
+       "GEO-COORD-CEN-DIV"
+      ],
+      [
+       "(x₁ + x₂ + x₃, y₁ + y₂ + y₃)",
+       "GEO-COORD-CEN-NODIV"
+      ],
+      [
+       "((x₂ + x₃)/2, (y₂ + y₃)/2)",
+       "GEO-COORD-CEN-MEDIAN"
+      ],
+      [
+       "((x₁ + x₂ + x₃)/3, (y₁ + y₂ + y₃)/3)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In what ratio does the centroid divide each median of a triangle?",
+     "hint": "The centroid is the point G on the median AD that the book finds with the section formula.",
+     "opts": [
+      [
+       "1 : 2, counted from the vertex",
+       "GEO-COORD-CEN-RATIO"
+      ],
+      [
+       "2 : 1, counted from the vertex",
+       null
+      ],
+      [
+       "1 : 1: the centroid is the mid-point of each median",
+       "GEO-COORD-CEN-RATIO"
+      ],
+      [
+       "Each median in a different ratio, depending on the triangle",
+       "GEO-COORD-CEN-RATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the centroid of the triangle with vertices (-1, 3), (6, -3) and (-3, 6).",
+     "hint": "x = (-1 + 6 + (-3))/3 and y = (3 + (-3) + 6)/3.",
+     "check": "(-1+6-3)/3 == 2/3 and (3-3+6)/3 == 2 and (-1+6-3)/2 == 1 and (3-3+6)/2 == 3 and (-1+6+3)/3 == 8/3",
+     "opts": [
+      [
+       "(1, 3)",
+       "GEO-COORD-CEN-DIV"
+      ],
+      [
+       "(2, 6)",
+       "GEO-COORD-CEN-NODIV"
+      ],
+      [
+       "(2/3, 2)",
+       null
+      ],
+      [
+       "(8/3, 2)",
+       "GEO-COORD-CEN-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In triangle ABC, A is (4, 2), B is (6, 5) and C is (1, 4). AD is the median to BC. Find D.",
+     "hint": "The median from A ends at the mid-point of BC.",
+     "check": "(6+1)/2 == 3.5 and (5+4)/2 == 4.5 and (4+6)/2 == 5 and (2+5)/2 == 3.5 and (6+1)/3 == 7/3 and (5+4)/3 == 3",
+     "opts": [
+      [
+       "(3.5, 4.5)",
+       null
+      ],
+      [
+       "(5, 3.5)",
+       "GEO-COORD-CEN-MEDIAN"
+      ],
+      [
+       "(7, 9)",
+       "GEO-COORD-CEN-NODIV"
+      ],
+      [
+       "(7/3, 3)",
+       "GEO-COORD-CEN-DIV"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the centroid of the triangle with vertices (3, -5), (-7, 4) and (10, -2).",
+     "hint": "Add the x-coordinates with their signs: 3 + (-7) + 10.",
+     "check": "(3-7+10)/3 == 2 and (-5+4-2)/3 == -1 and (3-7+10)/2 == 3 and (-5+4-2)/2 == -1.5 and (3+7+10)/3 == 20/3",
+     "opts": [
+      [
+       "(3, -1.5)",
+       "GEO-COORD-CEN-DIV"
+      ],
+      [
+       "(2, -1)",
+       null
+      ],
+      [
+       "(20/3, -1)",
+       "GEO-COORD-CEN-SIGN"
+      ],
+      [
+       "(6, -3)",
+       "GEO-COORD-CEN-NODIV"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In triangle ABC, A is (4, 2), B is (6, 5) and C is (1, 4). AD is the median to BC. Find the point P on AD with AP : PD = 2 : 1.",
+     "hint": "First find D, the mid-point of BC; then P = ((2 × x of D + 1 × x of A)/3, (2 × y of D + 1 × y of A)/3).",
+     "check": "(2*3.5+4)/3 == 11/3 and (2*4.5+2)/3 == 11/3 and (3.5+2*4)/3 == 23/6 and (4.5+2*2)/3 == 17/6 and (2*5+4)/3 == 14/3 and (2*3.5+2)/3 == 3 and (4+6+1)/2 == 11/2",
+     "opts": [
+      [
+       "(23/6, 17/6)",
+       "GEO-COORD-CEN-RATIO"
+      ],
+      [
+       "(14/3, 3)",
+       "GEO-COORD-CEN-MEDIAN"
+      ],
+      [
+       "(11/2, 11/2)",
+       "GEO-COORD-CEN-DIV"
+      ],
+      [
+       "(11/3, 11/3)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In triangle ABC, A is (1, 2), B is (5, 0) and C is (3, 7). P divides the median AD in 2 : 1 from A, and Q divides the median BE in 2 : 1 from B (D and E are the mid-points of BC and CA). What do you find?",
+     "hint": "Find D and E, the mid-points; then P = (2D + A)/3 and Q = (2E + B)/3.",
+     "check": "(5+3)/2 == 4 and (0+7)/2 == 3.5 and (2*4+1)/3 == 3 and (2*3.5+2)/3 == 3 and (3+1)/2 == 2 and (7+2)/2 == 4.5 and (2*2+5)/3 == 3 and (2*4.5+0)/3 == 3 and (2+2*5)/3 == 4 and (4.5+2*0)/3 == 1.5 and (1+5)/2 == 3 and (2+0)/2 == 1 and (2*3+5)/3 == 11/3 and (2*1+0)/3 == 2/3 and (1+5+3)/2 == 4.5 and (2+0+7)/2 == 4.5",
+     "opts": [
+      [
+       "P and Q are the same point, (3, 3): the medians meet at the centroid",
+       null
+      ],
+      [
+       "P is (3, 3) and Q is (4, 1.5): the medians do not meet in one point",
+       "GEO-COORD-CEN-RATIO"
+      ],
+      [
+       "P is (3, 3) and Q is (11/3, 2/3): the medians do not meet in one point",
+       "GEO-COORD-CEN-MEDIAN"
+      ],
+      [
+       "P and Q are the same point, (4.5, 4.5)",
+       "GEO-COORD-CEN-DIV"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The centroid of a triangle is (1, 2). Two of its vertices are (3, 4) and (-2, 5). Find the third vertex.",
+     "hint": "x₁ + x₂ + x₃ = 3 × 1 and y₁ + y₂ + y₃ = 3 × 2.",
+     "check": "(3-2+2)/3 == 1 and (4+5-3)/3 == 2 and 1-(3-2) == 0 and 2-(4+5) == -7 and 2*1-(3-2) == 1 and 2*2-(4+5) == -5 and 3-3-2 == -2",
+     "opts": [
+      [
+       "(0, -7)",
+       "GEO-COORD-CEN-BACK"
+      ],
+      [
+       "(1, -5)",
+       "GEO-COORD-CEN-DIV"
+      ],
+      [
+       "(2, -3)",
+       null
+      ],
+      [
+       "(-2, -3)",
+       "GEO-COORD-CEN-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In triangle ABC, A is (2, 6) and D, the mid-point of BC, is (5, 3). Find the centroid G.",
+     "hint": "G lies on the median AD with AG : GD = 2 : 1.",
+     "check": "(2*5+2)/3 == 4 and (2*3+6)/3 == 4 and (5+2*2)/3 == 3 and (3+2*6)/3 == 5 and 2*5+2 == 12 and 2*3+6 == 12 and (2+5)/3 == 7/3 and (6+3)/3 == 3",
+     "opts": [
+      [
+       "(3, 5)",
+       "GEO-COORD-CEN-RATIO"
+      ],
+      [
+       "(12, 12)",
+       "GEO-COORD-CEN-NODIV"
+      ],
+      [
+       "(4, 4)",
+       null
+      ],
+      [
+       "(7/3, 3)",
+       "GEO-COORD-CEN-DIV"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A(x, 3), B(4, y) and C(-2, 5) are the vertices of a triangle whose centroid is (1, 2). Find x and y.",
+     "hint": "x + 4 + (-2) = 3 × 1 and 3 + y + 5 = 3 × 2.",
+     "check": "(1+4-2)/3 == 1 and (3-2+5)/3 == 2 and -1+4-2 == 1 and 3-6+5 == 2 and 0+4-2 == 2*1 and 3-4+5 == 2*2 and -3+4+2 == 3",
+     "opts": [
+      [
+       "x = 1 and y = -2",
+       null
+      ],
+      [
+       "x = -1 and y = -6",
+       "GEO-COORD-CEN-BACK"
+      ],
+      [
+       "x = 0 and y = -4",
+       "GEO-COORD-CEN-DIV"
+      ],
+      [
+       "x = -3 and y = -2",
+       "GEO-COORD-CEN-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A is (0, 6), B is (4, 0) and C is (-4, 0). Meena says: \"The centroid is (0, 3), because it is half-way along the median from A.\" Judge this.",
+     "hint": "The median from A ends at D(0, 0). In what ratio does the centroid divide AD?",
+     "check": "(0+4-4)/3 == 0 and (6+0+0)/3 == 2 and (4-4)/2 == 0 and (2*0+6)/3 == 2 and (0+2*6)/3 == 4 and 6+0+0 == 6",
+     "opts": [
+      [
+       "Right",
+       "GEO-COORD-CEN-RATIO"
+      ],
+      [
+       "Wrong: the centroid divides AD in 2 : 1 from A, so it is (0, 2)",
+       null
+      ],
+      [
+       "Wrong: the centroid is (0, 4)",
+       "GEO-COORD-CEN-RATIO"
+      ],
+      [
+       "Wrong: the centroid is (0, 6)",
+       "GEO-COORD-CEN-NODIV"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In triangle ABC, A is (1, 8) and B is (6, 1). The median AD has D(4, -1). Find C and the centroid G.",
+     "hint": "D is the mid-point of BC, so C = (2 × 4 - 6, 2 × (-1) - 1). Then add the three vertices and divide by 3.",
+     "check": "2*4-6 == 2 and 2*(-1)-1 == -3 and (1+6+2)/3 == 3 and (8+1-3)/3 == 2 and (2*4+1)/3 == 3 and (2*(-1)+8)/3 == 2 and (1+6-2)/3 == 5/3 and (8+1-2)/3 == 7/3 and (4+2*1)/3 == 2 and (-1+2*8)/3 == 5 and (1+6+2)/2 == 4.5 and (8+1-3)/2 == 3",
+     "opts": [
+      [
+       "C(-2, -2) and G(5/3, 7/3)",
+       "GEO-COORD-CEN-BACK"
+      ],
+      [
+       "C(2, -3) and G(2, 5)",
+       "GEO-COORD-CEN-RATIO"
+      ],
+      [
+       "C(2, -3) and G(4.5, 3)",
+       "GEO-COORD-CEN-DIV"
+      ],
+      [
+       "C(2, -3) and G(3, 2)",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.7b",
+   "name": "A parallelogram from diagonals that bisect each other; finding a missing vertex (Examples 16 and 17; Exercise 7.2 item 4)",
+   "seq": 14,
+   "mistakes": [
+    {
+     "code": "GEO-COORD-PGM-ORDER",
+     "short": "CON",
+     "text": "Pairs the wrong vertices: takes sides such as AB and CD as the diagonals, or ignores the order of the vertices"
+    },
+    {
+     "code": "GEO-COORD-PGM-HALF",
+     "short": "STEP",
+     "text": "Forgets to halve one side of the mid-point equation, or uses the mid-point itself as a vertex"
+    },
+    {
+     "code": "GEO-COORD-PGM-SIGN",
+     "short": "SE",
+     "text": "Slips with a sign: subtracts where it should add, or loses a minus sign"
+    },
+    {
+     "code": "GEO-COORD-PGM-NAME",
+     "short": "CON",
+     "text": "Names the shape from too little: one pair of parallel sides, or bisecting diagonals taken to mean a rectangle or a square"
+    },
+    {
+     "code": "GEO-COORD-PGM-MIDONE",
+     "short": "STEP",
+     "text": "Compares only one coordinate of the two mid-points"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Section 7.7 (Example 16): which fact about a quadrilateral ABCD is used to show that it is a parallelogram?",
+     "hint": "Think of the two diagonals AC and BD.",
+     "opts": [
+      [
+       "The diagonals AC and BD are equal",
+       "GEO-COORD-PGM-NAME"
+      ],
+      [
+       "Two sides next to each other are equal",
+       "GEO-COORD-PGM-NAME"
+      ],
+      [
+       "The diagonals bisect each other: AC and BD have the same mid-point",
+       null
+      ],
+      [
+       "The mid-points of AB and CD are the same",
+       "GEO-COORD-PGM-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A is (7, 3), B is (6, 1), C is (8, 2) and D is (9, 4). Find the mid-points of AC and BD.",
+     "hint": "Mid-point = ((x₁ + x₂)/2, (y₁ + y₂)/2), once for AC and once for BD.",
+     "check": "(7+8)/2 == 15/2 and (3+2)/2 == 5/2 and (6+9)/2 == 15/2 and (1+4)/2 == 5/2 and (7+6)/2 == 13/2 and (3+1)/2 == 2 and (8+9)/2 == 17/2 and (2+4)/2 == 3 and (8-7)/2 == 1/2 and (3-2)/2 == 1/2 and (9-6)/2 == 3/2 and (4-1)/2 == 3/2",
+     "opts": [
+      [
+       "Both are (15/2, 5/2)",
+       null
+      ],
+      [
+       "Both are (15, 5)",
+       "GEO-COORD-PGM-HALF"
+      ],
+      [
+       "AB gives (13/2, 2) and CD gives (17/2, 3), so they differ",
+       "GEO-COORD-PGM-ORDER"
+      ],
+      [
+       "AC gives (1/2, 1/2) and BD gives (3/2, 3/2)",
+       "GEO-COORD-PGM-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A(6, 1), B(8, 2), C(9, 4) and D(p, 3) are the vertices of a parallelogram taken in order. Find p.",
+     "hint": "The mid-point of AC is the mid-point of BD: (6 + 9)/2 = (8 + p)/2.",
+     "check": "(6+9)/2 == (8+7)/2 and (1+4)/2 == (2+3)/2 and (8+22)/2 == 15 and 6+8 == 9+5 and 8-15 == -7",
+     "opts": [
+      [
+       "p = 22",
+       "GEO-COORD-PGM-HALF"
+      ],
+      [
+       "p = 5",
+       "GEO-COORD-PGM-ORDER"
+      ],
+      [
+       "p = -7",
+       "GEO-COORD-PGM-SIGN"
+      ],
+      [
+       "p = 7",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "ABCD is a parallelogram with its vertices taken in order. Which segments are its diagonals?",
+     "hint": "A diagonal joins two vertices that are not next to each other.",
+     "opts": [
+      [
+       "AB and CD",
+       "GEO-COORD-PGM-ORDER"
+      ],
+      [
+       "AC and BD",
+       null
+      ],
+      [
+       "AD and BC",
+       "GEO-COORD-PGM-ORDER"
+      ],
+      [
+       "AC and BC",
+       "GEO-COORD-PGM-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A(1, 1), B(4, 2) and C(6, 5) are three vertices of the parallelogram ABCD, taken in order. Find D.",
+     "hint": "The mid-point of BD must equal the mid-point of AC.",
+     "check": "1+6-4 == 3 and 1+5-2 == 4 and (4+3)/2 == (1+6)/2 and (2+4)/2 == (1+5)/2 and 4+6-1 == 9 and 2+5-1 == 6 and (1+6)/2 == 3.5 and (1+5)/2 == 3 and 1+4+6 == 11 and 1+2+5 == 8",
+     "opts": [
+      [
+       "(9, 6)",
+       "GEO-COORD-PGM-ORDER"
+      ],
+      [
+       "(3.5, 3)",
+       "GEO-COORD-PGM-HALF"
+      ],
+      [
+       "(11, 8)",
+       "GEO-COORD-PGM-SIGN"
+      ],
+      [
+       "(3, 4)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "(1, 2), (4, y), (x, 6) and (3, 5) are the vertices of a parallelogram taken in order. Find x and y.",
+     "hint": "Equate the mid-points of the diagonals: the 1st with the 3rd vertex, the 2nd with the 4th.",
+     "check": "(1+6)/2 == (4+3)/2 and (2+6)/2 == (3+5)/2 and 1+4 == 2+3 and 2+9 == 6+5 and (1+13)/2 == 4+3 and (2+6)/2 == -1+5 and 8+5 == 13",
+     "opts": [
+      [
+       "x = 2 and y = 9",
+       "GEO-COORD-PGM-ORDER"
+      ],
+      [
+       "x = 6 and y = 3",
+       null
+      ],
+      [
+       "x = 13 and y = -1",
+       "GEO-COORD-PGM-HALF"
+      ],
+      [
+       "x = 6 and y = 13",
+       "GEO-COORD-PGM-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Do P(0, 0), Q(4, 1), R(5, 4) and S(1, 3), taken in order, form a parallelogram?",
+     "hint": "Find the mid-points of the diagonals PR and QS.",
+     "check": "(0+5)/2 == 2.5 and (0+4)/2 == 2 and (4+1)/2 == 2.5 and (1+3)/2 == 2 and (0+4)/2 != (5+1)/2 and 4*1+1*3 != 0 and (4-1)/2 == 1.5 and (3-1)/2 == 1",
+     "opts": [
+      [
+       "No: PQ and RS have different mid-points",
+       "GEO-COORD-PGM-ORDER"
+      ],
+      [
+       "Yes, and it is a rectangle, because its diagonals bisect each other",
+       "GEO-COORD-PGM-NAME"
+      ],
+      [
+       "Yes: PR and QS have the same mid-point, (2.5, 2)",
+       null
+      ],
+      [
+       "No: the mid-points are (2.5, 2) and (1.5, 1)",
+       "GEO-COORD-PGM-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Do A(0, 0), B(5, 0), C(6, 3) and D(2, 3), taken in order, form a parallelogram?",
+     "hint": "Compare both coordinates of the mid-points of AC and BD.",
+     "check": "(0+6)/2 == 3 and (0+3)/2 == 1.5 and (5+2)/2 == 3.5 and (0+3)/2 == 1.5 and (0+2)/2 != (5+6)/2 and 5-0 != 6-2",
+     "opts": [
+      [
+       "No: AC and BD have different mid-points, (3, 1.5) and (3.5, 1.5)",
+       null
+      ],
+      [
+       "Yes: the mid-points of AC and BD both have y-coordinate 1.5",
+       "GEO-COORD-PGM-MIDONE"
+      ],
+      [
+       "Yes: AB and DC are both parallel to the X-axis",
+       "GEO-COORD-PGM-NAME"
+      ],
+      [
+       "Yes: AD and BC have the same mid-point",
+       "GEO-COORD-PGM-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A(-1, 2), B(3, 0) and C(5, 4) are three vertices of the parallelogram ABCD, taken in order. Find D.",
+     "hint": "D = (x of A + x of C - x of B, y of A + y of C - y of B), because BD and AC share a mid-point.",
+     "check": "-1+5-3 == 1 and 2+4-0 == 6 and (3+1)/2 == (-1+5)/2 and (0+6)/2 == (2+4)/2 and -1+3-5 == -3 and 2+0-4 == -2 and (-1+5)/2 == 2 and (2+4)/2 == 3 and 1+5-3 == 3",
+     "opts": [
+      [
+       "(-3, -2)",
+       "GEO-COORD-PGM-ORDER"
+      ],
+      [
+       "(1, 6)",
+       null
+      ],
+      [
+       "(2, 3)",
+       "GEO-COORD-PGM-HALF"
+      ],
+      [
+       "(3, 6)",
+       "GEO-COORD-PGM-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A(2, 3), B(k, 5), C(7, 8) and D(4, 6), taken in order, form the parallelogram ABCD. Find k, and say whether ABCD is also a rhombus or a square.",
+     "hint": "Find k from the mid-points of the diagonals; then compare the sides AB and AD and the diagonals AC and BD.",
+     "check": "(2+7)/2 == (5+4)/2 and (3+8)/2 == (5+6)/2 and (5-2)**2+(5-3)**2 == 13 and (4-2)**2+(6-3)**2 == 13 and (7-5)**2+(8-5)**2 == 13 and (7-2)**2+(8-3)**2 == 50 and (5-4)**2+(5-6)**2 == 2 and 2+9 == 7+4 and (14+4)/2 == 2+7",
+     "opts": [
+      [
+       "k = 5; a square",
+       "GEO-COORD-PGM-NAME"
+      ],
+      [
+       "k = 9; a rhombus",
+       "GEO-COORD-PGM-ORDER"
+      ],
+      [
+       "k = 5; a rhombus (all sides √13) but not a square (diagonals √50 and √2)",
+       null
+      ],
+      [
+       "k = 14; a parallelogram only",
+       "GEO-COORD-PGM-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A(1, 0), B(4, 1) and C(6, 4) are three vertices of a parallelogram; the order of the vertices is not given. Raju says: \"The fourth vertex must be (3, 3).\" Judge this.",
+     "hint": "Any one of A, B and C can be the vertex opposite the missing one.",
+     "check": "1+6-4 == 3 and 0+4-1 == 3 and 4+6-1 == 9 and 1+4-0 == 5 and 1+4-6 == -1 and 0+1-4 == -3 and (1+6)/2 == 3.5 and (0+4)/2 == 2 and 1+4+6 == 11 and 0+1+4 == 5",
+     "opts": [
+      [
+       "Partly right: (3, 3) completes ABCD in that order, but (9, 5) and (-1, -3) also complete a parallelogram",
+       null
+      ],
+      [
+       "Right: three vertices fix the fourth",
+       "GEO-COORD-PGM-ORDER"
+      ],
+      [
+       "Wrong: the fourth vertex is (3.5, 2), the mid-point of AC",
+       "GEO-COORD-PGM-HALF"
+      ],
+      [
+       "Wrong: the fourth vertex is (11, 5)",
+       "GEO-COORD-PGM-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The diagonals of the parallelogram ABCD meet at M(3, 2). A is (1, -1) and B is (6, 1). Find C and D.",
+     "hint": "M is the mid-point of AC and of BD, so C = 2M - A and D = 2M - B.",
+     "check": "2*3-1 == 5 and 2*2-(-1) == 5 and 2*3-6 == 0 and 2*2-1 == 3 and (1+5)/2 == 3 and (-1+5)/2 == 2 and (6+0)/2 == 3 and (1+3)/2 == 2 and 3-1 == 2 and 2-(-1) == 3 and 3-6 == -3 and 2-1 == 1 and 4-1 == 3",
+     "opts": [
+      [
+       "C(2, 3) and D(-3, 1)",
+       "GEO-COORD-PGM-HALF"
+      ],
+      [
+       "C(0, 3) and D(5, 5)",
+       "GEO-COORD-PGM-ORDER"
+      ],
+      [
+       "C(5, 3) and D(0, 3)",
+       "GEO-COORD-PGM-SIGN"
+      ],
+      [
+       "C(5, 5) and D(0, 3)",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

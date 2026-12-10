@@ -39,9 +39,9 @@ for Exercises 7.1 to 7.4.
 | C | 9 | 7.5a | The section formula: the point dividing AB internally in m₁ : m₂, and in k : 1 (the relay tower, Example 10, Do This p. 175; Exercise 7.2 item 1) | 12 questions drafted |
 | C | 10 | 7.5b | The mid-point; finding an end of a segment from its mid-point (Example 11, Do This p. 175; Exercise 7.2 item 5) | 12 questions drafted |
 | C | 11 | 7.6a | Points of trisection; dividing a segment into four equal parts; AP = (3/7) AB (Example 12, Do This p. 176; Exercise 7.2 items 2, 6, 7 and 8) | 12 questions drafted |
-| D | 12 | 7.6b | Finding the ratio; where a segment meets an axis; working back to an end point (Examples 14 and 15; Exercise 7.2 items 3, 11 and 12) | to do |
-| D | 13 | 7.7a | Medians and the centroid ((x₁ + x₂ + x₃)/3, (y₁ + y₂ + y₃)/3), dividing each median 2 : 1 (Try This p. 177, Example 13, Do This; Exercise 7.2 item 10) | to do |
-| D | 14 | 7.7b | A parallelogram from diagonals that bisect each other; finding a missing vertex (Examples 16 and 17; Exercise 7.2 item 4) | to do |
+| D | 12 | 7.6b | Finding the ratio; where a segment meets an axis; working back to an end point (Examples 14 and 15; Exercise 7.2 items 3, 11 and 12) | 12 questions drafted |
+| D | 13 | 7.7a | Medians and the centroid ((x₁ + x₂ + x₃)/3, (y₁ + y₂ + y₃)/3), dividing each median 2 : 1 (Try This p. 177, Example 13, Do This; Exercise 7.2 item 10) | 12 questions drafted |
+| D | 14 | 7.7b | A parallelogram from diagonals that bisect each other; finding a missing vertex (Examples 16 and 17; Exercise 7.2 item 4) | 12 questions drafted |
 | E | 15 | 7.8a | Area of a triangle: base and height for O, a point on each axis; the formula ½ \|x₁(y₂ - y₃) + x₂(y₃ - y₁) + x₃(y₁ - y₂)\| (Examples 18 and 19, Do This p. 184; Exercise 7.3 item 1) | to do |
 | E | 16 | 7.8b | Area of a quadrilateral by cutting it into two triangles; the triangle of mid-points (Example 20, Try This p. 185; Exercise 7.3 items 3 and 4) | to do |
 | E | 17 | 7.8.1a | Collinear points give zero area; finding k so that three points are collinear (Think and Discuss p. 185, Examples 21 and 22, Do This p. 186; Exercise 7.3 item 2) | to do |
@@ -52,7 +52,7 @@ for Exercises 7.1 to 7.4.
 | F | 22 | 7.9.2b | Lines parallel to the axes (slope 0, slope not defined); an unknown coordinate from a given slope (Try This, Think and Discuss p. 192, Example 24) | to do |
 
 At 5 Easy + 4 Medium + 3 Hard, 22 topics are 264 questions: A 48, B 48, C 36, D 36, E 48, F 48.
-Blocks A (48), B (48) and C (36) are drafted, 132 questions. None is loaded and none has been read by a teacher.
+Blocks A (48), B (48), C (36) and D (36) are drafted, 168 questions. None is loaded and none has been read by a teacher.
 No topic is blocked for pictures so far. Section 7.1 (the knight's moves) is not used: its points are read from a
 picture of a chess board. Exercise 7.1 item 15 (four friends on a grid) is not used: its coordinates are only in a
 picture.
@@ -307,3 +307,79 @@ For a teacher to confirm from the printed book:
 - Medium tests: A(-3, 4) and B(6, -2), AP = (3/7) AB, the point nearer B, A(-2, 2) and B(2, 8) in four parts.
 - Hard tests: judging Sita's single point, A and B from P and Q, the middle quarter point.
 - Named mistakes: HALF, ONEPT, RATIO, SWAP, SIGN, FRAC.
+
+## Block D briefs
+
+Textbook facts used (pp. 176-181): the Try This on medians (A(4, 2), B(6, 5), C(1, 4): D the mid-point of BC, P on AD
+with AP : PD = 2 : 1, the same for the medians BE and CF); the centroid is where the medians meet, it divides each median
+in 2 : 1 from the vertex, and its coordinates are ((x₁ + x₂ + x₃)/3, (y₁ + y₂ + y₃)/3), derived by putting D into the
+section formula with 2 : 1; Example 14 ((-4, 6) divides A(-6, 10) and B(3, -8) in 2 : 7; the working keeps its minus
+signs and checks the y-coordinate); Example 15's method (take the ratio k : 1 and put x = 0 for the Y-axis; the working
+keeps "-K + 5 = 0, K = 5"); Example 16 (A(7, 3), B(6, 1), C(8, 2), D(9, 4): both diagonals have mid-point (15/2, 5/2), so
+the diagonals bisect each other and ABCD is a parallelogram); Example 17 (A(6, 1), B(8, 2), C(9, 4), D(p, 3): p = 7);
+Exercise 7.2 item 4 ((1, 2), (4, y), (x, 6), (3, 5)), item 10 (i) ((-1, 3), (6, -3), (-3, 6)), item 11 (C divides AB
+in 2 : 3, B(-5, 8), C(3, 6)) and item 12 (AB meets the axes, P(3, 6) divides it in 2 : 3).
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 7.2. The answers used here are worked out and recomputed by the
+   checker: item 4: x = 6, y = 3; item 10 (i): (2/3, 2); item 11: A(25/3, 14/3); item 12: A(5, 0), B(0, 15).
+2. Exercise 7.2 items 10 and 11 keep their minus signs in the online copy (item 11 prints B as (-5, 8) with a long dash),
+   but other items of the same exercise lose theirs, so please check items 10 (i) and 11 against the printed book.
+   Items 10 (ii) and (iii) are not used in this block.
+3. Item 12 does not say which of A and B is on the X-axis. 7.6b question 10 says so (A on the X-axis). If A were on the
+   Y-axis the answer would be A(0, 10), B(7.5, 0).
+4. Example 13 prints the vertices without minus signs and its answer as (2, 1); its working shows signs that give
+   (3, -5), (-7, 4), (10, -2) and (2, -1). 7.7a question 5 uses these as our own numbers and does not name Example 13.
+5. Example 15 prints the points as (5, 6) and (1, 4) and its answer as 5 : 1 and (0, 13/3); the working shows the second
+   point's x is -1. 7.6b question 3 uses (5, 6) and (-1, 4) (5 : 1) as our own numbers and does not name Example 15.
+   The point (0, 13/3) is not asked.
+6. The Do This after Example 13 ((4, 6), (2, 2), (2, 5)), the Think and Discuss after Example 14 (printed as A(6, 9) and
+   B(6, 9)) and Exercise 7.2 item 3 ((3, 10), (6, 8), (1, 6): no ratio fits as printed) look to have lost signs. The Do
+   This is not used; 7.6b question 12 uses A(6, 9), B(-6, -9), P(2, 3), Q(-2, -3) as our own numbers; item 3 is not
+   used.
+7. Our own numbers, all recomputed: A(1, 2), B(7, 8), P(3, 4); A(2, -3), B(5, 6) and the X-axis; A(-3, 2), B(6, 8) and
+   the Y-axis; (-1, 4) on A(-4, 7), B(8, -5); P(2, k) on A(-1, 3), B(8, 9); Ravi's A(3, -4), B(-2, 6); the triangle
+   A(1, 2), B(5, 0), C(3, 7); centroid (1, 2) with (3, 4) and (-2, 5); A(2, 6) with D(5, 3); A(x, 3), B(4, y), C(-2, 5)
+   with centroid (1, 2); Meena's A(0, 6), B(4, 0), C(-4, 0); A(1, 8), B(6, 1), D(4, -1); A(1, 1), B(4, 2), C(6, 5);
+   P(0, 0), Q(4, 1), R(5, 4), S(1, 3); the trapezium A(0, 0), B(5, 0), C(6, 3), D(2, 3); A(-1, 2), B(3, 0), C(5, 4);
+   A(2, 3), B(k, 5), C(7, 8), D(4, 6); Raju's A(1, 0), B(4, 1), C(6, 4); M(3, 2) with A(1, -1), B(6, 1). Ravi, Meena and
+   Raju are our own names.
+8. 7.7b question 10 (is the parallelogram also a rhombus or a square?) joins this section to section 7.4; 7.7b question
+   11 (three possible fourth vertices when the order is not given) goes beyond the book, which always gives the order.
+9. The page numbers in this file come from the online copy and may be off by one.
+10. The small 1, 2 and 3 in x₁, y₂, x₃ and the root sign √ are typed as special characters. Check that they show
+    properly on the school's phones.
+11. The blind solver (a separate agent, without the key) agreed with the key on 36 of 36 and found no question with no
+    correct option or two defensible ones. Its points were taken: 7.6b question 12 now names the ratios AO : OB, AP : PB
+    and AQ : QB (read from A); 7.7a question 7 used the same triangle as question 6 and printed its answer, so it now
+    has its own triangle (solved again here, not by the agent); 7.7b question 10 now says "taken in order".
+12. Questions that give away one another (the quiz picker must not serve them in one sitting): 7.7a question 4 with
+    question 6 (D = (3.5, 4.5) for the same triangle); 7.7a question 1 with questions 3 and 5 (the formula); 7.7a
+    question 2 with questions 9 and 11 (the 2 : 1 ratio); 7.7b question 2 with question 3 (Examples 16 and 17 share the
+    points (8, 2) and (9, 4), and Example 16 prints (7, 3)); 7.7b question 1 with questions 2, 7 and 8 (the diagonals
+    rule); 7.7b question 5 with question 11 (the fourth vertex A + C - B); 7.6b question 1 with questions 3 and 6
+    (x = 0 for the Y-axis).
+
+### 7.6b Finding the ratio; where a segment meets an axis; working back to an end point
+- Core idea: when P lies on AB, AP : PB can be read from the steps in x (or y), or found by taking the ratio k : 1 and solving one equation; on the Y-axis x = 0, on the X-axis y = 0; with the ratio and the dividing point known, the section formula can be turned round to find an end.
+- Must know: the ratio is AP : PB, read from A; the second coordinate checks the first; k : 1 leaves one unknown; -4 - (-6) = 2; when working back, the part next to A multiplies B.
+- Easy tests: which coordinate is 0 on the Y-axis, Example 14, the Y-axis and (5, 6), (-1, 4), A(1, 2), B(7, 8), P(3, 4), the X-axis and A(2, -3), B(5, 6).
+- Medium tests: the point where the Y-axis cuts A(-3, 2), B(6, 8); (-1, 4) on A(-4, 7), B(8, -5); P(2, k) and its ratio; A from C and B (Exercise 7.2 item 11).
+- Hard tests: A and B on the axes from P(3, 6) (item 12), judging Ravi's x = 0, the ratios for O, P, Q and their names.
+- Named mistakes: REV, AXIS, SIGN, MIDPT, BACKSTEP, FULLLEN.
+
+### 7.7a Medians and the centroid
+- Core idea: a median joins a vertex to the mid-point of the opposite side; the three medians meet at the centroid G = ((x₁ + x₂ + x₃)/3, (y₁ + y₂ + y₃)/3), which divides each median in 2 : 1 from the vertex.
+- Must know: divide by 3 (not 2); the median from A goes to the mid-point of BC; AG : GD = 2 : 1; working back, the third vertex is 3G minus the other two.
+- Easy tests: the formula, the ratio on a median, Exercise 7.2 item 10 (i), D in the Try This triangle, (3, -5), (-7, 4), (10, -2).
+- Medium tests: P on AD with 2 : 1 (Try This), P and Q on two medians, the third vertex from G, G from A and D.
+- Hard tests: x and y from the centroid, judging Meena's half-way point, C and G from A, B and the foot D.
+- Named mistakes: DIV, NODIV, RATIO, SIGN, MEDIAN, BACK.
+
+### 7.7b A parallelogram from diagonals that bisect each other
+- Core idea: ABCD (taken in order) is a parallelogram when its diagonals AC and BD have the same mid-point; so a missing vertex is found from (x of A + x of C)/2 = (x of B + x of D)/2, which gives D = A + C - B.
+- Must know: the diagonals are AC and BD, not AB and CD; both coordinates must agree; bisecting diagonals alone do not make a rectangle or a square; with the order not given, there are three possible fourth vertices.
+- Easy tests: the rule of Example 16, Example 16's mid-points, Example 17 (p = 7), which segments are the diagonals, D from A(1, 1), B(4, 2), C(6, 5).
+- Medium tests: Exercise 7.2 item 4, a parallelogram or not (twice), D from A(-1, 2), B(3, 0), C(5, 4).
+- Hard tests: k and then rhombus or square, judging Raju's single fourth vertex, C and D from the meeting point of the diagonals.
+- Named mistakes: ORDER, HALF, SIGN, NAME, MIDONE.
