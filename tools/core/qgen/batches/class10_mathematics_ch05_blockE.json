@@ -1,0 +1,1715 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 5,
+ "chapter_name": "Quadratic Equations",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 5.4 from Example 8 to Exercise 5.3 (pp. 118-123): Examples 8, 9, 10, 11 (i), 12 and 13 and Exercise 5.3 items 1 (i), (iii), (iv), 2, 3 (ii), 4, 5, 6, 7, 8, 10, 11, 12 and 13. The online copy prints no answers for Exercise 5.3; the answers used are worked out and recomputed. It loses the signs of item 1 (iii) and item 3, and the time in item 9 (the two taps) cannot be read, so the tap questions use our own numbers. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "E - using the quadratic formula, equations with 1/x, and the word problems of Examples 8 to 13 and Exercise 5.3",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "5.4f",
+   "name": "Using the quadratic formula",
+   "seq": 20,
+   "mistakes": [
+    {
+     "code": "ALG-QUAD-USEF-SIGNC",
+     "short": "SE",
+     "text": "Loses the sign of c inside b² - 4ac: for c = -4 works out 1 - 32 where it is 1 + 32, or the other way round"
+    },
+    {
+     "code": "ALG-QUAD-USEF-MINUSB",
+     "short": "SE",
+     "text": "Uses b in place of -b, so both roots come out with the wrong sign"
+    },
+    {
+     "code": "ALG-QUAD-USEF-DENOM",
+     "short": "STEP",
+     "text": "Divides by 2 or by a instead of 2a"
+    },
+    {
+     "code": "ALG-QUAD-USEF-STDFORM",
+     "short": "STEP",
+     "text": "Reads a, b and c, or the roots, before the equation is written as ax² + bx + c = 0"
+    },
+    {
+     "code": "ALG-QUAD-USEF-CALC",
+     "short": "CE",
+     "text": "Slips in the arithmetic: leaves a or the 4 out of 4ac, leaves the root sign off, or works out the other measure wrongly"
+    },
+    {
+     "code": "ALG-QUAD-USEF-ONEROOT",
+     "short": "CON",
+     "text": "Takes only the + sign and gives one root"
+    },
+    {
+     "code": "ALG-QUAD-USEF-KEEPNEG",
+     "short": "CON",
+     "text": "Uses the root that cannot be a measure, with or without its minus sign"
+    },
+    {
+     "code": "ALG-QUAD-USEF-NEGDISC",
+     "short": "CON",
+     "text": "Carries on when b² - 4ac is negative: drops the minus or takes the root as 0"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For 2x² + x - 4 = 0, what is the value of b² - 4ac?",
+     "hint": "a = 2, b = 1, c = -4. So b² - 4ac = 1 - 4 × 2 × (-4).",
+     "check": "1*1 - 4*2*(-4) == 33 and 1 - 4*2*4 == -31 and 1 + 4*4 == 17 and 1 + 2*4 == 9",
+     "opts": [
+      [
+       "-31",
+       "ALG-QUAD-USEF-SIGNC"
+      ],
+      [
+       "33",
+       null
+      ],
+      [
+       "17",
+       "ALG-QUAD-USEF-CALC"
+      ],
+      [
+       "9",
+       "ALG-QUAD-USEF-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For 2x² + x - 4 = 0, b² - 4ac = 33. What are the roots?",
+     "hint": "x = (-b ± √33) / (2a), with b = 1 and a = 2.",
+     "check": "isclose(2*((-1 + sqrt(33))/4)**2 + (-1 + sqrt(33))/4 - 4, 0, abs_tol=1e-9) and isclose(2*((-1 - sqrt(33))/4)**2 + (-1 - sqrt(33))/4 - 4, 0, abs_tol=1e-9) and abs(2*((1 + sqrt(33))/4)**2 + (1 + sqrt(33))/4 - 4) > 1 and abs(2*((-1 + sqrt(33))/2)**2 + (-1 + sqrt(33))/2 - 4) > 1",
+     "opts": [
+      [
+       "(1 + √33)/4 and (1 - √33)/4",
+       "ALG-QUAD-USEF-MINUSB"
+      ],
+      [
+       "(-1 + √33)/2 and (-1 - √33)/2",
+       "ALG-QUAD-USEF-DENOM"
+      ],
+      [
+       "(-1 + 33)/4 and (-1 - 33)/4",
+       "ALG-QUAD-USEF-CALC"
+      ],
+      [
+       "(-1 + √33)/4 and (-1 - √33)/4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "x² + 5 = 6x is to be solved by the quadratic formula. What are a, b and c?",
+     "hint": "First bring every term to the left side: x² - 6x + 5 = 0.",
+     "check": "all((x*x + 5 == 6*x) == (x*x - 6*x + 5 == 0) for x in range(-10, 11)) and 25 - 30 + 5 == 0",
+     "opts": [
+      [
+       "a = 1, b = -6, c = 5",
+       null
+      ],
+      [
+       "a = 1, b = 5, c = 6",
+       "ALG-QUAD-USEF-STDFORM"
+      ],
+      [
+       "a = 1, b = 6, c = 5",
+       "ALG-QUAD-USEF-STDFORM"
+      ],
+      [
+       "a = 1, b = 0, c = 5",
+       "ALG-QUAD-USEF-STDFORM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the roots of x² - 6x + 5 = 0 by the quadratic formula.",
+     "hint": "b² - 4ac = 36 - 20 = 16, so x = (6 ± 4)/2.",
+     "check": "36 - 4*1*5 == 16 and (6 + 4)/2 == 5 and (6 - 4)/2 == 1 and 25 - 30 + 5 == 0 and 1 - 6 + 5 == 0 and 25 + 30 + 5 != 0 and 100 - 60 + 5 != 0",
+     "opts": [
+      [
+       "-5 and -1",
+       "ALG-QUAD-USEF-MINUSB"
+      ],
+      [
+       "10 and 2",
+       "ALG-QUAD-USEF-DENOM"
+      ],
+      [
+       "5 and 1",
+       null
+      ],
+      [
+       "5 only",
+       "ALG-QUAD-USEF-ONEROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In Example 8 a plot has breadth x m, length (2x + 1) m and area 528 m². The formula gives x = 16 or x = -33/2. What are the breadth and the length of the plot?",
+     "hint": "A breadth cannot be negative. Then length = 2x + 1.",
+     "check": "16*(2*16 + 1) == 528 and 2*16*16 + 16 - 528 == 0 and 2*(-33/2)**2 + (-33/2) - 528 == 0 and 16*32 != 528 and 16.5*34 != 528",
+     "opts": [
+      [
+       "16 m and 32 m",
+       "ALG-QUAD-USEF-CALC"
+      ],
+      [
+       "16.5 m and 34 m",
+       "ALG-QUAD-USEF-KEEPNEG"
+      ],
+      [
+       "16 m and 16.5 m",
+       "ALG-QUAD-USEF-KEEPNEG"
+      ],
+      [
+       "16 m and 33 m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the roots of 5x² - 7x - 6 = 0 by the quadratic formula.",
+     "hint": "b² - 4ac = 49 + 120 = 169 and √169 = 13. So x = (7 ± 13)/10.",
+     "check": "49 - 4*5*(-6) == 169 and 13*13 == 169 and 5*4 - 14 - 6 == 0 and isclose(5*(-3/5)**2 - 7*(-3/5) - 6, 0, abs_tol=1e-9) and 5*4 + 14 - 6 != 0 and 5*16 - 28 - 6 != 0 and 49 - 120 < 0",
+     "opts": [
+      [
+       "-2 and 3/5",
+       "ALG-QUAD-USEF-MINUSB"
+      ],
+      [
+       "2 and -3/5",
+       null
+      ],
+      [
+       "4 and -6/5",
+       "ALG-QUAD-USEF-DENOM"
+      ],
+      [
+       "There are no real roots, because 49 - 120 is negative",
+       "ALG-QUAD-USEF-SIGNC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the roots of 2x² - 5x + 3 = 0 by the quadratic formula.",
+     "hint": "b² - 4ac = 25 - 24 = 1, so x = (5 ± 1)/4.",
+     "check": "25 - 4*2*3 == 1 and (5 + 1)/4 == 3/2 and (5 - 1)/4 == 1 and 2*(3/2)**2 - 5*(3/2) + 3 == 0 and 2 - 5 + 3 == 0 and 2*9 - 15 + 3 != 0 and 25 + 24 == 49 and (5 + 7)/4 == 3",
+     "opts": [
+      [
+       "-3/2 and -1",
+       "ALG-QUAD-USEF-MINUSB"
+      ],
+      [
+       "3 and 2",
+       "ALG-QUAD-USEF-DENOM"
+      ],
+      [
+       "3/2 and 1",
+       null
+      ],
+      [
+       "3 and -1/2",
+       "ALG-QUAD-USEF-SIGNC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "What does the quadratic formula tell us about x² + 4x + 5 = 0?",
+     "hint": "b² - 4ac = 16 - 20. Can you take the square root of this number?",
+     "check": "16 - 4*1*5 == -4 and all(x*x + 4*x + 5 > 0 for x in range(-20, 21)) and 16 + 20 == 36",
+     "opts": [
+      [
+       "It has no real roots, because b² - 4ac = -4",
+       null
+      ],
+      [
+       "Its roots are -1 and -3",
+       "ALG-QUAD-USEF-NEGDISC"
+      ],
+      [
+       "Its roots are 1 and -5",
+       "ALG-QUAD-USEF-SIGNC"
+      ],
+      [
+       "Its only root is -2",
+       "ALG-QUAD-USEF-NEGDISC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Solve (x + 3)(x - 1) = 5.",
+     "hint": "The right side is not 0. Multiply out first: x² + 2x - 3 = 5, so x² + 2x - 8 = 0.",
+     "check": "(2 + 3)*(2 - 1) == 5 and (-4 + 3)*(-4 - 1) == 5 and (1 + 3)*(1 - 1) != 5 and (-2 + 3)*(-2 - 1) != 5 and (4 + 3)*(4 - 1) != 5 and 4 + 32 == 36",
+     "opts": [
+      [
+       "1 and -3",
+       "ALG-QUAD-USEF-STDFORM"
+      ],
+      [
+       "-2 and 4",
+       "ALG-QUAD-USEF-MINUSB"
+      ],
+      [
+       "2 and -4",
+       null
+      ],
+      [
+       "4 and -8",
+       "ALG-QUAD-USEF-DENOM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A student solves x² + 5 = 6x like this: 'a = 1, b = 5, c = 6. b² - 4ac = 25 - 24 = 1. x = (-5 ± 1)/2, so x = -2 or x = -3.' Judge.",
+     "hint": "Put x = -2 into x² + 5 = 6x. Are the two sides equal?",
+     "check": "(-2)**2 + 5 != 6*(-2) and (-3)**2 + 5 != 6*(-3) and 25 + 5 == 30 and 1 + 5 == 6 and 9 + 5 != 18 and 4 + 5 != 12 and 36 - 20 == 16",
+     "opts": [
+      [
+       "Wrong: in standard form b = -6 and c = 5, so the roots are 5 and 1",
+       null
+      ],
+      [
+       "Right: the roots are -2 and -3",
+       "ALG-QUAD-USEF-STDFORM"
+      ],
+      [
+       "Wrong only in the sign of b: -b is 5, so the roots are 3 and 2",
+       "ALG-QUAD-USEF-MINUSB"
+      ],
+      [
+       "Wrong only under the root: 25 + 24 = 49, so the roots are 1 and -6",
+       "ALG-QUAD-USEF-SIGNC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For 2x² + bx + c = 0 the quadratic formula gives x = (7 ± 5)/4. What are b and c?",
+     "hint": "-b = 7 gives b. Then b² - 4ac = 25 with a = 2 gives c.",
+     "check": "49 - 4*2*3 == 25 and 2*9 - 21 + 3 == 0 and 2*(1/2)**2 - 7*(1/2) + 3 == 0 and (7 + 5)/4 == 3 and (7 - 5)/4 == 1/2 and 49 - 4*2*(-3) != 25 and 49 - 4*6 == 25",
+     "opts": [
+      [
+       "b = 7 and c = 3",
+       "ALG-QUAD-USEF-MINUSB"
+      ],
+      [
+       "b = -7 and c = -3",
+       "ALG-QUAD-USEF-SIGNC"
+      ],
+      [
+       "b = -7 and c = 6",
+       "ALG-QUAD-USEF-CALC"
+      ],
+      [
+       "b = -7 and c = 3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Another plot has breadth x m and length (2x + 1) m, like the plot of Example 8, but its area is 300 m². What is its breadth?",
+     "hint": "x(2x + 1) = 300 gives 2x² + x - 300 = 0. b² - 4ac = 1 + 2400 = 2401 = 49².",
+     "check": "12*(2*12 + 1) == 300 and 1 - 4*2*(-300) == 2401 and 49*49 == 2401 and (-1 + 49)/4 == 12 and (-1 - 49)/4 == -12.5 and 24*49 != 300",
+     "opts": [
+      [
+       "12.5 m",
+       "ALG-QUAD-USEF-KEEPNEG"
+      ],
+      [
+       "12 m",
+       null
+      ],
+      [
+       "24 m",
+       "ALG-QUAD-USEF-DENOM"
+      ],
+      [
+       "There is no such plot, because 1 - 2400 is negative",
+       "ALG-QUAD-USEF-SIGNC"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.4g",
+   "name": "Equations with 1/x that become quadratic",
+   "seq": 21,
+   "mistakes": [
+    {
+     "code": "ALG-QUAD-RECIP-MULT",
+     "short": "STEP",
+     "text": "Multiplies only some of the terms when clearing the fraction: from x + 1/x = 3 writes x + 1 = 3x or x² + 1 = 3"
+    },
+    {
+     "code": "ALG-QUAD-RECIP-COND",
+     "short": "CON",
+     "text": "Misreads the condition 'x is not 0': takes the excluded value as a root, or gives a wrong reason for it"
+    },
+    {
+     "code": "ALG-QUAD-RECIP-SIGN",
+     "short": "SE",
+     "text": "Sign slip when a term is moved or a bracket is opened: (x - 2) - x taken as 2, or 3x moved without changing sign"
+    },
+    {
+     "code": "ALG-QUAD-RECIP-LCD",
+     "short": "STEP",
+     "text": "Uses the wrong multiplier for two fractions, or subtracts the fractions bottom from bottom"
+    },
+    {
+     "code": "ALG-QUAD-RECIP-FORMULA",
+     "short": "CE",
+     "text": "Slips in the quadratic formula after the equation is in standard form: -b, the number under the root, or 2a"
+    },
+    {
+     "code": "ALG-QUAD-RECIP-SIMPL",
+     "short": "CE",
+     "text": "Simplifies a root wrongly: divides only one term by the denominator, or halves only part"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Example 12 solves x + 1/x = 3 and says that x is not 0. Why can x not be 0?",
+     "hint": "Try to work out 1/x when x = 0.",
+     "opts": [
+      [
+       "Because 1/x has no meaning when x = 0",
+       null
+      ],
+      [
+       "Because 0 is one of the roots and it is thrown away",
+       "ALG-QUAD-RECIP-COND"
+      ],
+      [
+       "Because the answer must be a positive number",
+       "ALG-QUAD-RECIP-COND"
+      ],
+      [
+       "Because x = 0 would make the equation linear",
+       "ALG-QUAD-RECIP-COND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Every term of x + 1/x = 3 is multiplied by x. What does the equation become?",
+     "hint": "x × x = x². (1/x) × x = 1. 3 × x = 3x.",
+     "check": "isclose(((3 + sqrt(5))/2) + 1/((3 + sqrt(5))/2), 3) and isclose(((3 + sqrt(5))/2)**2 + 1, 3*((3 + sqrt(5))/2)) and not isclose(((3 + sqrt(5))/2)**2 + 1, 3) and not isclose(((3 + sqrt(5))/2) + 1, 3*((3 + sqrt(5))/2))",
+     "opts": [
+      [
+       "x² + 1 = 3",
+       "ALG-QUAD-RECIP-MULT"
+      ],
+      [
+       "x + 1 = 3x",
+       "ALG-QUAD-RECIP-MULT"
+      ],
+      [
+       "x² + 1 = 3x",
+       null
+      ],
+      [
+       "x² + x = 3x",
+       "ALG-QUAD-RECIP-MULT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is x² + 1 = 3x in standard form?",
+     "hint": "Take 3x away from both sides.",
+     "check": "all((x*x + 1 == 3*x) == (x*x - 3*x + 1 == 0) for x in range(-10, 11)) and all(x*x + 1 - 3*x == x*x - 3*x + 1 for x in range(-6, 7))",
+     "opts": [
+      [
+       "x² + 3x + 1 = 0",
+       "ALG-QUAD-RECIP-SIGN"
+      ],
+      [
+       "x² - 3x - 1 = 0",
+       "ALG-QUAD-RECIP-SIGN"
+      ],
+      [
+       "x² - 2 = 0",
+       "ALG-QUAD-RECIP-MULT"
+      ],
+      [
+       "x² - 3x + 1 = 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the roots of x² - 3x + 1 = 0 by the quadratic formula.",
+     "hint": "b² - 4ac = 9 - 4 = 5 and -b = 3.",
+     "check": "9 - 4*1*1 == 5 and isclose(((3 + sqrt(5))/2)**2 - 3*((3 + sqrt(5))/2) + 1, 0, abs_tol=1e-9) and isclose(((3 - sqrt(5))/2)**2 - 3*((3 - sqrt(5))/2) + 1, 0, abs_tol=1e-9) and 16 - 12 + 1 != 0 and abs(((-3 + sqrt(5))/2)**2 - 3*((-3 + sqrt(5))/2) + 1) > 1",
+     "opts": [
+      [
+       "(-3 + √5)/2 and (-3 - √5)/2",
+       "ALG-QUAD-RECIP-FORMULA"
+      ],
+      [
+       "(3 + √5)/2 and (3 - √5)/2",
+       null
+      ],
+      [
+       "(3 + √13)/2 and (3 - √13)/2",
+       "ALG-QUAD-RECIP-FORMULA"
+      ],
+      [
+       "4 and -1",
+       "ALG-QUAD-RECIP-FORMULA"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 12 also solves 1/x - 1/(x - 2) = 3, where x is not 0 and not 2. By what should every term be multiplied to remove both fractions?",
+     "hint": "The multiplier must cancel x in the first fraction and x - 2 in the second.",
+     "check": "isclose((1/5 - 1/3)*5*3, 3 - 5) and isclose((1/5)*5*(5 - 2), 3) and isclose((1/(5 - 2))*5*(5 - 2), 5)",
+     "opts": [
+      [
+       "x only",
+       "ALG-QUAD-RECIP-LCD"
+      ],
+      [
+       "x(x - 2)",
+       null
+      ],
+      [
+       "x - 2 only",
+       "ALG-QUAD-RECIP-LCD"
+      ],
+      [
+       "x + (x - 2)",
+       "ALG-QUAD-RECIP-LCD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Every term of 1/x - 1/(x - 2) = 3 is multiplied by x(x - 2). What does the equation become?",
+     "hint": "The left side becomes (x - 2) - x. Work that out. The right side becomes 3x(x - 2).",
+     "check": "all(isclose((1/x - 1/(x - 2))*x*(x - 2), -2) for x in [3, 4, 5, -1, -3]) and isclose(1/((3 + sqrt(3))/3) - 1/(((3 + sqrt(3))/3) - 2), 3) and isclose(3*((3 + sqrt(3))/3)*(((3 + sqrt(3))/3) - 2), -2)",
+     "opts": [
+      [
+       "2 = 3x(x - 2)",
+       "ALG-QUAD-RECIP-SIGN"
+      ],
+      [
+       "-2 = 3",
+       "ALG-QUAD-RECIP-MULT"
+      ],
+      [
+       "-1/2 = 3",
+       "ALG-QUAD-RECIP-LCD"
+      ],
+      [
+       "-2 = 3x(x - 2)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is -2 = 3x(x - 2) in standard form?",
+     "hint": "3x(x - 2) = 3x² - 6x. Then bring -2 across.",
+     "check": "all((3*x*(x - 2) + 2) == 3*x*x - 6*x + 2 for x in range(-6, 7))",
+     "opts": [
+      [
+       "3x² - 6x + 2 = 0",
+       null
+      ],
+      [
+       "3x² - 6x - 2 = 0",
+       "ALG-QUAD-RECIP-SIGN"
+      ],
+      [
+       "3x² - 2x + 2 = 0",
+       "ALG-QUAD-RECIP-MULT"
+      ],
+      [
+       "3x² - 6 + 2 = 0",
+       "ALG-QUAD-RECIP-MULT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the roots of 3x² - 6x + 2 = 0 in the simplest form.",
+     "hint": "b² - 4ac = 36 - 24 = 12 and √12 = 2√3. So x = (6 ± 2√3)/6. Divide the top and the bottom by 2.",
+     "check": "36 - 4*3*2 == 12 and isclose(sqrt(12), 2*sqrt(3)) and isclose(3*((3 + sqrt(3))/3)**2 - 6*((3 + sqrt(3))/3) + 2, 0, abs_tol=1e-9) and isclose(3*((3 - sqrt(3))/3)**2 - 6*((3 - sqrt(3))/3) + 2, 0, abs_tol=1e-9) and abs(3*((3 + sqrt(12))/3)**2 - 6*((3 + sqrt(12))/3) + 2) > 1 and abs(3*(1 + sqrt(12))**2 - 6*(1 + sqrt(12)) + 2) > 1",
+     "opts": [
+      [
+       "(3 + √12)/3 and (3 - √12)/3",
+       "ALG-QUAD-RECIP-SIMPL"
+      ],
+      [
+       "1 + √12 and 1 - √12",
+       "ALG-QUAD-RECIP-SIMPL"
+      ],
+      [
+       "(3 + √3)/3 and (3 - √3)/3",
+       null
+      ],
+      [
+       "(-3 + √3)/3 and (-3 - √3)/3",
+       "ALG-QUAD-RECIP-FORMULA"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Solve x - 1/x = 3, where x is not 0.",
+     "hint": "Multiply every term by x: x² - 1 = 3x, so x² - 3x - 1 = 0. Then b² - 4ac = 9 + 4.",
+     "check": "isclose(((3 + sqrt(13))/2) - 1/((3 + sqrt(13))/2), 3) and isclose(((3 - sqrt(13))/2) - 1/((3 - sqrt(13))/2), 3) and not isclose(((3 + sqrt(5))/2) - 1/((3 + sqrt(5))/2), 3) and 2 - 1/2 != 3 and 9 - 4*1*(-1) == 13",
+     "opts": [
+      [
+       "(3 + √5)/2 and (3 - √5)/2",
+       "ALG-QUAD-RECIP-SIGN"
+      ],
+      [
+       "(-3 + √13)/2 and (-3 - √13)/2",
+       "ALG-QUAD-RECIP-FORMULA"
+      ],
+      [
+       "2 and -2",
+       "ALG-QUAD-RECIP-MULT"
+      ],
+      [
+       "(3 + √13)/2 and (3 - √13)/2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Solve 1/(x + 4) - 1/(x - 7) = 11/30, where x is not -4 and not 7.",
+     "hint": "Multiply every term by 30(x + 4)(x - 7). The left side gives 30[(x - 7) - (x + 4)] = -330. The right side gives 11(x² - 3x - 28).",
+     "check": "isclose(1/(1 + 4) - 1/(1 - 7), 11/30) and isclose(1/(2 + 4) - 1/(2 - 7), 11/30) and not isclose(1/(-1 + 4) - 1/(-1 - 7), 11/30) and not isclose(1/(-2 + 4) - 1/(-2 - 7), 11/30) and all((x + 4)*(x - 7) == x*x - 3*x - 28 for x in range(-6, 7)) and -330 == 11*(-30) and 9 + 4*58 == 241",
+     "opts": [
+      [
+       "-1 and -2",
+       "ALG-QUAD-RECIP-FORMULA"
+      ],
+      [
+       "1 and 2",
+       null
+      ],
+      [
+       "(3 + √241)/2 and (3 - √241)/2",
+       "ALG-QUAD-RECIP-SIGN"
+      ],
+      [
+       "-4 and 7",
+       "ALG-QUAD-RECIP-COND"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A student solves x + 1/x = 3 like this: 'Multiply by x: x + 1 = 3x. So 2x = 1 and x = 1/2.' Judge.",
+     "hint": "Put x = 1/2 into x + 1/x. Do you get 3?",
+     "check": "0.5 + 1/0.5 != 3 and isclose(((3 + sqrt(5))/2) + 1/((3 + sqrt(5))/2), 3) and isclose(((3 - sqrt(5))/2) + 1/((3 - sqrt(5))/2), 3) and not isclose((-3 + sqrt(5))/2 + 1/((-3 + sqrt(5))/2), 3)",
+     "opts": [
+      [
+       "Right: the only root is 1/2",
+       "ALG-QUAD-RECIP-MULT"
+      ],
+      [
+       "Wrong only because a root is missing: the roots are 1/2 and 0",
+       "ALG-QUAD-RECIP-COND"
+      ],
+      [
+       "Wrong: x times x is x², so the equation is x² + 1 = 3x. The roots are (3 + √5)/2 and (3 - √5)/2",
+       null
+      ],
+      [
+       "Wrong: x² + 1 = 3x gives x² + 3x + 1 = 0. The roots are (-3 + √5)/2 and (-3 - √5)/2",
+       "ALG-QUAD-RECIP-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The sum of a number and its reciprocal is 5/2. What can the number be?",
+     "hint": "x + 1/x = 5/2. Multiply every term by 2x: 2x² + 2 = 5x.",
+     "check": "2 + 1/2 == 5/2 and 1/2 + 2 == 5/2 and 2*4 - 10 + 2 == 0 and 25 - 16 == 9 and 4 + 1/4 != 5/2 and 1 + 1 != 5/2 and 3/2 + 2/3 != 5/2",
+     "opts": [
+      [
+       "2 or 1/2",
+       null
+      ],
+      [
+       "(5 + √41)/4 or (5 - √41)/4",
+       "ALG-QUAD-RECIP-SIGN"
+      ],
+      [
+       "4 or 1",
+       "ALG-QUAD-RECIP-FORMULA"
+      ],
+      [
+       "3/2",
+       "ALG-QUAD-RECIP-MULT"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.4h",
+   "name": "Word problems: integers, marks, areas and fields",
+   "seq": 22,
+   "mistakes": [
+    {
+     "code": "ALG-QUAD-WPF-SETUP",
+     "short": "CON",
+     "text": "Writes a quantity of the story wrongly: the next odd integer as x + 1, '3 less' the wrong way round, the 4 m² on the wrong side, or a difference of perimeters as a difference of sides"
+    },
+    {
+     "code": "ALG-QUAD-WPF-RULE",
+     "short": "CON",
+     "text": "Uses the wrong rule: forgets the half in the area of a triangle, or adds where the story multiplies"
+    },
+    {
+     "code": "ALG-QUAD-WPF-EXPAND",
+     "short": "CE",
+     "text": "Slips when the brackets are opened or the terms are collected"
+    },
+    {
+     "code": "ALG-QUAD-WPF-ROOTS",
+     "short": "CON",
+     "text": "Handles the two roots wrongly: keeps one that does not fit, drops one that fits, or takes the two roots as the two things asked"
+    },
+    {
+     "code": "ALG-QUAD-WPF-NOTASKED",
+     "short": "STEP",
+     "text": "Stops early or gives a quantity that was not asked"
+    },
+    {
+     "code": "ALG-QUAD-WPF-FORMULA",
+     "short": "CE",
+     "text": "Thinks a root does not satisfy the equation when it does, or slips in the formula"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 9: the sum of the squares of two consecutive positive odd integers is 290. If the smaller is x, which equation says this?",
+     "hint": "The next odd integer after x is x + 2. Square each and add.",
+     "check": "11*11 + 13*13 == 290 and 11*11 + 12*12 != 290 and (11 + 13)**2 != 290 and 11*13 != 290",
+     "opts": [
+      [
+       "x² + (x + 1)² = 290",
+       "ALG-QUAD-WPF-SETUP"
+      ],
+      [
+       "(x + x + 2)² = 290",
+       "ALG-QUAD-WPF-RULE"
+      ],
+      [
+       "x² + (x + 2)² = 290",
+       null
+      ],
+      [
+       "x(x + 2) = 290",
+       "ALG-QUAD-WPF-RULE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What does x² + (x + 2)² = 290 become when it is simplified and divided by 2?",
+     "hint": "(x + 2)² = x² + 4x + 4. So 2x² + 4x + 4 - 290 = 0.",
+     "check": "all(x*x + (x + 2)**2 - 290 == 2*(x*x + 2*x - 143) for x in range(-6, 7))",
+     "opts": [
+      [
+       "x² + 2x - 143 = 0",
+       null
+      ],
+      [
+       "x² - 143 = 0",
+       "ALG-QUAD-WPF-EXPAND"
+      ],
+      [
+       "x² + 2x - 147 = 0",
+       "ALG-QUAD-WPF-EXPAND"
+      ],
+      [
+       "x² + 4x - 286 = 0",
+       "ALG-QUAD-WPF-EXPAND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In Example 9, x² + 2x - 143 = 0 gives x = 11 or x = -13. Which are the two consecutive positive odd integers?",
+     "hint": "The integers must be positive. The second one is x + 2.",
+     "check": "121 + 22 - 143 == 0 and 169 - 26 - 143 == 0 and 11*11 + 13*13 == 290",
+     "opts": [
+      [
+       "-13 and -11",
+       "ALG-QUAD-WPF-ROOTS"
+      ],
+      [
+       "11 and 13",
+       null
+      ],
+      [
+       "11 and 12",
+       "ALG-QUAD-WPF-SETUP"
+      ],
+      [
+       "11 and -13",
+       "ALG-QUAD-WPF-ROOTS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 10: a triangular park has its base equal to x m and its altitude equal to 12 m. What is its area in m²?",
+     "hint": "Area of a triangle = half × base × altitude.",
+     "check": "0.5*4*12 == 24 and 0.5*12 == 6",
+     "opts": [
+      [
+       "12x",
+       "ALG-QUAD-WPF-RULE"
+      ],
+      [
+       "x + 12",
+       "ALG-QUAD-WPF-RULE"
+      ],
+      [
+       "6(x + 3)",
+       "ALG-QUAD-WPF-SETUP"
+      ],
+      [
+       "6x",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 10: a rectangular park has breadth x m and length (x + 3) m. Its area is 4 m² more than the area 6x m² of a triangular park. Which equation says this?",
+     "hint": "Area of the rectangle = area of the triangle + 4.",
+     "check": "4*(4 + 3) == 6*4 + 4 and 4*7 + 4 != 6*4 and 4*7 != 12*4 + 4 and 4*(4 - 3) != 6*4 + 4",
+     "opts": [
+      [
+       "x² + 3x = 6x + 4",
+       null
+      ],
+      [
+       "x² + 3x + 4 = 6x",
+       "ALG-QUAD-WPF-SETUP"
+      ],
+      [
+       "x² + 3x = 12x + 4",
+       "ALG-QUAD-WPF-RULE"
+      ],
+      [
+       "x² - 3x = 6x + 4",
+       "ALG-QUAD-WPF-SETUP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In Example 10 the equation becomes x² - 3x - 4 = 0, where x m is the breadth and the length is 3 m more. What are the breadth and the length of the rectangular park?",
+     "hint": "The roots are 4 and -1. A breadth cannot be negative.",
+     "check": "16 - 12 - 4 == 0 and 1 + 3 - 4 == 0 and 4*7 == 0.5*4*12 + 4",
+     "opts": [
+      [
+       "Breadth 1 m, length 4 m",
+       "ALG-QUAD-WPF-ROOTS"
+      ],
+      [
+       "Breadth 7 m, length 4 m",
+       "ALG-QUAD-WPF-SETUP"
+      ],
+      [
+       "Breadth 4 m, length 7 m",
+       null
+      ],
+      [
+       "Breadth 4 m, length 1 m",
+       "ALG-QUAD-WPF-SETUP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Moulika's marks in Mathematics and English add up to 30. Had she got 2 marks more in Mathematics and 3 marks less in English, the product of her marks would have been 210. If her Mathematics marks are x, which equation says this?",
+     "hint": "English marks are 30 - x. After the change: Mathematics x + 2, English 30 - x - 3.",
+     "check": "(12 + 2)*(27 - 12) == 210 and (13 + 2)*(27 - 13) == 210 and (12 + 2)*(33 - 12) != 210 and (12 + 2) + (27 - 12) != 210",
+     "opts": [
+      [
+       "(x + 2)(33 - x) = 210",
+       "ALG-QUAD-WPF-SETUP"
+      ],
+      [
+       "(x + 2)(x - 3) = 210",
+       "ALG-QUAD-WPF-SETUP"
+      ],
+      [
+       "(x + 2) + (27 - x) = 210",
+       "ALG-QUAD-WPF-RULE"
+      ],
+      [
+       "(x + 2)(27 - x) = 210",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Moulika's Mathematics and English marks add up to 30. With x her Mathematics marks, the equation (x + 2)(27 - x) = 210 becomes x² - 25x + 156 = 0. Its roots are 12 and 13. What are her marks?",
+     "hint": "Try each root: find the English marks 30 - x and check the product after the change.",
+     "check": "144 - 300 + 156 == 0 and 169 - 325 + 156 == 0 and (12 + 2)*(18 - 3) == 210 and (13 + 2)*(17 - 3) == 210 and 12 + 13 != 30",
+     "opts": [
+      [
+       "Mathematics 12 and English 13",
+       "ALG-QUAD-WPF-ROOTS"
+      ],
+      [
+       "Mathematics 12 and English 18, or Mathematics 13 and English 17",
+       null
+      ],
+      [
+       "Mathematics 12 and English 18; the root 13 does not fit",
+       "ALG-QUAD-WPF-ROOTS"
+      ],
+      [
+       "Mathematics 14 and English 15",
+       "ALG-QUAD-WPF-NOTASKED"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The diagonal of a rectangular field is 60 m more than the shorter side. The longer side is 30 m more than the shorter side. What are the two sides of the field?",
+     "hint": "Shorter side x: x² + (x + 30)² = (x + 60)². This becomes x² - 60x - 2700 = 0.",
+     "check": "90*90 + 120*120 == 150*150 and all(x*x + (x + 30)**2 - (x + 60)**2 == x*x - 60*x - 2700 for x in range(-6, 7)) and 8100 - 5400 - 2700 == 0 and 900 + 1800 - 2700 == 0 and 30*30 + 60*60 != 90*90",
+     "opts": [
+      [
+       "30 m and 60 m",
+       "ALG-QUAD-WPF-ROOTS"
+      ],
+      [
+       "90 m and 120 m",
+       null
+      ],
+      [
+       "90 m and 150 m",
+       "ALG-QUAD-WPF-NOTASKED"
+      ],
+      [
+       "60 m and 90 m",
+       "ALG-QUAD-WPF-SETUP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The sum of the areas of two squares is 468 m². The difference of their perimeters is 24 m. What are the sides of the two squares?",
+     "hint": "A difference of 24 m in the perimeters is a difference of 6 m in the sides. So y² + (y + 6)² = 468.",
+     "check": "18*18 + 12*12 == 468 and 4*18 - 4*12 == 24 and all(y*y + (y + 6)**2 - 468 == 2*(y*y + 6*y - 216) for y in range(-6, 7)) and 144 + 72 - 216 == 0 and 30*30 + 6*6 != 468 and 72*72 + 48*48 != 468",
+     "opts": [
+      [
+       "72 m and 48 m",
+       "ALG-QUAD-WPF-NOTASKED"
+      ],
+      [
+       "30 m and 6 m",
+       "ALG-QUAD-WPF-SETUP"
+      ],
+      [
+       "18 m and 12 m, or -12 m and -18 m",
+       "ALG-QUAD-WPF-ROOTS"
+      ],
+      [
+       "18 m and 12 m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The difference of the squares of two numbers is 180. The square of the smaller number is 8 times the larger number. Which answer gives every pair of numbers that fits?",
+     "hint": "Larger number x: x² - 8x = 180, so x = 18 or x = -10. Then the square of the smaller number is 8x. Can a square be -80?",
+     "check": "18*18 - 12*12 == 180 and 12*12 == 8*18 and (-12)*(-12) == 8*18 and 18*18 - 8*18 - 180 == 0 and 100 + 80 - 180 == 0 and 8*(-10) < 0 and 18*18 - 144*144 != 180",
+     "opts": [
+      [
+       "18 and 12, or 18 and -12",
+       null
+      ],
+      [
+       "18 and 12 only",
+       "ALG-QUAD-WPF-ROOTS"
+      ],
+      [
+       "18 and 12, or -10 and 80",
+       "ALG-QUAD-WPF-ROOTS"
+      ],
+      [
+       "18 and 144",
+       "ALG-QUAD-WPF-NOTASKED"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For the park of Example 10 a student says: 'x = -1 also satisfies x² - 3x - 4 = 0, so there is a second park, with breadth -1 m.' Judge.",
+     "hint": "Put x = -1 into x² - 3x - 4. Then ask what x stands for.",
+     "check": "(-1)**2 - 3*(-1) - 4 == 0 and 16 - 12 - 4 == 0 and 1 - 3 - 4 != 0",
+     "opts": [
+      [
+       "The student is right: the equation has two roots, so there are two parks",
+       "ALG-QUAD-WPF-ROOTS"
+      ],
+      [
+       "The student is wrong, because -1 does not satisfy the equation",
+       "ALG-QUAD-WPF-FORMULA"
+      ],
+      [
+       "-1 does satisfy the equation, but a breadth cannot be negative, so only x = 4 is used",
+       null
+      ],
+      [
+       "Nearly right: drop the minus sign, and the second park has breadth 1 m",
+       "ALG-QUAD-WPF-ROOTS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.4i",
+   "name": "Word problems: boats and trains",
+   "seq": 23,
+   "mistakes": [
+    {
+     "code": "ALG-QUAD-WPT-REL",
+     "short": "CON",
+     "text": "Gets the two speeds wrong: swaps upstream and downstream, takes 'faster' as slower, or leaves the stream out"
+    },
+    {
+     "code": "ALG-QUAD-WPT-TIMEORDER",
+     "short": "SE",
+     "text": "Puts the two times together wrongly: subtracts the longer time from the shorter, or adds them when the story gives their difference"
+    },
+    {
+     "code": "ALG-QUAD-WPT-TIMEDEF",
+     "short": "CON",
+     "text": "Does not use time = distance ÷ speed: multiplies, turns the fraction over, or compares the speeds in place of the times"
+    },
+    {
+     "code": "ALG-QUAD-WPT-CLEAR",
+     "short": "CE",
+     "text": "Slips when the fractions are cleared or when the equation that follows is solved"
+    },
+    {
+     "code": "ALG-QUAD-WPT-KEEPNEG",
+     "short": "CON",
+     "text": "Uses the negative root as a speed, with or without its minus sign"
+    },
+    {
+     "code": "ALG-QUAD-WPT-NOTASKED",
+     "short": "STEP",
+     "text": "Gives a quantity that was not asked: another speed, or a time"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 13: a motor boat has a speed of 18 km/h in still water. The speed of the stream is x km/h. What is the speed of the boat when it goes upstream (against the stream)?",
+     "hint": "Going against the stream, the stream takes speed away.",
+     "check": "18 - 6 == 12 and 18 + 6 == 24",
+     "opts": [
+      [
+       "(18 + x) km/h",
+       "ALG-QUAD-WPT-REL"
+      ],
+      [
+       "(x - 18) km/h",
+       "ALG-QUAD-WPT-REL"
+      ],
+      [
+       "18/x km/h",
+       "ALG-QUAD-WPT-TIMEDEF"
+      ],
+      [
+       "(18 - x) km/h",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In Example 13 the boat goes 24 km upstream at (18 - x) km/h. How many hours does this take?",
+     "hint": "Time = distance ÷ speed.",
+     "check": "24/(18 - 6) == 2 and 24/(18 + 6) == 1",
+     "opts": [
+      [
+       "24/(18 + x)",
+       "ALG-QUAD-WPT-REL"
+      ],
+      [
+       "24/(18 - x)",
+       null
+      ],
+      [
+       "24(18 - x)",
+       "ALG-QUAD-WPT-TIMEDEF"
+      ],
+      [
+       "(18 - x)/24",
+       "ALG-QUAD-WPT-TIMEDEF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In Example 13 the boat takes 1 hour more to go 24 km upstream than to come back downstream. With the speed of the stream x km/h, which equation says this?",
+     "hint": "The upstream time is the longer one. Longer time - shorter time = 1.",
+     "check": "24/(18 - 6) - 24/(18 + 6) == 1 and 24/(18 + 6) - 24/(18 - 6) == -1 and 24/(18 - 6) + 24/(18 + 6) != 1",
+     "opts": [
+      [
+       "24/(18 + x) - 24/(18 - x) = 1",
+       "ALG-QUAD-WPT-TIMEORDER"
+      ],
+      [
+       "24/(18 - x) + 24/(18 + x) = 1",
+       "ALG-QUAD-WPT-TIMEORDER"
+      ],
+      [
+       "24/(18 - x) - 24/(18 + x) = 1",
+       null
+      ],
+      [
+       "(18 + x) - (18 - x) = 1",
+       "ALG-QUAD-WPT-TIMEDEF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A train travels 360 km at a uniform speed of x km/h. How many hours does the journey take?",
+     "hint": "Time = distance ÷ speed.",
+     "check": "360/40 == 9 and 360/45 == 8",
+     "opts": [
+      [
+       "360/x",
+       null
+      ],
+      [
+       "360x",
+       "ALG-QUAD-WPT-TIMEDEF"
+      ],
+      [
+       "x/360",
+       "ALG-QUAD-WPT-TIMEDEF"
+      ],
+      [
+       "360/(x + 5)",
+       "ALG-QUAD-WPT-NOTASKED"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In Example 13 the equation for the speed x km/h of the stream has the roots 6 and -54. What is the speed of the stream?",
+     "hint": "A speed cannot be negative.",
+     "check": "36 + 48*6 - 324 == 0 and 54*54 - 48*54 - 324 == 0 and 24/(18 - 6) - 24/(18 + 6) == 1",
+     "opts": [
+      [
+       "54 km/h",
+       "ALG-QUAD-WPT-KEEPNEG"
+      ],
+      [
+       "6 km/h or 54 km/h",
+       "ALG-QUAD-WPT-KEEPNEG"
+      ],
+      [
+       "6 km/h",
+       null
+      ],
+      [
+       "12 km/h",
+       "ALG-QUAD-WPT-NOTASKED"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In Example 13, 24/(18 - x) - 24/(18 + x) = 1 is multiplied by (18 - x)(18 + x). What does it become in standard form?",
+     "hint": "24(18 + x) - 24(18 - x) = (18 - x)(18 + x), that is 48x = 324 - x².",
+     "check": "all(24*(18 + x) - 24*(18 - x) - (18 - x)*(18 + x) == x*x + 48*x - 324 for x in range(-6, 7))",
+     "opts": [
+      [
+       "x² + 48x - 324 = 0",
+       null
+      ],
+      [
+       "x² - 48x - 324 = 0",
+       "ALG-QUAD-WPT-CLEAR"
+      ],
+      [
+       "x² + 48x + 324 = 0",
+       "ALG-QUAD-WPT-CLEAR"
+      ],
+      [
+       "48x - 324 = 0",
+       "ALG-QUAD-WPT-CLEAR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A train travels 360 km at a uniform speed of x km/h. Had its speed been 5 km/h more, the journey would have taken 1 hour less. Which equation says this?",
+     "hint": "The faster journey takes less time. Time at x - time at (x + 5) = 1.",
+     "check": "360/40 - 360/45 == 1 and 360/45 - 360/40 == -1 and 360/40 - 360/35 != 1",
+     "opts": [
+      [
+       "360/(x + 5) - 360/x = 1",
+       "ALG-QUAD-WPT-TIMEORDER"
+      ],
+      [
+       "360/x - 360/(x + 5) = 1",
+       null
+      ],
+      [
+       "360/x - 360/(x - 5) = 1",
+       "ALG-QUAD-WPT-REL"
+      ],
+      [
+       "(x + 5) - x = 1",
+       "ALG-QUAD-WPT-TIMEDEF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "For a train whose usual speed is x km/h, 360/x - 360/(x + 5) = 1 becomes x² + 5x - 1800 = 0. What is the usual speed of the train?",
+     "hint": "b² - 4ac = 25 + 7200 = 7225 = 85². So x = (-5 ± 85)/2.",
+     "check": "25 + 4*1800 == 7225 and 85*85 == 7225 and (-5 + 85)/2 == 40 and (-5 - 85)/2 == -45 and 1600 + 200 - 1800 == 0 and all(360*(x + 5) - 360*x - x*(x + 5) == -(x*x + 5*x - 1800) for x in range(-6, 7))",
+     "opts": [
+      [
+       "45 km/h",
+       "ALG-QUAD-WPT-KEEPNEG"
+      ],
+      [
+       "80 km/h",
+       "ALG-QUAD-WPT-CLEAR"
+      ],
+      [
+       "35 km/h",
+       "ALG-QUAD-WPT-REL"
+      ],
+      [
+       "40 km/h",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "An express train takes 1 hour less than a passenger train to travel 132 km. The average speed of the express train is 11 km/h more than that of the passenger train. What are the two average speeds?",
+     "hint": "Passenger speed x: 132/x - 132/(x + 11) = 1, so x² + 11x - 1452 = 0. b² - 4ac = 5929 = 77².",
+     "check": "132/33 - 132/44 == 1 and 121 + 4*1452 == 5929 and 77*77 == 5929 and (-11 + 77)/2 == 33 and 33*33 + 11*33 - 1452 == 0 and 132/33 == 4 and 132/44 == 3",
+     "opts": [
+      [
+       "Passenger train 33 km/h, express train 44 km/h",
+       null
+      ],
+      [
+       "Passenger train 44 km/h, express train 33 km/h",
+       "ALG-QUAD-WPT-REL"
+      ],
+      [
+       "Passenger train 33 km/h, express train 22 km/h",
+       "ALG-QUAD-WPT-REL"
+      ],
+      [
+       "Passenger train 4 km/h, express train 3 km/h",
+       "ALG-QUAD-WPT-NOTASKED"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In Example 13 the boat's speed in still water is 18 km/h and the speed of the stream turns out to be 6 km/h. How long does the boat take for the whole trip: 24 km upstream and 24 km back?",
+     "hint": "Upstream speed 18 - 6, downstream speed 18 + 6. Find each time and add.",
+     "check": "24/(18 - 6) + 24/(18 + 6) == 3 and 24/(18 - 6) == 2 and 24/(18 - 6) - 24/(18 + 6) == 1 and isclose(48/18, 2 + 40/60)",
+     "opts": [
+      [
+       "2 hours 40 minutes",
+       "ALG-QUAD-WPT-REL"
+      ],
+      [
+       "1 hour",
+       "ALG-QUAD-WPT-NOTASKED"
+      ],
+      [
+       "3 hours",
+       null
+      ],
+      [
+       "2 hours",
+       "ALG-QUAD-WPT-NOTASKED"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For the express train and the passenger train (132 km; the express is 11 km/h faster and takes 1 hour less), a student lets x km/h be the speed of the passenger train and writes 132/(x + 11) - 132/x = 1. Judge.",
+     "hint": "Which train takes longer? The longer time must come first.",
+     "check": "132/33 - 132/44 == 1 and 132/44 - 132/33 == -1 and 132/33 + 132/44 != 1 and 132*33 - 132*44 != 1",
+     "opts": [
+      [
+       "Right: the equation fits the story",
+       "ALG-QUAD-WPT-TIMEORDER"
+      ],
+      [
+       "Wrong: the two times are added, so it is 132/x + 132/(x + 11) = 1",
+       "ALG-QUAD-WPT-TIMEORDER"
+      ],
+      [
+       "Wrong: time is speed times distance, so it is 132x - 132(x + 11) = 1",
+       "ALG-QUAD-WPT-TIMEDEF"
+      ],
+      [
+       "Wrong: the slower train takes longer, so it is 132/x - 132/(x + 11) = 1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A boat has a speed of 15 km/h in still water. It takes 1 hour more to go 20 km upstream than to come back downstream. What is the speed of the stream?",
+     "hint": "20/(15 - x) - 20/(15 + x) = 1 gives 40x = 225 - x², so x² + 40x - 225 = 0.",
+     "check": "20/(15 - 5) - 20/(15 + 5) == 1 and 25 + 200 - 225 == 0 and 45*45 - 40*45 - 225 == 0 and all(20*(15 + x) - 20*(15 - x) - (15 - x)*(15 + x) == x*x + 40*x - 225 for x in range(-6, 7)) and 40*5.625 == 225",
+     "opts": [
+      [
+       "45 km/h",
+       "ALG-QUAD-WPT-KEEPNEG"
+      ],
+      [
+       "5 km/h",
+       null
+      ],
+      [
+       "10 km/h",
+       "ALG-QUAD-WPT-NOTASKED"
+      ],
+      [
+       "5.625 km/h",
+       "ALG-QUAD-WPT-CLEAR"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.4j",
+   "name": "Word problems: ages, taps, a thrown object, diagonals of a polygon",
+   "seq": 24,
+   "mistakes": [
+    {
+     "code": "ALG-QUAD-WPM-RECIP",
+     "short": "CON",
+     "text": "Does not use reciprocals where the story needs them: adds the ages or the hours themselves, or turns the total over"
+    },
+    {
+     "code": "ALG-QUAD-WPM-SETUP",
+     "short": "CON",
+     "text": "Writes a quantity of the story wrongly: '3 years ago' as x + 3, the quicker tap as x + 5, the ground as S = 12, or the wrong formula for diagonals"
+    },
+    {
+     "code": "ALG-QUAD-WPM-CLEAR",
+     "short": "CE",
+     "text": "Slips in the working: forgets the half, opens a bracket wrongly, or gets the sign of b² - 4ac wrong"
+    },
+    {
+     "code": "ALG-QUAD-WPM-KEEPNEG",
+     "short": "CON",
+     "text": "Keeps a root that does not fit the story: a negative time or age, 0 sides, or a time that makes the other tap's time negative"
+    },
+    {
+     "code": "ALG-QUAD-WPM-NOTASKED",
+     "short": "STEP",
+     "text": "Gives a quantity that was not asked"
+    },
+    {
+     "code": "ALG-QUAD-WPM-INTEGER",
+     "short": "CON",
+     "text": "Accepts a number of sides that is not a whole number, or rounds it"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The sum of the reciprocals of Rehman's ages (in years) 3 years ago and 5 years from now is 1/3. If his present age is x years, which equation says this?",
+     "hint": "3 years ago he was x - 3. 5 years from now he will be x + 5. The reciprocal of a number n is 1/n.",
+     "check": "isclose(1/(7 - 3) + 1/(7 + 5), 1/3) and (7 - 3) + (7 + 5) != 1/3 and not isclose(1/(7 + 3) + 1/(7 - 5), 1/3) and not isclose(1/(7 - 3) + 1/(7 + 5), 3)",
+     "opts": [
+      [
+       "(x - 3) + (x + 5) = 1/3",
+       "ALG-QUAD-WPM-RECIP"
+      ],
+      [
+       "1/(x - 3) + 1/(x + 5) = 1/3",
+       null
+      ],
+      [
+       "1/(x + 3) + 1/(x - 5) = 1/3",
+       "ALG-QUAD-WPM-SETUP"
+      ],
+      [
+       "1/(x - 3) + 1/(x + 5) = 3",
+       "ALG-QUAD-WPM-RECIP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Rehman's equation 1/(x - 3) + 1/(x + 5) = 1/3 becomes x² - 4x - 21 = 0, where x is his present age in years. Its roots are 7 and -3. What is Rehman's present age?",
+     "hint": "An age cannot be negative.",
+     "check": "49 - 28 - 21 == 0 and 9 + 12 - 21 == 0 and isclose(1/4 + 1/12, 1/3) and all(3*((x + 5) + (x - 3)) - (x - 3)*(x + 5) == -(x*x - 4*x - 21) for x in range(-6, 7))",
+     "opts": [
+      [
+       "3 years",
+       "ALG-QUAD-WPM-KEEPNEG"
+      ],
+      [
+       "4 years",
+       "ALG-QUAD-WPM-NOTASKED"
+      ],
+      [
+       "7 years",
+       null
+      ],
+      [
+       "12 years",
+       "ALG-QUAD-WPM-NOTASKED"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "An object is thrown upwards from the top of a building 12 m high. Its distance from the ground after t seconds is S = 12 + 17t - 5t² metres. Which condition holds at the moment it touches the ground?",
+     "hint": "S is the distance from the ground. What is that distance when the object is on the ground?",
+     "check": "12 + 17*4 - 5*16 == 0 and 12 + 17*0 - 5*0 == 12",
+     "opts": [
+      [
+       "S = 0",
+       null
+      ],
+      [
+       "S = 12",
+       "ALG-QUAD-WPM-SETUP"
+      ],
+      [
+       "S = 17",
+       "ALG-QUAD-WPM-SETUP"
+      ],
+      [
+       "t = 0",
+       "ALG-QUAD-WPM-SETUP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For the object with S = 12 + 17t - 5t², putting S = 0 gives 5t² - 17t - 12 = 0, with the roots 4 and -3/5. After how many seconds does the object touch the ground?",
+     "hint": "Time after the throw cannot be negative.",
+     "check": "5*16 - 68 - 12 == 0 and isclose(5*(-3/5)**2 - 17*(-3/5) - 12, 0, abs_tol=1e-9) and 289 + 240 == 529 and 23*23 == 529 and isclose(17*3.4 - 5*3.4**2, 0, abs_tol=1e-9)",
+     "opts": [
+      [
+       "3/5 second",
+       "ALG-QUAD-WPM-KEEPNEG"
+      ],
+      [
+       "4 seconds or 3/5 second",
+       "ALG-QUAD-WPM-KEEPNEG"
+      ],
+      [
+       "3.4 seconds",
+       "ALG-QUAD-WPM-SETUP"
+      ],
+      [
+       "4 seconds",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A polygon with n sides has n(n - 3)/2 diagonals. How many diagonals does a polygon with 6 sides have?",
+     "hint": "Put n = 6: 6 × 3 ÷ 2.",
+     "check": "6*(6 - 3)/2 == 9 and 6*(6 - 3) == 18 and 6*(6 - 1)/2 == 15",
+     "opts": [
+      [
+       "18",
+       "ALG-QUAD-WPM-CLEAR"
+      ],
+      [
+       "15",
+       "ALG-QUAD-WPM-SETUP"
+      ],
+      [
+       "3",
+       "ALG-QUAD-WPM-NOTASKED"
+      ],
+      [
+       "9",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A polygon with n sides has n(n - 3)/2 diagonals. How many sides does a polygon with 65 diagonals have?",
+     "hint": "n(n - 3) = 130, so n² - 3n - 130 = 0. The roots are 13 and -10.",
+     "check": "13*(13 - 3)/2 == 65 and 169 - 39 - 130 == 0 and 100 + 30 - 130 == 0 and 10*(10 - 3)/2 != 65",
+     "opts": [
+      [
+       "13",
+       null
+      ],
+      [
+       "10",
+       "ALG-QUAD-WPM-KEEPNEG"
+      ],
+      [
+       "13 or 10",
+       "ALG-QUAD-WPM-KEEPNEG"
+      ],
+      [
+       "130",
+       "ALG-QUAD-WPM-NOTASKED"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A polygon with n sides has n(n - 3)/2 diagonals. Is there a polygon with exactly 50 diagonals?",
+     "hint": "n(n - 3) = 100 gives n² - 3n - 100 = 0, and b² - 4ac = 409. Is 409 a perfect square? n must be a whole number.",
+     "check": "9 + 400 == 409 and 20*20 < 409 < 21*21 and 11*(11 - 3)/2 == 44 and 12*(12 - 3)/2 == 54 and all(n*(n - 3) != 100 for n in range(0, 60))",
+     "opts": [
+      [
+       "Yes: it has about 11.6 sides",
+       "ALG-QUAD-WPM-INTEGER"
+      ],
+      [
+       "Yes: round up, and it has 12 sides",
+       "ALG-QUAD-WPM-INTEGER"
+      ],
+      [
+       "No: n² - 3n - 100 = 0 has no whole-number root",
+       null
+      ],
+      [
+       "No: b² - 4ac is negative for n² - 3n - 100 = 0",
+       "ALG-QUAD-WPM-CLEAR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Two taps together fill a tank in 6 hours. Alone, the larger tap takes 5 hours less than the smaller tap. If the smaller tap alone takes x hours, which equation says this?",
+     "hint": "In 1 hour the smaller tap fills 1/x of the tank and the larger fills 1/(x - 5). Together they fill 1/6 in 1 hour.",
+     "check": "isclose(1/15 + 1/10, 1/6) and 15 + 10 != 6 and not isclose(1/15 + 1/20, 1/6) and not isclose(1/15 + 1/10, 6)",
+     "opts": [
+      [
+       "x + (x - 5) = 6",
+       "ALG-QUAD-WPM-RECIP"
+      ],
+      [
+       "1/x + 1/(x - 5) = 1/6",
+       null
+      ],
+      [
+       "1/x + 1/(x + 5) = 1/6",
+       "ALG-QUAD-WPM-SETUP"
+      ],
+      [
+       "1/x + 1/(x - 5) = 6",
+       "ALG-QUAD-WPM-RECIP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "For the two taps, 1/x + 1/(x - 5) = 1/6 becomes x² - 17x + 30 = 0, where the smaller tap alone takes x hours and the larger takes 5 hours less. How long does each tap take alone?",
+     "hint": "The roots are 15 and 2. With x = 2 the larger tap would take 2 - 5 hours.",
+     "check": "225 - 255 + 30 == 0 and 4 - 34 + 30 == 0 and isclose(1/15 + 1/10, 1/6) and 2 - 5 < 0 and all(6*((x - 5) + x) - x*(x - 5) == -(x*x - 17*x + 30) for x in range(-6, 7))",
+     "opts": [
+      [
+       "Smaller tap 2 hours, larger tap 3 hours",
+       "ALG-QUAD-WPM-KEEPNEG"
+      ],
+      [
+       "Smaller tap 10 hours, larger tap 15 hours",
+       "ALG-QUAD-WPM-SETUP"
+      ],
+      [
+       "Smaller tap 15 hours, larger tap 10 hours",
+       null
+      ],
+      [
+       "Smaller tap 15 hours, larger tap 20 hours",
+       "ALG-QUAD-WPM-SETUP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "An object is thrown upwards from the top of a building 12 m high, and S = 12 + 17t - 5t² is its distance from the ground in metres after t seconds. On its way down it is again at the height of the top of the building (12 m from the ground). How long after that moment does it touch the ground?",
+     "hint": "It is level with the top again when S = 12, that is 17t - 5t² = 0. It touches the ground when S = 0, at t = 4.",
+     "check": "isclose(12 + 17*3.4 - 5*3.4**2, 12) and 12 + 17*4 - 5*16 == 0 and isclose(4 - 3.4, 0.6) and isclose(4 + 3.4, 7.4)",
+     "opts": [
+      [
+       "3.4 seconds",
+       "ALG-QUAD-WPM-NOTASKED"
+      ],
+      [
+       "4 seconds",
+       "ALG-QUAD-WPM-NOTASKED"
+      ],
+      [
+       "7.4 seconds",
+       "ALG-QUAD-WPM-CLEAR"
+      ],
+      [
+       "0.6 second",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Two taps: the smaller alone takes x hours, the larger takes 5 hours less, and x² - 17x + 30 = 0 has the roots 15 and 2. A student says: 'Both roots are positive, so the smaller tap takes 15 hours or 2 hours.' Judge.",
+     "hint": "For each root, work out the time of the larger tap, x - 5.",
+     "check": "225 - 255 + 30 == 0 and 4 - 34 + 30 == 0 and 2 - 5 < 0 and 15 - 5 == 10 and isclose(1/15 + 1/10, 1/6) and 15 > 6 and 10 > 6",
+     "opts": [
+      [
+       "Right: both roots are positive, so both fit",
+       "ALG-QUAD-WPM-KEEPNEG"
+      ],
+      [
+       "Wrong: with x = 2 the larger tap would take -3 hours, so only x = 15 fits",
+       null
+      ],
+      [
+       "Wrong: 2 does not satisfy x² - 17x + 30 = 0",
+       "ALG-QUAD-WPM-CLEAR"
+      ],
+      [
+       "Wrong: neither fits, because one tap alone cannot take longer than the two together",
+       "ALG-QUAD-WPM-RECIP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A polygon with n sides has n(n - 3)/2 diagonals. A certain polygon has 4 times as many diagonals as sides. How many sides does it have?",
+     "hint": "n(n - 3)/2 = 4n gives n² - 3n = 8n, so n² - 11n = 0.",
+     "check": "11*(11 - 3)/2 == 4*11 and 7*(7 - 3)/2 != 4*7 and 8*(8 - 3)/2 != 4*8 and all((n*(n - 3) == 8*n) == (n == 0 or n == 11) for n in range(0, 60))",
+     "opts": [
+      [
+       "11",
+       null
+      ],
+      [
+       "7",
+       "ALG-QUAD-WPM-CLEAR"
+      ],
+      [
+       "8",
+       "ALG-QUAD-WPM-NOTASKED"
+      ],
+      [
+       "0 or 11",
+       "ALG-QUAD-WPM-KEEPNEG"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
