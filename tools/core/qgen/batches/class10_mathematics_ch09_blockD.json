@@ -1,0 +1,1367 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 9,
+ "chapter_name": "Tangents and Secants to a Circle",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 9.4 and the washbasin picture (p. 241), the table of area formulas (p. 242), 9.4.1 with the Try This and Do This items (pp. 242-243), Examples 1, 2 and 3 (pp. 243-246), Exercise 9.3 items 1 to 8 (pp. 246-247). The online copy prints no answers for the Do This items or Exercise 9.3 (the answers used are worked out here); Exercise 9.3 items 4 to 8 have figures, so they are asked in words. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "D - segments and sectors: their areas, and areas of figures made of them",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "9.4a",
+   "name": "Secant, chord and segment: minor segment, major segment, semicircle; splitting a picture into known shapes; the area formulas (pp. 241-242)",
+   "seq": 12,
+   "mistakes": [
+    {
+     "code": "GEO-SEG-TERM-CHORD",
+     "short": "CON",
+     "text": "Mixes up the secant (the whole line), the chord (the segment AB inside the circle) and the arc, or calls a chord a region"
+    },
+    {
+     "code": "GEO-SEG-TERM-MINMAJ",
+     "short": "CON",
+     "text": "Swaps the minor and the major segment, or forgets that a diameter gives two equal semicircles"
+    },
+    {
+     "code": "GEO-SEG-TERM-SECTOR",
+     "short": "CON",
+     "text": "Confuses a segment (bounded by an arc and a chord) with a sector (bounded by an arc and two radii)"
+    },
+    {
+     "code": "GEO-SEG-FORM-HALF",
+     "short": "STEP",
+     "text": "Uses the wrong formula from the table: drops the 1/2 of the triangle, or squares one side where length x breadth is needed"
+    },
+    {
+     "code": "GEO-SEG-FORM-RADDIA",
+     "short": "CE",
+     "text": "Puts the diameter in place of the radius in pi r squared, or forgets that a semicircle is half of the circle"
+    },
+    {
+     "code": "GEO-SEG-FORM-UNIT",
+     "short": "UNIT",
+     "text": "Gives an area in cm or m instead of square units"
+    },
+    {
+     "code": "GEO-SEG-FORM-PERIM",
+     "short": "CON",
+     "text": "Mixes up perimeter and area: adds the sides where the area formula multiplies them"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "A line meets a circle at two distinct points A and B. What is the line called, and what is the segment AB?",
+     "hint": "Section 9.4, p. 241.",
+     "opts": [
+      [
+       "The line is a secant; AB is a chord.",
+       null
+      ],
+      [
+       "The line is a tangent; AB is a chord.",
+       "GEO-SEG-TERM-CHORD"
+      ],
+      [
+       "The line is a chord; AB is a secant.",
+       "GEO-SEG-TERM-CHORD"
+      ],
+      [
+       "The line is a secant; AB is a sector.",
+       "GEO-SEG-TERM-SECTOR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "A chord divides the region inside a circle into two parts. What is the smaller part called?",
+     "hint": "Fold a paper circle along a chord, as in 9.4.1.",
+     "opts": [
+      [
+       "The major segment",
+       "GEO-SEG-TERM-MINMAJ"
+      ],
+      [
+       "The minor sector",
+       "GEO-SEG-TERM-SECTOR"
+      ],
+      [
+       "The minor segment",
+       null
+      ],
+      [
+       "The major sector",
+       "GEO-SEG-TERM-SECTOR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which sentence tells a segment of a circle apart from a sector?",
+     "hint": "Look at what bounds each region besides the arc.",
+     "opts": [
+      [
+       "A segment is bounded by an arc and two radii; a sector is bounded by an arc and a chord.",
+       "GEO-SEG-TERM-SECTOR"
+      ],
+      [
+       "A segment is bounded by an arc and a chord; a sector is bounded by an arc and two radii.",
+       null
+      ],
+      [
+       "A segment is bounded by two radii and a chord; a sector is bounded by a chord and an arc.",
+       "GEO-SEG-TERM-SECTOR"
+      ],
+      [
+       "A segment is the smaller part cut off by a chord and a sector is the larger part cut off by the same chord.",
+       "GEO-SEG-TERM-MINMAJ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the area of a semicircle of diameter 14 cm. (Use pi = 22/7.)",
+     "hint": "The radius is half the diameter; a semicircle is half of pi r squared.",
+     "check": "isclose(0.5*22/7*7**2, 77) and isclose(0.5*22/7*14**2, 308) and isclose(22/7*7**2, 154)",
+     "opts": [
+      [
+       "308 cm²",
+       "GEO-SEG-FORM-RADDIA"
+      ],
+      [
+       "154 cm²",
+       "GEO-SEG-FORM-RADDIA"
+      ],
+      [
+       "77 cm",
+       "GEO-SEG-FORM-UNIT"
+      ],
+      [
+       "77 cm²",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the area of a triangle with base 10 cm and height 6 cm.",
+     "hint": "Area of a triangle = 1/2 x base x height.",
+     "check": "0.5*10*6 == 30 and 10*6 == 60 and 10**2 == 100",
+     "opts": [
+      [
+       "60 cm²",
+       "GEO-SEG-FORM-HALF"
+      ],
+      [
+       "100 cm²",
+       "GEO-SEG-FORM-HALF"
+      ],
+      [
+       "30 cm²",
+       null
+      ],
+      [
+       "30 cm",
+       "GEO-SEG-FORM-UNIT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A picture is a rectangle 14 cm long and 10 cm broad, with a semicircle stuck outside on one 14 cm side (that side is its diameter). Find the area of the whole picture. (Use pi = 22/7.)",
+     "hint": "Split it into a rectangle and a semicircle of radius 7 cm, then add.",
+     "check": "isclose(14*10 + 0.5*22/7*7**2, 217) and isclose(14*10 + 22/7*7**2, 294) and isclose(14*10 + 0.5*22/7*14**2, 448)",
+     "opts": [
+      [
+       "294 cm²",
+       "GEO-SEG-FORM-RADDIA"
+      ],
+      [
+       "217 cm²",
+       null
+      ],
+      [
+       "448 cm²",
+       "GEO-SEG-FORM-RADDIA"
+      ],
+      [
+       "217 cm",
+       "GEO-SEG-FORM-UNIT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "A picture of a washbasin is made of a rectangle and, on top of it, the piece of a circle cut off by a straight line (the top side of the rectangle). What is that piece called?",
+     "hint": "The piece is bounded by part of the circle and one straight line, with no radii.",
+     "opts": [
+      [
+       "A sector of a circle: the region between an arc and two radii",
+       "GEO-SEG-TERM-SECTOR"
+      ],
+      [
+       "A chord of a circle",
+       "GEO-SEG-TERM-CHORD"
+      ],
+      [
+       "Always a semicircle, because every segment is half of a circle",
+       "GEO-SEG-TERM-MINMAJ"
+      ],
+      [
+       "A segment of a circle: the region between an arc and a chord",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A chord of a circle of radius 5 cm is 3 cm from the centre. Which statement about the two segments it makes is true?",
+     "hint": "The centre is not on the chord. Which side of the chord is larger?",
+     "check": "0 < 3 < 5",
+     "opts": [
+      [
+       "The centre lies inside the major segment.",
+       null
+      ],
+      [
+       "The centre lies inside the minor segment.",
+       "GEO-SEG-TERM-MINMAJ"
+      ],
+      [
+       "The centre lies on the chord, because every chord passes through the centre.",
+       "GEO-SEG-TERM-CHORD"
+      ],
+      [
+       "The part with the centre is a sector, not a segment.",
+       "GEO-SEG-TERM-SECTOR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A picture is a square of side 7 cm with a triangle on top whose base is the top side of the square and whose height is 4 cm. Find the area of the picture.",
+     "hint": "Area of the square + area of the triangle.",
+     "check": "7**2 + 0.5*7*4 == 63 and 7**2 + 7*4 == 77 and 4*7 + 0.5*7*4 == 42",
+     "opts": [
+      [
+       "77 cm²",
+       "GEO-SEG-FORM-HALF"
+      ],
+      [
+       "42 cm²",
+       "GEO-SEG-FORM-PERIM"
+      ],
+      [
+       "63 cm²",
+       null
+      ],
+      [
+       "63 cm",
+       "GEO-SEG-FORM-UNIT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A window is a rectangle 2 m wide and 3 m tall, with a semicircle on its top side (the 2 m width is the diameter). Find the area of the glass. (Use pi = 3.14.)",
+     "hint": "Find the radius first. Then rectangle + half of pi r squared.",
+     "check": "isclose(2*3 + 0.5*3.14*1**2, 7.57) and isclose(2*3 + 3.14*1**2, 9.14) and isclose(2*3 + 0.5*3.14*2**2, 12.28) and isclose(2*(2+3) + 0.5*3.14*1**2, 11.57)",
+     "opts": [
+      [
+       "9.14 m²",
+       "GEO-SEG-FORM-RADDIA"
+      ],
+      [
+       "12.28 m²",
+       "GEO-SEG-FORM-RADDIA"
+      ],
+      [
+       "11.57 m²",
+       "GEO-SEG-FORM-PERIM"
+      ],
+      [
+       "7.57 m²",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A picture is a rectangle 10 cm long with a semicircle on one 10 cm side (that side is the diameter). The whole picture has area 89.25 cm². Find the breadth of the rectangle. (Use pi = 3.14.)",
+     "hint": "Work backwards: take the semicircle away from 89.25 first, then divide by the length.",
+     "check": "isclose(0.5*3.14*5**2, 39.25) and isclose((89.25 - 39.25)/10, 5) and isclose((89.25 - 3.14*25)/10, 1.075) and isclose(sqrt(89.25 - 39.25), 7.07, abs_tol=0.01)",
+     "opts": [
+      [
+       "5 cm",
+       null
+      ],
+      [
+       "1.075 cm",
+       "GEO-SEG-FORM-RADDIA"
+      ],
+      [
+       "About 7.07 cm",
+       "GEO-SEG-FORM-HALF"
+      ],
+      [
+       "5 cm²",
+       "GEO-SEG-FORM-UNIT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi says: 'A chord always cuts a circle into a minor segment that is less than half the circle and a major segment that is more than half.' Is he right?",
+     "hint": "Think of the longest chord of all.",
+     "check": "360/2 == 180",
+     "opts": [
+      [
+       "Yes, for every chord: the two parts can never be equal, because a chord never passes through the centre.",
+       "GEO-SEG-TERM-MINMAJ"
+      ],
+      [
+       "Not always: when the chord is a diameter the two parts are equal semicircles; for every other chord he is right.",
+       null
+      ],
+      [
+       "No: the minor segment is the part that holds the centre, so it is always more than half and the major segment less.",
+       "GEO-SEG-TERM-MINMAJ"
+      ],
+      [
+       "No: a chord cuts a circle into two sectors, not two segments, so the rule about halves does not apply.",
+       "GEO-SEG-TERM-SECTOR"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "9.4.1a",
+   "name": "Area of a sector, (x/360) x pi r squared (p. 243; Do This items 1 and 2)",
+   "seq": 13,
+   "mistakes": [
+    {
+     "code": "GEO-SEC-AREA-FULL",
+     "short": "STEP",
+     "text": "Leaves out the fraction x/360 and gives the area of the whole circle"
+    },
+    {
+     "code": "GEO-SEC-AREA-180",
+     "short": "CON",
+     "text": "Takes the fraction of the circle as x/180 instead of x/360"
+    },
+    {
+     "code": "GEO-SEC-AREA-DIAM",
+     "short": "CE",
+     "text": "Uses the diameter in place of the radius, or halves a radius that is already given"
+    },
+    {
+     "code": "GEO-SEC-AREA-CIRC",
+     "short": "CON",
+     "text": "Uses 2 pi r (the circumference) in place of pi r squared, so finds the length of the arc instead of the area"
+    },
+    {
+     "code": "GEO-SEC-CLOCK-ANG",
+     "short": "CON",
+     "text": "Gets the angle turned by the minute hand wrong: takes 1° or 3° a minute instead of 6° a minute"
+    },
+    {
+     "code": "GEO-SEC-BACK-INV",
+     "short": "STEP",
+     "text": "Working backwards, turns the fraction upside down or forgets to take the square root of r squared"
+    },
+    {
+     "code": "GEO-SEC-AREA-RSQ",
+     "short": "CON",
+     "text": "Compares sectors by the angle alone, or thinks doubling the radius only doubles the area (it makes it four times)"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the area of a sector of angle x° in a circle of radius r?",
+     "hint": "The sector is x/360 of the whole circle.",
+     "opts": [
+      [
+       "(x/180) x pi r²",
+       "GEO-SEC-AREA-180"
+      ],
+      [
+       "(x/360) x 2 pi r",
+       "GEO-SEC-AREA-CIRC"
+      ],
+      [
+       "pi r²",
+       "GEO-SEC-AREA-FULL"
+      ],
+      [
+       "(x/360) x pi r²",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Do This item 1 (i): find the area of a sector of angle 60° in a circle of radius 7 cm. (Use pi = 22/7.)",
+     "hint": "60/360 = 1/6 of the circle; the circle has area 154 cm².",
+     "check": "isclose(60/360*22/7*49, 25.67, abs_tol=0.01) and isclose(60/180*22/7*49, 51.33, abs_tol=0.01) and isclose(60/360*2*22/7*7, 7.33, abs_tol=0.01)",
+     "opts": [
+      [
+       "51.33 cm²",
+       "GEO-SEC-AREA-180"
+      ],
+      [
+       "25.67 cm²",
+       null
+      ],
+      [
+       "154 cm²",
+       "GEO-SEC-AREA-FULL"
+      ],
+      [
+       "7.33 cm²",
+       "GEO-SEC-AREA-CIRC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Do This item 1 (iv): find the area of a sector of angle 90° in a circle of radius 7 cm. (Use pi = 22/7.)",
+     "hint": "90° is a quarter of a full turn.",
+     "check": "isclose(90/360*22/7*49, 38.5) and isclose(90/180*22/7*49, 77) and isclose(90/360*22/7*14**2, 154) and isclose(90/360*2*22/7*7, 11)",
+     "opts": [
+      [
+       "38.5 cm²",
+       null
+      ],
+      [
+       "77 cm²",
+       "GEO-SEC-AREA-180"
+      ],
+      [
+       "154 cm²",
+       "GEO-SEC-AREA-DIAM"
+      ],
+      [
+       "11 cm²",
+       "GEO-SEC-AREA-CIRC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Do This item 1 (v): find the area of a sector of angle 120° in a circle of radius 7 cm. (Use pi = 22/7.)",
+     "hint": "120/360 = 1/3.",
+     "check": "isclose(120/360*22/7*49, 51.33, abs_tol=0.01) and isclose(120/180*22/7*49, 102.67, abs_tol=0.01) and isclose(120/360*22/7*196, 205.33, abs_tol=0.01) and isclose(120/360*2*22/7*7, 14.67, abs_tol=0.01)",
+     "opts": [
+      [
+       "102.67 cm²",
+       "GEO-SEC-AREA-180"
+      ],
+      [
+       "205.33 cm²",
+       "GEO-SEC-AREA-DIAM"
+      ],
+      [
+       "51.33 cm²",
+       null
+      ],
+      [
+       "14.67 cm²",
+       "GEO-SEC-AREA-CIRC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A sector has an angle of 90° at the centre. What part of the circle's area is the area of the sector?",
+     "hint": "A full turn is 360°.",
+     "opts": [
+      [
+       "One half of the circle's area",
+       "GEO-SEC-AREA-180"
+      ],
+      [
+       "One quarter of the circle's area",
+       null
+      ],
+      [
+       "All of the circle's area, because the radius is the same",
+       "GEO-SEC-AREA-FULL"
+      ],
+      [
+       "One quarter of 2 pi r, the circumference",
+       "GEO-SEC-AREA-CIRC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Do This item 2: the minute hand of a clock is 14 cm long. Find the area it sweeps in 10 minutes. (Use pi = 22/7.)",
+     "hint": "In 60 minutes the minute hand turns 360°, so 6° a minute.",
+     "check": "10*6 == 60 and isclose(60/360*22/7*196, 102.67, abs_tol=0.01) and isclose(30/360*22/7*196, 51.33, abs_tol=0.01) and isclose(10/360*22/7*196, 17.11, abs_tol=0.01) and isclose(22/7*196, 616)",
+     "opts": [
+      [
+       "51.33 cm²",
+       "GEO-SEC-CLOCK-ANG"
+      ],
+      [
+       "17.11 cm²",
+       "GEO-SEC-CLOCK-ANG"
+      ],
+      [
+       "102.67 cm²",
+       null
+      ],
+      [
+       "616 cm²",
+       "GEO-SEC-AREA-FULL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Do This item 1 (iii): find the area of a sector of angle 72° in a circle of radius 7 cm. (Use pi = 22/7.)",
+     "hint": "72/360 = 1/5.",
+     "check": "isclose(72/360*22/7*49, 30.8) and isclose(72/180*22/7*49, 61.6) and isclose(72/360*2*22/7*7, 8.8) and isclose(72/360*22/7*196, 123.2)",
+     "opts": [
+      [
+       "30.8 cm²",
+       null
+      ],
+      [
+       "61.6 cm²",
+       "GEO-SEC-AREA-180"
+      ],
+      [
+       "8.8 cm²",
+       "GEO-SEC-AREA-CIRC"
+      ],
+      [
+       "123.2 cm²",
+       "GEO-SEC-AREA-DIAM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A sector of a circle of radius 14 cm has area 154 cm². Find the angle of the sector. (Use pi = 22/7.)",
+     "hint": "Work backwards: x/360 = sector area / circle area.",
+     "check": "isclose(22/7*196, 616) and isclose(360*154/616, 90) and isclose(180*154/616, 45) and isclose(360*616/154, 1440) and isclose(360*154/(22/7*49), 360)",
+     "opts": [
+      [
+       "45°",
+       "GEO-SEC-AREA-180"
+      ],
+      [
+       "1440°",
+       "GEO-SEC-BACK-INV"
+      ],
+      [
+       "360°",
+       "GEO-SEC-AREA-DIAM"
+      ],
+      [
+       "90°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Do This item 1 (ii): find the area of a sector of angle 30° in a circle of radius 7 cm. (Use pi = 22/7.)",
+     "hint": "30/360 = 1/12.",
+     "check": "isclose(30/360*22/7*49, 12.83, abs_tol=0.01) and isclose(30/180*22/7*49, 25.67, abs_tol=0.01) and isclose(30/360*2*22/7*7, 3.67, abs_tol=0.01) and isclose(30/360*22/7*196, 51.33, abs_tol=0.01)",
+     "opts": [
+      [
+       "25.67 cm²",
+       "GEO-SEC-AREA-180"
+      ],
+      [
+       "12.83 cm²",
+       null
+      ],
+      [
+       "3.67 cm²",
+       "GEO-SEC-AREA-CIRC"
+      ],
+      [
+       "51.33 cm²",
+       "GEO-SEC-AREA-DIAM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The minute hand of a clock is 14 cm long. Find the area it sweeps from 9:05 to 9:30. (Use pi = 22/7.)",
+     "hint": "First find how many minutes pass, then the angle at 6° a minute.",
+     "check": "30 - 5 == 25 and 25*6 == 150 and isclose(150/360*22/7*196, 256.67, abs_tol=0.01) and isclose(25/360*22/7*196, 42.78, abs_tol=0.01) and isclose(150/180*22/7*196, 513.33, abs_tol=0.01) and isclose(150/360*2*22/7*14, 36.67, abs_tol=0.01)",
+     "opts": [
+      [
+       "256.67 cm²",
+       null
+      ],
+      [
+       "42.78 cm²",
+       "GEO-SEC-CLOCK-ANG"
+      ],
+      [
+       "513.33 cm²",
+       "GEO-SEC-AREA-180"
+      ],
+      [
+       "36.67 cm²",
+       "GEO-SEC-AREA-CIRC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A sector of angle 90° has area 38.5 cm². Find the radius of the circle. (Use pi = 22/7.)",
+     "hint": "Work backwards: the whole circle is 4 x 38.5. Then find r² and its square root.",
+     "check": "isclose(4*38.5/(22/7), 49) and isclose(sqrt(49), 7) and isclose(sqrt(2*38.5/(22/7)), 4.95, abs_tol=0.01)",
+     "opts": [
+      [
+       "49 cm",
+       "GEO-SEC-BACK-INV"
+      ],
+      [
+       "14 cm",
+       "GEO-SEC-AREA-DIAM"
+      ],
+      [
+       "About 4.95 cm",
+       "GEO-SEC-AREA-180"
+      ],
+      [
+       "7 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Sector P has angle 40° in a circle of radius 21 cm. Sector Q has angle 80° in a circle of radius 10.5 cm. Lata says Q is larger because its angle is twice as big. Which judgement is right? (Use pi = 22/7.)",
+     "hint": "Work out both areas; the radius is squared.",
+     "check": "isclose(40/360*22/7*441, 154) and isclose(80/360*22/7*10.5**2, 77) and isclose(40/180*22/7*441, 308) and isclose(80/180*22/7*10.5**2, 154)",
+     "opts": [
+      [
+       "They are equal: the angle is doubled and the radius is halved, so the two changes cancel.",
+       "GEO-SEC-AREA-RSQ"
+      ],
+      [
+       "Lata is right: the angle decides the area, so Q is twice P.",
+       "GEO-SEC-AREA-RSQ"
+      ],
+      [
+       "P is larger: P is 154 cm² and Q is 77 cm², because doubling the radius makes the area four times as big.",
+       null
+      ],
+      [
+       "P is larger: P is 308 cm² and Q is 154 cm², so P is twice Q.",
+       "GEO-SEC-AREA-180"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "9.4.1b",
+   "name": "Area of a segment = area of the sector - area of the triangle; the major segment (pp. 243-245; Example 1; Exercise 9.3 items 1 and 2)",
+   "seq": 14,
+   "mistakes": [
+    {
+     "code": "GEO-SGA-TRI-ADD",
+     "short": "CON",
+     "text": "Adds the triangle to the sector (or takes the sector from the triangle) instead of sector minus triangle"
+    },
+    {
+     "code": "GEO-SGA-TRI-NONE",
+     "short": "STEP",
+     "text": "Stops at the sector and forgets to take away the triangle"
+    },
+    {
+     "code": "GEO-SGA-TRI-AREA",
+     "short": "CE",
+     "text": "Finds the triangle OAB wrongly: uses 1/2 r squared, which holds only for a right angle at the centre, when the angle is 60° or 120°"
+    },
+    {
+     "code": "GEO-SGA-TRI-HEIGHT",
+     "short": "CON",
+     "text": "Gets the height OM or the base AB of the triangle wrong: takes OM = r, or AB = AM (forgets to double), or AB = r"
+    },
+    {
+     "code": "GEO-SGA-SEC-FRAC",
+     "short": "CE",
+     "text": "Uses x/180 instead of x/360 for the sector"
+    },
+    {
+     "code": "GEO-SGA-MAJOR",
+     "short": "STEP",
+     "text": "For the major segment, takes the minor sector or the triangle from the circle instead of the minor segment, or gives the minor segment"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Chord AB cuts off the minor segment APB of a circle with centre O. How does the book find the area of the segment APB?",
+     "hint": "9.4.1, p. 243: the sector OAPB is made of the triangle OAB and the segment APB.",
+     "opts": [
+      [
+       "Area of sector OAPB + area of triangle OAB",
+       "GEO-SGA-TRI-ADD"
+      ],
+      [
+       "Area of sector OAPB - area of triangle OAB",
+       null
+      ],
+      [
+       "Area of triangle OAB - area of sector OAPB",
+       "GEO-SGA-TRI-ADD"
+      ],
+      [
+       "Area of the circle - area of sector OAPB",
+       "GEO-SGA-MAJOR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Try This (p. 243): you know the area of the minor segment of a circle. How do you find the area of the major segment?",
+     "hint": "The two segments together fill the circle.",
+     "opts": [
+      [
+       "Area of the circle - area of the minor sector",
+       "GEO-SGA-MAJOR"
+      ],
+      [
+       "Area of the minor segment + area of the triangle OAB",
+       "GEO-SGA-TRI-ADD"
+      ],
+      [
+       "Area of the circle - area of the triangle OAB",
+       "GEO-SGA-MAJOR"
+      ],
+      [
+       "Area of the circle - area of the minor segment",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 9.3 item 1 (i): a chord of a circle of radius 10 cm subtends a right angle at the centre. Find the area of the minor segment. (Use pi = 3.14.)",
+     "hint": "Sector = 90/360 x 3.14 x 100; the triangle has a right angle at O.",
+     "check": "isclose(90/360*3.14*100, 78.5) and isclose(78.5 - 0.5*10*10, 28.5) and isclose(78.5 + 50, 128.5) and isclose(90/180*3.14*100 - 50, 107)",
+     "opts": [
+      [
+       "28.5 cm²",
+       null
+      ],
+      [
+       "128.5 cm²",
+       "GEO-SGA-TRI-ADD"
+      ],
+      [
+       "78.5 cm²",
+       "GEO-SGA-TRI-NONE"
+      ],
+      [
+       "107 cm²",
+       "GEO-SGA-SEC-FRAC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 9.3 item 1 (ii): for the same circle (radius 10 cm, the chord subtends a right angle at the centre), find the area of the major segment. (Use pi = 3.14.)",
+     "hint": "First the minor segment (sector - triangle), then take it from the whole circle, 3.14 x 100.",
+     "check": "isclose(90/360*3.14*100 - 50, 28.5) and isclose(3.14*100 - 28.5, 285.5) and isclose(3.14*100 - 78.5, 235.5) and isclose(3.14*100 - 50, 264)",
+     "opts": [
+      [
+       "235.5 cm²",
+       "GEO-SGA-MAJOR"
+      ],
+      [
+       "28.5 cm²",
+       "GEO-SGA-MAJOR"
+      ],
+      [
+       "285.5 cm²",
+       null
+      ],
+      [
+       "264 cm²",
+       "GEO-SGA-MAJOR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In a circle of radius 28 cm, the sector OAPB has area 616 cm² and the triangle OAB has area 392 cm². Find the area of the minor segment APB. (Use pi = 22/7.)",
+     "hint": "Segment = sector - triangle.",
+     "check": "616 - 392 == 224 and 616 + 392 == 1008 and isclose(22/7*28*28, 2464) and 2464 - 224 == 2240",
+     "opts": [
+      [
+       "1008 cm²",
+       "GEO-SGA-TRI-ADD"
+      ],
+      [
+       "616 cm²",
+       "GEO-SGA-TRI-NONE"
+      ],
+      [
+       "2240 cm²",
+       "GEO-SGA-MAJOR"
+      ],
+      [
+       "224 cm²",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Example 1: radius 21 cm, ∠AOB = 120°, and OM is drawn perpendicular to AB. What are OM and AB?",
+     "hint": "∠AOM = 60°, so ∠OAM = 30°: OM is half of OA, and AM is OM x √3. Then AB = 2AM.",
+     "check": "isclose((21/2)**2 + (21*sqrt(3)/2)**2, 21**2) and isclose(2*21*sqrt(3)/2, 21*sqrt(3))",
+     "opts": [
+      [
+       "OM = 21/2 cm and AB = 21√3 cm",
+       null
+      ],
+      [
+       "OM = 21 cm and AB = 21√3 cm",
+       "GEO-SGA-TRI-HEIGHT"
+      ],
+      [
+       "OM = 21/2 cm and AB = 21√3/2 cm",
+       "GEO-SGA-TRI-HEIGHT"
+      ],
+      [
+       "OM = 21√3/2 cm and AB = 21 cm",
+       "GEO-SGA-TRI-HEIGHT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Example 1: find the area of the minor segment AYB of a circle of radius 21 cm when ∠AOB = 120°. (Use pi = 22/7 and √3 = 1.732.)",
+     "hint": "Sector = 120/360 x 22/7 x 21 x 21; triangle OAB = 1/2 x AB x OM = 441√3/4.",
+     "check": "isclose(120/360*22/7*441, 462) and isclose(441*1.732/4, 190.953) and isclose(462 - 190.953, 271.047) and isclose(462 + 190.953, 652.953) and isclose(462 - 0.5*441, 241.5) and isclose(120/180*22/7*441 - 190.953, 733.047)",
+     "opts": [
+      [
+       "652.953 cm²",
+       "GEO-SGA-TRI-ADD"
+      ],
+      [
+       "241.5 cm²",
+       "GEO-SGA-TRI-AREA"
+      ],
+      [
+       "271.047 cm²",
+       null
+      ],
+      [
+       "733.047 cm²",
+       "GEO-SGA-SEC-FRAC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 9.3 item 2: a chord of a circle of radius 12 cm subtends an angle of 120° at the centre. Find the area of the minor segment. (Use pi = 3.14 and √3 = 1.732.)",
+     "hint": "As in Example 1: OM = 6 cm, AB = 12√3 cm, so triangle OAB = 36√3.",
+     "check": "isclose(120/360*3.14*144, 150.72) and isclose(0.5*12*1.732*6, 62.352) and isclose(150.72 - 62.352, 88.368) and isclose(150.72 + 62.352, 213.072) and isclose(150.72 - 72, 78.72)",
+     "opts": [
+      [
+       "213.072 cm²",
+       "GEO-SGA-TRI-ADD"
+      ],
+      [
+       "88.368 cm²",
+       null
+      ],
+      [
+       "78.72 cm²",
+       "GEO-SGA-TRI-AREA"
+      ],
+      [
+       "150.72 cm²",
+       "GEO-SGA-TRI-NONE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A chord of a circle of radius 6 cm subtends an angle of 60° at the centre. Find the area of the minor segment. (Use pi = 3.14 and √3 = 1.732.)",
+     "hint": "With OA = OB and a 60° angle between them, triangle OAB is equilateral: area = (√3/4) x side².",
+     "check": "isclose(60/360*3.14*36, 18.84) and isclose(1.732/4*36, 15.588) and isclose(18.84 - 15.588, 3.252) and isclose(18.84 - 18, 0.84) and isclose(18.84 + 15.588, 34.428) and isclose(60/180*3.14*36 - 15.588, 22.092)",
+     "opts": [
+      [
+       "0.84 cm²",
+       "GEO-SGA-TRI-AREA"
+      ],
+      [
+       "34.428 cm²",
+       "GEO-SGA-TRI-ADD"
+      ],
+      [
+       "22.092 cm²",
+       "GEO-SGA-SEC-FRAC"
+      ],
+      [
+       "3.252 cm²",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A chord of a circle of radius 12 cm subtends 120° at the centre. Find the area of the major segment. (Use pi = 3.14 and √3 = 1.732.)",
+     "hint": "First the minor segment (sector - triangle), then take it from the whole circle.",
+     "check": "isclose(3.14*144, 452.16) and isclose(452.16 - (150.72 - 62.352), 363.792) and isclose(452.16 - 150.72, 301.44) and isclose(452.16 - 62.352, 389.808) and isclose(452.16 - (150.72 + 62.352), 239.088)",
+     "opts": [
+      [
+       "301.44 cm²",
+       "GEO-SGA-MAJOR"
+      ],
+      [
+       "363.792 cm²",
+       null
+      ],
+      [
+       "389.808 cm²",
+       "GEO-SGA-MAJOR"
+      ],
+      [
+       "239.088 cm²",
+       "GEO-SGA-TRI-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A chord of a circle subtends a right angle at the centre, and the minor segment has area 114 cm². Find the radius. (Use pi = 3.14.)",
+     "hint": "Work backwards: segment = (3.14/4) r² - (1/2) r² = 0.285 r².",
+     "check": "isclose(3.14/4 - 0.5, 0.285) and isclose(0.285*400, 114) and isclose(sqrt(114/(3.14/4 + 0.5)), 9.42, abs_tol=0.01) and isclose(sqrt(114/(3.14/4)), 12.05, abs_tol=0.01) and isclose(sqrt(114/(3.14/2 - 0.5)), 10.32, abs_tol=0.01)",
+     "opts": [
+      [
+       "20 cm",
+       null
+      ],
+      [
+       "About 9.42 cm",
+       "GEO-SGA-TRI-ADD"
+      ],
+      [
+       "About 12.05 cm",
+       "GEO-SGA-TRI-NONE"
+      ],
+      [
+       "About 10.32 cm",
+       "GEO-SGA-SEC-FRAC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Kiran finds the minor segment of a circle of radius 10 cm cut off by a chord that subtends 120° at the centre. He writes: segment = sector - 1/2 x 10 x 10 = 104.67 - 50 = 54.67 cm². Which judgement is right? (Use pi = 3.14 and √3 = 1.732.)",
+     "hint": "When is the triangle OAB equal to 1/2 x OA x OB?",
+     "check": "isclose(120/360*3.14*100, 104.67, abs_tol=0.01) and isclose(100*1.732/4, 43.3) and isclose(104.667 - 43.3, 61.37, abs_tol=0.01) and isclose(104.67 + 50, 154.67) and isclose(0.5*17.32*10, 86.6) and isclose(104.67 - 86.6, 18.07)",
+     "opts": [
+      [
+       "He is right: the triangle OAB always has area 1/2 x OA x OB, whatever the angle at O.",
+       "GEO-SGA-TRI-AREA"
+      ],
+      [
+       "He is wrong: he should add the triangle, so the segment is 154.67 cm².",
+       "GEO-SGA-TRI-ADD"
+      ],
+      [
+       "He is wrong: 1/2 x r x r is the triangle only when the angle at O is 90°; here it is r²√3/4 = 43.3 cm², so the segment is about 61.37 cm².",
+       null
+      ],
+      [
+       "He is wrong: the triangle is 1/2 x AB x OA = 1/2 x 17.32 x 10 = 86.6 cm², so the segment is about 18.07 cm².",
+       "GEO-SGA-TRI-HEIGHT"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "9.4.1c",
+   "name": "Areas of combined figures: semicircle and triangle, the hexagon in the table top, the wipers, figures described in words (pp. 245-247; Examples 2 and 3; Exercise 9.3 items 3 to 8 where the words can say what the figure shows)",
+   "seq": 15,
+   "mistakes": [
+    {
+     "code": "GEO-CMB-SPLIT-PARTS",
+     "short": "CON",
+     "text": "Adds a part that should be taken away, or leaves out a part that should be taken away"
+    },
+    {
+     "code": "GEO-CMB-COUNT",
+     "short": "STEP",
+     "text": "Counts the pieces wrongly: one wiper, petal or design instead of all of them, or one piece twice"
+    },
+    {
+     "code": "GEO-CMB-RADIUS",
+     "short": "CE",
+     "text": "Uses a diameter or a full side as the radius, or the wrong segment as a radius"
+    },
+    {
+     "code": "GEO-CMB-RIGHT",
+     "short": "CON",
+     "text": "Misses the right angle in a semicircle, or uses it wrongly (QR = PQ + PR, or QR² = PQ² - PR²)"
+    },
+    {
+     "code": "GEO-CMB-HEX",
+     "short": "CON",
+     "text": "Gets the regular hexagon wrong: takes its side different from the radius, or its area as six right triangles of 1/2 r²"
+    },
+    {
+     "code": "GEO-CMB-RING",
+     "short": "CON",
+     "text": "For the piece between two arcs, uses (R - r)² in place of R² - r²"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 2: P is a point on a circle with centre O, QR is a diameter, PQ = 24 cm and PR = 7 cm. Find the radius of the circle.",
+     "hint": "∠QPR is the angle in a semicircle. Find QR by Pythagoras, then halve it.",
+     "check": "24**2 + 7**2 == 625 and sqrt(625) == 25 and 25/2 == 12.5 and (24 + 7)/2 == 15.5 and isclose(sqrt(24**2 - 7**2)/2, 11.48, abs_tol=0.01)",
+     "opts": [
+      [
+       "25 cm",
+       "GEO-CMB-RADIUS"
+      ],
+      [
+       "15.5 cm",
+       "GEO-CMB-RIGHT"
+      ],
+      [
+       "12.5 cm",
+       null
+      ],
+      [
+       "About 11.48 cm",
+       "GEO-CMB-RIGHT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In Example 2, why is ∠QPR = 90°?",
+     "hint": "QR passes through the centre O.",
+     "opts": [
+      [
+       "QR is a diameter, and the angle in a semicircle is a right angle.",
+       null
+      ],
+      [
+       "PQ and PR are tangents, and a tangent is perpendicular to the radius.",
+       "GEO-CMB-RIGHT"
+      ],
+      [
+       "Any triangle with sides 7 cm and 24 cm has a right angle between them.",
+       "GEO-CMB-RIGHT"
+      ],
+      [
+       "QR is a chord shorter than the diameter, so the angle opposite it is 90°.",
+       "GEO-CMB-RIGHT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Example 3: a regular hexagon is drawn with its six corners on a circular table top of radius 14 cm. How long is each side of the hexagon, and why?",
+     "hint": "Join the centre to the six corners.",
+     "opts": [
+      [
+       "28 cm: the side of the hexagon is the diameter.",
+       "GEO-CMB-HEX"
+      ],
+      [
+       "7 cm: the side of the hexagon is half the radius.",
+       "GEO-CMB-HEX"
+      ],
+      [
+       "About 14.67 cm: the six sides together equal the circumference, 88 cm.",
+       "GEO-CMB-HEX"
+      ],
+      [
+       "14 cm: the hexagon is made of six equilateral triangles that meet at the centre.",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 9.3 item 6, in words: OACB is a quadrant (a quarter circle) with centre O and radius 3.5 cm, A and B at the ends of its arc. D is on OA with OD = 2 cm. Find the area of the part of the quadrant outside the triangle OBD. (Use pi = 22/7.)",
+     "hint": "Quadrant = 1/4 x 22/7 x 3.5²; triangle OBD has a right angle at O.",
+     "check": "isclose(0.25*22/7*3.5**2, 9.625) and isclose(9.625 - 0.5*3.5*2, 6.125) and isclose(9.625 + 3.5, 13.125) and isclose(0.25*22/7*7**2 - 3.5, 35)",
+     "opts": [
+      [
+       "13.125 cm²",
+       "GEO-CMB-SPLIT-PARTS"
+      ],
+      [
+       "6.125 cm²",
+       null
+      ],
+      [
+       "9.625 cm²",
+       "GEO-CMB-SPLIT-PARTS"
+      ],
+      [
+       "35 cm²",
+       "GEO-CMB-RADIUS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 9.3 item 5, in words: ABCD is a square of side 7 cm. Semicircles are drawn inside it on AD and on BC as diameters. Find the area of the part of the square outside both semicircles. (Use pi = 22/7.)",
+     "hint": "Each semicircle has radius 3.5 cm. Take both from the square.",
+     "check": "isclose(0.5*22/7*3.5**2, 19.25) and isclose(49 - 2*19.25, 10.5) and isclose(49 + 2*19.25, 87.5) and isclose(49 - 19.25, 29.75)",
+     "opts": [
+      [
+       "10.5 cm²",
+       null
+      ],
+      [
+       "87.5 cm²",
+       "GEO-CMB-SPLIT-PARTS"
+      ],
+      [
+       "29.75 cm²",
+       "GEO-CMB-COUNT"
+      ],
+      [
+       "38.5 cm²",
+       "GEO-CMB-SPLIT-PARTS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Example 2: QR is a diameter of a circle with centre O, P is on the circle, PQ = 24 cm and PR = 7 cm. Find the area of the semicircle on QR that is outside the triangle PQR. (Use pi = 22/7.)",
+     "hint": "Semicircle of radius 25/2 cm minus the triangle 1/2 x 7 x 24.",
+     "check": "isclose(0.5*22/7*12.5**2, 245.54, abs_tol=0.01) and isclose(0.5*22/7*12.5**2 - 84, 161.54, abs_tol=0.005) and isclose(0.5*22/7*12.5**2 + 84, 329.54, abs_tol=0.005) and isclose(0.5*22/7*25**2 - 84, 898.14, abs_tol=0.01) and isclose(22/7*12.5**2 - 84, 407.07, abs_tol=0.01)",
+     "opts": [
+      [
+       "329.54 cm²",
+       "GEO-CMB-SPLIT-PARTS"
+      ],
+      [
+       "898.14 cm²",
+       "GEO-CMB-RADIUS"
+      ],
+      [
+       "407.07 cm²",
+       "GEO-CMB-COUNT"
+      ],
+      [
+       "161.54 cm²",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 9.3 item 3: a car has two wipers that do not overlap. Each blade is 25 cm long and sweeps through an angle of 115°. Find the total area cleaned at each sweep of the blades. (Use pi = 22/7.)",
+     "hint": "Each blade sweeps a sector of radius 25 cm and angle 115°. There are two blades.",
+     "check": "isclose(115/360*22/7*625, 627.48, abs_tol=0.01) and isclose(2*115/360*22/7*625, 1254.96, abs_tol=0.01) and isclose(4*115/360*22/7*625, 2509.92, abs_tol=0.01) and isclose(2*115/360*22/7*50**2, 5019.84, abs_tol=0.02)",
+     "opts": [
+      [
+       "627.48 cm²",
+       "GEO-CMB-COUNT"
+      ],
+      [
+       "1254.96 cm²",
+       null
+      ],
+      [
+       "2509.92 cm²",
+       "GEO-CMB-COUNT"
+      ],
+      [
+       "5019.84 cm²",
+       "GEO-CMB-RADIUS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 9.3 item 7, in words: AB and CD are arcs of two circles with the same centre O and radii 21 cm and 7 cm, and ∠AOB = 30°. Find the area of the piece between the two arcs and the two radii OA and OB. (Use pi = 22/7.)",
+     "hint": "Big sector minus small sector, both with angle 30°.",
+     "check": "isclose(30/360*22/7*441, 115.5) and isclose(30/360*22/7*49, 12.83, abs_tol=0.01) and isclose(30/360*22/7*(441 - 49), 102.67, abs_tol=0.01) and isclose(30/360*22/7*(21 - 7)**2, 51.33, abs_tol=0.01) and isclose(30/360*22/7*(441 + 49), 128.33, abs_tol=0.01)",
+     "opts": [
+      [
+       "51.33 cm²",
+       "GEO-CMB-RING"
+      ],
+      [
+       "115.5 cm²",
+       "GEO-CMB-SPLIT-PARTS"
+      ],
+      [
+       "102.67 cm²",
+       null
+      ],
+      [
+       "128.33 cm²",
+       "GEO-CMB-SPLIT-PARTS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 9.3 item 8, in words: ABCD is a square of side 10 cm. Quarter circles of radius 10 cm are drawn inside it with centres B and D. Find the area of the region common to the two quarter circles. (Use pi = 3.14.)",
+     "hint": "The common region is two equal pieces, each a quarter circle minus a right triangle of sides 10 cm.",
+     "check": "isclose(0.25*3.14*100, 78.5) and isclose(2*(78.5 - 50), 57) and isclose(78.5 - 50, 28.5) and isclose(2*(78.5 + 50), 257) and isclose(2*78.5, 157)",
+     "opts": [
+      [
+       "57 cm²",
+       null
+      ],
+      [
+       "28.5 cm²",
+       "GEO-CMB-COUNT"
+      ],
+      [
+       "257 cm²",
+       "GEO-CMB-SPLIT-PARTS"
+      ],
+      [
+       "157 cm²",
+       "GEO-CMB-SPLIT-PARTS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Example 3: a round table top of radius 14 cm has a regular hexagon drawn with its corners on the edge. The six pieces between the hexagon and the edge are painted at Rs 5 per cm². Find the cost. (Use pi = 22/7 and √3 = 1.732, and round the area of the hexagon to two decimal places, as the book does.)",
+     "hint": "Circle - hexagon (six equilateral triangles of side 14 cm), then multiply by 5.",
+     "check": "isclose(22/7*196, 616) and isclose(6*1.732/4*196, 509.21, abs_tol=0.01) and isclose((616 - 509.21)*5, 533.95) and 616*5 == 3080 and isclose((616 - 509.21)/6*5, 88.99, abs_tol=0.01) and isclose((616 - 6*0.5*196)*5, 140)",
+     "opts": [
+      [
+       "Rs 3080",
+       "GEO-CMB-SPLIT-PARTS"
+      ],
+      [
+       "Rs 88.99",
+       "GEO-CMB-COUNT"
+      ],
+      [
+       "Rs 533.95",
+       null
+      ],
+      [
+       "Rs 140",
+       "GEO-CMB-HEX"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Exercise 9.3 item 4, in words: ABCD is a square of side 10 cm. Semicircles are drawn inside the square on all four sides as diameters. They overlap in four leaf-shaped pieces. Find the total area of the four leaves. (Use pi = 3.14.)",
+     "hint": "One leaf is two pieces, each a quarter circle of radius 5 cm minus a right triangle with sides 5 cm.",
+     "check": "isclose(2*(0.25*3.14*25 - 0.5*5*5), 14.25) and isclose(4*14.25, 57) and isclose(4*0.5*3.14*25, 157) and isclose(4*2*(0.25*3.14*100 - 0.5*10*10), 228) and isclose(157 - 100, 57)",
+     "opts": [
+      [
+       "14.25 cm²",
+       "GEO-CMB-COUNT"
+      ],
+      [
+       "57 cm²",
+       null
+      ],
+      [
+       "157 cm²",
+       "GEO-CMB-SPLIT-PARTS"
+      ],
+      [
+       "228 cm²",
+       "GEO-CMB-RADIUS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Arcs of two circles with the same centre O have radii 14 cm and 7 cm, and both are cut off by radii OA and OB with ∠AOB = 60°. Ravi finds the piece between the two arcs as 60/360 x 22/7 x (14 - 7)² = 25.67 cm². Which judgement is right? (Use pi = 22/7.)",
+     "hint": "The piece is the big sector with the small sector taken out.",
+     "check": "isclose(60/360*22/7*(14 - 7)**2, 25.67, abs_tol=0.01) and isclose(60/360*22/7*(196 - 49), 77) and isclose(60/360*22/7*(196 + 49), 128.33, abs_tol=0.01) and isclose(60/360*22/7*196, 102.67, abs_tol=0.01)",
+     "opts": [
+      [
+       "He is right: the piece is 7 cm wide, so it is a sector of radius 7 cm.",
+       "GEO-CMB-RING"
+      ],
+      [
+       "He is wrong: the piece is the big sector plus the small sector, 128.33 cm².",
+       "GEO-CMB-SPLIT-PARTS"
+      ],
+      [
+       "He is wrong: the piece is the whole big sector, 102.67 cm².",
+       "GEO-CMB-SPLIT-PARTS"
+      ],
+      [
+       "He is wrong: the piece is 60/360 x 22/7 x (14² - 7²) = 77 cm², because (14 - 7)² is not 14² - 7².",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

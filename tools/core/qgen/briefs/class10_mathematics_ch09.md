@@ -45,10 +45,10 @@ the angle sign and some equals signs in this chapter.
 | C | 9 | 9.3c | Angles: the centre lies on the bisector of the angle between the tangents; ∠QAP = 2∠OPQ; the angle between the tangents and the angle at the centre add to 180° (pp. 236-239; Example 1; Exercise 9.2 item 1 (iii), (iv); Optional Exercise item 1) | 12 questions drafted |
 | C | 10 | 9.3d | Concentric circles: the chord of the bigger circle touching the smaller is bisected at the point of contact (p. 237; Exercise 9.2 items 2 and 6; Optional Exercise item 2, in words) | 12 questions drafted |
 | C | 11 | 9.3e | A quadrilateral or triangle around a circle: AB + CD = BC + DA; a parallelogram around a circle is a rhombus; tangent lengths in a triangle; parallel tangents and ∠AOB = 90° (p. 238; Exercise 9.2 items 1 (v), 3 and 4; Optional Exercise item 3) | 12 questions drafted |
-| D | 12 | 9.4a | Secant, chord and segment: minor segment, major segment, semicircle; splitting a picture into known shapes; the area formulas (pp. 241-242) | to do |
-| D | 13 | 9.4.1a | Area of a sector, (x/360)πr² (p. 243; Do This items 1 and 2) | to do |
-| D | 14 | 9.4.1b | Area of a segment = area of the sector - area of the triangle; the major segment (pp. 243-244; Example 1; Exercise 9.3 items 1 and 2) | to do |
-| D | 15 | 9.4.1c | Areas of combined figures: semicircle and triangle, the hexagon in the table top, the wipers, figures described in words (pp. 244-247; Examples 2 and 3; Exercise 9.3 items 3 to 8 and Optional Exercise items 6 and 7 where the words can say what the figure shows) | to do |
+| D | 12 | 9.4a | Secant, chord and segment: minor segment, major segment, semicircle; splitting a picture into known shapes; the area formulas (pp. 241-242) | 12 questions drafted |
+| D | 13 | 9.4.1a | Area of a sector, (x/360)πr² (p. 243; Do This items 1 and 2) | 12 questions drafted |
+| D | 14 | 9.4.1b | Area of a segment = area of the sector - area of the triangle; the major segment (pp. 243-244; Example 1; Exercise 9.3 items 1 and 2) | 12 questions drafted |
+| D | 15 | 9.4.1c | Areas of combined figures: semicircle and triangle, the hexagon in the table top, the wipers, figures described in words (pp. 244-247; Examples 2 and 3; Exercise 9.3 items 3 to 8 and Optional Exercise items 6 and 7 where the words can say what the figure shows) | 12 questions drafted |
 
 ## Block A briefs
 
@@ -196,3 +196,56 @@ For a teacher to confirm from the printed book:
    10 with a 16 cm chord; 8 with a 30 cm chord; radii 5 and 3 with a chord 4 cm from O; a 24 cm chord; AB = 6, BC = 7,
    CD = 9; tangent pieces 4, 6 and 5; AB = 6 for the parallelogram; ∠AOB = 115°; sides 10, 12 and 8; 2x + 10 and
    3x - 5.
+
+## Block D briefs
+
+Textbook facts used (pp. 241-247): a line meeting a circle at two distinct points is a secant and the segment between
+the points is a chord; Shankar sticks paper pictures, and the washbasin is a rectangle with a segment of a circle on
+it; the table of formulas on p. 242 (rectangle lb, square s², triangle 1/2 bh, circle pi r²); a segment is the region
+between an arc and a chord: the smaller part is the minor segment, the larger the major segment, and when the chord is a
+diameter each part is a semicircle (folding a paper circle along a chord); a sector of angle x° has area
+(x/360) x pi r²; area of segment APB = area of sector OAPB - area of triangle OAB; Try This: the major segment from the
+minor segment; Do This: sectors of a circle of radius 7 cm with angles 60°, 30°, 72°, 90° and 120°, and the minute hand
+of 14 cm in 10 minutes; Example 1 (radius 21 cm, ∠AOB = 120°, pi = 22/7, √3 = 1.732: sector 462 cm², OM = 21/2,
+AB = 21√3, triangle 441√3/4, printed answer 271.047 cm²); Example 2 (PQ = 24 cm, PR = 7 cm, QR a diameter: QR = 25 cm,
+semicircle 245.53 cm², triangle 84 cm², printed answer 161.53 cm²); Example 3 (a round table top of radius 14 cm with
+six designs outside a regular hexagon, Rs 5 per cm²: circle 616 cm², hexagon 509.21 cm², designs 106.79 cm², printed
+answer Rs 533.95); Exercise 9.3 items 1 (radius 10 cm, right angle, pi = 3.14), 2 (radius 12 cm, 120°), 3 (two
+wipers, blades 25 cm, 115°), 4 (square of side 10 cm with semicircles on the sides), 5 (square of side 7 cm with
+semicircles APD and BPC), 6 (quadrant OACB of radius 3.5 cm, OD = 2 cm), 7 (arcs of radii 21 cm and 7 cm, ∠AOB = 30°),
+8 (the region common to two quadrants of radius 10 cm).
+
+Core ideas and must-knows:
+- 9.4a: secant (line), chord (segment), arc; minor and major segment; a diameter gives two semicircles; segment
+  (arc + chord) is not a sector (arc + two radii); split a picture into shapes from the table and add their areas.
+- 9.4.1a: the sector is x/360 of the circle; r is squared; the minute hand turns 6° a minute; work backwards for the
+  angle or the radius.
+- 9.4.1b: segment = sector - triangle; the triangle is 1/2 r² only for 90°, equilateral (√3/4 r²) for 60°, and
+  r²√3/4 for 120° (OM = r/2, AB = r√3); major segment = circle - minor segment.
+- 9.4.1c: add the pieces that are there and take away the pieces that are not; count every piece (two wipers, four
+  leaves, six designs); the piece between two arcs is (x/360) pi (R² - r²).
+
+Named mistakes: in the batch file `batches/class10_mathematics_ch09_blockD.json` (7 for 9.4a, 7 for 9.4.1a, 6 for
+9.4.1b, 6 for 9.4.1c), each with its detailed code and the Mathematics short code.
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for the Do This items or Exercise 9.3. The answers used are worked out here: Do This
+   item 1: 25.67, 12.83, 30.8, 38.5 and 51.33 cm²; item 2: 102.67 cm²; Exercise 9.3 item 1: 28.5 and 285.5 cm²; item 2:
+   88.368 cm²; item 3: 1254.96 cm²; item 4 (the four leaves): 57 cm²; item 5: 10.5 cm²; item 6: 6.125 cm²; item 7:
+   102.67 cm²; item 8: 57 cm². Example 1 (271.047 cm²) and Example 3 (Rs 533.95) are used as printed.
+2. Exercise 9.3 items 4 to 8 have figures that cannot be read online. They are asked in words with what we take each
+   figure to show: item 4, the four leaf-shaped overlaps of the semicircles; item 5, the semicircles on AD and BC drawn
+   inside the square, and the part of the square outside them; item 6, D on OA, and the part of the quadrant outside
+   triangle OBD; item 7, the piece between the two arcs; item 8, quarter circles with centres B and D. Hold a question
+   back if the book shades a different region.
+3. Example 2 prints 245.53 and 161.53 cm²; with pi = 22/7 the values round to 245.54 and 161.54 cm², and 9.4.1c
+   question 6 uses 161.54. Example 3 is computed with the hexagon rounded to 509.21 cm², as the book does; the question
+   says so, because without that rounding the cost is Rs 533.96.
+4. The book's Try This on p. 241 (naming the shapes in a figure marked 2 cm, 10 cm and 3.5 cm), Shankar's other
+   pictures and Optional Exercise items 6 and 7 are not used: their figures cannot be read online.
+5. 9.4.1b question 9 (a 60° chord) uses the equilateral triangle from Class 9; the book's examples use only 90° and
+   120°. Our own extensions, all recomputed by the checker: working backwards for an angle or a radius (9.4.1a questions
+   8 and 11, 9.4.1b question 11, 9.4a question 11) and the clock from 9:05 to 9:30.
+6. Every name in the questions (Ravi, Lata, Kiran) is ours; Shankar is the book's.
+7. Two questions in 9.4.1c (items 4 and 8) both have the answer 57 cm²; keep them apart in one quiz if that matters.
+
