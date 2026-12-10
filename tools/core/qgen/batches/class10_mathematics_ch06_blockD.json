@@ -1,0 +1,1036 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 6,
+ "chapter_name": "Progressions",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 6.4 Sum of first n terms of an AP (pp. 147-151): the remark aₙ = Sₙ - Sₙ₋₁, Examples 11 to 15, and Exercise 6.3 items 3 to 14. Exercise 6.3 item 2 (i) and the third Do This item are not used (garbled online). The online copy prints no answers for Exercise 6.3; the answers used are worked out and recomputed. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "D - finding n, d or a from a sum, the sum of the first n natural numbers and aₙ = Sₙ - Sₙ₋₁, word problems on sums",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "6.4c",
+   "name": "Finding n, d or a from a given sum (Examples 11 and 12, Exercise 6.3 items 3 to 6)",
+   "seq": 16,
+   "mistakes": [
+    {
+     "code": "ALG-AP-FIND-HALF",
+     "short": "CE",
+     "text": "Leaves out the n/2 when writing the sum equation, so every unknown found from it is wrong"
+    },
+    {
+     "code": "ALG-AP-FIND-NMINUS",
+     "short": "STEP",
+     "text": "Miscounts the steps: uses nd for (n - 1)d, or forgets the + 1 when counting terms"
+    },
+    {
+     "code": "ALG-AP-FIND-ONEROOT",
+     "short": "CON",
+     "text": "Handles the two roots of the equation for n wrongly: throws away a root that fits, or keeps one that is not a counting number"
+    },
+    {
+     "code": "ALG-AP-FIND-SIGN",
+     "short": "SE",
+     "text": "Loses a minus sign (a negative d, a negative sum) while solving"
+    },
+    {
+     "code": "ALG-AP-FIND-SUMTERM",
+     "short": "CON",
+     "text": "Treats the given sum as a term (or gives a term when the sum is asked)"
+    },
+    {
+     "code": "ALG-AP-FIND-ALG",
+     "short": "STEP",
+     "text": "Slips when finding a and d from the given facts: a wrong step back to the first term, or the two equations solved wrongly"
+    },
+    {
+     "code": "ALG-AP-FIND-ANSWER",
+     "short": "CON",
+     "text": "Stops at a middle value (a + l, d or a) instead of the value the question asks for"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.3 item 3 (i): in an AP, a = 5, d = 3 and aₙ = 50. Find n and Sₙ.",
+     "hint": "5 + (n - 1) × 3 = 50 gives n. Then Sₙ = n/2 (a + aₙ).",
+     "check": "5 + 15*3 == 50 and 16*55//2 == 440 and 16*55 == 880 and 5 + 3*15 == 50 and isclose(15*55/2, 412.5)",
+     "opts": [
+      [
+       "n = 16, Sₙ = 440",
+       null
+      ],
+      [
+       "n = 15, Sₙ = 412.5",
+       "ALG-AP-FIND-NMINUS"
+      ],
+      [
+       "n = 16, Sₙ = 880",
+       "ALG-AP-FIND-HALF"
+      ],
+      [
+       "n = 16, Sₙ = 50",
+       "ALG-AP-FIND-SUMTERM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.3 item 3 (ii): in an AP, a = 7 and a₁₃ = 35. Find d and S₁₃.",
+     "hint": "From a₁ to a₁₃ there are 12 steps of d. S₁₃ = 13/2 (7 + 35).",
+     "check": "isclose(7 + 12*7/3, 35) and 13*42//2 == 273 and 13*42 == 546 and isclose(7 + 13*28/13, 35)",
+     "opts": [
+      [
+       "d = 28/13, S₁₃ = 273",
+       "ALG-AP-FIND-NMINUS"
+      ],
+      [
+       "d = 7/3, S₁₃ = 546",
+       "ALG-AP-FIND-HALF"
+      ],
+      [
+       "d = 7/3, S₁₃ = 273",
+       null
+      ],
+      [
+       "d = 7/3, S₁₃ = 35",
+       "ALG-AP-FIND-SUMTERM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.3 item 3 (iii): in an AP, a₁₂ = 37 and d = 3. Find a and S₁₂.",
+     "hint": "a₁₂ = a + 11d, so a = 37 - 33. Then S₁₂ = 12/2 (a + 37).",
+     "check": "37 - 11*3 == 4 and 6*(4 + 37) == 246 and 37 - 12*3 == 1 and 6*(1 + 37) == 228 and 37 + 33 == 70 and 6*(70 + 37) == 642 and 12*(4 + 37) == 492",
+     "opts": [
+      [
+       "a = 4, S₁₂ = 246",
+       null
+      ],
+      [
+       "a = 1, S₁₂ = 228",
+       "ALG-AP-FIND-NMINUS"
+      ],
+      [
+       "a = 70, S₁₂ = 642",
+       "ALG-AP-FIND-SIGN"
+      ],
+      [
+       "a = 4, S₁₂ = 492",
+       "ALG-AP-FIND-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.3 item 3 (vii): an AP has 9 terms, its last term l = 28 and S₉ = 144. Find a.",
+     "hint": "S₉ = 9/2 (a + 28) = 144, so a + 28 = 32.",
+     "check": "9*(4 + 28) == 2*144 and 4 + 28 == 32 and 9*(-12 + 28) == 144 and 9*(60 - 28) == 2*144",
+     "opts": [
+      [
+       "4",
+       null
+      ],
+      [
+       "32",
+       "ALG-AP-FIND-ANSWER"
+      ],
+      [
+       "-12",
+       "ALG-AP-FIND-HALF"
+      ],
+      [
+       "60",
+       "ALG-AP-FIND-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 11: the sum of the first 14 terms of an AP is 1050 and its first term is 10. Find the common difference d.",
+     "hint": "1050 = 14/2 [2 × 10 + 13d], so 150 = 20 + 13d.",
+     "check": "7*(20 + 13*10) == 1050 and isclose(14*(20 + 13*55/13), 1050) and isclose(7*(20 + 14*65/7), 1050) and 10 + 13*80 == 1050",
+     "opts": [
+      [
+       "55/13",
+       "ALG-AP-FIND-HALF"
+      ],
+      [
+       "65/7",
+       "ALG-AP-FIND-NMINUS"
+      ],
+      [
+       "80",
+       "ALG-AP-FIND-SUMTERM"
+      ],
+      [
+       "10",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 6.3 item 5: the second and third terms of an AP are 14 and 18. Find the sum of its first 51 terms.",
+     "hint": "d = 18 - 14 = 4 and a = 14 - 4 = 10. S₅₁ = 51/2 [20 + 50 × 4].",
+     "check": "18 - 14 == 4 and 14 - 4 == 10 and 51*(20 + 50*4)//2 == 5610 and 51*(20 + 51*4)//2 == 5712 and 51*(20 + 50*4) == 11220 and 51*(28 + 50*4)//2 == 5814",
+     "opts": [
+      [
+       "5712",
+       "ALG-AP-FIND-NMINUS"
+      ],
+      [
+       "11220",
+       "ALG-AP-FIND-HALF"
+      ],
+      [
+       "5610",
+       null
+      ],
+      [
+       "5814",
+       "ALG-AP-FIND-ALG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Example 12: how many terms of the AP 24, 21, 18, ... must be taken so that their sum is 78?",
+     "hint": "78 = n/2 [48 - 3(n - 1)] leads to n² - 17n + 52 = 0. Check what each root means: with d negative, later terms are negative and can cancel earlier ones.",
+     "check": "4*(48 - 3*3)//2 == 78 and 13*(48 - 3*12)//2 == 78 and 4*4 - 17*4 + 52 == 0 and 13*13 - 17*13 + 52 == 0 and 17*17 - 4*26 == 185",
+     "opts": [
+      [
+       "4 terms or 13 terms (both give 78)",
+       null
+      ],
+      [
+       "4 terms only; 13 terms cannot give the same sum",
+       "ALG-AP-FIND-ONEROOT"
+      ],
+      [
+       "13 terms only",
+       "ALG-AP-FIND-ONEROOT"
+      ],
+      [
+       "No whole number of terms gives 78",
+       "ALG-AP-FIND-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 6.3 item 3 (iv): in an AP, a₃ = 15 and S₁₀ = 125. Find d and a₁₀.",
+     "hint": "a + 2d = 15 and 10/2 (2a + 9d) = 125, so 2a + 4d = 30 and 2a + 9d = 25.",
+     "check": "17 + 2*(-1) == 15 and 5*(2*17 + 9*(-1)) == 125 and 17 + 9*(-1) == 8 and 17 + 10*(-1) == 7 and 13 + 2*1 == 15 and 13 + 9*1 == 22",
+     "opts": [
+      [
+       "d = 1, a₁₀ = 22",
+       "ALG-AP-FIND-SIGN"
+      ],
+      [
+       "d = -1, a₁₀ = 7",
+       "ALG-AP-FIND-NMINUS"
+      ],
+      [
+       "d = -1, a₁₀ = 8",
+       null
+      ],
+      [
+       "d = -1, a₁₀ = 17",
+       "ALG-AP-FIND-ANSWER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 6.3 item 3 (v): in an AP, a = 2, d = 8 and Sₙ = 90. Find n and aₙ.",
+     "hint": "90 = n/2 [4 + (n - 1) × 8] gives 2n² - n - 45 = 0. n must be a counting number.",
+     "check": "5*(4 + 4*8)//2 == 90 and 2 + 4*8 == 34 and 2 + 5*8 == 42 and 2*5**2 - 5 - 45 == 0 and isclose(2*4.5**2 + 4.5 - 45, 0)",
+     "opts": [
+      [
+       "n = 5, aₙ = 34",
+       null
+      ],
+      [
+       "n = 5, aₙ = 42",
+       "ALG-AP-FIND-NMINUS"
+      ],
+      [
+       "n = 5, aₙ = 90",
+       "ALG-AP-FIND-SUMTERM"
+      ],
+      [
+       "n = 5 or n = -4.5",
+       "ALG-AP-FIND-ONEROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Exercise 6.3 item 3 (vi): in an AP, aₙ = 4, d = 2 and Sₙ = -14. Find n and a.",
+     "hint": "a = 4 - 2(n - 1) = 6 - 2n. Put this in Sₙ = n/2 (a + 4) = -14 and solve; n must be a counting number.",
+     "check": "-8 + 6*2 == 4 and 7*(-8 + 4)//2 == -14 and 7**2 - 5*7 - 14 == 0 and (-2)**2 - 5*(-2) - 14 == 0 and 5**2 + 4*7 == 53",
+     "opts": [
+      [
+       "n = 7, a = -8",
+       null
+      ],
+      [
+       "n = 7 or n = -2",
+       "ALG-AP-FIND-ONEROOT"
+      ],
+      [
+       "n = 7, a = 8",
+       "ALG-AP-FIND-SIGN"
+      ],
+      [
+       "No AP fits: the equation for n has no whole-number root",
+       "ALG-AP-FIND-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Exercise 6.3 item 6: the sum of the first 7 terms of an AP is 49 and the sum of the first 17 terms is 289. Find the sum of the first n terms.",
+     "hint": "7/2 (2a + 6d) = 49 and 17/2 (2a + 16d) = 289 give a + 3d = 7 and a + 8d = 17.",
+     "check": "7*(2*1 + 6*2)//2 == 49 and 17*(2*1 + 16*2)//2 == 289 and all(n*(2 + (n - 1)*2)//2 == n*n for n in range(1, 30)) and 7*(1 + 6*1) == 49 and 17*(1 + 16*1) == 289 and all(n*(4 + (n - 1)*2)//2 == n*n + n for n in range(1, 30))",
+     "opts": [
+      [
+       "2n - 1",
+       "ALG-AP-FIND-SUMTERM"
+      ],
+      [
+       "n²/2",
+       "ALG-AP-FIND-HALF"
+      ],
+      [
+       "n²",
+       null
+      ],
+      [
+       "n² + n",
+       "ALG-AP-FIND-ALG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Exercise 6.3 item 4: an AP starts at 17 and ends at 350, with d = 9. Venu says: \"There are (350 - 17) ÷ 9 = 37 terms, so the sum is 37/2 × (17 + 350) = 6789.5.\" Judge this.",
+     "hint": "Count the terms with the + 1, then use Sₙ = n/2 (a + l).",
+     "check": "(350 - 17)//9 == 37 and 17 + 37*9 == 350 and 38*367//2 == 6973 and isclose(37/2*367, 6789.5) and 38*367 == 13946",
+     "opts": [
+      [
+       "Right",
+       "ALG-AP-FIND-NMINUS"
+      ],
+      [
+       "Wrong: there are 38 terms and the sum is 38 × 367 = 13946",
+       "ALG-AP-FIND-HALF"
+      ],
+      [
+       "Wrong: there are 37 + 1 = 38 terms, so the sum is 19 × 367 = 6973",
+       null
+      ],
+      [
+       "Wrong: there are 38 terms and the sum is the last term, 350",
+       "ALG-AP-FIND-SUMTERM"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.4d",
+   "name": "Sum of the first n natural numbers; aₙ = Sₙ - Sₙ₋₁ (Examples 13 and 14, Exercise 6.3 items 7 and 8)",
+   "seq": 17,
+   "mistakes": [
+    {
+     "code": "ALG-AP-SDIFF-NN",
+     "short": "CE",
+     "text": "Uses n(n - 1)/2 or n²/2 for 1 + 2 + ... + n"
+    },
+    {
+     "code": "ALG-AP-SDIFF-HALFN",
+     "short": "CE",
+     "text": "Forgets to halve: n(n + 1) instead of n(n + 1)/2, or n(a + l) instead of n/2 (a + l)"
+    },
+    {
+     "code": "ALG-AP-SDIFF-SNASAN",
+     "short": "CON",
+     "text": "Mixes up the nth term and the sum of n terms: takes Sₙ as aₙ, or gives a term when the sum is asked"
+    },
+    {
+     "code": "ALG-AP-SDIFF-NPLUS",
+     "short": "STEP",
+     "text": "Subtracts the wrong pair of sums: Sₙ₊₁ - Sₙ or Sₙ - Sₙ₋₂ instead of Sₙ - Sₙ₋₁"
+    },
+    {
+     "code": "ALG-AP-SDIFF-FIRSTN0",
+     "short": "STEP",
+     "text": "Reads a or d straight off the formula (the number standing alone, or n = 0) instead of putting n = 1 and n = 2"
+    },
+    {
+     "code": "ALG-AP-SDIFF-SUB",
+     "short": "SE",
+     "text": "Slips on a sign: adds instead of subtracting, reads -n² as +n², or does not put Sₙ₋₁ in brackets"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Example 13 (ii): which expression gives 1 + 2 + 3 + ... + n, the sum of the first n natural numbers?",
+     "hint": "Here a = 1 and l = n, so Sₙ = n/2 (1 + n).",
+     "opts": [
+      [
+       "n(n + 1)/2",
+       null
+      ],
+      [
+       "n(n + 1)",
+       "ALG-AP-SDIFF-HALFN"
+      ],
+      [
+       "n(n - 1)/2",
+       "ALG-AP-SDIFF-NN"
+      ],
+      [
+       "n²",
+       "ALG-AP-SDIFF-NN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 13 (i): find the sum of the first 1000 natural numbers.",
+     "hint": "S₁₀₀₀ = 1000/2 (1 + 1000).",
+     "check": "1000*1001//2 == 500500 and 1000*1001 == 1001000 and 1000*999//2 == 499500",
+     "opts": [
+      [
+       "1001000",
+       "ALG-AP-SDIFF-HALFN"
+      ],
+      [
+       "499500",
+       "ALG-AP-SDIFF-NN"
+      ],
+      [
+       "1000",
+       "ALG-AP-SDIFF-SNASAN"
+      ],
+      [
+       "500500",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "The remark in section 6.4 links the nth term with the sums. Which is right (for n = 2, 3, 4, ...)?",
+     "hint": "The first n terms minus the first (n - 1) terms leaves only the nth term.",
+     "opts": [
+      [
+       "aₙ = Sₙ₊₁ - Sₙ",
+       "ALG-AP-SDIFF-NPLUS"
+      ],
+      [
+       "aₙ = Sₙ - Sₙ₋₁",
+       null
+      ],
+      [
+       "aₙ = Sₙ",
+       "ALG-AP-SDIFF-SNASAN"
+      ],
+      [
+       "aₙ = Sₙ - S₁",
+       "ALG-AP-SDIFF-NPLUS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 14: the nth term of an AP is aₙ = 3 + 2n. What are its first term and common difference?",
+     "hint": "Put n = 1 and n = 2: a₁ = 5, a₂ = 7.",
+     "check": "3 + 2*1 == 5 and 3 + 2*2 == 7 and 7 - 5 == 2",
+     "opts": [
+      [
+       "a = 3, d = 2",
+       "ALG-AP-SDIFF-FIRSTN0"
+      ],
+      [
+       "a = 5, d = 3",
+       "ALG-AP-SDIFF-FIRSTN0"
+      ],
+      [
+       "a = 5, d = 2",
+       null
+      ],
+      [
+       "a = 2, d = 3",
+       "ALG-AP-SDIFF-FIRSTN0"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.3 item 8: the sum of the first n terms of an AP is Sₙ = 4n - n². What is the first term? (The first term is S₁.)",
+     "hint": "Put n = 1 in 4n - n².",
+     "check": "4*1 - 1**2 == 3 and 4*1 + 1**2 == 5 and 4*0 - 0**2 == 0",
+     "opts": [
+      [
+       "4",
+       "ALG-AP-SDIFF-FIRSTN0"
+      ],
+      [
+       "3",
+       null
+      ],
+      [
+       "0",
+       "ALG-AP-SDIFF-FIRSTN0"
+      ],
+      [
+       "5",
+       "ALG-AP-SDIFF-SUB"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 6.3 item 8: for the AP with Sₙ = 4n - n², find the sum of the first two terms and the second term.",
+     "hint": "S₂ = 4 × 2 - 2². Then a₂ = S₂ - S₁.",
+     "check": "4*2 - 2**2 == 4 and (4*2 - 2**2) - (4*1 - 1**2) == 1 and (4*3 - 3**2) - (4*2 - 2**2) == -1 and 4*2 + 2**2 == 12 and (4*2 + 2**2) - (4*1 + 1**2) == 7",
+     "opts": [
+      [
+       "S₂ = 4, a₂ = 4",
+       "ALG-AP-SDIFF-SNASAN"
+      ],
+      [
+       "S₂ = 12, a₂ = 7",
+       "ALG-AP-SDIFF-SUB"
+      ],
+      [
+       "S₂ = 4, a₂ = -1",
+       "ALG-AP-SDIFF-NPLUS"
+      ],
+      [
+       "S₂ = 4, a₂ = 1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 6.3 item 8: for the AP with Sₙ = 4n - n², find the 10th term.",
+     "hint": "a₁₀ = S₁₀ - S₉ = (40 - 100) - (36 - 81).",
+     "check": "(40 - 100) - (36 - 81) == -15 and 40 - 100 == -60 and (40 - 100) + (36 - 81) == -105 and (44 - 121) - (40 - 100) == -17 and 5 - 2*10 == -15",
+     "opts": [
+      [
+       "-60",
+       "ALG-AP-SDIFF-SNASAN"
+      ],
+      [
+       "-105",
+       "ALG-AP-SDIFF-SUB"
+      ],
+      [
+       "-15",
+       null
+      ],
+      [
+       "-17",
+       "ALG-AP-SDIFF-NPLUS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 6.3 item 8: for the AP with Sₙ = 4n - n², find the nth term aₙ.",
+     "hint": "aₙ = Sₙ - Sₙ₋₁ = (4n - n²) - [4(n - 1) - (n - 1)²]. Keep the bracket.",
+     "check": "all((4*n - n*n) - (4*(n - 1) - (n - 1)**2) == 5 - 2*n for n in range(2, 40)) and all((4*(n + 1) - (n + 1)**2) - (4*n - n*n) == 3 - 2*n for n in range(1, 40)) and all(4*n - n*n - 4*(n - 1) - (n - 1)**2 == 3 + 2*n - 2*n*n for n in range(1, 40))",
+     "opts": [
+      [
+       "4n - n²",
+       "ALG-AP-SDIFF-SNASAN"
+      ],
+      [
+       "5 - 2n",
+       null
+      ],
+      [
+       "3 - 2n",
+       "ALG-AP-SDIFF-NPLUS"
+      ],
+      [
+       "3 + 2n - 2n²",
+       "ALG-AP-SDIFF-SUB"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 6.3 item 7 (i): the nth term of an AP is aₙ = 3 + 4n. Find the sum of its first 15 terms.",
+     "hint": "a₁ = 7 and a₁₅ = 63, so S₁₅ = 15/2 (7 + 63).",
+     "check": "3 + 4*1 == 7 and 3 + 4*15 == 63 and 15*(7 + 63)//2 == 525 and 15*(7 + 63) == 1050 and 15*(2*3 + 14*4)//2 == 465",
+     "opts": [
+      [
+       "525",
+       null
+      ],
+      [
+       "63",
+       "ALG-AP-SDIFF-SNASAN"
+      ],
+      [
+       "1050",
+       "ALG-AP-SDIFF-HALFN"
+      ],
+      [
+       "465",
+       "ALG-AP-SDIFF-FIRSTN0"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Exercise 6.3 item 7 (ii): the nth term of an AP is aₙ = 9 - 5n. Find the sum of its first 15 terms.",
+     "hint": "a₁ = 4, d = -5 and a₁₅ = 9 - 75 = -66. S₁₅ = 15/2 (4 + (-66)).",
+     "check": "9 - 5*1 == 4 and 9 - 5*15 == -66 and 15*(4 - 66)//2 == -465 and 15*(2*9 + 14*(-5))//2 == -390 and (9 - 5*2) - (9 - 5*1) == -5",
+     "opts": [
+      [
+       "465",
+       "ALG-AP-SDIFF-SUB"
+      ],
+      [
+       "-465",
+       null
+      ],
+      [
+       "-66",
+       "ALG-AP-SDIFF-SNASAN"
+      ],
+      [
+       "-390",
+       "ALG-AP-SDIFF-FIRSTN0"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The sum of the first n natural numbers is 210. Find n.",
+     "hint": "n(n + 1)/2 = 210, so n(n + 1) = 420. Look for two numbers next to each other whose product is 420.",
+     "check": "20*21//2 == 210 and 14*15 == 210 and 21*20//2 == 210 and 20*20 < 420 < 21*21",
+     "opts": [
+      [
+       "14",
+       "ALG-AP-SDIFF-HALFN"
+      ],
+      [
+       "21",
+       "ALG-AP-SDIFF-NN"
+      ],
+      [
+       "20",
+       null
+      ],
+      [
+       "No whole number: n² = 420 is not a perfect square",
+       "ALG-AP-SDIFF-NN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For an AP, Sₙ = n² + 2n. Arjun says: \"The 5th term is S₅ = 25 + 10 = 35.\" Judge this.",
+     "hint": "S₅ is the sum of five terms. The 5th term alone is S₅ - S₄.",
+     "check": "5**2 + 2*5 == 35 and 4**2 + 2*4 == 24 and 35 - 24 == 11 and 6**2 + 2*6 == 48 and 3**2 + 2*3 == 15 and 35 - 15 == 20 and 4**2 - 2*4 == 8 and 35 - 8 == 27",
+     "opts": [
+      [
+       "Right",
+       "ALG-AP-SDIFF-SNASAN"
+      ],
+      [
+       "Wrong: a₅ = S₅ - S₄ = 35 - 24 = 11",
+       null
+      ],
+      [
+       "Wrong: a₅ = S₅ - S₃ = 35 - 15 = 20",
+       "ALG-AP-SDIFF-NPLUS"
+      ],
+      [
+       "Wrong: a₅ = S₅ - S₄ = 35 - 8 = 27",
+       "ALG-AP-SDIFF-SUB"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.4e",
+   "name": "Word problems on sums: TV sets, prizes, trees, logs, the spiral and the bucket-and-ball race (Example 15, Exercise 6.3 items 9 to 14)",
+   "seq": 18,
+   "mistakes": [
+    {
+     "code": "ALG-AP-SWORD-TERMVSSUM",
+     "short": "CON",
+     "text": "Gives one year's (one prize's, one row's) amount when the total is asked, or the other way round"
+    },
+    {
+     "code": "ALG-AP-SWORD-TIMES",
+     "short": "STEP",
+     "text": "Leaves out a multiplier the story needs: the 3 sections of each class, or running to each ball and back"
+    },
+    {
+     "code": "ALG-AP-SWORD-ROOTPICK",
+     "short": "CON",
+     "text": "Keeps a root of the equation that does not fit the story (a row with a negative number of logs), or keeps both"
+    },
+    {
+     "code": "ALG-AP-SWORD-DSIGN",
+     "short": "SE",
+     "text": "Takes d with the wrong sign (adds ₹20 when each prize is ₹20 less, or goes forward instead of back)"
+    },
+    {
+     "code": "ALG-AP-SWORD-FIRSTSTEP",
+     "short": "STEP",
+     "text": "Miscounts the steps or the starting value: nd for (n - 1)d, steps counted as terms, or the wrong first distance"
+    },
+    {
+     "code": "ALG-AP-SWORD-NOHALF",
+     "short": "CE",
+     "text": "Leaves out the n/2 in the sum formula"
+    },
+    {
+     "code": "ALG-AP-SWORD-PI",
+     "short": "CON",
+     "text": "Takes the wrong length for a semicircle: 2πr (a full circle) or leaves out π"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.3 item 10: ₹700 is to be given as seven cash prizes, each prize ₹20 less than the one before it. What is the first (largest) prize?",
+     "hint": "S₇ = 7/2 [2a + 6 × (-20)] = 700, so 2a - 120 = 200.",
+     "check": "7*(2*160 - 6*20)//2 == 700 and 7*(2*40 + 6*20)//2 == 700 and 700//7 == 100 and 7*(2*110 - 6*20) == 700",
+     "opts": [
+      [
+       "₹40",
+       "ALG-AP-SWORD-DSIGN"
+      ],
+      [
+       "₹100",
+       "ALG-AP-SWORD-TERMVSSUM"
+      ],
+      [
+       "₹110",
+       "ALG-AP-SWORD-NOHALF"
+      ],
+      [
+       "₹160",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.3 item 11: each section of Class I plants 1 tree, each section of Class II plants 2 trees, and so on up to Class XII. Each class has three sections. How many trees are planted in all?",
+     "hint": "One section of each class gives 1 + 2 + ... + 12. There are 3 sections.",
+     "check": "3*(12*13//2) == 234 and 12*13//2 == 78 and 3*12 == 36 and 3*12*13 == 468",
+     "opts": [
+      [
+       "78",
+       "ALG-AP-SWORD-TIMES"
+      ],
+      [
+       "36",
+       "ALG-AP-SWORD-TERMVSSUM"
+      ],
+      [
+       "468",
+       "ALG-AP-SWORD-NOHALF"
+      ],
+      [
+       "234",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 15: a factory made 550 TV sets in its first year, and the number rises by 25 every year. How many sets does it make in the 10th year?",
+     "hint": "a₁₀ = 550 + 9 × 25.",
+     "check": "550 + 9*25 == 775 and 550 + 10*25 == 800 and 5*(1100 + 9*25) == 6625 and 550 - 9*25 == 325",
+     "opts": [
+      [
+       "800",
+       "ALG-AP-SWORD-FIRSTSTEP"
+      ],
+      [
+       "6625",
+       "ALG-AP-SWORD-TERMVSSUM"
+      ],
+      [
+       "325",
+       "ALG-AP-SWORD-DSIGN"
+      ],
+      [
+       "775",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 15: the factory made 550 TV sets in the first year and 25 more in each later year (700 in the 7th year). How many sets did it make in the first 7 years together?",
+     "hint": "S₇ = 7/2 (550 + 700).",
+     "check": "550 + 6*25 == 700 and 7*(550 + 700)//2 == 4375 and 7*(550 + 700) == 8750 and isclose(7/2*(1100 + 7*25), 4462.5)",
+     "opts": [
+      [
+       "700",
+       "ALG-AP-SWORD-TERMVSSUM"
+      ],
+      [
+       "4375",
+       null
+      ],
+      [
+       "8750",
+       "ALG-AP-SWORD-NOHALF"
+      ],
+      [
+       "4462.5",
+       "ALG-AP-SWORD-FIRSTSTEP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.3 item 9: find the sum of the first 40 positive whole numbers that are divisible by 6.",
+     "hint": "They are 6, 12, ..., 240. S₄₀ = 40/2 (6 + 240).",
+     "check": "6*40 == 240 and 20*(6 + 240) == 4920 and 40*(6 + 240) == 9840 and 20*(12 + 40*6) == 5040",
+     "opts": [
+      [
+       "240",
+       "ALG-AP-SWORD-TERMVSSUM"
+      ],
+      [
+       "4920",
+       null
+      ],
+      [
+       "9840",
+       "ALG-AP-SWORD-NOHALF"
+      ],
+      [
+       "5040",
+       "ALG-AP-SWORD-FIRSTSTEP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Example 15: a factory made 600 TV sets in its 3rd year and 700 in its 7th year, the number rising by the same amount each year. How many did it make in its 1st year?",
+     "hint": "a + 2d = 600 and a + 6d = 700, so 4d = 100.",
+     "check": "(700 - 600)//4 == 25 and 600 - 2*25 == 550 and 600 - 3*25 == 525 and (700 - 600)//5 == 20 and 600 - 2*20 == 560 and 600 + 2*25 == 650",
+     "opts": [
+      [
+       "550",
+       null
+      ],
+      [
+       "525",
+       "ALG-AP-SWORD-FIRSTSTEP"
+      ],
+      [
+       "560",
+       "ALG-AP-SWORD-FIRSTSTEP"
+      ],
+      [
+       "650",
+       "ALG-AP-SWORD-DSIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 6.3 item 10: ₹700 is shared as seven prizes, each ₹20 less than the one before it. List all seven prizes, from the first.",
+     "hint": "Find the first prize from S₇ = 700, then keep taking away ₹20.",
+     "check": "160 + 140 + 120 + 100 + 80 + 60 + 40 == 700 and 7*(2*110 - 6*20) == 700 and 7*(2*170 - 7*20)//2 == 700 and 170 + 150 + 130 + 110 + 90 + 70 + 50 == 770",
+     "opts": [
+      [
+       "₹110, ₹90, ₹70, ₹50, ₹30, ₹10, -₹10",
+       "ALG-AP-SWORD-NOHALF"
+      ],
+      [
+       "₹160, ₹140, ₹120, ₹100, ₹80, ₹60, ₹40",
+       null
+      ],
+      [
+       "₹170, ₹150, ₹130, ₹110, ₹90, ₹70, ₹50",
+       "ALG-AP-SWORD-FIRSTSTEP"
+      ],
+      [
+       "₹700, ₹680, ₹660, ₹640, ₹620, ₹600, ₹580",
+       "ALG-AP-SWORD-TERMVSSUM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 6.3 item 13: 200 logs are stacked with 20 in the bottom row, 19 in the row above, 18 in the next, and so on. In how many rows are they placed, and how many logs are in the top row?",
+     "hint": "n/2 [40 - (n - 1)] = 200 gives n² - 41n + 400 = 0. A row cannot hold a negative number of logs.",
+     "check": "16*(40 - 15)//2 == 200 and 25*(40 - 24)//2 == 200 and 20 - 15 == 5 and 20 - 24 == -4 and 20 - 16 == 4 and 41*41 - 4*200 == 881",
+     "opts": [
+      [
+       "16 rows or 25 rows; both fit",
+       "ALG-AP-SWORD-ROOTPICK"
+      ],
+      [
+       "16 rows; 4 logs in the top row",
+       "ALG-AP-SWORD-FIRSTSTEP"
+      ],
+      [
+       "No whole number of rows fits",
+       "ALG-AP-SWORD-NOHALF"
+      ],
+      [
+       "16 rows; 5 logs in the top row",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 6.3 item 14: in a bucket-and-ball race, the bucket is 5 m from the first ball and the balls are 3 m apart in a straight line; there are ten balls. A runner starts at the bucket, runs to a ball, brings it back to the bucket, and does this for every ball. How far does she run in all?",
+     "hint": "To the balls: 5, 8, 11, ... m (10 terms). Each trip is there and back, so double the sum.",
+     "check": "5 + 9*3 == 32 and 2*(10*(5 + 32)//2) == 370 and 10*(5 + 32)//2 == 185 and 2*(10*(3 + 30)//2) == 330 and 2*10*(5 + 32) == 740",
+     "opts": [
+      [
+       "185 m",
+       "ALG-AP-SWORD-TIMES"
+      ],
+      [
+       "370 m",
+       null
+      ],
+      [
+       "330 m",
+       "ALG-AP-SWORD-FIRSTSTEP"
+      ],
+      [
+       "740 m",
+       "ALG-AP-SWORD-NOHALF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Exercise 6.3 item 12: a spiral is made of 13 semicircles, one after another, with radii 0.5 cm, 1.0 cm, 1.5 cm, 2.0 cm, ... Taking π = 22/7, and a semicircle of radius r having length πr, find the total length of the spiral.",
+     "hint": "Length = π × (0.5 + 1.0 + ... + 6.5). The radii are an AP with 13 terms.",
+     "check": "isclose(0.5 + 12*0.5, 6.5) and isclose(13/2*(0.5 + 6.5), 45.5) and isclose(22/7*45.5, 143) and isclose(2*22/7*45.5, 286) and isclose(22/7*6.5, 143/7)",
+     "opts": [
+      [
+       "286 cm",
+       "ALG-AP-SWORD-PI"
+      ],
+      [
+       "45.5 cm",
+       "ALG-AP-SWORD-PI"
+      ],
+      [
+       "143 cm",
+       null
+      ],
+      [
+       "143/7 cm (about 20.4 cm)",
+       "ALG-AP-SWORD-TERMVSSUM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Exercise 6.3 item 13 (200 logs: 20 in the bottom row, 19 above it, and so on). Ravi gets n² - 41n + 400 = 0, so n = 16 or n = 25, and says: \"The logs can be in 16 rows or in 25 rows.\" Judge this.",
+     "hint": "Work out the top row for each answer: 20 - (n - 1).",
+     "check": "16*16 - 41*16 + 400 == 0 and 25*25 - 41*25 + 400 == 0 and 20 - 15 == 5 and 20 - 24 == -4 and 41*41 - 4*200 == 881",
+     "opts": [
+      [
+       "Right: both roots of the equation are answers",
+       "ALG-AP-SWORD-ROOTPICK"
+      ],
+      [
+       "Wrong: only 25 rows, because more rows hold more logs",
+       "ALG-AP-SWORD-ROOTPICK"
+      ],
+      [
+       "Wrong: the equation should be n(41 - n) = 200",
+       "ALG-AP-SWORD-NOHALF"
+      ],
+      [
+       "Wrong: 25 rows would need a top row of 20 - 24 = -4 logs, so only 16 rows fit (5 logs on top)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Example 15: the factory made 550 TV sets in year 1, rising by 25 each year, so 700 in year 7. Sita says: \"In the first 7 years it made 7 × 700 = 4900 sets.\" Judge this.",
+     "hint": "Did every one of the 7 years make 700 sets?",
+     "check": "7*700 == 4900 and 7*(550 + 700)//2 == 4375 and 7*(550 + 700) == 8750 and isclose(7/2*(550 + 725), 4462.5) and 550 + 7*25 == 725",
+     "opts": [
+      [
+       "Right",
+       "ALG-AP-SWORD-TERMVSSUM"
+      ],
+      [
+       "Wrong: S₇ = 7 × (550 + 700) = 8750",
+       "ALG-AP-SWORD-NOHALF"
+      ],
+      [
+       "Wrong: S₇ = 7/2 (550 + 725) = 4462.5",
+       "ALG-AP-SWORD-FIRSTSTEP"
+      ],
+      [
+       "Wrong: the earlier years made fewer; S₇ = 7/2 (550 + 700) = 4375",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

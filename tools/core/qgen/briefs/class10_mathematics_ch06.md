@@ -40,9 +40,9 @@ checker. Where they do not, no question copies it.
 | C | 13 | 6.3f | Word problems on the nth term: simple interest, rows of plants, a yearly salary rise (Examples 9 and 10, Exercise 6.2 item 17) | 12 questions drafted |
 | C | 14 | 6.4a | Sum of the first n terms: Gauss's pairing and Sₙ = n/2 [2a + (n - 1)d] (Hema's money box, Do This p. 147) | 12 questions drafted |
 | C | 15 | 6.4b | Sum using the last term: Sₙ = n/2 (a + l) (Exercise 6.3 items 1 and 2) | 12 questions drafted |
-| D | 16 | 6.4c | Finding n, d or a from a given sum (Examples 11 and 12, Exercise 6.3 items 3 to 6) | to do |
-| D | 17 | 6.4d | Sum of the first n natural numbers; aₙ = Sₙ - Sₙ₋₁ (Examples 13 and 14, Exercise 6.3 items 7 and 8) | to do |
-| D | 18 | 6.4e | Word problems on sums: TV sets, prizes, trees, logs, the bucket-and-ball race (Example 15, Exercise 6.3 items 9 to 14) | to do |
+| D | 16 | 6.4c | Finding n, d or a from a given sum (Examples 11 and 12, Exercise 6.3 items 3 to 6) | 12 questions drafted |
+| D | 17 | 6.4d | Sum of the first n natural numbers; aₙ = Sₙ - Sₙ₋₁ (Examples 13 and 14, Exercise 6.3 items 7 and 8) | 12 questions drafted |
+| D | 18 | 6.4e | Word problems on sums: TV sets, prizes, trees, logs, the bucket-and-ball race (Example 15, Exercise 6.3 items 9 to 14) | 12 questions drafted |
 | E | 19 | 6.5a | What a GP is: a, ar, ar², ... and the common ratio r (the examples of section 6.5) | to do |
 | E | 20 | 6.5b | Is the list a GP? Finding r (Do This p. 153, Examples 18 and 19, Exercise 6.4 item 3) | to do |
 | E | 21 | 6.5c | Writing a GP from a and r; GPs in situations (Examples 16 and 17, Exercise 6.4 items 1, 2 and 4) | to do |
@@ -51,10 +51,10 @@ checker. Where they do not, no question copies it.
 | F | 24 | 6.6c | Finding the GP from two of its terms (Example 22, Exercise 6.5 items 5 to 7) | to do |
 
 At 5 Easy + 4 Medium + 3 Hard, 24 topics are 288 questions: A 60, B 60, C 60, D 36, E 36, F 36.
-Blocks A (60), B (60) and C (60) are drafted: 180 questions. Blocks D to F are left.
+Blocks A (60), B (60), C (60) and D (36) are drafted: 216 questions. Blocks E and F are left.
 No topic is blocked for pictures so far. Exercise 6.3 item 12 (the spiral of semicircles), item 13 (the logs)
-and item 14 (the bucket-and-ball race) come with pictures; when Block D is reached, use them only if the words
-alone carry the numbers, otherwise leave those items out. The matchstick activity on p. 133 gives no numbers
+and item 14 (the bucket-and-ball race) come with pictures; in Block D they are used because the words alone carry
+every number (see point 3 under "Block D briefs"). The matchstick activity on p. 133 gives no numbers
 and is not used.
 
 Notes for the later blocks (from the first reading; re-read the pages before writing):
@@ -339,3 +339,69 @@ For a teacher to confirm from the printed book:
 - Medium tests: item 2 (iii), the two-digit multiples of 3, the sum and d of a 12-term AP, the odd numbers to 99.
 - Hard tests: the last term from the sum, judging Meena's 12 terms, judging Ramu's signs.
 - Named mistakes: NOCOUNT, HALFL, LASTD, SIGNL, WHENUSE, AVG.
+
+## Block D briefs
+
+Textbook facts used (pp. 147-151): the remark that the nth term is the sum of the first n terms minus the sum of the
+first (n - 1) terms, aₙ = Sₙ - Sₙ₋₁; Example 11 (S₁₄ = 1050, a = 10: d = 10, a₂₀ = 200); Example 12 (24, 21, 18, ...
+with sum 78: n² - 17n + 52 = 0, n = 4 or 13, and the book's two remarks: the first 4 and the first 13 terms both add
+to 78, because the 5th to 13th terms add to zero); Example 13 (1 + 2 + ... + 1000 = 500500; 1 + 2 + ... + n =
+n(n + 1)/2); Example 14 (aₙ = 3 + 2n: 5, 7, 9, ..., S₂₄ = 672); Example 15 (TV sets: 600 in year 3, 700 in year 7,
+d = 25, a = 550, 775 in year 10, 4375 in the first 7 years); Exercise 6.3 items 3 (i) to (vii), 4 to 14.
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 6.3. The answers used here are worked out and recomputed by the
+   checker: item 3 (i) n = 16, S₁₆ = 440; (ii) d = 7/3, S₁₃ = 273; (iii) a = 4, S₁₂ = 246; (iv) d = -1, a₁₀ = 8;
+   (v) n = 5, aₙ = 34; (vi) n = 7, a = -8; (vii) a = 4; item 4: 38 terms, sum 6973; item 5: 5610; item 6: Sₙ = n²;
+   item 7 (i) 525, (ii) -465; item 8: S₁ = 3, S₂ = 4, a₂ = 1, a₃ = -1, a₁₀ = -15, aₙ = 5 - 2n; item 9: 4920;
+   item 10: ₹160, 140, 120, 100, 80, 60, 40; item 11: 234 trees; item 12: 143 cm; item 13: 16 rows, 5 logs on top;
+   item 14: 370 m.
+2. Item 3 (vi) reads "Sₙ = –14" online, with the minus sign kept; the answer n = 7, a = -8 depends on it.
+3. Items 12 and 14 come with a figure in the book. Every number is in the words (the radii 0.5, 1.0, 1.5, ... cm, 13
+   semicircles, π = 22/7; the bucket 5 m from the first ball, the balls 3 m apart, ten balls), so they are used, with
+   the picture described in words: 6.4e question 10 tells the student that a semicircle of radius r has length πr, and
+   question 9 says the runner brings each ball back to the bucket one at a time (the book's hint: 2 × 5 + 2 × (5 + 3)
+   for the first two balls). Item 13 (the logs) has no picture that the question needs.
+4. Item 13: the equation n² - 41n + 400 = 0 has the roots 16 and 25. The book prints no answer; 25 is thrown out here
+   because the top row would have -4 logs. Example 12 keeps both of its roots; 6.4c question 7 and 6.4e questions 8
+   and 11 rest on that difference (both terms can be counted in Example 12; a row of logs cannot be negative).
+5. Our own numbers, all recomputed: 1 + 2 + ... + n = 210 (n = 20; 6.4d question 11); Sₙ = n² + 2n and its 5th term
+   11 (6.4d question 12); Venu's 37 terms for item 4 (6.4c question 12); Sita's 7 × 700 for Example 15 (6.4e
+   question 12).
+6. 6.4d question 3 asks for aₙ = Sₙ - Sₙ₋₁ "for n = 2, 3, 4, ..."; the book's remark has no such words (for n = 1,
+   S₀ would have to be taken as 0). Added after the blind solve.
+7. 6.4d question 5 keeps the book's own note "(the first term is S₁)" in the question, as the book does in item 8.
+8. Subscripts (S₁₄, a₂₀, Sₙ₋₁), the raised 2 (n²) and the ₹ sign are typed as special characters. Check that they show
+   properly on the school's phones.
+9. The blind solver (a separate agent, without the key) agreed with the key on 36 of 36 and found no question with no
+   correct option or two defensible options. Its two wording points were taken: point 6 above, and the hint of 6.4c
+   question 7 now says why 13 terms can also give 78.
+10. Questions that give away one another (the quiz picker must not serve them in one sitting): 6.4e question 7 with
+    question 1 (₹160); 6.4e question 4 with question 12 (4375); 6.4e question 8 with question 11 (16 rows, 5 on top);
+    6.4e question 3 with question 6 (a = 550, d = 25); 6.4d questions 5, 6, 7 and 8 (all Sₙ = 4n - n²); 6.4c question
+    12 with nothing else in this block. Across blocks: 6.4c question 5 and Block C's 6.4a use different sums; 6.4e
+    question 2 (1 + ... + 12) and 6.4d question 2 both use the natural-number sum.
+
+### 6.4c Finding n, d or a from a given sum
+- Core idea: write Sₙ = n/2 [2a + (n - 1)d] (or n/2 (a + l)) with the known values and solve for the unknown; two facts give two equations in a and d.
+- Must know: keep the n/2; (n - 1)d, with the + 1 when counting terms; an equation for n can have two roots: keep only counting numbers, and check whether both fit (Example 12 keeps both); give the value the question asks for, not a middle value.
+- Easy tests: Exercise 6.3 item 3 (i), (ii), (iii), (vii); d in Example 11.
+- Medium tests: item 5, Example 12, item 3 (iv) and (v).
+- Hard tests: item 3 (vi), item 6, judging Venu's 37 terms in item 4.
+- Named mistakes: HALF, NMINUS, ONEROOT, SIGN, SUMTERM, ALG, ANSWER.
+
+### 6.4d Sum of the first n natural numbers; aₙ = Sₙ - Sₙ₋₁
+- Core idea: 1 + 2 + ... + n = n(n + 1)/2; from a formula for Sₙ the terms are got by subtraction, aₙ = Sₙ - Sₙ₋₁; from a formula for aₙ, put n = 1, 2 to get a and d.
+- Must know: S₁ = a₁; S₂ is the sum of two terms, not the second term; keep Sₙ₋₁ in brackets; the number standing alone in 3 + 2n is not the first term.
+- Easy tests: the formula, Example 13 (i), the remark, Example 14 (a and d), item 8 (first term).
+- Medium tests: item 8 (S₂ and a₂, a₁₀, aₙ), item 7 (i).
+- Hard tests: item 7 (ii), n from 1 + ... + n = 210, judging Arjun's a₅ = S₅.
+- Named mistakes: NN, HALFN, SNASAN, NPLUS, FIRSTN0, SUB.
+
+### 6.4e Word problems on sums
+- Core idea: name a, d and n from the story; decide whether one term or the total is asked; then use aₙ or Sₙ.
+- Must know: a prize ₹20 less means d = -20; three sections multiply the trees by 3; each ball is a trip there and back; a semicircle of radius r is πr long; a root that gives a negative row is thrown out.
+- Easy tests: item 10 (first prize), item 11, Example 15 (10th year and 7 years), item 9.
+- Medium tests: Example 15 (first year), item 10 (all prizes), item 13, item 14.
+- Hard tests: item 12, judging Ravi on the logs, judging Sita on the TV sets.
+- Named mistakes: TERMVSSUM, TIMES, ROOTPICK, DSIGN, FIRSTSTEP, NOHALF, PI.
