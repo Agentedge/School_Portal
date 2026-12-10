@@ -60,7 +60,7 @@ At 5 Easy + 4 Medium + 3 Hard, this chapter is 276 questions. All 23 topics are 
 - Easy tests: the rule in words, short two- and three-step runs, the next step.
 - Medium tests: longer runs, word problems that need "the largest number that divides both", finding a mistake.
 - Hard tests: working backwards from the steps, three numbers, judging a faulty method that lands on the right answer.
-- Named mistakes: STOPEARLY, QUOT, SMALLER, WRONGDIV, CALC.
+- Named mistakes: STOPEARLY, QUOT, SMALLER, WRONGDIV, DROPREM (added in the back-check: leaves the remainder out when building a number back from a step), CALC.
 
 ### 1.1c Forms of positive integers
 - Core idea: dividing by b sorts every positive integer into exactly b forms: bq, bq + 1, ..., bq + (b - 1).
@@ -68,7 +68,7 @@ At 5 Easy + 4 Medium + 3 Hard, this chapter is 276 questions. All 23 topics are 
 - Easy tests: the forms for b = 2 and b = 3, odd and even forms, placing a number in a form.
 - Medium tests: remainder of a square, forms of squares, odd integers as 6q + 1, 6q + 3, 6q + 5.
 - Hard tests: forms of cubes, exactly one of n, n + 2, n + 4 divisible by 3, judging an incomplete proof.
-- Named mistakes: REMRANGE, ODDEVEN, ONECASE, SAMEREM, QDEP, SQEXP, CALC.
+- Named mistakes: REMRANGE, ODDEVEN, ONECASE, SAMEREM, QDEP, SQEXP, DROPCONST (added in the back-check: forgets the constant term after expanding, so calls the number a multiple of 3), CALC.
 
 ## Block B briefs
 
@@ -212,3 +212,19 @@ For a teacher to confirm from the printed book (the online copy loses many symbo
 - Medium tests: log (8/27), 2 log 3 - 3 log 2, log (x^2 y^3 z^4), finding x as in Example 14.
 - Hard tests: solving 2^(x+1) = 3^x, judging log (xy^2) = 2 log (xy), the identity from x^2 + y^2 = 25xy (Exercise 1.5 item 5).
 - Named mistakes: POWLOG, COEFIN, DROPCOEF, ALLPOW, SIGN, RATIO, INVERSE, CALC.
+
+## Back-check (CONTRACT.md rule 15, done after drafting)
+
+### Block A (10 Dec 2026): blind solve 36 of 36; tag check 97 of 108, 10 changed
+- 1.1a q1 D (0 ≤ r < q): tag SWAPQR to SWAPAB. The option compares r with the quotient in place of the divisor.
+- 1.1a q5 C (q = 17, r = 0): tag CALC to SWAPAB. The student puts the divisor 17 in the quotient's place.
+- 1.1a q9 D (infinitely many remainders): tag SWAPQR to REMBIG. Only a student who lets the remainder be as big as he likes gets no limit.
+- 1.1b q4 C (divide 102 by 3): tag QUOT to WRONGDIV. Dividing the remainder by the quotient is the wrong pair, as WRONGDIV says.
+- 1.1b q6 C: option 17 replaced by 255 (SMALLER). No named mistake gave 17; it is only a smaller common factor.
+- 1.1b q9 D: option 85 litres replaced by 40 litres (CALC: 850 - 680 slipped to 160 gives 680 = 160 × 4 + 40, 160 = 40 × 4). No named mistake gave 85.
+- 1.1b q10 B (a = 126): new named mistake NUM-REAL-EUC-DROPREM (STEP) for this topic; it was tagged CALC, but 63 × 2 without the 21 is the remainder left out, not a slip.
+- 1.1c q2 D (3q + 1 as the odd form): tag ODDEVEN to ONECASE. 3q + 1 is odd only for some q (q = 0 gives 1), the same reasoning as q3 C.
+- 1.1c q6 D (remainder 0): new named mistake NUM-REAL-FORM-DROPCONST (STEP). Checking any one value gives 1, so ONECASE could not lead to 0; forgetting the 4 in 9q² + 12q + 4 does.
+- 1.1c q7 D: option "3m + 1 or 3m + 2" (tagged CALC, needed two mistakes at once) replaced by "3m + 1 only" (REMRANGE: leaves remainder 0 out, so only 3q + 1 and 3q + 2 are squared).
+- Kept: 1.1c q2 B (2q + 2) stays REMRANGE, though the agent said ODDEVEN. 2q + 2 is not a division-algorithm form at all (remainder 2 equals the divisor), and A (2q) already carries ODDEVEN.
+- Kept, from the solver's notes: 1.1c q1 B and q9 D list true but redundant forms (2q + 2, 6q + 7). The stems say "using the division algorithm", which needs 0 ≤ r < b, so they are not its forms; the solver also chose the keyed answer.
