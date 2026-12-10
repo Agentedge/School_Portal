@@ -38,11 +38,11 @@ teacher to confirm" and no question copies it. The online copy prints no answers
 | C | 12 | 5.3g | Word problems solved by factorisation: right triangle, rectangle, triangle (Exercise 5.2 items 4, 6, 7) | 12 questions drafted |
 | C | 13 | 5.3h | Word problems solved by factorisation: cost of articles, boys and girls (Exercise 5.2 items 5 and 9) | 12 questions drafted |
 | C | 14 | 5.3i | Word problems solved by factorisation: two trains at right angles, motor boat (Exercise 5.2 items 8 and 10) | 12 questions drafted |
-| D | 15 | 5.4a | Equations of the kind x² = k and (x + p)² = k: two roots (Sunita's age, (x + 2)² = 9) | to do |
-| D | 16 | 5.4b | Making a perfect square: adding the square of half the coefficient of x | to do |
-| D | 17 | 5.4c | Solving by completing the square: the five steps (Example 6, Do This p. 117) | to do |
-| D | 18 | 5.4d | When completing the square shows that there are no real roots (Example 7) | to do |
-| D | 19 | 5.4e | The quadratic formula: where it comes from and what it says | to do |
+| D | 15 | 5.4a | Equations of the kind x² = k and (x + p)² = k: two roots (Sunita's age, (x + 2)² = 9) | 12 questions drafted |
+| D | 16 | 5.4b | Making a perfect square: adding the square of half the coefficient of x | 12 questions drafted |
+| D | 17 | 5.4c | Solving by completing the square: the five steps (Example 6, Do This p. 117) | 12 questions drafted |
+| D | 18 | 5.4d | When completing the square shows that there are no real roots (Example 7) | 12 questions drafted |
+| D | 19 | 5.4e | The quadratic formula: where it comes from and what it says | 12 questions drafted |
 | E | 20 | 5.4f | Using the quadratic formula (Example 8, Exercise 5.3 items 1 and 2) | to do |
 | E | 21 | 5.4g | Equations with 1/x that become quadratic (Example 12, Exercise 5.3 item 3) | to do |
 | E | 22 | 5.4h | Word problems: integers, marks, areas and fields (Examples 9 and 10, Exercise 5.3 items 5, 6, 7, 11) | to do |
@@ -54,8 +54,8 @@ teacher to confirm" and no question copies it. The online copy prints no answers
 | F | 28 | 5.5d | Finding k so that the roots are equal (Exercise 5.4 item 2) | to do |
 | F | 29 | 5.5e | Is the situation possible? Using the discriminant on a story (Example 15, Exercise 5.4 items 3, 4, 5) | to do |
 
-At 5 Easy + 4 Medium + 3 Hard, 29 topics are 348 questions. Blocks A (60), B (60) and C (48) are drafted: 168 questions.
-Blocks D (60), E (60) and F (60) are left.
+At 5 Easy + 4 Medium + 3 Hard, 29 topics are 348 questions. Blocks A (60), B (60), C (48) and D (60) are drafted:
+228 questions. Blocks E (60) and F (60) are left.
 No topic of this chapter is blocked for pictures so far. Section 5.5 shows three small pictures of curves (two
 points, one point, no point on the X-axis); topic 5.5c can be asked in words. If the pictures on the printed page
 carry more than that, mark 5.5c blocked when Block F is reached.
@@ -394,3 +394,115 @@ For a teacher to confirm from the printed book:
 - Medium tests: the trains' equation simplified, the two speeds, the boat's equation, its standard form.
 - Hard tests: the time of the upstream part, two cyclists with new numbers, judging "48 km in 6 hours is 8 km/h".
 - Named mistakes: DIST, PYTH, STREAM, TIME, SIGN, CALC, NOTASKED, KEEPNEG.
+
+## Block D briefs
+
+Textbook facts used (pp. 113-119): the opening remark that x² + 4x - 4 = 0 cannot be split with integers (no
+integers p and q with p + q = 4 and pq = -4), so another method is needed; Sunita's age (the product of her age
+two years ago and her age four years from now is one more than twice her present age: (x - 2)(x + 4) = 2x + 1,
+x² + 2x - 8 = 2x + 1, x² - 9 = 0, x = 3 or -3, age is positive, so 3 years); (x + 2)² - 9 = 0 (x + 2 = 3 or
+x + 2 = -3; roots 1 and -5); x² + 4x - 4 = 0 (x² + 4x = 4; x² + 2·x·2 has the pattern a² + 2ab, so b² = 2² = 4 is
+added to both sides; (x + 2)² = 8; x = -2 + 2√2 or -2 - 2√2); 3x² - 5x + 2 = 0 (divide by 3; x² - (5/3)x = -2/3;
+add (5/6)² = 25/36 to both sides; (x - 5/6)² = 1/36; x = 1 or x = 2/3); the five steps (divide each side by a;
+move the constant c/a to the right side; add the square of half of b/a to both sides; write the left side as a
+square and simplify the right side; solve); Example 6 (5x² - 6x - 2 = 0; x² - (6/5)x = 2/5; add (3/5)² = 9/25;
+(x - 3/5)² = 19/25; x = (3 + √19)/5 or (3 - √19)/5); Example 7 (4x² + 3x + 5 = 0; x² + (3/4)x = -5/4; add
+(3/8)² = 9/64; (x + 3/8)² = -71/64; a square cannot be negative for any real x, so there are no real roots); the
+Do This on p. 117 (x² - 10x + 9 = 0, x² - 5x + 5 = 0, x² + 7x - 6 = 0); the derivation of the quadratic formula
+(the same five steps on ax² + bx + c = 0: (x + b/(2a))² = (b² - 4ac)/(4a²); taking square roots gives
+x = (-b ± √(b² - 4ac))/(2a); when b² - 4ac is less than 0 the equation has no real roots; the name "quadratic
+formula"); and the numbers of Example 8 (2x² + x - 528 = 0; x = (-1 ± 65)/4; 16 or -33/2). The story of
+Example 8 and every other use of the formula belong to Block E.
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for the Do This on p. 117, and a minus sign is lost in each of its three
+   items. They are read as x² - 10x + 9 = 0, x² - 5x + 5 = 0 and x² + 7x - 6 = 0. The answers used here are worked
+   out and recomputed by the checker: (i) 9 and 1; (ii) (x - 5/2)² = 5/4 (its roots, (5 + √5)/2 and (5 - √5)/2, are
+   not asked); (iii) (-7 + √73)/2 and (-7 - √73)/2. Please compare with the page.
+2. The plus-or-minus sign and the root signs are lost online on every page of this section. The lines are read
+   from the steps beside them: x = 3 or -3 for Sunita; x + 2 = 3 or -3; the roots of x² + 4x - 4 = 0 as -2 + 2√2
+   and -2 - 2√2 (the online copy prints "x = -2 2 2"); the roots of Example 6 as (3 + √19)/5 and (3 - √19)/5.
+3. Example 7: the sign in front of 71/64 is lost online. -5/4 + 9/64 = -71/64 is worked out here and recomputed
+   by the checker, and it fits the book's next sentence (a square cannot be negative).
+4. The fractions of 3x² - 5x + 2 = 0 and of Examples 6 and 7 print as loose numbers online. They are read as
+   25/36 and 1/36; 9/25 and 19/25; 9/64. Each is recomputed by the checker.
+5. Step 3 prints online as "add (1/2 × b/a)² to both sides". The questions say "the square of b/(2a)" or "the
+   square of half the coefficient of x".
+6. The lines of the derivation on pp. 117-118 are scrambled online. The right side (b² - 4ac)/(4a²) and the
+   formula itself are read from the pieces that remain and are checked with the numbers of Example 8 and of
+   3x² - 5x + 2 = 0. Please confirm 5.4e questions 1, 3 and 6 against the page.
+7. The online copy says the formula gives the roots "if b² - 4ac > 0"; "not less than 0" is probably meant. No
+   question here asks about b² - 4ac = 0. 5.4e question 7 asks only what the book says for "less than 0" (no
+   real roots). Equal roots are left for Block F (section 5.5).
+8. The fractions in the formula are typed on one line with brackets: (-b ± √(b² - 4ac)) / (2a). Check how this
+   reads on a phone; a stacked fraction would be better if the quiz screen can show one.
+9. Our own equations of the same kind as the book's, all recomputed: x² = 9; (x - 3)² = 16; 3x² - 48 = 0; Ravi
+   (the product of his age 3 years ago and 3 years from now is 40; 7 years); (x + p)² = k with the roots 2 and -8;
+   (x - 1)² = k with one root 4; x² + 6x, x² - 10x and x² + 5x made into squares; x² - 6x = 7; x² + bx + 49;
+   x² + 4x + c = 0 leading to (x + 2)² = 9; x² - 3x = 1; (x - 4)² = 5 worked backwards; x² + 2x + 5 = 0;
+   x² + 4x + 5 = 0 (the book has it in Example 11), x² + 4x + 3 = 0 and x² + 4x + 4 = 0; x² - 6x + 10 = 0 and
+   x² - 6x + 8 = 0; (x + 3)² = k; x² + 6x + c = 0; x² - 6x + 7 = 0 found from (6 ± √8)/2.
+10. Questions that go a little beyond the book's words on these pages. Hold them back if they are too early:
+    5.4d questions 11 and 12 (for which k or c there are no real roots; the book does this with the discriminant
+    in section 5.5); 5.4d questions 2 and 8, where a wrong option has a square equal to 0 (x² = 0 and
+    x² + 4x + 4 = 0, one root taken twice); 5.4e questions 8, 9, 10 and 12, which put numbers into the formula
+    before Example 8, the book's first use of it; 5.4e question 11 (the two roots of the formula add up to -b/a;
+    the book has this for the zeroes of a polynomial in Chapter 3 and in Optional Exercise items 5 and 6).
+11. 5.4a question 7 and 5.4b question 5 give reasons the book uses without stating (3 and -3 both give 9 when
+    squared; the same number is added to both sides so that they stay equal).
+12. The raised 2 (²), the root sign √, the sign ±, the multiplication sign × and the dot · are typed as special
+    characters. Check that they show properly on the school's phones.
+13. The blind solver (a separate agent, without the key) agreed with the key on 60 of 60. It found no question
+    with a wrong number, no question without a right option and none with a second defensible option. The
+    wordings it found loose were changed: 5.4a question 11 and 5.4b question 11 (the right option was the
+    longest); 5.4d question 1 (the four options now all begin "Because"); 5.4d question 9 (the question gave the
+    completed squares, which made it too easy; it now gives only the two equations); 5.4d question 10 (a wrong
+    option began "Wrong for another reason"); 5.4e questions 1, 3, 6, 7 and 11 ("/2a" is now "/(2a)" and "/4a²"
+    is now "/(4a²)"); 5.4e question 11 (it now begins "When the equation has real roots").
+14. Many questions use the same few equations, and one can give away another: Sunita (5.4a questions 2, 3
+    and 4); (x + 2)² = 9 (5.4a questions 5, 7 and 11; 5.4b question 10; 5.4e question 9); x² + 4x - 4 = 0 (5.4b
+    questions 5 and 6; 5.4c question 5; 5.4d question 8; 5.4e question 8); 3x² - 5x + 2 = 0 (5.4b question 12;
+    5.4c question 9; also Block B); x² - 10x + 9 = 0 (5.4c questions 2, 3, 4 and 10; 5.4e question 10);
+    5x² - 6x - 2 = 0 (5.4c questions 1, 8 and 12); x² - 5x + 5 = 0 (5.4c question 6); Example 7 (5.4d questions
+    1, 3, 4, 5, 6 and 10); 2x² + x - 528 = 0 (5.4e question 4, and the plot questions of Blocks A and B). The
+    quiz picker must not serve two of them in one sitting.
+
+### 5.4a Equations of the kind x² = k and (x + p)² = k: two roots
+- Core idea: when the unknown sits inside one square, take the square root of both sides; a positive number has two square roots, so there are two lines and two roots.
+- Must know: x² = 9 gives 3 and -3; (x + 2)² = 9 gives x + 2 = 3 or x + 2 = -3, so 1 and -5; (x + 2)² is not x² + 4; the number in the bracket changes sign when it crosses over; a story (an age) may leave out the negative root.
+- Easy tests: the roots of x² = 9, Sunita's equation, its simplified form, her age, the roots of (x + 2)² = 9.
+- Medium tests: (x - 3)² = 16, why there are two lines, 3x² - 48 = 0, Ravi's age.
+- Hard tests: p and k from the roots 2 and -8, judging "x² + 4 = 9", the other root of (x - 1)² = k when one root is 4.
+- Named mistakes: ONEROOT, HALVE, SIGNP, ROOTP, KEEPNEG, EXPAND, STORY.
+
+### 5.4b Making a perfect square: adding the square of half the coefficient of x
+- Core idea: x² + bx becomes a perfect square when the square of half of b is added: x² + 4x + 4 = (x + 2)². In an equation the same number is added to both sides.
+- Must know: halve first, then square; the number added is positive even when the coefficient is negative; the bracket holds half the coefficient with its sign; fractions are halved and squared in the same way (5/3 gives 5/6 and 25/36); divide by the coefficient of x² first.
+- Easy tests: spotting a perfect square, the number for x² + 6x, the bracket for x² + 4x + 4, the number for x² - 10x, why both sides.
+- Medium tests: x² + 4x = 4 after adding, the number for x² + 5x, x² - 6x = 7, b in x² + bx + 49.
+- Hard tests: c from (x + 2)² = 9, judging "(x - 3)² = 10" for x² - 3x = 1, the number and the bracket for 3x² - 5x + 2 = 0.
+- Named mistakes: NOHALF, NOSQUARE, DOUBLE, SIGN, ONESIDE, FRAC, LEAD.
+
+### 5.4c Solving by completing the square: the five steps
+- Core idea: divide by a, move the constant, add the square of half the coefficient of x to both sides, write the square, take square roots: this solves any quadratic equation that has real roots, also when it cannot be factorised easily.
+- Must know: the order of the steps; the constant changes sign when it crosses over; the number is added to both sides; two square roots; the sign when the number leaves the bracket; √8 = 2√2 and √(19/25) = √19/5.
+- Easy tests: the first step for 5x² - 6x - 2 = 0, moving the constant of x² - 10x + 9 = 0, its square, its roots, the roots from (x + 2)² = 8.
+- Medium tests: the square for x² - 5x + 5 = 0, the roots of x² + 7x - 6 = 0, the square for Example 6, comparing with factorisation for 3x² - 5x + 2 = 0.
+- Hard tests: judging a solution that adds 25 to one side only, b and c from (x - 4)² = 5, the roots of Example 6.
+- Named mistakes: ORDER, CONST, ADD, ONEROOT, BACK, ROOT.
+
+### 5.4d When completing the square shows that there are no real roots
+- Core idea: if the completed square has a negative number on the right side, no real x fits, because the square of a real number is 0 or positive; the equation then has no real roots.
+- Must know: Example 7 step by step (x² + (3/4)x = -5/4, add 9/64, -71/64); "no real roots" is not "the root is 0" and not "negative roots"; the sign of the constant when it crosses over decides the result; the look of an equation does not decide.
+- Easy tests: why a square is not negative, picking the equation with no real roots, the first lines of Example 7, the number added, -5/4 + 9/64.
+- Medium tests: what (x + 3/8)² = -71/64 tells us, x² + 2x + 5 = 0, choosing among four equations that begin x² + 4x, x² - 6x + 10 = 0 against x² - 6x + 8 = 0.
+- Hard tests: judging a lost minus sign in Example 7, the k for which (x + 3)² = k has no real roots, the c for which x² + 6x + c = 0 has none.
+- Named mistakes: NEGSQ, SIGN, ZERO, LOOKS, CALC, NEGROOT.
+
+### 5.4e The quadratic formula: where it comes from and what it says
+- Core idea: the five steps done once on ax² + bx + c = 0 give x = (-b ± √(b² - 4ac))/(2a), so the formula is completing the square done for every equation at once.
+- Must know: it starts with -b; b² - 4ac is under the root; all of -b ± the root is divided by 2a; ± means two roots; the step (x + b/(2a))² = (b² - 4ac)/(4a²); no real roots when b² - 4ac is less than 0; the formula and completing the square give the same roots.
+- Easy tests: the formula, how the book gets it, what is added in the derivation, the two values of (-1 ± 65)/4, what ± means.
+- Medium tests: the right side of the derivation, b² - 4ac less than 0, putting a = 1, b = 4, c = -4 in, the formula on x² + 4x - 5 = 0 against (x + 2)² = 9.
+- Hard tests: judging "10 ± 8/2", the sum of the two roots, finding the equation from (6 ± √8)/2.
+- Named mistakes: MINUSB, DENOM, DISC, ORIGIN, ONEROOT, DERIV, NEG.

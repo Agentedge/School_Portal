@@ -1,0 +1,1711 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 5,
+ "chapter_name": "Quadratic Equations",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 5.4 Solution of a quadratic equation by completing the square (pp. 113-119): Sunita's age, (x + 2)² = 9, x² + 4x - 4 = 0, 3x² - 5x + 2 = 0, the five steps, Examples 6 and 7, the Do This on p. 117, the derivation of the quadratic formula and the numbers of Example 8. The online copy loses the plus-or-minus sign, the root signs and most fraction bars on these pages and prints no answers for the Do This. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "D - equations of the kind (x + p)² = k, making a perfect square, solving by completing the square, when there are no real roots, where the quadratic formula comes from",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "5.4a",
+   "name": "Equations of the kind x² = k and (x + p)² = k: two roots",
+   "seq": 15,
+   "mistakes": [
+    {
+     "code": "ALG-QUAD-SQRT-ONEROOT",
+     "short": "CON",
+     "text": "Takes only the positive square root, so finds one root where there are two"
+    },
+    {
+     "code": "ALG-QUAD-SQRT-HALVE",
+     "short": "CE",
+     "text": "Halves or doubles the number instead of taking its square root: from x² = 9 takes 4.5"
+    },
+    {
+     "code": "ALG-QUAD-SQRT-SIGNP",
+     "short": "SE",
+     "text": "Moves the number in the bracket across with the wrong sign: from x + 2 = 3 takes x = 5"
+    },
+    {
+     "code": "ALG-QUAD-SQRT-ROOTP",
+     "short": "STEP",
+     "text": "Handles the bracket wrongly: forgets to take the root of the right side, treats (x + 2)² as x² + 4, or reads the values of x + 2 as the values of x"
+    },
+    {
+     "code": "ALG-QUAD-SQRT-KEEPNEG",
+     "short": "CON",
+     "text": "Keeps a root that the story cannot use, such as an age of -3 years"
+    },
+    {
+     "code": "ALG-QUAD-SQRT-EXPAND",
+     "short": "CE",
+     "text": "Multiplies out or collects the terms of the story's equation wrongly"
+    },
+    {
+     "code": "ALG-QUAD-SQRT-STORY",
+     "short": "CON",
+     "text": "Writes the story wrongly: mixes up 'ago' and 'from now', adds where the story multiplies, or misreads 'one more than twice'"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What are the roots of x² = 9?",
+     "hint": "Which numbers give 9 when squared? Remember the negative one.",
+     "check": "3*3 == 9 and (-3)*(-3) == 9 and 4.5*4.5 != 9 and 81*81 != 9",
+     "opts": [
+      [
+       "3 and -3",
+       null
+      ],
+      [
+       "3 only",
+       "ALG-QUAD-SQRT-ONEROOT"
+      ],
+      [
+       "4.5 and -4.5",
+       "ALG-QUAD-SQRT-HALVE"
+      ],
+      [
+       "81 and -81",
+       "ALG-QUAD-SQRT-HALVE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Sunita is x years old. The product of her age two years ago and her age four years from now is one more than twice her present age. Which equation says this?",
+     "hint": "Two years ago she was x - 2. Four years from now she will be x + 4. 'Product' means multiply.",
+     "check": "(3 - 2)*(3 + 4) == 2*3 + 1 and (3 + 2)*(3 - 4) != 2*3 + 1 and (3 - 2)*(3 + 4) != 2*(3 + 1) and (3 - 2) + (3 + 4) != 2*3 + 1",
+     "opts": [
+      [
+       "(x + 2)(x - 4) = 2x + 1",
+       "ALG-QUAD-SQRT-STORY"
+      ],
+      [
+       "(x - 2)(x + 4) = 2(x + 1)",
+       "ALG-QUAD-SQRT-STORY"
+      ],
+      [
+       "(x - 2)(x + 4) = 2x + 1",
+       null
+      ],
+      [
+       "(x - 2) + (x + 4) = 2x + 1",
+       "ALG-QUAD-SQRT-STORY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Sunita's equation is (x - 2)(x + 4) = 2x + 1. What does it become when it is multiplied out and every term is brought to the left side?",
+     "hint": "(x - 2)(x + 4) = x² + 2x - 8. Now take 2x + 1 away from both sides.",
+     "check": "all((x - 2)*(x + 4) - (2*x + 1) == x*x - 9 for x in range(-6, 7))",
+     "opts": [
+      [
+       "x² + 4x - 9 = 0",
+       "ALG-QUAD-SQRT-EXPAND"
+      ],
+      [
+       "x² - 9 = 0",
+       null
+      ],
+      [
+       "x² - 7 = 0",
+       "ALG-QUAD-SQRT-EXPAND"
+      ],
+      [
+       "x² + 2x - 8 = 0",
+       "ALG-QUAD-SQRT-EXPAND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Sunita's age x (in years) satisfies x² - 9 = 0. How old is Sunita?",
+     "hint": "x² = 9 gives two values. Can an age be negative?",
+     "check": "3*3 - 9 == 0 and (-3)*(-3) - 9 == 0 and (3 - 2)*(3 + 4) == 2*3 + 1",
+     "opts": [
+      [
+       "3 years or -3 years",
+       "ALG-QUAD-SQRT-KEEPNEG"
+      ],
+      [
+       "4.5 years",
+       "ALG-QUAD-SQRT-HALVE"
+      ],
+      [
+       "9 years",
+       "ALG-QUAD-SQRT-ROOTP"
+      ],
+      [
+       "3 years",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What are the roots of (x + 2)² = 9?",
+     "hint": "x + 2 = 3 or x + 2 = -3. Solve each line.",
+     "check": "(1 + 2)**2 == 9 and (-5 + 2)**2 == 9 and (5 + 2)**2 != 9 and (-1 + 2)**2 != 9 and (7 + 2)**2 != 9",
+     "opts": [
+      [
+       "1 only",
+       "ALG-QUAD-SQRT-ONEROOT"
+      ],
+      [
+       "5 and -1",
+       "ALG-QUAD-SQRT-SIGNP"
+      ],
+      [
+       "1 and -5",
+       null
+      ],
+      [
+       "7 and -11",
+       "ALG-QUAD-SQRT-ROOTP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Solve (x - 3)² = 16.",
+     "hint": "x - 3 = 4 or x - 3 = -4.",
+     "check": "(7 - 3)**2 == 16 and (-1 - 3)**2 == 16 and (-7 - 3)**2 != 16 and (1 - 3)**2 != 16 and (19 - 3)**2 != 16",
+     "opts": [
+      [
+       "7 and -1",
+       null
+      ],
+      [
+       "-7 and 1",
+       "ALG-QUAD-SQRT-SIGNP"
+      ],
+      [
+       "7 only",
+       "ALG-QUAD-SQRT-ONEROOT"
+      ],
+      [
+       "19 and -13",
+       "ALG-QUAD-SQRT-ROOTP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "To solve (x + 2)² = 9 the book writes two lines: x + 2 = 3 or x + 2 = -3. Why are there two lines?",
+     "hint": "Square 3. Square -3. What do you notice?",
+     "opts": [
+      [
+       "Because the two roots of the equation are 3 and -3",
+       "ALG-QUAD-SQRT-ROOTP"
+      ],
+      [
+       "Only x + 2 = 3 is needed; the second line is just a check",
+       "ALG-QUAD-SQRT-ONEROOT"
+      ],
+      [
+       "Because one line finds x and the other line finds 2",
+       "ALG-QUAD-SQRT-ROOTP"
+      ],
+      [
+       "Because 3 and -3 both give 9 when squared",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Solve 3x² - 48 = 0.",
+     "hint": "3x² = 48, so x² = 16.",
+     "check": "3*4*4 - 48 == 0 and 3*(-4)*(-4) - 48 == 0 and 3*8*8 - 48 != 0 and 3*16*16 - 48 != 0",
+     "opts": [
+      [
+       "4 only",
+       "ALG-QUAD-SQRT-ONEROOT"
+      ],
+      [
+       "4 and -4",
+       null
+      ],
+      [
+       "8 and -8",
+       "ALG-QUAD-SQRT-HALVE"
+      ],
+      [
+       "16 and -16",
+       "ALG-QUAD-SQRT-ROOTP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The product of Ravi's age 3 years ago and his age 3 years from now is 40. How old is Ravi now?",
+     "hint": "(x - 3)(x + 3) = 40 gives x² - 9 = 40, so x² = 49.",
+     "check": "(7 - 3)*(7 + 3) == 40 and (-7 - 3)*(-7 + 3) == 40 and (24.5 - 3)*(24.5 + 3) != 40 and (49 - 3)*(49 + 3) != 40",
+     "opts": [
+      [
+       "7 years or -7 years",
+       "ALG-QUAD-SQRT-KEEPNEG"
+      ],
+      [
+       "7 years",
+       null
+      ],
+      [
+       "24.5 years",
+       "ALG-QUAD-SQRT-HALVE"
+      ],
+      [
+       "49 years",
+       "ALG-QUAD-SQRT-ROOTP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The equation (x + p)² = k has the roots 2 and -8. What are p and k?",
+     "hint": "x + p must be the same number with + and - for the two roots. So 2 + p and -8 + p are opposites.",
+     "check": "(2 + 3)**2 == 25 and (-8 + 3)**2 == 25 and ((2 - 3)**2 != (-8 - 3)**2) and (2 + 3)**2 != 5 and (2 + 3)**2 != 10",
+     "opts": [
+      [
+       "p = -3 and k = 25",
+       "ALG-QUAD-SQRT-SIGNP"
+      ],
+      [
+       "p = 3 and k = 5",
+       "ALG-QUAD-SQRT-ROOTP"
+      ],
+      [
+       "p = 3 and k = 10",
+       "ALG-QUAD-SQRT-HALVE"
+      ],
+      [
+       "p = 3 and k = 25",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A student solves (x + 2)² = 9 like this: 'x² + 4 = 9, so x² = 5, so x = √5 or x = -√5.' Judge.",
+     "hint": "Is (x + 2)² the same as x² + 4? Try x = 1 in both.",
+     "check": "(1 + 2)**2 == 9 and (-5 + 2)**2 == 9 and (1 + 2)**2 != 1*1 + 4 and abs((sqrt(5) + 2)**2 - 9) > 1",
+     "opts": [
+      [
+       "Wrong: (x + 2)² is not x² + 4. The roots are 1 and -5",
+       null
+      ],
+      [
+       "Right: (x + 2)² = x² + 4, so the roots are √5 and -√5",
+       "ALG-QUAD-SQRT-ROOTP"
+      ],
+      [
+       "Wrong only at the end: -√5 must be left out, so x = √5",
+       "ALG-QUAD-SQRT-KEEPNEG"
+      ],
+      [
+       "Wrong: x + 2 = 3 is the only line needed, so the only root is 1",
+       "ALG-QUAD-SQRT-ONEROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "One root of (x - 1)² = k is 4. What is the other root?",
+     "hint": "Put x = 4 to find k. Then x - 1 can also be the negative square root of k.",
+     "check": "(4 - 1)**2 == 9 and (-2 - 1)**2 == 9 and (-4 - 1)**2 != 9 and (2 - 1)**2 != 9",
+     "opts": [
+      [
+       "-4",
+       "ALG-QUAD-SQRT-ROOTP"
+      ],
+      [
+       "2",
+       "ALG-QUAD-SQRT-SIGNP"
+      ],
+      [
+       "-2",
+       null
+      ],
+      [
+       "There is no other root",
+       "ALG-QUAD-SQRT-ONEROOT"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.4b",
+   "name": "Making a perfect square: adding the square of half the coefficient of x",
+   "seq": 16,
+   "mistakes": [
+    {
+     "code": "ALG-QUAD-PSQ-NOHALF",
+     "short": "STEP",
+     "text": "Does not halve: squares the whole coefficient of x (adds 16 to x² + 4x) or puts the whole coefficient in the bracket"
+    },
+    {
+     "code": "ALG-QUAD-PSQ-NOSQUARE",
+     "short": "STEP",
+     "text": "Halves the coefficient of x but does not square it (adds 2 to x² + 4x)"
+    },
+    {
+     "code": "ALG-QUAD-PSQ-DOUBLE",
+     "short": "CE",
+     "text": "Doubles where it should halve or square (adds 8 to x² + 4x)"
+    },
+    {
+     "code": "ALG-QUAD-PSQ-SIGN",
+     "short": "SE",
+     "text": "Wrong sign: writes x² - 6x + 9 as (x + 3)², adds a negative number, or subtracts on the other side"
+    },
+    {
+     "code": "ALG-QUAD-PSQ-ONESIDE",
+     "short": "CON",
+     "text": "Adds the number to one side only, so the two sides are no longer equal"
+    },
+    {
+     "code": "ALG-QUAD-PSQ-FRAC",
+     "short": "CE",
+     "text": "Slips with fractions: squares only the top of 5/2, or thinks an odd coefficient cannot be halved"
+    },
+    {
+     "code": "ALG-QUAD-PSQ-LEAD",
+     "short": "STEP",
+     "text": "Does not divide by the coefficient of x² before halving the coefficient of x"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these is a perfect square, that is, equal to (x + a number)²?",
+     "hint": "(x + 2)² = x² + 4x + 4. The last term is the square of half of 4.",
+     "check": "all((x + 2)**2 == x*x + 4*x + 4 for x in range(-6, 7)) and 4*4 - 4*16 != 0 and 4*4 - 4*2 != 0 and 4*4 - 4*8 != 0",
+     "opts": [
+      [
+       "x² + 4x + 16",
+       "ALG-QUAD-PSQ-NOHALF"
+      ],
+      [
+       "x² + 4x + 2",
+       "ALG-QUAD-PSQ-NOSQUARE"
+      ],
+      [
+       "x² + 4x + 8",
+       "ALG-QUAD-PSQ-DOUBLE"
+      ],
+      [
+       "x² + 4x + 4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What number must be added to x² + 6x to make it a perfect square?",
+     "hint": "Half of 6 is 3. Square it.",
+     "check": "all((x + 3)**2 == x*x + 6*x + 9 for x in range(-6, 7)) and (6/2)**2 == 9",
+     "opts": [
+      [
+       "36",
+       "ALG-QUAD-PSQ-NOHALF"
+      ],
+      [
+       "9",
+       null
+      ],
+      [
+       "3",
+       "ALG-QUAD-PSQ-NOSQUARE"
+      ],
+      [
+       "12",
+       "ALG-QUAD-PSQ-DOUBLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "x² + 4x + 4 is the square of which expression?",
+     "hint": "x² + 2·x·2 + 2² has the pattern a² + 2ab + b².",
+     "check": "all((x + 2)**2 == x*x + 4*x + 4 for x in range(-6, 7)) and any((x + 4)**2 != x*x + 4*x + 4 for x in range(-6, 7)) and any((x - 2)**2 != x*x + 4*x + 4 for x in range(-6, 7))",
+     "opts": [
+      [
+       "x + 4",
+       "ALG-QUAD-PSQ-NOHALF"
+      ],
+      [
+       "x - 2",
+       "ALG-QUAD-PSQ-SIGN"
+      ],
+      [
+       "x + 2",
+       null
+      ],
+      [
+       "x + 8",
+       "ALG-QUAD-PSQ-DOUBLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What number must be added to x² - 10x to make it a perfect square?",
+     "hint": "Half of -10 is -5. Its square is positive.",
+     "check": "all((x - 5)**2 == x*x - 10*x + 25 for x in range(-6, 7)) and (-10/2)**2 == 25",
+     "opts": [
+      [
+       "25",
+       null
+      ],
+      [
+       "-25",
+       "ALG-QUAD-PSQ-SIGN"
+      ],
+      [
+       "100",
+       "ALG-QUAD-PSQ-NOHALF"
+      ],
+      [
+       "5",
+       "ALG-QUAD-PSQ-NOSQUARE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "To solve x² + 4x = 4 the book adds 4 to BOTH sides. Why to both sides?",
+     "hint": "An equation is like a balance. What happens if you add to one pan only?",
+     "opts": [
+      [
+       "It is enough to add it on the left; the right side is only for neatness",
+       "ALG-QUAD-PSQ-ONESIDE"
+      ],
+      [
+       "So that the two sides stay equal",
+       null
+      ],
+      [
+       "It is added on the left and so it must be subtracted on the right",
+       "ALG-QUAD-PSQ-SIGN"
+      ],
+      [
+       "Because 4 is the coefficient of x, and the coefficient goes on each side",
+       "ALG-QUAD-PSQ-NOHALF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The book adds 4 to both sides of x² + 4x = 4. What does the equation become?",
+     "hint": "Left: x² + 4x + 4 = (x + 2)². Right: 4 + 4.",
+     "check": "all((x*x + 4*x == 4) == ((x + 2)**2 == 8) for x in range(-6, 7)) and all(x*x + 4*x + 4 == (x + 2)**2 for x in range(-6, 7)) and 4 + 4 == 8",
+     "opts": [
+      [
+       "(x + 2)² = 4",
+       "ALG-QUAD-PSQ-ONESIDE"
+      ],
+      [
+       "(x + 4)² = 20",
+       "ALG-QUAD-PSQ-NOHALF"
+      ],
+      [
+       "(x + 2)² = 8",
+       null
+      ],
+      [
+       "(x + 2)² = 6",
+       "ALG-QUAD-PSQ-NOSQUARE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What number must be added to x² + 5x to make it a perfect square?",
+     "hint": "Half of 5 is 5/2. Square the top and the bottom.",
+     "check": "all((x + 2.5)**2 == x*x + 5*x + 25/4 for x in range(-6, 7)) and (5/2)**2 == 25/4",
+     "opts": [
+      [
+       "25/4",
+       null
+      ],
+      [
+       "25",
+       "ALG-QUAD-PSQ-NOHALF"
+      ],
+      [
+       "5/2",
+       "ALG-QUAD-PSQ-NOSQUARE"
+      ],
+      [
+       "25/2",
+       "ALG-QUAD-PSQ-FRAC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Complete the square in x² - 6x = 7. What does the equation become?",
+     "hint": "Add 9 to both sides. Left: (x - 3)². Right: 7 + 9.",
+     "check": "all((x - 3)**2 == x*x - 6*x + 9 for x in range(-6, 7)) and 7 + 9 == 16 and (7 - 3)**2 == 16 and 7*7 - 6*7 == 7",
+     "opts": [
+      [
+       "(x - 3)² = 7",
+       "ALG-QUAD-PSQ-ONESIDE"
+      ],
+      [
+       "(x + 3)² = 16",
+       "ALG-QUAD-PSQ-SIGN"
+      ],
+      [
+       "(x - 6)² = 43",
+       "ALG-QUAD-PSQ-NOHALF"
+      ],
+      [
+       "(x - 3)² = 16",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "x² + bx + 49 is a perfect square, and b is positive. What is b?",
+     "hint": "49 is the square of half of b. So half of b is 7.",
+     "check": "all((x + 7)**2 == x*x + 14*x + 49 for x in range(-6, 7)) and 7*7 - 4*49 != 0 and 49*49 - 4*49 != 0 and 98*98 - 4*49 != 0",
+     "opts": [
+      [
+       "7",
+       "ALG-QUAD-PSQ-NOHALF"
+      ],
+      [
+       "49",
+       "ALG-QUAD-PSQ-NOSQUARE"
+      ],
+      [
+       "14",
+       null
+      ],
+      [
+       "98",
+       "ALG-QUAD-PSQ-DOUBLE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Completing the square in x² + 4x + c = 0 gives (x + 2)² = 9. What is c?",
+     "hint": "Work backwards: (x + 2)² = 9 is x² + 4x + 4 = 9. Bring 9 to the left.",
+     "check": "all((x + 2)**2 - 9 == x*x + 4*x - 5 for x in range(-6, 7)) and 4 - (-5) == 9 and 4 - 5 != 9 and 4 - (-9) != 9 and 2 - (-7) == 9",
+     "opts": [
+      [
+       "-5",
+       null
+      ],
+      [
+       "5",
+       "ALG-QUAD-PSQ-SIGN"
+      ],
+      [
+       "-9",
+       "ALG-QUAD-PSQ-ONESIDE"
+      ],
+      [
+       "-7",
+       "ALG-QUAD-PSQ-NOSQUARE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A student completes the square in x² - 3x = 1. She adds 9 to both sides and writes (x - 3)² = 10. Judge.",
+     "hint": "Multiply out (x - 3)². Is it x² - 3x + 9?",
+     "check": "all((x - 1.5)**2 == x*x - 3*x + 9/4 for x in range(-6, 7)) and 1 + 9/4 == 13/4 and any((x - 3)**2 != x*x - 3*x + 9 for x in range(-6, 7))",
+     "opts": [
+      [
+       "Right: 9 is the square of 3, so (x - 3)² = 10",
+       "ALG-QUAD-PSQ-NOHALF"
+      ],
+      [
+       "Wrong: half of 3 is 3/2, so 3/2 is added: (x - 3/2)² = 5/2",
+       "ALG-QUAD-PSQ-NOSQUARE"
+      ],
+      [
+       "Wrong: 3 is odd, so this square cannot be completed at all",
+       "ALG-QUAD-PSQ-FRAC"
+      ],
+      [
+       "Wrong: half of 3 is 3/2, so 9/4 is added: (x - 3/2)² = 13/4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For 3x² - 5x + 2 = 0 the book first divides by 3 and moves the constant: x² - (5/3)x = -2/3. Which number does it add to both sides next, and what does the left side become?",
+     "hint": "Half of 5/3 is 5/6. The number added is (5/6)².",
+     "check": "all(isclose((x - 5/6)**2, x*x - (5/3)*x + 25/36) for x in range(-6, 7)) and isclose((5/3/2)**2, 25/36) and isclose(-2/3 + 25/36, 1/36)",
+     "opts": [
+      [
+       "25/4; the left side becomes (x - 5/2)²",
+       "ALG-QUAD-PSQ-LEAD"
+      ],
+      [
+       "25/36; the left side becomes (x - 5/6)²",
+       null
+      ],
+      [
+       "25/9; the left side becomes (x - 5/3)²",
+       "ALG-QUAD-PSQ-NOHALF"
+      ],
+      [
+       "25/36; the left side becomes (x + 5/6)²",
+       "ALG-QUAD-PSQ-SIGN"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.4c",
+   "name": "Solving by completing the square: the five steps",
+   "seq": 17,
+   "mistakes": [
+    {
+     "code": "ALG-QUAD-CSQ-ORDER",
+     "short": "STEP",
+     "text": "Takes the steps in the wrong order, or does not divide by the coefficient of x² first"
+    },
+    {
+     "code": "ALG-QUAD-CSQ-CONST",
+     "short": "SE",
+     "text": "Moves the constant to the other side without changing its sign, or drops it"
+    },
+    {
+     "code": "ALG-QUAD-CSQ-ADD",
+     "short": "STEP",
+     "text": "Adds the wrong number (the square of the whole coefficient of x), or adds it to one side only"
+    },
+    {
+     "code": "ALG-QUAD-CSQ-ONEROOT",
+     "short": "CON",
+     "text": "Takes only the positive square root and gives one root"
+    },
+    {
+     "code": "ALG-QUAD-CSQ-BACK",
+     "short": "SE",
+     "text": "Wrong sign when the number comes out of the bracket: from x - 5 = 4 or -4 writes x = -5 + 4 or -5 - 4"
+    },
+    {
+     "code": "ALG-QUAD-CSQ-ROOT",
+     "short": "CE",
+     "text": "Slips with the square root: leaves the root off, or takes √8 as 4"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "To solve 5x² - 6x - 2 = 0 by completing the square, what is the first step in the book?",
+     "hint": "Step 1 makes the coefficient of x² equal to 1.",
+     "opts": [
+      [
+       "Add 9 to both sides",
+       "ALG-QUAD-CSQ-ORDER"
+      ],
+      [
+       "Take the square root of both sides",
+       "ALG-QUAD-CSQ-ORDER"
+      ],
+      [
+       "Divide each side by 5",
+       null
+      ],
+      [
+       "Move -6x to the right side",
+       "ALG-QUAD-CSQ-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "x² - 10x + 9 = 0 is to be solved by completing the square. What does it look like after the constant is moved to the right side?",
+     "hint": "Take 9 away from both sides.",
+     "check": "all((x*x - 10*x + 9 == 0) == (x*x - 10*x == -9) for x in range(-12, 13)) and 1 - 10 == -9 and 81 - 90 == -9",
+     "opts": [
+      [
+       "x² - 10x = 9",
+       "ALG-QUAD-CSQ-CONST"
+      ],
+      [
+       "x² + 9 = -10x",
+       "ALG-QUAD-CSQ-CONST"
+      ],
+      [
+       "x² - 10x = 0",
+       "ALG-QUAD-CSQ-CONST"
+      ],
+      [
+       "x² - 10x = -9",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "x² - 10x = -9. The square is completed by adding a number to both sides. What does the equation become?",
+     "hint": "Half of -10 is -5 and (-5)² = 25. Add 25 to both sides.",
+     "check": "all((x - 5)**2 == x*x - 10*x + 25 for x in range(-12, 13)) and -9 + 25 == 16 and (9 - 5)**2 == 16",
+     "opts": [
+      [
+       "(x - 5)² = 16",
+       null
+      ],
+      [
+       "(x - 5)² = -9",
+       "ALG-QUAD-CSQ-ADD"
+      ],
+      [
+       "(x - 10)² = 91",
+       "ALG-QUAD-CSQ-ADD"
+      ],
+      [
+       "(x - 5)² = 34",
+       "ALG-QUAD-CSQ-CONST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "(x - 5)² = 16. What are the roots?",
+     "hint": "x - 5 = 4 or x - 5 = -4.",
+     "check": "(9 - 5)**2 == 16 and (1 - 5)**2 == 16 and (-1 - 5)**2 != 16 and (21 - 5)**2 != 16 and 81 - 90 + 9 == 0 and 1 - 10 + 9 == 0",
+     "opts": [
+      [
+       "9 only",
+       "ALG-QUAD-CSQ-ONEROOT"
+      ],
+      [
+       "9 and 1",
+       null
+      ],
+      [
+       "-1 and -9",
+       "ALG-QUAD-CSQ-BACK"
+      ],
+      [
+       "21 and -11",
+       "ALG-QUAD-CSQ-ROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For x² + 4x - 4 = 0 the book reaches (x + 2)² = 8. What are the roots?",
+     "hint": "x + 2 = √8 or -√8, and √8 = 2√2.",
+     "check": "isclose((-2 + 2*sqrt(2))**2 + 4*(-2 + 2*sqrt(2)) - 4, 0, abs_tol=1e-9) and isclose((-2 - 2*sqrt(2))**2 + 4*(-2 - 2*sqrt(2)) - 4, 0, abs_tol=1e-9) and 2*2 + 4*2 - 4 != 0 and abs((2 + 2*sqrt(2))**2 + 4*(2 + 2*sqrt(2)) - 4) > 1",
+     "opts": [
+      [
+       "-2 + 2√2 and -2 - 2√2",
+       null
+      ],
+      [
+       "2 + 2√2 and 2 - 2√2",
+       "ALG-QUAD-CSQ-BACK"
+      ],
+      [
+       "-2 + 2√2 only",
+       "ALG-QUAD-CSQ-ONEROOT"
+      ],
+      [
+       "2 and -6",
+       "ALG-QUAD-CSQ-ROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "x² - 5x + 5 = 0 is solved by completing the square. What does the equation become once the left side is a square?",
+     "hint": "x² - 5x = -5. Add (5/2)² = 25/4 to both sides. -5 + 25/4 = ?",
+     "check": "all((x - 2.5)**2 == x*x - 5*x + 25/4 for x in range(-6, 7)) and -5 + 25/4 == 5/4 and 5 + 25/4 == 45/4",
+     "opts": [
+      [
+       "(x - 5/2)² = 45/4",
+       "ALG-QUAD-CSQ-CONST"
+      ],
+      [
+       "(x - 5/2)² = 5/4",
+       null
+      ],
+      [
+       "(x - 5)² = 20",
+       "ALG-QUAD-CSQ-ADD"
+      ],
+      [
+       "(x - 5/2)² = -5",
+       "ALG-QUAD-CSQ-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Solve x² + 7x - 6 = 0 by completing the square.",
+     "hint": "x² + 7x = 6. Add 49/4 to both sides: (x + 7/2)² = 73/4.",
+     "check": "isclose(((-7 + sqrt(73))/2)**2 + 7*((-7 + sqrt(73))/2) - 6, 0, abs_tol=1e-9) and isclose(((-7 - sqrt(73))/2)**2 + 7*((-7 - sqrt(73))/2) - 6, 0, abs_tol=1e-9) and 6 + 49/4 == 73/4 and (-1)**2 + 7*(-1) - 6 != 0 and (-6)**2 + 7*(-6) - 6 != 0",
+     "opts": [
+      [
+       "(7 + √73)/2 and (7 - √73)/2",
+       "ALG-QUAD-CSQ-BACK"
+      ],
+      [
+       "-1 and -6",
+       "ALG-QUAD-CSQ-CONST"
+      ],
+      [
+       "-7/2 + 73/4 and -7/2 - 73/4",
+       "ALG-QUAD-CSQ-ROOT"
+      ],
+      [
+       "(-7 + √73)/2 and (-7 - √73)/2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "5x² - 6x - 2 = 0 is solved by completing the square. What does the equation become once the left side is a square?",
+     "hint": "Divide by 5: x² - (6/5)x = 2/5. Add (3/5)² = 9/25 to both sides.",
+     "check": "all(isclose((x - 3/5)**2, x*x - (6/5)*x + 9/25) for x in range(-6, 7)) and isclose(2/5 + 9/25, 19/25) and isclose(-2/5 + 9/25, -1/25) and 2 + 9 == 11",
+     "opts": [
+      [
+       "(x - 3/5)² = -1/25",
+       "ALG-QUAD-CSQ-CONST"
+      ],
+      [
+       "(x - 3)² = 11",
+       "ALG-QUAD-CSQ-ORDER"
+      ],
+      [
+       "(x - 3/5)² = 19/25",
+       null
+      ],
+      [
+       "(x - 3/5)² = 2/5",
+       "ALG-QUAD-CSQ-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For 3x² - 5x + 2 = 0, completing the square gives (x - 5/6)² = 1/36. Factorising gives (3x - 2)(x - 1) = 0. Compare the roots from the two methods.",
+     "hint": "x - 5/6 = 1/6 or -1/6. Then compare with 3x - 2 = 0 and x - 1 = 0.",
+     "check": "isclose(5/6 + 1/6, 1) and isclose(5/6 - 1/6, 2/3) and 3 - 5 + 2 == 0 and isclose(3*(2/3)**2 - 5*(2/3) + 2, 0, abs_tol=1e-9) and all((3*x - 2)*(x - 1) == 3*x*x - 5*x + 2 for x in range(-6, 7))",
+     "opts": [
+      [
+       "Completing the square gives 1 only; factorising gives one root more",
+       "ALG-QUAD-CSQ-ONEROOT"
+      ],
+      [
+       "Completing the square gives -1 and -2/3, the opposite of factorising",
+       "ALG-QUAD-CSQ-BACK"
+      ],
+      [
+       "Completing the square gives 5/6 + 1/36 and 5/6 - 1/36, which are different roots",
+       "ALG-QUAD-CSQ-ROOT"
+      ],
+      [
+       "Both methods give 1 and 2/3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A student solves x² - 10x + 9 = 0 like this: 'x² - 10x = -9. Then x² - 10x + 25 = -9. So (x - 5)² = -9, and there are no real roots.' Judge.",
+     "hint": "Look at the second line. Was 25 added to both sides?",
+     "check": "-9 + 25 == 16 and 81 - 90 + 9 == 0 and 1 - 10 + 9 == 0 and (9 - 5)**2 == 16 and (1 - 5)**2 == 16 and 9 + 25 == 34",
+     "opts": [
+      [
+       "Right: a square cannot be -9, so there are no real roots",
+       "ALG-QUAD-CSQ-ADD"
+      ],
+      [
+       "Wrong: the constant moves across as +9, so (x - 5)² = 34",
+       "ALG-QUAD-CSQ-CONST"
+      ],
+      [
+       "Wrong: 25 was added to the left side only. (x - 5)² = 16, so the roots are 9 and 1",
+       null
+      ],
+      [
+       "Wrong only in the last line: (x - 5)² = -9 gives x = 5 + 3 or 5 - 3",
+       "ALG-QUAD-CSQ-ROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Completing the square in x² + bx + c = 0 gives (x - 4)² = 5. What are b and c?",
+     "hint": "Work backwards: multiply out (x - 4)² and bring 5 to the left.",
+     "check": "all((x - 4)**2 - 5 == x*x - 8*x + 11 for x in range(-6, 7)) and 16 - 5 == 11 and 16 + 5 == 21",
+     "opts": [
+      [
+       "b = 8 and c = 11",
+       "ALG-QUAD-CSQ-BACK"
+      ],
+      [
+       "b = -8 and c = 11",
+       null
+      ],
+      [
+       "b = -8 and c = 21",
+       "ALG-QUAD-CSQ-CONST"
+      ],
+      [
+       "b = -4 and c = -5",
+       "ALG-QUAD-CSQ-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Solve 5x² - 6x - 2 = 0 by completing the square.",
+     "hint": "Divide by 5 first. You should reach (x - 3/5)² = 19/25, and √(19/25) = √19/5.",
+     "check": "isclose(5*((3 + sqrt(19))/5)**2 - 6*((3 + sqrt(19))/5) - 2, 0, abs_tol=1e-9) and isclose(5*((3 - sqrt(19))/5)**2 - 6*((3 - sqrt(19))/5) - 2, 0, abs_tol=1e-9) and abs(5*(22/5)**2 - 6*(22/5) - 2) > 1 and abs(5*(3 + sqrt(11))**2 - 6*(3 + sqrt(11)) - 2) > 1 and abs(5*((-3 + sqrt(19))/5)**2 - 6*((-3 + sqrt(19))/5) - 2) > 1",
+     "opts": [
+      [
+       "(3 + √19)/5 and (3 - √19)/5",
+       null
+      ],
+      [
+       "(-3 + √19)/5 and (-3 - √19)/5",
+       "ALG-QUAD-CSQ-BACK"
+      ],
+      [
+       "3 + √11 and 3 - √11",
+       "ALG-QUAD-CSQ-ORDER"
+      ],
+      [
+       "22/5 and -16/5",
+       "ALG-QUAD-CSQ-ROOT"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.4d",
+   "name": "When completing the square shows that there are no real roots",
+   "seq": 18,
+   "mistakes": [
+    {
+     "code": "ALG-QUAD-NOREAL-NEGSQ",
+     "short": "CON",
+     "text": "Thinks the square of a real number can be negative, or takes the square root of a negative number as if the minus were not there"
+    },
+    {
+     "code": "ALG-QUAD-NOREAL-SIGN",
+     "short": "SE",
+     "text": "Loses the minus sign when the constant is moved, so the right side comes out positive"
+    },
+    {
+     "code": "ALG-QUAD-NOREAL-ZERO",
+     "short": "CON",
+     "text": "Mixes up 'no real roots' with 'the root is 0' or with 'only one root'"
+    },
+    {
+     "code": "ALG-QUAD-NOREAL-LOOKS",
+     "short": "CON",
+     "text": "Decides from the look of the equation: all signs plus, a number that is not a perfect square, or no integer factors"
+    },
+    {
+     "code": "ALG-QUAD-NOREAL-CALC",
+     "short": "CE",
+     "text": "Slips with the fractions: divides only some terms, adds the wrong number, or works out -5/4 + 9/64 wrongly"
+    },
+    {
+     "code": "ALG-QUAD-NOREAL-NEGROOT",
+     "short": "CON",
+     "text": "Mixes up 'the roots are negative' with 'there are no real roots'"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In Example 7 the book says that (x + 3/8)² cannot be negative for any real value of x. Why?",
+     "hint": "Square a positive number. Square a negative number. Square 0.",
+     "opts": [
+      [
+       "Because 3/8 is a positive number",
+       "ALG-QUAD-NOREAL-LOOKS"
+      ],
+      [
+       "Because the square of any real number is 0 or positive",
+       null
+      ],
+      [
+       "Because x itself can never be negative",
+       "ALG-QUAD-NOREAL-NEGROOT"
+      ],
+      [
+       "Because the bracket has a plus sign inside it",
+       "ALG-QUAD-NOREAL-LOOKS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these equations has no real roots?",
+     "hint": "Which one asks a square to be a negative number?",
+     "check": "all(x*x != -4 for x in range(-10, 11)) and 0*0 == 0 and (-2 + 3)**2 == 1 and (-4 + 3)**2 == 1 and isclose(sqrt(5)**2, 5)",
+     "opts": [
+      [
+       "x² = -4",
+       null
+      ],
+      [
+       "x² = 0",
+       "ALG-QUAD-NOREAL-ZERO"
+      ],
+      [
+       "(x + 3)² = 1",
+       "ALG-QUAD-NOREAL-NEGROOT"
+      ],
+      [
+       "x² = 5",
+       "ALG-QUAD-NOREAL-LOOKS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 7 solves 4x² + 3x + 5 = 0. What does the equation look like after dividing by 4 and moving the constant to the right side?",
+     "hint": "Divide every term by 4. Then 5/4 changes sign when it crosses over.",
+     "check": "all(isclose((4*x*x + 3*x + 5)/4, x*x + (3/4)*x + 5/4) for x in range(-6, 7))",
+     "opts": [
+      [
+       "x² + (3/4)x = 5/4",
+       "ALG-QUAD-NOREAL-SIGN"
+      ],
+      [
+       "x² + 3x = -5/4",
+       "ALG-QUAD-NOREAL-CALC"
+      ],
+      [
+       "x² + (3/4)x = -5",
+       "ALG-QUAD-NOREAL-CALC"
+      ],
+      [
+       "x² + (3/4)x = -5/4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In Example 7, x² + (3/4)x = -5/4. Which number is added to both sides to complete the square?",
+     "hint": "Half of 3/4 is 3/8. Square it.",
+     "check": "(3/4/2)**2 == 9/64 and all(isclose((x + 3/8)**2, x*x + (3/4)*x + 9/64) for x in range(-6, 7))",
+     "opts": [
+      [
+       "9/16",
+       "ALG-QUAD-NOREAL-CALC"
+      ],
+      [
+       "3/8",
+       "ALG-QUAD-NOREAL-CALC"
+      ],
+      [
+       "9/64",
+       null
+      ],
+      [
+       "9/8",
+       "ALG-QUAD-NOREAL-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In Example 7 the right side becomes -5/4 + 9/64. What is its value?",
+     "hint": "-5/4 = -80/64.",
+     "check": "-5/4 + 9/64 == -71/64 and 5/4 + 9/64 == 89/64",
+     "opts": [
+      [
+       "71/64",
+       "ALG-QUAD-NOREAL-SIGN"
+      ],
+      [
+       "89/64",
+       "ALG-QUAD-NOREAL-SIGN"
+      ],
+      [
+       "4/64",
+       "ALG-QUAD-NOREAL-CALC"
+      ],
+      [
+       "-71/64",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Example 7 reaches (x + 3/8)² = -71/64. What does this tell us about 4x² + 3x + 5 = 0?",
+     "hint": "Can the square of a real number be equal to a negative number?",
+     "opts": [
+      [
+       "x = -3/8 is its only root",
+       "ALG-QUAD-NOREAL-ZERO"
+      ],
+      [
+       "It has no real roots",
+       null
+      ],
+      [
+       "It has two roots, -3/8 + √71/8 and -3/8 - √71/8",
+       "ALG-QUAD-NOREAL-NEGSQ"
+      ],
+      [
+       "Both of its roots are negative numbers",
+       "ALG-QUAD-NOREAL-NEGROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Complete the square in x² + 2x + 5 = 0. What do you find?",
+     "hint": "x² + 2x = -5. Add 1 to both sides.",
+     "check": "all((x + 1)**2 + 4 == x*x + 2*x + 5 for x in range(-6, 7)) and -5 + 1 == -4 and 1 + 2 + 5 != 0 and 9 - 6 + 5 != 0 and 1 - 2 + 5 != 0",
+     "opts": [
+      [
+       "(x + 1)² = 6, so there are two real roots",
+       "ALG-QUAD-NOREAL-SIGN"
+      ],
+      [
+       "(x + 1)² = -4, so the roots are -1 + 2 and -1 - 2",
+       "ALG-QUAD-NOREAL-NEGSQ"
+      ],
+      [
+       "(x + 1)² = -4, so there are no real roots",
+       null
+      ],
+      [
+       "(x + 1)² = -4, so the only root is -1",
+       "ALG-QUAD-NOREAL-ZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Complete the square in each. Which equation has no real roots?",
+     "hint": "Each one starts x² + 4x, so each becomes (x + 2)² = a number. Which number is negative?",
+     "check": "all((x + 2)**2 + 1 == x*x + 4*x + 5 for x in range(-6, 7)) and 1 - 4 + 3 == 0 and 9 - 12 + 3 == 0 and 4 - 8 + 4 == 0 and isclose((-2 + 2*sqrt(2))**2 + 4*(-2 + 2*sqrt(2)) - 4, 0, abs_tol=1e-9)",
+     "opts": [
+      [
+       "x² + 4x + 5 = 0",
+       null
+      ],
+      [
+       "x² + 4x + 3 = 0",
+       "ALG-QUAD-NOREAL-NEGROOT"
+      ],
+      [
+       "x² + 4x + 4 = 0",
+       "ALG-QUAD-NOREAL-ZERO"
+      ],
+      [
+       "x² + 4x - 4 = 0",
+       "ALG-QUAD-NOREAL-LOOKS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Complete the square in x² - 6x + 10 = 0 and in x² - 6x + 8 = 0. Which of the two equations has real roots?",
+     "hint": "Both begin x² - 6x, so move the constant and add 9 to both sides in each. Then look at the sign of the right side.",
+     "check": "all((x - 3)**2 + 1 == x*x - 6*x + 10 for x in range(-6, 7)) and all((x - 3)**2 - 1 == x*x - 6*x + 8 for x in range(-6, 7)) and 16 - 24 + 8 == 0 and 4 - 12 + 8 == 0",
+     "opts": [
+      [
+       "Only x² - 6x + 8 = 0; its roots are 4 and 2",
+       null
+      ],
+      [
+       "Both: each has the roots 4 and 2",
+       "ALG-QUAD-NOREAL-NEGSQ"
+      ],
+      [
+       "Neither: 10 and 8 are both positive",
+       "ALG-QUAD-NOREAL-LOOKS"
+      ],
+      [
+       "Only x² - 6x + 10 = 0",
+       "ALG-QUAD-NOREAL-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A student works on 4x² + 3x + 5 = 0. He writes x² + (3/4)x = 5/4, adds 9/64 to both sides, gets (x + 3/8)² = 89/64 and says, 'There are two real roots.' Judge.",
+     "hint": "Look at his first line. What sign does 5/4 have after it crosses to the right side?",
+     "check": "-5/4 + 9/64 == -71/64 and 5/4 + 9/64 == 89/64 and all(4*x*x + 3*x + 5 > 0 for x in range(-20, 21)) and (-1)**2 + 3*(-1) + 2 == 0",
+     "opts": [
+      [
+       "Right: (x + 3/8)² = 89/64 gives two real roots",
+       "ALG-QUAD-NOREAL-SIGN"
+      ],
+      [
+       "Wrong: an equation with only plus signs can never have real roots",
+       "ALG-QUAD-NOREAL-LOOKS"
+      ],
+      [
+       "Wrong: the constant crosses over as -5/4, so the right side is -71/64 and there are no real roots",
+       null
+      ],
+      [
+       "Wrong: the right side is -71/64, so the roots are -3/8 + √71/8 and -3/8 - √71/8",
+       "ALG-QUAD-NOREAL-NEGSQ"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For which values of k does (x + 3)² = k have no real roots?",
+     "hint": "(x + 3)² is never negative. It can be 0, and it can be any positive number.",
+     "check": "all((x + 3)**2 >= 0 for x in range(-20, 21)) and (-3 + 3)**2 == 0 and isclose((sqrt(5) - 3 + 3)**2, 5) and (-1 + 3)**2 == 4 and (-5 + 3)**2 == 4",
+     "opts": [
+      [
+       "k = 0 only",
+       "ALG-QUAD-NOREAL-ZERO"
+      ],
+      [
+       "Every k less than 0",
+       null
+      ],
+      [
+       "Every k that is not a perfect square",
+       "ALG-QUAD-NOREAL-LOOKS"
+      ],
+      [
+       "Every k less than 9",
+       "ALG-QUAD-NOREAL-NEGROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Completing the square in x² + 6x + c = 0 gives (x + 3)² = 9 - c. For which values of c does the equation have no real roots?",
+     "hint": "There are no real roots when the right side, 9 - c, is negative.",
+     "check": "all((x + 3)**2 - (9 - c) == x*x + 6*x + c for x in range(-5, 6) for c in range(-5, 15)) and 9 - 10 < 0 and 9 - 8 > 0 and 9 - 9 == 0 and 9 - 1 > 0",
+     "opts": [
+      [
+       "Every c less than 9",
+       "ALG-QUAD-NOREAL-SIGN"
+      ],
+      [
+       "Every c greater than 0",
+       "ALG-QUAD-NOREAL-LOOKS"
+      ],
+      [
+       "c = 9 only",
+       "ALG-QUAD-NOREAL-ZERO"
+      ],
+      [
+       "Every c greater than 9",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.4e",
+   "name": "The quadratic formula: where it comes from and what it says",
+   "seq": 19,
+   "mistakes": [
+    {
+     "code": "ALG-QUAD-FORM-MINUSB",
+     "short": "SE",
+     "text": "Starts with b in place of -b, or loses the sign of b or c when the values are put in"
+    },
+    {
+     "code": "ALG-QUAD-FORM-DENOM",
+     "short": "STEP",
+     "text": "Divides by a or by 2 instead of 2a, or divides only the root and not -b"
+    },
+    {
+     "code": "ALG-QUAD-FORM-DISC",
+     "short": "CE",
+     "text": "Gets the part under the root wrong: b² + 4ac, the 4 or the b² left out, or the root sign left off"
+    },
+    {
+     "code": "ALG-QUAD-FORM-ORIGIN",
+     "short": "CON",
+     "text": "Does not see that the formula is completing the square done once for every equation"
+    },
+    {
+     "code": "ALG-QUAD-FORM-ONEROOT",
+     "short": "CON",
+     "text": "Misreads the ± sign: gives one root only, or thinks the two roots are the same number with opposite signs"
+    },
+    {
+     "code": "ALG-QUAD-FORM-DERIV",
+     "short": "STEP",
+     "text": "Slips in a step of the derivation: adds (b/a)² or b/(2a), or writes the right side wrongly"
+    },
+    {
+     "code": "ALG-QUAD-FORM-NEG",
+     "short": "CON",
+     "text": "Thinks b² - 4ac less than 0 means negative roots or one root, or that the minus under the root can be dropped"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which is the quadratic formula for the roots of ax² + bx + c = 0?",
+     "hint": "It starts with -b, has b² - 4ac under the root, and everything is divided by 2a.",
+     "opts": [
+      [
+       "x = (b ± √(b² - 4ac)) / (2a)",
+       "ALG-QUAD-FORM-MINUSB"
+      ],
+      [
+       "x = (-b ± √(b² + 4ac)) / (2a)",
+       "ALG-QUAD-FORM-DISC"
+      ],
+      [
+       "x = (-b ± √(b² - 4ac)) / (2a)",
+       null
+      ],
+      [
+       "x = (-b ± √(b² - 4ac)) / a",
+       "ALG-QUAD-FORM-DENOM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "How does the book arrive at the quadratic formula?",
+     "hint": "Look at the steps just before the formula: divide by a, move c/a, add a square to both sides.",
+     "opts": [
+      [
+       "By splitting the middle term of ax² + bx + c",
+       "ALG-QUAD-FORM-ORIGIN"
+      ],
+      [
+       "By completing the square on ax² + bx + c = 0",
+       null
+      ],
+      [
+       "By trying values of x one after another",
+       "ALG-QUAD-FORM-ORIGIN"
+      ],
+      [
+       "By measuring where a drawn curve meets the X-axis",
+       "ALG-QUAD-FORM-ORIGIN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In the derivation, ax² + bx + c = 0 is divided by a and c/a is moved to the right: x² + (b/a)x = -c/a. What is added to both sides next?",
+     "hint": "The coefficient of x is b/a. Take half of it, then square.",
+     "opts": [
+      [
+       "The square of b/(2a)",
+       null
+      ],
+      [
+       "The square of b/a",
+       "ALG-QUAD-FORM-DERIV"
+      ],
+      [
+       "b/(2a) itself",
+       "ALG-QUAD-FORM-DERIV"
+      ],
+      [
+       "The square of b/2",
+       "ALG-QUAD-FORM-DERIV"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For 2x² + x - 528 = 0 (Example 8) the formula gives x = (-1 ± 65)/4. What are the two roots of the equation?",
+     "hint": "Work out (-1 + 65)/4 and (-1 - 65)/4.",
+     "check": "2*16*16 + 16 - 528 == 0 and 2*(-33/2)**2 + (-33/2) - 528 == 0 and 2*(33/2)**2 + (33/2) - 528 != 0 and 2*32*32 + 32 - 528 != 0 and (-1 + 65)/4 == 16 and (-1 - 65)/4 == -33/2",
+     "opts": [
+      [
+       "33/2 and -16",
+       "ALG-QUAD-FORM-MINUSB"
+      ],
+      [
+       "32 and -33",
+       "ALG-QUAD-FORM-DENOM"
+      ],
+      [
+       "16 only",
+       "ALG-QUAD-FORM-ONEROOT"
+      ],
+      [
+       "16 and -33/2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What does the sign ± in the quadratic formula tell us to do?",
+     "hint": "A quadratic equation can have two roots. The formula must give both.",
+     "opts": [
+      [
+       "Choose the sign that gives a positive root and leave the other out",
+       "ALG-QUAD-FORM-ONEROOT"
+      ],
+      [
+       "Take + once and - once: these are the two roots",
+       null
+      ],
+      [
+       "Use + when b is positive and - when b is negative",
+       "ALG-QUAD-FORM-MINUSB"
+      ],
+      [
+       "The two roots are the same number, once with + and once with -",
+       "ALG-QUAD-FORM-ONEROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In the derivation the left side becomes (x + b/(2a))². What is the right side, written as one fraction?",
+     "hint": "The right side is (b/(2a))² - c/a = b²/(4a²) - c/a. Make the denominator 4a².",
+     "check": "isclose((1/(2*2))**2 - (-528/2), (1 - 4*2*(-528))/(4*2*2)) and isclose((5/(2*3))**2 - (2/3), (25 - 4*3*2)/(4*3*3)) and not isclose((5/6)**2 - 2/3, (25 - 4*3*2)/(2*3)) and not isclose((5/6)**2 - 2/3, (25 + 4*3*2)/36) and not isclose((5/6)**2 - 2/3, (25 - 3*2)/36)",
+     "opts": [
+      [
+       "(b² - 4ac)/(2a)",
+       "ALG-QUAD-FORM-DERIV"
+      ],
+      [
+       "(b² + 4ac)/(4a²)",
+       "ALG-QUAD-FORM-DISC"
+      ],
+      [
+       "(b² - ac)/(4a²)",
+       "ALG-QUAD-FORM-DERIV"
+      ],
+      [
+       "(b² - 4ac)/(4a²)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "The formula has √(b² - 4ac) in it. What does the book say happens when b² - 4ac is less than 0?",
+     "hint": "Is there a real number whose square is negative?",
+     "opts": [
+      [
+       "The equation has no real roots",
+       null
+      ],
+      [
+       "Both roots are negative numbers",
+       "ALG-QUAD-FORM-NEG"
+      ],
+      [
+       "The minus sign is dropped and the root is taken as usual",
+       "ALG-QUAD-FORM-NEG"
+      ],
+      [
+       "The equation has exactly one root, -b/(2a)",
+       "ALG-QUAD-FORM-NEG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Put a = 1, b = 4 and c = -4 (from x² + 4x - 4 = 0) into the quadratic formula. What do you get before simplifying?",
+     "hint": "b² - 4ac = 16 - 4 × 1 × (-4) = 16 + 16.",
+     "check": "4*4 - 4*1*(-4) == 32 and 4*4 - 4*1*4 == 0 and isclose(((-4 + sqrt(32))/2)**2 + 4*((-4 + sqrt(32))/2) - 4, 0, abs_tol=1e-9) and isclose((-4 + sqrt(32))/2, -2 + 2*sqrt(2))",
+     "opts": [
+      [
+       "x = (4 ± √32)/2",
+       "ALG-QUAD-FORM-MINUSB"
+      ],
+      [
+       "x = (-4 ± √0)/2",
+       "ALG-QUAD-FORM-MINUSB"
+      ],
+      [
+       "x = (-4 ± √32)/2",
+       null
+      ],
+      [
+       "x = (-4 ± 32)/2",
+       "ALG-QUAD-FORM-DISC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "(x + 2)² = 9 has the roots 1 and -5, and it is the same equation as x² + 4x - 5 = 0. What does the quadratic formula give for x² + 4x - 5 = 0?",
+     "hint": "b² - 4ac = 16 + 20 = 36, so x = (-4 ± 6)/2.",
+     "check": "all((x + 2)**2 - 9 == x*x + 4*x - 5 for x in range(-6, 7)) and 16 - 4*1*(-5) == 36 and (-4 + 6)/2 == 1 and (-4 - 6)/2 == -5 and (4 + 6)/2 == 5 and (-4 + 6)/1 == 2",
+     "opts": [
+      [
+       "(4 ± 6)/2, that is 5 and -1: different roots",
+       "ALG-QUAD-FORM-MINUSB"
+      ],
+      [
+       "(-4 ± 6)/1, that is 2 and -10: different roots",
+       "ALG-QUAD-FORM-DENOM"
+      ],
+      [
+       "(-4 + 6)/2, that is 1: only one of the roots",
+       "ALG-QUAD-FORM-ONEROOT"
+      ],
+      [
+       "(-4 ± 6)/2, that is 1 and -5: the same roots",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For x² - 10x + 9 = 0 a student uses the formula like this: 'x = 10 ± 8/2, so x = 14 or x = 6.' Judge.",
+     "hint": "In the formula, what is divided by 2a: only the root, or all of -b ± the root?",
+     "check": "100 - 4*1*9 == 64 and (10 + 8)/2 == 9 and (10 - 8)/2 == 1 and 81 - 90 + 9 == 0 and 1 - 10 + 9 == 0 and 14*14 - 140 + 9 != 0 and 36 - 60 + 9 != 0 and 100 + 36 == 136",
+     "opts": [
+      [
+       "Wrong: all of 10 ± 8 is divided by 2, so the roots are 9 and 1",
+       null
+      ],
+      [
+       "Right: the roots are 14 and 6",
+       "ALG-QUAD-FORM-DENOM"
+      ],
+      [
+       "Wrong: -b is -10, so the roots are -1 and -9",
+       "ALG-QUAD-FORM-MINUSB"
+      ],
+      [
+       "Wrong: under the root it is 100 + 36 = 136, not 64",
+       "ALG-QUAD-FORM-DISC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "When the equation has real roots, the formula gives two of them: one with + before the root and one with -. If the two roots are added, what is the sum?",
+     "hint": "Add (-b + √(b² - 4ac))/(2a) and (-b - √(b² - 4ac))/(2a). The two root terms cancel.",
+     "check": "16 + (-33/2) == -1/2 and 1 + 3/2 == 5/2 and 2*1 - 5*1 + 3 == 0 and 2*(3/2)**2 - 5*(3/2) + 3 == 0 and 2*16*16 + 16 - 528 == 0",
+     "opts": [
+      [
+       "b/a",
+       "ALG-QUAD-FORM-MINUSB"
+      ],
+      [
+       "-b/(2a)",
+       "ALG-QUAD-FORM-DENOM"
+      ],
+      [
+       "-b/a",
+       null
+      ],
+      [
+       "0, because the two roots are the same number with + and -",
+       "ALG-QUAD-FORM-ONEROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For a quadratic equation with a = 1, the formula gives x = (6 ± √8)/2. Which equation is it?",
+     "hint": "-b = 6 gives b. Then b² - 4c = 8 gives c.",
+     "check": "36 - 4*7 == 8 and 36 + 4*7 != 8 and 36 - 4*8 != 8 and isclose(((6 + sqrt(8))/2)**2 - 6*((6 + sqrt(8))/2) + 7, 0, abs_tol=1e-9) and abs(((6 + sqrt(8))/2)**2 + 6*((6 + sqrt(8))/2) + 7) > 1",
+     "opts": [
+      [
+       "x² + 6x + 7 = 0",
+       "ALG-QUAD-FORM-MINUSB"
+      ],
+      [
+       "x² - 6x + 7 = 0",
+       null
+      ],
+      [
+       "x² - 6x - 7 = 0",
+       "ALG-QUAD-FORM-DISC"
+      ],
+      [
+       "x² - 6x + 8 = 0",
+       "ALG-QUAD-FORM-DISC"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
