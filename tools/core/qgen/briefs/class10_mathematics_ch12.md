@@ -35,9 +35,9 @@ palm tree have printed answers.
 | A | 2 | 12.2a | Drawing the figure: the three assumptions, where the right angle and the angles go, angle of depression = angle of elevation at the other end (Examples 1 to 3, Do This; pp. 299-301) | 12 questions drafted |
 | A | 3 | 12.2b | Choosing the ratio that links the known side and the side wanted (Think and Discuss p. 301; the method of Examples 4 and 5) | 12 questions drafted |
 | A | 4 | 12.2c | One right triangle with an angle of elevation: height, distance, or the angle from two sides (Example 4; Exercise 12.1 items 1 and 4) | 12 questions drafted |
-| B | 5 | 12.2d | One right triangle with an angle of depression (Example 5; Exercise 12.1 item 6) | to do |
-| B | 6 | 12.2e | Lengths along a slope: slides, ropes, ladders, boats (Exercise 12.1 items 3, 5, 7, 8) | to do |
-| B | 7 | 12.2f | Two steps in one figure: the broken tree, the observer's height, the height of a triangle for its area (Exercise 12.1 items 2, 9, 10; Optional Exercise item 5) | to do |
+| B | 5 | 12.2d | One right triangle with an angle of depression (Example 5; Exercise 12.1 item 6) | 12 questions drafted |
+| B | 6 | 12.2e | Lengths along a slope: slides, ropes, ladders, boats (Exercise 12.1 items 3, 5, 7, 8) | 12 questions drafted |
+| B | 7 | 12.2f | Two steps in one figure: the broken tree, the observer's height, the height of a triangle for its area (Exercise 12.1 items 2, 9, 10; Optional Exercise item 5) | 12 questions drafted |
 | C | 8 | 12.3a | Two points on the same side of one object: the palm tree (11 m, 30 and 45 degrees); Exercise 12.2 items 1 and 2 | to do |
 | C | 9 | 12.3b | Observers on both sides, or a point between two objects: Example 6; Exercise 12.2 item 7 | to do |
 | C | 10 | 12.3c | Two angles from one point: elevation and depression from a building top, the statue on a pedestal (Exercise 12.2 items 3, 4) | to do |
@@ -120,3 +120,63 @@ For a teacher to confirm from the printed book:
    h/s); 12.2a question 10 now says the person's height is not given. The changed options were checked again here, not
    by the agents. Kept as it is: 12.2a question 12 option B (30 x root 3 + 1 m) is tagged HTD-FIG-SIDE (the ground
    distance taken as the height); the agent noted it could also come from using the angle at the kite.
+
+## Block B briefs
+
+Textbook facts used (pp. 302-303, 308): Example 5: the helicopter OA = 500 m, angle of depression 45 degrees, angle POB =
+angle ABO = 45 degrees (why?), sin 45 degrees = 500/x, x = 500 x root 2 m (p. 302). Exercise 12.1 items 2 (the tree
+broken by a storm, its top touching the ground 6 m from the foot at 30 degrees), 3 (the slide 2 m high at 30 degrees),
+5 (the 10 m pole held by three ropes, each at 30 degrees with the pole), 6 (the arrow from the 6 m building at a
+depression of 60 degrees), 7 (the 9 m pole, 1.8 m below the top, the ladder at 60 degrees), 8 (the boat crossing the
+river along 600 m at 60 degrees to the bank), 9 (the observer 1.8 m tall, 13.2 m from the palm tree, 45 degrees from
+his eye), 10 (AC = 6 cm, AB = 5 cm, angle BAC = 30 degrees, the area) (pp. 302-303). Optional Exercise item 5: the area
+of an isosceles triangle is a x a x sin theta x cos theta (p. 308). The note after the palm tree on p. 304: the total
+height is the part above the eye plus the girl's height.
+
+Core ideas and must-knows:
+- 12.2d: the angle at the point on the ground equals the angle of depression; the line of sight is the hypotenuse
+  (sin or cos), the distance along the ground goes with tan; solve sin 60 degrees = 6/L as L = 6 / sin 60 degrees.
+- 12.2e: the slide, rope, ladder or path is the hypotenuse: height = length x sin (angle with the ground), distance
+  along the ground = length x cos; an angle given with the pole or wall is the other acute angle; use only the part of
+  the pole the ladder reaches.
+- 12.2f: a broken tree has two parts: the standing part (tan) and the broken part (the hypotenuse, cos), and the tree
+  is their sum; add the observer's eye height to the part above the eye; the height of a triangle on side AC is
+  AB x sin A, and the area is 1/2 x base x height.
+
+Named mistakes: in the batch file `batches/class10_mathematics_ch12_blockB.json` (5 for 12.2d, 5 for 12.2e, 5 for
+12.2f), each with its detailed code and the Mathematics short code.
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 12.1 or the Optional Exercise. The answers used are worked out here:
+   item 2: 6 x root 3 m (about 10.39 m: standing part 2 x root 3, broken part 4 x root 3); item 3: 4 m; item 5:
+   20/(root 3) m (about 11.55 m); item 6: 4 x root 3 m; item 7: the ladder 4.8 x root 3 m (about 8.31 m), its foot
+   2.4 x root 3 m from the pole; item 8: 300 x root 3 m; item 9: 15 m; item 10: 7.5 square cm.
+2. Item 5 is read as "each rope makes 30 degrees with the pole" (cos 30 degrees = 10/L). If the printed book says
+   "with the ground", 12.2e questions 3 and 11 must change (the rope would be 20 m).
+3. Item 10 says "in the figure"; the question gives the two sides and the angle in words, which is all the figure is
+   read to show. If the figure shows something else (for example a different side as the base), please check.
+4. Item 8 is read as the boat's 600 m path making 60 degrees with the bank, so the width is 600 x sin 60 degrees.
+   12.2e question 8 (how far downstream) is our own step beyond the item.
+5. Our own numbers, all recomputed by the checker: the helicopter at 30 degrees and the person 300 x root 2 m away; the
+   cliff 40 m; the lighthouse 50 m; the building 10 x root 3 m; the tower seen from 30 m; the 20 m building with a 40 m
+   line of sight; the 15 m and 9 m buildings; the 10 m and 8 m ladders; the 2.5 m slide 5 m long; the ladder 3 m from
+   the wall; the pole with the ladder 2 m below its top; the 12 m pole; the two 3 m slides; the trees broken at 10 m,
+   8 m and 12 m and the 3 m stump; the girl 1.5 m tall 20 m from a building; the boy 1.6 m tall and the 21.6 m tree;
+   the triangle with sides 10 and 8 cm; the isosceles triangle with a = 10 cm.
+6. Every name not in the book (Kiran, Gopi, Bhanu) is ours; Rajender is the book's.
+7. For the quiz picker: 12.2d questions 1 and 2 use one helicopter and go together; 12.2f question 9 prints the formula
+   of Optional Exercise item 5, which hints at question 5 (the height a x sin theta), so do not show them together.
+8. Blind checks by separate agents (CONTRACT rule 15): blind solve 36 of 36 agreed; tag check 101 of 108 agreed. The
+   seven differences: 12.2e question 10 option D (5 m) is now tagged HTD-SLOPE-ANG (the agent's reading: tan 30 degrees
+   used for the angle with the pole); 12.2f question 2 option C (the broken part given when the standing part was
+   asked) is now tagged HTD-TWO-PART, whose description now says "or gives the other part from the one asked", which
+   also covers 12.2f question 3 option A (kept as PART; the agent read it as tan used for the broken part); four
+   options that two mistakes could explain or none could were replaced: 12.2d question 8 (now 30 m from tan 30 degrees
+   taken as 1), 12.2f question 6 (now 10 x root 3 m from tan 30 degrees taken as root 3), 12.2f question 9 (now
+   12.5 x root 3, the 1/2 used twice; HTD-TWO-HALF now names this), 12.2f question 12 (now 4.5 m, multiplying by sin
+   30 degrees instead of dividing). Also fixed after the solve: 12.2d question 11, 12.2e questions 10, 11 and 12 used the
+   same numbers as other questions and printed their answers (all now have new numbers); the right option of 12.2f
+   question 11 was much longer than the others (shortened). The new options and numbers were checked again here, not
+   by the agents. Kept as they are: in 12.2e, SWAP and ANG give the same number when an angle and its complement are
+   swapped (cos x = sin (90 - x)); the tags follow what the question names (an angle with the ground: SWAP; an angle
+   with the pole: ANG).
