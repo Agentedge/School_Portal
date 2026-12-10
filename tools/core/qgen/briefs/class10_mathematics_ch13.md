@@ -44,11 +44,11 @@ Try This, Think and Discuss, Exercise 13.1, Exercise 13.2 or the Optional Exerci
 | A | 3 | 13.2b | Theoretical probability = favourable / all possible outcomes when equally likely; Laplace; experimental and theoretical compared; models (pp. 311-312) | 12 questions drafted |
 | A | 4 | 13.3a | Mutually exclusive events (p. 312) | 12 questions drafted |
 | A | 5 | 13.4.1a | Sample space and elementary events; the elementary probabilities add up to 1 (Examples 1 and 2, Remarks; pp. 313-314) | 12 questions drafted |
-| B | 6 | 13.4.1b | Events with several outcomes on one die, coin or bag (Example 3; Exercise 13.1 item 7; Think and Discuss 3 (ii)) | to do |
-| B | 7 | 13.4.2a | Complementary events and P(not E) = 1 - P(E) (Do This p. 315; Examples 5 and 6; Exercise 13.1 items 3 and 6) | to do |
-| B | 8 | 13.4.3a | Impossible and sure events; 0 <= P(E) <= 1; which numbers can be probabilities (Try This and Think and Discuss p. 316; Exercise 13.1 items 1 and 4) | to do |
-| B | 9 | 13.5a | A full deck of cards: suits, colours, face cards (Example 4; Try This pp. 317-318; Exercise 13.1 item 8; Exercise 13.2 item 6) | to do |
-| B | 10 | 13.5b | Cards taken out or set aside (Exercise 13.1 item 5; Exercise 13.2 item 7) | to do |
+| B | 6 | 13.4.1b | Events with several outcomes on one die, coin or bag (Example 3; Exercise 13.1 item 7; Think and Discuss 3 (ii)) | 12 questions drafted |
+| B | 7 | 13.4.2a | Complementary events and P(not E) = 1 - P(E) (Do This p. 315; Examples 5 and 6; Exercise 13.1 items 3 and 6) | 12 questions drafted |
+| B | 8 | 13.4.3a | Impossible and sure events; 0 <= P(E) <= 1; which numbers can be probabilities (Try This and Think and Discuss p. 316; Exercise 13.1 items 1 and 4) | 12 questions drafted |
+| B | 9 | 13.5a | A full deck of cards: suits, colours, face cards (Example 4; Try This pp. 317-318; Exercise 13.1 item 8; Exercise 13.2 item 6) | 12 questions drafted |
+| B | 10 | 13.5b | Cards taken out or set aside (Exercise 13.1 item 5; Exercise 13.2 item 7) | 12 questions drafted |
 | C | 11 | 13.7a | One draw from a collection of several kinds: students, marbles, coins, fish (Examples 7 and 8; Exercise 13.2 items 1 to 4) | to do |
 | C | 12 | 13.7b | Good and defective items, and the next draw when one is not put back (Example 12; Exercise 13.2 items 8, 9, 12) | to do |
 | C | 13 | 13.7c | Numbered spinners and discs (Exercise 13.2 items 5 and 10) | to do |
@@ -124,3 +124,57 @@ For a teacher to confirm from the printed book:
    1 of 1 agreed. Kept as it is: 13.3a question 8 option B ("(i) and (ii)") is tagged PRB-MEX-BOTH; one agent chose
    PRB-MEX-LIST (missing the shared 5), and both fit. Also fixed after the solve: right options that were the only long
    or reasoned one (13.1a q5, 13.2a q5 and q11, 13.2b q10 and q11, 13.4.1a q10) were shortened.
+
+## Block B briefs
+
+Textbook facts used (pp. 314-320, 324): Example 3, one die, E = greater than 4 = {5, 6}, P(E) = 2/6 = 1/3, F = at most 4
+= {1, 2, 3, 4}, P(F) = 2/3, neither elementary (pp. 314-315); P(E) + P(not E) = 1, so P(not E) = 1 - P(E); Do This (i) is
+head the complement of tail, (ii) is 'getting 1' the complement of 'getting 2, 3, 4, 5, 6' (p. 315); 7 on a die is
+impossible, P = 0; 6 or less is sure, P = 1; 0 <= P(E) <= 1 (pp. 315-316); Try This: which of 2.3, -1.5, 15%, 0.7 can be
+probabilities; Think and Discuss: can 7/2 be a probability, the odd-or-even argument for a die (p. 316); a deck of 52
+cards in four suits of 13 (spades and clubs black, hearts and diamonds red), each suit ace, king, queen, jack, 10 to 2;
+kings, queens and jacks are face cards (pp. 316-317); Example 4: an ace 4/52 = 1/13, not an ace 48/52 = 12/13 (p. 317);
+Try This: a queen, a face card, a spade, a face card of spades, not a face card (pp. 317-318); Example 5, Sangeeta
+0.62, Reshma 0.38; Example 6, birthdays 364/365 and 1/365 (p. 318); Exercise 13.1 items 1, 3 (P(E) = 0.05), 4 (lemon
+candies), 5 (Rahim removes the hearts: an ace, a diamond, not a heart, the ace of hearts), 6 (0.992), 7 (prime, between 2
+and 6, odd), 8 (a red king) (pp. 319-320); Exercise 13.2 item 6 (red king, face card, red face card, jack of hearts,
+spade, queen of diamonds) and item 7 (the ten, jack, queen, king and ace of diamonds; the queen put aside) (p. 324).
+
+Core ideas and must-knows:
+- 13.4.1b: list the favourable outcomes first (5 and 6 for "greater than 4"; 3, 4, 5 for "between 2 and 6"; 1 is not
+  prime, 2 is), then divide by all the equally likely outcomes; "odd or even" is not a reason for 1/2.
+- 13.4.2a: E and not E share nothing and together cover everything; P(not E) = 1 - P(E), never 100 - P(E).
+- 13.4.3a: impossible 0, sure 1, every probability from 0 to 1 including the ends; 15% = 0.15 is allowed; a count or a
+  number above 1 is not a probability.
+- 13.5a: 52 cards, 4 of each rank, 13 of each suit, 26 of each colour, 12 face cards (aces are not face cards).
+- 13.5b: count the cards that are left before dividing; a card taken out is never favourable; an answer can stay the same
+  by chance (an ace after the hearts go: 3/39 = 1/13).
+
+Named mistakes: in the batch file `batches/class10_mathematics_ch13_blockB.json` (5 for 13.4.1b, 4 for 13.4.2a, 4 for
+13.4.3a, 5 for 13.5a, 4 for 13.5b), each with its detailed code and the Mathematics short code.
+
+For a teacher to confirm from the printed book:
+1. No answers are printed for the Do This, Try This, Think and Discuss, Exercise 13.1 or Exercise 13.2. The answers used
+   are worked out here: Exercise 13.1 item 3: 0.95; item 4: 0 and 1; item 5: 1/13, 1/3, 1, 0; item 6: 0.008; item 7:
+   1/2, 1/2, 1/2; item 8: 1/26; Exercise 13.2 item 6: 1/26, 3/13, 3/26, 1/52, 1/4, 1/52; item 7: 1/5, then 1/4 and 0;
+   Try This p. 316: 2.3 and -1.5 cannot be probabilities; Try This pp. 317-318: 1/13, 3/13, 1/4, 3/52, 10/13.
+2. "Between 2 and 6" (Exercise 13.1 item 7 (ii)) is taken as 3, 4, 5. The questions now say "2 and 6 not counted"; if the
+   teacher reads the book's item differently, 13.4.1b questions 6 and 11 must change.
+3. The book's Do This (i) asks whether a head and a tail are complementary; 13.4.2a question 4 keys "yes" (one toss gives
+   exactly one of them, the edge being ignored as on p. 310).
+4. Exercise 13.1 item 2 (iv), the letters die (Try This p. 316) and Exercise 13.1 item 9 are not asked here.
+5. Our own numbers: the 8 and 12 numbered cards, the class of 40 with P(girl) = 0.6, rain 0.3, the three outcomes A, B, C,
+   the k in (k - 2)/5, the bag of 4 red balls, a black card that is not a face card, the four kings, the 12 face cards and
+   the four aces taken out. Names not in the book (Ravi, Meena, Sudha, Sita) are ours; Sangeeta, Reshma, Sarada, Hamida,
+   Malini and Rahim are the book's.
+6. For the quiz picker: 13.5b questions 1 to 5 all use Rahim's pack, and questions 6 to 8 the five diamond cards; 13.4.1b
+   questions 1 and 2 are the two halves of Example 3; show them apart.
+7. Blind checks by separate agents (CONTRACT rule 15): blind solve 60 of 60 agreed; tag check 171 of 180 agreed. All nine
+   differences were worked out: 13.4.2a questions 4 and 10 and 13.5a questions 1 and 11 had an option no mistake
+   explained (replaced: "P(head) + P(tail) = 100", "0.4", "3", "5/26"); 13.4.1b question 9 option A now reads "getting 3
+   or 5" (forgetting that 2 is prime) so it has one cause; 13.5b questions 4 and 8 are retagged PRB-RMV-FULL; 13.5b
+   question 10 option D is now 3/7 (cards left miscounted). The solver's points were fixed too: "between 2 and 6" now
+   says the ends are not counted, and 13.5b question 5 no longer gives its answer in the stem. A third agent tagged the
+   twelve changed questions again (34 of 36) and solved the rewritten one (1 of 1). Kept as they are, both causes fit:
+   13.5b question 4 option B (the ace of hearts "unchanged") is tagged PRB-RMV-FULL, the third agent chose PRB-RMV-KEEP;
+   13.5b question 5 option D (1/40) is tagged PRB-RMV-KEEP and also needs a miscount (PRB-RMV-COUNT).
