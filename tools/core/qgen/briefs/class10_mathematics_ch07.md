@@ -42,17 +42,17 @@ for Exercises 7.1 to 7.4.
 | D | 12 | 7.6b | Finding the ratio; where a segment meets an axis; working back to an end point (Examples 14 and 15; Exercise 7.2 items 3, 11 and 12) | 12 questions drafted |
 | D | 13 | 7.7a | Medians and the centroid ((x₁ + x₂ + x₃)/3, (y₁ + y₂ + y₃)/3), dividing each median 2 : 1 (Try This p. 177, Example 13, Do This; Exercise 7.2 item 10) | 12 questions drafted |
 | D | 14 | 7.7b | A parallelogram from diagonals that bisect each other; finding a missing vertex (Examples 16 and 17; Exercise 7.2 item 4) | 12 questions drafted |
-| E | 15 | 7.8a | Area of a triangle: base and height for O, a point on each axis; the formula ½ \|x₁(y₂ - y₃) + x₂(y₃ - y₁) + x₃(y₁ - y₂)\| (Examples 18 and 19, Do This p. 184; Exercise 7.3 item 1) | to do |
-| E | 16 | 7.8b | Area of a quadrilateral by cutting it into two triangles; the triangle of mid-points (Example 20, Try This p. 185; Exercise 7.3 items 3 and 4) | to do |
-| E | 17 | 7.8.1a | Collinear points give zero area; finding k so that three points are collinear (Think and Discuss p. 185, Examples 21 and 22, Do This p. 186; Exercise 7.3 item 2) | to do |
-| E | 18 | 7.8.2a | Heron's formula, s = (a + b + c)/2 (worked example 12 m, 9 m, 15 m, Do This p. 187) | to do |
+| E | 15 | 7.8a | Area of a triangle: base and height for O, a point on each axis; the formula ½ \|x₁(y₂ - y₃) + x₂(y₃ - y₁) + x₃(y₁ - y₂)\| (Examples 18 and 19, Do This p. 184; Exercise 7.3 item 1) | 12 questions drafted |
+| E | 16 | 7.8b | Area of a quadrilateral by cutting it into two triangles; the triangle of mid-points (Example 20, Try This p. 185; Exercise 7.3 items 3 and 4) | 12 questions drafted |
+| E | 17 | 7.8.1a | Collinear points give zero area; finding k so that three points are collinear (Think and Discuss p. 185, Examples 21 and 22, Do This p. 186; Exercise 7.3 item 2) | 12 questions drafted |
+| E | 18 | 7.8.2a | Heron's formula, s = (a + b + c)/2 (worked example 12 m, 9 m, 15 m, Do This p. 187) | 12 questions drafted |
 | F | 19 | 7.9a | A linear equation is a straight line: points on 2x + 3y = 12, where a line meets the axes (section 7.9, Do This, Think and Discuss p. 190) | to do |
 | F | 20 | 7.9.1a | Slope as change in y ÷ change in x; the steeper line has the greater slope; m = tan θ (activity pp. 190-191) | to do |
 | F | 21 | 7.9.2a | Slope of the line joining two points (Example 23, Do This p. 192; Exercise 7.4) | to do |
 | F | 22 | 7.9.2b | Lines parallel to the axes (slope 0, slope not defined); an unknown coordinate from a given slope (Try This, Think and Discuss p. 192, Example 24) | to do |
 
 At 5 Easy + 4 Medium + 3 Hard, 22 topics are 264 questions: A 48, B 48, C 36, D 36, E 48, F 48.
-Blocks A (48), B (48), C (36) and D (36) are drafted, 168 questions. None is loaded and none has been read by a teacher.
+Blocks A (48), B (48), C (36), D (36) and E (48) are drafted, 216 questions. None is loaded and none has been read by a teacher.
 No topic is blocked for pictures so far. Section 7.1 (the knight's moves) is not used: its points are read from a
 picture of a chess board. Exercise 7.1 item 15 (four friends on a grid) is not used: its coordinates are only in a
 picture.
@@ -383,3 +383,87 @@ For a teacher to confirm from the printed book:
 - Medium tests: Exercise 7.2 item 4, a parallelogram or not (twice), D from A(-1, 2), B(3, 0), C(5, 4).
 - Hard tests: k and then rhombus or square, judging Raju's single fourth vertex, C and D from the meeting point of the diagonals.
 - Named mistakes: ORDER, HALF, SIGN, NAME, MIDONE.
+
+## Block E briefs
+
+Textbook facts used (pp. 182-188): O, A(0, 4), B(6, 0) make a right triangle of area ½ × 6 × 4 = 12; the area formula
+½|x₁(y₂ - y₃) + x₂(y₃ - y₁) + x₃(y₁ - y₂)|, found from trapezia under the sides, with the absolute value because an area
+cannot be negative; Example 20 cuts a quadrilateral along the diagonal BD into triangles ABD and BCD (53 + 19 = 72);
+three points are collinear when the area of their triangle is 0 (Examples 21 and 22: |4b + 4| = 0); Heron's formula
+√(s(s - a)(s - b)(s - c)), s = (a + b + c)/2, with the worked example 12 m, 9 m, 15 m (s = 18; s - a, s - b, s - c = 6, 9,
+3; √2916 = 54 m²) and its Do This (7 m, 24 m, 25 m; the triangle (0, 0), (4, 0), (4, 3)); Exercise 7.3 item 1 (iii)
+((0, 0), (3, 0), (0, 2)) and the kinds of items 1 to 4.
+
+For a teacher to confirm from the printed book:
+1. The online copy loses the minus signs of nearly every coordinate on pp. 184-188. Where the printed working and answer
+   fix the signs, the numbers are used as our own and the book's item is not named:
+   Example 18 is read as (1, -1), (-4, 6), (-3, -5) (11 + 16 + 21, area 24): 7.8a question 5;
+   Example 19 as A(5, 2), B(4, 7), C(7, -4) (15 - 24 - 35 printed; the area 2 needs 5(7 + 4) = 55): 7.8a question 6;
+   Example 20 as A(-5, 7), B(-4, -5), C(-1, -6), D(4, 5) (53 + 19 = 72): 7.8b questions 5 and 6;
+   Example 21 as (3, -2), (-2, 8), (0, 4) (12 - 12 = 0): 7.8.1a question 3;
+   Example 22 as A(1, 2), B(-1, b), C(-3, -4) (4b + 4 = 0, b = -1): 7.8.1a question 6.
+   Please check each against the printed book.
+2. The Try This square of p. 185 is read as (0, -1), (2, 1), (0, 3), (-2, 1) (7.8b question 3); the Think and Discuss
+   triangles of p. 185, the Do This items of pp. 184 and 186 and Exercise 7.3 items 1 (i), 1 (ii), 2, 3 and 4 have lost
+   signs and are not named. 7.8a question 7, 7.8b questions 7 and 9 and 7.8.1a questions 7, 8 and 9 use the numbers these
+   items probably have ((2, 3), (-1, 0), (2, -4); the mid-points of (0, -1), (2, 1), (0, 3); (-4, -2), (-3, -5), (3, -2),
+   (2, 3); (7, -2), (5, 1), (3, k); (k, k), (2, 3), (4, -1); (8, 1), (k, -4), (2, -5)) as our own.
+3. Exercise 7.3 item 5 (Heron's formula on three points) is garbled online and not used.
+4. The online copy prints no answers for Exercise 7.3 or the Do This items. The answers used here are worked out and
+   recomputed by the checker: item 1 (iii): 3; 7, 24, 25: 84 m²; (0, 0), (4, 0), (4, 3): 6.
+5. The reason given for the absolute value (the bracket changes sign when the vertices are taken in the other order) is
+   ours; the book says only that an area cannot be negative.
+6. The rule that the triangle of mid-points has a quarter of the area is not stated in the book; Exercise 7.3 item 3 asks
+   the student to find the ratio. 7.8b questions 4, 7 and 12 rest on working it out, not on the rule.
+7. Our own numbers, all recomputed: P(1, 2), Q(4, 2), R(4, 6) (Kavya); (-2, 1), (4, 1), (4, 5); A(1, 0), B(5, 0),
+   C(3, h); Sunil's (2, 1), (-3, 4), (5, -2); A(0, 0), B(6, 0), C(2, 4), D(5, 4); the quadrilateral (0, 0), (6, 0),
+   (6, 4), (2, 4); A(0, 0), B(4, 0), C(0, 4); Priya's (0, 0), (8, 0), (8, 6), (2, 6); (0, 0), (4, 0), (4, k), (0, 3) with
+   area 14; Kiran's (0, 0), (6, 0), (0, 4); (1, 1), (2, 3), (3, 5); (1, 1), (4, 1), (2, 3); (1, 2), (3, 4), (5, k);
+   (x, y), (1, 2), (7, 0); Anil's (1, 5), (2, 3), (-2, -11); P(2, 1), Q(4, 5), R(k, 9); sides 10, 17, 21; 5, 5, 6;
+   13, 14, 15; the isosceles triangle of perimeter 32; Lakshmi's 5, 12, 13; A(0, 0), B(6, 0), C(3, 4). The names are ours.
+8. 7.8a question 10 (both signs of h), 7.8.2a question 10 (a height from Heron's area) and 7.8.1a question 12 (Q as the
+   mid-point) join this section to earlier ones; the book does not ask them in this form.
+9. The page numbers in this file come from the online copy and may be off by one.
+10. The small 1, 2 and 3 in x₁, y₂, the root sign √, the half sign ½ and m², cm² are typed as special characters. Check
+    that they show properly on the school's phones.
+11. The blind solver (a separate agent, without the key) agreed with the key on 48 of 48 and found no question with no
+    correct option or two defensible ones. Its points were taken: in 7.8a question 8, 7.8.1a question 3 and 7.8.2a
+    question 11 the right option was the only one with working shown (the wrong options now show theirs too); 7.8.2a
+    question 3 used the same triangle as questions 2 and 10 (it now has sides 10, 17, 21; solved again here, not by the
+    agent); 7.8b question 1 now says plainly that it asks about Example 20's way.
+12. Questions that give away one another (the quiz picker must not serve them in one sitting): 7.8b question 5 with
+    question 6 (triangle BCD of the same quadrilateral); 7.8.2a question 2 with question 10 (the same triangle, area 54);
+    7.8a question 2 with every 7.8a question that uses the formula; 7.8.2a question 1 with questions 5 and 11; 7.8.1a
+    question 1 with question 11; 7.8b question 1 with question 8; 7.8b question 3 and question 7 share three points.
+
+### 7.8a Area of a triangle
+- Core idea: when two sides lie on the axes the area is ½ × base × height; in general it is ½|x₁(y₂ - y₃) + x₂(y₃ - y₁) + x₃(y₁ - y₂)|, and the absolute value keeps it positive whatever the order of the vertices.
+- Must know: the ½; the cycle 1-2-3 (y₂ - y₃, y₃ - y₁, y₁ - y₂); brackets with negative numbers ((-5) - (-1) = -4); the answer is in square units.
+- Easy tests: O, A(0, 4), B(6, 0); the formula; why | |; (0, 0), (3, 0), (0, 2); (1, -1), (-4, 6), (-3, -5).
+- Medium tests: A(5, 2), B(4, 7), C(7, -4); (2, 3), (-1, 0), (2, -4); Kavya's -6; (-2, 1), (4, 1), (4, 5).
+- Hard tests: both values of h, judging Sunil's missing ½, two triangles on one base with equal heights.
+- Named mistakes: NOHALF, NOABS, CYCLE, SIGN, BASEHT, UNIT.
+
+### 7.8b Area of a quadrilateral; the triangle of mid-points
+- Core idea: cut the quadrilateral along a diagonal into two triangles that do not overlap and add their areas; the triangle formed by the mid-points of the sides has a quarter of the area of the whole triangle.
+- Must know: take the vertices in order; use a diagonal (AC or BD), never triangles such as ABC and ABD; add, do not subtract; find the mid-points first and then use the formula.
+- Easy tests: Example 20's way, the trapezium (0, 0), (6, 0), (6, 4), (2, 4), the Try This square, the mid-point triangle of (0, 0), (4, 0), (0, 4), triangle BCD.
+- Medium tests: the quadrilateral of Example 20, the mid-point triangle and the ratio 1 : 4, which pair of triangles, the quadrilateral (-4, -2), (-3, -5), (3, -2), (2, 3).
+- Hard tests: judging Priya's overlapping triangles, k from the area 14, judging Kiran's "half the area".
+- Named mistakes: ONETRI, DIAG, NOHALF, RATIO, SIGN, SUB.
+
+### 7.8.1a Collinear points
+- Core idea: three points lie on one line exactly when the area of their triangle is 0; so put the bracket equal to 0 to test points or to find an unknown coordinate.
+- Must know: zero area means collinear (not a mistake); put the bracket equal to 0, not 1; open brackets with care; sharing a coordinate does not decide it.
+- Easy tests: what zero area means; (1, 1), (2, 3), (3, 5); (3, -2), (-2, 8), (0, 4); (1, 1), (4, 1), (2, 3); k for (1, 2), (3, 4), (5, k).
+- Medium tests: b for A(1, 2), B(-1, b), C(-3, -4); k for (7, -2), (5, 1), (3, k); (k, k), (2, 3), (4, -1); (8, 1), (k, -4), (2, -5).
+- Hard tests: the relation x + 3y = 7, judging Anil's "zero area", k and where Q lies.
+- Named mistakes: NOTZERO, SIGN, EQ, CYCLE, ONEPAIR.
+
+### 7.8.2a Heron's formula
+- Core idea: with the three sides known, s = (a + b + c)/2 and the area is √(s(s - a)(s - b)(s - c)).
+- Must know: s is half the perimeter; take s minus each side; do not forget the root; ½ × two sides works only when they are base and height; area is in square units.
+- Easy tests: the formula, 12 m, 9 m, 15 m (54 m²), s and s - a for 10, 17, 21, 7 m, 24 m, 25 m (84 m²), what s is.
+- Medium tests: the triangle (0, 0), (4, 0), (4, 3); 5, 5, 6; 13, 14, 15; the isosceles triangle of perimeter 32.
+- Hard tests: the height on the side of 15 m, judging Lakshmi's s = 30, Heron and the coordinate formula together.
+- Named mistakes: NOHALFS, NOROOT, SUBWRONG, AREAFORM, UNIT.
