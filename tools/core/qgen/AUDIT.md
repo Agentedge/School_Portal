@@ -1,0 +1,77 @@
+# Back-check of finished blocks (CONTRACT.md rule 15)
+
+Blocks drafted before 10 Dec 2026 had a blind solve (most of them) but no blind tagging: nobody had checked that
+each wrong option carries the right named mistake. The scheduled task "Class 10 question bank: back-check" works
+down this list, the first line marked `to do` first, following `RUNBOOK.md` step 6 on a block that already exists.
+Blocks drafted from 10 Dec 2026 on are checked when they are written and are not listed here.
+
+Statuses: `to do`, `checked (<results>)`, `stuck (<reason>)`. "Solve too" means the block never had a blind solve by
+a separate Claude agent (Chapter 1 Blocks A, B and D had none; Block C was solved only by the Gemini model that wrote it),
+so the run does both checks on it; on every other block it does the tag check only.
+
+| Subject | Chapter | Block | File | Questions | Wrong options | Checks | Status |
+|---|---|---|---|---|---|---|---|
+| Mathematics | 1 Real Numbers | A | `class10_mathematics_ch01_blockA.json` | 36 | 108 | solve too + tags | to do |
+| Mathematics | 1 Real Numbers | B | `class10_mathematics_ch01_blockB.json` | 60 | 180 | solve too + tags | to do |
+| Mathematics | 1 Real Numbers | C | `class10_mathematics_ch01_blockC.json` | 60 | 180 | solve too + tags | to do |
+| Mathematics | 1 Real Numbers | D | `class10_mathematics_ch01_blockD.json` | 48 | 144 | solve too + tags | to do |
+| Mathematics | 1 Real Numbers | E | `class10_mathematics_ch01_blockE.json` | 72 | 216 | tags | to do |
+| Mathematics | 2 Sets | A | `class10_mathematics_ch02_blockA.json` | 60 | 180 | tags | to do |
+| Mathematics | 2 Sets | B | `class10_mathematics_ch02_blockB.json` | 60 | 180 | tags | to do |
+| Mathematics | 2 Sets | C | `class10_mathematics_ch02_blockC.json` | 60 | 180 | tags | to do |
+| Mathematics | 2 Sets | D | `class10_mathematics_ch02_blockD.json` | 60 | 180 | tags | to do |
+| Mathematics | 3 Polynomials | A | `class10_mathematics_ch03_blockA.json` | 60 | 180 | tags | to do |
+| Mathematics | 3 Polynomials | B | `class10_mathematics_ch03_blockB.json` | 72 | 216 | tags | to do |
+| Mathematics | 3 Polynomials | C | `class10_mathematics_ch03_blockC.json` | 60 | 180 | tags | to do |
+| Mathematics | 3 Polynomials | D | `class10_mathematics_ch03_blockD.json` | 60 | 180 | tags | to do |
+| Mathematics | 4 Pair of Linear Equations in Two Variables | A | `class10_mathematics_ch04_blockA.json` | 60 | 180 | tags | to do |
+| Mathematics | 4 Pair of Linear Equations in Two Variables | B | `class10_mathematics_ch04_blockB.json` | 48 | 144 | tags | to do |
+| Mathematics | 4 Pair of Linear Equations in Two Variables | C | `class10_mathematics_ch04_blockC.json` | 60 | 180 | tags | to do |
+| Mathematics | 4 Pair of Linear Equations in Two Variables | D | `class10_mathematics_ch04_blockD.json` | 48 | 144 | tags | to do |
+| Mathematics | 4 Pair of Linear Equations in Two Variables | E | `class10_mathematics_ch04_blockE.json` | 48 | 144 | tags | to do |
+| Mathematics | 4 Pair of Linear Equations in Two Variables | F | `class10_mathematics_ch04_blockF.json` | 48 | 144 | tags | to do |
+| Mathematics | 4 Pair of Linear Equations in Two Variables | G | `class10_mathematics_ch04_blockG.json` | 36 | 108 | tags | to do |
+| Mathematics | 5 Quadratic Equations | A | `class10_mathematics_ch05_blockA.json` | 60 | 180 | tags | to do |
+| Mathematics | 5 Quadratic Equations | B | `class10_mathematics_ch05_blockB.json` | 60 | 180 | tags | to do |
+| Mathematics | 5 Quadratic Equations | C | `class10_mathematics_ch05_blockC.json` | 48 | 144 | tags | to do |
+| Mathematics | 5 Quadratic Equations | D | `class10_mathematics_ch05_blockD.json` | 60 | 180 | tags | to do |
+| Mathematics | 5 Quadratic Equations | E | `class10_mathematics_ch05_blockE.json` | 60 | 180 | tags | to do |
+| Mathematics | 5 Quadratic Equations | F | `class10_mathematics_ch05_blockF.json` | 60 | 180 | tags | to do |
+| Mathematics | 6 Progressions | A | `class10_mathematics_ch06_blockA.json` | 60 | 180 | tags | to do |
+| Mathematics | 6 Progressions | B | `class10_mathematics_ch06_blockB.json` | 60 | 180 | tags | to do |
+| Mathematics | 6 Progressions | C | `class10_mathematics_ch06_blockC.json` | 60 | 180 | tags | to do |
+| Mathematics | 6 Progressions | D | `class10_mathematics_ch06_blockD.json` | 36 | 108 | tags | to do |
+| Mathematics | 6 Progressions | E | `class10_mathematics_ch06_blockE.json` | 36 | 108 | tags | to do |
+| Mathematics | 6 Progressions | F | `class10_mathematics_ch06_blockF.json` | 36 | 108 | tags | to do |
+| Mathematics | 7 Coordinate Geometry | A | `class10_mathematics_ch07_blockA.json` | 48 | 144 | tags | to do |
+| Mathematics | 7 Coordinate Geometry | B | `class10_mathematics_ch07_blockB.json` | 48 | 144 | tags | to do |
+| Mathematics | 7 Coordinate Geometry | C | `class10_mathematics_ch07_blockC.json` | 36 | 108 | tags | to do |
+| Mathematics | 7 Coordinate Geometry | D | `class10_mathematics_ch07_blockD.json` | 36 | 108 | tags | to do |
+| Mathematics | 7 Coordinate Geometry | E | `class10_mathematics_ch07_blockE.json` | 48 | 144 | tags | to do |
+| Mathematics | 7 Coordinate Geometry | F | `class10_mathematics_ch07_blockF.json` | 48 | 144 | tags | to do |
+| Mathematics | 8 Similar Triangles | A | `class10_mathematics_ch08_blockA.json` | 48 | 144 | tags | to do |
+| Mathematics | 8 Similar Triangles | B | `class10_mathematics_ch08_blockB.json` | 60 | 180 | tags | to do |
+| Mathematics | 8 Similar Triangles | C | `class10_mathematics_ch08_blockC.json` | 60 | 180 | tags | to do |
+| Mathematics | 8 Similar Triangles | D | `class10_mathematics_ch08_blockD.json` | 36 | 108 | tags | to do |
+| Mathematics | 8 Similar Triangles | E | `class10_mathematics_ch08_blockE.json` | 36 | 108 | tags | to do |
+| Mathematics | 8 Similar Triangles | F | `class10_mathematics_ch08_blockF.json` | 48 | 144 | tags | to do |
+| Mathematics | 8 Similar Triangles | G | `class10_mathematics_ch08_blockG.json` | 36 | 108 | tags | to do |
+| Mathematics | 9 Tangents and Secants to a Circle | A | `class10_mathematics_ch09_blockA.json` | 48 | 144 | tags | to do |
+| Mathematics | 9 Tangents and Secants to a Circle | B | `class10_mathematics_ch09_blockB.json` | 48 | 144 | tags | to do |
+| Mathematics | 9 Tangents and Secants to a Circle | C | `class10_mathematics_ch09_blockC.json` | 36 | 108 | tags | to do |
+| Mathematics | 9 Tangents and Secants to a Circle | D | `class10_mathematics_ch09_blockD.json` | 48 | 144 | tags | to do |
+| Mathematics | 10 Mensuration | A | `class10_mathematics_ch10_blockA.json` | 72 | 216 | tags | to do |
+| Mathematics | 10 Mensuration | B | `class10_mathematics_ch10_blockB.json` | 48 | 144 | tags | to do |
+| Mathematics | 10 Mensuration | C | `class10_mathematics_ch10_blockC.json` | 48 | 144 | tags | to do |
+| Mathematics | 10 Mensuration | D | `class10_mathematics_ch10_blockD.json` | 60 | 180 | tags | to do |
+| Mathematics | 11 Trigonometry | A | `class10_mathematics_ch11_blockA.json` | 48 | 144 | tags | to do |
+| Mathematics | 11 Trigonometry | B | `class10_mathematics_ch11_blockB.json` | 36 | 108 | tags | to do |
+| Mathematics | 11 Trigonometry | C | `class10_mathematics_ch11_blockC.json` | 36 | 108 | tags | to do |
+| Mathematics | 11 Trigonometry | D | `class10_mathematics_ch11_blockD.json` | 36 | 108 | tags | to do |
+| Mathematics | 11 Trigonometry | E | `class10_mathematics_ch11_blockE.json` | 48 | 144 | tags | to do |
+| Mathematics | 11 Trigonometry | F | `class10_mathematics_ch11_blockF.json` | 48 | 144 | tags | to do |
+
+59 blocks, 3000 questions, 9000 wrong options to check.
+
+## Run log (newest first; one line per block: date, block, results, what was fixed, anything a person must look at)
+

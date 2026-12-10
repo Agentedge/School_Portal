@@ -37,6 +37,12 @@ Every run starts by reading this file. If a rule here and a chat disagree, this 
 13. **Languages are not MCQ-only.** Passages, fill-in-the-blank, match and short answer are
     designed when English, Telugu and Hindi are reached, from their real textbooks.
 14. **One chapter per run.** State lives in the repo and the database, never only in a chat.
+15. **Two blind checks by a separate agent** (added 10 Dec 2026). Before a block is marked drafted, a fresh agent
+    that has not seen the batch file (a) solves every question without the key, and (b) names, for every wrong
+    option, the mistake that leads to it, from the topic's list but without seeing the tags. `tag_sheet.py` makes
+    both sheets and compares the answers. Every difference is worked out and fixed or explained before the block
+    is merged. `validate_batch.py` checks only that each wrong option has a tag, not that it is the right one.
+    Neither check replaces rule 11.
 
 ## Batch file shape (`batches/*.json`)
 
@@ -84,6 +90,8 @@ Every run starts by reading this file. If a rule here and a chat disagree, this 
 
 - `python3 validate_batch.py batches/<file>.json` checks every rule that a machine can check.
 - `python3 build_review.py batches/<file>.json out.html` makes the sheet a person reviews.
+- `python3 tag_sheet.py solve|tags|compare ...` makes the blind-solve and blind-tagging sheets for rule 15 and
+  compares the agent's answers with the batch.
 - `python3 queue_sql.py`, `python3 export_batch.py`: see Running the generator.
 - `node tests/qgen_test.mjs` (Node 22.18 or newer) tests the generator's rule checker with planted faults.
 - Loading into the database is by a checked function, written once the first batch is reviewed.
