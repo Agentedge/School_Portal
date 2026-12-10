@@ -1,0 +1,165 @@
+# Class 10 Mathematics, Chapter 6: Progressions
+
+Source: SCERT Telangana, *Mathematics, Class X*, first published 2014, 2024-25 impression, pp. 129-162.
+Official copy: https://scert.telangana.gov.in/pdf/publication/ebooks/10%20mathematics%20em%202024-25.pdf
+Read on 2026-12-10. No 2026-27 dated copy could be found online. The school (Stephen) confirmed on
+9 Dec 2026 that the syllabus is unchanged for 2026-27. That is his word, not a page-by-page comparison;
+a teacher should still check this topic list against the book used in class.
+
+Textbook sections (page numbers as far as the online copy shows them; they may be off by a page):
+6.1 Introduction (patterns, pp. 129-131); 6.2 Arithmetic Progressions (6.2.1 definition, Try This p. 132,
+Think and Discuss and the matchstick activity p. 133, 6.2.2 finite and infinite APs and the parameters a and d
+p. 134, Do This p. 136, Examples 1 and 2, Exercise 6.1 pp. 137-138); 6.3 nth term of an AP (Usha's salary,
+Examples 3 to 10, Exercise 6.2 pp. 143-144); 6.4 Sum of first n terms of an AP (Hema's money box, Gauss,
+the two sum formulas, Do This p. 147, Examples 11 to 15, Exercise 6.3 pp. 150-151); 6.5 Geometric
+Progressions (definition, Do This p. 153, Examples 16 to 19, Exercise 6.4 pp. 156-157); 6.6 nth term of a GP
+(bacteria, Examples 20 to 22, Exercise 6.5 pp. 159-160); Optional Exercise (pp. 160-161); What we have
+discussed and Suggested Projects (p. 162). Chapter 7 (Coordinate Geometry) starts on p. 163.
+
+The online copy loses most root signs and some fraction bars in this chapter (Exercise 6.1 item 4 (ii), (v),
+(viii), (xii) and (xiii) cannot be read safely; Example 1 is garbled). It prints no answers for Exercises 6.1
+to 6.5. Where the worked steps make the meaning certain, the item is used and the answer is recomputed by the
+checker. Where they do not, no question copies it.
+
+## Topic list (24 topics, all unverified)
+
+| Block | Seq | Code | Topic | Status |
+|---|---|---|---|---|
+| A | 1 | 6.1a | Patterns: adding a fixed number (arithmetic), multiplying by a fixed number (geometric), or neither | 12 questions drafted |
+| A | 2 | 6.2a | What an AP is: first term a, common difference d, the general form a, a + d, a + 2d, ... and the names a1, a2, a3 | 12 questions drafted |
+| A | 3 | 6.2b | Finding the common difference: later term minus the term before it; d positive, negative or zero (Exercise 6.1 item 3) | 12 questions drafted |
+| A | 4 | 6.2c | Writing an AP from a and d (section 6.2.2, Exercise 6.1 item 2) | 12 questions drafted |
+| A | 5 | 6.2d | Is the list an AP? Checking every difference and writing the next terms (Example 2, Try This p. 132, Exercise 6.1 item 4) | 12 questions drafted |
+| B | 6 | 6.2e | APs in situations: lists (a) to (e) of section 6.2, taxi fare, well digging, air pump, compound interest (Exercise 6.1 item 1) | to do |
+| B | 7 | 6.2f | Finite and infinite APs; adding, subtracting, multiplying or dividing every term by the same number (Do This pp. 134 and 136) | to do |
+| B | 8 | 6.3a | The nth term: aₙ = a + (n - 1)d (Usha's salary, Example 3, Exercise 6.2 items 1 and 2) | to do |
+| B | 9 | 6.3b | Which term is a given number? Is a number a term at all? (Examples 4 and 6, Exercise 6.2 items 4 and 6) | to do |
+| B | 10 | 6.3c | Finding the AP from two of its terms (Example 5, Exercise 6.2 item 3 and similar) | to do |
+| C | 11 | 6.3d | How many terms? Multiples in a range (Examples 7 and 10, Exercise 6.2 item 5 and similar) | to do |
+| C | 12 | 6.3e | The term counted from the end (Example 8) | to do |
+| C | 13 | 6.3f | Word problems on the nth term: interest, salary, rows of plants (Examples 9 and 10, Exercise 6.2 item 17 and similar) | to do |
+| C | 14 | 6.4a | Sum of the first n terms: Gauss's pairing and Sₙ = n/2 [2a + (n - 1)d] (Hema's money box, Do This p. 147) | to do |
+| C | 15 | 6.4b | Sum using the last term: Sₙ = n/2 (a + l) (Exercise 6.3 items 1 and 2) | to do |
+| D | 16 | 6.4c | Finding n, d or a from a given sum (Examples 11 and 12, Exercise 6.3 items 3 to 6) | to do |
+| D | 17 | 6.4d | Sum of the first n natural numbers; aₙ = Sₙ - Sₙ₋₁ (Examples 13 and 14, Exercise 6.3 items 7 and 8) | to do |
+| D | 18 | 6.4e | Word problems on sums: TV sets, prizes, trees, logs, the bucket-and-ball race (Example 15, Exercise 6.3 items 9 to 14) | to do |
+| E | 19 | 6.5a | What a GP is: a, ar, ar², ... and the common ratio r (the examples of section 6.5) | to do |
+| E | 20 | 6.5b | Is the list a GP? Finding r (Do This p. 153, Examples 18 and 19, Exercise 6.4 item 3) | to do |
+| E | 21 | 6.5c | Writing a GP from a and r; GPs in situations (Examples 16 and 17, Exercise 6.4 items 1, 2 and 4) | to do |
+| F | 22 | 6.6a | The nth term of a GP: aₙ = arⁿ⁻¹ (bacteria, Example 20, Exercise 6.5 items 1 to 3) | to do |
+| F | 23 | 6.6b | Which term of a GP is a given number? (Example 21, Exercise 6.5 item 4) | to do |
+| F | 24 | 6.6c | Finding the GP from two of its terms (Example 22, Exercise 6.5 items 5 to 7) | to do |
+
+At 5 Easy + 4 Medium + 3 Hard, 24 topics are 288 questions: A 60, B 60, C 60, D 36, E 36, F 36.
+No topic is blocked for pictures so far. Exercise 6.3 item 12 (the spiral of semicircles), item 13 (the logs)
+and item 14 (the bucket-and-ball race) come with pictures; when Block D is reached, use them only if the words
+alone carry the numbers, otherwise leave those items out. The matchstick activity on p. 133 gives no numbers
+and is not used.
+
+Notes for the later blocks (from the first reading; re-read the pages before writing):
+- 6.3: Usha's salary ₹8000 rising ₹500 a year (5th year ₹10000); Example 3 (a = 5, d = -4, a₁₀ = -31);
+  Example 4 (21, 18, 15, ...: -81 is the 35th term, 0 the 8th); Example 5 (a₃ = 5, a₇ = 9 give a = 3, d = 1);
+  Example 6 (301 is not a term of 5, 11, 17, 23, ...); Example 7 (30 two-digit multiples of 3); Example 8
+  (10, 7, 4, ..., -62: 25 terms, the 11th term from the end is -32); Example 9 (simple interest on ₹1000 at 8%,
+  ₹2400 by year 30); Example 10 (rose plants 23, 21, 19, ..., 5: 10 rows). Exercise 6.2 has 17 items; item 2's
+  second AP and some items of item 1 and item 3 may have lost signs online; re-read before use.
+- 6.4: Hema's total ₹1,26,000 for 21 birthdays; Gauss 1 + ... + 100 = 5050; Example 11 (S₁₄ = 1050, a = 10,
+  d = 10, a₂₀ = 200); Example 12 (24, 21, 18, ... sum 78: n = 4 or 13); Example 13 (sum of first 1000 natural
+  numbers 500500); Example 14 (aₙ = 3 + 2n, S₂₄ = 672); Example 15 (TV sets: a₃ = 600, a₇ = 700, d = 25,
+  a = 550, 10th year 775, total in 7 years 4375).
+- 6.5 and 6.6: 30, 90, 270, ...; the letter chain 1, 4, 16, ...; compound interest 550, 605, 665.5, ...; the
+  pendulum 18, 16.2, ...; Examples 16 to 22 (Example 21 has root signs: 2, 2√2, 4, ... with 128 the 13th term;
+  check the online copy before use); Exercise 6.4 item 4 (x, x + 2, x + 6 in a GP).
+
+## Block A briefs
+
+Textbook facts used (pp. 129-138): the patterns of section 6.1 (the last digits of 4, 4², ..., 4⁶; Mary's puzzle
+1, 2, 4, 8, 10, 20, 22, ...; Usha's salary 8000, 8500, 9000, ...; the ladder rungs 45, 43, 41, ... cm; money that
+becomes 5/4 times every 3 years: 8000, 10000, 12500, 15625, ...; the unit squares 1, 4, 9, 16; Hema's money box
+1000, 1500, 2000, 2500, ...; the shaded parts 1/4, 1/16, 1/64, 1/256; the rabbits 1, 1, 2, 3, 5, 8) and the
+statement that adding a fixed number gives an arithmetic progression and multiplying by a fixed number gives a
+geometric progression; the lists (i) to (v) of section 6.2 (1, 2, 3, ...; 100, 70, 40, 10, ...; -3, -2, -1, 0, ...;
+3, 3, 3, ...; -1.0, -1.5, -2.0, ...) and the definition and general form; the lists (a) to (e) (only (b), the
+temperatures -3.1, -3.0, ..., -2.5, is used here); Try This p. 132; Think and Discuss p. 133 (when is d positive);
+the six APs written from a and d in section 6.2.2 (a = 6, d = 3; a = 6, d = -3; a = -7, d = -2; a = 1.0, d = 0.1;
+a = 2, d = 0; a = 0, d = 1½); Example 2 (i) to (v); Exercise 6.1 item 2 (i) to (v), item 3 (i) to (iv) and
+item 4 (iii), (vi), (vii), (x) and (xi).
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 6.1. The answers used here are worked out and recomputed by the
+   checker: item 2 (i) 10, 20, 30, 40; (ii) -2, -2, -2, -2; (iii) 4, 1, -2, -5; (iv) -1, -1/2, 0, 1/2;
+   (v) -1.25, -1.50, -1.75, -2.00; item 3 (i) a = 3, d = -2; (ii) a = -5, d = 4; (iii) a = 1/3, d = 4/3;
+   (iv) a = 0.6, d = 1.1; item 4 (iii) AP, d = -2, next -9.2, -11.2, -13.2; (vi) not an AP; (vii) AP, d = -4,
+   next -16, -20, -24; (x) AP, d = a, next 5a, 6a, 7a; (xi) not an AP (for a other than 0 and 1).
+2. Exercise 6.1 item 4 (ii), (v), (viii), (xii) and (xiii) are not used: their root signs or fraction bars are lost
+   online (item (xii) prints as 2, 8, 18, 32, which is probably √2, √8, √18, √32 and so an AP; item (xiii) prints as
+   3, 6, 9, 12, which may have lost root signs too). Please read them in the printed book.
+3. Example 1 is garbled online (the book's answer reads a = 1/4, d = 1/2, but the list cannot be read). 6.2b
+   question 8 uses 1/4, 3/4, 5/4, 7/4 as our own list and does not call it Example 1.
+4. Mary's puzzle (6.1a question 10): the book asks for the next two numbers and prints no answer. The first part
+   (1, 2, 4, 8) can be read as doubling; from 8 the steps "add 2" and "multiply by 2" take turns, which gives 44 and
+   46. The question says "from 8 onwards" so that only this reading is asked. Please check it matches the class's
+   reading of the puzzle.
+5. Think and Discuss p. 133 asks when d is positive and leaves it to the students. 6.2b question 5 asks the other
+   side (when is d negative); the answer "when each term is smaller than the term before it" is ours.
+6. The page numbers in this file come from the online copy and may be off by one. The questions name sections
+   (section 6.1, section 6.2.2) rather than pages, except "Try This" and "Think and Discuss", which name the section.
+7. New lists with our own numbers, all recomputed: 5, 9, 13, 17 and its wrong neighbours (6.2a question 7);
+   a₂ = 11, a₃ = 15 (6.2a question 10); the 2nd and 4th terms -1 and 7 (6.2b question 11); d = -3 with second term 1
+   (6.2c question 10); p, 11, q, 23 (6.2c question 12); 5, 8, k, 14 (6.2d question 12); 2, 4, 8, 16 (6.2d question
+   11, which is also Exercise 6.1 item 4 (i)).
+8. 6.2a question 12 and 6.2b question 11 use the general form for terms that are not next to each other
+   (a₅ - a₂ = 3d). The formula aₙ = a + (n - 1)d comes only in section 6.3; here the student counts the d's.
+9. 6.2c question 7 has the wrong option -1.25, -1.50, -1.75, -1.100 on purpose (a decimal slip: 75 hundredths and
+   25 hundredths written as ".100").
+10. The raised 2, 3 and 4 (², ³, ⁴), the small 1 to 7 in a₁ to a₇, the minus sign in the decimals and the
+    fraction 1½ are typed as special characters. Check that they show properly on the school's phones.
+11. The blind solver (a separate agent, without the key) agreed with the key on 60 of 60. It said 6.1a question 10
+    told the student the rule and was really Medium; the rule was taken out of the question and left in the hint.
+    It also found that the key was in the order A, B, C, D, A, B, ... in every topic; the key positions were then
+    spread out (still 15 each of A, B, C and D).
+12. Questions that give away one another (the quiz picker must not serve them in one sitting): 6.2a question 11
+    with 6.2c question 1 (a = 10, d = 10); 6.2c question 11 with 6.2c question 2 (a = 4, d = -3); 6.2b question 12
+    with 6.2b question 1 (3, 1, -1, -3); 6.1a question 11 with 6.2b question 9 (100, 70, 40, 10); 6.2a question 5
+    with 6.2c question 4 (a = 6, d = 3); 6.2a question 6 with 6.2c question 9 (a = -7, d = -2); 6.1a questions 6
+    and 12 (the savings); 6.1a questions 5 and 7 (Hema's money box); 6.1a questions 8 and 7 (the unit squares).
+
+### 6.1a Patterns: adding a fixed number (arithmetic), multiplying by a fixed number (geometric), or neither
+- Core idea: look at how each term comes from the one before it. The same number added every time: arithmetic. The same number multiplied every time: geometric. Some patterns are neither (repeating digits, squares, the rabbits).
+- Must know: a falling list can be arithmetic (the fixed number is negative); one difference or one ratio is not enough, check them all; growing is not the same as being a progression; from the 1st term to the 6th there are 5 steps.
+- Easy tests: the two names, the ladder, the last digits of powers of 4, Hema's 6th birthday.
+- Medium tests: the next amount of savings (× 5/4), picking the arithmetic pattern, the squares, the rabbits.
+- Hard tests: Mary's puzzle from 8 on, judging "falling lists are not APs", judging Anil and Bala on the savings.
+- Named mistakes: NAMES, GROWTH, REPEAT, ONEDIFF, NEXT, DECR, STEPS, RATIO.
+
+### 6.2a What an AP is: first term a, common difference d, the general form and the names a₁, a₂, a₃
+- Core idea: an AP is a list in which each term after the first is got by adding the same number d to the term before it; a and d fix the whole AP: a, a + d, a + 2d, a + 3d, ...
+- Must know: a₂ - a₁ = a₃ - a₂ = ... = d; the second term has one d, the third two d's, the seventh six d's; d is added, never multiplied; only terms next to each other differ by d.
+- Easy tests: the definition, the name of d, the general form, a₂ - a₁, the third term for a = 6, d = 3.
+- Medium tests: a₄ for a = -7, d = -2, picking the list with equal differences, a₇ in letters, a and d of 6, 3, 0, -3.
+- Hard tests: a₁ from a₂ and a₃, judging 10, 100, 1000, judging "a₅ - a₂ = d".
+- Named mistakes: FIRSTD, GENFORM, INDEX, NTH, MULT, ANYTWO, SIGN.
+
+### 6.2b Finding the common difference
+- Core idea: d = a later term minus the term just before it; it can be positive, negative, zero, a fraction or a decimal.
+- Must know: subtract in the right order (1 - 3 = -2, not 3 - 1); -1 - (-5) = 4; subtract, do not divide; d = 0 is allowed (3, 3, 3, ...); terms that are two or three steps apart differ by 2d or 3d.
+- Easy tests: Exercise 6.1 item 3 (i), (ii), (iv); d of 3, 3, 3, ...; when d is negative.
+- Medium tests: item 3 (iii), the temperatures, 1/4, 3/4, 5/4, 100, 70, 40, 10.
+- Hard tests: Sita and Gopi on 1.0, 1.1, 1.2, 1.3; d from the 2nd and 4th terms; judging Shanti's "d = 2".
+- Named mistakes: ORDER, SIGNNEG, DECFRAC, ZERO, RATIO, FIRST, SKIP.
+
+### 6.2c Writing an AP from a and d
+- Core idea: start with a and keep adding d.
+- Must know: the first term is a itself; a negative d makes the terms fall; d = 0 gives the same number again; adding 0.1 or ½ needs care with the decimal point; to go back one step, subtract d.
+- Easy tests: Exercise 6.1 item 2 (i), (ii), (iii); a = 6, d = 3; a = 1.0, d = 0.1.
+- Medium tests: item 2 (iv) and (v); a = 0, d = 1½; a = -7, d = -2.
+- Hard tests: the AP from d and the second term, judging 4, -12, 36, -108, d from p, 11, q, 23.
+- Named mistakes: MULT, SKIPA, SIGN, DEC, ZERO, SWAP, GAP.
+
+### 6.2d Is the list an AP? Checking every difference and writing the next terms
+- Core idea: a list is an AP only when every difference (each term minus the one before it) is the same; then the next terms come by adding that d.
+- Must know: check all the differences, not only the first; 4 and -4 are different; a doubling list is not an AP; letters can be tested the same way (x, 2x, 3x has d = x; a, a², a³ is not an AP for a other than 0 and 1); 0.2, 0.22, 0.222 has differences 0.02, 0.002, ...
+- Easy tests: Example 2 (i) to (iv), Exercise 6.1 item 4 (vii).
+- Medium tests: item 4 (vi), (iii), (x), (xi).
+- Hard tests: Try This p. 132, judging "2, 4, 8, 16 is an AP with d = 2", finding k in 5, 8, k, 14.
+- Named mistakes: FIRSTPAIR, ALTSIGN, GP, NEXTD, LETTER, DECPAT, AVERAGE.
