@@ -1,0 +1,1721 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 6,
+ "chapter_name": "Progressions",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 6.1 Introduction and section 6.2 Arithmetic Progressions (pp. 129-138): the patterns of section 6.1 (last digits of powers of 4, Mary's puzzle, Usha's salary, the ladder rungs, the savings that become 5/4 times, the unit squares, Hema's money box, the shaded parts, the rabbits), the definition and general form of an AP, the lists (i) to (v) and (a) to (e), Try This p. 132, Think and Discuss p. 133, the examples on p. 134, Examples 1 and 2 and Exercise 6.1 items 2, 3 and 4 (items 4 (ii), (v), (viii), (xii) and (xiii) not used: signs lost online). The online copy prints no answers for Exercise 6.1; the answers used are worked out and recomputed. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "A - patterns, what an AP is, finding d, writing an AP from a and d, testing whether a list is an AP",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "6.1a",
+   "name": "Patterns: adding a fixed number (arithmetic), multiplying by a fixed number (geometric), or neither",
+   "seq": 1,
+   "mistakes": [
+    {
+     "code": "ALG-PROG-PAT-NAMES",
+     "short": "CON",
+     "text": "Mixes up the names: calls the adding pattern geometric and the multiplying pattern arithmetic"
+    },
+    {
+     "code": "ALG-PROG-PAT-GROWTH",
+     "short": "CON",
+     "text": "Calls a list a progression because its numbers keep growing or come from a growing rule (powers, squares), without looking for a fixed number added or a fixed multiplier"
+    },
+    {
+     "code": "ALG-PROG-PAT-REPEAT",
+     "short": "CON",
+     "text": "Takes a repeating pattern such as 4, 6, 4, 6 for a progression"
+    },
+    {
+     "code": "ALG-PROG-PAT-ONEDIFF",
+     "short": "STEP",
+     "text": "Decides from the first two terms only: takes their difference or their ratio as fixed without checking the rest"
+    },
+    {
+     "code": "ALG-PROG-PAT-NEXT",
+     "short": "CE",
+     "text": "Continues the pattern with the wrong rule or the wrong number (adds where it should multiply, uses the last difference, or drops a sign)"
+    },
+    {
+     "code": "ALG-PROG-PAT-DECR",
+     "short": "CON",
+     "text": "Thinks a list that gets smaller cannot be a progression, or that the fixed number must be positive or more than 1"
+    },
+    {
+     "code": "ALG-PROG-PAT-STEPS",
+     "short": "STEP",
+     "text": "Counts the steps wrong: adds the fixed number as many times as the term's number, or one time too few"
+    },
+    {
+     "code": "ALG-PROG-PAT-RATIO",
+     "short": "CE",
+     "text": "Uses the wrong multiplier: 5 in place of 5/4"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which of these describes an arithmetic progression, as the book introduces it in section 6.1?",
+     "hint": "Look at Usha's salary: 8000, 8500, 9000, ... What is done to get from one term to the next?",
+     "opts": [
+      [
+       "A list in which each term is got by adding a fixed number to the term before it",
+       null
+      ],
+      [
+       "A list in which each term is got by multiplying the term before it by a fixed number",
+       "ALG-PROG-PAT-NAMES"
+      ],
+      [
+       "Any list of numbers that keeps growing",
+       "ALG-PROG-PAT-GROWTH"
+      ],
+      [
+       "A list that adds a fixed number, but only when that number is positive",
+       "ALG-PROG-PAT-DECR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In section 6.1 a pattern in which each term is the term before it multiplied by a fixed number is called a ...",
+     "hint": "The savings that become 5/4 times every 3 years are an example.",
+     "opts": [
+      [
+       "arithmetic progression",
+       "ALG-PROG-PAT-NAMES"
+      ],
+      [
+       "repeating pattern",
+       "ALG-PROG-PAT-REPEAT"
+      ],
+      [
+       "geometric progression",
+       null
+      ],
+      [
+       "geometric progression, but only when the fixed number is more than 1",
+       "ALG-PROG-PAT-DECR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The rungs of a ladder in section 6.1 are 45 cm, 43 cm, 41 cm, 39 cm, ... long, from the bottom up. What kind of pattern is this?",
+     "hint": "From one rung to the next, what happens to the length each time?",
+     "opts": [
+      [
+       "Not a progression: the lengths get smaller",
+       "ALG-PROG-PAT-DECR"
+      ],
+      [
+       "Geometric: each rung is a fixed part of the one below it",
+       "ALG-PROG-PAT-NAMES"
+      ],
+      [
+       "Arithmetic: the same number, -2, is added each time",
+       null
+      ],
+      [
+       "Arithmetic: 2 is added each time",
+       "ALG-PROG-PAT-NEXT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The last digits of 4, 4², 4³, 4⁴, 4⁵, 4⁶ are 4, 6, 4, 6, 4, 6. Which statement is right?",
+     "hint": "Find the change from each term to the next: is it the same every time?",
+     "opts": [
+      [
+       "Arithmetic, with 2 added each time",
+       "ALG-PROG-PAT-ONEDIFF"
+      ],
+      [
+       "Geometric, because the numbers 4, 16, 64, ... are powers of 4",
+       "ALG-PROG-PAT-GROWTH"
+      ],
+      [
+       "Arithmetic, because it goes up and down by the same amount",
+       "ALG-PROG-PAT-REPEAT"
+      ],
+      [
+       "Neither kind: the digits only repeat; no fixed number is added and no fixed multiplier is used",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Hema's money box in section 6.1: ₹1000 is put in on her 1st birthday and ₹500 more than the year before on each birthday after that: 1000, 1500, 2000, 2500, ... How much is put in on her 6th birthday?",
+     "hint": "From the 1st birthday to the 6th birthday there are 5 steps of ₹500.",
+     "check": "1000 + 5*500 == 3500 and 1000 + 6*500 == 4000 and 1000 + 4*500 == 3000 and 1000*6 == 6000",
+     "opts": [
+      [
+       "₹4000",
+       "ALG-PROG-PAT-STEPS"
+      ],
+      [
+       "₹3000",
+       "ALG-PROG-PAT-STEPS"
+      ],
+      [
+       "₹3500",
+       null
+      ],
+      [
+       "₹6000",
+       "ALG-PROG-PAT-NEXT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Money that becomes 5/4 times every 3 years (section 6.1): ₹8000, ₹10000, ₹12500, ... What is the next amount?",
+     "hint": "Multiply ₹12500 by 5/4. Check: 8000 × 5/4 = 10000.",
+     "check": "12500*5/4 == 15625 and 8000*5/4 == 10000 and 10000*5/4 == 12500 and 12500 + 2000 == 14500 and 12500 + 2500 == 15000 and 12500*5 == 62500",
+     "opts": [
+      [
+       "₹15625",
+       null
+      ],
+      [
+       "₹14500",
+       "ALG-PROG-PAT-ONEDIFF"
+      ],
+      [
+       "₹15000",
+       "ALG-PROG-PAT-NEXT"
+      ],
+      [
+       "₹62500",
+       "ALG-PROG-PAT-RATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which of these patterns from section 6.1 is arithmetic?",
+     "hint": "Arithmetic means the same number is added every time. Find the change from term to term in each list.",
+     "check": "[1500-1000, 2000-1500, 2500-2000] == [500, 500, 500] and isclose(1/16 - 1/4, -3/16) and isclose(1/64 - 1/16, -3/64) and [4-1, 9-4, 16-9] == [3, 5, 7] and [6-4, 4-6] == [2, -2]",
+     "opts": [
+      [
+       "The shaded parts: 1/4, 1/16, 1/64, 1/256",
+       "ALG-PROG-PAT-NAMES"
+      ],
+      [
+       "The number of unit squares: 1, 4, 9, 16, ...",
+       "ALG-PROG-PAT-GROWTH"
+      ],
+      [
+       "The last digits of the powers of 4: 4, 6, 4, 6, ...",
+       "ALG-PROG-PAT-REPEAT"
+      ],
+      [
+       "Hema's money box: 1000, 1500, 2000, 2500, ...",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The numbers of unit squares in squares of side 1, 2, 3, 4 are 1, 4, 9, 16. Which statement is right?",
+     "hint": "Find all three differences and all three ratios.",
+     "check": "4 - 1 == 3 and 9 - 4 == 5 and 16 - 9 == 7 and 4*4 != 9 and 9*9 != 16*4",
+     "opts": [
+      [
+       "Arithmetic, with 3 added each time",
+       "ALG-PROG-PAT-ONEDIFF"
+      ],
+      [
+       "Neither kind: the differences 3, 5, 7 change, and the ratios change too",
+       null
+      ],
+      [
+       "Geometric, since 4 = 1 × 4, so each term is 4 times the one before",
+       "ALG-PROG-PAT-ONEDIFF"
+      ],
+      [
+       "Arithmetic, because the numbers keep growing",
+       "ALG-PROG-PAT-GROWTH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The numbers of pairs of rabbits at the start of months 1 to 6 (section 6.1) are 1, 1, 2, 3, 5, 8. Which statement is right?",
+     "hint": "From the third number on, each number is the sum of the two before it: 1 + 1 = 2, 1 + 2 = 3, 2 + 3 = 5.",
+     "check": "1 + 1 == 2 and 1 + 2 == 3 and 2 + 3 == 5 and 3 + 5 == 8 and 5 + 8 == 13 and 8 + 3 == 11 and 8*2 == 16",
+     "opts": [
+      [
+       "The next number is 11, adding 3 as from 5 to 8",
+       "ALG-PROG-PAT-NEXT"
+      ],
+      [
+       "It is arithmetic, since it keeps growing; the next number is 13",
+       "ALG-PROG-PAT-GROWTH"
+      ],
+      [
+       "It is geometric with multiplier 2, as from 1 to 2; the next number is 16",
+       "ALG-PROG-PAT-ONEDIFF"
+      ],
+      [
+       "It is neither arithmetic nor geometric; the next number is 5 + 8 = 13",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Mary's puzzle in section 6.1: 1, 2, 4, 8, 10, 20, 22, ... From 8 onwards two steps take turns. Find them, then write the next two numbers.",
+     "hint": "Look at 8 to 10, 10 to 20 and 20 to 22: 8 + 2 = 10, 10 × 2 = 20, 20 + 2 = 22.",
+     "check": "8 + 2 == 10 and 10*2 == 20 and 20 + 2 == 22 and 22*2 == 44 and 44 + 2 == 46 and 22 + 2 == 24 and 24*2 == 48 and 24 + 2 == 26 and 44*2 == 88",
+     "opts": [
+      [
+       "24, 26",
+       "ALG-PROG-PAT-NEXT"
+      ],
+      [
+       "24, 48",
+       "ALG-PROG-PAT-NEXT"
+      ],
+      [
+       "44, 88",
+       "ALG-PROG-PAT-ONEDIFF"
+      ],
+      [
+       "44, 46",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A student says: '100, 70, 40, 10 cannot be an arithmetic progression, because the numbers get smaller.' Judge this.",
+     "hint": "Work out 70 - 100, 40 - 70 and 10 - 40.",
+     "check": "70 - 100 == -30 and 40 - 70 == -30 and 10 - 40 == -30",
+     "opts": [
+      [
+       "Right: in an arithmetic progression the numbers must grow",
+       "ALG-PROG-PAT-DECR"
+      ],
+      [
+       "Wrong: it is geometric, since each term is smaller than the one before",
+       "ALG-PROG-PAT-NAMES"
+      ],
+      [
+       "Wrong: it is arithmetic, with 30 added each time",
+       "ALG-PROG-PAT-NEXT"
+      ],
+      [
+       "Wrong: the same number, -30, is added each time, so it is an arithmetic progression",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For ₹8000, ₹10000, ₹12500, ₹15625, Anil says: 'Arithmetic, because it grows by a fixed amount.' Bala says: 'Geometric, because each amount is 5/4 of the one before.' Who is right?",
+     "hint": "Find the three differences, then check whether each amount × 5/4 gives the next.",
+     "check": "10000 - 8000 == 2000 and 12500 - 10000 == 2500 and 15625 - 12500 == 3125 and 8000*5 == 10000*4 and 10000*5 == 12500*4 and 12500*5 == 15625*4",
+     "opts": [
+      [
+       "Bala: the differences 2000, 2500, 3125 change, but each amount is 5/4 of the one before",
+       null
+      ],
+      [
+       "Anil: the first difference, 2000, is the fixed amount",
+       "ALG-PROG-PAT-ONEDIFF"
+      ],
+      [
+       "Both: a list that keeps growing is both arithmetic and geometric",
+       "ALG-PROG-PAT-GROWTH"
+      ],
+      [
+       "Bala, but the multiplier is 5",
+       "ALG-PROG-PAT-RATIO"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.2a",
+   "name": "What an AP is: first term a, common difference d, the general form a, a + d, a + 2d, ... and the names a1, a2, a3",
+   "seq": 2,
+   "mistakes": [
+    {
+     "code": "ALG-AP-DEF-FIRSTD",
+     "short": "CON",
+     "text": "Mixes up the first term and the common difference"
+    },
+    {
+     "code": "ALG-AP-DEF-GENFORM",
+     "short": "CE",
+     "text": "Writes the general form wrongly: a, ad, ad², ... or a, a + d, a + d², ..."
+    },
+    {
+     "code": "ALG-AP-DEF-INDEX",
+     "short": "NOT",
+     "text": "Mixes up the term number with the term: reads a₂ - a₁ as 2 - 1, or a₇ as 7 times something"
+    },
+    {
+     "code": "ALG-AP-DEF-NTH",
+     "short": "STEP",
+     "text": "Uses the wrong number of d's for a term: a₃ = a + 3d or a + d instead of a + 2d"
+    },
+    {
+     "code": "ALG-AP-DEF-MULT",
+     "short": "CON",
+     "text": "Multiplies by d (or by a ratio) where d must be added"
+    },
+    {
+     "code": "ALG-AP-DEF-ANYTWO",
+     "short": "CON",
+     "text": "Thinks the number added may change, or that any two terms (not only terms next to each other) differ by d"
+    },
+    {
+     "code": "ALG-AP-DEF-SIGN",
+     "short": "SE",
+     "text": "Drops the minus sign of a negative d and adds its size instead"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which is the definition of an arithmetic progression in section 6.2.1?",
+     "hint": "Each term after the first comes from the one before it in the same way.",
+     "opts": [
+      [
+       "A list of numbers in which each term after the first is got by multiplying the term before it by a fixed number",
+       "ALG-AP-DEF-MULT"
+      ],
+      [
+       "A list of numbers in which some number is added each time, and that number may change",
+       "ALG-AP-DEF-ANYTWO"
+      ],
+      [
+       "A list of numbers in which each term after the first is got by adding a fixed number to the term before it",
+       null
+      ],
+      [
+       "A list of numbers in which the first term is added again to get each new term",
+       "ALG-AP-DEF-FIRSTD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In the AP a, a + d, a + 2d, ..., what is d called?",
+     "hint": "It is the same for every pair of terms next to each other.",
+     "opts": [
+      [
+       "The common difference",
+       null
+      ],
+      [
+       "The first term",
+       "ALG-AP-DEF-FIRSTD"
+      ],
+      [
+       "The common ratio",
+       "ALG-AP-DEF-MULT"
+      ],
+      [
+       "The number of terms",
+       "ALG-AP-DEF-INDEX"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which is the general form of an AP with first term a and common difference d?",
+     "hint": "Start with a and add d each time.",
+     "opts": [
+      [
+       "a, ad, ad², ad³, ...",
+       "ALG-AP-DEF-GENFORM"
+      ],
+      [
+       "a, a + d, a + d², a + d³, ...",
+       "ALG-AP-DEF-GENFORM"
+      ],
+      [
+       "d, d + a, d + 2a, d + 3a, ...",
+       "ALG-AP-DEF-FIRSTD"
+      ],
+      [
+       "a, a + d, a + 2d, a + 3d, ...",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The terms of an AP are written a₁, a₂, a₃, ... What is a₂ - a₁ equal to?",
+     "hint": "a₁ is the first term and a₂ is the second term, not the numbers 1 and 2.",
+     "opts": [
+      [
+       "a, the first term",
+       "ALG-AP-DEF-FIRSTD"
+      ],
+      [
+       "d, the common difference",
+       null
+      ],
+      [
+       "1, since 2 - 1 = 1",
+       "ALG-AP-DEF-INDEX"
+      ],
+      [
+       "a₃ - a₁",
+       "ALG-AP-DEF-ANYTWO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "An AP has a = 6 and d = 3 (section 6.2.2). What is its third term?",
+     "hint": "The third term is a + 2d.",
+     "check": "6 + 2*3 == 12 and 6 + 3*3 == 15 and 6 + 3 == 9 and 6*3 == 18",
+     "opts": [
+      [
+       "15",
+       "ALG-AP-DEF-NTH"
+      ],
+      [
+       "12",
+       null
+      ],
+      [
+       "9",
+       "ALG-AP-DEF-NTH"
+      ],
+      [
+       "18",
+       "ALG-AP-DEF-MULT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "An AP has a = -7 and d = -2 (section 6.2.2). What is a₄?",
+     "hint": "a₄ = a + 3d = -7 + 3 × (-2).",
+     "check": "-7 + 3*(-2) == -13 and -7 + 4*(-2) == -15 and -7 + 3*2 == -1 and (-7)*(-2) == 14",
+     "opts": [
+      [
+       "-13",
+       null
+      ],
+      [
+       "-15",
+       "ALG-AP-DEF-NTH"
+      ],
+      [
+       "-1",
+       "ALG-AP-DEF-SIGN"
+      ],
+      [
+       "14",
+       "ALG-AP-DEF-MULT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Which list has a₂ - a₁ = a₃ - a₂ = a₄ - a₃?",
+     "hint": "Work out the three differences in each list.",
+     "opts": [
+      [
+       "5, 9, 13, 18",
+       "ALG-AP-DEF-ANYTWO"
+      ],
+      [
+       "5, 10, 20, 40",
+       "ALG-AP-DEF-MULT"
+      ],
+      [
+       "5, 9, 13, 17",
+       null
+      ],
+      [
+       "5, 6, 8, 11",
+       "ALG-AP-DEF-ANYTWO"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In the AP a, a + d, a + 2d, ..., which expression is a₇?",
+     "hint": "a₁ = a has no d, a₂ has one d, a₃ has two d's.",
+     "opts": [
+      [
+       "a + 7d",
+       "ALG-AP-DEF-NTH"
+      ],
+      [
+       "7(a + d)",
+       "ALG-AP-DEF-INDEX"
+      ],
+      [
+       "ad⁶",
+       "ALG-AP-DEF-GENFORM"
+      ],
+      [
+       "a + 6d",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The book says that a and d are all we need to know an AP. Which pair gives the AP 6, 3, 0, -3, ...?",
+     "hint": "a is the first term. d is a later term minus the term just before it.",
+     "check": "3 - 6 == -3 and 0 - 3 == -3 and -3 - 0 == -3 and 3*2 == 6",
+     "opts": [
+      [
+       "a = 6, d = 3",
+       "ALG-AP-DEF-SIGN"
+      ],
+      [
+       "a = 6, d = -3",
+       null
+      ],
+      [
+       "a = -3, d = 6",
+       "ALG-AP-DEF-FIRSTD"
+      ],
+      [
+       "a = 6, d = 1/2",
+       "ALG-AP-DEF-MULT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In an AP, a₂ = 11 and a₃ = 15. What is a₁?",
+     "hint": "First find d = a₃ - a₂. Then go one step back from a₂.",
+     "check": "15 - 11 == 4 and 11 - 4 == 7 and 15 + 4 == 19 and 11 - 2*4 == 3",
+     "opts": [
+      [
+       "4",
+       "ALG-AP-DEF-FIRSTD"
+      ],
+      [
+       "19",
+       "ALG-AP-DEF-SIGN"
+      ],
+      [
+       "7",
+       null
+      ],
+      [
+       "3",
+       "ALG-AP-DEF-NTH"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Asked for the AP with a = 10 and d = 10, a student writes 10, 100, 1000, 10000. Judge this.",
+     "hint": "In an AP, d is added to each term to get the next.",
+     "check": "[10 + 10*k for k in range(4)] == [10, 20, 30, 40] and 10*10 == 100 and [10 + 10*k for k in range(1, 5)] == [20, 30, 40, 50]",
+     "opts": [
+      [
+       "Right: each term uses d = 10 again",
+       "ALG-AP-DEF-MULT"
+      ],
+      [
+       "Wrong: it should start from d, giving 0, 10, 20, 30",
+       "ALG-AP-DEF-FIRSTD"
+      ],
+      [
+       "Wrong: the first term is a + d, giving 20, 30, 40, 50",
+       "ALG-AP-DEF-NTH"
+      ],
+      [
+       "Wrong: d must be added each time, giving 10, 20, 30, 40",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi says: 'In an AP, a₅ - a₂ = d, because the terms of an AP differ by d.' Judge this.",
+     "hint": "Write a₅ and a₂ in the general form and subtract.",
+     "check": "all((a + 4*d) - (a + d) == 3*d for a in range(-5, 6) for d in range(-5, 6))",
+     "opts": [
+      [
+       "Right: any two terms of an AP differ by d",
+       "ALG-AP-DEF-ANYTWO"
+      ],
+      [
+       "Wrong: a₅ - a₂ = 5 - 2 = 3",
+       "ALG-AP-DEF-INDEX"
+      ],
+      [
+       "Wrong: a₅ - a₂ = (a + 4d) - (a + d) = 3d; only terms next to each other differ by d",
+       null
+      ],
+      [
+       "Wrong: a₅ - a₂ = 4d, since a₂, a₃, a₄, a₅ are four terms",
+       "ALG-AP-DEF-NTH"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.2b",
+   "name": "Finding the common difference: a later term minus the term before it; d positive, negative or zero; fractions and decimals (Exercise 6.1 item 3)",
+   "seq": 3,
+   "mistakes": [
+    {
+     "code": "ALG-AP-CD-ORDER",
+     "short": "SE",
+     "text": "Subtracts the wrong way: earlier term minus later term, so the sign of d comes out wrong"
+    },
+    {
+     "code": "ALG-AP-CD-SIGNNEG",
+     "short": "SE",
+     "text": "Slips when the terms are negative: works out -1 - (-5) as -1 - 5 = -6"
+    },
+    {
+     "code": "ALG-AP-CD-DECFRAC",
+     "short": "CE",
+     "text": "Slips with decimals or fractions: 1.7 - 0.6 taken as 1.3"
+    },
+    {
+     "code": "ALG-AP-CD-ZERO",
+     "short": "CON",
+     "text": "Thinks d cannot be zero or negative, so a constant or falling list has no common difference"
+    },
+    {
+     "code": "ALG-AP-CD-RATIO",
+     "short": "CON",
+     "text": "Divides a term by the one before it instead of subtracting"
+    },
+    {
+     "code": "ALG-AP-CD-FIRST",
+     "short": "CON",
+     "text": "Gives a term in place of the common difference, or mixes up a and d"
+    },
+    {
+     "code": "ALG-AP-CD-SKIP",
+     "short": "STEP",
+     "text": "Subtracts two terms that are not next to each other and takes the result as d"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.1 item 3 (i): for the AP 3, 1, -1, -3, ... write the first term a and the common difference d.",
+     "hint": "d = a₂ - a₁ = 1 - 3.",
+     "check": "1 - 3 == -2 and -1 - 1 == -2 and -3 - (-1) == -2",
+     "opts": [
+      [
+       "a = 3, d = 2",
+       "ALG-AP-CD-ORDER"
+      ],
+      [
+       "a = -2, d = 3",
+       "ALG-AP-CD-FIRST"
+      ],
+      [
+       "a = 3, d = -2",
+       null
+      ],
+      [
+       "a = 3, d = 1/3",
+       "ALG-AP-CD-RATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.1 item 3 (ii): what is the common difference of -5, -1, 3, 7, ...?",
+     "hint": "d = -1 - (-5) = -1 + 5.",
+     "check": "-1 - (-5) == 4 and 3 - (-1) == 4 and 7 - 3 == 4 and -1 - 5 == -6 and -5 - (-1) == -4",
+     "opts": [
+      [
+       "4",
+       null
+      ],
+      [
+       "-4",
+       "ALG-AP-CD-ORDER"
+      ],
+      [
+       "-6",
+       "ALG-AP-CD-SIGNNEG"
+      ],
+      [
+       "1/5",
+       "ALG-AP-CD-RATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.1 item 3 (iv): what is the common difference of 0.6, 1.7, 2.8, 3.9, ...?",
+     "hint": "1.7 - 0.6: take 6 tenths from 17 tenths.",
+     "check": "isclose(1.7 - 0.6, 1.1) and isclose(2.8 - 1.7, 1.1) and isclose(3.9 - 2.8, 1.1)",
+     "opts": [
+      [
+       "1.1",
+       null
+      ],
+      [
+       "1.3",
+       "ALG-AP-CD-DECFRAC"
+      ],
+      [
+       "-1.1",
+       "ALG-AP-CD-ORDER"
+      ],
+      [
+       "0.6",
+       "ALG-AP-CD-FIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The book lists 3, 3, 3, 3, ... as an AP in section 6.2. What is its common difference?",
+     "hint": "Work out 3 - 3.",
+     "opts": [
+      [
+       "It has none, so it is not an AP",
+       "ALG-AP-CD-ZERO"
+      ],
+      [
+       "0",
+       null
+      ],
+      [
+       "3",
+       "ALG-AP-CD-FIRST"
+      ],
+      [
+       "1, since 3 ÷ 3 = 1",
+       "ALG-AP-CD-RATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Think and Discuss in section 6.2 asks when the common difference is positive. When is the common difference of an AP negative?",
+     "hint": "d is a term minus the term before it.",
+     "opts": [
+      [
+       "Never: a common difference is always positive",
+       "ALG-AP-CD-ZERO"
+      ],
+      [
+       "When each term is smaller than the term before it",
+       null
+      ],
+      [
+       "When the first term is negative",
+       "ALG-AP-CD-FIRST"
+      ],
+      [
+       "When each term is got by dividing the one before it",
+       "ALG-AP-CD-RATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 6.1 item 3 (iii): what is the common difference of 1/3, 5/3, 9/3, 13/3, ...?",
+     "hint": "The denominators are the same, so subtract the numerators: 5/3 - 1/3 = 4/3.",
+     "check": "5 - 1 == 4 and 9 - 5 == 4 and 13 - 9 == 4 and isclose((5/3)/(1/3), 5)",
+     "opts": [
+      [
+       "-4/3",
+       "ALG-AP-CD-ORDER"
+      ],
+      [
+       "5",
+       "ALG-AP-CD-RATIO"
+      ],
+      [
+       "1/3",
+       "ALG-AP-CD-FIRST"
+      ],
+      [
+       "4/3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Temperatures in the book's example (b) in section 6.2: -3.1, -3.0, -2.9, ..., -2.5 °C. What is the common difference?",
+     "hint": "d = -3.0 - (-3.1) = -3.0 + 3.1.",
+     "check": "isclose(-3.0 - (-3.1), 0.1) and isclose(-2.9 - (-3.0), 0.1) and isclose(-3.0 - 3.1, -6.1) and abs(-3.0/-3.1 - 0.97) < 0.01",
+     "opts": [
+      [
+       "-0.1",
+       "ALG-AP-CD-ORDER"
+      ],
+      [
+       "0.1",
+       null
+      ],
+      [
+       "-6.1",
+       "ALG-AP-CD-SIGNNEG"
+      ],
+      [
+       "about 0.97",
+       "ALG-AP-CD-RATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "For the AP 1/4, 3/4, 5/4, 7/4, ..., write a and d.",
+     "hint": "a is the first term. d = 3/4 - 1/4.",
+     "check": "isclose(3/4 - 1/4, 1/2) and isclose(5/4 - 3/4, 1/2) and isclose(7/4 - 5/4, 1/2) and isclose((3/4)/(1/4), 3)",
+     "opts": [
+      [
+       "a = 1/4, d = 3",
+       "ALG-AP-CD-RATIO"
+      ],
+      [
+       "a = 1/4, d = 1/2",
+       null
+      ],
+      [
+       "a = 1/2, d = 1/4",
+       "ALG-AP-CD-FIRST"
+      ],
+      [
+       "a = 1/4, d = -1/2",
+       "ALG-AP-CD-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The book's list (ii) in section 6.2 is 100, 70, 40, 10, ... Which statement is right?",
+     "hint": "Subtract each term from the one after it.",
+     "check": "70 - 100 == -30 and 40 - 70 == -30 and 10 - 40 == -30 and isclose(70/100, 0.7)",
+     "opts": [
+      [
+       "It is an AP with d = 30",
+       "ALG-AP-CD-ORDER"
+      ],
+      [
+       "It is not an AP: the terms fall, so there is no common difference",
+       "ALG-AP-CD-ZERO"
+      ],
+      [
+       "It is an AP with d = 0.7",
+       "ALG-AP-CD-RATIO"
+      ],
+      [
+       "It is an AP with d = -30",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For the AP 1.0, 1.1, 1.2, 1.3, ... (section 6.2.2) Sita says d = 1.1 - 1.0 = 0.1. Gopi says d = 1.3 - 1.0 = 0.3. Who is right?",
+     "hint": "From 1.0 to 1.3 there are three steps, not one.",
+     "check": "isclose(1.1 - 1.0, 0.1) and isclose(1.3 - 1.0, 3*0.1) and isclose(1.2 - 1.1, 0.1)",
+     "opts": [
+      [
+       "Sita: d = 0.1; Gopi's 0.3 is three steps of d",
+       null
+      ],
+      [
+       "Gopi: d is the first term taken from the last",
+       "ALG-AP-CD-SKIP"
+      ],
+      [
+       "Both, since both subtract an earlier term from a later one",
+       "ALG-AP-CD-SKIP"
+      ],
+      [
+       "Neither: d is 1.1, the second term",
+       "ALG-AP-CD-FIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The 2nd and 4th terms of an AP are -1 and 7. What is the common difference?",
+     "hint": "From a₂ to a₄ is two steps: a₄ - a₂ = 2d.",
+     "check": "(7 - (-1))/2 == 4 and 7 - (-1) == 8 and -1 + 4 == 3 and 3 + 4 == 7 and 7 - 1 == 6",
+     "opts": [
+      [
+       "8",
+       "ALG-AP-CD-SKIP"
+      ],
+      [
+       "4",
+       null
+      ],
+      [
+       "-4",
+       "ALG-AP-CD-ORDER"
+      ],
+      [
+       "6",
+       "ALG-AP-CD-SIGNNEG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Shanti says the common difference of 3, 1, -1, -3, ... is 2, because 3 - 1 = 2. Judge this.",
+     "hint": "d is a later term minus the term just before it.",
+     "check": "1 - 3 == -2 and 3 - 1 == 2 and -1 - 1 == -2",
+     "opts": [
+      [
+       "Right: 3 - 1 = 2",
+       "ALG-AP-CD-ORDER"
+      ],
+      [
+       "Wrong: d is 1/3, since 1 is a third of 3",
+       "ALG-AP-CD-RATIO"
+      ],
+      [
+       "Wrong: there is no d, because the terms become negative",
+       "ALG-AP-CD-ZERO"
+      ],
+      [
+       "Wrong: d = 1 - 3 = -2",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.2c",
+   "name": "Writing an AP from its first term a and common difference d (p. 134, Exercise 6.1 item 2)",
+   "seq": 4,
+   "mistakes": [
+    {
+     "code": "ALG-AP-WRITE-MULT",
+     "short": "CON",
+     "text": "Multiplies by d instead of adding it"
+    },
+    {
+     "code": "ALG-AP-WRITE-SKIPA",
+     "short": "STEP",
+     "text": "Starts the list at a + d, leaving out the first term a"
+    },
+    {
+     "code": "ALG-AP-WRITE-SIGN",
+     "short": "SE",
+     "text": "Adds the size of a negative d, or slips with negative numbers"
+    },
+    {
+     "code": "ALG-AP-WRITE-DEC",
+     "short": "CE",
+     "text": "Slips when d is a decimal or a fraction: adds 1 for 0.1, or carries the decimal places wrongly"
+    },
+    {
+     "code": "ALG-AP-WRITE-ZERO",
+     "short": "CON",
+     "text": "Thinks d = 0 gives no AP, or adds the first term again in place of d"
+    },
+    {
+     "code": "ALG-AP-WRITE-SWAP",
+     "short": "CON",
+     "text": "Swaps a and d: starts with d and adds a"
+    },
+    {
+     "code": "ALG-AP-WRITE-GAP",
+     "short": "STEP",
+     "text": "Takes the gap between two terms that are not next to each other as d, or divides it by the number of terms instead of the number of steps"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.1 item 2 (i): write the first four terms of the AP with a = 10 and d = 10.",
+     "hint": "Start at 10 and add 10 each time.",
+     "check": "[10 + 10*k for k in range(4)] == [10, 20, 30, 40] and [10*2**k for k in range(4)] == [10, 20, 40, 80]",
+     "opts": [
+      [
+       "20, 30, 40, 50",
+       "ALG-AP-WRITE-SKIPA"
+      ],
+      [
+       "10, 20, 30, 40",
+       null
+      ],
+      [
+       "10, 100, 1000, 10000",
+       "ALG-AP-WRITE-MULT"
+      ],
+      [
+       "10, 20, 40, 80",
+       "ALG-AP-WRITE-MULT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.1 item 2 (iii): write the first four terms of the AP with a = 4 and d = -3.",
+     "hint": "Start at 4 and add -3 each time: 4 + (-3) = 1.",
+     "check": "[4 - 3*k for k in range(4)] == [4, 1, -2, -5] and [4 + 3*k for k in range(4)] == [4, 7, 10, 13] and [-3 + 4*k for k in range(4)] == [-3, 1, 5, 9]",
+     "opts": [
+      [
+       "4, 7, 10, 13",
+       "ALG-AP-WRITE-SIGN"
+      ],
+      [
+       "1, -2, -5, -8",
+       "ALG-AP-WRITE-SKIPA"
+      ],
+      [
+       "4, 1, -2, -5",
+       null
+      ],
+      [
+       "-3, 1, 5, 9",
+       "ALG-AP-WRITE-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Exercise 6.1 item 2 (ii): write the first four terms of the AP with a = -2 and d = 0.",
+     "hint": "Adding 0 does not change a number.",
+     "opts": [
+      [
+       "There is no such AP, because d = 0",
+       "ALG-AP-WRITE-ZERO"
+      ],
+      [
+       "-2, -4, -6, -8",
+       "ALG-AP-WRITE-ZERO"
+      ],
+      [
+       "0, -2, -4, -6",
+       "ALG-AP-WRITE-SWAP"
+      ],
+      [
+       "-2, -2, -2, -2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Write the first four terms of the AP with a = 6 and d = 3 (section 6.2.2).",
+     "hint": "6, then 6 + 3, then 6 + 3 + 3, ...",
+     "check": "[6 + 3*k for k in range(4)] == [6, 9, 12, 15] and [3 + 6*k for k in range(4)] == [3, 9, 15, 21] and [6*3**k for k in range(4)] == [6, 18, 54, 162]",
+     "opts": [
+      [
+       "3, 9, 15, 21",
+       "ALG-AP-WRITE-SWAP"
+      ],
+      [
+       "6, 18, 54, 162",
+       "ALG-AP-WRITE-MULT"
+      ],
+      [
+       "6, 9, 12, 15",
+       null
+      ],
+      [
+       "9, 12, 15, 18",
+       "ALG-AP-WRITE-SKIPA"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Write the first four terms of the AP with a = 1.0 and d = 0.1 (section 6.2.2).",
+     "hint": "Add one tenth each time.",
+     "check": "all(isclose(1.0 + 0.1*k, v) for k, v in [(0, 1.0), (1, 1.1), (2, 1.2), (3, 1.3)])",
+     "opts": [
+      [
+       "1.0, 2.0, 3.0, 4.0",
+       "ALG-AP-WRITE-DEC"
+      ],
+      [
+       "1.0, 0.1, 0.01, 0.001",
+       "ALG-AP-WRITE-MULT"
+      ],
+      [
+       "1.0, 1.1, 1.2, 1.3",
+       null
+      ],
+      [
+       "1.1, 1.2, 1.3, 1.4",
+       "ALG-AP-WRITE-SKIPA"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 6.1 item 2 (iv): write the first four terms of the AP with a = -1 and d = 1/2.",
+     "hint": "-1 + 1/2 = -1/2, then -1/2 + 1/2 = 0.",
+     "check": "all(isclose(-1 + 0.5*k, v) for k, v in [(0, -1), (1, -0.5), (2, 0), (3, 0.5)]) and isclose(-1 - 0.5, -1.5)",
+     "opts": [
+      [
+       "-1, -1/2, 0, 1/2",
+       null
+      ],
+      [
+       "-1, -3/2, -2, -5/2",
+       "ALG-AP-WRITE-SIGN"
+      ],
+      [
+       "-1, -1/2, -1/4, -1/8",
+       "ALG-AP-WRITE-MULT"
+      ],
+      [
+       "-1/2, 0, 1/2, 1",
+       "ALG-AP-WRITE-SKIPA"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 6.1 item 2 (v): write the first four terms of the AP with a = -1.25 and d = -0.25.",
+     "hint": "Each step takes away 0.25: -1.25 - 0.25 = -1.50.",
+     "check": "all(isclose(-1.25 - 0.25*k, v) for k, v in [(0, -1.25), (1, -1.5), (2, -1.75), (3, -2.0)]) and isclose(-1.25 + 0.25, -1.0)",
+     "opts": [
+      [
+       "-1.25, -1.00, -0.75, -0.50",
+       "ALG-AP-WRITE-SIGN"
+      ],
+      [
+       "-1.25, -1.50, -1.75, -1.100",
+       "ALG-AP-WRITE-DEC"
+      ],
+      [
+       "-0.25, -1.50, -2.75, -4.00",
+       "ALG-AP-WRITE-SWAP"
+      ],
+      [
+       "-1.25, -1.50, -1.75, -2.00",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Write the first four terms of the AP with a = 0 and d = 1½ (section 6.2.2).",
+     "hint": "Start at 0 and add 1½ each time.",
+     "check": "[0 + 1.5*k for k in range(4)] == [0, 1.5, 3.0, 4.5] and [1.5*k for k in range(1, 5)] == [1.5, 3.0, 4.5, 6.0]",
+     "opts": [
+      [
+       "1½, 3, 4½, 6",
+       "ALG-AP-WRITE-SKIPA"
+      ],
+      [
+       "0, 1½, 3, 4½",
+       null
+      ],
+      [
+       "0, 0, 0, 0",
+       "ALG-AP-WRITE-MULT"
+      ],
+      [
+       "0, 1½, 2, 2½",
+       "ALG-AP-WRITE-DEC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which list is the AP with a = -7 and d = -2 (section 6.2.2)?",
+     "hint": "-7 + (-2) = -9.",
+     "check": "[-7 - 2*k for k in range(4)] == [-7, -9, -11, -13] and [-7 + 2*k for k in range(4)] == [-7, -5, -3, -1] and [-2 - 7*k for k in range(4)] == [-2, -9, -16, -23]",
+     "opts": [
+      [
+       "-7, -5, -3, -1",
+       "ALG-AP-WRITE-SIGN"
+      ],
+      [
+       "-7, -9, -11, -13",
+       null
+      ],
+      [
+       "-2, -9, -16, -23",
+       "ALG-AP-WRITE-SWAP"
+      ],
+      [
+       "-7, 14, -28, 56",
+       "ALG-AP-WRITE-MULT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "An AP has d = -3 and its second term is 1. What are its first four terms?",
+     "hint": "Go one step back from the second term to find a: a = 1 - (-3).",
+     "check": "1 - (-3) == 4 and [4 - 3*k for k in range(4)] == [4, 1, -2, -5] and [1 - 3*k for k in range(4)] == [1, -2, -5, -8] and [-2 + 3*k for k in range(4)] == [-2, 1, 4, 7]",
+     "opts": [
+      [
+       "4, 1, -2, -5",
+       null
+      ],
+      [
+       "1, -2, -5, -8",
+       "ALG-AP-WRITE-SKIPA"
+      ],
+      [
+       "-2, 1, 4, 7",
+       "ALG-AP-WRITE-SIGN"
+      ],
+      [
+       "-3, 1, 5, 9",
+       "ALG-AP-WRITE-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For the AP with a = 4 and d = -3, Kiran writes 4, -12, 36, -108. Judge this.",
+     "hint": "Is -3 to be added or to be multiplied?",
+     "check": "4*(-3) == -12 and -12*(-3) == 36 and [4 - 3*k for k in range(4)] == [4, 1, -2, -5] and [4 + 3*k for k in range(4)] == [4, 7, 10, 13]",
+     "opts": [
+      [
+       "Right: d = -3 is used at every step",
+       "ALG-AP-WRITE-MULT"
+      ],
+      [
+       "Wrong: it should be 4, 7, 10, 13",
+       "ALG-AP-WRITE-SIGN"
+      ],
+      [
+       "Wrong: it should start -3, 1, 5, 9",
+       "ALG-AP-WRITE-SWAP"
+      ],
+      [
+       "Wrong: he multiplied by -3; adding -3 gives 4, 1, -2, -5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The four numbers p, 11, q, 23 are the first four terms of an AP. What is d?",
+     "hint": "From 11 to 23 there are two steps (11 to q, then q to 23).",
+     "check": "(23 - 11)/2 == 6 and 11 - 6 == 5 and 11 + 6 == 17 and 17 + 6 == 23 and 23 - 11 == 12 and (23 - 11)/3 == 4",
+     "opts": [
+      [
+       "12",
+       "ALG-AP-WRITE-GAP"
+      ],
+      [
+       "4",
+       "ALG-AP-WRITE-GAP"
+      ],
+      [
+       "6",
+       null
+      ],
+      [
+       "-6",
+       "ALG-AP-WRITE-SIGN"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.2d",
+   "name": "Is the list an AP? Checking every difference and writing the next terms (Example 2, Try This p. 132, Exercise 6.1 item 4)",
+   "seq": 5,
+   "mistakes": [
+    {
+     "code": "ALG-AP-TEST-FIRSTPAIR",
+     "short": "STEP",
+     "text": "Checks only the first difference and declares an AP"
+    },
+    {
+     "code": "ALG-AP-TEST-ALTSIGN",
+     "short": "SE",
+     "text": "Mishandles the sign of a difference: takes 4 and -4 as the same, gets the sign wrong, or thinks a negative difference cannot be a common difference"
+    },
+    {
+     "code": "ALG-AP-TEST-GP",
+     "short": "CON",
+     "text": "Calls a list with a fixed multiplier an AP, or mixes the adding and multiplying rules"
+    },
+    {
+     "code": "ALG-AP-TEST-NEXTD",
+     "short": "CE",
+     "text": "Finds d correctly but slips in writing the next terms (adds the wrong number or doubles)"
+    },
+    {
+     "code": "ALG-AP-TEST-LETTER",
+     "short": "CON",
+     "text": "Thinks a list with letters cannot be tested, or treats a, a², a³ like a, 2a, 3a"
+    },
+    {
+     "code": "ALG-AP-TEST-DECPAT",
+     "short": "CE",
+     "text": "Misreads a decimal pattern such as 0.2, 0.22, 0.222 as having a fixed difference because a 2 is written each time"
+    },
+    {
+     "code": "ALG-AP-TEST-AVERAGE",
+     "short": "CON",
+     "text": "Judges by the overall rise (an average step) instead of checking each difference"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 2 (i): is 4, 10, 16, 22, ... an AP? If yes, write the next two terms.",
+     "hint": "10 - 4, 16 - 10 and 22 - 16 are all the same.",
+     "check": "10 - 4 == 6 and 16 - 10 == 6 and 22 - 16 == 6 and 22 + 6 == 28 and 28 + 6 == 34 and isclose(10/4, 2.5)",
+     "opts": [
+      [
+       "Yes, d = 6; next 26, 30",
+       "ALG-AP-TEST-NEXTD"
+      ],
+      [
+       "Yes, d = 6; next 28, 34",
+       null
+      ],
+      [
+       "No, it is geometric with multiplier 2.5",
+       "ALG-AP-TEST-GP"
+      ],
+      [
+       "Yes, d = -6; next 16, 10",
+       "ALG-AP-TEST-ALTSIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 2 (ii): is 1, -1, -3, -5, ... an AP? If yes, write the next two terms.",
+     "hint": "-1 - 1 = -2. Check the other differences too.",
+     "check": "-1 - 1 == -2 and -3 - (-1) == -2 and -5 - (-3) == -2 and -5 - 2 == -7 and -7 - 2 == -9",
+     "opts": [
+      [
+       "Yes, d = 2; next -3, -1",
+       "ALG-AP-TEST-ALTSIGN"
+      ],
+      [
+       "Yes, d = -2; next -6, -8",
+       "ALG-AP-TEST-NEXTD"
+      ],
+      [
+       "Yes, d = -2; next -7, -9",
+       null
+      ],
+      [
+       "No, it is geometric with multiplier -1",
+       "ALG-AP-TEST-GP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Example 2 (iii): is -2, 2, -2, 2, -2, ... an AP?",
+     "hint": "The differences are 2 - (-2) = 4 and -2 - 2 = -4.",
+     "opts": [
+      [
+       "Yes, with d = 4",
+       "ALG-AP-TEST-FIRSTPAIR"
+      ],
+      [
+       "No: the differences are 4 and -4, which are not the same",
+       null
+      ],
+      [
+       "Yes: 4 and -4 are the same size, so d = 4",
+       "ALG-AP-TEST-ALTSIGN"
+      ],
+      [
+       "Yes, since each term is the one before times -1",
+       "ALG-AP-TEST-GP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Example 2 (iv): is 1, 1, 1, 2, 2, 2, 3, 3, 3, ... an AP?",
+     "hint": "Write all the differences: 0, 0, 1, ...",
+     "opts": [
+      [
+       "No: the differences are 0, 0, 1, 0, 0, 1, ...",
+       null
+      ],
+      [
+       "Yes, with d = 0",
+       "ALG-AP-TEST-FIRSTPAIR"
+      ],
+      [
+       "Yes, with d = 1, since the numbers go up by 1",
+       "ALG-AP-TEST-AVERAGE"
+      ],
+      [
+       "Yes, with d = 1/3, since it rises by 1 every three terms",
+       "ALG-AP-TEST-AVERAGE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.1 item 4 (vii): 0, -4, -8, -12, ... is an AP. Write its next three terms.",
+     "hint": "d = -4 - 0 = -4. Keep adding -4.",
+     "check": "-4 - 0 == -4 and -12 - 4 == -16 and -16 - 4 == -20 and -20 - 4 == -24 and -12 - 3 == -15",
+     "opts": [
+      [
+       "16, 20, 24",
+       "ALG-AP-TEST-ALTSIGN"
+      ],
+      [
+       "-15, -18, -21",
+       "ALG-AP-TEST-NEXTD"
+      ],
+      [
+       "-16, -20, -24",
+       null
+      ],
+      [
+       "-24, -48, -96",
+       "ALG-AP-TEST-GP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 6.1 item 4 (vi): is 0.2, 0.22, 0.222, 0.2222, ... an AP?",
+     "hint": "Work out 0.22 - 0.2 and 0.222 - 0.22 carefully.",
+     "check": "isclose(0.22 - 0.2, 0.02) and isclose(0.222 - 0.22, 0.002) and isclose(0.2222 - 0.222, 0.0002) and isclose(0.22/0.2, 1.1)",
+     "opts": [
+      [
+       "No: the differences are 0.02, 0.002, 0.0002",
+       null
+      ],
+      [
+       "Yes, with d = 0.02",
+       "ALG-AP-TEST-FIRSTPAIR"
+      ],
+      [
+       "Yes, since the same digit 2 is added each time",
+       "ALG-AP-TEST-DECPAT"
+      ],
+      [
+       "Yes, since each term is 1.1 times the one before",
+       "ALG-AP-TEST-GP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 6.1 item 4 (iii): -1.2, -3.2, -5.2, -7.2, ... Which statement is right?",
+     "hint": "-3.2 - (-1.2) = -3.2 + 1.2.",
+     "check": "isclose(-3.2 - (-1.2), -2) and isclose(-5.2 - (-3.2), -2) and isclose(-7.2 - (-5.2), -2) and isclose(-7.2 - 2, -9.2) and isclose(-9.2 - 2, -11.2) and isclose(-11.2 - 2, -13.2) and isclose(-7.2 - 1, -8.2)",
+     "opts": [
+      [
+       "AP, d = -2; next -9.2, -11.2, -13.2",
+       null
+      ],
+      [
+       "AP, d = 2; next -5.2, -3.2, -1.2",
+       "ALG-AP-TEST-ALTSIGN"
+      ],
+      [
+       "AP, d = -2; next -8.2, -9.2, -10.2",
+       "ALG-AP-TEST-NEXTD"
+      ],
+      [
+       "Not an AP: each term is about 2.7 times the one before",
+       "ALG-AP-TEST-GP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 6.1 item 4 (x): a, 2a, 3a, 4a, ... Which statement is right?",
+     "hint": "Example 2 (v) does the same with x, 2x, 3x, 4x.",
+     "check": "all(2*a - a == a and 3*a - 2*a == a and 4*a - 3*a == a for a in range(-5, 6))",
+     "opts": [
+      [
+       "It cannot be tested without knowing the number a",
+       "ALG-AP-TEST-LETTER"
+      ],
+      [
+       "Not an AP: it is geometric, since 2a is 2 times a",
+       "ALG-AP-TEST-GP"
+      ],
+      [
+       "AP, d = a; next 5a, 10a, 20a",
+       "ALG-AP-TEST-NEXTD"
+      ],
+      [
+       "AP, d = a; next 5a, 6a, 7a",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 6.1 item 4 (xi): a, a², a³, a⁴, ... For a number a other than 0 and 1, is this an AP?",
+     "hint": "Try a = 2: the list is 2, 4, 8, 16.",
+     "check": "4 - 2 != 8 - 4 and all(a*a - a != a**3 - a*a for a in range(2, 9)) and all(a*a - a != a**3 - a*a for a in range(-8, 0))",
+     "opts": [
+      [
+       "Yes, with d = a, like a, 2a, 3a",
+       "ALG-AP-TEST-LETTER"
+      ],
+      [
+       "No: a² - a and a³ - a² are not equal",
+       null
+      ],
+      [
+       "Yes, with d = a² - a",
+       "ALG-AP-TEST-FIRSTPAIR"
+      ],
+      [
+       "It cannot be decided while a is a letter",
+       "ALG-AP-TEST-LETTER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Try This in section 6.2: which of these lists are APs? (a) 2, 3, 5, 7, 8, 10, 15, ... (b) 2, 5, 7, 10, 12, 15, ... (c) -1, -3, -5, -7, ...",
+     "hint": "List the differences: (a) 1, 2, 2, 1, 2, 5; (b) 3, 2, 3, 2, 3; (c) -2, -2, -2.",
+     "check": "[3-2, 5-3, 7-5, 8-7, 10-8, 15-10] == [1, 2, 2, 1, 2, 5] and [5-2, 7-5, 10-7, 12-10, 15-12] == [3, 2, 3, 2, 3] and [-3+1, -5+3, -7+5] == [-2, -2, -2]",
+     "opts": [
+      [
+       "(c) only",
+       null
+      ],
+      [
+       "(b) and (c)",
+       "ALG-AP-TEST-AVERAGE"
+      ],
+      [
+       "All three",
+       "ALG-AP-TEST-FIRSTPAIR"
+      ],
+      [
+       "(b) only, since (c) goes down",
+       "ALG-AP-TEST-ALTSIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Checking 2, 4, 8, 16, ... a student writes: '4 - 2 = 2, so it is an AP with d = 2, and the next term is 18.' Judge this.",
+     "hint": "Work out 8 - 4 and 16 - 8 as well.",
+     "check": "4 - 2 == 2 and 8 - 4 == 4 and 16 - 8 == 8 and 16*2 == 32",
+     "opts": [
+      [
+       "Wrong: the differences are 2, 4, 8, so it is not an AP; each term is double the one before",
+       null
+      ],
+      [
+       "Right: the common difference is 2",
+       "ALG-AP-TEST-FIRSTPAIR"
+      ],
+      [
+       "Wrong: it is an AP with d = 2, but the next term is 32",
+       "ALG-AP-TEST-GP"
+      ],
+      [
+       "Wrong: it is an AP with d = 4, the middle difference",
+       "ALG-AP-TEST-AVERAGE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For which value of k is 5, 8, k, 14 an AP?",
+     "hint": "The difference 8 - 5 must also be k - 8 and 14 - k.",
+     "check": "8 - 5 == 3 and 11 - 8 == 3 and 14 - 11 == 3 and (5 + 14)/2 == 9.5 and isclose(8*8/5, 12.8) and 8 + 5 == 13",
+     "opts": [
+      [
+       "9.5",
+       "ALG-AP-TEST-AVERAGE"
+      ],
+      [
+       "12.8",
+       "ALG-AP-TEST-GP"
+      ],
+      [
+       "11",
+       null
+      ],
+      [
+       "13",
+       "ALG-AP-TEST-NEXTD"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
