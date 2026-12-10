@@ -1,0 +1,1046 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 12,
+ "chapter_name": "Applications of Trigonometry",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 12.3: Example 7 (pp. 305-306), Exercise 12.2 items 5, 6, 8, 9 and 10 (pp. 306-307) and Optional Exercise items 1 and 4 (pp. 307-308). The online copy loses the root signs in Example 7's working and in item 9's height, and prints no answers for Exercise 12.2 or the Optional Exercise (the answers used are worked out here). The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "D - a moving object, time and speed; two heights from two angles; the wire cut shorter, complementary angles, the cone",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "12.3d",
+   "seq": 11,
+   "name": "A moving object, time and speed: Example 7 (the car and the tower), Exercise 12.2 item 9 (the jet), Optional Exercise item 1 (the balloon) (pp. 305-307)",
+   "mistakes": [
+    {
+     "code": "HTD-MOVE-GAP",
+     "short": "STEP",
+     "text": "Takes the distance moved to be one of the two distances to the foot (the first or the second), or their sum, instead of the difference between them"
+    },
+    {
+     "code": "HTD-MOVE-SIDE",
+     "short": "STEP",
+     "text": "Puts the wrong length in one triangle: uses the distance moved (x) as the distance from the second point to the foot, or the slanting line of sight as the distance along the ground"
+    },
+    {
+     "code": "HTD-MOVE-SWAP",
+     "short": "CON",
+     "text": "Gives the larger angle to the farther position: thinks the angle of elevation or depression gets smaller as the object comes nearer, so swaps tan 30 degrees and tan 60 degrees"
+    },
+    {
+     "code": "HTD-MOVE-TIME",
+     "short": "STEP",
+     "text": "Uses the wrong share of the time: gives the time for the whole journey instead of the time still left, thinks the angle grows by the same amount in equal times (so the rest takes the same time), or turns the ratio of the distances round (doubles where it should halve)"
+    },
+    {
+     "code": "HTD-MOVE-SPEED",
+     "short": "UNIT",
+     "text": "Works out speed the wrong way: divides time by distance, or multiplies distance and time, instead of distance divided by time"
+    },
+    {
+     "code": "HTD-MOVE-EYE",
+     "short": "STEP",
+     "text": "Uses the whole height above the ground instead of the height above the observer's eye (does not take away the girl's 1.2 m)"
+    },
+    {
+     "code": "HTD-MOVE-TABLE",
+     "short": "SE",
+     "text": "Uses a wrong value from Table 11.1: tan 60 degrees taken as 1, or tan 45 degrees taken as (square root of 3)"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Example 7: Ramaiah, on top of a tower, sees a car on the road at an angle of depression of 30 degrees; 6 seconds later it is 60 degrees. The car is first at A, then at B; C is the foot of the tower, AB = x and BC = d. Which is right?",
+     "hint": "The nearer the car comes, the more Ramaiah lowers his eyes.",
+     "opts": [
+      [
+       "A is nearer to C than B, because the car is seen at A first",
+       "HTD-MOVE-SWAP"
+      ],
+      [
+       "BC = d is the distance the car covers in the 6 seconds",
+       "HTD-MOVE-GAP"
+      ],
+      [
+       "B is nearer to C than A, and AB = x is covered in the 6 seconds",
+       null
+      ],
+      [
+       "AC = x + d is the distance the car covers in the 6 seconds",
+       "HTD-MOVE-GAP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In Example 7 the tower is CD = h, the car's second position is B with BC = d, and the angle of depression from D is then 60 degrees. Which equation does triangle BCD give?",
+     "hint": "Angle DBC equals the angle of depression (alternate angles). tan = opposite / adjacent.",
+     "opts": [
+      [
+       "h = d times (square root of 3)",
+       null
+      ],
+      [
+       "h = d/(square root of 3)",
+       "HTD-MOVE-SWAP"
+      ],
+      [
+       "h = x times (square root of 3)",
+       "HTD-MOVE-SIDE"
+      ],
+      [
+       "h = d",
+       "HTD-MOVE-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 7 ends with x + d = 3d, so x = 2d: the car covered x in 6 seconds and still has d to go at the same speed. How many more seconds does it take to reach the foot of the tower?",
+     "hint": "d is half of x, and the speed does not change.",
+     "check": "6*(1/2) == 3 and 6*2 == 12 and 6 + 3 == 9",
+     "opts": [
+      [
+       "12 seconds",
+       "HTD-MOVE-TIME"
+      ],
+      [
+       "9 seconds",
+       "HTD-MOVE-TIME"
+      ],
+      [
+       "6 seconds",
+       "HTD-MOVE-TIME"
+      ],
+      [
+       "3 seconds",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 12.2 item 9: a jet plane flies at a constant height of 1500 times (square root of 3) m. From a point A on the ground its angle of elevation is 60 degrees. How far is A from the point on the ground straight below the plane?",
+     "hint": "Distance along the ground = height / tan 60 degrees.",
+     "check": "isclose(1500*sqrt(3)/sqrt(3), 1500) and isclose(1500*sqrt(3)*sqrt(3), 4500) and isclose(1500*sqrt(3)/(sqrt(3)/2), 3000)",
+     "opts": [
+      [
+       "4500 m",
+       "HTD-MOVE-SWAP"
+      ],
+      [
+       "1500 m",
+       null
+      ],
+      [
+       "3000 m",
+       "HTD-MOVE-SIDE"
+      ],
+      [
+       "1500 times (square root of 3) m",
+       "HTD-MOVE-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In item 9 the point on the ground straight below the jet moves from 1500 m to 4500 m away from A in 15 seconds. What is the jet's speed?",
+     "hint": "Speed = distance flown / time. The distance flown is the difference of the two distances.",
+     "check": "isclose((4500 - 1500)/15, 200) and isclose(1500/15, 100) and isclose(4500/15, 300) and isclose(15/3000, 0.005)",
+     "opts": [
+      [
+       "100 m per second",
+       "HTD-MOVE-GAP"
+      ],
+      [
+       "300 m per second",
+       "HTD-MOVE-GAP"
+      ],
+      [
+       "200 m per second",
+       null
+      ],
+      [
+       "0.005 m per second",
+       "HTD-MOVE-SPEED"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Optional Exercise item 1: a girl whose eyes are 1.2 m above the ground sees a balloon 88.2 m above the ground at an angle of elevation of 60 degrees. How far, along the level, is the balloon from her eyes at that moment?",
+     "hint": "First find the balloon's height above her eyes. Then distance = that height / tan 60 degrees.",
+     "check": "isclose(88.2 - 1.2, 87) and isclose(87/sqrt(3), 29*sqrt(3)) and isclose(29*sqrt(3), 50.23, abs_tol=0.005) and isclose(88.2/sqrt(3), 29.4*sqrt(3)) and isclose(29.4*sqrt(3), 50.92, abs_tol=0.005) and isclose(87*sqrt(3), 150.69, abs_tol=0.005)",
+     "opts": [
+      [
+       "29 times (square root of 3) m, about 50.23 m",
+       null
+      ],
+      [
+       "29.4 times (square root of 3) m, about 50.92 m",
+       "HTD-MOVE-EYE"
+      ],
+      [
+       "87 times (square root of 3) m, about 150.69 m",
+       "HTD-MOVE-SWAP"
+      ],
+      [
+       "87 m",
+       "HTD-MOVE-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "From the top of a tower, the angle of depression of a car coming straight towards it changes from 30 degrees to 45 degrees in 10 seconds. At the same speed, how much longer does the car take to reach the foot of the tower?",
+     "hint": "With BC = d: h = d and h = (x + d)/(square root of 3), so x = ((square root of 3) - 1) times d. Time for d = 10/((square root of 3) - 1).",
+     "check": "isclose(10/(sqrt(3)-1), 5*(sqrt(3)+1)) and isclose(5*(sqrt(3)+1), 13.66, abs_tol=0.005) and isclose(10*(sqrt(3)-1), 7.32, abs_tol=0.005) and isclose(10 + 5*(sqrt(3)+1), 23.66, abs_tol=0.005)",
+     "opts": [
+      [
+       "10 times ((square root of 3) - 1) seconds, about 7.32 seconds",
+       "HTD-MOVE-TIME"
+      ],
+      [
+       "5 times ((square root of 3) + 1) seconds, about 13.66 seconds",
+       null
+      ],
+      [
+       "About 23.66 seconds",
+       "HTD-MOVE-TIME"
+      ],
+      [
+       "10 seconds",
+       "HTD-MOVE-TIME"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A plane flies level at 1000 m above the ground. From a point on the ground its angle of elevation is 45 degrees, and 10 seconds later, as it flies away from that point, it is 30 degrees. What is the plane's speed?",
+     "hint": "Distances along the ground: 1000/tan 45 degrees and 1000/tan 30 degrees. Subtract, then divide by 10.",
+     "check": "isclose((1000*sqrt(3) - 1000)/10, 73.2, abs_tol=0.05) and isclose(1000*sqrt(3)/10, 173.2, abs_tol=0.05) and isclose((1000*sqrt(3) + 1000)/10, 273.2, abs_tol=0.05) and isclose(10/(1000*sqrt(3) - 1000), 0.0137, abs_tol=0.00005)",
+     "opts": [
+      [
+       "About 173.2 m per second",
+       "HTD-MOVE-GAP"
+      ],
+      [
+       "About 273.2 m per second",
+       "HTD-MOVE-GAP"
+      ],
+      [
+       "About 0.0137 m per second",
+       "HTD-MOVE-SPEED"
+      ],
+      [
+       "About 73.2 m per second",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Take the tower of Example 7 to be 30 m tall (angles of depression 30 degrees, then 60 degrees). How far does the car travel in the 6 seconds?",
+     "hint": "Distance at 60 degrees: 30/(square root of 3). Distance at 30 degrees: 30 times (square root of 3). Subtract.",
+     "check": "isclose(30*sqrt(3) - 30/sqrt(3), 20*sqrt(3)) and isclose(20*sqrt(3), 34.64, abs_tol=0.005) and isclose(30*sqrt(3), 51.96, abs_tol=0.005) and isclose(30/sqrt(3), 10*sqrt(3)) and isclose(30*sqrt(3) - 30, 21.96, abs_tol=0.005)",
+     "opts": [
+      [
+       "20 times (square root of 3) m, about 34.64 m",
+       null
+      ],
+      [
+       "30 times (square root of 3) m, about 51.96 m",
+       "HTD-MOVE-GAP"
+      ],
+      [
+       "10 times (square root of 3) m, about 17.32 m",
+       "HTD-MOVE-GAP"
+      ],
+      [
+       "30 times ((square root of 3) - 1) m, about 21.96 m",
+       "HTD-MOVE-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Optional Exercise item 1 in full: the girl's eyes are 1.2 m above the ground; the balloon moves level with the wind at 88.2 m above the ground. Its angle of elevation from her eyes falls from 60 degrees to 30 degrees. How far does the balloon travel?",
+     "hint": "Use 87 m, the height above her eyes. Find both distances along the level and subtract.",
+     "check": "isclose(87*sqrt(3) - 87/sqrt(3), 58*sqrt(3)) and isclose(58*sqrt(3), 100.46, abs_tol=0.005) and isclose(88.2*sqrt(3) - 88.2/sqrt(3), 58.8*sqrt(3)) and isclose(58.8*sqrt(3), 101.84, abs_tol=0.005) and isclose(87/sqrt(3), 29*sqrt(3))",
+     "opts": [
+      [
+       "58.8 times (square root of 3) m, about 101.84 m",
+       "HTD-MOVE-EYE"
+      ],
+      [
+       "87 times (square root of 3) m, about 150.69 m",
+       "HTD-MOVE-GAP"
+      ],
+      [
+       "58 times (square root of 3) m, about 100.46 m",
+       null
+      ],
+      [
+       "29 times (square root of 3) m, about 50.23 m",
+       "HTD-MOVE-GAP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Lalitha reads Example 7 this way: 'The angle of depression went up by 30 degrees in 6 seconds. In the next 6 seconds it will go up another 30 degrees, to 90 degrees, so the car reaches the foot in 6 more seconds.' Which judgement is right?",
+     "hint": "Equal times at a uniform speed mean equal distances. Do equal distances give equal changes of angle?",
+     "check": "isclose(sqrt(3)*1, (2 + 1)/sqrt(3)) and 6/2 == 3 and 6*2 == 12",
+     "opts": [
+      [
+       "She is right, because the car's speed does not change",
+       "HTD-MOVE-TIME"
+      ],
+      [
+       "She is wrong: the rest is d = x/2, so the car needs only 3 more seconds",
+       null
+      ],
+      [
+       "She is wrong: the angle gets smaller as the car comes nearer",
+       "HTD-MOVE-SWAP"
+      ],
+      [
+       "She is wrong: the rest is twice as long, so it needs 12 more seconds",
+       "HTD-MOVE-TIME"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Working backwards: a plane flies level at 100 m per second. From a point on the ground its angle of elevation is 60 degrees, and 20 seconds later, as it flies away from that point, it is 30 degrees. At what height is it flying?",
+     "hint": "In 20 seconds it flies 2000 m. With height h: h times (square root of 3) - h/(square root of 3) = 2000.",
+     "check": "isclose(1000*sqrt(3)*sqrt(3) - 1000*sqrt(3)/sqrt(3), 100*20) and isclose(2000/sqrt(3), 1154.7, abs_tol=0.05) and isclose(2000*sqrt(3), 3464.1, abs_tol=0.05) and isclose(100/20, 5) and isclose((5*sqrt(3)/2)*sqrt(3) - (5*sqrt(3)/2)/sqrt(3), 5)",
+     "opts": [
+      [
+       "1000 times (square root of 3) m, about 1732 m",
+       null
+      ],
+      [
+       "2000/(square root of 3) m, about 1155 m",
+       "HTD-MOVE-GAP"
+      ],
+      [
+       "2000 times (square root of 3) m, about 3464 m",
+       "HTD-MOVE-GAP"
+      ],
+      [
+       "5 times (square root of 3)/2 m, about 4.33 m",
+       "HTD-MOVE-SPEED"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "12.3e",
+   "seq": 12,
+   "name": "Two heights from two angles: the tower and the building, each top seen from the other's foot (Exercise 12.2 items 6 and 10, p. 307)",
+   "mistakes": [
+    {
+     "code": "HTD-TWOH-WHICH",
+     "short": "CON",
+     "text": "Puts the angle with the wrong object: thinks the angle seen from the foot of the tower gives the tower's own height, when it gives the height of the other object whose top is seen"
+    },
+    {
+     "code": "HTD-TWOH-DIST",
+     "short": "STEP",
+     "text": "Uses the wrong sides: does not see that both triangles share the distance between the two feet, gives that distance as a height, puts a height where that distance goes, or writes tan as distance over height"
+    },
+    {
+     "code": "HTD-TWOH-ANGLE",
+     "short": "CON",
+     "text": "Thinks the heights go in step with the angles: takes the ratio of the heights as the ratio of the angles (60 : 30 = 2 : 1), or multiplies the angle when the height is multiplied"
+    },
+    {
+     "code": "HTD-TWOH-RATIO",
+     "short": "STEP",
+     "text": "Turns the ratio round: gives building : tower when tower : building is asked, or multiplies where it should divide"
+    },
+    {
+     "code": "HTD-TWOH-TABLE",
+     "short": "SE",
+     "text": "Uses a wrong value from Table 11.1: tan 30 degrees as 1/2, tan 60 degrees as (square root of 3)/2 or 2/(square root of 3)"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Exercise 12.2 item 6: from the foot of a 30 m tower, the top of a building is seen at 30 degrees; from the foot of the building, the top of the tower is seen at 60 degrees. Let d be the distance between their feet. Which equation gives the tower's height?",
+     "hint": "The angle seen from a foot belongs to the OTHER object's top.",
+     "opts": [
+      [
+       "tan 30 degrees = 30/d",
+       "HTD-TWOH-WHICH"
+      ],
+      [
+       "tan 60 degrees = 30/d",
+       null
+      ],
+      [
+       "tan 30 degrees = d/30",
+       "HTD-TWOH-DIST"
+      ],
+      [
+       "tan 60 degrees = 30/(height of the building)",
+       "HTD-TWOH-DIST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A tower and a building stand on level ground. From the foot of each, the top of the other is seen. Which statement is right?",
+     "hint": "Draw both right triangles. What do they share?",
+     "opts": [
+      [
+       "The angle seen from the foot of the tower gives the tower's height",
+       "HTD-TWOH-WHICH"
+      ],
+      [
+       "Each triangle has its own base, so two distances are needed",
+       "HTD-TWOH-DIST"
+      ],
+      [
+       "Both right triangles share one base: the distance between the two feet",
+       null
+      ],
+      [
+       "A top seen at 60 degrees is twice as high as one seen at 30 degrees",
+       "HTD-TWOH-ANGLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In item 6 the 30 m tower's top is seen from the foot of the building at 60 degrees. How far apart are the tower and the building?",
+     "hint": "d = 30/tan 60 degrees.",
+     "check": "isclose(30/sqrt(3), 10*sqrt(3)) and isclose(30/(1/sqrt(3)), 30*sqrt(3)) and isclose(30/(sqrt(3)/2), 20*sqrt(3)) and isclose(30/(2/sqrt(3)), 15*sqrt(3))",
+     "opts": [
+      [
+       "30 times (square root of 3) m",
+       "HTD-TWOH-WHICH"
+      ],
+      [
+       "20 times (square root of 3) m",
+       "HTD-TWOH-TABLE"
+      ],
+      [
+       "15 times (square root of 3) m",
+       "HTD-TWOH-TABLE"
+      ],
+      [
+       "10 times (square root of 3) m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In item 6 the feet are 10 times (square root of 3) m apart, and the building's top is seen from the foot of the tower at 30 degrees. How tall is the building?",
+     "hint": "Height of the building = d times tan 30 degrees.",
+     "check": "isclose(10*sqrt(3)/sqrt(3), 10) and isclose(10*sqrt(3)*sqrt(3), 30) and isclose(10*sqrt(3)/2, 5*sqrt(3)) and isclose(5*sqrt(3), 8.66, abs_tol=0.005) and isclose(10*sqrt(3), 17.32, abs_tol=0.005)",
+     "opts": [
+      [
+       "10 m",
+       null
+      ],
+      [
+       "30 m",
+       "HTD-TWOH-WHICH"
+      ],
+      [
+       "5 times (square root of 3) m, about 8.66 m",
+       "HTD-TWOH-TABLE"
+      ],
+      [
+       "10 times (square root of 3) m, about 17.32 m",
+       "HTD-TWOH-DIST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 12.2 item 10: from the foot of a building, the top of a tower is seen at 30 degrees; from the foot of the tower, the top of the building is seen at 60 degrees. What is the ratio of the height of the tower to the height of the building?",
+     "hint": "Tower = d times tan 30 degrees; building = d times tan 60 degrees. Divide.",
+     "check": "isclose((1/sqrt(3))/sqrt(3), 1/3) and isclose(sqrt(3)/(1/sqrt(3)), 3) and isclose(0.5/sqrt(3), 1/(2*sqrt(3)))",
+     "opts": [
+      [
+       "3 : 1",
+       "HTD-TWOH-RATIO"
+      ],
+      [
+       "1 : 2",
+       "HTD-TWOH-ANGLE"
+      ],
+      [
+       "1 : 3",
+       null
+      ],
+      [
+       "1 : 2 times (square root of 3)",
+       "HTD-TWOH-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A tower is 45 m tall. From its foot, the top of a building is seen at 30 degrees; from the foot of the building, the top of the tower is seen at 60 degrees. How tall is the building?",
+     "hint": "First the distance between the feet: 45/tan 60 degrees. Then the building = that distance times tan 30 degrees.",
+     "check": "isclose((45/sqrt(3))/sqrt(3), 15) and isclose(45/sqrt(3), 15*sqrt(3)) and isclose((45/(sqrt(3)/2))/sqrt(3), 30) and isclose(45/2, 22.5)",
+     "opts": [
+      [
+       "30 m",
+       "HTD-TWOH-TABLE"
+      ],
+      [
+       "22.5 m",
+       "HTD-TWOH-ANGLE"
+      ],
+      [
+       "15 times (square root of 3) m",
+       "HTD-TWOH-DIST"
+      ],
+      [
+       "15 m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A tower and a building are 20 m apart. From the foot of the tower the top of the building is seen at 45 degrees; from the foot of the building the top of the tower is seen at 60 degrees. Which is taller, and by how much?",
+     "hint": "Building = 20 times tan 45 degrees; tower = 20 times tan 60 degrees.",
+     "check": "isclose(20*sqrt(3) - 20, 14.64, abs_tol=0.005) and isclose(20*60/45 - 20, 6.67, abs_tol=0.005) and isclose(20 - 20*sqrt(3)/2, 2.68, abs_tol=0.005)",
+     "opts": [
+      [
+       "The tower, by about 14.64 m",
+       null
+      ],
+      [
+       "The building, by about 14.64 m",
+       "HTD-TWOH-WHICH"
+      ],
+      [
+       "The tower, by about 6.67 m",
+       "HTD-TWOH-ANGLE"
+      ],
+      [
+       "The building, by about 2.68 m",
+       "HTD-TWOH-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In item 10 (tower : building = 1 : 3), suppose the building is 24 m tall. How tall is the tower?",
+     "hint": "The tower is one third of the building.",
+     "check": "isclose(24/3, 8) and isclose((24/sqrt(3))/sqrt(3), 8) and isclose(24*3, 72) and isclose(24/2, 12) and isclose((24/sqrt(3))*0.5, 4*sqrt(3))",
+     "opts": [
+      [
+       "72 m",
+       "HTD-TWOH-RATIO"
+      ],
+      [
+       "8 m",
+       null
+      ],
+      [
+       "12 m",
+       "HTD-TWOH-ANGLE"
+      ],
+      [
+       "4 times (square root of 3) m",
+       "HTD-TWOH-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which statement about the answer 1 : 3 to item 10 is right?",
+     "hint": "Write both heights in terms of the distance d between the feet, then divide.",
+     "check": "all(isclose((d/sqrt(3))/(d*sqrt(3)), 1/3) for d in [5, 10, 30, 100])",
+     "opts": [
+      [
+       "It holds only when the two feet are 30 m apart",
+       "HTD-TWOH-DIST"
+      ],
+      [
+       "It should be 1 : 2, because 30 degrees is half of 60 degrees",
+       "HTD-TWOH-ANGLE"
+      ],
+      [
+       "It should be 3 : 1: the 60 degrees is seen from the tower's foot, so it gives the tower's height",
+       "HTD-TWOH-WHICH"
+      ],
+      [
+       "It does not depend on the distance between the feet",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "From the foot of a building the top of a tower is seen at 60 degrees, and from the foot of the tower the top of the building is seen at 30 degrees. The tower is 20 m taller than the building. Find both heights.",
+     "hint": "With d the distance between the feet: tower = d times (square root of 3), building = d/(square root of 3). Their difference is 2d/(square root of 3) = 20.",
+     "check": "isclose(10*sqrt(3)*sqrt(3), 30) and isclose(10*sqrt(3)/sqrt(3), 10) and 30 - 10 == 20 and isclose(20*sqrt(3), 34.64, abs_tol=0.005) and isclose(20/sqrt(3), 11.55, abs_tol=0.005) and isclose(sqrt(3)*20/(sqrt(3)-0.5), 28.12, abs_tol=0.005) and isclose(0.5*20/(sqrt(3)-0.5), 8.12, abs_tol=0.005)",
+     "opts": [
+      [
+       "Tower 40 m, building 20 m",
+       "HTD-TWOH-ANGLE"
+      ],
+      [
+       "Tower about 34.64 m, building about 11.55 m",
+       "HTD-TWOH-DIST"
+      ],
+      [
+       "Tower about 28.12 m, building about 8.12 m",
+       "HTD-TWOH-TABLE"
+      ],
+      [
+       "Tower 30 m, building 10 m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi solves item 6 (30 m tower) like this: 'tan 30 degrees = 30/d, so d = 30 times (square root of 3); then the building = d times tan 60 degrees = 90 m.' Which judgement is right?",
+     "hint": "From the foot of the building you see the TOWER's top. Which angle is that?",
+     "check": "isclose(30*sqrt(3)*sqrt(3), 90) and isclose(30/sqrt(3), 10*sqrt(3)) and isclose(10*sqrt(3)/sqrt(3), 10)",
+     "opts": [
+      [
+       "He is right: the building is 90 m tall",
+       "HTD-TWOH-WHICH"
+      ],
+      [
+       "He is wrong: 60 degrees is the tower's angle, so the building is 10 m",
+       null
+      ],
+      [
+       "He is wrong: the building is half the tower, 15 m, as 30 is half of 60",
+       "HTD-TWOH-ANGLE"
+      ],
+      [
+       "He is wrong: his d = 30 times (square root of 3) m is itself the building's height",
+       "HTD-TWOH-DIST"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Working backwards: from the foot of a building, the top of a tower is seen at 30 degrees. The building is 3 times as tall as the tower. At what angle is the top of the building seen from the foot of the tower?",
+     "hint": "tan of the new angle = building/d = 3 times (tower/d) = 3 times tan 30 degrees.",
+     "check": "isclose(3*(1/sqrt(3)), sqrt(3)) and isclose((1/3)*(1/sqrt(3)), 1/(3*sqrt(3))) and 1/(3*sqrt(3)) < 1/sqrt(3) and 3*30 == 90 and 3*0.5 == 1.5",
+     "opts": [
+      [
+       "90 degrees",
+       "HTD-TWOH-ANGLE"
+      ],
+      [
+       "An angle under 30 degrees, with tan = 1/(3 times (square root of 3))",
+       "HTD-TWOH-RATIO"
+      ],
+      [
+       "60 degrees",
+       null
+      ],
+      [
+       "No angle in Table 11.1: tan = 3/2",
+       "HTD-TWOH-TABLE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "12.3f",
+   "seq": 13,
+   "name": "The wire cut shorter, complementary angles of elevation, the cone made from the iron ball (Exercise 12.2 items 5 and 8, Optional Exercise item 4, pp. 306-308)",
+   "mistakes": [
+    {
+     "code": "HTD-CUT-FIX",
+     "short": "CON",
+     "text": "Keeps the wrong thing fixed when the wire is retied: thinks the length, the distance of the foot from the pole or the angle stays the same, instead of the height of the point on the pole where the wire is tied"
+    },
+    {
+     "code": "HTD-CUT-SIDE",
+     "short": "STEP",
+     "text": "Uses the wrong ratio for the wire: cos or tan where sin links the wire and the height on the pole, or multiplies where it should divide"
+    },
+    {
+     "code": "HTD-CUT-TABLE",
+     "short": "SE",
+     "text": "Uses a wrong value from Table 11.1: sin 30 degrees as 1, or tan 60 degrees as 1"
+    },
+    {
+     "code": "HTD-CUT-ANS",
+     "short": "STEP",
+     "text": "Gives the new length of the wire when the length cut off is asked, or adds the two lengths instead of subtracting"
+    },
+    {
+     "code": "HTD-CUT-PROP",
+     "short": "CON",
+     "text": "Thinks the length goes in step with the angle: doubling the angle halves the wire, so half the wire is cut"
+    },
+    {
+     "code": "HTD-COMP-RULE",
+     "short": "CON",
+     "text": "Does not use tan (90 degrees - theta) = cot theta = 1/tan theta: thinks complementary angles have equal tans, or takes complementary to mean adding up to 180 degrees"
+    },
+    {
+     "code": "HTD-COMP-ADD",
+     "short": "STEP",
+     "text": "Combines the two distances by adding, averaging or subtracting them, instead of h times h = (one distance) times (the other distance)"
+    },
+    {
+     "code": "HTD-COMP-ROOT",
+     "short": "STEP",
+     "text": "Mixes up h and h times h: gives h times h as the height (36 instead of 6), or uses h where h times h belongs"
+    },
+    {
+     "code": "HTD-CONE-HALF",
+     "short": "CON",
+     "text": "Uses the whole vertical angle of 120 degrees in the right triangle, or puts the 60 degrees at the base instead of at the vertex (so r = h/(square root of 3))"
+    },
+    {
+     "code": "HTD-CONE-VOL",
+     "short": "STEP",
+     "text": "Slips at the last step: forgets to take the cube root of h times h times h, or takes the square root instead of the cube root"
+    },
+    {
+     "code": "HTD-CONE-DIAM",
+     "short": "STEP",
+     "text": "Gives the radius of the base when its diameter is asked"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Exercise 12.2 item 5: an 18 m wire tied to an electric pole makes 30 degrees with the ground. It is cut and tied again so that it makes 60 degrees with the ground, its top still at the same point on the pole. What stays the same?",
+     "hint": "Which end of the wire has not moved?",
+     "opts": [
+      [
+       "The length of the wire",
+       "HTD-CUT-FIX"
+      ],
+      [
+       "The height of the point on the pole where the wire is tied",
+       null
+      ],
+      [
+       "The distance of the wire's foot from the pole",
+       "HTD-CUT-FIX"
+      ],
+      [
+       "The angle between the wire and the pole",
+       "HTD-CUT-FIX"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In item 5 the 18 m wire makes 30 degrees with the ground. How high up the pole is it tied?",
+     "hint": "Height = wire times sin 30 degrees.",
+     "check": "isclose(18*0.5, 9) and isclose(18*sqrt(3)/2, 9*sqrt(3)) and isclose(18/0.5, 36) and isclose(18*1, 18)",
+     "opts": [
+      [
+       "9 times (square root of 3) m",
+       "HTD-CUT-SIDE"
+      ],
+      [
+       "36 m",
+       "HTD-CUT-SIDE"
+      ],
+      [
+       "18 m",
+       "HTD-CUT-TABLE"
+      ],
+      [
+       "9 m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The wire is tied 9 m up the pole and now makes 60 degrees with the ground. How long is the wire now?",
+     "hint": "sin 60 degrees = 9/(new length), so new length = 9/sin 60 degrees.",
+     "check": "isclose(9/(sqrt(3)/2), 6*sqrt(3)) and isclose(6*sqrt(3), 10.39, abs_tol=0.005) and isclose(9/0.5, 18) and isclose(9*sqrt(3)/2, 7.79, abs_tol=0.005) and isclose(9/sqrt(3), 3*sqrt(3)) and isclose(3*sqrt(3), 5.20, abs_tol=0.005)",
+     "opts": [
+      [
+       "6 times (square root of 3) m, about 10.39 m",
+       null
+      ],
+      [
+       "18 m",
+       "HTD-CUT-FIX"
+      ],
+      [
+       "9 times (square root of 3)/2 m, about 7.79 m",
+       "HTD-CUT-SIDE"
+      ],
+      [
+       "3 times (square root of 3) m, about 5.20 m",
+       "HTD-CUT-SIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The wire was 18 m long and is now 6 times (square root of 3) m (about 10.39 m). How much wire was cut off?",
+     "hint": "Cut off = old length - new length.",
+     "check": "isclose(18 - 6*sqrt(3), 7.61, abs_tol=0.005) and isclose(18 + 6*sqrt(3), 28.39, abs_tol=0.005) and isclose(6*sqrt(3), 10.39, abs_tol=0.005) and 18/2 == 9",
+     "opts": [
+      [
+       "About 10.39 m",
+       "HTD-CUT-ANS"
+      ],
+      [
+       "About 28.39 m",
+       "HTD-CUT-ANS"
+      ],
+      [
+       "About 7.61 m",
+       null
+      ],
+      [
+       "9 m: half the wire, as the angle has doubled",
+       "HTD-CUT-PROP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Exercise 12.2 item 8: from two points 4 m and 9 m from the base of a tower, on one line with it, the angles of elevation of its top are complementary: theta and (90 degrees - theta). Which is right?",
+     "hint": "tan (90 degrees - theta) = cot theta.",
+     "opts": [
+      [
+       "tan theta = h/4 and cot theta = h/9",
+       null
+      ],
+      [
+       "Complementary angles have equal tans, so h/4 = h/9",
+       "HTD-COMP-RULE"
+      ],
+      [
+       "Complementary angles add up to 180 degrees",
+       "HTD-COMP-RULE"
+      ],
+      [
+       "The angles add up to 90 degrees, so h = 4 + 9",
+       "HTD-COMP-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Item 8: the points are 4 m and 9 m from the base and the angles are complementary. How tall is the tower?",
+     "hint": "(h/4) times (h/9) = 1, so h times h = 36.",
+     "check": "6*6 == 4*9 and (4 + 9)/2 == 6.5 and 4 + 9 == 13",
+     "opts": [
+      [
+       "36 m",
+       "HTD-COMP-ROOT"
+      ],
+      [
+       "6.5 m",
+       "HTD-COMP-ADD"
+      ],
+      [
+       "6 m",
+       null
+      ],
+      [
+       "13 m",
+       "HTD-COMP-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Working backwards: a tower is 15 m tall. From two points on one line with its base the angles of elevation of its top are complementary. One point is 9 m from the base. How far is the other?",
+     "hint": "h times h = (one distance) times (the other): 225 = 9 times the other distance.",
+     "check": "15*15 == 9*25 and (9 + 21)/2 == 15 and 9 + 6 == 15 and isclose(15/9, 5/3)",
+     "opts": [
+      [
+       "21 m",
+       "HTD-COMP-ADD"
+      ],
+      [
+       "6 m",
+       "HTD-COMP-ADD"
+      ],
+      [
+       "5/3 m",
+       "HTD-COMP-ROOT"
+      ],
+      [
+       "25 m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Optional Exercise item 4: an iron ball is melted into a solid cone whose vertical angle is 120 degrees. In the right triangle made by the height h, the radius r and the slant side, which is right?",
+     "hint": "The height cuts the vertical angle into two equal halves at the vertex.",
+     "opts": [
+      [
+       "The angle at the vertex is 120 degrees, so r = h times tan 120 degrees",
+       "HTD-CONE-HALF"
+      ],
+      [
+       "The angle at the vertex is 60 degrees, so r = h times tan 60 degrees = (square root of 3) times h",
+       null
+      ],
+      [
+       "The 60 degrees is at the base, so h = (square root of 3) times r",
+       "HTD-CONE-HALF"
+      ],
+      [
+       "The angle at the vertex is 60 degrees, so r = h",
+       "HTD-CUT-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Item 4: the ball's volume is 232848 cubic cm. With r = (square root of 3) times h, the cone's volume (1/3) times pi times r times r times h becomes pi times h times h times h. Taking pi = 22/7, find the height of the cone.",
+     "hint": "h times h times h = 232848 times 7/22 = 74088. Which number times itself three times is 74088?",
+     "check": "isclose(232848*7/22, 74088) and 42**3 == 74088 and isclose(sqrt(74088), 272.19, abs_tol=0.005) and isclose((74088*9)**(1/3), 87.36, abs_tol=0.005)",
+     "opts": [
+      [
+       "42 cm",
+       null
+      ],
+      [
+       "74088 cm",
+       "HTD-CONE-VOL"
+      ],
+      [
+       "About 272.19 cm",
+       "HTD-CONE-VOL"
+      ],
+      [
+       "About 87.36 cm",
+       "HTD-CONE-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Optional Exercise item 4 in full: an iron ball of volume 232848 cubic cm is melted and made into a solid cone with a vertical angle of 120 degrees. Taking pi = 22/7, find the diameter of the cone's base.",
+     "hint": "r = (square root of 3) times h makes the volume pi times h times h times h. Find h, then r, then double it.",
+     "check": "42**3 == 74088 and isclose(2*42*sqrt(3), 145.49, abs_tol=0.005) and isclose(42*sqrt(3), 72.75, abs_tol=0.005) and isclose(2*(74088*9)**(1/3)/sqrt(3), 100.88, abs_tol=0.005) and isclose(2*(3*74088)**(1/3), 121.15, abs_tol=0.005)",
+     "opts": [
+      [
+       "About 72.75 cm",
+       "HTD-CONE-DIAM"
+      ],
+      [
+       "About 100.88 cm",
+       "HTD-CONE-HALF"
+      ],
+      [
+       "About 121.15 cm",
+       "HTD-CUT-TABLE"
+      ],
+      [
+       "84 times (square root of 3) cm, about 145.49 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Kiran solves item 5 like this: 'The wire was 18 m at 30 degrees. At 60 degrees, twice the angle, it needs half the length, 9 m. So 9 m is cut.' Which judgement is right?",
+     "hint": "Keep the height on the pole (9 m) fixed and use sin 60 degrees.",
+     "check": "isclose(18*0.5, 9) and isclose(9/(sqrt(3)/2), 6*sqrt(3)) and isclose(18 - 6*sqrt(3), 7.61, abs_tol=0.005) and isclose(6*sqrt(3), 10.39, abs_tol=0.005)",
+     "opts": [
+      [
+       "He is right: 9 m is cut",
+       "HTD-CUT-PROP"
+      ],
+      [
+       "He is wrong: the new wire is 6 times (square root of 3) m, so about 10.39 m is cut",
+       "HTD-CUT-ANS"
+      ],
+      [
+       "He is wrong: the same wire fits at any angle, so nothing is cut",
+       "HTD-CUT-FIX"
+      ],
+      [
+       "He is wrong: the new wire is 6 times (square root of 3) m, so about 7.61 m is cut",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Item 8 does not say whether the two points (4 m and 9 m from the base) are on the same side of the tower. Asha says: 'If they are on opposite sides, the answer changes.' Which judgement is right?",
+     "hint": "Each angle uses only its own distance from the base.",
+     "check": "6*6 == 4*9 and 4 + 9 == 13 and 9 - 4 == 5",
+     "opts": [
+      [
+       "She is right: on opposite sides the distances add, so h = 13 m",
+       "HTD-COMP-ADD"
+      ],
+      [
+       "She is wrong: either way h times h = 4 times 9, so h = 6 m",
+       null
+      ],
+      [
+       "She is right: on one side the distances subtract, so h = 5 m",
+       "HTD-COMP-ADD"
+      ],
+      [
+       "She is wrong: either way the height is 36 m",
+       "HTD-COMP-ROOT"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
