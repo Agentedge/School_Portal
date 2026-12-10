@@ -1,0 +1,1720 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 6,
+ "chapter_name": "Progressions",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 6.2 (the lists (c) and (d), sections 6.2.2 and the Do This boxes, Exercise 6.1 item 1) and section 6.3 nth term of an AP (pp. 133-144): Usha's salary, the formula aₙ = a + (n - 1)d, Examples 3 to 6 and Exercise 6.2 items 1 (ii) to (v), 2 (i), 3 (i) to (iii), 4, 6, 7, 8, 9, 10, 13, 14 and 16. Exercise 6.2 item 1 (i), item 2 (ii) and item 3 (iv) and (v) are not used (signs or fractions lost online). The online copy prints no answers for Exercises 6.1 and 6.2; the answers used are worked out and recomputed. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "B - APs in situations, finite and infinite APs and changing every term, the nth term, which term is a given number, finding the AP from two terms",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "6.2e",
+   "name": "APs in situations: the lists (a) to (e) of section 6.2, taxi fare, well digging, air pump, compound interest (Exercise 6.1 item 1)",
+   "seq": 6,
+   "mistakes": [
+    {
+     "code": "ALG-AP-SIT-FIRSTKM",
+     "short": "STEP",
+     "text": "Uses one rate for every unit and forgets that the first unit has its own price (taxi: 8 × km or 20 × km)"
+    },
+    {
+     "code": "ALG-AP-SIT-PART",
+     "short": "CON",
+     "text": "Thinks taking away the same fraction of what is left (1/4 of the air) takes away the same amount each time, so calls it an AP"
+    },
+    {
+     "code": "ALG-AP-SIT-COMPOUND",
+     "short": "CON",
+     "text": "Treats compound interest as adding the same amount every year"
+    },
+    {
+     "code": "ALG-AP-SIT-WHY",
+     "short": "CON",
+     "text": "Gives a wrong reason: calls a list an AP because its numbers grow, or not an AP because they fall or are not whole numbers"
+    },
+    {
+     "code": "ALG-AP-SIT-COUNT",
+     "short": "STEP",
+     "text": "Miscounts the terms or the steps in a situation (the number of classes, metres or km)"
+    },
+    {
+     "code": "ALG-AP-SIT-READ",
+     "short": "CE",
+     "text": "Reads the fixed amount wrongly from the story (5% of 1000 taken as 5, or ₹50 taken as the first cost)"
+    },
+    {
+     "code": "ALG-AP-SIT-SIGN",
+     "short": "SE",
+     "text": "Gives an amount that falls each time a positive common difference"
+    },
+    {
+     "code": "ALG-AP-SIT-TOTAL",
+     "short": "CON",
+     "text": "Mixes up the cost of one more unit (one term) with the total cost so far (the sum of the terms)"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.1 item 1 (i): a taxi charges ₹20 for the first km and ₹8 for each km after that. What is the fare for 1, 2, 3 and 4 km?",
+     "hint": "The fare for 2 km is 20 + 8.",
+     "check": "[20 + 8*k for k in range(4)] == [20, 28, 36, 44] and [8*k for k in range(1, 5)] == [8, 16, 24, 32] and [20*k for k in range(1, 5)] == [20, 40, 60, 80]",
+     "opts": [
+      [
+       "₹8, ₹16, ₹24, ₹32",
+       "ALG-AP-SIT-FIRSTKM"
+      ],
+      [
+       "₹20, ₹40, ₹60, ₹80",
+       "ALG-AP-SIT-FIRSTKM"
+      ],
+      [
+       "₹20, ₹28, ₹36, ₹44",
+       null
+      ],
+      [
+       "₹28, ₹36, ₹44, ₹52",
+       "ALG-AP-SIT-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Exercise 6.1 item 1 (ii): a vacuum pump removes 1/4 of the air left in a cylinder at each stroke. Do the amounts of air left form an AP?",
+     "hint": "1/4 of a smaller amount is a smaller amount.",
+     "opts": [
+      [
+       "Yes: the same 1/4 is removed at every stroke",
+       "ALG-AP-SIT-PART"
+      ],
+      [
+       "Yes: the amounts fall, so it is an AP with a negative difference",
+       "ALG-AP-SIT-WHY"
+      ],
+      [
+       "No: each stroke removes 1/4 of what is left, so the amount removed gets smaller each time",
+       null
+      ],
+      [
+       "No: an amount that falls can never be an AP",
+       "ALG-AP-SIT-WHY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.1 item 1 (iii): digging a well costs ₹150 for the first metre, and each later metre costs ₹50 more than the metre before it. What do the 1st, 2nd, 3rd and 4th metres cost?",
+     "hint": "Each metre costs ₹50 more than the metre before it.",
+     "check": "[150 + 50*k for k in range(4)] == [150, 200, 250, 300] and [150*k for k in range(1, 5)] == [150, 300, 450, 600] and [50*k for k in range(1, 5)] == [50, 100, 150, 200]",
+     "opts": [
+      [
+       "₹150, ₹300, ₹450, ₹600",
+       "ALG-AP-SIT-FIRSTKM"
+      ],
+      [
+       "₹150, ₹200, ₹250, ₹300",
+       null
+      ],
+      [
+       "₹200, ₹250, ₹300, ₹350",
+       "ALG-AP-SIT-COUNT"
+      ],
+      [
+       "₹50, ₹100, ₹150, ₹200",
+       "ALG-AP-SIT-READ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Exercise 6.1 item 1 (iv): ₹10000 is kept at 8% compound interest a year. Do the amounts at the end of each year form an AP?",
+     "hint": "With compound interest, this year's interest is 8% of the larger amount.",
+     "opts": [
+      [
+       "Yes: 8% is added every year, so the same amount is added",
+       "ALG-AP-SIT-COMPOUND"
+      ],
+      [
+       "No: each year's amount is 1.08 times the last, so the yearly increase keeps growing",
+       null
+      ],
+      [
+       "Yes, with d = ₹800 every year",
+       "ALG-AP-SIT-COMPOUND"
+      ],
+      [
+       "No, because 8% does not give whole numbers",
+       "ALG-AP-SIT-WHY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "List (d) in section 6.2: prizes for Classes I to XII are ₹200, ₹250, ₹300, ..., ₹750. What are the common difference and the number of prizes?",
+     "hint": "Class I to Class XII is 12 classes. Check: 200 + 11 × 50.",
+     "check": "200 + 11*50 == 750 and 750/50 == 15",
+     "opts": [
+      [
+       "d = ₹50, 11 prizes",
+       "ALG-AP-SIT-COUNT"
+      ],
+      [
+       "d = ₹50, 12 prizes",
+       null
+      ],
+      [
+       "d = ₹50, 15 prizes",
+       "ALG-AP-SIT-COUNT"
+      ],
+      [
+       "d = ₹200, 12 prizes",
+       "ALG-AP-SIT-READ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "List (c) in section 6.2: a loan of ₹1000 is paid back at 5% of ₹1000 a month, so the amounts still owed are ₹950, ₹900, ₹850, ..., ₹50. What is the common difference?",
+     "hint": "5% of 1000 = 50. The amount owed falls each month.",
+     "check": "1000*5/100 == 50 and 900 - 950 == -50 and isclose(950*0.95, 902.5)",
+     "opts": [
+      [
+       "-5",
+       "ALG-AP-SIT-READ"
+      ],
+      [
+       "0.95",
+       "ALG-AP-SIT-COMPOUND"
+      ],
+      [
+       "-50",
+       null
+      ],
+      [
+       "50",
+       "ALG-AP-SIT-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which of these gives an AP?",
+     "hint": "Look for the same amount added each time.",
+     "check": "[50*k for k in range(1, 5)] == [50, 100, 150, 200] and isclose(10000*1.08, 10800) and isclose(10800*1.08, 11664) and [4 - 1, 9 - 4] == [3, 5]",
+     "opts": [
+      [
+       "The air left after each stroke of a pump that removes 1/4 of it",
+       "ALG-AP-SIT-PART"
+      ],
+      [
+       "The amount of ₹10000 at 8% compound interest at the end of each year",
+       "ALG-AP-SIT-COMPOUND"
+      ],
+      [
+       "The total saved when ₹50 is saved every month: after 1, 2, 3, ... months",
+       null
+      ],
+      [
+       "The number of unit squares in squares of side 1, 2, 3, ...",
+       "ALG-AP-SIT-WHY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "For the taxi of Exercise 6.1 item 1 (i) (₹20 for the first km, ₹8 for each km after that), what is the fare for 10 km?",
+     "hint": "After the first km there are 9 more km.",
+     "check": "20 + 9*8 == 92 and 20 + 10*8 == 100 and 8*10 == 80 and 20*10 == 200",
+     "opts": [
+      [
+       "₹100",
+       "ALG-AP-SIT-COUNT"
+      ],
+      [
+       "₹80",
+       "ALG-AP-SIT-FIRSTKM"
+      ],
+      [
+       "₹200",
+       "ALG-AP-SIT-FIRSTKM"
+      ],
+      [
+       "₹92",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For ₹10000 at 8% compound interest a year, find the amounts at the end of years 1 and 2, and decide whether the amounts form an AP.",
+     "hint": "8% of 10000 is 800. In year 2 the interest is 8% of 10800.",
+     "check": "isclose(10000*1.08, 10800) and isclose(10800*1.08, 11664) and isclose(11664 - 10800, 864) and isclose(10000*1.0008, 10008)",
+     "opts": [
+      [
+       "₹10800 and ₹11664; not an AP, because the increases ₹800 and ₹864 differ",
+       null
+      ],
+      [
+       "₹10800 and ₹11600; an AP with d = ₹800",
+       "ALG-AP-SIT-COMPOUND"
+      ],
+      [
+       "₹10800 and ₹11664; an AP, because the amount grows every year",
+       "ALG-AP-SIT-WHY"
+      ],
+      [
+       "₹10008 and ₹10016; an AP with d = ₹8",
+       "ALG-AP-SIT-READ"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A cylinder holds 1600 cm³ of air. A pump removes 1/4 of the air left at each stroke. Which statement about the air left after 1, 2 and 3 strokes is right?",
+     "hint": "After one stroke 3/4 of the air is left: 1600 × 3/4.",
+     "check": "1600*3/4 == 1200 and 1200*3/4 == 900 and 900*3/4 == 675 and 1600 - 3*400 == 400",
+     "opts": [
+      [
+       "1200, 800, 400 cm³: an AP, falling by 400 each time",
+       "ALG-AP-SIT-PART"
+      ],
+      [
+       "1200, 900, 600 cm³: an AP, falling by 300 each time",
+       "ALG-AP-SIT-PART"
+      ],
+      [
+       "1200, 900, 675 cm³: not an AP, as it falls by 300 and then by 225",
+       null
+      ],
+      [
+       "1200, 800, 400 cm³, and no air is left after the 4th stroke",
+       "ALG-AP-SIT-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Well digging costs ₹150 for the first metre, and each later metre costs ₹50 more than the metre before it. A student says: '5 metres cost 150 + 4 × 50 = ₹350.' Judge this.",
+     "hint": "Each term of 150, 200, 250, ... is the cost of one metre only.",
+     "check": "150 + 4*50 == 350 and sum(150 + 50*k for k in range(5)) == 1250 and 150 + 5*50 == 400 and 5*150 == 750",
+     "opts": [
+      [
+       "Wrong: ₹350 is the cost of the 5th metre alone; all 5 metres cost 150 + 200 + 250 + 300 + 350 = ₹1250",
+       null
+      ],
+      [
+       "Right: the 5th term of the AP is the cost of 5 metres",
+       "ALG-AP-SIT-TOTAL"
+      ],
+      [
+       "Wrong: 5 metres cost 150 + 5 × 50 = ₹400",
+       "ALG-AP-SIT-COUNT"
+      ],
+      [
+       "Wrong: 5 metres cost 5 × 150 = ₹750",
+       "ALG-AP-SIT-FIRSTKM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "In the taxi list 20, 28, 36, ... each term is the whole fare for that many km. In the well list 150, 200, 250, ... each term is the cost of that one metre. What do 3 km by taxi and 3 metres of the well cost?",
+     "hint": "Read the taxi's third term. Add the well's first three terms.",
+     "check": "20 + 2*8 == 36 and 150 + 200 + 250 == 600 and 20 + 28 + 36 == 84 and 8*3 == 24 and 150*3 == 450",
+     "opts": [
+      [
+       "Taxi ₹84, well ₹600",
+       "ALG-AP-SIT-TOTAL"
+      ],
+      [
+       "Taxi ₹36, well ₹600",
+       null
+      ],
+      [
+       "Taxi ₹36, well ₹250",
+       "ALG-AP-SIT-TOTAL"
+      ],
+      [
+       "Taxi ₹24, well ₹450",
+       "ALG-AP-SIT-FIRSTKM"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.2f",
+   "name": "Finite and infinite APs; adding, subtracting, multiplying or dividing every term by the same number (Do This in section 6.2)",
+   "seq": 7,
+   "mistakes": [
+    {
+     "code": "ALG-AP-FIN-LAST",
+     "short": "CON",
+     "text": "Mixes up finite and infinite: thinks a list ending in '...' is finite, or that finite means short or small"
+    },
+    {
+     "code": "ALG-AP-FIN-ADDD",
+     "short": "CE",
+     "text": "Thinks adding a number to every term changes d too, or adds the number to d"
+    },
+    {
+     "code": "ALG-AP-FIN-MULTD",
+     "short": "CE",
+     "text": "Thinks multiplying or dividing every term by k leaves d the same, or confuses multiplying with adding"
+    },
+    {
+     "code": "ALG-AP-FIN-NOTAP",
+     "short": "CON",
+     "text": "Thinks the new list after adding, subtracting, multiplying or dividing is no longer an AP"
+    },
+    {
+     "code": "ALG-AP-FIN-SQUARE",
+     "short": "CON",
+     "text": "Thinks that anything done to every term (even squaring) keeps an AP"
+    },
+    {
+     "code": "ALG-AP-FIN-ADDFIRST",
+     "short": "STEP",
+     "text": "Changes only some terms (often only the first), or forgets one of two steps"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is a finite AP?",
+     "hint": "A finite AP has a last term.",
+     "opts": [
+      [
+       "The prizes for Classes I to XII: ₹200, ₹250, ₹300, ..., ₹750",
+       null
+      ],
+      [
+       "1, 2, 3, 4, ...",
+       "ALG-AP-FIN-LAST"
+      ],
+      [
+       "-3, -2, -1, 0, ...",
+       "ALG-AP-FIN-LAST"
+      ],
+      [
+       "3, 3, 3, 3, ...",
+       "ALG-AP-FIN-LAST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What makes an AP finite, as section 6.2.2 explains?",
+     "hint": "Compare the prizes for Classes I to XII with the list 1, 2, 3, 4, ...",
+     "opts": [
+      [
+       "Its common difference is small",
+       "ALG-AP-FIN-LAST"
+      ],
+      [
+       "All its terms are positive",
+       "ALG-AP-FIN-LAST"
+      ],
+      [
+       "Only a few terms are written before the dots",
+       "ALG-AP-FIN-LAST"
+      ],
+      [
+       "It has a last term",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Add 4 to every term of the AP 2, 5, 8, 11. What is the new list and its common difference?",
+     "hint": "2 + 4 = 6, 5 + 4 = 9, ... Then subtract next-door terms.",
+     "check": "[x + 4 for x in [2, 5, 8, 11]] == [6, 9, 12, 15] and 9 - 6 == 3",
+     "opts": [
+      [
+       "6, 9, 12, 15; d = 3",
+       null
+      ],
+      [
+       "6, 9, 12, 15; d = 7",
+       "ALG-AP-FIN-ADDD"
+      ],
+      [
+       "6, 5, 8, 11; not an AP",
+       "ALG-AP-FIN-ADDFIRST"
+      ],
+      [
+       "6, 9, 12, 15; no longer an AP",
+       "ALG-AP-FIN-NOTAP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Multiply every term of the AP 2, 5, 8, 11 by 3. What is the new list and its common difference?",
+     "hint": "2 × 3 = 6, 5 × 3 = 15, ...",
+     "check": "[3*x for x in [2, 5, 8, 11]] == [6, 15, 24, 33] and 15 - 6 == 9 and [x + 3 for x in [2, 5, 8, 11]] == [5, 8, 11, 14]",
+     "opts": [
+      [
+       "6, 15, 24, 33; d = 3",
+       "ALG-AP-FIN-MULTD"
+      ],
+      [
+       "6, 15, 24, 33; d = 9",
+       null
+      ],
+      [
+       "6, 5, 8, 11; not an AP",
+       "ALG-AP-FIN-ADDFIRST"
+      ],
+      [
+       "5, 8, 11, 14; d = 3",
+       "ALG-AP-FIN-MULTD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Subtract 1 from every term of the AP 10, 7, 4, 1. What is the new list and its common difference?",
+     "hint": "10 - 1 = 9, 7 - 1 = 6, ...",
+     "check": "[x - 1 for x in [10, 7, 4, 1]] == [9, 6, 3, 0] and 6 - 9 == -3",
+     "opts": [
+      [
+       "9, 6, 3, 0; d = -4",
+       "ALG-AP-FIN-ADDD"
+      ],
+      [
+       "9, 6, 3, 0; d = -3",
+       null
+      ],
+      [
+       "9, 7, 4, 1; d changes",
+       "ALG-AP-FIN-ADDFIRST"
+      ],
+      [
+       "9, 6, 3, 0; not an AP, since it reaches 0",
+       "ALG-AP-FIN-NOTAP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Divide every term of the AP 10, 20, 30, 40 by 10. Which statement is right?",
+     "hint": "10 ÷ 10 = 1, 20 ÷ 10 = 2, ...",
+     "check": "[x // 10 for x in [10, 20, 30, 40]] == [1, 2, 3, 4] and 2 - 1 == 1",
+     "opts": [
+      [
+       "1, 2, 3, 4: an AP with d = 10",
+       "ALG-AP-FIN-MULTD"
+      ],
+      [
+       "1, 2, 3, 4: an AP with d = 1",
+       null
+      ],
+      [
+       "1, 20, 30, 40: d changes",
+       "ALG-AP-FIN-ADDFIRST"
+      ],
+      [
+       "1, 2, 3, 4: not an AP, since dividing breaks the pattern",
+       "ALG-AP-FIN-NOTAP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Every term of an AP with first term a and common difference d is multiplied by the same number k. What is the common difference of the new list?",
+     "hint": "(a + d) × k - a × k = ?",
+     "check": "all(k*(a + d) - k*a == k*d for a in range(-4, 5) for d in range(-4, 5) for k in range(-4, 5))",
+     "opts": [
+      [
+       "kd",
+       null
+      ],
+      [
+       "d, the same as before",
+       "ALG-AP-FIN-MULTD"
+      ],
+      [
+       "d + k",
+       "ALG-AP-FIN-ADDD"
+      ],
+      [
+       "There is none; the new list is not an AP",
+       "ALG-AP-FIN-NOTAP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The same number k is added to every term of an AP with first term a and common difference d. What are the first term and the common difference of the new list?",
+     "hint": "(a + d + k) - (a + k) = ?",
+     "check": "all((a + d + k) - (a + k) == d for a in range(-4, 5) for d in range(-4, 5) for k in range(-4, 5))",
+     "opts": [
+      [
+       "First term a + k, common difference d",
+       null
+      ],
+      [
+       "First term a + k, common difference d + k",
+       "ALG-AP-FIN-ADDD"
+      ],
+      [
+       "First term a + k, and the list is no longer an AP",
+       "ALG-AP-FIN-NOTAP"
+      ],
+      [
+       "Only the first term changes, to a + k; the other terms stay",
+       "ALG-AP-FIN-ADDFIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Every prize in the list ₹200, ₹250, ₹300, ..., ₹750 (12 prizes) is raised by ₹100. Which statement about the new list is right?",
+     "hint": "Every prize, including the last one, goes up by ₹100.",
+     "check": "750 + 100 == 850 and 300 + 11*50 == 850 and 300 + 11*150 == 1950 and 300 + 11*100 == 1400",
+     "opts": [
+      [
+       "d = ₹50 and the last prize is ₹850",
+       null
+      ],
+      [
+       "d = ₹150 and the last prize is ₹1950",
+       "ALG-AP-FIN-ADDD"
+      ],
+      [
+       "d = ₹100 and the last prize is ₹1400",
+       "ALG-AP-FIN-ADDD"
+      ],
+      [
+       "It is no longer an AP",
+       "ALG-AP-FIN-NOTAP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Every term of the infinite AP 1, 2, 3, 4, ... is multiplied by 50, and then 150 is added to every term. What list do you get?",
+     "hint": "1 × 50 + 150 = 200, 2 × 50 + 150 = 250, ...",
+     "check": "[50*x + 150 for x in [1, 2, 3, 4]] == [200, 250, 300, 350] and [50*x for x in [1, 2, 3]] == [50, 100, 150]",
+     "opts": [
+      [
+       "200, 250, 300, ..., 750: a finite AP with d = 50",
+       "ALG-AP-FIN-LAST"
+      ],
+      [
+       "200, 250, 300, 350, ...: an infinite AP with d = 50",
+       null
+      ],
+      [
+       "200, 250, 300, ...: an AP with d = 200",
+       "ALG-AP-FIN-ADDD"
+      ],
+      [
+       "50, 100, 150, 200, ...: an AP with d = 50",
+       "ALG-AP-FIN-ADDFIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ramya says: 'Whatever we do to every term of an AP keeps it an AP, so squaring every term of 1, 2, 3, 4 also gives an AP.' Judge this.",
+     "hint": "Square the terms and find the differences.",
+     "check": "[x*x for x in [1, 2, 3, 4]] == [1, 4, 9, 16] and [4 - 1, 9 - 4, 16 - 9] == [3, 5, 7]",
+     "opts": [
+      [
+       "Right: the same thing is done to every term",
+       "ALG-AP-FIN-SQUARE"
+      ],
+      [
+       "Right: the new common difference is d² = 1",
+       "ALG-AP-FIN-SQUARE"
+      ],
+      [
+       "Wrong only for negative terms; for 1, 2, 3, 4 it gives an AP",
+       "ALG-AP-FIN-SQUARE"
+      ],
+      [
+       "Wrong: 1, 4, 9, 16 has differences 3, 5, 7, so it is not an AP",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For the Do This in section 6.2.2, Kumar writes '5, 10, 15, 20' as an infinite AP and '5, 10, 15, 20, ...' as a finite AP. Judge this.",
+     "hint": "Which list stops, and which goes on?",
+     "check": "[5*k for k in range(1, 5)] == [5, 10, 15, 20] and 10 - 5 == 5",
+     "opts": [
+      [
+       "Right: they are the same AP, so either name fits",
+       "ALG-AP-FIN-LAST"
+      ],
+      [
+       "Right: an AP is finite only when its terms are small",
+       "ALG-AP-FIN-LAST"
+      ],
+      [
+       "He has them the wrong way round: the list that stops at 20 is finite; the one ending in '...' is infinite",
+       null
+      ],
+      [
+       "Wrong: neither is an AP, since they are multiples of 5",
+       "ALG-AP-FIN-NOTAP"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.3a",
+   "name": "The nth term: aₙ = a + (n - 1)d (Usha's salary, Example 3, Exercise 6.2 items 1 and 2)",
+   "seq": 8,
+   "mistakes": [
+    {
+     "code": "ALG-AP-NTH-NMINUS",
+     "short": "STEP",
+     "text": "Uses a + nd instead of a + (n - 1)d, or forgets the + 1 when finding n"
+    },
+    {
+     "code": "ALG-AP-NTH-SIGND",
+     "short": "SE",
+     "text": "Loses the sign of a negative d, or of a negative first term"
+    },
+    {
+     "code": "ALG-AP-NTH-ORDEROP",
+     "short": "CE",
+     "text": "Adds before multiplying: works out (a + n - 1) × d"
+    },
+    {
+     "code": "ALG-AP-NTH-DREAD",
+     "short": "SE",
+     "text": "Reads d wrongly from the list (earlier term minus later term)"
+    },
+    {
+     "code": "ALG-AP-NTH-LASTL",
+     "short": "CON",
+     "text": "Mixes up aₙ, n and the numbers in a formula: gives n for the term, the term for n, or the number in front of a formula as a"
+    },
+    {
+     "code": "ALG-AP-NTH-MULTA",
+     "short": "CE",
+     "text": "Leaves a out, or multiplies a (or a term) by n"
+    },
+    {
+     "code": "ALG-AP-NTH-COMPARE",
+     "short": "CON",
+     "text": "When comparing two APs, uses only one AP's d, or thinks a list that starts lower can never catch up"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which is the nth term of an AP with first term a and common difference d?",
+     "hint": "The 2nd term has one d, the 3rd term two d's.",
+     "opts": [
+      [
+       "a + nd",
+       "ALG-AP-NTH-NMINUS"
+      ],
+      [
+       "(a + n - 1)d",
+       "ALG-AP-NTH-ORDEROP"
+      ],
+      [
+       "a + (n - 1)d",
+       null
+      ],
+      [
+       "na + d",
+       "ALG-AP-NTH-MULTA"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Usha's salary starts at ₹8000 a month and rises by ₹500 every year. What is her salary in the 15th year?",
+     "hint": "a₁₅ = 8000 + 14 × 500.",
+     "check": "8000 + 14*500 == 15000 and 8000 + 15*500 == 15500 and 15*8000 == 120000 and 14*500 == 7000",
+     "opts": [
+      [
+       "₹15500",
+       "ALG-AP-NTH-NMINUS"
+      ],
+      [
+       "₹15000",
+       null
+      ],
+      [
+       "₹120000",
+       "ALG-AP-NTH-MULTA"
+      ],
+      [
+       "₹7000",
+       "ALG-AP-NTH-MULTA"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 3: find the 10th term of the AP 5, 1, -3, -7, ...",
+     "hint": "a = 5, d = 1 - 5 = -4, so a₁₀ = 5 + 9 × (-4).",
+     "check": "5 + 9*(-4) == -31 and 5 + 10*(-4) == -35 and 5 + 9*4 == 41 and 9*(-4) == -36",
+     "opts": [
+      [
+       "-35",
+       "ALG-AP-NTH-NMINUS"
+      ],
+      [
+       "-31",
+       null
+      ],
+      [
+       "41",
+       "ALG-AP-NTH-DREAD"
+      ],
+      [
+       "-36",
+       "ALG-AP-NTH-MULTA"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.2 item 2 (i): find the 30th term of the AP 10, 7, 4, ...",
+     "hint": "d = -3, so a₃₀ = 10 + 29 × (-3).",
+     "check": "10 + 29*(-3) == -77 and 10 + 30*(-3) == -80 and 10 + 29*3 == 97 and (10 + 29)*(-3) == -117",
+     "opts": [
+      [
+       "-80",
+       "ALG-AP-NTH-NMINUS"
+      ],
+      [
+       "97",
+       "ALG-AP-NTH-SIGND"
+      ],
+      [
+       "-77",
+       null
+      ],
+      [
+       "-117",
+       "ALG-AP-NTH-ORDEROP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.2 item 1 (v): a = 3.5, d = 0, n = 105. Find aₙ.",
+     "hint": "aₙ = 3.5 + 104 × 0.",
+     "check": "3.5 + 104*0 == 3.5 and 105*3.5 == 367.5 and 104*0 == 0",
+     "opts": [
+      [
+       "105",
+       "ALG-AP-NTH-LASTL"
+      ],
+      [
+       "0",
+       "ALG-AP-NTH-MULTA"
+      ],
+      [
+       "3.5",
+       null
+      ],
+      [
+       "367.5",
+       "ALG-AP-NTH-MULTA"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 6.2 item 1 (ii): a = -18, n = 10, aₙ = 0. Find d.",
+     "hint": "0 = -18 + 9d.",
+     "check": "-18 + 9*2 == 0 and isclose(18/10, 1.8) and 0 - (-18) == 18",
+     "opts": [
+      [
+       "1.8",
+       "ALG-AP-NTH-NMINUS"
+      ],
+      [
+       "-2",
+       "ALG-AP-NTH-SIGND"
+      ],
+      [
+       "2",
+       null
+      ],
+      [
+       "18",
+       "ALG-AP-NTH-LASTL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 6.2 item 1 (iii): d = -3, n = 18, aₙ = -5. Find a.",
+     "hint": "-5 = a + 17 × (-3), so a = -5 + 51.",
+     "check": "46 + 17*(-3) == -5 and -5 + 18*3 == 49 and -5 - 51 == -56",
+     "opts": [
+      [
+       "46",
+       null
+      ],
+      [
+       "49",
+       "ALG-AP-NTH-NMINUS"
+      ],
+      [
+       "-56",
+       "ALG-AP-NTH-SIGND"
+      ],
+      [
+       "18",
+       "ALG-AP-NTH-LASTL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 6.2 item 1 (iv): a = -18.9, d = 2.5, aₙ = 3.6. Find n.",
+     "hint": "3.6 = -18.9 + (n - 1) × 2.5, so (n - 1) × 2.5 = 22.5.",
+     "check": "isclose(-18.9 + 9*2.5, 3.6) and isclose((3.6 + 18.9)/2.5, 9) and isclose((3.6 - 18.9)/2.5 + 1, -5.12)",
+     "opts": [
+      [
+       "9",
+       "ALG-AP-NTH-NMINUS"
+      ],
+      [
+       "10",
+       null
+      ],
+      [
+       "3.6",
+       "ALG-AP-NTH-LASTL"
+      ],
+      [
+       "-5.12, so there is no such term",
+       "ALG-AP-NTH-SIGND"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The nth term of an AP is aₙ = 7 - 3n. What are its first term a and common difference d?",
+     "hint": "Put n = 1 and n = 2: a₁ = 7 - 3, a₂ = 7 - 6.",
+     "check": "7 - 3*1 == 4 and (7 - 3*2) - (7 - 3*1) == -3",
+     "opts": [
+      [
+       "a = 7, d = -3",
+       "ALG-AP-NTH-LASTL"
+      ],
+      [
+       "a = 4, d = 3",
+       "ALG-AP-NTH-SIGND"
+      ],
+      [
+       "a = 7, d = 3",
+       "ALG-AP-NTH-SIGND"
+      ],
+      [
+       "a = 4, d = -3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In Example 3 the AP has a = 5 and a₁₀ = -31. Without listing the terms, find a₂₀.",
+     "hint": "First find d from a₁₀ = a + 9d. Then a₂₀ = a + 19d.",
+     "check": "(-31 - 5)/9 == -4 and 5 + 19*(-4) == -71 and -31 + 9*(-4) == -67 and 2*(-31) == -62 and 5 + 20*(-4) == -75",
+     "opts": [
+      [
+       "-71",
+       null
+      ],
+      [
+       "-67",
+       "ALG-AP-NTH-NMINUS"
+      ],
+      [
+       "-62",
+       "ALG-AP-NTH-MULTA"
+      ],
+      [
+       "-75",
+       "ALG-AP-NTH-NMINUS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "To find the 8th term of 21, 18, 15, ..., a student writes a₈ = 21 + 8 × (-3) = -3. Judge this.",
+     "hint": "How many d's does the 8th term have?",
+     "check": "21 + 7*(-3) == 0 and 21 + 8*(-3) == -3 and 21 + 7*3 == 42 and (21 + 7)*(-3) == -84",
+     "opts": [
+      [
+       "Right",
+       "ALG-AP-NTH-NMINUS"
+      ],
+      [
+       "Wrong: a₈ = 21 + 7 × 3 = 42",
+       "ALG-AP-NTH-SIGND"
+      ],
+      [
+       "Wrong: a₈ = (21 + 7) × (-3) = -84",
+       "ALG-AP-NTH-ORDEROP"
+      ],
+      [
+       "Wrong: a₈ = 21 + 7 × (-3) = 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Usha starts at ₹8000 with a rise of ₹500 a year. Rani starts at ₹6000 with a rise of ₹1000 a year. In which year are their salaries equal, and what is the salary then?",
+     "hint": "8000 + (n - 1) × 500 = 6000 + (n - 1) × 1000.",
+     "check": "8000 + 4*500 == 10000 and 6000 + 4*1000 == 10000 and (8000 - 6000)/(1000 - 500) == 4 and 8000 + 3*500 == 9500 and 6000 + 3*1000 == 9000",
+     "opts": [
+      [
+       "In year 5, at ₹10000",
+       null
+      ],
+      [
+       "In year 4, at ₹9500",
+       "ALG-AP-NTH-NMINUS"
+      ],
+      [
+       "In year 3, since 2000 ÷ 1000 = 2",
+       "ALG-AP-NTH-COMPARE"
+      ],
+      [
+       "Never: Rani starts lower, so she cannot catch up",
+       "ALG-AP-NTH-COMPARE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.3b",
+   "name": "Which term is a given number? Is a number a term at all? (Examples 4 and 6, Exercise 6.2 items 4, 6 and 13)",
+   "seq": 9,
+   "mistakes": [
+    {
+     "code": "ALG-AP-WHICH-PLUSONE",
+     "short": "STEP",
+     "text": "Stops at n - 1: forgets to add 1 after solving (n - 1)d = aₙ - a"
+    },
+    {
+     "code": "ALG-AP-WHICH-NOTINT",
+     "short": "CON",
+     "text": "Accepts or rounds a value of n that is not a positive whole number"
+    },
+    {
+     "code": "ALG-AP-WHICH-SIGNW",
+     "short": "SE",
+     "text": "Slips with the sign of d or of the given number while solving"
+    },
+    {
+     "code": "ALG-AP-WHICH-DIVA",
+     "short": "CE",
+     "text": "Divides the given number by d without first taking away a"
+    },
+    {
+     "code": "ALG-AP-WHICH-NEGN",
+     "short": "CON",
+     "text": "Thinks a negative number or 0 cannot be a term, or that a list that starts lower can never reach the other"
+    },
+    {
+     "code": "ALG-AP-WHICH-SOLVE",
+     "short": "CE",
+     "text": "Moves a term across the equals sign without changing its sign (adds a instead of taking it away)"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.2 item 4: which term of the AP 3, 8, 13, 18, ... is 78?",
+     "hint": "3 + (n - 1) × 5 = 78, so (n - 1) × 5 = 75.",
+     "check": "3 + 15*5 == 78 and isclose(78/5, 15.6) and isclose((78 + 3)/5 + 1, 17.2)",
+     "opts": [
+      [
+       "The 15th",
+       "ALG-AP-WHICH-PLUSONE"
+      ],
+      [
+       "The 16th",
+       null
+      ],
+      [
+       "The 15.6th, so it is not a term",
+       "ALG-AP-WHICH-DIVA"
+      ],
+      [
+       "The 17.2th, so it is not a term",
+       "ALG-AP-WHICH-SOLVE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 4: which term of the AP 21, 18, 15, ... is -81?",
+     "hint": "21 + (n - 1)(-3) = -81, so (n - 1)(-3) = -102.",
+     "check": "21 + 34*(-3) == -81 and (-81 - 21)/(-3) == 34 and (-81 + 21)/(-3) + 1 == 21",
+     "opts": [
+      [
+       "The 35th",
+       null
+      ],
+      [
+       "The 34th",
+       "ALG-AP-WHICH-PLUSONE"
+      ],
+      [
+       "None: -81 is negative, so it is not a term",
+       "ALG-AP-WHICH-NEGN"
+      ],
+      [
+       "The 21st",
+       "ALG-AP-WHICH-SIGNW"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 4 (continued): is 0 a term of the AP 21, 18, 15, ...?",
+     "hint": "21 + (n - 1)(-3) = 0 gives n - 1 = 7.",
+     "check": "21 + 7*(-3) == 0 and 21/3 == 7",
+     "opts": [
+      [
+       "Yes, the 7th term",
+       "ALG-AP-WHICH-PLUSONE"
+      ],
+      [
+       "Yes, the 8th term",
+       null
+      ],
+      [
+       "No: the terms of a falling AP of positive numbers never reach 0",
+       "ALG-AP-WHICH-NEGN"
+      ],
+      [
+       "No: 0 cannot be a term of an AP",
+       "ALG-AP-WHICH-NEGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Example 6 shows that a number is not a term of an AP. When is a number NOT a term of an AP?",
+     "hint": "In Example 6, n came out as 151/3.",
+     "opts": [
+      [
+       "When the number is negative",
+       "ALG-AP-WHICH-NEGN"
+      ],
+      [
+       "Never: n can always be rounded to the nearest whole number",
+       "ALG-AP-WHICH-NOTINT"
+      ],
+      [
+       "When solving a + (n - 1)d = the number gives an n that is not a positive whole number",
+       null
+      ],
+      [
+       "When the number is smaller than the first term",
+       "ALG-AP-WHICH-NEGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 6: is 301 a term of the AP 5, 11, 17, 23, ...?",
+     "hint": "5 + (n - 1) × 6 = 301, so (n - 1) × 6 = 296. Is 296 a multiple of 6?",
+     "check": "(301 - 5) % 6 != 0 and isclose((301 - 5)/6 + 1, 151/3) and 5 + 49*6 == 299 and 5 + 50*6 == 305",
+     "opts": [
+      [
+       "Yes, the 50th term, since n is about 50.3",
+       "ALG-AP-WHICH-NOTINT"
+      ],
+      [
+       "Yes, the 49th term",
+       "ALG-AP-WHICH-NOTINT"
+      ],
+      [
+       "No: n - 1 = 296/6 is not a whole number",
+       null
+      ],
+      [
+       "Yes: 301 ÷ 6 is about 50, so it is the 50th term",
+       "ALG-AP-WHICH-DIVA"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 6.2 item 6: is -150 a term of the AP 11, 8, 5, 2, ...?",
+     "hint": "11 + (n - 1)(-3) = -150, so (n - 1)(-3) = -161. Is 161 a multiple of 3?",
+     "check": "(-150 - 11) % 3 != 0 and isclose(1 + 161/3, 164/3) and 150/3 + 1 == 51",
+     "opts": [
+      [
+       "Yes, the 55th term (n is about 54.7)",
+       "ALG-AP-WHICH-NOTINT"
+      ],
+      [
+       "No: a negative number cannot be a term",
+       "ALG-AP-WHICH-NEGN"
+      ],
+      [
+       "Yes, the 51st term, since 150 ÷ 3 = 50",
+       "ALG-AP-WHICH-DIVA"
+      ],
+      [
+       "No: n - 1 = 161/3 is not a whole number",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which term of the AP 5, 11, 17, 23, ... is 185?",
+     "hint": "5 + (n - 1) × 6 = 185.",
+     "check": "5 + 30*6 == 185 and (185 - 5)/6 == 30 and (185 + 5) % 6 != 0",
+     "opts": [
+      [
+       "The 30th",
+       "ALG-AP-WHICH-PLUSONE"
+      ],
+      [
+       "None: 185 ÷ 6 is not a whole number",
+       "ALG-AP-WHICH-DIVA"
+      ],
+      [
+       "None: (185 + 5) ÷ 6 is not a whole number",
+       "ALG-AP-WHICH-SOLVE"
+      ],
+      [
+       "The 31st",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 6.2 item 13: for what value of n are the nth terms of 63, 65, 67, ... and 3, 10, 17, ... equal?",
+     "hint": "63 + (n - 1) × 2 = 3 + (n - 1) × 7, so 60 = 5(n - 1).",
+     "check": "63 + 12*2 == 87 and 3 + 12*7 == 87 and (63 - 3) % 9 != 0",
+     "opts": [
+      [
+       "n = 13",
+       null
+      ],
+      [
+       "n = 12",
+       "ALG-AP-WHICH-PLUSONE"
+      ],
+      [
+       "Never: 60 ÷ 9 is not a whole number",
+       "ALG-AP-WHICH-SIGNW"
+      ],
+      [
+       "Never: 3, 10, 17, ... starts lower",
+       "ALG-AP-WHICH-NEGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which term of the AP -7, -4, -1, 2, ... is 41?",
+     "hint": "d = 3. -7 + (n - 1) × 3 = 41, so (n - 1) × 3 = 48.",
+     "check": "-7 + 16*3 == 41 and (41 - 7) % 3 != 0 and isclose(41/3 + 1, 44/3)",
+     "opts": [
+      [
+       "The 16th",
+       "ALG-AP-WHICH-PLUSONE"
+      ],
+      [
+       "The 17th",
+       null
+      ],
+      [
+       "None: (41 - 7) ÷ 3 is not a whole number",
+       "ALG-AP-WHICH-SIGNW"
+      ],
+      [
+       "None: 41 ÷ 3 is not a whole number",
+       "ALG-AP-WHICH-DIVA"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Is 100 a term of the AP 4, 9, 14, ...? If not, which is the first term bigger than 100?",
+     "hint": "4 + (n - 1) × 5 = 100 gives n - 1 = 19.2. The next whole value of n - 1 is 20.",
+     "check": "isclose((100 - 4)/5, 19.2) and 4 + 20*5 == 104 and 4 + 19*5 == 99 and 5*21 == 105",
+     "opts": [
+      [
+       "Yes, the 20th term",
+       "ALG-AP-WHICH-NOTINT"
+      ],
+      [
+       "No; the 21st term, 104",
+       null
+      ],
+      [
+       "No; the 20th term, 99",
+       "ALG-AP-WHICH-PLUSONE"
+      ],
+      [
+       "No; the 21st term, 105",
+       "ALG-AP-WHICH-DIVA"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "To decide whether 0 is a term of 21, 18, 15, ..., Sneha writes: '21 + (n - 1)(-3) = 0, so n - 1 = 7, so 0 is the 7th term.' Judge this.",
+     "hint": "What is n when n - 1 = 7?",
+     "check": "21 + 7*(-3) == 0 and 7 + 1 == 8",
+     "opts": [
+      [
+       "Right",
+       "ALG-AP-WHICH-PLUSONE"
+      ],
+      [
+       "Wrong: n - 1 = -7, so 0 is not a term",
+       "ALG-AP-WHICH-SIGNW"
+      ],
+      [
+       "Wrong: a falling AP of positive numbers never reaches 0",
+       "ALG-AP-WHICH-NEGN"
+      ],
+      [
+       "Wrong at the end: n - 1 = 7 gives n = 8, so 0 is the 8th term",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi says 301 is the 50th term of 5, 11, 17, 23, ..., because 5 + 49 × 6 = 299 is close to 301. Judge this.",
+     "hint": "Work out the 50th and the 51st terms.",
+     "check": "5 + 49*6 == 299 and 5 + 50*6 == 305 and 5 + 48*6 == 293",
+     "opts": [
+      [
+       "Right: 299 is close enough",
+       "ALG-AP-WHICH-NOTINT"
+      ],
+      [
+       "Wrong: 301 is the 51st term",
+       "ALG-AP-WHICH-NOTINT"
+      ],
+      [
+       "Wrong: 301 is the 49th term",
+       "ALG-AP-WHICH-PLUSONE"
+      ],
+      [
+       "Wrong: the 50th term is 299 and the 51st is 305, so 301 is not a term",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.3c",
+   "name": "Finding the AP from two of its terms (Example 5, Exercise 6.2 items 3, 7, 8, 9, 10, 14 and 16)",
+   "seq": 10,
+   "mistakes": [
+    {
+     "code": "ALG-AP-TWO-STEPS",
+     "short": "STEP",
+     "text": "Counts the steps between two terms wrongly: from a₃ to a₇ takes 5 or 7 steps instead of 4"
+    },
+    {
+     "code": "ALG-AP-TWO-SUBTR",
+     "short": "SE",
+     "text": "Subtracts the two terms or the two equations the wrong way round, so d gets the wrong sign"
+    },
+    {
+     "code": "ALG-AP-TWO-BACK",
+     "short": "STEP",
+     "text": "Finds d but then gets a wrongly: goes back the wrong number of steps, adds instead of going back, or forgets the 2 in 2a"
+    },
+    {
+     "code": "ALG-AP-TWO-NOTD",
+     "short": "CON",
+     "text": "Takes the difference of the two terms as d, without dividing by the number of steps"
+    },
+    {
+     "code": "ALG-AP-TWO-HALF",
+     "short": "CE",
+     "text": "Slips with fractions or halves: drops the ½ of 4½, or halves only one of the numbers"
+    },
+    {
+     "code": "ALG-AP-TWO-WHICHN",
+     "short": "CON",
+     "text": "Answers with the wrong thing: gives d, a or n - 1 when something else is asked"
+    },
+    {
+     "code": "ALG-AP-TWO-GAPGROW",
+     "short": "CON",
+     "text": "Thinks the gap between two APs with the same d grows (or changes) as n grows"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.2 item 3 (i): in an AP, a₁ = 2 and a₃ = 26. Find a₂.",
+     "hint": "From a₁ to a₃ is two steps: 2d = 24.",
+     "check": "(26 - 2)/2 == 12 and 2 + 12 == 14 and 26/2 == 13",
+     "opts": [
+      [
+       "12",
+       "ALG-AP-TWO-WHICHN"
+      ],
+      [
+       "13",
+       "ALG-AP-TWO-HALF"
+      ],
+      [
+       "24",
+       "ALG-AP-TWO-NOTD"
+      ],
+      [
+       "14",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.2 item 3 (ii): in an AP, a₂ = 13 and a₄ = 3. Find a₁ and a₃.",
+     "hint": "2d = 3 - 13 = -10, so d = -5.",
+     "check": "(3 - 13)/2 == -5 and 13 + 5 == 18 and 13 - 5 == 8 and 13 - 5 == 8 and 13 + 10 == 23",
+     "opts": [
+      [
+       "a₁ = 8, a₃ = 18",
+       "ALG-AP-TWO-SUBTR"
+      ],
+      [
+       "a₁ = 23, a₃ = 3",
+       "ALG-AP-TWO-NOTD"
+      ],
+      [
+       "a₁ = 18, a₃ = 8",
+       null
+      ],
+      [
+       "a₁ = 13, a₃ = 8",
+       "ALG-AP-TWO-BACK"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.2 item 9: the 17th term of an AP is 7 more than its 10th term. Find the common difference.",
+     "hint": "a₁₇ - a₁₀ = 7d.",
+     "check": "7/7 == 1 and isclose(7/8, 0.875)",
+     "opts": [
+      [
+       "7",
+       "ALG-AP-TWO-NOTD"
+      ],
+      [
+       "7/8",
+       "ALG-AP-TWO-STEPS"
+      ],
+      [
+       "-1",
+       "ALG-AP-TWO-SUBTR"
+      ],
+      [
+       "1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 5: the 3rd term of an AP is 5 and the 7th term is 9. Find a and d.",
+     "hint": "a + 2d = 5 and a + 6d = 9. Subtract: 4d = 4.",
+     "check": "(9 - 5)/4 == 1 and 5 - 2*1 == 3 and 5 - 2*4 == -3 and 5 + 2*1 == 7 and 5 - 1 == 4",
+     "opts": [
+      [
+       "a = -3, d = 4",
+       "ALG-AP-TWO-NOTD"
+      ],
+      [
+       "a = 7, d = -1",
+       "ALG-AP-TWO-SUBTR"
+      ],
+      [
+       "a = 4, d = 1",
+       "ALG-AP-TWO-BACK"
+      ],
+      [
+       "a = 3, d = 1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.2 item 3 (iii): in an AP, a₁ = 5 and a₄ = 9½. Find a₂ and a₃.",
+     "hint": "From a₁ to a₄ is three steps: 3d = 4½.",
+     "check": "isclose((9.5 - 5)/3, 1.5) and isclose(5 + 1.5, 6.5) and isclose(6.5 + 1.5, 8) and isclose(4.5/4, 1.125) and isclose(5 + 4/3, 19/3)",
+     "opts": [
+      [
+       "6½ and 8",
+       null
+      ],
+      [
+       "6⅛ and 7¼",
+       "ALG-AP-TWO-STEPS"
+      ],
+      [
+       "9½ and 14",
+       "ALG-AP-TWO-NOTD"
+      ],
+      [
+       "6⅓ and 7⅔",
+       "ALG-AP-TWO-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 6.2 item 7: the 11th term of an AP is 38 and the 16th term is 73. Find the 31st term.",
+     "hint": "5d = 73 - 38. Then a = 38 - 10d.",
+     "check": "(73 - 38)/5 == 7 and 38 - 10*7 == -32 and -32 + 30*7 == 178 and -25 + 30*7 == 185 and 73 + 20*7 == 213 and 38 + 30*7 == 248",
+     "opts": [
+      [
+       "185",
+       "ALG-AP-TWO-BACK"
+      ],
+      [
+       "213",
+       "ALG-AP-TWO-STEPS"
+      ],
+      [
+       "178",
+       null
+      ],
+      [
+       "248",
+       "ALG-AP-TWO-BACK"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 6.2 item 8: the 3rd term of an AP is 4 and the 9th term is -8. Which term of the AP is 0?",
+     "hint": "6d = -12, so d = -2 and a = 4 + 4 = 8. Then 8 + (n - 1)(-2) = 0.",
+     "check": "(-8 - 4)/6 == -2 and 4 - 2*(-2) == 8 and 8 + 4*(-2) == 0 and 4 - 2*2 == 0",
+     "opts": [
+      [
+       "The 5th",
+       null
+      ],
+      [
+       "The 4th",
+       "ALG-AP-TWO-WHICHN"
+      ],
+      [
+       "The 8th",
+       "ALG-AP-TWO-WHICHN"
+      ],
+      [
+       "The 1st",
+       "ALG-AP-TWO-SUBTR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 6.2 item 14: the 3rd term of an AP is 16, and its 7th term is 12 more than its 5th term. Find the first four terms.",
+     "hint": "a₇ - a₅ = 2d = 12. Then a = 16 - 2d.",
+     "check": "12/2 == 6 and 16 - 2*6 == 4 and [4 + 6*k for k in range(4)] == [4, 10, 16, 22] and 16 - 2*12 == -8",
+     "opts": [
+      [
+       "-8, 4, 16, 28",
+       "ALG-AP-TWO-NOTD"
+      ],
+      [
+       "10, 16, 22, 28",
+       "ALG-AP-TWO-BACK"
+      ],
+      [
+       "4, 10, 16, 22",
+       null
+      ],
+      [
+       "16, 22, 28, 34",
+       "ALG-AP-TWO-BACK"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 6.2 item 10: two APs have the same common difference. The difference between their 100th terms is 100. What is the difference between their 1000th terms?",
+     "hint": "Write both 100th terms as a + 99d and b + 99d and subtract.",
+     "check": "all((a + 999*d) - (b + 999*d) == (a + 99*d) - (b + 99*d) for a in range(-3, 4) for b in range(-3, 4) for d in range(-3, 4))",
+     "opts": [
+      [
+       "1000",
+       "ALG-AP-TWO-GAPGROW"
+      ],
+      [
+       "900",
+       "ALG-AP-TWO-GAPGROW"
+      ],
+      [
+       "It cannot be found without both first terms",
+       "ALG-AP-TWO-GAPGROW"
+      ],
+      [
+       "100",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Exercise 6.2 item 16: the sum of the 4th and 8th terms of an AP is 24 and the sum of the 6th and 10th terms is 44. Find the first three terms.",
+     "hint": "(a + 3d) + (a + 7d) = 2a + 10d = 24 and 2a + 14d = 44. Subtract: 4d = 20.",
+     "check": "2*(-13) + 10*5 == 24 and 2*(-13) + 14*5 == 44 and 2*13 + 10*(-5) == -24 and 2*(-38) + 10*10 == 24 and -26 + 10*5 == 24",
+     "opts": [
+      [
+       "13, 8, 3",
+       "ALG-AP-TWO-SUBTR"
+      ],
+      [
+       "-38, -28, -18",
+       "ALG-AP-TWO-STEPS"
+      ],
+      [
+       "-26, -21, -16",
+       "ALG-AP-TWO-BACK"
+      ],
+      [
+       "-13, -8, -3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For Example 5 (a₃ = 5, a₇ = 9) Lata writes: '9 - 5 = 4, so d = 4, and a = 5 - 2 × 4 = -3.' Judge this.",
+     "hint": "How many steps are there from a₃ to a₇?",
+     "check": "(9 - 5)/4 == 1 and 5 - 2*1 == 3 and isclose((9 - 5)/5, 0.8) and 5 + 2*4 == 13",
+     "opts": [
+      [
+       "Right",
+       "ALG-AP-TWO-NOTD"
+      ],
+      [
+       "Wrong: there are 5 terms from a₃ to a₇, so d = 4/5",
+       "ALG-AP-TWO-STEPS"
+      ],
+      [
+       "Wrong: a = 5 + 2 × 4 = 13",
+       "ALG-AP-TWO-BACK"
+      ],
+      [
+       "Wrong: from a₃ to a₇ is 4 steps, so 4d = 4, d = 1 and a = 3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In an AP, a₅ = 3 and a₁₂ = -18. Find a₂₀.",
+     "hint": "7d = -18 - 3. Then go 8 more steps from a₁₂.",
+     "check": "(-18 - 3)/7 == -3 and -18 + 8*(-3) == -42 and -18 + 7*(-3) == -39 and -18 + 9*(-3) == -45 and -18 + 8*(-21) == -186",
+     "opts": [
+      [
+       "-42",
+       null
+      ],
+      [
+       "-39",
+       "ALG-AP-TWO-STEPS"
+      ],
+      [
+       "-45",
+       "ALG-AP-TWO-STEPS"
+      ],
+      [
+       "-186",
+       "ALG-AP-TWO-NOTD"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
