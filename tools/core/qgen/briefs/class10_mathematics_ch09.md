@@ -1,0 +1,105 @@
+# Class 10 Mathematics, Chapter 9: Tangents and Secants to a Circle
+
+Source: SCERT Telangana, *Mathematics, Class X*, first published 2014, 2024-25 impression, pp. 229-248.
+Official copy: https://scert.telangana.gov.in/pdf/publication/ebooks/10%20mathematics%20em%202024-25.pdf
+Read on 2026-12-10. No 2026-27 dated copy could be found online. The school (Stephen) confirmed on
+9 Dec 2026 that the syllabus is unchanged for 2026-27. That is his word, not a page-by-page comparison;
+a teacher should still check this topic list against the book used in class.
+
+Textbook sections (page numbers as far as the online copy shows them; they may be off by a page):
+9.1 Introduction (a line and a curve; the bicycle wheel on sand and the train wheels on the track; "tangent" from the
+Latin *tangere*, p. 229); 9.1.1 A line and a circle (Abhiram's three cases: no common point, two points (secant, the
+chord AB), one point (tangent); Do This, p. 230); 9.2 Tangents of a circle (the wire turned about P on a circular wire:
+the tangent is the secant whose two points have come together; one tangent at each point; point of contact; Do This on
+chords parallel to a secant and parallel tangents, pp. 230-231); Theorem 9.1 (the tangent is perpendicular to the radius
+through the point of contact; proof by the shortest distance; the normal; Try This, the converse; results (i) and (ii),
+pp. 231-232); 9.2.1 Construction of a tangent at a point (centre known; Try This with the centre not known,
+pp. 232-233); 9.2.2 Length of a tangent (radius 6 cm, 10 cm from the centre: 8 cm, p. 233); Exercise 9.1 (p. 234);
+9.3 Number of tangents from a point (inside, on, outside the circle; length of a tangent, pp. 234-235); Theorem 9.2
+(tangents from an external point are equal; RHS proof; Try This by Pythagoras, p. 235); 9.3.1 Construction of tangents
+from an external point (p. 236); four statements (the centre on the bisector of the angle between the tangents; the chord
+of the bigger of two concentric circles that touches the smaller is bisected; ∠QAP = 2∠OPQ; AB + CD = BC + DA,
+pp. 236-238); Example 1 (tangents inclined at 60° to a circle of radius 5 cm: OP = 10 cm, p. 239); Try This (radii at
+120°); Exercise 9.2 (pp. 239-241); 9.4 Segment of a circle formed by a secant (Shankar's washbasin picture; formula
+table, pp. 241-242); 9.4.1 Area of a segment (minor and major segment, sector (x/360)πr², segment = sector - triangle;
+Do This; Examples 1 to 3, pp. 242-246); Exercise 9.3 (pp. 246-247); Optional Exercise (pp. 247-248); What we have
+discussed (p. 248). Chapter 10 (Mensuration) starts on p. 249.
+
+Many items in this chapter come with a figure. A question is written only where the book's words, or our own words,
+can say everything the figure shows. The online copy prints no answers for Exercises 9.1, 9.2, 9.3, the Do This and
+Try This items or the Optional Exercise; only the worked examples have printed answers. The online copy also loses
+the angle sign and some equals signs in this chapter.
+
+## Topic list (15 topics, all unverified)
+
+| Block | Seq | Code | Topic | Status |
+|---|---|---|---|---|
+| A | 1 | 9.1.1a | A line and a circle: no common point, secant (two points, the chord between them), tangent (one point); the point of contact; no fourth case (pp. 229-230; Exercise 9.1 item 1 (i), (ii), (iv)) | 12 questions drafted |
+| A | 2 | 9.2a | The tangent as a secant whose two points come together; one tangent at each point and so infinitely many tangents; chords parallel to a secant; at most two parallel tangents (pp. 230-231; Exercise 9.1 item 1 (iii), (v), (vi) and item 5) | 12 questions drafted |
+| A | 3 | 9.2b | Theorem 9.1: the tangent is perpendicular to the radius at the point of contact; the proof by the shortest distance; the normal; the converse; results (i) and (ii) (pp. 231-232; Exercise 9.2 item 1 (i)) | 12 questions drafted |
+| A | 4 | 9.2.2a | Length of a tangent by Pythagoras: tangent, radius, distance from the centre (p. 233; Exercise 9.1 items 2 and 4; Exercise 9.2 item 1 (ii)) | 12 questions drafted |
+| B | 5 | 9.2.1a | Constructing the tangent at a point of the circle (centre known; the Try This with the centre not known) (pp. 232-233; Exercise 9.1 item 3) | to do |
+| B | 6 | 9.3a | Number of tangents from a point inside, on and outside the circle; the length of a tangent (pp. 234-235; Do This p. 230 item ii; Exercise 9.2 item 9) | to do |
+| B | 7 | 9.3b | Theorem 9.2: the two tangents from an external point are equal; the RHS proof and the Pythagoras proof; using it to find lengths (p. 235) | to do |
+| B | 8 | 9.3.1a | Constructing the pair of tangents from an external point: the steps, why ∠PAO = 90°, checking a measured length by calculation (p. 236; Exercise 9.2 items 5, 6 and 7) | to do |
+| C | 9 | 9.3c | Angles: the centre lies on the bisector of the angle between the tangents; ∠QAP = 2∠OPQ; the angle between the tangents and the angle at the centre add to 180° (pp. 236-239; Example 1; Exercise 9.2 item 1 (iii), (iv); Optional Exercise item 1) | to do |
+| C | 10 | 9.3d | Concentric circles: the chord of the bigger circle touching the smaller is bisected at the point of contact (p. 237; Exercise 9.2 items 2 and 6; Optional Exercise item 2, in words) | to do |
+| C | 11 | 9.3e | A quadrilateral or triangle around a circle: AB + CD = BC + DA; a parallelogram around a circle is a rhombus; tangent lengths in a triangle; parallel tangents and ∠AOB = 90° (p. 238; Exercise 9.2 items 1 (v), 3 and 4; Optional Exercise item 3) | to do |
+| D | 12 | 9.4a | Secant, chord and segment: minor segment, major segment, semicircle; splitting a picture into known shapes; the area formulas (pp. 241-242) | to do |
+| D | 13 | 9.4.1a | Area of a sector, (x/360)πr² (p. 243; Do This items 1 and 2) | to do |
+| D | 14 | 9.4.1b | Area of a segment = area of the sector - area of the triangle; the major segment (pp. 243-244; Example 1; Exercise 9.3 items 1 and 2) | to do |
+| D | 15 | 9.4.1c | Areas of combined figures: semicircle and triangle, the hexagon in the table top, the wipers, figures described in words (pp. 244-247; Examples 2 and 3; Exercise 9.3 items 3 to 8 and Optional Exercise items 6 and 7 where the words can say what the figure shows) | to do |
+
+## Block A briefs
+
+Textbook facts used (pp. 229-234): a line and a circle in a plane can have no common point, two common points or one
+common point, and there is no other case (Abhiram, p. 229-230); the line through two points A and B of the circle is a
+secant and AB is a chord; the line with one common point is a tangent and the common point is the point of contact; the
+bicycle wheel on the sand and the train wheels on the track show a circle and a tangent line; the wire AB turned about
+a point P of a circular wire cuts the circle again at Q1, Q2, Q3 ... except in one position A'B', where it meets the
+circle only at P: this is the tangent at P, and turning it either way makes it a secant again, so the tangent is a secant
+whose two points have come together; there is only one tangent at a point of the circle; Do This (p. 231): chords
+parallel to a secant get longer as they come towards the centre, the longest is the diameter, and a circle has two
+tangents parallel to a given line; Theorem 9.1 with its proof (Q on the tangent other than P lies outside the circle, so
+OQ > OP, so OP is the shortest distance from O to the line, and the shortest segment from a point to a line is the
+perpendicular); the line through the centre and the point of contact is the normal; Try This: the converse (a line
+through the end of a radius and perpendicular to it is a tangent); results (i) only one tangent at a point and (ii) the
+perpendicular to a tangent at its point of contact passes through the centre; 9.2.2: radius 6 cm, point 10 cm from the
+centre, 10² = 6² + PA², PA = 8 cm (printed answer); Exercise 9.1 item 1 (fill in the blanks), items 2 (radius 5 cm,
+OQ = 13 cm), 4 (radius 9 cm, 15 cm), 5 (the tangents at the ends of a diameter are parallel); Exercise 9.2 item 1 (i)
+(the angle between a tangent and the radius: 60°, 30°, 45°, 90°) and (ii) (tangent 24 cm, 25 cm from the centre:
+7 cm, 12 cm, 15 cm, 24.5 cm).
+
+Core ideas and must-knows:
+- 9.1.1a: three cases only; the secant is the whole line, the chord is the segment of it inside the circle; the tangent
+  has exactly one point in common with the circle, the point of contact.
+- 9.2a: the tangent is the limiting position of a secant through P; one tangent at every point, so a circle has
+  infinitely many tangents; at most two tangents are parallel to a given line, so only one more is parallel to a given
+  tangent, at the other end of the diameter; parallel chords are longest at the centre (the diameter).
+- 9.2b: tangent ⊥ radius at the point of contact (90°); the proof rests on "the perpendicular is the shortest segment";
+  the normal is the line through the centre and the point of contact; the converse; use the right angle in angle sums.
+- 9.2.2a: the right angle is at the point of contact, so the line from the external point to the centre is the
+  hypotenuse: (tangent)² = (distance)² - (radius)².
+
+Named mistakes: in the batch file `batches/class10_mathematics_ch09_blockA.json` (6 for 9.1.1a, 6 for 9.2a, 5 for 9.2b,
+5 for 9.2.2a), each with its detailed code and the Mathematics short code.
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 9.1, Exercise 9.2 or the Do This items. The answers used are worked
+   out here: Exercise 9.1 item 1: (i) one, (ii) secant, (iii) one, (iv) the point of contact, (v) infinitely many,
+   (vi) two; item 2: 12 cm; item 4: 12 cm; item 5: parallel. Exercise 9.2 item 1 (i): 90°; (ii): 7 cm. The worked
+   example of 9.2.2 (8 cm) is used as printed.
+2. Exercise 9.2 item 1 (ii) prints the options 7 cm, 12 cm, 15 cm and 24.5 cm. Only 7 cm is used; the other options in
+   9.2.2a question 4 are our own, so that each wrong option is the answer one named mistake gives.
+3. The book does not state the rule "a line is a secant, a tangent or misses the circle when its distance from the
+   centre is less than, equal to or more than the radius". It follows from the proof of Theorem 9.1 and from Class 9
+   (the perpendicular from the centre bisects a chord). 9.1.1a questions 9, 10, 11 and 12 and 9.2a question 12 use it;
+   hold them back if the class has not been taught this.
+4. Every name in the questions (Lata, Ravi, Sita, Hari, Teja, Kiran, Rafi) is ours. Abhiram is the book's.
+5. The angle sign ∠ and ⊥ are typed as special characters. Check that they show on the phones the school uses.
+6. Our own numbers, all recomputed by the checker: radius 4 with lines at 2, 4 and 6 cm; radius 6 with a chord of
+   12 cm; radius 4 with a line at 4 cm; radius 7 with a line at 10 cm; radius 3 and parallel tangents 6 cm apart;
+   tangents 10 cm apart; radius 5 with chords 2, 5 and 8 cm from a tangent; ∠OTP = 35°; the tangent-chord angle 50°
+   and 60°; 5, 12, 13 and 6, 8, 11 for the converse; diameter 10 at 13 cm; radius 8 with tangent 15; 26 and 24; tangent
+   equal to the radius 5; the tangent 7 cm longer than the radius with OP = 13; radii 7 and 15 at 25 cm; radius 20 at
+   29 cm.
