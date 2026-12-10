@@ -9,7 +9,7 @@ const ui=src.slice(src.indexOf('const font '), src.indexOf('// ─── Login')
 const err=src.slice(src.indexOf('function dbErrText'), src.indexOf('const REQ_STATUS'));
 const types=src.slice(src.indexOf('const EXAM_TYPES'), src.indexOf('];', src.indexOf('const EXAM_TYPES'))+2);
 const exams=src.slice(src.indexOf('// ─── Exams — Stage 9'), src.indexOf('function AdminPanel({ students'));
-const code=babel.transformSync('const HOUSES={};\n'+ui+err+types+exams+'\nmodule.exports={ExamsTab,ExamSheets,examPaginate,examQrText,examQrPath,EXAM_SHEET,EXAM_PRINT_CSS};',{presets:[['@babel/preset-react',{runtime:'classic'}]]}).code;
+const code=babel.transformSync('const HOUSES={};\n'+ui+err+types+exams+'\nmodule.exports={ExamsTab,ExamSheets,examPaginate,examQrText,examQrPath,EXAM_SHEET,EXAM_PRINT_CSS,examTotal,examChoiceProblem};',{presets:[['@babel/preset-react',{runtime:'classic'}]]}).code;
 function load(db){ const mod={exports:{}};
   new Function('React','ReactDOM','useState','useRef','useEffect','db','module','window','document','setTimeout','clearTimeout',code)
     (React,ReactDOM,React.useState,React.useRef,React.useEffect,db,mod,dom.window,dom.window.document,setTimeout,clearTimeout); return mod.exports; }
@@ -64,7 +64,7 @@ const sheetData=(qs)=>({paper:{id:'p1',paper_no:7,class:'9',section:'A',subject_
   assert.ok(v.el.textContent.includes('2 question(s) · 15 marks · 1 front page(s) per student'));
   await click(v.el,'Save draft');
   assert.deepEqual(saved,{p_paper_id:null,p_class:'9',p_section:'A',p_subject_id:'sub1',p_exam_type:'Class Test',p_exam_date:'2026-12-11',p_title:'Class Test 3',
-    p_questions:[{label:'1',max_marks:5,sub_concept_id:'t1'},{label:'2(a)',max_marks:10,sub_concept_id:'t2'}]});
+    p_questions:[{label:'1',max_marks:5,sub_concept_id:'t1',choice_group:null,choice_pick:null},{label:'2(a)',max_marks:10,sub_concept_id:'t2',choice_group:null,choice_pick:null}]});
   assert.equal(v.toasts[0],'Draft saved');
   await click(v.el,'Lock paper');
   assert.ok(v.el.textContent.includes('cannot be changed') && !locked,'first tap only warns');
@@ -119,6 +119,31 @@ const sheetData=(qs)=>({paper:{id:'p1',paper_no:7,class:'9',section:'A',subject_
     assert.equal(k,n); assert.equal(totals,1); if(n===20) assert.equal(pg.length,1,'20 questions fit on one page'); if(n===60) assert.equal(pg.length,3); }
   assert.equal(M.examPaginate([]).length,1);
   console.log('4 ok  papers of 1 to 60 questions paginate cleanly (lowest row ends at '+worst.toFixed(1)+' mm of '+S.bottom+')');
+
+  // 4b. Approval: a main exam waits for the principal; the teacher cannot print or enter marks until then.
+  {
+    const wp={id:'p9',paper_no:9,class:'9',section:'A',subject_id:'sub1',subject_name:'Social Studies',exam_type:'Half Yearly',exam_date:'2026-12-20',title:'Half Yearly SS',status:'locked',question_count:2,total_marks:15,can_edit:true};
+    const extra=[{id:'p9',approval_status:'waiting',approval_note:null,choices:[]}];
+    let d2=makeDb({ exam_my_papers:()=>[wp], sakha_my_subjects:()=>[{subject_id:'sub1',subject_name:'Social Studies'}], exam_paper_extras:()=>extra });
+    let w=await mount(d2,{assignment:{class:'9',section:'A'},role:'Teacher'});
+    const names=()=>[...w.el.querySelectorAll('button')].map(b=>b.textContent);
+    assert.ok(w.el.textContent.includes('Waiting for approval') && !names().includes('Front pages') && !names().includes('Enter marks'),'teacher waits for approval');
+    const decided=[];
+    d2=makeDb({ exam_all_papers:()=>[Object.assign({},wp,{can_edit:false})], exam_paper_extras:()=>extra, exam_paper_decide:(a)=>{ decided.push(a); return null; } });
+    w=await mount(d2,{assignment:null,role:'Principal'});
+    assert.ok(names().includes('Approve') && names().includes('Send back') && names().includes('See the paper') && !names().includes('Marks'));
+    await click(w.el,'Send back'); await click(w.el,'Send back now');
+    assert.ok(w.el.textContent.includes('Write what the teacher should change') && decided.length===0,'sending back needs a reason');
+    await type(byLabel(w.el,'What should the teacher change','input')[0],'Add a map question');
+    await click(w.el,'Send back now');
+    assert.deepEqual(decided[0],{p_paper_id:'p9',p_approve:false,p_note:'Add a map question'});
+    await click(w.el,'Approve');
+    assert.deepEqual(decided[1],{p_paper_id:'p9',p_approve:true,p_note:null});
+    assert.equal(M.examTotal([{max_marks:5},{max_marks:4,choice_group:1,choice_pick:1},{max_marks:4,choice_group:1,choice_pick:1}]),9);
+    assert.ok(M.examChoiceProblem([{max_marks:4,choice_group:1,choice_pick:2},{max_marks:4,choice_group:1,choice_pick:2}]).includes('Choice group A'));
+    assert.equal(M.examChoiceProblem([{max_marks:4,choice_group:1,choice_pick:1},{max_marks:4,choice_group:1,choice_pick:1},{max_marks:2}]),'');
+    console.log('4b ok approval: teacher waits, principal approves or sends back with a reason; choice group maths');
+  }
 
   // 5. Write a real print file for a 25-student class to check on paper size.
   const {renderToStaticMarkup}=require('react-dom/server');

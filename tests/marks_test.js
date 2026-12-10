@@ -41,29 +41,36 @@ const qs=[{q_no:1,label:'1',max_marks:5,sub_concept_id:'t1',topic:'Time zones',c
   await click(v.el,'Enter');
   assert.ok(v.el.textContent.includes('1 · Asha K') && v.el.textContent.includes('Q 2(a)'));
   let ins=[...v.el.querySelectorAll('input[type=number]')]; assert.equal(ins.length,2);
-  await click(v.el,'Save and go'); assert.ok(v.el.textContent.includes('Enter the marks for at least one question'));
+  await click(v.el,'Save and go'); assert.ok(v.el.textContent.includes('Q 1 is not marked yet') && saves.length===0,'an empty sheet is not saved');
   await type(ins[0],'7'); await click(v.el,'Save and go'); assert.ok(v.el.textContent.includes('Q 1: marks must be between 0 and 5') && saves.length===0,'over the maximum is stopped');
   await type(ins[0],'2'); await type(ins[1],'9.5');
+  assert.ok(v.el.textContent.includes('Marks lost: tap the mistake circle'));
+  await click(v.el,'Save and go'); assert.ok(v.el.textContent.includes('Q 1 lost marks') && saves.length===0,'marks lost with no circle is not saved');
   const fact=[...v.el.querySelectorAll('button')].filter(b=>b.textContent==='FACT')[0];
   await act(async()=>{ fact.dispatchEvent(new dom.window.MouseEvent('click',{bubbles:true})); });
   assert.ok(v.el.textContent.includes('Meaning FACT') && v.el.textContent.includes('Total 11.5 / 15 · 2 of 2'));
+  await click(v.el,'Save and go'); assert.ok(v.el.textContent.includes('Q 2(a) lost marks') && saves.length===0,'every question that lost marks needs a circle');
+  await type(ins[1],'10');
   await click(v.el,'Save and go');
-  assert.deepEqual(saves[0],{p_paper_id:'p1',p_student_id:'s1',p_absent:false,p_rows:[{q_no:1,score:2,error_code:'FACT'},{q_no:2,score:9.5,error_code:null}]});
-  assert.equal(v.toasts[0],'Asha K: 11.5 / 15 saved'); assert.ok(v.el.textContent.includes('2 · Bala K'),'moves to the next student');
+  assert.deepEqual(saves[0],{p_paper_id:'p1',p_student_id:'s1',p_absent:false,p_rows:[{q_no:1,score:2,error_code:'FACT'},{q_no:2,score:10,error_code:null}]});
+  assert.equal(v.toasts[0],'Asha K: 12 / 15 saved'); assert.ok(v.el.textContent.includes('2 · Bala K'),'moves to the next student');
   await click(v.el,'Full'); ins=[...v.el.querySelectorAll('input[type=number]')]; assert.equal(ins[0].value,'5');
-  await click(v.el,'Save and go'); assert.deepEqual(saves[1].p_rows,[{q_no:1,score:5,error_code:null}]); assert.ok(v.toasts[1].includes('some questions still empty'));
+  await click(v.el,'Save and go'); assert.ok(v.el.textContent.includes('Q 2(a) is not marked yet') && saves.length===1,'a half-marked sheet is not saved');
+  const full2=[...v.el.querySelectorAll('button')].filter(b=>b.textContent==='Full')[1];
+  await act(async()=>{ full2.dispatchEvent(new dom.window.MouseEvent('click',{bubbles:true})); });
+  await click(v.el,'Save and go'); assert.deepEqual(saves[1].p_rows,[{q_no:1,score:5,error_code:null},{q_no:2,score:10,error_code:null}]); assert.equal(v.toasts[1],'Bala K: 15 / 15 saved');
   assert.ok(v.el.textContent.includes('3 · Chitra K'));
   await click(v.el,'Absent for this exam'); assert.deepEqual(saves[2],{p_paper_id:'p1',p_student_id:'s3',p_absent:true,p_rows:null}); assert.equal(v.toasts[2],'Chitra K marked absent');
   await click(v.el,'Back');
   let t=v.el.textContent;
-  for (const x of ['1 of 5 student(s) entered · 1 absent','11.5 / 15','1 of 2 questions entered','Absent','Question by question','Q 1 · average 3.5 / 5 (70%)','common mistake FACT (1)','Time zones']) assert.ok(t.includes(x),'missing '+x+'\n'+t);
+  for (const x of ['2 of 5 student(s) entered · 1 absent','12 / 15','15 / 15','Absent','Question by question','Q 1 · average 3.5 / 5 (70%)','common mistake FACT (1)','Time zones']) assert.ok(t.includes(x),'missing '+x+'\n'+t);
   assert.ok(!t.includes('Topics to revise'),'needs 5 results before calling a topic weak');
   // change an entered student: fields prefilled
-  await click(v.el,'Change'); ins=[...v.el.querySelectorAll('input[type=number]')]; assert.equal(ins[0].value,'2'); assert.equal(ins[1].value,'9.5');
+  await click(v.el,'Change'); ins=[...v.el.querySelectorAll('input[type=number]')]; assert.equal(ins[0].value,'2'); assert.equal(ins[1].value,'10');
   await click(v.el,'Back'); await click(v.el,'Back');
   await click(v.el,'Copy to another section'); await click(v.el,'Copy to 9B');
   assert.deepEqual(copies[0],{p_paper_id:'p1',p_section:'B'}); assert.ok(v.toasts[3].includes('Copied to 9B as a draft'));
-  console.log('1 ok  teacher enters marks and mistake codes, absent, partial, summary, copy to 9B');
+  console.log('1 ok  every question marked before a sheet is saved, mistake circle when marks are lost, absent, summary, copy to 9B');
 
   // 2. Summary maths with a full class, and a principal who can only read.
   const M=load(makeDb({}));
@@ -77,5 +84,30 @@ const qs=[{q_no:1,label:'1',max_marks:5,sub_concept_id:'t1',topic:'Time zones',c
   assert.ok(t.includes('5 of 5 student(s) entered') && t.includes('Topics to revise') && t.includes('36% · Ch 1 · Our Earth → Time zones'));
   assert.ok(![...v.el.querySelectorAll('button')].some(b=>b.textContent==='Enter'||b.textContent==='Change'),'principal cannot enter marks');
   console.log('2 ok  class summary finds the weak topic; principal reads only');
+
+  // 3. Choice group: answer any 1 of Q2 and Q3. The one left out is "not chosen", not a mistake.
+  const cqs=[{q_no:1,label:'1',max_marks:5,sub_concept_id:'t1',topic:'Time zones'},{q_no:2,label:'2',max_marks:4,sub_concept_id:'t2',topic:'Grid'},{q_no:3,label:'3',max_marks:4,sub_concept_id:'t2',topic:'Grid'}];
+  let csaves=[], cskips=[], cres=[];
+  db=makeDb({ exam_my_papers:()=>[paper], sakha_my_subjects:()=>[{subject_id:'sub1',subject_name:'Social Studies'}],
+    exam_results_sheet:()=>({paper:{id:'p1',class:'9',section:'A',subject_name:'Social Studies',exam_type:'Class Test',exam_date:'2026-12-11',title:'Class Test 3'},questions:cqs,codes,students:studs.slice(0,2),
+      results:cres.slice(),skips:cskips.slice(),absent:[],can_edit:true,choices:[{q_no:2,choice_group:1,choice_pick:1},{q_no:3,choice_group:1,choice_pick:1}]}),
+    exam_results_save:(a)=>{ csaves.push(a); a.p_rows.forEach(r=>{ if(r.skipped) cskips.push({student_id:a.p_student_id,q_no:r.q_no}); else cres.push({student_id:a.p_student_id,q_no:r.q_no,score:r.score,error_code:r.error_code}); }); return {absent:false,complete:true,total:9,max:9}; } });
+  v=await mount(db,{assignment:{class:'9',section:'A'},role:'Teacher'});
+  await click(v.el,'Enter marks'); await click(v.el,'Enter'); t=v.el.textContent;
+  assert.ok(t.includes('Choice A · any 1') && t.includes('Total 0 / 9'),'paper total counts only the questions a student answers');
+  const fulls=()=>[...v.el.querySelectorAll('button')].filter(b=>b.textContent==='Full');
+  const tap=async(b)=>{ await act(async()=>{ b.dispatchEvent(new dom.window.MouseEvent('click',{bubbles:true})); }); };
+  await tap(fulls()[0]); await tap(fulls()[1]);
+  await click(v.el,'Save and go'); assert.ok(v.el.textContent.includes('Q 3 is not marked yet. Every question needs marks, or Not chosen.') && csaves.length===0);
+  await tap(fulls()[2]);
+  await click(v.el,'Save and go'); assert.ok(v.el.textContent.includes('Choice group A: students answer any 1 of 2, so mark 1 question(s) as Not chosen.') && csaves.length===0);
+  await tap([...v.el.querySelectorAll('button')].filter(b=>b.textContent==='Not chosen')[1]);
+  assert.ok(v.el.textContent.includes('Q 3 · the student did not choose this question') && v.el.textContent.includes('Total 9 / 9 · 3 of 3'));
+  await click(v.el,'Save and go');
+  assert.deepEqual(csaves[0].p_rows,[{q_no:1,score:5,error_code:null},{q_no:2,score:4,error_code:null},{q_no:3,skipped:true}]);
+  await click(v.el,'Back'); t=v.el.textContent;
+  assert.ok(t.includes('1 of 2 student(s) entered') && t.includes('9 / 9'),'a sheet with a question not chosen is complete');
+  await click(v.el,'Change'); assert.ok(v.el.textContent.includes('Not chosen ✓'),'the choice comes back when the sheet is opened again');
+  console.log('3 ok  choice group: the question left out is recorded as not chosen');
   process.exit(0);
 })().catch(e=>{ console.error('FAILED',e); process.exit(1); });

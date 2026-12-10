@@ -60,6 +60,7 @@ const db = window.supabase.createClient(
   { db: { schema: AGENTEDGE_CONFIG.supabase.schema } }
 );
 
+
     const { useState, useRef, useEffect } = React;
 
 // ─── Data ──────────────────────────────────────────────────────────────────
@@ -93,6 +94,25 @@ const INITIAL_EVENTS = [
 ];
 
 const font      = "'Nunito', sans-serif";
+// ─── Activity log: which screens are opened and which AI helpers are used. Names only, never content. ───
+const ACT_QUEUE = [];
+let ACT_TIMER = null;
+function actFlush() {
+  ACT_TIMER = null;
+  if (ACT_QUEUE.length === 0) return;
+  const batch = ACT_QUEUE.splice(0, 40);
+  try {
+    const pr = db.rpc("activity_log_add", { p_events:batch });
+    if (pr && pr.then) pr.then(r=>{ if (r && r.error) console.error("[activity log]", r.error); }, e=>console.error("[activity log]", e));
+  } catch(e) { console.error("[activity log]", e); }
+}
+function logEvent(kind, name, klass, section) {
+  try {
+    ACT_QUEUE.push({ kind, name:String(name).slice(0, 60), class:klass ? String(klass) : null, section:section ? String(section) : null });
+    if (!ACT_TIMER) ACT_TIMER = setTimeout(actFlush, 4000);
+  } catch(e) { console.error("[activity log]", e); }
+}
+try { document.addEventListener("visibilitychange", ()=>{ if (document.hidden) actFlush(); }); } catch(e) { console.error("[activity log]", e); }
 
 // ─── Shared UI ──────────────────────────────────────────────────────────────
 
@@ -3418,6 +3438,7 @@ function sakhaChapterOptions(review) {
 }
 async function sakhaSendForProcessing(sessionId) {
   try {
+    logEvent("ai", "sakha-process");
     const res = await db.functions.invoke("sakha-process", { body:{ session_id:sessionId } });
     if (!res.error) return "";
     let msg = res.error.message || "Could not start processing.";
@@ -3590,6 +3611,7 @@ function SakhaTab({ assignment, role, showToast }) {
     setBriefs(b=>({ ...b, [id]:"loading" }));
     let out = { note:"Could not load talking points. Try again." };
     try {
+      logEvent("ai", "sakha-brief");
       const res = await db.functions.invoke("sakha-brief", { body:{ sub_concept_ids:[id] } });
       if (res.error) {
         console.error("[sakha brief]", res.error);
@@ -4237,8 +4259,40 @@ function examFmtDate(d) {
   const m = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][Number(p[1])-1] || "";
   return Number(p[2]) + " " + m + " " + p[0];
 }
+// Max marks of a paper. In a choice group ("answer any 2 of 3") only the questions a student answers count.
 function examTotal(questions) {
-  return (questions || []).reduce((a,q)=>a + (Number(q.max_marks) || 0), 0);
+  const groups = {}; let sum = 0;
+  (questions || []).forEach(q=>{
+    const m = Number(q.max_marks) || 0;
+    if (!q.choice_group) { sum += m; return; }
+    const g = groups[q.choice_group] || (groups[q.choice_group] = { n:0, m, pick:Number(q.choice_pick) || 0 });
+    g.n++;
+  });
+  Object.keys(groups).forEach(k=>{ const g = groups[k]; sum += g.m * (g.pick >= 1 && g.pick < g.n ? g.pick : g.n); });
+  return sum;
+}
+const EXAM_GROUP_LETTERS = "ABCDEFGHI";
+function examGroupLetter(g) { return EXAM_GROUP_LETTERS.charAt(Number(g) - 1) || "?"; }
+// "" when every choice group is sound, else a sentence for the teacher.
+function examChoiceProblem(questions) {
+  const groups = {};
+  (questions || []).forEach(q=>{
+    if (!q.choice_group) return;
+    const g = groups[q.choice_group] || (groups[q.choice_group] = { n:0, marks:{}, pick:Number(q.choice_pick) || 0 });
+    g.n++; g.marks[Number(q.max_marks)] = 1;
+  });
+  const bad = Object.keys(groups).find(k=>{ const g = groups[k]; return g.n < 2 || Object.keys(g.marks).length !== 1 || !(g.pick >= 1) || g.pick >= g.n; });
+  return bad ? "Choice group " + examGroupLetter(bad) + ": it needs at least two questions with the same marks, and the number students answer must be fewer than the questions in it." : "";
+}
+// Adds choice_group / choice_pick to the questions of a paper.
+function examWithChoices(data, choices) {
+  const ch = {}; (choices || []).forEach(c=>{ ch[c.q_no] = c; });
+  return { ...data, questions:((data && data.questions) || []).map(q=>ch[q.q_no] ? { ...q, choice_group:ch[q.q_no].choice_group, choice_pick:ch[q.q_no].choice_pick } : q) };
+}
+function examSkipMap(data) {
+  const map = {};
+  ((data && data.skips) || []).forEach(r=>{ if (!map[r.student_id]) map[r.student_id] = {}; map[r.student_id][r.q_no] = true; });
+  return map;
 }
 function examChapterOptions(topics) {
   const many = (topics || []).some(t=>t.subject !== topics[0].subject);
@@ -4262,7 +4316,7 @@ function examResultMap(data) {
 }
 function examStudentState(data, map, studentId) {
   if (((data && data.absent) || []).indexOf(studentId) >= 0) return { state:"absent", total:0, done:0 };
-  const mine = map[studentId] || {}, done = Object.keys(mine).length;
+  const mine = map[studentId] || {}, done = Object.keys(mine).length + Object.keys(examSkipMap(data)[studentId] || {}).length;
   const total = Object.keys(mine).reduce((a, k)=>a + mine[k].score, 0);
   return { state:done === 0 ? "none" : done >= data.questions.length ? "done" : "part", total, done };
 }
@@ -4405,6 +4459,17 @@ function ExamsTab({ assignment, role, showToast }) {
   const [host, setHost]         = useState(null);
   const [marks, setMarks]       = useState(null);    // { data, student, rows }
   const [copyAsk, setCopyAsk]   = useState(null);    // { id, sections }
+  const [extras, setExtras]     = useState({});      // paper id -> { approval_status, approval_note, choices }
+  const [sendBack, setSendBack] = useState(null);    // { id, note } while the principal writes why
+  const [classTestApproval, setClassTestApproval] = useState(false);
+  useEffect(()=>{
+    let alive = true;
+    try {
+      const pr = db.rpc("school_settings_get");
+      if (pr && pr.then) pr.then(r=>{ if (alive && r && r.data) setClassTestApproval(r.data.approval_class_tests === true); }, e=>console.error("[settings]", e));
+    } catch(e) { console.error("[settings]", e); }
+    return ()=>{ alive = false; };
+  }, []);
 
   useEffect(()=>{
     let alive = true;
@@ -4415,13 +4480,15 @@ function ExamsTab({ assignment, role, showToast }) {
         const calls = isPrincipal
           ? [db.rpc("exam_all_papers")]
           : [db.rpc("exam_my_papers", { p_class:klass, p_section:section }), db.rpc("sakha_my_subjects", { p_class:klass, p_section:section })];
-        const out = await Promise.all(calls);
+        const out = await Promise.all(calls.concat([db.rpc("exam_paper_extras")]));
         if (!alive) return;
         const bad = out.find(o=>o.error);
         if (bad) { console.error("[exams load]", bad.error); setLoadErr(dbErrText(bad.error)); return; }
         setLoadErr("");
         setPapers(out[0].data || []);
         if (!isPrincipal) setSubjects(out[1].data || []);
+        const ex = {}; (out[out.length - 1].data || []).forEach(x=>{ ex[x.id] = x; });
+        setExtras(ex);
       } catch(e) { console.error("[exams load]", e); if (alive) setLoadErr("Could not load exam papers. Try again."); }
     })();
     return ()=>{ alive = false; };
@@ -4462,7 +4529,7 @@ function ExamsTab({ assignment, role, showToast }) {
     <div style={{ background:tone==="bad" ? "#FFF5F5" : "#FFFBEB", border:"1px solid " + (tone==="bad" ? "#FEB2B2" : "#F6E05E"),
       borderRadius:10, padding:"9px 12px", color:tone==="bad" ? "#C53030" : "#975A16", fontSize:12, fontWeight:600 }}>{text}</div>
   );
-  const blankQ = (prev) => ({ label:"", max_marks:"", chapter:prev ? prev.chapter : "", sub_concept_id:"" });
+  const blankQ = (prev) => ({ label:"", max_marks:"", chapter:prev ? prev.chapter : "", sub_concept_id:"", choice_group:"", choice_pick:"" });
 
   if (!isTeacher && !isPrincipal) return <Card><Ttl>🧾 Exams</Ttl>{note("Exam papers are available to teachers and the principal.")}</Card>;
 
@@ -4475,13 +4542,23 @@ function ExamsTab({ assignment, role, showToast }) {
     try {
       const res = await db.rpc("exam_paper_data", { p_paper_id:p.id, p_with_students:false });
       if (res.error) { console.error("[exam open]", res.error); setErr(dbErrText(res.error)); return; }
-      const d = res.data;
+      const d = res.data, ex = extras[p.id] || {}, ch = {};
+      (ex.choices || []).forEach(c=>{ ch[c.q_no] = c; });
       setForm({ id:d.paper.id, subjectId:d.paper.subject_id, examType:d.paper.exam_type, examDate:d.paper.exam_date, title:d.paper.title, askLock:false,
-        questions:d.questions.map(q=>({ label:q.label, max_marks:String(Number(q.max_marks)), chapter:q.chapter_id || "", sub_concept_id:q.sub_concept_id || "" })) });
+        sentBack:ex.approval_status === "returned" ? (ex.approval_note || "") : "",
+        questions:d.questions.map(q=>({ label:q.label, max_marks:String(Number(q.max_marks)), chapter:q.chapter_id || "", sub_concept_id:q.sub_concept_id || "",
+          choice_group:ch[q.q_no] ? String(ch[q.q_no].choice_group) : "", choice_pick:ch[q.q_no] && ch[q.q_no].choice_pick ? String(ch[q.q_no].choice_pick) : "" })) });
     } catch(e) { console.error("[exam open]", e); setErr("Could not open the paper. Try again."); }
     finally { setBusy(""); }
   };
   const setQ = (i, patch) => setForm(f=>({ ...f, askLock:false, questions:f.questions.map((q, j)=>j === i ? { ...q, ...patch } : q) }));
+  // A question joins a choice group and takes the group's "answer any" number; changing that number changes it for the whole group.
+  const setChoiceGroup = (i, g) => setForm(f=>{
+    const mate = g ? f.questions.find((q, j)=>j !== i && q.choice_group === g) : null;
+    return { ...f, askLock:false, questions:f.questions.map((q, j)=>j === i ? { ...q, choice_group:g, choice_pick:g ? (mate ? mate.choice_pick : "") : "" } : q) };
+  });
+  const setChoicePick = (g, v) => setForm(f=>({ ...f, askLock:false, questions:f.questions.map(q=>q.choice_group === g ? { ...q, choice_pick:v } : q) }));
+  const needsApproval = (examType) => !(examType === "Class Test" || examType === "Assignment") || classTestApproval;
 
   // Saves the draft. Returns the paper id, or "" when something is wrong.
   const saveDraft = async (quiet) => {
@@ -4495,7 +4572,8 @@ function ExamsTab({ assignment, role, showToast }) {
       const res = await db.rpc("exam_paper_save", { p_paper_id:form.id, p_class:klass, p_section:section, p_subject_id:form.subjectId,
         p_exam_type:form.examType, p_exam_date:form.examDate, p_title:form.title.trim(),
         p_questions:form.questions.map((q, i)=>({ label:(q.label || "").trim() || String(i + 1), max_marks:Number(q.max_marks),
-          sub_concept_id:q.sub_concept_id || null })) });
+          sub_concept_id:q.sub_concept_id || null, choice_group:q.choice_group ? Number(q.choice_group) : null,
+          choice_pick:q.choice_group && Number(q.choice_pick) >= 1 ? Number(q.choice_pick) : null })) });
       if (res.error) { console.error("[exam save]", res.error); setErr(dbErrText(res.error)); return ""; }
       setForm(f=>f ? { ...f, id:res.data } : f);
       setTick(t=>t + 1);
@@ -4504,7 +4582,7 @@ function ExamsTab({ assignment, role, showToast }) {
     } catch(e) { console.error("[exam save]", e); setErr("Could not save. Try again."); return ""; }
     finally { setBusy(""); }
   };
-  const openSheets = async (paperId) => {
+  const openSheets = async (paperId, choices) => {
     setErr(""); setBusy("Preparing sheets…");
     try {
       const res = await db.rpc("exam_paper_data", { p_paper_id:paperId, p_with_students:true });
@@ -4512,25 +4590,31 @@ function ExamsTab({ assignment, role, showToast }) {
       let qrReady = true;
       try { await examLoadQr(); } catch(e) { console.error("[exam qr load]", e); qrReady = false; }
       setForm(null);
-      setSheets({ data:res.data, only:"", qrReady });
+      setSheets({ data:examWithChoices(res.data, choices || (extras[paperId] || {}).choices), only:"", qrReady });
     } catch(e) { console.error("[exam sheets]", e); setErr("Could not prepare the sheets. Try again."); }
     finally { setBusy(""); }
   };
   const lockPaper = async () => {
     const missing = form.questions.findIndex(q=>!q.sub_concept_id);
     if (missing >= 0) { setErr("Question " + (missing + 1) + " has no topic yet. Every question needs a topic before locking."); return; }
+    const groupProblem = examChoiceProblem(form.questions);
+    if (groupProblem) { setErr(groupProblem); return; }
     if (!form.askLock) { setErr(""); setForm(f=>({ ...f, askLock:true })); return; }
     const id = await saveDraft(true);
     if (!id) return;
+    let mine = null;
     setBusy("Locking…");
     try {
       const res = await db.rpc("exam_paper_lock", { p_paper_id:id });
       if (res.error) { console.error("[exam lock]", res.error); setErr(dbErrText(res.error)); return; }
-      showToast("Paper locked");
+      const ex = await db.rpc("exam_paper_extras");
+      mine = ((ex && ex.data) || []).find(x=>x.id === id) || null;
       setTick(t=>t + 1);
+      if (mine && mine.approval_status === "waiting") { showToast("Locked and sent to the principal for approval"); setForm(null); return; }
+      showToast("Paper locked");
     } catch(e) { console.error("[exam lock]", e); setErr("Could not lock the paper. Try again."); return; }
     finally { setBusy(""); }
-    await openSheets(id);
+    await openSheets(id, mine ? mine.choices : null);
   };
   const discard = async (p) => {
     if (askDiscard !== p.id) { setAskDiscard(p.id); return; }
@@ -4548,27 +4632,42 @@ function ExamsTab({ assignment, role, showToast }) {
     try {
       const res = await db.rpc("exam_results_sheet", { p_paper_id:paperId });
       if (res.error) { console.error("[exam marks]", res.error); setErr(dbErrText(res.error)); return; }
-      setMarks({ data:res.data, student:null, rows:{} });
+      setMarks({ data:examWithChoices(res.data, res.data && res.data.choices), student:null, rows:{} });
     } catch(e) { console.error("[exam marks]", e); setErr("Could not open the marks. Try again."); }
     finally { setBusy(""); }
   };
   const openStudent = (st) => {
     const mine = examResultMap(marks.data)[st.student_id] || {}, rows = {};
     Object.keys(mine).forEach(k=>{ rows[k] = { score:String(mine[k].score), code:mine[k].code }; });
+    Object.keys(examSkipMap(marks.data)[st.student_id] || {}).forEach(k=>{ rows[k] = { score:"", code:"", skip:true }; });
     setErr(""); setMarks(m=>({ ...m, student:st, rows }));
   };
   const saveMarks = async (absent) => {
     const d = marks.data, st = marks.student, out = [];
     setErr("");
     if (!absent) {
+      // Every question is marked: full marks, or marks with the mistake circle, or "not chosen" in a choice group.
+      const groups = {};
       for (let i = 0; i < d.questions.length; i++) {
-        const q = d.questions[i], row = marks.rows[q.q_no];
-        if (!row || row.score === "" || row.score === null || row.score === undefined) continue;
+        const q = d.questions[i], row = marks.rows[q.q_no] || {};
+        if (q.choice_group) {
+          const g = groups[q.choice_group] || (groups[q.choice_group] = { n:0, skip:0, pick:Number(q.choice_pick) || 0 });
+          g.n++; if (row.skip) g.skip++;
+        }
+        if (row.skip) { out.push({ q_no:q.q_no, skipped:true }); continue; }
+        if (row.score === "" || row.score === null || row.score === undefined) {
+          setErr("Q " + q.label + " is not marked yet. Every question needs marks" + (q.choice_group ? ", or Not chosen." : ".")); return;
+        }
         const v = Number(row.score);
         if (!(v >= 0) || v > Number(q.max_marks)) { setErr("Q " + q.label + ": marks must be between 0 and " + Number(q.max_marks) + "."); return; }
+        if (v < Number(q.max_marks) && !row.code) { setErr("Q " + q.label + " lost marks. Tap the mistake circle that is filled on the front page."); return; }
         out.push({ q_no:q.q_no, score:v, error_code:row.code || null });
       }
-      if (out.length === 0) { setErr("Enter the marks for at least one question, or mark the student absent."); return; }
+      const gb = Object.keys(groups).find(k=>groups[k].skip !== groups[k].n - groups[k].pick);
+      if (gb) {
+        const g = groups[gb];
+        setErr("Choice group " + examGroupLetter(gb) + ": students answer any " + g.pick + " of " + g.n + ", so mark " + (g.n - g.pick) + " question(s) as Not chosen."); return;
+      }
     }
     setBusy("Saving…");
     try {
@@ -4576,13 +4675,24 @@ function ExamsTab({ assignment, role, showToast }) {
       if (res.error) { console.error("[exam marks save]", res.error); setErr(dbErrText(res.error)); return; }
       const fresh = await db.rpc("exam_results_sheet", { p_paper_id:d.paper.id });
       if (fresh.error) { console.error("[exam marks reload]", fresh.error); setErr(dbErrText(fresh.error)); return; }
-      const nd = fresh.data, nmap = examResultMap(nd);
+      const nd = examWithChoices(fresh.data, fresh.data && fresh.data.choices), nmap = examResultMap(nd);
       const idx = nd.students.findIndex(x=>x.student_id === st.student_id);
       const order = nd.students.slice(idx + 1).concat(nd.students.slice(0, idx));
       const next = order.find(x=>examStudentState(nd, nmap, x.student_id).state === "none") || null;
-      showToast(absent ? st.name + " marked absent" : res.data && res.data.complete ? st.name + ": " + Number(res.data.total) + " / " + Number(res.data.max) + " saved" : st.name + ": saved, some questions still empty");
+      showToast(absent ? st.name + " marked absent" : st.name + ": " + Number(res.data && res.data.total) + " / " + Number(res.data && res.data.max) + " saved");
       setMarks({ data:nd, student:next, rows:{} });
     } catch(e) { console.error("[exam marks save]", e); setErr("Could not save. Check the internet connection and try again."); }
+    finally { setBusy(""); }
+  };
+  const decide = async (p, approve) => {
+    const why = sendBack && sendBack.id === p.id ? sendBack.note.trim() : "";
+    if (!approve && why.length < 3) { setErr("Write what the teacher should change."); return; }
+    setErr(""); setBusy("Saving…");
+    try {
+      const res = await db.rpc("exam_paper_decide", { p_paper_id:p.id, p_approve:approve, p_note:approve ? null : why });
+      if (res.error) { console.error("[exam decide]", res.error); setErr(dbErrText(res.error)); return; }
+      setSendBack(null); setTick(t=>t + 1); showToast(approve ? "Paper approved" : "Paper sent back to the teacher");
+    } catch(e) { console.error("[exam decide]", e); setErr("Could not save. Try again."); }
     finally { setBusy(""); }
   };
   const askCopy = async (p) => {
@@ -4620,8 +4730,8 @@ function ExamsTab({ assignment, role, showToast }) {
     );
     if (marks.student) {
       const st = marks.student, rows = marks.rows;
-      const filled = d.questions.filter(q=>rows[q.q_no] && rows[q.q_no].score !== "").length;
-      const sum = d.questions.reduce((a, q)=>a + (Number(rows[q.q_no] && rows[q.q_no].score) || 0), 0);
+      const filled = d.questions.filter(q=>rows[q.q_no] && (rows[q.q_no].skip || rows[q.q_no].score !== "")).length;
+      const sum = d.questions.reduce((a, q)=>a + (rows[q.q_no] && !rows[q.q_no].skip ? Number(rows[q.q_no].score) || 0 : 0), 0);
       const setRow = (qNo, patch)=>setMarks(m=>({ ...m, rows:{ ...m.rows, [qNo]:{ ...(m.rows[qNo] || { score:"", code:"" }), ...patch } } }));
       return (
         <div style={{ display:"flex", flexDirection:"column", gap:12 }}>
@@ -4632,8 +4742,22 @@ function ExamsTab({ assignment, role, showToast }) {
           </Card>
           {d.questions.map(q=>{
             const row = rows[q.q_no] || { score:"", code:"" }, max = Number(q.max_marks);
+            const lost = !row.skip && row.score !== "" && Number(row.score) < max;
+            const choiceLine = q.choice_group ? (
+              <div style={{ display:"flex", alignItems:"center", gap:8, marginBottom:8 }}>
+                <div style={{ fontSize:11, color:"#6B46C1", fontWeight:800 }}>Choice {examGroupLetter(q.choice_group)} · any {q.choice_pick}</div>
+                <button onClick={()=>setRow(q.q_no, row.skip ? { skip:false } : { skip:true, score:"", code:"" })} aria-label={"Question " + q.label + " not chosen"}
+                  style={{ marginLeft:"auto", padding:"6px 10px", borderRadius:10, border:"1.5px solid #6B46C1", background:row.skip ? "#6B46C1" : "white",
+                    color:row.skip ? "white" : "#6B46C1", fontWeight:800, fontSize:11, cursor:"pointer", fontFamily:font }}>{row.skip ? "Not chosen ✓" : "Not chosen"}</button>
+              </div>) : null;
+            if (row.skip) return (
+              <Card key={q.q_no}>
+                {choiceLine}
+                <div style={{ fontSize:14, fontWeight:800, color:"#94a3b8" }}>Q {q.label} · the student did not choose this question</div>
+              </Card>);
             return (
               <Card key={q.q_no}>
+                {choiceLine}
                 <div style={{ display:"flex", alignItems:"center", gap:8 }}>
                   <div style={{ fontSize:14, fontWeight:800, color:"#1e293b", width:64 }}>Q {q.label}</div>
                   <input type="number" inputMode="decimal" value={row.score} placeholder="marks" aria-label={"Marks for question " + q.label}
@@ -4654,12 +4778,14 @@ function ExamsTab({ assignment, role, showToast }) {
                   })}
                 </div>
                 {row.code && <div style={{ fontSize:11, color:"#C53030", marginTop:6 }}>{(d.codes.find(c=>c.code === row.code) || {}).meaning}</div>}
+                {lost && !row.code && <div style={{ fontSize:11, color:"#B7791F", fontWeight:700, marginTop:6 }}>Marks lost: tap the mistake circle.</div>}
               </Card>
             );
           })}
           <Card>
             <div style={{ display:"flex", flexDirection:"column", gap:10 }}>
-              <div style={{ fontSize:13, fontWeight:800, color:"#1e293b" }}>Total {sum} / {total} · {filled} of {d.questions.length} question(s) filled</div>
+              <div style={{ fontSize:13, fontWeight:800, color:"#1e293b" }}>Total {sum} / {total} · {filled} of {d.questions.length} question(s) marked</div>
+              <div style={{ fontSize:11, color:"#64748b" }}>The sheet is saved only when every question is marked. A question that lost marks needs its mistake circle.</div>
               {err && note(err, "bad")}
               <Btn onClick={()=>{ if (!busy) saveMarks(false); }}>{busy || "Save and go to the next student"}</Btn>
               <Btn onClick={()=>{ if (!busy) saveMarks(true); }} bg="#94a3b8">Absent for this exam</Btn>
@@ -4680,7 +4806,7 @@ function ExamsTab({ assignment, role, showToast }) {
           <div style={{ fontSize:12, color:"#1e293b", marginTop:10, fontWeight:700 }}>
             {entered} of {d.students.length} student(s) entered{away ? " · " + away + " absent" : ""}
           </div>
-          <div style={{ fontSize:11, color:"#64748b", marginTop:4 }}>When all questions of a student are entered, the total goes to Marks by itself.</div>
+          <div style={{ fontSize:11, color:"#64748b", marginTop:4 }}>Every question of a student is marked before the sheet is saved. The total goes to Marks by itself.</div>
           {err && <div style={{ marginTop:10 }}>{note(err, "bad")}</div>}
         </Card>
         {sm.weak.length > 0 && (
@@ -4759,7 +4885,7 @@ function ExamsTab({ assignment, role, showToast }) {
           <Ttl>Questions and their topics</Ttl>
           {d.questions.map(q=>(
             <div key={q.q_no} style={{ padding:"8px 0", borderBottom:"1px solid #f1f5f9", fontSize:12, color:"#1e293b" }}>
-              <b>Q {q.label}</b> · {Number(q.max_marks)} marks
+              <b>Q {q.label}</b> · {Number(q.max_marks)} marks{q.choice_group ? <span style={{ color:"#6B46C1", fontWeight:800 }}> · Choice {examGroupLetter(q.choice_group)}, any {q.choice_pick}</span> : null}
               <div style={{ color:"#64748b", marginTop:2 }}>Ch {q.chapter_no} · {q.chapter_name} → {q.topic}</div>
             </div>
           ))}
@@ -4792,6 +4918,7 @@ function ExamsTab({ assignment, role, showToast }) {
             {smallBtn("← Back", ()=>{ setForm(null); setErr(""); })}
           </div>
           <div style={{ display:"flex", flexDirection:"column", gap:10 }}>
+            {form.sentBack ? note("Sent back by the principal: " + form.sentBack, "bad") : null}
             {form.id
               ? <div style={{ fontSize:12, color:"#64748b" }}>Class {klass}{section} · {(subjects.find(s=>s.subject_id === form.subjectId) || {}).subject_name || ""}</div>
               : <Sel label={"Subject · Class " + klass + section} value={form.subjectId}
@@ -4824,6 +4951,12 @@ function ExamsTab({ assignment, role, showToast }) {
                   <Sel label="Topic this question tests" value={q.sub_concept_id} onChange={e=>setQ(i, { sub_concept_id:e.target.value })}
                     options={[{ value:"", label:"Choose a topic…" }].concat(inChapter.map(t=>({ value:t.sub_concept_id, label:t.topic })))} />
                 )}
+                <Sel label="Must every student answer it?" value={q.choice_group} onChange={e=>setChoiceGroup(i, e.target.value)}
+                  options={[{ value:"", label:"Yes, everyone answers this" }].concat(EXAM_GROUP_LETTERS.slice(0, 5).split("").map((L, k)=>({ value:String(k + 1), label:"No, it is in choice group " + L })))} />
+                {q.choice_group && (
+                  <Inp label={"Group " + examGroupLetter(q.choice_group) + ": students answer any how many? (" + form.questions.filter(x=>x.choice_group === q.choice_group).length + " question(s) in the group)"}
+                    type="number" value={q.choice_pick} onChange={e=>setChoicePick(q.choice_group, e.target.value)} />
+                )}
               </div>
             </Card>
           );
@@ -4837,9 +4970,10 @@ function ExamsTab({ assignment, role, showToast }) {
               </div>
               <div style={{ fontSize:11, color:"#64748b" }}>Error codes printed for this subject: {setup.codes.map(c=>c.code).join(", ")}</div>
               {err && note(err, "bad")}
+              {needsApproval(form.examType) && note("This exam goes to the principal for approval after you lock it. Front pages and marks open once it is approved.")}
               {form.askLock && note("After locking, the questions, marks and topics cannot be changed, because printed sheets depend on them. Tap Lock again to confirm.")}
               <Btn onClick={()=>{ if (!busy) saveDraft(false); }} bg="#475569">{busy || "Save draft"}</Btn>
-              <Btn onClick={()=>{ if (!busy) lockPaper(); }}>{form.askLock ? "Lock — yes, the paper is final" : "Lock paper and make front pages"}</Btn>
+              <Btn onClick={()=>{ if (!busy) lockPaper(); }}>{form.askLock ? "Lock — yes, the paper is final" : needsApproval(form.examType) ? "Lock paper and send for approval" : "Lock paper and make front pages"}</Btn>
             </div>
           </Card>
         )}
@@ -4865,7 +4999,7 @@ function ExamsTab({ assignment, role, showToast }) {
       </Card>
       {papers === null && !loadErr && <Card><div style={{ fontSize:12, color:"#64748b" }}>Loading…</div></Card>}
       {papers !== null && papers.length === 0 && !loadErr && <Card><div style={{ fontSize:12, color:"#64748b" }}>No exam papers yet.</div></Card>}
-      {(papers || []).map(p=>(
+      {(papers || []).map(p=>{ const ex = extras[p.id] || {}, ap = ex.approval_status || "not_needed", waiting = p.status === "locked" && ap === "waiting"; return (
         <Card key={p.id}>
           <div style={{ display:"flex", justifyContent:"space-between", alignItems:"flex-start", gap:8 }}>
             <div>
@@ -4874,19 +5008,31 @@ function ExamsTab({ assignment, role, showToast }) {
                 {isPrincipal ? "Class " + p.class + p.section + " · " : ""}{p.subject_name} · {p.exam_type} · {examFmtDate(p.exam_date)} · {p.question_count} question(s) · {Number(p.total_marks)} marks
               </div>
             </div>
-            {p.status === "locked" ? <Badge text="Locked" color="#2F855A" bg="#F0FFF4" /> : <Badge text="Draft" color="#B7791F" bg="#FFFBEB" />}
+            {waiting ? <Badge text="Waiting for approval" color="#B7791F" bg="#FFFBEB" />
+              : p.status === "locked" ? <Badge text={ap === "approved" ? "Approved" : "Locked"} color="#2F855A" bg="#F0FFF4" />
+              : ap === "returned" ? <Badge text="Sent back" color="#C53030" bg="#FFF5F5" /> : <Badge text="Draft" color="#B7791F" bg="#FFFBEB" />}
           </div>
+          {p.status === "draft" && ap === "returned" && ex.approval_note ? <div style={{ fontSize:12, color:"#C53030", marginTop:6 }}>Principal: {ex.approval_note}</div> : null}
+          {waiting && isTeacher ? <div style={{ fontSize:12, color:"#975A16", marginTop:6 }}>Front pages and marks open once the principal approves this paper.</div> : null}
+          {waiting && isPrincipal && sendBack && sendBack.id === p.id ? (
+            <div style={{ marginTop:8 }}>
+              <Inp label="What should the teacher change?" value={sendBack.note} onChange={e=>{ const v = e.target.value; setSendBack(sb=>sb ? { ...sb, note:v.slice(0, 300) } : sb); }} />
+            </div>) : null}
           <div style={{ display:"flex", gap:8, marginTop:10, flexWrap:"wrap" }}>
             {p.status === "draft" && p.can_edit && smallBtn("Edit", ()=>openDraft(p))}
-            {p.status === "locked" && smallBtn("Front pages", ()=>openSheets(p.id))}
-            {p.status === "locked" && smallBtn(p.can_edit ? "Enter marks" : "Marks", ()=>openMarks(p.id), "#2B6CB0")}
+            {p.status === "locked" && (!waiting || isPrincipal) && smallBtn(waiting ? "See the paper" : "Front pages", ()=>openSheets(p.id))}
+            {p.status === "locked" && !waiting && smallBtn(p.can_edit ? "Enter marks" : "Marks", ()=>openMarks(p.id), "#2B6CB0")}
+            {waiting && isPrincipal && smallBtn("Approve", ()=>decide(p, true), "#2F855A")}
+            {waiting && isPrincipal && (sendBack && sendBack.id === p.id
+              ? smallBtn("Send back now", ()=>decide(p, false), "#C53030")
+              : smallBtn("Send back", ()=>{ setErr(""); setSendBack({ id:p.id, note:"" }); }, "#C53030"))}
             {p.can_edit && isTeacher && (copyAsk && copyAsk.id === p.id
               ? copyAsk.sections.map(sec=><span key={sec}>{smallBtn("Copy to " + klass + sec, ()=>copyPaper(p, sec), "#6B46C1")}</span>)
               : smallBtn("Copy to another section", ()=>askCopy(p), "#6B46C1"))}
             {p.can_edit && smallBtn(askDiscard === p.id ? "Tap again to discard" : "Discard", ()=>discard(p), "#C53030")}
           </div>
         </Card>
-      ))}
+      ); })}
     </div>
   );
 }
@@ -4894,6 +5040,7 @@ function ExamsTab({ assignment, role, showToast }) {
 function AdminPanel({ students, setStudents, housePoints, setHousePoints, events, setEvents, assignment, assignments=[], asgIdx=0, onPickAssignment, role, initialTab, navGuardRef }) {
   const [tab, setTab]     = useState(initialTab || "marks");
   const [toast, setToast] = useState("");
+  useEffect(()=>{ logEvent("screen", "Tools:" + tab, assignment && assignment.class, assignment && assignment.section); }, [tab]);
 
   const showToast = (msg) => { setToast(msg); setTimeout(()=>setToast(""),2500); };
 
@@ -5837,7 +5984,23 @@ function StaffScreen({ showToast }) {
   const [logins, setLogins] = useState(null);         // per class: students, with a login, ever signed in
   const [slips, setSlips] = useState(null);           // login slips of one class, shown once
   const [sureSlips, setSureSlips] = useState(false);
+  const [settings, setSettings] = useState(null);     // school settings, as typed
   const say = (m)=>{ setNote(m); if (showToast) showToast(m); };
+  useEffect(()=>{ logEvent("screen", "Staff:" + view); }, [view]);
+  const loadSettings = async ()=>{
+    const res = await dayRpc("school_settings_get");
+    if (res.error) { console.error("[settings]", res.error); setErr(dbErrText(res.error)); return; }
+    setSettings(res.data || {});
+  };
+  useEffect(()=>{ if (view === "settings" && !settings) loadSettings(); }, [view]);
+  const saveSetting = async (key, value, label)=>{
+    if (busy) return;
+    setBusy("set-" + key); setErr(""); setNote("");
+    const res = await dayRpc("school_setting_set", { p_key:key, p_value:value });
+    setBusy("");
+    if (res.error) { console.error("[settings]", res.error); setErr(dbErrText(res.error)); return; }
+    await loadSettings(); say(label + " saved");
+  };
   const load = async ()=>{
     const res = await dayRpc("staff_overview");
     if (res.error) { console.error("[staff]", res.error); setErr(dayIsNetErr(res.error) ? "No internet. The staff list could not be loaded." : dbErrText(res.error)); return false; }
@@ -6057,6 +6220,43 @@ function StaffScreen({ showToast }) {
               </div>))}
           </Card>)}
       </React.Fragment>);
+  } else if (view === "settings") {
+    const S = settings || {};
+    const num = (key, label, hint, lo, hi)=>{
+      const v = Number(S[key]), ok = String(S[key]).trim() !== "" && Number.isInteger(v) && v >= lo && v <= hi;
+      return (
+        <div style={{ padding:"10px 0", borderBottom:"1px solid #f1f5f9" }}>
+          <div style={{ fontSize:14, fontWeight:800, color:"#1e293b" }}>{label}</div>
+          <div style={{ fontSize:12, color:"#64748b", marginBottom:6 }}>{hint} Allowed: {lo} to {hi}.</div>
+          <div style={{ display:"flex", gap:8, alignItems:"center" }}>
+            <input aria-label={label} type="number" inputMode="numeric" value={S[key] === undefined ? "" : S[key]}
+              onChange={e=>setSettings({ ...S, [key]:e.target.value })} style={{ ...field, width:110 }} />
+            <button disabled={busy !== "" || !ok} onClick={()=>saveSetting(key, v, label)}
+              style={{ minHeight:46, padding:"10px 16px", borderRadius:12, border:"none", background:ok ? "#1a1a2e" : "#cbd5e1", color:"white", fontWeight:800, fontSize:13, cursor:"pointer", fontFamily:font }}>Save</button>
+          </div>
+        </div>);
+    };
+    const on = S.approval_class_tests === true;
+    body = !settings ? <Card><div style={{ fontSize:12, color:"#64748b" }}>Loading…</div></Card> : (
+      <React.Fragment>
+        <Card>
+          <Ttl>Closing a learning gap</Ttl>
+          {num("quiz_pass_percent", "Quiz pass mark (%)", "A quiz counts towards closing a gap when the student scores this much or more.", 50, 100)}
+          {num("quiz_passes_needed", "Quizzes needed", "How many passed quizzes, on different days, before a gap shows as Ready to close.", 1, 5)}
+        </Card>
+        <Card>
+          <Ttl>Alerts to the principal</Ttl>
+          {num("alert_ready_days", "Ready to close, not looked at (days)", "Alert when a teacher has left a Ready to close gap untouched for this many days.", 1, 30)}
+          {num("alert_no_practice_days", "No practice (days)", "Alert when a student has an open gap and has taken no quiz on it for this many days.", 1, 30)}
+        </Card>
+        <Card>
+          <Ttl>Approval of exam papers</Ttl>
+          <div style={{ fontSize:13, color:"#1e293b", lineHeight:1.5 }}>Main exams (unit tests, half yearly, pre-final, annual) always wait for your approval after the teacher locks the paper.</div>
+          <div style={{ fontSize:13, color:"#1e293b", lineHeight:1.5, marginTop:8 }}>Class tests and assignments: <b>{on ? "also wait for your approval" : "do not need approval"}</b>.</div>
+          <BigBtn style={{ marginTop:10 }} bg={on ? "#475569" : "#1a1a2e"} disabled={busy !== ""}
+            onClick={()=>saveSetting("approval_class_tests", !on, "Approval of class tests")}>{on ? "Stop asking approval for class tests" : "Ask my approval for class tests too"}</BigBtn>
+        </Card>
+      </React.Fragment>);
   } else if (view === "add") {
     body = (
       <Card>
@@ -6106,7 +6306,7 @@ function StaffScreen({ showToast }) {
             <div style={{ fontSize:12, color:"#64748b" }}>{data ? teachers.filter(t=>t.active).length + " teachers · " + lineCount + " subject lines · " + flags.length + " to confirm" : "Loading…"}</div>
           </div>
           <div style={{ display:"flex", gap:6, flexWrap:"wrap" }}>
-            {tab("teachers", "Teachers")}{tab("classes", "Classes")}{tab("confirm", "To confirm" + (flags.length ? " · " + flags.length : ""))}{tab("students", "Student logins")}{tab("add", "+ Add teacher")}
+            {tab("teachers", "Teachers")}{tab("classes", "Classes")}{tab("confirm", "To confirm" + (flags.length ? " · " + flags.length : ""))}{tab("students", "Student logins")}{tab("settings", "Settings")}{tab("add", "+ Add teacher")}
           </div>
           {err && <DayNote tone="bad">{err}</DayNote>}
           {note && <DayNote tone="good">{note}</DayNote>}
@@ -6239,6 +6439,7 @@ function StudyScreen({ student }) {
     setAiMsgs(p=>[...p,{role:"user",content:msg}]);
     setAiLoading(true);
     try {
+      logEvent("ai", "tutor", klass);
       const res = await db.functions.invoke("tutor", { body:{ class:klass, subject:subject || "", chapter:chapter ? chapter.title : "",
         messages:aiMsgs.slice(1).slice(-10).concat([{ role:"user", content:msg }]) } });
       let reply = "";
@@ -6601,6 +6802,7 @@ function App() {
     setToolJump(j=>({ tab, n:j.n + 1 }));
     setActiveTab("tools");
   };
+  useEffect(()=>{ if (screen !== "login" && !sessionLoading) logEvent("screen", role + ":" + activeTab); }, [screen, sessionLoading, role, activeTab]);
   const goTab = (id) => {
     if (id === activeTab) return;
     if (activeTab === "tools" && toolsGuardRef.current) toolsGuardRef.current(()=>setActiveTab(id));
