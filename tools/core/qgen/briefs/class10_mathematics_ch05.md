@@ -1,0 +1,194 @@
+# Class 10 Mathematics, Chapter 5: Quadratic Equations
+
+Source: SCERT Telangana, *Mathematics, Class X*, first published 2014, 2024-25 impression, pp. 105-128.
+Official copy: https://scert.telangana.gov.in/pdf/publication/ebooks/10%20mathematics%20em%202024-25.pdf
+Read on 2026-12-10. No 2026-27 dated copy could be found online. The school (Stephen) confirmed on
+9 Dec 2026 that the syllabus is unchanged for 2026-27. That is his word, not a page-by-page comparison;
+a teacher should still check this topic list against the book used in class.
+
+Textbook sections: 5.1 Introduction (the Kho-Kho court and Rani's box, pp. 105-106); 5.2 Quadratic Equations
+(standard form, Try This p. 106, real-life uses p. 107, Examples 1 and 2, Exercise 5.1 on p. 110);
+5.3 Solution of a quadratic equation by factorisation (root, Try This and Do This p. 111, Examples 3 to 5,
+Exercise 5.2 on pp. 112-113); 5.4 Solution of a quadratic equation by completing the square (Sunita's age,
+the five steps on p. 115, Examples 6 and 7, Do This p. 117, the quadratic formula on pp. 117-118, Examples 8 to 13,
+Think and Discuss p. 119, Exercise 5.3 on pp. 122-123); 5.5 Nature of roots (the discriminant, Examples 14 to 16,
+Try This p. 126, Exercise 5.4 on pp. 126-127); Optional Exercise (p. 127); What we have discussed (p. 128).
+Chapter 6 (Progressions) starts on p. 129.
+
+The online copy loses the "not equal to" sign, the plus-or-minus sign, many minus signs, most root signs and most
+fractions with letters in them in this chapter. Where the worked steps beside a gap make the meaning certain, the
+item is used and the answer is recomputed by the checker. Where they do not, the item is listed under "for a
+teacher to confirm" and no question copies it. The online copy prints no answers for the exercises of this chapter.
+
+## Topic list (29 topics, all unverified)
+
+| Block | Seq | Code | Topic | Status |
+|---|---|---|---|---|
+| A | 1 | 5.1a | A story that leads to a quadratic equation: the Kho-Kho court and Rani's box | 12 questions drafted |
+| A | 2 | 5.2a | What a quadratic equation is: ax² + bx + c = 0 with a not zero; reading a, b and c | 12 questions drafted |
+| A | 3 | 5.2b | Is it a quadratic equation? Simplify first, then look at the degree (Example 2, Try This p. 106, Exercise 5.1 item 1) | 12 questions drafted |
+| A | 4 | 5.2c | Writing a quadratic equation from words: marbles, consecutive integers, ages (Example 1 (i), Exercise 5.1 item 2 (ii), (iii)) | 12 questions drafted |
+| A | 5 | 5.2d | Writing a quadratic equation from words: right triangle, rectangular plot, train (Example 1 (ii), Exercise 5.1 item 2 (i), (iv)) | 12 questions drafted |
+| B | 6 | 5.3a | Root of a quadratic equation: a value that satisfies it; checking by putting the value in (Try This p. 111) | to do |
+| B | 7 | 5.3b | Splitting the middle term: two numbers p and q with p + q = b and pq = ac | to do |
+| B | 8 | 5.3c | Solving by factorisation: each factor equal to zero (Example 3, Do This p. 111, Exercise 5.2 item 1) | to do |
+| B | 9 | 5.3d | Equations to be put in standard form before factorising (Example 4, Exercise 5.2 item 1 (vi) and (ix)) | to do |
+| B | 10 | 5.3e | A root that does not fit the story is left out (Example 5: the width of the space) | to do |
+| C | 11 | 5.3f | Word problems solved by factorisation: numbers (Exercise 5.2 items 2 and 3) | to do |
+| C | 12 | 5.3g | Word problems solved by factorisation: right triangle, rectangle, triangle (Exercise 5.2 items 4, 6, 7) | to do |
+| C | 13 | 5.3h | Word problems solved by factorisation: cost of articles, boys and girls (Exercise 5.2 items 5 and 9) | to do |
+| C | 14 | 5.3i | Word problems solved by factorisation: two trains at right angles, motor boat (Exercise 5.2 items 8 and 10) | to do |
+| D | 15 | 5.4a | Equations of the kind x² = k and (x + p)² = k: two roots (Sunita's age, (x + 2)² = 9) | to do |
+| D | 16 | 5.4b | Making a perfect square: adding the square of half the coefficient of x | to do |
+| D | 17 | 5.4c | Solving by completing the square: the five steps (Example 6, Do This p. 117) | to do |
+| D | 18 | 5.4d | When completing the square shows that there are no real roots (Example 7) | to do |
+| D | 19 | 5.4e | The quadratic formula: where it comes from and what it says | to do |
+| E | 20 | 5.4f | Using the quadratic formula (Example 8, Exercise 5.3 items 1 and 2) | to do |
+| E | 21 | 5.4g | Equations with 1/x that become quadratic (Example 12, Exercise 5.3 item 3) | to do |
+| E | 22 | 5.4h | Word problems: integers, marks, areas and fields (Examples 9 and 10, Exercise 5.3 items 5, 6, 7, 11) | to do |
+| E | 23 | 5.4i | Word problems: boats and trains (Example 13, Exercise 5.3 items 8 and 10) | to do |
+| E | 24 | 5.4j | Word problems: ages, taps, a thrown object, diagonals of a polygon (Exercise 5.3 items 4, 9, 12, 13) | to do |
+| F | 25 | 5.5a | The discriminant b² - 4ac: working it out | to do |
+| F | 26 | 5.5b | Nature of roots from the discriminant: two distinct real roots, two equal roots, no real roots (Examples 11, 14, 16, Exercise 5.4 item 1) | to do |
+| F | 27 | 5.5c | What the three cases mean for the curve: cuts the X-axis at two points, touches it, or does neither (in words) | to do |
+| F | 28 | 5.5d | Finding k so that the roots are equal (Exercise 5.4 item 2) | to do |
+| F | 29 | 5.5e | Is the situation possible? Using the discriminant on a story (Example 15, Exercise 5.4 items 3, 4, 5) | to do |
+
+At 5 Easy + 4 Medium + 3 Hard, 29 topics are 348 questions. Block A (60) is drafted. Blocks B (60), C (48), D (60),
+E (60) and F (60) are left.
+No topic of this chapter is blocked for pictures so far. Section 5.5 shows three small pictures of curves (two
+points, one point, no point on the X-axis); topic 5.5c can be asked in words. If the pictures on the printed page
+carry more than that, mark 5.5c blocked when Block F is reached.
+
+Notes for the later blocks (from the first reading; re-read the pages before writing):
+- p. 111: root: a real number alpha with a(alpha)² + b(alpha) + c = 0 (the Greek letter is lost online). Try This:
+  are 1 and 3/2 roots of 2x² - 5x + 3 = 0? Do This has four items; items (i) and (ii) print the same online
+  (x² - 5x + 6 = 0), so a sign is lost in one of them. The other two read x² + 5x - 6 = 0 and x² - 5x - 6 = 0.
+- Examples 3 to 5: 2x² - 5x + 3 = 0 gives 1 and 3/2; x - 1/(3x) = 1/6 becomes 6x² - x - 2 = 0 with roots 2/3 and
+  -1/2; 2x² + 45x - 47 = 0 is (x - 1)(2x + 47) = 0, so the space is 1 m wide.
+- Exercise 5.2 item 1 (iii), (iv) and (viii) are garbled online (roots, fractions and signs lost). Do not copy them.
+  Items 2 to 10 are word problems and read clearly (27 and 182; 613; 13 cm; ₹90; 28 m and 40 m²; 48 cm²; 50 km
+  after 2 hours; 60 students and ₹1600; 24 km, 3 km/h, 6 hours).
+- pp. 113-118: Sunita's age gives x² - 9 = 0 (x = 3); (x + 2)² = 9 gives 1 and -5; the five steps; Example 6
+  (5x² - 6x - 2 = 0, roots (3 ± √19)/5); Example 7 (4x² + 3x + 5 = 0, no real roots), partly unreadable online;
+  Do This p. 117: x² - 10x + 9 = 0, x² - 5x + 5 = 0, x² + 7x - 6 = 0 (some signs may be lost).
+- The plus-or-minus sign of the quadratic formula is lost in places online. The summary on p. 128 reads "b² - 4ac > 0"
+  where "not less than 0" is meant.
+- Examples 8 to 13: 2x² + x - 528 = 0 (breadth 16 m, length 33 m); 11 and 13; park 4 m by 7 m; x² + 4x + 5 = 0
+  (discriminant -4); 2x² - 2√2 x + 1 = 0 (equal roots; the root sign is lost online and the root prints as 1/2
+  where 1/√2 is meant); x + 1/x = 3; an equation with x not 0 and not 2 that becomes 3x² - 6x + 2 = 0 (its first
+  line is lost online); the boat (18 km/h in still water, 24 km, 1 hour more upstream, stream 6 km/h).
+- Exercise 5.3 item 1 (ii) and Exercise 5.4 item 1 (ii) have a root sign and are unreadable online. Exercise 5.3
+  item 12 (S = 12 + 17t - 5t²) and item 13 (n(n - 3)/2 diagonals) have a minus sign that may be lost.
+- Examples 14 to 16: 2x² - 4x + 3 = 0 (discriminant -8); the pole in a circular park of diameter 13 m (5 m and
+  12 m); 3x² - 2x + 1/3 = 0 (equal roots 1/3).
+- Optional Exercise item 7 prints "216 21" and cannot be read; items 5 and 6 ask for the sum and product of the
+  roots (-b/a and c/a), which Chapter 3 Block C already covers for zeroes of a polynomial.
+
+## Block A briefs
+
+Textbook facts used (pp. 105-110): the Kho-Kho court of 29 m by 16 m in a rectangular plot of 558 m² with a space
+of the same width x all round (length 29 + 2x, breadth 16 + 2x; (29 + 2x)(16 + 2x) = 558; 4x² + 90x + 464 = 558;
+4x² + 90x - 94 = 0; 2x² + 45x - 47 = 0); Rani's square metal sheet with a 9 cm square cut from each corner and
+folded into an open box of 144 cm³ (box 9 by (x - 18) by (x - 18); (x - 18)² = 16; x² - 36x + 324 = 16;
+x² - 36x + 308 = 0); the statement that ax² + bx + c = 0 with a, b, c real and a not zero is a quadratic equation,
+that any p(x) = 0 with p(x) of degree 2 is one, that the terms in descending order of degree give the standard form,
+and that y = ax² + bx + c is a quadratic function; the Try This on p. 106 (items (ii), (iii) and (vi)); the four
+uses on p. 107 (a rocket fired upward, the shapes of satellite dishes, mirrors and lenses and the orbits of
+celestial objects, the path of a projectile, the stopping distance of a vehicle when the brakes are applied);
+Example 1 (i) (45 marbles, each loses 5, product 124: (x - 5)(40 - x) = 124, -x² + 45x - 324 = 0,
+x² - 45x + 324 = 0) and (ii) (hypotenuse 25 cm, the other sides differ by 5 cm: x² + (x + 5)² = 25²,
+2x² + 10x - 600 = 0, x² + 5x - 300 = 0); Example 2 (i) to (iv) with the remark after it; Exercise 5.1 item 1 (i),
+(iii), (iv), (v), (vi), (vii), (viii) and item 2 (i) to (iv). From p. 112, the fact that x = 1 is the width of the
+space (Example 5) is used once, only as a value that fits. From p. 113, the right triangle of Exercise 5.2 item 4
+(hypotenuse 13 cm, one side 7 cm less than the other) is used once, only for writing its equation.
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 5.1. The answers used here are worked out and recomputed by the
+   checker: item 1 (i) x² + 7 = 0, quadratic; (iii) -3x + 1 = 0, not quadratic; (iv) x² - 10x - 3 = 0, quadratic;
+   (v) x² - 11x + 8 = 0, quadratic; (vi) 7x - 3 = 0, not quadratic; (vii) x³ - 6x² - 14x - 8 = 0, not quadratic;
+   (viii) 2x² - 13x + 9 = 0, quadratic; item 2 (i) 2x² + x - 528 = 0; (ii) x² + x - 306 = 0; (iii) x² + 32x - 273 = 0;
+   (iv) x² - 8x - 1280 = 0. Please compare with the book's answer page.
+2. On p. 106 the online copy loses the "not equal to" sign in "a is not 0" and the signs inside the four equations
+   given as examples. 5.2a question 6 uses 4x - 3x² + 2 = 0, with our reading of the signs; the question is about
+   putting the terms in order, and it works the same way whatever the signs are.
+3. Try This p. 106: item (iv) is garbled (a fraction is lost) and is not used. Item (v) prints
+   "(2x + 1)(3x + 1) = b(x - 1)(x - 2)" online; 5.2b question 12 uses 6 in place of the letter b, as our own
+   equation (it becomes 23x - 11 = 0). Items (i) and (ii) have lost signs; (ii) is used as x³ - 6x² + 2x - 1 = 0
+   and only as an equation of degree 3, which it is whatever the signs are.
+4. For Rani's box the book writes the base as (x - 18) without saying why in words; the picture shows 9 cm cut at
+   both ends. The questions say this in the hint. The book also goes from 9(x - 18)² = 144 to (x - 18)² = 16
+   without showing the division by 9.
+5. Exercise 5.1 item 2 (iii) prints "the product of their ages after 3 years will be 360 years". A product of two
+   ages is not a number of years, so the questions say "the product of their ages (in years) will be 360".
+6. Some questions say that a value "fits" an equation (x = 1 for the court, x = 36 for the marbles, x = 2 for a
+   student's wrong equation). Solving is not taught until section 5.3; here the student only has to put the value
+   in, or to say what the value means.
+7. New situations of the same kind as the book's, with our own numbers, all recomputed: a lawn of 20 m by 12 m with
+   a path all round and 384 m² in all (x² + 16x - 36 = 0, path 2 m); a box made in Rani's way with (x - 18)² = 25
+   (it holds 225 cm³); two consecutive odd positive integers with product 323 (17 and 19); the marbles with x
+   taken after the loss (x² - 35x + 124 = 0); Rohan's story with the mother's age as x ((x + 3)(x - 23) = 360,
+   mother 33); the plot with the length as y (y² - y - 1056 = 0, y = 33); the train with the time as t
+   (480/t - 480/(t + 3) = 8, t = 12); and the equations with a letter k or p in the coefficient of x²
+   (5.2a questions 8 and 10, 5.2b question 11).
+8. 5.2a question 5 is the only question on the uses listed on p. 107. Its wrong options (the cost of notebooks at
+   a fixed price, distance at a steady speed, the perimeter of a square) are steady-rate situations chosen by us.
+9. 5.2a question 12 says that multiplying -x² + 45x - 324 = 0 by -1 does not change the values that fit. The book
+   does the multiplying in Example 1 without a comment. Please check that the line -x² + 45x - 324 = 0 is printed
+   in Example 1 (i) as the online copy shows it.
+10. The train equations (5.2d questions 8, 9 and 12) have x in the denominator. The book sets this as Exercise 5.1
+    item 2 (iv), but its first worked example of this kind is Example 13 on p. 122. Hold these three back if the
+    class has not yet written such an equation.
+11. The raised 2 and 3 (², ³), the multiplication sign × and the division sign ÷ are typed as special characters.
+    Check that they show properly on the school's phones.
+12. The blind solver (a separate agent, without the key) agreed with the key on 60 of 60. It found six wordings
+    loose, and they were changed: 5.1a question 6 now says the folded sides are 9 cm high; 5.2a question 4 has
+    "None of them" as the last option; 5.2a question 12 and 5.2c question 12 had a correct option much longer than
+    the others; 5.2c question 9 says "one value that fits" (9 fits too); 5.2c question 12 now says what is to be
+    found; 5.2d question 9 now says that every term is divided by 3.
+13. Many questions use the same few stories, and one can give away another: 5.1a questions 1, 2, 3, 8, 9 and 12
+    (the court); questions 5, 6, 7 and 11 (the box); 5.2a questions 3 and 12 with 5.1a and 5.2c; 5.2b questions 1,
+    2, 3, 4 and 5 (Example 2) and questions 9 and 10 with question 4; 5.2c questions 1, 2, 3, 6, 9 and 11 (the
+    marbles); questions 4, 8 and 10 (consecutive integers); questions 5, 7 and 12 (Rohan); 5.2d questions 1, 2, 6
+    and 10 (right triangles); questions 3, 4, 7 and 11 (the plot); questions 5, 8, 9 and 12 (the train). The quiz
+    picker must not serve two of them in one sitting.
+
+### 5.1a A story that leads to a quadratic equation: the Kho-Kho court and Rani's box
+- Core idea: a strip of the same width all round a rectangle adds twice that width to the length and to the breadth; the area (or the volume of the box) then gives an equation in which x is multiplied by x, so the highest power is 2.
+- Must know: the space is at both ends, so 29 + 2x and 16 + 2x; 9 cm is cut at both ends, so x - 18; volume = height × base area; multiply out all four products; a number changes sign when it crosses to the other side; divide every term; x is the width on one side, not the size of the plot.
+- Easy tests: the length of the plot, the area equation, multiplying out, why the equation is quadratic, the side of the base of the box.
+- Medium tests: the volume equation, (x - 18)² = 16 with 0 on the right, the step to 2x² + 45x - 47 = 0, what x = 1 says about the plot.
+- Hard tests: a lawn with a path (new numbers), a box worked backwards from (x - 18)² = 25, judging a student who writes (29 + x)(16 + x) = 558.
+- Named mistakes: COUNT, MEASURE, QUANTITY, EXPAND, SIGN, HALFSTEP, WHYQUAD.
+
+### 5.2a What a quadratic equation is: ax² + bx + c = 0 with a not zero; reading a, b and c
+- Core idea: a quadratic equation is p(x) = 0 with p(x) of degree 2; in standard form the terms are in descending order of the power of x, and only a is not allowed to be zero.
+- Must know: b goes with x and c is the term without x, each with its sign; b or c can be 0; the letter need not be x; put the terms in order before reading a, b and c; multiplying both sides by -1 gives the same equation.
+- Easy tests: the standard form, why a is not zero, reading c, picking the quadratic equation, a use from the book's list.
+- Medium tests: 4x - 3x² + 2 = 0 in order, 3y² = 192, the value of k that removes the x² term, 7x = 2x².
+- Hard tests: (p² - 9)x² + (p + 3)x + 5 = 0, judging three students on 2x² - 50 = 0, judging the two forms of the marbles equation.
+- Named mistakes: AZERO, COEFF, SIGN, DEGREE, LOOKS, USE.
+
+### 5.2b Is it a quadratic equation? Simplify first, then look at the degree
+- Core idea: remove the brackets, take every term to one side and collect; the equation is quadratic only if an x² term is left and no higher power is left.
+- Must know: (x - 2)² = x² - 4x + 4; (x + 2)³ = x³ + 6x² + 12x + 8; x² on both sides may cancel; x³ on both sides cancels only if the coefficients are equal; an equation with no x term (x² + 7 = 0) is still quadratic.
+- Easy tests: the four parts of Example 2 and the remark after it.
+- Medium tests: Exercise 5.1 item 1 (i), (iii) and (viii), and picking the one that is not quadratic among four.
+- Hard tests: item 1 (vii) (the cubes do not cancel), finding k that removes the x² term, judging "each side has degree 2".
+- Named mistakes: LOOKS, EXPAND, SIGN, CANCEL, DEGREE.
+
+### 5.2c Writing a quadratic equation from words: marbles, consecutive integers, ages
+- Core idea: name one unknown x, write the other quantity in terms of x, make the change the story tells (each loses 5, after 3 years) for both, and set the product equal to the number given.
+- Must know: "together 45" gives 45 - x; the next integer is x + 1 and the next odd integer is x + 2; "26 years older" gives x + 26; product means multiply; the equation depends on what x stands for; the value of x answers only what x stands for.
+- Easy tests: Rajendar's marbles before and after, the marbles equation, the consecutive integers, the mother's age after 3 years.
+- Medium tests: the three equations in standard form, what x = 36 says.
+- Hard tests: consecutive odd integers, the marbles with x taken after the loss, judging an equation that uses the mother's age as x.
+- Named mistakes: SUMPROD, BEFORE, OTHER, EXPAND, SIGN, MEANING.
+
+### 5.2d Writing a quadratic equation from words: right triangle, rectangular plot, train
+- Core idea: a right triangle gives squares that add up to the square of the hypotenuse; an area gives length × breadth; two journeys over the same distance give two times, distance ÷ speed, that differ by the number given.
+- Must know: "one more than twice" is 2x + 1; the slower journey takes the longer time; (x + 5)² = x² + 10x + 25; divide every term; the equation changes when another quantity is taken as the unknown.
+- Easy tests: the longer side, the right-triangle equation, the length of the plot, the area equation, the time of the train.
+- Medium tests: the three equations in standard form (triangle, plot, train) and the train equation with fractions.
+- Hard tests: a right triangle with the longer side as x, the plot with the length as y, judging a train equation written with the time as t.
+- Named mistakes: PYTH, RELREV, MEASURE, TIME, EXPAND, SIGN, HALFSTEP.
