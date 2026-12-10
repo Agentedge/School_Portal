@@ -104,7 +104,7 @@ For a teacher to confirm from the printed book:
 - Easy tests: reading the symbol, true statements about a small set, writing a sentence in symbols, what W stands for.
 - Medium tests: -5 and W, 8/11 and Z, factors of 12, placing -4, a number in Q but not in Z.
 - Hard tests: counting the members of W in the book's list, judging four statements, three conditions on one number.
-- Named mistakes: SWAP, ORDER, ZERO, NUMSET, RATIRR, TEST.
+- Named mistakes: SWAP, ORDER, ZERO, NUMSET, RATIRR, ISSET (added at the back-check), TEST.
 
 ### 2.2c Roster form
 - Core idea: list the elements between brackets { }. The order does not matter and no element is written twice.
@@ -404,3 +404,16 @@ For a teacher to confirm from the printed book:
 - Medium tests: the Do This sets of Block C, factors of 12 and of 18, a set and its subset (the vowels), multiples of 2 and of 3 up to 20.
 - Hard tests: working back from n(A ∪ B) = 8 to the number of common elements, judging "always add" on two pairs of sets, a class survey (at least one game, only cricket).
 - Named mistakes: ADD, MIX, ONLY, DISJ, MISS.
+
+## Back-check
+
+### Block A (10 Dec 2026): tag check 171 of 180, 5 options or tags changed (the blind solve was done when the block was written)
+- 2.2b q1 D ("is the set of"): new named mistake SET-SETS-MEM-ISSET (NOT): reads ∈ as "is" or "is the set of", as if x ∈ A said that x and A are the same thing. It was tagged ORDER, which is about writing the set first or reading "contains".
+- 2.2b: NUMSET description widened to "a fraction or decimal in W or Z", so q5 D (W taken as the rational numbers) stays NUMSET, though the agent found no match; it also settles q10 D (6, fractions and decimals counted in W), where the agent was unsure.
+- 2.2c q9 D: option 2 (counts only the repeated letters; no named mistake) replaced by 3 (MISS: stops before the last letter R). Check line updated.
+- 2.2c q12 B (whole numbers greater than 3.5): tag RULE to MISS. A student who takes it for {4, 5, 6} stops listing too early.
+- 2.2c q12 C (even numbers from 4 to 6): tag MISS to RULE. A student who takes it for {4, 5, 6} uses only part of the rule and forgets "even".
+- 2.2d q10 D: option {1, 2, 5, 10} (needs n = 3, which no named mistake gives) replaced by {1, 2} (BOUND: reads -2 ≤ n ≤ 2 as -2 < n < 2). Check line updated.
+- 2.2e: PATTERN description widened to name "x² = 3 for x² = 9", so q9 D stays PATTERN, though the agent said CHECK: the rule is built on the number instead of its square.
+- Kept: 2.2a q5 D (the vowels are not a set) stays NUMBERS, though the agent found no match: a student who thinks only numbers form a set rejects the vowels; A carries UNKNOWN.
+- Kept: 2.2b q12 A (3) stays SWAP, though the agent said TEST: 3 is in B, so only a student who reads n ∉ B as n ∈ B picks it; B and D carry TEST.
