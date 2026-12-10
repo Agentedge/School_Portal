@@ -64,7 +64,7 @@ and Social Studies wait for the textbooks from the school.
 | 9 Tangents and Secants to a Circle | D | 9.4a, 9.4.1a-9.4.1c | drafted (48) |
 | 10 Mensuration | A | 10.1a-10.1f | drafted (72) |
 | 10 Mensuration | B | 10.2a-10.2d | drafted (48) |
-| 10 Mensuration | C | 10.3a-10.3d | to do |
+| 10 Mensuration | C | 10.3a-10.3d | drafted (48) |
 | 10 Mensuration | D | 10.4a-10.4e | to do |
 | 11 Trigonometry | - | topic list not made yet | to do |
 | 12 Applications of Trigonometry | - | topic list not made yet | to do |
@@ -104,6 +104,8 @@ and Social Studies wait for the textbooks from the school.
 | 10 Natural resources | - | topic list not made yet | to do |
 
 ## Run log (newest first; one line per run: date, block, questions, anything a person must look at)
+
+- 2026-12-10: Maths Ch 10 Block C (volumes of joined solids: the shed with machinery and workers and the iron pillar; the toy of Example 10 and the ice cream shared in Example 11; volume taken away: the pencil, conical holes, the pen stand, the largest cone in a cube; water left or risen: Example 12, the mug, the marbles, the iron ball), 48 questions. Chapter 10 has 168 questions so far; Block D (conversion of solids) is left. Blind solve by a separate agent agreed 48 of 48; one 'which judgement' question whose right option alone showed the formula was evened out, and three stems that printed another question's answer were reworded. A PERSON MUST LOOK: no answers are printed for Exercise 10.3 or the Optional Exercise (the answers used are worked out here); Exercise 10.3 item 2 is garbled online and not used; items 5 and 7 have figures and are asked in words. See the seven points for a teacher under "Block C briefs" in `briefs/class10_mathematics_ch10.md`. This run did Blocks A, B and C of Chapter 10.
 
 - 2026-12-10: Maths Ch 10 Block B (surface areas of joined solids: the hidden faces and Saniya's toy; a cone on a hemisphere, the top of Example 8; a cylinder with rounded or pointed ends, the capsule and the tank; the rocket, joined cubes, a hemisphere cut from a cube, hollows scooped from a cylinder and the golf ball), 48 questions. Chapter 10 has 120 questions so far; Blocks C and D are left. Blind solve by a separate agent agreed 48 of 48; two questions whose right option read as the only complete one were rewritten, and the top of Example 8 no longer gives away its own pieces. A PERSON MUST LOOK: no answers are printed for Exercise 10.2 or the Optional Exercise (the answers used are worked out here); item 5 does not say online whether 8 m is the whole tank or only its cylinder (the question says the whole tank); items 3, 7 and 8 have figures and are asked in words. See the eight points for a teacher under "Block B briefs" in `briefs/class10_mathematics_ch10.md`.
 

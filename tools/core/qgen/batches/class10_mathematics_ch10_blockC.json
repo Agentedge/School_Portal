@@ -1,0 +1,1367 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 10,
+ "chapter_name": "Mensuration",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 10.3 with the shed (p. 260), Examples 10 to 13 (pp. 261-264), Exercise 10.3 items 1 and 3 to 7 (pp. 264-265), Optional Exercise item 2 (p. 272) and What we have discussed (p. 272). The online copy loses every pi sign and prints no answers for Exercise 10.3 or the Optional Exercise (the answers used are worked out here); Exercise 10.3 item 2 is garbled online and is not used. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "C - volumes of combined solids: adding, sharing out, taking away, and water left or risen",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "10.3a",
+   "name": "Volumes add: the shed with its machinery and workers; a cube with a hemisphere; the iron pillar and its weight (pp. 260, 272; Exercise 10.3 item 1)",
+   "seq": 11,
+   "mistakes": [
+    {
+     "code": "MEN-VADD-HALF",
+     "short": "STEP",
+     "text": "Uses a whole cylinder for a half-cylinder roof, or a whole sphere for a hemisphere"
+    },
+    {
+     "code": "MEN-VADD-UNIT",
+     "short": "UNIT",
+     "text": "Mixes units: adds a length in m to one in cm, or does not change g to kg"
+    },
+    {
+     "code": "MEN-VADD-SUB",
+     "short": "STEP",
+     "text": "Forgets to take away what fills part of the space (the machinery, the workers), or adds it, or adds where it should take away"
+    },
+    {
+     "code": "MEN-VADD-THIRD",
+     "short": "CON",
+     "text": "Forgets the 1/3 in the volume of a cone, or uses 1/2"
+    },
+    {
+     "code": "MEN-VADD-DIAM",
+     "short": "CE",
+     "text": "Uses the diameter in place of the radius"
+    },
+    {
+     "code": "MEN-VADD-PART",
+     "short": "CON",
+     "text": "Leaves out one of the solids, or counts a solid that is not part of what is asked"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What we have discussed (p. 272): how is the volume of an object made of two or more solids found?",
+     "hint": "Think of the space each solid fills.",
+     "opts": [
+      [
+       "Add the volumes of the solids it is made of",
+       null
+      ],
+      [
+       "Add the volumes and take away the area of each joined face",
+       "MEN-VADD-SUB"
+      ],
+      [
+       "Take the volume of the largest solid only",
+       "MEN-VADD-PART"
+      ],
+      [
+       "Add the total surface areas of the solids",
+       "MEN-VADD-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The shed on p. 260 has a roof that is half of a cylinder of diameter 7 m and length 15 m. Find the volume under the roof. (Use pi = 22/7.)",
+     "hint": "Half of pi r² l with r = 3.5 m.",
+     "check": "isclose(0.5*22/7*3.5**2*15, 288.75) and isclose(22/7*3.5**2*15, 577.5) and isclose(0.5*22/7*7**2*15, 1155) and isclose(22/7*7**2*15, 2310)",
+     "opts": [
+      [
+       "577.5 m³",
+       "MEN-VADD-HALF"
+      ],
+      [
+       "1155 m³",
+       "MEN-VADD-DIAM"
+      ],
+      [
+       "2310 m³",
+       "MEN-VADD-DIAM"
+      ],
+      [
+       "288.75 m³",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A solid is a cube of side 4 cm with a hemisphere of radius 2 cm on its top face. Find its volume. (Use pi = 22/7.)",
+     "hint": "Cube a³ + hemisphere 2/3 pi r³.",
+     "check": "isclose(64 + 2/3*22/7*8, 80.76, abs_tol=0.01) and isclose(64 + 4/3*22/7*8, 97.52, abs_tol=0.01) and isclose(64 + 2/3*22/7*64, 198.10, abs_tol=0.01)",
+     "opts": [
+      [
+       "About 97.52 cm³",
+       "MEN-VADD-HALF"
+      ],
+      [
+       "About 198.10 cm³",
+       "MEN-VADD-DIAM"
+      ],
+      [
+       "64 cm³",
+       "MEN-VADD-PART"
+      ],
+      [
+       "About 80.76 cm³",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 10.3 item 1 (p. 264): the iron pillar has a cone of height 42 cm and base diameter 20 cm on top. Find the volume of the cone. (Use pi = 22/7.)",
+     "hint": "r = 10 cm; 1/3 pi r² h.",
+     "check": "isclose(22/7*100*42/3, 4400) and isclose(22/7*100*42, 13200) and isclose(22/7*400*42/3, 17600) and isclose(22/7*100*42/2, 6600)",
+     "opts": [
+      [
+       "4400 cm³",
+       null
+      ],
+      [
+       "13200 cm³",
+       "MEN-VADD-THIRD"
+      ],
+      [
+       "17600 cm³",
+       "MEN-VADD-DIAM"
+      ],
+      [
+       "6600 cm³",
+       "MEN-VADD-THIRD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 10.3 item 1 (p. 264): the cylinder of the iron pillar is 2.8 m high and 20 cm across. Find the volume of the cylinder part in cm³. (Use pi = 22/7.)",
+     "hint": "r = 10 cm and h = 280 cm.",
+     "check": "isclose(22/7*100*280, 88000) and isclose(22/7*100*2.8, 880) and isclose(22/7*400*280, 352000) and isclose(88000 + 4400, 92400)",
+     "opts": [
+      [
+       "880 cm³",
+       "MEN-VADD-UNIT"
+      ],
+      [
+       "352000 cm³",
+       "MEN-VADD-DIAM"
+      ],
+      [
+       "88000 cm³",
+       null
+      ],
+      [
+       "92400 cm³",
+       "MEN-VADD-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 10.3 item 1 (p. 264): an iron pillar is a cylinder 2.8 m high and 20 cm across, with a cone 42 cm high of the same base on top. Find the volume of iron. (Use pi = 22/7.)",
+     "hint": "Cylinder (h = 280 cm) + cone, both of radius 10 cm.",
+     "check": "isclose(22/7*100*280 + 22/7*100*42/3, 92400) and isclose(22/7*100*280 + 22/7*100*42, 101200) and isclose(22/7*400*280 + 22/7*400*42/3, 369600)",
+     "opts": [
+      [
+       "88000 cm³",
+       "MEN-VADD-PART"
+      ],
+      [
+       "101200 cm³",
+       "MEN-VADD-THIRD"
+      ],
+      [
+       "369600 cm³",
+       "MEN-VADD-DIAM"
+      ],
+      [
+       "92400 cm³",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 10.3 item 1 (p. 264): an iron pillar is a cylinder 2.8 m high and 20 cm across, with a cone 42 cm high of the same base on top. 1 cm³ of iron weighs 7.5 g. Find the weight of the pillar. (Use pi = 22/7.)",
+     "hint": "Volume of the cylinder (h = 280 cm) and the cone, x 7.5 g, then 1000 g = 1 kg.",
+     "check": "92400*7.5 == 693000 and 693000/1000 == 693 and 88000*7.5/1000 == 660 and 101200*7.5/1000 == 759",
+     "opts": [
+      [
+       "693000 kg",
+       "MEN-VADD-UNIT"
+      ],
+      [
+       "660 kg",
+       "MEN-VADD-PART"
+      ],
+      [
+       "693 kg",
+       null
+      ],
+      [
+       "759 kg",
+       "MEN-VADD-THIRD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A shed is a cuboid 20 m long, 10 m wide and 6 m high, with a roof that is half of a cylinder of diameter 10 m and length 20 m. Find the volume of the shed. (Use pi = 3.14.)",
+     "hint": "Cuboid lbh + half of pi r² l with r = 5 m.",
+     "check": "20*10*6 == 1200 and isclose(1200 + 0.5*3.14*25*20, 1985) and isclose(1200 + 3.14*25*20, 2770) and isclose(1200 + 0.5*3.14*100*20, 4340)",
+     "opts": [
+      [
+       "2770 m³",
+       "MEN-VADD-HALF"
+      ],
+      [
+       "1985 m³",
+       null
+      ],
+      [
+       "4340 m³",
+       "MEN-VADD-DIAM"
+      ],
+      [
+       "1200 m³",
+       "MEN-VADD-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A factory hall holds 2400 m³ when empty. Machinery inside takes up 450 m³, and 30 workers take up 0.08 m³ each (as in the shed on p. 260). How much air is left?",
+     "hint": "Take away the machinery and all 30 workers.",
+     "check": "isclose(30*0.08, 2.4) and isclose(2400 - 450 - 2.4, 1947.6) and isclose(2400 - 450, 1950) and isclose(2400 + 450 + 2.4, 2852.4)",
+     "opts": [
+      [
+       "1950 m³",
+       "MEN-VADD-SUB"
+      ],
+      [
+       "1947.6 m³",
+       null
+      ],
+      [
+       "2400 m³",
+       "MEN-VADD-SUB"
+      ],
+      [
+       "2852.4 m³",
+       "MEN-VADD-SUB"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A solid is a cylinder of radius 7 cm with a hemisphere of radius 7 cm on top. Its volume is about 2874.67 cm³. Find the height of the cylinder. (Use pi = 22/7.)",
+     "hint": "Work backwards: take away the hemisphere (2/3 pi r³), then divide by pi r² = 154.",
+     "check": "isclose(2/3*22/7*343, 718.67, abs_tol=0.01) and isclose((2874.67 - 718.67)/154, 14) and isclose((2874.67 - 1437.33)/154, 9.33, abs_tol=0.01) and isclose(2874.67/154, 18.67, abs_tol=0.01) and isclose((2874.67 + 718.67)/154, 23.33, abs_tol=0.01)",
+     "opts": [
+      [
+       "About 9.33 cm",
+       "MEN-VADD-HALF"
+      ],
+      [
+       "About 18.67 cm",
+       "MEN-VADD-PART"
+      ],
+      [
+       "About 23.33 cm",
+       "MEN-VADD-SUB"
+      ],
+      [
+       "14 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The shed on p. 260 is a cuboid 15 m x 7 m x 8 m with a roof that is half of a cylinder of diameter 7 m and length 15 m. Machinery takes up 300 m³ and 20 workers take up 0.08 m³ each. How much air is in the shed? (Use pi = 22/7.)",
+     "hint": "Cuboid + half-cylinder, then take away the machinery and the workers.",
+     "check": "15*7*8 == 840 and isclose(840 + 0.5*22/7*3.5**2*15 - 300 - 20*0.08, 827.15) and isclose(840 + 22/7*3.5**2*15 - 301.6, 1115.9) and isclose(840 + 288.75 - 300, 828.75) and isclose(840 - 301.6, 538.4)",
+     "opts": [
+      [
+       "1115.9 m³",
+       "MEN-VADD-HALF"
+      ],
+      [
+       "828.75 m³",
+       "MEN-VADD-SUB"
+      ],
+      [
+       "827.15 m³",
+       null
+      ],
+      [
+       "538.4 m³",
+       "MEN-VADD-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A pillar is a cylinder of radius 7 cm and height 1.5 m with a cone of height 21 cm on top. Ravi writes: volume = 22/7 x 7² x 1.5 + 1/3 x 22/7 x 7² x 21 = 1309 cm³. Which judgement is right?",
+     "hint": "Are all the lengths in the same unit?",
+     "check": "isclose(22/7*49*1.5 + 22/7*49*21/3, 1309) and isclose(22/7*49*150 + 22/7*49*21/3, 24178) and isclose(22/7*49*150 + 22/7*49*21, 26334) and isclose(22/7*49*150, 23100)",
+     "opts": [
+      [
+       "Ravi is wrong: 1.5 m must first be changed to 150 cm; the volume is 24178 cm³",
+       null
+      ],
+      [
+       "Ravi is right: the volume is 1309 cm³",
+       "MEN-VADD-UNIT"
+      ],
+      [
+       "Ravi is wrong: after changing 1.5 m to 150 cm, the cone needs no 1/3, so it is 26334 cm³",
+       "MEN-VADD-THIRD"
+      ],
+      [
+       "Ravi is wrong: after changing 1.5 m to 150 cm, only the cylinder counts, so it is 23100 cm³",
+       "MEN-VADD-PART"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "10.3b",
+   "name": "Toys of three solids and sharing out: the toy of Example 10 and the ice cream of Example 11 (pp. 261-263)",
+   "seq": 12,
+   "mistakes": [
+    {
+     "code": "MEN-TOY-PART",
+     "short": "CON",
+     "text": "Leaves out a part, counts a part twice, or uses a whole sphere for the hemisphere"
+    },
+    {
+     "code": "MEN-TOY-THIRD",
+     "short": "CON",
+     "text": "Puts the 1/3 on the wrong solid, or leaves it out of the cone (or uses 1/2)"
+    },
+    {
+     "code": "MEN-TOY-DIAM",
+     "short": "CE",
+     "text": "Uses the diameter in place of the radius"
+    },
+    {
+     "code": "MEN-TOY-SHARE",
+     "short": "STEP",
+     "text": "Forgets to divide by the number of children, or to multiply one share by it"
+    },
+    {
+     "code": "MEN-TOY-ROOT",
+     "short": "CE",
+     "text": "From x³ = 27 takes x = 9 (dividing by 3), or gives the radius when the diameter is asked"
+    },
+    {
+     "code": "MEN-TOY-HEIGHT",
+     "short": "STEP",
+     "text": "Gets the cone's height wrong from 'twice the diameter of its base' (uses 2x or 8x instead of 4x)"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 10 (p. 261): the toy's cone has radius 2.1 cm and height 7 cm. Find the volume of the cone. (Use pi = 22/7.)",
+     "hint": "1/3 pi r² h.",
+     "check": "isclose(22/7*2.1**2*7/3, 32.34) and isclose(22/7*2.1**2*7, 97.02) and isclose(22/7*4.2**2*7/3, 129.36) and isclose(22/7*2.1**2*7/2, 48.51)",
+     "opts": [
+      [
+       "97.02 cm³",
+       "MEN-TOY-THIRD"
+      ],
+      [
+       "129.36 cm³",
+       "MEN-TOY-DIAM"
+      ],
+      [
+       "32.34 cm³",
+       null
+      ],
+      [
+       "48.51 cm³",
+       "MEN-TOY-THIRD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 10 (p. 261): the toy's cylinder has radius 2.1 cm and height 12 cm. Find the volume of the cylinder. (Use pi = 22/7.)",
+     "hint": "pi r² h; a cylinder has no 1/3.",
+     "check": "isclose(22/7*2.1**2*12, 166.32) and isclose(22/7*4.2**2*12, 665.28) and isclose(22/7*2.1**2*12/3, 55.44) and isclose(166.32 + 2/3*22/7*2.1**3, 185.724)",
+     "opts": [
+      [
+       "166.32 cm³",
+       null
+      ],
+      [
+       "665.28 cm³",
+       "MEN-TOY-DIAM"
+      ],
+      [
+       "55.44 cm³",
+       "MEN-TOY-THIRD"
+      ],
+      [
+       "185.724 cm³",
+       "MEN-TOY-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 10 (p. 261): the toy's hemisphere has radius 2.1 cm. Find its volume. (Use pi = 22/7.)",
+     "hint": "2/3 pi r³.",
+     "check": "isclose(2/3*22/7*2.1**3, 19.404) and isclose(4/3*22/7*2.1**3, 38.808) and isclose(2/3*22/7*4.2**3, 155.232) and isclose(1/3*22/7*2.1**3, 9.702)",
+     "opts": [
+      [
+       "38.808 cm³",
+       "MEN-TOY-PART"
+      ],
+      [
+       "155.232 cm³",
+       "MEN-TOY-DIAM"
+      ],
+      [
+       "9.702 cm³",
+       "MEN-TOY-THIRD"
+      ],
+      [
+       "19.404 cm³",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Example 11 (p. 262): each child gets a cone of ice cream with a hemisphere on top. The cone's height is twice the diameter of its base. If the base radius is x, what is the cone's height?",
+     "hint": "The diameter is 2x; twice that is ...",
+     "opts": [
+      [
+       "2x",
+       "MEN-TOY-HEIGHT"
+      ],
+      [
+       "x",
+       "MEN-TOY-HEIGHT"
+      ],
+      [
+       "4x",
+       null
+      ],
+      [
+       "8x",
+       "MEN-TOY-HEIGHT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 11 (p. 262): the ice cream fills a cylindrical container of diameter 12 cm and height 15 cm. Find its volume in terms of pi.",
+     "hint": "r = 6 cm; pi r² h.",
+     "check": "6**2*15 == 540 and 12**2*15 == 2160 and 540/3 == 180 and 540/10 == 54",
+     "opts": [
+      [
+       "540 pi cm³",
+       null
+      ],
+      [
+       "2160 pi cm³",
+       "MEN-TOY-DIAM"
+      ],
+      [
+       "180 pi cm³",
+       "MEN-TOY-THIRD"
+      ],
+      [
+       "54 pi cm³",
+       "MEN-TOY-SHARE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Example 11 (p. 262): one child's ice cream is a cone of base radius x, whose height is twice the diameter of its base, with a hemisphere of radius x on top. Find its volume.",
+     "hint": "Write the cone's height in terms of x first; then cone + hemisphere.",
+     "check": "isclose(1/3*4 + 2/3, 2) and isclose(4 + 2/3, 14/3) and isclose(1/3*8 + 2/3, 10/3)",
+     "opts": [
+      [
+       "14/3 pi x³",
+       "MEN-TOY-THIRD"
+      ],
+      [
+       "2 pi x³",
+       null
+      ],
+      [
+       "4/3 pi x³",
+       "MEN-TOY-PART"
+      ],
+      [
+       "10/3 pi x³",
+       "MEN-TOY-HEIGHT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Example 11 (p. 262): ice cream fills a cylindrical container of diameter 12 cm and height 15 cm. It is shared equally among 10 children in cones with a hemisphere of ice cream on top; each cone's height is twice the diameter of its base. Find the diameter of the ice cream cone.",
+     "hint": "Container pi x 6² x 15; one share = cone (height 4x) + hemisphere; 10 shares fill the container.",
+     "check": "isclose(540/20, 27) and isclose(27**(1/3), 3) and 2*3 == 6 and 27/3 == 9 and isclose(2*(540/2)**(1/3), 12.93, abs_tol=0.01)",
+     "opts": [
+      [
+       "3 cm",
+       "MEN-TOY-ROOT"
+      ],
+      [
+       "18 cm",
+       "MEN-TOY-ROOT"
+      ],
+      [
+       "6 cm",
+       null
+      ],
+      [
+       "About 12.93 cm",
+       "MEN-TOY-SHARE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Example 10 (p. 261): a toy is a cylinder of radius 2.1 cm and height 12 cm with a cone of height 7 cm on one end and a hemisphere on the other, all of radius 2.1 cm. Find the volume of the toy. (Use pi = 22/7.)",
+     "hint": "Cone + cylinder + hemisphere.",
+     "check": "isclose(22/7*2.1**2*7/3 + 22/7*2.1**2*12 + 2/3*22/7*2.1**3, 218.064) and isclose(32.34 + 166.32 + 38.808, 237.468) and isclose(97.02 + 166.32 + 19.404, 282.744) and isclose(129.36 + 665.28 + 155.232, 949.872)",
+     "opts": [
+      [
+       "237.468 cm³",
+       "MEN-TOY-PART"
+      ],
+      [
+       "282.744 cm³",
+       "MEN-TOY-THIRD"
+      ],
+      [
+       "949.872 cm³",
+       "MEN-TOY-DIAM"
+      ],
+      [
+       "218.064 cm³",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A toy is a cylinder of radius 3.5 cm and height 10 cm with a cone of height 6 cm on one end and a hemisphere on the other, all of radius 3.5 cm. Find the volume of the toy. (Use pi = 22/7.)",
+     "hint": "Cone 1/3 pi r² h + cylinder pi r² h + hemisphere 2/3 pi r³.",
+     "check": "isclose(22/7*3.5**2*6/3 + 22/7*3.5**2*10 + 2/3*22/7*3.5**3, 551.83, abs_tol=0.01) and isclose(77 + 385 + 4/3*22/7*3.5**3, 641.67, abs_tol=0.01) and isclose(231 + 385 + 2/3*22/7*3.5**3, 705.83, abs_tol=0.01) and isclose(22/7*49*6/3 + 22/7*49*10 + 2/3*22/7*343, 2566.67, abs_tol=0.01)",
+     "opts": [
+      [
+       "About 641.67 cm³",
+       "MEN-TOY-PART"
+      ],
+      [
+       "About 551.83 cm³",
+       null
+      ],
+      [
+       "About 705.83 cm³",
+       "MEN-TOY-THIRD"
+      ],
+      [
+       "About 2566.67 cm³",
+       "MEN-TOY-DIAM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A cylinder of radius 7 cm and height 14 cm is full of ice cream. It is shared out in cones of radius 3.5 cm, each with a hemisphere of ice cream on top; each cone is twice as high as the diameter of its base. How many children get one each? (Use pi = 22/7.)",
+     "hint": "Cone height 14 cm; one share = 1/3 pi r²(4r) + 2/3 pi r³ = 2 pi r³.",
+     "check": "isclose(22/7*49*14, 2156) and isclose(2*22/7*3.5**3, 269.5) and isclose(2156/269.5, 8) and int(2156/(14/3*22/7*3.5**3)) == 3 and isclose(2156/(4/3*22/7*3.5**3), 12) and isclose(2156/(2*22/7*7**3), 1)",
+     "opts": [
+      [
+       "8 children",
+       null
+      ],
+      [
+       "3 children",
+       "MEN-TOY-THIRD"
+      ],
+      [
+       "12 children",
+       "MEN-TOY-PART"
+      ],
+      [
+       "1 child",
+       "MEN-TOY-DIAM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A toy is a cylinder of radius 7 cm with a cone of height 9 cm on one end and a hemisphere on the other, all of radius 7 cm. Its volume is about 4260.67 cm³. Find the height of the cylinder. (Use pi = 22/7.)",
+     "hint": "Work backwards: take away the cone (462) and the hemisphere (about 718.67), then divide by pi r² = 154.",
+     "check": "isclose(22/7*49*9/3, 462) and isclose((4260.67 - 462 - 718.67)/154, 20) and isclose((4260.67 - 462 - 1437.33)/154, 15.33, abs_tol=0.01) and isclose((4260.67 - 1386 - 718.67)/154, 14) and isclose((4260.67 - 718.67)/154, 23)",
+     "opts": [
+      [
+       "About 15.33 cm",
+       "MEN-TOY-PART"
+      ],
+      [
+       "20 cm",
+       null
+      ],
+      [
+       "14 cm",
+       "MEN-TOY-THIRD"
+      ],
+      [
+       "23 cm",
+       "MEN-TOY-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A cylinder of radius 4 cm and height 8 cm is full of ice cream, shared equally among 8 children in cones with hemispherical tops; each cone is twice as high as the diameter of its base. Gopi finds x³ = 8 and writes 'the diameter is 2 cm'. Which judgement is right?",
+     "hint": "What does x stand for in the working?",
+     "check": "16*8 == 128 and 8*2 == 16 and 128/16 == 8 and isclose(8**(1/3), 2) and isclose(64**(1/3), 4)",
+     "opts": [
+      [
+       "Gopi is right: x³ = 8 gives x = 2 cm, and x is the diameter",
+       "MEN-TOY-ROOT"
+      ],
+      [
+       "Gopi is wrong: x³ = 8 gives the radius x = 2 cm, so the diameter is 4 cm",
+       null
+      ],
+      [
+       "Gopi is wrong: x³ = 8 gives x = 8/3 cm, so the diameter is about 5.33 cm",
+       "MEN-TOY-ROOT"
+      ],
+      [
+       "Gopi is wrong: there is no need to share among 8, so x³ = 64 and the diameter is 8 cm",
+       "MEN-TOY-SHARE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "10.3c",
+   "name": "Volume taken away: the sharpened pencil (Example 13), conical holes in a cylinder (Exercise 10.3 item 5), the pen stand (item 7), the largest cone cut from a cube (item 3) (pp. 264-265)",
+   "seq": 13,
+   "mistakes": [
+    {
+     "code": "MEN-SUB-ADD",
+     "short": "STEP",
+     "text": "Adds the volume that is taken away instead of subtracting it"
+    },
+    {
+     "code": "MEN-SUB-COUNT",
+     "short": "STEP",
+     "text": "Takes away only one hole or depression when there are two or three"
+    },
+    {
+     "code": "MEN-SUB-THIRD",
+     "short": "CON",
+     "text": "Forgets the 1/3 in the volume of a cone, or uses 1/2"
+    },
+    {
+     "code": "MEN-SUB-DIAM",
+     "short": "CE",
+     "text": "Uses the diameter in place of the radius"
+    },
+    {
+     "code": "MEN-SUB-LARGEST",
+     "short": "CON",
+     "text": "For the largest cone in a cube, takes the radius equal to the edge, or the height as half the edge"
+    },
+    {
+     "code": "MEN-SUB-PEEL",
+     "short": "CON",
+     "text": "Takes the removed part as the answer (the cone, for the pencil's shavings), or the whole solid, instead of whole minus removed"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Example 13 (p. 264): a pencil (a cylinder) is sharpened to a conical tip. What is the volume of the shavings (the peel)?",
+     "hint": "Before sharpening, the tip was a cylinder of the same length.",
+     "opts": [
+      [
+       "The volume of the cone of the tip",
+       "MEN-SUB-PEEL"
+      ],
+      [
+       "The volume of a cylinder as long as the tip",
+       "MEN-SUB-PEEL"
+      ],
+      [
+       "The volume of a cylinder as long as the tip, plus the volume of the cone",
+       "MEN-SUB-ADD"
+      ],
+      [
+       "The volume of a cylinder as long as the tip, minus the volume of the cone",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 10.3 item 3 (p. 264): the largest right circular cone is cut from a cube of edge 7 cm. What are its base radius and height?",
+     "hint": "The base fits inside a face; the tip touches the opposite face.",
+     "check": "7/2 == 3.5 and 7 == 7",
+     "opts": [
+      [
+       "Radius 3.5 cm, height 7 cm",
+       null
+      ],
+      [
+       "Radius 7 cm, height 7 cm",
+       "MEN-SUB-LARGEST"
+      ],
+      [
+       "Radius 3.5 cm, height 3.5 cm",
+       "MEN-SUB-LARGEST"
+      ],
+      [
+       "Radius 7 cm, height 3.5 cm",
+       "MEN-SUB-LARGEST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 10.3 item 3 (p. 264): find the volume of the largest right circular cone that can be cut from a cube of edge 7 cm. (Use pi = 22/7.)",
+     "hint": "r = 3.5 cm, h = 7 cm; 1/3 pi r² h.",
+     "check": "isclose(22/7*3.5**2*7/3, 89.83, abs_tol=0.01) and isclose(22/7*3.5**2*7, 269.5) and isclose(22/7*49*7/3, 359.33, abs_tol=0.01) and isclose(22/7*3.5**2*3.5/3, 44.92, abs_tol=0.01)",
+     "opts": [
+      [
+       "269.5 cm³",
+       "MEN-SUB-THIRD"
+      ],
+      [
+       "About 89.83 cm³",
+       null
+      ],
+      [
+       "About 359.33 cm³",
+       "MEN-SUB-LARGEST"
+      ],
+      [
+       "About 44.92 cm³",
+       "MEN-SUB-LARGEST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 10.3 item 5 (p. 265): a conical hole of radius 3 cm and depth 4 cm is cut in a cylinder. Find the volume of ONE hole. (Use pi = 22/7.)",
+     "hint": "1/3 pi r² h.",
+     "check": "isclose(22/7*9*4/3, 37.71, abs_tol=0.01) and isclose(22/7*9*4, 113.14, abs_tol=0.01) and isclose(22/7*36*4/3, 150.86, abs_tol=0.01) and isclose(22/7*9*4/2, 56.57, abs_tol=0.01)",
+     "opts": [
+      [
+       "About 113.14 cm³",
+       "MEN-SUB-THIRD"
+      ],
+      [
+       "About 150.86 cm³",
+       "MEN-SUB-DIAM"
+      ],
+      [
+       "About 37.71 cm³",
+       null
+      ],
+      [
+       "About 56.57 cm³",
+       "MEN-SUB-THIRD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 10.3 item 7 (p. 265): a pen stand has conical depressions of radius 0.5 cm and depth 1.4 cm. Find the volume of ONE depression. (Use pi = 22/7.)",
+     "hint": "1/3 pi r² h with r = 0.5.",
+     "check": "isclose(22/7*0.25*1.4/3, 0.37, abs_tol=0.005) and isclose(22/7*0.25*1.4, 1.1) and isclose(22/7*1*1.4/3, 1.47, abs_tol=0.005) and isclose(22/7*0.25*1.4/2, 0.55)",
+     "opts": [
+      [
+       "About 0.37 cm³",
+       null
+      ],
+      [
+       "1.1 cm³",
+       "MEN-SUB-THIRD"
+      ],
+      [
+       "About 1.47 cm³",
+       "MEN-SUB-DIAM"
+      ],
+      [
+       "0.55 cm³",
+       "MEN-SUB-THIRD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 10.3 item 5 (p. 265): a solid cylinder is 10 cm high and 7 cm across. Two equal conical holes, each of radius 3 cm and depth 4 cm, are cut in it. Find the volume of what is left. (Use pi = 22/7.)",
+     "hint": "Cylinder (r = 3.5) minus two cones.",
+     "check": "isclose(22/7*3.5**2*10, 385) and isclose(385 - 2*22/7*9*4/3, 309.57, abs_tol=0.01) and isclose(385 - 22/7*9*4/3, 347.29, abs_tol=0.01) and isclose(385 + 2*22/7*9*4/3, 460.43, abs_tol=0.01) and isclose(385 - 2*22/7*9*4, 158.71, abs_tol=0.01)",
+     "opts": [
+      [
+       "About 347.29 cm³",
+       "MEN-SUB-COUNT"
+      ],
+      [
+       "About 309.57 cm³",
+       null
+      ],
+      [
+       "About 460.43 cm³",
+       "MEN-SUB-ADD"
+      ],
+      [
+       "About 158.71 cm³",
+       "MEN-SUB-THIRD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 10.3 item 7 (p. 265): a wooden pen stand is a cuboid 15 cm x 10 cm x 3.5 cm with three conical depressions, each of radius 0.5 cm and depth 1.4 cm. Find the volume of wood. (Use pi = 22/7.)",
+     "hint": "Cuboid minus three cones.",
+     "check": "15*10*3.5 == 525 and isclose(525 - 3*22/7*0.25*1.4/3, 523.9) and isclose(525 - 22/7*0.25*1.4/3, 524.63, abs_tol=0.01) and isclose(525 + 3*22/7*0.25*1.4/3, 526.1) and isclose(525 - 3*22/7*0.25*1.4, 521.7)",
+     "opts": [
+      [
+       "About 524.63 cm³",
+       "MEN-SUB-COUNT"
+      ],
+      [
+       "526.1 cm³",
+       "MEN-SUB-ADD"
+      ],
+      [
+       "523.9 cm³",
+       null
+      ],
+      [
+       "521.7 cm³",
+       "MEN-SUB-THIRD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Example 13 (p. 264): a pencil 1 cm across is sharpened to a conical tip 2 cm long. Find the volume of the shavings, to two decimal places. (Use pi = 355/113.)",
+     "hint": "Cylinder of length 2 cm minus the cone: that leaves 2/3 pi r² h.",
+     "check": "isclose(2/3*355/113*0.25*2, 1.05, abs_tol=0.005) and isclose(1/3*355/113*0.25*2, 0.52, abs_tol=0.005) and isclose(355/113*0.25*2, 1.57, abs_tol=0.005) and isclose(4/3*355/113*0.25*2, 2.09, abs_tol=0.005)",
+     "opts": [
+      [
+       "0.52 cm³",
+       "MEN-SUB-PEEL"
+      ],
+      [
+       "1.57 cm³",
+       "MEN-SUB-PEEL"
+      ],
+      [
+       "2.09 cm³",
+       "MEN-SUB-ADD"
+      ],
+      [
+       "1.05 cm³",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A solid cylinder of radius 6 cm and height 10 cm has a conical hollow of the same radius and height dug out of it. Find the volume left. (Use pi = 22/7.)",
+     "hint": "pi r² h - 1/3 pi r² h = 2/3 pi r² h.",
+     "check": "isclose(2/3*22/7*36*10, 754.29, abs_tol=0.01) and isclose(4/3*22/7*36*10, 1508.57, abs_tol=0.01) and isclose(1/3*22/7*36*10, 377.14, abs_tol=0.01) and isclose(22/7*36*10 - 22/7*36*10, 0)",
+     "opts": [
+      [
+       "About 1508.57 cm³",
+       "MEN-SUB-ADD"
+      ],
+      [
+       "About 377.14 cm³",
+       "MEN-SUB-PEEL"
+      ],
+      [
+       "Nothing is left",
+       "MEN-SUB-THIRD"
+      ],
+      [
+       "About 754.29 cm³",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A solid cylinder of radius 7 cm and height 12 cm has two equal conical holes, each of radius 3.5 cm, cut in it. The volume left is 1694 cm³. Find the depth of each hole. (Use pi = 22/7.)",
+     "hint": "Work backwards: the two holes together are 1848 - 1694 = 154 cm³; one hole is 77 cm³ = 1/3 pi r² h.",
+     "check": "isclose(22/7*49*12, 1848) and isclose((1848 - 1694)/2/(22/7*3.5**2/3), 6) and isclose((1848 - 1694)/(22/7*3.5**2/3), 12) and isclose((1848 - 1694)/2/(22/7*3.5**2), 2) and isclose((1848 - 1694)/2/(22/7*49/3), 1.5)",
+     "opts": [
+      [
+       "12 cm",
+       "MEN-SUB-COUNT"
+      ],
+      [
+       "6 cm",
+       null
+      ],
+      [
+       "2 cm",
+       "MEN-SUB-THIRD"
+      ],
+      [
+       "1.5 cm",
+       "MEN-SUB-DIAM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The largest right circular cone is cut from a cube of edge a. What fraction of the cube's volume is the cone? (Use pi = 22/7.)",
+     "hint": "r = a/2, h = a: cone = 1/3 pi (a/2)² a = pi a³ / 12.",
+     "check": "isclose((22/7)/12, 11/42) and isclose((22/7)/3, 22/21) and isclose((22/7)/4, 11/14) and isclose((22/7)/24, 11/84)",
+     "opts": [
+      [
+       "11/42 (about 0.26)",
+       null
+      ],
+      [
+       "22/21 (about 1.05)",
+       "MEN-SUB-LARGEST"
+      ],
+      [
+       "11/14 (about 0.79)",
+       "MEN-SUB-THIRD"
+      ],
+      [
+       "11/84 (about 0.13)",
+       "MEN-SUB-LARGEST"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A pencil 1.4 cm across is sharpened to a conical tip 3 cm long. Hema says the volume of the shavings is 1/3 pi r² h = 1.54 cm³. Which judgement is right? (Use pi = 22/7.)",
+     "hint": "What was there before sharpening, and what is left?",
+     "check": "isclose(22/7*0.49*3, 4.62) and isclose(2/3*22/7*0.49*3, 3.08) and isclose(1/3*22/7*0.49*3, 1.54) and isclose(4/3*22/7*0.49*3, 6.16)",
+     "opts": [
+      [
+       "Hema is right: the shavings are the cone of the tip, 1.54 cm³",
+       "MEN-SUB-PEEL"
+      ],
+      [
+       "Hema is wrong: the shavings are the whole cylinder of length 3 cm, 4.62 cm³",
+       "MEN-SUB-PEEL"
+      ],
+      [
+       "Hema is wrong: the shavings are the cylinder of length 3 cm minus the cone, 3.08 cm³",
+       null
+      ],
+      [
+       "Hema is wrong: the shavings are the cylinder of length 3 cm plus the cone, 6.16 cm³",
+       "MEN-SUB-ADD"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "10.3d",
+   "name": "Water left or water risen: Example 12; the mug (Exercise 10.3 item 4); marbles in a beaker (item 6); the iron ball (Optional Exercise item 2) (pp. 263-265, 272)",
+   "seq": 14,
+   "mistakes": [
+    {
+     "code": "MEN-WAT-ADD",
+     "short": "STEP",
+     "text": "Adds the solid's volume to the water instead of taking it away"
+    },
+    {
+     "code": "MEN-WAT-RISE",
+     "short": "CON",
+     "text": "Uses the whole depth of the water (or the new depth) instead of the rise in level"
+    },
+    {
+     "code": "MEN-WAT-PART",
+     "short": "CON",
+     "text": "Leaves out a part of the solid, or uses a whole sphere for a hemisphere"
+    },
+    {
+     "code": "MEN-WAT-DIAM",
+     "short": "CE",
+     "text": "Uses the diameter in place of the radius"
+    },
+    {
+     "code": "MEN-WAT-ROOT",
+     "short": "CE",
+     "text": "From R³ = 729 takes R = 243 (dividing by 3), or gives the wrong root"
+    },
+    {
+     "code": "MEN-WAT-THIRD",
+     "short": "CON",
+     "text": "Forgets the 1/3 in the volume of a cone"
+    },
+    {
+     "code": "MEN-WAT-FORM",
+     "short": "CE",
+     "text": "Uses a wrong formula: 4 pi r³ or 4 pi r² for a sphere, or 2 pi r h for the water in a cylinder"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A cylinder is full of water. A solid is lowered into it until it is under water, and the water that spills is thrown away. How much water is left in the cylinder?",
+     "hint": "The solid pushes out as much water as its own volume.",
+     "opts": [
+      [
+       "The volume of the cylinder plus the volume of the solid",
+       "MEN-WAT-ADD"
+      ],
+      [
+       "The volume of the cylinder: the water does not change",
+       "MEN-WAT-ADD"
+      ],
+      [
+       "The volume of the cylinder minus the volume of the solid",
+       null
+      ],
+      [
+       "The volume of the solid",
+       "MEN-WAT-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 12 (p. 263): a solid is a cone of radius 2 cm and height 4 cm on a hemisphere of radius 2 cm. Find its volume. (Use pi = 22/7.)",
+     "hint": "1/3 pi r² h + 2/3 pi r³ = 16 pi/3 + 16 pi/3.",
+     "check": "isclose(22/7*4*4/3 + 2/3*22/7*8, 33.52, abs_tol=0.01) and isclose(22/7*4*4/3 + 4/3*22/7*8, 50.29, abs_tol=0.01) and isclose(22/7*4*4 + 2/3*22/7*8, 67.05, abs_tol=0.01) and isclose(22/7*4*4/3, 16.76, abs_tol=0.01)",
+     "opts": [
+      [
+       "About 50.29 cm³",
+       "MEN-WAT-PART"
+      ],
+      [
+       "About 67.05 cm³",
+       "MEN-WAT-THIRD"
+      ],
+      [
+       "About 33.52 cm³",
+       null
+      ],
+      [
+       "About 16.76 cm³",
+       "MEN-WAT-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 10.3 item 6 (p. 265): a marble is a sphere 1.4 cm across. Find its volume. (Use pi = 22/7.)",
+     "hint": "r = 0.7 cm; 4/3 pi r³.",
+     "check": "isclose(4/3*22/7*0.7**3, 1.437, abs_tol=0.001) and isclose(4/3*22/7*1.4**3, 11.50, abs_tol=0.01) and isclose(2/3*22/7*0.7**3, 0.72, abs_tol=0.01) and isclose(4*22/7*0.7**3, 4.312)",
+     "opts": [
+      [
+       "About 11.50 cm³",
+       "MEN-WAT-DIAM"
+      ],
+      [
+       "About 1.44 cm³",
+       null
+      ],
+      [
+       "About 0.72 cm³",
+       "MEN-WAT-PART"
+      ],
+      [
+       "About 4.31 cm³",
+       "MEN-WAT-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 10.3 item 6 (p. 265): the water in a cylindrical beaker 7 cm across must rise by 5.6 cm. What volume of water does that rise stand for? (Use pi = 22/7.)",
+     "hint": "A cylinder of water of radius 3.5 cm and height 5.6 cm.",
+     "check": "isclose(22/7*3.5**2*5.6, 215.6) and isclose(22/7*7**2*5.6, 862.4) and isclose(22/7*3.5**2*5.6/3, 71.87, abs_tol=0.01) and isclose(2*22/7*3.5*5.6, 123.2)",
+     "opts": [
+      [
+       "862.4 cm³",
+       "MEN-WAT-DIAM"
+      ],
+      [
+       "215.6 cm³",
+       null
+      ],
+      [
+       "About 71.87 cm³",
+       "MEN-WAT-THIRD"
+      ],
+      [
+       "123.2 cm³",
+       "MEN-WAT-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Optional Exercise item 2 (p. 272): water in a cylinder of radius 12 cm is 20 cm deep. An iron ball dropped in makes the water rise by 6.75 cm. The ball's volume equals the volume of which cylinder of water?",
+     "hint": "Only the extra water level is made by the ball.",
+     "opts": [
+      [
+       "Radius 12 cm and height 20 cm",
+       "MEN-WAT-RISE"
+      ],
+      [
+       "Radius 12 cm and height 26.75 cm",
+       "MEN-WAT-RISE"
+      ],
+      [
+       "Radius 24 cm and height 6.75 cm",
+       "MEN-WAT-DIAM"
+      ],
+      [
+       "Radius 12 cm and height 6.75 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Example 12 (p. 263): a cylinder of radius 3 cm and height 6 cm is full of water. A solid made of a cone (radius 2 cm, height 4 cm) on a hemisphere (radius 2 cm) is put in. Find the water left. (Use pi = 22/7.)",
+     "hint": "54 pi - 32 pi/3 = 130 pi/3.",
+     "check": "isclose(22/7*9*6, 169.71, abs_tol=0.01) and isclose(130/3*22/7, 136.19, abs_tol=0.01) and isclose(194/3*22/7, 203.24, abs_tol=0.01) and isclose(38*22/7, 119.43, abs_tol=0.01) and isclose(98/3*22/7, 102.67, abs_tol=0.01)",
+     "opts": [
+      [
+       "About 136.19 cm³",
+       null
+      ],
+      [
+       "About 203.24 cm³",
+       "MEN-WAT-ADD"
+      ],
+      [
+       "About 119.43 cm³",
+       "MEN-WAT-PART"
+      ],
+      [
+       "About 102.67 cm³",
+       "MEN-WAT-THIRD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 10.3 item 4 (p. 264): a cylindrical mug of radius 5 cm and height 9.8 cm is full of water. A solid made of a cone of height 5 cm on a hemisphere of radius 3.5 cm is put in. Find the water left. (Use pi = 22/7.)",
+     "hint": "Mug 770 cm³; solid = cone (radius 3.5, height 5) + hemisphere.",
+     "check": "isclose(22/7*25*9.8, 770) and isclose(22/7*3.5**2*5/3 + 2/3*22/7*3.5**3, 154) and isclose(770 - 154, 616) and isclose(770 + 154, 924) and isclose(770 - 22/7*3.5**2*5/3 - 4/3*22/7*3.5**3, 526.17, abs_tol=0.01) and isclose(770 - 22/7*3.5**2*5 - 2/3*22/7*3.5**3, 487.67, abs_tol=0.01)",
+     "opts": [
+      [
+       "924 cm³",
+       "MEN-WAT-ADD"
+      ],
+      [
+       "About 526.17 cm³",
+       "MEN-WAT-PART"
+      ],
+      [
+       "About 487.67 cm³",
+       "MEN-WAT-THIRD"
+      ],
+      [
+       "616 cm³",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 10.3 item 6 (p. 265): marbles 1.4 cm across are dropped into a cylindrical beaker 7 cm across that has some water. How many marbles are needed to make the water rise by 5.6 cm? (Use pi = 22/7.)",
+     "hint": "Water rise (a cylinder) / volume of one marble.",
+     "check": "isclose(22/7*3.5**2*5.6/(4/3*22/7*0.7**3), 150) and isclose(22/7*7**2*5.6/(4/3*22/7*0.7**3), 600) and isclose(22/7*3.5**2*5.6/(4/3*22/7*1.4**3), 18.75) and isclose(22/7*3.5**2*5.6/(4*22/7*0.7**2), 35)",
+     "opts": [
+      [
+       "150 marbles",
+       null
+      ],
+      [
+       "600 marbles",
+       "MEN-WAT-DIAM"
+      ],
+      [
+       "About 19 marbles",
+       "MEN-WAT-DIAM"
+      ],
+      [
+       "35 marbles",
+       "MEN-WAT-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Optional Exercise item 2 (p. 272): water in a cylinder of radius 12 cm is 20 cm deep. An iron ball dropped in makes the water rise by 6.75 cm. Find the radius of the ball.",
+     "hint": "4/3 pi R³ = pi x 12² x 6.75, so R³ = 3/4 x 144 x 6.75 = 729.",
+     "check": "isclose(3/4*144*6.75, 729) and isclose(729**(1/3), 9) and 729/3 == 243 and isclose((3/4*144*20)**(1/3), 12.93, abs_tol=0.01) and isclose((3/4*144*26.75)**(1/3), 14.24, abs_tol=0.01)",
+     "opts": [
+      [
+       "243 cm",
+       "MEN-WAT-ROOT"
+      ],
+      [
+       "9 cm",
+       null
+      ],
+      [
+       "About 12.93 cm",
+       "MEN-WAT-RISE"
+      ],
+      [
+       "About 14.24 cm",
+       "MEN-WAT-RISE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A solid sphere of radius 6 cm is dropped into a cylinder of radius 8 cm that holds some water, and it sinks under water. By how much does the water level rise?",
+     "hint": "Rise = volume of the sphere / (pi x 8²).",
+     "check": "isclose(4/3*216/64, 4.5) and isclose(2/3*216/64, 2.25) and isclose(4/3*216/256, 1.125) and isclose(4*216/64, 13.5)",
+     "opts": [
+      [
+       "4.5 cm",
+       null
+      ],
+      [
+       "2.25 cm",
+       "MEN-WAT-PART"
+      ],
+      [
+       "1.125 cm",
+       "MEN-WAT-DIAM"
+      ],
+      [
+       "13.5 cm",
+       "MEN-WAT-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A cylinder of radius 7 cm and height 10 cm is full of water. A solid made of a cone (radius 3.5 cm, height 6 cm) on a hemisphere (radius 3.5 cm) is put in, and the spilt water is thrown away. The solid is then taken out. How deep is the water now? (Use pi = 22/7.)",
+     "hint": "Water left = 1540 - (77 + 89.83); depth = water left / 154.",
+     "check": "isclose(22/7*49*10, 1540) and isclose((1540 - 22/7*3.5**2*6/3 - 2/3*22/7*3.5**3)/154, 8.92, abs_tol=0.01) and isclose((1540 + 77 + 2/3*22/7*3.5**3)/154, 11.08, abs_tol=0.01) and isclose((1540 - 77 - 4/3*22/7*3.5**3)/154, 8.33, abs_tol=0.01) and isclose((1540 - 231 - 2/3*22/7*3.5**3)/154, 7.92, abs_tol=0.01)",
+     "opts": [
+      [
+       "About 11.08 cm",
+       "MEN-WAT-ADD"
+      ],
+      [
+       "About 8.33 cm",
+       "MEN-WAT-PART"
+      ],
+      [
+       "About 7.92 cm",
+       "MEN-WAT-THIRD"
+      ],
+      [
+       "About 8.92 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Water in a cylinder of radius 6 cm is 10 cm deep. A metal ball dropped in sinks and the water rises by 1 cm. Hari writes R³ = 3/4 x 6² x 10 to find the ball's radius R. Which judgement is right?",
+     "hint": "Which part of the water did the ball push up?",
+     "check": "isclose(3/4*36*1, 27) and isclose(27**(1/3), 3) and isclose((3/4*36*10)**(1/3), 6.46, abs_tol=0.01) and isclose((3/4*36*11)**(1/3), 6.67, abs_tol=0.01) and 27/3 == 9",
+     "opts": [
+      [
+       "Hari is right: R³ = 270, so R is about 6.46 cm",
+       "MEN-WAT-RISE"
+      ],
+      [
+       "Hari is wrong: the new depth 11 cm counts, so R³ = 297 and R is about 6.67 cm",
+       "MEN-WAT-RISE"
+      ],
+      [
+       "Hari is wrong: only the 1 cm rise counts, so R³ = 3/4 x 36 x 1 = 27 and R = 3 cm",
+       null
+      ],
+      [
+       "Hari is wrong: only the 1 cm rise counts, so R³ = 27 and R = 9 cm",
+       "MEN-WAT-ROOT"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
