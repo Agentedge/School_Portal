@@ -1,0 +1,1693 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 6,
+ "chapter_name": "Progressions",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 6.3 (Examples 7 to 10, Exercise 6.2 items 5 (i), 11, 12, 15 and 17, pp. 141-144) and section 6.4 Sum of first n terms of an AP (pp. 145-147: Hema's money box, Gauss's sum, the two sum formulas, Do This items (i) and (ii)) with Exercise 6.3 items 1 (i) to (iv) and 2 (ii) and (iii). Exercise 6.2 item 5 (ii), Do This item (iii) and Exercise 6.3 item 2 (i) are not used (garbled online). The online copy prints no answers for Exercises 6.2 and 6.3 or for the Do This; the answers used are worked out and recomputed. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "C - counting terms and multiples, the term from the end, word problems on the nth term, the sum of n terms (two formulas)",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "6.3d",
+   "name": "How many terms? Counting the terms of a finite AP and the multiples in a range (Example 7, Exercise 6.2 items 5 (i), 11 and 12)",
+   "seq": 11,
+   "mistakes": [
+    {
+     "code": "ALG-AP-COUNT-NOPLUS",
+     "short": "STEP",
+     "text": "Divides the gap by d and forgets to add 1: counts the steps, not the terms"
+    },
+    {
+     "code": "ALG-AP-COUNT-ENDS",
+     "short": "STEP",
+     "text": "Picks the wrong first or last number: starts or stops outside the range, or includes a number that is not 'between'"
+    },
+    {
+     "code": "ALG-AP-COUNT-DIVRANGE",
+     "short": "CE",
+     "text": "Gets the count from the wrong numbers: divides the largest number by d without taking away what lies below the range, or forgets to divide the gap by d"
+    },
+    {
+     "code": "ALG-AP-COUNT-SIGNC",
+     "short": "SE",
+     "text": "Slips with a negative d or a negative last term, or thinks a falling AP cannot reach a negative last term"
+    },
+    {
+     "code": "ALG-AP-COUNT-DIGITS",
+     "short": "CON",
+     "text": "Takes the wrong range for 'two-digit' or 'three-digit' numbers (starts at 0, 1 or 3, or at 99)"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.2 item 5 (i): how many terms are there in the AP 7, 13, 19, ..., 205?",
+     "hint": "205 = 7 + (n - 1) × 6, so (n - 1) × 6 = 198.",
+     "check": "(205 - 7) % 6 == 0 and (205 - 7)//6 + 1 == 34 and 205 - 7 == 198",
+     "opts": [
+      [
+       "34",
+       null
+      ],
+      [
+       "33",
+       "ALG-AP-COUNT-NOPLUS"
+      ],
+      [
+       "35",
+       "ALG-AP-COUNT-ENDS"
+      ],
+      [
+       "198",
+       "ALG-AP-COUNT-DIVRANGE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 7: how many two-digit numbers are divisible by 3?",
+     "hint": "The AP is 12, 15, 18, ..., 99.",
+     "check": "(99 - 12)//3 + 1 == 30 and 99//3 == 33 and (99 - 0)//3 + 1 == 34",
+     "opts": [
+      [
+       "29",
+       "ALG-AP-COUNT-NOPLUS"
+      ],
+      [
+       "33",
+       "ALG-AP-COUNT-DIGITS"
+      ],
+      [
+       "30",
+       null
+      ],
+      [
+       "34",
+       "ALG-AP-COUNT-DIGITS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In Example 7 (two-digit numbers divisible by 3), what are the first and last terms of the AP?",
+     "hint": "The smallest two-digit number is 10 and the largest is 99. Which of the numbers near them are multiples of 3?",
+     "opts": [
+      [
+       "12 and 99",
+       null
+      ],
+      [
+       "10 and 99",
+       "ALG-AP-COUNT-ENDS"
+      ],
+      [
+       "3 and 99",
+       "ALG-AP-COUNT-DIGITS"
+      ],
+      [
+       "12 and 102",
+       "ALG-AP-COUNT-ENDS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.2 item 11: how many three-digit numbers are divisible by 7?",
+     "hint": "The AP is 105, 112, ..., 994.",
+     "check": "105 % 7 == 0 and 994 % 7 == 0 and (994 - 105)//7 + 1 == 128 and 999//7 == 142 and (1001 - 105)//7 + 1 == 129",
+     "opts": [
+      [
+       "127",
+       "ALG-AP-COUNT-NOPLUS"
+      ],
+      [
+       "142",
+       "ALG-AP-COUNT-DIVRANGE"
+      ],
+      [
+       "129",
+       "ALG-AP-COUNT-ENDS"
+      ],
+      [
+       "128",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.2 item 12: how many multiples of 4 lie between 10 and 250?",
+     "hint": "The AP is 12, 16, ..., 248.",
+     "check": "(248 - 12)//4 + 1 == 60 and 250//4 == 62 and (248 - 8)//4 + 1 == 61",
+     "opts": [
+      [
+       "60",
+       null
+      ],
+      [
+       "59",
+       "ALG-AP-COUNT-NOPLUS"
+      ],
+      [
+       "62",
+       "ALG-AP-COUNT-DIVRANGE"
+      ],
+      [
+       "61",
+       "ALG-AP-COUNT-ENDS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Example 8: how many terms are there in the AP 10, 7, 4, ..., -62?",
+     "hint": "-62 = 10 + (n - 1)(-3), so (n - 1)(-3) = -72.",
+     "check": "(-62 - 10)//(-3) + 1 == 25 and 10 + 24*(-3) == -62 and 62//3 == 20",
+     "opts": [
+      [
+       "25",
+       null
+      ],
+      [
+       "24",
+       "ALG-AP-COUNT-NOPLUS"
+      ],
+      [
+       "21, since 62 ÷ 3 is about 21",
+       "ALG-AP-COUNT-DIVRANGE"
+      ],
+      [
+       "None: a list that starts at 10 and falls by 3 cannot reach -62",
+       "ALG-AP-COUNT-SIGNC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "How many multiples of 6 lie between 100 and 200?",
+     "hint": "The first is 102 and the last is 198.",
+     "check": "(198 - 102)//6 + 1 == 17 and 200//6 == 33 and (198 - 96)//6 + 1 == 18",
+     "opts": [
+      [
+       "16",
+       "ALG-AP-COUNT-NOPLUS"
+      ],
+      [
+       "33",
+       "ALG-AP-COUNT-DIVRANGE"
+      ],
+      [
+       "17",
+       null
+      ],
+      [
+       "18",
+       "ALG-AP-COUNT-ENDS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "How many three-digit numbers are multiples of 9?",
+     "hint": "The AP is 108, 117, ..., 999.",
+     "check": "(999 - 108)//9 + 1 == 100 and 999//9 == 111 and (999 - 99)//9 + 1 == 101",
+     "opts": [
+      [
+       "99",
+       "ALG-AP-COUNT-NOPLUS"
+      ],
+      [
+       "111",
+       "ALG-AP-COUNT-DIVRANGE"
+      ],
+      [
+       "100",
+       null
+      ],
+      [
+       "101",
+       "ALG-AP-COUNT-DIGITS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which working gives the number of terms of the AP 4, 7, 10, ..., 61?",
+     "hint": "Steps from 4 to 61, then one more for the first term.",
+     "check": "(61 - 4)/3 + 1 == 20 and (61 - 4)/3 == 19 and isclose((61 + 4)/3 + 1, 68/3)",
+     "opts": [
+      [
+       "(61 - 4) ÷ 3 = 19",
+       "ALG-AP-COUNT-NOPLUS"
+      ],
+      [
+       "(61 - 4) ÷ 3 + 1 = 20",
+       null
+      ],
+      [
+       "61 ÷ 3 = 20⅓, so 20",
+       "ALG-AP-COUNT-DIVRANGE"
+      ],
+      [
+       "(61 + 4) ÷ 3 + 1, about 23",
+       "ALG-AP-COUNT-SIGNC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "How many numbers between 200 and 500 leave remainder 1 when divided by 4?",
+     "hint": "The first such number is 201 and the last is 497; they go up by 4.",
+     "check": "201 % 4 == 1 and 497 % 4 == 1 and (497 - 201)//4 + 1 == 75 and (497 - 197)//4 + 1 == 76 and 500//4 == 125",
+     "opts": [
+      [
+       "75",
+       null
+      ],
+      [
+       "74",
+       "ALG-AP-COUNT-NOPLUS"
+      ],
+      [
+       "76",
+       "ALG-AP-COUNT-ENDS"
+      ],
+      [
+       "125",
+       "ALG-AP-COUNT-DIVRANGE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "To count the multiples of 4 between 10 and 250, Kiran writes: '250 ÷ 4 = 62.5, so there are 62.' Judge this.",
+     "hint": "Which multiples of 4 does 250 ÷ 4 count? Are they all between 10 and 250?",
+     "check": "250//4 == 62 and (248 - 12)//4 + 1 == 60 and (248 - 12)//4 == 59 and (248 - 8)//4 + 1 == 61",
+     "opts": [
+      [
+       "Right: there are 62",
+       "ALG-AP-COUNT-DIVRANGE"
+      ],
+      [
+       "Wrong: there are 59, since (248 - 12) ÷ 4 = 59",
+       "ALG-AP-COUNT-NOPLUS"
+      ],
+      [
+       "Wrong: there are 61, counting from 8 to 248",
+       "ALG-AP-COUNT-ENDS"
+      ],
+      [
+       "Wrong: 62 counts the multiples from 4 to 248; 4 and 8 are below 10, so there are 60",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "How many two-digit numbers are NOT divisible by 3?",
+     "hint": "There are 90 two-digit numbers (10 to 99). Example 7 counts those divisible by 3.",
+     "check": "99 - 10 + 1 == 90 and (99 - 12)//3 + 1 == 30 and 90 - 30 == 60 and 90 - 29 == 61 and 90 - 33 == 57 and 99 - 30 == 69",
+     "opts": [
+      [
+       "61",
+       "ALG-AP-COUNT-NOPLUS"
+      ],
+      [
+       "57",
+       "ALG-AP-COUNT-DIGITS"
+      ],
+      [
+       "60",
+       null
+      ],
+      [
+       "69",
+       "ALG-AP-COUNT-DIGITS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.3e",
+   "name": "The term counted from the end (Example 8, Exercise 6.2 item 15)",
+   "seq": 12,
+   "mistakes": [
+    {
+     "code": "ALG-AP-END-POS",
+     "short": "STEP",
+     "text": "Takes the kth term from the end to be term number n - k instead of n - k + 1"
+    },
+    {
+     "code": "ALG-AP-END-FRONT",
+     "short": "CON",
+     "text": "Counts from the front: gives the kth term from the start, or thinks the first term is needed to count from the end"
+    },
+    {
+     "code": "ALG-AP-END-REVD",
+     "short": "SE",
+     "text": "Counts back from the last term but adds d instead of taking it away"
+    },
+    {
+     "code": "ALG-AP-END-COUNTN",
+     "short": "STEP",
+     "text": "Gets the number of terms n wrong first (forgets the + 1), so the position is off"
+    },
+    {
+     "code": "ALG-AP-END-REVSTEPS",
+     "short": "STEP",
+     "text": "Counting back from the last term l, takes k steps instead of k - 1: l - kd"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "An AP has 25 terms. The 11th term from the end is which term from the start?",
+     "hint": "The last term is the 1st from the end and the 25th from the start.",
+     "opts": [
+      [
+       "The 14th",
+       "ALG-AP-END-POS"
+      ],
+      [
+       "The 15th",
+       null
+      ],
+      [
+       "The 11th",
+       "ALG-AP-END-FRONT"
+      ],
+      [
+       "The 16th",
+       "ALG-AP-END-POS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 8: find the 11th term from the end of the AP 10, 7, 4, ..., -62 (it has 25 terms).",
+     "hint": "The 11th term from the end is the 15th term: 10 + 14 × (-3).",
+     "check": "10 + 14*(-3) == -32 and 10 + 13*(-3) == -29 and 10 + 10*(-3) == -20 and -62 + 10*(-3) == -92",
+     "opts": [
+      [
+       "-29",
+       "ALG-AP-END-POS"
+      ],
+      [
+       "-20",
+       "ALG-AP-END-FRONT"
+      ],
+      [
+       "-32",
+       null
+      ],
+      [
+       "-92",
+       "ALG-AP-END-REVD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.2 item 15: find the 20th term from the end of the AP 3, 8, 13, ..., 253.",
+     "hint": "Start at the last term 253 and go back 19 steps of 5.",
+     "check": "253 - 19*5 == 158 and 253 - 20*5 == 153 and 3 + 19*5 == 98 and 253 + 19*5 == 348",
+     "opts": [
+      [
+       "153",
+       "ALG-AP-END-REVSTEPS"
+      ],
+      [
+       "98",
+       "ALG-AP-END-FRONT"
+      ],
+      [
+       "348",
+       "ALG-AP-END-REVD"
+      ],
+      [
+       "158",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In Example 8 the book says the 11th term from the end is the 15th term, not the 14th. Why?",
+     "hint": "Count back: the 25th term is the 1st from the end, the 24th is the 2nd from the end, ...",
+     "opts": [
+      [
+       "Because the 14th term is negative",
+       "ALG-AP-END-REVD"
+      ],
+      [
+       "Because the 11th term from the end is just the 11th term",
+       "ALG-AP-END-FRONT"
+      ],
+      [
+       "Because the AP has 24 terms, not 25",
+       "ALG-AP-END-COUNTN"
+      ],
+      [
+       "Counting back 11 terms from the 25th ends at the 15th: 25 - 11 + 1 = 15",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The AP 5, 9, 13, ..., 85 has 21 terms. Find its 3rd term from the end.",
+     "hint": "Go back 2 steps of 4 from 85.",
+     "check": "5 + 20*4 == 85 and 85 - 2*4 == 77 and 85 - 3*4 == 73 and 5 + 2*4 == 13 and 85 + 2*4 == 93",
+     "opts": [
+      [
+       "73",
+       "ALG-AP-END-REVSTEPS"
+      ],
+      [
+       "77",
+       null
+      ],
+      [
+       "13",
+       "ALG-AP-END-FRONT"
+      ],
+      [
+       "93",
+       "ALG-AP-END-REVD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "For the AP 10, 7, 4, ..., -62, how many terms are there, and what is the 11th term from the end?",
+     "hint": "First n: -62 = 10 + (n - 1)(-3). Then the term number is n - 11 + 1.",
+     "check": "(-62 - 10)//(-3) + 1 == 25 and 10 + 14*(-3) == -32 and 10 + 13*(-3) == -29 and 10 + 10*(-3) == -20",
+     "opts": [
+      [
+       "25 terms; -32",
+       null
+      ],
+      [
+       "24 terms; -29",
+       "ALG-AP-END-COUNTN"
+      ],
+      [
+       "25 terms; -29",
+       "ALG-AP-END-POS"
+      ],
+      [
+       "25 terms; -20",
+       "ALG-AP-END-FRONT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The AP 3, 8, 13, ..., 253 has 51 terms. Its 20th term from the end is which term from the start, and what is it?",
+     "hint": "51 - 20 + 1 = 32.",
+     "check": "(253 - 3)//5 + 1 == 51 and 3 + 31*5 == 158 and 3 + 30*5 == 153 and 3 + 19*5 == 98 and 3 + 32*5 == 163",
+     "opts": [
+      [
+       "The 31st term, 153",
+       "ALG-AP-END-POS"
+      ],
+      [
+       "The 20th term, 98",
+       "ALG-AP-END-FRONT"
+      ],
+      [
+       "The 32nd term, 158",
+       null
+      ],
+      [
+       "The 33rd term, 163",
+       "ALG-AP-END-COUNTN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The AP 2, 5, 8, ... has 30 terms. What is its 5th term from the end?",
+     "hint": "The last term is 2 + 29 × 3. Then go back 4 steps.",
+     "check": "2 + 29*3 == 89 and 89 - 4*3 == 77 and 2 + 25*3 == 77 and 2 + 24*3 == 74 and 2 + 4*3 == 14 and 89 + 4*3 == 101",
+     "opts": [
+      [
+       "74",
+       "ALG-AP-END-POS"
+      ],
+      [
+       "14",
+       "ALG-AP-END-FRONT"
+      ],
+      [
+       "77",
+       null
+      ],
+      [
+       "101",
+       "ALG-AP-END-REVD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The last term of an AP is 40 and its common difference is 3. What is its 6th term from the end?",
+     "hint": "Counting from the end, each step takes 3 away. The 6th from the end is 5 steps back.",
+     "check": "40 - 5*3 == 25 and 40 - 6*3 == 22 and 40 + 5*3 == 55",
+     "opts": [
+      [
+       "22",
+       "ALG-AP-END-REVSTEPS"
+      ],
+      [
+       "55",
+       "ALG-AP-END-REVD"
+      ],
+      [
+       "It cannot be found without the first term",
+       "ALG-AP-END-FRONT"
+      ],
+      [
+       "25",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Which expression gives the kth term from the end of an AP with last term l and common difference d?",
+     "hint": "The 1st term from the end is l, the 2nd is l - d, the 3rd is l - 2d.",
+     "check": "all((7 + 20*4) - (k - 1)*4 == 7 + (21 - k)*4 for k in range(1, 22))",
+     "opts": [
+      [
+       "l + (k - 1)d",
+       "ALG-AP-END-REVD"
+      ],
+      [
+       "l - kd",
+       "ALG-AP-END-REVSTEPS"
+      ],
+      [
+       "l - (k - 1)d",
+       null
+      ],
+      [
+       "a + (k - 1)d",
+       "ALG-AP-END-FRONT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For the 11th term from the end of 10, 7, 4, ..., -62 (25 terms), Arun takes the 14th term, since 25 - 11 = 14, and gets -29. Judge this.",
+     "hint": "Is the last term the 0th or the 1st from the end?",
+     "check": "10 + 14*(-3) == -32 and 10 + 13*(-3) == -29 and 10 + 10*(-3) == -20 and -62 + 10*(-3) == -92",
+     "opts": [
+      [
+       "Wrong: it is the 15th term (25 - 11 + 1), which is -32",
+       null
+      ],
+      [
+       "Right",
+       "ALG-AP-END-POS"
+      ],
+      [
+       "Wrong: it is the 11th term, -20",
+       "ALG-AP-END-FRONT"
+      ],
+      [
+       "Wrong: it is -62 + 10 × (-3) = -92",
+       "ALG-AP-END-REVD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "An AP has 40 terms. Its first term is 6 and its 10th term from the end is 96. What is the common difference?",
+     "hint": "The 10th term from the end is the 31st term: 6 + 30d.",
+     "check": "6 + 30*3 == 96 and 6 + 9*10 == 96 and isclose(90/29, 3.103448275862069) and isclose(90/31, 2.903225806451613)",
+     "opts": [
+      [
+       "10",
+       "ALG-AP-END-FRONT"
+      ],
+      [
+       "3",
+       null
+      ],
+      [
+       "90/29",
+       "ALG-AP-END-POS"
+      ],
+      [
+       "90/31",
+       "ALG-AP-END-REVSTEPS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.3f",
+   "name": "Word problems on the nth term: simple interest, rows of plants, a yearly salary rise (Examples 9 and 10, Exercise 6.2 item 17)",
+   "seq": 13,
+   "mistakes": [
+    {
+     "code": "ALG-AP-WORD-YEARN",
+     "short": "STEP",
+     "text": "Mixes up the calendar year with the term number: adds n instead of n - 1 to the starting year"
+    },
+    {
+     "code": "ALG-AP-WORD-SIMPLE",
+     "short": "CON",
+     "text": "Treats simple interest as if interest were added on interest, or as the same total every year"
+    },
+    {
+     "code": "ALG-AP-WORD-ROWS",
+     "short": "STEP",
+     "text": "Gets the count off by one: forgets the + 1 for the first row or year, or adds one step too many"
+    },
+    {
+     "code": "ALG-AP-WORD-RATE",
+     "short": "CE",
+     "text": "Reads the rate, the rise or the fall wrongly (8% of 1000 as 8 or 800), or divides without taking the start away"
+    },
+    {
+     "code": "ALG-AP-WORD-SIGNW",
+     "short": "SE",
+     "text": "Treats a falling list as rising (adds the fall), or averages the first and last numbers"
+    },
+    {
+     "code": "ALG-AP-WORD-TOTALW",
+     "short": "CON",
+     "text": "Gives the total of all the terms when one term or the number of terms is asked"
+    },
+    {
+     "code": "ALG-AP-WORD-GAPSAME",
+     "short": "CON",
+     "text": "Gets the gap between two growing amounts wrong: thinks it stays the same, or keeps only the change in the gap"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 9: simple interest on ₹1000 at 8% a year. What is the total interest at the end of years 1, 2 and 3?",
+     "hint": "8% of ₹1000 is ₹80, and simple interest is always on the same ₹1000.",
+     "check": "1000*8/100 == 80 and [80*k for k in range(1, 4)] == [80, 160, 240] and isclose(1000*1.08**2 - 1000, 166.4) and isclose(1000*1.08**3 - 1000, 259.712)",
+     "opts": [
+      [
+       "₹8, ₹16, ₹24",
+       "ALG-AP-WORD-RATE"
+      ],
+      [
+       "₹80, ₹166.40, ₹259.71",
+       "ALG-AP-WORD-SIMPLE"
+      ],
+      [
+       "₹80, ₹160, ₹240",
+       null
+      ],
+      [
+       "₹800, ₹1600, ₹2400",
+       "ALG-AP-WORD-RATE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 9: simple interest on ₹1000 at 8% a year. What is the total interest at the end of 30 years?",
+     "hint": "The totals 80, 160, 240, ... form an AP with a = 80, d = 80.",
+     "check": "80 + 29*80 == 2400 and 80 + 30*80 == 2480 and 30*8 == 240",
+     "opts": [
+      [
+       "₹2480",
+       "ALG-AP-WORD-ROWS"
+      ],
+      [
+       "₹240",
+       "ALG-AP-WORD-RATE"
+      ],
+      [
+       "₹80, since the interest is the same every year",
+       "ALG-AP-WORD-SIMPLE"
+      ],
+      [
+       "₹2400",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 10: a garden has 23 rose plants in the first row, 21 in the next, 19 in the next, and so on, with 5 in the last row. How many rows are there?",
+     "hint": "5 = 23 + (n - 1)(-2).",
+     "check": "(5 - 23)//(-2) + 1 == 10 and (23 + 5)/2 == 14 and 5*(23 + 5) == 140",
+     "opts": [
+      [
+       "9",
+       "ALG-AP-WORD-ROWS"
+      ],
+      [
+       "10",
+       null
+      ],
+      [
+       "14, since (23 + 5) ÷ 2 = 14",
+       "ALG-AP-WORD-SIGNW"
+      ],
+      [
+       "140",
+       "ALG-AP-WORD-TOTALW"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.2 item 17: Subba Rao started work in 1995 at ₹5000 a month and got a rise of ₹200 every year. In which year did his salary reach ₹7000?",
+     "hint": "1995 is his 1st year. 7000 = 5000 + (n - 1) × 200 gives n = 11.",
+     "check": "5000 + 10*200 == 7000 and 1995 + 10 == 2005 and 1995 + 11 == 2006 and 1995 + 9 == 2004 and 7000//200 == 35",
+     "opts": [
+      [
+       "2006",
+       "ALG-AP-WORD-YEARN"
+      ],
+      [
+       "2004",
+       "ALG-AP-WORD-ROWS"
+      ],
+      [
+       "2030, since 7000 ÷ 200 = 35",
+       "ALG-AP-WORD-RATE"
+      ],
+      [
+       "2005",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why do the simple-interest totals ₹80, ₹160, ₹240, ... of Example 9 form an AP, when the amounts at compound interest do not?",
+     "hint": "On what amount is the interest worked out each year?",
+     "opts": [
+      [
+       "Because interest always grows",
+       "ALG-AP-WORD-SIMPLE"
+      ],
+      [
+       "Because 8% of the interest is added each year",
+       "ALG-AP-WORD-SIMPLE"
+      ],
+      [
+       "Simple interest is worked out on the same ₹1000 every year, so ₹80 is added each year",
+       null
+      ],
+      [
+       "Because the rate 8 is a whole number",
+       "ALG-AP-WORD-RATE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In the rose garden of Example 10 (23, 21, 19, ... plants), how many plants are in the 7th row?",
+     "hint": "a₇ = 23 + 6 × (-2).",
+     "check": "23 + 6*(-2) == 11 and 23 + 7*(-2) == 9 and 23 + 6*2 == 35 and 23 - 7 == 16",
+     "opts": [
+      [
+       "11",
+       null
+      ],
+      [
+       "9",
+       "ALG-AP-WORD-ROWS"
+      ],
+      [
+       "35",
+       "ALG-AP-WORD-SIGNW"
+      ],
+      [
+       "16",
+       "ALG-AP-WORD-RATE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Subba Rao (₹5000 a month from 1995, rising ₹200 every year): what was his monthly salary in 2000?",
+     "hint": "2000 is his 6th year: 5000 + 5 × 200.",
+     "check": "5000 + 5*200 == 6000 and 5000 + 6*200 == 6200 and 5000 + 4*200 == 5800 and sum(5000 + 200*k for k in range(6)) == 33000",
+     "opts": [
+      [
+       "₹6200",
+       "ALG-AP-WORD-ROWS"
+      ],
+      [
+       "₹6000",
+       null
+      ],
+      [
+       "₹5800",
+       "ALG-AP-WORD-ROWS"
+      ],
+      [
+       "₹33000, all six years together",
+       "ALG-AP-WORD-TOTALW"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Simple interest on ₹1000 at 8% a year (Example 9): at the end of which year does the total interest first reach ₹1000 or more?",
+     "hint": "After n years the total interest is 80n.",
+     "check": "80*12 == 960 and 80*13 == 1040 and 1000//8 == 125",
+     "opts": [
+      [
+       "The 13th year",
+       null
+      ],
+      [
+       "The 12th year",
+       "ALG-AP-WORD-ROWS"
+      ],
+      [
+       "The 125th year",
+       "ALG-AP-WORD-RATE"
+      ],
+      [
+       "Never: the interest stays ₹80 a year",
+       "ALG-AP-WORD-SIMPLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A hall has 20 seats in the first row and 2 more seats in each row than in the row in front. The last row has 58 seats. How many rows are there?",
+     "hint": "58 = 20 + (n - 1) × 2.",
+     "check": "(58 - 20)//2 + 1 == 20 and (58 + 20)/2 == 39 and 58//2 == 29",
+     "opts": [
+      [
+       "19",
+       "ALG-AP-WORD-ROWS"
+      ],
+      [
+       "39",
+       "ALG-AP-WORD-SIGNW"
+      ],
+      [
+       "20",
+       null
+      ],
+      [
+       "29",
+       "ALG-AP-WORD-RATE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Usha starts at ₹8000 a month with a rise of ₹500 a year; Subba Rao starts at ₹5000 with a rise of ₹200 a year. In their 10th years, how much more does Usha earn a month?",
+     "hint": "Usha's 10th-year salary is 8000 + 9 × 500; Subba Rao's is 5000 + 9 × 200.",
+     "check": "8000 + 9*500 == 12500 and 5000 + 9*200 == 6800 and 12500 - 6800 == 5700 and (8000 + 10*500) - (5000 + 10*200) == 6000 and 9*300 == 2700",
+     "opts": [
+      [
+       "₹5700",
+       null
+      ],
+      [
+       "₹6000",
+       "ALG-AP-WORD-ROWS"
+      ],
+      [
+       "₹3000, the same as at the start",
+       "ALG-AP-WORD-GAPSAME"
+      ],
+      [
+       "₹2700",
+       "ALG-AP-WORD-GAPSAME"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For the rose garden of Example 10 (23, 21, 19, ..., 5), Leela says: 'The plants fall by 2 from 23 to 5, that is 18 ÷ 2 = 9 rows.' Judge this.",
+     "hint": "18 ÷ 2 counts the steps between rows.",
+     "check": "(23 - 5)//2 == 9 and 9 + 1 == 10 and 5*(23 + 5) == 140",
+     "opts": [
+      [
+       "Right",
+       "ALG-AP-WORD-ROWS"
+      ],
+      [
+       "Wrong: 23 ÷ 2 is about 12 rows",
+       "ALG-AP-WORD-RATE"
+      ],
+      [
+       "Wrong: there are 140",
+       "ALG-AP-WORD-TOTALW"
+      ],
+      [
+       "Wrong: 9 is the number of steps; there are 9 + 1 = 10 rows",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For Exercise 6.2 item 17 (₹5000 in 1995, ₹200 rise a year), Ravi says the salary reaches ₹7000 in 2006, since 2000 ÷ 200 = 10 rises and 1995 + 11 = 2006. Judge this.",
+     "hint": "After the first year, each rise comes one year later.",
+     "check": "5000 + 10*200 == 7000 and 1995 + 10 == 2005 and 1995 + 9 == 2004 and 1995 + 7000//200 == 2030",
+     "opts": [
+      [
+       "Right",
+       "ALG-AP-WORD-YEARN"
+      ],
+      [
+       "Wrong: it reaches ₹7000 in 2004",
+       "ALG-AP-WORD-ROWS"
+      ],
+      [
+       "Wrong: 10 rises after 1995 bring it to 1995 + 10 = 2005, his 11th year",
+       null
+      ],
+      [
+       "Wrong: 7000 ÷ 200 = 35, so in 2030",
+       "ALG-AP-WORD-RATE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.4a",
+   "name": "Sum of the first n terms: Gauss's pairing and Sₙ = n/2 [2a + (n - 1)d] (Hema's money box, Do This, Exercise 6.3 item 1)",
+   "seq": 14,
+   "mistakes": [
+    {
+     "code": "ALG-AP-SUM-HALF",
+     "short": "CE",
+     "text": "Forgets the n/2: uses n [2a + (n - 1)d]"
+    },
+    {
+     "code": "ALG-AP-SUM-NMINUS",
+     "short": "STEP",
+     "text": "Uses nd instead of (n - 1)d inside the bracket"
+    },
+    {
+     "code": "ALG-AP-SUM-TWOA",
+     "short": "CE",
+     "text": "Uses a instead of 2a inside the bracket"
+    },
+    {
+     "code": "ALG-AP-SUM-SIGNS",
+     "short": "SE",
+     "text": "Loses the sign of a negative d or a negative first term"
+    },
+    {
+     "code": "ALG-AP-SUM-TERMSUM",
+     "short": "CON",
+     "text": "Gives the nth term (or the average term) when the sum is asked"
+    },
+    {
+     "code": "ALG-AP-SUM-PAIRS",
+     "short": "STEP",
+     "text": "In Gauss's method gets the pairs wrong: takes 50 pairs, a pair sum of 100, or forgets to halve 2S"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which formula gives the sum of the first n terms of an AP with first term a and common difference d?",
+     "hint": "Gauss's method gives 2S = n × (first term + last term).",
+     "opts": [
+      [
+       "n [2a + (n - 1)d]",
+       "ALG-AP-SUM-HALF"
+      ],
+      [
+       "n/2 [2a + (n - 1)d]",
+       null
+      ],
+      [
+       "n/2 [a + (n - 1)d]",
+       "ALG-AP-SUM-TWOA"
+      ],
+      [
+       "n/2 [2a + nd]",
+       "ALG-AP-SUM-NMINUS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Gauss's sum (section 6.4): what is 1 + 2 + 3 + ... + 100?",
+     "hint": "Write the sum forwards and backwards: each pair adds to 101 and there are 100 pairs, so 2S = 100 × 101.",
+     "check": "100*101//2 == 5050 and 100*101 == 10100 and 50*101//2 == 2525 and 100*100//2 == 5000",
+     "opts": [
+      [
+       "10100",
+       "ALG-AP-SUM-PAIRS"
+      ],
+      [
+       "2525",
+       "ALG-AP-SUM-PAIRS"
+      ],
+      [
+       "5050",
+       null
+      ],
+      [
+       "5000",
+       "ALG-AP-SUM-PAIRS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.3 item 1 (i): find the sum of the AP 2, 7, 12, ... to 10 terms.",
+     "hint": "S₁₀ = 10/2 [2 × 2 + 9 × 5].",
+     "check": "5*(4 + 45) == 245 and 10*(4 + 45) == 490 and 5*(4 + 50) == 270 and 2 + 9*5 == 47",
+     "opts": [
+      [
+       "490",
+       "ALG-AP-SUM-HALF"
+      ],
+      [
+       "245",
+       null
+      ],
+      [
+       "270",
+       "ALG-AP-SUM-NMINUS"
+      ],
+      [
+       "47",
+       "ALG-AP-SUM-TERMSUM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Hema's money box (section 6.4): ₹1000 on the 1st birthday, ₹1500 on the 2nd, ₹2000 on the 3rd, and so on. How much has been put in by the 21st birthday?",
+     "hint": "S₂₁ = 21/2 [2 × 1000 + 20 × 500].",
+     "check": "21*(2000 + 20*500)//2 == 126000 and 1000 + 20*500 == 11000 and 21*(2000 + 20*500) == 252000 and 21*(1000 + 20*500)//2 == 115500",
+     "opts": [
+      [
+       "₹11,000",
+       "ALG-AP-SUM-TERMSUM"
+      ],
+      [
+       "₹2,52,000",
+       "ALG-AP-SUM-HALF"
+      ],
+      [
+       "₹1,15,500",
+       "ALG-AP-SUM-TWOA"
+      ],
+      [
+       "₹1,26,000",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.3 item 1 (ii): find the sum of the AP -37, -33, -29, ... to 12 terms.",
+     "hint": "d = -33 - (-37) = 4. S₁₂ = 6 [2 × (-37) + 11 × 4].",
+     "check": "6*(-74 + 44) == -180 and 6*(-74 - 44) == -708 and 12*(-74 + 44) == -360 and 6*(-74 + 48) == -156",
+     "opts": [
+      [
+       "-708",
+       "ALG-AP-SUM-SIGNS"
+      ],
+      [
+       "-180",
+       null
+      ],
+      [
+       "-360",
+       "ALG-AP-SUM-HALF"
+      ],
+      [
+       "-156",
+       "ALG-AP-SUM-NMINUS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Do This (section 6.4): find the sum of the AP 16, 11, 6, ... to 23 terms.",
+     "hint": "d = -5. S₂₃ = 23/2 [32 + 22 × (-5)].",
+     "check": "isclose(23/2*(32 + 22*(-5)), -897) and isclose(23/2*(32 + 22*5), 1633) and isclose(23/2*(32 + 23*(-5)), -954.5) and isclose(23/2*(16 + 22*(-5)), -1081)",
+     "opts": [
+      [
+       "1633",
+       "ALG-AP-SUM-SIGNS"
+      ],
+      [
+       "-954.5",
+       "ALG-AP-SUM-NMINUS"
+      ],
+      [
+       "-1081",
+       "ALG-AP-SUM-TWOA"
+      ],
+      [
+       "-897",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Do This (section 6.4): find the sum of the AP 0.5, 1.0, 1.5, ... to 10 terms.",
+     "hint": "S₁₀ = 5 [1.0 + 9 × 0.5].",
+     "check": "isclose(5*(1.0 + 9*0.5), 27.5) and isclose(10*(1.0 + 9*0.5), 55) and isclose(5*(1.0 + 10*0.5), 30) and isclose(0.5 + 9*0.5, 5)",
+     "opts": [
+      [
+       "27.5",
+       null
+      ],
+      [
+       "55",
+       "ALG-AP-SUM-HALF"
+      ],
+      [
+       "30",
+       "ALG-AP-SUM-NMINUS"
+      ],
+      [
+       "5",
+       "ALG-AP-SUM-TERMSUM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 6.3 item 1 (iii): find the sum of the AP 0.6, 1.7, 2.8, ... to 100 terms.",
+     "hint": "d = 1.1. S₁₀₀ = 50 [1.2 + 99 × 1.1].",
+     "check": "isclose(50*(1.2 + 99*1.1), 5505) and isclose(50*(1.2 + 100*1.1), 5560) and isclose(100*(1.2 + 99*1.1), 11010) and isclose(50*(0.6 + 99*1.1), 5475)",
+     "opts": [
+      [
+       "5560",
+       "ALG-AP-SUM-NMINUS"
+      ],
+      [
+       "11010",
+       "ALG-AP-SUM-HALF"
+      ],
+      [
+       "5505",
+       null
+      ],
+      [
+       "5475",
+       "ALG-AP-SUM-TWOA"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In Gauss's method for 1 + 2 + ... + 100, the sum is written forwards and then backwards, and the two lines are added. What does each pair add to, and how many pairs are there when the two lines are added together?",
+     "hint": "The first pair is 1 + 100 and the last pair is 100 + 1.",
+     "opts": [
+      [
+       "101; 50 pairs",
+       "ALG-AP-SUM-PAIRS"
+      ],
+      [
+       "101; 100 pairs",
+       null
+      ],
+      [
+       "100; 100 pairs",
+       "ALG-AP-SUM-PAIRS"
+      ],
+      [
+       "101; 101 pairs",
+       "ALG-AP-SUM-PAIRS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Exercise 6.3 item 1 (iv): find the sum of the AP 1/15, 1/12, 1/10, ... to 11 terms.",
+     "hint": "d = 1/12 - 1/15 = 1/60. S₁₁ = 11/2 [2/15 + 10 × 1/60].",
+     "check": "isclose(1/12 - 1/15, 1/60) and isclose(1/10 - 1/12, 1/60) and isclose(11/2*(2/15 + 10/60), 33/20) and isclose(11*(2/15 + 10/60), 33/10) and isclose(11/2*(1/15 + 10/60), 77/60) and isclose(11/2*(2/15 + 11/60), 209/120)",
+     "opts": [
+      [
+       "33/10",
+       "ALG-AP-SUM-HALF"
+      ],
+      [
+       "77/60",
+       "ALG-AP-SUM-TWOA"
+      ],
+      [
+       "209/120",
+       "ALG-AP-SUM-NMINUS"
+      ],
+      [
+       "33/20",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "To add 2, 7, 12, ... to 10 terms, Raju writes S₁₀ = 10/2 [2 + 9 × 5] = 235. Judge this.",
+     "hint": "Look at the first number inside the bracket.",
+     "check": "5*(2 + 45) == 235 and 5*(4 + 45) == 245 and 10*(4 + 45) == 490 and 5*(4 + 50) == 270",
+     "opts": [
+      [
+       "Right",
+       "ALG-AP-SUM-TWOA"
+      ],
+      [
+       "Wrong: S₁₀ = 10 [4 + 45] = 490",
+       "ALG-AP-SUM-HALF"
+      ],
+      [
+       "Wrong: S₁₀ = 5 [4 + 50] = 270",
+       "ALG-AP-SUM-NMINUS"
+      ],
+      [
+       "Wrong: the bracket needs 2a = 4, so S₁₀ = 5 × 49 = 245",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In Hema's money box (₹1000, ₹1500, ₹2000, ...), the total reaches ₹1,26,000 on one birthday. On which birthday, and how much is put in on that birthday?",
+     "hint": "Section 6.4 gives S₂₁ = 1,26,000. The amount put in on that day is a₂₁.",
+     "check": "21*(2000 + 20*500)//2 == 126000 and 1000 + 20*500 == 11000 and 1000 + 21*500 == 11500 and 126000//21 == 6000",
+     "opts": [
+      [
+       "21st birthday; ₹1,26,000 on that birthday",
+       "ALG-AP-SUM-TERMSUM"
+      ],
+      [
+       "21st birthday; ₹11,000 on that birthday",
+       null
+      ],
+      [
+       "21st birthday; ₹11,500 on that birthday",
+       "ALG-AP-SUM-NMINUS"
+      ],
+      [
+       "21st birthday; ₹6,000 on that birthday",
+       "ALG-AP-SUM-TERMSUM"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.4b",
+   "name": "Sum using the last term: Sₙ = n/2 (a + l) (Exercise 6.3 item 2)",
+   "seq": 15,
+   "mistakes": [
+    {
+     "code": "ALG-AP-SUML-NOCOUNT",
+     "short": "STEP",
+     "text": "Uses the wrong n: counts the steps instead of the terms, or takes the last term as the number of terms"
+    },
+    {
+     "code": "ALG-AP-SUML-HALFL",
+     "short": "CE",
+     "text": "Forgets to halve: uses n(a + l)"
+    },
+    {
+     "code": "ALG-AP-SUML-LASTD",
+     "short": "CON",
+     "text": "Puts d where l belongs, takes l - a as d, or gives d when l is asked"
+    },
+    {
+     "code": "ALG-AP-SUML-SIGNL",
+     "short": "SE",
+     "text": "Loses the minus sign of a or l"
+    },
+    {
+     "code": "ALG-AP-SUML-WHENUSE",
+     "short": "CON",
+     "text": "Thinks n/2 (a + l) needs d, or works only in special cases"
+    },
+    {
+     "code": "ALG-AP-SUML-AVG",
+     "short": "CON",
+     "text": "Stops at the average (a + l)/2 without multiplying by n, or forgets to take a away from a + l"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which formula gives the sum of n terms of an AP when the first term a and the last term l are known?",
+     "hint": "Gauss's method: each pair adds to a + l, and there are n pairs in 2S.",
+     "opts": [
+      [
+       "n (a + l)",
+       "ALG-AP-SUML-HALFL"
+      ],
+      [
+       "n/2 (a + l)",
+       null
+      ],
+      [
+       "(a + l)/2",
+       "ALG-AP-SUML-AVG"
+      ],
+      [
+       "n/2 (a + d)",
+       "ALG-AP-SUML-LASTD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Use Sₙ = n/2 (a + l) to find 1 + 2 + 3 + ... + 100.",
+     "hint": "n = 100, a = 1, l = 100.",
+     "check": "100*(1 + 100)//2 == 5050 and 100*(1 + 100) == 10100 and isclose((1 + 100)/2, 50.5) and 99*100//2 == 4950",
+     "opts": [
+      [
+       "10100",
+       "ALG-AP-SUML-HALFL"
+      ],
+      [
+       "5050",
+       null
+      ],
+      [
+       "50.5",
+       "ALG-AP-SUML-AVG"
+      ],
+      [
+       "4950",
+       "ALG-AP-SUML-NOCOUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.3 item 2 (ii): find 34 + 32 + 30 + ... + 10.",
+     "hint": "Count the terms first: 10 = 34 + (n - 1)(-2) gives n = 13.",
+     "check": "(10 - 34)//(-2) + 1 == 13 and 13*(34 + 10)//2 == 286 and 12*(34 + 10)//2 == 264 and 13*(34 + 10) == 572 and (34 + 10)//2 == 22",
+     "opts": [
+      [
+       "286",
+       null
+      ],
+      [
+       "264",
+       "ALG-AP-SUML-NOCOUNT"
+      ],
+      [
+       "572",
+       "ALG-AP-SUML-HALFL"
+      ],
+      [
+       "22",
+       "ALG-AP-SUML-AVG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 10 has 10 rows of rose plants: 23, 21, 19, ..., 5. How many plants are there in all?",
+     "hint": "S₁₀ = 10/2 (23 + 5).",
+     "check": "10*(23 + 5)//2 == 140 and 10*(23 + 5) == 280 and (23 + 5)//2 == 14 and 9*(23 + 5)//2 == 126",
+     "opts": [
+      [
+       "280",
+       "ALG-AP-SUML-HALFL"
+      ],
+      [
+       "14",
+       "ALG-AP-SUML-AVG"
+      ],
+      [
+       "126",
+       "ALG-AP-SUML-NOCOUNT"
+      ],
+      [
+       "140",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "When is Sₙ = n/2 (a + l) handier than Sₙ = n/2 [2a + (n - 1)d]?",
+     "hint": "What does n/2 (a + l) need, and what does it leave out?",
+     "opts": [
+      [
+       "When d is known but the last term is not",
+       "ALG-AP-SUML-WHENUSE"
+      ],
+      [
+       "Only when the AP has an even number of terms",
+       "ALG-AP-SUML-WHENUSE"
+      ],
+      [
+       "Never: it needs d as well",
+       "ALG-AP-SUML-WHENUSE"
+      ],
+      [
+       "When the first and last terms are known and d is not",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 6.3 item 2 (iii): find -5 + (-8) + (-11) + ... + (-230).",
+     "hint": "d = -3. -230 = -5 + (n - 1)(-3) gives n = 76.",
+     "check": "(-230 + 5)//(-3) + 1 == 76 and 38*(-235) == -8930 and isclose(75/2*(-235), -8812.5) and 76*(-235) == -17860 and 38*(-5 + 230) == 8550",
+     "opts": [
+      [
+       "-8930",
+       null
+      ],
+      [
+       "-8812.5",
+       "ALG-AP-SUML-NOCOUNT"
+      ],
+      [
+       "-17860",
+       "ALG-AP-SUML-HALFL"
+      ],
+      [
+       "8550",
+       "ALG-AP-SUML-SIGNL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the sum of all two-digit numbers divisible by 3 (the AP 12, 15, ..., 99 of Example 7).",
+     "hint": "There are 30 terms. S₃₀ = 30/2 (12 + 99).",
+     "check": "(99 - 12)//3 + 1 == 30 and 15*(12 + 99) == 1665 and 30*(12 + 99) == 3330 and isclose(29/2*(12 + 99), 1609.5) and isclose((12 + 99)/2, 55.5)",
+     "opts": [
+      [
+       "1665",
+       null
+      ],
+      [
+       "3330",
+       "ALG-AP-SUML-HALFL"
+      ],
+      [
+       "1609.5",
+       "ALG-AP-SUML-NOCOUNT"
+      ],
+      [
+       "55.5",
+       "ALG-AP-SUML-AVG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "An AP has 12 terms; its first term is 5 and its last term is 49. Find its sum and its common difference.",
+     "hint": "S = 6 (5 + 49). For d: 49 = 5 + 11d.",
+     "check": "6*(5 + 49) == 324 and (49 - 5)/11 == 4 and 12*(5 + 49) == 648 and isclose(44/12, 11/3)",
+     "opts": [
+      [
+       "Sum 648, d = 4",
+       "ALG-AP-SUML-HALFL"
+      ],
+      [
+       "Sum 324, d = 44/12",
+       "ALG-AP-SUML-NOCOUNT"
+      ],
+      [
+       "Sum 324, d = 4",
+       null
+      ],
+      [
+       "Sum 324, d = 44",
+       "ALG-AP-SUML-LASTD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find 1 + 3 + 5 + ... + 99, the sum of the odd numbers from 1 to 99.",
+     "hint": "99 = 1 + (n - 1) × 2 gives n = 50.",
+     "check": "(99 - 1)//2 + 1 == 50 and 25*(1 + 99) == 2500 and isclose(49/2*(1 + 99), 2450) and 50*(1 + 99) == 5000 and isclose(99/2*(1 + 99), 4950)",
+     "opts": [
+      [
+       "2450",
+       "ALG-AP-SUML-NOCOUNT"
+      ],
+      [
+       "5000",
+       "ALG-AP-SUML-HALFL"
+      ],
+      [
+       "4950",
+       "ALG-AP-SUML-NOCOUNT"
+      ],
+      [
+       "2500",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The sum of an AP of 20 terms is 590 and its first term is 1. What is its last term?",
+     "hint": "590 = 20/2 (1 + l), so 1 + l = 59.",
+     "check": "10*(1 + 58) == 590 and 20*(1 + 28.5) == 590 and 590//10 == 59 and (58 - 1)/19 == 3",
+     "opts": [
+      [
+       "58",
+       null
+      ],
+      [
+       "28.5",
+       "ALG-AP-SUML-HALFL"
+      ],
+      [
+       "59",
+       "ALG-AP-SUML-AVG"
+      ],
+      [
+       "3",
+       "ALG-AP-SUML-LASTD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For 34 + 32 + ... + 10, Meena says: 'There are 12 terms, since (34 - 10) ÷ 2 = 12, so the sum is 6 × 44 = 264.' Judge this.",
+     "hint": "(34 - 10) ÷ 2 counts the steps from 34 to 10.",
+     "check": "(34 - 10)//2 == 12 and 13*44//2 == 286 and 12*44 == 528 and (34 + 10)//2 == 22",
+     "opts": [
+      [
+       "Right",
+       "ALG-AP-SUML-NOCOUNT"
+      ],
+      [
+       "Wrong: there are 12 + 1 = 13 terms, so the sum is 13/2 × 44 = 286",
+       null
+      ],
+      [
+       "Wrong: the sum is 12 × 44 = 528",
+       "ALG-AP-SUML-HALFL"
+      ],
+      [
+       "Wrong: the sum is (34 + 10) ÷ 2 = 22",
+       "ALG-AP-SUML-AVG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ramu adds -5 + (-8) + ... + (-230) as 76/2 × (5 + 230) = 8930. Judge this.",
+     "hint": "Every term is negative, so what is a + l?",
+     "check": "(-230 + 5)//(-3) + 1 == 76 and 38*(-235) == -8930 and 38*(5 + 230) == 8930",
+     "opts": [
+      [
+       "Right: the sum of 76 terms is 8930",
+       "ALG-AP-SUML-SIGNL"
+      ],
+      [
+       "Wrong: a + l = -5 + (-230) = -235, so the sum is -8930",
+       null
+      ],
+      [
+       "Wrong: there are 75 terms",
+       "ALG-AP-SUML-NOCOUNT"
+      ],
+      [
+       "Wrong: n/2 (a + l) cannot be used without d",
+       "ALG-AP-SUML-WHENUSE"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
