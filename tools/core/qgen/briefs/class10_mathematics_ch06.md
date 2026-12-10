@@ -35,11 +35,11 @@ checker. Where they do not, no question copies it.
 | B | 8 | 6.3a | The nth term: aₙ = a + (n - 1)d (Usha's salary, Example 3, Exercise 6.2 items 1 and 2) | 12 questions drafted |
 | B | 9 | 6.3b | Which term is a given number? Is a number a term at all? (Examples 4 and 6, Exercise 6.2 items 4 and 6) | 12 questions drafted |
 | B | 10 | 6.3c | Finding the AP from two of its terms (Example 5, Exercise 6.2 item 3 and similar) | 12 questions drafted |
-| C | 11 | 6.3d | How many terms? Multiples in a range (Examples 7 and 10, Exercise 6.2 item 5 and similar) | to do |
-| C | 12 | 6.3e | The term counted from the end (Example 8) | to do |
-| C | 13 | 6.3f | Word problems on the nth term: interest, salary, rows of plants (Examples 9 and 10, Exercise 6.2 item 17 and similar) | to do |
-| C | 14 | 6.4a | Sum of the first n terms: Gauss's pairing and Sₙ = n/2 [2a + (n - 1)d] (Hema's money box, Do This p. 147) | to do |
-| C | 15 | 6.4b | Sum using the last term: Sₙ = n/2 (a + l) (Exercise 6.3 items 1 and 2) | to do |
+| C | 11 | 6.3d | How many terms? Multiples in a range (Example 7, Exercise 6.2 items 5 (i), 11 and 12) | 12 questions drafted |
+| C | 12 | 6.3e | The term counted from the end (Example 8, Exercise 6.2 item 15) | 12 questions drafted |
+| C | 13 | 6.3f | Word problems on the nth term: simple interest, rows of plants, a yearly salary rise (Examples 9 and 10, Exercise 6.2 item 17) | 12 questions drafted |
+| C | 14 | 6.4a | Sum of the first n terms: Gauss's pairing and Sₙ = n/2 [2a + (n - 1)d] (Hema's money box, Do This p. 147) | 12 questions drafted |
+| C | 15 | 6.4b | Sum using the last term: Sₙ = n/2 (a + l) (Exercise 6.3 items 1 and 2) | 12 questions drafted |
 | D | 16 | 6.4c | Finding n, d or a from a given sum (Examples 11 and 12, Exercise 6.3 items 3 to 6) | to do |
 | D | 17 | 6.4d | Sum of the first n natural numbers; aₙ = Sₙ - Sₙ₋₁ (Examples 13 and 14, Exercise 6.3 items 7 and 8) | to do |
 | D | 18 | 6.4e | Word problems on sums: TV sets, prizes, trees, logs, the bucket-and-ball race (Example 15, Exercise 6.3 items 9 to 14) | to do |
@@ -51,7 +51,7 @@ checker. Where they do not, no question copies it.
 | F | 24 | 6.6c | Finding the GP from two of its terms (Example 22, Exercise 6.5 items 5 to 7) | to do |
 
 At 5 Easy + 4 Medium + 3 Hard, 24 topics are 288 questions: A 60, B 60, C 60, D 36, E 36, F 36.
-Blocks A (60) and B (60) are drafted: 120 questions. Blocks C to F are left.
+Blocks A (60), B (60) and C (60) are drafted: 180 questions. Blocks D to F are left.
 No topic is blocked for pictures so far. Exercise 6.3 item 12 (the spiral of semicircles), item 13 (the logs)
 and item 14 (the bucket-and-ball race) come with pictures; when Block D is reached, use them only if the words
 alone carry the numbers, otherwise leave those items out. The matchstick activity on p. 133 gives no numbers
@@ -251,3 +251,91 @@ For a teacher to confirm from the printed book:
 - Medium tests: Exercise 6.2 items 7, 8, 14 and 10.
 - Hard tests: Exercise 6.2 item 16, judging Lata's d = 4 for Example 5, a₂₀ from a₅ and a₁₂.
 - Named mistakes: STEPS, SUBTR, BACK, NOTD, HALF, WHICHN, GAPGROW.
+
+## Block C briefs
+
+Textbook facts used (pp. 141-147): Examples 7 (two-digit multiples of 3: 12, 15, ..., 99, 30 numbers), 8 (10, 7, 4,
+..., -62 has 25 terms; the 11th term from the end is the 15th term, -32, and the book says it is not the 14th),
+9 (simple interest on ₹1000 at 8%: 80, 160, 240, ...; ₹2400 by the 30th year) and 10 (rose plants 23, 21, 19,
+..., 5: 10 rows); Exercise 6.2 items 5 (i), 11, 12, 15 and 17; section 6.4: Hema's money box (₹1000, ₹1500,
+₹2000, ...; ₹1,26,000 by the 21st birthday), Gauss's sum 1 + 2 + ... + 100 = 5050 by writing the sum forwards and
+backwards, Sₙ = n/2 [2a + (n - 1)d] and Sₙ = n/2 (a + l) with l the last term; Do This items (i) and (ii);
+Exercise 6.3 items 1 (i) to (iv) and 2 (ii) and (iii).
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercises 6.2 and 6.3 or for the Do This in section 6.4. The answers used
+   here are worked out and recomputed by the checker: Exercise 6.2 item 5 (i) 34 terms; item 11: 128; item 12: 60;
+   item 15: 158; item 17: 2005 (1995 counted as his first year, so the first rise comes in 1996); Do This (i) -897,
+   (ii) 27.5; Exercise 6.3 item 1 (i) 245, (ii) -180, (iii) 5505, (iv) 33/20; item 2 (ii) 286, (iii) -8930.
+2. Not used because the online copy garbles them: Exercise 6.2 item 5 (ii) (prints "18, 15" with a stray ½ and is
+   cut off), the Do This item (iii) of section 6.4 (fractions lost) and Exercise 6.3 item 2 (i) (a fraction bar lost).
+3. Exercise 6.2 item 17 is read as: the salary in 1995 is ₹5000 and the first ₹200 rise comes in 1996. If the
+   class reads it another way (a rise already in 1995), the year changes by one; 6.3f questions 4, 7 and 12 depend
+   on this reading.
+4. Exercise 6.2 item 12 says "between 10 and 250"; neither end is a multiple of 4, so the count (60) does not depend
+   on whether the ends are included. The same holds for our own ranges (100 and 200 for 6; 200 and 500 for
+   remainder 1 on division by 4).
+5. New situations with our own numbers, all recomputed: multiples of 6 between 100 and 200 (17); three-digit
+   multiples of 9 (100); 4, 7, ..., 61 (20 terms); numbers between 200 and 500 leaving remainder 1 on division by 4
+   (75); two-digit numbers not divisible by 3 (60); 5, 9, ..., 85 and its 3rd term from the end (77); 2, 5, 8, ...
+   with 30 terms (77); a last term of 40 with d = 3 (25); 40 terms with first term 6 and 10th term from the end 96
+   (d = 3); the interest first reaching ₹1000 (13th year); the 7th row of roses (11); Subba Rao in 2000 (₹6000);
+   the hall with 20 to 58 seats (20 rows); Usha against Subba Rao in the 10th year (₹5700); the sum of the two-digit
+   multiples of 3 (1665); 12 terms from 5 to 49 (324, d = 4); 1 + 3 + ... + 99 (2500); 20 terms summing to 590 with
+   first term 1 (last term 58).
+6. 6.3e question 10 asks for the formula l - (k - 1)d for the kth term from the end. The book does Example 8 by
+   counting the position (n - k + 1) and does not print this formula; it is ours, and it agrees with the book's
+   answers.
+7. 6.4a question 9 was reworded after the blind solve: it now asks how many pairs there are "when the two lines are
+   added together" (100), so that the one-line way of pairing (50 pairs of 101) is not a second answer.
+8. Subscripts (S₁₀, a₂₁), the fraction ⅓ and the ₹ sign with Indian grouping (₹1,26,000) are typed as special
+   characters. Check that they show properly on the school's phones.
+9. The blind solver (a separate agent, without the key) agreed with the key on 60 of 60. Apart from point 7 it found
+   no wording problems.
+10. Questions that give away one another (the quiz picker must not serve them in one sitting): 6.3d question 6 with
+    6.3e questions 2, 6 and 11 (25 terms); 6.3e questions 2 and 6 with question 11 (-32); 6.3e question 3 with
+    question 7 (158); 6.3f question 3 with 6.3f question 11 and 6.4b question 4 (10 rows); 6.3f question 4 with
+    question 12 (2005); 6.3d question 3 with 6.4b question 7 (12 and 99); 6.3d question 5 with question 11 (60);
+    6.4a question 3 with question 11 (245); 6.4a question 4 with question 12 (₹1,26,000); 6.4b question 3 with
+    question 11 (286); 6.4b question 6 with question 12 (-8930). Across blocks: 6.3e uses Example 8, which Block B
+    does not; 6.3f question 10 uses Usha's salary from 6.3a.
+
+### 6.3d How many terms? Multiples in a range
+- Core idea: write the numbers as an AP from the first to the last one in the range, then n = (l - a)/d + 1.
+- Must know: the + 1 for the first term; find the first and last numbers that really lie in the range; two-digit numbers run from 10 to 99, three-digit from 100 to 999; a falling AP can reach a negative last term.
+- Easy tests: Exercise 6.2 item 5 (i), Example 7, its first and last terms, items 11 and 12.
+- Medium tests: 10, 7, ..., -62; multiples of 6 between 100 and 200; three-digit multiples of 9; choosing the right working.
+- Hard tests: remainder 1 on division by 4 between 200 and 500, judging Kiran's 250 ÷ 4, two-digit numbers not divisible by 3.
+- Named mistakes: NOPLUS, ENDS, DIVRANGE, SIGNC, DIGITS.
+
+### 6.3e The term counted from the end
+- Core idea: in an AP of n terms, the kth term from the end is the (n - k + 1)th term from the start; or count back from the last term: l - (k - 1)d.
+- Must know: the last term is the 1st from the end, not the 0th; find n first, with its + 1; counting back takes d away.
+- Easy tests: the position for 25 terms, Example 8, Exercise 6.2 item 15, why not the 14th, 5, 9, ..., 85.
+- Medium tests: n and the term together, the position for item 15, 2, 5, 8, ... with 30 terms, from the last term 40.
+- Hard tests: the formula l - (k - 1)d, judging Arun's 14th term, d from the 10th term from the end.
+- Named mistakes: POS, FRONT, REVD, COUNTN, REVSTEPS.
+
+### 6.3f Word problems on the nth term
+- Core idea: name a, d and n from the story, then use aₙ = a + (n - 1)d; check whether the question asks for a term, a position or a year.
+- Must know: simple interest is on the same sum every year, so it grows by the same amount; the first year (or row) is term 1; a year number is the start year + (n - 1); rows with fewer plants have a negative d.
+- Easy tests: Example 9 for 3 and 30 years, Example 10, Exercise 6.2 item 17, why simple interest gives an AP.
+- Medium tests: the 7th row of roses, Subba Rao in 2000, interest reaching ₹1000, the hall's rows.
+- Hard tests: Usha against Subba Rao in the 10th year, judging Leela's 9 rows, judging Ravi's 2006.
+- Named mistakes: YEARN, SIMPLE, ROWS, RATE, SIGNW, TOTALW, GAPSAME.
+
+### 6.4a Sum of the first n terms: Gauss and Sₙ = n/2 [2a + (n - 1)d]
+- Core idea: write the sum forwards and backwards and add; every pair adds to 2a + (n - 1)d and there are n pairs, so 2Sₙ = n[2a + (n - 1)d].
+- Must know: halve at the end; 2a, not a; (n - 1)d, not nd; keep the sign of a negative d or a; the sum is not the last term.
+- Easy tests: the formula, Gauss's 5050, Exercise 6.3 item 1 (i), Hema's ₹1,26,000, item 1 (ii).
+- Medium tests: Do This (i) and (ii), item 1 (iii), the pairs in Gauss's method.
+- Hard tests: item 1 (iv) with fractions, judging Raju's bracket, Hema's 21st birthday and that day's amount.
+- Named mistakes: HALF, NMINUS, TWOA, SIGNS, TERMSUM, PAIRS.
+
+### 6.4b Sum using the last term: Sₙ = n/2 (a + l)
+- Core idea: when the first and last terms are known, Sₙ = n/2 (a + l); d is needed only to count the terms.
+- Must know: count the terms first (with the + 1); halve; (a + l)/2 is the average term, not the sum; keep the minus signs of negative a and l.
+- Easy tests: the formula, Gauss again, Exercise 6.3 item 2 (ii), the rose plants in all, when the formula is handier.
+- Medium tests: item 2 (iii), the two-digit multiples of 3, the sum and d of a 12-term AP, the odd numbers to 99.
+- Hard tests: the last term from the sum, judging Meena's 12 terms, judging Ramu's signs.
+- Named mistakes: NOCOUNT, HALFL, LASTD, SIGNL, WHENUSE, AVG.
