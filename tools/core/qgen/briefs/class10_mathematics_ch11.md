@@ -40,9 +40,9 @@ printed answers.
 | C | 8 | 11.3b | The ratios of 30 and 60 degrees from the equilateral triangle of side 2a (pp. 282-283) | 12 questions drafted |
 | C | 9 | 11.3c | 0 and 90 degrees: the limits, what is not defined, how sin and cos change from 0 to 90 degrees (pp. 283-286) | 12 questions drafted |
 | C | 10 | 11.3d | Table 11.1 and evaluating expressions; sin(A + B) is not sin A + sin B (Exercise 11.2 items 1 to 4 and 7) | 12 questions drafted |
-| D | 11 | 11.3e | Finding sides from a known angle: Examples 4 and 5; Exercise 11.2 item 5 | to do |
-| D | 12 | 11.3f | Finding angles from sides: Example 6; Exercise 11.2 item 6; Think and Discuss p. 288 | to do |
-| D | 13 | 11.3g | Two angles from two equations: Example 7 (sin(A - B) = 1/2, cos(A + B) = 1/2) | to do |
+| D | 11 | 11.3e | Finding sides from a known angle: Examples 4 and 5; Exercise 11.2 item 5 | 12 questions drafted |
+| D | 12 | 11.3f | Finding angles from sides: Example 6; Exercise 11.2 item 6; Think and Discuss p. 288 | 12 questions drafted |
+| D | 13 | 11.3g | Two angles from two equations: Example 7 (sin(A - B) = 1/2, cos(A + B) = 1/2) | 12 questions drafted |
 | E | 14 | 11.4a | The six complementary-angle relations and where they come from (pp. 289-290) | to do |
 | E | 15 | 11.4b | Evaluating with complementary angles: Example 8; Exercise 11.3 items 1 and 2; Try This p. 294 | to do |
 | E | 16 | 11.4c | Finding an angle from tan 2A = cot(A - 18) and the like; sin A = cos B gives A + B = 90 (Examples 9, 10; Exercise 11.3 items 3, 4) | to do |
@@ -200,3 +200,59 @@ For a teacher to confirm from the printed book:
    the wrong options of five judgement questions now carry a reason, so the right one is no longer the only long one.
    The same length pattern is still there in some judgement questions of Blocks A and B; a reviewer may want to even
    it out.
+
+## Block D briefs
+
+Textbook facts used (pp. 286-289): Example 4 (right angle at B, AB = 5 cm, angle ACB = 30°: tan 30° = AB/BC gives
+BC = 5 x (square root of 3) cm; sin 30° = AB/AC gives AC = 10 cm, pp. 286-287). Example 5 (circle of radius 6 cm,
+angle AOB = 60°, OC perpendicular to the chord AB halves angle AOB, so angle COB = 30°; sin 30° = BC/OB gives
+BC = 3 cm and the chord AB = 2 x BC = 6 cm, p. 287). Example 6 (right angle at Q, PQ = 3 cm, PR = 6 cm:
+sin R = 3/6 = 1/2, angle PRQ = 30°, angle QPR = 60° by the angle sum, p. 288). Think and Discuss (p. 288): if one
+side and any other part (an acute angle or another side) of a right triangle are known, can the rest be found?
+Example 7 (sin(A - B) = 1/2, cos(A + B) = 1/2, 0° < A + B < 90°, A > B: A - B = 30°, A + B = 60°, A = 45°,
+B = 15°, p. 288). Exercise 11.2 item 5 (right angle at Q, PQ = 6 cm, angle RPQ = 60°: QR and PR) and item 6
+(right angle at Y, YZ = x, XZ = 2x: angle YXZ and angle YZX) (p. 289).
+
+Core ideas and must-knows:
+- 11.3e: name the known side and the wanted side from the known angle, then pick the ratio that links exactly
+  those two (tan when neither is the hypotenuse); solve the equation the right way up; in Example 5 the
+  perpendicular from the centre halves both the angle and the chord. Item 5: QR = 6 x (square root of 3) cm,
+  PR = 12 cm.
+- 11.3f: from two sides, form the ratio of the angle wanted, read the angle from Table 11.1, and get the other acute
+  angle from 180° - 90° - (first angle); the angle QPR is at P, the middle letter. Item 6: angle YXZ = 30°,
+  angle YZX = 60°. One side and one other part are enough; angles alone fix only the shape, not the size.
+- 11.3g: read each angle from its own equation first (A - B from the sine, A + B from the cosine), then add and halve
+  for A, take away and halve for B, and check both equations and the conditions; sin(A - B) is not sin A - sin B.
+
+Named mistakes: in the batch file `batches/class10_mathematics_ch11_blockD.json` (5 for 11.3e, 6 for 11.3f, 4 for 11.3g),
+each with its detailed code and the Mathematics short code.
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 11.2 items 5 and 6 or the Think and Discuss on p. 288. The answers
+   used are worked out here: item 5: QR = 6 x (square root of 3) cm, PR = 12 cm; item 6: angle YXZ = 30°,
+   angle YZX = 60°; Think and Discuss: yes.
+2. Example 4 loses its root signs online (BC prints as "5 3 cm"); it is read as 5 x (square root of 3) cm from
+   tan 30° = 1/(square root of 3).
+3. Example 5 prints a garbled line ("BC = 6 [root] 3 / 2", then "2 x [root] 3 = 6 cm") before its clear answer,
+   BC = 3 cm and chord = 6 cm. The questions use only sin 30° = BC/6, BC = 3 cm, chord 6 cm. A teacher may want to
+   see what that garbled line is in the printed book.
+4. Our own numbers, all recomputed by the checker: the 8 m and 10 m ladders; the triangle with hypotenuse 12 cm and
+   angle 30°; the triangles with sides 4 x (square root of 3) and 4, 5 and 5 x (square root of 3), 4 and 8; the
+   four triangles in "in which one is angle A = 60°"; the 9 cm chord; the perimeter of Example 4's triangle; and the
+   equation pairs sin(A + B) = 1 with cos(A - B) = 1/2, tan(A + B) = square root of 3 with tan(A - B) = 1,
+   cos(A + B) = 0 with sin(A - B) = 1/2, cos(A - B) = 1 with sin(A + B) = 1, and sin(A + B) = (square root of 3)/2
+   with sin(A - B) = 1/2.
+5. 11.3g question 7 has answers 52.5° and 7.5°, which are not in Table 11.1; this is on purpose (only A + B and
+   A - B need the table). 11.3g question 10 uses A - B = 0°, which section 11.3.3 allows.
+6. One wrong option in 11.3g question 7 is a negative angle (-7.5°), which is what the table mistake gives.
+7. Every name in the questions (Kiran, Hari, Meena, Sita) is ours.
+8. For the quiz picker: some questions give the answers of others when shown together: 11.3e question 11 prints
+   QR = 6 x (square root of 3) cm (the answer of question 4); 11.3f question 11 prints the angles 30° and 60° of
+   item 6 (questions 3 and 4); 11.3g question 11 prints A - B = 30° and A + B = 60° (questions 1 and 2). Do not put
+   these in the same quiz.
+9. Blind solve by a separate agent: 36 of 36 agreed and it found no maths errors. Fixed after it: 11.3f question 2
+   and 11.3g questions 3 and 4 no longer print another question's answer in the stem; 11.3g questions 6, 7 and 8 have
+   new numbers so that not every pair comes out as 45° and 15°; 11.3f question 10 has new numbers so it does not
+   repeat 11.3e question 9; one option in 11.3e question 3 that was not a ratio of angle C is replaced; and the wrong
+   options of the judgement questions now carry reasons, so the right one is no longer the only long one. The changed
+   questions were solved again here, not by the agent.
