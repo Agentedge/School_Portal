@@ -1,0 +1,1020 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 8,
+ "chapter_name": "Similar Triangles",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014): section 8.1 (Snigdha, her uncle and the mirror, p. 195, no numbers printed); section 8.4 Examples 5 (the person and the lamp post, 4.95 m), 6 (the man, the mirror and the tower, 328.5 m) and 7 (Gopal's fence, 1.8 m), pp. 212-214; Exercise 8.2 items 4 (the girl and the lamp post), 5 (medians), 7 (1/x + 1/y = 1/z), 8 (the flag pole and the building), 9 (angle bisectors) and 10 (altitudes), pp. 214-215; Optional Exercise item 2 (Ravi and the tree, p. 227). The online copy prints no answers for Exercise 8.2 or the Optional Exercise (the answers used are worked out here), and does not name the points of Example 7's figure (the layout used is read from its working). The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "D - shadows, heights by a mirror and the fence, medians, altitudes and angle bisectors of similar triangles",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "8.4f",
+   "name": "Shadows: the person and the lamp post, the flag pole and the building, the girl walking away, Ravi and the tree (Example 5; Exercise 8.2 items 4 and 8; Optional Exercise item 2)",
+   "seq": 15,
+   "mistakes": [
+    {
+     "code": "GEO-SIM-SHAD-INVERT",
+     "short": "CE",
+     "text": "Uses the ratio upside down (multiplies by shadow over height, or by the small shadow over the big one)"
+    },
+    {
+     "code": "GEO-SIM-SHAD-ADD",
+     "short": "CON",
+     "text": "Adds or subtracts the difference of the shadows instead of multiplying by the ratio"
+    },
+    {
+     "code": "GEO-SIM-SHAD-WHOLE",
+     "short": "STEP",
+     "text": "Mixes up a piece and the whole along the ground: takes the distance from the lamp post as the lamp's shadow (forgetting to add the person's shadow), or gives the whole distance when only the shadow is asked"
+    },
+    {
+     "code": "GEO-SIM-SHAD-UNIT",
+     "short": "UNIT",
+     "text": "Mixes centimetres and metres in one ratio"
+    },
+    {
+     "code": "GEO-SIM-SHAD-SUN",
+     "short": "CON",
+     "text": "Does not see why the triangles are similar (the sun's rays are parallel only at one moment), so compares shadows from different times or for a wrong reason"
+    },
+    {
+     "code": "GEO-SIM-SHAD-STOP",
+     "short": "STEP",
+     "text": "Stops after the first step and gives a distance when a time (or another quantity) is asked"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A person 1.65 m tall casts a shadow 1.8 m long. At the same instant a lamp post casts a shadow 5.4 m long. Find the height of the lamp post (Example 5).",
+     "hint": "Height over shadow is the same for both: 1.65/1.8 = h/5.4.",
+     "check": "isclose(1.65*5.4/1.8, 4.95) and isclose(1.65*1.8/5.4, 0.55) and isclose(1.65 + 5.4 - 1.8, 5.25) and abs(5.4*1.8/1.65 - 5.89) < 0.01",
+     "opts": [
+      [
+       "0.55 m",
+       "GEO-SIM-SHAD-INVERT"
+      ],
+      [
+       "5.25 m",
+       "GEO-SIM-SHAD-ADD"
+      ],
+      [
+       "4.95 m",
+       null
+      ],
+      [
+       "about 5.89 m",
+       "GEO-SIM-SHAD-INVERT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In Example 5, the person with his shadow and the lamp post with its shadow make two right triangles. Why are these triangles similar?",
+     "hint": "Look for two pairs of equal angles.",
+     "opts": [
+      [
+       "Both have a right angle at the foot, and the sun's rays are parallel, so the angles at the tips of the shadows are equal (AA).",
+       null
+      ],
+      [
+       "Because the two shadows are equally long.",
+       "GEO-SIM-SHAD-SUN"
+      ],
+      [
+       "Because the person and the lamp post are equally tall.",
+       "GEO-SIM-SHAD-SUN"
+      ],
+      [
+       "Because the shadow of the lamp post is 3.6 m longer than the person's shadow.",
+       "GEO-SIM-SHAD-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A flag pole 4 m tall casts a shadow 6 m long. At the same time a nearby building casts a shadow 24 m long. How tall is the building (Exercise 8.2 item 8)?",
+     "hint": "4/6 = h/24.",
+     "check": "4*24/6 == 16 and 24*6/4 == 36 and 4 + 24 - 6 == 22 and 4*6/24 == 1",
+     "opts": [
+      [
+       "36 m",
+       "GEO-SIM-SHAD-INVERT"
+      ],
+      [
+       "16 m",
+       null
+      ],
+      [
+       "22 m",
+       "GEO-SIM-SHAD-ADD"
+      ],
+      [
+       "1 m",
+       "GEO-SIM-SHAD-INVERT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A boy 120 cm tall casts a shadow 80 cm long. At the same time a pole casts a shadow 6 m long. How tall is the pole?",
+     "hint": "Write both lengths of the boy in metres first: 1.2 m and 0.8 m.",
+     "check": "isclose(1.2*6/0.8, 9) and isclose(120*6/0.8, 900) and isclose(0.8*6/1.2, 4) and isclose(1.2 + 6 - 0.8, 6.4)",
+     "opts": [
+      [
+       "900 m",
+       "GEO-SIM-SHAD-UNIT"
+      ],
+      [
+       "4 m",
+       "GEO-SIM-SHAD-INVERT"
+      ],
+      [
+       "6.4 m",
+       "GEO-SIM-SHAD-ADD"
+      ],
+      [
+       "9 m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "At the same moment, a pole 3 m tall and a tree stand side by side in the sun. Which statement is true?",
+     "hint": "The sun's rays fall at the same angle on both.",
+     "opts": [
+      [
+       "Height minus shadow is the same for both.",
+       "GEO-SIM-SHAD-ADD"
+      ],
+      [
+       "Height divided by shadow is the same for both.",
+       null
+      ],
+      [
+       "Their shadows are equally long.",
+       "GEO-SIM-SHAD-SUN"
+      ],
+      [
+       "The pole's shadow divided by its height equals the tree's height divided by its shadow.",
+       "GEO-SIM-SHAD-INVERT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A girl 90 cm tall walks away from the base of a lamp post 3.6 m high at 1.2 m per second. How long is her shadow after 4 seconds (Exercise 8.2 item 4)?",
+     "hint": "She is 1.2 x 4 = 4.8 m from the post. The lamp's triangle has base 4.8 + s, where s is her shadow: 0.9/3.6 = s/(4.8 + s).",
+     "check": "isclose(1.2*4, 4.8) and isclose(0.9*4.8/(3.6 - 0.9), 1.6) and isclose(0.9*(4.8 + 1.6), 3.6*1.6) and isclose(4.8*0.9/3.6, 1.2) and isclose(4.8 + 1.6, 6.4) and isclose(4.8*3.6/0.9, 19.2)",
+     "opts": [
+      [
+       "1.2 m",
+       "GEO-SIM-SHAD-WHOLE"
+      ],
+      [
+       "19.2 m",
+       "GEO-SIM-SHAD-INVERT"
+      ],
+      [
+       "1.6 m",
+       null
+      ],
+      [
+       "6.4 m",
+       "GEO-SIM-SHAD-WHOLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Ravi is 1.82 m tall. He walks 12.20 m from the base of a tree along its shadow, to the point where the tip of his shadow falls on the tip of the tree's shadow. There he is 6.10 m from the tip of his shadow. Find the height of the tree (Optional Exercise item 2).",
+     "hint": "The tree's shadow is 12.20 + 6.10 = 18.30 m. Then 1.82/6.10 = h/18.30.",
+     "check": "isclose(1.82*(12.20 + 6.10)/6.10, 5.46) and isclose(1.82*12.20/6.10, 3.64) and abs(1.82*6.10/18.30 - 0.61) < 0.01 and isclose(1.82 + 12.20, 14.02)",
+     "opts": [
+      [
+       "5.46 m",
+       null
+      ],
+      [
+       "3.64 m",
+       "GEO-SIM-SHAD-WHOLE"
+      ],
+      [
+       "about 0.61 m",
+       "GEO-SIM-SHAD-INVERT"
+      ],
+      [
+       "14.02 m",
+       "GEO-SIM-SHAD-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A pole 6 m tall casts a shadow 4 m long. At the same time a tower casts a shadow that is 10 m longer than the pole's shadow. How tall is the tower?",
+     "hint": "First find the tower's shadow: 4 + 10 = 14 m. Then 6/4 = h/14.",
+     "check": "isclose(6*14/4, 21) and isclose(6*10/4, 15) and 6 + 10 == 16 and abs(4*14/6 - 9.33) < 0.01",
+     "opts": [
+      [
+       "15 m",
+       "GEO-SIM-SHAD-WHOLE"
+      ],
+      [
+       "about 9.33 m",
+       "GEO-SIM-SHAD-INVERT"
+      ],
+      [
+       "16 m",
+       "GEO-SIM-SHAD-ADD"
+      ],
+      [
+       "21 m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A boy 1.5 m tall stands 4 m from the foot of a lamp post. His shadow is 2 m long. How high is the lamp?",
+     "hint": "The lamp's triangle has base 4 + 2 = 6 m: h/6 = 1.5/2.",
+     "check": "isclose(1.5*(4 + 2)/2, 4.5) and isclose(1.5*4/2, 3) and isclose(1.5*2/6, 0.5) and isclose(1.5 + 4, 5.5)",
+     "opts": [
+      [
+       "3 m",
+       "GEO-SIM-SHAD-WHOLE"
+      ],
+      [
+       "4.5 m",
+       null
+      ],
+      [
+       "0.5 m",
+       "GEO-SIM-SHAD-INVERT"
+      ],
+      [
+       "5.5 m",
+       "GEO-SIM-SHAD-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A girl 0.9 m tall starts at the foot of a lamp post 3.6 m high and walks straight away from it at 1.2 m per second. After how many seconds is her shadow 2 m long?",
+     "hint": "If she is d m from the post, 0.9/3.6 = 2/(d + 2). Find d, then divide by her speed.",
+     "check": "isclose(2*3.6/0.9 - 2, 6) and isclose(6/1.2, 5) and isclose(0.9*(6 + 2), 3.6*2) and abs(8/1.2 - 6.67) < 0.01 and abs(2/1.2 - 1.67) < 0.01",
+     "opts": [
+      [
+       "about 6.67 s",
+       "GEO-SIM-SHAD-WHOLE"
+      ],
+      [
+       "6 s",
+       "GEO-SIM-SHAD-STOP"
+      ],
+      [
+       "about 1.67 s",
+       "GEO-SIM-SHAD-WHOLE"
+      ],
+      [
+       "5 s",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "At 10 a.m. a pole 2 m tall casts a shadow 3 m long. Kumar says: 'So at 4 p.m. a tree 6 m tall will cast a shadow 9 m long.' Which judgement is correct?",
+     "hint": "The rule height/shadow = height/shadow needs the same sun, that is, the same moment.",
+     "check": "6*3/2 == 9 and 6*2/3 == 4 and 6 + 1 == 7",
+     "opts": [
+      [
+       "Kumar is right, because 6 x 3/2 = 9.",
+       "GEO-SIM-SHAD-SUN"
+      ],
+      [
+       "Kumar is wrong: the shadow will be 4 m.",
+       "GEO-SIM-SHAD-INVERT"
+      ],
+      [
+       "Kumar is wrong: the ratio holds only at the same moment; at 4 p.m. the sun is at another angle, so these numbers cannot give the shadow.",
+       null
+      ],
+      [
+       "Kumar is wrong: the shadow will be 7 m, one metre longer than the tree.",
+       "GEO-SIM-SHAD-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In the morning a tree casts a shadow 12 m long while a stick 1.5 m tall casts a shadow 1 m long. Later in the day the same stick casts a shadow 2 m long. How long is the tree's shadow then?",
+     "hint": "First find the tree's height from the morning: 1.5/1 = h/12. Then use the later ratio for that height.",
+     "check": "12*1.5/1 == 18 and 18*2/1.5 == 24 and 12 + 2 - 1 == 13 and 12*1/2 == 6 and 12*2/1.5 == 16",
+     "opts": [
+      [
+       "16 m",
+       "GEO-SIM-SHAD-SUN"
+      ],
+      [
+       "24 m",
+       null
+      ],
+      [
+       "13 m",
+       "GEO-SIM-SHAD-ADD"
+      ],
+      [
+       "6 m",
+       "GEO-SIM-SHAD-INVERT"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.4g",
+   "name": "The mirror and the fence: heights by reflection (Snigdha p. 195, Example 6, Example 7)",
+   "seq": 16,
+   "mistakes": [
+    {
+     "code": "GEO-SIM-MIRR-INVERT",
+     "short": "CE",
+     "text": "Uses the ratio upside down (the small triangle's distance over the big one's, against the heights the other way)"
+    },
+    {
+     "code": "GEO-SIM-MIRR-NONCORR",
+     "short": "SE",
+     "text": "Pairs lengths that do not correspond: a height with a distance, or a full height where the height of the eyes is the matching side"
+    },
+    {
+     "code": "GEO-SIM-MIRR-ADD",
+     "short": "CON",
+     "text": "Adds or subtracts lengths instead of multiplying by the ratio"
+    },
+    {
+     "code": "GEO-SIM-MIRR-REFLECT",
+     "short": "CON",
+     "text": "Does not know why the angles at the mirror are equal (the angle of incidence equals the angle of reflection, so their complements are equal)"
+    },
+    {
+     "code": "GEO-SIM-MIRR-RAISE",
+     "short": "STEP",
+     "text": "In the fence problem, gives only the extra height (BD) when the whole fence height is asked"
+    },
+    {
+     "code": "GEO-SIM-MIRR-WHOLE",
+     "short": "STEP",
+     "text": "Uses a piece of the ground line where the whole is needed (BC instead of AC), or gives a piece when the whole distance is asked"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A man 1.5 m tall sees the top of a tower in a mirror lying on the level ground. He stands 0.4 m from the mirror, and the mirror is 87.6 m from the foot of the tower. How tall is the tower (Example 6)?",
+     "hint": "The man's triangle and the tower's triangle are similar: 1.5/h = 0.4/87.6.",
+     "check": "isclose(1.5*87.6/0.4, 328.5) and abs(1.5*0.4/87.6 - 0.0068) < 0.0001 and isclose(87.6*0.4/1.5, 23.36) and isclose(1.5 + 87.6, 89.1)",
+     "opts": [
+      [
+       "about 23.36 m",
+       "GEO-SIM-MIRR-NONCORR"
+      ],
+      [
+       "328.5 m",
+       null
+      ],
+      [
+       "about 0.0068 m",
+       "GEO-SIM-MIRR-INVERT"
+      ],
+      [
+       "89.1 m",
+       "GEO-SIM-MIRR-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In Example 6, the man is AB, the mirror is at C and the tower is ED. Why is ∠ACB = ∠ECD?",
+     "hint": "Think of what a mirror does to a ray of light.",
+     "opts": [
+      [
+       "Because they are vertically opposite angles.",
+       "GEO-SIM-MIRR-REFLECT"
+      ],
+      [
+       "Because ∠B and ∠D are both right angles.",
+       "GEO-SIM-MIRR-NONCORR"
+      ],
+      [
+       "Because they are both right angles.",
+       "GEO-SIM-MIRR-REFLECT"
+      ],
+      [
+       "The angle of incidence equals the angle of reflection, so their complements, the angles the rays make with the ground, are equal.",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Snigdha's eyes are 1.2 m above the ground. She stands 1.5 m from a mirror on the ground and sees the top of a tree in it. The mirror is 10 m from the foot of the tree. How tall is the tree?",
+     "hint": "1.2/1.5 = h/10.",
+     "check": "isclose(1.2*10/1.5, 8) and isclose(1.2*1.5/10, 0.18) and isclose(10*1.5/1.2, 12.5) and isclose(1.2 + 10 - 1.5, 9.7)",
+     "opts": [
+      [
+       "8 m",
+       null
+      ],
+      [
+       "0.18 m",
+       "GEO-SIM-MIRR-INVERT"
+      ],
+      [
+       "12.5 m",
+       "GEO-SIM-MIRR-NONCORR"
+      ],
+      [
+       "9.7 m",
+       "GEO-SIM-MIRR-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Gopal's fence is 1.5 m high. Take a level line at the height of the fence top. On this line, a point A in Gopal's living room is 2 m from the fence (point B) and 8 m from a point C directly below the neighbour's window E; E is 1.2 m above C. The neighbour's line of sight from E to A crosses the fence line at D, directly above B. How high must the fence be so that the neighbour cannot see A (Example 7)?",
+     "hint": "ΔABD ~ ΔACE, so AB/AC = BD/CE gives BD. Then add BD to the old fence.",
+     "check": "isclose(1.2*2/8, 0.3) and isclose(1.5 + 0.3, 1.8) and isclose(1.5 + 1.2*8/2, 6.3) and isclose(1.5 + 1.2*2/6, 1.9)",
+     "opts": [
+      [
+       "0.3 m",
+       "GEO-SIM-MIRR-RAISE"
+      ],
+      [
+       "6.3 m",
+       "GEO-SIM-MIRR-INVERT"
+      ],
+      [
+       "1.8 m",
+       null
+      ],
+      [
+       "1.9 m",
+       "GEO-SIM-MIRR-WHOLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In Example 6, ΔABC ~ ΔEDC (A is the man's head, B his feet, C the mirror, D the foot of the tower, E its top). Which ratio is equal to AB/ED?",
+     "hint": "Match the vertices in order: A with E, B with D, C with C.",
+     "opts": [
+      [
+       "DC/BC",
+       "GEO-SIM-MIRR-INVERT"
+      ],
+      [
+       "BC/DC",
+       null
+      ],
+      [
+       "AC/BC",
+       "GEO-SIM-MIRR-NONCORR"
+      ],
+      [
+       "EC/AC",
+       "GEO-SIM-MIRR-INVERT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A man whose eyes are 1.6 m above the ground wants to see the top of a building 40 m high in a mirror on the ground. The mirror is 25 m from the foot of the building. How far from the mirror must he stand?",
+     "hint": "1.6/40 = d/25.",
+     "check": "isclose(1.6*25/40, 1) and isclose(40*25/1.6, 625) and isclose(1.6*40/25, 2.56) and 25 + 1 == 26",
+     "opts": [
+      [
+       "625 m",
+       "GEO-SIM-MIRR-INVERT"
+      ],
+      [
+       "2.56 m",
+       "GEO-SIM-MIRR-NONCORR"
+      ],
+      [
+       "1 m",
+       null
+      ],
+      [
+       "26 m",
+       "GEO-SIM-MIRR-WHOLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Laid out as in Gopal's case: on the level line at the top of a 1.6 m fence, A is 3 m from the fence (B) and 12 m from C, which is directly below the neighbour's window E; E is 2 m above C. How high must the fence be so that the neighbour cannot see A?",
+     "hint": "BD/CE = AB/AC = 3/12. Add BD to the old fence.",
+     "check": "isclose(2*3/12, 0.5) and isclose(1.6 + 0.5, 2.1) and abs(1.6 + 2*3/9 - 2.27) < 0.01 and isclose(1.6 + 2*12/3, 9.6)",
+     "opts": [
+      [
+       "0.5 m",
+       "GEO-SIM-MIRR-RAISE"
+      ],
+      [
+       "2.1 m",
+       null
+      ],
+      [
+       "about 2.27 m",
+       "GEO-SIM-MIRR-WHOLE"
+      ],
+      [
+       "9.6 m",
+       "GEO-SIM-MIRR-INVERT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In Gopal's fence problem, ΔABD ~ ΔACE (right angles at B and C, ∠A common). Which equation is correct?",
+     "hint": "Use the whole AC of the big triangle, and keep both ratios small over big.",
+     "opts": [
+      [
+       "AB/BC = BD/CE",
+       "GEO-SIM-MIRR-WHOLE"
+      ],
+      [
+       "AC/AB = BD/CE",
+       "GEO-SIM-MIRR-INVERT"
+      ],
+      [
+       "AB/AC = BD/CE",
+       null
+      ],
+      [
+       "BD = CE - (AC - AB)",
+       "GEO-SIM-MIRR-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A man whose eyes are 1.8 m above the ground sees the top of a tower 27 m high in a mirror on the ground, 1.2 m from his feet. How far is he from the foot of the tower?",
+     "hint": "First the mirror's distance from the tower: 1.8/1.2 = 27/d. Then add his 1.2 m.",
+     "check": "isclose(27*1.2/1.8, 18) and isclose(18 + 1.2, 19.2) and isclose(1.8*1.2/27 + 1.2, 1.28) and isclose(27 - 1.8, 25.2)",
+     "opts": [
+      [
+       "19.2 m",
+       null
+      ],
+      [
+       "18 m",
+       "GEO-SIM-MIRR-WHOLE"
+      ],
+      [
+       "1.28 m",
+       "GEO-SIM-MIRR-INVERT"
+      ],
+      [
+       "25.2 m",
+       "GEO-SIM-MIRR-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Asha is 1.6 m tall and her eyes are 1.5 m above the ground. She sees the top of a pole in a mirror on the ground 2 m from her feet; the mirror is 20 m from the pole. She works out 1.6 x 20/2 = 16 m. Which judgement is correct?",
+     "hint": "The ray of light reaches her eyes, not the top of her head.",
+     "check": "isclose(1.5*20/2, 15) and isclose(1.6*20/2, 16) and isclose(1.5*2/20, 0.15) and isclose(1.5 + 18, 19.5)",
+     "opts": [
+      [
+       "She is wrong: she must use 1.5 m, so the pole is 1.5 x 2/20 = 0.15 m.",
+       "GEO-SIM-MIRR-INVERT"
+      ],
+      [
+       "She is right: the pole is 16 m.",
+       "GEO-SIM-MIRR-NONCORR"
+      ],
+      [
+       "She is wrong: the pole is 1.5 + 18 = 19.5 m.",
+       "GEO-SIM-MIRR-ADD"
+      ],
+      [
+       "She is wrong: the side that matches the pole is the height of her eyes, 1.5 m, so the pole is 15 m.",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Laid out as in Gopal's case: on the level line at the old fence top, A is 2 m from the fence (B) and 8 m from C, below the neighbour's window E. The fence has to be raised by exactly 0.5 m to hide A. How high is the window E above C?",
+     "hint": "Work backwards: CE/BD = AC/AB.",
+     "check": "isclose(0.5*8/2, 2) and isclose(0.5*2/8, 0.125) and isclose(0.5*6/2, 1.5) and isclose(0.5 + 6, 6.5)",
+     "opts": [
+      [
+       "0.125 m",
+       "GEO-SIM-MIRR-INVERT"
+      ],
+      [
+       "1.5 m",
+       "GEO-SIM-MIRR-WHOLE"
+      ],
+      [
+       "2 m",
+       null
+      ],
+      [
+       "6.5 m",
+       "GEO-SIM-MIRR-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A girl whose eyes are 1.2 m above the ground and a pole 6 m tall are 12 m apart. She places a mirror on the ground between them so that she sees the top of the pole in it. How far is the mirror from her?",
+     "hint": "Let the mirror be d m from her, so 12 - d m from the pole: 1.2/d = 6/(12 - d).",
+     "check": "isclose(1.2*(12 - 2), 6*2) and isclose(12*1.2/6, 2.4) and isclose(6*(12 - 10), 1.2*10) and isclose(12 - (6 - 1.2), 7.2)",
+     "opts": [
+      [
+       "2.4 m",
+       "GEO-SIM-MIRR-WHOLE"
+      ],
+      [
+       "2 m",
+       null
+      ],
+      [
+       "10 m",
+       "GEO-SIM-MIRR-INVERT"
+      ],
+      [
+       "7.2 m",
+       "GEO-SIM-MIRR-ADD"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.4h",
+   "name": "Medians, altitudes and angle bisectors of similar triangles are in the ratio of the sides; 1/x + 1/y = 1/z (Exercise 8.2 items 5, 7, 9 and 10)",
+   "seq": 17,
+   "mistakes": [
+    {
+     "code": "GEO-SIM-LINES-SQUARE",
+     "short": "CON",
+     "text": "Squares the ratio of the sides for medians, altitudes or bisectors (mixes them up with areas)"
+    },
+    {
+     "code": "GEO-SIM-LINES-INVERT",
+     "short": "CE",
+     "text": "Uses the ratio of the sides upside down"
+    },
+    {
+     "code": "GEO-SIM-LINES-ADD",
+     "short": "CON",
+     "text": "Adds or subtracts the difference of the sides instead of multiplying by the ratio"
+    },
+    {
+     "code": "GEO-SIM-LINES-MATCH",
+     "short": "SE",
+     "text": "Uses a length or a triangle that does not correspond (half a side as if it were the side, two sides of the same triangle, or the wrong pair of similar triangles)"
+    },
+    {
+     "code": "GEO-SIM-LINES-RECIP",
+     "short": "CE",
+     "text": "In the three perpendiculars (1/x + 1/y = 1/z), adds, averages or subtracts the heights, or subtracts the reciprocals, instead of adding the reciprocals"
+    },
+    {
+     "code": "GEO-SIM-LINES-NEEDMORE",
+     "short": "CON",
+     "text": "Thinks more data are needed (the sides themselves, the angles, or the distance BD) when the ratio or the relation alone gives the answer"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "ΔABC ~ ΔPQR, with AB = 6 cm and PQ = 9 cm. CM is the median of ΔABC and RN is the median of ΔPQR. CM = 4 cm. Find RN.",
+     "hint": "Medians of similar triangles are in the ratio of the corresponding sides (Exercise 8.2 item 5): CM/RN = AB/PQ.",
+     "check": "isclose(4*9/6, 6) and isclose(4*6/9, 8/3) and isclose(4*(9/6)**2, 9) and 4 + 9 - 6 == 7",
+     "opts": [
+      [
+       "8/3 cm",
+       "GEO-SIM-LINES-INVERT"
+      ],
+      [
+       "9 cm",
+       "GEO-SIM-LINES-SQUARE"
+      ],
+      [
+       "6 cm",
+       null
+      ],
+      [
+       "7 cm",
+       "GEO-SIM-LINES-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "If two triangles are similar, the ratio of their corresponding altitudes is",
+     "hint": "Exercise 8.2 item 10: AX : DY = AB : DE.",
+     "opts": [
+      [
+       "the square of the ratio of their corresponding sides",
+       "GEO-SIM-LINES-SQUARE"
+      ],
+      [
+       "the ratio of their corresponding sides",
+       null
+      ],
+      [
+       "the ratio of their corresponding sides turned upside down",
+       "GEO-SIM-LINES-INVERT"
+      ],
+      [
+       "the difference of their corresponding sides",
+       "GEO-SIM-LINES-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "ΔABC ~ ΔDEF, with AB = 8 cm and DE = 6 cm. AX and DY are their altitudes, and AX = 4 cm. Find DY.",
+     "hint": "AX/DY = AB/DE = 8/6.",
+     "check": "isclose(4*6/8, 3) and isclose(4*8/6, 16/3) and isclose(4*(6/8)**2, 2.25) and 4 - (8 - 6) == 2",
+     "opts": [
+      [
+       "2.25 cm",
+       "GEO-SIM-LINES-SQUARE"
+      ],
+      [
+       "16/3 cm",
+       "GEO-SIM-LINES-INVERT"
+      ],
+      [
+       "2 cm",
+       "GEO-SIM-LINES-ADD"
+      ],
+      [
+       "3 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "ΔABC ~ ΔFEG. CD bisects ∠ACB (D on AB) and GH bisects ∠FGE (H on FE). AC = 10 cm, AB = 12 cm, FG = 15 cm and CD = 6 cm. Find GH.",
+     "hint": "Exercise 8.2 item 9: CD/GH = AC/FG.",
+     "check": "isclose(6*15/10, 9) and isclose(6*10/15, 4) and isclose(6*(15/10)**2, 13.5) and isclose(6*12/10, 7.2)",
+     "opts": [
+      [
+       "9 cm",
+       null
+      ],
+      [
+       "4 cm",
+       "GEO-SIM-LINES-INVERT"
+      ],
+      [
+       "13.5 cm",
+       "GEO-SIM-LINES-SQUARE"
+      ],
+      [
+       "7.2 cm",
+       "GEO-SIM-LINES-MATCH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "ΔABC ~ ΔPQR and AB : PQ = 2 : 3. Which is true about their perimeters, their corresponding altitudes and their corresponding medians?",
+     "hint": "Every length of the second triangle is the matching length of the first times 3/2.",
+     "opts": [
+      [
+       "All three are in the ratio 2 : 3.",
+       null
+      ],
+      [
+       "The perimeters are 2 : 3, but the altitudes and the medians are 4 : 9.",
+       "GEO-SIM-LINES-SQUARE"
+      ],
+      [
+       "All three are in the ratio 4 : 9.",
+       "GEO-SIM-LINES-SQUARE"
+      ],
+      [
+       "All three are in the ratio 3 : 2.",
+       "GEO-SIM-LINES-INVERT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "ΔABC ~ ΔPQR. Their perimeters are 36 cm and 24 cm. The median CM of ΔABC is 9 cm. Find the corresponding median RN of ΔPQR.",
+     "hint": "Perimeters and medians are both in the ratio of the sides: 24/36.",
+     "check": "isclose(9*24/36, 6) and isclose(9*36/24, 13.5) and isclose(9*(24/36)**2, 4)",
+     "opts": [
+      [
+       "13.5 cm",
+       "GEO-SIM-LINES-INVERT"
+      ],
+      [
+       "It cannot be found without the sides.",
+       "GEO-SIM-LINES-NEEDMORE"
+      ],
+      [
+       "4 cm",
+       "GEO-SIM-LINES-SQUARE"
+      ],
+      [
+       "6 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "AB, CD and PQ are perpendicular to BD, where P is the point where AD and BC cross and Q is on BD (Exercise 8.2 item 7). AB = 6 m and CD = 3 m. Find PQ.",
+     "hint": "1/AB + 1/CD = 1/PQ.",
+     "check": "isclose(1/6 + 1/3, 1/2) and 6 + 3 == 9 and (6 + 3)/2 == 4.5 and isclose(1/(1/3 - 1/6), 6)",
+     "opts": [
+      [
+       "9 m",
+       "GEO-SIM-LINES-RECIP"
+      ],
+      [
+       "2 m",
+       null
+      ],
+      [
+       "4.5 m",
+       "GEO-SIM-LINES-RECIP"
+      ],
+      [
+       "6 m",
+       "GEO-SIM-LINES-RECIP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "ΔABC ~ ΔFEG. The bisector CD of ∠C is 4.8 cm and the bisector GH of ∠G is 7.2 cm. AB = 6 cm. Find FE.",
+     "hint": "AB/FE = CD/GH = 4.8/7.2.",
+     "check": "isclose(6*7.2/4.8, 9) and isclose(6*4.8/7.2, 4) and isclose(6*(7.2/4.8)**2, 13.5) and isclose(6 + 7.2 - 4.8, 8.4)",
+     "opts": [
+      [
+       "4 cm",
+       "GEO-SIM-LINES-INVERT"
+      ],
+      [
+       "13.5 cm",
+       "GEO-SIM-LINES-SQUARE"
+      ],
+      [
+       "9 cm",
+       null
+      ],
+      [
+       "8.4 cm",
+       "GEO-SIM-LINES-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "AB, CD and PQ are perpendicular to BD; AD and BC cross at P, and Q is on BD. The proof of Exercise 8.2 item 7 starts from PQ/AB = DQ/DB. Why is that true?",
+     "hint": "PQ and AB are both perpendicular to BD, and D is a vertex of both triangles.",
+     "opts": [
+      [
+       "ΔDQP ~ ΔBDC by AA.",
+       "GEO-SIM-LINES-MATCH"
+      ],
+      [
+       "It is true only when BD is known.",
+       "GEO-SIM-LINES-NEEDMORE"
+      ],
+      [
+       "PQ is halfway between AB and CD, so Q is halfway along DB.",
+       "GEO-SIM-LINES-RECIP"
+      ],
+      [
+       "ΔDQP ~ ΔDBA by AA: right angles at Q and B, and ∠D is common.",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "AB, CD and PQ are perpendicular to BD; AD and BC cross at P, and Q is on BD. PQ = 2.4 m and AB = 4 m. Find CD.",
+     "hint": "1/CD = 1/PQ - 1/AB.",
+     "check": "isclose(1/2.4 - 1/4, 1/6) and isclose(2*2.4 - 4, 0.8) and isclose(1/(1/4 + 1/2.4), 1.5)",
+     "opts": [
+      [
+       "6 m",
+       null
+      ],
+      [
+       "0.8 m",
+       "GEO-SIM-LINES-RECIP"
+      ],
+      [
+       "1.5 m",
+       "GEO-SIM-LINES-RECIP"
+      ],
+      [
+       "It cannot be found without the length BD.",
+       "GEO-SIM-LINES-NEEDMORE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "ΔABC ~ ΔDEF and AB : DE = 3 : 4. Priya says: 'Their corresponding altitudes are in the ratio 9 : 16.' Which judgement is correct?",
+     "hint": "Exercise 8.2 item 10: AX : DY = AB : DE.",
+     "check": "(3/4)**2 == 9/16 and 3/4 != 9/16",
+     "opts": [
+      [
+       "Priya is right: the ratio of the sides is squared.",
+       "GEO-SIM-LINES-SQUARE"
+      ],
+      [
+       "Priya is wrong: the altitudes are in the ratio 4 : 3.",
+       "GEO-SIM-LINES-INVERT"
+      ],
+      [
+       "Priya is wrong: the altitudes are in the same ratio as the sides, 3 : 4.",
+       null
+      ],
+      [
+       "Nobody can say without knowing the angles of the triangles.",
+       "GEO-SIM-LINES-NEEDMORE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "ΔABC ~ ΔPQR. CM and RN are their medians (M on AB, N on PQ). CM = 5 cm, RN = 7.5 cm and AM = 4 cm. Find PQ.",
+     "hint": "M is the mid-point of AB, so AB = 2 x AM. Then PQ/AB = RN/CM.",
+     "check": "2*4 == 8 and isclose(8*7.5/5, 12) and isclose(4*7.5/5, 6) and isclose(8*5/7.5, 16/3) and isclose(8*(7.5/5)**2, 18)",
+     "opts": [
+      [
+       "6 cm",
+       "GEO-SIM-LINES-MATCH"
+      ],
+      [
+       "12 cm",
+       null
+      ],
+      [
+       "16/3 cm",
+       "GEO-SIM-LINES-INVERT"
+      ],
+      [
+       "18 cm",
+       "GEO-SIM-LINES-SQUARE"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

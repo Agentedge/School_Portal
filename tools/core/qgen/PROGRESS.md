@@ -54,7 +54,7 @@ and Social Studies wait for the textbooks from the school.
 | 8 Similar Triangles | A | 8.2a-8.2c, 8.3a | drafted (48) |
 | 8 Similar Triangles | B | 8.3.1a-8.3.1d, 8.3.2a | drafted (60) |
 | 8 Similar Triangles | C | 8.4a-8.4e | drafted (60) |
-| 8 Similar Triangles | D | 8.4f-8.4h | to do |
+| 8 Similar Triangles | D | 8.4f-8.4h | drafted (36) |
 | 8 Similar Triangles | E | 8.5a-8.5c | to do |
 | 8 Similar Triangles | F | 8.6a-8.6d | to do |
 | 8 Similar Triangles | G | 8.6e, 8.6f, 8.7a | to do |
@@ -98,6 +98,8 @@ and Social Studies wait for the textbooks from the school.
 | 10 Natural resources | - | topic list not made yet | to do |
 
 ## Run log (newest first; one line per run: date, block, questions, anything a person must look at)
+
+- 2026-12-10: Maths Ch 8 Block D (shadows: the lamp post, the flag pole, the girl walking away, Ravi and the tree; heights by a mirror and Gopal's fence; medians, altitudes and angle bisectors of similar triangles and 1/x + 1/y = 1/z), 36 questions. Chapter 8 has 204 questions so far; Blocks E to G are left. Blind solve by a separate agent agreed 36 of 36; one question that printed another's result was reworded. A PERSON MUST LOOK: the online copy does not name the points of Example 7's figure (Gopal's fence), so the layout is read from its working and four fence questions describe it in words (hold them back if the book's figure differs); Exercise 8.2 item 7 does not say online where P is (taken as the crossing of AD and BC); no answers are printed for Exercise 8.2 or the Optional Exercise (the answers used are worked out here). See the ten points for a teacher under "Block D briefs" in `briefs/class10_mathematics_ch08.md`.
 
 - 2026-12-10: Maths Ch 8 Block C (the AA, SSS and SAS criteria; finding sides and perimeters of similar triangles; constructing a triangle similar to a given one), 60 questions. Chapter 8 has 168 questions so far; Blocks D to G are left. Blind solve by a separate agent agreed 60 of 60; one weak option and one give-away were fixed. A PERSON MUST LOOK: no answers are printed for Exercise 8.2 (the answers used are worked out here); Exercise 8.2 item 1 does not say online where D and E lie, so 8.4d question 10 uses its numbers with D on AC and E on AB (hold it back if the book's figure differs); item 3 needs its figure and is not used; the book shows the construction only for a scale factor below 1. See the eight points for a teacher under "Block C briefs" in `briefs/class10_mathematics_ch08.md`. This run did Blocks A, B and C of Chapter 8.
 

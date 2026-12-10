@@ -46,9 +46,9 @@ Do This and Try This items or the Optional Exercise; only the worked examples ha
 | C | 12 | 8.4c | SAS criterion: the equal angle must lie between the two proportional sides (activity 2 cm, 50°, 4 cm and 3 cm, 50°, 6 cm; Theorem 8.5) | 12 questions drafted |
 | C | 13 | 8.4d | Finding unknown sides once triangles are known to be similar; perimeters in the same ratio (Exercise 8.2 items 1, 2 and 3) | 12 questions drafted |
 | C | 14 | 8.4e | Constructing a triangle similar to a given one with a given scale factor (steps p. 212; Exercise 8.2 items 11 to 13) | 12 questions drafted |
-| D | 15 | 8.4f | Shadows: the person and the lamp post, the flag pole and the building, the girl walking away, Ravi and the tree (Example 5; Exercise 8.2 items 4 and 8; Optional Exercise item 2) | to do |
-| D | 16 | 8.4g | The mirror and the fence: heights by reflection (Snigdha p. 195, Example 6, Example 7) | to do |
-| D | 17 | 8.4h | Medians, altitudes and angle bisectors of similar triangles are in the ratio of the sides; 1/x + 1/y = 1/z (Exercise 8.2 items 5, 7, 9 and 10) | to do |
+| D | 15 | 8.4f | Shadows: the person and the lamp post, the flag pole and the building, the girl walking away, Ravi and the tree (Example 5; Exercise 8.2 items 4 and 8; Optional Exercise item 2) | 12 questions drafted |
+| D | 16 | 8.4g | The mirror and the fence: heights by reflection (Snigdha p. 195, Example 6, Example 7) | 12 questions drafted |
+| D | 17 | 8.4h | Medians, altitudes and angle bisectors of similar triangles are in the ratio of the sides; 1/x + 1/y = 1/z (Exercise 8.2 items 5, 7, 9 and 10) | 12 questions drafted |
 | E | 18 | 8.5a | Theorem 8.6: the ratio of areas is the square of the ratio of sides; areas from sides and sides from areas (Example 9; Exercise 8.3 item 4) | to do |
 | E | 19 | 8.5b | Areas and other lengths: altitudes and medians, the triangle of mid-points, equal areas mean congruent (Example 8; Exercise 8.3 items 1, 3 and 6) | to do |
 | E | 20 | 8.5c | Areas with parallel lines and trapeziums: AB = 2CD gives 4 : 1; the cut-off triangle; the line that halves the area (Example 10; Exercise 8.3 items 2 and 5) | to do |
@@ -61,7 +61,7 @@ Do This and Try This items or the Optional Exercise; only the worked examples ha
 | G | 27 | 8.7a | Statements: negation, converse, proof by contradiction (section 8.7) | to do |
 
 At 5 Easy + 4 Medium + 3 Hard, 27 topics are 324 questions: A 48, B 60, C 60, D 36, E 36, F 48, G 36.
-Drafted so far: A (48), B (60) and C (60), 168 questions. None is loaded and none has been read by a teacher.
+Drafted so far: A (48), B (60), C (60) and D (36), 204 questions. None is loaded and none has been read by a teacher.
 No topic is blocked for pictures so far: every topic can be asked in words. If a later block finds that its items need
 the picture to make sense, that topic is marked blocked then. Not used at all: the stretched car pictures (p. 196), Try
 This 1 and 2 of section 8.4 (eight and six figure pairs whose numbers are only in the pictures, p. 211), the Try This
@@ -324,3 +324,77 @@ For a teacher to confirm from the printed book:
 - Medium tests: BC′ for BC = 8 cm, the plan for 2/3, Exercise 8.2 item 11 lengths, where the ray goes.
 - Hard tests: Exercise 8.2 item 13 base and altitude, judging Lakshmi, Ravi's parallel through B₁.
 - Named mistakes: POINTS, JOINWRONG, PARWRONG, SECONDPAR, FACTOR, RAY.
+
+## Block D briefs
+
+Textbook facts used (pp. 195, 212-215, 227): Snigdha finds the height of a tree with a mirror on the ground; the girl
+and the tree make two triangles of the same shape but different size (indirect measurement; no numbers printed);
+Example 5 (a person 1.65 m tall, shadow 1.8 m, a lamp post's shadow 5.4 m at the same instant: right angles at the feet,
+the sun's rays parallel so the angles at the tips of the shadows are equal, AA, 4.95 m); Example 6 (a man 1.5 m tall,
+the mirror 0.4 m from him and 87.6 m from the tower: right angles at B and D, the angle of incidence equals the angle of
+reflection so their complements ∠ACB and ∠ECD are equal, ΔABC ~ ΔEDC, 328.5 m); Example 7 (Gopal raises his fence so
+that his neighbour cannot see into his living room: AB = 2 m, AC = 8 m, CE = 1.2 m, old fence 1.5 m; right angles at
+B and C, ∠A common, ΔABD ~ ΔACE, BD = 0.3 m, fence 1.8 m); Exercise 8.2 item 4 (a girl 90 cm tall walks away from a
+lamp post 3.6 m high at 1.2 m/s; her shadow after 4 seconds), item 5 (ΔABC ~ ΔPQR, medians CM and RN: ΔAMC ~ ΔPNR,
+CM : RN = AB : PQ, ΔCMB ~ ΔRNQ), item 7 (AB, CD and PQ perpendicular to BD, AB = x, CD = y, PQ = z: 1/x + 1/y = 1/z),
+item 8 (a flag pole 4 m, shadow 6 m, a building's shadow 24 m), item 9 (ΔABC ~ ΔFEG, bisectors CD and GH:
+CD/GH = AC/FG, ΔDCB ~ ΔHGE, ΔDCA ~ ΔHGF), item 10 (altitudes AX and DY: AX : DY = AB : DE); Optional Exercise item 2
+(Ravi 1.82 m tall walks 12.20 m from the tree along its shadow to where the shadow tips meet, and is then 6.10 m from
+the tip of his shadow).
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 8.2 or the Optional Exercise. The answers used here are worked out and
+   recomputed by the checker: item 4: 1.6 m; item 8: 16 m; Optional item 2: 5.46 m. The printed answers of Examples 5,
+   6 and 7 (4.95 m, 328.5 m, 1.8 m) are used as printed.
+2. The online copy does not say which point of Example 7's figure is the neighbour's window, the fence or the living
+   room. The questions read it from the working: a level line at the height of the old fence top runs from A (in
+   Gopal's living room) through B (the fence, AB = 2 m) to C (below the window E, AC = 8 m), E is 1.2 m above C, and the
+   line of sight EA crosses the fence line at D. Please check this against the book's figure; if it differs, hold back
+   8.4g questions 4, 7, 8 and 11. The blind solver found these four questions hard to picture without a figure.
+3. Exercise 8.2 item 7 does not say online where P is. The questions take P as the point where AD and BC cross and Q on
+   BD (the only reading for which 1/x + 1/y = 1/z holds). The operators of the result are lost online.
+4. Snigdha's numbers (eyes 1.2 m, 1.5 m and 10 m from the mirror) are ours; the book gives none.
+5. Example 6 calls the man "1.5 m tall"; 8.4g question 10 (Asha) points out that the height of the eyes is the side that
+   matches the tower. The book does not make this point; it is in the hint.
+6. 8.4f question 11 (Kumar) and question 12 (the tree at two times of day) rest on the book's reason "the sun's rays are
+   parallel" at one instant; the book does not discuss shadows at two different times.
+7. 8.4h uses the results of Exercise 8.2 items 5, 9 and 10 (medians, angle bisectors and altitudes in the ratio of the
+   sides) as known. These are proofs in the book; the questions only use their results.
+8. Our own numbers, all recomputed: the boy 120 cm and 80 cm with 6 m; the pole 6 m and 4 m with a shadow 10 m longer;
+   the boy 1.5 m, 4 m and 2 m; the girl 0.9 m, 3.6 m, 1.2 m/s and a shadow of 2 m; Kumar's 2 m, 3 m and 6 m; the tree
+   12 m with the stick 1.5 m, 1 m and later 2 m; the building 40 m, 25 m and eyes 1.6 m; the fence 1.6 m with 3, 12
+   and 2; the tower 27 m with eyes 1.8 m and 1.2 m; Asha's 1.6, 1.5, 2 and 20; the fence raised by 0.5 m with 2 and 8;
+   the girl and the pole 12 m apart; 6, 9 and 4; 8, 6 and 4; 10, 12, 15 and 6; 2 : 3; 36, 24 and 9; 6 and 3; 4.8, 7.2
+   and 6; 2.4 and 4; Priya's 3 : 4; 5, 7.5 and 4. The names Kumar, Asha and Priya are ours; Snigdha, Gopal and Ravi are
+   the book's.
+9. The blind solver (a separate agent, without the key) agreed with the key on 36 of 36 and found no question with no
+   correct option or two defensible ones. Its point was taken: 8.4h question 9 no longer prints the result
+   1/AB + 1/CD = 1/PQ (it gave away questions 7 and 10). The changed question was checked again here, not by the agent.
+10. Questions that give away one another (the quiz picker must not serve them in one sitting): 8.4h question 2 with
+   questions 5 and 11 (altitudes are in the ratio of the sides); 8.4g question 8 with questions 4, 7 and 11 (the fence
+   equation); 8.4g question 5 with question 1 (BC/DC); 8.4f question 6 with question 10 (the girl and the lamp post);
+   8.4f question 5 with question 2 (why the shadows work).
+
+### 8.4f Shadows
+- Core idea: at one instant the sun's rays are parallel, so an upright object and its shadow make a right triangle similar to that of any other upright object nearby; height over shadow is the same for all of them.
+- Must know: height/shadow = height/shadow at the same moment only; multiply by the ratio, do not add the difference; for a lamp post the big triangle's base is the distance from the post plus the person's shadow; same units throughout; answer the quantity asked (a time, not a distance).
+- Easy tests: Example 5, why the triangles are similar, Exercise 8.2 item 8, the boy in centimetres, the true statement about a pole and a tree.
+- Medium tests: Exercise 8.2 item 4, Ravi and the tree, a shadow 10 m longer, the lamp height from a boy 4 m away.
+- Hard tests: the time for a 2 m shadow, judging Kumar's shadows at two times, the tree's shadow later in the day.
+- Named mistakes: INVERT, ADD, WHOLE, UNIT, SUN, STOP.
+
+### 8.4g The mirror and the fence
+- Core idea: a mirror on level ground makes equal angles on both sides (the angle of incidence equals the angle of reflection), so the observer's triangle and the object's triangle are similar by AA; in the fence problem the line of sight and the common angle at A give ΔABD ~ ΔACE.
+- Must know: pair the height of the eyes with the observer's distance from the mirror and the object's height with its distance from the mirror; use the whole AC, not BC; add BD to the old fence; give the whole distance when it is asked.
+- Easy tests: Example 6, why the angles at the mirror are equal, Snigdha with our numbers, Example 7, the ratio equal to AB/ED.
+- Medium tests: where to stand for a 40 m building, a fence with 3, 12 and 2, the fence equation, the man's distance from the tower.
+- Hard tests: judging Asha's full height, the window height from a 0.5 m rise, where to put the mirror between a girl and a pole.
+- Named mistakes: INVERT, NONCORR, ADD, REFLECT, RAISE, WHOLE.
+
+### 8.4h Medians, altitudes, bisectors; 1/x + 1/y = 1/z
+- Core idea: in similar triangles, corresponding medians, altitudes and angle bisectors (and the perimeters) are in the ratio of the corresponding sides; for AB, CD and PQ perpendicular to BD with P where AD and BC cross, 1/AB + 1/CD = 1/PQ.
+- Must know: the ratio of the sides, not its square; a median ends at the mid-point, so AM is half of AB; the perimeters give the ratio too; in the three-perpendicular figure ΔDQP ~ ΔDBA and ΔBQP ~ ΔBDC, so the reciprocals add and BD is not needed.
+- Easy tests: a median from AB = 6, PQ = 9; the altitude rule; an altitude from 8 and 6; an angle bisector; the ratio 2 : 3 for perimeters, altitudes and medians.
+- Medium tests: a median from the perimeters; PQ from 6 and 3; FE from two bisectors; why PQ/AB = DQ/DB.
+- Hard tests: CD from PQ = 2.4 and AB = 4; judging Priya's 9 : 16; PQ from two medians and AM.
+- Named mistakes: SQUARE, INVERT, ADD, MATCH, RECIP, NEEDMORE.
