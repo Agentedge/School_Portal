@@ -43,15 +43,15 @@ checker. Where they do not, no question copies it.
 | D | 16 | 6.4c | Finding n, d or a from a given sum (Examples 11 and 12, Exercise 6.3 items 3 to 6) | 12 questions drafted |
 | D | 17 | 6.4d | Sum of the first n natural numbers; aₙ = Sₙ - Sₙ₋₁ (Examples 13 and 14, Exercise 6.3 items 7 and 8) | 12 questions drafted |
 | D | 18 | 6.4e | Word problems on sums: TV sets, prizes, trees, logs, the bucket-and-ball race (Example 15, Exercise 6.3 items 9 to 14) | 12 questions drafted |
-| E | 19 | 6.5a | What a GP is: a, ar, ar², ... and the common ratio r (the examples of section 6.5) | to do |
-| E | 20 | 6.5b | Is the list a GP? Finding r (Do This p. 153, Examples 18 and 19, Exercise 6.4 item 3) | to do |
-| E | 21 | 6.5c | Writing a GP from a and r; GPs in situations (Examples 16 and 17, Exercise 6.4 items 1, 2 and 4) | to do |
+| E | 19 | 6.5a | What a GP is: a, ar, ar², ... and the common ratio r (the examples of section 6.5) | 12 questions drafted |
+| E | 20 | 6.5b | Is the list a GP? Finding r (Do This p. 153, Examples 18 and 19, Exercise 6.4 item 3) | 12 questions drafted |
+| E | 21 | 6.5c | Writing a GP from a and r; GPs in situations (Examples 16 and 17, Exercise 6.4 items 1, 2 and 4) | 12 questions drafted |
 | F | 22 | 6.6a | The nth term of a GP: aₙ = arⁿ⁻¹ (bacteria, Example 20, Exercise 6.5 items 1 to 3) | to do |
 | F | 23 | 6.6b | Which term of a GP is a given number? (Example 21, Exercise 6.5 item 4) | to do |
 | F | 24 | 6.6c | Finding the GP from two of its terms (Example 22, Exercise 6.5 items 5 to 7) | to do |
 
 At 5 Easy + 4 Medium + 3 Hard, 24 topics are 288 questions: A 60, B 60, C 60, D 36, E 36, F 36.
-Blocks A (60), B (60), C (60) and D (36) are drafted: 216 questions. Blocks E and F are left.
+Blocks A (60), B (60), C (60), D (36) and E (36) are drafted: 252 questions. Block F is left.
 No topic is blocked for pictures so far. Exercise 6.3 item 12 (the spiral of semicircles), item 13 (the logs)
 and item 14 (the bucket-and-ball race) come with pictures; in Block D they are used because the words alone carry
 every number (see point 3 under "Block D briefs"). The matchstick activity on p. 133 gives no numbers
@@ -405,3 +405,75 @@ For a teacher to confirm from the printed book:
 - Medium tests: Example 15 (first year), item 10 (all prizes), item 13, item 14.
 - Hard tests: item 12, judging Ravi on the logs, judging Sita on the TV sets.
 - Named mistakes: TERMVSSUM, TIMES, ROOTPICK, DSIGN, FIRSTSTEP, NOHALF, PI.
+
+## Block E briefs
+
+Textbook facts used (pp. 152-156): the opening lists of section 6.5 (30, 90, 270, 810, ...; 1/4, 1/16, 1/64, 1/256,
+...; 30, 24, 19.2, ...), the definition (each term after the first is the term before it multiplied by a fixed number r;
+every term non-zero) and the general form a, ar, ar², ar³, ...; the letter chain 1, 4, 16, 64, 256; ₹500 at 10%
+compound interest (550, 605, 665.5, ...); the squares from midpoints (areas 256, 128, 64, 32, ... for a first side of
+16 cm); the pendulum (18, 16.2, 14.58, 13.122 cm); Do This (6, 12, 24, 48; 1, 4, 9, 16; 4, 20, 100, 500); Think and
+Discuss (the least information needed: a and r); Examples 16 (a = 3, r = 2), 17 (a = 256, r = 1/2), 18 (r of 25, 5, 1,
+1/5 is 1/5) and 19 ((i) 3, 6, 12 a GP with r = 2; (ii) 64, 32, 16 a GP with r = 1/2; (iii) 1/64, 1/32, 1/8 not a GP);
+Exercise 6.4 items 1 (i) to (iii), 2 (i) and (iv), 3 (i) to (iv) and (ix), and 4.
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 6.4. The answers used here are worked out and recomputed by the
+   checker: item 1 (i) a GP with r = 1.1 (₹6,05,000 in the 3rd year), (ii) not a GP (an AP: 100, 98, 96, ...), (iii)
+   perimeters 72, 36, 18, ... cm, a GP with r = 1/2; item 2 (i) 4, 12, 36, (iv) 1/64, 1/32, 1/16; item 3 (i) a GP,
+   next 32, 64, 128, (ii) a GP with r = 1/2, next 1/24, 1/48, 1/96, (iii) not a GP, (iv) a GP, next 54, 162, 486,
+   (ix) a GP with r = 0.1, next 0.0004, 0.00004, 0.000004; item 4: x = 2 (2, 4, 8).
+2. Not used because the online copy garbles them or they are unclear: item 2 (ii) (prints "5a ; 1 / 5 r", probably
+   a = 5, r = 1/5; 6.5c question 11 uses a = 5, r = 1/5 as our own numbers and does not name the item); item 2 (iii)
+   (the sign of r = 1/3 is lost; probably -1/3); item 3 (v) (prints 1/2, 1/4, 1/6, which is not a GP; the book may mean
+   1/8; 6.5b question 11 uses 1/2, 1/4, 1/6 as our own list that is not a GP); item 3 (vi) (powers of 3 run together);
+   items 3 (vii) and (viii) (letters and root signs lost).
+3. The online copy says a GP needs a, r not 0 "and r not 1" (the "not equal" signs are lost). That would make the Do
+   This list 1, 1, 1, 1 not a GP, while Think and Discuss seems to call each list a GP. No question uses 1, 1, 1, 1 or
+   r = 1. Please read the condition in the printed book.
+4. Example 17 and Example 19 (ii) may have lost a sign in front of r = 1/2 online; the printed terms (256, 128, 64,
+   32 and 64, 32, 16) are positive, so r = 1/2 is used.
+5. No question uses a negative r: the book's examples in this section all have positive terms, and the one item that
+   may have a negative r (item 2 (iii)) cannot be read.
+6. 6.5a questions 7 and 12 name the 4th and 6th terms of a GP from the general form (ar³, ar⁵) by counting the r's.
+   The formula aₙ = arⁿ⁻¹ comes in section 6.6 (Block F).
+7. Our own numbers, all recomputed: a₂ = 12, a₃ = 36 (6.5a question 10); Kiran's 1, 4, 9, 16 (6.5a question 11, the
+   Do This list); Ravi's 6th square (8 cm²); Mani on Example 19 (ii); 0.2, 0.06, 0.018 and the other lists of 6.5b
+   question 11; 3, k, 12 (k = 6); the compound interest to the end of year 5 (₹805.255); a = 4 with third term 36
+   (r = 3).
+8. The pendulum is described in the book with words and numbers; the triangles of item 1 (iii) and the squares come
+   with pictures, but every number needed is in the words, so the questions say them in words.
+9. The raised 2 to 5 (r², ar³), the ₹ sign with Indian grouping (₹5,00,000) and fractions are typed as special
+   characters. Check that they show properly on the school's phones.
+10. The blind solver (a separate agent, without the key) agreed with the key on 36 of 36 and found no question with no
+    correct option or two defensible options. Its two wording points were taken (6.5a question 1 reworded; 6.5c
+    question 6 now says the first year is ₹5,00,000).
+11. Questions that give away one another (the quiz picker must not serve them in one sitting): 6.5a question 6 with
+    6.5c question 9 (the pendulum, r = 0.9); 6.5a question 9 with 6.5c question 10 (compound interest); 6.5a questions 7
+    and 12 (the squares); 6.5a question 11 with 6.5b question 4 (1, 4, 9, 16); 6.5b question 2 with 6.5c question 1
+    (3, 6, 12); 6.5b question 10 with 6.5c question 2 (r = 1/2 halving). Across blocks: Block A's 6.1a also asks
+    whether a list is arithmetic or geometric, with other lists.
+
+### 6.5a What a GP is: a, ar, ar², ... and the common ratio r
+- Core idea: in a GP each term after the first is the term before it multiplied by the same number r; a and r fix the whole GP: a, ar, ar², ar³, ...
+- Must know: multiply, never add; r = a term ÷ the term just before it; r can be a fraction or a decimal, so a GP can fall; no term can be 0; the 4th term has three r's.
+- Easy tests: the definition, the general form, r of 30, 90, 270, what is not allowed, the letter chain.
+- Medium tests: the pendulum's r, the 4th square, the least information, compound interest.
+- Hard tests: a₁ from a₂ and a₃, judging Kiran on 1, 4, 9, 16, judging Ravi's 6th square.
+- Named mistakes: ADD, POWER, RINV, FRACR, GROWTH, MININFO.
+
+### 6.5b Is the list a GP? Finding r
+- Core idea: a list is a GP only when every ratio (each term ÷ the term before it) is the same; then the next terms come by multiplying by that r.
+- Must know: check every ratio; differences tell you about an AP, not a GP; divide fractions and decimals carefully; a list with a clear pattern need not be a GP; if a, b, c are in a GP then b² = ac.
+- Easy tests: Example 18, Example 19 (i), Exercise 6.4 item 3 (i) and (iv), Do This.
+- Medium tests: Example 19 (iii), item 3 (ii), (iii) and (ix).
+- Hard tests: judging Mani on Example 19 (ii), picking the GP from four lists, k in 3, k, 12.
+- Named mistakes: ONERATIO, DIFF, RINV, FRAC, PATTERN, NEXT.
+
+### 6.5c Writing a GP from a and r; GPs in situations
+- Core idea: start with a and keep multiplying by r; a situation is a GP when the same number multiplies at every step (a 10% rise is × 1.1).
+- Must know: the first term is a itself; multiply, do not add or divide; a percent rise of p% is × (1 + p/100); taking away the same number gives an AP, not a GP; joining midpoints halves the side and the perimeter.
+- Easy tests: Examples 16 and 17, Exercise 6.4 item 2 (i) and (iv), item 1 (ii).
+- Medium tests: item 1 (i), item 1 (iii), item 4, the pendulum.
+- Hard tests: compound interest to year 5, judging Joseph's 5, 1/5, 1/25, r and the 2nd term from a and the 3rd term.
+- Named mistakes: ADDR, SKIPA, DIV, PERCENT, APGP, HALFSIDE, SQUAREEQ, RASTERM.
