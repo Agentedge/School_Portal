@@ -36,9 +36,9 @@ for Exercises 7.1 to 7.4.
 | B | 6 | 7.4c | Which triangle or quadrilateral? Isosceles, equilateral, square, rhombus, parallelogram from the side and diagonal lengths (Example 6; Exercise 7.1 items 4 to 8) | 12 questions drafted |
 | B | 7 | 7.4d | An unknown coordinate from a given distance; the radius of a circle (Exercise 7.1 items 10 to 12) | 12 questions drafted |
 | B | 8 | 7.4e | Equidistant points: the relation between x and y, a point on an axis equally far from two points (Examples 8 and 9; Exercise 7.1 items 9, 14 and 16) | 12 questions drafted |
-| C | 9 | 7.5a | The section formula: the point dividing AB internally in m₁ : m₂, and in k : 1 (the relay tower, Example 10, Do This p. 175; Exercise 7.2 item 1) | to do |
-| C | 10 | 7.5b | The mid-point; finding an end of a segment from its mid-point (Example 11, Do This p. 175; Exercise 7.2 item 5) | to do |
-| C | 11 | 7.6a | Points of trisection; dividing a segment into four equal parts; AP = (3/7) AB (Example 12, Do This p. 176; Exercise 7.2 items 2, 6, 7 and 8) | to do |
+| C | 9 | 7.5a | The section formula: the point dividing AB internally in m₁ : m₂, and in k : 1 (the relay tower, Example 10, Do This p. 175; Exercise 7.2 item 1) | 12 questions drafted |
+| C | 10 | 7.5b | The mid-point; finding an end of a segment from its mid-point (Example 11, Do This p. 175; Exercise 7.2 item 5) | 12 questions drafted |
+| C | 11 | 7.6a | Points of trisection; dividing a segment into four equal parts; AP = (3/7) AB (Example 12, Do This p. 176; Exercise 7.2 items 2, 6, 7 and 8) | 12 questions drafted |
 | D | 12 | 7.6b | Finding the ratio; where a segment meets an axis; working back to an end point (Examples 14 and 15; Exercise 7.2 items 3, 11 and 12) | to do |
 | D | 13 | 7.7a | Medians and the centroid ((x₁ + x₂ + x₃)/3, (y₁ + y₂ + y₃)/3), dividing each median 2 : 1 (Try This p. 177, Example 13, Do This; Exercise 7.2 item 10) | to do |
 | D | 14 | 7.7b | A parallelogram from diagonals that bisect each other; finding a missing vertex (Examples 16 and 17; Exercise 7.2 item 4) | to do |
@@ -52,7 +52,7 @@ for Exercises 7.1 to 7.4.
 | F | 22 | 7.9.2b | Lines parallel to the axes (slope 0, slope not defined); an unknown coordinate from a given slope (Try This, Think and Discuss p. 192, Example 24) | to do |
 
 At 5 Easy + 4 Medium + 3 Hard, 22 topics are 264 questions: A 48, B 48, C 36, D 36, E 48, F 48.
-Blocks A (48) and B (48) are drafted, 96 questions. None is loaded and none has been read by a teacher.
+Blocks A (48), B (48) and C (36) are drafted, 132 questions. None is loaded and none has been read by a teacher.
 No topic is blocked for pictures so far. Section 7.1 (the knight's moves) is not used: its points are read from a
 picture of a chess board. Exercise 7.1 item 15 (four friends on a grid) is not used: its coordinates are only in a
 picture.
@@ -239,3 +239,71 @@ For a teacher to confirm from the printed book:
 - Medium tests: the relation for (1, 2) and (3, 4), for (2, 8) and (3, 5), a point on x - y = 2, the X-axis point for A(2, -5) and B(-2, 9).
 - Hard tests: judging Asha's (-2, 0), the X-axis point for A(3, 0) and B(0, 3), judging Kumar's "only the mid-point".
 - Named mistakes: NOSQ, EXPAND, MIDONLY, AXIS, SIGN.
+
+## Block C briefs
+
+Textbook facts used (pp. 173-176): the relay tower (A(0, 0), B(36, 15); P twice as far from B as from A, so AP : PB =
+1 : 2 and P = (12, 5)); the section formula ((m₁x₂ + m₂x₁)/(m₁ + m₂), (m₁y₂ + m₂y₁)/(m₁ + m₂)); the form k : 1; the
+mid-point ((x₁ + x₂)/2, (y₁ + y₂)/2) as the ratio 1 : 1; Example 10 (3 : 1, answer (7, 3)); Example 11 (mid-point of
+(3, 0) and (-1, 4) is (1, 2)); Do This p. 175 ((3, 5) and (8, 10) in 2 : 3; mid-point of (2, 7) and (12, 7)); points of
+trisection divide AB in 1 : 2 and 2 : 1; Example 12 (answers P(-1, 0) and Q(-4, 2)); Exercise 7.2 item 9 ((a + b, a - b)
+and (a - b, a + b) in 3 : 2) and the kinds of items 2, 5, 6, 7 and 8.
+
+For a teacher to confirm from the printed book:
+1. Example 10 prints the points as (4, 3) and (8, 5), but its working reads 15 - 3 = 12 and its answer is (7, 3), which
+   fits only A(4, -3). 7.5a question 6 uses A(4, -3), B(8, 5) and does not name Example 10.
+2. Example 12 prints the points without their minus signs, but its answers P(-1, 0) and Q(-4, 2) fit A(2, -2), B(-7, 4).
+   7.6a question 3 uses these and does not name Example 12.
+3. Exercise 7.2 items 1, 2, 5, 6, 7 and 8 look to have lost minus signs online (item 1 as printed gives (11/5, 27/5),
+   which is unlikely for a first item). None is named as the book's. 7.5a question 7 uses (-1, 7) and (4, -3) in 2 : 3
+   (probably item 1), 7.5b question 6 uses centre (2, -3) and B(1, 4) (probably item 5), and 7.6a question 9 uses
+   A(-2, 2), B(2, 8) (probably item 8): please check these against the printed book. The Do This items (3, 5), (8, 10)
+   and (2, 7), (12, 7) are used as printed and named.
+4. Exercise 7.2 item 9 is used as printed (its minus signs are inside the letters and show online). Its answer is ours:
+   ((5a - b)/5, (5a + b)/5).
+5. The online copy prints no answers for Exercise 7.2 or the Do This items. The answers used here are worked out and
+   recomputed by the checker: (5, 7) for the Do This in 2 : 3, (7, 7) for the mid-point.
+6. Our own numbers, all recomputed: A(1, 2), B(7, 8) in 2 : 1; the fraction 1 : 3 gives; A(-2, 4), B(6, 0) in 3 : 1;
+   Lata's A(1, 1), B(10, 7); A(-3, 5), B(9, -1) with AP = 2 PB; (-4, -6) and (2, 8); (0, 6) and (8, 0); M(4, -1) with
+   A(7, 3); P(-3, 5), Q(7, -1); A(a, 4), B(6, b); Ravi's (-2, 3) and (6, -5); A(1, -2) with M(3, 1); (2a, 4) and
+   (-2, 3b); A(1, 2), B(7, 5); A(0, 0), B(8, 4); A(-3, 4), B(6, -2); A(0, 0), B(14, 7) with AP = (3/7) AB (the kind of
+   item 6); A(0, 3), B(9, 0); Sita's A(1, 1), B(10, 4); P(2, 1), Q(4, 3).
+7. The book's Example 12 calls the points "trisectional points"; the questions say "points of trisection". Lata, Ravi
+   and Sita are our own names.
+8. 7.5b question 11 (B and then the length AB) and 7.5a question 8 (what fraction of AB is AP) join this section to
+   section 7.4 and to fractions; the book does not ask them in this form.
+9. The page numbers in this file come from the online copy and may be off by one.
+10. The small 1 and 2 in m₁, x₂ and the root sign √ are typed as special characters. Check that they show properly on
+    the school's phones.
+11. The blind solver (a separate agent, without the key) agreed with the key on 36 of 36 and found no question with no
+    correct option or two defensible ones. Its points were taken: 7.5a question 3 now tells the whole relay tower story
+    itself; 7.5a question 9 says 3 : 1 instead of "k : 1 with k = 3"; 7.6a question 12 no longer asks the ratio that
+    question 4 prints.
+12. Questions that give away one another (the quiz picker must not serve them in one sitting): 7.5a questions 2 and 3
+    (the relay tower: question 2 prints the ratio 1 : 2); 7.5a question 1 with question 10 (the formula); 7.6a question
+    4 with question 12 (the middle quarter point is the 1 : 1 point); 7.6a question 1 with questions 10 and 12 (the
+    ratios 1 : 2 and 2 : 1); 7.5b question 1 with questions 2 to 5.
+
+### 7.5a The section formula
+- Core idea: the point dividing AB internally in m₁ : m₂ is ((m₁x₂ + m₂x₁)/(m₁ + m₂), (m₁y₂ + m₂y₁)/(m₁ + m₂)); m₁, the part next to A, multiplies B's coordinates.
+- Must know: AP : PB is read from A; "twice as far from B as from A" is 1 : 2; divide by m₁ + m₂; AP is m₁/(m₁ + m₂) of AB; k : 1 is the same formula with m₁ = k, m₂ = 1.
+- Easy tests: the formula, the relay tower point and ratio, the Do This in 2 : 3, A(1, 2), B(7, 8) in 2 : 1.
+- Medium tests: A(4, -3), B(8, 5) in 3 : 1; (-1, 7), (4, -3) in 2 : 3; the fraction for 1 : 3; A(-2, 4), B(6, 0) in 3 : 1.
+- Hard tests: judging Lata's swap, AP = 2 PB, Exercise 7.2 item 9.
+- Named mistakes: SWAP, DENOM, RATIOREAD, SIGN, AVERAGE.
+
+### 7.5b The mid-point
+- Core idea: the mid-point is the 1 : 1 point: ((x₁ + x₂)/2, (y₁ + y₂)/2); going back, the missing end is A = 2M - B.
+- Must know: add and halve (do not subtract); x with x, y with y; (3 + (-1))/2 = 1; the centre of a circle is the mid-point of a diameter.
+- Easy tests: the formula, Example 11, the Do This, (-4, -6) and (2, 8), (0, 6) and (8, 0).
+- Medium tests: the end of a diameter, B from M and A, P(-3, 5) and Q(7, -1), a and b from the mid-point.
+- Hard tests: judging Ravi's unhalved sums, B and then AB, a and b in (2a, 4) and (-2, 3b).
+- Named mistakes: SUBTR, NOHALF, ENDPOINT, SIGN, MIXXY.
+
+### 7.6a Points of trisection and quarter points
+- Core idea: the two points of trisection divide AB in 1 : 2 and 2 : 1; the three quarter points divide it in 1 : 3, 1 : 1 and 3 : 1; each is found by the section formula, or by equal steps of (x₂ - x₁)/n and (y₂ - y₁)/n.
+- Must know: there are two points of trisection, not one; the point nearer A has the smaller part next to A; AP = (3/7) AB means AP : PB = 3 : 4; the middle quarter point is the mid-point.
+- Easy tests: the ratios, A(1, 2) and B(7, 5), the point P for A(2, -2), B(-7, 4), the quarter ratios, A(0, 0) and B(8, 4).
+- Medium tests: A(-3, 4) and B(6, -2), AP = (3/7) AB, the point nearer B, A(-2, 2) and B(2, 8) in four parts.
+- Hard tests: judging Sita's single point, A and B from P and Q, the middle quarter point.
+- Named mistakes: HALF, ONEPT, RATIO, SWAP, SIGN, FRAC.
