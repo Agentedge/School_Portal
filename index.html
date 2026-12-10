@@ -5805,6 +5805,261 @@ function PrincipalToday({ onOpenTool }) {
   );
 }
 
+// ── Principal: staff and subjects (Stage 15) ─────────────────────────────────
+// Who teaches what, who is class teacher, and the list of things to confirm. Every change goes
+// through a checked database function; sign-ins go through the staff-admin service.
+const STAFF_KIND = { conflict:["Two answers","#C53030"], unclear:["Unclear","#B7791F"], gap:["Missing","#2B6CB0"], note:["Note","#64748b"] };
+async function staffService(body) {
+  try {
+    const res = await db.functions.invoke("staff-admin", { body });
+    if (res.error) { console.error("[staff-admin]", res.error); return { error:"The staff service could not be reached. Check the internet and try again." }; }
+    return res.data || { error:"The staff service gave no answer." };
+  } catch(e) { return { error:String((e && e.message) || e) }; }
+}
+function staffSecLabel(s) { return "Class " + s.class + "-" + s.section; }
+function staffGroupLines(lines) {
+  const by = {};
+  (lines || []).forEach(l=>{ (by[l.subject_name] = by[l.subject_name] || []).push(l.class + l.section); });
+  return Object.keys(by).map(k=>({ subject:k, classes:by[k] }));
+}
+function StaffScreen({ showToast }) {
+  const [data, setData] = useState(null);
+  const [err, setErr]   = useState("");
+  const [view, setView] = useState("teachers");      // teachers | classes | confirm | add
+  const [openId, setOpenId] = useState(null);         // teacher being changed
+  const [sec, setSec]   = useState("");               // "class|section" picked in a view
+  const [busy, setBusy] = useState("");
+  const [note, setNote] = useState("");
+  const [secret, setSecret] = useState(null);         // { name, login_id, password } shown once
+  const [form, setForm] = useState({ honorific:"Ms", first_name:"", last_name:"", phone:"" });
+  const [newSubject, setNewSubject] = useState("");
+  const [sureRemove, setSureRemove] = useState(false);
+  const say = (m)=>{ setNote(m); if (showToast) showToast(m); };
+  const load = async ()=>{
+    const res = await dayRpc("staff_overview");
+    if (res.error) { console.error("[staff]", res.error); setErr(dayIsNetErr(res.error) ? "No internet. The staff list could not be loaded." : dbErrText(res.error)); return false; }
+    setErr(""); setData(res.data || {}); return true;
+  };
+  useEffect(()=>{ load(); }, []);
+  const d = data || {};
+  const sections = d.sections || [], subjects = d.subjects || [], teachers = d.teachers || [], flags = d.flags || [];
+  const call = async (key, name, args, done)=>{
+    if (busy) return;
+    setBusy(key); setErr(""); setNote("");
+    const res = await dayRpc(name, args);
+    if (res.error) { console.error("[staff " + name + "]", res.error); setBusy(""); setErr(dbErrText(res.error)); return; }
+    await load(); setBusy(""); if (done) say(done);
+  };
+  const service = async (key, body, name)=>{
+    if (busy) return null;
+    setBusy(key); setErr(""); setNote(""); setSecret(null);
+    const out = await staffService(body);
+    if (out.error) { setBusy(""); setErr(out.error); return null; }
+    await load(); setBusy("");
+    if (out.password) setSecret({ name, login_id:out.login_id, password:out.password });
+    return out;
+  };
+  const tab = (id, label)=>(
+    <button key={id} onClick={()=>{ setView(id); setOpenId(null); setErr(""); setNote(""); setSecret(null); setSureRemove(false); }}
+      style={{ minHeight:44, padding:"8px 12px", borderRadius:10, cursor:"pointer", fontFamily:font, fontWeight:800, fontSize:12,
+        border:"1.5px solid " + (view === id && !openId ? "#1a1a2e" : "#e2e8f0"), background:view === id && !openId ? "#1a1a2e" : "white",
+        color:view === id && !openId ? "white" : "#475569" }}>{label}</button>);
+  const field = { width:"100%", minHeight:46, padding:"10px 12px", borderRadius:10, border:"1.5px solid #e2e8f0", fontSize:14, fontFamily:font, color:"#1e293b", background:"#f8fafc", boxSizing:"border-box" };
+  const secPicker = (label)=>(
+    <select aria-label={label} value={sec} onChange={e=>{ setSec(e.target.value); setNewSubject(""); }} style={field}>
+      <option value="">Pick a class</option>
+      {sections.map(s=><option key={s.class + "|" + s.section} value={s.class + "|" + s.section}>{staffSecLabel(s)}</option>)}
+    </select>);
+  const flagRow = (f)=>{
+    const k = STAFF_KIND[f.kind] || STAFF_KIND.note;
+    return (
+      <div key={f.id} style={{ padding:"10px 0", borderBottom:"1px solid #f1f5f9", display:"flex", gap:10, alignItems:"flex-start" }}>
+        <div style={{ flex:1 }}>
+          <div style={{ fontSize:11, fontWeight:800, color:k[1] }}>{k[0]}{f.teacher ? " · " + f.teacher : ""}{f.class ? " · " + f.class + (f.section || "") : ""}{f.subject ? " · " + f.subject : ""}</div>
+          <div style={{ fontSize:13, color:"#1e293b", lineHeight:1.5, marginTop:2 }}>{f.note}</div>
+        </div>
+        <button onClick={()=>call("flag-" + f.id, "staff_flag_resolve", { p_id:f.id }, "Marked as settled")} disabled={busy !== ""}
+          style={{ minHeight:44, padding:"8px 12px", borderRadius:10, border:"1.5px solid #C6F6D5", background:"#F0FFF4", color:"#276749", fontWeight:800, fontSize:12, cursor:"pointer", fontFamily:font }}>Settled</button>
+      </div>);
+  };
+  const secretBox = secret && (
+    <div style={{ background:"#FFFBEB", border:"1.5px solid #F6E05E", borderRadius:12, padding:12 }}>
+      <div style={{ fontSize:13, fontWeight:800, color:"#744210" }}>Login for {secret.name}. Write it down now; the password is not shown again.</div>
+      <div style={{ fontSize:15, fontWeight:800, color:"#1e293b", marginTop:6 }}>Login ID: <span style={{ fontFamily:"monospace" }}>{secret.login_id}</span></div>
+      <div style={{ fontSize:15, fontWeight:800, color:"#1e293b" }}>Password: <span style={{ fontFamily:"monospace" }}>{secret.password}</span></div>
+    </div>);
+
+  const open = openId ? teachers.find(t=>t.teacher_id === openId) : null;
+  const [pc, ps] = sec ? sec.split("|") : ["", ""];
+  let body = null;
+
+  if (open) {
+    const mine = flags.filter(f=>f.teacher_id === open.teacher_id);
+    const classSubjects = subjects.filter(s=>s.class === pc);
+    const has = (sid)=>(open.lines || []).some(l=>l.subject_id === sid && l.class === pc && l.section === ps);
+    const isCT = (open.class_teacher_of || []).some(c=>c.class === pc && c.section === ps);
+    body = (
+      <React.Fragment>
+        <div style={{ display:"flex", alignItems:"center", gap:10 }}>
+          <button onClick={()=>{ setOpenId(null); setSecret(null); setSureRemove(false); setErr(""); setNote(""); }} aria-label="Back" style={{ minWidth:48, minHeight:48, borderRadius:12, border:"1.5px solid #e2e8f0", background:"white", fontSize:18, cursor:"pointer" }}>←</button>
+          <div>
+            <div style={{ fontSize:17, fontWeight:900, color:"#1e293b" }}>{open.name}{open.active ? "" : " (switched off)"}</div>
+            <div style={{ fontSize:12, color:"#64748b" }}>{open.has_login ? "Login: " + open.login_id : "No login yet"}</div>
+          </div>
+        </div>
+        {err && <DayNote tone="bad">{err}</DayNote>}
+        {note && <DayNote tone="good">{note}</DayNote>}
+        {secretBox}
+        {mine.length > 0 && <Card><Ttl>To confirm for this teacher</Ttl>{mine.map(flagRow)}</Card>}
+        <Card>
+          <Ttl>Teaches now</Ttl>
+          {(open.lines || []).length === 0 && <div style={{ fontSize:13, color:"#64748b" }}>No subject is set for this teacher.</div>}
+          {staffGroupLines(open.lines).map(g=>(
+            <div key={g.subject} style={{ fontSize:13, color:"#1e293b", padding:"4px 0" }}><b>{g.subject}:</b> {g.classes.join(", ")}</div>))}
+          {(open.class_teacher_of || []).length > 0 && <div style={{ fontSize:13, color:"#276749", padding:"4px 0", fontWeight:700 }}>Class teacher of {open.class_teacher_of.map(c=>c.class + c.section).join(", ")}</div>}
+        </Card>
+        {open.active && (
+          <Card>
+            <Ttl>Change subjects</Ttl>
+            {secPicker("Class to change")}
+            {sec && (
+              <div style={{ marginTop:10, display:"flex", flexDirection:"column", gap:8 }}>
+                <div style={{ fontSize:12, color:"#64748b" }}>Tap a subject to give it or take it away. It is saved at once.</div>
+                <div style={{ display:"flex", flexWrap:"wrap", gap:8 }}>
+                  {classSubjects.map(s=>{
+                    const on = has(s.subject_id);
+                    return (
+                      <button key={s.subject_id} aria-pressed={on} disabled={busy !== ""}
+                        onClick={()=>call("ln-" + s.subject_id, "staff_subject_set", { p_teacher:open.teacher_id, p_class:pc, p_section:ps, p_subject_id:s.subject_id, p_on:!on },
+                          (on ? "Removed " : "Added ") + s.subject_name + " " + pc + ps)}
+                        style={{ minHeight:46, padding:"10px 14px", borderRadius:12, cursor:"pointer", fontFamily:font, fontWeight:800, fontSize:13,
+                          border:"1.5px solid " + (on ? "#276749" : "#e2e8f0"), background:on ? "#276749" : "white", color:on ? "white" : "#475569" }}>{on ? "✓ " : ""}{s.subject_name}</button>);
+                  })}
+                  {classSubjects.length === 0 && <div style={{ fontSize:13, color:"#64748b" }}>Class {pc} has no subjects yet. Add one below.</div>}
+                </div>
+                <button aria-pressed={isCT} disabled={busy !== ""}
+                  onClick={()=>call("ct", "staff_class_teacher_set", { p_class:pc, p_section:ps, p_teacher:isCT ? null : open.teacher_id },
+                    isCT ? pc + ps + " has no class teacher now" : open.name + " is class teacher of " + pc + ps)}
+                  style={{ minHeight:46, padding:"10px 14px", borderRadius:12, cursor:"pointer", fontFamily:font, fontWeight:800, fontSize:13, textAlign:"left",
+                    border:"1.5px solid " + (isCT ? "#2B6CB0" : "#e2e8f0"), background:isCT ? "#EBF8FF" : "white", color:isCT ? "#2B6CB0" : "#475569" }}>
+                  {isCT ? "✓ Class teacher of " + pc + ps + " (tap to remove)" : "Make class teacher of " + pc + ps}</button>
+                <div style={{ display:"flex", gap:8 }}>
+                  <input aria-label="New subject name" value={newSubject} onChange={e=>setNewSubject(e.target.value)} placeholder={"Add a subject to Class " + pc} style={{ ...field, flex:1 }} />
+                  <BigBtn disabled={busy !== "" || newSubject.trim().length < 2}
+                    onClick={async ()=>{ const n = newSubject.trim(); await call("subj", "staff_subject_add", { p_class:pc, p_name:n }, n + " added to Class " + pc); setNewSubject(""); }}>Add</BigBtn>
+                </div>
+              </div>
+            )}
+          </Card>
+        )}
+        <Card>
+          <Ttl>Login</Ttl>
+          {!open.has_login && open.active && <BigBtn disabled={busy !== ""} onClick={()=>service("login", { action:"login", teacher_id:open.teacher_id }, open.name)}>Give a login</BigBtn>}
+          {open.has_login && open.own_login && open.active && <BigBtn bg="white" color="#1a1a2e" style={{ border:"1.5px solid #e2e8f0" }} disabled={busy !== ""}
+            onClick={()=>service("pwd", { action:"password", teacher_id:open.teacher_id }, open.name)}>Give a new password</BigBtn>}
+          {open.has_login && !open.own_login && <div style={{ fontSize:13, color:"#64748b" }}>This record uses a shared test login. Its password and access are not changed from here.</div>}
+          {!open.active && <div style={{ fontSize:13, color:"#64748b" }}>Switched off. Past attendance, marks and recordings are kept.</div>}
+        </Card>
+        <Card>
+          <Ttl>{open.active ? "Remove from the school" : "Bring back"}</Ttl>
+          {open.active && !sureRemove && <BigBtn bg="white" color="#C53030" style={{ border:"1.5px solid #FED7D7" }} disabled={busy !== ""} onClick={()=>setSureRemove(true)}>Remove this teacher</BigBtn>}
+          {open.active && sureRemove && (
+            <div style={{ display:"flex", flexDirection:"column", gap:8 }}>
+              <DayNote tone="warn">{open.name} will not be able to sign in and will leave every class list. Records already made are kept. You can bring the teacher back later.</DayNote>
+              <div style={{ display:"flex", gap:8 }}>
+                <BigBtn bg="#C53030" disabled={busy !== ""} onClick={async ()=>{ const o = await service("rm", { action:"remove", teacher_id:open.teacher_id }, open.name); setSureRemove(false); if (o) say(open.name + " is switched off. Login: " + o.login); }}>Yes, remove</BigBtn>
+                <BigBtn bg="white" color="#475569" style={{ border:"1.5px solid #e2e8f0" }} onClick={()=>setSureRemove(false)}>Keep</BigBtn>
+              </div>
+            </div>)}
+          {!open.active && <BigBtn disabled={busy !== ""} onClick={async ()=>{ const o = await service("back", { action:"restore", teacher_id:open.teacher_id }, open.name); if (o) say(open.name + " is back on the list. Login: " + o.login); }}>Bring this teacher back</BigBtn>}
+        </Card>
+      </React.Fragment>);
+  } else if (view === "classes") {
+    const rows = subjects.filter(s=>s.class === pc).map(s=>({ s, who:teachers.filter(t=>t.active && (t.lines || []).some(l=>l.subject_id === s.subject_id && l.class === pc && l.section === ps)) }));
+    const ct = teachers.filter(t=>t.active && (t.class_teacher_of || []).some(c=>c.class === pc && c.section === ps));
+    body = (
+      <Card>
+        <Ttl>One class at a glance</Ttl>
+        {secPicker("Class to view")}
+        {sec && (
+          <div style={{ marginTop:10 }}>
+            <div style={{ fontSize:13, fontWeight:800, color:ct.length ? "#276749" : "#C53030", paddingBottom:8 }}>Class teacher: {ct.length ? ct.map(t=>t.name).join(", ") : "nobody set"}</div>
+            {rows.length === 0 && <div style={{ fontSize:13, color:"#64748b" }}>No subjects are set for Class {pc} yet. Open a teacher to add one.</div>}
+            {rows.map(r=>(
+              <div key={r.s.subject_id} style={{ display:"flex", gap:10, padding:"8px 0", borderBottom:"1px solid #f1f5f9", fontSize:13 }}>
+                <div style={{ width:150, fontWeight:800, color:"#1e293b" }}>{r.s.subject_name}</div>
+                <div style={{ flex:1, color:r.who.length ? "#1e293b" : "#C53030", fontWeight:r.who.length ? 500 : 800 }}>{r.who.length ? r.who.map(t=>t.name).join(", ") : "No teacher"}</div>
+              </div>))}
+          </div>)}
+      </Card>);
+  } else if (view === "confirm") {
+    body = (
+      <Card>
+        <Ttl>To confirm ({flags.length})</Ttl>
+        <div style={{ fontSize:12, color:"#64748b", paddingBottom:6 }}>These came from the handwritten pages and the typed list. Fix the teacher if needed, then tap Settled.</div>
+        {flags.length === 0 && <div style={{ fontSize:13, color:"#276749", fontWeight:700 }}>Nothing is waiting.</div>}
+        {flags.map(flagRow)}
+      </Card>);
+  } else if (view === "add") {
+    body = (
+      <Card>
+        <Ttl>Add a teacher</Ttl>
+        <div style={{ display:"flex", flexDirection:"column", gap:8 }}>
+          <select aria-label="Title" value={form.honorific} onChange={e=>setForm({ ...form, honorific:e.target.value })} style={field}>
+            {["Ms","Mrs","Mr"].map(h=><option key={h} value={h}>{h}</option>)}
+          </select>
+          <input aria-label="First name" placeholder="First name" value={form.first_name} onChange={e=>setForm({ ...form, first_name:e.target.value })} style={field} />
+          <input aria-label="Last name" placeholder="Last name (if any)" value={form.last_name} onChange={e=>setForm({ ...form, last_name:e.target.value })} style={field} />
+          <input aria-label="Phone" placeholder="Phone (if known)" inputMode="tel" value={form.phone} onChange={e=>setForm({ ...form, phone:e.target.value })} style={field} />
+          <BigBtn disabled={busy !== "" || form.first_name.trim().length < 1}
+            onClick={async ()=>{
+              const name = (form.honorific + " " + form.first_name.trim() + " " + form.last_name.trim()).trim();
+              const o = await service("add", { action:"add", honorific:form.honorific, first_name:form.first_name.trim(), last_name:form.last_name.trim(), phone:form.phone.trim() }, name);
+              if (o) { setForm({ honorific:"Ms", first_name:"", last_name:"", phone:"" }); say(name + " added. Now open the teacher and set the subjects."); }
+            }}>Add teacher and make a login</BigBtn>
+        </div>
+      </Card>);
+  } else {
+    body = teachers.map(t=>{
+      const n = flags.filter(f=>f.teacher_id === t.teacher_id).length;
+      return (
+        <Card key={t.teacher_id} style={{ opacity:t.active ? 1 : 0.6 }}>
+          <div style={{ display:"flex", alignItems:"flex-start", gap:10 }}>
+            <div style={{ flex:1 }}>
+              <div style={{ fontSize:15, fontWeight:900, color:"#1e293b" }}>{t.name}{t.active ? "" : " (switched off)"}</div>
+              <div style={{ fontSize:12, color:t.has_login ? "#64748b" : "#C53030", fontWeight:t.has_login ? 500 : 800 }}>{t.has_login ? "Login: " + t.login_id : "No login yet"}</div>
+              {(t.class_teacher_of || []).length > 0 && <div style={{ fontSize:12, color:"#276749", fontWeight:700 }}>Class teacher of {t.class_teacher_of.map(c=>c.class + c.section).join(", ")}</div>}
+              {staffGroupLines(t.lines).map(g=><div key={g.subject} style={{ fontSize:13, color:"#1e293b", marginTop:2 }}><b>{g.subject}:</b> {g.classes.join(", ")}</div>)}
+              {(t.lines || []).length === 0 && <div style={{ fontSize:13, color:"#C53030", fontWeight:700, marginTop:2 }}>No subject set</div>}
+              {n > 0 && <div style={{ fontSize:12, color:"#B7791F", fontWeight:800, marginTop:4 }}>{n} to confirm</div>}
+            </div>
+            <button aria-label={"Change " + t.name} onClick={()=>{ setOpenId(t.teacher_id); setSec(""); setErr(""); setNote(""); setSecret(null); }}
+              style={{ minHeight:46, padding:"10px 14px", borderRadius:12, border:"1.5px solid #e2e8f0", background:"white", color:"#1a1a2e", fontWeight:800, fontSize:13, cursor:"pointer", fontFamily:font }}>Change</button>
+          </div>
+        </Card>);
+    });
+  }
+  const lineCount = teachers.reduce((n, t)=>n + (t.active ? (t.lines || []).length : 0), 0);
+  return (
+    <div style={{ padding:"16px 16px 90px", display:"flex", flexDirection:"column", gap:12, fontFamily:font }}>
+      {!open && (
+        <React.Fragment>
+          <div>
+            <div style={{ fontSize:19, fontWeight:900, color:"#1e293b" }}>Staff and subjects</div>
+            <div style={{ fontSize:12, color:"#64748b" }}>{data ? teachers.filter(t=>t.active).length + " teachers · " + lineCount + " subject lines · " + flags.length + " to confirm" : "Loading…"}</div>
+          </div>
+          <div style={{ display:"flex", gap:6, flexWrap:"wrap" }}>
+            {tab("teachers", "Teachers")}{tab("classes", "Classes")}{tab("confirm", "To confirm" + (flags.length ? " · " + flags.length : ""))}{tab("add", "+ Add teacher")}
+          </div>
+          {err && <DayNote tone="bad">{err}</DayNote>}
+          {note && <DayNote tone="good">{note}</DayNote>}
+          {secretBox}
+        </React.Fragment>)}
+      {data ? body : (!err && <Card><div style={{ fontSize:12, color:"#64748b" }}>Loading…</div></Card>)}
+    </div>
+  );
+}
+
 // ─── Study / Learn Screen ─────────────────────────────────────────────────────
 
 // ─── Syllabus (database-driven) ───────────────────────────────────────────
@@ -6421,6 +6676,7 @@ function App() {
     Principal: [
       {id:"home",   icon:"🔔", label:"Attention"},
       {id:"tools",  icon:"🏫", label:"School"},
+      {id:"staff",  icon:"👩‍🏫", label:"Staff"},
     ],
   };
 
@@ -6447,6 +6703,7 @@ function App() {
     }
     if (role==="Teacher" || role==="Principal") {
       if (activeTab==="home") return role==="Teacher" ? <TeacherToday onOpenTool={openTool} /> : <PrincipalToday onOpenTool={openTool} />;
+      if (role==="Principal" && activeTab==="staff") return <StaffScreen />;
       return <AdminPanel key={"tools-" + toolJump.n} initialTab={toolJump.tab} navGuardRef={toolsGuardRef}
         students={students} setStudents={setStudents}
         housePoints={housePoints} setHousePoints={setHousePoints}
