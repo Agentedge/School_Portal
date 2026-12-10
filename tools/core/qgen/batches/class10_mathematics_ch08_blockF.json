@@ -1,0 +1,1354 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 8,
+ "chapter_name": "Similar Triangles",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 8.6 Pythagoras theorem (pp. 218-225): Theorem 8.7 and its proof; Think and Discuss (at least one side even, p. 219); Theorem 8.8 (Baudhayana) and its proof (AD x AC = AB², CD x AC = BC²); Theorem 8.9 (the converse); Example 11 (ladder 25 m, window 20 m: 15 m), Example 13 (a point inside a rectangle), Example 14 (10, 24 and 26 m); Do This item 2 (ladder 15 m, windows 9 m and 12 m); Exercise 8.4 items 1, 3, 4, 5, 6, 8 and 9; Optional Exercise item 5 (the two aeroplanes, p. 227). The online copy prints no answers for Exercise 8.4, the Do This items or the Optional Exercise (the answers used are worked out here). The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "F - the perpendicular to the hypotenuse, Pythagoras theorem, its converse and Pythagoras in shapes",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "8.6a",
+   "name": "Theorem 8.7: the perpendicular from the right angle to the hypotenuse makes triangles similar to the whole and to each other; AB² = AD·AC, PM² = QM·MR (Exercise 8.4 items 4 and 5)",
+   "seq": 21,
+   "mistakes": [
+    {
+     "code": "GEO-SIM-PERP-WRONGSEG",
+     "short": "SE",
+     "text": "Pairs a side with the wrong piece of the hypotenuse (AB² = CD x AC instead of AD x AC), or gives the other piece"
+    },
+    {
+     "code": "GEO-SIM-PERP-NOSQ",
+     "short": "CE",
+     "text": "Forgets the square: takes the product of the pieces as the length itself"
+    },
+    {
+     "code": "GEO-SIM-PERP-WHOLE",
+     "short": "STEP",
+     "text": "Uses the two pieces where a piece and the whole hypotenuse are needed (or the other way), or gives the whole hypotenuse"
+    },
+    {
+     "code": "GEO-SIM-PERP-MATCH",
+     "short": "SE",
+     "text": "Names the wrong similar or congruent triangles (matches the vertices wrongly)"
+    },
+    {
+     "code": "GEO-SIM-PERP-MEAN",
+     "short": "CON",
+     "text": "Takes the perpendicular as the average of the two pieces (adds instead of multiplying)"
+    },
+    {
+     "code": "GEO-SIM-PERP-MID",
+     "short": "CON",
+     "text": "Thinks the perpendicular from the right angle meets the hypotenuse at its mid-point or bisects the right angle"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "ΔABC is right-angled at B and BD ⊥ AC, with D on AC. Which statement is true (Theorem 8.7)?",
+     "hint": "Each small triangle shares one acute angle with ΔABC and has a right angle.",
+     "opts": [
+      [
+       "ΔADB ≅ ΔBDC.",
+       "GEO-SIM-PERP-MATCH"
+      ],
+      [
+       "ΔADB ~ ΔABC only when D is the mid-point of AC.",
+       "GEO-SIM-PERP-MID"
+      ],
+      [
+       "ΔADB ~ ΔABC and ΔBDC ~ ΔABC, so ΔADB ~ ΔBDC.",
+       null
+      ],
+      [
+       "ΔADB ~ ΔCBA.",
+       "GEO-SIM-PERP-MATCH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "ΔPQR is right-angled at P and PM ⊥ QR, with M on QR. QM = 4 cm and MR = 9 cm. Find PM (Exercise 8.4 item 4).",
+     "hint": "PM² = QM x MR.",
+     "check": "isclose(sqrt(4*9), 6) and (4 + 9)/2 == 6.5 and 4*9 == 36 and 4 + 9 == 13",
+     "opts": [
+      [
+       "6 cm",
+       null
+      ],
+      [
+       "6.5 cm",
+       "GEO-SIM-PERP-MEAN"
+      ],
+      [
+       "36 cm",
+       "GEO-SIM-PERP-NOSQ"
+      ],
+      [
+       "13 cm",
+       "GEO-SIM-PERP-WHOLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "ΔABC is right-angled at B and BD ⊥ AC, with D on AC. AD = 2 cm and AC = 8 cm. Find AB.",
+     "hint": "AB² = AD x AC.",
+     "check": "isclose(sqrt(2*8), 4) and abs(sqrt(6*8) - 6.93) < 0.01 and 2*8 == 16 and (2 + 8)/2 == 5",
+     "opts": [
+      [
+       "about 6.93 cm",
+       "GEO-SIM-PERP-WRONGSEG"
+      ],
+      [
+       "16 cm",
+       "GEO-SIM-PERP-NOSQ"
+      ],
+      [
+       "4 cm",
+       null
+      ],
+      [
+       "5 cm",
+       "GEO-SIM-PERP-MEAN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "ΔPQR is right-angled at P, and M is the point on QR with PM ⊥ QR. Which is true (Exercise 8.4 item 4)?",
+     "hint": "ΔQMP ~ ΔPMR.",
+     "opts": [
+      [
+       "PM = QM x MR",
+       "GEO-SIM-PERP-NOSQ"
+      ],
+      [
+       "PM² = QM + MR",
+       "GEO-SIM-PERP-MEAN"
+      ],
+      [
+       "PM² = QM x MR",
+       null
+      ],
+      [
+       "PM² = QR x QM",
+       "GEO-SIM-PERP-WHOLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "ΔABD is right-angled at A and AC ⊥ BD, with C on BD. BD = 10 cm and CD = 3.6 cm. Find AD (Exercise 8.4 item 5).",
+     "hint": "AD² = BD x CD.",
+     "check": "isclose(sqrt(10*3.6), 6) and isclose(sqrt(10*(10 - 3.6)), 8) and isclose(10*3.6, 36) and isclose((10 + 3.6)/2, 6.8)",
+     "opts": [
+      [
+       "8 cm",
+       "GEO-SIM-PERP-WRONGSEG"
+      ],
+      [
+       "36 cm",
+       "GEO-SIM-PERP-NOSQ"
+      ],
+      [
+       "6.8 cm",
+       "GEO-SIM-PERP-MEAN"
+      ],
+      [
+       "6 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "ΔABC is right-angled at B and BD ⊥ AC, with D on AC. AD = 3 cm and DC = 12 cm. Find BD.",
+     "hint": "BD² = AD x DC, because ΔADB ~ ΔBDC.",
+     "check": "isclose(sqrt(3*12), 6) and (3 + 12)/2 == 7.5 and 3*12 == 36 and abs(sqrt(3*15) - 6.71) < 0.01",
+     "opts": [
+      [
+       "7.5 cm",
+       "GEO-SIM-PERP-MEAN"
+      ],
+      [
+       "6 cm",
+       null
+      ],
+      [
+       "36 cm",
+       "GEO-SIM-PERP-NOSQ"
+      ],
+      [
+       "about 6.71 cm",
+       "GEO-SIM-PERP-WHOLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "ΔABC is right-angled at B and BD ⊥ AC, with D on AC. Why is ΔADB ~ ΔABC?",
+     "hint": "Look for two pairs of equal angles.",
+     "opts": [
+      [
+       "∠A is common and ∠ADB = ∠ABC = 90°, so they are similar by AA.",
+       null
+      ],
+      [
+       "Because BD bisects ∠ABC.",
+       "GEO-SIM-PERP-MID"
+      ],
+      [
+       "Because A matches C, so ΔADB ~ ΔCBA.",
+       "GEO-SIM-PERP-MATCH"
+      ],
+      [
+       "Because D is the mid-point of AC.",
+       "GEO-SIM-PERP-MID"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "ΔABC is right-angled at B and BD ⊥ AC, with D on AC. AB = 6 cm and AC = 10 cm. Find AD.",
+     "hint": "AB² = AD x AC, so AD = 36/10.",
+     "check": "isclose(6**2/10, 3.6) and isclose(10 - 3.6, 6.4) and 10/2 == 5 and isclose(6/10, 0.6)",
+     "opts": [
+      [
+       "6.4 cm",
+       "GEO-SIM-PERP-WRONGSEG"
+      ],
+      [
+       "5 cm",
+       "GEO-SIM-PERP-MID"
+      ],
+      [
+       "3.6 cm",
+       null
+      ],
+      [
+       "0.6 cm",
+       "GEO-SIM-PERP-NOSQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "ΔPQR is right-angled at P and PM ⊥ QR, with M on QR. PM = 6 cm and QM = 3 cm. Find MR.",
+     "hint": "PM² = QM x MR, so MR = 36/3.",
+     "check": "6**2/3 == 12 and 6/3 == 2 and 2*6 - 3 == 9 and 3 + 12 == 15",
+     "opts": [
+      [
+       "2 cm",
+       "GEO-SIM-PERP-NOSQ"
+      ],
+      [
+       "9 cm",
+       "GEO-SIM-PERP-MEAN"
+      ],
+      [
+       "15 cm",
+       "GEO-SIM-PERP-WHOLE"
+      ],
+      [
+       "12 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "ΔABC is right-angled at B and BD ⊥ AC, with D on AC. AD = 4 cm and DC = 5 cm. Find AB and BC.",
+     "hint": "AC = AD + DC = 9 cm. Then AB² = AD x AC and BC² = DC x AC.",
+     "check": "isclose(sqrt(4*9), 6) and isclose(sqrt(5*9), 3*sqrt(5)) and isclose(sqrt(4*5), 2*sqrt(5)) and isclose(6**2 + 45, 81)",
+     "opts": [
+      [
+       "AB = 3√5 cm, BC = 6 cm",
+       "GEO-SIM-PERP-WRONGSEG"
+      ],
+      [
+       "AB = 6 cm, BC = 3√5 cm",
+       null
+      ],
+      [
+       "AB = 2√5 cm, BC = 2√5 cm",
+       "GEO-SIM-PERP-WHOLE"
+      ],
+      [
+       "AB = 36 cm, BC = 45 cm",
+       "GEO-SIM-PERP-NOSQ"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "ΔABC is right-angled at B and BD ⊥ AC, with D on AC. Kiran says: 'Since BD² = AD x DC, BD is the average of AD and DC.' Which judgement is correct?",
+     "hint": "Try AD = 2 cm and DC = 8 cm.",
+     "check": "isclose(sqrt(2*8), 4) and (2 + 8)/2 == 5 and 2*8 == 16",
+     "opts": [
+      [
+       "Kiran is right.",
+       "GEO-SIM-PERP-MEAN"
+      ],
+      [
+       "Kiran is wrong: BD is AD x DC itself; with AD = 2 cm and DC = 8 cm, BD = 16 cm.",
+       "GEO-SIM-PERP-NOSQ"
+      ],
+      [
+       "Kiran is wrong: BD is the square root of AD x DC; with AD = 2 cm and DC = 8 cm, BD = 4 cm, not 5 cm.",
+       null
+      ],
+      [
+       "Kiran is wrong: the rule is BD² = AD x AC.",
+       "GEO-SIM-PERP-WHOLE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "ΔABD is right-angled at A and AC ⊥ BD, with C on BD. AB = 15 cm and AD = 20 cm. Find AC.",
+     "hint": "BD = 25 cm. BC = AB²/BD and CD = AD²/BD; then AC² = BC x CD.",
+     "check": "isclose(sqrt(15**2 + 20**2), 25) and isclose(15**2/25, 9) and isclose(20**2/25, 16) and isclose(sqrt(9*16), 12) and (15 + 20)/2 == 17.5",
+     "opts": [
+      [
+       "9 cm",
+       "GEO-SIM-PERP-WRONGSEG"
+      ],
+      [
+       "25 cm",
+       "GEO-SIM-PERP-WHOLE"
+      ],
+      [
+       "12 cm",
+       null
+      ],
+      [
+       "17.5 cm",
+       "GEO-SIM-PERP-MEAN"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.6b",
+   "name": "Pythagoras theorem (Theorem 8.8, Baudhayana): finding a side; the ladder, the street, the wire, two poles, two aeroplanes (Example 11, Do This item 2, Exercise 8.4 items 8 and 9, Optional Exercise item 5)",
+   "seq": 22,
+   "mistakes": [
+    {
+     "code": "GEO-SIM-PYTH-ADDLEG",
+     "short": "CON",
+     "text": "Adds the squares when a leg is asked (or subtracts when the hypotenuse is asked)"
+    },
+    {
+     "code": "GEO-SIM-PYTH-NOROOT",
+     "short": "STEP",
+     "text": "Gives the square and forgets the square root"
+    },
+    {
+     "code": "GEO-SIM-PYTH-SUMSIDES",
+     "short": "CON",
+     "text": "Adds or subtracts the sides themselves instead of their squares"
+    },
+    {
+     "code": "GEO-SIM-PYTH-HYP",
+     "short": "SE",
+     "text": "Takes the wrong side as the hypotenuse (it must be the side opposite the right angle, the longest)"
+    },
+    {
+     "code": "GEO-SIM-PYTH-PART",
+     "short": "STEP",
+     "text": "Leaves out or stops at one step: one part of the street, the full height of a pole instead of the difference, the speeds without the time, the value of x instead of the side asked"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Theorem 8.8 (Baudhayana, Pythagoras) says: in a right-angled triangle,",
+     "hint": "Which side is special in a right-angled triangle?",
+     "opts": [
+      [
+       "the hypotenuse is equal to the sum of the other two sides",
+       "GEO-SIM-PYTH-SUMSIDES"
+      ],
+      [
+       "the square of any side is equal to the sum of the squares of the other two sides",
+       "GEO-SIM-PYTH-HYP"
+      ],
+      [
+       "the square of the hypotenuse is equal to the difference of the squares of the other two sides",
+       "GEO-SIM-PYTH-ADDLEG"
+      ],
+      [
+       "the square of the hypotenuse is equal to the sum of the squares of the other two sides",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A ladder 25 m long reaches a window 20 m above the ground. Find the distance of the foot of the ladder from the building (Example 11).",
+     "hint": "25² = 20² + d².",
+     "check": "isclose(sqrt(25**2 - 20**2), 15) and abs(sqrt(25**2 + 20**2) - 32.02) < 0.01 and 25**2 - 20**2 == 225 and 25 - 20 == 5",
+     "opts": [
+      [
+       "15 m",
+       null
+      ],
+      [
+       "about 32.02 m",
+       "GEO-SIM-PYTH-ADDLEG"
+      ],
+      [
+       "225 m",
+       "GEO-SIM-PYTH-NOROOT"
+      ],
+      [
+       "5 m",
+       "GEO-SIM-PYTH-SUMSIDES"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The two shorter sides of a right-angled triangle are 9 cm and 12 cm. Find the hypotenuse.",
+     "hint": "h² = 9² + 12².",
+     "check": "isclose(sqrt(9**2 + 12**2), 15) and 9 + 12 == 21 and 9**2 + 12**2 == 225 and abs(sqrt(12**2 - 9**2) - 7.94) < 0.01",
+     "opts": [
+      [
+       "21 cm",
+       "GEO-SIM-PYTH-SUMSIDES"
+      ],
+      [
+       "15 cm",
+       null
+      ],
+      [
+       "225 cm",
+       "GEO-SIM-PYTH-NOROOT"
+      ],
+      [
+       "about 7.94 cm",
+       "GEO-SIM-PYTH-ADDLEG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A wire 24 m long is tied to the top of a vertical pole 18 m high and to a stake in the ground. How far from the base of the pole is the stake, when the wire is taut (Exercise 8.4 item 8)?",
+     "hint": "The wire is the hypotenuse: d² = 24² - 18².",
+     "check": "isclose(sqrt(24**2 - 18**2), 6*sqrt(7)) and abs(6*sqrt(7) - 15.87) < 0.01 and isclose(sqrt(24**2 + 18**2), 30) and 24**2 - 18**2 == 252",
+     "opts": [
+      [
+       "30 m",
+       "GEO-SIM-PYTH-ADDLEG"
+      ],
+      [
+       "252 m",
+       "GEO-SIM-PYTH-NOROOT"
+      ],
+      [
+       "6√7 m (about 15.87 m)",
+       null
+      ],
+      [
+       "6 m",
+       "GEO-SIM-PYTH-SUMSIDES"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Two poles 6 m and 11 m high stand on level ground, and their feet are 12 m apart. Find the distance between their tops (Exercise 8.4 item 9).",
+     "hint": "The tops differ in height by 11 - 6 = 5 m; d² = 12² + 5².",
+     "check": "isclose(sqrt(12**2 + 5**2), 13) and abs(sqrt(12**2 + 11**2) - 16.28) < 0.01 and 12**2 + 5**2 == 169 and 12 + 5 == 17",
+     "opts": [
+      [
+       "about 16.28 m",
+       "GEO-SIM-PYTH-PART"
+      ],
+      [
+       "13 m",
+       null
+      ],
+      [
+       "169 m",
+       "GEO-SIM-PYTH-NOROOT"
+      ],
+      [
+       "17 m",
+       "GEO-SIM-PYTH-SUMSIDES"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A ladder 15 m long reaches a window 9 m high on one side of a street. Keeping its foot at the same point, it is turned to the other side and reaches a window 12 m high. Find the width of the street (Do This item 2).",
+     "hint": "Find the distance of the foot from each wall, then add.",
+     "check": "isclose(sqrt(15**2 - 9**2), 12) and isclose(sqrt(15**2 - 12**2), 9) and 12 + 9 == 21 and abs(sqrt(15**2 + 9**2) + sqrt(15**2 + 12**2) - 36.7) < 0.05",
+     "opts": [
+      [
+       "12 m",
+       "GEO-SIM-PYTH-PART"
+      ],
+      [
+       "21 m",
+       null
+      ],
+      [
+       "about 36.7 m",
+       "GEO-SIM-PYTH-ADDLEG"
+      ],
+      [
+       "3 m",
+       "GEO-SIM-PYTH-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "An aeroplane leaves an airport and flies due north at 1000 km per hour. At the same time another leaves and flies due west at 1200 km per hour. How far apart are they after 1½ hours (Optional Exercise item 5)?",
+     "hint": "First the distances: 1500 km and 1800 km. Then d² = 1500² + 1800².",
+     "check": "1000*1.5 == 1500 and 1200*1.5 == 1800 and isclose(sqrt(1500**2 + 1800**2), 300*sqrt(61)) and abs(300*sqrt(61) - 2343) < 1 and abs(sqrt(1000**2 + 1200**2) - 1562) < 1 and 1500**2 + 1800**2 == 5490000",
+     "opts": [
+      [
+       "about 1562 km",
+       "GEO-SIM-PYTH-PART"
+      ],
+      [
+       "3300 km",
+       "GEO-SIM-PYTH-SUMSIDES"
+      ],
+      [
+       "300√61 km (about 2343 km)",
+       null
+      ],
+      [
+       "5490000 km",
+       "GEO-SIM-PYTH-NOROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The hypotenuse of a right-angled triangle is 6 m more than twice the shortest side. The third side is 2 m less than the hypotenuse. Find the hypotenuse (Example 14).",
+     "hint": "Shortest side x, hypotenuse 2x + 6, third side 2x + 4: (2x + 6)² = x² + (2x + 4)².",
+     "check": "(2*10 + 6)**2 == 10**2 + (2*10 + 4)**2 and 10**2 - 8*10 - 20 == 0 and 8**2 - 4*20 < 0",
+     "opts": [
+      [
+       "10 m",
+       "GEO-SIM-PYTH-PART"
+      ],
+      [
+       "24 m",
+       "GEO-SIM-PYTH-HYP"
+      ],
+      [
+       "26 m",
+       null
+      ],
+      [
+       "There is no such triangle.",
+       "GEO-SIM-PYTH-ADDLEG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A rectangle is 8 cm long and 15 cm wide. Find the length of its diagonal.",
+     "hint": "The diagonal cuts the rectangle into two right-angled triangles.",
+     "check": "isclose(sqrt(8**2 + 15**2), 17) and 8 + 15 == 23 and 8**2 + 15**2 == 289 and abs(sqrt(15**2 - 8**2) - 12.69) < 0.01",
+     "opts": [
+      [
+       "17 cm",
+       null
+      ],
+      [
+       "23 cm",
+       "GEO-SIM-PYTH-SUMSIDES"
+      ],
+      [
+       "289 cm",
+       "GEO-SIM-PYTH-NOROOT"
+      ],
+      [
+       "about 12.69 cm",
+       "GEO-SIM-PYTH-ADDLEG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A ladder 25 m long leans against a wall with its top 24 m above the ground. The top slides 9 m down the wall. How far does the foot of the ladder move away from the wall?",
+     "hint": "Find the distance of the foot before (25² - 24²) and after (25² - 15²), then subtract.",
+     "check": "isclose(sqrt(25**2 - 24**2), 7) and isclose(sqrt(25**2 - 15**2), 20) and 20 - 7 == 13 and abs(sqrt(25**2 + 15**2) - 7 - 22.15) < 0.01",
+     "opts": [
+      [
+       "9 m",
+       "GEO-SIM-PYTH-SUMSIDES"
+      ],
+      [
+       "20 m",
+       "GEO-SIM-PYTH-PART"
+      ],
+      [
+       "13 m",
+       null
+      ],
+      [
+       "about 22.15 m",
+       "GEO-SIM-PYTH-ADDLEG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "The two shorter sides of a right-angled triangle are 5 cm and 12 cm. Ravi says: 'The hypotenuse is 5 + 12 = 17 cm.' Which judgement is correct?",
+     "hint": "Check 5² + 12².",
+     "check": "isclose(sqrt(5**2 + 12**2), 13) and 5**2 + 12**2 == 169 and 12**2 - 5**2 == 119 and 5 + 12 == 17",
+     "opts": [
+      [
+       "Ravi is right.",
+       "GEO-SIM-PYTH-SUMSIDES"
+      ],
+      [
+       "Ravi is wrong: the hypotenuse is 169 cm.",
+       "GEO-SIM-PYTH-NOROOT"
+      ],
+      [
+       "Ravi is wrong: the hypotenuse is √119 cm.",
+       "GEO-SIM-PYTH-ADDLEG"
+      ],
+      [
+       "Ravi is wrong: the squares add, so the hypotenuse is 13 cm.",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Two poles 10 m and 3 m high stand on level ground. The distance between their tops is 25 m. How far apart are their feet?",
+     "hint": "The tops differ in height by 7 m: 25² = d² + 7².",
+     "check": "isclose(sqrt(25**2 - 7**2), 24) and abs(sqrt(25**2 - 10**2) - 22.91) < 0.01 and abs(sqrt(25**2 + 7**2) - 25.96) < 0.01 and 25 - 7 == 18",
+     "opts": [
+      [
+       "about 22.91 m",
+       "GEO-SIM-PYTH-PART"
+      ],
+      [
+       "24 m",
+       null
+      ],
+      [
+       "about 25.96 m",
+       "GEO-SIM-PYTH-ADDLEG"
+      ],
+      [
+       "18 m",
+       "GEO-SIM-PYTH-SUMSIDES"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.6c",
+   "name": "The converse (Theorem 8.9): is the triangle right-angled, and where is the right angle; Pythagorean triples; Think and Discuss on an even side",
+   "seq": 23,
+   "mistakes": [
+    {
+     "code": "GEO-SIM-CONV-NOTLONG",
+     "short": "SE",
+     "text": "Tests the rule with a side other than the longest as the hypotenuse"
+    },
+    {
+     "code": "GEO-SIM-CONV-WHICHANG",
+     "short": "SE",
+     "text": "Names the wrong angle as the right angle (it is the angle opposite the longest side)"
+    },
+    {
+     "code": "GEO-SIM-CONV-SUMSIDES",
+     "short": "CON",
+     "text": "Checks whether one side equals the sum of the other two, instead of the squares"
+    },
+    {
+     "code": "GEO-SIM-CONV-CLOSE",
+     "short": "CON",
+     "text": "Judges by look or 'nearly equal' instead of checking the squares exactly, or thinks the lengths alone are not enough"
+    },
+    {
+     "code": "GEO-SIM-CONV-ADDK",
+     "short": "CON",
+     "text": "Thinks adding the same number to each side of a right triangle keeps it right-angled (only multiplying does)"
+    },
+    {
+     "code": "GEO-SIM-CONV-ODD",
+     "short": "CON",
+     "text": "Thinks all three whole-number sides of a right triangle can be odd, or that a particular side must be even"
+    },
+    {
+     "code": "GEO-SIM-CONV-SQUARE",
+     "short": "STEP",
+     "text": "Gives the square (x²) instead of the length"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Theorem 8.9 (the converse) says: in a triangle, if the square of one side is equal to the sum of the squares of the other two sides, then",
+     "hint": "Which angle is opposite the long side?",
+     "opts": [
+      [
+       "the angle opposite the first side is a right angle",
+       null
+      ],
+      [
+       "the angle opposite the shortest side is a right angle",
+       "GEO-SIM-CONV-WHICHANG"
+      ],
+      [
+       "one side is equal to the sum of the other two",
+       "GEO-SIM-CONV-SUMSIDES"
+      ],
+      [
+       "the angle between the first side and either other side is a right angle",
+       "GEO-SIM-CONV-WHICHANG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Is a triangle with sides 7 cm, 24 cm and 25 cm right-angled?",
+     "hint": "Square the two shorter sides and add.",
+     "check": "7**2 + 24**2 == 25**2 and 7 + 24 != 25 and 7**2 + 25**2 != 24**2",
+     "opts": [
+      [
+       "No, because 7 + 24 is not 25.",
+       "GEO-SIM-CONV-SUMSIDES"
+      ],
+      [
+       "Yes, because 7² + 24² = 25².",
+       null
+      ],
+      [
+       "No, because 7² + 25² is not 24².",
+       "GEO-SIM-CONV-NOTLONG"
+      ],
+      [
+       "Yes, because 7 + 24 is more than 25.",
+       "GEO-SIM-CONV-SUMSIDES"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In ΔABC, AB = 6 cm, BC = 8 cm and CA = 10 cm. Which angle is a right angle?",
+     "hint": "The right angle is opposite the longest side.",
+     "check": "6**2 + 8**2 == 10**2",
+     "opts": [
+      [
+       "∠A",
+       "GEO-SIM-CONV-WHICHANG"
+      ],
+      [
+       "∠C",
+       "GEO-SIM-CONV-WHICHANG"
+      ],
+      [
+       "∠B",
+       null
+      ],
+      [
+       "None, because 6 + 8 is not 10.",
+       "GEO-SIM-CONV-SUMSIDES"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these is a Pythagorean triple (the sides of a right-angled triangle)?",
+     "hint": "Check a² + b² = c² exactly for each.",
+     "check": "8**2 + 15**2 == 17**2 and 4**2 + 5**2 != 6**2 and 5**2 + 12**2 != 14**2 and 3**2 + 5**2 != 8**2",
+     "opts": [
+      [
+       "4, 5, 6 (3, 4, 5 with 1 added to each)",
+       "GEO-SIM-CONV-ADDK"
+      ],
+      [
+       "5, 12, 14",
+       "GEO-SIM-CONV-CLOSE"
+      ],
+      [
+       "3, 5, 8",
+       "GEO-SIM-CONV-SUMSIDES"
+      ],
+      [
+       "8, 15, 17",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The sides of a right-angled triangle are whole numbers. Which is true (Think and Discuss, p. 219)?",
+     "hint": "Try 3, 4, 5 and 5, 12, 13. Could all three be odd?",
+     "opts": [
+      [
+       "All three sides can be odd.",
+       "GEO-SIM-CONV-ODD"
+      ],
+      [
+       "At least one side is even.",
+       null
+      ],
+      [
+       "All three sides must be even.",
+       "GEO-SIM-CONV-ODD"
+      ],
+      [
+       "The hypotenuse is always even.",
+       "GEO-SIM-CONV-ODD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Is a triangle with sides 2.5 cm, 6 cm and 6.5 cm right-angled?",
+     "hint": "2.5² = 6.25, 6² = 36, 6.5² = 42.25.",
+     "check": "isclose(2.5**2 + 6**2, 6.5**2) and 2.5 + 6 != 6.5",
+     "opts": [
+      [
+       "No, because 2.5 + 6 is not 6.5.",
+       "GEO-SIM-CONV-SUMSIDES"
+      ],
+      [
+       "No, because 2.5² + 6.5² is not 6².",
+       "GEO-SIM-CONV-NOTLONG"
+      ],
+      [
+       "Yes, because 2.5² + 6² = 6.5².",
+       null
+      ],
+      [
+       "We cannot tell, because the sides are not whole numbers.",
+       "GEO-SIM-CONV-CLOSE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A triangle has sides 5 cm, 12 cm and x cm, and x is the longest side. For which x is the angle opposite x a right angle?",
+     "hint": "x² = 5² + 12².",
+     "check": "5**2 + 12**2 == 13**2 and 12**2 - 5**2 == 119 and 5 + 12 == 17 and 13**2 == 169",
+     "opts": [
+      [
+       "√119 cm",
+       "GEO-SIM-CONV-NOTLONG"
+      ],
+      [
+       "17 cm",
+       "GEO-SIM-CONV-SUMSIDES"
+      ],
+      [
+       "169 cm",
+       "GEO-SIM-CONV-SQUARE"
+      ],
+      [
+       "13 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A triangle with sides 3, 4 and 5 is right-angled. Which of these triangles is also right-angled?",
+     "hint": "Multiplying every side by the same number keeps the shape; adding does not.",
+     "check": "6**2 + 8**2 == 10**2 and 4**2 + 5**2 != 6**2 and 9 + 16 == 25 and 9**2 + 16**2 != 25**2 and 3**2 + 4**2 != 6**2",
+     "opts": [
+      [
+       "4, 5, 6",
+       "GEO-SIM-CONV-ADDK"
+      ],
+      [
+       "6, 8, 10",
+       null
+      ],
+      [
+       "9, 16, 25",
+       "GEO-SIM-CONV-SUMSIDES"
+      ],
+      [
+       "3, 4, 6",
+       "GEO-SIM-CONV-CLOSE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In ΔABC, AC = BC and AB² = 2 AC². Is ΔABC right-angled?",
+     "hint": "AC² + BC² = 2 AC².",
+     "check": "3**2 + 3**2 == 2*3**2 and isclose(sqrt(2*3**2)**2, 3**2 + 3**2)",
+     "opts": [
+      [
+       "Yes, at C.",
+       null
+      ],
+      [
+       "Yes, at A.",
+       "GEO-SIM-CONV-WHICHANG"
+      ],
+      [
+       "No, because AB is not AC + BC.",
+       "GEO-SIM-CONV-SUMSIDES"
+      ],
+      [
+       "We cannot tell without the lengths.",
+       "GEO-SIM-CONV-CLOSE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A right-angled triangle has sides 3x cm, 4x cm and 15 cm, and 15 cm is the longest side. Find x.",
+     "hint": "(3x)² + (4x)² = 15², so 25x² = 225.",
+     "check": "(3*3)**2 + (4*3)**2 == 15**2 and 3*(15/7) + 4*(15/7) == 15 and abs(sqrt(225/7) - 5.67) < 0.01 and 225/25 == 9",
+     "opts": [
+      [
+       "15/7",
+       "GEO-SIM-CONV-SUMSIDES"
+      ],
+      [
+       "about 5.67",
+       "GEO-SIM-CONV-NOTLONG"
+      ],
+      [
+       "9",
+       "GEO-SIM-CONV-SQUARE"
+      ],
+      [
+       "3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A triangle has sides 13 cm, 12 cm and 5 cm. Meena says: '12² + 13² is not 5², so the triangle is not right-angled.' Which judgement is correct?",
+     "hint": "Which side must be tested as the hypotenuse?",
+     "check": "5**2 + 12**2 == 13**2 and 12**2 + 13**2 != 5**2",
+     "opts": [
+      [
+       "Meena is right.",
+       "GEO-SIM-CONV-NOTLONG"
+      ],
+      [
+       "Meena is wrong: 5 + 12 is more than 13, so it is right-angled.",
+       "GEO-SIM-CONV-SUMSIDES"
+      ],
+      [
+       "Meena is wrong: she must test the longest side; 5² + 12² = 13², so it is right-angled.",
+       null
+      ],
+      [
+       "Meena is wrong: it is right-angled at the angle opposite the 12 cm side.",
+       "GEO-SIM-CONV-WHICHANG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In ΔABC, AB = 8 cm, BC = 15 cm and AC = 17 cm. Which angle is a right angle, and what is the area of the triangle?",
+     "hint": "Check 8² + 15² against 17². The two sides at the right angle are the base and the height.",
+     "check": "8**2 + 15**2 == 17**2 and 0.5*8*15 == 60 and 0.5*17*15 == 127.5",
+     "opts": [
+      [
+       "∠A; area 60 cm²",
+       "GEO-SIM-CONV-WHICHANG"
+      ],
+      [
+       "∠B; area 60 cm²",
+       null
+      ],
+      [
+       "∠C; area 127.5 cm²",
+       "GEO-SIM-CONV-WHICHANG"
+      ],
+      [
+       "No angle is right, because 8 + 15 is not 17.",
+       "GEO-SIM-CONV-SUMSIDES"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.6d",
+   "name": "Pythagoras in shapes: rhombus and its diagonals, altitude of an equilateral triangle (3a² = 4h²), isosceles right triangle (AB² = 2AC²), a point inside a rectangle (Example 13; Exercise 8.4 items 1, 3 and 6)",
+   "seq": 24,
+   "mistakes": [
+    {
+     "code": "GEO-SIM-SHAPE-HALF",
+     "short": "STEP",
+     "text": "Forgets to halve (uses the whole diagonals of a rhombus, or the whole side for the base of the altitude), or gives half when the whole is asked"
+    },
+    {
+     "code": "GEO-SIM-SHAPE-SUMSIDES",
+     "short": "CON",
+     "text": "Adds or subtracts lengths before squaring, or adds lengths instead of squares"
+    },
+    {
+     "code": "GEO-SIM-SHAPE-NOROOT",
+     "short": "STEP",
+     "text": "Gives a square where a length is asked (forgets the square root)"
+    },
+    {
+     "code": "GEO-SIM-SHAPE-FACTOR",
+     "short": "CE",
+     "text": "Uses the wrong factor in a rule: 3 and 4 swapped in 3a² = 4h², AB = 2AC instead of AB² = 2AC², the four sides of a rhombus or the 1/2 of an area forgotten"
+    },
+    {
+     "code": "GEO-SIM-SHAPE-PAIR",
+     "short": "SE",
+     "text": "Pairs the wrong points: adjacent corners of the rectangle instead of opposite ones"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The diagonals of a rhombus are 16 cm and 12 cm. Find its side.",
+     "hint": "The diagonals bisect each other at right angles: side² = 8² + 6².",
+     "check": "isclose(sqrt(8**2 + 6**2), 10) and isclose(sqrt(16**2 + 12**2), 20) and 8 + 6 == 14 and 8**2 + 6**2 == 100",
+     "opts": [
+      [
+       "20 cm",
+       "GEO-SIM-SHAPE-HALF"
+      ],
+      [
+       "10 cm",
+       null
+      ],
+      [
+       "14 cm",
+       "GEO-SIM-SHAPE-SUMSIDES"
+      ],
+      [
+       "100 cm",
+       "GEO-SIM-SHAPE-NOROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "An equilateral triangle has side 6 cm. Find its altitude.",
+     "hint": "The altitude meets the base at its mid-point: h² = 6² - 3².",
+     "check": "isclose(sqrt(6**2 - 3**2), 3*sqrt(3)) and 6**2 - 3**2 == 27 and isclose(sqrt(4*6**2/3), 4*sqrt(3))",
+     "opts": [
+      [
+       "27 cm",
+       "GEO-SIM-SHAPE-NOROOT"
+      ],
+      [
+       "3 cm",
+       "GEO-SIM-SHAPE-HALF"
+      ],
+      [
+       "4√3 cm",
+       "GEO-SIM-SHAPE-FACTOR"
+      ],
+      [
+       "3√3 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "For an equilateral triangle with side a and altitude h, which is true (Exercise 8.4 item 3)?",
+     "hint": "h² = a² - (a/2)².",
+     "opts": [
+      [
+       "3a² = 4h²",
+       null
+      ],
+      [
+       "4a² = 3h²",
+       "GEO-SIM-SHAPE-FACTOR"
+      ],
+      [
+       "3a = 4h",
+       "GEO-SIM-SHAPE-FACTOR"
+      ],
+      [
+       "a² = h² + a²",
+       "GEO-SIM-SHAPE-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "ΔABC is isosceles and right-angled at C, with AC = BC = 5 cm. Find AB (Exercise 8.4 item 6).",
+     "hint": "AB² = AC² + BC² = 2 AC².",
+     "check": "isclose(sqrt(2*5**2), 5*sqrt(2)) and 5 + 5 == 10 and 2*5**2 == 50",
+     "opts": [
+      [
+       "10 cm",
+       "GEO-SIM-SHAPE-SUMSIDES"
+      ],
+      [
+       "50 cm",
+       "GEO-SIM-SHAPE-NOROOT"
+      ],
+      [
+       "5√2 cm",
+       null
+      ],
+      [
+       "5√2/2 cm",
+       "GEO-SIM-SHAPE-FACTOR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "O is any point inside rectangle ABCD. Which is true (Example 13)?",
+     "hint": "Pair the corners that are opposite each other.",
+     "opts": [
+      [
+       "OA² + OB² = OC² + OD²",
+       "GEO-SIM-SHAPE-PAIR"
+      ],
+      [
+       "OA² + OC² = OB² + OD²",
+       null
+      ],
+      [
+       "OA + OC = OB + OD",
+       "GEO-SIM-SHAPE-SUMSIDES"
+      ],
+      [
+       "OA² = OC²",
+       "GEO-SIM-SHAPE-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A rhombus has side 13 cm and one diagonal 24 cm. Find the other diagonal.",
+     "hint": "Half of the other diagonal is √(13² - 12²).",
+     "check": "isclose(2*sqrt(13**2 - 12**2), 10) and 13**2 - 12**2 == 25 and 2*(13 - 12) == 2",
+     "opts": [
+      [
+       "5 cm",
+       "GEO-SIM-SHAPE-HALF"
+      ],
+      [
+       "25 cm",
+       "GEO-SIM-SHAPE-NOROOT"
+      ],
+      [
+       "10 cm",
+       null
+      ],
+      [
+       "2 cm",
+       "GEO-SIM-SHAPE-SUMSIDES"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Each side of a rhombus is 5 cm. Find the sum of the squares of its diagonals (Exercise 8.4 item 1).",
+     "hint": "The sum of the squares of the four sides equals the sum of the squares of the diagonals.",
+     "check": "4*5**2 == 100 and 6**2 + 8**2 == 100 and 4*5 == 20 and (4*5)**2 == 400",
+     "opts": [
+      [
+       "100 cm²",
+       null
+      ],
+      [
+       "20 cm",
+       "GEO-SIM-SHAPE-SUMSIDES"
+      ],
+      [
+       "25 cm²",
+       "GEO-SIM-SHAPE-FACTOR"
+      ],
+      [
+       "400 cm²",
+       "GEO-SIM-SHAPE-SUMSIDES"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "O is a point inside rectangle ABCD. OA = 3 cm, OB = 4 cm and OC = 5 cm. Find OD.",
+     "hint": "OB² + OD² = OA² + OC².",
+     "check": "isclose(sqrt(3**2 + 5**2 - 4**2), 3*sqrt(2)) and isclose(sqrt(4**2 + 5**2 - 3**2), 4*sqrt(2)) and 3 + 5 - 4 == 4 and 3**2 + 5**2 - 4**2 == 18",
+     "opts": [
+      [
+       "4√2 cm",
+       "GEO-SIM-SHAPE-PAIR"
+      ],
+      [
+       "4 cm",
+       "GEO-SIM-SHAPE-SUMSIDES"
+      ],
+      [
+       "18 cm",
+       "GEO-SIM-SHAPE-NOROOT"
+      ],
+      [
+       "3√2 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The altitude of an equilateral triangle is 6 cm. Find its side.",
+     "hint": "3a² = 4h² = 144.",
+     "check": "isclose(sqrt(4*6**2/3), 4*sqrt(3)) and isclose(sqrt(3*6**2/4), 3*sqrt(3)) and 4*6**2/3 == 48",
+     "opts": [
+      [
+       "3√3 cm",
+       "GEO-SIM-SHAPE-FACTOR"
+      ],
+      [
+       "4√3 cm",
+       null
+      ],
+      [
+       "12 cm",
+       "GEO-SIM-SHAPE-HALF"
+      ],
+      [
+       "48 cm",
+       "GEO-SIM-SHAPE-NOROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A rhombus has perimeter 40 cm and one diagonal 12 cm. Find the other diagonal.",
+     "hint": "Side = 10 cm. Half of the other diagonal is √(10² - 6²).",
+     "check": "40/4 == 10 and isclose(2*sqrt(10**2 - 6**2), 16) and 40 - 12 == 28 and 10**2 - 6**2 == 64",
+     "opts": [
+      [
+       "8 cm",
+       "GEO-SIM-SHAPE-HALF"
+      ],
+      [
+       "28 cm",
+       "GEO-SIM-SHAPE-SUMSIDES"
+      ],
+      [
+       "16 cm",
+       null
+      ],
+      [
+       "64 cm",
+       "GEO-SIM-SHAPE-NOROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "ΔABC is isosceles and right-angled at C. Sunita says: 'AB = 2 AC.' Which judgement is correct?",
+     "hint": "Exercise 8.4 item 6: AB² = 2 AC².",
+     "check": "isclose(sqrt(2*3**2), sqrt(2)*3) and sqrt(2*3**2) != 2*3",
+     "opts": [
+      [
+       "Sunita is wrong: AB² = 2 AC², so AB = √2 x AC.",
+       null
+      ],
+      [
+       "Sunita is right.",
+       "GEO-SIM-SHAPE-FACTOR"
+      ],
+      [
+       "Sunita is wrong: AB = 2 AC².",
+       "GEO-SIM-SHAPE-NOROOT"
+      ],
+      [
+       "Sunita is wrong: AB = 4 AC.",
+       "GEO-SIM-SHAPE-FACTOR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "An equilateral triangle has side 4√3 cm. Find its area.",
+     "hint": "First the altitude from 3a² = 4h², then area = 1/2 x base x altitude.",
+     "check": "isclose(3*(4*sqrt(3))**2, 4*6**2) and isclose(0.5*4*sqrt(3)*6, 12*sqrt(3)) and isclose(0.5*4*sqrt(3)*36, 72*sqrt(3)) and isclose(0.5*4*sqrt(3)*2*sqrt(3), 12)",
+     "opts": [
+      [
+       "24√3 cm²",
+       "GEO-SIM-SHAPE-FACTOR"
+      ],
+      [
+       "72√3 cm²",
+       "GEO-SIM-SHAPE-NOROOT"
+      ],
+      [
+       "12 cm²",
+       "GEO-SIM-SHAPE-HALF"
+      ],
+      [
+       "12√3 cm²",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

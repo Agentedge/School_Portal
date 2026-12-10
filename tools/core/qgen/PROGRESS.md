@@ -56,7 +56,7 @@ and Social Studies wait for the textbooks from the school.
 | 8 Similar Triangles | C | 8.4a-8.4e | drafted (60) |
 | 8 Similar Triangles | D | 8.4f-8.4h | drafted (36) |
 | 8 Similar Triangles | E | 8.5a-8.5c | drafted (36) |
-| 8 Similar Triangles | F | 8.6a-8.6d | to do |
+| 8 Similar Triangles | F | 8.6a-8.6d | drafted (48) |
 | 8 Similar Triangles | G | 8.6e, 8.6f, 8.7a | to do |
 | 9 Tangents and Secants to a Circle | - | topic list not made yet | to do |
 | 10 Mensuration | - | topic list not made yet | to do |
@@ -98,6 +98,8 @@ and Social Studies wait for the textbooks from the school.
 | 10 Natural resources | - | topic list not made yet | to do |
 
 ## Run log (newest first; one line per run: date, block, questions, anything a person must look at)
+
+- 2026-12-10: Maths Ch 8 Block F (the perpendicular to the hypotenuse, AB² = AD·AC and PM² = QM·MR; Pythagoras theorem: ladders, the street, the wire, two poles, the aeroplanes; the converse and Pythagorean triples; Pythagoras in a rhombus, an equilateral triangle, an isosceles right triangle and a rectangle), 48 questions. Chapter 8 has 288 questions so far; Block G is left. Blind solve by a separate agent agreed 48 of 48; two questions that reused another's numbers were changed and one option made easier to read. A PERSON MUST LOOK: no answers are printed for Exercise 8.4, the Do This items or the Optional Exercise (the answers used are worked out here); the Think and Discuss on p. 219 has no printed answer (we use "at least one side is even"); Exercise 8.4 item 7 loses its minus signs online and Do This item 1 is garbled (not used). See the seven points for a teacher under "Block F briefs" in `briefs/class10_mathematics_ch08.md`. This run did Blocks D, E and F of Chapter 8.
 
 - 2026-12-10: Maths Ch 8 Block E (areas of similar triangles: Theorem 8.6, from sides to areas and back; altitudes, medians, the triangle of mid-points and equal areas; parallel lines, the line that halves the area and trapeziums), 36 questions. Chapter 8 has 240 questions so far; Blocks F and G are left. Blind solve by a separate agent agreed 36 of 36; one question that shared a trapezium with another was given its own numbers. A PERSON MUST LOOK: no answers are printed for Exercise 8.3 (the answers used are worked out here); item 2 does not say online on which sides X and Y lie (taken as X on AB and Y on BC). See the seven points for a teacher under "Block E briefs" in `briefs/class10_mathematics_ch08.md`.
 
