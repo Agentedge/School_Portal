@@ -63,7 +63,7 @@ and Social Studies wait for the textbooks from the school.
 | 9 Tangents and Secants to a Circle | C | 9.3c-9.3e | drafted (36) |
 | 9 Tangents and Secants to a Circle | D | 9.4a, 9.4.1a-9.4.1c | drafted (48) |
 | 10 Mensuration | A | 10.1a-10.1f | drafted (72) |
-| 10 Mensuration | B | 10.2a-10.2d | to do |
+| 10 Mensuration | B | 10.2a-10.2d | drafted (48) |
 | 10 Mensuration | C | 10.3a-10.3d | to do |
 | 10 Mensuration | D | 10.4a-10.4e | to do |
 | 11 Trigonometry | - | topic list not made yet | to do |
@@ -104,6 +104,8 @@ and Social Studies wait for the textbooks from the school.
 | 10 Natural resources | - | topic list not made yet | to do |
 
 ## Run log (newest first; one line per run: date, block, questions, anything a person must look at)
+
+- 2026-12-10: Maths Ch 10 Block B (surface areas of joined solids: the hidden faces and Saniya's toy; a cone on a hemisphere, the top of Example 8; a cylinder with rounded or pointed ends, the capsule and the tank; the rocket, joined cubes, a hemisphere cut from a cube, hollows scooped from a cylinder and the golf ball), 48 questions. Chapter 10 has 120 questions so far; Blocks C and D are left. Blind solve by a separate agent agreed 48 of 48; two questions whose right option read as the only complete one were rewritten, and the top of Example 8 no longer gives away its own pieces. A PERSON MUST LOOK: no answers are printed for Exercise 10.2 or the Optional Exercise (the answers used are worked out here); item 5 does not say online whether 8 m is the whole tank or only its cylinder (the question says the whole tank); items 3, 7 and 8 have figures and are asked in words. See the eight points for a teacher under "Block B briefs" in `briefs/class10_mathematics_ch10.md`.
 
 - 2026-12-10: Maths Ch 10 (Mensuration) topic list made (19 topics, 4 blocks, none blocked for pictures; the barrels on p. 266 are left out) and Block A (surface area or volume and the units; the formula table for the cuboid, cube, prism and pyramid; the cylinder, the cone, the sphere and hemisphere; the sphere, cylinder and cone with the same radius and height), 72 questions. Blind solve by a separate agent agreed 72 of 72; it found questions that gave away others (given new numbers) and one 'which pair' question whose right option was the only detailed one (fixed). A PERSON MUST LOOK: the online copy loses every pi sign and prints no answers for Exercise 10.1 (the answers used are worked out here); Example 3 seems to print 4 : 4 : 5 where 4 : 4 : (square root of 5) is meant; Exercise 10.1 item 2 is asked with the cylinders closed at both ends; topic 10.1b uses only the table on p. 250 with our own numbers. See the nine points for a teacher under "Block A briefs" in `briefs/class10_mathematics_ch10.md`. Blocks B to D are left.
 
