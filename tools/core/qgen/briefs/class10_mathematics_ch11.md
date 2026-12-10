@@ -1,0 +1,112 @@
+# Class 10 Mathematics, Chapter 11: Trigonometry
+
+Source: SCERT Telangana, *Mathematics, Class X*, first published 2014, 2024-25 impression, pp. 273-297.
+Official copy: https://scert.telangana.gov.in/pdf/publication/ebooks/10%20mathematics%20em%202024-25.pdf
+Read on 2026-12-10. No 2026-27 dated copy could be found online. The school (Stephen) confirmed on
+9 Dec 2026 that the syllabus is unchanged for 2026-27. That is his word, not a page-by-page comparison;
+a teacher should still check this topic list against the book used in class.
+
+Textbook sections (page numbers as far as the online copy shows them; they may be off by a page):
+11.1 Introduction (the electric pole and its wire, the ladder for whitewashing, the Jainath temple in Adilabad district,
+the slider, p. 273; the ladder: as the angle grows the height grows and the foot comes nearer the wall, p. 274);
+11.1.1 Naming the sides in a right triangle (hypotenuse, opposite side, adjacent side; Do This, Try This, p. 275);
+11.2 Trigonometric ratios (the activity with perpendiculars of 4, 8, 12 and 16 cm at 3, 6, 9 and 12 cm from A, p. 276);
+11.2.1 Defining trigonometric ratios (the triangles are similar; sine, cosine, tangent, p. 277; the definitions, Do This,
+Try This: BC + CA = 23 cm and BC - CA = 7 cm, Think and Discuss: can sin x be 4/3, why sin A and cos A are less than 1,
+is tan A a product, p. 278; cosec, sec, cot, p. 279); Examples 1 to 3 (tan A = 3/4; sin A = sin P gives A = P;
+PQ = 29, QR = 21, pp. 279-281); Exercise 11.1 (p. 281); 11.3 Trigonometric ratios of some specific angles: 11.3.1 45
+degrees (the isosceles right triangle, p. 282), 11.3.2 30 and 60 degrees (the equilateral triangle of side 2a,
+pp. 282-283), 11.3.3 0 and 90 degrees (pp. 283-285, Think and Discuss, Try This); Table 11.1 and Examples 4 to 7
+(pp. 286-288); Exercise 11.2 (pp. 288-289); 11.4 Trigonometric ratios of complementary angles (pp. 289-290);
+Examples 8 to 12 (p. 291); Exercise 11.3 (p. 292); 11.5 Trigonometric identities (pp. 293-294, Do This, Try This);
+Examples 13 to 15 (pp. 294-295); Exercise 11.4 (pp. 295-296); Optional Exercise (p. 296); What we have discussed and
+Project Work (p. 297). Chapter 12 (Applications of Trigonometry) starts on p. 298.
+
+The online copy loses many square-root signs, theta signs, squares and some plus or minus signs in this chapter, and
+prints no answers for any exercise, Do This, Try This or Think and Discuss item; only the worked examples have
+printed answers.
+
+## Topic list (21 topics, all unverified)
+
+| Block | Seq | Code | Topic | Status |
+|---|---|---|---|---|
+| A | 1 | 11.1a | Naming the sides: hypotenuse, opposite and adjacent for each acute angle; the ladder: how the angle changes the height and the foot (pp. 273-275) | 12 questions drafted |
+| A | 2 | 11.2a | The ratio depends only on the angle: the activity, similar right triangles, equal ratios mean equal angles (pp. 276-277; Example 2; Exercise 11.1 item 6) | 12 questions drafted |
+| A | 3 | 11.2.1a | sin, cos and tan from the sides of a right triangle (p. 278; Example 3; Exercise 11.1 items 1 and 3; Do This; Try This) | 12 questions drafted |
+| A | 4 | 11.2.1b | cosec, sec and cot as reciprocals; tan A = sin A / cos A; why sin A and cos A are less than 1 (pp. 278-279, Think and Discuss) | 12 questions drafted |
+| B | 5 | 11.2.1c | From one ratio to all the others: Example 1; Exercise 11.1 items 2, 4 and 5; the Do This on p. 294 | to do |
+| B | 6 | 11.2.1d | Values of expressions from a given ratio: Example 3 (i) and (ii); Exercise 11.1 items 7 and 8 | to do |
+| B | 7 | 11.3a | The ratios of 45 degrees from the isosceles right triangle (p. 282) | to do |
+| C | 8 | 11.3b | The ratios of 30 and 60 degrees from the equilateral triangle of side 2a (pp. 282-283) | to do |
+| C | 9 | 11.3c | 0 and 90 degrees: the limits, what is not defined, how sin and cos change from 0 to 90 degrees (pp. 283-286) | to do |
+| C | 10 | 11.3d | Table 11.1 and evaluating expressions; sin(A + B) is not sin A + sin B (Exercise 11.2 items 1 to 4 and 7) | to do |
+| D | 11 | 11.3e | Finding sides from a known angle: Examples 4 and 5; Exercise 11.2 item 5 | to do |
+| D | 12 | 11.3f | Finding angles from sides: Example 6; Exercise 11.2 item 6; Think and Discuss p. 288 | to do |
+| D | 13 | 11.3g | Two angles from two equations: Example 7 (sin(A - B) = 1/2, cos(A + B) = 1/2) | to do |
+| E | 14 | 11.4a | The six complementary-angle relations and where they come from (pp. 289-290) | to do |
+| E | 15 | 11.4b | Evaluating with complementary angles: Example 8; Exercise 11.3 items 1 and 2; Try This p. 294 | to do |
+| E | 16 | 11.4c | Finding an angle from tan 2A = cot(A - 18) and the like; sin A = cos B gives A + B = 90 (Examples 9, 10; Exercise 11.3 items 3, 4) | to do |
+| E | 17 | 11.4d | Writing in angles between 0 and 45 degrees; half angles in a triangle (Examples 11, 12; Exercise 11.3 items 5, 6) | to do |
+| F | 18 | 11.5a | The three identities, how each comes from Pythagoras, cos²A not cos A², where each holds (pp. 293-294) | to do |
+| F | 19 | 11.5b | Using identities to find ratios: Do This p. 294; sec + tan = p; cosec + cot = k (Exercise 11.4 items 9, 10) | to do |
+| F | 20 | 11.5c | Simplifying expressions: Example 14; Exercise 11.4 items 1, 6, 8 | to do |
+| F | 21 | 11.5d | Proving identities: choosing the side to start from and the step (Examples 13, 15; Exercise 11.4 items 2, 7; Optional Exercise items 2, 3, 6) | to do |
+
+Not used: the Jainath temple and the electric pole (p. 273) have no numbers; the Project Work (p. 297). Exercise 11.4
+items 3, 4 and 5 and Optional Exercise items 1, 4 and 5 are too garbled online to be read with certainty; they can be
+added after a teacher reads them from the printed book.
+
+## Block A briefs
+
+Textbook facts used (pp. 273-281): the ladder AC against the wall with its foot A, right angle at B and angle theta at
+A: painting higher means a larger angle, a higher top and a smaller AB; painting lower the opposite (p. 274). In right
+triangle ABC with the right angle at B and angle A acute: AC is the hypotenuse (opposite the right angle), BC the
+opposite side of A, AB the adjacent side of A; the Think question: the opposite side of A is the adjacent side of C
+(p. 275). The activity: B, C, D, E at 3, 6, 9, 12 cm from A, perpendiculars 4, 8, 12, 16 cm, so AP, AQ, AR, AS =
+5, 10, 15, 20 cm; BP/AP = CQ/AQ = DR/AR = ES/AS and AB/AP = AC/AQ = AD/AR = AE/AS (p. 276); the triangles are similar,
+so the ratios depend only on the angle (p. 277). sin A = opposite/hypotenuse = BC/AC, cos A = adjacent/hypotenuse =
+AB/AC, tan A = opposite/adjacent = BC/AB (p. 278). Do This 2 (XZ = 17, YZ = 15, right angle at Y), Do This 3 (PQ = 7,
+QR = 24, right angle at Q), Try This (right angle at C, BC + CA = 23 cm, BC - CA = 7 cm: sin A and tan B), Think and
+Discuss (sin x = 4/3? why sin A and cos A are less than 1; is tan A the product of tan and A?) (p. 278). cosec A =
+1/sin A, sec A = 1/cos A, cot A = 1/tan A; cosec A = hypotenuse/opposite side; Think and Discuss: sin A / cos A = tan A,
+cos A / sin A = cot A (p. 279). Example 2 (sin A = sin P, both acute: BC/AC = QR/PQ = k, then by Pythagoras AB/PR = k,
+the triangles are similar, A = P, p. 280). Example 3 (PQ = 29, QR = 21, right angle at R, theta = angle PQR, PR = 20,
+sin theta = 20/29, cos theta = 21/29, pp. 280-281). Exercise 11.1 items 1 (AB = 8, BC = 15, CA = 17), 3 (a = 24,
+b = 25, right angle at B, theta = angle BAC) and 6 (cos A = cos X) (p. 281).
+
+Core ideas and must-knows:
+- 11.1a: the hypotenuse is opposite the right angle and is the same for both acute angles; the opposite side does not
+  touch the angle; the adjacent side touches the angle and is not the hypotenuse; the opposite side of A is the
+  adjacent side of C; for a ladder of fixed length, a steeper ladder (larger angle) reaches higher and stands nearer.
+- 11.2a: for a fixed acute angle all right triangles are similar, so each ratio of sides is the same whatever the size;
+  ratios, not differences, stay the same; equal sines (or cosines) of acute angles mean equal angles; changing only
+  one side changes the angle.
+- 11.2.1a: sin = opposite/hypotenuse, cos = adjacent/hypotenuse, tan = opposite/adjacent; find the third side by
+  Pythagoras first; read the sides from the angle asked, not from the other angle.
+- 11.2.1b: cosec, sec, cot are 1/sin, 1/cos, 1/tan, each the original turned over; tan = sin/cos and cot = cos/sin;
+  sin and cos of an acute angle are less than 1 (the hypotenuse is the longest side), so sec and cosec are more
+  than 1; tan A is one symbol, not tan times A.
+
+Named mistakes: in the batch file `batches/class10_mathematics_ch11_blockA.json` (5 for 11.1a, 6 for 11.2a, 6 for
+11.2.1a, 5 for 11.2.1b), each with its detailed code and the Mathematics short code.
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 11.1, the Do This, the Try This or the Think and Discuss items. The
+   answers used are worked out here: Exercise 11.1 item 1: sin A = 15/17, cos A = 8/17, tan A = 15/8; item 3:
+   cos theta = 7/25, tan theta = 24/7; Do This 2: XY = 8, sin X = 15/17, cos Z = 15/17, tan X = 15/8; Do This 3:
+   PR = 25, sin x = 24/25; Try This: BC = 15, CA = 8, AB = 17, sin A = 15/17, tan B = 8/15.
+2. Do This 2 prints "XZ = 17 m, YZ = 15 cm". The questions take both in cm. Please check the printed book.
+3. Exercise 11.1 item 3 gives "a = 24 units, b = 25 units". The question reads these, as usual, as a = BC (opposite A)
+   and b = AC (opposite B, the hypotenuse), and says so in words.
+4. The activity on p. 276 does not print AP, AQ, AR, AS; 5, 10, 15 and 20 cm are worked out by Pythagoras.
+5. Our own numbers, all recomputed by the checker: the triangles 5-12-13, 6-8-10, 7-24-25 and 9-40-41 used for naming
+   sides and for reciprocals, the ladder 5 m long at 3 m and 4 m from the wall, sin A = 3/5 with AC = 20 cm, the 20 cm triangle
+   with the same angle as 4-5, doubling only BC in the 3-4-5 triangle, sin A = sin P = 1/2 with hypotenuses 6 and 10.
+6. Every name in the questions (Ravi, Meena, Sita, Raju, Lalitha, Hari) is ours.
+7. For the quiz picker: 11.2.1a questions 2, 3 and 4 (one triangle) and 6 and 7 (one triangle; question 7 prints
+   the answer of question 6) go together; so do 11.2a questions 1 and 2. 11.2.1b question 3 uses the same 8-15-17
+   triangle as 11.2.1a questions 2 to 4.
+8. Blind solve by a separate agent: 48 of 48 agreed. Fixed after it: the proof step in 11.2a question 8 now names
+   k = BC/QR = AC/PQ (it had said BC/AC = k, which made the option untrue for the numbers given); 11.1a question 4 no
+   longer prints the hypotenuse in the question; three questions that printed the answers of others now use other
+   triangles (11.2a question 5, 11.2.1b questions 6 and 11).
