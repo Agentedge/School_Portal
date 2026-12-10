@@ -50,11 +50,11 @@ The online copy prints no answers for the exercises of this chapter.
 | F | 24 | 4.3.2f | Word problems: angles and speeds (Exercise 4.2 items 3, 6, 7) | 12 questions drafted |
 | F | 25 | 4.4a | Equations with 1/x and 1/y: putting p = 1/x and q = 1/y (Example 12) | 12 questions drafted |
 | F | 26 | 4.4b | Equations with 1/(x + y) and 1/(x - y), and equations to be divided by xy (Exercise 4.3 item 1) | 12 questions drafted |
-| G | 27 | 4.4c | Work done in days by men and women (Example 13, Exercise 4.3 item 2 iii) | to write |
-| G | 28 | 4.4d | Speed, distance and time: train and car (Example 14, Exercise 4.3 item 2 ii) | to write |
-| G | 29 | 4.4e | Boat going upstream and downstream (Exercise 4.3 item 2 i) | to write |
+| G | 27 | 4.4c | Work done in days by men and women (Example 13, Exercise 4.3 item 2 iii) | 12 questions drafted |
+| G | 28 | 4.4d | Speed, distance and time: train and car (Example 14, Exercise 4.3 item 2 ii) | 12 questions drafted |
+| G | 29 | 4.4e | Boat going upstream and downstream (Exercise 4.3 item 2 i) | 12 questions drafted |
 
-At 5 Easy + 4 Medium + 3 Hard, 29 topics are 348 questions. Blocks A (60), B (48), C (60), D (48), E (48) and F (48) are drafted: 312 questions. Block G is still to write.
+At 5 Easy + 4 Medium + 3 Hard, 29 topics are 348 questions. Blocks A (60), B (48), C (60), D (48), E (48), F (48) and G (36) are drafted: 348 questions. The chapter is fully drafted.
 No topic of this chapter is blocked for pictures: the book prints the tables of values beside its graphs, so the
 graph questions can be asked from the tables and in words. Drawing a graph itself cannot be tested by these questions.
 
@@ -608,3 +608,80 @@ For a teacher to confirm from the printed book:
 - Medium tests: a pair with 1/(x + y), item 1 (iv), finding x + y and x - y, judging 4/x + 4/y.
 - Hard tests: a second pair, judging a wrong division by xy, finding a.
 - Named mistakes: XYDIV, STOPPQ, LASTSTEP, RECIP, SWAP.
+
+## Block G briefs
+
+Textbook facts used (pp. 98-103, page numbers as read from the online copy): Example 13 (Kavitha wants two more
+rooms built: 6 men and 8 women could finish the work in 14 days, 8 men and 12 women in 10 days; one man alone takes
+x days and does 1/x of the work in a day, one woman y days; 10(8/x + 12/y) = 1 gives 80/x + 120/y = 1 and
+14(6/x + 8/y) = 1 gives 84/x + 112/y = 1; u = 1/x and v = 1/y give 80u + 120v = 1 and 84u + 112v = 1; multiply by
+21 and by 20 and subtract, 280v = 1, v = 1/280; then 80u = 1 - 120/280 = 4/7, u = 1/140; one man alone takes
+140 days and one woman alone 280 days); Example 14 (a man travels 370 km partly by train and partly by car: 250 km
+by train and the rest by car takes 4 hours, 130 km by train and the rest by car takes 18 minutes more;
+250/x + 120/y = 4, that is 125/x + 60/y = 2, and 130/x + 240/y = 43/10; a = 1/x and b = 1/y; multiply the first by 4
+and subtract, 370a = 37/10, a = 1/100; then 60b = 3/4, b = 1/80; train 100 km/h, car 80 km/h); Exercise 4.3 item 2
+(i) (a boat goes 30 km upstream and 44 km downstream in 10 hours, and 40 km upstream and 55 km downstream in
+13 hours; find the speed of the stream and of the boat in still water), (ii) (Rahim travels 600 km partly by train
+and partly by car: 8 hours with 120 km by train, 20 minutes more with 200 km by train) and (iii) (2 women and 5 men
+finish an embroidery work in 4 days, 3 women and 6 men in 3 days).
+
+For a teacher to confirm from the printed book:
+1. PLEASE CHECK FIRST. This chapter of the book does not explain upstream and downstream speeds; it only sets the
+   boat problem in Exercise 4.3 item 2 (i). All twelve 4.4e questions use the usual rule: upstream speed = speed in
+   still water - speed of the stream, downstream speed = speed in still water + speed of the stream. Every question
+   that needs the rule has it in the hint, and questions 1 and 2 test the rule itself. If the class is taught this
+   only in Chapter 5, hold back topic 4.4e until then.
+2. The online copy prints no answers for Exercise 4.3. The answers used here are worked out and recomputed by the
+   checker: item 2 (i), boat 8 km/h and stream 3 km/h (upstream 5 km/h, downstream 11 km/h); item 2 (ii), train
+   60 km/h and car 80 km/h; item 2 (iii), one woman 18 days and one man 36 days. Please compare with the book's
+   answer page.
+3. In Example 13 the online copy prints "1120/280" in the step that finds u; it is read as 120/280 (120v with
+   v = 1/280). The printed answers 140 days and 280 days agree with this and are recomputed by the checker.
+4. In Example 14 the fraction for 4 hours 18 minutes is garbled online. It is taken as 43/10 hours, which is what
+   18/60 gives and what the printed answer needs.
+5. The two readings of the online copy disagree on which pair Example 13 multiplies by 21 and 20: equations (3) and
+   (4) or equations (5) and (6). The numbers are the same either way. 4.4c question 8 uses the pair in u and v.
+6. Example 13 asks "Are they linear equations? How do we solve these equations?" and leaves the answer to the
+   working. No question asks this here; topic 4.4a already covers it.
+7. New questions of the same kind as the book's, with the book's numbers used again, all recomputed: 7 men and
+   14 women (10 days); one woman and one man together on the embroidery (12 days); finding the woman's days from
+   the man's 140 days; a 370 km journey of 4 hours 9 minutes (190 km by train); Rahim's train running late (40 km/h);
+   a boat taking 6 hours and 4 hours (stream 3 km/h); a trip up and back in 16 hours (55 km); a boat going 24 km
+   downstream in 2 hours (6 hours to come back). The book does not have these items.
+8. 4.4d question 11 judges a guess made before solving ("less by train took longer, so the train is faster"). The
+   book does not reason this way; the answer is checked by the numbers. 4.4e question 9 (the stream "cancels out")
+   and question 11 (a negative speed shows the directions were exchanged) are also our own.
+9. Times are written in the options as "2 hours 30 minutes", "9 1/4 hours" and "43/10 hours". The book writes
+   43/10. Check that the mixed forms are how the class writes them.
+10. 4.4c question 2 has the wrong option "10 of the work" and question 1 has "8x of the work". They read oddly on
+    purpose (they are what the mistake gives). A teacher may prefer other wording.
+11. Many questions use the same few stories, and one can give away another: 4.4c questions 4, 5, 6, 8, 9, 10 and
+    12 (Example 13); questions 7 and 11 (embroidery); 4.4d questions 1 to 6 and 8 to 11 (Example 14); questions 7
+    and 12 (Rahim); 4.4e questions 2 to 11 (the boat with speeds 8 and 3). The quiz picker must not serve two of
+    them in one sitting.
+12. The sign ÷ and the sign × are typed as special characters in the hints. Check that they show properly on the
+    school's phones.
+
+### 4.4c Work done in days by men and women
+- Core idea: a person who takes x days alone does 1/x of the work in one day. For people working together, add the work of one day, not the days. 8 men and 12 women finishing in 10 days gives 8/x + 12/y = 1/10. Put u = 1/x and v = 1/y, solve, and go back to x and y.
+- Must know: days do not add like prices; more workers take fewer days; the smaller the number of days, the more work in a day; u and v are not the answer; if a group does 1/n of the work in a day it takes n days.
+- Easy tests: the work of 8 men in a day, the work of the group in a day, the equation, x from u, who does more in a day.
+- Medium tests: Example 13, the embroidery work, the elimination step, judging 8x + 12y = 10.
+- Hard tests: 7 men and 14 women, judging "18 + 36 = 54 days", finding the woman's days from the man's.
+- Named mistakes: DIRECT, RATE, NOBACK, SWAP, TOGETHER, ARITH.
+
+### 4.4d Speed, distance and time: a journey by train and car
+- Core idea: time = distance ÷ speed. The time by train plus the time by car is the whole time: 250/x + 120/y = 4. Two trips give two equations. Put a = 1/x and b = 1/y, solve, and go back to the speeds.
+- Must know: "the rest by car" must be worked out again for each trip; minutes must be turned into hours (18 minutes = 3/10 hour, so 4 hours 18 minutes = 43/10 hours); "18 minutes more" is added to the first time; a and b are not the speeds.
+- Easy tests: time for 250 km, the rest by car, 4 hours 18 minutes in hours, the equation, the speeds from a and b.
+- Medium tests: Example 14, Rahim's journey, the elimination step, judging 130/x + 120/y = 4.18.
+- Hard tests: a journey of 4 hours 9 minutes, judging a guess about which is faster, the late train.
+- Named mistakes: TIME, REST, MIN, NOBACK, SWAP, ARITH.
+
+### 4.4e A boat going upstream and downstream
+- Core idea: upstream the stream holds the boat back (speed x - y); downstream it carries the boat (speed x + y). Time up + time down = whole time: 30/(x - y) + 44/(x + y) = 10. Put u = 1/(x - y) and v = 1/(x + y); find u and v, then x - y and x + y, then x and y.
+- Must know: the stream does not cancel out; there are three stages and the answer is the last one; 5 and 11 are the upstream and downstream speeds, not the boat and the stream; a negative speed for the stream means the directions were exchanged.
+- Easy tests: the upstream speed, the downstream speed, time for 30 km upstream, the equation, x and y from the sum and difference.
+- Medium tests: Exercise 4.3 item 2 (i), finding u and v, the stream from two times, judging 74/x = 10.
+- Hard tests: a trip up and back in 16 hours, judging an answer with y = -3, coming back upstream on another river.
+- Named mistakes: UPDOWN, STILL, TIME, STOP, SWAP, ARITH.
