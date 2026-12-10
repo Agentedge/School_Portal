@@ -46,13 +46,13 @@ for Exercises 7.1 to 7.4.
 | E | 16 | 7.8b | Area of a quadrilateral by cutting it into two triangles; the triangle of mid-points (Example 20, Try This p. 185; Exercise 7.3 items 3 and 4) | 12 questions drafted |
 | E | 17 | 7.8.1a | Collinear points give zero area; finding k so that three points are collinear (Think and Discuss p. 185, Examples 21 and 22, Do This p. 186; Exercise 7.3 item 2) | 12 questions drafted |
 | E | 18 | 7.8.2a | Heron's formula, s = (a + b + c)/2 (worked example 12 m, 9 m, 15 m, Do This p. 187) | 12 questions drafted |
-| F | 19 | 7.9a | A linear equation is a straight line: points on 2x + 3y = 12, where a line meets the axes (section 7.9, Do This, Think and Discuss p. 190) | to do |
-| F | 20 | 7.9.1a | Slope as change in y ÷ change in x; the steeper line has the greater slope; m = tan θ (activity pp. 190-191) | to do |
-| F | 21 | 7.9.2a | Slope of the line joining two points (Example 23, Do This p. 192; Exercise 7.4) | to do |
-| F | 22 | 7.9.2b | Lines parallel to the axes (slope 0, slope not defined); an unknown coordinate from a given slope (Try This, Think and Discuss p. 192, Example 24) | to do |
+| F | 19 | 7.9a | A linear equation is a straight line: points on 2x + 3y = 12, where a line meets the axes (section 7.9, Do This, Think and Discuss p. 190) | 12 questions drafted |
+| F | 20 | 7.9.1a | Slope as change in y ÷ change in x; the steeper line has the greater slope; m = tan θ (activity pp. 190-191) | 12 questions drafted |
+| F | 21 | 7.9.2a | Slope of the line joining two points (Example 23, Do This p. 192; Exercise 7.4) | 12 questions drafted |
+| F | 22 | 7.9.2b | Lines parallel to the axes (slope 0, slope not defined); an unknown coordinate from a given slope (Try This, Think and Discuss p. 192, Example 24) | 12 questions drafted |
 
 At 5 Easy + 4 Medium + 3 Hard, 22 topics are 264 questions: A 48, B 48, C 36, D 36, E 48, F 48.
-Blocks A (48), B (48), C (36), D (36) and E (48) are drafted, 216 questions. None is loaded and none has been read by a teacher.
+All six blocks are drafted: A (48), B (48), C (36), D (36), E (48) and F (48), 264 questions. None is loaded and none has been read by a teacher.
 No topic is blocked for pictures so far. Section 7.1 (the knight's moves) is not used: its points are read from a
 picture of a chess board. Exercise 7.1 item 15 (four friends on a grid) is not used: its coordinates are only in a
 picture.
@@ -467,3 +467,83 @@ For a teacher to confirm from the printed book:
 - Medium tests: the triangle (0, 0), (4, 0), (4, 3); 5, 5, 6; 13, 14, 15; the isosceles triangle of perimeter 32.
 - Hard tests: the height on the side of 15 m, judging Lakshmi's s = 30, Heron and the coordinate formula together.
 - Named mistakes: NOHALFS, NOROOT, SUBWRONG, AREAFORM, UNIT.
+
+## Block F briefs
+
+Textbook facts used (pp. 188-193): Meena's table for 2x + 3y = 12 ((0, 4), (3, 2), (6, 0), (-3, 6)), the form
+y = (12 - 2x)/3 and the points joined into one straight line; the slides (the steeper slide is faster) and the lines l
+and m (the line making the greater angle with the X-axis has the greater slope); the activity on y = 2x (x = 0 to 4,
+y = 0 to 8; change in y ÷ change in x for different pairs of points); slope m = (y₂ - y₁)/(x₂ - x₁) with x₁ ≠ x₂, and
+m = tan θ; Example 23 ((2, 3) and (4, 5): slope 1); the Try This on lines parallel to the Y-axis (A(2, 1), B(2, 6));
+the Think and Discuss A(3, 2), B(8, 2); Example 24 (P(2, 5), Q(x, 3), slope 2: -2 = 2x - 4, x = 1); Exercise 7.4 items
+(iv) ((a, 0) and (0, b)) and (viii) (A(0, 4), B(4, 0)).
+
+For a teacher to confirm from the printed book:
+1. The online copy does not print what the book expects for the slope of a line parallel to the Y-axis (the Try This
+   asks the student to comment). The answer used here, "not defined, because the change in x is 0", is worked out from
+   the book's own condition x₁ ≠ x₂. Slope 0 for a line parallel to the X-axis follows from the formula.
+2. The online copy prints no answers for the activity, the Do This and Try This items or Exercise 7.4. The answers used
+   here are worked out and recomputed by the checker: the activity ratio 2; (a, 0) and (0, b): -b/a; (0, 4) and (4, 0):
+   -1; A(3, 2), B(8, 2): 0.
+3. These may have lost minus signs online and are used only as our own numbers, not named: the Do This of p. 192
+   ((4, 6), (7, 2)); Exercise 7.4 items (i) (4, 8), (5, 2), (iii) (2a, 3b), (a, b) and (v) (1.4, 3.7), (2.4, 1.3); the
+   Think and Discuss line y = x + 7 (7.9.1a question 10). Items (ii) and (vi) and the other Do This pairs are not used;
+   item (vii) is garbled and not used. The Try This pair printed as A(4, 2), B(4, 2) (the same point twice) is read as
+   our own (4, 2) and (4, -2) in 7.9.2b question 7. The Do This of p. 189 (deciding from a plot which points lie on a
+   line) needs a picture and is not used.
+4. m = tan θ is stated in section 7.9.2, before the trigonometry chapter. 7.9.1a questions 5 and 10 ask it (question 10
+   needs tan 45° = 1); hold them back if the class has not met tan θ.
+5. 7.9.2a question 11 (opposite sides of a parallelogram have equal slopes) and 7.9.2a question 8 (equal slopes of AB
+   and BC mean A, B, C lie on one line) go a little beyond the book, which does not state these facts.
+6. Our own numbers, all recomputed: 4x + 3y = 24; x + 2y = 8; 3x + 2y = 12; 3x + 4y = 24; (1.5, 3); y = x + 5;
+   4x - 3y = 12; Ravi's 5x + 2y = 10; (9, -2) on Meena's line; (1, 2) and (3, 6) on y = 2x; (0, 1), (2, 7); l through
+   (0, 0), (4, 2) and m through (0, 0), (1, 3); Raju and Sita on (0, 1), (1, 3), (2, 5), (3, 7); the ramp 3 m in 12 m;
+   Kiran's (1, 2), (5, 4); m through (0, 0), (2, 5); A(1, 3), B(3, 7), C(4, 9); Rafi's (-3, 2), (5, -2); the
+   parallelogram (0, 0), (4, 1), (5, 4), (1, 3); A(-1, 4), B(3, -4); (k, 3), (5, 7); (-1, 5), (3, 5); A(3, y), B(7, 9);
+   (k, 1), (5, 8); A(-2, 3), B(4, k), C(x, 9); Neha's (3, 4), (3, -1); P(1, -2), Q(x, 4). The names, other than Meena's,
+   are ours.
+7. The page numbers in this file come from the online copy and may be off by one.
+8. The small 1 and 2 in x₁, y₂, the sign ≠, the letter θ and the degree sign ° are typed as special characters. Check that
+   they show properly on the school's phones.
+9. The blind solver (a separate agent, without the key) agreed with the key on 48 of 48 and found no question with no
+   correct option or two defensible ones. Its points were taken: 7.9a questions 1, 2, 3 and 9 used Meena's line, whose
+   points are printed in questions 5 and 12, so they now use their own lines (solved again here, not by the agent);
+   7.9a question 6 option A now reads y = 12 - (2x/3); 7.9.1a question 5 no longer names a section number.
+10. Questions that give away one another (the quiz picker must not serve them in one sitting): 7.9a question 5 with
+    question 12 (Meena's points); 7.9a question 3 with question 11 (the X-axis means y = 0); 7.9.1a question 3 with
+    question 8 (the ratio is the same for any two points); 7.9.1a question 1 with questions 6 and 9; 7.9.2a question 1
+    with every 7.9.2a question; 7.9.2b question 2 with questions 4, 7 and 11 (a zero change in x means slope not defined
+    and parallel to the Y-axis); 7.9.2b question 1 with question 3 (slope 0 and the X-axis); 7.9.2b question 5 with
+    question 12. Across topics: 7.9.1a question 1 with 7.9.2a question 1.
+
+### 7.9a A linear equation is a straight line
+- Core idea: every solution (x, y) of a linear equation in two variables is a point, and all of them lie on one straight line; the line meets the X-axis where y = 0 and the Y-axis where x = 0.
+- Must know: substitute both coordinates to test a point; y = (12 - 2x)/3 divides the whole of 12 - 2x by 3; the X-axis has y = 0, the Y-axis x = 0; a line has infinitely many points, not only whole-number ones.
+- Easy tests: y when x = 3 on 4x + 3y = 24, which point is on x + 2y = 8, where 3x + 2y = 12 meets the X-axis, where 3x + 4y = 24 meets the Y-axis, what Meena's line shows.
+- Medium tests: y = (12 - 2x)/3, whether (1.5, 3) is on the line, where y = x + 5 meets the X-axis, k for (k, 3) on x + 2y = 8.
+- Hard tests: the mid-point of the intercepts of 4x - 3y = 12, judging Ravi's Y-axis point, the point with x = 9 on Meena's line.
+- Named mistakes: SWAPXY, AXIS, SIGN, NOCHECK, DIVIDE, FEW.
+
+### 7.9.1a Slope as change in y ÷ change in x
+- Core idea: the slope of a line is change in y ÷ change in x between any two of its points; it is the same for every pair; the steeper line, which makes the greater angle with the X-axis, has the greater slope; the book writes m = tan θ.
+- Must know: y-change on top; the ratio does not depend on the pair of points; use changes, not one point's coordinates; greater angle (below 90°) means greater slope.
+- Easy tests: the definition, (1, 2) and (3, 6) on y = 2x, the activity's finding, lines l and m, m = tan θ.
+- Medium tests: (0, 1) and (2, 7), which of two lines is steeper, Raju and Sita on one line, the ramp.
+- Hard tests: y = x + 7 and its angle, judging Kiran's 4/5, comparing a slope of 2 with a line through (0, 0) and (2, 5).
+- Named mistakes: FLIP, STEEP, PAIR, TOTAL, TANSIN, SIGN.
+
+### 7.9.2a Slope of the line joining two points
+- Core idea: m = (y₂ - y₁)/(x₂ - x₁): subtract in the same order on top and below.
+- Must know: (2 - 8)/(5 - 4) = -6; a line going down to the right has a negative slope; subtract, never add; the same order top and bottom.
+- Easy tests: the formula, Example 23, (4, 8) and (5, 2), A(0, 4) and B(4, 0), A(4, 6) and B(7, 2).
+- Medium tests: (1.4, 3.7) and (2.4, 1.3), (a, 0) and (0, b), equal slopes of AB and BC, (2a, 3b) and (a, b).
+- Hard tests: judging Rafi's order, the slopes of the sides of a parallelogram, the slope of AM to a mid-point.
+- Named mistakes: FLIP, ORDER, SIGN, ADD, COORD.
+
+### 7.9.2b Lines parallel to the axes; an unknown from a given slope
+- Core idea: a line parallel to the X-axis has change in y = 0 and slope 0; a line parallel to the Y-axis has change in x = 0, and its slope is not defined; with the slope given, the slope formula becomes an equation for a missing coordinate.
+- Must know: slope 0 and "not defined" are different; never divide by 0; clear the fraction by multiplying the whole denominator by the slope; same x means parallel to the Y-axis.
+- Easy tests: A(3, 2), B(8, 2); A(2, 1), B(2, 6); which lines have slope 0; why x₁ ≠ x₂; Example 24.
+- Medium tests: k for slope 2 through (k, 3) and (5, 7), two lines parallel to the axes, y for slope 1/2, k for a line parallel to the Y-axis.
+- Hard tests: k and x for three points on a line of slope 2, judging Neha's slope 0, x for slope 3 and for a line parallel to the Y-axis.
+- Named mistakes: ZEROUND, DIVZERO, SIGN, FLIP, CROSS.
