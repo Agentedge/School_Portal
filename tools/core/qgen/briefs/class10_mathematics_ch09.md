@@ -38,10 +38,10 @@ the angle sign and some equals signs in this chapter.
 | A | 2 | 9.2a | The tangent as a secant whose two points come together; one tangent at each point and so infinitely many tangents; chords parallel to a secant; at most two parallel tangents (pp. 230-231; Exercise 9.1 item 1 (iii), (v), (vi) and item 5) | 12 questions drafted |
 | A | 3 | 9.2b | Theorem 9.1: the tangent is perpendicular to the radius at the point of contact; the proof by the shortest distance; the normal; the converse; results (i) and (ii) (pp. 231-232; Exercise 9.2 item 1 (i)) | 12 questions drafted |
 | A | 4 | 9.2.2a | Length of a tangent by Pythagoras: tangent, radius, distance from the centre (p. 233; Exercise 9.1 items 2 and 4; Exercise 9.2 item 1 (ii)) | 12 questions drafted |
-| B | 5 | 9.2.1a | Constructing the tangent at a point of the circle (centre known; the Try This with the centre not known) (pp. 232-233; Exercise 9.1 item 3) | to do |
-| B | 6 | 9.3a | Number of tangents from a point inside, on and outside the circle; the length of a tangent (pp. 234-235; Do This p. 230 item ii; Exercise 9.2 item 9) | to do |
-| B | 7 | 9.3b | Theorem 9.2: the two tangents from an external point are equal; the RHS proof and the Pythagoras proof; using it to find lengths (p. 235) | to do |
-| B | 8 | 9.3.1a | Constructing the pair of tangents from an external point: the steps, why ∠PAO = 90°, checking a measured length by calculation (p. 236; Exercise 9.2 items 5, 6 and 7) | to do |
+| B | 5 | 9.2.1a | Constructing the tangent at a point of the circle (centre known; the Try This with the centre not known) (pp. 232-233; Exercise 9.1 item 3) | 12 questions drafted |
+| B | 6 | 9.3a | Number of tangents from a point inside, on and outside the circle; the length of a tangent (pp. 234-235; Do This p. 230 item ii; Exercise 9.2 item 9) | 12 questions drafted |
+| B | 7 | 9.3b | Theorem 9.2: the two tangents from an external point are equal; the RHS proof and the Pythagoras proof; using it to find lengths (p. 235) | 12 questions drafted |
+| B | 8 | 9.3.1a | Constructing the pair of tangents from an external point: the steps, why ∠PAO = 90°, checking a measured length by calculation (p. 236; Exercise 9.2 items 5, 6 and 7) | 12 questions drafted |
 | C | 9 | 9.3c | Angles: the centre lies on the bisector of the angle between the tangents; ∠QAP = 2∠OPQ; the angle between the tangents and the angle at the centre add to 180° (pp. 236-239; Example 1; Exercise 9.2 item 1 (iii), (iv); Optional Exercise item 1) | to do |
 | C | 10 | 9.3d | Concentric circles: the chord of the bigger circle touching the smaller is bisected at the point of contact (p. 237; Exercise 9.2 items 2 and 6; Optional Exercise item 2, in words) | to do |
 | C | 11 | 9.3e | A quadrilateral or triangle around a circle: AB + CD = BC + DA; a parallelogram around a circle is a rhombus; tangent lengths in a triangle; parallel tangents and ∠AOB = 90° (p. 238; Exercise 9.2 items 1 (v), 3 and 4; Optional Exercise item 3) | to do |
@@ -103,3 +103,49 @@ For a teacher to confirm from the printed book:
    and 60°; 5, 12, 13 and 6, 8, 11 for the converse; diameter 10 at 13 cm; radius 8 with tangent 15; 26 and 24; tangent
    equal to the radius 5; the tangent 7 cm longer than the radius with OP = 13; radii 7 and 15 at 25 cm; radius 20 at
    29 cm.
+
+## Block B briefs
+
+Textbook facts used (pp. 232-236, 240-241): 9.2.1 the tangent at a point P of a circle with centre O: draw the circle,
+mark P, join OP, draw the perpendicular XY to OP at P; XY is the tangent; Try This: draw the tangent when the centre is
+not known (the book's hint: draw equal angles XPQ and PRQ); 9.3 the activity: no tangent through a point inside the
+circle (every line through it is a secant), exactly one through a point on the circle, exactly two from a point outside;
+the length of the tangent is the length of the segment from the external point to the point of contact; Theorem 9.2:
+the lengths of the tangents from an external point are equal (join OA, OB, OP; ∠OAP = ∠OBP = 90°; OA = OB, OP common;
+ΔOAP ≅ ΔOBP by RHS; PA = PB by CPCT); Try This: prove it by Pythagoras; 9.3.1 the pair of tangents from P: join PO and
+draw its perpendicular bisector, M the mid-point; circle with centre M and radius MP (or MO) cuts the given circle at A
+and B; join PA and PB; justification: ∠PAO is the angle in a semicircle, so 90°, and PA ⊥ OA makes PA a tangent;
+Exercise 9.1 item 3 (two lines parallel to a given line, one a tangent and one a secant); Exercise 9.2 items 5 (radius
+6 cm, point 10 cm away, measure and verify), 6 (tangent to a circle of radius 4 cm from a point on the concentric circle
+of radius 6 cm), 7 (the bangle) and 9 (how many tangents from R; the hint: the distances to the points of contact are
+equal).
+
+Core ideas and must-knows:
+- 9.2.1a: join OP first, then the perpendicular to OP at P; the reason is the converse of Theorem 9.1; a tangent
+  parallel to a given line touches at an end of the diameter perpendicular to that line, and there are two.
+- 9.3a: inside 0, on 1, outside 2; compare the distance from the centre with the radius; the length of a tangent ends
+  at the point of contact.
+- 9.3b: PA = PB by RHS (or by Pythagoras with OA = OB); use it to find lengths, perimeters and areas.
+- 9.3.1a: the circle on PO as diameter; ∠PAO = 90° (angle in a semicircle); check a measured tangent by Pythagoras.
+
+Named mistakes: in the batch file `batches/class10_mathematics_ch09_blockB.json` (6 for 9.2.1a, 5 for 9.3a, 4 for 9.3b,
+5 for 9.3.1a), each with its detailed code and the Mathematics short code.
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercises 9.1 and 9.2. The answers used are worked out here: Exercise 9.2
+   item 5: 8 cm; item 6: √20 = 2√5 cm (about 4.5 cm); item 7: the two tangents are equal; item 9: two tangents, equal
+   in length.
+2. The Try This on p. 233 (the tangent when the centre is not known) is given online only as a hint ("draw equal angles
+   XPQ and PRQ"), and the figure that shows where Q and R are cannot be read. 9.2.1a question 6 uses a different way
+   from Class 9 (find the centre from the perpendicular bisectors of two chords). Hold it back if the class is taught
+   only the book's way.
+3. Our own extensions, all recomputed by the checker: 9.3a question 10 uses the distance formula of Chapter 7;
+   9.3b question 10 (the perimeter of triangle PCD is 2PA) and 9.3.1a question 12 (the length of AB, 120/13 cm, using
+   the height of a right triangle on its hypotenuse, Chapter 8 Example 15) are not in the book; hold them back if they
+   are judged too far from it.
+4. Every name in the questions (Ravi, Kiran, Sameer, Leela) is ours.
+5. Our own numbers: radius 4 with PQ = 4 (45°) and PQ = 3 (5 cm); radius 3 with a line 5 cm away (lines at 1, 2 and
+   4 cm) and 7 cm away (4 or 10 cm); radius 5 with points at 3, 5 and 8 cm; radius 6 at 10 cm; diameter 8 with a point
+   at 4 cm; P(3, 4) and Q(6, 8); radius 5 with a point 3 cm from O; tangent 12 and radius 9 (OM = 7.5); 2x + 1 and
+   3x - 4; radius 5 at 13 cm (24 cm; perimeter 34; area 60; AB = 120/13); PA = 10 (perimeter 20); radius 3 at 5 cm
+   (MA = 2.5, PA = 4); the bangle readings 7.8 and 7.9 cm.
