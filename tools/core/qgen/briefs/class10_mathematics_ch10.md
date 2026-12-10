@@ -41,10 +41,10 @@ Think and Discuss item; only the worked examples have printed answers.
 | B | 8 | 10.2b | A cone on a hemisphere: the top of Example 8, Exercise 10.2 item 1 | 12 questions drafted |
 | B | 9 | 10.2c | A cylinder with hemispheres or a cone at its ends: Exercise 10.2 items 2, 3 (capsule) and 5 (tank) | 12 questions drafted |
 | B | 10 | 10.2d | Unequal joins and pieces taken out: the rocket (Example 9), two cubes (item 4), a hemisphere cut from a cube (item 7), hemispheres scooped from a cylinder (item 8), the golf ball (Optional item 1) | 12 questions drafted |
-| C | 11 | 10.3a | Volumes add: the shed, the air left after machinery and workers; the iron pillar and its weight (p. 260; Exercise 10.3 item 1) | to do |
-| C | 12 | 10.3b | Toys of three solids and sharing out: Examples 10 and 11; Exercise 10.3 item 2 | to do |
-| C | 13 | 10.3c | Volume taken away: the pencil (Example 13), conical holes (item 5), the pen stand (item 7), the largest cone from a cube (item 3) | to do |
-| C | 14 | 10.3d | Water left or water risen: Example 12; Exercise 10.3 items 4 and 6; Optional item 2 | to do |
+| C | 11 | 10.3a | Volumes add: the shed, the air left after machinery and workers; the iron pillar and its weight (p. 260; Exercise 10.3 item 1) | 12 questions drafted |
+| C | 12 | 10.3b | Toys of three solids and sharing out: Examples 10 and 11 (Exercise 10.3 item 2 is garbled online and not used) | 12 questions drafted |
+| C | 13 | 10.3c | Volume taken away: the pencil (Example 13), conical holes (item 5), the pen stand (item 7), the largest cone from a cube (item 3) | 12 questions drafted |
+| C | 14 | 10.3d | Water left or water risen: Example 12; Exercise 10.3 items 4 and 6; Optional item 2 | 12 questions drafted |
 | D | 15 | 10.4a | Recasting keeps the volume: cone into sphere (Example 14), sphere into cylinder, three spheres into one, three cubes into one; the sphere and cube of equal surface (Try This p. 261) | to do |
 | D | 16 | 10.4b | Drawing into wire: the sphere into wire (Example 17), the copper rod (Do This), the wire 5% thinner (Try This p. 261) | to do |
 | D | 17 | 10.4c | Hollow shells and pouring liquid: Examples 15 and 16; Pravali's sump (Do This); Optional item 4 | to do |
@@ -158,3 +158,48 @@ For a teacher to confirm from the printed book:
 7. Every name in the questions (Ravi, Lata, Kavi, Arjun, Divya, Kiran, Anil) is ours; Saniya is the book's.
 8. For the quiz picker: 10.2b question 6 is questions 4 and 5 added; 10.2d question 9 is questions 3 and 4 added; 10.2c
    questions 3, 6 and 12 all use the capsule rule, and question 8 leads to the cost in item 5.
+
+## Block C briefs
+
+Textbook facts used (pp. 260-265, 272): the shed (a cuboid 15 m x 7 m x 8 m with half of a cylinder of diameter 7 m
+and length 15 m on top: 1128.75 m³; machinery 300 m³; 20 workers at 0.08 m³ each; air left 827.15 m³); the note that
+volumes of joined solids add although surface areas do not; Example 10 (a toy: cylinder of height 12 cm with a cone of
+height 7 cm and a hemisphere, all of diameter 4.2 cm: 218.064 cm³); Example 11 (ice cream in a cylinder of diameter
+12 cm and height 15 cm shared by 10 children in cones whose height is twice the base diameter, with a hemisphere on top:
+2 pi x³ each, x³ = 27, diameter 6 cm); Example 12 (a cylinder of radius 3 cm and height 6 cm full of water; a cone of
+height 4 cm on a hemisphere of radius 2 cm put in: 130 pi/3 = 136.19 cm³ left); Example 13 (a pencil 1 cm across with a
+conical tip 2 cm long, pi = 355/113: shavings 2/3 pi r² h = 1.05 cm³); Exercise 10.3 items 1 (iron pillar), 3 (largest
+cone in a cube of edge 7 cm), 4 (mug of radius 5 cm and height 9.8 cm; cone of height 5 cm on a hemisphere of radius
+3.5 cm), 5 (cylinder 10 cm high and 7 cm across with two conical holes of radius 3 cm and depth 4 cm), 6 (marbles 1.4 cm
+across, beaker 7 cm across, rise 5.6 cm), 7 (pen stand 15 x 10 x 3.5 cm with three conical depressions of radius 0.5 cm
+and depth 1.4 cm); Optional Exercise item 2 (cylinder of radius 12 cm, water 20 cm deep, rise 6.75 cm).
+
+Core ideas and must-knows:
+- 10.3a: add the volumes of the parts (half a cylinder for the roof, a hemisphere not a sphere); take away what fills
+  space (machinery, workers); put every length in one unit first; 1 kg = 1000 g.
+- 10.3b: a toy is the sum of its three parts, with 1/3 only on the cone; 'height twice the diameter' means 4x;
+  share = whole / number of children; x is a radius, so double it for the diameter.
+- 10.3c: what is left = whole - what is removed; count every hole; the largest cone in a cube of edge a has r = a/2,
+  h = a; the pencil's shavings are cylinder - cone = 2/3 pi r² h.
+- 10.3d: a solid under water pushes out its own volume; water left = container - solid; the rise in level times the
+  base area is the solid's volume; use only the rise, not the depth.
+
+Named mistakes: in the batch file `batches/class10_mathematics_ch10_blockC.json` (6 for 10.3a, 6 for 10.3b, 6 for 10.3c,
+7 for 10.3d), each with its detailed code and the Mathematics short code.
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 10.3 or the Optional Exercise. The answers used are worked out here:
+   item 1: 92400 cm³ and 693 kg; item 3: 89.83 cm³; item 4: 616 cm³; item 5: 309.57 cm³; item 6: 150 marbles; item 7:
+   523.9 cm³; Optional item 2: 9 cm. Examples 10 to 13 are used as printed (218.064 cm³, 6 cm, 136.19 cm³, 1.05 cm³).
+2. Exercise 10.3 item 2 is garbled online (the fraction of the hemisphere's volume and the value of pi cannot be read),
+   so it is not used. Please check it in the printed book.
+3. Exercise 10.3 items 5 and 7 have figures; they are asked in words, as the text gives all the numbers.
+4. The shed's machinery (300 m³) and workers (0.08 m³ each) are the book's; the factory hall of 2400 m³ is ours.
+5. Our own questions beyond the book's items, all recomputed by the checker: the cube with a hemisphere, the second
+   shed, the solid worked back to the cylinder's height, the pillar of height 1.5 m, the toy of radius 3.5 cm and the one
+   worked back to 20 cm, the ice cream for 8 children (two versions), the cylinder with a conical hollow, the holes worked
+   back to 6 cm, the cone as a fraction of the cube (pi/12), the pencil 1.4 cm across, the sphere in the cylinder of radius
+   8 cm, the depth after the solid is taken out, the ball that raises the water 1 cm.
+6. Every name in the questions (Ravi, Gopi, Hema, Hari) is ours.
+7. For the quiz picker: 10.3b questions 1, 2 and 3 add up to question 8; 10.3c questions 4 and 5 lead to 6 and 7;
+   10.3d questions 3 and 4 lead to question 8; 10.3a questions 4 and 5 lead to 6.
