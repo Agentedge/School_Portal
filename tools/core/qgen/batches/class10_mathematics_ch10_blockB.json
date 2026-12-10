@@ -1,0 +1,1344 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 10,
+ "chapter_name": "Mensuration",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 10.2 with the Think and Discuss on Saniya's toy (p. 255), the tanker and the toy of a cone and a hemisphere (pp. 255-256), Examples 8 and 9 (pp. 257-259), Exercise 10.2 items 1 to 5, 7 and 8 (p. 259), Optional Exercise item 1 (p. 272) and What we have discussed (p. 272). The online copy loses every pi sign and prints no answers for Exercise 10.2 or the Optional Exercise (the answers used are worked out here); Exercise 10.2 items 3, 5, 7 and 8 have figures, so they are asked in words. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "B - surface areas of combined solids: hidden faces, cone on hemisphere, cylinder with rounded or pointed ends, unequal joins and hollows",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "10.2a",
+   "name": "Why surface areas do not simply add: the faces hidden where solids are joined; Saniya's toy, the tanker, the toy of a cone and a hemisphere (pp. 255-256, 272)",
+   "seq": 7,
+   "mistakes": [
+    {
+     "code": "MEN-JOIN-ADD-TSA",
+     "short": "CON",
+     "text": "Adds the total surface areas of the parts, counting the faces that are joined and hidden (or takes away only one of the two hidden faces)"
+    },
+    {
+     "code": "MEN-JOIN-DROP-FACE",
+     "short": "STEP",
+     "text": "Takes away the hidden faces but also drops a face that still shows (the bottom of the cylinder), or takes away too many"
+    },
+    {
+     "code": "MEN-JOIN-VOL-RULE",
+     "short": "CON",
+     "text": "Mixes up the two rules: thinks volumes lose the joined part, or that surfaces add just as volumes do"
+    },
+    {
+     "code": "MEN-JOIN-PART-MISS",
+     "short": "CON",
+     "text": "Leaves out a part of the object (one hemisphere of the tanker), or uses a whole sphere for a hemisphere"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Think and Discuss (p. 255): Saniya's toy is a cone standing on a cylinder of the same radius. She says the toy's total surface area is the total surface area of the cone plus the total surface area of the cylinder. What is wrong?",
+     "hint": "Look at the place where the two solids touch.",
+     "opts": [
+      [
+       "The base of the cone and the top of the cylinder are joined and hidden, so they must not be counted",
+       null
+      ],
+      [
+       "Nothing is wrong: surface areas add, just as volumes do",
+       "MEN-JOIN-VOL-RULE"
+      ],
+      [
+       "Only the cone's base is hidden; the top of the cylinder still shows and must be counted",
+       "MEN-JOIN-ADD-TSA"
+      ],
+      [
+       "The bottom of the cylinder is hidden as well, so all three circles must be left out",
+       "MEN-JOIN-DROP-FACE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The tanker on p. 255 is a cylinder with a hemisphere at each end. Which sum gives its total surface area?",
+     "hint": "Only the surfaces you can touch from outside count.",
+     "opts": [
+      [
+       "Total surface of the cylinder + total surface of each of the two hemispheres",
+       "MEN-JOIN-ADD-TSA"
+      ],
+      [
+       "Curved surface of the cylinder + curved surface of one hemisphere",
+       "MEN-JOIN-PART-MISS"
+      ],
+      [
+       "Curved surface of one hemisphere + curved surface of the cylinder + curved surface of the other hemisphere",
+       null
+      ],
+      [
+       "Total surface of the cylinder + curved surface of each of the two hemispheres",
+       "MEN-JOIN-ADD-TSA"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A toy is made by joining a cone and a hemisphere of the same radius at their flat faces (p. 256). Which sum gives the toy's total surface area?",
+     "hint": "The two flat faces are pressed together.",
+     "opts": [
+      [
+       "Total surface of the hemisphere + total surface of the cone",
+       "MEN-JOIN-ADD-TSA"
+      ],
+      [
+       "Curved surface of the hemisphere + curved surface of the cone",
+       null
+      ],
+      [
+       "Curved surface of the hemisphere + total surface of the cone",
+       "MEN-JOIN-ADD-TSA"
+      ],
+      [
+       "Surface of a whole sphere + curved surface of the cone",
+       "MEN-JOIN-PART-MISS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What we have discussed (p. 272): two solids are joined to make one object. Which statement is true?",
+     "hint": "Think of what happens to the faces that touch, and to the space inside.",
+     "opts": [
+      [
+       "Both its volume and its surface area are the sums of those of the two solids",
+       "MEN-JOIN-VOL-RULE"
+      ],
+      [
+       "Its volume is the sum of the two volumes, but its surface area is not the sum of the two surface areas",
+       null
+      ],
+      [
+       "Neither adds: the joined part is taken away from both the volume and the surface",
+       "MEN-JOIN-VOL-RULE"
+      ],
+      [
+       "Its surface area is the sum of the two surface areas, but its volume is not",
+       "MEN-JOIN-VOL-RULE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A cone of radius 3.5 cm stands on a cylinder of radius 3.5 cm. Each flat circle has area 38.5 cm². By how much is 'total surface of the cone + total surface of the cylinder' more than the total surface of the toy?",
+     "hint": "Count the circles that are hidden where the solids meet.",
+     "check": "isclose(22/7*3.5**2, 38.5) and isclose(2*38.5, 77) and isclose(3*38.5, 115.5)",
+     "opts": [
+      [
+       "77 cm²",
+       null
+      ],
+      [
+       "38.5 cm²",
+       "MEN-JOIN-ADD-TSA"
+      ],
+      [
+       "115.5 cm²",
+       "MEN-JOIN-DROP-FACE"
+      ],
+      [
+       "0 cm²",
+       "MEN-JOIN-VOL-RULE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Saniya's toy: a cone of radius 3.5 cm and slant height 12.5 cm stands on a cylinder of radius 3.5 cm and height 10 cm. Find the toy's total surface area. (Use pi = 22/7.)",
+     "hint": "Curved surface of the cone + curved surface of the cylinder + the bottom circle.",
+     "check": "isclose(22/7*3.5*12.5, 137.5) and isclose(2*22/7*3.5*10, 220) and isclose(22/7*3.5**2, 38.5) and isclose(137.5 + 220 + 38.5, 396) and isclose(137.5 + 38.5 + 220 + 2*38.5, 473) and isclose(473 - 38.5, 434.5) and isclose(137.5 + 220, 357.5)",
+     "opts": [
+      [
+       "473 cm²",
+       "MEN-JOIN-ADD-TSA"
+      ],
+      [
+       "396 cm²",
+       null
+      ],
+      [
+       "357.5 cm²",
+       "MEN-JOIN-DROP-FACE"
+      ],
+      [
+       "434.5 cm²",
+       "MEN-JOIN-ADD-TSA"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Two solid hemispheres of radius 7 cm are joined at their flat faces to make a ball. Find the surface area of the ball. (Use pi = 22/7.)",
+     "hint": "The two flat circles are inside the ball now.",
+     "check": "isclose(4*22/7*49, 616) and isclose(2*3*22/7*49, 924) and isclose(924 - 22/7*49, 770) and isclose(2*22/7*49, 308)",
+     "opts": [
+      [
+       "924 cm²",
+       "MEN-JOIN-ADD-TSA"
+      ],
+      [
+       "616 cm²",
+       null
+      ],
+      [
+       "770 cm²",
+       "MEN-JOIN-ADD-TSA"
+      ],
+      [
+       "308 cm²",
+       "MEN-JOIN-PART-MISS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A toy is a cone of volume 154 cm³ standing on a cylinder of volume 462 cm³. The flat circle where they meet has area 38.5 cm². Find the volume of the toy.",
+     "hint": "Volumes of joined solids add; a flat circle has no volume.",
+     "check": "154 + 462 == 616 and 616 - 38.5 == 577.5",
+     "opts": [
+      [
+       "616 cm³",
+       null
+      ],
+      [
+       "577.5 cm³",
+       "MEN-JOIN-VOL-RULE"
+      ],
+      [
+       "462 cm³",
+       "MEN-JOIN-PART-MISS"
+      ],
+      [
+       "It cannot be found by adding, just as the surface cannot",
+       "MEN-JOIN-VOL-RULE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A tanker is a cylinder of radius 0.7 m and length 5 m with a hemisphere of radius 0.7 m at each end. Find the area of its outer surface. (Use pi = 22/7.)",
+     "hint": "Curved surface of the cylinder + the curved surfaces of two hemispheres (4 pi r²).",
+     "check": "isclose(2*22/7*0.7*5, 22) and isclose(4*22/7*0.49, 6.16) and isclose(22 + 6.16, 28.16) and isclose(22 + 2*22/7*0.49 + 6*22/7*0.49, 34.32) and isclose(22 + 2*22/7*0.49, 25.08) and isclose(22 + 6*22/7*0.49, 31.24)",
+     "opts": [
+      [
+       "28.16 m²",
+       null
+      ],
+      [
+       "34.32 m²",
+       "MEN-JOIN-ADD-TSA"
+      ],
+      [
+       "25.08 m²",
+       "MEN-JOIN-PART-MISS"
+      ],
+      [
+       "31.24 m²",
+       "MEN-JOIN-ADD-TSA"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A cube of side 2 cm is glued on the middle of the top face of a cube of side 4 cm. Find the total surface area of the new solid.",
+     "hint": "Two squares of side 2 cm are hidden: the bottom of the small cube and the part of the big top it covers.",
+     "check": "6*4**2 == 96 and 6*2**2 == 24 and 96 + 24 - 2*4 == 112 and 96 + 24 == 120 and 96 + 24 - 4 == 116 and 96 + 24 - 4*4 == 104",
+     "opts": [
+      [
+       "120 cm²",
+       "MEN-JOIN-ADD-TSA"
+      ],
+      [
+       "112 cm²",
+       null
+      ],
+      [
+       "116 cm²",
+       "MEN-JOIN-ADD-TSA"
+      ],
+      [
+       "104 cm²",
+       "MEN-JOIN-DROP-FACE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A grain store is a cylinder of radius 7 m and height 10 m, closed at the bottom, with a hemisphere of radius 7 m on top. Find its total outer surface area. (Use pi = 22/7.)",
+     "hint": "Hemisphere (curved) + cylinder (curved) + bottom circle.",
+     "check": "isclose(2*22/7*49 + 2*22/7*7*10 + 22/7*49, 902) and isclose(3*22/7*49 + 2*22/7*7*10 + 2*22/7*49, 1210) and isclose(1210 - 22/7*49, 1056) and isclose(2*22/7*49 + 2*22/7*7*10, 748)",
+     "opts": [
+      [
+       "1210 m²",
+       "MEN-JOIN-ADD-TSA"
+      ],
+      [
+       "1056 m²",
+       "MEN-JOIN-ADD-TSA"
+      ],
+      [
+       "748 m²",
+       "MEN-JOIN-DROP-FACE"
+      ],
+      [
+       "902 m²",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Two cubes, each of surface area 54 cm², are glued face to face. Ravi says the new solid has surface area 108 cm², Lata says 99 cm², Kavi says 72 cm² and Arjun says 90 cm². Who is right?",
+     "hint": "Each cube has side 3 cm; how many faces of 9 cm² are hidden?",
+     "check": "6*3**2 == 54 and 108 - 2*9 == 90 and 108 - 9 == 99 and 108 - 4*9 == 72",
+     "opts": [
+      [
+       "Ravi: surfaces of joined solids add, 54 + 54 = 108 cm²",
+       "MEN-JOIN-VOL-RULE"
+      ],
+      [
+       "Lata: one face of 9 cm² is hidden, so 108 - 9 = 99 cm²",
+       "MEN-JOIN-ADD-TSA"
+      ],
+      [
+       "Arjun: two faces of 9 cm² are hidden, so 108 - 18 = 90 cm²",
+       null
+      ],
+      [
+       "Kavi: four faces of 9 cm² are hidden, so 108 - 36 = 72 cm²",
+       "MEN-JOIN-DROP-FACE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "10.2b",
+   "name": "A cone on a hemisphere: the top of Example 8 and Exercise 10.2 item 1 (pp. 256-259)",
+   "seq": 8,
+   "mistakes": [
+    {
+     "code": "MEN-TOP-CONE-H",
+     "short": "STEP",
+     "text": "Takes the whole height of the object as the cone's height (forgets to take away the hemisphere's radius)"
+    },
+    {
+     "code": "MEN-TOP-SLANT",
+     "short": "CON",
+     "text": "Uses the cone's height in place of its slant height in pi r l, or gives the height when the slant height is asked"
+    },
+    {
+     "code": "MEN-TOP-FLAT",
+     "short": "CON",
+     "text": "Adds the flat circles (3 pi r² for the hemisphere, pi r(l + r) for the cone) though they are joined and hidden"
+    },
+    {
+     "code": "MEN-TOP-DIAM",
+     "short": "CE",
+     "text": "Uses the diameter in place of the radius"
+    },
+    {
+     "code": "MEN-TOP-HEMI-2",
+     "short": "CE",
+     "text": "Uses pi r² or 4 pi r² for the curved surface of the hemisphere instead of 2 pi r²"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Example 8 (p. 257): a top is a cone standing on a hemisphere of the same radius. Which sum gives the area to be coloured?",
+     "hint": "The flat faces are joined inside the top.",
+     "opts": [
+      [
+       "Total surface of the hemisphere + total surface of the cone",
+       "MEN-TOP-FLAT"
+      ],
+      [
+       "Curved surface of the hemisphere + curved surface of the cone",
+       null
+      ],
+      [
+       "Surface of a whole sphere + curved surface of the cone",
+       "MEN-TOP-HEMI-2"
+      ],
+      [
+       "Curved surface of the hemisphere + total surface of the cone",
+       "MEN-TOP-FLAT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 8 (p. 257): the top has diameter 3.5 cm. Find the curved surface area of its hemisphere. (Use pi = 22/7.)",
+     "hint": "r = 1.75 cm; curved surface = 2 pi r².",
+     "check": "isclose(2*22/7*1.75**2, 19.25) and isclose(2*22/7*3.5**2, 77) and isclose(22/7*1.75**2, 9.625) and isclose(4*22/7*1.75**2, 38.5)",
+     "opts": [
+      [
+       "19.25 cm²",
+       null
+      ],
+      [
+       "77 cm²",
+       "MEN-TOP-DIAM"
+      ],
+      [
+       "9.625 cm²",
+       "MEN-TOP-HEMI-2"
+      ],
+      [
+       "38.5 cm²",
+       "MEN-TOP-HEMI-2"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 8 (p. 257): the top is 5 cm tall in all and its diameter is 3.5 cm. How tall is the cone part?",
+     "hint": "The hemisphere's part of the height is its radius.",
+     "check": "isclose(5 - 1.75, 3.25) and isclose(5 - 3.5, 1.5) and isclose(sqrt(1.75**2 + 3.25**2), 3.69, abs_tol=0.01)",
+     "opts": [
+      [
+       "5 cm",
+       "MEN-TOP-CONE-H"
+      ],
+      [
+       "1.5 cm",
+       "MEN-TOP-DIAM"
+      ],
+      [
+       "About 3.7 cm",
+       "MEN-TOP-SLANT"
+      ],
+      [
+       "3.25 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 10.2 item 1 (p. 259): a toy is a cone on a hemisphere, both of diameter 6 cm. Find the curved surface area of the hemisphere. (Use pi = 3.14.)",
+     "hint": "r = 3 cm; curved surface = 2 pi r².",
+     "check": "isclose(2*3.14*9, 56.52) and isclose(3.14*9, 28.26) and isclose(3*3.14*9, 84.78) and isclose(2*3.14*36, 226.08)",
+     "opts": [
+      [
+       "28.26 cm²",
+       "MEN-TOP-HEMI-2"
+      ],
+      [
+       "84.78 cm²",
+       "MEN-TOP-FLAT"
+      ],
+      [
+       "226.08 cm²",
+       "MEN-TOP-DIAM"
+      ],
+      [
+       "56.52 cm²",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 10.2 item 1 (p. 259): the cone of the toy has base diameter 6 cm and height 4 cm. Find the curved surface area of the cone. (Use pi = 3.14.)",
+     "hint": "r = 3 cm and l = 5 cm.",
+     "check": "sqrt(3**2 + 4**2) == 5 and isclose(3.14*3*5, 47.1) and isclose(3.14*3*4, 37.68) and isclose(3.14*3*8, 75.36) and isclose(3.14*6*5, 94.2)",
+     "opts": [
+      [
+       "37.68 cm²",
+       "MEN-TOP-SLANT"
+      ],
+      [
+       "75.36 cm²",
+       "MEN-TOP-FLAT"
+      ],
+      [
+       "47.1 cm²",
+       null
+      ],
+      [
+       "94.2 cm²",
+       "MEN-TOP-DIAM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 10.2 item 1 (p. 259): a toy is a cone on a hemisphere, both of diameter 6 cm; the cone is 4 cm high. Find the surface area of the toy. (Use pi = 3.14.)",
+     "hint": "Curved surface of the hemisphere + curved surface of the cone, with l = 5 cm.",
+     "check": "isclose(2*3.14*9 + 3.14*3*5, 103.62) and isclose(3*3.14*9 + 3.14*3*8, 160.14) and isclose(2*3.14*9 + 3.14*3*4, 94.2) and isclose(2*3.14*9 + 3.14*3*8, 131.88)",
+     "opts": [
+      [
+       "160.14 cm²",
+       "MEN-TOP-FLAT"
+      ],
+      [
+       "103.62 cm²",
+       null
+      ],
+      [
+       "94.2 cm²",
+       "MEN-TOP-SLANT"
+      ],
+      [
+       "131.88 cm²",
+       "MEN-TOP-FLAT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A toy is a cone on a hemisphere, both of radius 6 cm. The cone part is 4.5 cm high. Find the curved surface area of the cone part. (Use pi = 22/7.)",
+     "hint": "Find l from r and h, then pi r l; the cone's base is joined to the hemisphere.",
+     "check": "sqrt(6**2 + 4.5**2) == 7.5 and isclose(22/7*6*7.5, 141.43, abs_tol=0.01) and isclose(22/7*6*4.5, 84.86, abs_tol=0.01) and isclose(22/7*6*(7.5 + 6), 254.57, abs_tol=0.01) and isclose(22/7*12*7.5, 282.86, abs_tol=0.01)",
+     "opts": [
+      [
+       "About 84.86 cm²",
+       "MEN-TOP-SLANT"
+      ],
+      [
+       "About 254.57 cm²",
+       "MEN-TOP-FLAT"
+      ],
+      [
+       "About 141.43 cm²",
+       null
+      ],
+      [
+       "About 282.86 cm²",
+       "MEN-TOP-DIAM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Example 8 (p. 257): a top is 5 cm tall in all, and its cone and hemisphere have diameter 3.5 cm. Find the slant height of the cone.",
+     "hint": "First the cone's height (5 - 1.75), then l² = r² + h².",
+     "check": "isclose(sqrt(1.75**2 + 3.25**2), 3.69, abs_tol=0.01) and isclose(sqrt(1.75**2 + 5**2), 5.30, abs_tol=0.01) and isclose(sqrt(3.5**2 + 1.5**2), 3.81, abs_tol=0.01)",
+     "opts": [
+      [
+       "About 5.30 cm",
+       "MEN-TOP-CONE-H"
+      ],
+      [
+       "About 3.69 cm",
+       null
+      ],
+      [
+       "About 3.81 cm",
+       "MEN-TOP-DIAM"
+      ],
+      [
+       "3.25 cm",
+       "MEN-TOP-SLANT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A toy is a cone on a hemisphere, both of radius 6 cm. The toy is 14 cm tall in all. Find its surface area. (Use pi = 3.14.)",
+     "hint": "Cone height = 14 - 6 = 8 cm, so l = 10 cm.",
+     "check": "sqrt(36 + 64) == 10 and isclose(2*3.14*36 + 3.14*6*10, 414.48) and isclose(2*3.14*36 + 3.14*6*sqrt(36 + 196), 513.04, abs_tol=0.01) and isclose(3*3.14*36 + 3.14*6*16, 640.56) and isclose(2*3.14*36 + 3.14*6*8, 376.8)",
+     "opts": [
+      [
+       "414.48 cm²",
+       null
+      ],
+      [
+       "About 513.04 cm²",
+       "MEN-TOP-CONE-H"
+      ],
+      [
+       "640.56 cm²",
+       "MEN-TOP-FLAT"
+      ],
+      [
+       "376.8 cm²",
+       "MEN-TOP-SLANT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Example 8 (p. 257): a top is 5 cm tall in all and has diameter 3.5 cm. Find the area to be coloured, rounding the cone's slant height to one decimal place as the book does. (Use pi = 22/7.)",
+     "hint": "Hemisphere 2 pi r² with r = 1.75; cone height 5 - 1.75; then l and pi r l.",
+     "check": "isclose(2*22/7*1.75**2 + 22/7*1.75*3.7, 39.6) and isclose(19.25 + 22/7*1.75*5, 46.75) and isclose(19.25 + 22/7*1.75*3.25, 37.125) and isclose(3*22/7*1.75**2 + 22/7*1.75*(3.7 + 1.75), 58.85)",
+     "opts": [
+      [
+       "About 39.6 cm²",
+       null
+      ],
+      [
+       "About 46.75 cm²",
+       "MEN-TOP-CONE-H"
+      ],
+      [
+       "About 37.13 cm²",
+       "MEN-TOP-SLANT"
+      ],
+      [
+       "About 58.85 cm²",
+       "MEN-TOP-FLAT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A toy is a cone on a hemisphere, both of radius 3.5 cm. Its surface area is 132 cm². Find the slant height of the cone. (Use pi = 22/7.)",
+     "hint": "Work backwards: 2 pi r² = 77; the rest is pi r l = 11 l.",
+     "check": "isclose(2*22/7*3.5**2, 77) and isclose(22/7*3.5, 11) and isclose((132 - 77)/11, 5) and isclose((132 - 3*22/7*3.5**2)/11, 1.5) and isclose((132 - 22/7*3.5**2)/11, 8.5) and isclose(sqrt(25 - 12.25), 3.57, abs_tol=0.01)",
+     "opts": [
+      [
+       "1.5 cm",
+       "MEN-TOP-FLAT"
+      ],
+      [
+       "8.5 cm",
+       "MEN-TOP-HEMI-2"
+      ],
+      [
+       "5 cm",
+       null
+      ],
+      [
+       "About 3.57 cm",
+       "MEN-TOP-SLANT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A toy is a cone of height 3 cm on a hemisphere, both of radius 4 cm, standing on a table. Divya says its surface area is 2 pi r² + pi r(l + r), because the cone's base is at the bottom. Which judgement is right? (Use pi = 3.14.)",
+     "hint": "Where is the cone's base? Is any flat circle outside the toy?",
+     "check": "sqrt(16 + 9) == 5 and isclose(2*3.14*16 + 3.14*4*5, 163.28) and isclose(2*3.14*16 + 3.14*4*9, 213.52) and isclose(3*3.14*16 + 3.14*4*9, 263.76) and isclose(2*3.14*16 + 3.14*4*3, 138.16)",
+     "opts": [
+      [
+       "Divya is right: the cone's base shows at the bottom, so it is 213.52 cm²",
+       "MEN-TOP-FLAT"
+      ],
+      [
+       "Divya is wrong: both flat circles show, so it is 3 pi r² + pi r(l + r) = 263.76 cm²",
+       "MEN-TOP-FLAT"
+      ],
+      [
+       "Divya is wrong: no circle shows and the cone is 3 cm high, so it is 2 pi r² + pi r h = 138.16 cm²",
+       "MEN-TOP-SLANT"
+      ],
+      [
+       "Divya is wrong: the cone's base sits on the hemisphere's flat face, so no circle shows; it is 2 pi r² + pi r l = 163.28 cm²",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "10.2c",
+   "name": "A cylinder with hemispheres or a cone at its ends: Exercise 10.2 items 2, 3 (the capsule) and 5 (the tank) (p. 259)",
+   "seq": 9,
+   "mistakes": [
+    {
+     "code": "MEN-CAP-LEN",
+     "short": "STEP",
+     "text": "Takes the whole length as the length of the cylinder part (forgets to take off the radii of the rounded ends)"
+    },
+    {
+     "code": "MEN-CAP-ENDS",
+     "short": "CON",
+     "text": "Counts flat circles that are hidden where the hemispheres or the cone are joined to the cylinder"
+    },
+    {
+     "code": "MEN-CAP-ONE-END",
+     "short": "STEP",
+     "text": "Counts only one hemisphere, or takes off only one radius, for an object with two rounded ends"
+    },
+    {
+     "code": "MEN-CAP-DIAM",
+     "short": "CE",
+     "text": "Uses the diameter (the thickness) in place of the radius"
+    },
+    {
+     "code": "MEN-CAP-RATE",
+     "short": "STEP",
+     "text": "Forgets to multiply the area by the cost per m²"
+    },
+    {
+     "code": "MEN-CAP-CONE-SLANT",
+     "short": "CON",
+     "text": "Uses the cone's height for its slant height, or finds l wrongly (r + h, or the square root of r² - h²)"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Exercise 10.2 item 3 (p. 259): a medicine capsule is a cylinder with a hemisphere at each end. Which sum gives its surface area?",
+     "hint": "The flat ends of the cylinder are covered by the hemispheres.",
+     "opts": [
+      [
+       "Curved surface of the cylinder + 2 x total surface of a hemisphere",
+       "MEN-CAP-ENDS"
+      ],
+      [
+       "Total surface of the cylinder + 2 x curved surface of a hemisphere",
+       "MEN-CAP-ENDS"
+      ],
+      [
+       "Curved surface of the cylinder + 2 x curved surface of a hemisphere",
+       null
+      ],
+      [
+       "Curved surface of the cylinder + curved surface of one hemisphere",
+       "MEN-CAP-ONE-END"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 10.2 item 3 (p. 259): a capsule is 14 mm long from end to end and 5 mm thick. How long is its cylinder part?",
+     "hint": "Each rounded end is a hemisphere of radius 2.5 mm.",
+     "check": "14 - 2*2.5 == 9 and 14 - 2*5 == 4 and 14 - 2.5 == 11.5",
+     "opts": [
+      [
+       "9 mm",
+       null
+      ],
+      [
+       "14 mm",
+       "MEN-CAP-LEN"
+      ],
+      [
+       "4 mm",
+       "MEN-CAP-DIAM"
+      ],
+      [
+       "11.5 mm",
+       "MEN-CAP-ONE-END"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A capsule is 5 mm thick. Find the area of its two hemispherical ends together. (Use pi = 22/7.)",
+     "hint": "r = 2.5 mm; two hemispheres make 4 pi r².",
+     "check": "isclose(4*22/7*2.5**2, 78.57, abs_tol=0.01) and isclose(2*22/7*2.5**2, 39.29, abs_tol=0.01) and isclose(4*22/7*5**2, 314.29, abs_tol=0.01) and isclose(6*22/7*2.5**2, 117.86, abs_tol=0.01)",
+     "opts": [
+      [
+       "About 39.29 mm²",
+       "MEN-CAP-ONE-END"
+      ],
+      [
+       "About 78.57 mm²",
+       null
+      ],
+      [
+       "About 314.29 mm²",
+       "MEN-CAP-DIAM"
+      ],
+      [
+       "About 117.86 mm²",
+       "MEN-CAP-ENDS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 10.2 item 2 (p. 259): the cone at one end of the solid has radius 8 cm and height 6 cm. Find its slant height.",
+     "hint": "l² = 8² + 6².",
+     "check": "sqrt(8**2 + 6**2) == 10 and 8 + 6 == 14 and isclose(sqrt(8**2 - 6**2), 5.29, abs_tol=0.01)",
+     "opts": [
+      [
+       "14 cm",
+       "MEN-CAP-CONE-SLANT"
+      ],
+      [
+       "6 cm",
+       "MEN-CAP-CONE-SLANT"
+      ],
+      [
+       "About 5.29 cm",
+       "MEN-CAP-CONE-SLANT"
+      ],
+      [
+       "10 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 10.2 item 2 (p. 259): the cylinder part of the solid has radius 8 cm and height 10 cm, with a hemisphere at one end and a cone at the other. Find the curved surface area of the cylinder part. (Use pi = 3.14.)",
+     "hint": "2 pi r h; the ends are covered.",
+     "check": "isclose(2*3.14*8*10, 502.4) and isclose(502.4 + 2*3.14*64, 904.32) and isclose(2*3.14*16*10, 1004.8) and isclose(502.4 + 3.14*64, 703.36)",
+     "opts": [
+      [
+       "904.32 cm²",
+       "MEN-CAP-ENDS"
+      ],
+      [
+       "1004.8 cm²",
+       "MEN-CAP-DIAM"
+      ],
+      [
+       "703.36 cm²",
+       "MEN-CAP-ENDS"
+      ],
+      [
+       "502.4 cm²",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 10.2 item 3 (p. 259): a capsule is 14 mm long from end to end and 5 mm thick. Find its surface area. (Use pi = 22/7.)",
+     "hint": "Cylinder part 9 mm long, r = 2.5 mm: 2 pi r(9) + 4 pi r².",
+     "check": "isclose(2*22/7*2.5*9 + 4*22/7*2.5**2, 220) and isclose(2*22/7*2.5*14 + 4*22/7*2.5**2, 298.57, abs_tol=0.01) and isclose(220 + 2*22/7*2.5**2, 259.29, abs_tol=0.01) and isclose(2*22/7*2.5*9 + 2*22/7*2.5**2, 180.71, abs_tol=0.01)",
+     "opts": [
+      [
+       "About 298.57 mm²",
+       "MEN-CAP-LEN"
+      ],
+      [
+       "About 259.29 mm²",
+       "MEN-CAP-ENDS"
+      ],
+      [
+       "About 180.71 mm²",
+       "MEN-CAP-ONE-END"
+      ],
+      [
+       "220 mm²",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 10.2 item 2 (p. 259): a solid is a cylinder of radius 8 cm and height 10 cm with a hemisphere at one end and a cone of height 6 cm at the other, all of radius 8 cm. Find its total surface area. (Use pi = 3.14.)",
+     "hint": "Hemisphere 2 pi r² + cylinder 2 pi r h + cone pi r l, with l = 10 cm.",
+     "check": "isclose(2*3.14*64 + 2*3.14*8*10 + 3.14*8*10, 1155.52) and isclose(2*3.14*64 + 2*3.14*8*10 + 3.14*8*6, 1055.04) and isclose(1155.52 + 2*3.14*64, 1557.44) and isclose(3*3.14*64 + 2*3.14*8*10 + 3.14*8*10, 1356.48)",
+     "opts": [
+      [
+       "1055.04 cm²",
+       "MEN-CAP-CONE-SLANT"
+      ],
+      [
+       "1557.44 cm²",
+       "MEN-CAP-ENDS"
+      ],
+      [
+       "1155.52 cm²",
+       null
+      ],
+      [
+       "1356.48 cm²",
+       "MEN-CAP-ENDS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 10.2 item 5 (p. 259), taking 8 m as the length of the whole tank from end to end: a water tank is a cylinder with a hemisphere at each end, of outer diameter 1.4 m. Find its outer surface area. (Use pi = 22/7.)",
+     "hint": "r = 0.7 m; the cylinder part is 8 - 1.4 = 6.6 m long.",
+     "check": "isclose(2*22/7*0.7*6.6 + 4*22/7*0.49, 35.2) and isclose(2*22/7*0.7*8 + 4*22/7*0.49, 41.36) and isclose(2*22/7*0.7*6.6 + 2*22/7*0.49, 32.12) and isclose(2*22/7*1.4*5.2 + 4*22/7*1.96, 70.4)",
+     "opts": [
+      [
+       "41.36 m²",
+       "MEN-CAP-LEN"
+      ],
+      [
+       "32.12 m²",
+       "MEN-CAP-ONE-END"
+      ],
+      [
+       "70.4 m²",
+       "MEN-CAP-DIAM"
+      ],
+      [
+       "35.2 m²",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A tank is a cylinder with a hemisphere at each end. It is 10 m long from end to end and 2.8 m across. Painting the outside costs Rs 15 per m². Find the cost. (Use pi = 22/7.)",
+     "hint": "r = 1.4 m; cylinder part 10 - 2.8 = 7.2 m; area = 2 pi r(7.2) + 4 pi r².",
+     "check": "isclose(2*22/7*1.4*7.2 + 4*22/7*1.96, 88) and isclose(88*15, 1320) and isclose((2*22/7*1.4*10 + 4*22/7*1.96)*15, 1689.6) and isclose((2*22/7*2.8*4.4 + 4*22/7*2.8**2)*15, 2640)",
+     "opts": [
+      [
+       "Rs 1689.60",
+       "MEN-CAP-LEN"
+      ],
+      [
+       "Rs 88",
+       "MEN-CAP-RATE"
+      ],
+      [
+       "Rs 2640",
+       "MEN-CAP-DIAM"
+      ],
+      [
+       "Rs 1320",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A capsule of radius 3.5 mm (a cylinder with a hemisphere at each end) has surface area 352 mm². Find its length from end to end. (Use pi = 22/7.)",
+     "hint": "Work backwards: 2 pi r h + 4 pi r² = 22h + 154 = 352 gives the cylinder part; then add the two radii.",
+     "check": "isclose(2*22/7*3.5, 22) and isclose(4*22/7*3.5**2, 154) and isclose((352 - 154)/22 + 7, 16) and isclose((352 - 154)/22, 9) and isclose((352 - 154 - 77)/22 + 7, 12.5) and isclose((352 - 77)/22 + 7, 19.5)",
+     "opts": [
+      [
+       "9 mm",
+       "MEN-CAP-LEN"
+      ],
+      [
+       "12.5 mm",
+       "MEN-CAP-ENDS"
+      ],
+      [
+       "16 mm",
+       null
+      ],
+      [
+       "19.5 mm",
+       "MEN-CAP-ONE-END"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A solid is a cylinder of radius 6 cm and height 12 cm with a hemisphere at one end and a cone of height 8 cm at the other, all of radius 6 cm. Find its total surface area. (Use pi = 3.14.)",
+     "hint": "Hemisphere 2 pi r² + cylinder 2 pi r h + cone pi r l; find l first.",
+     "check": "sqrt(36 + 64) == 10 and isclose(2*3.14*36 + 2*3.14*6*12 + 3.14*6*10, 866.64) and isclose(2*3.14*36 + 2*3.14*6*12 + 3.14*6*8, 828.96) and isclose(866.64 + 2*3.14*36, 1092.72) and isclose(866.64 + 3.14*36, 979.68)",
+     "opts": [
+      [
+       "866.64 cm²",
+       null
+      ],
+      [
+       "828.96 cm²",
+       "MEN-CAP-CONE-SLANT"
+      ],
+      [
+       "1092.72 cm²",
+       "MEN-CAP-ENDS"
+      ],
+      [
+       "979.68 cm²",
+       "MEN-CAP-ENDS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A capsule is 20 mm long from end to end and 6 mm thick. Kiran says its surface area is 2 pi r(20) + 4 pi r². Which judgement is right? (Use pi = 22/7.)",
+     "hint": "How long is the cylinder part once the rounded ends are taken off?",
+     "check": "isclose(2*22/7*3*14 + 4*22/7*9, 377.14, abs_tol=0.01) and isclose(2*22/7*3*20 + 4*22/7*9, 490.29, abs_tol=0.01) and isclose(2*22/7*3*17 + 4*22/7*9, 433.71, abs_tol=0.01) and isclose(2*22/7*3*20 + 6*22/7*9, 546.86, abs_tol=0.01)",
+     "opts": [
+      [
+       "Kiran is right: it is about 490.29 mm²",
+       "MEN-CAP-LEN"
+      ],
+      [
+       "Kiran is wrong: the cylinder part is 20 - 6 = 14 mm, so it is about 377.14 mm²",
+       null
+      ],
+      [
+       "Kiran is wrong: the cylinder part is 20 - 3 = 17 mm, so it is about 433.71 mm²",
+       "MEN-CAP-ONE-END"
+      ],
+      [
+       "Kiran is wrong: the cylinder's two flat ends must be added, so it is about 546.86 mm²",
+       "MEN-CAP-ENDS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "10.2d",
+   "name": "Unequal joins and pieces taken out: the rocket (Example 9), two cubes (Exercise 10.2 item 4), a hemisphere cut from a cube (item 7), hemispheres scooped from a cylinder (item 8), the golf ball (Optional Exercise item 1)",
+   "seq": 10,
+   "mistakes": [
+    {
+     "code": "MEN-CUT-RING",
+     "short": "STEP",
+     "text": "Forgets the ring of the cone's base that shows round a narrower cylinder, or counts the whole base circle, or adds the cylinder's circle"
+    },
+    {
+     "code": "MEN-CUT-HOLLOW",
+     "short": "CON",
+     "text": "For a hollow scooped out, only takes away the flat circle and forgets the curved hollow, or adds the hollow without taking away the circle"
+    },
+    {
+     "code": "MEN-CUT-FACES",
+     "short": "STEP",
+     "text": "Gets the faces wrong: counts faces that are joined or scooped away, or leaves out a face that still shows (the bottom of the rocket)"
+    },
+    {
+     "code": "MEN-CUT-COUNT",
+     "short": "STEP",
+     "text": "Forgets to multiply by the number of pieces (two cubes, two ends, 150 dimples)"
+    },
+    {
+     "code": "MEN-CUT-HEIGHT",
+     "short": "STEP",
+     "text": "Uses a wrong length for a part: the whole height of the rocket for its cylinder, or shortens the cylinder by the depth of the hollows"
+    },
+    {
+     "code": "MEN-CUT-DIAM",
+     "short": "CE",
+     "text": "Uses the diameter in place of the radius"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 10.2 item 4 (p. 259): two cubes, each of volume 64 cm³, are joined end to end. Find the surface area of the cuboid formed.",
+     "hint": "Each cube has side 4 cm; the cuboid is 8 cm x 4 cm x 4 cm.",
+     "check": "4**3 == 64 and 2*(8*4 + 4*4 + 4*8) == 160 and 2*6*16 == 192 and 192 - 16 == 176 and 6*16 == 96",
+     "opts": [
+      [
+       "192 cm²",
+       "MEN-CUT-FACES"
+      ],
+      [
+       "176 cm²",
+       "MEN-CUT-FACES"
+      ],
+      [
+       "160 cm²",
+       null
+      ],
+      [
+       "96 cm²",
+       "MEN-CUT-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Example 9 (p. 258): the rocket's cone (radius 2.5 cm) stands on a narrower cylinder (radius 1.5 cm). Its orange area is pi r l + pi r² - pi r1². Why is pi r1² taken away?",
+     "hint": "Look at the cone's base from below.",
+     "opts": [
+      [
+       "It should not be taken away: the cylinder sits below the cone, so the whole base, ring and middle, still shows",
+       "MEN-CUT-RING"
+      ],
+      [
+       "Too little is taken away: the cylinder hides the middle circle and the ring as well, so all of pi r² should go",
+       "MEN-CUT-RING"
+      ],
+      [
+       "The cylinder covers a circle of radius r1 in the middle of the cone's base; only the ring around it shows",
+       null
+      ],
+      [
+       "It removes the cylinder's own bottom circle of radius r1, which stands on the ground and does not show",
+       "MEN-CUT-FACES"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 10.2 item 8 (p. 259): a hemisphere of radius 3.5 cm is scooped out of each end of a solid cylinder. Find the area of the two curved hollows together. (Use pi = 22/7.)",
+     "hint": "Each hollow is the curved surface of a hemisphere, 2 pi r².",
+     "check": "isclose(2*2*22/7*3.5**2, 154) and isclose(2*22/7*3.5**2, 77) and isclose(2*2*22/7*7**2, 616) and isclose(2*3*22/7*3.5**2, 231)",
+     "opts": [
+      [
+       "154 cm²",
+       null
+      ],
+      [
+       "77 cm²",
+       "MEN-CUT-COUNT"
+      ],
+      [
+       "616 cm²",
+       "MEN-CUT-DIAM"
+      ],
+      [
+       "231 cm²",
+       "MEN-CUT-HOLLOW"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 10.2 item 8 (p. 259): the cylinder is 10 cm high with base radius 3.5 cm. Find the curved surface area of the cylinder (the outside, not the ends). (Use pi = 22/7.)",
+     "hint": "2 pi r h with the full height.",
+     "check": "isclose(2*22/7*3.5*10, 220) and isclose(220 + 2*22/7*3.5**2, 297) and isclose(2*22/7*7*10, 440) and isclose(2*22/7*3.5*3, 66)",
+     "opts": [
+      [
+       "297 cm²",
+       "MEN-CUT-FACES"
+      ],
+      [
+       "440 cm²",
+       "MEN-CUT-DIAM"
+      ],
+      [
+       "66 cm²",
+       "MEN-CUT-HEIGHT"
+      ],
+      [
+       "220 cm²",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Optional Exercise item 1 (p. 272): a golf ball has small hemispherical dimples (hollows). How does each dimple change the outside surface of the ball?",
+     "hint": "A dimple takes away a small flat circle and puts a curved hollow in its place.",
+     "opts": [
+      [
+       "It takes away a circle pi r² and adds nothing, so the surface shrinks by pi r²",
+       "MEN-CUT-HOLLOW"
+      ],
+      [
+       "It takes away a circle pi r² and adds a hollow pi r², so the surface stays the same",
+       "MEN-CUT-HOLLOW"
+      ],
+      [
+       "It takes away nothing and adds a hollow 2 pi r², so the surface grows by 2 pi r²",
+       "MEN-CUT-HOLLOW"
+      ],
+      [
+       "It takes away a circle pi r² and adds a hollow 2 pi r², so the surface grows by pi r²",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Example 9 (p. 258): the rocket's cone has base radius 2.5 cm and slant height 6.5 cm; it stands on a cylinder of radius 1.5 cm. Find the orange area, pi r l + pi r² - pi r1². (Use pi = 3.14.)",
+     "hint": "3.14 x (2.5 x 6.5 + 6.25 - 2.25).",
+     "check": "isclose(3.14*(2.5*6.5 + 6.25 - 2.25), 63.585) and isclose(3.14*(2.5*6.5 + 6.25), 70.65) and isclose(3.14*2.5*6.5, 51.025) and isclose(3.14*(2.5*6.5 + 6.25 + 2.25), 77.715)",
+     "opts": [
+      [
+       "70.65 cm²",
+       "MEN-CUT-RING"
+      ],
+      [
+       "63.585 cm²",
+       null
+      ],
+      [
+       "51.025 cm²",
+       "MEN-CUT-RING"
+      ],
+      [
+       "77.715 cm²",
+       "MEN-CUT-RING"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Example 9 (p. 258): the rocket is 26 cm tall and its cone is 6 cm tall. Its cylinder has base diameter 3 cm and its bottom shows. Find the yellow area, the curved surface of the cylinder and its bottom circle. (Use pi = 3.14.)",
+     "hint": "Cylinder height 26 - 6 = 20 cm, r1 = 1.5 cm: 2 pi r1 h1 + pi r1².",
+     "check": "isclose(2*3.14*1.5*20 + 3.14*1.5**2, 195.465) and isclose(2*3.14*1.5*26 + 3.14*1.5**2, 251.985) and isclose(2*3.14*3*20 + 3.14*9, 405.06) and isclose(2*3.14*1.5*20, 188.4)",
+     "opts": [
+      [
+       "251.985 cm²",
+       "MEN-CUT-HEIGHT"
+      ],
+      [
+       "405.06 cm²",
+       "MEN-CUT-DIAM"
+      ],
+      [
+       "188.4 cm²",
+       "MEN-CUT-FACES"
+      ],
+      [
+       "195.465 cm²",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 10.2 item 7 (p. 259), with numbers: a hemisphere of diameter 14 cm is cut out of one face of a cube of side 14 cm. Find the total surface area of what is left. (Use pi = 22/7.)",
+     "hint": "6 x 14² - pi r² (the hole) + 2 pi r² (the hollow), with r = 7.",
+     "check": "isclose(6*196 - 22/7*49 + 2*22/7*49, 1330) and isclose(6*196 - 22/7*49, 1022) and isclose(6*196 + 2*22/7*49, 1484) and isclose(6*196 + 22/7*196, 1792)",
+     "opts": [
+      [
+       "1330 cm²",
+       null
+      ],
+      [
+       "1022 cm²",
+       "MEN-CUT-HOLLOW"
+      ],
+      [
+       "1484 cm²",
+       "MEN-CUT-HOLLOW"
+      ],
+      [
+       "1792 cm²",
+       "MEN-CUT-DIAM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 10.2 item 8 (p. 259): a solid cylinder is 10 cm high with base radius 3.5 cm, and a hemisphere of radius 3.5 cm is scooped out of each end. Find the total surface area of the article. (Use pi = 22/7.)",
+     "hint": "Curved outside 2 pi r h + two hollows 2 x 2 pi r²; the flat ends are gone.",
+     "check": "isclose(2*22/7*3.5*10 + 4*22/7*3.5**2, 374) and isclose(2*22/7*3.5*10 + 2*22/7*3.5**2 + 4*22/7*3.5**2, 451) and isclose(220 + 77, 297) and isclose(220 - 77, 143)",
+     "opts": [
+      [
+       "451 cm²",
+       "MEN-CUT-FACES"
+      ],
+      [
+       "297 cm²",
+       "MEN-CUT-COUNT"
+      ],
+      [
+       "374 cm²",
+       null
+      ],
+      [
+       "143 cm²",
+       "MEN-CUT-HOLLOW"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Optional Exercise item 1 (p. 272): a golf ball has diameter 4.1 cm and 150 hemispherical dimples, each of radius 2 mm. Find the surface area that is exposed to the surroundings. (Use pi = 22/7.)",
+     "hint": "R = 2.05 cm, r = 0.2 cm. Sphere 4 pi R², then each dimple adds 2 pi r² - pi r² = pi r².",
+     "check": "isclose(22/7*(4*2.05**2 + 150*0.2**2), 71.69, abs_tol=0.005) and isclose(22/7*(4*2.05**2 - 150*0.2**2), 33.97, abs_tol=0.005) and isclose(22/7*(4*2.05**2 + 0.2**2), 52.96, abs_tol=0.005) and isclose(22/7*(4*4.1**2 + 150*0.2**2), 230.18, abs_tol=0.005)",
+     "opts": [
+      [
+       "About 33.97 cm²",
+       "MEN-CUT-HOLLOW"
+      ],
+      [
+       "About 52.96 cm²",
+       "MEN-CUT-COUNT"
+      ],
+      [
+       "About 71.69 cm²",
+       null
+      ],
+      [
+       "About 230.18 cm²",
+       "MEN-CUT-DIAM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Three cubes, each of side 3 cm, are joined in a row to make a cuboid. Find its surface area.",
+     "hint": "The cuboid is 9 cm x 3 cm x 3 cm; or count the hidden faces (two joins, two faces each).",
+     "check": "2*(9*3 + 3*3 + 9*3) == 126 and 3*6*9 == 162 and 162 - 2*9 == 144 and 2*(6*3 + 3*3 + 6*3) == 90",
+     "opts": [
+      [
+       "162 cm²",
+       "MEN-CUT-FACES"
+      ],
+      [
+       "126 cm²",
+       null
+      ],
+      [
+       "144 cm²",
+       "MEN-CUT-FACES"
+      ],
+      [
+       "90 cm²",
+       "MEN-CUT-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A toy rocket has a cone of base radius 3 cm and slant height 5 cm on a cylinder of radius 2 cm. Anil paints the cone part red and says the red area is pi r l = 47.1 cm². Which judgement is right? (Use pi = 3.14.)",
+     "hint": "Look at the cone's base from below: what part of it does the cylinder not cover?",
+     "check": "isclose(3.14*3*5, 47.1) and isclose(3.14*3*5 + 3.14*(9 - 4), 62.8) and isclose(3.14*3*5 + 3.14*9, 75.36) and isclose(3.14*3*5 + 3.14*9 + 3.14*4, 87.92)",
+     "opts": [
+      [
+       "Anil is wrong: a ring of the cone's base shows round the cylinder, so it is 47.1 + 3.14 x (9 - 4) = 62.8 cm²",
+       null
+      ],
+      [
+       "Anil is right: the cylinder hides the whole base of the cone, so it is 47.1 cm²",
+       "MEN-CUT-RING"
+      ],
+      [
+       "Anil is wrong: the whole base of the cone shows, so it is 47.1 + 28.26 = 75.36 cm²",
+       "MEN-CUT-RING"
+      ],
+      [
+       "Anil is wrong: the base and the cylinder's circle both show, so it is 87.92 cm²",
+       "MEN-CUT-RING"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -37,10 +37,10 @@ Think and Discuss item; only the worked examples have printed answers.
 | A | 4 | 10.1d | Right circular cone: slant height, curved and total surface, volume (Example 1; Exercise 10.1 items 1, 3, 5, 8, 9) | 12 questions drafted |
 | A | 5 | 10.1e | Sphere and hemisphere: surface areas and volumes (Examples 4, 6, 7) | 12 questions drafted |
 | A | 6 | 10.1f | Sphere, cylinder and cone with the same radius and height: ratios (Example 3; Exercise 10.1 items 4 and 6; Exercise 10.2 item 6; Think and Discuss p. 256) | 12 questions drafted |
-| B | 7 | 10.2a | Why surface areas do not simply add: the hidden faces; Saniya's toy, the tanker, the cone-and-hemisphere toy (pp. 255-256) | to do |
-| B | 8 | 10.2b | A cone on a hemisphere: the top of Example 8, Exercise 10.2 item 1 | to do |
-| B | 9 | 10.2c | A cylinder with hemispheres or a cone at its ends: Exercise 10.2 items 2, 3 (capsule) and 5 (tank) | to do |
-| B | 10 | 10.2d | Unequal joins and pieces taken out: the rocket (Example 9), two cubes (item 4), a hemisphere cut from a cube (item 7), hemispheres scooped from a cylinder (item 8), the golf ball (Optional item 1) | to do |
+| B | 7 | 10.2a | Why surface areas do not simply add: the hidden faces; Saniya's toy, the tanker, the cone-and-hemisphere toy (pp. 255-256) | 12 questions drafted |
+| B | 8 | 10.2b | A cone on a hemisphere: the top of Example 8, Exercise 10.2 item 1 | 12 questions drafted |
+| B | 9 | 10.2c | A cylinder with hemispheres or a cone at its ends: Exercise 10.2 items 2, 3 (capsule) and 5 (tank) | 12 questions drafted |
+| B | 10 | 10.2d | Unequal joins and pieces taken out: the rocket (Example 9), two cubes (item 4), a hemisphere cut from a cube (item 7), hemispheres scooped from a cylinder (item 8), the golf ball (Optional item 1) | 12 questions drafted |
 | C | 11 | 10.3a | Volumes add: the shed, the air left after machinery and workers; the iron pillar and its weight (p. 260; Exercise 10.3 item 1) | to do |
 | C | 12 | 10.3b | Toys of three solids and sharing out: Examples 10 and 11; Exercise 10.3 item 2 | to do |
 | C | 13 | 10.3c | Volume taken away: the pencil (Example 13), conical holes (item 5), the pen stand (item 7), the largest cone from a cube (item 3) | to do |
@@ -107,3 +107,54 @@ For a teacher to confirm from the printed book:
 8. Every name in the questions (Ravi, Meena, Raju, Lalitha, Sita, Gita, Hari, Chandu) is ours.
 9. For the quiz picker: 10.1c questions 5 and 6 (one rod, 50 rods), 10.1d questions 4 and 6 (one cap, 10 caps) and
    10.1d questions 9 and 10 (the same rice heap) go together; 10.1f questions 2 and 3 lead to question 5.
+
+## Block B briefs
+
+Textbook facts used (pp. 255-259, 272): the ice-cream cone and the tanker (a cylinder with a hemisphere at each end);
+TSA of the tanker = CSA of one hemisphere + CSA of the cylinder + CSA of the other hemisphere; Think and Discuss: Saniya's
+toy, a cone on a cylinder of the same radius, and her claim that its TSA is the sum of the two TSAs (no answer printed);
+a cone and a hemisphere of the same radius joined at their flat faces: TSA of the toy = CSA of the hemisphere + CSA of the
+cone; Example 8 (a top, a cone on a hemisphere, 5 cm tall in all, diameter 3.5 cm: hemisphere 19.25 cm², cone height
+3.25 cm, slant height about 3.7 cm, cone 20.35 cm², total about 39.6 cm²; the book notes that this is not the sum of the
+two TSAs); Example 9 (the rocket: cone of base diameter 5 cm and height 6 cm on a cylinder of base diameter 3 cm, 26 cm
+tall in all, pi = 3.14: l = 6.5 cm, orange pi r l + pi r² - pi r1² = 63.585 cm², yellow 2 pi r1 h1 + pi r1² = 195.465 cm²);
+Exercise 10.2 items 1 (cone on hemisphere, diameter 6 cm, cone height 4 cm), 2 (radius 8 cm, cylinder 10 cm, cone 6 cm),
+3 (capsule 14 mm long, 5 mm thick), 4 (two cubes of 64 cm³), 5 (tank, diameter 1.4 m, length 8 m, Rs 20 per m²),
+7 (a hemisphere cut from a face of a cube, diameter = side), 8 (hemispheres scooped from the ends of a cylinder of height
+10 cm and radius 3.5 cm); Optional Exercise item 1 (golf ball, diameter 4.1 cm, 150 dimples of radius 2 mm); What we have
+discussed (volumes add; surface areas do not).
+
+Core ideas and must-knows:
+- 10.2a: count only the faces you can touch from outside; each join hides two faces (one from each solid); volumes still
+  add; a closed store still has its bottom.
+- 10.2b: the cone's height is the whole height minus the hemisphere's radius; l from r and that height; area =
+  2 pi r² + pi r l, with no flat circle.
+- 10.2c: the cylinder part is the whole length minus the two radii; area = 2 pi r h + 4 pi r² for two rounded ends;
+  multiply by the rate last; work backwards from an area to the length.
+- 10.2d: a narrower cylinder leaves a ring pi(r² - r1²) of the cone's base showing; a scooped hollow takes away pi r² and
+  adds 2 pi r² (net + pi r²); each join of cubes hides two faces; count every hollow.
+
+Named mistakes: in the batch file `batches/class10_mathematics_ch10_blockB.json` (4 for 10.2a, 5 for 10.2b, 6 for 10.2c,
+6 for 10.2d), each with its detailed code and the Mathematics short code.
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 10.2, the Think and Discuss on p. 255 or the Optional Exercise. The
+   answers used are worked out here: item 1: 103.62 cm²; item 2: 1155.52 cm²; item 3: 220 mm²; item 4: 160 cm²;
+   item 5: 35.2 m² and Rs 704 (see point 2); item 7 with side 14 cm: 1330 cm² (in general 6a² + pi a²/4); item 8: 374 cm²;
+   Optional item 1: about 71.69 cm² (pi = 22/7). Saniya is wrong: two circles are hidden.
+2. Exercise 10.2 item 5 does not say online whether 8 m is the whole tank or only its cylinder part. The question says
+   "the whole tank from end to end" (35.2 m²); if the book's figure shows 8 m as the cylinder part the answer is
+   41.36 m² (Rs 827.20), which is a wrong option in 10.2c question 8. Hold that question back if the book differs.
+3. Exercise 10.2 item 3 is read as 14 mm from end to end and 5 mm across (the usual capsule figure); items 7 and 8 have
+   figures and are asked in words; item 7 is given our own side, 14 cm.
+4. Example 8: the slant height is 3.69 cm and the book rounds it to 3.7 cm; 10.2b question 8 gives 3.69 and question 10
+   rounds as the book does (39.6 cm²).
+5. Optional item 1 is read as: the exposed surface is the ball's surface with each dimple's circle replaced by its curved
+   hollow (each dimple adds pi r²).
+6. Our own questions beyond the book's items, all recomputed by the checker: Saniya's toy with numbers, the two
+   hemispheres made into a ball, the tanker 5 m long, the small cube on the big cube, the grain store, the two cubes of
+   54 cm², the three cubes in a row, the toys of radius 6 cm and 4 cm, the tank 10 m long, the capsule worked backwards,
+   the capsule 20 mm long, the solid with a cone of height 8 cm, the red rocket.
+7. Every name in the questions (Ravi, Lata, Kavi, Arjun, Divya, Kiran, Anil) is ours; Saniya is the book's.
+8. For the quiz picker: 10.2b question 6 is questions 4 and 5 added; 10.2d question 9 is questions 3 and 4 added; 10.2c
+   questions 3, 6 and 12 all use the capsule rule, and question 8 leads to the cost in item 5.
