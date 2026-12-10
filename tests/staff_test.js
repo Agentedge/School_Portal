@@ -100,5 +100,15 @@ const type=async(el,label,v)=>{ const i=el.querySelector('input[aria-label="'+la
   assert.ok(v.el.textContent.includes('Only the principal') && btn(v.el,'Mathematics').getAttribute('aria-pressed')==='false' && v.toasts.length===0);
   db=mk(world(),()=>({__down:true})); v=await mount(db); await click(v.el,'Change Ms Manjula'); await click(v.el,'Give a login'); assert.ok(v.el.textContent.includes('could not be reached'));
   console.log('6 ok  class view shows gaps, to-confirm list, refusals and a down service are shown plainly');
+  w=world(); db=mk(w,(b)=>b.action==='student_slips'?{slips:[{student_id:'x1',name:'Asha Rao',roll_number:'1',class:'6',section:'A',login_id:'AR1001',password:'Kite-4827'},{student_id:'x2',name:'Bala K',roll_number:null,class:'6',section:'A',login_id:'BK1002',password:'Lamp-3956'}],failed:0}:{error:'x'});
+  const rpc0=db.rpc; db.rpc=(n,a)=>n==='staff_student_login_summary'?(db.calls.push([n,a]),Promise.resolve({data:[{class:'6',section:'A',students:2,with_login:2,signed_in:0},{class:'6',section:'B',students:3,with_login:0,signed_in:0}],error:null})):rpc0(n,a);
+  v=await mount(db); await click(v.el,'Student logins'); assert.ok(v.el.textContent.includes('2 of 5 students have a login. 0 have signed in'));
+  await pick(v.el,'Class for logins','6|B'); assert.ok(btn(v.el,'Make login slips for 6B').disabled,'no slips for a class with no logins');
+  await pick(v.el,'Class for logins','6|A'); await click(v.el,'Make login slips for 6A'); assert.equal(db.fn.length,0,'nothing happens on the first tap');
+  assert.ok(v.el.textContent.includes('Any password given earlier stops working')); await click(v.el,'Yes, make the slips');
+  assert.deepEqual(db.fn[0],['staff-admin',{action:'student_slips',class:'6',section:'A'}]);
+  t=v.el.textContent; assert.ok(t.includes('Login slips: Class 6-A (2)') && t.includes('1. Asha Rao') && t.includes('AR1001') && t.includes('Kite-4827') && t.includes('Lamp-3956') && t.includes('not shown again'));
+  await click(v.el,'Teachers'); await click(v.el,'Student logins'); assert.ok(!v.el.textContent.includes('Kite-4827'),'slips are gone after leaving the view');
+  console.log('7 ok  student logins: counts per class, slips need a second tap, shown once');
   console.log('staff screen: all checks pass'); process.exit(0);
 })().catch(e=>{ console.error('FAIL',e); process.exit(1); });

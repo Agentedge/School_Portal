@@ -6,7 +6,9 @@
 //     { action: "password", teacher_id }                             -> new password for a teacher's own login
 //     { action: "remove", teacher_id }                               -> switch the teacher off (records are kept)
 //     { action: "restore", teacher_id }                              -> switch the teacher back on
-//   A new password is returned once, to be handed to the teacher. It is not stored anywhere readable.
+//     { action: "student_slips", class, section }                    -> a new password for every student of one class
+//     { action: "student_password", student_id }                     -> a new password for one student
+//   A new password is returned once, to be handed over on paper. It is not stored anywhere readable.
 //
 // Refusals come back as { error } with status 200, so the screen can show the reason.
 // Only a signed-in principal is served. A login that is not a teacher's own (the shared test logins)
@@ -21,6 +23,11 @@ const CORS = {
 };
 function reply(status: number, body: unknown) {
   return new Response(JSON.stringify(body), { status, headers: { ...CORS, "Content-Type": "application/json" } });
+}
+function studentPassword(): string {
+  const up = "ABCDEFGHJKLMNPQRSTUVWXYZ", low = "abcdefghijkmnpqrstuvwxyz", dig = "23456789";
+  const b = new Uint32Array(8); crypto.getRandomValues(b);
+  return up[b[0] % up.length] + low[b[1] % low.length] + low[b[2] % low.length] + low[b[3] % low.length] + "-" + dig[b[4] % 8] + dig[b[5] % 8] + dig[b[6] % 8] + dig[b[7] % 8];
 }
 function newPassword(): string {
   const up = "ABCDEFGHJKLMNPQRSTUVWXYZ", low = "abcdefghijkmnpqrstuvwxyz", dig = "23456789";
@@ -73,6 +80,25 @@ Deno.serve(async (req) => {
         p_honorific: text(body.honorific, 10) || null, p_phone: text(body.phone, 20) || null, p_login_id: lg.login_id, p_auth_user_id: lg.auth_id, p_actor: actor });
       if (saved.error) { await admin.auth.admin.deleteUser(lg.auth_id as string); return reply(200, { error: saved.error.message }); }
       return reply(200, { teacher_id: saved.data, login_id: lg.login_id, password: lg.password });
+    }
+
+    if (action === "student_slips" || action === "student_password") {
+      const one = action === "student_password";
+      if (one && !isId(body.student_id)) return reply(200, { error: "Pick a student." });
+      const cls = text(body["class"], 12), sec = text(body.section, 4);
+      if (!one && (!cls || !sec)) return reply(200, { error: "Pick a class." });
+      const list = await admin.rpc("staff_class_logins", { p_class: one ? null : cls, p_section: one ? null : sec, p_student: one ? body.student_id : null });
+      if (list.error) return reply(200, { error: list.error.message });
+      const rows: any[] = list.data || [];
+      if (!rows.length) return reply(200, { error: one ? "This student has no login." : "No student in this class has a login." });
+      const slips: any[] = []; let failed = 0;
+      for (const r of rows) {
+        const password = studentPassword();
+        const up = await admin.auth.admin.updateUserById(r.auth_user_id, { password });
+        if (up.error) { failed++; continue; }
+        slips.push({ student_id: r.student_id, name: r.name, roll_number: r.roll_number, class: r["class"], section: r.section, login_id: r.login_id, password });
+      }
+      return reply(200, { slips, failed });
     }
 
     if (!isId(body && body.teacher_id)) return reply(200, { error: "Pick a teacher." });

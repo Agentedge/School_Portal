@@ -5834,6 +5834,9 @@ function StaffScreen({ showToast }) {
   const [form, setForm] = useState({ honorific:"Ms", first_name:"", last_name:"", phone:"" });
   const [newSubject, setNewSubject] = useState("");
   const [sureRemove, setSureRemove] = useState(false);
+  const [logins, setLogins] = useState(null);         // per class: students, with a login, ever signed in
+  const [slips, setSlips] = useState(null);           // login slips of one class, shown once
+  const [sureSlips, setSureSlips] = useState(false);
   const say = (m)=>{ setNote(m); if (showToast) showToast(m); };
   const load = async ()=>{
     const res = await dayRpc("staff_overview");
@@ -5841,6 +5844,21 @@ function StaffScreen({ showToast }) {
     setErr(""); setData(res.data || {}); return true;
   };
   useEffect(()=>{ load(); }, []);
+  const loadLogins = async ()=>{
+    const res = await dayRpc("staff_student_login_summary");
+    if (res.error) { console.error("[student logins]", res.error); setErr(dbErrText(res.error)); return; }
+    setLogins(res.data || []);
+  };
+  useEffect(()=>{ if (view === "students" && !logins) loadLogins(); }, [view]);
+  const makeSlips = async (cls, section)=>{
+    if (busy) return;
+    setBusy("slips"); setErr(""); setNote(""); setSlips(null); setSureSlips(false);
+    const out = await staffService({ action:"student_slips", class:cls, section });
+    setBusy("");
+    if (out.error) { setErr(out.error); return; }
+    setSlips({ cls, section, rows:out.slips || [], failed:Number(out.failed || 0) });
+    await loadLogins();
+  };
   const d = data || {};
   const sections = d.sections || [], subjects = d.subjects || [], teachers = d.teachers || [], flags = d.flags || [];
   const call = async (key, name, args, done)=>{
@@ -5860,13 +5878,13 @@ function StaffScreen({ showToast }) {
     return out;
   };
   const tab = (id, label)=>(
-    <button key={id} onClick={()=>{ setView(id); setOpenId(null); setErr(""); setNote(""); setSecret(null); setSureRemove(false); }}
+    <button key={id} onClick={()=>{ setView(id); setOpenId(null); setErr(""); setNote(""); setSecret(null); setSureRemove(false); setSlips(null); setSureSlips(false); }}
       style={{ minHeight:44, padding:"8px 12px", borderRadius:10, cursor:"pointer", fontFamily:font, fontWeight:800, fontSize:12,
         border:"1.5px solid " + (view === id && !openId ? "#1a1a2e" : "#e2e8f0"), background:view === id && !openId ? "#1a1a2e" : "white",
         color:view === id && !openId ? "white" : "#475569" }}>{label}</button>);
   const field = { width:"100%", minHeight:46, padding:"10px 12px", borderRadius:10, border:"1.5px solid #e2e8f0", fontSize:14, fontFamily:font, color:"#1e293b", background:"#f8fafc", boxSizing:"border-box" };
   const secPicker = (label)=>(
-    <select aria-label={label} value={sec} onChange={e=>{ setSec(e.target.value); setNewSubject(""); }} style={field}>
+    <select aria-label={label} value={sec} onChange={e=>{ setSec(e.target.value); setNewSubject(""); setSlips(null); setSureSlips(false); }} style={field}>
       <option value="">Pick a class</option>
       {sections.map(s=><option key={s.class + "|" + s.section} value={s.class + "|" + s.section}>{staffSecLabel(s)}</option>)}
     </select>);
@@ -6000,6 +6018,45 @@ function StaffScreen({ showToast }) {
         {flags.length === 0 && <div style={{ fontSize:13, color:"#276749", fontWeight:700 }}>Nothing is waiting.</div>}
         {flags.map(flagRow)}
       </Card>);
+  } else if (view === "students") {
+    const row = (logins || []).find(x=>x.class === pc && x.section === ps);
+    const total = (logins || []).reduce((a, x)=>({ s:a.s + Number(x.students), l:a.l + Number(x.with_login), i:a.i + Number(x.signed_in) }), { s:0, l:0, i:0 });
+    body = (
+      <React.Fragment>
+        <Card>
+          <Ttl>Student logins</Ttl>
+          <div style={{ fontSize:12, color:"#64748b", paddingBottom:8 }}>{logins ? total.l + " of " + total.s + " students have a login. " + total.i + " have signed in so far." : "Loading…"}</div>
+          {secPicker("Class for logins")}
+          {sec && row && (
+            <div style={{ marginTop:10, display:"flex", flexDirection:"column", gap:8 }}>
+              <div style={{ fontSize:13, color:"#1e293b" }}>{staffSecLabel(row)}: <b>{row.with_login}</b> of {row.students} students have a login. <b>{row.signed_in}</b> have signed in.</div>
+              {!sureSlips && <BigBtn disabled={busy !== "" || Number(row.with_login) === 0} onClick={()=>setSureSlips(true)}>Make login slips for {pc + ps}</BigBtn>}
+              {sureSlips && (
+                <React.Fragment>
+                  <DayNote tone="warn">Every student of {pc + ps} gets a new password now. Any password given earlier stops working. The slips are shown once, so print them or write them down.</DayNote>
+                  <div style={{ display:"flex", gap:8 }}>
+                    <BigBtn disabled={busy !== ""} onClick={()=>makeSlips(pc, ps)}>{busy === "slips" ? "Making…" : "Yes, make the slips"}</BigBtn>
+                    <BigBtn bg="white" color="#475569" style={{ border:"1.5px solid #e2e8f0" }} onClick={()=>setSureSlips(false)}>Not now</BigBtn>
+                  </div>
+                </React.Fragment>)}
+            </div>)}
+        </Card>
+        {slips && (
+          <Card>
+            <div style={{ display:"flex", alignItems:"center", gap:10 }}>
+              <div style={{ flex:1 }}><Ttl>Login slips: Class {slips.cls}-{slips.section} ({slips.rows.length})</Ttl></div>
+              <button onClick={()=>window.print()} style={{ minHeight:44, padding:"8px 14px", borderRadius:10, border:"1.5px solid #e2e8f0", background:"white", fontWeight:800, fontSize:13, cursor:"pointer", fontFamily:font }}>Print</button>
+            </div>
+            {slips.failed > 0 && <DayNote tone="bad">{slips.failed} student(s) could not be given a new password. Make the slips again.</DayNote>}
+            <div style={{ fontSize:12, color:"#64748b", padding:"6px 0" }}>These passwords are not shown again. A student can change the password after signing in (the key button at the top).</div>
+            {slips.rows.map(r=>(
+              <div key={r.student_id} style={{ display:"flex", gap:10, padding:"8px 0", borderBottom:"1px dashed #cbd5e1", fontSize:13, alignItems:"baseline" }}>
+                <div style={{ flex:1, fontWeight:700, color:"#1e293b" }}>{r.roll_number ? r.roll_number + ". " : ""}{r.name}</div>
+                <div style={{ fontFamily:"monospace", color:"#1e293b" }}>{r.login_id}</div>
+                <div style={{ fontFamily:"monospace", fontWeight:800, color:"#1e293b" }}>{r.password}</div>
+              </div>))}
+          </Card>)}
+      </React.Fragment>);
   } else if (view === "add") {
     body = (
       <Card>
@@ -6049,7 +6106,7 @@ function StaffScreen({ showToast }) {
             <div style={{ fontSize:12, color:"#64748b" }}>{data ? teachers.filter(t=>t.active).length + " teachers · " + lineCount + " subject lines · " + flags.length + " to confirm" : "Loading…"}</div>
           </div>
           <div style={{ display:"flex", gap:6, flexWrap:"wrap" }}>
-            {tab("teachers", "Teachers")}{tab("classes", "Classes")}{tab("confirm", "To confirm" + (flags.length ? " · " + flags.length : ""))}{tab("add", "+ Add teacher")}
+            {tab("teachers", "Teachers")}{tab("classes", "Classes")}{tab("confirm", "To confirm" + (flags.length ? " · " + flags.length : ""))}{tab("students", "Student logins")}{tab("add", "+ Add teacher")}
           </div>
           {err && <DayNote tone="bad">{err}</DayNote>}
           {note && <DayNote tone="good">{note}</DayNote>}
