@@ -434,3 +434,23 @@ For a teacher to confirm from the printed book:
 - 3.2.3a q12 A: option "2 and 6" (the zeroes multiplied by 2; no named mistake) replaced by "1 only" (HALF).
 - Kept: 3.2.1a q8 A (x² + 3x + 1 as cubic) stays TERMS and C (3x² - 5 as cubic) stays COEFF, though the agent said NAME for both: A has three terms and C has the coefficient 3; D carries NAME.
 - Kept: 3.2.1b q8 A (constant term a₀, aₙ not zero) stays POSITION, though the agent said LEAD: it swaps the first and last places; D carries LEAD.
+
+### Block B (10 Dec 2026): tag check 196 of 216, 13 options or tags changed (the blind solve was done when the block was written)
+- 3.4.1a q8 D (0, 2) for y = 2x: tag YAXIS to TABLE. The line meets the Y-axis at (0, 0), so YAXIS cannot give (0, 2); the student puts the coefficient 2 in as a coordinate.
+- 3.4.1a q10 B (6x - 2): tag SWAP to TABLE, and TABLE widened to "or a coordinate for a coefficient". The student puts the numbers 6 and -2 from the points in as the coefficients.
+- 3.4.2a q8 A: option "Both open upward, and both have the zeroes -2 and 3" (needed OPEN and SIGN at once) replaced by "...the second also opens upward, because its constant term 6 is positive, with zeroes -3 and 2" (OPEN).
+- 3.4.2a q9 C: option "p(x) has no zeroes, because the parabola opens downward" (no named mistake) replaced by "The zeroes are 0 and 0, the second number of each point, and the coefficient of x² is negative" (SWAP).
+- 3.4.2b q3 A: option reworded to "Two different zeroes, because every quadratic polynomial has two", so it is plainly ALWAYS2; C carries TOUCH.
+- 3.4.2b q5 C ("cuts the X-axis at two points equally far from the Y-axis"): tag TOUCH to SQUARE, and SQUARE widened to "(so reads 'two equal zeroes' as a pair k and -k)": the same idea as taking (x - 3)² = 0 to give 3 and -3.
+- 3.4.2b q8 A ("touches the X-axis at x = 2, so one zero"): tag TOUCH to ABOVE. x = 2 is the lowest point of a parabola that never meets the axis, which is ABOVE word for word.
+- 3.4.2b q9 D: option x² - 4x + 5 (ALWAYS2 does not lead to it more than to any other option) replaced by "All three of x² + 1, x² - 6x + 9 and x² - 1, because every quadratic polynomial has two different zeroes" (ALWAYS2). Check line shortened to match.
+- 3.4.2b q10 A: option "c = -4: none; c = 0: one; c = 4: two" (a full reversal, no single named mistake) replaced by "c = -4: two; c = 0: one; c = 4: two" (SQUARE: x² + 4 = 0 'solved' as 2 and -2).
+- 3.4.2b q11 A ("Right") and B ("no zero at all"): tags ALWAYS2 and ABOVE to TOUCH. Meena counts the touching point as two cutting points; B counts it as none. Both are TOUCH.
+- 3.4.3b q5 A: option "Only one zero: -1" (no named mistake) replaced by "Only one zero: 3, because its degree is 3" (COUNT, widened to "or takes the degree 3 itself as a zero").
+- 3.4.3b q11 A: option "His work is right" (needed DROPX and ROOT at once) replaced by "His method is wrong from the start: x³ - 4x = x(x - 4), so the zeroes are 0 and 4" (SOLVE). Check line now also shows 4 is not a zero.
+- Kept: 3.4.1a q11 B ("the zero is 0, the x-coordinate of the point (0, 3)") stays YAXIS, though the agent said SWAP: the x-coordinate is read correctly, but from the point on the Y-axis.
+- Kept: 3.4.2b q5 D ("lies completely below the X-axis") stays ABOVE, though the agent said TOUCH: it gives a zero to a parabola that never meets the axis, as ABOVE says.
+- Kept: 3.4.2b q9 B (x² - 6x + 9) stays TOUCH, though the agent said SQUARE: both fit; TOUCH (a touching point counted as two zeroes) keeps the options on different mistakes.
+- Kept: 3.4.3a q1 D ("at least three zeroes") and q2 B ("at least n zeroes") stay OVER, though the agent said EXACT. OVER sharpened to "for example reads 'at most n' as 'at least n'"; A carries EXACT in both.
+- Kept: 3.4.3b q3 D ("Only one zero: 3" for z³) stays COUNT, though the agent said NONE; COUNT widened to "or takes the degree 3 itself as a zero".
+- Kept: 3.4.3b q10 D (x³ - 5x² + 6) stays SOLVE, though the agent said NONE: it is x(x - 2)(x - 3) multiplied out with the last x dropped; SOLVE widened to "in multiplying out the factors".
