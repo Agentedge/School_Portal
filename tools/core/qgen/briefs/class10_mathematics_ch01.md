@@ -191,7 +191,7 @@ For a teacher to confirm from the printed book (the online copy loses many symbo
 - Easy tests: whole-number values, log 1 and log_a a, why log_2 0 does not exist.
 - Medium tests: negative values, a fractional value, log_x 16 = 2.
 - Hard tests: log_27 9 through a common base, solving log_a (2x - 5) = 0, judging "the reciprocal has the reciprocal logarithm".
-- Named mistakes: DIVIDE, ONEZERO, ZEROLOG, NEGLOG, INVERT, NEGBASE, CALC.
+- Named mistakes: DIVIDE, ONEZERO, ZEROLOG, NEGLOG, INVERT, NEGBASE, ZEROEXP (added in the back-check: forgets that a⁰ = 1, so says logₐ 1 does not exist), CALC.
 
 ### 1.4.1c Product rule
 - Core idea: log_a (xy) = log_a x + log_a y, because a^m x a^n = a^(m+n).
@@ -287,3 +287,21 @@ For a teacher to confirm from the printed book (the online copy loses many symbo
 - Kept: 1.3c q5 A ("2 divides a" as the contradiction) stays ORDER, though the agent said NOCOPRIME: it concludes at the wrong line; C carries NOCOPRIME.
 - Kept: 1.3d q8 B (0 × √7 = √7) stays ROOTADD (a root multiplied wrongly), though the agent said ZERO; A and D carry ZERO.
 - Kept: 1.3d q12 C (√8 × √2) stays ROOTADD, though the agent said IRRIRR: it catches √8 × √2 taken as √10; A already tests the product form of IRRIRR.
+
+### Block E (10 Dec 2026): tag check 197 of 216, 9 options or tags changed (the blind solve was done when the block was written)
+- 1.4a: DIVEXP description widened to "mixes up the rules for multiplying and dividing powers", so q1 C (aᵐ⁻ⁿ for a product) stays DIVEXP, though the agent said CALC.
+- 1.4a q4 D: option 4¹² (needed two mistakes at once) replaced by 2⁻¹ (DIVEXP: subtracts the exponents when multiplying).
+- 1.4.1b q3 C: option 7 (no named mistake) replaced by "It does not exist", with a new named mistake NUM-REAL-LOGVAL-ZEROEXP (CON): forgets that a⁰ = 1.
+- 1.4.1b q5 C ("yes, it is 1, because 2⁰ = 1"): tag ONEZERO to ZEROLOG. It gives log₂ 0 a value; ONEZERO is about log 1 and log a.
+- 1.4.1b: DIVIDE description widened to "divides one of N and a by the other", so q7 C (log₂₅ 5 = 25 ÷ 5) and q10 A (log₂₇ 9 = 27 ÷ 9) stay DIVIDE; the agent had found no match.
+- 1.4.1c q6 C: option log₂ (x + y) (no clean named mistake) replaced by 3 (ADDARG: log₂ 3 + log₂ 5 joined as log₂ 8).
+- 1.4.1c q7 D: option log 17 (3 × 4 + 5, multiplying and adding mixed) replaced by log 20 (CALC: the factor 3 left out). Check line updated.
+- 1.4.1c q8 D: option "xy = aᵐ + aⁿ" (no clean match) replaced by "logₐ (xy) = mn" (MULTLOG).
+- 1.4.1e q5 B (14): tag COEFIN to INVERSE. It does not see that 2 raised to log₂ 7 gives back 7; COEFIN is about m log x.
+- 1.4.1e q9 A: option 8 (reached both by dropping both coefficients and by COEFIN on both terms) replaced by 24 (DROPCOEF: the ½ left out, 9 × 16 ÷ 6). Check line updated.
+- 1.4.1e q10 A (x = 1 ÷ (log 3 − log 2)): tag CALC to DROPCOEF. The factor log 2 on the right is left out.
+- Kept: 1.4a q5 A (−0.25) stays BASEEXP, though the agent said NEGSIGN: 0.25 × (−1) multiplies the base by the exponent; C (−4) carries NEGSIGN.
+- Kept: 1.4.1a q4 C (base 1) stays DOMAIN and D (base 25) stays SWAPBASE, though the agent said BASETEN for both. Every wrong answer here misses base 10; the tags record why each particular base is chosen.
+- Kept: 1.4.1b q5 B ("0, because 0 ÷ 2 = 0") stays DIVIDE, though the agent said ZEROLOG: its reason is division; D carries ZEROLOG.
+- Kept: 1.4.1c q4 A (log 8 = log 3 + log 5) and q8 C (x + y = aᵐ⁺ⁿ) stay SUMLOG, though the agent said ADDARG: both split the logarithm of a sum. q11 B ("log 2 + log 3 is equal to log 5") stays ADDARG, though the agent said SUMLOG: it joins the two logarithms; A carries SUMLOG.
+- Kept: 1.4.1c q7 A (log 12) stays ADDARG, though the agent said CALC: 3 + 4 + 5 = 12 (it is also 3 × 4, but D now carries the factor-left-out slip).
