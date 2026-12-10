@@ -47,10 +47,10 @@ printed answers.
 | E | 15 | 11.4b | Evaluating with complementary angles: Example 8; Exercise 11.3 items 1 and 2 (the Try This on p. 294 needs sin²A + cos²A = 1 and moves to Block F) | 12 questions drafted |
 | E | 16 | 11.4c | Finding an angle from tan 2A = cot(A - 18) and the like; sin A = cos B gives A + B = 90 (Examples 9, 10; Exercise 11.3 items 3, 4) | 12 questions drafted |
 | E | 17 | 11.4d | Writing in angles between 0 and 45 degrees; half angles in a triangle (Examples 11, 12; Exercise 11.3 items 5, 6) | 12 questions drafted |
-| F | 18 | 11.5a | The three identities, how each comes from Pythagoras, cos²A not cos A², where each holds (pp. 293-294) | to do |
-| F | 19 | 11.5b | Using identities to find ratios: Do This p. 294; sec + tan = p; cosec + cot = k (Exercise 11.4 items 9, 10) | to do |
-| F | 20 | 11.5c | Simplifying expressions: Example 14; Exercise 11.4 items 1, 6, 8 | to do |
-| F | 21 | 11.5d | Proving identities: choosing the side to start from and the step (Examples 13, 15; Exercise 11.4 items 2, 7; Optional Exercise items 2, 3, 6) | to do |
+| F | 18 | 11.5a | The three identities, how each comes from Pythagoras, cos²A not cos A², where each holds (pp. 293-294) | 12 questions drafted |
+| F | 19 | 11.5b | Using identities to find ratios: Do This p. 294; sec + tan = p; cosec + cot = k (Exercise 11.4 items 9, 10) | 12 questions drafted |
+| F | 20 | 11.5c | Simplifying expressions: Example 14; Exercise 11.4 items 1, 6, 8; Try This p. 294 (moved here from Block E) | 12 questions drafted |
+| F | 21 | 11.5d | Proving identities: choosing the side to start from and the step (Examples 13, 15; Exercise 11.4 items 2, 7; Optional Exercise items 2, 3, 6) | 12 questions drafted |
 
 Not used: the Jainath temple and the electric pole (p. 273) have no numbers; the Project Work (p. 297). Exercise 11.4
 items 3, 4 and 5 and Optional Exercise items 1, 4 and 5 are too garbled online to be read with certainty; they can be
@@ -307,3 +307,53 @@ For a teacher to confirm from the printed book:
    sin 170° (an angle beyond Class 10) is replaced, and the wrong options of four judgement questions and of
    11.4c question 8 now carry full reasons, so the right one no longer stands out by length. The changed options
    were checked again here, not by the agent.
+
+## Block F briefs
+
+Textbook facts used (pp. 293-297): in triangle ABC with the right angle at B, AB² + BC² = AC²; dividing by AC² gives
+cos²A + sin²A = 1, by AB² gives 1 + tan²A = sec²A, by BC² gives cot²A + 1 = cosec²A (p. 293); Think and Discuss: do
+the identities hold only for 0° < A < 90°? (p. 294); Do This (sin C = 15/17, find cos C; tan x = 5/12, find sec x;
+cosec θ = 25/7, find cot θ) and Try This ((sin²15° + sin²75°)/(cos²36° + cos²54°); sin 5° cos 85° + cos 5° sin 85°)
+(p. 294); Example 13 (cot θ + tan θ = sec θ cosec θ), Example 14 (tan²θ + tan⁴θ = sec⁴θ - sec²θ), Example 15
+(pp. 294-296); Exercise 11.4 items 1 (ii), 1 (iii), 2, 6, 7, 8, 9 (sec θ + tan θ = p) and 10 (cosec θ + cot θ = k,
+cos θ = (k² - 1)/(k² + 1)) (pp. 295-296); Optional Exercise items 3 and 6 (p. 296); What we have discussed:
+sec²A - tan²A = 1 for 0° ≤ A < 90° and cosec²A - cot²A = 1 for 0° < A ≤ 90° (p. 297).
+
+Core ideas and must-knows:
+- 11.5a: each identity is Pythagoras divided by the square of one side; cos²A means (cos A)²; sin² + cos² = 1 holds
+  from 0° to 90° both included, the sec-tan one not at 90° and the cosec-cot one not at 0°.
+- 11.5b: from one ratio, square, use the identity, then take the square root (acute angle, so positive);
+  (sec + tan)(sec - tan) = 1, so sec - tan = 1/p; the same with cosec and cot.
+- 11.5c: write in sin and cos or put in an identity, expand squares in full, and look for complementary pairs first.
+- 11.5d: start from one side (usually the one with more to simplify) and reach the other; never treat the two sides
+  as already equal (no squaring or cross-multiplying both sides); checking one angle is not a proof.
+
+Named mistakes: in the batch file `batches/class10_mathematics_ch11_blockF.json` (4 for 11.5a, 5 for 11.5b, 4 for 11.5c,
+5 for 11.5d), each with its detailed code and the Mathematics short code.
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 11.4, the Do This, the Try This or the Optional Exercise. The
+   answers used are worked out here: Do This: cos C = 8/17, sec x = 13/12, cot θ = 24/7; Try This (i) 1, (ii) 1;
+   item 1 (ii) 2, (iii) 1; item 6: 1; item 8: 1; item 9: 1/p.
+2. The online copy loses the minus signs in items 6 and 8 and the signs of Optional Exercise item 6; the questions on
+   them say so and write the signs out as sec A (1 - sin A)(sec A + tan A), (1 - cos θ)(1 + cos θ)(1 + cot²θ) and
+   (sec A - 1)/(sec A + 1) = (1 - cos A)/(1 + cos A). If the printed book has other signs, these must change.
+3. Example 15 is too garbled online to use (its last sign and whether a square is meant cannot be read); the same
+   identity is used only through Exercise 11.4 item 2, (cosec θ - cot θ)² = (1 - cos θ)/(1 + cos θ).
+4. Left out because they are too garbled online: Exercise 11.4 items 1 (i), 3, 4 and 5, Try This item (iii), and
+   Optional Exercise items 1, 2, 4 and 5. They can be added after a teacher reads them from the printed book.
+5. The ranges on p. 297 (0° ≤ A < 90° for sec and tan, 0° < A ≤ 90° for cosec and cot) are partly garbled online;
+   they are read so that tan 90°, sec 90°, cot 0° and cosec 0° (not defined, Block C) are left out.
+6. Our own numbers, all recomputed by the checker: the 3-4-5 triangle; cos²A = 0.36; sec A = 5/3; cot A = 7/24;
+   sec θ + tan θ = 3 and = 2; cosec θ + cot θ = 3; cos θ = 4/5; (1 - sin²A) sec²A; (sec A + tan A)(1 - sin A);
+   sin²20° + sin²70° - tan 35° tan 55°. The value of sin 15° used in a check line is the known (square root of 6 -
+   square root of 2)/4; it is not in the book and is not shown to students. Every name (Ravi, Sita, Kiran, Hari) is ours.
+7. The words "whose minus sign is not clear online" and "our wording" in some questions are notes for a teacher and
+   should be removed before a student sees the question.
+8. For the quiz picker: several questions are steps of the same proof or work the same numbers and give each other
+   away when shown together: 11.5b questions 1 and 11; 7, 8 and 12; 11.5c questions 4 and 10; 5 and 6; 11.5d
+   questions 1, 2 and 3; 4, 5 and 12; 6 and 7. Put at most one of each group in a quiz.
+9. Blind solve by a separate agent: 48 of 48 agreed and it found no maths errors. Fixed after it: 11.5d question 6
+   had a wrong option that was really a right expansion in a different order (replaced); 11.5a question 5 now names
+   the identity; 11.5b question 6 now says the angle is acute; some wrong options of judgement questions were
+   lengthened. The changed options were checked again here, not by the agent.
