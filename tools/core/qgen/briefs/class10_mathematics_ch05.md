@@ -43,19 +43,19 @@ teacher to confirm" and no question copies it. The online copy prints no answers
 | D | 17 | 5.4c | Solving by completing the square: the five steps (Example 6, Do This p. 117) | 12 questions drafted |
 | D | 18 | 5.4d | When completing the square shows that there are no real roots (Example 7) | 12 questions drafted |
 | D | 19 | 5.4e | The quadratic formula: where it comes from and what it says | 12 questions drafted |
-| E | 20 | 5.4f | Using the quadratic formula (Example 8, Exercise 5.3 items 1 and 2) | to do |
-| E | 21 | 5.4g | Equations with 1/x that become quadratic (Example 12, Exercise 5.3 item 3) | to do |
-| E | 22 | 5.4h | Word problems: integers, marks, areas and fields (Examples 9 and 10, Exercise 5.3 items 5, 6, 7, 11) | to do |
-| E | 23 | 5.4i | Word problems: boats and trains (Example 13, Exercise 5.3 items 8 and 10) | to do |
-| E | 24 | 5.4j | Word problems: ages, taps, a thrown object, diagonals of a polygon (Exercise 5.3 items 4, 9, 12, 13) | to do |
+| E | 20 | 5.4f | Using the quadratic formula (Example 8, Exercise 5.3 items 1 and 2) | 12 questions drafted |
+| E | 21 | 5.4g | Equations with 1/x that become quadratic (Example 12, Exercise 5.3 item 3) | 12 questions drafted |
+| E | 22 | 5.4h | Word problems: integers, marks, areas and fields (Examples 9 and 10, Exercise 5.3 items 5, 6, 7, 11) | 12 questions drafted |
+| E | 23 | 5.4i | Word problems: boats and trains (Example 13, Exercise 5.3 items 8 and 10) | 12 questions drafted |
+| E | 24 | 5.4j | Word problems: ages, taps, a thrown object, diagonals of a polygon (Exercise 5.3 items 4, 9, 12, 13) | 12 questions drafted |
 | F | 25 | 5.5a | The discriminant b² - 4ac: working it out | to do |
 | F | 26 | 5.5b | Nature of roots from the discriminant: two distinct real roots, two equal roots, no real roots (Examples 11, 14, 16, Exercise 5.4 item 1) | to do |
 | F | 27 | 5.5c | What the three cases mean for the curve: cuts the X-axis at two points, touches it, or does neither (in words) | to do |
 | F | 28 | 5.5d | Finding k so that the roots are equal (Exercise 5.4 item 2) | to do |
 | F | 29 | 5.5e | Is the situation possible? Using the discriminant on a story (Example 15, Exercise 5.4 items 3, 4, 5) | to do |
 
-At 5 Easy + 4 Medium + 3 Hard, 29 topics are 348 questions. Blocks A (60), B (60), C (48) and D (60) are drafted:
-228 questions. Blocks E (60) and F (60) are left.
+At 5 Easy + 4 Medium + 3 Hard, 29 topics are 348 questions. Blocks A (60), B (60), C (48), D (60) and E (60) are
+drafted: 288 questions. Block F (60) is left.
 No topic of this chapter is blocked for pictures so far. Section 5.5 shows three small pictures of curves (two
 points, one point, no point on the X-axis); topic 5.5c can be asked in words. If the pictures on the printed page
 carry more than that, mark 5.5c blocked when Block F is reached.
@@ -506,3 +506,111 @@ For a teacher to confirm from the printed book:
 - Medium tests: the right side of the derivation, b² - 4ac less than 0, putting a = 1, b = 4, c = -4 in, the formula on x² + 4x - 5 = 0 against (x + 2)² = 9.
 - Hard tests: judging "10 ± 8/2", the sum of the two roots, finding the equation from (6 ± √8)/2.
 - Named mistakes: MINUSB, DENOM, DISC, ORIGIN, ONEROOT, DERIV, NEG.
+
+## Block E briefs
+
+Textbook facts used (pp. 118-123): Example 8 (a plot of 528 m² with breadth x m and length (2x + 1) m:
+2x² + x - 528 = 0; x = (-1 ± 65)/4; x = 16 or -33/2; a breadth cannot be negative; 16 m and 33 m); Example 9 (two
+consecutive positive odd integers whose squares add up to 290: x² + (x + 2)² = 290; x² + 2x - 143 = 0; x = 11 or
+-13; 11 and 13); Example 10 (a rectangular park whose breadth is 3 m less than its length and whose area is 4 m²
+more than that of a triangular park with base equal to the breadth and altitude 12 m: x² + 3x = 6x + 4;
+x² - 3x - 4 = 0; x = 4 or -1; breadth 4 m, length 7 m); Example 11 (i) (x² + 4x + 5 = 0: b² - 4ac = -4, no real
+roots); Example 12 (x + 1/x = 3 with x not 0: x² - 3x + 1 = 0, roots (3 + √5)/2 and (3 - √5)/2; and
+1/x - 1/(x - 2) = 3 with x not 0 and not 2: (x - 2) - x = 3x(x - 2), 3x² - 6x + 2 = 0, roots (3 + √3)/3 and
+(3 - √3)/3); Example 13 (a motor boat of 18 km/h in still water takes 1 hour more to go 24 km upstream than to
+return: 24/(18 - x) - 24/(18 + x) = 1; x² + 48x - 324 = 0; x = 6 or -54; the stream flows at 6 km/h); Exercise 5.3
+item 1 (i) 2x² + x - 4 = 0 and (iv) x² + 5 = 6x, item 2 (the same by the formula), item 3 (ii), item 4 (Rehman),
+item 5 (Moulika), item 6 (the rectangular field), item 7 (two numbers), item 8 (the train of 360 km), item 10
+(the express and the passenger train, 132 km), item 11 (two squares), item 12 (the object thrown upwards,
+S = 12 + 17t - 5t²) and item 13 (the diagonals of a polygon, n(n - 3)/2; 65 diagonals; 50 diagonals).
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 5.3. The answers used here are worked out and recomputed by the
+   checker: item 1 (i) (-1 + √33)/4 and (-1 - √33)/4; (iv) 5 and 1; item 3 (ii) 1 and 2; item 4, 7 years; item 5,
+   Mathematics 12 and English 18, or Mathematics 13 and English 17; item 6, 90 m and 120 m; item 7, 18 and 12, or
+   18 and -12; item 8, 40 km/h; item 10, 33 km/h and 44 km/h; item 11, 18 m and 12 m; item 12, 4 seconds;
+   item 13, 13 sides, and no polygon has 50 diagonals. Please compare with the book's answer page.
+2. THE TWO TAPS (item 9): the online copy prints the time the two taps take together as "39" over "8". Read as
+   39/8 hours the answer is not a whole number; read as 9 3/8 hours it is 25 hours and 15 hours. The page could
+   not be read with certainty, so NO question uses the book's number. The three tap questions (5.4j questions 8,
+   9 and 11) use our own numbers: together 6 hours, the larger tap 5 hours quicker, answer 15 hours and 10 hours.
+   Please check the item on the page; the book's own numbers can be added then.
+3. Item 1 (iii) prints online as "5x2  7x  6 = 0" with both signs lost. 5.4f question 6 uses 5x² - 7x - 6 = 0
+   (roots 2 and -3/5) as our own equation; it may or may not be the book's. Item 1 (ii) has a root sign and is
+   unreadable; it is not used.
+4. Item 3 (i) has its sign lost online. 5.4g question 9 uses x - 1/x = 3 as our own equation; Example 12 has
+   x + 1/x = 3, which is clear from its working. Item 3 (ii) prints as loose numbers; it is read as
+   1/(x + 4) - 1/(x - 7) = 11/30 with x not -4 and not 7, which fits the printed conditions and gives the roots 1
+   and 2 (with a plus sign between the fractions the roots are not rational). Please confirm 5.4g question 10.
+5. Item 5 (Moulika) has two answers that both fit, and item 7 has two pairs (18 and 12, or 18 and -12). 5.4h
+   questions 8 and 11 key both. Please check what the book's answer page says.
+6. Example 10: the book writes "But x is not -1 (Why?)" and leaves the reason to the reader. 5.4h questions 6
+   and 12 give it (a breadth cannot be negative).
+7. Example 11 (ii), 2x² - 2√2 x + 1 = 0, has its root signs lost online and belongs with equal roots; it is left
+   for Block F. Only part (i) is used here (5.4f question 8).
+8. The minus signs of Example 13 are lost online (the equation between the two times, and the root -54). They
+   are read from the working: 24(18 + x) - 24(18 - x) = (18 - x)(18 + x), and "speed cannot be negative".
+9. Item 13: the minus sign in n(n - 3)/2 is lost online; the formula is the usual one and gives the 65 diagonals
+   of the item a whole answer (13 sides). Item 12 reads clearly.
+10. Our own questions of the same kind as the book's, all recomputed: (x + 3)(x - 1) = 5; 2x² + bx + c = 0 from
+    (7 ± 5)/4; a plot of 300 m² (12 m by 25 m); a number and its reciprocal adding up to 5/2; the whole trip of
+    the boat of Example 13 (3 hours); a boat of 15 km/h and 20 km (stream 5 km/h); the time between passing the
+    roof again and reaching the ground (0.6 second); a polygon with 4 times as many diagonals as sides (11
+    sides); a polygon with 6 sides (9 diagonals). 2x² - 5x + 3 = 0 in 5.4f question 7 is Example 3 of section 5.3,
+    solved here by the formula.
+11. The special characters used: the raised 2 (²), √, ±, × and ÷. Check that they show properly on the
+    school's phones. Fractions are typed on one line, such as 24/(18 - x).
+12. The blind solver (a separate agent, without the key) agreed with the key on 60 of 60. It found no wrong
+    number, no question without a right option and none with a second defensible option. Five wordings it found
+    loose were changed: 5.4f question 7 (the question gave the roots away); 5.4f question 10 (the right option
+    was the longest); 5.4h question 8 ("out of a total of 30" could be read as a maximum); 5.4i question 8 (it did
+    not say what x stands for); 5.4j question 10 ("passes the top of the building again" is now "is again at the
+    height of the top of the building").
+13. Each story is used for several questions, and one can give away another: 2x² + x - 4 = 0 (5.4f questions 1
+    and 2); x² + 5 = 6x (5.4f questions 3, 4 and 10); the plot (5.4f questions 5 and 12, and Blocks A, B and D);
+    x + 1/x = 3 (5.4g questions 1, 2, 3, 4 and 11); 1/x - 1/(x - 2) = 3 (5.4g questions 5, 6, 7 and 8); the odd
+    integers (5.4h questions 1, 2 and 3); the park (5.4h questions 4, 5, 6 and 12); Moulika (5.4h questions 7
+    and 8); the boat of Example 13 (5.4i questions 1, 2, 3, 5, 6 and 10); the train of 360 km (5.4i questions 4,
+    7 and 8); the two trains (5.4i questions 9 and 11); Rehman (5.4j questions 1 and 2); the thrown object (5.4j
+    questions 3, 4 and 10); the diagonals (5.4j questions 5, 6, 7 and 12); the taps (5.4j questions 8, 9 and 11).
+    The quiz picker must not serve two of them in one sitting.
+
+### 5.4f Using the quadratic formula
+- Core idea: write the equation as ax² + bx + c = 0, read a, b and c with their signs, work out b² - 4ac, then x = (-b ± √(b² - 4ac)) / (2a).
+- Must know: standard form first; a negative c makes -4ac positive; -b changes the sign of b; divide by 2a, not by 2; two roots; no real roots when b² - 4ac is negative; a measure cannot be negative.
+- Easy tests: b² - 4ac for 2x² + x - 4 = 0, its roots, a, b, c for x² + 5 = 6x, its roots, the plot of Example 8.
+- Medium tests: 5x² - 7x - 6 = 0, 2x² - 5x + 3 = 0, x² + 4x + 5 = 0, (x + 3)(x - 1) = 5.
+- Hard tests: judging a, b, c read before standard form, b and c from (7 ± 5)/4, a plot of 300 m².
+- Named mistakes: SIGNC, MINUSB, DENOM, STDFORM, CALC, ONEROOT, KEEPNEG, NEGDISC.
+
+### 5.4g Equations with 1/x that become quadratic
+- Core idea: multiply every term by the denominators to clear the fractions; what is left is a quadratic equation, solved by the formula. The values that make a denominator 0 are shut out from the start.
+- Must know: every term is multiplied; for two fractions the multiplier is the product of the two denominators; (x - 2) - x = -2; move terms with a change of sign; √12 = 2√3 and both terms of the top are divided; the excluded values are not roots.
+- Easy tests: why x is not 0, multiplying x + 1/x = 3 by x, its standard form, its roots, the multiplier for 1/x - 1/(x - 2) = 3.
+- Medium tests: that equation after multiplying, its standard form, its roots in simplest form, x - 1/x = 3.
+- Hard tests: 1/(x + 4) - 1/(x - 7) = 11/30, judging "x + 1 = 3x", a number and its reciprocal adding up to 5/2.
+- Named mistakes: MULT, COND, SIGN, LCD, FORMULA, SIMPL.
+
+### 5.4h Word problems: integers, marks, areas and fields
+- Core idea: name one quantity x, write the others from the story, let the story's rule (sum of squares, area, product, Pythagoras) give the equation, solve it, and keep only what fits.
+- Must know: the next odd integer is x + 2; the half in the area of a triangle; "4 m² more" goes on the triangle's side; both roots can fit (Moulika) or one only (the park); a difference of perimeters of 24 m is a difference of sides of 6 m; answer what is asked.
+- Easy tests: the equation of Example 9, its simplified form, the two integers, the area of the triangular park, the equation of Example 10.
+- Medium tests: the park's measures, Moulika's equation, her marks, the rectangular field.
+- Hard tests: the two squares, the two numbers of item 7 (every pair), judging "a second park with breadth -1 m".
+- Named mistakes: SETUP, RULE, EXPAND, ROOTS, NOTASKED, FORMULA.
+
+### 5.4i Word problems: boats and trains
+- Core idea: time = distance ÷ speed; the story gives a difference between two times, so the longer time minus the shorter time equals that difference, and clearing the fractions gives a quadratic equation.
+- Must know: upstream speed is 18 - x and downstream 18 + x; the slower journey takes longer and comes first in the subtraction; (18 - x)(18 + x) = 324 - x²; a speed is not negative; answer the speed that is asked.
+- Easy tests: the upstream speed, the upstream time, the equation of Example 13, the time for 360 km, the speed of the stream.
+- Medium tests: Example 13 in standard form, the equation of the 360 km train, its speed, the express and passenger trains.
+- Hard tests: the time of the boat's whole trip, judging the two times subtracted the wrong way, a boat of 15 km/h and 20 km.
+- Named mistakes: REL, TIMEORDER, TIMEDEF, CLEAR, KEEPNEG, NOTASKED.
+
+### 5.4j Word problems: ages, taps, a thrown object, diagonals of a polygon
+- Core idea: some stories add reciprocals (1/age, or the part of a tank filled in one hour); others give a formula to put a value into (S = 12 + 17t - 5t², n(n - 3)/2). In each, the roots must be tested against the story: no negative time or age, a whole number of sides.
+- Must know: "3 years ago" is x - 3; a tap that fills the tank in x hours fills 1/x in one hour; on the ground S = 0; n must be a whole number greater than 2, so some counts of diagonals are impossible; a positive root can still fail (x = 2 makes the other tap's time negative).
+- Easy tests: Rehman's equation, his age, the condition on the ground, the time to reach the ground, the diagonals of a hexagon.
+- Medium tests: 65 diagonals, 50 diagonals, the equation of the two taps, the time of each tap.
+- Hard tests: the time between passing the roof again and reaching the ground, judging "both roots are positive, so both fit", a polygon with 4 times as many diagonals as sides.
+- Named mistakes: RECIP, SETUP, CLEAR, KEEPNEG, NOTASKED, INTEGER.
