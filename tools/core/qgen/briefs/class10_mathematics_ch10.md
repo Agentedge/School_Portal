@@ -45,11 +45,11 @@ Think and Discuss item; only the worked examples have printed answers.
 | C | 12 | 10.3b | Toys of three solids and sharing out: Examples 10 and 11 (Exercise 10.3 item 2 is garbled online and not used) | 12 questions drafted |
 | C | 13 | 10.3c | Volume taken away: the pencil (Example 13), conical holes (item 5), the pen stand (item 7), the largest cone from a cube (item 3) | 12 questions drafted |
 | C | 14 | 10.3d | Water left or water risen: Example 12; Exercise 10.3 items 4 and 6; Optional item 2 | 12 questions drafted |
-| D | 15 | 10.4a | Recasting keeps the volume: cone into sphere (Example 14), sphere into cylinder, three spheres into one, three cubes into one; the sphere and cube of equal surface (Try This p. 261) | to do |
-| D | 16 | 10.4b | Drawing into wire: the sphere into wire (Example 17), the copper rod (Do This), the wire 5% thinner (Try This p. 261) | to do |
-| D | 17 | 10.4c | Hollow shells and pouring liquid: Examples 15 and 16; Pravali's sump (Do This); Optional item 4 | to do |
-| D | 18 | 10.4d | How many pieces: balls from a cube, candles from wax (Examples 18, 19), cones of ice cream, coins, cones from a sphere (Exercise 10.4 items 5, 6, 8) | to do |
-| D | 19 | 10.4e | Digging and overflowing: earth from a well into a platform or an embankment, lead shots in a cone of water (Exercise 10.4 items 3, 4, 7) | to do |
+| D | 15 | 10.4a | Recasting keeps the volume: cone into sphere (Example 14), sphere into cylinder, three spheres into one, three cubes into one; the sphere and cube of equal surface (Try This p. 261) | 12 questions drafted |
+| D | 16 | 10.4b | Drawing into wire: the sphere into wire (Example 17), the copper rod (Do This), the wire 5% thinner (Try This p. 261) | 12 questions drafted |
+| D | 17 | 10.4c | Hollow shells and pouring liquid: Examples 15 and 16; Pravali's sump (Do This); Optional item 4 | 12 questions drafted |
+| D | 18 | 10.4d | How many pieces: balls from a cube, candles from wax (Examples 18, 19), cones of ice cream, coins, cones from a sphere (Exercise 10.4 items 5, 6, 8) | 12 questions drafted |
+| D | 19 | 10.4e | Digging and overflowing: earth from a well into a platform or an embankment, lead shots in a cone of water (Exercise 10.4 items 3, 4, 7) | 12 questions drafted |
 
 Not used: the Think and Discuss on p. 266 (the barrels; its numbers are only in the figure) and the Suggested Project
 on p. 272.
@@ -203,3 +203,60 @@ For a teacher to confirm from the printed book:
 6. Every name in the questions (Ravi, Gopi, Hema, Hari) is ours.
 7. For the quiz picker: 10.3b questions 1, 2 and 3 add up to question 8; 10.3c questions 4 and 5 lead to 6 and 7;
    10.3d questions 3 and 4 lead to question 8; 10.3a questions 4 and 5 lead to 6.
+
+## Block D briefs
+
+Textbook facts used (pp. 261, 266-272): section 10.4 (candles from a cuboid of wax, bullets from a lead cube; the shape
+changes but the volume stays the same; the cylindrical candle melted into a spherical mould); the Try This on p. 261 (the
+wire whose diameter is decreased by 5%; a sphere and a cube with equal surface areas; no answers printed); Example 14 (a
+cone of height 24 cm and radius 6 cm reshaped into a sphere: r³ = 216, r = 6 cm); Example 15 (a hollow hemispherical shell,
+internal diameter 6 cm, external 10 cm, recast as a cylinder of diameter 14 cm: 2/3 pi (125 - 27) = 196 pi/3, h = 4/3,
+printed as 1.33 cm); Example 16 (a hemispherical bowl of internal radius 15 cm, 2250 pi cm³, into bottles of diameter 5 cm
+and height 6 cm: 60 bottles); Example 17 (a sphere 6 cm across drawn into a wire 0.2 cm across: 36 m); Example 18 (a lead
+cube of edge 44 cm into balls 4 cm across, pi = 22/7: 2541); Example 19 (wax 66 x 42 x 21 cm into candles 4.2 cm across and
+2.8 cm high: 1500); Do This (the copper rod 1 cm across and 8 cm long drawn into 18 m of wire; Pravali's tank of radius
+60 cm and height 95 cm filled from a sump 1.57 m x 1.44 m x 1.5 m, pi = 3.14); Exercise 10.4 items 1 to 8; Optional
+Exercise items 3 (three cubes into one, its diagonal) and 4 (the bowl of diameter 36 cm and bottles of radius 3 cm).
+
+Core ideas and must-knows:
+- 10.4a: melting and recasting keeps the volume, not the surface area or the lengths; set the two volumes equal, cancel
+  pi, then take the cube root; when several solids are melted together, their volumes add; a cube's diagonal is a x root 3.
+- 10.4b: a wire is a long cylinder; its thickness is its diameter; put the length in cm with the radius in cm; the area
+  of the cross-section goes with the square of the diameter, so half the thickness means 4 times the length, and 5%
+  thinner means about 10.8% longer.
+- 10.4c: a hollow hemisphere holds 2/3 pi (R³ - r³) of metal, not 2/3 pi (R - r)³; a full bowl is 2/3 pi r³; the
+  number of bottles is bowl ÷ bottle, rounded up if a part bottle is needed; water left = water there - water taken out.
+- 10.4d: number of pieces = volume of the big solid ÷ volume of one piece; every part of a piece counts (cone and its
+  hemispherical top); all lengths in one unit (2 mm = 0.2 cm); 4 2/3 = 14/3.
+- 10.4e: the earth dug out is a cylinder (the well); a platform's height = earth ÷ its base; an embankment is a ring
+  whose outer radius is the well's radius + the width; the shots dropped in a full vessel have the volume of the water
+  that flows out.
+
+Named mistakes: in the batch file `batches/class10_mathematics_ch10_blockD.json` (6 for 10.4a, 6 for 10.4b, 7 for 10.4c,
+7 for 10.4d, 6 for 10.4e), each with its detailed code and the Mathematics short code.
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 10.4, the Do This, the Try This on p. 261 or the Optional Exercise. The
+   answers used are worked out here: item 1: 2.744 cm; item 2: 12 cm; item 3: 2.5 m; item 4: 5 m; item 5: 10 cones;
+   item 6: 400 coins; item 7: 100 shots; item 8: 672 cones; Optional item 3: edge 18 cm, diagonal 18 x root 3 cm; Optional
+   item 4: 72 bottles; the copper rod: thickness 1/15 cm; Pravali's sump: 1.025 m left, the sump holds about 3.16 times the
+   tank; the wire 5% thinner: about 10.8% longer; the sphere and cube of equal surface: volumes root 6 : root pi (about
+   1.38 : 1). Examples 14 to 19 are used as printed (6 cm, 1.33 cm, 60, 36 m, 2541, 1500).
+2. The online copy loses every pi sign; Example 15's answer is read as 4/3 cm, printed as 1.33 cm.
+3. Exercise 10.4 item 8 prints the cones' diameter as "4 2/3 cm"; it is read as 14/3 cm, which gives a whole number of
+   cones (672). Please check it in the printed book.
+4. Exercise 10.4 item 4 is read as an embankment 7 m wide all around the well, so its outer radius is 7 + 7 = 14 m.
+5. Section 10.4 says "thickness" for the wire; the questions take it as the diameter and say so where it matters.
+6. Not used: the Think and Discuss on p. 266 (the barrels; its numbers are only in the figure).
+7. Our own questions beyond the book's items, all recomputed by the checker: the sphere into a cone and into a cylinder
+   of the same radius, the cubes of edges 3, 4 and x, Gita's two spheres, the wire 50 m long, the sphere of radius 6 cm
+   drawn into wire, the wire made into a sphere, the wire 3 mm thick, the rod cut into pieces, Kiran's half-thickness
+   wire, the shell worked back to its inner radius, the bowl of radius 9 cm (25 bottles), Ravi's shell, the cube of edge
+   11 cm into 2541 balls, the coins into a cylinder, Meena's balls, the well worked back to its depth, the embankment
+   3.5 m wide, Lata's cone of height 9 cm.
+8. Every name in the questions (Gita, Kiran, Ravi, Meena, Lata) is ours; Pravali is the book's.
+9. For the quiz picker: 10.4a questions 2 and 3 (Example 14) and 6 and 7 (the three cubes) go together; 10.4b questions
+   2 and 3, 10.4c questions 2 and 6, 10.4d questions 2 and 3, 4 and 6, 5 and 7 (and 11), 10.4e questions 2 and 6, 3, 4
+   and 7, 5, 8 and 9 lead one to the next; 10.4d question 8 and Block C's Example 11 (10.3b) are the same kind of
+   problem.
+
