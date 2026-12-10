@@ -1,0 +1,1349 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 7,
+ "chapter_name": "Coordinate Geometry",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 7.9 with 7.9.1 and 7.9.2 (pp. 188-193): Meena's table for 2x + 3y = 12 ((0, 4), (3, 2), (6, 0), (-3, 6)) and y = (12 - 2x)/3; the slides and the lines l and m (the steeper line has the greater slope); the activity on y = 2x (change in y ÷ change in x); slope m = (y₂ - y₁)/(x₂ - x₁) with x₁ ≠ x₂, and m = tan θ; Example 23 ((2, 3), (4, 5): slope 1); the Try This on lines parallel to the Y-axis; the Think and Discuss A(3, 2), B(8, 2); Example 24 (P(2, 5), Q(x, 3), slope 2: x = 1); Exercise 7.4 items (iv) and (viii). The online copy may have lost minus signs in the Do This items of pp. 189 and 192, the Think and Discuss y = x + 7 and Exercise 7.4 items (i), (ii), (iii), (v) and (vi); these are used only as our own numbers and are not named; item (vii) is garbled and not used. The online copy prints no answers for these items, and does not print what it expects for the slope of a line parallel to the Y-axis; the answers used are worked out and recomputed. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "F - straight lines, slope, slope from two points, lines parallel to the axes",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "7.9a",
+   "name": "A linear equation is a straight line: points on 2x + 3y = 12, where a line meets the axes (section 7.9, Meena's table, Do This, Think and Discuss p. 189)",
+   "seq": 19,
+   "mistakes": [
+    {
+     "code": "GEO-COORD-LINE-SWAPXY",
+     "short": "SE",
+     "text": "Mixes up x and y: puts a value in for the wrong letter, or writes the point the wrong way round"
+    },
+    {
+     "code": "GEO-COORD-LINE-AXIS",
+     "short": "CON",
+     "text": "Puts the wrong coordinate equal to 0 when finding where a line meets an axis"
+    },
+    {
+     "code": "GEO-COORD-LINE-SIGN",
+     "short": "SE",
+     "text": "Slips with a sign when moving a term to the other side or with a negative coordinate"
+    },
+    {
+     "code": "GEO-COORD-LINE-NOCHECK",
+     "short": "STEP",
+     "text": "Decides that points lie on a line by their look, without putting them into the equation"
+    },
+    {
+     "code": "GEO-COORD-LINE-DIVIDE",
+     "short": "STEP",
+     "text": "Divides only part of the expression by the coefficient, or forgets to divide at all"
+    },
+    {
+     "code": "GEO-COORD-LINE-FEW",
+     "short": "CON",
+     "text": "Thinks a linear equation has only the few solutions in a table, or only whole-number ones"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For the line 4x + 3y = 24, find y when x = 3.",
+     "hint": "Put x = 3: 12 + 3y = 24.",
+     "check": "4*3 + 3*4 == 24 and 24 - 4*3/3 == 20 and (24 + 4*3)/3 == 12 and 4*3.75 + 3*3 == 24",
+     "opts": [
+      [
+       "y = 20",
+       "GEO-COORD-LINE-DIVIDE"
+      ],
+      [
+       "y = 12",
+       "GEO-COORD-LINE-SIGN"
+      ],
+      [
+       "y = 4",
+       null
+      ],
+      [
+       "y = 3.75",
+       "GEO-COORD-LINE-SWAPXY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these points lies on the line x + 2y = 8?",
+     "hint": "Put each point into x + 2y and see which gives 8.",
+     "check": "-2 + 2*5 == 8 and 5 + 2*(-2) != 8 and -2 + 2*(-5) != 8 and 4 + 2*0 != 8 and 0 + 2*4 == 8",
+     "opts": [
+      [
+       "(-2, 5)",
+       null
+      ],
+      [
+       "(5, -2)",
+       "GEO-COORD-LINE-SWAPXY"
+      ],
+      [
+       "(-2, -5)",
+       "GEO-COORD-LINE-SIGN"
+      ],
+      [
+       "(4, 0)",
+       "GEO-COORD-LINE-AXIS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Where does the line 3x + 2y = 12 meet the X-axis?",
+     "hint": "Every point on the X-axis has y = 0.",
+     "check": "3*4 + 2*0 == 12 and 3*0 + 2*6 == 12 and 12/2 == 6",
+     "opts": [
+      [
+       "(0, 6)",
+       "GEO-COORD-LINE-AXIS"
+      ],
+      [
+       "(6, 0)",
+       "GEO-COORD-LINE-SWAPXY"
+      ],
+      [
+       "(12, 0)",
+       "GEO-COORD-LINE-DIVIDE"
+      ],
+      [
+       "(4, 0)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Where does the line 3x + 4y = 24 meet the Y-axis?",
+     "hint": "Every point on the Y-axis has x = 0.",
+     "check": "3*0 + 4*6 == 24 and 3*8 + 4*0 == 24 and 24/3 == 8",
+     "opts": [
+      [
+       "(8, 0)",
+       "GEO-COORD-LINE-AXIS"
+      ],
+      [
+       "(0, 6)",
+       null
+      ],
+      [
+       "(0, 8)",
+       "GEO-COORD-LINE-SWAPXY"
+      ],
+      [
+       "(0, 24)",
+       "GEO-COORD-LINE-DIVIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Meena's points (0, 4), (3, 2), (6, 0) and (-3, 6) all satisfy 2x + 3y = 12, and when joined they lie on one straight line. What does this show?",
+     "hint": "Could she have found more points of 2x + 3y = 12? Where would they lie?",
+     "opts": [
+      [
+       "The equation has exactly these four solutions",
+       "GEO-COORD-LINE-FEW"
+      ],
+      [
+       "Every solution (x, y) of a linear equation in two variables is a point on one straight line",
+       null
+      ],
+      [
+       "Only points with whole-number coordinates lie on the line",
+       "GEO-COORD-LINE-FEW"
+      ],
+      [
+       "Any four points always lie on one straight line",
+       "GEO-COORD-LINE-NOCHECK"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Write 2x + 3y = 12 in the form y = ... , as Meena did.",
+     "hint": "Take 2x to the other side first, then divide the whole of the right side by 3.",
+     "check": "all(2*x + 3*((12 - 2*x)/3) == 12 for x in (0, 3, 6, -3)) and 12 - 2*3/3 == 10 and (12 + 2*3)/3 == 6 and (12 - 3*3)/2 == 1.5",
+     "opts": [
+      [
+       "y = 12 - (2x/3)",
+       "GEO-COORD-LINE-DIVIDE"
+      ],
+      [
+       "y = (12 + 2x)/3",
+       "GEO-COORD-LINE-SIGN"
+      ],
+      [
+       "y = (12 - 3x)/2",
+       "GEO-COORD-LINE-SWAPXY"
+      ],
+      [
+       "y = (12 - 2x)/3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Does the point (1.5, 3) lie on the line 2x + 3y = 12?",
+     "hint": "Put x = 1.5 and y = 3 into the left side.",
+     "check": "2*1.5 + 3*3 == 12 and 2*3 + 3*1.5 == 10.5",
+     "opts": [
+      [
+       "Yes: 2(1.5) + 3(3) = 3 + 9 = 12",
+       null
+      ],
+      [
+       "No: only the points in Meena's table lie on the line",
+       "GEO-COORD-LINE-FEW"
+      ],
+      [
+       "No: 2(3) + 3(1.5) = 10.5, not 12",
+       "GEO-COORD-LINE-SWAPXY"
+      ],
+      [
+       "No: a point on a line must have whole-number coordinates",
+       "GEO-COORD-LINE-FEW"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Where does the line y = x + 5 meet the X-axis?",
+     "hint": "Put y = 0 and solve for x.",
+     "check": "0 == -5 + 5 and 0 + 5 == 5",
+     "opts": [
+      [
+       "(5, 0)",
+       "GEO-COORD-LINE-SIGN"
+      ],
+      [
+       "(0, 5)",
+       "GEO-COORD-LINE-AXIS"
+      ],
+      [
+       "(-5, 0)",
+       null
+      ],
+      [
+       "(0, -5)",
+       "GEO-COORD-LINE-SWAPXY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The point (k, 3) lies on the line x + 2y = 8. Find k.",
+     "hint": "Put x = k and y = 3: k + 6 = 8.",
+     "check": "2 + 2*3 == 8 and 3 + 2*2.5 == 8 and 14 == 8 + 6 and (8 - 6)/2 == 1",
+     "opts": [
+      [
+       "k = 2",
+       null
+      ],
+      [
+       "k = 2.5",
+       "GEO-COORD-LINE-SWAPXY"
+      ],
+      [
+       "k = 14",
+       "GEO-COORD-LINE-SIGN"
+      ],
+      [
+       "k = 1",
+       "GEO-COORD-LINE-DIVIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The line 4x - 3y = 12 meets the X-axis at A and the Y-axis at B. Find the mid-point of AB.",
+     "hint": "A has y = 0 and B has x = 0. Then use the mid-point formula.",
+     "check": "4*3 - 3*0 == 12 and 4*0 - 3*(-4) == 12 and (3+0)/2 == 1.5 and (0-4)/2 == -2 and (12+0)/2 == 6 and (0-12)/2 == -6",
+     "opts": [
+      [
+       "(1.5, 2)",
+       "GEO-COORD-LINE-SIGN"
+      ],
+      [
+       "(-2, 1.5)",
+       "GEO-COORD-LINE-SWAPXY"
+      ],
+      [
+       "(6, -6)",
+       "GEO-COORD-LINE-DIVIDE"
+      ],
+      [
+       "(1.5, -2)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi says: \"The line 5x + 2y = 10 meets the Y-axis at (2, 0). I put y = 0 to find it.\" Judge this.",
+     "hint": "Which coordinate is 0 for every point on the Y-axis?",
+     "check": "5*0 + 2*5 == 10 and 5*2 + 2*0 == 10 and 5*0 + 2*2 != 10",
+     "opts": [
+      [
+       "Right",
+       "GEO-COORD-LINE-AXIS"
+      ],
+      [
+       "Wrong: it meets the Y-axis at (0, 2)",
+       "GEO-COORD-LINE-SWAPXY"
+      ],
+      [
+       "Wrong: on the Y-axis x = 0, which gives (0, 5); (2, 0) is where the line meets the X-axis",
+       null
+      ],
+      [
+       "Wrong: it meets the Y-axis at (0, 10)",
+       "GEO-COORD-LINE-DIVIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Meena's points (-3, 6), (0, 4), (3, 2) and (6, 0) lie on 2x + 3y = 12. Find the point of the line with x = 9, and check that it carries on the pattern of her table.",
+     "hint": "y = (12 - 2 × 9)/3. In the table, each step of 3 in x changes y by how much?",
+     "check": "(12 - 2*9)/3 == -2 and 2*9 + 3*(-2) == 12 and 6 - 4 == 2 and 0 - 2 == -2 and 12 - 18 == -6",
+     "opts": [
+      [
+       "(9, 2): each step of 3 in x changes y by 2",
+       "GEO-COORD-LINE-SIGN"
+      ],
+      [
+       "(9, -2): each step of 3 in x lowers y by 2",
+       null
+      ],
+      [
+       "(9, -6): each step of 3 in x lowers y by 6",
+       "GEO-COORD-LINE-DIVIDE"
+      ],
+      [
+       "(-2, 9): each step of 3 in x raises y by 3",
+       "GEO-COORD-LINE-SWAPXY"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.9.1a",
+   "name": "Slope as change in y ÷ change in x; the steeper line has the greater slope; m = tan θ (activity pp. 190-191)",
+   "seq": 20,
+   "mistakes": [
+    {
+     "code": "GEO-COORD-SLOPE-FLIP",
+     "short": "CON",
+     "text": "Divides the change in x by the change in y"
+    },
+    {
+     "code": "GEO-COORD-SLOPE-STEEP",
+     "short": "CON",
+     "text": "Links steepness to the wrong thing: the smaller angle, the length of the line, or where it starts"
+    },
+    {
+     "code": "GEO-COORD-SLOPE-PAIR",
+     "short": "CON",
+     "text": "Thinks the slope of a line changes with the pair of points chosen"
+    },
+    {
+     "code": "GEO-COORD-SLOPE-TOTAL",
+     "short": "STEP",
+     "text": "Uses the coordinates of a point (y ÷ x) or a total instead of the changes between two points"
+    },
+    {
+     "code": "GEO-COORD-SLOPE-TANSIN",
+     "short": "CON",
+     "text": "Takes the slope to be the angle itself, or sin θ or cos θ, instead of tan θ"
+    },
+    {
+     "code": "GEO-COORD-SLOPE-SIGN",
+     "short": "SE",
+     "text": "Slips with a sign when finding a change or solving"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Section 7.9.1: the slope of a line is",
+     "hint": "Think of the activity on y = 2x.",
+     "opts": [
+      [
+       "the change in x divided by the change in y",
+       "GEO-COORD-SLOPE-FLIP"
+      ],
+      [
+       "the change in y divided by the change in x",
+       null
+      ],
+      [
+       "the y-coordinate divided by the x-coordinate of one of its points",
+       "GEO-COORD-SLOPE-TOTAL"
+      ],
+      [
+       "the angle the line makes with the X-axis",
+       "GEO-COORD-SLOPE-TANSIN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "On the line y = 2x, take the points (1, 2) and (3, 6). Find the change in y, the change in x and their ratio.",
+     "hint": "Change in y = 6 - 2; change in x = 3 - 1.",
+     "check": "6-2 == 4 and 3-1 == 2 and 4/2 == 2 and 2/4 == 1/2 and 6/2 == 3",
+     "opts": [
+      [
+       "Change in y = 2, change in x = 4, ratio 1/2",
+       "GEO-COORD-SLOPE-FLIP"
+      ],
+      [
+       "Change in y = -4, change in x = 2, ratio -2",
+       "GEO-COORD-SLOPE-SIGN"
+      ],
+      [
+       "Ratio 3, because 6 ÷ 2 = 3",
+       "GEO-COORD-SLOPE-TOTAL"
+      ],
+      [
+       "Change in y = 4, change in x = 2, ratio 2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In the activity of section 7.9.1, the ratio change in y ÷ change in x is worked out for different pairs of points on y = 2x. What do you find?",
+     "hint": "Try (0, 0) and (2, 4), then (1, 2) and (4, 8).",
+     "opts": [
+      [
+       "It is 2 for every pair of points",
+       null
+      ],
+      [
+       "It is different for each pair of points",
+       "GEO-COORD-SLOPE-PAIR"
+      ],
+      [
+       "It is 2 only for pairs that include the origin",
+       "GEO-COORD-SLOPE-PAIR"
+      ],
+      [
+       "It is 1/2 for every pair of points",
+       "GEO-COORD-SLOPE-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Line m makes a greater angle with the X-axis than line l (both angles less than 90°). Which line has the greater slope?",
+     "hint": "Think of the two slides: the steeper one is faster.",
+     "opts": [
+      [
+       "l, because it makes the smaller angle",
+       "GEO-COORD-SLOPE-STEEP"
+      ],
+      [
+       "Neither: both lines start on the X-axis, so their slopes are equal",
+       "GEO-COORD-SLOPE-STEEP"
+      ],
+      [
+       "m, because it is steeper",
+       null
+      ],
+      [
+       "It cannot be told without two points on each line",
+       "GEO-COORD-SLOPE-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "The book writes the slope m of a line that makes an angle θ with the X-axis as",
+     "hint": "The book writes m in terms of θ.",
+     "opts": [
+      [
+       "tan θ",
+       null
+      ],
+      [
+       "sin θ",
+       "GEO-COORD-SLOPE-TANSIN"
+      ],
+      [
+       "the angle θ itself",
+       "GEO-COORD-SLOPE-TANSIN"
+      ],
+      [
+       "cos θ",
+       "GEO-COORD-SLOPE-TANSIN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A line passes through (0, 1) and (2, 7). Find its slope.",
+     "hint": "Change in y = 7 - 1; change in x = 2 - 0.",
+     "check": "(7-1)/(2-0) == 3 and (2-0)/(7-1) == 1/3 and 7/2 == 3.5",
+     "opts": [
+      [
+       "1/3",
+       "GEO-COORD-SLOPE-FLIP"
+      ],
+      [
+       "3.5",
+       "GEO-COORD-SLOPE-TOTAL"
+      ],
+      [
+       "3",
+       null
+      ],
+      [
+       "-3",
+       "GEO-COORD-SLOPE-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Line l passes through (0, 0) and (4, 2); line m passes through (0, 0) and (1, 3). Which line is steeper?",
+     "hint": "Find each slope: change in y ÷ change in x.",
+     "check": "(2-0)/(4-0) == 1/2 and (3-0)/(1-0) == 3 and 4/2 == 2 and 1/3 < 2",
+     "opts": [
+      [
+       "l: it goes farther, out to x = 4",
+       "GEO-COORD-SLOPE-STEEP"
+      ],
+      [
+       "m: its slope 3 is greater than l's slope 1/2",
+       null
+      ],
+      [
+       "l: its slope 2 is greater than m's slope 1/3",
+       "GEO-COORD-SLOPE-FLIP"
+      ],
+      [
+       "Neither: both pass through the origin, so they are equally steep",
+       "GEO-COORD-SLOPE-STEEP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The points (0, 1), (1, 3), (2, 5) and (3, 7) lie on one line. Raju works out the slope from (1, 3) and (3, 7); Sita works it out from (0, 1) and (2, 5). What do they get?",
+     "hint": "Work out both: change in y ÷ change in x.",
+     "check": "(7-3)/(3-1) == 2 and (5-1)/(2-0) == 2 and 7/3 != 5/2 and (3-1)/(7-3) == 1/2",
+     "opts": [
+      [
+       "Raju gets 2 and Sita gets 4",
+       "GEO-COORD-SLOPE-PAIR"
+      ],
+      [
+       "Raju gets 7/3 and Sita gets 5/2",
+       "GEO-COORD-SLOPE-TOTAL"
+      ],
+      [
+       "Both get 1/2",
+       "GEO-COORD-SLOPE-FLIP"
+      ],
+      [
+       "Both get 2: the ratio is the same for any two points of a line",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A ramp rises 3 m while going 12 m along the ground. Find its slope.",
+     "hint": "Slope = rise ÷ distance along the ground.",
+     "check": "3/12 == 1/4 and 12/3 == 4 and 3/(12+3) == 1/5",
+     "opts": [
+      [
+       "4",
+       "GEO-COORD-SLOPE-FLIP"
+      ],
+      [
+       "-1/4",
+       "GEO-COORD-SLOPE-SIGN"
+      ],
+      [
+       "1/5",
+       "GEO-COORD-SLOPE-TOTAL"
+      ],
+      [
+       "1/4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For the line y = x + 7, find where it meets the X-axis and the angle it makes with the X-axis.",
+     "hint": "Put y = 0. Then: when x goes up by 1, how much does y go up? Which angle has tan θ = 1?",
+     "check": "-7 + 7 == 0 and ((1+7) - (0+7))/(1-0) == 1",
+     "opts": [
+      [
+       "(-7, 0); 45°, because the slope is 1",
+       null
+      ],
+      [
+       "(7, 0); 45°, because the slope is 1",
+       "GEO-COORD-SLOPE-SIGN"
+      ],
+      [
+       "(-7, 0); 1°, because the slope is 1",
+       "GEO-COORD-SLOPE-TANSIN"
+      ],
+      [
+       "(-7, 0); 90°, because the line goes up",
+       "GEO-COORD-SLOPE-STEEP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For the line through (1, 2) and (5, 4), Kiran says: \"The slope is 4/5, the y-coordinate of (5, 4) divided by its x-coordinate.\" Judge this.",
+     "hint": "Slope uses changes between two points, not one point's coordinates.",
+     "check": "(4-2)/(5-1) == 1/2 and 4/5 != 1/2 and (5-1)/(4-2) == 2",
+     "opts": [
+      [
+       "Right",
+       "GEO-COORD-SLOPE-TOTAL"
+      ],
+      [
+       "Wrong: the slope is 4/2 = 2",
+       "GEO-COORD-SLOPE-FLIP"
+      ],
+      [
+       "Wrong: the slope is change in y ÷ change in x = 2/4 = 1/2",
+       null
+      ],
+      [
+       "Wrong: the slope depends on which two points are taken",
+       "GEO-COORD-SLOPE-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Line l has slope 2. Line m passes through (0, 0) and (2, 5). Which line is steeper, and which makes the greater angle with the X-axis?",
+     "hint": "Find m's slope and compare it with 2. A greater slope means a greater angle.",
+     "check": "(5-0)/(2-0) == 5/2 and 5/2 > 2 and (2-0)/(5-0) == 2/5",
+     "opts": [
+      [
+       "l is steeper, because 2 is greater than m's slope 2/5",
+       "GEO-COORD-SLOPE-FLIP"
+      ],
+      [
+       "m is steeper (slope 5/2 is greater than 2) and makes the greater angle",
+       null
+      ],
+      [
+       "m is steeper, but l makes the greater angle",
+       "GEO-COORD-SLOPE-STEEP"
+      ],
+      [
+       "It cannot be told, because no points of l are given",
+       "GEO-COORD-SLOPE-PAIR"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.9.2a",
+   "name": "Slope of the line joining two points, m = (y₂ - y₁)/(x₂ - x₁) (Example 23, Do This p. 192; Exercise 7.4)",
+   "seq": 21,
+   "mistakes": [
+    {
+     "code": "GEO-COORD-TWOPT-FLIP",
+     "short": "CON",
+     "text": "Puts the change in x over the change in y"
+    },
+    {
+     "code": "GEO-COORD-TWOPT-ORDER",
+     "short": "STEP",
+     "text": "Subtracts in one order on top and the other order below, so the sign comes out wrong"
+    },
+    {
+     "code": "GEO-COORD-TWOPT-SIGN",
+     "short": "SE",
+     "text": "Slips with the sign of a negative number when simplifying"
+    },
+    {
+     "code": "GEO-COORD-TWOPT-ADD",
+     "short": "CON",
+     "text": "Adds the coordinates instead of taking their differences"
+    },
+    {
+     "code": "GEO-COORD-TWOPT-COORD",
+     "short": "CON",
+     "text": "Uses the coordinates of one point (y ÷ x) instead of the changes between two points"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Section 7.9.2: the slope m of the line through (x₁, y₁) and (x₂, y₂), with x₁ ≠ x₂, is",
+     "hint": "Change in y over change in x, both taken in the same order.",
+     "opts": [
+      [
+       "(x₂ - x₁)/(y₂ - y₁)",
+       "GEO-COORD-TWOPT-FLIP"
+      ],
+      [
+       "(y₂ - y₁)/(x₁ - x₂)",
+       "GEO-COORD-TWOPT-ORDER"
+      ],
+      [
+       "(y₂ + y₁)/(x₂ + x₁)",
+       "GEO-COORD-TWOPT-ADD"
+      ],
+      [
+       "(y₂ - y₁)/(x₂ - x₁)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the slope of the line segment joining (2, 3) and (4, 5).",
+     "hint": "(5 - 3)/(4 - 2).",
+     "check": "(5-3)/(4-2) == 1 and (5+3)/(4+2) == 4/3 and (5-3)/(2-4) == -1",
+     "opts": [
+      [
+       "4/3",
+       "GEO-COORD-TWOPT-ADD"
+      ],
+      [
+       "1",
+       null
+      ],
+      [
+       "-1",
+       "GEO-COORD-TWOPT-ORDER"
+      ],
+      [
+       "5/4",
+       "GEO-COORD-TWOPT-COORD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the slope of the line through (4, 8) and (5, 2).",
+     "hint": "(2 - 8)/(5 - 4).",
+     "check": "(2-8)/(5-4) == -6 and (2-8)/(4-5) == 6 and (5-4)/(2-8) == -1/6 and (2+8)/(5+4) == 10/9",
+     "opts": [
+      [
+       "6",
+       "GEO-COORD-TWOPT-ORDER"
+      ],
+      [
+       "-1/6",
+       "GEO-COORD-TWOPT-FLIP"
+      ],
+      [
+       "-6",
+       null
+      ],
+      [
+       "10/9",
+       "GEO-COORD-TWOPT-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the slope of the line through A(0, 4) and B(4, 0).",
+     "hint": "(0 - 4)/(4 - 0).",
+     "check": "(0-4)/(4-0) == -1 and (0-4)/(0-4) == 1 and 0/4 == 0",
+     "opts": [
+      [
+       "-1",
+       null
+      ],
+      [
+       "1",
+       "GEO-COORD-TWOPT-ORDER"
+      ],
+      [
+       "0",
+       "GEO-COORD-TWOPT-COORD"
+      ],
+      [
+       "Not defined",
+       "GEO-COORD-TWOPT-COORD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the slope of the line through A(4, 6) and B(7, 2).",
+     "hint": "(2 - 6)/(7 - 4).",
+     "check": "(2-6)/(7-4) == -4/3 and (2-6)/(4-7) == 4/3 and (7-4)/(2-6) == -3/4 and (2+6)/(7+4) == 8/11",
+     "opts": [
+      [
+       "4/3",
+       "GEO-COORD-TWOPT-ORDER"
+      ],
+      [
+       "-3/4",
+       "GEO-COORD-TWOPT-FLIP"
+      ],
+      [
+       "-4/3",
+       null
+      ],
+      [
+       "8/11",
+       "GEO-COORD-TWOPT-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the slope of the line through A(1.4, 3.7) and B(2.4, 1.3).",
+     "hint": "(1.3 - 3.7)/(2.4 - 1.4).",
+     "check": "isclose((1.3-3.7)/(2.4-1.4), -2.4) and isclose((2.4-1.4)/(1.3-3.7), -5/12) and isclose((1.3+3.7)/(2.4+1.4), 25/19)",
+     "opts": [
+      [
+       "-2.4",
+       null
+      ],
+      [
+       "2.4",
+       "GEO-COORD-TWOPT-ORDER"
+      ],
+      [
+       "-5/12",
+       "GEO-COORD-TWOPT-FLIP"
+      ],
+      [
+       "25/19",
+       "GEO-COORD-TWOPT-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the slope of the line through (a, 0) and (0, b), where a ≠ 0.",
+     "hint": "(b - 0)/(0 - a).",
+     "check": "all((b-0)/(0-a) == -b/a for a in (1, 2, -3) for b in (2, 5, -4))",
+     "opts": [
+      [
+       "b/a",
+       "GEO-COORD-TWOPT-ORDER"
+      ],
+      [
+       "-a/b",
+       "GEO-COORD-TWOPT-FLIP"
+      ],
+      [
+       "a/b",
+       "GEO-COORD-TWOPT-FLIP"
+      ],
+      [
+       "-b/a",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A is (1, 3), B is (3, 7) and C is (4, 9). Find the slopes of AB and BC. What do they tell you?",
+     "hint": "Slope of AB = (7 - 3)/(3 - 1); slope of BC = (9 - 7)/(4 - 3).",
+     "check": "(7-3)/(3-1) == 2 and (9-7)/(4-3) == 2 and (9-7)/(3-4) == -2 and (7+3)/(3+1) == 5/2 and (9+7)/(4+3) == 16/7",
+     "opts": [
+      [
+       "AB = 2 and BC = -2: they do not lie on one line",
+       "GEO-COORD-TWOPT-ORDER"
+      ],
+      [
+       "Both slopes are 2: A, B and C lie on one line",
+       null
+      ],
+      [
+       "AB = 7/3 and BC = 9/4: they do not lie on one line",
+       "GEO-COORD-TWOPT-COORD"
+      ],
+      [
+       "AB = 5/2 and BC = 16/7: they do not lie on one line",
+       "GEO-COORD-TWOPT-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Find the slope of the line through (2a, 3b) and (a, b), where a ≠ 0.",
+     "hint": "(b - 3b)/(a - 2a) = (-2b)/(-a).",
+     "check": "all((b-3*b)/(a-2*a) == 2*b/a for a in (1, 2, -3) for b in (2, 5, -4)) and all((b+3*b)/(a+2*a) == 4*b/(3*a) for a in (1, 2) for b in (3, 6))",
+     "opts": [
+      [
+       "-2b/a",
+       "GEO-COORD-TWOPT-SIGN"
+      ],
+      [
+       "2b/a",
+       null
+      ],
+      [
+       "a/(2b)",
+       "GEO-COORD-TWOPT-FLIP"
+      ],
+      [
+       "4b/(3a)",
+       "GEO-COORD-TWOPT-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Rafi finds the slope of the line through (-3, 2) and (5, -2) as ((-2) - 2)/((-3) - 5) = 1/2. Judge this.",
+     "hint": "Is the change in x taken in the same order as the change in y?",
+     "check": "(-2-2)/(-3-5) == 1/2 and (-2-2)/(5+3) == -1/2 and (5+3)/(-2-2) == -2 and (-2+2)/(5-3) == 0",
+     "opts": [
+      [
+       "Right",
+       "GEO-COORD-TWOPT-ORDER"
+      ],
+      [
+       "Wrong: the slope is 8/(-4) = -2",
+       "GEO-COORD-TWOPT-FLIP"
+      ],
+      [
+       "Wrong: the slope is 0",
+       "GEO-COORD-TWOPT-ADD"
+      ],
+      [
+       "Wrong: he took the x's the other way round; the slope is ((-2) - 2)/(5 - (-3)) = -1/2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A is (0, 0), B is (4, 1), C is (5, 4) and D is (1, 3). Find the slopes of AB, DC, AD and BC. What do you notice?",
+     "hint": "Work out each slope with (y₂ - y₁)/(x₂ - x₁).",
+     "check": "(1-0)/(4-0) == 1/4 and (4-3)/(5-1) == 1/4 and (3-0)/(1-0) == 3 and (4-1)/(5-4) == 3 and (4+3)/(5+1) == 7/6 and (5-1)/(4-3) == 4",
+     "opts": [
+      [
+       "AB and DC both have slope 1/4, and AD and BC both have slope 3: opposite sides have equal slopes",
+       null
+      ],
+      [
+       "AB and DC have slope 4, and AD and BC have slope 1/3",
+       "GEO-COORD-TWOPT-FLIP"
+      ],
+      [
+       "AB has slope 1/4 but DC has slope -1/4, so no two slopes are equal",
+       "GEO-COORD-TWOPT-ORDER"
+      ],
+      [
+       "AB has slope 1/4 but DC has slope 7/6, so no two slopes are equal",
+       "GEO-COORD-TWOPT-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A is (-1, 4) and B is (3, -4). M is the mid-point of AB. Find the slope of AM.",
+     "hint": "First M = ((-1 + 3)/2, (4 + (-4))/2). Then the slope of AM.",
+     "check": "(-1+3)/2 == 1 and (4-4)/2 == 0 and (0-4)/(1-(-1)) == -2 and (-4-4)/(3-(-1)) == -2 and (1+1)/(0-4) == -1/2",
+     "opts": [
+      [
+       "2",
+       "GEO-COORD-TWOPT-SIGN"
+      ],
+      [
+       "-1/2",
+       "GEO-COORD-TWOPT-FLIP"
+      ],
+      [
+       "-2, the same as the slope of AB",
+       null
+      ],
+      [
+       "0, because M lies on the X-axis",
+       "GEO-COORD-TWOPT-COORD"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.9.2b",
+   "name": "Lines parallel to the axes (slope 0, slope not defined); an unknown coordinate from a given slope (Try This, Think and Discuss p. 192, Example 24)",
+   "seq": 22,
+   "mistakes": [
+    {
+     "code": "GEO-COORD-AXSL-ZEROUND",
+     "short": "CON",
+     "text": "Mixes up slope 0 (parallel to the X-axis) and slope not defined (parallel to the Y-axis)"
+    },
+    {
+     "code": "GEO-COORD-AXSL-DIVZERO",
+     "short": "CON",
+     "text": "Treats a division by 0 as giving 0 or a number"
+    },
+    {
+     "code": "GEO-COORD-AXSL-SIGN",
+     "short": "SE",
+     "text": "Slips with a sign when clearing the fraction or moving a term"
+    },
+    {
+     "code": "GEO-COORD-AXSL-FLIP",
+     "short": "CON",
+     "text": "Sets the change in x over the change in y equal to the slope"
+    },
+    {
+     "code": "GEO-COORD-AXSL-CROSS",
+     "short": "STEP",
+     "text": "Clears the fraction wrongly: multiplies the slope into only part of the bracket, or does not multiply at all"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A is (3, 2) and B is (8, 2). Find the slope of AB. Is AB parallel to the X-axis?",
+     "hint": "Slope = (2 - 2)/(8 - 3).",
+     "check": "(2-2)/(8-3) == 0",
+     "opts": [
+      [
+       "Slope 0; yes, AB is parallel to the X-axis",
+       null
+      ],
+      [
+       "Slope not defined; AB is parallel to the Y-axis",
+       "GEO-COORD-AXSL-ZEROUND"
+      ],
+      [
+       "Slope 0; AB is parallel to the Y-axis",
+       "GEO-COORD-AXSL-ZEROUND"
+      ],
+      [
+       "Slope not defined, because (8 - 3) ÷ (2 - 2) has 0 below",
+       "GEO-COORD-AXSL-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A is (2, 1) and B is (2, 6). What is the slope of AB?",
+     "hint": "Look at the change in x.",
+     "check": "2-2 == 0 and 6-1 == 5",
+     "opts": [
+      [
+       "0, because AB is parallel to an axis",
+       "GEO-COORD-AXSL-ZEROUND"
+      ],
+      [
+       "5, the change in y",
+       "GEO-COORD-AXSL-DIVZERO"
+      ],
+      [
+       "Not defined, because the change in x is 0 (AB is parallel to the Y-axis)",
+       null
+      ],
+      [
+       "0, because the change in x is 0",
+       "GEO-COORD-AXSL-DIVZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which lines have slope 0?",
+     "hint": "Along such a line, what is the change in y?",
+     "opts": [
+      [
+       "Lines parallel to the Y-axis",
+       "GEO-COORD-AXSL-ZEROUND"
+      ],
+      [
+       "Lines parallel to the X-axis",
+       null
+      ],
+      [
+       "Every line through the origin",
+       "GEO-COORD-AXSL-DIVZERO"
+      ],
+      [
+       "Lines that meet both axes",
+       "GEO-COORD-AXSL-ZEROUND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why does the slope formula m = (y₂ - y₁)/(x₂ - x₁) need x₁ ≠ x₂?",
+     "hint": "What happens to the bottom of the fraction when x₁ = x₂?",
+     "opts": [
+      [
+       "If x₁ = x₂ the slope is 0",
+       "GEO-COORD-AXSL-DIVZERO"
+      ],
+      [
+       "If x₁ = x₂ the line is parallel to the X-axis",
+       "GEO-COORD-AXSL-ZEROUND"
+      ],
+      [
+       "If x₁ = x₂ the slope is just y₂ - y₁",
+       "GEO-COORD-AXSL-DIVZERO"
+      ],
+      [
+       "If x₁ = x₂ the change in x is 0, and we cannot divide by 0: the line is parallel to the Y-axis",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "P is (2, 5) and Q is (x, 3). The slope of PQ is 2. Find x.",
+     "hint": "(3 - 5)/(x - 2) = 2, so -2 = 2(x - 2).",
+     "check": "(3-5)/(1-2) == 2 and 2*3 == 2 + 4 and (-2-2)/(3-5) == 2 and -2 == 2*0 - 2",
+     "opts": [
+      [
+       "x = 3",
+       "GEO-COORD-AXSL-SIGN"
+      ],
+      [
+       "x = -2",
+       "GEO-COORD-AXSL-FLIP"
+      ],
+      [
+       "x = 0",
+       "GEO-COORD-AXSL-CROSS"
+      ],
+      [
+       "x = 1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The line through (k, 3) and (5, 7) has slope 2. Find k.",
+     "hint": "(7 - 3)/(5 - k) = 2, so 4 = 2(5 - k).",
+     "check": "(7-3)/(5-3) == 2 and (5-(-3))/(7-3) == 2 and 4 == 2*5 - 6 and 4 == 2*(7-5)",
+     "opts": [
+      [
+       "k = 7",
+       "GEO-COORD-AXSL-SIGN"
+      ],
+      [
+       "k = 3",
+       null
+      ],
+      [
+       "k = -3",
+       "GEO-COORD-AXSL-FLIP"
+      ],
+      [
+       "k = 6",
+       "GEO-COORD-AXSL-CROSS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Line p passes through (4, 2) and (4, -2). Line q passes through (-1, 5) and (3, 5). What can you say about their slopes?",
+     "hint": "For each line, which coordinate stays the same?",
+     "check": "4-4 == 0 and (5-5)/(3-(-1)) == 0",
+     "opts": [
+      [
+       "p is parallel to the Y-axis (slope not defined); q is parallel to the X-axis (slope 0)",
+       null
+      ],
+      [
+       "p is parallel to the X-axis (slope 0); q is parallel to the Y-axis (slope not defined)",
+       "GEO-COORD-AXSL-ZEROUND"
+      ],
+      [
+       "Both have slope 0",
+       "GEO-COORD-AXSL-DIVZERO"
+      ],
+      [
+       "Neither can have a slope, because a coordinate repeats",
+       "GEO-COORD-AXSL-ZEROUND"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The line through A(3, y) and B(7, 9) has slope 1/2. Find y.",
+     "hint": "(9 - y)/(7 - 3) = 1/2, so 9 - y = 4 × 1/2.",
+     "check": "(9-7)/(7-3) == 1/2 and 9 + 2 == 11 and (7-3)/(9-1) == 1/2 and 9 - 8.5 == 1/2",
+     "opts": [
+      [
+       "y = 11",
+       "GEO-COORD-AXSL-SIGN"
+      ],
+      [
+       "y = 1",
+       "GEO-COORD-AXSL-FLIP"
+      ],
+      [
+       "y = 7",
+       null
+      ],
+      [
+       "y = 8.5",
+       "GEO-COORD-AXSL-CROSS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For what value of k is the line through (k, 1) and (5, 8) parallel to the Y-axis?",
+     "hint": "On a line parallel to the Y-axis, every point has the same x-coordinate.",
+     "check": "5-5 == 0 and 8-1 != 0",
+     "opts": [
+      [
+       "No value of k, because the y-coordinates are different",
+       "GEO-COORD-AXSL-ZEROUND"
+      ],
+      [
+       "k = 0",
+       "GEO-COORD-AXSL-DIVZERO"
+      ],
+      [
+       "k = 5",
+       null
+      ],
+      [
+       "k = -5",
+       "GEO-COORD-AXSL-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A(-2, 3), B(4, k) and C(x, 9) lie on a line of slope 2. Find k and x.",
+     "hint": "Slope of AB: (k - 3)/(4 - (-2)) = 2. Slope of AC: (9 - 3)/(x - (-2)) = 2.",
+     "check": "(15-3)/(4+2) == 2 and (9-3)/(1+2) == 2 and (9-3)/(5-2) == 2 and (4+2)/(6-3) == 2 and (10+2)/(9-3) == 2 and 6 == 2*2 + 2",
+     "opts": [
+      [
+       "k = 15 and x = 5",
+       "GEO-COORD-AXSL-SIGN"
+      ],
+      [
+       "k = 15 and x = 1",
+       null
+      ],
+      [
+       "k = 6 and x = 10",
+       "GEO-COORD-AXSL-FLIP"
+      ],
+      [
+       "k = 15 and x = 2",
+       "GEO-COORD-AXSL-CROSS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Neha says: \"The line through (3, 4) and (3, -1) has slope 0, because the x-coordinates are the same.\" Judge this.",
+     "hint": "Which part of the slope fraction is 0 here?",
+     "check": "3-3 == 0 and -1-4 == -5",
+     "opts": [
+      [
+       "Right",
+       "GEO-COORD-AXSL-ZEROUND"
+      ],
+      [
+       "Wrong: the slope is -5",
+       "GEO-COORD-AXSL-DIVZERO"
+      ],
+      [
+       "Wrong: the slope is 5",
+       "GEO-COORD-AXSL-SIGN"
+      ],
+      [
+       "Wrong: the change in x is 0, so the slope is not defined; the line is parallel to the Y-axis",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "P is (1, -2) and Q is (x, 4). Find x so that (a) the slope of PQ is 3, and (b) PQ is parallel to the Y-axis.",
+     "hint": "(a) (4 - (-2))/(x - 1) = 3. (b) What must the x-coordinates be?",
+     "check": "(4-(-2))/(3-1) == 3 and isclose(2/(5/3 - 1), 3) and (19-1)/(4+2) == 3",
+     "opts": [
+      [
+       "(a) x = 3; (b) x = 1",
+       null
+      ],
+      [
+       "(a) x = 5/3; (b) x = 1",
+       "GEO-COORD-AXSL-SIGN"
+      ],
+      [
+       "(a) x = 3; (b) no such x, because the y-coordinates differ",
+       "GEO-COORD-AXSL-ZEROUND"
+      ],
+      [
+       "(a) x = 19; (b) x = 1",
+       "GEO-COORD-AXSL-FLIP"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
