@@ -60,7 +60,7 @@ and Social Studies wait for the textbooks from the school.
 | 8 Similar Triangles | G | 8.6e, 8.6f, 8.7a | drafted (36) |
 | 9 Tangents and Secants to a Circle | A | 9.1.1a, 9.2a, 9.2b, 9.2.2a | drafted (48) |
 | 9 Tangents and Secants to a Circle | B | 9.2.1a, 9.3a, 9.3b, 9.3.1a | drafted (48) |
-| 9 Tangents and Secants to a Circle | C | 9.3c-9.3e | to do |
+| 9 Tangents and Secants to a Circle | C | 9.3c-9.3e | drafted (36) |
 | 9 Tangents and Secants to a Circle | D | 9.4a, 9.4.1a-9.4.1c | to do |
 | 10 Mensuration | - | topic list not made yet | to do |
 | 11 Trigonometry | - | topic list not made yet | to do |
@@ -101,6 +101,8 @@ and Social Studies wait for the textbooks from the school.
 | 10 Natural resources | - | topic list not made yet | to do |
 
 ## Run log (newest first; one line per run: date, block, questions, anything a person must look at)
+
+- 2026-12-10: Maths Ch 9 Block C (angles: the centre on the bisector, ∠PAQ = 2∠OPQ, the tangents and the angle at the centre adding to 180°, Example 1; concentric circles: the chord touching the smaller circle is bisected; quadrilaterals and triangles around a circle: AB + CD = BC + DA, the rhombus, tangent pieces, parallel tangents), 36 questions. Chapter 9 has 132 questions so far; Block D (areas of sectors and segments) is left. Blind solve by a separate agent agreed 36 of 36; in four 'why' or 'which judgement' questions the right option was the only reasoned one, so the wrong options were rewritten with reasons, and one answer that repeated a given length was given new numbers. A PERSON MUST LOOK: no answers are printed for Exercise 9.2 or the Optional Exercise (worked out here: 70°, 50°, 90°, 8 cm, AB = 15 and AC = 9, TP = 20/3); Exercise 9.2 item 4 needs Heron's formula and Optional item 2 needs similar triangles; two questions go beyond the book. See the seven points for a teacher under "Block C briefs" in `briefs/class10_mathematics_ch09.md`. This run did Blocks A, B and C of Chapter 9.
 
 - 2026-12-10: Maths Ch 9 Block B (constructing the tangent at a point; how many tangents from a point inside, on and outside the circle; Theorem 9.2, equal tangents, with its RHS and Pythagoras proofs; constructing the pair of tangents from an external point), 48 questions. Chapter 9 has 96 questions so far; Blocks C and D are left. Blind solve by a separate agent agreed 48 of 48; in six 'which judgement' questions the right option was the only long one, so the wrong options were rewritten with reasons of the same length. A PERSON MUST LOOK: no answers are printed for Exercises 9.1 and 9.2 (worked out here); the Try This for a tangent when the centre is not known cannot be read online, so 9.2.1a question 6 uses the Class 9 way (find the centre first); three questions go beyond the book (the distance formula, the perimeter 2PA, the length of AB). See the five points for a teacher under "Block B briefs" in `briefs/class10_mathematics_ch09.md`.
 

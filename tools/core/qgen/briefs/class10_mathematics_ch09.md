@@ -42,9 +42,9 @@ the angle sign and some equals signs in this chapter.
 | B | 6 | 9.3a | Number of tangents from a point inside, on and outside the circle; the length of a tangent (pp. 234-235; Do This p. 230 item ii; Exercise 9.2 item 9) | 12 questions drafted |
 | B | 7 | 9.3b | Theorem 9.2: the two tangents from an external point are equal; the RHS proof and the Pythagoras proof; using it to find lengths (p. 235) | 12 questions drafted |
 | B | 8 | 9.3.1a | Constructing the pair of tangents from an external point: the steps, why ∠PAO = 90°, checking a measured length by calculation (p. 236; Exercise 9.2 items 5, 6 and 7) | 12 questions drafted |
-| C | 9 | 9.3c | Angles: the centre lies on the bisector of the angle between the tangents; ∠QAP = 2∠OPQ; the angle between the tangents and the angle at the centre add to 180° (pp. 236-239; Example 1; Exercise 9.2 item 1 (iii), (iv); Optional Exercise item 1) | to do |
-| C | 10 | 9.3d | Concentric circles: the chord of the bigger circle touching the smaller is bisected at the point of contact (p. 237; Exercise 9.2 items 2 and 6; Optional Exercise item 2, in words) | to do |
-| C | 11 | 9.3e | A quadrilateral or triangle around a circle: AB + CD = BC + DA; a parallelogram around a circle is a rhombus; tangent lengths in a triangle; parallel tangents and ∠AOB = 90° (p. 238; Exercise 9.2 items 1 (v), 3 and 4; Optional Exercise item 3) | to do |
+| C | 9 | 9.3c | Angles: the centre lies on the bisector of the angle between the tangents; ∠QAP = 2∠OPQ; the angle between the tangents and the angle at the centre add to 180° (pp. 236-239; Example 1; Exercise 9.2 item 1 (iii), (iv); Optional Exercise item 1) | 12 questions drafted |
+| C | 10 | 9.3d | Concentric circles: the chord of the bigger circle touching the smaller is bisected at the point of contact (p. 237; Exercise 9.2 items 2 and 6; Optional Exercise item 2, in words) | 12 questions drafted |
+| C | 11 | 9.3e | A quadrilateral or triangle around a circle: AB + CD = BC + DA; a parallelogram around a circle is a rhombus; tangent lengths in a triangle; parallel tangents and ∠AOB = 90° (p. 238; Exercise 9.2 items 1 (v), 3 and 4; Optional Exercise item 3) | 12 questions drafted |
 | D | 12 | 9.4a | Secant, chord and segment: minor segment, major segment, semicircle; splitting a picture into known shapes; the area formulas (pp. 241-242) | to do |
 | D | 13 | 9.4.1a | Area of a sector, (x/360)πr² (p. 243; Do This items 1 and 2) | to do |
 | D | 14 | 9.4.1b | Area of a segment = area of the sector - area of the triangle; the major segment (pp. 243-244; Example 1; Exercise 9.3 items 1 and 2) | to do |
@@ -149,3 +149,50 @@ For a teacher to confirm from the printed book:
    at 4 cm; P(3, 4) and Q(6, 8); radius 5 with a point 3 cm from O; tangent 12 and radius 9 (OM = 7.5); 2x + 1 and
    3x - 4; radius 5 at 13 cm (24 cm; perimeter 34; area 60; AB = 120/13); PA = 10 (perimeter 20); radius 3 at 5 cm
    (MA = 2.5, PA = 4); the bangle readings 7.8 and 7.9 cm.
+
+## Block C briefs
+
+Textbook facts used (pp. 236-241, 247-248): Statement 1 (the centre lies on the bisector of the angle between the two
+tangents from an external point: triangles OQP and ORP are congruent, so ∠QPO = ∠OPR); Statement 2 (two concentric
+circles: the chord AB of the bigger circle that touches the smaller one at P is bisected at P: OP ⊥ AB, triangles OAP
+and OBP congruent, the book asks "Why?"); Statement 3 (tangents AP and AQ from A: ∠QAP = 2∠OPQ = 2∠OQP, through
+∠APQ = 90° - θ/2); Statement 4 (a quadrilateral ABCD drawn around a circle: AP = AS, BP = BQ, DR = DS, CR = CQ, so
+AB + CD = BC + DA); Example 1 (a pair of tangents inclined at 60° to a circle of radius 5 cm: ∠OPA = 30°,
+sin 30° = OA/OP, OP = 10 cm, printed answer); Try This (radii OA and OB with ∠AOB = 120°; the tangents at A and B meet
+on the bisector); Exercise 9.2 item 1 (iii) (∠QOP = 110°: find ∠PAQ; options 60°, 70°, 80°, 90°), (iv) (tangents
+inclined at 80°: find ∠POA; options 50°, 60°, 70°, 80°), (v) (parallel tangents XY and X′Y′, a third tangent touching
+at C: find ∠AOB; options 80°, 100°, 90°, 60°); item 2 (radii 5 cm and 3 cm); item 3 (a parallelogram around a circle
+is a rhombus); item 4 (triangle ABC around a circle of radius 3 cm, BD = 9 cm, DC = 3 cm: find AB and AC); item 6
+(radii 4 cm and 6 cm); Optional Exercise items 1 (the angle between the tangents is supplementary to the angle at the
+centre), 2 (chord PQ = 8 cm of a circle of radius 5 cm; the tangents at P and Q meet at T: find TP) and 3 (opposite
+sides of a quadrilateral around a circle subtend supplementary angles at the centre).
+
+Core ideas and must-knows:
+- 9.3c: OP bisects ∠APB; ∠APB + ∠AOB = 180° (quadrilateral OAPB with two right angles); ∠PAQ = 2∠OPQ; Example 1
+  uses sin 30° = 1/2.
+- 9.3d: the chord of the bigger circle touching the smaller one has length 2√(R² - r²) and is bisected at the point
+  of contact.
+- 9.3e: opposite sides of a quadrilateral around a circle have equal sums; tangent pieces from each corner are equal;
+  a parallelogram around a circle is a rhombus; parallel tangents give ∠AOB = 90°.
+
+Named mistakes: in the batch file `batches/class10_mathematics_ch09_blockC.json` (6 for 9.3c, 5 for 9.3d, 5 for 9.3e),
+each with its detailed code and the Mathematics short code.
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 9.2 or the Optional Exercise. The answers used are worked out here:
+   item 1 (iii) 70°, (iv) 50°, (v) 90°; item 2: 8 cm; item 3: a rhombus; item 4: AB = 15 cm, AC = 9 cm; item 6 (as a
+   chord): 4√5 cm; Optional item 2: TP = 20/3 cm. Example 1 (10 cm) is used as printed.
+2. Exercise 9.2 item 1 (iii), (iv) and (v) keep only their right answers (70°, 50°, 90°); the other options are ours,
+   so that each wrong option is the answer one named mistake gives. In (v) the figure cannot be read online; the
+   question says in words that the third tangent touches at C and meets XY at A and X′Y′ at B.
+3. Exercise 9.2 item 4 needs Heron's formula (Class 9) or the area = radius × half the perimeter; the book's figure is
+   not readable online, but all numbers are in the words. Optional item 2 is asked in words and solved with similar
+   triangles (Chapter 8). Hold them back if judged too hard.
+4. Example 1 uses sin 30° before Chapter 11 (Trigonometry); 9.3c questions 6 and 10 follow the book in this.
+5. Our own extensions, all recomputed: 9.3d question 12 (the area of the ring, 144π) and 9.3e question 11 (only a
+   square among rectangles) are not in the book.
+6. Every name in the questions (Sita, Ravi) is ours.
+7. Our own numbers: ∠APB = 60° and 80° as given; ∠PAQ = 50°; ∠AOB = 120°; 2x + 10 and 3x; ∠OPQ = 35°; radii 13 and 5;
+   10 with a 16 cm chord; 8 with a 30 cm chord; radii 5 and 3 with a chord 4 cm from O; a 24 cm chord; AB = 6, BC = 7,
+   CD = 9; tangent pieces 4, 6 and 5; AB = 6 for the parallelogram; ∠AOB = 115°; sides 10, 12 and 8; 2x + 10 and
+   3x - 5.
