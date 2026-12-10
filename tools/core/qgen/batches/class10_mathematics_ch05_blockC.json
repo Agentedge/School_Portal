@@ -1,0 +1,1404 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 5,
+ "chapter_name": "Quadratic Equations",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), Exercise 5.2 items 2 to 10 (pp. 112-113), solved by the factorisation method of section 5.3 (pp. 110-112). The online copy prints no answers for Exercise 5.2; the answers used are worked out and recomputed. The book does not explain upstream and downstream speeds before item 10 (it does so in Example 13, p. 122); the boat questions state the rule in the hint. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "C - word problems solved by factorisation: numbers; right triangle, rectangle and triangle; cost of articles, boys and girls; two trains at right angles and a motor boat",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "5.3f",
+   "name": "Word problems solved by factorisation: numbers",
+   "seq": 11,
+   "mistakes": [
+    {
+     "code": "ALG-QUAD-WPNUM-SUMPROD",
+     "short": "CON",
+     "text": "Mixes up the sum and the product: writes the other number as x - 27 or 27 + x, or uses 182 as the sum and 27 as the product"
+    },
+    {
+     "code": "ALG-QUAD-WPNUM-SQSUM",
+     "short": "CON",
+     "text": "Squares the sum where the squares are to be added, or adds the numbers without squaring them"
+    },
+    {
+     "code": "ALG-QUAD-WPNUM-NEXT",
+     "short": "CON",
+     "text": "Writes the next integer wrongly: 2x for the next integer, or x + 1 for the next odd integer"
+    },
+    {
+     "code": "ALG-QUAD-WPNUM-CALC",
+     "short": "CE",
+     "text": "Slip in multiplying out or in the arithmetic: (x + 1)² as x² + 1, or a pair with the right product but the wrong sum"
+    },
+    {
+     "code": "ALG-QUAD-WPNUM-SIGN",
+     "short": "SE",
+     "text": "Sign slip when a number is taken to the other side, or gives negative numbers where the roots or the story are positive"
+    },
+    {
+     "code": "ALG-QUAD-WPNUM-NOTASKED",
+     "short": "STEP",
+     "text": "Gives one number where two are asked, gives the two roots as the two numbers, or gives the sum where the product is asked"
+    },
+    {
+     "code": "ALG-QUAD-WPNUM-HALFSTEP",
+     "short": "STEP",
+     "text": "Divides some terms of the equation by 2 and not the others"
+    },
+    {
+     "code": "ALG-QUAD-WPNUM-DROP",
+     "short": "CON",
+     "text": "Leaves out a root that fits, or thinks the two roots give two different answers"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The sum of two numbers is 27. One of them is x. What is the other?",
+     "hint": "The two numbers add up to 27.",
+     "opts": [
+      [
+       "x - 27",
+       "ALG-QUAD-WPNUM-SUMPROD"
+      ],
+      [
+       "27 - x",
+       null
+      ],
+      [
+       "27 + x",
+       "ALG-QUAD-WPNUM-SUMPROD"
+      ],
+      [
+       "27x",
+       "ALG-QUAD-WPNUM-SUMPROD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The sum of two numbers is 27 and their product is 182. One number is x. Which equation fits?",
+     "hint": "The other number is 27 - x. 'Product' means multiply.",
+     "check": "13*(27 - 13) == 182 and 14*(27 - 14) == 182 and 13*(182 - 13) != 27 and 13*(13 + 27) != 182",
+     "opts": [
+      [
+       "x + (27 - x) = 182",
+       "ALG-QUAD-WPNUM-SUMPROD"
+      ],
+      [
+       "x(182 - x) = 27",
+       "ALG-QUAD-WPNUM-SUMPROD"
+      ],
+      [
+       "x(27 - x) = 182",
+       null
+      ],
+      [
+       "x(x + 27) = 182",
+       "ALG-QUAD-WPNUM-SUMPROD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "x(27 - x) = 182 is written in standard form with the coefficient of x² as 1. Which equation is it?",
+     "hint": "27x - x² = 182. Take everything to one side so that x² is positive.",
+     "check": "all((x*(27 - x) == 182) == (x*x - 27*x + 182 == 0) for x in range(0, 28)) and all((x*(x + 27) == 182) == (x*x + 27*x - 182 == 0) for x in range(0, 28))",
+     "opts": [
+      [
+       "x² - 27x + 182 = 0",
+       null
+      ],
+      [
+       "x² + 27x + 182 = 0",
+       "ALG-QUAD-WPNUM-SIGN"
+      ],
+      [
+       "x² - 27x - 182 = 0",
+       "ALG-QUAD-WPNUM-SIGN"
+      ],
+      [
+       "x² + 27x - 182 = 0",
+       "ALG-QUAD-WPNUM-SUMPROD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The sum of two numbers is 27 and their product is 182. This gives x² - 27x + 182 = 0, which is (x - 13)(x - 14) = 0. Which are the two numbers?",
+     "hint": "The roots are 13 and 14. If one number is 13, the other is 27 - 13.",
+     "check": "13 + 14 == 27 and 13*14 == 182 and 26*7 == 182 and 26 + 7 != 27 and all((x - 13)*(x - 14) == x*x - 27*x + 182 for x in range(-6, 7))",
+     "opts": [
+      [
+       "-13 and -14",
+       "ALG-QUAD-WPNUM-SIGN"
+      ],
+      [
+       "13 only",
+       "ALG-QUAD-WPNUM-NOTASKED"
+      ],
+      [
+       "26 and 7",
+       "ALG-QUAD-WPNUM-CALC"
+      ],
+      [
+       "13 and 14",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The squares of two consecutive positive integers add up to 613. Let the smaller integer be x. Which equation fits?",
+     "hint": "The next integer is x + 1. Square each one first, then add.",
+     "check": "17**2 + 18**2 == 613 and (17 + 18)**2 != 613 and 17 + 18 != 613 and 17**2 + 34**2 != 613",
+     "opts": [
+      [
+       "(x + x + 1)² = 613",
+       "ALG-QUAD-WPNUM-SQSUM"
+      ],
+      [
+       "x + (x + 1) = 613",
+       "ALG-QUAD-WPNUM-SQSUM"
+      ],
+      [
+       "x² + (x + 1)² = 613",
+       null
+      ],
+      [
+       "x² + (2x)² = 613",
+       "ALG-QUAD-WPNUM-NEXT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "x² + (x + 1)² = 613 is simplified. Which equation comes?",
+     "hint": "(x + 1)² = x² + 2x + 1. Collect the terms, take 613 across and divide every term by 2.",
+     "check": "all((x*x + (x + 1)**2 == 613) == (x*x + x - 306 == 0) for x in range(-40, 40)) and all(x*x + (x + 1)**2 - 613 == 2*(x*x + x - 306) for x in range(-40, 40)) and (1 + 613)/2 == 307",
+     "opts": [
+      [
+       "x² + x - 612 = 0",
+       "ALG-QUAD-WPNUM-HALFSTEP"
+      ],
+      [
+       "x² - 306 = 0",
+       "ALG-QUAD-WPNUM-CALC"
+      ],
+      [
+       "x² + x + 307 = 0",
+       "ALG-QUAD-WPNUM-SIGN"
+      ],
+      [
+       "x² + x - 306 = 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The squares of two consecutive positive integers add up to 613. With the smaller one as x, x² + x - 306 = 0, which is (x + 18)(x - 17) = 0. Which are the two integers?",
+     "hint": "The roots are 17 and -18. The integers are positive, and the second one is x + 1.",
+     "check": "17**2 + 18**2 == 613 and 18**2 + 19**2 != 613 and all((x + 18)*(x - 17) == x*x + x - 306 for x in range(-6, 7))",
+     "opts": [
+      [
+       "17 and 18",
+       null
+      ],
+      [
+       "17 and -18",
+       "ALG-QUAD-WPNUM-NOTASKED"
+      ],
+      [
+       "18 and 19",
+       "ALG-QUAD-WPNUM-CALC"
+      ],
+      [
+       "-18 and -17",
+       "ALG-QUAD-WPNUM-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The sum of two numbers is 27 and their product is 182. With one number as x, the roots of the equation are 13 and 14. Which statement is right?",
+     "hint": "If x = 13, the other number is 27 - 13. If x = 14, the other is 27 - 14.",
+     "check": "27 - 13 == 14 and 27 - 14 == 13 and 13*14 == 182",
+     "opts": [
+      [
+       "Only x = 13 can be used; x = 14 gives a different pair of numbers",
+       "ALG-QUAD-WPNUM-DROP"
+      ],
+      [
+       "Both roots give the same pair of numbers, 13 and 14",
+       null
+      ],
+      [
+       "There are four numbers in all: 13, 14, -13 and -14",
+       "ALG-QUAD-WPNUM-SIGN"
+      ],
+      [
+       "x = 14 is left out, because the other number would be smaller than x",
+       "ALG-QUAD-WPNUM-DROP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The sum of two numbers is 15 and their product is 56. Which are the two numbers?",
+     "hint": "x(15 - x) = 56 gives x² - 15x + 56 = 0. Two numbers with the sum -15 and the product 56 are -7 and -8.",
+     "check": "7 + 8 == 15 and 7*8 == 56 and 14*4 == 56 and 14 + 4 != 15 and all((x - 7)*(x - 8) == x*x - 15*x + 56 for x in range(-6, 7))",
+     "opts": [
+      [
+       "-7 and -8",
+       "ALG-QUAD-WPNUM-SIGN"
+      ],
+      [
+       "14 and 4",
+       "ALG-QUAD-WPNUM-CALC"
+      ],
+      [
+       "7 and 8",
+       null
+      ],
+      [
+       "7 only",
+       "ALG-QUAD-WPNUM-NOTASKED"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The squares of two consecutive positive integers add up to 613. What is the PRODUCT of the two integers?",
+     "hint": "With the smaller one as x: x² + (x + 1)² = 2x² + 2x + 1 = 2x(x + 1) + 1. Or find the integers first.",
+     "check": "17*18 == 306 and 17**2 + 18**2 == 613 and (613 - 1)/2 == 306 and 17 + 18 == 35 and 35**2 == 1225 and all(x*x + (x + 1)**2 == 2*x*(x + 1) + 1 for x in range(0, 40))",
+     "opts": [
+      [
+       "612",
+       "ALG-QUAD-WPNUM-HALFSTEP"
+      ],
+      [
+       "35",
+       "ALG-QUAD-WPNUM-NOTASKED"
+      ],
+      [
+       "306",
+       null
+      ],
+      [
+       "1225",
+       "ALG-QUAD-WPNUM-SQSUM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The squares of two consecutive odd positive integers add up to 130. Which are the two integers?",
+     "hint": "Let them be x and x + 2. Then x² + (x + 2)² = 130, which becomes x² + 2x - 63 = 0.",
+     "check": "7**2 + 9**2 == 130 and 7**2 + 8**2 != 130 and all((x*x + (x + 2)**2 == 130) == (x*x + 2*x - 63 == 0) for x in range(-40, 40)) and all((x + 9)*(x - 7) == x*x + 2*x - 63 for x in range(-6, 7))",
+     "opts": [
+      [
+       "7 and 9",
+       null
+      ],
+      [
+       "7 and 8",
+       "ALG-QUAD-WPNUM-NEXT"
+      ],
+      [
+       "-9 and -7",
+       "ALG-QUAD-WPNUM-SIGN"
+      ],
+      [
+       "7 and -9",
+       "ALG-QUAD-WPNUM-NOTASKED"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "The squares of two consecutive positive integers add up to 613. A student writes: 'x² + (x + 1)² = 613, so x² + x² + 1 = 613, so 2x² = 612 and x² = 306. But 306 is not the square of a whole number, so there are no such integers.' Judge.",
+     "hint": "Check her second line: what is (x + 1)² when it is multiplied out?",
+     "check": "17**2 + 18**2 == 613 and all((x + 1)**2 == x*x + 2*x + 1 for x in range(-6, 7)) and all(k*k != 306 for k in range(0, 20)) and all((2*k + 1)**2 != 613 for k in range(0, 20))",
+     "opts": [
+      [
+       "She is right: 306 is not a perfect square, so there are no such integers",
+       "ALG-QUAD-WPNUM-CALC"
+      ],
+      [
+       "She is wrong: the sum should be squared, (2x + 1)² = 613",
+       "ALG-QUAD-WPNUM-SQSUM"
+      ],
+      [
+       "She is wrong: (x + 1)² = x² + 2x + 1, and the integers are 17 and 18",
+       null
+      ],
+      [
+       "She is wrong: the next integer is 2x, so 5x² = 613",
+       "ALG-QUAD-WPNUM-NEXT"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.3g",
+   "name": "Word problems solved by factorisation: right triangle, rectangle, triangle",
+   "seq": 12,
+   "mistakes": [
+    {
+     "code": "ALG-QUAD-WPGEO-PYTH",
+     "short": "CON",
+     "text": "Uses the right-triangle rule wrongly: adds the sides and not their squares, puts the hypotenuse on the wrong side, or uses the hypotenuse as a height"
+    },
+    {
+     "code": "ALG-QUAD-WPGEO-HALF",
+     "short": "CON",
+     "text": "Forgets a half or a double: takes the whole perimeter for length + breadth, or leaves out the half in the area of a triangle"
+    },
+    {
+     "code": "ALG-QUAD-WPGEO-RELREV",
+     "short": "CON",
+     "text": "Turns a comparison the wrong way: x + 7 for '7 less', or the base and the altitude changing places"
+    },
+    {
+     "code": "ALG-QUAD-WPGEO-CALC",
+     "short": "CE",
+     "text": "Slip in the arithmetic: gives measures with the right area but the wrong perimeter"
+    },
+    {
+     "code": "ALG-QUAD-WPGEO-SIGN",
+     "short": "SE",
+     "text": "Sign slip when a number is taken to the other side or inside a bracket"
+    },
+    {
+     "code": "ALG-QUAD-WPGEO-NOTASKED",
+     "short": "STEP",
+     "text": "Gives one measure where two are asked, or reads two students' answers as two different figures"
+    },
+    {
+     "code": "ALG-QUAD-WPGEO-KEEPNEG",
+     "short": "CON",
+     "text": "Keeps a negative root as a length"
+    },
+    {
+     "code": "ALG-QUAD-WPGEO-MEASURE",
+     "short": "CON",
+     "text": "Uses the wrong measure: adds the sides where the area needs their product, or takes the perimeter for the area"
+    },
+    {
+     "code": "ALG-QUAD-WPGEO-DROP",
+     "short": "CON",
+     "text": "Leaves out a root that fits, or reads the two roots as two different figures"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In a right triangle the altitude is 7 cm less than the base, and the hypotenuse is 13 cm. Let the base be x cm. What is the altitude?",
+     "hint": "'7 less than the base' means: take 7 away from the base.",
+     "opts": [
+      [
+       "(x - 7) cm",
+       null
+      ],
+      [
+       "(x + 7) cm",
+       "ALG-QUAD-WPGEO-RELREV"
+      ],
+      [
+       "(7 - x) cm",
+       "ALG-QUAD-WPGEO-RELREV"
+      ],
+      [
+       "7x cm",
+       "ALG-QUAD-WPGEO-RELREV"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In a right triangle the altitude is 7 cm less than the base, and the hypotenuse is 13 cm. With the base as x cm, which equation fits?",
+     "hint": "The base and the altitude are the two sides that make the right angle. Their squares add up to the square of the hypotenuse.",
+     "check": "12**2 + 5**2 == 13**2 and 12 - 7 == 5 and 12 + 5 != 13 and 12**2 - 5**2 != 13**2",
+     "opts": [
+      [
+       "x + (x - 7) = 13",
+       "ALG-QUAD-WPGEO-PYTH"
+      ],
+      [
+       "x² + 13² = (x - 7)²",
+       "ALG-QUAD-WPGEO-PYTH"
+      ],
+      [
+       "x² - (x - 7)² = 13²",
+       "ALG-QUAD-WPGEO-PYTH"
+      ],
+      [
+       "x² + (x - 7)² = 13²",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In a right triangle the altitude is 7 cm less than the base, and the hypotenuse is 13 cm. With the base as x cm this gives x² - 7x - 60 = 0, which is (x - 12)(x + 5) = 0. What are the other two sides?",
+     "hint": "The roots are 12 and -5. The base is a length. The altitude is 7 cm less than the base.",
+     "check": "12*12 - 7*12 - 60 == 0 and (-5)**2 - 7*(-5) - 60 == 0 and 12 - 7 == 5 and 12**2 + 5**2 == 13**2 and all((x - 12)*(x + 5) == x*x - 7*x - 60 for x in range(-6, 7))",
+     "opts": [
+      [
+       "12 cm and -5 cm",
+       "ALG-QUAD-WPGEO-KEEPNEG"
+      ],
+      [
+       "12 cm and 5 cm",
+       null
+      ],
+      [
+       "12 cm and 19 cm",
+       "ALG-QUAD-WPGEO-RELREV"
+      ],
+      [
+       "12 cm only",
+       "ALG-QUAD-WPGEO-NOTASKED"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The perimeter of a rectangle is 28 m. What is the sum of its length and its breadth?",
+     "hint": "Perimeter = 2 × (length + breadth).",
+     "check": "2*14 == 28 and 2*(10 + 4) == 28",
+     "opts": [
+      [
+       "28 m",
+       "ALG-QUAD-WPGEO-HALF"
+      ],
+      [
+       "56 m",
+       "ALG-QUAD-WPGEO-HALF"
+      ],
+      [
+       "14 m",
+       null
+      ],
+      [
+       "7 m",
+       "ALG-QUAD-WPGEO-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A rectangle has a perimeter of 28 m and an area of 40 m². Let the length be x metres. Which equation fits?",
+     "hint": "Length + breadth = 14, so the breadth is 14 - x. Area = length × breadth.",
+     "check": "10*(14 - 10) == 40 and 4*(14 - 4) == 40 and 10*(28 - 10) != 40 and 10*(14 + 10) != 40",
+     "opts": [
+      [
+       "x(28 - x) = 40",
+       "ALG-QUAD-WPGEO-HALF"
+      ],
+      [
+       "2x + 2(14 - x) = 40",
+       "ALG-QUAD-WPGEO-MEASURE"
+      ],
+      [
+       "x(14 + x) = 40",
+       "ALG-QUAD-WPGEO-SIGN"
+      ],
+      [
+       "x(14 - x) = 40",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A rectangle has a perimeter of 28 m and an area of 40 m². With the length as x metres, x² - 14x + 40 = 0, which is (x - 10)(x - 4) = 0. What are the measures of the rectangle?",
+     "hint": "The roots are 10 and 4. Check the perimeter and the area of your answer.",
+     "check": "2*(10 + 4) == 28 and 10*4 == 40 and 2*(20 + 2) != 28 and 2*(8 + 5) != 28 and 10*18 != 40 and all((x - 10)*(x - 4) == x*x - 14*x + 40 for x in range(-6, 7))",
+     "opts": [
+      [
+       "10 m by 4 m",
+       null
+      ],
+      [
+       "20 m by 2 m",
+       "ALG-QUAD-WPGEO-CALC"
+      ],
+      [
+       "8 m by 5 m",
+       "ALG-QUAD-WPGEO-CALC"
+      ],
+      [
+       "10 m by 18 m",
+       "ALG-QUAD-WPGEO-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The base of a triangle is 4 cm longer than its altitude, and its area is 48 cm². Let the altitude be x cm. Which equation fits, in standard form?",
+     "hint": "Area of a triangle = half × base × altitude. The base is x + 4. Multiply both sides by 2.",
+     "check": "all((x*(x + 4) == 2*48) == (x*x + 4*x - 96 == 0) for x in range(-20, 21)) and 8*12/2 == 48",
+     "opts": [
+      [
+       "x² + 4x - 48 = 0",
+       "ALG-QUAD-WPGEO-HALF"
+      ],
+      [
+       "x² - 4x - 96 = 0",
+       "ALG-QUAD-WPGEO-RELREV"
+      ],
+      [
+       "x² + 4x - 96 = 0",
+       null
+      ],
+      [
+       "x² + 4x + 96 = 0",
+       "ALG-QUAD-WPGEO-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The base of a triangle is 4 cm longer than its altitude, and its area is 48 cm². With the altitude as x cm, x² + 4x - 96 = 0, which is (x + 12)(x - 8) = 0. What are the altitude and the base?",
+     "hint": "The roots are 8 and -12. The altitude is x, and the base is 4 cm longer.",
+     "check": "8*8 + 4*8 - 96 == 0 and (-12)**2 + 4*(-12) - 96 == 0 and 8*12/2 == 48 and 12 - 8 == 4 and all((x + 12)*(x - 8) == x*x + 4*x - 96 for x in range(-6, 7))",
+     "opts": [
+      [
+       "Altitude 12 cm and base 8 cm",
+       "ALG-QUAD-WPGEO-RELREV"
+      ],
+      [
+       "Altitude 8 cm and base 4 cm",
+       "ALG-QUAD-WPGEO-RELREV"
+      ],
+      [
+       "Altitude -12 cm and base -8 cm",
+       "ALG-QUAD-WPGEO-KEEPNEG"
+      ],
+      [
+       "Altitude 8 cm and base 12 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A rectangle has a perimeter of 28 m and an area of 40 m². With the length as x metres the roots are 10 and 4, both positive. What do the two roots mean?",
+     "hint": "If the length is 10, the breadth is 14 - 10. If the length is 4, the breadth is 14 - 4.",
+     "check": "14 - 10 == 4 and 14 - 4 == 10 and 2*(10 + 4) == 28 and 10*4 == 40",
+     "opts": [
+      [
+       "Two different rectangles: one of side 10 m and one of side 4 m",
+       "ALG-QUAD-WPGEO-DROP"
+      ],
+      [
+       "Only 10 fits; 4 is left out because it is the smaller root",
+       "ALG-QUAD-WPGEO-DROP"
+      ],
+      [
+       "The same rectangle both ways: its sides are 10 m and 4 m",
+       null
+      ],
+      [
+       "The length of the rectangle is 10 + 4 = 14 m",
+       "ALG-QUAD-WPGEO-MEASURE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In a right triangle the altitude is 7 cm less than the base, and the hypotenuse is 17 cm. What is the area of the triangle?",
+     "hint": "With the base as x: x² + (x - 7)² = 17², which becomes x² - 7x - 120 = 0, or (x - 15)(x + 8) = 0. Then area = half × base × altitude.",
+     "check": "15**2 + 8**2 == 17**2 and 15 - 7 == 8 and 15*8/2 == 60 and 15*17/2 == 127.5 and 15*22/2 == 165 and all((x*x + (x - 7)**2 == 289) == (x*x - 7*x - 120 == 0) for x in range(-30, 30))",
+     "opts": [
+      [
+       "120 cm²",
+       "ALG-QUAD-WPGEO-HALF"
+      ],
+      [
+       "60 cm²",
+       null
+      ],
+      [
+       "127.5 cm²",
+       "ALG-QUAD-WPGEO-PYTH"
+      ],
+      [
+       "165 cm²",
+       "ALG-QUAD-WPGEO-RELREV"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A rectangle has a perimeter of 28 m and an area of k m². With the length as x metres, x(14 - x) = k. For which value of k do both roots come out equal, so that the rectangle is a square?",
+     "hint": "A square with the perimeter 28 m has the side 7 m.",
+     "check": "all((x*(14 - x) == 49) == (x == 7) for x in range(0, 15)) and 7*7 == 49 and 4*7 == 28 and all((x - 7)**2 == x*x - 14*x + 49 for x in range(-6, 7))",
+     "opts": [
+      [
+       "49",
+       null
+      ],
+      [
+       "196",
+       "ALG-QUAD-WPGEO-HALF"
+      ],
+      [
+       "28",
+       "ALG-QUAD-WPGEO-MEASURE"
+      ],
+      [
+       "40",
+       "ALG-QUAD-WPGEO-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "The base of a triangle is 4 cm longer than its altitude, and its area is 48 cm². Ravi takes the altitude as x cm and finds x = 8. Salma takes the BASE as x cm, writes x(x - 4) = 96 and finds x = 12. Judge.",
+     "hint": "Work out the triangle each of them gets: its base and its altitude.",
+     "check": "all((x*(x - 4) == 96) == (x*x - 4*x - 96 == 0) for x in range(-20, 21)) and 12*12 - 4*12 - 96 == 0 and 12*8/2 == 48 and 8 + 4 == 12 and 12 - 4 == 8",
+     "opts": [
+      [
+       "Only Ravi is right: the unknown must be the smaller measure",
+       "ALG-QUAD-WPGEO-DROP"
+      ],
+      [
+       "Salma is wrong: with the base as x, the altitude is x + 4",
+       "ALG-QUAD-WPGEO-RELREV"
+      ],
+      [
+       "They do not agree: Ravi's triangle has the base 8 cm and Salma's has the base 12 cm",
+       "ALG-QUAD-WPGEO-NOTASKED"
+      ],
+      [
+       "Both are right: the equations differ, but both give the base 12 cm and the altitude 8 cm",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.3h",
+   "name": "Word problems solved by factorisation: cost of articles, boys and girls",
+   "seq": 13,
+   "mistakes": [
+    {
+     "code": "ALG-QUAD-WPCOST-RELREV",
+     "short": "CON",
+     "text": "Writes '3 more than twice the number' in the wrong order: 2(x + 3) or 3x + 2"
+    },
+    {
+     "code": "ALG-QUAD-WPCOST-TOTAL",
+     "short": "CON",
+     "text": "Gets the total wrongly: adds the number and the cost of each where they are multiplied, or takes one person's amount for the total"
+    },
+    {
+     "code": "ALG-QUAD-WPCOST-ONCE",
+     "short": "STEP",
+     "text": "Counts the money of one group only (the boys) and forgets that the other group gives too"
+    },
+    {
+     "code": "ALG-QUAD-WPCOST-OTHER",
+     "short": "CON",
+     "text": "Writes the other group wrongly, or makes each child give the size of the wrong group"
+    },
+    {
+     "code": "ALG-QUAD-WPCOST-SIGN",
+     "short": "SE",
+     "text": "Sign slip when a number is taken to the other side or when a root is read from a factor"
+    },
+    {
+     "code": "ALG-QUAD-WPCOST-NOTASKED",
+     "short": "STEP",
+     "text": "Answers something else: the cost where the number is asked, the total where a part is asked, the two changed round"
+    },
+    {
+     "code": "ALG-QUAD-WPCOST-DROP",
+     "short": "CON",
+     "text": "Leaves out a root that fits, keeps a negative root as a count, or thinks equal roots mean no answer"
+    },
+    {
+     "code": "ALG-QUAD-WPCOST-CALC",
+     "short": "CE",
+     "text": "Slip in multiplying out or in the arithmetic, or an answer that fits one condition only"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "On a certain day the cost of making each article (in rupees) was 3 more than twice the number of articles made that day. Let x be the number of articles. What is the cost of each article, in rupees?",
+     "hint": "First 'twice the number', then '3 more'.",
+     "opts": [
+      [
+       "2(x + 3)",
+       "ALG-QUAD-WPCOST-RELREV"
+      ],
+      [
+       "3x + 2",
+       "ALG-QUAD-WPCOST-RELREV"
+      ],
+      [
+       "2x - 3",
+       "ALG-QUAD-WPCOST-SIGN"
+      ],
+      [
+       "2x + 3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "On a certain day the cost of making each article (in rupees) was 3 more than twice the number of articles made that day. The total cost that day was ₹90. With x as the number of articles, which equation fits?",
+     "hint": "Total cost = number of articles × cost of each. The cost of each is 2x + 3.",
+     "check": "6*(2*6 + 3) == 90 and 6 + (2*6 + 3) != 90 and 2*6 + 3 != 90 and 2*36 + 3 != 90",
+     "opts": [
+      [
+       "x(2x + 3) = 90",
+       null
+      ],
+      [
+       "x + (2x + 3) = 90",
+       "ALG-QUAD-WPCOST-TOTAL"
+      ],
+      [
+       "2x + 3 = 90",
+       "ALG-QUAD-WPCOST-TOTAL"
+      ],
+      [
+       "2x² + 3 = 90",
+       "ALG-QUAD-WPCOST-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "On a certain day the cost of making each article (in rupees) was 3 more than twice the number of articles made that day. The total cost was ₹90. With x as the number of articles, 2x² + 3x - 90 = 0, which is (2x + 15)(x - 6) = 0. How many articles were made?",
+     "hint": "The roots are 6 and -15/2. x is a number of articles.",
+     "check": "all((2*x + 15)*(x - 6) == 2*x*x + 3*x - 90 for x in range(-6, 7)) and 2*36 + 18 - 90 == 0 and 2*(-15/2) + 15 == 0",
+     "opts": [
+      [
+       "15",
+       "ALG-QUAD-WPCOST-NOTASKED"
+      ],
+      [
+       "6",
+       null
+      ],
+      [
+       "6 or -15/2",
+       "ALG-QUAD-WPCOST-DROP"
+      ],
+      [
+       "15/2",
+       "ALG-QUAD-WPCOST-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "On a certain day the cost of making each article (in rupees) was 3 more than twice the number of articles made that day. The total cost was ₹90, and 6 articles were made. What was the cost of each article?",
+     "hint": "The cost of each is 2x + 3 with x = 6. Check: 6 × cost = 90.",
+     "check": "2*6 + 3 == 15 and 6*15 == 90 and 2*6 == 12",
+     "opts": [
+      [
+       "₹6",
+       "ALG-QUAD-WPCOST-NOTASKED"
+      ],
+      [
+       "₹90",
+       "ALG-QUAD-WPCOST-NOTASKED"
+      ],
+      [
+       "₹15",
+       null
+      ],
+      [
+       "₹12",
+       "ALG-QUAD-WPCOST-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A class has 60 students, of whom x are boys. Each boy gives as many rupees as there are girls in the class. How many rupees do the boys give altogether?",
+     "hint": "There are 60 - x girls, so each boy gives 60 - x rupees. There are x boys.",
+     "opts": [
+      [
+       "x + (60 - x)",
+       "ALG-QUAD-WPCOST-TOTAL"
+      ],
+      [
+       "x²",
+       "ALG-QUAD-WPCOST-OTHER"
+      ],
+      [
+       "60 - x",
+       "ALG-QUAD-WPCOST-TOTAL"
+      ],
+      [
+       "x(60 - x)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A class has 60 students. Each boy gives as many rupees as there are girls, and each girl gives as many rupees as there are boys. The total collected is ₹1600. Let the number of boys be x. Which equation fits?",
+     "hint": "The boys give x(60 - x) rupees. The girls give (60 - x) × x rupees. Add the two.",
+     "check": "2*20*(60 - 20) == 1600 and 20*40 != 1600 and 20**2 + 40**2 != 1600 and 2*20 + 2*40 != 1600",
+     "opts": [
+      [
+       "x(60 - x) = 1600",
+       "ALG-QUAD-WPCOST-ONCE"
+      ],
+      [
+       "2x(60 - x) = 1600",
+       null
+      ],
+      [
+       "x² + (60 - x)² = 1600",
+       "ALG-QUAD-WPCOST-OTHER"
+      ],
+      [
+       "2x + 2(60 - x) = 1600",
+       "ALG-QUAD-WPCOST-TOTAL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "2x(60 - x) = 1600 is written in standard form with the coefficient of x² as 1. Which equation is it?",
+     "hint": "Divide by 2 first: x(60 - x) = 800. Then multiply out and take everything to one side.",
+     "check": "all((2*x*(60 - x) == 1600) == (x*x - 60*x + 800 == 0) for x in range(0, 61)) and all((x*x + (60 - x)**2 == 1600) == (x*x - 60*x + 1000 == 0) for x in range(0, 61))",
+     "opts": [
+      [
+       "x² - 60x + 800 = 0",
+       null
+      ],
+      [
+       "x² - 60x + 1600 = 0",
+       "ALG-QUAD-WPCOST-ONCE"
+      ],
+      [
+       "x² - 60x - 800 = 0",
+       "ALG-QUAD-WPCOST-SIGN"
+      ],
+      [
+       "x² - 60x + 1000 = 0",
+       "ALG-QUAD-WPCOST-OTHER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A class has 60 students. Each boy gives as many rupees as there are girls, and each girl gives as many rupees as there are boys. The total is ₹1600. With x boys, x² - 60x + 800 = 0, which is (x - 20)(x - 40) = 0. How many boys are there in the class?",
+     "hint": "Test both roots in the story: with 20 boys there are 40 girls; with 40 boys there are 20 girls.",
+     "check": "2*20*40 == 1600 and 2*40*20 == 1600 and 20 + 40 == 60 and all((x - 20)*(x - 40) == x*x - 60*x + 800 for x in range(-6, 7))",
+     "opts": [
+      [
+       "40 only, because the bigger root is taken",
+       "ALG-QUAD-WPCOST-DROP"
+      ],
+      [
+       "20 only, because 40 boys would leave too few girls",
+       "ALG-QUAD-WPCOST-DROP"
+      ],
+      [
+       "60, because 20 + 40 = 60",
+       "ALG-QUAD-WPCOST-NOTASKED"
+      ],
+      [
+       "20 or 40: both fit the story",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A class has 60 students. Each boy gives as many rupees as there are girls, and each girl gives as many rupees as there are boys. Suppose the class has 20 boys. How much money do the GIRLS give altogether?",
+     "hint": "There are 40 girls. Each girl gives as many rupees as there are boys.",
+     "check": "(60 - 20)*20 == 800 and 20*40 + 40*20 == 1600 and 20*20 == 400",
+     "opts": [
+      [
+       "₹1600",
+       "ALG-QUAD-WPCOST-NOTASKED"
+      ],
+      [
+       "₹400",
+       "ALG-QUAD-WPCOST-OTHER"
+      ],
+      [
+       "₹800",
+       null
+      ],
+      [
+       "₹60",
+       "ALG-QUAD-WPCOST-TOTAL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "On another day the cost of making each article (in rupees) was 1 more than three times the number of articles made, and the total cost was ₹80. How many articles were made, and what did each cost?",
+     "hint": "x(3x + 1) = 80 gives 3x² + x - 80 = 0, which is (3x + 16)(x - 5) = 0.",
+     "check": "5*(3*5 + 1) == 80 and 3*4 + 1 != 20 and 3*(5 + 1) == 18 and all((3*x + 16)*(x - 5) == 3*x*x + x - 80 for x in range(-6, 7))",
+     "opts": [
+      [
+       "16 articles, at ₹5 each",
+       "ALG-QUAD-WPCOST-NOTASKED"
+      ],
+      [
+       "5 articles, at ₹16 each",
+       null
+      ],
+      [
+       "4 articles, at ₹20 each",
+       "ALG-QUAD-WPCOST-CALC"
+      ],
+      [
+       "5 articles, at ₹18 each",
+       "ALG-QUAD-WPCOST-RELREV"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A class has 60 students. Each boy gives as many rupees as there are girls, and each girl gives as many rupees as there are boys. This time the total collected is ₹1800. How many boys and how many girls are there?",
+     "hint": "2x(60 - x) = 1800 gives x² - 60x + 900 = 0, which is (x - 30)(x - 30) = 0.",
+     "check": "2*30*30 == 1800 and all((2*x*(60 - x) == 1800) == (x == 30) for x in range(0, 61)) and 2*15*45 != 1800 and 2*20*40 != 1800",
+     "opts": [
+      [
+       "No such class is possible, because the two roots are equal",
+       "ALG-QUAD-WPCOST-DROP"
+      ],
+      [
+       "20 boys and 40 girls, as before, because the class is the same size",
+       "ALG-QUAD-WPCOST-NOTASKED"
+      ],
+      [
+       "15 boys and 45 girls, or 45 boys and 15 girls",
+       "ALG-QUAD-WPCOST-CALC"
+      ],
+      [
+       "30 boys and 30 girls",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A class has 60 students. Each boy gives as many rupees as there are girls, and each girl gives as many rupees as there are boys. The total is ₹1600. A student lets x be the number of boys, writes x(60 - x) = 1600 and says: 'x² - 60x + 1600 = 0 cannot be factorised, so the question is wrong.' Judge.",
+     "hint": "His equation has the money from the boys only. Who else gives?",
+     "check": "2*20*40 == 1600 and 60*60 - 4*1600 < 0 and (-20) + (-80) != -60 and all(x*(60 - x) != 1600 for x in range(0, 61))",
+     "opts": [
+      [
+       "He is right: the question has no answer",
+       "ALG-QUAD-WPCOST-ONCE"
+      ],
+      [
+       "He is wrong: his equation factorises as (x - 20)(x - 80) = 0",
+       "ALG-QUAD-WPCOST-CALC"
+      ],
+      [
+       "He is wrong: the girls give x(60 - x) too, so 2x(60 - x) = 1600",
+       null
+      ],
+      [
+       "He is wrong: the equation should be x + (60 - x) = 1600",
+       "ALG-QUAD-WPCOST-TOTAL"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.3i",
+   "name": "Word problems solved by factorisation: two trains at right angles, motor boat",
+   "seq": 14,
+   "mistakes": [
+    {
+     "code": "ALG-QUAD-WPMOVE-DIST",
+     "short": "CON",
+     "text": "Uses the speeds where the distances are needed, or gives the distances where the speeds are asked: forgets distance = speed × time"
+    },
+    {
+     "code": "ALG-QUAD-WPMOVE-PYTH",
+     "short": "CON",
+     "text": "Adds or subtracts the two distances as if the trains were on one line, or takes the wrong side as the hypotenuse"
+    },
+    {
+     "code": "ALG-QUAD-WPMOVE-STREAM",
+     "short": "CON",
+     "text": "Gets the stream wrong: adds it going upstream, ignores it, or thinks its effect cancels over the trip up and back"
+    },
+    {
+     "code": "ALG-QUAD-WPMOVE-TIME",
+     "short": "CON",
+     "text": "Writes time as distance × speed or speed ÷ distance, counts one way only, or splits the total time equally between the two ways"
+    },
+    {
+     "code": "ALG-QUAD-WPMOVE-SIGN",
+     "short": "SE",
+     "text": "Sign slip when a number is taken to the other side, or a minus where the times are added"
+    },
+    {
+     "code": "ALG-QUAD-WPMOVE-CALC",
+     "short": "CE",
+     "text": "Slip in squaring, multiplying out or dividing: (2x + 10)² as 4x² + 100, 2(x + 5) as 2x + 5, or some terms left undivided"
+    },
+    {
+     "code": "ALG-QUAD-WPMOVE-NOTASKED",
+     "short": "STEP",
+     "text": "Gives the other train's value, or the two speeds changed round"
+    },
+    {
+     "code": "ALG-QUAD-WPMOVE-KEEPNEG",
+     "short": "CON",
+     "text": "Keeps a negative root as a speed"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A train is 5 km/h faster than another train whose speed is x km/h. How far does the faster train go in 2 hours?",
+     "hint": "Its speed is x + 5. Distance = speed × time.",
+     "opts": [
+      [
+       "(x + 5) km",
+       "ALG-QUAD-WPMOVE-DIST"
+      ],
+      [
+       "(2x + 5) km",
+       "ALG-QUAD-WPMOVE-CALC"
+      ],
+      [
+       "2(x + 5) km",
+       null
+      ],
+      [
+       "2x km",
+       "ALG-QUAD-WPMOVE-NOTASKED"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Two trains leave the same station at the same time. One goes west and the other goes north. After some time, how is the distance between them found?",
+     "hint": "West and north are at right angles to each other.",
+     "opts": [
+      [
+       "By adding the two distances travelled",
+       "ALG-QUAD-WPMOVE-PYTH"
+      ],
+      [
+       "As the hypotenuse of a right triangle",
+       null
+      ],
+      [
+       "By taking the smaller distance from the bigger one",
+       "ALG-QUAD-WPMOVE-PYTH"
+      ],
+      [
+       "As one of the two shorter sides of a right triangle",
+       "ALG-QUAD-WPMOVE-PYTH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Two trains leave a station at the same time. The first goes west and the second goes north. The first train is 5 km/h faster than the second. After 2 hours they are 50 km apart. Let the speed of the second train be x km/h. Which equation fits?",
+     "hint": "In 2 hours the trains go 2x km and 2(x + 5) = 2x + 10 km. These are the two shorter sides of a right triangle with the hypotenuse 50 km.",
+     "check": "(2*15)**2 + (2*15 + 10)**2 == 50**2 and 15**2 + 20**2 != 50**2 and 2*15 + (2*15 + 10) != 50 and (2*15)**2 + (2*15 + 5)**2 != 50**2",
+     "opts": [
+      [
+       "(2x)² + (2x + 10)² = 50²",
+       null
+      ],
+      [
+       "x² + (x + 5)² = 50²",
+       "ALG-QUAD-WPMOVE-DIST"
+      ],
+      [
+       "2x + (2x + 10) = 50",
+       "ALG-QUAD-WPMOVE-PYTH"
+      ],
+      [
+       "(2x)² + (2x + 5)² = 50²",
+       "ALG-QUAD-WPMOVE-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A motor boat can go at x km/h in still water. It goes upstream, against a stream that flows at 3 km/h. What is its speed upstream?",
+     "hint": "Going upstream, the stream pushes against the boat and takes 3 km/h away.",
+     "opts": [
+      [
+       "(x + 3) km/h",
+       "ALG-QUAD-WPMOVE-STREAM"
+      ],
+      [
+       "x km/h",
+       "ALG-QUAD-WPMOVE-STREAM"
+      ],
+      [
+       "(x - 3) km/h",
+       null
+      ],
+      [
+       "3x km/h",
+       "ALG-QUAD-WPMOVE-STREAM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A motor boat can go at x km/h in still water. It goes 24 km upstream against a stream of 3 km/h. How many hours does this take?",
+     "hint": "Its speed upstream is x - 3. Time = distance ÷ speed.",
+     "opts": [
+      [
+       "24(x - 3)",
+       "ALG-QUAD-WPMOVE-TIME"
+      ],
+      [
+       "24/(x + 3)",
+       "ALG-QUAD-WPMOVE-STREAM"
+      ],
+      [
+       "(x - 3)/24",
+       "ALG-QUAD-WPMOVE-TIME"
+      ],
+      [
+       "24/(x - 3)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "(2x)² + (2x + 10)² = 50² is simplified. Which equation comes?",
+     "hint": "4x² + 4x² + 40x + 100 = 2500. Take 2500 across and divide every term by 8.",
+     "check": "all(((2*x)**2 + (2*x + 10)**2 == 2500) == (x*x + 5*x - 300 == 0) for x in range(-40, 40)) and all((2*x)**2 + (2*x + 10)**2 - 2500 == 8*(x*x + 5*x - 300) for x in range(-40, 40)) and (100 + 2500)/8 == 325",
+     "opts": [
+      [
+       "x² - 300 = 0",
+       "ALG-QUAD-WPMOVE-CALC"
+      ],
+      [
+       "x² + 5x - 300 = 0",
+       null
+      ],
+      [
+       "x² + 5x + 325 = 0",
+       "ALG-QUAD-WPMOVE-SIGN"
+      ],
+      [
+       "x² + 40x - 300 = 0",
+       "ALG-QUAD-WPMOVE-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Two trains leave a station at the same time. The first goes west and the second goes north. The first train is 5 km/h faster than the second. After 2 hours they are 50 km apart. With the speed of the second train as x km/h, x² + 5x - 300 = 0, which is (x + 20)(x - 15) = 0. What are the speeds of the two trains?",
+     "hint": "The roots are 15 and -20. x is the speed of the second train; the first is 5 km/h faster.",
+     "check": "15*15 + 5*15 - 300 == 0 and (-20)**2 + 5*(-20) - 300 == 0 and (2*15)**2 + (2*20)**2 == 50**2 and all((x + 20)*(x - 15) == x*x + 5*x - 300 for x in range(-6, 7))",
+     "opts": [
+      [
+       "First 15 km/h and second 20 km/h",
+       "ALG-QUAD-WPMOVE-NOTASKED"
+      ],
+      [
+       "15 km/h and -20 km/h",
+       "ALG-QUAD-WPMOVE-KEEPNEG"
+      ],
+      [
+       "First 20 km/h and second 15 km/h",
+       null
+      ],
+      [
+       "First 40 km/h and second 30 km/h",
+       "ALG-QUAD-WPMOVE-DIST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A motor boat goes 24 km upstream and comes back, on a river whose stream flows at 3 km/h. The trip up and back takes 6 hours. The speed of the boat in still water is x km/h. Which equation fits?",
+     "hint": "Upstream the speed is x - 3 and downstream it is x + 3. Time up + time back = 6.",
+     "check": "24/(9 - 3) + 24/(9 + 3) == 6 and 24/(9 - 3) != 6 and 24/(9 - 3) - 24/(9 + 3) != 6",
+     "opts": [
+      [
+       "24/(x - 3) = 6",
+       "ALG-QUAD-WPMOVE-TIME"
+      ],
+      [
+       "24/(x - 3) - 24/(x + 3) = 6",
+       "ALG-QUAD-WPMOVE-SIGN"
+      ],
+      [
+       "24(x - 3) + 24(x + 3) = 6",
+       "ALG-QUAD-WPMOVE-TIME"
+      ],
+      [
+       "24/(x - 3) + 24/(x + 3) = 6",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In 24/(x - 3) + 24/(x + 3) = 6, both sides are multiplied by (x - 3)(x + 3), every term is divided by 6, and the equation is written in standard form. Which equation comes?",
+     "hint": "24(x + 3) + 24(x - 3) = 6(x² - 9), so 48x = 6x² - 54.",
+     "check": "all((24*(x + 3) + 24*(x - 3) == 6*(x*x - 9)) == (x*x - 8*x - 9 == 0) for x in range(-20, 40)) and 9*9 - 8*9 - 9 == 0 and 48/6 == 8 and 54/6 == 9",
+     "opts": [
+      [
+       "x² - 8x - 9 = 0",
+       null
+      ],
+      [
+       "x² - 8x + 9 = 0",
+       "ALG-QUAD-WPMOVE-SIGN"
+      ],
+      [
+       "x² - 48x - 9 = 0",
+       "ALG-QUAD-WPMOVE-CALC"
+      ],
+      [
+       "x² - 8x - 54 = 0",
+       "ALG-QUAD-WPMOVE-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A motor boat goes 24 km upstream and comes back, on a river whose stream flows at 3 km/h. The trip up and back takes 6 hours. The speed of the boat in still water is x km/h. This gives x² - 8x - 9 = 0, which is (x - 9)(x + 1) = 0. How long does the upstream part of the trip take?",
+     "hint": "The speed in still water is the root that can be a speed. Upstream the boat goes at x - 3.",
+     "check": "9*9 - 8*9 - 9 == 0 and (-1)**2 - 8*(-1) - 9 == 0 and 24/(9 - 3) == 4 and 24/(9 + 3) == 2 and isclose(24/9*60, 160)",
+     "opts": [
+      [
+       "2 hours",
+       "ALG-QUAD-WPMOVE-STREAM"
+      ],
+      [
+       "3 hours",
+       "ALG-QUAD-WPMOVE-TIME"
+      ],
+      [
+       "4 hours",
+       null
+      ],
+      [
+       "2 hours 40 minutes",
+       "ALG-QUAD-WPMOVE-STREAM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Two cyclists leave the same place at the same time. One rides east and the other rides south. The first is 7 km/h faster than the second. After 1 hour they are 13 km apart. What are their speeds?",
+     "hint": "With the slower speed as x: x² + (x + 7)² = 13², which becomes x² + 7x - 60 = 0, or (x + 12)(x - 5) = 0.",
+     "check": "5**2 + 12**2 == 13**2 and 12 - 5 == 7 and 3 + 10 == 13 and 3**2 + 10**2 != 13**2 and all((x*x + (x + 7)**2 == 169) == (x*x + 7*x - 60 == 0) for x in range(-30, 30))",
+     "opts": [
+      [
+       "10 km/h and 3 km/h",
+       "ALG-QUAD-WPMOVE-PYTH"
+      ],
+      [
+       "5 km/h and -12 km/h",
+       "ALG-QUAD-WPMOVE-KEEPNEG"
+      ],
+      [
+       "19 km/h and 12 km/h",
+       "ALG-QUAD-WPMOVE-NOTASKED"
+      ],
+      [
+       "12 km/h and 5 km/h",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A motor boat goes 24 km upstream and comes back, on a river whose stream flows at 3 km/h. The trip up and back takes 6 hours. A student says: 'Up and back is 48 km in 6 hours, so the speed of the boat in still water is 48 ÷ 6 = 8 km/h.' Judge.",
+     "hint": "Test 8 km/h: how long is 24 km at 5 km/h, and 24 km at 11 km/h? Then test 9 km/h.",
+     "check": "24/(8 - 3) + 24/(8 + 3) != 6 and 24/(9 - 3) + 24/(9 + 3) == 6 and 24/(9 - 3) > 24/(9 + 3)",
+     "opts": [
+      [
+       "She is right: the stream helps one way as much as it holds the boat back the other way",
+       "ALG-QUAD-WPMOVE-STREAM"
+      ],
+      [
+       "She is wrong: the boat is on the slow upstream part for longer, and the speed is 9 km/h",
+       null
+      ],
+      [
+       "She is wrong: only the way up counts, so the speed is 24 ÷ 6 = 4 km/h",
+       "ALG-QUAD-WPMOVE-TIME"
+      ],
+      [
+       "She is wrong: the stream must be added to her answer, so the speed is 11 km/h",
+       "ALG-QUAD-WPMOVE-STREAM"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

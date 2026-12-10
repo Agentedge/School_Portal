@@ -34,10 +34,10 @@ teacher to confirm" and no question copies it. The online copy prints no answers
 | B | 8 | 5.3c | Solving by factorisation: each factor equal to zero (Example 3, Do This p. 111, Exercise 5.2 item 1) | 12 questions drafted |
 | B | 9 | 5.3d | Equations to be put in standard form before factorising (Example 4, Exercise 5.2 item 1 (vi) and (ix)) | 12 questions drafted |
 | B | 10 | 5.3e | A root that does not fit the story is left out (Example 5: the width of the space) | 12 questions drafted |
-| C | 11 | 5.3f | Word problems solved by factorisation: numbers (Exercise 5.2 items 2 and 3) | to do |
-| C | 12 | 5.3g | Word problems solved by factorisation: right triangle, rectangle, triangle (Exercise 5.2 items 4, 6, 7) | to do |
-| C | 13 | 5.3h | Word problems solved by factorisation: cost of articles, boys and girls (Exercise 5.2 items 5 and 9) | to do |
-| C | 14 | 5.3i | Word problems solved by factorisation: two trains at right angles, motor boat (Exercise 5.2 items 8 and 10) | to do |
+| C | 11 | 5.3f | Word problems solved by factorisation: numbers (Exercise 5.2 items 2 and 3) | 12 questions drafted |
+| C | 12 | 5.3g | Word problems solved by factorisation: right triangle, rectangle, triangle (Exercise 5.2 items 4, 6, 7) | 12 questions drafted |
+| C | 13 | 5.3h | Word problems solved by factorisation: cost of articles, boys and girls (Exercise 5.2 items 5 and 9) | 12 questions drafted |
+| C | 14 | 5.3i | Word problems solved by factorisation: two trains at right angles, motor boat (Exercise 5.2 items 8 and 10) | 12 questions drafted |
 | D | 15 | 5.4a | Equations of the kind x² = k and (x + p)² = k: two roots (Sunita's age, (x + 2)² = 9) | to do |
 | D | 16 | 5.4b | Making a perfect square: adding the square of half the coefficient of x | to do |
 | D | 17 | 5.4c | Solving by completing the square: the five steps (Example 6, Do This p. 117) | to do |
@@ -54,8 +54,8 @@ teacher to confirm" and no question copies it. The online copy prints no answers
 | F | 28 | 5.5d | Finding k so that the roots are equal (Exercise 5.4 item 2) | to do |
 | F | 29 | 5.5e | Is the situation possible? Using the discriminant on a story (Example 15, Exercise 5.4 items 3, 4, 5) | to do |
 
-At 5 Easy + 4 Medium + 3 Hard, 29 topics are 348 questions. Blocks A (60) and B (60) are drafted: 120 questions.
-Blocks C (48), D (60), E (60) and F (60) are left.
+At 5 Easy + 4 Medium + 3 Hard, 29 topics are 348 questions. Blocks A (60), B (60) and C (48) are drafted: 168 questions.
+Blocks D (60), E (60) and F (60) are left.
 No topic of this chapter is blocked for pictures so far. Section 5.5 shows three small pictures of curves (two
 points, one point, no point on the X-axis); topic 5.5c can be asked in words. If the pictures on the printed page
 carry more than that, mark 5.5c blocked when Block F is reached.
@@ -302,3 +302,95 @@ For a teacher to confirm from the printed book:
 - Medium tests: Rani's box (two positive roots), the marbles (both fit), Rohan's age, the length of the plot.
 - Hard tests: the outer measures of the lawn, judging "every positive root is an answer", the integers without the word "positive".
 - Named mistakes: KEEPBOTH, NOANS, WRONGDROP, SIGNFLIP, NOTASKED, CALC.
+
+## Block C briefs
+
+Textbook facts used (pp. 112-113): Exercise 5.2 item 2 (two numbers with the sum 27 and the product 182), item 3
+(two consecutive positive integers whose squares add up to 613), item 4 (a right triangle whose altitude is 7 cm
+less than its base, hypotenuse 13 cm), item 5 (a cottage industry: the cost of each article in rupees is 3 more
+than twice the number of articles made that day; total cost ₹90), item 6 (a rectangle with perimeter 28 m and area
+40 m²), item 7 (a triangle whose base is 4 cm longer than its altitude; area 48 cm²), item 8 (two trains leave a
+station together, the first west and the second north; the first is 5 km/h faster; after 2 hours they are 50 km
+apart), item 9 (a class of 60; each boy gives as many rupees as there are girls and each girl as many as there are
+boys; ₹1600 in all) and item 10 (a motor boat goes 24 km upstream on a stream of 3 km/h; the trip up and back takes
+6 hours). The method is that of section 5.3 (pp. 110-112): write the equation, factorise, put each factor equal to
+zero, and leave out a root that does not fit (Example 5).
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 5.2. The answers used here are worked out and recomputed by the
+   checker: item 2, 13 and 14; item 3, 17 and 18; item 4, base 12 cm and altitude 5 cm; item 5, 6 articles at ₹15
+   each; item 6, 10 m by 4 m; item 7, altitude 8 cm and base 12 cm; item 8, the first train 20 km/h and the second
+   15 km/h; item 9, 20 boys or 40 boys; item 10, 9 km/h. Please compare with the book's answer page.
+2. Item 9 has two answers that both fit (20 boys and 40 girls, or 40 boys and 20 girls). 5.3h question 8 keys
+   "20 or 40". Please check what the book's answer page says.
+3. Item 10: the book does not explain upstream and downstream speeds before this exercise (it does in Example 13
+   on p. 122). The boat questions give the rule in the hint, and 5.3i question 4 asks it directly. "The trip up
+   and back takes 6 hours" is read as 24 km up and 24 km back. Hold the six boat questions back (5.3i questions
+   4, 5, 8, 9, 10 and 12) if the class has not been taught the rule.
+4. Item 4: "altitude" and "base" are taken as the two sides that make the right angle, so the three sides are
+   5 cm, 12 cm and 13 cm. Item 7 is a general triangle, with area = half × base × altitude.
+5. Item 8 says "the first train travels 5 km/hr faster than the second train" and asks for "the average speed of
+   each train". The questions say "speed".
+6. The rupee sign prints as a stray mark in the online copy. The amounts are read as ₹90 and ₹1600.
+7. New situations of the same kind as the book's, with our own numbers, all recomputed: two numbers with the sum
+   15 and the product 56 (7 and 8); two consecutive odd positive integers whose squares add up to 130 (7 and 9);
+   a right triangle with the hypotenuse 17 cm (base 15 cm, altitude 8 cm, area 60 cm²); the area for which the
+   rectangle of perimeter 28 m is a square (49 m²); a day with the cost of each article 1 more than three times
+   the number and a total of ₹80 (5 articles at ₹16); the class with ₹1800 collected (30 boys and 30 girls); two
+   cyclists riding east and south (12 km/h and 5 km/h); the time of the upstream part of the boat's trip
+   (4 hours).
+8. Item 3 leads to x² + x - 306 = 0, the same equation as Exercise 5.1 item 2 (ii) (two consecutive positive
+   integers with the product 306). 5.3f question 10 uses this: the product of the two integers of item 3 is 306.
+9. Two questions have equal roots before the book speaks of them in section 5.5: 5.3g question 11 (the rectangle
+   that is a square) and 5.3h question 11 (30 boys and 30 girls). Hold them back if this is too early.
+10. 5.3g question 12 and 5.3f question 8 make the point that the answer does not depend on which quantity is
+    called x, and that two roots can describe the same pair or the same rectangle. The book does not say this in
+    words.
+11. The rupee sign ₹, the raised 2 (²), the multiplication sign × and the division sign ÷ are typed as special
+    characters. Check that they show properly on the school's phones.
+12. The blind solver (a separate agent, without the key) agreed with the key on 48 of 48. It found no question
+    with a wrong number or a second defensible option. Seven loose wordings it found were changed: 5.3f question 1
+    (a wrong option used 182, which is not in that question); 5.3g question 4 ("length + breadth" is now "the sum
+    of its length and its breadth"); 5.3g question 9 (a wrong option began with a true statement); 5.3g
+    question 11 (the area was called A, the same as an option letter; it is now k); 5.3i question 2 (the right
+    option was much longer than the others); 5.3i questions 6 and 9 (they began "For the two trains" and "For the
+    boat" without telling the story).
+13. Each story is used for several questions, and one can give away another: 5.3f questions 1, 2, 3, 4 and 8
+    (27 and 182); questions 5, 6, 7, 10 and 12 (613); 5.3g questions 1, 2 and 3 (the right triangle); questions
+    4, 5, 6, 9 and 11 (the rectangle); questions 7, 8 and 12 (the triangle); 5.3h questions 1, 2, 3 and 4 (the
+    articles); questions 5, 6, 7, 8, 9 and 12 (the class); 5.3i questions 1, 2, 3, 6 and 7 (the trains);
+    questions 4, 5, 8, 9, 10 and 12 (the boat). 5.3f questions 7 and 10 also give away the consecutive-integer
+    questions of Blocks A and B, and 5.3g questions 2 and 3 give away 5.2d question 10 of Block A. The quiz
+    picker must not serve two of them in one sitting.
+
+### 5.3f Word problems solved by factorisation: numbers
+- Core idea: call one number x, write the other from the sum (27 - x) or as the next integer (x + 1), and let the product or the sum of the squares give the quadratic equation; the roots then give the numbers.
+- Must know: "sum 27" gives 27 - x; squares are added, the sum is not squared; (x + 1)² = x² + 2x + 1; divide every term; the two roots of item 2 are the two numbers themselves; "positive" removes the negative root.
+- Easy tests: the other number, the equation for item 2, its standard form, the two numbers, the equation for item 3.
+- Medium tests: item 3 simplified, the two integers, what the two roots of item 2 mean, a sum of 15 with a product of 56.
+- Hard tests: the product of the integers of item 3, consecutive odd integers with squares adding to 130, judging a slip in (x + 1)².
+- Named mistakes: SUMPROD, SQSUM, NEXT, CALC, SIGN, NOTASKED, HALFSTEP, DROP.
+
+### 5.3g Word problems solved by factorisation: right triangle, rectangle, triangle
+- Core idea: a figure gives the equation through its own rule: squares of the two shorter sides for a right triangle, length × breadth for a rectangle, half × base × altitude for a triangle.
+- Must know: "7 less than the base" is x - 7; length + breadth is half the perimeter; the half in the area of a triangle; a negative root is not a length; the two positive roots of the rectangle are its two sides; the answer is the same whichever measure is called x.
+- Easy tests: the altitude, the right-triangle equation, its two sides, length + breadth, the rectangle equation.
+- Medium tests: the measures of the rectangle, the triangle's equation, its altitude and base, what the two roots of the rectangle mean.
+- Hard tests: the area of a right triangle with the hypotenuse 17 cm, the area that makes the rectangle a square, judging two students who choose different unknowns.
+- Named mistakes: PYTH, HALF, RELREV, CALC, SIGN, NOTASKED, KEEPNEG, MEASURE, DROP.
+
+### 5.3h Word problems solved by factorisation: cost of articles, boys and girls
+- Core idea: a total is a number of things times the amount for each; when both depend on x, the total is quadratic in x.
+- Must know: "3 more than twice the number" is 2x + 3; total cost = number × cost of each; in the class both groups give, so the total is 2x(60 - x); a count is not negative or a fraction; both 20 and 40 fit; answer what is asked (the number or the cost).
+- Easy tests: the cost of each article, the equation, the number of articles, the cost of each, the money from the boys.
+- Medium tests: the class equation, its standard form, the number of boys, the money from the girls.
+- Hard tests: a day with new numbers, the class with ₹1800, judging an equation that counts the boys' money only.
+- Named mistakes: RELREV, TOTAL, ONCE, OTHER, SIGN, NOTASKED, DROP, CALC.
+
+### 5.3i Word problems solved by factorisation: two trains at right angles, motor boat
+- Core idea: distance = speed × time; two routes at right angles make a right triangle with the gap as hypotenuse; on a river the times of the two ways, 24/(x - 3) and 24/(x + 3), add up to the time given.
+- Must know: use the distances after 2 hours, not the speeds; (2x + 10)² = 4x² + 40x + 100; upstream speed is x - 3 and downstream x + 3; the times are added, not the speeds; the stream does not cancel out over the trip; a speed is not negative.
+- Easy tests: the distance in 2 hours, how the gap is found, the trains' equation, the upstream speed, the upstream time.
+- Medium tests: the trains' equation simplified, the two speeds, the boat's equation, its standard form.
+- Hard tests: the time of the upstream part, two cyclists with new numbers, judging "48 km in 6 hours is 8 km/h".
+- Named mistakes: DIST, PYTH, STREAM, TIME, SIGN, CALC, NOTASKED, KEEPNEG.
