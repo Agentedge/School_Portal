@@ -32,10 +32,10 @@ for Exercises 7.1 to 7.4.
 | A | 2 | 7.3a | Distance between two points on a line parallel to an axis (Examples 1 and 2, Do This p. 166) | 12 questions drafted |
 | A | 3 | 7.3b | A point on the X-axis and a point on the Y-axis; distance from the origin √(x² + y²) (triangle AOB, Do This, Try This p. 166; Ramu p. 167) | 12 questions drafted |
 | A | 4 | 7.4a | The distance formula for any two points (Example 3, Do This, Try This, Think and Discuss p. 168; Exercise 7.1 items 1 and 2) | 12 questions drafted |
-| B | 5 | 7.4b | Collinear or a triangle? Using AB + BC = AC (Examples 4, 5 and 7; Exercise 7.1 items 3 and 13) | to do |
-| B | 6 | 7.4c | Which triangle or quadrilateral? Isosceles, equilateral, square, rhombus, parallelogram from the side and diagonal lengths (Example 6; Exercise 7.1 items 4 to 8) | to do |
-| B | 7 | 7.4d | An unknown coordinate from a given distance; the radius of a circle (Exercise 7.1 items 10 to 12) | to do |
-| B | 8 | 7.4e | Equidistant points: the relation between x and y, a point on an axis equally far from two points (Examples 8 and 9; Exercise 7.1 items 9, 14 and 16) | to do |
+| B | 5 | 7.4b | Collinear or a triangle? Using AB + BC = AC (Examples 4, 5 and 7; Exercise 7.1 items 3 and 13) | 12 questions drafted |
+| B | 6 | 7.4c | Which triangle or quadrilateral? Isosceles, equilateral, square, rhombus, parallelogram from the side and diagonal lengths (Example 6; Exercise 7.1 items 4 to 8) | 12 questions drafted |
+| B | 7 | 7.4d | An unknown coordinate from a given distance; the radius of a circle (Exercise 7.1 items 10 to 12) | 12 questions drafted |
+| B | 8 | 7.4e | Equidistant points: the relation between x and y, a point on an axis equally far from two points (Examples 8 and 9; Exercise 7.1 items 9, 14 and 16) | 12 questions drafted |
 | C | 9 | 7.5a | The section formula: the point dividing AB internally in m₁ : m₂, and in k : 1 (the relay tower, Example 10, Do This p. 175; Exercise 7.2 item 1) | to do |
 | C | 10 | 7.5b | The mid-point; finding an end of a segment from its mid-point (Example 11, Do This p. 175; Exercise 7.2 item 5) | to do |
 | C | 11 | 7.6a | Points of trisection; dividing a segment into four equal parts; AP = (3/7) AB (Example 12, Do This p. 176; Exercise 7.2 items 2, 6, 7 and 8) | to do |
@@ -52,7 +52,7 @@ for Exercises 7.1 to 7.4.
 | F | 22 | 7.9.2b | Lines parallel to the axes (slope 0, slope not defined); an unknown coordinate from a given slope (Try This, Think and Discuss p. 192, Example 24) | to do |
 
 At 5 Easy + 4 Medium + 3 Hard, 22 topics are 264 questions: A 48, B 48, C 36, D 36, E 48, F 48.
-Block A is drafted (48). None is loaded and none has been read by a teacher.
+Blocks A (48) and B (48) are drafted, 96 questions. None is loaded and none has been read by a teacher.
 No topic is blocked for pictures so far. Section 7.1 (the knight's moves) is not used: its points are read from a
 picture of a chess board. Exercise 7.1 item 15 (four friends on a grid) is not used: its coordinates are only in a
 picture.
@@ -158,3 +158,84 @@ For a teacher to confirm from the printed book:
 - Medium tests: (7, 8) to (2, 3), P(4, 1) to Q(-5, -2), the pair as far apart as (1, 2) and (4, 6), (8, 6) to (2, 0).
 - Hard tests: judging Meena's 2√10, (a, b) to (-a, -b), which of P and Q is nearer to A(1, 1).
 - Named mistakes: MIXPAIR, NOSQRT, ADDDIFF, SIGN, SUBSQ, SURD.
+
+## Block B briefs
+
+Textbook facts used (pp. 168-172): points on one line are collinear, and A, B, C are collinear when two of AB, BC, AC
+add up to the third; Example 4 (A(4, 2), B(7, 5), C(9, 7): AB = 3√2, BC = 2√2, AC = 5√2, collinear); Example 7 (desks
+at A(3, 1), B(6, 4), C(8, 6), seated in a line); Example 6's method (a square has four equal sides and equal diagonals);
+Example 8 ((x, y) equidistant from (7, 1) and (3, 5): x - y = 2); Example 9 (the point on the Y-axis equidistant from
+A(6, 5) and B(-4, 3) is (0, 9), both distances √52); Exercise 7.1 item 4 (isosceles), item 7 (the hint: area of a
+rhombus = ½ × product of the diagonals) and item 13 ((1, 5), (5, 8), (13, 14): 5 + 10 = 15, no triangle).
+
+For a teacher to confirm from the printed book:
+1. Exercise 7.1 item 13 is used as printed ((1, 5), (5, 8), (13, 14)) because the printed numbers give a clean answer
+   (5, 10 and 15, collinear). If the printed book has minus signs here that the online copy lost, 7.4b question 4 must
+   be changed.
+2. Examples 5 and 6 lose their minus signs online (Example 5 prints Q and R both as (2, 3); Example 6's points do not
+   give the printed √34 as shown), so neither is asked. Their methods are asked with our own numbers.
+3. Exercise 7.1 items 1, 3, 5, 6, 7, 8, 9, 10, 11, 12 and 14 may have lost minus signs online (item 9 as printed has no
+   answer at all: no point of the X-axis is equally far from (2, 5) and (2, 9)). None is named as the book's item.
+   Items 10, 11, 12 and 14 are coherent as printed and their numbers are used as our own in 7.4d questions 1, 2, 3 and 6
+   and 7.4e question 7; please check them against the printed book.
+4. The online copy prints no answers for Exercise 7.1. The answers used here are worked out and recomputed by the
+   checker: (x, 7) and (1, 15) 10 apart: x = 7 or -5; P(2, 3), Q(10, y) 10 apart: y = 9 or -3; centre (3, 2) through
+   (5, 6): radius 2√5; equidistant from (2, 8) and (3, 5): x - 3y + 17 = 0.
+5. Our own numbers, all recomputed: A(1, 2), B(4, 6), C(7, 10); P(0, 0), Q(3, 4), R(6, 0); A(2, 3), B(4, 7), C(5, 9);
+   lengths 4, 9, 5; Sunil's A(0, 0), B(2, 2), C(5, 5); √32, √18, √98; P(-1, -1), Q(2, 3), R(8, 11); A(0, 0), B(4, 0),
+   C(2, 5); A(0, 0), B(2, 0), C(2, 2), D(0, 2); A(-2, 0), B(2, 0), C(0, 2√3) (the book's item 5 is probably A(a, 0),
+   B(-a, 0), C(0, a√3)); the rhombus (0, 3), (4, 0), (0, -3), (-4, 0); the rectangle (1, 1), (4, 1), (4, 3), (1, 3);
+   the parallelogram (0, 0), (3, 0), (4, 2), (1, 2); Jarina's (0, 0), (3, 1), (4, 4), (1, 3) (Jarina is the book's name
+   from item 15, used here with our own points); the rhombus (-1, 0), (0, 3), (1, 0), (0, -3); A(1, 1), B(4, 1),
+   C(1, 4); the circle with centre O and radius 5 through (3, k); centre (1, -1) through (4, 3); A(3, k) and B(-2, -5);
+   centre (2, -3) through (5, 1); (x, 4) and (1, 0); A(1, 2), B(x, 5); Priya's centre (-2, 1) through (1, 5);
+   (x, -1) and (2, -7); the X-axis point for (0, 2) and (4, 0); (1, 2) and (3, 4); A(2, -5), B(-2, 9) (probably the
+   book's item 9 with its signs); Asha's (5, -2) and (-3, 2); A(3, 0), B(0, 3); Kumar's mid-point.
+6. "Isosceles and right-angled at A" (7.4c question 12) and the test AB² + AC² = BC² go a little beyond section 7.4,
+   which names shapes only by equal sides and diagonals; Pythagoras is Class 9 work.
+7. A rhombus whose diagonals are equal is a square; 7.4c question 10 relies on this (the book's Example 6 checks the
+   diagonals of a square in the same way).
+8. The page numbers in this file come from the online copy and may be off by one.
+9. The root sign √, the raised 2 and the sign ≠ are typed as special characters. Check that they show properly on the
+   school's phones.
+10. The blind solver (a separate agent, without the key) agreed with the key on 48 of 48 and found no question with no
+    correct option or two defensible ones. Its wording points were taken: 7.4c question 2 named the answer in its stem
+    ("asks for an isosceles triangle"; now "asks you to check what kind of triangle"); 7.4c question 8 option D now reads
+    "only one pair of its sides is parallel"; the right answer of 7.4b question 7 now names both sums (5 + 5 ≠ 6 and
+    5 + 6 ≠ 5).
+11. Questions that give away one another (the quiz picker must not serve them in one sitting): 7.4b question 3 with
+    question 2 (Example 4); 7.4d question 2 with question 3 (the equation for x); 7.4e question 3 with questions 1, 8
+    and 12 (x - y = 2 is printed in question 8 and in an option of question 12); 7.4e question 12 with question 8.
+    Across blocks: 7.4b question 5 with Block A's 7.4a questions (√18 = 3√2).
+
+### 7.4b Collinear or a triangle?
+- Core idea: work out AB, BC and AC; if two of them add up to the third, the points lie on one line and no triangle can be drawn; if not, they form a triangle.
+- Must know: simplify roots before adding (√18 + √8 = 3√2 + 2√2 = 5√2, never √26); the middle point is the one not in the longest length; equal lengths say nothing about collinearity; "greater than" is the triangle case.
+- Easy tests: the rule, Example 4 (the sum and the verdict), Exercise 7.1 item 13, Example 7 (AB).
+- Medium tests: A(1, 2), B(4, 6), C(7, 10); P(0, 0), Q(3, 4), R(6, 0); A(2, 3), B(4, 7), C(5, 9); lengths 4, 9, 5.
+- Hard tests: judging Sunil's √26, which point is between, P(-1, -1), Q(2, 3), R(8, 11).
+- Named mistakes: ADDRAD, WRONGSUM, ONEDIST, REVERSE, DIST.
+
+### 7.4c Which triangle or quadrilateral?
+- Core idea: work out every side (and, for a quadrilateral, both diagonals) and name the shape from which lengths are equal.
+- Must know: four equal sides is a rhombus; it is a square only when the diagonals are also equal; opposite sides equal is a parallelogram, a rectangle when the diagonals are equal too; isosceles two equal sides, equilateral three; rhombus area = ½ × d₁ × d₂.
+- Easy tests: square, isosceles, A(0, 0), B(4, 0), C(2, 5), the rhombus area rule, the 2 by 2 square.
+- Medium tests: the equilateral triangle, a rhombus area, the rectangle, the parallelogram.
+- Hard tests: judging Jarina's square, a rhombus and its area, the isosceles right triangle.
+- Named mistakes: SIDESONLY, ISOSC, DIAGEQ, PARA, AREA, PYTH.
+
+### 7.4d An unknown coordinate from a given distance; the radius of a circle
+- Core idea: write the distance formula with the unknown, square both sides, take the square root, which gives two values, and keep those that fit the question.
+- Must know: square the given distance (10 becomes 100); take the known square away (100 - 64 = 36); ±6, so two answers; x - 1 = -6 gives x = -5; the radius is measured from the centre.
+- Easy tests: the radius for centre (3, 2), the equation for x, the two values of x, (3, k) on a circle, the radius for centre (1, -1).
+- Medium tests: P(2, 3), Q(10, y); A(3, k), B(-2, -5); which point is on the circle; what Rahul missed.
+- Hard tests: B in the second quadrant, judging Priya's √26, the negative x.
+- Named mistakes: ONEROOT, NOSQUARE, SIGNSHIFT, RADIUS, SUBWRONG.
+
+### 7.4e Equidistant points
+- Core idea: P is equally far from A and B when PA² = PB²; the squares of x and y cancel and leave a straight-line relation, or, on an axis, one value.
+- Must know: square, do not just subtract; (x - 7)² = x² - 14x + 49; a point on the Y-axis is (0, y), on the X-axis (x, 0); the mid-point is only one of many such points.
+- Easy tests: Example 8's starting equation, the form (0, y), Example 8's x - y = 2, Example 9's (0, 9), the X-axis point for (0, 2) and (4, 0).
+- Medium tests: the relation for (1, 2) and (3, 4), for (2, 8) and (3, 5), a point on x - y = 2, the X-axis point for A(2, -5) and B(-2, 9).
+- Hard tests: judging Asha's (-2, 0), the X-axis point for A(3, 0) and B(0, 3), judging Kumar's "only the mid-point".
+- Named mistakes: NOSQ, EXPAND, MIDONLY, AXIS, SIGN.

@@ -1,0 +1,1345 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 7,
+ "chapter_name": "Coordinate Geometry",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 7.4 (pp. 168-172): collinearity by distances, naming triangles and quadrilaterals by their sides and diagonals, an unknown coordinate from a given distance, and points equally far from two points; Examples 4, 7, 8 and 9, and Exercise 7.1 items 7 (the area hint) and 13. The online copy loses many minus signs in Examples 5 and 6 and in Exercise 7.1 items 1, 3 to 12 and 14; those are not named as the book's, and our own numbers are used for the same kinds of question. The online copy prints no answers for Exercise 7.1; the answers used are worked out and recomputed. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "B - collinear or a triangle, naming the shape, an unknown coordinate from a distance, equidistant points",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "7.4b",
+   "name": "Collinear or a triangle? Using AB + BC = AC (Examples 4 and 7; Exercise 7.1 items 3 and 13)",
+   "seq": 5,
+   "mistakes": [
+    {
+     "code": "GEO-COORD-COL-ADDRAD",
+     "short": "CE",
+     "text": "Adds square roots by adding the numbers under them: √18 + √8 = √26"
+    },
+    {
+     "code": "GEO-COORD-COL-WRONGSUM",
+     "short": "STEP",
+     "text": "Tests only one sum, or the wrong one: picks the wrong point as the one in the middle"
+    },
+    {
+     "code": "GEO-COORD-COL-ONEDIST",
+     "short": "CON",
+     "text": "Decides from whether lengths are equal or different instead of testing whether two lengths add up to the third"
+    },
+    {
+     "code": "GEO-COORD-COL-REVERSE",
+     "short": "CON",
+     "text": "Turns the rule round: says the points are collinear when two lengths add up to more than the third"
+    },
+    {
+     "code": "GEO-COORD-COL-DIST",
+     "short": "CE",
+     "text": "Finds a length wrongly: adds the differences, or forgets the square root"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Section 7.4: A, B and C are collinear and B lies between A and C. Which must be true?",
+     "hint": "Walking from A to C through B adds no extra distance.",
+     "opts": [
+      [
+       "AB = BC",
+       "GEO-COORD-COL-ONEDIST"
+      ],
+      [
+       "AB + BC > AC",
+       "GEO-COORD-COL-REVERSE"
+      ],
+      [
+       "AB + BC = AC",
+       null
+      ],
+      [
+       "AB + AC = BC",
+       "GEO-COORD-COL-WRONGSUM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Section 7.4, Example 4: AB = √18 = 3√2 and BC = √8 = 2√2. What is AB + BC?",
+     "hint": "3√2 + 2√2 works like 3 apples + 2 apples.",
+     "check": "abs(18**0.5 + 8**0.5 - 5*2**0.5) < 1e-9 and 18 == 9*2 and 8 == 4*2 and 18+8 == 26",
+     "opts": [
+      [
+       "√26",
+       "GEO-COORD-COL-ADDRAD"
+      ],
+      [
+       "5√2",
+       null
+      ],
+      [
+       "5√4 = 10",
+       "GEO-COORD-COL-ADDRAD"
+      ],
+      [
+       "26",
+       "GEO-COORD-COL-DIST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Section 7.4, Example 4: are A(4, 2), B(7, 5) and C(9, 7) collinear?",
+     "hint": "Find AB, BC and AC, then see whether two of them add up to the third.",
+     "check": "(7-4)**2+(5-2)**2 == 18 and (9-7)**2+(7-5)**2 == 8 and (9-4)**2+(7-2)**2 == 50 and abs(18**0.5+8**0.5-50**0.5) < 1e-9",
+     "opts": [
+      [
+       "No, because AB and BC are not equal",
+       "GEO-COORD-COL-ONEDIST"
+      ],
+      [
+       "No, because √18 + √8 = √26, which is not √50",
+       "GEO-COORD-COL-ADDRAD"
+      ],
+      [
+       "Yes, because AB + AC is greater than BC",
+       "GEO-COORD-COL-REVERSE"
+      ],
+      [
+       "Yes: AB + BC = 3√2 + 2√2 = 5√2 = AC",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 7.1 item 13: for the points (1, 5), (5, 8) and (13, 14) the three distances are 5, 10 and 15 units. Can a triangle be drawn with these points as vertices?",
+     "hint": "Do two of the lengths add up to the third?",
+     "check": "(5-1)**2+(8-5)**2 == 25 and (13-5)**2+(14-8)**2 == 100 and (13-1)**2+(14-5)**2 == 225 and 5+10 == 15",
+     "opts": [
+      [
+       "No: 5 + 10 = 15, so the points are collinear",
+       null
+      ],
+      [
+       "Yes: the three lengths are all different",
+       "GEO-COORD-COL-ONEDIST"
+      ],
+      [
+       "Yes: 10 + 15 is greater than 5",
+       "GEO-COORD-COL-REVERSE"
+      ],
+      [
+       "Yes: 5 + 15 is not equal to 10",
+       "GEO-COORD-COL-WRONGSUM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Section 7.4, Example 7: desks stand at A(3, 1) and B(6, 4). Find AB.",
+     "hint": "AB = √(3² + 3²) = √18.",
+     "check": "(6-3)**2+(4-1)**2 == 18 and 18 == 3**2*2 and 3+3 == 6",
+     "opts": [
+      [
+       "3√2 units",
+       null
+      ],
+      [
+       "6 units",
+       "GEO-COORD-COL-DIST"
+      ],
+      [
+       "18 units",
+       "GEO-COORD-COL-DIST"
+      ],
+      [
+       "9√2 units",
+       "GEO-COORD-COL-ADDRAD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Are A(1, 2), B(4, 6) and C(7, 10) collinear?",
+     "hint": "AB, BC and AC come out as whole numbers.",
+     "check": "(4-1)**2+(6-2)**2 == 25 and (7-4)**2+(10-6)**2 == 25 and (7-1)**2+(10-2)**2 == 100 and 5+5 == 10",
+     "opts": [
+      [
+       "No: AB = BC, so ABC is an isosceles triangle",
+       "GEO-COORD-COL-ONEDIST"
+      ],
+      [
+       "No: 5 + 10 is greater than 5, so they form a triangle",
+       "GEO-COORD-COL-REVERSE"
+      ],
+      [
+       "No: AB + AC = 15 is not equal to BC",
+       "GEO-COORD-COL-WRONGSUM"
+      ],
+      [
+       "Yes: AB + BC = 5 + 5 = 10 = AC",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "P(0, 0), Q(3, 4) and R(6, 0). Which is true?",
+     "hint": "PQ = 5, QR = 5 and PR = 6. Does any pair add up to the third?",
+     "check": "3**2+4**2 == 25 and (6-3)**2+4**2 == 25 and 6**2 == 36 and 5+5 != 6 and 5+6 != 5",
+     "opts": [
+      [
+       "They are collinear, because PQ = QR",
+       "GEO-COORD-COL-ONEDIST"
+      ],
+      [
+       "They form a triangle: no two lengths add up to the third (5 + 5 ≠ 6 and 5 + 6 ≠ 5)",
+       null
+      ],
+      [
+       "They are collinear, because PQ + PR is greater than QR",
+       "GEO-COORD-COL-REVERSE"
+      ],
+      [
+       "They cannot form a triangle, because for a triangle PQ + QR would have to equal PR",
+       "GEO-COORD-COL-REVERSE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Are A(2, 3), B(4, 7) and C(5, 9) collinear?",
+     "hint": "AB = √20 = 2√5, BC = √5, AC = √45 = 3√5.",
+     "check": "(4-2)**2+(7-3)**2 == 20 and (5-4)**2+(9-7)**2 == 5 and (5-2)**2+(9-3)**2 == 45 and abs(20**0.5+5**0.5-45**0.5) < 1e-9 and 20+5 == 25",
+     "opts": [
+      [
+       "No: √20 + √5 = √25 = 5, which is not √45",
+       "GEO-COORD-COL-ADDRAD"
+      ],
+      [
+       "No: AB and BC are not equal",
+       "GEO-COORD-COL-ONEDIST"
+      ],
+      [
+       "Yes: 2√5 + √5 = 3√5, so AB + BC = AC",
+       null
+      ],
+      [
+       "Yes, because AB + AC is greater than BC",
+       "GEO-COORD-COL-REVERSE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For three points, AB = 4, BC = 9 and AC = 5 units. Which is true?",
+     "hint": "Look for the pair of lengths that adds up to the third.",
+     "check": "4+5 == 9 and 4+9 != 5",
+     "opts": [
+      [
+       "They form a triangle, because AB + BC is not equal to AC",
+       "GEO-COORD-COL-WRONGSUM"
+      ],
+      [
+       "They are collinear, with B between A and C",
+       "GEO-COORD-COL-WRONGSUM"
+      ],
+      [
+       "They form a triangle, because the three lengths are different",
+       "GEO-COORD-COL-ONEDIST"
+      ],
+      [
+       "They are collinear, with A between B and C",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For A(0, 0), B(2, 2) and C(5, 5), Sunil writes AB = √8, BC = √18, AC = √50 and says: \"√8 + √18 = √26, which is not √50, so ABC is a triangle.\" Judge this.",
+     "hint": "Simplify each root first: √8 = 2√2.",
+     "check": "2**2+2**2 == 8 and 3**2+3**2 == 18 and 5**2+5**2 == 50 and abs(8**0.5+18**0.5-50**0.5) < 1e-9 and 8+18 == 26",
+     "opts": [
+      [
+       "Right",
+       "GEO-COORD-COL-ADDRAD"
+      ],
+      [
+       "Wrong: ABC is a triangle because AB + AC is greater than BC",
+       "GEO-COORD-COL-REVERSE"
+      ],
+      [
+       "Wrong: √8 + √18 = 2√2 + 3√2 = 5√2 = √50, so the points are collinear",
+       null
+      ],
+      [
+       "Wrong: the points are collinear because AB and BC are different",
+       "GEO-COORD-COL-ONEDIST"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For three points, AB = √32, BC = √18 and AC = √98. Which point, if any, lies between the other two?",
+     "hint": "√32 = 4√2, √18 = 3√2, √98 = 7√2.",
+     "check": "abs(32**0.5+18**0.5-98**0.5) < 1e-9 and 32 == 16*2 and 18 == 9*2 and 98 == 49*2 and 32+18 == 50",
+     "opts": [
+      [
+       "B",
+       null
+      ],
+      [
+       "A",
+       "GEO-COORD-COL-WRONGSUM"
+      ],
+      [
+       "C",
+       "GEO-COORD-COL-WRONGSUM"
+      ],
+      [
+       "None of them: √32 + √18 = √50, which is not √98, so the points form a triangle",
+       "GEO-COORD-COL-ADDRAD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "P(-1, -1), Q(2, 3) and R(8, 11). Which is true?",
+     "hint": "Find PQ, QR and PR with the distance formula, roots and all.",
+     "check": "(2+1)**2+(3+1)**2 == 25 and (8-2)**2+(11-3)**2 == 100 and (8+1)**2+(11+1)**2 == 225 and 5+10 == 15 and 25+100 != 225",
+     "opts": [
+      [
+       "They form a triangle: PQ + PR is greater than QR",
+       "GEO-COORD-COL-REVERSE"
+      ],
+      [
+       "They are collinear: PQ + QR = 5 + 10 = 15 = PR",
+       null
+      ],
+      [
+       "They form a triangle: 25 + 100 = 125 is not 225",
+       "GEO-COORD-COL-DIST"
+      ],
+      [
+       "They form a triangle: PQ and QR are not equal",
+       "GEO-COORD-COL-ONEDIST"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.4c",
+   "name": "Which triangle or quadrilateral? Isosceles, equilateral, right-angled, square, rhombus, rectangle, parallelogram from the side and diagonal lengths (Example 6; Exercise 7.1 items 4 to 8)",
+   "seq": 6,
+   "mistakes": [
+    {
+     "code": "GEO-COORD-SHAPE-SIDESONLY",
+     "short": "CON",
+     "text": "Calls four equal sides a square without checking that the diagonals are equal (it may be only a rhombus)"
+    },
+    {
+     "code": "GEO-COORD-SHAPE-ISOSC",
+     "short": "CON",
+     "text": "Mixes up the names: isosceles (two equal sides), equilateral (three equal sides) and scalene (none equal)"
+    },
+    {
+     "code": "GEO-COORD-SHAPE-DIAGEQ",
+     "short": "CON",
+     "text": "Thinks equal diagonals alone make a square, or that a rhombus must have equal diagonals"
+    },
+    {
+     "code": "GEO-COORD-SHAPE-PARA",
+     "short": "CON",
+     "text": "Mixes up parallelogram, rectangle and trapezium: names the shape from opposite sides only and ignores the diagonals"
+    },
+    {
+     "code": "GEO-COORD-SHAPE-AREA",
+     "short": "CE",
+     "text": "Uses a wrong area rule for a rhombus: the product of the diagonals without the half, side × side, or the sum of the diagonals"
+    },
+    {
+     "code": "GEO-COORD-SHAPE-PYTH",
+     "short": "CON",
+     "text": "Tests the right angle wrongly: puts the longest side as a leg, or names the wrong vertex as the right angle"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "A quadrilateral has all four sides equal and its two diagonals equal. What is it?",
+     "hint": "Equal sides alone give a rhombus; what do equal diagonals add?",
+     "opts": [
+      [
+       "A square",
+       null
+      ],
+      [
+       "A rhombus that cannot be a square",
+       "GEO-COORD-SHAPE-DIAGEQ"
+      ],
+      [
+       "A rectangle that cannot be a square",
+       "GEO-COORD-SHAPE-PARA"
+      ],
+      [
+       "A trapezium",
+       "GEO-COORD-SHAPE-PARA"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Exercise 7.1 item 4 asks you to check what kind of triangle three points make. A triangle with exactly two equal sides is called:",
+     "hint": "Equilateral means all three sides are equal.",
+     "opts": [
+      [
+       "equilateral",
+       "GEO-COORD-SHAPE-ISOSC"
+      ],
+      [
+       "scalene",
+       "GEO-COORD-SHAPE-ISOSC"
+      ],
+      [
+       "right-angled, always",
+       "GEO-COORD-SHAPE-ISOSC"
+      ],
+      [
+       "isosceles",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A(0, 0), B(4, 0) and C(2, 5). What kind of triangle is ABC?",
+     "hint": "AC = BC = √29 and AB = 4.",
+     "check": "2**2+5**2 == 29 and (2-4)**2+5**2 == 29 and 29 != 16 and 29+29 != 16 and 16+29 != 29",
+     "opts": [
+      [
+       "Equilateral",
+       "GEO-COORD-SHAPE-ISOSC"
+      ],
+      [
+       "Isosceles",
+       null
+      ],
+      [
+       "Scalene",
+       "GEO-COORD-SHAPE-ISOSC"
+      ],
+      [
+       "Right-angled at C",
+       "GEO-COORD-SHAPE-PYTH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Exercise 7.1 item 7 gives a hint for the area of a rhombus. Which rule is it?",
+     "hint": "A rhombus is cut by one diagonal into two equal triangles.",
+     "opts": [
+      [
+       "Product of its diagonals",
+       "GEO-COORD-SHAPE-AREA"
+      ],
+      [
+       "Side × side",
+       "GEO-COORD-SHAPE-AREA"
+      ],
+      [
+       "½ × (product of its diagonals)",
+       null
+      ],
+      [
+       "Sum of its diagonals",
+       "GEO-COORD-SHAPE-AREA"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A(0, 0), B(2, 0), C(2, 2) and D(0, 2), taken in order. What is ABCD?",
+     "hint": "Each side is 2; each diagonal is √8 = 2√2.",
+     "check": "2**2+2**2 == 8 and abs(8**0.5 - 2*2**0.5) < 1e-9",
+     "opts": [
+      [
+       "A rhombus but not a square",
+       "GEO-COORD-SHAPE-DIAGEQ"
+      ],
+      [
+       "A square",
+       null
+      ],
+      [
+       "A rectangle but not a square",
+       "GEO-COORD-SHAPE-PARA"
+      ],
+      [
+       "A parallelogram but not a rectangle",
+       "GEO-COORD-SHAPE-PARA"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A(-2, 0), B(2, 0) and C(0, 2√3). What kind of triangle is ABC?",
+     "hint": "AC² = 2² + (2√3)² = 4 + 12.",
+     "check": "abs(((0+2)**2 + 12)**0.5 - 4) < 1e-9 and abs(((0-2)**2 + 12)**0.5 - 4) < 1e-9 and abs(2-(-2)) == 4",
+     "opts": [
+      [
+       "Isosceles but not equilateral: only AC = BC",
+       "GEO-COORD-SHAPE-ISOSC"
+      ],
+      [
+       "Right-angled",
+       "GEO-COORD-SHAPE-PYTH"
+      ],
+      [
+       "Equilateral: every side is 4 units",
+       null
+      ],
+      [
+       "Scalene",
+       "GEO-COORD-SHAPE-ISOSC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A(0, 3), B(4, 0), C(0, -3) and D(-4, 0), taken in order, form a rhombus. Find its area.",
+     "hint": "The diagonals are AC = 6 and BD = 8.",
+     "check": "4**2+3**2 == 25 and abs(3-(-3)) == 6 and abs(4-(-4)) == 8 and 6*8//2 == 24 and 6*8 == 48 and 6+8 == 14",
+     "opts": [
+      [
+       "48 square units",
+       "GEO-COORD-SHAPE-AREA"
+      ],
+      [
+       "25 square units",
+       "GEO-COORD-SHAPE-AREA"
+      ],
+      [
+       "14 square units",
+       "GEO-COORD-SHAPE-AREA"
+      ],
+      [
+       "24 square units",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A(1, 1), B(4, 1), C(4, 3) and D(1, 3), taken in order. What is ABCD, and why?",
+     "hint": "AB = CD = 3, BC = DA = 2, and both diagonals are √13.",
+     "check": "(4-1)**2 == 9 and (3-1)**2 == 4 and (4-1)**2+(3-1)**2 == 13 and (1-4)**2+(3-1)**2 == 13 and 3 != 2",
+     "opts": [
+      [
+       "A rectangle: opposite sides equal and the diagonals equal",
+       null
+      ],
+      [
+       "A square, because the diagonals are equal",
+       "GEO-COORD-SHAPE-DIAGEQ"
+      ],
+      [
+       "A rhombus, because opposite sides are equal",
+       "GEO-COORD-SHAPE-SIDESONLY"
+      ],
+      [
+       "A trapezium, because only one pair of its sides is parallel",
+       "GEO-COORD-SHAPE-PARA"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A(0, 0), B(3, 0), C(4, 2) and D(1, 2), taken in order. What is ABCD?",
+     "hint": "AB = CD = 3, BC = DA = √5, AC = √20 and BD = √8.",
+     "check": "(4-3)**2+2**2 == 5 and 1**2+2**2 == 5 and 4**2+2**2 == 20 and (1-3)**2+2**2 == 8 and 20 != 8 and 9 != 5",
+     "opts": [
+      [
+       "A rectangle, because opposite sides are equal",
+       "GEO-COORD-SHAPE-PARA"
+      ],
+      [
+       "A rhombus",
+       "GEO-COORD-SHAPE-SIDESONLY"
+      ],
+      [
+       "A parallelogram that is not a rectangle",
+       null
+      ],
+      [
+       "A square, because AB = CD",
+       "GEO-COORD-SHAPE-DIAGEQ"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A(0, 0), B(3, 1), C(4, 4) and D(1, 3), taken in order. Jarina says ABCD is a square because all four sides are √10. Judge this.",
+     "hint": "Work out the diagonals AC and BD as well.",
+     "check": "3**2+1**2 == 10 and (4-3)**2+(4-1)**2 == 10 and (1-4)**2+(3-4)**2 == 10 and 1**2+3**2 == 10 and 4**2+4**2 == 32 and (1-3)**2+(3-1)**2 == 8",
+     "opts": [
+      [
+       "Wrong: the diagonals are AC = 4√2 and BD = 2√2, which are not equal, so ABCD is a rhombus, not a square",
+       null
+      ],
+      [
+       "Right",
+       "GEO-COORD-SHAPE-SIDESONLY"
+      ],
+      [
+       "Wrong: opposite sides are equal, so it is a rectangle",
+       "GEO-COORD-SHAPE-PARA"
+      ],
+      [
+       "Wrong: a rhombus must have equal diagonals, so ABCD is not even a rhombus",
+       "GEO-COORD-SHAPE-DIAGEQ"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A(-1, 0), B(0, 3), C(1, 0) and D(0, -3), taken in order. Show that ABCD is a rhombus and find its area.",
+     "hint": "Every side is √10; the diagonals are AC = 2 and BD = 6.",
+     "check": "1**2+3**2 == 10 and abs(1-(-1)) == 2 and abs(3-(-3)) == 6 and 2*6//2 == 6 and 2*6 == 12 and 2+6 == 8",
+     "opts": [
+      [
+       "A rhombus with area 12 square units",
+       "GEO-COORD-SHAPE-AREA"
+      ],
+      [
+       "A square with area 10 square units",
+       "GEO-COORD-SHAPE-SIDESONLY"
+      ],
+      [
+       "A rhombus with area 8 square units",
+       "GEO-COORD-SHAPE-AREA"
+      ],
+      [
+       "A rhombus with area 6 square units",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A(1, 1), B(4, 1) and C(1, 4). Which describes triangle ABC fully?",
+     "hint": "Find all three sides, then test AB² + AC² against BC².",
+     "check": "(4-1)**2 == 9 and (4-1)**2 == 9 and (1-4)**2+(4-1)**2 == 18 and 9+9 == 18",
+     "opts": [
+      [
+       "Equilateral",
+       "GEO-COORD-SHAPE-ISOSC"
+      ],
+      [
+       "Isosceles and right-angled at A",
+       null
+      ],
+      [
+       "Isosceles and right-angled at B",
+       "GEO-COORD-SHAPE-PYTH"
+      ],
+      [
+       "Scalene and right-angled at A",
+       "GEO-COORD-SHAPE-ISOSC"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.4d",
+   "name": "An unknown coordinate from a given distance; the radius of a circle (Exercise 7.1 items 10 to 12)",
+   "seq": 7,
+   "mistakes": [
+    {
+     "code": "GEO-COORD-UNK-ONEROOT",
+     "short": "CON",
+     "text": "Keeps only the positive square root and loses the second answer"
+    },
+    {
+     "code": "GEO-COORD-UNK-NOSQUARE",
+     "short": "STEP",
+     "text": "Mixes up squares and roots: does not square the given distance, or forgets the square root at the end"
+    },
+    {
+     "code": "GEO-COORD-UNK-SIGNSHIFT",
+     "short": "SE",
+     "text": "Moves a number across the equals sign the wrong way: x - 1 = ±6 solved as x = 5 or x = -7"
+    },
+    {
+     "code": "GEO-COORD-UNK-RADIUS",
+     "short": "CON",
+     "text": "Measures the radius from the origin instead of from the centre, or gives the diameter"
+    },
+    {
+     "code": "GEO-COORD-UNK-SUBWRONG",
+     "short": "CE",
+     "text": "Adds the known square to the squared distance instead of taking it away"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A circle has centre (3, 2) and passes through (5, 6). Find its radius.",
+     "hint": "Radius = distance from the centre (3, 2) to (5, 6).",
+     "check": "(5-3)**2+(6-2)**2 == 20 and 20 == 4*5 and 5**2+6**2 == 61",
+     "opts": [
+      [
+       "√61 units",
+       "GEO-COORD-UNK-RADIUS"
+      ],
+      [
+       "4√5 units",
+       "GEO-COORD-UNK-RADIUS"
+      ],
+      [
+       "20 units",
+       "GEO-COORD-UNK-NOSQUARE"
+      ],
+      [
+       "2√5 units",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The distance between (x, 7) and (1, 15) is 10 units. Which equation gives x?",
+     "hint": "Square both sides of the distance formula.",
+     "opts": [
+      [
+       "(x - 1)² + 64 = 100",
+       null
+      ],
+      [
+       "(x - 1)² + 64 = 10",
+       "GEO-COORD-UNK-NOSQUARE"
+      ],
+      [
+       "(x - 1) + 8 = 10",
+       "GEO-COORD-UNK-NOSQUARE"
+      ],
+      [
+       "(x - 1)² = 100 + 64",
+       "GEO-COORD-UNK-SUBWRONG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The distance between (x, 7) and (1, 15) is 10 units. Find x.",
+     "hint": "(x - 1)² = 36, so x - 1 = 6 or x - 1 = -6.",
+     "check": "(7-1)**2+64 == 100 and (-5-1)**2+64 == 100 and (5-1)**2+64 != 100 and 100+64 == 164 and 164 == 4*41",
+     "opts": [
+      [
+       "x = 7 only",
+       "GEO-COORD-UNK-ONEROOT"
+      ],
+      [
+       "x = 5 or x = -7",
+       "GEO-COORD-UNK-SIGNSHIFT"
+      ],
+      [
+       "x = 7 or x = -5",
+       null
+      ],
+      [
+       "x = 1 + 2√41 or x = 1 - 2√41",
+       "GEO-COORD-UNK-SUBWRONG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A circle has centre O(0, 0) and radius 5. It passes through (3, k). Find k.",
+     "hint": "3² + k² = 25.",
+     "check": "3**2+4**2 == 25 and 3**2+(-4)**2 == 25 and 5-3 == 2 and 25+9 == 34",
+     "opts": [
+      [
+       "k = 4 only",
+       "GEO-COORD-UNK-ONEROOT"
+      ],
+      [
+       "k = 4 or k = -4",
+       null
+      ],
+      [
+       "k = 2",
+       "GEO-COORD-UNK-NOSQUARE"
+      ],
+      [
+       "k = √34",
+       "GEO-COORD-UNK-SUBWRONG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A circle has centre (1, -1) and passes through (4, 3). Find its radius.",
+     "hint": "Differences 3 and 4.",
+     "check": "(4-1)**2+(3+1)**2 == 25 and 3+4 == 7 and 2*5 == 10",
+     "opts": [
+      [
+       "7 units",
+       "GEO-COORD-UNK-NOSQUARE"
+      ],
+      [
+       "25 units",
+       "GEO-COORD-UNK-NOSQUARE"
+      ],
+      [
+       "5 units",
+       null
+      ],
+      [
+       "10 units",
+       "GEO-COORD-UNK-RADIUS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "P(2, 3) and Q(10, y) are 10 units apart. Find y.",
+     "hint": "64 + (y - 3)² = 100, so (y - 3)² = 36.",
+     "check": "(10-2)**2+(9-3)**2 == 100 and (10-2)**2+(-3-3)**2 == 100 and (10-2)**2+(-9-3)**2 != 100 and 100+64 == 164",
+     "opts": [
+      [
+       "y = 9 only",
+       "GEO-COORD-UNK-ONEROOT"
+      ],
+      [
+       "y = 9 or y = -3",
+       null
+      ],
+      [
+       "y = -9 or y = 3",
+       "GEO-COORD-UNK-SIGNSHIFT"
+      ],
+      [
+       "y = 3 + 2√41 or y = 3 - 2√41",
+       "GEO-COORD-UNK-SUBWRONG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A(3, k) is 13 units from B(-2, -5). Find k.",
+     "hint": "5² + (k + 5)² = 169, so (k + 5)² = 144.",
+     "check": "(3+2)**2+(7+5)**2 == 169 and (3+2)**2+(-17+5)**2 == 169 and (3+2)**2+(17+5)**2 != 169 and 169+25 == 194",
+     "opts": [
+      [
+       "k = 7 or k = -17",
+       null
+      ],
+      [
+       "k = 7 only",
+       "GEO-COORD-UNK-ONEROOT"
+      ],
+      [
+       "k = 17 or k = -7",
+       "GEO-COORD-UNK-SIGNSHIFT"
+      ],
+      [
+       "k = -5 + √194 or k = -5 - √194",
+       "GEO-COORD-UNK-SUBWRONG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A circle has centre (2, -3) and passes through (5, 1). Which of these points is also on the circle?",
+     "hint": "The radius is 5; find the distance of each point from (2, -3).",
+     "check": "(5-2)**2+(1+3)**2 == 25 and (6-2)**2+(0+3)**2 == 25 and (0-2)**2+(5+3)**2 != 25 and (2-2)**2+(7+3)**2 == 100 and (9-2)**2 == 49 and 3+4 == 7",
+     "opts": [
+      [
+       "(0, 5)",
+       "GEO-COORD-UNK-RADIUS"
+      ],
+      [
+       "(2, 7)",
+       "GEO-COORD-UNK-RADIUS"
+      ],
+      [
+       "(9, -3)",
+       "GEO-COORD-UNK-NOSQUARE"
+      ],
+      [
+       "(6, 0)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The point (x, 4) is 5 units from (1, 0). Rahul finds x = 4 only. What has he missed?",
+     "hint": "(x - 1)² = 9 has two solutions.",
+     "check": "(4-1)**2+4**2 == 25 and (-2-1)**2+4**2 == 25 and (-4-1)**2+4**2 != 25 and 25+16 == 41",
+     "opts": [
+      [
+       "Nothing: a distance gives only one point",
+       "GEO-COORD-UNK-ONEROOT"
+      ],
+      [
+       "x = -2 also works, because x - 1 can be -3",
+       null
+      ],
+      [
+       "x = -4 also works",
+       "GEO-COORD-UNK-SIGNSHIFT"
+      ],
+      [
+       "x = 1 + √41 also works",
+       "GEO-COORD-UNK-SUBWRONG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A is (1, 2) and B is (x, 5). AB = 5 units and B lies in the second quadrant. Find B.",
+     "hint": "(x - 1)² = 16 gives two values of x; in the second quadrant x is negative.",
+     "check": "(-3-1)**2+(5-2)**2 == 25 and (5-1)**2+(5-2)**2 == 25 and 5 > 0 and (-5-1)**2+9 != 25 and 25+9 == 34",
+     "opts": [
+      [
+       "(5, 5)",
+       "GEO-COORD-UNK-ONEROOT"
+      ],
+      [
+       "(-5, 5)",
+       "GEO-COORD-UNK-SIGNSHIFT"
+      ],
+      [
+       "(1 - √34, 5)",
+       "GEO-COORD-UNK-SUBWRONG"
+      ],
+      [
+       "(-3, 5)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A circle has centre (-2, 1) and passes through (1, 5). Priya says its radius is √(1² + 5²) = √26. Judge this.",
+     "hint": "Measure from the centre, not from the origin.",
+     "check": "(1+2)**2+(5-1)**2 == 25 and 1**2+5**2 == 26 and 2*5 == 10",
+     "opts": [
+      [
+       "Right",
+       "GEO-COORD-UNK-RADIUS"
+      ],
+      [
+       "Wrong: the radius is 25 units",
+       "GEO-COORD-UNK-NOSQUARE"
+      ],
+      [
+       "Wrong: radius = √((1 + 2)² + (5 - 1)²) = √25 = 5 units",
+       null
+      ],
+      [
+       "Wrong: the radius is 10 units",
+       "GEO-COORD-UNK-RADIUS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The point (x, -1) is 10 units from (2, -7), and x is negative. Find x.",
+     "hint": "(x - 2)² + 36 = 100; pick the root that fits.",
+     "check": "(-6-2)**2+(-1+7)**2 == 100 and (10-2)**2+36 == 100 and (-10-2)**2+36 != 100 and 100+36 == 136 and 136 == 4*34",
+     "opts": [
+      [
+       "x = -6",
+       null
+      ],
+      [
+       "x = 10",
+       "GEO-COORD-UNK-ONEROOT"
+      ],
+      [
+       "x = -10",
+       "GEO-COORD-UNK-SIGNSHIFT"
+      ],
+      [
+       "x = 2 - 2√34",
+       "GEO-COORD-UNK-SUBWRONG"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.4e",
+   "name": "Equidistant points: the relation between x and y, and a point on an axis equally far from two points (Examples 8 and 9; Exercise 7.1 items 9, 14 and 16)",
+   "seq": 8,
+   "mistakes": [
+    {
+     "code": "GEO-COORD-EQD-NOSQ",
+     "short": "STEP",
+     "text": "Sets the distances equal without squaring, or forgets the root: (x - 7) + (y - 1) = (x - 3) + (y - 5)"
+    },
+    {
+     "code": "GEO-COORD-EQD-EXPAND",
+     "short": "CE",
+     "text": "Expands a square wrongly: (x - 7)² as x² + 49 or as x² - 7x + 49"
+    },
+    {
+     "code": "GEO-COORD-EQD-MIDONLY",
+     "short": "CON",
+     "text": "Thinks the mid-point is the only point equally far from A and B"
+    },
+    {
+     "code": "GEO-COORD-EQD-AXIS",
+     "short": "CON",
+     "text": "Writes a point on an axis the wrong way round: (y, 0) for a point on the Y-axis, (0, x) for a point on the X-axis"
+    },
+    {
+     "code": "GEO-COORD-EQD-SIGN",
+     "short": "SE",
+     "text": "Slips with a sign when collecting terms or putting in a negative coordinate"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Section 7.4, Example 8: P(x, y) is equidistant from A(7, 1) and B(3, 5). Which equation does the book start from?",
+     "hint": "Square both distances so that the roots go away.",
+     "opts": [
+      [
+       "(x - 7) + (y - 1) = (x - 3) + (y - 5)",
+       "GEO-COORD-EQD-NOSQ"
+      ],
+      [
+       "(x - 7)² + (y - 1)² = (x - 3)² + (y - 5)²",
+       null
+      ],
+      [
+       "x = (7 + 3)/2 and y = (1 + 5)/2",
+       "GEO-COORD-EQD-MIDONLY"
+      ],
+      [
+       "(x + 7)² + (y + 1)² = (x + 3)² + (y + 5)²",
+       "GEO-COORD-EQD-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Section 7.4, Example 9: how is a general point on the Y-axis written?",
+     "hint": "On the Y-axis the x-coordinate is 0.",
+     "opts": [
+      [
+       "(y, 0)",
+       "GEO-COORD-EQD-AXIS"
+      ],
+      [
+       "(x, x)",
+       "GEO-COORD-EQD-AXIS"
+      ],
+      [
+       "(0, y)",
+       null
+      ],
+      [
+       "(y, y)",
+       "GEO-COORD-EQD-AXIS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Section 7.4, Example 8: what relation between x and y makes (x, y) equidistant from (7, 1) and (3, 5)?",
+     "hint": "Expand both sides; x² and y² cancel, leaving -8x + 8y = -16.",
+     "check": "all((x-7)**2+(x-2-1)**2 == (x-3)**2+(x-2-5)**2 for x in range(-5, 10)) and 49+1 == 50 and 9+25 == 34",
+     "opts": [
+      [
+       "x - y = 2",
+       null
+      ],
+      [
+       "x + y = 2",
+       "GEO-COORD-EQD-SIGN"
+      ],
+      [
+       "Only x = 5 and y = 3",
+       "GEO-COORD-EQD-MIDONLY"
+      ],
+      [
+       "There is no such point, because 50 is not 34",
+       "GEO-COORD-EQD-EXPAND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Section 7.4, Example 9: find the point on the Y-axis that is equidistant from A(6, 5) and B(-4, 3).",
+     "hint": "Take P(0, y); 36 + (5 - y)² = 16 + (3 - y)² gives 4y = 36.",
+     "check": "6**2+(5-9)**2 == 52 and (-4)**2+(3-9)**2 == 52 and (6-4)/2 == 1 and (5+3)/2 == 4 and 6**2+(5+9)**2 != 4**2+(3+9)**2",
+     "opts": [
+      [
+       "(9, 0)",
+       "GEO-COORD-EQD-AXIS"
+      ],
+      [
+       "(1, 4)",
+       "GEO-COORD-EQD-MIDONLY"
+      ],
+      [
+       "(0, -9)",
+       "GEO-COORD-EQD-SIGN"
+      ],
+      [
+       "(0, 9)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the point on the X-axis that is equidistant from (0, 2) and (4, 0).",
+     "hint": "Take P(x, 0): x² + 4 = (x - 4)².",
+     "check": "1.5**2+2**2 == (1.5-4)**2 and (-1.5)**2+4 != (-1.5-4)**2 and (0+4)/2 == 2 and (2+0)/2 == 1",
+     "opts": [
+      [
+       "(0, 1.5)",
+       "GEO-COORD-EQD-AXIS"
+      ],
+      [
+       "(2, 1)",
+       "GEO-COORD-EQD-MIDONLY"
+      ],
+      [
+       "(-1.5, 0)",
+       "GEO-COORD-EQD-SIGN"
+      ],
+      [
+       "(1.5, 0)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the relation between x and y such that (x, y) is equidistant from (1, 2) and (3, 4).",
+     "hint": "After expanding, 4x + 4y - 20 = 0.",
+     "check": "all((x-1)**2+(5-x-2)**2 == (x-3)**2+(5-x-4)**2 for x in range(-5, 10)) and (6-1)**2+(4-2)**2 != (6-3)**2+(4-4)**2",
+     "opts": [
+      [
+       "x + y = 5",
+       null
+      ],
+      [
+       "x - y = 5",
+       "GEO-COORD-EQD-SIGN"
+      ],
+      [
+       "Only x = 2 and y = 3",
+       "GEO-COORD-EQD-MIDONLY"
+      ],
+      [
+       "x + y = 10",
+       "GEO-COORD-EQD-EXPAND"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the relation between x and y such that (x, y) is equidistant from (2, 8) and (3, 5).",
+     "hint": "After expanding, 2x - 6y + 34 = 0; divide by 2.",
+     "check": "all((3*y-17-2)**2+(y-8)**2 == (3*y-17-3)**2+(y-5)**2 for y in range(-5, 10)) and (3*0+17-2)**2+(0-8)**2 != (3*0+17-3)**2+(0-5)**2",
+     "opts": [
+      [
+       "x - 3y - 17 = 0",
+       "GEO-COORD-EQD-SIGN"
+      ],
+      [
+       "Only x = 2.5 and y = 6.5",
+       "GEO-COORD-EQD-MIDONLY"
+      ],
+      [
+       "x - 3y + 17 = 0",
+       null
+      ],
+      [
+       "x - 3y + 34 = 0",
+       "GEO-COORD-EQD-EXPAND"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In Example 8 the points equidistant from (7, 1) and (3, 5) satisfy x - y = 2. Which point is also equidistant from (7, 1) and (3, 5)?",
+     "hint": "Test each point in x - y = 2, or work out both distances.",
+     "check": "(8-7)**2+(6-1)**2 == (8-3)**2+(6-5)**2 and (6-7)**2+(8-1)**2 != (6-3)**2+(8-5)**2 and (4-7)**2+(-2-1)**2 != (4-3)**2+(-2-5)**2",
+     "opts": [
+      [
+       "(6, 8)",
+       "GEO-COORD-EQD-AXIS"
+      ],
+      [
+       "(8, 6)",
+       null
+      ],
+      [
+       "(4, -2)",
+       "GEO-COORD-EQD-SIGN"
+      ],
+      [
+       "None except (5, 3), the mid-point",
+       "GEO-COORD-EQD-MIDONLY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Find the point on the X-axis that is equidistant from A(2, -5) and B(-2, 9).",
+     "hint": "Take P(x, 0): (x - 2)² + 25 = (x + 2)² + 81.",
+     "check": "(-7-2)**2+25 == (-7+2)**2+81 and (7-2)**2+25 != (7+2)**2+81 and (2-2)/2 == 0 and (-5+9)/2 == 2",
+     "opts": [
+      [
+       "(-7, 0)",
+       null
+      ],
+      [
+       "(7, 0)",
+       "GEO-COORD-EQD-SIGN"
+      ],
+      [
+       "(0, -7)",
+       "GEO-COORD-EQD-AXIS"
+      ],
+      [
+       "(0, 2)",
+       "GEO-COORD-EQD-MIDONLY"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Asha finds the point on the Y-axis that is equidistant from (5, -2) and (-3, 2), and writes her answer as (-2, 0). Judge this.",
+     "hint": "Her number -2 is right; check where she has put it.",
+     "check": "5**2+(-2+2)**2 == (-3)**2+(-2-2)**2 and 5**2+(2+2)**2 != 3**2+(2-2)**2 and (-2-5)**2+(0+2)**2 != (-2+3)**2+(0-2)**2",
+     "opts": [
+      [
+       "Right",
+       "GEO-COORD-EQD-AXIS"
+      ],
+      [
+       "Wrong: a point on the Y-axis has x = 0, so the answer is (0, -2)",
+       null
+      ],
+      [
+       "Wrong: the answer is (1, 0), the mid-point",
+       "GEO-COORD-EQD-MIDONLY"
+      ],
+      [
+       "Wrong: the answer is (0, 2)",
+       "GEO-COORD-EQD-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Which point on the X-axis is equidistant from A(3, 0) and B(0, 3)?",
+     "hint": "First find the relation between x and y (it is x = y), then put y = 0.",
+     "check": "(0-3)**2+0**2 == 0**2+(0-3)**2 and (-3-3)**2 != 3**2+3**2 and (0-3)**2+3**2 != 0 and 1.5 != 0",
+     "opts": [
+      [
+       "(1.5, 1.5)",
+       "GEO-COORD-EQD-MIDONLY"
+      ],
+      [
+       "(-3, 0)",
+       "GEO-COORD-EQD-SIGN"
+      ],
+      [
+       "(0, 3)",
+       "GEO-COORD-EQD-AXIS"
+      ],
+      [
+       "(0, 0)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Kumar says: \"The only point equidistant from A(7, 1) and B(3, 5) is their mid-point (5, 3).\" Judge this.",
+     "hint": "Example 8 found a relation, not a single point.",
+     "check": "(2-7)**2+(0-1)**2 == (2-3)**2+(0-5)**2 and (0-7)**2+(2-1)**2 != (0-3)**2+(2-5)**2 and 49+1 == 50",
+     "opts": [
+      [
+       "Right",
+       "GEO-COORD-EQD-MIDONLY"
+      ],
+      [
+       "Wrong: every point with x + y = 2 is equally far, for example (0, 2)",
+       "GEO-COORD-EQD-SIGN"
+      ],
+      [
+       "Wrong: every point with x - y = 2 is equally far from A and B, for example (2, 0)",
+       null
+      ],
+      [
+       "Wrong: there is no such point at all, because 50 is not 34",
+       "GEO-COORD-EQD-EXPAND"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
