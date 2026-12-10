@@ -1,0 +1,1025 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 6,
+ "chapter_name": "Progressions",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 6.6 nth term of a GP (pp. 157-160): the bacteria (30, 90, 270, 810, ...; 30 × 3¹⁹ at the 20th hour), aₙ = arⁿ⁻¹, Examples 20 to 22, and Exercise 6.5 items 1 (i) to (iii), 2, 3 (i), 4 (i) to (iii), 5, 6 and 7. Exercise 6.5 items 1 (iv) and 3 (ii) are not used (garbled online). The online copy loses the root signs of Example 21 and item 4 (ii); the working makes them certain. The online copy prints no answers for Exercise 6.5; the answers used are worked out and recomputed. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "F - the nth term of a GP, which term is a given number, finding the GP from two of its terms",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "6.6a",
+   "name": "The nth term of a GP: aₙ = arⁿ⁻¹ (bacteria, Example 20, Exercise 6.5 items 1 to 3)",
+   "seq": 22,
+   "mistakes": [
+    {
+     "code": "ALG-GP-NTH-NPOW",
+     "short": "STEP",
+     "text": "Uses rⁿ instead of rⁿ⁻¹, so every term is one step too far"
+    },
+    {
+     "code": "ALG-GP-NTH-MULTFIRST",
+     "short": "CE",
+     "text": "Multiplies a and r first and then raises the product to the power: (ar)ⁿ⁻¹"
+    },
+    {
+     "code": "ALG-GP-NTH-RINV",
+     "short": "STEP",
+     "text": "Takes r upside down (a term ÷ the term after it)"
+    },
+    {
+     "code": "ALG-GP-NTH-ADDN",
+     "short": "CON",
+     "text": "Uses the AP rule a + (n - 1)d instead of the GP rule"
+    },
+    {
+     "code": "ALG-GP-NTH-POWCALC",
+     "short": "CE",
+     "text": "Works out a power wrongly: 3⁴ as 3 × 4, or (1/3)⁶ as 1/18"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which formula gives the nth term of a GP with first term a and common ratio r?",
+     "hint": "The 2nd term has r¹, the 3rd r², the 4th r³.",
+     "opts": [
+      [
+       "aₙ = arⁿ⁻¹",
+       null
+      ],
+      [
+       "aₙ = arⁿ",
+       "ALG-GP-NTH-NPOW"
+      ],
+      [
+       "aₙ = a + (n - 1)r",
+       "ALG-GP-NTH-ADDN"
+      ],
+      [
+       "aₙ = (ar)ⁿ⁻¹",
+       "ALG-GP-NTH-MULTFIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Section 6.6: a dish has 30 bacteria at the 1st hour, and the number triples every hour (90 at the 2nd hour). How many are there at the 4th hour?",
+     "hint": "a = 30, r = 3, n = 4: a₄ = 30 × 3³.",
+     "check": "30*3**3 == 810 and 30*3**4 == 2430 and 30 + 3*3 == 39 and 30*3*3 == 270",
+     "opts": [
+      [
+       "2430",
+       "ALG-GP-NTH-NPOW"
+      ],
+      [
+       "810",
+       null
+      ],
+      [
+       "39",
+       "ALG-GP-NTH-ADDN"
+      ],
+      [
+       "270",
+       "ALG-GP-NTH-POWCALC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Section 6.6, the same bacteria (30 at the 1st hour, tripling every hour): how is the number at the 20th hour written?",
+     "hint": "The 20th term has 19 factors of 3.",
+     "check": "30*3**19 == 30*3**19 and 30*3**19 != 30*3**20 and 30 + 19*3 == 87",
+     "opts": [
+      [
+       "30 × 3²⁰",
+       "ALG-GP-NTH-NPOW"
+      ],
+      [
+       "30 × 3¹⁹",
+       null
+      ],
+      [
+       "90¹⁹",
+       "ALG-GP-NTH-MULTFIRST"
+      ],
+      [
+       "30 + 19 × 3",
+       "ALG-GP-NTH-ADDN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.5 item 1 (iii): find r and the nth term of the GP 1, 3, 9, 27, ...",
+     "hint": "r = 3 ÷ 1. Then aₙ = 1 × 3ⁿ⁻¹.",
+     "check": "3/1 == 3 and 9/3 == 3 and all(3**(n - 1) == [1, 3, 9, 27][n - 1] for n in range(1, 5)) and 3 - 1 == 2",
+     "opts": [
+      [
+       "r = 3, aₙ = 3ⁿ",
+       "ALG-GP-NTH-NPOW"
+      ],
+      [
+       "r = 1/3, aₙ = (1/3)ⁿ⁻¹",
+       "ALG-GP-NTH-RINV"
+      ],
+      [
+       "r = 3, aₙ = 3ⁿ⁻¹",
+       null
+      ],
+      [
+       "r = 2, aₙ = 1 + 2(n - 1)",
+       "ALG-GP-NTH-ADDN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.5 item 2: find the 10th term of the GP 5, 25, 125, ...",
+     "hint": "a = 5, r = 5: a₁₀ = 5 × 5⁹.",
+     "check": "5*5**9 == 5**10 and 5*5**10 == 5**11 and 5 + 9*20 == 185 and (5*5)**9 == 5**18",
+     "opts": [
+      [
+       "5¹¹",
+       "ALG-GP-NTH-NPOW"
+      ],
+      [
+       "5¹⁰",
+       null
+      ],
+      [
+       "185",
+       "ALG-GP-NTH-ADDN"
+      ],
+      [
+       "25⁹",
+       "ALG-GP-NTH-MULTFIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 6.5 item 2: find the nth term of the GP 5, 25, 125, ...",
+     "hint": "aₙ = 5 × 5ⁿ⁻¹. Join the powers of 5.",
+     "check": "all(5*5**(n - 1) == 5**n for n in range(1, 20)) and 5*5**1 == 25 and 25**(2 - 1) != 25*5 and 5 + 20*1 == 25 and 5 + 20*2 != 125",
+     "opts": [
+      [
+       "5ⁿ⁺¹",
+       "ALG-GP-NTH-NPOW"
+      ],
+      [
+       "25ⁿ⁻¹",
+       "ALG-GP-NTH-MULTFIRST"
+      ],
+      [
+       "5ⁿ",
+       null
+      ],
+      [
+       "5 + 20(n - 1)",
+       "ALG-GP-NTH-ADDN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 6.5 item 1 (i): find r and the nth term of the GP 3/2, 3/4, 3/8, ...",
+     "hint": "r = (3/4) ÷ (3/2) = 1/2. Then aₙ = (3/2)(1/2)ⁿ⁻¹.",
+     "check": "isclose((3/4)/(3/2), 1/2) and isclose((3/8)/(3/4), 1/2) and all(isclose(3/2*(1/2)**(n - 1), 3/2**n) for n in range(1, 15)) and isclose((3/2)/(3/4), 2)",
+     "opts": [
+      [
+       "r = 2, aₙ = (3/2) × 2ⁿ⁻¹",
+       "ALG-GP-NTH-RINV"
+      ],
+      [
+       "r = 1/2, aₙ = (3/2)(1/2)ⁿ⁻¹, that is 3 ÷ 2ⁿ",
+       null
+      ],
+      [
+       "r = 1/2, aₙ = (3/2)(1/2)ⁿ",
+       "ALG-GP-NTH-NPOW"
+      ],
+      [
+       "r = 1/2, aₙ = (3/4)ⁿ⁻¹",
+       "ALG-GP-NTH-MULTFIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 6.5 item 3 (i): a GP has first term 9 and common ratio 1/3. Find its 7th term.",
+     "hint": "a₇ = 9 × (1/3)⁶, and 3⁶ = 729.",
+     "check": "isclose(9*(1/3)**6, 1/81) and 3**6 == 729 and isclose(9*(1/3)**7, 1/243) and isclose(9 + 6*(1/3), 11) and isclose(9/18, 1/2)",
+     "opts": [
+      [
+       "1/81",
+       null
+      ],
+      [
+       "1/243",
+       "ALG-GP-NTH-NPOW"
+      ],
+      [
+       "11",
+       "ALG-GP-NTH-ADDN"
+      ],
+      [
+       "1/2",
+       "ALG-GP-NTH-POWCALC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 6.5 item 1 (ii): find the nth term of the GP 2, 6, 18, 54, ...",
+     "hint": "a = 2, r = 3.",
+     "check": "all(2*3**(n - 1) == [2, 6, 18, 54][n - 1] for n in range(1, 5)) and 2*3**1 == 6 and 6**(1 - 1) == 1 and 4*2 - 2 == 6 and 4*3 - 2 != 18",
+     "opts": [
+      [
+       "2 × 3ⁿ",
+       "ALG-GP-NTH-NPOW"
+      ],
+      [
+       "6ⁿ⁻¹",
+       "ALG-GP-NTH-MULTFIRST"
+      ],
+      [
+       "4n - 2",
+       "ALG-GP-NTH-ADDN"
+      ],
+      [
+       "2 × 3ⁿ⁻¹",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Example 20: find the 20th term of the GP 5/2, 5/4, 5/8, ...",
+     "hint": "First find r = (5/4) ÷ (5/2). Then a₂₀ = a × r¹⁹.",
+     "check": "isclose((5/4)/(5/2), 1/2) and isclose((5/8)/(5/4), 1/2) and isclose(5/2*(1/2)**19, 5/2**20) and isclose(5/2*(1/2)**20, 5/2**21) and isclose((5/4)**19, 5**19/4**19) and isclose(5/2*2**19, 5*2**18)",
+     "opts": [
+      [
+       "(5/2) × (1/2)²⁰",
+       "ALG-GP-NTH-NPOW"
+      ],
+      [
+       "(5/4)¹⁹",
+       "ALG-GP-NTH-MULTFIRST"
+      ],
+      [
+       "(5/2) × 2¹⁹",
+       "ALG-GP-NTH-RINV"
+      ],
+      [
+       "(5/2) × (1/2)¹⁹, that is 5 ÷ 2²⁰",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "The bacteria of section 6.6 start at 30 at the 1st hour and triple every hour. Latha says: \"At the 20th hour there are 30 × 3²⁰ bacteria, because 20 hours have passed.\" Judge this.",
+     "hint": "How many times has the number tripled by the 2nd hour? By the 20th?",
+     "check": "30*3**1 == 90 and 30*3**19 != 30*3**20 and 30 + 19*3 == 87",
+     "opts": [
+      [
+       "Wrong: at the 1st hour there has been no tripling yet, so the 20th hour has 19 triplings: 30 × 3¹⁹",
+       null
+      ],
+      [
+       "Right",
+       "ALG-GP-NTH-NPOW"
+      ],
+      [
+       "Wrong: it is 90¹⁹",
+       "ALG-GP-NTH-MULTFIRST"
+      ],
+      [
+       "Wrong: it is 30 + 19 × 3 = 87",
+       "ALG-GP-NTH-ADDN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "To find the 5th term of 2, 6, 18, ..., Suresh writes a₅ = 2 × 3⁴ = 2 × 12 = 24. Judge this.",
+     "hint": "Check the power: 3⁴ = 3 × 3 × 3 × 3.",
+     "check": "3**4 == 81 and 2*3**4 == 162 and 2*3*4 == 24 and 2*3**5 == 486 and 6**4 == 1296",
+     "opts": [
+      [
+       "Right",
+       "ALG-GP-NTH-POWCALC"
+      ],
+      [
+       "Wrong: 3⁴ = 81, so a₅ = 162",
+       null
+      ],
+      [
+       "Wrong: a₅ = 2 × 3⁵ = 486",
+       "ALG-GP-NTH-NPOW"
+      ],
+      [
+       "Wrong: a₅ = 6⁴ = 1296",
+       "ALG-GP-NTH-MULTFIRST"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.6b",
+   "name": "Which term of a GP is a given number? (Example 21, Exercise 6.5 item 4)",
+   "seq": 23,
+   "mistakes": [
+    {
+     "code": "ALG-GP-WHICH-PLUSONE",
+     "short": "STEP",
+     "text": "Finds n - 1 and gives it as n (forgets to add 1)"
+    },
+    {
+     "code": "ALG-GP-WHICH-DIVA",
+     "short": "STEP",
+     "text": "Forgets to divide by the first term a: sets rⁿ⁻¹ equal to the number itself"
+    },
+    {
+     "code": "ALG-GP-WHICH-POWMATCH",
+     "short": "CE",
+     "text": "Writes the number as the wrong power (256 as 4⁵, 128 as 2⁸)"
+    },
+    {
+     "code": "ALG-GP-WHICH-ROOT",
+     "short": "CE",
+     "text": "With r = √2 or √3, treats (√2)ᵏ as 2ᵏ, so the power comes out half as big"
+    },
+    {
+     "code": "ALG-GP-WHICH-NPOW",
+     "short": "STEP",
+     "text": "Sets up the equation with the wrong power of r (arⁿ or arⁿ⁺¹ instead of arⁿ⁻¹)"
+    },
+    {
+     "code": "ALG-GP-WHICH-NOTTERM",
+     "short": "CON",
+     "text": "Calls a number a term without checking that it lands exactly on a term (it may lie between two terms)"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.5 item 4 (i): which term of the GP 2, 8, 32, ... is 512?",
+     "hint": "2 × 4ⁿ⁻¹ = 512, so 4ⁿ⁻¹ = 256 = 4⁴.",
+     "check": "2*4**4 == 512 and 4**4 == 256 and 2*4**5 == 2048 and isclose(4**4.5, 512)",
+     "opts": [
+      [
+       "The 4th term",
+       "ALG-GP-WHICH-PLUSONE"
+      ],
+      [
+       "The 5th term",
+       null
+      ],
+      [
+       "The 6th term",
+       "ALG-GP-WHICH-POWMATCH"
+      ],
+      [
+       "None: n would be 5.5",
+       "ALG-GP-WHICH-DIVA"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 21: which term of the GP 2, 2√2, 4, ... is 128?",
+     "hint": "r = √2. 2 × (√2)ⁿ⁻¹ = 128 gives (√2)ⁿ⁻¹ = 64 = 2⁶ = (√2)¹².",
+     "check": "isclose(2*sqrt(2)**12, 128) and 2**6 == 64 and isclose(sqrt(2)**12, 64) and isclose(sqrt(2)**14, 128) and 2*2**6 == 128",
+     "opts": [
+      [
+       "The 12th term",
+       "ALG-GP-WHICH-PLUSONE"
+      ],
+      [
+       "The 7th term",
+       "ALG-GP-WHICH-ROOT"
+      ],
+      [
+       "The 15th term",
+       "ALG-GP-WHICH-DIVA"
+      ],
+      [
+       "The 13th term",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.5 item 4 (iii): which term of the GP 1/3, 1/9, 1/27, ... is 1/2187?",
+     "hint": "The nth term is (1/3)ⁿ, and 2187 = 3⁷.",
+     "check": "3**7 == 2187 and isclose(1/3*(1/3)**6, 1/2187) and 3**8 == 6561",
+     "opts": [
+      [
+       "The 7th term",
+       null
+      ],
+      [
+       "The 6th term",
+       "ALG-GP-WHICH-PLUSONE"
+      ],
+      [
+       "The 8th term",
+       "ALG-GP-WHICH-POWMATCH"
+      ],
+      [
+       "It is not a term",
+       "ALG-GP-WHICH-NOTTERM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "To find which term of a GP (first term a, common ratio r) is a number k, which equation do you solve for n?",
+     "hint": "Use the nth term of a GP.",
+     "opts": [
+      [
+       "rⁿ⁻¹ = k",
+       "ALG-GP-WHICH-DIVA"
+      ],
+      [
+       "arⁿ = k",
+       "ALG-GP-WHICH-NPOW"
+      ],
+      [
+       "arⁿ⁺¹ = k",
+       "ALG-GP-WHICH-NPOW"
+      ],
+      [
+       "arⁿ⁻¹ = k",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The bacteria of section 6.6 number 30 at the 1st hour and triple every hour. At which hour do they number 2430?",
+     "hint": "30 × 3ⁿ⁻¹ = 2430, so 3ⁿ⁻¹ = 81 = 3⁴.",
+     "check": "30*3**4 == 2430 and 3**4 == 81 and 3**5 == 243 and 2430 % 3 == 0 and 2430 != 3**7",
+     "opts": [
+      [
+       "The 4th hour",
+       "ALG-GP-WHICH-PLUSONE"
+      ],
+      [
+       "Never: 2430 is not a power of 3",
+       "ALG-GP-WHICH-DIVA"
+      ],
+      [
+       "The 5th hour",
+       null
+      ],
+      [
+       "The 6th hour",
+       "ALG-GP-WHICH-POWMATCH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 6.5 item 4 (ii): which term of the GP 3, 3√3, 9, ... is 729?",
+     "hint": "r = √3. 3 × (√3)ⁿ⁻¹ = 729 gives (√3)ⁿ⁻¹ = 243 = 3⁵ = (√3)¹⁰.",
+     "check": "isclose(3*sqrt(3)**10, 729) and 3**5 == 243 and isclose(sqrt(3)**12, 729) and 3*3**5 == 729",
+     "opts": [
+      [
+       "The 10th term",
+       "ALG-GP-WHICH-PLUSONE"
+      ],
+      [
+       "The 11th term",
+       null
+      ],
+      [
+       "The 6th term",
+       "ALG-GP-WHICH-ROOT"
+      ],
+      [
+       "The 13th term",
+       "ALG-GP-WHICH-DIVA"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Is 100 a term of the GP 2, 8, 32, ...?",
+     "hint": "Write out the terms until you pass 100.",
+     "check": "2*4**2 == 32 and 2*4**3 == 128 and 32 < 100 < 128 and 100 // 2 == 50",
+     "opts": [
+      [
+       "Yes, it is the 4th term",
+       "ALG-GP-WHICH-NOTTERM"
+      ],
+      [
+       "No: 32 and 128 are terms next to each other, and 100 lies between them",
+       null
+      ],
+      [
+       "Yes, it is between the 3rd and 4th terms, so it is the 3.5th term",
+       "ALG-GP-WHICH-NOTTERM"
+      ],
+      [
+       "Yes: 100 ÷ 2 = 50, a power of 4",
+       "ALG-GP-WHICH-POWMATCH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which term of the GP 5, 10, 20, ... is 640?",
+     "hint": "5 × 2ⁿ⁻¹ = 640, so 2ⁿ⁻¹ = 128 = 2⁷.",
+     "check": "5*2**7 == 640 and 2**7 == 128 and 2**8 == 256 and 640 & (640 - 1) != 0",
+     "opts": [
+      [
+       "The 7th term",
+       "ALG-GP-WHICH-PLUSONE"
+      ],
+      [
+       "It is not a term: 640 is not a power of 2",
+       "ALG-GP-WHICH-DIVA"
+      ],
+      [
+       "The 8th term",
+       null
+      ],
+      [
+       "The 9th term",
+       "ALG-GP-WHICH-POWMATCH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which term of the GP 1/4, 1/2, 1, 2, ... is 64?",
+     "hint": "(1/4) × 2ⁿ⁻¹ = 64, so 2ⁿ⁻¹ = 256 = 2⁸.",
+     "check": "isclose(1/4*2**8, 64) and 2**8 == 256 and 2**6 == 64 and 2**9 == 512",
+     "opts": [
+      [
+       "The 9th term",
+       null
+      ],
+      [
+       "The 8th term",
+       "ALG-GP-WHICH-PLUSONE"
+      ],
+      [
+       "The 7th term",
+       "ALG-GP-WHICH-DIVA"
+      ],
+      [
+       "The 10th term",
+       "ALG-GP-WHICH-POWMATCH"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Example 21 (2, 2√2, 4, ... and 128). Priya writes: \"2(√2)ⁿ⁻¹ = 128, so (√2)ⁿ⁻¹ = 64 = 2⁶, so n - 1 = 6 and n = 7.\" Judge this.",
+     "hint": "Is (√2)⁶ equal to 2⁶? Write 64 as a power of √2.",
+     "check": "isclose(sqrt(2)**6, 8) and isclose(sqrt(2)**12, 64) and isclose(2*sqrt(2)**12, 128) and isclose(sqrt(2)**14, 128)",
+     "opts": [
+      [
+       "Wrong: 64 = 2⁶ = (√2)¹², so n - 1 = 12 and n = 13",
+       null
+      ],
+      [
+       "Right",
+       "ALG-GP-WHICH-ROOT"
+      ],
+      [
+       "Wrong: n - 1 = 12 gives n = 12",
+       "ALG-GP-WHICH-PLUSONE"
+      ],
+      [
+       "Wrong: (√2)ⁿ⁻¹ = 128, so n = 15",
+       "ALG-GP-WHICH-DIVA"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Which is the first term of the GP 3, 6, 12, ... that is greater than 1000?",
+     "hint": "3 × 2ⁿ⁻¹ > 1000 means 2ⁿ⁻¹ > 333.3...; 2⁸ = 256 is too small, 2⁹ = 512 is enough.",
+     "check": "3*2**8 == 768 and 3*2**9 == 1536 and 768 < 1000 < 1536 and 3*2**10 == 3072 and 2**9 < 1000 < 2**10",
+     "opts": [
+      [
+       "The 9th term, 768",
+       "ALG-GP-WHICH-PLUSONE"
+      ],
+      [
+       "The 11th term, 3072",
+       "ALG-GP-WHICH-DIVA"
+      ],
+      [
+       "The 10th term, 1536",
+       null
+      ],
+      [
+       "The 10th term, 1000",
+       "ALG-GP-WHICH-NOTTERM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi says: \"1024 is a term of the GP 2, 8, 32, ..., because 1024 is a power of 2.\" Judge this.",
+     "hint": "Write out the terms: each is 4 times the one before it.",
+     "check": "[2*4**k for k in range(6)] == [2, 8, 32, 128, 512, 2048] and 512 < 1024 < 2048 and 4**5 == 1024",
+     "opts": [
+      [
+       "Right",
+       "ALG-GP-WHICH-NOTTERM"
+      ],
+      [
+       "Right: it is the 6th term",
+       "ALG-GP-WHICH-POWMATCH"
+      ],
+      [
+       "Right: 1024 = 4⁵, so it is the 5th term",
+       "ALG-GP-WHICH-DIVA"
+      ],
+      [
+       "Wrong: the terms are 2, 8, 32, 128, 512, 2048, ...; 1024 lies between 512 and 2048, so it is not a term",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.6c",
+   "name": "Finding the GP from two of its terms (Example 22, Exercise 6.5 items 5 to 7)",
+   "seq": 24,
+   "mistakes": [
+    {
+     "code": "ALG-GP-TWO-STEPS",
+     "short": "STEP",
+     "text": "Counts the steps between two terms wrongly (a₃ to a₆ is 3 steps, not 4 or 2)"
+    },
+    {
+     "code": "ALG-GP-TWO-SUBTR",
+     "short": "CON",
+     "text": "Subtracts the two terms as in an AP instead of dividing them"
+    },
+    {
+     "code": "ALG-GP-TWO-ROOTR",
+     "short": "CE",
+     "text": "Takes the wrong root: leaves r³ as r, or divides by 3 instead of taking the cube root"
+    },
+    {
+     "code": "ALG-GP-TWO-BACKA",
+     "short": "STEP",
+     "text": "Goes back to the first term wrongly: takes the given term as a, or divides by the wrong power of r"
+    },
+    {
+     "code": "ALG-GP-TWO-INVR",
+     "short": "STEP",
+     "text": "Divides the earlier term by the later one, so gets 1/r"
+    },
+    {
+     "code": "ALG-GP-TWO-FRACDIV",
+     "short": "CE",
+     "text": "Divides fractions wrongly (multiplies instead of dividing)"
+    },
+    {
+     "code": "ALG-GP-TWO-EQUAL",
+     "short": "STEP",
+     "text": "When two nth terms are set equal, matches the powers wrongly or stops at n - 1"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 22: in a GP, a₃ = 24 and a₆ = 192. Find the common ratio r.",
+     "hint": "a₆ ÷ a₃ = ar⁵ ÷ ar² = r³ = 8.",
+     "check": "192/24 == 8 and 2**3 == 8 and isclose((8/3)**3, 512/27) and (192 - 24)/3 == 56 and isclose(sqrt(8)**2, 8)",
+     "opts": [
+      [
+       "8/3",
+       "ALG-GP-TWO-ROOTR"
+      ],
+      [
+       "56",
+       "ALG-GP-TWO-SUBTR"
+      ],
+      [
+       "2",
+       null
+      ],
+      [
+       "2√2",
+       "ALG-GP-TWO-STEPS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 22: a₃ = 24 and a₆ = 192, so r = 2. Find the first term a.",
+     "hint": "a₃ = ar², so a = 24 ÷ 2².",
+     "check": "6*2**2 == 24 and 24/2**3 == 3 and 24/2 == 12 and isclose(24/(1/2)**2, 96)",
+     "opts": [
+      [
+       "3",
+       "ALG-GP-TWO-BACKA"
+      ],
+      [
+       "6",
+       null
+      ],
+      [
+       "12",
+       "ALG-GP-TWO-BACKA"
+      ],
+      [
+       "96",
+       "ALG-GP-TWO-INVR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 22: the GP has a = 6 and r = 2 (a₃ = 24, a₆ = 192). Find a₁₀.",
+     "hint": "a₁₀ = 6 × 2⁹.",
+     "check": "6*2**9 == 3072 and 6*2**10 == 6144 and 6*2**8 == 1536 and -88 + 9*56 == 416 and 24 - 2*56 == -88",
+     "opts": [
+      [
+       "6144",
+       "ALG-GP-TWO-STEPS"
+      ],
+      [
+       "1536",
+       "ALG-GP-TWO-STEPS"
+      ],
+      [
+       "416",
+       "ALG-GP-TWO-SUBTR"
+      ],
+      [
+       "3072",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.5 item 5: the 8th term of a GP is 192 and its common ratio is 2. Find the 12th term.",
+     "hint": "From a₈ to a₁₂ there are 4 steps: a₁₂ = 192 × 2⁴.",
+     "check": "192*2**4 == 3072 and 192*2**3 == 1536 and 192*2**5 == 6144 and 192 + 4*2 == 200 and (192/2**7)*2**11 == 3072",
+     "opts": [
+      [
+       "1536",
+       "ALG-GP-TWO-STEPS"
+      ],
+      [
+       "6144",
+       "ALG-GP-TWO-STEPS"
+      ],
+      [
+       "3072",
+       null
+      ],
+      [
+       "200",
+       "ALG-GP-TWO-SUBTR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In Example 22 (a₃ = 24, a₆ = 192), why is a₆ divided by a₃?",
+     "hint": "Write both terms with a and r.",
+     "opts": [
+      [
+       "Because a₆ - a₃ = 3r, which gives r",
+       "ALG-GP-TWO-SUBTR"
+      ],
+      [
+       "Because ar⁵ ÷ ar² = r², which gives r",
+       "ALG-GP-TWO-STEPS"
+      ],
+      [
+       "Because a₃ ÷ a₆ gives r directly",
+       "ALG-GP-TWO-INVR"
+      ],
+      [
+       "Because ar⁵ ÷ ar² = r³: a cancels and only r is left to find",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 6.5 item 6: the 4th term of a GP is 2/3 and the 7th term is 16/81. Find r.",
+     "hint": "r³ = (16/81) ÷ (2/3) = (16/81) × (3/2).",
+     "check": "isclose((16/81)/(2/3), 8/27) and isclose((2/3)**3, 8/27) and isclose((3/2)**3, 27/8) and isclose(16/81*2/3, 32/243)",
+     "opts": [
+      [
+       "2/3",
+       null
+      ],
+      [
+       "8/27",
+       "ALG-GP-TWO-ROOTR"
+      ],
+      [
+       "3/2",
+       "ALG-GP-TWO-INVR"
+      ],
+      [
+       "32/243",
+       "ALG-GP-TWO-FRACDIV"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 6.5 item 6: a GP has a₄ = 2/3 and a₇ = 16/81, so r = 2/3. Write the GP.",
+     "hint": "a₄ = ar³, so a = (2/3) ÷ (2/3)³.",
+     "check": "isclose((2/3)/(2/3)**3, 9/4) and isclose(9/4*(2/3), 3/2) and isclose(9/4*(2/3)**2, 1) and isclose(9/4*(2/3)**3, 2/3) and isclose((2/3)/(2/3)**4, 27/8) and isclose((2/3)/(2/3), 1)",
+     "opts": [
+      [
+       "2/3, 4/9, 8/27, ...",
+       "ALG-GP-TWO-BACKA"
+      ],
+      [
+       "1, 2/3, 4/9, ...",
+       "ALG-GP-TWO-BACKA"
+      ],
+      [
+       "27/8, 9/4, 3/2, 1, ...",
+       "ALG-GP-TWO-STEPS"
+      ],
+      [
+       "9/4, 3/2, 1, 2/3, ...",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In a GP, the 2nd term is 6 and the 5th term is 162. Find r and the first term.",
+     "hint": "a₅ ÷ a₂ = r³ = 27. Then a = a₂ ÷ r.",
+     "check": "162/6 == 27 and 3**3 == 27 and 6/3 == 2 and 2*3**4 == 162 and 27/3 == 9 and (162 - 6)/3 == 52 and 6 - 52 == -46 and 6*3 == 18",
+     "opts": [
+      [
+       "r = 3, a = 2",
+       null
+      ],
+      [
+       "r = 9, a = 2/3",
+       "ALG-GP-TWO-ROOTR"
+      ],
+      [
+       "r = 52, a = -46",
+       "ALG-GP-TWO-SUBTR"
+      ],
+      [
+       "r = 3, a = 18",
+       "ALG-GP-TWO-BACKA"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 6.5 item 7: the GPs 162, 54, 18, ... and 2/81, 2/27, 2/9, ... have equal nth terms. Find n.",
+     "hint": "162 × (1/3)ⁿ⁻¹ = (2/81) × 3ⁿ⁻¹ gives 3²⁽ⁿ⁻¹⁾ = 162 × 81 ÷ 2 = 6561 = 3⁸.",
+     "check": "isclose(162*(1/3)**4, 2) and isclose(2/81*3**4, 2) and 162*81//2 == 6561 and 3**8 == 6561 and not isclose(162*(1/3)**3, 2/81*3**3)",
+     "opts": [
+      [
+       "5",
+       null
+      ],
+      [
+       "4",
+       "ALG-GP-TWO-EQUAL"
+      ],
+      [
+       "9",
+       "ALG-GP-TWO-EQUAL"
+      ],
+      [
+       "No such n: both GPs grow",
+       "ALG-GP-TWO-INVR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Example 22 (a₃ = 24, a₆ = 192). Lata says: \"192 ÷ 24 = 8, and a₃, a₄, a₅, a₆ are 4 terms, so r⁴ = 8.\" Judge this.",
+     "hint": "Count the multiplications by r from a₃ to a₆, not the terms.",
+     "check": "192/24 == 8 and 24*2**3 == 192 and (192 - 24)/3 == 56",
+     "opts": [
+      [
+       "Right",
+       "ALG-GP-TWO-STEPS"
+      ],
+      [
+       "Wrong: r = 8/3",
+       "ALG-GP-TWO-ROOTR"
+      ],
+      [
+       "Wrong: r = (192 - 24) ÷ 3 = 56",
+       "ALG-GP-TWO-SUBTR"
+      ],
+      [
+       "Wrong: a₃ to a₆ is 3 steps, so r³ = 8 and r = 2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A GP with positive terms has a₂ = 1/2 and a₅ = 4. Find a₈.",
+     "hint": "a₅ ÷ a₂ = r³ = 8, so r = 2. From a₅ to a₈ is three more steps.",
+     "check": "isclose(4/(1/2), 8) and 2**3 == 8 and 4*2**3 == 32 and 4*2**4 == 64 and isclose(4 + 3*(4 - 0.5)/3, 7.5) and 4*8**3 == 2048",
+     "opts": [
+      [
+       "64",
+       "ALG-GP-TWO-STEPS"
+      ],
+      [
+       "7.5",
+       "ALG-GP-TWO-SUBTR"
+      ],
+      [
+       "32",
+       null
+      ],
+      [
+       "2048",
+       "ALG-GP-TWO-ROOTR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Exercise 6.5 item 6 (a₄ = 2/3, a₇ = 16/81). Kamal writes: \"r³ = (16/81) ÷ (2/3) = 32/243.\" Judge this.",
+     "hint": "Dividing by 2/3 is the same as multiplying by 3/2.",
+     "check": "isclose((16/81)/(2/3), 8/27) and isclose(16/81*2/3, 32/243) and isclose((2/3)**3, 8/27) and isclose((2/3)/(16/81), 27/8)",
+     "opts": [
+      [
+       "Right",
+       "ALG-GP-TWO-FRACDIV"
+      ],
+      [
+       "Wrong: r³ = 27/8, so r = 3/2",
+       "ALG-GP-TWO-INVR"
+      ],
+      [
+       "Wrong: dividing by 2/3 means multiplying by 3/2, so r³ = 8/27 and r = 2/3",
+       null
+      ],
+      [
+       "Wrong: the terms should be subtracted: r³ = 16/81 - 2/3",
+       "ALG-GP-TWO-SUBTR"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
