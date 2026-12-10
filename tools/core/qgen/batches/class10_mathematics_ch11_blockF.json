@@ -1,0 +1,1329 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 11,
+ "chapter_name": "Trigonometry",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 11.5 Trigonometric identities with its Do This, Try This and Think and Discuss (pp. 293-294), Examples 13 to 15 (pp. 294-296), Exercise 11.4 items 1 (ii), 1 (iii), 2, 6 to 10 (pp. 295-296), Optional Exercise items 3 and 6 (p. 296) and What we have discussed (p. 297). The online copy loses many squares, minus signs and theta signs here; Exercise 11.4 items 1 (i), 3, 4, 5, Try This item (iii) and Optional Exercise items 1, 2, 4, 5 are too garbled to read and are left out. No answers are printed for Exercise 11.4, the Do This, Try This or Optional Exercise (the answers used are worked out here). The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "F - trigonometric identities: the three identities, finding ratios, simplifying, proving",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "11.5a",
+   "seq": 18,
+   "name": "The three identities, how each comes from Pythagoras, cos²A not cos A², where each holds (pp. 293-294, 297)",
+   "mistakes": [
+    {
+     "code": "TRIG-ID-DIVIDE",
+     "short": "STEP",
+     "text": "Divides AB² + BC² = AC² by the wrong side, or gets the wrong identity from a division (dividing by AB² gives 1 + tan²A = sec²A)"
+    },
+    {
+     "code": "TRIG-ID-FORM",
+     "short": "CON",
+     "text": "Misremembers an identity: sin²A - cos²A = 1, 1 + cot²A = sec²A, sec²A + tan²A = 1, or tan A = cos A / sin A"
+    },
+    {
+     "code": "TRIG-ID-SQ",
+     "short": "NOT",
+     "text": "Reads the square wrongly: takes cos²A as cos(A²) or 2 cos A, or drops the squares (sin A + cos A = 1)"
+    },
+    {
+     "code": "TRIG-ID-WHERE",
+     "short": "CON",
+     "text": "Gets wrong where an identity holds: uses sec²A - tan²A = 1 at 90°, where tan is not defined, or thinks the identities hold only for some angles"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which of these is true for every angle A from 0° to 90°?",
+     "hint": "It comes from dividing Pythagoras by the square of the hypotenuse.",
+     "opts": [
+      [
+       "sin²A - cos²A = 1",
+       "TRIG-ID-FORM"
+      ],
+      [
+       "sin²A + cos²A = 1",
+       null
+      ],
+      [
+       "sin A + cos A = 1",
+       "TRIG-ID-SQ"
+      ],
+      [
+       "sin²A + cos²A = 0",
+       "TRIG-ID-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "1 + tan²A is equal to:",
+     "hint": "It comes from dividing Pythagoras by AB², the side next to A.",
+     "opts": [
+      [
+       "cosec²A",
+       "TRIG-ID-FORM"
+      ],
+      [
+       "cot²A",
+       "TRIG-ID-FORM"
+      ],
+      [
+       "sec A",
+       "TRIG-ID-SQ"
+      ],
+      [
+       "sec²A",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In triangle ABC the right angle is at B, so AB² + BC² = AC². Dividing every term by AC² gives:",
+     "hint": "AB/AC = cos A and BC/AC = sin A.",
+     "opts": [
+      [
+       "cos²A + sin²A = 1",
+       null
+      ],
+      [
+       "1 + tan²A = sec²A",
+       "TRIG-ID-DIVIDE"
+      ],
+      [
+       "cot²A + 1 = cosec²A",
+       "TRIG-ID-DIVIDE"
+      ],
+      [
+       "cos²A + sin²A = AC²",
+       "TRIG-ID-DIVIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In the same triangle (right angle at B, AB² + BC² = AC²), dividing every term by AB² gives:",
+     "hint": "AB is the side next to A. BC/AB = tan A and AC/AB = sec A.",
+     "opts": [
+      [
+       "cot²A + 1 = cosec²A",
+       "TRIG-ID-DIVIDE"
+      ],
+      [
+       "cos²A + sin²A = 1",
+       "TRIG-ID-DIVIDE"
+      ],
+      [
+       "1 + tan²A = sec²A",
+       null
+      ],
+      [
+       "1 + cot²A = sec²A",
+       "TRIG-ID-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In the identity sin²A + cos²A = 1, cos²A means:",
+     "hint": "The square is of the value of cos A, not of the angle.",
+     "opts": [
+      [
+       "cos(A²), the cosine of the angle A squared",
+       "TRIG-ID-SQ"
+      ],
+      [
+       "2 cos A, twice the value of cos A",
+       "TRIG-ID-SQ"
+      ],
+      [
+       "(cos A)², the value of cos A multiplied by itself",
+       null
+      ],
+      [
+       "cos A x A, the cosine times the angle",
+       "TRIG-ID-SQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Check sin²30° + cos²30° with Table 11.1. What do you get?",
+     "hint": "sin 30° = 1/2 and cos 30° = (square root of 3)/2. Square each value.",
+     "check": "isclose(0.25 + 0.75, 1) and isclose(0.5 + sqrt(3)/2, (1 + sqrt(3))/2) and isclose(0.25 + 3/2 + 0.25, 2) and isclose(0.25 - 0.75, -0.5)",
+     "opts": [
+      [
+       "1",
+       null
+      ],
+      [
+       "(1 + square root of 3)/2",
+       "TRIG-ID-SQ"
+      ],
+      [
+       "2",
+       "TRIG-ID-SQ"
+      ],
+      [
+       "-1/2",
+       "TRIG-ID-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For which angles A is sec²A - tan²A = 1 true (p. 297)?",
+     "hint": "Where are sec A and tan A not defined?",
+     "check": "isclose((2/sqrt(2))**2 - 1, 1) and isclose(1**2 - 0**2, 1)",
+     "opts": [
+      [
+       "0° < A ≤ 90°, because sec 0° is not defined",
+       "TRIG-ID-WHERE"
+      ],
+      [
+       "Every A from 0° to 90°, both ends included",
+       "TRIG-ID-WHERE"
+      ],
+      [
+       "Only A = 45°, where sec²A = 2 and tan²A = 1",
+       "TRIG-ID-WHERE"
+      ],
+      [
+       "0° ≤ A < 90°, because tan 90° and sec 90° are not defined",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "At A = 60°, which working checks 1 + tan²A = sec²A?",
+     "hint": "tan 60° = square root of 3 and sec 60° = 2.",
+     "check": "isclose(1 + sqrt(3)**2, 2**2) and not isclose(1 + sqrt(3), 2) and isclose((2/sqrt(3))**2, 4/3)",
+     "opts": [
+      [
+       "1 + (square root of 3) is not 2, so the identity fails at 60°",
+       "TRIG-ID-SQ"
+      ],
+      [
+       "1 + 3 = 4, and sec²60° = 2² = 4: both sides agree",
+       null
+      ],
+      [
+       "1 + 3 = 4, but sec²60° = cosec²60° = 4/3, so it fails at 60°",
+       "TRIG-ID-FORM"
+      ],
+      [
+       "It cannot be checked at 60°, since it holds only at 45°",
+       "TRIG-ID-WHERE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which of these is NOT an identity?",
+     "hint": "Test each at A = 45°, where sin and cos are 1/(square root of 2), tan is 1 and sec is square root of 2.",
+     "check": "isclose(sqrt(2)**2 + 1, 3) and isclose(sqrt(2)**2 - 1, 1) and isclose(0.5, 1 - 0.5)",
+     "opts": [
+      [
+       "sec²A + tan²A = 1",
+       null
+      ],
+      [
+       "cosec²A - cot²A = 1",
+       "TRIG-ID-FORM"
+      ],
+      [
+       "sin²A = 1 - cos²A",
+       "TRIG-ID-FORM"
+      ],
+      [
+       "tan²A = sec²A - 1",
+       "TRIG-ID-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In triangle ABC the right angle is at B, AB = 4 cm, BC = 3 cm and AC = 5 cm. Which line shows cot²A + 1 = cosec²A for this triangle?",
+     "hint": "For angle A, cot A = AB/BC and cosec A = AC/BC.",
+     "check": "3**2 + 4**2 == 5**2 and isclose(16/9 + 1, (5/3)**2) and isclose(9/16 + 1, (5/4)**2) and not isclose(4/3 + 1, 5/3)",
+     "opts": [
+      [
+       "9/16 + 1 = 25/16 = (5/4)²",
+       "TRIG-ID-DIVIDE"
+      ],
+      [
+       "4/3 + 1 = 7/3, which is not 5/3, so it fails",
+       "TRIG-ID-SQ"
+      ],
+      [
+       "16/9 + 1 = 25/9 = (5/3)²",
+       null
+      ],
+      [
+       "16/9 + 1 = 25/9, but cosec²A = (5/4)², so it fails",
+       "TRIG-ID-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Think and Discuss (p. 294), our wording: Ravi says, 'sin²A + cos²A = 1 holds only for 0° < A < 90°, never at 0° or 90°.' Which judgement is right?",
+     "hint": "Work out sin²0° + cos²0° and sin²90° + cos²90° from the table.",
+     "check": "0**2 + 1**2 == 1 and 1**2 + 0**2 == 1",
+     "opts": [
+      [
+       "Ravi is right: at 0° and 90° there is no triangle, so the identity cannot hold there",
+       "TRIG-ID-WHERE"
+      ],
+      [
+       "Ravi is wrong: at 0° it is 0 + 1 = 1 and at 90° it is 1 + 0 = 1, so it holds at both ends too",
+       null
+      ],
+      [
+       "Ravi is wrong: every identity holds at every angle, so 1 + tan²A = sec²A also holds at 90°",
+       "TRIG-ID-WHERE"
+      ],
+      [
+       "Ravi is right: at 90° the value is sin 90° + cos 90°, squared, which is (1 + 0)² = 1 only by chance",
+       "TRIG-ID-SQ"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "cos²A = 0.36 for an acute angle A. Find sin A and tan A.",
+     "hint": "sin²A = 1 - 0.36. Take the square root, then tan A = sin A / cos A.",
+     "check": "isclose(1 - 0.36, 0.64) and isclose(sqrt(0.64), 0.8) and isclose(sqrt(0.36), 0.6) and isclose(0.8/0.6, 4/3) and isclose(0.6/0.8, 3/4) and isclose(0.4/0.6, 2/3)",
+     "opts": [
+      [
+       "sin A = 0.64 and tan A = 16/9",
+       "TRIG-ID-SQ"
+      ],
+      [
+       "sin A = 0.8 and tan A = 3/4",
+       "TRIG-ID-FORM"
+      ],
+      [
+       "sin A = 0.4 and tan A = 2/3",
+       "TRIG-ID-SQ"
+      ],
+      [
+       "sin A = 0.8 and tan A = 4/3",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "11.5b",
+   "seq": 19,
+   "name": "Using identities to find ratios: Do This p. 294; sec + tan = p; cosec + cot = k (Exercise 11.4 items 9, 10)",
+   "mistakes": [
+    {
+     "code": "TRIG-USE-ROOT",
+     "short": "CE",
+     "text": "Slips with the squares: forgets the square root at the end (cos²C = 64/289, gives 64/289), or subtracts without squaring (1 - 15/17)"
+    },
+    {
+     "code": "TRIG-USE-WRONGID",
+     "short": "CON",
+     "text": "Uses a wrong identity: sec A = 1 + tan A, cot = cosec - 1, or sin A + cos A = 1"
+    },
+    {
+     "code": "TRIG-USE-RECIP",
+     "short": "SE",
+     "text": "Gives the reciprocal of the ratio asked for: 12/13 for sec x, or cosec for sin"
+    },
+    {
+     "code": "TRIG-USE-FACTOR",
+     "short": "STEP",
+     "text": "Does not use (sec + tan)(sec - tan) = sec² - tan² = 1: takes sec - tan as p - 1, -p or 1 - p"
+    },
+    {
+     "code": "TRIG-USE-SWAP",
+     "short": "SE",
+     "text": "Gives the partner ratio: sin for cos, or uses the cotangent where the tangent is needed"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Do This (p. 294) item 1: if sin C = 15/17 and C is acute, find cos C.",
+     "hint": "cos²C = 1 - sin²C = 1 - 225/289.",
+     "check": "15**2 + 8**2 == 17**2 and isclose(1 - 225/289, 64/289) and isclose(1 - 15/17, 2/17)",
+     "opts": [
+      [
+       "64/289",
+       "TRIG-USE-ROOT"
+      ],
+      [
+       "2/17",
+       "TRIG-USE-ROOT"
+      ],
+      [
+       "8/17",
+       null
+      ],
+      [
+       "17/8",
+       "TRIG-USE-RECIP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Do This (p. 294) item 2: if tan x = 5/12 and x is acute, find sec x.",
+     "hint": "sec²x = 1 + tan²x = 1 + 25/144.",
+     "check": "isclose(1 + 25/144, 169/144) and isclose(sqrt(169/144), 13/12) and isclose(1 + 5/12, 17/12)",
+     "opts": [
+      [
+       "13/12",
+       null
+      ],
+      [
+       "12/13",
+       "TRIG-USE-RECIP"
+      ],
+      [
+       "17/12",
+       "TRIG-USE-WRONGID"
+      ],
+      [
+       "169/144",
+       "TRIG-USE-ROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Do This (p. 294) item 3: if cosec θ = 25/7 and θ is acute, find cot θ.",
+     "hint": "cot²θ = cosec²θ - 1 = 625/49 - 1.",
+     "check": "isclose(625/49 - 1, 576/49) and isclose(sqrt(576/49), 24/7) and isclose(25/7 - 1, 18/7)",
+     "opts": [
+      [
+       "7/24",
+       "TRIG-USE-RECIP"
+      ],
+      [
+       "576/49",
+       "TRIG-USE-ROOT"
+      ],
+      [
+       "18/7",
+       "TRIG-USE-WRONGID"
+      ],
+      [
+       "24/7",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 11.4 item 9: if sec θ + tan θ = p, then sec θ - tan θ is:",
+     "hint": "(sec θ + tan θ)(sec θ - tan θ) = sec²θ - tan²θ = 1.",
+     "check": "isclose(5/4 + 3/4, 2) and isclose(5/4 - 3/4, 1/2) and not isclose(5/4 - 3/4, 2 - 1)",
+     "opts": [
+      [
+       "p - 1",
+       "TRIG-USE-FACTOR"
+      ],
+      [
+       "1/p",
+       null
+      ],
+      [
+       "-p",
+       "TRIG-USE-FACTOR"
+      ],
+      [
+       "1 - p",
+       "TRIG-USE-FACTOR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Our numbers: if sec A = 5/3 and A is acute, find tan A.",
+     "hint": "tan²A = sec²A - 1 = 25/9 - 1.",
+     "check": "isclose(25/9 - 1, 16/9) and isclose(sqrt(16/9), 4/3) and isclose(5/3 - 1, 2/3)",
+     "opts": [
+      [
+       "2/3",
+       "TRIG-USE-WRONGID"
+      ],
+      [
+       "16/9",
+       "TRIG-USE-ROOT"
+      ],
+      [
+       "3/4",
+       "TRIG-USE-RECIP"
+      ],
+      [
+       "4/3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Our numbers: sec θ + tan θ = 3, where θ is acute. Find sec θ.",
+     "hint": "First sec θ - tan θ = 1/3. Then add the two equations and halve.",
+     "check": "isclose((3 + 1/3)/2, 5/3) and isclose((5/3)**2 - (4/3)**2, 1) and isclose(5/3 + 4/3, 3) and isclose((3 + 2)/2, 5/2) and (3 - 3)/2 == 0",
+     "opts": [
+      [
+       "5/2",
+       "TRIG-USE-FACTOR"
+      ],
+      [
+       "5/3",
+       null
+      ],
+      [
+       "0",
+       "TRIG-USE-FACTOR"
+      ],
+      [
+       "3/5",
+       "TRIG-USE-RECIP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Our numbers for Exercise 11.4 item 10: cosec θ + cot θ = 3. Find cos θ.",
+     "hint": "cosec θ - cot θ = 1/3. Find cosec θ and cot θ, then cos θ = cot θ / cosec θ.",
+     "check": "isclose((3 + 1/3)/2, 5/3) and isclose((3 - 1/3)/2, 4/3) and isclose((4/3)/(5/3), 4/5) and isclose((9 - 1)/(9 + 1), 4/5) and isclose((1/2)/(5/2), 1/5)",
+     "opts": [
+      [
+       "4/5",
+       null
+      ],
+      [
+       "5/4",
+       "TRIG-USE-RECIP"
+      ],
+      [
+       "1/5",
+       "TRIG-USE-FACTOR"
+      ],
+      [
+       "3/5",
+       "TRIG-USE-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 11.4 item 10: if cosec θ + cot θ = k, then cos θ is:",
+     "hint": "Check your choice with k = 3, where cos θ = 4/5.",
+     "check": "isclose((9 - 1)/(9 + 1), 0.8) and isclose(6/10, 0.6) and isclose((3 - 1)/(3 + 1), 0.5) and isclose(0.6**2 + 0.8**2, 1)",
+     "opts": [
+      [
+       "(k² + 1)/(k² - 1)",
+       "TRIG-USE-RECIP"
+      ],
+      [
+       "2k/(k² + 1)",
+       "TRIG-USE-SWAP"
+      ],
+      [
+       "(k² - 1)/(k² + 1)",
+       null
+      ],
+      [
+       "(k - 1)/(k + 1)",
+       "TRIG-USE-FACTOR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Our numbers: if cot A = 7/24 and A is acute, find cosec A.",
+     "hint": "cosec²A = 1 + cot²A = 1 + 49/576.",
+     "check": "isclose(1 + 49/576, 625/576) and isclose(sqrt(625/576), 25/24) and isclose(1 + 7/24, 31/24)",
+     "opts": [
+      [
+       "24/25",
+       "TRIG-USE-RECIP"
+      ],
+      [
+       "25/24",
+       null
+      ],
+      [
+       "31/24",
+       "TRIG-USE-WRONGID"
+      ],
+      [
+       "625/576",
+       "TRIG-USE-ROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Our numbers: sec A + tan A = 2, where A is acute. Find sin A.",
+     "hint": "sec A - tan A = 1/2. Find sec A and tan A, then sin A = tan A / sec A.",
+     "check": "isclose((2 + 0.5)/2, 5/4) and isclose((2 - 0.5)/2, 3/4) and isclose((3/4)/(5/4), 3/5) and isclose(((2 - 1)/2)/((2 + 1)/2), 1/3)",
+     "opts": [
+      [
+       "1/3",
+       "TRIG-USE-FACTOR"
+      ],
+      [
+       "4/5",
+       "TRIG-USE-SWAP"
+      ],
+      [
+       "5/3",
+       "TRIG-USE-RECIP"
+      ],
+      [
+       "3/5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Sita works on Do This item 1: 'sin C = 15/17, so cos C = 1 - 15/17 = 2/17.' Which judgement is right?",
+     "hint": "The identity is about sin²C and cos²C, not sin C and cos C.",
+     "check": "isclose(1 - 225/289, 64/289) and isclose(sqrt(64/289), 8/17) and isclose(1 - 15/17, 2/17)",
+     "opts": [
+      [
+       "Sita is right: sin C and cos C always add up to 1, so cos C = 2/17",
+       "TRIG-USE-WRONGID"
+      ],
+      [
+       "Sita is wrong: cos C is the reciprocal of sin C, so cos C = 17/15",
+       "TRIG-USE-RECIP"
+      ],
+      [
+       "Sita is wrong: cos²C = 1 - 225/289 = 64/289, so cos C = 8/17",
+       null
+      ],
+      [
+       "Sita is wrong only at the end: cos²C = 1 - 225/289, so cos C = 64/289",
+       "TRIG-USE-ROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Working backwards from Exercise 11.4 item 10: cos θ = 4/5 for an acute angle θ. What is cosec θ + cot θ?",
+     "hint": "sin θ = 3/5. Then cosec θ = 5/3 and cot θ = 4/3.",
+     "check": "isclose(sqrt(1 - 0.64), 0.6) and isclose(5/3 + 4/3, 3) and isclose(5/3 - 4/3, 1/3) and isclose(5/3 + 3/4, 29/12) and isclose(0.6 + 0.8, 7/5)",
+     "opts": [
+      [
+       "3",
+       null
+      ],
+      [
+       "1/3",
+       "TRIG-USE-FACTOR"
+      ],
+      [
+       "29/12",
+       "TRIG-USE-SWAP"
+      ],
+      [
+       "7/5",
+       "TRIG-USE-RECIP"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "11.5c",
+   "seq": 20,
+   "name": "Simplifying expressions: Example 14; Exercise 11.4 items 1, 6, 8; Try This p. 294",
+   "mistakes": [
+    {
+     "code": "TRIG-SIMP-EXPAND",
+     "short": "CE",
+     "text": "Expands or combines wrongly: drops the middle term of (sin θ + cos θ)², slips a sign, or multiplies only one term of a bracket"
+    },
+    {
+     "code": "TRIG-SIMP-WRONGID",
+     "short": "CON",
+     "text": "Puts in a wrong identity: sec² - 1 = cos², 1 - sin² = sin², tan² = 1 - sec², or 1 + cot² = sec²"
+    },
+    {
+     "code": "TRIG-SIMP-RECIP",
+     "short": "SE",
+     "text": "Uses a ratio for its reciprocal while simplifying: sec² as cos², cosec² as sin²"
+    },
+    {
+     "code": "TRIG-SIMP-COMP",
+     "short": "STEP",
+     "text": "Misses or misuses the complementary pair: keeps sin 75° as sin 15°, or adds the angles inside one ratio (cos²36° + cos²54° = cos²90°)"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 11.4 item 1 (ii): simplify (sin θ + cos θ)² + (sin θ - cos θ)².",
+     "hint": "Expand both: the middle terms +2 sin θ cos θ and -2 sin θ cos θ cancel.",
+     "check": "isclose((0.6 + 0.8)**2 + (0.6 - 0.8)**2, 2) and isclose((0.5 + sqrt(3)/2)**2 + (0.5 - sqrt(3)/2)**2, 2)",
+     "opts": [
+      [
+       "2",
+       null
+      ],
+      [
+       "2 + 4 sin θ cos θ",
+       "TRIG-SIMP-EXPAND"
+      ],
+      [
+       "4 sin θ cos θ",
+       "TRIG-SIMP-EXPAND"
+      ],
+      [
+       "1",
+       "TRIG-SIMP-WRONGID"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 11.4 item 1 (iii): simplify (sec²θ - 1)(cosec²θ - 1).",
+     "hint": "sec²θ - 1 = tan²θ and cosec²θ - 1 = cot²θ.",
+     "check": "isclose(((5/4)**2 - 1)*((5/3)**2 - 1), 1) and isclose((2 - 1)*(2 - 1), 1)",
+     "opts": [
+      [
+       "tan²θ + cot²θ",
+       "TRIG-SIMP-EXPAND"
+      ],
+      [
+       "sec²θ cosec²θ - 1",
+       "TRIG-SIMP-EXPAND"
+      ],
+      [
+       "1",
+       null
+      ],
+      [
+       "cos²θ sin²θ",
+       "TRIG-SIMP-WRONGID"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Based on Exercise 11.4 item 8, whose minus sign is not clear online: simplify (1 - cos θ)(1 + cos θ)(1 + cot²θ).",
+     "hint": "(1 - cos θ)(1 + cos θ) = 1 - cos²θ = sin²θ, and 1 + cot²θ = cosec²θ.",
+     "check": "isclose((1 - 0.8)*(1 + 0.8)*(1 + (4/3)**2), 1)",
+     "opts": [
+      [
+       "cot²θ",
+       "TRIG-SIMP-WRONGID"
+      ],
+      [
+       "1",
+       null
+      ],
+      [
+       "(1 - cos θ) cosec²θ",
+       "TRIG-SIMP-EXPAND"
+      ],
+      [
+       "sin⁴θ",
+       "TRIG-SIMP-RECIP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Based on Exercise 11.4 item 6, whose minus sign is not clear online: simplify sec A (1 - sin A)(sec A + tan A).",
+     "hint": "sec A (1 - sin A) = sec A - tan A. Then (sec A - tan A)(sec A + tan A).",
+     "check": "isclose((5/4)*(1 - 0.6)*(5/4 + 3/4), 1) and isclose(sqrt(2)*(1 - 1/sqrt(2))*(sqrt(2) + 1), 1)",
+     "opts": [
+      [
+       "sec²A + tan²A",
+       "TRIG-SIMP-EXPAND"
+      ],
+      [
+       "-1",
+       "TRIG-SIMP-WRONGID"
+      ],
+      [
+       "sec A - tan A",
+       "TRIG-SIMP-EXPAND"
+      ],
+      [
+       "1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 14: tan²θ (1 + tan²θ) is equal to:",
+     "hint": "1 + tan²θ = sec²θ.",
+     "check": "isclose(0.75**2*(1 + 0.75**2), 0.75**2*(5/4)**2)",
+     "opts": [
+      [
+       "tan²θ cosec²θ",
+       "TRIG-SIMP-WRONGID"
+      ],
+      [
+       "tan²θ sec²θ",
+       null
+      ],
+      [
+       "tan²θ + sec²θ",
+       "TRIG-SIMP-EXPAND"
+      ],
+      [
+       "tan²θ cos²θ",
+       "TRIG-SIMP-RECIP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Example 14 shows tan²θ + tan⁴θ = sec⁴θ - sec²θ. After reaching tan²θ sec²θ, which replacement finishes it?",
+     "hint": "Which identity gives tan²θ in terms of sec²θ?",
+     "check": "isclose(0.75**2 + 0.75**4, (5/4)**4 - (5/4)**2) and not isclose(0.75**2 + 0.75**4, (5/4)**4 - 1)",
+     "opts": [
+      [
+       "tan²θ = 1 - sec²θ, giving sec²θ - sec⁴θ",
+       "TRIG-SIMP-WRONGID"
+      ],
+      [
+       "tan²θ = sec²θ + 1, giving sec⁴θ + sec²θ",
+       "TRIG-SIMP-WRONGID"
+      ],
+      [
+       "tan²θ = sec²θ - 1, giving sec⁴θ - 1",
+       "TRIG-SIMP-EXPAND"
+      ],
+      [
+       "tan²θ = sec²θ - 1, giving sec⁴θ - sec²θ",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Try This (p. 294) item (i): evaluate (sin²15° + sin²75°) / (cos²36° + cos²54°).",
+     "hint": "sin 75° = cos 15° and cos 54° = sin 36°. Then use sin² + cos² = 1 on the top and on the bottom.",
+     "check": "isclose(((sqrt(6) - sqrt(2))/4)**2 + ((sqrt(6) + sqrt(2))/4)**2, 1) and 15 + 75 == 90 and 36 + 54 == 90",
+     "opts": [
+      [
+       "Not defined, since cos²36° + cos²54° = cos²90° = 0",
+       "TRIG-SIMP-COMP"
+      ],
+      [
+       "sin²15° / cos²36°",
+       "TRIG-SIMP-COMP"
+      ],
+      [
+       "1",
+       null
+      ],
+      [
+       "1/2",
+       "TRIG-SIMP-WRONGID"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Try This (p. 294) item (ii): evaluate sin 5° cos 85° + cos 5° sin 85°.",
+     "hint": "cos 85° = sin 5° and sin 85° = cos 5°.",
+     "check": "5 + 85 == 90 and isclose(0.6*0.6 + 0.8*0.8, 1)",
+     "opts": [
+      [
+       "1",
+       null
+      ],
+      [
+       "2 sin 5° cos 5°",
+       "TRIG-SIMP-COMP"
+      ],
+      [
+       "0",
+       "TRIG-SIMP-COMP"
+      ],
+      [
+       "sin²5° - cos²5°",
+       "TRIG-SIMP-WRONGID"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Our numbers: simplify (1 - sin²A) sec²A.",
+     "hint": "1 - sin²A = cos²A, and sec²A = 1/cos²A.",
+     "check": "isclose((1 - 0.36)*(5/4)**2, 1)",
+     "opts": [
+      [
+       "tan²A",
+       "TRIG-SIMP-WRONGID"
+      ],
+      [
+       "cos⁴A",
+       "TRIG-SIMP-RECIP"
+      ],
+      [
+       "sec²A - sin²A",
+       "TRIG-SIMP-EXPAND"
+      ],
+      [
+       "1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Our numbers: simplify (sec A + tan A)(1 - sin A).",
+     "hint": "Write sec A + tan A = (1 + sin A)/cos A, then (1 + sin A)(1 - sin A) = cos²A.",
+     "check": "isclose((5/4 + 3/4)*(1 - 0.6), 0.8) and isclose((sqrt(2) + 1)*(1 - 1/sqrt(2)), 1/sqrt(2))",
+     "opts": [
+      [
+       "cos A",
+       null
+      ],
+      [
+       "sec A",
+       "TRIG-SIMP-RECIP"
+      ],
+      [
+       "1",
+       "TRIG-SIMP-EXPAND"
+      ],
+      [
+       "cos²A",
+       "TRIG-SIMP-EXPAND"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Kiran writes: '(sin θ + cos θ)² = sin²θ + cos²θ = 1.' Which judgement is right?",
+     "hint": "Try θ = 45°: what is (sin 45° + cos 45°)²?",
+     "check": "isclose((1/sqrt(2) + 1/sqrt(2))**2, 2) and isclose(1 + 2*(1/sqrt(2))**2, 2) and isclose(1 - 2*(1/sqrt(2))**2, 0, abs_tol=1e-9)",
+     "opts": [
+      [
+       "Kiran is right: squaring each term and then using the identity gives 1",
+       "TRIG-SIMP-EXPAND"
+      ],
+      [
+       "Kiran is wrong: (sin θ + cos θ)² = 1 - 2 sin θ cos θ, so at 45° it is 0",
+       "TRIG-SIMP-EXPAND"
+      ],
+      [
+       "Kiran is wrong: (sin θ + cos θ)² = 1 + 2 sin θ cos θ; at 45° it is 2, not 1",
+       null
+      ],
+      [
+       "Kiran is wrong: sin²θ + cos²θ = sec²θ, so the answer is sec²θ, not 1",
+       "TRIG-SIMP-WRONGID"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Our numbers: evaluate sin²20° + sin²70° - tan 35° tan 55°.",
+     "hint": "sin 70° = cos 20° and tan 55° = cot 35°.",
+     "check": "20 + 70 == 90 and 35 + 55 == 90 and 1 - 1 == 0 and 1 + 1 == 2",
+     "opts": [
+      [
+       "2",
+       "TRIG-SIMP-EXPAND"
+      ],
+      [
+       "0",
+       null
+      ],
+      [
+       "1 - tan²35°",
+       "TRIG-SIMP-COMP"
+      ],
+      [
+       "Not defined, since sin²90° - tan 90° has no value",
+       "TRIG-SIMP-COMP"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "11.5d",
+   "seq": 21,
+   "name": "Proving identities: choosing the side to start from and the step (Examples 13, 15; Exercise 11.4 items 2, 7; Optional Exercise items 3, 6)",
+   "mistakes": [
+    {
+     "code": "TRIG-PROOF-BOTH",
+     "short": "STEP",
+     "text": "Works on both sides at once as if the identity were already known to be true: squares or cross-multiplies both sides"
+    },
+    {
+     "code": "TRIG-PROOF-START",
+     "short": "STEP",
+     "text": "Thinks a proof must always start from the left side, even when the other side has more to simplify"
+    },
+    {
+     "code": "TRIG-PROOF-ID",
+     "short": "CON",
+     "text": "Uses a wrong identity or a wrong reciprocal in a step (sin² = 1 + cos², sec = 1 + tan, 1/(sin cos) = sin cos)"
+    },
+    {
+     "code": "TRIG-PROOF-ALG",
+     "short": "CE",
+     "text": "Slips in the algebra: cos/sin + sin/cos = (cos + sin)/(sin cos), or 1 - cos² = (1 - cos)²"
+    },
+    {
+     "code": "TRIG-PROOF-CHECK",
+     "short": "STEP",
+     "text": "Thinks that checking one or two angles proves an identity"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Example 13: to show cot θ + tan θ = sec θ cosec θ, the best first step is:",
+     "hint": "Write everything in terms of sin θ and cos θ.",
+     "opts": [
+      [
+       "Square both sides",
+       "TRIG-PROOF-BOTH"
+      ],
+      [
+       "Multiply both sides by sin θ cos θ",
+       "TRIG-PROOF-BOTH"
+      ],
+      [
+       "Replace tan θ by sec θ - 1",
+       "TRIG-PROOF-ID"
+      ],
+      [
+       "Write the left side as cos θ / sin θ + sin θ / cos θ",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 13: cos θ / sin θ + sin θ / cos θ, written as one fraction, is:",
+     "hint": "The common denominator is sin θ cos θ.",
+     "check": "isclose(0.8/0.6 + 0.6/0.8, (0.64 + 0.36)/(0.48)) and not isclose(0.8/0.6 + 0.6/0.8, 1.4/0.48)",
+     "opts": [
+      [
+       "(cos θ + sin θ) / (sin θ + cos θ)",
+       "TRIG-PROOF-ALG"
+      ],
+      [
+       "(cos²θ + sin²θ) / (sin θ cos θ)",
+       null
+      ],
+      [
+       "(cos θ + sin θ) / (sin θ cos θ)",
+       "TRIG-PROOF-ALG"
+      ],
+      [
+       "(cos²θ + sin²θ) / (sin θ + cos θ)",
+       "TRIG-PROOF-ALG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 13 ends with 1 / (sin θ cos θ). This is equal to:",
+     "hint": "1/sin θ = cosec θ and 1/cos θ = sec θ.",
+     "check": "isclose(1/(0.6*0.8), (1/0.8)*(1/0.6)) and not isclose(1/(0.6*0.8), 1/0.8 + 1/0.6)",
+     "opts": [
+      [
+       "sin θ cos θ",
+       "TRIG-PROOF-ID"
+      ],
+      [
+       "sec θ + cosec θ",
+       "TRIG-PROOF-ALG"
+      ],
+      [
+       "sec θ cosec θ",
+       null
+      ],
+      [
+       "cosec θ / sec θ",
+       "TRIG-PROOF-ALG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Exercise 11.4 item 2: to show (cosec θ - cot θ)² = (1 - cos θ)/(1 + cos θ), first write the left side in sin and cos. It becomes:",
+     "hint": "cosec θ = 1/sin θ and cot θ = cos θ / sin θ.",
+     "opts": [
+      [
+       "((1 - cos θ) / sin θ)²",
+       null
+      ],
+      [
+       "(1 - cos θ) / sin²θ",
+       "TRIG-PROOF-ALG"
+      ],
+      [
+       "(1 - cos θ)² / sin θ",
+       "TRIG-PROOF-ALG"
+      ],
+      [
+       "(1 - cos θ)² / cos²θ",
+       "TRIG-PROOF-ID"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In Exercise 11.4 item 2, the left side reaches (1 - cos θ)² / (1 - cos²θ). This simplifies to:",
+     "hint": "1 - cos²θ = (1 - cos θ)(1 + cos θ).",
+     "check": "isclose((0.2)**2/(1 - 0.64), 0.2/1.8) and isclose((1/0.6 - 0.8/0.6)**2, 0.2/1.8)",
+     "opts": [
+      [
+       "(1 - cos θ) / (1 + cos θ)",
+       null
+      ],
+      [
+       "1, since the top and bottom are the same",
+       "TRIG-PROOF-ALG"
+      ],
+      [
+       "1 - cos θ",
+       "TRIG-PROOF-ALG"
+      ],
+      [
+       "(1 + cos θ) / (1 - cos θ)",
+       "TRIG-PROOF-ALG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 11.4 item 7: prove (sin A + cosec A)² + (cos A + sec A)² = 7 + tan²A + cot²A. Which line is right after expanding the left side?",
+     "hint": "sin A x cosec A = 1, so the middle term of the first square is 2.",
+     "check": "isclose((0.6 + 1/0.6)**2 + (0.8 + 1/0.8)**2, 0.36 + 2 + (1/0.6)**2 + 0.64 + 2 + (1/0.8)**2) and isclose((0.6 + 1/0.6)**2 + (0.8 + 1/0.8)**2, 7 + 0.75**2 + (4/3)**2)",
+     "opts": [
+      [
+       "sin²A + cosec²A + cos²A + sec²A",
+       "TRIG-PROOF-ALG"
+      ],
+      [
+       "sin²A + 1 + cosec²A + cos²A + 1 + sec²A",
+       "TRIG-PROOF-ALG"
+      ],
+      [
+       "sin²A + 2 + cosec²A + cos²A + 2 + sec²A",
+       null
+      ],
+      [
+       "sin²A + 2 sin A + cosec²A + cos²A + 2 cos A + sec²A",
+       "TRIG-PROOF-ALG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In Exercise 11.4 item 7 the left side becomes 5 + cosec²A + sec²A. How does it become 7 + tan²A + cot²A?",
+     "hint": "Use the two identities that contain sec² and cosec².",
+     "check": "isclose(5 + (5/3)**2 + (5/4)**2, 7 + 0.75**2 + (4/3)**2) and isclose(5 + 2 + 2, 7 + 1 + 1)",
+     "opts": [
+      [
+       "Put cosec²A = cot²A - 1 and sec²A = tan²A - 1, which takes 2 away",
+       "TRIG-PROOF-ID"
+      ],
+      [
+       "Put cosec²A = 1 + cot²A and sec²A = 1 + tan²A, which adds 2 more",
+       null
+      ],
+      [
+       "Put cosec²A = 1 + tan²A and sec²A = 1 + cot²A, which adds 2 more",
+       "TRIG-PROOF-ID"
+      ],
+      [
+       "Put A = 45° in both sides and see that each side is 9",
+       "TRIG-PROOF-CHECK"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Optional Exercise item 3: (cosec A - sin A)(sec A - cos A) = 1/(tan A + cot A). The left side simplifies to:",
+     "hint": "cosec A - sin A = cos²A / sin A and sec A - cos A = sin²A / cos A.",
+     "check": "isclose((1/0.6 - 0.6)*(1/0.8 - 0.8), 0.48) and isclose(1/(0.75 + 4/3), 0.48)",
+     "opts": [
+      [
+       "cos A / sin A",
+       "TRIG-PROOF-ALG"
+      ],
+      [
+       "sec A cosec A",
+       "TRIG-PROOF-ID"
+      ],
+      [
+       "1 - sin A cos A",
+       "TRIG-PROOF-ALG"
+      ],
+      [
+       "sin A cos A",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In Example 14 the book starts from the left side and works until it reaches the right side. Why is this the right way to prove an identity?",
+     "hint": "What are we allowed to assume while proving?",
+     "opts": [
+      [
+       "Any way works: squaring both sides or cross-multiplying is just as good",
+       "TRIG-PROOF-BOTH"
+      ],
+      [
+       "Because working this way lets us put in one angle to check",
+       "TRIG-PROOF-CHECK"
+      ],
+      [
+       "Because we may not assume the two sides are equal until we have shown it",
+       null
+      ],
+      [
+       "Because a proof must always start from the left side",
+       "TRIG-PROOF-START"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Based on Optional Exercise item 6, whose signs are not clear online (our wording): to prove (sec A - 1)/(sec A + 1) = (1 - cos A)/(1 + cos A), which step is best?",
+     "hint": "sec A = 1/cos A. What turns 1/cos A into something without a fraction?",
+     "check": "isclose((1/0.8 - 1)/(1/0.8 + 1), (1 - 0.8)/(1 + 0.8))",
+     "opts": [
+      [
+       "Cross-multiply and show the two products are equal",
+       "TRIG-PROOF-BOTH"
+      ],
+      [
+       "Multiply the top and the bottom of the left side by cos A",
+       null
+      ],
+      [
+       "Replace sec A by 1 + tan A on the left side",
+       "TRIG-PROOF-ID"
+      ],
+      [
+       "Start from the right side, since a proof must start from the simpler side",
+       "TRIG-PROOF-START"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Hari 'proves' Example 13 like this: 'At θ = 45°, cot θ + tan θ = 1 + 1 = 2 and sec θ cosec θ = (square root of 2) x (square root of 2) = 2, so it is proved.' Which judgement is right?",
+     "hint": "Does one angle show that it is true for every angle?",
+     "check": "1 + 1 == 2 and isclose(sqrt(2)*sqrt(2), 2)",
+     "opts": [
+      [
+       "Hari is right: an identity that holds at 45° must hold at every angle between 0° and 90°",
+       "TRIG-PROOF-CHECK"
+      ],
+      [
+       "Hari is right, as long as he also checks it at 30° and at 60° from Table 11.1",
+       "TRIG-PROOF-CHECK"
+      ],
+      [
+       "Hari is wrong: at 45° the left side is 1 + 1 = 1 and the right side is 2, so they differ",
+       "TRIG-PROOF-ALG"
+      ],
+      [
+       "Hari is wrong: one angle only checks it at 45°; a proof must work for every θ between 0° and 90°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Kiran works on Exercise 11.4 item 2: 'Left side = (1 - cos θ)² / sin²θ = (1 - cos θ)² / (1 - cos θ)² = 1.' Which judgement is right?",
+     "hint": "Is sin²θ equal to (1 - cos θ)² or to (1 - cos θ)(1 + cos θ)?",
+     "check": "isclose(0.36, (1 - 0.8)*(1 + 0.8)) and not isclose(0.36, (1 - 0.8)**2) and isclose((1/0.6 - 0.8/0.6)**2, 0.2/1.8)",
+     "opts": [
+      [
+       "Kiran is wrong: sin²θ = (1 - cos θ)(1 + cos θ), so the left side is (1 - cos θ)/(1 + cos θ)",
+       null
+      ],
+      [
+       "Kiran is right: sin²θ = (1 - cos θ)², so the top and the bottom are equal and the left side is 1",
+       "TRIG-PROOF-ALG"
+      ],
+      [
+       "Kiran is wrong: sin²θ = 1 + cos²θ, so the left side is (1 - cos θ)²/(1 + cos²θ)",
+       "TRIG-PROOF-ID"
+      ],
+      [
+       "Kiran is wrong: he should square the right side as well and compare the two",
+       "TRIG-PROOF-BOTH"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
