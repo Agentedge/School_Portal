@@ -1,0 +1,1033 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 6,
+ "chapter_name": "Progressions",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 6.5 Geometric Progressions (pp. 152-156): the opening lists and situations (30, 90, 270, ...; the letter chain; compound interest on ₹500; the squares from midpoints; the pendulum), the definition and general form, Do This, Think and Discuss, Examples 16 to 19, and Exercise 6.4 items 1, 2 (i) and (iv), 3 (i) to (iv) and (ix), and 4. Exercise 6.4 items 2 (ii), 2 (iii), 3 (v) to (viii) and the Do This list 1, 1, 1, 1 are not used (garbled online or unclear). The online copy prints no answers for Exercise 6.4; the answers used are worked out and recomputed. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "E - what a GP is, testing a list and finding r, writing a GP from a and r and GPs in situations",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "6.5a",
+   "name": "What a GP is: a, ar, ar², ... and the common ratio r (the examples of section 6.5)",
+   "seq": 19,
+   "mistakes": [
+    {
+     "code": "ALG-GP-DEF-ADD",
+     "short": "CON",
+     "text": "Adds r (or the difference) instead of multiplying: treats a GP like an AP"
+    },
+    {
+     "code": "ALG-GP-DEF-POWER",
+     "short": "STEP",
+     "text": "Uses the wrong power of r: counts the steps wrongly (4th term as ar⁴) or divides terms that are not next to each other"
+    },
+    {
+     "code": "ALG-GP-DEF-RINV",
+     "short": "STEP",
+     "text": "Divides a term by the term after it, so gets 1/r instead of r"
+    },
+    {
+     "code": "ALG-GP-DEF-FRACR",
+     "short": "CON",
+     "text": "Thinks r must be a whole number greater than 1, so a falling list or a fraction ratio cannot be a GP"
+    },
+    {
+     "code": "ALG-GP-DEF-GROWTH",
+     "short": "CON",
+     "text": "Thinks any growing pattern is a GP (squares, a list whose first ratio looks right)"
+    },
+    {
+     "code": "ALG-GP-DEF-MININFO",
+     "short": "CON",
+     "text": "Thinks one number (the first term alone, r alone, the last term) is enough to fix a GP"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In a geometric progression (GP), how do you get each term after the first?",
+     "hint": "Look at 30, 90, 270, 810, ... in section 6.5.",
+     "opts": [
+      [
+       "By adding the same fixed number to the term before it",
+       "ALG-GP-DEF-ADD"
+      ],
+      [
+       "By multiplying the term before it by the same fixed number",
+       null
+      ],
+      [
+       "By squaring the term before it",
+       "ALG-GP-DEF-GROWTH"
+      ],
+      [
+       "By adding a number that grows by 1 each time",
+       "ALG-GP-DEF-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which is the general form of a GP with first term a and common ratio r?",
+     "hint": "The first term is a itself; each later term is r times the one before it.",
+     "opts": [
+      [
+       "a, a + r, a + 2r, a + 3r, ...",
+       "ALG-GP-DEF-ADD"
+      ],
+      [
+       "ar, ar², ar³, ar⁴, ...",
+       "ALG-GP-DEF-POWER"
+      ],
+      [
+       "a, a/r, a/r², a/r³, ...",
+       "ALG-GP-DEF-RINV"
+      ],
+      [
+       "a, ar, ar², ar³, ...",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Section 6.5: what is the common ratio r of 30, 90, 270, 810, ...?",
+     "hint": "r = a term ÷ the term just before it.",
+     "check": "90/30 == 3 and 270/90 == 3 and 810/270 == 3 and 90 - 30 == 60 and 270/30 == 9",
+     "opts": [
+      [
+       "3",
+       null
+      ],
+      [
+       "60",
+       "ALG-GP-DEF-ADD"
+      ],
+      [
+       "1/3",
+       "ALG-GP-DEF-RINV"
+      ],
+      [
+       "9",
+       "ALG-GP-DEF-POWER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Section 6.5 sets some conditions on a and r. Which of these is NOT allowed in a GP?",
+     "hint": "Every term of a GP must be non-zero.",
+     "opts": [
+      [
+       "A common ratio r = 1/2",
+       "ALG-GP-DEF-FRACR"
+      ],
+      [
+       "Terms that get smaller each time",
+       "ALG-GP-DEF-FRACR"
+      ],
+      [
+       "A first term a = 0",
+       null
+      ],
+      [
+       "A first term a = 1/4",
+       "ALG-GP-DEF-FRACR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Section 6.5, the letter chain: 1, 4, 16, 64, 256, ... (each person sends the letter to four others). What is r, and what is the next term?",
+     "hint": "Divide a term by the one before it, then multiply the last term by r.",
+     "check": "4/1 == 4 and 16/4 == 4 and 256*4 == 1024 and 256 + 4 == 260 and 256/4 == 64 and 16/1 == 16 and 256*16 == 4096",
+     "opts": [
+      [
+       "r = 4; next term 260",
+       "ALG-GP-DEF-ADD"
+      ],
+      [
+       "r = 1/4; next term 64",
+       "ALG-GP-DEF-RINV"
+      ],
+      [
+       "r = 4; next term 1024",
+       null
+      ],
+      [
+       "r = 16; next term 4096",
+       "ALG-GP-DEF-POWER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Section 6.5, the pendulum: its swings are 18 cm, 16.2 cm, 14.58 cm, 13.122 cm, ... What is the common ratio?",
+     "hint": "r = 16.2 ÷ 18. A ratio less than 1 makes the terms smaller.",
+     "check": "isclose(16.2/18, 0.9) and isclose(14.58/16.2, 0.9) and isclose(13.122/14.58, 0.9) and isclose(16.2 - 18, -1.8) and isclose(18/16.2, 10/9)",
+     "opts": [
+      [
+       "0.9",
+       null
+      ],
+      [
+       "-1.8",
+       "ALG-GP-DEF-ADD"
+      ],
+      [
+       "10/9",
+       "ALG-GP-DEF-RINV"
+      ],
+      [
+       "There is none: the terms get smaller, so it is not a GP",
+       "ALG-GP-DEF-FRACR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Section 6.5, the squares made by joining midpoints have areas 256, 128, 64, 32, ... (a = 256, r = 1/2). Written in the general form a, ar, ar², ..., what is the 4th term?",
+     "hint": "The 1st term is a, the 2nd ar, the 3rd ar², so the 4th has three r's.",
+     "check": "isclose(256*(1/2)**3, 32) and isclose(256*(1/2)**4, 16) and isclose(256 - 3*(1/2), 254.5) and 256*2**3 == 2048",
+     "opts": [
+      [
+       "256 × (1/2)⁴ = 16",
+       "ALG-GP-DEF-POWER"
+      ],
+      [
+       "256 - 3 × 1/2 = 254.5",
+       "ALG-GP-DEF-ADD"
+      ],
+      [
+       "256 × (1/2)³ = 32",
+       null
+      ],
+      [
+       "256 × 2³ = 2048",
+       "ALG-GP-DEF-RINV"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Think and Discuss (section 6.5): what is the least information needed to write down a whole GP?",
+     "hint": "Think of Examples 16 and 17: what were you given?",
+     "opts": [
+      [
+       "The first term a only",
+       "ALG-GP-DEF-MININFO"
+      ],
+      [
+       "The common ratio r only",
+       "ALG-GP-DEF-MININFO"
+      ],
+      [
+       "The last term only",
+       "ALG-GP-DEF-MININFO"
+      ],
+      [
+       "The first term a and the common ratio r",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Section 6.5: ₹500 at 10% compound interest a year gives the amounts ₹550, ₹605, ₹665.50, ... at the ends of the years. What is r, and what is the next amount?",
+     "hint": "r = 605 ÷ 550. Multiply the last amount by r.",
+     "check": "isclose(605/550, 1.1) and isclose(665.5/605, 1.1) and isclose(665.5*1.1, 732.05) and isclose(665.5 + 60.5, 726) and isclose(605/500, 1.21) and isclose(665.5*1.21, 805.255)",
+     "opts": [
+      [
+       "r = 1.1; ₹726",
+       "ALG-GP-DEF-ADD"
+      ],
+      [
+       "r = 1/1.1; ₹605",
+       "ALG-GP-DEF-RINV"
+      ],
+      [
+       "r = 1.21; ₹805.26 (about)",
+       "ALG-GP-DEF-POWER"
+      ],
+      [
+       "r = 1.1; ₹732.05",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In a GP, the 2nd term is 12 and the 3rd term is 36. What is the 1st term?",
+     "hint": "Find r from the 2nd and 3rd terms, then go back one step by dividing by r.",
+     "check": "36/12 == 3 and 12/3 == 4 and 4*3 == 12 and 12 - 24 == -12 and isclose(12/(1/3), 36) and isclose(12/9, 4/3)",
+     "opts": [
+      [
+       "4",
+       null
+      ],
+      [
+       "-12",
+       "ALG-GP-DEF-ADD"
+      ],
+      [
+       "36",
+       "ALG-GP-DEF-RINV"
+      ],
+      [
+       "4/3",
+       "ALG-GP-DEF-POWER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Kiran says: \"1, 4, 9, 16, ... is a GP, because every term is bigger than the one before it.\" Judge this.",
+     "hint": "Find every ratio, not just the first.",
+     "check": "4/1 == 4 and isclose(9/4, 2.25) and 4 - 1 == 3 and 9 - 4 == 5",
+     "opts": [
+      [
+       "Right",
+       "ALG-GP-DEF-GROWTH"
+      ],
+      [
+       "Wrong: 4 ÷ 1 = 4 but 9 ÷ 4 = 2.25; the ratio is not the same, so it is not a GP",
+       null
+      ],
+      [
+       "Right: the first ratio, 4 ÷ 1 = 4, settles it",
+       "ALG-GP-DEF-GROWTH"
+      ],
+      [
+       "Wrong: it is an AP with d = 3",
+       "ALG-GP-DEF-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "The squares of section 6.5 have areas 256, 128, 64, 32, ... cm² (r = 1/2). Ravi says: \"The 6th square has area 256 × (1/2)⁶ = 4 cm².\" Judge this.",
+     "hint": "Count the r's: the 2nd term has one, the 3rd two, ...",
+     "check": "isclose(256*(1/2)**6, 4) and isclose(256*(1/2)**5, 8) and 256*2**5 == 8192 and 256 - 5*128 < 0",
+     "opts": [
+      [
+       "Right",
+       "ALG-GP-DEF-POWER"
+      ],
+      [
+       "Wrong: the 6th term has five r's, 256 × (1/2)⁵ = 8 cm²",
+       null
+      ],
+      [
+       "Wrong: r = 2, so it is 256 × 2⁵ = 8192 cm²",
+       "ALG-GP-DEF-RINV"
+      ],
+      [
+       "Wrong: the areas fall by 128 each time",
+       "ALG-GP-DEF-ADD"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.5b",
+   "name": "Is the list a GP? Finding r (Do This, Examples 18 and 19, Exercise 6.4 item 3)",
+   "seq": 20,
+   "mistakes": [
+    {
+     "code": "ALG-GP-TEST-ONERATIO",
+     "short": "STEP",
+     "text": "Checks one ratio only, or divides terms that are not next to each other and calls it r"
+    },
+    {
+     "code": "ALG-GP-TEST-DIFF",
+     "short": "CON",
+     "text": "Tests the differences instead of the ratios (calls a list a GP or not a GP from its differences)"
+    },
+    {
+     "code": "ALG-GP-TEST-RINV",
+     "short": "STEP",
+     "text": "Divides a term by the term after it, so gets 1/r"
+    },
+    {
+     "code": "ALG-GP-TEST-FRAC",
+     "short": "CE",
+     "text": "Slips when dividing fractions or decimals, or when taking a square root"
+    },
+    {
+     "code": "ALG-GP-TEST-PATTERN",
+     "short": "CON",
+     "text": "Calls a list a GP because it has a clear pattern (5, 55, 555; 1/2, 1/4, 1/6)"
+    },
+    {
+     "code": "ALG-GP-TEST-NEXT",
+     "short": "STEP",
+     "text": "Writes the next terms by adding, or by multiplying with the wrong number"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 18: what is the common ratio of the GP 25, 5, 1, 1/5, ...?",
+     "hint": "r = 5 ÷ 25.",
+     "check": "isclose(5/25, 1/5) and isclose(1/5, 1/5) and 25/5 == 5 and 5 - 25 == -20",
+     "opts": [
+      [
+       "5",
+       "ALG-GP-TEST-RINV"
+      ],
+      [
+       "-20",
+       "ALG-GP-TEST-DIFF"
+      ],
+      [
+       "1/25",
+       "ALG-GP-TEST-FRAC"
+      ],
+      [
+       "1/5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 19 (i): is 3, 6, 12, ... a GP?",
+     "hint": "Compare 6 ÷ 3 and 12 ÷ 6.",
+     "check": "6/3 == 2 and 12/6 == 2 and 6 - 3 == 3 and 12 - 6 == 6",
+     "opts": [
+      [
+       "Yes, with r = 1/2",
+       "ALG-GP-TEST-RINV"
+      ],
+      [
+       "No: the differences 3 and 6 are not equal",
+       "ALG-GP-TEST-DIFF"
+      ],
+      [
+       "Yes, with r = 2",
+       null
+      ],
+      [
+       "Yes, with r = 3",
+       "ALG-GP-TEST-DIFF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.4 item 3 (i): is 4, 8, 16, ... a GP? If it is, write the next three terms.",
+     "hint": "8 ÷ 4 = 16 ÷ 8 = 2. Keep multiplying by 2.",
+     "check": "8/4 == 2 and 16/8 == 2 and 16*2 == 32 and 32*2 == 64 and 64*2 == 128 and 16 + 8 == 24",
+     "opts": [
+      [
+       "A GP; next 24, 32, 40",
+       "ALG-GP-TEST-NEXT"
+      ],
+      [
+       "A GP; next 20, 24, 28",
+       "ALG-GP-TEST-NEXT"
+      ],
+      [
+       "A GP; next 32, 64, 128",
+       null
+      ],
+      [
+       "Not a GP: the differences 4 and 8 are not equal",
+       "ALG-GP-TEST-DIFF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Do This (section 6.5): which of these lists is NOT a GP?",
+     "hint": "Divide each term by the one before it, for every list.",
+     "check": "4/1 != 9/4 and 12/6 == 24/12 == 48/24 and 20/4 == 100/20 == 500/100 and 90/30 == 270/90 == 810/270",
+     "opts": [
+      [
+       "1, 4, 9, 16, ...",
+       null
+      ],
+      [
+       "6, 12, 24, 48, ...",
+       "ALG-GP-TEST-DIFF"
+      ],
+      [
+       "4, 20, 100, 500, ...",
+       "ALG-GP-TEST-DIFF"
+      ],
+      [
+       "30, 90, 270, 810, ...",
+       "ALG-GP-TEST-DIFF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.4 item 3 (iv): is 2, 6, 18, ... a GP? If it is, write the next three terms.",
+     "hint": "6 ÷ 2 = 18 ÷ 6. Keep multiplying.",
+     "check": "6/2 == 3 and 18/6 == 3 and 18*3 == 54 and 54*3 == 162 and 162*3 == 486 and 18 + 12 == 30",
+     "opts": [
+      [
+       "A GP with r = 3; next 30, 42, 54",
+       "ALG-GP-TEST-NEXT"
+      ],
+      [
+       "A GP with r = 3; next 54, 162, 486",
+       null
+      ],
+      [
+       "Not a GP: the differences 4 and 12 are not equal",
+       "ALG-GP-TEST-DIFF"
+      ],
+      [
+       "A GP with r = 1/3; next 6, 2, 2/3",
+       "ALG-GP-TEST-RINV"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Example 19 (iii): is 1/64, 1/32, 1/8, ... a GP?",
+     "hint": "Work out (1/32) ÷ (1/64) and (1/8) ÷ (1/32).",
+     "check": "isclose((1/32)/(1/64), 2) and isclose((1/8)/(1/32), 4)",
+     "opts": [
+      [
+       "Yes, with r = 2",
+       "ALG-GP-TEST-ONERATIO"
+      ],
+      [
+       "Yes, with r = 1/2",
+       "ALG-GP-TEST-RINV"
+      ],
+      [
+       "No: the ratios are 2 and 4, which are not equal",
+       null
+      ],
+      [
+       "Yes, with r = 4",
+       "ALG-GP-TEST-ONERATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 6.4 item 3 (ii): is 1/3, 1/6, 1/12, ... a GP? If it is, write the next three terms.",
+     "hint": "(1/6) ÷ (1/3) = 1/2. Check the next ratio too, then keep multiplying by it.",
+     "check": "isclose((1/6)/(1/3), 1/2) and isclose((1/12)/(1/6), 1/2) and isclose(1/12*1/2, 1/24) and isclose(1/24*1/2, 1/48) and isclose(1/48*1/2, 1/96) and isclose((1/3)/(1/6), 2)",
+     "opts": [
+      [
+       "A GP with r = 2; next 1/6, 1/3, 2/3",
+       "ALG-GP-TEST-RINV"
+      ],
+      [
+       "A GP with r = 1/2; next 1/24, 1/48, 1/96",
+       null
+      ],
+      [
+       "Not a GP: the differences are -1/6 and -1/12",
+       "ALG-GP-TEST-DIFF"
+      ],
+      [
+       "A GP with r = 1/2; next 1/18, 1/24, 1/30",
+       "ALG-GP-TEST-NEXT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 6.4 item 3 (iii): is 5, 55, 555, ... a GP?",
+     "hint": "Work out 55 ÷ 5 and 555 ÷ 55 exactly.",
+     "check": "55/5 == 11 and isclose(555/55, 111/11) and 555 != 55*11 and 555 != 55*10",
+     "opts": [
+      [
+       "Yes, with r = 11",
+       "ALG-GP-TEST-ONERATIO"
+      ],
+      [
+       "Yes, with r = 10",
+       "ALG-GP-TEST-FRAC"
+      ],
+      [
+       "Yes: each term just adds one more 5",
+       "ALG-GP-TEST-PATTERN"
+      ],
+      [
+       "No: 55 ÷ 5 = 11 but 555 ÷ 55 = 111/11, about 10.09",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 6.4 item 3 (ix): is 0.4, 0.04, 0.004, ... a GP? If it is, write the next three terms.",
+     "hint": "0.04 ÷ 0.4 = 0.1.",
+     "check": "isclose(0.04/0.4, 0.1) and isclose(0.004/0.04, 0.1) and isclose(0.004*0.1, 0.0004) and isclose(0.0004*0.1, 0.00004) and isclose(0.00004*0.1, 0.000004) and isclose(0.4/0.04, 10)",
+     "opts": [
+      [
+       "A GP with r = 0.1; next 0.0004, 0.00004, 0.000004",
+       null
+      ],
+      [
+       "A GP with r = 0.01; next 0.00004, 0.0000004, 0.000000004",
+       "ALG-GP-TEST-FRAC"
+      ],
+      [
+       "A GP with r = 10; next 0.04, 0.4, 4",
+       "ALG-GP-TEST-RINV"
+      ],
+      [
+       "Not a GP: the differences -0.36 and -0.036 are not equal",
+       "ALG-GP-TEST-DIFF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Example 19 (ii) is 64, 32, 16, ... Mani says: \"The differences are -32 and -16, which are not equal, so this list is not a progression of any kind.\" Judge this.",
+     "hint": "Unequal differences only show it is not an AP. Try the ratios.",
+     "check": "isclose(32/64, 1/2) and isclose(16/32, 1/2) and 32 - 64 == -32 and 16 - 32 == -16",
+     "opts": [
+      [
+       "Right",
+       "ALG-GP-TEST-DIFF"
+      ],
+      [
+       "Wrong: 32 ÷ 64 = 16 ÷ 32 = 1/2, so it is a GP with r = 1/2",
+       null
+      ],
+      [
+       "Wrong: it is a GP with r = 2",
+       "ALG-GP-TEST-RINV"
+      ],
+      [
+       "Wrong: it is a GP with r = -32",
+       "ALG-GP-TEST-DIFF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Which one of these lists is a GP?",
+     "hint": "Work out every ratio in every list; a pattern is not enough.",
+     "check": "isclose(0.06/0.2, 0.3) and isclose(0.018/0.06, 0.3) and not isclose(0.02/0.2, 0.0002/0.02) and not isclose((1/4)/(1/2), (1/6)/(1/4)) and 10/5 != 15/10",
+     "opts": [
+      [
+       "0.2, 0.06, 0.018, ...",
+       null
+      ],
+      [
+       "0.2, 0.02, 0.0002, ...",
+       "ALG-GP-TEST-ONERATIO"
+      ],
+      [
+       "1/2, 1/4, 1/6, ...",
+       "ALG-GP-TEST-PATTERN"
+      ],
+      [
+       "5, 10, 15, 20, ...",
+       "ALG-GP-TEST-DIFF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "3, k, 12 are three terms in a row of a GP whose terms are all positive. Find k.",
+     "hint": "k ÷ 3 = 12 ÷ k, so k² = 36.",
+     "check": "6/3 == 12/6 and 6*6 == 36 and (3 + 12)/2 == 7.5 and 12/3 == 4",
+     "opts": [
+      [
+       "6",
+       null
+      ],
+      [
+       "7.5",
+       "ALG-GP-TEST-DIFF"
+      ],
+      [
+       "36",
+       "ALG-GP-TEST-FRAC"
+      ],
+      [
+       "4, because 12 ÷ 3 = 4",
+       "ALG-GP-TEST-ONERATIO"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.5c",
+   "name": "Writing a GP from a and r; GPs in situations (Examples 16 and 17, Exercise 6.4 items 1, 2 and 4)",
+   "seq": 21,
+   "mistakes": [
+    {
+     "code": "ALG-GP-WRITE-ADDR",
+     "short": "CON",
+     "text": "Adds r (or takes it away) instead of multiplying by it"
+    },
+    {
+     "code": "ALG-GP-WRITE-SKIPA",
+     "short": "STEP",
+     "text": "Is one step out: starts the list at ar instead of a, or uses one power of r too many or too few"
+    },
+    {
+     "code": "ALG-GP-WRITE-DIV",
+     "short": "STEP",
+     "text": "Divides by r instead of multiplying, or turns r upside down"
+    },
+    {
+     "code": "ALG-GP-WRITE-PERCENT",
+     "short": "UNIT",
+     "text": "For a rise or fall by a percent, uses the percent itself as r (0.1 for a 10% rise) instead of 1.1"
+    },
+    {
+     "code": "ALG-GP-WRITE-APGP",
+     "short": "CON",
+     "text": "Mixes up the two kinds: calls a fixed-difference situation a GP, or works a fixed-ratio situation as an AP"
+    },
+    {
+     "code": "ALG-GP-WRITE-HALFSIDE",
+     "short": "STEP",
+     "text": "For triangles made by joining midpoints, uses the wrong ratio or quantity (1/4, the side instead of the perimeter, or taking away a fixed length)"
+    },
+    {
+     "code": "ALG-GP-WRITE-SQUAREEQ",
+     "short": "SE",
+     "text": "Expands (x + 2)² wrongly (x² + 4 or x² + 2x + 4)"
+    },
+    {
+     "code": "ALG-GP-WRITE-RASTERM",
+     "short": "CON",
+     "text": "Writes r itself as the second term instead of a × r"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 16: write the first four terms of the GP with a = 3 and r = 2.",
+     "hint": "Start with 3 and keep multiplying by 2.",
+     "check": "3*2 == 6 and 6*2 == 12 and 12*2 == 24 and 3 + 2 == 5 and isclose(3/2, 1.5)",
+     "opts": [
+      [
+       "3, 5, 7, 9",
+       "ALG-GP-WRITE-ADDR"
+      ],
+      [
+       "6, 12, 24, 48",
+       "ALG-GP-WRITE-SKIPA"
+      ],
+      [
+       "3, 6, 12, 24",
+       null
+      ],
+      [
+       "3, 1.5, 0.75, 0.375",
+       "ALG-GP-WRITE-DIV"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 17: write the first four terms of the GP with a = 256 and r = 1/2.",
+     "hint": "Multiplying by 1/2 halves each term.",
+     "check": "256*0.5 == 128 and 128*0.5 == 64 and 64*0.5 == 32 and 256 + 0.5 == 256.5 and 256/0.5 == 512",
+     "opts": [
+      [
+       "256, 128, 64, 32",
+       null
+      ],
+      [
+       "256, 256.5, 257, 257.5",
+       "ALG-GP-WRITE-ADDR"
+      ],
+      [
+       "128, 64, 32, 16",
+       "ALG-GP-WRITE-SKIPA"
+      ],
+      [
+       "256, 512, 1024, 2048",
+       "ALG-GP-WRITE-DIV"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.4 item 2 (i): write three terms of the GP with a = 4 and r = 3.",
+     "hint": "4, then 4 × 3, then 4 × 3 × 3.",
+     "check": "4*3 == 12 and 12*3 == 36 and 4 + 3 == 7 and 36*3 == 108 and isclose(4/3/3, 4/9)",
+     "opts": [
+      [
+       "4, 7, 10",
+       "ALG-GP-WRITE-ADDR"
+      ],
+      [
+       "4, 12, 36",
+       null
+      ],
+      [
+       "12, 36, 108",
+       "ALG-GP-WRITE-SKIPA"
+      ],
+      [
+       "4, 4/3, 4/9",
+       "ALG-GP-WRITE-DIV"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 6.4 item 2 (iv): write three terms of the GP with a = 1/64 and r = 2.",
+     "hint": "Multiplying 1/64 by 2 gives 2/64 = 1/32.",
+     "check": "isclose(1/64*2, 1/32) and isclose(1/32*2, 1/16) and isclose(1/64/2, 1/128) and isclose(1/64 + 2, 129/64) and isclose(1/16*2, 1/8)",
+     "opts": [
+      [
+       "1/64, 1/128, 1/256",
+       "ALG-GP-WRITE-DIV"
+      ],
+      [
+       "1/32, 1/16, 1/8",
+       "ALG-GP-WRITE-SKIPA"
+      ],
+      [
+       "1/64, 1/32, 1/16",
+       null
+      ],
+      [
+       "1/64, 129/64, 257/64",
+       "ALG-GP-WRITE-ADDR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Exercise 6.4 item 1 (ii): a staircase has 30 steps; the bottom step needs 100 bricks and each step above needs 2 bricks fewer than the step below it. Do the numbers of bricks form a GP?",
+     "hint": "Is the same number multiplied, or the same number taken away, each time?",
+     "opts": [
+      [
+       "Yes: the number of bricks changes by the same rule at every step",
+       "ALG-GP-WRITE-APGP"
+      ],
+      [
+       "Yes, with r = 98/100",
+       "ALG-GP-WRITE-APGP"
+      ],
+      [
+       "Yes, with r = -2",
+       "ALG-GP-WRITE-ADDR"
+      ],
+      [
+       "No: the same number, 2, is taken away each time, so the numbers form an AP",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 6.4 item 1 (i): Sharmila's salary is ₹5,00,000 in the first year and rises by 10% every year. Do her yearly salaries form a GP, and what is her salary in the 3rd year (the first year being ₹5,00,000)?",
+     "hint": "A 10% rise means each year's salary is 1.1 times the year before.",
+     "check": "isclose(500000*1.1**2, 605000) and isclose(500000*0.1**2, 5000) and 500000 + 2*50000 == 600000 and isclose(500000*1.1**3, 665500)",
+     "opts": [
+      [
+       "Yes, r = 1.1; ₹6,05,000 in the 3rd year",
+       null
+      ],
+      [
+       "Yes, r = 0.1; ₹5,000 in the 3rd year",
+       "ALG-GP-WRITE-PERCENT"
+      ],
+      [
+       "No, it is an AP; ₹6,00,000 in the 3rd year",
+       "ALG-GP-WRITE-APGP"
+      ],
+      [
+       "Yes, r = 1.1; ₹6,65,500 in the 3rd year",
+       "ALG-GP-WRITE-SKIPA"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 6.4 item 1 (iii): an equilateral triangle has side 24 cm. Joining the midpoints of its sides makes a new triangle with half the side; this is done again and again. What are the perimeters of the triangles?",
+     "hint": "Each new side is half the old side, so each new perimeter is half the old perimeter. Start with 3 × 24.",
+     "check": "3*24 == 72 and 72/2 == 36 and 36/2 == 18 and isclose(72/4, 18) and isclose(18/4, 4.5) and 72 - 12 == 60",
+     "opts": [
+      [
+       "72, 18, 4.5, ... cm: a GP with r = 1/4",
+       "ALG-GP-WRITE-HALFSIDE"
+      ],
+      [
+       "72, 36, 18, ... cm: a GP with r = 1/2",
+       null
+      ],
+      [
+       "72, 60, 48, ... cm: an AP",
+       "ALG-GP-WRITE-HALFSIDE"
+      ],
+      [
+       "24, 12, 6, ... cm: a GP with r = 1/2",
+       "ALG-GP-WRITE-HALFSIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 6.4 item 4: find x so that x, x + 2, x + 6 are three terms in a row of a GP.",
+     "hint": "(x + 2) ÷ x = (x + 6) ÷ (x + 2), so (x + 2)² = x(x + 6).",
+     "check": "(2 + 2)**2 == 2*(2 + 6) and isclose((2/3)**2 + 4, 2/3*(2/3 + 6)) and 1 + 2*1 + 4 == 1*(1 + 6) and 2*(2 + 2) - 2 - (2 + 6) == -2",
+     "opts": [
+      [
+       "x = 2/3",
+       "ALG-GP-WRITE-SQUAREEQ"
+      ],
+      [
+       "x = 1",
+       "ALG-GP-WRITE-SQUAREEQ"
+      ],
+      [
+       "No value of x works",
+       "ALG-GP-WRITE-APGP"
+      ],
+      [
+       "x = 2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Section 6.5, the pendulum: the first swing is 18 cm and each swing is 0.9 times the swing before it. What are the first four swings?",
+     "hint": "Multiply by 0.9 each time.",
+     "check": "isclose(18*0.9, 16.2) and isclose(16.2*0.9, 14.58) and isclose(14.58*0.9, 13.122) and isclose(18 - 0.9, 17.1) and isclose(18*0.1, 1.8) and isclose(13.122*0.9, 11.8098)",
+     "opts": [
+      [
+       "18, 17.1, 16.2, 15.3 cm",
+       "ALG-GP-WRITE-ADDR"
+      ],
+      [
+       "18, 1.8, 0.18, 0.018 cm",
+       "ALG-GP-WRITE-PERCENT"
+      ],
+      [
+       "16.2, 14.58, 13.122, 11.8098 cm",
+       "ALG-GP-WRITE-SKIPA"
+      ],
+      [
+       "18, 16.2, 14.58, 13.122 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Section 6.5: ₹500 at 10% compound interest a year becomes ₹550, ₹605, ₹665.50, ... at the ends of the years. What is the amount at the end of the 5th year?",
+     "hint": "The amount at the end of year 1 is 500 × 1.1, of year 2 is 500 × 1.1², ...",
+     "check": "isclose(500*1.1**5, 805.255) and 500 + 5*50 == 750 and isclose(500*1.1**4, 732.05) and isclose(500*1.1**6, 885.7805)",
+     "opts": [
+      [
+       "₹750",
+       "ALG-GP-WRITE-APGP"
+      ],
+      [
+       "₹732.05",
+       "ALG-GP-WRITE-SKIPA"
+      ],
+      [
+       "₹885.78 (about)",
+       "ALG-GP-WRITE-SKIPA"
+      ],
+      [
+       "₹805.255 (about ₹805.26)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Joseph writes the GP with a = 5 and r = 1/5 as 5, 1/5, 1/25, ... Judge this.",
+     "hint": "The second term is a × r.",
+     "check": "isclose(5*(1/5), 1) and isclose(1*(1/5), 1/5) and isclose(5/(1/5), 25) and isclose(5 + 1/5, 26/5)",
+     "opts": [
+      [
+       "Right",
+       "ALG-GP-WRITE-RASTERM"
+      ],
+      [
+       "Wrong: 5 × 1/5 = 1, so the GP is 5, 1, 1/5, ...",
+       null
+      ],
+      [
+       "Wrong: it is 5, 5 1/5, 5 2/5, ...",
+       "ALG-GP-WRITE-ADDR"
+      ],
+      [
+       "Wrong: it is 5, 25, 125, ...",
+       "ALG-GP-WRITE-DIV"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A GP with all terms positive has first term 4 and third term 36. Find r and the second term.",
+     "hint": "The 3rd term is ar², so 4r² = 36.",
+     "check": "4*3**2 == 36 and 4*3 == 12 and 4 + 2*16 == 36 and 36/4 == 9 and isclose(4*(1/3), 4/3)",
+     "opts": [
+      [
+       "r = 16; second term 20",
+       "ALG-GP-WRITE-APGP"
+      ],
+      [
+       "r = 9; second term 36",
+       "ALG-GP-WRITE-SKIPA"
+      ],
+      [
+       "r = 3; second term 12",
+       null
+      ],
+      [
+       "r = 1/3; second term 4/3",
+       "ALG-GP-WRITE-DIV"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
