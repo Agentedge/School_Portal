@@ -20,7 +20,7 @@ so the run does both checks on it; on every other block it does the tag check on
 | Mathematics | 2 Sets | B | `class10_mathematics_ch02_blockB.json` | 60 | 180 | tags | checked (tags 165 of 180 agree; 13 fixed) |
 | Mathematics | 2 Sets | C | `class10_mathematics_ch02_blockC.json` | 60 | 180 | tags | checked (tags 170 of 180 agree; 5 fixed) |
 | Mathematics | 2 Sets | D | `class10_mathematics_ch02_blockD.json` | 60 | 180 | tags | checked (tags 173 of 180 agree; 5 fixed) |
-| Mathematics | 3 Polynomials | A | `class10_mathematics_ch03_blockA.json` | 60 | 180 | tags | to do |
+| Mathematics | 3 Polynomials | A | `class10_mathematics_ch03_blockA.json` | 60 | 180 | tags | checked (tags 165 of 180 agree; 11 fixed) |
 | Mathematics | 3 Polynomials | B | `class10_mathematics_ch03_blockB.json` | 72 | 216 | tags | to do |
 | Mathematics | 3 Polynomials | C | `class10_mathematics_ch03_blockC.json` | 60 | 180 | tags | to do |
 | Mathematics | 3 Polynomials | D | `class10_mathematics_ch03_blockD.json` | 60 | 180 | tags | to do |
@@ -75,6 +75,7 @@ so the run does both checks on it; on every other block it does the tag check on
 
 ## Run log (newest first; one line per block: date, block, results, what was fixed, anything a person must look at)
 
+- 2026-12-10: Maths Ch 3 Block A. Tag check 165 of 180; 11 options or tags changed: 4 tags corrected, 7 options replaced or given reasons (five of them needed two mistakes at once); 1 description widened; 3 tags kept with reasons. More than 10 changes: a teacher should look at 3.2a q7, 3.2a q11 and 3.2.2a q12 first.
 - 2026-12-10: Maths Ch 2 Block D. Tag check 173 of 180; 5 options or tags changed: 3 tags corrected, 2 options replaced; 1 description widened; 1 tag kept with a reason. Nothing for a person beyond the usual teacher review.
 - 2026-12-10: Maths Ch 2 Block C. Tag check 170 of 180; 5 options or tags changed: 4 tags corrected, 1 option replaced; 5 tags kept with reasons. Nothing for a person beyond the usual teacher review.
 - 2026-12-10: Maths Ch 2 Block B. Tag check 165 of 180; 13 options or tags changed: 8 tags corrected, 4 options replaced (2.4.1b q5 B and C reworked), 1 new named mistake (LIST-PATTERN); 3 descriptions widened or sharpened; 1 tag kept with a reason. More than 10 changes: a teacher should look at 2.4.1b q5 and 2.4a q11 first.

@@ -418,3 +418,19 @@ For a teacher to confirm from the printed book:
 - Medium tests: Exercise 3.4 item 4, the dividend of Example 9, the dividend of item 1(ii), the remainder of p(x) - 3.
 - Hard tests: the remainder on dividing by x - 1 after building p(x), judging a divisor found without taking the remainder away, finding k and a from a remainder (the kind of Optional Exercise item 5).
 - Named mistakes: NOREM, REMSIGN, EXPAND, ROLE.
+
+## Back-check
+
+### Block A (10 Dec 2026): tag check 165 of 180, 11 options or tags changed (the blind solve was done when the block was written)
+- 3.2a q7: options C (4) and D (5) were unclear: 4 could come from either NEGPOW or ROOTVAR, and 5 needed both. They now carry reasons: C "4, because 1/x is also a polynomial" (NEGPOW), D "4, because √x + 1 is also a polynomial" (ROOTVAR); A and the key also carry their reasons. The answer is unchanged.
+- 3.2a q10 D: option "All four values" (needed NEGPOW and ROOTVAR at once) replaced by "n = 0, 1/2 and 4" (ROOTVAR).
+- 3.2a q11 C: option "Both claims are right" (needed COEFF and NEGPOW at once) replaced by "Claim (1) is right, but for another reason: the term 1/2 has no x. Claim (2) is wrong" (SINGLE).
+- 3.2.1a q12 A: option "a ≠ 0" (no named mistake leads to it) replaced by "Exactly one of a, b, c and d is not zero" (TERMS: one term for degree 1).
+- 3.2.2a: SLIP description widened to "or takes a difference the wrong way round", so q8 D (p(3) greater by 30) stays SLIP, though the agent said MINUS; A carries MINUS.
+- 3.2.2a q5 C: option -3 (needed NEGSQ and MINUS at once) replaced by 2 (DOUBLE: m² taken as 2m). Check line updated.
+- 3.2.2a q12 B: option "The working is right" (needed NEGSQ and MINUS at once) replaced by "The working is wrong from the start: p(-1) means p(x) multiplied by -1" (NOTATION).
+- 3.2.3a q3 C and q6 C ("Only -3" and "Only -2"): tag SIGN to HALF. The student checks one number, finds a zero and stops.
+- 3.2.3a q10 A (k = -6): tag SIGN to CALC. It is a sign slip in solving -6 + k = 0; SIGN is about the zeroes themselves.
+- 3.2.3a q12 A: option "2 and 6" (the zeroes multiplied by 2; no named mistake) replaced by "1 only" (HALF).
+- Kept: 3.2.1a q8 A (x² + 3x + 1 as cubic) stays TERMS and C (3x² - 5 as cubic) stays COEFF, though the agent said NAME for both: A has three terms and C has the coefficient 3; D carries NAME.
+- Kept: 3.2.1b q8 A (constant term a₀, aₙ not zero) stays POSITION, though the agent said LEAD: it swaps the first and last places; D carries LEAD.
