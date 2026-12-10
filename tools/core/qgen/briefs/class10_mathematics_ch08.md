@@ -52,16 +52,16 @@ Do This and Try This items or the Optional Exercise; only the worked examples ha
 | E | 18 | 8.5a | Theorem 8.6: the ratio of areas is the square of the ratio of sides; areas from sides and sides from areas (Example 9; Exercise 8.3 item 4) | 12 questions drafted |
 | E | 19 | 8.5b | Areas and other lengths: altitudes and medians, the triangle of mid-points, equal areas mean congruent (Example 8; Exercise 8.3 items 1, 3 and 6) | 12 questions drafted |
 | E | 20 | 8.5c | Areas with parallel lines and trapeziums: AB = 2CD gives 4 : 1; the cut-off triangle; the line that halves the area (Example 10; Exercise 8.3 items 2 and 5) | 12 questions drafted |
-| F | 21 | 8.6a | Theorem 8.7: the perpendicular from the right angle to the hypotenuse makes triangles similar to the whole and to each other; AB² = AD·AC, PM² = QM·MR (Exercise 8.4 items 4 and 5) | to do |
-| F | 22 | 8.6b | Pythagoras theorem (Theorem 8.8, Baudhayana): finding a side; the ladder, the street, the wire, two poles, two aeroplanes (Example 11, Do This item 2, Exercise 8.4 items 8 and 9, Optional Exercise item 5) | to do |
-| F | 23 | 8.6c | The converse (Theorem 8.9): is the triangle right-angled, and where is the right angle; Pythagorean triples; Think and Discuss on an even side | to do |
-| F | 24 | 8.6d | Pythagoras in shapes: rhombus and its diagonals, altitude of an equilateral triangle (3a² = 4h²), isosceles right triangle (AB² = 2AC²), a point inside a rectangle (Example 13; Exercise 8.4 items 1, 3 and 6) | to do |
+| F | 21 | 8.6a | Theorem 8.7: the perpendicular from the right angle to the hypotenuse makes triangles similar to the whole and to each other; AB² = AD·AC, PM² = QM·MR (Exercise 8.4 items 4 and 5) | 12 questions drafted |
+| F | 22 | 8.6b | Pythagoras theorem (Theorem 8.8, Baudhayana): finding a side; the ladder, the street, the wire, two poles, two aeroplanes (Example 11, Do This item 2, Exercise 8.4 items 8 and 9, Optional Exercise item 5) | 12 questions drafted |
+| F | 23 | 8.6c | The converse (Theorem 8.9): is the triangle right-angled, and where is the right angle; Pythagorean triples; Think and Discuss on an even side | 12 questions drafted |
+| F | 24 | 8.6d | Pythagoras in shapes: rhombus and its diagonals, altitude of an equilateral triangle (3a² = 4h²), isosceles right triangle (AB² = 2AC²), a point inside a rectangle (Example 13; Exercise 8.4 items 1, 3 and 6) | 12 questions drafted |
 | G | 25 | 8.6e | Pythagoras with algebra: sides in x (Example 14), cp = ab and 1/p² = 1/a² + 1/b² (Example 15), points dividing sides (Example 12; Exercise 8.4 items 10 and 11; Optional Exercise item 6) | to do |
 | G | 26 | 8.6f | Areas of similar figures on the sides of a right triangle: equilateral triangles on the sides; on the side and the diagonal of a square (Exercise 8.4 items 12 to 14) | to do |
 | G | 27 | 8.7a | Statements: negation, converse, proof by contradiction (section 8.7) | to do |
 
 At 5 Easy + 4 Medium + 3 Hard, 27 topics are 324 questions: A 48, B 60, C 60, D 36, E 36, F 48, G 36.
-Drafted so far: A (48), B (60), C (60), D (36) and E (36), 240 questions. None is loaded and none has been read by a teacher.
+Drafted so far: A (48), B (60), C (60), D (36), E (36) and F (48), 288 questions. None is loaded and none has been read by a teacher.
 No topic is blocked for pictures so far: every topic can be asked in words. If a later block finds that its items need
 the picture to make sense, that topic is marked blocked then. Not used at all: the stretched car pictures (p. 196), Try
 This 1 and 2 of section 8.4 (eight and six figure pairs whose numbers are only in the pictures, p. 211), the Try This
@@ -459,3 +459,76 @@ For a teacher to confirm from the printed book:
 - Medium tests: Exercise 8.3 item 2, AD/AB from 4 and 5, AD : DB from 1 : 3, AB = 10 and CD = 6.
 - Hard tests: AD for half the area, judging Lalitha, the strip next to BC.
 - Named mistakes: NOSQ, NOROOT, PIECE, REST, HALF, INVERT.
+
+## Block F briefs
+
+Textbook facts used (pp. 218-225, 227): Theorem 8.7 (in ΔABC right-angled at B with BD ⊥ AC, ΔADB ~ ΔABC by ∠A common
+and a right angle, ΔBDC ~ ΔABC, so ΔADB ~ ΔBDC); Think and Discuss (a right triangle with whole-number sides has at
+least one even side); Theorem 8.8 (Baudhayana; AD/AB = AB/AC gives AD·AC = AB², CD·AC = BC², and adding gives
+AC² = AB² + BC²; Baudhayana's statement is about the diagonal of a rectangle); Theorem 8.9 (the converse, proved with a
+right triangle PQR and SSS); Example 11 (ladder 25 m, window 20 m: 15 m); Example 13 (O inside rectangle ABCD:
+OB² + OD² = OA² + OC²); Example 14 (hypotenuse 2x + 6, third side 2x + 4: x = 10, sides 10, 24, 26 m); Do This item 2
+(ladder 15 m, windows 9 m and 12 m on the two sides of a street); Exercise 8.4 items 1 (rhombus: sum of the squares of
+the sides equals the sum of the squares of the diagonals), 3 (3 x side² = 4 x altitude²), 4 (PM² = QM·MR), 5
+(AB² = BC·BD, AC² = BC·DC, AD² = BD·CD), 6 (AB² = 2AC²), 8 (wire 24 m, pole 18 m) and 9 (poles 6 m and 11 m, 12 m
+apart); Optional Exercise item 5 (1000 km/h north and 1200 km/h west, 1½ hours).
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 8.4, the Do This items or the Optional Exercise. The answers used here
+   are worked out and recomputed by the checker: Do This item 2: 21 m; item 8: 6√7 m (about 15.87 m); item 9: 13 m;
+   Optional item 5: 300√61 km (about 2343 km). The printed answers of Examples 11 and 14 (15 m; 10, 24, 26 m) are used
+   as printed.
+2. The book's Think and Discuss on p. 219 only asks the class to discuss why one side must be even; 8.6c question 5 takes
+   "at least one side is even" as the answer.
+3. Not used here: Example 12 and Example 15 and Exercise 8.4 items 10 and 11 and Optional item 6 (these are Block G,
+   8.6e); items 12 to 14 (Block G, 8.6f); item 2 and item 7 (item 7 loses its minus signs online); Do This items 1 and 3
+   (item 1 is garbled online, item 3 needs its figure).
+4. Exercise 8.4 item 5 names the triangle ABD with the right angle at A and C on BD; 8.6a questions 5 and 12 keep these
+   letters. 8.6a uses the result BD² = AD·DC (from ΔADB ~ ΔBDC), which the book proves in item 4 for ΔPQR.
+5. Our own numbers, all recomputed: 4 and 9; 2 and 8; 10 and 3.6; 3 and 12; 6 and 10; 6 and 3; 4 and 5; Kiran's 2 and
+   8; 15 and 20; 9 and 12; the rectangle 8 by 15; the ladder 25 m from 24 m sliding 9 m; Ravi's 5 and 12; the poles
+   10 m and 3 m with tops 25 m apart; 7, 24, 25; 6, 8, 10; 8, 15, 17 and 4, 5, 6 and 5, 12, 14 and 3, 5, 8; 2.5, 6,
+   6.5; 5, 12, x; 3, 4, 5 and 6, 8, 10 and 9, 16, 25 and 3, 4, 6; 3x, 4x, 15; Meena's 13, 12, 5; 8, 15, 17 with the
+   area; the rhombus 16 and 12, 13 and 24, side 5, perimeter 40 with 12; the equilateral triangle 6 cm, altitude 6 cm,
+   side 4√3 cm; AC = BC = 5 cm; O with 3, 4 and 5; Sunita's AB = 2 AC. The names Kiran, Ravi, Meena and Sunita are ours.
+6. The blind solver (a separate agent, without the key) agreed with the key on 48 of 48 and found no question with no
+   correct option or two defensible ones. Its points were taken: 8.6b question 10 used the same ladder as question 2
+   (it now slides 9 m, not 4 m) and question 12 used the same poles as question 5 (it now has poles 10 m and 3 m);
+   8.6a question 1 option D was made easier to read. The changed questions were solved again here, not by the agent.
+7. Questions that give away one another (the quiz picker must not serve them in one sitting): 8.6a question 4 and
+   question 11 (they print PM² = QM·MR and BD = √(AD·DC)) with questions 2, 6 and 9; 8.6a question 7 with question 1;
+   8.6a question 8 with question 5 (3.6 cm); 8.6b question 11 with 8.6c questions 7 and 11 (5, 12, 13); 8.6c question 8
+   with question 3 (6, 8, 10); 8.6d question 3 with questions 2 and 9 (3a² = 4h²); 8.6d question 11 with question 4 and
+   with 8.6c question 9 (AB² = 2AC²).
+
+### 8.6a The perpendicular to the hypotenuse
+- Core idea: the perpendicular from the right angle to the hypotenuse makes two triangles similar to the whole and to each other, so each side is the mean proportional of the whole hypotenuse and its own piece, and the perpendicular is the mean proportional of the two pieces.
+- Must know: AB² = AD·AC (the piece next to AB), BC² = CD·AC, BD² = AD·DC; take the square root at the end; the perpendicular is not the average of the pieces; D is not the mid-point; match the vertices by the equal angles.
+- Easy tests: Theorem 8.7, PM from 4 and 9, AB from 2 and 8, the statement of item 4, AD from item 5's letters.
+- Medium tests: BD from 3 and 12, why ΔADB ~ ΔABC, AD from AB and AC, MR from PM and QM.
+- Hard tests: AB and BC from AD and DC, judging Kiran's average, AC from AB and AD.
+- Named mistakes: WRONGSEG, NOSQ, WHOLE, MATCH, MEAN, MID.
+
+### 8.6b Pythagoras theorem
+- Core idea: in a right-angled triangle the square of the hypotenuse equals the sum of the squares of the other two sides; a leg is the square root of the difference.
+- Must know: the hypotenuse is opposite the right angle; add squares for the hypotenuse, subtract for a leg; take the square root; for two poles use the difference of heights; distance = speed x time first; in word problems find x, then the side asked.
+- Easy tests: the statement, Example 11, 9 and 12, Exercise 8.4 items 8 and 9.
+- Medium tests: the street (Do This item 2), the aeroplanes, Example 14, a rectangle's diagonal.
+- Hard tests: the sliding ladder, judging Ravi's 5 + 12, the feet of two poles from the distance between the tops.
+- Named mistakes: ADDLEG, NOROOT, SUMSIDES, HYP, PART.
+
+### 8.6c The converse and Pythagorean triples
+- Core idea: if the square of the longest side equals the sum of the squares of the other two, the triangle is right-angled, and the right angle is opposite the longest side.
+- Must know: test the longest side; check the squares exactly, not the sides; multiples of a triple are triples, adding a number is not; decimals work too; at least one side of a whole-number right triangle is even.
+- Easy tests: Theorem 8.9, 7, 24, 25, which angle in 6, 8, 10, which set is a triple, the even side.
+- Medium tests: 2.5, 6, 6.5; x from 5 and 12; which triangle is like 3, 4, 5; AC = BC with AB² = 2AC².
+- Hard tests: x from 3x, 4x, 15; judging Meena; the right angle and the area of 8, 15, 17.
+- Named mistakes: NOTLONG, WHICHANG, SUMSIDES, CLOSE, ADDK, ODD, SQUARE.
+
+### 8.6d Pythagoras in shapes
+- Core idea: Pythagoras theorem applied inside shapes: the diagonals of a rhombus bisect each other at right angles; the altitude of an equilateral triangle meets the base at its mid-point (3a² = 4h²); an isosceles right triangle has AB² = 2AC²; for a point O inside a rectangle OA² + OC² = OB² + OD².
+- Must know: halve the diagonals of a rhombus and the base under the altitude; square before adding; take the root at the end; pair opposite corners of the rectangle; AB = √2 AC, not 2 AC.
+- Easy tests: the side from diagonals 16 and 12, the altitude of side 6, 3a² = 4h², AC = BC = 5, Example 13.
+- Medium tests: the other diagonal from 13 and 24, item 1 with side 5, OD from 3, 4, 5, the side from altitude 6.
+- Hard tests: the other diagonal from perimeter 40, judging Sunita, the area of side 4√3.
+- Named mistakes: HALF, SUMSIDES, NOROOT, FACTOR, PAIR.
