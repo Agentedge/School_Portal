@@ -1,0 +1,1346 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 7,
+ "chapter_name": "Coordinate Geometry",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), sections 7.2 to 7.4 (pp. 163-168): distance between two points on an axis, on a line parallel to an axis, from the origin, and the distance formula; Examples 1 to 3, the Do This, Try This and Think and Discuss items of those pages, and Exercise 7.1 item 2. The online copy loses many minus signs in this chapter: Example 2 is read from its working as A(8, 3) and B(-4, 3); items whose signs cannot be made certain are used only as our own numbers, not named as the book's. The online copy prints no answers for these items; the answers used are worked out and recomputed. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "A - distance on an axis, on a line parallel to an axis, from the origin, and the distance formula",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "7.2a",
+   "name": "Distance between two points on the same axis: |x₂ - x₁| on the X-axis, |y₂ - y₁| on the Y-axis (section 7.2, Do This and Try This)",
+   "seq": 1,
+   "mistakes": [
+    {
+     "code": "GEO-COORD-AXIS-NOABS",
+     "short": "CON",
+     "text": "Takes the difference one way only, without the absolute value: gives a negative distance, or misses the point on the other side"
+    },
+    {
+     "code": "GEO-COORD-AXIS-ADD",
+     "short": "CE",
+     "text": "Adds the two coordinates instead of subtracting them (2 + 6 = 8)"
+    },
+    {
+     "code": "GEO-COORD-AXIS-NEGSUB",
+     "short": "SE",
+     "text": "Slips with a minus sign when subtracting a negative number: -8 - (-4) worked out as -12"
+    },
+    {
+     "code": "GEO-COORD-AXIS-WRONGCOORD",
+     "short": "CON",
+     "text": "Subtracts the coordinates that are both 0 (the x-coordinates of points on the Y-axis, or the y-coordinates of points on the X-axis) and gets 0"
+    },
+    {
+     "code": "GEO-COORD-AXIS-WHERE",
+     "short": "CON",
+     "text": "Mixes up the axes: says a point like (4, 0) lies on the Y-axis, or moves along the wrong axis"
+    },
+    {
+     "code": "GEO-COORD-AXIS-FROMORIGIN",
+     "short": "CON",
+     "text": "Measures the distance from the origin instead of from the other point"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Section 7.2, Do This: where do the points (4, 0), (2, 0), (6, 0) and (8, 0) lie?",
+     "hint": "Look at the y-coordinate of each point.",
+     "opts": [
+      [
+       "On the Y-axis",
+       "GEO-COORD-AXIS-WHERE"
+      ],
+      [
+       "On the X-axis",
+       null
+      ],
+      [
+       "Two on the X-axis and two on the Y-axis",
+       "GEO-COORD-AXIS-WHERE"
+      ],
+      [
+       "One in each of the four quadrants",
+       "GEO-COORD-AXIS-WHERE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Section 7.2: A(2, 0) and B(6, 0) lie on the X-axis. What is the distance AB?",
+     "hint": "Both points are on the X-axis, so AB = |6 - 2|.",
+     "check": "abs(6-2) == 4 and 2-6 == -4 and 2+6 == 8 and 0-0 == 0",
+     "opts": [
+      [
+       "-4 units",
+       "GEO-COORD-AXIS-NOABS"
+      ],
+      [
+       "8 units",
+       "GEO-COORD-AXIS-ADD"
+      ],
+      [
+       "0 units",
+       "GEO-COORD-AXIS-WRONGCOORD"
+      ],
+      [
+       "4 units",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Section 7.2, Try This: find the distance between (0, 3) and (0, 6).",
+     "hint": "Both points are on the Y-axis, so subtract the y-coordinates.",
+     "check": "abs(6-3) == 3 and 3+6 == 9 and 3-6 == -3",
+     "opts": [
+      [
+       "3 units",
+       null
+      ],
+      [
+       "9 units",
+       "GEO-COORD-AXIS-ADD"
+      ],
+      [
+       "-3 units",
+       "GEO-COORD-AXIS-NOABS"
+      ],
+      [
+       "0 units",
+       "GEO-COORD-AXIS-WRONGCOORD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Section 7.2, Do This: find the distance between (-4, 0) and (-8, 0).",
+     "hint": "|-8 - (-4)| = |-8 + 4|.",
+     "check": "abs(-8-(-4)) == 4 and abs(-8-4) == 12 and -8-(-4) == -4",
+     "opts": [
+      [
+       "12 units",
+       "GEO-COORD-AXIS-NEGSUB"
+      ],
+      [
+       "-4 units",
+       "GEO-COORD-AXIS-NOABS"
+      ],
+      [
+       "4 units",
+       null
+      ],
+      [
+       "0 units",
+       "GEO-COORD-AXIS-WRONGCOORD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A(x₁, 0) and B(x₂, 0) lie on the X-axis. Which expression gives the distance AB for every pair of values of x₁ and x₂?",
+     "hint": "A distance can never be negative.",
+     "opts": [
+      [
+       "x₁ + x₂",
+       "GEO-COORD-AXIS-ADD"
+      ],
+      [
+       "x₁ - x₂",
+       "GEO-COORD-AXIS-NOABS"
+      ],
+      [
+       "|x₂ - x₁|",
+       null
+      ],
+      [
+       "|0 - 0| = 0",
+       "GEO-COORD-AXIS-WRONGCOORD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Section 7.2, Try This: find the distance between (0, -3) and (0, -8).",
+     "hint": "|-8 - (-3)| = |-8 + 3|.",
+     "check": "abs(-8-(-3)) == 5 and abs(-8-3) == 11 and -8-(-3) == -5",
+     "opts": [
+      [
+       "5 units",
+       null
+      ],
+      [
+       "11 units",
+       "GEO-COORD-AXIS-NEGSUB"
+      ],
+      [
+       "-5 units",
+       "GEO-COORD-AXIS-NOABS"
+      ],
+      [
+       "0 units",
+       "GEO-COORD-AXIS-WRONGCOORD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the distance between (-3, 0) and (5, 0).",
+     "hint": "5 - (-3) = 5 + 3.",
+     "check": "abs(5-(-3)) == 8 and 5-3 == 2 and -3-5 == -8",
+     "opts": [
+      [
+       "2 units",
+       "GEO-COORD-AXIS-NEGSUB"
+      ],
+      [
+       "-8 units",
+       "GEO-COORD-AXIS-NOABS"
+      ],
+      [
+       "0 units",
+       "GEO-COORD-AXIS-WRONGCOORD"
+      ],
+      [
+       "8 units",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A point P lies on the Y-axis, 5 units from (0, 2). Which list gives every possible P?",
+     "hint": "P can be 5 units above (0, 2) or 5 units below it.",
+     "check": "abs(7-2) == 5 and abs(-3-2) == 5 and abs(3-2) != 5 and 2-5 == -3",
+     "opts": [
+      [
+       "(0, 7) only",
+       "GEO-COORD-AXIS-NOABS"
+      ],
+      [
+       "(0, 7) and (0, -3)",
+       null
+      ],
+      [
+       "(5, 2) and (-5, 2)",
+       "GEO-COORD-AXIS-WHERE"
+      ],
+      [
+       "(0, 7) and (0, 3)",
+       "GEO-COORD-AXIS-NEGSUB"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Section 7.2: for A(0, 2) and B(0, 7), Rani writes 2 - 7 = -5 and says AB = -5 units. What is wrong?",
+     "hint": "Can a length be negative?",
+     "check": "abs(2-7) == 5 and 2-7 == -5 and 2+7 == 9",
+     "opts": [
+      [
+       "A distance is never negative: AB = |7 - 2| = 5 units",
+       null
+      ],
+      [
+       "Nothing; distances on the Y-axis can be negative",
+       "GEO-COORD-AXIS-NOABS"
+      ],
+      [
+       "She should add: AB = 2 + 7 = 9 units",
+       "GEO-COORD-AXIS-ADD"
+      ],
+      [
+       "She should subtract the x-coordinates: AB = 0 - 0 = 0",
+       "GEO-COORD-AXIS-WRONGCOORD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A(-6, 0) and B lie on the X-axis, AB = 10 units, and B is to the right of the origin. What is B?",
+     "hint": "Start at -6 and move 10 units to the right.",
+     "check": "-6+10 == 4 and abs(4-(-6)) == 10 and abs(-16-(-6)) == 10 and -16 < 0 and 6+10 == 16 and abs(16-(-6)) != 10 and abs(10-(-6)) != 10",
+     "opts": [
+      [
+       "(-16, 0)",
+       "GEO-COORD-AXIS-NOABS"
+      ],
+      [
+       "(4, 0)",
+       null
+      ],
+      [
+       "(16, 0)",
+       "GEO-COORD-AXIS-NEGSUB"
+      ],
+      [
+       "(10, 0)",
+       "GEO-COORD-AXIS-FROMORIGIN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi says the distance between (-5, 0) and (-9, 0) is 14 units, because 5 + 9 = 14. Judge this.",
+     "hint": "Both points are on the same side of the origin.",
+     "check": "abs(-9-(-5)) == 4 and 5+9 == 14 and -9-(-5) == -4",
+     "opts": [
+      [
+       "Right",
+       "GEO-COORD-AXIS-NEGSUB"
+      ],
+      [
+       "Wrong: it is -4 units",
+       "GEO-COORD-AXIS-NOABS"
+      ],
+      [
+       "Wrong: it is 0, because both y-coordinates are 0",
+       "GEO-COORD-AXIS-WRONGCOORD"
+      ],
+      [
+       "Wrong: the distance is |-9 - (-5)| = 4 units",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "P(-2, 0), Q(3, 0) and R(9, 0) lie on the X-axis. Which is true?",
+     "hint": "Find each distance with |x₂ - x₁|; Q lies between P and R.",
+     "check": "abs(3-(-2)) == 5 and abs(9-3) == 6 and abs(9-(-2)) == 11 and 5+6 == 11 and 3-2 == 1 and 9-2 == 7 and 9+3 == 12",
+     "opts": [
+      [
+       "PQ = 1, QR = 6 and PR = 7",
+       "GEO-COORD-AXIS-NEGSUB"
+      ],
+      [
+       "PQ = -5, QR = -6 and PR = -11",
+       "GEO-COORD-AXIS-NOABS"
+      ],
+      [
+       "PQ = 5, QR = 6 and PR = 11, so PQ + QR = PR",
+       null
+      ],
+      [
+       "PQ = 1, QR = 12 and PR = 7",
+       "GEO-COORD-AXIS-ADD"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.3a",
+   "name": "Distance between two points on a line parallel to an axis (section 7.3, Examples 1 and 2, Do This)",
+   "seq": 2,
+   "mistakes": [
+    {
+     "code": "GEO-COORD-PAR-WRONGPAIR",
+     "short": "CON",
+     "text": "Subtracts the coordinates that are equal and gets 0, instead of the ones that change"
+    },
+    {
+     "code": "GEO-COORD-PAR-SIGN",
+     "short": "SE",
+     "text": "Drops a minus sign when subtracting: |-4 - 8| worked out as 4"
+    },
+    {
+     "code": "GEO-COORD-PAR-WHICHLINE",
+     "short": "CON",
+     "text": "Mixes up the lines: says points with the same y-coordinate lie on a line parallel to the Y-axis"
+    },
+    {
+     "code": "GEO-COORD-PAR-NOABS",
+     "short": "CON",
+     "text": "Gives a negative distance, or moves the wrong way along the line, because the absolute value is left out"
+    },
+    {
+     "code": "GEO-COORD-PAR-ADD",
+     "short": "CE",
+     "text": "Adds the coordinates instead of subtracting them"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Section 7.3: A(x₁, y₁) and B(x₂, y₁) have the same y-coordinate. The line AB is parallel to which line?",
+     "hint": "Every point on AB is at the same height y₁.",
+     "opts": [
+      [
+       "The Y-axis",
+       "GEO-COORD-PAR-WHICHLINE"
+      ],
+      [
+       "The line y = x",
+       "GEO-COORD-PAR-WHICHLINE"
+      ],
+      [
+       "The X-axis",
+       null
+      ],
+      [
+       "Neither axis: a line through two such points is never parallel to an axis",
+       "GEO-COORD-PAR-WHICHLINE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the distance between (3, 8) and (6, 8).",
+     "hint": "The y-coordinates are equal, so subtract the x-coordinates.",
+     "check": "abs(6-3) == 3 and 8-8 == 0 and 3+6 == 9 and 3-6 == -3",
+     "opts": [
+      [
+       "3 units",
+       null
+      ],
+      [
+       "0 units",
+       "GEO-COORD-PAR-WRONGPAIR"
+      ],
+      [
+       "9 units",
+       "GEO-COORD-PAR-ADD"
+      ],
+      [
+       "-3 units",
+       "GEO-COORD-PAR-NOABS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the distance between (3, 4) and (3, 8).",
+     "hint": "The x-coordinates are equal, so subtract the y-coordinates.",
+     "check": "abs(8-4) == 4 and 3-3 == 0 and 4+8 == 12 and 4-8 == -4",
+     "opts": [
+      [
+       "0 units",
+       "GEO-COORD-PAR-WRONGPAIR"
+      ],
+      [
+       "12 units",
+       "GEO-COORD-PAR-ADD"
+      ],
+      [
+       "-4 units",
+       "GEO-COORD-PAR-NOABS"
+      ],
+      [
+       "4 units",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Section 7.3: A(x₁, y₁) and B(x₁, y₂) lie on a line parallel to the Y-axis. Which gives AB?",
+     "hint": "Which coordinate changes from A to B?",
+     "opts": [
+      [
+       "|x₁ - x₁| = 0",
+       "GEO-COORD-PAR-WRONGPAIR"
+      ],
+      [
+       "|y₂ - y₁|",
+       null
+      ],
+      [
+       "y₁ + y₂",
+       "GEO-COORD-PAR-ADD"
+      ],
+      [
+       "y₁ - y₂",
+       "GEO-COORD-PAR-NOABS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the distance between (5, 8) and (5, 12).",
+     "hint": "The x-coordinates are equal.",
+     "check": "abs(12-8) == 4 and 8+12 == 20 and 5-5 == 0 and 8-12 == -4",
+     "opts": [
+      [
+       "20 units",
+       "GEO-COORD-PAR-ADD"
+      ],
+      [
+       "0 units",
+       "GEO-COORD-PAR-WRONGPAIR"
+      ],
+      [
+       "-4 units",
+       "GEO-COORD-PAR-NOABS"
+      ],
+      [
+       "4 units",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the distance between A(8, 3) and B(-4, 3).",
+     "hint": "AB = |-4 - 8|; the points are on opposite sides of the Y-axis.",
+     "check": "abs(-4-8) == 12 and 8-4 == 4 and -4-8 == -12",
+     "opts": [
+      [
+       "4 units",
+       "GEO-COORD-PAR-SIGN"
+      ],
+      [
+       "12 units",
+       null
+      ],
+      [
+       "-12 units",
+       "GEO-COORD-PAR-NOABS"
+      ],
+      [
+       "0 units",
+       "GEO-COORD-PAR-WRONGPAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the distance between (-2, -5) and (-2, 4).",
+     "hint": "|4 - (-5)| = |4 + 5|.",
+     "check": "abs(4-(-5)) == 9 and 5-4 == 1 and -5-4 == -9",
+     "opts": [
+      [
+       "9 units",
+       null
+      ],
+      [
+       "1 unit",
+       "GEO-COORD-PAR-SIGN"
+      ],
+      [
+       "0 units",
+       "GEO-COORD-PAR-WRONGPAIR"
+      ],
+      [
+       "-9 units",
+       "GEO-COORD-PAR-NOABS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which pair of points lies on a line parallel to the Y-axis?",
+     "hint": "On a line parallel to the Y-axis every point has the same x-coordinate.",
+     "check": "5 == 5 and -1 != 7 and 5 != 7 and 0 != 5",
+     "opts": [
+      [
+       "(-1, 5) and (7, 5)",
+       "GEO-COORD-PAR-WHICHLINE"
+      ],
+      [
+       "(5, 5) and (7, 7)",
+       "GEO-COORD-PAR-WHICHLINE"
+      ],
+      [
+       "(5, -1) and (5, 7)",
+       null
+      ],
+      [
+       "(0, 5) and (5, 0)",
+       "GEO-COORD-PAR-WHICHLINE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A(-3, 6) and B(4, 6). Which is true?",
+     "hint": "Which coordinate is the same for A and B?",
+     "check": "abs(4-(-3)) == 7 and 4-3 == 1 and 6-6 == 0",
+     "opts": [
+      [
+       "AB is parallel to the Y-axis and AB = 7 units",
+       "GEO-COORD-PAR-WHICHLINE"
+      ],
+      [
+       "AB is parallel to the X-axis and AB = 7 units",
+       null
+      ],
+      [
+       "AB is parallel to the X-axis and AB = 1 unit",
+       "GEO-COORD-PAR-SIGN"
+      ],
+      [
+       "AB is parallel to the X-axis and AB = 0 units",
+       "GEO-COORD-PAR-WRONGPAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "P is (2, -1). Q lies on the line through P parallel to the Y-axis, PQ = 6 units, and Q is above P. What is Q?",
+     "hint": "Keep x = 2; go 6 units up from y = -1.",
+     "check": "-1+6 == 5 and abs(5-(-1)) == 6 and -1-6 == -7 and 1+6 == 7 and abs(7-(-1)) != 6",
+     "opts": [
+      [
+       "(8, -1)",
+       "GEO-COORD-PAR-WHICHLINE"
+      ],
+      [
+       "(2, -7)",
+       "GEO-COORD-PAR-NOABS"
+      ],
+      [
+       "(2, 7)",
+       "GEO-COORD-PAR-SIGN"
+      ],
+      [
+       "(2, 5)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Shyam says the distance between (7, -2) and (7, 6) is |7 - 7| = 0, so the two points are the same point. Judge this.",
+     "hint": "The x-coordinates are equal; what about the y-coordinates?",
+     "check": "abs(6-(-2)) == 8 and 7-7 == 0 and 6-2 == 4 and 7+7 == 14",
+     "opts": [
+      [
+       "Right",
+       "GEO-COORD-PAR-WRONGPAIR"
+      ],
+      [
+       "Wrong: the distance is |6 - 2| = 4 units",
+       "GEO-COORD-PAR-SIGN"
+      ],
+      [
+       "Wrong: the line is parallel to the Y-axis, and the distance is |6 - (-2)| = 8 units",
+       null
+      ],
+      [
+       "Wrong: the distance is 7 + 7 = 14 units",
+       "GEO-COORD-PAR-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A(-3, 2), B(5, 2) and C(5, k). BC = AB and C is above B. Find k.",
+     "hint": "First find AB along the line parallel to the X-axis, then go up that far from B.",
+     "check": "abs(5-(-3)) == 8 and 2+8 == 10 and abs(10-2) == 8 and 5-3 == 2 and 2+2 == 4 and 2-8 == -6",
+     "opts": [
+      [
+       "k = 10",
+       null
+      ],
+      [
+       "k = 4",
+       "GEO-COORD-PAR-SIGN"
+      ],
+      [
+       "k = -6",
+       "GEO-COORD-PAR-NOABS"
+      ],
+      [
+       "k = 2",
+       "GEO-COORD-PAR-WRONGPAIR"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.3b",
+   "name": "A point on the X-axis and a point on the Y-axis; the distance of a point from the origin, √(x² + y²) (section 7.3 right-triangle example, Do This, Try This; Ramu's Think and Discuss in section 7.4)",
+   "seq": 3,
+   "mistakes": [
+    {
+     "code": "GEO-COORD-ORIG-NOSQRT",
+     "short": "STEP",
+     "text": "Stops at the sum of the squares and forgets the square root (25 instead of 5)"
+    },
+    {
+     "code": "GEO-COORD-ORIG-ADDLEGS",
+     "short": "CON",
+     "text": "Adds the two legs instead of using Pythagoras (4 + 3 = 7)"
+    },
+    {
+     "code": "GEO-COORD-ORIG-DIFFSQ",
+     "short": "CON",
+     "text": "Subtracts the squares instead of adding them: √(16 - 4)"
+    },
+    {
+     "code": "GEO-COORD-ORIG-NEGSQ",
+     "short": "SE",
+     "text": "Squares a negative number to a negative number: (-5)² = -25"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Section 7.3: A(4, 0) is on the X-axis and B(0, 3) is on the Y-axis. Using the right triangle AOB, find AB.",
+     "hint": "OA = 4, OB = 3 and AB² = OA² + OB².",
+     "check": "(4**2+3**2)**0.5 == 5 and 4+3 == 7 and 4**2+3**2 == 25 and 4**2-3**2 == 7",
+     "opts": [
+      [
+       "5 units",
+       null
+      ],
+      [
+       "7 units",
+       "GEO-COORD-ORIG-ADDLEGS"
+      ],
+      [
+       "25 units",
+       "GEO-COORD-ORIG-NOSQRT"
+      ],
+      [
+       "√7 units",
+       "GEO-COORD-ORIG-DIFFSQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Section 7.3, Do This: find the distance between P(0, 5) and Q(12, 0).",
+     "hint": "PQ² = 12² + 5².",
+     "check": "(12**2+5**2)**0.5 == 13 and 12+5 == 17 and 12**2+5**2 == 169 and 12**2-5**2 == 119",
+     "opts": [
+      [
+       "17 units",
+       "GEO-COORD-ORIG-ADDLEGS"
+      ],
+      [
+       "169 units",
+       "GEO-COORD-ORIG-NOSQRT"
+      ],
+      [
+       "13 units",
+       null
+      ],
+      [
+       "√119 units",
+       "GEO-COORD-ORIG-DIFFSQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the distance of the point (8, 15) from the origin.",
+     "hint": "OP² = 8² + 15² = 64 + 225.",
+     "check": "(8**2+15**2)**0.5 == 17 and 8+15 == 23 and 8**2+15**2 == 289 and 15**2-8**2 == 161",
+     "opts": [
+      [
+       "23 units",
+       "GEO-COORD-ORIG-ADDLEGS"
+      ],
+      [
+       "17 units",
+       null
+      ],
+      [
+       "289 units",
+       "GEO-COORD-ORIG-NOSQRT"
+      ],
+      [
+       "√161 units",
+       "GEO-COORD-ORIG-DIFFSQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Section 7.3, Try This: find the distance between the origin O and A(7, 4).",
+     "hint": "OA² = 7² + 4² = 49 + 16.",
+     "check": "7**2+4**2 == 65 and 7+4 == 11 and 7**2-4**2 == 33",
+     "opts": [
+      [
+       "11 units",
+       "GEO-COORD-ORIG-ADDLEGS"
+      ],
+      [
+       "65 units",
+       "GEO-COORD-ORIG-NOSQRT"
+      ],
+      [
+       "√33 units",
+       "GEO-COORD-ORIG-DIFFSQ"
+      ],
+      [
+       "√65 units",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A(6, 0) is on the X-axis and B(0, 8) is on the Y-axis. Find AB.",
+     "hint": "AB² = 6² + 8².",
+     "check": "(6**2+8**2)**0.5 == 10 and 6+8 == 14 and 8**2-6**2 == 28 and 28 == 4*7",
+     "opts": [
+      [
+       "14 units",
+       "GEO-COORD-ORIG-ADDLEGS"
+      ],
+      [
+       "10 units",
+       null
+      ],
+      [
+       "100 units",
+       "GEO-COORD-ORIG-NOSQRT"
+      ],
+      [
+       "2√7 units",
+       "GEO-COORD-ORIG-DIFFSQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Section 7.3, Do This: find the distance between A(2, 0) and B(0, 4).",
+     "hint": "AB² = 2² + 4² = 20; simplify the root.",
+     "check": "2**2+4**2 == 20 and 20 == 4*5 and 2+4 == 6 and 4**2-2**2 == 12 and 12 == 4*3",
+     "opts": [
+      [
+       "6 units",
+       "GEO-COORD-ORIG-ADDLEGS"
+      ],
+      [
+       "20 units",
+       "GEO-COORD-ORIG-NOSQRT"
+      ],
+      [
+       "2√3 units",
+       "GEO-COORD-ORIG-DIFFSQ"
+      ],
+      [
+       "2√5 units",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the distance of the point (-5, 12) from the origin.",
+     "hint": "(-5)² = 25, not -25.",
+     "check": "((-5)**2+12**2)**0.5 == 13 and -5+12 == 7 and -25+144 == 119 and (-5)**2+12**2 == 169",
+     "opts": [
+      [
+       "7 units",
+       "GEO-COORD-ORIG-ADDLEGS"
+      ],
+      [
+       "√119 units",
+       "GEO-COORD-ORIG-NEGSQ"
+      ],
+      [
+       "13 units",
+       null
+      ],
+      [
+       "169 units",
+       "GEO-COORD-ORIG-NOSQRT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the distance of the point (-6, -8) from the origin.",
+     "hint": "Squares of negative numbers are positive.",
+     "check": "((-6)**2+(-8)**2)**0.5 == 10 and -6+(-8) == -14 and (-6)**2+(-8)**2 == 100 and -36-64 < 0",
+     "opts": [
+      [
+       "10 units",
+       null
+      ],
+      [
+       "-14 units",
+       "GEO-COORD-ORIG-ADDLEGS"
+      ],
+      [
+       "100 units",
+       "GEO-COORD-ORIG-NOSQRT"
+      ],
+      [
+       "It cannot be found, because -36 - 64 is negative",
+       "GEO-COORD-ORIG-NEGSQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Section 7.4, Think and Discuss: Ramu says the distance of P(x₁, y₁) from the origin is √(x₁² + y₁²). Why is he right?",
+     "hint": "Drop a perpendicular from P to the X-axis.",
+     "check": "(3**2+4**2)**0.5 == 5 and 3+4 != 5 and 3**2+4**2 != 5",
+     "opts": [
+      [
+       "Because OP = x₁ + y₁, and squaring and then taking the root changes nothing",
+       "GEO-COORD-ORIG-ADDLEGS"
+      ],
+      [
+       "He is wrong: OP = x₁² + y₁²",
+       "GEO-COORD-ORIG-NOSQRT"
+      ],
+      [
+       "He is wrong: one leg must be taken away, so OP = √(x₁² - y₁²)",
+       "GEO-COORD-ORIG-DIFFSQ"
+      ],
+      [
+       "OP is the hypotenuse of a right triangle with legs |x₁| and |y₁|, so OP² = x₁² + y₁²",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A(a, 0) is on the X-axis and B(0, 6) is on the Y-axis. AB = 10 units. Find every possible value of a.",
+     "hint": "a² + 6² = 10², and a can be on either side of the origin.",
+     "check": "8**2+6**2 == 10**2 and (-8)**2+6**2 == 10**2 and 4+6 == 10 and 100-36 == 64 and 100+36 == 136 and 136 == 4*34",
+     "opts": [
+      [
+       "a = 8 or a = -8",
+       null
+      ],
+      [
+       "a = 4",
+       "GEO-COORD-ORIG-ADDLEGS"
+      ],
+      [
+       "a = 64 or a = -64",
+       "GEO-COORD-ORIG-NOSQRT"
+      ],
+      [
+       "a = 2√34 or a = -2√34",
+       "GEO-COORD-ORIG-DIFFSQ"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Kiran finds the distance of (-9, 12) from the origin like this: √(-81 + 144) = √63. Judge this.",
+     "hint": "Work out (-9)² carefully.",
+     "check": "(-9)**2 == 81 and ((-9)**2+12**2)**0.5 == 15 and -81+144 == 63 and -9+12 == 3 and 81+144 == 225",
+     "opts": [
+      [
+       "Right",
+       "GEO-COORD-ORIG-NEGSQ"
+      ],
+      [
+       "Wrong: (-9)² = 81, so the distance is √(81 + 144) = √225 = 15 units",
+       null
+      ],
+      [
+       "Wrong: it is -9 + 12 = 3 units",
+       "GEO-COORD-ORIG-ADDLEGS"
+      ],
+      [
+       "Wrong: it is 81 + 144 = 225 units",
+       "GEO-COORD-ORIG-NOSQRT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "O is the origin, A is (9, 0) and B is (0, 12). Find the perimeter of triangle OAB.",
+     "hint": "Find OA and OB first, then AB by Pythagoras, then add all three sides.",
+     "check": "(9**2+12**2)**0.5 == 15 and 9+12+15 == 36 and 9+12+21 == 42 and 9+12+225 == 246 and 12**2-9**2 == 63 and 63 == 9*7",
+     "opts": [
+      [
+       "42 units",
+       "GEO-COORD-ORIG-ADDLEGS"
+      ],
+      [
+       "246 units",
+       "GEO-COORD-ORIG-NOSQRT"
+      ],
+      [
+       "36 units",
+       null
+      ],
+      [
+       "21 + 3√7 units",
+       "GEO-COORD-ORIG-DIFFSQ"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.4a",
+   "name": "The distance formula for any two points, √((x₂ - x₁)² + (y₂ - y₁)²) (section 7.4, Example 3, Do This, Try This, Think and Discuss; Exercise 7.1 item 2)",
+   "seq": 4,
+   "mistakes": [
+    {
+     "code": "GEO-COORD-DIST-MIXPAIR",
+     "short": "CON",
+     "text": "Pairs the wrong coordinates: subtracts a y-coordinate from an x-coordinate"
+    },
+    {
+     "code": "GEO-COORD-DIST-NOSQRT",
+     "short": "STEP",
+     "text": "Stops at the sum of the squares and forgets the square root"
+    },
+    {
+     "code": "GEO-COORD-DIST-ADDDIFF",
+     "short": "CON",
+     "text": "Adds the two differences instead of squaring them: |x₂ - x₁| + |y₂ - y₁|"
+    },
+    {
+     "code": "GEO-COORD-DIST-SIGN",
+     "short": "SE",
+     "text": "Slips with a minus sign: works out 5 - (-3) as 2, or thinks the order of subtraction changes the answer"
+    },
+    {
+     "code": "GEO-COORD-DIST-SUBSQ",
+     "short": "CON",
+     "text": "Subtracts the squares instead of adding them"
+    },
+    {
+     "code": "GEO-COORD-DIST-SURD",
+     "short": "CE",
+     "text": "Simplifies a square root wrongly: √50 as 25√2, √72 as 36√2"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Section 7.4: which is the distance between A(x₁, y₁) and B(x₂, y₂)?",
+     "hint": "It comes from Pythagoras in the right triangle with horizontal and vertical sides.",
+     "opts": [
+      [
+       "(x₂ - x₁)² + (y₂ - y₁)²",
+       "GEO-COORD-DIST-NOSQRT"
+      ],
+      [
+       "(x₂ - x₁) + (y₂ - y₁)",
+       "GEO-COORD-DIST-ADDDIFF"
+      ],
+      [
+       "√((x₂ - y₁)² + (y₂ - x₁)²)",
+       "GEO-COORD-DIST-MIXPAIR"
+      ],
+      [
+       "√((x₂ - x₁)² + (y₂ - y₁)²)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Section 7.4, Example 3: find the distance between A(4, 3) and B(8, 6).",
+     "hint": "x₂ - x₁ = 4 and y₂ - y₁ = 3.",
+     "check": "((8-4)**2+(6-3)**2)**0.5 == 5 and 4+3 == 7 and (8-3)**2+(6-4)**2 == 29",
+     "opts": [
+      [
+       "7 units",
+       "GEO-COORD-DIST-ADDDIFF"
+      ],
+      [
+       "5 units",
+       null
+      ],
+      [
+       "25 units",
+       "GEO-COORD-DIST-NOSQRT"
+      ],
+      [
+       "√29 units",
+       "GEO-COORD-DIST-MIXPAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 7.1 item 2: find the distance between (0, 0) and (36, 15).",
+     "hint": "36² + 15² = 1296 + 225.",
+     "check": "(36**2+15**2)**0.5 == 39 and 36+15 == 51 and 36**2+15**2 == 1521 and 36**2-15**2 == 1071",
+     "opts": [
+      [
+       "51 units",
+       "GEO-COORD-DIST-ADDDIFF"
+      ],
+      [
+       "1521 units",
+       "GEO-COORD-DIST-NOSQRT"
+      ],
+      [
+       "39 units",
+       null
+      ],
+      [
+       "√1071 units",
+       "GEO-COORD-DIST-SUBSQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Section 7.4, Try This: find the distance between A(1, 3) and B(4, 4), correct to two decimal places.",
+     "hint": "AB = √(3² + 1²) = √10.",
+     "check": "round(((4-1)**2+(4-3)**2)**0.5, 2) == 3.16 and 3+1 == 4 and round((9-1)**0.5, 2) == 2.83",
+     "opts": [
+      [
+       "3.16 units",
+       null
+      ],
+      [
+       "4.00 units",
+       "GEO-COORD-DIST-ADDDIFF"
+      ],
+      [
+       "10.00 units",
+       "GEO-COORD-DIST-NOSQRT"
+      ],
+      [
+       "2.83 units",
+       "GEO-COORD-DIST-SUBSQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Section 7.4, Think and Discuss: Ramu writes AB = √((x₁ - x₂)² + (y₁ - y₂)²) instead of √((x₂ - x₁)² + (y₂ - y₁)²). Why does his formula give the same answer?",
+     "hint": "Compare (-3)² with 3².",
+     "opts": [
+      [
+       "Because (x₁ - x₂)² = (x₂ - x₁)²: a number and its negative have the same square",
+       null
+      ],
+      [
+       "It does not; the order must always be x₂ - x₁",
+       "GEO-COORD-DIST-SIGN"
+      ],
+      [
+       "Because x₁ - x₂ = x₂ - x₁ for every x₁ and x₂",
+       "GEO-COORD-DIST-SIGN"
+      ],
+      [
+       "Because the square root removes every minus sign, so any coordinates can be paired with any others",
+       "GEO-COORD-DIST-MIXPAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the distance between (7, 8) and (2, 3).",
+     "hint": "√(5² + 5²) = √50; 50 = 25 × 2.",
+     "check": "(7-2)**2+(8-3)**2 == 50 and 50 == 5**2*2 and 5+5 == 10",
+     "opts": [
+      [
+       "10 units",
+       "GEO-COORD-DIST-ADDDIFF"
+      ],
+      [
+       "50 units",
+       "GEO-COORD-DIST-NOSQRT"
+      ],
+      [
+       "5√2 units",
+       null
+      ],
+      [
+       "25√2 units",
+       "GEO-COORD-DIST-SURD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Section 7.4, Think and Discuss: find the distance between P(4, 1) and Q(-5, -2).",
+     "hint": "x₂ - x₁ = -5 - 4 = -9 and y₂ - y₁ = -2 - 1 = -3.",
+     "check": "(-5-4)**2+(-2-1)**2 == 90 and 90 == 3**2*10 and round(90**0.5, 1) == 9.5 and 9**2+1**2 == 82 and 9+3 == 12",
+     "opts": [
+      [
+       "√82 units",
+       "GEO-COORD-DIST-SIGN"
+      ],
+      [
+       "3√10 units (about 9.5 units)",
+       null
+      ],
+      [
+       "12 units",
+       "GEO-COORD-DIST-ADDDIFF"
+      ],
+      [
+       "90 units",
+       "GEO-COORD-DIST-NOSQRT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which pair of points is the same distance apart as (1, 2) and (4, 6)?",
+     "hint": "First find the distance between (1, 2) and (4, 6).",
+     "check": "(4-1)**2+(6-2)**2 == 25 and (1-(-2))**2+(4-0)**2 == 25 and 3+4 == 7 and (4-2)**2+(6-1)**2 == 29 and 2**2+5**2 == 29",
+     "opts": [
+      [
+       "(0, 0) and (0, 7)",
+       "GEO-COORD-DIST-ADDDIFF"
+      ],
+      [
+       "(0, 0) and (25, 0)",
+       "GEO-COORD-DIST-NOSQRT"
+      ],
+      [
+       "(0, 0) and (2, 5)",
+       "GEO-COORD-DIST-MIXPAIR"
+      ],
+      [
+       "(-2, 0) and (1, 4)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the distance between (8, 6) and (2, 0).",
+     "hint": "√(6² + 6²) = √72; 72 = 36 × 2.",
+     "check": "(8-2)**2+(6-0)**2 == 72 and 72 == 6**2*2 and 6+6 == 12",
+     "opts": [
+      [
+       "12 units",
+       "GEO-COORD-DIST-ADDDIFF"
+      ],
+      [
+       "72 units",
+       "GEO-COORD-DIST-NOSQRT"
+      ],
+      [
+       "6√2 units",
+       null
+      ],
+      [
+       "36√2 units",
+       "GEO-COORD-DIST-SURD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Meena finds the distance between A(-3, 4) and B(5, -2) like this: (5 - 3)² + (-2 - 4)² = 4 + 36 = 40, so AB = 2√10. Judge this.",
+     "hint": "Check x₂ - x₁ = 5 - (-3).",
+     "check": "(5-(-3))**2+(-2-4)**2 == 100 and (5-3)**2+(-2-4)**2 == 40 and 8+6 == 14",
+     "opts": [
+      [
+       "Right",
+       "GEO-COORD-DIST-SIGN"
+      ],
+      [
+       "Wrong: x₂ - x₁ = 8 and y₂ - y₁ = -6, so AB = √(64 + 36) = 10 units",
+       null
+      ],
+      [
+       "Wrong: AB = 8 + 6 = 14 units",
+       "GEO-COORD-DIST-ADDDIFF"
+      ],
+      [
+       "Wrong: AB = 64 + 36 = 100 units",
+       "GEO-COORD-DIST-NOSQRT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Find the distance between (a, b) and (-a, -b).",
+     "hint": "x₂ - x₁ = -a - a = -2a and y₂ - y₁ = -2b.",
+     "check": "(((-3)-3)**2+((-4)-4)**2)**0.5 == 2*(3**2+4**2)**0.5 and ((-3)-3)**2+((-4)-4)**2 == 4*(3**2+4**2) and 2*3+2*4 == 14",
+     "opts": [
+      [
+       "2√(a² + b²)",
+       null
+      ],
+      [
+       "0",
+       "GEO-COORD-DIST-SIGN"
+      ],
+      [
+       "2a + 2b",
+       "GEO-COORD-DIST-ADDDIFF"
+      ],
+      [
+       "4(a² + b²)",
+       "GEO-COORD-DIST-NOSQRT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Which point is nearer to A(1, 1), P(4, 5) or Q(-4, 1), or are they equally far?",
+     "hint": "Find AP and AQ with the distance formula and compare like with like.",
+     "check": "(4-1)**2+(5-1)**2 == 25 and (-4-1)**2+(1-1)**2 == 25 and 3+4 == 7 and abs(-4+1) == 3",
+     "opts": [
+      [
+       "Q, because AQ = 5 units and AP = 7 units",
+       "GEO-COORD-DIST-ADDDIFF"
+      ],
+      [
+       "Q, because AQ = 3 units and AP = 5 units",
+       "GEO-COORD-DIST-SIGN"
+      ],
+      [
+       "P, because AP = 5 units and AQ = 25 units",
+       "GEO-COORD-DIST-NOSQRT"
+      ],
+      [
+       "They are equally far: AP = AQ = 5 units",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
