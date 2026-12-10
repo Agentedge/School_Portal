@@ -1,0 +1,1678 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 8,
+ "chapter_name": "Similar Triangles",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 8.3.1 (pp. 199-207): the ruled-paper activity; Theorem 8.1 (basic proportionality theorem) and its proof by areas; the activity on angle XAY and Theorem 8.2 (the converse) with its proof by contradiction; Try This p. 201 item 1 (i) and (ii); dividing a line segment in the ratio 3 : 2 (steps pp. 202-203); Example 1 (AD/DB = 3/5, AC = 5.6 cm: AE = 2.1 cm, printed); Example 2 (LM ∥ AB, AL = x - 3, AC = 2x, BM = x - 2, BC = 2x + 3: x = 9, printed); Do This p. 204 item 2 (AD = x, DB = x - 2, AE = x + 2, EC = x - 1); Examples 3 and 4; Exercise 8.1 items 1, 2, 3, 4, 5, 7, 8 and 9, asked in words. The online copy prints no answers for the Try This, Do This or Exercise 8.1 items (the answers used are worked out here); Try This item 1 (iii) and item 2 and Do This item 1 are not used (misprinted or need the figure). The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "B - basic proportionality theorem, its other forms, its converse, trapeziums and parallel lines, dividing a segment in a ratio",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "8.3.1a",
+   "name": "Basic proportionality theorem (Theorem 8.1): DE ∥ BC gives AD/DB = AE/EC; finding a segment; why the proof works (ruled-paper activity p. 199, Theorem 8.1, Example 1)",
+   "seq": 5,
+   "mistakes": [
+    {
+     "code": "GEO-SIM-BPT-WHOLE",
+     "short": "CON",
+     "text": "Puts a whole side in one ratio and a piece in the other: AD/AB = AE/EC"
+    },
+    {
+     "code": "GEO-SIM-BPT-FLIP",
+     "short": "CE",
+     "text": "Pairs the pieces crosswise: AD/DB = EC/AE"
+    },
+    {
+     "code": "GEO-SIM-BPT-PARALLEL",
+     "short": "CON",
+     "text": "Forgets that the line must be parallel to the third side, or thinks any line or any common side gives the result"
+    },
+    {
+     "code": "GEO-SIM-BPT-DIFF",
+     "short": "CON",
+     "text": "Uses equal differences instead of equal ratios: DB - AD = EC - AE"
+    },
+    {
+     "code": "GEO-SIM-BPT-SEGEQ",
+     "short": "CON",
+     "text": "Assumes the parallel line cuts the sides into halves, or that AD = AE"
+    },
+    {
+     "code": "GEO-SIM-BPT-STOP",
+     "short": "STEP",
+     "text": "Finds one piece and stops, giving EC or DB where the whole side AC or AB is asked"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Complete Theorem 8.1: 'If a line is drawn parallel to one side of a triangle to intersect the other two sides in distinct points, then ...'",
+     "hint": "It is called the basic proportionality theorem.",
+     "opts": [
+      [
+       "the other two sides are cut into equal halves",
+       "GEO-SIM-BPT-SEGEQ"
+      ],
+      [
+       "the line cuts off equal lengths from the two sides",
+       "GEO-SIM-BPT-SEGEQ"
+      ],
+      [
+       "the other two sides are divided in the same ratio",
+       null
+      ],
+      [
+       "the pieces of the two sides differ by the same amount",
+       "GEO-SIM-BPT-DIFF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In ΔABC, D is on AB and E is on AC with DE ∥ BC. Which statement is true?",
+     "hint": "Compare the two pieces of AB with the two pieces of AC, top piece over bottom piece.",
+     "opts": [
+      [
+       "AD/DB = AE/EC",
+       null
+      ],
+      [
+       "AD/DB = EC/AE",
+       "GEO-SIM-BPT-FLIP"
+      ],
+      [
+       "AD/AB = AE/EC",
+       "GEO-SIM-BPT-WHOLE"
+      ],
+      [
+       "AD = AE",
+       "GEO-SIM-BPT-SEGEQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In ΔABC, DE ∥ BC with D on AB and E on AC. AD = 2 cm, DB = 3 cm and AE = 4 cm. Find EC.",
+     "hint": "AD/DB = AE/EC.",
+     "check": "4*3/2 == 6 and abs(4*2/3 - 8/3) < 1e-9 and 4 + (3 - 2) == 5 and 4*5/2 == 10",
+     "opts": [
+      [
+       "8/3 cm",
+       "GEO-SIM-BPT-FLIP"
+      ],
+      [
+       "5 cm",
+       "GEO-SIM-BPT-DIFF"
+      ],
+      [
+       "10 cm",
+       "GEO-SIM-BPT-WHOLE"
+      ],
+      [
+       "6 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In ΔABC, DE ∥ BC with D on AB and E on AC. AD/DB = 2/3 and AC = 10 cm. Find AE.",
+     "hint": "AE/EC = 2/3, so AE is 2 parts out of 2 + 3 = 5 parts of AC.",
+     "check": "10*2/5 == 4 and abs(10*2/3 - 20/3) < 1e-9 and 10*3/5 == 6",
+     "opts": [
+      [
+       "20/3 cm",
+       "GEO-SIM-BPT-WHOLE"
+      ],
+      [
+       "4 cm",
+       null
+      ],
+      [
+       "6 cm",
+       "GEO-SIM-BPT-FLIP"
+      ],
+      [
+       "5 cm",
+       "GEO-SIM-BPT-SEGEQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In the proof of Theorem 8.1, why do ΔBDE and ΔCDE have equal areas?",
+     "hint": "Look at their base and at the lines they lie between.",
+     "opts": [
+      [
+       "Because D and E are the mid-points of AB and AC.",
+       "GEO-SIM-BPT-SEGEQ"
+      ],
+      [
+       "They have the same base DE and lie between the same parallels DE and BC.",
+       null
+      ],
+      [
+       "Because BD = CE.",
+       "GEO-SIM-BPT-SEGEQ"
+      ],
+      [
+       "Because any two triangles with a common side have equal areas.",
+       "GEO-SIM-BPT-PARALLEL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In ΔABC, DE ∥ BC with D on AB and E on AC. AD/DB = 3/5 and AC = 5.6 cm. Find AE.",
+     "hint": "AE is 3 parts out of 3 + 5 = 8 parts of AC.",
+     "check": "isclose(5.6*3/8, 2.1) and isclose(5.6*3/5, 3.36) and isclose(5.6*5/8, 3.5) and isclose(5.6/2, 2.8)",
+     "opts": [
+      [
+       "3.36 cm",
+       "GEO-SIM-BPT-WHOLE"
+      ],
+      [
+       "3.5 cm",
+       "GEO-SIM-BPT-FLIP"
+      ],
+      [
+       "2.8 cm",
+       "GEO-SIM-BPT-SEGEQ"
+      ],
+      [
+       "2.1 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In ΔABC, DE ∥ BC with D on AB and E on AC. AD = 1.5 cm, DB = 3 cm and AE = 1 cm. Find AC.",
+     "hint": "Find EC first, then AC = AE + EC.",
+     "check": "1*3/1.5 == 2 and 1 + 2 == 3 and 1 + 1*1.5/3 == 1.5 and 1 + 1*4.5/1.5 == 4",
+     "opts": [
+      [
+       "3 cm",
+       null
+      ],
+      [
+       "2 cm",
+       "GEO-SIM-BPT-STOP"
+      ],
+      [
+       "1.5 cm",
+       "GEO-SIM-BPT-FLIP"
+      ],
+      [
+       "4 cm",
+       "GEO-SIM-BPT-WHOLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A line parallel to BC meets AB at D and AC at E. AD = 4 cm, AE = 6 cm and EC = 4.5 cm. Find AB.",
+     "hint": "AD/DB = AE/EC gives DB. Then AB = AD + DB.",
+     "check": "4*4.5/6 == 3 and 4 + 3 == 7 and abs(4 + 4*6/4.5 - 28/3) < 1e-9 and 4 + (4 - 1.5) == 6.5",
+     "opts": [
+      [
+       "3 cm",
+       "GEO-SIM-BPT-STOP"
+      ],
+      [
+       "28/3 cm",
+       "GEO-SIM-BPT-FLIP"
+      ],
+      [
+       "7 cm",
+       null
+      ],
+      [
+       "6.5 cm",
+       "GEO-SIM-BPT-DIFF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In the book's activity, a triangle ABC is drawn with its base BC on a line of ruled paper, and a line PQ along another ruled line cuts AB at P and AC at Q. Why is AP/PB = AQ/QC every time?",
+     "hint": "What is true of the lines of ruled paper?",
+     "opts": [
+      [
+       "Because the ruled lines are parallel to the base BC.",
+       null
+      ],
+      [
+       "Because P and Q are always the mid-points of AB and AC.",
+       "GEO-SIM-BPT-SEGEQ"
+      ],
+      [
+       "Because every line across a triangle cuts its two sides in the same ratio.",
+       "GEO-SIM-BPT-PARALLEL"
+      ],
+      [
+       "Because AP and AQ are always equal.",
+       "GEO-SIM-BPT-SEGEQ"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In ΔABC, DE ∥ BC with D on AB and E on AC. AB = 12 cm, AD = 4 cm and AC = 9 cm. Find EC.",
+     "hint": "AD/AB = AE/AC gives AE; then EC = AC - AE.",
+     "check": "9*4/12 == 3 and 9 - 3 == 6 and 9*3/4 == 6.75 and (9 + 4)/2 == 6.5",
+     "opts": [
+      [
+       "3 cm",
+       "GEO-SIM-BPT-STOP"
+      ],
+      [
+       "6.75 cm",
+       "GEO-SIM-BPT-WHOLE"
+      ],
+      [
+       "6.5 cm",
+       "GEO-SIM-BPT-DIFF"
+      ],
+      [
+       "6 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "In ΔABC, DE ∥ BC with D on AB and E on AC. AD = 3 cm, DB = 4 cm and AE = 4.5 cm. Kavya writes 3/7 = 4.5/EC and gets EC = 10.5 cm. Which judgement is correct?",
+     "hint": "Which pieces does the theorem compare?",
+     "check": "4.5*4/3 == 6 and 4.5*7/3 == 10.5 and 4.5*3/4 == 3.375 and 4.5 + 1 == 5.5",
+     "opts": [
+      [
+       "Kavya is right.",
+       "GEO-SIM-BPT-WHOLE"
+      ],
+      [
+       "Kavya is wrong: AD/DB = EC/AE, so EC = 3.375 cm.",
+       "GEO-SIM-BPT-FLIP"
+      ],
+      [
+       "Kavya is wrong: AD/DB = AE/EC, so 3/4 = 4.5/EC and EC = 6 cm.",
+       null
+      ],
+      [
+       "Kavya is wrong: DB is 1 cm more than AD, so EC = 5.5 cm.",
+       "GEO-SIM-BPT-DIFF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A line PQ parallel to BC cuts AB at P and AC at Q. AP = 2 cm, PB = 6 cm and AC = 12 cm. Find AQ and QC.",
+     "hint": "AQ/QC = 2/6, and AQ + QC = 12.",
+     "check": "12*2/8 == 3 and 12 - 3 == 9 and 3/9 == 2/6 and isclose(2.4/9.6, 2/8) and 2.4 + 9.6 == 12",
+     "opts": [
+      [
+       "AQ = 9 cm and QC = 3 cm",
+       "GEO-SIM-BPT-FLIP"
+      ],
+      [
+       "AQ = 3 cm and QC = 9 cm",
+       null
+      ],
+      [
+       "AQ = 2.4 cm and QC = 9.6 cm",
+       "GEO-SIM-BPT-WHOLE"
+      ],
+      [
+       "AQ = 6 cm and QC = 6 cm",
+       "GEO-SIM-BPT-SEGEQ"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.3.1b",
+   "name": "Other forms of the theorem (AD/AB = AE/AC, DB/AB = EC/AC) and equations in x (Example 2, Do This p. 204)",
+   "seq": 6,
+   "mistakes": [
+    {
+     "code": "GEO-SIM-BPTF-MIXFORM",
+     "short": "CON",
+     "text": "Mixes the forms: a piece-to-piece ratio on one side and a piece-to-whole ratio on the other"
+    },
+    {
+     "code": "GEO-SIM-BPTF-LC",
+     "short": "STEP",
+     "text": "Gives the wrong piece (AE for EC, or the whole for a piece), or forgets to subtract to get the remaining piece"
+    },
+    {
+     "code": "GEO-SIM-BPTF-CROSS",
+     "short": "CE",
+     "text": "Slips when cross-multiplying, expanding brackets or moving terms (a sign error)"
+    },
+    {
+     "code": "GEO-SIM-BPTF-NEGROOT",
+     "short": "CON",
+     "text": "Keeps a value of x that makes a length zero or negative"
+    },
+    {
+     "code": "GEO-SIM-BPTF-FLIP",
+     "short": "CE",
+     "text": "Turns one ratio upside down or pairs the pieces crosswise"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In ΔABC, D is on AB and E is on AC with DE ∥ BC. Which statement also follows from the theorem?",
+     "hint": "A piece over the whole side on the left needs a piece over the whole side on the right.",
+     "opts": [
+      [
+       "AD/AB = AE/EC",
+       "GEO-SIM-BPTF-MIXFORM"
+      ],
+      [
+       "AD/AB = AE/AC",
+       null
+      ],
+      [
+       "AD/AB = AC/AE",
+       "GEO-SIM-BPTF-FLIP"
+      ],
+      [
+       "AD/DB = AE/AC",
+       "GEO-SIM-BPTF-MIXFORM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In ΔABC, DE ∥ BC with D on AB and E on AC. DB/AB is equal to",
+     "hint": "DB is the lower piece of AB. Which piece of AC matches it?",
+     "opts": [
+      [
+       "AE/AC",
+       "GEO-SIM-BPTF-MIXFORM"
+      ],
+      [
+       "EC/AE",
+       "GEO-SIM-BPTF-MIXFORM"
+      ],
+      [
+       "AC/EC",
+       "GEO-SIM-BPTF-FLIP"
+      ],
+      [
+       "EC/AC",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In ΔABC, DE ∥ BC with D on AB and E on AC. AD = 3 cm, AB = 9 cm and AC = 12 cm. Find AE.",
+     "hint": "AD/AB = AE/AC.",
+     "check": "12*3/9 == 4 and 12*3/6 == 6 and 12*9/3 == 36 and 12 - 4 == 8",
+     "opts": [
+      [
+       "4 cm",
+       null
+      ],
+      [
+       "6 cm",
+       "GEO-SIM-BPTF-MIXFORM"
+      ],
+      [
+       "36 cm",
+       "GEO-SIM-BPTF-FLIP"
+      ],
+      [
+       "8 cm",
+       "GEO-SIM-BPTF-LC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In ΔABC, DE ∥ BC. AD = x cm, DB = (x - 2) cm, AE = (x + 2) cm and EC = (x - 1) cm. Find x.",
+     "hint": "x/(x - 2) = (x + 2)/(x - 1). Cross-multiply: x² - x = x² - 4.",
+     "check": "4*(4-1) == (4+2)*(4-2) and isclose(0.4*(0.4+2), (0.4-1)*(0.4-2)) and 1*(1-1) == (1+2)*(2*1-2)",
+     "opts": [
+      [
+       "x = 0.4",
+       "GEO-SIM-BPTF-FLIP"
+      ],
+      [
+       "x = -4",
+       "GEO-SIM-BPTF-CROSS"
+      ],
+      [
+       "x = 4",
+       null
+      ],
+      [
+       "x = 1",
+       "GEO-SIM-BPTF-MIXFORM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In ΔABC, DE ∥ BC with D on AB and E on AC. AD/AB = 2/5 and AC = 15 cm. Find EC.",
+     "hint": "AE/AC = 2/5 gives AE. Then EC = AC - AE.",
+     "check": "15 - 15*2/5 == 9 and 15*2/5 == 6 and isclose(15*5/7, 75/7) and 15*5/2 == 37.5",
+     "opts": [
+      [
+       "9 cm",
+       null
+      ],
+      [
+       "6 cm",
+       "GEO-SIM-BPTF-LC"
+      ],
+      [
+       "75/7 cm",
+       "GEO-SIM-BPTF-MIXFORM"
+      ],
+      [
+       "37.5 cm",
+       "GEO-SIM-BPTF-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In ΔABC, LM ∥ AB with L on AC and M on BC. AL = (x - 3) cm, AC = 2x cm, BM = (x - 2) cm and BC = (2x + 3) cm. Find x.",
+     "hint": "LC = 2x - (x - 3) = x + 3 and MC = (2x + 3) - (x - 2) = x + 5. Then AL/LC = BM/MC.",
+     "check": "(9-3)*(9+5) == (9-2)*(9+3) and (-3)**2 - 2*(-3) - 15 == (-3)**2 + (-3) - 6 and isclose((-9/13-3)*(-9/13-2), (-9/13+3)*(-9/13+5)) and 2*(-21) - (-21) == -6 - 15",
+     "opts": [
+      [
+       "x = -3",
+       "GEO-SIM-BPTF-CROSS"
+      ],
+      [
+       "x = -9/13",
+       "GEO-SIM-BPTF-FLIP"
+      ],
+      [
+       "x = 9",
+       null
+      ],
+      [
+       "x = -21",
+       "GEO-SIM-BPTF-CROSS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In ΔABC, DE ∥ BC with D on AB and E on AC. AD = (x + 1) cm, DB = (3x - 1) cm, AE = (x + 3) cm and EC = (3x + 4) cm. Find AB.",
+     "hint": "Solve (x + 1)/(3x - 1) = (x + 3)/(3x + 4) first. AB = AD + DB.",
+     "check": "(7+1)*(3*7+4) == (7+3)*(3*7-1) and (7+1) + (3*7-1) == 28 and 7+3 + 3*7+4 == 35",
+     "opts": [
+      [
+       "8 cm",
+       "GEO-SIM-BPTF-LC"
+      ],
+      [
+       "20 cm",
+       "GEO-SIM-BPTF-LC"
+      ],
+      [
+       "35 cm",
+       "GEO-SIM-BPTF-MIXFORM"
+      ],
+      [
+       "28 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In ΔABC, DE ∥ BC with D on AB and E on AC. AD = 4 cm, AB = 10 cm and AE = 6 cm. Find AC.",
+     "hint": "AD/AB = AE/AC.",
+     "check": "6*10/4 == 15 and 6 + 6*10/4 == 21 and 15 - 6 == 9 and 4*6/10 == 2.4",
+     "opts": [
+      [
+       "21 cm",
+       "GEO-SIM-BPTF-MIXFORM"
+      ],
+      [
+       "15 cm",
+       null
+      ],
+      [
+       "9 cm",
+       "GEO-SIM-BPTF-LC"
+      ],
+      [
+       "2.4 cm",
+       "GEO-SIM-BPTF-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In ΔABC, DE ∥ BC with D on AB and E on AC. AD = x cm, DB = 2 cm, AE = (x + 2) cm and EC = (x - 1) cm. Find x.",
+     "hint": "x/2 = (x + 2)/(x - 1) gives x² - 3x - 4 = 0. Check both roots against the lengths.",
+     "check": "4*(4-1) == 2*(4+2) and (-1)**2 - 3*(-1) - 4 == 0 and 4/2 == 6/3",
+     "opts": [
+      [
+       "x = 4 or x = -1",
+       "GEO-SIM-BPTF-NEGROOT"
+      ],
+      [
+       "x = -1",
+       "GEO-SIM-BPTF-NEGROOT"
+      ],
+      [
+       "x = 1",
+       "GEO-SIM-BPTF-CROSS"
+      ],
+      [
+       "x = 4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In ΔABC, LM ∥ AB with L on AC and M on BC. AL = (x - 3) cm, AC = 2x cm, BM = (x - 2) cm and BC = (2x + 3) cm. Find LC and MC.",
+     "hint": "First find x from AL/LC = BM/MC, with LC = x + 3 and MC = x + 5.",
+     "check": "(9-3)*(9+5) == (9-2)*(9+3) and 9+3 == 12 and 9+5 == 14 and 6/12 == 7/14 and 2*9 == 18 and 2*9+3 == 21",
+     "opts": [
+      [
+       "LC = 18 cm and MC = 21 cm",
+       "GEO-SIM-BPTF-LC"
+      ],
+      [
+       "LC = 12 cm and MC = 14 cm",
+       null
+      ],
+      [
+       "LC = 6 cm and MC = 7 cm",
+       "GEO-SIM-BPTF-LC"
+      ],
+      [
+       "LC = 0 cm and MC = 2 cm",
+       "GEO-SIM-BPTF-CROSS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "In ΔABC, DE ∥ BC with D on AB and E on AC. AD = 2 cm, AB = 6 cm and AE = 3 cm. Hari writes AD/AB = AE/EC and gets EC = 9 cm. Which judgement is correct?",
+     "hint": "A piece over the whole on one side needs a piece over the whole on the other.",
+     "check": "3*6/2 == 9 and 9 - 3 == 6 and 3*2/6 == 1",
+     "opts": [
+      [
+       "Hari is right.",
+       "GEO-SIM-BPTF-MIXFORM"
+      ],
+      [
+       "Hari is wrong: AD/AB = EC/AE, so EC = 1 cm.",
+       "GEO-SIM-BPTF-FLIP"
+      ],
+      [
+       "Hari is wrong: AD/AB = AE/AC gives AC = 9 cm, so EC = 6 cm.",
+       null
+      ],
+      [
+       "Hari is wrong: AE/AC = 2/6 gives AC = 9 cm, and that is EC.",
+       "GEO-SIM-BPTF-LC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In ΔABC, DE ∥ BC with D on AB and E on AC. AD = (x - 1) cm, DB = 4 cm, AE = 5 cm and EC = (x - 2) cm. Find x, AB and AC.",
+     "hint": "(x - 1)/4 = 5/(x - 2) gives x² - 3x - 18 = 0. Keep only a root that makes every length positive.",
+     "check": "(6-1)*(6-2) == 4*5 and 6**2 - 3*6 - 18 == 0 and (-3)**2 - 3*(-3) - 18 == 0 and 5*(-3-1) == 4*(-3-2) and (6-1) + 4 == 9 and 5 + (6-2) == 9 and (3-1) + 4 == 6 and 5 + (3-2) == 6",
+     "opts": [
+      [
+       "x = 6, AB = 9 cm, AC = 9 cm",
+       null
+      ],
+      [
+       "x = 6 or x = -3, and both work",
+       "GEO-SIM-BPTF-NEGROOT"
+      ],
+      [
+       "x = 3, AB = 6 cm, AC = 6 cm",
+       "GEO-SIM-BPTF-CROSS"
+      ],
+      [
+       "x = -3",
+       "GEO-SIM-BPTF-FLIP"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.3.1c",
+   "name": "The converse (Theorem 8.2): is the line parallel to the third side? The mid-point results (Try This p. 201 item 1; Exercise 8.1 items 1, 4, 5 and 7)",
+   "seq": 7,
+   "mistakes": [
+    {
+     "code": "GEO-SIM-CONV-MIXRATIO",
+     "short": "SE",
+     "text": "Compares the wrong ratios: a piece-to-piece ratio on one side with a piece-to-whole ratio on the other"
+    },
+    {
+     "code": "GEO-SIM-CONV-ROUND",
+     "short": "CE",
+     "text": "Calls two ratios equal because they are close"
+    },
+    {
+     "code": "GEO-SIM-CONV-REVERSE",
+     "short": "CON",
+     "text": "Mixes up the theorem and its converse: thinks parallel must be given before anything can be said, or that any line across a triangle is parallel to the third side"
+    },
+    {
+     "code": "GEO-SIM-CONV-MIDONE",
+     "short": "CON",
+     "text": "Thinks the results hold only for mid-points, or decides from where one point lies alone"
+    },
+    {
+     "code": "GEO-SIM-CONV-WHATCONC",
+     "short": "CON",
+     "text": "Gets the conclusion wrong: says the line is equal, perpendicular or a bisector instead of parallel, or names the wrong equal parts"
+    },
+    {
+     "code": "GEO-SIM-CONV-DIFF",
+     "short": "CON",
+     "text": "Compares differences of the pieces instead of their ratios"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Complete Theorem 8.2: 'If a line divides two sides of a triangle in the same ratio, then the line ...'",
+     "hint": "It is the converse of the basic proportionality theorem.",
+     "opts": [
+      [
+       "is equal to the third side",
+       "GEO-SIM-CONV-WHATCONC"
+      ],
+      [
+       "bisects the third side",
+       "GEO-SIM-CONV-WHATCONC"
+      ],
+      [
+       "passes through the mid-points of the two sides",
+       "GEO-SIM-CONV-MIDONE"
+      ],
+      [
+       "is parallel to the third side",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In ΔPQR, E is on PQ and F is on PR. PE = 4 cm, EQ = 4.5 cm, PF = 8 cm and FR = 9 cm. Is EF ∥ QR?",
+     "hint": "Compare PE/EQ with PF/FR.",
+     "check": "isclose(4/4.5, 8/9) and 4.5 - 4 != 9 - 8 and 4/8.5 != 8/9",
+     "opts": [
+      [
+       "No, because 4.5 - 4 = 0.5 but 9 - 8 = 1.",
+       "GEO-SIM-CONV-DIFF"
+      ],
+      [
+       "No, because PE/PQ = 4/8.5 but PF/FR = 8/9.",
+       "GEO-SIM-CONV-MIXRATIO"
+      ],
+      [
+       "Yes, because PE/EQ = PF/FR = 8/9.",
+       null
+      ],
+      [
+       "We cannot tell unless we are told that EF ∥ QR.",
+       "GEO-SIM-CONV-REVERSE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In ΔPQR, E is on PQ and F is on PR. PE = 3.9 cm, EQ = 3 cm, PF = 3.6 cm and FR = 2.4 cm. Is EF ∥ QR?",
+     "hint": "Work out PE/EQ and PF/FR exactly.",
+     "check": "isclose(3.9/3, 1.3) and isclose(3.6/2.4, 1.5) and isclose(3.9 - 3, 0.9) and isclose(3.6 - 2.4, 1.2)",
+     "opts": [
+      [
+       "Yes, because 1.3 and 1.5 are nearly equal.",
+       "GEO-SIM-CONV-ROUND"
+      ],
+      [
+       "No, because PE/EQ = 1.3 but PF/FR = 1.5.",
+       null
+      ],
+      [
+       "Yes, because the differences 0.9 and 1.2 are both about 1.",
+       "GEO-SIM-CONV-DIFF"
+      ],
+      [
+       "Yes, because any line joining points on two sides is parallel to the third side.",
+       "GEO-SIM-CONV-REVERSE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "D and E are the mid-points of sides AB and AC of ΔABC. What can you say about DE?",
+     "hint": "AD/DB = 1 and AE/EC = 1. Use the converse.",
+     "opts": [
+      [
+       "DE is parallel to BC.",
+       null
+      ],
+      [
+       "DE is perpendicular to BC.",
+       "GEO-SIM-CONV-WHATCONC"
+      ],
+      [
+       "DE is equal to BC.",
+       "GEO-SIM-CONV-WHATCONC"
+      ],
+      [
+       "DE is parallel to BC only when the triangle is equilateral.",
+       "GEO-SIM-CONV-MIDONE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "D is the mid-point of side AB of ΔABC. A line through D parallel to BC meets AC at E. What can you say about E?",
+     "hint": "AD/DB = 1, and DE ∥ BC.",
+     "opts": [
+      [
+       "E is the mid-point of AC.",
+       null
+      ],
+      [
+       "AE/EC = 1/2, because D cuts AB in half.",
+       "GEO-SIM-CONV-MIXRATIO"
+      ],
+      [
+       "E is the mid-point of AC only if ΔABC is isosceles.",
+       "GEO-SIM-CONV-MIDONE"
+      ],
+      [
+       "DE is perpendicular to AC.",
+       "GEO-SIM-CONV-WHATCONC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In ΔABC, D is on AB and E is on AC. AD = 2 cm, DB = 3 cm, AE = 3 cm and EC = 4.5 cm. Is DE ∥ BC?",
+     "hint": "Compare AD/DB with AE/EC.",
+     "check": "2/3 == 3/4.5 and 2/5 != 3/4.5",
+     "opts": [
+      [
+       "No, because 3 - 2 = 1 but 4.5 - 3 = 1.5.",
+       "GEO-SIM-CONV-DIFF"
+      ],
+      [
+       "No, because AD/AB = 2/5 but AE/EC = 2/3.",
+       "GEO-SIM-CONV-MIXRATIO"
+      ],
+      [
+       "We cannot tell without measuring the angles.",
+       "GEO-SIM-CONV-REVERSE"
+      ],
+      [
+       "Yes, because AD/DB = AE/EC = 2/3.",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In ΔABC, D is on AB and E is on AC. AD = 5 cm, DB = 4 cm, AE = 6 cm and EC = 5 cm. Is DE ∥ BC?",
+     "hint": "Work out AD/DB and AE/EC exactly.",
+     "check": "5/4 == 1.25 and 6/5 == 1.2 and 5 - 4 == 6 - 5 and 5/9 != 6/11",
+     "opts": [
+      [
+       "Yes, because 1.25 and 1.2 are nearly equal.",
+       "GEO-SIM-CONV-ROUND"
+      ],
+      [
+       "No, because AD/DB = 1.25 but AE/EC = 1.2.",
+       null
+      ],
+      [
+       "Yes, because 5 - 4 = 6 - 5.",
+       "GEO-SIM-CONV-DIFF"
+      ],
+      [
+       "Yes, because AD/AB = 5/9 and AE/AC = 6/11 are both a little more than 1/2.",
+       "GEO-SIM-CONV-ROUND"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In ΔABC, D is on AB and E is on AC. AB = 10 cm, AD = 4 cm, AC = 15 cm and AE = 6 cm. Is DE ∥ BC?",
+     "hint": "Find DB and EC first.",
+     "check": "4/6 == 6/9 and 6/15 != 4/6 and (10-4) - 4 == 2 and (15-6) - 6 == 3",
+     "opts": [
+      [
+       "No, because AD/DB = 4/6 but AE/AC = 6/15.",
+       "GEO-SIM-CONV-MIXRATIO"
+      ],
+      [
+       "No, because DB - AD = 2 but EC - AE = 3.",
+       "GEO-SIM-CONV-DIFF"
+      ],
+      [
+       "Yes, because AD/DB = 4/6 and AE/EC = 6/9 are equal.",
+       null
+      ],
+      [
+       "Yes, because D and E both lie less than halfway along their sides.",
+       "GEO-SIM-CONV-MIDONE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "To prove Theorem 8.2, the book supposes that DE is not parallel to BC and draws DE₁ ∥ BC. What does the proof then show?",
+     "hint": "The proof is by contradiction.",
+     "opts": [
+      [
+       "E₁ is the mid-point of AC.",
+       "GEO-SIM-CONV-WHATCONC"
+      ],
+      [
+       "AD/DB is not equal to AE/EC.",
+       "GEO-SIM-CONV-REVERSE"
+      ],
+      [
+       "E₁ and E are the same point, so DE ∥ BC after all.",
+       null
+      ],
+      [
+       "DE is perpendicular to BC.",
+       "GEO-SIM-CONV-WHATCONC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In ΔPQR, S is on PQ and T is on PR with PS/SQ = PT/TR and ∠PST = ∠PRQ. If ∠PRQ = 70°, find ∠QPR.",
+     "hint": "By the converse ST ∥ QR, so ∠PST = ∠PQR (corresponding angles). Then ∠PQR = ∠PRQ.",
+     "check": "180 - 2*70 == 40 and (180 - 70)/2 == 55",
+     "opts": [
+      [
+       "40°",
+       null
+      ],
+      [
+       "It cannot be found, because ST ∥ QR is not given.",
+       "GEO-SIM-CONV-REVERSE"
+      ],
+      [
+       "55°, because ∠QPR = ∠PQR.",
+       "GEO-SIM-CONV-WHATCONC"
+      ],
+      [
+       "It can be found only if S and T are the mid-points of PQ and PR.",
+       "GEO-SIM-CONV-MIDONE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "In ΔABC, D is on AB and E is on AC. AD = 2.4 cm, DB = 3.6 cm, AE = 2 cm and EC = 3 cm. Asha finds AD/AE = 1.2 and DB/EC = 1.2 and says DE ∥ BC. Which judgement is correct?",
+     "hint": "If AD/AE = DB/EC, what can you say about AD/DB and AE/EC?",
+     "check": "isclose(2.4/2, 3.6/3) and isclose(2.4/3.6, 2/3) and isclose(2/3, 2/3) and not isclose(3.6 - 2.4, 3 - 2)",
+     "opts": [
+      [
+       "Asha is wrong: she must compare AD/AB with AE/EC.",
+       "GEO-SIM-CONV-MIXRATIO"
+      ],
+      [
+       "Asha is wrong: 3.6 - 2.4 is not equal to 3 - 2.",
+       "GEO-SIM-CONV-DIFF"
+      ],
+      [
+       "Asha is wrong: the converse cannot be used; DE must be given parallel.",
+       "GEO-SIM-CONV-REVERSE"
+      ],
+      [
+       "Asha is right: her two ratios are equal exactly when AD/DB = AE/EC, and here both are 2/3.",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "O is a point inside triangle PQR. A is on OP, B is on OQ and C is on OR. AB ∥ PQ and AC ∥ PR. OA = 2 cm, AP = 3 cm, OB = 4 cm and OC = 3 cm. Find BQ and CR, and decide whether BC ∥ QR.",
+     "hint": "In ΔOPQ, OA/AP = OB/BQ. In ΔOPR, OA/AP = OC/CR. Then compare OB/BQ with OC/CR in ΔOQR.",
+     "check": "4*3/2 == 6 and 3*3/2 == 4.5 and 4/6 == 3/4.5 and 4*5/2 == 10 and 3*5/2 == 7.5",
+     "opts": [
+      [
+       "BQ = 6 cm, CR = 4.5 cm, and BC is not parallel to QR because BQ is not equal to CR",
+       "GEO-SIM-CONV-DIFF"
+      ],
+      [
+       "BQ = 6 cm, CR = 4.5 cm, and BC ∥ QR",
+       null
+      ],
+      [
+       "BQ = 10 cm, CR = 7.5 cm, and BC ∥ QR",
+       "GEO-SIM-CONV-MIXRATIO"
+      ],
+      [
+       "Whether BC ∥ QR cannot be decided unless it is given",
+       "GEO-SIM-CONV-REVERSE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.3.1d",
+   "name": "The theorem in a trapezium and with chains of parallel lines: AO/OC = BO/OD, AE/ED = BF/FC (Examples 3 and 4; Exercise 8.1 items 2, 3 and 8, in words)",
+   "seq": 8,
+   "mistakes": [
+    {
+     "code": "GEO-SIM-TRAP-DIAGPAIR",
+     "short": "SE",
+     "text": "Pairs the wrong pieces: AO/OC = OD/BO, or AE/ED = FC/BF"
+    },
+    {
+     "code": "GEO-SIM-TRAP-WHICHPAR",
+     "short": "CON",
+     "text": "Uses or concludes the wrong pair of parallel lines (for example AD ∥ BC in a trapezium with AB ∥ DC)"
+    },
+    {
+     "code": "GEO-SIM-TRAP-HALF",
+     "short": "CON",
+     "text": "Assumes a point divides a segment into equal halves, for example that the diagonals of a trapezium bisect each other"
+    },
+    {
+     "code": "GEO-SIM-TRAP-SKIP",
+     "short": "STEP",
+     "text": "Copies a length straight across the figure (BF = AE) instead of working through a triangle"
+    },
+    {
+     "code": "GEO-SIM-TRAP-WHOLE",
+     "short": "CON",
+     "text": "Puts a whole diagonal or side in one ratio and a piece in the other"
+    },
+    {
+     "code": "GEO-SIM-TRAP-DIFF",
+     "short": "CON",
+     "text": "Compares differences of the pieces instead of their ratios"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "ABCD is a trapezium with AB ∥ DC, and its diagonals AC and BD meet at O. Which statement is true?",
+     "hint": "Exercise 8.1 item 8.",
+     "opts": [
+      [
+       "AO/OC = BO/OD",
+       null
+      ],
+      [
+       "AO/OC = OD/BO",
+       "GEO-SIM-TRAP-DIAGPAIR"
+      ],
+      [
+       "AO = OC",
+       "GEO-SIM-TRAP-HALF"
+      ],
+      [
+       "AO/AC = BO/OD",
+       "GEO-SIM-TRAP-WHOLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "ABCD is a trapezium with AB ∥ DC, and its diagonals meet at O. AO = 6 cm, OC = 4 cm and BO = 9 cm. Find OD.",
+     "hint": "AO/OC = BO/OD.",
+     "check": "9*4/6 == 6 and 9*6/4 == 13.5 and 9*10/6 == 15",
+     "opts": [
+      [
+       "13.5 cm",
+       "GEO-SIM-TRAP-DIAGPAIR"
+      ],
+      [
+       "9 cm",
+       "GEO-SIM-TRAP-HALF"
+      ],
+      [
+       "6 cm",
+       null
+      ],
+      [
+       "15 cm",
+       "GEO-SIM-TRAP-WHOLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "ABCD is a trapezium with AB ∥ DC. E is on AD and F is on BC with EF ∥ AB. Which statement is true?",
+     "hint": "Example 4.",
+     "opts": [
+      [
+       "AE/ED = FC/BF",
+       "GEO-SIM-TRAP-DIAGPAIR"
+      ],
+      [
+       "AE = ED",
+       "GEO-SIM-TRAP-HALF"
+      ],
+      [
+       "AE/AD = BF/FC",
+       "GEO-SIM-TRAP-WHOLE"
+      ],
+      [
+       "AE/ED = BF/FC",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In Example 4 (trapezium ABCD, AB ∥ DC, EF ∥ AB), the book joins A to C. Why?",
+     "hint": "The theorem is about a triangle.",
+     "opts": [
+      [
+       "Because the diagonals of a trapezium bisect each other",
+       "GEO-SIM-TRAP-HALF"
+      ],
+      [
+       "To make triangles ADC and CAB, in each of which the basic proportionality theorem can be used",
+       null
+      ],
+      [
+       "Because AD ∥ BC",
+       "GEO-SIM-TRAP-WHICHPAR"
+      ],
+      [
+       "There is no need: the theorem can be used on the trapezium directly by copying AE to BF",
+       "GEO-SIM-TRAP-SKIP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "ABCD is a trapezium with AB ∥ DC. E is on AD and F is on BC with EF ∥ AB. AE = 3 cm, ED = 2 cm and BF = 4.5 cm. Find FC.",
+     "hint": "AE/ED = BF/FC.",
+     "check": "4.5*2/3 == 3 and 4.5*3/2 == 6.75 and 4.5*5/3 == 7.5 and 4.5 - (3 - 2) == 3.5",
+     "opts": [
+      [
+       "6.75 cm",
+       "GEO-SIM-TRAP-DIAGPAIR"
+      ],
+      [
+       "7.5 cm",
+       "GEO-SIM-TRAP-WHOLE"
+      ],
+      [
+       "3.5 cm",
+       "GEO-SIM-TRAP-DIFF"
+      ],
+      [
+       "3 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The diagonals of a quadrilateral ABCD meet at O. AO = 4 cm, OC = 6 cm, BO = 5 cm and OD = 7.5 cm. What can you say about ABCD?",
+     "hint": "Compare AO/OC with BO/OD (Example 3). A ratio of 1 would mean the diagonals bisect each other.",
+     "check": "4/6 == 5/7.5 and 6 - 4 != 7.5 - 5",
+     "opts": [
+      [
+       "ABCD is a parallelogram, because its diagonals cut each other in the same ratio.",
+       "GEO-SIM-TRAP-HALF"
+      ],
+      [
+       "AB ∥ DC, so ABCD is a trapezium.",
+       null
+      ],
+      [
+       "AD ∥ BC.",
+       "GEO-SIM-TRAP-WHICHPAR"
+      ],
+      [
+       "Nothing, because 6 - 4 is not equal to 7.5 - 5.",
+       "GEO-SIM-TRAP-DIFF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "ABCD is a trapezium with AB ∥ DC, and its diagonals meet at O. AO = 3 cm, OC = 5 cm and BD = 12 cm. Find BO and OD.",
+     "hint": "BO/OD = 3/5 and BO + OD = 12.",
+     "check": "12*3/8 == 4.5 and 12 - 4.5 == 7.5 and 12*3/5 == 7.2",
+     "opts": [
+      [
+       "BO = 6 cm and OD = 6 cm",
+       "GEO-SIM-TRAP-HALF"
+      ],
+      [
+       "BO = 7.5 cm and OD = 4.5 cm",
+       "GEO-SIM-TRAP-DIAGPAIR"
+      ],
+      [
+       "BO = 4.5 cm and OD = 7.5 cm",
+       null
+      ],
+      [
+       "BO = 7.2 cm and OD = 4.8 cm",
+       "GEO-SIM-TRAP-WHOLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "ΔABC and ΔADC share the side AC. L is on AC, M is on AB and N is on AD, with LM ∥ CB and LN ∥ CD. AL = 2 cm, LC = 3 cm, AB = 10 cm and AD = 7.5 cm. Find AM and AN.",
+     "hint": "In ΔABC, AM/AB = AL/AC. In ΔADC, AN/AD = AL/AC. So AM/AB = AN/AD.",
+     "check": "10*2/5 == 4 and 7.5*2/5 == 3 and isclose(10*2/3, 20/3) and 7.5*2/3 == 5",
+     "opts": [
+      [
+       "AM = 4 cm and AN = 3 cm",
+       null
+      ],
+      [
+       "AM = 4 cm and AN = 4 cm",
+       "GEO-SIM-TRAP-SKIP"
+      ],
+      [
+       "AM = 20/3 cm and AN = 5 cm",
+       "GEO-SIM-TRAP-WHOLE"
+      ],
+      [
+       "AM = 5 cm and AN = 3.75 cm",
+       "GEO-SIM-TRAP-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In ΔABC, D is on AB and E is on BC with DE ∥ AC. Join AE. F is on BE with DF ∥ AE. BE = 6 cm and EC = 3 cm. Find FE.",
+     "hint": "In ΔBAC, BD/DA = BE/EC. In ΔBAE, BD/DA = BF/FE. So BF/FE = BE/EC = 2.",
+     "check": "6/3 == 2 and 6*1/3 == 2 and 6*2/3 == 4 and 6/2 == 3",
+     "opts": [
+      [
+       "2 cm",
+       null
+      ],
+      [
+       "4 cm",
+       "GEO-SIM-TRAP-DIAGPAIR"
+      ],
+      [
+       "3 cm",
+       "GEO-SIM-TRAP-HALF"
+      ],
+      [
+       "It cannot be found, because DF is not parallel to AC",
+       "GEO-SIM-TRAP-WHICHPAR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "ABCD is a trapezium with AB ∥ DC, and its diagonals meet at O. AC = 15 cm, AO = 9 cm and BD = 10 cm. Find OD.",
+     "hint": "OC = 15 - 9. Then BO/OD = AO/OC, with BO + OD = 10.",
+     "check": "9/6 == 6/4 and 6 + 4 == 10 and 10*9/15 == 6 and isclose(10/1.6, 6.25) and isclose(3.75/6.25, 9/15)",
+     "opts": [
+      [
+       "6 cm",
+       "GEO-SIM-TRAP-DIAGPAIR"
+      ],
+      [
+       "5 cm",
+       "GEO-SIM-TRAP-HALF"
+      ],
+      [
+       "4 cm",
+       null
+      ],
+      [
+       "6.25 cm",
+       "GEO-SIM-TRAP-WHOLE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "The diagonals of a quadrilateral ABCD meet at O. AO = 3 cm, OC = 6 cm, BO = 2 cm and OD = 4 cm. Lalitha says: 'AO/BO = CO/DO, so AB ∥ DC.' Which judgement is correct?",
+     "hint": "AO/BO = CO/DO is the same as AO/OC = BO/OD (Example 3).",
+     "check": "3/2 == 6/4 and 3/6 == 2/4 == 1/2 and 6 - 3 != 4 - 2",
+     "opts": [
+      [
+       "Lalitha is wrong: she would need AO = OC.",
+       "GEO-SIM-TRAP-HALF"
+      ],
+      [
+       "Lalitha is right: 3/2 = 6/4, so AO/OC = BO/OD = 1/2 and AB ∥ DC.",
+       null
+      ],
+      [
+       "Lalitha is wrong: these ratios show AD ∥ BC.",
+       "GEO-SIM-TRAP-WHICHPAR"
+      ],
+      [
+       "Lalitha is wrong: 6 - 3 is not equal to 4 - 2.",
+       "GEO-SIM-TRAP-DIFF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "ABCD is a trapezium with AB ∥ DC. E is on AD with AE = 2 cm and ED = 3 cm. F is on BC with EF ∥ AB, and BC = 10 cm. Find BF and FC.",
+     "hint": "BF/FC = AE/ED = 2/3 and BF + FC = 10.",
+     "check": "10*2/5 == 4 and 10 - 4 == 6 and 4/6 == 2/3",
+     "opts": [
+      [
+       "BF = 6 cm and FC = 4 cm",
+       "GEO-SIM-TRAP-DIAGPAIR"
+      ],
+      [
+       "BF = 5 cm and FC = 5 cm",
+       "GEO-SIM-TRAP-HALF"
+      ],
+      [
+       "BF = 2 cm and FC = 8 cm",
+       "GEO-SIM-TRAP-SKIP"
+      ],
+      [
+       "BF = 4 cm and FC = 6 cm",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.3.2a",
+   "name": "Dividing a line segment in a given ratio by construction (steps pp. 202-203; Exercise 8.1 item 9)",
+   "seq": 9,
+   "mistakes": [
+    {
+     "code": "GEO-SIM-DIV-POINTS",
+     "short": "CON",
+     "text": "Marks m or n points (or m × n) on the ray instead of m + n"
+    },
+    {
+     "code": "GEO-SIM-DIV-JOINWRONG",
+     "short": "STEP",
+     "text": "Joins the wrong marked point to B (it must be the last one, A₍m+n₎)"
+    },
+    {
+     "code": "GEO-SIM-DIV-PARWRONG",
+     "short": "STEP",
+     "text": "Draws the parallel through the wrong point, so the segment is cut in n : m instead of m : n"
+    },
+    {
+     "code": "GEO-SIM-DIV-EQUALSTEP",
+     "short": "CON",
+     "text": "Thinks the marks need a fixed length or the ray a fixed angle, or that the marks need not be equal"
+    },
+    {
+     "code": "GEO-SIM-DIV-LENGTH",
+     "short": "CE",
+     "text": "Works out the parts wrongly: divides by m or by n instead of by m + n"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "To divide a line segment AB in the ratio 3 : 2, how many equal steps are marked on the ray AX?",
+     "hint": "Add the two numbers of the ratio.",
+     "opts": [
+      [
+       "3",
+       "GEO-SIM-DIV-POINTS"
+      ],
+      [
+       "5",
+       null
+      ],
+      [
+       "2",
+       "GEO-SIM-DIV-POINTS"
+      ],
+      [
+       "6",
+       "GEO-SIM-DIV-POINTS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "To divide AB in the ratio 3 : 2, points A₁, A₂, A₃, A₄, A₅ are marked on the ray AX. Which point is joined to B?",
+     "hint": "The last marked point.",
+     "opts": [
+      [
+       "A₅",
+       null
+      ],
+      [
+       "A₃",
+       "GEO-SIM-DIV-JOINWRONG"
+      ],
+      [
+       "A₂",
+       "GEO-SIM-DIV-JOINWRONG"
+      ],
+      [
+       "A₁",
+       "GEO-SIM-DIV-JOINWRONG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "To divide AB in the ratio 3 : 2, A₅ is joined to B. Through which point is a line drawn parallel to A₅B, to meet AB at C?",
+     "hint": "AC must take 3 of the 5 steps.",
+     "opts": [
+      [
+       "A₂",
+       "GEO-SIM-DIV-PARWRONG"
+      ],
+      [
+       "A₄",
+       "GEO-SIM-DIV-PARWRONG"
+      ],
+      [
+       "A₃",
+       null
+      ],
+      [
+       "A₅",
+       "GEO-SIM-DIV-PARWRONG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A line segment AB of 7.2 cm is divided at C so that AC : CB = 5 : 3 (Exercise 8.1 item 9). How long are AC and CB?",
+     "hint": "Each part is 7.2 ÷ (5 + 3) = 0.9 cm long; take 5 of them and 3 of them.",
+     "check": "isclose(7.2*5/8, 4.5) and isclose(7.2*3/8, 2.7) and isclose(7.2/5, 1.44) and isclose(7.2/3, 2.4) and isclose(7.2*5/3, 12) and isclose(7.2*3/5, 4.32)",
+     "opts": [
+      [
+       "AC = 2.7 cm and CB = 4.5 cm",
+       "GEO-SIM-DIV-PARWRONG"
+      ],
+      [
+       "AC = 1.44 cm and CB = 2.4 cm",
+       "GEO-SIM-DIV-LENGTH"
+      ],
+      [
+       "AC = 12 cm and CB = 4.32 cm",
+       "GEO-SIM-DIV-LENGTH"
+      ],
+      [
+       "AC = 4.5 cm and CB = 2.7 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In the construction that divides AB in the ratio 3 : 2, why is AC : CB = 3 : 2?",
+     "hint": "Look at triangle AA₅B and the line A₃C.",
+     "opts": [
+      [
+       "Because the ray AX makes an angle of 30° with AB.",
+       "GEO-SIM-DIV-EQUALSTEP"
+      ],
+      [
+       "Because A₃ is joined to B.",
+       "GEO-SIM-DIV-JOINWRONG"
+      ],
+      [
+       "Because A₃C ∥ A₅B, the basic proportionality theorem in ΔAA₅B gives AC/CB = AA₃/A₃A₅ = 3/2.",
+       null
+      ],
+      [
+       "Because three points were marked on AX.",
+       "GEO-SIM-DIV-POINTS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In this construction, how long must the steps AA₁, A₁A₂, A₂A₃, ... on the ray AX be?",
+     "hint": "The theorem needs the pieces on AX in the ratio m : n.",
+     "opts": [
+      [
+       "All equal, of any convenient length",
+       null
+      ],
+      [
+       "Exactly 1 cm each",
+       "GEO-SIM-DIV-EQUALSTEP"
+      ],
+      [
+       "3 cm and 2 cm, one after the other",
+       "GEO-SIM-DIV-EQUALSTEP"
+      ],
+      [
+       "Any lengths, as long as there are five of them",
+       "GEO-SIM-DIV-EQUALSTEP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A segment AB of 9 cm is divided in the ratio 4 : 5 by this construction, giving the point C. How long is AC?",
+     "hint": "AC is 4 parts out of 4 + 5 = 9 parts.",
+     "check": "9*4/9 == 4 and 9*5/9 == 5 and 9*4/5 == 7.2 and 9/4 == 2.25",
+     "opts": [
+      [
+       "5 cm",
+       "GEO-SIM-DIV-PARWRONG"
+      ],
+      [
+       "4 cm",
+       null
+      ],
+      [
+       "7.2 cm",
+       "GEO-SIM-DIV-LENGTH"
+      ],
+      [
+       "2.25 cm",
+       "GEO-SIM-DIV-LENGTH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Sudha wants to divide AB in the ratio 2 : 5. She marks A₁ to A₇, joins A₇B, but draws the parallel through A₅. In what ratio has she divided AB?",
+     "hint": "AC/CB = AA₅/A₅A₇.",
+     "check": "7 - 5 == 2 and 2 + 5 == 7",
+     "opts": [
+      [
+       "2 : 5, because the order of the points does not matter",
+       "GEO-SIM-DIV-PARWRONG"
+      ],
+      [
+       "5 : 7",
+       "GEO-SIM-DIV-LENGTH"
+      ],
+      [
+       "The construction fails, because A₇ should not be joined to B",
+       "GEO-SIM-DIV-JOINWRONG"
+      ],
+      [
+       "5 : 2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "To divide AB in the ratio 3 : 4, how many steps are marked, which point is joined to B, and through which point is the parallel drawn?",
+     "hint": "m + n steps; join the last; parallel through the m-th.",
+     "check": "3 + 4 == 7",
+     "opts": [
+      [
+       "7 steps; join A₃ to B; parallel through A₇",
+       "GEO-SIM-DIV-JOINWRONG"
+      ],
+      [
+       "4 steps; join A₄ to B; parallel through A₃",
+       "GEO-SIM-DIV-POINTS"
+      ],
+      [
+       "7 steps; join A₇ to B; parallel through A₄",
+       "GEO-SIM-DIV-PARWRONG"
+      ],
+      [
+       "7 steps; join A₇ to B; parallel through A₃",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "To divide AB = 10 cm in the ratio 3 : 2, Kiran marks A₁ to A₅, joins A₅B, but draws the parallel through A₂, meeting AB at C. What has she got?",
+     "hint": "AC/CB = AA₂/A₂A₅. Compare with the point she wanted.",
+     "check": "10*2/5 == 4 and 10*3/5 == 6 and 6 - 4 == 2",
+     "opts": [
+      [
+       "AC : CB = 3 : 2, because the parallel may go through any marked point",
+       "GEO-SIM-DIV-PARWRONG"
+      ],
+      [
+       "AC : CB = 2 : 3, so AC = 4 cm, 2 cm short of the right point (AC = 6 cm)",
+       null
+      ],
+      [
+       "AC = 2 cm, because A₂ means 2 cm",
+       "GEO-SIM-DIV-LENGTH"
+      ],
+      [
+       "Nothing: the parallel must go through A₅, so C is B",
+       "GEO-SIM-DIV-JOINWRONG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Rani divides a 7.2 cm segment AB in the ratio 5 : 3. She marks A₁ to A₅ on AX, joins A₅B and draws the parallel through A₃. Which judgement is correct?",
+     "hint": "How many steps does 5 : 3 need?",
+     "check": "5 + 3 == 8 and isclose(7.2*5/8, 4.5) and isclose(7.2*3/5, 4.32)",
+     "opts": [
+      [
+       "Rani is wrong: she needs 5 + 3 = 8 steps, must join A₈B and draw the parallel through A₅; then AC = 4.5 cm.",
+       null
+      ],
+      [
+       "Rani is right.",
+       "GEO-SIM-DIV-POINTS"
+      ],
+      [
+       "Rani is wrong only because AX must be drawn at 90° to AB.",
+       "GEO-SIM-DIV-EQUALSTEP"
+      ],
+      [
+       "Rani is wrong: she should join A₃B and draw the parallel through A₅.",
+       "GEO-SIM-DIV-JOINWRONG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A segment AB is divided by this construction so that AC : CB = 3 : 5. AC = 2.4 cm. Find AB.",
+     "hint": "Each part is 2.4 ÷ 3. AB has 3 + 5 parts.",
+     "check": "isclose(2.4/3*8, 6.4) and isclose(2.4*5/3, 4) and isclose(2.4*8/5, 3.84) and isclose(2.4*3, 7.2)",
+     "opts": [
+      [
+       "4 cm",
+       "GEO-SIM-DIV-LENGTH"
+      ],
+      [
+       "3.84 cm",
+       "GEO-SIM-DIV-PARWRONG"
+      ],
+      [
+       "6.4 cm",
+       null
+      ],
+      [
+       "7.2 cm",
+       "GEO-SIM-DIV-LENGTH"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
