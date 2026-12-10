@@ -61,7 +61,7 @@ and Social Studies wait for the textbooks from the school.
 | 9 Tangents and Secants to a Circle | A | 9.1.1a, 9.2a, 9.2b, 9.2.2a | drafted (48) |
 | 9 Tangents and Secants to a Circle | B | 9.2.1a, 9.3a, 9.3b, 9.3.1a | drafted (48) |
 | 9 Tangents and Secants to a Circle | C | 9.3c-9.3e | drafted (36) |
-| 9 Tangents and Secants to a Circle | D | 9.4a, 9.4.1a-9.4.1c | to do |
+| 9 Tangents and Secants to a Circle | D | 9.4a, 9.4.1a-9.4.1c | drafted (48) |
 | 10 Mensuration | - | topic list not made yet | to do |
 | 11 Trigonometry | - | topic list not made yet | to do |
 | 12 Applications of Trigonometry | - | topic list not made yet | to do |
@@ -101,6 +101,8 @@ and Social Studies wait for the textbooks from the school.
 | 10 Natural resources | - | topic list not made yet | to do |
 
 ## Run log (newest first; one line per run: date, block, questions, anything a person must look at)
+
+- 2026-12-10: Maths Ch 9 Block D (secant, chord, minor and major segment, semicircle and pictures made of known shapes; area of a sector and the minute hand; area of a segment = sector - triangle, Example 1 and the major segment; combined figures: Example 2, the hexagon table top, the wipers and Exercise 9.3 items 4 to 8 asked in words), 48 questions. Chapter 9 is now fully drafted: 180 questions, none loaded, none read by a teacher. Blind solve by a separate agent agreed 48 of 48; it found two rounding points (Example 2 now 161.54; Example 3 now says to round the hexagon as the book does), three questions that gave away another's answer (given new numbers or reworded), one question that needed the washbasin picture (now in words) and one Evaluate question whose right option was the only reasoned one (fixed). A PERSON MUST LOOK: no answers are printed for the Do This items or Exercise 9.3 (worked out here); the figures of Exercise 9.3 items 4 to 8 cannot be read online, so the shaded region is said in words as we take it to be (hold a question back if the book shades a different one); Example 2's printed 161.53 rounds to 161.54. See the seven points for a teacher under "Block D briefs" in `briefs/class10_mathematics_ch09.md`. Next is Chapter 10 (Mensuration), which needs its topic list first.
 
 - 2026-12-10: Maths Ch 9 Block C (angles: the centre on the bisector, ∠PAQ = 2∠OPQ, the tangents and the angle at the centre adding to 180°, Example 1; concentric circles: the chord touching the smaller circle is bisected; quadrilaterals and triangles around a circle: AB + CD = BC + DA, the rhombus, tangent pieces, parallel tangents), 36 questions. Chapter 9 has 132 questions so far; Block D (areas of sectors and segments) is left. Blind solve by a separate agent agreed 36 of 36; in four 'why' or 'which judgement' questions the right option was the only reasoned one, so the wrong options were rewritten with reasons, and one answer that repeated a given length was given new numbers. A PERSON MUST LOOK: no answers are printed for Exercise 9.2 or the Optional Exercise (worked out here: 70°, 50°, 90°, 8 cm, AB = 15 and AC = 9, TP = 20/3); Exercise 9.2 item 4 needs Heron's formula and Optional item 2 needs similar triangles; two questions go beyond the book. See the seven points for a teacher under "Block C briefs" in `briefs/class10_mathematics_ch09.md`. This run did Blocks A, B and C of Chapter 9.
 
