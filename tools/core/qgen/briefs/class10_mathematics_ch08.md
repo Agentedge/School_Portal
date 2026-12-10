@@ -36,11 +36,11 @@ Do This and Try This items or the Optional Exercise; only the worked examples ha
 | A | 2 | 8.2b | Similar polygons need both conditions: corresponding angles equal AND corresponding sides in the same ratio; square and rectangle, square and rhombus (activity and Think and Discuss p. 197, Do This item 2 (iii)) | 12 questions drafted |
 | A | 3 | 8.2c | Scale factor: the ratio of corresponding sides; enlargement and reduction; finding a missing side; angles do not change (pp. 196, 199; Think and Discuss on blueprints) | 12 questions drafted |
 | A | 4 | 8.3a | Similar triangles: corresponding vertices, writing ΔABC ~ ΔDEF in the right order, equal angles and equal ratios; the tree and the mirror; K > 1, K = 1, K < 1 (pp. 195, 199) | 12 questions drafted |
-| B | 5 | 8.3.1a | Basic proportionality theorem (Theorem 8.1): DE ∥ BC gives AD/DB = AE/EC; finding a segment (activity p. 200, Example 1) | to do |
-| B | 6 | 8.3.1b | Other forms of the theorem (AD/AB = AE/AC, DB/AB = EC/AC) and equations in x (Example 2, Do This p. 204) | to do |
-| B | 7 | 8.3.1c | The converse (Theorem 8.2): is EF parallel to QR? The mid-point results (Try This p. 202 item 1; Exercise 8.1 items 1, 4 and 5) | to do |
-| B | 8 | 8.3.1d | The theorem in a trapezium and with chains of parallel lines: AO/OC = BO/OD, AE/ED = BF/FC (Examples 3 and 4; Exercise 8.1 items 2, 3, 6, 7 and 8, in words) | to do |
-| B | 9 | 8.3.2a | Dividing a line segment in a given ratio by construction (steps pp. 202-203; Exercise 8.1 item 9) | to do |
+| B | 5 | 8.3.1a | Basic proportionality theorem (Theorem 8.1): DE ∥ BC gives AD/DB = AE/EC; finding a segment (activity p. 200, Example 1) | 12 questions drafted |
+| B | 6 | 8.3.1b | Other forms of the theorem (AD/AB = AE/AC, DB/AB = EC/AC) and equations in x (Example 2, Do This p. 204) | 12 questions drafted |
+| B | 7 | 8.3.1c | The converse (Theorem 8.2): is EF parallel to QR? The mid-point results (Try This p. 202 item 1; Exercise 8.1 items 1, 4 and 5) | 12 questions drafted |
+| B | 8 | 8.3.1d | The theorem in a trapezium and with chains of parallel lines: AO/OC = BO/OD, AE/ED = BF/FC (Examples 3 and 4; Exercise 8.1 items 2, 3, 6, 7 and 8, in words) | 12 questions drafted |
+| B | 9 | 8.3.2a | Dividing a line segment in a given ratio by construction (steps pp. 202-203; Exercise 8.1 item 9) | 12 questions drafted |
 | C | 10 | 8.4a | AA (AAA) criterion: equal angles, the third angle from the angle sum, finding the correspondence (activity 40°, 60°, 80°; Theorem 8.3 and the note, pp. 207-208) | to do |
 | C | 11 | 8.4b | SSS criterion: sides in the same ratio, matching shortest with shortest (activity 3, 6, 8 and 4.5, 9, 12; Theorem 8.4) | to do |
 | C | 12 | 8.4c | SAS criterion: the equal angle must lie between the two proportional sides (activity 2 cm, 50°, 4 cm and 3 cm, 50°, 6 cm; Theorem 8.5) | to do |
@@ -61,6 +61,7 @@ Do This and Try This items or the Optional Exercise; only the worked examples ha
 | G | 27 | 8.7a | Statements: negation, converse, proof by contradiction (section 8.7) | to do |
 
 At 5 Easy + 4 Medium + 3 Hard, 27 topics are 324 questions: A 48, B 60, C 60, D 36, E 36, F 48, G 36.
+Drafted so far: A (48) and B (60), 108 questions. None is loaded and none has been read by a teacher.
 No topic is blocked for pictures so far: every topic can be asked in words. If a later block finds that its items need
 the picture to make sense, that topic is marked blocked then. Not used at all: the stretched car pictures (p. 196), Try
 This 1 and 2 of section 8.4 (eight and six figure pairs whose numbers are only in the pictures, p. 211), the Try This
@@ -162,3 +163,84 @@ For a teacher to confirm from the printed book:
 - Medium tests: ∠C from ∠A = 50°, ∠E = 60°; YZ and XZ; ΔABC ~ ΔQRP; 40°, 60°, 80° in another order.
 - Hard tests: DE when the perimeter is 30; judging Sameer's ratio; the shortest side when the longest is 8.
 - Named mistakes: CORR, INVERT, CONG, SIDESONLY, ADD.
+
+## Block B briefs
+
+Textbook facts used (pp. 199-207): the ruled-paper activity (a line along a ruled line cuts AB at P and AC at Q, and
+AP/PB = AQ/QC because the ruled lines are parallel to BC); Theorem 8.1 and its proof (areas of ADE, BDE and CDE; BDE and
+CDE have the same base DE and lie between the same parallels); the activity on angle XAY (1 cm steps on AX, 2 cm steps
+on AY); Theorem 8.2 and its proof by contradiction (DE₁ ∥ BC, E and E₁ coincide); Try This item 1 (i) PE = 3.9,
+EQ = 3, PF = 3.6, FR = 2.4 and (ii) PE = 4, QE = 4.5, PF = 8, RF = 9; dividing a segment in the ratio 3 : 2 (ray AX at
+an acute angle, five equal steps A₁ to A₅, join A₅B, a parallel through A₃); Example 1 (AD/DB = 3/5, AC = 5.6 cm:
+AE = 2.1 cm); Example 2 (LM ∥ AB, AL = x - 3, AC = 2x, BM = x - 2, BC = 2x + 3: x = 9); Do This item 2 (AD = x,
+DB = x - 2, AE = x + 2, EC = x - 1); Example 3 (AO/BO = CO/DO gives a trapezium; a line through O parallel to AB);
+Example 4 (trapezium, EF ∥ AB, AE/ED = BF/FC; join AC); Exercise 8.1 items 1, 2, 3, 4, 5, 7, 8 and 9.
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Try This item 1, the Do This items on p. 204 or Exercise 8.1. The answers used
+   here are worked out and recomputed by the checker: Try This (i) not parallel (1.3 and 1.5), (ii) parallel (8/9 and
+   8/9); Do This item 2: x = 4; Exercise 8.1 item 9: 4.5 cm and 2.7 cm.
+2. Try This item 1 (iii) (PQ = 1.28, PR = 2.56, PE = 1.8, PF = 3.6) cannot be right as printed online: PE is longer than
+   PQ. It is not used. Try This item 2 and Do This item 1 need their figures and are not used.
+3. Example 2 loses its minus signs online; it is read from its working ((x - 3)(x + 5) = (x - 2)(x + 3), x = 9).
+4. Exercise 8.1 items 2, 3 and 7 have figures in the book. They are asked in words with our own numbers (8.3.1d
+   questions 8 and 9, 8.3.1c question 12); please check that the words describe the book's figures. Item 7 is placed
+   with O inside triangle PQR.
+5. The online copy prints Exercise 8.1 item 8 with an unclear fraction; the result used is AO/OC = BO/OD (the same as
+   AO/BO = CO/DO).
+6. Our own numbers, all recomputed: 2, 3, 4; AD/DB = 2/3 with AC = 10; 1.5, 3, 1; 4, 6, 4.5; AB = 12, AD = 4, AC = 9;
+   Kavya's 3, 4, 4.5; 2, 6, 12; AD = 3, AB = 9, AC = 12; AD/AB = 2/5 with AC = 15; x + 1, 3x - 1, x + 3, 3x + 4;
+   4, 10, 6; x, 2, x + 2, x - 1; Hari's 2, 6, 3; x - 1, 4, 5, x - 2; 2, 3, 3, 4.5; 5, 4, 6, 5; 10, 4, 15, 6; 70°; Asha's
+   2.4, 3.6, 2, 3; O with 2, 3, 4, 3; the trapezium numbers 6, 4, 9 and 3, 2, 4.5 and 4, 6, 5, 7.5 and 3, 5, 12 and
+   15, 9, 10 and Lalitha's 3, 6, 2, 4 and 2, 3, 10; AL = 2, LC = 3, AB = 10, AD = 7.5; BE = 6, EC = 3; 9 cm in 4 : 5;
+   Sudha's 2 : 5; 3 : 4; Kiran's 10 cm; Rani's 7.2 cm; AC = 2.4 cm in 3 : 5. The names are ours.
+7. 8.3.1c question 10 (Exercise 8.1 item 1) and 8.3.1c question 11 (Asha: AD/AE = DB/EC is the same test) go a step
+   beyond the book's words; the reasoning is in their hints.
+8. The blind solver (a separate agent, without the key) agreed with the key on 60 of 60. It found one question with two
+   defensible options (8.3.2a question 4 asked for "the two parts" without an order; it now asks for AC and CB). Its
+   wording points were taken: 8.3.1c question 12 now puts O inside triangle PQR; 8.3.1d question 9 says "Join AE"
+   first; 8.3.1d question 6 has a fuller hint. The changed questions were solved again here, not by the agent.
+9. Questions that give away one another (the quiz picker must not serve them in one sitting): 8.3.1b question 6 with
+   question 10 (Example 2); 8.3.2a question 4 with question 11 (7.2 cm in 5 : 3); 8.3.2a questions 1, 2, 3 and 5 with
+   each other (the number of steps, the point joined to B, the point the parallel goes through); 8.3.1a question 6 with
+   8.3.1b question 1 (the forms of the theorem); 8.3.1d question 1 with question 10 (AO/OC = BO/OD).
+
+### 8.3.1a Basic proportionality theorem
+- Core idea: a line parallel to one side of a triangle cuts the other two sides in the same ratio: DE ∥ BC gives AD/DB = AE/EC.
+- Must know: top piece over bottom piece on both sides; the line must be parallel; the pieces are not halves unless D is a mid-point; work out a piece, then add if the whole side is asked; the proof compares the areas of ADE, BDE and CDE.
+- Easy tests: the statement, the true ratio, EC from 2, 3, 4, AE from AD/DB = 2/3 and AC = 10, why ΔBDE and ΔCDE have equal areas.
+- Medium tests: Example 1, AC from 1.5, 3, 1, AB from 4, 6, 4.5, the ruled-paper activity.
+- Hard tests: EC from AB, AD and AC; judging Kavya; AQ and QC from 2, 6, 12.
+- Named mistakes: WHOLE, FLIP, PARALLEL, DIFF, SEGEQ, STOP.
+
+### 8.3.1b Other forms and equations in x
+- Core idea: DE ∥ BC also gives AD/AB = AE/AC and DB/AB = EC/AC; with lengths in x, the equal ratios give an equation.
+- Must know: piece over piece or piece over whole on both sides, never mixed; the remaining piece is the whole minus the known piece; cross-multiply and expand with care; a root that makes a length zero or negative is thrown out.
+- Easy tests: AD/AB = AE/AC, DB/AB = EC/AC, AE from 3, 9, 12, Do This item 2, EC from AD/AB = 2/5.
+- Medium tests: Example 2, AB with x + 1 and 3x - 1, AC from 4, 10, 6, x from x/2 = (x + 2)/(x - 1).
+- Hard tests: LC and MC in Example 2, judging Hari, x, AB and AC with a root to throw out.
+- Named mistakes: MIXFORM, LC, CROSS, NEGROOT, FLIP.
+
+### 8.3.1c The converse
+- Core idea: if a line divides two sides of a triangle in the same ratio, it is parallel to the third side (Theorem 8.2).
+- Must know: compare AD/DB with AE/EC exactly, not roughly; ratios, not differences; the line joining the mid-points of two sides is parallel to the third side; a line through the mid-point of one side parallel to another bisects the third.
+- Easy tests: the statement, Try This (ii) and (i), the line joining mid-points, the line through a mid-point.
+- Medium tests: 2, 3, 3, 4.5; 5, 4, 6, 5; 10, 4, 15, 6; the proof by contradiction.
+- Hard tests: Exercise 8.1 item 1 with ∠PRQ = 70°, judging Asha, Exercise 8.1 item 7 with numbers.
+- Named mistakes: MIXRATIO, ROUND, REVERSE, MIDONE, WHATCONC, DIFF.
+
+### 8.3.1d Trapeziums and chains of parallel lines
+- Core idea: in a trapezium with AB ∥ DC the diagonals cut each other in the same ratio (AO/OC = BO/OD), and a line EF ∥ AB cuts the legs in the same ratio (AE/ED = BF/FC); the converse gives a trapezium.
+- Must know: pair the pieces in order; the diagonals of a trapezium do not bisect each other; work through a triangle (join AC), do not copy lengths across; equal ratios of the diagonal pieces give AB ∥ DC.
+- Easy tests: AO/OC = BO/OD, OD from 6, 4, 9, AE/ED = BF/FC, why AC is joined, FC from 3, 2, 4.5.
+- Medium tests: the converse with 4, 6, 5, 7.5; BO and OD from 3, 5, 12; Exercise 8.1 item 2 with numbers; Exercise 8.1 item 3 with numbers.
+- Hard tests: OD from AC, AO and BD; judging Lalitha; BF and FC from 2, 3, 10.
+- Named mistakes: DIAGPAIR, WHICHPAR, HALF, SKIP, WHOLE, DIFF.
+
+### 8.3.2a Dividing a segment in a ratio by construction
+- Core idea: to cut AB in m : n, mark m + n equal steps on a ray AX, join the last point to B, and draw a parallel through the m-th point; the basic proportionality theorem gives the ratio.
+- Must know: m + n steps, equal but of any length; join the last point; the parallel through the m-th point; each part is AB × m/(m + n) and AB × n/(m + n).
+- Easy tests: the number of steps for 3 : 2, the point joined to B, the point for the parallel, 7.2 cm in 5 : 3, why it works.
+- Medium tests: the steps must be equal, 9 cm in 4 : 5, Sudha's parallel through A₅, the plan for 3 : 4.
+- Hard tests: Kiran's parallel through A₂, judging Rani, AB from AC = 2.4 cm in 3 : 5.
+- Named mistakes: POINTS, JOINWRONG, PARWRONG, EQUALSTEP, LENGTH.

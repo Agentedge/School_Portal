@@ -52,7 +52,7 @@ and Social Studies wait for the textbooks from the school.
 | 7 Coordinate Geometry | E | 7.8a, 7.8b, 7.8.1a, 7.8.2a | drafted (48) |
 | 7 Coordinate Geometry | F | 7.9a, 7.9.1a, 7.9.2a, 7.9.2b | drafted (48) |
 | 8 Similar Triangles | A | 8.2a-8.2c, 8.3a | drafted (48) |
-| 8 Similar Triangles | B | 8.3.1a-8.3.1d, 8.3.2a | to do |
+| 8 Similar Triangles | B | 8.3.1a-8.3.1d, 8.3.2a | drafted (60) |
 | 8 Similar Triangles | C | 8.4a-8.4e | to do |
 | 8 Similar Triangles | D | 8.4f-8.4h | to do |
 | 8 Similar Triangles | E | 8.5a-8.5c | to do |
@@ -98,6 +98,8 @@ and Social Studies wait for the textbooks from the school.
 | 10 Natural resources | - | topic list not made yet | to do |
 
 ## Run log (newest first; one line per run: date, block, questions, anything a person must look at)
+
+- 2026-12-10: Maths Ch 8 Block B (the basic proportionality theorem and why its proof works; its other forms and equations in x; the converse and the mid-point results; trapeziums and chains of parallel lines; dividing a segment in a ratio by construction), 60 questions. Chapter 8 has 108 questions so far; Blocks C to G are left. Blind solve by a separate agent agreed 60 of 60; it found one question with two defensible options (8.3.2a question 4, now fixed) and three wording points (fixed). A PERSON MUST LOOK: no answers are printed for Try This item 1, the Do This items on p. 204 or Exercise 8.1 (the answers used are worked out here); Try This item 1 (iii) is misprinted online (PE longer than PQ) and is not used; Example 2 loses its minus signs online and is read from its working; Exercise 8.1 items 2, 3 and 7 have figures and are asked in words with our own numbers. See the nine points for a teacher under "Block B briefs" in `briefs/class10_mathematics_ch08.md`.
 
 - 2026-12-10: Maths Ch 8 (Similar Triangles) topic list made (27 topics, 7 blocks, none blocked for pictures so far; items whose numbers are only in a figure are left out) and Block A (similar and congruent figures; similar polygons need equal angles and sides in the same ratio; scale factor; similar triangles and the order of the vertices), 48 questions. Blind solve by a separate agent agreed 48 of 48; its wording points were fixed (8.3a question 3, 8.2b question 9, 8.2c question 11) and the 8.2c key no longer repeats in a pattern. A PERSON MUST LOOK: the online copy prints no answers for the Do This and Think and Discuss items on pp. 196-198 (the answers used follow from the book's definition); the book has no worked example with numbers for the scale factor, so every number in 8.2c and 8.3a is ours; Do This item 1 (iv) says "corresponding sides equal" where "proportional" is probably meant (not used). See the eight points for a teacher under "Block A briefs" in `briefs/class10_mathematics_ch08.md`. Blocks B to G are left.
 
