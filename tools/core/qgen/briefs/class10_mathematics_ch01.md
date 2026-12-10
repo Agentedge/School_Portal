@@ -114,6 +114,10 @@ Two things for a teacher to confirm from the printed book: (1) the rule "decimal
 of 2 and 5" is used in topic 1.2.1c as a consequence of the book's method; one generated hint calls it "the theorem
 from the textbook"; (2) Exercise 1.3 item 4 was garbled in the online copy and is taken as 43.123456789,
 0.120120012000120000... and 43.123456789 recurring.
+Added in the back-check (10 Dec 2026), recorded here and in the batch file, not in the briefs JSON: 1.2.1c
+NUM-REAL-PLACES-DIFF (takes the difference of the powers of 2 and 5 as the number of places); 1.2.2b NUM-REAL-RTOF-DENOM
+(thinks the denominator of a terminating decimal can have primes other than 2 and 5). The descriptions of
+NUM-REAL-REC-BLOCK and NUM-REAL-REC-DIV were sharpened in the batch file (see Back-check).
 
 ## Block D briefs
 
@@ -244,3 +248,21 @@ For a teacher to confirm from the printed book (the online copy loses many symbo
 - 1.2e q3 A, q6 B, q7 B, q10 A, q11 C: tag NEEDFIVE to a new named mistake NUM-REAL-FTA-EXPFIVE (CON): thinks an exponent of 5 or a multiple of 5 brings in the factor 5. NEEDFIVE (forgetting that both 2 and 5 are needed) does not lead to these options.
 - Kept: 1.2a q7 C (5 × 11 × 91) stays PRIMECOMP, though the agent said NONPRIME. 91 is the number students most often take for a prime, so the misjudgement is the cause; B (5 × 7 × 143) carries NONPRIME.
 - Kept: 1.2b q7 D (HCF 18 for 306 and 657) stays ALLPRIMES, though the agent said CALC. 18 = 2 × 3² is the HCF with the non-common prime 2 added, which is what ALLPRIMES describes.
+
+### Block C (10 Dec 2026): blind solve 60 of 60 (first solve by a separate Claude agent); tag check 162 of 180, 14 options or tags changed
+- 1.2.1b q3 C (17/24): tag FACTOR to ANY25. 24 = 2³ × 3 is factorised correctly; choosing it means accepting the 2 despite the 3.
+- 1.2.1b q9 C: option "terminates only if the powers of 2 and 5 are equal" (no named mistake) replaced by "Nothing is wrong: both 2 and 5 are there, and that is enough" (BOTH). The keyed answer D was reworded to say that the conclusion happens to be right (27/150 = 9/50) while the reason is wrong, as the solver pointed out; its meaning is unchanged.
+- 1.2.1b q10 D: option k = 13 (no named mistake) replaced by "No such k exists, because 360 always keeps its factor 3" (NOREDUCE: does not see that k can cancel the 3s).
+- 1.2.1c q1 B (0.035): tag CALC to SUM. 20 = 2² × 5 gives 2 + 1 = 3 places, so 35 written to 3 places.
+- 1.2.1c q1 D (0.7): tag CALC to ONESIDE. 7/10 changes only the denominator.
+- 1.2.1c q2 D (2 places for 2³ × 5): new named mistake NUM-REAL-PLACES-DIFF (CON): takes the difference of the powers (the power of the multiplier still needed) as the number of places.
+- 1.2.1c q5 D: option "n × m places" replaced by "the difference of n and m places" (DIFF). No named mistake multiplies the powers.
+- 1.2.1c q8 C: option 10 (2 × 5, no named mistake) replaced by 3 (DIFF: 5 - 2).
+- 1.2.1c q10 C: option k = 3 (MIN cannot give it) replaced by "No such k: the number of places can be at most 3" (MIN: min(3, k) can never be 4).
+- 1.2.1c q10 D (k = 7): tag CALC to DIFF. Places = k - 3 = 4 gives k = 7.
+- 1.2.2a: descriptions sharpened. BLOCK now says a wrong block length makes a digit position counted wrongly; DIV now says "counts one place off". So q7 B (4) and q11 A (1) stay BLOCK: a 7-digit block gives the 6th digit 4 for position 20 and the 1st digit 1 for position 50. The off-by-one options (q7 A, q11 B) stay DIV.
+- 1.2.2b q1 D: option 9 (no named mistake) replaced by 10000 (TENS: clears the four digits shown as if the decimal ended).
+- 1.2.2b q3 B: option 0.125 (a terminating decimal; no mistake of this topic calls it irrational) replaced by 1.2777... (NONREC: a recurring decimal taken as not rational).
+- 1.2.2b q5 A and D: new named mistake NUM-REAL-RTOF-DENOM (CON): mixes up the rules and thinks a terminating decimal's denominator can have other primes. They were tagged NONREC and CALC, which do not lead there. The answer space is small, so both carry it.
+- Kept: 1.2.2a q2 D (0.18 as the repeating block) stays TERMINATES, though the agent said BLOCK. The digits of the block are right; the option is the decimal cut off after one block, as if it ended.
+- Kept: 1.2.2a q4 B ("non-terminating recurring, with block 4") stays BLOCK, though the agent said NOREDUCE. A already carries NOREDUCE; B reads 0.4 as 0.444..., a block where there is none.

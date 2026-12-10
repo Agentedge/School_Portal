@@ -13,7 +13,7 @@ so the run does both checks on it; on every other block it does the tag check on
 |---|---|---|---|---|---|---|---|
 | Mathematics | 1 Real Numbers | A | `class10_mathematics_ch01_blockA.json` | 36 | 108 | solve too + tags | checked (tags 97 of 108 agree; 10 fixed; solve 36 of 36) |
 | Mathematics | 1 Real Numbers | B | `class10_mathematics_ch01_blockB.json` | 60 | 180 | solve too + tags | checked (tags 158 of 180 agree; 20 fixed; solve 60 of 60) |
-| Mathematics | 1 Real Numbers | C | `class10_mathematics_ch01_blockC.json` | 60 | 180 | solve too + tags | to do |
+| Mathematics | 1 Real Numbers | C | `class10_mathematics_ch01_blockC.json` | 60 | 180 | solve too + tags | checked (tags 162 of 180 agree; 14 fixed; solve 60 of 60) |
 | Mathematics | 1 Real Numbers | D | `class10_mathematics_ch01_blockD.json` | 48 | 144 | solve too + tags | to do |
 | Mathematics | 1 Real Numbers | E | `class10_mathematics_ch01_blockE.json` | 72 | 216 | tags | to do |
 | Mathematics | 2 Sets | A | `class10_mathematics_ch02_blockA.json` | 60 | 180 | tags | to do |
@@ -75,6 +75,7 @@ so the run does both checks on it; on every other block it does the tag check on
 
 ## Run log (newest first; one line per block: date, block, results, what was fixed, anything a person must look at)
 
+- 2026-12-10: Maths Ch 1 Block C. Blind solve 60 of 60. Tag check 162 of 180; 14 options or tags changed: 7 tags corrected, 7 options replaced, 2 new named mistakes (PLACES-DIFF, RTOF-DENOM), 1 keyed answer reworded (1.2.1b q9, meaning unchanged); 2 descriptions sharpened, 2 tags kept with reasons. More than 10 changes: a teacher should look at 1.2.1c q10 and 1.2.2b q5 first.
 - 2026-12-10: Maths Ch 1 Block B. Blind solve 60 of 60. Tag check 158 of 180; 20 changed: 10 tags corrected, 10 options replaced (in 6 questions; 1.2b q10 was reworked), 3 new named mistakes (HCF-ATLEAST, HCF-PRODUCT, FTA-EXPFIVE). More than 10 changes: a teacher should look at 1.2a q12, 1.2b q10 and 1.2c q10 first.
 - 2026-12-10: Maths Ch 1 Block A. Blind solve 36 of 36. Tag check 97 of 108; 10 changed: 5 tags corrected, 3 options replaced (no named mistake led to them), 2 new named mistakes (EUC-DROPREM, FORM-DROPCONST). Nothing for a person beyond the usual teacher review.
 
