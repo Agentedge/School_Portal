@@ -1,0 +1,1023 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 11,
+ "chapter_name": "Trigonometry",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), Examples 1 and 3 (pp. 279-281), Exercise 11.1 items 2, 4, 5, 7 and 8 (p. 281), the Do This on p. 294 and section 11.3.1 (p. 282). The online copy loses many root, theta and square signs (Exercise 11.1 item 8 prints 'tan A = 3' with the root sign lost) and prints no answers for Exercise 11.1 or the Do This (the answers used are worked out here). The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "B - from one ratio to the others, values of expressions, the ratios of 45 degrees",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "11.2.1c",
+   "seq": 5,
+   "name": "From one ratio to all the others: Example 1 (tan A = 3/4); Exercise 11.1 items 2, 4 and 5; the Do This on p. 294 (pp. 279-281, 294)",
+   "mistakes": [
+    {
+     "code": "TRIG-ONE-PYTH",
+     "short": "CE",
+     "text": "Finds the third side wrongly: adds or subtracts the two numbers, or adds the squares when the hypotenuse is one of them"
+    },
+    {
+     "code": "TRIG-ONE-SWAP",
+     "short": "CON",
+     "text": "Puts the two given numbers on the wrong sides of the triangle"
+    },
+    {
+     "code": "TRIG-ONE-WRONGRAT",
+     "short": "CON",
+     "text": "Uses the wrong pair of sides for the ratio asked (for example gives cos for sin, or cosec for sec)"
+    },
+    {
+     "code": "TRIG-ONE-NOFLIP",
+     "short": "SE",
+     "text": "Gives a reciprocal ratio (cosec, sec, cot) without turning the fraction over"
+    },
+    {
+     "code": "TRIG-ONE-COEF",
+     "short": "CE",
+     "text": "Handles a number in front of the ratio wrongly: from 3 tan A = 4 takes tan A = 3/4 or 12"
+    },
+    {
+     "code": "TRIG-ONE-KFIX",
+     "short": "CON",
+     "text": "Thinks the numbers in the given ratio are the actual side lengths, so a bigger triangle with the same angle would give other ratios"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 1 (pp. 279-280): tan A = 3/4, so the sides are BC = 3k and AB = 4k. What is the hypotenuse AC?",
+     "hint": "AC² = (3k)² + (4k)².",
+     "check": "sqrt(3**2 + 4**2) == 5 and 3 + 4 == 7 and 3**2 + 4**2 == 25",
+     "opts": [
+      [
+       "5k",
+       null
+      ],
+      [
+       "7k",
+       "TRIG-ONE-PYTH"
+      ],
+      [
+       "k x (square root of 7)",
+       "TRIG-ONE-PYTH"
+      ],
+      [
+       "25k",
+       "TRIG-ONE-PYTH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 1: tan A = 3/4 for an acute angle A. Find sin A.",
+     "hint": "Sides 3k and 4k give the hypotenuse 5k. sin A = opposite ÷ hypotenuse.",
+     "check": "sqrt(3**2 + 4**2) == 5 and 3 + 4 == 7",
+     "opts": [
+      [
+       "3/5",
+       null
+      ],
+      [
+       "4/5",
+       "TRIG-ONE-WRONGRAT"
+      ],
+      [
+       "3/7",
+       "TRIG-ONE-PYTH"
+      ],
+      [
+       "5/3",
+       "TRIG-ONE-NOFLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 1: tan A = 3/4 for an acute angle A. Find sec A.",
+     "hint": "sec A = hypotenuse ÷ adjacent side.",
+     "check": "sqrt(3**2 + 4**2) == 5 and 3 + 4 == 7",
+     "opts": [
+      [
+       "4/5",
+       "TRIG-ONE-NOFLIP"
+      ],
+      [
+       "5/3",
+       "TRIG-ONE-WRONGRAT"
+      ],
+      [
+       "7/4",
+       "TRIG-ONE-PYTH"
+      ],
+      [
+       "5/4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Do This (p. 294): sin C = 15/17 for an acute angle C. Find cos C.",
+     "hint": "Opposite 15, hypotenuse 17. The adjacent side is the square root of 17² - 15².",
+     "check": "sqrt(17**2 - 15**2) == 8 and 17 - 15 == 2",
+     "opts": [
+      [
+       "17/8",
+       "TRIG-ONE-NOFLIP"
+      ],
+      [
+       "8/17",
+       null
+      ],
+      [
+       "15/8",
+       "TRIG-ONE-WRONGRAT"
+      ],
+      [
+       "2/17",
+       "TRIG-ONE-PYTH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Do This (p. 294): tan x = 5/12 for an acute angle x. Find sec x.",
+     "hint": "Opposite 5, adjacent 12, so the hypotenuse is 13. sec x = hypotenuse ÷ adjacent.",
+     "check": "sqrt(5**2 + 12**2) == 13 and 5 + 12 == 17",
+     "opts": [
+      [
+       "12/13",
+       "TRIG-ONE-NOFLIP"
+      ],
+      [
+       "13/5",
+       "TRIG-ONE-WRONGRAT"
+      ],
+      [
+       "13/12",
+       null
+      ],
+      [
+       "17/12",
+       "TRIG-ONE-PYTH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 11.1 item 4: cos A = 12/13, where A is acute. Find sin A and tan A.",
+     "hint": "Adjacent 12, hypotenuse 13, so the opposite side is 5.",
+     "check": "sqrt(13**2 - 12**2) == 5 and 13 - 12 == 1",
+     "opts": [
+      [
+       "sin A = 1/13 and tan A = 1/12",
+       "TRIG-ONE-PYTH"
+      ],
+      [
+       "sin A = 5/13 and tan A = 5/12",
+       null
+      ],
+      [
+       "sin A = 5/13 and tan A = 12/5",
+       "TRIG-ONE-SWAP"
+      ],
+      [
+       "sin A = 5/12 and tan A = 5/13",
+       "TRIG-ONE-WRONGRAT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 11.1 item 5: 3 tan A = 4, where A is acute. Find sin A and cos A.",
+     "hint": "First divide by 3: tan A = 4/3. Then opposite 4, adjacent 3.",
+     "check": "isclose(3*(4/3), 4) and sqrt(3**2 + 4**2) == 5 and 3 + 4 == 7",
+     "opts": [
+      [
+       "sin A = 3/5 and cos A = 4/5",
+       "TRIG-ONE-COEF"
+      ],
+      [
+       "sin A = 4/7 and cos A = 3/7",
+       "TRIG-ONE-PYTH"
+      ],
+      [
+       "sin A = 4/5 and cos A = 5/3",
+       "TRIG-ONE-NOFLIP"
+      ],
+      [
+       "sin A = 4/5 and cos A = 3/5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Do This (p. 294): cosec theta = 25/7 for an acute angle theta. Find cot theta.",
+     "hint": "sin theta = 7/25, so the opposite side is 7 and the hypotenuse 25. cot = adjacent ÷ opposite.",
+     "check": "sqrt(25**2 - 7**2) == 24 and 25 - 7 == 18",
+     "opts": [
+      [
+       "7/24",
+       "TRIG-ONE-NOFLIP"
+      ],
+      [
+       "25/24",
+       "TRIG-ONE-WRONGRAT"
+      ],
+      [
+       "24/7",
+       null
+      ],
+      [
+       "18/7",
+       "TRIG-ONE-PYTH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 11.1 item 2: in triangle PQR, angle Q = 90°, PQ = 7 cm and PR = 25 cm. Find tan P and tan R.",
+     "hint": "QR² = 25² - 7². For P the opposite side is QR; for R it is PQ.",
+     "check": "sqrt(25**2 - 7**2) == 24 and 25 - 7 == 18",
+     "opts": [
+      [
+       "tan P = 24/7 and tan R = 7/24",
+       null
+      ],
+      [
+       "tan P = 7/24 and tan R = 24/7",
+       "TRIG-ONE-SWAP"
+      ],
+      [
+       "tan P = 18/7 and tan R = 7/18",
+       "TRIG-ONE-PYTH"
+      ],
+      [
+       "tan P = 24/25 and tan R = 7/25",
+       "TRIG-ONE-WRONGRAT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "sec A = 17/8 for an acute angle A. Which list gives sin A, tan A and cosec A, in that order?",
+     "hint": "sec A = hypotenuse ÷ adjacent, so the hypotenuse is 17 and the adjacent side 8. Find the opposite side.",
+     "check": "sqrt(17**2 - 8**2) == 15 and 17 - 8 == 9",
+     "opts": [
+      [
+       "8/17, 8/15, 17/8",
+       "TRIG-ONE-WRONGRAT"
+      ],
+      [
+       "15/17, 15/8, 15/17",
+       "TRIG-ONE-NOFLIP"
+      ],
+      [
+       "15/17, 15/8, 17/15",
+       null
+      ],
+      [
+       "9/17, 9/8, 17/9",
+       "TRIG-ONE-PYTH"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Example 1 gives tan A = 3/4. Ravi says: 'So the opposite side is 3 cm and the adjacent side 4 cm. In a bigger right triangle with the same angle A and opposite side 6 cm, sin A will be different.' Which judgement is right?",
+     "hint": "The book writes the sides as 3k and 4k. What is k here?",
+     "check": "isclose(6/10, 3/5) and 2*4 == 8 and sqrt(6**2 + 8**2) == 10",
+     "opts": [
+      [
+       "Ravi is right: with an opposite side of 6 cm, sin A becomes 6/5",
+       "TRIG-ONE-KFIX"
+      ],
+      [
+       "Ravi is wrong: the sides are 3k and 4k for any k; here k = 2, the hypotenuse is 10 cm and sin A = 6/10 = 3/5 again",
+       null
+      ],
+      [
+       "Ravi is right: sin A becomes 6/10, which is not the same as 3/5",
+       "TRIG-ONE-KFIX"
+      ],
+      [
+       "Ravi is wrong, but only because the hypotenuse must stay 5 cm",
+       "TRIG-ONE-KFIX"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Exercise 11.1 item 5: 3 tan A = 4. Lalitha writes tan A = 3/4 and gets sin A = 3/5. Which judgement is right?",
+     "hint": "What must be done to both sides of 3 tan A = 4 to get tan A alone?",
+     "check": "isclose(3*(4/3), 4) and sqrt(3**2 + 4**2) == 5 and 3 + 4 == 7",
+     "opts": [
+      [
+       "Lalitha is right: the 3 in front goes on top of the fraction",
+       "TRIG-ONE-COEF"
+      ],
+      [
+       "Lalitha is wrong: tan A = 3 x 4 = 12",
+       "TRIG-ONE-COEF"
+      ],
+      [
+       "Lalitha is wrong: tan A = 4/3, so sin A = 4/7",
+       "TRIG-ONE-PYTH"
+      ],
+      [
+       "Lalitha is wrong: dividing by 3 gives tan A = 4/3, so sin A = 4/5",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "11.2.1d",
+   "seq": 6,
+   "name": "Values of expressions from a given ratio: Example 3 (i) cos²θ + sin²θ and (ii) cos²θ - sin²θ; Exercise 11.1 items 7 (i) and 8 (pp. 280-281)",
+   "mistakes": [
+    {
+     "code": "TRIG-EXP-SQTOP",
+     "short": "CE",
+     "text": "Squares only the numerator (or only the denominator) of a ratio"
+    },
+    {
+     "code": "TRIG-EXP-NOSQ",
+     "short": "CE",
+     "text": "Forgets to square: works with cos θ - sin θ instead of cos²θ - sin²θ, or squares a difference instead of taking a difference of squares"
+    },
+    {
+     "code": "TRIG-EXP-SIGN",
+     "short": "CE",
+     "text": "Makes a sign error: (1 - sin θ)(1 + sin θ) taken as 1 + sin²θ, or a minus turned into a plus"
+    },
+    {
+     "code": "TRIG-EXP-SWAPSC",
+     "short": "CON",
+     "text": "Uses the wrong ratio for an angle: mixes sin and cos, or takes sin C = sin A for the two acute angles of one triangle"
+    },
+    {
+     "code": "TRIG-EXP-ADDFRAC",
+     "short": "CE",
+     "text": "Adds fractions by adding the numerators and adding the denominators"
+    },
+    {
+     "code": "TRIG-EXP-COTINV",
+     "short": "CON",
+     "text": "Treats cot θ as opposite ÷ adjacent (like tan), so sin and cos come out swapped"
+    },
+    {
+     "code": "TRIG-EXP-HYP",
+     "short": "CE",
+     "text": "Finds the hypotenuse by adding the two sides instead of by Pythagoras"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 3 (p. 281): sin theta = 20/29 and cos theta = 21/29. Find cos²theta.",
+     "hint": "Square the top and the bottom.",
+     "check": "21**2 == 441 and 29**2 == 841 and 20**2 == 400",
+     "opts": [
+      [
+       "441/29",
+       "TRIG-EXP-SQTOP"
+      ],
+      [
+       "21/29",
+       "TRIG-EXP-NOSQ"
+      ],
+      [
+       "400/841",
+       "TRIG-EXP-SWAPSC"
+      ],
+      [
+       "441/841",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 3 (i): sin theta = 20/29 and cos theta = 21/29. Find cos²theta + sin²theta.",
+     "hint": "441/841 + 400/841.",
+     "check": "441 + 400 == 841 and 21 + 20 == 41 and (441 + 400)/29 == 29 and 841 + 841 == 1682",
+     "opts": [
+      [
+       "41/29",
+       "TRIG-EXP-NOSQ"
+      ],
+      [
+       "1",
+       null
+      ],
+      [
+       "29",
+       "TRIG-EXP-SQTOP"
+      ],
+      [
+       "841/1682",
+       "TRIG-EXP-ADDFRAC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 3 (ii): sin theta = 20/29 and cos theta = 21/29. Find cos²theta - sin²theta.",
+     "hint": "441/841 - 400/841.",
+     "check": "441 - 400 == 41 and 21 - 20 == 1",
+     "opts": [
+      [
+       "1/29",
+       "TRIG-EXP-NOSQ"
+      ],
+      [
+       "-41/841",
+       "TRIG-EXP-SIGN"
+      ],
+      [
+       "41/841",
+       null
+      ],
+      [
+       "41/29",
+       "TRIG-EXP-SQTOP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Exercise 11.1 item 7: (1 - sin theta)(1 + sin theta) is equal to:",
+     "hint": "(a - b)(a + b) = a² - b².",
+     "opts": [
+      [
+       "1 - sin²theta",
+       null
+      ],
+      [
+       "1 + sin²theta",
+       "TRIG-EXP-SIGN"
+      ],
+      [
+       "1 - sin theta",
+       "TRIG-EXP-NOSQ"
+      ],
+      [
+       "1 - 2 sin theta - sin²theta",
+       "TRIG-EXP-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Exercise 11.1 item 7: cot theta = 7/8 for an acute angle theta. Find sin²theta and cos²theta.",
+     "hint": "cot = adjacent ÷ opposite: adjacent 7, opposite 8, hypotenuse² = 49 + 64 = 113.",
+     "check": "7**2 + 8**2 == 113 and 7 + 8 == 15 and 15**2 == 225",
+     "opts": [
+      [
+       "sin²theta = 49/113 and cos²theta = 64/113",
+       "TRIG-EXP-COTINV"
+      ],
+      [
+       "sin²theta = 64/225 and cos²theta = 49/225",
+       "TRIG-EXP-HYP"
+      ],
+      [
+       "sin²theta = 8/113 and cos²theta = 7/113",
+       "TRIG-EXP-SQTOP"
+      ],
+      [
+       "sin²theta = 64/113 and cos²theta = 49/113",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Exercise 11.1 item 7 (i): cot theta = 7/8. Evaluate (1 - sin theta)(1 + sin theta) ÷ [(1 - cos theta)(1 + cos theta)].",
+     "hint": "Top = 1 - sin²theta = cos²theta; bottom = 1 - cos²theta = sin²theta.",
+     "check": "isclose((1 - 64/113)/(1 - 49/113), 49/64) and isclose((1 + 64/113)/(1 + 49/113), 177/162)",
+     "opts": [
+      [
+       "64/49",
+       "TRIG-EXP-COTINV"
+      ],
+      [
+       "7/8",
+       "TRIG-EXP-NOSQ"
+      ],
+      [
+       "49/64",
+       null
+      ],
+      [
+       "177/162",
+       "TRIG-EXP-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Exercise 11.1 item 8 with our numbers: triangle ABC has its right angle at B and tan A = 3/4. Find sin A cos C + cos A sin C.",
+     "hint": "sin A = 3/5, cos A = 4/5. For angle C the opposite side is AB, so sin C = 4/5 and cos C = 3/5.",
+     "check": "isclose((3/5)*(3/5) + (4/5)*(4/5), 1) and isclose((3/5)*(4/5) + (4/5)*(3/5), 24/25) and isclose(9/25 - 16/25, -7/25) and isclose((9 + 16)/(25 + 25), 1/2)",
+     "opts": [
+      [
+       "24/25",
+       "TRIG-EXP-SWAPSC"
+      ],
+      [
+       "1",
+       null
+      ],
+      [
+       "-7/25",
+       "TRIG-EXP-SIGN"
+      ],
+      [
+       "1/2",
+       "TRIG-EXP-ADDFRAC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In the same triangle (right angle at B, tan A = 3/4), find cos A cos C - sin A sin C.",
+     "hint": "cos A = 4/5, cos C = 3/5, sin A = 3/5, sin C = 4/5.",
+     "check": "isclose((4/5)*(3/5) - (3/5)*(4/5), 0) and isclose((4/5)*(4/5) - (3/5)*(3/5), 7/25) and isclose(12/25 + 12/25, 24/25)",
+     "opts": [
+      [
+       "24/25",
+       "TRIG-EXP-SIGN"
+      ],
+      [
+       "7/25",
+       "TRIG-EXP-SWAPSC"
+      ],
+      [
+       "-24/25",
+       "TRIG-EXP-SIGN"
+      ],
+      [
+       "0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "sin A = 3/5 for an acute angle A. Find 1 - 2 sin²A.",
+     "hint": "sin²A = 9/25. Then 1 - 18/25.",
+     "check": "isclose(1 - 2*(3/5)**2, 7/25) and isclose(1 - 2*(3/5), -1/5) and isclose(1 + 2*9/25, 43/25) and isclose(1 - 2*9/5, -13/5)",
+     "opts": [
+      [
+       "7/25",
+       null
+      ],
+      [
+       "-1/5",
+       "TRIG-EXP-NOSQ"
+      ],
+      [
+       "43/25",
+       "TRIG-EXP-SIGN"
+      ],
+      [
+       "-13/5",
+       "TRIG-EXP-SQTOP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Example 3 (ii): sin theta = 20/29 and cos theta = 21/29. Gita says: 'cos²theta - sin²theta = (cos theta - sin theta)² = (1/29)² = 1/841.' Which judgement is right?",
+     "hint": "Is a² - b² the same as (a - b)²?",
+     "check": "441 - 400 == 41 and (21 - 20)**2 == 1 and 29**2 == 841",
+     "opts": [
+      [
+       "Gita is right: a difference of squares is the square of the difference",
+       "TRIG-EXP-NOSQ"
+      ],
+      [
+       "Gita is wrong: cos²theta - sin²theta = 441/841 - 400/841 = 41/841",
+       null
+      ],
+      [
+       "Gita is wrong: the answer is 1/29",
+       "TRIG-EXP-NOSQ"
+      ],
+      [
+       "Gita is wrong: the answer is -41/841",
+       "TRIG-EXP-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Exercise 11.1 item 8, read as tan A = 1/(square root of 3): triangle ABC has its right angle at B. Find sin A cos C + cos A sin C.",
+     "hint": "Take BC = 1, AB = square root of 3, AC = 2. Then sin A = 1/2, cos A = (square root of 3)/2, sin C = (square root of 3)/2, cos C = 1/2.",
+     "check": "isclose(0.5*0.5 + (sqrt(3)/2)*(sqrt(3)/2), 1) and isclose(0.5*(sqrt(3)/2) + (sqrt(3)/2)*0.5, sqrt(3)/2) and isclose(0.25 - 0.75, -0.5) and isclose((1 + 3)/(4 + 4), 0.5) and isclose(sqrt(1 + 3), 2)",
+     "opts": [
+      [
+       "(square root of 3)/2",
+       "TRIG-EXP-SWAPSC"
+      ],
+      [
+       "-1/2",
+       "TRIG-EXP-SIGN"
+      ],
+      [
+       "1",
+       null
+      ],
+      [
+       "1/2",
+       "TRIG-EXP-ADDFRAC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Exercise 11.1 item 7 (i): cot theta = 7/8. Hari says (1 - sin theta)(1 + sin theta) ÷ [(1 - cos theta)(1 + cos theta)] = tan²theta = 64/49. Which judgement is right?",
+     "hint": "Simplify the top and the bottom separately first.",
+     "check": "isclose((1 - 64/113)/(1 - 49/113), 49/64) and isclose((1 + 64/113)/(1 + 49/113), 177/162)",
+     "opts": [
+      [
+       "Hari is wrong: it is cos²theta ÷ sin²theta = cot²theta = 49/64",
+       null
+      ],
+      [
+       "Hari is right: the top becomes sin²theta and the bottom cos²theta",
+       "TRIG-EXP-SWAPSC"
+      ],
+      [
+       "Hari is wrong: it is cot theta = 7/8",
+       "TRIG-EXP-NOSQ"
+      ],
+      [
+       "Hari is wrong: it is (1 + sin²theta) ÷ (1 + cos²theta) = 177/162",
+       "TRIG-EXP-SIGN"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "11.3a",
+   "seq": 7,
+   "name": "The ratios of 45 degrees from the isosceles right triangle: AB = BC = a, AC = a x (square root of 2) (section 11.3.1, p. 282)",
+   "mistakes": [
+    {
+     "code": "TRIG-45-HYP2",
+     "short": "CE",
+     "text": "Takes the hypotenuse of the isosceles right triangle as 2a (adds the legs) instead of a x (square root of 2), or takes a leg as half the hypotenuse"
+    },
+    {
+     "code": "TRIG-45-NOROOT",
+     "short": "CE",
+     "text": "Forgets the square root: takes the hypotenuse as 2a², or sin 45° as 1/2"
+    },
+    {
+     "code": "TRIG-45-ANGLE",
+     "short": "CON",
+     "text": "Mixes up the isosceles right triangle with the equilateral triangle, or thinks the angles depend on the lengths of the equal legs"
+    },
+    {
+     "code": "TRIG-45-RECIP",
+     "short": "SE",
+     "text": "Does not turn the ratio over for sec, cosec (or divides where it should multiply), so gets 1/(square root of 2) instead of square root of 2"
+    },
+    {
+     "code": "TRIG-45-TAN",
+     "short": "CON",
+     "text": "Mixes tan 45° with sin 45° or cos 45°: gives tan 45° as 1/(square root of 2), or sin 45° as 1"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Section 11.3.1 (p. 282): triangle ABC has its right angle at B and AB = BC. What are angles A and C?",
+     "hint": "Equal sides face equal angles, and A + C = 90°.",
+     "opts": [
+      [
+       "30° and 60°",
+       "TRIG-45-ANGLE"
+      ],
+      [
+       "60° each",
+       "TRIG-45-ANGLE"
+      ],
+      [
+       "They cannot be known without the lengths of AB and BC",
+       "TRIG-45-ANGLE"
+      ],
+      [
+       "45° each",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Section 11.3.1: in triangle ABC, the right angle is at B and AB = BC = a. Find AC.",
+     "hint": "AC² = a² + a² = 2a².",
+     "check": "isclose(sqrt(1**2 + 1**2), sqrt(2)) and isclose(sqrt(5**2 + 5**2), 5*sqrt(2))",
+     "opts": [
+      [
+       "2a",
+       "TRIG-45-HYP2"
+      ],
+      [
+       "a x (square root of 2)",
+       null
+      ],
+      [
+       "2a²",
+       "TRIG-45-NOROOT"
+      ],
+      [
+       "a, because all three sides are equal",
+       "TRIG-45-ANGLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Section 11.3.1 (p. 282): sin 45° is:",
+     "hint": "sin 45° = a ÷ (a x square root of 2).",
+     "opts": [
+      [
+       "1/(square root of 2)",
+       null
+      ],
+      [
+       "1/2",
+       "TRIG-45-NOROOT"
+      ],
+      [
+       "square root of 2",
+       "TRIG-45-RECIP"
+      ],
+      [
+       "1",
+       "TRIG-45-TAN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Section 11.3.1 (p. 282): tan 45° is:",
+     "hint": "tan 45° = BC ÷ AB, and the two legs are equal.",
+     "opts": [
+      [
+       "1/(square root of 2)",
+       "TRIG-45-TAN"
+      ],
+      [
+       "square root of 2",
+       "TRIG-45-TAN"
+      ],
+      [
+       "1",
+       null
+      ],
+      [
+       "1/2",
+       "TRIG-45-NOROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Section 11.3.1: sec 45° is:",
+     "hint": "sec 45° = 1/cos 45°.",
+     "check": "isclose(1/(1/sqrt(2)), sqrt(2)) and isclose(1/(1/2), 2)",
+     "opts": [
+      [
+       "1/(square root of 2)",
+       "TRIG-45-RECIP"
+      ],
+      [
+       "square root of 2",
+       null
+      ],
+      [
+       "1",
+       "TRIG-45-TAN"
+      ],
+      [
+       "2",
+       "TRIG-45-NOROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Triangle ABC has its right angle at B and AB = BC = 5 cm. Find AC and sin A.",
+     "hint": "AC² = 25 + 25.",
+     "check": "isclose(sqrt(5**2 + 5**2), 5*sqrt(2)) and isclose(5/(5*sqrt(2)), 1/sqrt(2)) and 5 + 5 == 10 and 5**2 + 5**2 == 50",
+     "opts": [
+      [
+       "AC = 10 cm and sin A = 1/2",
+       "TRIG-45-HYP2"
+      ],
+      [
+       "AC = 5 x (square root of 2) cm and sin A = 1",
+       "TRIG-45-TAN"
+      ],
+      [
+       "AC = 5 x (square root of 2) cm and sin A = 1/(square root of 2)",
+       null
+      ],
+      [
+       "AC = 50 cm and sin A = 1/10",
+       "TRIG-45-NOROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the value of sin 45° x cos 45°.",
+     "hint": "(1/square root of 2) x (1/square root of 2).",
+     "check": "isclose((1/sqrt(2))*(1/sqrt(2)), 1/2) and isclose(0.5*0.5, 0.25) and isclose(sqrt(2)*sqrt(2), 2)",
+     "opts": [
+      [
+       "1/2",
+       null
+      ],
+      [
+       "1/4",
+       "TRIG-45-NOROOT"
+      ],
+      [
+       "2",
+       "TRIG-45-RECIP"
+      ],
+      [
+       "1, the same as tan 45°",
+       "TRIG-45-TAN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "An isosceles right triangle has a hypotenuse of 10 cm. How long is each of the equal sides?",
+     "hint": "Each leg = hypotenuse x sin 45° = 10/(square root of 2).",
+     "check": "isclose(10/sqrt(2), 5*sqrt(2)) and isclose(10/sqrt(2), 7.07, abs_tol=0.005) and isclose(10*sqrt(2), 14.14, abs_tol=0.005) and 10**2/2 == 50",
+     "opts": [
+      [
+       "5 cm",
+       "TRIG-45-HYP2"
+      ],
+      [
+       "10 x (square root of 2) cm, about 14.14 cm",
+       "TRIG-45-RECIP"
+      ],
+      [
+       "50 cm",
+       "TRIG-45-NOROOT"
+      ],
+      [
+       "5 x (square root of 2) cm, about 7.07 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Why is sin 45° equal to cos 45°?",
+     "hint": "Look at the two legs of the isosceles right triangle.",
+     "opts": [
+      [
+       "Because sin A = cos A for every angle A",
+       "TRIG-45-TAN"
+      ],
+      [
+       "Because the hypotenuse is twice each leg",
+       "TRIG-45-HYP2"
+      ],
+      [
+       "Because both are equal to tan 45° = 1/(square root of 2)",
+       "TRIG-45-TAN"
+      ],
+      [
+       "For 45° the opposite side and the adjacent side are the two equal legs",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A square has sides of 6 cm. A diagonal makes 45° with each side. Using cos 45° = side ÷ diagonal, find the diagonal.",
+     "hint": "diagonal = 6 ÷ cos 45° = 6 x (square root of 2).",
+     "check": "isclose(6/(1/sqrt(2)), 6*sqrt(2)) and isclose(6*sqrt(2), 8.49, abs_tol=0.005) and isclose(6/sqrt(2), 4.24, abs_tol=0.005) and 6**2 + 6**2 == 72",
+     "opts": [
+      [
+       "6 x (square root of 2) cm, about 8.49 cm",
+       null
+      ],
+      [
+       "12 cm",
+       "TRIG-45-HYP2"
+      ],
+      [
+       "6/(square root of 2) cm, about 4.24 cm",
+       "TRIG-45-RECIP"
+      ],
+      [
+       "72 cm",
+       "TRIG-45-NOROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Raju writes: 'Triangle ABC has its right angle at B with AB = BC = 4 cm. So AC = 8 cm and sin 45° = 4/8 = 1/2.' Which judgement is right?",
+     "hint": "Check AC by Pythagoras.",
+     "check": "isclose(sqrt(4**2 + 4**2), 4*sqrt(2)) and isclose(4/(4*sqrt(2)), 0.707, abs_tol=0.0005) and 4**2 + 4**2 == 32",
+     "opts": [
+      [
+       "Raju is right",
+       "TRIG-45-HYP2"
+      ],
+      [
+       "Raju is wrong: AC = 4 x (square root of 2) cm, so sin 45° = 1/(square root of 2), about 0.707",
+       null
+      ],
+      [
+       "Raju is wrong: AC = 32 cm, so sin 45° = 1/8",
+       "TRIG-45-NOROOT"
+      ],
+      [
+       "Raju is wrong: sin 45° = 1, because the legs are equal",
+       "TRIG-45-TAN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Meena says: 'tan 45° = 1 only when the two equal legs are 1 cm each. With legs of 3 cm, tan A = 3, so A is not 45°.' Which judgement is right?",
+     "hint": "tan A is a ratio of two sides.",
+     "check": "isclose(3/3, 1) and isclose(7/7, 1)",
+     "opts": [
+      [
+       "Meena is right: tan A = 3 when the legs are 3 cm",
+       "TRIG-45-ANGLE"
+      ],
+      [
+       "Meena is wrong: tan 45° is 1/(square root of 2), not 1",
+       "TRIG-45-TAN"
+      ],
+      [
+       "Meena is wrong: with legs of 3 cm, tan A = 3/3 = 1; any isosceles right triangle has A = 45° and tan A = 1",
+       null
+      ],
+      [
+       "Meena is right in a way: tan 45° = 1 only when the hypotenuse is 2 cm",
+       "TRIG-45-HYP2"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

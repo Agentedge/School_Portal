@@ -34,9 +34,9 @@ printed answers.
 | A | 2 | 11.2a | The ratio depends only on the angle: the activity, similar right triangles, equal ratios mean equal angles (pp. 276-277; Example 2; Exercise 11.1 item 6) | 12 questions drafted |
 | A | 3 | 11.2.1a | sin, cos and tan from the sides of a right triangle (p. 278; Example 3; Exercise 11.1 items 1 and 3; Do This; Try This) | 12 questions drafted |
 | A | 4 | 11.2.1b | cosec, sec and cot as reciprocals; tan A = sin A / cos A; why sin A and cos A are less than 1 (pp. 278-279, Think and Discuss) | 12 questions drafted |
-| B | 5 | 11.2.1c | From one ratio to all the others: Example 1; Exercise 11.1 items 2, 4 and 5; the Do This on p. 294 | to do |
-| B | 6 | 11.2.1d | Values of expressions from a given ratio: Example 3 (i) and (ii); Exercise 11.1 items 7 and 8 | to do |
-| B | 7 | 11.3a | The ratios of 45 degrees from the isosceles right triangle (p. 282) | to do |
+| B | 5 | 11.2.1c | From one ratio to all the others: Example 1; Exercise 11.1 items 2, 4 and 5; the Do This on p. 294 | 12 questions drafted |
+| B | 6 | 11.2.1d | Values of expressions from a given ratio: Example 3 (i) and (ii); Exercise 11.1 items 7 and 8 | 12 questions drafted |
+| B | 7 | 11.3a | The ratios of 45 degrees from the isosceles right triangle (p. 282) | 12 questions drafted |
 | C | 8 | 11.3b | The ratios of 30 and 60 degrees from the equilateral triangle of side 2a (pp. 282-283) | to do |
 | C | 9 | 11.3c | 0 and 90 degrees: the limits, what is not defined, how sin and cos change from 0 to 90 degrees (pp. 283-286) | to do |
 | C | 10 | 11.3d | Table 11.1 and evaluating expressions; sin(A + B) is not sin A + sin B (Exercise 11.2 items 1 to 4 and 7) | to do |
@@ -110,3 +110,45 @@ For a teacher to confirm from the printed book:
    k = BC/QR = AC/PQ (it had said BC/AC = k, which made the option untrue for the numbers given); 11.1a question 4 no
    longer prints the hypotenuse in the question; three questions that printed the answers of others now use other
    triangles (11.2a question 5, 11.2.1b questions 6 and 11).
+
+## Block B briefs
+
+Textbook facts used (pp. 279-282, 294): Example 1 (tan A = 3/4, BC = 3k, AB = 4k, AC = 5k; sin A = 3/5, cos A = 4/5,
+cosec A = 5/3, sec A = 5/4, cot A = 4/3). Example 3 (sin theta = 20/29, cos theta = 21/29; (i) cos²theta + sin²theta =
+(441 + 400)/841 = 1; (ii) cos²theta - sin²theta = 41/841). Exercise 11.1 items 2 (angle Q = 90°, PQ = 7 cm, PR = 25 cm),
+4 (cos A = 12/13), 5 (3 tan A = 4), 7 (cot theta = 7/8; (i) (1 - sin theta)(1 + sin theta) over (1 - cos theta)
+(1 + cos theta)) and 8 (right angle at B, tan A = [root sign lost] 3; sin A cos C + cos A sin C and cos A cos C -
+sin A sin C). The Do This of section 11.5 on p. 294 (sin C = 15/17, tan x = 5/12, cosec theta = 25/7): it belongs to
+the identities section but is solved with a triangle, so it is used here; the identities themselves come in Block F.
+Section 11.3.1 (p. 282): the isosceles right triangle with AB = BC = a, angles A = C = 45°, AC = a x (square root of 2),
+sin 45° = cos 45° = 1/(square root of 2), tan 45° = 1, and cosec 45°, sec 45°, cot 45° left to the student.
+
+Core ideas and must-knows:
+- 11.2.1c: write the two numbers as sides with a k, find the third side by Pythagoras, then read every ratio; the k
+  cancels, so any size gives the same ratios; clear a number in front first (3 tan A = 4 gives tan A = 4/3).
+- 11.2.1d: square the whole fraction; (1 - s)(1 + s) = 1 - s²; cos²theta - sin²theta is not (cos theta - sin theta)²;
+  cot = adjacent ÷ opposite; in a right triangle sin C = cos A and cos C = sin A.
+- 11.3a: equal legs make 45° and 45°; the hypotenuse is a x (square root of 2), not 2a; sin 45° = cos 45° =
+  1/(square root of 2), tan 45° = cot 45° = 1, sec 45° = cosec 45° = square root of 2; whatever the length of the legs.
+
+Named mistakes: in the batch file `batches/class10_mathematics_ch11_blockB.json` (6 for 11.2.1c, 7 for 11.2.1d, 5 for
+11.3a), each with its detailed code and the Mathematics short code.
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for Exercise 11.1 or the Do This. The answers used are worked out here: item 2:
+   QR = 24, tan P = 24/7, tan R = 7/24; item 4: sin A = 5/13, tan A = 5/12; item 5: sin A = 4/5, cos A = 3/5;
+   item 7 (i): 49/64; Do This p. 294: cos C = 8/17, sec x = 13/12, cot theta = 24/7.
+2. Exercise 11.1 item 2 prints "tan P tan R" with the sign between them lost, so the question asks for tan P and
+   tan R separately.
+3. Exercise 11.1 item 7 (ii) is too garbled online to read and is not used.
+4. Exercise 11.1 item 8 prints "tan A = 3" with the root sign lost. One question reads it as tan A = 1/(square root of
+   3) and says so; another uses our own tan A = 3/4. Both expressions give 1 and 0 whichever reading is right (in a
+   right triangle sin C = cos A and cos C = sin A), but please check the printed item.
+5. Our own numbers, all recomputed by the checker: sec A = 17/8, sin A = 3/5 in 1 - 2 sin²A, the 5 cm and 4 cm legs,
+   the 10 cm hypotenuse, the square of side 6 cm, legs of 3 cm, Ravi's triangle with opposite side 6 cm.
+6. Every name in the questions (Ravi, Lalitha, Gita, Hari, Raju, Meena) is ours.
+7. For the quiz picker: several judgement questions print, in their correct option, the answer of an earlier question
+   of the same topic, so keep these pairs apart: 11.2.1c questions 2 and 11, 7 and 12; 11.2.1d questions 3 and 10,
+   6 and 12, 7 and 11 (both come to 1); 11.3a questions 2, 3 and 6 with 11, and 4 with 12.
+8. Blind solve by a separate agent: 36 of 36 agreed and it found no maths errors. It raised only the give-aways in
+   point 7 and asked whether p. 294 is right for the Do This (it is: that Do This sits in section 11.5).
