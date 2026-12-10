@@ -29,11 +29,11 @@ teacher to confirm" and no question copies it. The online copy prints no answers
 | A | 3 | 5.2b | Is it a quadratic equation? Simplify first, then look at the degree (Example 2, Try This p. 106, Exercise 5.1 item 1) | 12 questions drafted |
 | A | 4 | 5.2c | Writing a quadratic equation from words: marbles, consecutive integers, ages (Example 1 (i), Exercise 5.1 item 2 (ii), (iii)) | 12 questions drafted |
 | A | 5 | 5.2d | Writing a quadratic equation from words: right triangle, rectangular plot, train (Example 1 (ii), Exercise 5.1 item 2 (i), (iv)) | 12 questions drafted |
-| B | 6 | 5.3a | Root of a quadratic equation: a value that satisfies it; checking by putting the value in (Try This p. 111) | to do |
-| B | 7 | 5.3b | Splitting the middle term: two numbers p and q with p + q = b and pq = ac | to do |
-| B | 8 | 5.3c | Solving by factorisation: each factor equal to zero (Example 3, Do This p. 111, Exercise 5.2 item 1) | to do |
-| B | 9 | 5.3d | Equations to be put in standard form before factorising (Example 4, Exercise 5.2 item 1 (vi) and (ix)) | to do |
-| B | 10 | 5.3e | A root that does not fit the story is left out (Example 5: the width of the space) | to do |
+| B | 6 | 5.3a | Root of a quadratic equation: a value that satisfies it; checking by putting the value in (Try This p. 111) | 12 questions drafted |
+| B | 7 | 5.3b | Splitting the middle term: two numbers p and q with p + q = b and pq = ac | 12 questions drafted |
+| B | 8 | 5.3c | Solving by factorisation: each factor equal to zero (Example 3, Do This p. 111, Exercise 5.2 item 1) | 12 questions drafted |
+| B | 9 | 5.3d | Equations to be put in standard form before factorising (Example 4, Exercise 5.2 item 1 (vi) and (ix)) | 12 questions drafted |
+| B | 10 | 5.3e | A root that does not fit the story is left out (Example 5: the width of the space) | 12 questions drafted |
 | C | 11 | 5.3f | Word problems solved by factorisation: numbers (Exercise 5.2 items 2 and 3) | to do |
 | C | 12 | 5.3g | Word problems solved by factorisation: right triangle, rectangle, triangle (Exercise 5.2 items 4, 6, 7) | to do |
 | C | 13 | 5.3h | Word problems solved by factorisation: cost of articles, boys and girls (Exercise 5.2 items 5 and 9) | to do |
@@ -54,8 +54,8 @@ teacher to confirm" and no question copies it. The online copy prints no answers
 | F | 28 | 5.5d | Finding k so that the roots are equal (Exercise 5.4 item 2) | to do |
 | F | 29 | 5.5e | Is the situation possible? Using the discriminant on a story (Example 15, Exercise 5.4 items 3, 4, 5) | to do |
 
-At 5 Easy + 4 Medium + 3 Hard, 29 topics are 348 questions. Block A (60) is drafted. Blocks B (60), C (48), D (60),
-E (60) and F (60) are left.
+At 5 Easy + 4 Medium + 3 Hard, 29 topics are 348 questions. Blocks A (60) and B (60) are drafted: 120 questions.
+Blocks C (48), D (60), E (60) and F (60) are left.
 No topic of this chapter is blocked for pictures so far. Section 5.5 shows three small pictures of curves (two
 points, one point, no point on the X-axis); topic 5.5c can be asked in words. If the pictures on the printed page
 carry more than that, mark 5.5c blocked when Block F is reached.
@@ -192,3 +192,113 @@ For a teacher to confirm from the printed book:
 - Medium tests: the three equations in standard form (triangle, plot, train) and the train equation with fractions.
 - Hard tests: a right triangle with the longer side as x, the plot with the length as y, judging a train equation written with the time as t.
 - Named mistakes: PYTH, RELREV, MEASURE, TIME, EXPAND, SIGN, HALFSTEP.
+
+## Block B briefs
+
+Textbook facts used (pp. 110-113): putting x = 1 in 2x² - 3x + 1 gives 0, so 1 is a root; a real number is a root
+of ax² + bx + c = 0 when putting it in place of x gives 0, and it is then also called a solution and is said to
+satisfy the equation; the Try This on p. 111 (are 1 and 3/2 roots of 2x² - 5x + 3 = 0?); the method (find p and q
+with p + q = b and pq = ac; for 2x² - 5x + 3, p + q = -5 and pq = 6, pairs (1, 6), (-1, -6), (2, 3), (-2, -3), the
+pair -2 and -3 is chosen; split, group, put each factor equal to zero); Example 3 (2x² - 2x - 3x + 3 =
+2x(x - 1) - 3(x - 1) = (2x - 3)(x - 1); roots 3/2 and 1); the Do This on p. 111 items (i), (iii) and (iv);
+Example 4 (x - 1/(3x) = 1/6 with x not 0; 6x² - x - 2 = 0; 6x² + 3x - 4x - 2 = (3x - 2)(2x + 1); roots 2/3 and
+-1/2); Example 5 (2x² - 2x + 47x - 47 = (x - 1)(2x + 47); x = 1 or x = -47/2; a width cannot be negative, so the
+space is 1 m wide); Exercise 5.2 item 1 (i), (ii), (v), (vi), (vii) and (ix). From pp. 105-110 the stories of
+Block A are used again in 5.3e (Rani's box, the marbles, the right triangle, the consecutive integers, Rohan's age,
+the plot of 528 m²), and 7x = 2x² from the Try This on p. 106 is solved in 5.3d.
+
+For a teacher to confirm from the printed book:
+1. The online copy prints no answers for the Try This and Do This on p. 111 or for Exercise 5.2. The answers used
+   here are worked out and recomputed by the checker: Try This, 1 and 3/2 are both roots; Do This (i) 2 and 3,
+   (iii) -6 and 1, (iv) 6 and -1; Exercise 5.2 item 1 (i) 5 and -2; (ii) 3/2 and -2; (v) 1/10 twice; (vi) -6 and 2;
+   (vii) 2/3 and 1; (ix) 7 and 8/3. Please compare with the book's answer page.
+2. Do This p. 111: items (i) and (ii) print the same online (x² - 5x + 6 = 0), so a sign is lost in one of them;
+   item (ii) is not used. Items (iii) and (iv) have a sign lost each and are read as x² + 5x - 6 = 0 and
+   x² - 5x - 6 = 0. Please check all four against the page.
+3. In Example 4 the online copy prints the second root as 1/2; from 2x + 1 = 0 it is -1/2, and 5.3d question 10
+   verifies it by putting it in. In Example 5 it prints 47/2 where -47/2 is meant.
+4. Exercise 5.2 item 1 (iii), (iv) and (viii) are garbled online (root signs, a fraction and signs lost) and are
+   not used. Item (ix) is read as 3(x - 4)² - 5(x - 4) = 12; some signs inside it are lost online. Please confirm.
+5. The Greek letter for a root is lost online. The questions say "a real number" and do not use the letter.
+6. Section 5.3 does not say how many roots a quadratic equation has. The questions say only that two different
+   values can both be roots (the Try This shows 1 and 3/2), and 5.3c question 8 calls the root of
+   100x² - 20x + 1 = 0 "1/10, taken twice". The book speaks of "equal roots" only in section 5.5.
+   Hold that question back if the class has not met a root taken twice.
+7. 5.3c question 1 gives the reason for "each factor equal to zero" (a product is 0 only when at least one factor
+   is 0). The book uses the step without stating the reason.
+8. 5.3d goes a little beyond the worked examples: question 6 solves Exercise 5.2 item 1 (ix) by putting y = x - 4
+   (the book shows no method for it; question 7 multiplies it out instead, and question 12 compares the two ways);
+   question 8 solves 7x = 2x² and shows that dividing by x loses the root 0 (the book does not warn about this);
+   question 9 (x + 6/x = 5) and question 11 ((x + 1)(x - 2) = 4) are our own equations of the kind of Example 4
+   and item 1 (vi).
+9. In section 5.3 the book leaves out a root only once (Example 5, the width of the space). The other stories of
+   5.3e are solved here by our own factorisation, all recomputed: the right triangle (15 cm; -20 left out); the
+   consecutive integers (17 and 18); Rohan (7 years; -39 left out); the plot (breadth 16 m, length 33 m, which
+   Example 8 on p. 119 also gives); the lawn of Block A (path 2 m, outer measures 24 m by 16 m). Three questions
+   show that the sign alone does not decide: Rani's box has the positive roots 14 and 22, and 14 is left out
+   because the base side 14 - 18 would be negative (questions 6 and 11); both roots of the marbles equation fit
+   (question 7); and without the word "positive" the integers -18 and -17 also answer the story (question 12).
+   The book does not discuss these three cases. Please say if they should be held back.
+10. 5.3a questions 8 and 10 find a letter k from a given root, 5.3a question 9 asks what x = 1 being a root says
+    about a, b and c (a + b + c = 0), and 5.3c question 12 finds b and c from the roots by multiplying the factors
+    out. These are our own; the sum and product of the roots are not used.
+11. The raised 2 (²) and the multiplication sign × are typed as special characters. Check that they show properly
+    on the school's phones.
+12. The blind solver (a separate agent, without the key) agreed with the key on 60 of 60. It found one question
+    with a second option that could be defended (5.3e question 4 asked "What is x?"; it now asks for the length
+    of the smaller side) and nine loose or lopsided wordings, and they were changed: 5.3d question 3 (the
+    question no longer says that the step is wrong); 5.3d question 10 (the question no longer says that -1/2 is
+    a root); 5.3e question 10 ("outer measures" is now "the length and the breadth of the lawn together with its
+    path"); and 5.3a question 12, 5.3b question 12, 5.3c question 8, 5.3d questions 8 and 11 and 5.3e questions 6
+    and 11, where the right option was much longer than the others. 5.3b question 4 has a wrong option
+    (-6x + x) that also adds up to -5x; it is wrong only because the terms cannot then be grouped, and the
+    question says "so that the terms can be grouped".
+13. Many questions use the same few equations, and one can give away another: 2x² - 5x + 3 = 0 (5.3a questions 3
+    and 7; 5.3b questions 2, 3, 4 and 5; 5.3c questions 1, 2 and 10); x² - 5x + 6 = 0 (5.3a questions 4, 8 and 12;
+    5.3c question 3); 2x² + x - 6 = 0 (5.3a questions 6 and 10; 5.3b question 12; 5.3c questions 6 and 11);
+    3x² - 5x + 2 = 0 (5.3b question 8; 5.3c questions 7 and 10); 100x² - 20x + 1 = 0 (5.3b question 10; 5.3c
+    question 8); 6x² - x - 2 = 0 (5.3b question 6; 5.3d questions 4, 5 and 10); x(x + 4) = 12 (5.3d questions 1, 2
+    and 3); 3(x - 4)² - 5(x - 4) = 12 (5.3d questions 6, 7 and 12); the court (5.3b question 7; 5.3e questions 1,
+    2 and 3); the box (5.3e questions 6 and 11); the integers (5.3e questions 5 and 12). Most of 5.3e gives the
+    factorised form, which answers the Block A questions on the same stories. The quiz picker must not serve two
+    of them in one sitting.
+
+### 5.3a Root of a quadratic equation: a value that satisfies it
+- Core idea: a root is a real number that makes ax² + bx + c equal to 0 when it is put in place of x; "root", "solution" and "satisfies" say the same thing.
+- Must know: square first, then multiply by a; the square of a negative number is positive; a root can be a fraction or negative; two different values can both be roots; the test is always "does the left side come to 0?".
+- Easy tests: the meaning of root, x = 1 in 2x² - 3x + 1, 3/2 in 2x² - 5x + 3, picking a root of x² - 5x + 6 = 0, the word "satisfies".
+- Medium tests: -2 in 2x² + x - 6, which of 1, 3/2 and 3 are roots, finding k from a root, what x = 1 being a root says about a, b and c.
+- Hard tests: finding k and testing a second value, judging a slip with (-1)², judging "there can be only one root".
+- Named mistakes: SIGNSUB, SQUARE, ONEONLY, NOTZERO, COEFFROOT, KIND.
+
+### 5.3b Splitting the middle term: p + q = b and pq = ac
+- Core idea: the middle term bx is written as px + qx, where p and q add up to b and multiply to a × c; then the four terms are grouped in pairs with the same bracket.
+- Must know: the product is ac, not c; the signs of p and q follow from the signs of the sum and the product; the two brackets after grouping must be the same; p and q are not the numbers in the brackets unless a = 1; p and q can be equal.
+- Easy tests: the two conditions, pq for 2x² - 5x + 3, the pair, the split, the grouping.
+- Medium tests: the pair for 6x² - x - 2, the split of 45x, the factors of 3x² - 5x + 2, why 2 and 3 will not do for x² + 5x - 6.
+- Hard tests: 100x² - 20x + 1 (equal p and q), working back from a split to b and the factors, judging a student who uses pq = c.
+- Named mistakes: PQC, SUMPROD, SIGN, PAIR, GROUP, PQDIRECT.
+
+### 5.3c Solving by factorisation: each factor equal to zero
+- Core idea: when the product of two factors is 0, one factor or the other is 0; each factor gives one root.
+- Must know: from x - 5 = 0 the root is 5, not -5; from 2x - 3 = 0 the root is 3/2; both factors are used; two equal factors give the same root twice; the roots can be checked by putting them in.
+- Easy tests: why each factor is put equal to 0, the roots of (2x - 3)(x - 1) = 0, Do This (i) and (iii), Exercise 5.2 item 1 (i).
+- Medium tests: items 1 (ii), (vii) and (v), and the equation from the roots 6 and -1.
+- Hard tests: the common root of two equations, judging a student's two roots, b and c from the roots 5 and -2.
+- Named mistakes: SIGNROOT, COEFROOT, ONEROOT, FACTOR, BOTHZERO.
+
+### 5.3d Equations to be put in standard form before factorising
+- Core idea: "each factor equal to zero" needs 0 on the right, so first remove brackets and fractions, take every term to one side, and only then factorise.
+- Must know: multiply every term when a fraction is cleared; x is not 0 only shuts out 0; never divide both sides by x; a new letter must be changed back to x at the end; a product equal to 12 says nothing about each factor.
+- Easy tests: x(x + 4) = 12 in standard form, its roots, why x = 12 or x + 4 = 12 is wrong, Example 4 cleared of fractions, its roots.
+- Medium tests: item 1 (ix) by y = x - 4 and by multiplying out, 7x = 2x² and the lost root, x + 6/x = 5.
+- Hard tests: verifying -1/2 in Example 4, judging "x + 1 = 4 or x - 2 = 4", judging two ways of solving item 1 (ix).
+- Named mistakes: ZEROPROD, CLEAR, SIGN, EXPAND, BACK, DIVX, COEF, COND.
+
+### 5.3e A root that does not fit the story is left out
+- Core idea: every root satisfies the equation, but the story decides which roots are answers; each root is tested in the story.
+- Must know: a length, a width, an age or a count cannot be negative; a positive root can still fail (the base of the box); sometimes both roots fit; the root is not made positive; answer what the story asks, which may not be x.
+- Easy tests: why x = 1 is taken, the other root of (x - 1)(2x + 47) = 0, what is wrong with "1 m or -47/2 m", the right triangle, the consecutive positive integers.
+- Medium tests: Rani's box (two positive roots), the marbles (both fit), Rohan's age, the length of the plot.
+- Hard tests: the outer measures of the lawn, judging "every positive root is an answer", the integers without the word "positive".
+- Named mistakes: KEEPBOTH, NOANS, WRONGDROP, SIGNFLIP, NOTASKED, CALC.
