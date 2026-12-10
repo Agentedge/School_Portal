@@ -58,7 +58,7 @@ const period=(o)=>Object.assign({period:2,class:'9',section:'B',subject_id:'soc'
     approvals:{students:0,syllabus:0},recordings:{failed:0,stuck:0,waiting_teacher:0},fees_overdue:{students:0,installments:0},usage:{teachers:25,signed_in_week:1,timetable_set:0,rows:[]}})});
   assert.deepEqual(a.crashed(),[]); t=a.el.textContent;
   assert.ok(t.includes('Needs attention') && t.includes('class(es) with no attendance today, of 22') && t.includes('1 of 25'),t.slice(0,400));
-  assert.deepEqual(a.nav(),['🔔Attention','🏫School']);
+  assert.deepEqual(a.nav(),['🔔Attention','🏫School','👩‍🏫Staff']);
   await a.click('🏫School'); assert.ok(a.el.textContent.includes('Teacher Admin Panel')); assert.deepEqual(a.crashed(),[]);
   await a.click('🔔Attention'); assert.ok(a.el.textContent.includes('Needs attention'));
   console.log('2 ok  principal lands on Needs attention; School opens the older screens');
