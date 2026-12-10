@@ -1,0 +1,1699 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 5,
+ "chapter_name": "Quadratic Equations",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), sections 5.1 Introduction and 5.2 Quadratic Equations with the Try This on p. 106, Examples 1 and 2 and Exercise 5.1 (pp. 105-110); the right triangle of Exercise 5.2 item 4 (p. 113) is used once, only for writing its equation. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "A - a story that leads to a quadratic equation, what a quadratic equation is, simplifying before deciding, writing a quadratic equation from words",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "5.1a",
+   "name": "A story that leads to a quadratic equation: the Kho-Kho court and Rani's box",
+   "seq": 1,
+   "mistakes": [
+    {
+     "code": "ALG-QUAD-STORY-COUNT",
+     "short": "CON",
+     "text": "Counts the strip or the cut the wrong number of times: once where it comes at both ends (29 + x, x - 9), or takes the extra length in all for the width on one side"
+    },
+    {
+     "code": "ALG-QUAD-STORY-MEASURE",
+     "short": "CON",
+     "text": "Uses the wrong measure: perimeter for area, the area of the base for the volume, or a side once where the side is multiplied by itself"
+    },
+    {
+     "code": "ALG-QUAD-STORY-QUANTITY",
+     "short": "CON",
+     "text": "Takes the wrong quantity: the court for the plot, the breadth for the length, the height for the base, the whole sheet for the base, or says x stands for something else"
+    },
+    {
+     "code": "ALG-QUAD-STORY-EXPAND",
+     "short": "CE",
+     "text": "Slip in multiplying out the brackets or in the arithmetic: a product lost or a wrong number"
+    },
+    {
+     "code": "ALG-QUAD-STORY-SIGN",
+     "short": "SE",
+     "text": "Sign slip: subtracts where the story adds, or takes a number to the other side without changing its sign"
+    },
+    {
+     "code": "ALG-QUAD-STORY-HALFSTEP",
+     "short": "STEP",
+     "text": "Changes one term and not the others when an equation is divided or simplified, or leaves a step out"
+    },
+    {
+     "code": "ALG-QUAD-STORY-WHYQUAD",
+     "short": "CON",
+     "text": "Does not know what makes the equation quadratic: looks at the number of terms, a coefficient or the story, not at the highest power of x"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A Kho-Kho court of 29 m by 16 m is to be laid in a rectangular plot of area 558 m², with a space of the same width, x metres, all round the court for spectators. What is the length of the plot?",
+     "hint": "The space is at both ends of the court, so its width is added twice.",
+     "opts": [
+      [
+       "(29 + x) m",
+       "ALG-QUAD-STORY-COUNT"
+      ],
+      [
+       "(29 + 2x) m",
+       null
+      ],
+      [
+       "(29 - 2x) m",
+       "ALG-QUAD-STORY-SIGN"
+      ],
+      [
+       "(16 + 2x) m",
+       "ALG-QUAD-STORY-QUANTITY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A Kho-Kho court of 29 m by 16 m is to be laid in a rectangular plot of area 558 m², with a space of the same width, x metres, all round the court for spectators. Which equation does the area of the plot give?",
+     "hint": "Length of the plot × breadth of the plot = area of the plot. Each of them is the court's measure plus 2x.",
+     "check": "(29 + 2*1)*(16 + 2*1) == 558 and 2*(29 + 2*1) + 2*(16 + 2*1) != 558 and 29*16 == 464 and (29 + 2*1)*(16 + 2*1) != 464",
+     "opts": [
+      [
+       "(29 + 2x)(16 + 2x) = 558",
+       null
+      ],
+      [
+       "(29 + x)(16 + x) = 558",
+       "ALG-QUAD-STORY-COUNT"
+      ],
+      [
+       "2(29 + 2x) + 2(16 + 2x) = 558",
+       "ALG-QUAD-STORY-MEASURE"
+      ],
+      [
+       "(29 + 2x)(16 + 2x) = 464",
+       "ALG-QUAD-STORY-QUANTITY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In the Kho-Kho court problem the book multiplies out (29 + 2x)(16 + 2x). What does it get?",
+     "hint": "There are four products: 29 × 16, 29 × 2x, 2x × 16 and 2x × 2x.",
+     "check": "all((29 + 2*x)*(16 + 2*x) == 4*x*x + 90*x + 464 for x in range(-6, 7)) and 29*16 == 464 and 29*2 + 2*16 == 90",
+     "opts": [
+      [
+       "4x² + 464",
+       "ALG-QUAD-STORY-EXPAND"
+      ],
+      [
+       "2x² + 90x + 464",
+       "ALG-QUAD-STORY-EXPAND"
+      ],
+      [
+       "4x² + 90x + 464",
+       null
+      ],
+      [
+       "4x² + 45x + 464",
+       "ALG-QUAD-STORY-EXPAND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The Kho-Kho court problem leads to 2x² + 45x - 47 = 0. Why is this called a quadratic equation?",
+     "hint": "Look at the powers of x in the equation. Which is the highest?",
+     "opts": [
+      [
+       "Because the coefficient of x² is 2",
+       "ALG-QUAD-STORY-WHYQUAD"
+      ],
+      [
+       "Because it has three terms",
+       "ALG-QUAD-STORY-WHYQUAD"
+      ],
+      [
+       "Because a plot has two measures, a length and a breadth",
+       "ALG-QUAD-STORY-WHYQUAD"
+      ],
+      [
+       "Because the highest power of x in it is 2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Rani has a square metal sheet of side x cm. She cuts a square of side 9 cm from each corner and folds up the sides to make an open box. What is the length of one side of the base of the box?",
+     "hint": "9 cm is cut away at both ends of each side of the sheet.",
+     "check": "22 - 2*9 == 4 and 9*4*4 == 144 and 22 - 9 != 4 and 22 - 36 != 4",
+     "opts": [
+      [
+       "(x - 9) cm",
+       "ALG-QUAD-STORY-COUNT"
+      ],
+      [
+       "(x - 36) cm",
+       "ALG-QUAD-STORY-COUNT"
+      ],
+      [
+       "9 cm",
+       "ALG-QUAD-STORY-QUANTITY"
+      ],
+      [
+       "(x - 18) cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Rani has a square metal sheet of side x cm. She cuts a square of side 9 cm from each corner and folds up the sides to make an open box. The sides that are folded up are 9 cm high, and the box holds 144 cm³. Which equation fits?",
+     "hint": "Volume = height × length × breadth. The height is the 9 cm that is folded up; the base is a square of side x - 18.",
+     "check": "9*(22 - 18)**2 == 144 and 9*(22 - 9)**2 != 144 and (22 - 18)**2 != 144 and 9*22**2 != 144",
+     "opts": [
+      [
+       "9(x - 9)² = 144",
+       "ALG-QUAD-STORY-COUNT"
+      ],
+      [
+       "9(x - 18)² = 144",
+       null
+      ],
+      [
+       "(x - 18)² = 144",
+       "ALG-QUAD-STORY-MEASURE"
+      ],
+      [
+       "9x² = 144",
+       "ALG-QUAD-STORY-QUANTITY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "For Rani's box the book gets (x - 18)² = 16. What is this equation with 0 on the right-hand side?",
+     "hint": "(x - 18)² = x² - 36x + 324. Then take 16 to the left.",
+     "check": "all(((x - 18)**2 == 16) == (x*x - 36*x + 308 == 0) for x in range(0, 60)) and 324 - 16 == 308 and 324 - 144 == 180 and 324 + 16 == 340",
+     "opts": [
+      [
+       "x² - 36x + 308 = 0",
+       null
+      ],
+      [
+       "x² - 36x + 180 = 0",
+       "ALG-QUAD-STORY-HALFSTEP"
+      ],
+      [
+       "x² + 308 = 0",
+       "ALG-QUAD-STORY-EXPAND"
+      ],
+      [
+       "x² - 36x + 340 = 0",
+       "ALG-QUAD-STORY-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In the Kho-Kho court problem the book reaches 4x² + 90x + 464 = 558. It takes 558 to the left and divides by 2. Which equation does it get?",
+     "hint": "464 - 558 = -94. Then halve every term.",
+     "check": "464 - 558 == -94 and -94/2 == -47 and (464 + 558)/2 == 511 and all((4*x*x + 90*x + 464 == 558) == (2*x*x + 45*x - 47 == 0) for x in range(-30, 30))",
+     "opts": [
+      [
+       "2x² + 45x + 511 = 0",
+       "ALG-QUAD-STORY-SIGN"
+      ],
+      [
+       "2x² + 45x - 94 = 0",
+       "ALG-QUAD-STORY-HALFSTEP"
+      ],
+      [
+       "2x² + 45x - 47 = 0",
+       null
+      ],
+      [
+       "2x² + 90x - 47 = 0",
+       "ALG-QUAD-STORY-HALFSTEP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The Kho-Kho court (29 m by 16 m, with a space x metres wide all round, in a plot of 558 m²) gives 2x² + 45x - 47 = 0. The value x = 1 fits this equation. What does that tell us?",
+     "hint": "x is the width of the space on ONE side. Put x = 1 into 29 + 2x and 16 + 2x.",
+     "check": "2*1 + 45*1 - 47 == 0 and (29 + 2)*(16 + 2) == 558 and 30*17 != 558 and 2*(31 + 18) != 558",
+     "opts": [
+      [
+       "The space is 1 m wide and the plot is 31 m by 18 m",
+       null
+      ],
+      [
+       "The space is 1 m wide and the plot is 30 m by 17 m",
+       "ALG-QUAD-STORY-COUNT"
+      ],
+      [
+       "The plot is 1 m long",
+       "ALG-QUAD-STORY-QUANTITY"
+      ],
+      [
+       "The space is 1 m wide and the plot is 558 m all round",
+       "ALG-QUAD-STORY-MEASURE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A rectangular lawn is 20 m by 12 m. A path of the same width, x metres, runs all round it on the outside. The lawn and the path together cover 384 m². Which equation fits?",
+     "hint": "Work as the book does for the Kho-Kho court: (20 + 2x)(12 + 2x) = 384. Multiply out, take 384 across, divide by 4.",
+     "check": "all(((20 + 2*x)*(12 + 2*x) == 384) == (x*x + 16*x - 36 == 0) for x in range(-40, 40)) and (20 + 4)*(12 + 4) == 384 and all(((20 + x)*(12 + x) == 384) == (x*x + 32*x - 144 == 0) for x in range(-60, 60)) and (240 + 384)/4 == 156",
+     "opts": [
+      [
+       "x² + 32x - 144 = 0",
+       "ALG-QUAD-STORY-COUNT"
+      ],
+      [
+       "x² + 16x + 156 = 0",
+       "ALG-QUAD-STORY-SIGN"
+      ],
+      [
+       "x² - 36 = 0",
+       "ALG-QUAD-STORY-EXPAND"
+      ],
+      [
+       "x² + 16x - 36 = 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Another open box is made in Rani's way: a square of side 9 cm is cut from each corner of a square sheet of side x cm and the sides are folded up. For this box the equation comes to (x - 18)² = 25. How much does this box hold?",
+     "hint": "Work backwards. (x - 18)² is the area of the base. The height is 9 cm.",
+     "check": "9*25 == 225 and (23 - 18)**2 == 25 and 9*5*5 == 225 and 9*5 == 45 and 81*25 == 2025",
+     "opts": [
+      [
+       "25 cm³",
+       "ALG-QUAD-STORY-MEASURE"
+      ],
+      [
+       "225 cm³",
+       null
+      ],
+      [
+       "45 cm³",
+       "ALG-QUAD-STORY-MEASURE"
+      ],
+      [
+       "2025 cm³",
+       "ALG-QUAD-STORY-QUANTITY"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For the Kho-Kho court (29 m by 16 m, in a plot of 558 m², with a space of the same width all round) a student writes (29 + x)(16 + x) = 558 and finds that x = 2 fits. He says: 'The space for spectators is 2 m wide.' Judge.",
+     "hint": "In his equation, what has been added to the length: the space at one end, or at both ends together?",
+     "check": "(29 + 2)*(16 + 2) == 558 and (29 + 2*1)*(16 + 2*1) == 558 and (29 + 2*2)*(16 + 2*2) != 558",
+     "opts": [
+      [
+       "He is right: 31 × 18 = 558, so the space is 2 m wide",
+       "ALG-QUAD-STORY-COUNT"
+      ],
+      [
+       "He is right, and the plot is 29 + 2 × 2 = 33 m long",
+       "ALG-QUAD-STORY-QUANTITY"
+      ],
+      [
+       "He is wrong: his x is the space at both ends together, so the space is 1 m wide",
+       null
+      ],
+      [
+       "He is wrong: x = 2 does not fit his own equation",
+       "ALG-QUAD-STORY-EXPAND"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.2a",
+   "name": "What a quadratic equation is: ax² + bx + c = 0 with a not zero; reading a, b and c",
+   "seq": 2,
+   "mistakes": [
+    {
+     "code": "ALG-QUAD-DEF-AZERO",
+     "short": "CON",
+     "text": "Gets the condition wrong: thinks b or c may not be zero, that a may be zero, or that a must be positive"
+    },
+    {
+     "code": "ALG-QUAD-DEF-COEFF",
+     "short": "NOT",
+     "text": "Reads a, b and c by their place in the line, not by the power of x they go with, or takes the 0 or a number that has not been moved"
+    },
+    {
+     "code": "ALG-QUAD-DEF-SIGN",
+     "short": "SE",
+     "text": "Drops or changes the sign of a coefficient when reading it or when moving a term to the other side"
+    },
+    {
+     "code": "ALG-QUAD-DEF-DEGREE",
+     "short": "CON",
+     "text": "Takes an equation of degree 1 or degree 3 for a quadratic equation"
+    },
+    {
+     "code": "ALG-QUAD-DEF-LOOKS",
+     "short": "CON",
+     "text": "Judges by the look: refuses a quadratic equation because a term is missing, the terms are out of order or the letter is not x, or accepts one only because x² is written in it"
+    },
+    {
+     "code": "ALG-QUAD-DEF-USE",
+     "short": "CON",
+     "text": "Takes a situation with a steady rate (a straight-line relation) for one that needs a quadratic equation"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which is the standard form of a quadratic equation in x?",
+     "hint": "The highest power of x is 2, and the x² term must really be there.",
+     "opts": [
+      [
+       "ax² + bx + c = 0, where a, b, c are real numbers and none of them is zero",
+       "ALG-QUAD-DEF-AZERO"
+      ],
+      [
+       "ax + b = 0, where a, b are real numbers and a is not zero",
+       "ALG-QUAD-DEF-DEGREE"
+      ],
+      [
+       "ax² + bx + c = 0, where a, b, c are real numbers and a is not zero",
+       null
+      ],
+      [
+       "ax³ + bx² + cx + d = 0, where a is not zero",
+       "ALG-QUAD-DEF-DEGREE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In ax² + bx + c = 0 the book says that a is not zero. Why is this needed?",
+     "hint": "Put a = 0. What is left of the equation?",
+     "opts": [
+      [
+       "If a = 0 the x² term goes, and bx + c = 0 is not of degree 2",
+       null
+      ],
+      [
+       "No coefficient of an equation may be zero",
+       "ALG-QUAD-DEF-AZERO"
+      ],
+      [
+       "a must be a positive number",
+       "ALG-QUAD-DEF-AZERO"
+      ],
+      [
+       "If a = 0 the whole equation becomes 0 = 0",
+       "ALG-QUAD-DEF-COEFF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The Kho-Kho court problem gives 2x² + 45x - 47 = 0. Comparing with ax² + bx + c = 0, what is c?",
+     "hint": "c is the term without x. Take its sign with it.",
+     "check": "all(2*x*x + 45*x - 47 == 2*x*x + 45*x + (-47) for x in range(-5, 6)) and 2*1 + 45*1 - 47 == 0",
+     "opts": [
+      [
+       "47",
+       "ALG-QUAD-DEF-SIGN"
+      ],
+      [
+       "-47",
+       null
+      ],
+      [
+       "45",
+       "ALG-QUAD-DEF-COEFF"
+      ],
+      [
+       "0",
+       "ALG-QUAD-DEF-COEFF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is a quadratic equation?",
+     "hint": "Bring all the terms to one side and look at the highest power of x.",
+     "opts": [
+      [
+       "x³ - 6x² + 2x - 1 = 0",
+       "ALG-QUAD-DEF-DEGREE"
+      ],
+      [
+       "7x = 2",
+       "ALG-QUAD-DEF-DEGREE"
+      ],
+      [
+       "7x = 2x²",
+       null
+      ],
+      [
+       "None of them, because none is written as ax² + bx + c = 0",
+       "ALG-QUAD-DEF-LOOKS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "According to the book, which of these is worked out with a quadratic equation?",
+     "hint": "The book lists the path of a rocket, the shape of a satellite dish, the path of a projectile and one thing about vehicles.",
+     "opts": [
+      [
+       "The cost of some notebooks when each costs the same",
+       "ALG-QUAD-DEF-USE"
+      ],
+      [
+       "The distance a vehicle needs to stop when the brakes are applied",
+       null
+      ],
+      [
+       "The distance covered in a given time at a steady speed",
+       "ALG-QUAD-DEF-USE"
+      ],
+      [
+       "The perimeter of a square of a given side",
+       "ALG-QUAD-DEF-USE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "4x - 3x² + 2 = 0 is compared with ax² + bx + c = 0. What are a, b and c?",
+     "hint": "First write the terms in descending order of the power of x: the x² term, then the x term, then the number.",
+     "check": "all(4*x - 3*x*x + 2 == (-3)*x*x + 4*x + 2 for x in range(-6, 7))",
+     "opts": [
+      [
+       "a = 4, b = -3, c = 2",
+       "ALG-QUAD-DEF-COEFF"
+      ],
+      [
+       "a = 3, b = 4, c = 2",
+       "ALG-QUAD-DEF-SIGN"
+      ],
+      [
+       "a = -3, b = 4, c = 2",
+       null
+      ],
+      [
+       "It is not a quadratic equation, because it begins with 4x",
+       "ALG-QUAD-DEF-LOOKS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "3y² = 192 is written in the form ay² + by + c = 0. What are a, b and c?",
+     "hint": "Take 192 to the left. There is no y term, so its coefficient is 0.",
+     "check": "all((3*y*y == 192) == (3*y*y + 0*y - 192 == 0) for y in range(-10, 11)) and 3*8*8 == 192",
+     "opts": [
+      [
+       "a = 3, b = 0, c = -192",
+       null
+      ],
+      [
+       "a = 3, b = 192, c = 0",
+       "ALG-QUAD-DEF-COEFF"
+      ],
+      [
+       "a = 3, b = 0, c = 192",
+       "ALG-QUAD-DEF-SIGN"
+      ],
+      [
+       "It cannot be done: the letter is y and there is no y term",
+       "ALG-QUAD-DEF-LOOKS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For which value of k is (k - 2)x² + 3x + 1 = 0 NOT a quadratic equation?",
+     "hint": "It stops being quadratic when the coefficient of x² becomes 0.",
+     "check": "(2 - 2) == 0 and (0 - 2) != 0 and (-2 - 2) != 0",
+     "opts": [
+      [
+       "k = 0",
+       "ALG-QUAD-DEF-AZERO"
+      ],
+      [
+       "k = -2",
+       "ALG-QUAD-DEF-SIGN"
+      ],
+      [
+       "No value of k: x² is written in it, so it is always quadratic",
+       "ALG-QUAD-DEF-LOOKS"
+      ],
+      [
+       "k = 2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "7x = 2x² is written as 2x² + bx + c = 0. What are b and c?",
+     "hint": "Take 7x to the other side. What is the term without x now?",
+     "check": "all((7*x == 2*x*x) == (2*x*x - 7*x + 0 == 0) for x in range(-10, 11))",
+     "opts": [
+      [
+       "b = 7 and c = 0",
+       "ALG-QUAD-DEF-SIGN"
+      ],
+      [
+       "b = -7 and c = 0",
+       null
+      ],
+      [
+       "b = 0 and c = -7",
+       "ALG-QUAD-DEF-COEFF"
+      ],
+      [
+       "It cannot be written this way, because c would be zero",
+       "ALG-QUAD-DEF-AZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For which values of p is (p² - 9)x² + (p + 3)x + 5 = 0 a quadratic equation?",
+     "hint": "Only the coefficient of x² matters. For which values of p is p² - 9 equal to 0?",
+     "check": "(3*3 - 9) == 0 and ((-3)**2 - 9) == 0 and all((p*p - 9) != 0 for p in range(-10, 11) if p not in (3, -3))",
+     "opts": [
+      [
+       "Every value of p except 3 and -3",
+       null
+      ],
+      [
+       "Every value of p except 3",
+       "ALG-QUAD-DEF-SIGN"
+      ],
+      [
+       "Every value of p except -3",
+       "ALG-QUAD-DEF-AZERO"
+      ],
+      [
+       "Every value of p, because x² is written in it",
+       "ALG-QUAD-DEF-LOOKS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Three students look at 2x² - 50 = 0. Anil: 'It is not a quadratic equation, because it has no x term.' Bala: 'It is quadratic, with a = 2, b = 0 and c = -50.' Chitra: 'It is quadratic, with a = 2, b = -50 and c = 0.' Who is right?",
+     "hint": "Only a must not be zero. b goes with x and c is the term without x.",
+     "check": "all(2*x*x - 50 == 2*x*x + 0*x + (-50) for x in range(-6, 7))",
+     "opts": [
+      [
+       "Anil",
+       "ALG-QUAD-DEF-LOOKS"
+      ],
+      [
+       "Chitra",
+       "ALG-QUAD-DEF-COEFF"
+      ],
+      [
+       "Bala",
+       null
+      ],
+      [
+       "None of them: it is quadratic only after an x term is added",
+       "ALG-QUAD-DEF-AZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For the marbles problem the book first gets -x² + 45x - 324 = 0 and then writes x² - 45x + 324 = 0. A student says: 'These are two different equations, so one of them must be wrong.' Judge.",
+     "hint": "Multiply both sides of the first equation by -1. Do the same values of x fit both?",
+     "check": "all((-x*x + 45*x - 324 == 0) == (x*x - 45*x + 324 == 0) for x in range(0, 50)) and 36*36 - 45*36 + 324 == 0 and 9*9 - 45*9 + 324 == 0",
+     "opts": [
+      [
+       "He is right: only the second is a quadratic equation, because a must be positive",
+       "ALG-QUAD-DEF-AZERO"
+      ],
+      [
+       "He is right: changing the signs changes the values of x that fit",
+       "ALG-QUAD-DEF-SIGN"
+      ],
+      [
+       "He is wrong: neither of them is in the form ax² + bx + c = 0",
+       "ALG-QUAD-DEF-LOOKS"
+      ],
+      [
+       "He is wrong: the second is the first multiplied by -1, so the same values of x fit both",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.2b",
+   "name": "Is it a quadratic equation? Simplify first, then look at the degree",
+   "seq": 3,
+   "mistakes": [
+    {
+     "code": "ALG-QUAD-CHECK-LOOKS",
+     "short": "CON",
+     "text": "Decides by the look of the equation as given, without simplifying: sees x², a cube or brackets and stops there"
+    },
+    {
+     "code": "ALG-QUAD-CHECK-EXPAND",
+     "short": "CE",
+     "text": "Slip in multiplying out: (x - 2)² as x² - 4, (x + 1)² as x² + 1, (x + 2)³ as x³ + 8, or a product missed"
+    },
+    {
+     "code": "ALG-QUAD-CHECK-SIGN",
+     "short": "SE",
+     "text": "Sign slip when the terms are taken to one side"
+    },
+    {
+     "code": "ALG-QUAD-CHECK-CANCEL",
+     "short": "STEP",
+     "text": "Cancels wrongly: drops x² or x³ terms that do not cancel, adds the two sides instead of taking one from the other, or keeps terms that do cancel"
+    },
+    {
+     "code": "ALG-QUAD-CHECK-DEGREE",
+     "short": "CON",
+     "text": "Simplifies correctly but names the kind wrongly: calls an equation of degree 1 quadratic, or says x² + 7 = 0 is not quadratic"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The book simplifies (x - 2)² + 1 = 2x - 3. Which equation does it get?",
+     "hint": "(x - 2)² = x² - 4x + 4. Then take 2x and -3 to the left, changing their signs.",
+     "check": "all(((x - 2)**2 + 1 == 2*x - 3) == (x*x - 6*x + 8 == 0) for x in range(-10, 11)) and all((x - 2)**2 + 1 - (2*x - 3) == x*x - 6*x + 8 for x in range(-10, 11))",
+     "opts": [
+      [
+       "x² - 2x = 0",
+       "ALG-QUAD-CHECK-EXPAND"
+      ],
+      [
+       "x² - 6x + 8 = 0",
+       null
+      ],
+      [
+       "x² - 2x + 2 = 0",
+       "ALG-QUAD-CHECK-SIGN"
+      ],
+      [
+       "-6x + 8 = 0",
+       "ALG-QUAD-CHECK-CANCEL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The book simplifies x(x + 1) + 8 = (x + 2)(x - 2) to x + 12 = 0. Is the given equation a quadratic equation?",
+     "hint": "What happened to x² when the terms were taken to one side?",
+     "opts": [
+      [
+       "Yes, because x² comes on both sides when the brackets are removed",
+       "ALG-QUAD-CHECK-LOOKS"
+      ],
+      [
+       "Yes, because x + 12 = 0 is a quadratic equation with a = 0",
+       "ALG-QUAD-CHECK-DEGREE"
+      ],
+      [
+       "Yes: the two x² terms add up, giving 2x² + x + 12 = 0",
+       "ALG-QUAD-CHECK-CANCEL"
+      ],
+      [
+       "No: the x² terms cancel, and x + 12 = 0 is of degree 1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The book simplifies x(2x + 3) = x² + 1. Which equation does it get?",
+     "hint": "The left side is 2x² + 3x. Take x² and 1 to the left.",
+     "check": "all((x*(2*x + 3) == x*x + 1) == (x*x + 3*x - 1 == 0) for x in range(-10, 11)) and all(x*(2*x + 3) - (x*x + 1) == x*x + 3*x - 1 for x in range(-10, 11))",
+     "opts": [
+      [
+       "x² + 3x - 1 = 0",
+       null
+      ],
+      [
+       "3x² + 3x + 1 = 0",
+       "ALG-QUAD-CHECK-SIGN"
+      ],
+      [
+       "x² + 3x + 1 = 0",
+       "ALG-QUAD-CHECK-SIGN"
+      ],
+      [
+       "3x - 1 = 0",
+       "ALG-QUAD-CHECK-CANCEL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "To check (x + 2)³ = x³ - 4 the book first multiplies out (x + 2)³. What does it get?",
+     "hint": "(x + 2)³ = (x + 2)²(x + 2) = (x² + 4x + 4)(x + 2).",
+     "check": "all((x + 2)**3 == x**3 + 6*x*x + 12*x + 8 for x in range(-6, 7))",
+     "opts": [
+      [
+       "x³ + 8",
+       "ALG-QUAD-CHECK-EXPAND"
+      ],
+      [
+       "x³ + 2x² + 4x + 8",
+       "ALG-QUAD-CHECK-EXPAND"
+      ],
+      [
+       "x³ + 6x² + 12x + 8",
+       null
+      ],
+      [
+       "x³ + 6x + 8",
+       "ALG-QUAD-CHECK-EXPAND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In the book, x(x + 1) + 8 = (x + 2)(x - 2) looks quadratic but is not, and (x + 2)³ = x³ - 4 looks cubic but is quadratic. What does the book want us to learn from this?",
+     "hint": "What did the book do to each equation before it decided?",
+     "opts": [
+      [
+       "If x² can be seen in the equation as given, that is enough to call it quadratic",
+       "ALG-QUAD-CHECK-LOOKS"
+      ],
+      [
+       "An equation that has a cube in it as given is always of degree 3",
+       "ALG-QUAD-CHECK-LOOKS"
+      ],
+      [
+       "Simplify the equation first, and only then decide whether it is quadratic",
+       null
+      ],
+      [
+       "If x² comes on both sides, the equation is never quadratic",
+       "ALG-QUAD-CHECK-CANCEL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What do we get when (x + 1)² = 2(x - 3) is simplified?",
+     "hint": "x² + 2x + 1 = 2x - 6. Take everything to the left. A quadratic equation need not have an x term.",
+     "check": "all((x + 1)**2 - 2*(x - 3) == x*x + 7 for x in range(-10, 11))",
+     "opts": [
+      [
+       "x² + 4x + 7 = 0, a quadratic equation",
+       "ALG-QUAD-CHECK-SIGN"
+      ],
+      [
+       "x² + 7 = 0, which is not a quadratic equation because it has no x term",
+       "ALG-QUAD-CHECK-DEGREE"
+      ],
+      [
+       "x² - 2x + 7 = 0, a quadratic equation",
+       "ALG-QUAD-CHECK-EXPAND"
+      ],
+      [
+       "x² + 7 = 0, a quadratic equation",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What do we get when (x - 2)(x + 1) = (x - 1)(x + 3) is simplified?",
+     "hint": "Left side: x² - x - 2. Right side: x² + 2x - 3. Take one from the other.",
+     "check": "all((x - 2)*(x + 1) - (x - 1)*(x + 3) == -3*x + 1 for x in range(-10, 11)) and all((x - 2)*(x + 1) == x*x - x - 2 and (x - 1)*(x + 3) == x*x + 2*x - 3 for x in range(-10, 11))",
+     "opts": [
+      [
+       "-3x + 1 = 0, which is not a quadratic equation",
+       null
+      ],
+      [
+       "2x² + x - 5 = 0, a quadratic equation",
+       "ALG-QUAD-CHECK-CANCEL"
+      ],
+      [
+       "x² - 3x + 1 = 0, a quadratic equation",
+       "ALG-QUAD-CHECK-CANCEL"
+      ],
+      [
+       "Nothing needs to be done: each side has two brackets, so it is a quadratic equation",
+       "ALG-QUAD-CHECK-LOOKS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Is x³ - 4x² - x + 1 = (x - 2)³ a quadratic equation?",
+     "hint": "(x - 2)³ = x³ - 6x² + 12x - 8. Take it from the left side and see which powers are left.",
+     "check": "all(x**3 - 4*x*x - x + 1 - (x - 2)**3 == 2*x*x - 13*x + 9 for x in range(-6, 7)) and all((x - 2)**3 == x**3 - 6*x*x + 12*x - 8 for x in range(-6, 7))",
+     "opts": [
+      [
+       "No: it has x³ in it, so it is of degree 3",
+       "ALG-QUAD-CHECK-LOOKS"
+      ],
+      [
+       "Yes: it becomes 4x² + x - 9 = 0",
+       "ALG-QUAD-CHECK-EXPAND"
+      ],
+      [
+       "Yes: it becomes 2x² - 13x + 9 = 0",
+       null
+      ],
+      [
+       "Yes: it becomes -10x² + 11x - 7 = 0",
+       "ALG-QUAD-CHECK-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which of these is NOT a quadratic equation?",
+     "hint": "Simplify each one. In which one does x² go away?",
+     "check": "all(x*x + 3*x + 1 - (x - 2)**2 == 7*x - 3 for x in range(-6, 7)) and all((x - 3)*(2*x + 1) - x*(x + 5) == x*x - 10*x - 3 for x in range(-6, 7)) and all((x + 2)**3 - (x**3 - 4) == 6*x*x + 12*x + 12 for x in range(-6, 7)) and all((2*x - 1)*(x - 3) - (x + 5)*(x - 1) == x*x - 11*x + 8 for x in range(-6, 7))",
+     "opts": [
+      [
+       "(x - 3)(2x + 1) = x(x + 5)",
+       "ALG-QUAD-CHECK-CANCEL"
+      ],
+      [
+       "x² + 3x + 1 = (x - 2)²",
+       null
+      ],
+      [
+       "(x + 2)³ = x³ - 4",
+       "ALG-QUAD-CHECK-LOOKS"
+      ],
+      [
+       "(2x - 1)(x - 3) = (x + 5)(x - 1)",
+       "ALG-QUAD-CHECK-CANCEL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Is (x + 2)³ = 2x(x² - 1) a quadratic equation?",
+     "hint": "The left side has x³ once. How many x³ does the right side have? Do they cancel fully?",
+     "check": "all(2*x*(x*x - 1) - (x + 2)**3 == x**3 - 6*x*x - 14*x - 8 for x in range(-6, 7))",
+     "opts": [
+      [
+       "Yes. The x³ terms cancel, as they do in (x + 2)³ = x³ - 4, and 6x² + 14x + 8 = 0 is left",
+       "ALG-QUAD-CHECK-CANCEL"
+      ],
+      [
+       "No. The right side has 2x³, so x³ - 6x² - 14x - 8 = 0 is left, which is of degree 3",
+       null
+      ],
+      [
+       "Yes. The bracket (x² - 1) shows that it is quadratic",
+       "ALG-QUAD-CHECK-LOOKS"
+      ],
+      [
+       "No. All the higher powers cancel and 14x + 8 = 0 is left, which is of degree 1",
+       "ALG-QUAD-CHECK-CANCEL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For which value of k is kx(x - 1) = 3x² + 5 NOT a quadratic equation?",
+     "hint": "Take all the terms to one side and collect the x² terms: (k - 3)x². When is this term missing?",
+     "check": "all(3*x*(x - 1) - (3*x*x + 5) == -3*x - 5 for x in range(-6, 7)) and all(0*x*(x - 1) - (3*x*x + 5) == -3*x*x - 5 for x in range(-6, 7)) and all((-3)*x*(x - 1) - (3*x*x + 5) == -6*x*x + 3*x - 5 for x in range(-6, 7))",
+     "opts": [
+      [
+       "k = 0",
+       "ALG-QUAD-CHECK-LOOKS"
+      ],
+      [
+       "k = -3",
+       "ALG-QUAD-CHECK-SIGN"
+      ],
+      [
+       "k = 3",
+       null
+      ],
+      [
+       "Every value of k, because the x² terms on the two sides always cancel",
+       "ALG-QUAD-CHECK-CANCEL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A student looks at (2x + 1)(3x + 1) = 6(x - 1)(x - 2) and says: 'Each side multiplies out to a polynomial of degree 2, so this is a quadratic equation.' Judge.",
+     "hint": "Left side: 6x² + 5x + 1. Right side: 6x² - 18x + 12. Take one from the other.",
+     "check": "all((2*x + 1)*(3*x + 1) - 6*(x - 1)*(x - 2) == 23*x - 11 for x in range(-6, 7)) and all((2*x + 1)*(3*x + 1) == 6*x*x + 5*x + 1 and 6*(x - 1)*(x - 2) == 6*x*x - 18*x + 12 for x in range(-6, 7))",
+     "opts": [
+      [
+       "He is right: both sides are of degree 2",
+       "ALG-QUAD-CHECK-LOOKS"
+      ],
+      [
+       "He is right: it becomes 12x² - 13x + 13 = 0",
+       "ALG-QUAD-CHECK-CANCEL"
+      ],
+      [
+       "He is wrong: the 6x² terms cancel and -13x - 11 = 0 is left, which is of degree 1",
+       "ALG-QUAD-CHECK-SIGN"
+      ],
+      [
+       "He is wrong: the 6x² terms cancel and 23x - 11 = 0 is left, which is of degree 1",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.2c",
+   "name": "Writing a quadratic equation from words: marbles, consecutive integers, ages",
+   "seq": 4,
+   "mistakes": [
+    {
+     "code": "ALG-QUAD-WORDS-SUMPROD",
+     "short": "CON",
+     "text": "Adds where the story says product, or multiplies where the story says together"
+    },
+    {
+     "code": "ALG-QUAD-WORDS-BEFORE",
+     "short": "STEP",
+     "text": "Uses the amounts before the change: forgets 'each lost 5' or 'after 3 years', or makes the change for one of the two only"
+    },
+    {
+     "code": "ALG-QUAD-WORDS-OTHER",
+     "short": "CON",
+     "text": "Writes the second quantity wrongly: x - 45 or 45 + x for 'together 45', x + 2 or 2x for the next integer, 26x for '26 years older'"
+    },
+    {
+     "code": "ALG-QUAD-WORDS-EXPAND",
+     "short": "CE",
+     "text": "Slip in multiplying out the product: a term lost or a wrong number"
+    },
+    {
+     "code": "ALG-QUAD-WORDS-SIGN",
+     "short": "SE",
+     "text": "Sign slip when a number is taken to the other side, when a change is made (adds 5 where 5 are lost), or when only some signs are changed in multiplying by -1"
+    },
+    {
+     "code": "ALG-QUAD-WORDS-MEANING",
+     "short": "CON",
+     "text": "Mixes up what x stands for or what its value tells: gives one person's number to both, or thinks the equation does not change when x is given a new meaning"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Sridhar and Rajendar together have 45 marbles. Sridhar has x marbles. How many marbles does Rajendar have?",
+     "hint": "The two numbers add up to 45.",
+     "opts": [
+      [
+       "x - 45",
+       "ALG-QUAD-WORDS-OTHER"
+      ],
+      [
+       "45 + x",
+       "ALG-QUAD-WORDS-OTHER"
+      ],
+      [
+       "45 - x",
+       null
+      ],
+      [
+       "45x",
+       "ALG-QUAD-WORDS-SUMPROD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Sridhar and Rajendar together have 45 marbles. Sridhar has x marbles. Both of them lose 5 marbles each. How many marbles does Rajendar have now?",
+     "hint": "Rajendar had 45 - x. Take 5 from that.",
+     "check": "all((45 - x) - 5 == 40 - x for x in range(0, 46)) and (45 - 9) - 5 == 31",
+     "opts": [
+      [
+       "40 - x",
+       null
+      ],
+      [
+       "45 - x",
+       "ALG-QUAD-WORDS-BEFORE"
+      ],
+      [
+       "50 - x",
+       "ALG-QUAD-WORDS-SIGN"
+      ],
+      [
+       "x - 5",
+       "ALG-QUAD-WORDS-MEANING"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Sridhar and Rajendar together have 45 marbles. Sridhar has x marbles. Both of them lose 5 marbles each, and the product of the numbers of marbles they now have is 124. Which equation fits?",
+     "hint": "Now Sridhar has x - 5 and Rajendar has 40 - x. 'Product' means multiply.",
+     "check": "(36 - 5)*(40 - 36) == 124 and (9 - 5)*(40 - 9) == 124 and 36*(45 - 36) != 124 and (36 - 5)*(45 - 36) != 124",
+     "opts": [
+      [
+       "x(45 - x) = 124",
+       "ALG-QUAD-WORDS-BEFORE"
+      ],
+      [
+       "(x - 5) + (40 - x) = 124",
+       "ALG-QUAD-WORDS-SUMPROD"
+      ],
+      [
+       "(x - 5)(45 - x) = 124",
+       "ALG-QUAD-WORDS-BEFORE"
+      ],
+      [
+       "(x - 5)(40 - x) = 124",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The product of two consecutive positive integers is 306. Let the smaller integer be x. Which equation fits?",
+     "hint": "The integer after x is x + 1. 'Product' means multiply.",
+     "check": "17*18 == 306 and 17 + 18 != 306 and 17*19 != 306 and 17*34 != 306",
+     "opts": [
+      [
+       "x + (x + 1) = 306",
+       "ALG-QUAD-WORDS-SUMPROD"
+      ],
+      [
+       "x(x + 1) = 306",
+       null
+      ],
+      [
+       "x(x + 2) = 306",
+       "ALG-QUAD-WORDS-OTHER"
+      ],
+      [
+       "x × 2x = 306",
+       "ALG-QUAD-WORDS-OTHER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Rohan's mother is 26 years older than him. Let Rohan's present age be x years. How old will his mother be after 3 years?",
+     "hint": "She is x + 26 now. Add 3 years to that.",
+     "opts": [
+      [
+       "x + 26",
+       "ALG-QUAD-WORDS-BEFORE"
+      ],
+      [
+       "26x + 3",
+       "ALG-QUAD-WORDS-OTHER"
+      ],
+      [
+       "x + 29",
+       null
+      ],
+      [
+       "x + 23",
+       "ALG-QUAD-WORDS-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "For the marbles problem the book gets (x - 5)(40 - x) = 124. Written with 0 on the right and with x² having the coefficient 1, which equation is it?",
+     "hint": "(x - 5)(40 - x) = -x² + 45x - 200. Take 124 across, then multiply every term by -1.",
+     "check": "all(((x - 5)*(40 - x) == 124) == (x*x - 45*x + 324 == 0) for x in range(0, 46)) and all((x - 5)*(40 - x) == -x*x + 45*x - 200 for x in range(0, 46)) and 200 + 124 == 324 and 200 - 124 == 76",
+     "opts": [
+      [
+       "x² - 45x + 76 = 0",
+       "ALG-QUAD-WORDS-SIGN"
+      ],
+      [
+       "x² - 45x - 324 = 0",
+       "ALG-QUAD-WORDS-SIGN"
+      ],
+      [
+       "x² - 45x + 324 = 0",
+       null
+      ],
+      [
+       "x² - 40x + 324 = 0",
+       "ALG-QUAD-WORDS-EXPAND"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Rohan's mother is 26 years older than him. Let Rohan's present age be x years. After 3 years the product of their ages (in years) will be 360. Which equation fits?",
+     "hint": "After 3 years Rohan is x + 3 and his mother is x + 29. Multiply, then take 360 across.",
+     "check": "all(((x + 3)*(x + 29) == 360) == (x*x + 32*x - 273 == 0) for x in range(0, 60)) and (7 + 3)*(7 + 29) == 360 and 3*29 - 360 == -273 and 3*29 + 360 == 447",
+     "opts": [
+      [
+       "x² + 32x - 273 = 0",
+       null
+      ],
+      [
+       "x² + 26x - 360 = 0",
+       "ALG-QUAD-WORDS-BEFORE"
+      ],
+      [
+       "x² + 32x + 447 = 0",
+       "ALG-QUAD-WORDS-SIGN"
+      ],
+      [
+       "x² + 32x - 328 = 0",
+       "ALG-QUAD-WORDS-EXPAND"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The product of two consecutive positive integers is 306. With the smaller integer as x, which equation is this in standard form?",
+     "hint": "x(x + 1) = 306. Multiply out, then take 306 to the left.",
+     "check": "all((x*(x + 1) == 306) == (x*x + x - 306 == 0) for x in range(1, 40)) and 17*18 == 306",
+     "opts": [
+      [
+       "x² + x + 306 = 0",
+       "ALG-QUAD-WORDS-SIGN"
+      ],
+      [
+       "2x - 305 = 0",
+       "ALG-QUAD-WORDS-SUMPROD"
+      ],
+      [
+       "x² + 2x - 306 = 0",
+       "ALG-QUAD-WORDS-OTHER"
+      ],
+      [
+       "x² + x - 306 = 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In the marbles problem (45 marbles together; each loses 5; the product is then 124) x is the number Sridhar had at first, and the equation is x² - 45x + 324 = 0. One value that fits it is x = 36. What does that value tell us?",
+     "hint": "x is what Sridhar had at the start. Rajendar had 45 - x.",
+     "check": "36*36 - 45*36 + 324 == 0 and 36 + 9 == 45 and (36 - 5)*(9 - 5) == 124",
+     "opts": [
+      [
+       "Sridhar had 36 marbles and Rajendar had 9 at the start",
+       null
+      ],
+      [
+       "Each of them had 36 marbles at the start",
+       "ALG-QUAD-WORDS-MEANING"
+      ],
+      [
+       "Sridhar has 36 marbles left after losing 5",
+       "ALG-QUAD-WORDS-BEFORE"
+      ],
+      [
+       "Sridhar and Rajendar had 36 marbles together",
+       "ALG-QUAD-WORDS-MEANING"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The product of two consecutive odd positive integers is 323. Let the smaller one be x. Which equation fits?",
+     "hint": "The odd number after x is 2 more than x, not 1 more.",
+     "check": "17*19 == 323 and all((x*(x + 2) == 323) == (x*x + 2*x - 323 == 0) for x in range(1, 40))",
+     "opts": [
+      [
+       "x² + x - 323 = 0",
+       "ALG-QUAD-WORDS-OTHER"
+      ],
+      [
+       "x² + 2x + 323 = 0",
+       "ALG-QUAD-WORDS-SIGN"
+      ],
+      [
+       "x² + 2x - 323 = 0",
+       null
+      ],
+      [
+       "2x - 321 = 0",
+       "ALG-QUAD-WORDS-SUMPROD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Sridhar and Rajendar together have 45 marbles. Both lose 5 marbles each, and the product of the numbers they now have is 124. This time let x be the number Sridhar has AFTER losing 5. Which equation fits?",
+     "hint": "After the losses they have 45 - 10 = 35 marbles together, so Rajendar now has 35 - x.",
+     "check": "all((x*(35 - x) == 124) == (x*x - 35*x + 124 == 0) for x in range(0, 36)) and 31*4 == 124 and 31 + 4 == 45 - 10 and 31 + 5 == 36",
+     "opts": [
+      [
+       "x² - 45x + 324 = 0",
+       "ALG-QUAD-WORDS-MEANING"
+      ],
+      [
+       "x² - 35x + 124 = 0",
+       null
+      ],
+      [
+       "x² - 40x + 124 = 0",
+       "ALG-QUAD-WORDS-BEFORE"
+      ],
+      [
+       "x² - 35x - 124 = 0",
+       "ALG-QUAD-WORDS-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Rohan's mother is 26 years older than him. After 3 years the product of their ages (in years) will be 360. Rohan's present age is to be found. A student lets x be the MOTHER's present age and writes (x + 3)(x - 23) = 360. Judge.",
+     "hint": "If the mother is x, Rohan is x - 26 now. How old is he after 3 years?",
+     "check": "(33 + 3)*(33 - 23) == 360 and 33 - 26 == 7 and (7 + 3)*(7 + 29) == 360 and all((x - 26) + 3 == x - 23 for x in range(26, 80))",
+     "opts": [
+      [
+       "He is wrong: x must stand for Rohan's age, because that is what is asked",
+       "ALG-QUAD-WORDS-MEANING"
+      ],
+      [
+       "He is wrong: after 3 years Rohan will be x - 29",
+       "ALG-QUAD-WORDS-SIGN"
+      ],
+      [
+       "He is wrong: it should be (x + 3)(x - 26) = 360",
+       "ALG-QUAD-WORDS-BEFORE"
+      ],
+      [
+       "He is right: Rohan is x - 26 now and x - 23 after 3 years",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.2d",
+   "name": "Writing a quadratic equation from words: right triangle, rectangular plot, train",
+   "seq": 5,
+   "mistakes": [
+    {
+     "code": "ALG-QUAD-GEOM-PYTH",
+     "short": "CON",
+     "text": "Uses the right-triangle rule wrongly: adds the sides and not their squares, forgets to square the hypotenuse, or puts the hypotenuse on the wrong side"
+    },
+    {
+     "code": "ALG-QUAD-GEOM-RELREV",
+     "short": "CON",
+     "text": "Turns a comparison the wrong way or in the wrong order: 2(x + 1) for 'one more than twice x', x - 5 for the longer side, the extra time put on the faster journey, or the two numbers of the story changing places"
+    },
+    {
+     "code": "ALG-QUAD-GEOM-MEASURE",
+     "short": "CON",
+     "text": "Uses the wrong measure: the perimeter or the sum of the sides where the area is given"
+    },
+    {
+     "code": "ALG-QUAD-GEOM-TIME",
+     "short": "CON",
+     "text": "Writes time wrongly: distance × speed or speed ÷ distance instead of distance ÷ speed, or does not see that distance ÷ time is a speed"
+    },
+    {
+     "code": "ALG-QUAD-GEOM-EXPAND",
+     "short": "CE",
+     "text": "Slip in squaring or multiplying out: (x + 5)² as x² + 25, (x - 7)² as x² + 49"
+    },
+    {
+     "code": "ALG-QUAD-GEOM-SIGN",
+     "short": "SE",
+     "text": "Sign slip: adds where the story says less, or takes a number to the other side without changing its sign"
+    },
+    {
+     "code": "ALG-QUAD-GEOM-HALFSTEP",
+     "short": "STEP",
+     "text": "Divides or multiplies some terms of the equation and not the others"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The hypotenuse of a right triangle is 25 cm. The other two sides differ by 5 cm. Let the smaller of these two sides be x cm. What is the larger one?",
+     "hint": "'Differ by 5' means that the larger one is 5 more than the smaller one.",
+     "opts": [
+      [
+       "(x + 5) cm",
+       null
+      ],
+      [
+       "(x - 5) cm",
+       "ALG-QUAD-GEOM-RELREV"
+      ],
+      [
+       "5x cm",
+       "ALG-QUAD-GEOM-RELREV"
+      ],
+      [
+       "(25 - x) cm",
+       "ALG-QUAD-GEOM-PYTH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The hypotenuse of a right triangle is 25 cm. The other two sides are x cm and (x + 5) cm. Which equation fits?",
+     "hint": "In a right triangle, the squares of the two shorter sides add up to the square of the hypotenuse.",
+     "check": "15**2 + 20**2 == 25**2 and 20 - 15 == 5 and 15 + 20 != 25 and 15**2 + 20**2 != 25 and 15**2 + 25**2 != 20**2",
+     "opts": [
+      [
+       "x + (x + 5) = 25",
+       "ALG-QUAD-GEOM-PYTH"
+      ],
+      [
+       "x² + (x + 5)² = 25",
+       "ALG-QUAD-GEOM-PYTH"
+      ],
+      [
+       "x² + 25² = (x + 5)²",
+       "ALG-QUAD-GEOM-PYTH"
+      ],
+      [
+       "x² + (x + 5)² = 25²",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The length of a rectangular plot is one metre more than twice its breadth. Let the breadth be x metres. What is the length?",
+     "hint": "First take twice the breadth. Then add one metre.",
+     "check": "2*16 + 1 == 33 and 16*33 == 528 and 2*(16 + 1) != 33",
+     "opts": [
+      [
+       "2(x + 1) m",
+       "ALG-QUAD-GEOM-RELREV"
+      ],
+      [
+       "(2x + 1) m",
+       null
+      ],
+      [
+       "(x + 2) m",
+       "ALG-QUAD-GEOM-RELREV"
+      ],
+      [
+       "(2x - 1) m",
+       "ALG-QUAD-GEOM-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The area of a rectangular plot is 528 m². Its length is one metre more than twice its breadth. Let the breadth be x metres. Which equation fits?",
+     "hint": "Area = length × breadth, and the length is 2x + 1.",
+     "check": "16*(2*16 + 1) == 528 and 2*(16 + 33) != 528 and 16 + 33 != 528 and 2*16*17 != 528",
+     "opts": [
+      [
+       "x(2x + 1) = 528",
+       null
+      ],
+      [
+       "2(x + 2x + 1) = 528",
+       "ALG-QUAD-GEOM-MEASURE"
+      ],
+      [
+       "x + (2x + 1) = 528",
+       "ALG-QUAD-GEOM-MEASURE"
+      ],
+      [
+       "2x(x + 1) = 528",
+       "ALG-QUAD-GEOM-RELREV"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A train travels 480 km at a uniform speed of x km/h. How many hours does it take?",
+     "hint": "Time = distance ÷ speed.",
+     "opts": [
+      [
+       "480x",
+       "ALG-QUAD-GEOM-TIME"
+      ],
+      [
+       "x/480",
+       "ALG-QUAD-GEOM-TIME"
+      ],
+      [
+       "480/x",
+       null
+      ],
+      [
+       "480 - x",
+       "ALG-QUAD-GEOM-TIME"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "For the right triangle the book writes x² + (x + 5)² = 25². Which equation does it reach after simplifying?",
+     "hint": "(x + 5)² = x² + 10x + 25 and 25² = 625. Collect the terms, then divide every term by 2.",
+     "check": "all((x*x + (x + 5)**2 == 625) == (x*x + 5*x - 300 == 0) for x in range(-40, 40)) and all(x*x + (x + 5)**2 - 625 == 2*(x*x + 5*x - 300) for x in range(-40, 40))",
+     "opts": [
+      [
+       "x² - 300 = 0",
+       "ALG-QUAD-GEOM-EXPAND"
+      ],
+      [
+       "x² + 5x - 300 = 0",
+       null
+      ],
+      [
+       "x² + 5x + 325 = 0",
+       "ALG-QUAD-GEOM-SIGN"
+      ],
+      [
+       "x² + 10x - 300 = 0",
+       "ALG-QUAD-GEOM-HALFSTEP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The area of a rectangular plot is 528 m². Its length is one metre more than twice its breadth. With the breadth as x metres, which equation is this in standard form?",
+     "hint": "x(2x + 1) = 528. Multiply out and take 528 to the left.",
+     "check": "all((x*(2*x + 1) == 528) == (2*x*x + x - 528 == 0) for x in range(0, 40)) and 16*33 == 528",
+     "opts": [
+      [
+       "2x² + x + 528 = 0",
+       "ALG-QUAD-GEOM-SIGN"
+      ],
+      [
+       "2x² + 2x - 528 = 0",
+       "ALG-QUAD-GEOM-RELREV"
+      ],
+      [
+       "6x - 526 = 0",
+       "ALG-QUAD-GEOM-MEASURE"
+      ],
+      [
+       "2x² + x - 528 = 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A train travels 480 km at a uniform speed. If the speed had been 8 km/h less, it would have taken 3 hours more for the same distance. Let the speed of the train be x km/h. Which equation fits?",
+     "hint": "The slower journey takes longer. Time at the lower speed - time at the usual speed = 3.",
+     "check": "480/(40 - 8) - 480/40 == 3 and 480/40 - 480/(40 - 8) != 3 and 480/(40 + 8) - 480/40 != 3",
+     "opts": [
+      [
+       "480/(x - 8) - 480/x = 3",
+       null
+      ],
+      [
+       "480/x - 480/(x - 8) = 3",
+       "ALG-QUAD-GEOM-RELREV"
+      ],
+      [
+       "480x - 480(x - 8) = 3",
+       "ALG-QUAD-GEOM-TIME"
+      ],
+      [
+       "480/(x + 8) - 480/x = 3",
+       "ALG-QUAD-GEOM-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For the train the equation is 480/(x - 8) - 480/x = 3. Which equation is this when both sides are multiplied by x(x - 8), every term is divided by 3 and it is written in standard form?",
+     "hint": "480x - 480(x - 8) = 3x(x - 8). The left side is 3840. Divide every term by 3.",
+     "check": "all((480*x - 480*(x - 8) == 3*x*(x - 8)) == (x*x - 8*x - 1280 == 0) for x in range(9, 100)) and 480*8 == 3840 and 3840/3 == 1280 and 40*40 - 8*40 - 1280 == 0",
+     "opts": [
+      [
+       "x² - 8x + 1280 = 0",
+       "ALG-QUAD-GEOM-SIGN"
+      ],
+      [
+       "x² - 8x - 3840 = 0",
+       "ALG-QUAD-GEOM-HALFSTEP"
+      ],
+      [
+       "x² - 8x - 1280 = 0",
+       null
+      ],
+      [
+       "x² - 24x - 1280 = 0",
+       "ALG-QUAD-GEOM-HALFSTEP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The hypotenuse of a right triangle is 13 cm. Of the other two sides, one is 7 cm shorter than the other. Let the LONGER of these two sides be x cm. Which equation fits?",
+     "hint": "The shorter side is x - 7. Write x² + (x - 7)² = 13², multiply out and divide by 2.",
+     "check": "12*12 + 5*5 == 169 and 12 - 7 == 5 and all((x*x + (x - 7)**2 == 169) == (x*x - 7*x - 60 == 0) for x in range(-20, 30)) and all((x*x + (x + 7)**2 == 169) == (x*x + 7*x - 60 == 0) for x in range(-30, 30))",
+     "opts": [
+      [
+       "x² + 7x - 60 = 0",
+       "ALG-QUAD-GEOM-RELREV"
+      ],
+      [
+       "x² - 60 = 0",
+       "ALG-QUAD-GEOM-EXPAND"
+      ],
+      [
+       "2x - 20 = 0",
+       "ALG-QUAD-GEOM-PYTH"
+      ],
+      [
+       "x² - 7x - 60 = 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The area of a rectangular plot is 528 m². Its length is one metre more than twice its breadth. This time let the LENGTH be y metres. Which equation in y fits?",
+     "hint": "If the length is y, twice the breadth is y - 1, so the breadth is (y - 1)/2.",
+     "check": "33*(33 - 1)/2 == 528 and 33*33 - 33 - 1056 == 0 and (33 - 1)/2 == 16 and all((y*(y - 1) == 2*528) == (y*y - y - 1056 == 0) for y in range(1, 60))",
+     "opts": [
+      [
+       "2y² + y - 528 = 0",
+       "ALG-QUAD-GEOM-RELREV"
+      ],
+      [
+       "y² - y - 1056 = 0",
+       null
+      ],
+      [
+       "y² - y - 528 = 0",
+       "ALG-QUAD-GEOM-HALFSTEP"
+      ],
+      [
+       "y² + y - 1056 = 0",
+       "ALG-QUAD-GEOM-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A train travels 480 km at a uniform speed. If the speed had been 8 km/h less, it would have taken 3 hours more for the same distance. A student lets t hours be the time the train really takes and writes 480/t - 480/(t + 3) = 8. Judge.",
+     "hint": "480/t is distance ÷ time. What does that give? What is 480/(t + 3)?",
+     "check": "480/12 - 480/(12 + 3) == 8 and 480/12 == 40 and 480/(40 - 8) == 12 + 3",
+     "opts": [
+      [
+       "He is wrong: 480/t is a time, not a speed, so the two sides do not match",
+       "ALG-QUAD-GEOM-TIME"
+      ],
+      [
+       "He is wrong: it should be 480/(t + 3) - 480/t = 8, because the slower journey has the bigger number",
+       "ALG-QUAD-GEOM-RELREV"
+      ],
+      [
+       "He is right: the speeds are 480/t and 480/(t + 3), and the first is 8 km/h more than the second",
+       null
+      ],
+      [
+       "He is wrong: the 3 and the 8 must change places, 480/t - 480/(t + 8) = 3",
+       "ALG-QUAD-GEOM-RELREV"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
