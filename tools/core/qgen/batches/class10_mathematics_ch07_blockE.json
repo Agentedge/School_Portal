@@ -1,0 +1,1351 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 7,
+ "chapter_name": "Coordinate Geometry",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), section 7.8 with 7.8.1 and 7.8.2 (pp. 182-188): the area of the triangle O, A(0, 4), B(6, 0); the area formula ½|x₁(y₂ - y₃) + x₂(y₃ - y₁) + x₃(y₁ - y₂)| and why it takes an absolute value; the area of a quadrilateral by cutting it into two triangles (Example 20); the triangle of mid-points (Exercise 7.3 item 3); collinear points give zero area (Examples 21 and 22); Heron's formula with the worked example 12 m, 9 m, 15 m (s = 18, area 54 m²) and its Do This (7 m, 24 m, 25 m; (0, 0), (4, 0), (4, 3)); Exercise 7.3 item 1 (iii) ((0, 0), (3, 0), (0, 2)). The online copy loses minus signs in Examples 18 to 22, the Try This and Think and Discuss of p. 185, the Do This items of pp. 184 and 186 and Exercise 7.3 items 1 (i), 1 (ii), 2, 3 and 4; where the working fixes the signs the numbers are used as our own and the book's item is not named. Exercise 7.3 item 5 is garbled and not used. The online copy prints no answers for Exercise 7.3; the answers used are worked out and recomputed. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "E - area of a triangle, area of a quadrilateral, collinear points, Heron's formula",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "7.8a",
+   "name": "Area of a triangle: base and height for O and a point on each axis; the formula ½|x₁(y₂ - y₃) + x₂(y₃ - y₁) + x₃(y₁ - y₂)| (Examples 18 and 19, Do This; Exercise 7.3 item 1)",
+   "seq": 15,
+   "mistakes": [
+    {
+     "code": "GEO-COORD-AREA-NOHALF",
+     "short": "STEP",
+     "text": "Leaves out the ½ of the area formula (or of base × height)"
+    },
+    {
+     "code": "GEO-COORD-AREA-NOABS",
+     "short": "CON",
+     "text": "Keeps a negative answer, or reads a negative bracket as something other than a sign from the order of the vertices"
+    },
+    {
+     "code": "GEO-COORD-AREA-CYCLE",
+     "short": "STEP",
+     "text": "Breaks the pattern of the formula: writes one difference the wrong way round, such as x₂(y₁ - y₃)"
+    },
+    {
+     "code": "GEO-COORD-AREA-SIGN",
+     "short": "SE",
+     "text": "Slips with the sign of a negative coordinate inside a bracket"
+    },
+    {
+     "code": "GEO-COORD-AREA-BASEHT",
+     "short": "CON",
+     "text": "Uses the wrong base or height: a slanted side, a coordinate instead of a length, or a sum instead of a product"
+    },
+    {
+     "code": "GEO-COORD-AREA-UNIT",
+     "short": "UNIT",
+     "text": "Gives an area in units instead of square units"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "O is the origin, A is (0, 4) and B is (6, 0). Find the area of triangle AOB.",
+     "hint": "OB lies on the X-axis and OA on the Y-axis, so the angle at O is a right angle.",
+     "check": "6*4/2 == 12 and 6*4 == 24 and 6+4 == 10",
+     "opts": [
+      [
+       "12 square units",
+       null
+      ],
+      [
+       "24 square units",
+       "GEO-COORD-AREA-NOHALF"
+      ],
+      [
+       "10 square units",
+       "GEO-COORD-AREA-BASEHT"
+      ],
+      [
+       "12 units",
+       "GEO-COORD-AREA-UNIT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Section 7.8: which formula gives the area of the triangle with vertices (x₁, y₁), (x₂, y₂) and (x₃, y₃)?",
+     "hint": "Each x is multiplied by the difference of the other two y's, taken in turn.",
+     "opts": [
+      [
+       "|x₁(y₂ - y₃) + x₂(y₃ - y₁) + x₃(y₁ - y₂)|",
+       "GEO-COORD-AREA-NOHALF"
+      ],
+      [
+       "½|x₁(y₂ - y₃) + x₂(y₁ - y₃) + x₃(y₁ - y₂)|",
+       "GEO-COORD-AREA-CYCLE"
+      ],
+      [
+       "½|x₁(y₂ - y₃) + x₂(y₃ - y₁) + x₃(y₁ - y₂)|",
+       null
+      ],
+      [
+       "½(x₁ + x₂ + x₃)(y₁ + y₂ + y₃)",
+       "GEO-COORD-AREA-BASEHT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why does the area formula in section 7.8 take the absolute value | | of the bracket?",
+     "hint": "Try taking the same three vertices in the other order.",
+     "opts": [
+      [
+       "It is not needed: the bracket is never negative",
+       "GEO-COORD-AREA-NOABS"
+      ],
+      [
+       "The bracket can come out negative, depending on the order of the vertices, but an area cannot be negative",
+       null
+      ],
+      [
+       "A negative bracket would mean the points are on one line, so | | hides that",
+       "GEO-COORD-AREA-NOABS"
+      ],
+      [
+       "The coordinates of the vertices must first be made positive",
+       "GEO-COORD-AREA-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the area of the triangle with vertices (0, 0), (3, 0) and (0, 2).",
+     "hint": "Use the formula, or base 3 and height 2.",
+     "check": "abs(0*(0-2) + 3*(2-0) + 0*(0-0))/2 == 3 and 3*2 == 6 and (3+2)/2 == 2.5",
+     "opts": [
+      [
+       "6 square units",
+       "GEO-COORD-AREA-NOHALF"
+      ],
+      [
+       "2.5 square units",
+       "GEO-COORD-AREA-BASEHT"
+      ],
+      [
+       "3 units",
+       "GEO-COORD-AREA-UNIT"
+      ],
+      [
+       "3 square units",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the area of the triangle with vertices (1, -1), (-4, 6) and (-3, -5).",
+     "hint": "Bracket: 1(6 - (-5)) + (-4)((-5) - (-1)) + (-3)((-1) - 6).",
+     "check": "1*(6+5) + (-4)*(-5+1) + (-3)*(-1-6) == 48 and abs(48)/2 == 24 and (11 + 24 + 21)/2 == 28 and abs(11 + (-4)*(-1+5) + 21)/2 == 8",
+     "opts": [
+      [
+       "48 square units",
+       "GEO-COORD-AREA-NOHALF"
+      ],
+      [
+       "28 square units",
+       "GEO-COORD-AREA-SIGN"
+      ],
+      [
+       "8 square units",
+       "GEO-COORD-AREA-CYCLE"
+      ],
+      [
+       "24 square units",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the area of the triangle with vertices A(5, 2), B(4, 7) and C(7, -4).",
+     "hint": "Bracket: 5(7 - (-4)) + 4((-4) - 2) + 7(2 - 7). Then take ½ of its absolute value.",
+     "check": "5*(7+4) + 4*(-4-2) + 7*(2-7) == -4 and abs(-4)/2 == 2 and abs(5*(7-4) - 24 - 35)/2 == 22",
+     "opts": [
+      [
+       "-2 square units",
+       "GEO-COORD-AREA-NOABS"
+      ],
+      [
+       "2 square units",
+       null
+      ],
+      [
+       "4 square units",
+       "GEO-COORD-AREA-NOHALF"
+      ],
+      [
+       "22 square units",
+       "GEO-COORD-AREA-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the area of the triangle with vertices (2, 3), (-1, 0) and (2, -4).",
+     "hint": "Bracket: 2(0 - (-4)) + (-1)((-4) - 3) + 2(3 - 0). Check: (2, 3) and (2, -4) make a vertical side.",
+     "check": "2*(0+4) + (-1)*(-4-3) + 2*(3-0) == 21 and 21/2 == 10.5 and (3-(-4))*(2-(-1))/2 == 10.5 and (8 - 7 + 6)/2 == 3.5 and (8 + 7 + 2*(0-3))/2 == 4.5",
+     "opts": [
+      [
+       "10.5 square units",
+       null
+      ],
+      [
+       "21 square units",
+       "GEO-COORD-AREA-NOHALF"
+      ],
+      [
+       "3.5 square units",
+       "GEO-COORD-AREA-SIGN"
+      ],
+      [
+       "4.5 square units",
+       "GEO-COORD-AREA-CYCLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For P(1, 2), Q(4, 2) and R(4, 6), Kavya takes the vertices in the order P, R, Q and gets ½ × (-12) = -6. What is the area of the triangle?",
+     "hint": "PQ is level and QR is upright, so you can also use base × height ÷ 2.",
+     "check": "1*(6-2) + 4*(2-2) + 4*(2-6) == -12 and abs(-12)/2 == 6 and (4-1)*(6-2)/2 == 6",
+     "opts": [
+      [
+       "-6 square units: the order P, R, Q makes the area negative",
+       "GEO-COORD-AREA-NOABS"
+      ],
+      [
+       "12 square units: the bracket is -12, so the area is 12",
+       "GEO-COORD-AREA-NOHALF"
+      ],
+      [
+       "6 square units: the order only changes the sign, and | | makes it positive",
+       null
+      ],
+      [
+       "There is no triangle, because the answer is negative",
+       "GEO-COORD-AREA-NOABS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the area of the triangle with vertices (-2, 1), (4, 1) and (4, 5).",
+     "hint": "Bracket: (-2)(1 - 5) + 4(5 - 1) + 4(1 - 1). Check with base 6 and height 4.",
+     "check": "(-2)*(1-5) + 4*(5-1) + 4*(1-1) == 24 and 24/2 == 12 and (4-(-2))*(5-1)/2 == 12 and abs(2*(1-5) + 16)/2 == 4 and 6*5/2 == 15",
+     "opts": [
+      [
+       "24 square units",
+       "GEO-COORD-AREA-NOHALF"
+      ],
+      [
+       "4 square units",
+       "GEO-COORD-AREA-SIGN"
+      ],
+      [
+       "12 square units",
+       null
+      ],
+      [
+       "15 square units",
+       "GEO-COORD-AREA-BASEHT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A is (1, 0), B is (5, 0) and C is (3, h). The area of triangle ABC is 10 square units. Find every possible value of h.",
+     "hint": "½|1(0 - h) + 5(h - 0) + 3(0 - 0)| = 10 gives |4h| = 20.",
+     "check": "abs(1*(0-5) + 5*(5-0) + 3*0)/2 == 10 and abs(1*(0+5) + 5*(-5) + 0)/2 == 10 and 4*2.5 == 10 and 5*4/2 == 10",
+     "opts": [
+      [
+       "h = 5 only",
+       "GEO-COORD-AREA-NOABS"
+      ],
+      [
+       "h = 2.5 or h = -2.5",
+       "GEO-COORD-AREA-NOHALF"
+      ],
+      [
+       "h = 4 or h = -4",
+       "GEO-COORD-AREA-BASEHT"
+      ],
+      [
+       "h = 5 or h = -5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Sunil finds the area of the triangle with vertices (2, 1), (-3, 4) and (5, -2) as 6 square units. Judge this.",
+     "hint": "Work out the bracket 2(4 - (-2)) + (-3)((-2) - 1) + 5(1 - 4) and look at what he did with it.",
+     "check": "2*(4+2) + (-3)*(-2-1) + 5*(1-4) == 6 and 6/2 == 3 and abs(2*(4-2) + 9 - 15)/2 == 1",
+     "opts": [
+      [
+       "Wrong: the bracket is 6, and the area is ½ × 6 = 3 square units; he left out the ½",
+       null
+      ],
+      [
+       "Right",
+       "GEO-COORD-AREA-NOHALF"
+      ],
+      [
+       "Wrong: the area is -3 square units",
+       "GEO-COORD-AREA-NOABS"
+      ],
+      [
+       "Wrong: the area is 1 square unit",
+       "GEO-COORD-AREA-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A is (0, 0) and B is (6, 0). C is (2, 4) and D is (5, 4). Compare the areas of triangles ABC and ABD.",
+     "hint": "Both triangles stand on AB. How high above AB are C and D?",
+     "check": "abs(0*(0-4) + 6*(4-0) + 2*(0-0))/2 == 12 and abs(0*(0-4) + 6*(4-0) + 5*(0-0))/2 == 12 and 6*4 == 24",
+     "opts": [
+      [
+       "ABD is larger, because D is farther from A than C is",
+       "GEO-COORD-AREA-BASEHT"
+      ],
+      [
+       "Both are 12 square units: they have the same base AB and the same height 4",
+       null
+      ],
+      [
+       "ABC is 12 square units and ABD is 15 square units",
+       "GEO-COORD-AREA-BASEHT"
+      ],
+      [
+       "Both are 24 square units",
+       "GEO-COORD-AREA-NOHALF"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.8b",
+   "name": "Area of a quadrilateral by cutting it into two triangles; the triangle formed by the mid-points of the sides (Example 20, Try This p. 185; Exercise 7.3 items 3 and 4)",
+   "seq": 16,
+   "mistakes": [
+    {
+     "code": "GEO-COORD-QUAD-ONETRI",
+     "short": "STEP",
+     "text": "Finds the area of only one of the two triangles, or doubles one of them"
+    },
+    {
+     "code": "GEO-COORD-QUAD-DIAG",
+     "short": "CON",
+     "text": "Cuts the quadrilateral wrongly (triangles that overlap or leave a gap) or uses a rule that holds only for special shapes"
+    },
+    {
+     "code": "GEO-COORD-QUAD-NOHALF",
+     "short": "STEP",
+     "text": "Misuses the ½: leaves it out, or takes it twice"
+    },
+    {
+     "code": "GEO-COORD-QUAD-RATIO",
+     "short": "CON",
+     "text": "Takes the triangle of mid-points to be ½, ⅓ or all of the whole triangle instead of ¼"
+    },
+    {
+     "code": "GEO-COORD-QUAD-SIGN",
+     "short": "SE",
+     "text": "Slips with the sign of a negative coordinate inside a bracket"
+    },
+    {
+     "code": "GEO-COORD-QUAD-SUB",
+     "short": "STEP",
+     "text": "Subtracts the two triangle areas instead of adding them"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Example 20 finds the area of a quadrilateral ABCD from its vertices. Which way does it use?",
+     "hint": "The area formula of section 7.8 works only for triangles.",
+     "opts": [
+      [
+       "It takes ½ × the product of the two diagonals",
+       "GEO-COORD-QUAD-DIAG"
+      ],
+      [
+       "It finds the area of triangle ABD and doubles it",
+       "GEO-COORD-QUAD-ONETRI"
+      ],
+      [
+       "It finds the areas of triangles ABD and BCD and subtracts the smaller",
+       "GEO-COORD-QUAD-SUB"
+      ],
+      [
+       "It cuts ABCD along the diagonal BD into triangles ABD and BCD, and adds their areas",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A is (0, 0), B is (6, 0), C is (6, 4) and D is (2, 4). Find the area of the quadrilateral ABCD by cutting it along AC.",
+     "hint": "Triangle ABC: base 6, height 4. Triangle ACD: use the formula.",
+     "check": "abs(0*(0-4) + 6*(4-0) + 6*(0-0))/2 == 12 and abs(0*(4-4) + 6*(4-0) + 2*(0-4))/2 == 8 and 12 + 8 == 20 and (6+4)*4/2 == 20 and 12 - 8 == 4",
+     "opts": [
+      [
+       "20 square units",
+       null
+      ],
+      [
+       "12 square units",
+       "GEO-COORD-QUAD-ONETRI"
+      ],
+      [
+       "40 square units",
+       "GEO-COORD-QUAD-NOHALF"
+      ],
+      [
+       "4 square units",
+       "GEO-COORD-QUAD-SUB"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the area of the square with vertices (0, -1), (2, 1), (0, 3) and (-2, 1), by cutting it into two triangles along the join of (0, -1) and (0, 3).",
+     "hint": "Each triangle has the upright side of length 4 as base and a height of 2.",
+     "check": "abs(0*(1-3) + 2*(3+1) + 0*(-1-1))/2 == 4 and abs(0*(3-1) + 0*(1+1) + (-2)*(-1-3))/2 == 4 and 4 + 4 == 8",
+     "opts": [
+      [
+       "4 square units",
+       "GEO-COORD-QUAD-ONETRI"
+      ],
+      [
+       "16 square units",
+       "GEO-COORD-QUAD-NOHALF"
+      ],
+      [
+       "8 square units",
+       null
+      ],
+      [
+       "0 square units",
+       "GEO-COORD-QUAD-SUB"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A is (0, 0), B is (4, 0) and C is (0, 4). Find the area of the triangle whose vertices are the mid-points of AB, BC and CA.",
+     "hint": "The mid-points are (2, 0), (2, 2) and (0, 2).",
+     "check": "abs(2*(2-2) + 2*(2-0) + 0*(0-2))/2 == 2 and 4*4/2 == 8 and 8/4 == 2",
+     "opts": [
+      [
+       "4 square units",
+       "GEO-COORD-QUAD-RATIO"
+      ],
+      [
+       "2 square units",
+       null
+      ],
+      [
+       "8 square units",
+       "GEO-COORD-QUAD-RATIO"
+      ],
+      [
+       "1 square unit",
+       "GEO-COORD-QUAD-NOHALF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the area of the triangle with vertices B(-4, -5), C(-1, -6) and D(4, 5).",
+     "hint": "Bracket: (-4)((-6) - 5) + (-1)(5 - (-5)) + 4((-5) - (-6)).",
+     "check": "(-4)*(-6-5) + (-1)*(5+5) + 4*(-5+6) == 38 and 38/2 == 19 and (44 + 0 + 4)/2 == 24 and 19/2 == 9.5",
+     "opts": [
+      [
+       "19 square units",
+       null
+      ],
+      [
+       "38 square units",
+       "GEO-COORD-QUAD-NOHALF"
+      ],
+      [
+       "24 square units",
+       "GEO-COORD-QUAD-SIGN"
+      ],
+      [
+       "9.5 square units",
+       "GEO-COORD-QUAD-NOHALF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the area of the quadrilateral with vertices A(-5, 7), B(-4, -5), C(-1, -6) and D(4, 5), taken in order.",
+     "hint": "Cut it along BD into triangles ABD and BCD.",
+     "check": "abs((-5)*(-5-5) + (-4)*(5-7) + 4*(7+5))/2 == 53 and abs((-4)*(-6-5) + (-1)*(5+5) + 4*(-5+6))/2 == 19 and 53 + 19 == 72 and 53 - 19 == 34",
+     "opts": [
+      [
+       "53 square units",
+       "GEO-COORD-QUAD-ONETRI"
+      ],
+      [
+       "144 square units",
+       "GEO-COORD-QUAD-NOHALF"
+      ],
+      [
+       "72 square units",
+       null
+      ],
+      [
+       "34 square units",
+       "GEO-COORD-QUAD-SUB"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Find the area of the triangle formed by the mid-points of the sides of the triangle with vertices (0, -1), (2, 1) and (0, 3), and the ratio of this area to the area of the whole triangle.",
+     "hint": "The mid-points are (1, 0), (1, 2) and (0, 1). The whole triangle has area 4.",
+     "check": "abs(1*(2-1) + 1*(1-0) + 0*(0-2))/2 == 1 and abs(0*(1-3) + 2*(3+1) + 0*(-1-1))/2 == 4 and 4/1 == 4 and abs(0*(1-3) + 2*(3-1) + 0)/2 == 2",
+     "opts": [
+      [
+       "2 square units; ratio 1 : 2",
+       "GEO-COORD-QUAD-NOHALF"
+      ],
+      [
+       "1 square unit; ratio 1 : 2 (the whole triangle is 2)",
+       "GEO-COORD-QUAD-SIGN"
+      ],
+      [
+       "1 square unit; ratio 1 : 3",
+       "GEO-COORD-QUAD-RATIO"
+      ],
+      [
+       "1 square unit; ratio 1 : 4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "ABCD is a quadrilateral with its vertices taken in order. Which pair of triangles, added together, gives its area?",
+     "hint": "The two triangles must not overlap, and together they must fill ABCD.",
+     "check": "12 + 8 == 20 and 12 + 12 != 20",
+     "opts": [
+      [
+       "ABC and ABD",
+       "GEO-COORD-QUAD-DIAG"
+      ],
+      [
+       "ABC and ACD",
+       null
+      ],
+      [
+       "ABC and BCD",
+       "GEO-COORD-QUAD-DIAG"
+      ],
+      [
+       "ABD on its own, doubled",
+       "GEO-COORD-QUAD-ONETRI"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the area of the quadrilateral with vertices (-4, -2), (-3, -5), (3, -2) and (2, 3), taken in order.",
+     "hint": "Cut it along the join of (-4, -2) and (3, -2) into two triangles.",
+     "check": "abs((-4)*(-5+2) + (-3)*(-2+2) + 3*(-2+5))/2 == 10.5 and abs((-4)*(-2-3) + 3*(3+2) + 2*(-2+2))/2 == 17.5 and 10.5 + 17.5 == 28 and 17.5 - 10.5 == 7",
+     "opts": [
+      [
+       "17.5 square units",
+       "GEO-COORD-QUAD-ONETRI"
+      ],
+      [
+       "28 square units",
+       null
+      ],
+      [
+       "56 square units",
+       "GEO-COORD-QUAD-NOHALF"
+      ],
+      [
+       "7 square units",
+       "GEO-COORD-QUAD-SUB"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A is (0, 0), B is (8, 0), C is (8, 6) and D is (2, 6). Priya adds the areas of triangles ABC and ABD and says the area of ABCD is 48 square units. Judge this.",
+     "hint": "Do triangles ABC and ABD overlap?",
+     "check": "abs(0*(0-6) + 8*(6-0) + 8*(0-0))/2 == 24 and abs(0*(0-6) + 8*(6-0) + 2*(0-0))/2 == 24 and abs(0*(6-6) + 8*(6-0) + 2*(0-6))/2 == 18 and 24 + 18 == 42 and (8+6)*6/2 == 42",
+     "opts": [
+      [
+       "Wrong: ABC and ABD overlap; ABC + ACD = 24 + 18 = 42 square units",
+       null
+      ],
+      [
+       "Right",
+       "GEO-COORD-QUAD-DIAG"
+      ],
+      [
+       "Wrong: the area is 24 square units, the area of ABC",
+       "GEO-COORD-QUAD-ONETRI"
+      ],
+      [
+       "Wrong: she should not halve; the area is 96 square units",
+       "GEO-COORD-QUAD-NOHALF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A is (0, 0), B is (4, 0), C is (4, k) with k > 0, and D is (0, 3). The area of ABCD is 14 square units. Find k.",
+     "hint": "Cut along AC: triangle ABC has area 2k and triangle ACD has area 6.",
+     "check": "abs(0*(0-4) + 4*(4-0) + 4*0)/2 == 8 and abs(0*(4-3) + 4*(3-0) + 0)/2 == 6 and 8 + 6 == 14 and 4*0.5 + 12 == 14 and 2*7 == 14 and 2*10 - 6 == 14",
+     "opts": [
+      [
+       "k = 0.5",
+       "GEO-COORD-QUAD-NOHALF"
+      ],
+      [
+       "k = 7",
+       "GEO-COORD-QUAD-ONETRI"
+      ],
+      [
+       "k = 10",
+       "GEO-COORD-QUAD-SUB"
+      ],
+      [
+       "k = 4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A is (0, 0), B is (6, 0) and C is (0, 4). Kiran says: \"The triangle formed by the mid-points of the sides of ABC has half its area, 6 square units.\" Judge this.",
+     "hint": "Find the three mid-points and the area of their triangle.",
+     "check": "abs(3*(2-2) + 3*(2-0) + 0*(0-2))/2 == 3 and 6*4/2 == 12 and 12/4 == 3 and 3/2 == 1.5",
+     "opts": [
+      [
+       "Right",
+       "GEO-COORD-QUAD-RATIO"
+      ],
+      [
+       "Wrong: its area is 4 square units, a third of 12",
+       "GEO-COORD-QUAD-RATIO"
+      ],
+      [
+       "Wrong: the mid-points are (3, 0), (3, 2) and (0, 2); that triangle has area 3, a quarter of 12",
+       null
+      ],
+      [
+       "Wrong: its area is 1.5 square units",
+       "GEO-COORD-QUAD-NOHALF"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.8.1a",
+   "name": "Collinear points give zero area; finding k so that three points are collinear (Examples 21 and 22, Do This p. 186; Exercise 7.3 item 2)",
+   "seq": 17,
+   "mistakes": [
+    {
+     "code": "GEO-COORD-COL-NOTZERO",
+     "short": "CON",
+     "text": "Does not link zero area with collinear points: reads 0 as a mistake, or a negative bracket as collinear"
+    },
+    {
+     "code": "GEO-COORD-COL-SIGN",
+     "short": "SE",
+     "text": "Slips with a sign when opening the brackets or moving a term across"
+    },
+    {
+     "code": "GEO-COORD-COL-EQ",
+     "short": "STEP",
+     "text": "Sets the area equal to a number other than 0 (often 1), or leaves out a term"
+    },
+    {
+     "code": "GEO-COORD-COL-CYCLE",
+     "short": "STEP",
+     "text": "Writes one difference of the formula the wrong way round, such as x₂(y₁ - y₃)"
+    },
+    {
+     "code": "GEO-COORD-COL-ONEPAIR",
+     "short": "CON",
+     "text": "Decides collinearity from one pair of points sharing a coordinate, without working out the area"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Section 7.8.1: what does the area formula tell you when three points lie on one line?",
+     "hint": "Can three points on one line enclose any space?",
+     "opts": [
+      [
+       "The area of the triangle they form is 1",
+       "GEO-COORD-COL-EQ"
+      ],
+      [
+       "The area of the triangle they form is 0",
+       null
+      ],
+      [
+       "The area comes out negative",
+       "GEO-COORD-COL-NOTZERO"
+      ],
+      [
+       "Two of the points have the same x-coordinate",
+       "GEO-COORD-COL-ONEPAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Are the points (1, 1), (2, 3) and (3, 5) collinear?",
+     "hint": "Bracket: 1(3 - 5) + 2(5 - 1) + 3(1 - 3).",
+     "check": "1*(3-5) + 2*(5-1) + 3*(1-3) == 0 and abs(2 + 8 - 6)/2 == 2 and abs(-2 + 2*(1-5) - 6)/2 == 8",
+     "opts": [
+      [
+       "No: the area is 2 square units",
+       "GEO-COORD-COL-SIGN"
+      ],
+      [
+       "No: the area is 8 square units",
+       "GEO-COORD-COL-CYCLE"
+      ],
+      [
+       "Yes: the area is 0",
+       null
+      ],
+      [
+       "Cannot tell: an area of 0 means a mistake in the working",
+       "GEO-COORD-COL-NOTZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Are the points (3, -2), (-2, 8) and (0, 4) collinear?",
+     "hint": "Bracket: 3(8 - 4) + (-2)(4 - (-2)) + 0((-2) - 8).",
+     "check": "3*(8-4) + (-2)*(4+2) + 0*(-2-8) == 0 and 3*(8-4) + (-2)*(4-2) == 8 and abs(12 + (-2)*(-2-4))/2 == 12",
+     "opts": [
+      [
+       "No: the bracket is 12 - 4 = 8",
+       "GEO-COORD-COL-SIGN"
+      ],
+      [
+       "No: the bracket is 12 + 12 = 24, so the area is 12",
+       "GEO-COORD-COL-CYCLE"
+      ],
+      [
+       "No: no two of the points share a coordinate",
+       "GEO-COORD-COL-ONEPAIR"
+      ],
+      [
+       "Yes: the bracket is 12 - 12 = 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Are the points (1, 1), (4, 1) and (2, 3) collinear?",
+     "hint": "Bracket: 1(1 - 3) + 4(3 - 1) + 2(1 - 1).",
+     "check": "1*(1-3) + 4*(3-1) + 2*(1-1) == 6 and 6/2 == 3 and abs(-2 + 4*(1-3) + 0)/2 == 5 and 8/2 == 4",
+     "opts": [
+      [
+       "No: the area is 3 square units",
+       null
+      ],
+      [
+       "Yes: two of the points have y = 1",
+       "GEO-COORD-COL-ONEPAIR"
+      ],
+      [
+       "No: the area is 5 square units",
+       "GEO-COORD-COL-CYCLE"
+      ],
+      [
+       "No: the area is 4 square units",
+       "GEO-COORD-COL-EQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The points (1, 2), (3, 4) and (5, k) are collinear. Find k.",
+     "hint": "Bracket: 1(4 - k) + 3(k - 2) + 5(2 - 4) = 0.",
+     "check": "1*(4-6) + 3*(6-2) + 5*(2-4) == 0 and 2*6.5 - 12 == 1 and 2*(-6) + 12 == 0 and -4*0 == 0",
+     "opts": [
+      [
+       "k = 6.5",
+       "GEO-COORD-COL-EQ"
+      ],
+      [
+       "k = -6",
+       "GEO-COORD-COL-SIGN"
+      ],
+      [
+       "k = 6",
+       null
+      ],
+      [
+       "k = 0",
+       "GEO-COORD-COL-CYCLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The points A(1, 2), B(-1, b) and C(-3, -4) are collinear. Find b.",
+     "hint": "Bracket: 1(b - (-4)) + (-1)((-4) - 2) + (-3)(2 - b) simplifies to 4b + 4.",
+     "check": "1*(-1+4) + (-1)*(-4-2) + (-3)*(2+1) == 0 and 4*(-3/4) + 4 == 1 and 4*2 - 8 == 0 and 4*1 - 4 == 0",
+     "opts": [
+      [
+       "b = -1",
+       null
+      ],
+      [
+       "b = 1",
+       "GEO-COORD-COL-SIGN"
+      ],
+      [
+       "b = -3/4",
+       "GEO-COORD-COL-EQ"
+      ],
+      [
+       "b = 2",
+       "GEO-COORD-COL-CYCLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The points (7, -2), (5, 1) and (3, k) are collinear. Find k.",
+     "hint": "Bracket: 7(1 - k) + 5(k - (-2)) + 3((-2) - 1) = 0.",
+     "check": "7*(1-4) + 5*(4+2) + 3*(-2-1) == 0 and 7*(1+6) + 5*(-6-2) + 3*(-2-1) == 0 and 7 - 7*13 + 5*13 + 10 + 9 == 0 and 8 - 2*3 == 2",
+     "opts": [
+      [
+       "k = -6",
+       "GEO-COORD-COL-SIGN"
+      ],
+      [
+       "k = 4",
+       null
+      ],
+      [
+       "k = 13",
+       "GEO-COORD-COL-CYCLE"
+      ],
+      [
+       "k = 3",
+       "GEO-COORD-COL-EQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The points (k, k), (2, 3) and (4, -1) are collinear. Find k.",
+     "hint": "Bracket: k(3 - (-1)) + 2((-1) - k) + 4(k - 3) = 6k - 14.",
+     "check": "isclose((7/3)*(3+1) + 2*(-1-7/3) + 4*(7/3-3), 0, abs_tol=1e-9) and 4*3.5 - 14 == 0 and 10*1 - 10 == 0 and isclose(6*(8/3) - 14, 2)",
+     "opts": [
+      [
+       "k = 7/2",
+       "GEO-COORD-COL-SIGN"
+      ],
+      [
+       "k = 1",
+       "GEO-COORD-COL-CYCLE"
+      ],
+      [
+       "k = 8/3",
+       "GEO-COORD-COL-EQ"
+      ],
+      [
+       "k = 7/3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The points (8, 1), (k, -4) and (2, -5) are collinear. Find k.",
+     "hint": "Bracket: 8((-4) - (-5)) + k((-5) - 1) + 2(1 - (-4)) = 18 - 6k.",
+     "check": "8*(-4+5) + 3*(-5-1) + 2*(1+4) == 0 and 8 - 4*4.5 + 10 == 0 and 8 + 6*(-3) + 10 == 0 and isclose(18 - 6*(8/3), 2)",
+     "opts": [
+      [
+       "k = 4.5",
+       "GEO-COORD-COL-SIGN"
+      ],
+      [
+       "k = -3",
+       "GEO-COORD-COL-CYCLE"
+      ],
+      [
+       "k = 8/3",
+       "GEO-COORD-COL-EQ"
+      ],
+      [
+       "k = 3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The points (x, y), (1, 2) and (7, 0) are collinear. Which relation must x and y satisfy?",
+     "hint": "Bracket: x(2 - 0) + 1(0 - y) + 7(y - 2) = 0. Then check both given points in your answer.",
+     "check": "1 + 3*2 == 7 and 7 + 3*0 == 7 and all(x*(2-0) + 1*(0-y) + 7*(y-2) == 2*(x + 3*y - 7) for x in range(-3, 4) for y in range(-3, 4)) and 1 + 4*2 != 7",
+     "opts": [
+      [
+       "x + 3y = -7",
+       "GEO-COORD-COL-SIGN"
+      ],
+      [
+       "x + 3y = 7",
+       null
+      ],
+      [
+       "x + 4y = 7",
+       "GEO-COORD-COL-CYCLE"
+      ],
+      [
+       "x + 3y = 8",
+       "GEO-COORD-COL-EQ"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Anil says: \"The points (1, 5), (2, 3) and (-2, -11) are collinear, because the area formula gives 0.\" Judge this.",
+     "hint": "Work out the bracket 1(3 - (-11)) + 2((-11) - 5) + (-2)(5 - 3) carefully.",
+     "check": "1*(3+11) + 2*(-11-5) + (-2)*(5-3) == -22 and abs(-22)/2 == 11",
+     "opts": [
+      [
+       "Right",
+       "GEO-COORD-COL-SIGN"
+      ],
+      [
+       "Wrong: the bracket is negative, and a negative bracket means the points are collinear",
+       "GEO-COORD-COL-NOTZERO"
+      ],
+      [
+       "Wrong: the bracket is 14 - 32 - 4 = -22, so the area is 11 square units and the points form a triangle",
+       null
+      ],
+      [
+       "Wrong: the points could be collinear only if two of them shared a coordinate",
+       "GEO-COORD-COL-ONEPAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "P(2, 1), Q(4, 5) and R(k, 9) are collinear. Find k, and say where Q lies.",
+     "hint": "Bracket: 2(5 - 9) + 4(9 - 1) + k(1 - 5) = 24 - 4k. Then compare PQ and QR.",
+     "check": "2*(5-9) + 4*(9-1) + 6*(1-5) == 0 and (2+6)/2 == 4 and (1+9)/2 == 5 and 2*(5+9) + 32 - 4*15 == 0 and -8 + 4*(1-9) - 4*(-10) == 0 and 24 - 4*5.5 == 2",
+     "opts": [
+      [
+       "k = 6; Q is the mid-point of PR",
+       null
+      ],
+      [
+       "k = 15; Q is not between P and R",
+       "GEO-COORD-COL-SIGN"
+      ],
+      [
+       "k = -10; Q is not between P and R",
+       "GEO-COORD-COL-CYCLE"
+      ],
+      [
+       "k = 5.5; Q is between P and R, but not the mid-point",
+       "GEO-COORD-COL-EQ"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.8.2a",
+   "name": "Heron's formula: area = √(s(s - a)(s - b)(s - c)) with s = (a + b + c)/2 (worked example 12 m, 9 m, 15 m; Do This p. 187)",
+   "seq": 18,
+   "mistakes": [
+    {
+     "code": "GEO-COORD-HERON-NOHALFS",
+     "short": "STEP",
+     "text": "Takes s as the whole perimeter a + b + c (or divides it by 3) instead of half of it"
+    },
+    {
+     "code": "GEO-COORD-HERON-NOROOT",
+     "short": "STEP",
+     "text": "Forgets the square root at the end"
+    },
+    {
+     "code": "GEO-COORD-HERON-SUBWRONG",
+     "short": "STEP",
+     "text": "Works out s - a, s - b, s - c wrongly (as a - s, say) or leaves out the factor s"
+    },
+    {
+     "code": "GEO-COORD-HERON-AREAFORM",
+     "short": "CON",
+     "text": "Uses ½ × two sides (or base × height without the ½) when those sides are not base and height"
+    },
+    {
+     "code": "GEO-COORD-HERON-UNIT",
+     "short": "UNIT",
+     "text": "Gives the area in m or cm instead of m² or cm²"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Section 7.8.2: Heron's formula gives the area of a triangle with sides a, b and c as",
+     "hint": "s is half of the perimeter, and the formula has a square root.",
+     "opts": [
+      [
+       "√(s(s - a)(s - b)(s - c)), where s = a + b + c",
+       "GEO-COORD-HERON-NOHALFS"
+      ],
+      [
+       "s(s - a)(s - b)(s - c), where s = (a + b + c)/2",
+       "GEO-COORD-HERON-NOROOT"
+      ],
+      [
+       "√(s(s - a)(s - b)(s - c)), where s = (a + b + c)/2",
+       null
+      ],
+      [
+       "√((s - a)(s - b)(s - c)), where s = (a + b + c)/2",
+       "GEO-COORD-HERON-SUBWRONG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Use Heron's formula to find the area of a triangle with sides 12 m, 9 m and 15 m.",
+     "hint": "s = (12 + 9 + 15)/2 = 18.",
+     "check": "(12+9+15)/2 == 18 and sqrt(18*(18-12)*(18-9)*(18-15)) == 54 and 18*6*9*3 == 2916 and 12*15/2 == 90",
+     "opts": [
+      [
+       "2916 m²",
+       "GEO-COORD-HERON-NOROOT"
+      ],
+      [
+       "54 m²",
+       null
+      ],
+      [
+       "90 m²",
+       "GEO-COORD-HERON-AREAFORM"
+      ],
+      [
+       "54 m",
+       "GEO-COORD-HERON-UNIT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A triangle has sides a = 10 cm, b = 17 cm and c = 21 cm. Find s, s - a, s - b and s - c.",
+     "hint": "s is half the perimeter.",
+     "check": "(10+17+21)/2 == 24 and 24-10 == 14 and 24-17 == 7 and 24-21 == 3 and 10+17+21 == 48 and (10+17+21)/3 == 16",
+     "opts": [
+      [
+       "s = 24; s - a = 14, s - b = 7, s - c = 3",
+       null
+      ],
+      [
+       "s = 48; s - a = 38, s - b = 31, s - c = 27",
+       "GEO-COORD-HERON-NOHALFS"
+      ],
+      [
+       "s = 24; s - a = -14, s - b = -7, s - c = -3",
+       "GEO-COORD-HERON-SUBWRONG"
+      ],
+      [
+       "s = 16; s - a = 6, s - b = -1, s - c = -5",
+       "GEO-COORD-HERON-NOHALFS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Use Heron's formula to find the area of a triangle with sides 7 m, 24 m and 25 m.",
+     "hint": "s = (7 + 24 + 25)/2 = 28.",
+     "check": "(7+24+25)/2 == 28 and sqrt(28*21*4*3) == 84 and 28*21*4*3 == 7056 and 24*25/2 == 300 and 7*24 == 168",
+     "opts": [
+      [
+       "7056 m²",
+       "GEO-COORD-HERON-NOROOT"
+      ],
+      [
+       "300 m²",
+       "GEO-COORD-HERON-AREAFORM"
+      ],
+      [
+       "168 m²",
+       "GEO-COORD-HERON-AREAFORM"
+      ],
+      [
+       "84 m²",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In Heron's formula, what is s?",
+     "hint": "Look at how s is worked out from a, b and c.",
+     "opts": [
+      [
+       "The perimeter, a + b + c",
+       "GEO-COORD-HERON-NOHALFS"
+      ],
+      [
+       "The semi-perimeter, (a + b + c)/2",
+       null
+      ],
+      [
+       "The longest side, used as the base",
+       "GEO-COORD-HERON-AREAFORM"
+      ],
+      [
+       "The side opposite the largest angle",
+       "GEO-COORD-HERON-AREAFORM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Use Heron's formula to find the area of the triangle with vertices (0, 0), (4, 0) and (4, 3).",
+     "hint": "First find the three sides with the distance formula: 4, 3 and 5.",
+     "check": "sqrt(4**2 + 3**2) == 5 and (4+3+5)/2 == 6 and sqrt(6*2*3*1) == 6 and 4*3 == 12 and 4*5/2 == 10",
+     "opts": [
+      [
+       "36 square units",
+       "GEO-COORD-HERON-NOROOT"
+      ],
+      [
+       "12 square units",
+       "GEO-COORD-HERON-AREAFORM"
+      ],
+      [
+       "10 square units",
+       "GEO-COORD-HERON-AREAFORM"
+      ],
+      [
+       "6 square units",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Use Heron's formula to find the area of a triangle with sides 5 cm, 5 cm and 6 cm.",
+     "hint": "s = (5 + 5 + 6)/2 = 8.",
+     "check": "(5+5+6)/2 == 8 and sqrt(8*3*3*2) == 12 and 5*6/2 == 15 and 6*4 == 24",
+     "opts": [
+      [
+       "144 cm²",
+       "GEO-COORD-HERON-NOROOT"
+      ],
+      [
+       "15 cm²",
+       "GEO-COORD-HERON-AREAFORM"
+      ],
+      [
+       "12 cm²",
+       null
+      ],
+      [
+       "24 cm²",
+       "GEO-COORD-HERON-AREAFORM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Use Heron's formula to find the area of a triangle with sides 13 cm, 14 cm and 15 cm.",
+     "hint": "s = 21, so s - a, s - b and s - c are 8, 7 and 6.",
+     "check": "(13+14+15)/2 == 21 and sqrt(21*8*7*6) == 84 and 21*8*7*6 == 7056 and 13*15/2 == 97.5",
+     "opts": [
+      [
+       "84 cm²",
+       null
+      ],
+      [
+       "7056 cm²",
+       "GEO-COORD-HERON-NOROOT"
+      ],
+      [
+       "97.5 cm²",
+       "GEO-COORD-HERON-AREAFORM"
+      ],
+      [
+       "84 cm",
+       "GEO-COORD-HERON-UNIT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "An isosceles triangle has a perimeter of 32 cm, and each of its equal sides is 10 cm. Find its area.",
+     "hint": "The third side is 32 - 10 - 10 = 12 cm; then s = 16.",
+     "check": "32-10-10 == 12 and 32/2 == 16 and sqrt(16*6*6*4) == 48 and 10*12/2 == 60 and 16*6*6*4 == 2304",
+     "opts": [
+      [
+       "48 cm²",
+       null
+      ],
+      [
+       "60 cm²",
+       "GEO-COORD-HERON-AREAFORM"
+      ],
+      [
+       "2304 cm²",
+       "GEO-COORD-HERON-NOROOT"
+      ],
+      [
+       "48 cm",
+       "GEO-COORD-HERON-UNIT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A triangle has sides 12 m, 9 m and 15 m. Find the height of the triangle on the side of 15 m.",
+     "hint": "Find the area by Heron's formula; then area = ½ × 15 × height.",
+     "check": "sqrt(18*6*9*3) == 54 and 2*54/15 == 7.2 and 54/15 == 3.6 and 2*2916/15 == 388.8",
+     "opts": [
+      [
+       "3.6 m",
+       "GEO-COORD-HERON-AREAFORM"
+      ],
+      [
+       "388.8 m",
+       "GEO-COORD-HERON-NOROOT"
+      ],
+      [
+       "9 m",
+       "GEO-COORD-HERON-AREAFORM"
+      ],
+      [
+       "7.2 m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For a triangle with sides 5, 12 and 13, Lakshmi writes s = 30 and area = √(30 × 25 × 18 × 17). Judge this.",
+     "hint": "How is s worked out from the three sides?",
+     "check": "(5+12+13)/2 == 15 and 5+12+13 == 30 and sqrt(15*10*3*2) == 30 and 15*10*3*2 == 900 and 12*13/2 == 78",
+     "opts": [
+      [
+       "Right: s = 5 + 12 + 13 = 30",
+       "GEO-COORD-HERON-NOHALFS"
+      ],
+      [
+       "Wrong: s = 15, so the area is √(15 × 10 × 3 × 2) = 30 square units",
+       null
+      ],
+      [
+       "Wrong: s = 15, so the area is 15 × 10 × 3 × 2 = 900 square units",
+       "GEO-COORD-HERON-NOROOT"
+      ],
+      [
+       "Wrong: the area is ½ × 12 × 13 = 78 square units",
+       "GEO-COORD-HERON-AREAFORM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A is (0, 0), B is (6, 0) and C is (3, 4). Find the area of triangle ABC by Heron's formula, and check it with the formula of section 7.8.",
+     "hint": "The sides are AB = 6, BC = 5 and CA = 5.",
+     "check": "sqrt(3**2 + 4**2) == 5 and (6+5+5)/2 == 8 and sqrt(8*2*3*3) == 12 and abs(0*(0-4) + 6*(4-0) + 3*(0-0))/2 == 12 and 6*5/2 == 15",
+     "opts": [
+      [
+       "Heron gives 144 and the formula gives 12, so the methods disagree",
+       "GEO-COORD-HERON-NOROOT"
+      ],
+      [
+       "24 square units both ways",
+       "GEO-COORD-HERON-AREAFORM"
+      ],
+      [
+       "12 square units both ways",
+       null
+      ],
+      [
+       "15 square units, as ½ × 6 × 5",
+       "GEO-COORD-HERON-AREAFORM"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
