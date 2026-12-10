@@ -18,8 +18,19 @@ Read `CONTRACT.md` first. It wins over this file and over any chat. One run = up
    backwards or judging a method, never just bigger numbers; plain text, no LaTeX.
    Biological Science has no `check` lines, so every fact must come from a page of the book; keep a `facts_from`
    list (page numbers) on each topic.
-6. `python3 validate_batch.py batches/<file>.json` must print PASS. Then solve every question again yourself
-   without looking at the key and compare. Fix what differs.
+6. `python3 validate_batch.py batches/<file>.json` must print PASS. Then the two checks by a separate agent
+   (`CONTRACT.md` rule 15), each with its own fresh agent that is given only the sheet:
+   a. Blind solve: `python3 tag_sheet.py solve batches/<file>.json` gives the questions without the key. The agent
+      answers `<topic> q<n>: <letter>` for every question.
+   b. Blind tagging: `python3 tag_sheet.py tags batches/<file>.json` gives each question, its correct answer, each
+      wrong option and the topic's named mistakes, but not which mistake each option carries. The agent answers
+      `<topic> q<n> <letter>: <MISTAKE-CODE>` for every wrong option (the mistake that leads a student to exactly that
+      option), or `NONE` when no named mistake leads to it.
+   Save both answers in one file and run `python3 tag_sheet.py compare batches/<file>.json <answers>`. Work out every
+   difference yourself. Fix the key, the tag, the option or the mistake's description, or, when both mistakes truly
+   fit, sharpen the descriptions or keep the tag with a one-line reason in the chapter's `.md`. An option tagged
+   `NONE` gets a new option or a new named mistake. Re-run the checker after any change. Put both results in the
+   run-log line ("blind solve 60 of 60; tag check 172 of 180, 8 fixed").
 7. Update `PROGRESS.md` (status `drafted (N)`, one run-log line). Commit only the files you changed, push, open a
    pull request with `gh api repos/Agentedge/school_portal/pulls`, wait for the `test` check, merge with
    `gh api -X PUT .../pulls/<n>/merge`.
