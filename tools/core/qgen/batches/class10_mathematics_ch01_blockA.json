@@ -22,7 +22,7 @@
       "questions": [
         {"d": "Easy", "b": "Remember", "q": "For positive integers a and b, the division algorithm gives a = bq + r. Which condition must the remainder r satisfy?",
          "hint": "The remainder can be zero, but it can never reach the divisor.",
-         "opts": [["0 < r < b", "NUM-REAL-DIV-RNOTZERO"], ["0 ≤ r < b", null], ["0 ≤ r ≤ b", "NUM-REAL-DIV-REMBIG"], ["0 ≤ r < q", "NUM-REAL-DIV-SWAPQR"]]},
+         "opts": [["0 < r < b", "NUM-REAL-DIV-RNOTZERO"], ["0 ≤ r < b", null], ["0 ≤ r ≤ b", "NUM-REAL-DIV-REMBIG"], ["0 ≤ r < q", "NUM-REAL-DIV-SWAPAB"]]},
         {"d": "Easy", "b": "Apply", "q": "58 is divided by 7 and written as 58 = 7q + r. What are q and r?",
          "hint": "Find the largest multiple of 7 that does not go past 58.", "check": "58 == 7*8 + 2 and 0 <= 2 < 7 and 7*7 + 9 == 58 and 7*8 + 3 == 59",
          "opts": [["q = 8, r = 2", null], ["q = 2, r = 8", "NUM-REAL-DIV-SWAPQR"], ["q = 7, r = 9", "NUM-REAL-DIV-REMBIG"], ["q = 8, r = 3", "NUM-REAL-DIV-CALC"]]},
@@ -34,7 +34,7 @@
          "opts": [["35 = 4 × 7 + 7", "NUM-REAL-DIV-REMBIG"], ["4 = 35 × 0 + 4", "NUM-REAL-DIV-SWAPAB"], ["35 = 4 × 8 + 3", null], ["35 = 4 × 8 + 4", "NUM-REAL-DIV-CALC"]]},
         {"d": "Easy", "b": "Understand", "q": "17 is divided by 17 and written as 17 = 17q + r. What are q and r?",
          "hint": "A number divides itself exactly once.", "check": "17 == 17*1 + 0",
-         "opts": [["q = 1, r = 1", "NUM-REAL-DIV-RNOTZERO"], ["q = 0, r = 17", "NUM-REAL-DIV-REMBIG"], ["q = 17, r = 0", "NUM-REAL-DIV-CALC"], ["q = 1, r = 0", null]]},
+         "opts": [["q = 1, r = 1", "NUM-REAL-DIV-RNOTZERO"], ["q = 0, r = 17", "NUM-REAL-DIV-REMBIG"], ["q = 17, r = 0", "NUM-REAL-DIV-SWAPAB"], ["q = 1, r = 0", null]]},
 
         {"d": "Medium", "b": "Apply", "q": "A number, when divided by 13, gives quotient 6 and remainder 9. What is the number?",
          "hint": "Number = divisor × quotient + remainder.", "check": "13*6 + 9 == 87 and 13*9 + 6 == 123 and 13*6 == 78",
@@ -47,7 +47,7 @@
          "opts": [["Nothing is wrong, because 8 × 11 + 9 = 97", "NUM-REAL-DIV-REMBIG"], ["The divisor should be 11: 97 = 11 × 8 + 9", "NUM-REAL-DIV-SWAPAB"], ["8 × 11 is 86, so the remainder should be 11", "NUM-REAL-DIV-CALC"], ["The remainder 9 is not less than the divisor 8; it should be 97 = 8 × 12 + 1", null]]},
         {"d": "Medium", "b": "Apply", "q": "How many different remainders are possible when a positive integer is divided by 15?",
          "hint": "List them: 0, 1, 2, ... up to the largest one allowed.", "check": "len(range(0, 15)) == 15",
-         "opts": [["14", "NUM-REAL-DIV-RNOTZERO"], ["16", "NUM-REAL-DIV-REMBIG"], ["15", null], ["Infinitely many", "NUM-REAL-DIV-SWAPQR"]]},
+         "opts": [["14", "NUM-REAL-DIV-RNOTZERO"], ["16", "NUM-REAL-DIV-REMBIG"], ["15", null], ["Infinitely many", "NUM-REAL-DIV-REMBIG"]]},
 
         {"d": "Hard", "b": "Analyze", "q": "When a number N is divided by 9, the remainder is 7. What is the remainder when 2N is divided by 9?",
          "hint": "Write N = 9q + 7, double it, then take out another 9.", "check": "all((2*(9*q + 7)) % 9 == 5 for q in range(0, 50)) and 14 - 9 == 5",
@@ -69,6 +69,7 @@
         {"code": "NUM-REAL-EUC-QUOT", "short": "CON", "text": "Reports the last quotient instead of the last divisor"},
         {"code": "NUM-REAL-EUC-SMALLER", "short": "CON", "text": "Takes the smaller number (or one of the given numbers) as the HCF without checking that it divides the other"},
         {"code": "NUM-REAL-EUC-WRONGDIV", "short": "STEP", "text": "In the next step divides the wrong pair (for example the old dividend by the remainder, or by the quotient)"},
+        {"code": "NUM-REAL-EUC-DROPREM", "short": "STEP", "text": "Leaves the remainder out when building a number back from a step (writes a = bq instead of a = bq + r)"},
         {"code": "NUM-REAL-EUC-CALC", "short": "CE", "text": "Slip in a division or multiplication step"}
       ],
       "questions": [
@@ -83,14 +84,14 @@
          "opts": [["6", null], ["12", "NUM-REAL-EUC-STOPEARLY"], ["2", "NUM-REAL-EUC-QUOT"], ["18", "NUM-REAL-EUC-SMALLER"]]},
         {"d": "Easy", "b": "Understand", "q": "The first step of Euclid's algorithm for 867 and 255 is 867 = 255 × 3 + 102. What is the next step?",
          "hint": "The old divisor becomes the new dividend. The remainder becomes the new divisor.", "check": "867 == 255*3 + 102",
-         "opts": [["Divide 867 by 102", "NUM-REAL-EUC-WRONGDIV"], ["Stop: the HCF is 102", "NUM-REAL-EUC-STOPEARLY"], ["Divide 102 by 3", "NUM-REAL-EUC-QUOT"], ["Divide 255 by 102", null]]},
+         "opts": [["Divide 867 by 102", "NUM-REAL-EUC-WRONGDIV"], ["Stop: the HCF is 102", "NUM-REAL-EUC-STOPEARLY"], ["Divide 102 by 3", "NUM-REAL-EUC-WRONGDIV"], ["Divide 255 by 102", null]]},
         {"d": "Easy", "b": "Apply", "q": "Use Euclid's algorithm to find the HCF of 56 and 72.",
          "hint": "72 = 56 × 1 + 16. Carry on with 56 and 16.", "check": "gcd(56, 72) == 8 and 72 == 56 + 16 and 56 == 16*3 + 8 and 16 == 8*2",
          "opts": [["16", "NUM-REAL-EUC-STOPEARLY"], ["56", "NUM-REAL-EUC-SMALLER"], ["8", null], ["2", "NUM-REAL-EUC-QUOT"]]},
 
         {"d": "Medium", "b": "Apply", "q": "Use Euclid's algorithm to find the HCF of 867 and 255.",
          "hint": "It takes three division steps.", "check": "gcd(867, 255) == 51 and 867 == 255*3 + 102 and 255 == 102*2 + 51 and 102 == 51*2",
-         "opts": [["102", "NUM-REAL-EUC-STOPEARLY"], ["2", "NUM-REAL-EUC-QUOT"], ["17", "NUM-REAL-EUC-CALC"], ["51", null]]},
+         "opts": [["102", "NUM-REAL-EUC-STOPEARLY"], ["2", "NUM-REAL-EUC-QUOT"], ["255", "NUM-REAL-EUC-SMALLER"], ["51", null]]},
         {"d": "Medium", "b": "Apply", "q": "A group of 616 students is to march behind a band of 32 students. Both groups must march in the same number of columns. What is the largest number of columns possible?",
          "hint": "You need the largest number that divides both 616 and 32.", "check": "gcd(616, 32) == 8 and 616 == 32*19 + 8 and 32 == 8*4",
          "opts": [["8", null], ["4", "NUM-REAL-EUC-QUOT"], ["32", "NUM-REAL-EUC-SMALLER"], ["16", "NUM-REAL-EUC-CALC"]]},
@@ -99,11 +100,11 @@
          "opts": [["There is no mistake; the HCF is 3", "NUM-REAL-EUC-QUOT"], ["She gave the last quotient; the HCF is the last divisor, 12", null], ["The HCF is 36, the number divided in the last step", "NUM-REAL-EUC-STOPEARLY"], ["The algorithm is not finished; she must now divide 12 by 3", "NUM-REAL-EUC-WRONGDIV"]]},
         {"d": "Medium", "b": "Apply", "q": "Two tankers hold 850 litres and 680 litres of milk. What is the largest capacity of a can that can measure the milk in both tankers an exact number of times?",
          "hint": "Find the HCF of 850 and 680.", "check": "gcd(850, 680) == 170 and 850 == 680 + 170 and 680 == 170*4",
-         "opts": [["4 litres", "NUM-REAL-EUC-QUOT"], ["680 litres", "NUM-REAL-EUC-SMALLER"], ["170 litres", null], ["85 litres", "NUM-REAL-EUC-CALC"]]},
+         "opts": [["4 litres", "NUM-REAL-EUC-QUOT"], ["680 litres", "NUM-REAL-EUC-SMALLER"], ["170 litres", null], ["40 litres", "NUM-REAL-EUC-CALC"]]},
 
         {"d": "Hard", "b": "Analyze", "q": "Euclid's algorithm on a and b (a > b) took exactly two steps: a = b × 2 + 21, then b = 21 × 3 + 0. What are the HCF and the value of a?",
          "hint": "Work backwards: find b from the second line, then a from the first.", "check": "21*3 == 63 and 63*2 + 21 == 147 and gcd(147, 63) == 21",
-         "opts": [["HCF = 3, a = 147", "NUM-REAL-EUC-QUOT"], ["HCF = 21, a = 126", "NUM-REAL-EUC-CALC"], ["HCF = 63, a = 147", "NUM-REAL-EUC-SMALLER"], ["HCF = 21, a = 147", null]]},
+         "opts": [["HCF = 3, a = 147", "NUM-REAL-EUC-QUOT"], ["HCF = 21, a = 126", "NUM-REAL-EUC-DROPREM"], ["HCF = 63, a = 147", "NUM-REAL-EUC-SMALLER"], ["HCF = 21, a = 147", null]]},
         {"d": "Hard", "b": "Apply", "q": "Use Euclid's algorithm to find the HCF of 441, 567 and 693.",
          "hint": "Find the HCF of two of them first, then the HCF of that answer and the third number.", "check": "gcd(gcd(441, 567), 693) == 63 and 567 == 441 + 126 and 441 == 126*3 + 63 and 126 == 63*2 and 693 == 63*11",
          "opts": [["126", "NUM-REAL-EUC-STOPEARLY"], ["63", null], ["11", "NUM-REAL-EUC-QUOT"], ["441", "NUM-REAL-EUC-SMALLER"]]},
@@ -123,6 +124,7 @@
         {"code": "NUM-REAL-FORM-SAMEREM", "short": "CON", "text": "Assumes a square or cube leaves the same remainders as the number itself"},
         {"code": "NUM-REAL-FORM-QDEP", "short": "CON", "text": "Thinks the form or the remainder depends on the value of q"},
         {"code": "NUM-REAL-FORM-SQEXP", "short": "STEP", "text": "Expands (3q + r)² without the middle term"},
+        {"code": "NUM-REAL-FORM-DROPCONST", "short": "STEP", "text": "After expanding, sees that the terms with q are multiples of 3 and forgets the constant term, so calls the whole number a multiple of 3"},
         {"code": "NUM-REAL-FORM-CALC", "short": "CE", "text": "Slip in arithmetic while testing or building a form"}
       ],
       "questions": [
@@ -131,7 +133,7 @@
          "opts": [["2q or 2q + 1", null], ["2q, 2q + 1 or 2q + 2", "NUM-REAL-FORM-REMRANGE"], ["2q only", "NUM-REAL-FORM-ONECASE"], ["2q + 1 or 2q + 2", "NUM-REAL-FORM-REMRANGE"]]},
         {"d": "Easy", "b": "Understand", "q": "Every positive odd integer is of which form (q is a whole number)?",
          "hint": "An odd number leaves remainder 1 when divided by 2.", "check": "all((2*q + 1) % 2 == 1 for q in range(0, 30))",
-         "opts": [["2q", "NUM-REAL-FORM-ODDEVEN"], ["2q + 2", "NUM-REAL-FORM-REMRANGE"], ["2q + 1", null], ["3q + 1", "NUM-REAL-FORM-ODDEVEN"]]},
+         "opts": [["2q", "NUM-REAL-FORM-ODDEVEN"], ["2q + 2", "NUM-REAL-FORM-REMRANGE"], ["2q + 1", null], ["3q + 1", "NUM-REAL-FORM-ONECASE"]]},
         {"d": "Easy", "b": "Apply", "q": "Which form gives an even number for every positive integer q?",
          "hint": "Try q = 1 and q = 2 in each form. It must work both times.", "check": "all((4*q + 2) % 2 == 0 for q in range(1, 30)) and (3*1 + 2) % 2 == 1 and (3*2 + 2) % 2 == 0",
          "opts": [["4q + 1", "NUM-REAL-FORM-ODDEVEN"], ["4q + 3", "NUM-REAL-FORM-ODDEVEN"], ["3q + 2", "NUM-REAL-FORM-ONECASE"], ["4q + 2", null]]},
@@ -144,10 +146,10 @@
 
         {"d": "Medium", "b": "Apply", "q": "If n = 3q + 2, what remainder does n² leave when it is divided by 3?",
          "hint": "Expand (3q + 2)² fully, then take out every multiple of 3.", "check": "all(((3*q + 2)**2) % 3 == 1 for q in range(0, 50))",
-         "opts": [["4", "NUM-REAL-FORM-REMRANGE"], ["2", "NUM-REAL-FORM-SAMEREM"], ["1", null], ["0", "NUM-REAL-FORM-ONECASE"]]},
+         "opts": [["4", "NUM-REAL-FORM-REMRANGE"], ["2", "NUM-REAL-FORM-SAMEREM"], ["1", null], ["0", "NUM-REAL-FORM-DROPCONST"]]},
         {"d": "Medium", "b": "Analyze", "q": "The square of any positive integer is of which form (m is a whole number)?",
          "hint": "Square each of 3q, 3q + 1 and 3q + 2 and see what is left after dividing by 3.", "check": "set((n*n) % 3 for n in range(1, 200)) == {0, 1}",
-         "opts": [["3m or 3m + 1", null], ["3m, 3m + 1 or 3m + 2", "NUM-REAL-FORM-SAMEREM"], ["3m only", "NUM-REAL-FORM-ONECASE"], ["3m + 1 or 3m + 2", "NUM-REAL-FORM-CALC"]]},
+         "opts": [["3m or 3m + 1", null], ["3m, 3m + 1 or 3m + 2", "NUM-REAL-FORM-SAMEREM"], ["3m only", "NUM-REAL-FORM-ONECASE"], ["3m + 1 only", "NUM-REAL-FORM-REMRANGE"]]},
         {"d": "Medium", "b": "Analyze", "q": "A number leaves remainder 2 when divided by 3. Can it be a perfect square?",
          "hint": "What remainders can a square leave when divided by 3?", "check": "all((n*n) % 3 != 2 for n in range(1, 500))",
          "opts": [["Yes, because the square of 3q + 2 is again of the form 3m + 2", "NUM-REAL-FORM-SAMEREM"], ["It cannot be decided without knowing q", "NUM-REAL-FORM-QDEP"], ["No, because squares are always multiples of 3", "NUM-REAL-FORM-ONECASE"], ["No. A square leaves remainder 0 or 1 when divided by 3", null]]},

@@ -11,7 +11,7 @@ so the run does both checks on it; on every other block it does the tag check on
 
 | Subject | Chapter | Block | File | Questions | Wrong options | Checks | Status |
 |---|---|---|---|---|---|---|---|
-| Mathematics | 1 Real Numbers | A | `class10_mathematics_ch01_blockA.json` | 36 | 108 | solve too + tags | to do |
+| Mathematics | 1 Real Numbers | A | `class10_mathematics_ch01_blockA.json` | 36 | 108 | solve too + tags | checked (tags 97 of 108 agree; 10 fixed; solve 36 of 36) |
 | Mathematics | 1 Real Numbers | B | `class10_mathematics_ch01_blockB.json` | 60 | 180 | solve too + tags | to do |
 | Mathematics | 1 Real Numbers | C | `class10_mathematics_ch01_blockC.json` | 60 | 180 | solve too + tags | to do |
 | Mathematics | 1 Real Numbers | D | `class10_mathematics_ch01_blockD.json` | 48 | 144 | solve too + tags | to do |
@@ -74,4 +74,6 @@ so the run does both checks on it; on every other block it does the tag check on
 59 blocks, 3000 questions, 9000 wrong options to check.
 
 ## Run log (newest first; one line per block: date, block, results, what was fixed, anything a person must look at)
+
+- 2026-12-10: Maths Ch 1 Block A. Blind solve 36 of 36. Tag check 97 of 108; 10 changed: 5 tags corrected, 3 options replaced (no named mistake led to them), 2 new named mistakes (EUC-DROPREM, FORM-DROPCONST). Nothing for a person beyond the usual teacher review.
 
