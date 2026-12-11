@@ -776,3 +776,20 @@ For a teacher to confirm from the printed book:
 - Kept: 4.3.2a q11 C (0 = 9 read as x = 0, y = 9) stays NOTELIM, though the agent said NONE; NOTELIM now names it.
 - Kept: 4.3.2a q12 D (k = -2) stays WRONGMULT, though the agent said PARTMULT: it is 6 + 3k = 0, the second equation multiplied by 3, the multipliers the wrong way round; C carries PARTMULT.
 - Kept: 4.3.2b q5 B (x = 5, y = -3) stays ADDSUB, though the agent said ONEEQ: subtracting leaves x + 2y = 5, and the student carries on as if y had gone, which ADDSUB says word for word.
+
+### Block F (11 Dec 2026): tag check 129 of 144, 9 options or tags changed (the blind solve was done when the block was written)
+- 4.3.2e q1 C: option "₹(x + 9) and ₹(x + 7)" (no named mistake) replaced by "₹8x each, because the two incomes together are 16x" (EQUALMIX).
+- 4.3.2e q6 D (68 ml and 32 ml): tag ONECOND to DECIMAL. The 68% is used as 68 ml, a percent used as an amount.
+- 4.3.2e q7 B (₹9000 and ₹7000): tag RATIOVAL to ONECOND. The amounts are in the ratio 9 : 7 but the expenditures are not in the ratio 4 : 3.
+- 4.3.2e q11 D: option "shared in the ratio 10 : 15, that is ₹4800 and ₹7200" (the same amounts as B, which carries SWAP) replaced by "12% of ₹12000 is ₹14400, more than any sharing can give" (DECIMAL: the decimal point in the wrong place). Check line extended.
+- 4.3.2f q9 A ("Right: 108° and 72° add up to 180°"): tag HALF to ONECOND. The student's working is HALF, but the option accepts it because only the sum was checked.
+- 4.4a q3 B: option "x = -2" (needed NOBACK and a sign slip) replaced by "x = -1/2" (SIGN). Check line extended.
+- 4.4b q3 B (x + y = 1/4) and C (x = 4, y = 4): tags swapped, B to RECIP (p = x + y in place of p = 1/(x + y)) and C to STOPPQ (the value of x + y given as x and as y).
+- 4.4b q3 D: option "x + y = 3/4" (1 - 1/4, a mistake of topic 4.4a) replaced by "1/x + 1/y = 1/4" (RECIP).
+- Descriptions changed: RATIOMIX-RATIOVAL (two multipliers for one ratio), ANGSPEED-ONECOND (says the answer cannot be found), REDUCE-LASTSTEP (gives x and y where x + y and x - y were asked).
+- Kept: 4.3.2e q1 D (9x and 7y) stays RATIOVAL, though the agent said NONE; RATIOVAL now names two multipliers for one ratio.
+- Kept: 4.3.2e q9 C (x = 500 from the second equation) stays ONECOND, though the agent said RATIOVAL: B carries RATIOVAL; C is the student's own set-up checked against the second equation only.
+- Kept: 4.3.2f q10 B (50 km, half way) stays ONECOND, though the agent said NONE: 50 + 50 = 100 fits the distance, but the two cars would need different times.
+- Kept: 4.3.2f q12 C ("cannot be found") stays ONECOND, though the agent said NONE; ONECOND now names this.
+- Kept: 4.4b q8 C (x + y = 5 and x - y = 3) stays LASTSTEP, though the agent said NONE; LASTSTEP now names it.
+- Kept: 4.4b q12 A (a = 32) stays SWAP, though the agent said NONE: with x = 3 and y = 5, a/8 + 2/(-2) = 3 gives a = 32 exactly.

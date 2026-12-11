@@ -15,7 +15,7 @@
     {
      "code": "ALG-LINEQ-RATIOMIX-RATIOVAL",
      "short": "CON",
-     "text": "Takes the numbers of a ratio as the amounts themselves, or uses one multiplier for two different ratios (incomes 9x, 7x and expenditures 4x, 3x)"
+     "text": "Takes the numbers of a ratio as the amounts themselves, uses one multiplier for two different ratios (incomes 9x, 7x and expenditures 4x, 3x), or two different multipliers for the two parts of one ratio"
     },
     {
      "code": "ALG-LINEQ-RATIOMIX-SAVE",
@@ -69,8 +69,8 @@
        null
       ],
       [
-       "₹(x + 9) and ₹(x + 7), for some number x",
-       "ALG-LINEQ-RATIOMIX-RATIOVAL"
+       "₹8x each, because the two incomes together are 16x",
+       "ALG-LINEQ-RATIOMIX-EQUALMIX"
       ],
       [
        "₹9x and ₹7y, for two different numbers x and y",
@@ -197,7 +197,7 @@
       ],
       [
        "68 ml of the 50% solution and 32 ml of the 80% solution",
-       "ALG-LINEQ-RATIOMIX-ONECOND"
+       "ALG-LINEQ-RATIOMIX-DECIMAL"
       ]
      ]
     },
@@ -214,7 +214,7 @@
       ],
       [
        "₹9000 and ₹7000",
-       "ALG-LINEQ-RATIOMIX-RATIOVAL"
+       "ALG-LINEQ-RATIOMIX-ONECOND"
       ],
       [
        "₹18000 and ₹14000",
@@ -306,7 +306,7 @@
      "b": "Evaluate",
      "q": "₹12000 is to be put into two schemes paying 10% and 15% a year so that the return on the whole is 12%. Before solving, a student says: '12% is nearer to 10% than to 15%, so more of the money must go into the 10% scheme.' Judge.",
      "hint": "Solve x + y = 12000 and 10x + 15y = 12 × 12000, and compare with what he says.",
-     "check": "7200 + 4800 == 12000 and 10*7200 + 15*4800 == 12*12000 and 10*7200 == 100*720 and 15*4800 == 100*720 and 10*6000 + 15*6000 != 12*12000 and 10*4800 + 15*7200 != 12*12000 and 4800*15 == 7200*10",
+     "check": "7200 + 4800 == 12000 and 10*7200 + 15*4800 == 12*12000 and 10*7200 == 100*720 and 15*4800 == 100*720 and 10*6000 + 15*6000 != 12*12000 and 10*4800 + 15*7200 != 12*12000 and 4800*15 == 7200*10 and 12000*12 // 100 == 1440 and 12000*12 // 10 == 14400 and 15*12000 // 100 < 14400",
      "opts": [
       [
        "Wrong: 12% is about the middle, so ₹6000 goes into each scheme",
@@ -321,8 +321,8 @@
        null
       ],
       [
-       "Wrong: the money must be shared in the ratio 10 : 15, that is ₹4800 and ₹7200",
-       "ALG-LINEQ-RATIOMIX-RATIOVAL"
+       "Wrong: 12% of ₹12000 is ₹14400, more than any sharing of the money at 10% and 15% can give",
+       "ALG-LINEQ-RATIOMIX-DECIMAL"
       ]
      ]
     },
@@ -381,7 +381,7 @@
     {
      "code": "ALG-LINEQ-ANGSPEED-ONECOND",
      "short": "STEP",
-     "text": "Uses or checks only one of the two conditions: gives values that fit one condition but not the other"
+     "text": "Uses or checks only one of the two conditions: gives values that fit one condition but not the other, or, using one condition only, says the answer cannot be found"
     },
     {
      "code": "ALG-LINEQ-ANGSPEED-HALF",
@@ -596,7 +596,7 @@
      "opts": [
       [
        "Right: 108° and 72° add up to 180°",
-       "ALG-LINEQ-ANGSPEED-HALF"
+       "ALG-LINEQ-ANGSPEED-ONECOND"
       ],
       [
        "Wrong: 18° is the smaller angle, so the angles are 162° and 18°",
@@ -780,14 +780,14 @@
      "b": "Apply",
      "q": "With p = 1/x, the working gives p = 2. What is x?",
      "hint": "1/x = 2. Which number has the reciprocal 2?",
-     "check": "1 / (1/2) == 2 and 1 / 2 == 0.5 and 1 - 2 == -1",
+     "check": "1 / (1/2) == 2 and 1 / 2 == 0.5 and 1 - 2 == -1 and 1 / (-1/2) == -2",
      "opts": [
       [
        "x = 2",
        "ALG-LINEQ-RECIP-NOBACK"
       ],
       [
-       "x = -2",
+       "x = -1/2",
        "ALG-LINEQ-RECIP-SIGN"
       ],
       [
@@ -1044,7 +1044,7 @@
     {
      "code": "ALG-LINEQ-REDUCE-LASTSTEP",
      "short": "CE",
-     "text": "Slip in the last steps: x + y = 4 and x - y = 2 solved without halving or with the two mixed up, or a final multiplication turned into a division"
+     "text": "Slip in the last steps: x + y = 4 and x - y = 2 solved without halving or with the two mixed up, a final multiplication turned into a division, or x and y given where x + y and x - y were asked"
     },
     {
      "code": "ALG-LINEQ-REDUCE-RECIP",
@@ -1120,14 +1120,14 @@
       ],
       [
        "x + y = 1/4",
-       "ALG-LINEQ-REDUCE-STOPPQ"
-      ],
-      [
-       "x = 4 and y = 4",
        "ALG-LINEQ-REDUCE-RECIP"
       ],
       [
-       "x + y = 3/4",
+       "x = 4 and y = 4",
+       "ALG-LINEQ-REDUCE-STOPPQ"
+      ],
+      [
+       "1/x + 1/y = 1/4",
        "ALG-LINEQ-REDUCE-RECIP"
       ]
      ]
