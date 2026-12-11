@@ -51,7 +51,7 @@ Reflections on concepts items 1 to 8, Application of concepts items 1 to 4 (item
 degrees; item 4 printed answer 33.33 cm and 1 D), Multiple choice items 1 to 6, no answers printed (pp. 104-106);
 suggested experiments and projects (p. 106).
 
-## Topic list (15 topics, 5 blocks, all unverified)
+## Topic list (16 topics, 5 blocks, all unverified; Block E was split into 5.7a and 5.7b when it was written)
 
 | Block | Seq | Code | Topic | Status |
 |---|---|---|---|---|
@@ -69,7 +69,8 @@ suggested experiments and projects (p. 106).
 | D | 12 | 5.5a | Dispersion: Activities 3 and 4, VIBGYOR, red least and violet most deviated (pp. 96-97) | 12 questions drafted |
 | D | 13 | 5.5b | Why dispersion happens: index falls with wavelength, frequency unchanged, v = frequency x wavelength (pp. 97-98; Reflections item 6; MCQ 3) | 12 questions drafted |
 | D | 14 | 5.6a | Rainbow: Activity 5, the drop, 40 and 42 degrees, the cone, red outermost (pp. 99-100; Reflections items 4, 5) | 12 questions drafted |
-| E | 15 | 5.7a | Scattering: meaning, blue sky, white sky, Activity 6, red sun at sunrise and sunset (pp. 101-103; Reflections item 7; MCQ 6) | to do |
+| E | 15 | 5.7a | Scattering: absorption and re-emission, scattering centres, intensity, angle of scattering, particle size and wavelength (pp. 101-102; MCQ 6) | 12 questions drafted |
+| E | 16 | 5.7b | Scattering around us: blue sky, white sky, Activity 6, red sun at sunrise and sunset, white sun at noon (pp. 101-103; Reflections item 7) | 12 questions drafted |
 
 Not used: the opening questions (answered by the chapter); Multiple choice item 1 (perceived size: the book prints
 no answer and the notes do not show it saying what the seen size depends on); Reflections item 8 (a converging lens
@@ -306,3 +307,59 @@ For a teacher (A PERSON MUST LOOK):
    5.5a q7 and q8 (the place of yellow); 5.5b q4 and q12 (6 x 10^-7 m); 5.5b q8 and q10 (the wavelength rule);
    5.5b q5, q6 and q11 (red has the lowest index and is fastest in glass); 5.6a q2, q8 and q11 (40 and 42 degrees);
    5.6a q1 and q9 (the sun behind you); 5.6a q5 and q6 (the two refractions).
+
+## Block E briefs
+
+Block E was planned as one topic (5.7a) and split in two when written, as the topic list allowed: the pages carry
+enough for 24 questions once the meaning of scattering (5.7a) and its everyday effects (5.7b) are taken apart.
+
+Textbook facts used (pp. 101-105): the sky looks blue on a bright dry day; an atom or molecule exposed to light absorbs
+the energy, vibrates and re-emits part of it in all directions with different intensities (scattering); the
+re-emitting atoms or molecules are scattering centres; intensity is the energy of light passing in one second through
+a unit area held normal to the direction of the light; the angle of scattering is the angle between the incident light
+and the direction in which the scattered light is observed; the scattered intensity is greatest at 90 degrees, so the
+sky looks a clear blue at right angles to the sun's rays; a particle responds strongly to light whose wavelength is
+comparable to its size; small particles are affected by higher-frequency (shorter-wavelength) light, larger ones by
+lower-frequency light; nitrogen and oxygen molecules, comparable in size to the wavelength of blue light, make the sky
+blue; on hot days water vapour adds water molecules, larger than nitrogen and oxygen, which scatter lower frequencies
+too, so all colours reach the eye and the sky looks white (Reflections item 7); Activity 6: hypo (sodium thiosulphate)
+and sulphuric acid in a glass beaker in sunlight; sulphur grains form, look blue while small and white as they grow;
+few molecules are comparable to the wavelength of red, so red is scattered least; at sunrise and sunset the light
+crosses a longer path of air, the other colours are scattered away and the sun looks red; at noon the path is shorter,
+all colours arrive and the sun looks white. Multiple choice item 6 (re-emission of absorbed light): no answer printed.
+
+Core ideas and must-knows:
+- 5.7a: scattering is absorption and re-emission of part of the light in all directions with different intensities;
+  the angle of scattering is measured from the incident light; the book says the scattered intensity is greatest at
+  90 degrees; size comparable to wavelength; small particles go with high frequency and short wavelength.
+- 5.7b: nitrogen and oxygen scatter blue; larger water molecules on hot days give a white sky; small sulphur grains
+  blue, larger ones white; red is scattered least, so a long path leaves a red sun and a short path a white one.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch05_blockE.json` (8 for 5.7a, 7 for 5.7b), each
+with its detailed code and the Physical Science short code.
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 24 of 24. Blind tagging 70 of 72; both worked out:
+- 5.7b q11 B (more water vapour scatters only red towards the camera) moved from WHITE to REDMOST, the agent's answer.
+- 5.7b q12 D (both depend only on the path length) fitted no named mistake; it was rewritten as a MOLEC option.
+- From the agents' notes: 5.7a q9 B and C had their "first half" and "second half" labels the wrong way round
+  (fixed); 5.7a q6 A could be read as the book's own claim about large grains and was rewritten; 5.7a q12 now says
+  the particle grows to about the size of a 700 nm wavelength; 5.7a q4, q8 and q11 now say "according to the book" or
+  "by the book's rule" (see point 1 below); options in 5.7a q2 and 5.7b q5, q8 and q12 were evened out so the right
+  one does not stand out; MAX90 and SIZE descriptions widened.
+- The ten changed questions were solved and tagged again by a third pair of agents (10 of 10; 30 of 30). After that,
+  5.7a q2 A lost the words "straight back", which also hinted at DIR; its tag is unchanged.
+
+For a teacher (A PERSON MUST LOOK):
+1. The book says the intensity of scattered light is greatest at an angle of scattering of 90 degrees. For scattering
+   by air molecules, physics books give the opposite: the scattered intensity is least at 90 degrees, and it is the
+   polarisation that is fullest there. 5.7a q4, q8 and q11 follow the book and say so in the stem. A teacher should
+   decide whether to keep them; both solving agents raised this.
+2. The "Do you know?" box says light scattered by liquids has a higher frequency than the incident light (the Raman
+   effect). Raman lines are found both above and below the incident frequency, so the box is not used.
+3. The book gives no amounts or times for Activity 6; the wrong set-ups in 5.7b q2 are ours. The wavelengths in
+   5.7a q12 (450 and 700 nm) and the angle in 5.7a q11 (30 degrees) are ours. 5.7a q8 (the sun low in the west, the
+   strongest blue overhead) applies the book's rule to a case the book does not show.
+4. No answer is printed for Multiple choice item 6 or Reflections item 7.
+5. Questions that show each other's answers must not share a quiz: 5.7a q4, q8 and q11 (90 degrees); 5.7a q2, q9 and
+   q10 (what a molecule does); 5.7a q7 and q12 (the size rule); 5.7b q1 and q10 (nitrogen and oxygen); 5.7b q4 and q7
+   (the white sky); 5.7b q5, q8 and q12 (the sulphur grains); 5.7b q3, q6, q9 and q11 (the colour of the sun).
