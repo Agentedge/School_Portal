@@ -59,9 +59,9 @@ Higher order 1, Multiple choice 1-7, a suggested project; no answers printed (pp
 | D | 10 | 8.5a | The covalent bond: sharing a pair, octet or duplet, F2, single bonds (pp. 161-162) | 12 questions drafted |
 | D | 11 | 8.5b | Double and triple bonds: O2 and N2 (p. 162) | 12 questions drafted |
 | D | 12 | 8.5c | CH4, NH3, H2O; covalency (pp. 163-164; MCQ 3, 5; Reflections 1; Higher order 1) | 12 questions drafted |
-| E | 13 | 8.5d | Bond length and bond energy: definitions, units, the angstrom, Table 3 (pp. 164-165; Reflections 3) | to do |
-| E | 14 | 8.5e | Drawbacks of the electronic theory; the bond angles of BeCl2, BF3, CH4, NH3, H2O (p. 165) | to do |
-| E | 15 | 8.6a | VSEPR theory: who and when, the postulates, the five shapes and angles, lone pairs squeeze angles (pp. 165-167; MCQ 7) | to do |
+| E | 13 | 8.5d | Bond length and bond energy: definitions, units, the angstrom, Table 3 (pp. 164-165; Reflections 3) | 12 questions drafted |
+| E | 14 | 8.5e | Drawbacks of the electronic theory; the bond angles of BeCl2, BF3, CH4, NH3, H2O (p. 165) | 12 questions drafted |
+| E | 15 | 8.6a | VSEPR theory: who and when, the postulates, the five shapes and angles, lone pairs squeeze angles (pp. 165-167; MCQ 7) | 12 questions drafted |
 | F | 16 | 8.7a | Valence bond theory: overlap of half-filled orbitals, sigma and pi bonds, H2, Cl2, HCl, N2, O2 (pp. 168-169; Application 4) | to do |
 | F | 17 | 8.8a | Hybridisation: definition, BeCl2 (sp), BF3 (sp2) (pp. 169-171; MCQ 6) | to do |
 | F | 18 | 8.8b | sp3 in NH3 and H2O; why their angles are less than 109 28' (pp. 171-172) | to do |
@@ -330,3 +330,68 @@ For a teacher (A PERSON MUST LOOK):
    (O2's 4 electrons and double bond); 8.5b q2, q5, q9 and q12 (N2's 6 electrons and triple bond); 8.5b q4, q10 and
    q12 (nitrogen needs 3); 8.5c q4, q7, q10 and q11 (nitrogen's covalency 3); 8.5c q5, q8 and q12 (water); 8.5c q1, q3
    and q6 (four bonds of carbon); and across blocks 8.5b q4 and q10 with 8.5c q4 and q10 (nitrogen 2, 5 needs 3).
+
+## Block E briefs
+
+Textbook facts used (pp. 164-167, 174-175): bond length is the equilibrium distance between the nuclei of two atoms
+joined by a covalent bond, given in nm or angstrom; a "Do you know?" box gives 1 A = 10^-10 m = 0.1 nm = 100 pm (and
+1 nm = 10^-9 m); bond energy (bond dissociation energy) is the energy needed to break the covalent bond between the
+two atoms of a gaseous diatomic covalent compound, in kJ/mol; Table 3 (bond length in A, bond energy in kJ/mol): H-H
+0.74, 436; F-F 1.44, 159; Cl-Cl 1.95, 243; Br-Br 2.28, 193; I-I 2.68, 151; H-F 0.918, 570; H-Cl 1.27, 432; H-Br
+1.42, 366; H-I 1.61, 298; H-O (in H2O) 0.96, 460; H-N (in NH3) 1.01, 390; H-C (in CH4) 1.10, 410; the questions
+"What do the values tell you?" and "Are the values not different for bonds between different types of atoms?";
+drawbacks of the electronic theory of valence: (1) as every bond is a sharing of two electrons, all bond lengths and
+energies should be the same, but they differ with the atoms; (2) it cannot explain the shapes of molecules, the bond
+angles Cl-Be-Cl in BeCl2 (180), F-B-F in BF3 (120), H-C-H in CH4 (109 28'), H-N-H in NH3 (107 48'), H-O-H in H2O
+(104 31'); a note: Be and B in BeCl2 and BF3 have only 4 and 6 electrons around them, electron-deficient molecules;
+the bond angle is the angle at the central atom between imaginary lines from its nucleus through the nuclei of two
+bonded atoms; VSEPR theory: Sidgwick and Powell (1940), improved by Gillespie and Nyholm (1957); (1) electron pairs in
+bonds and lone pairs are charge clouds that repel and stay as far apart as possible, giving the shape; (2) the total
+number of electron pairs round the central atom predicts their arrangement and the shape; (3) lone pairs take more
+space than bond pairs (a lone pair is held by one nucleus, a bond pair by two) and change the bond angles; lone
+pair-lone pair repulsion is greater than lone pair-bond pair, which is greater than bond pair-bond pair; a lone pair
+is an unshared or non-bonding electron pair; cases: 2 bond pairs, linear, 180 (BeCl2); 3 bond pairs, trigonal planar,
+120 (BF3); 4 bond pairs, tetrahedral, 109 28' (CH4); 3 bond pairs and 1 lone pair, trigonal pyramidal, 107 48' (NH3,
+"due to more repulsion by the lone pair on the bond pairs"); 2 bond pairs and 2 lone pairs, V-shaped, bent or angular,
+104 31' (H2O, lone pair-lone pair and lone pair-bond pair repulsions); Reflections 3 (how bond lengths and energies
+help predict properties), Multiple choice 7 (the angle in BeCl2: 180, 120, 110, 104 31'). No answers printed. The
+book gives no 5-pair or 6-pair shapes and does not say how double bonds count; neither is asked.
+
+Core ideas and must-knows:
+- 8.5d: the two definitions and their units, the angstrom conversions, reading Table 3, more energy means harder to
+  break, the H-X trend (longer, weaker) and its exception among the halogens (F-F shorter but weaker than Cl-Cl).
+- 8.5e: the two drawbacks, the five angles and which molecule has which, the bond angle's meaning, electron-deficient
+  BeCl2 and BF3, working with degrees and minutes.
+- 8.6a: who and when, the three ideas, the repulsion order, lone pairs and bond pairs on N and O, the five shapes and
+  angles, why NH3 and H2O have smaller angles than CH4.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch08_blockE.json` (7 per topic), each with its
+detailed code and the Physical Science short code (CON, CALC, UNIT).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 105 of 108; all 3 worked out:
+- 8.5e q7 A ("H2O, NH3, CH4", the order turned round; NONE): now "CH4, H2O, NH3", the NH3 and H2O angles swapped (MIX).
+- 8.5e q9 D ("the theory fails only with bond angles"; DRAW1 or DRAW2): now "the theory cannot explain electron
+  transfer in NaCl" (DRAW2, a failing the book does not give).
+- 8.6a q9 B ("NH3 trigonal planar, H2O linear"; SHAPE or BONDONLY): kept as BONDONLY; SHAPE now covers only wrong names
+  with the pairs counted right, or two names swapped.
+- From the agents' notes: UNIT now lists 10^-9 m and 1000 pm; MIX now covers giving BeCl2 or BF3 another molecule's
+  angle. Before the checks, eleven right options that stood out by length were evened out.
+- The seven changed or re-described questions were solved and tagged again by a second agent: 7 of 7; 21 of 21.
+
+For a teacher (A PERSON MUST LOOK):
+1. No answers are printed for this chapter; Multiple choice 7's answer (180) is worked out here.
+2. The book does not say in words that a higher bond energy means a stronger bond or that longer bonds are weaker;
+   both are read from the definition and from Table 3. 8.5d q10 uses F-F against Cl-Cl to show that "shorter means
+   stronger" does not always hold, which the book does not point out.
+3. The units box (1 A = 10^-10 m = 0.1 nm = 100 pm) is read from the online notes; the picometre questions (8.5d q4,
+   q5, q12) rest on it.
+4. The degree and minute signs are garbled online ("109028/"); the angles are taken as 109 28', 107 48' and 104 31',
+   the usual values. 8.5e q8 (1 40') is our own subtraction.
+5. Five shapes only: the book has no 5-pair or 6-pair shape and says nothing on double bonds in VSEPR, so none is
+   asked. The book's "triagonal pyramidal" is written "trigonal pyramidal" here. The lone pairs on N and O (1 and 2)
+   come from the book's cases 4.4 and 4.5.
+6. Questions that show each other's answers must not share a quiz: 8.5d q4 and q12 (the units box); 8.5d q6 and q10
+   (Cl-Cl and F-F); 8.5d q7 and q9 (H-F and H-I); 8.5d q8 and q11 (H-O, H-N, H-C); 8.5e q2, q3, q11 and q12 with 8.6a
+   q12 (180 and 120); 8.5e q5, q6 and q12 (electron deficient); 8.5e q7, q8, q10 and q11 with 8.6a q4, q7, q8 and q11
+   (the angles of CH4, NH3, H2O); 8.6a q5, q6, q8 and q10 (the lone pairs of N and O); 8.6a q6 and q9 (the shapes);
+   and across blocks 8.5d q8 with 8.5c q8 (water's bonds).
