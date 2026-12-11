@@ -64,7 +64,7 @@ so the run does both checks on it; on every other block it does the tag check on
 | Mathematics | 10 Mensuration | B | `class10_mathematics_ch10_blockB.json` | 48 | 144 | tags | checked (tags 137 of 144 agree; 3 fixed) |
 | Mathematics | 10 Mensuration | C | `class10_mathematics_ch10_blockC.json` | 48 | 144 | tags | checked (tags 136 of 144 agree; 3 fixed) |
 | Mathematics | 10 Mensuration | D | `class10_mathematics_ch10_blockD.json` | 60 | 180 | tags | checked (tags 171 of 180 agree; 6 fixed) |
-| Mathematics | 11 Trigonometry | A | `class10_mathematics_ch11_blockA.json` | 48 | 144 | tags | to do |
+| Mathematics | 11 Trigonometry | A | `class10_mathematics_ch11_blockA.json` | 48 | 144 | tags | checked (tags 119 of 144 agree; 10 fixed) |
 | Mathematics | 11 Trigonometry | B | `class10_mathematics_ch11_blockB.json` | 36 | 108 | tags | to do |
 | Mathematics | 11 Trigonometry | C | `class10_mathematics_ch11_blockC.json` | 36 | 108 | tags | to do |
 | Mathematics | 11 Trigonometry | D | `class10_mathematics_ch11_blockD.json` | 36 | 108 | tags | to do |
@@ -75,6 +75,7 @@ so the run does both checks on it; on every other block it does the tag check on
 
 ## Run log (newest first; one line per block: date, block, results, what was fixed, anything a person must look at)
 
+- 2026-12-11: Maths Ch 11 Block A. Tag check 119 of 144; 10 options or tags changed: 7 tags corrected, 3 options replaced (11.2.1a q7; 11.2.1b q6, q7; keys unchanged); 8 descriptions widened or sharpened; 15 tags kept with reasons (most of them options the agent could not name because the descriptions were too narrow). Nothing for a person beyond the usual teacher review.
 - 2026-12-11: Maths Ch 10 Block D. Tag check 171 of 180; 6 options or tags changed: 2 tags corrected, 4 options replaced (10.4a q2, q8; 10.4c q8; 10.4d q11; keys unchanged); 7 descriptions widened or sharpened; 4 tags kept with reasons. Chapter 10 is now fully back-checked. Nothing for a person beyond the usual teacher review.
 - 2026-12-11: Maths Ch 10 Block C. Tag check 136 of 144; 3 tags corrected, 1 new named mistake (MEN-VADD-RULE); 5 descriptions widened; 5 tags kept with reasons. Nothing for a person beyond the usual teacher review.
 - 2026-12-11: Maths Ch 10 Block B. Tag check 137 of 144; 3 options or tags changed: 1 tag corrected, 2 options replaced (10.2c q6, q10; keys unchanged); 5 descriptions widened or sharpened; 4 tags kept with reasons. Nothing for a person beyond the usual teacher review.
