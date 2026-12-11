@@ -67,9 +67,9 @@ multiple choice items or most exercises. Every figure is a drawing the online co
 | B | 4 | 4.2a | The formula n2/v - n1/u = (n2 - n1)/R: paraxial rays, what each letter means, the sign convention (pp. 60-62) | 12 questions drafted |
 | B | 5 | 4.2b | A plane surface (R = infinity) and apparent position: Example 1 (bird and fish); HOT item 7 (the swimming pool) (pp. 62-63) | 12 questions drafted |
 | B | 6 | 4.2c | Glass spheres: Example 2 (x = R/(n - 1)), Example 3 (the dot at the centre) and similar numbers (pp. 63-64) | 12 questions drafted |
-| C | 7 | 4.3a | What a lens is and its six kinds; converging and diverging (p. 64; MCQ 1) | to do |
-| C | 8 | 4.3b | Lens terms: C1, C2, R1, R2, principal axis, optic centre, two foci, focal length, focal plane (pp. 65, 67) | to do |
-| C | 9 | 4.4a | The four rules for rays through a lens; drawing an image with two rays (pp. 66-67; Examples 4, 5 in words) | to do |
+| C | 7 | 4.3a | What a lens is and its six kinds; converging and diverging (p. 64; MCQ 1) | 12 questions drafted |
+| C | 8 | 4.3b | Lens terms: C1, C2, R1, R2, principal axis, optic centre, two foci, focal length, focal plane (pp. 65, 67) | 12 questions drafted |
+| C | 9 | 4.4a | The four rules for rays through a lens; drawing an image with two rays (pp. 66-67; Examples 4, 5 in words) | 12 questions drafted |
 | D | 10 | 4.5a | Convex lens, real images: object at infinity, beyond 2F, at 2F, between F and 2F (pp. 67-68; image table) | to do |
 | D | 11 | 4.5b | Convex lens, object at F and between F and the lens: the virtual image, the magnifier, the screen (p. 69; Reflections item 3; MCQ 2) | to do |
 | D | 12 | 4.5c | Concave lens: erect, virtual, diminished image between F and the optic centre (p. 69) | to do |
@@ -191,3 +191,59 @@ For a teacher (A PERSON MUST LOOK):
 5. 4.2a q6, q7, q9, q10 and q12 use our own surface (R = 10 cm, n = 1.5); the book's own examples are Examples 1 to 3.
 6. Questions that show each other's answers must not share a quiz: 4.2a q6 and q11 (v = 90 cm); 4.2c q3, q4 and q12
    (x = R/(n - 1) = 20 cm); 4.2c q1, q8 and q11 (Example 3 does not depend on n); 4.2b q6 and q11 (45 cm).
+
+## Block C briefs
+
+Textbook facts used (pp. 64-67, 69-70, 79): a lens is a transparent material bounded by at least one spherical
+surface; the book works with thin lenses only; fig. 6 names biconvex (both faces bulge out, thick in the middle),
+plano-convex and concavo-convex as the convex, converging kinds, and biconcave (thin in the middle, thicker at the
+edges), plano-concave and convexo-concave as the concave, diverging kinds (p. 64). Each surface is part of a sphere:
+centres of curvature C1 and C2, radii R1 and R2; the principal axis joins the two centres; the optic centre P is the
+midpoint of a thin lens; a parallel beam meets at a focus or seems to spread from one; every lens has two foci F1 and
+F2; the focal length is the distance from the optic centre to a focus (p. 65). The four rules for rays (I along the axis
+and II through the optic centre undeviated; III a parallel ray goes through the focus, or seems to come from it for a
+concave lens; IV a ray through the focus comes out parallel); the points marked C1 and C2 in lens diagrams are at 2f
+and are not the true centres of curvature (p. 66). Parallel rays slanting to the axis meet on the focal plane; an image
+point is found with any two rays, and the perpendicular from it to the axis gives the image size (p. 67). Examples 4 and
+5 use the focal plane to place an image (pp. 69-70). Multiple choice item 1: water, glass, acrylic, clay (p. 79; no
+printed answer).
+
+Core ideas and must-knows:
+- 4.3a: a lens must be transparent and needs only one spherical face; the two-word names are grouped as the book groups
+  them (concavo-convex converging, convexo-concave diverging), not by their first word; thick in the middle converges,
+  thin in the middle diverges.
+- 4.3b: the principal axis joins C1 and C2; P is the middle of the lens; two foci, f from P to either; the marked C1 and
+  C2 are at 2f; slanting parallel rays meet on the focal plane, off the axis.
+- 4.4a: rays along the axis and through P go straight; parallel in, through F out (convex) or spread as if from the
+  near F (concave); through F in, parallel out; two rays fix an image point; the perpendicular gives the size.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch04_blockC.json` (5 for 4.3a, 6 for 4.3b, 6 for
+4.4a), each with its detailed code and the Physical Science short code.
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 100 of 108; all 8 worked out:
+- 4.3a q2 C (glass, in the book's own multiple choice item) was tagged NONE: TRANSP now covers being unsure which
+  transparent materials can make a lens. The book's four options are kept as printed.
+- 4.3a q5 B and q7 D rewritten so each carries one mistake (CONVDIV); 4.3b q2 D rewritten (now OPTIC).
+- 4.3b q9 A (R1 and R2 taken as the distances to the foci) was tagged NONE: FLEN now covers mixing the focal length up
+  with a radius of curvature.
+- 4.4a q3 C, q8 B and q9 C ("passes through / meets the axis at the optic centre") were tagged NONE: OPTBEND now covers
+  thinking other rays are bent to go through the optic centre.
+- From the solve agent: right answers in 4.3a q5 to q7 now carry a reason as the wrong ones do; 4.3a q12 says "using the
+  book's grouping" (other books swap the two-word names); 4.3a q10 no longer calls a water drop's top simply "curved";
+  the source note was taken out of 4.3a q2's stem.
+- The eleven changed questions were solved and tagged again by a third agent (11 of 11; 32 of 33). The one left,
+  4.3a q10 C ("a drop can be a lens only if it is thin in the middle"), is now covered by widening SHAPE to "every lens
+  must be thicker (or thinner) in the middle".
+
+For a teacher (A PERSON MUST LOOK):
+1. The grouping of concavo-convex (converging) and convexo-concave (diverging) is the book's as read from the online
+   notes; fig. 6 cannot be seen online, and other books use the two names the other way round. Check fig. 6 before
+   4.3a q6, q7, q8 and q12 are used.
+2. No answer is printed for multiple choice item 1 (clay, worked out here).
+3. 4.4a q4 and q9 use rule III for a concave lens; rule IV is asked only for a convex lens, because the online notes do
+   not say how the book words rule IV for a concave lens.
+4. Every focal length in Block C (10, 12, 15, 20 cm) is ours.
+5. 4.3a q10's water drop is our example; the book's examples of lenses are glass, water (multiple choice item 1) and,
+   later, the air bubble in water.
+6. Questions that show each other's answers must not share a quiz: 4.3a q6, q7, q8 and q12 (the grouping); 4.3b q5,
+   q6, q10 and q12 (C1 marked at 2f); 4.3b q7 and q11 (the focal plane); 4.4a q1, q7 and q11 (rule II).
