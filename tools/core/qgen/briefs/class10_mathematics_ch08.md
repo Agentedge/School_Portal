@@ -614,3 +614,19 @@ For a teacher to confirm from the printed book:
 
 ### Block A (11 Dec 2026): tag check 142 of 144, 2 tags changed (the blind solve was done when the block was written)
 - 8.2c q6 C (25°) and D (52°): tags INVERT and ADD to ANGLE. The question asks only for an angle, so each wrong option comes from thinking the angle changes with the scale factor (here divided by 2, or 2 added). ANGLE's description now names dividing too.
+
+### Block B (11 Dec 2026): tag check 164 of 180, 8 tags changed (the blind solve was done when the block was written)
+- 8.3.1a q10 A (3 cm): tag STOP to FLIP. EC/AE = 1/2 gives EC = 3 directly; no whole side is asked for.
+- 8.3.1b q2 A (AE/AC): tag MIXFORM to LC. Both ratios are piece to whole; it takes the wrong piece, AE for EC.
+- 8.3.1b q7 C (35 cm): tag MIXFORM to LC. x = 7 is right; 35 is AC, given in place of AB. LC's description now names giving the other side.
+- 8.3.1c q1 C ("passes through the mid-points") and 8.3.1c q9 B ("AD/DB is not equal to AE/EC"): tags MIDONE and REVERSE to WHATCONC. Each question asks only for the conclusion, so each wrong option is a wrong conclusion.
+- 8.3.1d q6 A ("a parallelogram"): tag HALF to WHICHPAR. It concludes a second pair of parallel sides; nothing is halved.
+- 8.3.2a q10 C ("A₂ means 2 cm"): tag LENGTH to EQUALSTEP. It takes the marks to be a fixed length (1 cm).
+- 8.3.2a q10 D ("the parallel must go through A₅"): tag JOINWRONG to PARWRONG. It mixes up which point the parallel goes through.
+- Description widened: 8.3.1b CROSS now names a sign slip when factorising; this is 8.3.1b q9 C (x² - 3x - 4 factorised as (x - 1)(x + 4), keeping x = 1), where the agent said NONE. Tag kept.
+- Description widened: 8.3.1c MIDONE now names thinking the results hold only in an isosceles or equilateral triangle; these are 8.3.1c q4 D and q5 C, where the agent said NONE. Tags kept.
+- Description widened: 8.3.1c DIFF now names comparing the pieces themselves; this is 8.3.1c q12 A ("not parallel because BQ is not equal to CR"), where the agent said WHATCONC. Tag kept.
+- Description widened: 8.3.2a LENGTH now names giving a part to the whole as the ratio; this is 8.3.2a q8 B (5 : 7), where the agent said NONE. Tag kept.
+- 8.3.1b q12 D (x = -3): tag FLIP kept, though the agent said NEGROOT. Turning a ratio over gives x = -3 as the only answer; keeping the negative root of the right equation gives both roots, which is option B.
+- 8.3.1c q9 A ("E₁ is the mid-point of AC"): tag WHATCONC kept, though the agent said MIDONE. The question asks what the proof shows, and a bisector is a wrong conclusion WHATCONC names.
+- 8.3.1d q9 C (3 cm): tag HALF kept, though the agent said SKIP. Both lead to 3 here (F as the mid-point of BE, or EC copied across); HALF is kept because the option needs no second length.

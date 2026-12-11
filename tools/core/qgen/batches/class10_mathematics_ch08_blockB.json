@@ -274,7 +274,7 @@
      "opts": [
       [
        "3 cm",
-       "GEO-SIM-BPT-STOP"
+       "GEO-SIM-BPT-FLIP"
       ],
       [
        "6.75 cm",
@@ -355,12 +355,12 @@
     {
      "code": "GEO-SIM-BPTF-LC",
      "short": "STEP",
-     "text": "Gives the wrong piece (AE for EC, or the whole for a piece), or forgets to subtract to get the remaining piece"
+     "text": "Gives the wrong length (the wrong piece, such as AE for EC; the other side, such as AC for AB; or the whole for a piece), or forgets to subtract to get the remaining piece"
     },
     {
      "code": "GEO-SIM-BPTF-CROSS",
      "short": "CE",
-     "text": "Slips when cross-multiplying, expanding brackets or moving terms (a sign error)"
+     "text": "Slips when cross-multiplying, expanding brackets, moving terms or factorising (a sign error)"
     },
     {
      "code": "GEO-SIM-BPTF-NEGROOT",
@@ -406,7 +406,7 @@
      "opts": [
       [
        "AE/AC",
-       "GEO-SIM-BPTF-MIXFORM"
+       "GEO-SIM-BPTF-LC"
       ],
       [
        "EC/AE",
@@ -539,7 +539,7 @@
       ],
       [
        "35 cm",
-       "GEO-SIM-BPTF-MIXFORM"
+       "GEO-SIM-BPTF-LC"
       ],
       [
        "28 cm",
@@ -697,7 +697,7 @@
     {
      "code": "GEO-SIM-CONV-MIDONE",
      "short": "CON",
-     "text": "Thinks the results hold only for mid-points, or decides from where one point lies alone"
+     "text": "Thinks the results hold only in special cases (only for mid-points, or only in an isosceles or equilateral triangle), or decides from where one point lies alone"
     },
     {
      "code": "GEO-SIM-CONV-WHATCONC",
@@ -707,7 +707,7 @@
     {
      "code": "GEO-SIM-CONV-DIFF",
      "short": "CON",
-     "text": "Compares differences of the pieces instead of their ratios"
+     "text": "Compares the pieces themselves, or their differences, instead of their ratios"
     }
    ],
    "questions": [
@@ -727,7 +727,7 @@
       ],
       [
        "passes through the mid-points of the two sides",
-       "GEO-SIM-CONV-MIDONE"
+       "GEO-SIM-CONV-WHATCONC"
       ],
       [
        "is parallel to the third side",
@@ -920,7 +920,7 @@
       ],
       [
        "AD/DB is not equal to AE/EC.",
-       "GEO-SIM-CONV-REVERSE"
+       "GEO-SIM-CONV-WHATCONC"
       ],
       [
        "E₁ and E are the same point, so DE ∥ BC after all.",
@@ -1177,7 +1177,7 @@
      "opts": [
       [
        "ABCD is a parallelogram, because its diagonals cut each other in the same ratio.",
-       "GEO-SIM-TRAP-HALF"
+       "GEO-SIM-TRAP-WHICHPAR"
       ],
       [
        "AB ∥ DC, so ABCD is a trapezium.",
@@ -1373,7 +1373,7 @@
     {
      "code": "GEO-SIM-DIV-LENGTH",
      "short": "CE",
-     "text": "Works out the parts wrongly: divides by m or by n instead of by m + n"
+     "text": "Works out the parts wrongly: divides by m or by n instead of by m + n, or gives a part to the whole (m : (m + n)) as the ratio"
     }
    ],
    "questions": [
@@ -1614,11 +1614,11 @@
       ],
       [
        "AC = 2 cm, because A₂ means 2 cm",
-       "GEO-SIM-DIV-LENGTH"
+       "GEO-SIM-DIV-EQUALSTEP"
       ],
       [
        "Nothing: the parallel must go through A₅, so C is B",
-       "GEO-SIM-DIV-JOINWRONG"
+       "GEO-SIM-DIV-PARWRONG"
       ]
      ]
     },
