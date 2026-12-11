@@ -4441,6 +4441,68 @@ function examLoadQr() {
     document.head.appendChild(s);
   });
 }
+// Stage 20: reading a front page from a photo. The QR code is read on the phone; the marks table is read by the exam-ai function.
+const EXAM_JSQR_SRC = "https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js";
+function examLoadJsQr() {
+  return new Promise((resolve, reject)=>{
+    if (window.jsQR) { resolve(); return; }
+    const s = document.createElement("script");
+    s.src = EXAM_JSQR_SRC;
+    s.onload = ()=>resolve();
+    s.onerror = ()=>reject(new Error("Could not load the QR code reader."));
+    document.head.appendChild(s);
+  });
+}
+// "AE2:<paper_no>:<student id>:<page>:<pages>" -> { paperNo, studentId } or null
+function examParseQr(text) {
+  const p = String(text || "").split(":");
+  return p.length === 5 && p[0] === EXAM_SHEET.layout ? { paperNo:Number(p[1]), studentId:p[2] } : null;
+}
+// Shrinks the photo and returns { base64, qr } (qr is the text of the QR code, or "").
+function examPreparePhoto(file) {
+  return new Promise((resolve, reject)=>{
+    const img = new Image(), url = URL.createObjectURL(file);
+    img.onload = async ()=>{
+      try {
+        const k = Math.min(1, 1800 / Math.max(img.width, img.height));
+        const c = document.createElement("canvas");
+        c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
+        const g = c.getContext("2d");
+        g.drawImage(img, 0, 0, c.width, c.height);
+        let qr = "";
+        try { await examLoadJsQr(); const hit = window.jsQR(g.getImageData(0, 0, c.width, c.height).data, c.width, c.height); qr = hit && hit.data ? hit.data : ""; }
+        catch(e) { console.error("[exam photo qr]", e); }
+        resolve({ base64:c.toDataURL("image/jpeg", 0.85).split(",")[1] || "", qr });
+      } catch(e) { reject(e); }
+      finally { URL.revokeObjectURL(url); }
+    };
+    img.onerror = ()=>{ URL.revokeObjectURL(url); reject(new Error("The photo could not be opened.")); };
+    img.src = url;
+  });
+}
+// Turns what the reader returned into the rows of the marks screen. Returns { rows, check, note }.
+function examRowsFromPhoto(data, read) {
+  const rows = {}, check = {}; let sum = 0, seen = 0;
+  (data.questions || []).forEach(q=>{
+    const r = ((read && read.rows) || []).find(x=>x.q_no === q.q_no) || {};
+    if (typeof r.marks === "number") {
+      rows[q.q_no] = { score:String(r.marks), code:r.code || "" }; sum += r.marks; seen++;
+      if (!r.sure || (r.marks < Number(q.max_marks) && !r.code)) check[q.q_no] = true;
+    } else { rows[q.q_no] = { score:"", code:"" }; check[q.q_no] = true; }
+  });
+  const total = read && typeof read.total === "number" ? read.total : null;
+  const note = seen === 0 ? "No marks could be read from the photo. Type them, or take the photo again in better light."
+    : total !== null && Math.abs(total - sum) > 0.001 ? "The total written on the sheet is " + total + " but the rows read from the photo add up to " + sum + ". Check every row."
+    : "Read from the photo. Check every row against the sheet before you save.";
+  return { rows, check, note };
+}
+const EXAM_QTYPES = [{ value:"", label:"Not said" }, { value:"written", label:"Written answer" }, { value:"mcq", label:"Multiple choice" }, { value:"fill", label:"Fill in the blank" }];
+function examAi(body) {
+  return db.functions.invoke("exam-ai", { body }).then(res=>{
+    if (res.error) { console.error("[exam-ai]", res.error); return { error:"The AI helper could not be reached. Check the internet connection and try again." }; }
+    return res.data || { error:"The AI helper gave no answer. Try again." };
+  }, e=>{ console.error("[exam-ai]", e); return { error:"The AI helper could not be reached. Check the internet connection and try again." }; });
+}
 function examFmtDate(d) {
   if (!d) return "";
   const p = String(d).slice(0,10).split("-");
@@ -4649,6 +4711,9 @@ function ExamsTab({ assignment, role, showToast }) {
   const [copyAsk, setCopyAsk]   = useState(null);    // { id, sections }
   const [extras, setExtras]     = useState({});      // paper id -> { approval_status, approval_note, choices }
   const [sendBack, setSendBack] = useState(null);    // { id, note } while the principal writes why
+  const [assist, setAssist]     = useState({ written:"3", mcq:"3", fill:"2", chapter:"", useOld:true, busy:false, list:null, err:"" });
+  const [old, setOld]           = useState(null);    // old question papers: { cls, classes, data, f:{ subject_id, title, year, kind }, busy, err }
+  const fileRef = useRef(null), oldFileRef = useRef(null);
   const [classTestApproval, setClassTestApproval] = useState(false);
   useEffect(()=>{
     let alive = true;
@@ -4717,7 +4782,7 @@ function ExamsTab({ assignment, role, showToast }) {
     <div style={{ background:tone==="bad" ? "#FFF5F5" : "#FFFBEB", border:"1px solid " + (tone==="bad" ? "#FEB2B2" : "#F6E05E"),
       borderRadius:10, padding:"9px 12px", color:tone==="bad" ? "#C53030" : "#975A16", fontSize:12, fontWeight:600 }}>{text}</div>
   );
-  const blankQ = (prev) => ({ label:"", max_marks:"", chapter:prev ? prev.chapter : "", sub_concept_id:"", choice_group:"", choice_pick:"" });
+  const blankQ = (prev) => ({ label:"", max_marks:"", chapter:prev ? prev.chapter : "", sub_concept_id:"", choice_group:"", choice_pick:"", text:"", qtype:"", source:"teacher" });
 
   if (!isTeacher && !isPrincipal) return <Card><Ttl>🧾 Exams</Ttl>{note("Exam papers are available to teachers and the principal.")}</Card>;
 
@@ -4730,12 +4795,17 @@ function ExamsTab({ assignment, role, showToast }) {
     try {
       const res = await db.rpc("exam_paper_data", { p_paper_id:p.id, p_with_students:false });
       if (res.error) { console.error("[exam open]", res.error); setErr(dbErrText(res.error)); return; }
-      const d = res.data, ex = extras[p.id] || {}, ch = {};
+      const d = res.data, ex = extras[p.id] || {}, ch = {}, tx = {};
       (ex.choices || []).forEach(c=>{ ch[c.q_no] = c; });
+      const texts = await db.rpc("exam_paper_texts", { p_paper_id:p.id });
+      if (texts.error) console.error("[exam texts]", texts.error);
+      (texts.data || []).forEach(t=>{ tx[t.q_no] = t; });
       setForm({ id:d.paper.id, subjectId:d.paper.subject_id, examType:d.paper.exam_type, examDate:d.paper.exam_date, title:d.paper.title, askLock:false,
         sentBack:ex.approval_status === "returned" ? (ex.approval_note || "") : "",
         questions:d.questions.map(q=>({ label:q.label, max_marks:String(Number(q.max_marks)), chapter:q.chapter_id || "", sub_concept_id:q.sub_concept_id || "",
-          choice_group:ch[q.q_no] ? String(ch[q.q_no].choice_group) : "", choice_pick:ch[q.q_no] && ch[q.q_no].choice_pick ? String(ch[q.q_no].choice_pick) : "" })) });
+          choice_group:ch[q.q_no] ? String(ch[q.q_no].choice_group) : "", choice_pick:ch[q.q_no] && ch[q.q_no].choice_pick ? String(ch[q.q_no].choice_pick) : "",
+          text:(tx[q.q_no] && tx[q.q_no].text) || "", qtype:(tx[q.q_no] && tx[q.q_no].type) || "", source:(tx[q.q_no] && tx[q.q_no].source) || "teacher" })) });
+      setAssist(a=>({ ...a, list:null, err:"" }));
     } catch(e) { console.error("[exam open]", e); setErr("Could not open the paper. Try again."); }
     finally { setBusy(""); }
   };
@@ -4763,6 +4833,11 @@ function ExamsTab({ assignment, role, showToast }) {
           sub_concept_id:q.sub_concept_id || null, choice_group:q.choice_group ? Number(q.choice_group) : null,
           choice_pick:q.choice_group && Number(q.choice_pick) >= 1 ? Number(q.choice_pick) : null })) });
       if (res.error) { console.error("[exam save]", res.error); setErr(dbErrText(res.error)); return ""; }
+      if (form.questions.some(q=>(q.text || "").trim() || q.qtype || (q.source && q.source !== "teacher"))) {
+        const tx = await db.rpc("exam_paper_texts_set", { p_paper_id:res.data,
+          p_rows:form.questions.map((q, i)=>({ q_no:i + 1, text:(q.text || "").trim(), type:q.qtype || null, source:q.source || "teacher" })) });
+        if (tx.error) { console.error("[exam texts save]", tx.error); setErr("The paper was saved, but the question texts were not: " + dbErrText(tx.error)); return ""; }
+      }
       setForm(f=>f ? { ...f, id:res.data } : f);
       setTick(t=>t + 1);
       if (!quiet) showToast("Draft saved");
@@ -4828,7 +4903,7 @@ function ExamsTab({ assignment, role, showToast }) {
     const mine = examResultMap(marks.data)[st.student_id] || {}, rows = {};
     Object.keys(mine).forEach(k=>{ rows[k] = { score:String(mine[k].score), code:mine[k].code }; });
     Object.keys(examSkipMap(marks.data)[st.student_id] || {}).forEach(k=>{ rows[k] = { score:"", code:"", skip:true }; });
-    setErr(""); setMarks(m=>({ ...m, student:st, rows }));
+    setErr(""); setMarks(m=>({ ...m, student:st, rows, photo:null }));
   };
   const saveMarks = async (absent) => {
     const d = marks.data, st = marks.student, out = [];
@@ -4861,6 +4936,10 @@ function ExamsTab({ assignment, role, showToast }) {
     try {
       const res = await db.rpc("exam_results_save", { p_paper_id:d.paper.id, p_student_id:st.student_id, p_absent:!!absent, p_rows:absent ? null : out });
       if (res.error) { console.error("[exam marks save]", res.error); setErr(dbErrText(res.error)); return; }
+      if (!absent && marks.photo) {
+        const sc = await db.rpc("exam_results_mark_scanned", { p_paper_id:d.paper.id, p_student_id:st.student_id });
+        if (sc.error) console.error("[exam marks scanned]", sc.error);
+      }
       const fresh = await db.rpc("exam_results_sheet", { p_paper_id:d.paper.id });
       if (fresh.error) { console.error("[exam marks reload]", fresh.error); setErr(dbErrText(fresh.error)); return; }
       const nd = examWithChoices(fresh.data, fresh.data && fresh.data.choices), nmap = examResultMap(nd);
@@ -4872,6 +4951,100 @@ function ExamsTab({ assignment, role, showToast }) {
     } catch(e) { console.error("[exam marks save]", e); setErr("Could not save. Check the internet connection and try again."); }
     finally { setBusy(""); }
   };
+  // AI paper assistant: suggestions only. The teacher adds the ones she wants.
+  const askAssistant = async () => {
+    if (assist.busy) return;
+    const n = Number(assist.written || 0) + Number(assist.mcq || 0) + Number(assist.fill || 0);
+    if (!(n >= 1) || n > 25) { setAssist(a=>({ ...a, err:"Ask for between 1 and 25 questions in all." })); return; }
+    setAssist(a=>({ ...a, busy:true, err:"", list:null }));
+    logEvent("ai", "paper-assist", klass, section);
+    const out = await examAi({ action:"suggest", class:klass, section, subject_id:form.subjectId, chapter_id:assist.chapter || null,
+      written:Number(assist.written || 0), mcq:Number(assist.mcq || 0), fill:Number(assist.fill || 0), use_old:!!assist.useOld });
+    setAssist(a=>({ ...a, busy:false, err:out.error || "", list:out.error ? null : (out.suggestions || []) }));
+  };
+  const addSuggestion = (sg, idx) => {
+    const topic = ((setup && setup.topics) || []).find(t=>t.sub_concept_id === sg.sub_concept_id);
+    const q = { label:"", max_marks:String(Number(sg.marks)), chapter:topic ? topic.chapter_id : "", sub_concept_id:topic ? sg.sub_concept_id : "", choice_group:"", choice_pick:"",
+      text:sg.text, qtype:sg.type, source:sg.source === "old_paper" ? "old_paper" : "ai" };
+    setForm(f=>{
+      const empty = f.questions.length === 1 && !f.questions[0].max_marks && !f.questions[0].sub_concept_id && !(f.questions[0].text || "").trim();
+      return f.questions.length >= 60 && !empty ? f : { ...f, askLock:false, questions:empty ? [q] : f.questions.concat([q]) };
+    });
+    setAssist(a=>({ ...a, list:(a.list || []).filter((_, j)=>j !== idx) }));
+  };
+  // Old question papers
+  const loadOld = async (cls) => {
+    const res = await db.rpc("old_papers_list", { p_class:cls });
+    if (res.error) { console.error("[old papers]", res.error); setOld(o=>o ? { ...o, busy:"", err:dbErrText(res.error) } : o); return; }
+    setOld(o=>o ? { ...o, cls, data:res.data || { subjects:[], papers:[] }, busy:"",
+      f:{ ...o.f, subject_id:o.f.subject_id && (res.data.subjects || []).some(x=>x.subject_id === o.f.subject_id) ? o.f.subject_id : ((res.data.subjects || [])[0] || {}).subject_id || "" } } : o);
+  };
+  const openOld = async () => {
+    setErr("");
+    let classes = klass ? [klass] : [];
+    if (isPrincipal) {
+      const res = await db.rpc("staff_class_sections");
+      if (res.error) { console.error("[old papers classes]", res.error); setErr(dbErrText(res.error)); return; }
+      classes = (res.data || []).map(x=>String(x.class)).filter((c, i, a)=>a.indexOf(c) === i);
+    }
+    if (classes.length === 0) { setErr("Choose a class first."); return; }
+    setOld({ cls:classes[0], classes, data:null, f:{ subject_id:"", title:"", year:"", kind:"school" }, busy:"Loading…", err:"" });
+    await loadOld(classes[0]);
+  };
+  const readOld = async (id) => {
+    setOld(o=>o ? { ...o, busy:"Reading the paper. This can take a minute…", err:"" } : o);
+    logEvent("ai", "old-paper-read");
+    const out = await examAi({ action:"read_old_paper", id });
+    await loadOld(old.cls);
+    if (out.error) setOld(o=>o ? { ...o, err:out.error } : o); else showToast("Paper read: " + out.questions + " question(s) found");
+  };
+  const uploadOld = async (file) => {
+    if (!file || !old) return;
+    const ext = file.type === "application/pdf" ? "pdf" : file.type === "image/png" ? "png" : file.type === "image/jpeg" ? "jpg" : "";
+    if (!ext) { setOld(o=>({ ...o, err:"The file must be a PDF or a photo (JPG or PNG)." })); return; }
+    if (file.size > 8 * 1024 * 1024) { setOld(o=>({ ...o, err:"The file is larger than 8 MB. Scan it at a lower quality." })); return; }
+    if (!old.f.subject_id || !old.f.title.trim()) { setOld(o=>({ ...o, err:"Choose the subject and give the paper a title first." })); return; }
+    setOld(o=>({ ...o, busy:"Uploading…", err:"" }));
+    try {
+      const add = await db.rpc("old_paper_add", { p_class:old.cls, p_subject_id:old.f.subject_id, p_title:old.f.title.trim(), p_year:old.f.year.trim() || null, p_kind:old.f.kind, p_ext:ext });
+      if (add.error) { console.error("[old paper add]", add.error); setOld(o=>({ ...o, busy:"", err:dbErrText(add.error) })); return; }
+      const up = await db.storage.from("old-papers").upload(add.data.path, file, { contentType:file.type, upsert:false });
+      if (up.error) { console.error("[old paper upload]", up.error); setOld(o=>({ ...o, busy:"", err:"The file could not be uploaded. Check the internet connection and try again." })); return; }
+      setOld(o=>({ ...o, f:{ ...o.f, title:"", year:"" } }));
+      await readOld(add.data.id);
+    } catch(e) { console.error("[old paper upload]", e); setOld(o=>o ? { ...o, busy:"", err:"The file could not be uploaded. Try again." } : o); }
+  };
+  // A photo of a front page: the QR code says whose sheet it is, the reader fills the rows, the teacher checks and saves.
+  const readPhoto = async (file, st) => {
+    if (!file || busy) return;
+    const d = marks.data;
+    setErr(""); setBusy("Reading the photo…");
+    try {
+      const ph = await examPreparePhoto(file);
+      const qr = examParseQr(ph.qr);
+      let who = st, qrNote = "";
+      if (qr) {
+        if (qr.paperNo !== Number(d.paper.paper_no)) { setErr("This front page is from another exam paper."); return; }
+        const owner = d.students.find(x=>x.student_id === qr.studentId);
+        if (!owner) { setErr("The student on this front page is not in this class."); return; }
+        if (st && owner.student_id !== st.student_id) { setErr("This front page belongs to " + owner.name + ", not to " + st.name + "."); return; }
+        who = owner;
+      } else if (!st) { setErr("The QR code could not be read from this photo. Open the student and use the photo button there."); return; }
+      else qrNote = " The QR code could not be read, so check the name on the sheet yourself.";
+      logEvent("ai", "sheet-read", d.paper.class, d.paper.section);
+      const out = await examAi({ action:"read_sheet", paper_id:d.paper.id, image:ph.base64, mime:"image/jpeg" });
+      if (out.error) { setErr(out.error); return; }
+      const got = examRowsFromPhoto(d, out);
+      setMarks(m=>({ ...m, student:who, rows:got.rows, photo:{ check:got.check, note:got.note + qrNote } }));
+    } catch(e) { console.error("[exam photo]", e); setErr("The photo could not be read. Try again, or type the marks."); }
+    finally { setBusy(""); }
+  };
+  const photoInput = (st) => (
+    <React.Fragment>
+      <input ref={fileRef} type="file" accept="image/*" capture="environment" style={{ display:"none" }} aria-label="Photo of the front page"
+        onChange={e=>{ const f = e.target.files && e.target.files[0]; e.target.value = ""; readPhoto(f, st); }} />
+      <Btn bg="#2B6CB0" onClick={()=>{ if (!busy && fileRef.current) fileRef.current.click(); }}>{busy === "Reading the photo…" ? busy : st ? "📷 Fill from a photo of this front page" : "📷 Read a front page photo"}</Btn>
+    </React.Fragment>);
   const decide = async (p, approve) => {
     const why = sendBack && sendBack.id === p.id ? sendBack.note.trim() : "";
     if (!approve && why.length < 3) { setErr("Write what the teacher should change."); return; }
@@ -4927,6 +5100,9 @@ function ExamsTab({ assignment, role, showToast }) {
             {head}
             <div style={{ fontSize:14, fontWeight:800, color:"#1e293b" }}>{st.roll_number ? st.roll_number + " · " : ""}{st.name}</div>
             <div style={{ fontSize:12, color:"#64748b", marginTop:2 }}>{d.paper.title} · copy the marks and the filled circle from the front page</div>
+            <div style={{ marginTop:10 }}>{photoInput(st)}</div>
+            {marks.photo && <div style={{ marginTop:8 }}>{note(marks.photo.note)}</div>}
+            {err && !marks.photo && <div style={{ marginTop:8 }}>{note(err, "bad")}</div>}
           </Card>
           {d.questions.map(q=>{
             const row = rows[q.q_no] || { score:"", code:"" }, max = Number(q.max_marks);
@@ -4967,6 +5143,7 @@ function ExamsTab({ assignment, role, showToast }) {
                 </div>
                 {row.code && <div style={{ fontSize:11, color:"#C53030", marginTop:6 }}>{(d.codes.find(c=>c.code === row.code) || {}).meaning}</div>}
                 {lost && !row.code && <div style={{ fontSize:11, color:"#B7791F", fontWeight:700, marginTop:6 }}>Marks lost: tap the mistake circle.</div>}
+                {marks.photo && marks.photo.check[q.q_no] && <div style={{ fontSize:11, color:"#2B6CB0", fontWeight:800, marginTop:6 }}>📷 Not read clearly. Check this row on the sheet.</div>}
               </Card>
             );
           })}
@@ -4995,6 +5172,7 @@ function ExamsTab({ assignment, role, showToast }) {
             {entered} of {d.students.length} student(s) entered{away ? " · " + away + " absent" : ""}
           </div>
           <div style={{ fontSize:11, color:"#64748b", marginTop:4 }}>Every question of a student is marked before the sheet is saved. The total goes to Marks by itself.</div>
+          {d.can_edit && <div style={{ marginTop:10 }}>{photoInput(null)}<div style={{ fontSize:11, color:"#64748b", marginTop:6 }}>Take a clear photo of one front page. The QR code tells whose sheet it is. You check the rows and save.</div></div>}
           {err && <div style={{ marginTop:10 }}>{note(err, "bad")}</div>}
         </Card>
         {sm.weak.length > 0 && (
@@ -5139,6 +5317,12 @@ function ExamsTab({ assignment, role, showToast }) {
                   <Sel label="Topic this question tests" value={q.sub_concept_id} onChange={e=>setQ(i, { sub_concept_id:e.target.value })}
                     options={[{ value:"", label:"Choose a topic…" }].concat(inChapter.map(t=>({ value:t.sub_concept_id, label:t.topic })))} />
                 )}
+                <div>
+                  <label style={{ fontSize:11, fontWeight:700, color:"#64748b", display:"block", marginBottom:4 }}>Question (optional){q.source === "ai" ? " · suggested by the AI assistant" : q.source === "old_paper" ? " · from an old paper" : ""}</label>
+                  <textarea aria-label={"Text of question " + (i + 1)} value={q.text || ""} rows={(q.text || "").length > 120 ? 4 : 2} onChange={e=>setQ(i, { text:e.target.value.slice(0, 1900) })}
+                    style={{ width:"100%", padding:"10px 12px", borderRadius:10, border:"1.5px solid #e2e8f0", fontSize:13, fontFamily:font, background:"#f8fafc", boxSizing:"border-box", resize:"vertical" }} />
+                </div>
+                {(q.text || "").trim() && <Sel label="Kind of question" value={q.qtype || ""} onChange={e=>setQ(i, { qtype:e.target.value })} options={EXAM_QTYPES} />}
                 <Sel label="Must every student answer it?" value={q.choice_group} onChange={e=>setChoiceGroup(i, e.target.value)}
                   options={[{ value:"", label:"Yes, everyone answers this" }].concat(EXAM_GROUP_LETTERS.slice(0, 5).split("").map((L, k)=>({ value:String(k + 1), label:"No, it is in choice group " + L })))} />
                 {q.choice_group && (
@@ -5149,6 +5333,38 @@ function ExamsTab({ assignment, role, showToast }) {
             </Card>
           );
         })}
+        {setup && topics.length > 0 && (
+          <Card>
+            <Ttl>✨ AI paper assistant</Ttl>
+            <div style={{ fontSize:12, color:"#64748b", marginBottom:8 }}>It suggests questions for this class, weighted to the topics where students still have learning gaps. You read each one and add only what you want. Check every question and answer yourself.</div>
+            <div style={{ display:"flex", gap:8 }}>
+              <div style={{ flex:1 }}><Inp label="Written" type="number" value={assist.written} onChange={e=>{ const v = e.target.value; setAssist(a=>({ ...a, written:v })); }} /></div>
+              <div style={{ flex:1 }}><Inp label="Multiple choice" type="number" value={assist.mcq} onChange={e=>{ const v = e.target.value; setAssist(a=>({ ...a, mcq:v })); }} /></div>
+              <div style={{ flex:1 }}><Inp label="Fill in blank" type="number" value={assist.fill} onChange={e=>{ const v = e.target.value; setAssist(a=>({ ...a, fill:v })); }} /></div>
+            </div>
+            <div style={{ display:"flex", flexDirection:"column", gap:8, marginTop:8 }}>
+              <Sel label="From" value={assist.chapter} onChange={e=>{ const v = e.target.value; setAssist(a=>({ ...a, chapter:v })); }} options={[{ value:"", label:"All chapters" }].concat(chapterOpts)} />
+              <label style={{ fontSize:12, color:"#1e293b", fontWeight:700 }}>
+                <input type="checkbox" checked={!!assist.useOld} onChange={e=>{ const v = e.target.checked; setAssist(a=>({ ...a, useOld:v })); }} /> Use our old question papers too (their questions and their pattern)
+              </label>
+              {assist.err && note(assist.err, "bad")}
+              <Btn bg="#6B46C1" onClick={askAssistant}>{assist.busy ? "Writing questions. This can take a minute…" : "Suggest questions"}</Btn>
+            </div>
+            {assist.list && assist.list.length === 0 && <div style={{ fontSize:12, color:"#64748b", marginTop:10 }}>No suggestions left. Ask again for more.</div>}
+            {(assist.list || []).map((sg, k)=>(
+              <div key={k} style={{ borderTop:"1px solid #f1f5f9", marginTop:10, paddingTop:10 }}>
+                <div style={{ fontSize:11, fontWeight:800, color:"#6B46C1" }}>{(EXAM_QTYPES.find(x=>x.value === sg.type) || {}).label} · {Number(sg.marks)} mark{Number(sg.marks) === 1 ? "" : "s"}{sg.source === "old_paper" ? " · from an old paper, word for word" : ""}</div>
+                <div style={{ fontSize:13, color:"#1e293b", marginTop:4, whiteSpace:"pre-wrap" }}>{sg.text}</div>
+                <div style={{ fontSize:11, color:"#64748b", marginTop:4 }}>Topic: Ch {sg.chapter_no} · {sg.topic}{Number(sg.gaps) > 0 ? " · " + sg.gaps + " student(s) have a gap here" : ""}</div>
+                {sg.answer && <div style={{ fontSize:11, color:"#2F855A", marginTop:2 }}>Answer: {sg.answer}</div>}
+                {sg.why && <div style={{ fontSize:11, color:"#64748b", marginTop:2 }}>Why: {sg.why}</div>}
+                <div style={{ display:"flex", gap:8, marginTop:8 }}>
+                  {smallBtn("Add to the paper", ()=>addSuggestion(sg, k), "#2F855A")}
+                  {smallBtn("Skip", ()=>setAssist(a=>({ ...a, list:(a.list || []).filter((_, j)=>j !== k) })), "#64748b")}
+                </div>
+              </div>))}
+          </Card>
+        )}
         {setup && (
           <Card>
             <div style={{ display:"flex", flexDirection:"column", gap:10 }}>
@@ -5170,6 +5386,48 @@ function ExamsTab({ assignment, role, showToast }) {
     );
   }
 
+  // ── Old question papers ──
+  if (old) {
+    const od = old.data || { subjects:[], papers:[] };
+    return (
+      <div style={{ display:"flex", flexDirection:"column", gap:12 }}>
+        <Card>
+          <div style={{ display:"flex", justifyContent:"space-between", alignItems:"center", marginBottom:10 }}>
+            <Ttl>📄 Old question papers</Ttl>
+            {smallBtn("← Back", ()=>setOld(null))}
+          </div>
+          <div style={{ fontSize:12, color:"#64748b", marginBottom:10 }}>Upload the school's own past papers and board papers. Each one is read once. The AI paper assistant can then reuse their questions word for word and follow their pattern.</div>
+          {old.classes.length > 1 && <Sel label="Class" value={old.cls} onChange={e=>{ const v = e.target.value; setOld(o=>({ ...o, cls:v, data:null, busy:"Loading…" })); loadOld(v); }} options={old.classes.map(c=>({ value:c, label:"Class " + c }))} />}
+          {old.err && <div style={{ marginTop:8 }}>{note(old.err, "bad")}</div>}
+          {old.busy && <div style={{ marginTop:8 }}>{note(old.busy)}</div>}
+        </Card>
+        {old.data && od.subjects.length === 0 && <Card>{note("You are not listed as teaching a subject in Class " + old.cls + ", so you cannot add papers for it.")}</Card>}
+        {old.data && od.subjects.length > 0 && (
+          <Card>
+            <Ttl>Add a paper · Class {old.cls}</Ttl>
+            <div style={{ display:"flex", flexDirection:"column", gap:8 }}>
+              <Sel label="Subject" value={old.f.subject_id} onChange={e=>{ const v = e.target.value; setOld(o=>({ ...o, f:{ ...o.f, subject_id:v } })); }} options={od.subjects.map(x=>({ value:x.subject_id, label:x.subject_name }))} />
+              <Inp label="Title" value={old.f.title} placeholder="e.g. Half Yearly 2025" onChange={e=>{ const v = e.target.value; setOld(o=>({ ...o, f:{ ...o.f, title:v.slice(0, 120) } })); }} />
+              <Inp label="Year (optional)" value={old.f.year} onChange={e=>{ const v = e.target.value; setOld(o=>({ ...o, f:{ ...o.f, year:v.slice(0, 12) } })); }} />
+              <Sel label="Whose paper" value={old.f.kind} onChange={e=>{ const v = e.target.value; setOld(o=>({ ...o, f:{ ...o.f, kind:v } })); }} options={[{ value:"school", label:"Our school's own paper" }, { value:"board", label:"Board exam paper" }]} />
+              <input ref={oldFileRef} type="file" accept="application/pdf,image/jpeg,image/png" style={{ display:"none" }} aria-label="Old paper file"
+                onChange={e=>{ const f = e.target.files && e.target.files[0]; e.target.value = ""; uploadOld(f); }} />
+              <Btn onClick={()=>{ if (!old.busy && oldFileRef.current) oldFileRef.current.click(); }}>Choose the file (PDF or photo, up to 8 MB)</Btn>
+            </div>
+          </Card>)}
+        {old.data && od.papers.length === 0 && <Card><div style={{ fontSize:12, color:"#64748b" }}>No old papers for Class {old.cls} yet.</div></Card>}
+        {od.papers.map(p=>(
+          <Card key={p.id}>
+            <div style={{ fontSize:13, fontWeight:800, color:"#1e293b" }}>{p.title}{p.year ? " · " + p.year : ""}</div>
+            <div style={{ fontSize:12, color:"#64748b", marginTop:2 }}>{p.subject} · {p.kind === "board" ? "Board paper" : "School paper"}{p.by ? " · added by " + p.by : ""}</div>
+            <div style={{ fontSize:12, fontWeight:700, marginTop:4, color:p.status === "read" ? "#2F855A" : p.status === "failed" ? "#C53030" : "#B7791F" }}>
+              {p.status === "read" ? p.questions + " question(s) read" : p.status === "failed" ? "Could not be read: " + (p.fail_reason || "") : "Not read yet"}
+            </div>
+            {p.status !== "read" && <div style={{ marginTop:8 }}>{smallBtn(p.status === "failed" ? "Try reading it again" : "Read it now", ()=>{ if (!old.busy) readOld(p.id); }, "#2B6CB0")}</div>}
+          </Card>))}
+      </div>);
+  }
+
   // ── List ──
   return (
     <div style={{ display:"flex", flexDirection:"column", gap:12 }}>
@@ -5184,6 +5442,7 @@ function ExamsTab({ assignment, role, showToast }) {
         {isTeacher && klass && subjects.length === 0 && papers !== null && !loadErr &&
           note("You are not listed as teaching a subject in Class " + klass + section + ", so you cannot set a paper here.")}
         {isTeacher && subjects.length > 0 && <Btn onClick={startNew}>+ New exam paper</Btn>}
+        {(isPrincipal || (isTeacher && klass)) && <div style={{ marginTop:10 }}>{smallBtn("📄 Old question papers", openOld, "#6B46C1")}</div>}
       </Card>
       {papers === null && !loadErr && <Card><div style={{ fontSize:12, color:"#64748b" }}>Loading…</div></Card>}
       {papers !== null && papers.length === 0 && !loadErr && <Card><div style={{ fontSize:12, color:"#64748b" }}>No exam papers yet.</div></Card>}
@@ -6758,6 +7017,7 @@ function AnalyticsScreen({ role, assignments=[] }) {
   const [cs, setCs] = useState(!isPrincipal && assignments[0] ? assignments[0].class + "|" + assignments[0].section : "");
   const [stud, setStud] = useState(null);
   const [school, setSchool] = useState(null);
+  const [assistUse, setAssistUse] = useState(null);
   const [err, setErr] = useState("");
   useEffect(()=>{ logEvent("screen", "Analytics:" + view); }, [view]);
   useEffect(()=>{
@@ -6802,6 +7062,9 @@ function AnalyticsScreen({ role, assignments=[] }) {
       if (!alive) return;
       if (res.error) { console.error("[analytics school]", res.error); setErr(dbErrText(res.error)); return; }
       setErr(""); setSchool(res.data || { classes:[] });
+      const pa = await dayRpc("analytics_paper_assistant", { p_days:30 });
+      if (!alive) return;
+      if (pa.error) console.error("[analytics paper assistant]", pa.error); else setAssistUse(pa.data || null);
     })();
     return ()=>{ alive = false; };
   }, [view]);
@@ -6944,6 +7207,14 @@ function AnalyticsScreen({ role, assignments=[] }) {
           {(school.ai || []).length === 0 ? <div style={{ fontSize:13, color:"#64748b" }}>No AI helper was used in this period.</div>
             : school.ai.map((a, i)=><AnLine key={i} label={(AN_AI[a.name] || a.name) + " · " + a.role + "s"} value={a.uses + " use" + (Number(a.uses) === 1 ? "" : "s") + " by " + a.people} />)}
         </Card>
+        {assistUse && (
+          <Card>
+            <Ttl>AI paper assistant and old papers</Ttl>
+            <AnLine label="Old papers uploaded" value={assistUse.old_papers.total + " · " + assistUse.old_papers.read + " read" + (Number(assistUse.old_papers.failed) > 0 ? " · " + assistUse.old_papers.failed + " could not be read" : "")} />
+            {(assistUse.rows || []).length === 0 ? <div style={{ fontSize:13, color:"#64748b", marginTop:6 }}>No teacher has set a paper or used the assistant in this period.</div>
+              : assistUse.rows.map((r, i)=>(
+                <AnLine key={i} label={r.name} value={r.requests + " request" + (Number(r.requests) === 1 ? "" : "s") + " · " + r.suggested + " suggested · used " + (Number(r.used_ai) + Number(r.used_old)) + " of " + r.questions_set + " questions set" + (Number(r.used_old) > 0 ? " (" + r.used_old + " from old papers)" : "")} />))}
+          </Card>)}
         {cl.map(c=>(
           <Card key={c.class + c.section}>
             <div style={{ fontSize:14, fontWeight:900, color:"#1e293b" }}>Class {c.class}{c.section} · {c.students} students</div>
