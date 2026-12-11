@@ -61,10 +61,10 @@ L shell, orbitals for l = 1, the quantum number for size and energy), no answers
 | C | 8 | 6.5b | Azimuthal quantum number l: 0 to n - 1, sub-shells s, p, d, f (p. 114) | 12 questions drafted |
 | C | 9 | 6.5c | Magnetic quantum number m_l: -l to +l, 2l + 1 orbitals, degenerate orbitals, Tables 1 and 2, shapes (pp. 115-116; MCQ 3) | 12 questions drafted |
 | C | 10 | 6.5d | Spin quantum number +1/2 and -1/2; most electrons in an orbital (2), a sub-shell (2(2l + 1)) and a shell (2n^2) (pp. 116, 118; MCQ 2) | 12 questions drafted |
-| D | 11 | 6.6a | Electronic configuration, the nl^x notation, H and He (p. 117) | to do |
-| D | 12 | 6.6b | Pauli exclusion principle; the four quantum numbers of an electron (p. 118; Application items on sodium and 1s1) | to do |
-| D | 13 | 6.6c | Aufbau principle: the (n + l) rule and the energy order (pp. 118-119) | to do |
-| D | 14 | 6.6d | Hund's rule; carbon; configurations from H to Ca, Activity 3 (pp. 119-120) | to do |
+| D | 11 | 6.6a | Electronic configuration, the nl^x notation, H and He (p. 117) | 12 questions drafted |
+| D | 12 | 6.6b | Pauli exclusion principle; the four quantum numbers of an electron (p. 118; Application items on sodium and 1s1) | 12 questions drafted |
+| D | 13 | 6.6c | Aufbau principle: the (n + l) rule and the energy order (pp. 118-119) | 12 questions drafted |
+| D | 14 | 6.6d | Hund's rule; carbon; configurations from H to Ca, Activity 3 (pp. 119-120) | 12 questions drafted |
 
 Not used: Activity 1 and the opening questions (open answers: the students' own models); the Bohr and Planck boxes
 (biography); Deepavali fireworks (a question with no taught answer); the Reflections items that ask "what
@@ -265,3 +265,69 @@ For a teacher (A PERSON MUST LOOK):
    q7 and q9 (larger n, higher energy); 6.5b q1, q5, q6 and q8 (l from 0 to n - 1); 6.5b q4, q9 and q12 (the
    sub-shells of n = 2 and 3); 6.5c q3, q6, q10 and q12 (2l + 1); 6.5d q3, q7, q8 and q11 (2n^2); 6.5d q6, q8 and
    q12 (2(2l + 1)); 6.5c q11 and 6.5d q11 (the p sub-shell).
+
+## Block D briefs
+
+Textbook facts used (pp. 117-122; read again on 2026-12-11 as detailed notes, not word for word): the nl^x notation
+(n the shell, l the sub-shell letter, x the number of electrons in it); hydrogen 1s^1 with n = 1, l = 0, m_l = 0 and
+m_s = +1/2 or -1/2; helium 1s^2, its two electrons with opposite spins; three principles govern atoms with more than
+one electron. Pauli: no two electrons of an atom have the same four quantum numbers, so an orbital holds at most two,
+with opposite spins. Aufbau ("building up" in German): electrons fill the lowest-energy orbitals first until they
+equal the atomic number; 2n^2 per shell and 2(2l + 1) per sub-shell (2, 6, 10, 14); rule 1, increasing (n + l);
+rule 2, for equal (n + l) the lower n first; the printed order 1s < 2s < 2p < 3s < 3p < 4s < 3d < 4p < 5s < 4d < 5p <
+6s < 4f < 5d < 6p < 7s < 5f < 6d < 7p < 8s; Fig. 6 (Moeller chart, not readable online, not used). Hund: no pairing
+in orbitals of equal energy until each has one electron; carbon 1s^2 2s^2 2p^2, its two 2p electrons in separate
+orbitals with parallel spins; the printed configurations of H, He, Li, Be, B; Activity 3 (C to Ca, Z = 6 to 20).
+Used: Application item 3 (a nitrogen drawing that breaks a rule, told in words in 6.6d q7, since the printed drawing
+cannot be read), item 4 (sodium's differentiating electron, 6.6b q6), item 5(i) (n = 2, l = 0, m_l = 0, m_s = +1/2,
+6.6b q5) and 5(ii) (the 1s^1 electron, 6.6b q3). Not used: Application item 2 (an M shell holding as many electrons
+as K and L together means 10 in M, which needs 3d and goes past the book's configurations, which stop at Ca; the
+book prints no answer); Reflections items 1 and 5 (open answers).
+
+Core ideas and must-knows:
+- 6.6a: nl^x: the number is the shell, the letter the sub-shell, the superscript the electrons in it; add the
+  superscripts to get the electrons (the atomic number of a neutral atom); H 1s^1, He 1s^2; no 1p, 2d or 3f.
+- 6.6b: no two electrons share all four quantum numbers; two in one orbital share n, l, m_l and differ in m_s; so at
+  most 2 per orbital; reading and writing the four numbers of a given electron (1s^1, 2s, sodium's 3s^1).
+- 6.6c: lowest energy first; (n + l) rule; lower n first on a tie; 4s before 3d, 5s before 4d and 4f; order as printed.
+- 6.6d: in orbitals of equal energy one electron each, with parallel spins, before any pairing; carbon, nitrogen,
+  oxygen; configurations from H to Ca; counting unpaired electrons; telling which rule a wrong arrangement breaks.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch06_blockD.json` (6 per topic), each with its
+detailed code and the Physical Science short code (CON, CALC).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 48 of 48. Blind tagging 137 of 144; the seven differences
+and the agents' notes worked out:
+- 6.6a q4 D (helium as 2s^2) retagged HHE, whose description now names shell 2 for hydrogen and helium and the
+  one-per-sub-shell spread for lithium too (6.6a q10 C). COUNT now also names counting the sub-shells (6.6a q6 D).
+- 6.6b q1 C reworded to "each orbital can hold only one electron" (CAP), so it no longer also fits ONE. 6.6b q5 C
+  ("1s", which no named mistake gives) replaced by "2s, but only if its other electron also has m_s = +1/2" (SAME), and
+  all four options now carry a short reason. CAP no longer includes "two with the same spin"; 6.6b q2 D retagged SAME.
+- 6.6c q4 D and q5 C ("one electron each in turn", "both fill at the same time"): DEF widened to name these. TIE now
+  says only "the higher n first" and LONLY names "a smaller l always fills first"; 6.6c q5 B retagged LONLY.
+- 6.6d q8 C (fluorine as 1s^2 2s^1 2p^6) retagged ORDER: 2p is filled before 2s, which is not a Hund spread.
+- From the notes: right options that stood out by length shortened or the wrong options given reasons of the same
+  length (6.6b q8, q9, q11, q12; 6.6c q1, q12; 6.6d q1, q10, q11); 6.6a q7 rebuilt (a student with the s = 1 ... f = 4
+  misreading would have called every option impossible), now "what is wrong with 1s^2 2s^2 2d^1"; 6.6b q7 B no longer
+  carries two mistakes (m_s changed to +1/2).
+- The 21 changed questions were solved and tagged again by a second pair of agents: 21 of 21; 62 of 63, the one
+  difference (6.6c q5 B, "the one with the smaller l") retagged LONLY as above. From their notes: 6.6d q10 asked
+  only for a number while two options said 2, so the stem now asks which description is right; PAIR widened to cover
+  "leaves later electrons single after every orbital has one" (6.6d q11 A).
+- Kept with reasons: 6.6c q7 C ("4s, 4p, 3d") is tagged TIE because the stem gives the n + l values and 4p is put
+  before 3d on a tie; LONLY leads to the same order, as it always does on a tie. 6.6b q4 C (l differs) stays LVAL
+  (l = 1 in the first shell). 6.6d q6 D (three electrons in one 2p orbital) stays TOTAL. 6.6b q9 D (three electrons,
+  no two with the same spin) stays CAP; it also needs a third spin value.
+
+For a teacher (A PERSON MUST LOOK):
+1. No answers are printed for Activity 3 or the Application items; every configuration from C to Ca is worked out
+   here from the book's filling order (K 4s^1, Ca 4s^2).
+2. The book gives hydrogen's m_s as +1/2 or -1/2; where one value is needed the questions use +1/2 and say "could be".
+3. Fig. 6 and every orbital box drawing (including the nitrogen drawing of Application item 3) could not be read; the
+   drawing in 6.6d q7 is told in words and is ours.
+4. Application item 2 is left out (see above). The page numbers may be off by one (see the top of this file).
+5. Unpaired electrons (6.6d q10, q11) are counted with Hund's rule; the book does not use the word "unpaired".
+6. Questions that show each other's answers must not share a quiz: 6.6a q2, q4 and 6.6b q3, q4 (H and He); 6.6a q10,
+   6.6b q12 and 6.6d q4 (lithium); 6.6a q8 and 6.6d q2, q3 (carbon); 6.6c q4, q8, q12 and 6.6d q5, q9 (4s before 3d,
+   K and Ca); 6.6c q5, q6, q7, q10 and q11 (the tie rule); 6.6b q2, q8, q9, q11 with 6.5d q2 and q10 (two per orbital);
+   6.6b q6 and 6.6d q9 (sodium); 6.6d q6 and q7 (nitrogen); 6.6d q8 and q12 (fluorine and oxygen 2p).
