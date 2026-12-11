@@ -62,9 +62,9 @@ items are printed. Answers printed only for Application item 4 (1 T).
 | E | 14 | 10.5a | Electromagnetic induction: Activity 9, relative motion of magnet and coil (p. 224) | 12 questions drafted |
 | E | 15 | 10.5b | Faraday's law: emf = change in flux / time, N turns, Example 1 (pp. 225, 229) | 12 questions drafted |
 | E | 16 | 10.5c | Lenz's law and the energy argument (p. 226) | 12 questions drafted |
-| F | 17 | 10.5d | Motional emf: the rails and crosswire, emf = Blv, Example 2 (pp. 227-229) | to do |
-| F | 18 | 10.6a | Uses of induction: security frame, tape recorder, ATM card, induction stove (pp. 229-230) | to do |
-| F | 19 | 10.6b | Magnetic levitation with AC and with DC (pp. 230-231) | to do |
+| F | 17 | 10.5d | Motional emf: the rails and crosswire, emf = Blv, Example 2 (pp. 227-229) | 12 questions drafted |
+| F | 18 | 10.6a | Uses of induction: security frame, tape recorder, ATM card, induction stove (pp. 229-230) | 12 questions drafted |
+| F | 19 | 10.6b | Magnetic levitation with AC and with DC (pp. 230-231) | 12 questions drafted |
 | G | 20 | 10.7a | The AC generator: the rotating coil, when the current is zero and largest, slip rings (pp. 231-233) | to do |
 | G | 21 | 10.7b | The DC generator and the split rings; AC and DC; energy change (Multiple choice item 2) (pp. 232-233) | to do |
 
@@ -424,3 +424,84 @@ For a teacher (A PERSON MUST LOOK):
    (rate of change); 10.5b q6 and q7 (Example 1); 10.5b q7 and q10 (no change, no emf); 10.5b q4 and q12 (half the time);
    10.5c q2, q3, q4 and q10 (the north face repels an approaching north pole); 10.5c q5, q6 and q12 (the receding magnet);
    10.5c q3 and q9 (work becomes electrical energy).
+
+## Block F briefs
+
+Textbook facts used (pp. 227-231, 234, 235): the derivation of Faraday's law: two parallel bare conductors l apart in a
+uniform field B, a galvanometer joined across their ends, a crosswire resting on them; the crosswire is moved a distance s
+in a time t; the force on it, F = BIl, "must oppose the applied force"; the work W = Fs = BIls; the change of flux Bls,
+with B at right angles to the area ls; W = I x change of flux; dividing by the time, power = emf x I, with emf = change of
+flux / time; also power = Fv = BIlv; so emf = Blv, the motional emf ("when a conductor moves in a uniform magnetic
+field"); the work done becomes electrical energy (conservation of energy); moving the crosswire the other way deflects
+the needle the other way. Example 2: a conductor at 10 m/s at right angles to 0.8 T gives 8 V; 8 = 0.8 x l x 10, l = 1 m.
+Uses: the airport security frame (a large upright coil with a weak AC field; significant iron changes the flux linked with
+the coil and the induced current sets off an alarm); the tape recorder (plastic tape coated with iron oxide, magnetised to
+different degrees in different parts; moving past the small coil of the head, it changes the flux and induces a current);
+the ATM card (a "Think and discuss" item, no answer); the induction stove (AC in a coil under the surface, an alternating
+field crossing the bottom of a metal pan, an emf induced in the pan, its resistance turns the current into heat, passed to
+the water). Magnetic levitation: a soft iron cylinder fixed upright on a wooden base, copper wire wound round it, a metal
+ring slightly wider than the cylinder slipped over it; with AC the ring floats; its weight is balanced by an equal upward
+force (net force zero); AC changes the coil's poles at regular intervals and the ring changes its poles in the same
+intervals the opposite way round: a clockwise current seen from the top makes the solenoid's upper end a south pole, and
+the south pole of the ring faces it; AC keeps changing in size and direction, so the flux through the ring keeps changing;
+with DC the ring lifts up and falls down at once when switched on (the flux changes from zero, then stops changing).
+
+Core ideas and must-knows:
+- 10.5d: emf = Blv; the steps of the derivation (area swept, flux change, the two powers); the force on the crosswire
+  opposes the push and the work becomes electrical energy; the other way gives the other deflection; at rest, no emf;
+  Example 2 forwards and backwards; cm to m and km/h to m/s.
+- 10.6a: what changes and where the current is induced in the security frame, the tape recorder's head and the
+  induction stove's pan; AC is needed; the pan's resistance makes the heat; a still tape gives nothing; iron, not plastic.
+- 10.6b: the setup; the ring floats with AC, weight balanced by an upward force; the facing poles are alike and repel;
+  the ring's poles change with the coil's; DC lifts the ring once at switching on and then it falls.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch10_blockF.json` (6, 5 and 5 per topic).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 34 of 36. Blind tagging 101 of 108. All worked out:
+- 10.6b q8 (DC switched off; keyed "lifts and falls again", from the book) and q12 (on and off three times, keyed 6
+  lifts): the agent answered "pulled down onto the coil" and "3 lifts". The agent is right about the physics: when the
+  current falls, the induced current in the ring attracts it towards the coil. Both questions were replaced (q8: why the
+  ring lifts at switching on; q12: switched on once and left on for a minute). See point 2 for a teacher.
+- 10.6a q2 C ("iron oxide magnetised the same everywhere", NOCHANGE or MAT): now "iron oxide that is never magnetised"
+  (MAT).
+- 10.6a q7 D ("the resistance pushes on the field", NONE): replaced by "the current is induced in the water, not in the
+  pan" (WHERE).
+- 10.6a q12 B ("neither: the field is AC, so nothing changes", NONE): replaced by "neither, since no current is induced in
+  the passengers themselves" (WHERE); q12 A now gives its reason ("plastic changes the field more than iron", MAT).
+- 10.6b q7 B ("the iron core cancels the poles", SETUP or SENSE): retagged SENSE ("makes no pole at the ends").
+- 10.6b q9 B ("the battery runs down", NONE): replaced by "a steady DC current makes no magnetic field" (DC); q9 D (the
+  steady field pushes the ring down) retagged DC; q9 C is now "faces the coil with the opposite pole" (POLE).
+- 10.6b q11 D ("no pole between changes", FORCE or SENSE): replaced by "a south pole, which attracts the coil's south
+  end" (POLE).
+- From the agents' notes: 10.6a q8 asked which pan is NOT heated with three metal pans as wrong options, which no named
+  mistake picks between (and aluminium pans heat poorly on real induction stoves); it now asks what happens to a clay pot
+  and why. Right options that gave themselves away were shortened (10.6a q5, 10.6b q10) and 10.6b q10 A lengthened.
+- The 11 changed questions were solved and tagged again by a second pair of agents: 11 of 11; 28 of 33. The five
+  differences (the three metal pans, 10.6a q2 C and q12 A, 10.6b q9 C) were fixed as above and the 5 questions checked by a
+  third agent: 5 of 5; 15 of 15.
+- Kept with a reason: 10.5d q12 D ("BIl, the force") is FORM; DIR also fits. 10.5d q6 D and q7 D (0.1 m, 0.1 V) are CALC
+  (a slip of a power of ten). 10.5d q4 D (same way, further) is DIR, a loose fit. 10.6a q2 B (sound stored as bumps) is
+  MAT, a loose fit. 10.6a q3 B (the coil glows) is HEAT; WHERE also fits. 10.6a q4 B (the coil is a permanent magnet) is
+  NOCHANGE. 10.6a q12 D (both, anything changes the flux) is MAT; NOCHANGE also fits. 10.6b q7 C (south at both ends) is
+  SENSE, a loose fit.
+
+For a teacher (A PERSON MUST LOOK):
+1. The book does not say which way the current flows in the crosswire; 10.5d q4 uses only "the other way gives the other
+   deflection". It also says emf = Blv "is not Faraday's law of induction because it is not related to the loop"; no
+   question uses that sentence.
+2. The notes read the book as saying that with AC the ring "will jump into the air very dramatically" when the current is
+   switched OFF, and that with DC the ring "again lifts up and falls down" when switched off. In the usual experiment the
+   ring jumps when the current is switched ON, and at switch-off the ring is pulled towards the coil, not lifted. No
+   question uses either sentence. Please read pp. 230-231 on the printed page; if it really says this, it is worth
+   correcting in class.
+3. The book's picture of the AC ring (alike poles facing, so they repel, changing every half cycle; 10.6b q6 and q11) is
+   the simple picture of the book; a real ring's current lags behind the coil's.
+4. "A clay pot is not heated" (10.6a q8) follows the book's "metal pan"; real induction stoves need pans of iron or
+   magnetic steel, and the book does not say so.
+5. The airport frame's "significant iron" is the book's; 10.6a q12 (a plastic bottle sets off nothing) is worked out from
+   it. The ATM card is a "Think and discuss" item with no answer, so no question is about it.
+6. Every number in 10.5d except Example 2 is ours.
+7. Several questions show each other's answers and must not share a quiz: 10.5d q1, q5, q6, q7 and q11 (emf = Blv);
+   10.5d q3 and q10 (the force opposes the push); 10.5d q4 and q12; 10.6a q3, q4, q7, q8 and q10 (the stove: AC, the pan,
+   its resistance); 10.6a q1, q5 and q12 (the frame); 10.6a q2, q6 and q11 (the tape); 10.6b q2, q3 and q5 (floating
+   with AC); 10.6b q4, q8, q9, q10 and q12 (DC lifts once); 10.6b q6, q7 and q11 (the poles).
