@@ -25,7 +25,7 @@
     {
      "code": "GEO-SIM-AA-ONEANGLE",
      "short": "CON",
-     "text": "Thinks one pair of equal angles is enough, or that it is never enough"
+     "text": "Thinks one pair of equal angles is enough, or that it is never enough; or misses the second pair of equal angles (from parallel lines or the angle sum) and says only one pair is equal"
     },
     {
      "code": "GEO-SIM-AA-NEEDSIDES",
@@ -690,7 +690,7 @@
     {
      "code": "GEO-SIM-SAS-DIFF",
      "short": "CON",
-     "text": "Compares differences of the sides instead of their ratios"
+     "text": "Uses differences of the sides instead of their ratios (to compare them, or to find a side by subtracting)"
     },
     {
      "code": "GEO-SIM-SAS-CONG",
@@ -1339,7 +1339,7 @@
     {
      "code": "GEO-SIM-CONS-POINTS",
      "short": "CON",
-     "text": "Marks the wrong number of equal steps on BX (the smaller number, or the sum of the two numbers)"
+     "text": "Marks the wrong number of equal steps on BX (the smaller number, the sum or the product of the two numbers)"
     },
     {
      "code": "GEO-SIM-CONS-JOINWRONG",
@@ -1365,6 +1365,11 @@
      "code": "GEO-SIM-CONS-RAY",
      "short": "CON",
      "text": "Thinks the ray BX must be at a set angle or on the same side as A, or that the step length matters"
+    },
+    {
+     "code": "GEO-SIM-CONS-READBACK",
+     "short": "CON",
+     "text": "Reads the scale factor wrongly from a drawing: compares the new piece with the rest of the side instead of the whole side, or takes the factor from the number of steps marked, not from the point the parallel goes through"
     }
    ],
    "questions": [
@@ -1643,11 +1648,11 @@
      "b": "Analyze",
      "q": "Ravi wants a triangle with scale factor 3/4. BC = 8 cm. He marks B₁ to B₄, joins B₄C, but draws the parallel through B₁, and gets BC′ = 2 cm. What scale factor did he get?",
      "hint": "BC′/BC = BB₁/BB₄.",
-     "check": "2/8 == 1/4 and 8*3/4 == 6 and 8/2 == 4",
+     "check": "2/8 == 1/4 and 8*3/4 == 6 and 8/2 == 4 and 2/(8-2) == 1/3",
      "opts": [
       [
        "3/4, because he marked 4 steps",
-       "GEO-SIM-CONS-PARWRONG"
+       "GEO-SIM-CONS-READBACK"
       ],
       [
        "1/4",
@@ -1655,7 +1660,7 @@
       ],
       [
        "1/3",
-       "GEO-SIM-CONS-FACTOR"
+       "GEO-SIM-CONS-READBACK"
       ],
       [
        "4, because 8 ÷ 2 = 4",
