@@ -56,10 +56,10 @@ to 6, Application items 1 to 10, Higher order items 1 and 2, Multiple choice ite
 | C | 7 | 7.3b | Mendeleeff's table: groups A and B, periods, gaps, eka elements and Table 3 (pp. 129-130) | 12 questions drafted |
 | C | 8 | 7.3c | Corrected atomic weights (beryllium), anomalous series, limitations (Te and I, Cu Ag Au with alkali metals, Mn with Cl, hydrogen) (pp. 130-131) | 12 questions drafted |
 | C | 9 | 7.4a | Moseley, atomic number and the modern periodic law; how it puts Mendeleeff's anomalies right (pp. 131-132) | 12 questions drafted |
-| D | 10 | 7.4b | The long form: 18 groups, 7 periods, period lengths, period number from the shells (pp. 132-136; MCQ 1, Reflections 5) | to do |
-| D | 11 | 7.4c | s, p, d and f blocks from the last electron; transition and inner transition elements (pp. 133-137; Application 8) | to do |
-| D | 12 | 7.4d | Finding period, group and block from a configuration or an atomic number (Reflections 4; Application 1, 3, 10; MCQ 2, 3) | to do |
-| D | 13 | 7.4e | Families of groups (Table 5); metals, non-metals, metalloids and the zig-zag line (pp. 135-137) | to do |
+| D | 10 | 7.4b | The long form: 18 groups, 7 periods, period lengths, period number from the shells (pp. 132-136; MCQ 1, Reflections 5) | 12 questions drafted |
+| D | 11 | 7.4c | s, p, d and f blocks from the last electron; transition and inner transition elements (pp. 133-137; Application 8) | 12 questions drafted |
+| D | 12 | 7.4d | Finding period, group and block from a configuration or an atomic number (Reflections 4; Application 1, 3, 10; MCQ 2, 3) | 12 questions drafted |
+| D | 13 | 7.4e | Families of groups (Table 5); metals, non-metals, metalloids and the zig-zag line (pp. 135-137) | 12 questions drafted |
 | E | 14 | 7.5a | Valency across a period and down a group; formulae from groups (p. 138; Activity 3; Application 9) | to do |
 | E | 15 | 7.5b | Atomic radius: pm, Tables 6 and 7, trends and reasons; ions smaller and larger than atoms (pp. 138-140; Application 5) | to do |
 | E | 16 | 7.5c | Ionisation energy: definition, unit, trends, the five factors (pp. 141-142; Application 6) | to do |
@@ -250,3 +250,85 @@ For a teacher (A PERSON MUST LOOK):
    predictions as merits); 7.3c q1, q6 and q7 (beryllium); 7.3c q2, q8 and q10 and 7.4a q6, q7, q10 and q12 (Te and I);
    7.3c q3 and q12 (Li Na K with Cu Ag Au); 7.4a q2, q5 and q11 (the modern law); 7.4a q4 and 7.4a q7 (X-rays and
    weighing).
+
+## Block D briefs
+
+Textbook facts used (pp. 132-137, 145-149): the long form has 18 groups (numbered 1 to 18, or I A to VIII A and the B
+groups; the book's examples: group 2 = II A, group 16 = VI A) and 7 periods; elements of a group have the same
+outer-shell configuration; period number = number of main shells, each period starting a new shell; period 1 has 2
+elements (H, He), period 2 has 8 (Li to Ne, 2 s and 6 p), period 3 has 8 (Na to Ar; 3d fills only after 4s), period 4
+has 18 (K to Kr: 2 s, 10 d from Sc to Zn, 6 p from Ga to Kr; order 4s, 3d, 4p), period 5 has 18 (Rb to Xe), period 6
+has 32 (Cs to Rn: 2 s, 14 f, 10 d, 6 p), period 7 is incomplete; the block is decided by the sub-shell that receives the
+last (differentiating) electron: Na 3s1 (s), Al 3p1 (p), Sc 4s2 3d1 (d), Ce ending in 4f (f) (Activity 2, Table 4);
+s holds 2, p 6, d 10, f 14; d block groups 3 to 12, the transition elements; f block: lanthanoids (4f) and actinoids
+(5f), the inner transition elements, in two separate rows at the bottom, belonging to group 3; Table 5 families: group 1
+alkali metals (Li to Fr, ns1), 2 alkaline earth metals, 13 boron, 14 carbon, 15 nitrogen, 16 oxygen or chalcogen, 17
+halogen, 18 noble gas; the Do you know box (alkali from plant ash, chalcogen = ore-forming, halogen from salt, noble
+gases the least active); three or fewer outer electrons generally a metal, five or more generally a non-metal, with
+exceptions; a zig-zag (staircase) line with metals to the left, non-metals to the right and metalloids on or near it;
+the book's metalloids B, Si, Ge, As: some metal-like properties, brittle like non-metals, generally semiconductors;
+p. 145 lists C, Si, Ge, Sn, Pb for metallic character rising down group 14. End of chapter: Reflections 4 (element 17)
+and 5 (the blocks table); Application 1 (A to D configurations), 3 (X 2, Y 2,6, Z 2,8,2), 8 (blocks of 9, 37, 46, 64),
+10 (element 19); Multiple choice 1 (period 2: 2, 8, 18, 32), 2 (below nitrogen in V A: 9, 14, 15, 17), 3 (2, 8, 7 is
+like N, F, P or Ar). No answers are printed.
+
+Core ideas and must-knows:
+- 7.4b: 18 groups, 7 periods; the period lengths and why period 4 is 18 (4s, 3d, 4p) while period 3 is 8; period =
+  number of shells; adding period lengths to find where a period starts or ends (Ar 18, the first of period 5 is 37);
+  the two group numberings.
+- 7.4c: the block from the last electron (not the outermost s); block widths 2, 10, 6 and 14 from the sub-shell
+  capacities; s 1-2, d 3-12, p 13-18; transition (d) and inner transition (f: 4f lanthanoids, 5f actinoids, rows at the
+  bottom, group 3); questions that need a configuration give the filling order in the stem.
+- 7.4d: period from shells, group from outer electrons (1 or 2 for groups 1 and 2; 3 to 8 for groups 13 to 18);
+  similar elements share outer electrons; the next element down a group is found by adding the length of the period it
+  is in (N 7 + 8 = 15; Cl 17 + 18 = 35); working back from period and group to the atomic number.
+- 7.4e: the family names and what they mean; the outer-electron rule and its exceptions; the zig-zag line; the four
+  metalloids and what they are like.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch07_blockD.json` (7 each for 7.4b, 7.4c and 7.4d,
+6 for 7.4e), each with its detailed code and the Physical Science short code (CON, CALC).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 48 of 48. Blind tagging 140 of 144; all 4 worked out:
+- 7.4b q11 B ("period 3 has 18 and period 4 has only 8") carried CAP and LEN: now "period 3 holds 18 elements, from Na up
+  to element 28" (CAP only).
+- 7.4d q5 A (X = 2 put in group 2) fitted GRPNUM as well as NOBLE: NOBLE now names counting helium's 2 electrons as two
+  outer electrons of group 2, and GRPNUM speaks of p block elements and totals.
+- 7.4d q8 D (B and D, where B ends in a filled 3s2 and D in 2p6) is retagged NOBLE, whose description now names any
+  filled s sub-shell.
+- 7.4d q12 B (14) could come from leaving out the first shell or from counting only the p electrons: now 34 (18 put in
+  the third shell, CONFIG).
+- From the agents' notes: mistake descriptions widened where an option was only a loose fit (LEN with 32 and 8, CAP with
+  50 and 72, SHELL with counting only the full shells, NAME with IV B, LAST with the last full sub-shell, BLK-CAP with
+  the octet, CONFIG with 18 in the third shell and everything in the second, NEXT and SWAP narrowed, FAM-NAME with the
+  next group and a shell of 8, RULE with 4 outer electrons and inner shells); 7.4b q6 C (period 3) is now SHELL
+  (counting only the three full shells); 7.4b q8 VIII A became IV B; 7.4d q7 lost its give-away "(VII A)" and now says
+  "in the 18-group long form", since group 7 would be right in the old numbering; right options that stood out by
+  length were shortened or the wrong ones lengthened (7.4b q11, q12; 7.4d q10; 7.4e q8, q9, q10); 7.4e q3 now asks for
+  the book's "examples" of metalloids.
+- The twelve changed questions (and 7.4d q5, whose tag descriptions changed) were solved and tagged again by a second
+  pair of agents: 13 of 13; 39 of 39. From their notes, 7.4d q10's option "Period 4, group 3 of the d block: 3d fills
+  before 4s" contradicted itself (3d first gives 2, 8, 9, three shells) and became "Period 19, group 1" (PERIOD); this
+  last change was not sent out a third time.
+- Kept with a reason: 7.4b q9 C ("4s and 4p only, as in period 3") is LEN (period 3's length given to period 4); CAP's
+  3d clause also fits loosely. 7.4c q5 D ("groups 1 to 6, as p holds 6") is GRP though it mixes in a width. 7.4d q11 D
+  (18, "the very next element") is SIMILAR. 7.4d q12 B (34) can also be read as Se below S (NEXT); the stem asks for a
+  period 3 element, so CONFIG is kept.
+
+For a teacher (A PERSON MUST LOOK):
+1. The notes show no section numbers; 7.4 is ours. Table 4 (Activity 2) is hard to read online, so only the book's
+   statements of each element's block are used, not the printed grid.
+2. The book gives more than one range for the lanthanoids (57 to 70, 58 to 71, 57 to 71) and the actinoids, so no
+   question asks for a range; only 4f and 5f are used.
+3. Cerium (7.4c q10) is placed in the f block as the book does, with the filling order given in the stem; its real
+   configuration (4f1 5d1 6s2) is not asked. Application 8 asks for 46 and 64 too; those are not used because their
+   real configurations break the simple order.
+4. The book does not say in so many words that helium is in group 18; 7.4d q5 follows Application 3 (which asks which
+   of 2, 2,6 and 2,8,2 is in group 18). A teacher should make sure students know this before the quiz.
+5. "Lower ones are metals" in 7.4e q11 rests on p. 145 (metallic character rising down C, Si, Ge, Sn, Pb); the book's
+   metalloid list is only "for example", so other metalloids (Sb, Te) are not asked.
+6. Questions that show each other's answers must not share a quiz: 7.4b q1 and 7.4c q12 (18 groups); 7.4b q2, q4,
+   q7 and q10 and 7.4d q6 and q11 (period lengths); 7.4b q6, q12 and 7.4d q1, q3, q10 (2, 8, 8, 1 and 2, 8, 1);
+   7.4b q8 and 7.4e q12 (VI A is group 16); 7.4b q9, q11 and 7.4c q7, q10 (the filling order); 7.4c q6 and q11
+   (scandium); 7.4c q2, q8 and q12 (block widths); 7.4c q3, q9 (transition and inner transition); 7.4d q4 and q5
+   (X, Y, Z); 7.4d q8 and q9 (A to D); 7.4d q2, q7 and 7.4e q1, q9 (2, 8, 7 and the halogens); 7.4e q3, q5, q8, q10
+   and q11 (metalloids and the line).
