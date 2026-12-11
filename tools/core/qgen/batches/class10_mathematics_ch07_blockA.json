@@ -25,7 +25,7 @@
     {
      "code": "GEO-COORD-AXIS-NEGSUB",
      "short": "SE",
-     "text": "Slips with a minus sign when subtracting a negative number: -8 - (-4) worked out as -12"
+     "text": "Slips with a minus sign when subtracting: -8 - (-4) worked out as -12, or 2 - 5 worked out as 3"
     },
     {
      "code": "GEO-COORD-AXIS-WRONGCOORD",
@@ -35,7 +35,7 @@
     {
      "code": "GEO-COORD-AXIS-WHERE",
      "short": "CON",
-     "text": "Mixes up the axes: says a point like (4, 0) lies on the Y-axis, or moves along the wrong axis"
+     "text": "Mixes up where a point lies: says a point like (4, 0) lies on the Y-axis or inside a quadrant rather than on the X-axis, or moves along the wrong axis"
     },
     {
      "code": "GEO-COORD-AXIS-FROMORIGIN",
@@ -301,7 +301,7 @@
      "opts": [
       [
        "Right",
-       "GEO-COORD-AXIS-NEGSUB"
+       "GEO-COORD-AXIS-ADD"
       ],
       [
        "Wrong: it is -4 units",
@@ -362,7 +362,7 @@
     {
      "code": "GEO-COORD-PAR-WHICHLINE",
      "short": "CON",
-     "text": "Mixes up the lines: says points with the same y-coordinate lie on a line parallel to the Y-axis"
+     "text": "Mixes up which line two points lie on: says points with the same y-coordinate lie on a line parallel to the Y-axis (or the other way round), misses that one shared coordinate makes the line parallel to an axis, or calls a pair parallel to an axis because their numbers match though no coordinate is shared ((5, 5) and (7, 7); (0, 5) and (5, 0))"
     },
     {
      "code": "GEO-COORD-PAR-NOABS",
@@ -1028,7 +1028,7 @@
     {
      "code": "GEO-COORD-DIST-SIGN",
      "short": "SE",
-     "text": "Slips with a minus sign: works out 5 - (-3) as 2, or thinks the order of subtraction changes the answer"
+     "text": "Slips with a minus sign: works out 5 - (-3) as 2, thinks the order of subtraction changes the answer, or thinks x₁ - x₂ and x₂ - x₁ are equal"
     },
     {
      "code": "GEO-COORD-DIST-SUBSQ",
