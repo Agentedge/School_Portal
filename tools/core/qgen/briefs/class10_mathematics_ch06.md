@@ -538,3 +538,25 @@ For a teacher to confirm from the printed book:
 - Medium tests: item 6 (r and the GP), a₂ = 6 with a₅ = 162, item 7.
 - Hard tests: judging Lata's r⁴ = 8, a₈ from a₂ and a₅, judging Kamal's fraction division.
 - Named mistakes: STEPS, SUBTR, ROOTR, BACKA, INVR, FRACDIV, EQUAL.
+
+## Back-check
+
+### Block A (11 Dec 2026): tag check 162 of 180, 11 options or tags changed (the blind solve was done when the block was written)
+- 6.1a q3 D ("Arithmetic: 2 is added each time", for 45, 43, 41, ...): tag NEXT to DECR. It keeps the fixed number positive, which DECR names; nothing is continued here.
+- 6.1a q11 C ("arithmetic, with 30 added each time", for 100, 70, 40, 10): tag NEXT to DECR, for the same reason.
+- 6.2a q2 D: option "The number of terms" (no named mistake) replaced by "The difference between any two terms of the AP" (ANYTWO).
+- 6.2a q10 B: option "19" (that is a₄; no named mistake gives it) replaced by "15" (SIGN: d added in place of taken away when going back from a₂). Check line changed to match.
+- 6.2a q11 B: option "it should start from d, giving 0, 10, 20, 30" (does not follow its own reason) replaced by "it should be 10, 20, 110, 1010" (GENFORM: a, a + d, a + d², ...). Check line extended.
+- 6.2b q11 D: option "6" (needs two mistakes at once) replaced by "3" (SIGNNEG: 7 - 1 in place of 7 - (-1), then halved). Check line changed to match.
+- 6.2d q5 D (-24, -48, -96): tag GP to NEXTD. It is the last term doubled, which NEXTD names.
+- 6.2d q10 D: option "(b) only, since (c) goes down" (choosing (b) needs a second mistake) replaced by "None of them: (c) goes down, so it has no common difference" (ALTSIGN).
+- 6.2d q11 D: option "an AP with d = 4, the middle difference" (no named mistake) replaced by "an AP with d = 14/3, the average step from 2 to 16" (AVERAGE). Check line extended.
+- 6.2d q12 A: option "9.5" (the mean of 5 and 14; no named mistake) replaced by "10.25" (AVERAGE: the rise of 9 shared over 4 terms in place of 3 steps). Check line changed to match.
+- 6.2d q12 D: option "13" (no named mistake gives it) replaced by "5" (ALTSIGN: d taken as 5 - 8 = -3). Check line changed to match.
+- Description widened: 6.1a REPEAT now names calling a progression a repeating pattern because the same step repeats; this is 6.1a q2 B, where the agent said NONE. Tag kept.
+- Description widened: 6.1a NEXT now names multiplying where adding is needed; this is 6.1a q5 D (₹6000 = 1000 × 6), where the agent said NONE. Tag kept.
+- Description widened: 6.2c MULT now names doubling each term; this is 6.2c q1 D (10, 20, 40, 80), where the agent said NONE. Tag kept.
+- Description widened: 6.2c SIGN now names subtracting the wrong way round; this is 6.2c q12 D (-6), where the agent said NONE. Tag kept.
+- Description widened: 6.2d AVERAGE now names the step between the different values and sharing the rise over the terms; this is 6.2d q4 C (d = 1 for 1, 1, 1, 2, 2, 2, ...), where the agent said NONE. Tag kept.
+- Kept: 6.1a q10 C (44, 88) stays ONEDIFF, though the agent said NEXT: it doubles every time, the rule of the first terms 1, 2, 4, 8 only.
+- Kept: 6.2a q7 A (5, 9, 13, 18) stays ANYTWO, though the agent said NONE: its differences are 4, 4, 5, and choosing it lets the number added change, which ANYTWO names.
