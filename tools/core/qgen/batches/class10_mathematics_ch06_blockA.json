@@ -25,7 +25,7 @@
     {
      "code": "ALG-PROG-PAT-REPEAT",
      "short": "CON",
-     "text": "Takes a repeating pattern such as 4, 6, 4, 6 for a progression"
+     "text": "Mixes up repeating with progressing: takes a repeating pattern such as 4, 6, 4, 6 for a progression, or calls a progression a repeating pattern because the same step repeats"
     },
     {
      "code": "ALG-PROG-PAT-ONEDIFF",
@@ -35,7 +35,7 @@
     {
      "code": "ALG-PROG-PAT-NEXT",
      "short": "CE",
-     "text": "Continues the pattern with the wrong rule or the wrong number (adds where it should multiply, uses the last difference, or drops a sign)"
+     "text": "Continues the pattern with the wrong rule or the wrong number (adds where it should multiply or multiplies where it should add, uses the last difference, or drops a sign)"
     },
     {
      "code": "ALG-PROG-PAT-DECR",
@@ -122,7 +122,7 @@
       ],
       [
        "Arithmetic: 2 is added each time",
-       "ALG-PROG-PAT-NEXT"
+       "ALG-PROG-PAT-DECR"
       ]
      ]
     },
@@ -317,7 +317,7 @@
       ],
       [
        "Wrong: it is arithmetic, with 30 added each time",
-       "ALG-PROG-PAT-NEXT"
+       "ALG-PROG-PAT-DECR"
       ],
       [
        "Wrong: the same number, -30, is added each time, so it is an arithmetic progression",
@@ -437,8 +437,8 @@
        "ALG-AP-DEF-MULT"
       ],
       [
-       "The number of terms",
-       "ALG-AP-DEF-INDEX"
+       "The difference between any two terms of the AP",
+       "ALG-AP-DEF-ANYTWO"
       ]
      ]
     },
@@ -618,14 +618,14 @@
      "b": "Analyze",
      "q": "In an AP, a₂ = 11 and a₃ = 15. What is a₁?",
      "hint": "First find d = a₃ - a₂. Then go one step back from a₂.",
-     "check": "15 - 11 == 4 and 11 - 4 == 7 and 15 + 4 == 19 and 11 - 2*4 == 3",
+     "check": "15 - 11 == 4 and 11 - 4 == 7 and 11 + 4 == 15 and 11 - 2*4 == 3",
      "opts": [
       [
        "4",
        "ALG-AP-DEF-FIRSTD"
       ],
       [
-       "19",
+       "15",
        "ALG-AP-DEF-SIGN"
       ],
       [
@@ -643,15 +643,15 @@
      "b": "Evaluate",
      "q": "Asked for the AP with a = 10 and d = 10, a student writes 10, 100, 1000, 10000. Judge this.",
      "hint": "In an AP, d is added to each term to get the next.",
-     "check": "[10 + 10*k for k in range(4)] == [10, 20, 30, 40] and 10*10 == 100 and [10 + 10*k for k in range(1, 5)] == [20, 30, 40, 50]",
+     "check": "[10 + 10*k for k in range(4)] == [10, 20, 30, 40] and 10*10 == 100 and [10 + 10*k for k in range(1, 5)] == [20, 30, 40, 50] and [10, 10 + 10, 10 + 10**2, 10 + 10**3] == [10, 20, 110, 1010]",
      "opts": [
       [
        "Right: each term uses d = 10 again",
        "ALG-AP-DEF-MULT"
       ],
       [
-       "Wrong: it should start from d, giving 0, 10, 20, 30",
-       "ALG-AP-DEF-FIRSTD"
+       "Wrong: it should be 10, 20, 110, 1010",
+       "ALG-AP-DEF-GENFORM"
       ],
       [
        "Wrong: the first term is a + d, giving 20, 30, 40, 50",
@@ -985,7 +985,7 @@
      "b": "Analyze",
      "q": "The 2nd and 4th terms of an AP are -1 and 7. What is the common difference?",
      "hint": "From a₂ to a₄ is two steps: a₄ - a₂ = 2d.",
-     "check": "(7 - (-1))/2 == 4 and 7 - (-1) == 8 and -1 + 4 == 3 and 3 + 4 == 7 and 7 - 1 == 6",
+     "check": "(7 - (-1))/2 == 4 and 7 - (-1) == 8 and -1 + 4 == 3 and 3 + 4 == 7 and (7 - 1)/2 == 3",
      "opts": [
       [
        "8",
@@ -1000,7 +1000,7 @@
        "ALG-AP-CD-ORDER"
       ],
       [
-       "6",
+       "3",
        "ALG-AP-CD-SIGNNEG"
       ]
      ]
@@ -1040,7 +1040,7 @@
     {
      "code": "ALG-AP-WRITE-MULT",
      "short": "CON",
-     "text": "Multiplies by d instead of adding it"
+     "text": "Multiplies by d instead of adding it, or doubles each term (adds the term to itself) in place of adding d"
     },
     {
      "code": "ALG-AP-WRITE-SKIPA",
@@ -1050,7 +1050,7 @@
     {
      "code": "ALG-AP-WRITE-SIGN",
      "short": "SE",
-     "text": "Adds the size of a negative d, or slips with negative numbers"
+     "text": "Adds the size of a negative d, gets the sign of d wrong (earlier term minus later term), or slips with negative numbers"
     },
     {
      "code": "ALG-AP-WRITE-DEC",
@@ -1413,7 +1413,7 @@
     {
      "code": "ALG-AP-TEST-AVERAGE",
      "short": "CON",
-     "text": "Judges by the overall rise (an average step) instead of checking each difference"
+     "text": "Judges by an overall rise instead of checking each difference: an average step, the step between the different values, or the rise shared out over the number of terms instead of the number of steps"
     }
    ],
    "questions": [
@@ -1536,7 +1536,7 @@
       ],
       [
        "-24, -48, -96",
-       "ALG-AP-TEST-GP"
+       "ALG-AP-TEST-NEXTD"
       ]
      ]
     },
@@ -1660,7 +1660,7 @@
        "ALG-AP-TEST-FIRSTPAIR"
       ],
       [
-       "(b) only, since (c) goes down",
+       "None of them: (c) goes down, so it has no common difference",
        "ALG-AP-TEST-ALTSIGN"
       ]
      ]
@@ -1670,7 +1670,7 @@
      "b": "Evaluate",
      "q": "Checking 2, 4, 8, 16, ... a student writes: '4 - 2 = 2, so it is an AP with d = 2, and the next term is 18.' Judge this.",
      "hint": "Work out 8 - 4 and 16 - 8 as well.",
-     "check": "4 - 2 == 2 and 8 - 4 == 4 and 16 - 8 == 8 and 16*2 == 32",
+     "check": "4 - 2 == 2 and 8 - 4 == 4 and 16 - 8 == 8 and 16*2 == 32 and isclose((16 - 2)/3, 14/3)",
      "opts": [
       [
        "Wrong: the differences are 2, 4, 8, so it is not an AP; each term is double the one before",
@@ -1685,7 +1685,7 @@
        "ALG-AP-TEST-GP"
       ],
       [
-       "Wrong: it is an AP with d = 4, the middle difference",
+       "Wrong: it is an AP with d = 14/3, the average step from 2 to 16",
        "ALG-AP-TEST-AVERAGE"
       ]
      ]
@@ -1695,10 +1695,10 @@
      "b": "Analyze",
      "q": "For which value of k is 5, 8, k, 14 an AP?",
      "hint": "The difference 8 - 5 must also be k - 8 and 14 - k.",
-     "check": "8 - 5 == 3 and 11 - 8 == 3 and 14 - 11 == 3 and (5 + 14)/2 == 9.5 and isclose(8*8/5, 12.8) and 8 + 5 == 13",
+     "check": "8 - 5 == 3 and 11 - 8 == 3 and 14 - 11 == 3 and isclose(8 + (14 - 5)/4, 10.25) and isclose(8*8/5, 12.8) and 8 + (5 - 8) == 5",
      "opts": [
       [
-       "9.5",
+       "10.25",
        "ALG-AP-TEST-AVERAGE"
       ],
       [
@@ -1710,8 +1710,8 @@
        null
       ],
       [
-       "13",
-       "ALG-AP-TEST-NEXTD"
+       "5",
+       "ALG-AP-TEST-ALTSIGN"
       ]
      ]
     }
