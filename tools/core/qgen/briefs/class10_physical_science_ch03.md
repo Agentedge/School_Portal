@@ -1,0 +1,167 @@
+# Class 10 Physical Science, Chapter 3: Acids, Bases and Salts
+
+Source: SCERT Telangana, *Physical Sciences, Class X*, first published 2014, new impressions 2015 to 2021 ("Free
+distribution by Govt. of T.S. 2021-22"), Chapter 3, pp. 33-56.
+Official copy: https://scert.telangana.gov.in/pdf/publication/ebooks2019/10%20physics%20em%202021.pdf
+Read on 2026-12-11 (detailed notes asked of the reading tool, not a word-for-word copy). This is the copy named in
+`PROGRESS.md`. The school (Stephen) confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27. That is his
+word, not a page-by-page comparison; a teacher should still check this topic list against the book used in class.
+
+**The book prints no section numbers in this chapter** (only "Chapter 3" and the headings). The section numbers in
+the topic codes below (3.1 to 3.7) are ours: one number per main heading, in the order the headings appear.
+
+Textbook headings and content (page numbers as far as the online copy shows them; they may be off by a page):
+the opening: acids are sour to taste and turn blue litmus red, bases are soapy to touch and turn red litmus blue; a
+person with acidity takes an antacid; natural indicators (litmus, red cabbage extract, turmeric solution, coloured
+petals of hydrangea, petunia, geranium) contain dye molecules which are weak acids or bases; synthetic indicators
+(methyl orange, phenolphthalein); Do you know: litmus is a dye extracted from lichen, a plant of the division
+Thallophyta, purple in a neutral solution (p. 33) = our 3.1; Chemical properties of acids and bases: Activity 1, dilute
+HCl, H2SO4, HNO3, CH3COOH, NaOH, Ca(OH)2, Mg(OH)2, NH4OH, KOH tested with red and blue litmus, phenolphthalein and
+methyl orange, Table-1 (left blank for the student); olfactory indicators, whose odour changes in acidic or basic media;
+Activity 2, onion, vanilla essence, clove oil (pp. 34-35); Reaction of acids and bases with metals: zinc granules and
+about 10 ml dilute HCl, the gas passed through soap water, a burning candle near the bubbles, the gas burns with a pop,
+2HCl(aq) + Zn(s) -> ZnCl2(aq) + H2(g), repeated with H2SO4 and HNO3, "generally H2 gas is evolved when acid reacts
+with metal"; question: why are pickles not stored in brass and copper vessels (pp. 35-36); Activity 3, zinc with warmed
+NaOH, hydrogen and sodium zincate, 2NaOH + Zn -> Na2ZnO2 + H2 (p. 36); Activity 4, about 0.5 g Na2CO3 and 0.5 g
+NaHCO3 each with about 2 ml dilute HCl, the gas through lime water: Na2CO3 + 2HCl -> 2NaCl + H2O + CO2,
+NaHCO3 + HCl -> NaCl + H2O + CO2, Ca(OH)2 + CO2 -> CaCO3 (white precipitate) + H2O, with excess CO2
+CaCO3 + H2O + CO2 -> Ca(HCO3)2 (soluble); metal carbonate or metal hydrogen carbonate + acid -> salt + carbon
+dioxide + water (p. 37); Activity 5, phenolphthalein in NaOH, the pink colour disappears with HCl and comes back with a
+drop of NaOH, NaOH + HCl -> NaCl + H2O, neutralization: base + acid -> salt + water (p. 38); Activity 6, copper oxide in
+dilute HCl, the solution turns blueish-green (copper(II) chloride), metal oxide + acid -> salt + water, metal oxides are
+basic in nature like metal hydroxides; "in general all non-metal oxides are acidic in nature"; Think and discuss items
+on the antacid, the three test tubes with only blue litmus, the calcium compound that fizzes (pp. 38-39) = our 3.2; What
+do all acids and all bases have in common: Activity 7, glucose, alcohol, HCl and H2SO4 solutions, graphite rods and a
+bulb, the bulb glows only for the acids, acids give H+ ions; bases repeated (NaOH, Ca(OH)2) give OH- ions (p. 40);
+Activity 8, dry HCl gas from solid NaCl and concentrated H2SO4 (2NaCl + H2SO4 -> 2HCl + Na2SO4), dry blue litmus does
+not change, wet blue litmus turns red, HCl does not give H+ without water, a guard tube of calcium chloride in humid
+weather; HCl + H2O -> H3O+ + Cl-, H+ + H2O -> H3O+ (hydronium) (p. 41); bases in water: NaOH -> Na+ + OH-,
+KOH -> K+ + OH-, Mg(OH)2 -> Mg2+ + 2OH-; alkalis are bases soluble in water (p. 42); Activity 9, dissolving
+concentrated H2SO4 or NaOH pellets in water gives out heat; acid is added slowly to water with stirring, never water to
+acid (it may splash and burn, the glass may break); dilution (p. 42) = our 3.3; How strong are acid or base solutions:
+Activity 10, the bulb glows brightly in dilute HCl and dimly in dilute acetic acid; more H3O+ ions means a strong acid;
+repeated with NaOH and NH4OH (no answer printed); universal indicator, a mixture of indicators (p. 43); the pH scale,
+"p" from the German "Potenz", pH 7 neutral, below 7 acidic, above 7 basic, from 7 to 14 the H3O+ falls and the OH- rises
+(p. 44); Activity 11 and Table-2 (left blank); Fig. 7 and Fig. 8 (no readable values online); Do you know: Sorensen,
+pH 0 to 14 (pp. 44-46) = our 3.4; Importance of pH in everyday life: a narrow pH range for living things, acid rain
+below pH 5.6, tooth decay below pH 5.5, enamel (calcium phosphate) corroded, toothpastes are basic; hydrochloric acid
+in the stomach, antacids such as magnesium hydroxide (milk of magnesia); Activity 12 (antacid in HCl with methyl
+orange); the pH of soil, Activity 13 (about 2 g soil, 5 ml water); bee sting (baking soda), nettle (methanoic acid,
+the dock plant) (pp. 46-48) = our 3.5; More about salts: Activity 14 (formulae and families of nine salts), Activity 15
+(the pH of seven salts, Table-3); salts of a strong acid and strong base are neutral, pH 7; strong acid and weak base,
+acidic; strong base and weak acid, basic (pp. 48-49) = our 3.6; Chemicals from common salt: sea water and rock salt;
+the chlor-alkali process, 2NaCl(aq) + 2H2O(l) -> 2NaOH(aq) + Cl2(g) + H2(g), chlorine at the anode, hydrogen at the
+cathode, NaOH near the cathode, Fig. 9 uses; Do you know: the salt tax and the Dandi March (pp. 49-50); bleaching
+powder, Ca(OH)2 + Cl2 -> CaOCl2 + H2O, four uses (pp. 50-51); baking soda, NaCl + H2O + CO2 + NH3 -> NH4Cl + NaHCO3,
+a mild non-corrosive base, 2NaHCO3 -> Na2CO3 + H2O + CO2 on heating, baking powder (baking soda with Ca(H2PO4)2 and
+starch), antacid, soda-acid fire extinguishers, mild antiseptic (p. 51); washing soda, Na2CO3 + 10H2O -> Na2CO3.10H2O,
+four uses (p. 52); Activity 16, copper sulphate crystals heated turn white and give water drops, blue again with a few
+drops of water, water of crystallisation, CuSO4.5H2O, gypsum CaSO4.2H2O (pp. 52-53); plaster of Paris, gypsum heated at
+373 K, CaSO4.1/2H2O, sets back to gypsum with water, uses (p. 53) = our 3.7; Key words, What we have learnt (p. 54);
+Improve your learning: I. Reflections items 1 to 5, II. Application items 1 to 5, III. Higher Order items 1 and 2,
+multiple choice items 1 to 10, Suggested experiments 1 and 2, Suggested projects 1 to 4 (pp. 54-56).
+
+No answers are printed for any exercise, Think and discuss item or multiple choice item. The reading tool shows most
+arrows as "J" or a broken sign; we read them as arrows.
+
+**What the online copy does NOT state** (so no question here relies on it): the colour of methyl orange in an acid or
+a base; the colour of phenolphthalein in an acid (only that its pink colour in NaOH disappears with HCl); the colours of
+the universal indicator for each pH (Fig. 7 has only its caption); the pH values in Fig. 8; any entry of Tables 1 to 3;
+what happens to the smell of onion, vanilla and clove oil; which of NaOH and NH4OH is the strong base. Multiple choice
+items 1, 2, 3 and 8 (indicator colours) need these and are not used.
+
+## Topic list (23 topics, 6 blocks, all unverified)
+
+| Block | Seq | Code | Topic | Status |
+|---|---|---|---|---|
+| A | 1 | 3.1a | Acids and bases: taste, touch and litmus; litmus in a neutral solution (p. 33; Think and discuss p. 39) | 12 questions drafted |
+| A | 2 | 3.1b | Indicators: natural and synthetic, litmus from lichen, olfactory indicators (pp. 33-35; Activities 1 and 2) | 12 questions drafted |
+| A | 3 | 3.2a | Acids and bases with metals: hydrogen and its pop test; zinc with NaOH, sodium zincate (pp. 35-36; Activity 3; MCQ 10) | 12 questions drafted |
+| A | 4 | 3.2b | Acids with metal carbonates and hydrogen carbonates; the lime water test and excess CO2 (p. 37; Activity 4; MCQ 5) | 12 questions drafted |
+| B | 5 | 3.2c | Neutralization: phenolphthalein in Activity 5, base + acid -> salt + water, the antacid (p. 38; MCQ 7, MCQ 9) | to do |
+| B | 6 | 3.2d | Metal oxides with acids (Activity 6, copper oxide), metal oxides basic, non-metal oxides acidic (pp. 38-39) | to do |
+| B | 7 | 3.3a | What acids have in common: H+ ions and conduction (Activity 7); glucose and alcohol; distilled water (p. 40; Reflections item 2; Suggested experiment 1) | to do |
+| B | 8 | 3.3b | Dry and wet HCl gas (Activity 8), the guard tube, the hydronium ion H3O+ (p. 41) | to do |
+| C | 9 | 3.3c | Bases in water: OH- ions, alkalis (p. 42; MCQ 6) | to do |
+| C | 10 | 3.3d | Dissolving acids and bases gives out heat; acid into water, never water into acid; dilution (Activity 9; Reflections item 1) | to do |
+| C | 11 | 3.4a | Strong and weak acids and bases: more or fewer ions (Activity 10; Application item 5); universal indicator (p. 43) | to do |
+| C | 12 | 3.4b | The pH scale: 0 to 14, 7 neutral, H3O+ and OH- as pH changes, "Potenz", Sorensen (pp. 44-46) | to do |
+| D | 13 | 3.4c | Reading pH values: classifying solutions as strongly or weakly acidic or alkaline (Application item 1; MCQ 4) | to do |
+| D | 14 | 3.5a | pH and living things: the narrow range, acid rain below 5.6, tooth decay below 5.5 (pp. 46-47; Reflections item 4; Application item 2) | to do |
+| D | 15 | 3.5b | Stomach acid and antacids, the pH of soil, bee and nettle stings (pp. 47-48; Activities 12, 13; Higher Order item 1) | to do |
+| E | 16 | 3.6a | Salts and families of salts; the acid and base a salt comes from (p. 48; Activity 14) | to do |
+| E | 17 | 3.6b | The pH of salt solutions: strong and weak parents (pp. 48-49; Activity 15) | to do |
+| E | 18 | 3.7a | Common salt and rock salt; the chlor-alkali process and the uses of its products (pp. 49-50) | to do |
+| E | 19 | 3.7b | Bleaching powder: how it is made and its uses (pp. 50-51) | to do |
+| F | 20 | 3.7c | Baking soda and baking powder: making, heating, uses (p. 51; Reflections item 5; Application item 3) | to do |
+| F | 21 | 3.7d | Washing soda: making and uses (p. 52) | to do |
+| F | 22 | 3.7e | Water of crystallisation: copper sulphate crystals (Activity 16), CuSO4.5H2O, gypsum (pp. 52-53; Suggested experiment 2) | to do |
+| F | 23 | 3.7f | Plaster of Paris: from gypsum at 373 K, setting, uses, storage (p. 53; Application item 4) | to do |
+
+Not used: multiple choice items 1, 2, 3 and 8 (they need indicator colours the online copy does not give);
+Higher Order item 2 (the beetroot indicator: the book gives no result); the question on pickles in brass and copper
+vessels (no answer and no reaction given); Tables 1 to 3 and Figs. 7 and 8 (blank or unreadable).
+
+## Block A briefs
+
+Textbook facts used (pp. 33-37, 39, 54-56; Chapter 2 p. 30): acids are sour to taste and turn blue litmus red; bases
+are soapy to touch and turn red litmus blue; natural indicators (litmus, red cabbage extract, turmeric solution,
+hydrangea, petunia and geranium petals) contain dye molecules which are weak acids or bases; synthetic indicators are
+methyl orange and phenolphthalein; litmus is a dye extracted from lichen, a plant of the division Thallophyta, purple in
+a neutral solution (p. 33); Activity 1's nine samples and four indicators (p. 34); olfactory indicators, odour changes
+in acidic or basic media; Activity 2, onion, vanilla essence, clove oil, tested with dilute HCl and dilute NaOH
+(pp. 34-35); zinc and dilute HCl, the gas through soap water burns with a pop near a burning candle, so it is hydrogen;
+2HCl + Zn -> ZnCl2 + H2; repeated with H2SO4 and HNO3; "generally H2 gas is evolved when acid reacts with metal"
+(pp. 35-36); Activity 3, zinc warmed with NaOH gives hydrogen and sodium zincate, 2NaOH + Zn -> Na2ZnO2 + H2 (p. 36);
+Activity 4 and its four equations and the two general word equations (p. 37); Think and discuss p. 39: three test tubes
+with only blue litmus; the calcium compound that fizzes with dilute HCl, the gas puts out a candle and turns lime water
+milky, calcium chloride is a product; CaCO3 + 2HCl -> CaCl2 + H2O + CO2 is printed in Chapter 2 (p. 30); What we have
+learnt (p. 54); multiple choice items 5 and 10 (pp. 55-56).
+
+Core ideas and must-knows:
+- 3.1a: acids are sour and turn blue litmus red; bases are soapy and turn red litmus blue; litmus is purple in a neutral
+  solution, so a neutral solution changes neither paper; one paper that does not change cannot tell a neutral solution
+  from the other kind; with only blue litmus, the acid is found first and the reddened paper then finds the base.
+- 3.1b: natural indicators come from plants and contain dyes that are weak acids or bases; methyl orange and
+  phenolphthalein are synthetic; litmus comes from a lichen (Thallophyta); an olfactory indicator is checked by smell
+  (onion, vanilla, clove oil), after its smell with a known acid and a known base has been noted.
+- 3.2a: an acid with a metal generally gives hydrogen, which burns with a pop; zinc with NaOH also gives hydrogen, and
+  the salt is sodium zincate, Na2ZnO2; Zn + 2HCl -> ZnCl2 + H2 and 2NaOH + Zn -> Na2ZnO2 + H2.
+- 3.2b: a metal carbonate or hydrogen carbonate with an acid gives a salt, carbon dioxide and water; Na2CO3 needs 2HCl,
+  NaHCO3 needs one; carbon dioxide turns lime water milky (white calcium carbonate), and excess carbon dioxide makes it
+  clear again (soluble calcium hydrogen carbonate); only the acid, not a salt such as NaCl, gives the gas.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch03_blockA.json` (4 for 3.1a, 4 for 3.1b, 5 for
+3.2a, 6 for 3.2b), each with its detailed code and the Physical Science short code.
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 48 of 48. Blind tagging 141 of 144; all 3 worked out:
+- 3.1a question 5 option D ("only the red paper turns blue, as water is a base") was tagged SWAP by us and PURPLE by the
+  agent; the question was rebuilt so its options show what the paper result is taken to prove (PURPLE, NOCHANGE).
+- 3.1b question 11 option C ("only synthetic indicators can tell") had no mistake; now "mix the strips with methyl
+  orange, a natural indicator" (NATSYN).
+- 3.2b question 6 option C ("2 and 1": HCl right, sodium unequal) had no mistake; the BAL description now names one NaCl
+  where two are needed.
+The agents' other points were fixed: 3.1a question 8 ("NOT a property of acids") had a second defensible answer and is
+now "which statement is WRONG" with a PURPLE option; right options that were the longest or the only plain one were
+evened out (3.1a questions 3, 4 and 10, 3.1b questions 7, 8 and 11, 3.2a questions 2 and 8); 3.2b question 3's
+"hydrogen" option was a loose fit (now "calcium hydroxide that did not dissolve", LIME); three mistake descriptions were
+widened (3.2a GAS names zinc with NaOH and "only one acid"; 3.2b GAS names "no gas"; 3.1b NATSYN names onion, vanilla
+and clove oil). The twelve changed questions were solved and tagged again by a third agent: 12 of 12 and 36 of 36.
+Kept with a reason: in 3.1b question 1, question 6 and 3.2b question 8 three wrong options carry the same mistake; the
+answer space there is one kind of mistake (sorting natural from synthetic; a salt taken for an acid).
+
+For a teacher to confirm from the printed book:
+1. The section numbers in the codes are ours; the book prints none.
+2. No answers are printed for the Think and discuss items on p. 39 or for multiple choice items 5 and 10; the answers
+   used here (blue litmus finds the acid, the reddened paper then finds the base; calcium carbonate and carbon dioxide;
+   HCl; hydrogen) are worked out from the book's own facts.
+3. "A neutral solution changes neither litmus paper" (3.1a questions 5, 7, 10 to 12) is worked out from the book's
+   "litmus is purple in a neutral solution"; the book does not say it about paper in those words.
+4. The book does not say what onion, vanilla or clove oil smell like in an acid or a base, so no question asks it.
+5. The book's line after Activity 3 repeats "when acid reacts with metal", though the activity used a base; the
+   questions follow the activity (a base also gives hydrogen with zinc).
+6. Several questions show each other's answers and should not be served in the same quiz: 3.1b question 12 with
+   questions 4 and 7 (a dye that is a weak acid or base); 3.1b question 9 with question 2 (lichen); 3.1b question 11 with
+   question 5 (onion); 3.1b question 10 with questions 1 and 6 (the full sorting); 3.2a question 9 with questions 3, 4
+   and 7 (ZnCl2, Na2ZnO2); 3.2b questions 10 and 12 with question 5 (calcium hydrogen carbonate is soluble); 3.2b
+   question 7 with questions 1 and 3 (the gas that turns lime water milky).
