@@ -1,0 +1,1010 @@
+{
+ "class": 10,
+ "subject": "Physical Science",
+ "chapter_no": 1,
+ "chapter_name": "Reflection of Light at Curved Surfaces",
+ "source": "SCERT Telangana, Physical Sciences Class X, first published 2014, 2021 impression (free distribution 2021-22), Chapter 1, pp. 11-19: the mirror formula 1/f = 1/v + 1/u and the sign convention, magnification m = hi/ho = -v/u, the worked Example (f = -15 cm, u = -25 cm, v = -37.5 cm, hi = -6 cm), the exercise on Table 2's magnifications, What we have learnt; Improve your learning: Application items 1 and 2, Higher Order item 1, MCQ items 4 and 7. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "E - finding u or f and convex mirror sums, magnification, the full description of an image",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "1.6c",
+   "name": "Finding the object distance or the focal length; convex mirror calculations (MCQ 7; Higher Order item 1)",
+   "seq": 14,
+   "facts_from": "pp. 11-15, 18-19",
+   "mistakes": [
+    {
+     "code": "PS-RCS-FU-SIGN",
+     "short": "FORM",
+     "text": "Puts u, v or f into the formula with the wrong sign (a convex mirror's f taken as negative, a virtual image's v taken as negative, or a value entered without its minus sign), or moves a term across without changing its sign"
+    },
+    {
+     "code": "PS-RCS-FU-RECIP",
+     "short": "CALC",
+     "text": "Works with the distances instead of their reciprocals (u = f - v or v - f, f = u + v, v = f - u), or does not turn the reciprocal back at the end"
+    },
+    {
+     "code": "PS-RCS-FU-R",
+     "short": "FORM",
+     "text": "Mixes up f and R: uses R in place of f, gives f when R is asked, or gives R when f is asked"
+    },
+    {
+     "code": "PS-RCS-FU-READ",
+     "short": "CON",
+     "text": "Reads the sign of the answer the wrong way: takes a positive v as in front of the mirror or real, or a negative v as behind the mirror or virtual"
+    },
+    {
+     "code": "PS-RCS-FU-CHECK",
+     "short": "CON",
+     "text": "Forgets what a convex mirror always gives (an erect, diminished, virtual image between P and F) and expects or accepts a real, enlarged or faraway image, as for a concave mirror"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "To find the object distance u from 1/f = 1/v + 1/u, which line is right?",
+     "hint": "Move 1/v to the other side of the equals sign.",
+     "opts": [
+      [
+       "1/u = 1/v - 1/f",
+       "PS-RCS-FU-SIGN"
+      ],
+      [
+       "1/u = 1/f - 1/v",
+       null
+      ],
+      [
+       "u = f - v",
+       "PS-RCS-FU-RECIP"
+      ],
+      [
+       "1/u = 1/R - 1/v",
+       "PS-RCS-FU-R"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Multiple choice item 7 (p. 19): a concave mirror of radius of curvature 15 cm forms a real image 30 cm from the mirror. Find u.",
+     "hint": "First f = R/2 = 7.5 cm. Then u = ?, with f = -7.5 cm and v = -30 cm.",
+     "check": "isclose(1/(-1/7.5 + 1/30), -10)",
+     "opts": [
+      [
+       "u = -10 cm",
+       null
+      ],
+      [
+       "u = -30 cm",
+       "PS-RCS-FU-R"
+      ],
+      [
+       "u = -6 cm",
+       "PS-RCS-FU-SIGN"
+      ],
+      [
+       "u = -22.5 cm",
+       "PS-RCS-FU-RECIP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "An object stands 30 cm in front of a convex mirror of focal length 20 cm. What is v?",
+     "hint": "A convex mirror's F is behind it, so f = +20 cm; u = -30 cm.",
+     "check": "isclose(1/(1/20 + 1/30), 12)",
+     "opts": [
+      [
+       "-60 cm",
+       "PS-RCS-FU-SIGN"
+      ],
+      [
+       "+50 cm",
+       "PS-RCS-FU-RECIP"
+      ],
+      [
+       "-12 cm",
+       "PS-RCS-FU-SIGN"
+      ],
+      [
+       "+12 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "For an object in front of a convex mirror the formula gives v = +12 cm. What does this tell you about the image?",
+     "hint": "A positive distance is measured with the incident light, beyond the mirror.",
+     "opts": [
+      [
+       "It is 12 cm in front of the mirror and real",
+       "PS-RCS-FU-READ"
+      ],
+      [
+       "It is 12 cm in front of the mirror and virtual",
+       "PS-RCS-FU-READ"
+      ],
+      [
+       "It is 12 cm behind the mirror and virtual",
+       null
+      ],
+      [
+       "It is 12 cm behind the mirror and larger than the object",
+       "PS-RCS-FU-CHECK"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A concave mirror forms a real image 60 cm in front of it when the object is 30 cm in front of it. What is f?",
+     "hint": "u = -30 cm, v = -60 cm. Add 1/v and 1/u, then turn the result over.",
+     "check": "isclose(1/(-1/60 - 1/30), -20)",
+     "opts": [
+      [
+       "f = -20 cm",
+       null
+      ],
+      [
+       "f = -90 cm",
+       "PS-RCS-FU-RECIP"
+      ],
+      [
+       "f = -40 cm",
+       "PS-RCS-FU-R"
+      ],
+      [
+       "f = +20 cm",
+       "PS-RCS-FU-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Higher Order item 1 (p. 18): a convex rear-view mirror has radius of curvature 3 m, and a bus is 5 m from it. Where is the image?",
+     "hint": "f = +1.5 m, u = -5 m. Then 1/v = 1/f - 1/u.",
+     "check": "isclose(1/(1/1.5 + 1/5), 15/13) and isclose(1/(1/3 + 1/5), 1.875) and isclose(1/(-1/1.5 + 1/5), -15/7)",
+     "opts": [
+      [
+       "v = +1.875 m, behind the mirror",
+       "PS-RCS-FU-R"
+      ],
+      [
+       "v = +15/13 m, about 1.15 m behind the mirror",
+       null
+      ],
+      [
+       "v = -15/7 m, about 2.14 m in front",
+       "PS-RCS-FU-SIGN"
+      ],
+      [
+       "v = +6.5 m, behind the mirror",
+       "PS-RCS-FU-RECIP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A concave mirror of radius of curvature 40 cm forms a virtual image 60 cm behind it. Where is the object?",
+     "hint": "A virtual image is behind the mirror, so v = +60 cm; f = -20 cm.",
+     "check": "isclose(1/(-1/20 - 1/60), -15) and isclose(1/(-1/20 + 1/60), -30) and isclose(1/(-1/40 - 1/60), -24)",
+     "opts": [
+      [
+       "u = -30 cm, 30 cm in front of the mirror",
+       "PS-RCS-FU-SIGN"
+      ],
+      [
+       "u = -24 cm, 24 cm in front of the mirror",
+       "PS-RCS-FU-R"
+      ],
+      [
+       "u = -80 cm, 80 cm in front of the mirror",
+       "PS-RCS-FU-RECIP"
+      ],
+      [
+       "u = -15 cm, 15 cm in front of the mirror",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "An object 20 cm in front of a convex mirror has its image 10 cm behind the mirror. What is the radius of curvature?",
+     "hint": "u = -20 cm, v = +10 cm. Find f first, then R.",
+     "check": "isclose(1/(1/10 - 1/20), 20) and 2*20 == 40",
+     "opts": [
+      [
+       "R = 20 cm",
+       "PS-RCS-FU-R"
+      ],
+      [
+       "R = 40/3 cm, about 13.3 cm",
+       "PS-RCS-FU-SIGN"
+      ],
+      [
+       "R = 40 cm",
+       null
+      ],
+      [
+       "R = 60 cm",
+       "PS-RCS-FU-RECIP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "An object stands 30 cm in front of a convex mirror of radius of curvature 30 cm. Where is the image?",
+     "hint": "Halve R; a convex mirror's f is positive.",
+     "check": "isclose(1/(1/15 + 1/30), 10) and isclose(1/(1/30 + 1/30), 15)",
+     "opts": [
+      [
+       "v = +10 cm, 10 cm behind the mirror",
+       null
+      ],
+      [
+       "v = +15 cm, 15 cm behind the mirror",
+       "PS-RCS-FU-R"
+      ],
+      [
+       "v = -30 cm, 30 cm in front of the mirror",
+       "PS-RCS-FU-SIGN"
+      ],
+      [
+       "v = +45 cm, 45 cm behind the mirror",
+       "PS-RCS-FU-RECIP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A concave mirror forms a real image 4 times as far from the mirror as the object. The object is 15 cm from the mirror. What is f?",
+     "hint": "Both are in front: u = -15 cm, v = -60 cm.",
+     "check": "isclose(1/(-1/60 - 1/15), -12)",
+     "opts": [
+      [
+       "f = -75 cm",
+       "PS-RCS-FU-RECIP"
+      ],
+      [
+       "f = -12 cm",
+       null
+      ],
+      [
+       "f = -24 cm",
+       "PS-RCS-FU-R"
+      ],
+      [
+       "f = -20 cm",
+       "PS-RCS-FU-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Rohit works Higher Order item 1 (convex mirror, R = 3 m, bus at 5 m) with f = -1.5 m and u = -5 m. He gets v = -15/7 m and says the image is real, about 2.14 m in front of the mirror. Judge his work.",
+     "hint": "Where is a convex mirror's F? What kind of image does a convex mirror always give?",
+     "check": "isclose(1/(-1/1.5 + 1/5), -15/7) and isclose(1/(1/1.5 + 1/5), 15/13)",
+     "opts": [
+      [
+       "Right: v is negative, so the image is real and 2.14 m in front of the mirror",
+       "PS-RCS-FU-SIGN"
+      ],
+      [
+       "Wrong: he should use f = +3 m, which gives v = +1.875 m, behind the mirror",
+       "PS-RCS-FU-R"
+      ],
+      [
+       "Wrong: F is behind a convex mirror, so f = +1.5 m and v is about +1.15 m, virtual",
+       null
+      ],
+      [
+       "Wrong only in reading: v = -15/7 m means 2.14 m behind the mirror, virtual",
+       "PS-RCS-FU-READ"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Meena places an object 10 cm in front of a convex mirror of focal length 10 cm. She finds v = +5 cm and says the image is 5 cm behind the mirror, between P and F, as a convex mirror's image should be. Judge her work.",
+     "hint": "F is behind a convex mirror. Work 1/v = 1/f - 1/u with f = +10 cm and u = -10 cm.",
+     "check": "isclose(1/(1/10 + 1/10), 5) and 5 < 10",
+     "opts": [
+      [
+       "Wrong: an object at F sends the image to infinity",
+       "PS-RCS-FU-CHECK"
+      ],
+      [
+       "Wrong: 1/v = 1/10 - 1/10 = 0, so the image is at infinity",
+       "PS-RCS-FU-SIGN"
+      ],
+      [
+       "Wrong: so close to the mirror the image must be enlarged",
+       "PS-RCS-FU-CHECK"
+      ],
+      [
+       "Right: 1/v = 1/10 + 1/10 = 1/5, so the image is 5 cm behind",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "1.8a",
+   "name": "Magnification m = hi/ho = -v/u: what its sign and size say (p. 14; MCQ 4; Application item 2)",
+   "seq": 15,
+   "facts_from": "pp. 14-16, 17-18",
+   "mistakes": [
+    {
+     "code": "PS-RCS-MAG-FLIP",
+     "short": "FORM",
+     "text": "Writes the ratio upside down: m = ho/hi or m = -u/v (or u/v)"
+    },
+    {
+     "code": "PS-RCS-MAG-MINUS",
+     "short": "FORM",
+     "text": "Leaves out the minus sign in m = -v/u and uses m = v/u"
+    },
+    {
+     "code": "PS-RCS-MAG-SIGN",
+     "short": "CON",
+     "text": "Reads or carries the sign of m the wrong way: a positive m taken as inverted or real, a negative m as erect or virtual, or the sign dropped as if it told nothing"
+    },
+    {
+     "code": "PS-RCS-MAG-SIZE",
+     "short": "CON",
+     "text": "Reads the size from m the wrong way: a number below 1 (or a negative m) taken as enlarged or smaller the wrong way round, or m read as a number of cm taller"
+    },
+    {
+     "code": "PS-RCS-MAG-HEIGHT",
+     "short": "CALC",
+     "text": "Mixes up m and a height: finds hi as ho/m or ho + m (so takes m as hi - ho), or uses hi itself in place of m"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "The book defines the magnification m as",
+     "hint": "Read the definition on p. 14: which height is on top?",
+     "opts": [
+      [
+       "the height of the object divided by the height of the image",
+       "PS-RCS-MAG-FLIP"
+      ],
+      [
+       "the height of the image divided by the height of the object",
+       null
+      ],
+      [
+       "the image distance divided by the object distance",
+       "PS-RCS-MAG-MINUS"
+      ],
+      [
+       "the height of the image minus the height of the object",
+       "PS-RCS-MAG-HEIGHT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Multiple choice item 4 (p. 18) asks which expressions represent the magnification m. Which pair is right?",
+     "hint": "One is the book's definition; the other is the form with distances.",
+     "opts": [
+      [
+       "v/u and -v/u",
+       "PS-RCS-MAG-MINUS"
+      ],
+      [
+       "hi/ho and ho/hi",
+       "PS-RCS-MAG-FLIP"
+      ],
+      [
+       "ho/hi and v/u",
+       "PS-RCS-MAG-FLIP"
+      ],
+      [
+       "-v/u and hi/ho",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In the book's Example, v = -37.5 cm and u = -25 cm. What is m?",
+     "hint": "m = -v/u. Keep both signs.",
+     "check": "isclose(-(-37.5)/(-25), -1.5)",
+     "opts": [
+      [
+       "-1.5",
+       null
+      ],
+      [
+       "+1.5",
+       "PS-RCS-MAG-MINUS"
+      ],
+      [
+       "-2/3",
+       "PS-RCS-MAG-FLIP"
+      ],
+      [
+       "+2/3",
+       "PS-RCS-MAG-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Application item 2 (p. 17): the magnification produced by a mirror is +1. What does it mean?",
+     "hint": "The number 1 tells the size; the plus sign tells up or down.",
+     "opts": [
+      [
+       "The image is the same size as the object and inverted",
+       "PS-RCS-MAG-SIGN"
+      ],
+      [
+       "The image is 1 cm taller than the object",
+       "PS-RCS-MAG-SIZE"
+      ],
+      [
+       "The image is the same size as the object and erect",
+       null
+      ],
+      [
+       "The image is the same size as the object and real",
+       "PS-RCS-MAG-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In the book's Example, ho = +4 cm and m = -1.5. What is hi?",
+     "hint": "hi = m x ho.",
+     "check": "-1.5*4 == -6",
+     "opts": [
+      [
+       "-8/3 cm",
+       "PS-RCS-MAG-HEIGHT"
+      ],
+      [
+       "+2.5 cm",
+       "PS-RCS-MAG-HEIGHT"
+      ],
+      [
+       "+6 cm",
+       "PS-RCS-MAG-SIGN"
+      ],
+      [
+       "-6 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A concave mirror forms an image 30 cm in front of it when the object is 60 cm in front of it. What is m, and what does it say?",
+     "hint": "u = -60 cm, v = -30 cm, m = -v/u.",
+     "check": "isclose(-(-30)/(-60), -0.5)",
+     "opts": [
+      [
+       "m = -0.5: inverted, half the height of the object",
+       null
+      ],
+      [
+       "m = +0.5: erect, half the height of the object",
+       "PS-RCS-MAG-MINUS"
+      ],
+      [
+       "m = -2: inverted, twice the height of the object",
+       "PS-RCS-MAG-FLIP"
+      ],
+      [
+       "m = -0.5: inverted, and larger, because the image is real",
+       "PS-RCS-MAG-SIZE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "An image has magnification m = -3. What is it like?",
+     "hint": "Read the sign and the size of m separately.",
+     "check": "-3*2 == -6",
+     "opts": [
+      [
+       "Erect, three times as tall as the object",
+       "PS-RCS-MAG-SIGN"
+      ],
+      [
+       "Inverted, one third as tall as the object",
+       "PS-RCS-MAG-SIZE"
+      ],
+      [
+       "Inverted, three times as tall as the object",
+       null
+      ],
+      [
+       "Inverted, 3 cm taller than the object",
+       "PS-RCS-MAG-SIZE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For the bus of Higher Order item 1, v = +15/13 m and u = -5 m. What is m, and what is the image like?",
+     "hint": "m = -v/u; then read its sign and its size.",
+     "check": "isclose(-(15/13)/(-5), 3/13)",
+     "opts": [
+      [
+       "m = -3/13, about -0.23: inverted and diminished",
+       "PS-RCS-MAG-MINUS"
+      ],
+      [
+       "m = +3/13, about 0.23: erect and diminished",
+       null
+      ],
+      [
+       "m = +13/3, about 4.3: erect and enlarged",
+       "PS-RCS-MAG-FLIP"
+      ],
+      [
+       "m = +3/13: erect, and 0.23 m shorter than the bus",
+       "PS-RCS-MAG-SIZE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Table 2 says an object at C of a concave mirror has its image at C. The book asks you to find m for each case. What is m here?",
+     "hint": "u and v are both -2f.",
+     "check": "-(-20)/(-20) == -1",
+     "opts": [
+      [
+       "m = +1: erect and the same size",
+       "PS-RCS-MAG-MINUS"
+      ],
+      [
+       "m = -1: inverted, the same size, and virtual",
+       "PS-RCS-MAG-SIGN"
+      ],
+      [
+       "m = +1, so the image is 1 cm tall",
+       "PS-RCS-MAG-HEIGHT"
+      ],
+      [
+       "m = -1: inverted and the same size",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "An object 2 cm tall stands 20 cm in front of a concave mirror, and its image is 5 cm tall and inverted. Where is the image?",
+     "hint": "m = hi/ho with signs; then v = -m x u.",
+     "check": "isclose(-5/2, -2.5) and isclose(2.5*(-20), -50)",
+     "opts": [
+      [
+       "v = -50 cm, 50 cm in front of the mirror",
+       null
+      ],
+      [
+       "v = +50 cm, 50 cm behind the mirror",
+       "PS-RCS-MAG-MINUS"
+      ],
+      [
+       "v = -8 cm, 8 cm in front of the mirror",
+       "PS-RCS-MAG-FLIP"
+      ],
+      [
+       "v = -100 cm, 100 cm in front of the mirror",
+       "PS-RCS-MAG-HEIGHT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Raju says: my concave mirror gives m = +2, so the image is erect and twice as tall; it is in front of the mirror, so it is real. Judge his reasoning.",
+     "hint": "From m = -v/u, v = -2u. Is v then positive or negative?",
+     "check": "-(20)/(-10) == 2",
+     "opts": [
+      [
+       "Wrong: v = -2u is positive, so the image is behind the mirror and virtual",
+       null
+      ],
+      [
+       "Right: hi = 2ho is positive, and a positive m means a real image",
+       "PS-RCS-MAG-SIGN"
+      ],
+      [
+       "Right: with m = v/u, v = 2u is negative, so the image is in front",
+       "PS-RCS-MAG-MINUS"
+      ],
+      [
+       "Wrong: hi = ho/m = ho/2, so the image is half as tall",
+       "PS-RCS-MAG-HEIGHT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Two images have m = -0.5 (image A) and m = +0.5 (image B). Each is formed by a single mirror. Which could come from a convex mirror?",
+     "hint": "What does a convex mirror's image always look like?",
+     "check": "0 < 0.5 < 1",
+     "opts": [
+      [
+       "A: a negative m means a diminished image",
+       "PS-RCS-MAG-SIZE"
+      ],
+      [
+       "B: a convex mirror's image is erect and diminished",
+       null
+      ],
+      [
+       "A: a convex mirror's image is virtual, and a negative m means virtual",
+       "PS-RCS-MAG-SIGN"
+      ],
+      [
+       "Either: only the size 0.5 matters, not the sign",
+       "PS-RCS-MAG-SIGN"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "1.8b",
+   "name": "Position, nature and size of the image together (Example pp. 14-15; Application item 1; Higher Order item 1)",
+   "seq": 16,
+   "facts_from": "pp. 13-15, 17-18",
+   "mistakes": [
+    {
+     "code": "PS-RCS-PNS-SIGN",
+     "short": "FORM",
+     "text": "Enters u or f with the wrong sign (u without its minus sign, a convex mirror's f taken as negative, a concave mirror's f as positive), so v and everything after it come out wrong"
+    },
+    {
+     "code": "PS-RCS-PNS-R",
+     "short": "FORM",
+     "text": "Uses the radius of curvature R in place of f (or 2R)"
+    },
+    {
+     "code": "PS-RCS-PNS-MINUS",
+     "short": "FORM",
+     "text": "Uses m = v/u without the minus sign, or reads a negative m as erect, so the image comes out erect when it is inverted or the other way round"
+    },
+    {
+     "code": "PS-RCS-PNS-READV",
+     "short": "CON",
+     "text": "Reads the sign of v the wrong way: a negative v as behind the mirror or virtual, a positive v as in front or real"
+    },
+    {
+     "code": "PS-RCS-PNS-SIZE",
+     "short": "CALC",
+     "text": "Finds the image height from the wrong ratio (hi = ho/m or ho x u/v), or reads the size of m the wrong way round ('three times as large' as m = 1/3, m = -0.5 as twice the height)"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The book's Example: an object 4 cm tall stands 25 cm in front of a concave mirror of focal length 15 cm (v = -37.5 cm). Which describes the image fully?",
+     "hint": "Use m = -v/u and hi = m x ho, then read the signs.",
+     "check": "isclose(1/(-1/15 + 1/25), -37.5) and isclose(-(-37.5)/(-25)*4, -6)",
+     "opts": [
+      [
+       "37.5 cm behind, virtual, erect, 6 cm tall",
+       "PS-RCS-PNS-READV"
+      ],
+      [
+       "37.5 cm in front, real, inverted, 6 cm tall",
+       null
+      ],
+      [
+       "37.5 cm in front, real, erect, 6 cm tall",
+       "PS-RCS-PNS-MINUS"
+      ],
+      [
+       "37.5 cm in front, real, inverted, about 2.7 cm tall",
+       "PS-RCS-PNS-SIZE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "An object 2 cm tall stands 30 cm in front of a concave mirror of focal length 20 cm. Which describes the image?",
+     "hint": "f = -20 cm, u = -30 cm. Find v, then m and hi.",
+     "check": "isclose(1/(-1/20 + 1/30), -60) and isclose(-(-60)/(-30)*2, -4) and isclose(1/(-1/20 - 1/30), -12)",
+     "opts": [
+      [
+       "60 cm in front, real, inverted, 4 cm tall",
+       null
+      ],
+      [
+       "12 cm in front, real, about 0.8 cm tall",
+       "PS-RCS-PNS-SIGN"
+      ],
+      [
+       "60 cm in front, real, erect, 4 cm tall",
+       "PS-RCS-PNS-MINUS"
+      ],
+      [
+       "60 cm in front, real, inverted, 1 cm tall",
+       "PS-RCS-PNS-SIZE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "For a concave mirror the formula gives v = -20 cm and m = -0.5. Which describes the image?",
+     "hint": "Read v for the position, the sign of m for up or down, and its size for the height.",
+     "opts": [
+      [
+       "20 cm behind, virtual, inverted, half the height of the object",
+       "PS-RCS-PNS-READV"
+      ],
+      [
+       "20 cm in front, real, inverted, twice the height of the object",
+       "PS-RCS-PNS-SIZE"
+      ],
+      [
+       "20 cm in front, real, erect, half the height of the object",
+       "PS-RCS-PNS-MINUS"
+      ],
+      [
+       "20 cm in front, real, inverted, half the height of the object",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "An object 4 cm tall stands 40 cm in front of a concave mirror of radius of curvature 40 cm. Which describes the image?",
+     "hint": "f = R/2 = 20 cm, so the object is at C.",
+     "check": "isclose(1/(-1/20 + 1/40), -40) and isclose(-(-40)/(-40)*4, -4)",
+     "opts": [
+      [
+       "At infinity: the object is at the focus",
+       "PS-RCS-PNS-R"
+      ],
+      [
+       "About 13.3 cm in front, about 1.3 cm tall",
+       "PS-RCS-PNS-SIGN"
+      ],
+      [
+       "40 cm in front, real, inverted, 4 cm tall",
+       null
+      ],
+      [
+       "40 cm in front, real, erect, 4 cm tall",
+       "PS-RCS-PNS-MINUS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "An object 3 cm tall stands 10 cm in front of a convex mirror of focal length 10 cm. Which describes the image?",
+     "hint": "For a convex mirror f = +10 cm; u = -10 cm.",
+     "check": "isclose(1/(1/10 + 1/10), 5) and isclose(-5/(-10)*3, 1.5)",
+     "opts": [
+      [
+       "5 cm behind, virtual, erect, 1.5 cm tall",
+       null
+      ],
+      [
+       "At infinity, because 1/v comes out as 0",
+       "PS-RCS-PNS-SIGN"
+      ],
+      [
+       "5 cm in front, real, erect, 1.5 cm tall",
+       "PS-RCS-PNS-READV"
+      ],
+      [
+       "5 cm behind, virtual, inverted, 1.5 cm tall",
+       "PS-RCS-PNS-MINUS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Higher Order item 1 (p. 18): convex mirror, R = 3 m, bus 5 m away. Find the position, nature and size of the image.",
+     "hint": "f = +1.5 m. Find v, then m = -v/u.",
+     "check": "isclose(1/(1/1.5 + 1/5), 15/13) and isclose(-(15/13)/(-5), 3/13) and isclose(1/(1/3 + 1/5), 1.875) and isclose(1.875/5, 0.375)",
+     "opts": [
+      [
+       "About 1.88 m behind, virtual, erect, 0.375 of the bus's height",
+       "PS-RCS-PNS-R"
+      ],
+      [
+       "About 1.15 m behind, virtual, inverted, about 0.23 of the bus's height",
+       "PS-RCS-PNS-MINUS"
+      ],
+      [
+       "About 1.15 m behind, virtual, erect, 13/3 (about 4.3) times the bus's height",
+       "PS-RCS-PNS-SIZE"
+      ],
+      [
+       "About 1.15 m behind, virtual, erect, 3/13 (about 0.23) of the bus's height",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Application item 1 (p. 17) with an object 2 cm tall: the object is 10 cm in front of a concave mirror of radius of curvature 8 cm. Describe the image.",
+     "hint": "f = -4 cm, u = -10 cm. Find v, then m and hi.",
+     "check": "isclose(1/(-1/4 + 1/10), -20/3) and isclose(-(-20/3)/(-10)*2, -4/3) and isclose(1/(-1/8 + 1/10), -40)",
+     "opts": [
+      [
+       "40 cm in front, real, inverted, 8 cm tall",
+       "PS-RCS-PNS-R"
+      ],
+      [
+       "About 6.7 cm in front, real, inverted, 3 cm tall",
+       "PS-RCS-PNS-SIZE"
+      ],
+      [
+       "About 6.7 cm in front, real, inverted, about 1.3 cm tall",
+       null
+      ],
+      [
+       "About 6.7 cm behind, virtual, erect, about 1.3 cm tall",
+       "PS-RCS-PNS-READV"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "An object 2 cm tall stands 10 cm in front of a concave mirror of focal length 15 cm. Describe the image.",
+     "hint": "The object is inside F. Find v with f = -15 cm and u = -10 cm, and watch its sign.",
+     "check": "isclose(1/(-1/15 + 1/10), 30) and isclose(-30/(-10)*2, 6) and isclose(1/(-1/15 - 1/10), -6)",
+     "opts": [
+      [
+       "30 cm behind, virtual, erect, 6 cm tall",
+       null
+      ],
+      [
+       "6 cm in front of the mirror, real",
+       "PS-RCS-PNS-SIGN"
+      ],
+      [
+       "30 cm in front, real, erect, 6 cm tall",
+       "PS-RCS-PNS-READV"
+      ],
+      [
+       "30 cm behind, virtual, inverted, 6 cm tall",
+       "PS-RCS-PNS-MINUS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "An object 3 cm tall stands 45 cm in front of a concave mirror of radius of curvature 30 cm. Describe the image.",
+     "hint": "f = -15 cm. The object is beyond C.",
+     "check": "isclose(1/(-1/15 + 1/45), -22.5) and isclose(-(-22.5)/(-45)*3, -1.5) and isclose(1/(-1/30 + 1/45), -90)",
+     "opts": [
+      [
+       "90 cm in front, real, inverted, 6 cm tall",
+       "PS-RCS-PNS-R"
+      ],
+      [
+       "22.5 cm in front, real, inverted, 1.5 cm tall",
+       null
+      ],
+      [
+       "22.5 cm in front, real, inverted, 6 cm tall",
+       "PS-RCS-PNS-SIZE"
+      ],
+      [
+       "22.5 cm in front, real, erect, 1.5 cm tall",
+       "PS-RCS-PNS-MINUS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A concave mirror of focal length 12 cm must give a real image three times as tall as the object. Where must the object be, and where is the image?",
+     "hint": "A real image of one mirror is inverted, so m = -3 and v = 3u. Put this into the formula.",
+     "check": "isclose(1/(1/(3*-16) + 1/(-16)), -12) and isclose(1/(1/24 + 1/(-8)), -12) and isclose(1/(1/(-16) + 1/(-48)), -12)",
+     "opts": [
+      [
+       "Object 8 cm in front; image 24 cm behind the mirror",
+       "PS-RCS-PNS-MINUS"
+      ],
+      [
+       "Object 48 cm in front; image 16 cm in front",
+       "PS-RCS-PNS-SIZE"
+      ],
+      [
+       "Object 16 cm in front; image 48 cm in front",
+       null
+      ],
+      [
+       "Object 16 cm in front; image 48 cm behind the mirror, virtual",
+       "PS-RCS-PNS-READV"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Anil works Higher Order item 1 (convex mirror, R = 3 m, bus at 5 m): f = -1.5 m, u = -5 m, so v = -15/7 m and m is about -0.43; a real, inverted image 2.14 m in front. Judge his work.",
+     "hint": "Check the first step: where is a convex mirror's F?",
+     "check": "isclose(1/(-1/1.5 + 1/5), -15/7) and isclose(1/(1/1.5 + 1/5), 15/13) and isclose(-(15/13)/(-5), 3/13) and isclose(1/(-1/3 + 1/5), -7.5)",
+     "opts": [
+      [
+       "Right: every step follows the formula, so the image is real and inverted",
+       "PS-RCS-PNS-SIGN"
+      ],
+      [
+       "Wrong only at the end: v = -15/7 m means 2.14 m behind, virtual",
+       "PS-RCS-PNS-READV"
+      ],
+      [
+       "Wrong: f should be -3 m, the radius, which gives v = -7.5 m",
+       "PS-RCS-PNS-R"
+      ],
+      [
+       "Wrong at the start: f = +1.5 m, so v is about +1.15 m and m about +0.23",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "An object 2 cm tall stands 25 cm in front of a concave mirror of focal length 10 cm. Lata finds v = -50/3 cm and m = -2/3, then writes hi = ho/m = -3 cm: a real, inverted image 3 cm tall, 16.7 cm in front. Judge her work.",
+     "hint": "Check each step. Which way round is hi = m x ho?",
+     "check": "isclose(1/(-1/10 + 1/25), -50/3) and isclose(-(-50/3)/(-25), -2/3) and isclose(-2/3*2, -4/3)",
+     "opts": [
+      [
+       "Right: hi = ho/m is the way to find the height",
+       "PS-RCS-PNS-SIZE"
+      ],
+      [
+       "Wrong only in the size: hi = m x ho = -4/3 cm, about 1.3 cm",
+       null
+      ],
+      [
+       "Wrong: with m = v/u = +2/3 the image is erect",
+       "PS-RCS-PNS-MINUS"
+      ],
+      [
+       "Wrong: a negative v means behind the mirror, so it is virtual",
+       "PS-RCS-PNS-READV"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
