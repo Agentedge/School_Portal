@@ -66,9 +66,9 @@ suggested experiments and projects (p. 106).
 | C | 9 | 5.4a | The prism and its angles; Lab Activity, the d against i1 graph, minimum deviation (pp. 91-94) | 12 questions drafted |
 | C | 10 | 5.4b | Angle relations: r1 + r2 = A, A + d = i1 + i2, i1 = i2 and r1 = A/2 at minimum deviation (pp. 94-95; Application item 3) | 12 questions drafted |
 | C | 11 | 5.4c | n = sin((A + D)/2) / sin(A/2): Example 2 (pp. 95-96; Reflections item 3) | 12 questions drafted |
-| D | 12 | 5.5a | Dispersion: Activities 3 and 4, VIBGYOR, red least and violet most deviated (pp. 96-97) | to do |
-| D | 13 | 5.5b | Why dispersion happens: index falls with wavelength, frequency unchanged, v = frequency x wavelength (pp. 97-98; Reflections item 6; MCQ 3) | to do |
-| D | 14 | 5.6a | Rainbow: Activity 5, the drop, 40 and 42 degrees, the cone, red outermost (pp. 99-100; Reflections items 4, 5) | to do |
+| D | 12 | 5.5a | Dispersion: Activities 3 and 4, VIBGYOR, red least and violet most deviated (pp. 96-97) | 12 questions drafted |
+| D | 13 | 5.5b | Why dispersion happens: index falls with wavelength, frequency unchanged, v = frequency x wavelength (pp. 97-98; Reflections item 6; MCQ 3) | 12 questions drafted |
+| D | 14 | 5.6a | Rainbow: Activity 5, the drop, 40 and 42 degrees, the cone, red outermost (pp. 99-100; Reflections items 4, 5) | 12 questions drafted |
 | E | 15 | 5.7a | Scattering: meaning, blue sky, white sky, Activity 6, red sun at sunrise and sunset (pp. 101-103; Reflections item 7; MCQ 6) | to do |
 
 Not used: the opening questions (answered by the chapter); Multiple choice item 1 (perceived size: the book prints
@@ -248,3 +248,61 @@ For a teacher (A PERSON MUST LOOK):
 5. Multiple choice item 4 and Application item 1 are not used because they depend on figures.
 6. Questions that show each other's answers must not share a quiz: 5.4a q2, q3 and q10 (the definitions of A and d);
    5.4b q2 and q11 (the minimum deviation condition); 5.4c q2, q4 and q10 (Example 2); 5.4c q5 and q9 (D = 60).
+
+## Block D briefs
+
+Textbook facts used (pp. 96-100, 104-106): Activity 3: in a dark room, a prism near a white wall, a thin wooden plank
+with a small hole between the prism and a white light source, so a narrow beam falls on one face; turn the prism a
+little until a coloured image shows on the wall. Activity 4: a mirror placed at an angle in a tray of water, white
+light sent through the water onto it, colours seen on a white card above the water (the book asks for their names and
+gives no list). The colours are violet, indigo, blue, green, yellow, orange and red (VIBGYOR); red is deviated least
+and violet most; the splitting of white light into colours is dispersion. Ray theory cannot explain it; white light is
+a collection of waves of different wavelengths, violet shortest, red longest. In vacuum all colours have the same
+speed; in a medium the speed depends on the wavelength; the refractive index (speed in vacuum / speed in the medium)
+falls as the wavelength rises, so red, with a low index, bends least; each colour takes its own least-time path
+(Fermat). The frequency is set by the source and does not change in a medium, so light keeps its colour; the wavelength
+changes; v = frequency x wavelength. Rainbow: Activity 5 (sun's rays on your back, water sprayed through a finger over
+the end of a tube, colours on a white wall); in a drop: refraction near the top surface (dispersion, violet bent most),
+total internal reflection at the far side, refraction on leaving (the angle between red and violet widens); the angle
+between the sunbeam and the light sent back runs from 0 to about 42 degrees and the bright rainbow is near the largest
+angle; red at 42, violet at 40, the other colours between; each drop sends out every colour but the eye gets one
+colour from a drop: to see red look at a higher drop, and the red from a drop that sends you violet goes elsewhere,
+possibly below the eye; the rainbow is a cone with its tip at the eye, red outermost, violet innermost.
+Reflections item 6 (wavelength L1 from n1 into n2) and Multiple choice item 3 (which does not change on refraction):
+no answers printed.
+
+Core ideas and must-knows:
+- 5.5a: white light is a mix of colours; a prism (or water and a mirror) separates them because each colour is
+  deviated by a different angle; VIBGYOR in order; red least, violet most; the narrow beam and the dark room.
+- 5.5b: violet has the shortest wavelength and red the longest; the index falls as the wavelength rises, so red is
+  fastest in glass and bends least; on refraction the frequency stays, the speed and the wavelength change together;
+  L2 = n1 x L1 / n2; a one-colour light keeps its colour.
+- 5.6a: the sun behind you; refraction, total internal reflection, refraction; red 42 and violet 40 degrees to the
+  sunbeam; one colour per drop reaches one eye; a cone with its tip at the eye, red outermost.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch05_blockD.json` (6 for 5.5a, 8 for 5.5b and
+5.6a), each with its detailed code and the Physical Science short code.
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 106 of 108; both worked out:
+- 5.5b q1 B ("its speed" does not change) keeps FREQ, whose description now covers the speed or wavelength of a ray
+  staying the same in a new medium; 5.5b q9 B (speed stays the same) moved from VACUUM to FREQ for the same reason,
+  and VACUUM now speaks only of colours in vacuum or inside one medium.
+- 5.5b q2 C (yellow as shortest) was tagged NONE: WAVEL now covers a middle colour taken as either end.
+- From the agents' notes: 5.5b q3 D carried two mistakes and now carries WAVEL only; the right options of 5.5a q9,
+  5.5b q7 and q10 and 5.6a q12 were shortened so they no longer stand out by length.
+- The eight changed questions were solved and tagged again by a third pair of agents (8 of 8; 24 of 24).
+
+For a teacher (A PERSON MUST LOOK):
+1. The book prints no answers for Reflections items 4 to 6 or Multiple choice item 3; 5.5b q1 (frequency) and 5.5b q10
+   (L2 = n1 x L1 / n2) are worked out from what the book says on pp. 98-100.
+2. The book gives no wavelengths, speeds or refractive indices for single colours. Every number in 5.5b q4, q8, q9,
+   q11 and q12 is ours (3 x 10^8 m/s, 600 nm, glass 1.5, speeds 1.98 and 1.96 x 10^8 m/s).
+3. The book does not say how the colours lie on the wall in Activity 3, and gives no result for Activity 4 beyond
+   "colours". 5.5a q11 (spot X) and q12 (a card held close to the prism) are reasoned from "each colour is deviated
+   differently"; they are not in the book.
+4. 5.6a q11 (the drop at 42 degrees is higher) rests on the book's "to see red, look at a drop higher in the sky".
+   The Think and discuss item (a rainbow seen from an aeroplane) has no printed answer and is not used.
+5. Questions that show each other's answers must not share a quiz: 5.5a q2, q6 and q11 (red least, violet most);
+   5.5a q7 and q8 (the place of yellow); 5.5b q4 and q12 (6 x 10^-7 m); 5.5b q8 and q10 (the wavelength rule);
+   5.5b q5, q6 and q11 (red has the lowest index and is fastest in glass); 5.6a q2, q8 and q11 (40 and 42 degrees);
+   5.6a q1 and q9 (the sun behind you); 5.6a q5 and q6 (the two refractions).
