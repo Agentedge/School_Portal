@@ -450,7 +450,7 @@ For a teacher to confirm from the printed book:
 - Easy tests: Exercise 8.3 items 1, 6 and 3, Example 8, altitudes 3 and 5.
 - Medium tests: a median from 100 and 64, the mid-point triangle of 64, altitudes from 50 and 18, the step of the proof.
 - Hard tests: mid-points twice, judging Ramu, x from 16 and 25.
-- Named mistakes: NOSQ, NOROOT, INVERT, MIDPT, CONGR, ONLYSIDES.
+- Named mistakes: NOSQ, NOROOT, INVERT, MIDPT, CONGR, ONLYSIDES, WHYSIM (added at the back-check: a wrong reason for the altitude triangles being similar in the proof of Theorem 8.6).
 
 ### 8.5c Parallel lines and trapeziums
 - Core idea: a line parallel to a side cuts off a triangle similar to the whole, and in a trapezium the triangles on the parallel sides are similar, so their areas go with the squares of the matching lengths.
@@ -645,4 +645,17 @@ For a teacher to confirm from the printed book:
 - Description widened: 8.4f WHOLE now names taking the person's shadow as the distance from the post; this is 8.4f q10 C (2 ÷ 1.2, about 1.67 s), where the agent said NONE. Tag kept.
 - 8.4f q2 D ("the lamp post's shadow is 3.6 m longer"): tag ADD kept, though the agent said SUN. The option rests on a difference of the shadows, which is what ADD names; B and C already carry SUN.
 - 8.4f q12 A (16 m = 12 x 2/1.5): tag SUN kept, though the agent said INVERT. The ratio 2/1.5 is the right way up; the slip is using the morning shadow (12 m) as if it belonged to the later sun, which SUN names.
+
+### Block E (11 Dec 2026): tag check 96 of 108, 9 options or tags changed (the blind solve was done when the block was written)
+- New named mistake 8.5b WHYSIM (CON): a wrong reason in the proof of Theorem 8.6 (not seeing that ΔABM ~ ΔPQN by AA). Added because 8.5b q9 asks why AM/PN = AB/PQ and none of the listed mistakes leads to its wrong reasons; the agent said NONE for all three.
+- 8.5b q9 A (congruent), B (medians), C (equal areas): tags CONGR, MIDPT, CONGR to WHYSIM.
+- 8.5b q1 A (1 : 2): tag NOSQ to MIDPT. The question is about the triangle of mid-points, and MIDPT names thinking it has half the area; NOSQ in 8.5b is about altitudes and medians.
+- 8.5b q3 D ("altitudes equal, but sides may differ"): tag ONLYSIDES to CONGR. The option says similar triangles with equal areas need not be congruent, which CONGR names.
+- 8.5c q1 D: option "1 : 2" (upside down and not squared, two mistakes at once) replaced by "1 : 1" (HALF: the diagonals of a trapezium taken to bisect each other). Key unchanged (B, 4 : 1).
+- 8.5c q5 D: option "50 cm²" (45 + 5; no named mistake adds the two triangles) replaced by "5√3 cm² (about 8.66 cm²)" (NOROOT: a root where the square is needed). Key unchanged (C, 45 cm²); check line updated.
+- 8.5c q11 C: option "2/3 of the area" (upside down and not squared) replaced by "4/9 of the area" (INVERT only). Key unchanged (B); check line updated.
+- 8.5c q12 D (80 cm² = 90 - 10): tag PIECE to REST. 80 is the whole triangle less the small one, the part left over, which REST names; no piece of a side is used.
+- Description widened: 8.5b NOROOT now names taking the root where the square is needed; this is 8.5b q4 B ("the square root of the ratio of medians"), where the agent said NONE. Tag kept.
+- Description widened: 8.5c PIECE now names giving AP/PB when AP/AB is asked; this is 8.5c q7 C (AD/DB = 2), where the agent said NONE. Tag kept.
+- Description sharpened: 8.5c NOSQ now says it is for going from sides to areas. 8.5c q8 A (1 : 3): tag NOROOT kept, though the agent said NOSQ; the question goes from areas to lengths, which NOROOT names.
 
