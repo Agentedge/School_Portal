@@ -432,7 +432,7 @@
      "b": "Apply",
      "q": "Exercise 6.5 item 4 (iii): which term of the GP 1/3, 1/9, 1/27, ... is 1/2187?",
      "hint": "The nth term is (1/3)ⁿ, and 2187 = 3⁷.",
-     "check": "3**7 == 2187 and isclose(1/3*(1/3)**6, 1/2187) and 3**8 == 6561",
+     "check": "3**7 == 2187 and isclose(1/3*(1/3)**6, 1/2187) and isclose((1/3)**7, 1/2187) and isclose(1/3*(1/3)**(5+1), 1/2187)",
      "opts": [
       [
        "The 7th term",
@@ -444,11 +444,11 @@
       ],
       [
        "The 8th term",
-       "ALG-GP-WHICH-POWMATCH"
+       "ALG-GP-WHICH-DIVA"
       ],
       [
-       "It is not a term",
-       "ALG-GP-WHICH-NOTTERM"
+       "The 5th term",
+       "ALG-GP-WHICH-NPOW"
       ]
      ]
     },
@@ -656,7 +656,7 @@
      "b": "Evaluate",
      "q": "Ravi says: \"1024 is a term of the GP 2, 8, 32, ..., because 1024 is a power of 2.\" Judge this.",
      "hint": "Write out the terms: each is 4 times the one before it.",
-     "check": "[2*4**k for k in range(6)] == [2, 8, 32, 128, 512, 2048] and 512 < 1024 < 2048 and 4**5 == 1024",
+     "check": "[2*4**k for k in range(6)] == [2, 8, 32, 128, 512, 2048] and 512 < 1024 < 2048 and 4**5 == 1024 and 1024/2 == 512 and 4**4 == 256",
      "opts": [
       [
        "Right",
@@ -664,11 +664,11 @@
       ],
       [
        "Right: it is the 6th term",
-       "ALG-GP-WHICH-POWMATCH"
+       "ALG-GP-WHICH-DIVA"
       ],
       [
-       "Right: 1024 = 4⁵, so it is the 5th term",
-       "ALG-GP-WHICH-DIVA"
+       "Right: 1024 ÷ 2 = 512 = 4⁴, so it is the 5th term",
+       "ALG-GP-WHICH-POWMATCH"
       ],
       [
        "Wrong: the terms are 2, 8, 32, 128, 512, 2048, ...; 1024 lies between 512 and 2048, so it is not a term",
@@ -691,7 +691,7 @@
     {
      "code": "ALG-GP-TWO-SUBTR",
      "short": "CON",
-     "text": "Subtracts the two terms as in an AP instead of dividing them"
+     "text": "Works the GP as an AP: subtracts the two terms instead of dividing them, or adds r for each step instead of multiplying"
     },
     {
      "code": "ALG-GP-TWO-ROOTR",
@@ -701,7 +701,7 @@
     {
      "code": "ALG-GP-TWO-BACKA",
      "short": "STEP",
-     "text": "Goes back to the first term wrongly: takes the given term as a, or divides by the wrong power of r"
+     "text": "Goes back to the first term wrongly: takes the given term as a, divides by the wrong power of r, or multiplies by the power of r instead of dividing"
     },
     {
      "code": "ALG-GP-TWO-INVR",
@@ -750,7 +750,7 @@
      "b": "Apply",
      "q": "Example 22: a₃ = 24 and a₆ = 192, so r = 2. Find the first term a.",
      "hint": "a₃ = ar², so a = 24 ÷ 2².",
-     "check": "6*2**2 == 24 and 24/2**3 == 3 and 24/2 == 12 and isclose(24/(1/2)**2, 96)",
+     "check": "6*2**2 == 24 and 24/2**3 == 3 and 24/2 == 12 and 24*2**2 == 96",
      "opts": [
       [
        "3",
@@ -766,7 +766,7 @@
       ],
       [
        "96",
-       "ALG-GP-TWO-INVR"
+       "ALG-GP-TWO-BACKA"
       ]
      ]
     },
@@ -886,7 +886,7 @@
       ],
       [
        "27/8, 9/4, 3/2, 1, ...",
-       "ALG-GP-TWO-STEPS"
+       "ALG-GP-TWO-BACKA"
       ],
       [
        "9/4, 3/2, 1, 2/3, ...",
@@ -924,7 +924,7 @@
      "b": "Apply",
      "q": "Exercise 6.5 item 7: the GPs 162, 54, 18, ... and 2/81, 2/27, 2/9, ... have equal nth terms. Find n.",
      "hint": "162 × (1/3)ⁿ⁻¹ = (2/81) × 3ⁿ⁻¹ gives 3²⁽ⁿ⁻¹⁾ = 162 × 81 ÷ 2 = 6561 = 3⁸.",
-     "check": "isclose(162*(1/3)**4, 2) and isclose(2/81*3**4, 2) and 162*81//2 == 6561 and 3**8 == 6561 and not isclose(162*(1/3)**3, 2/81*3**3)",
+     "check": "isclose(162*(1/3)**4, 2) and isclose(2/81*3**4, 2) and 162*81//2 == 6561 and 3**8 == 6561 and not isclose(162*(1/3)**3, 2/81*3**3) and isclose(162*2/81, 4)",
      "opts": [
       [
        "5",
@@ -939,8 +939,8 @@
        "ALG-GP-TWO-EQUAL"
       ],
       [
-       "No such n: both GPs grow",
-       "ALG-GP-TWO-INVR"
+       "No such n: (3ⁿ⁻¹)² would have to be 162 × 2/81 = 4, which is not a power of 3",
+       "ALG-GP-TWO-FRACDIV"
       ]
      ]
     },

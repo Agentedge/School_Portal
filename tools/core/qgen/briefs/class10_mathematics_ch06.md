@@ -608,3 +608,14 @@ For a teacher to confirm from the printed book:
 - 6.5b q4: reworded from "which list is NOT a GP?" to "which list is a GP?", because each wrong option (a real GP) needed the same mistake, DIFF, which also rejects the right answer, so no option pointed to one mistake. Options now 1, 4, 9, 16 (PATTERN), 3, 6, 9, 12 (DIFF: equal differences), 4, 20, 100, 500 (correct, ratios 5, 5, 5) and 2, 4, 12, 48 (ONERATIO: first ratio 2 only). 1, 4, 9, 16 and 4, 20, 100, 500 are the book's Do This lists; 3, 6, 9, 12 and 2, 4, 12, 48 are our own. Solved again: only 4, 20, 100, 500 has equal ratios. Check line changed to match.
 - Description widened: 6.5a FRACR now names a fraction term as well as a fraction ratio; this is 6.5a q4 D (a = 1/4), where the agent said NONE. Tag kept.
 - Description widened: 6.5b FRAC now names rounding an awkward quotient to a whole number; this is 6.5b q8 B (r = 10 from 555 ÷ 55 = 10.09), where the agent said PATTERN. Tag kept: C already carries PATTERN, and the value 10 comes from the rounded division.
+
+### Block F (11 Dec 2026): tag check 100 of 108, 7 options or tags changed (the blind solve was done when the block was written)
+- 6.6b q3 C (the 8th term): tag POWMATCH to DIVA. It is (1/3)ⁿ⁻¹ = 1/2187 with a left out, so n - 1 = 7 and n = 8; 2187 = 3⁷ is the right power.
+- 6.6b q12 B ("Right: it is the 6th term"): tag POWMATCH to DIVA. It is 4ⁿ⁻¹ = 1024 = 4⁵ with a left out, so n = 6.
+- 6.6c q2 D (96): tag INVR to BACKA. r = 2 is given; 96 is 24 × 2², multiplying by r² in place of dividing on the way back to a.
+- 6.6c q7 C (27/8, 9/4, 3/2, 1, ...): tag STEPS to BACKA. It is a₄ divided by r⁴, a wrong power of r on the way back to a, the same as 6.6c q2 A.
+- 6.6b q3 D: option "It is not a term" (NOTTERM names the opposite slip; no named mistake) replaced by "The 5th term" (NPOW: arⁿ⁺¹ = 1/2187 gives (1/3)ⁿ⁺² = (1/3)⁷). Check line changed to match.
+- 6.6b q12 C: option "1024 = 4⁵, so it is the 5th term" (needs a left out and the + 1 lost together) replaced by "1024 ÷ 2 = 512 = 4⁴, so it is the 5th term" (POWMATCH: 512 written as 4⁴, which is 256). Check line extended.
+- 6.6c q9 D: option "No such n: both GPs grow" (no single named mistake) replaced by "No such n: (3ⁿ⁻¹)² would have to be 162 × 2/81 = 4, which is not a power of 3" (FRACDIV: multiplying by 2/81 in place of dividing). Check line extended.
+- Description widened: 6.6c BACKA now names multiplying by the power of r in place of dividing (6.6c q2 D).
+- Description widened: 6.6c SUBTR now names adding r for each step, working the GP as an AP; this is 6.6c q4 D (200 = 192 + 4 × 2), where the agent said NONE. Tag kept.
