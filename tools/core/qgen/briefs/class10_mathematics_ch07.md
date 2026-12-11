@@ -576,3 +576,9 @@ For a teacher to confirm from the printed book:
 - 7.6a q5 C: option "(1.6, 0.8), (3.2, 1.6) and (4.8, 2.4)" (fifths of AB; no named mistake) replaced by "(1.6, 0.8), (8/3, 4/3) and (24/7, 12/7)" (FRAC: the ratios 1 : 4, 2 : 4 and 3 : 4). Check line changed to match.
 - 7.6a q12 B: option "A point of trisection, because it is one of the points inside AB" (no named mistake) replaced by "The point of trisection, because a segment has only one point of trisection and it lies in the middle" (ONEPT).
 - 7.6a q12 C: option "The point of trisection nearer to B, because two parts lie before it" (no named mistake) replaced by "The point that divides AB in 1 : 2, because AP is half of AB" (FRAC).
+
+### Block D (11 Dec 2026): tag check 104 of 108, 1 option or tag changed (the blind solve was done when the block was written)
+- 7.6b q12 D ("P: 1 : 1; Q: 1 : 1; all three are mid-points"): tag SIGN to MIDPT. It takes every point as the mid-point; no sign is involved.
+- Description widened: 7.7a RATIO now names thinking the ratio changes from triangle to triangle; this is 7.7a q2 D ("each median in a different ratio"), where the agent said NONE. Tag kept: the question asks only for the ratio, so every wrong option is this one mistake.
+- Description widened: 7.7a BACK now names forgetting to double a mid-point (not only to treble a centroid) before taking away a known point; this is 7.7a q12 A (C = D - B = (-2, -2)), where the agent said NONE. Tag kept.
+- Description widened: 7.7b NAME now names equal diagonals, or two equal sides next to each other, taken to prove a parallelogram; these are 7.7b q1 A and B, where the agent said NONE. Tags kept.
