@@ -51,9 +51,9 @@ Application of concepts item 2 is printed "The magnification product by a mirror
 | D | 11 | 1.6a | Derivation of the mirror formula: similar triangles, uv = uf + vf (pp. 12-13) | 12 questions drafted |
 | D | 12 | 1.7a | Sign convention: distances from the pole, direction of the incident light, heights up or down (p. 14; MCQ 8) | 12 questions drafted |
 | D | 13 | 1.6b | Using 1/f = 1/v + 1/u to find the image distance for a concave mirror (Example pp. 14-15; Application item 1) | 12 questions drafted |
-| E | 14 | 1.6c | Finding the object distance or the focal length; convex mirror calculations (MCQ 7; HOT item 1) | to do |
-| E | 15 | 1.8a | Magnification m = hi/ho = -v/u: what its sign and size say (p. 14; MCQ 4; Application item 2) | to do |
-| E | 16 | 1.8b | Position, nature and size of the image together (Example pp. 14-15; Application item 1; HOT item 1; MCQ 9) | to do |
+| E | 14 | 1.6c | Finding the object distance or the focal length; convex mirror calculations (MCQ 7; HOT item 1) | 12 questions drafted |
+| E | 15 | 1.8a | Magnification m = hi/ho = -v/u: what its sign and size say (p. 14; MCQ 4; Application item 2) | 12 questions drafted |
+| E | 16 | 1.8b | Position, nature and size of the image together (Example pp. 14-15; Application item 1; HOT item 1; MCQ 9) | 12 questions drafted |
 
 Not used: the opening questions on p. 1 (answered by the chapter), Application of concepts item 3 (guess the
 consequences: no single answer), the suggested experiments and projects.
@@ -281,3 +281,59 @@ For a teacher to confirm from the printed book:
 4. 1.6a questions 7, 10 and 11 use the derivation's lengths (no signs) to test the algebra, as the book does before it
    mentions signs; 1.6a question 11 checks Table 2's row "object at C, image at C".
 5. Every number in Block D outside the Example and the two book items is ours.
+
+## Block E briefs
+
+Textbook facts used (pp. 11-19): the mirror formula 1/f = 1/v + 1/u, to be used with the sign convention (pp. 13-14);
+the three sign rules (p. 14); magnification "m = height of image (hi) / height of object (ho)" and "in all cases it can
+be shown that m = - image distance (v) / object distance (u)"; "Calculate the magnifications with the information you
+have in table-2, for all the five cases" (p. 14); the Example: f = -15 cm, u = -25 cm, ho = +4 cm, v = -37.5 cm, the
+screen 37.5 cm from the pole, the image real, hi = -6 cm, inverted and enlarged (pp. 14-15); What we have learnt:
+1/f = 1/v + 1/u and m = size of image / size of object = -v/u (p. 16); a convex mirror's image is erect, diminished,
+virtual, between P and F (pp. 11-12); Application item 1 (object 10 cm, concave, R = 8 cm), item 2 ("The magnification
+product by a mirror is +1. What does it mean?"), Higher Order item 1 (convex rear-view mirror, R = 3 m, bus at 5 m:
+position, nature and size), MCQ item 4 (which represent m: v/u, -v/u, hi/ho and a fourth that is garbled online),
+MCQ item 7 (concave, R = 15 cm, image at 30 cm: object distance; options 15, 10, 30, 7.5 cm) (pp. 17-19).
+
+Core ideas and must-knows:
+- 1.6c: 1/u = 1/f - 1/v and 1/f = 1/v + 1/u with every value signed; f = R/2; a convex mirror's f is positive, and
+  its v always comes out positive and smaller than f (behind the mirror, between P and F); a virtual image of a
+  concave mirror has a positive v.
+- 1.8a: m = hi/ho = -v/u; the sign of m says up or down (negative: inverted; positive: erect) and its size says how
+  many times as tall; m = +1 is an erect image of the same size; hi = m x ho.
+- 1.8b: find v, then m, then hi, and read all three: v for the position and real or virtual, m's sign for erect or
+  inverted, its size for enlarged or diminished. For one mirror, real goes with inverted and virtual with erect.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch01_blockE.json` (5 for each topic), each with
+its detailed code and the Physical Science short code.
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 105 of 108; all 3 fixed:
+- 1.6c question 4, option "12 cm behind, real" fitted both the sign-reading mistake and the convex-mirror rule; it is
+  now "12 cm in front of the mirror and virtual" (the sign read the wrong way only).
+- 1.8a question 1, option "hi minus ho" is now tagged as the m-and-height mix-up (m taken as hi - ho), and that
+  mistake's description says so.
+- 1.8a question 11, option D now shows its working (hi = ho/m = ho/2), the m-and-height mistake.
+The solver's give-aways were fixed: in 1.6c question 11, 1.8a question 11 and 1.8b question 11 the right option was the
+only one with working or the longest; the wrong options now carry their working too. 1.6c question 12's hint now says
+F is behind a convex mirror. The whole block was then tagged again by a third agent: 108 of 108. After that, two
+mistake descriptions were widened to match its notes (1.6c: u = v - f; 1.8b: m = -0.5 read as twice the height),
+checked by us only.
+Kept with a reason: several 1.8a options carry two slips at once (for example "+2/3" is the ratio upside down and
+without the minus sign); each is tagged with the slip that sets its number. 1.6c question 3 option "-12 cm" needs two
+sign slips (f taken as negative and u without its minus sign); it is still the sign mistake. 1.8a questions 2 and 3
+have two wrong options with the same mistake: the answer space is small.
+
+For a teacher to confirm from the printed book:
+1. The book never says in words what the sign or the size of m means; Application item 2 asks it. The answer used
+   (same size, erect) and every "negative m means inverted" step are worked out from the height rule and the Example.
+2. MCQ item 4's fourth expression is garbled online (probably ho/hi). 1.8a question 2 is our own pair question and
+   does not quote it.
+3. No answers are printed for MCQ 7, Application item 1 or Higher Order item 1. The answers used: MCQ 7, u = -10 cm
+   (10 cm, option b); Application item 1, v = -20/3 cm (about 6.7 cm in front), real, inverted, m = -2/3; Higher Order
+   item 1, v = +15/13 m (about 1.15 m behind), virtual, erect, m = +3/13 (about 0.23). The book gives no height for the
+   bus, so its size is given as a fraction of the bus's height.
+4. Five questions use the bus of Higher Order item 1 (1.6c questions 6 and 11, 1.8a question 8, 1.8b questions 6
+   and 11), and 1.8b question 7 uses Application item 1 again with our own height of 2 cm. Do not serve these in the
+   same quiz.
+5. 1.6c question 12 and 1.8b question 5 put the object 10 cm from a convex mirror of focal length 10 cm; the object is
+   not "at F" (F is behind the mirror). Every other number in Block E is ours.
