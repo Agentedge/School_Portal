@@ -20,7 +20,7 @@
     {
      "code": "ALG-QUAD-SQRT-HALVE",
      "short": "CE",
-     "text": "Halves or doubles the number instead of taking its square root: from x² = 9 takes 4.5"
+     "text": "Halves, doubles or squares the number instead of taking its square root: from x² = 9 takes 4.5 or 81"
     },
     {
      "code": "ALG-QUAD-SQRT-SIGNP",
@@ -30,7 +30,7 @@
     {
      "code": "ALG-QUAD-SQRT-ROOTP",
      "short": "STEP",
-     "text": "Handles the bracket wrongly: forgets to take the root of the right side, treats (x + 2)² as x² + 4, or reads the values of x + 2 as the values of x"
+     "text": "Handles the bracket wrongly: forgets to take the root of the right side, treats (x + 2)² as x² + 4, reads the values of x + 2 as the values of x, or gives minus the known root as the other root, as if the equation were x² = k"
     },
     {
      "code": "ALG-QUAD-SQRT-KEEPNEG",
@@ -214,7 +214,7 @@
        "ALG-QUAD-SQRT-ONEROOT"
       ],
       [
-       "Because one line finds x and the other line finds 2",
+       "Because (x + 2)² is x² + 4, which has two terms",
        "ALG-QUAD-SQRT-ROOTP"
       ],
       [
@@ -315,7 +315,7 @@
       ],
       [
        "Wrong only at the end: -√5 must be left out, so x = √5",
-       "ALG-QUAD-SQRT-KEEPNEG"
+       "ALG-QUAD-SQRT-ONEROOT"
       ],
       [
        "Wrong: x + 2 = 3 is the only line needed, so the only root is 1",
@@ -511,8 +511,8 @@
        "ALG-QUAD-PSQ-SIGN"
       ],
       [
-       "Because 4 is the coefficient of x, and the coefficient goes on each side",
-       "ALG-QUAD-PSQ-NOHALF"
+       "Because 4 + 4 = 8 is the number that completes the square of x² + 4x",
+       "ALG-QUAD-PSQ-DOUBLE"
       ]
      ]
     },
@@ -596,15 +596,15 @@
      "b": "Analyze",
      "q": "x² + bx + 49 is a perfect square, and b is positive. What is b?",
      "hint": "49 is the square of half of b. So half of b is 7.",
-     "check": "all((x + 7)**2 == x*x + 14*x + 49 for x in range(-6, 7)) and 7*7 - 4*49 != 0 and 49*49 - 4*49 != 0 and 98*98 - 4*49 != 0",
+     "check": "all((x + 7)**2 == x*x + 14*x + 49 for x in range(-6, 7)) and 7*7 - 4*49 != 0 and 3.5*3.5 - 4*49 != 0 and 98*98 - 4*49 != 0",
      "opts": [
       [
        "7",
        "ALG-QUAD-PSQ-NOHALF"
       ],
       [
-       "49",
-       "ALG-QUAD-PSQ-NOSQUARE"
+       "3.5",
+       "ALG-QUAD-PSQ-DOUBLE"
       ],
       [
        "14",
@@ -612,7 +612,7 @@
       ],
       [
        "98",
-       "ALG-QUAD-PSQ-DOUBLE"
+       "ALG-QUAD-PSQ-NOSQUARE"
       ]
      ]
     },
@@ -766,8 +766,8 @@
        "ALG-QUAD-CSQ-CONST"
       ],
       [
-       "x² + 9 = -10x",
-       "ALG-QUAD-CSQ-CONST"
+       "x² - 10x + 25 = -9",
+       "ALG-QUAD-CSQ-ADD"
       ],
       [
        "x² - 10x = 0",
@@ -999,8 +999,8 @@
        "ALG-QUAD-CSQ-CONST"
       ],
       [
-       "b = -4 and c = -5",
-       "ALG-QUAD-CSQ-ADD"
+       "b = -8 and c = 16",
+       "ALG-QUAD-CSQ-CONST"
       ]
      ]
     },
@@ -1083,8 +1083,8 @@
        null
       ],
       [
-       "Because x itself can never be negative",
-       "ALG-QUAD-NOREAL-NEGROOT"
+       "The book is wrong: x = -1 makes it negative",
+       "ALG-QUAD-NOREAL-NEGSQ"
       ],
       [
        "Because the bracket has a plus sign inside it",
@@ -1176,7 +1176,7 @@
      "opts": [
       [
        "71/64",
-       "ALG-QUAD-NOREAL-SIGN"
+       "ALG-QUAD-NOREAL-CALC"
       ],
       [
        "89/64",
@@ -1271,7 +1271,7 @@
      "b": "Analyze",
      "q": "Complete the square in x² - 6x + 10 = 0 and in x² - 6x + 8 = 0. Which of the two equations has real roots?",
      "hint": "Both begin x² - 6x, so move the constant and add 9 to both sides in each. Then look at the sign of the right side.",
-     "check": "all((x - 3)**2 + 1 == x*x - 6*x + 10 for x in range(-6, 7)) and all((x - 3)**2 - 1 == x*x - 6*x + 8 for x in range(-6, 7)) and 16 - 24 + 8 == 0 and 4 - 12 + 8 == 0",
+     "check": "all((x - 3)**2 + 1 == x*x - 6*x + 10 for x in range(-6, 7)) and all((x - 3)**2 - 1 == x*x - 6*x + 8 for x in range(-6, 7)) and 16 - 24 + 8 == 0 and 10 + 9 == 19 and 8 + 9 == 17 and 4 - 12 + 8 == 0",
      "opts": [
       [
        "Only x² - 6x + 8 = 0; its roots are 4 and 2",
@@ -1286,7 +1286,7 @@
        "ALG-QUAD-NOREAL-LOOKS"
       ],
       [
-       "Only x² - 6x + 10 = 0",
+       "Both: they give (x - 3)² = 19 and (x - 3)² = 17",
        "ALG-QUAD-NOREAL-SIGN"
       ]
      ]
@@ -1346,10 +1346,10 @@
      "b": "Analyze",
      "q": "Completing the square in x² + 6x + c = 0 gives (x + 3)² = 9 - c. For which values of c does the equation have no real roots?",
      "hint": "There are no real roots when the right side, 9 - c, is negative.",
-     "check": "all((x + 3)**2 - (9 - c) == x*x + 6*x + c for x in range(-5, 6) for c in range(-5, 15)) and 9 - 10 < 0 and 9 - 8 > 0 and 9 - 9 == 0 and 9 - 1 > 0",
+     "check": "all((x + 3)**2 - (9 - c) == x*x + 6*x + c for x in range(-5, 6) for c in range(-5, 15)) and 9 - 10 < 0 and 9 - 8 > 0 and 9 - 9 == 0 and 9 - 1 > 0 and 9 + (-10) < 0",
      "opts": [
       [
-       "Every c less than 9",
+       "Every c less than -9",
        "ALG-QUAD-NOREAL-SIGN"
       ],
       [
@@ -1478,7 +1478,7 @@
       ],
       [
        "The square of b/2",
-       "ALG-QUAD-FORM-DERIV"
+       "ALG-QUAD-FORM-DENOM"
       ]
      ]
     },
@@ -1523,7 +1523,7 @@
       ],
       [
        "Use + when b is positive and - when b is negative",
-       "ALG-QUAD-FORM-MINUSB"
+       "ALG-QUAD-FORM-ONEROOT"
       ],
       [
        "The two roots are the same number, once with + and once with -",
@@ -1548,7 +1548,7 @@
       ],
       [
        "(b² - ac)/(4a²)",
-       "ALG-QUAD-FORM-DERIV"
+       "ALG-QUAD-FORM-DISC"
       ],
       [
        "(b² - 4ac)/(4a²)",
@@ -1685,7 +1685,7 @@
      "b": "Analyze",
      "q": "For a quadratic equation with a = 1, the formula gives x = (6 ± √8)/2. Which equation is it?",
      "hint": "-b = 6 gives b. Then b² - 4c = 8 gives c.",
-     "check": "36 - 4*7 == 8 and 36 + 4*7 != 8 and 36 - 4*8 != 8 and isclose(((6 + sqrt(8))/2)**2 - 6*((6 + sqrt(8))/2) + 7, 0, abs_tol=1e-9) and abs(((6 + sqrt(8))/2)**2 + 6*((6 + sqrt(8))/2) + 7) > 1",
+     "check": "36 - 4*7 == 8 and 36 + 4*7 != 8 and 36 - 28 == 8 and isclose(((6 + sqrt(8))/2)**2 - 6*((6 + sqrt(8))/2) + 7, 0, abs_tol=1e-9) and abs(((6 + sqrt(8))/2)**2 + 6*((6 + sqrt(8))/2) + 7) > 1",
      "opts": [
       [
        "x² + 6x + 7 = 0",
@@ -1700,7 +1700,7 @@
        "ALG-QUAD-FORM-DISC"
       ],
       [
-       "x² - 6x + 8 = 0",
+       "x² - 6x + 28 = 0",
        "ALG-QUAD-FORM-DISC"
       ]
      ]
