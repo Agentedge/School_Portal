@@ -35,7 +35,7 @@
     {
      "code": "ALG-LINEQ-COUNTS-ADDCMP",
      "short": "CON",
-     "text": "Adds the two numbers when the story compares them, or compares them when the story gives a total"
+     "text": "Adds the two numbers where the story multiplies or compares them, or compares them when the story gives a total"
     },
     {
      "code": "ALG-LINEQ-COUNTS-COUNTVAL",
@@ -68,8 +68,8 @@
        "ALG-LINEQ-COUNTS-ADDCMP"
       ],
       [
-       "The number of bees is two less than twice the number of flowers",
-       "ALG-LINEQ-COUNTS-ONECOND"
+       "The number of bees is equal to the number of flowers",
+       "ALG-LINEQ-COUNTS-LEFTSIDE"
       ]
      ]
     },
@@ -94,7 +94,7 @@
       ],
       [
        "7",
-       "ALG-LINEQ-COUNTS-LEFTSIDE"
+       "ALG-LINEQ-COUNTS-EMPTY"
       ]
      ]
     },
@@ -260,8 +260,8 @@
        "ALG-LINEQ-COUNTS-ONECOND"
       ],
       [
-       "The first condition fails: with 2 bees and 1 flower no bee is left over",
-       "ALG-LINEQ-COUNTS-ARITH"
+       "The first condition fails: one bee left over means there is one more flower than bees",
+       "ALG-LINEQ-COUNTS-LEFTSIDE"
       ],
       [
        "Only the first condition was checked. Two bees on the one flower leave no flower empty, so the second condition fails",
@@ -278,14 +278,14 @@
      "b": "Analyze",
      "q": "In another garden there are 6 bees. When one bee sits on each flower, some bees are left over. When two bees sit on each flower, one flower is left empty. How many flowers are there, and how many bees were left over the first time?",
      "hint": "Use the second condition first: 6 = 2 × (flowers - 1).",
-     "check": "6 == 2*(4 - 1) and 6 - 4 == 2 and 6 == 2*3 and 6 - 3 == 3 and 6 + 4 == 10",
+     "check": "6 == 2*(4 - 1) and 6 - 4 == 2 and 6 == 2*3 and 6 - 3 == 3 and 6 + 4 == 10 and 5 + 1 == 6 and 6 != 2*(5 - 1)",
      "opts": [
       [
        "3 flowers, and 3 bees were left over",
        "ALG-LINEQ-COUNTS-EMPTY"
       ],
       [
-       "4 flowers, and 1 bee was left over",
+       "5 flowers, and 1 bee was left over",
        "ALG-LINEQ-COUNTS-ONECOND"
       ],
       [
@@ -420,7 +420,7 @@
      "check": "(10 + 2)*(6 - 1) == 10*6 and 12*7 == 84 and 2*(12 + 5) == 34 and 2*(10 + 6) == 32",
      "opts": [
       [
-       "10 + 6 = 16, half of the perimeter 32",
+       "10 + 6 = 16, half of the perimeter 32, so the other condition of the story holds",
        "ALG-LINEQ-PRICERECT-ONECOND"
       ],
       [
@@ -557,7 +557,7 @@
       ],
       [
        "l - 2b = 20",
-       "ALG-LINEQ-PRICERECT-EXPAND"
+       "ALG-LINEQ-PRICERECT-DIRECTION"
       ]
      ]
     },
@@ -706,7 +706,7 @@
     {
      "code": "ALG-LINEQ-SUBEXP-NOBRACKET",
      "short": "CE",
-     "text": "Does not multiply the whole expression: writes 2(2x - 5) as 4x - 5, or multiplies only one side of an equation"
+     "text": "Does not multiply every term: writes 2(2x - 5) as 4x - 5, or multiplies only one side or only some terms of an equation"
     },
     {
      "code": "ALG-LINEQ-SUBEXP-NODIV",
@@ -716,7 +716,7 @@
     {
      "code": "ALG-LINEQ-SUBEXP-ORDER",
      "short": "STEP",
-     "text": "Does not know the order of the steps: starts by adding the equations or by checking, or mixes this method up with another"
+     "text": "Does not know the order of the steps: thinks equation (1) must always be used first, starts by adding the equations or by checking, or mixes this method up with another"
     },
     {
      "code": "ALG-LINEQ-SUBEXP-PURPOSE",
@@ -918,8 +918,8 @@
        null
       ],
       [
-       "x = 3 at once, so the second equation is not needed",
-       "ALG-LINEQ-SUBEXP-ORDER"
+       "5 = 5, so x and y can be anything: the substitution method does not work for this pair",
+       "ALG-LINEQ-SUBEXP-PURPOSE"
       ]
      ]
     },
@@ -964,7 +964,7 @@
       ],
       [
        "2x - 11 + 3x = 5",
-       "ALG-LINEQ-SUBEXP-NODIV"
+       "ALG-LINEQ-SUBEXP-NOBRACKET"
       ],
       [
        "4x - 11 + 3x = 10",
@@ -1037,7 +1037,7 @@
     {
      "code": "ALG-LINEQ-SUBSOL-HALF",
      "short": "STEP",
-     "text": "Stops half way: finds one variable only, or uses the value of one variable for the other as well"
+     "text": "Stops half way: finds or checks one variable only, or uses the value of one variable for the other as well"
     },
     {
      "code": "ALG-LINEQ-SUBSOL-SWAP",
@@ -1160,15 +1160,15 @@
      "b": "Apply",
      "q": "Solve by substitution: 3x - 5y = -1 and x - y = -1.",
      "hint": "x = y - 1. Then 3(y - 1) - 5y = -1.",
-     "check": "3*(-2) - 5*(-1) == -1 and (-2) - (-1) == -1 and 3*3 - 5*2 == -1 and 3 - 2 != -1 and 3*2 - 5*1 != -1 and 3*(-1) - 5*(-2) != -1",
+     "check": "3*(-2) - 5*(-1) == -1 and (-2) - (-1) == -1 and 3*3 - 5*2 == -1 and 3 - 2 != -1 and 3*(-1) - 5*(-1) != -1 and 3*(-1) - 5*(-2) != -1",
      "opts": [
       [
        "x = 3, y = 2",
-       "ALG-LINEQ-SUBSOL-NOCHECK"
+       "ALG-LINEQ-SUBSOL-SIGN"
       ],
       [
-       "x = 2, y = 1",
-       "ALG-LINEQ-SUBSOL-SIGN"
+       "x = -1, y = -1",
+       "ALG-LINEQ-SUBSOL-HALF"
       ],
       [
        "x = -1, y = -2",
@@ -1201,7 +1201,7 @@
       ],
       [
        "x = -5, y = 2",
-       "ALG-LINEQ-SUBSOL-NOCHECK"
+       "ALG-LINEQ-SUBSOL-SIGN"
       ]
      ]
     },
@@ -1272,7 +1272,7 @@
       ],
       [
        "x = 1, y = 1",
-       "ALG-LINEQ-SUBSOL-NOCHECK"
+       "ALG-LINEQ-SUBSOL-CALC"
       ],
       [
        "x = 3/4, y = 3/4",
