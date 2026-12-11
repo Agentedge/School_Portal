@@ -357,3 +357,17 @@ For a teacher to confirm from the printed book:
    had a wrong option that was really a right expansion in a different order (replaced); 11.5a question 5 now names
    the identity; 11.5b question 6 now says the angle is acute; some wrong options of judgement questions were
    lengthened. The changed options were checked again here, not by the agent.
+
+
+## Back-check
+
+### Block A (11 Dec 2026): tag check 119 of 144, 10 options or tags changed (the blind solve was done when the block was written)
+- 11.1a q4 A (XY) and C (YZ), called the hypotenuse when looking at Z: tag HYPMOVE to HYP, as in q1 B and C (a shorter side called the hypotenuse). 11.1a q4 D ("no side, because Z is an end of XZ"): tag HYP to HYPMOVE, as in q1 D; HYPMOVE now names a hypotenuse that is lost for the other angle.
+- 11.1a q10 A (PQ for the opposite side of P): tag OTHER to SWAP, the slip on the angle asked.
+- 11.2a q1 D (1 cm = 4 - 3 for the hypotenuse): tag DIFF to HYPLEN, which names subtracting the legs.
+- 11.2a q4 D ("not similar, because ACQ is bigger"): tag SIZE to EQSIDE: it takes similar to mean the same size.
+- 11.2.1a q7 A: option "cos Z = 8/17 and tan X = 15/8" (8/17 is both sin Z and cos X, so SWAPSC and OTHERANG fit alike) replaced by "cos Z = 17/15 and tan X = 15/8" (HYPOVER). Key unchanged (C).
+- 11.2.1b q6 D: option "13/5" (sec A; no named mistake turns sin A / cos A into it) replaced by "It has no value: tan A, like sin A and cos A, cannot be more than 1" (SIZE). Key unchanged (B, 12/5); check line updated.
+- 11.2.1b q7 C: option "12/5" (cot A; no named mistake leads from sec A to it) replaced by "There is no such angle: sec A, like cos A, cannot be more than 1" (SIZE). Key unchanged (D, 12/13); check line updated.
+- 11.2.1b q12 C ("she only wrote it upside down: sin A = 2/3"): tag NOFLIP to SIZE. The option accepts a leg longer than the hypotenuse; turning the fraction over is not the reciprocal slip NOFLIP names.
+- Descriptions widened or sharpened, tags kept: 11.1a SWAP is the slip on the angle asked and OTHER the mix-up between the two acute angles (a side that keeps its name for both, or is no side of the other); so q3 A (BC and AB for angle C, the answer for angle A in q2 carried over) and q11 A (AB "adjacent to both acute angles") keep OTHER, though the agent said SWAP: in a right triangle the swapped sides of one acute angle are always the sides of the other, so the option text decides. q6 D and q10 C keep OTHER (agent NONE). 11.1a LADDER now names "nothing changes" and "both the same way" (q5 C, D; q7 A, D; q12 D; agent NONE). 11.2a ONESIDE now names an angle growing in step with a side (q7 B, q8 D, q12 D keep ONESIDE, though the agent said SIZE; SIZE now names only a different size giving a different ratio or angle). 11.2.1a SINTAN now names a leg over a leg for cos (q3 D, 8/15; agent NONE). 11.2.1b SIZE now names tan, sec or cosec taken to be less than 1 (q8 B and D keep SIZE; the agent said NOFLIP and NONE).

@@ -15,7 +15,7 @@
     {
      "code": "TRIG-SIDE-SWAP",
      "short": "CON",
-     "text": "Swaps the opposite side and the adjacent side of the angle"
+     "text": "Swaps the opposite side and the adjacent side of the angle asked"
     },
     {
      "code": "TRIG-SIDE-HYP",
@@ -25,17 +25,17 @@
     {
      "code": "TRIG-SIDE-OTHER",
      "short": "CON",
-     "text": "Names the sides as seen from the other acute angle"
+     "text": "Mixes up the two acute angles: carries the sides of one acute angle over to the other unchanged, says a side keeps its name for both angles, or thinks a side named for one angle is no side of the other"
     },
     {
      "code": "TRIG-SIDE-HYPMOVE",
      "short": "CON",
-     "text": "Thinks the hypotenuse changes when the other acute angle is looked at"
+     "text": "Thinks the hypotenuse changes, or is lost, when the other acute angle is looked at"
     },
     {
      "code": "TRIG-SIDE-LADDER",
      "short": "CON",
-     "text": "Gets the wrong way round how the height and the distance on the ground change when the ladder's angle changes"
+     "text": "Gets wrong how the ladder's angle, the height on the wall and the distance on the ground change together: the wrong way round, both the same way, or nothing changes (or nothing can be told) because the ladder's length is fixed"
     }
    ],
    "questions": [
@@ -119,7 +119,7 @@
      "opts": [
       [
        "XY",
-       "TRIG-SIDE-HYPMOVE"
+       "TRIG-SIDE-HYP"
       ],
       [
        "XZ",
@@ -127,11 +127,11 @@
       ],
       [
        "YZ",
-       "TRIG-SIDE-HYPMOVE"
+       "TRIG-SIDE-HYP"
       ],
       [
        "No side, because Z is an end of XZ",
-       "TRIG-SIDE-HYP"
+       "TRIG-SIDE-HYPMOVE"
       ]
      ]
     },
@@ -266,7 +266,7 @@
      "opts": [
       [
        "PQ (5 cm)",
-       "TRIG-SIDE-OTHER"
+       "TRIG-SIDE-SWAP"
       ],
       [
        "PR (13 cm)",
@@ -342,7 +342,7 @@
     {
      "code": "TRIG-RAT-SIZE",
      "short": "CON",
-     "text": "Thinks the ratio of two sides changes when the right triangle is made bigger with the same angle"
+     "text": "Thinks the ratio of two sides changes when the right triangle is made bigger with the same angle, or that a different size means a different angle"
     },
     {
      "code": "TRIG-RAT-DIFF",
@@ -367,7 +367,7 @@
     {
      "code": "TRIG-RAT-ONESIDE",
      "short": "CON",
-     "text": "Thinks changing only one side keeps the shape, or that the ratio grows in step with one side"
+     "text": "Thinks changing only one side keeps the shape, or that the angle or the ratio grows in step with a side (twice the hypotenuse, twice the angle)"
     }
    ],
    "questions": [
@@ -392,7 +392,7 @@
       ],
       [
        "1 cm",
-       "TRIG-RAT-DIFF"
+       "TRIG-RAT-HYPLEN"
       ]
      ]
     },
@@ -465,7 +465,7 @@
       ],
       [
        "They are not similar, because ACQ is bigger",
-       "TRIG-RAT-SIZE"
+       "TRIG-RAT-EQSIDE"
       ]
      ]
     },
@@ -683,7 +683,7 @@
     {
      "code": "TRIG-DEF-SINTAN",
      "short": "CON",
-     "text": "Mixes up sin and tan: leaves out the hypotenuse for sin, or uses it for tan"
+     "text": "Mixes up sin or cos with tan: leaves out the hypotenuse (a leg over the other leg for sin or cos), or uses it for tan"
     },
     {
      "code": "TRIG-DEF-TANINV",
@@ -864,8 +864,8 @@
      "check": "8**2 + 15**2 == 17**2",
      "opts": [
       [
-       "cos Z = 8/17 and tan X = 15/8",
-       "TRIG-DEF-OTHERANG"
+       "cos Z = 17/15 and tan X = 15/8",
+       "TRIG-DEF-HYPOVER"
       ],
       [
        "cos Z = 15/17 and tan X = 8/15",
@@ -1025,7 +1025,7 @@
     {
      "code": "TRIG-REC-SIZE",
      "short": "CON",
-     "text": "Thinks sin or cos of an acute angle can be more than 1, forgetting that the hypotenuse is the longest side"
+     "text": "Gets wrong which ratios can be more than 1: thinks sin or cos of an acute angle can be more than 1 (forgetting that the hypotenuse is the longest side), or that tan, sec or cosec must be less than 1 like sin and cos"
     },
     {
      "code": "TRIG-REC-PRODUCT",
@@ -1165,7 +1165,7 @@
      "b": "Apply",
      "q": "Think and Discuss (p. 279): in a right triangle, sin A = 12/13 and cos A = 5/13. Find sin A / cos A, which is tan A.",
      "hint": "Divide: the 13s cancel.",
-     "check": "isclose((12/13)/(5/13), 12/5) and 12*5 == 60 and 13*13 == 169 and 5**2 + 12**2 == 13**2",
+     "check": "isclose((12/13)/(5/13), 12/5) and 12/5 > 1 and 12*5 == 60 and 13*13 == 169 and 5**2 + 12**2 == 13**2",
      "opts": [
       [
        "5/12",
@@ -1180,8 +1180,8 @@
        "TRIG-REC-PRODUCT"
       ],
       [
-       "13/5",
-       "TRIG-REC-PAIR"
+       "It has no value: tan A, like sin A and cos A, cannot be more than 1",
+       "TRIG-REC-SIZE"
       ]
      ]
     },
@@ -1190,7 +1190,7 @@
      "b": "Apply",
      "q": "For an acute angle A, sec A = 13/12. Find cos A.",
      "hint": "cos A = 1/sec A.",
-     "check": "isclose(1/(13/12), 12/13) and sqrt(13**2 - 12**2) == 5",
+     "check": "isclose(1/(13/12), 12/13) and 13/12 > 1 and sqrt(13**2 - 12**2) == 5",
      "opts": [
       [
        "13/12",
@@ -1201,8 +1201,8 @@
        "TRIG-REC-PAIR"
       ],
       [
-       "12/5",
-       "TRIG-REC-PAIR"
+       "There is no such angle: sec A, like cos A, cannot be more than 1",
+       "TRIG-REC-SIZE"
       ],
       [
        "12/13",
@@ -1326,7 +1326,7 @@
       ],
       [
        "She only wrote it upside down: sin A = 6/9 = 2/3",
-       "TRIG-REC-NOFLIP"
+       "TRIG-REC-SIZE"
       ],
       [
        "It is fine, because angle A is acute",
