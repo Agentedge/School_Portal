@@ -54,10 +54,10 @@ law from electron motion (p. 208, not used).
 | C | 7 | 9.2b | The battery: electrodes, electrolyte, chemical force and electric force, a constant potential difference, discharge (pp. 181-183) | 12 questions drafted |
 | C | 8 | 9.2c | Emf: the work of the chemical force on unit positive charge, its unit; the voltmeter in parallel; the dimming torch (pp. 183-184) | 12 questions drafted |
 | C | 9 | 9.3a | Ohm's law: the spoke activity, V/I constant, the statement, the straight-line graph (pp. 184-185) | 12 questions drafted |
-| D | 10 | 9.3b | V = IR and the ohm (1 ohm = 1 V/A): finding V, I or R (pp. 185-186) | to do |
-| D | 11 | 9.3c | Ohmic and non-ohmic materials, the LED, the limits of Ohm's law, what resistance is (pp. 185-186) | to do |
-| D | 12 | 9.4a | Electric shock: the body as a resistor, the 24 V and 240 V examples, Table 2 (pp. 186-187) | to do |
-| D | 13 | 9.4b | The path of least resistance; the bird on one wire (p. 187) | to do |
+| D | 10 | 9.3b | V = IR and the ohm (1 ohm = 1 V/A): finding V, I or R (pp. 185-186) | 12 questions drafted |
+| D | 11 | 9.3c | Ohmic and non-ohmic materials, the LED, the limits of Ohm's law, what resistance is (pp. 185-186) | 12 questions drafted |
+| D | 12 | 9.4a | Electric shock: the body as a resistor, the 24 V and 240 V examples, Table 2 (pp. 186-187) | 12 questions drafted |
+| D | 13 | 9.4b | The path of least resistance; the bird on one wire (p. 187) | 12 questions drafted |
 | E | 14 | 9.5a | Resistance and temperature: Activity 2, the multimeter (pp. 187-188) | to do |
 | E | 15 | 9.5b | Material, length and area: Activities 3 to 5, R = rho l/A (pp. 188-190) | to do |
 | E | 16 | 9.5c | Resistivity: its unit, what it depends on, conductivity, Table 3, working with R = rho l/A (pp. 190-191) | to do |
@@ -286,3 +286,80 @@ For a teacher (A PERSON MUST LOOK):
    force); 9.2c q1, q7 and q11 (the definition); 9.2c q2 and q12 (the volt); 9.2c q3, q5 and q8 (the voltmeter in
    parallel); 9.3a q1, q2 and q10 (constant temperature); 9.3a q3, q7 and q12 (the graphs); 9.3a q6 and q11 (the same
    readings); 9.3a q5, q8 and q9 (V/I).
+
+## Block D briefs
+
+Textbook facts used (pp. 185-188, 203-206): Ohm's law at constant temperature; V/I = R, V = IR, the unit the ohm,
+1 ohm = 1 V/A; materials that obey Ohm's law are ohmic (metals), those that do not are non-ohmic (the LED, whose V-I
+graph is a curve); the limits: for metal conductors the law holds only while the temperature and other physical
+conditions stay the same, resistance changes with temperature so the graph stops being straight, and the law does not
+apply to gaseous conductors or to semiconductors such as germanium and silicon; "What is resistance?" and "Is the value
+of resistance the same for all materials?": electrons collide with the fixed positive ions of the lattice, lose energy
+as heat and are accelerated again by the field; resistance is this obstruction to their motion and depends on the
+material; a material that offers resistance is a resistor; electric shock: the body is treated as a resistor, about
+100 ohm wet with salt water to 5,00,000 ohm very dry; a 24 V battery touched with dry fingers, body resistance
+1,00,000 ohm, gives 0.00024 A, very small, which does not affect the organs; a 240 V live wire gives 0.0024 A, which
+disturbs the functioning of the organs and is felt as a shock; if the current goes on, damaged tissue lowers the
+body's resistance and the current rises; Table 2: 0.001 A can be felt, 0.005 A painful, 0.010 A involuntary muscle
+contractions (spasms), 0.015 A loss of muscle control, 0.070 A through the heart serious, probably fatal if it lasts
+more than one second; a shock is the combined effect of potential difference, current and the body's resistance;
+current takes the path of low resistance, and the skin resists more than the organs inside; two parallel lines 240 V
+apart, a device across them carries a current, a bird on one line has both feet at the same potential, so there is no
+potential difference across it and no current. End of chapter: Reflections item 4 (how a shock occurs), Application
+item 7 (12 V, 1,00,000 ohm), Multiple choice item 7 (the current depends on both the potential difference and the
+resistance).
+
+Core ideas and must-knows:
+- 9.3b: V = IR and its two rearrangements; 1 ohm = 1 V/A; mA to A; at constant temperature R stays the same, so
+  doubling V doubles I; finding a missing reading from a known R.
+- 9.3c: ohmic and non-ohmic with the book's examples; reading readings for a constant V/I; the limits (temperature,
+  gases, semiconductors); resistance as collisions with the fixed ions, energy given out as heat, the electrons not used
+  up; resistance depends on the material.
+- 9.4a: the body as a resistor; wet and dry; I = V/R with Indian-grouped numbers; reading Table 2; the current rising as
+  tissue is damaged; the combined effect of V, I and R.
+- 9.4b: the path of low resistance; skin against organs; the bird on one line (no potential difference); a device or a
+  bird across both lines (240 V, a current).
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch09_blockD.json` (6, 7, 6 and 6 per topic), each
+with its detailed code and the Physical Science short code (CON, FORM, UNIT, CALC).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 48 of 48. Blind tagging 140 of 144; all 4 worked out:
+- 9.4a q8 ("the time alone", TABLE or ONE): retagged ONE, and ONE now covers "how long it lasts is all that matters".
+- 9.4a q11 ("100 V", NONE): now "100 V, as 0.001 A is the painful current" (TABLE: swaps two rows).
+- 9.4b q1 ("the shortest path, whatever its resistance", NONE): now "every path equally, whatever its resistance"
+  (HIGH).
+- 9.4b q10 ("both are right: dry feet and no potential difference each keep a bird safe on both lines", BOTH or FEET):
+  now "both are right, as a bird gets no current even when it touches both lines" (BOTH).
+- From the agents' notes: 9.3b q5's "doubles, and the resistance doubles too" contradicted itself (now "cannot be told,
+  as the resistance changes when V changes", RCHG); 9.3b q9's "always 5 V whatever the current" fitted no mistake well
+  (now "its resistance can also be written as 5 V", UNIT); 9.4a q1's option with two slips now has one (50,000 ohm);
+  LINE widened to "the 240 V between two lines taken as across a body on one line"; 9.4b q2's "the heart, so no current
+  ever passes" now "the heart, more than the skin" (SKIN).
+- The 14 changed or re-described questions were solved and tagged again by a second pair of agents: 14 of 14; 41 of 42.
+  The one left (9.4b q2 C, "the skin and the organs equally", HIGH or SKIN) was retagged SKIN with SKIN widened to "no
+  more than"; 9.4a q1 D now reads 5,00,000 ohm (not the 1,00,000 of the examples), ZERO's example was corrected and
+  9.4a q11's stem now says "needed to drive". These four questions went to a third pair: 4 of 4; 12 of 12.
+- Kept with a reason: 9.3b q1 and 9.4a q3 have three wrong options under one mistake (UNIT; TABLE), as the answer space
+  is one unit or one row of a table. 9.3b q3 (50 V) and q6 (1.5 ohm) are POW slips (0.5 read as 5; 200 mA as 2 A).
+  9.3c q6 C ("resistance is set by the battery") is CAUSE; SAME also fits loosely.
+
+For a teacher (A PERSON MUST LOOK):
+1. The book gives the body's range as 100 to 5,00,000 ohm and then uses 1,00,000 ohm for dry fingers in both examples;
+   the questions follow the book. "The skin resists more than the organs inside" and "the current takes the path of low
+   resistance" are read from the notes of p. 187; a solving agent asked that this be checked on the printed page (9.4b
+   q2 and q7 rest on it).
+2. The book does not discuss a bird or a person touching both lines. 9.4b q8, q10 and q12 work it out from the book's
+   own reason (a potential difference across the body); 9.4b q8's 10,000 ohm for a bird is ours. No question says it is
+   safe for a person to touch a live wire.
+3. 9.4a q7 (240 V with 100 ohm wet skin, 2.4 A), q10 (tissue down to 2,000 ohm, 0.12 A), q11 (500 V for 0.005 A) and
+   q12 (24 V with wet skin, 0.24 A) are our numbers built on the book's values; the book prints only the 24 V and 240 V
+   examples. Application item 7 (12 V) has no printed answer (0.00012 A here).
+4. Reflections item 6 (the potential at A) needs its figure and is not used. Multiple choice item 7 is covered by
+   9.3b's questions on V = IR but not asked word for word.
+5. The 9.3b and 9.3c readings and resistances are ours; the book prints no worked V = IR example.
+6. Questions that show each other's answers must not share a quiz: 9.3b q1, q9 and q11 (1 ohm = 1 V/A); 9.3b q5, q7
+   and q10 (R fixed when V changes); 9.3b q6 and q12 (mA to A); 9.3c q1, q2 and q3 (ohmic, non-ohmic, the limits);
+   9.3c q3 and q9 (germanium); 9.3c q4, q5, q10 and q12 (what resistance is); 9.3c q7 and q11 (constant V/I); 9.4a q2,
+   q4 and q12 (the 24 V example); 9.4a q6, q7 and q10 (the 240 V wire); 9.4a q3, q10 and q11 (Table 2); 9.4a q8 and q12
+   (the combined effect); 9.4b q3, q4, q9 and q10 (one line, no potential difference); 9.4b q5, q8, q10 and q12 (both
+   lines); 9.4b q1, q6 and q11 (the path of low resistance); 9.4b q2 and q7 (skin and organs).
