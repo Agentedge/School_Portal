@@ -307,3 +307,12 @@ For a teacher to confirm from the printed book:
 - 9.3c q6 D (10/√3 cm): tag HALF kept, though the agent said TRIG. It is 5 ÷ sin 60°, the 60° not halved; cos 30° happens to give the same number.
 - 9.3c q10 C (120°): tag SUPP kept, though the agent said TRIG. 120° is ∠AOB, the supplement, given for the angle at P; using cos for sin happens to give it too, and q10 D (about 53°, tan) is the TRIG option.
 - 9.3d q2 C ("AB is a diameter of the bigger circle"): tag RADII kept, though the agent said BISECT. The slip is the wrong circle for the chord; RADII's description now names it.
+
+### Block D (11 Dec 2026): tag check 135 of 144, 5 options or tags changed (the blind solve was done when the block was written)
+- 9.4a q1 D ("AB is a sector"): tag SECTOR to CHORD, which names calling a chord a region.
+- 9.4a q2 D: option "the major sector" (two mistakes at once: sector and major) replaced by "a semicircle" (MINMAJ: a part called a semicircle when the chord is not a diameter). Key unchanged (C).
+- 9.4a q3 D ("a segment is the smaller part and a sector the larger part"): tag MINMAJ to SECTOR. It takes the major segment for a sector.
+- 9.4a q8 C ("every chord passes through the centre"): tag CHORD to MINMAJ, which now names thinking every chord is a diameter.
+- 9.4.1a q3 C: option "154 cm²" (both the whole circle, FULL, and the diameter used as radius, DIAM, give it) replaced by "9.625 cm²" (DIAM only: the given radius halved). Key unchanged (A, 38.5 cm²); check line updated.
+- Descriptions widened, tags kept where the agent said NONE: 9.4a CHORD now names calling the secant a tangent (q1 B); 9.4.1c RADIUS now names doubling a given radius (q4 D, 35 cm², a quadrant of radius 7); 9.4.1c SPLIT-PARTS now names giving the part taken away as the answer (q5 D, 38.5 cm²).
+- 9.4.1b q10 D (239.088 cm²): tag TRI-ADD kept, though the agent said NONE. It is the circle less (sector + triangle): the minor segment found by adding the triangle, then taken from the circle correctly.

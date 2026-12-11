@@ -15,12 +15,12 @@
     {
      "code": "GEO-SEG-TERM-CHORD",
      "short": "CON",
-     "text": "Mixes up the secant (the whole line), the chord (the segment AB inside the circle) and the arc, or calls a chord a region"
+     "text": "Mixes up the names of the lines and pieces: calls the secant (the whole line) a tangent or a chord, the chord (the segment AB inside the circle) a secant or an arc, or calls a chord a region"
     },
     {
      "code": "GEO-SEG-TERM-MINMAJ",
      "short": "CON",
-     "text": "Swaps the minor and the major segment, or forgets that a diameter gives two equal semicircles"
+     "text": "Swaps the minor and the major segment, or mixes up segments with semicircles: thinks every chord is a diameter, or calls a part a semicircle when the chord is not a diameter"
     },
     {
      "code": "GEO-SEG-TERM-SECTOR",
@@ -69,7 +69,7 @@
       ],
       [
        "The line is a secant; AB is a sector.",
-       "GEO-SEG-TERM-SECTOR"
+       "GEO-SEG-TERM-CHORD"
       ]
      ]
     },
@@ -92,8 +92,8 @@
        null
       ],
       [
-       "The major sector",
-       "GEO-SEG-TERM-SECTOR"
+       "A semicircle",
+       "GEO-SEG-TERM-MINMAJ"
       ]
      ]
     },
@@ -117,7 +117,7 @@
       ],
       [
        "A segment is the smaller part cut off by a chord and a sector is the larger part cut off by the same chord.",
-       "GEO-SEG-TERM-MINMAJ"
+       "GEO-SEG-TERM-SECTOR"
       ]
      ]
     },
@@ -237,7 +237,7 @@
       ],
       [
        "The centre lies on the chord, because every chord passes through the centre.",
-       "GEO-SEG-TERM-CHORD"
+       "GEO-SEG-TERM-MINMAJ"
       ],
       [
        "The part with the centre is a sector, not a segment.",
@@ -443,7 +443,7 @@
      "b": "Apply",
      "q": "Do This item 1 (iv): find the area of a sector of angle 90° in a circle of radius 7 cm. (Use pi = 22/7.)",
      "hint": "90° is a quarter of a full turn.",
-     "check": "isclose(90/360*22/7*49, 38.5) and isclose(90/180*22/7*49, 77) and isclose(90/360*22/7*14**2, 154) and isclose(90/360*2*22/7*7, 11)",
+     "check": "isclose(90/360*22/7*49, 38.5) and isclose(90/180*22/7*49, 77) and isclose(90/360*22/7*3.5**2, 9.625) and isclose(90/360*2*22/7*7, 11)",
      "opts": [
       [
        "38.5 cm²",
@@ -454,7 +454,7 @@
        "GEO-SEC-AREA-180"
       ],
       [
-       "154 cm²",
+       "9.625 cm²",
        "GEO-SEC-AREA-DIAM"
       ],
       [
@@ -1034,7 +1034,7 @@
     {
      "code": "GEO-CMB-SPLIT-PARTS",
      "short": "CON",
-     "text": "Adds a part that should be taken away, or leaves out a part that should be taken away"
+     "text": "Adds a part that should be taken away, leaves out a part that should be taken away, or gives the part taken away as the answer"
     },
     {
      "code": "GEO-CMB-COUNT",
@@ -1044,7 +1044,7 @@
     {
      "code": "GEO-CMB-RADIUS",
      "short": "CE",
-     "text": "Uses a diameter or a full side as the radius, or the wrong segment as a radius"
+     "text": "Uses a diameter or a full side as the radius, doubles a radius that is given, or uses the wrong segment as a radius"
     },
     {
      "code": "GEO-CMB-RIGHT",
