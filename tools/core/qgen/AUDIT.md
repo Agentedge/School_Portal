@@ -61,7 +61,7 @@ so the run does both checks on it; on every other block it does the tag check on
 | Mathematics | 9 Tangents and Secants to a Circle | C | `class10_mathematics_ch09_blockC.json` | 36 | 108 | tags | checked (tags 87 of 108 agree; 11 fixed) |
 | Mathematics | 9 Tangents and Secants to a Circle | D | `class10_mathematics_ch09_blockD.json` | 48 | 144 | tags | checked (tags 135 of 144 agree; 5 fixed) |
 | Mathematics | 10 Mensuration | A | `class10_mathematics_ch10_blockA.json` | 72 | 216 | tags | checked (tags 189 of 216 agree; 7 fixed) |
-| Mathematics | 10 Mensuration | B | `class10_mathematics_ch10_blockB.json` | 48 | 144 | tags | to do |
+| Mathematics | 10 Mensuration | B | `class10_mathematics_ch10_blockB.json` | 48 | 144 | tags | checked (tags 137 of 144 agree; 3 fixed) |
 | Mathematics | 10 Mensuration | C | `class10_mathematics_ch10_blockC.json` | 48 | 144 | tags | to do |
 | Mathematics | 10 Mensuration | D | `class10_mathematics_ch10_blockD.json` | 60 | 180 | tags | to do |
 | Mathematics | 11 Trigonometry | A | `class10_mathematics_ch11_blockA.json` | 48 | 144 | tags | to do |
@@ -75,6 +75,7 @@ so the run does both checks on it; on every other block it does the tag check on
 
 ## Run log (newest first; one line per block: date, block, results, what was fixed, anything a person must look at)
 
+- 2026-12-11: Maths Ch 10 Block B. Tag check 137 of 144; 3 options or tags changed: 1 tag corrected, 2 options replaced (10.2c q6, q10; keys unchanged); 5 descriptions widened or sharpened; 4 tags kept with reasons. Nothing for a person beyond the usual teacher review.
 - 2026-12-11: Maths Ch 10 Block A. Tag check 189 of 216; 7 options or tags changed: 4 tags corrected, 3 options replaced (10.1c q1, 10.1f q2, q4; keys unchanged); 12 descriptions widened or sharpened; 3 tags kept with reasons. Nothing for a person beyond the usual teacher review.
 - 2026-12-11: Maths Ch 9 Block D. Tag check 135 of 144; 5 options or tags changed: 3 tags corrected, 2 options replaced (9.4a q2, 9.4.1a q3; keys unchanged); 4 descriptions widened; 1 tag kept with a reason. Chapter 9 is now fully back-checked. Nothing for a person beyond the usual teacher review.
 - 2026-12-11: Maths Ch 9 Block C. Tag check 87 of 108; 11 options or tags changed: 5 tags corrected, 6 options replaced (9.3d q9, q12; 9.3e q1, q2, q7, q8; keys unchanged); 10 descriptions widened; 3 tags kept with reasons. Nothing for a person beyond the usual teacher review.

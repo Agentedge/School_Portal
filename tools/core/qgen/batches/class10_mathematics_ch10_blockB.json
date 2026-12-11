@@ -15,7 +15,7 @@
     {
      "code": "MEN-JOIN-ADD-TSA",
      "short": "CON",
-     "text": "Adds the total surface areas of the parts, counting the faces that are joined and hidden (or takes away only one of the two hidden faces)"
+     "text": "In working out a surface, adds the total surface areas of the parts, counting the faces that are joined and hidden (or takes away only one of the two hidden faces)"
     },
     {
      "code": "MEN-JOIN-DROP-FACE",
@@ -25,7 +25,7 @@
     {
      "code": "MEN-JOIN-VOL-RULE",
      "short": "CON",
-     "text": "Mixes up the two rules: thinks volumes lose the joined part, or that surfaces add just as volumes do"
+     "text": "Holds the wrong rule: says surfaces of joined solids simply add just as volumes do (so joining hides nothing and the difference is zero), or thinks volumes lose the joined part"
     },
     {
      "code": "MEN-JOIN-PART-MISS",
@@ -831,15 +831,15 @@
      "b": "Apply",
      "q": "Exercise 10.2 item 3 (p. 259): a capsule is 14 mm long from end to end and 5 mm thick. Find its surface area. (Use pi = 22/7.)",
      "hint": "Cylinder part 9 mm long, r = 2.5 mm: 2 pi r(9) + 4 pi r².",
-     "check": "isclose(2*22/7*2.5*9 + 4*22/7*2.5**2, 220) and isclose(2*22/7*2.5*14 + 4*22/7*2.5**2, 298.57, abs_tol=0.01) and isclose(220 + 2*22/7*2.5**2, 259.29, abs_tol=0.01) and isclose(2*22/7*2.5*9 + 2*22/7*2.5**2, 180.71, abs_tol=0.01)",
+     "check": "isclose(2*22/7*2.5*9 + 4*22/7*2.5**2, 220) and isclose(2*22/7*2.5*14 + 4*22/7*2.5**2, 298.57, abs_tol=0.01) and isclose(2*22/7*5*(14 - 10) + 4*22/7*5**2, 440) and isclose(2*22/7*2.5*9 + 2*22/7*2.5**2, 180.71, abs_tol=0.01)",
      "opts": [
       [
        "About 298.57 mm²",
        "MEN-CAP-LEN"
       ],
       [
-       "About 259.29 mm²",
-       "MEN-CAP-ENDS"
+       "440 mm²",
+       "MEN-CAP-DIAM"
       ],
       [
        "About 180.71 mm²",
@@ -931,15 +931,15 @@
      "b": "Analyze",
      "q": "A capsule of radius 3.5 mm (a cylinder with a hemisphere at each end) has surface area 352 mm². Find its length from end to end. (Use pi = 22/7.)",
      "hint": "Work backwards: 2 pi r h + 4 pi r² = 22h + 154 = 352 gives the cylinder part; then add the two radii.",
-     "check": "isclose(2*22/7*3.5, 22) and isclose(4*22/7*3.5**2, 154) and isclose((352 - 154)/22 + 7, 16) and isclose((352 - 154)/22, 9) and isclose((352 - 154 - 77)/22 + 7, 12.5) and isclose((352 - 77)/22 + 7, 19.5)",
+     "check": "isclose(2*22/7*3.5, 22) and isclose(4*22/7*3.5**2, 154) and isclose((352 - 154)/22 + 7, 16) and isclose((352 - 154)/22, 9) and isclose((352 - 154)/22 + 2*7, 23) and isclose((352 - 77)/22 + 7, 19.5)",
      "opts": [
       [
        "9 mm",
        "MEN-CAP-LEN"
       ],
       [
-       "12.5 mm",
-       "MEN-CAP-ENDS"
+       "23 mm",
+       "MEN-CAP-DIAM"
       ],
       [
        "16 mm",
@@ -1016,17 +1016,17 @@
     {
      "code": "MEN-CUT-HOLLOW",
      "short": "CON",
-     "text": "For a hollow scooped out, only takes away the flat circle and forgets the curved hollow, or adds the hollow without taking away the circle"
+     "text": "For a hollow scooped out, only takes away the flat circle and forgets the curved hollow, adds the hollow without taking away the circle, or takes the curved hollow to be no bigger than the flat circle (pi r² in place of 2 pi r²)"
     },
     {
      "code": "MEN-CUT-FACES",
      "short": "STEP",
-     "text": "Gets the faces wrong: counts faces that are joined or scooped away, or leaves out a face that still shows (the bottom of the rocket)"
+     "text": "Gets the faces wrong: counts faces that are joined and hidden, counts the flat ends when only the curved surface is asked, or leaves out a face that still shows (the bottom of the rocket); a face scooped out is MEN-CUT-HOLLOW"
     },
     {
      "code": "MEN-CUT-COUNT",
      "short": "STEP",
-     "text": "Forgets to multiply by the number of pieces (two cubes, two ends, 150 dimples)"
+     "text": "Forgets to multiply by the number of pieces, or uses the wrong number of pieces (two cubes in place of three, one end in place of two, 150 dimples)"
     },
     {
      "code": "MEN-CUT-HEIGHT",
@@ -1247,7 +1247,7 @@
      "opts": [
       [
        "451 cm²",
-       "MEN-CUT-FACES"
+       "MEN-CUT-HOLLOW"
       ],
       [
        "297 cm²",
