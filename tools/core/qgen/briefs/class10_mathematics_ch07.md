@@ -556,3 +556,14 @@ For a teacher to confirm from the printed book:
 - Description widened: 7.2a NEGSUB now names any minus-sign slip when subtracting, such as 2 - 5 worked out as 3; this is 7.2a q8 D ((0, 3) in place of (0, -3)), where the agent said NONE. Tag kept.
 - Description widened: 7.3a WHICHLINE now names missing that one shared coordinate makes the line parallel to an axis, and calling a pair parallel to an axis because their numbers match. These are 7.3a q1 B (y = x) and D ("never parallel to an axis") and 7.3a q8 B ((5, 5) and (7, 7)) and D ((0, 5) and (5, 0)), where the agent said NONE. Tags kept: the question asks only which line the points lie on, so every wrong option is this one mistake.
 - Description widened: 7.4a SIGN now names thinking x₁ - x₂ and x₂ - x₁ are equal; this is 7.4a q5 C, where the agent said NONE. Tag kept.
+
+### Block B (11 Dec 2026): tag check 129 of 144, 13 options or tags changed (the blind solve was done when the block was written)
+- 7.4b q4 C, q6 B, q10 B and q12 A (each "a triangle, because a sum that includes the longest length is greater than the third"): tag REVERSE to WRONGSUM. They test the wrong sum and stop there; REVERSE names calling points collinear when a sum is greater (7.4b q3 C, q7 C and D, q8 D), which these options do not say.
+- 7.4b q5 D (9√2): tag ADDRAD to DIST. It is √18 written as 9√2, the 9 taken out without its root; nothing is added. DIST's description now names this.
+- 7.4c q8 C ("a rhombus, because opposite sides are equal"): tag SIDESONLY to PARA. It names the shape from opposite sides only.
+- 7.4c q9 B ("a rhombus") and D ("a square, because AB = CD"): tags SIDESONLY and DIAGEQ to PARA. The sides are 3 and √5 and the diagonals √20 and √8, so neither four equal sides nor equal diagonals lead there; both name the shape from opposite sides only.
+- 7.4e q8 A ((6, 8)): tag AXIS to SIGN. It fits y - x = 2, the relation with its sign turned round; no point on an axis is involved.
+- 7.4c q1 D: option "A trapezium" (no named mistake) replaced by "A parallelogram that is not a rectangle" (PARA: named from opposite sides only).
+- 7.4c q2 C: option "right-angled, always" (no named mistake) replaced by "either isosceles or equilateral: the two names mean the same thing" (ISOSC).
+- 7.4e q2 B and D: options "(x, x)" and "(y, y)" (no named mistake) replaced by "(x, 0)" and "Either (0, y) or (y, 0): the order does not matter" (AXIS).
+- Description widened: 7.4c PARA now covers all the four-sided shapes and naming a shape from one fact only (opposite sides, or equal diagonals); this is 7.4c q1 C and q5 C ("a rectangle that cannot be / is not a square"), where the agent said NONE. Tags kept.
