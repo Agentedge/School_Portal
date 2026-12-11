@@ -1,0 +1,1356 @@
+{
+ "class": 10,
+ "subject": "Physical Science",
+ "chapter_no": 9,
+ "chapter_name": "Electric Current",
+ "source": "SCERT Telangana, Physical Sciences Class X, first published 2014, 2021 impression (free distribution 2021-22), Chapter 9, pp. 185-188: Ohm's law, V = IR, the ohm (1 ohm = 1 V/A); ohmic materials (metals) and non-ohmic materials (the LED, a curved graph); the limits: for metals only at constant temperature and other physical conditions, resistance changing with temperature, not for gaseous conductors or semiconductors such as germanium and silicon; resistance as the obstruction from electrons colliding with the fixed positive ions, losing energy as heat and being accelerated again, depending on the material; a resistor; electric shock: the body as a resistor, about 100 ohm wet with salt water to 5,00,000 ohm very dry, 24 V with dry fingers and 1,00,000 ohm giving 0.00024 A (does not affect the organs), 240 V giving 0.0024 A (disturbs the organs, felt as a shock), damaged tissue lowering the resistance, Table 2 (0.001 A felt, 0.005 A painful, 0.010 A spasms, 0.015 A loss of muscle control, 0.070 A through the heart probably fatal beyond one second), the combined effect of potential difference, current and resistance, the path of low resistance, skin resisting more than the organs; the bird on one of two lines 240 V apart, both feet at the same potential. Also Reflections item 4, Application item 7 and Multiple choice item 7 (pp. 203-206). The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "D - V = IR and the ohm, ohmic and non-ohmic, electric shock, the path of least resistance",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "9.3b",
+   "seq": 10,
+   "facts_from": "pp. 185-186, Multiple choice item 7 (p. 206)",
+   "name": "V = IR and the ohm (1 ohm = 1 V/A): finding V, I or R",
+   "mistakes": [
+    {
+     "code": "PS-CUR-VIR-INV",
+     "short": "FORM",
+     "text": "Uses V = IR the wrong way round: R = I/V or V x I, I = V x R or R/V, V = I/R or R/I"
+    },
+    {
+     "code": "PS-CUR-VIR-MILLI",
+     "short": "UNIT",
+     "text": "Leaves a current in mA as it is, using 200 mA as if it were 200 A"
+    },
+    {
+     "code": "PS-CUR-VIR-UNIT",
+     "short": "UNIT",
+     "text": "Gets the ohm wrong: 1 ohm = 1 A/V or 1 V x 1 A, or gives a resistance in volts, amperes or J/C"
+    },
+    {
+     "code": "PS-CUR-VIR-RCHG",
+     "short": "CON",
+     "text": "Thinks the resistance changes when the potential difference or the current is changed at constant temperature, so the current stays the same or R doubles with V"
+    },
+    {
+     "code": "PS-CUR-VIR-INVPROP",
+     "short": "CON",
+     "text": "Thinks a bigger potential difference across the same resistor gives a smaller current (I inversely proportional to V)"
+    },
+    {
+     "code": "PS-CUR-VIR-POW",
+     "short": "CALC",
+     "text": "Slips with a decimal point or a power of ten, in the working or when changing mA to A"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is 1 ohm equal to?",
+     "hint": "Resistance is V/I.",
+     "opts": [
+      [
+       "1 A/V",
+       "PS-CUR-VIR-UNIT"
+      ],
+      [
+       "1 V x 1 A",
+       "PS-CUR-VIR-UNIT"
+      ],
+      [
+       "1 V/A",
+       null
+      ],
+      [
+       "1 J/C",
+       "PS-CUR-VIR-UNIT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A potential difference of 6 V across a resistor drives a current of 2 A through it. What is its resistance?",
+     "hint": "R = V/I.",
+     "check": "isclose(6/2, 3) and 6*2 == 12 and round(2/6, 2) == 0.33",
+     "opts": [
+      [
+       "12 ohm",
+       "PS-CUR-VIR-INV"
+      ],
+      [
+       "3 ohm",
+       null
+      ],
+      [
+       "0.33 ohm",
+       "PS-CUR-VIR-INV"
+      ],
+      [
+       "3 V",
+       "PS-CUR-VIR-UNIT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A 10 ohm resistor carries a current of 0.5 A. What is the potential difference across it?",
+     "hint": "Use V = IR.",
+     "check": "isclose(0.5*10, 5) and isclose(10/0.5, 20) and isclose(0.5/10, 0.05) and 5*10 == 50",
+     "opts": [
+      [
+       "5 V",
+       null
+      ],
+      [
+       "20 V",
+       "PS-CUR-VIR-INV"
+      ],
+      [
+       "50 V",
+       "PS-CUR-VIR-POW"
+      ],
+      [
+       "0.05 V",
+       "PS-CUR-VIR-INV"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A 12 V battery is joined across a 4 ohm resistor. What current flows through the resistor?",
+     "hint": "I = V/R.",
+     "check": "isclose(12/4, 3) and 12*4 == 48 and round(4/12, 2) == 0.33",
+     "opts": [
+      [
+       "48 A",
+       "PS-CUR-VIR-INV"
+      ],
+      [
+       "3 A",
+       null
+      ],
+      [
+       "0.33 A",
+       "PS-CUR-VIR-INV"
+      ],
+      [
+       "3 ohm",
+       "PS-CUR-VIR-UNIT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The temperature of a resistor stays the same and the potential difference across it is doubled. What happens to the current?",
+     "hint": "V = IR with R fixed.",
+     "opts": [
+      [
+       "It is halved",
+       "PS-CUR-VIR-INVPROP"
+      ],
+      [
+       "It stays the same, as the resistance doubles too",
+       "PS-CUR-VIR-RCHG"
+      ],
+      [
+       "It doubles",
+       null
+      ],
+      [
+       "It cannot be told, as the resistance changes when V changes",
+       "PS-CUR-VIR-RCHG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A resistor carries a current of 200 mA when there is 3 V across it. What is its resistance?",
+     "hint": "Change mA to A before dividing.",
+     "check": "isclose(3/0.2, 15) and isclose(3/200, 0.015) and round(0.2/3, 3) == 0.067 and isclose(3/2, 1.5)",
+     "opts": [
+      [
+       "15 ohm",
+       null
+      ],
+      [
+       "0.015 ohm",
+       "PS-CUR-VIR-MILLI"
+      ],
+      [
+       "0.067 ohm",
+       "PS-CUR-VIR-INV"
+      ],
+      [
+       "1.5 ohm",
+       "PS-CUR-VIR-POW"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "At constant temperature a resistor carries 0.5 A when the potential difference across it is 4 V. What current will it carry when the potential difference is 10 V?",
+     "hint": "Find R first; it does not change.",
+     "check": "isclose(4/0.5, 8) and isclose(10/8, 1.25) and isclose(0.5*4/10, 0.2) and 10*8 == 80",
+     "opts": [
+      [
+       "0.2 A",
+       "PS-CUR-VIR-INVPROP"
+      ],
+      [
+       "0.5 A",
+       "PS-CUR-VIR-RCHG"
+      ],
+      [
+       "1.25 A",
+       null
+      ],
+      [
+       "80 A",
+       "PS-CUR-VIR-INV"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A resistor gives 0.6 A with 3 V across it. Which other reading, at the same temperature, belongs to the same resistor?",
+     "hint": "Every reading must give the same V/I.",
+     "check": "isclose(3/0.6, 5) and isclose(9/1.8, 5) and isclose(9/0.2, 45) and isclose(9/0.6, 15) and isclose(0.6/3, 0.2)",
+     "opts": [
+      [
+       "9 V and 0.2 A",
+       "PS-CUR-VIR-INVPROP"
+      ],
+      [
+       "9 V and 0.6 A",
+       "PS-CUR-VIR-RCHG"
+      ],
+      [
+       "9 V and 1.8 A",
+       null
+      ],
+      [
+       "0.6 V and 3 A",
+       "PS-CUR-VIR-INV"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "A wire has a resistance of 5 ohm and its temperature stays the same. Which statement is right?",
+     "hint": "1 ohm = 1 V/A.",
+     "opts": [
+      [
+       "1 V across it drives a current of 5 A",
+       "PS-CUR-VIR-INV"
+      ],
+      [
+       "Its resistance can also be written as 5 V",
+       "PS-CUR-VIR-UNIT"
+      ],
+      [
+       "Its resistance becomes 10 ohm if 10 V is put across it",
+       "PS-CUR-VIR-RCHG"
+      ],
+      [
+       "A potential difference of 5 V across it drives a current of 1 A",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A resistor carries 250 mA when there is 5 V across it. Its temperature stays the same and the potential difference is raised to 8 V. What is the new current?",
+     "hint": "Change to amperes, find R, then use the new V.",
+     "check": "isclose(5/0.25, 20) and isclose(8/20, 0.4) and isclose(5/250, 0.02) and isclose(8/0.02, 400) and round(250*5/8) == 156",
+     "opts": [
+      [
+       "0.4 A",
+       null
+      ],
+      [
+       "156 mA, as the current falls when V rises",
+       "PS-CUR-VIR-INVPROP"
+      ],
+      [
+       "250 mA, as the resistance rises with V",
+       "PS-CUR-VIR-RCHG"
+      ],
+      [
+       "400 A",
+       "PS-CUR-VIR-MILLI"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A resistor carries 0.2 A with 4 V across it. Ravi writes R = 4 x 0.2 = 0.8 ohm. Meena writes R = 4 / 0.2 = 20 ohm. Which judgement is right?",
+     "hint": "Which way round is 1 ohm = 1 V/A?",
+     "check": "isclose(4/0.2, 20) and isclose(4*0.2, 0.8) and isclose(0.2/4, 0.05)",
+     "opts": [
+      [
+       "Ravi is right, as V = IR means R = V x I",
+       "PS-CUR-VIR-INV"
+      ],
+      [
+       "Neither: R = I/V = 0.05 ohm",
+       "PS-CUR-VIR-INV"
+      ],
+      [
+       "Meena's number is right, but its unit is A/V: 20 A/V",
+       "PS-CUR-VIR-UNIT"
+      ],
+      [
+       "Meena is right, as resistance is volts per ampere",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A student's ammeter reads in mA. With 1.5 V across a resistor it reads 50 mA. She writes R = 1.5 / 50 = 0.03 ohm. What is the resistance, and what went wrong?",
+     "hint": "How many amperes is 50 mA?",
+     "check": "isclose(1.5/0.05, 30) and isclose(1.5/50, 0.03) and isclose(1.5/0.005, 300) and isclose(1.5*0.05, 0.075)",
+     "opts": [
+      [
+       "0.03 ohm; nothing went wrong",
+       "PS-CUR-VIR-MILLI"
+      ],
+      [
+       "300 ohm; 50 mA is 0.005 A",
+       "PS-CUR-VIR-POW"
+      ],
+      [
+       "0.075 ohm; she should have multiplied V by I",
+       "PS-CUR-VIR-INV"
+      ],
+      [
+       "30 ohm; 50 mA is 0.05 A",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "9.3c",
+   "seq": 11,
+   "facts_from": "p. 186",
+   "name": "Ohmic and non-ohmic materials, the LED, the limits of Ohm's law, what resistance is",
+   "mistakes": [
+    {
+     "code": "PS-CUR-OHMIC-SWAP",
+     "short": "CON",
+     "text": "Swaps the names or the examples: calls a material that obeys Ohm's law non-ohmic, a metal non-ohmic or the LED ohmic"
+    },
+    {
+     "code": "PS-CUR-OHMIC-SIGN",
+     "short": "CON",
+     "text": "Reads the evidence wrongly: takes any rise of current with V, a curve or a changing V/I as a sign of an ohmic material, or a constant V/I as non-ohmic"
+    },
+    {
+     "code": "PS-CUR-OHMIC-ALL",
+     "short": "CON",
+     "text": "Thinks Ohm's law holds for every conductor, gases and semiconductors such as germanium and silicon included"
+    },
+    {
+     "code": "PS-CUR-OHMIC-COND",
+     "short": "CON",
+     "text": "Forgets or mixes up the conditions: thinks a metal keeps a constant V/I even when its temperature changes, or that keeping the temperature constant makes any material obey the law"
+    },
+    {
+     "code": "PS-CUR-RES-CAUSE",
+     "short": "CON",
+     "text": "Gives the wrong cause of resistance: electrons bumping into one another, the ions moving along with them, or the battery rather than the conductor"
+    },
+    {
+     "code": "PS-CUR-RES-ENERGY",
+     "short": "CON",
+     "text": "Thinks electrons are used up or lose their charge in the collisions, instead of losing energy as heat and being speeded up again by the field"
+    },
+    {
+     "code": "PS-CUR-RES-SAME",
+     "short": "CON",
+     "text": "Thinks every material has the same resistance, or that resistance does not depend on the material"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which does the book give as an example of an ohmic material?",
+     "hint": "The spoke in the activity gave a constant V/I.",
+     "opts": [
+      [
+       "An LED",
+       "PS-CUR-OHMIC-SWAP"
+      ],
+      [
+       "Metals, such as the iron spoke",
+       null
+      ],
+      [
+       "Silicon",
+       "PS-CUR-OHMIC-ALL"
+      ],
+      [
+       "A gas in a glowing tube",
+       "PS-CUR-OHMIC-ALL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is a non-ohmic material?",
+     "hint": "Non- means 'not'.",
+     "opts": [
+      [
+       "A metal, such as the iron spoke",
+       "PS-CUR-OHMIC-SWAP"
+      ],
+      [
+       "A material that does not obey Ohm's law",
+       null
+      ],
+      [
+       "A material for which V/I stays constant",
+       "PS-CUR-OHMIC-SIGN"
+      ],
+      [
+       "A material such as germanium or silicon for which Ohm's law holds",
+       "PS-CUR-OHMIC-ALL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "For which conductors does the book say Ohm's law does not apply?",
+     "hint": "Two kinds are named, one of them with two examples.",
+     "opts": [
+      [
+       "None: it applies to every conductor",
+       "PS-CUR-OHMIC-ALL"
+      ],
+      [
+       "Gaseous conductors, and semiconductors such as germanium and silicon",
+       null
+      ],
+      [
+       "Metals such as iron and copper",
+       "PS-CUR-OHMIC-SWAP"
+      ],
+      [
+       "Only LEDs; gases and semiconductors obey it",
+       "PS-CUR-OHMIC-ALL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is resistance, in the book's explanation?",
+     "hint": "Think of what the moving electrons run into.",
+     "opts": [
+      [
+       "The obstruction caused by electrons colliding with one another",
+       "PS-CUR-RES-CAUSE"
+      ],
+      [
+       "The loss of electrons that are used up as they pass through the wire",
+       "PS-CUR-RES-ENERGY"
+      ],
+      [
+       "The obstruction to the motion of electrons caused by their collisions with the fixed positive ions",
+       null
+      ],
+      [
+       "A fixed amount, the same for every material",
+       "PS-CUR-RES-SAME"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In the book's explanation of resistance, what happens to the energy an electron loses when it collides with an ion?",
+     "hint": "Why does a wire warm up?",
+     "opts": [
+      [
+       "It is lost along with the electron, which is used up",
+       "PS-CUR-RES-ENERGY"
+      ],
+      [
+       "It is given out as heat",
+       null
+      ],
+      [
+       "It is lost because the electron loses its charge",
+       "PS-CUR-RES-ENERGY"
+      ],
+      [
+       "It pushes the positive ion along the wire with the current",
+       "PS-CUR-RES-CAUSE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Is the value of resistance the same for all materials?",
+     "hint": "The book asks this question itself.",
+     "opts": [
+      [
+       "Yes: every wire of the same length has the same resistance",
+       "PS-CUR-RES-SAME"
+      ],
+      [
+       "No: it depends on the material",
+       null
+      ],
+      [
+       "Yes: resistance is set by the battery, not by the wire",
+       "PS-CUR-RES-CAUSE"
+      ],
+      [
+       "No, but only because some materials use up more electrons than others",
+       "PS-CUR-RES-ENERGY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A material at constant temperature gives these readings: 1 V and 0.10 A, 2 V and 0.25 A, 3 V and 0.45 A. What can you say?",
+     "hint": "Work out V/I for each reading.",
+     "check": "isclose(1/0.10, 10) and isclose(2/0.25, 8) and round(3/0.45, 2) == 6.67",
+     "opts": [
+      [
+       "It is ohmic, as the current rises when V rises",
+       "PS-CUR-OHMIC-SIGN"
+      ],
+      [
+       "It obeys Ohm's law, as every conductor does",
+       "PS-CUR-OHMIC-ALL"
+      ],
+      [
+       "It is non-ohmic, as V/I changes",
+       null
+      ],
+      [
+       "You cannot tell: an ohmic material's V/I changes too",
+       "PS-CUR-OHMIC-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A thin metal wire gets hot as the current is raised, and its V/I rises from 5 ohm to 6 ohm. Does this show that the metal is non-ohmic?",
+     "hint": "Read the conditions under which Ohm's law holds for metals.",
+     "check": "6 != 5",
+     "opts": [
+      [
+       "Yes: the V/I of an ohmic material never changes, however hot it gets",
+       "PS-CUR-OHMIC-COND"
+      ],
+      [
+       "No: for a metal Ohm's law holds only while the temperature stays the same, and here it changed",
+       null
+      ],
+      [
+       "Yes: every metal is non-ohmic",
+       "PS-CUR-OHMIC-SWAP"
+      ],
+      [
+       "No: the rise comes from electrons being used up in the hot wire",
+       "PS-CUR-RES-ENERGY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "A student says, 'Germanium is ohmic, because it conducts electricity.' Which correction follows the book?",
+     "hint": "Look at the limits of Ohm's law.",
+     "opts": [
+      [
+       "Ohm's law does not apply to semiconductors such as germanium",
+       null
+      ],
+      [
+       "Germanium is ohmic, as every conductor obeys Ohm's law",
+       "PS-CUR-OHMIC-ALL"
+      ],
+      [
+       "Germanium is non-ohmic only because it gets hot; at constant temperature it obeys the law",
+       "PS-CUR-OHMIC-COND"
+      ],
+      [
+       "Germanium's V/I changes, which shows that it is ohmic",
+       "PS-CUR-OHMIC-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A thin wire warms up when a current flows. Ravi: 'Some electrons are used up in the wire.' Sita: 'Electrons hit the fixed ions and lose energy as heat; the number of electrons in the wire stays the same.' Which judgement is right?",
+     "hint": "Recall what the battery does to the number of electrons in the wire.",
+     "check": "len(['fixed ions', 'heat']) == 2",
+     "opts": [
+      [
+       "Ravi is right",
+       "PS-CUR-RES-ENERGY"
+      ],
+      [
+       "Both: electrons are used up, and their loss is the heat",
+       "PS-CUR-RES-ENERGY"
+      ],
+      [
+       "Sita is right",
+       null
+      ],
+      [
+       "Neither: the wire warms because electrons collide with one another",
+       "PS-CUR-RES-CAUSE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Three materials at constant temperature give these readings. P: 2 V and 0.4 A, 4 V and 0.8 A, 6 V and 1.2 A. Q: 2 V and 0.4 A, 4 V and 1.0 A, 6 V and 2.0 A. R: 2 V and 0.4 A, 4 V and 0.4 A, 6 V and 0.4 A. Which is ohmic?",
+     "hint": "Work out V/I for every reading of each material.",
+     "check": "isclose(2/0.4, 5) and isclose(4/0.8, 5) and isclose(6/1.2, 5) and isclose(4/1.0, 4) and isclose(6/2.0, 3) and isclose(4/0.4, 10) and isclose(6/0.4, 15)",
+     "opts": [
+      [
+       "P only",
+       null
+      ],
+      [
+       "Q only, as its current rises the fastest",
+       "PS-CUR-OHMIC-SIGN"
+      ],
+      [
+       "P and R",
+       "PS-CUR-OHMIC-SIGN"
+      ],
+      [
+       "All three, as all conduct",
+       "PS-CUR-OHMIC-ALL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A student finds that a metal wire's V/I is larger in hot water than in cold water. She says, 'Resistance never changes, so my meters must be wrong.' Which judgement follows the book?",
+     "hint": "Why does the book add 'at constant temperature'?",
+     "check": "len(['constant temperature']) == 1",
+     "opts": [
+      [
+       "She is right: a metal's V/I stays the same at every temperature",
+       "PS-CUR-OHMIC-COND"
+      ],
+      [
+       "She is wrong: in hot water the electrons collide more with one another",
+       "PS-CUR-RES-CAUSE"
+      ],
+      [
+       "She is wrong: the hot water uses up some of the wire's electrons",
+       "PS-CUR-RES-ENERGY"
+      ],
+      [
+       "She is wrong: resistance changes with temperature, which is why the law needs a constant temperature",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "9.4a",
+   "seq": 12,
+   "facts_from": "pp. 186-187, Reflections item 4 (p. 203), Application item 7 (p. 204)",
+   "name": "Electric shock: the body as a resistor, the 24 V and 240 V examples, Table 2",
+   "mistakes": [
+    {
+     "code": "PS-CUR-SHOCK-INV",
+     "short": "FORM",
+     "text": "Uses I = V x R or I = R/V (or V = I/R) instead of I = V/R for the body"
+    },
+    {
+     "code": "PS-CUR-SHOCK-ZERO",
+     "short": "CALC",
+     "text": "Misreads the Indian grouping or slips a power of ten: 1,00,000 taken as 10,000 or 10,00,000, or a zero lost or added in the division (240/1,00,000 worked out as 0.00024)"
+    },
+    {
+     "code": "PS-CUR-SHOCK-WET",
+     "short": "CON",
+     "text": "Gets wet and dry skin backwards, thinking skin wet with salt water has the higher resistance, or thinks wetness makes no difference"
+    },
+    {
+     "code": "PS-CUR-SHOCK-ONE",
+     "short": "CON",
+     "text": "Thinks a shock depends on one thing alone (the voltage, or the current) and leaves out the body's resistance, or thinks how long it lasts is all that matters; the book calls it the combined effect of potential difference, current and resistance"
+    },
+    {
+     "code": "PS-CUR-SHOCK-TABLE",
+     "short": "CON",
+     "text": "Misreads Table 2: swaps two effects, thinks a smaller current is the more harmful, or forgets that the 0.070 A danger is for current through the heart for more than a second"
+    },
+    {
+     "code": "PS-CUR-SHOCK-STAY",
+     "short": "CON",
+     "text": "Thinks the current stays the same or falls while a shock goes on, missing that damaged tissue lowers the body's resistance so the current rises"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What range of resistance does the book give for the human body?",
+     "hint": "Salt water conducts well.",
+     "opts": [
+      [
+       "About 100 ohm when wet with salt water to about 5,00,000 ohm when very dry",
+       null
+      ],
+      [
+       "About 100 ohm when very dry to about 5,00,000 ohm when wet with salt water",
+       "PS-CUR-SHOCK-WET"
+      ],
+      [
+       "About 100 ohm when wet with salt water to about 50,000 ohm when very dry",
+       "PS-CUR-SHOCK-ZERO"
+      ],
+      [
+       "About 5,00,000 ohm, the same whether wet or dry",
+       "PS-CUR-SHOCK-WET"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "You touch the terminals of a 24 V battery with dry fingers. Taking the body's resistance as 1,00,000 ohm, what current flows through you?",
+     "hint": "I = V/R; 1,00,000 is one lakh.",
+     "check": "isclose(24/100000, 0.00024) and 24*100000 == 2400000 and isclose(24/10000, 0.0024) and round(100000/24) == 4167",
+     "opts": [
+      [
+       "24,00,000 A",
+       "PS-CUR-SHOCK-INV"
+      ],
+      [
+       "0.0024 A",
+       "PS-CUR-SHOCK-ZERO"
+      ],
+      [
+       "0.00024 A",
+       null
+      ],
+      [
+       "About 4,167 A",
+       "PS-CUR-SHOCK-INV"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In Table 2, what is the effect of a current of 0.010 A through the body?",
+     "hint": "It comes between 'painful' and 'loss of muscle control'.",
+     "opts": [
+      [
+       "Involuntary muscle contractions (spasms)",
+       null
+      ],
+      [
+       "It can just be felt",
+       "PS-CUR-SHOCK-TABLE"
+      ],
+      [
+       "Loss of muscle control",
+       "PS-CUR-SHOCK-TABLE"
+      ],
+      [
+       "Probably fatal if it lasts more than one second",
+       "PS-CUR-SHOCK-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In the book's 24 V example, the current through the dry body is 0.00024 A. What does the book say about this current?",
+     "hint": "Compare it with the smallest current in Table 2.",
+     "opts": [
+      [
+       "It is painful, as 24 V is a dangerous voltage",
+       "PS-CUR-SHOCK-ONE"
+      ],
+      [
+       "It is fatal if it lasts more than one second",
+       "PS-CUR-SHOCK-TABLE"
+      ],
+      [
+       "It would be even smaller if the fingers were wet with salt water",
+       "PS-CUR-SHOCK-WET"
+      ],
+      [
+       "It is very small and does not affect the organs",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Application item 7: the body's resistance is 1,00,000 ohm. What current flows when you touch the terminals of a 12 V battery?",
+     "hint": "I = V/R.",
+     "check": "isclose(12/100000, 0.00012) and isclose(12/10000, 0.0012) and 12*100000 == 1200000 and 0.00012 < 0.005",
+     "opts": [
+      [
+       "0.0012 A",
+       "PS-CUR-SHOCK-ZERO"
+      ],
+      [
+       "12,00,000 A",
+       "PS-CUR-SHOCK-INV"
+      ],
+      [
+       "0.00012 A",
+       null
+      ],
+      [
+       "0.00012 A, which Table 2 says is painful",
+       "PS-CUR-SHOCK-TABLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "You touch a 240 V live wire, and your body's resistance is 1,00,000 ohm. What current flows, and what does the book say it does?",
+     "hint": "Work out I = V/R, then read Table 2.",
+     "check": "isclose(240/100000, 0.0024) and isclose(240/1000000, 0.00024) and 240*100000 == 24000000 and 0.0024 > 0.001",
+     "opts": [
+      [
+       "0.0024 A; it disturbs the organs and is felt as a shock",
+       null
+      ],
+      [
+       "0.00024 A; too small to affect the organs",
+       "PS-CUR-SHOCK-ZERO"
+      ],
+      [
+       "0.0024 A; too small to be felt",
+       "PS-CUR-SHOCK-TABLE"
+      ],
+      [
+       "2,40,00,000 A; fatal at once",
+       "PS-CUR-SHOCK-INV"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The same 240 V wire is touched with hands wet with salt water, the body's resistance now being about 100 ohm (the book's lowest value). What current would flow, and how does it compare with Table 2?",
+     "hint": "I = V/R with the wet resistance.",
+     "check": "isclose(240/100, 2.4) and 240*100 == 24000 and isclose(240/10000, 0.024) and 2.4 > 0.070",
+     "opts": [
+      [
+       "0.0024 A, the same as with dry hands",
+       "PS-CUR-SHOCK-WET"
+      ],
+      [
+       "2.4 A, far above the 0.070 A that is probably fatal through the heart",
+       null
+      ],
+      [
+       "24,000 A",
+       "PS-CUR-SHOCK-INV"
+      ],
+      [
+       "0.024 A, above loss of muscle control but below the 0.070 A danger",
+       "PS-CUR-SHOCK-ZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "According to the book, what does an electric shock depend on?",
+     "hint": "The book names three things together.",
+     "opts": [
+      [
+       "The voltage alone: any voltage above 24 V kills",
+       "PS-CUR-SHOCK-ONE"
+      ],
+      [
+       "The current alone, which is the same for every person",
+       "PS-CUR-SHOCK-ONE"
+      ],
+      [
+       "The time alone: any current is harmless for less than a second",
+       "PS-CUR-SHOCK-ONE"
+      ],
+      [
+       "The combined effect of the potential difference, the current and the body's resistance",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "A person cannot let go of a live wire. According to the book, what happens to the current through the body as time goes on?",
+     "hint": "What does damage do to the tissue's resistance?",
+     "opts": [
+      [
+       "It stays the same, as the voltage does not change",
+       "PS-CUR-SHOCK-STAY"
+      ],
+      [
+       "It falls, as damaged tissue raises the body's resistance",
+       "PS-CUR-SHOCK-STAY"
+      ],
+      [
+       "It falls, as skin wet with sweat has a larger resistance",
+       "PS-CUR-SHOCK-WET"
+      ],
+      [
+       "It rises, as damaged tissue lowers the body's resistance",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A dry body (1,00,000 ohm) touches a 240 V live wire. After a while, damage lowers the resistance to 2,000 ohm. What is the current now, and what does Table 2 say?",
+     "hint": "Use the new resistance, then compare with the last row of the table.",
+     "check": "isclose(240/2000, 0.12) and isclose(240/20000, 0.012) and 240*2000 == 480000 and 0.12 > 0.070",
+     "opts": [
+      [
+       "0.0024 A still, as the voltage has not changed",
+       "PS-CUR-SHOCK-STAY"
+      ],
+      [
+       "0.012 A: spasms only",
+       "PS-CUR-SHOCK-ZERO"
+      ],
+      [
+       "0.12 A: more than 0.070 A, probably fatal if it passes through the heart for more than a second",
+       null
+      ],
+      [
+       "4,80,000 A",
+       "PS-CUR-SHOCK-INV"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "What potential difference is needed to drive Table 2's painful current, 0.005 A, through a dry body of 1,00,000 ohm?",
+     "hint": "V = IR, with the painful current.",
+     "check": "isclose(0.005*100000, 500) and isclose(0.005/100000, 5e-8) and isclose(0.005*10000, 50) and isclose(0.001*100000, 100)",
+     "opts": [
+      [
+       "5 x 10^-8 V",
+       "PS-CUR-SHOCK-INV"
+      ],
+      [
+       "50 V",
+       "PS-CUR-SHOCK-ZERO"
+      ],
+      [
+       "100 V, as 0.001 A is the painful current",
+       "PS-CUR-SHOCK-TABLE"
+      ],
+      [
+       "500 V",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Amit: 'A 24 V battery can never give anyone a shock, because 24 V is a low voltage.' Divya: 'It depends on the body's resistance too: with dry skin the current is tiny, but with skin wet with salt water the same 24 V drives a much larger current.' Which judgement follows the book?",
+     "hint": "Work out the current for 1,00,000 ohm and for 100 ohm.",
+     "check": "isclose(24/100000, 0.00024) and isclose(24/100, 0.24) and 24*100 == 2400",
+     "opts": [
+      [
+       "Amit is right",
+       "PS-CUR-SHOCK-ONE"
+      ],
+      [
+       "Divya is right",
+       null
+      ],
+      [
+       "Amit is right, because wet skin has a larger resistance, so the current is even smaller",
+       "PS-CUR-SHOCK-WET"
+      ],
+      [
+       "Neither: touching 24 V always drives 24 x 100 = 2,400 A",
+       "PS-CUR-SHOCK-INV"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "9.4b",
+   "seq": 13,
+   "facts_from": "pp. 187-188",
+   "name": "The path of least resistance; the bird on one wire",
+   "mistakes": [
+    {
+     "code": "PS-CUR-PATH-HIGH",
+     "short": "CON",
+     "text": "Thinks current prefers the path with the larger resistance, or shares equally between paths whatever their resistances"
+    },
+    {
+     "code": "PS-CUR-PATH-SKIN",
+     "short": "CON",
+     "text": "Gets the body's resistances backwards: thinks the skin resists less than (or no more than) the organs inside, or that the current keeps to the skin"
+    },
+    {
+     "code": "PS-CUR-PATH-LINE",
+     "short": "CON",
+     "text": "Thinks touching one line at a high potential (or the 240 V between two lines) drives a current through a body that touches only that one line, though there is no potential difference between the points it touches"
+    },
+    {
+     "code": "PS-CUR-PATH-FEET",
+     "short": "CON",
+     "text": "Puts the bird's safety down to something else (dry or non-conducting feet, small size, feathers or fur) rather than both feet being at the same potential"
+    },
+    {
+     "code": "PS-CUR-PATH-BOTH",
+     "short": "CON",
+     "text": "Thinks a bird or a device that touches both wires is also safe, or gets no current"
+    },
+    {
+     "code": "PS-CUR-PATH-CALC",
+     "short": "FORM",
+     "text": "Works out a path's current with I = V x R or R/V instead of V/R"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which path does the book say a current takes?",
+     "hint": "Resistance is an obstruction.",
+     "opts": [
+      [
+       "The path of high resistance",
+       "PS-CUR-PATH-HIGH"
+      ],
+      [
+       "Every path equally, whatever its resistance",
+       "PS-CUR-PATH-HIGH"
+      ],
+      [
+       "Along the skin only, never inside the body",
+       "PS-CUR-PATH-SKIN"
+      ],
+      [
+       "The path of low resistance",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "According to the book, which offers more resistance to a current in the human body?",
+     "hint": "The current has to get in first.",
+     "opts": [
+      [
+       "The skin",
+       null
+      ],
+      [
+       "The organs inside the body",
+       "PS-CUR-PATH-SKIN"
+      ],
+      [
+       "The skin and the organs equally",
+       "PS-CUR-PATH-SKIN"
+      ],
+      [
+       "The heart, more than the skin",
+       "PS-CUR-PATH-SKIN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why does a bird sitting on one high-voltage wire not get a shock, according to the book?",
+     "hint": "What is needed across a body for a current to flow?",
+     "opts": [
+      [
+       "Its feet are dry and do not conduct",
+       "PS-CUR-PATH-FEET"
+      ],
+      [
+       "It is too small for a current to pass through it",
+       "PS-CUR-PATH-FEET"
+      ],
+      [
+       "Both its feet are at the same potential, so there is no potential difference across its body",
+       null
+      ],
+      [
+       "Current takes the path of high resistance, which is not the bird",
+       "PS-CUR-PATH-HIGH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Two power lines have a potential difference of 240 V between them. A bird stands with both feet on line 1. What is the potential difference across its body, and does a current flow through it?",
+     "hint": "Both feet touch the same line.",
+     "check": "240 - 240 == 0",
+     "opts": [
+      [
+       "240 V, and a current flows",
+       "PS-CUR-PATH-LINE"
+      ],
+      [
+       "0 V, but a current still flows because the line is live",
+       "PS-CUR-PATH-LINE"
+      ],
+      [
+       "240 V, but no current flows, as its feet are dry",
+       "PS-CUR-PATH-FEET"
+      ],
+      [
+       "0 V, and no current flows",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A bulb is joined across the two lines, one end to each. What happens?",
+     "hint": "Compare it with the bird on one line.",
+     "opts": [
+      [
+       "No current flows through it, just as with the bird",
+       "PS-CUR-PATH-BOTH"
+      ],
+      [
+       "Current flows only because the bulb is larger than a bird",
+       "PS-CUR-PATH-FEET"
+      ],
+      [
+       "Current flows, and it would flow just as well with only one end joined to one line",
+       "PS-CUR-PATH-LINE"
+      ],
+      [
+       "Current flows through it, as there is a potential difference across it",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Two paths join the same two points, with 12 V across each. Path P has a resistance of 4 ohm and path Q has 12 ohm. Which carries more current, and how much does each carry?",
+     "hint": "I = V/R for each path.",
+     "check": "isclose(12/4, 3) and isclose(12/12, 1) and 12*4 == 48 and 12*12 == 144",
+     "opts": [
+      [
+       "P: 3 A in P and 1 A in Q",
+       null
+      ],
+      [
+       "Q: 1 A in P and 3 A in Q",
+       "PS-CUR-PATH-HIGH"
+      ],
+      [
+       "P: 48 A in P and 144 A in Q",
+       "PS-CUR-PATH-CALC"
+      ],
+      [
+       "Both carry the same, 2 A each",
+       "PS-CUR-PATH-HIGH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Once a current has got through the skin, through what does it mainly flow, according to the book?",
+     "hint": "Which has the lower resistance?",
+     "opts": [
+      [
+       "Back along the skin, which has the lower resistance",
+       "PS-CUR-PATH-SKIN"
+      ],
+      [
+       "The organs inside, which resist less than the skin",
+       null
+      ],
+      [
+       "Every part of the body equally",
+       "PS-CUR-PATH-HIGH"
+      ],
+      [
+       "The bones, which resist the most",
+       "PS-CUR-PATH-HIGH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A bird stands with one foot on each of the two lines, which have 240 V between them. Suppose its body's resistance is 10,000 ohm. What current flows through it?",
+     "hint": "Now there is a potential difference across its body.",
+     "check": "isclose(240/10000, 0.024) and 240*10000 == 2400000",
+     "opts": [
+      [
+       "0 A, as birds never get a shock from power lines",
+       "PS-CUR-PATH-BOTH"
+      ],
+      [
+       "0.024 A",
+       null
+      ],
+      [
+       "0 A, because its feet are dry",
+       "PS-CUR-PATH-FEET"
+      ],
+      [
+       "24,00,000 A",
+       "PS-CUR-PATH-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A squirrel runs along a single live wire from one pole to the next, touching nothing else. Does it get a shock?",
+     "hint": "Where are all its feet?",
+     "check": "240 - 240 == 0",
+     "opts": [
+      [
+       "No: all its feet are on the same wire, at the same potential",
+       null
+      ],
+      [
+       "Yes: the wire is at a high potential",
+       "PS-CUR-PATH-LINE"
+      ],
+      [
+       "No: its fur does not conduct",
+       "PS-CUR-PATH-FEET"
+      ],
+      [
+       "Yes: current takes the path of high resistance, through the squirrel",
+       "PS-CUR-PATH-HIGH"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi: 'Birds are safe on a power line because their feet do not conduct.' Sita: 'If that were the reason, a bird touching both lines would be safe too. It is safe on one line because there is no potential difference across it.' Which judgement is right?",
+     "hint": "What happens when the bird touches both lines?",
+     "check": "240 - 240 == 0 and 240 - 0 == 240",
+     "opts": [
+      [
+       "Ravi is right",
+       "PS-CUR-PATH-FEET"
+      ],
+      [
+       "Both are right, as a bird gets no current even when it touches both lines",
+       "PS-CUR-PATH-BOTH"
+      ],
+      [
+       "Sita is right",
+       null
+      ],
+      [
+       "Neither: a bird on one live line does get a current, only too small to notice",
+       "PS-CUR-PATH-LINE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Between two points of a circuit there is a potential difference of 6 V. Two paths join them: a 2 ohm wire and a 30 ohm lamp. Which carries more current, and how many times as much?",
+     "hint": "Work out I = V/R for each, then divide.",
+     "check": "isclose(6/2, 3) and isclose(6/30, 0.2) and isclose(3/0.2, 15) and 6*2 == 12 and 6*30 == 180",
+     "opts": [
+      [
+       "The wire, 15 times as much",
+       null
+      ],
+      [
+       "The lamp, 15 times as much",
+       "PS-CUR-PATH-HIGH"
+      ],
+      [
+       "Both carry the same current",
+       "PS-CUR-PATH-HIGH"
+      ],
+      [
+       "The lamp: 12 A in the wire and 180 A in the lamp",
+       "PS-CUR-PATH-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Two birds sit on line 1, which is 240 V from line 2. One just sits; the other stretches a wing until it touches line 2. Which statement is right?",
+     "hint": "Find the potential difference across each bird.",
+     "check": "240 - 240 == 0 and 240 - 0 == 240",
+     "opts": [
+      [
+       "Both get the same current, as both sit on a live line",
+       "PS-CUR-PATH-LINE"
+      ],
+      [
+       "Neither gets a current: birds' feet do not conduct",
+       "PS-CUR-PATH-FEET"
+      ],
+      [
+       "Neither: a bird touching both lines is as safe as one on a single line",
+       "PS-CUR-PATH-BOTH"
+      ],
+      [
+       "Only the second gets a current: there is 240 V across its body",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
