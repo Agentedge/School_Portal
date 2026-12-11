@@ -64,9 +64,9 @@ to 6, Application items 1 to 10, Higher order items 1 and 2, Multiple choice ite
 | E | 15 | 7.5b | Atomic radius: pm, Tables 6 and 7, trends and reasons; ions smaller and larger than atoms (pp. 138-140; Application 5) | 12 questions drafted |
 | E | 16 | 7.5c | Ionisation energy: definition, unit, trends, the five factors (pp. 141-142; Application 6) | 12 questions drafted |
 | E | 17 | 7.5d | Ionisation energy values: the table, Be and B, N and O, second ionisation energy (pp. 142-143) | 12 questions drafted |
-| F | 18 | 7.5e | Electron affinity (electron gain enthalpy): sign, Table 8, trends, positive values (pp. 143-144) | to do |
-| F | 19 | 7.5f | Electronegativity: Pauling scale, Table 9, F most and Cs least, trends (pp. 143-144) | to do |
-| F | 20 | 7.5g | Metallic and non-metallic character and the summary of trends (pp. 144-146; MCQ 4; Higher order 2) | to do |
+| F | 18 | 7.5e | Electron affinity (electron gain enthalpy): sign, Table 8, trends, positive values (pp. 143-144) | 12 questions drafted |
+| F | 19 | 7.5f | Electronegativity: Pauling scale, Table 9, F most and Cs least, trends (pp. 143-144) | 12 questions drafted |
+| F | 20 | 7.5g | Metallic and non-metallic character and the summary of trends (pp. 144-146; MCQ 4; Higher order 2) | 12 questions drafted |
 
 Not used: the medical shop and supermarket opening (no question with a taught answer); the "rejected by his seniors"
 story; the open-answer Reflections items 1 to 3 and Higher order item 1; Table 1 of Newlands as a grid (the reading
@@ -324,7 +324,11 @@ For a teacher (A PERSON MUST LOOK):
    real configurations break the simple order.
 4. The book does not say in so many words that helium is in group 18; 7.4d q5 follows Application 3 (which asks which
    of 2, 2,6 and 2,8,2 is in group 18). A teacher should make sure students know this before the quiz.
-5. "Lower ones are metals" in 7.4e q11 rests on p. 145 (metallic character rising down C, Si, Ge, Sn, Pb); the book's
+5. Changed on 2026-12-11 with Block F: p. 145 calls Al a semi-metal (metalloid), so 7.4e q7, which had "2, 8, 3 is a
+   metal of the boron family" as its answer, now asks about 2, 8, 2 (a metal of the alkaline earth family; its three
+   wrong options keep their tags and were solved and tagged again by the Block F agents: 1 of 1; 3 of 3), and
+   FAM-METALLOID no longer names Al. The book's p. 137 list of metalloids (B, Si, Ge, As) does not include Al.
+   "Lower ones are metals" in 7.4e q11 rests on p. 145 (metallic character rising down C, Si, Ge, Sn, Pb); the book's
    metalloid list is only "for example", so other metalloids (Sb, Te) are not asked.
 6. Questions that show each other's answers must not share a quiz: 7.4b q1 and 7.4c q12 (18 groups); 7.4b q2, q4,
    q7 and q10 and 7.4d q6 and q11 (period lengths); 7.4b q6, q12 and 7.4d q1, q3, q10 (2, 8, 8, 1 and 2, 8, 1);
@@ -404,3 +408,74 @@ For a teacher (A PERSON MUST LOOK):
    q9 and q10 (across a period); 7.5b q5, q8, q10 and q12 (ions); 7.5c q3, q6, q9 and q12 (trends); 7.5c q4, q7, q8 and
    q10 (factors); 7.5d q1, q8, q9 and q11 (Be, B, N, O); 7.5d q3, q4, q5 and q12 (second ionisation energy); 7.5d q6,
    q7 and q10 (jumps); 7.5c q11 and 7.5b q4 (across period 2).
+
+## Block F briefs
+
+Textbook facts used (pp. 142-149): electron affinity (also called electron gain enthalpy) is the energy released when an
+electron is added to a neutral gaseous atom, M(g) + e- gives M-(g) + E1; the second electron affinity is for M- + e-,
+and practically no element releases energy on adding a second electron; a negative value means energy released, a
+positive one energy absorbed; kJ/mol; Table 8: F -328, Cl -349, Br -325, I -295, At -270 and O -141, S -200, Te -190
+(the row also reads "Ge -195" and "PO -174", probably Se and Po; not used); electron gain enthalpy decreases down a group
+and increases across a period; metals have very low values, the alkaline earth metals even positive ones; the factors
+are those of ionisation energy; Think and discuss: why the alkaline earth metals and noble gases have positive values
+and why F's value is less than Cl's (no answers printed); electronegativity: needed because IE and EA describe isolated
+atoms; the relative tendency of a bonded atom to attract the shared electrons; Mulliken: the average of IE and EA;
+Pauling: from bond energies, H taken as 2.20; decreases down a group, increases across a period; F most, Cs the least
+(stable); Table 9: F 4.0, Cl 3.0, Br 2.8, I 2.5, Li 1.0, Be 1.47, B 2.0, C 2.5, N 3.0, O 3.5, F 4.0 (Ne no value); metals
+less electronegative; non-metals more, owing to their smaller radii; metals electropositive, losing electrons to stay
+as positive ions; period 3: Na and Mg metals, Al and Si semi-metals (metalloids), P, S and Cl non-metals; group 14: C a
+non-metal, Si and Ge metalloids, Sn and Pb metals; metallic character falls across a period and rises down a group; the
+summary table (valency, atomic radius, ionisation energy, electron affinity, electronegativity, electropositivity,
+metallic and non-metallic nature, down a group and across a period); Application 7, Higher order 2, Multiple choice 4
+(Li, Na, K, Rb); no answers printed.
+
+Core ideas and must-knows:
+- 7.5e: the definition and its other name; the sign; Table 8 (Cl, not F, releases the most); the general trends; the
+  second electron needs energy; positive values for the alkaline earth metals and noble gases.
+- 7.5f: the definition for bonded atoms and why it was needed; Mulliken's average and Pauling's scale (H 2.20); Table 9;
+  F most and Cs least; the trends; non-metals more electronegative.
+- 7.5g: metals lose electrons (electropositive); the book's lists for period 3 and group 14; the trends; the summary
+  table; Rb the most active of Li, Na, K, Rb; Higher order 2 in full.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch07_blockF.json` (6 per topic), each with its
+detailed code and the Physical Science short code (CON, CALC).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36 (and 1 of 1 for the changed Block D question).
+Blind tagging 94 of 108 (3 of 3 for Block D); all 14 worked out:
+- Options no named mistake explained, replaced: 7.5e q4 D (iodine, now "none: a negative value means energy is
+  absorbed", SIGN), 7.5e q5 B ("increases, then decreases", which Table 8 itself shows from F to Cl; now "decreases, as
+  the values become more negative", SIGN, and the stem now says "the energy released ... in general"), 7.5f q1 C (now
+  EA wording for a bonded atom, DEF), 7.5f q8 C (now "ionisation energy under a new name", DEF).
+- Covered by widened descriptions: 7.5f q3 A (0 as Pauling's start, WHO), q4 A (the IE dip after N carried over,
+  TREND), q5 D (hydrogen as the least, EXT), q12 A (Cl ranked next to F for sharing a group, EXT), 7.5g q3 B (rises
+  then falls, TREND), 7.5g q7 A (radius trend reversed, SUMMARY).
+- Retagged to the agent's reading: 7.5f q11 C (now replaced, see below), 7.5g q4 A (CLASS), 7.5g q8 C (now
+  "electropositivity increases; non-metallic nature decreases", TREND), 7.5g q11 C (TREND).
+- From the agents' notes: right options that stood out were evened out (7.5e q10 now gives the table value in every
+  option; 7.5f q9 lost "H = 2.20"); the 7.5e trend questions now say "energy released" so the sign cannot mislead.
+- The 17 changed questions were solved and tagged again by a second pair of agents: 17 of 17; 49 of 51. The two
+  differences: 7.5e q4's "Astatine" (SIGN or TREND) now reads "the last of the group" (TREND), and 7.5f q11's "Y is both
+  more electronegative and more metallic" (TREND or METAL) became "Neither: the same across a period" (TREND). 7.5f q12's
+  stem now rests the student's claim on Table 9's values, and two options got their numbers in brackets. These last
+  changes were not sent out a third time.
+- Kept with a reason: 7.5g q11 D (lower nuclear charge and more metallic) carries NUC, though it also reverses the
+  metallic trend; 7.5e q12 C ("both P and Q") is SIGN.
+
+For a teacher (A PERSON MUST LOOK):
+1. The book calls Al a semi-metal (metalloid) on p. 145, while its p. 137 examples of metalloids are B, Si, Ge and As,
+   and most books call Al a metal. 7.5g q2 and q9 follow p. 145; Block D's 7.4e q7 was changed so it no longer calls Al
+   a metal (see Block D point 5).
+2. The book says electron gain enthalpy "decreases down a group", yet Table 8 has Cl (-349) above F (-328), and asks why
+   in a Think and discuss with no answer. Questions ask for the general trend in words, and the F and Cl questions use
+   the table.
+3. Table 8's group VI A row reads "Ge -195" and "PO -174" online (probably Se and Po); they are not used. No question
+   uses Te.
+4. Pauling's value for hydrogen is printed as 2.20 (older books give 2.1). The Mulliken question (7.5f q6) uses our own
+   numbers (10 and 4).
+5. No answer is printed for Multiple choice 4; rubidium is the answer by the book's trend (metallic character rises down
+   a group). Higher order 2 is asked in parts (7.5c q11, 7.5f q11, 7.5g q7 and q11).
+6. Questions that show each other's answers must not share a quiz: 7.5e q1, q2 and q3 (definition and sign); 7.5e q4,
+   q7 and q10 (Cl above F); 7.5e q5 and q11 (trends); 7.5e q8 and q9; 7.5f q1 and q8 (definition); 7.5f q3, q6 and q9
+   (Pauling and Mulliken); 7.5f q2, q5 and q12 (extremes); 7.5f q4, q7 and q11 (trend across); 7.5g q2 and q9 (period
+   3); 7.5g q3, q4 and q10 (trend down a group); 7.5g q5 and q12 (rubidium); 7.5g q6, q7, q8 and q11 (summary); and
+   across blocks 7.5c q11, 7.5f q11 and 7.5g q7 and q11 (Higher order 2), 7.5f q10 and 7.4e (metals and non-metals).
