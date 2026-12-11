@@ -793,3 +793,21 @@ For a teacher to confirm from the printed book:
 - Kept: 4.3.2f q12 C ("cannot be found") stays ONECOND, though the agent said NONE; ONECOND now names this.
 - Kept: 4.4b q8 C (x + y = 5 and x - y = 3) stays LASTSTEP, though the agent said NONE; LASTSTEP now names it.
 - Kept: 4.4b q12 A (a = 32) stays SWAP, though the agent said NONE: with x = 3 and y = 5, a/8 + 2/(-2) = 3 gives a = 32 exactly.
+
+### Block G (11 Dec 2026): tag check 93 of 108, 10 options or tags changed (the blind solve was done when the block was written)
+- 4.4c q3 D (x/8 + y/12 = 10): tag TOGETHER to RATE. "x/8 in place of 8/x" is RATE word for word.
+- 4.4c q6 C: option "One man 160 days, one woman 280 days" (no working gives 160) replaced by "One man 140 days, one woman 70 days" (ARITH: 6/140 added to 1/14 in place of taken away, so 8v = 16/140). Check line extended.
+- 4.4c q7 D (one woman 12 days): tag ARITH to SWAP. 12 days is what one woman and one man take together, a group's days given for one person.
+- 4.4c q12 D: option "300 days" (no route to it) replaced by "76 4/11 days" (ARITH: 12/y = 1/10 + 8/140, added in place of taken away). Check line extended.
+- 4.4d q2 D: option "240 km" (the car's distance on another trip) replaced by "250 km" (SWAP: the train's distance given for the car).
+- 4.4d q3 C (4 1/3 hours): tag ARITH to MIN. 18 minutes taken as 1/3 hour is a slip with minutes; MIN now says so.
+- 4.4d q10 C (415 km): tag TIME to REST. 100 × 4.15 is the whole time by train, the car's part left out.
+- 4.4e q7 C: option "u = 1/8 and v = 1/3" (needs the boat and stream speeds first, the reverse of STOP) replaced by "u = 1/5 and v = 11" (ARITH: 11v = 1 turned into v = 11). Check line extended.
+- 4.4e q12 B (2 hours): tag STILL to UPDOWN. Adding the stream going upstream gives 8 + 4 = 12 km/h and 24/12 = 2 hours exactly.
+- 4.4e q12 C: option "1 1/2 hours" (24/16; no single mistake) replaced by "3 hours" (STILL: 24/8 at the still-water speed). Check line extended.
+- Descriptions changed: WORK-ARITH (drops a zero; compares fractions wrongly), TRAINCAR-MIN (18 minutes as 1/3 hour or read as a speed), BOAT-ARITH (11v = 1 turned into v = 11).
+- Kept: 4.4c q1 A (8x) stays DIRECT, though the agent said RATE: it is the 8x of 8x + 12y = 10, which DIRECT names; C carries RATE.
+- Kept: 4.4c q4 B (14 days) and q5 C (1/280 more than 1/140) stay ARITH, though the agent said NONE; ARITH now names a dropped zero and fractions compared wrongly.
+- Kept: 4.4d q7 D (train 15, car 60) stays TIME, though the agent said NONE: 120/8 = 15 and 480/8 = 60, each part divided by the whole time, as TIME says.
+- Kept: 4.4d q11 D ("faster by exactly 18 km/h") stays MIN, though the agent said NONE; MIN now names the 18 minutes read as a speed.
+- Kept: 4.4e q1 D ((y - x) km/h) stays SWAP, though the agent said NONE: it is x - y with the boat and the stream exchanged.
