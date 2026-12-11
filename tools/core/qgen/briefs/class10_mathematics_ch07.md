@@ -547,3 +547,12 @@ For a teacher to confirm from the printed book:
 - Medium tests: k for slope 2 through (k, 3) and (5, 7), two lines parallel to the axes, y for slope 1/2, k for a line parallel to the Y-axis.
 - Hard tests: k and x for three points on a line of slope 2, judging Neha's slope 0, x for slope 3 and for a line parallel to the Y-axis.
 - Named mistakes: ZEROUND, DIVZERO, SIGN, FLIP, CROSS.
+
+## Back-check
+
+### Block A (11 Dec 2026): tag check 136 of 144, 1 option or tag changed (the blind solve was done when the block was written)
+- 7.2a q11 A (accepting Ravi's 14): tag NEGSUB to ADD. Ravi's own reason is 5 + 9 = 14, adding in place of subtracting.
+- Description widened: 7.2a WHERE now names putting a point with a 0 coordinate inside a quadrant; this is 7.2a q1 D ("one in each of the four quadrants"), where the agent said NONE. Tag kept.
+- Description widened: 7.2a NEGSUB now names any minus-sign slip when subtracting, such as 2 - 5 worked out as 3; this is 7.2a q8 D ((0, 3) in place of (0, -3)), where the agent said NONE. Tag kept.
+- Description widened: 7.3a WHICHLINE now names missing that one shared coordinate makes the line parallel to an axis, and calling a pair parallel to an axis because their numbers match. These are 7.3a q1 B (y = x) and D ("never parallel to an axis") and 7.3a q8 B ((5, 5) and (7, 7)) and D ((0, 5) and (5, 0)), where the agent said NONE. Tags kept: the question asks only which line the points lie on, so every wrong option is this one mistake.
+- Description widened: 7.4a SIGN now names thinking x₁ - x₂ and x₂ - x₁ are equal; this is 7.4a q5 C, where the agent said NONE. Tag kept.
