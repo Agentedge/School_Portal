@@ -591,3 +591,11 @@ For a teacher to confirm from the printed book:
 - 6.3f q5 A: option "Because interest always grows" (no named mistake) replaced by "Because the total interest stays ₹80 every year" (SIMPLE).
 - 6.3f q5 D: option "Because the rate 8 is a whole number" (no named mistake) replaced by "Because ₹8 is added each year" (RATE: 8% of 1000 read as 8).
 - Kept: 6.3e q8 A (74) stays POS, though the agent said REVSTEPS: it is the 30 - 5 = 25th term, 2 + 24 × 3; l - 5d = 89 - 15 gives the same 74.
+
+### Block D (11 Dec 2026): tag check 102 of 108, 4 options or tags changed (the blind solve was done when the block was written)
+- 6.4c q3 C (a = 70): tag SIGN to ALG. It is 37 + 33, a wrong step back to the first term, which ALG names.
+- 6.4c q11 D (n² + n): tag ALG to NMINUS. It is n/2 [2 + 2n], nd used for (n - 1)d with a = 1 and d = 2.
+- 6.4d q1 D: option "n²" (no named mistake) replaced by "n²/2" (NN).
+- 6.4e q1 B: option "₹100" (the average prize; no named mistake) replaced by "₹170" (FIRSTSTEP: 7/2 [2a - 7 × 20] = 700). Check line changed to match.
+- Description widened: 6.4e TERMVSSUM now names multiplying one year's amount by the number of years; this is 6.4e q12 A (accepting 7 × 700), where the agent said NONE. Tag kept.
+- Kept: 6.4c q7 D ("No whole number of terms gives 78") stays HALF, though the agent said SIGN: without the n/2 the equation is n² - 17n + 26 = 0, whose roots are not whole; taking d = +3 also gives no whole root.
