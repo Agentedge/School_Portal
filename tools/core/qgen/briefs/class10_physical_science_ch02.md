@@ -65,9 +65,9 @@ units, and item 2 with 2.4 L of propane; both are read as printed.
 | B | 5 | 2.3b | The hit-and-trial method: the four steps; change coefficients, never formulae; smallest whole numbers (p. 24; equations (5), (6), (11), (12)) | 12 questions drafted |
 | B | 6 | 2.3c | Balancing the book's worked examples: propane and iron oxide with aluminium, element by element (Eg-1 and Eg-2, pp. 25-27) | 12 questions drafted |
 | B | 7 | 2.3d | Balancing other equations (Reflections items 3 and 4; Application item 1) | 12 questions drafted |
-| C | 8 | 2.4a | Physical states (s), (l), (g), (aq) in an equation (p. 27; Reflections item 4; Application item 2) | to do |
-| C | 9 | 2.4b | Heat changes: exothermic and endothermic reactions, + Q and - Q (p. 28; Activity 1) | to do |
-| C | 10 | 2.4c | A gas given off, a precipitate formed, and conditions written over the arrow (p. 28; Activities 2 and 3) | to do |
+| C | 8 | 2.4a | Physical states (s), (l), (g), (aq) in an equation (p. 27; Reflections item 4; Application item 2) | 12 questions drafted |
+| C | 9 | 2.4b | Heat changes: exothermic and endothermic reactions, + Q and - Q (p. 28; Activity 1) | 12 questions drafted |
+| C | 10 | 2.4c | A gas given off, a precipitate formed, and conditions written over the arrow (p. 28; Activities 2 and 3) | 12 questions drafted |
 | D | 11 | 2.5a | What a balanced equation tells: molecules, moles and masses from atomic masses (p. 28; Reflections item 1) | to do |
 | D | 12 | 2.5b | Mass to mass: how much of one substance for a given mass of another (Eg-1 1120 kg iron; Eg-2 230 g sodium) | to do |
 | D | 13 | 2.5c | Gram molar volume at STP and the number of molecules (Eg-2, Eg-3; Higher Order items 2 and 3) | to do |
@@ -193,3 +193,53 @@ For a teacher to confirm from the printed book:
    form (p. 28). 2.3b question 11 does the same for N2 + O2 -> 2NO.
 4. 2.3d question 12 reads the book's Zn + H2SO4 and AgNO3 + NaCl equations without their state symbols and arrows.
 5. 2.3c question 2 follows the book's order (carbon first) for the propane example.
+
+## Block C briefs
+
+Textbook facts used (pp. 21, 27-29, 31-32): Activity 1's hot beaker (p. 21); (s), (l), (g) for solid, liquid and gas,
+and (aq), short for aqueous, for a substance present as a solution in water; equation (17)
+Fe2O3(s) + 2Al(s) -> 2Fe(s) + Al2O3(s); "the delta sign represents heating" (p. 27); heat released in exothermic
+and absorbed in endothermic reactions, Q written on the product side, + Q for released and - Q for absorbed:
+C(s) + O2(g) -> CO2(g) + Q and N2(g) + O2(g) -> 2NO(g) - Q (pp. 27-28, 31); a gas given off shown by an upward arrow or
+by (g), Zn(s) + H2SO4(aq) -> ZnSO4(aq) + H2(g); a precipitate by a downward arrow,
+AgNO3(aq) + NaCl(aq) -> AgCl(s) + NaNO3(aq) with the arrow after AgCl; conditions such as temperature, pressure and a
+catalyst written above or below the arrow; 2AgCl(s) -> 2Ag(s) + Cl2(g) with sunlight; photosynthesis
+6CO2(g) + 6H2O(l) -> C6H12O6(s) + 6O2(g) with sunlight above and chlorophyll below the arrow (p. 28); Eg-2's
+2Na(s) + 2H2O(l) -> 2NaOH(aq) + H2(g) (p. 29); Reflections item 4 (states), Application item 2 (a) and (b) (p. 32).
+
+Core ideas and must-knows:
+- 2.4a: (aq) means dissolved in water, so water itself is (l); dilute acids, NaOH and dissolved salts are (aq); a
+  precipitate is (s); gases are (g); the letters stand for states, not for "salt", "acid" or "solution".
+- 2.4b: exothermic gives out heat (+ Q on the product side; Activity 1, burning carbon); endothermic takes in heat
+  (- Q on the product side; nitrogen with oxygen); the delta sign only says the reactants are heated and does not decide
+  the type; not every reaction gives out heat.
+- 2.4c: an upward arrow (or (g)) after the gas formed, a downward arrow after the precipitate formed, on that product
+  only; conditions (sunlight, chlorophyll, temperature, pressure, catalyst) above or below the arrow, never as
+  reactants or products.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch02_blockC.json` (4 for each topic), each with its
+detailed code and the Physical Science short code.
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 97 of 108; all 11 worked out:
+- 2.4a: the "Steam" option for (s) had no mistake (now "Soluble", and LETTER names it); question 8's all-(aq) option
+  mixed two mistakes (now only water is (aq)); question 12's "3" option is now "2, sodium hydroxide and hydrogen" (WRONG).
+- 2.4b question 8: the "heat taken in" option now says "because burning is endothermic" (SWAP).
+- 2.4c: writing "gas" or "precipitate" as a word above the arrow or as a product had no mistake; the COND mistake now
+  names it. Sunlight called "the gas given off" is COND. Question 8 and question 9 options with no mistake were replaced
+  (ONLY; COND). Question 8 now says "suppose the equation is written ... with no upward arrow", because the online copy
+  may print an upward arrow after H2 there and the reading tool cannot show it.
+The solver's points were fixed: 2.4b question 11 now asks which shows "the book's way" that heat is taken in (a delta
+sign over the arrow is not the book's way of showing that); four right options that were the longest were shortened.
+The whole block was solved and tagged again by two new agents (36 of 36; 107 of 108). Two options that mixed two
+mistakes were rewritten (2.4b question 3 C, question 6 D) and the three questions tagged by a third agent (9 of 9).
+Kept with a reason: 2.4c question 5 option "below the arrow means it is a precipitate" is tagged COND (a condition's
+place read as a word for what happens); the three agents split between COND (two) and WHICH (one).
+
+For a teacher to confirm from the printed book:
+1. Application item 2 (b) is printed with "liquid" sodium sulphate and "liquid" sodium chloride; the questions here
+   use the solutions as (aq), as Activity 2 does. A teacher may want to say which the class should write.
+2. The book does not print states for equation (2) or for HCl in Activity 3; (aq) for dilute HCl and ZnCl2 and for
+   NaOH and NaCl in Application item 2 (a) is ours.
+3. The online copy does not show where the delta sign sits, or whether an upward arrow follows H2(g) on p. 28.
+4. 2.4a question 10 and 2.4c question 10 (Activity 2 with states and arrows) and 2.4c questions 7 and 10 overlap; do
+   not serve them in the same quiz.
