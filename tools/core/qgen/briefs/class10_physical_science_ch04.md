@@ -73,9 +73,9 @@ multiple choice items or most exercises. Every figure is a drawing the online co
 | D | 10 | 4.5a | Convex lens, real images: object at infinity, beyond 2F, at 2F, between F and 2F (pp. 67-68; image table) | 12 questions drafted |
 | D | 11 | 4.5b | Convex lens, object at F and between F and the lens: the virtual image, the magnifier, the screen (p. 69; Reflections item 3; MCQ 2) | 12 questions drafted |
 | D | 12 | 4.5c | Concave lens: erect, virtual, diminished image between F and the optic centre (p. 69) | 12 questions drafted |
-| E | 13 | 4.6a | Lab Activity and the lens formula 1/v - 1/u = 1/f with the sign convention; finding f from u and v (pp. 70-73; Reflections item 2) | to do |
-| E | 14 | 4.6b | Using the lens formula: image position, nature and magnification m = v/u (p. 73; Application item 2) | to do |
-| E | 15 | 4.6c | Example 6: a lamp and a screen a fixed distance apart, two positions of the lens (pp. 73-74) | to do |
+| E | 13 | 4.6a | Lab Activity and the lens formula 1/v - 1/u = 1/f with the sign convention; finding f from u and v (pp. 70-73; Reflections item 2) | 12 questions drafted |
+| E | 14 | 4.6b | Using the lens formula: image position, nature and magnification m = v/u (p. 73; Application item 2) | 12 questions drafted |
+| E | 15 | 4.6c | Example 6: a lamp and a screen a fixed distance apart, two positions of the lens (pp. 73-74) | 12 questions drafted |
 | F | 16 | 4.7a | Focal length depends on the medium: Activity 2, a lens in water, converging or diverging by the medium, the air bubble (pp. 74-75; Reflections item 1) | to do |
 | F | 17 | 4.7b | Lens maker's formula 1/f = (n - 1)(1/R1 - 1/R2): Example 7; Application items 3 and 4; MCQ 3 (pp. 74-76) | to do |
 
@@ -304,4 +304,59 @@ For a teacher (A PERSON MUST LOOK):
 6. Questions that show each other's answers must not share a quiz: 4.5a q3, q5 and q7 (same size at C2); 4.5a q2, q6
    and q12 (object beyond C2); 4.5b q1, q4, q5 and q9 (object nearer than the focus); 4.5c q1, q2, q3 and q5 (the
    single rule for a concave lens).
+
+## Block E briefs
+
+Textbook facts used (pp. 70-74, 77, 78): the Lab Activity: candle, paper screen, convex lens on a V-stand, a long table;
+candle at 60, 50, 40, 30 cm and so on; record u and v in Table 1 and find f from each pair; when no image appears on
+the screen, look from the screen's side and see a magnified virtual image on the candle's side; the questions on the
+least object distance for a real image have no printed answer (pp. 70-71); f should come out the same for every pair,
+differences are experimental error and the average is taken (p. 72); the derivation by similar triangles to
+1/PO + 1/PI = 1/PF1, then PO = -u, PI = v, PF1 = f gives 1/v - 1/u = 1/f (p. 72); magnification m = hi/ho = v/u
+(p. 73); Example 6: lamp and screen 1 m apart, f = 21 cm, u = -x, v = 100 - x, x^2 - 100x + 2100 = 0, x = 70 cm or
+30 cm (pp. 73-74); Reflections item 2 (finding f by experiment, no printed answer) and Application item 2 (f = 20 cm,
+object 2 cm high at 60 cm; printed answer: real, diminished, inverted, at 30 cm; the height is not printed) (pp. 77-78).
+
+Core ideas and must-knows:
+- 4.6a: u is negative for the candle, v positive for an image on the screen; 1/f = 1/v - 1/u, so the two reciprocals
+  add; distances from the optic centre; f is the same for every pair, so average the f values; no image on the screen
+  with the candle at or nearer than f.
+- 4.6b: 1/v = 1/f + 1/u; a positive v is a real image on the other side, a negative v a virtual image on the object's
+  side; m = v/u, and the image height is the object height times the size of m.
+- 4.6c: u = -x and v = D - x give x^2 - Dx + Df = 0; two positions whose distances swap object and image, so the
+  nearer-the-lamp position gives the larger image; one position when the roots are equal; none when D^2 < 4Df.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch04_blockE.json` (6 for 4.6a, 6 for 4.6b, 6 for
+4.6c), each with its detailed code and the Physical Science short code.
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 104 of 108; all 4 worked out:
+- 4.6b q3 D ("an image distance must come out negative") did not fit USIGN; replaced by "real, 24 cm on the object's
+  side" (NATURE).
+- 4.6c q9 B and D (lines that come from clearing the fractions wrongly) retagged from USIGN and VSAME to QUAD: the stem
+  already gives the right equation, so the slip happens in clearing. QUAD's description now names clearing fractions.
+- 4.6c q10 D ("one position, 21 cm from the lamp") fitted no mistake well; replaced by "x^2 - 60x - 1260 = 0 has two
+  real roots" (QUAD, exactly x^2 - Dx - Df = 0).
+- From the agents' notes: 4.6b q8 gave itself away (only the right option gave a size; all four now do); 4.6a q4 now
+  says "at or nearer than"; 4.6c q10 B lost "as always"; the CONV (4.6a), VSAME, ONEROOT and FOURF (4.6c) descriptions
+  were widened to cover options the tagging agent called loose fits (a minus sign on v, D used as u, Example 6's
+  answers reused, "nowhere" when a position exists).
+- The nine changed questions were solved and tagged again by a third agent (9 of 9; 27 of 27). Kept with a reason:
+  4.6c q10 A (the middle, 30 cm) is tagged FOURF; a student who keeps only -b/2a of a quadratic with no real roots
+  also lands there (QUAD), but the option gives no working.
+
+For a teacher (A PERSON MUST LOOK):
+1. The lens formula section does not say that f is positive for a convex lens; it follows from PF1 = f, and the book
+   gives concave lenses a negative f later (Example 7). Only convex lenses are used in this block.
+2. The book does not say what the sign of m means. The questions ask only how many times as tall the image is, and
+   take real or virtual from the sign of v.
+3. No answers are printed for the Lab Activity questions (the least object distance is worked out here as the focal
+   length) or for Reflections item 2; Application item 2 prints no image height (1 cm, worked out here; 4.6b q6).
+4. 4.6c q10 and q12 (no position when D is less than 4f; one position when D = 4f) go one step past Example 6 with the
+   same quadratic; the book does not state the 4f condition.
+5. Every number in this block is ours except Example 6 (100 cm, 21 cm), the Lab Activity distances and Application
+   item 2. Higher Order item 6 (a converging and a diverging lens together) is left out: the chapter shows no working
+   with two lenses.
+6. Questions that show each other's answers must not share a quiz: 4.6a q6, 4.6b q2 and q12 (f = 10 cm with 30 cm and
+   15 cm); 4.6a q7, q11 and 4.6b q6 (60 cm and 30 cm, f = 20 cm); 4.6c q1, q2, q3, q4 and q9
+   (Example 6 itself); 4.6c q8 and q11 (80 cm, 20 cm and 60 cm, f = 15 cm).
 
