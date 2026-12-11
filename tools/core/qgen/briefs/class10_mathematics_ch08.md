@@ -639,3 +639,10 @@ For a teacher to confirm from the printed book:
 - Description widened: 8.4e POINTS now names the product of the two numbers; this is 8.4e q1 D (12 steps for 3/4), where the agent said NONE. Tag kept.
 - Description widened: 8.4c DIFF now names finding a side by subtracting. 8.4c q8 A (8 cm): tag DIFF kept, though the agent said SIDEPAIR. Both lead to 8 here (12 - (6 - 2), or DB/AB x 12); DIFF is kept because the check line records the subtraction and the other two wrong options already carry SIDEPAIR.
 - 8.4c q9 A ("ΔABC ~ ΔXYZ, because ∠B = ∠Y"): tag SIDEPAIR kept, though the agent said ONERATIO. Option D is the "only the angle" answer; A differs from D only by the order XYZ, which comes from pairing AB with XY.
+
+### Block D (11 Dec 2026): tag check 104 of 108, 1 tag changed (the blind solve was done when the block was written)
+- 8.4g q2 B ("Because ∠B and ∠D are both right angles"): tag NONCORR to REFLECT. The question asks why the angles at the mirror are equal; the option gives a wrong reason, and NONCORR is about pairing lengths.
+- Description widened: 8.4f WHOLE now names taking the person's shadow as the distance from the post; this is 8.4f q10 C (2 ÷ 1.2, about 1.67 s), where the agent said NONE. Tag kept.
+- 8.4f q2 D ("the lamp post's shadow is 3.6 m longer"): tag ADD kept, though the agent said SUN. The option rests on a difference of the shadows, which is what ADD names; B and C already carry SUN.
+- 8.4f q12 A (16 m = 12 x 2/1.5): tag SUN kept, though the agent said INVERT. The ratio 2/1.5 is the right way up; the slip is using the morning shadow (12 m) as if it belonged to the later sun, which SUN names.
+
