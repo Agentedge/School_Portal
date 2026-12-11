@@ -60,10 +60,10 @@ to 6, Application items 1 to 10, Higher order items 1 and 2, Multiple choice ite
 | D | 11 | 7.4c | s, p, d and f blocks from the last electron; transition and inner transition elements (pp. 133-137; Application 8) | 12 questions drafted |
 | D | 12 | 7.4d | Finding period, group and block from a configuration or an atomic number (Reflections 4; Application 1, 3, 10; MCQ 2, 3) | 12 questions drafted |
 | D | 13 | 7.4e | Families of groups (Table 5); metals, non-metals, metalloids and the zig-zag line (pp. 135-137) | 12 questions drafted |
-| E | 14 | 7.5a | Valency across a period and down a group; formulae from groups (p. 138; Activity 3; Application 9) | to do |
-| E | 15 | 7.5b | Atomic radius: pm, Tables 6 and 7, trends and reasons; ions smaller and larger than atoms (pp. 138-140; Application 5) | to do |
-| E | 16 | 7.5c | Ionisation energy: definition, unit, trends, the five factors (pp. 141-142; Application 6) | to do |
-| E | 17 | 7.5d | Ionisation energy values: the table, Be and B, N and O, second ionisation energy (pp. 142-143) | to do |
+| E | 14 | 7.5a | Valency across a period and down a group; formulae from groups (p. 138; Activity 3; Application 9) | 12 questions drafted |
+| E | 15 | 7.5b | Atomic radius: pm, Tables 6 and 7, trends and reasons; ions smaller and larger than atoms (pp. 138-140; Application 5) | 12 questions drafted |
+| E | 16 | 7.5c | Ionisation energy: definition, unit, trends, the five factors (pp. 141-142; Application 6) | 12 questions drafted |
+| E | 17 | 7.5d | Ionisation energy values: the table, Be and B, N and O, second ionisation energy (pp. 142-143) | 12 questions drafted |
 | F | 18 | 7.5e | Electron affinity (electron gain enthalpy): sign, Table 8, trends, positive values (pp. 143-144) | to do |
 | F | 19 | 7.5f | Electronegativity: Pauling scale, Table 9, F most and Cs least, trends (pp. 143-144) | to do |
 | F | 20 | 7.5g | Metallic and non-metallic character and the summary of trends (pp. 144-146; MCQ 4; Higher order 2) | to do |
@@ -332,3 +332,75 @@ For a teacher (A PERSON MUST LOOK):
    (scandium); 7.4c q2, q8 and q12 (block widths); 7.4c q3, q9 (transition and inner transition); 7.4d q4 and q5
    (X, Y, Z); 7.4d q8 and q9 (A to D); 7.4d q2, q7 and 7.4e q1, q9 (2, 8, 7 and the halogens); 7.4e q3, q5, q8, q10
    and q11 (metalloids and the line).
+
+## Block E briefs
+
+Textbook facts used (pp. 138-142, 148-149): valency is combining power, measured against hydrogen (the number of H
+atoms one atom combines with: NaH, Na 1) or oxygen (twice the number of O atoms: CaO, Ca 2); towards hydrogen, groups I
+to IV have the group number and groups V and above 8 minus the group number (Cl 8 - 7 = 1); across a period 1, 2, 3, 4,
+3, 2, 1, 0; Activity 3 (valencies of the first 20 elements, trends across a period and down a group); atomic radius =
+distance from the centre of the nucleus to the outermost shell; metallic radius half the distance between neighbouring
+nuclei, covalent radius half the bond length (Cl2); 1 pm = 10^-12 m; down a group the radius grows (new shells), across
+a period it falls (same shell, larger nuclear charge); Table 6: Li 152, Na 186, K 231, Rb 244, Cs 262, F 64, Cl 99,
+Br 114, I 133, At 140; Table 7: Li 152, Be 111, B 88, C 77, N 74, O 66, F 64, Na 186, Mg 160, Al 143, Si 117, P 110,
+S 104, Cl 99; ions: a cation is smaller (Na 157 / Na+ 98, K 203 / K+ 133, Mg 136 / Mg2+ 65, Al 125 / Al3+ 50), an anion
+larger (Cl 99 / Cl- 181, F 64 / F- 133, O 73 / O2- 140, N 75 / N3- 171); ionisation energy = energy needed to remove an
+electron from the outermost shell of an isolated neutral gaseous atom, first and second (from M+), kJ mol^-1 (eV per atom
+as ionisation potential); the five factors in order: nuclear charge (Cl 17 above Na 11), screening (Cs 55 below Li 3),
+penetration (4s > 4p > 4d > 4f; Be above B), stable half-filled configuration (N above O), atomic radius; IE falls down a
+group (F above I, Na above Cs) and generally rises across a period; the table of first ionisation energies (H to Xe,
+kJ/mol) and of successive values for H, He, Li, Be, B, C, Al (Ga's last value unclear); Application 5 (larger radius:
+Mg Ca, Li Cs, N P, B Al), 6 (lower IE: Mg Na, Li O, Br F, K Br), 9 (group 13 with group 16), Higher order 2 (X right of
+Y in period 2). No answers are printed.
+
+Core ideas and must-knows:
+- 7.5a: the two rules for valency towards hydrogen; valency towards oxygen is twice the O atoms; 1 2 3 4 3 2 1 0 across,
+  the same down a group; formulae by crossing valencies (X2Y3, CaCl2, H2S).
+- 7.5b: the definition and the half-distance; the picometre; both trends with their reasons; cations smaller and anions
+  larger, with the reason (same protons, fewer or more electrons).
+- 7.5c: the definition; the unit; the five factors and which way each works; both trends.
+- 7.5d: reading the first-IE table (noble gases highest, dips at B and O); the book's two explanations (penetration for
+  Be and B, half-filled 2p3 for N and O); the second IE (from M+, always higher in the table); reading the big jump in
+  the successive values (Be after the second, Al after the third, C after the fourth).
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch07_blockE.json` (6 per topic), each with its
+detailed code and the Physical Science short code (CON, CALC, FORM, UNIT).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 48 of 48. Blind tagging 132 of 144; all 12 worked out:
+- Options no named mistake explained, replaced or covered: 7.5a q2 C (now "twice the number of its own atoms in the
+  oxide", OXY); 7.5a q9 D ("1, the same as the halogens": TREND now names it); 7.5b q6 B and C (396 and 49.5 pm, now
+  "99 nm" and "99 x 10^-10 m", UNIT); 7.5d q3 B, q4 A and D, q5 A (SECOND now names energy given out when M+ takes an
+  electron back, picking the first or third value as the second, and "higher only for some elements"; q4 D is retagged
+  SECOND); 7.5d q9 C (READ now names a smooth fall as well as a rise).
+- Options that fitted two mistakes: 7.5c q9 C (now "F > Cl > Br > I: F has the most shells", FACTOR only); 7.5c q10 A
+  (now "larger atoms are lower as their 4f electrons penetrate most", PEN only); 7.5d q1 A (Be above B but O above N)
+  stays HALF, whose description now names putting O above N.
+- From the agents' notes: 7.5a q10 X5Y2 needed two mistakes and became X2Y5 (EIGHT); its X3Y6 became X6Y3, so it no
+  longer repeats q6; 7.5b q5 had two "larger" options (one now "smaller, as it has lost a proton", REASON); the ion
+  values are now called "the book's list of ions" (see point 2 below); right options that stood out by length were
+  evened out (7.5b q1, q11; 7.5c q1, q7); several descriptions widened (DEF, ION, PEN, FACTOR, HALF).
+- The changed questions and those whose descriptions changed (21) were solved and tagged again by a second pair of
+  agents: 21 of 21; 62 of 63. The one difference, 7.5a q10 B (X6Y3, Y given valency 6 and crossed), is now GRPHI, whose
+  description now covers groups V to VIII; READ now says "B above Be or O above N". These last changes were not sent out
+  a third time.
+- Kept with a reason: 7.5a q3 D (1 to 7 then 0) is TREND though GRPHI gives the same row; 7.5c q8 A (Cs higher, by
+  nuclear charge) is TREND; 7.5d q9 D (Be's 2s2 called half-filled) is PEN, which names stability used for Be and B;
+  7.5d q12 D ("both P and Q") is HALF because it accepts Q's half-filled reason.
+
+For a teacher (A PERSON MUST LOOK):
+1. The online copy has a garbled sentence on valency in the 1 to 18 numbering and says valency is now often taken as
+   the outer electrons or replaced by oxidation number. Only the hydrogen rule (group number for I to IV, 8 minus the
+   group number for V and above) and the oxygen rule are used.
+2. The book's list of ions gives atoms other values than Tables 6 and 7 (Na 157 against 186, Mg 136 against 160, O 73
+   against 66, N 75 against 74); the book says, in a garbled sentence, that the atom values there are covalent radii.
+   Questions that use the ion list say so.
+3. The 198 pm Cl-Cl bond (7.5b q6) is ours, twice Table 6's 99 pm.
+4. No answer is printed for "why is the second ionisation energy higher". The jump questions (7.5d q6, q7, q10) and
+   7.5d q12 (Be's third electron from the inner shell) are read from the printed table of successive values, not from
+   a printed sentence. Ga's last successive value is unclear online and is not used.
+5. The book explains Be above B by penetration and N above O by the half-filled 2p3; the questions follow the book.
+6. Questions that show each other's answers must not share a quiz: 7.5a q1, q5, q7, q11 and q12 (8 minus the group);
+   7.5a q3 and q9 (the 1 2 3 4 3 2 1 0 pattern); 7.5a q6 and q10 (X2Y3); 7.5b q3, q7 and q11 (down a group); 7.5b q4,
+   q9 and q10 (across a period); 7.5b q5, q8, q10 and q12 (ions); 7.5c q3, q6, q9 and q12 (trends); 7.5c q4, q7, q8 and
+   q10 (factors); 7.5d q1, q8, q9 and q11 (Be, B, N, O); 7.5d q3, q4, q5 and q12 (second ionisation energy); 7.5d q6,
+   q7 and q10 (jumps); 7.5c q11 and 7.5b q4 (across period 2).
