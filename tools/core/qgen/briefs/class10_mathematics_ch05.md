@@ -793,3 +793,21 @@ For a teacher to confirm from the printed book:
 - Description widened: 5.4a HALVE now names squaring (81 from x² = 9); this is 5.4a q1 D, where the agent said NONE. Tag kept.
 - Description widened: 5.4a ROOTP now names giving minus the known root as the other root; this is 5.4a q12 A (-4), where the agent said SIGNP. Tag kept; SIGNP (x - 1 = -3 read as x = -3 - 1) also gives -4.
 - Kept: 5.4e q12 C (x² - 6x - 7 = 0) stays DISC, though the agent said MINUSB: it is 36 + 4c = 8, the b² + 4ac slip; losing the sign of c gives it too.
+
+### Block E (11 Dec 2026): tag check 161 of 180, 7 options or tags changed (the blind solve was done when the block was written)
+- 5.4g q3 C: option "x² - 2 = 0" (no named mistake) replaced by "-x² + 3x + 1 = 0" (SIGN: everything taken to the right, the 1 without its sign changed).
+- 5.4h q6 B: option "Breadth 7 m, length 4 m" (no named mistake) replaced by "Breadth 4 m and area 28 m²" (NOTASKED).
+- 5.4h q9 D: option "60 m and 90 m" (no named mistake gives it) replaced by "Only the shorter side can be found: 90 m" (NOTASKED: stops early).
+- 5.4i q1 C: option "18/x km/h" (a time rule where a speed is asked; no named mistake) replaced by "x km/h" (NOTASKED: the speed of the stream).
+- 5.4i q10 B (1 hour): tag NOTASKED to TIMEORDER. It is the difference of the two times where their sum is asked; TIMEORDER's description now names this.
+- 5.4j q11 D: option "one tap alone cannot take longer than the two together" (no named mistake) replaced by "neither fits, because 15 + 10 = 25 hours and not 6" (RECIP: adds the hours themselves). Check line extended.
+- 5.4j q12 C: option "8" (no named mistake gives it) replaced by "9" (SETUP: n(n - 1)/2 used for the diagonals). Check line changed to match.
+- Description widened: 5.4g MULT now names a bracket opened for only some terms; this is 5.4g q7 C and D, where the agent said NONE. Tags kept.
+- Description widened: 5.4h RULE now names squaring the sum; this is 5.4h q1 B, where the agent said SETUP. Tag kept.
+- Description widened: 5.4h NOTASKED now names the marks after the change; this is 5.4h q8 D (14 and 15), where the agent said NONE. Tag kept.
+- Description widened: 5.4j NOTASKED now names stopping early at n - 3; this is 5.4j q5 C (3), where the agent said SETUP. Tag kept.
+- Description widened: 5.4j CLEAR now names adding two times where their difference is asked and thinking a true root fails; these are 5.4j q10 C (7.4 s, the agent said NOTASKED) and q11 C (the agent said NONE). Tags kept.
+- Kept: 5.4g q9 A ((3 ± √5)/2) and q12 B ((5 ± √41)/4) stay SIGN, though the agent said FORMULA: each is what a sign slip on the constant gives; the b² + 4ac slip gives the same.
+- Kept: 5.4h q5 D (x² - 3x = 6x + 4) stays SETUP, though the agent said EXPAND: the length taken as x - 3 gives it; opening x(x + 3) wrongly gives it too.
+- Kept: 5.4h q6 D (breadth 4 m, length 1 m) stays SETUP, though the agent said ROOTS: '3 more' taken as 3 less gives 1; the roots 4 and -1 read as the two measures give it too.
+- Kept: 5.4i q8 C (35 km/h) stays REL, though the agent said CLEAR: it is 40 - 5, the faster speed taken as x and the usual speed as x - 5.

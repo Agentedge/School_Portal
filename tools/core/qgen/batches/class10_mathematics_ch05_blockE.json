@@ -364,7 +364,7 @@
     {
      "code": "ALG-QUAD-RECIP-MULT",
      "short": "STEP",
-     "text": "Multiplies only some of the terms when clearing the fraction: from x + 1/x = 3 writes x + 1 = 3x or x² + 1 = 3"
+     "text": "Multiplies only some of the terms when clearing the fraction or opening a bracket: from x + 1/x = 3 writes x + 1 = 3x or x² + 1 = 3, or writes 3x(x - 2) as 3x² - 2x or 3x² - 6"
     },
     {
      "code": "ALG-QUAD-RECIP-COND",
@@ -458,8 +458,8 @@
        "ALG-QUAD-RECIP-SIGN"
       ],
       [
-       "x² - 2 = 0",
-       "ALG-QUAD-RECIP-MULT"
+       "-x² + 3x + 1 = 0",
+       "ALG-QUAD-RECIP-SIGN"
       ],
       [
        "x² - 3x + 1 = 0",
@@ -707,7 +707,7 @@
     {
      "code": "ALG-QUAD-WPF-RULE",
      "short": "CON",
-     "text": "Uses the wrong rule: forgets the half in the area of a triangle, or adds where the story multiplies"
+     "text": "Uses the wrong rule: forgets the half in the area of a triangle, adds where the story multiplies, or squares the sum where the squares are to be added"
     },
     {
      "code": "ALG-QUAD-WPF-EXPAND",
@@ -722,7 +722,7 @@
     {
      "code": "ALG-QUAD-WPF-NOTASKED",
      "short": "STEP",
-     "text": "Stops early or gives a quantity that was not asked"
+     "text": "Stops early or gives a quantity that was not asked, such as the marks after the change"
     },
     {
      "code": "ALG-QUAD-WPF-FORMULA",
@@ -868,8 +868,8 @@
        "ALG-QUAD-WPF-ROOTS"
       ],
       [
-       "Breadth 7 m, length 4 m",
-       "ALG-QUAD-WPF-SETUP"
+       "Breadth 4 m and area 28 m²",
+       "ALG-QUAD-WPF-NOTASKED"
       ],
       [
        "Breadth 4 m, length 7 m",
@@ -951,8 +951,8 @@
        "ALG-QUAD-WPF-NOTASKED"
       ],
       [
-       "60 m and 90 m",
-       "ALG-QUAD-WPF-SETUP"
+       "Only the shorter side can be found: 90 m",
+       "ALG-QUAD-WPF-NOTASKED"
       ]
      ]
     },
@@ -1046,7 +1046,7 @@
     {
      "code": "ALG-QUAD-WPT-TIMEORDER",
      "short": "SE",
-     "text": "Puts the two times together wrongly: subtracts the longer time from the shorter, or adds them when the story gives their difference"
+     "text": "Puts the two times together wrongly: subtracts the longer time from the shorter, adds them when the story gives their difference, or subtracts them where the whole time is asked"
     },
     {
      "code": "ALG-QUAD-WPT-TIMEDEF",
@@ -1086,8 +1086,8 @@
        "ALG-QUAD-WPT-REL"
       ],
       [
-       "18/x km/h",
-       "ALG-QUAD-WPT-TIMEDEF"
+       "x km/h",
+       "ALG-QUAD-WPT-NOTASKED"
       ],
       [
        "(18 - x) km/h",
@@ -1308,7 +1308,7 @@
       ],
       [
        "1 hour",
-       "ALG-QUAD-WPT-NOTASKED"
+       "ALG-QUAD-WPT-TIMEORDER"
       ],
       [
        "3 hours",
@@ -1390,7 +1390,7 @@
     {
      "code": "ALG-QUAD-WPM-CLEAR",
      "short": "CE",
-     "text": "Slips in the working: forgets the half, opens a bracket wrongly, or gets the sign of b² - 4ac wrong"
+     "text": "Slips in the working: forgets the half, opens a bracket wrongly, gets the sign of b² - 4ac wrong, adds two times where their difference is asked, or thinks a root does not satisfy the equation when it does"
     },
     {
      "code": "ALG-QUAD-WPM-KEEPNEG",
@@ -1400,7 +1400,7 @@
     {
      "code": "ALG-QUAD-WPM-NOTASKED",
      "short": "STEP",
-     "text": "Gives a quantity that was not asked"
+     "text": "Gives a quantity that was not asked, or stops early (n - 3 for the number of diagonals)"
     },
     {
      "code": "ALG-QUAD-WPM-INTEGER",
@@ -1664,7 +1664,7 @@
      "b": "Evaluate",
      "q": "Two taps: the smaller alone takes x hours, the larger takes 5 hours less, and x² - 17x + 30 = 0 has the roots 15 and 2. A student says: 'Both roots are positive, so the smaller tap takes 15 hours or 2 hours.' Judge.",
      "hint": "For each root, work out the time of the larger tap, x - 5.",
-     "check": "225 - 255 + 30 == 0 and 4 - 34 + 30 == 0 and 2 - 5 < 0 and 15 - 5 == 10 and isclose(1/15 + 1/10, 1/6) and 15 > 6 and 10 > 6",
+     "check": "225 - 255 + 30 == 0 and 4 - 34 + 30 == 0 and 2 - 5 < 0 and 15 - 5 == 10 and 15 + 10 != 6 and isclose(1/15 + 1/10, 1/6) and 15 > 6 and 10 > 6",
      "opts": [
       [
        "Right: both roots are positive, so both fit",
@@ -1679,7 +1679,7 @@
        "ALG-QUAD-WPM-CLEAR"
       ],
       [
-       "Wrong: neither fits, because one tap alone cannot take longer than the two together",
+       "Wrong: neither fits, because 15 + 10 = 25 hours and not 6",
        "ALG-QUAD-WPM-RECIP"
       ]
      ]
@@ -1689,7 +1689,7 @@
      "b": "Analyze",
      "q": "A polygon with n sides has n(n - 3)/2 diagonals. A certain polygon has 4 times as many diagonals as sides. How many sides does it have?",
      "hint": "n(n - 3)/2 = 4n gives n² - 3n = 8n, so n² - 11n = 0.",
-     "check": "11*(11 - 3)/2 == 4*11 and 7*(7 - 3)/2 != 4*7 and 8*(8 - 3)/2 != 4*8 and all((n*(n - 3) == 8*n) == (n == 0 or n == 11) for n in range(0, 60))",
+     "check": "11*(11 - 3)/2 == 4*11 and 7*(7 - 3)/2 != 4*7 and 9*(9 - 1)/2 == 4*9 and 9*(9 - 3)/2 != 4*9 and all((n*(n - 3) == 8*n) == (n == 0 or n == 11) for n in range(0, 60))",
      "opts": [
       [
        "11",
@@ -1700,8 +1700,8 @@
        "ALG-QUAD-WPM-CLEAR"
       ],
       [
-       "8",
-       "ALG-QUAD-WPM-NOTASKED"
+       "9",
+       "ALG-QUAD-WPM-SETUP"
       ],
       [
        "0 or 11",
