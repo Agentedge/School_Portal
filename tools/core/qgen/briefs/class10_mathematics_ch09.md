@@ -290,3 +290,20 @@ For a teacher to confirm from the printed book:
 - Descriptions widened, tags kept where the agent said NONE: 9.2.1a PERPAT now names another angle to OP (q2 B, 45°); 9.2.1a MEASURE now names the 30°-60°-90° set-square triangle (q8 D, 30°); 9.3a ON now names "infinitely many" (q2 D, q9 D); 9.3b WHICH now names "never equal" (q9 C); 9.3.1a CALC now names a forgotten square root (q6 D, 64 cm; q7 D, 20 cm); 9.3.1a MID now names the given radius on the compasses (q8 B, 6 cm).
 - 9.2.1a q8 B (90°): tag PERPAT kept, though the agent said MEASURE. ∠POQ = 90° is what you get when the line is drawn at O instead of at P, which PERPAT names.
 - 9.3.1a q1 D ("join P to any two points of the circle"): tag JOIN kept, though the agent said ORDER. It joins the wrong points and calls them tangents; nothing is out of order.
+
+### Block C (11 Dec 2026): tag check 87 of 108, 11 options or tags changed (the blind solve was done when the block was written)
+- 9.3c q5 B ("the angles add to 180°, so OP must cut each into equal parts"): tag SUPP to BIS. It is a wrong reason for the equal angles, which BIS names.
+- 9.3c q11 D ("∠OAB + ∠AOB = 180° in triangle OAB"): tag DOUBLE to QUAD. Statement 3 is used rightly; the slip is the angle sum that leaves out ∠OBA.
+- 9.3c q12 C (145° = 180° - 35°): tag QUAD to DOUBLE. 35° is not doubled to ∠PAQ = 70° before taking the supplement; DOUBLE now names forgetting to double.
+- 9.3d q8 A (√161 = √(15² - 8²)): tag RADII to PYTH. The squares are taken away where they must be added; PYTH now names that.
+- 9.3d q9 B: option "it lies between the two circles, so it touches the smaller one" (no named mistake) replaced by "4 cm is less than 5 cm, the radius of the bigger circle, so the chord touches the smaller circle" (RADII: the wrong radius). Key unchanged (A).
+- 9.3d q10 C (4 cm, half of PQ): tag HALF to TRI. The question asks for TP, and 4 cm is the in-between length PM, which TRI names.
+- 9.3d q12 C: option "24π cm²" (no named mistake) replaced by "12π cm²" (PYTH: half the chord used without squaring). Key unchanged (A, 144π cm²); check line updated.
+- 9.3e q1 D: option "AB × CD = BC × DA" (no named mistake) replaced by "AB = BC" (PAIR: single sides set equal). Key unchanged (B).
+- 9.3e q2 D: option "22 cm" (6 + 7 + 9; no named mistake) replaced by "7 cm" (PAIR: DA set equal to BC). Key unchanged (C, 8 cm); check line updated.
+- 9.3e q7 D: option "36 cm" (no named mistake) replaced by "48 cm" (SEG: each 6 cm side taken as one tangent piece, 8 x 6). Key unchanged (B, 24 cm); check line updated.
+- 9.3e q8 D: option "57.5°" (115° halved; no named mistake) replaced by "90°" (ANG: the parallel-tangent 90° used where it does not apply). Key unchanged (A, 65°); check line updated.
+- Descriptions widened, tags kept where the agent said NONE: 9.3c SUPP now names giving the angle at the centre when an angle at P is asked (q4 C, 120°; q7 D, 130°); 9.3d HALF now names giving AP when a radius is asked (q6 A, 8 cm); 9.3e SEG now names thinking the sides are needed and stopping at half the perimeter (q6 C; q7 C, 12 cm); 9.3e RHOM now names "not even a square" (q11 B); 9.3e AREA now names stopping at x in any question (q12 C, 35°).
+- 9.3c q6 D (10/√3 cm): tag HALF kept, though the agent said TRIG. It is 5 ÷ sin 60°, the 60° not halved; cos 30° happens to give the same number.
+- 9.3c q10 C (120°): tag SUPP kept, though the agent said TRIG. 120° is ∠AOB, the supplement, given for the angle at P; using cos for sin happens to give it too, and q10 D (about 53°, tan) is the TRIG option.
+- 9.3d q2 C ("AB is a diameter of the bigger circle"): tag RADII kept, though the agent said BISECT. The slip is the wrong circle for the chord; RADII's description now names it.

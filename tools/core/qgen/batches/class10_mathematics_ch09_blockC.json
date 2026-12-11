@@ -15,7 +15,7 @@
     {
      "code": "GEO-TAN-ANG-SUPP",
      "short": "CON",
-     "text": "Takes the angle between the tangents as equal to the angle at the centre, or as its complement, instead of its supplement (the two add to 180°)"
+     "text": "Takes the angle between the tangents as equal to the angle at the centre, or as its complement, instead of its supplement (the two add to 180°), or gives the angle at the centre (the supplement) when an angle at P is asked"
     },
     {
      "code": "GEO-TAN-ANG-HALF",
@@ -30,7 +30,7 @@
     {
      "code": "GEO-TAN-ANG-DOUBLE",
      "short": "STEP",
-     "text": "In ∠QAP = 2∠OPQ, halves where it should double, or uses ∠APQ in place of ∠OPQ"
+     "text": "In ∠QAP = 2∠OPQ, forgets to double or halves where it should double, or uses ∠APQ in place of ∠OPQ"
     },
     {
      "code": "GEO-TAN-ANG-TRIG",
@@ -155,7 +155,7 @@
       ],
       [
        "Because ∠APB and ∠AOB add to 180°, so OP must cut each of them into two equal parts.",
-       "GEO-TAN-ANG-SUPP"
+       "GEO-TAN-ANG-BIS"
       ],
       [
        "Because OA = OB, so the triangles OAP and OBP are isosceles with equal base angles at P.",
@@ -313,7 +313,7 @@
       ],
       [
        "∠APB = 2∠OAB by Statement 3, and ∠OAB + ∠AOB = 180° in triangle OAB.",
-       "GEO-TAN-ANG-DOUBLE"
+       "GEO-TAN-ANG-QUAD"
       ]
      ]
     },
@@ -334,7 +334,7 @@
       ],
       [
        "145°",
-       "GEO-TAN-ANG-QUAD"
+       "GEO-TAN-ANG-DOUBLE"
       ],
       [
        "162.5°",
@@ -352,17 +352,17 @@
     {
      "code": "GEO-TAN-CON-HALF",
      "short": "STEP",
-     "text": "Gives half the chord (AP) where the whole chord is asked, or uses the whole chord where half is needed"
+     "text": "Gives half the chord (AP) as the answer where the whole chord or a radius is asked, or uses the whole chord where half is needed"
     },
     {
      "code": "GEO-TAN-CON-PYTH",
      "short": "CE",
-     "text": "Gets the Pythagoras step wrong: adds the squares, or takes away the lengths without squaring"
+     "text": "Gets the Pythagoras step wrong: adds the squares where one must be taken away or takes them away where they must be added, or adds, takes away or uses lengths without squaring them"
     },
     {
      "code": "GEO-TAN-CON-RADII",
      "short": "SE",
-     "text": "Uses the wrong circle: takes the smaller radius as the hypotenuse, compares with the wrong radius, or thinks the radii must be known"
+     "text": "Uses the wrong circle: takes the smaller radius as the hypotenuse, compares with the wrong radius, mixes up which circle a chord or radius belongs to (calls the chord a diameter of the bigger circle), or thinks the radii must be known"
     },
     {
      "code": "GEO-TAN-CON-BISECT",
@@ -557,7 +557,7 @@
      "opts": [
       [
        "√161 cm",
-       "GEO-TAN-CON-RADII"
+       "GEO-TAN-CON-PYTH"
       ],
       [
        "23 cm",
@@ -585,8 +585,8 @@
        null
       ],
       [
-       "Yes: it lies between the two circles, so it touches the smaller one.",
-       "GEO-TAN-CON-BISECT"
+       "Yes: 4 cm is less than 5 cm, the radius of the bigger circle, so the chord touches the smaller circle.",
+       "GEO-TAN-CON-RADII"
       ],
       [
        "Yes: it touches the smaller circle at its mid-point.",
@@ -615,7 +615,7 @@
       ],
       [
        "4 cm",
-       "GEO-TAN-CON-HALF"
+       "GEO-TAN-CON-TRI"
       ],
       [
        "20/3 cm",
@@ -653,7 +653,7 @@
      "b": "Analyze",
      "q": "A chord of the bigger of two concentric circles touches the smaller circle and is 24 cm long. Find the area of the ring between the two circles.",
      "hint": "The ring's area is πR² - πr² = π(R² - r²). Use the right triangle with half the chord.",
-     "check": "(24/2)**2 == 144 and 24**2 == 576 and all(R**2 - (R**2 - 144) == 144 for R in range(13, 30))",
+     "check": "(24/2)**2 == 144 and 24**2 == 576 and 24/2 == 12 and all(R**2 - (R**2 - 144) == 144 for R in range(13, 30))",
      "opts": [
       [
        "144π cm²",
@@ -664,7 +664,7 @@
        "GEO-TAN-CON-HALF"
       ],
       [
-       "24π cm²",
+       "12π cm²",
        "GEO-TAN-CON-PYTH"
       ],
       [
@@ -688,22 +688,22 @@
     {
      "code": "GEO-TAN-CIRC-SEG",
      "short": "STEP",
-     "text": "Uses the wrong tangent pieces: forgets that each side is made of two tangent pieces from its two ends, or that each piece is counted twice round the figure"
+     "text": "Uses the wrong tangent pieces: forgets that each side is made of two tangent pieces from its two ends (so thinks the sides are needed, or takes a whole side as one piece), or that each piece is counted twice round the figure (stops at half the perimeter)"
     },
     {
      "code": "GEO-TAN-CIRC-RHOM",
      "short": "CON",
-     "text": "Names the wrong shape: says a parallelogram around a circle is a rectangle or square, or that any rectangle can be drawn around a circle"
+     "text": "Names the wrong shape: says a parallelogram around a circle is a rectangle or square, that any rectangle can be drawn around a circle, or that no rectangle, not even a square, can be"
     },
     {
      "code": "GEO-TAN-CIRC-ANG",
      "short": "CE",
-     "text": "Gets the angles at the centre wrong: thinks the angle is 180° or 60° for parallel tangents, or that opposite sides subtend equal angles or angles adding to 360°"
+     "text": "Gets the angles at the centre wrong: thinks the angle is 180° or 60° for parallel tangents, uses the 90° of parallel tangents where it does not apply, or thinks opposite sides subtend equal angles or angles adding to 360°"
     },
     {
      "code": "GEO-TAN-CIRC-AREA",
      "short": "STEP",
-     "text": "Stops at x, or takes a wrong value (0 or the radius) for the tangent from the third vertex in Exercise 9.2 item 4"
+     "text": "Stops at x instead of the length or angle that is asked, or takes a wrong value (0 or the radius) for the tangent from the third vertex in Exercise 9.2 item 4"
     }
    ],
    "questions": [
@@ -726,7 +726,7 @@
        "GEO-TAN-CIRC-PAIR"
       ],
       [
-       "AB × CD = BC × DA",
+       "AB = BC",
        "GEO-TAN-CIRC-PAIR"
       ]
      ]
@@ -736,7 +736,7 @@
      "b": "Apply",
      "q": "A quadrilateral ABCD is drawn around a circle. AB = 6 cm, BC = 7 cm and CD = 9 cm. Find DA.",
      "hint": "AB + CD = BC + DA.",
-     "check": "6 + 9 - 7 == 8 and 6 + 7 - 9 == 4 and 7 + 9 - 6 == 10 and 6 + 7 + 9 == 22",
+     "check": "6 + 9 - 7 == 8 and 6 + 7 - 9 == 4 and 7 + 9 - 6 == 10",
      "opts": [
       [
        "4 cm",
@@ -751,8 +751,8 @@
        null
       ],
       [
-       "22 cm",
-       "GEO-TAN-CIRC-SEG"
+       "7 cm",
+       "GEO-TAN-CIRC-PAIR"
       ]
      ]
     },
@@ -859,7 +859,7 @@
      "b": "Apply",
      "q": "A parallelogram ABCD is drawn around a circle, and AB = 6 cm. Find its perimeter.",
      "hint": "The parallelogram must be a rhombus (Exercise 9.2 item 3).",
-     "check": "4*6 == 24 and 2*6 == 12",
+     "check": "4*6 == 24 and 2*6 == 12 and 8*6 == 48",
      "opts": [
       [
        "It cannot be found without BC",
@@ -874,8 +874,8 @@
        "GEO-TAN-CIRC-SEG"
       ],
       [
-       "36 cm",
-       "GEO-TAN-CIRC-PAIR"
+       "48 cm",
+       "GEO-TAN-CIRC-SEG"
       ]
      ]
     },
@@ -884,7 +884,7 @@
      "b": "Analyze",
      "q": "Optional Exercise item 3: a quadrilateral ABCD is drawn around a circle with centre O. ∠AOB = 115°. Find ∠COD.",
      "hint": "Opposite sides subtend supplementary angles at the centre.",
-     "check": "180 - 115 == 65 and 360 - 115 == 245 and 115/2 == 57.5",
+     "check": "180 - 115 == 65 and 360 - 115 == 245",
      "opts": [
       [
        "65°",
@@ -899,7 +899,7 @@
        "GEO-TAN-CIRC-ANG"
       ],
       [
-       "57.5°",
+       "90°",
        "GEO-TAN-CIRC-ANG"
       ]
      ]
