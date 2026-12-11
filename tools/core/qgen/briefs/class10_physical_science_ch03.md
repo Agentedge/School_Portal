@@ -93,10 +93,10 @@ items 1, 2, 3 and 8 (indicator colours) need these and are not used.
 | E | 17 | 3.6b | The pH of salt solutions: strong and weak parents (pp. 48-49; Activity 15) | 12 questions drafted |
 | E | 18 | 3.7a | Common salt and rock salt; the chlor-alkali process and the uses of its products (pp. 49-50) | 12 questions drafted |
 | E | 19 | 3.7b | Bleaching powder: how it is made and its uses (pp. 50-51) | 12 questions drafted |
-| F | 20 | 3.7c | Baking soda and baking powder: making, heating, uses (p. 51; Reflections item 5; Application item 3) | to do |
-| F | 21 | 3.7d | Washing soda: making and uses (p. 52) | to do |
-| F | 22 | 3.7e | Water of crystallisation: copper sulphate crystals (Activity 16), CuSO4.5H2O, gypsum (pp. 52-53; Suggested experiment 2) | to do |
-| F | 23 | 3.7f | Plaster of Paris: from gypsum at 373 K, setting, uses, storage (p. 53; Application item 4) | to do |
+| F | 20 | 3.7c | Baking soda and baking powder: making, heating, uses (p. 51; Reflections item 5; Application item 3) | 12 questions drafted |
+| F | 21 | 3.7d | Washing soda: making and uses (p. 52) | 12 questions drafted |
+| F | 22 | 3.7e | Water of crystallisation: copper sulphate crystals (Activity 16), CuSO4.5H2O, gypsum (pp. 52-53; Suggested experiment 2) | 12 questions drafted |
+| F | 23 | 3.7f | Plaster of Paris: from gypsum at 373 K, setting, uses, storage (p. 53; Application item 4) | 12 questions drafted |
 
 Not used: multiple choice items 1, 2, 3 and 8 (they need indicator colours the online copy does not give);
 Higher Order item 2 (the beetroot indicator: the book gives no result); the question on pickles in brass and copper
@@ -427,4 +427,63 @@ For a teacher to confirm from the printed book:
    to 4 (they restate the rule); 3.7a question 5 (its stem prints the equation) with questions 7, 9, 11 and 12, question 11
    with question 5; 3.7b questions 7, 8 and 11 (their stems print the equation) with questions 2 and 3, question 7 with
    question 10.
+
+## Block F briefs
+
+Textbook facts used (pp. 37, 46-47, 51-56): lime water turns milky with carbon dioxide (p. 37); fresh milk pH 6.6 and
+curd (Higher Order item 1, p. 55); baking soda is sodium hydrogen carbonate, NaHCO3, made by
+NaCl + H2O + CO2 + NH3 -> NH4Cl + NaHCO3; a mild, non-corrosive base; on heating 2NaHCO3 -> Na2CO3 + H2O + CO2;
+baking powder is baking soda with calcium dihydrogen phosphate, Ca(H2PO4)2, and starch; the carbon dioxide given off
+makes bread or cake soft and spongy; uses: baking powder, antacids (being alkaline it neutralizes excess stomach acid),
+soda-acid fire extinguishers, a mild antiseptic (p. 51); washing soda, Na2CO3.10H2O, a basic salt, got by recrystallising
+sodium carbonate, Na2CO3 + 10H2O -> Na2CO3.10H2O; uses: glass, soap and paper industries, making sodium compounds such
+as borax, household cleaning, removing permanent hardness of water (p. 52); Activity 16: copper sulphate crystals heated
+in a dry test tube turn white and water droplets appear; a few drops of water bring the blue back; water of
+crystallisation is the fixed number of water molecules in one formula unit of a salt; CuSO4.5H2O; gypsum CaSO4.2H2O
+(pp. 52-53); plaster of Paris: gypsum heated carefully at 373 K loses part of its water and gives CaSO4.1/2H2O, a white
+powder; two formula units share one water molecule; with water it sets into a hard mass of gypsum,
+CaSO4.1/2H2O + 1 1/2H2O -> CaSO4.2H2O; uses: supporting fractured bones, toys, decorative materials, smoothing surfaces
+(p. 53); Key words and What we have learnt (p. 54); Reflections item 5, Application items 3 and 4, Suggested
+experiment 2 (pp. 55-56).
+
+Core ideas and must-knows:
+- 3.7c: NaHCO3 is a mild base, made from salt, water, carbon dioxide and ammonia; heating gives sodium carbonate, water and
+  carbon dioxide (2 NaHCO3 per CO2); baking powder is baking soda with Ca(H2PO4)2 and starch; the CO2 makes the cake
+  spongy; it neutralizes stomach acid; a little in fresh milk makes it slightly alkaline and slower to set as curd.
+- 3.7d: washing soda is Na2CO3.10H2O, a basic salt, from sodium carbonate (from heated baking soda) and ten water
+  molecules; its four uses; not the same compound as baking soda.
+- 3.7e: water of crystallisation is a fixed number of water molecules per formula unit (5 in copper sulphate crystals,
+  2 in gypsum, 10 in washing soda); heating drives it out (blue to white, droplets) and water brings it back.
+- 3.7f: gypsum at 373 K loses 1 1/2 of its 2 water molecules and gives CaSO4.1/2H2O (two units share one water);
+  plaster of Paris takes back 1 1/2 water molecules and sets into gypsum; so it is stored away from moisture; four uses.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch03_blockF.json` (8 for 3.7c, 5 for 3.7d, 5 for
+3.7e, 7 for 3.7f), each with its detailed code and the Physical Science short code.
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 48 of 48. Blind tagging 136 of 144; all 8 worked out:
+3.7c question 7 C and 3.7d question 12 C and D were named by widening the CALC descriptions (not scaling the equation;
+multiplying by the waters or turning the ratio upside down); 3.7c question 11's third student now says baking soda is
+neutral (BASE); 3.7e question 12 D is named by WOC-CALC ("adds where it should subtract"); 3.7e question 3 D ("CuSO4,
+no water") is DEF, whose description now says so, and DROPS no longer does; 3.7f question 10 A was replaced; 3.7f
+question 11 C was retagged SET. The right options that stood out by length were shortened or their distractors evened
+out (3.7d question 11, 3.7e questions 9 and 11, 3.7f question 11). The whole block was then solved and tagged again by
+a third agent: 48 of 48 and 141 of 144. Of the three: 3.7e question 11 B was rewritten so only DROPS fits; 3.7c
+question 6 D (Na2CO3 with the right other parts) is kept as NAME, because the only error is taking sodium carbonate for
+baking soda; 3.7e question 9 D (a test tube still wet from washing) is kept as DROPS, the drops coming from the glass.
+3.7f question 10 A was changed once more ("1 1/2 lost; 2 taken back", CALC). No key changed after the first draft.
+
+For a teacher to confirm from the printed book:
+1. The reading notes give baking powder as baking soda with Ca(H2PO4)2 and starch (some other books name tartaric acid);
+   3.7c question 6 depends on the printed wording.
+2. Application item 3 has no printed answer. "The milk turns slightly alkaline because baking soda, a mild base,
+   neutralizes its little acid" and "it sets slowly because the acid formed must first use up the baking soda" are worked
+   out from the book's facts (baking soda is a mild base; curd is sourer than milk, Higher Order item 1).
+3. The book calls washing soda "a basic salt"; 3.7d question 4 uses that wording.
+4. 3.7c question 9 (heated baking soda and lime water) and 3.7e question 12 (gypsum to plaster of Paris) join facts from
+   two places in the book; neither is printed as one activity.
+5. "Gypsum loses 1 1/2 water molecules" is worked out from the two formulae; the book says "partly" removed.
+6. Several questions show each other's answers and should not be served in the same quiz: 3.7c question 7 (its stem
+   prints the heating equation) with question 9 and 3.7d question 6, question 12 with question 3; 3.7d questions 5, 8
+   and 11 with question 1; 3.7e question 8 with question 3, question 12 with 3.7f questions 1, 2, 7 and 10; 3.7f
+   question 7 (its stem prints the setting equation) with questions 8, 10 and 12, question 4 with question 11.
 
