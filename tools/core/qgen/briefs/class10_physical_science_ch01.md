@@ -45,9 +45,9 @@ Application of concepts item 2 is printed "The magnification product by a mirror
 | B | 5 | 1.3a | Lab Activity and Table 2, real images: object beyond C, at C, between F and C (pp. 5-6; Reflections item 1; MCQ 1, 2) | 12 questions drafted |
 | B | 6 | 1.3b | Object at F, between F and P, and at infinity; real and virtual images; the screen (Table 2; Reflections items 3, 4, 6; MCQ 3) | 12 questions drafted |
 | B | 7 | 1.4a | Rules for rays on a concave mirror: parallel ray, ray through F, ray through C, ray to the pole (pp. 6-8; Application item 4) | 12 questions drafted |
-| C | 8 | 1.4b | Locating an image with two rays: object beyond C, between F and P, at C, at F (pp. 7-10; Application item 5; HOT item 2) | to do |
-| C | 9 | 1.5a | Rules for rays on a convex mirror and its image: erect, diminished, virtual, between P and F (pp. 11-12; MCQ 5, 6; Application item 6) | to do |
-| C | 10 | 1.9a | Uses of concave and convex mirrors: shaving and dentists' mirrors, dish antennas, the solar cooker, parabolic headlights, rear-view mirrors (pp. 10, 15-16; Reflections item 2; Application item 3) | to do |
+| C | 8 | 1.4b | Locating an image with two rays: object beyond C, between F and P, at C, at F (pp. 7-10; Application item 5; HOT item 2) | 12 questions drafted |
+| C | 9 | 1.5a | Rules for rays on a convex mirror and its image: erect, diminished, virtual, between P and F (pp. 11-12; MCQ 5, 6; Application item 6) | 12 questions drafted |
+| C | 10 | 1.9a | Uses of concave and convex mirrors: shaving and dentists' mirrors, dish antennas, the solar cooker, parabolic headlights, rear-view mirrors (pp. 10, 15-16; Reflections item 2; Application item 3) | 12 questions drafted |
 | D | 11 | 1.6a | Derivation of the mirror formula: similar triangles, uv = uf + vf (pp. 12-13) | to do |
 | D | 12 | 1.7a | Sign convention: distances from the pole, direction of the incident light, heights up or down (p. 14; MCQ 8) | to do |
 | D | 13 | 1.6b | Using 1/f = 1/v + 1/u to find the image distance for a concave mirror (Example pp. 14-15; Application item 1) | to do |
@@ -171,3 +171,56 @@ For a teacher to confirm from the printed book:
    scale (or the formula) and may be held back until the formula is taught.
 4. 1.3b question 9 counts "at F" as a position with no image on the screen, following Table 2 (image at infinity).
 5. Every number in Block B is ours; the MCQ items 1, 2, 3 and 9 and HOT item 2 are the book's.
+
+## Block C briefs
+
+Textbook facts used (pp. 7-12, 15-17): at least two rays from one point; the image is sharp only where they meet and
+blurred elsewhere (pp. 7-8); the base of an object on the axis has its image on the axis (p. 9); object beyond C:
+inverted, diminished (fig. 12); object inside F: the ray through F cannot reach the mirror, so a ray along the line
+from C through the object is used instead; the reflected rays diverge and never meet; extended backwards they give an
+erect, enlarged, virtual image seen only in the mirror (pp. 9-10); object at C: image at C, inverted, same size; object
+at F: Think and discuss, Table 2 gives the image at infinity (p. 10); concave mirrors enlarge an object held inside F,
+erect (shaving mirrors, dentists), and converge parallel rays to the focus (TV dish antennas) (p. 10); car rear-view
+mirrors (p. 11); convex Rule 1 (parallel ray seems to come from F), Rule 2 (ray towards F comes out parallel), Rule 3
+(ray towards C comes back and seems to come from C); for an object anywhere in front, the image is erect, diminished,
+virtual, between P and F, seen only in the mirror (pp. 11-12); the solar cooker (8 or 12 mirror triangles on a
+dish-shaped frame, concave side to the sun, vessel at the focal point) and parabolic headlight mirrors (pp. 15-16);
+Reflections item 2, Application items 5 and 6, MCQ items 5 and 6 (pp. 17-18).
+
+Core ideas and must-knows:
+- 1.4b: two rays locate a point; real images have their base on the axis and are sharp at one place only; for an
+  object inside F the rays are extended backwards; for an object at F the reflected rays are parallel.
+- 1.5a: a convex mirror always gives an erect, diminished, virtual image between P and F; its three rays mirror the
+  concave rules with "seems to come from" in place of "passes through".
+- 1.9a: concave for shaving, dentists, dishes, cookers and headlights (parabolic); convex for rear-view mirrors; the
+  vessel or receiver goes at the focus; enlargement needs the object inside F.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch01_blockC.json` (6 for 1.4b, 5 for 1.5a, 5 for
+1.9a), each with its detailed code and the Physical Science short code.
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 88 of 108; all 20 worked out:
+- Eight options had no fitting mistake. A new mistake was added for 1.4b (a real image put behind the mirror, erect),
+  and the 1.9a distance mistake now covers "exactly at F" and misjudging inside F; three options were rewritten (1.5a
+  question 11, Dev's reason; 1.9a question 12, two options).
+- Twelve options were tagged differently. Descriptions were widened (the convex-mirror ray mistake now covers any wrong
+  path; the wrong-kind-of-mirror mistake covers "either kind gives the same image") or tags changed; options that held
+  two mistakes were split (1.4b questions 3 and 9; the rear-view mirror question 1.9a question 2 was rewritten).
+- The solver's give-aways were fixed: the right options of 1.4b question 3 and 1.9a question 11 were the only long ones;
+  in 1.9a question 2 the right option was the only "convex" one.
+The whole block was then tagged again by a third agent: 105 of 108. The three differences (1.9a questions 2, 7 and 9:
+each option fitted two mistakes) were fixed by rewording, and 1.9a question 8's weak option was replaced ("the rays
+are spread over the whole vessel"). These four last changes were checked by us only.
+Kept with a reason: 1.5a question 10 option "15 cm in front, 1 cm, inverted" is tagged "uses the concave Table 2",
+because its numbers are exactly the concave mirror's answer; "real image" also fits. 1.9a question 3 has three wrong
+options with the same mistake (the vessel in the wrong place); the answer space is small.
+
+For a teacher to confirm from the printed book:
+1. The book does not answer Application item 6 (why a convex rear-view mirror). 1.5a question 11 uses only what the
+   book says: the image is erect and diminished for an object at any distance. "Wider view" is not used.
+2. 1.4b questions 7, 10 and 12 and 1.5a question 10 need a careful drawing to scale; their checks use the mirror
+   formula (p. 13). Hold them back until the formula is taught if the class cannot draw to scale.
+3. 1.4b question 11 (object at F, the two reflected rays parallel) answers the Think and discuss on p. 10 from
+   Table 2; the book prints no answer.
+4. 1.9a question 12 (a concave mirror used by mistake as a rear-view mirror) is ours; the image is real and forms
+   about 1.1 m in front of the mirror, near the rider, so what is actually seen may be blurred.
+5. Every number in Block C is ours.
