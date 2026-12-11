@@ -20,7 +20,7 @@
     {
      "code": "GEO-TAN-CTAN-PERPAT",
      "short": "CON",
-     "text": "Draws the line the wrong way: at O instead of at P, as the perpendicular bisector of OP, or along OP or parallel to it, instead of perpendicular to OP at P"
+     "text": "Draws the line the wrong way: at O instead of at P, as the perpendicular bisector of OP, along OP or parallel to it, or at some other angle to OP, instead of perpendicular to OP at P"
     },
     {
      "code": "GEO-TAN-CTAN-WHY",
@@ -35,12 +35,12 @@
     {
      "code": "GEO-TAN-CTAN-PARLINE",
      "short": "CON",
-     "text": "For a tangent parallel to a given line, touches the circle at the wrong point, or thinks there is only one such tangent or that it passes through the centre"
+     "text": "For a tangent parallel to a given line, touches the circle at the wrong point or puts the tangent at the wrong distance from the line (the radius, or through the centre), or thinks there is only one such tangent"
     },
     {
      "code": "GEO-TAN-CTAN-MEASURE",
      "short": "CE",
-     "text": "Checks the drawing with the wrong calculation: adds lengths, takes the wrong side as the hypotenuse, or treats a right triangle as equilateral"
+     "text": "Checks or finds a length or angle with the wrong calculation: adds lengths, takes the wrong side as the hypotenuse, or treats a right triangle as equilateral or as the 30°-60°-90° set-square triangle"
     }
    ],
    "questions": [
@@ -112,7 +112,7 @@
       ],
       [
        "XY passes through the centre O.",
-       "GEO-TAN-CTAN-PERPAT"
+       "GEO-TAN-CTAN-WHY"
       ]
      ]
     },
@@ -156,7 +156,7 @@
       ],
       [
        "At the centre of the circle",
-       "GEO-TAN-CTAN-PERPAT"
+       "GEO-TAN-CTAN-PARLINE"
       ],
       [
        "At an end of the diameter that is perpendicular to l",
@@ -200,7 +200,7 @@
       ],
       [
        "Check that PX passes through O.",
-       "GEO-TAN-CTAN-PERPAT"
+       "GEO-TAN-CTAN-WHY"
       ],
       [
        "Measure ∠OPX: it must be 90°.",
@@ -240,25 +240,25 @@
     {
      "d": "Medium",
      "b": "Analyze",
-     "q": "A circle has radius 3 cm, and a line l is 5 cm from its centre. Lines parallel to l are drawn towards the circle, at 1 cm, 2 cm and 4 cm from l. Which of them is a tangent to the circle?",
+     "q": "A circle has radius 3 cm, and a line l is 5 cm from its centre. Lines parallel to l are drawn on the side of the circle, at 2 cm, 5 cm and 8 cm from l. Which of them are tangents to the circle?",
      "hint": "Find the distance of each line from the centre and compare it with the radius.",
-     "check": "5 - 2 == 3 and 5 - 1 > 3 and 5 - 4 < 3",
+     "check": "abs(5 - 2) == 3 and 5 - 5 == 0 and abs(5 - 8) == 3 and 5 + 3 == 8",
      "opts": [
       [
-       "The line 2 cm from l",
+       "The lines 2 cm and 8 cm from l",
        null
       ],
       [
-       "The line 1 cm from l",
+       "Only the line 2 cm from l",
+       "GEO-TAN-CTAN-PARLINE"
+      ],
+      [
+       "The line 5 cm from l, through the centre",
+       "GEO-TAN-CTAN-PARLINE"
+      ],
+      [
+       "Only the line 8 cm from l, because 5 + 3 = 8",
        "GEO-TAN-CTAN-MEASURE"
-      ],
-      [
-       "The line 4 cm from l",
-       "GEO-TAN-CTAN-PARLINE"
-      ],
-      [
-       "None of them",
-       "GEO-TAN-CTAN-PARLINE"
       ]
      ]
     },
@@ -333,7 +333,7 @@
       ],
       [
        "3 cm, the radius",
-       "GEO-TAN-CTAN-MEASURE"
+       "GEO-TAN-CTAN-PARLINE"
       ]
      ]
     }
@@ -352,12 +352,12 @@
     {
      "code": "GEO-TAN-NUM-ON",
      "short": "CON",
-     "text": "Thinks two tangents, or none, pass through a point on the circle"
+     "text": "Thinks two tangents, none, or infinitely many pass through a point on the circle"
     },
     {
      "code": "GEO-TAN-NUM-OUT",
      "short": "CON",
-     "text": "Thinks only one tangent, or more than two, can be drawn from a point outside the circle"
+     "text": "Thinks no tangent, only one, or more than two can be drawn from a point outside the circle"
     },
     {
      "code": "GEO-TAN-NUM-LENGTH",
@@ -367,7 +367,7 @@
     {
      "code": "GEO-TAN-NUM-WHERE",
      "short": "SE",
-     "text": "Decides wrongly whether a point is inside, on or outside the circle: compares its distance with the diameter, or adds the coordinates instead of finding the distance"
+     "text": "Decides wrongly whether a point is inside, on or outside the circle: compares its distance with the diameter, adds the coordinates instead of finding the distance, or takes a distance close to the radius as equal to it"
     }
    ],
    "questions": [
@@ -431,7 +431,7 @@
       ],
       [
        "None",
-       "GEO-TAN-NUM-INSIDE"
+       "GEO-TAN-NUM-OUT"
       ],
       [
        "Exactly two",
@@ -483,7 +483,7 @@
       ],
       [
        "There are two, as from any point; they are only hard to draw because the point is close to the centre.",
-       "GEO-TAN-NUM-OUT"
+       "GEO-TAN-NUM-INSIDE"
       ],
       [
        "There is one: the line through the point perpendicular to the radius, because a tangent is perpendicular to a radius.",
@@ -560,7 +560,7 @@
        "GEO-TAN-NUM-OUT"
       ],
       [
-       "Two; the distance to the point of contact nearer the centre is shorter.",
+       "Two; each distance is equal to the distance from R to the centre.",
        "GEO-TAN-NUM-LENGTH"
       ]
      ]
@@ -632,7 +632,7 @@
       ],
       [
        "Ravi is wrong: from a point 3 cm from O, two tangents can be drawn, one on each side of OP.",
-       "GEO-TAN-NUM-OUT"
+       "GEO-TAN-NUM-INSIDE"
       ],
       [
        "Ravi is wrong: the tangent through P is the line OP itself, because it meets the circle where OP ends.",
@@ -649,11 +649,11 @@
      "opts": [
       [
        "Two: M is half-way to P, so each tangent from M is 6 cm, half of 12 cm.",
-       "GEO-TAN-NUM-LENGTH"
+       "GEO-TAN-NUM-INSIDE"
       ],
       [
        "One: OM = 7.5 cm is close to the radius, so M is on the circle.",
-       "GEO-TAN-NUM-ON"
+       "GEO-TAN-NUM-WHERE"
       ],
       [
        "None: OM = 7.5 cm, so M is inside the circle.",
@@ -680,12 +680,12 @@
     {
      "code": "GEO-TAN-EQ-WHICH",
      "short": "CON",
-     "text": "Mixes up what is equal: thinks the tangent equals the radius or the distance to the centre, or that tangents from different points or to different circles are equal"
+     "text": "Mixes up when tangents are equal: thinks the tangent equals the radius or the distance to the centre, that tangents from different points or to different circles must be equal, or, the other way, that they can never be equal"
     },
     {
      "code": "GEO-TAN-EQ-PYTH",
      "short": "CE",
-     "text": "Gets the Pythagoras step wrong: adds the squares, takes away lengths without squaring, or forgets that OA = OB"
+     "text": "Gets the Pythagoras step wrong: adds the squares, adds or takes away lengths without squaring, or forgets that OA = OB"
     },
     {
      "code": "GEO-TAN-EQ-ADD",
@@ -713,8 +713,8 @@
        "GEO-TAN-EQ-WHICH"
       ],
       [
-       "PA + PB = OP",
-       "GEO-TAN-EQ-ADD"
+       "PA = OP - OA",
+       "GEO-TAN-EQ-PYTH"
       ]
      ]
     },
@@ -787,7 +787,7 @@
       ],
       [
        "It cannot be found without the radius",
-       "GEO-TAN-EQ-WHICH"
+       "GEO-TAN-EQ-ADD"
       ]
      ]
     },
@@ -931,11 +931,11 @@
       ],
       [
        "30 cm",
-       "GEO-TAN-EQ-ADD"
+       "GEO-TAN-EQ-WHICH"
       ],
       [
        "It cannot be found without CD",
-       "GEO-TAN-EQ-WHICH"
+       "GEO-TAN-EQ-ADD"
       ]
      ]
     },
@@ -960,7 +960,7 @@
       ],
       [
        "Wrong: OA and OB are not equal, because A and B are different points of the circle.",
-       "GEO-TAN-EQ-WHICH"
+       "GEO-TAN-EQ-CRIT"
       ]
      ]
     },
@@ -981,7 +981,7 @@
       ],
       [
        "17 cm",
-       "GEO-TAN-EQ-ADD"
+       "GEO-TAN-EQ-PYTH"
       ],
       [
        "√119 cm",
@@ -999,7 +999,7 @@
     {
      "code": "GEO-TAN-CEXT-MID",
      "short": "STEP",
-     "text": "Draws the second circle with the wrong centre (P or O instead of the mid-point M of PO) or the wrong radius (PO instead of half of PO)"
+     "text": "Draws the second circle with the wrong centre (P or O instead of the mid-point M of PO) or the wrong radius (PO, the radius of the given circle or the tangent length, instead of half of PO)"
     },
     {
      "code": "GEO-TAN-CEXT-WHY",
@@ -1014,7 +1014,7 @@
     {
      "code": "GEO-TAN-CEXT-CALC",
      "short": "CE",
-     "text": "Checks a measured length with the wrong calculation: adds the squares, takes away lengths, or stops at half the length"
+     "text": "Checks a measured length with the wrong calculation: adds the squares, takes away lengths, forgets the square root, or stops at half the length"
     },
     {
      "code": "GEO-TAN-CEXT-ORDER",
@@ -1034,7 +1034,7 @@
        null
       ],
       [
-       "Draw the tangent at the point of the circle nearest to P.",
+       "Join P to the points of contact A and B.",
        "GEO-TAN-CEXT-ORDER"
       ],
       [
@@ -1131,7 +1131,7 @@
       ],
       [
        "Because PA passes through M.",
-       "GEO-TAN-CEXT-JOIN"
+       "GEO-TAN-CEXT-WHY"
       ],
       [
        "PA is perpendicular to the radius OA at its end A on the circle.",
@@ -1214,7 +1214,7 @@
       ],
       [
        "8 cm",
-       "GEO-TAN-CEXT-JOIN"
+       "GEO-TAN-CEXT-MID"
       ]
      ]
     },
@@ -1230,10 +1230,10 @@
       ],
       [
        "The two tangents are never equal, because A and B are different points.",
-       "GEO-TAN-CEXT-WHY"
+       "GEO-TAN-CEXT-ORDER"
       ],
       [
-       "She must have joined the wrong points.",
+       "She should measure OA and OB instead: those are the tangents.",
        "GEO-TAN-CEXT-JOIN"
       ],
       [
@@ -1309,7 +1309,7 @@
       ],
       [
        "13 cm",
-       "GEO-TAN-CEXT-MID"
+       "GEO-TAN-CEXT-JOIN"
       ],
       [
        "120/13 cm",

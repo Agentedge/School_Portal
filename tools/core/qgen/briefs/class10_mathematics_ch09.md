@@ -266,3 +266,27 @@ For a teacher to confirm from the printed book:
 - 9.2b q8 A (50°) and q11 A (60°): tag ANGLE kept, though the agent said NONE. Both come from treating the radius as lying along the tangent, so the given tangent-chord angle is copied as the radius-chord angle (q11: then 180 - 60 - 60 = 60). ANGLE's description now says so.
 - 9.2b q10 A ("OQ > OP, so Q is outside and l is a tangent"): tag PROOF kept, though the agent said CONV. It turns the proof's step round (one point outside taken as enough); PROOF's description now names that, and q10 B is the plain CONV slip.
 - 9.2.2a q10 C (60/7 cm): tag HYP kept, though the agent said ADD. (r + 7)² = 13² + r² makes the tangent, written in terms of the radius, the hypotenuse; ADD is kept for adding the two known squares (q4 D, q8 D). Both descriptions are now sharpened to say this.
+
+### Block B (11 Dec 2026): tag check 109 of 144, 25 options or tags changed (the blind solve was done when the block was written)
+- 9.2.1a q3 D ("XY passes through the centre") and q7 B ("check that PX passes through O"): tag PERPAT to WHY. Both are a wrong reason or test, not a wrong drawing.
+- 9.2.1a q5 C ("at the centre of the circle"): tag PERPAT to PARLINE, which names a parallel tangent through the centre.
+- 9.2.1a q9: question changed. The lines were at 1, 2 and 4 cm from l, and no named mistake led to "1 cm" or "4 cm". Now the lines are at 2, 5 and 8 cm from l (3, 0 and 3 cm from the centre), so the answer is "the lines 2 cm and 8 cm from l" (solved again: |5 - 2| = 3 and |5 - 8| = 3 equal the radius, the 5 cm line passes through the centre). Wrong options: "only the line 2 cm" (PARLINE: only one), "the line 5 cm, through the centre" (PARLINE), "only the line 8 cm, because 5 + 3 = 8" (MEASURE: lengths added). Key letter unchanged (A); check line rewritten.
+- 9.2.1a q12 D ("3 cm, the radius"): tag MEASURE to PARLINE. PARLINE now names putting the tangent at the radius from the line.
+- 9.3a q3 B ("none" from a point outside): tag INSIDE to OUT. OUT now names "no tangent" too.
+- 9.3a q5 C, q11 C ("two tangents" from a point inside) and q12 A ("two tangents from M, each 6 cm", M inside): tags OUT, OUT and LENGTH to INSIDE. Each says a tangent can be drawn from a point inside.
+- 9.3a q8 D: option "the distance to the point of contact nearer the centre is shorter" (no 9.3a mistake leads to it) replaced by "each distance is equal to the distance from R to the centre" (LENGTH). Key unchanged (B).
+- 9.3a q12 B ("OM = 7.5 cm is close to the radius, so M is on the circle"): tag ON to WHERE. The slip is placing the point; WHERE now names taking a distance close to the radius as equal to it.
+- 9.3b q1 D: option "PA + PB = OP" (no named mistake leads to it) replaced by "PA = OP - OA" (PYTH: lengths taken away without squaring). Key unchanged (A).
+- 9.3b q4 D ("cannot be found without the radius"): tag WHICH to ADD. The student does not use PA = PB, which ADD names.
+- 9.3b q10 C (30 cm) and D ("cannot be found without CD"): tags ADD and WHICH swapped. 30 cm takes CD as 10 cm, equal to PA, a tangent from other points (WHICH); "needs CD" forgets CR = CA and DR = DB (ADD).
+- 9.3b q11 D ("OA and OB are not equal"): tag WHICH to CRIT, the wrong equal parts in the proof.
+- 9.3b q12 C (17 cm = 12 + 5): tag ADD to PYTH. PYTH now names adding lengths without squaring.
+- 9.3.1a q1 B: option "draw the tangent at the point nearest to P" (no named mistake) replaced by "join P to the points of contact A and B" (ORDER: the last step first). Key unchanged (A).
+- 9.3.1a q5 B ("because PA passes through M"): tag JOIN to WHY, a wrong reason for the tangent.
+- 9.3.1a q8 D (8 cm, the tangent length set on the compasses): tag JOIN to MID. MID now names the wrong radius (the given radius or the tangent length).
+- 9.3.1a q9 B ("never equal, because A and B are different points"): tag WHY to ORDER, which names expecting the two tangents to differ.
+- 9.3.1a q9 C: option "she must have joined the wrong points" (no named mistake) replaced by "she should measure OA and OB instead: those are the tangents" (JOIN). Key unchanged (D).
+- 9.3.1a q12 C (13 cm, the length OP given as AB): tag MID to JOIN, which names giving the wrong segment as the answer.
+- Descriptions widened, tags kept where the agent said NONE: 9.2.1a PERPAT now names another angle to OP (q2 B, 45°); 9.2.1a MEASURE now names the 30°-60°-90° set-square triangle (q8 D, 30°); 9.3a ON now names "infinitely many" (q2 D, q9 D); 9.3b WHICH now names "never equal" (q9 C); 9.3.1a CALC now names a forgotten square root (q6 D, 64 cm; q7 D, 20 cm); 9.3.1a MID now names the given radius on the compasses (q8 B, 6 cm).
+- 9.2.1a q8 B (90°): tag PERPAT kept, though the agent said MEASURE. ∠POQ = 90° is what you get when the line is drawn at O instead of at P, which PERPAT names.
+- 9.3.1a q1 D ("join P to any two points of the circle"): tag JOIN kept, though the agent said ORDER. It joins the wrong points and calls them tangents; nothing is out of order.
