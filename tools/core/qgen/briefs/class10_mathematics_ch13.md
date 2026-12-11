@@ -52,9 +52,9 @@ Try This, Think and Discuss, Exercise 13.1, Exercise 13.2 or the Optional Exerci
 | C | 11 | 13.7a | One draw from a collection of several kinds: students, marbles, coins, fish (Examples 7 and 8; Exercise 13.2 items 1 to 4) | 12 questions drafted |
 | C | 12 | 13.7b | Good and defective items, and the next draw when one is not put back (Example 12; Exercise 13.2 items 8, 9, 12) | 12 questions drafted |
 | C | 13 | 13.7c | Numbered spinners and discs (Exercise 13.2 items 5 and 10) | 12 questions drafted |
-| D | 14 | 13.7d | Two or three coins tossed together (Example 9; Think and Discuss 3 (i); Exercise 13.2 item 14) | to do |
-| D | 15 | 13.7e | Two dice, or a die thrown twice, and two people choosing days (Example 13; Exercise 13.2 items 13 and 15; Optional Exercise item 1) | to do |
-| D | 16 | 13.7f | Working back from a probability to a number of balls or marbles (Optional Exercise items 2 to 4) | to do |
+| D | 14 | 13.7d | Two or three coins tossed together (Example 9; Think and Discuss 3 (i); Exercise 13.2 item 14) | 12 questions drafted |
+| D | 15 | 13.7e | Two dice, or a die thrown twice, and two people choosing days (Example 13; Exercise 13.2 items 13 and 15; Optional Exercise item 1) | 12 questions drafted |
+| D | 16 | 13.7f | Working back from a probability to a number of balls or marbles (Optional Exercise items 2 to 4) | 12 questions drafted |
 
 Not used: Example 10 (marked "Not for Annual exam" in the book) and Example 11 and Exercise 13.2 item 11 (outcomes that
 are points of a line or a region: the "Check This" says the counting definition does not apply to them, and item 11's
@@ -222,3 +222,62 @@ For a teacher to confirm from the printed book:
    replaced. A third agent tagged the five changed questions again: 14 of 15 agreed; the one left (question 12 option D)
    was replaced by "'greater than 8' is sure, because 8 is the largest number" (PRB-NUM-SURE), checked here, not by an
    agent. The answer key was moved in four questions so no letter holds more than 35 percent.
+
+## Block D briefs
+
+Textbook facts used (pp. 316, 321-326): Think and Discuss item 3 (i): "two coins give two heads, two tails or one of each,
+so each is 1/3": is it correct? (p. 316); Remark 3: for two coins HH, HT, TH, TT are the elementary events (p. 314);
+Example 9: Harpreet tosses two different coins at the same time; the outcomes (H, H), (H, T), (T, H), (T, T) are equally
+likely; at least one head is {(H, H), (H, T), (T, H)}, P = 3/4 (p. 321); Example 13: two dice, one red and one yellow;
+(1, 4) differs from (4, 1); n(S) = 6 x 6 = 36; sum 8 is (2, 6), (3, 5), (4, 4), (5, 3), (6, 2), P = 5/36; sum 13 has no
+outcome, P = 0; sum at most 12 is every outcome, P = 1 (pp. 322-323); Exercise 13.2 item 13: complete the table of
+P(sum) for sums 2 to 12, and judge the student who says each of the 11 sums has probability 1/11; item 14: Deskhitha
+tosses a one-rupee coin 3 times and wins if all three results are the same; find the probability that she loses; item
+15: a die thrown twice (the same as two dice thrown together): 5 not coming up either time, 5 coming up at least once
+(p. 325); Optional Exercise item 1: Shyam and Ekta visit a shop on one day of the same week, Tuesday to Saturday, each
+day equally likely: the same day, consecutive days, different days; item 2: 5 red balls and some blue balls, P(blue)
+double P(red), find the blue balls; item 3: 12 balls of which x are black; 6 more black balls are put in and the
+probability of black doubles; find x (pp. 325-326).
+
+Core ideas and must-knows:
+- 13.7d: list the outcomes coin by coin (HH, HT, TH, TT; 8 for three coins); HT and TH are different, so "one of each" is
+  1/2, not 1/3; "at least one" and "exactly one" are different events; "all the same" is HHH and TTT.
+- 13.7e: 36 ordered pairs for two dice (25 for two people choosing from 5 days); the sums are not equally likely (7 has 6
+  pairs, 2 and 12 one each); count (5, 5) once for "at least one 5"; "sum 13" is impossible, "sum at most 12" is sure.
+- 13.7f: write the probability with the unknown in the total (b/(5 + b)); when balls are put in, both the favourable
+  count and the total change; answer the number asked, not the total or a probability.
+
+Named mistakes: in the batch file `batches/class10_mathematics_ch13_blockD.json` (7 for 13.7d, 7 for 13.7e, 6 for 13.7f),
+each with its detailed code and the Mathematics short code.
+
+For a teacher to confirm from the printed book:
+1. No answers are printed for Exercise 13.2 or the Optional Exercise. The answers used are worked out here: Think and
+   Discuss 3 (i): not correct (one of each 1/2, two heads 1/4, two tails 1/4); item 13: 1, 2, 3, 4, 5, 6, 5, 4, 3, 2, 1 out
+   of 36 for sums 2 to 12, and the student is wrong; item 14: 3/4; item 15: 25/36 and 11/36; Optional item 1: 1/5, 8/25,
+   4/5; item 2: 10; item 3: 3.
+2. The online copy shows only three cells of the item 13 table (1/36, 5/36, 1/36) and not which sums they sit under.
+   The questions use only sums 2, 7 and 8, worked out from the 36 pairs.
+3. Optional Exercise item 4 (a jar of 24 marbles) prints its probability as "23 ." online, which cannot be read with
+   certainty (2/3 is likely). It is not used; 13.7f questions 3 and 4 use our own jar (30 marbles, P(green) = 2/5).
+4. "Consecutive days" is read with order counting (Shyam on Tuesday and Ekta on Wednesday differs from the other way
+   round): 8 of 25. The days do not wrap round (Saturday and Tuesday are not consecutive).
+5. Example 13 (iii) asks "less than or equal to 12" but its working calls the event "sum is 12"; the questions use "at
+   most 12".
+6. Our own numbers: three coins apart from item 14, the 30-marble jar, 5 red and 10 blue, 4 green and the yellow balls
+   (three times), 6 red and P(green) = 2/3, the bag of 15 balls with 3 white. Names not in the book (Ravi) are ours;
+   Harpreet, Deskhitha, Shyam and Ekta are the book's.
+7. For the quiz picker: 13.7d questions 7 and 10 share Deskhitha's game, and question 6's right option gives the answers
+   of questions 3 and 4; 13.7e questions 4, 5, 10 and 11 all use the sums of two dice, 6 and 7 the die thrown twice, 3, 8
+   and 9 Shyam and Ekta; 13.7f questions 1, 6 and 10 share item 2 (question 10's right option says Ravi's 10 is right),
+   2, 7 and 8 share item 3, 3 and 4 the jar; show them apart.
+8. Blind checks by separate agents (CONTRACT rule 15): blind solve 36 of 36 agreed; tag check 107 of 108 agreed. The one
+   difference, 13.7e question 9 option B (2/5 for consecutive days), is now tagged PRB-TWO-TOTAL (4 one-way pairs over
+   5 + 5 = 10); the wrap-round reading was dropped from PRB-TWO-COUNT. Also fixed after the solver's points: 13.7f question
+   12 had the numbers of question 8 run backwards (now a bag of 15 balls with 3 white); the right options of 13.7d
+   questions 6 and 10, 13.7e question 10 and 13.7f question 10 were shortened and no longer print other questions'
+   answers. A third agent solved the changed questions (5 of 5) and tagged their wrong options (18 of 18). Kept with a
+   reason: for two coins, PRB-COIN-LUMP (three groups, 1/3 each) and PRB-COIN-ORDER (HT and TH as one) lead to the same
+   three outcomes, so the 1/3 and 2/3 options of 13.7d questions 2, 3, 4 and 12 could carry either; they are tagged LUMP,
+   the reasoning the book's Think and Discuss names, and the tagging agent chose the same. 13.7d question 2 option B (1/2)
+   is tagged PRB-COIN-ATLEAST, though PRB-COIN-ONECOIN also gives 1/2; 13.7e question 6 option B (5/6) is tagged
+   PRB-TWO-TOTAL (10 of 12), though answering for one throw also gives 5/6.

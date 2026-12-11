@@ -1,0 +1,1033 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 13,
+ "chapter_name": "Probability",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), Think and Discuss item 3 (i) (p. 316), Example 9 (p. 321), Example 13 (pp. 322-323), Exercise 13.2 items 13 to 15 (p. 325) and Optional Exercise items 1 to 3 (p. 325). The online copy prints no answers for Exercise 13.2 or the Optional Exercise (the answers used are worked out here), shows only three cells of the table in item 13, and prints the probability in Optional Exercise item 4 as '23 .', which cannot be read with certainty, so item 4's numbers are not used. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "D - two or three coins, two dice and two people's days, working back from a probability",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "13.7d",
+   "seq": 14,
+   "name": "Two or three coins tossed together: listing HH, HT, TH, TT and counting (Example 9; Think and Discuss item 3 (i), p. 316; Exercise 13.2 item 14; pp. 316, 321, 325)",
+   "mistakes": [
+    {
+     "code": "PRB-COIN-LUMP",
+     "short": "CON",
+     "text": "Groups the outcomes by how many heads they have (two heads, two tails, one of each) and treats each group as one equally likely outcome: 1/3 each for two coins, 1/4 each for three"
+    },
+    {
+     "code": "PRB-COIN-ORDER",
+     "short": "CE",
+     "text": "Forgets that order matters: writes HT and TH as one outcome, counts only one of the orders inside an event ('exactly one head' is only HT, 'exactly two heads' with three coins is only HHT), or takes 'HT' to cover TH as well"
+    },
+    {
+     "code": "PRB-COIN-ATLEAST",
+     "short": "CON",
+     "text": "Mixes up 'at least' and 'exactly': reads 'at least one head' as 'exactly one head', or the other way round"
+    },
+    {
+     "code": "PRB-COIN-TOTAL",
+     "short": "CE",
+     "text": "Gets the number of outcomes for three coins wrong: adds (2 + 2 + 2 = 6) instead of multiplying (2 x 2 x 2 = 8)"
+    },
+    {
+     "code": "PRB-COIN-OTHER",
+     "short": "CON",
+     "text": "Gives the probability of the other part (the outcomes NOT in the event), for example winning instead of losing, or 'no head' instead of 'at least one head'"
+    },
+    {
+     "code": "PRB-COIN-PART",
+     "short": "STEP",
+     "text": "Counts only one of the cases that make up the event: only HHH for 'all three the same' (TTT left out)"
+    },
+    {
+     "code": "PRB-COIN-ONECOIN",
+     "short": "CON",
+     "text": "Answers as if only one coin were tossed: a head has probability 1/2, so 'two heads' is 1/2, or a coin has only the 2 outcomes H and T"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Harpreet tosses two different coins at the same time (Example 9). Which list is the sample space, with every outcome equally likely?",
+     "hint": "Write the first coin, then the second coin.",
+     "opts": [
+      [
+       "{two heads, two tails, one of each}",
+       "PRB-COIN-LUMP"
+      ],
+      [
+       "{HH, HT, TT}",
+       "PRB-COIN-ORDER"
+      ],
+      [
+       "{HH, HT, TH, TT}",
+       null
+      ],
+      [
+       "{H, T}",
+       "PRB-COIN-ONECOIN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Harpreet tosses two different coins at the same time (Example 9). What is the probability that she gets at least one head?",
+     "hint": "Which of HH, HT, TH, TT have a head in them?",
+     "check": "len([o for o in [a + b for a in 'HT' for b in 'HT'] if 'H' in o]) == 3 and len([a + b for a in 'HT' for b in 'HT']) == 4",
+     "opts": [
+      [
+       "2/3",
+       "PRB-COIN-LUMP"
+      ],
+      [
+       "1/2",
+       "PRB-COIN-ATLEAST"
+      ],
+      [
+       "1/4",
+       "PRB-COIN-OTHER"
+      ],
+      [
+       "3/4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Two coins are tossed together. What is the probability of getting two heads?",
+     "hint": "How many of the four equally likely outcomes are HH?",
+     "check": "len([o for o in [a + b for a in 'HT' for b in 'HT'] if o == 'HH']) * 4 == len([a + b for a in 'HT' for b in 'HT'])",
+     "opts": [
+      [
+       "1/4",
+       null
+      ],
+      [
+       "1/2",
+       "PRB-COIN-ONECOIN"
+      ],
+      [
+       "1/3",
+       "PRB-COIN-LUMP"
+      ],
+      [
+       "3/4",
+       "PRB-COIN-OTHER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Two coins are tossed together. What is the probability of getting exactly one head?",
+     "hint": "Exactly one head: one coin H and the other T. In how many ways?",
+     "check": "len([o for o in [a + b for a in 'HT' for b in 'HT'] if o.count('H') == 1]) * 2 == len([a + b for a in 'HT' for b in 'HT'])",
+     "opts": [
+      [
+       "1/4",
+       "PRB-COIN-ORDER"
+      ],
+      [
+       "1/2",
+       null
+      ],
+      [
+       "3/4",
+       "PRB-COIN-ATLEAST"
+      ],
+      [
+       "1/3",
+       "PRB-COIN-LUMP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Three coins are tossed together (or one coin is tossed three times). How many equally likely outcomes are there?",
+     "hint": "Each coin doubles the number of outcomes.",
+     "check": "len([a + b + c for a in 'HT' for b in 'HT' for c in 'HT']) == 8 == 2 * 2 * 2",
+     "opts": [
+      [
+       "6",
+       "PRB-COIN-TOTAL"
+      ],
+      [
+       "4",
+       "PRB-COIN-LUMP"
+      ],
+      [
+       "2",
+       "PRB-COIN-ONECOIN"
+      ],
+      [
+       "8",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "A student says: 'If two coins are tossed, there are three outcomes: two heads, two tails, or one of each. So each has probability 1/3' (Think and Discuss, p. 316). Is this correct?",
+     "hint": "List the outcomes coin by coin.",
+     "opts": [
+      [
+       "Correct: there are three outcomes, so each has probability 1/3",
+       "PRB-COIN-LUMP"
+      ],
+      [
+       "Not correct: 'one of each' is HT or TH, so 1/2; two heads and two tails are 1/4 each",
+       null
+      ],
+      [
+       "Not correct: a coin shows only H or T, so each outcome has probability 1/2",
+       "PRB-COIN-ONECOIN"
+      ],
+      [
+       "Not correct: 'one of each' is one of the four outcomes HH, HT, TH, TT, so all three are 1/4",
+       "PRB-COIN-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Deskhitha tosses a one-rupee coin three times. She wins if all three tosses give the same result (three heads or three tails) and loses otherwise (Exercise 13.2 item 14). What is the probability that she loses?",
+     "hint": "List the 8 outcomes. In how many is she a winner?",
+     "check": "len([o for o in [a + b + c for a in 'HT' for b in 'HT' for c in 'HT'] if o not in ('HHH', 'TTT')]) * 4 == 3 * len([a + b + c for a in 'HT' for b in 'HT' for c in 'HT'])",
+     "opts": [
+      [
+       "1/4",
+       "PRB-COIN-OTHER"
+      ],
+      [
+       "7/8",
+       "PRB-COIN-PART"
+      ],
+      [
+       "3/4",
+       null
+      ],
+      [
+       "1/2",
+       "PRB-COIN-LUMP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Three coins are tossed together. What is the probability of getting exactly two heads?",
+     "hint": "Which outcomes have two H and one T? The T can be on any coin.",
+     "check": "len([o for o in [a + b + c for a in 'HT' for b in 'HT' for c in 'HT'] if o.count('H') == 2]) == 3 and len([a + b + c for a in 'HT' for b in 'HT' for c in 'HT']) == 8",
+     "opts": [
+      [
+       "3/8",
+       null
+      ],
+      [
+       "1/4",
+       "PRB-COIN-LUMP"
+      ],
+      [
+       "1/8",
+       "PRB-COIN-ORDER"
+      ],
+      [
+       "1/2",
+       "PRB-COIN-ATLEAST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Three coins are tossed together. What is the probability of getting at least one head?",
+     "hint": "Which outcome has no head at all?",
+     "check": "len([o for o in [a + b + c for a in 'HT' for b in 'HT' for c in 'HT'] if 'H' in o]) == 7 and len([a + b + c for a in 'HT' for b in 'HT' for c in 'HT']) == 8",
+     "opts": [
+      [
+       "3/8",
+       "PRB-COIN-ATLEAST"
+      ],
+      [
+       "7/8",
+       null
+      ],
+      [
+       "1/8",
+       "PRB-COIN-OTHER"
+      ],
+      [
+       "3/4",
+       "PRB-COIN-LUMP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For the game in Exercise 13.2 item 14 (three tosses; Deskhitha wins only if all three are the same), she reasons: 'The result is three heads, three tails or a mix. I win in 2 of these 3, so I lose with probability 1/3.' Judge her reasoning.",
+     "hint": "Are 'three heads', 'three tails' and 'a mix' equally likely?",
+     "check": "len([o for o in [a + b + c for a in 'HT' for b in 'HT' for c in 'HT'] if len(set(o)) > 1]) == 6 and len([o for o in [a + b + c for a in 'HT' for b in 'HT' for c in 'HT'] if len(set(o)) == 1]) == 2",
+     "opts": [
+      [
+       "Wrong: she wins only with HHH, so she loses with probability 7/8",
+       "PRB-COIN-PART"
+      ],
+      [
+       "Wrong: she wins in 2 of the 8 outcomes (HHH, TTT), so she loses with probability 3/4",
+       null
+      ],
+      [
+       "Right: the three results are equally likely, so she loses with probability 1/3",
+       "PRB-COIN-LUMP"
+      ],
+      [
+       "Wrong: she wins in 2 of 8 outcomes, so the probability asked is 2/8 = 1/4",
+       "PRB-COIN-OTHER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Two coins are tossed together. Which of these events has probability 1/2?",
+     "hint": "Find each event's outcomes among HH, HT, TH, TT.",
+     "check": "len([o for o in [a + b for a in 'HT' for b in 'HT'] if o[0] == o[1]]) * 2 == 4 and len([o for o in [a + b for a in 'HT' for b in 'HT'] if 'H' in o]) == 3 and len([o for o in [a + b for a in 'HT' for b in 'HT'] if o == 'HT']) == 1",
+     "opts": [
+      [
+       "At least one head",
+       "PRB-COIN-ATLEAST"
+      ],
+      [
+       "Two heads",
+       "PRB-COIN-ONECOIN"
+      ],
+      [
+       "A head on the first coin and a tail on the second",
+       "PRB-COIN-ORDER"
+      ],
+      [
+       "Both coins show the same face",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Two coins are tossed together. Find P(at least one head) - P(two heads).",
+     "hint": "Find each probability from HH, HT, TH, TT, then subtract.",
+     "check": "(len([o for o in [a + b for a in 'HT' for b in 'HT'] if 'H' in o]) - len([o for o in [a + b for a in 'HT' for b in 'HT'] if o == 'HH']) ) * 2 == len([a + b for a in 'HT' for b in 'HT'])",
+     "opts": [
+      [
+       "1/4",
+       "PRB-COIN-ATLEAST"
+      ],
+      [
+       "1/3",
+       "PRB-COIN-LUMP"
+      ],
+      [
+       "1/2",
+       null
+      ],
+      [
+       "0",
+       "PRB-COIN-ONECOIN"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "13.7e",
+   "seq": 15,
+   "name": "Two dice, or a die thrown twice, and two people choosing days: 36 (or 25) ordered pairs (Example 13; Exercise 13.2 items 13 and 15; Optional Exercise item 1; pp. 322-325)",
+   "mistakes": [
+    {
+     "code": "PRB-TWO-ELEVEN",
+     "short": "CON",
+     "text": "Treats the 11 sums 2 to 12 as equally likely, giving each sum probability 1/11"
+    },
+    {
+     "code": "PRB-TWO-ORDER",
+     "short": "CE",
+     "text": "Treats a pair and its reverse as one outcome: 21 different pairs for two dice instead of 36, 15 for two people's days instead of 25, counts consecutive days only one way round, or lists only one order of each pair while still dividing by 36"
+    },
+    {
+     "code": "PRB-TWO-TOTAL",
+     "short": "CE",
+     "text": "Adds instead of multiplying: uses 6 + 6 = 12 outcomes for two dice, or 5 + 5 = 10 for two people's days (so the 4 consecutive-day pairs give 4/10)"
+    },
+    {
+     "code": "PRB-TWO-COUNT",
+     "short": "CE",
+     "text": "Misses or adds outcomes when listing: leaves out (4, 4) or (6, 6), counts (1, 1) twice, takes only one same-day pair, or also removes the consecutive days from 'different days'"
+    },
+    {
+     "code": "PRB-TWO-SURE",
+     "short": "CON",
+     "text": "Mixes up sure and impossible events: gives 'sum 13' a small chance instead of 0, or gives an event that always happens a probability below 1"
+    },
+    {
+     "code": "PRB-TWO-OTHER",
+     "short": "CON",
+     "text": "Gives the probability of the other part: 'at least once' instead of 'not either time', or 'same day' instead of 'different days'"
+    },
+    {
+     "code": "PRB-TWO-ADD",
+     "short": "STEP",
+     "text": "Counts (5, 5) twice: takes 6 outcomes with a 5 on the first throw plus 6 with a 5 on the second, 12 in all, instead of 11"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Two dice, one red and one yellow, are thrown at the same time (Example 13). How many equally likely outcomes are there?",
+     "hint": "(1, 4) and (4, 1) are different outcomes.",
+     "check": "len([(r, y) for r in range(1, 7) for y in range(1, 7)]) == 36 and len(set((min(p), max(p)) for p in [(r, y) for r in range(1, 7) for y in range(1, 7)])) == 21",
+     "opts": [
+      [
+       "12",
+       "PRB-TWO-TOTAL"
+      ],
+      [
+       "36",
+       null
+      ],
+      [
+       "21",
+       "PRB-TWO-ORDER"
+      ],
+      [
+       "11",
+       "PRB-TWO-ELEVEN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Two dice, one red and one yellow, are thrown at the same time (Example 13). What is the probability that the sum of the two numbers is 8?",
+     "hint": "List the pairs (red, yellow) that add up to 8.",
+     "check": "len([p for p in [(r, y) for r in range(1, 7) for y in range(1, 7)] if p[0] + p[1] == 8]) == 5",
+     "opts": [
+      [
+       "1/11",
+       "PRB-TWO-ELEVEN"
+      ],
+      [
+       "3/36",
+       "PRB-TWO-ORDER"
+      ],
+      [
+       "5/36",
+       null
+      ],
+      [
+       "4/36",
+       "PRB-TWO-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Shyam and Ekta each visit a shop on one day of the same week, Tuesday to Saturday, every day equally likely for each (Optional Exercise item 1). What is the probability that both visit on the same day?",
+     "hint": "How many (Shyam's day, Ekta's day) pairs are there, and how many are the same day?",
+     "check": "len([p for p in [(s, e) for s in range(5) for e in range(5)] if p[0] == p[1]]) * 5 == len([(s, e) for s in range(5) for e in range(5)])",
+     "opts": [
+      [
+       "1/25",
+       "PRB-TWO-COUNT"
+      ],
+      [
+       "1/2",
+       "PRB-TWO-TOTAL"
+      ],
+      [
+       "4/5",
+       "PRB-TWO-OTHER"
+      ],
+      [
+       "1/5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Two dice are rolled together and the numbers are added (Exercise 13.2 item 13). What is the probability that the sum is 7?",
+     "hint": "(1, 6), (2, 5), ... count every order.",
+     "check": "len([p for p in [(r, y) for r in range(1, 7) for y in range(1, 7)] if sum(p) == 7]) * 6 == 36",
+     "opts": [
+      [
+       "1/6",
+       null
+      ],
+      [
+       "1/11",
+       "PRB-TWO-ELEVEN"
+      ],
+      [
+       "5/36",
+       "PRB-TWO-COUNT"
+      ],
+      [
+       "1/7",
+       "PRB-TWO-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Two dice are rolled together and the numbers are added (Exercise 13.2 item 13). What is the probability that the sum is 2?",
+     "hint": "Which pair gives a sum of 2?",
+     "check": "len([p for p in [(r, y) for r in range(1, 7) for y in range(1, 7)] if sum(p) == 2]) == 1",
+     "opts": [
+      [
+       "1/36",
+       null
+      ],
+      [
+       "1/21",
+       "PRB-TWO-ORDER"
+      ],
+      [
+       "1/12",
+       "PRB-TWO-TOTAL"
+      ],
+      [
+       "2/36",
+       "PRB-TWO-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A die is thrown twice (Exercise 13.2 item 15). What is the probability that 5 does not come up either time?",
+     "hint": "Count the pairs with no 5 in either place.",
+     "check": "len([p for p in [(r, y) for r in range(1, 7) for y in range(1, 7)] if 5 not in p]) == 25",
+     "opts": [
+      [
+       "11/36",
+       "PRB-TWO-OTHER"
+      ],
+      [
+       "5/6",
+       "PRB-TWO-TOTAL"
+      ],
+      [
+       "25/36",
+       null
+      ],
+      [
+       "2/3",
+       "PRB-TWO-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A die is thrown twice (Exercise 13.2 item 15). What is the probability that 5 comes up at least once?",
+     "hint": "How many of the 36 pairs have a 5 somewhere? Count (5, 5) once.",
+     "check": "len([p for p in [(r, y) for r in range(1, 7) for y in range(1, 7)] if 5 in p]) == 11",
+     "opts": [
+      [
+       "1/3",
+       "PRB-TWO-ADD"
+      ],
+      [
+       "11/36",
+       null
+      ],
+      [
+       "25/36",
+       "PRB-TWO-OTHER"
+      ],
+      [
+       "1/6",
+       "PRB-TWO-TOTAL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Shyam and Ekta each visit the shop on one day, Tuesday to Saturday, every day equally likely (Optional Exercise item 1). What is the probability that they visit on different days?",
+     "hint": "Start from the same-day pairs.",
+     "check": "len([p for p in [(s, e) for s in range(5) for e in range(5)] if p[0] != p[1]]) * 5 == 4 * 25 and len(set((min(p), max(p)) for p in [(s, e) for s in range(5) for e in range(5)] if p[0] != p[1])) * 3 == 2 * 15",
+     "opts": [
+      [
+       "1/5",
+       "PRB-TWO-OTHER"
+      ],
+      [
+       "4/5",
+       null
+      ],
+      [
+       "2/3",
+       "PRB-TWO-ORDER"
+      ],
+      [
+       "12/25",
+       "PRB-TWO-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Shyam and Ekta each visit the shop on one day, Tuesday to Saturday, every day equally likely (Optional Exercise item 1). What is the probability that they visit on consecutive days?",
+     "hint": "Tuesday-Wednesday is one such pair. Who can go first?",
+     "check": "len([p for p in [(s, e) for s in range(5) for e in range(5)] if abs(p[0] - p[1]) == 1]) == 8",
+     "opts": [
+      [
+       "4/25",
+       "PRB-TWO-ORDER"
+      ],
+      [
+       "2/5",
+       "PRB-TWO-TOTAL"
+      ],
+      [
+       "8/25",
+       null
+      ],
+      [
+       "17/25",
+       "PRB-TWO-OTHER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A student argues: 'With two dice there are 11 possible sums, 2, 3, ..., 12. So each sum has probability 1/11' (Exercise 13.2 item 13). Judge the argument.",
+     "hint": "Are the sums equally likely? Compare sum 2 and sum 7.",
+     "check": "len([p for p in [(r, y) for r in range(1, 7) for y in range(1, 7)] if sum(p) == 7]) == 6 and len([p for p in [(r, y) for r in range(1, 7) for y in range(1, 7)] if sum(p) == 2]) == 1 and len(set(sum(p) for p in [(r, y) for r in range(1, 7) for y in range(1, 7)])) == 11",
+     "opts": [
+      [
+       "Disagree: each die has 6 faces, so there are 12 outcomes, and sum 2 has probability 1/12",
+       "PRB-TWO-TOTAL"
+      ],
+      [
+       "Agree: there are 11 sums and each is one outcome",
+       "PRB-TWO-ELEVEN"
+      ],
+      [
+       "Disagree: there are 21 different pairs, so sum 2 has probability 1/21",
+       "PRB-TWO-ORDER"
+      ],
+      [
+       "Disagree: the 36 pairs are equally likely, not the sums; sum 7 comes in 6 ways, sum 2 in 1 way",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Two dice are rolled and the numbers added. Which sum is the most likely, and with what probability?",
+     "hint": "Count the ordered pairs for the middle sums.",
+     "check": "max(range(2, 13), key=lambda s: len([p for p in [(r, y) for r in range(1, 7) for y in range(1, 7)] if sum(p) == s])) == 7 and len([p for p in [(r, y) for r in range(1, 7) for y in range(1, 7)] if sum(p) == 7]) == 6",
+     "opts": [
+      [
+       "7, with probability 1/6",
+       null
+      ],
+      [
+       "All sums are equally likely, 1/11 each",
+       "PRB-TWO-ELEVEN"
+      ],
+      [
+       "7, with probability 5/36",
+       "PRB-TWO-COUNT"
+      ],
+      [
+       "6, 7 and 8 equally, each with probability 1/7",
+       "PRB-TWO-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Two dice, one red and one yellow, are thrown (Example 13). Which statement is correct?",
+     "hint": "Check each event against all 36 pairs.",
+     "check": "all(sum(p) <= 12 for p in [(r, y) for r in range(1, 7) for y in range(1, 7)]) and not any(sum(p) == 13 for p in [(r, y) for r in range(1, 7) for y in range(1, 7)]) and len([p for p in [(r, y) for r in range(1, 7) for y in range(1, 7)] if sum(p) == 8]) == 5",
+     "opts": [
+      [
+       "Sum 13 has probability 1/36 and 'sum at most 12' has probability 35/36",
+       "PRB-TWO-SURE"
+      ],
+      [
+       "Sum 8 has probability 4/36, from (2, 6), (3, 5), (5, 3) and (6, 2)",
+       "PRB-TWO-COUNT"
+      ],
+      [
+       "'Sum at most 12' has probability 1 and sum 13 has probability 0",
+       null
+      ],
+      [
+       "Sum 7 and sum 8 have the same probability, 1/11 each",
+       "PRB-TWO-ELEVEN"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "13.7f",
+   "seq": 16,
+   "name": "Working back from a probability to a number of balls or marbles (Optional Exercise items 2 to 4; pp. 325-326)",
+   "mistakes": [
+    {
+     "code": "PRB-BACK-TOTAL",
+     "short": "CON",
+     "text": "Leaves the unknown balls out of the total, or divides by the other colour only: writes P(blue) = b/5, or P(black) = x/(12 - x)"
+    },
+    {
+     "code": "PRB-BACK-OLD",
+     "short": "STEP",
+     "text": "After balls are put in, keeps the old total (12 instead of 18) or the old number of black balls (x instead of x + 6) in the new probability"
+    },
+    {
+     "code": "PRB-BACK-SWAP",
+     "short": "CON",
+     "text": "Puts 'double' (or 'three times') on the wrong side: makes the red probability double the blue one"
+    },
+    {
+     "code": "PRB-BACK-WHAT",
+     "short": "STEP",
+     "text": "Answers a different quantity from the one asked: the total, the other colour, the number after adding, or a probability instead of a number of balls"
+    },
+    {
+     "code": "PRB-BACK-PARTS",
+     "short": "CON",
+     "text": "Reads the top or bottom of the probability as a number of balls: P(green) = 2/5 means 2 green balls, or 5 - 2 = 3 blue"
+    },
+    {
+     "code": "PRB-BACK-FLIP",
+     "short": "CE",
+     "text": "Turns the fraction upside down: total over favourable, so P(black) = 12/x, or multiplies by 5/2 instead of 2/5"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A bag has 5 red balls and b blue balls (Optional Exercise item 2). One ball is drawn at random. Which is P(blue)?",
+     "hint": "How many balls are in the bag altogether?",
+     "opts": [
+      [
+       "b/5",
+       "PRB-BACK-TOTAL"
+      ],
+      [
+       "5/(5 + b)",
+       "PRB-BACK-WHAT"
+      ],
+      [
+       "b/(5 + b)",
+       null
+      ],
+      [
+       "(5 + b)/b",
+       "PRB-BACK-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A box has 12 balls, of which x are black (Optional Exercise item 3). One ball is drawn at random. Which is P(black)?",
+     "hint": "Favourable outcomes over all outcomes.",
+     "opts": [
+      [
+       "x/12",
+       null
+      ],
+      [
+       "12/x",
+       "PRB-BACK-FLIP"
+      ],
+      [
+       "x/(12 - x)",
+       "PRB-BACK-TOTAL"
+      ],
+      [
+       "(12 - x)/12",
+       "PRB-BACK-WHAT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A jar has 30 marbles, some green and the rest blue. The probability of drawing a green marble is 2/5. How many marbles are green?",
+     "hint": "Green marbles = P(green) x all the marbles.",
+     "check": "30 * 2 == 5 * 12",
+     "opts": [
+      [
+       "2",
+       "PRB-BACK-PARTS"
+      ],
+      [
+       "18",
+       "PRB-BACK-WHAT"
+      ],
+      [
+       "75",
+       "PRB-BACK-FLIP"
+      ],
+      [
+       "12",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A jar has 30 marbles, some green and the rest blue. The probability of drawing a green marble is 2/5. How many marbles are blue?",
+     "hint": "Find the green marbles first, or use P(blue) = 1 - P(green).",
+     "check": "30 - 30 * 2 // 5 == 18 and 30 * 5 == 3 * 50",
+     "opts": [
+      [
+       "12",
+       "PRB-BACK-WHAT"
+      ],
+      [
+       "18",
+       null
+      ],
+      [
+       "3",
+       "PRB-BACK-PARTS"
+      ],
+      [
+       "50",
+       "PRB-BACK-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A bag has 5 red balls and 10 blue balls. One ball is drawn at random. What is the probability that it is red?",
+     "hint": "Divide by all the balls in the bag.",
+     "check": "5 * 3 == 5 + 10",
+     "opts": [
+      [
+       "1/2",
+       "PRB-BACK-TOTAL"
+      ],
+      [
+       "2/3",
+       "PRB-BACK-WHAT"
+      ],
+      [
+       "3",
+       "PRB-BACK-FLIP"
+      ],
+      [
+       "1/3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A bag contains 5 red balls and some blue balls. The probability of drawing a blue ball is double that of a red ball (Optional Exercise item 2). How many blue balls are in the bag?",
+     "hint": "b/(5 + b) = 2 x 5/(5 + b). The totals are the same.",
+     "check": "10 * 1 == 2 * 5 and 10 * 3 == 2 * (5 + 10)",
+     "opts": [
+      [
+       "5/2",
+       "PRB-BACK-SWAP"
+      ],
+      [
+       "15",
+       "PRB-BACK-WHAT"
+      ],
+      [
+       "10",
+       null
+      ],
+      [
+       "2/3",
+       "PRB-BACK-WHAT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "A box has 12 balls, of which x are black. Then 6 more black balls are put in (Optional Exercise item 3). Which is the new probability of drawing a black ball?",
+     "hint": "Both the black balls and the total change.",
+     "opts": [
+      [
+       "(x + 6)/12",
+       "PRB-BACK-OLD"
+      ],
+      [
+       "(x + 6)/18",
+       null
+      ],
+      [
+       "x/18",
+       "PRB-BACK-OLD"
+      ],
+      [
+       "18/(x + 6)",
+       "PRB-BACK-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A box has 12 balls, of which x are black. If 6 more black balls are put in, the probability of drawing a black ball becomes double what it was before (Optional Exercise item 3). Find x.",
+     "hint": "(x + 6)/18 = 2 x x/12.",
+     "check": "(3 + 6) * 12 == 2 * 3 * 18 and (6 + 6) == 2 * 6",
+     "opts": [
+      [
+       "6",
+       "PRB-BACK-OLD"
+      ],
+      [
+       "9",
+       "PRB-BACK-WHAT"
+      ],
+      [
+       "1/4",
+       "PRB-BACK-WHAT"
+      ],
+      [
+       "3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A bag has 4 green balls and some yellow balls. The probability of drawing a yellow ball is three times that of a green ball. How many yellow balls are in the bag?",
+     "hint": "Both probabilities have the same total, so compare the numbers of balls.",
+     "check": "12 * 1 == 3 * 4 and 3 * 4 == 12 and 4 + 12 == 16",
+     "opts": [
+      [
+       "12",
+       null
+      ],
+      [
+       "4/3",
+       "PRB-BACK-SWAP"
+      ],
+      [
+       "16",
+       "PRB-BACK-WHAT"
+      ],
+      [
+       "3",
+       "PRB-BACK-PARTS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For Optional Exercise item 2 (5 red balls, b blue balls, P(blue) double P(red)), Ravi writes: 'P(blue) = b/5 and P(red) = 5/5, so b/5 = 2 and b = 10.' Judge his work.",
+     "hint": "What is the total number of balls in the bag?",
+     "check": "10 * (5 + 10) == 2 * 5 * (5 + 10) and 10 == 2 * 5",
+     "opts": [
+      [
+       "Right: his working and his answer are both correct",
+       "PRB-BACK-TOTAL"
+      ],
+      [
+       "Wrong answer: red must be double, so b = 5/2",
+       "PRB-BACK-SWAP"
+      ],
+      [
+       "Right answer, wrong working: the total is 5 + b, so b/(5 + b) = 2 x 5/(5 + b)",
+       null
+      ],
+      [
+       "Wrong answer: the answer should be the 15 balls in the bag",
+       "PRB-BACK-WHAT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A bag has 6 red balls and some green balls. The probability of drawing a green ball is 2/3. How many green balls are there?",
+     "hint": "Let g be the green balls. The total is 6 + g.",
+     "check": "12 * 3 == 2 * (6 + 12) and 4 * 3 == 2 * 6",
+     "opts": [
+      [
+       "4",
+       "PRB-BACK-TOTAL"
+      ],
+      [
+       "12",
+       null
+      ],
+      [
+       "18",
+       "PRB-BACK-WHAT"
+      ],
+      [
+       "2",
+       "PRB-BACK-PARTS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A bag has 15 balls, of which 3 are white. How many more white balls must be put in so that the probability of drawing a white ball becomes double what it was?",
+     "hint": "Old probability 3/15. With k more white balls: (3 + k)/(15 + k).",
+     "check": "(3 + 5) * 15 == 2 * 3 * (15 + 5) and (3 + 3) * 15 == 2 * 3 * 15 and (3 + 5) * 5 == 2 * (15 + 5)",
+     "opts": [
+      [
+       "5",
+       null
+      ],
+      [
+       "2/5",
+       "PRB-BACK-WHAT"
+      ],
+      [
+       "3",
+       "PRB-BACK-OLD"
+      ],
+      [
+       "8",
+       "PRB-BACK-WHAT"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
