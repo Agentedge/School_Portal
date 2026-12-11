@@ -30,7 +30,7 @@
     {
      "code": "ALG-GP-DEF-FRACR",
      "short": "CON",
-     "text": "Thinks r must be a whole number greater than 1, so a falling list or a fraction ratio cannot be a GP"
+     "text": "Thinks a GP must be made of whole numbers multiplied by a whole-number r greater than 1, so a falling list, a fraction ratio or a fraction term cannot be a GP"
     },
     {
      "code": "ALG-GP-DEF-GROWTH",
@@ -63,8 +63,8 @@
        "ALG-GP-DEF-GROWTH"
       ],
       [
-       "By adding a number that grows by 1 each time",
-       "ALG-GP-DEF-ADD"
+       "By multiplying the term before it by the same whole number, which must be bigger than 1",
+       "ALG-GP-DEF-FRACR"
       ]
      ]
     },
@@ -295,7 +295,7 @@
      "b": "Evaluate",
      "q": "Kiran says: \"1, 4, 9, 16, ... is a GP, because every term is bigger than the one before it.\" Judge this.",
      "hint": "Find every ratio, not just the first.",
-     "check": "4/1 == 4 and isclose(9/4, 2.25) and 4 - 1 == 3 and 9 - 4 == 5",
+     "check": "4/1 == 4 and isclose(9/4, 2.25) and 16/4 == 4",
      "opts": [
       [
        "Right",
@@ -310,8 +310,8 @@
        "ALG-GP-DEF-GROWTH"
       ],
       [
-       "Wrong: it is an AP with d = 3",
-       "ALG-GP-DEF-ADD"
+       "Right: 4 ÷ 1 = 4 and 16 ÷ 4 = 4, so the ratio stays 4",
+       "ALG-GP-DEF-POWER"
       ]
      ]
     },
@@ -365,7 +365,7 @@
     {
      "code": "ALG-GP-TEST-FRAC",
      "short": "CE",
-     "text": "Slips when dividing fractions or decimals, or when taking a square root"
+     "text": "Slips when dividing fractions or decimals (or rounds an awkward quotient, such as 555 ÷ 55, to a whole number), or when taking a square root"
     },
     {
      "code": "ALG-GP-TEST-PATTERN",
@@ -396,7 +396,7 @@
       ],
       [
        "1/25",
-       "ALG-GP-TEST-FRAC"
+       "ALG-GP-TEST-ONERATIO"
       ],
       [
        "1/5",
@@ -457,25 +457,25 @@
     {
      "d": "Easy",
      "b": "Apply",
-     "q": "Do This (section 6.5): which of these lists is NOT a GP?",
+     "q": "Do This (section 6.5): which of these lists is a GP?",
      "hint": "Divide each term by the one before it, for every list.",
-     "check": "4/1 != 9/4 and 12/6 == 24/12 == 48/24 and 20/4 == 100/20 == 500/100 and 90/30 == 270/90 == 810/270",
+     "check": "4/1 != 9/4 and 6/3 != 9/6 and 20/4 == 100/20 == 500/100 and 4/2 != 12/4",
      "opts": [
       [
        "1, 4, 9, 16, ...",
-       null
+       "ALG-GP-TEST-PATTERN"
       ],
       [
-       "6, 12, 24, 48, ...",
+       "3, 6, 9, 12, ...",
        "ALG-GP-TEST-DIFF"
       ],
       [
        "4, 20, 100, 500, ...",
-       "ALG-GP-TEST-DIFF"
+       null
       ],
       [
-       "30, 90, 270, 810, ...",
-       "ALG-GP-TEST-DIFF"
+       "2, 4, 12, 48, ...",
+       "ALG-GP-TEST-ONERATIO"
       ]
      ]
     },
@@ -844,7 +844,7 @@
       ],
       [
        "Yes, with r = -2",
-       "ALG-GP-WRITE-ADDR"
+       "ALG-GP-WRITE-APGP"
       ],
       [
        "No: the same number, 2, is taken away each time, so the numbers form an AP",
