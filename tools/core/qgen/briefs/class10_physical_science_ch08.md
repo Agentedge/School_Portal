@@ -1,0 +1,144 @@
+# Class 10 Physical Science, Chapter 8: Chemical Bonding
+
+Source: SCERT Telangana, *Physical Sciences, Class X*, first published 2014, new impressions 2015 to 2021 ("Free
+distribution by Govt. of T.S. 2021-22"), Chapter 8, pp. 150-175.
+Official copy: https://scert.telangana.gov.in/pdf/publication/ebooks2019/10%20physics%20em%202021.pdf
+Read on 2026-12-11 (detailed notes asked of the reading tool, one part of the chapter at a time, not a word-for-word
+copy; the chapter starts a little after character 272,000 of the file's text and Chapter 9 starts on p. 176). This is
+the copy named in `PROGRESS.md`. The school (Stephen) confirmed on 9 Dec 2026 that the syllabus is unchanged for
+2026-27. That is his word, not a page-by-page comparison; a teacher should still check this topic list against the
+book used in class.
+
+**The notes show no section numbers in this chapter** (only "Chapter 8" and the headings). The section numbers in the
+topic codes below (8.1 to 8.9) are ours: one number per main part, in the order the parts appear. Page numbers come
+from the reading tool and may be off by one.
+
+Textbook headings and content: opening questions (why H2O and not HO2, NaCl and not NaCl2; salt from a shaker stays
+together) (p. 150); electrostatic attraction and repulsion between approaching atoms, only valence electrons affected;
+electrolysis: the metal part goes to the negative electrode, so metals give positive and non-metals negative particles,
+which explains NaCl and KCl but not carbon compounds or molecules of one element; Davy (1778-1819), Royal Institution,
+a battery of more than 250 metal plates, potassium and sodium from fused salts in 1807 (p. 151) = our 8.1; valence
+electrons, the noble gases almost inert, Table 1 (He 2, 2; Ne 10, 2 8; Ar 18, 2 8 8; Kr 36, 2 8 18 8), eight valence
+electrons except helium; Lewis dot structures (the symbol for the nucleus and inner electrons, dots or crosses for
+valence electrons, two at a time on four sides; Ar, Na as "Nax"); Activity 1 / Table 2 (H, He, Be, B, C, N, O: group,
+valence electrons, Lewis structure); valence electrons from the group number for groups 1-2 and 13-18 (pp. 152-153) =
+our 8.2; the electronic theory of valence of Lewis and Kossel (1916), the octet (ns2 np6), a rule not a law; the
+group-by-group tendencies: IA loses 1 (Na 2,8,1 to Na+ 2,8), IIA loses 2 (Mg), IIIA loses 3 (Al), VIA gains 2
+(O 2,6 to O2- 2,8), VIIA gains 1 (F), VIIIA neither (Ne); any species with eight valence electrons is stable; the octet
+rule; Lewis's kernel; chemical bond: an attractive force between two atoms or groups of atoms giving a stable entity;
+only ionic and covalent bonds are discussed (pp. 154-156) = our 8.3; Kossel's facts (i) to (v) (P 2,8,5 to P3-,
+S to S2-, Cl to Cl-); ionic (electrovalent) bond; valency of a non-metal = 8 - group number, of a metal = group number
+(p. 157); NaCl, MgCl2, Na2O, AlCl3 with configurations (pp. 158-159); the NaCl lattice (face-centred cubic),
+non-directional forces, coordination number 6 (p. 160); cation and anion formation: size, ionisation potential,
+electron affinity, electronegativity; an ionic bond when the electronegativity difference is 1.9 or more (pp. 160-161)
+= our 8.4; the covalent bond (Lewis 1916): sharing, octet or duplet, F2; O2 double bond, N2 triple bond (pp. 161-162);
+CH4, NH3, H2O; covalency; bond length (nm or A) and bond energy; 1 A = 10^-10 m = 0.1 nm = 100 pm (pp. 163-164);
+drawbacks of the electronic theory; Table 3 (bond lengths and energies: H-H 0.74, 436; F-F 1.44, 159; Cl-Cl 1.95, 243;
+Br-Br 2.28, 193; I-I 2.68, 151; H-F 0.918, 570; H-Cl 1.27, 432; H-Br 1.42, 366; H-I 1.61, 298; H-O 0.96, 460;
+H-N 1.01, 390; H-C 1.10, 410); bond angles BeCl2 180, BF3 120, CH4 109 28', NH3 107 48', H2O 104 31' (p. 165) =
+our 8.5; VSEPR theory (Sidgwick and Powell 1940; Gillespie and Nyholm 1957), the postulates and the five shapes
+(pp. 165-167) = our 8.6; valence bond theory (Pauling 1954), overlap, sigma and pi bonds, H2, Cl2, HCl, N2, O2
+(pp. 168-169) = our 8.7; hybridisation (Pauling 1931): BeCl2 sp, BF3 sp2, NH3 and H2O sp3 (pp. 169-172) = our 8.8;
+Table 4 (NaCl, HCl, C2H6: formula mass, appearance, melting and boiling points, solubility, activity), polar covalent
+bond, "like dissolves like" (pp. 172-173) = our 8.9; Key words, What we have learnt, Reflections 1-5, Application 1-4,
+Higher order 1, Multiple choice 1-7, a suggested project; no answers printed (pp. 173-175).
+
+## Topic list (19 topics, 6 blocks, all unverified)
+
+| Block | Seq | Code | Topic | Status |
+|---|---|---|---|---|
+| A | 1 | 8.1a | Why atoms combine: attraction and repulsion, valence electrons only, electrolysis, what the particle idea explains, Davy, the chemical bond (pp. 150-151, 156) | 12 questions drafted |
+| A | 2 | 8.2a | Valence electrons and the noble gases: Table 1, helium's 2, why they are inert, valence electrons from the group number and the atomic number (pp. 152-155; MCQ 4) | 12 questions drafted |
+| A | 3 | 8.2b | Lewis dot structures: symbol and kernel, dots or crosses, two per side, Ar and Na, Activity 1 (pp. 152-153, 156; Reflections 5) | 12 questions drafted |
+| B | 4 | 8.3a | The Lewis-Kossel theory (1916), the octet and the octet rule, a rule not a law, helium's duplet (pp. 154-156) | to do |
+| B | 5 | 8.3b | Losing and gaining electrons by group: IA, IIA, IIIA, VIA, VIIA, VIIIA, the ions and their arrangements (pp. 154-155; MCQ 2) | to do |
+| B | 6 | 8.4a | Kossel's ionic bond, facts (i) to (v), the electrovalent bond, valency of metals and non-metals (pp. 156-157) | to do |
+| C | 7 | 8.4b | Forming NaCl, MgCl2, Na2O, AlCl3 (and CaO): electrons lost and gained, formulae (pp. 158-159; Application 1) | to do |
+| C | 8 | 8.4c | The ionic lattice: non-directional forces, NaCl's face-centred cubic lattice, coordination number 6 (p. 160) | to do |
+| C | 9 | 8.4d | Which atoms form cations and anions: size, ionisation potential, electron affinity, electronegativity; the 1.9 rule (pp. 160-161; MCQ 1; Application 2) | to do |
+| D | 10 | 8.5a | The covalent bond: sharing a pair, octet or duplet, F2, single bonds (pp. 161-162) | to do |
+| D | 11 | 8.5b | Double and triple bonds: O2 and N2 (p. 162) | to do |
+| D | 12 | 8.5c | CH4, NH3, H2O; covalency (pp. 163-164; MCQ 3, 5; Reflections 1; Higher order 1) | to do |
+| E | 13 | 8.5d | Bond length and bond energy: definitions, units, the angstrom, Table 3 (pp. 164-165; Reflections 3) | to do |
+| E | 14 | 8.5e | Drawbacks of the electronic theory; the bond angles of BeCl2, BF3, CH4, NH3, H2O (p. 165) | to do |
+| E | 15 | 8.6a | VSEPR theory: who and when, the postulates, the five shapes and angles, lone pairs squeeze angles (pp. 165-167; MCQ 7) | to do |
+| F | 16 | 8.7a | Valence bond theory: overlap of half-filled orbitals, sigma and pi bonds, H2, Cl2, HCl, N2, O2 (pp. 168-169; Application 4) | to do |
+| F | 17 | 8.8a | Hybridisation: definition, BeCl2 (sp), BF3 (sp2) (pp. 169-171; MCQ 6) | to do |
+| F | 18 | 8.8b | sp3 in NH3 and H2O; why their angles are less than 109 28' (pp. 171-172) | to do |
+| F | 19 | 8.9a | Properties of ionic and covalent compounds, Table 4, the polar covalent bond, like dissolves like (pp. 172-173) | to do |
+
+Not used: the opening questions on energy in reactions (no taught answer on these pages); Reflections 2 and Higher
+order 1 where they ask for a drawn Lewis picture (asked in words where possible); Reflections 4 and Application 3
+(open drawing or explaining items); the suggested project; every figure (Davy's set-up, the voltaic pile, the lattice,
+the shapes and the orbital pictures), which are asked about in words only.
+
+## Block A briefs
+
+Textbook facts used (pp. 150-156): common salt from a shaker does not come apart, so something holds its atoms; late
+19th and early 20th century scientists knew gravitational, magnetic and electrostatic forces and electrons and protons,
+and took electrostatic attraction as the cause; when two atoms come close, each atom's electrons are attracted by the
+other's nucleus, electrons repel electrons and nuclei repel nuclei; if attraction is more than repulsion the atoms
+combine, if repulsion is more they do not; inner-shell electrons and nuclei are hardly affected, the outermost
+(valence) electrons are; in electrolysis the metal part moved to the negative electrode and the non-metal part to the
+positive one, so metals give positive particles and non-metals negative ones, held by electrostatic force; this
+explains NaCl and KCl but not carbon compounds or molecules of one element; Davy (1778-1819), professor at the Royal
+Institution, London, built a battery of more than 250 metal plates and in 1807 got potassium and sodium by electrolysis
+of fused salts; valence electrons form bonds; the noble gases (group 18, VIII A) are almost inert and form no
+molecules; Table 1: He 2 (2), Ne 10 (2, 8), Ar 18 (2, 8, 8), Kr 36 (2, 8, 18, 8); all but helium have eight valence
+electrons; helium's two fill its only shell; Lewis symbols: the symbol for the nucleus and inner electrons, dots or
+crosses for the outer electrons, two at a time on each of the four sides (Ar, four pairs; Na, one cross); Activity 1:
+H, He, Be, B, C, N, O with group number, valence electrons and Lewis structure; for groups 1-2 and 13-18 the group gives
+the valence electrons (group 1 one, group 2 two, group 13 three, group 14 four, and so on); Lewis's kernel: the nucleus
+with all but the outermost electrons, the outer shell holding up to eight (p. 156); a chemical bond is an attractive
+force between two atoms or groups of atoms that gives a stable entity (p. 156); Multiple choice 4 (helium);
+Reflections 5 (Lewis notation for Be, Ca, Li); no answers printed.
+
+Core ideas and must-knows:
+- 8.1a: electrostatic attraction against repulsion, and which pairs attract and repel; only valence electrons change;
+  the electrolysis result and what it can and cannot explain; Davy's battery and 1807; the meaning of a chemical bond.
+- 8.2a: what valence electrons are; Table 1; helium's 2 and the others' 8; a full outer shell as the reason for
+  inertness; valence electrons from the group number (group minus 10 for groups 13 to 18) or from the arrangement.
+- 8.2b: the symbol stands for the kernel; only valence electrons are drawn; at most two on each of four sides; the
+  number of dots for Activity 1's elements and for Li, Be and Ca; helium has 2.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch08_blockA.json` (7, 7 and 6 per topic), each with
+its detailed code and the Physical Science short code (CON, CALC).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 102 of 108; all 6 worked out:
+- 8.2a q3 (which noble gas lacks an octet; argon, krypton and neon all tagged HE): rebuilt as "how many electrons in
+  helium's outer shell", with 8 (HE), 0 (INERT) and 1 for period 1 (PERIOD).
+- 8.2a q4 D ("each has only 2 valence electrons", NONE): now "18 in the outer shell" (TABLE).
+- 8.2a q5 (boron: "2" could be the first shell or the period): now chlorine, group 17 and period 3, with 17 and 9
+  (GROUP) and 3 (PERIOD).
+- 8.2a q7 D ("8" for atomic number 16, group 16): the group is no longer given, and the option reads "8, the electrons
+  of the middle shell" (WHICH).
+- 8.2b q4 D (one cross for all 11 electrons, ALLDOTS or CROSS) and B (sodium "needs one more", which is untrue):
+  rebuilt as lithium's Lewis structure (Reflections 5), with 3 dots (ALLDOTS), 7 (COUNT, octet) and 2 (COUNT, shells).
+- 8.2b q6 (pairs of Activity 1 elements: every period-2 pair matches under "one dot per shell"): rebuilt as "which has
+  exactly 3 dots", boron, against nitrogen (COUNT), lithium (ALLDOTS) and sodium (COUNT, shells).
+- From the agents' notes: 8.1a q9 and q11's right options stood out by length (evened out); 8.2a q12 D argued against
+  its own label (now "Only P: silicon's shells are 2, 10, 2", SHELL); 8.2a q2's "2" could be the first shell or the
+  period (now "0, as neon does not react", INERT).
+- The 10 changed questions were solved and tagged again by a second pair of agents: 10 of 10; 29 of 30. The one
+  difference, 8.2a q2's "18" for neon (TABLE or GROUP), now reads "2, as neon is in period 2" (PERIOD); this last
+  change was not sent out a third time. The answer positions of 8.2b q10 and q12 were moved to break a run of four C's.
+- Kept with a reason: 8.2a q5's "17" is GROUP; it is also chlorine's atomic number, which the question does not give.
+
+For a teacher (A PERSON MUST LOOK):
+1. No answers are printed for this chapter, and Table 2 (Activity 1) can be read online only for hydrogen. The dot
+   counts for He, Be, B, C, N and O are worked out from the book's own rule after the table (p. 153).
+2. The Lewis pictures cannot be seen online. The rule used (only valence electrons, two at a time on each of four
+   sides; argon four pairs, sodium one cross) is from the text. Oxygen drawn as 2, 2, 1, 1 (8.2b q12) follows "at most
+   two on a side"; the book may draw its own arrangement.
+3. The book says Davy got potassium and sodium from "fused salts". Historically he electrolysed molten potash and soda
+   (KOH and NaOH). The questions follow the book's wording.
+4. The reading tool once gave krypton's arrangement as "2, 8, 18, 8, 8" (table layout); 2, 8, 18, 8 adds up to 36 and
+   is used.
+5. "Group number minus 10" is our wording of the book's "group 13 has three, group 14 has four, and so on".
+   Chlorine (group 17), silicon, and the atomic numbers 16, 17 and 19 are our examples; calcium and lithium are from
+   Reflections 5.
+6. Questions that show each other's answers must not share a quiz: 8.1a q3 and q11, and 8.2a q1 (only valence
+   electrons change); 8.1a q4, q10 and q12 (the electrodes); 8.1a q5 and q12 (Davy); 8.1a q8 and q9 (the chemical
+   bond); 8.2a q3, q4 and q11 with 8.2b q11 (helium's 2, the full shell); 8.2b q1, q2 and q8 (symbol and kernel);
+   8.2b q5, q9 and q12 (two on a side); 8.2b q4 and q10 (one dot for 2, 8, 1 and 2, 8, 8, 1); 8.2a q10 and 8.2b q10
+   (2, 8, 8, 1).
