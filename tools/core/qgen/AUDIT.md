@@ -49,7 +49,7 @@ so the run does both checks on it; on every other block it does the tag check on
 | Mathematics | 7 Coordinate Geometry | D | `class10_mathematics_ch07_blockD.json` | 36 | 108 | tags | checked (tags 104 of 108 agree; 1 fixed) |
 | Mathematics | 7 Coordinate Geometry | E | `class10_mathematics_ch07_blockE.json` | 48 | 144 | tags | checked (tags 136 of 144 agree; 7 fixed) |
 | Mathematics | 7 Coordinate Geometry | F | `class10_mathematics_ch07_blockF.json` | 48 | 144 | tags | checked (tags 126 of 144 agree; 15 fixed) |
-| Mathematics | 8 Similar Triangles | A | `class10_mathematics_ch08_blockA.json` | 48 | 144 | tags | to do |
+| Mathematics | 8 Similar Triangles | A | `class10_mathematics_ch08_blockA.json` | 48 | 144 | tags | checked (tags 142 of 144 agree; 2 fixed) |
 | Mathematics | 8 Similar Triangles | B | `class10_mathematics_ch08_blockB.json` | 60 | 180 | tags | to do |
 | Mathematics | 8 Similar Triangles | C | `class10_mathematics_ch08_blockC.json` | 60 | 180 | tags | to do |
 | Mathematics | 8 Similar Triangles | D | `class10_mathematics_ch08_blockD.json` | 36 | 108 | tags | to do |
@@ -75,6 +75,7 @@ so the run does both checks on it; on every other block it does the tag check on
 
 ## Run log (newest first; one line per block: date, block, results, what was fixed, anything a person must look at)
 
+- 2026-12-11: Maths Ch 8 Block A. Tag check 142 of 144; 2 tags corrected (both in 8.2c q6, which asks only for an angle); 1 description widened. Nothing for a person beyond the usual teacher review.
 - 2026-12-11: Maths Ch 7 Block F. Tag check 126 of 144; 15 options or tags changed: 7 tags corrected, 8 options replaced; 3 descriptions widened; 3 tags kept with reasons. More than 10 changes: a teacher should look at 7.9.1a q10, 7.9.2b q3 and 7.9.2b q9 first.
 - 2026-12-11: Maths Ch 7 Block E. Tag check 136 of 144; 7 options or tags changed: 2 tags corrected, 5 options replaced; 2 descriptions widened; 1 tag kept with a reason. Nothing for a person beyond the usual teacher review.
 - 2026-12-11: Maths Ch 7 Block D. Tag check 104 of 108; 1 tag corrected; 3 descriptions widened; 4 tags kept with reasons. Nothing for a person beyond the usual teacher review.

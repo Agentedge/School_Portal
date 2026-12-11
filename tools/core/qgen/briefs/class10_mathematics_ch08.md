@@ -609,3 +609,8 @@ For a teacher to confirm from the printed book:
 - Medium tests: what the contradiction shows, the negation of the 3, 4, 5 statement, the converse of Theorem 8.8, the converse of "if x = 3 then x² = 9".
 - Hard tests: judging Kiran's converse, a proof by contradiction for 4, 5, 7, the negation of an inequality with 6, 8, 10.
 - Named mistakes: OPP, TRUTH, SWAP, CONVTRUE, ASSUME, STOP.
+
+## Back-check
+
+### Block A (11 Dec 2026): tag check 142 of 144, 2 tags changed (the blind solve was done when the block was written)
+- 8.2c q6 C (25°) and D (52°): tags INVERT and ADD to ANGLE. The question asks only for an angle, so each wrong option comes from thinking the angle changes with the scale factor (here divided by 2, or 2 added). ANGLE's description now names dividing too.
