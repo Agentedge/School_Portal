@@ -63,9 +63,9 @@ suggested experiments and projects (p. 106).
 | B | 6 | 5.3b | Hypermetropia: near point, image behind the retina, biconvex lens, 1/f = 1/25 - 1/d (pp. 88-90; Reflections item 2; Application item 4) | 12 questions drafted |
 | B | 7 | 5.3c | Presbyopia and bifocal lenses (p. 90) | 12 questions drafted |
 | B | 8 | 5.3d | Power of a lens: P = 1/f, the dioptre, Example 1 (pp. 90-91) | 12 questions drafted |
-| C | 9 | 5.4a | The prism and its angles; Lab Activity, the d against i1 graph, minimum deviation (pp. 91-94) | to do |
-| C | 10 | 5.4b | Angle relations: r1 + r2 = A, A + d = i1 + i2, i1 = i2 and r1 = A/2 at minimum deviation (pp. 94-95; Application item 3; MCQ 4) | to do |
-| C | 11 | 5.4c | n = sin((A + D)/2) / sin(A/2): Example 2 (pp. 95-96; Reflections item 3) | to do |
+| C | 9 | 5.4a | The prism and its angles; Lab Activity, the d against i1 graph, minimum deviation (pp. 91-94) | 12 questions drafted |
+| C | 10 | 5.4b | Angle relations: r1 + r2 = A, A + d = i1 + i2, i1 = i2 and r1 = A/2 at minimum deviation (pp. 94-95; Application item 3) | 12 questions drafted |
+| C | 11 | 5.4c | n = sin((A + D)/2) / sin(A/2): Example 2 (pp. 95-96; Reflections item 3) | 12 questions drafted |
 | D | 12 | 5.5a | Dispersion: Activities 3 and 4, VIBGYOR, red least and violet most deviated (pp. 96-97) | to do |
 | D | 13 | 5.5b | Why dispersion happens: index falls with wavelength, frequency unchanged, v = frequency x wavelength (pp. 97-98; Reflections item 6; MCQ 3) | to do |
 | D | 14 | 5.6a | Rainbow: Activity 5, the drop, 40 and 42 degrees, the cone, red outermost (pp. 99-100; Reflections items 4, 5) | to do |
@@ -74,7 +74,8 @@ suggested experiments and projects (p. 106).
 Not used: the opening questions (answered by the chapter); Multiple choice item 1 (perceived size: the book prints
 no answer and the notes do not show it saying what the seen size depends on); Reflections item 8 (a converging lens
 in front of the eye: open answer, no printed answer); Application items 1 and 2 (item 1 needs the figure; item 2,
-ground glass, is not taught in the notes); Activity 4's mirror in water if its result cannot be read; the
+ground glass, is not taught in the notes); Multiple choice item 4 (which side of the prism is horizontal: it names
+the labels of a figure the online copy cannot show); Activity 4's mirror in water if its result cannot be read; the
 suggested experiments and projects (open answers). Block E may be split in two topics (5.7a, 5.7b) by the writer if
 the pages carry enough for 24 questions.
 
@@ -190,3 +191,60 @@ For a teacher (A PERSON MUST LOOK):
 5. Questions that show each other's answers must not share a quiz: 5.3a q1 and q2 (what a myopic eye sees and
    where the image forms); 5.3b q1, q2 and q9; 5.3b q5 and 5.3c q9 and 5.3d q10 (near point 50 cm, f = 50 cm);
    5.3b q6 and 5.3d q6 (Application item 4); 5.3c q2, q7 and q11 (the bifocal parts).
+
+## Block C briefs
+
+Textbook facts used (pp. 91-97, 104-105): a prism is a transparent medium bounded by at least two plane surfaces
+inclined at an angle, so light enters at one and leaves at the other; PQ and PR are the refracting faces; A is the
+angle between them; i1 is the angle between the incident ray and the normal at M on PQ; i2 the angle between the
+emergent ray and the normal at N on PR; d the angle between the incident and emergent rays. Lab Activity: trace the
+prism (triangle PQR), measure A, draw the normal at M, draw the incident ray at 30 degrees, fix pins A and B, look
+through PR and fix C and D in line, join the holes to find the emergent ray, extend both rays to meet at O and
+measure d; repeat for 40, 50 degrees. The deviation first decreases and then increases; on the graph of d against i1
+the line parallel to the X-axis touching the lowest point meets the Y-axis at D; at minimum deviation i1 = i2 and the
+ray inside is parallel to the base QR; a given refractive index gives only one angle of minimum deviation (p. 97).
+Derivation: d = (i1 + i2) - (r1 + r2); r1 + r2 = A; A + d = i1 + i2; sin i1 = n sin r1; n sin r2 = sin i2; at minimum
+deviation i1 = (A + D)/2, r1 = A/2, n = sin((A + D)/2) / sin(A/2). Example 2: A = 60, D = 30. Application item 3:
+i = 40, D = 30, printed answer 50 and 25 degrees.
+
+Core ideas and must-knows:
+- 5.4a: a prism has two plane refracting faces at an angle A; i1 and i2 are measured from the normals; d is the angle
+  between the incident and emergent rays, found by extending them; the second pair of pins is set by looking through
+  the other face.
+- 5.4b: d falls and then rises as i1 grows; D is the lowest point, read on the d axis; there i1 = i2 and the ray
+  inside is parallel to the base; r1 + r2 = A; A + d = i1 + i2; at minimum deviation i1 = (A + D)/2 and r1 = A/2.
+- 5.4c: n = sin((A + D)/2) / sin(A/2), using the minimum deviation only; divide sines, not angles; glass has n
+  above 1.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch05_blockC.json` (7 for each topic), each with
+its detailed code and the Physical Science short code.
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 96 of 108; all 12 worked out:
+- 5.4a q3 C, q7 B and q10 B (the angle between the faces taken as the deviation) keep ANGLEA; its description now
+  covers that direction of the mix-up. 5.4a q4 D (i1 taken as the angle between the two rays) keeps DEVDEF, whose
+  description now says so. 5.4a q3 B, q7 C and q10 C (an angle taken against a face) keep SURFACE; DEVDEF no
+  longer mentions faces. 5.4a q11 B (pins along the base QR) keeps FACES; PINS no longer says "off the emergent side".
+- 5.4b q4 D replaced ("2A", HALF); 5.4b q7 B (A = i1 + D) keeps DREL, whose description now names that relation.
+- 5.4c q4 rebuilt: the old wrong options named slips that do not give 0.71; it now asks for the right value, with
+  1.5 (NOSIN), 1.15 (NOHALF) and "0.71 is fine" (NLESS).
+- From the agents' notes: 5.4b q7 now says "the angle of incidence is 40 degrees" (it read "meets one face at 40
+  degrees", which could mean 40 degrees with the face); 5.4a q9 D and q12 D, 5.4b q10 C reworded so each carries one
+  mistake; MAXMIN now also covers a curve drawn with a peak.
+- The twelve changed questions were solved and tagged again by a third pair of agents (12 of 12; 34 of 36). The two
+  left were in 5.4a q9 (A gave a SURFACE answer with a SWAP reason; C was really SURFACE): its options were rewritten
+  and tagged again by a fourth agent (3 of 3).
+
+For a teacher (A PERSON MUST LOOK):
+1. Example 2's printed answer reads "n = 2" in the online copy, with its working shown as "1 2 / 1 2". sin 45 / sin 30
+   is the square root of 2 (about 1.41), so the root sign was probably lost online. These questions use 1.41;
+   5.4c q10 has a student who gets 2 by taking sin 45 as 1. A teacher should check the printed page.
+2. Application item 3 says "a ray meets one face at 40 degrees"; the printed answer (50 and 25 degrees) shows the 40
+   degrees is the angle of incidence, so 5.4b q7 says so.
+3. The book's Lab Activity gives no table of readings; the readings in 5.4b q8 (38, 36, 37, 40 degrees) are ours, as
+   are all angles in 5.4a q8, q9, q12 and 5.4b q5, q6, q10, q12. The sine values (0.707, 0.866, 0.755) are given in
+   the stems; the book does not print a sine table in this chapter.
+4. 5.4b q5 (i1 = 50, i2 = 40, A = 60, so d = 30) is only an exercise in A + d = i1 + i2; its numbers belong to a prism
+   of low refractive index, which is not named.
+5. Multiple choice item 4 and Application item 1 are not used because they depend on figures.
+6. Questions that show each other's answers must not share a quiz: 5.4a q2, q3 and q10 (the definitions of A and d);
+   5.4b q2 and q11 (the minimum deviation condition); 5.4c q2, q4 and q10 (Example 2); 5.4c q5 and q9 (D = 60).
