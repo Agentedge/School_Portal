@@ -280,7 +280,7 @@
       ],
       [
        "1 or -1",
-       "ALG-QUAD-DISC-SIGNC"
+       "ALG-QUAD-DISC-PLUS"
       ],
       [
        "7 or -7",
@@ -322,19 +322,19 @@
      "b": "Analyze",
      "q": "Write kx(x - 2) + 6 = 0 in standard form. What is its discriminant in terms of k?",
      "hint": "kx² - 2kx + 6 = 0, so a = k, b = -2k and c = 6.",
-     "check": "all(k*x*(x - 2) + 6 == k*x*x - 2*k*x + 6 for x in range(-6, 7) for k in range(-6, 7)) and all((-2*k)**2 - 4*k*6 == 4*k*k - 24*k for k in range(-6, 7))",
+     "check": "all(k*x*(x - 2) + 6 == k*x*x - 2*k*x + 6 for x in range(-6, 7) for k in range(-6, 7)) and all((-2*k)**2 - 4*k*6 == 4*k*k - 24*k for k in range(-6, 7)) and all(-(2*k)**2 - 4*k*6 == -4*k*k - 24*k for k in range(-6, 7))",
      "opts": [
       [
        "4k² + 24k",
-       "ALG-QUAD-DISC-SIGNC"
+       "ALG-QUAD-DISC-PLUS"
       ],
       [
        "4 - 24k",
        "ALG-QUAD-DISC-STDFORM"
       ],
       [
-       "k² - 24k",
-       "ALG-QUAD-DISC-STDFORM"
+       "-4k² - 24k",
+       "ALG-QUAD-DISC-BSQ"
       ],
       [
        "4k² - 24k",
@@ -352,7 +352,7 @@
     {
      "code": "ALG-QUAD-NAT-SWAP",
      "short": "CON",
-     "text": "Matches the discriminant to the wrong case: takes 0 as 'no real roots', or a positive value as 'equal roots'"
+     "text": "Matches the discriminant to the wrong case: takes 0 as 'no real roots', a positive value as 'equal roots', or a negative value as 'two distinct real roots'"
     },
     {
      "code": "ALG-QUAD-NAT-SIGNROOT",
@@ -437,7 +437,7 @@
       ],
       [
        "It has two distinct real roots",
-       "ALG-QUAD-NAT-CALC"
+       "ALG-QUAD-NAT-SWAP"
       ],
       [
        "It has two equal real roots",
@@ -607,7 +607,7 @@
      "opts": [
       [
        "Equal roots for b = 6, no real roots for b = 7, two distinct real roots for b = 5",
-       "ALG-QUAD-NAT-SWAP"
+       "ALG-QUAD-NAT-CALC"
       ],
       [
        "Equal roots for b = 6, two distinct real roots for b = 7, no real roots for b = 5",
@@ -615,7 +615,7 @@
       ],
       [
        "Two distinct real roots for all three, because b is positive each time",
-       "ALG-QUAD-NAT-SIGNROOT"
+       "ALG-QUAD-NAT-CALC"
       ],
       [
        "Equal roots for all three, because 9 is a perfect square",
@@ -661,7 +661,7 @@
       ],
       [
        "There are never any real roots, because one of a and c is negative",
-       "ALG-QUAD-NAT-SIGNROOT"
+       "ALG-QUAD-NAT-CALC"
       ],
       [
        "There are always two equal real roots",
@@ -688,7 +688,7 @@
     {
      "code": "ALG-QUAD-CURVE-YAXIS",
      "short": "CON",
-     "text": "Looks at the Y-axis in place of the X-axis, or takes the constant term (where the curve meets the Y-axis) as a root"
+     "text": "Looks at the Y-axis in place of the X-axis: takes the constant term (where the curve meets the Y-axis) as a root, or takes the point where the curve meets the Y-axis (x = 0) as the point where it touches the X-axis"
     },
     {
      "code": "ALG-QUAD-CURVE-COUNT",
@@ -817,7 +817,7 @@
      "opts": [
       [
        "It cuts the X-axis at two distinct points",
-       "ALG-QUAD-CURVE-DISCVAL"
+       "ALG-QUAD-CURVE-SWAPCASE"
       ],
       [
        "It touches the X-axis at one point",
@@ -841,7 +841,7 @@
      "check": "(-6)**2 - 4*1*9 == 0 and 9 - 18 + 9 == 0 and all(x*x - 6*x + 9 >= 0 for x in range(-50, 51)) and (-3)**2 - 6*(-3) + 9 != 0 and 0 - 0 + 9 == 9 and -36 - 36 == -72",
      "opts": [
       [
-       "It cuts the X-axis at two points, where x = 3 and x = -3",
+       "It cuts the X-axis at two points, one for each of the roots 3 and 3",
        "ALG-QUAD-CURVE-COUNT"
       ],
       [
@@ -954,7 +954,7 @@
       ],
       [
        "0",
-       "ALG-QUAD-CURVE-SWAPCASE"
+       "ALG-QUAD-CURVE-YAXIS"
       ]
      ]
     },
@@ -1018,7 +1018,7 @@
     {
      "code": "ALG-QUAD-FINDK-COND",
      "short": "CON",
-     "text": "Uses the wrong condition for equal roots, or reads the sign of the discriminant the wrong way round"
+     "text": "Uses the wrong condition for equal roots, reads the sign of the discriminant the wrong way round, or thinks only a discriminant of 0 gives real roots"
     },
     {
      "code": "ALG-QUAD-FINDK-ONEK",
@@ -1033,7 +1033,7 @@
     {
      "code": "ALG-QUAD-FINDK-EXPAND",
      "short": "STEP",
-     "text": "Does not multiply out to standard form correctly, so reads b wrongly"
+     "text": "Does not multiply out to standard form correctly, so reads b wrongly: takes b of kx² - 2kx + 6 as -2, or squares (k - 1) as k² + 1"
     },
     {
      "code": "ALG-QUAD-FINDK-ARITH",
@@ -1196,14 +1196,14 @@
      "b": "Apply",
      "q": "x² + kx + 9 = 0 has equal roots for k = 6 and for k = -6. What is the equal root in each case?",
      "hint": "The equal root is -b/(2a) = -k/2.",
-     "check": "9 - 18 + 9 == 0 and (-3)**2 + 6*(-3) + 9 == 0 and 3*3 - 6*3 + 9 == 0 and 3*3 + 6*3 + 9 != 0",
+     "check": "9 - 18 + 9 == 0 and (-3)**2 + 6*(-3) + 9 == 0 and 3*3 - 6*3 + 9 == 0 and 3*3 + 6*3 + 9 != 0 and 3*3 - 6*3 + 9 == 0 and (-3)**2 - 6*(-3) + 9 != 0",
      "opts": [
       [
        "3 when k = 6, and -3 when k = -6",
        "ALG-QUAD-FINDK-ARITH"
       ],
       [
-       "3 in both cases",
+       "-3 in both cases",
        "ALG-QUAD-FINDK-ONEK"
       ],
       [
@@ -1296,7 +1296,7 @@
      "b": "Analyze",
      "q": "For which values of k does (k + 1)x² - 2(k - 1)x + 1 = 0 have two equal roots? (k is not -1.)",
      "hint": "b² - 4ac = 4(k - 1)² - 4(k + 1) = 4(k² - 3k).",
-     "check": "all(((-2*(k - 1))**2 - 4*(k + 1)*1 == 0) == (k in (0, 3)) for k in range(-20, 21)) and all((-2*(k - 1))**2 - 4*(k + 1) == 4*(k*k - 3*k) for k in range(-6, 7)) and all((x + 1)**2 == x*x + 2*x + 1 for x in range(-6, 7)) and all((2*x - 1)**2 == 4*x*x - 4*x + 1 for x in range(-6, 7))",
+     "check": "all(((-2*(k - 1))**2 - 4*(k + 1)*1 == 0) == (k in (0, 3)) for k in range(-20, 21)) and all((-2*(k - 1))**2 - 4*(k + 1) == 4*(k*k - 3*k) for k in range(-6, 7)) and all((x + 1)**2 == x*x + 2*x + 1 for x in range(-6, 7)) and all((2*x - 1)**2 == 4*x*x - 4*x + 1 for x in range(-6, 7)) and all(((4*(k*k + 1) - 4*(k + 1)) == 0) == (k in (0, 1)) for k in range(-20, 21))",
      "opts": [
       [
        "0 or 3",
@@ -1307,7 +1307,7 @@
        "ALG-QUAD-FINDK-KZERO"
       ],
       [
-       "1 or -1",
+       "0 or 1",
        "ALG-QUAD-FINDK-EXPAND"
       ],
       [
@@ -1321,7 +1321,7 @@
      "b": "Analyze",
      "q": "2x² + kx + 3 = 0 has equal roots when k² = 24. What is the nature of its roots when k = 5, and when k = 4?",
      "hint": "Work out k² - 24 for k = 5 and for k = 4.",
-     "check": "25 - 24 > 0 and 16 - 24 < 0 and 2 - 5 + 3 == 0 and all(2*x*x + 4*x + 3 > 0 for x in range(-50, 51))",
+     "check": "25 - 24 > 0 and 16 - 24 < 0 and 2 - 5 + 3 == 0 and all(2*x*x + 4*x + 3 > 0 for x in range(-50, 51)) and 25 - 12 > 0 and 16 - 12 > 0",
      "opts": [
       [
        "No real roots for k = 5; two distinct real roots for k = 4",
@@ -1332,11 +1332,11 @@
        null
       ],
       [
-       "Equal roots for both, because 5 and 4 are close to √24",
+       "Two distinct real roots for both: k² - 12 is positive for k = 5 and for k = 4",
        "ALG-QUAD-FINDK-ARITH"
       ],
       [
-       "Two distinct real roots for both, because k is positive",
+       "No real roots for both, because only k² = 24 gives real roots",
        "ALG-QUAD-FINDK-COND"
       ]
      ]
@@ -1361,7 +1361,7 @@
     {
      "code": "ALG-QUAD-POSS-SETUP",
      "short": "CON",
-     "text": "Writes the story wrongly: the whole perimeter in place of half, the wrong side as hypotenuse, only one age moved back by 4 years"
+     "text": "Writes the story wrongly: the whole perimeter in place of half, the breadth as half the perimeter plus the length, the wrong side as hypotenuse or the hypotenuse not squared, only one age moved back by 4 years"
     },
     {
      "code": "ALG-QUAD-POSS-CALC",
@@ -1447,7 +1447,7 @@
       ],
       [
        "5 m from B and 13 m from A",
-       "ALG-QUAD-POSS-SETUP"
+       "ALG-QUAD-POSS-NOTASKED"
       ],
       [
        "5 m from B and 12 m from A",
@@ -1651,7 +1651,7 @@
       ],
       [
        "Only for areas above 400 m²",
-       "ALG-QUAD-POSS-CALC"
+       "ALG-QUAD-POSS-CASE"
       ]
      ]
     },
@@ -1675,8 +1675,8 @@
        "ALG-QUAD-POSS-CALC"
       ],
       [
-       "Wrong: it is possible only if two poles are used, one for each root",
-       "ALG-QUAD-POSS-CASE"
+       "Right: the pole of Example 15 could be placed, so this one can be placed too",
+       "ALG-QUAD-POSS-NOCHECK"
       ]
      ]
     }
