@@ -260,3 +260,16 @@ For a teacher to confirm from the printed book:
    and 7, 5, 8 and 9 lead one to the next; 10.4d question 8 and Block C's Example 11 (10.3b) are the same kind of
    problem.
 
+
+## Back-check
+
+### Block A (11 Dec 2026): tag check 189 of 216, 7 options or tags changed (the blind solve was done when the block was written)
+- 10.1a q10 D ("the volume for both"): tag UNIT-SQCUB to CHOOSE-SWAP. The main slip is volume for the paint; the units follow from it.
+- 10.1b q11 A (54 m², the four walls without the ceiling): tag FACE-COUNT to LSA-TOT. It is the lateral surface given when more is asked. FACE-COUNT and LSA-TOT are now sharpened: the four side faces for a total are LSA-TOT (so 10.1b q3 A, 100 cm², and q8 A, about 630.1 cm³, keep LSA-TOT, though the agent said FACE-COUNT); one face or one end is FACE-COUNT.
+- 10.1c q1 D: option "pi r h" (the 2 dropped and r not squared: two slips) replaced by "2 pi r² h" (RSQ: the wrong length squared). Key unchanged (B).
+- 10.1e q8 D (about 4.95 cm, from 2 pi r² = 154): tag HEMI-FLAT to HALF, which names halving a whole sphere.
+- 10.1f q2 C: option "r/2" (no named mistake) replaced by "3r" (SLANT: r + 2r). Key unchanged (D, 2r).
+- 10.1f q4 D: option "4 pi r³" (no named mistake) replaced by "5 pi r²" (TSA: only one end added). Key unchanged (A, 4 pi r²); check line updated.
+- 10.1f q10 C ("the cylinder holds 3 times as much"): tag HEIGHT to THIRD. It uses the 1/3 although the cone is 3 times as tall; THIRD now names that.
+- Descriptions widened, tags kept where the agent said NONE: 10.1a CHOOSE-SWAP now names one face for a "holds" question and volume with an area for a "covers" question (q1 D, q2 D); 10.1a PARTS-MISS now names leaving out faces (q4 C, top face only; q10 C, curved surface without the ends); 10.1a CONV-UNIT now names the cube factor for square units (q6 B, 3.08 m²; q8 C, 500000 cm²; q11 C, 2500000 cm²); 10.1b PYR-THIRD now names the 1/3 put into a prism (q1 A); 10.1b PYR-SLANT now names the slant height in a prism's volume (q1 D); 10.1b HALF-TWO now names 2 x lateral surface (q5 C); 10.1f SLANT now names the slant height taken as the height (q2 B); 10.1f TSA now names the total given for the curved surface (q4 C, 6 pi r²); 10.1f CANCEL now names cancelling a 2 on one side and multiplying where it should divide (q6 C, 1 : 1; q10 D, 9 times; q12 B, 10 cm); 10.1f THIRD now names the volumes' 1 : 3 carried into curved surfaces (q6 D, 1 : 3; q12 D, 30 cm).
+- 10.1f q9 B (2 : 1): tag THIRD kept, though the agent said CANCEL. It comes from taking the cylinder as 2/3 pi r³, a cone's volume; dropping the 3 of 4/3 : 2 gives the same ratio, so both fit.
