@@ -339,7 +339,7 @@
       ],
       [
        "O: 1 : 1; P: 1 : 1; Q: 1 : 1; all three are mid-points",
-       "GEO-COORD-RAT-SIGN"
+       "GEO-COORD-RAT-MIDPT"
       ]
      ]
     }
@@ -363,7 +363,7 @@
     {
      "code": "GEO-COORD-CEN-RATIO",
      "short": "CON",
-     "text": "Thinks the centroid divides a median in 1 : 2 from the vertex, or halves it"
+     "text": "Gets the centroid's place on a median wrong: thinks it divides a median in 1 : 2 from the vertex, halves it, or thinks the ratio changes from triangle to triangle"
     },
     {
      "code": "GEO-COORD-CEN-SIGN",
@@ -378,7 +378,7 @@
     {
      "code": "GEO-COORD-CEN-BACK",
      "short": "STEP",
-     "text": "Working back from the centroid, forgets to multiply it by 3 before taking away the known vertices"
+     "text": "Working back to a missing point, forgets to multiply the centroid by 3 (or a mid-point by 2) before taking away the known points"
     }
    ],
    "questions": [
@@ -705,7 +705,7 @@
     {
      "code": "GEO-COORD-PGM-NAME",
      "short": "CON",
-     "text": "Names the shape from too little: one pair of parallel sides, or bisecting diagonals taken to mean a rectangle or a square"
+     "text": "Names the shape from the wrong fact or too little: one pair of parallel sides, equal diagonals or two equal sides next to each other taken to prove a parallelogram, or bisecting diagonals taken to mean a rectangle or a square"
     },
     {
      "code": "GEO-COORD-PGM-MIDONE",
