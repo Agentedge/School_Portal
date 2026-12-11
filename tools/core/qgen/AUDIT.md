@@ -68,13 +68,14 @@ so the run does both checks on it; on every other block it does the tag check on
 | Mathematics | 11 Trigonometry | B | `class10_mathematics_ch11_blockB.json` | 36 | 108 | tags | checked (tags 94 of 108 agree; 6 fixed) |
 | Mathematics | 11 Trigonometry | C | `class10_mathematics_ch11_blockC.json` | 36 | 108 | tags | checked (tags 94 of 108 agree; 7 fixed) |
 | Mathematics | 11 Trigonometry | D | `class10_mathematics_ch11_blockD.json` | 36 | 108 | tags | checked (tags 89 of 108 agree; 9 fixed) |
-| Mathematics | 11 Trigonometry | E | `class10_mathematics_ch11_blockE.json` | 48 | 144 | tags | to do |
+| Mathematics | 11 Trigonometry | E | `class10_mathematics_ch11_blockE.json` | 48 | 144 | tags | checked (tags 128 of 144 agree; 10 fixed) |
 | Mathematics | 11 Trigonometry | F | `class10_mathematics_ch11_blockF.json` | 48 | 144 | tags | to do |
 
 59 blocks, 3000 questions, 9000 wrong options to check.
 
 ## Run log (newest first; one line per block: date, block, results, what was fixed, anything a person must look at)
 
+- 2026-12-11: Maths Ch 11 Block E. Tag check 128 of 144; 10 options or tags changed: 7 tags corrected, 3 options replaced or reworded (11.4a q9, q10; 11.4d q12; keys unchanged), 1 new named mistake (TRIG-COMP-OPP); 5 descriptions widened; 1 tag kept with a reason. Nothing for a person beyond the usual teacher review.
 - 2026-12-11: Maths Ch 11 Block D. Tag check 89 of 108; 9 options or tags changed: 5 tags corrected, 4 options replaced (11.3f q9; 11.3g q2, q5, q11; keys unchanged); 2 descriptions widened; 10 tags kept with reasons. Nothing for a person beyond the usual teacher review.
 - 2026-12-11: Maths Ch 11 Block C. Tag check 94 of 108; 7 options or tags changed: 3 tags corrected, 4 options replaced (11.3b q4; 11.3c q6; 11.3d q4, q8; keys unchanged); 4 descriptions widened or sharpened; 7 tags kept with reasons. Nothing for a person beyond the usual teacher review.
 - 2026-12-11: Maths Ch 11 Block B. Tag check 94 of 108; 6 options or tags changed: 2 tags corrected, 4 options replaced (11.3a q4, q5, q9, q12; keys unchanged); 5 descriptions widened or sharpened; 8 tags kept with reasons. Nothing for a person beyond the usual teacher review.

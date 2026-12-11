@@ -30,7 +30,12 @@
     {
      "code": "TRIG-COMP-DEF",
      "short": "CON",
-     "text": "Has the wrong idea of complementary angles: thinks they add to 180°, or that they must be equal"
+     "text": "Has the wrong idea of complementary angles: thinks they add to 180°, differ by 90° or must be equal, or that their sum depends on the sides"
+    },
+    {
+     "code": "TRIG-COMP-OPP",
+     "short": "CON",
+     "text": "Is unsure what the opposite side of an angle is: calls the hypotenuse AC the side opposite an acute angle, or thinks which side is opposite changes with the size of the angle"
     }
    ],
    "questions": [
@@ -146,11 +151,11 @@
       ],
       [
        "AC",
-       "TRIG-COMP-SIDE"
+       "TRIG-COMP-OPP"
       ],
       [
        "It depends on the size of angle C",
-       "TRIG-COMP-DEF"
+       "TRIG-COMP-OPP"
       ]
      ]
     },
@@ -224,7 +229,7 @@
       ],
       [
        "5/13",
-       "TRIG-COMP-SIDE"
+       "TRIG-COMP-PAIR"
       ]
      ]
     },
@@ -233,7 +238,7 @@
      "b": "Analyze",
      "q": "Which of these statements is true?",
      "hint": "Check that the two angles add to 90° and that the ratios are partners.",
-     "check": "20 + 70 == 90 and 25 + 65 == 90 and 45 + 90 != 90",
+     "check": "20 + 70 == 90 and 25 + 65 == 90 and 30 + 30 != 90 and not isclose(1/sqrt(3), sqrt(3))",
      "opts": [
       [
        "sin 25° = sin 65°",
@@ -244,7 +249,7 @@
        "TRIG-COMP-PAIR"
       ],
       [
-       "cos 45° = sin 90°",
+       "tan 30° = cot 30°",
        "TRIG-COMP-DEF"
       ],
       [
@@ -269,8 +274,8 @@
        null
       ],
       [
-       "sin and cos of any angle are always equal, so the angle does not matter here",
-       "TRIG-COMP-SAME"
+       "A and C are complementary, so they are equal: A = C = 45°, and sin 45° = cos 45°",
+       "TRIG-COMP-DEF"
       ],
       [
        "A and C add to 180°, so the sine of one is the cosine of the other",
@@ -324,7 +329,7 @@
       ],
       [
        "15/17",
-       "TRIG-COMP-SIDE"
+       "TRIG-COMP-PAIR"
       ]
      ]
     }
@@ -338,7 +343,7 @@
     {
      "code": "TRIG-CEVAL-SAME",
      "short": "CON",
-     "text": "Changes the angle but keeps the ratio (sin 78° = sin 12°), or keeps both, so the matching pair is missed"
+     "text": "Changes the angle but keeps the ratio (sin 78° = sin 12°), changes the ratio but keeps the angle (tan 48° = cot 48°), or keeps both, so the matching pair is missed"
     },
     {
      "code": "TRIG-CEVAL-RECIP",
@@ -348,7 +353,7 @@
     {
      "code": "TRIG-CEVAL-ANGLE",
      "short": "SE",
-     "text": "Works with the angles wrongly: slips in 90° - x, or adds the angles inside one ratio (tan 26° x tan 64° = tan 90°)"
+     "text": "Works with the angles wrongly: slips in 90° - x or pairs angles that do not add to 90°, or adds the angles inside one ratio (tan 26° x tan 64° = tan 90°)"
     },
     {
      "code": "TRIG-CEVAL-OP",
@@ -677,7 +682,7 @@
     {
      "code": "TRIG-CANG-SUM",
      "short": "CON",
-     "text": "Thinks sin A = cos B gives A = B or A + B = 180°"
+     "text": "Thinks sin A = cos B (or tan A = cot B) gives A = B, A + B = 180° or A - B = 90°, instead of A + B = 90°"
     },
     {
      "code": "TRIG-CANG-ACUTE",
@@ -780,7 +785,7 @@
       ],
       [
        "Write cot B = 1/tan B, so tan A x tan B = 1 means A = B",
-       "TRIG-CANG-EQ"
+       "TRIG-CANG-SUM"
       ]
      ]
     },
@@ -942,7 +947,7 @@
      "opts": [
       [
        "Meena is right: sine and cosine are both ratios to the hypotenuse, so equal values of them come from equal angles",
-       "TRIG-CANG-EQ"
+       "TRIG-CANG-SUM"
       ],
       [
        "Meena is wrong: cos B = sin(90° - B), so A = 90° - B, which gives A + B = 90°",
@@ -1008,7 +1013,7 @@
     {
      "code": "TRIG-C45-HALF",
      "short": "STEP",
-     "text": "In a triangle, forgets to halve or uses the wrong angle sum: writes (B + C)/2 = 90° - A or 180° - A/2"
+     "text": "In a triangle, forgets to halve, uses the wrong angle sum or loses the minus sign: writes (B + C)/2 = 90° - A, 180° - A/2 or 90° + A/2"
     }
    ],
    "questions": [
@@ -1133,7 +1138,7 @@
       ],
       [
        "90° + A/2",
-       "TRIG-C45-ANGLE"
+       "TRIG-C45-HALF"
       ]
      ]
     },
@@ -1299,7 +1304,7 @@
        "TRIG-C45-NOCHANGE"
       ],
       [
-       "It cannot be found from Table 11.1",
+       "It cannot be found: A + B = 120°, and tan 120° is not in Table 11.1",
        "TRIG-C45-HALF"
       ],
       [

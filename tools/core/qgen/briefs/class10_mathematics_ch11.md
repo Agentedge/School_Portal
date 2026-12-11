@@ -277,7 +277,7 @@ Core ideas and must-knows:
 - 11.4d: change both the ratio and the angle (sin 81° = cos 9°); in a triangle, halve A + B + C = 180° to get
   (B + C)/2 = 90° - A/2.
 
-Named mistakes: in the batch file `batches/class10_mathematics_ch11_blockE.json` (4 for each topic), each with its detailed
+Named mistakes: in the batch file `batches/class10_mathematics_ch11_blockE.json` (4 for each topic, and a fifth for 11.4a, TRIG-COMP-OPP, added in the back-check), each with its detailed
 code and the Mathematics short code.
 
 For a teacher to confirm from the printed book:
@@ -403,3 +403,14 @@ For a teacher to confirm from the printed book:
 - 11.3g q11 D: option "Kiran is right, and he should add his two equations" (SPLIT before anything else) replaced by "read A - B = 30° and A + B = 60°; adding them gives A = 90°" (SOLVE: forgets to halve). Key unchanged (B).
 - Descriptions widened, tags kept: 11.3f RATIO now names tan turned upside down to find a side, so q10 D (BC = 4/(square root of 3)) keeps RATIO (agent NONE). 11.3g TABLE now names 45° from the 1/(square root of 2) row, so q1 B keeps TABLE (agent NONE).
 - Tags kept, both mistakes fit (the agent named the other one): 11.3e q7 A (3 cm: 6 sin 30° is RATIO, 6 cos 60° is CHORD) keeps RATIO; 11.3e q7 C (2 x (square root of 3): 6 tan 30° or cos 30° taken as 1/(square root of 3)) keeps TABLE; 11.3e q10 A (5 + 5 x (square root of 3)) keeps ANGLE: with tan 60° and sin 60° the sides are 5/(square root of 3) and 10/(square root of 3), and 5 + 15/(square root of 3) is exactly 5 + 5 x (square root of 3) (agent NONE). 11.3f q3 B and q8 A (60°: cos taken for sin gives the other angle, or 1/2 read as sin 60°) keep RATIO; q9 A (sin A = 1/2 there) keeps TABLE; q7 A (angles at P and R swapped) keeps NAME. 11.3g q10 B (A = 90°, B = 0°) keeps TABLE (cos(A - B) = 1 read as A - B = 90°); taking A as the sum 90° also gives it.
+
+### Block E (11 Dec 2026): tag check 128 of 144, 10 options or tags changed (the blind solve was done when the block was written)
+- New named mistake for 11.4a: TRIG-COMP-OPP (CON), "Is unsure what the opposite side of an angle is: calls the hypotenuse AC the side opposite an acute angle, or thinks which side is opposite changes with the size of the angle". 11.4a q5 C (AC) and q5 D ("it depends on the size of angle C") move to it from SIDE and DEF: neither names the sides from angle A, and neither is about what complementary means.
+- 11.4a q8 D (5/13 for cot(90° - x)) and q12 D (15/17 for tan(90° - A)): tag SIDE to PAIR: each is cos of the angle, cot or tan paired with the wrong partner.
+- 11.4a q9 C: option "cos 45° = sin 90°" (no named mistake gives it) replaced by "tan 30° = cot 30°" (DEF: complementary angles taken to be equal). Key unchanged (D); check line updated.
+- 11.4a q10 C: option "sin and cos of any angle are always equal" (not SAME, which keeps one ratio) replaced by "A and C are complementary, so they are equal: A = C = 45°, and sin 45° = cos 45°" (DEF). Key unchanged (B).
+- 11.4c q4 D ("tan A x tan B = 1 means A = B") and q11 A (Meena: "equal values come from equal angles, so A = B"): tag EQ to SUM, as in q2 A. SUM now names A = B, A + B = 180° and A - B = 90° from sin A = cos B or tan A = cot B; EQ stays the step of setting the angles equal before changing to one ratio.
+- 11.4d q5 D (90° + A/2): tag ANGLE to HALF: it is (180° - A)/2 with the minus sign lost; HALF now names that.
+- 11.4d q12 B: option reworded from "It cannot be found from Table 11.1" to "It cannot be found: A + B = 120°, and tan 120° is not in Table 11.1", so it shows the HALF slip (not halving) it carries. Key unchanged (C).
+- Descriptions widened, tags kept (agent NONE): 11.4a DEF now names "differ by 90°" and "depends on the sides" (q1 D, q2 D). 11.4b ANGLE now names pairing angles that do not add to 90° (q7 A, 48° with 16°); 11.4b SAME now names changing the ratio but keeping the angle (q7 D, tan of any angle taken as its own cot). 11.4c SUM now names A - B = 90° (q2 C).
+- Tag kept: 11.4c q6 C (36°) keeps SUM though the agent said SOLVE: 2A + 3A = 180° gives exactly 36°.
