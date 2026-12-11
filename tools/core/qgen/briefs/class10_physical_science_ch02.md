@@ -62,9 +62,9 @@ units, and item 2 with 2.4 L of propane; both are read as printed.
 | A | 2 | 2.2a | Reactants, products and word equations; what + and the arrow mean (p. 22; word equation (1)) | 12 questions drafted |
 | A | 3 | 2.2b | Writing an equation with formulae: symbols, subscripts and formula units (pp. 22-23; equations (2) to (4)) | 12 questions drafted |
 | A | 4 | 2.3a | Law of conservation of mass; counting atoms on each side; is an equation balanced? (p. 23; Reflections item 2) | 12 questions drafted |
-| B | 5 | 2.3b | The hit-and-trial method: the four steps; change coefficients, never formulae; smallest whole numbers (p. 24; equations (5), (6), (11), (12)) | to do |
-| B | 6 | 2.3c | Balancing the book's worked examples: propane and iron oxide with aluminium, element by element (Eg-1 and Eg-2, pp. 25-27) | to do |
-| B | 7 | 2.3d | Balancing other equations (Reflections items 3 and 4; Application item 1) | to do |
+| B | 5 | 2.3b | The hit-and-trial method: the four steps; change coefficients, never formulae; smallest whole numbers (p. 24; equations (5), (6), (11), (12)) | 12 questions drafted |
+| B | 6 | 2.3c | Balancing the book's worked examples: propane and iron oxide with aluminium, element by element (Eg-1 and Eg-2, pp. 25-27) | 12 questions drafted |
+| B | 7 | 2.3d | Balancing other equations (Reflections items 3 and 4; Application item 1) | 12 questions drafted |
 | C | 8 | 2.4a | Physical states (s), (l), (g), (aq) in an equation (p. 27; Reflections item 4; Application item 2) | to do |
 | C | 9 | 2.4b | Heat changes: exothermic and endothermic reactions, + Q and - Q (p. 28; Activity 1) | to do |
 | C | 10 | 2.4c | A gas given off, a precipitate formed, and conditions written over the arrow (p. 28; Activities 2 and 3) | to do |
@@ -138,3 +138,58 @@ For a teacher to confirm from the printed book:
 5. 2.2b question 9 says a molecule of hydrogen gas has two atoms; the book writes H2 but does not say this in words.
 6. The book does not explain why equations (3) and (4) are unbalanced; 2.2b question 11 and 2.3a question 7 count the
    atoms themselves.
+
+## Block B briefs
+
+Textbook facts used (pp. 22-28, 30, 31): equations (3) Zn + HCl -> ZnCl2 + H2 and (4) Na2SO4 + BaCl2 -> BaSO4 + NaCl,
+printed unbalanced (pp. 22-23); the four steps of the hit-and-trial method: correct formulae; coefficients only, "we
+should not touch the ratio of atoms in the molecules"; divide by a common factor, "if no common factor is there, there
+is no need to divide"; check each element (p. 24); equations (5) and (6) (pp. 24-25); Eg-1: "it is better to start with
+the most complex substance, in this case C3H8"; carbon, then hydrogen, "finally, look at the number of oxygen atoms";
+equations (7) to (10); "though the equation (11) is balanced, the coefficients are not the smallest whole numbers",
+divided by 2 to give (12) (pp. 25-26); Eg-2: equations (13) to (16) and both atom tables (pp. 26-27); the equations
+printed on p. 28 (N2 + O2 -> 2NO, 6CO2 + 6H2O -> C6H12O6 + 6O2, Zn + H2SO4 -> ZnSO4 + H2,
+AgNO3 + NaCl -> AgCl + NaNO3); Eg-3's CaCO3 + 2HCl -> CaCl2 + H2O + CO2 (p. 30); What we have learnt: only
+coefficients are changed, the smallest whole numbers (p. 31); Reflections items 3 (a) to (c) and 4 (a) to (c),
+Application item 1 (a) and (b) (p. 31).
+
+Core ideas and must-knows:
+- 2.3b: the four steps in order; only coefficients change, never a formula, and no substance is added; a common factor
+  is divided out of every coefficient; step 4 checks every element.
+- 2.3c: start with the most complex substance; propane: 3CO2 for carbon, 4H2O for hydrogen (8 atoms / 2), then
+  10 O atoms on the right, so 5O2; Eg-2: 2Fe on the right, then 2Al, oxygen already 3 and 3; a coefficient is atoms
+  needed divided by the subscript.
+- 2.3d: the exercise answers (not printed in the book; worked out here and atom-checked by a script):
+  2NaOH + H2SO4 -> Na2SO4 + 2H2O; 2KClO3 -> 2KCl + 3O2; Hg(NO3)2 + 2KI -> HgI2 + 2KNO3;
+  C6H12O6 -> 2C2H5OH + 2CO2; 8NH3 + 3Cl2 -> N2 + 6NH4Cl; 2Na + 2H2O -> 2NaOH + H2;
+  Ca(OH)2 + 2HNO3 -> 2H2O + Ca(NO3)2; Mg + I2 -> MgI2 (already balanced); Zn + 2HCl -> ZnCl2 + H2;
+  Na2SO4 + BaCl2 -> BaSO4 + 2NaCl.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch02_blockB.json` (4 for 2.3b, 5 for 2.3c, 4 for
+2.3d), each with its detailed code and the Physical Science short code.
+
+Checks (CONTRACT.md rule 15): every equation in every option was also counted atom by atom by a small script: every
+right option is balanced; the wrong options are either unbalanced or change a formula, add a substance or are not in
+the smallest whole numbers. Blind solve by a separate agent 36 of 36. Blind tagging 101 of 108; all 7 worked out:
+- 2.3c questions 3 and 5, options 16 and 20 (multiplying by the subscript instead of dividing) had no mistake: the
+  ATOMS mistake now names that.
+- 2.3b question 10 option D was rebuilt as "the answer is 4H2 + 2O2 -> 4H2O" (NOTSMALL only).
+- 2.3d: question 5 option "Hg(NO3)2 + 2KI -> HgI2 + KNO3" is PARTIAL (I balanced, K and N not); question 9's
+  "2H2" option is GROUP (the 2 of H2 forgotten; H2 added to the GROUP description); questions 6 and 10 options rebuilt.
+The solver's give-aways were fixed: four judge-the-work questions whose right option was the longest (2.3b questions 10
+and 12, 2.3c question 11, 2.3d question 11), 2.3c question 1 (the right option repeated "the most complex substance";
+now bare formulae), 2.3c question 6 (now says oxygen is 3 on each side). The whole block was solved and tagged again by
+two new agents (36 of 36; 105 of 108); the three were fixed (2.3d question 6 D now gives its miscount, question 10 A
+is now 8NH3 + Cl2 (PARTIAL), question 11 D's untagged option was replaced), and the 2.3d stems now say "use the
+smallest whole numbers", since a doubled equation is also balanced. The three changed questions were tagged by a
+third agent: 9 of 9.
+
+For a teacher to confirm from the printed book:
+1. No answers are printed for Reflections items 3 and 4 or Application item 1; the answers above are worked out here.
+2. Several questions show each other's answers (2.3d questions 3 and 11, KClO3; 2.3b question 8 and 2.3d question 9,
+   Zn + 2HCl; 2.3b question 6 and 2.3c question 9, equation (11); 2.3c questions 5, 8 and 10, the 10 O atoms). They
+   should not be served in the same quiz.
+3. 2.3c question 12 balances photosynthesis from a skeleton the book does not print; the book prints only the balanced
+   form (p. 28). 2.3b question 11 does the same for N2 + O2 -> 2NO.
+4. 2.3d question 12 reads the book's Zn + H2SO4 and AgNO3 + NaCl equations without their state symbols and arrows.
+5. 2.3c question 2 follows the book's order (carbon first) for the propane example.
