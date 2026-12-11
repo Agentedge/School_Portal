@@ -746,3 +746,12 @@ For a teacher to confirm from the printed book:
 - Kept: 5.2a q11 D ("quadratic only after an x term is added") stays AZERO, though the agent said LOOKS: D states a condition on b; Anil (A) carries LOOKS.
 - Kept: 5.2b q11 A (k = 0) stays LOOKS, though the agent said DEGREE: the student sees the left side vanish and stops without simplifying.
 - Kept: 5.2d q10 A (x² + 7x - 60 = 0) stays RELREV, though the agent said SIGN: the trap is keeping the earlier set-up (x the smaller side) when x is now the longer side; SIGN would fit too.
+
+### Block B (11 Dec 2026): tag check 173 of 180, 6 options or tags changed (the blind solve was done when the block was written)
+- 5.3a q5 C: option "The coefficient of x² becomes 1" (no named mistake) replaced by "It means that 1 is the constant term of the equation" (COEFFROOT: the number is read off the equation).
+- 5.3c q10 B: option "Both roots: the two equations are made of the same numbers" (not a factorising slip) replaced by "They have no root in common" (ONEROOT: one root from each equation, 3/2 and 2/3, and the root 1 is never found).
+- 5.3c q12 D: option "b = 5 and c = -2" (the roots copied as coefficients; no named mistake) replaced by "b = -7 and c = -10" (FACTOR: (x - 5)(x + 2) multiplied out with -5 - 2 for the middle term). Check line changed to match.
+- 5.3d q8 C: option "The roots are 7/2 and -7/2" (no named mistake) replaced by "He has lost a root: the roots are 0 and -7/2" (SIGN in reading the root of 2x - 7 = 0).
+- 5.3e q2 B (47/2): tag SIGNFLIP to CALC. There is no story here to rule a root out; it is a slip in getting the root from 2x + 47 = 0.
+- 5.3e q5 C (18 and 19): tag CALC to SIGNFLIP. It is the root -18 with its minus sign dropped, then the next integer.
+- Description widened: 5.3d SIGN now names a product of two negatives (-5 × (-4) taken as -20); this is 5.3d q7 D (constant 16), where the agent said EXPAND. Tag kept: the hint of the question points at this very sign.

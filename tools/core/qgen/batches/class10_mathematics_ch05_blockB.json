@@ -158,7 +158,7 @@
        "ALG-QUAD-ROOT-NOTZERO"
       ],
       [
-       "The coefficient of x² becomes 1",
+       "It means that 1 is the constant term of the equation",
        "ALG-QUAD-ROOT-COEFFROOT"
       ],
       [
@@ -950,8 +950,8 @@
        "ALG-QUAD-FACT-COEFROOT"
       ],
       [
-       "Both roots: the two equations are made of the same numbers 2, 3 and 5",
-       "ALG-QUAD-FACT-FACTOR"
+       "They have no root in common",
+       "ALG-QUAD-FACT-ONEROOT"
       ],
       [
        "-1",
@@ -993,7 +993,7 @@
      "b": "Analyze",
      "q": "The quadratic equation x² + bx + c = 0 has the roots 5 and -2. What are b and c?",
      "hint": "Work backwards: the factors are (x - 5)(x + 2). Multiply them out.",
-     "check": "all((x - 5)*(x + 2) == x*x - 3*x - 10 for x in range(-6, 7)) and 25 - 15 - 10 == 0 and 4 + 6 - 10 == 0 and 25 + 15 - 10 != 0 and 25 + 25 - 2 != 0",
+     "check": "all((x - 5)*(x + 2) == x*x - 3*x - 10 for x in range(-6, 7)) and 25 - 15 - 10 == 0 and 4 + 6 - 10 == 0 and 25 + 15 - 10 != 0 and 25 - 35 - 10 != 0",
      "opts": [
       [
        "b = -3 and c = -10",
@@ -1008,7 +1008,7 @@
        "ALG-QUAD-FACT-SIGNROOT"
       ],
       [
-       "b = 5 and c = -2",
+       "b = -7 and c = -10",
        "ALG-QUAD-FACT-FACTOR"
       ]
      ]
@@ -1033,7 +1033,7 @@
     {
      "code": "ALG-QUAD-REARR-SIGN",
      "short": "SE",
-     "text": "Sign slip when terms are taken to one side, when going back from y to x, or in reading a root"
+     "text": "Sign slip when terms are taken to one side, in a product of two negatives (-5 × (-4) taken as -20), when going back from y to x, or in reading a root"
     },
     {
      "code": "ALG-QUAD-REARR-EXPAND",
@@ -1252,7 +1252,7 @@
        "ALG-QUAD-REARR-COEF"
       ],
       [
-       "The roots are 7/2 and -7/2",
+       "He has lost a root: the roots are 0 and -7/2",
        "ALG-QUAD-REARR-SIGN"
       ],
       [
@@ -1437,7 +1437,7 @@
       ],
       [
        "47/2",
-       "ALG-QUAD-FIT-SIGNFLIP"
+       "ALG-QUAD-FIT-CALC"
       ],
       [
        "-47",
@@ -1515,7 +1515,7 @@
       ],
       [
        "18 and 19",
-       "ALG-QUAD-FIT-CALC"
+       "ALG-QUAD-FIT-SIGNFLIP"
       ],
       [
        "17 and 18",
