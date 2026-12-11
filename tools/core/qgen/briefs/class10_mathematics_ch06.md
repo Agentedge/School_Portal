@@ -560,3 +560,21 @@ For a teacher to confirm from the printed book:
 - Description widened: 6.2d AVERAGE now names the step between the different values and sharing the rise over the terms; this is 6.2d q4 C (d = 1 for 1, 1, 1, 2, 2, 2, ...), where the agent said NONE. Tag kept.
 - Kept: 6.1a q10 C (44, 88) stays ONEDIFF, though the agent said NEXT: it doubles every time, the rule of the first terms 1, 2, 4, 8 only.
 - Kept: 6.2a q7 A (5, 9, 13, 18) stays ANYTWO, though the agent said NONE: its differences are 4, 4, 5, and choosing it lets the number added change, which ANYTWO names.
+
+### Block B (11 Dec 2026): tag check 164 of 180, 13 options or tags changed (the blind solve was done when the block was written)
+- 6.2f q7 C (d + k, after multiplying by k): tag ADDD to MULTD. It mixes multiplying with adding, which MULTD names.
+- 6.3b q2 D (the 21st): tag SIGNW to SOLVE. It is -81 + 21 = -60, a moved across without its sign changed.
+- 6.3b q8 C (60 ÷ 9): tag SIGNW to SOLVE. It is 2(n - 1) moved across as + 2(n - 1).
+- 6.3b q9 C ((41 - 7) ÷ 3): tag SIGNW to SOLVE. It is a = -7 added in place of taken away.
+- 6.3b q10 C (the 20th term, 99): tag PLUSONE to NOTINT. It is n = 20.2 rounded down.
+- 6.3c q6 A (185): tag BACK to STEPS. It counts 16 steps from a₁₆ to a₃₁ in place of 15.
+- 6.2f q2 B: option "All its terms are positive" (no named mistake) replaced by "Its terms never become very large" (LAST: finite taken as small).
+- 6.2f q12 D: option "neither is an AP, since they are multiples of 5" (no named mistake) replaced by "both are infinite, because the numbers could go on" (LAST).
+- 6.3a q6 D: option "18" (the division by 9 left out; no named mistake) replaced by "0" (ORDEROP: (-18 + 10 - 1) × d = 0). Check line changed to match.
+- 6.3a q9 C: option "a = 7, d = 3" (needs two mistakes at once) replaced by "a = -3, d = 7" (LASTL: the two numbers of the formula mixed up).
+- 6.3b q5 B: option "the 49th term" (needs rounding and the lost + 1 together) replaced by "the 52nd term" (SOLVE: (301 + 5) ÷ 6 = 51). Check line extended.
+- 6.3b q12 B: option "301 is the 51st term" (no single mistake) reworded to "301 ÷ 6 is about 50, so 301 is the 51st term" (DIVA, like 6.3b q5 D). Check line extended.
+- 6.3c q10 A: option "13, 8, 3" (no named mistake gives it) replaced by "37, 32, 27" (SUBTR: -4d = 20, so d = -5 and a = 37). Check line changed to match.
+- Description widened: 6.2e COMPOUND now names taking 5% of what is left in place of 5% of the loan; this is 6.2e q6 B (0.95), where the agent said NONE. Tag kept.
+- Kept: 6.3a q3 C (41) stays DREAD, though the agent said SIGND: it is d = 5 - 1 = 4, earlier term minus later; losing the minus of -4 gives it too.
+- Kept: 6.3a q10 B (-67) stays NMINUS, though the agent said NONE: a + nd used at both steps gives d = -36/10 = -3.6 and a₂₀ = 5 + 20 × (-3.6) = -67.

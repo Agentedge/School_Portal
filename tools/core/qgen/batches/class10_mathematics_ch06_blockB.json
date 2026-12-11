@@ -25,7 +25,7 @@
     {
      "code": "ALG-AP-SIT-COMPOUND",
      "short": "CON",
-     "text": "Treats compound interest as adding the same amount every year"
+     "text": "Mixes up a fixed amount with a fixed percentage: treats compound interest as adding the same amount every year, or a payment of 5% of the loan as taking 5% of what is left (multiplying by 0.95)"
     },
     {
      "code": "ALG-AP-SIT-WHY",
@@ -426,7 +426,7 @@
        "ALG-AP-FIN-LAST"
       ],
       [
-       "All its terms are positive",
+       "Its terms never become very large",
        "ALG-AP-FIN-LAST"
       ],
       [
@@ -556,7 +556,7 @@
       ],
       [
        "d + k",
-       "ALG-AP-FIN-ADDD"
+       "ALG-AP-FIN-MULTD"
       ],
       [
        "There is none; the new list is not an AP",
@@ -684,8 +684,8 @@
        null
       ],
       [
-       "Wrong: neither is an AP, since they are multiples of 5",
-       "ALG-AP-FIN-NOTAP"
+       "Wrong: both are infinite, because the numbers could go on",
+       "ALG-AP-FIN-LAST"
       ]
      ]
     }
@@ -862,7 +862,7 @@
      "b": "Apply",
      "q": "Exercise 6.2 item 1 (ii): a = -18, n = 10, aₙ = 0. Find d.",
      "hint": "0 = -18 + 9d.",
-     "check": "-18 + 9*2 == 0 and isclose(18/10, 1.8) and 0 - (-18) == 18",
+     "check": "-18 + 9*2 == 0 and isclose(18/10, 1.8) and (-18 + 10 - 1)*0 == 0",
      "opts": [
       [
        "1.8",
@@ -877,8 +877,8 @@
        null
       ],
       [
-       "18",
-       "ALG-AP-NTH-LASTL"
+       "0",
+       "ALG-AP-NTH-ORDEROP"
       ]
      ]
     },
@@ -948,8 +948,8 @@
        "ALG-AP-NTH-SIGND"
       ],
       [
-       "a = 7, d = 3",
-       "ALG-AP-NTH-SIGND"
+       "a = -3, d = 7",
+       "ALG-AP-NTH-LASTL"
       ],
       [
        "a = 4, d = -3",
@@ -1117,7 +1117,7 @@
       ],
       [
        "The 21st",
-       "ALG-AP-WHICH-SIGNW"
+       "ALG-AP-WHICH-SOLVE"
       ]
      ]
     },
@@ -1175,15 +1175,15 @@
      "b": "Apply",
      "q": "Example 6: is 301 a term of the AP 5, 11, 17, 23, ...?",
      "hint": "5 + (n - 1) × 6 = 301, so (n - 1) × 6 = 296. Is 296 a multiple of 6?",
-     "check": "(301 - 5) % 6 != 0 and isclose((301 - 5)/6 + 1, 151/3) and 5 + 49*6 == 299 and 5 + 50*6 == 305",
+     "check": "(301 - 5) % 6 != 0 and isclose((301 - 5)/6 + 1, 151/3) and 5 + 49*6 == 299 and 5 + 50*6 == 305 and (301 + 5)/6 == 51",
      "opts": [
       [
        "Yes, the 50th term, since n is about 50.3",
        "ALG-AP-WHICH-NOTINT"
       ],
       [
-       "Yes, the 49th term",
-       "ALG-AP-WHICH-NOTINT"
+       "Yes, the 52nd term",
+       "ALG-AP-WHICH-SOLVE"
       ],
       [
        "No: n - 1 = 296/6 is not a whole number",
@@ -1262,7 +1262,7 @@
       ],
       [
        "Never: 60 ÷ 9 is not a whole number",
-       "ALG-AP-WHICH-SIGNW"
+       "ALG-AP-WHICH-SOLVE"
       ],
       [
        "Never: 3, 10, 17, ... starts lower",
@@ -1287,7 +1287,7 @@
       ],
       [
        "None: (41 - 7) ÷ 3 is not a whole number",
-       "ALG-AP-WHICH-SIGNW"
+       "ALG-AP-WHICH-SOLVE"
       ],
       [
        "None: 41 ÷ 3 is not a whole number",
@@ -1312,7 +1312,7 @@
       ],
       [
        "No; the 20th term, 99",
-       "ALG-AP-WHICH-PLUSONE"
+       "ALG-AP-WHICH-NOTINT"
       ],
       [
        "No; the 21st term, 105",
@@ -1350,15 +1350,15 @@
      "b": "Evaluate",
      "q": "Ravi says 301 is the 50th term of 5, 11, 17, 23, ..., because 5 + 49 × 6 = 299 is close to 301. Judge this.",
      "hint": "Work out the 50th and the 51st terms.",
-     "check": "5 + 49*6 == 299 and 5 + 50*6 == 305 and 5 + 48*6 == 293",
+     "check": "5 + 49*6 == 299 and 5 + 50*6 == 305 and 5 + 48*6 == 293 and round(301/6) == 50",
      "opts": [
       [
        "Right: 299 is close enough",
        "ALG-AP-WHICH-NOTINT"
       ],
       [
-       "Wrong: 301 is the 51st term",
-       "ALG-AP-WHICH-NOTINT"
+       "Wrong: 301 ÷ 6 is about 50, so 301 is the 51st term",
+       "ALG-AP-WHICH-DIVA"
       ],
       [
        "Wrong: 301 is the 49th term",
@@ -1548,7 +1548,7 @@
      "opts": [
       [
        "185",
-       "ALG-AP-TWO-BACK"
+       "ALG-AP-TWO-STEPS"
       ],
       [
        "213",
@@ -1644,10 +1644,10 @@
      "b": "Analyze",
      "q": "Exercise 6.2 item 16: the sum of the 4th and 8th terms of an AP is 24 and the sum of the 6th and 10th terms is 44. Find the first three terms.",
      "hint": "(a + 3d) + (a + 7d) = 2a + 10d = 24 and 2a + 14d = 44. Subtract: 4d = 20.",
-     "check": "2*(-13) + 10*5 == 24 and 2*(-13) + 14*5 == 44 and 2*13 + 10*(-5) == -24 and 2*(-38) + 10*10 == 24 and -26 + 10*5 == 24",
+     "check": "2*(-13) + 10*5 == 24 and 2*(-13) + 14*5 == 44 and 2*37 + 10*(-5) == 24 and 2*(-38) + 10*10 == 24 and -26 + 10*5 == 24",
      "opts": [
       [
-       "13, 8, 3",
+       "37, 32, 27",
        "ALG-AP-TWO-SUBTR"
       ],
       [
