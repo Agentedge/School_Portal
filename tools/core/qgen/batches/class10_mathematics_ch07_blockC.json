@@ -229,7 +229,7 @@
       ],
       [
        "3/4",
-       "GEO-COORD-SEC-SWAP"
+       "GEO-COORD-SEC-RATIOREAD"
       ],
       [
        "1/2",
@@ -705,7 +705,7 @@
     {
      "code": "GEO-COORD-TRI-FRAC",
      "short": "CE",
-     "text": "Reads AP = (3/7) AB as the ratio 3 : 7 instead of 3 : 4"
+     "text": "Reads a fraction of AB as a ratio: AP = (3/7) AB as 3 : 7 instead of 3 : 4, half of AB as 1 : 2, or the quarter points as 1 : 4, 2 : 4 and 3 : 4"
     }
    ],
    "questions": [
@@ -795,7 +795,7 @@
       ],
       [
        "1 : 4, 2 : 4 and 3 : 4",
-       "GEO-COORD-TRI-RATIO"
+       "GEO-COORD-TRI-FRAC"
       ],
       [
        "1 : 2 and 2 : 1",
@@ -812,7 +812,7 @@
      "b": "Apply",
      "q": "Find the points that divide the join of A(0, 0) and B(8, 4) into four equal parts.",
      "hint": "Each quarter of AB is a step of (2, 1).",
-     "check": "8/4 == 2 and 4/4 == 1 and 8/3 == 8/3 and 8/5 == 1.6 and 4/5 == 0.8",
+     "check": "8/4 == 2 and 4/4 == 1 and (1*8+4*0)/5 == 1.6 and (1*4)/5 == 0.8 and isclose(2*8/6, 8/3) and isclose(2*4/6, 4/3) and isclose(3*8/7, 24/7) and isclose(3*4/7, 12/7) and isclose(1*8/3, 8/3) and isclose(2*8/3, 16/3)",
      "opts": [
       [
        "(4, 2) only",
@@ -823,8 +823,8 @@
        "GEO-COORD-TRI-RATIO"
       ],
       [
-       "(1.6, 0.8), (3.2, 1.6) and (4.8, 2.4)",
-       "GEO-COORD-TRI-RATIO"
+       "(1.6, 0.8), (8/3, 4/3) and (24/7, 12/7)",
+       "GEO-COORD-TRI-FRAC"
       ],
       [
        "(2, 1), (4, 2) and (6, 3)",
@@ -962,7 +962,7 @@
      "b": "Analyze",
      "q": "P and Q are the points of trisection of AB, with P nearer to A. P is (2, 1) and Q is (4, 3). Find A and B.",
      "hint": "P is the mid-point of A and Q; Q is the mid-point of P and B.",
-     "check": "(0+4)/2 == 2 and (-1+3)/2 == 1 and (2+6)/2 == 4 and (1+5)/2 == 3 and (1*6+2*0)/3 == 2 and (1*5+2*(-1))/3 == 1 and (1+3)/2 != 1",
+     "check": "(0+4)/2 == 2 and (-1+3)/2 == 1 and (2+6)/2 == 4 and (1+5)/2 == 3 and (1*6+2*0)/3 == 2 and (1*5+2*(-1))/3 == 1 and (1+3)/2 != 1 and 2 - (4-2)/2 == 1 and 1 - (3-1)/2 == 0 and 4 + (4-2)/2 == 5 and 3 + (3-1)/2 == 4",
      "opts": [
       [
        "A(6, 5) and B(0, -1)",
@@ -970,7 +970,7 @@
       ],
       [
        "A(1, 0) and B(5, 4)",
-       "GEO-COORD-TRI-HALF"
+       "GEO-COORD-TRI-RATIO"
       ],
       [
        "A(0, -1) and B(6, 5)",
@@ -991,15 +991,15 @@
      "opts": [
       [
        "The point that divides AB in 2 : 4, because it is the second of four parts",
-       "GEO-COORD-TRI-RATIO"
+       "GEO-COORD-TRI-FRAC"
       ],
       [
-       "A point of trisection, because it is one of the points inside AB",
-       "GEO-COORD-TRI-RATIO"
+       "The point of trisection, because a segment has only one point of trisection and it lies in the middle",
+       "GEO-COORD-TRI-ONEPT"
       ],
       [
-       "The point of trisection nearer to B, because two parts lie before it",
-       "GEO-COORD-TRI-SWAP"
+       "The point that divides AB in 1 : 2, because AP is half of AB",
+       "GEO-COORD-TRI-FRAC"
       ],
       [
        "The mid-point of AB, because it has two of the four equal parts on each side",
