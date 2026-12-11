@@ -1,0 +1,1020 @@
+{
+ "class": 10,
+ "subject": "Physical Science",
+ "chapter_no": 9,
+ "chapter_name": "Electric Current",
+ "source": "SCERT Telangana, Physical Sciences Class X, first published 2014, 2021 impression (free distribution 2021-22), Chapter 9, pp. 192-196: Activity 6 (bulbs measured with a multimeter, joined in series with a battery, key, ammeter and voltmeters), the same current I everywhere, V = V1 + V2 + V3, V1 = IR1 and so on, Req = R1 + R2 + R3, a broken resistor opens the circuit and no current flows, why household appliances are not in series; Activity 7 (the bulbs joined in parallel), the same potential difference across each, I = I1 + I2 + I3, 1/Req = 1/R1 + 1/R2 + 1/R3, Req = R1R2/(R1 + R2) for two, the equivalent resistance of a parallel combination is less than the resistance of each resistor, a thick wire as thin wires in parallel; Example 1 (10, 20 and 30 ohm: 60 ohm in series, printed 5.5 ohm in parallel), Example 2 (R1 with 4 and 8 ohm in series, 20 ohm total, R1 = 8 ohm), Example 3 (R1 with 12 ohm in parallel, 3 ohm, R1 = 4 ohm), Example 4 (4 and 12 ohm in parallel, Rp = 3 ohm, in series with 7 ohm, 10 ohm). Also Application items 5 and 6, Higher order item 1 and Multiple choice items 1, 4, 5 and 6 (pp. 204-205). The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "F - resistors in series, in parallel, and in combination",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "9.6a",
+   "seq": 18,
+   "facts_from": "pp. 192-193, Example 1(a) (p. 195), Multiple choice item 4 (p. 205)",
+   "name": "Resistors in series: the same current, voltages add, Req = R1 + R2 + R3",
+   "mistakes": [
+    {
+     "code": "PS-CUR-SER-SPLIT",
+     "short": "CON",
+     "text": "Thinks the current is used up or shared along a series chain: smaller after each resistor, reaching them one after another, or larger in the bigger resistor"
+    },
+    {
+     "code": "PS-CUR-SER-VSHARE",
+     "short": "CON",
+     "text": "Gets the shares of voltage wrong: thinks each resistor in series has the full battery voltage or an equal share, whatever its resistance"
+    },
+    {
+     "code": "PS-CUR-SER-PAR",
+     "short": "FORM",
+     "text": "Uses the parallel rule (adding reciprocals) for resistors in series, so gets an Req smaller than each"
+    },
+    {
+     "code": "PS-CUR-SER-BREAK",
+     "short": "CON",
+     "text": "Thinks the other resistors or bulbs in series keep working when one of them breaks or is removed"
+    },
+    {
+     "code": "PS-CUR-SER-VIR",
+     "short": "FORM",
+     "text": "Uses V = IR the wrong way round (I = R/V, V = I/R or R = V x I) when finding the current or a share of the voltage"
+    },
+    {
+     "code": "PS-CUR-SER-SMALL",
+     "short": "CON",
+     "text": "Thinks the series Req is the average of the resistors, equal to the largest one, or not larger than each"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In a series connection of resistors, what is the same for every resistor?",
+     "hint": "There is only one path.",
+     "opts": [
+      [
+       "The current through it",
+       null
+      ],
+      [
+       "The potential difference across it",
+       "PS-CUR-SER-VSHARE"
+      ],
+      [
+       "Nothing: the current gets smaller after each resistor",
+       "PS-CUR-SER-SPLIT"
+      ],
+      [
+       "The potential difference, which is the battery's full voltage",
+       "PS-CUR-SER-VSHARE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the book's result for the equivalent resistance of R1, R2 and R3 in series?",
+     "hint": "The voltages add, and the current is the same.",
+     "opts": [
+      [
+       "1/Req = 1/R1 + 1/R2 + 1/R3",
+       "PS-CUR-SER-PAR"
+      ],
+      [
+       "Req = (R1 + R2 + R3)/3",
+       "PS-CUR-SER-SMALL"
+      ],
+      [
+       "Req = R1 + R2 + R3",
+       null
+      ],
+      [
+       "Req is equal to the largest of R1, R2 and R3",
+       "PS-CUR-SER-SMALL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Multiple choice item 4: resistors of 2 ohm, 4 ohm and 6 ohm are joined in series. What is the equivalent resistance?",
+     "hint": "Add them.",
+     "check": "2 + 4 + 6 == 12 and round(1/(1/2 + 1/4 + 1/6), 2) == 1.09 and (2 + 4 + 6)/3 == 4",
+     "opts": [
+      [
+       "12 ohm",
+       null
+      ],
+      [
+       "About 1.09 ohm",
+       "PS-CUR-SER-PAR"
+      ],
+      [
+       "4 ohm",
+       "PS-CUR-SER-SMALL"
+      ],
+      [
+       "6 ohm",
+       "PS-CUR-SER-SMALL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 1(a): resistors of 10 ohm, 20 ohm and 30 ohm are joined in series. What is the resultant resistance?",
+     "hint": "Req = R1 + R2 + R3.",
+     "check": "10 + 20 + 30 == 60 and round(1/(1/10 + 1/20 + 1/30), 1) == 5.5 and (10 + 20 + 30)/3 == 20",
+     "opts": [
+      [
+       "About 5.5 ohm",
+       "PS-CUR-SER-PAR"
+      ],
+      [
+       "20 ohm",
+       "PS-CUR-SER-SMALL"
+      ],
+      [
+       "60 ohm",
+       null
+      ],
+      [
+       "30 ohm",
+       "PS-CUR-SER-SMALL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In Activity 6, bulbs are joined in series with a battery. The filament of one bulb breaks. What happens?",
+     "hint": "How many paths does the current have?",
+     "opts": [
+      [
+       "The other bulbs keep glowing as before",
+       "PS-CUR-SER-BREAK"
+      ],
+      [
+       "The circuit is open, no current flows, and every bulb goes out",
+       null
+      ],
+      [
+       "The other bulbs glow brighter, as the current no longer passes the broken one",
+       "PS-CUR-SER-BREAK"
+      ],
+      [
+       "Only the bulbs after the broken one go out; those before it stay lit",
+       "PS-CUR-SER-SPLIT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A 12 V battery is joined to 2 ohm and 4 ohm resistors in series. What current flows, and what is the potential difference across the 4 ohm resistor?",
+     "hint": "Find Req, then I, then V = IR for the 4 ohm.",
+     "check": "isclose(12/(2 + 4), 2) and 2*4 == 8 and isclose(12/(1/(1/2 + 1/4)), 9) and isclose(6/12, 0.5) and isclose(0.5*4, 2)",
+     "opts": [
+      [
+       "2 A; 8 V",
+       null
+      ],
+      [
+       "2 A; 12 V",
+       "PS-CUR-SER-VSHARE"
+      ],
+      [
+       "9 A; 36 V",
+       "PS-CUR-SER-PAR"
+      ],
+      [
+       "0.5 A; 2 V",
+       "PS-CUR-SER-VIR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Three resistors in series carry a current of 0.5 A. The potential differences across them are 1 V, 2 V and 3 V. What is the battery's potential difference, and what is Req?",
+     "hint": "V = V1 + V2 + V3, then Req = V/I.",
+     "check": "1 + 2 + 3 == 6 and isclose(6/0.5, 12) and isclose(6*0.5, 3) and isclose(1/0.5, 2) and isclose(2/0.5, 4) and isclose(3/0.5, 6) and round(1/(1/2 + 1/4 + 1/6), 2) == 1.09",
+     "opts": [
+      [
+       "6 V; 12 ohm",
+       null
+      ],
+      [
+       "3 V; 6 ohm, the largest resistor",
+       "PS-CUR-SER-SMALL"
+      ],
+      [
+       "6 V; 3 ohm",
+       "PS-CUR-SER-VIR"
+      ],
+      [
+       "6 V; about 1.09 ohm",
+       "PS-CUR-SER-PAR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In a series circuit, an ammeter is put first before R1 and then after R3. How do the two readings compare?",
+     "hint": "The book says the current is the same everywhere in the circuit.",
+     "opts": [
+      [
+       "The reading after R3 is smaller, as the current is used up",
+       "PS-CUR-SER-SPLIT"
+      ],
+      [
+       "It depends on which resistor is largest, as the largest takes most current",
+       "PS-CUR-SER-SPLIT"
+      ],
+      [
+       "They are the same",
+       null
+      ],
+      [
+       "The reading after R3 is zero, as R3 takes all that is left",
+       "PS-CUR-SER-SPLIT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Why, according to the book, are household appliances not connected in series?",
+     "hint": "Think of one switch being turned off.",
+     "opts": [
+      [
+       "In series each appliance would get the full 240 V and burn out",
+       "PS-CUR-SER-VSHARE"
+      ],
+      [
+       "If one breaks or is switched off, the circuit is open and none of them works",
+       null
+      ],
+      [
+       "In series the first appliance would use up the current",
+       "PS-CUR-SER-SPLIT"
+      ],
+      [
+       "In series the total resistance would be only that of the largest appliance",
+       "PS-CUR-SER-SMALL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Bulbs of 4 ohm and 8 ohm are joined in series to a 6 V battery. What are the potential differences across them?",
+     "hint": "Find the current first; it is the same in both.",
+     "check": "isclose(6/12, 0.5) and isclose(0.5*4, 2) and isclose(0.5*8, 4) and isclose(0.5/4, 0.125) and isclose(0.5/8, 0.0625)",
+     "opts": [
+      [
+       "6 V across each",
+       "PS-CUR-SER-VSHARE"
+      ],
+      [
+       "3 V across each",
+       "PS-CUR-SER-VSHARE"
+      ],
+      [
+       "0.125 V across the 4 ohm and 0.0625 V across the 8 ohm",
+       "PS-CUR-SER-VIR"
+      ],
+      [
+       "2 V across the 4 ohm and 4 V across the 8 ohm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A string of 20 identical bulbs of 30 ohm each is joined in series across 240 V. What current flows, and what is the potential difference across each bulb?",
+     "hint": "Req first, then I, then IR for one bulb.",
+     "check": "20*30 == 600 and isclose(240/600, 0.4) and isclose(0.4*30, 12) and isclose(240/(30/20), 160) and isclose(240/30, 8)",
+     "opts": [
+      [
+       "160 A; 240 V each",
+       "PS-CUR-SER-PAR"
+      ],
+      [
+       "0.4 A; 12 V each",
+       null
+      ],
+      [
+       "0.4 A; 240 V each",
+       "PS-CUR-SER-VSHARE"
+      ],
+      [
+       "8 A, as Req is one bulb's 30 ohm",
+       "PS-CUR-SER-SMALL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi: 'Adding one more resistor in series makes Req smaller than before.' Sita: 'It raises Req, because Req = R1 + R2 + ... is larger than each.' Which judgement is right?",
+     "hint": "Write Req before and after.",
+     "check": "4 + 6 > 4 + 0 and 4 + 6 > 6",
+     "opts": [
+      [
+       "Ravi is right",
+       "PS-CUR-SER-SMALL"
+      ],
+      [
+       "Neither: Req stays equal to the largest resistor",
+       "PS-CUR-SER-SMALL"
+      ],
+      [
+       "Sita is right",
+       null
+      ],
+      [
+       "Ravi is right, as the reciprocals add",
+       "PS-CUR-SER-PAR"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "9.6b",
+   "seq": 19,
+   "facts_from": "pp. 194-195, Example 1(b) (p. 195), Application items 5 and 6 (p. 204), Multiple choice item 5 (p. 205)",
+   "name": "Resistors in parallel: the same voltage, currents add, 1/Req = 1/R1 + 1/R2 + 1/R3",
+   "mistakes": [
+    {
+     "code": "PS-CUR-PAR-ADD",
+     "short": "FORM",
+     "text": "Adds resistances in parallel as if they were in series"
+    },
+    {
+     "code": "PS-CUR-PAR-RECIP",
+     "short": "CALC",
+     "text": "Slips with the reciprocals: forgets to turn 1/Req over, or uses a wrong short cut such as R1R2R3/(R1 + R2 + R3) for three resistors"
+    },
+    {
+     "code": "PS-CUR-PAR-ISAME",
+     "short": "CON",
+     "text": "Thinks every parallel branch takes the same current whatever its resistance, or that the larger resistance takes the larger current"
+    },
+    {
+     "code": "PS-CUR-PAR-VSPLIT",
+     "short": "CON",
+     "text": "Thinks the battery's voltage is shared out among parallel branches instead of being the same across each"
+    },
+    {
+     "code": "PS-CUR-PAR-BIG",
+     "short": "CON",
+     "text": "Thinks the parallel Req is larger than (or between) the resistances, or that adding a branch raises it"
+    },
+    {
+     "code": "PS-CUR-PAR-BREAK",
+     "short": "CON",
+     "text": "Thinks a broken or removed parallel branch puts out the others, or prefers series wiring for things that must work on their own (headlights, household appliances)"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In a parallel connection of resistors, what is the same for every resistor?",
+     "hint": "Each branch is joined across the same two points.",
+     "opts": [
+      [
+       "The potential difference across it",
+       null
+      ],
+      [
+       "The current through it",
+       "PS-CUR-PAR-ISAME"
+      ],
+      [
+       "Nothing: the battery's voltage is shared out among them",
+       "PS-CUR-PAR-VSPLIT"
+      ],
+      [
+       "The current, which is the battery's whole current",
+       "PS-CUR-PAR-ISAME"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the book's result for the equivalent resistance of R1, R2 and R3 in parallel?",
+     "hint": "The currents add.",
+     "opts": [
+      [
+       "Req = R1 + R2 + R3",
+       "PS-CUR-PAR-ADD"
+      ],
+      [
+       "Req = 1/R1 + 1/R2 + 1/R3",
+       "PS-CUR-PAR-RECIP"
+      ],
+      [
+       "Req = R1R2R3/(R1 + R2 + R3)",
+       "PS-CUR-PAR-RECIP"
+      ],
+      [
+       "1/Req = 1/R1 + 1/R2 + 1/R3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What does the book say about the equivalent resistance of a parallel combination?",
+     "hint": "More paths make it easier for the current.",
+     "opts": [
+      [
+       "It is more than the resistance of each resistor",
+       "PS-CUR-PAR-BIG"
+      ],
+      [
+       "It lies between the smallest and the largest resistance",
+       "PS-CUR-PAR-BIG"
+      ],
+      [
+       "It is equal to the sum of the resistances",
+       "PS-CUR-PAR-ADD"
+      ],
+      [
+       "It is less than the resistance of each resistor",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Resistors of 6 ohm and 3 ohm are joined in parallel. What is the equivalent resistance?",
+     "hint": "For two resistors, Req = R1R2/(R1 + R2).",
+     "check": "isclose(6*3/(6 + 3), 2) and 6 + 3 == 9 and isclose(1/6 + 1/3, 0.5) and (6 + 3)/2 == 4.5",
+     "opts": [
+      [
+       "9 ohm",
+       "PS-CUR-PAR-ADD"
+      ],
+      [
+       "2 ohm",
+       null
+      ],
+      [
+       "0.5 ohm",
+       "PS-CUR-PAR-RECIP"
+      ],
+      [
+       "4.5 ohm",
+       "PS-CUR-PAR-BIG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Multiple choice item 5: resistors of 3 ohm, 6 ohm and 18 ohm are joined in parallel. What is the equivalent resistance?",
+     "hint": "Add the reciprocals, then turn the result over.",
+     "check": "isclose(1/(1/3 + 1/6 + 1/18), 1.8) and 3 + 6 + 18 == 27 and round(1/3 + 1/6 + 1/18, 2) == 0.56",
+     "opts": [
+      [
+       "27 ohm",
+       "PS-CUR-PAR-ADD"
+      ],
+      [
+       "1.8 ohm",
+       null
+      ],
+      [
+       "About 0.56 ohm",
+       "PS-CUR-PAR-RECIP"
+      ],
+      [
+       "18 ohm",
+       "PS-CUR-PAR-BIG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Example 1(b): resistors of 10 ohm, 20 ohm and 30 ohm are joined in parallel. What is the resultant resistance?",
+     "hint": "1/R = 1/10 + 1/20 + 1/30 = 11/60.",
+     "check": "isclose(1/(1/10 + 1/20 + 1/30), 60/11) and round(60/11, 1) == 5.5 and round(11/60, 2) == 0.18",
+     "opts": [
+      [
+       "60 ohm",
+       "PS-CUR-PAR-ADD"
+      ],
+      [
+       "About 0.18 ohm (11/60)",
+       "PS-CUR-PAR-RECIP"
+      ],
+      [
+       "20 ohm",
+       "PS-CUR-PAR-BIG"
+      ],
+      [
+       "About 5.5 ohm (60/11)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A 12 V battery is joined across 4 ohm and 6 ohm resistors in parallel. What current flows in each branch, and what current comes from the battery?",
+     "hint": "Each branch has the full 12 V.",
+     "check": "isclose(12/4, 3) and isclose(12/6, 2) and 3 + 2 == 5 and isclose(12/(4 + 6), 1.2)",
+     "opts": [
+      [
+       "2 A in the 4 ohm, 3 A in the 6 ohm; 5 A from the battery",
+       "PS-CUR-PAR-ISAME"
+      ],
+      [
+       "1.2 A in each; 1.2 A from the battery",
+       "PS-CUR-PAR-ADD"
+      ],
+      [
+       "3 A in the 4 ohm, 2 A in the 6 ohm; 5 A from the battery",
+       null
+      ],
+      [
+       "2.5 A in each; 5 A from the battery",
+       "PS-CUR-PAR-ISAME"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Bulbs are joined in parallel across a battery. One bulb is taken out. What happens to the others?",
+     "hint": "Is the potential difference across each of the others changed?",
+     "opts": [
+      [
+       "They keep glowing as before, each still having the full voltage",
+       null
+      ],
+      [
+       "They all go out",
+       "PS-CUR-PAR-BREAK"
+      ],
+      [
+       "They glow brighter, as they share the removed bulb's voltage",
+       "PS-CUR-PAR-VSPLIT"
+      ],
+      [
+       "Only the bulbs after it go out",
+       "PS-CUR-PAR-BREAK"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Application item 5: are a car's headlights joined in series or in parallel, and why?",
+     "hint": "What should happen when one headlight fails?",
+     "opts": [
+      [
+       "Series: then if one fails, the other still works",
+       "PS-CUR-PAR-BREAK"
+      ],
+      [
+       "Parallel: so the battery's voltage is shared between them",
+       "PS-CUR-PAR-VSPLIT"
+      ],
+      [
+       "Series: then each gets the full battery voltage",
+       "PS-CUR-PAR-BREAK"
+      ],
+      [
+       "Parallel: each gets the full voltage and works on its own",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The book explains why a thick wire has a lower resistance by treating it as thin wires side by side. A thick wire is like 4 thin wires of 8 ohm each in parallel. What is its resistance?",
+     "hint": "Four equal resistors in parallel.",
+     "check": "isclose(1/(4/8), 2) and 4*8 == 32 and isclose(4/8, 0.5)",
+     "opts": [
+      [
+       "32 ohm",
+       "PS-CUR-PAR-ADD"
+      ],
+      [
+       "0.5 ohm",
+       "PS-CUR-PAR-RECIP"
+      ],
+      [
+       "2 ohm",
+       null
+      ],
+      [
+       "8 ohm, the same as one thin wire",
+       "PS-CUR-PAR-BIG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A 6 ohm resistor and an unknown resistor are joined in parallel across 12 V, and the battery gives 5 A. What is the unknown resistance?",
+     "hint": "Find the current in the 6 ohm branch first.",
+     "check": "isclose(12/6, 2) and 5 - 2 == 3 and isclose(12/3, 4) and isclose(1/2.4 - 1/6, 0.25) and isclose(6/(5 - 6/6), 1.5)",
+     "opts": [
+      [
+       "4 ohm",
+       null
+      ],
+      [
+       "6 ohm, as both branches take the same current",
+       "PS-CUR-PAR-ISAME"
+      ],
+      [
+       "0.25 ohm",
+       "PS-CUR-PAR-RECIP"
+      ],
+      [
+       "1.5 ohm, with 6 V across each branch",
+       "PS-CUR-PAR-VSPLIT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Kiran: 'Joining one more bulb in parallel across the battery raises Req, so the battery gives less current.' Meena: 'It lowers Req, so the battery gives more current, and each bulb still has the same voltage.' Which judgement is right?",
+     "hint": "Compare Req with and without the new branch.",
+     "check": "1/(1/6 + 1/6 + 1/6) < 1/(1/6 + 1/6)",
+     "opts": [
+      [
+       "Kiran is right",
+       "PS-CUR-PAR-BIG"
+      ],
+      [
+       "Meena is right",
+       null
+      ],
+      [
+       "Neither: Req falls, so the voltage across each bulb falls too",
+       "PS-CUR-PAR-VSPLIT"
+      ],
+      [
+       "Kiran is right, because resistances always add",
+       "PS-CUR-PAR-ADD"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "9.6c",
+   "seq": 20,
+   "facts_from": "pp. 195-196 (Examples 2 to 4), Multiple choice items 1 and 6 (p. 205), Higher order item 1 (p. 204)",
+   "name": "Combinations and missing resistors: Examples 2 to 4",
+   "mistakes": [
+    {
+     "code": "PS-CUR-COMB-ORDER",
+     "short": "FORM",
+     "text": "Treats the parts of a mixed circuit wrongly: adds a parallel pair as if in series, uses reciprocals for a series part, or puts the full battery voltage across one part"
+    },
+    {
+     "code": "PS-CUR-COMB-STOP",
+     "short": "CON",
+     "text": "Stops halfway: gives one part of the working (the parallel pair's resistance, the series part, the known resistors' sum or the whole current) as the answer"
+    },
+    {
+     "code": "PS-CUR-COMB-MISS",
+     "short": "FORM",
+     "text": "Finds a missing resistor the wrong way: gives the total as the answer or adds the known resistors to it instead of taking them away"
+    },
+    {
+     "code": "PS-CUR-COMB-RECIP",
+     "short": "CALC",
+     "text": "Forgets to turn 1/R over, or slips with the fractions, when a parallel part is worked out"
+    },
+    {
+     "code": "PS-CUR-COMB-CUT",
+     "short": "CON",
+     "text": "Forgets that each piece of a cut wire has only its share of the whole resistance, or adds the pieces as if in series"
+    },
+    {
+     "code": "PS-CUR-COMB-COUNT",
+     "short": "CON",
+     "text": "Misses some of the ways of joining three equal resistors (all in series, all in parallel, two in series with the third across them, two in parallel with the third after them), or counts one arrangement twice"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 2: R1, 4 ohm and 8 ohm are joined in series, and the total resistance is 20 ohm. What is R1?",
+     "hint": "20 = R1 + 4 + 8.",
+     "check": "20 - (4 + 8) == 8 and 20 + 4 + 8 == 32 and 4 + 8 == 12",
+     "opts": [
+      [
+       "20 ohm",
+       "PS-CUR-COMB-MISS"
+      ],
+      [
+       "32 ohm",
+       "PS-CUR-COMB-MISS"
+      ],
+      [
+       "8 ohm",
+       null
+      ],
+      [
+       "12 ohm",
+       "PS-CUR-COMB-STOP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 3: R1 and 12 ohm are joined in parallel, and the resultant resistance is 3 ohm. What is R1?",
+     "hint": "1/3 = 1/R1 + 1/12.",
+     "check": "isclose(1/(1/3 - 1/12), 4) and 12 - 3 == 9 and isclose(1/3 - 1/12, 0.25) and 3 + 12 == 15",
+     "opts": [
+      [
+       "9 ohm",
+       "PS-CUR-COMB-ORDER"
+      ],
+      [
+       "4 ohm",
+       null
+      ],
+      [
+       "0.25 ohm",
+       "PS-CUR-COMB-RECIP"
+      ],
+      [
+       "15 ohm",
+       "PS-CUR-COMB-MISS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Example 4: 4 ohm and 12 ohm are joined in parallel, and this pair is joined in series with 7 ohm. What is the total resistance?",
+     "hint": "Work out the parallel pair first.",
+     "check": "isclose(4*12/(4 + 12), 3) and 3 + 7 == 10 and 4 + 12 + 7 == 23 and round(1/(1/4 + 1/12 + 1/7), 1) == 2.1",
+     "opts": [
+      [
+       "23 ohm",
+       "PS-CUR-COMB-ORDER"
+      ],
+      [
+       "3 ohm",
+       "PS-CUR-COMB-STOP"
+      ],
+      [
+       "10 ohm",
+       null
+      ],
+      [
+       "About 2.1 ohm",
+       "PS-CUR-COMB-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In Example 4 (4 ohm and 12 ohm in parallel, then 7 ohm in series), which step comes first?",
+     "hint": "Look for the part that is in parallel.",
+     "opts": [
+      [
+       "Add 12 ohm and 7 ohm, the two largest",
+       "PS-CUR-COMB-ORDER"
+      ],
+      [
+       "Add all three at once",
+       "PS-CUR-COMB-ORDER"
+      ],
+      [
+       "Add 4 ohm and 7 ohm as a series pair",
+       "PS-CUR-COMB-ORDER"
+      ],
+      [
+       "Combine 4 ohm and 12 ohm, which are in parallel, into Rp",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Multiple choice item 6: two 6 ohm resistors in series are joined in parallel with a 12 ohm resistor. What is the equivalent resistance?",
+     "hint": "The series pair first, then the parallel step.",
+     "check": "isclose(12*12/(12 + 12), 6) and 6 + 6 + 12 == 24 and isclose(1/(1/6 + 1/6 + 1/12), 2.4)",
+     "opts": [
+      [
+       "24 ohm",
+       "PS-CUR-COMB-ORDER"
+      ],
+      [
+       "12 ohm",
+       "PS-CUR-COMB-STOP"
+      ],
+      [
+       "2.4 ohm",
+       "PS-CUR-COMB-ORDER"
+      ],
+      [
+       "6 ohm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Multiple choice item 1: a 50 ohm wire is cut into five equal parts, and the parts are joined in parallel. What is the equivalent resistance?",
+     "hint": "Find one part's resistance first.",
+     "check": "isclose(50/5, 10) and isclose(1/(5/10), 2) and isclose(5/10, 0.5) and 50*5 == 250",
+     "opts": [
+      [
+       "0.5 ohm",
+       "PS-CUR-COMB-RECIP"
+      ],
+      [
+       "250 ohm",
+       "PS-CUR-COMB-CUT"
+      ],
+      [
+       "2 ohm",
+       null
+      ],
+      [
+       "10 ohm, the resistance of one part",
+       "PS-CUR-COMB-STOP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A 2 ohm resistor is joined in series with a parallel pair of 6 ohm and 3 ohm, across 8 V. What current comes from the battery?",
+     "hint": "Rp, then the total, then I = V/R.",
+     "check": "isclose(6*3/9, 2) and isclose(8/(2 + 2), 2) and round(8/11, 2) == 0.73 and isclose(8/2, 4) and isclose(8/(1/(1/2 + 1/6 + 1/3)), 8)",
+     "opts": [
+      [
+       "About 0.73 A",
+       "PS-CUR-COMB-ORDER"
+      ],
+      [
+       "4 ohm, the total resistance",
+       "PS-CUR-COMB-STOP"
+      ],
+      [
+       "8 A",
+       "PS-CUR-COMB-ORDER"
+      ],
+      [
+       "2 A",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A resistor R is in series with a parallel pair of 6 ohm and 3 ohm, and the total resistance is 5 ohm. What is R?",
+     "hint": "Work out the parallel pair, then take it away.",
+     "check": "isclose(6*3/9, 2) and 5 - 2 == 3 and isclose(5 - (1/6 + 1/3), 4.5)",
+     "opts": [
+      [
+       "5 ohm",
+       "PS-CUR-COMB-MISS"
+      ],
+      [
+       "2 ohm",
+       "PS-CUR-COMB-STOP"
+      ],
+      [
+       "4.5 ohm",
+       "PS-CUR-COMB-RECIP"
+      ],
+      [
+       "3 ohm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Higher order item 1: using all three of three 30 ohm resistors each time, which of these resultant resistances can NOT be made?",
+     "hint": "Try all series, all parallel, and the two mixed ways.",
+     "check": "30*3 == 90 and isclose(30/3, 10) and 30/2 + 30 == 45 and isclose(60*30/90, 20)",
+     "opts": [
+      [
+       "45 ohm",
+       "PS-CUR-COMB-COUNT"
+      ],
+      [
+       "60 ohm",
+       null
+      ],
+      [
+       "20 ohm",
+       "PS-CUR-COMB-COUNT"
+      ],
+      [
+       "10 ohm",
+       "PS-CUR-COMB-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Higher order item 1: using all three of three 30 ohm resistors each time, how many different resultant resistances can be made?",
+     "hint": "List the arrangements: all series, all parallel, and the two mixed ones.",
+     "check": "len({90, 10, 45, 20}) == 4",
+     "opts": [
+      [
+       "2",
+       "PS-CUR-COMB-COUNT"
+      ],
+      [
+       "4",
+       null
+      ],
+      [
+       "6",
+       "PS-CUR-COMB-COUNT"
+      ],
+      [
+       "3",
+       "PS-CUR-COMB-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A 12 V battery drives a current through a 4 ohm resistor in series with a parallel pair of 6 ohm and 12 ohm. What current flows through the 6 ohm resistor?",
+     "hint": "Find the total current, then the voltage across the pair.",
+     "check": "isclose(6*12/18, 4) and isclose(12/8, 1.5) and isclose(1.5*4, 6) and isclose(6/6, 1) and isclose(12/6, 2) and round(12/22, 2) == 0.55",
+     "opts": [
+      [
+       "1 A",
+       null
+      ],
+      [
+       "1.5 A, the whole current",
+       "PS-CUR-COMB-STOP"
+      ],
+      [
+       "2 A",
+       "PS-CUR-COMB-ORDER"
+      ],
+      [
+       "About 0.55 A",
+       "PS-CUR-COMB-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "To get 15 ohm from 30 ohm resistors, Ravi joins two of them in parallel. Sita uses three: two in parallel, with the third in series after them. Which judgement is right?",
+     "hint": "Work out each arrangement.",
+     "check": "isclose(30*30/60, 15) and 15 + 30 == 45 and 30 + 30 == 60 and round(1/30 + 1/30, 3) == 0.067",
+     "opts": [
+      [
+       "Only Ravi's gives 15 ohm; Sita's gives 45 ohm",
+       null
+      ],
+      [
+       "Both give 15 ohm",
+       "PS-CUR-COMB-STOP"
+      ],
+      [
+       "Only Sita's gives 15 ohm; Ravi's gives 60 ohm",
+       "PS-CUR-COMB-ORDER"
+      ],
+      [
+       "Neither: two 30 ohm in parallel give about 0.067 ohm",
+       "PS-CUR-COMB-RECIP"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

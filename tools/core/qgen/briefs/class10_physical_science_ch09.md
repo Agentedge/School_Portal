@@ -62,9 +62,9 @@ law from electron motion (p. 208, not used).
 | E | 15 | 9.5b | Material, length and area: Activities 3 to 5, R = rho l/A (pp. 188-190) | 12 questions drafted |
 | E | 16 | 9.5c | Resistivity: its unit, what it depends on, conductivity, Table 3, working with R = rho l/A (pp. 190-191) | 12 questions drafted |
 | E | 17 | 9.5d | Uses: copper wires, tungsten filaments, nichrome and manganin, insulators, semiconductors (p. 191) | 12 questions drafted |
-| F | 18 | 9.6a | Resistors in series: the same current, voltages add, Req = R1 + R2 + R3 (pp. 191-193) | to do |
-| F | 19 | 9.6b | Resistors in parallel: the same voltage, currents add, 1/Req = 1/R1 + 1/R2 + 1/R3 (pp. 193-194) | to do |
-| F | 20 | 9.6c | Combinations and missing resistors: Examples 1 to 4 (pp. 194-195) | to do |
+| F | 18 | 9.6a | Resistors in series: the same current, voltages add, Req = R1 + R2 + R3 (pp. 191-193) | 12 questions drafted |
+| F | 19 | 9.6b | Resistors in parallel: the same voltage, currents add, 1/Req = 1/R1 + 1/R2 + 1/R3 (pp. 193-194) | 12 questions drafted |
+| F | 20 | 9.6c | Combinations and missing resistors: Examples 1 to 4 (pp. 194-195) | 12 questions drafted |
 | G | 21 | 9.7a | Kirchhoff's junction law (pp. 195-196) | to do |
 | G | 22 | 9.7b | Kirchhoff's loop law and its sign convention (pp. 196-197) | to do |
 | G | 23 | 9.7c | Loop examples in words (pp. 197-199) | to do (may need pictures; decide when the pages are read) |
@@ -441,3 +441,63 @@ For a teacher (A PERSON MUST LOOK):
    size); 9.5c q3 and q9 (temperature); 9.5c q4, q5 and q10 (conductivity and Table 3); 9.5d q2, q3 and q11 (tungsten);
    9.5d q4, q5, q6 and q9 (nichrome and manganin); 9.5d q8 and q12 (semiconductors); 9.5d q1, q9 and q10 (copper for
    wires).
+
+## Block F briefs
+
+Textbook facts used (pp. 192-196, 204-205): Activity 6: bulbs whose resistances R1, R2, R3 are measured with a
+multimeter are joined in series with a battery, a key, an ammeter and voltmeters V1, V2, V3 (no readings printed); the
+current I is the same everywhere in the circuit; V = V1 + V2 + V3, V1 = IR1, V2 = IR2, V3 = IR3; with V = IReq,
+Req = R1 + R2 + R3; if one resistor breaks the circuit is open and no current flows, which is why household appliances
+are not joined in series; Activity 7: the same bulbs in parallel; the potential difference across each is the same;
+I = I1 + I2 + I3; I1 = V/R1 and so on, so 1/Req = 1/R1 + 1/R2 + 1/R3, and for two, Req = R1R2/(R1 + R2); "the
+equivalent resistance of a parallel combination is less than the resistance of each of the resistors"; a thick wire is
+like thin wires in parallel, so its resistance is lower; Example 1: 10, 20 and 30 ohm give 60 ohm in series and, printed,
+5.5 ohm in parallel (exactly 60/11, about 5.45); Example 2: R1 with 4 and 8 ohm in series gives 20 ohm, R1 = 8 ohm;
+Example 3: R1 with 12 ohm in parallel gives 3 ohm, R1 = 4 ohm; Example 4: 4 and 12 ohm in parallel give Rp = 3 ohm,
+in series with 7 ohm, 10 ohm. End of chapter: Application item 5 (car headlights), item 6 (household appliances in
+parallel), Higher order item 1 (three 30 ohm resistors), Multiple choice items 1 (a 50 ohm wire cut into five parts in
+parallel), 4 (2, 4 and 6 ohm in series), 5 (3, 6 and 18 ohm in parallel) and 6 (two 6 ohm in series, across 12 ohm).
+
+Core ideas and must-knows:
+- 9.6a: one path, the same current, voltages add and are shared in proportion to R, Req is the sum and larger than
+  each, one break stops everything, why homes are not wired in series.
+- 9.6b: the same voltage across each branch, currents add and are larger in the smaller resistance, 1/Req and turning
+  it over, the two-resistor short cut, Req less than each, a branch can be removed without affecting the others, the
+  thick wire, headlights.
+- 9.6c: which part to combine first, finishing the working, missing resistors in series and in parallel, the cut wire,
+  the four arrangements of three equal resistors, a branch current in a mixed circuit.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch09_blockF.json` (6 per topic), each with its
+detailed code and the Physical Science short code (CON, FORM, CALC).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 104 of 108; all 4 worked out:
+- 9.6a q7 B ("2 V; 4 ohm", meant as the average; VSHARE or SMALL): now "3 V; 6 ohm, the largest resistor" (SMALL).
+- 9.6a q9 D ("the total resistance would be smaller than any one appliance's", SMALL or PAR): now "only that of the
+  largest appliance" (SMALL).
+- 9.6a q12 A (Ravi's reason pointed to SPLIT, his conclusion to SMALL): Ravi now says only "makes Req smaller than
+  before" (SMALL).
+- 9.6c q7 ("4 A": the pair's 2 ohm alone, STOP, or the full 8 V across the pair, ORDER): now "4 ohm, the total
+  resistance" (STOP).
+- From the agents' notes: 9.6b q9's right option was the longest and the only one with two reasons (shortened, the
+  others given reasons); COUNT now names all four ways of joining three equal resistors.
+- The 7 changed or re-described questions were solved and tagged again by a second pair of agents: 7 of 7; 21 of 21.
+- Kept with a reason: 9.6b q9 C ("Series: then each gets the full battery voltage") is tagged BREAK (it prefers series
+  for headlights); its reason is the series voltage mistake of 9.6a. 9.6a q1 and q8, 9.6c q4, q9 and q10 have three
+  wrong options under one mistake (the answer space is one quantity, one step or one count). 9.6a q12 A and D both say
+  "Ravi is right"; D adds the reciprocal reason (PAR).
+
+For a teacher (A PERSON MUST LOOK):
+1. Example 1(b) is printed as 5.5 ohm; the exact value is 60/11, about 5.45 ohm. 9.6b q6 says "about 5.5 ohm (60/11)".
+2. Example 3's printed working is partly garbled online; its answer, 4 ohm, is used. Example 4's 7 ohm appears only in
+   its last line and its figure (fig. 22) is not readable; the questions describe the circuit in words.
+3. The book does not say what happens when one bulb of a parallel set is removed, and prints no answers for Application
+   items 5 and 6 or Higher order item 1. 9.6b q8 and q9 work it out from "the same potential difference across each";
+   9.6c q9 and q10 count only arrangements that use all three resistors (90, 10, 45 and 20 ohm). If the item allows
+   using one or two of them, 30, 60 and 15 ohm are possible too, and the count is 7.
+4. Every number outside Examples 1 to 4 and Multiple choice items 1, 4, 5 and 6 is ours.
+5. Kirchhoff's laws (Block G) come next in the book; no question here uses them.
+6. Questions that show each other's answers must not share a quiz: 9.6a q1 and q8 (the same current); 9.6a q2, q3, q4
+   and q12 (Req is the sum); 9.6a q5 and q9 (one break stops all); 9.6a q6, q7, q10 and q11 (voltage shares); 9.6b q1,
+   q7, q8 and q12 (the same voltage across each branch); 9.6b q2, q4, q5, q6 and q10 (1/Req); 9.6b q3 and q12 (Req less
+   than each); 9.6b q8 and q9 (a branch works on its own); 9.6c q3 and q4 (Example 4); 9.6c q9 and q10 (three 30 ohm
+   resistors); 9.6c q12 and 9.6c q9 (45 ohm); 9.6b q4 and 9.6c q7 and q8 (6 ohm and 3 ohm in parallel give 2 ohm).
