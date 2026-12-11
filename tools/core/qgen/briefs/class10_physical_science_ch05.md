@@ -59,10 +59,10 @@ suggested experiments and projects (p. 106).
 | A | 2 | 5.1b | Angle of vision, about 60 degrees; Activity 2 with sticks (pp. 82-83) | 12 questions drafted |
 | A | 3 | 5.2a | Structure of the eye: cornea, iris, pupil, lens, ciliary muscles, retina, rods and cones, optic nerve (pp. 84-85) | 12 questions drafted |
 | A | 4 | 5.2b | Accommodation: focal length of the eye lens from 2.27 cm to 2.5 cm, v fixed (pp. 85-86; MCQ 2) | 12 questions drafted |
-| B | 5 | 5.3a | Myopia: far point, image in front of the retina, biconcave lens, f = -D (pp. 87-88; Reflections item 1; MCQ 5) | to do |
-| B | 6 | 5.3b | Hypermetropia: near point, image behind the retina, biconvex lens, 1/f = 1/25 - 1/d (pp. 88-90; Reflections item 2; Application item 4) | to do |
-| B | 7 | 5.3c | Presbyopia and bifocal lenses (p. 90) | to do |
-| B | 8 | 5.3d | Power of a lens: P = 1/f, the dioptre, Example 1 (pp. 90-91) | to do |
+| B | 5 | 5.3a | Myopia: far point, image in front of the retina, biconcave lens, f = -D (pp. 87-88; Reflections item 1; MCQ 5) | 12 questions drafted |
+| B | 6 | 5.3b | Hypermetropia: near point, image behind the retina, biconvex lens, 1/f = 1/25 - 1/d (pp. 88-90; Reflections item 2; Application item 4) | 12 questions drafted |
+| B | 7 | 5.3c | Presbyopia and bifocal lenses (p. 90) | 12 questions drafted |
+| B | 8 | 5.3d | Power of a lens: P = 1/f, the dioptre, Example 1 (pp. 90-91) | 12 questions drafted |
 | C | 9 | 5.4a | The prism and its angles; Lab Activity, the d against i1 graph, minimum deviation (pp. 91-94) | to do |
 | C | 10 | 5.4b | Angle relations: r1 + r2 = A, A + d = i1 + i2, i1 = i2 and r1 = A/2 at minimum deviation (pp. 94-95; Application item 3; MCQ 4) | to do |
 | C | 11 | 5.4c | n = sin((A + D)/2) / sin(A/2): Example 2 (pp. 95-96; Reflections item 3) | to do |
@@ -135,3 +135,58 @@ For a teacher (A PERSON MUST LOOK):
 6. Every number in 5.2b other than 2.5 cm, 25 cm and 2.27 cm is ours (objects at 50 cm, 10 cm, 5 m and 60 cm).
 7. Questions that show each other's answers must not share a quiz: 5.1a q1, q3 and q7 (the values 25 cm, 7-8 cm,
    1-2 m); 5.1b q1 and q3 (60 degrees); 5.2b q3, q5 and q6 (2.27 cm and 2.5 cm); 5.2a q2 and q3 (iris and pupil).
+
+## Block B briefs
+
+Textbook facts used (pp. 87-91, 104-105): myopia: near objects seen clearly, distant ones not; the largest focal
+length of the eye lens is less than 2.5 cm, so the image of a distant object forms in front of the retina; the far
+point is the greatest distance at which the eye lens can form a clear image on the retina; a biconcave lens forms the
+image of a distant object at the far point, and that image is the object for the eye lens; u = - infinity, v = -D
+gives f = -D, the minus sign showing a concave lens. Hypermetropia: distant objects seen clearly, near ones not; the
+smallest focal length is more than 2.27 cm, so the image of a near object forms behind the retina; the near point is
+the closest distance at which the eye lens can form a clear image; a biconvex lens forms the image of an object at
+25 cm at the near point d; u = -25 cm, v = -d in 1/f = 1/v - 1/u; f is positive when d is more than 25 cm, so the lens
+is convex. Presbyopia: accommodation falls with age as the ciliary muscles weaken and the lens loses flexibility; the
+near point moves away; some aged people have both defects; bifocal lens, upper part concave, lower part convex.
+Power: P = 1/f (f in m) = 100/f (f in cm), unit dioptre (D); Example 1, 2 D gives f = 50 cm. Application item 4:
+f = 100 cm gives a near point of 33.33 cm and a power of 1 D (printed answer). Multiple choice item 5: far point 5 m.
+
+Core ideas and must-knows:
+- 5.3a: myopia blurs distant objects; image in front of the retina; far point; concave lens with f = -D, which puts
+  the image of a distant object at the far point.
+- 5.3b: hypermetropia blurs near objects; image behind the retina; near point d; convex lens taking an object at 25 cm
+  to an image at d; 1/f = 1/25 - 1/d, so f = 25d/(d - 25).
+- 5.3c: presbyopia comes with age (weak ciliary muscles, stiffer lens); the near point moves away; bifocal lens with
+  the concave part on top and the convex part below.
+- 5.3d: power is the reciprocal of focal length; P = 100/f with f in cm; unit dioptre; a shorter focal length means
+  more power; a negative focal length gives a negative power.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch05_blockB.json` (9 for 5.3a, 10 for 5.3b, 6 for
+5.3c, 6 for 5.3d), each with its detailed code and the Physical Science short code.
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 48 of 48. Blind tagging 138 of 144; all 6 worked out:
+- 5.3a q6 (Multiple choice item 5): the right option now reads "-5 m" (it had no sign); C (convex, +5 m) is retagged
+  SIGN and the old D (convex, 2.5 m, which no single slip gives) is replaced by "concave, -5 cm" (UNIT).
+- 5.3b q6 A (20 cm) and q11 A (about 15.38 cm) retagged from SIGN to ROLES: they come from 1/d = 1/25 + 1/f, which is
+  the swapped-roles equation f = 25d/(25 - d). A later agent named SIGN for q6 A (a plus sign put in while
+  rearranging); kept ROLES, because ROLES's equation gives exactly these numbers and SIGN's own equation does not.
+- 5.3b q7 B rewritten twice ("the near point is the same thing as the far point", NEARPT); 5.3b q12 C replaced by
+  the SIGN answer (16.7 cm against 20 cm); 5.3c q6 C rewritten to carry CAUSE.
+- From the agents' notes: 5.3a q1 C and q4 C, 5.3c q5 B and q12 C reworded so each carries one mistake; 5.3c q8's
+  right option shortened and the wrong ones lengthened to match.
+- The eleven changed questions were solved and tagged again by a third pair of agents (11 of 11; 29 of 33, the four
+  worked out above), and the last two by a fourth agent (6 of 6).
+
+For a teacher (A PERSON MUST LOOK):
+1. The hypermetropia formula is partly garbled in the online copy. 1/f = 1/25 - 1/d (f = 25d/(d - 25)) is worked out
+   from the book's u = -25 cm, v = -d and its sentence "f is positive when d is more than 25 cm", and it gives the
+   book's printed answer to Application item 4 (33.33 cm). A teacher should check the printed formula.
+2. The book does not state the sign of the power of a concave lens; 5.3d q7, q8 and q12 say in the stem or follow
+   from P = 1/f with a negative f. Every power in 5.3d except 2 D and 1 D is ours, and so is every prescription value.
+3. The book does not say which part of a bifocal lens is for distant objects; 5.3c q7 and q11 work it out from the
+   myopia section (concave for distance). The grandmother's near point 50 cm and far point 2 m are ours.
+4. Multiple choice item 5 is used as 5.3a q6 with two options changed (the book's "concave 10 m" and "convex 2.5 m"
+   replaced by -25 cm and -5 cm); no answer is printed (worked out here as concave, -5 m).
+5. Questions that show each other's answers must not share a quiz: 5.3a q1 and q2 (what a myopic eye sees and
+   where the image forms); 5.3b q1, q2 and q9; 5.3b q5 and 5.3c q9 and 5.3d q10 (near point 50 cm, f = 50 cm);
+   5.3b q6 and 5.3d q6 (Application item 4); 5.3c q2, q7 and q11 (the bifocal parts).
