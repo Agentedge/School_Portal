@@ -129,8 +129,7 @@ BEGIN
   END IF;
   RETURN NULL;
 END $$;
-DROP TRIGGER IF EXISTS exam_results_gap_sync ON biz_001.exam_results;
-CREATE TRIGGER exam_results_gap_sync AFTER INSERT OR UPDATE OR DELETE ON biz_001.exam_results
+CREATE OR REPLACE TRIGGER exam_results_gap_sync AFTER INSERT OR UPDATE OR DELETE ON biz_001.exam_results
   FOR EACH ROW EXECUTE FUNCTION biz_001.gap_sync_from_result();
 
 -- one gap as the screens show it (internal; callers check access first)
@@ -144,9 +143,15 @@ LANGUAGE sql STABLE SECURITY DEFINER SET search_path = '' AS $$
                 FROM ae_curriculum.error_codes c
                WHERE c.code = ANY (g.error_codes) AND c.subject_group IN (biz_001.exam_subject_group(g.subject_id), 'Universal')),
     'last_code', g.last_code, 'status', g.status, 'opened_at', g.opened_at, 'last_seen_at', g.last_seen_at,
-    'times_seen', g.times_seen, 'reopened_count', g.reopened_count, 'ready_at', g.ready_at, 'closed_at', g.closed_at,
+    'times_seen', (SELECT count(DISTINCT r.paper_id) FROM biz_001.exam_results r JOIN biz_001.exam_paper_questions q ON q.id = r.question_id
+                    WHERE r.student_id = g.student_id AND q.sub_concept_id = g.sub_concept_id AND r.error_code IS NOT NULL AND r.score < q.max_marks),
+    'reopened_count', g.reopened_count, 'ready_at', g.ready_at, 'closed_at', g.closed_at,
     'na_reason', g.na_reason, 'na_note', g.na_note, 'na_by', g.na_by,
-    'needs_reason', (g.last_code = 'NIL' AND g.na_reason IS NULL AND g.status <> 'closed'),
+    -- a not-attempted question in this round of the gap, and nobody has said why yet
+    'needs_reason', (g.status <> 'closed' AND g.na_reason IS NULL AND EXISTS (
+        SELECT 1 FROM biz_001.exam_results r JOIN biz_001.exam_paper_questions q ON q.id = r.question_id
+         WHERE r.student_id = g.student_id AND q.sub_concept_id = g.sub_concept_id AND r.error_code = 'NIL' AND r.score < q.max_marks
+           AND r.created_at >= g.cycle_started_at)),
     'attempts', (SELECT count(*) FROM biz_001.gap_quiz_attempts a WHERE a.gap_id = g.id AND a.finished_at IS NOT NULL AND a.started_at >= g.cycle_started_at),
     'passes', (SELECT count(DISTINCT a.ist_day) FROM biz_001.gap_quiz_attempts a WHERE a.gap_id = g.id AND a.passed AND a.started_at >= g.cycle_started_at),
     'last_attempt_at', (SELECT max(a.finished_at) FROM biz_001.gap_quiz_attempts a WHERE a.gap_id = g.id),
