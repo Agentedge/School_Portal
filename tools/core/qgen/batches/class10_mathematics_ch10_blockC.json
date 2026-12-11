@@ -41,6 +41,11 @@
      "code": "MEN-VADD-PART",
      "short": "CON",
      "text": "Leaves out one of the solids, or counts a solid that is not part of what is asked"
+    },
+    {
+     "code": "MEN-VADD-RULE",
+     "short": "CON",
+     "text": "Carries the surface rule into volume: takes away the area of the joined faces from a volume, or adds surface areas when a volume is asked"
     }
    ],
    "questions": [
@@ -56,7 +61,7 @@
       ],
       [
        "Add the volumes and take away the area of each joined face",
-       "MEN-VADD-SUB"
+       "MEN-VADD-RULE"
       ],
       [
        "Take the volume of the largest solid only",
@@ -64,7 +69,7 @@
       ],
       [
        "Add the total surface areas of the solids",
-       "MEN-VADD-PART"
+       "MEN-VADD-RULE"
       ]
      ]
     },
@@ -378,7 +383,7 @@
     {
      "code": "MEN-TOY-HEIGHT",
      "short": "STEP",
-     "text": "Gets the cone's height wrong from 'twice the diameter of its base' (uses 2x or 8x instead of 4x)"
+     "text": "Gets the cone's height wrong from 'twice the diameter of its base': uses 2x (twice the radius), x (half the diameter, reading twice as half) or 8x, instead of 4x"
     }
    ],
    "questions": [
@@ -1029,17 +1034,17 @@
     {
      "code": "MEN-WAT-ADD",
      "short": "STEP",
-     "text": "Adds the solid's volume to the water instead of taking it away"
+     "text": "Adds the solid's volume to the water instead of taking it away, or does not take it away at all (thinks the water does not change)"
     },
     {
      "code": "MEN-WAT-RISE",
      "short": "CON",
-     "text": "Uses the whole depth of the water (or the new depth) instead of the rise in level"
+     "text": "Mixes up the change with the whole: uses the whole depth of the water (or the new depth) instead of the rise in level, or gives the water pushed out (the solid's volume) when the water left is asked"
     },
     {
      "code": "MEN-WAT-PART",
      "short": "CON",
-     "text": "Leaves out a part of the solid, or uses a whole sphere for a hemisphere"
+     "text": "Leaves out a part of the solid, uses a whole sphere for a hemisphere, or a hemisphere (2/3 pi r³) for a whole sphere"
     },
     {
      "code": "MEN-WAT-DIAM",
@@ -1054,7 +1059,7 @@
     {
      "code": "MEN-WAT-THIRD",
      "short": "CON",
-     "text": "Forgets the 1/3 in the volume of a cone"
+     "text": "Forgets the 1/3 in the volume of a cone, or puts a 1/3 on a cylinder"
     },
     {
      "code": "MEN-WAT-FORM",
@@ -1083,7 +1088,7 @@
       ],
       [
        "The volume of the solid",
-       "MEN-WAT-PART"
+       "MEN-WAT-RISE"
       ]
      ]
     },
