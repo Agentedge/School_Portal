@@ -82,10 +82,10 @@ items 1, 2, 3 and 8 (indicator colours) need these and are not used.
 | B | 6 | 3.2d | Metal oxides with acids (Activity 6, copper oxide), metal oxides basic, non-metal oxides acidic (pp. 38-39) | 12 questions drafted |
 | B | 7 | 3.3a | What acids have in common: H+ ions and conduction (Activity 7); glucose and alcohol; distilled water (p. 40; Reflections item 2; Suggested experiment 1) | 12 questions drafted |
 | B | 8 | 3.3b | Dry and wet HCl gas (Activity 8), the guard tube, the hydronium ion H3O+ (p. 41) | 12 questions drafted |
-| C | 9 | 3.3c | Bases in water: OH- ions, alkalis (p. 42; MCQ 6) | to do |
-| C | 10 | 3.3d | Dissolving acids and bases gives out heat; acid into water, never water into acid; dilution (Activity 9; Reflections item 1) | to do |
-| C | 11 | 3.4a | Strong and weak acids and bases: more or fewer ions (Activity 10; Application item 5); universal indicator (p. 43) | to do |
-| C | 12 | 3.4b | The pH scale: 0 to 14, 7 neutral, H3O+ and OH- as pH changes, "Potenz", Sorensen (pp. 44-46) | to do |
+| C | 9 | 3.3c | Bases in water: OH- ions, alkalis (p. 42; MCQ 6) | 12 questions drafted |
+| C | 10 | 3.3d | Dissolving acids and bases gives out heat; acid into water, never water into acid; dilution (Activity 9; Reflections item 1) | 12 questions drafted |
+| C | 11 | 3.4a | Strong and weak acids and bases: more or fewer ions (Activity 10; Application item 5); universal indicator (p. 43) | 12 questions drafted |
+| C | 12 | 3.4b | The pH scale: 0 to 14, 7 neutral, H3O+ and OH- as pH changes, "Potenz", Sorensen (pp. 44-46) | 12 questions drafted |
 | D | 13 | 3.4c | Reading pH values: classifying solutions as strongly or weakly acidic or alkaline (Application item 1; MCQ 4) | to do |
 | D | 14 | 3.5a | pH and living things: the narrow range, acid rain below 5.6, tooth decay below 5.5 (pp. 46-47; Reflections item 4; Application item 2) | to do |
 | D | 15 | 3.5b | Stomach acid and antacids, the pH of soil, bee and nettle stings (pp. 47-48; Activities 12, 13; Higher Order item 1) | to do |
@@ -231,3 +231,61 @@ For a teacher to confirm from the printed book:
    12 with questions 3 to 5; 3.3a question 3 with question 6, question 4 with question 1, question 11 with questions 4
    and 7; 3.3b question 10 with question 1, question 8 with question 5, questions 9 and 11 with question 4, question 12
    with questions 2, 3 and 6.
+
+## Block C briefs
+
+Textbook facts used (pp. 40, 42-46, 54-56): bases in water give OH- ions: NaOH -> Na+ + OH-, KOH -> K+ + OH-,
+Mg(OH)2 -> Mg2+ + 2OH-; "bases which are soluble in water are called alkalis"; "all bases do not dissolve in water.
+Be(OH)2 is slightly soluble in water" (p. 42); Activity 9: a few drops of concentrated H2SO4 in 10 ml water, then NaOH
+pellets; "the process of dissolving an acid or a base in water is an exothermic process"; water added to a concentrated
+acid may splash out and cause burns, and the glass may break from local heating; "the acid must always be added slowly
+to water with constant stirring"; Fig. 5, the warning sign; dilution: mixing with water decreases the ions (H3O+/OH-)
+per unit volume (pp. 42-43); Activity 10: dilute acetic acid in A, dilute HCl in B, the bulb glows brightly in HCl and
+dimly in acetic acid; acids that give more H3O+ ions are strong and those that give fewer are weak; HCl strong, acetic
+acid weak; repeat with NaOH and NH4OH (no result printed); universal indicator, a mixture of indicators with different
+colours at different hydrogen ion concentrations; Think and discuss (p. 43); the pH scale measures hydrogen ion
+concentration; "p" stands for "Potenz", German for power; pH 7 neutral, below 7 acidic, above 7 basic; from 7 to 14 the
+H3O+ falls and the OH- rises (p. 44); Do you know: Sorensen introduced pH to avoid the negative powers of the H+
+concentration; at pH 0 the hydronium concentration is 1 M; the range 1 M (pH 0) to 10^-14 M (pH 14) (p. 46); What we have
+learnt (p. 54); Reflections item 1, Application item 5, multiple choice item 6 (pp. 54-56).
+
+Core ideas and must-knows:
+- 3.3c: bases give OH- ions in water (Mg(OH)2 gives two); an alkali is a base that dissolves in water, so every alkali is
+  a base but a base that hardly dissolves (Be(OH)2) is not an alkali; the charges add up to zero.
+- 3.3d: dissolving an acid or a base in water gives out heat; add the acid slowly to water with stirring, never water to
+  the acid (splashing, burns, broken glass); dilution lowers the ions per unit volume but the acid stays an acid.
+- 3.4a: a strong acid gives more H3O+ ions, a weak acid fewer; HCl strong, acetic acid weak; more ions, brighter bulb
+  and (Application item 5) more vigorous fizzing with magnesium at the same concentration; universal indicator shows
+  strength by its colours, litmus only acid or base.
+- 3.4b: pH measures hydrogen ion concentration; 7 neutral, below 7 acidic, above 7 basic; from 7 to 14 H3O+ falls and
+  OH- rises; pH 0 is 1 M hydronium, pH 14 is 10^-14 M; "p" is Potenz (power); Sorensen.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch03_blockC.json` (4 for 3.3c, 4 for 3.3d, 5 for
+3.4a, 5 for 3.4b), each with its detailed code and the Physical Science short code.
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 48 of 48. Blind tagging 136 of 144; all 8 worked out:
+3.3c question 4 (which base is slightly soluble: picking NaOH or KOH has no mistake behind it) now asks what the book
+says about Be(OH)2; 3.4a question 4 C and question 8 D had no mistake and were replaced; 3.3d questions 5 D and 8 D
+("hot only because a gas comes off") were retagged HEAT, whose description now names it; 3.4a question 9 A was
+retagged FIZZ; 3.4b question 12 D was retagged RANGE. The agents' other points were fixed: 3.3c question 10 D's count
+did not follow from its own reason (now 11); right options that were the longest or the only bare one were evened out
+(3.3c question 11, 3.3d questions 3 and 6, 3.4a questions 4 and 8, 3.4b question 3); 3.3d question 12 no longer says
+the answer in its stem and now names a strong acid; 3.4a question 10 C no longer misstates the stem. The seventeen
+changed questions were solved and tagged again by a third agent: 17 of 17 and 49 of 51; the two (3.4b questions 2 D and
+12 D) were fixed by widening the RANGE description, and SWAP now names bases as well as acids.
+
+For a teacher to confirm from the printed book:
+1. The book does not print the result of Activity 10 with NaOH and NH4OH; 3.4a question 7 states its own result
+   ("suppose the bulb is bright in NaOH and dim in NH4OH") and asks only for the book's rule.
+2. Application item 5 has no printed answer; "HCl fizzes more, because it gives more H3O+ ions" is worked out from
+   Activity 10.
+3. "Halving the ions per unit volume" (3.3d question 12) is worked out from the definition of dilution; the book gives
+   no numbers.
+4. The book says from 7 to 14 the H3O+ falls and the OH- rises; it does not say in words what happens below 7, so no
+   question compares two acidic pH values. 3.4b question 12 compares pH 0 and pH 14 from the "Do you know?" box.
+5. Be(OH)2 "slightly soluble" is the book's wording; the book does not say whether Mg(OH)2 dissolves.
+6. Several questions show each other's answers and should not be served in the same quiz: 3.3c question 12 with
+   questions 1 and 5, question 9 with question 4, question 11 with question 3; 3.3d question 8 with question 5,
+   question 11 with question 2, questions 6 and 10 with question 3; 3.4a question 6 with question 1, question 11 with
+   question 3, question 5 with question 2, questions 5, 9 and 12 (the magnesium ribbons), questions 4 and 8; 3.4b
+   question 12 with question 7, question 11 with questions 1 and 2.
