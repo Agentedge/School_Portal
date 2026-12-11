@@ -357,7 +357,7 @@
     {
      "code": "GEO-SIM-AREAL-NOROOT",
      "short": "STEP",
-     "text": "Goes from the ratio of the areas to the ratio of altitudes or medians without taking the square root"
+     "text": "Mixes up square and square root: goes from the ratio of the areas to the ratio of altitudes or medians without taking the square root, or takes the root where the square is needed"
     },
     {
      "code": "GEO-SIM-AREAL-INVERT",
@@ -378,6 +378,11 @@
      "code": "GEO-SIM-AREAL-ONLYSIDES",
      "short": "CON",
      "text": "Thinks the square rule links the areas only to the sides, not to the altitudes or medians, so believes those cannot be found from the areas"
+    },
+    {
+     "code": "GEO-SIM-AREAL-WHYSIM",
+     "short": "CON",
+     "text": "Gives a wrong reason in the proof of Theorem 8.6: does not see that the triangles made by the altitudes are similar by AA (the right angles and the equal base angles), and says congruent, medians or equal areas instead"
     }
    ],
    "questions": [
@@ -390,7 +395,7 @@
      "opts": [
       [
        "1 : 2",
-       "GEO-SIM-AREAL-NOSQ"
+       "GEO-SIM-AREAL-MIDPT"
       ],
       [
        "1 : 3",
@@ -451,7 +456,7 @@
       ],
       [
        "Their altitudes are equal, but their sides may still be different.",
-       "GEO-SIM-AREAL-ONLYSIDES"
+       "GEO-SIM-AREAL-CONGR"
       ]
      ]
     },
@@ -587,15 +592,15 @@
      "opts": [
       [
        "Because ΔABM ≅ ΔPQN.",
-       "GEO-SIM-AREAL-CONGR"
+       "GEO-SIM-AREAL-WHYSIM"
       ],
       [
        "Because AM and PN are medians.",
-       "GEO-SIM-AREAL-MIDPT"
+       "GEO-SIM-AREAL-WHYSIM"
       ],
       [
        "Because the areas of ΔABC and ΔPQR are equal.",
-       "GEO-SIM-AREAL-CONGR"
+       "GEO-SIM-AREAL-WHYSIM"
       ],
       [
        "Because ΔABM ~ ΔPQN by AA: ∠B = ∠Q and the angles at M and N are right angles.",
@@ -688,7 +693,7 @@
     {
      "code": "GEO-SIM-AREAP-NOSQ",
      "short": "CON",
-     "text": "Takes the ratio of the areas to be the ratio of the sides (does not square)"
+     "text": "Going from sides to areas, takes the ratio of the areas to be the ratio of the sides (does not square)"
     },
     {
      "code": "GEO-SIM-AREAP-NOROOT",
@@ -698,7 +703,7 @@
     {
      "code": "GEO-SIM-AREAP-PIECE",
      "short": "SE",
-     "text": "Uses piece over piece (AP/PB) where piece over whole (AP/AB) is needed, or gives the other piece of the side"
+     "text": "Uses piece over piece (AP/PB) where piece over whole (AP/AB) is needed, gives AP/PB when AP/AB is asked, or gives the other piece of the side"
     },
     {
      "code": "GEO-SIM-AREAP-REST",
@@ -737,8 +742,8 @@
        "GEO-SIM-AREAP-INVERT"
       ],
       [
-       "1 : 2",
-       "GEO-SIM-AREAP-INVERT"
+       "1 : 1",
+       "GEO-SIM-AREAP-HALF"
       ]
      ]
     },
@@ -821,7 +826,7 @@
      "b": "Apply",
      "q": "In trapezium ABCD, AB ∥ DC and AB = 3 CD. The diagonals meet at O. The area of ΔCOD is 5 cm². Find the area of ΔAOB.",
      "hint": "ΔAOB ~ ΔCOD with ratio of sides 3.",
-     "check": "5*3**2 == 45 and 5*3 == 15 and isclose(5/3**2, 5/9) and 45 + 5 == 50",
+     "check": "5*3**2 == 45 and 5*3 == 15 and isclose(5/3**2, 5/9) and abs(5*sqrt(3) - 8.66) < 0.01",
      "opts": [
       [
        "15 cm²",
@@ -836,8 +841,8 @@
        null
       ],
       [
-       "50 cm²",
-       "GEO-SIM-AREAP-REST"
+       "5√3 cm² (about 8.66 cm²)",
+       "GEO-SIM-AREAP-NOROOT"
       ]
      ]
     },
@@ -971,7 +976,7 @@
      "b": "Evaluate",
      "q": "In trapezium ABCD, AB ∥ DC and AB = 1.5 CD; the diagonals meet at O. Lalitha says: 'ΔAOB has 1.5 times the area of ΔCOD, because AB is 1.5 times CD.' Which judgement is correct?",
      "hint": "ΔAOB ~ ΔCOD. What does Theorem 8.6 say about their areas?",
-     "check": "1.5**2 == 2.25 and isclose(1/1.5, 2/3)",
+     "check": "1.5**2 == 2.25 and isclose((1/1.5)**2, 4/9)",
      "opts": [
       [
        "Lalitha is right.",
@@ -982,7 +987,7 @@
        null
       ],
       [
-       "Lalitha is wrong: ΔAOB has 2/3 of the area of ΔCOD.",
+       "Lalitha is wrong: ΔAOB has 4/9 of the area of ΔCOD.",
        "GEO-SIM-AREAP-INVERT"
       ],
       [
@@ -1012,7 +1017,7 @@
       ],
       [
        "80 cm²",
-       "GEO-SIM-AREAP-PIECE"
+       "GEO-SIM-AREAP-REST"
       ]
      ]
     }
