@@ -58,10 +58,10 @@ law from electron motion (p. 208, not used).
 | D | 11 | 9.3c | Ohmic and non-ohmic materials, the LED, the limits of Ohm's law, what resistance is (pp. 185-186) | 12 questions drafted |
 | D | 12 | 9.4a | Electric shock: the body as a resistor, the 24 V and 240 V examples, Table 2 (pp. 186-187) | 12 questions drafted |
 | D | 13 | 9.4b | The path of least resistance; the bird on one wire (p. 187) | 12 questions drafted |
-| E | 14 | 9.5a | Resistance and temperature: Activity 2, the multimeter (pp. 187-188) | to do |
-| E | 15 | 9.5b | Material, length and area: Activities 3 to 5, R = rho l/A (pp. 188-190) | to do |
-| E | 16 | 9.5c | Resistivity: its unit, what it depends on, conductivity, Table 3, working with R = rho l/A (pp. 190-191) | to do |
-| E | 17 | 9.5d | Uses: copper wires, tungsten filaments, nichrome and manganin, insulators, semiconductors (p. 191) | to do |
+| E | 14 | 9.5a | Resistance and temperature: Activity 2, the multimeter (pp. 187-188) | 12 questions drafted |
+| E | 15 | 9.5b | Material, length and area: Activities 3 to 5, R = rho l/A (pp. 188-190) | 12 questions drafted |
+| E | 16 | 9.5c | Resistivity: its unit, what it depends on, conductivity, Table 3, working with R = rho l/A (pp. 190-191) | 12 questions drafted |
+| E | 17 | 9.5d | Uses: copper wires, tungsten filaments, nichrome and manganin, insulators, semiconductors (p. 191) | 12 questions drafted |
 | F | 18 | 9.6a | Resistors in series: the same current, voltages add, Req = R1 + R2 + R3 (pp. 191-193) | to do |
 | F | 19 | 9.6b | Resistors in parallel: the same voltage, currents add, 1/Req = 1/R1 + 1/R2 + 1/R3 (pp. 193-194) | to do |
 | F | 20 | 9.6c | Combinations and missing resistors: Examples 1 to 4 (pp. 194-195) | to do |
@@ -363,3 +363,81 @@ For a teacher (A PERSON MUST LOOK):
    q4 and q12 (the 24 V example); 9.4a q6, q7 and q10 (the 240 V wire); 9.4a q3, q10 and q11 (Table 2); 9.4a q8 and q12
    (the combined effect); 9.4b q3, q4, q9 and q10 (one line, no potential difference); 9.4b q5, q8, q10 and q12 (both
    lines); 9.4b q1, q6 and q11 (the path of low resistance); 9.4b q2 and q7 (skin and organs).
+
+## Block E briefs
+
+Textbook facts used (pp. 188-191, 203-206): Activity 2: a bulb and a multimeter on the ohm setting (knob at 20 kOhm);
+the bulb's resistance is measured in open circuit, then after it has glowed for a few minutes, and the second reading is
+higher; "the resistance of a conductor depends on temperature and increases with rise in temperature"; the 'Do you
+know?' box: one instrument for several quantities, a four-digit display that can show a negative sign, the knob selects
+mA, V or ohm, the black lead in COM, the red lead in the mAVOhm port, measure DC only because AC circuits can be
+dangerous, '1' or 'OL' means overloaded (try 200 kOhm or 2 MOhm), 0.00 or nearly 0 means a lower range (2 kOhm or
+200 Ohm); Activity 3: rods of copper, aluminium, iron and so on of the same length and cross-section, the same potential
+difference, a different current for each: resistance depends on the material; Activity 4: iron spokes of the same
+cross-section and different lengths, the current falls as the length grows: R proportional to l at constant temperature
+and cross-section; Activity 5: iron rods of equal length and different cross-sections, the current grows with the area:
+R proportional to 1/A at constant temperature and length; R = rho l/A, rho the specific resistance or resistivity, unit
+ohm m, depending on the temperature and the nature of the material; conductivity the reciprocal of resistivity; Table 3
+of resistivities at 20 C; metals of low resistivity are good conductors and copper is used for wires; tungsten for
+filaments for its higher resistivity and its melting point (printed "34220C", read as 3422 C); nichrome (nickel,
+chromium, iron) and manganin (86% copper, 12% manganese, 2% nickel) have 30 to 100 times the resistivity of metals,
+are used in heating elements such as irons and toasters, change their resistance little with temperature and do not
+oxidise easily; insulators have very high resistivities; silicon and germanium lie between metals and insulators and
+are used in diodes, transistors and ICs. What we have learnt: the resistivity of a material is the resistance per unit
+length of a unit cross-section. End of chapter: Reflections item 3, Application item 4, Suggested experiment 2.
+
+Core ideas and must-knows:
+- 9.5a: resistance rises with temperature; Activity 2 changes only the temperature of one bulb; the multimeter's leads,
+  knob, ranges and the DC-only rule; why Ohm's law says "at constant temperature".
+- 9.5b: one thing changed at a time; same V, larger current means smaller resistance; R proportional to l and to 1/A,
+  with the conditions; scaling a resistance by a factor; R proportional to l/A.
+- 9.5c: rho's names and unit; it depends on the material and the temperature, not on the size of the wire; conductivity
+  = 1/rho; reading Table 3 with its powers of ten; R = rho l/A and rho = RA/l with m^2.
+- 9.5d: copper for wires, tungsten's two reasons, nichrome and manganin (make-up, use, two more properties), insulators,
+  semiconductors and their uses.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch09_blockE.json` (6 per topic), each with its
+detailed code and the Physical Science short code (CON, FORM, UNIT, CALC).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 48 of 48. Blind tagging 134 of 144; all 10 worked out:
+- 9.5a q6 D ("leads swapped in AC", LEAD or AC): retagged AC, which now covers "some other reason for measuring DC
+  only". 9.5a q11 C (the same cold bulb with the leads swapped): retagged FAIR (something other than temperature
+  changed).
+- 9.5c q4 B ("resistivity divided by the cross-section", FORM or COND): now "the resistance of the wire divided by its
+  length" (GEOM, which now covers conductivity too).
+- 9.5d: the mistake list was sharpened so each names a wrong choice of material for a job (WIRE, MELT, HEAT), a wrong
+  fact about the alloys (ALLOY, now also their make-up) or about semiconductors (SEMI, now also "forgets their use").
+  q1 D ("copper is a semiconductor") now "copper is the cheapest of all metals" (WIRE); q2 B (silicon) now aluminium
+  (MELT); q4 rebuilt as "which materials are used in heating elements" (copper and silver, aluminium and gold: HEAT;
+  rubber: INS); q5 C retagged ALLOY; q6 D now "their resistance falls to zero when they get hot" (ALLOY); q12 D retagged
+  SEMI.
+- From the agents' notes: right options that stood out by length or by being the only one with a reason were evened
+  out (9.5a q11, 9.5b q11, 9.5d q3, q8, q10, q11, q12).
+- The 16 changed questions (all of 9.5d among them) were solved and tagged again by a second pair of agents: 16 of 16;
+  48 of 48. The last two wording changes (9.5d q3 and q11) went to a third pair: 2 of 2; 6 of 6.
+- Kept with a reason: 9.5d q11 D ("tungsten is an alloy of nickel and chromium, like nichrome") is ALLOY: it gives
+  tungsten nichrome's make-up; the third agent called the fit loose but found no better one. 9.5c q5 B (iron) is RPOW
+  (1.00 is the smallest number in front of the power of ten). 9.5b q8 and 9.5a q3 have three wrong options under one
+  mistake (FFAIR; LEAD), as the answer space is one choice of set-up or of port.
+
+For a teacher (A PERSON MUST LOOK):
+1. The online text prints the formula garbled ("R = A/l rho"); the questions use R = rho l/A, which the activities and
+   Multiple choice item 1 need. Check the printed page.
+2. Table 3's exponents for germanium (4.60 x 10^-1), drinking water (2.00 x 10^-1), silicon, wet wood and glass
+   ("10.0 x 10^10") could not be read with certainty, and drinking water's looks wrong; no question uses them. Only
+   silver, copper, aluminium, gold, tungsten, iron, nichrome and rubber are used.
+3. The book says nichrome AND manganin are used in heating elements and that their resistance changes little with
+   temperature (as read twice online). Two solving agents pointed out that manganin is mostly used in precision
+   resistors; 9.5d q4, q6 and q9 follow the book. The book's insulator range (10^14 to 10^16 ohm m) does not hold
+   rubber's 1.00 x 10^13 from its own Table 3, so no question uses the range.
+4. The tungsten melting point is printed "34220C" (3422 C). The book says only that tungsten's resistivity is
+   "higher"; "about 3.3 times copper's" in 9.5d q11 is worked out from Table 3.
+5. Every number in 9.5a (12 ohm and 60 ohm, the water bath, the 200 ohm range), 9.5b (lengths, areas, Suggested
+   experiment 2's readings) and 9.5c (wire sizes) is ours; Activities 2 to 5 print no readings.
+6. Questions that show each other's answers must not share a quiz: 9.5a q1, q2, q7, q9 and q10 (resistance rises with
+   temperature); 9.5a q3, q4 and q5 (leads and ranges); 9.5a q4, q5 and q12 ('OL' and 0.00); 9.5a q8 and q11 (the same
+   bulb); 9.5b q2, q4, q5 and q11 (R proportional to l); 9.5b q3, q6 and q10 (R proportional to 1/A); 9.5b q8 and q12
+   (one thing at a time); 9.5b q9 and q10 (l/A); 9.5c q1, q3, q8 and q12 (resistivity depends on the material, not the
+   size); 9.5c q3 and q9 (temperature); 9.5c q4, q5 and q10 (conductivity and Table 3); 9.5d q2, q3 and q11 (tungsten);
+   9.5d q4, q5, q6 and q9 (nichrome and manganin); 9.5d q8 and q12 (semiconductors); 9.5d q1, q9 and q10 (copper for
+   wires).
