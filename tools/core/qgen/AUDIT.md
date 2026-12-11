@@ -32,7 +32,7 @@ so the run does both checks on it; on every other block it does the tag check on
 | Mathematics | 4 Pair of Linear Equations in Two Variables | F | `class10_mathematics_ch04_blockF.json` | 48 | 144 | tags | checked (tags 129 of 144 agree; 9 fixed) |
 | Mathematics | 4 Pair of Linear Equations in Two Variables | G | `class10_mathematics_ch04_blockG.json` | 36 | 108 | tags | checked (tags 93 of 108 agree; 10 fixed) |
 | Mathematics | 5 Quadratic Equations | A | `class10_mathematics_ch05_blockA.json` | 60 | 180 | tags | checked (tags 165 of 180 agree; 8 fixed) |
-| Mathematics | 5 Quadratic Equations | B | `class10_mathematics_ch05_blockB.json` | 60 | 180 | tags | to do |
+| Mathematics | 5 Quadratic Equations | B | `class10_mathematics_ch05_blockB.json` | 60 | 180 | tags | checked (tags 173 of 180 agree; 6 fixed) |
 | Mathematics | 5 Quadratic Equations | C | `class10_mathematics_ch05_blockC.json` | 48 | 144 | tags | to do |
 | Mathematics | 5 Quadratic Equations | D | `class10_mathematics_ch05_blockD.json` | 60 | 180 | tags | to do |
 | Mathematics | 5 Quadratic Equations | E | `class10_mathematics_ch05_blockE.json` | 60 | 180 | tags | to do |
@@ -75,6 +75,7 @@ so the run does both checks on it; on every other block it does the tag check on
 
 ## Run log (newest first; one line per block: date, block, results, what was fixed, anything a person must look at)
 
+- 2026-12-11: Maths Ch 5 Block B. Tag check 173 of 180; 6 options or tags changed: 2 tags corrected, 4 options replaced; 1 description widened; 1 tag kept with a reason. Nothing for a person beyond the usual teacher review.
 - 2026-12-11: Maths Ch 5 Block A. Tag check 165 of 180; 8 options or tags changed: 3 tags corrected, 5 options replaced, 1 new named mistake (ALG-QUAD-DEF-SCALE); 5 descriptions widened; 3 tags kept with reasons. Nothing for a person beyond the usual teacher review.
 - 2026-12-11: Maths Ch 4 Block G. Tag check 93 of 108; 10 options or tags changed: 5 tags corrected, 5 options replaced; 3 descriptions widened; 6 tags kept with reasons. Nothing for a person beyond the usual teacher review.
 - 2026-12-11: Maths Ch 4 Block F. Tag check 129 of 144; 9 options or tags changed: 5 tags corrected, 4 options replaced; 3 descriptions widened; 6 tags kept with reasons. Nothing for a person beyond the usual teacher review.
