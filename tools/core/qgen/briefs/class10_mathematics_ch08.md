@@ -659,3 +659,13 @@ For a teacher to confirm from the printed book:
 - Description widened: 8.5c PIECE now names giving AP/PB when AP/AB is asked; this is 8.5c q7 C (AD/DB = 2), where the agent said NONE. Tag kept.
 - Description sharpened: 8.5c NOSQ now says it is for going from sides to areas. 8.5c q8 A (1 : 3): tag NOROOT kept, though the agent said NOSQ; the question goes from areas to lengths, which NOROOT names.
 
+### Block F (11 Dec 2026): tag check 136 of 144, 7 options or tags changed (the blind solve was done when the block was written)
+- 8.6b q6 D: option "3 m" (12 - 9, subtracting the two parts of the street; no named mistake does that) replaced by "225 m" (NOROOT: 12² + 9², the root forgotten). Key unchanged (B, 21 m); check line updated.
+- 8.6b q8 D ("There is no such triangle"): tag ADDLEG to HYP. It comes from taking 2x + 4 as the hypotenuse: x² + (2x + 6)² = (2x + 4)² has no real root (the check line shows 8² - 4 x 20 < 0).
+- 8.6d q2 B (3 cm): tag HALF to SUMSIDES. 3 is 6 - 3, the lengths subtracted before squaring; nothing is halved that should not be.
+- 8.6d q5 D: option "OA² = OC²" (no named mistake leads to it) replaced by "OA² + OD² = OB² + OC²" (PAIR: adjacent corners paired; true only when O is on the middle line). Key unchanged (B).
+- 8.6d q6 B: option "25 cm" (both 13² - 12² and 13 + 12, two mistakes) replaced by "50 cm" (NOROOT: 2 x 25, the root forgotten). Key unchanged (C, 10 cm); check line updated.
+- 8.6d q9 C (12 cm): tag HALF to FACTOR. 12 is √(4h²), the 3 of 3a² = 4h² dropped. FACTOR's description now names a dropped factor.
+- 8.6d q12 C (12 cm²): tag HALF to SUMSIDES. It uses 2√3 as the altitude, 4√3 - 2√3, the same slip as 8.6d q2 B.
+- Description widened: 8.6d FACTOR now names the rule turned round (AC² = 2AB²). 8.6d q4 D (5√2/2): tag FACTOR kept, though the agent said HALF; 5√2/2 = 5/√2 comes from dividing by √2, the rule turned round, more likely than halving a length nobody worked out.
+
