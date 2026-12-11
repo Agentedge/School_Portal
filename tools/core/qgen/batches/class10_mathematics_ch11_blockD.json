@@ -73,7 +73,7 @@
      "opts": [
       [
        "5/(square root of 3) cm",
-       "TRIG-SIDE-ANGLE"
+       "TRIG-SIDE-INVERT"
       ],
       [
        "10 cm",
@@ -101,7 +101,7 @@
       ],
       [
        "cot C",
-       "TRIG-SIDE-INVERT"
+       "TRIG-SIDE-ANGLE"
       ],
       [
        "cos C",
@@ -334,7 +334,7 @@
       ],
       [
        "3 x (square root of 3) cm",
-       "TRIG-SIDE-ANGLE"
+       "TRIG-SIDE-CHORD"
       ]
      ]
     }
@@ -348,7 +348,7 @@
     {
      "code": "TRIG-ANG-RATIO",
      "short": "CON",
-     "text": "Forms the ratio with the wrong sides (for example takes adjacent/hypotenuse as the sine), and so gets the other acute angle"
+     "text": "Forms the ratio with the wrong sides (for example takes adjacent/hypotenuse as the sine, or turns tan upside down), and so gets the other acute angle or a wrong side"
     },
     {
      "code": "TRIG-ANG-TABLE",
@@ -547,7 +547,7 @@
       ],
       [
        "Angle QPR = 45° and angle QRP = 45°",
-       "TRIG-ANG-PROP"
+       "TRIG-ANG-TABLE"
       ]
      ]
     },
@@ -581,7 +581,7 @@
      "b": "Analyze",
      "q": "In each triangle below the right angle is at B. In which one is angle A = 60°?",
      "hint": "Work out a ratio of angle A in each, using the sides as they lie around A.",
-     "check": "3/6 == 0.5 and 3/3 == 1 and isclose(3/(3*sqrt(3)), 1/sqrt(3))",
+     "check": "3/6 == 0.5 and not isclose(4/6, sqrt(3)/2) and isclose((4/6)*90, 60) and isclose(3/(3*sqrt(3)), 1/sqrt(3))",
      "opts": [
       [
        "BC = 3 cm and AC = 6 cm",
@@ -592,7 +592,7 @@
        null
       ],
       [
-       "AB = 3 cm and BC = 3 cm",
+       "BC = 4 cm and AC = 6 cm",
        "TRIG-ANG-PROP"
       ],
       [
@@ -643,7 +643,7 @@
       ],
       [
        "Hari is wrong: the angles are 45° and 45°, since only the ratio x : 2x is known and not the sides",
-       "TRIG-ANG-PROP"
+       "TRIG-ANG-NEED"
       ],
       [
        "Hari is wrong: the side facing the 60° angle is 3x, since 60° is twice 30° and so its side is longer",
@@ -686,7 +686,7 @@
     {
      "code": "TRIG-EQN-TABLE",
      "short": "SE",
-     "text": "Matches the value with the wrong angle, for example reads sin(A - B) = 1/2 as A - B = 60° or cos(A + B) = 1/2 as A + B = 30°"
+     "text": "Matches the value with the wrong angle, for example reads sin(A - B) = 1/2 as A - B = 60° or cos(A + B) = 1/2 as A + B = 30°, or mixes up 1/2 with the 1/(square root of 2) row and gives 45°"
     },
     {
      "code": "TRIG-EQN-SPLIT",
@@ -746,7 +746,7 @@
        null
       ],
       [
-       "0°",
+       "45°",
        "TRIG-EQN-TABLE"
       ],
       [
@@ -820,8 +820,8 @@
        "TRIG-EQN-TABLE"
       ],
       [
-       "Because A - B is always half of A + B",
-       "TRIG-EQN-SOLVE"
+       "Because A = 30° and B = 0° make sin(A - B) = 1/2",
+       "TRIG-EQN-CHECK"
       ],
       [
        "Because sin 30° = 1/2, and A - B is an acute angle",
@@ -974,7 +974,7 @@
        "TRIG-EQN-TABLE"
       ],
       [
-       "Kiran is right, and he should now add his two equations to get A straight away",
+       "Kiran is wrong: read A - B = 30° and A + B = 60° from the table; adding them gives A = 90°",
        "TRIG-EQN-SOLVE"
       ]
      ]
