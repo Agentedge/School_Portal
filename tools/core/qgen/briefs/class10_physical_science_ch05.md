@@ -1,0 +1,137 @@
+# Class 10 Physical Science, Chapter 5: Human Eye and Colourful World
+
+Source: SCERT Telangana, *Physical Sciences, Class X*, first published 2014, new impressions 2015 to 2021 ("Free
+distribution by Govt. of T.S. 2021-22"), Chapter 5, pp. 81-106.
+Official copy: https://scert.telangana.gov.in/pdf/publication/ebooks2019/10%20physics%20em%202021.pdf
+Read on 2026-12-11 (detailed notes asked of the reading tool, not a word-for-word copy; the chapter sits between
+characters 140,000 and 230,000 of the file's text). This is the copy named in `PROGRESS.md`. The school (Stephen)
+confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27. That is his word, not a page-by-page comparison;
+a teacher should still check this topic list against the book used in class.
+
+**The book prints no section numbers in this chapter** (only "Chapter 5" and the headings). The section numbers in
+the topic codes below (5.1 to 5.7) are ours: one number per main part, in the order the parts appear.
+
+Textbook headings and content (page numbers as far as the online copy shows them; they may be off by a page):
+opening questions on the eye lens, near and far objects and spectacles (p. 81); Least distance of distinct vision:
+Activity 1 (bring a textbook closer until the print blurs, move it back to a comfortable distance, measure, average
+the class), about 25 cm for a healthy person, about 7-8 cm in young children, 1-2 m or more in old age (pp. 81-82)
+= our 5.1; Activity 2 (a 30 cm stick held upright 25 cm from the eye; are both ends seen without moving the eye?
+then sticks of 20, 35, 40 and 50 cm); Angle of vision: the angle subtended at the eye by the extreme ends of the
+object; below about 60 degrees the whole object is seen, above it only part; about 60 degrees for a healthy person,
+varying with age and person (pp. 82-83); Structure of the eye (fig. 3): cornea, aqueous humour, iris and pupil (a
+variable aperture: wider in dim light, smaller in bright light), eye lens (hard in the middle, softer at the edge),
+retina (lens to retina about 2.5 cm, fixed), ciliary muscles, optic nerve; about 125 million receptors, rods
+(intensity) and cones (colour), about 1 million optic nerve fibres; real, inverted image on the retina (pp. 84-85)
+= our 5.2; Accommodation: ciliary muscles relax for distant objects (largest focal length), strain for near ones;
+the ability to change the focal length is the accommodation of the lens; the limit of straining sets about 25 cm;
+worked limits u = -infinity, v = 2.5 cm gives f = 2.5 cm and u = -25 cm gives f = 25/11 = 2.27 cm, so f lies between
+2.27 cm and 2.5 cm (pp. 85-86); Defects of vision: myopia (image in front of the retina, largest f less than
+2.5 cm, far point, corrected by a biconcave lens that forms the image of a distant object at the far point, f = -D);
+hypermetropia (image behind the retina, smallest f more than 2.27 cm, near point d, corrected by a biconvex lens with
+the object at 25 cm and the image at d: 1/f = 1/25 - 1/d, the printed symbols partly garbled online); presbyopia
+(weak ciliary muscles in old age, bifocal lenses, upper part concave, lower part convex) (pp. 87-90) = our 5.3;
+Power of a lens P = 1/f (f in m) or 100/f (f in cm), unit dioptre, Example 1 (P = 2 D, f = 50 cm) (pp. 90-91);
+Prism: a transparent medium bounded by at least two inclined plane surfaces; angle of incidence i1, of emergence i2,
+of the prism A, of deviation d (pp. 91-92); Lab Activity (pins, i1 = 30, 40, 50 degrees..., Table 1 of i1, i2, d),
+the graph of d against i1 falls then rises, its lowest point is the angle of minimum deviation D, where i1 = i2 and
+the ray inside is parallel to the base (pp. 92-94); derivation: d = (i1 + i2) - (r1 + r2), r1 + r2 = A,
+A + d = i1 + i2, Snell's law at both faces, at minimum deviation i1 = (A + D)/2 and r1 = A/2,
+n = sin((A + D)/2) / sin(A/2) (pp. 94-95) = our 5.4; Example 2: A = 60, D = 30, n = sin 45 / sin 30 (p. 96; the notes read the printed answer as 2, but sin 45 / sin 30 is
+about 1.41, so the printed answer is probably the square root of 2 with the root sign lost online: Block C must check);
+Dispersion: Activities 3 and 4, VIBGYOR, red deviated least and violet most; the wave explanation, refractive index
+falls as wavelength rises, frequency does not change on refraction, v = (frequency) x (wavelength) (pp. 96-98) = our
+5.5; Rainbow: Activity 5 (the hose spray with the sun behind), dispersion, internal reflection and refraction in each
+drop, red at 42 degrees and violet at 40 degrees, a cone with its tip at the eye, red outermost; Think and discuss:
+a rainbow from an aeroplane (pp. 99-100) = our 5.6; Scattering: re-emission of absorbed light in all directions with
+different intensities, strongest when particle size is comparable to the wavelength and at 90 degrees to the light;
+blue sky (nitrogen and oxygen), white sky on hot days (water molecules); Activity 6 (hypo and sulphuric acid in
+sunlight: sulphur grains look blue, then white as they grow); red sun at sunrise and sunset, white at noon; Do you
+know: C.V. Raman (pp. 101-103) = our 5.7; Key words and What we have learnt (p. 104); Improve your learning:
+Reflections on concepts items 1 to 8, Application of concepts items 1 to 4 (item 3 printed answer 50 and 25
+degrees; item 4 printed answer 33.33 cm and 1 D), Multiple choice items 1 to 6, no answers printed (pp. 104-106);
+suggested experiments and projects (p. 106).
+
+## Topic list (15 topics, 5 blocks, all unverified)
+
+| Block | Seq | Code | Topic | Status |
+|---|---|---|---|---|
+| A | 1 | 5.1a | Least distance of distinct vision: Activity 1; about 25 cm, 7-8 cm in children, 1-2 m in old age (pp. 81-82) | 12 questions drafted |
+| A | 2 | 5.1b | Angle of vision, about 60 degrees; Activity 2 with sticks (pp. 82-83) | 12 questions drafted |
+| A | 3 | 5.2a | Structure of the eye: cornea, iris, pupil, lens, ciliary muscles, retina, rods and cones, optic nerve (pp. 84-85) | 12 questions drafted |
+| A | 4 | 5.2b | Accommodation: focal length of the eye lens from 2.27 cm to 2.5 cm, v fixed (pp. 85-86; MCQ 2) | 12 questions drafted |
+| B | 5 | 5.3a | Myopia: far point, image in front of the retina, biconcave lens, f = -D (pp. 87-88; Reflections item 1; MCQ 5) | to do |
+| B | 6 | 5.3b | Hypermetropia: near point, image behind the retina, biconvex lens, 1/f = 1/25 - 1/d (pp. 88-90; Reflections item 2; Application item 4) | to do |
+| B | 7 | 5.3c | Presbyopia and bifocal lenses (p. 90) | to do |
+| B | 8 | 5.3d | Power of a lens: P = 1/f, the dioptre, Example 1 (pp. 90-91) | to do |
+| C | 9 | 5.4a | The prism and its angles; Lab Activity, the d against i1 graph, minimum deviation (pp. 91-94) | to do |
+| C | 10 | 5.4b | Angle relations: r1 + r2 = A, A + d = i1 + i2, i1 = i2 and r1 = A/2 at minimum deviation (pp. 94-95; Application item 3; MCQ 4) | to do |
+| C | 11 | 5.4c | n = sin((A + D)/2) / sin(A/2): Example 2 (pp. 95-96; Reflections item 3) | to do |
+| D | 12 | 5.5a | Dispersion: Activities 3 and 4, VIBGYOR, red least and violet most deviated (pp. 96-97) | to do |
+| D | 13 | 5.5b | Why dispersion happens: index falls with wavelength, frequency unchanged, v = frequency x wavelength (pp. 97-98; Reflections item 6; MCQ 3) | to do |
+| D | 14 | 5.6a | Rainbow: Activity 5, the drop, 40 and 42 degrees, the cone, red outermost (pp. 99-100; Reflections items 4, 5) | to do |
+| E | 15 | 5.7a | Scattering: meaning, blue sky, white sky, Activity 6, red sun at sunrise and sunset (pp. 101-103; Reflections item 7; MCQ 6) | to do |
+
+Not used: the opening questions (answered by the chapter); Multiple choice item 1 (perceived size: the book prints
+no answer and the notes do not show it saying what the seen size depends on); Reflections item 8 (a converging lens
+in front of the eye: open answer, no printed answer); Application items 1 and 2 (item 1 needs the figure; item 2,
+ground glass, is not taught in the notes); Activity 4's mirror in water if its result cannot be read; the
+suggested experiments and projects (open answers). Block E may be split in two topics (5.7a, 5.7b) by the writer if
+the pages carry enough for 24 questions.
+
+## Block A briefs
+
+Textbook facts used (pp. 81-86): Activity 1, read at a comfortable distance after the print blurs; about 25 cm for a
+healthy person, about 7-8 cm for young children, 1-2 m or more in old age; Activity 2 with sticks of 20 to 50 cm held
+25 cm from the eye; angle of vision = angle subtended at the eye by the extreme ends, about 60 degrees, the whole
+object seen below it, only part above it; the parts of the eye as listed above; the pupil wider in dim light and
+smaller in bright light; lens to retina about 2.5 cm and fixed; rods for intensity, cones for colour; a real,
+inverted image on the retina; ciliary muscles relax for far objects and strain for near ones; f = 2.5 cm for an
+object at infinity and 2.27 cm for one at 25 cm, with the lens formula 1/f = 1/v - 1/u of Chapter 4.
+
+Core ideas and must-knows:
+- 5.1a: the least distance of distinct vision is the smallest distance at which an object is seen clearly without
+  strain; nearer is not clearer; it is about 25 cm for a healthy adult, smaller in children, larger in old age; in
+  Activity 1 the reading is taken after moving the book back from the blurring point.
+- 5.1b: the angle of vision is the angle at the eye between the lines to the two ends of the object; about 60
+  degrees; an object subtending less is seen whole; the angle depends on both length and distance, and shrinks as
+  the object moves away.
+- 5.2a: cornea at the front; iris the coloured diaphragm and pupil the hole; the pupil widens in dim light; the lens
+  forms a real, inverted image on the retina; rods intensity, cones colour; the optic nerve carries signals; the
+  lens-to-retina distance is fixed.
+- 5.2b: accommodation is the lens changing its focal length; ciliary muscles relax for far objects (f largest,
+  2.5 cm) and strain for near ones (f down to about 2.27 cm at 25 cm); the image distance stays the same; use
+  1/f = 1/v - 1/u with u negative.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch05_blockA.json` (8 for 5.1a, 7 for 5.1b, 8 for
+5.2a, 7 for 5.2b), each with its detailed code and the Physical Science short code (CON, FORM, UNIT, CALC, DIA, MECH).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 48 of 48. Blind tagging 139 of 144; all 5 worked out:
+- 5.1a q4 B ("the closest distance the book can reach, touching the nose") keeps ANYCLOSE; BLUR's description no
+  longer says "or the nearest point reached", so the two no longer overlap.
+- 5.2a q1 C, q2 D and q8 D (the retina put at the front of the eye or before the lens) keep RETINA; its description
+  was widened to "puts the retina at the front of the eye or in front of the lens".
+- 5.2b q5 D mixed two mistakes (smallest focal length for far objects AND most strain for far objects): rewritten
+  to carry only FWAY.
+- From the agents' notes: 5.1a q1 B and q5 D ("2.5 cm", which also fits RETINA) became "0.25 cm"; 5.1a q8 C (an
+  upside-down ratio with units unchanged) became an AGEWAY option; 5.1b q8 no longer works out the half angle in the
+  stem; 5.2a q12 A no longer mixes two mistakes; 5.2b q2 A lost a bracket that made it stand out; 5.2b q3 B (0.36,
+  which mixed a sign slip with RECIP) became 0.4; CORNEA's description now also covers "the cornea taken as the
+  coloured diaphragm".
+- The twelve changed questions were solved and tagged again by a third pair of agents: tags 36 of 36; solve 11 of
+  12. The one difference is 5.1a q4: the agent chose "where the letters first blur", saying some versions of the
+  activity measure there. Kept as keyed, because the book's own steps say to move the book back to a comfortable
+  distance and measure there (see point 2 below).
+
+For a teacher (A PERSON MUST LOOK):
+1. The book prints no section numbers; 5.1 to 5.7 are ours.
+2. Activity 1's steps (blur, then move back to a comfortable distance, then measure) are read from the notes; 5.1a
+   q4 and q12 rest on them. A teacher should check the printed steps.
+3. The book gives no worked angle-of-vision numbers; every stick length and angle in 5.1b is ours (62 degrees for
+   the 30 cm stick at 25 cm, the 90 degrees of the 50 cm stick, the triangle with three equal sides). The book's
+   rule "seen whole below about 60 degrees" is used as a firm line only away from 60 degrees.
+4. The 125 million receptors and 1 million fibres are not asked; only the jobs of rods and cones are.
+5. Multiple choice item 2 is used as 5.2b q4 with one option changed (the book's "object distance" replaced by
+   "the strain on the ciliary muscles"); no answer is printed (worked out here as the image distance).
+6. Every number in 5.2b other than 2.5 cm, 25 cm and 2.27 cm is ours (objects at 50 cm, 10 cm, 5 m and 60 cm).
+7. Questions that show each other's answers must not share a quiz: 5.1a q1, q3 and q7 (the values 25 cm, 7-8 cm,
+   1-2 m); 5.1b q1 and q3 (60 degrees); 5.2b q3, q5 and q6 (2.27 cm and 2.5 cm); 5.2a q2 and q3 (iris and pupil).
