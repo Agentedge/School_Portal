@@ -36,7 +36,7 @@ const period=(o)=>Object.assign({period:2,class:'9',section:'B',subject_id:'soc'
   let a=await boot('Teacher',{teacher_today:()=>({date:'2026-12-09',weekday:3,max_period:7,timetable_slots:3,to_review:0,periods:[period({})],classes:[{class:'9',section:'A',students:25,periods_marked:[]},{class:'9',section:'B',students:20,periods_marked:[]}]})});
   assert.deepEqual(a.crashed(),[]); let t=a.el.textContent;
   assert.ok(t.includes('Today') && t.includes('Period 2') && t.includes('Class 9-B') && t.includes('Take attendance') && !t.includes('Teacher Admin Panel'),t.slice(0,400));
-  assert.deepEqual(a.nav(),['☀️Today','🧰All tools']);
+  assert.deepEqual(a.nav(),['☀️Today','🧰All tools','📊Analytics']);
   // the homework shortcut opens the tools on Class 9-B with the Homework tab chosen
   await a.click('📚 Homework'); t=a.el.textContent; assert.deepEqual(a.crashed(),[]);
   assert.ok(t.includes('Teacher Admin Panel') && !t.includes('Take attendance'));
@@ -58,7 +58,7 @@ const period=(o)=>Object.assign({period:2,class:'9',section:'B',subject_id:'soc'
     approvals:{students:0,syllabus:0},recordings:{failed:0,stuck:0,waiting_teacher:0},fees_overdue:{students:0,installments:0},usage:{teachers:25,signed_in_week:1,timetable_set:0,rows:[]}})});
   assert.deepEqual(a.crashed(),[]); t=a.el.textContent;
   assert.ok(t.includes('Needs attention') && t.includes('class(es) with no attendance today, of 22') && t.includes('1 of 25'),t.slice(0,400));
-  assert.deepEqual(a.nav(),['🔔Attention','🏫School','👩‍🏫Staff']);
+  assert.deepEqual(a.nav(),['🔔Attention','🏫School','📊Analytics','👩‍🏫Staff']);
   await a.click('🏫School'); assert.ok(a.el.textContent.includes('Teacher Admin Panel')); assert.deepEqual(a.crashed(),[]);
   await a.click('🔔Attention'); assert.ok(a.el.textContent.includes('Needs attention'));
   console.log('2 ok  principal lands on Needs attention; School opens the older screens');

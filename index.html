@@ -6667,6 +6667,305 @@ function StaffScreen({ showToast }) {
   );
 }
 
+// ─── Analytics — Stage 19: teacher analytics, student analytics, school view ───
+// Every percentage is shown with its two counts. Students are listed by roll number, never ranked.
+function anPct(done, total) { return Number(total) > 0 ? Math.round(100 * Number(done) / Number(total)) : null; }
+function anOf(done, total) { const p = anPct(done, total); return Number(done) + " of " + Number(total) + (p === null ? "" : " (" + p + "%)"); }
+function anAgo(ts) {
+  if (!ts) return "never";
+  const d = Math.floor((Date.now() - new Date(ts).getTime()) / 86400000);
+  return d <= 0 ? "today" : d === 1 ? "yesterday" : d + " days ago";
+}
+const AN_AI = { "sakha-brief":"Talking points", "sakha-process":"Recordings processed", "tutor":"AI tutor", "paper-assist":"Paper assistant", "sheet-read":"Front pages read" };
+// What a teacher was expected to do in the period and what she did. Attendance counts only when her timetable is set.
+function anTeacherTasks(r) {
+  const exp = Number(r.att_expected) + Number(r.sheets_expected) + Number(r.gaps_ready) + Number(r.gaps_decided);
+  const done = Math.min(Number(r.att_done), Number(r.att_expected)) + Math.min(Number(r.sheets_done), Number(r.sheets_expected)) + Number(r.gaps_decided);
+  return { exp, done };
+}
+function anAiTotal(r) { return Object.keys(r.ai || {}).reduce((a, k)=>a + Number(r.ai[k]), 0); }
+function AnBar({ done, total, color="#2B6CB0" }) {
+  const p = anPct(done, total);
+  return <div style={{ height:8, background:"#e2e8f0", borderRadius:4, overflow:"hidden", marginTop:4 }}><div style={{ width:Math.min(100, p || 0) + "%", height:"100%", background:color }} /></div>;
+}
+function AnLine({ label, value, tone }) {
+  return (
+    <div style={{ display:"flex", justifyContent:"space-between", gap:10, padding:"5px 0", borderBottom:"1px solid #f1f5f9", fontSize:13 }}>
+      <span style={{ color:"#64748b" }}>{label}</span><span style={{ color:tone || "#1e293b", fontWeight:700, textAlign:"right" }}>{value}</span>
+    </div>);
+}
+// One bar per day. values: [{ label, n }]
+function AnDayChart({ title, values, color="#2B6CB0" }) {
+  const max = Math.max(1, ...values.map(v=>Number(v.n))), w = 26;
+  return (
+    <div style={{ marginTop:10 }}>
+      <div style={{ fontSize:12, fontWeight:800, color:"#1e293b", marginBottom:4 }}>{title}</div>
+      <svg viewBox={"0 0 " + Math.max(1, values.length) * w + " 74"} style={{ width:"100%", maxHeight:120 }} role="img" aria-label={title}>
+        {values.map((v, i)=>{
+          const h = Math.round(44 * Number(v.n) / max);
+          return (
+            <g key={i}>
+              <rect x={i * w + 4} y={50 - h} width={w - 8} height={Math.max(h, 1)} rx="2" fill={Number(v.n) > 0 ? color : "#e2e8f0"} />
+              <text x={i * w + w / 2} y={50 - h - 3} fontSize="8" textAnchor="middle" fill="#1e293b">{Number(v.n) > 0 ? v.n : ""}</text>
+              <text x={i * w + w / 2} y="64" fontSize="8" textAnchor="middle" fill="#64748b">{v.label}</text>
+            </g>);
+        })}
+      </svg>
+    </div>);
+}
+function AnGapBar({ g }) {
+  const parts = [["open", "#C53030"], ["practising", "#B7791F"], ["ready", "#2B6CB0"], ["closed", "#2F855A"]];
+  const total = parts.reduce((a, p)=>a + Number((g || {})[p[0]] || 0), 0);
+  if (total === 0) return <div style={{ fontSize:12, color:"#64748b" }}>No learning gaps yet.</div>;
+  return (
+    <div>
+      <div style={{ display:"flex", height:12, borderRadius:6, overflow:"hidden" }}>
+        {parts.map(p=>Number(g[p[0]]) > 0 ? <div key={p[0]} style={{ width:100 * Number(g[p[0]]) / total + "%", background:p[1] }} /> : null)}
+      </div>
+      <div style={{ fontSize:11, color:"#64748b", marginTop:4 }}>
+        {parts.map(p=><span key={p[0]} style={{ marginRight:10 }}><span style={{ color:p[1], fontWeight:800 }}>{GAP_STATUS[p[0]].label}</span> {Number(g[p[0]] || 0)}</span>)}
+      </div>
+    </div>);
+}
+
+function AnTeacherDetail({ r, days }) {
+  const t = anTeacherTasks(r), ai = r.ai || {};
+  return (
+    <div style={{ marginTop:8 }}>
+      <AnLine label="Tasks done in this period" value={t.exp > 0 ? anOf(t.done, t.exp) : "Nothing was due"} />
+      {t.exp > 0 && <AnBar done={t.done} total={t.exp} color="#2F855A" />}
+      <AnLine label="Attendance periods marked" value={Number(r.att_expected) > 0 ? anOf(Math.min(r.att_done, r.att_expected), r.att_expected) : r.att_done + (Number(r.timetable_slots) === 0 ? " (timetable not set, so no target)" : "")} />
+      <AnLine label="Homework given" value={r.homework} />
+      <AnLine label="Classes recorded" value={r.rec_total + (Number(r.rec_total) > 0 ? " · " + r.rec_confirmed + " confirmed" : "")} />
+      <AnLine label="Recordings waiting for her review" value={r.rec_to_review} tone={Number(r.rec_to_review) > 0 ? "#B7791F" : null} />
+      <AnLine label="Exam papers set" value={r.papers_set} />
+      <AnLine label="Answer sheets marked" value={Number(r.sheets_expected) > 0 ? anOf(r.sheets_done, r.sheets_expected) : "No exam in this period"} />
+      <AnLine label="Learning gaps waiting for her" value={r.gaps_ready} tone={Number(r.gaps_ready) > 0 ? "#B7791F" : null} />
+      <AnLine label="Learning gaps decided" value={r.gaps_decided} />
+      <AnLine label="AI used" value={anAiTotal(r) === 0 ? "0" : Object.keys(ai).map(k=>(AN_AI[k] || k) + " " + ai[k]).join(" · ")} />
+      <AnLine label="Days the app was opened" value={anOf(r.days_active, days)} />
+      <AnLine label="Screens opened" value={r.screen_opens} />
+    </div>);
+}
+
+function AnalyticsScreen({ role, assignments=[] }) {
+  const isPrincipal = role === "Principal";
+  const [view, setView] = useState(isPrincipal ? "teachers" : "mine");
+  const [days, setDays] = useState(7);
+  const [teach, setTeach] = useState(null);
+  const [openId, setOpenId] = useState(null);
+  const [sections, setSections] = useState(isPrincipal ? [] : assignments.map(a=>({ class:String(a.class), section:String(a.section) })));
+  const [cs, setCs] = useState(!isPrincipal && assignments[0] ? assignments[0].class + "|" + assignments[0].section : "");
+  const [stud, setStud] = useState(null);
+  const [school, setSchool] = useState(null);
+  const [err, setErr] = useState("");
+  useEffect(()=>{ logEvent("screen", "Analytics:" + view); }, [view]);
+  useEffect(()=>{
+    if (view !== "teachers" && view !== "mine") return;
+    let alive = true; setTeach(null);
+    (async ()=>{
+      const res = await dayRpc("analytics_teachers", { p_days:days });
+      if (!alive) return;
+      if (res.error) { console.error("[analytics teachers]", res.error); setErr(dayIsNetErr(res.error) ? "No internet. The numbers could not be loaded." : dbErrText(res.error)); return; }
+      setErr(""); setTeach(res.data || { rows:[] });
+    })();
+    return ()=>{ alive = false; };
+  }, [view, days]);
+  useEffect(()=>{
+    if (!isPrincipal || view !== "students" || sections.length > 0) return;
+    let alive = true;
+    (async ()=>{
+      const res = await dayRpc("staff_class_sections");
+      if (!alive || res.error) { if (res.error) console.error("[analytics classes]", res.error); return; }
+      setSections(res.data || []);
+      if (!cs && res.data && res.data[0]) setCs(res.data[0].class + "|" + res.data[0].section);
+    })();
+    return ()=>{ alive = false; };
+  }, [view]);
+  useEffect(()=>{
+    if (view !== "students" || !cs) return;
+    let alive = true; setStud(null);
+    (async ()=>{
+      const p = cs.split("|");
+      const res = await dayRpc("analytics_students", { p_class:p[0], p_section:p[1] });
+      if (!alive) return;
+      if (res.error) { console.error("[analytics students]", res.error); setErr(dbErrText(res.error)); return; }
+      setErr(""); setStud(res.data || { students:[] });
+    })();
+    return ()=>{ alive = false; };
+  }, [view, cs]);
+  useEffect(()=>{
+    if (view !== "school") return;
+    let alive = true; setSchool(null);
+    (async ()=>{
+      const res = await dayRpc("analytics_school", { p_days:30 });
+      if (!alive) return;
+      if (res.error) { console.error("[analytics school]", res.error); setErr(dbErrText(res.error)); return; }
+      setErr(""); setSchool(res.data || { classes:[] });
+    })();
+    return ()=>{ alive = false; };
+  }, [view]);
+  const tab = (id, label)=>(
+    <button key={id} onClick={()=>{ setErr(""); setView(id); }} style={{ padding:"9px 12px", borderRadius:12, border:"1.5px solid " + (view === id ? "#1a1a2e" : "#e2e8f0"),
+      background:view === id ? "#1a1a2e" : "white", color:view === id ? "white" : "#1e293b", fontWeight:800, fontSize:13, cursor:"pointer", fontFamily:font }}>{label}</button>);
+  const dayChips = (
+    <div style={{ display:"flex", gap:6 }}>
+      {[7, 14, 30].map(n=>(
+        <button key={n} onClick={()=>setDays(n)} style={{ padding:"6px 10px", borderRadius:14, fontSize:12, fontWeight:800, cursor:"pointer", fontFamily:font,
+          border:"1.5px solid " + (days === n ? "#2B6CB0" : "#e2e8f0"), background:days === n ? "#EBF8FF" : "white", color:"#2B6CB0" }}>Last {n} days</button>))}
+    </div>);
+  const loading = <Card><div style={{ fontSize:12, color:"#64748b" }}>Loading…</div></Card>;
+  let body = null;
+  if (view === "teachers" || view === "mine") {
+    const rows = (teach && teach.rows) || [], D = (teach && teach.days) || days;
+    if (!teach) body = err ? null : loading;
+    else if (view === "mine") {
+      const r = rows[0];
+      body = !r ? <Card><div style={{ fontSize:13, color:"#64748b" }}>No teacher record is linked to this login.</div></Card> : (
+        <Card>
+          <Ttl>My numbers · last {D} days</Ttl>
+          <div style={{ fontSize:12, color:"#64748b" }}>These are the same numbers the principal sees for you. They count what was done in the app, not the quality of teaching.</div>
+          <AnTeacherDetail r={r} days={D} />
+        </Card>);
+    } else {
+      const sum = (f)=>rows.reduce((a, r)=>a + Number(f(r)), 0);
+      const signed = rows.filter(r=>Number(r.days_active) > 0).length, withLogin = rows.filter(r=>r.has_login).length;
+      const attE = sum(r=>r.att_expected), attD = sum(r=>Math.min(r.att_done, r.att_expected)), shE = sum(r=>r.sheets_expected), shD = sum(r=>r.sheets_done);
+      const nudge = [];
+      rows.forEach(r=>{
+        if (!r.has_login) nudge.push([r, "has no login yet"]);
+        else if (Number(r.days_active) === 0) nudge.push([r, "did not open the app in these " + D + " days (last sign-in " + anAgo(r.last_sign_in) + ")"]);
+        if (Number(r.gaps_ready) > 0) nudge.push([r, r.gaps_ready + " learning gap" + (Number(r.gaps_ready) === 1 ? "" : "s") + " ready to close, waiting for her"]);
+        if (Number(r.sheets_expected) > Number(r.sheets_done)) nudge.push([r, (r.sheets_expected - r.sheets_done) + " answer sheet(s) not marked yet"]);
+        if (Number(r.rec_to_review) > 0) nudge.push([r, r.rec_to_review + " recording(s) waiting for her review"]);
+        if (r.has_login && Number(r.timetable_slots) === 0 && Number(r.subject_lines) > 0) nudge.push([r, "has not set her timetable, so attendance has no target"]);
+      });
+      const series = (teach.series || []).slice(-14);
+      body = (
+        <React.Fragment>
+          <Card>
+            <Ttl>Teacher analytics · last {D} days</Ttl>
+            {dayChips}
+            <div style={{ marginTop:10 }}>
+              <AnLine label="Teachers who opened the app" value={anOf(signed, withLogin) + " with a login"} />
+              <AnLine label="Attendance periods marked" value={attE > 0 ? anOf(attD, attE) : sum(r=>r.att_done) + " (no timetable is set yet)"} />
+              <AnLine label="Answer sheets marked" value={shE > 0 ? anOf(shD, shE) : "No exam in this period"} />
+              <AnLine label="Homework given" value={sum(r=>r.homework)} />
+              <AnLine label="Classes recorded" value={sum(r=>r.rec_total)} />
+              <AnLine label="Learning gaps waiting for teachers" value={sum(r=>r.gaps_ready)} />
+              <AnLine label="AI used by teachers" value={sum(anAiTotal)} />
+            </div>
+            {series.length > 0 && <AnDayChart title="Teachers who opened the app, by day" values={series.map(x=>({ label:String(x.day).slice(8, 10), n:x.active_teachers }))} />}
+            {series.length > 0 && <AnDayChart title="Attendance periods marked, by day" color="#2F855A" values={series.map(x=>({ label:String(x.day).slice(8, 10), n:x.attendance_periods }))} />}
+          </Card>
+          <Card>
+            <Ttl>Who to talk to · {nudge.length}</Ttl>
+            {nudge.length === 0 ? <div style={{ fontSize:13, color:"#2F855A", fontWeight:700 }}>Nobody needs a reminder in this period.</div>
+              : nudge.slice(0, 40).map((n, i)=><div key={i} style={{ fontSize:13, color:"#1e293b", padding:"5px 0", borderBottom:"1px solid #f1f5f9" }}><b>{n[0].name}</b> {n[1]}</div>)}
+          </Card>
+          {rows.map(r=>{
+            const t = anTeacherTasks(r), open = openId === r.teacher_id;
+            return (
+              <Card key={r.teacher_id}>
+                <button onClick={()=>setOpenId(open ? null : r.teacher_id)} aria-label={"Numbers of " + r.name}
+                  style={{ display:"block", width:"100%", textAlign:"left", background:"none", border:"none", padding:0, cursor:"pointer", fontFamily:font }}>
+                  <div style={{ display:"flex", justifyContent:"space-between", gap:8 }}>
+                    <span style={{ fontSize:14, fontWeight:900, color:"#1e293b" }}>{r.name}</span>
+                    <span style={{ fontSize:12, color:"#64748b" }}>{open ? "▲" : "▼"}</span>
+                  </div>
+                  <div style={{ fontSize:12, color:"#64748b", marginTop:2 }}>
+                    {r.has_login ? "Last sign-in " + anAgo(r.last_sign_in) : "No login yet"} · {t.exp > 0 ? "tasks " + anOf(t.done, t.exp) : "nothing due"} · AI {anAiTotal(r)}
+                  </div>
+                  {t.exp > 0 && <AnBar done={t.done} total={t.exp} color="#2F855A" />}
+                </button>
+                {open && <AnTeacherDetail r={r} days={D} />}
+              </Card>);
+          })}
+        </React.Fragment>);
+    }
+  } else if (view === "students") {
+    const list = (stud && stud.students) || [];
+    const tot = (k)=>list.reduce((a, x)=>a + Number(((x.gaps || {})[k]) || 0), 0);
+    const ex = list.reduce((a, x)=>({ s:a.s + Number(x.exams.score), m:a.m + Number(x.exams.max) }), { s:0, m:0 });
+    const at = list.reduce((a, x)=>({ p:a.p + Number(x.attendance.present), n:a.n + Number(x.attendance.periods) }), { p:0, n:0 });
+    body = (
+      <React.Fragment>
+        <Card>
+          <Ttl>Student analytics{cs ? " · Class " + cs.replace("|", "") : ""}</Ttl>
+          {sections.length > 1 && <Sel label="Class" value={cs} onChange={e=>setCs(e.target.value)} options={sections.map(x=>({ value:x.class + "|" + x.section, label:"Class " + x.class + x.section }))} />}
+          {sections.length === 0 && !isPrincipal && <div style={{ fontSize:13, color:"#64748b" }}>You have no class yet.</div>}
+          {stud && (
+            <div style={{ marginTop:10 }}>
+              {!stud.all_subjects && <div style={{ fontSize:11, color:"#64748b", marginBottom:6 }}>Exam marks, gaps and quizzes are for the subjects you teach in this class.</div>}
+              <AnLine label="Students" value={list.length} />
+              <AnLine label="Attendance, last 30 days" value={at.n > 0 ? anOf(at.p, at.n) + " periods" : "Not marked yet"} />
+              <AnLine label="Class average in exams" value={ex.m > 0 ? anOf(ex.s, ex.m) + " marks" : "No exam marks yet"} />
+              <div style={{ marginTop:10 }}><AnGapBar g={{ open:tot("open"), practising:tot("practising"), ready:tot("ready"), closed:tot("closed") }} /></div>
+            </div>)}
+        </Card>
+        {!stud && cs && !err && loading}
+        {stud && (stud.topics || []).filter(t=>Number(t.live) > 0).length > 0 && (
+          <Card>
+            <Ttl>Topics where most students have a gap</Ttl>
+            {stud.topics.filter(t=>Number(t.live) > 0).map((t, i)=><AnLine key={i} label={t.subject + " · " + t.topic} value={t.live + " open" + (Number(t.closed) > 0 ? " · " + t.closed + " closed" : "")} />)}
+          </Card>)}
+        {stud && (stud.mistakes || []).length > 0 && (
+          <Card>
+            <Ttl>Most common mistakes in exams</Ttl>
+            {stud.mistakes.map(m=><AnLine key={m.code} label={m.meaning || m.code} value={m.n + " time" + (Number(m.n) === 1 ? "" : "s")} />)}
+          </Card>)}
+        {stud && list.map(x=>{
+          const g = x.gaps || {}, live = Number(g.open) + Number(g.practising) + Number(g.ready);
+          return (
+            <Card key={x.student_id}>
+              <div style={{ fontSize:14, fontWeight:900, color:"#1e293b" }}>{x.roll_number ? x.roll_number + " · " : ""}{x.name}</div>
+              <AnLine label="Attendance, 30 days" value={Number(x.attendance.periods) > 0 ? anOf(x.attendance.present, x.attendance.periods) : "Not marked"} />
+              <AnLine label="Exams" value={Number(x.exams.max) > 0 ? anOf(x.exams.score, x.exams.max) + " in " + x.exams.n + " exam" + (Number(x.exams.n) === 1 ? "" : "s") : "No marks yet"} />
+              <AnLine label="Learning gaps" value={live + Number(g.closed) === 0 ? "None" : g.open + " to practise · " + g.practising + " practising · " + g.ready + " ready · " + g.closed + " closed" + (Number(g.reopened) > 0 ? " · " + g.reopened + " reopened" : "")} tone={live > 0 ? "#B7791F" : null} />
+              <AnLine label="Practice quizzes" value={Number(x.quizzes.taken) > 0 ? x.quizzes.taken + " taken · " + x.quizzes.passed + " passed · last " + anAgo(x.quizzes.last) : live > 0 ? "None taken yet" : "None"} />
+              <AnLine label="App, 30 days" value={x.last_sign_in ? "opened on " + x.app.days + " day" + (Number(x.app.days) === 1 ? "" : "s") + " · AI tutor " + x.app.tutor : "Never signed in"} />
+            </Card>);
+        })}
+      </React.Fragment>);
+  } else if (view === "school") {
+    const cl = (school && school.classes) || [], flow = (school && school.gap_flow) || {};
+    body = !school ? (err ? null : loading) : (
+      <React.Fragment>
+        <Card>
+          <Ttl>School view · last {school.days} days</Ttl>
+          <AnLine label="Learning gaps opened" value={Number(flow.opened || 0) + Number(flow.reopened || 0)} />
+          <AnLine label="Reached Ready to close" value={flow.ready || 0} />
+          <AnLine label="Closed by teachers" value={flow.closed || 0} />
+          <AnLine label="Topics short of practice questions" value={school.bank_short} tone={Number(school.bank_short) > 0 ? "#B7791F" : null} />
+          {(school.app || []).map(a=><AnLine key={a.role} label={a.role + "s who opened the app"} value={a.people + " · " + a.screen_opens + " screens"} />)}
+        </Card>
+        <Card>
+          <Ttl>AI use</Ttl>
+          {(school.ai || []).length === 0 ? <div style={{ fontSize:13, color:"#64748b" }}>No AI helper was used in this period.</div>
+            : school.ai.map((a, i)=><AnLine key={i} label={(AN_AI[a.name] || a.name) + " · " + a.role + "s"} value={a.uses + " use" + (Number(a.uses) === 1 ? "" : "s") + " by " + a.people} />)}
+        </Card>
+        {cl.map(c=>(
+          <Card key={c.class + c.section}>
+            <div style={{ fontSize:14, fontWeight:900, color:"#1e293b" }}>Class {c.class}{c.section} · {c.students} students</div>
+            <AnLine label="Students who signed in" value={anOf(c.signed_in, c.students)} />
+            <AnLine label="Attendance" value={Number(c.attendance.periods) > 0 ? anOf(c.attendance.present, c.attendance.periods) : "Not marked"} />
+            <AnLine label="Class average in exams" value={Number(c.exams.max) > 0 ? anOf(c.exams.score, c.exams.max) + " marks" : "No marks yet"} />
+            <AnLine label="Practice quizzes" value={c.quizzes.taken + " taken by " + c.quizzes.students + " student" + (Number(c.quizzes.students) === 1 ? "" : "s")} />
+            <div style={{ marginTop:8 }}><AnGapBar g={c.gaps} /></div>
+          </Card>))}
+      </React.Fragment>);
+  }
+  return (
+    <div style={{ padding:"16px 16px 90px", display:"flex", flexDirection:"column", gap:12, fontFamily:font }}>
+      <div style={{ fontSize:19, fontWeight:900, color:"#1e293b" }}>Analytics</div>
+      <div style={{ display:"flex", gap:6, flexWrap:"wrap" }}>
+        {isPrincipal ? [tab("teachers", "Teacher analytics"), tab("students", "Student analytics"), tab("school", "School")] : [tab("mine", "My numbers"), tab("students", "Student analytics")]}
+      </div>
+      {err && <DayNote tone="bad">{err}</DayNote>}
+      {body}
+    </div>);
+}
+
 // ─── Study / Learn Screen ─────────────────────────────────────────────────────
 
 // ─── Syllabus (database-driven) ───────────────────────────────────────────
@@ -7278,6 +7577,7 @@ function App() {
     Teacher: [
       {id:"home",   icon:"☀️", label:"Today"},
       {id:"tools",  icon:"🧰", label:"All tools"},
+      {id:"analytics", icon:"📊", label:"Analytics"},
     ],
     // STAGE 2: Principal shares AdminPanel with Teacher (unscoped via
     // assignment=null). Stage 4 will add a dedicated Principal view
@@ -7285,6 +7585,7 @@ function App() {
     Principal: [
       {id:"home",   icon:"🔔", label:"Attention"},
       {id:"tools",  icon:"🏫", label:"School"},
+      {id:"analytics", icon:"📊", label:"Analytics"},
       {id:"staff",  icon:"👩‍🏫", label:"Staff"},
     ],
   };
@@ -7312,6 +7613,7 @@ function App() {
     }
     if (role==="Teacher" || role==="Principal") {
       if (activeTab==="home") return role==="Teacher" ? <TeacherToday onOpenTool={openTool} /> : <PrincipalToday onOpenTool={openTool} />;
+      if (activeTab==="analytics") return <AnalyticsScreen role={role} assignments={assignments} />;
       if (role==="Principal" && activeTab==="staff") return <StaffScreen />;
       return <AdminPanel key={"tools-" + toolJump.n} initialTab={toolJump.tab} navGuardRef={toolsGuardRef}
         students={students} setStudents={setStudents}
