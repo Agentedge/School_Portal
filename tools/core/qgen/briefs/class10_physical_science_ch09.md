@@ -21,7 +21,7 @@ ions, random motion and zero net charge in an open circuit, ordered motion with 
 motion of charges" (pp. 177-178); electric current, I = Q/t, the ampere, 1 A = 1 C/s, the ammeter in series, the
 multimeter (p. 178); collisions with the ions, drift speed, I = nqAv_d and v_d = I/(nqA), the copper example
 (I = 1 A, A = 10^-6 m^2, n = 8.5 x 10^28 per m^3, v_d about 7 x 10^-5 m/s = 0.07 mm/s), the field set up at once,
-electron flow against the conventional current (pp. 178-180) = our 9.1; potential difference V = W/q, the volt,
+the current opposite to the flow of electrons (pp. 178-180) = our 9.1; potential difference V = W/q, the volt,
 1 V = 1 J/C, high to low potential, ions in electrolytes and electrons in metals (pp. 180-181); the battery: electrodes
 and electrolyte, the chemical force and the electric force, balance and a constant potential difference, what happens
 in a circuit; emf as the work done by the chemical force on unit positive charge from the negative to the positive
@@ -51,9 +51,9 @@ law from electron motion (p. 208, not used).
 | B | 4 | 9.1d | Drift speed: collisions with the ions, I = nqAv_d, the copper example, the field set up at once (pp. 178-179) | 12 questions drafted |
 | B | 5 | 9.1e | Direction: the current opposite to the flow of electrons; high and low potential; ions in electrolytes, electrons in metals (pp. 179-181) | 12 questions drafted |
 | B | 6 | 9.2a | Potential difference: V = W/q, the volt, 1 V = 1 J/C (pp. 180-181) | 12 questions drafted |
-| C | 7 | 9.2b | The battery: electrodes, electrolyte, chemical force and electric force, a constant potential difference, discharge (pp. 181-183) | to do |
-| C | 8 | 9.2c | Emf: the work of the chemical force on unit positive charge, its unit; the voltmeter in parallel; the dimming torch (pp. 183-184) | to do |
-| C | 9 | 9.3a | Ohm's law: the spoke activity, V/I constant, the statement, the straight-line graph (pp. 184-185) | to do |
+| C | 7 | 9.2b | The battery: electrodes, electrolyte, chemical force and electric force, a constant potential difference, discharge (pp. 181-183) | 12 questions drafted |
+| C | 8 | 9.2c | Emf: the work of the chemical force on unit positive charge, its unit; the voltmeter in parallel; the dimming torch (pp. 183-184) | 12 questions drafted |
+| C | 9 | 9.3a | Ohm's law: the spoke activity, V/I constant, the statement, the straight-line graph (pp. 184-185) | 12 questions drafted |
 | D | 10 | 9.3b | V = IR and the ohm (1 ohm = 1 V/A): finding V, I or R (pp. 185-186) | to do |
 | D | 11 | 9.3c | Ohmic and non-ohmic materials, the LED, the limits of Ohm's law, what resistance is (pp. 185-186) | to do |
 | D | 12 | 9.4a | Electric shock: the body as a resistor, the 24 V and 240 V examples, Table 2 (pp. 186-187) | to do |
@@ -213,3 +213,76 @@ For a teacher (A PERSON MUST LOOK):
    opposite to the electrons); 9.1e q2, q3, q8 and q9 (high and low potential); 9.1e q4, q6 and q12 (only electrons
    move in a metal); 9.1e q5, q6 and q11 (ions in an electrolyte); 9.2a q1 and q9 (unit positive charge); 9.2a q4,
    q7, q10 and q12 (V = W/q).
+
+## Block C briefs
+
+Textbook facts used (pp. 181-185): a cell has two metal plates (electrodes) with an electrolyte between them holding
+positive and negative ions; a chemical force F_c moves the ions; positive ions collect on one plate, which becomes
+positive and which the book calls the anode, and negative ions on the other, which becomes negative and which the book
+calls the cathode; the charge on the plates puts an electric force F_e on the ions, against F_c; ions keep moving while
+F_c is more than F_e and stop when F_e = F_c; a new battery is in this balance, so the potential difference between its
+terminals is constant; how much charge collects depends on the chemical used; when a wire joins the terminals,
+electrons near the positive terminal go to it, its positive charge falls, F_e becomes less than F_c, the chemical force
+moves ions again, and the negative terminal pushes an electron into the wire, so the number of electrons in the wire
+stays the same; inside the battery the chemical force moves charge against the electric force, spending chemical
+energy; emf is the work done by the chemical force to move unit positive charge from the negative terminal to the
+positive terminal, emf = W/q with W = F_c x d; a voltmeter is joined in parallel to measure a potential difference or
+an emf; the torch that grows dim; the Ohm's law activity: five 1.5 V cells, a 10 cm thin iron or manganin spoke, an
+LED, a key, an ammeter and a voltmeter; readings with one to five cells, Table 1 with V, I and V/I (no numbers printed);
+I against V a straight line through the origin for the spoke; with the LED (long terminal to positive) V/I is not
+constant and the graph is a curve; Ohm's law: the potential difference between the ends of a conductor is directly
+proportional to the current through it at constant temperature; V/I = R, V = IR, the ohm, 1 ohm = 1 V/A.
+
+Core ideas and must-knows:
+- 9.2b: which force moves the ions and which opposes; the signs and the book's names of the plates; balance at
+  F_e = F_c and the constant potential difference; what happens in a circuit; the wire keeps its number of electrons;
+  the battery runs down because the chemical force uses chemical energy.
+- 9.2c: emf as work of the chemical force per unit positive charge, negative to positive terminal, inside the battery;
+  emf = W/q, W = F_c x d; the volt; the voltmeter in parallel; emf is not a force.
+- 9.3a: the aim, the apparatus and the meters; V/I from readings; the straight line through the origin; the LED's
+  curve; the statement with "directly" and "at constant temperature"; using a constant V/I to fill in a reading.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch09_blockC.json` (6, 6 and 7 per topic), each
+with its detailed code and the Physical Science short code (CON, FORM, UNIT).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 99 of 108; all 9 worked out:
+- 9.2b q1 D ("no force: the ions wander there", NONE): now "the chemical force, which carries the positive ions to the
+  negative plate" (PLATE). 9.2b q5 D ("it disappears once the plates are charged", NONE): now "it stays zero, so the
+  ions keep piling up for ever" (BAL).
+- 9.2b q7 A ("F_e becomes more than F_c, so the ions stop", FORCE or BAL): retagged BAL, and BAL now covers "which way
+  the balance tips when the charge on a plate changes". 9.2b q8 D (FORCE or BAL): now "the electric force does the work
+  inside the battery, and it gets used up" (FORCE).
+- 9.2c q7 A ("together with the electric force", NONE): EMF-FORCE now covers "the chemical force acts together with
+  the electric force inside the battery". 9.2c q11 D ("emf is a force, measured in newtons", UNIT or DEF): retagged DEF.
+- 9.3a q6 D ("cannot be told without the graph", NONE) and the flat-line options: a new mistake FIXI ("V/I is
+  constant" read as "the current stays the same"); q6 D is now "the current should stay at 0.3 A" (FIXI), and q3 D,
+  q9 C and q11 C are FIXI too. 9.3a q7 B (self-contradicting): now "V/I is constant, but the graph is a curve".
+  9.3a q8 D ("its graph would be straight", NONE): now "the change in V/I comes from the meters" (METER).
+- From the agents' notes: 9.3a q5's right option was the only one with a unit (all now have "ohm"); 9.2c q9's was the
+  only one in volts (all now are); 9.2b q6, q11 and 9.2c q12 right options were the longest (shortened or the others
+  lengthened); 9.2b q6 D, 9.2c CALC (W = emf/q) and 9.3a q10 B ("holds only for LEDs", now a TEMP reason) reworded;
+  9.3a q11 B is now 0.1 A (the true inverse result) instead of 0.33 A.
+- The 19 changed questions were solved and tagged again by a second pair of agents: 19 of 19; 56 of 57. Two last
+  changes (9.3a q7 B retagged LED, 9.3a q11 D now 22.5 A = 4.5 x 5 in place of 6.75) went to a third pair: 2 of 2;
+  5 of 6.
+- Kept with a reason: 9.3a q7 B ("V/I is constant, but the graph is a curve" for the LED) is tagged LED: in a question
+  about the LED, "V/I is constant" is the LED mistake; GRAPH also fits (the second and third agents split). 9.2b q2's
+  "Negative; the anode" has two errors; PLATE is the first. 9.2c q3 has two "in series" options (both VOLT).
+
+For a teacher (A PERSON MUST LOOK):
+1. The book calls the POSITIVE plate the anode and the NEGATIVE plate the cathode (as read online). In chemistry a
+   working cell's positive terminal is usually called the cathode. 9.2b q2 follows the book and says "what does the
+   book call it"; check the printed page.
+2. The online notes give no direct answer to "Why does the battery discharge?" or to the torch question. 9.2b q8, q11
+   and q12 answer from the book's sentence that the chemical force moves charge against the electric force, spending
+   chemical energy. The second reading did not show a printed unit for emf; "the volt" (9.2c q2, q12) follows from
+   emf = W/q and 1 V = 1 J/C.
+3. 9.2c q6 (a 4.5 N chemical force on 6 C over 2 m) is marked "to practise the formula": the numbers are not those of a
+   real cell. Every number in this block is ours; the book prints no numbers in Table 1.
+4. The book writes "George Simon Ohm"; no question names him.
+5. 9.3a q12 (V on the y-axis instead of I) is our question; the book only draws I against V.
+6. Questions that show each other's answers must not share a quiz: 9.2b q3, q4, q5 and q9 (F_e balances F_c);
+   9.2b q6, q8, q11 and q12 (the same number of electrons; chemical energy used up); 9.2b q1 and q12 (the chemical
+   force); 9.2c q1, q7 and q11 (the definition); 9.2c q2 and q12 (the volt); 9.2c q3, q5 and q8 (the voltmeter in
+   parallel); 9.3a q1, q2 and q10 (constant temperature); 9.3a q3, q7 and q12 (the graphs); 9.3a q6 and q11 (the same
+   readings); 9.3a q5, q8 and q9 (V/I).
