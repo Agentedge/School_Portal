@@ -15,17 +15,17 @@
     {
      "code": "TRIG-ID-DIVIDE",
      "short": "STEP",
-     "text": "Divides AB² + BC² = AC² by the wrong side, or gets the wrong identity from a division (dividing by AB² gives 1 + tan²A = sec²A)"
+     "text": "Divides AB² + BC² = AC² by the wrong side, divides only some of the terms, or gets the wrong identity from a division (dividing by AB² gives 1 + tan²A = sec²A)"
     },
     {
      "code": "TRIG-ID-FORM",
      "short": "CON",
-     "text": "Misremembers an identity: sin²A - cos²A = 1, 1 + cot²A = sec²A, sec²A + tan²A = 1, or tan A = cos A / sin A"
+     "text": "Misremembers an identity: sin²A - cos²A = 1, 1 + cot²A = sec²A, 1 + tan²A = cosec²A or cot²A, sec²A + tan²A = 1, or tan A = cos A / sin A"
     },
     {
      "code": "TRIG-ID-SQ",
      "short": "NOT",
-     "text": "Reads the square wrongly: takes cos²A as cos(A²) or 2 cos A, or drops the squares (sin A + cos A = 1)"
+     "text": "Reads the square wrongly: takes cos²A as cos(A²) or 2 cos A, squares only the top of a fraction (sin²30° = 1/2), or drops the squares (sin A + cos A = 1)"
     },
     {
      "code": "TRIG-ID-WHERE",
@@ -53,8 +53,8 @@
        "TRIG-ID-SQ"
       ],
       [
-       "sin²A + cos²A = 0",
-       "TRIG-ID-FORM"
+       "sin(A²) + cos(A²) = 1",
+       "TRIG-ID-SQ"
       ]
      ]
     },
@@ -349,12 +349,12 @@
     {
      "code": "TRIG-USE-RECIP",
      "short": "SE",
-     "text": "Gives the reciprocal of the ratio asked for: 12/13 for sec x, or cosec for sin"
+     "text": "Gives a reciprocal in place of the ratio asked for, or uses one while working: 12/13 for sec x, cosec for sin, 1/sin C for cos C, or sin and tan for cosec and cot"
     },
     {
      "code": "TRIG-USE-FACTOR",
      "short": "STEP",
-     "text": "Does not use (sec + tan)(sec - tan) = sec² - tan² = 1: takes sec - tan as p - 1, -p or 1 - p"
+     "text": "Does not use (sec + tan)(sec - tan) = sec² - tan² = 1 (or the same for cosec and cot): takes sec - tan as p - 1, -p or 1 - p"
     },
     {
      "code": "TRIG-USE-SWAP",
@@ -543,7 +543,7 @@
      "b": "Analyze",
      "q": "Exercise 11.4 item 10: if cosec θ + cot θ = k, then cos θ is:",
      "hint": "Check your choice with k = 3, where cos θ = 4/5.",
-     "check": "isclose((9 - 1)/(9 + 1), 0.8) and isclose(6/10, 0.6) and isclose((3 - 1)/(3 + 1), 0.5) and isclose(0.6**2 + 0.8**2, 1)",
+     "check": "isclose((9 - 1)/(9 + 1), 0.8) and isclose(6/10, 0.6) and isclose(1/(2*3 - 1), 0.2) and isclose(0.6**2 + 0.8**2, 1)",
      "opts": [
       [
        "(k² + 1)/(k² - 1)",
@@ -558,7 +558,7 @@
        null
       ],
       [
-       "(k - 1)/(k + 1)",
+       "1/(2k - 1)",
        "TRIG-USE-FACTOR"
       ]
      ]
@@ -643,7 +643,7 @@
      "b": "Analyze",
      "q": "Working backwards from Exercise 11.4 item 10: cos θ = 4/5 for an acute angle θ. What is cosec θ + cot θ?",
      "hint": "sin θ = 3/5. Then cosec θ = 5/3 and cot θ = 4/3.",
-     "check": "isclose(sqrt(1 - 0.64), 0.6) and isclose(5/3 + 4/3, 3) and isclose(5/3 - 4/3, 1/3) and isclose(5/3 + 3/4, 29/12) and isclose(0.6 + 0.8, 7/5)",
+     "check": "isclose(sqrt(1 - 0.64), 0.6) and isclose(5/3 + 4/3, 3) and isclose(5/3 - 4/3, 1/3) and isclose(5/3 + 3/4, 29/12) and isclose(0.6 + 0.75, 27/20)",
      "opts": [
       [
        "3",
@@ -658,7 +658,7 @@
        "TRIG-USE-SWAP"
       ],
       [
-       "7/5",
+       "27/20",
        "TRIG-USE-RECIP"
       ]
      ]
@@ -673,7 +673,7 @@
     {
      "code": "TRIG-SIMP-EXPAND",
      "short": "CE",
-     "text": "Expands or combines wrongly: drops the middle term of (sin θ + cos θ)², slips a sign, or multiplies only one term of a bracket"
+     "text": "Expands or combines wrongly: drops the middle term of (sin θ + cos θ)², slips a sign, multiplies only one term of a bracket, or loses a denominator"
     },
     {
      "code": "TRIG-SIMP-WRONGID",
@@ -712,8 +712,8 @@
        "TRIG-SIMP-EXPAND"
       ],
       [
-       "1",
-       "TRIG-SIMP-WRONGID"
+       "2 sin²θ",
+       "TRIG-SIMP-EXPAND"
       ]
      ]
     },
@@ -780,7 +780,7 @@
       ],
       [
        "-1",
-       "TRIG-SIMP-WRONGID"
+       "TRIG-SIMP-EXPAND"
       ],
       [
        "sec A - tan A",
@@ -862,8 +862,8 @@
        null
       ],
       [
-       "1/2",
-       "TRIG-SIMP-WRONGID"
+       "1/(2 cos²36°)",
+       "TRIG-SIMP-COMP"
       ]
      ]
     },
@@ -888,7 +888,7 @@
       ],
       [
        "sin²5° - cos²5°",
-       "TRIG-SIMP-WRONGID"
+       "TRIG-SIMP-EXPAND"
       ]
      ]
     },
@@ -933,7 +933,7 @@
        "TRIG-SIMP-RECIP"
       ],
       [
-       "1",
+       "(1 + sin²A)/cos A",
        "TRIG-SIMP-EXPAND"
       ],
       [
@@ -1007,7 +1007,7 @@
     {
      "code": "TRIG-PROOF-START",
      "short": "STEP",
-     "text": "Thinks a proof must always start from the left side, even when the other side has more to simplify"
+     "text": "Picks the side to start from by a fixed rule (always the left side, or always the simpler side) instead of the side with more to simplify"
     },
     {
      "code": "TRIG-PROOF-ID",
@@ -1017,7 +1017,7 @@
     {
      "code": "TRIG-PROOF-ALG",
      "short": "CE",
-     "text": "Slips in the algebra: cos/sin + sin/cos = (cos + sin)/(sin cos), or 1 - cos² = (1 - cos)²"
+     "text": "Slips in the algebra: cos/sin + sin/cos = (cos + sin)/(sin cos), 1 - cos² = (1 - cos)², a fraction turned upside down while cancelling or splitting it, or the denominators dropped"
     },
     {
      "code": "TRIG-PROOF-CHECK",
@@ -1207,7 +1207,7 @@
      "check": "isclose((1/0.6 - 0.6)*(1/0.8 - 0.8), 0.48) and isclose(1/(0.75 + 4/3), 0.48)",
      "opts": [
       [
-       "cos A / sin A",
+       "sin²A cos²A",
        "TRIG-PROOF-ALG"
       ],
       [
@@ -1289,8 +1289,8 @@
        "TRIG-PROOF-CHECK"
       ],
       [
-       "Hari is wrong: at 45° the left side is 1 + 1 = 1 and the right side is 2, so they differ",
-       "TRIG-PROOF-ALG"
+       "Hari is wrong: sec 45° = 1 + tan 45° = 2 and cosec 45° = 1 + cot 45° = 2, so the right side is 4, not 2",
+       "TRIG-PROOF-ID"
       ],
       [
        "Hari is wrong: one angle only checks it at 45°; a proof must work for every θ between 0° and 90°",
