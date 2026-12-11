@@ -59,7 +59,7 @@ so the run does both checks on it; on every other block it does the tag check on
 | Mathematics | 9 Tangents and Secants to a Circle | A | `class10_mathematics_ch09_blockA.json` | 48 | 144 | tags | checked (tags 119 of 144 agree; 9 fixed) |
 | Mathematics | 9 Tangents and Secants to a Circle | B | `class10_mathematics_ch09_blockB.json` | 48 | 144 | tags | checked (tags 109 of 144 agree; 25 fixed) |
 | Mathematics | 9 Tangents and Secants to a Circle | C | `class10_mathematics_ch09_blockC.json` | 36 | 108 | tags | checked (tags 87 of 108 agree; 11 fixed) |
-| Mathematics | 9 Tangents and Secants to a Circle | D | `class10_mathematics_ch09_blockD.json` | 48 | 144 | tags | to do |
+| Mathematics | 9 Tangents and Secants to a Circle | D | `class10_mathematics_ch09_blockD.json` | 48 | 144 | tags | checked (tags 135 of 144 agree; 5 fixed) |
 | Mathematics | 10 Mensuration | A | `class10_mathematics_ch10_blockA.json` | 72 | 216 | tags | to do |
 | Mathematics | 10 Mensuration | B | `class10_mathematics_ch10_blockB.json` | 48 | 144 | tags | to do |
 | Mathematics | 10 Mensuration | C | `class10_mathematics_ch10_blockC.json` | 48 | 144 | tags | to do |
@@ -75,6 +75,7 @@ so the run does both checks on it; on every other block it does the tag check on
 
 ## Run log (newest first; one line per block: date, block, results, what was fixed, anything a person must look at)
 
+- 2026-12-11: Maths Ch 9 Block D. Tag check 135 of 144; 5 options or tags changed: 3 tags corrected, 2 options replaced (9.4a q2, 9.4.1a q3; keys unchanged); 4 descriptions widened; 1 tag kept with a reason. Chapter 9 is now fully back-checked. Nothing for a person beyond the usual teacher review.
 - 2026-12-11: Maths Ch 9 Block C. Tag check 87 of 108; 11 options or tags changed: 5 tags corrected, 6 options replaced (9.3d q9, q12; 9.3e q1, q2, q7, q8; keys unchanged); 10 descriptions widened; 3 tags kept with reasons. Nothing for a person beyond the usual teacher review.
 - 2026-12-11: Maths Ch 9 Block B. Tag check 109 of 144; 25 options or tags changed: 18 tags corrected, 1 question rewritten (9.2.1a q9: lines at 2, 5 and 8 cm, answer now "2 cm and 8 cm", key letter unchanged), 4 options replaced (9.3a q8, 9.3b q1, 9.3.1a q1, q9; keys unchanged); 10 descriptions widened; 2 tags kept with reasons. A teacher should look at 9.2.1a q9 (changed question).
 - 2026-12-11: Maths Ch 9 Block A. Tag check 119 of 144; 9 options or tags changed: 3 tags corrected, 6 options replaced (9.1.1a q2, q10; 9.2a q8; 9.2b q4 (two), q7; keys unchanged); 12 descriptions widened or sharpened; 5 tags kept with reasons. Nothing for a person beyond the usual teacher review.
