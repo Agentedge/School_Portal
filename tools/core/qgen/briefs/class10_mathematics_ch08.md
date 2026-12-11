@@ -323,7 +323,7 @@ For a teacher to confirm from the printed book:
 - Easy tests: the number of steps for 3/4, the point joined to C, the side for the second parallel, Exercise 8.2 item 12 lengths, why the triangles are similar.
 - Medium tests: BC′ for BC = 8 cm, the plan for 2/3, Exercise 8.2 item 11 lengths, where the ray goes.
 - Hard tests: Exercise 8.2 item 13 base and altitude, judging Lakshmi, Ravi's parallel through B₁.
-- Named mistakes: POINTS, JOINWRONG, PARWRONG, SECONDPAR, FACTOR, RAY.
+- Named mistakes: POINTS, JOINWRONG, PARWRONG, SECONDPAR, FACTOR, RAY, READBACK (added at the back-check: reads the scale factor wrongly from a drawing).
 
 ## Block D briefs
 
@@ -630,3 +630,12 @@ For a teacher to confirm from the printed book:
 - 8.3.1b q12 D (x = -3): tag FLIP kept, though the agent said NEGROOT. Turning a ratio over gives x = -3 as the only answer; keeping the negative root of the right equation gives both roots, which is option B.
 - 8.3.1c q9 A ("E₁ is the mid-point of AC"): tag WHATCONC kept, though the agent said MIDONE. The question asks what the proof shows, and a bisector is a wrong conclusion WHATCONC names.
 - 8.3.1d q9 C (3 cm): tag HALF kept, though the agent said SKIP. Both lead to 3 here (F as the mid-point of BE, or EC copied across); HALF is kept because the option needs no second length.
+
+### Block C (11 Dec 2026): tag check 172 of 180, 2 tags changed (the blind solve was done when the block was written)
+- New named mistake 8.4e READBACK (CON): reads the scale factor wrongly from a drawing (compares the new piece with the rest of the side, or takes the factor from the steps marked, not from the point the parallel goes through). Added because two options of 8.4e q12 had no mistake that leads to them; the agent said NONE for both.
+- 8.4e q12 A ("3/4, because he marked 4 steps"): tag PARWRONG to READBACK. Ravi's wrong parallel is given in the question; the option's mistake is taking the factor from the steps marked.
+- 8.4e q12 C (1/3): tag FACTOR to READBACK. 1/3 is BC′ compared with the rest, 2/(8 - 2); nothing is divided by the scale factor.
+- Description widened: 8.4a ONEANGLE now names missing the second pair of equal angles (from parallel lines or the angle sum); these are 8.4a q6 D, q7 D and q9 C, where the agent said NONE. Tags kept.
+- Description widened: 8.4e POINTS now names the product of the two numbers; this is 8.4e q1 D (12 steps for 3/4), where the agent said NONE. Tag kept.
+- Description widened: 8.4c DIFF now names finding a side by subtracting. 8.4c q8 A (8 cm): tag DIFF kept, though the agent said SIDEPAIR. Both lead to 8 here (12 - (6 - 2), or DB/AB x 12); DIFF is kept because the check line records the subtraction and the other two wrong options already carry SIDEPAIR.
+- 8.4c q9 A ("ΔABC ~ ΔXYZ, because ∠B = ∠Y"): tag SIDEPAIR kept, though the agent said ONERATIO. Option D is the "only the angle" answer; A differs from D only by the order XYZ, which comes from pairing AB with XY.
