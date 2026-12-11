@@ -1,0 +1,1032 @@
+{
+ "class": 10,
+ "subject": "Physical Science",
+ "chapter_no": 4,
+ "chapter_name": "Refraction of Light at Curved Surfaces",
+ "source": "SCERT Telangana, Physical Sciences Class X, first published 2014, 2021 impression (free distribution 2021-22), Chapter 4, pp. 60-64 and 79: the derivation of n2/v - n1/u = (n2 - n1)/R with paraxial rays, the sign convention, the plane surface (R = infinity), Example 1 (bird and fish), Example 2 (object and image at equal distances from a sphere), Example 3 (the dot at the centre of a glass sphere) and Higher Order item 7 (the swimming pool). The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "B - the curved-surface formula, the plane surface and apparent position, glass spheres",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "4.2a",
+   "seq": 4,
+   "facts_from": "pp. 60-62",
+   "name": "The formula n2/v - n1/u = (n2 - n1)/R: paraxial rays, what each letter means, the sign convention",
+   "mistakes": [
+    {
+     "code": "PS-RFC-SRF-SWAPN",
+     "short": "FORM",
+     "text": "Puts the refractive indices in the wrong places: n1 with v and n2 with u, (n1 - n2) on the right, or leaves an index out"
+    },
+    {
+     "code": "PS-RFC-SRF-USIGN",
+     "short": "FORM",
+     "text": "Gets the sign of the object distance wrong: enters u without its minus sign, treats distances against the incident light as positive, or treats the signs as optional"
+    },
+    {
+     "code": "PS-RFC-SRF-RSIGN",
+     "short": "FORM",
+     "text": "Gives R the wrong sign: takes R negative when the centre of curvature is on the side the light goes to, or positive when it is on the side the light comes from"
+    },
+    {
+     "code": "PS-RFC-SRF-READV",
+     "short": "CON",
+     "text": "Reads the sign of v the wrong way: takes a positive v as an image on the object's side or virtual, a negative v as a real image in the second medium, or reads a sign as a size"
+    },
+    {
+     "code": "PS-RFC-SRF-PARAX",
+     "short": "CON",
+     "text": "Gets paraxial rays wrong: thinks they are rays parallel to the axis or rays through C, or that the formula holds exactly for rays at any angle"
+    },
+    {
+     "code": "PS-RFC-SRF-ORIGIN",
+     "short": "CON",
+     "text": "Measures u, v or R from the centre of curvature, the focal point or the object instead of from the pole"
+    },
+    {
+     "code": "PS-RFC-SRF-ATC",
+     "short": "CON",
+     "text": "Takes the focal point (where the image of a far object forms) to be at the centre of curvature"
+    },
+    {
+     "code": "PS-RFC-SRF-RECIP",
+     "short": "CALC",
+     "text": "Makes an arithmetic slip: works with the distances instead of their reciprocals, or forgets to divide by (n2 - n1)"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In the formula n2/v - n1/u = (n2 - n1)/R, from which point are u, v and R measured?",
+     "hint": "Read the first rule of the sign convention.",
+     "opts": [
+      [
+       "From the pole P of the surface",
+       null
+      ],
+      [
+       "From the centre of curvature C",
+       "PS-RFC-SRF-ORIGIN"
+      ],
+      [
+       "From the focal point of the surface",
+       "PS-RFC-SRF-ORIGIN"
+      ],
+      [
+       "u from the object and v from the image",
+       "PS-RFC-SRF-ORIGIN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In the book's sign convention, a distance measured in the direction of the incident light is taken as",
+     "hint": "The convention looks only at the direction of the incident light.",
+     "opts": [
+      [
+       "negative",
+       "PS-RFC-SRF-USIGN"
+      ],
+      [
+       "positive only when the image is real",
+       "PS-RFC-SRF-READV"
+      ],
+      [
+       "positive",
+       null
+      ],
+      [
+       "positive only when the surface is convex",
+       "PS-RFC-SRF-RSIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The derivation of the formula uses paraxial rays. What are paraxial rays?",
+     "hint": "In the derivation, sin and tan of the angles are replaced by the angles themselves.",
+     "opts": [
+      [
+       "Rays parallel to the principal axis only",
+       "PS-RFC-SRF-PARAX"
+      ],
+      [
+       "Rays close to the principal axis, making small angles with it",
+       null
+      ],
+      [
+       "Rays that pass through the centre of curvature",
+       "PS-RFC-SRF-PARAX"
+      ],
+      [
+       "Rays at any angle; the formula is exact for all of them",
+       "PS-RFC-SRF-PARAX"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "An object is in air (n1 = 1) and the light goes into glass (n2 = 1.5) through a curved surface of radius R. Which equation is right?",
+     "hint": "n2 goes with v, n1 goes with u, and (n2 - n1) is on the right.",
+     "check": "1.5 - 1 == 0.5",
+     "opts": [
+      [
+       "1/v - 1.5/u = 0.5/R",
+       "PS-RFC-SRF-SWAPN"
+      ],
+      [
+       "1.5/v - 1/u = 1.5/R",
+       "PS-RFC-SRF-SWAPN"
+      ],
+      [
+       "1.5/v + 1/u = 0.5/R",
+       "PS-RFC-SRF-USIGN"
+      ],
+      [
+       "1.5/v - 1/u = 0.5/R",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "An object stands 30 cm in front of the pole of a curved surface, and light goes from the object towards the surface. The centre of curvature is 10 cm beyond the pole. Which value of u goes into the formula?",
+     "hint": "The object distance is measured from the pole, against the incident light.",
+     "check": "-30 < 0 and 30 + 10 == 40",
+     "opts": [
+      [
+       "u = -30 cm",
+       null
+      ],
+      [
+       "u = +30 cm",
+       "PS-RFC-SRF-USIGN"
+      ],
+      [
+       "u = -40 cm, measured from the centre of curvature",
+       "PS-RFC-SRF-ORIGIN"
+      ],
+      [
+       "u = +30 cm, because a real object always has a positive distance",
+       "PS-RFC-SRF-USIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A glass block (n = 1.5) has a convex surface whose centre of curvature is 10 cm inside the glass. An object in air is 30 cm in front of the pole. Where is the image, and is it real?",
+     "hint": "R = +10 cm and u = -30 cm. Solve 1.5/v = 0.5/10 + 1/u.",
+     "check": "isclose(1.5/90 - 1/(-30), 0.5/10) and isclose(1.5/18 - 1/30, 0.5/10) and isclose(1.5/(-18) - 1/(-30), 0.5/(-10))",
+     "opts": [
+      [
+       "18 cm inside the glass; real",
+       "PS-RFC-SRF-USIGN"
+      ],
+      [
+       "18 cm in front of the surface, in air; virtual",
+       "PS-RFC-SRF-RSIGN"
+      ],
+      [
+       "90 cm inside the glass; real",
+       null
+      ],
+      [
+       "90 cm in front of the surface, in air; virtual",
+       "PS-RFC-SRF-READV"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Rays parallel to the principal axis travel in air and enter glass (n = 1.5) through a convex surface whose centre of curvature is 10 cm inside the glass. Where do they meet?",
+     "hint": "Far object: 1/u = 0. Then 1.5/v = 0.5/10.",
+     "check": "isclose(1.5/30, 0.5/10) and isclose(1/20, 0.5/10) and isclose(1.5/(-30), 0.5/(-10))",
+     "opts": [
+      [
+       "20 cm inside the glass",
+       "PS-RFC-SRF-SWAPN"
+      ],
+      [
+       "30 cm inside the glass",
+       null
+      ],
+      [
+       "10 cm inside the glass, at the centre of curvature",
+       "PS-RFC-SRF-ATC"
+      ],
+      [
+       "30 cm in front of the surface, in air",
+       "PS-RFC-SRF-RSIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "For light going from air into glass, a student finds v = -18 cm. What does this tell her?",
+     "hint": "Negative means measured against the incident light.",
+     "opts": [
+      [
+       "The image is 18 cm from the pole inside the glass, so it is real",
+       "PS-RFC-SRF-READV"
+      ],
+      [
+       "The image is 18 cm from the centre of curvature",
+       "PS-RFC-SRF-ORIGIN"
+      ],
+      [
+       "The image is smaller than the object",
+       "PS-RFC-SRF-READV"
+      ],
+      [
+       "The image is 18 cm from the pole on the same side as the object, in air, so it is virtual",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A glass block (n = 1.5) has a concave surface whose centre of curvature is 10 cm in front of it, in air. An object in air is 30 cm in front of the pole. What is v?",
+     "hint": "Here R = -10 cm, because C is on the side the light comes from.",
+     "check": "isclose(1.5/(-18) - 1/(-30), 0.5/(-10)) and isclose(1.5/90 - 1/(-30), 0.5/10) and isclose(1.5/(-90) - 1/30, 0.5/(-10)) and isclose(1/(-12) - 1/(-30), 0.5/(-10))",
+     "opts": [
+      [
+       "v = -18 cm",
+       null
+      ],
+      [
+       "v = +90 cm",
+       "PS-RFC-SRF-RSIGN"
+      ],
+      [
+       "v = -90 cm",
+       "PS-RFC-SRF-USIGN"
+      ],
+      [
+       "v = -12 cm",
+       "PS-RFC-SRF-SWAPN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A glass block (n = 1.5) has a convex surface with its centre of curvature 10 cm inside the glass. Where must an object in air be placed so that the refracted rays travel parallel inside the glass (image at infinity)?",
+     "hint": "Put 1.5/v = 0 and solve -1/u = 0.5/10.",
+     "check": "isclose(-1/(-20), 0.5/10) and isclose(-1.5/(-30), 0.5/10)",
+     "opts": [
+      [
+       "30 cm in front of the pole, in air",
+       "PS-RFC-SRF-SWAPN"
+      ],
+      [
+       "10 cm in front of the pole, the same distance as the centre of curvature",
+       "PS-RFC-SRF-ATC"
+      ],
+      [
+       "20 cm inside the glass",
+       "PS-RFC-SRF-USIGN"
+      ],
+      [
+       "20 cm in front of the pole, in air",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Light goes from air into glass (n = 1.5) through a convex surface with R = +10 cm. The object is 30 cm in front. Raju puts u = +30 cm and gets v = 18 cm. Sita puts u = -30 cm and gets v = 90 cm. Who is right?",
+     "hint": "Is the object distance measured along or against the incident light?",
+     "check": "isclose(1.5/90 - 1/(-30), 0.5/10) and isclose(1.5/18 - 1/30, 0.5/10)",
+     "opts": [
+      [
+       "Raju: an object distance is always positive",
+       "PS-RFC-SRF-USIGN"
+      ],
+      [
+       "Sita: the object distance is against the incident light, so u is negative",
+       null
+      ],
+      [
+       "Both: the sign does not matter, only the size of u",
+       "PS-RFC-SRF-USIGN"
+      ],
+      [
+       "Neither: u must be measured from the centre of curvature, so u = -40 cm",
+       "PS-RFC-SRF-ORIGIN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "An object in air is 40 cm in front of a curved glass surface (n = 1.5). A real image forms 60 cm inside the glass. What is the radius of curvature, and where is the centre of curvature?",
+     "hint": "Find (n2 - n1)/R = 1.5/60 - 1/(-40), then divide 0.5 by it.",
+     "check": "isclose(1.5/60 - 1/(-40), 0.5/10) and isclose(1.5/60 - 1/40, 0) and isclose(1/(1.5/60 + 1/40), 20)",
+     "opts": [
+      [
+       "20 cm, with C inside the glass",
+       "PS-RFC-SRF-RECIP"
+      ],
+      [
+       "There is none: the surface must be flat",
+       "PS-RFC-SRF-USIGN"
+      ],
+      [
+       "10 cm, with C inside the glass",
+       null
+      ],
+      [
+       "10 cm, with C in front of the surface, in air",
+       "PS-RFC-SRF-RSIGN"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.2b",
+   "seq": 5,
+   "facts_from": "pp. 61-63, 79",
+   "name": "A plane surface (R = infinity) and apparent position: Example 1 (the bird and the fish); Higher Order item 7 (the swimming pool)",
+   "mistakes": [
+    {
+     "code": "PS-RFC-PLN-FLIP",
+     "short": "FORM",
+     "text": "Divides by n where the plane-surface formula multiplies, or multiplies where it divides (y = x/n for the bird seen from water, or real depth x n for a coin seen from air)"
+    },
+    {
+     "code": "PS-RFC-PLN-RZERO",
+     "short": "FORM",
+     "text": "Takes R = 0 (or 1) for a plane surface instead of R = infinity, so (n2 - n1)/R does not drop out"
+    },
+    {
+     "code": "PS-RFC-PLN-SAME",
+     "short": "CON",
+     "text": "Thinks a flat surface does not change where an object appears, because it is not curved"
+    },
+    {
+     "code": "PS-RFC-PLN-SPEED",
+     "short": "CON",
+     "text": "Thinks the bird's apparent speed is the same as (or slower than) its real speed, not seeing that every apparent distance is n times the real one"
+    },
+    {
+     "code": "PS-RFC-PLN-SIDE",
+     "short": "CON",
+     "text": "Puts the image formed by a plane surface in the other medium, or calls it real, instead of virtual on the object's own side"
+    },
+    {
+     "code": "PS-RFC-PLN-DIR",
+     "short": "CON",
+     "text": "Judges nearer and farther the wrong way: thinks something in air looks nearer from under water, or something under water looks deeper from the air"
+    },
+    {
+     "code": "PS-RFC-PLN-ORIGIN",
+     "short": "CALC",
+     "text": "Measures from the observer or from the image instead of from the surface, or adds or leaves out the wrong distance (such as the observer's own depth)"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "For a plane surface, the book takes the radius of curvature R as",
+     "hint": "A flat surface is part of a sphere of endless size.",
+     "opts": [
+      [
+       "zero, so (n2 - n1)/R becomes very large",
+       "PS-RFC-PLN-RZERO"
+      ],
+      [
+       "infinity, so (n2 - n1)/R becomes zero",
+       null
+      ],
+      [
+       "infinity, so the formula gives v = u and nothing seems to move",
+       "PS-RFC-PLN-SAME"
+      ],
+      [
+       "1, so the formula becomes n2/v - n1/u = n2 - n1",
+       "PS-RFC-PLN-RZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In Example 1, a bird flies straight down at a steady speed towards a pond, and a fish directly below watches it. To the fish, the bird appears",
+     "hint": "The book's answer is options (a) and (c).",
+     "opts": [
+      [
+       "closer than it really is, and moving faster",
+       "PS-RFC-PLN-DIR"
+      ],
+      [
+       "farther than it really is, but moving slower",
+       "PS-RFC-PLN-SPEED"
+      ],
+      [
+       "farther than it really is, and moving faster than it really is",
+       null
+      ],
+      [
+       "at its real distance and its real speed",
+       "PS-RFC-PLN-SAME"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why does the bird look farther away to the fish in Example 1?",
+     "hint": "The book finds y = nx with n1 = 1 and n2 = n.",
+     "opts": [
+      [
+       "Because the apparent distance is y = nx, and n for water is greater than 1",
+       null
+      ],
+      [
+       "Because the apparent distance is y = x/n",
+       "PS-RFC-PLN-FLIP"
+      ],
+      [
+       "Because the image of the bird forms inside the water, behind the fish",
+       "PS-RFC-PLN-SIDE"
+      ],
+      [
+       "Because R is zero for a plane surface",
+       "PS-RFC-PLN-RZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A bird is 2 m above the surface of a pond. Take the refractive index of water as 4/3. How high above the surface does the bird appear to a fish below?",
+     "hint": "Use y = nx from Example 1.",
+     "check": "isclose(4/3*2, 8/3) and isclose(2/(4/3), 1.5)",
+     "opts": [
+      [
+       "1.5 m",
+       "PS-RFC-PLN-FLIP"
+      ],
+      [
+       "2 m",
+       "PS-RFC-PLN-SAME"
+      ],
+      [
+       "About 2.67 m below the surface, in the water",
+       "PS-RFC-PLN-SIDE"
+      ],
+      [
+       "About 2.67 m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Seen by a fish in the water, where does the image of a bird in the air form?",
+     "hint": "With u and v both negative in Example 1, which side is the image on?",
+     "opts": [
+      [
+       "In the water, near the fish; it is a real image",
+       "PS-RFC-PLN-SIDE"
+      ],
+      [
+       "On the bird's own side of the surface, in the air; it is a virtual image",
+       null
+      ],
+      [
+       "At the bird's actual place",
+       "PS-RFC-PLN-SAME"
+      ],
+      [
+       "In the air, but nearer to the surface than the bird",
+       "PS-RFC-PLN-DIR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A coin lies 60 cm deep in water (refractive index 4/3) and is seen from straight above. Using n2/v = n1/u with n1 = 4/3 (water) and n2 = 1 (air), how deep does the coin appear?",
+     "hint": "1/v = (4/3)/u, so v = 3u/4.",
+     "check": "isclose(60*3/4, 45) and isclose(60*4/3, 80)",
+     "opts": [
+      [
+       "80 cm",
+       "PS-RFC-PLN-FLIP"
+      ],
+      [
+       "60 cm",
+       "PS-RFC-PLN-SAME"
+      ],
+      [
+       "45 cm, and the image is real: it could be caught on a screen",
+       "PS-RFC-PLN-SIDE"
+      ],
+      [
+       "45 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A bird dives straight down towards a pond at 3 m/s. Take the refractive index of water as 4/3. At what speed does the bird appear to move to a fish directly below?",
+     "hint": "Every apparent distance is n times the real one, so every change is too.",
+     "check": "isclose(4/3*3, 4) and isclose(3/(4/3), 2.25)",
+     "opts": [
+      [
+       "4 m/s",
+       null
+      ],
+      [
+       "2.25 m/s",
+       "PS-RFC-PLN-FLIP"
+      ],
+      [
+       "3 m/s: the bird looks farther, but its speed looks the same",
+       "PS-RFC-PLN-SPEED"
+      ],
+      [
+       "3 m/s: a flat surface does not change what is seen",
+       "PS-RFC-PLN-SAME"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "You are under water near the edge of a swimming pool, and a friend stands on the edge (Higher Order item 7). Does your friend look taller or shorter than usual?",
+     "hint": "Use what Example 1 found for things in air seen from water.",
+     "opts": [
+      [
+       "Shorter, because things in the air look nearer from under water",
+       "PS-RFC-PLN-DIR"
+      ],
+      [
+       "The same height, because the water surface is flat",
+       "PS-RFC-PLN-SAME"
+      ],
+      [
+       "Taller, because heights above the water seem multiplied by n",
+       null
+      ],
+      [
+       "Shorter, because heights above the water seem divided by n",
+       "PS-RFC-PLN-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In Example 1 the book puts n1 = 1 (air), n2 = n (water) and u = -x into n2/v - n1/u = 0. What does it get for v?",
+     "hint": "n/v = 1/u, so v = nu.",
+     "check": "isclose(4/3*(-3), -4) and isclose(-3/(4/3), -2.25)",
+     "opts": [
+      [
+       "v = -x/n",
+       "PS-RFC-PLN-FLIP"
+      ],
+      [
+       "v = -nx",
+       null
+      ],
+      [
+       "v = +nx",
+       "PS-RFC-PLN-SIDE"
+      ],
+      [
+       "v = -x",
+       "PS-RFC-PLN-SAME"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A fish is 1 m below the surface of a pond. A bird is 3 m above the surface. Take the refractive index of water as 4/3. How far above the fish does the bird appear to be?",
+     "hint": "First find how high above the surface the bird appears. Then add the fish's own depth.",
+     "check": "isclose(4/3*3 + 1, 5) and isclose(3/(4/3) + 1, 3.25) and 3 + 1 == 4",
+     "opts": [
+      [
+       "5 m",
+       null
+      ],
+      [
+       "4 m, the bird's apparent height above the surface",
+       "PS-RFC-PLN-ORIGIN"
+      ],
+      [
+       "3.25 m",
+       "PS-RFC-PLN-FLIP"
+      ],
+      [
+       "4 m, because 3 m + 1 m and the surface changes nothing",
+       "PS-RFC-PLN-SAME"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A coin lies 60 cm deep in water (refractive index 4/3) and is seen from straight above. Anil says it looks deeper than it really is. Bala says it looks shallower. Who is right, and how deep does the coin look?",
+     "hint": "Put n1 = 4/3 and n2 = 1 into n2/v = n1/u.",
+     "check": "isclose(60/(4/3), 45) and isclose(60*4/3, 80) and 60 - 45 == 15",
+     "opts": [
+      [
+       "Neither; it looks 60 cm deep",
+       "PS-RFC-PLN-SAME"
+      ],
+      [
+       "Anil; about 80 cm",
+       "PS-RFC-PLN-FLIP"
+      ],
+      [
+       "Bala; about 15 cm, from the coin up to its image",
+       "PS-RFC-PLN-ORIGIN"
+      ],
+      [
+       "Bala; about 45 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Seen from straight above, a coin at the bottom of a tank of water (refractive index 4/3) appears to be 30 cm deep. How deep is the water really?",
+     "hint": "Work backwards: the apparent depth is the real depth divided by n.",
+     "check": "isclose(30*4/3, 40) and isclose(30*3/4, 22.5) and 40 - 30 == 10",
+     "opts": [
+      [
+       "22.5 cm",
+       "PS-RFC-PLN-FLIP"
+      ],
+      [
+       "30 cm",
+       "PS-RFC-PLN-SAME"
+      ],
+      [
+       "40 cm",
+       null
+      ],
+      [
+       "10 cm, the distance from the image down to the coin",
+       "PS-RFC-PLN-ORIGIN"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.2c",
+   "seq": 6,
+   "facts_from": "pp. 63-64",
+   "name": "Glass spheres: Example 2 (object at x = R/(n - 1), image at the same distance beyond) and Example 3 (the dot at the centre)",
+   "mistakes": [
+    {
+     "code": "PS-RFC-SPH-RSIGN",
+     "short": "FORM",
+     "text": "Gives a surface's radius the wrong sign: +R for the far surface the light leaves through (its centre is on the side the light comes from), or -R for the first surface (its centre is on the side the light goes to)"
+    },
+    {
+     "code": "PS-RFC-SPH-INDEX",
+     "short": "FORM",
+     "text": "Uses the indices the wrong way: n in place of (n - 1), (n - 1) upside down, n put with u at the first surface, or n1 = 1 on the glass side for light leaving the sphere"
+    },
+    {
+     "code": "PS-RFC-SPH-PARALLEL",
+     "short": "CON",
+     "text": "Does not see that an image at the same distance beyond the sphere means the rays cross the middle parallel to the axis (v = infinity for the first surface), or stops after the first surface"
+    },
+    {
+     "code": "PS-RFC-SPH-DEPN",
+     "short": "CON",
+     "text": "Thinks the dot at the centre appears nearer or farther, or that where it appears depends on the refractive index"
+    },
+    {
+     "code": "PS-RFC-SPH-ORIGIN",
+     "short": "CALC",
+     "text": "Measures from the centre of the sphere instead of from the pole of the surface, or uses the diameter for the radius"
+    },
+    {
+     "code": "PS-RFC-SPH-REFRCENTRE",
+     "short": "CON",
+     "text": "Gets the bending of rays from inside a sphere wrong: thinks rays from the centre bend as they leave (they travel along radii, which are normals), or that rays from any other point inside also leave without bending"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In Example 3 a small dot is at the centre of a glass sphere. Seen from outside, the dot appears",
+     "hint": "The book's answer does not use the value of n.",
+     "opts": [
+      [
+       "at its actual position",
+       null
+      ],
+      [
+       "nearer to the viewer than it is",
+       "PS-RFC-SPH-DEPN"
+      ],
+      [
+       "farther from the viewer than it is",
+       "PS-RFC-SPH-DEPN"
+      ],
+      [
+       "at a place that depends on the refractive index of the glass",
+       "PS-RFC-SPH-DEPN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why is the dot at the centre of a glass sphere seen at its actual place?",
+     "hint": "What is a line from the centre of a sphere to its surface?",
+     "opts": [
+      [
+       "Rays from the centre bend away from the normal as they leave, and then bend back",
+       "PS-RFC-SPH-REFRCENTRE"
+      ],
+      [
+       "Because the glass has n = 1.5; glass with another n would show it elsewhere",
+       "PS-RFC-SPH-DEPN"
+      ],
+      [
+       "Every ray from the centre travels along a radius, which is the normal to the surface, so it comes out without bending",
+       null
+      ],
+      [
+       "Rays from the centre bend towards the normal by just the right amount",
+       "PS-RFC-SPH-REFRCENTRE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In Example 2 a point object is placed so that a real image forms at the same distance beyond the far side of a sphere of radius R and refractive index n. How far is the object from the first surface?",
+     "hint": "The book's answer has (n - 1) in it.",
+     "opts": [
+      [
+       "x = R/n",
+       "PS-RFC-SPH-INDEX"
+      ],
+      [
+       "x = R(n - 1)",
+       "PS-RFC-SPH-INDEX"
+      ],
+      [
+       "x = 2R, the diameter",
+       "PS-RFC-SPH-ORIGIN"
+      ],
+      [
+       "x = R/(n - 1)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Using Example 2, a glass sphere has radius 10 cm and refractive index 1.5. How far from the first surface must the object be?",
+     "hint": "x = R/(n - 1).",
+     "check": "isclose(10/(1.5-1), 20) and isclose(10/1.5, 20/3) and isclose(10*0.5, 5)",
+     "opts": [
+      [
+       "About 6.7 cm",
+       "PS-RFC-SPH-INDEX"
+      ],
+      [
+       "20 cm",
+       null
+      ],
+      [
+       "5 cm",
+       "PS-RFC-SPH-INDEX"
+      ],
+      [
+       "30 cm, from the centre",
+       "PS-RFC-SPH-ORIGIN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In Example 2 the book puts v = infinity for the first surface. Why?",
+     "hint": "The image is at the same distance from the second surface as the object is from the first.",
+     "opts": [
+      [
+       "The set-up is the same on both sides, so the rays must cross the middle of the sphere parallel to the axis",
+       null
+      ],
+      [
+       "The rays inside meet at the centre of the sphere",
+       "PS-RFC-SPH-PARALLEL"
+      ],
+      [
+       "The object is at the centre of curvature of the first surface",
+       "PS-RFC-SPH-PARALLEL"
+      ],
+      [
+       "For a sphere, v is always infinite at the first surface",
+       "PS-RFC-SPH-PARALLEL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A dot is at the centre of a glass sphere of radius 6 cm and refractive index 1.5. For the light leaving the sphere, n1 = 1.5, n2 = 1, u = -6 cm and R = -6 cm. What is v?",
+     "hint": "Solve 1/v - 1.5/(-6) = (1 - 1.5)/(-6).",
+     "check": "isclose(1/(-6) - 1.5/(-6), (1-1.5)/(-6)) and isclose(1/(-3) - 1.5/(-6), (1-1.5)/6) and isclose(6/1.5, 4)",
+     "opts": [
+      [
+       "v = -3 cm",
+       "PS-RFC-SPH-RSIGN"
+      ],
+      [
+       "v = -4 cm, the radius divided by 1.5",
+       "PS-RFC-SPH-DEPN"
+      ],
+      [
+       "v = -6 cm: the dot is seen at the centre",
+       null
+      ],
+      [
+       "v = -12 cm, the diameter",
+       "PS-RFC-SPH-ORIGIN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A point object is 24 cm from the surface of a glass sphere of radius 12 cm and refractive index 1.5, on a line through the centre. Where is the final image?",
+     "hint": "Check x = R/(n - 1) first. If it fits, use the book's result for Example 2.",
+     "check": "isclose(12/(1.5-1), 24) and isclose(12/1.5, 8) and 24 + 12 == 36",
+     "opts": [
+      [
+       "At infinity: the rays leave the sphere parallel",
+       "PS-RFC-SPH-PARALLEL"
+      ],
+      [
+       "36 cm beyond the far surface",
+       "PS-RFC-SPH-ORIGIN"
+      ],
+      [
+       "8 cm beyond the far surface",
+       "PS-RFC-SPH-INDEX"
+      ],
+      [
+       "24 cm beyond the far surface; real",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Does the result of Example 3 (the dot at the centre) depend on the refractive index of the sphere?",
+     "hint": "Look at the last line of the book's answer.",
+     "opts": [
+      [
+       "Yes: the larger n is, the nearer the dot looks",
+       "PS-RFC-SPH-DEPN"
+      ],
+      [
+       "No: the dot is seen at the centre for any refractive index",
+       null
+      ],
+      [
+       "Yes: it is true only for n = 1.5",
+       "PS-RFC-SPH-DEPN"
+      ],
+      [
+       "No, because the rays from the centre bend as they leave, by an amount that cancels out for every n",
+       "PS-RFC-SPH-REFRCENTRE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For the first surface in Example 2 the book uses u = -x, v = infinity, n1 = 1, n2 = n and radius +R. Which equation does that give?",
+     "hint": "n2/v - n1/u = (n2 - n1)/R with n/infinity = 0.",
+     "check": "isclose(1/20, (1.5-1)/10) and isclose(1/(20/3), 1.5/10)",
+     "opts": [
+      [
+       "1/x = (n - 1)/R",
+       null
+      ],
+      [
+       "1/x = n/R",
+       "PS-RFC-SPH-INDEX"
+      ],
+      [
+       "1/x = (n - 1)/(-R)",
+       "PS-RFC-SPH-RSIGN"
+      ],
+      [
+       "n/x = (n - 1)/R",
+       "PS-RFC-SPH-INDEX"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A small dot is inside a glass sphere (n = 1.5, radius 10 cm), 5 cm from the near surface along a line through the centre. Seen from outside through that surface, how far behind the surface does it appear? (Light leaves the glass: n1 = 1.5, n2 = 1, u = -5 cm, R = -10 cm.)",
+     "hint": "Solve 1/v - 1.5/(-5) = (1 - 1.5)/(-10).",
+     "check": "isclose(1/(-4) - 1.5/(-5), (1-1.5)/(-10)) and isclose(1/(-20/7) - 1.5/(-5), (1-1.5)/10) and isclose(1.5/(-6) - 1/(-5), (1.5-1)/(-10))",
+     "opts": [
+      [
+       "About 2.9 cm",
+       "PS-RFC-SPH-RSIGN"
+      ],
+      [
+       "5 cm: rays from inside a sphere come out without bending",
+       "PS-RFC-SPH-REFRCENTRE"
+      ],
+      [
+       "4 cm",
+       null
+      ],
+      [
+       "6 cm",
+       "PS-RFC-SPH-INDEX"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi says the dot at the centre of a sphere appears at the centre only because the book's sphere is ordinary glass. Sita says it appears at the centre for any transparent sphere, because rays from the centre leave along normals. Who is right?",
+     "hint": "Try n = 2 in 1/v - n/(-R) = (1 - n)/(-R).",
+     "check": "isclose(1/(-6) - 2/(-6), (1-2)/(-6)) and isclose(1/(-6) - 1.5/(-6), (1-1.5)/(-6))",
+     "opts": [
+      [
+       "Ravi",
+       "PS-RFC-SPH-DEPN"
+      ],
+      [
+       "Neither: the dot always looks nearer, as a coin in water does",
+       "PS-RFC-SPH-DEPN"
+      ],
+      [
+       "Sita, but only because the rays bend by equal amounts on both sides of the sphere",
+       "PS-RFC-SPH-REFRCENTRE"
+      ],
+      [
+       "Sita",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Example 2 with a sphere of radius 10 cm and n = 1.5: Amar puts the object 20 cm from the first surface. Bina puts it about 6.7 cm away. Chandu puts it 30 cm away. Who is right?",
+     "hint": "x = R/(n - 1) is measured from the first surface.",
+     "check": "isclose(10/0.5, 20) and isclose(10/1.5, 20/3) and 20 + 10 == 30",
+     "opts": [
+      [
+       "Bina",
+       "PS-RFC-SPH-INDEX"
+      ],
+      [
+       "Amar",
+       null
+      ],
+      [
+       "Chandu",
+       "PS-RFC-SPH-ORIGIN"
+      ],
+      [
+       "None of them: the rays leave the first surface parallel, so no real image forms beyond the sphere",
+       "PS-RFC-SPH-PARALLEL"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

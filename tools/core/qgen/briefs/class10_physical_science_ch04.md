@@ -64,9 +64,9 @@ multiple choice items or most exercises. Every figure is a drawing the online co
 | A | 1 | 4.1a | A curved refracting surface: Activity 1 (the tumbler of water), centre of curvature, pole, principal axis, the normal at a point (pp. 57-58) | 12 questions drafted |
 | A | 2 | 4.1b | Rules for a ray at a curved surface: towards or away from the normal, no deviation along the normal (pp. 58-61) | 12 questions drafted |
 | A | 3 | 4.1c | Rays parallel to the axis: the four cases and the focal point (pp. 59-60) | 12 questions drafted |
-| B | 4 | 4.2a | The formula n2/v - n1/u = (n2 - n1)/R: paraxial rays, what each letter means, the sign convention (pp. 60-62) | to do |
-| B | 5 | 4.2b | A plane surface (R = infinity) and apparent position: Example 1 (bird and fish); HOT item 7 (the swimming pool) (pp. 62-63) | to do |
-| B | 6 | 4.2c | Glass spheres: Example 2 (x = R/(n - 1)), Example 3 (the dot at the centre) and similar numbers (pp. 63-64) | to do |
+| B | 4 | 4.2a | The formula n2/v - n1/u = (n2 - n1)/R: paraxial rays, what each letter means, the sign convention (pp. 60-62) | 12 questions drafted |
+| B | 5 | 4.2b | A plane surface (R = infinity) and apparent position: Example 1 (bird and fish); HOT item 7 (the swimming pool) (pp. 62-63) | 12 questions drafted |
+| B | 6 | 4.2c | Glass spheres: Example 2 (x = R/(n - 1)), Example 3 (the dot at the centre) and similar numbers (pp. 63-64) | 12 questions drafted |
 | C | 7 | 4.3a | What a lens is and its six kinds; converging and diverging (p. 64; MCQ 1) | to do |
 | C | 8 | 4.3b | Lens terms: C1, C2, R1, R2, principal axis, optic centre, two foci, focal length, focal plane (pp. 65, 67) | to do |
 | C | 9 | 4.4a | The four rules for rays through a lens; drawing an image with two rays (pp. 66-67; Examples 4, 5 in words) | to do |
@@ -138,3 +138,56 @@ For a teacher (A PERSON MUST LOOK):
    diminished, but the book leaves the real-or-virtual question open, so it is not asked.
 6. Questions that show each other's answers must not share a quiz: 4.1a q2 and q8 (the principal axis is CP); 4.1c q3,
    q4, q5 and q6 (the four cases); 4.1b q2, q3 and q9 (a ray along the normal or the axis is not deviated).
+
+## Block B briefs
+
+Textbook facts used (pp. 60-64, 79): the derivation starts from Snell's law, uses paraxial rays (close to the axis; sin
+and tan of the small angles replaced by the angles; N replaced by P) and gives n1/PO + n2/PI = (n2 - n1)/PC; the sign
+convention (distances from the pole, along the incident light positive, against it negative, heights above the axis
+positive) turns it into n2/v - n1/u = (n2 - n1)/R; for a plane surface R is infinity and n2/v - n1/u = 0, with u and v
+measured from the surface (pp. 60-62). Example 1: n1 = 1, n2 = n, u = -x, v = -y gives y = nx; the bird looks
+farther and faster, answers (a) and (c) (pp. 62-63). Example 2: v = infinity for the first surface, u = -x, x = R/(n - 1)
+(p. 63). Example 3: n1 = n, n2 = 1, u = -R, radius -R, v = -R, whatever n is (pp. 63-64). Higher Order item 7: the
+friend on the edge of the swimming pool seen from under water (p. 79; no printed answer).
+
+Core ideas and must-knows:
+- 4.2a: n2 goes with v and n1 with u; all distances from the pole; an object in front has a negative u; R is positive
+  when C is on the side the light goes to; a positive v is an image in the second medium (real), a negative v is on the
+  object's side (virtual); the formula holds for paraxial rays.
+- 4.2b: R = infinity makes the right side zero, so n2/v = n1/u; something in air seen from water looks n times as far
+  (and moves n times as fast); something in water seen from air looks 1/n times as deep; the image is virtual, on the
+  object's own side.
+- 4.2c: Example 2's object at x = R/(n - 1) works because the rays cross the sphere parallel to the axis; Example 3's
+  dot looks to be at the centre because rays from the centre go out along normals, for any n; a point inside that is
+  not at the centre does look displaced.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch04_blockB.json` (8 for 4.2a, 7 for 4.2b, 6 for
+4.2c), each with its detailed code and the Physical Science short code.
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 104 of 108; all 4 worked out:
+- 4.2a q5 D ("u = +30 cm, because a real object always has a positive distance") retagged from READV to USIGN: it is
+  about the sign of u, and READV is about v.
+- 4.2a q9 D (v = -10 cm, from putting 1.5 with u and 1 with v) was tagged NONE by two agents; it is replaced by
+  v = -12 cm (the 1.5 in front of v left out), which a fourth agent tagged SWAPN.
+- 4.2c q5 C rewritten twice and now tagged PARALLEL (a wrong reason for v = infinity), as two agents tagged it.
+- 4.2c q10 B ("5 cm: rays from inside a sphere come out without bending") was tagged NONE: the REFRCENTRE mistake now
+  covers both ways round (rays from the centre bend, or rays from any other point do not).
+- Also from the agents: 4.2c q9 had two options that were the same equation ((n - 1)/(-R) = (1 - n)/R), now
+  n/x = (n - 1)/R; 4.2a q4 B now leaves an index out instead of matching both SWAPN and RSIGN; 4.2b q11 and 4.2c q12
+  no longer give the right answer's reasoning in the stem; 4.2b q12 D is now 10 cm (image to coin); 4.2c q8 D now says
+  plainly that the rays bend; the RSIGN and INDEX descriptions in 4.2c were widened to cover the first surface.
+- The ten changed questions were solved and tagged again by a third agent (10 of 10; the two it questioned were fixed),
+  and the last two by a fourth (2 of 2; 6 of 6). Kept with a reason: 4.2a q9 B (v = +90 cm) is tagged RSIGN; putting
+  (n1 - n2) on the right (SWAPN) gives the same number. 4.2a q5 B and D are both u = +30 cm (USIGN), D with a reason.
+
+For a teacher (A PERSON MUST LOOK):
+1. The refractive index of water, 4/3, is ours; the book uses n for water in Example 1. Every number in Block B is ours
+   except n = 1.5 for glass.
+2. The book's examples on a plane surface are about an object in air seen from water. 4.2b q6, q11 and q12 use the same
+   formula the other way (a coin in water seen from air, n1 = 4/3, n2 = 1); the book does not work such an example.
+3. 4.2b q8 answers Higher Order item 7 ("taller"), for which no answer is printed; it holds for a friend seen nearly
+   straight up, as in Example 1.
+4. 4.2c q10 (a dot 5 cm inside a sphere, not at the centre) goes one step past Example 3 with the same formula.
+5. 4.2a q6, q7, q9, q10 and q12 use our own surface (R = 10 cm, n = 1.5); the book's own examples are Examples 1 to 3.
+6. Questions that show each other's answers must not share a quiz: 4.2a q6 and q11 (v = 90 cm); 4.2c q3, q4 and q12
+   (x = R/(n - 1) = 20 cm); 4.2c q1, q8 and q11 (Example 3 does not depend on n); 4.2b q6 and q11 (45 cm).
