@@ -582,3 +582,12 @@ For a teacher to confirm from the printed book:
 - Description widened: 7.7a RATIO now names thinking the ratio changes from triangle to triangle; this is 7.7a q2 D ("each median in a different ratio"), where the agent said NONE. Tag kept: the question asks only for the ratio, so every wrong option is this one mistake.
 - Description widened: 7.7a BACK now names forgetting to double a mid-point (not only to treble a centroid) before taking away a known point; this is 7.7a q12 A (C = D - B = (-2, -2)), where the agent said NONE. Tag kept.
 - Description widened: 7.7b NAME now names equal diagonals, or two equal sides next to each other, taken to prove a parallelogram; these are 7.7b q1 A and B, where the agent said NONE. Tags kept.
+
+### Block E (11 Dec 2026): tag check 136 of 144, 7 options or tags changed (the blind solve was done when the block was written)
+- 7.8a q3 D ("the coordinates must first be made positive"): tag SIGN to NOABS. It misreads what the | | does; no sign slip inside a bracket is involved. NOABS's description now names this.
+- 7.8a q7 C: option "3.5 square units" (the minus of x₂ = -1 dropped, which gives the same bracket as writing x₂(y₁ - y₃), so SIGN and CYCLE both led to it) replaced by "7.5 square units" (SIGN only: -4 - 3 worked out as -1). Check line changed to match.
+- 7.8b q7 A ("2 square units; ratio 1 : 2"): tag NOHALF to RATIO. It takes the mid-point triangle as half of the whole (4); leaving out the ½ for the small triangle only also gives it, but the ratio is what the option states.
+- 7.8b q7 B: option "1 square unit; ratio 1 : 2 (the whole triangle is 2)" (a sign slip and taking the ½ twice both gave it) replaced by "2 square units; ratio 1 : 4 (the whole triangle is 8)" (NOHALF: the ½ left out of both triangles). Check line changed to match.
+- 7.8.1a q11 A: option "Right" (no named mistake leads to a bracket of 0) replaced by "Wrong: the bracket is 14 - 32 + 4 = -14, so the area is 7 square units" (SIGN: the minus of -2 lost). Check line changed to match.
+- 7.8.2a q5 C and D: options "the longest side, used as the base" and "the side opposite the largest angle" (no named mistake) replaced by "a third of the perimeter, (a + b + c)/3" (NOHALFS) and "half the product of two sides, ab/2" (AREAFORM).
+- Description widened: 7.8a BASEHT now names the sum of the x-coordinates times the sum of the y-coordinates; this is 7.8a q2 D, where the agent said NONE. Tag kept.
