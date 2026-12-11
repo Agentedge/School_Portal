@@ -25,12 +25,12 @@
     {
      "code": "TRIG-ONE-WRONGRAT",
      "short": "CON",
-     "text": "Uses the wrong pair of sides for the ratio asked (for example gives cos for sin, or cosec for sec)"
+     "text": "Uses the wrong pair of sides for the ratio asked, giving a different ratio (for example cos for sin, or tan for sin)"
     },
     {
      "code": "TRIG-ONE-NOFLIP",
      "short": "SE",
-     "text": "Gives a reciprocal ratio (cosec, sec, cot) without turning the fraction over"
+     "text": "Gets a ratio upside down: gives a reciprocal ratio (cosec, sec, cot) without turning the fraction over, or turns over a ratio that should not be (sin as hypotenuse ÷ opposite, tan as adjacent ÷ opposite)"
     },
     {
      "code": "TRIG-ONE-COEF",
@@ -186,7 +186,7 @@
       ],
       [
        "sin A = 5/13 and tan A = 12/5",
-       "TRIG-ONE-SWAP"
+       "TRIG-ONE-NOFLIP"
       ],
       [
        "sin A = 5/12 and tan A = 5/13",
@@ -278,7 +278,7 @@
      "opts": [
       [
        "8/17, 8/15, 17/8",
-       "TRIG-ONE-WRONGRAT"
+       "TRIG-ONE-SWAP"
       ],
       [
        "15/17, 15/8, 15/17",
@@ -369,12 +369,12 @@
     {
      "code": "TRIG-EXP-SWAPSC",
      "short": "CON",
-     "text": "Uses the wrong ratio for an angle: mixes sin and cos, or takes sin C = sin A for the two acute angles of one triangle"
+     "text": "Uses the wrong ratio for an angle of the triangle: gives sin for cos, or takes sin C = sin A for the two acute angles of one triangle (a swap that comes from reading cot as tan is COTINV)"
     },
     {
      "code": "TRIG-EXP-ADDFRAC",
      "short": "CE",
-     "text": "Adds fractions by adding the numerators and adding the denominators"
+     "text": "Adds fractions by adding the numerators and adding the denominators (9/25 + 16/25 taken as 25/50)"
     },
     {
      "code": "TRIG-EXP-COTINV",
@@ -717,7 +717,7 @@
     {
      "code": "TRIG-45-TAN",
      "short": "CON",
-     "text": "Mixes tan 45° with sin 45° or cos 45°: gives tan 45° as 1/(square root of 2), or sin 45° as 1"
+     "text": "Mixes up the values of the 45° ratios: gives tan 45° as 1/(square root of 2) or square root of 2 (the value of sin, cos, sec or cosec), or gives sin 45° or sec 45° the value 1"
     }
    ],
    "questions": [
@@ -813,8 +813,8 @@
        null
       ],
       [
-       "1/2",
-       "TRIG-45-NOROOT"
+       "square root of 3",
+       "TRIG-45-ANGLE"
       ]
      ]
     },
@@ -823,7 +823,7 @@
      "b": "Apply",
      "q": "Section 11.3.1: sec 45° is:",
      "hint": "sec 45° = 1/cos 45°.",
-     "check": "isclose(1/(1/sqrt(2)), sqrt(2)) and isclose(1/(1/2), 2)",
+     "check": "isclose(1/(1/sqrt(2)), sqrt(2)) and isclose(1/(sqrt(3)/2), 2/sqrt(3))",
      "opts": [
       [
        "1/(square root of 2)",
@@ -838,8 +838,8 @@
        "TRIG-45-TAN"
       ],
       [
-       "2",
-       "TRIG-45-NOROOT"
+       "2/(square root of 3)",
+       "TRIG-45-ANGLE"
       ]
      ]
     },
@@ -925,8 +925,8 @@
      "hint": "Look at the two legs of the isosceles right triangle.",
      "opts": [
       [
-       "Because sin A = cos A for every angle A",
-       "TRIG-45-TAN"
+       "Because the triangle is equilateral, so all its sides are equal",
+       "TRIG-45-ANGLE"
       ],
       [
        "Because the hypotenuse is twice each leg",
@@ -997,7 +997,7 @@
      "b": "Evaluate",
      "q": "Meena says: 'tan 45° = 1 only when the two equal legs are 1 cm each. With legs of 3 cm, tan A = 3, so A is not 45°.' Which judgement is right?",
      "hint": "tan A is a ratio of two sides.",
-     "check": "isclose(3/3, 1) and isclose(7/7, 1)",
+     "check": "isclose(3/3, 1) and isclose(7/7, 1) and isclose(sqrt(3**2 + 3**2), 3*sqrt(2)) and 3*sqrt(2) < 6",
      "opts": [
       [
        "Meena is right: tan A = 3 when the legs are 3 cm",
@@ -1012,7 +1012,7 @@
        null
       ],
       [
-       "Meena is right in a way: tan 45° = 1 only when the hypotenuse is 2 cm",
+       "Meena is wrong, but A is 30°: with legs of 3 cm the hypotenuse is 6 cm, twice a leg",
        "TRIG-45-HYP2"
       ]
      ]
