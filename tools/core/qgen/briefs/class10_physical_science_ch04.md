@@ -1,0 +1,140 @@
+# Class 10 Physical Science, Chapter 4: Refraction of Light at Curved Surfaces
+
+Source: SCERT Telangana, *Physical Sciences, Class X*, first published 2014, new impressions 2015 to 2021 ("Free
+distribution by Govt. of T.S. 2021-22"), Chapter 4, pp. 57-80.
+Official copy: https://scert.telangana.gov.in/pdf/publication/ebooks2019/10%20physics%20em%202021.pdf
+Read on 2026-12-11 (detailed notes asked of the reading tool, not a word-for-word copy; the chapter sits between
+characters 100,000 and 200,000 of the file's text). This is the copy named in `PROGRESS.md`. The school (Stephen)
+confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27. That is his word, not a page-by-page comparison;
+a teacher should still check this topic list against the book used in class.
+
+**The book prints no section numbers in this chapter** (only "Chapter 4" and the headings). The section numbers in
+the topic codes below (4.1 to 4.7) are ours: one number per main heading, in the order the headings appear.
+
+Textbook headings and content (page numbers as far as the online copy shows them; they may be off by a page):
+the opening questions on a magnifying glass: plane or curved, thicker in the middle or at the edge (p. 57); Activity 1,
+an arrow drawn on paper seen through a cylindrical glass vessel, empty and then filled with water: with water the image
+is inverted, explained by refraction at the curved glass and water surfaces (water and glass taken to have the same
+refractive index, which the book says is not true in reality) (pp. 57-58); the centre of curvature C (centre of the
+sphere the surface is part of), the pole P (centre point of the surface), the principal axis (line joining C and P), the
+normal at a point (the line from C to that point, so its direction changes over the surface) (p. 58); the ray rules:
+towards the normal from rarer to denser, away from it from denser to rarer, no deviation along the normal (along the
+principal axis or through C) (pp. 58-59) = our 4.1; the four cases for rays parallel to the principal axis: convex
+surface rarer to denser converges, convex denser to rarer diverges, concave denser to rarer converges, concave rarer to
+denser diverges; the focal point = where the refracted ray or its backward extension meets the axis (pp. 59-60);
+Derivation of the formula: Snell's law n1 sin(theta1) = n2 sin(theta2), paraxial rays, n1/PO + n2/PI = (n2 - n1)/PC;
+sign convention (distances from the pole, along the incident light positive, heights above the axis positive);
+n2/v - n1/u = (n2 - n1)/R; plane surface R = infinity, n2/v - n1/u = 0 (pp. 60-62) = our 4.2; Example 1, a bird diving
+towards a pond and a fish below: y = nx, the bird looks farther away and faster, answers (a) and (c) (pp. 62-63);
+Example 2, a transparent sphere of radius R and index n: object at x = R/(n - 1) from the first surface gives a real
+image at the same distance from the second surface (p. 63); Example 3, a dot at the centre of a glass sphere seen
+from outside appears at its actual place (v = -R), whatever the index (pp. 63-64); Lenses: a lens is a transparent
+material bounded by at least one spherical surface, thin lenses only; biconvex, biconcave, plano-convex,
+concavo-convex, plano-concave, convexo-concave (fig. 6) (p. 64) = our 4.3; C1, C2, R1, R2, principal axis (joins the two
+centres of curvature), optic centre P, two foci F1 and F2, focal length f (p. 65); Behaviour of rays: I along the axis
+undeviated, II through the optic centre undeviated, III parallel to the axis goes through the focus (convex) or seems
+to come from it (concave), IV through the focus comes out parallel; the points marked C1 and C2 in lens diagrams are at
+2f and are not the true centres of curvature (p. 66) = our 4.4; parallel rays at a slant meet on the focal plane;
+drawing an image with two rays (p. 67); Image formation by a convex lens: object at infinity (point image at F1),
+beyond C2 (between F1 and C1, real, inverted, diminished), at C2 (at C1, same size), between C2 and F2 (beyond C1,
+magnified), at F2 (at infinity), between F2 and P (virtual, erect, magnified, same side as the object; the magnifier);
+real images can be caught on a screen, virtual images cannot; concave lens: for every object position the image is
+erect, virtual, diminished, between the focus and the optic centre (pp. 67-69) = our 4.5; Example 4 (finding the image
+of a point source beyond F2 with a perpendicular at F1) and Example 5 (complete two ray diagrams), no numbers
+(pp. 69-70); Lab Activity: candle, screen, convex lens, V-stand, u = 60, 50, 40, 30 cm..., Table 1 with u, v, f left
+blank; derivation by similar triangles 1/PO + 1/PI = 1/PF1; lens formula 1/v - 1/u = 1/f with the same sign convention;
+magnification m = hi/ho = v/u; f should come out the same for every pair, differences are experimental error (pp. 70-73)
+= our 4.6; Example 6, lamp and screen 1 m apart, f = 21 cm, x^2 - 100x + 2100 = 0, lens 70 cm or 30 cm from the lamp
+(pp. 73-74); Activity 2, a lens held over a black stone in a vessel of water: the focal length increases in water, so it
+depends on the surrounding medium; Lens maker's formula from the two surfaces, 1/f = (n - 1)(1/R1 - 1/R2), valid for a
+lens in air; a convex lens converges in a medium of lower index and diverges in one of higher index; an air bubble in
+water is a diverging lens (pp. 74-75) = our 4.7; Example 7, double concave lens, R1 = 30 cm, R2 = 60 cm, n = 1.5,
+f = -40 cm, divergent (p. 76); Key words; What we have learnt and the image table (pp. 76-77); Improve your learning:
+Reflections on concepts items 1 to 3, Application of concepts items 1 to 4 (item 2: f = 20 cm, object 2 cm at 60 cm,
+printed answer real, diminished, inverted, at 30 cm; item 4 printed answer 1.5), Higher Order Thinking items 1 to 7,
+Multiple choice items 1 to 3 (pp. 77-79); suggested experiments and projects (p. 80).
+
+Power of a lens (P = 1/f in metres, dioptre) is in Chapter 5 (p. 91), not here. No answers are printed for the
+multiple choice items or most exercises. Every figure is a drawing the online copy cannot show.
+
+## Topic list (17 topics, 6 blocks, all unverified)
+
+| Block | Seq | Code | Topic | Status |
+|---|---|---|---|---|
+| A | 1 | 4.1a | A curved refracting surface: Activity 1 (the tumbler of water), centre of curvature, pole, principal axis, the normal at a point (pp. 57-58) | 12 questions drafted |
+| A | 2 | 4.1b | Rules for a ray at a curved surface: towards or away from the normal, no deviation along the normal (pp. 58-61) | 12 questions drafted |
+| A | 3 | 4.1c | Rays parallel to the axis: the four cases and the focal point (pp. 59-60) | 12 questions drafted |
+| B | 4 | 4.2a | The formula n2/v - n1/u = (n2 - n1)/R: paraxial rays, what each letter means, the sign convention (pp. 60-62) | to do |
+| B | 5 | 4.2b | A plane surface (R = infinity) and apparent position: Example 1 (bird and fish); HOT item 7 (the swimming pool) (pp. 62-63) | to do |
+| B | 6 | 4.2c | Glass spheres: Example 2 (x = R/(n - 1)), Example 3 (the dot at the centre) and similar numbers (pp. 63-64) | to do |
+| C | 7 | 4.3a | What a lens is and its six kinds; converging and diverging (p. 64; MCQ 1) | to do |
+| C | 8 | 4.3b | Lens terms: C1, C2, R1, R2, principal axis, optic centre, two foci, focal length, focal plane (pp. 65, 67) | to do |
+| C | 9 | 4.4a | The four rules for rays through a lens; drawing an image with two rays (pp. 66-67; Examples 4, 5 in words) | to do |
+| D | 10 | 4.5a | Convex lens, real images: object at infinity, beyond 2F, at 2F, between F and 2F (pp. 67-68; image table) | to do |
+| D | 11 | 4.5b | Convex lens, object at F and between F and the lens: the virtual image, the magnifier, the screen (p. 69; Reflections item 3; MCQ 2) | to do |
+| D | 12 | 4.5c | Concave lens: erect, virtual, diminished image between F and the optic centre (p. 69) | to do |
+| E | 13 | 4.6a | Lab Activity and the lens formula 1/v - 1/u = 1/f with the sign convention; finding f from u and v (pp. 70-73; Reflections item 2) | to do |
+| E | 14 | 4.6b | Using the lens formula: image position, nature and magnification m = v/u (p. 73; Application item 2) | to do |
+| E | 15 | 4.6c | Example 6: a lamp and a screen a fixed distance apart, two positions of the lens (pp. 73-74) | to do |
+| F | 16 | 4.7a | Focal length depends on the medium: Activity 2, a lens in water, converging or diverging by the medium, the air bubble (pp. 74-75; Reflections item 1) | to do |
+| F | 17 | 4.7b | Lens maker's formula 1/f = (n - 1)(1/R1 - 1/R2): Example 7; Application items 3 and 4; MCQ 3 (pp. 74-76) | to do |
+
+Not used: the opening questions (answered by the chapter); Application item 1 and Higher Order items 1 and 3 to 6
+(each needs a figure or a two-lens arrangement the chapter does not teach; HOT item 6 may be used in Block E only if
+the writer finds two-lens working on the printed pages); Higher Order item 2 and the suggested experiments and
+projects (open answers); the arrow seen through the EMPTY vessel in Activity 1 (the notes say "diminished", but the
+book leaves real or virtual as a question).
+
+## Block A briefs
+
+Textbook facts used (pp. 57-61): Activity 1 with water: the arrow looks inverted, because light refracts at the curved
+glass and water surfaces (p. 58). C is the centre of the sphere the surface is part of; P the centre point of the
+surface; the principal axis the line joining C and P; the normal at any point is the line from C to it, so its
+direction changes from point to point (p. 58). A ray bends towards the normal from rarer to denser and away from it
+from denser to rarer; a ray along the normal, including one along the principal axis or through C, is not deviated
+(pp. 58-59). The four cases for rays parallel to the axis, and the focal point as the point where the refracted ray or
+its backward extension meets the axis (pp. 59-60). Snell's law n1 sin(theta1) = n2 sin(theta2) opens the derivation
+(p. 60). Glass of refractive index 1.5 is the book's own value (Example 7, p. 76); air has index 1.
+
+Core ideas and must-knows:
+- 4.1a: C is the centre of the sphere, not a point of the surface; P is on the surface; the principal axis is the line
+  CP; the normal at any point M is MC, at right angles to the line touching the surface, and normals at different
+  points are different lines through C; the tumbler of water inverts the arrow by refraction.
+- 4.1b: bend towards the normal going into the denser medium, away going out of it; the denser medium is the one with
+  the larger refractive index; a ray along the normal (the axis, or any line through C) goes straight on; angles are
+  measured from the normal, not the surface; n1 sin i = n2 sin r.
+- 4.1c: whether parallel rays converge depends on both the shape and the direction of travel (convex rarer to denser
+  and concave denser to rarer converge; the other two diverge); for diverging rays the focal point is found by
+  extending the refracted rays backwards; the focal point is defined for rays parallel to the axis only, and is not C.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch04_blockA.json` (7 for 4.1a, 6 for 4.1b, 6 for
+4.1c), each with its detailed code and the Physical Science short code (CON, FORM, UNIT, CALC, DIA, MECH).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 102 of 108; all 6 worked out:
+- 4.1b q3 B (a ray parallel to the axis, above it) retagged from UNDEV to AXISNORM: the student who takes the axis as
+  the normal everywhere picks it for exactly that reason. Kept AXISNORM after a third agent said UNDEV also fits.
+- 4.1b q2 C rewritten (it was "turned to travel along the surface", which fitted no mistake well) and 4.1b q4 D,
+  4.1b q3 D rewritten so that each is one clean mistake; 4.1b q2 C now reads "only a ray along the principal axis is a
+  ray along the normal" and keeps AXISNORM, although the third agent said UNDEV (both describe it; AXISNORM is the
+  reason the option gives).
+- 4.1c q1 D, q7 A, q7 D and q12 B mixed two mistakes (spread out AND no focal point; judged air as denser): rewritten so
+  that each carries one (CASESWAP, ATC or EXTEND).
+- From the solve agent's notes: 4.1a q7 and q12 and 4.1b q9 had a right option that was the only one with a reason or
+  much the longest (the wrong options now carry reasons); 4.1b q12 now says "about 19 degrees", and its option
+  "about 49 degrees" (1.5 x 0.5 = 0.75) is tagged SNELL; 4.1b q4 no longer tells the student which medium is denser;
+  4.1c q11 B now fits only CASESWAP.
+- The twelve changed questions were solved and tagged again by a third agent (12 of 12; 34 of 36, the two worked out
+  above), and the last three changed by a fourth (3 of 3; 9 of 9).
+
+For a teacher (A PERSON MUST LOOK):
+1. The book prints no section numbers; 4.1 to 4.7 are ours.
+2. The four cases are named "convex surface" and "concave surface" as in the book; the online copy cannot show
+   figures 3 and 4, so a teacher should check from which side the book calls a surface convex.
+3. The book shows Snell's law only inside the derivation; 4.1b q6, q10 and q12 use it with our own numbers (sines 0.6
+   and 0.4, angles 30 and 40 degrees). The book gives no worked Snell example in this chapter.
+4. Every number in Block A (radii 12 cm, 10 cm and 6 cm, the 20 cm focal point, the angles 30 and 40 degrees) is ours; only n = 1.5 for
+   glass is the book's.
+5. In Activity 1 only the water-filled vessel is used; the notes say the arrow through the empty vessel looks
+   diminished, but the book leaves the real-or-virtual question open, so it is not asked.
+6. Questions that show each other's answers must not share a quiz: 4.1a q2 and q8 (the principal axis is CP); 4.1c q3,
+   q4, q5 and q6 (the four cases); 4.1b q2, q3 and q9 (a ray along the normal or the axis is not deviated).
