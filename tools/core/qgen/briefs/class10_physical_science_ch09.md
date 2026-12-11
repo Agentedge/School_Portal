@@ -65,9 +65,9 @@ law from electron motion (p. 208, not used).
 | F | 18 | 9.6a | Resistors in series: the same current, voltages add, Req = R1 + R2 + R3 (pp. 191-193) | 12 questions drafted |
 | F | 19 | 9.6b | Resistors in parallel: the same voltage, currents add, 1/Req = 1/R1 + 1/R2 + 1/R3 (pp. 193-194) | 12 questions drafted |
 | F | 20 | 9.6c | Combinations and missing resistors: Examples 1 to 4 (pp. 194-195) | 12 questions drafted |
-| G | 21 | 9.7a | Kirchhoff's junction law (pp. 195-196) | to do |
-| G | 22 | 9.7b | Kirchhoff's loop law and its sign convention (pp. 196-197) | to do |
-| G | 23 | 9.7c | Loop examples in words (pp. 197-199) | to do (may need pictures; decide when the pages are read) |
+| G | 21 | 9.7a | Kirchhoff's junction law: a junction, current in equals current out, conservation of charge (p. 196) | 12 questions drafted |
+| G | 22 | 9.7b | Kirchhoff's loop law and its sign convention, Examples 1 to 3 (pp. 196-197) | 12 questions drafted |
+| G | 23 | 9.7c | Using both laws: Examples 4, 5 and 6 in words, from their printed equations (pp. 197-199) | 12 questions drafted (no picture needed: every question gives the equations or the circuit in words) |
 | H | 24 | 9.8a | Electric power: P = VI = I^2 R = V^2/R, the watt, the 60 W 120 V bulb (pp. 199-201) | to do |
 | H | 25 | 9.8b | Electric energy and the kilowatt-hour; the electricity bill (Higher order 2) (pp. 201-202) | to do |
 | H | 26 | 9.8c | Household wiring in parallel, overloading, the fuse (p. 202) | to do |
@@ -501,3 +501,67 @@ For a teacher (A PERSON MUST LOOK):
    q7, q8 and q12 (the same voltage across each branch); 9.6b q2, q4, q5, q6 and q10 (1/Req); 9.6b q3 and q12 (Req less
    than each); 9.6b q8 and q9 (a branch works on its own); 9.6c q3 and q4 (Example 4); 9.6c q9 and q10 (three 30 ohm
    resistors); 9.6c q12 and 9.6c q9 (45 ohm); 9.6b q4 and 9.6c q7 and q8 (6 ohm and 3 ohm in parallel give 2 ohm).
+
+## Block G briefs
+
+Textbook facts used (pp. 196-199, 203): series and parallel rules are useful but not enough for many circuits, especially
+those with more than one battery; Kirchhoff's two rules apply to any DC circuit of batteries and resistors. Junction law:
+a junction is a point where three or more conductors meet (the junction P of fig-19, where the battery's current
+divides); at any junction the total current flowing in equals the total current flowing out, so charge does not pile up;
+it rests on the conservation of charge; fig-23 gives I1 + I4 + I6 = I5 + I2 + I3. Loop law: the algebraic sum of the
+increases and decreases in potential difference round any closed loop is zero; it rests on the conservation of energy.
+Sign convention: through a battery from + to -, the emf is negative; from - to +, positive; across a resistor in the
+direction of the current, the potential difference is negative; against the current, positive. Example 1: -V1 + IR1 = 0;
+Example 2: IR1 + IR2 - V1 + IR3 - V2 = 0; Example 3: -V1 + IR1 + IR2 = 0; Example 4: six loops (I ABCDEFA,
+II AFEDCBA, III FEDGHF, IV FHGDEF, V HGCBAH, VI ABCGHA) with currents I1, I2 and (I1 + I2) through R3; Example 5:
+ACDBA -V2 + I2R2 - I1R1 + V1 = 0, EFDCE -(I1 + I2)R3 - I2R2 + V2 = 0, EFBAE -(I1 + I2)R3 - I1R1 + V1 = 0; Example 6
+(fig-30: a 12 V battery, a 5 V source, 2, 3 and 4 ohm): DAFED gives 4I + 3I1 = 12, DABCD gives 2I - 5I1 = -7, and
+"current drawn from battery of 12V is I1 = 2A". What we have learnt (p. 203) repeats both laws. No end-of-chapter item
+asks about Kirchhoff's laws.
+
+Core ideas and must-knows:
+- 9.7a: what a junction is, total in = total out, conservation of charge, finding a missing current and its direction,
+  the link with I = I1 + I2 + I3 of Activity 7, currents meeting again at a second junction.
+- 9.7b: the statement, conservation of energy, the four sign rules, reading the direction of travel from the signs,
+  single loops with one or two batteries (Examples 1 to 3 with our numbers), going round the other way flips every sign.
+- 9.7c: why the rules are needed, (I1 + I2) in a shared branch, the reversed loops of Example 4 add nothing new,
+  solving Example 6's two equations, Example 5's equations added together, two batteries that oppose in one loop.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch09_blockG.json` (6 per topic), each with its
+detailed code and the Physical Science short code (CON, FORM, CALC).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 107 of 108; the one difference
+and the agents' notes worked out:
+- 9.7c q9 D ("... + V1 - 2V2 = 0", TWOBAT or SOLVE): it is a sign slip when adding, now tagged SOLVE.
+- 9.7c q8 D ("-1 A", a resistor-sign error with no code in 9.7c): replaced by "7 A" (forgets to divide, SOLVE).
+- 9.7c q2 D (currents adding like series resistances, a loose fit): replaced by "R3 carries only I2" (SHARED).
+- 9.7a q8 C (a loose EQUAL): replaced by "2 A + 1.5 A = 3.5 A is the current at the junction" (INOUT).
+- 9.7b q11 A's reason pointed to a 9.7c mistake: now "the resistors still count as drops" (RSIGN).
+- SIDE now says it is not the same as adding every current into one total (9.7a q6 C and q10 A are INOUT); TWOBAT now
+  says "a single loop".
+- Give-aways from the solver's notes: 9.7b q9's right option shortened; 9.7c q9's right option lost its loop name.
+- The 11 changed or re-described questions were solved and tagged again by a second pair of agents: 11 of 11; 32 of
+  33. The one difference (9.7b q11 C, NOTZERO or LEAVE) was reworded to "the sum round the loop is the battery's emf";
+  with three give-away wordings fixed, the four changed questions were solved and tagged by a third pair: 4 of 4;
+  12 of 12. 9.7c q3's right option then got a short reason ("the value of I1") so it is not the only bare one.
+- Kept with a reason: 9.7b q5 D and q10 D (BATSIGN or NOSIGN give the same equation; the option names the cause).
+  9.7b q11 B ("each term counted positive") is NOSIGN, though a battery-sign slip alone lands there too. 9.7c q3 C
+  ((12 + 5)/9) is SERPAR: it adds every resistance as one series loop; D does the same with the emfs subtracted.
+  9.7a q3, 9.7b q2, 9.7c q1 and q2 have three wrong options under one or two mistakes (the answer space is small).
+
+For a teacher (A PERSON MUST LOOK):
+1. The figures of Examples 1 to 6 could not be seen. The questions use only the printed equations and the printed
+   answer, or describe a circuit in words. Read from Example 6's two loop equations: the 12 V battery and the 3 ohm
+   resistor carry I1, the 4 ohm resistor carries I, and the 2 ohm branch with the 5 V source carries (I - I1). That fits
+   the printed answer (2 A from the 12 V battery) and gives I = 1.5 A; 9.7c q3 and q6 use that reading. Please check
+   it against fig-30.
+2. Solving Example 6 gives I - I1 = -0.5 A. The book does not say what a negative current means, so no question asks.
+3. The book does not say how to choose the direction of a current, or that the six loops of Example 4 hold only two
+   independent ones. 9.7c q5 and q12 say only that a loop gone the other way flips every sign (seen in loops I and II).
+4. Every number outside Example 6 and the fig-23 labels is ours, put into the book's own equations.
+5. Questions that show each other's answers must not share a quiz: 9.7a q1 and q8 (junction defined, charge cannot pile
+   up); 9.7a q2, q3 and q8 (the law and its basis); 9.7a q4, q6, q7 and q10 (finding a missing current); 9.7a q9 and
+   9.7c q2 (currents adding at a junction); 9.7a q11 and q12 (branches rejoining, sharing 4 A); 9.7b q1, q2 and q9 (the
+   law and energy); 9.7b q3, q4, q7, q11 and q12 (the sign rules); 9.7b q6 and q11 (12 V with 2 and 4 ohm); 9.7c q3,
+   q4 and q6 (Example 6: I1 = 2 A, I = 1.5 A); 9.7c q5 and q12 (loops I and II); 9.7c q8 and q11 (opposing batteries);
+   9.7c q7 and q9 (Example 5).

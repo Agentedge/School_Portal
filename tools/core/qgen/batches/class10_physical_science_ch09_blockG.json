@@ -1,0 +1,1015 @@
+{
+ "class": 10,
+ "subject": "Physical Science",
+ "chapter_no": 9,
+ "chapter_name": "Electric Current",
+ "source": "SCERT Telangana, Physical Sciences Class X, first published 2014, 2021 impression (free distribution 2021-22), Chapter 9, pp. 196-199: why Kirchhoff's rules are needed (series and parallel rules are not enough, especially with more than one battery; the rules apply to any DC circuit of batteries and resistors); the junction law (a junction is a point where three or more conductors meet; the current flowing in equals the current flowing out; conservation of charge; the junction P of fig-19; fig-23, I1 + I4 + I6 = I5 + I2 + I3); the loop law (the algebraic sum of the increases and decreases in potential difference round a closed loop is zero; conservation of energy); the sign convention (battery from + to - negative, from - to + positive; resistor along the current negative, against it positive); Example 1 (-V1 + IR1 = 0), Example 2 (IR1 + IR2 - V1 + IR3 - V2 = 0), Example 3 (-V1 + IR1 + IR2 = 0), Example 4 (six loops with currents I1, I2 and (I1 + I2) through R3), Example 5 (loops ACDBA, EFDCE, EFBAE) and Example 6 (a 12 V battery, a 5 V source, 2, 3 and 4 ohm: 4I + 3I1 = 12, 2I - 5I1 = -7, printed answer I1 = 2 A). What we have learnt (p. 203) repeats the two laws. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "G - Kirchhoff's junction law, loop law and sign convention, and the book's loop examples",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "9.7a",
+   "seq": 21,
+   "facts_from": "p. 196 (fig-19 junction P, fig-23), Activity 7 (p. 194), What we have learnt (p. 203)",
+   "name": "Kirchhoff's junction law: a junction, current in equals current out, conservation of charge",
+   "mistakes": [
+    {
+     "code": "PS-CUR-JUN-INOUT",
+     "short": "CON",
+     "text": "Adds every current at the junction together, those flowing in and those flowing out alike, instead of setting the total flowing in equal to the total flowing out"
+    },
+    {
+     "code": "PS-CUR-JUN-LOST",
+     "short": "CON",
+     "text": "Thinks some current is used up, lost or stored at a junction, so the total flowing out can be less than the total flowing in and charge can pile up there"
+    },
+    {
+     "code": "PS-CUR-JUN-MIXUP",
+     "short": "CON",
+     "text": "Mixes the junction law up with the loop law: bases it on conservation of energy or on Ohm's law, or writes it about voltages instead of currents"
+    },
+    {
+     "code": "PS-CUR-JUN-POINT",
+     "short": "CON",
+     "text": "Does not know what a junction is: takes any bend or joint in a single wire, or a point where only two wires meet, as a junction (the book: a point where three or more conductors meet)"
+    },
+    {
+     "code": "PS-CUR-JUN-SIDE",
+     "short": "CALC",
+     "text": "Puts one current on the wrong side of the balance: gives the unknown current the wrong direction, or takes away a current that should be added (or adds one that should be taken away); not the same as adding every current into one grand total"
+    },
+    {
+     "code": "PS-CUR-JUN-EQUAL",
+     "short": "CON",
+     "text": "Thinks the current divides equally among the wires leaving a junction whatever their resistance, or that each wire leaving carries the full current that enters"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In the book, what is a junction in a circuit?",
+     "hint": "Think of the point P where the battery's current divides.",
+     "opts": [
+      [
+       "A point where three or more conductors meet",
+       null
+      ],
+      [
+       "Any point where two wires are joined end to end",
+       "PS-CUR-JUN-POINT"
+      ],
+      [
+       "Any bend in a wire of the circuit",
+       "PS-CUR-JUN-POINT"
+      ],
+      [
+       "A point where some of the current is used up",
+       "PS-CUR-JUN-LOST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What does Kirchhoff's junction law say?",
+     "hint": "Compare what flows in with what flows out.",
+     "opts": [
+      [
+       "The current flowing out is a little less than the current flowing in, as some is used at the junction",
+       "PS-CUR-JUN-LOST"
+      ],
+      [
+       "The current divides equally among all the wires leaving the junction",
+       "PS-CUR-JUN-EQUAL"
+      ],
+      [
+       "The total current flowing into a junction equals the total current flowing out of it",
+       null
+      ],
+      [
+       "Each wire leaving the junction carries the full current that enters it",
+       "PS-CUR-JUN-EQUAL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "The junction law is based on the conservation of which quantity?",
+     "hint": "Charge cannot pile up at a junction.",
+     "opts": [
+      [
+       "Energy",
+       "PS-CUR-JUN-MIXUP"
+      ],
+      [
+       "Charge",
+       null
+      ],
+      [
+       "Ohm's law, V = IR, rather than any conservation",
+       "PS-CUR-JUN-MIXUP"
+      ],
+      [
+       "Potential difference around the circuit",
+       "PS-CUR-JUN-MIXUP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "One wire carries 5 A into a junction. Two wires leave it; one of them carries 2 A. What current is in the other wire leaving?",
+     "hint": "In = out.",
+     "check": "5 - 2 == 3 and 5 + 2 == 7 and 5/2 == 2.5",
+     "opts": [
+      [
+       "7 A",
+       "PS-CUR-JUN-INOUT"
+      ],
+      [
+       "2.5 A, half of the 5 A",
+       "PS-CUR-JUN-EQUAL"
+      ],
+      [
+       "Less than 3 A, as a little current is used up at the junction",
+       "PS-CUR-JUN-LOST"
+      ],
+      [
+       "3 A",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "At a junction, currents I1, I4 and I6 flow in and currents I2, I3 and I5 flow out. Which equation does the junction law give?",
+     "hint": "Put the currents flowing in on one side.",
+     "opts": [
+      [
+       "I1 + I4 + I6 = I2 + I3 + I5",
+       null
+      ],
+      [
+       "I1 + I2 + I3 = I4 + I5 + I6",
+       "PS-CUR-JUN-SIDE"
+      ],
+      [
+       "I1 + I2 + I3 + I4 + I5 + I6 = the battery's current",
+       "PS-CUR-JUN-INOUT"
+      ],
+      [
+       "I1 + I4 + I6 is greater than I2 + I3 + I5",
+       "PS-CUR-JUN-LOST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Four wires meet at a junction. 4 A flows in along one wire and 1.5 A flows in along another. 2 A flows out along the third. What is the current in the fourth wire?",
+     "hint": "Total in = total out.",
+     "check": "4 + 1.5 - 2 == 3.5 and 4 + 1.5 + 2 == 7.5",
+     "opts": [
+      [
+       "3.5 A flowing in",
+       "PS-CUR-JUN-SIDE"
+      ],
+      [
+       "3.5 A flowing out",
+       null
+      ],
+      [
+       "7.5 A flowing out",
+       "PS-CUR-JUN-INOUT"
+      ],
+      [
+       "Less than 3.5 A flowing out, as some charge piles up at the junction",
+       "PS-CUR-JUN-LOST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A battery sends 6 A to the junction P, where the current divides among three resistors. Two of them carry 1 A and 2 A. What current flows through the third?",
+     "hint": "The three branch currents add up to the current reaching P.",
+     "check": "6 - 1 - 2 == 3 and 6 + 1 + 2 == 9 and 6/3 == 2",
+     "opts": [
+      [
+       "9 A",
+       "PS-CUR-JUN-INOUT"
+      ],
+      [
+       "2 A, as 6 A is shared equally among three",
+       "PS-CUR-JUN-EQUAL"
+      ],
+      [
+       "3 A",
+       null
+      ],
+      [
+       "Less than 3 A, as some of the current is used at P",
+       "PS-CUR-JUN-LOST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Suppose 2 A flowed into a junction but only 1.5 A flowed out. What would that mean?",
+     "hint": "Where would the other 0.5 A go?",
+     "opts": [
+      [
+       "Nothing strange: 0.5 A is used up as heat at the junction",
+       "PS-CUR-JUN-LOST"
+      ],
+      [
+       "Energy would be destroyed, which the conservation of energy does not allow",
+       "PS-CUR-JUN-MIXUP"
+      ],
+      [
+       "Nothing strange: added together, 2 A + 1.5 A = 3.5 A is the current at the junction",
+       "PS-CUR-JUN-INOUT"
+      ],
+      [
+       "Charge would pile up at the junction, which the conservation of charge does not allow",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In Activity 7 bulbs are joined in parallel and the battery's current divides among them. Which result of that activity is the junction law at the point where the current divides?",
+     "hint": "It is about currents, not voltages.",
+     "opts": [
+      [
+       "I = I1 + I2 + I3",
+       null
+      ],
+      [
+       "V = V1 + V2 + V3",
+       "PS-CUR-JUN-MIXUP"
+      ],
+      [
+       "I1 = I2 = I3 = I",
+       "PS-CUR-JUN-EQUAL"
+      ],
+      [
+       "I1 + I2 + I3 is less than I, as each bulb uses some current",
+       "PS-CUR-JUN-LOST"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Five wires meet at a junction. Currents of 2 A, 3 A and 1.5 A flow in along three of them and 4 A flows out along the fourth. What is the current in the fifth wire?",
+     "hint": "Add the currents in, then the currents out, then balance.",
+     "check": "2 + 3 + 1.5 - 4 == 2.5 and 2 + 3 + 1.5 + 4 == 10.5 and isclose(6.5/4, 1.625)",
+     "opts": [
+      [
+       "10.5 A flowing out",
+       "PS-CUR-JUN-INOUT"
+      ],
+      [
+       "2.5 A flowing in",
+       "PS-CUR-JUN-SIDE"
+      ],
+      [
+       "2.5 A flowing out",
+       null
+      ],
+      [
+       "About 1.6 A flowing out, the 6.5 A shared equally among the four other wires",
+       "PS-CUR-JUN-EQUAL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A battery's 5 A reaches junction P and divides into two branches; one branch carries 2 A. The branches join again at Q, and one wire goes from Q back to the battery. What is the current in the other branch, and in the wire from Q?",
+     "hint": "Use the junction law at P, then at Q.",
+     "check": "5 - 2 == 3 and 2 + 3 == 5 and 5 + 2 + 3 == 10",
+     "opts": [
+      [
+       "3 A in the other branch; less than 5 A from Q, as the branches use some current",
+       "PS-CUR-JUN-LOST"
+      ],
+      [
+       "3 A in the other branch; 5 A from Q",
+       null
+      ],
+      [
+       "2.5 A in each branch; 5 A from Q",
+       "PS-CUR-JUN-EQUAL"
+      ],
+      [
+       "3 A in the other branch; 10 A from Q, adding every current met so far",
+       "PS-CUR-JUN-INOUT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "4 A reaches a junction where it divides between a 2 ohm branch and an 8 ohm branch joined in parallel. Ravi: 'Each branch gets 2 A, as the current divides equally.' Sita: 'The two currents must add to 4 A, and the 2 ohm branch gets more: 3.2 A and 0.8 A.' Which judgement is right?",
+     "hint": "The branches have the same voltage, and the currents add to 4 A.",
+     "check": "isclose(2*3.2, 8*0.8) and isclose(3.2 + 0.8, 4) and 4*8/(2+8) == 3.2",
+     "opts": [
+      [
+       "Ravi is right",
+       "PS-CUR-JUN-EQUAL"
+      ],
+      [
+       "Neither: each branch gets the full 4 A",
+       "PS-CUR-JUN-EQUAL"
+      ],
+      [
+       "Sita is right that the 2 ohm branch gets more, but the two need not add to 4 A, since some current is used at the junction",
+       "PS-CUR-JUN-LOST"
+      ],
+      [
+       "Sita is right",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "9.7b",
+   "seq": 22,
+   "facts_from": "pp. 196-197 (the loop law, the sign convention, Examples 1 to 3), What we have learnt (p. 203)",
+   "name": "Kirchhoff's loop law and its sign convention",
+   "mistakes": [
+    {
+     "code": "PS-CUR-LOOP-BASIS",
+     "short": "CON",
+     "text": "Mixes the loop law up with the junction law or bases it on something else: says it comes from the conservation of charge or from Ohm's law, or states it about currents instead of potential differences"
+    },
+    {
+     "code": "PS-CUR-LOOP-BATSIGN",
+     "short": "FORM",
+     "text": "Gets a battery's sign backwards: takes the emf as positive when going through the battery from + to -, or as negative when going from - to +"
+    },
+    {
+     "code": "PS-CUR-LOOP-RSIGN",
+     "short": "FORM",
+     "text": "Gets a resistor's sign backwards: takes IR as positive when crossing the resistor in the direction of the current, or as negative when crossing against it"
+    },
+    {
+     "code": "PS-CUR-LOOP-NOTZERO",
+     "short": "CON",
+     "text": "Thinks the sum of rises and drops round a closed loop equals the battery's emf, or some other amount that is used up, instead of zero"
+    },
+    {
+     "code": "PS-CUR-LOOP-NOSIGN",
+     "short": "FORM",
+     "text": "Ignores the signs altogether: adds every emf and every IR as a positive number, or thinks the sign chosen makes no difference"
+    },
+    {
+     "code": "PS-CUR-LOOP-LEAVE",
+     "short": "CON",
+     "text": "Leaves out a battery or a resistor that lies on the loop (for example takes a resistor as adding nothing), or applies the law to a path that does not come back to its start"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What does Kirchhoff's loop law say?",
+     "hint": "Go round and come back to the start.",
+     "opts": [
+      [
+       "The total current flowing into a loop equals the total current flowing out of it",
+       "PS-CUR-LOOP-BASIS"
+      ],
+      [
+       "The algebraic sum of the increases and decreases in potential difference round any closed loop is zero",
+       null
+      ],
+      [
+       "The sum of the potential differences round a closed loop equals the battery's emf, never zero",
+       "PS-CUR-LOOP-NOTZERO"
+      ],
+      [
+       "The algebraic sum of the potential differences along any path, closed or not, is zero",
+       "PS-CUR-LOOP-LEAVE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "The loop law is based on the conservation of which quantity?",
+     "hint": "A charge that goes round and comes back has the same potential energy it started with.",
+     "opts": [
+      [
+       "Charge",
+       "PS-CUR-LOOP-BASIS"
+      ],
+      [
+       "No conservation law: it is Ohm's law, V = IR, used round the loop",
+       "PS-CUR-LOOP-BASIS"
+      ],
+      [
+       "Energy",
+       null
+      ],
+      [
+       "No conservation law: the sum is the energy used up, which is not zero",
+       "PS-CUR-LOOP-NOTZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Using the book's sign convention, what do you write for a battery of emf V when you go through it from its positive terminal to its negative terminal?",
+     "hint": "From + to - is a fall in potential.",
+     "opts": [
+      [
+       "-V",
+       null
+      ],
+      [
+       "+V",
+       "PS-CUR-LOOP-BATSIGN"
+      ],
+      [
+       "0, as only the resistors are counted in a loop",
+       "PS-CUR-LOOP-LEAVE"
+      ],
+      [
+       "+V or -V, it does not matter, as only the sizes are added",
+       "PS-CUR-LOOP-NOSIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Using the book's sign convention, what do you write for a resistor R carrying a current I when you cross it in the direction of the current?",
+     "hint": "Current flows from high to low potential.",
+     "opts": [
+      [
+       "+IR",
+       "PS-CUR-LOOP-RSIGN"
+      ],
+      [
+       "0, as a resistor has no emf and adds nothing to the loop",
+       "PS-CUR-LOOP-LEAVE"
+      ],
+      [
+       "+IR or -IR, whichever makes the sum equal the battery's emf",
+       "PS-CUR-LOOP-NOTZERO"
+      ],
+      [
+       "-IR",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In Example 3 a loop has a battery V1 and resistors R1 and R2 in series, and the book writes -V1 + IR1 + IR2 = 0. Take V1 = 9 V, R1 = 1 ohm and R2 = 2 ohm. What is I?",
+     "hint": "IR1 + IR2 = V1.",
+     "check": "9/(1 + 2) == 3 and 9/1 == 9 and 9/2 == 4.5",
+     "opts": [
+      [
+       "9 A",
+       "PS-CUR-LOOP-LEAVE"
+      ],
+      [
+       "4.5 A",
+       "PS-CUR-LOOP-LEAVE"
+      ],
+      [
+       "3 A",
+       null
+      ],
+      [
+       "-3 A, from 9 + 3I = 0",
+       "PS-CUR-LOOP-BATSIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Going round a loop you cross a 12 V battery from - to +, then a 4 ohm resistor and a 2 ohm resistor, both in the direction of a 2 A current. Using the sign convention, what is the sum of the rises and drops?",
+     "hint": "Rise across the battery, a drop across each resistor.",
+     "check": "12 - 2*4 - 2*2 == 0 and 12 + 8 + 4 == 24 and -12 - 8 - 4 == -24",
+     "opts": [
+      [
+       "0 V",
+       null
+      ],
+      [
+       "24 V",
+       "PS-CUR-LOOP-NOSIGN"
+      ],
+      [
+       "-24 V",
+       "PS-CUR-LOOP-BATSIGN"
+      ],
+      [
+       "12 V, the emf, which is what the sum round a loop always equals",
+       "PS-CUR-LOOP-NOTZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In Example 1 the loop has one battery V1 and one resistor R1, and the book writes -V1 + IR1 = 0. Reading the signs, how was the loop gone round?",
+     "hint": "Match each sign with a rule of the convention.",
+     "opts": [
+      [
+       "Through the battery from - to +, and across the resistor against the current",
+       "PS-CUR-LOOP-BATSIGN"
+      ],
+      [
+       "Through the battery from + to -, and across the resistor against the current",
+       null
+      ],
+      [
+       "Through the battery from + to -, and across the resistor along the current",
+       "PS-CUR-LOOP-RSIGN"
+      ],
+      [
+       "It cannot be told: the signs are a matter of taste and give the same equation either way",
+       "PS-CUR-LOOP-NOSIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A loop has a 6 V battery and one resistor R. Going round in the direction of the 2 A current, you cross the battery from - to + and then the resistor. What is R?",
+     "hint": "+6 - 2R = 0.",
+     "check": "6/2 == 3 and 6 - 2*3 == 0",
+     "opts": [
+      [
+       "-3 ohm, from 6 + 2R = 0",
+       "PS-CUR-LOOP-RSIGN"
+      ],
+      [
+       "0 ohm, from 6 - 2R = 6",
+       "PS-CUR-LOOP-NOTZERO"
+      ],
+      [
+       "No value: with every term positive, 6 + 2R = 0 has no positive answer",
+       "PS-CUR-LOOP-NOSIGN"
+      ],
+      [
+       "3 ohm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Why must the rises and drops round a closed loop add to zero?",
+     "hint": "Where does the charge end up after one trip round?",
+     "opts": [
+      [
+       "Because the current is the same everywhere in a single loop",
+       "PS-CUR-LOOP-BASIS"
+      ],
+      [
+       "Because charge cannot pile up anywhere in the loop",
+       "PS-CUR-LOOP-BASIS"
+      ],
+      [
+       "Because a charge that comes back to its start has the same energy it began with",
+       null
+      ],
+      [
+       "They do not: they add up to the energy used up in the loop",
+       "PS-CUR-LOOP-NOTZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Example 2 has one loop with two batteries V1 and V2 and three resistors R1, R2, R3, all carrying the same current I. The book writes IR1 + IR2 - V1 + IR3 - V2 = 0. Take V1 = 9 V, V2 = 3 V, R1 = 1 ohm, R2 = 2 ohm and R3 = 3 ohm. What is I?",
+     "hint": "Collect the IR terms; both batteries have the same sign in this equation.",
+     "check": "(9 + 3)/(1 + 2 + 3) == 2 and (9 - 3)/6 == 1 and (9 + 3)/(1 + 2) == 4",
+     "opts": [
+      [
+       "2 A",
+       null
+      ],
+      [
+       "1 A",
+       "PS-CUR-LOOP-BATSIGN"
+      ],
+      [
+       "4 A",
+       "PS-CUR-LOOP-LEAVE"
+      ],
+      [
+       "-2 A, from 6I + 12 = 0",
+       "PS-CUR-LOOP-NOSIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A loop has a 12 V battery, a 2 ohm resistor and a 4 ohm resistor, and a 2 A current. Going round along the current from the battery's - terminal, Asha writes +12 - 2(2) - 2(4) = 0. What does Ravi find if he goes round the same loop the opposite way?",
+     "hint": "Going the other way, every crossing is reversed.",
+     "check": "12 - 2*2 - 2*4 == 0 and -12 + 4 + 8 == 0 and -12 - 4 - 8 == -24 and 12 + 4 + 8 == 24",
+     "opts": [
+      [
+       "-12 - 4 - 8 = -24, as the resistors still count as drops",
+       "PS-CUR-LOOP-RSIGN"
+      ],
+      [
+       "+12 + 4 + 8 = 24, as each term is now counted positive",
+       "PS-CUR-LOOP-NOSIGN"
+      ],
+      [
+       "-12 V: the sum round the loop is the battery's emf, now taken backwards",
+       "PS-CUR-LOOP-NOTZERO"
+      ],
+      [
+       "-12 + 4 + 8 = 0: every sign flips and the sum is still zero",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A loop has a 6 V battery and a 3 ohm resistor. Going round in the direction of the current, you cross the battery from - to + and then the resistor. Ravi writes 6 + 3I = 0, so I = -2 A. Sita writes 6 - 3I = 0, so I = 2 A. Which judgement is right?",
+     "hint": "Which sign does a resistor crossed along the current get?",
+     "check": "6/3 == 2 and 6 - 3*2 == 0",
+     "opts": [
+      [
+       "Ravi is right",
+       "PS-CUR-LOOP-RSIGN"
+      ],
+      [
+       "Sita is right",
+       null
+      ],
+      [
+       "Both are right: the sign makes no difference",
+       "PS-CUR-LOOP-NOSIGN"
+      ],
+      [
+       "Neither: the sum must be the 6 V emf, so 6 - 3I = 6 and I = 0",
+       "PS-CUR-LOOP-NOTZERO"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "9.7c",
+   "seq": 23,
+   "facts_from": "pp. 196-199 (why the rules are needed, Examples 4, 5 and 6)",
+   "name": "Using both laws: circuits with two batteries and two loops (Examples 4, 5 and 6)",
+   "mistakes": [
+    {
+     "code": "PS-CUR-KIRCH-SHARED",
+     "short": "FORM",
+     "text": "In a branch that carries the sum of two currents, uses only one of them (I1 or I2, or 2I1) instead of (I1 + I2)"
+    },
+    {
+     "code": "PS-CUR-KIRCH-SOLVE",
+     "short": "CALC",
+     "text": "Makes an algebra slip when solving the loop equations: moves a term across without changing its sign, adds terms with the wrong sign, or forgets to divide"
+    },
+    {
+     "code": "PS-CUR-KIRCH-WHICH",
+     "short": "CON",
+     "text": "Answers with the wrong unknown: gives a branch current (I1 or I2) when the question asks for the total I, or the other way round, or swaps I1 and I"
+    },
+    {
+     "code": "PS-CUR-KIRCH-REVERSE",
+     "short": "CON",
+     "text": "Thinks going round the same loop the other way gives a new, independent equation, or that a loop may be gone round only along the current"
+    },
+    {
+     "code": "PS-CUR-KIRCH-SERPAR",
+     "short": "CON",
+     "text": "Thinks series and parallel rules alone handle every circuit: treats a circuit with batteries in different branches as one series loop (adding every resistance), or thinks Kirchhoff's laws are needed only for simple circuits"
+    },
+    {
+     "code": "PS-CUR-KIRCH-TWOBAT",
+     "short": "FORM",
+     "text": "Mishandles a single loop that has two batteries: adds the two emfs when they oppose (or ignores which way each is crossed), or leaves one battery out"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Why does the book bring in Kirchhoff's rules after the series and parallel rules?",
+     "hint": "Think of a circuit with two batteries in different places.",
+     "opts": [
+      [
+       "Series and parallel rules solve every circuit; Kirchhoff's rules only check the answers",
+       "PS-CUR-KIRCH-SERPAR"
+      ],
+      [
+       "Kirchhoff's rules are needed only for one battery joined to one resistor",
+       "PS-CUR-KIRCH-SERPAR"
+      ],
+      [
+       "With two batteries the emfs simply add, and a rule is needed to say so",
+       "PS-CUR-KIRCH-TWOBAT"
+      ],
+      [
+       "Series and parallel rules are not enough for many circuits, especially those with more than one battery",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In Example 4 the current through R3 is written as (I1 + I2). Why?",
+     "hint": "Where do I1 and I2 meet?",
+     "opts": [
+      [
+       "I1 and I2 meet at a junction and both go on through R3",
+       null
+      ],
+      [
+       "It is a slip: R3 carries only I1",
+       "PS-CUR-KIRCH-SHARED"
+      ],
+      [
+       "The current doubles in a branch shared by two loops, so it is really 2I1",
+       "PS-CUR-KIRCH-SHARED"
+      ],
+      [
+       "It is a slip: R3 carries only I2",
+       "PS-CUR-KIRCH-SHARED"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In Example 6 the book finds the current drawn from the 12 V battery. In that circuit there are also a 5 V battery and resistors of 2 ohm, 3 ohm and 4 ohm. What current does the book print?",
+     "hint": "The book's answer is the value of I1.",
+     "opts": [
+      [
+       "1.5 A, the current through the 4 ohm resistor",
+       "PS-CUR-KIRCH-WHICH"
+      ],
+      [
+       "2 A, the value of I1",
+       null
+      ],
+      [
+       "About 1.9 A, from (12 + 5)/(2 + 3 + 4)",
+       "PS-CUR-KIRCH-SERPAR"
+      ],
+      [
+       "About 0.78 A, from (12 - 5)/(2 + 3 + 4)",
+       "PS-CUR-KIRCH-SERPAR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In Example 6 the book's loop DAFED gives 4I + 3I1 = 12. If I1 = 2 A, what is I?",
+     "hint": "Put I1 = 2 and find 4I first.",
+     "check": "isclose((12 - 3*2)/4, 1.5) and 12 - 3*2 == 6 and isclose((12 + 3*2)/4, 4.5)",
+     "opts": [
+      [
+       "6 A",
+       "PS-CUR-KIRCH-SOLVE"
+      ],
+      [
+       "4.5 A",
+       "PS-CUR-KIRCH-SOLVE"
+      ],
+      [
+       "1.5 A",
+       null
+      ],
+      [
+       "2 A, the same as I1",
+       "PS-CUR-KIRCH-WHICH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In Example 4 loop I goes ABCDEFA and loop II goes AFEDCBA. The book writes -V1 + V2 + I1R1 - I2R2 = 0 for loop I and -V2 + V1 + I2R2 - I1R1 = 0 for loop II. What does loop II add?",
+     "hint": "Read AFEDCBA backwards.",
+     "opts": [
+      [
+       "Nothing new: it is the same path gone the other way, so every sign flips",
+       null
+      ],
+      [
+       "A second, independent equation; with loop I it is enough to find I1 and I2",
+       "PS-CUR-KIRCH-REVERSE"
+      ],
+      [
+       "A wrong equation, since a loop may be gone round only in the direction of the current",
+       "PS-CUR-KIRCH-REVERSE"
+      ],
+      [
+       "The same as loop I but with the battery V2 left out",
+       "PS-CUR-KIRCH-TWOBAT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Example 6 gives two equations: (a) 4I + 3I1 = 12 and (b) 2I - 5I1 = -7. Solve them. What are I1 and I?",
+     "hint": "Double (b) and take it away from (a).",
+     "check": "4*1.5 + 3*2 == 12 and 2*1.5 - 5*2 == -7",
+     "opts": [
+      [
+       "I1 = 1.5 A and I = 2 A",
+       "PS-CUR-KIRCH-WHICH"
+      ],
+      [
+       "I1 = 2 A and I = 4.5 A",
+       "PS-CUR-KIRCH-SOLVE"
+      ],
+      [
+       "I1 = 2 A and I = 6 A",
+       "PS-CUR-KIRCH-SOLVE"
+      ],
+      [
+       "I1 = 2 A and I = 1.5 A",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Example 5's loop EFDCE gives -(I1 + I2)R3 - I2R2 + V2 = 0. Take V2 = 10 V, R2 = 2 ohm, R3 = 3 ohm and I1 = 1 A. What is I2?",
+     "hint": "Open the bracket: -3 - 3I2 - 2I2 + 10 = 0.",
+     "check": "isclose((10 - 3*1)/(3 + 2), 1.4) and 10/(3 + 2) == 2 and isclose((10 + 3)/5, 2.6) and (10 - 3)/2 == 3.5",
+     "opts": [
+      [
+       "2 A",
+       "PS-CUR-KIRCH-SHARED"
+      ],
+      [
+       "1.4 A",
+       null
+      ],
+      [
+       "2.6 A",
+       "PS-CUR-KIRCH-SOLVE"
+      ],
+      [
+       "3.5 A",
+       "PS-CUR-KIRCH-SHARED"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "One loop has a 12 V battery, a 5 V battery, a 3 ohm resistor and a 4 ohm resistor. Going round in the direction of the current, you cross the 12 V battery from - to + and the 5 V battery from + to -. What is the current?",
+     "hint": "+12 - 5 - 3I - 4I = 0.",
+     "check": "(12 - 5)/(3 + 4) == 1 and round((12 + 5)/7, 1) == 2.4 and round(12/7, 1) == 1.7 and 12 - 5 == 7",
+     "opts": [
+      [
+       "1 A",
+       null
+      ],
+      [
+       "About 2.4 A",
+       "PS-CUR-KIRCH-TWOBAT"
+      ],
+      [
+       "About 1.7 A",
+       "PS-CUR-KIRCH-TWOBAT"
+      ],
+      [
+       "7 A",
+       "PS-CUR-KIRCH-SOLVE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Example 5 writes loop ACDBA as -V2 + I2R2 - I1R1 + V1 = 0 and loop EFDCE as -(I1 + I2)R3 - I2R2 + V2 = 0. What do you get if you add these two equations?",
+     "hint": "The V2 terms and the I2R2 terms meet with opposite signs.",
+     "check": "all((-3 + 2*b - 1*a + 9) + (-(a + b)*3 - 2*b + 3) == -(a + b)*3 - 1*a + 9 for a in range(5) for b in range(5))",
+     "opts": [
+      [
+       "-I2R3 - I1R1 + V1 = 0",
+       "PS-CUR-KIRCH-SHARED"
+      ],
+      [
+       "-(I1 + I2)R3 + 2I2R2 - I1R1 + V1 = 0",
+       "PS-CUR-KIRCH-SOLVE"
+      ],
+      [
+       "-(I1 + I2)R3 - I1R1 + V1 = 0",
+       null
+      ],
+      [
+       "-(I1 + I2)R3 - I1R1 + V1 - 2V2 = 0",
+       "PS-CUR-KIRCH-SOLVE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A 6 V battery sends a current I to junction P. There it divides: I1 goes through a 3 ohm resistor and I2 through a 6 ohm resistor, and they join again and return to the battery. The loop through the battery and the 3 ohm resistor gives 6 - 3I1 = 0; the loop through the battery and the 6 ohm resistor gives 6 - 6I2 = 0. What is I?",
+     "hint": "Find I1 and I2, then use the junction law at P.",
+     "check": "6/3 + 6/6 == 3 and isclose(6/(3 + 6), 2/3)",
+     "opts": [
+      [
+       "About 0.67 A, from 6/(3 + 6)",
+       "PS-CUR-KIRCH-SERPAR"
+      ],
+      [
+       "2 A",
+       "PS-CUR-KIRCH-WHICH"
+      ],
+      [
+       "1 A",
+       "PS-CUR-KIRCH-WHICH"
+      ],
+      [
+       "3 A",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "One loop has two 6 V batteries and a 3 ohm resistor. The batteries are joined so that they oppose: going round, one is crossed from - to + and the other from + to -. Ravi: 'The emfs cancel, so no current flows.' Sita: '4 A flows, from (6 + 6)/3.' Ali: '2 A flows, from 6/3.' Which judgement is right?",
+     "hint": "Write the loop: +6 - 6 - 3I = 0.",
+     "check": "(6 - 6)/3 == 0 and (6 + 6)/3 == 4 and 6/3 == 2",
+     "opts": [
+      [
+       "Sita is right",
+       "PS-CUR-KIRCH-TWOBAT"
+      ],
+      [
+       "Ali is right",
+       "PS-CUR-KIRCH-TWOBAT"
+      ],
+      [
+       "Ravi is right",
+       null
+      ],
+      [
+       "None of them: a loop with two batteries needs the series and parallel rules, not the loop law",
+       "PS-CUR-KIRCH-SERPAR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "To find the two unknown currents I1 and I2 in Example 4, a student writes loop I (ABCDEFA) and loop II (AFEDCBA) and tries to solve them together. Will this work?",
+     "hint": "Compare the two equations term by term.",
+     "check": "all((-9 + 3 + a*1 - b*2) == -(-3 + 9 + b*2 - a*1) for a in range(4) for b in range(4))",
+     "opts": [
+      [
+       "Yes: two loops give two equations for two unknowns",
+       "PS-CUR-KIRCH-REVERSE"
+      ],
+      [
+       "No: loop II is loop I with every sign flipped, so it gives no new information; another loop, such as III, is needed",
+       null
+      ],
+      [
+       "No: loop II is wrong, since a loop may be gone round only along the current",
+       "PS-CUR-KIRCH-REVERSE"
+      ],
+      [
+       "No: with two batteries the currents can be found only with series and parallel rules",
+       "PS-CUR-KIRCH-SERPAR"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
