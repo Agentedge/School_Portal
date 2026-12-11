@@ -68,9 +68,9 @@ law from electron motion (p. 208, not used).
 | G | 21 | 9.7a | Kirchhoff's junction law: a junction, current in equals current out, conservation of charge (p. 196) | 12 questions drafted |
 | G | 22 | 9.7b | Kirchhoff's loop law and its sign convention, Examples 1 to 3 (pp. 196-197) | 12 questions drafted |
 | G | 23 | 9.7c | Using both laws: Examples 4, 5 and 6 in words, from their printed equations (pp. 197-199) | 12 questions drafted (no picture needed: every question gives the equations or the circuit in words) |
-| H | 24 | 9.8a | Electric power: P = VI = I^2 R = V^2/R, the watt, the 60 W 120 V bulb (pp. 199-201) | to do |
-| H | 25 | 9.8b | Electric energy and the kilowatt-hour; the electricity bill (Higher order 2) (pp. 201-202) | to do |
-| H | 26 | 9.8c | Household wiring in parallel, overloading, the fuse (p. 202) | to do |
+| H | 24 | 9.8a | Electric power: P = VI = I^2 R = V^2/R, the watt, the 60 W 120 V bulb (pp. 199-201) | 12 questions drafted |
+| H | 25 | 9.8b | Electric energy and the kilowatt-hour; the electricity bill (Higher order 2) (pp. 201-204) | 12 questions drafted |
+| H | 26 | 9.8c | Household wiring in parallel, overloading, the fuse (pp. 201-202) | 12 questions drafted |
 
 Not used: the Annexure (a derivation beyond the chapter); the suggested experiments and projects; every figure,
 which is asked about in words only. The online notes could not give the end-of-chapter items word for word, only
@@ -565,3 +565,63 @@ For a teacher (A PERSON MUST LOOK):
    law and energy); 9.7b q3, q4, q7, q11 and q12 (the sign rules); 9.7b q6 and q11 (12 V with 2 and 4 ohm); 9.7c q3,
    q4 and q6 (Example 6: I1 = 2 A, I = 1.5 A); 9.7c q5 and q12 (loops I and II); 9.7c q8 and q11 (opposing batteries);
    9.7c q7 and q9 (Example 5).
+
+## Block H briefs
+
+Textbook facts used (pp. 199-204): electric power is the rate of doing work, W/t, the energy used per second; P = VI,
+and with V = IR, P = I^2 R and P = V^2/R; the watt, and 1 kW = 1000 W = 1000 J/s; the bulb rated 60 W, 120 V turns
+60 J into heat and light each second and has R = 120 x 120/60 = 240 ohm; on a 12 V battery it gives 12 x 12/240 =
+0.6 W; electrical energy is power x time, in watt-seconds or kilowatt-hours, 1 kWh = 1000 J/s x 3600 s = 3.6 x 10^6 J;
+household wiring: two line wires about 240 V apart, every appliance joined in parallel between them so each gets 240 V,
+the mains current is the sum of the appliances' currents; the meter shows 240 V and 5 - 20 A; more than 20 A
+overheats the wires and may start a fire (overloading), and switching on more appliances (a heater) draws more current;
+the fuse is a thin wire of low melting point through which the entire current from the mains passes, and above 20 A it
+melts and opens the circuit, protecting the wiring and the devices. End of chapter: Application items 1 (overloading),
+2 (why fuses), 3 (100 W, 220 V and 60 W, 220 V: which has more resistance) and 6 (why parallel); Higher order item 2
+(3 tube lights of 40 W for 5 h, 2 fans of 80 W for 12 h, a TV of 60 W for 5 h, 30 days at Rs. 3.00 per kWh).
+
+Core ideas and must-knows:
+- 9.8a: power as work per second, the three forms of P, the watt and kilowatt, the 60 W 120 V bulb on 120 V and on
+  12 V, power goes with the square of the voltage for a fixed resistance, the lower-power bulb for the same voltage has
+  the larger resistance.
+- 9.8b: energy = power x time, the kilowatt-hour as a unit of energy, 1 kWh = 3.6 x 10^6 J, changing W to kW and
+  minutes to hours, the house of Higher order item 2: 2.82 kWh a day, 84.6 kWh in 30 days, Rs. 253.80.
+- 9.8c: appliances in parallel with the full 240 V each, the mains current as the sum, the 20 A limit and overloading,
+  the fuse: thin, low melting point, the whole current through it, melting opens the circuit.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch09_blockH.json` (6 per topic), each with its
+detailed code and the Physical Science short code (CON, FORM, CALC, UNIT).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 106 of 108; both worked out, with
+the agents' notes:
+- 9.8c q4 D ("a fuse melting while the current is normal", NONE): replaced by "switching on so many appliances that the
+  mains current falls" (OVERLOAD).
+- 9.8c q8 D ("the mains current stays the same whatever is switched on", SUMI or OVERLOAD): now OVERLOAD.
+- Loose fits replaced: 9.8a q2 D ("ohm-ampere") by "the joule-second" (UNIT); 9.8b q10 C (0.18 kWh needed two
+  mistakes) by 0.34 kWh (the powers added with the hours left out, PTIME); 9.8c q7 B by "12 A, taking only the 8 A
+  appliance from 20 A" (SUMI); 9.8c q9 C by "the current rises, as the fuse's resistance has gone" (MELT).
+- Descriptions widened so their options fit by name: VR (P = I/V, P = R/I, R = V x I), SQUARE (V/P for V^2/P, R in step
+  with V, I^2 x V, V/I^2), BIGR (more current, more resistance), FUSEPLACE (current only when there is a fault).
+- Give-aways from the solver's notes: the right options of 9.8a q3, 9.8b q9, 9.8c q4, q6, q8, q9 and q11 shortened.
+- The 14 changed or re-described questions were solved and tagged again by a second pair of agents: 14 of 14; 42 of 42.
+- Kept with a reason: 9.8a q1 D ("the joule-second") is a loose UNIT fit; 9.8a q2 C (3.6 x 10^6 W) borrows the kWh
+  number; 9.8b q5 A (60 J) is PTIME (the time left out), though a wrong time (WATTH) lands there too; 9.8c q5 C and
+  q10 C ("through each appliance") are SERIES; 9.8a q3, 9.8b q2, q3, 9.8c q1 and q3 have three wrong options under one
+  mistake (the answer space is small). 9.8a q12 and 9.8b q12: the right speaker gives the formula or the numbers; the
+  others give reasons too.
+
+For a teacher (A PERSON MUST LOOK):
+1. No answers are printed for Application items 1 to 3 and 6 or Higher order item 2. The answers used are worked out
+   here: the 60 W, 220 V bulb has about 807 ohm against 484 ohm; the house uses 2.82 kWh a day, 84.6 kWh in 30 days,
+   Rs. 253.80.
+2. Fig. 32's labels (6 A, 8 A, 2 A, 4 A, 20 A) are not matched to appliances in the text; 9.8c q6 and q7 use 6, 8, 2
+   and 4 A as our own appliance currents. Every other current, power and time outside the 60 W 120 V bulb, the 12 V
+   battery and Higher order item 2 is ours.
+3. The book does not mention earth wires, MCBs or what a fuse is made of, and leaves "what is a short circuit?" as a
+   Think and discuss with no answer; no question asks about these.
+4. The book's limit of 20 A is for its own house; it says the limit differs between homes and factories.
+5. Questions that show each other's answers must not share a quiz: 9.8a q5 and q6 (240 ohm); 9.8a q8 and q12 (the
+   bulb or heater with the larger resistance); 9.8a q6 and q11 (power with the square of the voltage); 9.8a q9 and q4,
+   q5, q7 (the three forms); 9.8b q1, q4, q5 and q6 (power x time); 9.8b q2 and q9 (3.6 x 10^6 J); 9.8b q7, q8, q10 and
+   q11 (the house of Higher order item 2); 9.8c q1, q5, q8, q10 and q12 (parallel, currents add); 9.8c q2, q3, q9 and
+   q11 (the fuse); 9.8c q4, q6 and q7 (the 20 A limit).
