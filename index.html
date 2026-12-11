@@ -658,6 +658,8 @@ function FamilyHome({ role }) {
         })}
       </Card>
 
+      <FamilyGaps studentId={s.student_id} role={role} />
+
       {(feedback[s.student_id] || []).length > 0 && (
         <Card>
           <Ttl>🎯 Where to improve</Ttl>
@@ -701,6 +703,192 @@ function FamilyHome({ role }) {
 }
 function StudentHome() { return <FamilyHome role="Student" />; }
 function ParentHome() { return <FamilyHome role="Parent" />; }
+
+// ─── Learning gaps and practice — Stage 18 ───────────────────────────────────
+// A gap is opened only by an exam mistake. The student practises with short quizzes; the teacher closes the gap.
+const GAP_STATUS = {
+  open:       { label:"To practise",    color:"#C53030", bg:"#FFF5F5" },
+  practising: { label:"Practising",     color:"#B7791F", bg:"#FFFBEB" },
+  ready:      { label:"Ready to close", color:"#2B6CB0", bg:"#EBF8FF" },
+  closed:     { label:"Closed",         color:"#2F855A", bg:"#F0FFF4" },
+};
+function gapCodesText(g) { return ((g && g.codes) || []).map(c=>c.meaning).join("; "); }
+function gapDay(ts) { return ts ? examFmtDate(String(ts).slice(0, 10)) : ""; }
+
+function GapQuiz({ gap, onDone }) {
+  const [quiz, setQuiz]     = useState(null);     // { attempt_id, questions }
+  const [ans, setAns]       = useState({});
+  const [at, setAt]         = useState(0);
+  const [hint, setHint]     = useState(false);
+  const [result, setResult] = useState(null);
+  const [err, setErr]       = useState("");
+  const [busy, setBusy]     = useState(false);
+  useEffect(()=>{
+    let alive = true;
+    (async ()=>{
+      try {
+        const res = await db.rpc("gap_quiz_start", { p_gap_id:gap.id });
+        if (!alive) return;
+        if (res.error) { console.error("[quiz start]", res.error); setErr(dbErrText(res.error)); return; }
+        if (!res.data || !res.data.available) { setErr("Practice questions for this topic are not ready yet. We have been told and they are being prepared."); return; }
+        logEvent("action", "quiz-start");
+        setQuiz(res.data);
+      } catch(e) { console.error("[quiz start]", e); if (alive) setErr("Could not open the quiz. Check the internet connection and try again."); }
+    })();
+    return ()=>{ alive = false; };
+  }, [gap.id]);
+  const finish = async ()=>{
+    if (busy) return;
+    setBusy(true); setErr("");
+    try {
+      const res = await db.rpc("gap_quiz_submit", { p_attempt_id:quiz.attempt_id, p_answers:ans });
+      if (res.error) { console.error("[quiz submit]", res.error); setErr(dbErrText(res.error)); return; }
+      setResult(res.data);
+    } catch(e) { console.error("[quiz submit]", e); setErr("Could not send the answers. Check the internet connection and try again."); }
+    finally { setBusy(false); }
+  };
+  const head = (
+    <Card>
+      <div style={{ display:"flex", justifyContent:"space-between", alignItems:"center", gap:8 }}>
+        <Ttl>✏️ Practice quiz</Ttl>
+        <button onClick={()=>onDone()} style={{ padding:"7px 12px", borderRadius:10, border:"1.5px solid #1a1a2e", background:"white", color:"#1a1a2e", fontWeight:800, fontSize:12, cursor:"pointer", fontFamily:font }}>{result ? "Done" : "← Back"}</button>
+      </div>
+      <div style={{ fontSize:13, fontWeight:800, color:"#1e293b" }}>{gap.subject} · {gap.topic}</div>
+    </Card>
+  );
+  if (err && !quiz) return <React.Fragment>{head}<Card><div style={{ fontSize:13, color:"#975A16", fontWeight:600 }}>{err}</div></Card></React.Fragment>;
+  if (!quiz) return <React.Fragment>{head}<Card><div style={{ fontSize:12, color:"#64748b" }}>Loading…</div></Card></React.Fragment>;
+  const qs = quiz.questions || [];
+  if (result) {
+    const byId = {}; (result.review || []).forEach(r=>{ byId[r.question_id] = r; });
+    const line = result.status === "ready" ? "Well done. The quizzes are passed. Your teacher will now check and close this topic."
+      : result.passed ? "Passed. " + result.passes + " of " + result.needed + " quizzes done. Take the next one on another day."
+      : "Not yet. You need " + result.pass_percent + "% to pass. Read the notes below and try again.";
+    return (
+      <React.Fragment>
+        {head}
+        <Card>
+          <div style={{ fontSize:22, fontWeight:900, color:result.passed ? "#2F855A" : "#B7791F" }}>{result.correct} of {result.total} correct · {result.percent}%</div>
+          <div style={{ fontSize:13, color:"#1e293b", marginTop:6, lineHeight:1.5 }}>{line}</div>
+        </Card>
+        {qs.map((q, n)=>{
+          const r = byId[q.id] || {}, ok = r.chosen === r.correct;
+          const text = (label)=>((q.options || []).find(o=>o.label === label) || {}).text || "";
+          return (
+            <Card key={q.id}>
+              <div style={{ fontSize:13, fontWeight:700, color:"#1e293b" }}>{n + 1}. {q.text}</div>
+              <div style={{ fontSize:12, color:ok ? "#2F855A" : "#C53030", fontWeight:700, marginTop:6 }}>{ok ? "✓ " : "✗ "}Your answer: {text(r.chosen)}</div>
+              {!ok && <div style={{ fontSize:12, color:"#2F855A", fontWeight:700, marginTop:2 }}>Right answer: {text(r.correct)}</div>}
+              {!ok && r.why && <div style={{ fontSize:12, color:"#64748b", marginTop:4 }}>What went wrong: {r.why}</div>}
+            </Card>);
+        })}
+        <Btn onClick={()=>onDone()}>Done</Btn>
+      </React.Fragment>);
+  }
+  const q = qs[at], answered = qs.filter(x=>ans[x.id]).length;
+  return (
+    <React.Fragment>
+      {head}
+      <Card>
+        <div style={{ fontSize:11, color:"#64748b", fontWeight:700 }}>Question {at + 1} of {qs.length}</div>
+        <div style={{ fontSize:15, fontWeight:700, color:"#1e293b", marginTop:6, lineHeight:1.5 }}>{q.text}</div>
+        <div style={{ display:"flex", flexDirection:"column", gap:8, marginTop:12 }}>
+          {(q.options || []).map(o=>{
+            const on = ans[q.id] === o.label;
+            return (
+              <button key={o.label} onClick={()=>setAns(a=>({ ...a, [q.id]:o.label }))}
+                style={{ textAlign:"left", minHeight:46, padding:"10px 12px", borderRadius:12, border:"1.5px solid " + (on ? "#1a1a2e" : "#e2e8f0"), background:on ? "#1a1a2e" : "white",
+                  color:on ? "white" : "#1e293b", fontWeight:700, fontSize:14, cursor:"pointer", fontFamily:font }}>{o.label}. {o.text}</button>);
+          })}
+        </div>
+        {q.hint && (hint
+          ? <div style={{ fontSize:12, color:"#975A16", background:"#FFFBEB", borderRadius:10, padding:"8px 10px", marginTop:10 }}>Hint: {q.hint}</div>
+          : <button onClick={()=>setHint(true)} style={{ marginTop:10, background:"none", border:"none", color:"#2B6CB0", fontWeight:800, fontSize:12, cursor:"pointer", fontFamily:font, padding:0 }}>Show a hint</button>)}
+      </Card>
+      {err && <Card><div style={{ fontSize:12, color:"#C53030", fontWeight:600 }}>{err}</div></Card>}
+      <div style={{ display:"flex", gap:8 }}>
+        {at > 0 && <Btn bg="#475569" onClick={()=>{ setAt(at - 1); setHint(false); }}>← Previous</Btn>}
+        {at < qs.length - 1 && <Btn onClick={()=>{ setAt(at + 1); setHint(false); }}>Next →</Btn>}
+      </div>
+      {answered === qs.length
+        ? <Btn bg="#2F855A" onClick={finish}>{busy ? "Sending…" : "Finish quiz"}</Btn>
+        : <div style={{ fontSize:12, color:"#64748b", textAlign:"center" }}>{answered} of {qs.length} answered. Answer every question to finish.</div>}
+    </React.Fragment>);
+}
+
+// Student and parent: the child's topics to fix. The student practises; either of them can say why a question was not attempted.
+function FamilyGaps({ studentId, role }) {
+  const [data, setData] = useState(null);
+  const [tick, setTick] = useState(0);
+  const [quizGap, setQuizGap] = useState(null);
+  const [why, setWhy]   = useState(null);      // { id, note } while "Something else" is being written
+  const [err, setErr]   = useState("");
+  const [busy, setBusy] = useState(false);
+  useEffect(()=>{
+    let alive = true;
+    (async ()=>{
+      try {
+        const res = await db.rpc("family_gaps");
+        if (!alive) return;
+        if (res.error) { console.error("[family gaps]", res.error); return; }
+        setData(res.data || {});
+      } catch(e) { console.error("[family gaps]", e); }
+    })();
+    return ()=>{ alive = false; };
+  }, [tick]);
+  const gaps = (data && data.children && data.children[studentId]) || [];
+  const saveWhy = async (g, reason, note)=>{
+    if (busy) return;
+    setBusy(true); setErr("");
+    try {
+      const res = await db.rpc("gap_reason_set", { p_gap_id:g.id, p_reason:reason, p_note:note || null });
+      if (res.error) { console.error("[gap reason]", res.error); setErr(dbErrText(res.error)); return; }
+      setWhy(null); setTick(t=>t + 1);
+    } catch(e) { console.error("[gap reason]", e); setErr("Could not save. Try again."); }
+    finally { setBusy(false); }
+  };
+  if (quizGap) return <GapQuiz gap={quizGap} onDone={()=>{ setQuizGap(null); setTick(t=>t + 1); }} />;
+  if (gaps.length === 0) return null;
+  const needed = Number(data.passes_needed) || 2;
+  const chip = { padding:"8px 10px", borderRadius:10, border:"1.5px solid #e2e8f0", background:"white", color:"#1e293b", fontWeight:700, fontSize:12, cursor:"pointer", fontFamily:font };
+  return (
+    <Card>
+      <Ttl>🧩 Topics to fix</Ttl>
+      <div style={{ fontSize:11, color:"#64748b", marginBottom:8 }}>Each one comes from an exam question that lost marks. Pass {needed} short quiz{needed === 1 ? "" : "zes"} on different days, then the teacher checks and closes it.</div>
+      {err && <div style={{ fontSize:12, color:"#C53030", fontWeight:600, marginBottom:8 }}>{err}</div>}
+      {gaps.map(g=>{
+        const st = GAP_STATUS[g.status] || GAP_STATUS.open, live = g.status === "open" || g.status === "practising";
+        return (
+          <div key={g.id} style={{ padding:"10px 0", borderBottom:"1px solid #f1f5f9" }}>
+            <div style={{ display:"flex", justifyContent:"space-between", gap:8, alignItems:"flex-start" }}>
+              <div style={{ fontSize:13, fontWeight:800, color:"#1e293b" }}>{g.subject} · {g.topic}</div>
+              <Badge text={g.status === "ready" ? "Waiting for teacher" : g.status === "closed" ? "Fixed ✓" : st.label} color={st.color} bg={st.bg} />
+            </div>
+            {g.chapter_name && <div style={{ fontSize:11, color:"#64748b", marginTop:2 }}>Ch {g.chapter_no} · {g.chapter_name}</div>}
+            {gapCodesText(g) && <div style={{ fontSize:12, color:"#C53030", marginTop:4 }}>What went wrong: {gapCodesText(g)}</div>}
+            {g.status !== "closed" && <div style={{ fontSize:12, color:"#1e293b", marginTop:4 }}>{g.passes} of {needed} quiz{needed === 1 ? "" : "zes"} passed{g.last_percent !== null && g.last_percent !== undefined ? " · last quiz " + g.last_percent + "%" : ""}</div>}
+            {g.na_reason && <div style={{ fontSize:11, color:"#64748b", marginTop:4 }}>Not attempted in the exam: {g.na_reason}{g.na_note ? " (" + g.na_note + ")" : ""}</div>}
+            {g.needs_reason && (
+              <div style={{ background:"#FFFBEB", borderRadius:10, padding:10, marginTop:8 }}>
+                <div style={{ fontSize:12, fontWeight:800, color:"#975A16", marginBottom:6 }}>This question was not attempted in the exam. What happened?</div>
+                <div style={{ display:"flex", flexWrap:"wrap", gap:6 }}>
+                  {(data.reasons || []).map(r=>(
+                    <button key={r} disabled={busy} style={chip} onClick={()=>{ if (r === "Something else") setWhy({ id:g.id, note:"" }); else saveWhy(g, r, null); }}>{r}</button>))}
+                </div>
+                {why && why.id === g.id && (
+                  <div style={{ marginTop:8, display:"flex", flexDirection:"column", gap:8 }}>
+                    <Inp label="A few words about what happened" value={why.note} onChange={e=>{ const v = e.target.value; setWhy(w=>w ? { ...w, note:v.slice(0, 200) } : w); }} />
+                    <Btn onClick={()=>saveWhy(g, "Something else", why.note)}>{busy ? "Saving…" : "Save"}</Btn>
+                  </div>)}
+              </div>)}
+            {live && role === "Student" && (Number(g.bank) >= 3
+              ? <div style={{ marginTop:8 }}><Btn onClick={()=>setQuizGap(g)}>Practise now</Btn></div>
+              : <div style={{ fontSize:11, color:"#975A16", marginTop:6 }}>Practice questions for this topic are not ready yet.</div>)}
+            {live && role !== "Student" && <div style={{ fontSize:11, color:"#64748b", marginTop:6 }}>{Number(g.bank) >= 3 ? "The practice quiz is taken from the student's own login." : "Practice questions for this topic are not ready yet."}</div>}
+          </div>);
+      })}
+    </Card>);
+}
 
 // ─── Houses and events — Stage 12: saved in the database, same for everyone ───
 const HOUSE_NAMES = ["Red","Blue","Green","Yellow"];
@@ -5037,6 +5225,123 @@ function ExamsTab({ assignment, role, showToast }) {
   );
 }
 
+// ─── Learning gaps (staff) — Stage 18: the teacher decides, backed by the quiz record ───
+function GapsTab({ assignment, role, showToast }) {
+  const isPrincipal = role === "Principal";
+  const [sections, setSections] = useState([]);
+  const [cs, setCs]       = useState(assignment ? assignment.class + "|" + assignment.section : "");
+  const [data, setData]   = useState(null);
+  const [err, setErr]     = useState("");
+  const [filter, setFilter] = useState("");
+  const [tick, setTick]   = useState(0);
+  const [act, setAct]     = useState(null);     // { id, action, reason }
+  const [busy, setBusy]   = useState(false);
+  useEffect(()=>{ if (assignment) setCs(assignment.class + "|" + assignment.section); }, [assignment && assignment.class, assignment && assignment.section]);
+  useEffect(()=>{
+    if (!isPrincipal) return;
+    let alive = true;
+    (async ()=>{
+      try {
+        const res = await db.rpc("staff_class_sections");
+        if (!alive || res.error) { if (res.error) console.error("[gaps classes]", res.error); return; }
+        setSections(res.data || []);
+        if (!cs && res.data && res.data[0]) setCs(res.data[0].class + "|" + res.data[0].section);
+      } catch(e) { console.error("[gaps classes]", e); }
+    })();
+    return ()=>{ alive = false; };
+  }, [isPrincipal]);
+  useEffect(()=>{
+    if (!cs) return;
+    let alive = true;
+    setData(null);
+    (async ()=>{
+      try {
+        const p = cs.split("|");
+        const res = await db.rpc("gaps_class", { p_class:p[0], p_section:p[1] });
+        if (!alive) return;
+        if (res.error) { console.error("[gaps]", res.error); setErr(dbErrText(res.error)); return; }
+        setErr(""); setData(res.data || { gaps:[] });
+      } catch(e) { console.error("[gaps]", e); if (alive) setErr("Could not load the learning gaps. Try again."); }
+    })();
+    return ()=>{ alive = false; };
+  }, [cs, tick]);
+  const decide = async (g, action, reason)=>{
+    if (busy) return;
+    setBusy(true); setErr("");
+    try {
+      const res = await db.rpc("gap_decide", { p_gap_id:g.id, p_action:action, p_reason:reason || null });
+      if (res.error) { console.error("[gap decide]", res.error); setErr(dbErrText(res.error)); return; }
+      setAct(null); setTick(t=>t + 1);
+      if (showToast) showToast(action === "close" ? "Gap closed for " + g.name : "Gap kept open for " + g.name);
+    } catch(e) { console.error("[gap decide]", e); setErr("Could not save. Try again."); }
+    finally { setBusy(false); }
+  };
+  const gaps = (data && data.gaps) || [], needed = Number(data && data.passes_needed) || 2;
+  const order = ["ready", "open", "practising", "closed"];
+  const count = (k)=>gaps.filter(g=>g.status === k).length;
+  const shown = filter || order.find(k=>count(k) > 0) || "ready";
+  const small = (label, onClick, color)=>(
+    <button onClick={onClick} disabled={busy} style={{ padding:"8px 12px", borderRadius:10, border:"1.5px solid " + (color || "#1a1a2e"), background:"white", color:color || "#1a1a2e", fontWeight:800, fontSize:12, cursor:"pointer", fontFamily:font }}>{label}</button>);
+  return (
+    <div style={{ display:"flex", flexDirection:"column", gap:12 }}>
+      <Card>
+        <Ttl>🧩 Learning gaps{cs ? " · Class " + cs.replace("|", "") : ""}</Ttl>
+        <div style={{ fontSize:12, color:"#64748b", marginBottom:10 }}>
+          A gap opens when an exam question loses marks. The student practises with quizzes. After {needed} passed quiz{needed === 1 ? "" : "zes"} on different days it shows as Ready to close, and you decide.
+        </div>
+        {isPrincipal && sections.length > 0 && <Sel label="Class" value={cs} onChange={e=>{ setCs(e.target.value); setFilter(""); }} options={sections.map(x=>({ value:x.class + "|" + x.section, label:"Class " + x.class + x.section }))} />}
+        {!isPrincipal && !cs && <div style={{ fontSize:12, color:"#975A16" }}>Choose a class first.</div>}
+        {err && <div style={{ fontSize:12, color:"#C53030", fontWeight:600, marginTop:8 }}>{err}</div>}
+        {data && (
+          <div style={{ display:"flex", gap:6, flexWrap:"wrap", marginTop:10 }}>
+            {order.map(k=>(
+              <button key={k} onClick={()=>setFilter(k)} style={{ padding:"7px 10px", borderRadius:14, fontSize:12, fontWeight:800, cursor:"pointer", fontFamily:font,
+                border:"1.5px solid " + (shown === k ? GAP_STATUS[k].color : "#e2e8f0"), background:shown === k ? GAP_STATUS[k].bg : "white", color:GAP_STATUS[k].color }}>{GAP_STATUS[k].label} · {count(k)}</button>))}
+          </div>)}
+      </Card>
+      {cs && !data && !err && <Card><div style={{ fontSize:12, color:"#64748b" }}>Loading…</div></Card>}
+      {data && gaps.length === 0 && <Card><div style={{ fontSize:12, color:"#64748b" }}>No learning gaps here yet. They appear after exam marks are entered with mistake circles.</div></Card>}
+      {data && gaps.length > 0 && count(shown) === 0 && <Card><div style={{ fontSize:12, color:"#64748b" }}>None in this list.</div></Card>}
+      {gaps.filter(g=>g.status === shown).map(g=>{
+        const mine = act && act.id === g.id;
+        return (
+          <Card key={g.id}>
+            <div style={{ fontSize:14, fontWeight:800, color:"#1e293b" }}>{g.roll_number ? g.roll_number + " · " : ""}{g.name}</div>
+            <div style={{ fontSize:13, color:"#1e293b", marginTop:2 }}>{g.subject} · {g.topic}</div>
+            {g.chapter_name && <div style={{ fontSize:11, color:"#64748b", marginTop:2 }}>Ch {g.chapter_no} · {g.chapter_name}</div>}
+            {gapCodesText(g) && <div style={{ fontSize:12, color:"#C53030", marginTop:4 }}>Mistake: {gapCodesText(g)}</div>}
+            <div style={{ fontSize:11, color:"#64748b", marginTop:4 }}>
+              Opened {gapDay(g.opened_at)} · seen in {g.times_seen} exam{Number(g.times_seen) === 1 ? "" : "s"}{g.reopened_count ? " · reopened " + g.reopened_count + " time" + (g.reopened_count === 1 ? "" : "s") : ""}
+            </div>
+            <div style={{ fontSize:12, color:"#1e293b", marginTop:4, fontWeight:700 }}>
+              {Number(g.attempts) === 0 ? "No quiz taken yet" : g.passes + " of " + needed + " quizzes passed · " + g.attempts + " taken · last " + g.last_percent + "% on " + gapDay(g.last_attempt_at)}
+              {g.status === "ready" && g.days_ready !== null && g.days_ready !== undefined ? " · ready for " + g.days_ready + " day" + (g.days_ready === 1 ? "" : "s") : ""}
+            </div>
+            {Number(g.bank) < 3 && g.status !== "closed" && <div style={{ fontSize:11, color:"#975A16", marginTop:4 }}>Practice is not available yet for this topic. AgentEdge has been told.</div>}
+            {g.na_reason && <div style={{ fontSize:11, color:"#64748b", marginTop:4 }}>Not attempted: {g.na_reason}{g.na_note ? " (" + g.na_note + ")" : ""} · said by the {g.na_by}</div>}
+            {g.needs_reason && <div style={{ fontSize:11, color:"#975A16", marginTop:4 }}>The family has not yet said why the question was not attempted.</div>}
+            {g.status === "closed" && <div style={{ fontSize:11, color:"#2F855A", marginTop:4, fontWeight:700 }}>Closed {gapDay(g.closed_at)} · {g.close_kind === "quiz_evidence" ? "after the quizzes" : "teacher's decision"}{g.decision_note ? " · " + g.decision_note : ""}</div>}
+            {g.status !== "closed" && g.kept_open_at && g.decision_note && <div style={{ fontSize:11, color:"#64748b", marginTop:4 }}>Kept open {gapDay(g.kept_open_at)}: {g.decision_note}</div>}
+            {g.can_decide && g.status !== "closed" && (
+              <div style={{ marginTop:10 }}>
+                {mine && (
+                  <div style={{ marginBottom:8 }}>
+                    <Inp label={act.action === "close" ? (g.status === "ready" ? "Note (optional)" : "Why are you closing it without the quizzes?") : "Why should it stay open?"}
+                      value={act.reason} onChange={e=>{ const v = e.target.value; setAct(a=>a ? { ...a, reason:v.slice(0, 300) } : a); }} />
+                  </div>)}
+                <div style={{ display:"flex", gap:8, flexWrap:"wrap" }}>
+                  {mine
+                    ? <React.Fragment>{small(act.action === "close" ? "Close the gap now" : "Keep it open", ()=>decide(g, act.action, act.reason), act.action === "close" ? "#2F855A" : "#B7791F")}{small("Cancel", ()=>setAct(null), "#64748b")}</React.Fragment>
+                    : g.status === "ready"
+                      ? <React.Fragment>{small("Close gap", ()=>setAct({ id:g.id, action:"close", reason:"" }), "#2F855A")}{small("Keep open", ()=>setAct({ id:g.id, action:"keep_open", reason:"" }), "#B7791F")}</React.Fragment>
+                      : small("Close without quiz evidence", ()=>setAct({ id:g.id, action:"close", reason:"" }), "#64748b")}
+                </div>
+              </div>)}
+          </Card>);
+      })}
+    </div>);
+}
+
 function AdminPanel({ students, setStudents, housePoints, setHousePoints, events, setEvents, assignment, assignments=[], asgIdx=0, onPickAssignment, role, initialTab, navGuardRef }) {
   const [tab, setTab]     = useState(initialTab || "marks");
   const [toast, setToast] = useState("");
@@ -5109,6 +5414,7 @@ function AdminPanel({ students, setStudents, housePoints, setHousePoints, events
     {id:"syllabus", icon:"📘", label:"Syllabus"},
     {id:"sakha",  icon:"🎙️", label:"Sakha"},
     {id:"exams",  icon:"🧾", label:"Exams"},
+    {id:"gaps",   icon:"🧩", label:"Gaps"},
     {id:"house",  icon:"🏆", label:"Points"},
     {id:"events", icon:"🎯", label:"Events"},
   ];
@@ -5202,6 +5508,9 @@ function AdminPanel({ students, setStudents, housePoints, setHousePoints, events
       {tab==="exams" && (
         <ExamsTab assignment={assignment} role={role} showToast={showToast} />
       )}
+
+      {/* GAPS — Stage 18: learning gaps of the class */}
+      {tab==="gaps" && <GapsTab assignment={assignment} role={role} showToast={showToast} />}
 
       {/* POINTS — Stage 12: saved to the database */}
       {tab==="house" && <PointsAdmin assignment={assignment} showToast={showToast} />}
@@ -5814,7 +6123,47 @@ function TeacherToday({ onOpenTool }) {
 }
 
 // ── Principal: only what needs attention ─────────────────────────────────────
+// Stage 18: what waits for the principal in exams and learning gaps.
+function PrincipalAlerts({ onOpenTool, onCount }) {
+  const [a, setA] = useState(null);
+  useEffect(()=>{
+    let alive = true;
+    (async ()=>{
+      const res = await dayRpc("principal_alerts");
+      if (!alive) return;
+      if (res.error) { console.error("[principal alerts]", res.error); return; }
+      if (res.data) { setA(res.data); if (onCount) onCount((res.data.papers_waiting || []).length + (res.data.ready_untouched || []).length + (res.data.no_practice || []).length); }
+    })();
+    return ()=>{ alive = false; };
+  }, []);
+  if (!a) return null;
+  const pw = a.papers_waiting || [], ru = a.ready_untouched || [], np = a.no_practice || [];
+  if (pw.length + ru.length + np.length === 0) return null;
+  const row = { fontSize:13, color:"#1e293b", padding:"5px 0", borderBottom:"1px solid #f1f5f9" };
+  return (
+    <React.Fragment>
+      {pw.length > 0 && (
+        <Card>
+          <Ttl>🧾 Exam papers waiting for your approval · {pw.length}</Ttl>
+          {pw.map(p=><div key={p.id} style={row}><b>Class {p.class}{p.section} · {p.subject}</b> · {p.exam_type} · {p.title}{p.teacher ? " · " + p.teacher : ""}</div>)}
+          <BigBtn style={{ width:"100%", marginTop:10 }} onClick={()=>onOpenTool("exams", null, null)}>Open exam papers</BigBtn>
+        </Card>)}
+      {ru.length > 0 && (
+        <Card>
+          <Ttl>🧩 Gaps ready to close, not looked at for {a.ready_days}+ days</Ttl>
+          {ru.map((x, i)=><div key={i} style={row}><b>Class {x.class}{x.section} · {x.subject}</b> · {x.gaps} gap{x.gaps === 1 ? "" : "s"} · oldest {x.oldest_days} days{x.teachers ? " · " + x.teachers : ""}</div>)}
+          <BigBtn style={{ width:"100%", marginTop:10 }} bg="#f1f5f9" color="#1e293b" onClick={()=>onOpenTool("gaps", null, null)}>Open learning gaps</BigBtn>
+        </Card>)}
+      {np.length > 0 && (
+        <Card>
+          <Ttl>✏️ No practice for {a.idle_days}+ days</Ttl>
+          {np.map((x, i)=><div key={i} style={row}><b>Class {x.class}{x.section}</b> · {x.students} student{x.students === 1 ? "" : "s"} · {x.gaps} open gap{x.gaps === 1 ? "" : "s"}</div>)}
+        </Card>)}
+    </React.Fragment>);
+}
+
 function PrincipalToday({ onOpenTool }) {
+  const [extra, setExtra] = useState(0);
   const [data, setData] = useState(null);
   const [err, setErr]   = useState("");
   const [tick, setTick] = useState(0);
@@ -5856,7 +6205,8 @@ function PrincipalToday({ onOpenTool }) {
       </div>
       {err && <Card><div style={{ fontSize:12, color:"#C53030", fontWeight:600, marginBottom:10 }}>{err}</div><BigBtn onClick={()=>setTick(t=>t + 1)}>Try again</BigBtn></Card>}
       {!data && !err && <Card><div style={{ fontSize:12, color:"#64748b" }}>Loading…</div></Card>}
-      {data && items === 0 && <DayNote tone="good">Nothing needs you right now.{d.school_day === false ? " It is Sunday." : ""}</DayNote>}
+      <PrincipalAlerts onOpenTool={onOpenTool} onCount={setExtra} />
+      {data && items + extra === 0 && <DayNote tone="good">Nothing needs you right now.{d.school_day === false ? " It is Sunday." : ""}</DayNote>}
 
       {data && missing.length > 0 && (
         <Card>

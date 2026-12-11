@@ -27,7 +27,7 @@ const kid=(o)=>Object.assign({student_id:'s1',name:'Asha Rao',class:'9',section:
     marks:[{subject:'Mathematics',exam_type:'Class Test',exam_date:'2026-12-01',score:18,max_marks:25},{subject:'English',exam_type:'Class Test',exam_date:'2026-12-01',score:20,max_marks:25}],
     homework:[{homework_id:'h1',title:'Worksheet 3',subject:'Mathematics',due_date:'2026-12-10',status:'Graded',score:8,max_score:10},{homework_id:'h2',title:'Essay',subject:null,due_date:null,status:'Not Submitted',score:null,max_score:null}]})]},error:null}); } };
   let el=await mount(db,'StudentHome'); let t=el.textContent;
-  assert.deepEqual(calls,['family_overview','family_exam_feedback','family_week']);
+  assert.deepEqual(calls.filter(c=>c!=='family_gaps'),['family_overview','family_exam_feedback','family_week']); assert.ok(calls.includes('family_gaps'));
   for (const x of ['Hi, Asha','Class 9A · Roll no 4 · Adm no 1446','Red House · 10 points earned','90%','present in 36 of 40 periods','3 absent · 2 late · 1 on leave · 6 day(s) marked · last on 8 Dec 2026','75%','Nov 26','Class Test · 1 Dec 2026','38 / 50','Mathematics18 / 25','Worksheet 3','Graded','Mathematics · due 10 Dec 2026 · 8 / 10 marks','Essay','Not Submitted','General','Where to improve','Social Studies · Time zones3 / 5','Class Test 3 · 1 Dec 2026 · Q 1 · Ch 1 Our Earth','Main mistake: Factual error']) assert.ok(t.includes(x),'missing: '+x+'\n'+t);
   assert.ok(!t.includes('Thanmaya') && !t.includes('report cards') && !t.includes('Other child'),'no sample data, no other child');
   console.log('1 ok  student sees own attendance, marks, homework');
