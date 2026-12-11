@@ -48,9 +48,9 @@ Application of concepts item 2 is printed "The magnification product by a mirror
 | C | 8 | 1.4b | Locating an image with two rays: object beyond C, between F and P, at C, at F (pp. 7-10; Application item 5; HOT item 2) | 12 questions drafted |
 | C | 9 | 1.5a | Rules for rays on a convex mirror and its image: erect, diminished, virtual, between P and F (pp. 11-12; MCQ 5, 6; Application item 6) | 12 questions drafted |
 | C | 10 | 1.9a | Uses of concave and convex mirrors: shaving and dentists' mirrors, dish antennas, the solar cooker, parabolic headlights, rear-view mirrors (pp. 10, 15-16; Reflections item 2; Application item 3) | 12 questions drafted |
-| D | 11 | 1.6a | Derivation of the mirror formula: similar triangles, uv = uf + vf (pp. 12-13) | to do |
-| D | 12 | 1.7a | Sign convention: distances from the pole, direction of the incident light, heights up or down (p. 14; MCQ 8) | to do |
-| D | 13 | 1.6b | Using 1/f = 1/v + 1/u to find the image distance for a concave mirror (Example pp. 14-15; Application item 1) | to do |
+| D | 11 | 1.6a | Derivation of the mirror formula: similar triangles, uv = uf + vf (pp. 12-13) | 12 questions drafted |
+| D | 12 | 1.7a | Sign convention: distances from the pole, direction of the incident light, heights up or down (p. 14; MCQ 8) | 12 questions drafted |
+| D | 13 | 1.6b | Using 1/f = 1/v + 1/u to find the image distance for a concave mirror (Example pp. 14-15; Application item 1) | 12 questions drafted |
 | E | 14 | 1.6c | Finding the object distance or the focal length; convex mirror calculations (MCQ 7; HOT item 1) | to do |
 | E | 15 | 1.8a | Magnification m = hi/ho = -v/u: what its sign and size say (p. 14; MCQ 4; Application item 2) | to do |
 | E | 16 | 1.8b | Position, nature and size of the image together (Example pp. 14-15; Application item 1; HOT item 1; MCQ 9) | to do |
@@ -224,3 +224,60 @@ For a teacher to confirm from the printed book:
 4. 1.9a question 12 (a concave mirror used by mistake as a rear-view mirror) is ours; the image is real and forms
    about 1.1 m in front of the mirror, near the rider, so what is actually seen may be blurred.
 5. Every number in Block C is ours.
+
+## Block D briefs
+
+Textbook facts used (pp. 12-15, 17-19): the derivation uses two rays from the tip B of the object AB: one parallel to
+the axis, reflected through F (it strikes the mirror at X), and one through C, reflected back along itself; they meet
+at B' (fig. 21). Triangles ABC and A'B'C are similar: AB/A'B' = AC/A'C (1). X is joined to the axis by a perpendicular
+meeting it at P'; triangles P'XF and A'B'F are similar: P'X/A'B' = P'F/A'F (2). P'X = AB, so AB/A'B' = P'F/A'F (3);
+from (1) and (3), AC/A'C = P'F/A'F (4); "if the paraxial rays (rays which are travelling very near to principal axis)
+are considered", P' coincides with P (5). AC = PA - PC, A'C = PC - PA', A'F = PA' - PF; with PA = u, PC = R = 2f,
+PA' = v, PF = f: (u - 2f)/(2f - v) = f/(v - f), so uv - uf - 2vf + 2f^2 = 2f^2 - vf, uv = uf + vf, and dividing by uvf,
+1/f = 1/v + 1/u; sign conventions must be applied when using it (pp. 12-13). Sign convention: all distances from the
+pole; distances in the direction of the incident light positive, against it negative; heights upward from the axis
+positive, downward negative (p. 14). The Example: ho = 4 cm, u = -25 cm, f = -15 cm; 1/v = -1/15 + 1/25 = -2/75,
+v = -37.5 cm, the screen 37.5 cm from the pole, the image real; hi = -6 cm, inverted, enlarged (pp. 14-15).
+Application item 1 (object 10 cm from a concave mirror of R 8 cm), Higher Order item 1 (convex mirror, R 3 m, bus at
+5 m), MCQ item 8 (distances measured from the pole) (pp. 17-19).
+
+Core ideas and must-knows:
+- 1.6a: the two rays and the two pairs of similar triangles; P'X = AB because the ray from B is parallel to the axis;
+  P' is taken as P only for paraxial rays; PC = 2f; the algebra from (5) to 1/f = 1/v + 1/u. The lengths AC = PA - PC
+  and A'C = PC - PA' fit the figure's case (object beyond C, image between F and C).
+- 1.7a: the three rules; the sign of a distance comes from the direction of the incident light, not from left or right,
+  the kind of mirror or the object being real; so a concave mirror's f is negative and a convex mirror's positive
+  because of where F is; a negative height is below the axis (inverted).
+- 1.6b: 1/v = 1/f - 1/u with u and f carrying their signs; turn 1/v back into v; f = R/2 when R is given; a negative v
+  is in front of the mirror (the Example's real image).
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch01_blockD.json` (7 for 1.6a, 5 for 1.7a, 5 for
+1.6b), each with its detailed code and the Physical Science short code.
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 105 of 108; all 3 worked out:
+- 1.6a question 8, option "A' is at C itself" was tagged as misreading the lengths, not as C taken for F; it was
+  replaced by "A is farther from P than F is; A' is between P and F", which is the C-and-F mistake.
+- 1.6a question 12, option A mixed the paraxial step with C taken as F; it now blames the paraxial step only.
+- 1.6b question 12, option D could be a sign slip or a misread sign; it now shows v = +30 cm and +13.3 cm (a sign slip).
+The agents' notes also led to: one wrong option corrected (1.6b question 6, R used for f gives v = -40 cm, not +40);
+short correct reasons added to the right options of 1.7a questions 3, 5, 6 and 10 (they were the only bare values);
+1.6a question 4 and 1.7a question 8 right options shortened; 1.6a question 11 no longer names Table 2; five mistake
+descriptions widened to say what the options show (1.7a direction and focal-length mistakes; 1.6b reciprocal, radius
+and reading mistakes); two options reworded so each carries one mistake (1.7a questions 11 and 12). The whole block was
+then tagged again by a third agent: 108 of 108. One option was reworded after that (1.7a question 6, "1.5 m; a focal
+length needs no sign"), checked by us only.
+Kept with a reason: 1.6a question 11 option "v = f" is tagged as an algebra slip (the vf term left out); the third
+agent called the fit weak, but no other named mistake leads there. 1.6a questions 1 to 5, 8 and 9 and 1.6b question 4
+have three wrong options with the same mistake: the answer space (which ray, which triangles, which length) is small.
+
+For a teacher to confirm from the printed book:
+1. The online copy loses the primes (A', B', P'); they are read from the working. The figure (fig. 21) cannot be seen;
+   the object beyond C and the image between F and C are read from AC = PA - PC and A'C = PC - PA' (1.6a question 8).
+2. The book states the sign convention as three rules only. It does not say in words that a concave mirror's f is
+   negative, that a convex mirror's f is positive, or that a negative v means a real image; 1.7a questions 5, 6, 9 and
+   10 and 1.6b question 4 work these out from the three rules and the Example.
+3. No answer is printed for Application item 1; the answer used is v = -20/3 cm (about 6.7 cm in front, real).
+   Higher Order item 1 is used only for its signs (u = -5 m, f = +1.5 m); its answer is left for Block E.
+4. 1.6a questions 7, 10 and 11 use the derivation's lengths (no signs) to test the algebra, as the book does before it
+   mentions signs; 1.6a question 11 checks Table 2's row "object at C, image at C".
+5. Every number in Block D outside the Example and the two book items is ours.
