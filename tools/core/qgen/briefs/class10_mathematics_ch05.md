@@ -773,3 +773,23 @@ For a teacher to confirm from the printed book:
 - Kept: 5.3h q7 B (constant 1600) stays ONCE, though the agent said CALC: the factor 2 is the second group, and leaving it out gives the same line.
 - Kept: 5.3h q7 D (constant 1000) stays OTHER, though the agent said CALC: it is x² + (60 - x)² = 1600, each child giving the size of their own group.
 - Kept: 5.3i q10 A (2 hours) stays STREAM, though the agent said NOTASKED: it is 24 ÷ (9 + 3), the stream added going upstream; it is also the downstream time.
+
+### Block D (11 Dec 2026): tag check 162 of 180, 15 options or tags changed (the blind solve was done when the block was written)
+- 5.4a q7 C: option "one line finds x and the other line finds 2" (no named mistake) replaced by "Because (x + 2)² is x² + 4, which has two terms" (ROOTP).
+- 5.4a q11 C ("-√5 must be left out, so x = √5"): tag KEEPNEG to ONEROOT. There is no story here; it keeps the positive square root only.
+- 5.4b q5 D: option "4 is the coefficient of x, and the coefficient goes on each side" (no named mistake) replaced by "Because 4 + 4 = 8 is the number that completes the square of x² + 4x" (DOUBLE: adds 8).
+- 5.4b q9 B: option "49" (no named mistake gives it) replaced by "3.5" (DOUBLE: (2b)² = 49). Check line changed to match.
+- 5.4b q9 D (98): tag DOUBLE to NOSQUARE. It is b/2 = 49, halving without squaring.
+- 5.4c q2 B: option "x² + 9 = -10x" (the wrong term moved; no named mistake) replaced by "x² - 10x + 25 = -9" (ADD: 25 added to one side only).
+- 5.4c q11 D: option "b = -4 and c = -5" (numbers copied from the bracket; no named mistake) replaced by "b = -8 and c = 16" (CONST: the 5 dropped).
+- 5.4d q1 C: option "Because x itself can never be negative" (no named mistake) replaced by "The book is wrong: x = -1 makes it negative" (NEGSQ).
+- 5.4d q5 A (71/64): tag SIGN to CALC. The constant was moved correctly; the slip is in working out -80/64 + 9/64.
+- 5.4d q9 D: option "Only x² - 6x + 10 = 0" (no named mistake leads to it) replaced by "Both: they give (x - 3)² = 19 and (x - 3)² = 17" (SIGN: each constant moved without its minus). Check line extended.
+- 5.4d q12 A: option "Every c less than 9" (no named mistake) replaced by "Every c less than -9" (SIGN: c moved without its minus gives 9 + c). Check line extended.
+- 5.4e q3 D (the square of b/2): tag DERIV to DENOM. It divides by 2 where it should divide by 2a.
+- 5.4e q5 C ("+ when b is positive, - when b is negative"): tag MINUSB to ONEROOT. Whatever the rule, it gives one root only.
+- 5.4e q6 C ((b² - ac)/(4a²)): tag DERIV to DISC. The 4 is left out of the part under the root, which DISC names.
+- 5.4e q12 D: option "x² - 6x + 8 = 0" (the number under the root taken as c; no named mistake) replaced by "x² - 6x + 28 = 0" (DISC: 36 - c = 8, the 4 left out). Check line changed to match.
+- Description widened: 5.4a HALVE now names squaring (81 from x² = 9); this is 5.4a q1 D, where the agent said NONE. Tag kept.
+- Description widened: 5.4a ROOTP now names giving minus the known root as the other root; this is 5.4a q12 A (-4), where the agent said SIGNP. Tag kept; SIGNP (x - 1 = -3 read as x = -3 - 1) also gives -4.
+- Kept: 5.4e q12 C (x² - 6x - 7 = 0) stays DISC, though the agent said MINUSB: it is 36 + 4c = 8, the b² + 4ac slip; losing the sign of c gives it too.
