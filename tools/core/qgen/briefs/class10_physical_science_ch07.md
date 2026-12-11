@@ -53,9 +53,9 @@ to 6, Application items 1 to 10, Higher order items 1 and 2, Multiple choice ite
 | B | 4 | 7.2a | Newlands' law of octaves (1865): every eighth element like the first, H F Cl and Li Na K, the music scale (pp. 125-127) | 12 questions drafted |
 | B | 5 | 7.2b | Limitations of the octaves: Co and Ni in one place, dissimilar elements together, only 56 elements (pp. 126-127) | 12 questions drafted |
 | B | 6 | 7.3a | Mendeleeff's periodic law; oxide and hydride formulae by group, Table 2(a) (p. 128) | 12 questions drafted |
-| C | 7 | 7.3b | Mendeleeff's table: groups A and B, periods, gaps, eka elements and Table 3 (pp. 129-130) | to do |
-| C | 8 | 7.3c | Corrected atomic weights (beryllium), anomalous series, limitations (Te and I, Cu Ag Au with alkali metals, Mn with Cl, hydrogen) (pp. 130-131) | to do |
-| C | 9 | 7.4a | Moseley, atomic number and the modern periodic law; how it puts Mendeleeff's anomalies right (pp. 131-132) | to do |
+| C | 7 | 7.3b | Mendeleeff's table: groups A and B, periods, gaps, eka elements and Table 3 (pp. 129-130) | 12 questions drafted |
+| C | 8 | 7.3c | Corrected atomic weights (beryllium), anomalous series, limitations (Te and I, Cu Ag Au with alkali metals, Mn with Cl, hydrogen) (pp. 130-131) | 12 questions drafted |
+| C | 9 | 7.4a | Moseley, atomic number and the modern periodic law; how it puts Mendeleeff's anomalies right (pp. 131-132) | 12 questions drafted |
 | D | 10 | 7.4b | The long form: 18 groups, 7 periods, period lengths, period number from the shells (pp. 132-136; MCQ 1, Reflections 5) | to do |
 | D | 11 | 7.4c | s, p, d and f blocks from the last electron; transition and inner transition elements (pp. 133-137; Application 8) | to do |
 | D | 12 | 7.4d | Finding period, group and block from a configuration or an atomic number (Reflections 4; Application 1, 3, 10; MCQ 2, 3) | to do |
@@ -192,3 +192,61 @@ For a teacher (A PERSON MUST LOOK):
    line: 15, 22); 7.2b q1, q6, q7 and q11 (Co & Ni, Pt & Ir); 7.2b q2, q8 and q10 (56 elements); 7.2b q5 and q12
    (music); 7.3a q1, q8 and q12 (atomic weights); 7.3a q5, q7 and q11 (hydrides); 7.3a q6 and q10 (valency from the
    oxide).
+
+## Block C briefs
+
+Textbook facts used (pp. 128-132, 146): Mendeleeff's table has 8 groups (I to VIII), each split into sub-groups A and
+B (IA the alkali metals Li, Na, K, Rb, Cs; IB the coinage metals Cu, Ag, Au), and 7 periods; gaps for elements not yet
+found, named with "eka": eka-boron, eka-aluminium, eka-silicon became scandium, gallium (1875) and germanium (1886);
+Table 3: eka-aluminium 68, 5.9, Ea2O3, EaCl3 against gallium 69.72, 5.94, Ga2O3, GaCl3; eka-silicon 72, density
+unclear, EsO2, EsCl4 against germanium 72.59, 5.47, GeO2, GeCl4; the gallium box (it would melt in the hand: 30.2
+degrees C against body temperature 37 degrees C); the mendelevium box (element 101); beryllium: equivalent weight 4.5,
+valency 3 gave 13.5, valency 2 gives 9 and group II with Mg and Ca (indium and gold corrected the same way, no
+figures); anomalous series: Te (127.6) before I (126.9) accepted to keep them in the right groups; limitations: Te
+before I, Li Na K with Cu Ag Au, Cl (VII A, non-metal) with Mn (VII B, metal); Think and Discuss on hydrogen in group I
+(a diatomic gas, while the alkali metals are solids), the gaps, Ea2O3 and EsO2; Moseley (1913): elements hit by
+high-energy electrons give X-rays, from which he calculated the number of positive charges, the atomic number, more
+fundamental than atomic weight; modern periodic law (atomic numbers; a later form, electronic configurations); Te has
+an atomic number one less than I; What we have learnt: Mendeleeff atomic masses, Moseley atomic numbers, modern
+electronic configurations.
+
+Core ideas and must-knows:
+- 7.3b: 8 groups with A and B, 7 periods; gaps were a strength that let him predict elements; reading Table 3 (close
+  agreement); predicted formulae fit the valency (Ea 3, Es 4); 30.2 is below 37.
+- 7.3c: atomic weight = equivalent weight x valency (4.5 x 2 = 9); why Te stays before I; the three limitations and
+  hydrogen's doubtful place; the merits are not limitations.
+- 7.4a: Moseley, X-rays, atomic number as the number of positive charges; the modern law in both forms; ordering by
+  atomic number removes the Te and I inversion; which law goes with which basis.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch07_blockC.json` (7 for 7.3b, 6 each for 7.3c and
+7.4a), each with its detailed code and the Physical Science short code (CON, CALC, FORM).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 95 of 108; all 13 worked out:
+- Options no named mistake explained, replaced: 7.3b q3 D (Newlands' 56 places, now "the table was unfinished, a
+  weakness he could not fix", GAPS), 7.3b q8 D (density, now "it melts at 37 degrees C", MELT, whose description now
+  names mixing up the melting point with body temperature), 7.3c q8 C (now "he kept every element in strict order of
+  weight", INVERT), 7.3c q9 C and D (now the wrong unlike pair, DISSIM, and "a gap ... a fault of the table",
+  STRENGTH), 7.4a q7 D and q9 C (now "Moseley weighed Te again" and "Moseley weighed both again", HOW).
+- 7.3c q11 B (the new weight given where the change is asked): VAL now names it.
+- Options that fitted two mistakes: 7.3b q6 C (EsCl3) is now FORM, whose examples include it; 7.4a q5 C now gives the
+  bases wrongly in one way only (LAW); 7.4a q6 D stays FUND and TEI now speaks only of atomic numbers; 7.4a q8 C is now
+  "atomic number was the basis of Mendeleeff's law" (LAW); every "weighed again" option is HOW, whose description now
+  names settling Te and I by weighing (7.4a q6 C, q7 D, q9 D, q10 D, q12 B).
+- The twelve changed questions were solved and tagged again by a second pair of agents: 12 of 12; 32 of 36. The four
+  differences: 7.3b q8 D (MELT widened as above), 7.4a q6 C and q7 D (read as TEI because TEI had briefly named
+  "mis-weighed"; that wording was moved to HOW), 7.4a q8 C (WHO or LAW; reworded to LAW). 7.4a q9 had three options
+  starting "B then A", so one wrong option now reads "A then B" with a wrong reason (the stem asks why). These last
+  changes were not sent out a third time.
+
+For a teacher (A PERSON MUST LOOK):
+1. Eka-silicon's predicted density reads "5..5" online and is not used. No year is given for scandium.
+2. The book does not print the atomic numbers of Te and I (only that Te's is one less); none are used.
+3. 7.3c q11 (equivalent weight 9, valency 2 then 3) and 7.4a q9 (59.0 and 27 against 58.7 and 28) use our own numbers,
+   not the book's; they are not named as real elements.
+4. "Protons" in 7.4a q3 is our word for the book's "number of positive charges".
+5. Hydrogen's place is asked only as the book's own doubt (a gas among solids); the book gives no answer.
+6. Questions that show each other's answers must not share a quiz: 7.3b q1 and q9 (8 groups); 7.3b q2, q10 and q12
+   (eka-aluminium and eka-silicon); 7.3b q5 and q7 (68 and 69.72); 7.3b q3 and q11 and 7.3c q5 and q12 (gaps and
+   predictions as merits); 7.3c q1, q6 and q7 (beryllium); 7.3c q2, q8 and q10 and 7.4a q6, q7, q10 and q12 (Te and I);
+   7.3c q3 and q12 (Li Na K with Cu Ag Au); 7.4a q2, q5 and q11 (the modern law); 7.4a q4 and 7.4a q7 (X-rays and
+   weighing).
