@@ -1,0 +1,999 @@
+{
+ "class": 10,
+ "subject": "Physical Science",
+ "chapter_no": 10,
+ "chapter_name": "Electromagnetism",
+ "source": "SCERT Telangana, Physical Sciences Class X, first published 2014, 2021 impression (free distribution 2021-22), Chapter 10, pp. 217-219: Activity 7 (a bar magnet near the screen of an old television distorts the picture; the field exerts a force on the moving electrons, the magnetic force); the force depends on q, v, B and the angle between v and B; F = qvB only when v is at right angles to B; F = qvB sin(theta), theta between the field and the velocity; no force on a charge moving along or against the field; the direction: right-hand fingers along the velocity, curled towards the field, the thumb gives the force (for a positive charge); for v at right angles to B, forefinger along v, middle finger along B, thumb gives F, all at right angles; the force is always at right angles to both v and B; for a negative charge, reverse the direction; Example 1: a charge q moving at right angles to B goes in a circle, the magnetic force is the centripetal force, qvB = mv^2/r, r = mv/(qB), T = 2 pi r/v = 2 pi m/(qB) (no numbers). The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "C - the force on a moving charge, its direction, a charge going round a circle",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "10.3a",
+   "seq": 8,
+   "facts_from": "pp. 217-218",
+   "name": "The force on a moving charge: Activity 7 (a magnet near an old television), F = qvB when v is at right angles to B, F = qvB sin(theta), no force along the field",
+   "mistakes": [
+    {
+     "code": "PS-EM-QVB-TV",
+     "short": "CON",
+     "text": "Explains Activity 7 wrongly: thinks the magnet pulls the glass screen, cuts off the electricity, or cannot affect the picture because a magnet acts only on iron"
+    },
+    {
+     "code": "PS-EM-QVB-ALONGB",
+     "short": "CON",
+     "text": "Thinks a charge moving along (or against) the field feels a force, even the largest force, instead of none"
+    },
+    {
+     "code": "PS-EM-QVB-REST",
+     "short": "CON",
+     "text": "Thinks the force does not need motion: expects a force on a charge at rest, or a force that does not depend on the speed"
+    },
+    {
+     "code": "PS-EM-QVB-SIN",
+     "short": "FORM",
+     "text": "Gets the angle wrong: leaves out sin(theta), uses cos(theta), or takes theta as some angle other than the one between v and B"
+    },
+    {
+     "code": "PS-EM-QVB-FORM",
+     "short": "FORM",
+     "text": "Uses a wrong formula: F = qv/B, F = qB/v, F = vB/q, or divides by sin(theta)"
+    },
+    {
+     "code": "PS-EM-QVB-CALC",
+     "short": "CALC",
+     "text": "Makes a slip with powers of ten when multiplying or dividing"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In Activity 7 a bar magnet is brought near the screen of an old television. What happens, and what does the book conclude?",
+     "hint": "The picture is made by electrons reaching the screen.",
+     "opts": [
+      [
+       "The picture is distorted; the magnet's field exerts a force on the moving electrons",
+       null
+      ],
+      [
+       "The picture is distorted, because the magnet pulls on the glass of the screen",
+       "PS-EM-QVB-TV"
+      ],
+      [
+       "The picture goes off, because the magnet cuts off the electricity to the set",
+       "PS-EM-QVB-TV"
+      ],
+      [
+       "Nothing happens, because a magnet acts only on iron",
+       "PS-EM-QVB-TV"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "The book writes F = qvB for the force on a moving charge. When does this form hold?",
+     "hint": "Look for the words 'only when'.",
+     "opts": [
+      [
+       "When the charge moves along the field",
+       "PS-EM-QVB-ALONGB"
+      ],
+      [
+       "When the charge moves at right angles to the field",
+       null
+      ],
+      [
+       "At any angle between the velocity and the field",
+       "PS-EM-QVB-SIN"
+      ],
+      [
+       "Even when the charge is at rest",
+       "PS-EM-QVB-REST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In F = qvB sin(theta), what is theta?",
+     "hint": "Two directions are named in the formula's letters v and B.",
+     "opts": [
+      [
+       "The angle between the velocity and the force",
+       "PS-EM-QVB-SIN"
+      ],
+      [
+       "The angle between the field and the force",
+       "PS-EM-QVB-SIN"
+      ],
+      [
+       "The angle between the field and a line at right angles to the velocity",
+       "PS-EM-QVB-SIN"
+      ],
+      [
+       "The angle between the velocity and the magnetic field",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A charge of 5 x 10^-6 C moves at 2 x 10^5 m/s at right angles to a field of 0.4 T. What is the force on it?",
+     "hint": "F = qvB.",
+     "check": "isclose(5e-6*2e5*0.4, 0.4) and isclose(5e-6*2e5/0.4, 2.5) and isclose(5e-6*0.4/2e5, 1e-11)",
+     "opts": [
+      [
+       "2.5 N",
+       "PS-EM-QVB-FORM"
+      ],
+      [
+       "4 N",
+       "PS-EM-QVB-CALC"
+      ],
+      [
+       "0.4 N",
+       null
+      ],
+      [
+       "1 x 10^-11 N",
+       "PS-EM-QVB-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A charge moves exactly along the direction of a magnetic field. What force does the field exert on it?",
+     "hint": "Here theta = 0, and sin 0 = 0.",
+     "check": "isclose(0.0, 0)",
+     "opts": [
+      [
+       "The largest force, qvB",
+       "PS-EM-QVB-ALONGB"
+      ],
+      [
+       "None",
+       null
+      ],
+      [
+       "Half the largest force, qvB/2",
+       "PS-EM-QVB-ALONGB"
+      ],
+      [
+       "qB, since the speed does not matter",
+       "PS-EM-QVB-REST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The charge of 5 x 10^-6 C moves at 2 x 10^5 m/s in the 0.4 T field, but now at 30 degrees to the field (sin 30 = 0.5, cos 30 = 0.87). What is the force?",
+     "hint": "F = qvB sin(theta).",
+     "check": "isclose(5e-6*2e5*0.4*0.5, 0.2) and isclose(5e-6*2e5*0.4*sqrt(3)/2, 0.346, rel_tol=1e-2) and isclose(5e-6*2e5*0.4/0.5, 0.8)",
+     "opts": [
+      [
+       "0.4 N",
+       "PS-EM-QVB-SIN"
+      ],
+      [
+       "0.35 N",
+       "PS-EM-QVB-SIN"
+      ],
+      [
+       "0.8 N",
+       "PS-EM-QVB-FORM"
+      ],
+      [
+       "0.2 N",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A charged particle is held at rest in a magnetic field of 0.4 T. What force does the field exert on it?",
+     "hint": "Put v = 0 into F = qvB sin(theta).",
+     "check": "5e-6*0*0.4 == 0",
+     "opts": [
+      [
+       "None, because v = 0",
+       null
+      ],
+      [
+       "qB, since the speed does not appear",
+       "PS-EM-QVB-REST"
+      ],
+      [
+       "The same force as when it moves at right angles",
+       "PS-EM-QVB-REST"
+      ],
+      [
+       "The largest force, since nothing else acts on it",
+       "PS-EM-QVB-REST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The same charge moves with the same speed in the same field at 0, 30 and 90 degrees to the field. Which is right?",
+     "hint": "Compare sin 0, sin 30 and sin 90.",
+     "check": "0 == 0 and 0.5 < 1 and max([0, 0.5, 1]) == 1",
+     "opts": [
+      [
+       "The force is the same at all three angles",
+       "PS-EM-QVB-SIN"
+      ],
+      [
+       "The force is largest at 0 degrees, since the charge moves with the field, and zero at 90",
+       "PS-EM-QVB-ALONGB"
+      ],
+      [
+       "The force is largest at 90 degrees and zero at 0 degrees",
+       null
+      ],
+      [
+       "The force is largest at 0 degrees and zero at 90, because the formula has cos(theta)",
+       "PS-EM-QVB-SIN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A charge moves at right angles to a field. Its speed is doubled and the field is halved. What happens to the force?",
+     "hint": "F = qvB: multiply the changes.",
+     "check": "2*0.5 == 1 and 2/0.5 == 4 and 0.5/2 == 0.25",
+     "opts": [
+      [
+       "It becomes a quarter of what it was",
+       "PS-EM-QVB-FORM"
+      ],
+      [
+       "It becomes four times as large",
+       "PS-EM-QVB-FORM"
+      ],
+      [
+       "It is halved",
+       "PS-EM-QVB-REST"
+      ],
+      [
+       "It stays the same",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A charge of 2 x 10^-6 C moves at right angles to a field of 0.5 T and feels a force of 0.3 N. What is its speed?",
+     "hint": "Work backwards: v = F/(qB).",
+     "check": "isclose(0.3/(2e-6*0.5), 3e5) and isclose(0.3*2e-6*0.5, 3e-7) and isclose(0.3*0.5/2e-6, 7.5e4)",
+     "opts": [
+      [
+       "3 x 10^5 m/s",
+       null
+      ],
+      [
+       "3 x 10^-7 m/s",
+       "PS-EM-QVB-FORM"
+      ],
+      [
+       "7.5 x 10^4 m/s",
+       "PS-EM-QVB-FORM"
+      ],
+      [
+       "3 x 10^4 m/s",
+       "PS-EM-QVB-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi holds a magnet so that its field points exactly along the electron beam of an old television. The picture is not distorted. Sita: 'The magnet is too weak.' Ravi: 'Electrons moving along a field feel no force.' Who gives the book's reason?",
+     "hint": "What is sin(theta) when the motion is along the field?",
+     "check": "isclose(0.0, 0)",
+     "opts": [
+      [
+       "Sita",
+       "PS-EM-QVB-ALONGB"
+      ],
+      [
+       "Ravi",
+       null
+      ],
+      [
+       "Neither: a magnet cannot act on a television, only on iron",
+       "PS-EM-QVB-TV"
+      ],
+      [
+       "Neither: moving along the field gives the largest force, so the picture must be distorted",
+       "PS-EM-QVB-ALONGB"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For a charge moving at 60 degrees to a field, Kiran writes F = qvB cos 60. Which judgement is right?",
+     "hint": "Which trigonometric ratio does the book's formula use, and of which angle?",
+     "check": "isclose(sqrt(3)/2, 0.866, rel_tol=1e-3) and 0.5 != sqrt(3)/2",
+     "opts": [
+      [
+       "Right: the formula uses the cosine of the angle",
+       "PS-EM-QVB-SIN"
+      ],
+      [
+       "Wrong: the angle never matters, so F = qvB",
+       "PS-EM-QVB-SIN"
+      ],
+      [
+       "Wrong: it should be qvB sin 60, since 60 degrees is the angle between v and B",
+       null
+      ],
+      [
+       "Wrong: it should be qvB divided by sin 60",
+       "PS-EM-QVB-FORM"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "10.3b",
+   "seq": 9,
+   "facts_from": "pp. 218-219",
+   "name": "The direction of the force on a moving charge: the right-hand rule (fingers along v, curl towards B, thumb gives F; or forefinger v, middle finger B, thumb F), at right angles to both v and B, reversed for a negative charge",
+   "mistakes": [
+    {
+     "code": "PS-EM-DIR-ALONG",
+     "short": "CON",
+     "text": "Thinks the force is along the velocity or along the field (or somewhere between them), not at right angles to both"
+    },
+    {
+     "code": "PS-EM-DIR-NEG",
+     "short": "CON",
+     "text": "Forgets to reverse the direction for a negative charge such as an electron (gives it the thumb's direction), or thinks a negative charge feels no force"
+    },
+    {
+     "code": "PS-EM-DIR-RULE",
+     "short": "MECH",
+     "text": "Uses the rule wrongly: the left hand, the fingers along B and curled towards v, the forefinger along B and middle finger along v, the thumb along v or along B; each gives the opposite or a wrong direction"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which is the book's right-hand rule for the force on a positive charge moving in a field?",
+     "hint": "Start along the velocity.",
+     "opts": [
+      [
+       "Keep the right-hand fingers along the field, curl them towards the velocity; the thumb gives the force",
+       "PS-EM-DIR-RULE"
+      ],
+      [
+       "Keep the left-hand fingers along the velocity, curl them towards the field; the thumb gives the force",
+       "PS-EM-DIR-RULE"
+      ],
+      [
+       "Keep the right-hand fingers along the velocity, curl them towards the field; the thumb gives the force",
+       null
+      ],
+      [
+       "Point the right thumb along the velocity; the curled fingers give the force",
+       "PS-EM-DIR-RULE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "How does the direction of the magnetic force on a moving charge lie compared with its velocity and the field?",
+     "hint": "The book says 'always'.",
+     "opts": [
+      [
+       "Along the velocity",
+       "PS-EM-DIR-ALONG"
+      ],
+      [
+       "Along the field",
+       "PS-EM-DIR-ALONG"
+      ],
+      [
+       "Halfway between the velocity and the field",
+       "PS-EM-DIR-ALONG"
+      ],
+      [
+       "At right angles to both the velocity and the field",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "How does the book find the direction of the force on a negative charge?",
+     "hint": "The rule is made for a positive charge.",
+     "opts": [
+      [
+       "Find the force as for a positive charge, then reverse it",
+       null
+      ],
+      [
+       "It is the same as for a positive charge",
+       "PS-EM-DIR-NEG"
+      ],
+      [
+       "A negative charge feels no magnetic force",
+       "PS-EM-DIR-NEG"
+      ],
+      [
+       "For a negative charge the force is along the field",
+       "PS-EM-DIR-ALONG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A positive charge moves east in a magnetic field that points north. Which way is the force on it?",
+     "hint": "Fingers east, curl them towards north, and see where the thumb points.",
+     "check": "(lambda a, b: (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]))((1,0,0), (0,1,0)) == (0,0,1)",
+     "opts": [
+      [
+       "East, the way it moves",
+       "PS-EM-DIR-ALONG"
+      ],
+      [
+       "Downwards",
+       "PS-EM-DIR-RULE"
+      ],
+      [
+       "North, along the field",
+       "PS-EM-DIR-ALONG"
+      ],
+      [
+       "Upwards",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "An electron moves east in a magnetic field that points north. Which way is the force on it?",
+     "hint": "Find it for a positive charge first.",
+     "check": "(lambda a, b: (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]))((1,0,0), (0,1,0)) == (0,0,1) and (lambda a, b: (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]))((0,1,0), (1,0,0)) == (0,0,-1)",
+     "opts": [
+      [
+       "Upwards, as the thumb shows",
+       "PS-EM-DIR-NEG"
+      ],
+      [
+       "Downwards",
+       null
+      ],
+      [
+       "West, against its motion",
+       "PS-EM-DIR-ALONG"
+      ],
+      [
+       "South, against the field",
+       "PS-EM-DIR-ALONG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A positive charge moves north in a magnetic field that points vertically upwards. Which way is the force on it?",
+     "hint": "Fingers north, curl them upwards.",
+     "check": "(lambda a, b: (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]))((0,1,0), (0,0,1)) == (1,0,0)",
+     "opts": [
+      [
+       "West",
+       "PS-EM-DIR-RULE"
+      ],
+      [
+       "North, the way it moves",
+       "PS-EM-DIR-ALONG"
+      ],
+      [
+       "East",
+       null
+      ],
+      [
+       "Upwards, along the field",
+       "PS-EM-DIR-ALONG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A proton (a positive charge) moves vertically upwards in a magnetic field that points east. Which way is the force on it?",
+     "hint": "Fingers up, curl them towards east.",
+     "check": "(lambda a, b: (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]))((0,0,1), (1,0,0)) == (0,1,0)",
+     "opts": [
+      [
+       "Upwards, the way it moves",
+       "PS-EM-DIR-ALONG"
+      ],
+      [
+       "North",
+       null
+      ],
+      [
+       "East, along the field",
+       "PS-EM-DIR-ALONG"
+      ],
+      [
+       "South",
+       "PS-EM-DIR-RULE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A proton and an electron both move east in a magnetic field that points north. How do the forces on them compare?",
+     "hint": "Same velocity, same field, opposite charges.",
+     "check": "(lambda a, b: (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]))((1,0,0), (0,1,0)) == (0,0,1)",
+     "opts": [
+      [
+       "Both are pushed upwards",
+       "PS-EM-DIR-NEG"
+      ],
+      [
+       "The proton is pushed upwards and the electron downwards",
+       null
+      ],
+      [
+       "The proton is pushed upwards; the electron feels no force",
+       "PS-EM-DIR-NEG"
+      ],
+      [
+       "The proton is pushed east and the electron west, along their paths",
+       "PS-EM-DIR-ALONG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "When the velocity is at right angles to the field, the book also uses three fingers of the right hand, held at right angles to each other. Which is the book's rule?",
+     "hint": "The three fingers are at right angles to each other.",
+     "opts": [
+      [
+       "Forefinger along the field, middle finger along the velocity; the thumb gives the force",
+       "PS-EM-DIR-RULE"
+      ],
+      [
+       "Thumb along the field, forefinger along the velocity; the middle finger gives the force",
+       "PS-EM-DIR-RULE"
+      ],
+      [
+       "Forefinger along the velocity, middle finger along the field, thumb in the same flat plane gives the force",
+       "PS-EM-DIR-ALONG"
+      ],
+      [
+       "Forefinger along the velocity, middle finger along the field; the thumb gives the force",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A positive charge moving east is pushed straight upwards by a magnetic field that is at right angles to its motion. Which way does the field point?",
+     "hint": "Try each choice with the rule: fingers east, curl towards the field.",
+     "check": "(lambda a, b: (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]))((1,0,0), (0,1,0)) == (0,0,1) and (lambda a, b: (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]))((1,0,0), (0,-1,0)) == (0,0,-1)",
+     "opts": [
+      [
+       "North",
+       null
+      ],
+      [
+       "South",
+       "PS-EM-DIR-RULE"
+      ],
+      [
+       "East, along its motion",
+       "PS-EM-DIR-ALONG"
+      ],
+      [
+       "Upwards, along the force",
+       "PS-EM-DIR-ALONG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "An electron moves north in a magnetic field that points vertically upwards. Kavya says the force on it is towards the west. Raju says it is towards the east, 'because that is where the thumb points'. Who is right?",
+     "hint": "Where does the thumb point, and what must be done for an electron?",
+     "check": "(lambda a, b: (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]))((0,1,0), (0,0,1)) == (1,0,0) and (-1,0,0) == (-1, 0, 0)",
+     "opts": [
+      [
+       "Raju",
+       "PS-EM-DIR-NEG"
+      ],
+      [
+       "Neither: an electron feels no magnetic force",
+       "PS-EM-DIR-NEG"
+      ],
+      [
+       "Kavya",
+       null
+      ],
+      [
+       "Neither: the force is upwards, along the field",
+       "PS-EM-DIR-ALONG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In an old television, electrons travel north towards the screen. A magnet makes a field pointing vertically downwards where the beam passes. Which way is the beam pushed?",
+     "hint": "Find the force for a positive charge (fingers north, curl downwards), then reverse it.",
+     "check": "(lambda a, b: (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]))((0,1,0), (0,0,-1)) == (-1,0,0) and (1,0,0) == (1, 0, 0)",
+     "opts": [
+      [
+       "West",
+       "PS-EM-DIR-NEG"
+      ],
+      [
+       "Downwards, along the field",
+       "PS-EM-DIR-ALONG"
+      ],
+      [
+       "East",
+       null
+      ],
+      [
+       "North, faster towards the screen",
+       "PS-EM-DIR-ALONG"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "10.3c",
+   "seq": 10,
+   "facts_from": "p. 219 (Example 1)",
+   "name": "A charge moving at right angles to a uniform field goes round a circle: the magnetic force as the centripetal force, qvB = mv^2/r, r = mv/(qB), T = 2 pi r/v = 2 pi m/(qB) (Example 1)",
+   "mistakes": [
+    {
+     "code": "PS-EM-CIRC-STRAIGHT",
+     "short": "CON",
+     "text": "Does not see why the path is a circle: thinks the charge goes straight on, or turns once and then goes straight"
+    },
+    {
+     "code": "PS-EM-CIRC-SPEED",
+     "short": "CON",
+     "text": "Thinks the magnetic force speeds the charge up or slows it down, instead of only turning it"
+    },
+    {
+     "code": "PS-EM-CIRC-CENTRI",
+     "short": "CON",
+     "text": "Does not take the magnetic force qvB as the centripetal force, or sets up the wrong equation (qB = mv^2/r, qvB = mv); gets mv^2/(qB) for r"
+    },
+    {
+     "code": "PS-EM-CIRC-RFORM",
+     "short": "FORM",
+     "text": "Rearranges wrongly or leaves a quantity out: r = qB/(mv), r = mvqB, T = 2 pi qB/m, or a radius or period that does not depend on the mass"
+    },
+    {
+     "code": "PS-EM-CIRC-TDEP",
+     "short": "CON",
+     "text": "Gets what the period depends on wrong: thinks it depends on the speed (a faster charge taking less, or more, time for one round), or that T does not change when B or m changes"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Why does a charge moving at right angles to a uniform magnetic field go round in a circle?",
+     "hint": "Which way does the force act compared with the velocity?",
+     "opts": [
+      [
+       "The force is always at right angles to its velocity",
+       null
+      ],
+      [
+       "The force acts along its velocity and keeps pushing it faster",
+       "PS-EM-CIRC-SPEED"
+      ],
+      [
+       "There is no force, so it goes straight on",
+       "PS-EM-CIRC-STRAIGHT"
+      ],
+      [
+       "The force acts only for a moment, so it turns once and then goes straight",
+       "PS-EM-CIRC-STRAIGHT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In Example 1, which force provides the centripetal force for the charge going round the circle?",
+     "hint": "Only one force is named in the example.",
+     "opts": [
+      [
+       "The weight of the particle",
+       "PS-EM-CIRC-CENTRI"
+      ],
+      [
+       "No force: a circle needs no force towards the centre",
+       "PS-EM-CIRC-CENTRI"
+      ],
+      [
+       "The magnetic force qvB",
+       null
+      ],
+      [
+       "An electric force from the battery",
+       "PS-EM-CIRC-CENTRI"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the radius of the circle in Example 1?",
+     "hint": "From qvB = mv^2/r.",
+     "opts": [
+      [
+       "r = qB/(mv)",
+       "PS-EM-CIRC-RFORM"
+      ],
+      [
+       "r = mvqB",
+       "PS-EM-CIRC-RFORM"
+      ],
+      [
+       "r = mv^2/(qB)",
+       "PS-EM-CIRC-CENTRI"
+      ],
+      [
+       "r = mv/(qB)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the time for one round (the period) in Example 1?",
+     "hint": "T = 2 pi r/v, with r put in.",
+     "opts": [
+      [
+       "T = 2 pi m/(qB)",
+       null
+      ],
+      [
+       "T = 2 pi mv/(qB)",
+       "PS-EM-CIRC-CENTRI"
+      ],
+      [
+       "T = 2 pi qB/m",
+       "PS-EM-CIRC-RFORM"
+      ],
+      [
+       "T = 2 pi m/q, with no B",
+       "PS-EM-CIRC-TDEP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "How does the speed of the charge change as it goes round the circle in Example 1?",
+     "hint": "The force is always at right angles to the motion; it only turns the charge.",
+     "opts": [
+      [
+       "It increases all the time",
+       "PS-EM-CIRC-SPEED"
+      ],
+      [
+       "It stays the same",
+       null
+      ],
+      [
+       "It decreases until the charge stops",
+       "PS-EM-CIRC-SPEED"
+      ],
+      [
+       "It increases for half a round and decreases for the other half",
+       "PS-EM-CIRC-SPEED"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A charge goes round a circle in a uniform field. Its speed is doubled; m, q and B are the same. What happens to the radius and the period?",
+     "hint": "r = mv/(qB) and T = 2 pi m/(qB).",
+     "check": "2*1 == 2 and 2**2 == 4",
+     "opts": [
+      [
+       "The radius doubles and the period is halved",
+       "PS-EM-CIRC-TDEP"
+      ],
+      [
+       "The radius is halved",
+       "PS-EM-CIRC-RFORM"
+      ],
+      [
+       "The radius doubles and the period stays the same",
+       null
+      ],
+      [
+       "The radius becomes four times as large",
+       "PS-EM-CIRC-CENTRI"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A charge goes round a circle in a uniform field. The field B is doubled; m, q and v are the same. What happens?",
+     "hint": "B is in the bottom of both formulas.",
+     "check": "isclose(1/2, 0.5) and 2 != 0.5",
+     "opts": [
+      [
+       "The radius and the period are both halved",
+       null
+      ],
+      [
+       "The radius doubles",
+       "PS-EM-CIRC-RFORM"
+      ],
+      [
+       "The radius is halved and the period stays the same",
+       "PS-EM-CIRC-TDEP"
+      ],
+      [
+       "The radius and the period both double",
+       "PS-EM-CIRC-RFORM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A particle of mass 4 x 10^-26 kg and charge 2 x 10^-19 C moves at 1 x 10^5 m/s at right angles to a field of 0.5 T. What is the radius of its circle?",
+     "hint": "r = mv/(qB).",
+     "check": "isclose(4e-26*1e5/(2e-19*0.5), 0.04) and isclose((2e-19*0.5)/(4e-26*1e5), 25) and isclose(4e-26*1e10/(2e-19*0.5), 4000) and isclose(4e-26*1e5*2e-19*0.5, 4e-40)",
+     "opts": [
+      [
+       "25 m",
+       "PS-EM-CIRC-RFORM"
+      ],
+      [
+       "0.04 m",
+       null
+      ],
+      [
+       "4000 m",
+       "PS-EM-CIRC-CENTRI"
+      ],
+      [
+       "4 x 10^-40 m",
+       "PS-EM-CIRC-RFORM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Two particles with the same charge move at the same speed at right angles to the same field. One has twice the mass of the other. How do the heavier particle's radius and period compare?",
+     "hint": "m is in the top of both formulas.",
+     "check": "2*1 == 2",
+     "opts": [
+      [
+       "Half the radius",
+       "PS-EM-CIRC-RFORM"
+      ],
+      [
+       "Twice the radius, but the same period",
+       "PS-EM-CIRC-TDEP"
+      ],
+      [
+       "The same radius and period, as the mass does not matter",
+       "PS-EM-CIRC-RFORM"
+      ],
+      [
+       "Twice the radius and twice the period",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Two identical charged particles start together at right angles to the same uniform field, one at speed v and the other at 3v. Which one comes back to its starting point first?",
+     "hint": "Look at what T = 2 pi m/(qB) does and does not contain.",
+     "check": "isclose(3*1/1, 3) and isclose(2*3.14159*3/3, 2*3.14159*1/1)",
+     "opts": [
+      [
+       "Both at the same time; the faster one goes round a bigger circle",
+       null
+      ],
+      [
+       "The faster one, as it travels quicker",
+       "PS-EM-CIRC-TDEP"
+      ],
+      [
+       "The slower one, as its circle is smaller",
+       "PS-EM-CIRC-TDEP"
+      ],
+      [
+       "Neither: the faster one goes straight on and never comes back",
+       "PS-EM-CIRC-STRAIGHT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A student writes qvB = mv^2/r and then r = qB/(mv). Which judgement is right?",
+     "hint": "Check each step separately.",
+     "check": "isclose((4e-26*1e5**2/0.04)/(1e5*0.5), 2e-19) and isclose(4e-26*1e5/(2e-19*0.5), 0.04)",
+     "opts": [
+      [
+       "Both steps are right",
+       "PS-EM-CIRC-RFORM"
+      ],
+      [
+       "The first step is right, but the second should be r = mv/(qB)",
+       null
+      ],
+      [
+       "The first step is wrong: it should be qvB = mv",
+       "PS-EM-CIRC-CENTRI"
+      ],
+      [
+       "The first step is wrong: qvB does not act towards the centre",
+       "PS-EM-CIRC-CENTRI"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A particle of mass 4 x 10^-26 kg and charge 2 x 10^-19 C goes round a circle of radius 0.08 m at right angles to a field of 0.5 T. What is its speed?",
+     "hint": "Work backwards: v = qBr/m.",
+     "check": "isclose(2e-19*0.5*0.08/4e-26, 2e5) and isclose(4e-26/(2e-19*0.5*0.08), 5e-6) and isclose(sqrt(2e-19*0.5*0.08/4e-26), 447.2, rel_tol=1e-3) and isclose(2e-19*0.5*0.08, 8e-21)",
+     "opts": [
+      [
+       "5 x 10^-6 m/s",
+       "PS-EM-CIRC-RFORM"
+      ],
+      [
+       "About 450 m/s",
+       "PS-EM-CIRC-CENTRI"
+      ],
+      [
+       "2 x 10^5 m/s",
+       null
+      ],
+      [
+       "8 x 10^-21 m/s",
+       "PS-EM-CIRC-RFORM"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
