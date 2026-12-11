@@ -89,10 +89,10 @@ items 1, 2, 3 and 8 (indicator colours) need these and are not used.
 | D | 13 | 3.4c | Reading pH values: classifying solutions as strongly or weakly acidic or alkaline (Application item 1; MCQ 4) | 12 questions drafted |
 | D | 14 | 3.5a | pH and living things: the narrow range, acid rain below 5.6, tooth decay below 5.5 (pp. 46-47; Reflections item 4; Application item 2) | 12 questions drafted |
 | D | 15 | 3.5b | Stomach acid and antacids, the pH of soil, bee and nettle stings (pp. 47-48; Activities 12, 13; Higher Order item 1) | 12 questions drafted |
-| E | 16 | 3.6a | Salts and families of salts; the acid and base a salt comes from (p. 48; Activity 14) | to do |
-| E | 17 | 3.6b | The pH of salt solutions: strong and weak parents (pp. 48-49; Activity 15) | to do |
-| E | 18 | 3.7a | Common salt and rock salt; the chlor-alkali process and the uses of its products (pp. 49-50) | to do |
-| E | 19 | 3.7b | Bleaching powder: how it is made and its uses (pp. 50-51) | to do |
+| E | 16 | 3.6a | Salts and families of salts; the acid and base a salt comes from (p. 48; Activity 14) | 12 questions drafted |
+| E | 17 | 3.6b | The pH of salt solutions: strong and weak parents (pp. 48-49; Activity 15) | 12 questions drafted |
+| E | 18 | 3.7a | Common salt and rock salt; the chlor-alkali process and the uses of its products (pp. 49-50) | 12 questions drafted |
+| E | 19 | 3.7b | Bleaching powder: how it is made and its uses (pp. 50-51) | 12 questions drafted |
 | F | 20 | 3.7c | Baking soda and baking powder: making, heating, uses (p. 51; Reflections item 5; Application item 3) | to do |
 | F | 21 | 3.7d | Washing soda: making and uses (p. 52) | to do |
 | F | 22 | 3.7e | Water of crystallisation: copper sulphate crystals (Activity 16), CuSO4.5H2O, gypsum (pp. 52-53; Suggested experiment 2) | to do |
@@ -361,4 +361,70 @@ For a teacher to confirm from the printed book:
    questions 1, 3, 7, 8 and 11, question 8 with question 1, question 9 with question 1; 3.5a question 12 with questions 1
    and 2, question 8 with question 2, questions 6 and 10 with question 4, question 11 with question 3; 3.5b questions 11
    and 12 with question 7, question 12 with question 4, question 9 with question 3, question 5 with question 8.
+
+## Block E briefs
+
+Textbook facts used (pp. 35, 41, 43, 48-51): hydrogen burns with a pop (p. 35); 2NaCl + H2SO4 -> 2HCl + Na2SO4 (p. 41);
+hydrochloric acid strong and acetic acid weak (Activity 10, p. 43); salts are formed by neutralization; salts with the
+same positive or negative radical belong to one family, NaCl and Na2SO4 (sodium salts), NaCl and KCl (chlorides);
+Activity 14: potassium sulphate, sodium sulphate, calcium sulphate, magnesium sulphate, copper sulphate, sodium chloride,
+sodium nitrate, sodium carbonate, ammonium chloride: write the formulae, find the acid and base each comes from, find the
+families (p. 48); Activity 15: sodium chloride, aluminium chloride, copper sulphate, sodium acetate, ammonium chloride,
+sodium hydrogen carbonate, sodium carbonate dissolved in distilled water, tested with litmus and pH paper, Table-3 left
+blank; a salt of a strong acid and a strong base is neutral (pH 7), of a strong acid and a weak base acidic (below 7), of
+a strong base and a weak acid basic (above 7); for a weak acid and a weak base the pH depends on their relative
+strengths (pp. 48-49); sea water, rock salt (large crystals, often brown, from seas that dried up, mined like coal),
+common salt as a raw material (p. 49); the chlor-alkali process: electricity through brine, 2NaCl(aq) + 2H2O(l) ->
+2NaOH(aq) + Cl2(g) + H2(g), chlorine at the anode, hydrogen at the cathode, sodium hydroxide near the cathode, the name
+from chlorine and alkali (p. 49); 'Do you know?': the British salt tax fell on rich and poor, the Dandi March and salt
+satyagraha (p. 50); bleaching powder: chlorine from the electrolysis of brine passed over dry slaked lime,
+Ca(OH)2 + Cl2 -> CaOCl2 + H2O, written CaOCl2 though the real composition is quite complex; uses: bleaching cotton and
+linen, wood pulp and washed clothes; an oxidizing agent in chemical industries; disinfecting drinking water; making
+chloroform (pp. 50-51).
+
+Core ideas and must-knows:
+- 3.6a: a family shares one part, the positive or the negative radical, so a salt can be in two families (NaCl: sodium
+  salts and chlorides); the metal (or ammonium) part comes from the base, the other part from the acid (ammonium chloride
+  from ammonium hydroxide and hydrochloric acid, magnesium sulphate from magnesium hydroxide and sulphuric acid).
+- 3.6b: strong + strong neutral, strong acid + weak base acidic, strong base + weak acid basic, weak + weak depends on
+  their relative strengths; not every salt is neutral; salts are tested dissolved in distilled water.
+- 3.7a: brine is electrolysed; chlorine at the anode, hydrogen at the cathode, sodium hydroxide near the cathode; 2 NaCl
+  give 1 Cl2, 1 H2 and 2 NaOH; the name is from the products; rock salt from dried-up ancient seas; the salt tax and Dandi.
+- 3.7b: chlorine (from brine) over dry slaked lime gives CaOCl2 and water; one Cl2 gives one CaOCl2; four uses.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch03_blockE.json` (5 for 3.6a, 5 for 3.6b, 6 for
+3.7a, 5 for 3.7b), each with its detailed code and the Physical Science short code.
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 48 of 48. Blind tagging 142 of 144; both worked out: 3.7b
+question 10 B (3 NaCl for 3 Cl2) is now named in CALC ("takes one NaCl for each Cl2"); 3.7b question 12 C ("(i) only")
+was replaced by an option that adds a use the book does not give. The agents' other points were fixed: four STRENGTH
+options in 3.6b were rewritten so that the swapped strengths alone lead to them; 3.6a question 9 D, 3.7a question 4 C,
+3.7b question 11 C and question 8's options were made to follow one mistake each; ELECTRODE now names "at neither
+electrode". The whole block was then solved and tagged again by a third agent: 48 of 48 and 142 of 144; the two
+(3.7b question 7 B "1 unit" and question 8 C) were replaced, and the seven changed questions solved and tagged again by
+a fourth agent: 7 of 7 and 21 of 21. After that, one option (3.7b question 8 D) and one reason (3.6b question 7 B) were
+reworded and the strength of hydrochloric acid taken out of two stems (3.6b questions 6 and 7); no key changed.
+
+Kept as they are, with reasons: 3.7b question 3 C (CaO + Cl2) is RAW, not FORM, because the error is the starting
+material (quicklime), which RAW names; 3.6a question 12 B (the hydroxides named as the acids) is SWAP; several questions
+have three wrong options on one mistake because the topic allows only one way to go wrong there.
+
+For a teacher to confirm from the printed book:
+1. The book does not say which bases are strong or weak (Activity 10's result for NaOH and NH4OH is not printed). Every
+   3.6b question that needs a base's strength states it in the stem ("take it as a strong base"); hydrochloric acid
+   (strong) and acetic acid (weak) are from Activity 10.
+2. The book prints no entries in Table-3 and no answers for Activities 14 and 15. The parents of the salts (3.6a) are
+   worked out from the book's rule that a salt comes from an acid and a base; only bases named in Activity 1 are used.
+   Copper sulphate and sodium carbonate are left out of the parent questions, because their bases or acids are not named
+   in this chapter.
+3. Of the formulae, only Na2SO4, NaCl, Na2CO3, CaOCl2 and Ca(OH)2 are taken from the book. No question asks the
+   formula of potassium, calcium or magnesium sulphate.
+4. Fig. 9 (uses of chlorine, hydrogen and sodium hydroxide) is not used: its labels could not be matched to the products
+   reliably in the online copy. A later block could add it once a teacher confirms the labels.
+5. The 'Do you know?' box gives no date for the Dandi March, so no question asks one.
+6. Several questions show each other's answers and should not be served in the same quiz: 3.6a question 1 with
+   question 3, questions 4, 5 and 8 with question 12, question 6 with question 7; 3.6b questions 6 to 11 with questions 1
+   to 4 (they restate the rule); 3.7a question 5 (its stem prints the equation) with questions 7, 9, 11 and 12, question 11
+   with question 5; 3.7b questions 7, 8 and 11 (their stems print the equation) with questions 2 and 3, question 7 with
+   question 10.
 
