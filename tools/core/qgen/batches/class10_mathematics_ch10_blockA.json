@@ -15,7 +15,7 @@
     {
      "code": "MEN-INT-CHOOSE-SWAP",
      "short": "CON",
-     "text": "Picks surface area for a 'how much does it hold' question, or volume for a 'how much covers it' question"
+     "text": "Picks an area (the surface, or one face) for a 'how much does it hold' question, or volume (alone or with an area) for a 'how much covers it' question"
     },
     {
      "code": "MEN-INT-UNIT-SQCUB",
@@ -25,12 +25,12 @@
     {
      "code": "MEN-INT-PARTS-MISS",
      "short": "CON",
-     "text": "Misses one of the solids an object is made of, or names a wrong solid (a sphere for a hemisphere, a cone for a cylinder)"
+     "text": "Misses one of the solids or faces an object is made of (one face, or the curved surface without the ends, where all are needed), or names a wrong solid (a sphere for a hemisphere, a cone for a cylinder)"
     },
     {
      "code": "MEN-INT-CONV-UNIT",
      "short": "UNIT",
-     "text": "Changes square units with the length factor (1 m² = 100 cm²) or cubic units with the square factor"
+     "text": "Changes units with the wrong factor: the length factor (1 m² = 100 cm²) or the cube factor (1 m² = 1000000 cm²) for square units, or the square factor for cubic units"
     }
    ],
    "questions": [
@@ -274,7 +274,7 @@
       ],
       [
        "The volume (the space inside) for both, written in cm² for the paint and in cm³ for the oil",
-       "MEN-INT-UNIT-SQCUB"
+       "MEN-INT-CHOOSE-SWAP"
       ]
      ]
     },
@@ -338,12 +338,12 @@
     {
      "code": "MEN-PRI-LSA-TOT",
      "short": "STEP",
-     "text": "Gives the total surface area when the lateral surface is asked, or leaves out the end faces when the total is asked"
+     "text": "Gives the total surface area when the lateral surface is asked, or leaves out the end faces when the total is asked (for a cube, 4 faces instead of 6)"
     },
     {
      "code": "MEN-PRI-FACE-COUNT",
      "short": "STEP",
-     "text": "Counts the wrong faces: one face of a cube, or 4 faces instead of 6, or only one end of a prism"
+     "text": "Counts the wrong faces: uses one face of a cube or only one end of a prism (giving only the side faces when the total is asked is MEN-PRI-LSA-TOT)"
     },
     {
      "code": "MEN-PRI-AREA-VOL",
@@ -353,17 +353,17 @@
     {
      "code": "MEN-PRI-PYR-THIRD",
      "short": "CON",
-     "text": "Forgets the 1/3 in the volume of a pyramid, or uses 1/2 in its place"
+     "text": "Forgets the 1/3 in the volume of a pyramid, uses 1/2 in its place, or puts the 1/3 into the volume of a prism"
     },
     {
      "code": "MEN-PRI-PYR-SLANT",
      "short": "CON",
-     "text": "Uses the height for the lateral surface of a pyramid, or the slant height for its volume"
+     "text": "Uses the height for the lateral surface of a pyramid, or the slant height for a volume (of a pyramid or a prism)"
     },
     {
      "code": "MEN-PRI-HALF-TWO",
      "short": "CE",
-     "text": "Drops or adds a factor 2 or 1/2: h(l + b) for 2h(l + b), perimeter x slant height for 1/2 x perimeter x slant height"
+     "text": "Drops or adds a factor 2 or 1/2: h(l + b) for 2h(l + b), perimeter x slant height for 1/2 x perimeter x slant height, or 2 x lateral surface for the total"
     }
    ],
    "questions": [
@@ -623,7 +623,7 @@
      "opts": [
       [
        "54 m²",
-       "MEN-PRI-FACE-COUNT"
+       "MEN-PRI-LSA-TOT"
       ],
       [
        "94 m²",
@@ -717,7 +717,7 @@
        "MEN-CYL-CSA-TSA"
       ],
       [
-       "pi r h",
+       "2 pi r² h",
        "MEN-CYL-RSQ"
       ]
      ]
@@ -1573,7 +1573,7 @@
       ],
       [
        "About 4.95 cm",
-       "MEN-SPH-HEMI-FLAT"
+       "MEN-SPH-HALF"
       ]
      ]
     },
@@ -1686,7 +1686,7 @@
     {
      "code": "MEN-RAT-SLANT",
      "short": "CON",
-     "text": "Takes the cone's height 2r as its slant height, adds r + 2r, or forgets the square root (writes 5 for the square root of 5)"
+     "text": "Mixes the cone's height and slant height: takes the height 2r as the slant height or the slant height as the height, adds r + 2r, or forgets the square root (writes 5 for the square root of 5)"
     },
     {
      "code": "MEN-RAT-HEIGHT",
@@ -1696,17 +1696,17 @@
     {
      "code": "MEN-RAT-THIRD",
      "short": "CON",
-     "text": "Takes the cylinder and the cone as equal in volume, or the cone as half the cylinder"
+     "text": "Gets the 1/3 between cone and cylinder wrong: takes them as equal in volume, takes the cone as half the cylinder, uses 1/3 when their heights differ, or carries the 1 : 3 of the volumes into a question about curved surfaces"
     },
     {
      "code": "MEN-RAT-CANCEL",
      "short": "CE",
-     "text": "Slips while simplifying the ratio: cancels pi or r on one side only, drops denominators, or writes the ratio the wrong way round"
+     "text": "Slips while simplifying the ratio: cancels pi, r or a 2 on one side only, drops denominators, multiplies where it should divide, or writes the ratio the wrong way round"
     },
     {
      "code": "MEN-RAT-TSA",
      "short": "STEP",
-     "text": "Uses the curved surface when the total surface is asked, or adds only one end of the cylinder"
+     "text": "Uses the curved surface when the total surface is asked (or the total when the curved surface is asked), or adds only one end of the cylinder"
     }
    ],
    "questions": [
@@ -1749,8 +1749,8 @@
        "MEN-RAT-SLANT"
       ],
       [
-       "r/2",
-       "MEN-RAT-HEIGHT"
+       "3r",
+       "MEN-RAT-SLANT"
       ],
       [
        "2r",
@@ -1788,7 +1788,7 @@
      "b": "Apply",
      "q": "A cylinder has radius r and height 2r. What is its curved surface area?",
      "hint": "2 pi r h with h = 2r.",
-     "check": "isclose(2*3*(2*3), 4*3**2) and isclose(2*3*(3 + 2*3), 6*3**2)",
+     "check": "isclose(2*3*(2*3), 4*3**2) and isclose(2*3*(3 + 2*3), 6*3**2) and isclose(4*3**2 + 3**2, 5*3**2)",
      "opts": [
       [
        "4 pi r²",
@@ -1803,8 +1803,8 @@
        "MEN-RAT-TSA"
       ],
       [
-       "4 pi r³",
-       "MEN-RAT-CANCEL"
+       "5 pi r²",
+       "MEN-RAT-TSA"
       ]
      ]
     },
@@ -1950,7 +1950,7 @@
       ],
       [
        "The cylinder holds 3 times as much",
-       "MEN-RAT-HEIGHT"
+       "MEN-RAT-THIRD"
       ],
       [
        "The cone holds 9 times as much",
