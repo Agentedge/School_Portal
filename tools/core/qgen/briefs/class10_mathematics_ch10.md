@@ -184,8 +184,8 @@ Core ideas and must-knows:
 - 10.3d: a solid under water pushes out its own volume; water left = container - solid; the rise in level times the
   base area is the solid's volume; use only the rise, not the depth.
 
-Named mistakes: in the batch file `batches/class10_mathematics_ch10_blockC.json` (6 for 10.3a, 6 for 10.3b, 6 for 10.3c,
-7 for 10.3d), each with its detailed code and the Mathematics short code.
+Named mistakes: in the batch file `batches/class10_mathematics_ch10_blockC.json` (7 for 10.3a, 6 for 10.3b, 6 for 10.3c,
+7 for 10.3d), each with its detailed code and the Mathematics short code. 10.3a MEN-VADD-RULE (CON: the surface rule carried into volume) was added at the back-check.
 
 For a teacher to confirm from the printed book:
 1. The online copy prints no answers for Exercise 10.3 or the Optional Exercise. The answers used are worked out here:
@@ -282,3 +282,10 @@ For a teacher to confirm from the printed book:
 - 10.2d q5 B (the hollow taken as pi r², so no change): tag HOLLOW kept, though the agent said NONE; HOLLOW now names a curved hollow taken to be no bigger than the flat circle.
 - 10.2d q11 D (90 cm², the surface of two cubes in a row): tag COUNT kept, though the agent said FACES (162 minus 8 faces); COUNT now names using the wrong number of pieces.
 - Agreed, but noted for the teacher: in a capsule, the full length for the cylinder (LEN) always equals four hidden circles counted (ENDS), so 10.2c q6 A, q8 A, q9 A carry LEN by the working the question points to; 10.2c q12 D's text shows the ENDS step but keeps Kiran's 20 mm. 10.2d q9 B (297 cm²) is one hollow (COUNT) and also the plain cylinder's total surface.
+
+### Block C (11 Dec 2026): tag check 136 of 144, 3 options or tags changed
+- New named mistake 10.3a MEN-VADD-RULE (CON): the surface rule carried into volume. Added because 10.3a q1 B ("take away the area of each joined face") and q1 D ("add the total surface areas") come from that, and the agent said NONE for both; tags SUB and PART to RULE.
+- 10.3d q1 D ("the volume of the solid", for the water left): tag PART to RISE. It gives the water pushed out when the water left is asked; RISE now names mixing up the change with the whole.
+- Descriptions widened, tags kept where the agent said NONE: 10.3b HEIGHT now names x (half the diameter) (q4 B); 10.3d ADD now names not taking the solid away at all (q1 B, "the water does not change"); 10.3d PART now names a hemisphere for a whole sphere (q3 C, 0.72 cm³); 10.3d THIRD now names a 1/3 put on a cylinder (q4 C, 71.87 cm³).
+- 10.3d q10 B (2.25 cm, from 2/3 pi r³): tag PART kept, though the agent said FORM; with PART widened it names exactly this.
+- Agreed, but noted for the teacher: 10.3a q2 C (2310 m³) needs two slips at once (the diameter as the radius and a whole cylinder); 10.3b q10 C (12 children) is the cone alone (PART) and also the cone made 2r high (HEIGHT), which give the same share.
