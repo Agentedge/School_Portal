@@ -35,7 +35,7 @@
     {
      "code": "GEO-COORD-COL-DIST",
      "short": "CE",
-     "text": "Finds a length wrongly: adds the differences, or forgets the square root"
+     "text": "Finds a length wrongly: adds the differences, forgets the square root, or takes a square factor out of a root without rooting it (√18 as 9√2)"
     }
    ],
    "questions": [
@@ -130,7 +130,7 @@
       ],
       [
        "Yes: 10 + 15 is greater than 5",
-       "GEO-COORD-COL-REVERSE"
+       "GEO-COORD-COL-WRONGSUM"
       ],
       [
        "Yes: 5 + 15 is not equal to 10",
@@ -159,7 +159,7 @@
       ],
       [
        "9√2 units",
-       "GEO-COORD-COL-ADDRAD"
+       "GEO-COORD-COL-DIST"
       ]
      ]
     },
@@ -176,7 +176,7 @@
       ],
       [
        "No: 5 + 10 is greater than 5, so they form a triangle",
-       "GEO-COORD-COL-REVERSE"
+       "GEO-COORD-COL-WRONGSUM"
       ],
       [
        "No: AB + AC = 15 is not equal to BC",
@@ -276,7 +276,7 @@
       ],
       [
        "Wrong: ABC is a triangle because AB + AC is greater than BC",
-       "GEO-COORD-COL-REVERSE"
+       "GEO-COORD-COL-WRONGSUM"
       ],
       [
        "Wrong: √8 + √18 = 2√2 + 3√2 = 5√2 = √50, so the points are collinear",
@@ -322,7 +322,7 @@
      "opts": [
       [
        "They form a triangle: PQ + PR is greater than QR",
-       "GEO-COORD-COL-REVERSE"
+       "GEO-COORD-COL-WRONGSUM"
       ],
       [
        "They are collinear: PQ + QR = 5 + 10 = 15 = PR",
@@ -363,7 +363,7 @@
     {
      "code": "GEO-COORD-SHAPE-PARA",
      "short": "CON",
-     "text": "Mixes up parallelogram, rectangle and trapezium: names the shape from opposite sides only and ignores the diagonals"
+     "text": "Mixes up the four-sided shapes (parallelogram, rectangle, rhombus, square, trapezium): names the shape from one fact only (opposite sides equal, or equal diagonals) and ignores the rest"
     },
     {
      "code": "GEO-COORD-SHAPE-AREA",
@@ -396,7 +396,7 @@
        "GEO-COORD-SHAPE-PARA"
       ],
       [
-       "A trapezium",
+       "A parallelogram that is not a rectangle",
        "GEO-COORD-SHAPE-PARA"
       ]
      ]
@@ -416,7 +416,7 @@
        "GEO-COORD-SHAPE-ISOSC"
       ],
       [
-       "right-angled, always",
+       "either isosceles or equilateral: the two names mean the same thing",
        "GEO-COORD-SHAPE-ISOSC"
       ],
       [
@@ -566,7 +566,7 @@
       ],
       [
        "A rhombus, because opposite sides are equal",
-       "GEO-COORD-SHAPE-SIDESONLY"
+       "GEO-COORD-SHAPE-PARA"
       ],
       [
        "A trapezium, because only one pair of its sides is parallel",
@@ -587,7 +587,7 @@
       ],
       [
        "A rhombus",
-       "GEO-COORD-SHAPE-SIDESONLY"
+       "GEO-COORD-SHAPE-PARA"
       ],
       [
        "A parallelogram that is not a rectangle",
@@ -595,7 +595,7 @@
       ],
       [
        "A square, because AB = CD",
-       "GEO-COORD-SHAPE-DIAGEQ"
+       "GEO-COORD-SHAPE-PARA"
       ]
      ]
     },
@@ -1076,7 +1076,7 @@
        "GEO-COORD-EQD-AXIS"
       ],
       [
-       "(x, x)",
+       "(x, 0)",
        "GEO-COORD-EQD-AXIS"
       ],
       [
@@ -1084,7 +1084,7 @@
        null
       ],
       [
-       "(y, y)",
+       "Either (0, y) or (y, 0): the order does not matter",
        "GEO-COORD-EQD-AXIS"
       ]
      ]
@@ -1223,7 +1223,7 @@
      "opts": [
       [
        "(6, 8)",
-       "GEO-COORD-EQD-AXIS"
+       "GEO-COORD-EQD-SIGN"
       ],
       [
        "(8, 6)",
