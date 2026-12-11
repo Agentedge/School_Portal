@@ -811,3 +811,25 @@ For a teacher to confirm from the printed book:
 - Kept: 5.4h q5 D (x² - 3x = 6x + 4) stays SETUP, though the agent said EXPAND: the length taken as x - 3 gives it; opening x(x + 3) wrongly gives it too.
 - Kept: 5.4h q6 D (breadth 4 m, length 1 m) stays SETUP, though the agent said ROOTS: '3 more' taken as 3 less gives 1; the roots 4 and -1 read as the two measures give it too.
 - Kept: 5.4i q8 C (35 km/h) stays REL, though the agent said CLEAR: it is 40 - 5, the faster speed taken as x and the usual speed as x - 5.
+
+### Block F (11 Dec 2026): tag check 159 of 180, 17 options or tags changed (the blind solve was done when the block was written)
+- 5.5a q10 B (1 or -1): tag SIGNC to PLUS. It is b² + 24 = 25, the b² + 4ac slip.
+- 5.5a q12 A (4k² + 24k): tag SIGNC to PLUS. It is exactly b² + 4ac.
+- 5.5a q12 C: option "k² - 24k" (no named mistake gives it cleanly) replaced by "-4k² - 24k" (BSQ: (-2k)² taken as -4k²). Check line extended.
+- 5.5b q3 B (two distinct real roots, with -8 given): tag CALC to SWAP. The discriminant is given, so nothing is worked out; it is the wrong case. SWAP's description now names a negative value read as two distinct roots.
+- 5.5b q10 A (no real roots for 7, distinct for 5): tag SWAP to CALC. It is 36 - b², the subtraction turned round, which also keeps b = 6 right.
+- 5.5b q10 C (distinct for all three because b is positive): tag SIGNROOT to CALC. It is not seeing how the sign follows from a, b and c, which CALC names.
+- 5.5b q12 B (never real roots because a or c is negative): tag SIGNROOT to CALC, for the same reason.
+- 5.5c q5 A (cuts the X-axis at two points, with -8 given): tag DISCVAL to SWAPCASE. The discriminant is given; it is the wrong picture.
+- 5.5c q6 A: option "cuts at two points, where x = 3 and x = -3" (the -3 comes from no named mistake) replaced by "cuts the X-axis at two points, one for each of the roots 3 and 3" (COUNT: the touching point counted twice).
+- 5.5c q10 D (c = 0): tag SWAPCASE to YAXIS. It takes x = 0, where the curve meets the Y-axis, as the touching point; YAXIS's description now names this.
+- 5.5d q7 B: option "3 in both cases" (no named mistake gives it cleanly) replaced by "-3 in both cases" (ONEK: only k = 6 used for both). Check line extended.
+- 5.5d q11 C: option "1 or -1" (no named mistake leads to it) replaced by "0 or 1" (EXPAND: (k - 1)² taken as k² + 1, so 4k² - 4k = 0). Check line extended; EXPAND's description now names it.
+- 5.5d q12 C: option "Equal roots for both, because 5 and 4 are close to √24" (no named mistake) replaced by "Two distinct real roots for both: k² - 12 is positive for k = 5 and for k = 4" (ARITH: the 4ac part worked out as 12). Check line extended.
+- 5.5d q12 D: option "Two distinct real roots for both, because k is positive" (no named mistake) replaced by "No real roots for both, because only k² = 24 gives real roots" (COND: thinks only a zero discriminant gives real roots; COND's description now names this).
+- 5.5e q3 C (13 m from A): tag SETUP to NOTASKED. 13 m is the diameter AB, a quantity not asked.
+- 5.5e q11 D (only areas above 400 m²): tag CALC to CASE. It takes a negative discriminant as possible.
+- 5.5e q12 D: option "possible only if two poles are used, one for each root" (fits no named mistake cleanly) replaced by "Right: the pole of Example 15 could be placed, so this one can be placed too" (NOCHECK: copies the result of another story).
+- Description widened: 5.5e SETUP now names the breadth as half the perimeter plus the length and the hypotenuse not squared; these are 5.5e q8 B (x(40 + x) = 400, the agent said CALC) and q1 B (= 13, the agent said CALC). Tags kept: both are the story written wrongly before any working.
+- Kept: 5.5c q12 B (b = 5) stays SWAPCASE, though the agent said DISCVAL: 5 gives a negative discriminant, the no-meeting case taken as cutting; leaving the 4 out (25 - 9) gives it too.
+- Kept: 5.5d q6 C (1/6) stays EXPAND, though the agent said ARITH: it is b read as -2 in place of -2k, so 4 - 24k = 0; EXPAND's description now names this.

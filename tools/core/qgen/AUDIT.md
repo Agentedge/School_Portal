@@ -36,7 +36,7 @@ so the run does both checks on it; on every other block it does the tag check on
 | Mathematics | 5 Quadratic Equations | C | `class10_mathematics_ch05_blockC.json` | 48 | 144 | tags | checked (tags 128 of 144 agree; 9 fixed) |
 | Mathematics | 5 Quadratic Equations | D | `class10_mathematics_ch05_blockD.json` | 60 | 180 | tags | checked (tags 162 of 180 agree; 15 fixed) |
 | Mathematics | 5 Quadratic Equations | E | `class10_mathematics_ch05_blockE.json` | 60 | 180 | tags | checked (tags 161 of 180 agree; 7 fixed) |
-| Mathematics | 5 Quadratic Equations | F | `class10_mathematics_ch05_blockF.json` | 60 | 180 | tags | to do |
+| Mathematics | 5 Quadratic Equations | F | `class10_mathematics_ch05_blockF.json` | 60 | 180 | tags | checked (tags 159 of 180 agree; 17 fixed) |
 | Mathematics | 6 Progressions | A | `class10_mathematics_ch06_blockA.json` | 60 | 180 | tags | to do |
 | Mathematics | 6 Progressions | B | `class10_mathematics_ch06_blockB.json` | 60 | 180 | tags | to do |
 | Mathematics | 6 Progressions | C | `class10_mathematics_ch06_blockC.json` | 60 | 180 | tags | to do |
@@ -75,6 +75,7 @@ so the run does both checks on it; on every other block it does the tag check on
 
 ## Run log (newest first; one line per block: date, block, results, what was fixed, anything a person must look at)
 
+- 2026-12-11: Maths Ch 5 Block F. Tag check 159 of 180; 17 options or tags changed: 10 tags corrected, 7 options replaced; 5 descriptions widened; 4 tags kept with reasons. More than 10 changes: a teacher should look at 5.5d q11, 5.5d q12 and 5.5e q12 first.
 - 2026-12-11: Maths Ch 5 Block E. Tag check 161 of 180; 7 options or tags changed: 1 tag corrected, 6 options replaced; 6 descriptions widened; 5 tags kept with reasons. Nothing for a person beyond the usual teacher review.
 - 2026-12-11: Maths Ch 5 Block D. Tag check 162 of 180; 15 options or tags changed: 6 tags corrected, 9 options replaced; 2 descriptions widened; 3 tags kept with reasons. More than 10 changes: a teacher should look at 5.4b q9, 5.4d q9 and 5.4d q12 first.
 - 2026-12-11: Maths Ch 5 Block C. Tag check 128 of 144; 9 options or tags changed: 3 tags corrected, 6 options replaced; 5 descriptions widened; 6 tags kept with reasons. Nothing for a person beyond the usual teacher review.
