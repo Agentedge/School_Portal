@@ -104,7 +104,7 @@ For a teacher to confirm from the printed book:
 - Easy tests: reading the symbol, true statements about a small set, writing a sentence in symbols, what W stands for.
 - Medium tests: -5 and W, 8/11 and Z, factors of 12, placing -4, a number in Q but not in Z.
 - Hard tests: counting the members of W in the book's list, judging four statements, three conditions on one number.
-- Named mistakes: SWAP, ORDER, ZERO, NUMSET, RATIRR, TEST.
+- Named mistakes: SWAP, ORDER, ZERO, NUMSET, RATIRR, ISSET (added at the back-check), TEST.
 
 ### 2.2c Roster form
 - Core idea: list the elements between brackets { }. The order does not matter and no element is written twice.
@@ -213,7 +213,7 @@ For a teacher to confirm from the printed book:
 - Easy tests: the book's eight subsets of {1, 2, 3}, a set that is not a subset, order of elements, two-element subsets of {1, 2, 3}, all subsets of {p, q}.
 - Medium tests: counting the subsets of {x, y, z}, two-element subsets of {a, b, c, d}, finding the missing subset of {1, 4, 9}, subsets of {10, 100, 1000} that contain 10.
 - Hard tests: all 16 subsets of {a, b, c, d} and those with more than two elements, a guessed pattern against a full list, subsets of {1, 2, 3, 4} that contain 4.
-- Named mistakes: NOEMPTY, NOSELF, MISS, REPEAT, ELEMENTS.
+- Named mistakes: NOEMPTY, NOSELF, MISS, REPEAT, ELEMENTS, PATTERN (added at the back-check).
 
 ## Block C briefs
 
@@ -404,3 +404,53 @@ For a teacher to confirm from the printed book:
 - Medium tests: the Do This sets of Block C, factors of 12 and of 18, a set and its subset (the vowels), multiples of 2 and of 3 up to 20.
 - Hard tests: working back from n(A ∪ B) = 8 to the number of common elements, judging "always add" on two pairs of sets, a class survey (at least one game, only cricket).
 - Named mistakes: ADD, MIX, ONLY, DISJ, MISS.
+
+## Back-check
+
+### Block A (10 Dec 2026): tag check 171 of 180, 5 options or tags changed (the blind solve was done when the block was written)
+- 2.2b q1 D ("is the set of"): new named mistake SET-SETS-MEM-ISSET (NOT): reads ∈ as "is" or "is the set of", as if x ∈ A said that x and A are the same thing. It was tagged ORDER, which is about writing the set first or reading "contains".
+- 2.2b: NUMSET description widened to "a fraction or decimal in W or Z", so q5 D (W taken as the rational numbers) stays NUMSET, though the agent found no match; it also settles q10 D (6, fractions and decimals counted in W), where the agent was unsure.
+- 2.2c q9 D: option 2 (counts only the repeated letters; no named mistake) replaced by 3 (MISS: stops before the last letter R). Check line updated.
+- 2.2c q12 B (whole numbers greater than 3.5): tag RULE to MISS. A student who takes it for {4, 5, 6} stops listing too early.
+- 2.2c q12 C (even numbers from 4 to 6): tag MISS to RULE. A student who takes it for {4, 5, 6} uses only part of the rule and forgets "even".
+- 2.2d q10 D: option {1, 2, 5, 10} (needs n = 3, which no named mistake gives) replaced by {1, 2} (BOUND: reads -2 ≤ n ≤ 2 as -2 < n < 2). Check line updated.
+- 2.2e: PATTERN description widened to name "x² = 3 for x² = 9", so q9 D stays PATTERN, though the agent said CHECK: the rule is built on the number instead of its square.
+- Kept: 2.2a q5 D (the vowels are not a set) stays NUMBERS, though the agent found no match: a student who thinks only numbers form a set rejects the vowels; A carries UNKNOWN.
+- Kept: 2.2b q12 A (3) stays SWAP, though the agent said TEST: 3 is in B, so only a student who reads n ∉ B as n ∈ B picks it; B and D carry TEST.
+
+### Block B (10 Dec 2026): tag check 165 of 180, 13 options or tags changed (the blind solve was done when the block was written)
+- 2.3a q3 C ("two ways of writing the empty set"): tag NOTATION to ZERO. It takes {0} for the empty set; NOTATION is about the number 0.
+- 2.3a: COND description widened to "or turns the signs < and > round", so q6 A ({6}, read as between 5 and 7) stays COND, though the agent found no match.
+- 2.3a q7 C: option {2} (a slip in solving x² = 2; no named mistake) replaced by "B is not a set, because no rational number passes the test" (NOSET). Check line updated.
+- 2.4a q2 B (small circle inside the other sets): tag REVERSE to NOTATION. The question is about how U is drawn.
+- 2.4a q2 D (the letter N, whatever the sets are): tag NOTATION to FIXED. It takes U to be always N.
+- 2.4a: PART description sharpened to "built from only some of the sets or from a smaller group, or thinks U need hold only some of their elements"; CHECK widened to "misses 0, a negative number, a fraction or the largest element".
+- 2.4a q5 B ({-1, 1, 3}) and q5 D ({1/2, 1, 3/2}): tag PART to CHECK. The student misses the negative number or the fraction when checking against N.
+- 2.4a q6 C ({1, 2, ..., 7}): tag PART to CHECK. It misses 0.
+- 2.4a q11 C: option 5 (no named mistake gives it) replaced by "No value of k: A and B have no element in common" (REVERSE). Check line updated.
+- 2.4.1a q12 D ("every multiple of 3 is a multiple of 6"): tag CHECK to REVERSE. It turns the true relation round.
+- 2.4.1b q5 B and C: options {2} and {1, 3} (no named mistake makes them fail) replaced by "None of them: {1, 2, 3} is a proper subset of A too" and "{3, 1}, because its elements are not written in order" (both PROPER: a set taken as a proper subset of itself; 'proper' taken to mean correctly written). Check line updated.
+- 2.4.1b q12 B ("B must be smaller than {1, 2, 3}"): tag PROPER to SELF. Its reason is SELF's description word for word.
+- 2.4.1c q11 A (Ravi's 12): new named mistake SET-SETS-LIST-PATTERN (STEP): guesses the number of subsets from a pattern in the first few counts instead of listing them all. It was tagged MISS.
+- Kept: 2.4.1a q6 D (P is a subset of R, picked as false) stays CHECK, though the agent said REVERSE: a student who writes the factors of 125 without 5 finds P not inside R; A and B carry REVERSE.
+
+### Block C (10 Dec 2026): tag check 170 of 180, 5 options or tags changed (the blind solve was done when the block was written)
+- 2.6.1a q11 D: option "20: any three of the six elements of A ∪ B will do" (no named mistake gives it) replaced by "3: B has 5 and 6 and one of 1, 2, 3" (MISS: drops 4 from the possible answers). Check line updated.
+- 2.6.2b q3 A ({2, 3, 4, 5} and {3, 6}): tag DIFFERENT to MISS. The 3 is easy to overlook; D, where the shared 3 is plain to see, keeps DIFFERENT.
+- 2.6.2b q3 B (the vowels and {a, b, c, d}): tag MISS to LOOK. It judges by the kind of letters.
+- 2.6.2b q6 A ("a prime number is never even"): tag MISS to LOOK. Its reason is the kind of number, not a search.
+- 2.6.2b q10 D (multiples of 3 and of 5 are "different numbers"): tag DIFFERENT to LOOK. It judges by the kind of number without looking for 15.
+- Kept: 2.6.2a q10 A (any natural number other than 2, 4, 6) stays ONESET, though the agent found no match: it looks only at A and never at B.
+- Kept: 2.6.2b q7 D ({12, 15, 18, 21}) stays MISS, though the agent said DIFFERENT: 12 sits at the end of A and the start of D and is easy to overlook; C carries DIFFERENT.
+- Kept: 2.6.3a q12 C (A = {1, 2, 4, 5, 7}) stays BOTH, though the agent said MISS: it puts both differences into A.
+- Kept: 2.6a q9 A (A ∩ B = {4}, B ∩ A = {5, 6}) stays ORDER, though the agent said CALC: its point is that swapping the sets changes the result.
+- Kept: 2.6a q11 D (B) stays ORDER, though the agent said CALC: it uses B - A in place of A - B, as if the two were the same.
+
+### Block D (10 Dec 2026): tag check 173 of 180, 5 options or tags changed (the blind solve was done when the block was written)
+- 2.7a q9 C ("B is just A written as a list"): tag FORM to MISS. It writes A's list wrongly (multiples of 5 for multiples of 10); FORM is about a rule and a list never being equal.
+- 2.7a q10 D: option "m = 3 and n = 5" (no named mistake gives it) replaced by "m = 5, and n is 3 or 8: 5 and 8 are then in both sets" (SOME). Check line updated.
+- 2.7b: ONEWAY description widened to "or reads 'if and only if' one way only", so q2 B stays ONEWAY, though the agent found no match.
+- 2.8a q5 B (the integers less than 10 are 0 to 9): tag SOLVE to ONESIDE. It forgets the negative integers; D (1 to 9, natural numbers only) keeps SOLVE.
+- 2.9b q5 C (the larger of n(A) and n(B)): tag DISJ to MISS. It counts only one of the sets; B keeps DISJ.
+- 2.9b q10 C: option "4: every element of B must be in A" (no named mistake gives it) replaced by "1: A ∪ B holds only the elements that are in one set, and 5 + 3 = 8" (ONLY). Check line updated.
+- Kept: 2.7a q8 A (only B and C are equal) stays ORDER, though the agent said COUNT: B = C is true; the slip is leaving out FOLLOW because of its repeated letters.

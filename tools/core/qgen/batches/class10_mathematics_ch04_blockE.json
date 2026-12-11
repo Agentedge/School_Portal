@@ -15,7 +15,7 @@
     {
      "code": "ALG-LINEQ-ELIMPREP-ADDSUB",
      "short": "CON",
-     "text": "Adds when the equal coefficients have the same sign, or subtracts when they have opposite signs, so the variable does not go"
+     "text": "Adds when the equal coefficients have the same sign, or subtracts when they have opposite signs, so the variable does not go; or thinks terms of opposite signs cannot be eliminated at all"
     },
     {
      "code": "ALG-LINEQ-ELIMPREP-PARTMULT",
@@ -35,7 +35,7 @@
     {
      "code": "ALG-LINEQ-ELIMPREP-NOTELIM",
      "short": "CON",
-     "text": "Does not see what elimination does: thinks both variables go at once, that a variable can simply be crossed out, or that multiplying an equation changes its solutions"
+     "text": "Does not see what elimination does: thinks both variables go at once, that a variable can simply be crossed out, or that multiplying an equation changes its solutions; or, when both variables go, reads what is left (such as 0 = 9) as values of x and y"
     }
    ],
    "questions": [
@@ -55,7 +55,7 @@
       ],
       [
        "To multiply the two equations by each other",
-       "ALG-LINEQ-ELIMPREP-WRONGMULT"
+       "ALG-LINEQ-ELIMPREP-NOTELIM"
       ],
       [
        "To remove both variables at the same time",
@@ -125,11 +125,11 @@
       ],
       [
        "Multiply the two equations",
-       "ALG-LINEQ-ELIMPREP-WRONGMULT"
+       "ALG-LINEQ-ELIMPREP-NOTELIM"
       ],
       [
        "Nothing can be done; the other variable must be chosen",
-       "ALG-LINEQ-ELIMPREP-NOTELIM"
+       "ALG-LINEQ-ELIMPREP-ADDSUB"
       ],
       [
        "Add the two equations",
@@ -269,12 +269,12 @@
      "check": "9 - 4 == 5 and 33 - 8 == 25 and 6 - 6 == 0 and 4 - 9 == -5 and 22 - 12 == 10 and -5*(-2) == 10 and 3*5 + 2*(-2) == 11 and 2*5 + 3*(-2) == 4 and 4 + 9 == 13 and 22 + 12 == 34",
      "opts": [
       [
-       "Only Ravi is right: y must always be eliminated first",
-       "ALG-LINEQ-ELIMPREP-NOTELIM"
+       "Sita is wrong: to eliminate x she must multiply by 3 and by 2, as Ravi did",
+       "ALG-LINEQ-ELIMPREP-WRONGMULT"
       ],
       [
        "Sita is wrong: subtracting gives 13y = 34",
-       "ALG-LINEQ-ELIMPREP-ADDSUB"
+       "ALG-LINEQ-ELIMPREP-SUBSIGN"
       ],
       [
        "Both are right: Ravi gets x = 5 and Sita gets y = -2, the same solution",
@@ -663,7 +663,7 @@
       ],
       [
        "c = -4",
-       "ALG-LINEQ-ELIMSOL-ADDSUB"
+       "ALG-LINEQ-ELIMSOL-SUBSIGN"
       ],
       [
        "c = 4",
@@ -738,7 +738,7 @@
        null
       ],
       [
-       "x + y = 25 and 150(x + y) = 2000",
+       "x + y = 2000 and 50x + 100y = 2000",
        "ALG-LINEQ-NOTESFARE-COUNTVAL"
       ]
      ]
@@ -822,7 +822,7 @@
      "b": "Apply",
      "q": "In a test Madhu answered every question. He had 15 correct answers and 5 wrong answers. How many questions were there in the test?",
      "hint": "Every question was answered, either correctly or wrongly.",
-     "check": "15 + 5 == 20 and 15 - 5 == 10 and 3*15 - 5 == 40",
+     "check": "15 + 5 == 20 and 15 - 5 == 10 and 3*15 - 5 == 40 and 5 != 15 + 5",
      "opts": [
       [
        "15",
@@ -837,7 +837,7 @@
        null
       ],
       [
-       "40",
+       "5",
        "ALG-LINEQ-NOTESFARE-NOTASKED"
       ]
      ]
@@ -847,7 +847,7 @@
      "b": "Apply",
      "q": "In a test 3 marks are given for every correct answer and 1 mark is taken away for every wrong answer; Madhu scored 40. If 4 marks had been given for every correct answer and 2 taken away for every wrong answer, he would have scored 50. How many correct and how many wrong answers did he have?",
      "hint": "3x - y = 40 and 4x - 2y = 50. Multiply the first by 2 and subtract.",
-     "check": "3*15 - 5 == 40 and 4*15 - 2*5 == 50 and 3*14 - 2 == 40 and 4*14 - 2*2 != 50 and 4*13 - 2*1 == 50 and 3*13 - 1 != 40 and 3*5 - 15 != 40",
+     "check": "3*15 - 5 == 40 and 4*15 - 2*5 == 50 and 3*14 - 2 == 40 and 4*14 - 2*2 != 50 and 4*13 - 2*1 == 50 and 3*13 - 1 != 40 and 3*5 - 15 != 40 and 3*13 + 1 == 40",
      "opts": [
       [
        "14 correct and 2 wrong",
@@ -859,7 +859,7 @@
       ],
       [
        "13 correct and 1 wrong",
-       "ALG-LINEQ-NOTESFARE-ONECOND"
+       "ALG-LINEQ-NOTESFARE-NEGMARK"
       ],
       [
        "15 correct and 5 wrong",
@@ -897,7 +897,7 @@
      "b": "Apply",
      "q": "A taxi has a fixed charge of ₹40, which covers the first 3 km, and then charges ₹18 for each km after that. What is the fare for a ride of 25 km?",
      "hint": "How many km are there after the first 3 km?",
-     "check": "40 + (25 - 3)*18 == 436 and 40 + 25*18 == 490 and (25 - 3)*18 == 396 and 166 + 256 == 422 and 40 + 7*18 == 166 and 40 + 12*18 == 256",
+     "check": "40 + (25 - 3)*18 == 436 and 40 + 25*18 == 490 and (25 - 3)*18 == 396 and 166 + 256 == 422 and 40 + 7*18 == 166 and 40 + 12*18 == 256 and 18 + (25 - 3)*40 == 898",
      "opts": [
       [
        "₹490",
@@ -909,11 +909,11 @@
       ],
       [
        "₹396",
-       "ALG-LINEQ-NOTESFARE-NOTASKED"
+       "ALG-LINEQ-NOTESFARE-FIXEDKM"
       ],
       [
-       "₹422",
-       "ALG-LINEQ-NOTESFARE-FIXEDKM"
+       "₹898",
+       "ALG-LINEQ-NOTESFARE-SWAP"
       ]
      ]
     },
@@ -947,7 +947,7 @@
      "b": "Analyze",
      "q": "A test has 20 questions. 3 marks are given for every correct answer and 1 mark is taken away for every wrong answer. Ravi answered all the questions and scored 28 marks. How many of his answers were correct?",
      "hint": "x + y = 20 and 3x - y = 28. Add the two equations.",
-     "check": "12 + 8 == 20 and 3*12 - 8 == 28 and 4 + 16 == 20 and 3*4 + 16 == 28 and 28 % 3 != 0",
+     "check": "12 + 8 == 20 and 3*12 - 8 == 28 and 4 + 16 == 20 and 3*4 + 16 == 28 and 28 % 3 != 0 and 3*10 - 2 == 28 and 10 + 2 != 20",
      "opts": [
       [
        "12",
@@ -962,7 +962,7 @@
        "ALG-LINEQ-NOTESFARE-NEGMARK"
       ],
       [
-       "It cannot be found, because 28 is not a multiple of 3",
+       "10, because 3 × 10 - 2 = 28",
        "ALG-LINEQ-NOTESFARE-ONECOND"
       ]
      ]
@@ -1012,7 +1012,7 @@
        "ALG-LINEQ-NOTESFARE-ONECOND"
       ],
       [
-       "No: 2000 ÷ 25 = 80, and there is no ₹80 note",
+       "No: x + y = 2000 and 50x + 200y = 25 have no answer in whole numbers",
        "ALG-LINEQ-NOTESFARE-COUNTVAL"
       ]
      ]
@@ -1058,6 +1058,16 @@
      "code": "ALG-LINEQ-AGEDIGIT-SIGN",
      "short": "SE",
      "text": "Sign slip: adds for 'years ago' or subtracts for 'years from now', or gets a sign wrong when a bracket is multiplied out and the terms are collected"
+    },
+    {
+     "code": "ALG-LINEQ-AGEDIGIT-TWOFACTS",
+     "short": "CON",
+     "text": "Thinks two unknowns always need two facts, so says a question with one fact cannot be answered, even when it asks only for a combination such as the sum of the digits"
+    },
+    {
+     "code": "ALG-LINEQ-AGEDIGIT-GAPFIXED",
+     "short": "CON",
+     "text": "Thinks that because the difference of two ages never changes, their ratio never changes either"
     }
    ],
    "questions": [
@@ -1090,14 +1100,14 @@
      "b": "Apply",
      "q": "Three years from now Mary will be three times as old as her daughter: x + 3 = 3(y + 3). Which equation is this when it is simplified?",
      "hint": "x + 3 = 3y + 9. Bring everything to the left.",
-     "check": "all(x + 3 - 3*(y + 3) == x - 3*y - 6 for x in range(0, 60) for y in range(0, 30)) and 42 - 3*12 - 6 == 0",
+     "check": "all(x + 3 - 3*(y + 3) == x - 3*y - 6 for x in range(0, 60) for y in range(0, 30)) and 42 - 3*12 - 6 == 0 and all(x + 3 - 3*y == x - 3*y + 3 for x in range(0, 60) for y in range(0, 30))",
      "opts": [
       [
        "x - 3y + 6 = 0",
        "ALG-LINEQ-AGEDIGIT-SIGN"
       ],
       [
-       "x - 3y = 0",
+       "x - 3y + 3 = 0",
        "ALG-LINEQ-AGEDIGIT-TIMESHIFT"
       ],
       [
@@ -1253,8 +1263,8 @@
        null
       ],
       [
-       "2",
-       "ALG-LINEQ-AGEDIGIT-ONECOND"
+       "It cannot be found: two unknown digits need two facts",
+       "ALG-LINEQ-AGEDIGIT-TWOFACTS"
       ]
      ]
     },
@@ -1304,7 +1314,7 @@
       ],
       [
        "Never, because Mary is always 30 years older",
-       "ALG-LINEQ-AGEDIGIT-ONECOND"
+       "ALG-LINEQ-AGEDIGIT-GAPFIXED"
       ]
      ]
     },

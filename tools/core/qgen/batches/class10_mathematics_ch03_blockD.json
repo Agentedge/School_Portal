@@ -84,7 +84,7 @@
       ],
       [
        "3x³",
-       "ALG-POLY-DIV-ORDER"
+       "ALG-POLY-DIV-FIRST"
       ]
      ]
     },
@@ -128,7 +128,7 @@
        "ALG-POLY-DIV-STOP"
       ],
       [
-       "When the quotient has as many terms as the divisor",
+       "When the degree of the quotient is less than the degree of the divisor",
        "ALG-POLY-DIV-SWAP"
       ],
       [
@@ -296,7 +296,7 @@
      "opts": [
       [
        "Right: 15 is a number, so its degree is less than the degree of x + 2",
-       "ALG-POLY-DIV-STOP"
+       "ALG-POLY-DIV-SUBSIGN"
       ],
       [
        "Wrong: the quotient is 2x - 1 and the remainder is -1",
@@ -333,7 +333,7 @@
       ],
       [
        "-3x³ + 7x² - 3x",
-       "ALG-POLY-DIV-FIRST"
+       "ALG-POLY-DIV-SWAP"
       ]
      ]
     }
@@ -352,7 +352,7 @@
     {
      "code": "ALG-POLY-DALG-RDEG",
      "short": "CON",
-     "text": "Gets the rule for the remainder wrong: compares its degree with the quotient or the dividend, allows the same degree as the divisor, or counts terms instead of the degree"
+     "text": "Gets the rule for the remainder wrong: compares its degree with the quotient or the dividend, allows the same degree as the divisor, or counts terms instead of the degree; or gives the remainder's degree when asked for the quotient's"
     },
     {
      "code": "ALG-POLY-DALG-RCONST",
@@ -445,7 +445,7 @@
       ],
       [
        "A polynomial with one degree less than p(x)",
-       "ALG-POLY-DALG-QDEG"
+       "ALG-POLY-DALG-RDEG"
       ],
       [
        "Always 0 and nothing else",
@@ -599,7 +599,7 @@
       ],
       [
        "No divisor: the quotient always has a smaller degree than p(x)",
-       "ALG-POLY-DALG-QDEG"
+       "ALG-POLY-DALG-DEGZERO"
       ]
      ]
     },
@@ -732,7 +732,7 @@
       ],
       [
        "any polynomial of degree less than the degree of g(x)",
-       "ALG-POLY-FAC-LOOKS"
+       "ALG-POLY-FAC-REMNZ"
       ]
      ]
     },
@@ -816,7 +816,7 @@
      "b": "Apply",
      "q": "For p(x) = x³ - 3x² - x + 3, p(1) = 0. What does this tell us?",
      "hint": "When p(x) is divided by x - a the remainder is p(a).",
-     "check": "1 - 3 - 1 + 3 == 0 and all((x - 1)*(x*x - 2*x - 3) == x**3 - 3*x*x - x + 3 for x in range(-6, 7))",
+     "check": "1 - 3 - 1 + 3 == 0 and all((x - 1)*(x*x - 2*x - 3) == x**3 - 3*x*x - x + 3 for x in range(-6, 7)) and 8 - 12 - 2 + 3 == -3 and (-3)**3 - 3*(-3)**2 - (-3) + 3 != 0",
      "opts": [
       [
        "x - 1 is a factor of p(x)",
@@ -827,11 +827,11 @@
        "ALG-POLY-FAC-SIGN"
       ],
       [
-       "1 is the remainder when p(x) is divided by x",
+       "x - 1 and x - 2 are both factors of p(x), because p(2) = -3 is only a number",
        "ALG-POLY-FAC-REMNZ"
       ],
       [
-       "p(x) has no factors",
+       "x + 3 is a factor of p(x), because the constant term of p(x) is +3",
        "ALG-POLY-FAC-LOOKS"
       ]
      ]
@@ -952,8 +952,8 @@
        "ALG-POLY-FAC-SIGN"
       ],
       [
-       "0",
-       "ALG-POLY-FAC-LOOKS"
+       "Every value of k, because the remainder k - 2 is only a number",
+       "ALG-POLY-FAC-REMNZ"
       ],
       [
        "2",
@@ -1061,7 +1061,7 @@
       ],
       [
        "x² - 2x - 3",
-       "ALG-POLY-ALLZ-QZERO"
+       "ALG-POLY-ALLZ-FACTOR"
       ]
      ]
     },
@@ -1306,7 +1306,7 @@
        null
       ],
       [
-       "Right, and the other zeroes come from his quotient 2x² - 3x - 7",
+       "Wrong: he should divide by x² - 2, which gives the quotient 2x² - 3x + 1, so the other zeroes are -3 and 1",
        "ALG-POLY-ALLZ-QZERO"
       ],
       [
@@ -1647,7 +1647,7 @@
      "b": "Analyze",
      "q": "When x³ + 2x² + kx + 7 is divided by x² + 1, the remainder is 3x + a. Find k and a.",
      "hint": "The quotient is x + 2. Work out the remainder with k in it, then compare it with 3x + a.",
-     "check": "all((x*x + 1)*(x + 2) + 3*x + 5 == x**3 + 2*x*x + 4*x + 7 for x in range(-6, 7)) and 4 - 1 == 3 and 7 - 2 == 5 and 2 + 1 == 3 and 7 + 2 == 9",
+     "check": "all((x*x + 1)*(x + 2) + 3*x + 5 == x**3 + 2*x*x + 4*x + 7 for x in range(-6, 7)) and 4 - 1 == 3 and 7 - 2 == 5 and 2 + 1 == 3 and 1 - 3 == -2 and 2 - (-5) == 7",
      "opts": [
       [
        "k = 3 and a = 7",
@@ -1658,7 +1658,7 @@
        null
       ],
       [
-       "k = 2 and a = 9",
+       "k = -2 and a = -5",
        "ALG-POLY-BACK-REMSIGN"
       ],
       [

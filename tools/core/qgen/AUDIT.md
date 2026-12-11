@@ -16,21 +16,21 @@ so the run does both checks on it; on every other block it does the tag check on
 | Mathematics | 1 Real Numbers | C | `class10_mathematics_ch01_blockC.json` | 60 | 180 | solve too + tags | checked (tags 162 of 180 agree; 14 fixed; solve 60 of 60) |
 | Mathematics | 1 Real Numbers | D | `class10_mathematics_ch01_blockD.json` | 48 | 144 | solve too + tags | checked (tags 122 of 144 agree; 13 fixed; solve 48 of 48) |
 | Mathematics | 1 Real Numbers | E | `class10_mathematics_ch01_blockE.json` | 72 | 216 | tags | checked (tags 197 of 216 agree; 9 fixed) |
-| Mathematics | 2 Sets | A | `class10_mathematics_ch02_blockA.json` | 60 | 180 | tags | to do |
-| Mathematics | 2 Sets | B | `class10_mathematics_ch02_blockB.json` | 60 | 180 | tags | to do |
-| Mathematics | 2 Sets | C | `class10_mathematics_ch02_blockC.json` | 60 | 180 | tags | to do |
-| Mathematics | 2 Sets | D | `class10_mathematics_ch02_blockD.json` | 60 | 180 | tags | to do |
-| Mathematics | 3 Polynomials | A | `class10_mathematics_ch03_blockA.json` | 60 | 180 | tags | to do |
-| Mathematics | 3 Polynomials | B | `class10_mathematics_ch03_blockB.json` | 72 | 216 | tags | to do |
-| Mathematics | 3 Polynomials | C | `class10_mathematics_ch03_blockC.json` | 60 | 180 | tags | to do |
-| Mathematics | 3 Polynomials | D | `class10_mathematics_ch03_blockD.json` | 60 | 180 | tags | to do |
-| Mathematics | 4 Pair of Linear Equations in Two Variables | A | `class10_mathematics_ch04_blockA.json` | 60 | 180 | tags | to do |
-| Mathematics | 4 Pair of Linear Equations in Two Variables | B | `class10_mathematics_ch04_blockB.json` | 48 | 144 | tags | to do |
-| Mathematics | 4 Pair of Linear Equations in Two Variables | C | `class10_mathematics_ch04_blockC.json` | 60 | 180 | tags | to do |
-| Mathematics | 4 Pair of Linear Equations in Two Variables | D | `class10_mathematics_ch04_blockD.json` | 48 | 144 | tags | to do |
-| Mathematics | 4 Pair of Linear Equations in Two Variables | E | `class10_mathematics_ch04_blockE.json` | 48 | 144 | tags | to do |
-| Mathematics | 4 Pair of Linear Equations in Two Variables | F | `class10_mathematics_ch04_blockF.json` | 48 | 144 | tags | to do |
-| Mathematics | 4 Pair of Linear Equations in Two Variables | G | `class10_mathematics_ch04_blockG.json` | 36 | 108 | tags | to do |
+| Mathematics | 2 Sets | A | `class10_mathematics_ch02_blockA.json` | 60 | 180 | tags | checked (tags 171 of 180 agree; 5 fixed) |
+| Mathematics | 2 Sets | B | `class10_mathematics_ch02_blockB.json` | 60 | 180 | tags | checked (tags 165 of 180 agree; 13 fixed) |
+| Mathematics | 2 Sets | C | `class10_mathematics_ch02_blockC.json` | 60 | 180 | tags | checked (tags 170 of 180 agree; 5 fixed) |
+| Mathematics | 2 Sets | D | `class10_mathematics_ch02_blockD.json` | 60 | 180 | tags | checked (tags 173 of 180 agree; 5 fixed) |
+| Mathematics | 3 Polynomials | A | `class10_mathematics_ch03_blockA.json` | 60 | 180 | tags | checked (tags 165 of 180 agree; 11 fixed) |
+| Mathematics | 3 Polynomials | B | `class10_mathematics_ch03_blockB.json` | 72 | 216 | tags | checked (tags 196 of 216 agree; 13 fixed) |
+| Mathematics | 3 Polynomials | C | `class10_mathematics_ch03_blockC.json` | 60 | 180 | tags | checked (tags 170 of 180 agree; 8 fixed) |
+| Mathematics | 3 Polynomials | D | `class10_mathematics_ch03_blockD.json` | 60 | 180 | tags | checked (tags 164 of 180 agree; 13 fixed) |
+| Mathematics | 4 Pair of Linear Equations in Two Variables | A | `class10_mathematics_ch04_blockA.json` | 60 | 180 | tags | checked (tags 171 of 180 agree; 7 fixed) |
+| Mathematics | 4 Pair of Linear Equations in Two Variables | B | `class10_mathematics_ch04_blockB.json` | 48 | 144 | tags | checked (tags 128 of 144 agree; 12 fixed) |
+| Mathematics | 4 Pair of Linear Equations in Two Variables | C | `class10_mathematics_ch04_blockC.json` | 60 | 180 | tags | checked (tags 154 of 180 agree; 22 fixed) |
+| Mathematics | 4 Pair of Linear Equations in Two Variables | D | `class10_mathematics_ch04_blockD.json` | 48 | 144 | tags | checked (tags 128 of 144 agree; 12 fixed) |
+| Mathematics | 4 Pair of Linear Equations in Two Variables | E | `class10_mathematics_ch04_blockE.json` | 48 | 144 | tags | checked (tags 125 of 144 agree; 16 fixed) |
+| Mathematics | 4 Pair of Linear Equations in Two Variables | F | `class10_mathematics_ch04_blockF.json` | 48 | 144 | tags | checked (tags 129 of 144 agree; 9 fixed) |
+| Mathematics | 4 Pair of Linear Equations in Two Variables | G | `class10_mathematics_ch04_blockG.json` | 36 | 108 | tags | checked (tags 93 of 108 agree; 10 fixed) |
 | Mathematics | 5 Quadratic Equations | A | `class10_mathematics_ch05_blockA.json` | 60 | 180 | tags | to do |
 | Mathematics | 5 Quadratic Equations | B | `class10_mathematics_ch05_blockB.json` | 60 | 180 | tags | to do |
 | Mathematics | 5 Quadratic Equations | C | `class10_mathematics_ch05_blockC.json` | 48 | 144 | tags | to do |
@@ -75,6 +75,21 @@ so the run does both checks on it; on every other block it does the tag check on
 
 ## Run log (newest first; one line per block: date, block, results, what was fixed, anything a person must look at)
 
+- 2026-12-11: Maths Ch 4 Block G. Tag check 93 of 108; 10 options or tags changed: 5 tags corrected, 5 options replaced; 3 descriptions widened; 6 tags kept with reasons. Nothing for a person beyond the usual teacher review.
+- 2026-12-11: Maths Ch 4 Block F. Tag check 129 of 144; 9 options or tags changed: 5 tags corrected, 4 options replaced; 3 descriptions widened; 6 tags kept with reasons. Nothing for a person beyond the usual teacher review.
+- 2026-12-11: Maths Ch 4 Block E. Tag check 125 of 144; 16 options or tags changed: 8 tags corrected, 8 options replaced, 2 new named mistakes (AGEDIGIT-TWOFACTS, AGEDIGIT-GAPFIXED); 2 descriptions widened; 3 tags kept with reasons. More than 10 changes: a teacher should look at 4.3.2c q8, 4.3.2c q12 and 4.3.2d q8 first.
+- 2026-12-11: Maths Ch 4 Block D. Tag check 128 of 144; 12 options or tags changed: 6 tags corrected, 6 options replaced or reworded; 4 descriptions widened or sharpened; 5 tags kept with reasons. More than 10 changes: a teacher should look at 4.2.3f q10, 4.3.1a q8 and 4.3.1b q5 first.
+- 2026-12-11: Maths Ch 4 Block C. Tag check 154 of 180; 22 options or tags changed: 6 tags corrected, 16 options replaced or reworded (4.2.3d q9's question reworded to ask for which k the lines are parallel; same answer), 1 new named mistake (FINDK-CONSTMEET); 5 descriptions widened or sharpened; 4 tags kept with reasons. More than 10 changes: a teacher should look at 4.2.3d q9, 4.2.3d q10 and 4.2.3e q11 first.
+- 2026-12-11: Maths Ch 4 Block B. Tag check 128 of 144; 12 options or tags changed: 2 tags corrected, 10 options replaced or reworded (6 of them in 4.2.1c, the topic on the words consistent and dependent); 1 description widened; 4 tags kept with reasons. More than 10 changes: a teacher should look at 4.2.1c q2, q3 and q9 first.
+- 2026-12-11: Maths Ch 4 Block A. Tag check 171 of 180; 7 options or tags changed: 4 tags corrected, 3 options replaced (the key of 4.2a q9 reworded, answer unchanged); 2 tags kept with reasons. Nothing for a person beyond the usual teacher review.
+- 2026-12-10: Maths Ch 3 Block D. Tag check 164 of 180; 13 options or tags changed: 7 tags corrected, 6 options replaced; 1 description widened; 3 tags kept with reasons. More than 10 changes: a teacher should look at 3.7c q5, 3.7c q10 and 3.7e q12 first.
+- 2026-12-10: Maths Ch 3 Block C. Tag check 170 of 180; 8 options or tags changed: 2 tags corrected, 6 options replaced (five of them needed two mistakes at once or none); 1 description widened; 2 tags kept with reasons. Nothing for a person beyond the usual teacher review.
+- 2026-12-10: Maths Ch 3 Block B. Tag check 196 of 216; 13 options or tags changed: 6 tags corrected, 7 options replaced or reworded; 5 descriptions widened or sharpened; 7 tags kept with reasons. More than 10 changes: a teacher should look at 3.4.2b q9, q10 and q11 and 3.4.3b q11 first.
+- 2026-12-10: Maths Ch 3 Block A. Tag check 165 of 180; 11 options or tags changed: 4 tags corrected, 7 options replaced or given reasons (five of them needed two mistakes at once); 1 description widened; 3 tags kept with reasons. More than 10 changes: a teacher should look at 3.2a q7, 3.2a q11 and 3.2.2a q12 first.
+- 2026-12-10: Maths Ch 2 Block D. Tag check 173 of 180; 5 options or tags changed: 3 tags corrected, 2 options replaced; 1 description widened; 1 tag kept with a reason. Nothing for a person beyond the usual teacher review.
+- 2026-12-10: Maths Ch 2 Block C. Tag check 170 of 180; 5 options or tags changed: 4 tags corrected, 1 option replaced; 5 tags kept with reasons. Nothing for a person beyond the usual teacher review.
+- 2026-12-10: Maths Ch 2 Block B. Tag check 165 of 180; 13 options or tags changed: 8 tags corrected, 4 options replaced (2.4.1b q5 B and C reworked), 1 new named mistake (LIST-PATTERN); 3 descriptions widened or sharpened; 1 tag kept with a reason. More than 10 changes: a teacher should look at 2.4.1b q5 and 2.4a q11 first.
+- 2026-12-10: Maths Ch 2 Block A. Tag check 171 of 180; 5 options or tags changed: 2 tags corrected, 2 options replaced, 1 new named mistake (MEM-ISSET); 2 descriptions widened; 2 tags kept with reasons. Nothing for a person beyond the usual teacher review.
 - 2026-12-10: Maths Ch 1 Block E. Tag check 197 of 216; 9 options or tags changed: 3 tags corrected, 6 options replaced, 1 new named mistake (LOGVAL-ZEROEXP); 2 descriptions widened; 8 tags kept with reasons. Nothing for a person beyond the usual teacher review.
 - 2026-12-10: Maths Ch 1 Block D. Blind solve 48 of 48. Tag check 122 of 144; 13 options or tags changed: 10 tags corrected, 3 options replaced, 1 new named mistake (OPS-APPROX); 3 descriptions widened; 6 tags kept with reasons. More than 10 changes: a teacher should look at 1.3a q7 and 1.3b q9 first.
 - 2026-12-10: Maths Ch 1 Block C. Blind solve 60 of 60. Tag check 162 of 180; 14 options or tags changed: 7 tags corrected, 7 options replaced, 2 new named mistakes (PLACES-DIFF, RTOF-DENOM), 1 keyed answer reworded (1.2.1b q9, meaning unchanged); 2 descriptions sharpened, 2 tags kept with reasons. More than 10 changes: a teacher should look at 1.2.1c q10 and 1.2.2b q5 first.

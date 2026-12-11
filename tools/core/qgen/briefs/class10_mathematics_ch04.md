@@ -334,7 +334,7 @@ For a teacher to confirm from the printed book:
 - Easy tests: which condition, Try This items 3, 1 and 2, a pair with infinitely many solutions.
 - Medium tests: Try This item 4, the matching "no solution" question, a pair that fails to have a unique solution, what happens for the other values of k.
 - Hard tests: finding a and b, judging a lost minus sign in Try This item 2, a pair that is dependent for no value of k.
-- Named mistakes: EQNE, KSIGN, CROSS, NOTHIRD, WRONGCASE.
+- Named mistakes: EQNE, KSIGN, CROSS, NOTHIRD, WRONGCASE, CONSTMEET (added at the back-check: thinks that moving the constant away from the value that makes the lines the same makes them intersect).
 
 ### 4.2.3e Writing a second equation
 - Core idea: multiply every term by one number for the same line; keep the x and y numbers in ratio and change the constant ratio for a parallel line; break the ratio of the x and y numbers for an intersecting line.
@@ -521,7 +521,7 @@ For a teacher to confirm from the printed book:
 - Easy tests: Mary's first equation, simplifying the second, checking 42 and 12, the number 10x + y, the fraction equation.
 - Medium tests: Example 10, the fraction of item 5, the sum of the digits, the numbers of item 2.
 - Hard tests: when Mary is twice as old, judging x + y = 33, the fraction with 3 taken from both.
-- Named mistakes: TIMESHIFT, PLACEVAL, FRACBOTH, SWAP, ONECOND, ALLCASES, SIGN.
+- Named mistakes: TIMESHIFT, PLACEVAL, FRACBOTH, SWAP, ONECOND, ALLCASES, SIGN, TWOFACTS and GAPFIXED (both added at the back-check: thinks two unknowns always need two facts; thinks the ratio of two ages never changes because their difference does not).
 
 ## Block F briefs
 
@@ -685,3 +685,129 @@ For a teacher to confirm from the printed book:
 - Medium tests: Exercise 4.3 item 2 (i), finding u and v, the stream from two times, judging 74/x = 10.
 - Hard tests: a trip up and back in 16 hours, judging an answer with y = -3, coming back upstream on another river.
 - Named mistakes: UPDOWN, STILL, TIME, STOP, SWAP, ARITH.
+
+## Back-check
+
+### Block A (11 Dec 2026): tag check 171 of 180, 7 options or tags changed (the blind solve was done when the block was written)
+- 4.1a q8 B (x = 2y - 1): tag MISREAD to RELOP. It is 2y - 1 written for 2(y - 1), the bracket mix-up RELOP names.
+- 4.1.2a q2 C (6 notebooks and 6 pens for ₹240): tag WRONGMULT to CALC. Only one multiplier is in play; 3 + 3 for 3 × 3 is "adds where it must multiply".
+- 4.1.2a q6 B (₹80 and ₹110, difference ₹30): tag NOSCALE to RAWDIFF. Nothing is multiplied; the bills are compared as they are, which RAWDIFF names.
+- 4.1.2a q6 D: option "₹240 and ₹220; ₹20 is the price of one pen" (multipliers that do make the pens equal, plus the wrong item) replaced by "₹240 and ₹440; the difference of ₹200 is the price of one pen" (WRONGMULT: 4 and 3 used the wrong way round, so no item is equal). Check line extended.
+- 4.1.2a q12 D ("the ₹20 is the price of a pen"): tag DIFFALL to NOBACK. The ₹20 is not a difference of bills; the student gives the price to the other item, which NOBACK names.
+- 4.1.2b q5 C: option "The equation contains x² and y²" (no named mistake) replaced by "None of a, b and c can be zero" (ABZERO). B keeps the narrower ABZERO form.
+- 4.2a q9 B: option "Two" (no named mistake leads to it) replaced by "One: (6, 10)" (ORDER: with l and b swapped only (6, 10) passes). The key now reads "One: (10, 6)"; the answer is unchanged. Check line extended.
+- Kept: 4.1a q6 B (5x + 5y = 50 and 7x + 7y = 46) stays MIXROW, though the agent said NONE: each equation takes the number of pens from the other purchase.
+- Kept: 4.1.2b q12 D (R linear with a = -1) stays COEFF, though the agent said SQUARE: what sets D apart is taking the coefficient of x² as a; C carries SQUARE.
+
+### Block B (11 Dec 2026): tag check 128 of 144, 12 options or tags changed (the blind solve was done when the block was written)
+- 4.2.1a q8 B: option "y goes up by 1; y = 17" (no named mistake gives 17) replaced by "y goes up by 1; y = 20" (SIGN: y = (30 + x)/2). Check line extended.
+- 4.2.1a q12 C ("x = 1 gives y = -1"): tag ARITH to NODIV. 3(1) - 4 = -1 is the value of 2y, not y.
+- 4.2.1b q5 C: option "Intersecting lines" (no named mistake) replaced by "There are no such lines: any two lines in a plane meet at one point" (ALWAYSMEET).
+- 4.2.1b q8 C ("any two lines meet at two points"): tag ALWAYSMEET to TWOPTS. Two points in common is TWOPTS; ALWAYSMEET is about exactly one point.
+- 4.2.1c q2 C: option "dependent, whatever the number of solutions" (no named mistake) replaced by "inconsistent if it has infinitely many solutions" (CONSONE).
+- 4.2.1c q3 D: option "Dependent, and so not consistent" (needed DEPIND and DEPINC at once) replaced by "Independent, and so inconsistent" (CONSINC).
+- 4.2.1c q5 D and q8 D: option "Independent, so it has a unique solution" (no named mistake for a pair with no solution) replaced by "Dependent, because it has no solution" (DEPINC).
+- 4.2.1c q9 C: option "It is consistent and independent" (no named mistake makes it look impossible) replaced by "It has infinitely many solutions and is dependent" (DEPIND: a student who swaps the words thinks this can never be).
+- 4.2.1c q11 C: option "the pair is consistent and independent" (two steps) replaced by "2x + 4y = 60 is not 66, so the pair is not dependent; but it is still consistent" (CONSINC).
+- 4.2.1d q11 C: option k = 6.5 (needed a point that the question never offers) replaced by k = 13/3 (ARITH: 2 × 4 not multiplied). Check line extended.
+- 4.2.1d q12 D: option reworded from "the length is 16 m, the value in the first equation" (reads as the point (16, 0) on the axis, AXISPT) to "the answer is 16 m, the sum of the length and the breadth" (MEANING).
+- Kept: 4.2.1c q1 D ("consistent and dependent" for a pair with no solution) stays PARDEP, though the agent said CONSINC: a pair with no solution is a pair of parallel lines, and "consistent and dependent" is what PARDEP calls it; A carries CONSINC.
+- Kept: 4.2.1c q9 A ("consistent and dependent" can never be true) stays CONSONE, though the agent said DEPINC: both fit; CONSONE keeps the options on different mistakes.
+- Kept: 4.2.1d q5 A (put the point into the first equation only) stays NOCHECK, though the agent said ONETABLE: "does not check the point in both equations" is NOCHECK word for word; D carries ONETABLE.
+- Kept: 4.2.1d q10 D ("no solution, because (2, 3) fails") stays NOCOMMON, though the agent said NONE; NOCOMMON widened to "or because one point read off the graph fails the check".
+
+### Block C (11 Dec 2026): tag check 154 of 180, 22 options or tags changed in 21 questions (the blind solve was done when the block was written)
+- 4.2.3a q11 A: option "Only Ravi is right: the equation with the smaller numbers must come first" (no named mistake says the order is fixed) replaced by "Neither needed the third ratio: only a1/a2 and b1/b2 are ever compared" (NOC).
+- 4.2.3b q1 B: option "are coincident" (PARCOIN is only about a1/a2 = b1/b2; nothing leads here) replaced by "are coincident when c1 = c2" (CONSTONLY).
+- 4.2.3b q2 C ("intersect at one point" when only c1/c2 differs): tag INTEQ to ALLDIFF. "A different c1/c2 makes lines intersect" is ALLDIFF word for word.
+- 4.2.3b q4 C: option "They are coincident" (ratios 5/7 and -2/3; no single mistake makes them equal) replaced by "They are parallel, because b1/b2 = -2/3 is negative" (SIGNR).
+- 4.2.3b q7 B: option "They are coincident" (needed SIGNR and PARCOIN at once) replaced by "It cannot be said until c1/c2 is compared as well" (ALLDIFF).
+- 4.2.3b q10 B: option "All three are the same line" (fitted NOCCHECK as well as PARCOIN) replaced by "L1 and L2 are the same line, and L3 is parallel to it" (PARCOIN: the two cases swapped for both pairs). A stays NOCCHECK: c1/c2 not looked at, so every pair is called parallel.
+- 4.2.3c q1 B and q4 B: option "infinitely many solutions" for ratios that differ (no named mistake leads there) replaced by options where c1/c2 is wrongly brought in (USEC): "is consistent only when c1/c2 is equal to a1/a2 too" and "No: c1/c2 = 5/7 is different from a1/a2 = 3/2, so there is no solution".
+- 4.2.3c q7 D: reworded from "inconsistent, because a1/a2 = b1/b2" (reads as USEC, not looking at c1/c2) to "inconsistent, because all three ratios are equal" (PARMANY).
+- 4.2.3d q6 A: option "p = -6" (the word "positive" in the book's question already rules it out) replaced by "Every positive value of p except 6" (EQNE). The book's wording of the question is kept.
+- 4.2.3d q9: question reworded from "What happens for every other value of k?" to "For which values of k are the lines parallel?" (same fact, same answer: every k except 6), because two of its wrong options needed two mistakes or none. New options: B "No value: for every k other than 6 the lines intersect" (new named mistake CONSTMEET), C "No value: the lines stay coincident for every k" (NOTHIRD), D "Only k = 6" (EQNE).
+- 4.2.3d q10 A: option "a = 1 and b = 5" (a and b swapped at the end; no named mistake) replaced by "a = 15/7 and b = -3/7" (CROSS: 2/(a - b) = 3/(a + b) cross-multiplied the wrong way, 2(a - b) = 3(a + b), then the third ratio done right). Check line extended.
+- 4.2.3e q1 C: option "Add the same number to every coefficient" (no named mistake) replaced by "Swap the numbers with x and y" (RATIOERR).
+- 4.2.3e q2 C (2x + 3y - 16 = 0 for the same line): tag CONSTCHG to PARTMULT. Only the constant is multiplied by 2.
+- 4.2.3e q4 C, q7 B, q7 C and q8 D: tag ALLMULT or PARTMULT to LOOKDIFF. Each is a line called intersecting or different because its numbers are bigger or different. ALLMULT is now only about full multiples and parallel lines.
+- 4.2.3e q5 C: option "Only c = 8" (no single mistake) replaced by "Every value of c other than 8" (RATIOERR: the sign of -8 lost).
+- 4.2.3e q11 C: option "Only the third is right, because only it is made of multiples" (needed several mistakes) replaced by "Only the first is right. A parallel line must be a full multiple, such as 4x + 6y - 16 = 0, and the third is not the same line" (ALLMULT).
+- Descriptions changed: RATIO-MIXFORM (one c keeps the sign it had on the right-hand side), FINDK-KSIGN (a number inside a bracket too), MAKE-ALLMULT (only full multiples for a parallel line), MAKE-PARTMULT (multiplies or divides some terms, not only for a coincident line), MAKE-CONSTCHG (never the same line either).
+- Kept: 4.2.3a q7 B and q12 B (the third ratio with the wrong sign) stay MIXFORM, though the agent said CSIGN: in both, one constant was moved and the other was not, which MIXFORM now says in words.
+- Kept: 4.2.3d q10 D (a = -5, b = -1) stays KSIGN, though the agent said NOTHIRD: it comes from writing 3a + b + 2 for 3a + b - 2, a lost minus sign.
+- Kept: 4.2.3e q6 B (2x - 3y + 10 = 0) stays PARTMULT, though the agent said RATIOERR: only the x term was divided by 3; PARTMULT now covers this.
+
+### Block D (11 Dec 2026): tag check 128 of 144, 12 options or tags changed (the blind solve was done when the block was written)
+- 4.2.3f q1 D: option "bees are two less than twice the flowers" (the story's other condition, which this question does not give) replaced by "The number of bees is equal to the number of flowers" (LEFTSIDE: the bee left over is left out).
+- 4.2.3f q2 D (7 bees = 2 × 3 + 1): tag LEFTSIDE to EMPTY. Adding one where the empty flower takes one away is EMPTY word for word. All three wrong options now carry EMPTY; the question is about that one phrase.
+- 4.2.3f q9 B: option "with 2 bees and 1 flower no bee is left over" (a plain misreading, no named mistake) replaced by "one bee left over means there is one more flower than bees" (LEFTSIDE).
+- 4.2.3f q10 B: option "4 flowers, and 1 bee was left over" (1 copied from the first story; no named mistake) replaced by "5 flowers, and 1 bee was left over" (ONECOND: 5 + 1 = 6 fits the first condition, 2 × 4 = 8 does not fit the second). Check line extended.
+- 4.2.3g q2 A: reworded to "10 + 6 = 16, half of the perimeter 32, so the other condition of the story holds", so that it reads as checking the other condition (ONECOND), not as mixing up perimeter and area.
+- 4.2.3g q7 D (l - 2b = 20): tag EXPAND to DIRECTION. It comes from (l - 10)(b + 5), the sides changed the wrong way; EXPAND would need two sign slips.
+- 4.3.1a q8 D: option "x = 3 at once" (no working gives it) replaced by "5 = 5, so x and y can be anything: the substitution method does not work for this pair" (PURPOSE).
+- 4.3.1a q10 C (2x - 11 + 3x = 5): tag NODIV to NOBRACKET. Only the fraction term was multiplied by 2; NOBRACKET now says "or only some terms of an equation".
+- 4.3.1b q5 A (x = 3, y = 2) and q6 D (x = -5, y = 2): tag NOCHECK to SIGN. Each comes from one sign slip (x = y + 1; y = 2 for -2); the values then fit one equation only, which is why a check would catch them.
+- 4.3.1b q5 B: option "x = 2, y = 1" (needed two slips) replaced by "x = -1, y = -1" (HALF: the value of y used for x as well). Check line changed.
+- 4.3.1b q9 C (x = 1, y = 1): tag NOCHECK to CALC. 2(2 - y) written as 4 - y gives exactly this.
+- Descriptions changed: COUNTS-ADDCMP (adds where the story multiplies), SUBEXP-ORDER (thinks equation (1) must always be used first), SUBEXP-NOBRACKET (only some terms multiplied), SUBSOL-HALF (checks one variable only).
+- Kept: 4.2.3f q5 D (8 = 5 + 3) stays ADDCMP, though the agent said NONE: adding the benches and the students per bench is what ADDCMP now names.
+- Kept: 4.2.3g q10 A (60 m²) stays ONECOND, though the agent said NONE: 10 m by 6 m fits the area condition (12 × 5 = 60) but not the perimeter of 44 m.
+- Kept: 4.3.1a q9 A and q11 B ("equation (1) must always be used first") stay ORDER, though the agent said PURPOSE: it is a wrong belief about the order of the steps, now named in ORDER; PURPOSE is about the answer changing.
+- Kept: 4.3.1b q4 C ("check the value of x only") stays HALF, though the agent said NOCHECK: A and D carry NOCHECK; HALF now covers checking one variable only.
+
+### Block E (11 Dec 2026): tag check 125 of 144, 16 options or tags changed (the blind solve was done when the block was written)
+- 4.3.2a q1 C and q4 B ("multiply the two equations"): tag WRONGMULT to NOTELIM. No multiplier is chosen at all; it is not seeing what elimination does.
+- 4.3.2a q4 C ("nothing can be done" with +12y and -12y): tag NOTELIM to ADDSUB. ADDSUB now also says "thinks terms of opposite signs cannot be eliminated at all".
+- 4.3.2a q10 A: option "Only Ravi is right: y must always be eliminated first" (no named mistake) replaced by "Sita is wrong: to eliminate x she must multiply by 3 and by 2, as Ravi did" (WRONGMULT: the multipliers for the other variable).
+- 4.3.2a q10 B ("subtracting gives 13y = 34"): tag ADDSUB to SUBSIGN. The x column is subtracted and the other two are added, which SUBSIGN names.
+- 4.3.2b q12 B (c = -4): tag ADDSUB to SUBSIGN. 9x - 4x was subtracted; only the constants were added (33 + 2c = 25).
+- 4.3.2c q1 D: option "150(x + y) = 2000" (no named mistake) replaced by "x + y = 2000 and 50x + 100y = 2000" (COUNTVAL).
+- 4.3.2c q5 D: option "40" (the score from another question; this one gives no marks) replaced by "5" (NOTASKED: one part, the wrong answers, for the total). Check line extended.
+- 4.3.2c q6 C (13 correct, 1 wrong): tag ONECOND to NEGMARK. 3x + y = 40 (the mark taken away added) with the second condition gives exactly 13 and 1.
+- 4.3.2c q8 C (₹396): tag NOTASKED to FIXEDKM. It is the fare with the fixed charge left out, which FIXEDKM names word for word.
+- 4.3.2c q8 D: option "₹422" (166 + 256 from another question; no working gives it) replaced by "₹898" (SWAP: ₹18 as the fixed charge and ₹40 a km). Check line extended.
+- 4.3.2c q10 D: option "It cannot be found, because 28 is not a multiple of 3" (no named mistake) replaced by "10, because 3 × 10 - 2 = 28" (ONECOND: 10 + 2 is not 20). Check line extended.
+- 4.3.2c q12 D: option "No: 2000 ÷ 25 = 80, and there is no ₹80 note" (an averaging idea, not COUNTVAL) replaced by "No: x + y = 2000 and 50x + 200y = 25 have no answer in whole numbers" (COUNTVAL).
+- 4.3.2d q2 B: option "x - 3y = 0" (needed the bracket written as 3y + 3, which no named mistake says) replaced by "x - 3y + 3 = 0" (TIMESHIFT: x + 3 = 3y, only Mary moved on 3 years). Check line extended.
+- 4.3.2d q8 D: option "2" (the "differ by 2" fact belongs to another question) replaced by "It cannot be found: two unknown digits need two facts" (new named mistake TWOFACTS).
+- 4.3.2d q10 D ("Never, because Mary is always 30 years older"): tag ONECOND to the new named mistake GAPFIXED. There is only one condition in the question; the option is the belief that a fixed gap means a fixed ratio.
+- Descriptions changed: ELIMPREP-ADDSUB (opposite signs cannot be eliminated), ELIMPREP-NOTELIM (reads 0 = 9 as values of x and y).
+- Kept: 4.3.2a q11 C (0 = 9 read as x = 0, y = 9) stays NOTELIM, though the agent said NONE; NOTELIM now names it.
+- Kept: 4.3.2a q12 D (k = -2) stays WRONGMULT, though the agent said PARTMULT: it is 6 + 3k = 0, the second equation multiplied by 3, the multipliers the wrong way round; C carries PARTMULT.
+- Kept: 4.3.2b q5 B (x = 5, y = -3) stays ADDSUB, though the agent said ONEEQ: subtracting leaves x + 2y = 5, and the student carries on as if y had gone, which ADDSUB says word for word.
+
+### Block F (11 Dec 2026): tag check 129 of 144, 9 options or tags changed (the blind solve was done when the block was written)
+- 4.3.2e q1 C: option "₹(x + 9) and ₹(x + 7)" (no named mistake) replaced by "₹8x each, because the two incomes together are 16x" (EQUALMIX).
+- 4.3.2e q6 D (68 ml and 32 ml): tag ONECOND to DECIMAL. The 68% is used as 68 ml, a percent used as an amount.
+- 4.3.2e q7 B (₹9000 and ₹7000): tag RATIOVAL to ONECOND. The amounts are in the ratio 9 : 7 but the expenditures are not in the ratio 4 : 3.
+- 4.3.2e q11 D: option "shared in the ratio 10 : 15, that is ₹4800 and ₹7200" (the same amounts as B, which carries SWAP) replaced by "12% of ₹12000 is ₹14400, more than any sharing can give" (DECIMAL: the decimal point in the wrong place). Check line extended.
+- 4.3.2f q9 A ("Right: 108° and 72° add up to 180°"): tag HALF to ONECOND. The student's working is HALF, but the option accepts it because only the sum was checked.
+- 4.4a q3 B: option "x = -2" (needed NOBACK and a sign slip) replaced by "x = -1/2" (SIGN). Check line extended.
+- 4.4b q3 B (x + y = 1/4) and C (x = 4, y = 4): tags swapped, B to RECIP (p = x + y in place of p = 1/(x + y)) and C to STOPPQ (the value of x + y given as x and as y).
+- 4.4b q3 D: option "x + y = 3/4" (1 - 1/4, a mistake of topic 4.4a) replaced by "1/x + 1/y = 1/4" (RECIP).
+- Descriptions changed: RATIOMIX-RATIOVAL (two multipliers for one ratio), ANGSPEED-ONECOND (says the answer cannot be found), REDUCE-LASTSTEP (gives x and y where x + y and x - y were asked).
+- Kept: 4.3.2e q1 D (9x and 7y) stays RATIOVAL, though the agent said NONE; RATIOVAL now names two multipliers for one ratio.
+- Kept: 4.3.2e q9 C (x = 500 from the second equation) stays ONECOND, though the agent said RATIOVAL: B carries RATIOVAL; C is the student's own set-up checked against the second equation only.
+- Kept: 4.3.2f q10 B (50 km, half way) stays ONECOND, though the agent said NONE: 50 + 50 = 100 fits the distance, but the two cars would need different times.
+- Kept: 4.3.2f q12 C ("cannot be found") stays ONECOND, though the agent said NONE; ONECOND now names this.
+- Kept: 4.4b q8 C (x + y = 5 and x - y = 3) stays LASTSTEP, though the agent said NONE; LASTSTEP now names it.
+- Kept: 4.4b q12 A (a = 32) stays SWAP, though the agent said NONE: with x = 3 and y = 5, a/8 + 2/(-2) = 3 gives a = 32 exactly.
+
+### Block G (11 Dec 2026): tag check 93 of 108, 10 options or tags changed (the blind solve was done when the block was written)
+- 4.4c q3 D (x/8 + y/12 = 10): tag TOGETHER to RATE. "x/8 in place of 8/x" is RATE word for word.
+- 4.4c q6 C: option "One man 160 days, one woman 280 days" (no working gives 160) replaced by "One man 140 days, one woman 70 days" (ARITH: 6/140 added to 1/14 in place of taken away, so 8v = 16/140). Check line extended.
+- 4.4c q7 D (one woman 12 days): tag ARITH to SWAP. 12 days is what one woman and one man take together, a group's days given for one person.
+- 4.4c q12 D: option "300 days" (no route to it) replaced by "76 4/11 days" (ARITH: 12/y = 1/10 + 8/140, added in place of taken away). Check line extended.
+- 4.4d q2 D: option "240 km" (the car's distance on another trip) replaced by "250 km" (SWAP: the train's distance given for the car).
+- 4.4d q3 C (4 1/3 hours): tag ARITH to MIN. 18 minutes taken as 1/3 hour is a slip with minutes; MIN now says so.
+- 4.4d q10 C (415 km): tag TIME to REST. 100 × 4.15 is the whole time by train, the car's part left out.
+- 4.4e q7 C: option "u = 1/8 and v = 1/3" (needs the boat and stream speeds first, the reverse of STOP) replaced by "u = 1/5 and v = 11" (ARITH: 11v = 1 turned into v = 11). Check line extended.
+- 4.4e q12 B (2 hours): tag STILL to UPDOWN. Adding the stream going upstream gives 8 + 4 = 12 km/h and 24/12 = 2 hours exactly.
+- 4.4e q12 C: option "1 1/2 hours" (24/16; no single mistake) replaced by "3 hours" (STILL: 24/8 at the still-water speed). Check line extended.
+- Descriptions changed: WORK-ARITH (drops a zero; compares fractions wrongly), TRAINCAR-MIN (18 minutes as 1/3 hour or read as a speed), BOAT-ARITH (11v = 1 turned into v = 11).
+- Kept: 4.4c q1 A (8x) stays DIRECT, though the agent said RATE: it is the 8x of 8x + 12y = 10, which DIRECT names; C carries RATE.
+- Kept: 4.4c q4 B (14 days) and q5 C (1/280 more than 1/140) stay ARITH, though the agent said NONE; ARITH now names a dropped zero and fractions compared wrongly.
+- Kept: 4.4d q7 D (train 15, car 60) stays TIME, though the agent said NONE: 120/8 = 15 and 480/8 = 60, each part divided by the whole time, as TIME says.
+- Kept: 4.4d q11 D ("faster by exactly 18 km/h") stays MIN, though the agent said NONE; MIN now names the 18 minutes read as a speed.
+- Kept: 4.4e q1 D ((y - x) km/h) stays SWAP, though the agent said NONE: it is x - y with the boat and the stream exchanged.

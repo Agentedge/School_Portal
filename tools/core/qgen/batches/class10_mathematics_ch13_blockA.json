@@ -1,0 +1,1646 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 13,
+ "chapter_name": "Probability",
+ "source": "SCERT Telangana, Mathematics Class X, 2024-25 impression (first published 2014), sections 13.1 to 13.4.1 (pp. 309-314) and Exercise 13.1 item 2 (p. 319). The online copy loses some symbols and prints no answers for the Do This items or Exercise 13.1 (the answers used are worked out here). The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "A - experimental probability, equally likely outcomes, theoretical probability, mutually exclusive events, sample space and elementary events",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "13.1a",
+   "seq": 1,
+   "name": "Experimental (empirical) probability from trials actually done: the 1000 tosses, Buffon, Kerrich and Pearson, the activity table (pp. 309-311)",
+   "mistakes": [
+    {
+     "code": "PRB-EXP-OTHER",
+     "short": "CON",
+     "text": "Divides by the count of the other outcome instead of by the total number of trials (455 heads and 545 tails gives 455/545)"
+    },
+    {
+     "code": "PRB-EXP-SWAP",
+     "short": "CON",
+     "text": "Uses the count of the wrong outcome: gives the experimental probability of tails when heads is asked, or the reverse"
+    },
+    {
+     "code": "PRB-EXP-THEORY",
+     "short": "CON",
+     "text": "Ignores the recorded results and gives the theoretical value (1/2 for a coin, 1/6 for a die) when the experimental probability from the trials is asked"
+    },
+    {
+     "code": "PRB-EXP-FIXED",
+     "short": "CON",
+     "text": "Thinks an experimental probability is a fixed number: that a repeat must give the same value, that it must equal 1/2 exactly, or that fewer trials give a closer estimate"
+    },
+    {
+     "code": "PRB-EXP-CALC",
+     "short": "CE",
+     "text": "Slips in the arithmetic: puts the decimal point in the wrong place (455/1000 as 4.55) or multiplies by 100 instead of by the number of trials"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Probabilities worked out from the results of trials that were actually done are called",
+     "hint": "They come from an experiment, not from reasoning alone.",
+     "opts": [
+      [
+       "theoretical probabilities, found by counting favourable outcomes among all possible outcomes",
+       "PRB-EXP-THEORY"
+      ],
+      [
+       "experimental (or empirical) probabilities",
+       null
+      ],
+      [
+       "exact probabilities that come out the same every time the trials are repeated",
+       "PRB-EXP-FIXED"
+      ],
+      [
+       "probabilities found by dividing the heads by the tails",
+       "PRB-EXP-OTHER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A coin was tossed 1000 times: 455 heads and 545 tails. What is the experimental probability of getting a head?",
+     "hint": "Number of heads divided by the total number of tosses.",
+     "check": "455/1000 == 0.455 and 455 + 545 == 1000",
+     "opts": [
+      [
+       "0.545",
+       "PRB-EXP-SWAP"
+      ],
+      [
+       "455/545",
+       "PRB-EXP-OTHER"
+      ],
+      [
+       "0.5",
+       "PRB-EXP-THEORY"
+      ],
+      [
+       "0.455",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In the same 1000 tosses (455 heads, 545 tails), what is the experimental probability of getting a tail?",
+     "hint": "Number of tails divided by the total number of tosses.",
+     "check": "545/1000 == 0.545",
+     "opts": [
+      [
+       "0.545",
+       null
+      ],
+      [
+       "0.455",
+       "PRB-EXP-SWAP"
+      ],
+      [
+       "545/455",
+       "PRB-EXP-OTHER"
+      ],
+      [
+       "5.45",
+       "PRB-EXP-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Buffon tossed a coin 4040 times (2048 heads), Kerrich 10000 times (5067 heads) and Pearson 24000 times (12012 heads). What do these results show?",
+     "hint": "Look at how close each answer is to 1/2 and how many tosses each made.",
+     "opts": [
+      [
+       "Every experiment gives exactly 1/2, so the three men must have counted wrongly",
+       "PRB-EXP-FIXED"
+      ],
+      [
+       "The fewer the tosses, the closer the experimental probability comes to 1/2",
+       "PRB-EXP-FIXED"
+      ],
+      [
+       "As the number of tosses grows, the experimental probability of a head comes closer to 1/2",
+       null
+      ],
+      [
+       "The records do not matter; the probability of a head is 1/2 and trials tell us nothing about it",
+       "PRB-EXP-THEORY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Sudha tossed a coin 20 times and got 12 heads. Her friend tossed a coin 20 times and got 9 heads. Which statement is correct?",
+     "hint": "An experimental probability depends on what happened in those trials.",
+     "opts": [
+      [
+       "One of them must have made a mistake, because the probability of a head is a fixed number",
+       "PRB-EXP-FIXED"
+      ],
+      [
+       "Sudha's experimental probability of a head is 12/8",
+       "PRB-EXP-OTHER"
+      ],
+      [
+       "Both should write 1/2, because the results of the tosses are not used",
+       "PRB-EXP-THEORY"
+      ],
+      [
+       "Their values differ (0.6 and 0.45); a repeat can give a slightly different value",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In the activity, a student tossed a coin 50 times and got 28 heads. What is the experimental probability of getting a tail?",
+     "hint": "First find the number of tails.",
+     "check": "50 - 28 == 22 and 22/50 == 0.44",
+     "opts": [
+      [
+       "0.56",
+       "PRB-EXP-SWAP"
+      ],
+      [
+       "0.44",
+       null
+      ],
+      [
+       "22/28",
+       "PRB-EXP-OTHER"
+      ],
+      [
+       "0.5",
+       "PRB-EXP-THEORY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Another student tossed a coin 100 times and got 46 tails. What is the experimental probability of getting a head?",
+     "hint": "Heads = 100 - 46.",
+     "check": "100 - 46 == 54 and 54/100 == 0.54",
+     "opts": [
+      [
+       "0.46",
+       "PRB-EXP-SWAP"
+      ],
+      [
+       "54/46",
+       "PRB-EXP-OTHER"
+      ],
+      [
+       "0.54",
+       null
+      ],
+      [
+       "5.4",
+       "PRB-EXP-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Three students found the experimental probability of a head: Anil got 7 heads in 10 tosses, Bindu 53 heads in 100 tosses and Charan 508 heads in 1000 tosses. Whose estimate should be trusted most?",
+     "hint": "Which one rests on the most trials?",
+     "check": "abs(508/1000 - 0.5) < abs(53/100 - 0.5) < abs(7/10 - 0.5)",
+     "opts": [
+      [
+       "Anil's 0.7, because a few tosses are easier to count without mistakes",
+       "PRB-EXP-FIXED"
+      ],
+      [
+       "Charan's 0.508, because it rests on the largest number of trials",
+       null
+      ],
+      [
+       "All three equally, because each one is the exact probability of a head",
+       "PRB-EXP-FIXED"
+      ],
+      [
+       "None of them; the answer is 1/2 and the tosses tell us nothing",
+       "PRB-EXP-THEORY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A die was rolled 60 times and the number 6 came up 13 times. What is the experimental probability of getting a 6?",
+     "hint": "Times 6 came up divided by the number of rolls.",
+     "check": "60 - 13 == 47",
+     "opts": [
+      [
+       "1/6",
+       "PRB-EXP-THEORY"
+      ],
+      [
+       "13/47",
+       "PRB-EXP-OTHER"
+      ],
+      [
+       "47/60",
+       "PRB-EXP-SWAP"
+      ],
+      [
+       "13/60",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A coin was tossed 200 times and the experimental probability of a head came out as 0.43. How many tails were there?",
+     "hint": "First find the number of heads: 0.43 of 200.",
+     "check": "round(200*0.43) == 86 and 200 - 86 == 114 and 100 - 43 == 57",
+     "opts": [
+      [
+       "86",
+       "PRB-EXP-SWAP"
+      ],
+      [
+       "114",
+       null
+      ],
+      [
+       "100",
+       "PRB-EXP-THEORY"
+      ],
+      [
+       "57",
+       "PRB-EXP-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi tossed a coin 40 times and got 25 heads. He says the experimental probability of a head is 25/15. Reena says it is 1/2, because a coin has two faces. Who is right?",
+     "hint": "Experimental probability = number of heads / number of tosses.",
+     "check": "40 - 25 == 15 and 25/40 == 0.625",
+     "opts": [
+      [
+       "Ravi",
+       "PRB-EXP-OTHER"
+      ],
+      [
+       "Reena",
+       "PRB-EXP-THEORY"
+      ],
+      [
+       "Neither: it is 25/40 = 0.625",
+       null
+      ],
+      [
+       "Both, because the experimental and the theoretical probability are always the same number",
+       "PRB-EXP-FIXED"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Kerrich tossed a coin 10000 times and got 5067 heads. How many tails did he get, and what is the experimental probability of a tail?",
+     "hint": "Tails = 10000 - 5067; then divide by all the tosses.",
+     "check": "10000 - 5067 == 4933 and 4933/10000 == 0.4933",
+     "opts": [
+      [
+       "5067 tails; 0.5067",
+       "PRB-EXP-SWAP"
+      ],
+      [
+       "4933 tails; 0.5",
+       "PRB-EXP-THEORY"
+      ],
+      [
+       "4933 tails; 4933/5067",
+       "PRB-EXP-OTHER"
+      ],
+      [
+       "4933 tails; 0.4933",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "13.2a",
+   "seq": 2,
+   "name": "Random experiments and equally likely outcomes: the fair coin, the random toss, deciding whether outcomes are equally likely (Do This p. 311; Exercise 13.1 item 2)",
+   "mistakes": [
+    {
+     "code": "PRB-EQL-LISTED",
+     "short": "CON",
+     "text": "Thinks the results are equally likely just because they are the possible results: two results (start or not start, win or lose, red or not red) get 1/2 each, three get 1/3 each"
+    },
+    {
+     "code": "PRB-EQL-COUNTS",
+     "short": "CON",
+     "text": "Judges by the number of colours or kinds instead of the number of balls of each kind: thinks 5 red, 4 blue and 1 black make the three colours equally likely"
+    },
+    {
+     "code": "PRB-EQL-FAIR",
+     "short": "CON",
+     "text": "Forgets the conditions: thinks a coin or die that is not symmetrical, or a toss or draw that is not random (placed by hand, picked by looking), still gives equally likely outcomes"
+    },
+    {
+     "code": "PRB-EQL-ALL",
+     "short": "CON",
+     "text": "Thinks the outcomes of every experiment are equally likely (Do This b says no), for example rain on a day of July or winning a game"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "When is a coin called fair (unbiased)?",
+     "hint": "Think about its shape and weight.",
+     "opts": [
+      [
+       "When it is symmetrical, so that neither side is favoured",
+       null
+      ],
+      [
+       "Whenever it has two sides, because two sides always give two equally likely results",
+       "PRB-EQL-LISTED"
+      ],
+      [
+       "Even when it is bent or heavier on one side, as long as it is tossed",
+       "PRB-EQL-FAIR"
+      ],
+      [
+       "Whenever it is used in a game, because all games are fair",
+       "PRB-EQL-ALL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A bag has 5 red, 4 blue and 1 black ball, all of the same size. One ball is drawn without looking. Are the three colours equally likely?",
+     "hint": "Count the balls of each colour.",
+     "opts": [
+      [
+       "Yes: there are three colours, so each colour has the same chance",
+       "PRB-EQL-COUNTS"
+      ],
+      [
+       "Yes: every draw from a bag has equally likely results",
+       "PRB-EQL-ALL"
+      ],
+      [
+       "No: there are 5 red balls and only 1 black ball, so red is more likely than black",
+       null
+      ],
+      [
+       "No: the ball is either red or not red, so red has a chance of exactly 1/2",
+       "PRB-EQL-LISTED"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "All the balls are of the same size and one ball is drawn without looking. In which bag are the colours equally likely?",
+     "hint": "Equal numbers of each colour.",
+     "opts": [
+      [
+       "5 red, 4 blue, 1 black",
+       "PRB-EQL-COUNTS"
+      ],
+      [
+       "1 red, 9 blue: two colours, so 1/2 each",
+       "PRB-EQL-COUNTS"
+      ],
+      [
+       "20 red, 10 blue, 10 black",
+       "PRB-EQL-COUNTS"
+      ],
+      [
+       "10 red, 10 blue, 10 black",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A die is thrown. When are the outcomes 1, 2, 3, 4, 5 and 6 equally likely?",
+     "hint": "The book's conditions: a fair object and a random throw.",
+     "opts": [
+      [
+       "When the die is symmetrical and is thrown freely",
+       null
+      ],
+      [
+       "Always, even when the die is placed on the table with 6 on top",
+       "PRB-EQL-FAIR"
+      ],
+      [
+       "Always, even if one side of the die is made heavier",
+       "PRB-EQL-FAIR"
+      ],
+      [
+       "Only when we count two results, odd and even, so that each has a chance of 1/2",
+       "PRB-EQL-LISTED"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A driver tries to start a car. It starts or it does not start (Exercise 13.1 item 2). Are the two outcomes equally likely?",
+     "hint": "Does a car in good condition fail to start half the time?",
+     "opts": [
+      [
+       "Yes: there are two outcomes, so each has a chance of 1/2",
+       "PRB-EQL-LISTED"
+      ],
+      [
+       "No: the chance depends on the car and its condition, so the two outcomes need not have equal chances",
+       null
+      ],
+      [
+       "Yes: the outcomes of every experiment are equally likely",
+       "PRB-EQL-ALL"
+      ],
+      [
+       "Yes: starting a car is a random experiment, and every random experiment has equally likely outcomes",
+       "PRB-EQL-ALL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "A player shoots a basketball: the ball goes in or it misses. Which statement is correct?",
+     "hint": "Does a good player miss as often as she scores?",
+     "opts": [
+      [
+       "The outcomes are equally likely, because the ball is round and symmetrical",
+       "PRB-EQL-FAIR"
+      ],
+      [
+       "The outcomes are equally likely, because there are only two of them",
+       "PRB-EQL-LISTED"
+      ],
+      [
+       "The outcomes depend on the player's skill, so they need not be equally likely",
+       null
+      ],
+      [
+       "The outcomes are equally likely, because the outcomes of every experiment are",
+       "PRB-EQL-ALL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which of these has equally likely outcomes? (i) winning a game of carrom, (ii) the units digit of a two-digit number chosen at random being 0, 1, 2, ..., 9, (iii) rain on a given day in July.",
+     "hint": "Among the 90 two-digit numbers, how many end in each digit?",
+     "check": "len(range(10, 100)) == 90 and all(sum(1 for n in range(10, 100) if n % 10 == k) == 9 for k in range(10))",
+     "opts": [
+      [
+       "(i) only: win or lose, so 1/2 each",
+       "PRB-EQL-LISTED"
+      ],
+      [
+       "All three",
+       "PRB-EQL-ALL"
+      ],
+      [
+       "(i) and (iii) only: each has two results",
+       "PRB-EQL-LISTED"
+      ],
+      [
+       "(ii) only",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Do This (b) asks: are the outcomes of every experiment equally likely? Which answer is correct?",
+     "hint": "Think of the bag with 5 red, 4 blue and 1 black ball.",
+     "opts": [
+      [
+       "Yes, always",
+       "PRB-EQL-ALL"
+      ],
+      [
+       "No: drawing from a bag of 5 red, 4 blue and 1 black ball is an experiment whose colours are not equally likely",
+       null
+      ],
+      [
+       "Yes, whenever there are only two outcomes",
+       "PRB-EQL-LISTED"
+      ],
+      [
+       "Yes, whenever the bag has balls of three different colours",
+       "PRB-EQL-COUNTS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Which toss is a random toss, as the book describes it?",
+     "hint": "The coin should be allowed to fall freely.",
+     "opts": [
+      [
+       "The coin is thrown up and allowed to fall freely without any bias",
+       null
+      ],
+      [
+       "The coin is placed on the table with the head up",
+       "PRB-EQL-FAIR"
+      ],
+      [
+       "The coin is dropped from a fixed height with the head facing up every time, always in the same way",
+       "PRB-EQL-FAIR"
+      ],
+      [
+       "Any toss, because the outcomes of every experiment are equally likely anyway",
+       "PRB-EQL-ALL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A bag has 4 red and 4 blue balls of the same size. Ravi adds 2 green balls of the same size. One ball is drawn without looking. Which statement is correct?",
+     "hint": "Count the balls of each colour after Ravi adds the green ones.",
+     "check": "4 == 4 and 2 < 4 and 4 + 4 + 2 == 10",
+     "opts": [
+      [
+       "All three colours are now equally likely, because there are three colours",
+       "PRB-EQL-COUNTS"
+      ],
+      [
+       "Each colour now has a chance of 1/3",
+       "PRB-EQL-COUNTS"
+      ],
+      [
+       "Red and blue are still equally likely as each other (4 balls each), but green is less likely (2 balls)",
+       null
+      ],
+      [
+       "Red now has a chance of 1/2, because the ball is either red or not red",
+       "PRB-EQL-LISTED"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Sudha says: 'In a game of carrom I either win or lose, so I have a 50 percent chance of winning.' Judge her reasoning.",
+     "hint": "Are winning and losing equally likely for every player?",
+     "check": "50/100 == 1/2",
+     "opts": [
+      [
+       "Right: two results always share the chance equally",
+       "PRB-EQL-LISTED"
+      ],
+      [
+       "Wrong: winning depends on skill, so win and lose need not be equally likely",
+       null
+      ],
+      [
+       "Right: the outcomes of every game are equally likely",
+       "PRB-EQL-ALL"
+      ],
+      [
+       "Right, as long as the carrom board is symmetrical",
+       "PRB-EQL-FAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Bag P has 6 red and 3 white balls; bag Q has 3 red and 3 white balls; all balls are of the same size. In which bag are red and white equally likely, and why?",
+     "hint": "Compare the number of red and white balls in each bag.",
+     "check": "6 != 3 and 3 == 3",
+     "opts": [
+      [
+       "Both bags: each has two colours",
+       "PRB-EQL-COUNTS"
+      ],
+      [
+       "Bag P, as long as the person drawing looks in and takes red and white turn by turn",
+       "PRB-EQL-FAIR"
+      ],
+      [
+       "Bag Q only, because it has as many red balls as white ones",
+       null
+      ],
+      [
+       "Both bags: a ball is red or white, so each colour has 1/2",
+       "PRB-EQL-LISTED"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "13.2b",
+   "seq": 3,
+   "name": "Theoretical probability: favourable outcomes divided by all possible outcomes when they are equally likely; Laplace; experimental and theoretical compared; why models are used (pp. 311-312)",
+   "mistakes": [
+    {
+     "code": "PRB-THE-UNFAV",
+     "short": "CON",
+     "text": "Divides the favourable outcomes by the unfavourable ones (or puts the unfavourable ones on top) instead of dividing by all possible outcomes"
+    },
+    {
+     "code": "PRB-THE-DATA",
+     "short": "CON",
+     "text": "Mixes the two kinds: uses recorded trial results when the theoretical probability is asked, or thinks a theoretical probability can only be found by doing trials"
+    },
+    {
+     "code": "PRB-THE-NOTEQ",
+     "short": "CON",
+     "text": "Treats outcomes or kinds as equally likely when they are not, and so uses favourable / all where it does not hold: counts colours instead of balls (3 colours gives 1/3), takes success and failure as 1/2 each, or assumes each colour has the same number of balls"
+    },
+    {
+     "code": "PRB-THE-COUNT",
+     "short": "CON",
+     "text": "Reads a probability as a count of balls: takes P = 1/3 to mean 3 balls in all, or P(black) = 2/3 to mean 2 black balls"
+    },
+    {
+     "code": "PRB-THE-FLIP",
+     "short": "NOT",
+     "text": "Writes the fraction upside down: number of all outcomes divided by the number of favourable outcomes"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "The theoretical probability of an event T is defined as",
+     "hint": "It is a ratio of two counts of outcomes.",
+     "opts": [
+      [
+       "(number of outcomes favourable to T) / (number of all possible outcomes), when the outcomes are equally likely",
+       null
+      ],
+      [
+       "(number of outcomes favourable to T) / (number of outcomes not favourable to T)",
+       "PRB-THE-UNFAV"
+      ],
+      [
+       "(number of all possible outcomes) / (number of outcomes favourable to T)",
+       "PRB-THE-FLIP"
+      ],
+      [
+       "(number of trials in which T happened) / (total number of trials)",
+       "PRB-THE-DATA"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "When can the theoretical probability of an event be found by Laplace's definition?",
+     "hint": "Think of a fair coin: no tossing is needed to say 1/2.",
+     "opts": [
+      [
+       "Only after doing many trials and counting how often the event happened",
+       "PRB-THE-DATA"
+      ],
+      [
+       "For any experiment, even when its outcomes are not equally likely",
+       "PRB-THE-NOTEQ"
+      ],
+      [
+       "By counting outcomes, without doing the experiment, when the outcomes are equally likely",
+       null
+      ],
+      [
+       "By dividing the number of favourable outcomes by the number of unfavourable ones",
+       "PRB-THE-UNFAV"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A fair coin is tossed once. What is the theoretical probability of getting a tail?",
+     "hint": "One favourable outcome out of two equally likely outcomes.",
+     "check": "1/2 == 0.5",
+     "opts": [
+      [
+       "1",
+       "PRB-THE-UNFAV"
+      ],
+      [
+       "1/2",
+       null
+      ],
+      [
+       "2",
+       "PRB-THE-FLIP"
+      ],
+      [
+       "0.545, from 545 tails in 1000 tosses",
+       "PRB-THE-DATA"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A fair die is thrown once. What is the theoretical probability of getting a 4?",
+     "hint": "One face shows 4; six faces are equally likely.",
+     "check": "6 - 1 == 5",
+     "opts": [
+      [
+       "1/5",
+       "PRB-THE-UNFAV"
+      ],
+      [
+       "6",
+       "PRB-THE-FLIP"
+      ],
+      [
+       "1/6",
+       null
+      ],
+      [
+       "13/60, from 13 fours in 60 rolls",
+       "PRB-THE-DATA"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why does a satellite launch or an earthquake call for a model instead of repeating the experiment many times?",
+     "hint": "Think about cost and whether it can be repeated.",
+     "opts": [
+      [
+       "Because such experiments are too costly or impossible to repeat many times",
+       null
+      ],
+      [
+       "Because they have two outcomes, success or failure, so each has probability 1/2",
+       "PRB-THE-NOTEQ"
+      ],
+      [
+       "Because a probability can only be found from trials, and these have no trials",
+       "PRB-THE-DATA"
+      ],
+      [
+       "Because their probability is the number of failures divided by the number of successes",
+       "PRB-THE-UNFAV"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A bag has 3 red balls and 2 green balls of the same size. One ball is drawn without looking. What is the theoretical probability that it is green?",
+     "hint": "All 5 balls are equally likely to be drawn.",
+     "check": "2 + 3 == 5",
+     "opts": [
+      [
+       "2/3",
+       "PRB-THE-UNFAV"
+      ],
+      [
+       "1/2, because there are two colours",
+       "PRB-THE-NOTEQ"
+      ],
+      [
+       "5/2",
+       "PRB-THE-FLIP"
+      ],
+      [
+       "2/5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Which of these is a theoretical probability and which is experimental? (P) 'A fair coin gives a head with probability 1/2.' (Q) 'In 50 tosses, 28 heads, so the probability of a head is 0.56.'",
+     "hint": "Which one comes from reasoning about equally likely outcomes, and which from trials?",
+     "opts": [
+      [
+       "P is experimental and Q is theoretical",
+       "PRB-THE-DATA"
+      ],
+      [
+       "Both are theoretical, since both are numbers between 0 and 1",
+       "PRB-THE-DATA"
+      ],
+      [
+       "P is theoretical and Q is experimental",
+       null
+      ],
+      [
+       "P is wrong, because the probability of a head is heads divided by tails",
+       "PRB-THE-UNFAV"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A box has 7 cards numbered 1 to 7. One card is drawn at random. What is the theoretical probability that the number on it is 5?",
+     "hint": "1 favourable outcome; how many possible?",
+     "check": "7 - 1 == 6",
+     "opts": [
+      [
+       "1/6",
+       "PRB-THE-UNFAV"
+      ],
+      [
+       "1/7",
+       null
+      ],
+      [
+       "7",
+       "PRB-THE-FLIP"
+      ],
+      [
+       "1/2, because the number is either 5 or not 5",
+       "PRB-THE-NOTEQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A bag has 6 balls of the same size: 1 red, 2 blue and 3 yellow. Meena says P(red) = 1/3 because there are three colours. What is the correct probability?",
+     "hint": "Count balls, not colours.",
+     "check": "1 + 2 + 3 == 6 and 6 - 1 == 5",
+     "opts": [
+      [
+       "1/3",
+       "PRB-THE-NOTEQ"
+      ],
+      [
+       "1/5",
+       "PRB-THE-UNFAV"
+      ],
+      [
+       "1/6",
+       null
+      ],
+      [
+       "6",
+       "PRB-THE-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A coin is tossed 150 times and gives 70 heads. Compare the experimental probability of a head with the theoretical probability.",
+     "hint": "Experimental: 70/150. Theoretical: 1/2.",
+     "check": "70*15 == 7*150 and 7/15 < 1/2 and 150 - 70 == 80",
+     "opts": [
+      [
+       "Experimental 70/80, theoretical 1/2",
+       "PRB-THE-UNFAV"
+      ],
+      [
+       "Both are 1/2, because the trials do not matter",
+       "PRB-THE-DATA"
+      ],
+      [
+       "Experimental 7/15, theoretical 1/2",
+       null
+      ],
+      [
+       "Experimental 150/70, theoretical 2",
+       "PRB-THE-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A spinner is divided into 4 parts: one half of the circle is red, and the other half is split equally into blue, green and yellow. Kiran says P(red) = 1/4, because there are four colours. Judge his answer.",
+     "hint": "Are the four colours equally likely?",
+     "check": "isclose(1/2 + 3*(1/6), 1)",
+     "opts": [
+      [
+       "Right: four colours, one is red",
+       "PRB-THE-NOTEQ"
+      ],
+      [
+       "Wrong: it is 1/3, red against the three other colours",
+       "PRB-THE-UNFAV"
+      ],
+      [
+       "Wrong: it is 1/2, since red covers half the spinner",
+       null
+      ],
+      [
+       "Wrong: it is 4, all colours over the red one",
+       "PRB-THE-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A bag has some balls of the same size: 4 white and the rest black. The theoretical probability of drawing a white ball is 1/3. How many black balls are in the bag?",
+     "hint": "If 4 is one third of all the balls, find all the balls first.",
+     "check": "4*3 == 4 + 8 and 1 - 1/3 > 0.66",
+     "opts": [
+      [
+       "8",
+       null
+      ],
+      [
+       "12",
+       "PRB-THE-UNFAV"
+      ],
+      [
+       "2",
+       "PRB-THE-COUNT"
+      ],
+      [
+       "4",
+       "PRB-THE-NOTEQ"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "13.3a",
+   "seq": 4,
+   "name": "Mutually exclusive events: the occurrence of one prevents the others (the coin, the classes 6 to 10) (p. 312)",
+   "mistakes": [
+    {
+     "code": "PRB-MEX-BOTH",
+     "short": "CON",
+     "text": "Calls two events mutually exclusive even though they share an outcome and so can happen together in one trial (getting an odd number and getting a prime: 3 and 5 are both)"
+    },
+    {
+     "code": "PRB-MEX-SURF",
+     "short": "CON",
+     "text": "Says two events are NOT mutually exclusive though they share no outcome, for a surface reason: both are 'small numbers', both are 'multiples', both have the same probability, both come from the same coin or die"
+    },
+    {
+     "code": "PRB-MEX-COMP",
+     "short": "CON",
+     "text": "Thinks mutually exclusive events must together cover every outcome, so says 'getting 1' and 'getting 2' on a die are not mutually exclusive because 3, 4, 5, 6 are left out"
+    },
+    {
+     "code": "PRB-MEX-LIST",
+     "short": "CE",
+     "text": "Lists the outcomes of the events wrongly: misses an outcome they share or counts one they do not share (forgets that 2 is both even and prime)"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Events are called mutually exclusive when",
+     "hint": "Can two of them happen in the same trial?",
+     "opts": [
+      [
+       "the occurrence of any one of them prevents the occurrence of all the others",
+       null
+      ],
+      [
+       "together they cover every possible outcome",
+       "PRB-MEX-COMP"
+      ],
+      [
+       "they have different names, even if they can happen together",
+       "PRB-MEX-BOTH"
+      ],
+      [
+       "they can happen together in the same trial, like 'odd' and 'prime' on a die",
+       "PRB-MEX-BOTH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A coin is tossed once. Are 'getting a head' and 'getting a tail' mutually exclusive?",
+     "hint": "Can one toss show both?",
+     "opts": [
+      [
+       "No: one toss can give the outcome HT, which is both a head and a tail",
+       "PRB-MEX-LIST"
+      ],
+      [
+       "Yes: one toss cannot show both a head and a tail",
+       null
+      ],
+      [
+       "No: mutually exclusive events need more than two outcomes to cover",
+       "PRB-MEX-COMP"
+      ],
+      [
+       "No: head and tail are both results of the same coin, so they go together",
+       "PRB-MEX-SURF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A student of the school is chosen. Which events are mutually exclusive?",
+     "hint": "A student belongs to only one class.",
+     "opts": [
+      [
+       "'The student is in Class 9' and 'the student is a girl'",
+       "PRB-MEX-BOTH"
+      ],
+      [
+       "'The student is in Class 9' and 'the student plays cricket'",
+       "PRB-MEX-BOTH"
+      ],
+      [
+       "'The student is in Class 9' and 'the student is in Class 10'",
+       null
+      ],
+      [
+       "No two events here can be mutually exclusive, because the classes 6, 7 and 8 are left out",
+       "PRB-MEX-COMP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A die is thrown once. Are 'getting 1' and 'getting 2' mutually exclusive?",
+     "hint": "Can one throw show both 1 and 2?",
+     "opts": [
+      [
+       "No: together they do not cover 3, 4, 5 and 6",
+       "PRB-MEX-COMP"
+      ],
+      [
+       "No: 1 and 2 are both small numbers, so they can come together",
+       "PRB-MEX-SURF"
+      ],
+      [
+       "No: both have the same probability, 1/6, so they go together",
+       "PRB-MEX-SURF"
+      ],
+      [
+       "Yes: one throw cannot show both 1 and 2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A die is thrown once. Which pair of events is NOT mutually exclusive?",
+     "hint": "Look for a number in both events.",
+     "check": "set([1, 3, 5]) & set([2, 3, 5]) == {3, 5}",
+     "opts": [
+      [
+       "'An odd number' and 'an even number'",
+       "PRB-MEX-SURF"
+      ],
+      [
+       "'A number less than 3' and 'a number more than 4'",
+       "PRB-MEX-COMP"
+      ],
+      [
+       "'An odd number' and 'a prime number'",
+       null
+      ],
+      [
+       "'Getting 6' and 'getting 5'",
+       "PRB-MEX-COMP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A die is thrown once. A = 'an even number', B = 'a prime number'. Which outcome do A and B share, if any?",
+     "hint": "Even: 2, 4, 6. Prime: 2, 3, 5.",
+     "check": "set([2, 4, 6]) & set([2, 3, 5]) == {2}",
+     "opts": [
+      [
+       "None; so A and B are mutually exclusive",
+       "PRB-MEX-LIST"
+      ],
+      [
+       "2; so A and B are not mutually exclusive",
+       null
+      ],
+      [
+       "2, 4 and 6",
+       "PRB-MEX-LIST"
+      ],
+      [
+       "None; but A and B are still not mutually exclusive because they do not cover 1",
+       "PRB-MEX-COMP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A card is drawn from cards numbered 1 to 10. A = 'a multiple of 3', B = 'a multiple of 4'. Are A and B mutually exclusive?",
+     "hint": "List both: multiples of 3 and of 4 up to 10.",
+     "check": "set(range(3, 11, 3)) & set(range(4, 11, 4)) == set()",
+     "opts": [
+      [
+       "Yes: A = {3, 6, 9} and B = {4, 8} have no number in common",
+       null
+      ],
+      [
+       "No: 12 is a multiple of both 3 and 4",
+       "PRB-MEX-LIST"
+      ],
+      [
+       "No: together they do not cover all ten cards",
+       "PRB-MEX-COMP"
+      ],
+      [
+       "No: both are 'multiples', so they can happen together",
+       "PRB-MEX-SURF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A die is thrown once. Which of these pairs are mutually exclusive? (i) 'less than 3' and 'more than 3', (ii) 'odd' and 'more than 4', (iii) 'a multiple of 3' and 'even'.",
+     "hint": "Find a shared outcome in each pair, if there is one.",
+     "check": "set([1, 2]) & set([4, 5, 6]) == set() and set([1, 3, 5]) & set([5, 6]) == {5} and set([3, 6]) & set([2, 4, 6]) == {6}",
+     "opts": [
+      [
+       "(i) only",
+       null
+      ],
+      [
+       "(i) and (ii)",
+       "PRB-MEX-BOTH"
+      ],
+      [
+       "(i), (ii) and (iii)",
+       "PRB-MEX-BOTH"
+      ],
+      [
+       "None, because no pair covers all six outcomes",
+       "PRB-MEX-COMP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A card is drawn from cards numbered 1 to 20. A = 'a prime number', B = 'an even number'. How many numbers belong to both A and B?",
+     "hint": "Which prime is even?",
+     "check": "[n for n in range(2, 21) if n % 2 == 0 and all(n % k for k in range(2, n))] == [2]",
+     "opts": [
+      [
+       "0",
+       "PRB-MEX-LIST"
+      ],
+      [
+       "10",
+       "PRB-MEX-LIST"
+      ],
+      [
+       "8",
+       "PRB-MEX-LIST"
+      ],
+      [
+       "1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A die is thrown once. Ravi says 'an odd number' and 'a prime number' are mutually exclusive, because an odd number is not always prime. Judge his reasoning.",
+     "hint": "Mutually exclusive means they can never happen together.",
+     "check": "set([1, 3, 5]) & set([2, 3, 5]) == {3, 5}",
+     "opts": [
+      [
+       "Right: since 1 is odd but not prime, the two events are different",
+       "PRB-MEX-BOTH"
+      ],
+      [
+       "Wrong: 3 and 5 are both odd and prime, so the two events can happen together",
+       null
+      ],
+      [
+       "Wrong, but only because 'odd' and 'prime' together leave out 4 and 6",
+       "PRB-MEX-COMP"
+      ],
+      [
+       "Right: the odd numbers are 1, 3, 5 and the primes are 2, 4, 6, so none is shared",
+       "PRB-MEX-LIST"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Cards numbered 1 to 12 are in a box and one is drawn. Which event is mutually exclusive with 'a multiple of 5'?",
+     "hint": "Multiples of 5 here: 5 and 10.",
+     "check": "set([5, 10]) & set(range(3, 13, 3)) == set() and 10 % 2 == 0 and 5 < 6 and 10 > 8",
+     "opts": [
+      [
+       "'An even number'",
+       "PRB-MEX-BOTH"
+      ],
+      [
+       "'A number greater than 8'",
+       "PRB-MEX-BOTH"
+      ],
+      [
+       "'A number less than 6'",
+       "PRB-MEX-BOTH"
+      ],
+      [
+       "'A multiple of 3'",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In one throw of a die, which three events are mutually exclusive with each other and also together cover every outcome?",
+     "hint": "No shared outcome in any pair, and every number 1 to 6 used.",
+     "check": "set([1, 2]) | set([3, 4]) | set([5, 6]) == set(range(1, 7)) and set([1, 2]) & set([3, 4]) == set()",
+     "opts": [
+      [
+       "'1 or 2', '3 or 4', '5 or 6'",
+       null
+      ],
+      [
+       "'odd', 'prime', 'even'",
+       "PRB-MEX-BOTH"
+      ],
+      [
+       "'odd', 'even', 'a multiple of 3'",
+       "PRB-MEX-BOTH"
+      ],
+      [
+       "'1, 2 or 3', '3 or 4', '5 or 6'",
+       "PRB-MEX-BOTH"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "13.4.1a",
+   "seq": 5,
+   "name": "Sample space and elementary events; the probabilities of all elementary events add up to 1 (Examples 1 and 2, Remarks; pp. 313-314)",
+   "mistakes": [
+    {
+     "code": "PRB-SPC-MISS",
+     "short": "STEP",
+     "text": "Leaves an outcome out of the sample space (lists only the colours named in the question, or only some of the faces), or adds one that cannot happen"
+    },
+    {
+     "code": "PRB-SPC-EVENT",
+     "short": "CON",
+     "text": "Mixes up an elementary event with an event of several outcomes (for example 'less than 3' on a die) or with the whole sample space, or thinks an elementary event must have probability 1/2"
+    },
+    {
+     "code": "PRB-SPC-SUM",
+     "short": "CON",
+     "text": "Thinks the probabilities of all the elementary events add up to something other than 1: to the number of outcomes, to 1/2, or to any total"
+    },
+    {
+     "code": "PRB-SPC-ADDUP",
+     "short": "STEP",
+     "text": "Finds a missing probability without using 'they all add up to 1': gives the total of the known probabilities, or takes the missing one equal to one already given"
+    },
+    {
+     "code": "PRB-SPC-ORDER",
+     "short": "CON",
+     "text": "Treats HT and TH as one outcome when two coins are tossed, so lists only three outcomes (two heads, two tails, one of each)"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "The set of all possible outcomes of an experiment is called its",
+     "hint": "The book writes it as S = {H, T} for one coin.",
+     "opts": [
+      [
+       "sample space",
+       null
+      ],
+      [
+       "elementary event",
+       "PRB-SPC-EVENT"
+      ],
+      [
+       "the set {H} for one coin, since a head is the result we want",
+       "PRB-SPC-MISS"
+      ],
+      [
+       "sum of probabilities, which is the number of outcomes",
+       "PRB-SPC-SUM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A bag has a red, a blue, a yellow and a white ball. One ball is drawn. What is the sample space?",
+     "hint": "List every ball that can come out.",
+     "opts": [
+      [
+       "{R, B}",
+       "PRB-SPC-MISS"
+      ],
+      [
+       "{R, B, Y}",
+       "PRB-SPC-MISS"
+      ],
+      [
+       "{R, B, Y, W}",
+       null
+      ],
+      [
+       "{R, B, Y, W, G}",
+       "PRB-SPC-MISS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "An event that has only one outcome of the experiment is called",
+     "hint": "Example 1: getting a head.",
+     "opts": [
+      [
+       "an event like 'getting an even number' on a die",
+       "PRB-SPC-EVENT"
+      ],
+      [
+       "an elementary event",
+       null
+      ],
+      [
+       "an event with probability 1/2 always",
+       "PRB-SPC-EVENT"
+      ],
+      [
+       "an event like 'a number less than 3' on a die",
+       "PRB-SPC-EVENT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Manasa draws one ball from a bag holding one red, one blue and one yellow ball (Example 2). What is P(Y) + P(R) + P(B)?",
+     "hint": "Each is 1/3.",
+     "check": "3*(1/3) == 1",
+     "opts": [
+      [
+       "3",
+       "PRB-SPC-SUM"
+      ],
+      [
+       "1",
+       null
+      ],
+      [
+       "1/3",
+       "PRB-SPC-SUM"
+      ],
+      [
+       "2/3",
+       "PRB-SPC-SUM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A die is thrown once. Which of these is an elementary event?",
+     "hint": "Exactly one outcome.",
+     "opts": [
+      [
+       "Getting a number less than 3",
+       "PRB-SPC-EVENT"
+      ],
+      [
+       "Getting an even number",
+       "PRB-SPC-EVENT"
+      ],
+      [
+       "Getting 5",
+       null
+      ],
+      [
+       "Getting a number 3 or more",
+       "PRB-SPC-EVENT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Two coins are tossed together. How many outcomes are in the sample space?",
+     "hint": "List them: the first coin, then the second.",
+     "check": "len([(a, b) for a in 'HT' for b in 'HT']) == 4",
+     "opts": [
+      [
+       "2",
+       "PRB-SPC-MISS"
+      ],
+      [
+       "3: two heads, two tails, one of each",
+       "PRB-SPC-ORDER"
+      ],
+      [
+       "4",
+       null
+      ],
+      [
+       "6",
+       "PRB-SPC-MISS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Two coins are tossed together. Which list gives the elementary events?",
+     "hint": "HT and TH are different: the first coin differs.",
+     "opts": [
+      [
+       "{HH}, {HT}, {TT}",
+       "PRB-SPC-ORDER"
+      ],
+      [
+       "{HH}, {HT}, {TH}, {TT}",
+       null
+      ],
+      [
+       "{H}, {T}",
+       "PRB-SPC-MISS"
+      ],
+      [
+       "{at least one head}, {no head}",
+       "PRB-SPC-EVENT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "An experiment has four elementary events A, B, C and D. P(A) = 0.1, P(B) = 0.2 and P(C) = 0.3. What is P(D)?",
+     "hint": "The four probabilities add up to 1.",
+     "check": "isclose(1 - (0.1 + 0.2 + 0.3), 0.4) and isclose(0.1 + 0.2 + 0.3, 0.6) and isclose(4 - 0.6, 3.4)",
+     "opts": [
+      [
+       "0.6",
+       "PRB-SPC-ADDUP"
+      ],
+      [
+       "0.4",
+       null
+      ],
+      [
+       "0.3",
+       "PRB-SPC-ADDUP"
+      ],
+      [
+       "3.4",
+       "PRB-SPC-SUM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "A die is thrown once. Why is 'getting a number less than 3' not an elementary event?",
+     "hint": "Count its outcomes.",
+     "opts": [
+      [
+       "Because its probability is not 1/2",
+       "PRB-SPC-EVENT"
+      ],
+      [
+       "Because it has two outcomes, 1 and 2",
+       null
+      ],
+      [
+       "Because 1 and 2 are not in the sample space of a die",
+       "PRB-SPC-MISS"
+      ],
+      [
+       "Because its probability and that of 'getting 3 or more' add up to 6",
+       "PRB-SPC-SUM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Two coins are tossed together. Sravan says the sample space is {two heads, two tails, one head and one tail}, so the probability of 'one head and one tail' is 1/3. Judge his answer.",
+     "hint": "Write the outcomes coin by coin.",
+     "check": "len([(a, b) for a in 'HT' for b in 'HT' if a != b]) == 2 and 2/4 == 1/2",
+     "opts": [
+      [
+       "Right: there are three results, so 1/3 each",
+       "PRB-SPC-ORDER"
+      ],
+      [
+       "Wrong: the outcomes are HH, HT, TH, TT, so it is 2/4 = 1/2",
+       null
+      ],
+      [
+       "Wrong: the probability is 1/4, because 'one head and one tail' is an elementary event",
+       "PRB-SPC-EVENT"
+      ],
+      [
+       "Wrong: the probability is 3, since the three results add up to 3",
+       "PRB-SPC-SUM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A spinner can stop on 1, 2, 3 or 4, and these are its only elementary events. P(1) = P(2) = 0.3 and P(3) = 0.15. What is P(4)?",
+     "hint": "All elementary events together have probability 1.",
+     "check": "isclose(1 - (0.3 + 0.3 + 0.15), 0.25) and isclose(0.3 + 0.3 + 0.15, 0.75) and isclose(4 - 0.75, 3.25)",
+     "opts": [
+      [
+       "0.75",
+       "PRB-SPC-ADDUP"
+      ],
+      [
+       "0.15",
+       "PRB-SPC-ADDUP"
+      ],
+      [
+       "0.25",
+       null
+      ],
+      [
+       "3.25",
+       "PRB-SPC-SUM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Three coins are tossed together. How many elementary events are there, and what is the probability of each if all are equally likely?",
+     "hint": "List them as HHH, HHT, ... first coin, second, third.",
+     "check": "len([(a, b, c) for a in 'HT' for b in 'HT' for c in 'HT']) == 8",
+     "opts": [
+      [
+       "4 events: 0, 1, 2 or 3 heads; 1/4 each",
+       "PRB-SPC-ORDER"
+      ],
+      [
+       "8 events; 1/8 each",
+       null
+      ],
+      [
+       "6 events; 1/6 each",
+       "PRB-SPC-MISS"
+      ],
+      [
+       "8 events; 1 each",
+       "PRB-SPC-SUM"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

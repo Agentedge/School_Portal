@@ -40,7 +40,7 @@
     {
      "code": "ALG-LINEQ-WORK-ARITH",
      "short": "CE",
-     "text": "Slip in the arithmetic: adds where it should subtract, forgets to multiply the right side, drops the 2 of 2v, or simplifies a fraction wrongly"
+     "text": "Slip in the arithmetic: adds where it should subtract, forgets to multiply the right side, drops the 2 of 2v, drops a zero, or simplifies or compares fractions wrongly"
     }
    ],
    "questions": [
@@ -114,7 +114,7 @@
       ],
       [
        "x/8 + y/12 = 10",
-       "ALG-LINEQ-WORK-TOGETHER"
+       "ALG-LINEQ-WORK-RATE"
       ]
      ]
     },
@@ -172,7 +172,7 @@
      "b": "Apply",
      "q": "6 men and 8 women can finish a work in 14 days. 8 men and 12 women can finish the same work in 10 days. How many days does one man alone take, and how many does one woman alone take?",
      "hint": "Let them take x and y days. Then 6/x + 8/y = 1/14 and 8/x + 12/y = 1/10. Put u = 1/x and v = 1/y, solve, and go back to x and y.",
-     "check": "8*280 + 12*140 == 140*280//10 and 6*280 + 8*140 == 140*280//14 and 8*140 + 12*280 != 140*280//10 and 8*280 + 12*160 != 160*280//10",
+     "check": "8*280 + 12*140 == 140*280//10 and 6*280 + 8*140 == 140*280//14 and 8*140 + 12*280 != 140*280//10 and 8*280 + 12*160 != 160*280//10 and 140//14 + 6 == 16 and 140 // (16 // 8) == 70",
      "opts": [
       [
        "One man 280 days, one woman 140 days",
@@ -183,7 +183,7 @@
        "ALG-LINEQ-WORK-NOBACK"
       ],
       [
-       "One man 160 days, one woman 280 days",
+       "One man 140 days, one woman 70 days",
        "ALG-LINEQ-WORK-ARITH"
       ],
       [
@@ -197,7 +197,7 @@
      "b": "Apply",
      "q": "2 women and 5 men can together finish an embroidery work in 4 days. 3 women and 6 men can finish it in 3 days. Find the time one woman alone takes and the time one man alone takes.",
      "hint": "Let a woman take x days and a man y days: 2/x + 5/y = 1/4 and 3/x + 6/y = 1/3. Put u = 1/x and v = 1/y.",
-     "check": "2*36 + 5*18 == 18*36//4 and 3*36 + 6*18 == 18*36//3 and 2*18 + 5*36 != 18*36//4 and 2*36 + 5*12 != 12*36//4",
+     "check": "2*36 + 5*18 == 18*36//4 and 3*36 + 6*18 == 18*36//3 and 2*18 + 5*36 != 18*36//4 and 2*36 + 5*12 != 12*36//4 and 36 + 18 == 18*36//12",
      "opts": [
       [
        "One woman 36 days, one man 18 days",
@@ -213,7 +213,7 @@
       ],
       [
        "One woman 12 days, one man 36 days",
-       "ALG-LINEQ-WORK-ARITH"
+       "ALG-LINEQ-WORK-SWAP"
       ]
      ]
     },
@@ -322,7 +322,7 @@
      "b": "Analyze",
      "q": "8 men and 12 women together finish a work in 10 days. One man alone would take 140 days. How many days would one woman alone take?",
      "hint": "8/140 + 12/y = 1/10. Find 12/y first: 1/10 - 8/140 = 7/70 - 4/70. Then find y.",
-     "check": "8*280 + 12*140 == 140*280//10 and 7 - 4 == 3 and 12*70 == 3*280 and 3*70 == 210 and 8*300 + 12*140 != 140*300//10",
+     "check": "8*280 + 12*140 == 140*280//10 and 7 - 4 == 3 and 12*70 == 3*280 and 3*70 == 210 and 8*300 + 12*140 != 140*300//10 and abs(12/(840/11) - (1/10 + 8/140)) < 1e-9 and 840 == 76*11 + 4",
      "opts": [
       [
        "1/280 of a day",
@@ -337,7 +337,7 @@
        "ALG-LINEQ-WORK-SWAP"
       ],
       [
-       "300 days",
+       "76 4/11 days",
        "ALG-LINEQ-WORK-ARITH"
       ]
      ]
@@ -362,7 +362,7 @@
     {
      "code": "ALG-LINEQ-TRAINCAR-MIN",
      "short": "UNIT",
-     "text": "Handles the minutes wrongly: 4 hours 18 minutes written as 4.18 hours, '18 minutes more' taken as the whole time, or 2.5 hours read as 2 hours 50 minutes"
+     "text": "Handles the minutes wrongly: 4 hours 18 minutes written as 4.18 hours, '18 minutes more' taken as the whole time or read as a speed, 18 minutes taken as 1/3 hour, or 2.5 hours read as 2 hours 50 minutes"
     },
     {
      "code": "ALG-LINEQ-TRAINCAR-NOBACK",
@@ -426,8 +426,8 @@
        "ALG-LINEQ-TRAINCAR-ARITH"
       ],
       [
-       "240 km",
-       "ALG-LINEQ-TRAINCAR-REST"
+       "250 km",
+       "ALG-LINEQ-TRAINCAR-SWAP"
       ]
      ]
     },
@@ -448,7 +448,7 @@
       ],
       [
        "4 1/3 hours",
-       "ALG-LINEQ-TRAINCAR-ARITH"
+       "ALG-LINEQ-TRAINCAR-MIN"
       ],
       [
        "43/10 hours",
@@ -623,7 +623,7 @@
       ],
       [
        "415 km",
-       "ALG-LINEQ-TRAINCAR-TIME"
+       "ALG-LINEQ-TRAINCAR-REST"
       ],
       [
        "190 km",
@@ -716,7 +716,7 @@
     {
      "code": "ALG-LINEQ-BOAT-ARITH",
      "short": "CE",
-     "text": "Slip in the last step: from x - y = 5 and x + y = 11 gets x = 16 or y = 6 by forgetting to halve, or multiplies the two speeds"
+     "text": "Slip in the last step: from x - y = 5 and x + y = 11 gets x = 16 or y = 6 by forgetting to halve, turns 11v = 1 into v = 11, or multiplies the two speeds"
     }
    ],
    "questions": [
@@ -874,7 +874,7 @@
      "b": "Apply",
      "q": "For a boat: 30/(x - y) + 44/(x + y) = 10 and 40/(x - y) + 55/(x + y) = 13. We put u = 1/(x - y) and v = 1/(x + y). What are u and v?",
      "hint": "30u + 44v = 10 and 40u + 55v = 13. Multiply the first by 4 and the second by 3, then subtract.",
-     "check": "30*11 + 44*5 == 10*55 and 40*11 + 55*5 == 13*55 and 30*5 + 44*11 != 10*55 and 4*30 == 3*40 and 4*44 - 3*55 == 11 and 4*10 - 3*13 == 1",
+     "check": "30*11 + 44*5 == 10*55 and 40*11 + 55*5 == 13*55 and 30*5 + 44*11 != 10*55 and 4*30 == 3*40 and 4*44 - 3*55 == 11 and 4*10 - 3*13 == 1 and 30*(1/5) + 44*(1/11) == 10",
      "opts": [
       [
        "u = 5 and v = 11",
@@ -885,8 +885,8 @@
        "ALG-LINEQ-BOAT-UPDOWN"
       ],
       [
-       "u = 1/8 and v = 1/3",
-       "ALG-LINEQ-BOAT-STOP"
+       "u = 1/5 and v = 11",
+       "ALG-LINEQ-BOAT-ARITH"
       ],
       [
        "u = 1/5 and v = 1/11",
@@ -999,7 +999,7 @@
      "b": "Analyze",
      "q": "A boat goes at 8 km/h in still water. On a river it goes 24 km downstream in 2 hours. How long will it take to come back the same 24 km upstream?",
      "hint": "Downstream speed = 24 ÷ 2. Take away the boat's own 8 km/h to get the stream. Then find the upstream speed.",
-     "check": "24/2 == 12 and 12 - 8 == 4 and 8 - 4 == 4 and 24/(8 - 4) == 6 and 24/(12 + 4) == 1.5 and 24*4 == 96",
+     "check": "24/2 == 12 and 12 - 8 == 4 and 8 - 4 == 4 and 24/(8 - 4) == 6 and 24/(12 + 4) == 1.5 and 24*4 == 96 and 24/(8 + 4) == 2 and 24/8 == 3",
      "opts": [
       [
        "6 hours",
@@ -1007,11 +1007,11 @@
       ],
       [
        "2 hours",
-       "ALG-LINEQ-BOAT-STILL"
+       "ALG-LINEQ-BOAT-UPDOWN"
       ],
       [
-       "1 1/2 hours",
-       "ALG-LINEQ-BOAT-UPDOWN"
+       "3 hours",
+       "ALG-LINEQ-BOAT-STILL"
       ],
       [
        "96 hours",

@@ -418,3 +418,69 @@ For a teacher to confirm from the printed book:
 - Medium tests: Exercise 3.4 item 4, the dividend of Example 9, the dividend of item 1(ii), the remainder of p(x) - 3.
 - Hard tests: the remainder on dividing by x - 1 after building p(x), judging a divisor found without taking the remainder away, finding k and a from a remainder (the kind of Optional Exercise item 5).
 - Named mistakes: NOREM, REMSIGN, EXPAND, ROLE.
+
+## Back-check
+
+### Block A (10 Dec 2026): tag check 165 of 180, 11 options or tags changed (the blind solve was done when the block was written)
+- 3.2a q7: options C (4) and D (5) were unclear: 4 could come from either NEGPOW or ROOTVAR, and 5 needed both. They now carry reasons: C "4, because 1/x is also a polynomial" (NEGPOW), D "4, because √x + 1 is also a polynomial" (ROOTVAR); A and the key also carry their reasons. The answer is unchanged.
+- 3.2a q10 D: option "All four values" (needed NEGPOW and ROOTVAR at once) replaced by "n = 0, 1/2 and 4" (ROOTVAR).
+- 3.2a q11 C: option "Both claims are right" (needed COEFF and NEGPOW at once) replaced by "Claim (1) is right, but for another reason: the term 1/2 has no x. Claim (2) is wrong" (SINGLE).
+- 3.2.1a q12 A: option "a ≠ 0" (no named mistake leads to it) replaced by "Exactly one of a, b, c and d is not zero" (TERMS: one term for degree 1).
+- 3.2.2a: SLIP description widened to "or takes a difference the wrong way round", so q8 D (p(3) greater by 30) stays SLIP, though the agent said MINUS; A carries MINUS.
+- 3.2.2a q5 C: option -3 (needed NEGSQ and MINUS at once) replaced by 2 (DOUBLE: m² taken as 2m). Check line updated.
+- 3.2.2a q12 B: option "The working is right" (needed NEGSQ and MINUS at once) replaced by "The working is wrong from the start: p(-1) means p(x) multiplied by -1" (NOTATION).
+- 3.2.3a q3 C and q6 C ("Only -3" and "Only -2"): tag SIGN to HALF. The student checks one number, finds a zero and stops.
+- 3.2.3a q10 A (k = -6): tag SIGN to CALC. It is a sign slip in solving -6 + k = 0; SIGN is about the zeroes themselves.
+- 3.2.3a q12 A: option "2 and 6" (the zeroes multiplied by 2; no named mistake) replaced by "1 only" (HALF).
+- Kept: 3.2.1a q8 A (x² + 3x + 1 as cubic) stays TERMS and C (3x² - 5 as cubic) stays COEFF, though the agent said NAME for both: A has three terms and C has the coefficient 3; D carries NAME.
+- Kept: 3.2.1b q8 A (constant term a₀, aₙ not zero) stays POSITION, though the agent said LEAD: it swaps the first and last places; D carries LEAD.
+
+### Block B (10 Dec 2026): tag check 196 of 216, 13 options or tags changed (the blind solve was done when the block was written)
+- 3.4.1a q8 D (0, 2) for y = 2x: tag YAXIS to TABLE. The line meets the Y-axis at (0, 0), so YAXIS cannot give (0, 2); the student puts the coefficient 2 in as a coordinate.
+- 3.4.1a q10 B (6x - 2): tag SWAP to TABLE, and TABLE widened to "or a coordinate for a coefficient". The student puts the numbers 6 and -2 from the points in as the coefficients.
+- 3.4.2a q8 A: option "Both open upward, and both have the zeroes -2 and 3" (needed OPEN and SIGN at once) replaced by "...the second also opens upward, because its constant term 6 is positive, with zeroes -3 and 2" (OPEN).
+- 3.4.2a q9 C: option "p(x) has no zeroes, because the parabola opens downward" (no named mistake) replaced by "The zeroes are 0 and 0, the second number of each point, and the coefficient of x² is negative" (SWAP).
+- 3.4.2b q3 A: option reworded to "Two different zeroes, because every quadratic polynomial has two", so it is plainly ALWAYS2; C carries TOUCH.
+- 3.4.2b q5 C ("cuts the X-axis at two points equally far from the Y-axis"): tag TOUCH to SQUARE, and SQUARE widened to "(so reads 'two equal zeroes' as a pair k and -k)": the same idea as taking (x - 3)² = 0 to give 3 and -3.
+- 3.4.2b q8 A ("touches the X-axis at x = 2, so one zero"): tag TOUCH to ABOVE. x = 2 is the lowest point of a parabola that never meets the axis, which is ABOVE word for word.
+- 3.4.2b q9 D: option x² - 4x + 5 (ALWAYS2 does not lead to it more than to any other option) replaced by "All three of x² + 1, x² - 6x + 9 and x² - 1, because every quadratic polynomial has two different zeroes" (ALWAYS2). Check line shortened to match.
+- 3.4.2b q10 A: option "c = -4: none; c = 0: one; c = 4: two" (a full reversal, no single named mistake) replaced by "c = -4: two; c = 0: one; c = 4: two" (SQUARE: x² + 4 = 0 'solved' as 2 and -2).
+- 3.4.2b q11 A ("Right") and B ("no zero at all"): tags ALWAYS2 and ABOVE to TOUCH. Meena counts the touching point as two cutting points; B counts it as none. Both are TOUCH.
+- 3.4.3b q5 A: option "Only one zero: -1" (no named mistake) replaced by "Only one zero: 3, because its degree is 3" (COUNT, widened to "or takes the degree 3 itself as a zero").
+- 3.4.3b q11 A: option "His work is right" (needed DROPX and ROOT at once) replaced by "His method is wrong from the start: x³ - 4x = x(x - 4), so the zeroes are 0 and 4" (SOLVE). Check line now also shows 4 is not a zero.
+- Kept: 3.4.1a q11 B ("the zero is 0, the x-coordinate of the point (0, 3)") stays YAXIS, though the agent said SWAP: the x-coordinate is read correctly, but from the point on the Y-axis.
+- Kept: 3.4.2b q5 D ("lies completely below the X-axis") stays ABOVE, though the agent said TOUCH: it gives a zero to a parabola that never meets the axis, as ABOVE says.
+- Kept: 3.4.2b q9 B (x² - 6x + 9) stays TOUCH, though the agent said SQUARE: both fit; TOUCH (a touching point counted as two zeroes) keeps the options on different mistakes.
+- Kept: 3.4.3a q1 D ("at least three zeroes") and q2 B ("at least n zeroes") stay OVER, though the agent said EXACT. OVER sharpened to "for example reads 'at most n' as 'at least n'"; A carries EXACT in both.
+- Kept: 3.4.3b q3 D ("Only one zero: 3" for z³) stays COUNT, though the agent said NONE; COUNT widened to "or takes the degree 3 itself as a zero".
+- Kept: 3.4.3b q10 D (x³ - 5x² + 6) stays SOLVE, though the agent said NONE: it is x(x - 2)(x - 3) multiplied out with the last x dropped; SOLVE widened to "in multiplying out the factors".
+
+### Block C (10 Dec 2026): tag check 170 of 180, 8 options or tags changed (the blind solve was done when the block was written)
+- 3.5a q8 A ("Sum -4, product 0" for x² - 4): tag ORDER to SWAP. It is c/a taken for the sum and -b/a for the product; ORDER gives D (sum 4, product 0).
+- 3.5a q10 D: option "b = 6, c = -8" (no named mistake) replaced by "b = -6, c = 8" (SWAP: 4 = c/2 and 3 = -b/2). Check line extended.
+- 3.5a q11 B: option "The sum is right; the product should be 2/3" (needed SUMSIGN and PRODSIGN at once) replaced by "Both are wrong: the sum should be -5/3 and the product 2/3" (PRODSIGN).
+- 3.5b q2 D (-2x - 5x): tag FSIGN to SPLIT. The pair has the right product and the wrong sum, which is SPLIT word for word.
+- 3.5c q11 C: option "Wrong only in the second line: it should be 4x² - 3x - 4" (needed SUMSIGN and a second slip) replaced by "Wrong in the first line: it should be x² + (3/4)x - 1/4, which becomes 4x² + 3x - 1/4" (CLEAR).
+- 3.5c q11 D: option "the constant term should be +1/4, which gives 4x² - 3x + 1" (needed SUMSIGN and PRODSIGN at once) replaced by "Wrong in the first line: it should be x² + (3/4)x + 1/4, which becomes 4x² + 3x + 1" (PRODSIGN).
+- 3.6b q5 D: option "The product is 3, and -d/a = 3" (two slips, neither in working out p(k)) replaced by "The product is -1, and -d/a = 1, so the relationship fails" (NEG).
+- 3.6b q12 B: option k = -1 (PAIRS does not involve k) replaced by k = 1 (NEG: (-1)³ taken as 1 in p(-1)). Check line extended.
+- Kept: 3.5b q4 D ("0 and 3" for x² - 3) stays SPLIT, though the agent said NONE; SPLIT widened to "or factorises as if a number term were an x term (x² - 3 as x(x - 3))".
+- Kept: 3.6b q12 D (k = 5) stays VALUE, though the agent said NEG: it is p(-1) with the sign of the term -x lost, which VALUE names; NEG would fit too.
+
+### Block D (10 Dec 2026): tag check 164 of 180, 13 options or tags changed (the blind solve was done when the block was written)
+- 3.7a q2 D (3x³ as the first quotient term): tag ORDER to FIRST. The terms are already in order; the student keeps the power, which FIRST names.
+- 3.7a q4 C: option "When the quotient has as many terms as the divisor" (two slips at once) replaced by "When the degree of the quotient is less than the degree of the divisor" (SWAP: the quotient put where the remainder belongs).
+- 3.7a q11 A ("Right: 15 is a number"): tag STOP to SUBSIGN. A student who adds the line instead of subtracting it gets Ravi's answer and calls it right; the stopping point is not the issue.
+- 3.7a q12 D (-3x³ + 7x² - 3x): tag FIRST to SWAP. The student multiplies the quotient term by what is left, in place of the divisor.
+- 3.7b q3 C ("one degree less than p(x)"): tag QDEG to RDEG. It compares the remainder with the dividend, which RDEG names word for word.
+- 3.7b q9 D ("No divisor: the quotient always has a smaller degree"): tag QDEG to DEGZERO. A student who takes the degree of a number as 1 expects every division to lower the degree.
+- 3.7c q1 D ("any polynomial of degree less than the degree of g(x)"): tag LOOKS to REMNZ. It calls g(x) a factor whatever the remainder is.
+- 3.7c q5 C: option "1 is the remainder when p(x) is divided by x" (no named mistake) replaced by "x - 1 and x - 2 are both factors of p(x), because p(2) = -3 is only a number" (REMNZ). Check line extended.
+- 3.7c q5 D: option "p(x) has no factors" (no named mistake) replaced by "x + 3 is a factor of p(x), because the constant term of p(x) is +3" (LOOKS). Check line shows p(-3) is not 0.
+- 3.7c q10 C: option k = 0 (no named mistake) replaced by "Every value of k, because the remainder k - 2 is only a number" (REMNZ).
+- 3.7d q1 D (divide by x² - 2x - 3): tag QZERO to FACTOR. Dividing by the quotient is reading the divisor wrongly, which FACTOR names.
+- 3.7d q11 C: option "Right, and the other zeroes come from his quotient 2x² - 3x - 7" (needed FACTOR and more) replaced by "Wrong: he should divide by x² - 2, which gives the quotient 2x² - 3x + 1, so the other zeroes are -3 and 1" (QZERO: the coefficients read as zeroes).
+- 3.7e q12 C: option "k = 2 and a = 9" (no single named mistake) replaced by "k = -2 and a = -5" (REMSIGN: the remainder subtracted where it must be added). Check line extended.
+- Kept: 3.7b q5 D (degree 0 for the quotient) stays RDEG, though the agent said QDEG: the student gives the remainder's degree (a number) for the quotient's. RDEG widened to say so.
+- Kept: 3.7c q3 A ("a factor, because the degree of the remainder is less...") stays LOOKS, though the agent said REMNZ: it decides by the degrees, as LOOKS names; C carries REMNZ.
+- Kept: 3.7d q7 B (-1 and -2 for the quotient x² - x - 2) stays QZERO, though the agent said SPLIT: -1 and -2 are the coefficients of the quotient, which QZERO names; A carries SPLIT.
