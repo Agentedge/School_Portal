@@ -59,9 +59,9 @@ items are printed. Answers printed only for Application item 4 (1 T).
 | D | 11 | 10.3d | The force on a current-carrying wire: F = ILB, F = ILB sin(theta), Application item 4, Multiple choice items 3, 4 and 6 (pp. 220-221) | 12 questions drafted |
 | D | 12 | 10.3e | Activity 8: the wire between the poles of a horseshoe magnet, reversing, why it moves (pp. 221-222) | 12 questions drafted |
 | D | 13 | 10.4a | The electric motor: the couple, brushes and rings, energy change, Fleming's left-hand rule (Multiple choice item 1) (pp. 222-224) | 12 questions drafted |
-| E | 14 | 10.5a | Electromagnetic induction: Activity 9, relative motion of magnet and coil (p. 224) | to do |
-| E | 15 | 10.5b | Faraday's law: emf = change in flux / time, N turns, Example 1 (pp. 225, 229) | to do |
-| E | 16 | 10.5c | Lenz's law and the energy argument (p. 226) | to do |
+| E | 14 | 10.5a | Electromagnetic induction: Activity 9, relative motion of magnet and coil (p. 224) | 12 questions drafted |
+| E | 15 | 10.5b | Faraday's law: emf = change in flux / time, N turns, Example 1 (pp. 225, 229) | 12 questions drafted |
+| E | 16 | 10.5c | Lenz's law and the energy argument (p. 226) | 12 questions drafted |
 | F | 17 | 10.5d | Motional emf: the rails and crosswire, emf = Blv, Example 2 (pp. 227-229) | to do |
 | F | 18 | 10.6a | Uses of induction: security frame, tape recorder, ATM card, induction stove (pp. 229-230) | to do |
 | F | 19 | 10.6b | Magnetic levitation with AC and with DC (pp. 230-231) | to do |
@@ -363,3 +363,64 @@ For a teacher (A PERSON MUST LOOK):
    and the reason); 10.3e q4, q8 and q9 (towards the weaker field); 10.3e q5 and q6 (reversing); 10.3e q7, q8 and q10
    (east and north give up); 10.4a q4, q8 and q9 (the forces on the sides); 10.4a q5, q6 and q10 (reversing every half
    turn); 10.4a q7 and q11 (Fleming's rule with east, north and up).
+
+## Block E briefs
+
+Textbook facts used (pp. 224-226, 229, 234): Activity 9: a coil joined to a sensitive galvanometer, with no emf in the
+circuit at first, so no deflection; a bar magnet pushed towards the coil, north pole facing it: the needle deflects while
+the magnet moves; with the magnet at rest, no deflection; pulled away, the needle deflects the opposite way; with the
+south pole the deflections are exactly reversed; moving the coil towards the magnet instead makes no difference; the
+relative motion of the magnet and the coil sets up a current: electromagnetic induction, the induced current and the
+induced emf. Faraday's law: whenever the flux linked with a closed coil keeps changing, a current is generated in it; "the
+induced EMF generated in a closed loop is equal to the rate of change of magnetic flux passing through it", emf = change
+in flux / time (printed without a minus sign); for N turns the flux linked is N times the flux of one turn. Lenz's law:
+the induced current is in such a direction that it opposes the change in flux; with a north pole approaching, a current
+that made the near face south would attract the magnet and give it kinetic energy from nothing, against conservation of
+energy; so the current is anticlockwise as seen from the magnet, the near face is north and repels, and the work done
+against it becomes electrical energy; a magnet pulled away is opposed by a south face. Example 1: a coil of 400 turns,
+the flux through each turn rises by 0.001 Wb in 0.1 s (read from a graph), emf = 400 x 0.001 / 0.1 = 4 V; from 0.1 s to
+0.3 s the flux does not change, so no emf.
+
+Core ideas and must-knows:
+- 10.5a: what the needle does while the magnet moves in, rests, moves out; the other pole reverses it; only relative
+  motion counts; no cell is needed; the meaning of electromagnetic induction.
+- 10.5b: the law in words; emf = change in flux / time; N turns; quicker change, bigger emf; no change, no emf; Example 1
+  forwards and backwards; milliseconds to seconds.
+- 10.5c: the law in words; the face of the coil for an approaching and a receding north or south pole; the induced flux
+  against an increase and with a decrease; the energy argument; work becomes electrical energy.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch10_blockE.json` (5, 6 and 5 per topic). In the
+`check` lines a reversal is a factor of -1.
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 105 of 108; all 3 worked out:
+- 10.5b q9 C ("P's emf is four times Q's", CALC or TIME): it is exactly what multiplying by the time gives; retagged TIME.
+- 10.5b q10 B ("right, but only because the coil has many turns", TURNS or CHANGE): the root error is an emf from a steady
+  flux; retagged CHANGE.
+- 10.5c q8 B ("opposite in both parts", RECEDE or FLUX): retagged FLUX (opposes the flux itself, not its change).
+- From the agents' notes: SAMEDIR now also names "only one pole gives a current" (10.5a q6 C); 10.5a q11 A is now "right,
+  right, left" (STILL only); 10.5b q8 C is now 0.625 Wb (dividing by the time instead of multiplying, TIME); right
+  options that gave themselves away were shortened (10.5b q9, 10.5c q3 and q10) and 10.5c q10 A was lengthened.
+- The 8 changed questions were solved and tagged again by a second pair of agents: 8 of 8; 24 of 24.
+- Kept with a reason: 10.5a q2 B (a deflection that slowly grows) is STILL, a loose fit. 10.5a q3 D (the needle stays
+  where it was) is STILL; SAMEDIR also fits. 10.5a q11 D (right, zero, zero) is SAMEDIR ("or none"). 10.5b q7 C (2 V
+  spread over 0.2 s) is CHANGE; RATE also fits; q7 D (0.08 V) is TIME and also needs CHANGE. 10.5b q9 A (twice, more
+  turns) is RATE; TURNS is arguable. 10.5c q3 A and q9 D (no work, the coil pulls the magnet in) are AIDS; ENERGY also
+  fits. 10.5c q10 C (right, the energy comes from the magnet) is ENERGY; AIDS also fits.
+
+For a teacher (A PERSON MUST LOOK):
+1. The notes say the book uses "a coil" and "a sensitive galvanometer" (or ammeter); please check the materials on p. 224.
+2. The book does not say what happens when the coil and the magnet move together (10.5a q7), or when two changes are made
+   at once (q8, pulling a south pole out); these are worked out from "relative motion" and "the deflections are reversed".
+3. Example 1 uses a graph; 10.5b q6 and q7 give the graph's facts in words (a rise of 0.001 Wb per turn in the first
+   0.1 s, then no change to 0.3 s). Every other number in 10.5b is ours.
+4. The notes read the book's receding-magnet sentence as saying the current is "again anticlockwise"; by Lenz's law it
+   must be the other way (clockwise as seen from the magnet), and the same notes say the near face then becomes south.
+   10.5c q6 keys clockwise. Please read that sentence on p. 226; if the print really says anticlockwise, it is a misprint
+   or is seen from the other side.
+5. The book does not compare a quick and a slow push (10.5c q11) or say which motions make a south face (q12); these are
+   worked out from Faraday's law, Lenz's law and the energy argument.
+6. Several questions show each other's answers and must not share a quiz: 10.5a q1, q2, q3, q10 and q11 (moving in,
+   at rest, moving out); 10.5a q5, q7 and q12 (relative motion); 10.5a q6 and q8 (the other pole); 10.5b q1, q2 and q4
+   (rate of change); 10.5b q6 and q7 (Example 1); 10.5b q7 and q10 (no change, no emf); 10.5b q4 and q12 (half the time);
+   10.5c q2, q3, q4 and q10 (the north face repels an approaching north pole); 10.5c q5, q6 and q12 (the receding magnet);
+   10.5c q3 and q9 (work becomes electrical energy).
