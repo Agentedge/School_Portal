@@ -50,9 +50,9 @@ to 6, Application items 1 to 10, Higher order items 1 and 2, Multiple choice ite
 | A | 1 | 7.1a | Why elements were classified; Dobereiner's law of triads (1829); the triads of Activity 1 (pp. 123-125) | 12 questions drafted |
 | A | 2 | 7.1b | Checking a triad with numbers; a missing weight; the density of Sr (pp. 124-125) | 12 questions drafted |
 | A | 3 | 7.1c | Limitations of the triads; F, Cl, Br; what Dobereiner wanted to show (p. 125) | 12 questions drafted |
-| B | 4 | 7.2a | Newlands' law of octaves (1865): every eighth element like the first, H F Cl and Li Na K, the music scale (pp. 125-127) | to do |
-| B | 5 | 7.2b | Limitations of the octaves: Co and Ni in one place, dissimilar elements together, only 56 elements (pp. 126-127) | to do |
-| B | 6 | 7.3a | Mendeleeff's periodic law; oxide and hydride formulae by group, Table 2(a) (p. 128) | to do |
+| B | 4 | 7.2a | Newlands' law of octaves (1865): every eighth element like the first, H F Cl and Li Na K, the music scale (pp. 125-127) | 12 questions drafted |
+| B | 5 | 7.2b | Limitations of the octaves: Co and Ni in one place, dissimilar elements together, only 56 elements (pp. 126-127) | 12 questions drafted |
+| B | 6 | 7.3a | Mendeleeff's periodic law; oxide and hydride formulae by group, Table 2(a) (p. 128) | 12 questions drafted |
 | C | 7 | 7.3b | Mendeleeff's table: groups A and B, periods, gaps, eka elements and Table 3 (pp. 129-130) | to do |
 | C | 8 | 7.3c | Corrected atomic weights (beryllium), anomalous series, limitations (Te and I, Cu Ag Au with alkali metals, Mn with Cl, hydrogen) (pp. 130-131) | to do |
 | C | 9 | 7.4a | Moseley, atomic number and the modern periodic law; how it puts Mendeleeff's anomalies right (pp. 131-132) | to do |
@@ -130,3 +130,65 @@ For a teacher (A PERSON MUST LOOK):
    numbers of known elements); 7.1a q3, q7 and q9 (similar elements); 7.1b q2, q4 and q10 (Ca Sr Ba, 88.5); 7.1b q3,
    q7 and q9 (Cl Br I); 7.1b q6 and q12 (Sr's density); 7.1c q4, q6, q8, q11 and q12 (F, Cl, Br); 7.1c q1 and q7 (later
    tables' limitations); 7.1c q5 and q9 (better masses).
+
+## Block B briefs
+
+Textbook facts used (pp. 125-129): Newlands, a British chemist, 1865: elements in increasing order of atomic weight;
+"every eighth element starting from a given element resembles" it; H, F, Cl and Li, Na, K; Table 1 (1866) with
+numbered places, H 1, Li 2, F 8, Na 9, Cl 15, K 16, shared places Co & Ni 22, Ce & La 33, Pt & Ir 50 (others read
+unclearly); a music note is separated from its octave by seven notes (sa re ga ma pa da ni; do re mi fa so la ti);
+limitations: two elements in one place, unlike elements in one group, Co, Ni, Pd, Pt and Ir in the same row as the
+halogens, room for only 56 elements and none for later ones, the music idea may have forced elements into the
+pattern. Mendeleeff: properties are periodic functions of atomic weights; increasing atomic weight, columns of similar
+properties, linked to a common valency; Table 2(a) (1871): I R2O, II RO, III R2O3, IV RO2 and RH4, V R2O5 and RH3,
+VI RO3 and RH2, VII R2O7 and RH, VIII RO4 (no hydride printed for groups I to III); Li2O, Na2O, K2O; BeO, MgO, CaO;
+Ea2O3 (Table 3).
+
+Core ideas and must-knows:
+- 7.2a: increasing atomic weight; the eighth element counting the given one as the first is 7 places on (1, 8, 15;
+  2, 9, 16); the octave of music; Newlands 1865, between Dobereiner (1829) and Mendeleeff (1871).
+- 7.2b: the five limitations; place 22 and place 50 lie in the F, Cl line ((22 - 8) and (50 - 8) are multiples of 7)
+  but hold metal pairs; the triads' and Mendeleeff's problems are not the octaves'.
+- 7.3a: Mendeleeff's law uses atomic weights; "periodic" means repeating; reading valency from an oxide (two R atoms
+  x valency = O atoms x 2) and the hydride falling RH4, RH3, RH2, RH from group IV to VII (8 minus the group).
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch07_blockB.json` (5 for 7.2a, 6 each for 7.2b
+and 7.3a), each with its detailed code and the Physical Science short code (CON, CALC, FORM).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 101 of 108; all 7 worked out:
+- 7.2b q3 C (the triad Ca, Sr, Ba) fitted HALO as well as OTHER: now "the alkaline earth metals Be, Mg and Ca" (HALO).
+- 7.2b q8 C ("atomic weights, which change") read as STRENGTH and D (a seven-note scale) fitted no mistake: now
+  "tellurium had to come before iodine" (OTHER) and, after the second check, "it had room, but he refused to add
+  elements found later" (ROOM).
+- 7.3a q3 C (Na2O7) fitted no mistake: the question now asks for aluminium's oxide (group III), with AlO3 (the group
+  number put on O, OXVAL), Al3O2 (OXSUB) and AlO (OXVAL, an oxide form of another group).
+- 7.3a q6 B (valency 3 for R2O5, the hydrogen valency of group V): HYD now also names giving the valency towards
+  hydrogen as the valency towards oxygen. 7.3a q11 B (RO7): OXVAL now names the group number put on O.
+- 7.3a q9 D (group VII "as in R2O7 and RH") fitted OXVAL as well as HYD: now "group II, as R2O has a 2 in it" (OXVAL).
+- From the agents' notes: the right answers followed a fixed cycle of positions (A, B, C, D, A, ...), so this block's
+  positions are now shuffled with a fixed seed (9 of each letter). 7.2b q5 A ("made every eighth element exactly
+  alike", close to the book's own point) became "showed that the pattern was right for every element"; right options
+  that stood out by length were evened out (7.2a q5, 7.2b q7, q11).
+- The eleven changed questions were solved and tagged again by a second pair of agents: 11 of 11; 31 of 33. The two
+  differences were replaced (7.2b q8 D as above; 7.3a q5 B, RH4 from a group that is not a neighbour, now RH, the
+  hydride of the next group, VII), and 7.3a q11 D (R7O2 and RH7, two mistakes) now carries only OXSUB (R7O2 and RH).
+  These last three option changes were not sent out a third time.
+- Kept with a reason: 7.2a q5 C ("every element was thought to have eight electrons") stays BASIS (an electron idea
+  that came later) though it fits loosely; 7.2a q6 C (place 9) and q10 C (place 16) are PAIR (the element just after
+  the last one named), though a counting slip can also give them.
+
+For a teacher (A PERSON MUST LOOK):
+1. Newlands' Table 1 is scrambled in the online copy; only the places named above are used, and "G 3", "Bo 4", "Di",
+   "Ro" could not be read.
+2. The book does not say whether the starting element counts as the first of the eight; the questions count it, as
+   H 1 to F 8 to Cl 15 shows.
+3. Table 2(a) prints no hydride for groups I to III, and the pairing of oxide and hydride in groups IV to VII follows
+   the reading tool's layout. The valency rule "two R atoms x valency = O atoms x 2" is ours, not the book's words.
+4. Aluminium (7.3a q3) is not one of the book's oxide examples; its group (III) and oxide follow Table 2(a).
+5. Block A's answer positions still follow the A, B, C, D cycle (it was merged before this was noticed). The quiz
+   should shuffle options when it serves them, or Block A should be reshuffled.
+6. Questions that show each other's answers must not share a quiz: 7.2a q1 and 7.3a q12 (dates); 7.2a q2, q5 and q12
+   (the eighth repeats the first); 7.2a q4 and q8 (Li, Na; H, F, Cl); 7.2a q6 and q10, 7.2b q6 and q11 (the F, Cl
+   line: 15, 22); 7.2b q1, q6, q7 and q11 (Co & Ni, Pt & Ir); 7.2b q2, q8 and q10 (56 elements); 7.2b q5 and q12
+   (music); 7.3a q1, q8 and q12 (atomic weights); 7.3a q5, q7 and q11 (hydrides); 7.3a q6 and q10 (valency from the
+   oxide).
