@@ -68,10 +68,10 @@ units, and item 2 with 2.4 L of propane; both are read as printed.
 | C | 8 | 2.4a | Physical states (s), (l), (g), (aq) in an equation (p. 27; Reflections item 4; Application item 2) | 12 questions drafted |
 | C | 9 | 2.4b | Heat changes: exothermic and endothermic reactions, + Q and - Q (p. 28; Activity 1) | 12 questions drafted |
 | C | 10 | 2.4c | A gas given off, a precipitate formed, and conditions written over the arrow (p. 28; Activities 2 and 3) | 12 questions drafted |
-| D | 11 | 2.5a | What a balanced equation tells: molecules, moles and masses from atomic masses (p. 28; Reflections item 1) | to do |
-| D | 12 | 2.5b | Mass to mass: how much of one substance for a given mass of another (Eg-1 1120 kg iron; Eg-2 230 g sodium) | to do |
-| D | 13 | 2.5c | Gram molar volume at STP and the number of molecules (Eg-2, Eg-3; Higher Order items 2 and 3) | to do |
-| D | 14 | 2.5d | The limiting reagent (Eg-3; Higher Order item 1) | to do |
+| D | 11 | 2.5a | What a balanced equation tells: molecules, moles and masses from atomic masses (p. 28; Reflections item 1) | 12 questions drafted |
+| D | 12 | 2.5b | Mass to mass: how much of one substance for a given mass of another (Eg-1 1120 kg iron; Eg-2 230 g sodium) | 12 questions drafted |
+| D | 13 | 2.5c | Gram molar volume at STP and the number of molecules (Eg-2, Eg-3; Higher Order items 2 and 3) | 12 questions drafted |
+| D | 14 | 2.5d | The limiting reagent (Eg-3; Higher Order item 1) | 12 questions drafted |
 
 Not used: the Think and write item on p. 23 (the wall turning white: the book gives neither the reaction nor its
 products, so its answer would have to come from outside the chapter).
@@ -243,3 +243,67 @@ For a teacher to confirm from the printed book:
 3. The online copy does not show where the delta sign sits, or whether an upward arrow follows H2(g) on p. 28.
 4. 2.4a question 10 and 2.4c question 10 (Activity 2 with states and arrows) and 2.4c questions 7 and 10 overlap; do
    not serve them in the same quiz.
+
+## Block D briefs
+
+Textbook facts used (pp. 24-25, 28-30, 32): equations (5) and (6), H2 + O2 -> 2H2O (pp. 24-25); Interpreting a balanced
+chemical equation: it gives (i) the reactants and products, (ii) the ratio of their molecules, (iii) relative masses in
+unified mass units U, (iv) molar ratios when masses are in grams, (v) gas volumes from molar mass and molar volume,
+(vi) numbers of molecules and atoms from Avogadro's number (p. 28); Eg-1: Al = 27 U, Fe = 56 U, O = 16 U,
+2Al + Fe2O3 -> Al2O3 + 2Fe, (2 x 27)U + (2 x 56 + 3 x 16)U -> (2 x 27 + 3 x 16)U + (2 x 56)U, 54 U + 160 U -> 102 U +
+112 U, 2 mol + 1 mol -> 1 mol + 2 mol, 54 g + 160 g -> 102 g + 112 g; 1120 kg written as 1120 x 1000 g;
+x = 1120 x 1000 x 54 / 112 g = 540 kg (p. 28); Eg-2: 2Na + 2H2O -> 2NaOH + H2, 46 U + 36 U -> 80 U + 2 U, 230 g of
+sodium with excess water gives 230 x 2 / 46 = 10 g of hydrogen; 2 g of H2 occupies 22.4 L at STP, so 112 L; 2 g holds
+6.02 x 10^23 molecules, so 3.01 x 10^24 (p. 29); STP is 273 K and 1 bar; one gram molar mass of any gas at STP occupies
+22.4 L, the gram molar volume (pp. 29-30); Eg-3: CaCO3 + 2HCl -> CaCl2 + H2O + CO2, 100 g of CaCO3 reacts with 73 g of
+HCl to give 44 g of CO2; 50 g of CaCO3 would need 36.5 g of HCl, only 7.3 g is there, so HCl is the limiting reagent;
+7.3 x 44 / 73 = 4.4 g of CO2, 2.24 L at STP, 6.022 x 10^22 molecules (p. 30); Higher Order items 1 to 3 (p. 32).
+
+Core ideas and must-knows:
+- 2.5a: coefficients count units (molecules or formula units) and, with grams, moles; a formula's relative mass is
+  the sum of its atoms' masses times the subscripts, then times the coefficient; the total mass is the same on both
+  sides, the number of units need not be; U for one unit, grams for moles.
+- 2.5b: mass to mass by proportion from the equation's masses with their coefficients, given substance below, wanted
+  substance above; kilograms and grams kept apart (the book changes 1120 kg to grams first).
+- 2.5c: one gram molar mass of any gas at STP (273 K, 1 bar) fills 22.4 L and holds 6.02 x 10^23 molecules, whichever
+  the gas; moles = mass / gram molar mass; volume = moles x 22.4 L; molecules = moles x 6.02 x 10^23.
+- 2.5d: the limiting reagent runs out first and decides how much product forms; find it by comparing what is there
+  with what the equation needs, not by which mass is smaller; work the product out from it; the other reactant is left
+  over.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch02_blockD.json` (6 for 2.5a, 5 each for 2.5b,
+2.5c and 2.5d), each with its detailed code and the Physical Science short code.
+
+Answers worked out here (the book prints none for the exercises): Higher Order item 1, 6.023 x 10^22 formula units of
+CuCl2 is 0.1 mole, which runs out before 2 moles of zinc, so 0.1 mole of copper; item 2, 2.4 L is 2.4 / 22.4 = 3/28 of
+a mole, so 2.4A / 22.4 kJ, about 0.107A kJ; item 3, 2.4 kg of carbon (C = 12) is 200 moles, needing 200 moles of O2:
+6.4 kg and 4480 L at STP.
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 48 of 48. Blind tagging 143 of 144; the one difference
+(2.5c question 9 option D, "22 times as many, as 44 g is 22 times 2 g") was rewritten as
+"44 x 6.02 x 10^23 against 2 x 6.02 x 10^23" so it is plainly the mass-times-Avogadro slip (POWER). The agents' other
+points were fixed: three mistake descriptions widened so loose fits now fit (2.5a MASSRATIO names 2 U and 1 U;
+2.5c INVERT names dividing 22.4 L or 6.02 x 10^23 by the mass; 2.5d RATIO names picking the limiting reagent by its
+coefficient); 2.5b question 5 had its answer in the stem (now 56 g of iron, 80 g of Fe2O3); 2.5d question 4's
+"0.25 mole" option had no clean mistake (the question now uses sodium and water, 1 mole into 5 moles); 2.5d question 2's
+right option was the longest (shortened); 2.5c question 1's right option was the only bare value (now
+"22.4 L, whichever gas it is"); 2.5c questions 6 and 7 now say where the 10 g comes from. The eight changed questions
+were solved and tagged again by a third agent: 8 of 8 and 24 of 24.
+Kept with a reason: 2.5d question 7 option A (about 24.1 g) and question 8 option A (112 g) are tagged SMALLMASS; the
+reactant taken there is both the smaller mass and the one left over (EXCESS also fits); both tagging agents chose
+SMALLMASS. 2.5d question 2 is the book's own Eg-3, where the smaller mass happens to be the limiting reagent, so it
+cannot catch SMALLMASS; questions 6, 7, 8 and 11 do.
+
+For a teacher to confirm from the printed book:
+1. The book gives no atomic masses for Eg-3 (only 100 g, 73 g and 44 g); the question that needs C = 12 (2.5c question 10)
+   gives it in the question.
+2. Higher Order item 2 is printed with 2.4 L of propane and is used as printed; if the book meant 22.4 L the answer is
+   A kJ.
+3. No answers are printed for Higher Order items 1 to 3 (worked out above). 2.5d question 5 (40 g of CaCO3 left over in
+   Eg-3) is ours; the book does not say how much is left.
+4. Several questions show each other's answers and should not be served in the same quiz: 2.5a question 12 with
+   questions 3 and 4 (54 g, 160 g); 2.5b questions 9 and 11 with question 2 (540 kg), question 12 with question 3
+   (10 g); 2.5c question 9 with question 4, question 12 with question 5 (22.4 L); 2.5d question 11 with questions 6 and
+   7 (CaCO3 limits, 22 g), question 12 with question 9 (0.1 mole), question 2 with question 5 (36.5 g).
+5. The book writes Avogadro's number as 6.02 x 10^23 in Eg-2 and 6.022 x 10^23 in Eg-3; the questions use the number
+   of the example they come from.
