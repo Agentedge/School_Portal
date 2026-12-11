@@ -48,9 +48,9 @@ law from electron motion (p. 208, not used).
 | A | 1 | 9.1a | Conductors and non-conductors: lightning, Activity 1 (battery, copper wires, nylon wires) (pp. 176-177) | 12 questions drafted |
 | A | 2 | 9.1b | The free electron model of Drude and Lorentz: free electrons, fixed ions, random and ordered motion (pp. 177-178) | 12 questions drafted |
 | A | 3 | 9.1c | Electric current: I = Q/t, the ampere, 1 A = 1 C/s, the ammeter in series (p. 178) | 12 questions drafted |
-| B | 4 | 9.1d | Drift speed: collisions with the ions, I = nqAv_d, the copper example, the field set up at once (pp. 178-179) | to do |
-| B | 5 | 9.1e | Direction: electron flow against the conventional current; high and low potential; ions in electrolytes, electrons in metals (pp. 179-181) | to do |
-| B | 6 | 9.2a | Potential difference: V = W/q, the volt, 1 V = 1 J/C (pp. 180-181) | to do |
+| B | 4 | 9.1d | Drift speed: collisions with the ions, I = nqAv_d, the copper example, the field set up at once (pp. 178-179) | 12 questions drafted |
+| B | 5 | 9.1e | Direction: the current opposite to the flow of electrons; high and low potential; ions in electrolytes, electrons in metals (pp. 179-181) | 12 questions drafted |
+| B | 6 | 9.2a | Potential difference: V = W/q, the volt, 1 V = 1 J/C (pp. 180-181) | 12 questions drafted |
 | C | 7 | 9.2b | The battery: electrodes, electrolyte, chemical force and electric force, a constant potential difference, discharge (pp. 181-183) | to do |
 | C | 8 | 9.2c | Emf: the work of the chemical force on unit positive charge, its unit; the voltmeter in parallel; the dimming torch (pp. 183-184) | to do |
 | C | 9 | 9.3a | Ohm's law: the spoke activity, V/I constant, the statement, the straight-line graph (pp. 184-185) | to do |
@@ -144,3 +144,72 @@ For a teacher (A PERSON MUST LOOK):
    shows); 9.1a q6, q7 and q10 (which comparison); 9.1a q1 and q12 (lightning); 9.1b q3, q5, q6, q8 and q10 (random
    motion, net zero); 9.1b q2 and q11 (fixed ions); 9.1b q7, q9 and q12 (the battery orders the electrons already
    there); 9.1c q2 and q8 (1 A = 1 C/s); 9.1c q3 and q12 (the ammeter in series).
+
+## Block B briefs
+
+Textbook facts used (pp. 178-181): the free electrons are accelerated towards the positive terminal of the battery;
+they collide with the positive ions, lose energy, may even stop, and are accelerated again; the book assumes they move
+with a constant average speed, the drift speed or drift velocity; in one second a charge moves a distance v_d, so the
+volume A x v_d holds nAv_d charges (n = charges per unit volume, the charge density) and the charge crossing per second
+is I = nqAv_d, so v_d = I/(nqA); the copper example: I = 1 A, A = 10^-6 m^2, n = 8.5 x 10^28 per m^3,
+e = 1.6 x 10^-19 C, v_d = 7 x 10^-5 m/s = 0.07 mm/s, "the electrons are moving very slowly"; when the circuit is
+switched on, an electric field is set up throughout the conductor instantaneously, so all the electrons move in a
+specified direction simultaneously (p. 180); for electrons q is negative and v_d positive, so the current is opposite
+to the flow of negative charge, and for positive charges it is the direction of their flow; the work of the electric
+force is W = F x l; potential difference is the work done by the electric force on a unit positive charge moved
+between two points, V = W/q, 1 V = 1 J/C, also called voltage; the field points from A (high potential) to B (low
+potential); positive charges move with the field, from high to low potential, and electrons from low to high; in an
+electrolyte positive ions move along the field and negative ions against it; in a metal only electrons move, the
+positive ions being fixed in the lattice (p. 181).
+
+Core ideas and must-knows:
+- 9.1d: pulled towards the positive terminal; collisions, so a constant average speed, not ever faster; I = nqAv_d
+  and v_d = I/(nqA), what n is, how v_d changes with I, n and A; the copper example and m/s to mm/s; why the bulb
+  lights at once although the electrons are slow.
+- 9.1e: the current is opposite to the electrons; positive charges from high to low potential, electrons from low
+  to high; the field from high to low; both kinds of ion in an electrolyte, only electrons in a metal; ions of both
+  signs moving opposite ways give a current the same way.
+- 9.2a: V = W/q per unit positive charge; W = F x l; 1 V = 1 J/C; voltage; finding V, W or q, with kJ and mC.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch09_blockB.json` (7 per topic), each with its
+detailed code and the Physical Science short code (CON, FORM, CALC, UNIT).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 103 of 108; all 5 worked out:
+- 9.1d q3 C ("Yes, until they reach the negative terminal", TERM or ACCEL): now "No: they drift towards the negative
+  terminal at a steady average speed" (TERM).
+- 9.1d q6 C ("1.5 x 10^-10 m/s", A left out, FORM or POW): now "About 27,000 m/s" (v_d = I x nqA, FORM).
+- 9.1d q10 D ("About 1900 A", the mm/s number 0.07 used as m/s, MMS or POW) and 9.1d q11 D (the 14 s, MMS or POW):
+  MMS now names "uses the number of a speed in mm/s (such as 0.07) as if it were in m/s", POW now says it is about
+  working out a product, a quotient or a conversion, and q11 D now reads "0.07 mm/s is 0.07 m/s, so ... about 14 s".
+  The second tagging agent still put q10 D under POW. Kept as MMS with this reason: the answer is out by 1000 (POW is
+  the result), but what leads a student there is taking 0.07 mm/s as 0.07 m/s (MMS is the cause).
+- 9.1e q6 C ("No: positive charges never move in any conductor", IONS or METAL): now "No: as in a metal, only
+  electrons move in every conductor" (METAL).
+- From the agents' notes: 9.1d q3's right option was by far the longest (all four options now of similar length);
+  9.1d q5 D "7 mm/s" was out by 10^5 (now "0.7 mm/s", POW); 9.1d q7's stem gave q5's 0.07 mm/s (now "drift very
+  slowly"); 9.1e q3 C ("only positive charges move") fitted no mistake well (now "electrons and positive charges both
+  move from high to low potential", IONS); 9.2a q9's right option stood out by length (the others lengthened); SIGN and
+  DEF descriptions widened to cover "negative charges give no current" and "the same work whatever the charge".
+- The 11 changed questions were solved and tagged again by a second pair of agents: 11 of 11; 32 of 33 (the one
+  difference is 9.1d q10 D, kept as above).
+- Kept with a reason: 9.1e q1 A and C both say "from A to B" (C adds a reason); both are the same mistake, SAME.
+  9.1d q12's three wrong options are all FORM (multiplying, leaving out A, dividing the wrong way round), because the
+  answer space is one ratio.
+
+For a teacher (A PERSON MUST LOOK):
+1. The book's working uses e = 1.6 x 10^-19 C and prints 7 x 10^-5 m/s; the exact value is 7.35 x 10^-5 m/s. The
+   questions follow the book's rounded 7 x 10^-5.
+2. The notes do not show the words "conventional current" on these pages, and the book does not say in words which
+   way the current goes outside the battery. 9.1e q10 works it out from two printed facts (electrons pulled to the
+   positive terminal; current opposite to the electrons).
+3. Every number except the copper example (2 A, 2 x 10^-6 m^2, 12 J and 3 C, 2 kJ and 40 C, and so on) is ours; the
+   book has no worked potential-difference example.
+4. W = F x l is printed as the work of the electric force "Fe . l"; the questions say "along the force" to keep the
+   distance and the force in one line.
+5. 9.1d q11 asks about a bulb 1 m from the switch (about 4 hours at 7 x 10^-5 m/s); the 1 m is ours.
+6. Questions that show each other's answers must not share a quiz: 9.1d q1, q3 and q7 (pulled to the positive
+   terminal; the field everywhere at once); 9.1d q2 and q3 (constant average speed); 9.1d q5, q7 and q11 (7 x 10^-5
+   m/s and 0.07 mm/s; the bulb at once); 9.1d q8, q9 and q12 (v_d against I, n and A); 9.1e q1, q7 and q10 (current
+   opposite to the electrons); 9.1e q2, q3, q8 and q9 (high and low potential); 9.1e q4, q6 and q12 (only electrons
+   move in a metal); 9.1e q5, q6 and q11 (ions in an electrolyte); 9.2a q1 and q9 (unit positive charge); 9.2a q4,
+   q7, q10 and q12 (V = W/q).
