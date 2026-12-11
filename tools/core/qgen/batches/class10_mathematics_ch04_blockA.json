@@ -244,7 +244,7 @@
       ],
       [
        "x = y + 1 and x = 2y - 1",
-       "ALG-LINEQ-FORM-MISREAD"
+       "ALG-LINEQ-FORM-RELOP"
       ],
       [
        "x = y - 1 and x = 2(y + 1)",
@@ -789,7 +789,7 @@
       ],
       [
        "6 notebooks and 6 pens for ₹240",
-       "ALG-LINEQ-MODEL-WRONGMULT"
+       "ALG-LINEQ-MODEL-CALC"
       ],
       [
        "6 notebooks and 5 pens for ₹83",
@@ -877,7 +877,7 @@
      "b": "Apply",
      "q": "Siri bought 3 notebooks and 2 pens for ₹80. Laxmi bought 4 notebooks and 3 pens of the same kinds for ₹110. This time the notebooks are made equal: Siri's purchase is taken 4 times and Laxmi's 3 times. What are the two bills now, and what does their difference give?",
      "hint": "Both lots now have 12 notebooks. Count the pens in each lot.",
-     "check": "80*4 == 320 and 110*3 == 330 and 3*4 == 4*3 and 3*3 - 2*4 == 1 and 330 - 320 == 10 and 3*20 + 2*10 == 80 and 4*20 + 3*10 == 110",
+     "check": "80*4 == 320 and 110*3 == 330 and 3*4 == 4*3 and 3*3 - 2*4 == 1 and 330 - 320 == 10 and 3*20 + 2*10 == 80 and 4*20 + 3*10 == 110 and 80*3 == 240 and 110*4 == 440 and 3*3 != 4*4 and 2*3 != 3*4",
      "opts": [
       [
        "₹320 and ₹330; the difference of ₹10 is the price of one notebook",
@@ -885,14 +885,14 @@
       ],
       [
        "₹80 and ₹110; the difference of ₹30 is the price of one pen",
-       "ALG-LINEQ-MODEL-NOSCALE"
+       "ALG-LINEQ-MODEL-RAWDIFF"
       ],
       [
        "₹320 and ₹330; the difference of ₹10 is the price of one pen",
        null
       ],
       [
-       "₹240 and ₹220; the difference of ₹20 is the price of one pen",
+       "₹240 and ₹440; the difference of ₹200 is the price of one pen",
        "ALG-LINEQ-MODEL-WRONGMULT"
       ]
      ]
@@ -1043,7 +1043,7 @@
       ],
       [
        "Sita's steps are right, but the ₹20 she is left with is the price of a pen, not of a notebook",
-       "ALG-LINEQ-MODEL-DIFFALL"
+       "ALG-LINEQ-MODEL-NOBACK"
       ]
      ]
     }
@@ -1203,8 +1203,8 @@
        "ALG-LINEQ-DEF-ABZERO"
       ],
       [
-       "The equation contains x² and y²",
-       "ALG-LINEQ-DEF-SQUARE"
+       "None of a, b and c can be zero",
+       "ALG-LINEQ-DEF-ABZERO"
       ],
       [
        "a and b are both positive",
@@ -1635,14 +1635,14 @@
      "b": "Analyze",
      "q": "Take each of (0, 16), (10, 6), (16, 0) and (6, 10) as (l, b). How many of them are solutions of the pair l + b - 16 = 0 and l - 2b + 2 = 0?",
      "hint": "All four fit the first equation. Test each one in the second.",
-     "check": "sum(1 for l, b in [(0, 16), (10, 6), (16, 0), (6, 10)] if l + b - 16 == 0 and l - 2*b + 2 == 0) == 1 and all(l + b - 16 == 0 for l, b in [(0, 16), (10, 6), (16, 0), (6, 10)]) and 10 - 2*6 + 2 == 0",
+     "check": "sum(1 for l, b in [(0, 16), (10, 6), (16, 0), (6, 10)] if l + b - 16 == 0 and l - 2*b + 2 == 0) == 1 and all(l + b - 16 == 0 for l, b in [(0, 16), (10, 6), (16, 0), (6, 10)]) and 10 - 2*6 + 2 == 0 and 6 - 2*10 + 2 != 0",
      "opts": [
       [
        "Four",
        "ALG-LINEQ-SOL-ONEEQ"
       ],
       [
-       "Two",
+       "One: (6, 10)",
        "ALG-LINEQ-SOL-ORDER"
       ],
       [
@@ -1650,7 +1650,7 @@
        "ALG-LINEQ-SOL-NOTZERO"
       ],
       [
-       "One",
+       "One: (10, 6)",
        null
       ]
      ]

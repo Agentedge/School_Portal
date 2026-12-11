@@ -685,3 +685,16 @@ For a teacher to confirm from the printed book:
 - Medium tests: Exercise 4.3 item 2 (i), finding u and v, the stream from two times, judging 74/x = 10.
 - Hard tests: a trip up and back in 16 hours, judging an answer with y = -3, coming back upstream on another river.
 - Named mistakes: UPDOWN, STILL, TIME, STOP, SWAP, ARITH.
+
+## Back-check
+
+### Block A (11 Dec 2026): tag check 171 of 180, 7 options or tags changed (the blind solve was done when the block was written)
+- 4.1a q8 B (x = 2y - 1): tag MISREAD to RELOP. It is 2y - 1 written for 2(y - 1), the bracket mix-up RELOP names.
+- 4.1.2a q2 C (6 notebooks and 6 pens for ₹240): tag WRONGMULT to CALC. Only one multiplier is in play; 3 + 3 for 3 × 3 is "adds where it must multiply".
+- 4.1.2a q6 B (₹80 and ₹110, difference ₹30): tag NOSCALE to RAWDIFF. Nothing is multiplied; the bills are compared as they are, which RAWDIFF names.
+- 4.1.2a q6 D: option "₹240 and ₹220; ₹20 is the price of one pen" (multipliers that do make the pens equal, plus the wrong item) replaced by "₹240 and ₹440; the difference of ₹200 is the price of one pen" (WRONGMULT: 4 and 3 used the wrong way round, so no item is equal). Check line extended.
+- 4.1.2a q12 D ("the ₹20 is the price of a pen"): tag DIFFALL to NOBACK. The ₹20 is not a difference of bills; the student gives the price to the other item, which NOBACK names.
+- 4.1.2b q5 C: option "The equation contains x² and y²" (no named mistake) replaced by "None of a, b and c can be zero" (ABZERO). B keeps the narrower ABZERO form.
+- 4.2a q9 B: option "Two" (no named mistake leads to it) replaced by "One: (6, 10)" (ORDER: with l and b swapped only (6, 10) passes). The key now reads "One: (10, 6)"; the answer is unchanged. Check line extended.
+- Kept: 4.1a q6 B (5x + 5y = 50 and 7x + 7y = 46) stays MIXROW, though the agent said NONE: each equation takes the number of pens from the other purchase.
+- Kept: 4.1.2b q12 D (R linear with a = -1) stays COEFF, though the agent said SQUARE: what sets D apart is taking the coefficient of x² as a; C carries SQUARE.
