@@ -56,9 +56,9 @@ Higher order 1, Multiple choice 1-7, a suggested project; no answers printed (pp
 | C | 7 | 8.4b | Forming NaCl, MgCl2, Na2O, AlCl3 (and CaO): electrons lost and gained, formulae (pp. 158-159; Application 1) | 12 questions drafted |
 | C | 8 | 8.4c | The ionic lattice: non-directional forces, NaCl's face-centred cubic lattice, coordination number 6 (p. 160) | 12 questions drafted |
 | C | 9 | 8.4d | Which atoms form cations and anions: size, ionisation potential, electron affinity, electronegativity; the 1.9 rule (pp. 160-161; MCQ 1; Application 2) | 12 questions drafted |
-| D | 10 | 8.5a | The covalent bond: sharing a pair, octet or duplet, F2, single bonds (pp. 161-162) | to do |
-| D | 11 | 8.5b | Double and triple bonds: O2 and N2 (p. 162) | to do |
-| D | 12 | 8.5c | CH4, NH3, H2O; covalency (pp. 163-164; MCQ 3, 5; Reflections 1; Higher order 1) | to do |
+| D | 10 | 8.5a | The covalent bond: sharing a pair, octet or duplet, F2, single bonds (pp. 161-162) | 12 questions drafted |
+| D | 11 | 8.5b | Double and triple bonds: O2 and N2 (p. 162) | 12 questions drafted |
+| D | 12 | 8.5c | CH4, NH3, H2O; covalency (pp. 163-164; MCQ 3, 5; Reflections 1; Higher order 1) | 12 questions drafted |
 | E | 13 | 8.5d | Bond length and bond energy: definitions, units, the angstrom, Table 3 (pp. 164-165; Reflections 3) | to do |
 | E | 14 | 8.5e | Drawbacks of the electronic theory; the bond angles of BeCl2, BF3, CH4, NH3, H2O (p. 165) | to do |
 | E | 15 | 8.6a | VSEPR theory: who and when, the postulates, the five shapes and angles, lone pairs squeeze angles (pp. 165-167; MCQ 7) | to do |
@@ -267,3 +267,66 @@ For a teacher (A PERSON MUST LOOK):
    (Na2O); 8.4b q4, q8 and q9 (AlCl3); 8.4b q6 and q11 (MgCl2); 8.4c q1, q5, q10 and q11 (6 and 6); 8.4c q2 and q12
    (the definition); 8.4c q4, q8 and q9 (non-directional); 8.4d q1, q5 and q9 (the property lists); 8.4d q2, q6, q7, q8
    and q11 (the 1.9 rule); 8.4d q4 and q12 (oxygen).
+
+## Block D briefs
+
+Textbook facts used (pp. 161-164, 173-175): G. N. Lewis (1916) proposed that some atoms reach an octet without
+transferring electrons, by sharing valence electrons with one or more atoms; the shared electrons belong to both atoms;
+a covalent bond is the mutual sharing of a pair of valence-shell electrons so that each atom reaches an octet or a
+duplet; "co-" means equal or joined (coexist, cooperate), each atom giving one electron to the bond; F2: each atom gives
+one electron, the pair is shared, each fluorine has an octet; O2: 2, 6, two more needed, each atom gives two electrons,
+two pairs shared, a double bond, both atoms with an octet; N2: 2, 5, three more needed, each atom gives three, six
+electrons in three pairs, a triple bond (Think and discuss: what type of bond is there between the nitrogen atoms in
+N2?); CH4: carbon gives four electrons, one to each hydrogen, each hydrogen one, four C-H bonds; NH3: N 2, 5 and H 1,
+three pairs, three N-H single covalent bonds; H2O: O 2, 6, needs two, shares with two hydrogen atoms, two O-H single
+covalent bonds; covalency is the total number of covalent bonds formed by an atom of an element; What we have learnt: a
+single covalent bond is formed when two atoms share a pair of electrons, and each shared pair is one covalent bond;
+Multiple choice 3 (A forms ACl4: valence electrons of A, options 1 to 4), Multiple choice 5 (covalent bonds in methane,
+options 1 to 4), Reflections 1 (valence electrons against covalency), Higher order 1(a) (the valence of each atom in
+NH3 and CH4); no answers printed. Fluorine's 7 valence electrons, carbon's 2, 4 and hydrogen's 1 come from earlier
+blocks of this chapter and from Chapter 7.
+
+Core ideas and must-knows:
+- 8.5a: sharing instead of transfer, Lewis in 1916, the shared pair belongs to both atoms, one electron from each atom,
+  octet or duplet, F2 with 8 around each atom, a single bond as one shared pair.
+- 8.5b: 8 minus the valence electrons is what each atom gives; two pairs make a double bond (O2), three a triple bond
+  (N2); every atom ends with 8; bonds = shared electrons / 2.
+- 8.5c: CH4, NH3, H2O and their bonds; covalency as the number of bonds; valence electrons and covalency differ (N 5
+  and 3, O 6 and 2) except where the atom has 4 or 1; MCQ 3 and 5; Reflections 1; Higher order 1(a).
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch08_blockD.json` (6 per topic), each with its
+detailed code and the Physical Science short code (CON, CALC).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 108 of 108. From the agents' notes:
+- 8.5c q3 (Multiple choice 3) now says "before it forms any bonds" (the 8 around A after bonding could also be read as
+  the valence shell); its option A was then tagged NONE by a second agent and now reads "8, the shared electrons around
+  A in its four bonds", with the ELEC description widened to cover taking shared electrons as the atom's own count, and
+  ATOMS widened to "bonds or electrons".
+- 8.5b q4's CONFIG option repeated the 6 of another option; it is now "1, taking its atomic number 7 as its valence
+  electrons".
+- 8.5a q6's two PAIRCOUNT options no longer say which atom gives the electrons (they also fitted ONEGIVES).
+- 8.5c q7's right option now gives its reason like the others; OCTET and NEED descriptions in 8.5b were widened to
+  cover 8.5b q8 B (8 with one pair) and 8.5b q9 D (valence electrons as bonds).
+- Bare-number right answers in 8.5a q4, 8.5b q3, q4, q6 and 8.5c q1, q3, q5 were given reasons before the checks, so
+  they do not stand out by length.
+- The four changed questions were solved and tagged again by a second agent (4 of 4; 11 of 12, the NONE above), and the
+  two changed again by a third (2 of 2; 6 of 6).
+
+For a teacher (A PERSON MUST LOOK):
+1. No answers are printed for this chapter. Multiple choice 3's answer (4) and 5's (4) are worked out here. In Multiple
+   choice 3 a valence of 4 equals 8 - 4, so the question cannot tell "has 4" from "needs 4"; it is kept as the book
+   asks it.
+2. The online notes do not show fluorine's arrangement or the words "single bond" in the F2 paragraph; F2's one pair
+   is called a single bond from the "What we have learnt" line (a single covalent bond is one shared pair).
+3. The notes do not tie hydrogen's duplet to helium in this section; 8.5a q9 says "a duplet like helium" from Block B
+   (helium's duplet, p. 154).
+4. Chlorine's Cl2 (8.5a q10) and the atom with 7 valence electrons joining hydrogen (8.5c q9) are ours, reasoned as
+   the book reasons for F2; the book's covalent examples are F2, O2, N2, CH4, NH3 and H2O. Lone pairs are left for
+   Block E (VSEPR), so no question here asks about them.
+5. The book's answer for what "co-" means ("each atom gives one electron") is true for the bonds in this chapter but
+   not for every covalent bond; 8.5a q3 and q12 follow the book.
+6. Questions that show each other's answers must not share a quiz: 8.5a q2, q3 and q12 (one electron from each atom);
+   8.5a q5, q10 and q11 (8 around each atom); 8.5a q6, q7 and q12 (one pair is one bond); 8.5b q1, q7, q9 and q11
+   (O2's 4 electrons and double bond); 8.5b q2, q5, q9 and q12 (N2's 6 electrons and triple bond); 8.5b q4, q10 and
+   q12 (nitrogen needs 3); 8.5c q4, q7, q10 and q11 (nitrogen's covalency 3); 8.5c q5, q8 and q12 (water); 8.5c q1, q3
+   and q6 (four bonds of carbon); and across blocks 8.5b q4 and q10 with 8.5c q4 and q10 (nitrogen 2, 5 needs 3).
