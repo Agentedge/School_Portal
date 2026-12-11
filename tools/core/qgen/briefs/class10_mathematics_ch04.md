@@ -737,3 +737,21 @@ For a teacher to confirm from the printed book:
 - Kept: 4.2.3a q7 B and q12 B (the third ratio with the wrong sign) stay MIXFORM, though the agent said CSIGN: in both, one constant was moved and the other was not, which MIXFORM now says in words.
 - Kept: 4.2.3d q10 D (a = -5, b = -1) stays KSIGN, though the agent said NOTHIRD: it comes from writing 3a + b + 2 for 3a + b - 2, a lost minus sign.
 - Kept: 4.2.3e q6 B (2x - 3y + 10 = 0) stays PARTMULT, though the agent said RATIOERR: only the x term was divided by 3; PARTMULT now covers this.
+
+### Block D (11 Dec 2026): tag check 128 of 144, 12 options or tags changed (the blind solve was done when the block was written)
+- 4.2.3f q1 D: option "bees are two less than twice the flowers" (the story's other condition, which this question does not give) replaced by "The number of bees is equal to the number of flowers" (LEFTSIDE: the bee left over is left out).
+- 4.2.3f q2 D (7 bees = 2 × 3 + 1): tag LEFTSIDE to EMPTY. Adding one where the empty flower takes one away is EMPTY word for word. All three wrong options now carry EMPTY; the question is about that one phrase.
+- 4.2.3f q9 B: option "with 2 bees and 1 flower no bee is left over" (a plain misreading, no named mistake) replaced by "one bee left over means there is one more flower than bees" (LEFTSIDE).
+- 4.2.3f q10 B: option "4 flowers, and 1 bee was left over" (1 copied from the first story; no named mistake) replaced by "5 flowers, and 1 bee was left over" (ONECOND: 5 + 1 = 6 fits the first condition, 2 × 4 = 8 does not fit the second). Check line extended.
+- 4.2.3g q2 A: reworded to "10 + 6 = 16, half of the perimeter 32, so the other condition of the story holds", so that it reads as checking the other condition (ONECOND), not as mixing up perimeter and area.
+- 4.2.3g q7 D (l - 2b = 20): tag EXPAND to DIRECTION. It comes from (l - 10)(b + 5), the sides changed the wrong way; EXPAND would need two sign slips.
+- 4.3.1a q8 D: option "x = 3 at once" (no working gives it) replaced by "5 = 5, so x and y can be anything: the substitution method does not work for this pair" (PURPOSE).
+- 4.3.1a q10 C (2x - 11 + 3x = 5): tag NODIV to NOBRACKET. Only the fraction term was multiplied by 2; NOBRACKET now says "or only some terms of an equation".
+- 4.3.1b q5 A (x = 3, y = 2) and q6 D (x = -5, y = 2): tag NOCHECK to SIGN. Each comes from one sign slip (x = y + 1; y = 2 for -2); the values then fit one equation only, which is why a check would catch them.
+- 4.3.1b q5 B: option "x = 2, y = 1" (needed two slips) replaced by "x = -1, y = -1" (HALF: the value of y used for x as well). Check line changed.
+- 4.3.1b q9 C (x = 1, y = 1): tag NOCHECK to CALC. 2(2 - y) written as 4 - y gives exactly this.
+- Descriptions changed: COUNTS-ADDCMP (adds where the story multiplies), SUBEXP-ORDER (thinks equation (1) must always be used first), SUBEXP-NOBRACKET (only some terms multiplied), SUBSOL-HALF (checks one variable only).
+- Kept: 4.2.3f q5 D (8 = 5 + 3) stays ADDCMP, though the agent said NONE: adding the benches and the students per bench is what ADDCMP now names.
+- Kept: 4.2.3g q10 A (60 m²) stays ONECOND, though the agent said NONE: 10 m by 6 m fits the area condition (12 × 5 = 60) but not the perimeter of 44 m.
+- Kept: 4.3.1a q9 A and q11 B ("equation (1) must always be used first") stay ORDER, though the agent said PURPOSE: it is a wrong belief about the order of the steps, now named in ORDER; PURPOSE is about the answer changing.
+- Kept: 4.3.1b q4 C ("check the value of x only") stays HALF, though the agent said NOCHECK: A and D carry NOCHECK; HALF now covers checking one variable only.
