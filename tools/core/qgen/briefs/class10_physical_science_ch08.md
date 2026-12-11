@@ -62,10 +62,10 @@ Higher order 1, Multiple choice 1-7, a suggested project; no answers printed (pp
 | E | 13 | 8.5d | Bond length and bond energy: definitions, units, the angstrom, Table 3 (pp. 164-165; Reflections 3) | 12 questions drafted |
 | E | 14 | 8.5e | Drawbacks of the electronic theory; the bond angles of BeCl2, BF3, CH4, NH3, H2O (p. 165) | 12 questions drafted |
 | E | 15 | 8.6a | VSEPR theory: who and when, the postulates, the five shapes and angles, lone pairs squeeze angles (pp. 165-167; MCQ 7) | 12 questions drafted |
-| F | 16 | 8.7a | Valence bond theory: overlap of half-filled orbitals, sigma and pi bonds, H2, Cl2, HCl, N2, O2 (pp. 168-169; Application 4) | to do |
-| F | 17 | 8.8a | Hybridisation: definition, BeCl2 (sp), BF3 (sp2) (pp. 169-171; MCQ 6) | to do |
-| F | 18 | 8.8b | sp3 in NH3 and H2O; why their angles are less than 109 28' (pp. 171-172) | to do |
-| F | 19 | 8.9a | Properties of ionic and covalent compounds, Table 4, the polar covalent bond, like dissolves like (pp. 172-173) | to do |
+| F | 16 | 8.7a | Valence bond theory: overlap of half-filled orbitals, sigma and pi bonds, H2, Cl2, HCl, N2, O2 (pp. 168-169; Application 4) | 12 questions drafted |
+| F | 17 | 8.8a | Hybridisation: definition, BeCl2 (sp), BF3 (sp2) (pp. 169-171; MCQ 6) | 12 questions drafted |
+| F | 18 | 8.8b | sp3 in NH3 and H2O; why their angles are less than 109 28' (pp. 171-172) | 12 questions drafted |
+| F | 19 | 8.9a | Properties of ionic and covalent compounds, Table 4, the polar covalent bond, like dissolves like (pp. 172-173) | 12 questions drafted |
 
 Not used: the opening questions on energy in reactions (no taught answer on these pages); Reflections 2 and Higher
 order 1 where they ask for a drawn Lewis picture (asked in words where possible); Reflections 4 and Application 3
@@ -395,3 +395,78 @@ For a teacher (A PERSON MUST LOOK):
    q12 (180 and 120); 8.5e q5, q6 and q12 (electron deficient); 8.5e q7, q8, q10 and q11 with 8.6a q4, q7, q8 and q11
    (the angles of CH4, NH3, H2O); 8.6a q5, q6, q8 and q10 (the lone pairs of N and O); 8.6a q6 and q9 (the shapes);
    and across blocks 8.5d q8 with 8.5c q8 (water's bonds).
+
+## Block F briefs
+
+Textbook facts used (pp. 168-173, 175): valence bond theory, "suggested by Linus Pauling in 1954" (as printed): a bond
+forms when two atoms come close and half-filled valence orbitals, each with one unpaired electron, of opposite spins,
+overlap; the shared pair is attracted by both nuclei; the greater the overlap, the stronger the bond; bonds with orbitals
+other than s are directional; each atom keeps its orbitals, the shared pair lying in the overlap; in a multiple bond the
+first bond is a sigma bond (overlap along the internuclear axis), the others pi bonds (lateral overlap), which are
+weaker; H2 (1s-1s), Cl2 (1s2 2s2 2p6 3s2 3px2 3py2 3pz1, 3pz-3pz), HCl (H 1s with Cl 3p; "How is HCl formed?"), N2
+(1s2 2s2 2px1 2py1 2pz1: px head-on sigma, py and pz pi, a triple bond), O2 (1s2 2s2 2px2 2py1 2pz1: one sigma, one pi,
+a double bond); hybridisation (Pauling, 1931): intermixing of atomic orbitals of almost equal energy, redistributed
+into the same number of new orbitals of equal energy and shape, introduced because BeCl2's two bonds would otherwise
+differ; BeCl2: Be 1s2 2s2, excited 1s2 2s1 2px1, 2s and 2px give two sp orbitals at 180, each overlapping a Cl 3pz
+orbital (sigma sp-p), linear; BF3: B 1s2 2s2 2px1, excited 1s2 2s1 2px1 2py1, three sp2 orbitals at 120, each
+overlapping an F 2pz (sigma sp2-p); NH3: N 1s2 2s2 2px1 2py1 2pz1, 2s and the three 2p give four sp3 orbitals, one with
+a lone pair, three with one electron overlapping H 1s (sigma s-sp3), expected 109 28', observed 107 48' (lone
+pair-bond pair repulsion); H2O: O 1s2 2s2 2px2 2py1 2pz1, four sp3, two lone pairs, two sigma bonds with H, observed
+104 31' (lone pair-lone pair and lone pair-bond pair repulsion); CH4 is left to the carbon chapter; Table 4 (formula
+mass, appearance, bond, melting and boiling points, solubility, chemical activity): NaCl 58.5, white crystalline solid,
+ionic, 801 C, 1413 C, soluble in polar solvents like water and not in non-polar ones, reactions instantaneous; HCl 36.5,
+colourless gas, polar covalent, -115 C, -84.9 C, soluble in water and to some extent in non-polar solvents, moderately
+reactive; C2H6 30.0, colourless gas, covalent, -183 C, -88.63 C, soluble in non-polar solvents and not in water, slow;
+ionic compounds: strong forces between ions, high melting and boiling points, fast reactions as only ions rearrange;
+covalent compounds: weak forces between molecules, usually gases or liquids, slow reactions as bonds break and form;
+the polar covalent bond: the shared pair moves towards the more electronegative atom, which becomes partly negative
+(H d+ Cl d-), a partly ionic, partly covalent bond, the molecule neutral; "like dissolves like"; Application 4 (N2 and
+O2 by valence bond theory), Multiple choice 6 (who introduced hybridisation: Pauling, Moseley, Lewis, Kossel). No
+answers printed. Electronegativities H 2.20 and Cl 3.0 come from Chapter 7, Table 9 (as in Block C).
+
+Core ideas and must-knows:
+- 8.7a: half-filled orbitals, opposite spins, overlap and strength, sigma first and pi after, the five examples.
+- 8.8a: the definition, why BeCl2 needs it, ground and excited states of Be and B, sp and sp2, the angles, sigma bonds.
+- 8.8b: N and O mix 2s and all three 2p into four sp3, lone pairs 1 and 2, sigma bonds with H 1s, the expected and
+  observed angles and why they shrink.
+- 8.9a: Table 4 and what it shows, why ionic compounds melt high and react fast, the polar bond and its ends, like
+  dissolves like.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch08_blockF.json` (6 or 7 per topic), each with
+its detailed code and the Physical Science short code (CON, CALC).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 48 of 48. Blind tagging 137 of 144; all 7 worked out:
+- 8.7a q5 C (Cl 3pz with a filled 3px; FULL or ORB): kept as FULL; ORB no longer mentions filled orbitals.
+- 8.7a q10 B (one pi in each, two sigma in N2; SIGPI or COUNT): now "their pi bonds, made head-on, are the strongest"
+  (SIGPI).
+- 8.8b q1 C ("2s and 2px only; two sp orbitals"; NONE): now "the four orbitals; called sp2 after its three bonds" (NAME).
+- 8.8b q8 C ("four sigma bonds"; NUM or OVER): now "each H 1s overlapping one of O's lone-pair orbitals" (OVER).
+- 8.8b q9 D ("mixes only its three half-filled 2p, into sp2"; NAME or EXCITE): now "with three bonds it is sp2" (NAME).
+- 8.9a q2 C ("molecules are polar"; POLION or FORCE): kept as POLION, whose description now covers taking an ionic solid
+  as polar molecules.
+- 8.9a q7 B ("C2H6 dissolves in water, as HCl does"; READ or SOLV): retagged SOLV; SOLV now also covers NaCl not
+  dissolving in water. NAME and LP in 8.8b were widened (sp or sp2 for O; no lone pairs on O).
+- Before the checks, fifteen right options that stood out by length were evened out.
+- The eleven changed or re-described questions were solved and tagged again by a second agent (11 of 11; 32 of 33),
+  and the two questions changed after that (8.8b q1 A, 8.9a q1 C and D) by a third (2 of 2; 6 of 6).
+
+For a teacher (A PERSON MUST LOOK):
+1. The book dates valence bond theory to Pauling in 1954 (8.7a q1 follows the book). Most books credit Heitler and
+   London (1927) and Pauling's work around 1931; 1954 is the year of Pauling's Nobel Prize. A teacher may want to
+   drop 8.7a q1 or explain the date.
+2. No answers are printed; Multiple choice 6's answer (Pauling) and Application 4's (N2 one sigma and two pi, O2 one
+   sigma and one pi) are worked out here. The book's N2 uses px for the sigma bond and its O2 uses py; the questions
+   on O2 name py and pz as the half-filled orbitals and do not ask which one makes the sigma bond.
+3. 8.8b q9 (N needs no excited state) is read from the configurations the book prints, not from a sentence. CH4's sp3
+   is left to the carbon chapter, as the book does.
+4. Table 4 has no conductivity row, so nothing here asks about conduction. 8.9a q10's compound (a white solid melting
+   at 770 C) is ours. 8.9a q9 uses H 2.20 (Pauling) and Cl 3.0 (Table 9); the usual pairs are 2.1 and 3.0 or 2.20 and
+   3.16. The answer (polar covalent, H d+) does not change.
+5. "d+" and "d-" stand for the book's delta-plus and delta-minus.
+6. Questions that show each other's answers must not share a quiz: 8.7a q5 and q9 (chlorine's 3pz); 8.7a q6, q10 and
+   Block D 8.5b (N2's triple bond); 8.7a q7, q10, q11 and q12 (O2's sigma and pi); 8.7a q4 and q8 (sideways overlap);
+   8.8a q1 and q2; 8.8a q3, q4, q8 and q11 (Be's excited state and sp); 8.8a q6, q7, q9, q10 and q12 (B and sp2);
+   8.8b q2, q6, q7 and q12 (lone pairs); 8.8b q5, q6, q7 and q12 (the angles; also Block E 8.5e and 8.6a); 8.9a q4 and
+   q6 (melting points); 8.9a q5, q9 and q11 (HCl's ends); 8.9a q3, q7 and q12 (solubility).
+
+Chapter 8 is now fully drafted: 216 questions in Blocks A to F, none loaded, none read by a teacher.
