@@ -30,7 +30,7 @@
     {
      "code": "ALG-LINEQ-RATIO-MIXFORM",
      "short": "STEP",
-     "text": "Reads the numbers before both equations are in the same form: moves the constant of one equation only, or reads a number from the wrong place"
+     "text": "Reads the numbers before both equations are in the same form: moves the constant of one equation only, so that one c keeps the sign it had on the right-hand side, or reads a number from the wrong place"
     },
     {
      "code": "ALG-LINEQ-RATIO-ONECOEF",
@@ -301,8 +301,8 @@
      "check": "2*2 == 4*1 and (-3)*2 == (-6)*1 and (-5)*3 == (-15)*1 and 4 == 2*2 and (-6) == 2*(-3) and (-15) == 3*(-5)",
      "opts": [
       [
-       "Only Ravi is right: the equation with the smaller numbers must come first",
-       "ALG-LINEQ-RATIO-INVERT"
+       "Neither needed the third ratio: only a1/a2 and b1/b2 are ever compared",
+       "ALG-LINEQ-RATIO-NOC"
       ],
       [
        "Neither is right: the third ratio must be negative",
@@ -393,8 +393,8 @@
        "ALG-LINEQ-NATURE-INTEQ"
       ],
       [
-       "are coincident",
-       "ALG-LINEQ-NATURE-PARCOIN"
+       "are coincident when c1 = c2",
+       "ALG-LINEQ-NATURE-CONSTONLY"
       ],
       [
        "intersect at one point",
@@ -422,7 +422,7 @@
       ],
       [
        "intersect at one point",
-       "ALG-LINEQ-NATURE-INTEQ"
+       "ALG-LINEQ-NATURE-ALLDIFF"
       ],
       [
        "are parallel or coincident; the ratios cannot tell which",
@@ -470,8 +470,8 @@
        null
       ],
       [
-       "They are coincident",
-       "ALG-LINEQ-NATURE-PARCOIN"
+       "They are parallel, because b1/b2 = -2/3 is negative",
+       "ALG-LINEQ-NATURE-SIGNR"
       ],
       [
        "It cannot be said until c1/c2 is compared with both",
@@ -541,8 +541,8 @@
        "ALG-LINEQ-NATURE-SIGNR"
       ],
       [
-       "They are coincident",
-       "ALG-LINEQ-NATURE-PARCOIN"
+       "It cannot be said until c1/c2 is compared as well",
+       "ALG-LINEQ-NATURE-ALLDIFF"
       ],
       [
        "They are parallel, because a1/a2 and b1/b2 are different",
@@ -616,7 +616,7 @@
        "ALG-LINEQ-NATURE-NOCCHECK"
       ],
       [
-       "All three are the same line",
+       "L1 and L2 are the same line, and L3 is parallel to it",
        "ALG-LINEQ-NATURE-PARCOIN"
       ],
       [
@@ -729,8 +729,8 @@
        "ALG-LINEQ-CONSIS-INCUNIQ"
       ],
       [
-       "has infinitely many solutions",
-       "ALG-LINEQ-CONSIS-PARMANY"
+       "is consistent only when c1/c2 is equal to a1/a2 too",
+       "ALG-LINEQ-CONSIS-USEC"
       ],
       [
        "has no solution or one solution, depending on c1/c2",
@@ -802,8 +802,8 @@
        "ALG-LINEQ-CONSIS-INCUNIQ"
       ],
       [
-       "Yes, with infinitely many solutions",
-       "ALG-LINEQ-CONSIS-PARMANY"
+       "No: c1/c2 = 5/7 is different from a1/a2 = 3/2, so there is no solution",
+       "ALG-LINEQ-CONSIS-USEC"
       ],
       [
        "Yes: a1/a2 and b1/b2 are different, so there is a unique solution",
@@ -885,7 +885,7 @@
        "ALG-LINEQ-CONSIS-INCUNIQ"
       ],
       [
-       "It is inconsistent, because a1/a2 = b1/b2",
+       "It is inconsistent, because all three ratios are equal",
        "ALG-LINEQ-CONSIS-PARMANY"
       ]
      ]
@@ -1030,7 +1030,7 @@
     {
      "code": "ALG-LINEQ-FINDK-KSIGN",
      "short": "SE",
-     "text": "Loses the minus sign of a coefficient or of the answer when the ratios are set equal"
+     "text": "Loses the minus sign of a coefficient, of a number inside a bracket, or of the answer when the ratios are set equal"
     },
     {
      "code": "ALG-LINEQ-FINDK-CROSS",
@@ -1046,6 +1046,11 @@
      "code": "ALG-LINEQ-FINDK-WRONGCASE",
      "short": "CON",
      "text": "Uses the condition of another case: all three ratios equal for parallel lines, or the value for infinitely many solutions when 'no solution' is asked"
+    },
+    {
+     "code": "ALG-LINEQ-FINDK-CONSTMEET",
+     "short": "CON",
+     "text": "Thinks that moving the constant away from the value that makes the lines the same makes them intersect, when it makes them parallel"
     }
    ],
    "questions": [
@@ -1181,8 +1186,8 @@
      "check": "6*6 == 12*3 and 3*(-6) == 6*(-(6 - 3)) and (-6)*(-6) == 12*3 and 3*(-(-6)) != (-6)*(-((-6) - 3))",
      "opts": [
       [
-       "p = -6",
-       "ALG-LINEQ-FINDK-KSIGN"
+       "Every positive value of p except 6",
+       "ALG-LINEQ-FINDK-EQNE"
       ],
       [
        "p = 36",
@@ -1251,25 +1256,25 @@
     {
      "d": "Medium",
      "b": "Analyze",
-     "q": "3x + 4y + 2 = 0 and 9x + 12y + k = 0 give coincident lines when k = 6. What happens for every other value of k?",
+     "q": "3x + 4y + 2 = 0 and 9x + 12y + k = 0 give coincident lines when k = 6. For which values of k are the lines parallel?",
      "hint": "3/9 and 4/12 stay equal. Only 2/k changes.",
      "check": "3*12 == 9*4 and all(4*k != 12*2 for k in range(-20, 21) if k != 6)",
      "opts": [
       [
-       "The lines are parallel and the pair has no solution",
+       "Every value of k except 6",
        null
       ],
       [
-       "The lines intersect and the pair has a unique solution",
-       "ALG-LINEQ-FINDK-WRONGCASE"
+       "No value: for every k other than 6 the lines intersect",
+       "ALG-LINEQ-FINDK-CONSTMEET"
       ],
       [
-       "The lines stay coincident",
+       "No value: the lines stay coincident for every k, because 3/9 = 4/12",
        "ALG-LINEQ-FINDK-NOTHIRD"
       ],
       [
-       "The lines are parallel only when k = -6; otherwise they intersect",
-       "ALG-LINEQ-FINDK-KSIGN"
+       "Only k = 6",
+       "ALG-LINEQ-FINDK-EQNE"
       ]
      ]
     },
@@ -1278,10 +1283,10 @@
      "b": "Analyze",
      "q": "The pair 2x + 3y = 7 and (a - b)x + (a + b)y = 3a + b - 2 has infinitely many solutions. Find a and b.",
      "hint": "Set 2/(a - b) = 3/(a + b) = 7/(3a + b - 2). The first two give a = 5b.",
-     "check": "2*(5 + 1) == 3*(5 - 1) and 3*(3*5 + 1 - 2) == 7*(5 + 1) and 2*(10 + 2) == 3*(10 - 2) and 3*(3*10 + 2 - 2) != 7*(10 + 2) and 2*(1 + 5) != 3*(1 - 5) and 3*(3*(-5) + (-1) - 2) != 7*((-5) + (-1))",
+     "check": "2*(5 + 1) == 3*(5 - 1) and 3*(3*5 + 1 - 2) == 7*(5 + 1) and 2*(10 + 2) == 3*(10 - 2) and 3*(3*10 + 2 - 2) != 7*(10 + 2) and 2*(1 + 5) != 3*(1 - 5) and 3*(3*(-5) + (-1) - 2) != 7*((-5) + (-1)) and 2*(15 - (-3)) == 3*(15 + (-3)) and 3*(3*15 + (-3) - 14) == 7*(15 + (-3)) and 2*(15 + (-3)) != 3*(15 - (-3))",
      "opts": [
       [
-       "a = 1 and b = 5",
+       "a = 15/7 and b = -3/7",
        "ALG-LINEQ-FINDK-CROSS"
       ],
       [
@@ -1358,17 +1363,17 @@
     {
      "code": "ALG-LINEQ-MAKE-ALLMULT",
      "short": "CON",
-     "text": "For a parallel line multiplies the whole equation, the constant too, which gives the same line; or mixes up which change gives which line"
+     "text": "For a parallel line multiplies the whole equation, the constant too, which gives the same line; or calls such a full multiple a parallel line"
     },
     {
      "code": "ALG-LINEQ-MAKE-PARTMULT",
      "short": "STEP",
-     "text": "For a coincident line multiplies only some of the terms"
+     "text": "Multiplies or divides only some of the terms, so the new equation is not a multiple of the given one"
     },
     {
      "code": "ALG-LINEQ-MAKE-CONSTCHG",
      "short": "CON",
-     "text": "Mixes up what changing only the constant does: it gives a parallel line, never an intersecting one"
+     "text": "Mixes up what changing only the constant does: it gives a parallel line, never an intersecting one and never the same line"
     },
     {
      "code": "ALG-LINEQ-MAKE-LOOKDIFF",
@@ -1397,7 +1402,7 @@
        "ALG-LINEQ-MAKE-CONSTCHG"
       ],
       [
-       "Add the same number to every coefficient",
+       "Swap the numbers with x and y",
        "ALG-LINEQ-MAKE-RATIOERR"
       ],
       [
@@ -1423,7 +1428,7 @@
       ],
       [
        "2x + 3y - 16 = 0",
-       "ALG-LINEQ-MAKE-CONSTCHG"
+       "ALG-LINEQ-MAKE-PARTMULT"
       ],
       [
        "4x + 9y - 16 = 0",
@@ -1473,7 +1478,7 @@
       ],
       [
        "4x + 6y - 16 = 0",
-       "ALG-LINEQ-MAKE-ALLMULT"
+       "ALG-LINEQ-MAKE-LOOKDIFF"
       ],
       [
        "-2x - 3y - 8 = 0",
@@ -1496,8 +1501,8 @@
        null
       ],
       [
-       "Only c = 8",
-       "ALG-LINEQ-MAKE-LOOKDIFF"
+       "Every value of c other than 8",
+       "ALG-LINEQ-MAKE-RATIOERR"
       ],
       [
        "No value of c: changing the constant makes the lines intersect",
@@ -1543,11 +1548,11 @@
       ],
       [
        "6x + 9y - 24 = 0",
-       "ALG-LINEQ-MAKE-ALLMULT"
+       "ALG-LINEQ-MAKE-LOOKDIFF"
       ],
       [
        "6x + 9y - 8 = 0",
-       "ALG-LINEQ-MAKE-PARTMULT"
+       "ALG-LINEQ-MAKE-LOOKDIFF"
       ],
       [
        "2x + 3y + 8 = 0",
@@ -1576,7 +1581,7 @@
       ],
       [
        "A parallel line, because -8 is not equal to -4",
-       "ALG-LINEQ-MAKE-ALLMULT"
+       "ALG-LINEQ-MAKE-LOOKDIFF"
       ]
      ]
     },
@@ -1646,8 +1651,8 @@
        "ALG-LINEQ-MAKE-CONSTCHG"
       ],
       [
-       "Only the third is right, because only it is made of multiples of the given equation",
-       "ALG-LINEQ-MAKE-LOOKDIFF"
+       "Only the first is right. A parallel line must be a full multiple, such as 4x + 6y - 16 = 0, and the third is not the same line",
+       "ALG-LINEQ-MAKE-ALLMULT"
       ],
       [
        "The first two are right. The third gives a parallel line; a coincident one is 4x + 6y - 16 = 0",

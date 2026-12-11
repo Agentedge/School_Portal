@@ -334,7 +334,7 @@ For a teacher to confirm from the printed book:
 - Easy tests: which condition, Try This items 3, 1 and 2, a pair with infinitely many solutions.
 - Medium tests: Try This item 4, the matching "no solution" question, a pair that fails to have a unique solution, what happens for the other values of k.
 - Hard tests: finding a and b, judging a lost minus sign in Try This item 2, a pair that is dependent for no value of k.
-- Named mistakes: EQNE, KSIGN, CROSS, NOTHIRD, WRONGCASE.
+- Named mistakes: EQNE, KSIGN, CROSS, NOTHIRD, WRONGCASE, CONSTMEET (added at the back-check: thinks that moving the constant away from the value that makes the lines the same makes them intersect).
 
 ### 4.2.3e Writing a second equation
 - Core idea: multiply every term by one number for the same line; keep the x and y numbers in ratio and change the constant ratio for a parallel line; break the ratio of the x and y numbers for an intersecting line.
@@ -715,3 +715,25 @@ For a teacher to confirm from the printed book:
 - Kept: 4.2.1c q9 A ("consistent and dependent" can never be true) stays CONSONE, though the agent said DEPINC: both fit; CONSONE keeps the options on different mistakes.
 - Kept: 4.2.1d q5 A (put the point into the first equation only) stays NOCHECK, though the agent said ONETABLE: "does not check the point in both equations" is NOCHECK word for word; D carries ONETABLE.
 - Kept: 4.2.1d q10 D ("no solution, because (2, 3) fails") stays NOCOMMON, though the agent said NONE; NOCOMMON widened to "or because one point read off the graph fails the check".
+
+### Block C (11 Dec 2026): tag check 154 of 180, 22 options or tags changed in 21 questions (the blind solve was done when the block was written)
+- 4.2.3a q11 A: option "Only Ravi is right: the equation with the smaller numbers must come first" (no named mistake says the order is fixed) replaced by "Neither needed the third ratio: only a1/a2 and b1/b2 are ever compared" (NOC).
+- 4.2.3b q1 B: option "are coincident" (PARCOIN is only about a1/a2 = b1/b2; nothing leads here) replaced by "are coincident when c1 = c2" (CONSTONLY).
+- 4.2.3b q2 C ("intersect at one point" when only c1/c2 differs): tag INTEQ to ALLDIFF. "A different c1/c2 makes lines intersect" is ALLDIFF word for word.
+- 4.2.3b q4 C: option "They are coincident" (ratios 5/7 and -2/3; no single mistake makes them equal) replaced by "They are parallel, because b1/b2 = -2/3 is negative" (SIGNR).
+- 4.2.3b q7 B: option "They are coincident" (needed SIGNR and PARCOIN at once) replaced by "It cannot be said until c1/c2 is compared as well" (ALLDIFF).
+- 4.2.3b q10 B: option "All three are the same line" (fitted NOCCHECK as well as PARCOIN) replaced by "L1 and L2 are the same line, and L3 is parallel to it" (PARCOIN: the two cases swapped for both pairs). A stays NOCCHECK: c1/c2 not looked at, so every pair is called parallel.
+- 4.2.3c q1 B and q4 B: option "infinitely many solutions" for ratios that differ (no named mistake leads there) replaced by options where c1/c2 is wrongly brought in (USEC): "is consistent only when c1/c2 is equal to a1/a2 too" and "No: c1/c2 = 5/7 is different from a1/a2 = 3/2, so there is no solution".
+- 4.2.3c q7 D: reworded from "inconsistent, because a1/a2 = b1/b2" (reads as USEC, not looking at c1/c2) to "inconsistent, because all three ratios are equal" (PARMANY).
+- 4.2.3d q6 A: option "p = -6" (the word "positive" in the book's question already rules it out) replaced by "Every positive value of p except 6" (EQNE). The book's wording of the question is kept.
+- 4.2.3d q9: question reworded from "What happens for every other value of k?" to "For which values of k are the lines parallel?" (same fact, same answer: every k except 6), because two of its wrong options needed two mistakes or none. New options: B "No value: for every k other than 6 the lines intersect" (new named mistake CONSTMEET), C "No value: the lines stay coincident for every k" (NOTHIRD), D "Only k = 6" (EQNE).
+- 4.2.3d q10 A: option "a = 1 and b = 5" (a and b swapped at the end; no named mistake) replaced by "a = 15/7 and b = -3/7" (CROSS: 2/(a - b) = 3/(a + b) cross-multiplied the wrong way, 2(a - b) = 3(a + b), then the third ratio done right). Check line extended.
+- 4.2.3e q1 C: option "Add the same number to every coefficient" (no named mistake) replaced by "Swap the numbers with x and y" (RATIOERR).
+- 4.2.3e q2 C (2x + 3y - 16 = 0 for the same line): tag CONSTCHG to PARTMULT. Only the constant is multiplied by 2.
+- 4.2.3e q4 C, q7 B, q7 C and q8 D: tag ALLMULT or PARTMULT to LOOKDIFF. Each is a line called intersecting or different because its numbers are bigger or different. ALLMULT is now only about full multiples and parallel lines.
+- 4.2.3e q5 C: option "Only c = 8" (no single mistake) replaced by "Every value of c other than 8" (RATIOERR: the sign of -8 lost).
+- 4.2.3e q11 C: option "Only the third is right, because only it is made of multiples" (needed several mistakes) replaced by "Only the first is right. A parallel line must be a full multiple, such as 4x + 6y - 16 = 0, and the third is not the same line" (ALLMULT).
+- Descriptions changed: RATIO-MIXFORM (one c keeps the sign it had on the right-hand side), FINDK-KSIGN (a number inside a bracket too), MAKE-ALLMULT (only full multiples for a parallel line), MAKE-PARTMULT (multiplies or divides some terms, not only for a coincident line), MAKE-CONSTCHG (never the same line either).
+- Kept: 4.2.3a q7 B and q12 B (the third ratio with the wrong sign) stay MIXFORM, though the agent said CSIGN: in both, one constant was moved and the other was not, which MIXFORM now says in words.
+- Kept: 4.2.3d q10 D (a = -5, b = -1) stays KSIGN, though the agent said NOTHIRD: it comes from writing 3a + b + 2 for 3a + b - 2, a lost minus sign.
+- Kept: 4.2.3e q6 B (2x - 3y + 10 = 0) stays PARTMULT, though the agent said RATIOERR: only the x term was divided by 3; PARTMULT now covers this.
