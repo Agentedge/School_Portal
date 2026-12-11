@@ -65,8 +65,8 @@ items are printed. Answers printed only for Application item 4 (1 T).
 | F | 17 | 10.5d | Motional emf: the rails and crosswire, emf = Blv, Example 2 (pp. 227-229) | 12 questions drafted |
 | F | 18 | 10.6a | Uses of induction: security frame, tape recorder, ATM card, induction stove (pp. 229-230) | 12 questions drafted |
 | F | 19 | 10.6b | Magnetic levitation with AC and with DC (pp. 230-231) | 12 questions drafted |
-| G | 20 | 10.7a | The AC generator: the rotating coil, when the current is zero and largest, slip rings (pp. 231-233) | to do |
-| G | 21 | 10.7b | The DC generator and the split rings; AC and DC; energy change (Multiple choice item 2) (pp. 232-233) | to do |
+| G | 20 | 10.7a | The AC generator: the rotating coil, when the current is zero and largest, slip rings (pp. 231-233) | 12 questions drafted |
+| G | 21 | 10.7b | The DC generator and the split rings; AC and DC; energy change (Multiple choice item 2) (pp. 232-233) | 12 questions drafted |
 
 Not used: Reflections items 2 to 4 and Application items 1, 3 and 5 (each needs its figure); the suggested experiments
 and projects; every figure, which is asked about in words only. Blocks B and G describe directions round a wire or a
@@ -505,3 +505,85 @@ For a teacher (A PERSON MUST LOOK):
    10.5d q3 and q10 (the force opposes the push); 10.5d q4 and q12; 10.6a q3, q4, q7, q8 and q10 (the stove: AC, the pan,
    its resistance); 10.6a q1, q5 and q12 (the frame); 10.6a q2, q6 and q11 (the tape); 10.6b q2, q3 and q5 (floating
    with AC); 10.6b q4, q8, q9, q10 and q12 (DC lifts once); 10.6b q6, q7 and q11 (the poles).
+
+## Block G briefs
+
+Textbook facts used (pp. 231-235): the electric generator: "What happens when a coil is continuously rotated in a uniform
+magnetic field?"; a rectangular coil between the poles of a curved permanent magnet; as the coil turns, the flux through it
+changes and a current is induced; at rest in the vertical position, side A at the top and B at the bottom, the current is
+zero; turned clockwise, the current flows from A to B and rises from zero to its largest value when the coil is horizontal
+(first quarter turn); it falls back to zero when the coil is vertical again, now with B at the top and A at the bottom
+(second quarter turn); in the second half turn the same pattern with the direction reversed; Fig. 17(b) (emf against
+position, marks at 0, 1/4, 1/2, 3/4, 1 and 1 1/4 turns): zero emf with the coil vertical, largest with the coil horizontal,
+largest reversed, one complete cycle; "Can we make use of this current?": the coil's ends are joined to two slip rings; two
+carbon brushes press against them and take the current to devices such as a TV or radio; the current changes direction in
+each half cycle; this is alternating current, whose direction reverses periodically and which has a certain frequency; this
+is an AC generator. "How can we get DC current using a generator?": two half slip rings are joined to the ends of the coil
+(Fig. 17(c), the figure labels them "commutator"; the text does not use the word); in the first half turn the current rises
+from zero to largest and back to zero; as the coil passes the vertical its ends touch the other half rings; the current in
+the second half is "identical with that during the first half", which is DC. In generators mechanical energy is converted into
+electrical energy (also in What we have learnt, p. 234). Multiple choice item 2 (mechanical to electrical: motor, battery,
+generator, switch; no answer printed).
+
+Core ideas and must-knows:
+- 10.7a: the coil turns between the poles, so the flux changes; zero current with the coil vertical, largest with it
+  horizontal; A to B in the first half, B to A in the second; the order of the positions over one turn; two reversals per
+  turn (one every half turn); slip rings and carbon brushes take the current out; working back from the current to the
+  coil's position; why the current is zero where the flux is greatest.
+- 10.7b: half slip rings make it DC; the current in the coil still reverses, but each brush moves to the other half ring at
+  that moment, so the outside current keeps one direction; it still falls to zero twice a turn (coil vertical); AC and DC;
+  mechanical to electrical energy, and the motor the other way round; reading the rings from the shape of the current.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch10_blockG.json` (6 and 7 per topic). In the `check`
+lines `[0,1,0,-1][k]` is the book's current at k quarter turns from the vertical start (1 = largest from A to B, -1 =
+largest from B to A); for DC its absolute values.
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 24 of 24. Blind tagging 60 of 72 (3 lines not answered). All
+worked out:
+- 10.7a q2 D ("the largest value in the reversed direction", CYCLE; agent ZERO, and the reversed direction means nothing at
+  the start): now "the largest it gets, flowing from B to A" (ZERO).
+- 10.7a q5 D (a battery between the coil and the TV, CAUSE; agent RING): retagged RING, whose description names a battery
+  carrying the current out.
+- 10.7a q7 D ("largest in the reversed direction, with A at the top"): needed two mistakes at once; replaced by "zero, with
+  neither side at the top, since the coil is now horizontal" (CYCLE).
+- 10.7a q11 C ("horizontal, after three quarters of a turn", ZERO; agent CYCLE): replaced by "horizontal, after a quarter
+  turn, where the current reverses" (DIR).
+- 10.7b q3 B, q8 A, q11 C (the DC output reverses, ACDC; agent RING): each option now carries its own reason (B "since half
+  rings work just like slip rings", RING; q8 A "since DC also reverses now and then", ACDC; q11 C now "P: 8 times; Q: 4
+  times, since DC reverses less often", ACDC).
+- 10.7b q3 D ("changes direction twice in the second half turn", NONE): replaced by "the same way, because the current in
+  the coil itself stopped reversing" (COIL).
+- 10.7b q10 C ("the half rings stop the current in the coil from ever falling", COIL; agent SHAPE): now "Wrong: its size
+  changes because the current in the coil itself never reverses" (COIL).
+- 10.7b q12: the agent left its three tag lines out; the second agent tagged them (3 of 3).
+- From the agents' notes: right options that were the longest were shortened or the wrong options lengthened (10.7a q1 and
+  q12, 10.7b q5, q6 and q10); "the book shows" was taken out of 10.7a q12 C; "clockwise" added to 10.7a q7; 10.7a q3 says the
+  plane of the coil is vertical or horizontal. A second solve agent noted that the half rings stay fixed to the coil's ends
+  and it is each brush that moves on to the other half ring; 10.7b q3, q5, q6, q8 and q9 and the SWITCH mistake now say so.
+- The changed questions were solved and tagged again by a second pair of agents (12 of 12; 42 of 42) and the five reworded
+  DC questions by a third agent (5 of 5; 15 of 15).
+- Kept with a reason: 10.7a q8 D ("zero, since the coil is horizontal") is ZERO; an agent called it weak, but it is exactly
+  that mistake. 10.7b q6 A and C are both COIL (the coil's current stopped reversing; the magnet's poles swap instead).
+  10.7b q5 D (the current stops for the rest of the turn) is SHAPE, a loose fit. 10.7b q12 A (full slip rings give a
+  one-way output) is RING; ACDC also fits.
+
+For a teacher (A PERSON MUST LOOK):
+1. The book's DC sentence is hard to read in the online copy: it says both that the current is "reversed in the coil
+   itself" and that the second half is "identical with that during the first half". The questions take the usual reading:
+   the coil's current reverses, the brushes change half rings at that moment, and the outside current keeps one direction
+   (10.7b q3, q5, q6, q9, q10). The book says "its ends contact the other half rings"; the questions say each brush moves on
+   to the other half ring, which is the same change seen from the brushes. Please check pp. 232-233 on the printed page.
+2. The figure labels the half rings "commutator", but the text says "half slip rings" and the questions use the text's
+   words. This also answers the Block D question about the motor's rings only in part: please check which name the book
+   uses for the motor (p. 223).
+3. The book does not say that the DC output still falls to zero at the vertical positions in words; it says the current in
+   each half turn rises from zero to largest and back to zero, and Fig. 17(d) shows it (10.7b q7, q8, q10, q12).
+4. The book gives no frequency, no 50 Hz and nothing on rms values, although "rms values" is in its Key words. The counts of
+   reversals (10.7a q9: 5 turns a second gives 10; 10.7b q11: 4 turns gives 8 and none) are ours, worked out from "the
+   direction changes every half cycle".
+5. "Vertical" and "horizontal" are the book's words for the plane of the coil in Fig. 17(a). Students who have not seen the
+   figure may need it shown once in class.
+6. Several questions show each other's answers and must not share a quiz: 10.7a q2, q3, q6 and q12 (zero at vertical,
+   largest at horizontal); 10.7a q4, q9 and q10 (reversal every half turn); 10.7a q7, q8 and q11 (positions over a turn);
+   10.7b q1 and q12 (half slip rings); 10.7b q3, q5, q6 and q9 (the brushes change half rings); 10.7b q7, q8 and q10 (zero
+   twice a turn); 10.7b q4 and q11 (AC and DC).
