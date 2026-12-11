@@ -302,7 +302,7 @@
      "b": "Analyze",
      "q": "Another open box is made in Rani's way: a square of side 9 cm is cut from each corner of a square sheet of side x cm and the sides are folded up. For this box the equation comes to (x - 18)² = 25. How much does this box hold?",
      "hint": "Work backwards. (x - 18)² is the area of the base. The height is 9 cm.",
-     "check": "9*25 == 225 and (23 - 18)**2 == 25 and 9*5*5 == 225 and 9*5 == 45 and 81*25 == 2025",
+     "check": "9*25 == 225 and (23 - 18)**2 == 25 and 9*5*5 == 225 and 9*5 == 45 and 9*23*23 == 4761",
      "opts": [
       [
        "25 cm³",
@@ -317,7 +317,7 @@
        "ALG-QUAD-STORY-MEASURE"
       ],
       [
-       "2025 cm³",
+       "4761 cm³",
        "ALG-QUAD-STORY-QUANTITY"
       ]
      ]
@@ -335,7 +335,7 @@
       ],
       [
        "He is right, and the plot is 29 + 2 × 2 = 33 m long",
-       "ALG-QUAD-STORY-QUANTITY"
+       "ALG-QUAD-STORY-COUNT"
       ],
       [
        "He is wrong: his x is the space at both ends together, so the space is 1 m wide",
@@ -367,7 +367,7 @@
     {
      "code": "ALG-QUAD-DEF-SIGN",
      "short": "SE",
-     "text": "Drops or changes the sign of a coefficient when reading it or when moving a term to the other side"
+     "text": "Drops or changes the sign of a coefficient when reading it or when moving a term to the other side, or forgets the negative value when a square is equal to a number (p² = 9 gives p = 3 only)"
     },
     {
      "code": "ALG-QUAD-DEF-DEGREE",
@@ -377,12 +377,17 @@
     {
      "code": "ALG-QUAD-DEF-LOOKS",
      "short": "CON",
-     "text": "Judges by the look: refuses a quadratic equation because a term is missing, the terms are out of order or the letter is not x, or accepts one only because x² is written in it"
+     "text": "Judges by the look: refuses a quadratic equation because a term is missing, the terms are out of order, x² has no number written in front of it or the letter is not x, or accepts one only because x² is written in it"
     },
     {
      "code": "ALG-QUAD-DEF-USE",
      "short": "CON",
      "text": "Takes a situation with a steady rate (a straight-line relation) for one that needs a quadratic equation"
+    },
+    {
+     "code": "ALG-QUAD-DEF-SCALE",
+     "short": "CON",
+     "text": "Thinks that multiplying or dividing every term of an equation by the same number (such as -1) makes a different equation, with other values of x that fit"
     }
    ],
    "questions": [
@@ -429,8 +434,8 @@
        "ALG-QUAD-DEF-AZERO"
       ],
       [
-       "If a = 0 the whole equation becomes 0 = 0",
-       "ALG-QUAD-DEF-COEFF"
+       "It is not needed: with a = 0, bx + c = 0 is still a quadratic equation",
+       "ALG-QUAD-DEF-DEGREE"
       ]
      ]
     },
@@ -565,7 +570,7 @@
      "check": "(2 - 2) == 0 and (0 - 2) != 0 and (-2 - 2) != 0",
      "opts": [
       [
-       "k = 0",
+       "k = 2 and every value of k below 2",
        "ALG-QUAD-DEF-AZERO"
       ],
       [
@@ -670,10 +675,10 @@
       ],
       [
        "He is right: changing the signs changes the values of x that fit",
-       "ALG-QUAD-DEF-SIGN"
+       "ALG-QUAD-DEF-SCALE"
       ],
       [
-       "He is wrong: neither of them is in the form ax² + bx + c = 0",
+       "He is wrong: they are the same equation, but neither is quadratic, because x² has no number written in front of it",
        "ALG-QUAD-DEF-LOOKS"
       ],
       [
@@ -778,7 +783,7 @@
       ],
       [
        "3x² + 3x + 1 = 0",
-       "ALG-QUAD-CHECK-SIGN"
+       "ALG-QUAD-CHECK-CANCEL"
       ],
       [
        "x² + 3x + 1 = 0",
@@ -1029,7 +1034,7 @@
     {
      "code": "ALG-QUAD-WORDS-BEFORE",
      "short": "STEP",
-     "text": "Uses the amounts before the change: forgets 'each lost 5' or 'after 3 years', or makes the change for one of the two only"
+     "text": "Mixes up the amounts before and after the change: forgets 'each lost 5' or 'after 3 years', takes an amount after the change for the amount at the start, or makes the change for one of the two only"
     },
     {
      "code": "ALG-QUAD-WORDS-OTHER",
@@ -1366,7 +1371,7 @@
     {
      "code": "ALG-QUAD-GEOM-RELREV",
      "short": "CON",
-     "text": "Turns a comparison the wrong way or in the wrong order: 2(x + 1) for 'one more than twice x', x - 5 for the longer side, the extra time put on the faster journey, or the two numbers of the story changing places"
+     "text": "Turns a comparison the wrong way or in the wrong order: 2(x + 1) for 'one more than twice x', x - 5 for the longer side, the extra time put on the faster journey, or the two numbers of the story changing places, or the letter is made to stand for the other measure (the breadth where the story now takes the length)"
     },
     {
      "code": "ALG-QUAD-GEOM-MEASURE",
@@ -1376,7 +1381,7 @@
     {
      "code": "ALG-QUAD-GEOM-TIME",
      "short": "CON",
-     "text": "Writes time wrongly: distance × speed or speed ÷ distance instead of distance ÷ speed, or does not see that distance ÷ time is a speed"
+     "text": "Writes time wrongly: distance × speed, speed ÷ distance or distance - speed instead of distance ÷ speed, or does not see that distance ÷ time is a speed"
     },
     {
      "code": "ALG-QUAD-GEOM-EXPAND",
@@ -1410,7 +1415,7 @@
        "ALG-QUAD-GEOM-RELREV"
       ],
       [
-       "5x cm",
+       "(5 - x) cm",
        "ALG-QUAD-GEOM-RELREV"
       ],
       [

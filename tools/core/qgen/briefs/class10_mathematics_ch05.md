@@ -168,7 +168,7 @@ For a teacher to confirm from the printed book:
 - Easy tests: the standard form, why a is not zero, reading c, picking the quadratic equation, a use from the book's list.
 - Medium tests: 4x - 3x² + 2 = 0 in order, 3y² = 192, the value of k that removes the x² term, 7x = 2x².
 - Hard tests: (p² - 9)x² + (p + 3)x + 5 = 0, judging three students on 2x² - 50 = 0, judging the two forms of the marbles equation.
-- Named mistakes: AZERO, COEFF, SIGN, DEGREE, LOOKS, USE.
+- Named mistakes: AZERO, COEFF, SIGN, DEGREE, LOOKS, USE, SCALE (added in the back-check: thinks that multiplying every term by the same number, such as -1, makes a different equation).
 
 ### 5.2b Is it a quadratic equation? Simplify first, then look at the degree
 - Core idea: remove the brackets, take every term to one side and collect; the equation is quadratic only if an x² term is left and no higher power is left.
@@ -727,3 +727,22 @@ For a teacher to confirm from the printed book:
 - Medium tests: the friends' equation, whether their story is possible, the park's equation, whether the park is possible.
 - Hard tests: the friends with a product of 32, the areas possible for a perimeter of 80 m, judging the pole with a difference of 14 m.
 - Named mistakes: NOCHECK, CASE, SETUP, CALC, KEEPNEG, NOTASKED.
+
+## Back-check
+
+### Block A (11 Dec 2026): tag check 165 of 180, 8 options or tags changed (the blind solve was done when the block was written)
+- 5.1a q11 D: option "2025 cm³" (9² × 25, no named mistake gives it cleanly) replaced by "4761 cm³" (QUANTITY: the whole sheet, 23 cm, taken for the base, 9 × 23²). Check line changed to match.
+- 5.1a q12 B ("He is right, and the plot is 33 m long"): tag QUANTITY to COUNT. Like A, it accepts 2 m as the width on one side; the 33 m follows from that.
+- 5.2a q2 D: option "If a = 0 the whole equation becomes 0 = 0" (no named mistake) replaced by "It is not needed: with a = 0, bx + c = 0 is still a quadratic equation" (DEGREE).
+- 5.2a q8 A: option "k = 0" (only a weak link to "a must be positive") replaced by "k = 2 and every value of k below 2" (AZERO: thinks k - 2 must be positive).
+- 5.2a q12 B ("changing the signs changes the values of x that fit"): tag SIGN to the new named mistake SCALE; nothing is misread, the student thinks multiplying by -1 makes a new equation.
+- 5.2a q12 C: option "neither of them is in the form ax² + bx + c = 0" (no reason, no named mistake) replaced by "they are the same equation, but neither is quadratic, because x² has no number written in front of it" (LOOKS, description widened to name this).
+- 5.2b q3 B (3x² + 3x + 1 = 0): tag SIGN to CANCEL. It comes from adding the two sides, which CANCEL names.
+- 5.2d q1 C: option "5x cm" (reads "differ by" as "times"; no named mistake) replaced by "(5 - x) cm" (RELREV: the two numbers change places).
+- Description widened: 5.2a SIGN now also names forgetting the negative value (p² = 9 gives p = 3 only); this is 5.2a q10 B, where the agent said NONE.
+- Description widened: 5.2c BEFORE now names mixing up the amounts before and after the change; this is 5.2c q9 C ("Sridhar has 36 left after losing 5"), where the agent said MEANING. Tag kept.
+- Description widened: 5.2d TIME now names distance - speed; this is 5.2d q5 D ("480 - x"), where the agent said NONE. Tag kept: the answer space is small and every wrong time is a wrong rule for time.
+- Description widened: 5.2d RELREV now names the letter made to stand for the other measure; this is 5.2d q11 A (2y² + y - 528 = 0, y taken as the breadth), where the agent said NONE. Tag kept.
+- Kept: 5.2a q11 D ("quadratic only after an x term is added") stays AZERO, though the agent said LOOKS: D states a condition on b; Anil (A) carries LOOKS.
+- Kept: 5.2b q11 A (k = 0) stays LOOKS, though the agent said DEGREE: the student sees the left side vanish and stops without simplifying.
+- Kept: 5.2d q10 A (x² + 7x - 60 = 0) stays RELREV, though the agent said SIGN: the trap is keeping the earlier set-up (x the smaller side) when x is now the longer side; SIGN would fit too.
