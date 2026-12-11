@@ -53,9 +53,9 @@ Higher order 1, Multiple choice 1-7, a suggested project; no answers printed (pp
 | B | 4 | 8.3a | The Lewis-Kossel theory (1916), the octet and the octet rule, a rule not a law, helium's duplet (pp. 154-156) | 12 questions drafted |
 | B | 5 | 8.3b | Losing and gaining electrons by group: IA, IIA, IIIA, VIA, VIIA, VIIIA, the ions and their arrangements (pp. 154-155; MCQ 2) | 12 questions drafted |
 | B | 6 | 8.4a | Kossel's ionic bond, facts (i) to (v), the electrovalent bond, valency of metals and non-metals (pp. 156-157) | 12 questions drafted |
-| C | 7 | 8.4b | Forming NaCl, MgCl2, Na2O, AlCl3 (and CaO): electrons lost and gained, formulae (pp. 158-159; Application 1) | to do |
-| C | 8 | 8.4c | The ionic lattice: non-directional forces, NaCl's face-centred cubic lattice, coordination number 6 (p. 160) | to do |
-| C | 9 | 8.4d | Which atoms form cations and anions: size, ionisation potential, electron affinity, electronegativity; the 1.9 rule (pp. 160-161; MCQ 1; Application 2) | to do |
+| C | 7 | 8.4b | Forming NaCl, MgCl2, Na2O, AlCl3 (and CaO): electrons lost and gained, formulae (pp. 158-159; Application 1) | 12 questions drafted |
+| C | 8 | 8.4c | The ionic lattice: non-directional forces, NaCl's face-centred cubic lattice, coordination number 6 (p. 160) | 12 questions drafted |
+| C | 9 | 8.4d | Which atoms form cations and anions: size, ionisation potential, electron affinity, electronegativity; the 1.9 rule (pp. 160-161; MCQ 1; Application 2) | 12 questions drafted |
 | D | 10 | 8.5a | The covalent bond: sharing a pair, octet or duplet, F2, single bonds (pp. 161-162) | to do |
 | D | 11 | 8.5b | Double and triple bonds: O2 and N2 (p. 162) | to do |
 | D | 12 | 8.5c | CH4, NH3, H2O; covalency (pp. 163-164; MCQ 3, 5; Reflections 1; Higher order 1) | to do |
@@ -205,3 +205,65 @@ For a teacher (A PERSON MUST LOOK):
    (group I A); 8.3b q4 and q12 (the noble gases); 8.3b q2, q3 and q9 (the charges by group); 8.4a q4 and q11
    (chlorine's valency 1); 8.4a q1, q7 and q12 (transfer, neutral compound); and across blocks 8.2a q11 and 8.2b q11
    with 8.3a q11 (helium's 2).
+
+## Block C briefs
+
+Textbook facts used (pp. 158-161, 174-175): NaCl: Na(s) + 1/2 Cl2(g) gives NaCl(s); Na 2,8,1 ([Ne]3s1) loses one
+electron to Na+ 2,8 ([Ne]); Cl 2,8,7 ([Ne]3s2 3p5) gains one to Cl- 2,8,8 ([Ar]); MgCl2: Mg(s) + Cl2(g), one Mg
+loses two electrons (2,8,2 to 2,8), one to each of two Cl atoms; Na2O: two Na atoms each give one electron to one O
+(2,6 to 2,8, [Ne]); AlCl3: one Al loses three (2,8,3 to 2,8), one to each of three Cl atoms; electrostatic forces are
+non-directional, so a single Na+ is not paired with a single Cl-; each ion attracts a definite number of oppositely
+charged ions, depending on size and charge; ionic solids are orderly three-dimensional arrangements; NaCl has a
+face-centred cubic lattice, each Na+ surrounded by 6 Cl- and each Cl- by 6 Na+; coordination number: the number of
+oppositely charged ions surrounding a given ion, 6 for both in NaCl; metals lose electrons (metallic character,
+electropositivity) and form cations; non-metals such as O, F, Cl gain electrons (electronegativity) and form anions;
+cations from atoms of low ionisation potential, low electron affinity, large size and low electronegativity, anions
+from high, high, small and high; an ionic bond forms when the electronegativity difference is 1.9 or more;
+Application 1 (NaCl and CaO by electron transfer), Application 2 (atomic numbers 6, 11 and 17: which cannot form an
+ionic bond, which cannot form a covalent bond, which can form both), Multiple choice 1 (most electronegative of Na, O,
+Mg, Ca); no answers printed. Electronegativity values are taken from Table 9 of Chapter 7 (pp. 143-144: Li 1.0,
+Be 1.47, C 2.5, O 3.5, F 4.0, Cl 3.0) and Pauling's H 2.20.
+
+Core ideas and must-knows:
+- 8.4b: who gives electrons to whom, how many atoms of each, the formula, each ion's arrangement and noble gas, the
+  total electrons moved; CaO from Application 1.
+- 8.4c: non-directional forces, no separate pairs, 6 and 6 in NaCl's face-centred cubic lattice, the meaning of the
+  coordination number, what decides it.
+- 8.4d: electropositive metals and electronegative non-metals; the two lists of properties; the 1.9 rule with Table 9
+  values; MCQ 1; Application 2.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch08_blockC.json` (6 per topic), each with its
+detailed code and the Physical Science short code (CON, CALC).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 102 of 108; all 6 worked out:
+- 8.4b q8 "21" (DIR or TOTAL): now "6, as Al loses 3 and the Cl atoms gain 3" (TOTAL, description widened).
+- 8.4c q1 B and q5 B ("1"; PAIR or CN): the CN description no longer lists 1; PAIR now names a coordination number of 1.
+- 8.4c q3 B ("a long chain of pairs"; SHAPE or PAIR): now "separate Na+Cl- pairs, each a small molecule" (PAIR).
+- 8.4c q8 B (NONE): now "1; pairs are right, as the coordination number is the ion's charge of 1" (DEF).
+- 8.4d q3 A ("high electronegativity"; EN or METAL): now "a high electron affinity" (EN).
+- From the agents' notes: the elements of Application 2 are renamed P, Q, R (the options are lettered A to D); stray
+  "(Multiple choice 1)" and "(Application 1)" left the stems; 8.4c q12 says "surrounded most closely" as the book
+  does; four right options that stood out by length were evened out; 8.4c q8's right option now reads "1; but ...".
+- The 12 changed questions were solved and tagged again by a second pair of agents: 12 of 12; 35 of 36. The one
+  difference (8.4c q8 C, "12; each pair touches twelve others", CN or DEF) became "1; and in the book's lattice each
+  ion has 8" (CN), and 8.4b q8's "21" was replaced as above; these last two options were not sent out again. DEF's
+  description now also covers counting ions of its own charge only (8.4c q12 B).
+
+For a teacher (A PERSON MUST LOOK):
+1. The book treats MgCl2 and AlCl3 as ionic, made by electron transfer (pp. 158-159), while its own 1.9 rule would
+   call Mg-Cl and Al-Cl bonds covalent on the usual electronegativity values (about 1.8 and 1.5 apart). Table 9 prints
+   no value for Mg or Al, so no question puts the two side by side; a sharp student may ask.
+2. The 1.9 questions use Table 9 from Chapter 7 (Be is printed there as 1.47; most books give 1.57; the answers do not
+   change). The book gives no example pair for the 1.9 rule; every pair here is ours. 8.4d q11 (Be-Cl not ionic by the
+   rule) agrees with the book treating BeCl2 as a covalent molecule later in the chapter.
+3. No answers are printed for MCQ 1 (oxygen) or Application 2. The answer used for Application 2 is that 17
+   (chlorine) can form both kinds of bond (ionic in NaCl, covalent in Cl2); the book's answer to its other two parts
+   (6 cannot form an ionic bond, 11 cannot form a covalent bond) is not asked here.
+4. CaO (Application 1) and the element pairs in 8.4b q10 are ours to work out; the book works only NaCl, MgCl2, Na2O and
+   AlCl3.
+5. The lattice picture cannot be seen online; questions use only the text (face-centred cubic, 6 and 6). "Body-centred
+   cubic" appears only as a wrong option.
+6. Questions that show each other's answers must not share a quiz: 8.4b q2, q9 and q10 (formulae); 8.4b q3, q5 and q12
+   (Na2O); 8.4b q4, q8 and q9 (AlCl3); 8.4b q6 and q11 (MgCl2); 8.4c q1, q5, q10 and q11 (6 and 6); 8.4c q2 and q12
+   (the definition); 8.4c q4, q8 and q9 (non-directional); 8.4d q1, q5 and q9 (the property lists); 8.4d q2, q6, q7, q8
+   and q11 (the 1.9 rule); 8.4d q4 and q12 (oxygen).
