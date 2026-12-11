@@ -249,3 +249,20 @@ For a teacher to confirm from the printed book:
 6. Every name in the questions (Ravi, Lata, Kiran) is ours; Shankar is the book's.
 7. Two questions in 9.4.1c (items 4 and 8) both have the answer 57 cm²; keep them apart in one quiz if that matters.
 
+
+## Back-check
+
+### Block A (11 Dec 2026): tag check 119 of 144, 9 options or tags changed (the blind solve was done when the block was written)
+- 9.1.1a q2 D: option "non-intersecting line" (for a line with two common points; no named mistake leads to it) replaced by "diameter" (CHORD: the secant taken for a diameter). Key unchanged (C, secant).
+- 9.1.1a q3 D ("chord" for the common point): tag CHORD to CONTACT. CONTACT names a chord as a wrong name for the point of contact.
+- 9.1.1a q6 C ("l is a secant" for a line with no common point): tag SECTAN to NONE. SECTAN is about one and two common points; NONE now names calling a line that misses the circle a secant.
+- 9.1.1a q10 B: option "l is 6 cm from O, so AB must be shorter than the diameter" (no named mistake leads to it) replaced by "l is a secant, but AB is not a diameter: a diameter is not a chord" (CHORD). Key unchanged (D).
+- 9.2a q8 D: option "They are the same line, since both touch the circle on AB" (no clear mistake) replaced by "They are both the line AB, which touches the circle at A and at B" (LIMIT: the secant AB taken for the tangent). Key unchanged (A).
+- 9.2a q12 C ("the chord at 2 cm is the longest, nearest to the tangent"): tag LIMIT to CHORDLEN. It is chords getting shorter towards the centre, which CHORDLEN names.
+- 9.2b q4 B and C: options "The radius is half of the diameter" and "Angles on a straight line add to 180°" (true facts that no named mistake leads to) replaced by "Every point of XY is at the same distance from O as P" (PROOF: OQ = OP) and "Any line through the end of a radius is perpendicular to it" (CONV). Key unchanged (D).
+- 9.2b q7 C: option "35°" (the given angle copied; no named mistake leads to it) replaced by "90°" (ANGLE: the right angle put at O instead of at P). Key unchanged (A, 55°).
+- Descriptions widened, tags kept where the agent said NONE: 9.1.1a CHORD now names calling a tangent or any whole line a chord (q1 C, q6 D, q7 B); 9.1.1a NONE now names calling a tangent a non-intersecting line (q1 D, q7 C); 9.1.1a DIST now names putting "distance equal to the radius" on the wrong side (q11 C, "a line 4 cm away misses the circle"); 9.2a COUNT now names "no tangent at a point" (q1 C); 9.2a LIMIT now names turning the tangent lifting it off the circle (q6 D); 9.2a PAR now names not seeing that parallel tangents touch at the ends of a diameter (q8 C, q9 A); 9.2b CONV now names "every line through a point of the circle is a secant" (q9 A).
+- 9.1.1a q4 A ("only 1 or 2"): tag NONE kept, though the agent said FOURTH. The missing case is the line that misses the circle, which NONE names; FOURTH's description is now sharpened to forgetting the tangent case (q4 B) or three points (q4 C).
+- 9.2b q8 A (50°) and q11 A (60°): tag ANGLE kept, though the agent said NONE. Both come from treating the radius as lying along the tangent, so the given tangent-chord angle is copied as the radius-chord angle (q11: then 180 - 60 - 60 = 60). ANGLE's description now says so.
+- 9.2b q10 A ("OQ > OP, so Q is outside and l is a tangent"): tag PROOF kept, though the agent said CONV. It turns the proof's step round (one point outside taken as enough); PROOF's description now names that, and q10 B is the plain CONV slip.
+- 9.2.2a q10 C (60/7 cm): tag HYP kept, though the agent said ADD. (r + 7)² = 13² + r² makes the tangent, written in terms of the radius, the hypotenuse; ADD is kept for adding the two known squares (q4 D, q8 D). Both descriptions are now sharpened to say this.

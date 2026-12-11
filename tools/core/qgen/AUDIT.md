@@ -56,7 +56,7 @@ so the run does both checks on it; on every other block it does the tag check on
 | Mathematics | 8 Similar Triangles | E | `class10_mathematics_ch08_blockE.json` | 36 | 108 | tags | checked (tags 96 of 108 agree; 9 fixed) |
 | Mathematics | 8 Similar Triangles | F | `class10_mathematics_ch08_blockF.json` | 48 | 144 | tags | checked (tags 136 of 144 agree; 7 fixed) |
 | Mathematics | 8 Similar Triangles | G | `class10_mathematics_ch08_blockG.json` | 36 | 108 | tags | checked (tags 99 of 108 agree; 5 fixed) |
-| Mathematics | 9 Tangents and Secants to a Circle | A | `class10_mathematics_ch09_blockA.json` | 48 | 144 | tags | to do |
+| Mathematics | 9 Tangents and Secants to a Circle | A | `class10_mathematics_ch09_blockA.json` | 48 | 144 | tags | checked (tags 119 of 144 agree; 9 fixed) |
 | Mathematics | 9 Tangents and Secants to a Circle | B | `class10_mathematics_ch09_blockB.json` | 48 | 144 | tags | to do |
 | Mathematics | 9 Tangents and Secants to a Circle | C | `class10_mathematics_ch09_blockC.json` | 36 | 108 | tags | to do |
 | Mathematics | 9 Tangents and Secants to a Circle | D | `class10_mathematics_ch09_blockD.json` | 48 | 144 | tags | to do |
@@ -75,6 +75,7 @@ so the run does both checks on it; on every other block it does the tag check on
 
 ## Run log (newest first; one line per block: date, block, results, what was fixed, anything a person must look at)
 
+- 2026-12-11: Maths Ch 9 Block A. Tag check 119 of 144; 9 options or tags changed: 3 tags corrected, 6 options replaced (9.1.1a q2, q10; 9.2a q8; 9.2b q4 (two), q7; keys unchanged); 12 descriptions widened or sharpened; 5 tags kept with reasons. Nothing for a person beyond the usual teacher review.
 - 2026-12-11: Maths Ch 8 Block G. Tag check 99 of 108; 5 tags corrected; 3 descriptions widened; 4 tags kept with reasons. Chapter 8 is now fully back-checked. Nothing for a person beyond the usual teacher review.
 - 2026-12-11: Maths Ch 8 Block F. Tag check 136 of 144; 7 options or tags changed: 4 tags corrected, 3 options replaced (8.6b q6, 8.6d q5, 8.6d q6; keys unchanged); 1 description widened; 1 tag kept with a reason. Nothing for a person beyond the usual teacher review.
 - 2026-12-11: Maths Ch 8 Block E. Tag check 96 of 108; 9 options or tags changed: 6 tags corrected (3 to a new named mistake 8.5b WHYSIM), 3 options replaced (8.5c q1, q5, q11; keys unchanged); 3 descriptions widened or sharpened; 1 tag kept with a reason. Nothing for a person beyond the usual teacher review.
