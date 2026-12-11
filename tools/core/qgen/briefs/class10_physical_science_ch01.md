@@ -42,9 +42,9 @@ Application of concepts item 2 is printed "The magnification product by a mirror
 | A | 2 | 1.1b | Pole, centre of curvature, radius of curvature and principal axis (p. 3; Reflections on concepts item 5) | 12 questions drafted |
 | A | 3 | 1.2a | Focus and focal length of a concave mirror; R = 2f (Activity 2; pp. 3-5) | 12 questions drafted |
 | A | 4 | 1.2b | The focus of a convex mirror: parallel rays spread out and seem to come from F (p. 5; Think and discuss) | 12 questions drafted |
-| B | 5 | 1.3a | Lab Activity and Table 2, real images: object beyond C, at C, between F and C (pp. 5-6; Reflections item 1; MCQ 1, 2) | to do |
-| B | 6 | 1.3b | Object at F, between F and P, and at infinity; real and virtual images; the screen (Table 2; Reflections items 3, 4, 6; MCQ 3) | to do |
-| B | 7 | 1.4a | Rules for rays on a concave mirror: parallel ray, ray through F, ray through C, ray to the pole (pp. 6-8; Application item 4) | to do |
+| B | 5 | 1.3a | Lab Activity and Table 2, real images: object beyond C, at C, between F and C (pp. 5-6; Reflections item 1; MCQ 1, 2) | 12 questions drafted |
+| B | 6 | 1.3b | Object at F, between F and P, and at infinity; real and virtual images; the screen (Table 2; Reflections items 3, 4, 6; MCQ 3) | 12 questions drafted |
+| B | 7 | 1.4a | Rules for rays on a concave mirror: parallel ray, ray through F, ray through C, ray to the pole (pp. 6-8; Application item 4) | 12 questions drafted |
 | C | 8 | 1.4b | Locating an image with two rays: object beyond C, between F and P, at C, at F (pp. 7-10; Application item 5; HOT item 2) | to do |
 | C | 9 | 1.5a | Rules for rays on a convex mirror and its image: erect, diminished, virtual, between P and F (pp. 11-12; MCQ 5, 6; Application item 6) | to do |
 | C | 10 | 1.9a | Uses of concave and convex mirrors: shaving and dentists' mirrors, dish antennas, the solar cooker, parabolic headlights, rear-view mirrors (pp. 10, 15-16; Reflections item 2; Application item 3) | to do |
@@ -114,3 +114,60 @@ For a teacher to confirm from the printed book:
 5. 1.1a questions 10 and 12 and 1.1b question 11 need a little geometry (alternate angles, a radius at right angles to
    the tangent: p. 3). Hold them back if the class has not met that.
 6. "Hollow glass sphere of radius 20 cm" (1.1b question 4) ignores the thickness of the glass.
+
+## Block B briefs
+
+Textbook facts used (pp. 5-10, 16-17): the Lab Activity (candle moved from 10 cm to 80 cm; the flame kept above the
+axis and the paper below it; positions with no image on the screen to be noted; "did you get any positions where you
+could not get an image on the screen?"); Table 2 (between mirror and F: enlarged, erect, behind the mirror, virtual;
+at F: image at infinity; between F and C: enlarged, inverted, beyond C, real; at C: same size, inverted, at C, real;
+beyond C: diminished, inverted, between F and C, real; at infinity: at the focus, real) (pp. 5-6); at least two rays
+from the same point are needed and the image is sharp only where they meet (pp. 7-8); R1 a parallel ray goes through
+F, R2 a ray through F comes out parallel, R3 a ray through C comes back along its path, and for the ray to the pole
+the principal axis is the normal (pp. 7-8); the base of an object standing on the axis has its image on the axis
+(p. 9); object between F and P: the reflected rays spread out, no sharp image on any screen, the image is seen in the
+mirror, erect, enlarged, virtual (pp. 9-10); object at C: image at C, inverted, same size (p. 10); real image = rays
+really meet, can be caught on a screen; virtual image = rays only extended backwards, cannot be caught (pp. 16-17).
+
+Core ideas and must-knows:
+- 1.3a: the three real cases of Table 2 and their sizes; real images of a concave mirror are inverted; C is at 2f, so
+  "between F and C" means between f and 2f; an object at C has its image at C (the least distance between a real
+  object and its real image is 0, MCQ item 9; HOT item 2).
+- 1.3b: an object inside F gives a virtual, erect, enlarged image behind the mirror; an object at F sends the image
+  to infinity; a far object gives a real image at F; real or virtual is decided by whether the rays really meet, never
+  by size; only real images are caught on the paper.
+- 1.4a: the four rays and where each goes; two rays are needed; the image point is where they meet, not where one of
+  them crosses the axis.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch01_blockB.json` (5 for each topic), each with its
+detailed code and the Physical Science short code.
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 93 of 108; all 15 worked out:
+- Nine options had no fitting mistake (NONE). Four mistake descriptions were widened to say what the options show:
+  the swap of Table 2 rows (the position can be swapped without the size), the cases at and near F (an object at F
+  thought to give a virtual image; an object just inside F treated as at F), the ray through F (sent back along its
+  path) and the ray to the pole (sent through F or parallel). Three options were rewritten so each carries one mistake
+  (1.3a question 1 now asks erect or inverted; 1.3a question 7, 1.4a question 4).
+- Three options were tagged differently (1.3b question 3, 1.4a questions 2, 3 and 9); the option or the tag was
+  changed so one mistake fits.
+- Four options carried two mistakes at once (1.4a questions 7, 11, 12) and were rewritten.
+- Give-aways the solver found were fixed: the right options of 1.3b questions 8 and 11 and 1.4a question 8 were the
+  only long ones and were shortened.
+The whole block was then tagged again by a third agent: 108 of 108. Its two points were fixed: the "wrong place for C"
+mistake now also covers C taken at 2R (1.3a question 12), and 1.3b question 12's option "at 40 cm" (outside the range
+in the question) was replaced by "at 20 cm the image moves in front of the mirror". That one new option was tagged by
+us only (the virtual image put in front of the mirror; no other mistake on the list fits).
+Kept with a reason: 1.4a question 10's right answer is the only option off the axis (15 cm, 1 cm below it); the wrong
+options are the points where single rays cross the axis, which is the mistake being tested. 1.4a questions 3 and 9
+have three wrong options with the same mistake: the ray through C (or through F) has only a few possible wrong paths.
+
+For a teacher to confirm from the printed book:
+1. Table 2's columns are not cleanly lined up in the online copy; the rows used are the ones above. The size of the
+   sun's image (object at infinity) is not readable and is not asked.
+2. The book does not print the concave-mirror Rule 3 word for word in the online copy; it is read from the figure
+   text and the convex-mirror Rule 3 (p. 11) as "a ray through C comes back along its own path".
+3. 1.3a question 9 and 1.4a question 10 have checks that use the mirror formula (p. 13) only to confirm the
+   numbers; the questions themselves need only Table 2 or a scale drawing. 1.4a question 10 needs a careful drawing to
+   scale (or the formula) and may be held back until the formula is taught.
+4. 1.3b question 9 counts "at F" as a position with no image on the screen, following Table 2 (image at infinity).
+5. Every number in Block B is ours; the MCQ items 1, 2, 3 and 9 and HOT item 2 are the book's.
