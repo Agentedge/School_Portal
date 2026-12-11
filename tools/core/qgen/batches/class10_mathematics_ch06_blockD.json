@@ -116,7 +116,7 @@
       ],
       [
        "a = 70, S₁₂ = 642",
-       "ALG-AP-FIND-SIGN"
+       "ALG-AP-FIND-ALG"
       ],
       [
        "a = 4, S₁₂ = 492",
@@ -320,7 +320,7 @@
       ],
       [
        "n² + n",
-       "ALG-AP-FIND-ALG"
+       "ALG-AP-FIND-NMINUS"
       ]
      ]
     },
@@ -407,7 +407,7 @@
        "ALG-AP-SDIFF-NN"
       ],
       [
-       "n²",
+       "n²/2",
        "ALG-AP-SDIFF-NN"
       ]
      ]
@@ -696,7 +696,7 @@
     {
      "code": "ALG-AP-SWORD-TERMVSSUM",
      "short": "CON",
-     "text": "Gives one year's (one prize's, one row's) amount when the total is asked, or the other way round"
+     "text": "Gives one year's (one prize's, one row's) amount when the total is asked, or the other way round, or multiplies one year's amount by the number of years as if every year were the same"
     },
     {
      "code": "ALG-AP-SWORD-TIMES",
@@ -735,15 +735,15 @@
      "b": "Apply",
      "q": "Exercise 6.3 item 10: ₹700 is to be given as seven cash prizes, each prize ₹20 less than the one before it. What is the first (largest) prize?",
      "hint": "S₇ = 7/2 [2a + 6 × (-20)] = 700, so 2a - 120 = 200.",
-     "check": "7*(2*160 - 6*20)//2 == 700 and 7*(2*40 + 6*20)//2 == 700 and 700//7 == 100 and 7*(2*110 - 6*20) == 700",
+     "check": "7*(2*160 - 6*20)//2 == 700 and 7*(2*40 + 6*20)//2 == 700 and 7*(2*170 - 7*20)//2 == 700 and 7*(2*110 - 6*20) == 700",
      "opts": [
       [
        "₹40",
        "ALG-AP-SWORD-DSIGN"
       ],
       [
-       "₹100",
-       "ALG-AP-SWORD-TERMVSSUM"
+       "₹170",
+       "ALG-AP-SWORD-FIRSTSTEP"
       ],
       [
        "₹110",
