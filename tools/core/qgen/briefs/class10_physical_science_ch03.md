@@ -86,9 +86,9 @@ items 1, 2, 3 and 8 (indicator colours) need these and are not used.
 | C | 10 | 3.3d | Dissolving acids and bases gives out heat; acid into water, never water into acid; dilution (Activity 9; Reflections item 1) | 12 questions drafted |
 | C | 11 | 3.4a | Strong and weak acids and bases: more or fewer ions (Activity 10; Application item 5); universal indicator (p. 43) | 12 questions drafted |
 | C | 12 | 3.4b | The pH scale: 0 to 14, 7 neutral, H3O+ and OH- as pH changes, "Potenz", Sorensen (pp. 44-46) | 12 questions drafted |
-| D | 13 | 3.4c | Reading pH values: classifying solutions as strongly or weakly acidic or alkaline (Application item 1; MCQ 4) | to do |
-| D | 14 | 3.5a | pH and living things: the narrow range, acid rain below 5.6, tooth decay below 5.5 (pp. 46-47; Reflections item 4; Application item 2) | to do |
-| D | 15 | 3.5b | Stomach acid and antacids, the pH of soil, bee and nettle stings (pp. 47-48; Activities 12, 13; Higher Order item 1) | to do |
+| D | 13 | 3.4c | Reading pH values: classifying solutions as strongly or weakly acidic or alkaline (Application item 1; MCQ 4) | 12 questions drafted |
+| D | 14 | 3.5a | pH and living things: the narrow range, acid rain below 5.6, tooth decay below 5.5 (pp. 46-47; Reflections item 4; Application item 2) | 12 questions drafted |
+| D | 15 | 3.5b | Stomach acid and antacids, the pH of soil, bee and nettle stings (pp. 47-48; Activities 12, 13; Higher Order item 1) | 12 questions drafted |
 | E | 16 | 3.6a | Salts and families of salts; the acid and base a salt comes from (p. 48; Activity 14) | to do |
 | E | 17 | 3.6b | The pH of salt solutions: strong and weak parents (pp. 48-49; Activity 15) | to do |
 | E | 18 | 3.7a | Common salt and rock salt; the chlor-alkali process and the uses of its products (pp. 49-50) | to do |
@@ -289,3 +289,76 @@ For a teacher to confirm from the printed book:
    question 11 with question 2, questions 6 and 10 with question 3; 3.4a question 6 with question 1, question 11 with
    question 3, question 5 with question 2, questions 5, 9 and 12 (the magnesium ribbons), questions 4 and 8; 3.4b
    question 12 with question 7, question 11 with questions 1 and 2.
+
+## Block D briefs
+
+Textbook facts used (pp. 33, 37, 39, 43-48, 54-55): acids turn blue litmus red, bases turn red litmus blue, litmus is
+purple in a neutral solution (p. 33); carbonates and hydrogen carbonates react with acids (p. 37); metal oxides are
+basic (p. 39); universal indicator gives a pH value; pH 7 neutral, below 7 acidic, above 7 basic, from 7 to 14 the H3O+
+falls and the OH- rises (pp. 43-44); Importance of pH in everyday life: living organisms survive only in a narrow range
+of pH; rain with pH below 5.6 is acid rain, it lowers the pH of river water and makes the survival of aquatic life
+difficult (p. 46); tooth decay starts when the pH in the mouth falls below 5.5; tooth enamel, calcium phosphate, is the
+hardest substance in the body and is corroded below pH 5.5; bacteria in the mouth produce acids from sugar and food
+particles left after eating; cleaning the mouth after eating prevents this; toothpastes are generally basic and
+neutralize the acid (pp. 46-47); the stomach produces hydrochloric acid, which helps digestion; in indigestion it
+produces too much acid, causing pain and irritation; antacids, bases such as magnesium hydroxide (milk of magnesia),
+neutralize the excess; Activity 12: dilute HCl with 2-3 drops of methyl orange, then antacid powder, the colour
+changes (p. 47); plants need a particular pH range of soil; Activity 13: about 2 g of soil, 5 ml of water, shake,
+filter, test the filtrate with universal indicator paper; Think and discuss: when would a farmer treat soil with
+quicklime or calcium carbonate (pp. 47-48); a bee sting leaves an acid, a mild base such as baking soda gives relief;
+the stinging hairs of nettle inject methanoic acid; rubbing with the leaf of the dock plant, which often grows beside
+the nettle (p. 48); Application item 1 (A 4, B 1, C 11, D 7, E 9, to be classed as neutral, strongly alkaline,
+strongly acidic, weakly acidic, weakly alkaline), Application item 2, Reflections item 4, Higher Order item 1 (fresh
+milk pH 6.6), multiple choice item 4 (red litmus turns blue: pH 1, 4, 5 or 10) (pp. 54-55).
+
+Core ideas and must-knows:
+- 3.4c: read a pH value as acidic, neutral or alkaline, and, within one side, the value further from 7 as the stronger
+  (Application item 1: pH 1 strongly acidic, pH 4 weakly acidic, pH 9 weakly alkaline, pH 11 strongly alkaline); link
+  litmus to the side of 7 (red litmus turns blue only above 7, so pH 10 in MCQ 4); litmus tells only the side, a pH
+  value also tells the strength.
+- 3.5a: living things need a narrow pH range; acid rain is rain below pH 5.6 and lowers a river's pH; tooth decay starts
+  below pH 5.5, where the enamel (calcium phosphate) is corroded; the acid comes from bacteria breaking down sugar and
+  food left in the mouth; basic toothpaste neutralizes it.
+- 3.5b: the stomach's hydrochloric acid helps digestion; indigestion is too much acid, an antacid (a mild base) neutralizes
+  the excess (Activity 12); soil is tested by shaking with water, filtering and using universal indicator paper
+  (Activity 13); quicklime or calcium carbonate is for soil that is too acidic; a bee sting (acid) is eased by baking
+  soda; the nettle injects methanoic acid and dock leaves are rubbed on it; milk (pH 6.6) turning into sour curd becomes
+  more acidic, so its pH falls.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch03_blockD.json` (5 for 3.4c, 6 for 3.5a, 6 for
+3.5b), each with its detailed code and the Physical Science short code.
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 105 of 108; all 3 worked out:
+3.4c question 10 D ("litmus cannot be linked to a pH value") had no mistake and now says a pH 9 solution turns blue
+litmus red (LITMUS); 3.4c question 9 was rebuilt because its stem gave the answer away, and its option C now carries its
+own litmus reason; 3.5a question 9 C (a basic toothpaste corrodes enamel) was retagged TOOTH. The agents' other points
+were fixed: SOURCE no longer names the toothpaste (toothpaste as the acid is PASTE, so 3.5a question 8 B is PASTE and
+3.5a question 11 C now blames the enamel); LITMUS now says the student knows the side of 7, so an option that reasons
+from "above 7" (3.4c question 12 B) is SIDE; 3.5b question 4 D no longer contradicts its stem; the right options of 3.4c
+question 12 and 3.5a questions 10 and 11 were shortened; the answer letters were reshuffled, because all three topics had
+the same pattern. The whole block was then solved and tagged again by a third agent: 36 of 36 and 108 of 108. After
+that, only the wording of two descriptions and three wrong options was evened out; no tag or key changed.
+
+Kept as they are, with reasons: 3.4c question 2 is the book's multiple choice item 4 with its own options, so three
+wrong options share LITMUS; 3.5b question 9 C ("the nettle injects a base, so acidic dock leaves neutralize it") is
+tagged STING, the first wrong step; several 3.5b questions have three wrong options on one mistake, because the topic's
+facts allow only one way to go wrong there (the contract allows reuse).
+
+For a teacher to confirm from the printed book:
+1. The book prints no answer for Application item 1. "The value further from 7 is the stronger" is worked out from the
+   item itself (five classes for five values) and from "from 7 to 14 the OH- rises"; the book does not say in words
+   that pH 1 is more strongly acidic than pH 4. 3.4c uses only the values 1, 4, 7, 9 and 11, plus 2 and 12 in one
+   litmus question.
+2. The online copy is cut off in the middle of the sentence on bacteria in the mouth; "bacteria break down sugar and
+   food particles left after eating to make acid" is read from the notes on the next part of the page.
+3. The reading notes say the dock leaves are basic; a teacher should check that the printed page says so (3.5b
+   question 9).
+4. The book gives no answer to the quicklime Think and discuss item or to Higher Order item 1. "For soil that is too
+   acidic" is worked out from metal oxides being basic and carbonates reacting with acids; "the pH of curd is below 6.6"
+   is worked out from "acids are sour". The book does not say which pH plants prefer, so no question asks it.
+5. The book does not print the colours of methyl orange, so 3.5b question 6 asks only why the colour changes.
+6. Several questions show each other's answers and should not be served in the same quiz: 3.4c question 6 with
+   questions 1, 3, 7, 8 and 11, question 8 with question 1, question 9 with question 1; 3.5a question 12 with questions 1
+   and 2, question 8 with question 2, questions 6 and 10 with question 4, question 11 with question 3; 3.5b questions 11
+   and 12 with question 7, question 12 with question 4, question 9 with question 3, question 5 with question 8.
+
