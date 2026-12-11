@@ -77,7 +77,7 @@
       ],
       [
        "33",
-       "ALG-AP-COUNT-DIGITS"
+       "ALG-AP-COUNT-DIVRANGE"
       ],
       [
        "30",
@@ -243,7 +243,7 @@
      "b": "Analyze",
      "q": "Which working gives the number of terms of the AP 4, 7, 10, ..., 61?",
      "hint": "Steps from 4 to 61, then one more for the first term.",
-     "check": "(61 - 4)/3 + 1 == 20 and (61 - 4)/3 == 19 and isclose((61 + 4)/3 + 1, 68/3)",
+     "check": "(61 - 4)/3 + 1 == 20 and (61 - 4)/3 == 19 and (61 - 1)/3 + 1 == 21",
      "opts": [
       [
        "(61 - 4) ÷ 3 = 19",
@@ -258,8 +258,8 @@
        "ALG-AP-COUNT-DIVRANGE"
       ],
       [
-       "(61 + 4) ÷ 3 + 1, about 23",
-       "ALG-AP-COUNT-SIGNC"
+       "(61 - 1) ÷ 3 + 1 = 21",
+       "ALG-AP-COUNT-ENDS"
       ]
      ]
     },
@@ -326,7 +326,7 @@
       ],
       [
        "57",
-       "ALG-AP-COUNT-DIGITS"
+       "ALG-AP-COUNT-DIVRANGE"
       ],
       [
        "60",
@@ -358,7 +358,7 @@
     {
      "code": "ALG-AP-END-REVD",
      "short": "SE",
-     "text": "Counts back from the last term but adds d instead of taking it away"
+     "text": "Goes the wrong way along the AP: counts back from the last term (or its position) but adds d (or the steps) instead of taking them away"
     },
     {
      "code": "ALG-AP-END-COUNTN",
@@ -391,8 +391,8 @@
        "ALG-AP-END-FRONT"
       ],
       [
-       "The 16th",
-       "ALG-AP-END-POS"
+       "The 35th",
+       "ALG-AP-END-REVD"
       ]
      ]
     },
@@ -453,8 +453,8 @@
      "hint": "Count back: the 25th term is the 1st from the end, the 24th is the 2nd from the end, ...",
      "opts": [
       [
-       "Because the 14th term is negative",
-       "ALG-AP-END-REVD"
+       "It should be the 14th: the book is wrong, since 25 - 11 = 14",
+       "ALG-AP-END-POS"
       ],
       [
        "Because the 11th term from the end is just the 11th term",
@@ -525,7 +525,7 @@
      "b": "Apply",
      "q": "The AP 3, 8, 13, ..., 253 has 51 terms. Its 20th term from the end is which term from the start, and what is it?",
      "hint": "51 - 20 + 1 = 32.",
-     "check": "(253 - 3)//5 + 1 == 51 and 3 + 31*5 == 158 and 3 + 30*5 == 153 and 3 + 19*5 == 98 and 3 + 32*5 == 163",
+     "check": "(253 - 3)//5 + 1 == 51 and 3 + 31*5 == 158 and 3 + 30*5 == 153 and 3 + 19*5 == 98 and 253 + 19*5 == 348",
      "opts": [
       [
        "The 31st term, 153",
@@ -540,8 +540,8 @@
        null
       ],
       [
-       "The 33rd term, 163",
-       "ALG-AP-END-COUNTN"
+       "The 32nd term, 348",
+       "ALG-AP-END-REVD"
       ]
      ]
     },
@@ -650,7 +650,7 @@
      "b": "Analyze",
      "q": "An AP has 40 terms. Its first term is 6 and its 10th term from the end is 96. What is the common difference?",
      "hint": "The 10th term from the end is the 31st term: 6 + 30d.",
-     "check": "6 + 30*3 == 96 and 6 + 9*10 == 96 and isclose(90/29, 3.103448275862069) and isclose(90/31, 2.903225806451613)",
+     "check": "6 + 30*3 == 96 and 6 + 9*10 == 96 and isclose(90/29, 3.103448275862069) and 6 - 30*(-3) == 96",
      "opts": [
       [
        "10",
@@ -665,8 +665,8 @@
        "ALG-AP-END-POS"
       ],
       [
-       "90/31",
-       "ALG-AP-END-REVSTEPS"
+       "-3",
+       "ALG-AP-END-REVD"
       ]
      ]
     }
@@ -821,7 +821,7 @@
      "hint": "On what amount is the interest worked out each year?",
      "opts": [
       [
-       "Because interest always grows",
+       "Because the total interest stays ₹80 every year",
        "ALG-AP-WORD-SIMPLE"
       ],
       [
@@ -833,7 +833,7 @@
        null
       ],
       [
-       "Because the rate 8 is a whole number",
+       "Because ₹8 is added each year",
        "ALG-AP-WORD-RATE"
       ]
      ]
@@ -880,7 +880,7 @@
       ],
       [
        "₹5800",
-       "ALG-AP-WORD-ROWS"
+       "ALG-AP-WORD-YEARN"
       ],
       [
        "₹33000, all six years together",

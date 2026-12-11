@@ -578,3 +578,16 @@ For a teacher to confirm from the printed book:
 - Description widened: 6.2e COMPOUND now names taking 5% of what is left in place of 5% of the loan; this is 6.2e q6 B (0.95), where the agent said NONE. Tag kept.
 - Kept: 6.3a q3 C (41) stays DREAD, though the agent said SIGND: it is d = 5 - 1 = 4, earlier term minus later; losing the minus of -4 gives it too.
 - Kept: 6.3a q10 B (-67) stays NMINUS, though the agent said NONE: a + nd used at both steps gives d = -36/10 = -3.6 and a₂₀ = 5 + 20 × (-3.6) = -67.
+
+### Block C (11 Dec 2026): tag check 169 of 180, 10 options or tags changed (the blind solve was done when the block was written)
+- 6.3d q2 B (33): tag DIGITS to DIVRANGE. It is 99 ÷ 3, the largest number divided by d, which DIVRANGE names.
+- 6.3d q12 B (57): tag DIGITS to DIVRANGE. It is 90 - 33, with 33 from 99 ÷ 3.
+- 6.3f q7 C (₹5800): tag ROWS to YEARN. It takes 2000 as year 5 (1995 + 5), the calendar year mixed up with the term number.
+- 6.3d q9 D: option "(61 + 4) ÷ 3 + 1, about 23" (no named mistake) replaced by "(61 - 1) ÷ 3 + 1 = 21" (ENDS: the first number taken as 1). Check line changed to match.
+- 6.3e q1 D: option "The 16th" (no named mistake gives it) replaced by "The 35th" (REVD: 25 + 11 - 1, counting on in place of back).
+- 6.3e q4 A: option "Because the 14th term is negative" (no named mistake) replaced by "It should be the 14th: the book is wrong, since 25 - 11 = 14" (POS).
+- 6.3e q7 D: option "The 33rd term, 163" (no named mistake gives the 33rd) replaced by "The 32nd term, 348" (REVD: 253 + 19 × 5). Check line changed to match.
+- 6.3e q12 D: option "90/31" (no named mistake gives the 32nd term) replaced by "-3" (REVD: 6 - 30d = 96, going the wrong way along the AP). REVD's description now names this. Check line changed to match.
+- 6.3f q5 A: option "Because interest always grows" (no named mistake) replaced by "Because the total interest stays ₹80 every year" (SIMPLE).
+- 6.3f q5 D: option "Because the rate 8 is a whole number" (no named mistake) replaced by "Because ₹8 is added each year" (RATE: 8% of 1000 read as 8).
+- Kept: 6.3e q8 A (74) stays POS, though the agent said REVSTEPS: it is the 30 - 5 = 25th term, 2 + 24 × 3; l - 5d = 89 - 15 gives the same 74.
