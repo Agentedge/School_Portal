@@ -56,9 +56,9 @@ items are printed. Answers printed only for Application item 4 (1 T).
 | C | 8 | 10.3a | The force on a moving charge: Activity 7 (the television), F = qvB, F = qvB sin(theta), zero along the field (pp. 217-218) | 12 questions drafted |
 | C | 9 | 10.3b | The right-hand rule for the force on positive and negative charges (pp. 218-219) | 12 questions drafted |
 | C | 10 | 10.3c | A charge moving at right angles to the field goes in a circle: Example 1, r = mv/qB, T = 2 pi m/qB (p. 219) | 12 questions drafted |
-| D | 11 | 10.3d | The force on a current-carrying wire: F = ILB, F = ILB sin(theta), Application item 4, Multiple choice items 3, 4 and 6 (pp. 220-221) | to do |
-| D | 12 | 10.3e | Activity 8: the wire between the poles of a horseshoe magnet, reversing, why it moves (pp. 221-222) | to do |
-| D | 13 | 10.4a | The electric motor: the couple, brushes and rings, energy change, Fleming's left-hand rule (Multiple choice item 1) (pp. 222-224) | to do |
+| D | 11 | 10.3d | The force on a current-carrying wire: F = ILB, F = ILB sin(theta), Application item 4, Multiple choice items 3, 4 and 6 (pp. 220-221) | 12 questions drafted |
+| D | 12 | 10.3e | Activity 8: the wire between the poles of a horseshoe magnet, reversing, why it moves (pp. 221-222) | 12 questions drafted |
+| D | 13 | 10.4a | The electric motor: the couple, brushes and rings, energy change, Fleming's left-hand rule (Multiple choice item 1) (pp. 222-224) | 12 questions drafted |
 | E | 14 | 10.5a | Electromagnetic induction: Activity 9, relative motion of magnet and coil (p. 224) | to do |
 | E | 15 | 10.5b | Faraday's law: emf = change in flux / time, N turns, Example 1 (pp. 225, 229) | to do |
 | E | 16 | 10.5c | Lenz's law and the energy argument (p. 226) | to do |
@@ -281,3 +281,85 @@ For a teacher (A PERSON MUST LOOK):
    (east and north give up, reversed for an electron); 10.3b q1 and q9 (the rules); 10.3c q2, q3 and q11 (qvB = mv^2/r
    and r = mv/(qB) are printed in q11); 10.3c q4, q6, q7, q9 and q10 (what T depends on); 10.3c q8 and q12 (the same
    particle).
+
+## Block D briefs
+
+Textbook facts used (pp. 220-224, 234-236): the force on a current-carrying wire: a wire of length L lies at right
+angles to a field B; the force on one charge is qvB; the charge Q in the field feels F = QvB; the time to cross the
+field is t = L/v, so v = L/t and F = QLB/t = (Q/t)LB; Q/t is the current I, so F = ILB, which "holds well only when
+direction of electric current is perpendicular to magnetic field"; at an angle theta between the current and the field,
+F = ILB sin(theta); no force on a wire parallel to the field; the direction by the right-hand rule. Activity 8: a copper
+wire stretched through two split wooden sticks on a plank, a 3 V battery and a switch, a horseshoe magnet brought near;
+the wire is deflected; the book asks which way, whether this matches the right-hand rule, what reversing the magnet's
+poles or the current does, and whether the rule explains the reason; the rule predicts the direction but does not
+explain it; the wire's own field and the magnet's field reinforce on one side of the wire (strong) and oppose on the
+other (weak), a non-uniform field, and the wire moves towards the weaker field. The electric motor: a rectangular coil
+ABCD in a uniform field; AB and CD are always at right angles to the field and feel equal and opposite forces, so the net
+force on the coil is zero, yet it turns, like a bottle cap turned by two opposite forces; the forces on BC and DA vary
+with their angle and are zero when they are parallel to the field; if the current is not reversed the coil turns to the
+vertical, goes past it, stops and turns back; for continuous turning the current is reversed every half rotation:
+brushes B1 and B2 joined to the battery press on rings C1 and C2 that turn with the coil; electrical energy is converted
+into mechanical energy; "Do you know?": Fleming's left-hand rule (forefinger the field, middle finger the current, thumb
+the force). Application item 4 (20 cm, 40 A, 8 N, printed answer 1 T); Multiple choice items 1 (motor), 3 (ILB),
+4 (N/(A m)) and 6 (parallel); no answers printed for the multiple choice items.
+
+Core ideas and must-knows:
+- 10.3d: the steps of the derivation; F = ILB only at right angles; F = ILB sin(theta) with theta between the current and
+  the field; zero along the field; the tesla as N/(A m); lengths in metres; working back to B or to the angle; how F
+  changes when I, L or B change.
+- 10.3e: the setup; the wire moves although copper is not magnetic; reversing the current or the magnet reverses the
+  motion, reversing both does not; the rule gives the direction, the overlapping fields give the reason; the wire moves
+  towards the weaker field; reading east, north and up; no force once the field lies along the wire.
+- 10.4a: which sides feel a force and when; equal and opposite forces, net force zero, yet turning; what happens without
+  reversal; reversal every half rotation; rings that turn and brushes that stay still; electrical to mechanical energy;
+  Fleming's left-hand rule forwards and backwards.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch10_blockD.json` (6, 7 and 6 per topic). In the
+`check` lines a direction is a triple (east, north, up), and the force on a current is the cross product I x B (the
+book's right-hand rule and Fleming's left-hand rule both give this direction).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 99 of 108; all 9 worked out:
+- 10.3d q1 D ("ILB/2", SIN or CALC; no angle is given): replaced by "IL/B" (FORM).
+- 10.3d q6 D ("0.5 T"): meant as a slip in 40 x 0.2, but it is exactly B = F/(2IL); retagged FORM, and FORM now names it.
+- 10.3d q8 A and B ("6 times", "one sixth", FORM or CALC): kept FORM; FORM now says "divides where it should multiply
+  (F going as I/B or B/I)" and CALC is only a slip with the right formula.
+- 10.3d q10 D ("the force cannot depend on L", FORM or DERIV): first retagged DERIV, then (second agent: NONE) replaced
+  by "Q/t is the drift speed v, so F = vLB" (DERIV).
+- 10.3d q11 C ("90 degrees", SIN or PARALLEL): retagged PARALLEL ("only a wire exactly at right angles feels a force").
+- 10.3e q8 D ("the same on both sides; moves up only because the rule says so", RULE or OWNFIELD): now "the wire's own
+  field plays no part" (OWNFIELD).
+- 10.3e q9 C ("the fields add on both sides; pushed to the stronger side", STRONG or OWNFIELD): now only "the fields add
+  on both sides, more on one side" (OWNFIELD, which now names "add on both sides").
+- 10.3e q12 A ("moves the opposite way", NONE): new named mistake ALONG (forgets that a wire along the field feels no
+  force); q12 B now gives its own reason ("reversing the current does not change the force", REV).
+- From the agents' notes: the source labels such as "(Multiple choice item 3)" were taken out of the questions (they stay
+  in `facts_from`); right options that gave themselves away were shortened (10.3d q10, 10.3e q12, 10.4a q3, whose wrong
+  options were also lengthened).
+- The 9 changed questions were solved and tagged again by a second pair of agents: 9 of 9; 25 of 27 (the two fixed as
+  above). The two questions changed after that were checked by a third agent: 2 of 2; 6 of 6.
+- Kept with a reason: 10.3d q2 C (at right angles "since the formula uses cos") is SIN; PARALLEL also fits. 10.3d q9 C
+  (stays ILB) is SIN; PARALLEL also fits. 10.3d q2 D (only a very short wire, the angle does not matter) is SIN, a loose
+  fit. 10.3e q2 A (nothing happens, copper is not magnetic) is OWNFIELD. 10.3e q6 B (reversing both stops the wire) and
+  q11 D (cannot be told) are REV, loose fits. 10.4a q5 D (faster and faster) is REVERSE, a loose fit. 10.4a q10 A
+  (Swathi) is BRUSH; REVERSE also fits. 10.4a q12 A ("the brushes reverse the current anyway") is REVERSE; BRUSH also
+  fits. 10.3d q10's three wrong options are all DERIV (three different slips in the same derivation).
+
+For a teacher (A PERSON MUST LOOK):
+1. Every number except Application item 4 is ours (the currents, lengths, fields and angles in 10.3d). The book prints no
+   worked example on these pages.
+2. Every direction (east, north, up) in Activity 8 and in the motor is ours. The book says only that the field is strong
+   on one side of the wire and weak on the other (from its Fig. 11) and that the force on AB is "inward" and on CD
+   "outward"; 10.3e q8 states the wire's own field in the question so that it can be answered in words.
+3. The book does not say that reversing both the current and the magnet leaves the motion unchanged (10.3e q6), what
+   happens when the field is turned along the wire in Activity 8 (q12), or that turning the battery round makes a motor
+   turn the other way (10.4a q12); these are worked out from F = ILB sin(theta) and the direction rules.
+4. The notes call the motor's rings "slip rings C1 and C2"; a figure label reads like "commutator". The questions say
+   only "rings that turn with the coil". Please check on the printed page which name the book uses (Block G covers the
+   split rings of the DC generator).
+5. The book's wording for the coil without reversal ("goes past the vertical, stops and turns back", 10.4a q5) and the
+   bottle-cap comparison (q4) come from the notes; please check them on the page.
+6. Several questions show each other's answers and must not share a quiz: 10.3d q1, q2 and q12 (no force along the
+   field, ILB at right angles); 10.3d q5 and q6 (cm to m); 10.3d q7, q11 and q12 (sin 30); 10.3e q3, q8 and q10 (the rule
+   and the reason); 10.3e q4, q8 and q9 (towards the weaker field); 10.3e q5 and q6 (reversing); 10.3e q7, q8 and q10
+   (east and north give up); 10.4a q4, q8 and q9 (the forces on the sides); 10.4a q5, q6 and q10 (reversing every half
+   turn); 10.4a q7 and q11 (Fleming's rule with east, north and up).

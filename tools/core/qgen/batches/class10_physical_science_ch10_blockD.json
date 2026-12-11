@@ -1,0 +1,1020 @@
+{
+ "class": 10,
+ "subject": "Physical Science",
+ "chapter_no": 10,
+ "chapter_name": "Electromagnetism",
+ "source": "SCERT Telangana, Physical Sciences Class X, first published 2014, 2021 impression (free distribution 2021-22), Chapter 10, pp. 220-224 and 234-236: the force on a current-carrying wire: a wire of length L at right angles to B, F = qvB on one charge, F = QvB on the charge Q in the field, t = L/v, F = (Q/t)LB = ILB, holds only when the current is at right angles to the field; F = ILB sin(theta), theta between the current and the field; no force on a wire parallel to the field; direction by the right-hand rule; Activity 8 (a copper wire stretched between two split wooden sticks on a plank, a 3 V battery and a switch, a horseshoe magnet brought near; the wire is deflected; reversing the magnet or the current; the right-hand rule predicts the direction but does not explain it; the wire's own field and the magnet's field reinforce on one side and oppose on the other, a non-uniform field, the wire moves towards the weaker field); the electric motor (a rectangular coil ABCD in a uniform field, forces on AB and CD equal and opposite, net force zero, the coil turns like a bottle cap; the forces on BC and DA vary with the angle and are zero when parallel to the field; without reversal the coil turns to the vertical, goes past, stops and turns back; the current reversed every half rotation by brushes B1 and B2 joined to the battery pressing on rings C1 and C2 that turn with the coil; electrical energy to mechanical energy; 'Do you know?': Fleming's left-hand rule, forefinger field, middle finger current, thumb force); What we have learnt; Application item 4 (8 N, 20 cm, 40 A, answer 1 T); Multiple choice items 1, 3, 4 and 6. The school confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27.",
+ "block": "D - the force on a current-carrying wire, Activity 8, the electric motor",
+ "written_by": "Claude, by hand; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "10.3d",
+   "seq": 11,
+   "facts_from": "pp. 220-221, 234-236 (Application item 4, Multiple choice items 3, 4, 6)",
+   "name": "The force on a current-carrying wire: the derivation of F = ILB, F = ILB sin(theta), no force along the field, the tesla as N/(A m)",
+   "mistakes": [
+    {
+     "code": "PS-EM-ILB-DERIV",
+     "short": "CON",
+     "text": "Gets the book's derivation of F = ILB wrong: writes the time as t = v/L instead of L/v, does not see that Q/t is the current I, or takes the force on one charge as the force on the whole wire"
+    },
+    {
+     "code": "PS-EM-ILB-PARALLEL",
+     "short": "CON",
+     "text": "Mixes up the special positions: thinks a wire along the field feels a force (even the largest), that a wire at right angles feels none, or that only a wire exactly at right angles feels any force"
+    },
+    {
+     "code": "PS-EM-ILB-SIN",
+     "short": "FORM",
+     "text": "Gets the angle wrong: leaves out sin(theta), uses cos(theta), or takes theta as some angle other than the one between the current and the field"
+    },
+    {
+     "code": "PS-EM-ILB-FORM",
+     "short": "FORM",
+     "text": "Uses a wrong formula or rearranges wrongly: divides where it should multiply (F = IL/B, F = IB/L, F going as I/B or B/I), F = 2ILB, B = FIL, B = FL/I, B = F/(2IL), or divides by sin(theta)"
+    },
+    {
+     "code": "PS-EM-ILB-UNIT",
+     "short": "UNIT",
+     "text": "Gets the units wrong: leaves a length in cm, or writes the tesla as N/C, A/m or N/(A s) instead of N/(A m)"
+    },
+    {
+     "code": "PS-EM-ILB-CALC",
+     "short": "CALC",
+     "text": "Makes an arithmetic slip with the right formula: a wrong product, or thinks that x3 and /2 cancel each other"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "A straight wire carrying a current I lies at right angles to a uniform magnetic field B. The length of wire in the field is L. What is the magnetic force on it?",
+     "hint": "At right angles, sin 90 = 1.",
+     "opts": [
+      [
+       "Zero",
+       "PS-EM-ILB-PARALLEL"
+      ],
+      [
+       "ILB",
+       null
+      ],
+      [
+       "2ILB",
+       "PS-EM-ILB-FORM"
+      ],
+      [
+       "IL/B",
+       "PS-EM-ILB-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "A wire carrying a current lies in a uniform magnetic field. In which position does no force act on it?",
+     "hint": "Think of F = ILB sin(theta). When is sin(theta) zero?",
+     "opts": [
+      [
+       "When the wire lies along (parallel to) the field",
+       null
+      ],
+      [
+       "In no position: a wire with a current always feels a force in a field",
+       "PS-EM-ILB-PARALLEL"
+      ],
+      [
+       "When the wire is at right angles to the field, since the formula uses cos(theta)",
+       "PS-EM-ILB-SIN"
+      ],
+      [
+       "Only when the wire is very short; the angle makes no difference",
+       "PS-EM-ILB-SIN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "One tesla is equal to which of these?",
+     "hint": "Rearrange F = ILB for B: newton divided by (ampere x metre).",
+     "opts": [
+      [
+       "1 newton per coulomb, N/C",
+       "PS-EM-ILB-UNIT"
+      ],
+      [
+       "1 ampere per metre, A/m",
+       "PS-EM-ILB-UNIT"
+      ],
+      [
+       "1 newton per ampere-second, N/(A s)",
+       "PS-EM-ILB-UNIT"
+      ],
+      [
+       "1 newton per ampere-metre, N/(A m)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In the book's derivation, the force on the charge Q in the wire is written as F = (Q/t)LB. What is Q/t replaced by to get F = ILB?",
+     "hint": "Charge passing per unit time has a name.",
+     "opts": [
+      [
+       "The drift speed v of the charges",
+       "PS-EM-ILB-DERIV"
+      ],
+      [
+       "The flux density B",
+       "PS-EM-ILB-DERIV"
+      ],
+      [
+       "The electric current I",
+       null
+      ],
+      [
+       "The force on one charge, qvB",
+       "PS-EM-ILB-DERIV"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A wire carrying 2 A has 50 cm of its length at right angles to a field of 0.3 T. What force acts on it?",
+     "hint": "Change 50 cm to metres first, then use F = ILB.",
+     "check": "isclose(2*0.5*0.3, 0.3) and isclose(2*50*0.3, 30) and isclose(2*0.5/0.3, 3.333, rel_tol=1e-3)",
+     "opts": [
+      [
+       "0.3 N",
+       null
+      ],
+      [
+       "30 N",
+       "PS-EM-ILB-UNIT"
+      ],
+      [
+       "3.33 N",
+       "PS-EM-ILB-FORM"
+      ],
+      [
+       "0 N",
+       "PS-EM-ILB-PARALLEL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A conductor 20 cm long is at right angles to a magnetic field. With a current of 40 A it feels a force of 8 N. What is the magnetic field induction?",
+     "hint": "B = F/(IL), with L in metres.",
+     "check": "isclose(8/(40*0.2), 1) and isclose(8/(40*20), 0.01) and isclose(8*40*0.2, 64) and isclose(8/16, 0.5)",
+     "opts": [
+      [
+       "0.01 T",
+       "PS-EM-ILB-UNIT"
+      ],
+      [
+       "1 T",
+       null
+      ],
+      [
+       "64 T",
+       "PS-EM-ILB-FORM"
+      ],
+      [
+       "0.5 T",
+       "PS-EM-ILB-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A wire carries 4 A, and 0.5 m of it lies in a field of 0.2 T, making an angle of 30 degrees with the field. What force acts on it? (Take sin 30 = 0.5 and cos 30 = 0.866.)",
+     "hint": "F = ILB sin(theta), with theta the angle between the current and the field.",
+     "check": "isclose(4*0.5*0.2*0.5, 0.2) and isclose(4*0.5*0.2, 0.4) and isclose(4*0.5*0.2*0.866, 0.3464) and isclose(4*0.5*0.2/0.5, 0.8)",
+     "opts": [
+      [
+       "0.4 N",
+       "PS-EM-ILB-SIN"
+      ],
+      [
+       "0.35 N",
+       "PS-EM-ILB-SIN"
+      ],
+      [
+       "0.8 N",
+       "PS-EM-ILB-FORM"
+      ],
+      [
+       "0.2 N",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A wire stays at right angles to a field. The current is made three times as large and the field is made half as strong. What happens to the force?",
+     "hint": "F = ILB: multiply the two changes together.",
+     "check": "isclose(3*0.5, 1.5) and isclose(3/0.5, 6)",
+     "opts": [
+      [
+       "It becomes 6 times as large",
+       "PS-EM-ILB-FORM"
+      ],
+      [
+       "It becomes one sixth as large",
+       "PS-EM-ILB-FORM"
+      ],
+      [
+       "It becomes 1.5 times as large",
+       null
+      ],
+      [
+       "It stays the same, since the two changes cancel",
+       "PS-EM-ILB-CALC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A wire with a steady current starts lying along a magnetic field. It is slowly turned until it is at right angles to the field. How does the force on it change?",
+     "hint": "Follow sin(theta) from 0 to 90 degrees.",
+     "check": "isclose(0.0, 0) and isclose(1.0, 1)",
+     "opts": [
+      [
+       "It grows from zero to ILB",
+       null
+      ],
+      [
+       "It falls from ILB to zero, since the force goes as cos(theta)",
+       "PS-EM-ILB-SIN"
+      ],
+      [
+       "It stays ILB all the time, since the angle does not matter",
+       "PS-EM-ILB-SIN"
+      ],
+      [
+       "It grows from zero to 2ILB",
+       "PS-EM-ILB-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Hari writes the book's derivation like this: 'F = QvB. The time to cross the field is t = v/L, so v = tL and F = QtLB.' Which judgement is right?",
+     "hint": "Time = distance / speed. Then look for Q/t.",
+     "check": "isclose(3*4*0.5, (3/(2/4))*2*0.5)",
+     "opts": [
+      [
+       "Right: F = QtLB is the book's result",
+       "PS-EM-ILB-DERIV"
+      ],
+      [
+       "Wrong: only one charge q is in the field, so F = qvB is the whole force",
+       "PS-EM-ILB-DERIV"
+      ],
+      [
+       "Wrong: the time is t = L/v, not v/L",
+       null
+      ],
+      [
+       "Wrong: Q/t is the drift speed v, so F = vLB",
+       "PS-EM-ILB-DERIV"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A wire carrying 5 A has 0.4 m of its length in a field of 0.5 T and feels a force of 0.5 N. At what angle to the field does the wire lie? (sin 30 = 0.5, cos 60 = 0.5)",
+     "hint": "First find ILB, then sin(theta) = F/(ILB).",
+     "check": "isclose(5*0.4*0.5, 1.0) and isclose(0.5/(5*0.4*0.5), 0.5)",
+     "opts": [
+      [
+       "60 degrees",
+       "PS-EM-ILB-SIN"
+      ],
+      [
+       "30 degrees",
+       null
+      ],
+      [
+       "90 degrees",
+       "PS-EM-ILB-PARALLEL"
+      ],
+      [
+       "0 degrees",
+       "PS-EM-ILB-PARALLEL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In the same field of 0.1 T, wire P carries 2 A with 1 m at right angles to the field, and wire Q carries 4 A with 1 m at 30 degrees to the field. Compare the forces. (sin 30 = 0.5, cos 30 = 0.866)",
+     "hint": "Work out ILB sin(theta) for each wire.",
+     "check": "isclose(2*1*0.1*1, 0.2) and isclose(4*1*0.1*0.5, 0.2) and isclose(4*1*0.1, 0.4) and isclose(4*1*0.1*0.866/0.2, 1.732)",
+     "opts": [
+      [
+       "Q's force is twice P's",
+       "PS-EM-ILB-SIN"
+      ],
+      [
+       "Only P feels a force, since Q is not at right angles",
+       "PS-EM-ILB-PARALLEL"
+      ],
+      [
+       "Q's force is about 1.73 times P's",
+       "PS-EM-ILB-SIN"
+      ],
+      [
+       "They are equal, 0.2 N each",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "10.3e",
+   "seq": 12,
+   "facts_from": "pp. 221-222",
+   "name": "Activity 8: a wire between the poles of a horseshoe magnet, reversing the current or the magnet, why the wire moves towards the weaker field",
+   "mistakes": [
+    {
+     "code": "PS-EM-ACT8-SETUP",
+     "short": "CON",
+     "text": "Mixes up the setup of Activity 8: thinks a compass, an iron nail or a second wire is used instead of a horseshoe magnet, or that the magnet must touch the wire"
+    },
+    {
+     "code": "PS-EM-ACT8-RULE",
+     "short": "CON",
+     "text": "Thinks the right-hand rule explains why the wire moves, or that it gives no direction; the book says it predicts the direction but does not give the reason"
+    },
+    {
+     "code": "PS-EM-ACT8-STRONG",
+     "short": "MECH",
+     "text": "Thinks the wire moves towards the stronger part of the combined field (where the fields add) instead of towards the weaker part"
+    },
+    {
+     "code": "PS-EM-ACT8-OWNFIELD",
+     "short": "MECH",
+     "text": "Leaves out or misreads the wire's own field: thinks the copper is pulled like iron, that the magnet's field alone acts, or gets the sense of the wire's circles wrong, so has the fields add and oppose on the wrong sides, or add on both sides"
+    },
+    {
+     "code": "PS-EM-ACT8-REV",
+     "short": "CON",
+     "text": "Gets reversing wrong: thinks reversing only the current (or only the magnet) leaves the motion unchanged or stops it, or that reversing both reverses the motion"
+    },
+    {
+     "code": "PS-EM-ACT8-ALONG",
+     "short": "CON",
+     "text": "Forgets that a wire lying along the field feels no force: still expects it to move once the field is turned along the wire, reasoning only from the current"
+    },
+    {
+     "code": "PS-EM-ACT8-DIR",
+     "short": "CON",
+     "text": "Applies the direction rule wrongly: gets the opposite direction, or puts the force along the current or along the field instead of at right angles to both"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In Activity 8 a copper wire is stretched between two wooden sticks and joined to a 3 V battery through a switch. What is then brought near the wire?",
+     "hint": "It has two poles facing each other.",
+     "opts": [
+      [
+       "A compass needle",
+       "PS-EM-ACT8-SETUP"
+      ],
+      [
+       "An iron nail",
+       "PS-EM-ACT8-SETUP"
+      ],
+      [
+       "A horseshoe magnet",
+       null
+      ],
+      [
+       "A second wire with a current",
+       "PS-EM-ACT8-SETUP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In Activity 8 the switch is on and the horseshoe magnet is near the wire. What is seen?",
+     "hint": "Copper is not attracted by a magnet, yet something happens.",
+     "opts": [
+      [
+       "Nothing, because copper is not a magnetic material",
+       "PS-EM-ACT8-OWNFIELD"
+      ],
+      [
+       "The wire is deflected (it moves)",
+       null
+      ],
+      [
+       "The wire is pulled onto one pole and sticks to it, as iron would",
+       "PS-EM-ACT8-OWNFIELD"
+      ],
+      [
+       "The wire moves only if the magnet touches it",
+       "PS-EM-ACT8-SETUP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What does the book say the right-hand rule does for the wire in Activity 8?",
+     "hint": "Direction is one thing, the reason is another.",
+     "opts": [
+      [
+       "It predicts the direction of the force but does not explain why the wire moves",
+       null
+      ],
+      [
+       "It explains fully why the wire moves",
+       "PS-EM-ACT8-RULE"
+      ],
+      [
+       "It gives neither the direction nor the reason",
+       "PS-EM-ACT8-RULE"
+      ],
+      [
+       "It gives the reason but not the direction",
+       "PS-EM-ACT8-RULE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "According to the book, towards which region does the wire in Activity 8 move?",
+     "hint": "The book compares the combined field on the two sides of the wire.",
+     "opts": [
+      [
+       "Towards the region where the combined field is stronger",
+       "PS-EM-ACT8-STRONG"
+      ],
+      [
+       "Along the magnet's field lines, from N to S",
+       "PS-EM-ACT8-DIR"
+      ],
+      [
+       "Along the wire, in the direction of the current",
+       "PS-EM-ACT8-DIR"
+      ],
+      [
+       "Towards the region where the combined field is weaker",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In Activity 8 the wire moves upwards. Now only the current is reversed; the magnet is not touched. What happens?",
+     "hint": "One reversal reverses the force.",
+     "opts": [
+      [
+       "The wire moves downwards",
+       null
+      ],
+      [
+       "The wire still moves upwards",
+       "PS-EM-ACT8-REV"
+      ],
+      [
+       "The wire does not move at all",
+       "PS-EM-ACT8-REV"
+      ],
+      [
+       "The wire moves along the field lines",
+       "PS-EM-ACT8-DIR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In Activity 8 the wire moves upwards. Now both the current and the poles of the magnet are reversed. What happens?",
+     "hint": "Each reversal reverses the force once.",
+     "check": "(lambda a, b: (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]))((-1,0,0), (0,-1,0)) == (0,0,1) and (lambda a, b: (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]))((1,0,0), (0,1,0)) == (0,0,1)",
+     "opts": [
+      [
+       "The wire moves downwards",
+       "PS-EM-ACT8-REV"
+      ],
+      [
+       "The wire does not move, as the two changes cancel the force",
+       "PS-EM-ACT8-REV"
+      ],
+      [
+       "The wire still moves upwards",
+       null
+      ],
+      [
+       "The wire moves along the current",
+       "PS-EM-ACT8-DIR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A wire runs east-west and the current in it flows east. The horseshoe magnet's field between its poles points north. Using the right-hand rule (fingers along the current, curled towards the field, thumb gives the force), which way does the wire move?",
+     "hint": "East to north: which way does the thumb point?",
+     "check": "(lambda a, b: (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]))((1,0,0), (0,1,0)) == (0,0,1)",
+     "opts": [
+      [
+       "Downwards",
+       "PS-EM-ACT8-DIR"
+      ],
+      [
+       "Upwards",
+       null
+      ],
+      [
+       "Northwards, along the field",
+       "PS-EM-ACT8-DIR"
+      ],
+      [
+       "Eastwards, along the current",
+       "PS-EM-ACT8-DIR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The wire runs east-west with the current flowing east, and the magnet's field points north. The wire's own field points north just below the wire and south just above it. Where is the combined field stronger, and which way does the wire move?",
+     "hint": "Add the two fields on each side, then use the book's rule about weak and strong.",
+     "check": "(lambda a, b: (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]))((1,0,0), (0,0,1)) == (0,-1,0) and (lambda a, b: (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]))((1,0,0), (0,0,-1)) == (0,1,0) and (lambda a, b: (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]))((1,0,0), (0,1,0)) == (0,0,1)",
+     "opts": [
+      [
+       "Stronger below; the wire moves up",
+       null
+      ],
+      [
+       "Stronger below; the wire moves down",
+       "PS-EM-ACT8-STRONG"
+      ],
+      [
+       "Stronger above; the wire moves down",
+       "PS-EM-ACT8-OWNFIELD"
+      ],
+      [
+       "The same on both sides, since the wire's own field plays no part; it moves up",
+       "PS-EM-ACT8-OWNFIELD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Why does the book say the field round the wire in Activity 8 is non-uniform?",
+     "hint": "Two fields are present: the magnet's and one more.",
+     "opts": [
+      [
+       "The magnet alone is stronger on one side; the wire's current plays no part",
+       "PS-EM-ACT8-OWNFIELD"
+      ],
+      [
+       "The copper wire becomes a magnet and is pulled to the nearer pole",
+       "PS-EM-ACT8-OWNFIELD"
+      ],
+      [
+       "The two fields add on both sides of the wire, more on one side than the other",
+       "PS-EM-ACT8-OWNFIELD"
+      ],
+      [
+       "The wire's own circular field adds to the magnet's field on one side and opposes it on the other",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Anil: 'The right-hand rule says the force is upwards; that is why the wire moves up.' Bina: 'The wire's own field adds to the magnet's below the wire and opposes it above, so the wire moves up into the weaker field.' Who gives the reason the book gives?",
+     "hint": "The book separates predicting the direction from explaining it.",
+     "check": "(lambda a, b: (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]))((1,0,0), (0,1,0)) == (0,0,1)",
+     "opts": [
+      [
+       "Anil",
+       "PS-EM-ACT8-RULE"
+      ],
+      [
+       "Bina",
+       null
+      ],
+      [
+       "Both equally",
+       "PS-EM-ACT8-RULE"
+      ],
+      [
+       "Neither: a magnet cannot push a copper wire",
+       "PS-EM-ACT8-OWNFIELD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In a setup like Activity 8, a wire carries a current flowing east and moves downwards. Using the right-hand rule, which way does the magnet's field between the poles point?",
+     "hint": "Try each field direction: current east, curl towards the field, where does the thumb point?",
+     "check": "(lambda a, b: (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]))((1,0,0), (0,-1,0)) == (0,0,-1) and (lambda a, b: (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]))((1,0,0), (0,1,0)) == (0,0,1)",
+     "opts": [
+      [
+       "South",
+       null
+      ],
+      [
+       "North",
+       "PS-EM-ACT8-DIR"
+      ],
+      [
+       "Downwards, the same way as the motion",
+       "PS-EM-ACT8-DIR"
+      ],
+      [
+       "It cannot be told, since the wire moves the same way whatever the field",
+       "PS-EM-ACT8-REV"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Ravi reverses the current in the Activity 8 wire and also turns the magnet so that its field lies along the wire. What happens to the wire?",
+     "hint": "Two changes: one of them decides everything.",
+     "check": "(lambda a, b: (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]))((-1,0,0), (1,0,0)) == (0,0,0)",
+     "opts": [
+      [
+       "It moves the opposite way to before",
+       "PS-EM-ACT8-ALONG"
+      ],
+      [
+       "It moves the same way as before, since reversing the current does not change the force",
+       "PS-EM-ACT8-REV"
+      ],
+      [
+       "It moves towards the stronger part of the field",
+       "PS-EM-ACT8-STRONG"
+      ],
+      [
+       "It does not move",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "10.4a",
+   "seq": 13,
+   "facts_from": "pp. 222-224, 236 (Multiple choice item 1)",
+   "name": "The electric motor: forces on the sides of the coil, net force zero but turning, reversing every half turn with brushes and rings, energy change, Fleming's left-hand rule",
+   "mistakes": [
+    {
+     "code": "PS-EM-MOT-ENERGY",
+     "short": "CON",
+     "text": "Mixes up the energy change or the device: thinks a motor changes mechanical energy into electrical energy (that is the generator), or picks a battery or a switch"
+    },
+    {
+     "code": "PS-EM-MOT-NETF",
+     "short": "MECH",
+     "text": "Gets the net force wrong: thinks the forces on the two sides do not cancel so the coil moves sideways or lifts, or that a zero net force means the coil cannot turn"
+    },
+    {
+     "code": "PS-EM-MOT-SIDES",
+     "short": "MECH",
+     "text": "Mixes up which sides feel a force: thinks AB and CD feel none, that BC and DA always feel a force and do the turning, or that every side feels no force at once"
+    },
+    {
+     "code": "PS-EM-MOT-REVERSE",
+     "short": "MECH",
+     "text": "Gets the reversal wrong: thinks the coil keeps turning one way without reversing the current, or that the current must reverse every full turn or every quarter turn"
+    },
+    {
+     "code": "PS-EM-MOT-BRUSH",
+     "short": "CON",
+     "text": "Mixes up the parts: thinks the brushes turn with the coil while the rings stay still, or that the coil's ends are joined straight to the battery or to the magnet"
+    },
+    {
+     "code": "PS-EM-MOT-FLEMING",
+     "short": "CON",
+     "text": "Mixes up Fleming's left-hand rule: swaps the fingers (forefinger, middle finger, thumb for field, current, force), or uses the right hand, which gives the opposite direction"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which of these converts electrical energy into mechanical energy?",
+     "hint": "It is the device this section explains.",
+     "opts": [
+      [
+       "Motor",
+       null
+      ],
+      [
+       "Battery",
+       "PS-EM-MOT-ENERGY"
+      ],
+      [
+       "Generator",
+       "PS-EM-MOT-ENERGY"
+      ],
+      [
+       "Switch",
+       "PS-EM-MOT-ENERGY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In Fleming's left-hand rule (the 'Do you know?' box), the thumb, forefinger and middle finger are held at right angles. What does the middle finger show?",
+     "hint": "Forefinger: field. Thumb: force.",
+     "opts": [
+      [
+       "The direction of the magnetic field",
+       "PS-EM-MOT-FLEMING"
+      ],
+      [
+       "The direction of the force",
+       "PS-EM-MOT-FLEMING"
+      ],
+      [
+       "The direction of the current",
+       null
+      ],
+      [
+       "The direction of the north pole of the magnet",
+       "PS-EM-MOT-FLEMING"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In the book's motor, how is the coil joined to the battery?",
+     "hint": "Two parts turn with the coil, two parts stay still.",
+     "opts": [
+      [
+       "Its ends are joined straight to the two battery terminals, with nothing between",
+       "PS-EM-MOT-BRUSH"
+      ],
+      [
+       "Brushes fixed to the coil turn with it, sliding on rings that stay still",
+       "PS-EM-MOT-BRUSH"
+      ],
+      [
+       "Its ends are joined to the two poles of the magnet, which pass the current on",
+       "PS-EM-MOT-BRUSH"
+      ],
+      [
+       "Its ends go to rings that turn with it; fixed brushes joined to the battery press on them",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The forces on sides AB and CD of the motor's coil are equal and opposite. What does the book say follows?",
+     "hint": "Think of turning a bottle cap with two fingers.",
+     "opts": [
+      [
+       "The net force is not zero, so the coil moves sideways",
+       "PS-EM-MOT-NETF"
+      ],
+      [
+       "The net force is zero, yet the coil turns, like a bottle cap",
+       null
+      ],
+      [
+       "The net force is zero, so the coil cannot turn",
+       "PS-EM-MOT-NETF"
+      ],
+      [
+       "The forces on BC and DA, not on AB and CD, make the coil turn",
+       "PS-EM-MOT-SIDES"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In the book's motor, what happens if the direction of the current in the coil is never reversed?",
+     "hint": "The book describes the coil reaching the vertical position.",
+     "opts": [
+      [
+       "The coil turns to the vertical, goes a little past it, stops and turns back",
+       null
+      ],
+      [
+       "The coil keeps turning the same way all the time",
+       "PS-EM-MOT-REVERSE"
+      ],
+      [
+       "The coil does not move at all, since the forces are equal and opposite",
+       "PS-EM-MOT-NETF"
+      ],
+      [
+       "The coil turns faster and faster",
+       "PS-EM-MOT-REVERSE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "For the coil to keep turning the same way, how often must the current in it be reversed?",
+     "hint": "The book's own words: every ... rotation.",
+     "opts": [
+      [
+       "Every full rotation",
+       "PS-EM-MOT-REVERSE"
+      ],
+      [
+       "Every half rotation",
+       null
+      ],
+      [
+       "Every quarter rotation",
+       "PS-EM-MOT-REVERSE"
+      ],
+      [
+       "Never: once started, it keeps turning",
+       "PS-EM-MOT-REVERSE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The field of a motor's magnet points north. In side AB of the coil the current flows east. Using Fleming's left-hand rule, which way is the force on AB?",
+     "hint": "Forefinger north, middle finger east: where does the thumb point?",
+     "check": "(lambda a, b: (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]))((1,0,0), (0,1,0)) == (0,0,1)",
+     "opts": [
+      [
+       "Downwards",
+       "PS-EM-MOT-FLEMING"
+      ],
+      [
+       "Northwards",
+       "PS-EM-MOT-FLEMING"
+      ],
+      [
+       "Eastwards",
+       "PS-EM-MOT-FLEMING"
+      ],
+      [
+       "Upwards",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The field points north. In side AB of the coil the current flows east, and in the opposite side CD it flows west. What are the forces on AB and CD, and what do they do?",
+     "hint": "Work out each side, then compare.",
+     "check": "(lambda a, b: (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]))((1,0,0), (0,1,0)) == (0,0,1) and (lambda a, b: (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]))((-1,0,0), (0,1,0)) == (0,0,-1)",
+     "opts": [
+      [
+       "Both upwards, so the coil is lifted",
+       "PS-EM-MOT-NETF"
+      ],
+      [
+       "None, since AB and CD are at right angles to the field",
+       "PS-EM-MOT-SIDES"
+      ],
+      [
+       "AB up and CD down; equal and opposite, so the coil turns",
+       null
+      ],
+      [
+       "AB up and CD down; they cancel, so the coil stays still",
+       "PS-EM-MOT-NETF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "At one moment, the current in sides BC and DA of the coil runs along the field, while AB and CD are at right angles to it. Which sides feel a force at that moment?",
+     "hint": "A current along the field feels no force.",
+     "check": "(lambda a, b: (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]))((0,1,0), (0,1,0)) == (0,0,0) and (lambda a, b: (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]))((1,0,0), (0,1,0)) == (0,0,1)",
+     "opts": [
+      [
+       "Only AB and CD",
+       null
+      ],
+      [
+       "All four sides",
+       "PS-EM-MOT-SIDES"
+      ],
+      [
+       "Only BC and DA",
+       "PS-EM-MOT-SIDES"
+      ],
+      [
+       "No side at all",
+       "PS-EM-MOT-SIDES"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Raju: 'The rings turn with the coil and the brushes stay still; after each half turn each brush touches the other ring, so the current in the coil reverses.' Swathi: 'The brushes turn with the coil and the rings stay still, so the current never has to reverse.' Who matches the book?",
+     "hint": "Which parts turn with the coil, and why must the current reverse?",
+     "check": "isclose(360/2, 180)",
+     "opts": [
+      [
+       "Swathi",
+       "PS-EM-MOT-BRUSH"
+      ],
+      [
+       "Both",
+       "PS-EM-MOT-BRUSH"
+      ],
+      [
+       "Raju",
+       null
+      ],
+      [
+       "Neither: the current never needs to be reversed",
+       "PS-EM-MOT-REVERSE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In a motor the current in one side flows east and the force on that side is upwards. Using Fleming's left-hand rule, which way does the magnetic field point?",
+     "hint": "Hold the middle finger east and the thumb up; where does the forefinger point?",
+     "check": "(lambda a, b: (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]))((1,0,0), (0,1,0)) == (0,0,1) and (lambda a, b: (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]))((1,0,0), (0,-1,0)) == (0,0,-1)",
+     "opts": [
+      [
+       "South",
+       "PS-EM-MOT-FLEMING"
+      ],
+      [
+       "North",
+       null
+      ],
+      [
+       "Upwards",
+       "PS-EM-MOT-FLEMING"
+      ],
+      [
+       "West",
+       "PS-EM-MOT-FLEMING"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A motor turns clockwise. The battery is turned round, so the current in every side of the coil flows the other way; the magnet is not touched. What happens?",
+     "hint": "Reversing the current reverses each force of the pair.",
+     "check": "(lambda a, b: (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]))((1,0,0), (0,1,0)) == (0,0,1) and (lambda a, b: (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]))((-1,0,0), (0,1,0)) == (0,0,-1)",
+     "opts": [
+      [
+       "It still turns clockwise, since the brushes reverse the current anyway",
+       "PS-EM-MOT-REVERSE"
+      ],
+      [
+       "It stops, since the two reversed forces cancel",
+       "PS-EM-MOT-NETF"
+      ],
+      [
+       "It starts producing electricity instead of turning",
+       "PS-EM-MOT-ENERGY"
+      ],
+      [
+       "The motor turns anticlockwise",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
