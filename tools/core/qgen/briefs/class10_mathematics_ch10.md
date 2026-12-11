@@ -289,3 +289,13 @@ For a teacher to confirm from the printed book:
 - Descriptions widened, tags kept where the agent said NONE: 10.3b HEIGHT now names x (half the diameter) (q4 B); 10.3d ADD now names not taking the solid away at all (q1 B, "the water does not change"); 10.3d PART now names a hemisphere for a whole sphere (q3 C, 0.72 cm³); 10.3d THIRD now names a 1/3 put on a cylinder (q4 C, 71.87 cm³).
 - 10.3d q10 B (2.25 cm, from 2/3 pi r³): tag PART kept, though the agent said FORM; with PART widened it names exactly this.
 - Agreed, but noted for the teacher: 10.3a q2 C (2310 m³) needs two slips at once (the diameter as the radius and a whole cylinder); 10.3b q10 C (12 children) is the cone alone (PART) and also the cone made 2r high (HEIGHT), which give the same share.
+
+### Block D (11 Dec 2026): tag check 171 of 180, 6 options or tags changed
+- 10.4a q2 C: option "3456 pi cm³" (the diameter as the radius and no 1/3: two slips) replaced by "432 pi cm³" (THIRD: 1/2 in place of 1/3). Key unchanged (D, 288 pi cm³); check line updated; REC-THIRD now names the 1/2.
+- 10.4a q8 D: option "3 cm" replaced by "6 cm" (ADDR: the sphere's height carried over to the cone). 3 cm came from three routes (both factors dropped, the cone's radius doubled, the radius carried over). Key unchanged (A, 12 cm); check line updated; ADDR now names the old solid's height.
+- 10.4c q8 D: option "the sump runs dry before the tank is full" replaced by "about 1.34 m" (FORM: a 1/3 put into the tank's volume). Running dry came both from the diameter as the radius (DIAM) and from the tank left in cm (UNIT). Key unchanged (B, 1.025 m); check line updated.
+- 10.4d q10 D (about 0.81 cm, each ball taken as a small cube): tag LEN to THIRD; THIRD now names dropping the whole 4/3 pi.
+- 10.4d q11 B: option "50" replaced by "800" (DIAM: the cylinder's diameter 3.5 cm used as its radius). 50 was both the heights divided (LEN) and the coin's diameter used as its radius (DIAM). Key unchanged (D, 200); check line updated.
+- 10.4e q4 C (154 m², the top taken as a circle of 7 m): tag RING to AREA. In the book's well the width (7 m) equals the well's radius, so a circle with the width as its radius is the well's own opening; that circle is now named only by AREA, and RING names only the full outer circle. 10.4e q7 D (15 m) and q11 D (12 m) keep AREA for the same reason, though the agent said RING.
+- 10.4b q7 B (about 5.26%, 1/0.95 - 1): tag RSQ kept, though the agent said LINEAR. It is the area taken to fall only as the diameter does; RSQ and LINEAR are now sharpened (LINEAR is the same 5%).
+- 10.4e q9 C (about 133 shots): tag THIRD kept, though the agent said QUART; it is the quarter of the water divided by 0.5³ with the 4/3 dropped.
