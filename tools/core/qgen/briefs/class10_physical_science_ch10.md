@@ -50,9 +50,9 @@ items are printed. Answers printed only for Application item 4 (1 T).
 | A | 2 | 10.1b | The field around a bar magnet: Activity 2, direction from point to point, weaker with distance, three-dimensional (pp. 211-212) | 12 questions drafted |
 | A | 3 | 10.1c | Field lines: Activity 3, imaginary, the tangent, crowded means strong, uniform and non-uniform (pp. 212-213) | 12 questions drafted |
 | A | 4 | 10.1d | Magnetic flux and flux density: the weber, B = flux/A, the tesla, flux = BA cos(theta) (pp. 213-214) | 12 questions drafted |
-| B | 5 | 10.2a | The field of a straight wire: Activity 4, circles, the right-hand thumb rule, closed lines (pp. 214-215) | to do |
-| B | 6 | 10.2b | The field of a circular coil: Activity 5, the field at the centre (pp. 215-216) | to do |
-| B | 7 | 10.2c | The field of a solenoid: Activity 6, like a bar magnet, closed loops (Reflections item 1) (pp. 216-217) | to do |
+| B | 5 | 10.2a | The field of a straight wire: Activity 4, circles, the right-hand thumb rule, closed lines (pp. 214-215) | 12 questions drafted |
+| B | 6 | 10.2b | The field of a circular coil: Activity 5, the field at the centre (pp. 215-216) | 12 questions drafted |
+| B | 7 | 10.2c | The field of a solenoid: Activity 6, like a bar magnet, closed loops (Reflections item 1) (pp. 216-217) | 12 questions drafted |
 | C | 8 | 10.3a | The force on a moving charge: Activity 7 (the television), F = qvB, F = qvB sin(theta), zero along the field (pp. 217-218) | to do |
 | C | 9 | 10.3b | The right-hand rule for the force on positive and negative charges (pp. 218-219) | to do |
 | C | 10 | 10.3c | A charge moving at right angles to the field goes in a circle: Example 1, r = mv/qB, T = 2 pi m/qB (p. 219) | to do |
@@ -150,3 +150,73 @@ For a teacher (A PERSON MUST LOOK):
    magnet away); 10.1b q1 and q12 (the arrow); 10.1b q4, q6, q7 and q11 (north-south far away, weaker with distance);
    10.1b q5 and q8 (three-dimensional); 10.1c q4, q9 and q12 (crowded means strong); 10.1d q6 and q11 (cm2 to m2);
    10.1d q7, q10 and q12 (cos 60).
+
+## Block B briefs
+
+Textbook facts used (pp. 214-217, 234): Activity 4: a wooden plank with a hole, a retort stand, 24-gauge copper wire
+held vertical through the hole, a 3 (or 9) V battery and a switch; 6 to 10 compass needles in a circle centred on the
+hole; with the current on, the needles point along tangents to the circle; the book's questions: how do the directions
+of the needles change, what is the shape of the field lines round the wire, what is the direction of the field at any
+point on a line; the lines are circular, "closed lines"; iron filings round the wire can check this; current out of
+the page gives anticlockwise lines, into the page clockwise; the right-hand thumb rule: grip the wire with the right
+hand, thumb along the current, the curled fingers give the field. Activity 5: a plank covered with white paper with two
+holes, insulated 24-gauge wire wound 4 to 5 times through them, a battery and a switch; a compass at the centre, dots
+marked outwards to the edge and joined into a field line; the field at the centre is at right angles to the plane of
+the coil; anticlockwise current (as the viewer sees it) gives a field towards the viewer, clockwise away; a needle in
+front of the face points its south end to the face, which acts as a north pole; "when you curl your right hand fingers
+in the direction of current, thumb gives the direction of magnetic field". Activity 6: "a solenoid is a long wire wound
+in a close packed helix"; a plank with white paper and equidistant holes, the wire through them, a battery and a
+switch; with the current on, iron filings sprinkled round the coil and the plank given a small jerk form an orderly
+pattern (the book asks how they adjust into it); the pattern is like a bar magnet's; one end acts as north, the other as
+south; outside the lines run north to south, inside south to north; "thus the magnetic field lines are closed loops.
+This is so for the bar magnet too!"; Reflections item 1: are magnetic field lines closed?
+
+Core ideas and must-knows:
+- 10.2a: needles along tangents; circles round the wire, closed; the right-hand thumb rule; out of the page
+  anticlockwise, into the page clockwise; reversing the current reverses every needle; reading a needle's direction
+  at a point east or north of a wire, and working back to the current.
+- 10.2b: the field at the centre is at right angles to the coil; anticlockwise as seen means towards you; the face it
+  comes out of is a north pole (a needle's south end points to it); the curl-the-fingers rule; the same current looks
+  clockwise from the other face.
+- 10.2c: the definition; like a bar magnet with a north and a south end; north to south outside, south to north
+  inside; closed loops, which settles the question left open in Activity 3; finding the north end with the coil rule;
+  reversing the current swaps the ends.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch10_blockB.json` (5 or 6 per topic).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 103 of 108; all 5 worked out:
+- 10.2a q3 C ("point the thumb along the current; the field is along the thumb", PARALLEL or RULE): now "no gripping is
+  needed: the field runs along the wire" (PARALLEL).
+- 10.2b q1 D ("flat along the surface of the plank", NONE): the agent rightly saw that in Activity 5 the plank lies flat
+  and the coil stands upright through it, so the field at the centre does lie along the plank; replaced by "in the plane
+  of the coil, straight up and down" (INPLANE).
+- 10.2b q4 D ("towards you, because the field always comes out of the face you look at", SENSE or VIEW): replaced by
+  "in the plane of the coil, at right angles to the wire" (INPLANE).
+- 10.2c q3 D ("south to north outside, north to south inside", NONE): replaced by "round the solenoid in circles, as
+  round a straight wire" (LIKEBAR).
+- 10.2c q5 D ("the filings are pressed onto the wire", NONE): replaced by "the plank is jerked with the switch off,
+  since the jerk alone makes the pattern" (STEPS).
+- From the agents' notes: 10.2a q9's right option said "the lines become clockwise", giving away q5 (removed); 10.2c
+  q6 C mentioned the jerk, giving away q5 (now "both ends act as south poles", LIKEBAR); right options that were the
+  longest were shortened or the wrong ones lengthened (10.2a q10, 10.2c q9 and q10).
+- The 10 changed questions were solved and tagged again by a second pair of agents: 10 of 10; 30 of 30.
+- Kept with a reason: 10.2b q2 C ("curl the right-hand fingers; the fingertips give the field") is RULE, and q2 D (thumb
+  along the current, field along the thumb) is INPLANE; 10.2b q6 C (the field comes out of both faces) is POLE, VIEW
+  also fits; 10.2b q11 A (clockwise) is SENSE, though "like attracts like" (POLE) also leads there; 10.2c q8 C is INSIDE,
+  OPEN also fits; 10.2c q12 B ("either can happen") is POLEFIND, a loose fit; 10.2c q9 C (only round a straight wire) is
+  OPEN.
+
+For a teacher (A PERSON MUST LOOK):
+1. No answers are printed for these activities. The book states the directions only for current out of and into the
+   page (wire) and anticlockwise and clockwise as the viewer sees them (coil); every compass direction east, west, north
+   or south of a wire (10.2a q7 and q11) is ours, worked from those, and tells the student to take only the wire's field.
+2. The book does not say what reversing the current does; 10.2a q9, 10.2b q9 and 10.2c q12 work it out from the two
+   directions the book gives.
+3. The book does not say how to find which end of a solenoid is north; 10.2c q7 and q11 use the coil rule of Activity 5
+   and "the lines come out of the north end".
+4. Activity 6's order (current on, filings sprinkled, then a small jerk) is read from the notes; please check it on the
+   printed page (10.2c q5).
+5. Several questions show each other's answers and must not share a quiz: 10.2a q1, q2, q8 and q10 (tangents, closed
+   circles); 10.2a q4, q5, q9 and q12 (the sense of the circles); 10.2b q1 and q12 (at right angles to the coil); 10.2b
+   q5, q8, q10 and q11 (the needle's south end and the north face); 10.2c q2, q5 (the jerk); 10.2c q3, q4, q9 and q10
+   (north to south outside, closed loops); 10.2c q7 and q11 (finding the north end).
