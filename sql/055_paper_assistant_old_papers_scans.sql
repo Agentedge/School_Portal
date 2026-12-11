@@ -224,3 +224,14 @@ GRANT EXECUTE ON FUNCTION biz_001.exam_paper_texts(uuid), biz_001.exam_paper_tex
   biz_001.old_paper_add(text, uuid, text, text, text, text), biz_001.old_paper_for_read(uuid), biz_001.paper_assist_context(text, text, uuid, uuid),
   biz_001.analytics_paper_assistant(int), biz_001.exam_results_mark_scanned(uuid, uuid) TO authenticated;
 GRANT EXECUTE ON FUNCTION biz_001.old_paper_store(uuid, boolean, jsonb, jsonb, text), biz_001.paper_assist_log_add(uuid, text, text, uuid, int, int, int, text) TO service_role;
+
+-- ───────────── Applied right after, as 055b_old_paper_upload_check ─────────────
+-- The upload rule must not read biz_001.old_papers as the signed-in user (that table is closed to the app),
+-- so it asks a checked function instead. Without this every upload was refused.
+CREATE OR REPLACE FUNCTION biz_001.old_paper_upload_ok(p_name text) RETURNS boolean
+LANGUAGE sql STABLE SECURITY DEFINER SET search_path = '' AS $$
+  SELECT EXISTS (SELECT 1 FROM biz_001.old_papers o WHERE o.storage_path = p_name AND o.uploaded_by_auth = auth.uid() AND o.status = 'uploaded');
+$$;
+REVOKE ALL ON FUNCTION biz_001.old_paper_upload_ok(text) FROM PUBLIC, anon;
+GRANT EXECUTE ON FUNCTION biz_001.old_paper_upload_ok(text) TO authenticated;
+ALTER POLICY old_papers_staff_insert ON storage.objects WITH CHECK (bucket_id = 'old-papers' AND biz_001.old_paper_upload_ok(name));
