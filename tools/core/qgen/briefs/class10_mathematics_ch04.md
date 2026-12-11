@@ -698,3 +698,20 @@ For a teacher to confirm from the printed book:
 - 4.2a q9 B: option "Two" (no named mistake leads to it) replaced by "One: (6, 10)" (ORDER: with l and b swapped only (6, 10) passes). The key now reads "One: (10, 6)"; the answer is unchanged. Check line extended.
 - Kept: 4.1a q6 B (5x + 5y = 50 and 7x + 7y = 46) stays MIXROW, though the agent said NONE: each equation takes the number of pens from the other purchase.
 - Kept: 4.1.2b q12 D (R linear with a = -1) stays COEFF, though the agent said SQUARE: what sets D apart is taking the coefficient of x² as a; C carries SQUARE.
+
+### Block B (11 Dec 2026): tag check 128 of 144, 12 options or tags changed (the blind solve was done when the block was written)
+- 4.2.1a q8 B: option "y goes up by 1; y = 17" (no named mistake gives 17) replaced by "y goes up by 1; y = 20" (SIGN: y = (30 + x)/2). Check line extended.
+- 4.2.1a q12 C ("x = 1 gives y = -1"): tag ARITH to NODIV. 3(1) - 4 = -1 is the value of 2y, not y.
+- 4.2.1b q5 C: option "Intersecting lines" (no named mistake) replaced by "There are no such lines: any two lines in a plane meet at one point" (ALWAYSMEET).
+- 4.2.1b q8 C ("any two lines meet at two points"): tag ALWAYSMEET to TWOPTS. Two points in common is TWOPTS; ALWAYSMEET is about exactly one point.
+- 4.2.1c q2 C: option "dependent, whatever the number of solutions" (no named mistake) replaced by "inconsistent if it has infinitely many solutions" (CONSONE).
+- 4.2.1c q3 D: option "Dependent, and so not consistent" (needed DEPIND and DEPINC at once) replaced by "Independent, and so inconsistent" (CONSINC).
+- 4.2.1c q5 D and q8 D: option "Independent, so it has a unique solution" (no named mistake for a pair with no solution) replaced by "Dependent, because it has no solution" (DEPINC).
+- 4.2.1c q9 C: option "It is consistent and independent" (no named mistake makes it look impossible) replaced by "It has infinitely many solutions and is dependent" (DEPIND: a student who swaps the words thinks this can never be).
+- 4.2.1c q11 C: option "the pair is consistent and independent" (two steps) replaced by "2x + 4y = 60 is not 66, so the pair is not dependent; but it is still consistent" (CONSINC).
+- 4.2.1d q11 C: option k = 6.5 (needed a point that the question never offers) replaced by k = 13/3 (ARITH: 2 × 4 not multiplied). Check line extended.
+- 4.2.1d q12 D: option reworded from "the length is 16 m, the value in the first equation" (reads as the point (16, 0) on the axis, AXISPT) to "the answer is 16 m, the sum of the length and the breadth" (MEANING).
+- Kept: 4.2.1c q1 D ("consistent and dependent" for a pair with no solution) stays PARDEP, though the agent said CONSINC: a pair with no solution is a pair of parallel lines, and "consistent and dependent" is what PARDEP calls it; A carries CONSINC.
+- Kept: 4.2.1c q9 A ("consistent and dependent" can never be true) stays CONSONE, though the agent said DEPINC: both fit; CONSONE keeps the options on different mistakes.
+- Kept: 4.2.1d q5 A (put the point into the first equation only) stays NOCHECK, though the agent said ONETABLE: "does not check the point in both equations" is NOCHECK word for word; D carries ONETABLE.
+- Kept: 4.2.1d q10 D ("no solution, because (2, 3) fails") stays NOCOMMON, though the agent said NONE; NOCOMMON widened to "or because one point read off the graph fails the check".

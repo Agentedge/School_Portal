@@ -232,14 +232,14 @@
      "b": "Analyze",
      "q": "The table of x + 2y = 30 has the points (0, 15), (2, 14), (4, 13) and (6, 12). Each time x goes up by 2, what happens to y, and what is y when x = 10?",
      "hint": "Follow the pattern in the table, then check with y = (30 - x)/2.",
-     "check": "(30 - 10)/2 == 10 and all((30 - (x + 2))/2 - (30 - x)/2 == -1 for x in range(0, 30)) and 30 - 10 == 20",
+     "check": "(30 - 10)/2 == 10 and all((30 - (x + 2))/2 - (30 - x)/2 == -1 for x in range(0, 30)) and 30 - 10 == 20 and (30 + 10)/2 == 20",
      "opts": [
       [
        "y goes down by 1; y = 10",
        null
       ],
       [
-       "y goes up by 1; y = 17",
+       "y goes up by 1; y = 20",
        "ALG-LINEQ-TABLE-SIGN"
       ],
       [
@@ -344,7 +344,7 @@
       ],
       [
        "She is wrong: x = 1 gives y = -1, an integer",
-       "ALG-LINEQ-TABLE-ARITH"
+       "ALG-LINEQ-TABLE-NODIV"
       ],
       [
        "She is wrong: every integer x gives an integer y, because 3x - 4 is always an integer",
@@ -502,7 +502,7 @@
        "ALG-LINEQ-LINES-PARINF"
       ],
       [
-       "Intersecting lines",
+       "There are no such lines: any two lines in a plane meet at one point",
        "ALG-LINEQ-LINES-ALWAYSMEET"
       ],
       [
@@ -578,7 +578,7 @@
       ],
       [
        "That always happens: any two lines meet at two points",
-       "ALG-LINEQ-LINES-ALWAYSMEET"
+       "ALG-LINEQ-LINES-TWOPTS"
       ],
       [
        "That cannot happen: lines with two common points are one and the same line",
@@ -759,8 +759,8 @@
        "ALG-LINEQ-WORDS-CONSONE"
       ],
       [
-       "dependent, whatever the number of solutions",
-       "ALG-LINEQ-WORDS-DEPIND"
+       "inconsistent if it has infinitely many solutions",
+       "ALG-LINEQ-WORDS-CONSONE"
       ],
       [
        "consistent",
@@ -787,8 +787,8 @@
        "ALG-LINEQ-WORDS-CONSINC"
       ],
       [
-       "Dependent, and so not consistent",
-       "ALG-LINEQ-WORDS-DEPINC"
+       "Independent, and so inconsistent",
+       "ALG-LINEQ-WORDS-CONSINC"
       ]
      ]
     },
@@ -835,8 +835,8 @@
        "ALG-LINEQ-WORDS-CONSINC"
       ],
       [
-       "Independent, so it has a unique solution",
-       "ALG-LINEQ-WORDS-DEPIND"
+       "Dependent, because it has no solution",
+       "ALG-LINEQ-WORDS-DEPINC"
       ]
      ]
     },
@@ -909,8 +909,8 @@
        null
       ],
       [
-       "Independent, so it has a unique solution",
-       "ALG-LINEQ-WORDS-DEPIND"
+       "Dependent, because it has no solution",
+       "ALG-LINEQ-WORDS-DEPINC"
       ]
      ]
     },
@@ -930,7 +930,7 @@
        null
       ],
       [
-       "It is consistent and independent",
+       "It has infinitely many solutions and is dependent",
        "ALG-LINEQ-WORDS-DEPIND"
       ],
       [
@@ -980,7 +980,7 @@
        "ALG-LINEQ-WORDS-PARDEP"
       ],
       [
-       "Wrong: the pair is consistent and independent",
+       "Wrong: 2x + 4y = 60 is not 66, so the pair is not dependent; but it is still consistent",
        "ALG-LINEQ-WORDS-CONSINC"
       ],
       [
@@ -1054,7 +1054,7 @@
     {
      "code": "ALG-LINEQ-GRAPH-NOCOMMON",
      "short": "CON",
-     "text": "Says there is no solution because the two tables list no common point; a table shows only a few points of a line"
+     "text": "Says there is no solution because the two tables list no common point; a table shows only a few points of a line; or says there is no solution because one point read off the graph fails the check"
     }
    ],
    "questions": [
@@ -1312,7 +1312,7 @@
      "b": "Analyze",
      "q": "The lines x - y = 1 and x - 2y = -2 cross at (4, 3). The line 2x + ky = 17 passes through the same point. What is k?",
      "hint": "The crossing point must fit the third equation too: 2(4) + k(3) = 17.",
-     "check": "4 - 3 == 1 and 4 - 2*3 == -2 and 2*4 + 3*3 == 17 and 2*3 + (11/4)*4 == 17 and 17 - 2*4 == 9 and 2*2 + 6.5*2 == 17 and 2 - 2*2 == -2",
+     "check": "4 - 3 == 1 and 4 - 2*3 == -2 and 2*4 + 3*3 == 17 and 2*3 + (11/4)*4 == 17 and 17 - 2*4 == 9 and 2*2 + 6.5*2 == 17 and 2 - 2*2 == -2 and 4 + 13 == 17",
      "opts": [
       [
        "k = 11/4",
@@ -1323,8 +1323,8 @@
        "ALG-LINEQ-GRAPH-ARITH"
       ],
       [
-       "k = 6.5",
-       "ALG-LINEQ-GRAPH-ONETABLE"
+       "k = 13/3",
+       "ALG-LINEQ-GRAPH-ARITH"
       ],
       [
        "k = 3",
@@ -1352,7 +1352,7 @@
        "ALG-LINEQ-GRAPH-SWAPXY"
       ],
       [
-       "Wrong: the length is 16 m, the value in the first equation",
+       "Wrong: the answer is 16 m, the sum of the length and the breadth",
        "ALG-LINEQ-GRAPH-MEANING"
       ]
      ]
