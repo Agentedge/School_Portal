@@ -567,3 +567,12 @@ For a teacher to confirm from the printed book:
 - 7.4c q2 C: option "right-angled, always" (no named mistake) replaced by "either isosceles or equilateral: the two names mean the same thing" (ISOSC).
 - 7.4e q2 B and D: options "(x, x)" and "(y, y)" (no named mistake) replaced by "(x, 0)" and "Either (0, y) or (y, 0): the order does not matter" (AXIS).
 - Description widened: 7.4c PARA now covers all the four-sided shapes and naming a shape from one fact only (opposite sides, or equal diagonals); this is 7.4c q1 C and q5 C ("a rectangle that cannot be / is not a square"), where the agent said NONE. Tags kept.
+
+### Block C (11 Dec 2026): tag check 101 of 108, 7 options or tags changed (the blind solve was done when the block was written)
+- 7.5a q8 C (3/4): tag SWAP to RATIOREAD. It reads 1 : 3 the wrong way round, as 3 : 1; no formula is used.
+- 7.6a q4 B (1 : 4, 2 : 4 and 3 : 4): tag RATIO to FRAC. It writes a quarter, a half and three quarters of AB as ratios to the whole. FRAC's description now names this.
+- 7.6a q11 B (A(1, 0) and B(5, 4)): tag HALF to RATIO. It treats P and Q as dividing AB in 1 : 3 and 3 : 1, so PQ is taken as half of AB and each end is half of PQ away.
+- 7.6a q12 A ("divides AB in 2 : 4"): tag RATIO to FRAC. It reads two of the four parts as the ratio 2 : 4.
+- 7.6a q5 C: option "(1.6, 0.8), (3.2, 1.6) and (4.8, 2.4)" (fifths of AB; no named mistake) replaced by "(1.6, 0.8), (8/3, 4/3) and (24/7, 12/7)" (FRAC: the ratios 1 : 4, 2 : 4 and 3 : 4). Check line changed to match.
+- 7.6a q12 B: option "A point of trisection, because it is one of the points inside AB" (no named mistake) replaced by "The point of trisection, because a segment has only one point of trisection and it lies in the middle" (ONEPT).
+- 7.6a q12 C: option "The point of trisection nearer to B, because two parts lie before it" (no named mistake) replaced by "The point that divides AB in 1 : 2, because AP is half of AB" (FRAC).
