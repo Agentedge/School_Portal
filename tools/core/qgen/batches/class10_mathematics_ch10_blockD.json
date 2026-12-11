@@ -20,12 +20,12 @@
     {
      "code": "MEN-REC-ADDR",
      "short": "CON",
-     "text": "Adds or carries over lengths (radii, edges) instead of working with volumes"
+     "text": "Adds or carries over lengths (radii, edges, the old solid's height) instead of working with volumes"
     },
     {
      "code": "MEN-REC-THIRD",
      "short": "CE",
-     "text": "Drops the 1/3 of the cone or the 4/3 of the sphere when the two volumes are made equal"
+     "text": "Drops the 1/3 of the cone (or uses 1/2) or the 4/3 of the sphere when finding or matching the volumes"
     },
     {
      "code": "MEN-REC-ROOT",
@@ -73,7 +73,7 @@
      "b": "Apply",
      "q": "Example 14 (p. 266): a cone of modelling clay has height 24 cm and base radius 6 cm. What is its volume, in terms of pi?",
      "hint": "1/3 pi r² h with r = 6.",
-     "check": "6*6*24/3 == 288 and 6*6*24 == 864 and 12*12*24/3 == 1152 and 12*12*24 == 3456",
+     "check": "6*6*24/3 == 288 and 6*6*24 == 864 and 12*12*24/3 == 1152 and 6*6*24/2 == 432",
      "opts": [
       [
        "864 pi cm³",
@@ -84,8 +84,8 @@
        "MEN-REC-DIAM"
       ],
       [
-       "3456 pi cm³",
-       "MEN-REC-DIAM"
+       "432 pi cm³",
+       "MEN-REC-THIRD"
       ],
       [
        "288 pi cm³",
@@ -223,7 +223,7 @@
      "b": "Analyze",
      "q": "A solid sphere of radius 3 cm is melted and recast into a cone whose base radius is also 3 cm. Find the height of the cone.",
      "hint": "4/3 pi x 3³ = 1/3 pi x 3² x h.",
-     "check": "isclose(4/3*27/(9/3), 12) and isclose(4/3*27/9, 4) and isclose(27/(9/3), 9) and isclose(4/3*27/(36/3), 3)",
+     "check": "isclose(4/3*27/(9/3), 12) and isclose(4/3*27/9, 4) and isclose(27/(9/3), 9) and 2*3 == 6",
      "opts": [
       [
        "12 cm",
@@ -238,8 +238,8 @@
        "MEN-REC-THIRD"
       ],
       [
-       "3 cm",
-       "MEN-REC-DIAM"
+       "6 cm",
+       "MEN-REC-ADDR"
       ]
      ]
     },
@@ -368,12 +368,12 @@
     {
      "code": "MEN-WIRE-RSQ",
      "short": "CE",
-     "text": "Forgets to square the radius of the wire (uses pi r l for its volume)"
+     "text": "Forgets to square the radius of the wire (uses pi r l for its volume), or lets the cross-section's area change only as the diameter does (a fall of 5% in the diameter taken as a fall of 5% in the area)"
     },
     {
      "code": "MEN-WIRE-LINEAR",
      "short": "CON",
-     "text": "Thinks the length changes in the same proportion as the diameter, or stays the same, or takes the fall in the cross-section's area as the rise in length"
+     "text": "Thinks the length changes by the same percentage as the diameter, or stays the same, or takes the fall in the cross-section's area as the rise in length"
     },
     {
      "code": "MEN-WIRE-FORM",
@@ -904,7 +904,7 @@
      "b": "Analyze",
      "q": "Do This (p. 267): Pravali's cylindrical tank (radius 60 cm, height 95 cm) is filled from a full cuboid sump 1.57 m x 1.44 m x 1.5 m. Find the height of the water left in the sump after the tank is full. (Use pi = 3.14.)",
      "hint": "Tank 1.07388 m³; base of the sump 1.57 x 1.44 m²; the water taken out lowers the level by tank ÷ base.",
-     "check": "isclose(1.5 - 3.14*0.36*0.95/(1.57*1.44), 1.025) and isclose(3.14*0.36*0.95/(1.57*1.44), 0.475) and isclose(1.5 - 0.95, 0.55) and 3.14*1.2**2*0.95 > 1.57*1.44*1.5",
+     "check": "isclose(1.5 - 3.14*0.36*0.95/(1.57*1.44), 1.025) and isclose(3.14*0.36*0.95/(1.57*1.44), 0.475) and isclose(1.5 - 0.95, 0.55) and isclose(1.5 - 3.14*0.36*0.95/3/(1.57*1.44), 1.34, abs_tol=0.005)",
      "opts": [
       [
        "0.475 m",
@@ -919,8 +919,8 @@
        "MEN-SHELL-LEFT"
       ],
       [
-       "The sump runs dry before the tank is full",
-       "MEN-SHELL-DIAM"
+       "About 1.34 m",
+       "MEN-SHELL-FORM"
       ]
      ]
     },
@@ -1054,7 +1054,7 @@
     {
      "code": "MEN-PCS-THIRD",
      "short": "CE",
-     "text": "Forgets the 1/3 of a cone or the 4/3 of a sphere, or puts a 1/3 into a cylinder's volume"
+     "text": "Forgets the 1/3 of a cone or the 4/3 of a sphere (or the whole 4/3 pi, treating each ball as a small cube), or puts a 1/3 into a cylinder's volume"
     },
     {
      "code": "MEN-PCS-MIXED",
@@ -1313,7 +1313,7 @@
       ],
       [
        "About 0.81 cm",
-       "MEN-PCS-LEN"
+       "MEN-PCS-THIRD"
       ]
      ]
     },
@@ -1322,15 +1322,15 @@
      "b": "Analyze",
      "q": "How many silver coins, 1.75 cm in diameter and 2 mm thick, must be melted to make a solid cylinder 3.5 cm in diameter and 10 cm high? (Use pi = 22/7.)",
      "hint": "Cylinder: 22/7 x 1.75² x 10; coin: 22/7 x 0.875² x 0.2.",
-     "check": "isclose(22/7*1.75**2*10, 96.25) and isclose(96.25/0.48125, 200) and isclose(96.25/4.8125, 20) and isclose(10/0.2, 50) and isclose(96.25/(0.48125/3), 600)",
+     "check": "isclose(22/7*1.75**2*10, 96.25) and isclose(96.25/0.48125, 200) and isclose(96.25/4.8125, 20) and isclose(22/7*3.5**2*10/0.48125, 800) and isclose(96.25/(0.48125/3), 600)",
      "opts": [
       [
        "20",
        "MEN-PCS-UNIT"
       ],
       [
-       "50",
-       "MEN-PCS-LEN"
+       "800",
+       "MEN-PCS-DIAM"
       ],
       [
        "600",
@@ -1377,7 +1377,7 @@
     {
      "code": "MEN-DIG-RING",
      "short": "CON",
-     "text": "Uses a full circle (of the outer radius, or with the width as its radius) for the embankment instead of the ring between the outer and inner circles"
+     "text": "Uses the full circle of the outer radius for the embankment instead of the ring between the outer and inner circles"
     },
     {
      "code": "MEN-DIG-OUTR",
@@ -1402,7 +1402,7 @@
     {
      "code": "MEN-DIG-AREA",
      "short": "STEP",
-     "text": "Divides by the wrong area or length (the well's own opening, one side of the platform), or uses an area where a volume is needed"
+     "text": "Uses the wrong area or length: the well's own opening (for the top of the embankment, or to divide by), one side of the platform, or an area where a volume is needed"
     }
    ],
    "questions": [
@@ -1497,7 +1497,7 @@
       ],
       [
        "154 m²",
-       "MEN-DIG-RING"
+       "MEN-DIG-AREA"
       ],
       [
        "192.5 m²",
