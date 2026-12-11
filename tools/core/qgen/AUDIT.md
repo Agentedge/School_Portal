@@ -41,7 +41,7 @@ so the run does both checks on it; on every other block it does the tag check on
 | Mathematics | 6 Progressions | B | `class10_mathematics_ch06_blockB.json` | 60 | 180 | tags | checked (tags 164 of 180 agree; 13 fixed) |
 | Mathematics | 6 Progressions | C | `class10_mathematics_ch06_blockC.json` | 60 | 180 | tags | checked (tags 169 of 180 agree; 10 fixed) |
 | Mathematics | 6 Progressions | D | `class10_mathematics_ch06_blockD.json` | 36 | 108 | tags | checked (tags 102 of 108 agree; 4 fixed) |
-| Mathematics | 6 Progressions | E | `class10_mathematics_ch06_blockE.json` | 36 | 108 | tags | to do |
+| Mathematics | 6 Progressions | E | `class10_mathematics_ch06_blockE.json` | 36 | 108 | tags | checked (tags 99 of 108 agree; 7 fixed) |
 | Mathematics | 6 Progressions | F | `class10_mathematics_ch06_blockF.json` | 36 | 108 | tags | to do |
 | Mathematics | 7 Coordinate Geometry | A | `class10_mathematics_ch07_blockA.json` | 48 | 144 | tags | to do |
 | Mathematics | 7 Coordinate Geometry | B | `class10_mathematics_ch07_blockB.json` | 48 | 144 | tags | to do |
@@ -75,6 +75,7 @@ so the run does both checks on it; on every other block it does the tag check on
 
 ## Run log (newest first; one line per block: date, block, results, what was fixed, anything a person must look at)
 
+- 2026-12-11: Maths Ch 6 Block E. Tag check 99 of 108; 7 options or tags changed: 2 tags corrected, 5 options replaced (6.5b q4 reworded to ask which list is a GP; same book lists, answer 4, 20, 100, 500); 2 descriptions widened; 1 tag kept with a reason. Nothing for a person beyond the usual teacher review.
 - 2026-12-11: Maths Ch 6 Block D. Tag check 102 of 108; 4 options or tags changed: 2 tags corrected, 2 options replaced; 1 description widened; 1 tag kept with a reason. Nothing for a person beyond the usual teacher review.
 - 2026-12-11: Maths Ch 6 Block C. Tag check 169 of 180; 10 options or tags changed: 3 tags corrected, 7 options replaced; 1 description widened; 1 tag kept with a reason. Nothing for a person beyond the usual teacher review.
 - 2026-12-11: Maths Ch 6 Block B. Tag check 164 of 180; 13 options or tags changed: 6 tags corrected, 7 options replaced or reworded; 1 description widened; 2 tags kept with reasons. More than 10 changes: a teacher should look at 6.3a q6, 6.3b q5 and 6.3c q10 first.

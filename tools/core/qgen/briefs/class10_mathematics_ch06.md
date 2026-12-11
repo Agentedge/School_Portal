@@ -599,3 +599,12 @@ For a teacher to confirm from the printed book:
 - 6.4e q1 B: option "₹100" (the average prize; no named mistake) replaced by "₹170" (FIRSTSTEP: 7/2 [2a - 7 × 20] = 700). Check line changed to match.
 - Description widened: 6.4e TERMVSSUM now names multiplying one year's amount by the number of years; this is 6.4e q12 A (accepting 7 × 700), where the agent said NONE. Tag kept.
 - Kept: 6.4c q7 D ("No whole number of terms gives 78") stays HALF, though the agent said SIGN: without the n/2 the equation is n² - 17n + 26 = 0, whose roots are not whole; taking d = +3 also gives no whole root.
+
+### Block E (11 Dec 2026): tag check 99 of 108, 7 options or tags changed (the blind solve was done when the block was written)
+- 6.5b q1 C (1/25): tag FRAC to ONERATIO. It is 1 ÷ 25, two terms that are not next to each other, which ONERATIO names.
+- 6.5c q5 C ("Yes, with r = -2"): tag ADDR to APGP. It takes the 2 bricks taken away as a ratio, calling a fixed-difference situation a GP.
+- 6.5a q1 D: option "By adding a number that grows by 1 each time" (no named mistake) replaced by "By multiplying the term before it by the same whole number, which must be bigger than 1" (FRACR).
+- 6.5a q11 D: option "Wrong: it is an AP with d = 3" (1, 4, 9, 16 is not an AP; no named mistake) replaced by "Right: 4 ÷ 1 = 4 and 16 ÷ 4 = 4, so the ratio stays 4" (POWER: dividing terms that are not next to each other). Check line changed to match.
+- 6.5b q4: reworded from "which list is NOT a GP?" to "which list is a GP?", because each wrong option (a real GP) needed the same mistake, DIFF, which also rejects the right answer, so no option pointed to one mistake. Options now 1, 4, 9, 16 (PATTERN), 3, 6, 9, 12 (DIFF: equal differences), 4, 20, 100, 500 (correct, ratios 5, 5, 5) and 2, 4, 12, 48 (ONERATIO: first ratio 2 only). 1, 4, 9, 16 and 4, 20, 100, 500 are the book's Do This lists; 3, 6, 9, 12 and 2, 4, 12, 48 are our own. Solved again: only 4, 20, 100, 500 has equal ratios. Check line changed to match.
+- Description widened: 6.5a FRACR now names a fraction term as well as a fraction ratio; this is 6.5a q4 D (a = 1/4), where the agent said NONE. Tag kept.
+- Description widened: 6.5b FRAC now names rounding an awkward quotient to a whole number; this is 6.5b q8 B (r = 10 from 555 ÷ 55 = 10.09), where the agent said PATTERN. Tag kept: C already carries PATTERN, and the value 10 comes from the rounded division.
