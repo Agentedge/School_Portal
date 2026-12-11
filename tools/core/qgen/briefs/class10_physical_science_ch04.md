@@ -76,8 +76,8 @@ multiple choice items or most exercises. Every figure is a drawing the online co
 | E | 13 | 4.6a | Lab Activity and the lens formula 1/v - 1/u = 1/f with the sign convention; finding f from u and v (pp. 70-73; Reflections item 2) | 12 questions drafted |
 | E | 14 | 4.6b | Using the lens formula: image position, nature and magnification m = v/u (p. 73; Application item 2) | 12 questions drafted |
 | E | 15 | 4.6c | Example 6: a lamp and a screen a fixed distance apart, two positions of the lens (pp. 73-74) | 12 questions drafted |
-| F | 16 | 4.7a | Focal length depends on the medium: Activity 2, a lens in water, converging or diverging by the medium, the air bubble (pp. 74-75; Reflections item 1) | to do |
-| F | 17 | 4.7b | Lens maker's formula 1/f = (n - 1)(1/R1 - 1/R2): Example 7; Application items 3 and 4; MCQ 3 (pp. 74-76) | to do |
+| F | 16 | 4.7a | Focal length depends on the medium: Activity 2, a lens in water, converging or diverging by the medium, the air bubble (pp. 74-75; Reflections item 1) | 12 questions drafted |
+| F | 17 | 4.7b | Lens maker's formula 1/f = (n - 1)(1/R1 - 1/R2): Example 7; Application items 3 and 4; MCQ 3 (pp. 74-76) | 12 questions drafted |
 
 Not used: the opening questions (answered by the chapter); Application item 1 and Higher Order items 1 and 3 to 6
 (each needs a figure or a two-lens arrangement the chapter does not teach; HOT item 6 may be used in Block E only if
@@ -359,4 +359,52 @@ For a teacher (A PERSON MUST LOOK):
 6. Questions that show each other's answers must not share a quiz: 4.6a q6, 4.6b q2 and q12 (f = 10 cm with 30 cm and
    15 cm); 4.6a q7, q11 and 4.6b q6 (60 cm and 30 cm, f = 20 cm); 4.6c q1, q2, q3, q4 and q9
    (Example 6 itself); 4.6c q8 and q11 (80 cm, 20 cm and 60 cm, f = 15 cm).
+
+## Block F briefs
+
+Textbook facts used (pp. 74-79): Activity 2: a tall vessel about four times the focal length deep, a black stone at the
+bottom, water more than a focal length above it; the lens held horizontally over the stone at or below its focal length
+in air and raised; the image is seen only within the larger focal length in water; so the focal length increases in
+water and depends on the surrounding medium (pp. 74-75). The lens maker's formula from the two surfaces:
+1/f = (n_ba - 1)(1/R1 - 1/R2) with n_ba = n_b/n_a, and in air 1/f = (n - 1)(1/R1 - 1/R2), which "can be used only when
+the lens is kept in air"; "always use sign convention" (pp. 75-76). A convex lens converges in a medium of lower
+index than its own and diverges in one of higher index; an air bubble in water behaves like a diverging lens (p. 76).
+Example 7: double concave, R1 = -30 cm, R2 = +60 cm, n = 1.5, f = -40 cm, divergent (p. 76). Reflections item 1 (no
+printed answer); Application item 3 (double convex, equal radii R, n = 1.5; no printed answer); Application item 4
+(symmetrical converging lens with f equal to R; printed answer 1.5); multiple choice item 3 (plano-convex: f = R,
+R/2, R/(n - 1), (n - 1)/R; no printed answer) (pp. 77-79).
+
+Core ideas and must-knows:
+- 4.7a: f depends on the lens and the medium; a glass lens in water has n_ba - 1 smaller than n - 1, so f is larger;
+  whether a convex shape converges depends on the indices, not the shape alone; the air bubble diverges.
+- 4.7b: (n - 1), not n; reciprocals of the signed radii (double convex R1 > 0, R2 < 0; Example 7's double concave
+  R1 < 0, R2 > 0); a flat face has 1/R = 0; negative f means diverging; the n form holds only in air.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch04_blockF.json` (6 for 4.7a, 6 for 4.7b), each
+with its detailed code and the Physical Science short code.
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 24 of 24. Blind tagging 72 of 72.
+- From the agents' notes: 4.7a q3 and q4 had a right option that was the only one without a reason (both now carry
+  one); 4.7a q5, q10 and q11 had a right option much longer than the others (shortened, and 4.7a q10 C rewritten so it
+  is clearly DIR, the agent having seen DIR or ACT); 4.7b q9 A now says why it picks a negative f (FSIGN, not RSIGN);
+  the DIR (4.7a) description now covers the ratio of the focal lengths turned upside down (4.7a q6 B, 2.5 cm), and
+  NBA and AIR now cover the medium's index used alone.
+- The seven changed questions were solved and tagged again by a third agent (7 of 7; 21 of 21). After that, 4.7b q9 B
+  was given a short reason and the AIR description was widened to "wrong about which medium the air form holds in"
+  (4.7b q2 B, "only in water", which the third agent called a loose fit); these two last edits were not re-checked.
+- Kept with a reason: 4.7a q3 still has three "converging" options and one "diverging" (each now with a reason); the
+  question is Easy and every wrong option is a real mistake (two SHAPE, one INDEX).
+
+For a teacher (A PERSON MUST LOOK):
+1. The refractive index of water, 4/3, and of the liquids (1.6, 1.7) are ours; the book gives no number for water in
+   this section. The n_ba form is the book's (p. 76), but the book works no example of a lens in water.
+2. The book prints no sign rules for R1 and R2; the double convex sign (R1 > 0, R2 < 0) is taken from the sign
+   convention and the double concave one from Example 7.
+3. Multiple choice item 3 has no printed answer; 4.7b q4 and q12 ask it with numbers (f = R/(n - 1), option c). The
+   book's four options are not used as printed.
+4. Application item 3 has no printed answer (f = R, worked out here; 4.7b q5); Application item 4 prints 1.5 (4.7b q7).
+5. Reflections item 1 is answered from Activity 2 (4.7a q10).
+6. Questions that show each other's answers must not share a quiz: 4.7a q1, q2, q5 and q11 (f grows in water); 4.7a q3
+   and q9 (the air bubble); 4.7a q6, q8, q12 and 4.7b q11 (n_ba = 1.125, four times the focal length); 4.7b q3, q6 and
+   q10 (Example 7); 4.7b q5 and q7 (equal radii, f = R, n = 1.5); 4.7b q4 and q12 (plano-convex).
 
