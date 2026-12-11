@@ -15,7 +15,7 @@
     {
      "code": "ALG-QUAD-WPNUM-SUMPROD",
      "short": "CON",
-     "text": "Mixes up the sum and the product: writes the other number as x - 27 or 27 + x, or uses 182 as the sum and 27 as the product"
+     "text": "Mixes up the sum and the product: writes the other number as x - 27, 27 + x or 27x, or uses 182 as the sum and 27 as the product"
     },
     {
      "code": "ALG-QUAD-WPNUM-SQSUM",
@@ -35,7 +35,7 @@
     {
      "code": "ALG-QUAD-WPNUM-SIGN",
      "short": "SE",
-     "text": "Sign slip when a number is taken to the other side, or gives negative numbers where the roots or the story are positive"
+     "text": "Sign slip when a number is taken to the other side, or gives negative numbers where the roots or the story are positive, or drops the minus sign of a root (-18 taken as 18)"
     },
     {
      "code": "ALG-QUAD-WPNUM-NOTASKED",
@@ -220,7 +220,7 @@
       ],
       [
        "18 and 19",
-       "ALG-QUAD-WPNUM-CALC"
+       "ALG-QUAD-WPNUM-SIGN"
       ],
       [
        "-18 and -17",
@@ -378,7 +378,7 @@
     {
      "code": "ALG-QUAD-WPGEO-CALC",
      "short": "CE",
-     "text": "Slip in the arithmetic: gives measures with the right area but the wrong perimeter"
+     "text": "Slip in the arithmetic (7² taken as 7 × 2), or gives measures with the right area but the wrong perimeter"
     },
     {
      "code": "ALG-QUAD-WPGEO-SIGN",
@@ -426,8 +426,8 @@
        "ALG-QUAD-WPGEO-RELREV"
       ],
       [
-       "7x cm",
-       "ALG-QUAD-WPGEO-RELREV"
+       "(13 - x) cm",
+       "ALG-QUAD-WPGEO-PYTH"
       ]
      ]
     },
@@ -626,7 +626,7 @@
        null
       ],
       [
-       "The length of the rectangle is 10 + 4 = 14 m",
+       "They give the area: 10 + 4 = 14 m²",
        "ALG-QUAD-WPGEO-MEASURE"
       ]
      ]
@@ -676,7 +676,7 @@
        "ALG-QUAD-WPGEO-MEASURE"
       ],
       [
-       "40",
+       "14",
        "ALG-QUAD-WPGEO-CALC"
       ]
      ]
@@ -689,8 +689,8 @@
      "check": "all((x*(x - 4) == 96) == (x*x - 4*x - 96 == 0) for x in range(-20, 21)) and 12*12 - 4*12 - 96 == 0 and 12*8/2 == 48 and 8 + 4 == 12 and 12 - 4 == 8",
      "opts": [
       [
-       "Only Ravi is right: the unknown must be the smaller measure",
-       "ALG-QUAD-WPGEO-DROP"
+       "Both are right, and Salma's second root gives another triangle, with the base -8 cm",
+       "ALG-QUAD-WPGEO-KEEPNEG"
       ],
       [
        "Salma is wrong: with the base as x, the altitude is x + 4",
@@ -1008,7 +1008,7 @@
      "b": "Analyze",
      "q": "A class has 60 students. Each boy gives as many rupees as there are girls, and each girl gives as many rupees as there are boys. This time the total collected is ₹1800. How many boys and how many girls are there?",
      "hint": "2x(60 - x) = 1800 gives x² - 60x + 900 = 0, which is (x - 30)(x - 30) = 0.",
-     "check": "2*30*30 == 1800 and all((2*x*(60 - x) == 1800) == (x == 30) for x in range(0, 61)) and 2*15*45 != 1800 and 2*20*40 != 1800",
+     "check": "2*30*30 == 1800 and all((2*x*(60 - x) == 1800) == (x == 30) for x in range(0, 61)) and 2*15*45 != 1800 and 2*20*40 != 1800 and 30*30 == 900",
      "opts": [
       [
        "No such class is possible, because the two roots are equal",
@@ -1016,11 +1016,11 @@
       ],
       [
        "20 boys and 40 girls, as before, because the class is the same size",
-       "ALG-QUAD-WPCOST-NOTASKED"
+       "ALG-QUAD-WPCOST-CALC"
       ],
       [
-       "15 boys and 45 girls, or 45 boys and 15 girls",
-       "ALG-QUAD-WPCOST-CALC"
+       "₹900 from the boys and ₹900 from the girls",
+       "ALG-QUAD-WPCOST-NOTASKED"
       ],
       [
        "30 boys and 30 girls",
@@ -1083,7 +1083,7 @@
     {
      "code": "ALG-QUAD-WPMOVE-SIGN",
      "short": "SE",
-     "text": "Sign slip when a number is taken to the other side, or a minus where the times are added"
+     "text": "Sign slip when a number is taken to the other side, a minus where the times are added, the minus sign of a root dropped (-12 taken as 12), or a difference written the wrong way round (3 - x for x - 3)"
     },
     {
      "code": "ALG-QUAD-WPMOVE-CALC",
@@ -1194,8 +1194,8 @@
        null
       ],
       [
-       "3x km/h",
-       "ALG-QUAD-WPMOVE-STREAM"
+       "(3 - x) km/h",
+       "ALG-QUAD-WPMOVE-SIGN"
       ]
      ]
     },
@@ -1365,7 +1365,7 @@
       ],
       [
        "19 km/h and 12 km/h",
-       "ALG-QUAD-WPMOVE-NOTASKED"
+       "ALG-QUAD-WPMOVE-SIGN"
       ],
       [
        "12 km/h and 5 km/h",
