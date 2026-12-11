@@ -78,10 +78,10 @@ items 1, 2, 3 and 8 (indicator colours) need these and are not used.
 | A | 2 | 3.1b | Indicators: natural and synthetic, litmus from lichen, olfactory indicators (pp. 33-35; Activities 1 and 2) | 12 questions drafted |
 | A | 3 | 3.2a | Acids and bases with metals: hydrogen and its pop test; zinc with NaOH, sodium zincate (pp. 35-36; Activity 3; MCQ 10) | 12 questions drafted |
 | A | 4 | 3.2b | Acids with metal carbonates and hydrogen carbonates; the lime water test and excess CO2 (p. 37; Activity 4; MCQ 5) | 12 questions drafted |
-| B | 5 | 3.2c | Neutralization: phenolphthalein in Activity 5, base + acid -> salt + water, the antacid (p. 38; MCQ 7, MCQ 9) | to do |
-| B | 6 | 3.2d | Metal oxides with acids (Activity 6, copper oxide), metal oxides basic, non-metal oxides acidic (pp. 38-39) | to do |
-| B | 7 | 3.3a | What acids have in common: H+ ions and conduction (Activity 7); glucose and alcohol; distilled water (p. 40; Reflections item 2; Suggested experiment 1) | to do |
-| B | 8 | 3.3b | Dry and wet HCl gas (Activity 8), the guard tube, the hydronium ion H3O+ (p. 41) | to do |
+| B | 5 | 3.2c | Neutralization: phenolphthalein in Activity 5, base + acid -> salt + water, the antacid (p. 38; MCQ 7, MCQ 9) | 12 questions drafted |
+| B | 6 | 3.2d | Metal oxides with acids (Activity 6, copper oxide), metal oxides basic, non-metal oxides acidic (pp. 38-39) | 12 questions drafted |
+| B | 7 | 3.3a | What acids have in common: H+ ions and conduction (Activity 7); glucose and alcohol; distilled water (p. 40; Reflections item 2; Suggested experiment 1) | 12 questions drafted |
+| B | 8 | 3.3b | Dry and wet HCl gas (Activity 8), the guard tube, the hydronium ion H3O+ (p. 41) | 12 questions drafted |
 | C | 9 | 3.3c | Bases in water: OH- ions, alkalis (p. 42; MCQ 6) | to do |
 | C | 10 | 3.3d | Dissolving acids and bases gives out heat; acid into water, never water into acid; dilution (Activity 9; Reflections item 1) | to do |
 | C | 11 | 3.4a | Strong and weak acids and bases: more or fewer ions (Activity 10; Application item 5); universal indicator (p. 43) | to do |
@@ -165,3 +165,69 @@ For a teacher to confirm from the printed book:
    question 5 (onion); 3.1b question 10 with questions 1 and 6 (the full sorting); 3.2a question 9 with questions 3, 4
    and 7 (ZnCl2, Na2ZnO2); 3.2b questions 10 and 12 with question 5 (calcium hydrogen carbonate is soluble); 3.2b
    question 7 with questions 1 and 3 (the gas that turns lime water milky).
+
+## Block B briefs
+
+Textbook facts used (pp. 33, 37-41, 47-48, 54-56): a person with acidity takes an antacid (p. 33); lime water,
+Ca(OH)2, with carbon dioxide gives calcium carbonate and water (p. 37); Activity 5: about 2 ml dilute NaOH with a drop
+of phenolphthalein, dilute HCl added drop by drop, "the pink colour disappears", a drop of NaOH and "pink colour
+reappears"; NaOH + HCl -> NaCl + H2O; neutralization: an acid with a base gives a salt and water, base + acid -> salt +
+water; Think and discuss on the antacid (p. 38); Activity 6: copper oxide in dilute HCl, the solution turns
+blueish-green because copper(II) chloride forms; metal oxide + acid -> salt + water; metal oxides are basic in nature
+like metal hydroxides; "in general all non-metal oxides are acidic in nature" (pp. 38-39); Activity 7: glucose,
+alcohol, HCl and H2SO4 solutions, graphite rods, a bulb; the bulb glows only for the acids; acids give H+ ions; repeated
+with NaOH and Ca(OH)2, the bulb glows, bases give OH- ions (p. 40); Activity 8: solid NaCl and concentrated H2SO4,
+2NaCl + H2SO4 -> 2HCl + Na2SO4, dry blue litmus does not change, wet blue litmus turns red, HCl gives H+ ions only in
+the presence of water, a guard tube of calcium chloride dries the gas in humid weather; HCl + H2O -> H3O+ + Cl-,
+H+ + H2O -> H3O+, the hydronium ion (p. 41); stomach acid is hydrochloric acid, antacids are bases such as magnesium
+hydroxide, milk of magnesia (p. 47); salts are formed by neutralization (p. 48); What we have learnt (p. 54);
+Reflections item 2, multiple choice items 7 and 9, Suggested experiment 1 (pp. 54-56).
+
+Core ideas and must-knows:
+- 3.2c: base + acid -> salt + water; phenolphthalein is pink in the base and the pink goes when the base is neutralised,
+  coming back when the solution is basic again; an antacid is a base that neutralises excess stomach acid; the salt takes
+  its metal from the base and its other part from the acid (HCl + NaOH gives sodium chloride, KOH gives potassium
+  chloride); Mg(OH)2 needs two HCl.
+- 3.2d: a metal oxide with an acid gives a salt and water, so metal oxides are basic, like metal hydroxides; copper
+  oxide with HCl gives blueish-green copper(II) chloride, CuO + 2HCl -> CuCl2 + H2O; non-metal oxides are generally
+  acidic: carbon dioxide reacts with the base lime water to give a salt and water.
+- 3.3a: acids give H+ ions in water and their solutions conduct; bases give OH- ions and conduct too; glucose and
+  alcohol contain hydrogen but give no H+ ions, so they are not acids and do not conduct; conduction alone cannot tell
+  an acid from a base.
+- 3.3b: dry HCl gas does not change dry blue litmus; on wet litmus it turns red, because HCl gives H+ only in water; the
+  guard tube's calcium chloride keeps the gas dry in humid weather; H+ joins water as H3O+, the hydronium ion;
+  HCl + H2O -> H3O+ + Cl-.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch03_blockB.json` (5 for 3.2c, 4 for 3.2d, 4 for
+3.3a, 5 for 3.3b), each with its detailed code and the Physical Science short code.
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 48 of 48. Blind tagging 132 of 144; all 12 worked out:
+three options with no mistake were replaced (3.2d question 3 C, question 7 C; 3.3a question 8 D); 3.3a question 4 B
+("they give OH- ions instead", which contradicts the bulb staying off) and question 5 D were replaced; five options
+were rewritten so one mistake fits (3.2c question 7 B, 3.3b questions 2 D, 3 D and 9 B) or retagged where our tag was
+the weaker fit (3.2d question 8 D to COLOUR; 3.3a questions 3 D and 9 C to WRONG); the 3.3b DRY description now covers
+"HCl gas is no acid, wet or dry", and the 3.2d COLOUR description covers "only dissolves without reacting". The solver's
+give-aways were fixed: right options that were the longest or the only bare one (3.2d question 11, 3.3a questions 10
+and 12, 3.3b questions 9 and 11). The sixteen changed questions were solved and tagged again by a third agent: 16 of 16
+and 47 of 48; the one difference (3.2d question 11 D, "salt and hydrogen" also read as CO2 being basic) was rewritten,
+and that agent's smaller points (a stem that echoed its right option, one true-but-irrelevant option, an option
+pattern that marked the odd one out, the GUARD description) were fixed here and checked by the checker, not by a
+fourth agent.
+
+For a teacher to confirm from the printed book:
+1. The book does not print the equation for copper oxide with HCl (it asks the student to write it) or for magnesium
+   hydroxide with stomach acid (Activity 12 asks for it); CuO + 2HCl -> CuCl2 + H2O (3.2d questions 6 and 10) and
+   Mg(OH)2 + 2HCl -> MgCl2 + 2H2O (3.2c question 10) are balanced here.
+2. The online copy does not say "pink" at the start of Activity 5, only that the pink disappears and reappears; 3.2c
+   question 2 reads the starting colour from that.
+3. Reflections item 2 (distilled water) has no printed answer; "it has hardly any ions" (3.3a question 5) is worked out
+   from "acid and base solutions conduct because of their H+ and OH- ions".
+4. The book says the guard tube is for humid weather but not why; 3.3b questions 9 and 11 say moist air would wet the
+   paper.
+5. Potassium hydroxide with HCl (3.2c question 9) and "conduction cannot tell an acid from a base" (3.3a question 12)
+   are worked out from the book's rules; the book does not print them.
+6. Several questions show each other's answers and should not be served in the same quiz: 3.2c question 11 with
+   questions 3 and 4, questions 1 and 8; 3.2d question 10 with question 6, question 1 with question 8, questions 11 and
+   12 with questions 3 to 5; 3.3a question 3 with question 6, question 4 with question 1, question 11 with questions 4
+   and 7; 3.3b question 10 with question 1, question 8 with question 5, questions 9 and 11 with question 4, question 12
+   with questions 2, 3 and 6.
