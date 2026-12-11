@@ -591,3 +591,19 @@ For a teacher to confirm from the printed book:
 - 7.8.1a q11 A: option "Right" (no named mistake leads to a bracket of 0) replaced by "Wrong: the bracket is 14 - 32 + 4 = -14, so the area is 7 square units" (SIGN: the minus of -2 lost). Check line changed to match.
 - 7.8.2a q5 C and D: options "the longest side, used as the base" and "the side opposite the largest angle" (no named mistake) replaced by "a third of the perimeter, (a + b + c)/3" (NOHALFS) and "half the product of two sides, ab/2" (AREAFORM).
 - Description widened: 7.8a BASEHT now names the sum of the x-coordinates times the sum of the y-coordinates; this is 7.8a q2 D, where the agent said NONE. Tag kept.
+
+### Block F (11 Dec 2026): tag check 126 of 144, 15 options or tags changed (the blind solve was done when the block was written)
+- 7.9a q1 B (y = 12): tag SIGN to DIVIDE. 3y = 12 left undivided is the one-step reading; a sign slip (3y = 36) also gives 12.
+- 7.9a q2 D ((4, 0)): tag AXIS to SWAPXY. It is the true point (0, 4) written the wrong way round; no axis is asked for.
+- 7.9a q3 B ((6, 0)), 7.9a q4 C ((0, 8)) and 7.9a q11 B ((0, 2)): tag SWAPXY to AXIS. Each puts the wrong coordinate equal to 0 and moves the value found onto the axis asked for. AXIS's description now names this.
+- 7.9.2a q12 A (2): tag SIGN to ORDER. (0 - 4)/(-1 - 1) subtracts in opposite orders; no slip with a negative number is needed.
+- 7.9.2b q11 C (slope 5): tag SIGN to DIVZERO. It is (4 - (-1))/0 taken as 5; the sign comes from the order, not a slip.
+- 7.9a q5 D: option "Any four points always lie on one straight line" (no named mistake) replaced by "Any points that look as if they are in one straight line satisfy 2x + 3y = 12" (NOCHECK).
+- 7.9.1a q4 D and q12 D: options "cannot be told without two points on each line" and "cannot be told, because no points of l are given" (no named mistake) replaced by options that say the slope depends on the points chosen (PAIR).
+- 7.9.1a q10 D: option "90°, because the line goes up" (no named mistake) replaced by "90°, because sin 90° = 1" (TANSIN).
+- 7.9.2a q7 C: option a/b (needs FLIP and ORDER together) replaced by 0 (COORD: y ÷ x of (a, 0)). Check line extended.
+- 7.9.2b q3 C and D: options "every line through the origin" and "lines that meet both axes" (no named mistake) replaced by "lines through the origin, because at (0, 0) the slope is 0 ÷ 0 = 0" (DIVZERO) and "lines parallel to either axis" (ZEROUND).
+- 7.9.2b q9 B: option "k = 0" (no named mistake) replaced by "No value of k: k = 5 gives 7 ÷ 0 = 0, a slope of 0" (DIVZERO).
+- Description widened: 7.9a DIVIDE now names dividing by a coefficient that is not there; this is 7.9a q9 D (k = 1 from (8 - 6)/2), where the agent said NONE. Tag kept.
+- Description widened: 7.9.2b ZEROUND now names thinking a line parallel to the X-axis has no slope; this is 7.9.2b q7 D ("neither can have a slope"), where the agent said NONE. Tag kept.
+- 7.9.2b q11 A ("Right"): tag ZEROUND kept, though the agent said DIVZERO. Neha's own reason is about which line has slope 0; both fit.

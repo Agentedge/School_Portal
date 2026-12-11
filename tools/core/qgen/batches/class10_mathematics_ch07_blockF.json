@@ -20,7 +20,7 @@
     {
      "code": "GEO-COORD-LINE-AXIS",
      "short": "CON",
-     "text": "Puts the wrong coordinate equal to 0 when finding where a line meets an axis"
+     "text": "Puts the wrong coordinate equal to 0 when finding where a line meets an axis, so gives the other axis's point (as it comes, or moved onto the axis asked for)"
     },
     {
      "code": "GEO-COORD-LINE-SIGN",
@@ -35,7 +35,7 @@
     {
      "code": "GEO-COORD-LINE-DIVIDE",
      "short": "STEP",
-     "text": "Divides only part of the expression by the coefficient, or forgets to divide at all"
+     "text": "Divides only part of the expression by the coefficient, divides by a coefficient that is not there, or forgets to divide at all"
     },
     {
      "code": "GEO-COORD-LINE-FEW",
@@ -57,7 +57,7 @@
       ],
       [
        "y = 12",
-       "GEO-COORD-LINE-SIGN"
+       "GEO-COORD-LINE-DIVIDE"
       ],
       [
        "y = 4",
@@ -90,7 +90,7 @@
       ],
       [
        "(4, 0)",
-       "GEO-COORD-LINE-AXIS"
+       "GEO-COORD-LINE-SWAPXY"
       ]
      ]
     },
@@ -107,7 +107,7 @@
       ],
       [
        "(6, 0)",
-       "GEO-COORD-LINE-SWAPXY"
+       "GEO-COORD-LINE-AXIS"
       ],
       [
        "(12, 0)",
@@ -136,7 +136,7 @@
       ],
       [
        "(0, 8)",
-       "GEO-COORD-LINE-SWAPXY"
+       "GEO-COORD-LINE-AXIS"
       ],
       [
        "(0, 24)",
@@ -163,7 +163,7 @@
        "GEO-COORD-LINE-FEW"
       ],
       [
-       "Any four points always lie on one straight line",
+       "Any points that look as if they are in one straight line satisfy 2x + 3y = 12",
        "GEO-COORD-LINE-NOCHECK"
       ]
      ]
@@ -306,7 +306,7 @@
       ],
       [
        "Wrong: it meets the Y-axis at (0, 2)",
-       "GEO-COORD-LINE-SWAPXY"
+       "GEO-COORD-LINE-AXIS"
       ],
       [
        "Wrong: on the Y-axis x = 0, which gives (0, 5); (2, 0) is where the line meets the X-axis",
@@ -474,7 +474,7 @@
        null
       ],
       [
-       "It cannot be told without two points on each line",
+       "Neither can be said: the slope of each line depends on which two of its points are used",
        "GEO-COORD-SLOPE-PAIR"
       ]
      ]
@@ -623,8 +623,8 @@
        "GEO-COORD-SLOPE-TANSIN"
       ],
       [
-       "(-7, 0); 90°, because the line goes up",
-       "GEO-COORD-SLOPE-STEEP"
+       "(-7, 0); 90°, because sin 90° = 1",
+       "GEO-COORD-SLOPE-TANSIN"
       ]
      ]
     },
@@ -673,7 +673,7 @@
        "GEO-COORD-SLOPE-STEEP"
       ],
       [
-       "It cannot be told, because no points of l are given",
+       "It cannot be told: the slope of l could be different for other points of l",
        "GEO-COORD-SLOPE-PAIR"
       ]
      ]
@@ -866,7 +866,7 @@
      "b": "Apply",
      "q": "Find the slope of the line through (a, 0) and (0, b), where a ≠ 0.",
      "hint": "(b - 0)/(0 - a).",
-     "check": "all((b-0)/(0-a) == -b/a for a in (1, 2, -3) for b in (2, 5, -4))",
+     "check": "all((b-0)/(0-a) == -b/a for a in (1, 2, -3) for b in (2, 5, -4)) and all(0/a == 0 for a in (1, 2, -3))",
      "opts": [
       [
        "b/a",
@@ -877,8 +877,8 @@
        "GEO-COORD-TWOPT-FLIP"
       ],
       [
-       "a/b",
-       "GEO-COORD-TWOPT-FLIP"
+       "0",
+       "GEO-COORD-TWOPT-COORD"
       ],
       [
        "-b/a",
@@ -995,7 +995,7 @@
      "opts": [
       [
        "2",
-       "GEO-COORD-TWOPT-SIGN"
+       "GEO-COORD-TWOPT-ORDER"
       ],
       [
        "-1/2",
@@ -1021,7 +1021,7 @@
     {
      "code": "GEO-COORD-AXSL-ZEROUND",
      "short": "CON",
-     "text": "Mixes up slope 0 (parallel to the X-axis) and slope not defined (parallel to the Y-axis)"
+     "text": "Mixes up slope 0 (parallel to the X-axis) and slope not defined (parallel to the Y-axis), or thinks a line parallel to the X-axis has no slope"
     },
     {
      "code": "GEO-COORD-AXSL-DIVZERO",
@@ -1110,11 +1110,11 @@
        null
       ],
       [
-       "Every line through the origin",
+       "Lines through the origin, because at (0, 0) the slope is 0 ÷ 0 = 0",
        "GEO-COORD-AXSL-DIVZERO"
       ],
       [
-       "Lines that meet both axes",
+       "Lines parallel to either axis",
        "GEO-COORD-AXSL-ZEROUND"
       ]
      ]
@@ -1255,7 +1255,7 @@
        "GEO-COORD-AXSL-ZEROUND"
       ],
       [
-       "k = 0",
+       "No value of k: k = 5 gives 7 ÷ 0 = 0, a slope of 0",
        "GEO-COORD-AXSL-DIVZERO"
       ],
       [
@@ -1310,7 +1310,7 @@
       ],
       [
        "Wrong: the slope is 5",
-       "GEO-COORD-AXSL-SIGN"
+       "GEO-COORD-AXSL-DIVZERO"
       ],
       [
        "Wrong: the change in x is 0, so the slope is not defined; the line is parallel to the Y-axis",
