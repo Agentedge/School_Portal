@@ -50,9 +50,9 @@ Higher order 1, Multiple choice 1-7, a suggested project; no answers printed (pp
 | A | 1 | 8.1a | Why atoms combine: attraction and repulsion, valence electrons only, electrolysis, what the particle idea explains, Davy, the chemical bond (pp. 150-151, 156) | 12 questions drafted |
 | A | 2 | 8.2a | Valence electrons and the noble gases: Table 1, helium's 2, why they are inert, valence electrons from the group number and the atomic number (pp. 152-155; MCQ 4) | 12 questions drafted |
 | A | 3 | 8.2b | Lewis dot structures: symbol and kernel, dots or crosses, two per side, Ar and Na, Activity 1 (pp. 152-153, 156; Reflections 5) | 12 questions drafted |
-| B | 4 | 8.3a | The Lewis-Kossel theory (1916), the octet and the octet rule, a rule not a law, helium's duplet (pp. 154-156) | to do |
-| B | 5 | 8.3b | Losing and gaining electrons by group: IA, IIA, IIIA, VIA, VIIA, VIIIA, the ions and their arrangements (pp. 154-155; MCQ 2) | to do |
-| B | 6 | 8.4a | Kossel's ionic bond, facts (i) to (v), the electrovalent bond, valency of metals and non-metals (pp. 156-157) | to do |
+| B | 4 | 8.3a | The Lewis-Kossel theory (1916), the octet and the octet rule, a rule not a law, helium's duplet (pp. 154-156) | 12 questions drafted |
+| B | 5 | 8.3b | Losing and gaining electrons by group: IA, IIA, IIIA, VIA, VIIA, VIIIA, the ions and their arrangements (pp. 154-155; MCQ 2) | 12 questions drafted |
+| B | 6 | 8.4a | Kossel's ionic bond, facts (i) to (v), the electrovalent bond, valency of metals and non-metals (pp. 156-157) | 12 questions drafted |
 | C | 7 | 8.4b | Forming NaCl, MgCl2, Na2O, AlCl3 (and CaO): electrons lost and gained, formulae (pp. 158-159; Application 1) | to do |
 | C | 8 | 8.4c | The ionic lattice: non-directional forces, NaCl's face-centred cubic lattice, coordination number 6 (p. 160) | to do |
 | C | 9 | 8.4d | Which atoms form cations and anions: size, ionisation potential, electron affinity, electronegativity; the 1.9 rule (pp. 160-161; MCQ 1; Application 2) | to do |
@@ -142,3 +142,66 @@ For a teacher (A PERSON MUST LOOK):
    bond); 8.2a q3, q4 and q11 with 8.2b q11 (helium's 2, the full shell); 8.2b q1, q2 and q8 (symbol and kernel);
    8.2b q5, q9 and q12 (two on a side); 8.2b q4 and q10 (one dot for 2, 8, 1 and 2, 8, 8, 1); 8.2a q10 and 8.2b q10
    (2, 8, 8, 1).
+
+## Block B briefs
+
+Textbook facts used (pp. 154-157, 175): Kossel and Lewis independently proposed (1916) an electronic theory of valence,
+built on the chemical inactivity of the noble gases; atoms of main-group elements tend to change so as to reach an
+outer octet (ns2 np6); it is a rule, not a law, because it has many exceptions; group I A (Li to Cs) loses its one
+valence electron and forms a uni-positive ion (Na 2,8,1 to Na+ 2,8); II A (Mg to Ba) loses two (Mg 2,8,2 to Mg2+ 2,8);
+III A loses three (Al 2,8,3 to Al3+ 2,8); VI A gains two (O 2,6 to O2- 2,8); VII A gains one (F 2,7 to F- 2,8);
+VIII A neither gains nor loses (Ne 2,8); helium's two fill its only shell; any species, atom or ion, with eight
+valence electrons is stable; the figure on p. 155 marks -3, -2, -1 for V A, VI A, VII A and +1, +2, +3 for I A, II A,
+III A, with the noble gases as the "magic octet"; the octet rule: atoms tend to undergo chemical changes that leave
+them with eight outer electrons; chemically active elements lack an octet and bond, with their own kind or others, to
+reach one; Kossel's facts: (i) an ionic bond forms between atoms of two different elements by transfer of electrons,
+(ii) the alkali metals on the left and the halogens on the right are highly reactive, (iii) the noble gases except
+helium have eight valence electrons and are stable, (iv) metal atoms with 1, 2 or 3 valence electrons lose them and
+form cations, (v) non-metal atoms with 5, 6 or 7 gain 3, 2 or 1 and form anions (P 2,8,5 to P3- 2,8,8; S 2,8,6 to
+S2- 2,8,8; Cl 2,8,7 to Cl- 2,8,8); the ionic bond, also called the electrostatic or electrovalent bond: the
+electrostatic attraction between a cation and an anion formed by electron transfer, holding a neutral compound; the
+two "Do you know?" boxes: a non-metal's valency is the number of electrons it gains, 8 minus its group number
+(Cl: 8 - 7 = 1); a metal's valency is the number it loses, its group number (Na 1, Mg 2); Multiple choice 2 (11X23,
+the charge on its ion); no answers printed.
+
+Core ideas and must-knows:
+- 8.3a: who and when (independently, 1916) and on what basis; the octet as eight outer electrons, ns2 np6; a rule
+  because of exceptions; helium stable with two; ions with eight outer electrons are stable too; active elements lack
+  an octet.
+- 8.3b: lose 1, 2, 3 for I A to III A; gain 2, 1 for VI A, VII A; neither for VIII A; the sign and size of each charge;
+  the arrangement of each ion; MCQ 2 by the atomic number, not the mass number.
+- 8.4a: transfer between two different elements; cations from metals, anions from non-metals and how many each gains;
+  the other names; the neutral compound; the two valency boxes.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch08_blockB.json` (7, 6 and 6 per topic), each with
+its detailed code and the Physical Science short code (CON, CALC).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 105 of 108; all 3 worked out:
+- 8.3b q7 C (Al3+ as "2, 8, 6": SIGN or WAY): now "2, 8, 8, from gaining 5 to complete an octet" (WAY).
+- 8.3b q12 A ("fluorine forms F+": SIGN or WAY): now "fluorine loses 7 electrons and forms F7+" (WAY).
+- 8.4a q8 C (potassium and sodium, NONE): kept; the CATAN description now covers pairing two metals as if one could
+  form the anion.
+- From the agents' notes: the stray "(Multiple choice 2)" left the 8.3b q6 stem; 8.3b q1 now says "an alkali metal
+  atom" (hydrogen, also in group I A, can form H-); 8.3b q11's right option no longer stands out by wording; 8.4a q3 and
+  q6 no longer cite Kossel's fact numbers; 8.4a q9 now says "metal X" and "non-metal Y" (boron is a non-metal in
+  III A); 8.4a q8's right option lost its arrangements; 8.4a q5's "2, as it gains 2" (right number, wrong reason) is now
+  "-2, as magnesium forms an anion"; 8.4a q10's options were rebuilt so the right one is not the shortest; 8.4a q4's
+  "15" is kept, with the VALENCY description widened to "adds 8 and the group number".
+- The 11 changed questions were solved and tagged again by a second pair of agents: 11 of 11; 33 of 33. 8.3b q11's
+  wrong options were then given the same "as group I A does" wording; that last change was not sent out again.
+
+For a teacher (A PERSON MUST LOOK):
+1. The valency boxes use the old group numbers (I A to VIII A): 8 - 7 = 1 for chlorine. Every valency question here
+   names the group as "VII A", "II A" and so on; 8 minus 17 would make no sense.
+2. The book's group list has no V A line; V A's -3 is read from the figure on p. 155 and from Kossel's fact (v)
+   (phosphorus, P3-). 8.4a q6 uses phosphorus as the book does.
+3. No answer is printed for Multiple choice 2; +1 is worked out from 2, 8, 1.
+4. 8.3b q5 ("tri-positive") and 8.3b q1 use the book's words uni-, di- and tri-positive; the book's own list uses them
+   for I A to III A only.
+5. Our own examples: calcium (atomic number 20) and sulphur (16) in 8.3b q10 and 8.4a q10, potassium in 8.4a q8, and
+   the pairs in 8.3b q8; the book's examples are Na, Mg, Al, O, F, Ne, P, S, Cl.
+6. Questions that show each other's answers must not share a quiz: 8.3a q1 and q12 (independently, 1916); 8.3a q4,
+   q11 and q12 (a rule, not a law); 8.3a q5, q7 and q8 with 8.3b q2 and q8 (Na+, Mg2+ with 2, 8); 8.3b q1 and q11
+   (group I A); 8.3b q4 and q12 (the noble gases); 8.3b q2, q3 and q9 (the charges by group); 8.4a q4 and q11
+   (chlorine's valency 1); 8.4a q1, q7 and q12 (transfer, neutral compound); and across blocks 8.2a q11 and 8.2b q11
+   with 8.3a q11 (helium's 2).
