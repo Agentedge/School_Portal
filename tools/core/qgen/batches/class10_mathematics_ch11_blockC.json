@@ -40,7 +40,7 @@
     {
      "code": "TRIG-3060-DOUBLE",
      "short": "CON",
-     "text": "Thinks doubling the angle doubles the ratio (sin 60° = 2 sin 30°)"
+     "text": "Thinks doubling the angle doubles the ratio (sin 60° = 2 sin 30°), or halving the angle halves it (tan 30° = tan 60° ÷ 2)"
     }
    ],
    "questions": [
@@ -136,8 +136,8 @@
        "TRIG-3060-RECIP"
       ],
       [
-       "1/(square root of 3)",
-       "TRIG-3060-SWAP"
+       "square root of 3",
+       "TRIG-3060-DOUBLE"
       ]
      ]
     },
@@ -158,7 +158,7 @@
       ],
       [
        "(square root of 3)/2",
-       "TRIG-3060-SWAP"
+       "TRIG-3060-DOUBLE"
       ],
       [
        "1/2",
@@ -355,12 +355,12 @@
     {
      "code": "TRIG-090-UNDEF",
      "short": "CON",
-     "text": "Treats division by zero as a number (1/0 = 0 or 1), or calls a ratio that is defined 'not defined'"
+     "text": "Treats division by zero as a number (1/0 = 0 or 1), or calls a defined ratio 'not defined' because it has 0 on top (0/1)"
     },
     {
      "code": "TRIG-090-TREND",
      "short": "CON",
-     "text": "Gets the direction of change wrong: thinks cos grows or sin falls as the angle grows from 0° to 90°"
+     "text": "Gets the direction of change wrong: thinks cos grows or sin falls as the angle grows from 0° to 90°, or that they do not change at all"
     },
     {
      "code": "TRIG-090-ZEROALL",
@@ -515,8 +515,8 @@
        "TRIG-090-SWAP"
       ],
       [
-       "Not defined, not defined, 1, 0",
-       "TRIG-090-SWAP"
+       "1, 1, 1, 0",
+       "TRIG-090-UNDEF"
       ]
      ]
     },
@@ -631,7 +631,7 @@
       ],
       [
        "sec 0° + cosec 90°",
-       "TRIG-090-UNDEF"
+       "TRIG-090-SWAP"
       ],
       [
        "sin 0° ÷ cos 0°",
@@ -698,7 +698,7 @@
     {
      "code": "TRIG-VAL-ARITH",
      "short": "CE",
-     "text": "Slips in the arithmetic with roots, fractions or signs, for example 1/(square root of 2) + 1/(square root of 2) = 2/(square root of 4) = 1"
+     "text": "Slips in the arithmetic with roots, fractions or signs, for example 1/(square root of 2) + 1/(square root of 2) = 2/(square root of 4) = 1, or (square root of 3) x (square root of 3) = square root of 3, or a number divided by itself = 0"
     }
    ],
    "questions": [
@@ -796,8 +796,8 @@
        "TRIG-VAL-TABLE"
       ],
       [
-       "2/(square root of 3)",
-       "TRIG-VAL-RECIP"
+       "(square root of 3)/4",
+       "TRIG-VAL-ARITH"
       ]
      ]
     },
@@ -842,7 +842,7 @@
       ],
       [
        "1/2",
-       "TRIG-VAL-ARITH"
+       "TRIG-VAL-SQ"
       ],
       [
        "4/7",
@@ -880,7 +880,7 @@
      "b": "Analyze",
      "q": "Based on Exercise 11.2 item 1 (ii), whose sign between sec 30° and cosec 60° is not clear in the online copy: evaluate cos 45° ÷ (sec 30° x cosec 60°).",
      "hint": "sec 30° = cosec 60° = 2/(square root of 3), so the bottom is 4/3.",
-     "check": "isclose((1/sqrt(2))/((2/sqrt(3))**2), 3*sqrt(2)/8) and isclose(3*sqrt(2)/8, 0.53, abs_tol=0.005) and isclose((1/sqrt(2))/(3/4), 2*sqrt(2)/3) and isclose((1/sqrt(2))/4, sqrt(2)/8) and isclose((4/3)/(1/sqrt(2)), 4*sqrt(2)/3) and isclose(4*sqrt(2)/3, 1.89, abs_tol=0.005)",
+     "check": "isclose((1/sqrt(2))/((2/sqrt(3))**2), 3*sqrt(2)/8) and isclose(3*sqrt(2)/8, 0.53, abs_tol=0.005) and isclose((1/sqrt(2))/(3/4), 2*sqrt(2)/3) and isclose((1/sqrt(2))/4, sqrt(2)/8) and isclose((1/sqrt(2))/(4/sqrt(3)), sqrt(6)/8) and isclose(sqrt(6)/8, 0.31, abs_tol=0.005)",
      "opts": [
       [
        "3 x (square root of 2)/8, about 0.53",
@@ -895,7 +895,7 @@
        "TRIG-VAL-TABLE"
       ],
       [
-       "4 x (square root of 2)/3, about 1.89",
+       "(square root of 6)/8, about 0.31",
        "TRIG-VAL-ARITH"
       ]
      ]
