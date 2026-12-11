@@ -755,3 +755,21 @@ For a teacher to confirm from the printed book:
 - 5.3e q2 B (47/2): tag SIGNFLIP to CALC. There is no story here to rule a root out; it is a slip in getting the root from 2x + 47 = 0.
 - 5.3e q5 C (18 and 19): tag CALC to SIGNFLIP. It is the root -18 with its minus sign dropped, then the next integer.
 - Description widened: 5.3d SIGN now names a product of two negatives (-5 × (-4) taken as -20); this is 5.3d q7 D (constant 16), where the agent said EXPAND. Tag kept: the hint of the question points at this very sign.
+
+### Block C (11 Dec 2026): tag check 128 of 144, 9 options or tags changed (the blind solve was done when the block was written)
+- 5.3f q7 C (18 and 19): tag CALC to SIGN. It is the root -18 with its minus sign dropped, then the next integer; SIGN's description now names this.
+- 5.3g q1 D: option "7x cm" (no named mistake) replaced by "(13 - x) cm" (PYTH: the two sides added like lengths to make the hypotenuse).
+- 5.3g q9 D: option "The length is 10 + 4 = 14 m" (no named mistake) replaced by "They give the area: 10 + 4 = 14 m²" (MEASURE: adds the sides where the area needs their product).
+- 5.3g q11 D: option "40" (the area of another question; no named mistake) replaced by "14" (CALC: 7² taken as 7 × 2; description widened to name this).
+- 5.3g q12 A: option "Only Ravi is right: the unknown must be the smaller measure" (no named mistake) replaced by "Both are right, and Salma's second root gives another triangle, with the base -8 cm" (KEEPNEG).
+- 5.3h q11 B ("20 boys and 40 girls, as before"): tag NOTASKED to CALC. It fits one condition only (60 children), which CALC names.
+- 5.3h q11 C: option "15 boys and 45 girls, or 45 and 15" (no named mistake gives it) replaced by "₹900 from the boys and ₹900 from the girls" (NOTASKED: a part of the total where the numbers are asked). Check line extended.
+- 5.3i q4 D: option "3x km/h" (no named mistake) replaced by "(3 - x) km/h" (SIGN: the difference written the wrong way round; description widened).
+- 5.3i q11 C (19 and 12 km/h): tag NOTASKED to SIGN. It is the root -12 with its minus sign dropped, then 7 more; SIGN's description now names this.
+- Description widened: 5.3f SUMPROD now names 27x; this is 5.3f q1 D, where the agent said NONE. Tag kept.
+- Kept: 5.3f q3 D (x² + 27x - 182 = 0) stays SUMPROD, though the agent said SIGN: it is what x(27 + x) = 182 gives (see the check line); changing only the sign of x² would also give it.
+- Kept: 5.3g q8 B (altitude 8 cm, base 4 cm) stays RELREV, though the agent said NONE: the base 4 is x - 4, '4 longer' turned into '4 less'.
+- Kept: 5.3h q3 A (15) stays NOTASKED, though the agent said SIGN: 15 is the cost of each article (2 × 6 + 3), given where the number is asked.
+- Kept: 5.3h q7 B (constant 1600) stays ONCE, though the agent said CALC: the factor 2 is the second group, and leaving it out gives the same line.
+- Kept: 5.3h q7 D (constant 1000) stays OTHER, though the agent said CALC: it is x² + (60 - x)² = 1600, each child giving the size of their own group.
+- Kept: 5.3i q10 A (2 hours) stays STREAM, though the agent said NOTASKED: it is 24 ÷ (9 + 3), the stream added going upstream; it is also the downstream time.
