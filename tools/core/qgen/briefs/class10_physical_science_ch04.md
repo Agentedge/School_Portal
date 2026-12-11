@@ -70,9 +70,9 @@ multiple choice items or most exercises. Every figure is a drawing the online co
 | C | 7 | 4.3a | What a lens is and its six kinds; converging and diverging (p. 64; MCQ 1) | 12 questions drafted |
 | C | 8 | 4.3b | Lens terms: C1, C2, R1, R2, principal axis, optic centre, two foci, focal length, focal plane (pp. 65, 67) | 12 questions drafted |
 | C | 9 | 4.4a | The four rules for rays through a lens; drawing an image with two rays (pp. 66-67; Examples 4, 5 in words) | 12 questions drafted |
-| D | 10 | 4.5a | Convex lens, real images: object at infinity, beyond 2F, at 2F, between F and 2F (pp. 67-68; image table) | to do |
-| D | 11 | 4.5b | Convex lens, object at F and between F and the lens: the virtual image, the magnifier, the screen (p. 69; Reflections item 3; MCQ 2) | to do |
-| D | 12 | 4.5c | Concave lens: erect, virtual, diminished image between F and the optic centre (p. 69) | to do |
+| D | 10 | 4.5a | Convex lens, real images: object at infinity, beyond 2F, at 2F, between F and 2F (pp. 67-68; image table) | 12 questions drafted |
+| D | 11 | 4.5b | Convex lens, object at F and between F and the lens: the virtual image, the magnifier, the screen (p. 69; Reflections item 3; MCQ 2) | 12 questions drafted |
+| D | 12 | 4.5c | Concave lens: erect, virtual, diminished image between F and the optic centre (p. 69) | 12 questions drafted |
 | E | 13 | 4.6a | Lab Activity and the lens formula 1/v - 1/u = 1/f with the sign convention; finding f from u and v (pp. 70-73; Reflections item 2) | to do |
 | E | 14 | 4.6b | Using the lens formula: image position, nature and magnification m = v/u (p. 73; Application item 2) | to do |
 | E | 15 | 4.6c | Example 6: a lamp and a screen a fixed distance apart, two positions of the lens (pp. 73-74) | to do |
@@ -247,3 +247,61 @@ For a teacher (A PERSON MUST LOOK):
    later, the air bubble in water.
 6. Questions that show each other's answers must not share a quiz: 4.3a q6, q7, q8 and q12 (the grouping); 4.3b q5,
    q6, q10 and q12 (C1 marked at 2f); 4.3b q7 and q11 (the focal plane); 4.4a q1, q7 and q11 (rule II).
+
+## Block D briefs
+
+Textbook facts used (pp. 67-71, 77, 79): rays from an object at infinity fall on the lens parallel to the axis and meet at
+the focal point, a point-sized image (p. 67); object beyond C2: real, inverted, diminished image between F1 and C1; at
+C2: at C1, real, inverted, same size; between C2 and F2: beyond C1, real, inverted, magnified; at F2: image at
+infinity, its size and nature cannot be discussed (p. 68); between F2 and the optic centre: virtual, erect, magnified,
+on the object's side; a magnified virtual image needs the object closer than the focal length; this is what makes a
+microscope possible (pp. 68-69); concave lens: for any object position on the axis the image is erect, virtual and
+diminished, between the focal point and the optic centre (p. 69, fig. 18); in the Lab Activity a real image is caught on
+the screen, and when none appears the virtual image is seen by looking through the lens, on the object's side (pp.
+70-71); the image table in What we have learnt (p. 77); Reflections item 3 (object at C2, object between F2 and P; no
+printed answer); multiple choice item 2 (p. 79; no printed answer). The book's labels: F2 and C2 on the object's side,
+F1 and C1 on the other side (read from the text; the figures cannot be seen online).
+
+Core ideas and must-knows:
+- 4.5a: the four real-image rows of the table (infinity, beyond C2, at C2, between C2 and F2); every real image of a
+  convex lens is inverted and on the other side; as the object comes from far away towards F2 the image moves away from
+  the lens and grows; same size only at C2.
+- 4.5b: object at F2 gives an image at infinity (nothing to describe); object nearer than the focus gives a virtual,
+  erect, magnified image on the object's side, farther from the lens than the object; real images go on a screen,
+  virtual ones do not.
+- 4.5c: a concave lens always gives an erect, virtual, diminished image between the focus and the optic centre, on
+  the object's side, wherever the object is; it never magnifies and its image never goes on a screen.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch04_blockD.json` (7 for 4.5a, 7 for 4.5b, 5 for
+4.5c), each with its detailed code and the Physical Science short code.
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 101 of 108; all 7 worked out:
+- 4.5a q10 B (40 cm chosen for a LARGER image) and 4.5a q12 B (exactly 20 cm for a diminished image) retagged from
+  SIZE to POSSWAP: the student is choosing an object position from the wrong row of the table.
+- 4.5c q4 B, q7 C and q11 C (a concave lens magnifies when the object is close) retagged from MAG to DEPENDS, and the
+  two descriptions sharpened: MAG is "magnified or same size whatever the position", DEPENDS is "changes with the
+  position". 4.5c q10 A rewritten to "the image of a concave lens is always magnified" (MAG) and its stem no longer
+  says "if the object is close enough".
+- 4.5c q9 B ("both lenses give real, inverted, diminished images") retagged from REAL to LENSSWAP (the convex result
+  copied for the concave lens); LENSSWAP now reads "swaps the two lenses as a whole".
+- From the solve agent: 4.5b q6's stem no longer gives the image distance (10 cm), so the student must choose by nature
+  and by "farther than the object"; 4.5b q11 D now carries a RANGE reason instead of "no image forms"; 4.5c q5 A now
+  carries a reason as the right option does; 4.5b q4 B and 4.5a q10 D shortened so neither stands out by length.
+- The eleven changed questions were solved and tagged again by a third agent (11 of 11; 33 of 33). Kept with a reason:
+  4.5b q4 C (object beyond C2 for a magnified virtual image) is tagged RANGE, which the third agent called weak; it
+  is the "needs the object beyond the focus" half of RANGE. 4.5b q4 D and q9 C (object at the focus) are tagged ATF.
+
+For a teacher (A PERSON MUST LOOK):
+1. F1/C1 and F2/C2 are placed as read from the text (object near F2 and C2); figures 13 to 18 cannot be seen online.
+   If the book labels the other way, swap the labels in 4.5a q1 to q5 and 4.5b q1, q2 and q4.
+2. No answer is printed for multiple choice item 2 (4.5b q7; option (a), worked out here) or for Reflections item 3.
+3. The book does not name the magnifying glass in this section (it names the microscope); 4.5b q11's small print
+   seen through a lens is our example.
+4. Every focal length and distance in Block D is ours. The lens formula is not taught until Block E; the numbers
+   here are chosen so the image table alone gives the answer, and the formula is used only in the `check` lines.
+5. 4.5c q12's image distances (15 cm, 6.7 cm, 13.3 cm) come from the lens formula; a student needs only the rule
+   "always diminished" to see that record (ii) is wrong.
+6. Questions that show each other's answers must not share a quiz: 4.5a q3, q5 and q7 (same size at C2); 4.5a q2, q6
+   and q12 (object beyond C2); 4.5b q1, q4, q5 and q9 (object nearer than the focus); 4.5c q1, q2, q3 and q5 (the
+   single rule for a concave lens).
+
