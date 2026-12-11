@@ -54,9 +54,9 @@ L shell, orbitals for l = 1, the quantum number for size and energy), no answers
 | A | 1 | 6.1a | Electromagnetic waves: vibrating charge, fields at right angles, wavelength, frequency, c = 3 x 10^8 m/s, c = frequency x wavelength (pp. 108-109; Application item 6) | 12 questions drafted |
 | A | 2 | 6.1b | The spectrum: VIBGYOR, red longest and violet shortest, visible 400-700 nm, the electromagnetic spectrum, the rainbow as a continuous spectrum (pp. 108-109; Reflections item 2) | 12 questions drafted |
 | A | 3 | 6.2a | The heated iron rod and Planck: E = h x frequency, h = 6.626 x 10^-34 J s, multiples of h x frequency (p. 110) | 12 questions drafted |
-| B | 4 | 6.2b | Activity 2, flame colours and line spectra: cupric chloride green, strontium chloride crimson red, sodium yellow, fingerprints of elements (pp. 110-111; MCQ 1) | to do |
-| B | 5 | 6.3a | Bohr's model and its limits: stationary orbits, ground and excited states, absorption and emission, Bohr-Sommerfeld (pp. 111-112) | to do |
-| B | 6 | 6.4a | The quantum mechanical model: position and velocity not both known, no fixed path, the orbital (p. 113) | to do |
+| B | 4 | 6.2b | Activity 2, flame colours and line spectra: cupric chloride green, strontium chloride crimson red, sodium yellow, fingerprints of elements (pp. 110-111; MCQ 1) | 12 questions drafted |
+| B | 5 | 6.3a | Bohr's model and its limits: stationary orbits, ground and excited states, absorption and emission, Bohr-Sommerfeld (pp. 111-112) | 12 questions drafted |
+| B | 6 | 6.4a | The quantum mechanical model: position and velocity not both known, no fixed path, the orbital (p. 113) | 12 questions drafted |
 | C | 7 | 6.5a | Principal quantum number n: shells K, L, M, N; size and energy (p. 114; MCQ 4) | to do |
 | C | 8 | 6.5b | Azimuthal quantum number l: 0 to n - 1, sub-shells s, p, d, f (p. 114) | to do |
 | C | 9 | 6.5c | Magnetic quantum number m_l: -l to +l, 2l + 1 orbitals, degenerate orbitals, Tables 1 and 2, shapes (pp. 115-116; MCQ 3) | to do |
@@ -139,3 +139,71 @@ For a teacher (A PERSON MUST LOOK):
 7. Questions that show each other's answers must not share a quiz: 6.1a q3 and 6.1a q5 (c); 6.1a q1 and q2 (the two
    definitions); 6.1b q1 and q5 (the ends); 6.1b q3, q8 and q12 (400 to 700 nm); 6.2a q2 and q5 (h); 6.2a q1, q4 and
    q11 (the rod's colours).
+
+## Block B briefs
+
+Textbook facts used (pp. 109-113, 121-122): Activity 2: a pinch of cupric chloride made into a paste with
+concentrated hydrochloric acid in a watch glass, taken on a platinum loop into a non-luminous flame, gives a green
+flame; strontium chloride gives a crimson red flame; sodium vapour street lamps give yellow light; each element gives
+its own colours at certain discrete wavelengths, called line spectra, which identify atoms as fingerprints identify
+people; the rainbow is a continuous spectrum (p. 109); Fig. 3 "Hydrogen Spectrum" (no values readable). Bohr:
+electrons in stationary orbits (states) of fixed energy at different distances from the nucleus; jumping from a lower
+(ground) state to a higher (excited) state the electron absorbs energy, falling back it gives energy out; energies only
+E1, E2, E3 ... (quantized), the allowed values being energy levels; the lowest is the ground state; Bohr's model explains
+the line spectrum of hydrogen. High-resolution spectroscopes show each hydrogen line split into finer lines, which
+Bohr's model could not explain; Sommerfeld kept Bohr's circular first orbit, added one elliptical orbit to the second
+and two to the third, with the nucleus at one focus; this explained hydrogen's fine lines but failed for atoms with more
+than one electron. Quantum mechanical model: to find an electron's position and velocity light is needed; the electron
+is very small, so the light must have a very short wavelength; that light disturbs the electron's motion, so position
+and velocity cannot both be measured accurately; so electrons have no definite path and the atom has no definite
+boundary; Schrodinger developed the model; an orbital is the region of space around the nucleus where the probability
+of finding the electron is maximum. Reflections item 3 (orbital and Bohr's orbit) and Multiple choice item 1 (which
+quantity does not correspond to the bright lines) are used; no answers are printed.
+
+Core ideas and must-knows:
+- 6.2b: cupric chloride green, strontium chloride crimson red, sodium yellow; the colour comes from the element (both
+  pastes are chlorides made with the same acid); each element gives its own line spectrum, which identifies it; a line
+  spectrum is not a continuous spectrum; the lines differ in frequency, wavelength and energy, not in speed.
+- 6.3a: stationary orbits of fixed energy; ground state lowest; absorb to go up, give out to come down; quantized
+  energy is why the spectrum has lines; Bohr could not explain the finer lines; Sommerfeld's ellipses (1, 2 and 3
+  orbits in the first three levels) explained hydrogen's fine lines but not atoms with more than one electron.
+- 6.4a: very short-wavelength light is needed to see an electron, and it disturbs it; position and velocity cannot both
+  be known; no definite path, no definite boundary; Schrodinger; an orbital is a region of maximum probability, not a
+  path; Bohr's orbit is a fixed path.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch06_blockB.json` (8 for 6.2b, 8 for 6.3a, 7 for
+6.4a), each with its detailed code and the Physical Science short code (CON, MECH, CALC).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 100 of 108; all 8 worked out:
+- 6.2b q5 C carried two mistakes (a rainbow AND the same for every element): now carries only SAME.
+- 6.2b q8 is the book's Multiple choice item 1, whose options are fixed (frequency, wavelength, energy, velocity of
+  light). No single named mistake picks frequency or wavelength over the others; VEL's description now says that a
+  student who thinks the lines differ in speed takes one of the other three as the fixed one. Kept with that reason.
+- 6.3a q3 C and q8 D ("stationary, so its energy never changes, even in a jump"): STAT's description widened to cover it.
+- 6.3a q5 A and D (no mistake fits): A became "Bohr already explained every line, the finer ones included" (LIMIT)
+  and D "a smooth band of all colours, showing the electron can have any energy" (ANY).
+- 6.3a q9 D ("hydrogen has many electrons, each giving one line") became an option with the direction reversed (DIR).
+- 6.4a q8 B: the agent read "a fixed sphere" as a sharp boundary (PATH); the option now says "with a sharp surface"
+  and carries PATH.
+- From the agents' notes: 6.2b q7 C, 6.3a q6 A and 6.3a q12 D no longer stand out by length or by being the only
+  complete answer; 6.2b q10 D, 6.2b q11 C, 6.3a q11 D and 6.4a q4 D no longer carry two mistakes or miss the
+  question; SOMM's description now also covers "ellipses added to one orbit only"; 6.3a q7 says "third level".
+- The changed questions were solved and tagged again by a second pair of agents: 15 of 15; 51 of 51. Kept, with the
+  second agent's notes: 6.2b q2 B (strontium green "since both are chlorides") carries WHICH, the reason it states,
+  though it also gives strontium the wrong colour; 6.4a q3 D (the electron "moves along its fixed orbit too fast to be
+  timed") carries PATH, though its reason is close to WHY.
+
+For a teacher (A PERSON MUST LOOK):
+1. No answers are printed for Reflections item 3 or Multiple choice item 1 (6.2b q8 uses the item: the velocity of
+   light, worked out here).
+2. The notes read Sommerfeld as adding one elliptical orbit to Bohr's second orbit and two to the third; 6.3a q6 and
+   q7 rest on this and a teacher should check it against the printed page and figure.
+3. 6.2b q12 (lines at 450 nm and 650 nm) and 6.4a q7 link this block to E = h x frequency from Block A; the numbers
+   are ours.
+4. 6.3a q10 uses lithium (3 electrons) as an atom with more than one electron; the book names no such atom here.
+5. 6.2b q7 and q10 reason that the colour comes from the metal because both pastes are chlorides made with the same
+   acid; the book says only that each element gives its own colour.
+6. Questions that show each other's answers must not share a quiz: 6.2b q1, q2, q9 and q10 (the flame colours);
+   6.2b q5 and q11 (line and continuous spectra); 6.3a q2 and q12 (ground state); 6.3a q5, q10 and q11 (the limits);
+   6.3a q6 and q7 (Sommerfeld's orbits); 6.4a q2, q5, q10 and q12 (the orbital); 6.4a q3, q6, q7 and q11 (light
+   disturbs the electron).
