@@ -1,0 +1,141 @@
+# Class 10 Physical Science, Chapter 6: Structure of Atom
+
+Source: SCERT Telangana, *Physical Sciences, Class X*, first published 2014, new impressions 2015 to 2021 ("Free
+distribution by Govt. of T.S. 2021-22"), Chapter 6, pp. 107-123.
+Official copy: https://scert.telangana.gov.in/pdf/publication/ebooks2019/10%20physics%20em%202021.pdf
+Read on 2026-12-11 (detailed notes asked of the reading tool, not a word-for-word copy; the chapter starts a little
+after character 195,000 of the file's text and ends between characters 225,000 and 325,000). This is the copy named in
+`PROGRESS.md`. The school (Stephen) confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27. That is his
+word, not a page-by-page comparison; a teacher should still check this topic list against the book used in class.
+
+**The notes show no section numbers in this chapter** (only "Chapter 6" and the headings). The section numbers in
+the topic codes below (6.1 to 6.6) are ours: one number per main part, in the order the parts appear. Two readings
+of the same pages gave page numbers one apart for the later parts (for example electronic configuration on p. 117
+or p. 118), so the page numbers below may be off by one.
+
+Textbook headings and content: opening questions on sub-atomic particles and the models of Thomson, Rutherford and
+Bohr, Activity 1 (make your own model of an atom and compare) (p. 107); Spectrum and the wave nature of light:
+VIBGYOR blending continuously; electromagnetic waves from a vibrating (oscillating) electric charge, a changing
+electric field making a changing magnetic field, the two at right angles to each other and to the direction of
+travel; c = 3 x 10^8 m/s; wavelength = the distance between successive peaks; frequency = the number of peaks
+passing a point per unit time, in s^-1; c = (frequency) x (wavelength), wavelength inversely proportional to
+frequency; red longest and violet shortest wavelength; Fig. 1 (the wave) and Fig. 2 (the electromagnetic spectrum
+from gamma rays and X-rays through UV, visible, IR and microwaves to radio waves, visible marked at 400, 500, 600 and
+700 nm) (pp. 108-109) = our 6.1; the heated iron rod: red, then orange, yellow, blue, and white if hot enough, other
+colours given out too but one is too intense; Deepavali fireworks; Planck: energy given out or taken in only in
+multiples h x frequency, 2 h x frequency, ... n h x frequency, E = h x frequency, h = 6.626 x 10^-34 J s; red
+(lower frequency) less energy than blue (p. 110) = our 6.2 (first part); Activity 2: cupric chloride paste with
+concentrated hydrochloric acid on a platinum loop in a non-luminous flame (green), strontium chloride (crimson red);
+sodium vapour street lamps (yellow); each element gives its own line spectrum, like fingerprints (pp. 110-111) =
+our 6.2 (second part); Bohr's model: stationary orbits of fixed energy, ground state and excited states, energy
+absorbed to jump up and given out to fall back, energies E1, E2, E3 ...; Bohr box (Nobel Prize 1922) (p. 111);
+limits: explains hydrogen's line spectrum but not the finer lines seen with high-resolution spectroscopes;
+Bohr-Sommerfeld elliptical orbits, still failing for atoms with more than one electron (p. 112) = our 6.3;
+Quantum mechanical model: position and velocity of an electron cannot both be known exactly, so no fixed paths and
+no definite boundary; Schrodinger; orbital = the region where the probability of finding the electron is maximum;
+Planck box (Nobel Prize 1918) (p. 113) = our 6.4; Quantum numbers: n (1, 2, 3 ...; K, L, M, N; size and energy);
+l (0 to n - 1; s, p, d, f) (p. 114); m_l (-l to +l, 2l + 1 values; p_x, p_y, p_z; degenerate orbitals; Table 1:
+s 1, p 3, d 5, f 7; shapes: s spherical, p dumbbell, d double dumbbell) (p. 115); Table 2 (orbitals per sub-shell
+up to n = 4); Table 3 (s 2, p 6, d 10, f 14); spin m_s = +1/2 or -1/2, the sodium doublet (p. 116) = our 6.5;
+Electronic configuration nl^x, H 1s1, He 1s2 (p. 117); Pauli exclusion principle (p. 118); Aufbau principle: 2n^2
+per shell, 2(2l + 1) per sub-shell, (n + l) rule, lower n first when equal, the printed order 1s < 2s < 2p < 3s <
+3p < 4s < 3d < 4p < 5s < 4d < 5p < 6s < 4f < 5d < 6p < 7s < 5f < 6d < 7p < 8s (pp. 118-119); Hund's rule, carbon
+1s2 2s2 2p2 (p. 119); configurations of H, He, Li, Be, B; Activity 3 (C to Ca, no answers printed) (p. 120) = our
+6.6; Key words, What we have learnt (p. 120); Improve your learning: Reflections (item 2: the rainbow as a
+continuous spectrum), Application (item 6: a radio wave of wavelength 1.0 m, find its frequency; maximum electrons in
+a shell, sub-shell and orbital; sodium's last electron; a 1s1 electron), Multiple choice items 1 to 4 (bright lines,
+L shell, orbitals for l = 1, the quantum number for size and energy), no answers printed (pp. 121-122); projects
+(p. 122).
+
+## Topic list (14 topics, 4 blocks, all unverified)
+
+| Block | Seq | Code | Topic | Status |
+|---|---|---|---|---|
+| A | 1 | 6.1a | Electromagnetic waves: vibrating charge, fields at right angles, wavelength, frequency, c = 3 x 10^8 m/s, c = frequency x wavelength (pp. 108-109; Application item 6) | 12 questions drafted |
+| A | 2 | 6.1b | The spectrum: VIBGYOR, red longest and violet shortest, visible 400-700 nm, the electromagnetic spectrum, the rainbow as a continuous spectrum (pp. 108-109; Reflections item 2) | 12 questions drafted |
+| A | 3 | 6.2a | The heated iron rod and Planck: E = h x frequency, h = 6.626 x 10^-34 J s, multiples of h x frequency (p. 110) | 12 questions drafted |
+| B | 4 | 6.2b | Activity 2, flame colours and line spectra: cupric chloride green, strontium chloride crimson red, sodium yellow, fingerprints of elements (pp. 110-111; MCQ 1) | to do |
+| B | 5 | 6.3a | Bohr's model and its limits: stationary orbits, ground and excited states, absorption and emission, Bohr-Sommerfeld (pp. 111-112) | to do |
+| B | 6 | 6.4a | The quantum mechanical model: position and velocity not both known, no fixed path, the orbital (p. 113) | to do |
+| C | 7 | 6.5a | Principal quantum number n: shells K, L, M, N; size and energy (p. 114; MCQ 4) | to do |
+| C | 8 | 6.5b | Azimuthal quantum number l: 0 to n - 1, sub-shells s, p, d, f (p. 114) | to do |
+| C | 9 | 6.5c | Magnetic quantum number m_l: -l to +l, 2l + 1 orbitals, degenerate orbitals, Tables 1 and 2, shapes (pp. 115-116; MCQ 3) | to do |
+| C | 10 | 6.5d | Spin quantum number +1/2 and -1/2; most electrons in an orbital (2), a sub-shell (2(2l + 1)) and a shell (2n^2) (pp. 116, 118; MCQ 2) | to do |
+| D | 11 | 6.6a | Electronic configuration, the nl^x notation, H and He (p. 117) | to do |
+| D | 12 | 6.6b | Pauli exclusion principle; the four quantum numbers of an electron (p. 118; Application items on sodium and 1s1) | to do |
+| D | 13 | 6.6c | Aufbau principle: the (n + l) rule and the energy order (pp. 118-119) | to do |
+| D | 14 | 6.6d | Hund's rule; carbon; configurations from H to Ca, Activity 3 (pp. 119-120) | to do |
+
+Not used: Activity 1 and the opening questions (open answers: the students' own models); the Bohr and Planck boxes
+(biography); Deepavali fireworks (a question with no taught answer); the Reflections items that ask "what
+information does a configuration give" and similar open answers; the projects. Shapes of orbitals (6.5c) are asked
+in words only (spherical, dumbbell, double dumbbell), never from a figure.
+
+## Block A briefs
+
+Textbook facts used (pp. 108-110, 120-122): VIBGYOR, the colours blending continuously; electromagnetic waves come
+from an oscillating electric charge, whose changing electric field makes a changing magnetic field; the two fields
+are at right angles to each other and to the direction of travel; c = 3 x 10^8 m/s; wavelength = distance between
+successive peaks; frequency = number of peaks passing a point per unit time, in s^-1; c = frequency x wavelength, so
+a higher frequency means a shorter wavelength; red longest and violet shortest wavelength; Fig. 2: gamma rays and
+X-rays at the short end, then UV, visible (400 to 700 nm), IR, microwaves, radio waves at the long end; the heated
+iron rod glows red, then orange, yellow, blue, and white if hot enough, with other colours given out too but one too
+intense to see the rest; Planck: energy only in multiples h x frequency, 2 h x frequency, ... n h x frequency;
+E = h x frequency; h = 6.626 x 10^-34 J s; red carries less energy than blue. Reflections item 2 (rainbow as a
+continuous spectrum) and Application item 6 (radio wave of 1.0 m) are used; no answers are printed.
+
+Core ideas and must-knows:
+- 6.1a: an electromagnetic wave comes from a vibrating charge; electric field, magnetic field and direction of travel
+  are at right angles to one another; wavelength is peak to next peak; frequency is peaks per second at one point;
+  c = frequency x wavelength with c = 3 x 10^8 m/s for all light, so frequency and wavelength go opposite ways.
+- 6.1b: VIBGYOR in order; red longest wavelength and lowest frequency, violet shortest and highest; visible light is
+  about 400 to 700 nm; the electromagnetic spectrum runs from gamma rays (short) to radio waves (long), and visible
+  light is only a small part of it; the rainbow's colours blend with no gaps (continuous spectrum).
+- 6.2a: a heated rod glows red, orange, yellow, blue, then white; energy is given out or taken in only in whole
+  multiples of h x frequency; E = h x frequency with h = 6.626 x 10^-34 J s; higher frequency, more energy per
+  quantum.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch06_blockA.json` (9 for 6.1a, 7 for 6.1b, 9 for
+6.2a), each with its detailed code and the Physical Science short code (CON, FORM, UNIT, CALC).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 100 of 108; all 8 worked out:
+- 6.1a q4 D and q11 C each carried two mistakes (wavelength wrong AND speed wrong). q4 now asks for the wavelength
+  and the speed, so D ("wavelength decreases, speed increases") carries only SPEED; q11 C now says only that the
+  wavelength does not change (INV).
+- 6.1a q5 C (3 x 10^-8 per second): kept as POW; POW's description now also covers turning a power's sign the wrong
+  way.
+- 6.1a q10 B (4000 nm, a decimal slip no mistake covers) became 4 x 10^16 nm (the minus sign of 10^-7 dropped: POW).
+- 6.1b q7 B and C: tags swapped, then C rewritten (UV put beyond infrared: EMORDER), see the third check below.
+- 6.1b q8 D (600 nm called ultraviolet, no mistake fits) became 6 x 10^-16 nm (multiplied by 10^-9 instead of
+  dividing); RANGE's description now covers that.
+- 6.2a q9 D (energy four times when the frequency doubles): a new named mistake PS-ATOM-PLANCK-SQUARE (energy taken
+  to grow with the square of the frequency).
+- From the agents' notes: 6.2a q11 no longer says the rod glows blue "because" of the quantum energy, and says
+  "later than red" (blue is not straight after red); 6.1a q2 D no longer copies the right option; 6.1b q4 C and
+  q5 D no longer carry two mistakes; 6.1b q9 and q11 no longer have a right option that stands out by its numbers or
+  its length; 6.1a q10 C is now converted to nanometres (2.5 x 10^15 nm) so it carries only CFORM; 6.1b q11 D no
+  longer gives radio waves a frequency.
+- The changed questions were solved and tagged again by a second pair of agents (12 of 12; 36 of 39, two fixed and
+  one kept), and the last six by a third agent (6 of 6; 15 of 18, all three kept with the reasons below):
+  - 6.1a q11 D ("Right: frequency and wavelength always rise together") keeps INV: it is the only reason the
+    option states, though agreeing with the student also accepts the student's "speed four times".
+  - 6.1b q7 B ("next to red; shorter than red's") keeps ENDS: only red taken as the short end explains both halves.
+    EMORDER explains the position only.
+  - 6.1b q9 A ("the lower frequency lies at the violet end") keeps INV: the option computes 667 nm correctly and
+    then reads the low frequency as the violet side; ENDS fits too, and D carries ENDS on its own.
+
+For a teacher (A PERSON MUST LOOK):
+1. The notes show no section numbers; 6.1 to 6.6 are ours.
+2. No answers are printed for Reflections item 2 or Application item 6 (6.1a q5 uses the item: 3 x 10^8 per second,
+   worked out here).
+3. Every wavelength, frequency and energy other than c, h, 400 to 700 nm and the 1.0 m radio wave is ours. The 1 nm
+   = 10^-9 m conversion is given in the question each time it is needed.
+4. 6.1b q10 places microwaves beyond infrared, as the notes read Fig. 2; the figure itself could not be seen.
+5. 6.2a q6 rests on the book's sentence that one colour is so intense that the others are hard to see, and 6.1a q8
+   on its wording that a vibrating charge makes a changing electric field, which makes a changing magnetic field. A
+   teacher should check both against the printed page.
+6. The book does not use the word "quantum" for one h x frequency in these pages (the notes say so); the questions
+   use "one quantum" for h x frequency. A teacher should say whether that word is fine for the class.
+7. Questions that show each other's answers must not share a quiz: 6.1a q3 and 6.1a q5 (c); 6.1a q1 and q2 (the two
+   definitions); 6.1b q1 and q5 (the ends); 6.1b q3, q8 and q12 (400 to 700 nm); 6.2a q2 and q5 (h); 6.2a q1, q4 and
+   q11 (the rod's colours).
