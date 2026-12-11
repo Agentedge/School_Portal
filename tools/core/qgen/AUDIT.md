@@ -28,7 +28,7 @@ so the run does both checks on it; on every other block it does the tag check on
 | Mathematics | 4 Pair of Linear Equations in Two Variables | B | `class10_mathematics_ch04_blockB.json` | 48 | 144 | tags | checked (tags 128 of 144 agree; 12 fixed) |
 | Mathematics | 4 Pair of Linear Equations in Two Variables | C | `class10_mathematics_ch04_blockC.json` | 60 | 180 | tags | checked (tags 154 of 180 agree; 22 fixed) |
 | Mathematics | 4 Pair of Linear Equations in Two Variables | D | `class10_mathematics_ch04_blockD.json` | 48 | 144 | tags | checked (tags 128 of 144 agree; 12 fixed) |
-| Mathematics | 4 Pair of Linear Equations in Two Variables | E | `class10_mathematics_ch04_blockE.json` | 48 | 144 | tags | to do |
+| Mathematics | 4 Pair of Linear Equations in Two Variables | E | `class10_mathematics_ch04_blockE.json` | 48 | 144 | tags | checked (tags 125 of 144 agree; 16 fixed) |
 | Mathematics | 4 Pair of Linear Equations in Two Variables | F | `class10_mathematics_ch04_blockF.json` | 48 | 144 | tags | to do |
 | Mathematics | 4 Pair of Linear Equations in Two Variables | G | `class10_mathematics_ch04_blockG.json` | 36 | 108 | tags | to do |
 | Mathematics | 5 Quadratic Equations | A | `class10_mathematics_ch05_blockA.json` | 60 | 180 | tags | to do |
@@ -75,6 +75,7 @@ so the run does both checks on it; on every other block it does the tag check on
 
 ## Run log (newest first; one line per block: date, block, results, what was fixed, anything a person must look at)
 
+- 2026-12-11: Maths Ch 4 Block E. Tag check 125 of 144; 16 options or tags changed: 8 tags corrected, 8 options replaced, 2 new named mistakes (AGEDIGIT-TWOFACTS, AGEDIGIT-GAPFIXED); 2 descriptions widened; 3 tags kept with reasons. More than 10 changes: a teacher should look at 4.3.2c q8, 4.3.2c q12 and 4.3.2d q8 first.
 - 2026-12-11: Maths Ch 4 Block D. Tag check 128 of 144; 12 options or tags changed: 6 tags corrected, 6 options replaced or reworded; 4 descriptions widened or sharpened; 5 tags kept with reasons. More than 10 changes: a teacher should look at 4.2.3f q10, 4.3.1a q8 and 4.3.1b q5 first.
 - 2026-12-11: Maths Ch 4 Block C. Tag check 154 of 180; 22 options or tags changed: 6 tags corrected, 16 options replaced or reworded (4.2.3d q9's question reworded to ask for which k the lines are parallel; same answer), 1 new named mistake (FINDK-CONSTMEET); 5 descriptions widened or sharpened; 4 tags kept with reasons. More than 10 changes: a teacher should look at 4.2.3d q9, 4.2.3d q10 and 4.2.3e q11 first.
 - 2026-12-11: Maths Ch 4 Block B. Tag check 128 of 144; 12 options or tags changed: 2 tags corrected, 10 options replaced or reworded (6 of them in 4.2.1c, the topic on the words consistent and dependent); 1 description widened; 4 tags kept with reasons. More than 10 changes: a teacher should look at 4.2.1c q2, q3 and q9 first.
