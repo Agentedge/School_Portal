@@ -45,7 +45,7 @@
     {
      "code": "GEO-SIM-PALG-PART",
      "short": "STEP",
-     "text": "Uses the whole side instead of the part cut off by the mid-point or point of trisection, or the wrong part (one third where two thirds is meant)"
+     "text": "Uses the whole side instead of the part cut off by the mid-point or point of trisection, or the wrong part (one third where two thirds is meant, a half where a third is meant)"
     },
     {
      "code": "GEO-SIM-PALG-FACTOR",
@@ -55,7 +55,7 @@
     {
      "code": "GEO-SIM-PALG-ASKED",
      "short": "STEP",
-     "text": "Stops at an in-between value (x alone, a square, the hypotenuse) instead of the length or sum asked"
+     "text": "Stops at an in-between value (x alone, a square, the hypotenuse) instead of the length or sum asked, or goes one step too far (the length when its square is asked)"
     }
    ],
    "questions": [
@@ -174,7 +174,7 @@
       ],
       [
        "4BL² = AB² + 4AC²",
-       "GEO-SIM-PALG-PART"
+       "GEO-SIM-PALG-FACTOR"
       ],
       [
        "BL = AB + AC/2",
@@ -203,7 +203,7 @@
       ],
       [
        "100 cm²",
-       "GEO-SIM-PALG-FACTOR"
+       "GEO-SIM-PALG-ASKED"
       ]
      ]
     },
@@ -299,7 +299,7 @@
       ],
       [
        "117 cm²",
-       "GEO-SIM-PALG-FACTOR"
+       "GEO-SIM-PALG-ASKED"
       ],
       [
        "157 cm²",
@@ -634,7 +634,7 @@
       ],
       [
        "Rani is wrong: the area on the hypotenuse is 6 + 8 = 14 cm², not 10 cm².",
-       "GEO-SIM-ONSIDE-PERIM"
+       "GEO-SIM-ONSIDE-NOTSIM"
       ]
      ]
     },
@@ -708,7 +708,7 @@
     {
      "code": "GEO-SIM-STMT-SWAP",
      "short": "SE",
-     "text": "Forms the converse wrongly: puts 'not' into the parts instead of swapping them, keeps the order, or swaps only part"
+     "text": "Forms the converse wrongly: puts 'not' into the parts instead of swapping them, keeps the order, swaps only part, or joins the parts with 'and'; or calls the negation the converse"
     },
     {
      "code": "GEO-SIM-STMT-CONVTRUE",
@@ -867,7 +867,7 @@
       ],
       [
        "The converse of the statement is true.",
-       "GEO-SIM-STMT-SWAP"
+       "GEO-SIM-STMT-STOP"
       ]
      ]
     },
