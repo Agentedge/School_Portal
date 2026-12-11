@@ -20,17 +20,17 @@
     {
      "code": "GEO-TAN-LINE-CHORD",
      "short": "NOT",
-     "text": "Mixes up the chord with the secant line or with a diameter: the chord is only the segment between the two common points, and it need not pass through the centre"
+     "text": "Mixes up the chord with a line or with a diameter: the chord is only the segment between the two common points of a secant, and it need not pass through the centre; calling a tangent, a secant or any whole line a chord or a diameter, or thinking a diameter is not a chord, is this mistake"
     },
     {
      "code": "GEO-TAN-LINE-FOURTH",
      "short": "CON",
-     "text": "Miscounts the cases: thinks a line can meet a circle in three or more points, or leaves one of the three cases out"
+     "text": "Miscounts the cases: thinks a line can meet a circle in three or more points, or forgets the case of exactly one common point (the tangent)"
     },
     {
      "code": "GEO-TAN-LINE-NONE",
      "short": "CON",
-     "text": "Calls a line that misses the circle a tangent because it is close to the circle, or thinks such a line is impossible"
+     "text": "Mixes up the line that misses the circle with the others: calls a non-intersecting line a tangent (because it is close) or a secant, calls a tangent a non-intersecting line (because it does not cut the circle), or thinks such a line is impossible"
     },
     {
      "code": "GEO-TAN-LINE-CONTACT",
@@ -40,7 +40,7 @@
     {
      "code": "GEO-TAN-LINE-DIST",
      "short": "CON",
-     "text": "Compares the distance of the line from the centre with the diameter instead of the radius, or turns the comparison round"
+     "text": "Gets the distance test wrong: compares the distance of the line from the centre with the diameter instead of the radius, turns the comparison round, or puts the case \"distance equal to the radius\" on the wrong side (secant or no common point instead of tangent)"
     }
    ],
    "questions": [
@@ -87,8 +87,8 @@
        null
       ],
       [
-       "non-intersecting line",
-       "GEO-TAN-LINE-NONE"
+       "diameter",
+       "GEO-TAN-LINE-CHORD"
       ]
      ]
     },
@@ -112,7 +112,7 @@
       ],
       [
        "chord",
-       "GEO-TAN-LINE-CHORD"
+       "GEO-TAN-LINE-CONTACT"
       ]
      ]
     },
@@ -180,7 +180,7 @@
       ],
       [
        "Lata is wrong: l is a secant.",
-       "GEO-TAN-LINE-SECTAN"
+       "GEO-TAN-LINE-NONE"
       ],
       [
        "Lata is wrong: l is a chord.",
@@ -273,8 +273,8 @@
        "GEO-TAN-LINE-SECTAN"
       ],
       [
-       "l is 6 cm from O, so AB must be shorter than the diameter.",
-       "GEO-TAN-LINE-DIST"
+       "l is a secant, but AB is not a diameter: a diameter is not a chord.",
+       "GEO-TAN-LINE-CHORD"
       ],
       [
        "l is the chord AB itself.",
@@ -351,17 +351,17 @@
     {
      "code": "GEO-TAN-ONE-COUNT",
      "short": "CON",
-     "text": "Thinks a circle has only a few tangents (one, two or four) instead of one at every point, that is, infinitely many"
+     "text": "Miscounts the tangents of a circle: thinks it has only a few (one, two or four) instead of one at every point, that is, infinitely many, or that no tangent can be drawn at a point of the circle"
     },
     {
      "code": "GEO-TAN-ONE-PAR",
      "short": "CON",
-     "text": "Miscounts parallel tangents: a circle has at most two tangents parallel to a given line, so only one more parallel to a given tangent"
+     "text": "Gets parallel tangents wrong: miscounts them (a circle has at most two tangents parallel to a given line, so only one more parallel to a given tangent), or does not see that two parallel tangents touch at the two ends of a diameter (so the tangents at the ends of a diameter are parallel)"
     },
     {
      "code": "GEO-TAN-ONE-LIMIT",
      "short": "CON",
-     "text": "Does not see the tangent as the secant whose two points have come together: thinks turning the tangent keeps it a tangent, or that the tangent is a secant or chord"
+     "text": "Does not see the tangent as the secant whose two points have come together: thinks turning the tangent about P keeps it a tangent or lifts it off the circle, or takes a secant or chord (such as the line through two points of the circle) for the tangent"
     },
     {
      "code": "GEO-TAN-ONE-CHORDLEN",
@@ -563,8 +563,8 @@
        "GEO-TAN-ONE-PAR"
       ],
       [
-       "They are the same line, since both touch the circle on AB.",
-       "GEO-TAN-ONE-MANY"
+       "They are both the line AB, which touches the circle at A and at B.",
+       "GEO-TAN-ONE-LIMIT"
       ]
      ]
     },
@@ -660,7 +660,7 @@
       ],
       [
        "The chord at 2 cm is the longest, because it is nearest to the tangent.",
-       "GEO-TAN-ONE-LIMIT"
+       "GEO-TAN-ONE-CHORDLEN"
       ],
       [
        "All three are 10 cm, because they are parallel.",
@@ -678,12 +678,12 @@
     {
      "code": "GEO-TAN-PERP-ANGLE",
      "short": "CON",
-     "text": "Gives the angle between the tangent and the radius at the point of contact as something other than 90°, or takes the chord for the radius"
+     "text": "Gets the right angle at the point of contact wrong: gives the angle between the tangent and the radius as something other than 90° (for example treats the radius as lying along the tangent, so copies the given tangent-chord angle as the radius-chord angle), puts the right angle at another vertex, or takes the chord for the radius"
     },
     {
      "code": "GEO-TAN-PERP-PROOF",
      "short": "STEP",
-     "text": "Gets the key step of the proof wrong: says the other points of the tangent are inside the circle, that OQ = OP or OQ < OP, or that the perpendicular is the longest segment"
+     "text": "Gets the key step of the proof wrong or turns it round: says the other points of the tangent are inside the circle, that OQ = OP or OQ < OP, that the perpendicular is the longest segment, or that one point Q of a line lying outside the circle is enough to make the line a tangent"
     },
     {
      "code": "GEO-TAN-PERP-NORMAL",
@@ -693,7 +693,7 @@
     {
      "code": "GEO-TAN-PERP-CONV",
      "short": "CON",
-     "text": "Misstates the converse or result (ii): thinks any line through the end of a radius is a tangent, that the perpendicular must be at the centre, or that the perpendicular to a tangent at its point of contact need not pass through the centre"
+     "text": "Misstates the converse or result (ii): thinks any line through the end of a radius is a tangent (or perpendicular to it), or that none is because every such line is a secant; that the perpendicular must be at the centre; or that the perpendicular to a tangent at its point of contact need not pass through the centre"
     },
     {
      "code": "GEO-TAN-PERP-SUM",
@@ -785,12 +785,12 @@
        "GEO-TAN-PERP-PROOF"
       ],
       [
-       "The radius is half of the diameter.",
+       "Every point of XY is at the same distance from O as P.",
        "GEO-TAN-PERP-PROOF"
       ],
       [
-       "Angles on a straight line add to 180°.",
-       "GEO-TAN-PERP-SUM"
+       "Any line through the end of a radius is perpendicular to it.",
+       "GEO-TAN-PERP-CONV"
       ],
       [
        "The shortest segment from a point to a line is the perpendicular.",
@@ -862,7 +862,7 @@
        "GEO-TAN-PERP-SUM"
       ],
       [
-       "35°",
+       "90°",
        "GEO-TAN-PERP-ANGLE"
       ],
       [
@@ -1006,7 +1006,7 @@
     {
      "code": "GEO-TAN-LEN-ADD",
      "short": "CE",
-     "text": "Adds the squares when one must be taken away: (tangent)² = (distance)² + (radius)²"
+     "text": "Adds the two known squares when one must be taken away (for example (tangent)² = (distance)² + (radius)², or (radius)² = (distance)² + (tangent)²), so the unknown is wrongly made the hypotenuse"
     },
     {
      "code": "GEO-TAN-LEN-ROOT",
@@ -1021,7 +1021,7 @@
     {
      "code": "GEO-TAN-LEN-HYP",
      "short": "SE",
-     "text": "Puts the right angle at the wrong vertex (at the external point or at the centre), so takes the tangent or the radius as the hypotenuse"
+     "text": "Puts the right angle at the wrong vertex (at the external point or at the centre), so treats a given or written tangent or radius as the hypotenuse; with the numbers this means taking squares away where they must be added, or writing (tangent)² = (distance)² + (radius)² when the tangent is written in terms of the radius"
     },
     {
      "code": "GEO-TAN-LEN-DIAM",
