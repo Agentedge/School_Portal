@@ -53,9 +53,9 @@ items are printed. Answers printed only for Application item 4 (1 T).
 | B | 5 | 10.2a | The field of a straight wire: Activity 4, circles, the right-hand thumb rule, closed lines (pp. 214-215) | 12 questions drafted |
 | B | 6 | 10.2b | The field of a circular coil: Activity 5, the field at the centre (pp. 215-216) | 12 questions drafted |
 | B | 7 | 10.2c | The field of a solenoid: Activity 6, like a bar magnet, closed loops (Reflections item 1) (pp. 216-217) | 12 questions drafted |
-| C | 8 | 10.3a | The force on a moving charge: Activity 7 (the television), F = qvB, F = qvB sin(theta), zero along the field (pp. 217-218) | to do |
-| C | 9 | 10.3b | The right-hand rule for the force on positive and negative charges (pp. 218-219) | to do |
-| C | 10 | 10.3c | A charge moving at right angles to the field goes in a circle: Example 1, r = mv/qB, T = 2 pi m/qB (p. 219) | to do |
+| C | 8 | 10.3a | The force on a moving charge: Activity 7 (the television), F = qvB, F = qvB sin(theta), zero along the field (pp. 217-218) | 12 questions drafted |
+| C | 9 | 10.3b | The right-hand rule for the force on positive and negative charges (pp. 218-219) | 12 questions drafted |
+| C | 10 | 10.3c | A charge moving at right angles to the field goes in a circle: Example 1, r = mv/qB, T = 2 pi m/qB (p. 219) | 12 questions drafted |
 | D | 11 | 10.3d | The force on a current-carrying wire: F = ILB, F = ILB sin(theta), Application item 4, Multiple choice items 3, 4 and 6 (pp. 220-221) | to do |
 | D | 12 | 10.3e | Activity 8: the wire between the poles of a horseshoe magnet, reversing, why it moves (pp. 221-222) | to do |
 | D | 13 | 10.4a | The electric motor: the couple, brushes and rings, energy change, Fleming's left-hand rule (Multiple choice item 1) (pp. 222-224) | to do |
@@ -220,3 +220,64 @@ For a teacher (A PERSON MUST LOOK):
    circles); 10.2a q4, q5, q9 and q12 (the sense of the circles); 10.2b q1 and q12 (at right angles to the coil); 10.2b
    q5, q8, q10 and q11 (the needle's south end and the north face); 10.2c q2, q5 (the jerk); 10.2c q3, q4, q9 and q10
    (north to south outside, closed loops); 10.2c q7 and q11 (finding the north end).
+
+## Block C briefs
+
+Textbook facts used (pp. 217-219): Activity 7: a bar magnet brought near the screen of an old (CRT) television distorts
+the picture, which comes back when the magnet is taken away; the book asks why, and whether the motion of the electrons
+reaching the screen is affected; the field exerts a force on moving charges, the magnetic force; the force depends on
+the charge, the speed, the flux density and the angle between v and B; F = qvB, "only when" v is at right angles to B;
+F = qvB sin(theta), theta the angle between the field and the velocity; a charge moving along or against the field
+feels no force (sin 0 = 0); the direction: keep the right-hand fingers along the velocity, curl them towards the field,
+and the thumb gives the force (for a positive charge); for v at right angles to B, forefinger along v, middle finger
+along B, thumb gives F, all at right angles; the force is always at right angles to both v and B; for a negative charge,
+find the force as for a positive charge and reverse it; Example 1 (no numbers): a charge moving at right angles to a
+field into the page goes in a circle because the force is always at right angles to the velocity; the magnetic force is
+the centripetal force, qvB = mv^2/r, r = mv/(qB), T = 2 pi r/v = 2 pi m/(qB).
+
+Core ideas and must-knows:
+- 10.3a: what Activity 7 shows; F = qvB at right angles; F = qvB sin(theta) with theta between v and B; no force along
+  the field or (from the formula) at rest; working forward and backwards with powers of ten; how F changes when v or B
+  changes.
+- 10.3b: the curl rule and the three-finger rule; the force at right angles to both v and B; reversing for an electron;
+  directions given as east, north and up, and working back to the field.
+- 10.3c: why a circle; qvB = mv^2/r; r = mv/(qB) and T = 2 pi m/(qB); the speed is unchanged; r grows with v and m, falls
+  with B; T does not depend on v.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch10_blockC.json` (6, 3 and 5 per topic). In the
+`check` lines a direction is a triple (east, north, up), and the force on a positive charge is the cross product v x B.
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 103 of 108; all 5 worked out:
+- 10.3a q5 C ("half the largest force, qvB/2", for motion along the field, SIN or ALONGB): retagged ALONGB.
+- 10.3a q9 A ("it doubles", NONE): replaced by "a quarter" (FORM, F = qB/v); q9 C ("it is halved") retagged REST (the
+  speed left out).
+- 10.3b q11 B ("both: the rule gives either direction", NONE): replaced by "neither: an electron feels no magnetic force"
+  (NEG).
+- 10.3c q4 B ("T = 2 pi mv/(qB)", TDEP or RFORM): first kept as TDEP with TDEP widened to "depends on the speed either
+  way"; the second agent showed it comes exactly from r = mv^2/(qB) put into T = 2 pi r/v, so it is now CENTRI.
+- From the agents' notes: 10.3b q9 B (thumb along v, forefinger along B, middle finger gives F) is also a correct
+  right-handed rule, so it had two right answers; it is now "thumb along the field, forefinger along the velocity" (the
+  opposite direction, RULE, which now names the thumb along B), the stem asks for the book's rule, and the right option
+  was shortened; 10.3b q4 B no longer repeats the wording of q1 A.
+- The 6 changed questions were solved and tagged again by a second pair of agents: 6 of 6; 17 of 18 (the one, 10.3c q4
+  B, retagged as above).
+- Kept with a reason: 10.3a q5 D ("qB, since the speed does not matter") is REST; ALONGB also fits. 10.3a q8 B (largest
+  at 0 degrees) is ALONGB; SIN also fits. 10.3a q10 B (F x q x B) is FORM; CALC is a weaker fit. 10.3a q11 A (Sita: the
+  magnet is too weak) is ALONGB, a loose fit (it expects a force along the field from a stronger magnet). 10.3b q3 D and
+  q9 C are ALONG. 10.3c q2 B is CENTRI; STRAIGHT also fits. 10.3c q4 D and q9 C: TDEP and RFORM both fit.
+
+For a teacher (A PERSON MUST LOOK):
+1. The book has no numbers on these pages; every charge, speed, field, mass and radius is ours. The masses and charges
+   in 10.3c are made-up round values, not a real particle.
+2. The book does not say that a charge at rest feels no force (10.3a q7), that the force is largest at 90 degrees (q8),
+   or that the speed stays the same in the circle (10.3c q5); these are worked out from its formula and from "the force
+   is always at right angles to the velocity", and the book's T = 2 pi r/v uses one speed v.
+3. Every direction (east, north, up) is ours; the book's own example only has a field into the page. Questions say
+   "upwards" and "vertically" so that the three directions are at right angles.
+4. 10.3b q9 depends on the finger order the book prints (forefinger v, middle finger B, thumb F); please check it on
+   the page, as the notes come from garbled text.
+5. Several questions show each other's answers and must not share a quiz: 10.3a q2, q5, q7, q8 and q11 (no force along
+   the field, at right angles gives qvB); 10.3a q4, q6 and q10 (the same charge and field); 10.3b q4, q5, q8 and q12
+   (east and north give up, reversed for an electron); 10.3b q1 and q9 (the rules); 10.3c q2, q3 and q11 (qvB = mv^2/r
+   and r = mv/(qB) are printed in q11); 10.3c q4, q6, q7, q9 and q10 (what T depends on); 10.3c q8 and q12 (the same
+   particle).
