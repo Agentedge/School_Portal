@@ -504,7 +504,7 @@
      "b": "Apply",
      "q": "A ladder 15 m long reaches a window 9 m high on one side of a street. Keeping its foot at the same point, it is turned to the other side and reaches a window 12 m high. Find the width of the street (Do This item 2).",
      "hint": "Find the distance of the foot from each wall, then add.",
-     "check": "isclose(sqrt(15**2 - 9**2), 12) and isclose(sqrt(15**2 - 12**2), 9) and 12 + 9 == 21 and abs(sqrt(15**2 + 9**2) + sqrt(15**2 + 12**2) - 36.7) < 0.05",
+     "check": "isclose(sqrt(15**2 - 9**2), 12) and isclose(sqrt(15**2 - 12**2), 9) and 12 + 9 == 21 and abs(sqrt(15**2 + 9**2) + sqrt(15**2 + 12**2) - 36.7) < 0.05 and 12**2 + 9**2 == 225",
      "opts": [
       [
        "12 m",
@@ -519,8 +519,8 @@
        "GEO-SIM-PYTH-ADDLEG"
       ],
       [
-       "3 m",
-       "GEO-SIM-PYTH-PART"
+       "225 m",
+       "GEO-SIM-PYTH-NOROOT"
       ]
      ]
     },
@@ -570,7 +570,7 @@
       ],
       [
        "There is no such triangle.",
-       "GEO-SIM-PYTH-ADDLEG"
+       "GEO-SIM-PYTH-HYP"
       ]
      ]
     },
@@ -1041,7 +1041,7 @@
     {
      "code": "GEO-SIM-SHAPE-FACTOR",
      "short": "CE",
-     "text": "Uses the wrong factor in a rule: 3 and 4 swapped in 3a² = 4h², AB = 2AC instead of AB² = 2AC², the four sides of a rhombus or the 1/2 of an area forgotten"
+     "text": "Uses the wrong factor in a rule: 3 and 4 swapped in 3a² = 4h², a factor dropped, AB = 2AC instead of AB² = 2AC², the rule turned round (AC² = 2AB²), the four sides of a rhombus or the 1/2 of an area forgotten"
     },
     {
      "code": "GEO-SIM-SHAPE-PAIR",
@@ -1088,7 +1088,7 @@
       ],
       [
        "3 cm",
-       "GEO-SIM-SHAPE-HALF"
+       "GEO-SIM-SHAPE-SUMSIDES"
       ],
       [
        "4√3 cm",
@@ -1168,7 +1168,7 @@
        "GEO-SIM-SHAPE-SUMSIDES"
       ],
       [
-       "OA² = OC²",
+       "OA² + OD² = OB² + OC²",
        "GEO-SIM-SHAPE-PAIR"
       ]
      ]
@@ -1178,14 +1178,14 @@
      "b": "Apply",
      "q": "A rhombus has side 13 cm and one diagonal 24 cm. Find the other diagonal.",
      "hint": "Half of the other diagonal is √(13² - 12²).",
-     "check": "isclose(2*sqrt(13**2 - 12**2), 10) and 13**2 - 12**2 == 25 and 2*(13 - 12) == 2",
+     "check": "isclose(2*sqrt(13**2 - 12**2), 10) and 13**2 - 12**2 == 25 and 2*(13 - 12) == 2 and 2*(13**2 - 12**2) == 50",
      "opts": [
       [
        "5 cm",
        "GEO-SIM-SHAPE-HALF"
       ],
       [
-       "25 cm",
+       "50 cm",
        "GEO-SIM-SHAPE-NOROOT"
       ],
       [
@@ -1253,7 +1253,7 @@
      "b": "Analyze",
      "q": "The altitude of an equilateral triangle is 6 cm. Find its side.",
      "hint": "3a² = 4h² = 144.",
-     "check": "isclose(sqrt(4*6**2/3), 4*sqrt(3)) and isclose(sqrt(3*6**2/4), 3*sqrt(3)) and 4*6**2/3 == 48",
+     "check": "isclose(sqrt(4*6**2/3), 4*sqrt(3)) and isclose(sqrt(3*6**2/4), 3*sqrt(3)) and 4*6**2/3 == 48 and isclose(sqrt(4*6**2), 12)",
      "opts": [
       [
        "3√3 cm",
@@ -1265,7 +1265,7 @@
       ],
       [
        "12 cm",
-       "GEO-SIM-SHAPE-HALF"
+       "GEO-SIM-SHAPE-FACTOR"
       ],
       [
        "48 cm",
@@ -1340,7 +1340,7 @@
       ],
       [
        "12 cm²",
-       "GEO-SIM-SHAPE-HALF"
+       "GEO-SIM-SHAPE-SUMSIDES"
       ],
       [
        "12√3 cm²",
