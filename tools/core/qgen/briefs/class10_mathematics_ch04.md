@@ -521,7 +521,7 @@ For a teacher to confirm from the printed book:
 - Easy tests: Mary's first equation, simplifying the second, checking 42 and 12, the number 10x + y, the fraction equation.
 - Medium tests: Example 10, the fraction of item 5, the sum of the digits, the numbers of item 2.
 - Hard tests: when Mary is twice as old, judging x + y = 33, the fraction with 3 taken from both.
-- Named mistakes: TIMESHIFT, PLACEVAL, FRACBOTH, SWAP, ONECOND, ALLCASES, SIGN.
+- Named mistakes: TIMESHIFT, PLACEVAL, FRACBOTH, SWAP, ONECOND, ALLCASES, SIGN, TWOFACTS and GAPFIXED (both added at the back-check: thinks two unknowns always need two facts; thinks the ratio of two ages never changes because their difference does not).
 
 ## Block F briefs
 
@@ -755,3 +755,24 @@ For a teacher to confirm from the printed book:
 - Kept: 4.2.3g q10 A (60 m²) stays ONECOND, though the agent said NONE: 10 m by 6 m fits the area condition (12 × 5 = 60) but not the perimeter of 44 m.
 - Kept: 4.3.1a q9 A and q11 B ("equation (1) must always be used first") stay ORDER, though the agent said PURPOSE: it is a wrong belief about the order of the steps, now named in ORDER; PURPOSE is about the answer changing.
 - Kept: 4.3.1b q4 C ("check the value of x only") stays HALF, though the agent said NOCHECK: A and D carry NOCHECK; HALF now covers checking one variable only.
+
+### Block E (11 Dec 2026): tag check 125 of 144, 16 options or tags changed (the blind solve was done when the block was written)
+- 4.3.2a q1 C and q4 B ("multiply the two equations"): tag WRONGMULT to NOTELIM. No multiplier is chosen at all; it is not seeing what elimination does.
+- 4.3.2a q4 C ("nothing can be done" with +12y and -12y): tag NOTELIM to ADDSUB. ADDSUB now also says "thinks terms of opposite signs cannot be eliminated at all".
+- 4.3.2a q10 A: option "Only Ravi is right: y must always be eliminated first" (no named mistake) replaced by "Sita is wrong: to eliminate x she must multiply by 3 and by 2, as Ravi did" (WRONGMULT: the multipliers for the other variable).
+- 4.3.2a q10 B ("subtracting gives 13y = 34"): tag ADDSUB to SUBSIGN. The x column is subtracted and the other two are added, which SUBSIGN names.
+- 4.3.2b q12 B (c = -4): tag ADDSUB to SUBSIGN. 9x - 4x was subtracted; only the constants were added (33 + 2c = 25).
+- 4.3.2c q1 D: option "150(x + y) = 2000" (no named mistake) replaced by "x + y = 2000 and 50x + 100y = 2000" (COUNTVAL).
+- 4.3.2c q5 D: option "40" (the score from another question; this one gives no marks) replaced by "5" (NOTASKED: one part, the wrong answers, for the total). Check line extended.
+- 4.3.2c q6 C (13 correct, 1 wrong): tag ONECOND to NEGMARK. 3x + y = 40 (the mark taken away added) with the second condition gives exactly 13 and 1.
+- 4.3.2c q8 C (₹396): tag NOTASKED to FIXEDKM. It is the fare with the fixed charge left out, which FIXEDKM names word for word.
+- 4.3.2c q8 D: option "₹422" (166 + 256 from another question; no working gives it) replaced by "₹898" (SWAP: ₹18 as the fixed charge and ₹40 a km). Check line extended.
+- 4.3.2c q10 D: option "It cannot be found, because 28 is not a multiple of 3" (no named mistake) replaced by "10, because 3 × 10 - 2 = 28" (ONECOND: 10 + 2 is not 20). Check line extended.
+- 4.3.2c q12 D: option "No: 2000 ÷ 25 = 80, and there is no ₹80 note" (an averaging idea, not COUNTVAL) replaced by "No: x + y = 2000 and 50x + 200y = 25 have no answer in whole numbers" (COUNTVAL).
+- 4.3.2d q2 B: option "x - 3y = 0" (needed the bracket written as 3y + 3, which no named mistake says) replaced by "x - 3y + 3 = 0" (TIMESHIFT: x + 3 = 3y, only Mary moved on 3 years). Check line extended.
+- 4.3.2d q8 D: option "2" (the "differ by 2" fact belongs to another question) replaced by "It cannot be found: two unknown digits need two facts" (new named mistake TWOFACTS).
+- 4.3.2d q10 D ("Never, because Mary is always 30 years older"): tag ONECOND to the new named mistake GAPFIXED. There is only one condition in the question; the option is the belief that a fixed gap means a fixed ratio.
+- Descriptions changed: ELIMPREP-ADDSUB (opposite signs cannot be eliminated), ELIMPREP-NOTELIM (reads 0 = 9 as values of x and y).
+- Kept: 4.3.2a q11 C (0 = 9 read as x = 0, y = 9) stays NOTELIM, though the agent said NONE; NOTELIM now names it.
+- Kept: 4.3.2a q12 D (k = -2) stays WRONGMULT, though the agent said PARTMULT: it is 6 + 3k = 0, the second equation multiplied by 3, the multipliers the wrong way round; C carries PARTMULT.
+- Kept: 4.3.2b q5 B (x = 5, y = -3) stays ADDSUB, though the agent said ONEEQ: subtracting leaves x + 2y = 5, and the student carries on as if y had gone, which ADDSUB says word for word.
