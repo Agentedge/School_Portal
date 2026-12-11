@@ -669,3 +669,12 @@ For a teacher to confirm from the printed book:
 - 8.6d q12 C (12 cm²): tag HALF to SUMSIDES. It uses 2√3 as the altitude, 4√3 - 2√3, the same slip as 8.6d q2 B.
 - Description widened: 8.6d FACTOR now names the rule turned round (AC² = 2AB²). 8.6d q4 D (5√2/2): tag FACTOR kept, though the agent said HALF; 5√2/2 = 5/√2 comes from dividing by √2, the rule turned round, more likely than halving a length nobody worked out.
 
+### Block G (11 Dec 2026): tag check 99 of 108, 5 tags changed (the blind solve was done when the block was written)
+- 8.6e q5 C (4BL² = AB² + 4AC²): tag PART to FACTOR. The 4 is put on the wrong term when clearing the fraction, which FACTOR names.
+- 8.6e q6 D (100 cm²) and q10 C (117 cm²): tag FACTOR to ASKED. Each is AB² (or BC²), an in-between square given as the answer.
+- 8.6f q10 D ("the area on the hypotenuse is 6 + 8 = 14 cm²"): tag PERIM to NOTSIM. It insists the sum rule holds for triangles that are not similar; no side or perimeter is involved.
+- 8.7a q6 D ("the converse is true"): tag SWAP to STOP. The question asks what the contradiction shows, and this is a wrong conclusion.
+- Description widened: 8.6e PART now names a half where a third is meant. 8.6e q7 B (3√3 cm): tag PART kept, though the agent said ASKED; 3√3 is AD with D taken at the mid-point of BC instead of one third along.
+- Description widened: 8.6e ASKED now names going one step too far; this is 8.6e q9 D (2√13, the length when AE² is asked), where the agent said NONE. Tag kept.
+- Description widened: 8.7a SWAP now names joining the parts with "and" and calling the negation the converse. These are 8.7a q3 C ("p and q"), where the agent said NONE, and 8.7a q2 D ("it is the converse of s, so it is true"), where the agent said CONVTRUE; the slip that makes this option is calling the negation the converse. Tags kept.
+
