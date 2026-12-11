@@ -57,10 +57,10 @@ L shell, orbitals for l = 1, the quantum number for size and energy), no answers
 | B | 4 | 6.2b | Activity 2, flame colours and line spectra: cupric chloride green, strontium chloride crimson red, sodium yellow, fingerprints of elements (pp. 110-111; MCQ 1) | 12 questions drafted |
 | B | 5 | 6.3a | Bohr's model and its limits: stationary orbits, ground and excited states, absorption and emission, Bohr-Sommerfeld (pp. 111-112) | 12 questions drafted |
 | B | 6 | 6.4a | The quantum mechanical model: position and velocity not both known, no fixed path, the orbital (p. 113) | 12 questions drafted |
-| C | 7 | 6.5a | Principal quantum number n: shells K, L, M, N; size and energy (p. 114; MCQ 4) | to do |
-| C | 8 | 6.5b | Azimuthal quantum number l: 0 to n - 1, sub-shells s, p, d, f (p. 114) | to do |
-| C | 9 | 6.5c | Magnetic quantum number m_l: -l to +l, 2l + 1 orbitals, degenerate orbitals, Tables 1 and 2, shapes (pp. 115-116; MCQ 3) | to do |
-| C | 10 | 6.5d | Spin quantum number +1/2 and -1/2; most electrons in an orbital (2), a sub-shell (2(2l + 1)) and a shell (2n^2) (pp. 116, 118; MCQ 2) | to do |
+| C | 7 | 6.5a | Principal quantum number n: shells K, L, M, N; size and energy (p. 114; MCQ 4) | 12 questions drafted |
+| C | 8 | 6.5b | Azimuthal quantum number l: 0 to n - 1, sub-shells s, p, d, f (p. 114) | 12 questions drafted |
+| C | 9 | 6.5c | Magnetic quantum number m_l: -l to +l, 2l + 1 orbitals, degenerate orbitals, Tables 1 and 2, shapes (pp. 115-116; MCQ 3) | 12 questions drafted |
+| C | 10 | 6.5d | Spin quantum number +1/2 and -1/2; most electrons in an orbital (2), a sub-shell (2(2l + 1)) and a shell (2n^2) (pp. 116, 118; MCQ 2) | 12 questions drafted |
 | D | 11 | 6.6a | Electronic configuration, the nl^x notation, H and He (p. 117) | to do |
 | D | 12 | 6.6b | Pauli exclusion principle; the four quantum numbers of an electron (p. 118; Application items on sodium and 1s1) | to do |
 | D | 13 | 6.6c | Aufbau principle: the (n + l) rule and the energy order (pp. 118-119) | to do |
@@ -207,3 +207,61 @@ For a teacher (A PERSON MUST LOOK):
    6.2b q5 and q11 (line and continuous spectra); 6.3a q2 and q12 (ground state); 6.3a q5, q10 and q11 (the limits);
    6.3a q6 and q7 (Sommerfeld's orbits); 6.4a q2, q5, q10 and q12 (the orbital); 6.4a q3, q6, q7 and q11 (light
    disturbs the electron).
+
+## Block C briefs
+
+Textbook facts used (pp. 114-118, 121-122): n takes the values 1, 2, 3 ...; shells K, L, M, N for n = 1 to 4; a larger
+n means a larger shell, farther from the nucleus, with higher energy; n gives the size and energy of the shell. l takes
+the values 0 to n - 1, each value a sub-shell, s = 0, p = 1, d = 2, f = 3; l gives the shape; n = 1 has only 1s,
+n = 2 has 2s and 2p. m_l takes the whole numbers from -l to +l, 2l + 1 values, and gives the orientation in space;
+l = 1 gives p_x, p_y, p_z; orbitals of one sub-shell have the same energy ("degenerated" orbitals); Table 1 (s 1,
+p 3, d 5, f 7), Table 2 (the sub-shells and orbitals up to n = 4), Fig. 5 (s spherical, p dumbbell, d double
+dumbbell). m_s = +1/2 or -1/2; same signs parallel, opposite signs anti-parallel; spin was introduced because sodium's
+yellow line is a closely spaced doublet under a high-resolution spectroscope; Table 3 (most electrons s 2, p 6,
+d 10, f 14). Most electrons: 2 in an orbital (opposite spins), 2(2l + 1) in a sub-shell, 2n^2 in a shell (p. 118).
+Used: the two questions on p. 115 (largest l and how many l for n = 4), "Do these three p orbitals have the same
+energy?" (p. 115), Reflections item 5 (K or L), Application item 1 (a) to (e), Multiple choice items 2, 3 and 4. No
+answers are printed. The spin and the most electrons in an orbital are also used in Block D (Pauli), so a quiz should
+not draw 6.5d q2, q10 and Block D's Pauli questions together.
+
+Core ideas and must-knows:
+- 6.5a: n = 1, 2, 3 ...; K, L, M, N; larger n, larger shell, farther, higher energy; n gives size and energy.
+- 6.5b: l = 0 to n - 1; n values of l, so n sub-shells; s, p, d, f for 0 to 3; l gives shape; no 1p, 2d or 3f.
+- 6.5c: m_l = -l ... +l, 2l + 1 orbitals; orientation; p_x, p_y, p_z are degenerate, orbitals of different sub-shells
+  are not; s spherical, p dumbbell, d double dumbbell; orbitals are not electrons (p has 3 orbitals, 6 electrons).
+- 6.5d: m_s = +1/2 or -1/2; parallel and anti-parallel; the sodium doublet; 2 per orbital, 2(2l + 1) per sub-shell,
+  2n^2 per shell.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch06_blockC.json` (5 for 6.5a, 5 for 6.5b, 6 for
+6.5c, 6 for 6.5d), each with its detailed code and the Physical Science short code (CON, CALC).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 48 of 48. Blind tagging 143 of 144; the one difference
+and the agent's notes worked out:
+- 6.5d q6 D (18 for a d sub-shell: the M shell's 2n^2, a mistake no tag names) became "15: 5 orbitals of 3 electrons
+  each" (ORB2).
+- From the notes: 6.5a q6 C ("0, since n is counted from zero", whose number did not follow) became "-3" (NZERO);
+  6.5a q12 A (the K shell, which no single mistake gives) became "the N shell, n = 3" (SHELL); LETTER, NSIZE and
+  MRANGE descriptions widened to cover d or f for l = 1, "the same size", and m_l from 0 to 2l; 6.5c q5 B, 6.5c q10
+  A and 6.5d q12 A no longer carry two mistakes or contradict themselves; 6.5c q6 C now matches the other options'
+  form; 6.5c q11 D and 6.5d q11 A no longer stand out by length; 6.5c q12 no longer says "Using Table 2" (students
+  will not have it); 6.5d q4 C no longer repeats B in other words.
+- The eleven changed questions were solved and tagged again by a second agent (solved before it saw the key): 11 of
+  11; 32 of 33, the one difference (6.5d q4 C, "no spin at all") replaced by a PARA option.
+- Kept with reasons: 6.5c q6 B ("3: 0, 1, 2") and D ("4: -2, -1, +1, +2") carry MRANGE; the wrong count follows from
+  the wrong range. 6.5c q11 A and 6.5d q11 B ("Right in every part") carry the student's first error (ORBSH, SUBMAX).
+  6.5b q4 C, q6 B, q8 C and q9 B/D: LRANGE, LCOUNT and SUBSH lead to the same option in more than one way; each keeps
+  the tag whose description names that exact option.
+
+For a teacher (A PERSON MUST LOOK):
+1. The book spells "degenerated" orbitals; the questions say "degenerate".
+2. Table 1 is printed blank (to be filled in by students); the values used (s 1, p 3, d 5, f 7) are from Table 2 and
+   2l + 1.
+3. 6.5a q10 uses Bohr's jump from n = 1 to n = 3 (Block B) with the shell letters; the numbers are ours.
+4. 6.5c q5 D says 2p and 2s do not have the same energy, as the book's rule gives (only orbitals of one sub-shell are
+   degenerate). In hydrogen alone they do; that is beyond the book.
+5. Application item 1 (a) to (e) is used across 6.5b q8 and 6.5d q2, q6, q7 and q9; Multiple choice items 2, 3 and 4 are
+   6.5d q3, 6.5c q3 and 6.5a q3.
+6. Questions that show each other's answers must not share a quiz: 6.5a q2, q6 and q12 (shell letters); 6.5a q4, q5,
+   q7 and q9 (larger n, higher energy); 6.5b q1, q5, q6 and q8 (l from 0 to n - 1); 6.5b q4, q9 and q12 (the
+   sub-shells of n = 2 and 3); 6.5c q3, q6, q10 and q12 (2l + 1); 6.5d q3, q7, q8 and q11 (2n^2); 6.5d q6, q8 and
+   q12 (2(2l + 1)); 6.5c q11 and 6.5d q11 (the p sub-shell).
