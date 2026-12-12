@@ -44,8 +44,8 @@ exercises (pp. 43-46).
 | E | 13 | 2.6a | Respiration and combustion: Lavoisier (1783), Activity-2, why cells do not burn (p. 38) | 12 questions drafted |
 | E | 14 | 2.7a | Gas exchange in other animals: body surface, tracheae, gills, skin, lungs (p. 39) | 12 questions drafted |
 | E | 15 | 2.8a | Respiration in plants: stomata, lenticels, roots, mangroves, air spaces (p. 40) | 12 questions drafted |
-| F | 16 | 2.8b | Activity-3 and Activity-4: sprouts give out carbon dioxide and heat (pp. 41-42) | to do |
-| F | 17 | 2.8c | Photosynthesis and respiration compared: anabolic and catabolic, day and night (pp. 42-43) | to do |
+| F | 16 | 2.8b | Activity-3 and Activity-4: sprouts give out carbon dioxide and heat (pp. 41-42) | 12 questions drafted |
+| F | 17 | 2.8c | Photosynthesis and respiration compared: anabolic and catabolic, day and night (pp. 42-43) | 12 questions drafted |
 
 Not used: every figure (the respiratory system, the chest in breathing, the alveoli, the leaf and lenticels); the
 graph of lactic acid in exercise (its values cannot be read online); the Pranayama annexure (p. 47).
@@ -329,4 +329,50 @@ Block E review notes (for the teacher who reads it):
    2.6a q3 with q9 and q12; 2.6a q5 with q11; 2.6a q8 with q11; 2.7a q4 and q5 with q11; 2.7a q1, q2, q3 and q9 with
    q8 and q10; 2.7a q7 with q12; 2.8a q3 with q10; 2.8a q2 with q7 and q11; 2.8a q1 and q4 with q12. In 2.6a q9, q10,
    2.7a q10 and 2.8a q12 the right option shares most parts with the others or is the fullest one.
+
+## Block F briefs
+
+Textbook facts used (two passes of the reading tool on pp. 41-43, which agreed, and one pass on pp. 43-46):
+- p. 41, Activity-3: moong or Bengal gram soaked a day before and kept overnight in a tightly tied cloth pouch in a
+  corner of the classroom; next day the sprouts go into a glass or plastic bottle of about 200 ml with a small beaker
+  three-fourths full of lime water; the bottle is closed tightly; a similar bottle holds unsprouted seeds; both are left
+  one or two days; "In which set does the colour change faster? Why?" No answer is printed.
+- p. 42, Activity-4: the sprouts in a thermos flask; the lid removed and a tight cork (thermocol, rubber or similar)
+  bored for a thermometer whose bulb dips into the sprouts; the temperature recorded every two hours for at least 24
+  hours and plotted as a graph; is there any increase, is the rise steady or sudden at some time of day, where does the
+  heat come from; the figure is titled "Heat evolved during respiration". No answer is printed.
+- p. 42: photosynthesis makes food from atmospheric carbon dioxide using light energy, changing light energy into
+  chemical energy to make sugars, "a process of synthesis or an anabolic process", in the chloroplasts; carbon dioxide
+  and water, with light and chlorophyll, give sugar, water and oxygen (the printed equation is jumbled; no numbers are
+  asked).
+- pp. 42-43: respiration "is not just the exchange of gases" but the breakdown of complex food molecules, "a catabolic
+  process", releasing chemical or potential energy, in the mitochondria; glucose and oxygen give carbon dioxide, water and
+  energy; the two seem opposing reactions but have very different pathways and are both essential; by day photosynthesis
+  is usually faster than respiration, at night the reverse "in most plants", depending on temperature, humidity, light
+  intensity and so on. Summary (p. 44): photosynthesis in chloroplasts, respiration in mitochondria.
+- p. 46: Exercises 1(d) and 6 ("Plants photosynthesise during the day and respire at night. Do you agree?"), Multiple
+  choice item 9 (respiration is catabolic because of the breakdown of complex food molecules; the printed options are
+  jumbled, so its wording, not its layout, is used).
+
+Core ideas and must-knows:
+- 2.8b: each step of Activity-3 and Activity-4 and why; the comparison bottle; carbon dioxide and heat from germinating
+  seeds; readings every two hours for a day.
+- 2.8c: anabolic and catabolic; chloroplasts and mitochondria; light to chemical energy, energy released; what each
+  uses and gives; seemingly opposite but different pathways, both essential; day and night rates and the factors.
+
+Named mistakes: in `batches/class10_biological_science_ch02_blockF.json` (6 or 7 per topic).
+
+Block F review notes (for the teacher who reads it):
+1. Answers the book does not print, worked out by us: 2.8b q7 and q10 (the lime water with sprouts changes faster
+   because germinating seeds respire actively), 2.8b q4 and q11 (the heat comes from respiration, from the figure's
+   title), 2.8b q8 (the thermos flask keeps the heat in), 2.8c q8 (Exercise 6: disagree, because plants respire by day
+   too) and 2.8c q12 (a plant in the dark: no light for photosynthesis, respiration goes on).
+2. 2.8c q7 follows the book's "at night the situation is reversed": respiration is faster than photosynthesis. A
+   checking agent noted that photosynthesis all but stops at night; the book's wording is kept.
+3. 2.8b q6 asks why the unsprouted bottle is there; the book does not say whether those seeds are dry or soaked.
+4. A first checking agent found that the answer letters in this block ran A, B, C, D in turn; they were reshuffled
+   before the second checks. Earlier blocks should be looked at for the same pattern before loading.
+5. Questions that show each other's answers and must not share a quiz: 2.8b q2 with q7, q10 and q11; 2.8b q4 with q11;
+   2.8b q3 with q9; 2.8b q5 and q8 with q12; 2.8b q1 with q5; 2.8c q1, q2, q3 and q4 with q11; 2.8c q6 and q7 with q8
+   and q12; 2.8c q2 with q10. In 2.8c q11 the right set is the only one with every part right, as in earlier blocks.
 
