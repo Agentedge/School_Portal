@@ -55,9 +55,9 @@ suggested experiment and project (pp. 250-252). No answers are printed for any e
 | F | 16 | 11.6b | How iron rusts: the electrochemical reactions, rust Fe2O3.xH2O (p. 248) | 12 questions drafted |
 | F | 17 | 11.6c | Preventing corrosion; alloys: steel, stainless steel, 22-carat gold (p. 248) | 12 questions drafted |
 | F | 18 | 11.7a | Smelting in the blast furnace: fuel, flux, the reactions, slag (Multiple choice item 10) (p. 249) | 12 questions drafted |
-| G | 19 | 11.7b | Roasting and calcination (p. 249) | to do |
-| G | 20 | 11.7c | Flux and slag: acidic and basic gangue (p. 250) | to do |
-| G | 21 | 11.7d | Furnaces: hearth, chimney, fire box; blast, reverberatory and retort furnaces (p. 250) | to do |
+| G | 19 | 11.7b | Roasting and calcination (p. 249) | 12 questions drafted |
+| G | 20 | 11.7c | Flux and slag: acidic and basic gangue (p. 250) | 12 questions drafted |
+| G | 21 | 11.7d | Furnaces: hearth, chimney, fire box; blast, reverberatory and retort furnaces (p. 250) | 12 questions drafted |
 
 Not used: the drawings asked for in the Reflections (froth flotation, magnetic separation, reverberatory furnace) and
 the suggested project; every figure, which is asked about in words only. Table 2's cells cannot be read online, so
@@ -440,3 +440,65 @@ For a teacher (A PERSON MUST LOOK):
    rust); 11.6c q1, q8 and q10 (the sacrificial metal); 11.6c q5, q6, q7 and q12 (22-carat gold); 11.6c q4 and q11 (the
    reasons); 11.7a q1, q2 and q12 (smelting reduces); 11.7a q3, q4, q8, q10 and q11 (limestone, flux and slag); 11.7a
    q5, q6 and q9 (coke and CO).
+
+## Block G briefs
+
+Textbook facts used (pp. 249-252; the page footers put the flux and furnace paragraphs on p. 251, so the page numbers
+may be off by one or two): roasting = the ore heated in the presence of oxygen or air, below its melting point; the
+products, such as a metal oxide from a sulphide ore, are also solid; a reverberatory furnace is generally used;
+2ZnS(s) + 3O2(g) -> 2ZnO(s) + 2SO2(g), ZnS zinc blende; calcination = the ore heated in the absence of air, generally
+decomposed; MgCO3(s) -> MgO(s) + CO2(g); CaCO3(s) -> CaO(s) + CO2(g) (the arrow does not print online); What we have
+learnt: calcination and roasting are done in a reverberatory furnace; Reflections item 6 (roasting and calcination, one
+example each); flux = a substance added to the ore to remove the gangue by reacting with it; acidic gangue such as SiO2
+needs a basic flux such as CaO; basic gangue such as FeO needs an acidic flux such as SiO2; CaO(s) (flux) + SiO2(s)
+(silica, gangue) -> CaSiO3(l) (calcium silicate, slag); FeO(s) (gangue) + SiO2(s) (flux) -> FeSiO3(l) (ferrous silicate,
+slag); Multiple choice item 1 (the impurity in an ore is gangue); a furnace has mainly three parts: the hearth, where the
+ore is kept for heating; the chimney, the outlet for the flue (waste) gases; the fire box, where the fuel is kept for
+burning; blast furnace: the fire box and hearth combined in one large chamber holding ore and fuel; reverberatory
+furnace: fire box and hearth separate, but the flame of the burning fuel touches the ore in the hearth (Fig. 7);
+retort furnace: no direct contact between the hearth or fire box and the ore, and the flames do not touch the ore.
+Magnesite (MgCO3), zinc blende (ZnS) and zincite (ZnO) are from Table 1 (p. 238). Not used: Reflections item 8 (drawing
+the reverberatory furnace), Fig. 7 itself, and the blast furnace's temperature zones.
+
+Core ideas and must-knows:
+- 11.7b: roasting in air, calcination without air, both below melting so the products stay solid; sulphides are roasted
+  (SO2 off), carbonates calcined (CO2 off), an oxide ore needs neither; both leave the metal oxide, not the metal;
+  counts from the zinc blende equation.
+- 11.7c: what a flux is and how it differs from gangue and slag; acidic gangue with a basic flux and the reverse; silica
+  as gangue in one equation and flux in the other; the two slags; limestone giving CaO in the blast furnace (from
+  Block F); counts from the slag equations.
+- 11.7d: the three parts and their jobs; how ore, fuel and flame meet in each of the three furnaces; the reverberatory
+  furnace for roasting and calcination and the blast furnace for smelting haematite.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch11_blockG.json` (6 per topic), each with its
+detailed code and the Physical Science short code (CON, FORM, CALC).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 103 of 108; all 5 worked out:
+- 11.7b q9 A ("Zinc blende; roasting", ORE or GAS): the question was rebuilt so it asks which of zinc blende and
+  magnesite gives off CO2 and what solid is left; the zinc blende option is now GAS only.
+- 11.7d q1 D ("the pipe through which hot air is blown in", NONE): replaced by "the part that holds the burning fuel and
+  lets out its gases" (PART, whose description now says the three parts are taken for one another).
+- 11.7d q6 D ("a froth flotation tank", NONE): kept; USE now names something that does not heat at all, such as a froth
+  flotation tank, and the blast or retort furnace for roasting.
+- 11.7d q9 C and D ("3" and "0", BLAST and REVERB or COUNT): the stem now says "not loaded in the same chamber as the
+  fuel"; "3" is BLAST, "0" is COUNT.
+- From the agents' notes: "Table 1" removed from 11.7b q9; seven give-away right options evened out before the checks.
+- The 4 changed questions were solved and tagged again by a second pair of agents (4 of 4; 10 of 12), and the last two by
+  a third agent (2 of 2; 5 of 6).
+- Kept with a reason: 11.7d q9 B ("1") is COUNT; a student also reaches it through REVERB or RETORT equally, so no one
+  furnace mistake fits better. 11.7b q2 C (calcining a sulphide), q5 A and q10 D are ORE; AIR is a weaker second fit.
+  11.7c q6 D ("coke; iron metal") is JOB; SLAG also fits. 11.7d q4 A is BLAST (RETORT a second fit); 11.7d q8 B
+  and q10 B are RETORT, q12 B is USE (USE or REVERB a second fit); 11.7d q5 C is REVERB (RETORT a second fit).
+
+For a teacher (A PERSON MUST LOOK):
+1. No answers are printed for this part; Reflections item 6 is answered from the definitions.
+2. The book says roasting is "generally" done in a reverberatory furnace and, in What we have learnt, that calcination
+   and roasting are done in one; 11.7d q6 and q12 rest on those two sentences.
+3. The retort furnace sentence reads online as "no direct contact between the hearth or fire box and the ore"; the
+   questions use only "the flames do not touch the ore" and "the ore is not with the fuel". Check this on the page.
+4. Every count (6 and 4 ZnS, 5 FeO, the oxygen atoms) is ours, worked from the printed equations.
+5. Several questions show each other's answers and must not share a quiz: 11.7b q1, q2 and q6 (the air); 11.7b q4, q7,
+   q9 and q12 (the gases); 11.7b q5, q9, q10 and q11 (magnesite); 11.7c q2, q3, q10 and q12 (the acid-base rule);
+   11.7c q4, q5 and q9 (CaSiO3); 11.7c q6, q8 and q12 (FeO and FeSiO3); 11.7d q3, q7, q8 and q11 (ore and fuel in the
+   blast furnace); 11.7d q4, q5 and q9 (the reverberatory and retort furnaces); 11.7d q6, q10 and q12 (the furnace for
+   roasting).
