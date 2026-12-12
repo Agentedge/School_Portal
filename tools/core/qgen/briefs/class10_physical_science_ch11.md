@@ -46,9 +46,9 @@ suggested experiment and project (pp. 250-252). No answers are printed for any e
 | C | 7 | 11.2b | Hand picking, washing, froth flotation, magnetic separation (Multiple choice item 4) (p. 241) | 12 questions drafted |
 | C | 8 | 11.3a | Table 4: metals with oxygen, cold water, steam, dilute acids and chlorine (p. 242) | 12 questions drafted |
 | C | 9 | 11.4a | The activity series; metals at the top: electrolysis of molten NaCl, why not in water (p. 243) | 12 questions drafted |
-| D | 10 | 11.4b | Metals in the middle: roasting, reduction by carbon and CO, auto-reduction of Cu2S (p. 244) | to do |
-| D | 11 | 11.4c | Reduction by a more reactive metal: Ti by Mg or Na; the thermite process (Multiple choice item 9) (pp. 244-245) | to do |
-| D | 12 | 11.4d | Metals at the bottom: mercury from cinnabar, silver with cyanide and zinc (p. 245) | to do |
+| D | 10 | 11.4b | Metals in the middle: roasting, reduction by carbon and CO, auto-reduction of Cu2S (p. 244) | 12 questions drafted |
+| D | 11 | 11.4c | Reduction by a more reactive metal: Ti by Mg or Na; the thermite process (Multiple choice item 9) (pp. 244-245) | 12 questions drafted |
+| D | 12 | 11.4d | Metals at the bottom: mercury from cinnabar, silver with cyanide and zinc (p. 245) | 12 questions drafted |
 | E | 13 | 11.5a | Refining: impurities, distillation, poling, liquation (p. 246) | to do |
 | E | 14 | 11.5b | Electrolytic refining of copper: anode, cathode, electrolyte, anode mud (p. 246) | to do |
 | E | 15 | 11.6a | Corrosion: examples, Activity 2 (the three test tubes) (p. 247) | to do |
@@ -236,3 +236,68 @@ For a teacher (A PERSON MUST LOOK):
    easily wetted); 11.2b q3 and q11 (washing); 11.3a q11 (its question states all three hydrogen lines) with q1, q6,
    q7, q8 and q12; 11.4a q3, q7 and q10 (the electrodes); 11.4a q5 and q12 (water discharged at the cathode); 11.4a
    q2, q6, q9 and q11 (carbon too costly, the molten compound electrolysed).
+
+## Block D briefs
+
+Textbook facts used (pp. 243-245, 252): metals in the middle of the activity series are zinc, iron, tin, lead and copper;
+their ores are generally sulphides or carbonates, which are changed to oxides before reduction; roasting (sulphide ores
+heated strongly in excess air): 2PbS + 3O2 -> 2PbO + 2SO2; oxides reduced by coke in a closed furnace, giving the metal and
+carbon monoxide: PbO + C -> Pb + CO at 1400 C; oxides reduced by carbon monoxide in a blast furnace: Fe2O3 + 3CO -> 2Fe +
+3CO2; auto-reduction of copper: Cu2S partly roasted, 2Cu2S + 3O2 -> 2Cu2O + 2SO2, then the air supply is stopped and the
+temperature raised, 2Cu2O + Cu2S -> 6Cu + SO2; highly reactive metals such as sodium, calcium and aluminium displace less
+reactive metals from their compounds; the reactions are highly exothermic and the heat is so large that the metals
+produced are molten; TiCl4 + 2Mg -> Ti + 2MgCl2 and TiCl4 + 4Na -> Ti + 4NaCl at 850 C; the thermite process: Fe2O3 + 2Al
+-> Al2O3 + 2Fe + Heat and Cr2O3 + 2Al -> Al2O3 + 2Cr + Heat, the molten iron used to join railings of railway tracks and to
+repair cracked machine parts; metals at the bottom (silver and mercury) are often found free and have very low
+reactivity; their oxides are reduced by heat alone, sometimes by displacement from aqueous solutions; cinnabar: 2HgS +
+3O2 -> 2HgO + 2SO2, then 2HgO -> 2Hg + O2 on further heating; silver: Ag2S dissolved in KCN, Ag2S + 4CN- -> 2[Ag(CN)2]-
++ S2-, then zinc dust, 2[Ag(CN)2]- + Zn -> [Zn(CN)4]2- + 2Ag; Multiple choice item 9 (the reducing agent in the thermite
+process: Al, Mg, Fe or Si). Calcination is left for Block G (11.7b), where the book defines it.
+
+Core ideas and must-knows:
+- 11.4b: which metals are in the middle and how their ores occur; roasting and its gas; carbon gives CO and carbon
+  monoxide gives CO2; auto-reduction in two steps and why it is "self"; counting from the printed equations.
+- 11.4c: a more reactive metal displaces a less reactive one; the heat given out leaves the metal molten; titanium with
+  magnesium or sodium and why the numbers differ; aluminium as the reducing agent in thermite and its two uses.
+- 11.4d: silver and mercury at the bottom; heat alone for their oxides; the two steps for mercury and their gases; the
+  cyanide dissolves silver sulphide and zinc sets the silver free.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch11_blockD.json` (6 per topic), each with its
+detailed code and the Physical Science short code (CON, FORM, CALC).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 100 of 108; all 8 worked out:
+- 11.4b q10 A ("1", AUTO or BAL): kept AUTO; AUTO now names leaving out the Cu2S of one step, and BAL no longer names
+  counting one step (option C "2" retagged AUTO for the same reason).
+- 11.4c q4 D ("carbon burns and supplies the heat", AGENT or HEAT): replaced by "the metal is melted later in a separate
+  furnace" (HEAT); the question now says what reaction it means.
+- 11.4c q8 B and D (NONE): replaced by "the 4 of TiCl4 belongs on both metals; 2Mg should read 4Mg" (BAL, which now
+  names using one equation's numbers for the other) and "titanium is more reactive and pushes out 2 Mg but 4 Na" (REV).
+- 11.4c q10 B (blast furnace on the track, USE or AGENT): now "pour in iron from a blast furnace, since thermite is only
+  for making aluminium" (USE).
+- 11.4d q9 C (HgO reduced with coke, METHOD or HGSTEP): retagged HGSTEP.
+- 11.4d q10 A ("3", GAS or BAL): retagged BAL, and the question now asks for the net number (taken in minus given back).
+- 11.4d q12 C ("got only by heat", METHOD or GROUP): replaced by "metals are set free from solutions only by
+  electrolysis" (METHOD).
+- From the agents' notes: 11.4b q6 now gives the atoms (one PbO and one C give one Pb and one molecule), since Pb + CO2
+  could otherwise be defended; 11.4c q5 B and q6 D replaced (loose fits); right options that were the longest were
+  shortened or the wrong ones lengthened (11.4b q8, q11; 11.4c q10, q12; 11.4d q9, q11).
+- The 14 changed questions were solved and tagged again by a second pair of agents: 14 of 14; 40 of 42. Of the two:
+  11.4d q9 C is kept as HGSTEP (see below); 11.4d q10 D ("1", NONE) was replaced by "6" (BAL, which now names multiplying
+  a coefficient that already counts the molecules) and checked by a third agent (1 of 1; 3 of 3).
+- Kept with a reason: 11.4d q9 C ("mercury oxide must first be reduced with coke") is HGSTEP, which names HgO needing a
+  reducing agent; METHOD (carbon for a bottom metal) is an equal second fit, and the two agents split on it. 11.4b q3 B
+  and q9 D (heating to get the metal directly) are ROAST; OXIDE and GROUP are weaker second fits. 11.4c q4 D ("melted
+  later in a separate furnace") is HEAT, a loose fit (outside heating melts the metal).
+
+For a teacher (A PERSON MUST LOOK):
+1. No answers are printed for this part of the chapter; Multiple choice item 9 (aluminium) is answered from the text.
+2. Every count of atoms and molecules (2 Fe2O3, 3 Cr2O3, 3 Ti, 4 HgS, 10 HgO, the 3 Cu2S in all, the net 2 O2) is ours,
+   worked from the printed equations.
+3. The reading tool printed the first silver equation with a stray bracket ("[Ag((CN)2]"); the questions use
+   [Ag(CN)2]-. The book's middle group includes tin (Sn); Block C's check lines leave tin out of the series (no Block C answer changes).
+4. 11.4b q12 and 11.4c q12 are tagged Hard but a second agent found 11.4c q12 easy; 11.4d q10's three wrong options all
+   carry BAL, so a wrong answer there does not say which counting slip was made.
+5. Several questions show each other's answers and must not share a quiz: 11.4b q3, q4, q5 and q9 (roasting and its
+   gas); 11.4b q8, q10 and q11 (the auto-reduction equations); 11.4b q7 and q12 (Fe2O3 + 3CO); 11.4c q1, q9 and q11
+   (aluminium the reducing agent, the thermite equation); 11.4c q3, q7 and q8 (the titanium equations); 11.4c q2 and q10
+   (the rails); 11.4d q3, q4, q6, q7 and q10 (the mercury equations); 11.4d q5, q8 and q12 (zinc and the cyanide).
