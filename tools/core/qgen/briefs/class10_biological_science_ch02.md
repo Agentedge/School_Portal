@@ -32,9 +32,9 @@ exercises (pp. 43-46).
 | A | 1 | 2.1a | What respiration means: the final use of food, the Latin word, the 14th-century medical term, the mid-19th-century view, body heat (pp. 24, 26) | 12 questions drafted |
 | A | 2 | 2.1b | Lavoisier's study of gases: fixed air, respirable air, lime water, vitiated air, his two possibilities, the red colour of blood (pp. 24-26) | 12 questions drafted |
 | A | 3 | 2.1c | The steps of respiration (flow chart) and what breathed-out air holds: the lime water activity and the misty mirror (pp. 26-27) | 12 questions drafted |
-| B | 4 | 2.2a | Nasal cavity, pharynx, epiglottis and larynx; Activity-1, swallowing and breathing (pp. 27-29) | to do |
-| B | 5 | 2.2b | Trachea, bronchi, bronchioles and alveoli; millions of alveoli and their surface (pp. 28-29) | to do |
-| B | 6 | 2.3a | The mechanism of breathing: ribs, chest muscles and diaphragm in inspiration and expiration (p. 30) | to do |
+| B | 4 | 2.2a | Nasal cavity, pharynx, epiglottis and larynx; Activity-1, swallowing and breathing (pp. 27-29) | 12 questions drafted |
+| B | 5 | 2.2b | Trachea, bronchi, bronchioles and alveoli; millions of alveoli and their surface (pp. 28-29) | 12 questions drafted |
+| B | 6 | 2.3a | The mechanism of breathing: ribs, chest muscles and diaphragm in inspiration and expiration (p. 30) | 12 questions drafted |
 | C | 7 | 2.3b | The lungs: spongy, the left one smaller, pleura, breathing at rest and in exercise, nerves, lung volumes (p. 31) | to do |
 | C | 8 | 2.4a | Exchange of gases in the alveoli by diffusion; the table of inhaled and exhaled air (pp. 31-32) | to do |
 | C | 9 | 2.4b | Transport of gases by blood and exchange at the tissues: haemoglobin, oxyhaemoglobin, iron, bicarbonate, altitude (pp. 32-33) | to do |
@@ -113,3 +113,50 @@ Block A review notes (for the teacher who reads it):
    fact, so a careful student can answer by elimination. Kept, as in Chapter 1.
 5. 2.1c q10 (the path of carbon dioxide out of the body) is our reading of the flow chart run backwards; the book
    gives the steps in the inward order only.
+
+## Block B briefs
+
+Textbook facts used (two passes of the reading tool on pp. 27-31, which agreed, and the summary on pp. 43-44):
+- pp. 27-28: air enters at the nostrils; in the nasal cavity the moist lining and the hairs trap some dirt particles,
+  the air is brought close to body temperature and picks up water vapour; the pharynx is a passage shared by the
+  digestive and respiratory systems; the epiglottis is a flap-like muscular valve that controls whether food or air
+  goes to its passage (Fill in the blanks item 2); the larynx is a stiff box holding the vocal cords, which vibrate as
+  air passes over them and make sound (Multiple choice item 6); the trachea (windpipe) carries air to the lungs and
+  divides into two bronchi, one to each lung; each bronchus divides into smaller and smaller bronchioles; these end in
+  clusters of very small, numerous air sacs, the alveoli (Multiple choice item 7), where blood capillaries take up
+  oxygen and give out carbon dioxide; the whole passage from nostrils to alveoli is moist and warm.
+- p. 28, Do you know: the lung is divided into millions of small chambers, greatly increasing the moist surface for
+  gas transfer; spread out, the alveoli would cover nearly 160 square metres, "equivalent to a tennis court".
+- pp. 28-29, Think and discuss: what if the tract were not moist; why the alveoli are so small and so many; when we
+  swallow the epiglottis is partly closed and turns food to the stomach, keeping it out of the trachea; it opens more
+  widely when we breathe in; why we are advised not to talk while eating.
+- p. 29, Activity-1: the palm about an inch from the nose; chew a piece of fruit, fingers on the throat, swallow; what
+  happens to the breath as you swallow, and what keeps food out of the windpipe.
+- pp. 30-31: the lungs cannot draw air in or push it out themselves; the chest wall muscles and the diaphragm do this;
+  the ribs slope downward from the spine; inspiration: the chest wall moves up and out, the diaphragm contracts and
+  flattens, the volume of the chest increases, the pressure falls, air rushes in; expiration: the chest wall lowers and
+  moves in, the diaphragm relaxes into its dome, the pressure rises, the elastic tissue of the lungs contracts, air is
+  pushed out; Multiple choice item 8 (the diaphragm contracts and the chest volume increases); Exercises 3, 8, 10, 15.
+
+Core ideas and must-knows:
+- 2.2a: what the nasal cavity does to air; the shared pharynx; the epiglottis when swallowing and when breathing in;
+  the larynx and the vocal cords; the order from the nostrils; why breath pauses while swallowing; talking while eating.
+- 2.2b: trachea, two bronchi, bronchioles, alveoli, in order; the capillaries and the two gases; millions of tiny moist
+  sacs and their huge surface (nearly 160 square metres); why moistness matters.
+- 2.3a: the lungs do not move air themselves; the chest wall and the diaphragm in each phase; volume and pressure; the
+  elastic lungs in breathing out; Multiple choice item 8.
+
+Named mistakes: in `batches/class10_biological_science_ch02_blockB.json` (6 or 7 per topic).
+
+Block B review notes (for the teacher who reads it):
+1. 2.2a q8 (the breath stops for a moment while swallowing) is our reading of Activity-1: the book asks the question but
+   prints no answer. It rests on the book's sentence that the epiglottis closes when we swallow.
+2. 2.2b q5 uses the book's figure, nearly 160 square metres "equivalent to a tennis court". A checking agent noted that
+   other sources give 70 to 100 square metres and that a tennis court is larger; the question follows the book. Check
+   the figure on p. 28.
+3. 2.3a q8 says the elastic tissue of the lungs "contracts", the word in the notes of p. 30; "springs back" would be more
+   exact. 2.2a q1 calls the epiglottis a "muscular valve", as Fill in the blanks item 2 does.
+4. 2.2b q8 (gas transfer needs a moist surface) is our answer to the book's Think and discuss; the book's own words are
+   "the moist surface for gas transfer".
+5. Questions that show each other's answers and must not share a quiz: 2.2a q12 with q3, q4 and q7; 2.2b q1 with q3;
+   2.2b q2 with q12; 2.3a q1 with q6, q7 and q12; 2.3a q5 with q9. 2.2a q11 may be only Medium.
