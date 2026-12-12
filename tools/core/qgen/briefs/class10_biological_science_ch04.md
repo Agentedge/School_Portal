@@ -39,10 +39,10 @@ death" (p. 93).
 | D | 10 | 4.5b | Kidney transplantation and organ donation: the first transplants, donors, the annexure (pp. 84, 93) | 12 questions drafted |
 | D | 11 | 4.6a | Other excretory organs in man: lungs, skin, liver, large intestine, saliva and tears (p. 85) | 12 questions drafted |
 | D | 12 | 4.7a | Excretion in other organisms: Table-4, the contractile vacuole (p. 85) | 12 questions drafted |
-| E | 13 | 4.8a | Excretion in plants: no excretory organs, storing and shedding wastes, oxygen, raphides (p. 86) | to do |
-| E | 14 | 4.8b | Primary and secondary metabolites; alkaloids and their uses, Table-5 (p. 87) | to do |
-| E | 15 | 4.8c | Tannins, resins, gums and latex (pp. 87-88) | to do |
-| E | 16 | 4.9a | Excretion and secretion; substances secreted by roots (p. 89) | to do |
+| E | 13 | 4.8a | Excretion in plants: no excretory organs, storing and shedding wastes, oxygen, raphides (p. 86) | 12 questions drafted |
+| E | 14 | 4.8b | Primary and secondary metabolites; alkaloids and their uses, Table-5 (p. 87) | 12 questions drafted |
+| E | 15 | 4.8c | Tannins, resins, gums and latex (pp. 87-88) | 12 questions drafted |
+| E | 16 | 4.9a | Excretion and secretion; substances secreted by roots (p. 89) | 12 questions drafted |
 
 Not used: every figure; Table-3 (urine) values and ranges (scrambled in both readings; only its test names are used);
 the Latin root of the word excretion (garbled in both readings).
@@ -334,3 +334,77 @@ Block D review notes (for the teacher who reads it):
    q12; 4.7a q3 with q6 and q10; 4.7a q1 with q7; 4.7a q5 and q9 with q12; 4.7a q2 and q8 with q11.
 9. In 4.5b q12, 4.6a q12 and 4.7a q12 ("which judgement is best") the correct option is the only one built on a true
    fact, so a careful student can answer by elimination. Kept, as in Blocks A to C.
+
+## Block E briefs
+
+Textbook facts used (two readings of pp. 86-89, which agreed on everything below except the pairings of Table-5, see
+note 1):
+- pp. 86-87: plants have no specific excretory organs and break wastes down much more slowly than animals, so wastes
+  build up slowly; green plants in darkness and non-green plants give out carbon dioxide and water as respiratory
+  wastes; oxygen is a waste of photosynthesis and leaves through stomata and lenticels; excess water leaves by
+  transpiration and guttation; wastes are stored in leaves, bark and fruits and leave when dead leaves and bark or ripe
+  fruits fall; wastes in fruits are stored as solid bodies called raphides; many plants store defence compounds in
+  roots, leaves and seeds, mostly unpleasant to taste and some toxic; some secretions seal wounds or attract
+  pollinators, seed dispersers or rhizobia; Think and discuss: why weeds and wild plants are not affected by insects and
+  pests; why plants shed leaves and bark from time to time (no printed answers).
+- p. 87: primary metabolites (carbohydrates, fats, proteins) are needed for normal growth; secondary metabolites are
+  not, are often coloured and fragrant, and include alkaloids, tannins, resins, gums and latex; alkaloids are
+  nitrogenous by-products, poisonous, stored in different parts of plants.
+- p. 87, Table-5 (as asked): quinine, Cinchona officinalis, bark, antimalarial drug; nicotine, Nicotiana tabacum,
+  leaves, insecticide and stimulant; caffeine, Coffea arabica, seed, central nervous system stimulant; reserpine,
+  Rauwolfia serpentina, root, medicine for snake bite and high BP; nimbin, Azadirachta indica (neem), antiseptic;
+  scopolamine, Datura stramonium, sedative; pyrethroids, Chrysanthemum, flower, insecticides.
+- p. 88: tannins are carbon compounds, deep brown, used in tanning leather and in medicines (Cassia, Acacia); resins
+  occur mostly in gymnosperms, in resin passages, and are used in varnishes (Pinus); gums are given out by neem and
+  Acacia when branches are cut, swell with water and help heal damaged parts, and are used as adhesives and binders and
+  in medicines and food; latex is a sticky, milky-white fluid in latex cells or vessels; rubber comes from Hevea
+  braziliensis; Jatropha latex is a source of bio-diesel. Do you know: chewing gum is about 5000 years old and was first
+  made from the natural latex of plants such as chicle and sapota; nitrogenous substances in pollen cause skin allergy
+  and asthma (Parthenium).
+- p. 89: excretion removes materials from a living being, secretion moves material from one point to another; both
+  move materials; the book calls secretion active and excretion passive; in man tears, urine, carbon dioxide and sweat
+  are excreted and enzymes, hormones and saliva secreted; in plants excretion is through the roots and falling leaves
+  and bark, and latex, resins and gums are secretions; the botanist Brugman showed that roots absorb fluid from the soil
+  and also return some of their secretions to it; a single apple crop grown 4 or 5 years in the same soil fails to fruit
+  well and yields poorly even with much fertiliser; the book asks whether this is linked to root secretions, and why
+  potted plants give a peculiar smell when moved (no printed answers).
+
+Core ideas and must-knows:
+- 4.8a: no excretory organs and slow breakdown; the gaseous wastes and when; transpiration and guttation; storing in
+  leaves, bark and fruits and shedding; raphides; defence compounds.
+- 4.8b: primary against secondary metabolites; alkaloids nitrogenous and poisonous; the Table-5 rows listed above.
+- 4.8c: tannins, resins, gums and latex with their colour, place, example plants and uses; rubber and bio-diesel;
+  pollen allergy.
+- 4.9a: the book's meanings of excretion and secretion, active and passive, the examples in man and in plants;
+  Brugman; the apple orchard.
+
+Named mistakes: in `batches/class10_biological_science_ch04_blockE.json` (4 to 6 per topic), each with a detailed code
+and the Biological Science short code.
+
+Block E review notes (for the teacher who reads it):
+1. Table-5 (p. 87) comes out online as three separate lists (alkaloids, plants with their parts, uses), not as rows.
+   Only the quinine and nicotine rows could be read directly; both readings paired the others by position and agreed.
+   The questions use only quinine, nicotine, caffeine, reserpine, nimbin, scopolamine and pyrethroids (4.8b q3, q4, q6
+   to q10, q12). Morphine and cocaine are not used: they share one line and no plant is printed for cocaine. Please
+   check every Table-5 pairing on the page.
+2. Statements that follow this book and may differ from other books: green plants give out respiratory carbon dioxide
+   "in darkness" (4.8a q7; plants respire all the time, the blind solver noted); secretion is active and excretion
+   passive (4.9a q2); tears are listed as an excretion (4.9a q9 uses saliva and tears as given by the book); pyrethroids
+   are listed in the alkaloid table (4.8b q7).
+3. Answers the book does not print, worked out by us: 4.8a q10 (weeds and pests: from the defence compounds on p. 86);
+   4.8a q11 (shedding leaves and bark: from the storing and shedding of wastes); 4.9a q10 (the apple orchard and root
+   secretions: from Brugman's finding; the book only asks the question). The potted plant question is not used.
+4. Raphides: the book (both readings) says only that wastes in fruits are stored as solid bodies called raphides; it
+   names no plant and no chemical. 4.8a q4 asks no more than that.
+5. Blind tagging, first pass: 135 of 144 agreed, 1 not answered. 4.8a q4 C retagged to BIO-EXCR-PLNT-RAPH; options
+   replaced in 4.8a q7 D and q10 C; BIO-EXCR-META-PRIM, -ALK-DEF, -ALK-PLANT, -SEC-GUM, -SECR-DEF and -ROOT-SEC
+   sharpened to name what their options test. Two questions the blind solver found gave their answers away were
+   rewritten (4.8b q7 now asks the alkaloid by name; 4.8c q11 now offers tree and fluid pairs). A fresh agent then solved
+   the four changed questions (4 of 4) and tagged the eleven changed questions (33 of 33). 4.8c q11 is still easy for a
+   Hard question ("to make rubber" points to Hevea); kept.
+6. Questions that show each other's answers and must not share a quiz: 4.8a q2 and q8 with q12; 4.8a q1 with q6 and
+   q12; 4.8a q5 with q11; 4.8a q9 with q10; 4.8b q1 and q5 with q11; 4.8b q3 and q4 with q12; 4.8b q7 with q8; 4.8c q1,
+   q2 and q8 with q10; 4.8c q3 and q4 with q11; 4.8c q5 and q6 with q12; 4.8c q9 with q12; 4.9a q1 with q6 and q12;
+   4.9a q3 with q8 and q9; 4.9a q4 with q10 and q11; 4.9a q5 with q12; 4.9a q7 with q10.
+7. In 4.8a q12, 4.8b q12, 4.8c q12 and 4.9a q12 ("which judgement is best") the correct option is the only one built on
+   true facts, so a careful student can answer by elimination. Kept, as in Blocks A to D.
