@@ -42,8 +42,8 @@ Went's experiment (pp. 109-112); key words, summary and exercises (pp. 112-115).
 | C | 7 | 5.4b | The forebrain: olfactory lobes, cerebrum, diencephalon (thalamus, hypothalamus) and their work (p. 101) | 12 questions drafted |
 | C | 8 | 5.4c | The midbrain and the hindbrain: cerebellum and medulla oblongata and their work (p. 101) | 12 questions drafted |
 | C | 9 | 5.4d | Brain weight and the spinal cord: grey and white matter reversed, Leonardo da Vinci and Stephen Hales (p. 102) | 12 questions drafted |
-| D | 10 | 5.5a | The peripheral nervous system: cranial and spinal nerves, dorsal and ventral roots, Bell and Magendie (pp. 102-103) | to do |
-| D | 11 | 5.5b | The autonomic nervous system: sympathetic and parasympathetic, their effects (pp. 103-104) | to do |
+| D | 10 | 5.5a | The peripheral nervous system: cranial and spinal nerves, dorsal and ventral roots, Bell and Magendie (pp. 102-103) | 12 questions drafted |
+| D | 11 | 5.5b | The autonomic nervous system: sympathetic and parasympathetic, their effects (pp. 103-104) | 12 questions drafted |
 | E | 12 | 5.6a | Chemical coordination: the story of insulin, the islets of Langerhans, hormones (pp. 105-106) | to do |
 | E | 13 | 5.6b | Adrenalin and the feedback mechanism (pp. 106-107) | to do |
 | E | 14 | 5.6c | The endocrine glands, their hormones and work (pp. 107-108) | to do |
@@ -271,3 +271,81 @@ Block C review notes (for the teacher who reads it):
 5. Questions that show each other's answers and must not share a quiz: 5.4b q3 and q5 with q11; 5.4b q8 with q12;
    5.4b q4 with q10; 5.4c q2 and q7 with q11 and q12; 5.4c q1 with q9 and q10; 5.4d q2 and q8 with q12; 5.4d q6 with
    q11; 5.4d q7 and q9 with q10.
+
+## Block D briefs
+
+Textbook facts used (two passes of the reading tool on pp. 102-104, which agreed on everything below; the two readings
+put the same text one page apart, so page numbers may be one off):
+- p. 102, Do you know: nerves from the brain are cranial nerves and nerves from the spinal cord are spinal nerves;
+  12 pairs of cranial nerves arise from the brain and 31 pairs of spinal nerves from the spinal cord.
+- pp. 102-103: each nerve attached to the spinal cord has two roots, a dorsal root on the back side and a ventral root
+  on the front side; Bell (Scotland) and Magendie (France), early nineteenth century: cutting the dorsal roots of an
+  experimental animal gave no obvious reaction, lightly touching the ventral roots made the attached muscles twitch
+  violently ("switched" online, a misprint or a reading slip), so the ventral root controls muscle activity and the
+  dorsal root does not; in 1822 they proposed that the dorsal root carries sensory messages inward and the ventral
+  pathway carries instructions to the muscles outward; the book asks which root gets signals from afferent nerves, and
+  what the nerve endings do at the muscle end (not asked: no answer printed).
+- p. 103: the peripheral nervous system is made of the nerve cell bodies of the dorsal and ventral roots and a network
+  of spinal and cranial nerves, linking the brain and spinal cord at one end to the muscles at the other; it controls
+  internal organs, blood vessels, smooth and cardiac muscle involuntarily, which is why this part is called autonomic,
+  and has voluntary control over skeletal muscles (one reading adds "some skin areas", the other "some skin muscles";
+  not asked).
+- p. 103: in a dark room the pupil dilates (widens) and lets in more light; in bright daylight it constricts and lets in
+  less; both happen under autonomic influence.
+- p. 103 or 104, Do you know: neurons in the digestive tract form a system that can work independently of the CNS or
+  PNS, nicknamed the "second brain", the enteric nervous system (ENS).
+- p. 104: the medulla oblongata regulates heartbeat and breathing; involuntary activities of internal organs happen
+  through the coordinated work of the medulla and the autonomic system.
+- p. 104, table (fig-14), headed "Para sympathetic" and "Sympathetic": 18 lines that pair into nine opposites (dilates /
+  constricts pupil, inhibits / stimulates salivation, accelerates / inhibits heart beat, increases / decreases blood
+  pressure, constricts / relaxes bronchi, stimulates / inhibits pancreas activity, increases / decreases secretion of
+  digestive juices, contracts / relaxes urinary bladder, stimulates / inhibits sex structures).
+- pp. 104-105: the sympathetic system is formed by the chain of ganglia on either side of the vertebral column and
+  their nerves; the parasympathetic by nerves from the ganglia of the brain and the posterior part of the spinal cord;
+  together they form the autonomic nervous system, part of the peripheral nervous system; the book then asks six
+  questions on fig-14 (which organs get nerves from the ganglia beside the vertebral column, which from the brain, what
+  each system does) and prints no answers.
+
+Not used: **which line of the table sits under which system.** Both readings give the 18 lines in the same order, but
+neither shows which column each line belongs to, and the order does not settle it (the first pair, "Dilates pupil /
+Inhibit salivation", would put two sympathetic effects side by side in most books). So no question says what the
+sympathetic or the parasympathetic system does to any organ; the questions say only that the table lists opposite
+effects for the pupil and the heart. Nor: "fight or flight" or "rest" (not printed in these pages); the second
+reading's sentence that the autonomic system "consists of twelve pairs of cranial nerves and thirty-one pairs of spinal
+nerves" (not in the first reading); the ganglia beside the vertebral column being joined to the cord by nerves (second
+reading only).
+
+Core ideas and must-knows:
+- 5.5a: 12 pairs of cranial nerves from the brain, 31 pairs of spinal nerves from the cord; dorsal root at the back,
+  ventral at the front; Bell and Magendie's two results and their conclusion; the 1822 proposal (dorsal in, sensory;
+  ventral out, motor); what the PNS is made of and what it links.
+- 5.5b: autonomic means involuntary control of internal organs, blood vessels, smooth and cardiac muscle; it is part
+  of the PNS; where the sympathetic and the parasympathetic systems arise; the pupil in dark and bright light; the
+  medulla and the autonomic system on heartbeat and breathing; the enteric nervous system; the table lists opposite
+  effects.
+
+Named mistakes: in `batches/class10_biological_science_ch05_blockD.json` (5 per topic), with the Biological Science
+short codes.
+
+Block D review notes (for the teacher who reads it):
+1. **Check the table on p. 104 (fig-14) on the printed page.** Online, the lines cannot be placed under their columns,
+   so nothing in this block says what the sympathetic or the parasympathetic system does to an organ. If the teacher
+   wants those questions, the table must be typed in from the book first.
+2. Answers worked out by us: 5.5a q6 (the dorsal root gets the signals from afferent nerves, from the 1822 proposal;
+   the book asks but does not answer); 5.5a q8 and q12 (a motor message leaves by the ventral root; the reflex path
+   with its roots joins Block B's reflex arc to the 1822 proposal); 5.5a q10 (cutting the dorsal roots to a leg should
+   stop sensory messages but not movement; our prediction from the proposal, matching the book's "no obvious
+   reaction"); 5.5b q11 (the gut keeps working when cut off from the brain and cord because of the enteric nervous
+   system; the book says only that it can work independently).
+3. 5.5a q11 separates what the experiment showed (the ventral root controls muscles) from what was proposed in 1822 (the
+   dorsal root carries sensations). Check that the book's wording supports this split.
+4. Blind solve 24 of 24. Blind tagging 67 of 72. Changes: 5.5b q1 A retagged to the origin mistake; the origin and
+   enteric mistakes were redrawn so that placing a system in the digestive tract counts as the enteric mistake (settles
+   5.5b q1 D, q2 C, q6 B and q11 A); from the solver's notes, the right options of 5.5a q5, q11 and 5.5b q6 were
+   shortened (they were the longest), 5.5b q8 was narrowed to the pupil and the heart, and the wrong options of 5.5b q10
+   were made harder. A fresh solve of the 8 changed questions agreed 8 of 8 and a fresh tag check 24 of 24.
+5. The solvers found 5.5b q10, q11 and q12 easy for Hard and 5.5b q8 easy for Medium. Kept; a reviewer may lower them.
+6. Questions that show each other's answers and must not share a quiz: 5.5a q3 with q6, q8, q10 and q12; 5.5a q4 with
+   q7 and q11; 5.5a q1 with q9; 5.5a q2 with q12; 5.5b q1 with q2 and q10; 5.5b q3 with q7 and q12; 5.5b q8 with q12;
+   5.5b q4 with q11; 5.5b q5 with q6 and q9.
+
