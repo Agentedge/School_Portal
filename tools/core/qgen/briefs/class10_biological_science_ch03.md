@@ -40,9 +40,9 @@ experiment (pp. 67-68); key words, summary and exercises (pp. 68-72); annexures 
 | D | 10 | 3.4a | The cardiac cycle: diastole and systole, the steps in order, lub and dub (pp. 58-59) | 12 questions drafted |
 | D | 11 | 3.4b | Timing of the cycle, the pulse, single and double circulation (p. 59) | 12 questions drafted |
 | D | 12 | 3.5a | The lymphatic system: tissue fluid, lymph, serum, oedema, muscles as pumps (pp. 60-61) | 12 questions drafted |
-| E | 13 | 3.6a | The evolution of transport in animals: streaming, flagella, gastrovascular cavity, open and closed circulation (p. 61) | to do |
-| E | 14 | 3.7a | Blood pressure: the sphygmomanometer, systolic and diastolic, 120 and 80, hypertension (p. 62) | to do |
-| E | 15 | 3.7b | Clotting: thrombokinase, prothrombin, thrombin, fibrinogen, fibrin, serum, vitamin K, haemophilia (pp. 63-64) | to do |
+| E | 13 | 3.6a | The evolution of transport in animals: streaming, flagella, gastrovascular cavity, open and closed circulation (p. 61) | 12 questions drafted |
+| E | 14 | 3.7a | Blood pressure: the sphygmomanometer, systolic and diastolic, 120 and 80, hypertension (p. 62) | 12 questions drafted |
+| E | 15 | 3.7b | Clotting: thrombokinase, prothrombin, thrombin, fibrinogen, fibrin, serum, vitamin K, haemophilia (pp. 63-64) | 12 questions drafted |
 | F | 16 | 3.8a | Water into the root: xylem and phloem, root hairs, osmosis, Activity-5 (pp. 64-65) | to do |
 | F | 17 | 3.8b | Root pressure: Activity-6 (pp. 65-66) | to do |
 | F | 18 | 3.8c | Transpiration and the water column, the figures for oak, maize and mango; mineral salts (pp. 66-67) | to do |
@@ -56,8 +56,8 @@ Pranayama annexure was left out of Chapter 2.
 Watch points for later blocks (from the first reading, to be checked on the page before use):
 - p. 59: the animal heart table (blue whale, elephant, man, coal tit) came back scrambled again in Block D's two readings
   (both said the rows were their own guess); nothing is asked from it.
-- p. 61: the notes say unicellular organisms move substances by streaming of the cytoplasm and that the book calls this
-  "Brownian movement"; check the wording before Block E.
+- p. 61: Block E's two readings agree that the book calls the movement inside Amoeba "Brownian movements" (scientists
+  call it streaming of the cytoplasm); no question uses the term.
 - Exercises: Multiple choice item 1 came back with its options out of order and item 2 with its fourth option garbled;
   do not copy their options.
 - p. 53: the book says the left atrium and left ventricle are smaller than the right ones (both readings); not asked.
@@ -298,3 +298,61 @@ Block D review notes (for the teacher who reads it):
    q6 and q9 with q11; 3.4a q1 with q12; 3.4b q1, q2 and q9 with q8; 3.4b q1 with q6; 3.4b q3 with q10 and q11; 3.4b q4
    with q12; 3.5a q4 and q6 with q8 and q12; 3.5a q3 and q5 with q10; 3.5a q2 with q9; 3.5a q7 with q11. 3.4a q12, 3.4b
    q12 and 3.5a q12 ("which judgement is best") can be answered by elimination, as in earlier blocks.
+
+## Block E briefs
+
+Textbook facts used (pp. 61-64 read twice on 2026-12-12 from two starting points, which agreed; the clotting part,
+pp. 63-64, read a third time, which also agreed; the closed-type sentence and the Do you know box on p. 62 came back
+slightly out of order in one reading, but the groups and numbers were the same):
+- p. 61: in Amoeba the protoplasm moves by what the book calls "Brownian movements", spreading nutrients and oxygen;
+  sponges (parazoans) use sea water and, as natural currents are unreliable, make their own currents by beating
+  flagella; cnidarians (Hydra, jellyfish) have a blind-sac gastrovascular cavity that digests and carries food to every
+  cell; the flatworm Fasciola hepatica has a highly branched digestive system that takes digested food directly to all
+  cells; roundworms (Nemathelminthes) use the pseudocoelom.
+- p. 62: annelids, the first eucoelomates, developed a pulsatile vessel, and their transport medium is blood;
+  arthropods have a pulsatile heart, their blood floods the tissues: the open type, also in many molluscs and lower
+  chordates; the closed type (blood kept in vessels) in annelids, echinoderms, cephalopod molluscs (Octopus) and all
+  higher chordates; Do you know: 1 ml of blood from the heart to a foot and back, about 2 metres, in about 60 seconds,
+  more than 60 years by diffusion (also used in Block A).
+- pp. 62-63: blood pressure is the force that moves blood through the vessels; the heart supplies it; it is highest
+  when the ventricles contract and push blood into the arteries and falls as they refill; it is always measured in an
+  artery of the upper arm, with a sphygmomanometer; systolic 120 mm of Hg and diastolic 80 mm of Hg in a healthy young
+  adult; high blood pressure at rest is hypertension; low blood pressure is left for discussion with the teacher.
+- pp. 63-64: blood from a wound normally clots in 3-6 minutes; platelets release thrombokinase; thrombokinase turns
+  prothrombin into thrombin; thrombin turns fibrinogen, dissolved in the blood, into insoluble fibrin; blood cells are
+  caught in the fibrin fibres and form the clot; the yellowish, straw-coloured fluid left is serum; people who lack
+  vitamin K take longer to clot; haemophilia is a genetic disorder in which blood may not clot, common in children of
+  marriages between very close relatives; thalassemia (annexure) is not asked.
+- p. 72, multiple choice item 4: "In insects closed type of circulatory system is seen" is the wrong statement.
+
+Core ideas and must-knows:
+- 3.6a: each group's means of transport, in the book's order (sponges, cnidarians, flatworms, roundworms, annelids,
+  arthropods); open (blood floods the tissues) against closed (blood stays in vessels) and which groups have each;
+  diffusion is far too slow for large bodies.
+- 3.7a: the heart makes the pressure, highest in ventricular systole; upper arm artery; sphygmomanometer; 120 and 80 mm
+  of Hg, systolic and diastolic; hypertension is high pressure at rest.
+- 3.7b: 3-6 minutes; platelets, thrombokinase, prothrombin to thrombin, soluble fibrinogen to insoluble fibrin, cells
+  caught in fibrin; serum; vitamin K; haemophilia.
+
+Named mistakes: in `batches/class10_biological_science_ch03_blockE.json` (5 or 6 per topic).
+
+Block E review notes (for the teacher who reads it):
+1. Answers the book does not print, worked out by us: 3.6a q7 (an insect is an arthropod, so open; backed by multiple
+   choice item 4), 3.6a q8 (why Fasciola needs no blood), 3.7a q8 (high only while running is not hypertension "at
+   rest"), 3.7a q10 and q11 (120 and 80 joined to ventricular systole and refilling), 3.7b q11 (no thrombokinase stops
+   the first step).
+2. The book's word for movement in Amoeba, "Brownian movements", is not asked: it is not the usual scientific term.
+3. 3.6a q6 follows the book (annelids first had a pulsatile vessel); the blind solver noted that other worms not in the
+   book are sometimes given earlier. 3.7a q3 uses the book's "always" for the upper arm; in practice it is "usually".
+4. 3.7b q10's wrong options name causes the book does not give (infection, too much vitamin K, too little food); no
+   question goes beyond the book's one sentence on haemophilia. The vitamin K and low blood pressure "discuss with your
+   teacher" prompts are not asked.
+5. Blind tagging: 100 of 108 at first. Retagged to the agent's reading: 3.6a q3 A and C (a vessel or heart in Hydra is
+   the order of appearance), 3.6a q10 A (a group placed in the wrong system), 3.6a q11 C (a simple cavity is enough),
+   3.7b q9 B and q11 B (fibrin back to fibrinogen is the chain run backwards). Two options the agent could not tag:
+   3.6a q4 D was rewritten (blood kept in a gastrovascular cavity), and the SOL description of 3.7b now names prothrombin
+   forming the fibres (3.7b q5 B). The MEANS and ORDER descriptions were widened to name the exact swaps used.
+6. Questions that show each other's answers and must not share a quiz: 3.6a q2 with q7, q10 and q12; 3.6a q5 with q10
+   and q12; 3.6a q1, q3 and q6 with q9; 3.6a q11 with 3.1a q7, q8 and q10 (Block A); 3.7a q2 and q6 with q7, q10 and
+   q12; 3.7a q1 and q3 with q12; 3.7a q5 with q9, q10 and q11; 3.7b q2 and q4 with q6, q9 and q11; 3.7b q5 with q7, q9
+   and q12; 3.7b q3 with q12. The three "which judgement is best" questions can be answered by elimination.
