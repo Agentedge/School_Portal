@@ -39,9 +39,9 @@ vomiting, indigestion, ulcers (p. 17); malnutrition, kwashiorkor, marasmus, obes
 | D | 10 | 1.4b | The light-independent reaction: stroma, not "night", CO2 and hydrogen from NADPH with ATP energy, RuBP, glucose to starch (pp. 11-12) | 12 questions drafted |
 | D | 11 | 1.5a | Heterotrophic nutrition: saprophytes, parasites, whole-food feeders; Amoeba and Paramecium (p. 12) | 12 questions drafted |
 | D | 12 | 1.5b | Parasitic nutrition in Cuscuta: haustoria, xylem and phloem of the host (p. 13) | 12 questions drafted |
-| E | 13 | 1.6a | Mouth to oesophagus: mastication, bolus, the three salivary glands, salivary amylase (ptyalin), digestion, peristalsis (pp. 13-14) | to do |
-| E | 14 | 1.6b | Stomach: gastric juice, hydrochloric acid, pepsin, chyme, the pyloric sphincter (pp. 14-15) | to do |
-| E | 15 | 1.6c | Small intestine: duodenum, bile and emulsification, pancreatic juice, intestinal juice, Table 1 and Activity-4 (p. 15) | to do |
+| E | 13 | 1.6a | Mouth to oesophagus: mastication, bolus, the three salivary glands, salivary amylase (ptyalin), digestion, peristalsis (pp. 13-14) | 12 questions drafted |
+| E | 14 | 1.6b | Stomach: gastric juice, hydrochloric acid, pepsin, chyme, the pyloric sphincter (pp. 14-15) | 12 questions drafted |
+| E | 15 | 1.6c | Small intestine: duodenum, bile and emulsification, pancreatic juice, intestinal juice, Table 1 and Activity-4 (p. 15) | 12 questions drafted |
 | F | 16 | 1.6d | Absorption: villi, blood and lymph, the large intestine, defecation, roughage (p. 16) | to do |
 | F | 17 | 1.7a | Health of the alimentary canal: vomiting, indigestion, ulcers (p. 17) | to do |
 | F | 18 | 1.7b | Malnutrition: protein, calorie and protein-calorie; kwashiorkor, marasmus, obesity (pp. 17-18) | to do |
@@ -231,4 +231,52 @@ Block D review notes (for the teacher who reads it):
    saprophytes and parasites); 1.4b q5, q6, q10 and q12 (ATP and NADPH); 1.5a q11 shows both lists in its stem.
 5. Multiple choice item 11 (single-celled animals take food in by A body surface, B mouth, C teeth, D vacuoles) is not
    used: the book gives no key, and both A and D can be argued.
+
+## Block E briefs
+
+Textbook facts used (read on 2026-12-12 in two separate passes of the reading tool, which agreed):
+- p. 14: digestion breaks complex substances into simpler ones with enzymes so the body can absorb them; it begins in
+  the mouth; teeth cut and crush food and the tongue mixes it and pushes it back; chewing is mastication; saliva makes
+  the food a wet, slippery lump, the bolus; three pairs of salivary glands: submandibular at the side of the jaw,
+  sublingual below the tongue, parotid at the side of the ear; saliva's enzyme is amylase (ptyalin), which breaks
+  complex carbohydrates into simpler ones; the bolus goes down the oesophagus by wave-like peristaltic movement.
+- pp. 14-15: in the stomach food is churned with gastric juice containing HCl and becomes semisolid; pepsin breaks
+  down most proteins; chyme is a soft, slimy, partly digested mass in which some proteins and carbohydrates are already
+  broken down; the pyloric sphincters, ring-like muscles, relax to open the passage into the small intestine and let
+  only small quantities through at a time.
+- p. 15: the small intestine is the longest part of the alimentary canal; its first part, the duodenum, receives the
+  secretions of the liver and pancreas, which make the medium basic or alkaline; carbohydrate digestion that started
+  in the mouth resumes there; bile (from the liver, no enzymes) breaks large fat globules into small ones
+  (emulsification); pancreatic juice has amylase, trypsin and lipase; intestinal juice comes from the intestinal glands.
+- p. 15, Table 1 (Activity-4, studying the enzymes chart): ptyalin, carbohydrates to maltose; pepsin, proteins to
+  peptones; bile, no enzyme, fats to small globules; pancreatic amylase, carbohydrates to maltose; trypsin, proteins
+  (the online row is partly garbled, so its product is not asked); lipase, fats to fatty acids and glycerol;
+  peptidases, peptides to amino acids; sucrase, sucrose (cane sugar) to glucose. There is no maltase row.
+- pp. 21-23: Exercises 3(a), 10-15; Fill in the blanks item 5 (gastric juice contains hydrochloric acid); Multiple
+  choice item 10 (the juice with no enzyme: bile).
+
+Not used: the job of HCl (Exercise 10 asks it, but the notes of pp. 13-15 give no answer); what happens to protein
+digestion as the intestine turns alkaline (Exercise 15, same reason); mucus, how long food stays in the stomach and
+the gall bladder (not in the notes); the epiglottis (a figure label only); the trypsin row's product.
+
+Core ideas and must-knows:
+- 1.6a: what digestion is and where it begins; the jobs of teeth, tongue and saliva; mastication and bolus; the three
+  pairs of glands and their places; ptyalin and maltose; peristalsis; the order from mouth to stomach.
+- 1.6b: HCl; pepsin and peptones; chyme and what has been broken down in it; the pyloric sphincter and what it does;
+  the order of the parts.
+- 1.6c: the duodenum; the alkaline medium; bile and emulsification; the pancreatic and intestinal enzymes and their
+  products; the end products of the three foods.
+
+Named mistakes: in `batches/class10_biological_science_ch01_blockE.json` (6 or 7 per topic).
+
+Block E review notes (for the teacher who reads it):
+1. Table 1 gives sucrase's product as glucose (sucrose gives glucose and fructose in fact); 1.6c q11 follows the book.
+2. 1.6c q6 follows the book: the duodenum becomes "basic or alkaline". One checking agent remarked that in fact it is
+   only slightly alkaline, close to neutral; the option "neutral, like pure water" is kept as the wrong one.
+3. 1.6b q9 counts carbohydrates as already begun in chyme, because the book's description of chyme says so.
+4. 1.6a q10 is marked Hard; one checking agent thought it close to recall of what saliva does. A teacher may move it
+   to Medium.
+5. Do not serve together: 1.6c q2, q3 and q10 (bile has no enzyme and emulsifies fat); 1.6a q1 and 1.6c q9 (digestion
+   starts in the mouth); 1.6a q4 and q7 (salivary amylase); 1.6b q6 and q11 (pepsin gives peptones); 1.6a q12 and
+   1.6b q12 and 1.6c q12 are long 'fully right' items and are best spread over different quizzes.
 
