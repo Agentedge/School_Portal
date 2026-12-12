@@ -43,9 +43,9 @@ suggested experiment and project (pp. 250-252). No answers are printed for any e
 | B | 4 | 11.1d | Kinds of ores from their formulae: oxides, sulphides, chlorides, carbonates, sulphates; the chalcogen family (Multiple choice items 2, 3, 5, 6) (p. 239) | 12 questions drafted |
 | B | 5 | 11.1e | Reactivity and occurrence: highly, moderately and least reactive metals, the order; the three steps of extraction (Multiple choice items 7, 8) (p. 239) | 12 questions drafted |
 | B | 6 | 11.2a | Concentration (dressing): gangue, choosing a method by a difference in physical property (Multiple choice item 1) (p. 240) | 12 questions drafted |
-| C | 7 | 11.2b | Hand picking, washing, froth flotation, magnetic separation (Multiple choice item 4) (p. 241) | to do |
-| C | 8 | 11.3a | Table 4: metals with oxygen, cold water, steam, dilute acids and chlorine (p. 242) | to do |
-| C | 9 | 11.4a | The activity series; metals at the top: electrolysis of molten NaCl, why not in water (p. 243) | to do |
+| C | 7 | 11.2b | Hand picking, washing, froth flotation, magnetic separation (Multiple choice item 4) (p. 241) | 12 questions drafted |
+| C | 8 | 11.3a | Table 4: metals with oxygen, cold water, steam, dilute acids and chlorine (p. 242) | 12 questions drafted |
+| C | 9 | 11.4a | The activity series; metals at the top: electrolysis of molten NaCl, why not in water (p. 243) | 12 questions drafted |
 | D | 10 | 11.4b | Metals in the middle: roasting, reduction by carbon and CO, auto-reduction of Cu2S (p. 244) | to do |
 | D | 11 | 11.4c | Reduction by a more reactive metal: Ti by Mg or Na; the thermite process (Multiple choice item 9) (pp. 244-245) | to do |
 | D | 12 | 11.4d | Metals at the bottom: mercury from cinnabar, silver with cyanide and zinc (p. 245) | to do |
@@ -178,3 +178,61 @@ For a teacher (A PERSON MUST LOOK):
    11.1d q6, q9 and q11 (the counts); 11.1d q7, q8 and q9 (water does not change the kind); 11.1e q2, q8 and q12 (the
    order of the steps); 11.1e q5 and 11.2a q2 (dressing); 11.2a q3, q5, q7 and q11 (a property in which they differ);
    11.2a q2 and q9 (removing the gangue).
+
+## Block C briefs
+
+Textbook facts used (pp. 241-243, 252): Table 3: hand picking (a difference such as colour or size, picked by hand);
+washing (crushed ore on a sloping surface with a controlled flow of water; the lighter impurities are carried away and
+the denser ore stays); froth flotation for sulphide ores (Fig. 1: finely powdered ore in water with pine oil in a
+flotation cell, compressed air makes a froth; the ore particles are not easily wetted and rise with the froth, the
+impurities are wetted and settle; the froth is separated and washed to get the ore); magnetic separation (Fig. 2: one
+of the ore and the impurity is magnetic and the other is not; electromagnets, a moving belt over a magnetic wheel).
+Table 4: oxygen (K and Na give K2O and Na2O in limited oxygen and peroxides in excess; Ca, Mg, Al, Zn, Fe burn with
+decreasing vigour to CaO, MgO, Al2O3, ZnO, Fe2O3; Pb, Cu, Hg only a surface layer of PbO, CuO, HgO; Ag, Pt, Au neither
+burn nor oxidise); cold water (K to Mg displace hydrogen with decreasing reactivity, K violently, Mg very slowly; Al to
+Au do not); steam (K to Fe, Fe very slowly; Pb to Au do not); dilute strong acids (K to Pb, K explosively, Mg very
+vigorously, Fe steadily, Pb very slowly; Cu to Au do not); chlorine (all metals form chlorides on heating, AlCl3
+among them, reactivity falling from top to bottom). The activity series is the metals in decreasing order of
+reactivity, and the method of reduction depends on the position. Top metals (K, Na, Ca, Mg, Al): carbon or carbon
+monoxide would need very high temperatures and is not economical; a solution in water is not used because water is
+discharged at the cathode; the fused compound is electrolysed; fused NaCl: steel cathode 2Na+ + 2e- -> 2Na, graphite
+anode 2Cl- -> Cl2 + 2e-; substances are added to lower the melting point and save electricity. Multiple choice item 4
+(pine oil).
+
+Core ideas and must-knows:
+- 11.2b: each method and the property it uses; which part washing carries away; froth flotation for sulphide ores,
+  pine oil, the ore rises because it is not easily wetted; choosing a method from the property in which ore and gangue
+  differ.
+- 11.3a: where each hydrogen line stops (cold water at Mg, steam at Fe, dilute acids at Pb) and that each line lies
+  inside the next; the oxygen groups; every metal forms a chloride on heating; the formula of a product.
+- 11.4a: the activity series; why the top metals are not reduced with carbon and not got from a water solution; the
+  electrodes, their materials and products, the two electrode reactions; why other substances are added.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch11_blockC.json` (6 or 7 per topic), each with its
+detailed code and the Physical Science short code (CON, FORM).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 106 of 108; both worked out:
+- 11.4a q6 D ("carbon would give the metal only from a solution in water", NONE): replaced by "a solution in water can
+  be electrolysed instead, which is cheaper and gives the metal" (AQ).
+- 11.4a q8 D ("0 electrons", NONE): replaced by "2, since the equation shows 2e-" (HALF), and HALF now names copying the
+  2e- without scaling.
+- From the agents' notes: PRINC, WET, OXY and CL widened where the agent found the fit loose (hand picking by wetting,
+  froth flotation by magnetism, impurities sinking because they are not wetted, potassium not reacting with oxygen,
+  no metal forming a chloride); the right options of 11.2b q11 and 11.4a q11, the longest, were shortened.
+- The 4 changed questions were solved and tagged again by a second pair of agents: 4 of 4; 11 of 12. The one left
+  (11.4a q8 D, NONE) is covered by the widened HALF above.
+- Kept with a reason: 11.2b q12 D ("Q, because the pine oil reacts with the ore and makes it sink") is CHEM; WET also
+  fits, but the reason given is what sets it apart from A. 11.3a q6 D (iron with cold water but not steam) is WATER;
+  STEAM also fits, since the option is wrong on both lines.
+
+For a teacher (A PERSON MUST LOOK):
+1. Table 4 prints group statements (K to Mg, K to Fe, K to Pb); the questions use only those lines and the named
+   speeds (Mg very slowly with cold water, Fe very slowly with steam, Pb very slowly with acids).
+2. The reading tool prints PtCl3 for platinum's chloride; no question uses it.
+3. The densities 7, 2.6, 3.0 and 2.9 g/cm3 in 11.2b are ours; the book gives no numbers for Table 3.
+4. 11.2b q8 calls froth flotation the method for zinc blende because the book names it for sulphide ores; the book does
+   not name zinc blende there.
+5. Several questions show each other's answers and must not share a quiz: 11.2b q5, q9 and q12 (the ore is not
+   easily wetted); 11.2b q3 and q11 (washing); 11.3a q11 (its question states all three hydrogen lines) with q1, q6,
+   q7, q8 and q12; 11.4a q3, q7 and q10 (the electrodes); 11.4a q5 and q12 (water discharged at the cathode); 11.4a
+   q2, q6, q9 and q11 (carbon too costly, the molten compound electrolysed).
