@@ -37,9 +37,9 @@ experiment (pp. 67-68); key words, summary and exercises (pp. 68-72); annexures 
 | C | 7 | 3.3a | The history of circulation: Fabrici's valves (1574), Harvey's experiments and double circulation, Malpighi's capillaries (1661) (pp. 54-55) | 12 questions drafted |
 | C | 8 | 3.3b | The tourniquet activity and Activity-4: veins bulging, valves in veins (pp. 56-57) | 12 questions drafted |
 | C | 9 | 3.3c | Arteries, veins and capillaries compared: walls, valves, pressure, direction, the blood they carry, Table 3 (pp. 57-58) | 12 questions drafted |
-| D | 10 | 3.4a | The cardiac cycle: diastole and systole, the steps in order, lub and dub (pp. 58-59) | to do |
-| D | 11 | 3.4b | Timing of the cycle, the pulse, single and double circulation (p. 59) | to do |
-| D | 12 | 3.5a | The lymphatic system: tissue fluid, lymph, serum, oedema, muscles as pumps (pp. 60-61) | to do |
+| D | 10 | 3.4a | The cardiac cycle: diastole and systole, the steps in order, lub and dub (pp. 58-59) | 12 questions drafted |
+| D | 11 | 3.4b | Timing of the cycle, the pulse, single and double circulation (p. 59) | 12 questions drafted |
+| D | 12 | 3.5a | The lymphatic system: tissue fluid, lymph, serum, oedema, muscles as pumps (pp. 60-61) | 12 questions drafted |
 | E | 13 | 3.6a | The evolution of transport in animals: streaming, flagella, gastrovascular cavity, open and closed circulation (p. 61) | to do |
 | E | 14 | 3.7a | Blood pressure: the sphygmomanometer, systolic and diastolic, 120 and 80, hypertension (p. 62) | to do |
 | E | 15 | 3.7b | Clotting: thrombokinase, prothrombin, thrombin, fibrinogen, fibrin, serum, vitamin K, haemophilia (pp. 63-64) | to do |
@@ -54,8 +54,8 @@ group cannot be read in either reading); the two annexures (the Rh factor and th
 Pranayama annexure was left out of Chapter 2.
 
 Watch points for later blocks (from the first reading, to be checked on the page before use):
-- p. 59: the animal heart table (blue whale, elephant, man, coal tit) came back with its columns possibly out of line;
-  read it again before Block D, and ask nothing from it unless two readings agree.
+- p. 59: the animal heart table (blue whale, elephant, man, coal tit) came back scrambled again in Block D's two readings
+  (both said the rows were their own guess); nothing is asked from it.
 - p. 61: the notes say unicellular organisms move substances by streaming of the cytoplasm and that the book calls this
   "Brownian movement"; check the wording before Block E.
 - Exercises: Multiple choice item 1 came back with its options out of order and item 2 with its fourth option garbled;
@@ -231,3 +231,70 @@ Block C review notes (for the teacher who reads it):
 5. Questions that show each other's answers and must not share a quiz: 3.3a q2 with q9; 3.3a q6 and q11 with 3.3b q6 and
    q12; 3.3a q1 with q12; 3.3c q4 with q8 and q11; 3.3c q1 with q11; 3.3b q3 with q9. 3.3a q12, 3.3b q12 and 3.3c q12
    ("which judgement is best") can be answered by elimination, as in earlier blocks.
+
+## Block D briefs
+
+Textbook facts used (pp. 58-61 read three times on 2026-12-12, from three starting points; all three agree on the
+facts below, except where noted; the summary and exercises on pp. 69-72 read once in the third pass):
+- p. 58: the heart starts beating around the 21st day of the embryo; if it stops, the person dies; one contraction and
+  one relaxation of the atria and ventricles make one cardiac cycle; the cycle has an active phase (systole) and a
+  resting phase (diastole) of the atria and the ventricles.
+- p. 58, the five steps (fig-10): (1) imagine all four chambers relaxed (diastole); (2) blood from the venae cavae enters
+  the right atrium and blood from the pulmonary veins the left atrium; (3) the atria contract and push blood into the
+  ventricles; (4) the ventricles contract while the atria relax, the atrioventricular valves close, which makes the
+  first, sharp sound 'lub', and blood is pushed into the aorta and the pulmonary artery; (5) the ventricles relax, the
+  pressure falls, blood in the arteries tries to flow back and the arterial valves close, which makes the second, dull
+  sound 'dub'; the atria fill again. (Step 1 was missing from the first reading, which began part-way into p. 58; the
+  other two give it.)
+- p. 59: atrial systole 0.11-0.14 s (the copy prints "0.110.14", the dash lost), ventricular systole 0.27-0.35 s, joint
+  diastole about 0.4 s, the whole cycle about 0.8 s; blood reaches the tissues in spurts, not continuously; the pulse is
+  felt at the wrist where an artery passes into the hand; the pulse rate equals the heart rate and can be counted
+  without an instrument; single circulation, blood passes through the heart once in one complete circuit (fig-11a),
+  double circulation, twice (fig-11b); the pointer activity on fig-11 (count how often it touches body parts, the
+  heart and the respiratory organs).
+- p. 55 (Block C): Harvey's pulmonary and systemic circulations, which the book calls a double circulation.
+- pp. 60-61: after a long time sitting (an overnight journey) shoes feel tight, and in elders the lower legs swell: this
+  is oedema; fluid and some solids constantly leak out of the capillaries; the liquid part of blood with nutrients
+  leaves the capillaries to supply the cells (tissue fluid); some re-enters the venules; the rest is taken up by the
+  lymphatic system, parallel to the venous system, and returned to the main bloodstream; 'lymph' is Latin for water;
+  blood has solid and liquid parts; lymph is blood without the solid particles; tissue fluid is lymph in the tissues;
+  serum is the liquid left after a clot forms; skeletal muscles act as pumps, pushing lymph and venous blood towards the
+  heart; valves in lymph vessels and veins stop backflow; lymph circulation is left to higher classes.
+- pp. 69-72: key words (pulse, systole, diastole, cardiac cycle, lymph, single and double circulation); summary (the
+  pulse rate equals the heartbeat; one contraction and relaxation of the heart is a cardiac cycle; single and double
+  circulation); exercises 9a (systole and diastole), 20 (block diagram of single and double circulation), 25
+  (precautions for elders with oedema, no answer printed); multiple choice item 4 (statements A, serum is the liquid
+  after clotting, and B, lymph is the link between blood and tissues, are given as true).
+
+Core ideas and must-knows:
+- 3.4a: when the heart starts; what one cycle is; systole active, diastole resting; the five steps in order; which
+  chambers fill, contract and relax at each step; lub from the atrioventricular valves as the ventricles contract, dub
+  from the arterial valves as they relax.
+- 3.4b: the three phase times and the 0.8 s cycle, joint diastole the longest; spurts; the pulse at the wrist artery,
+  equal to the heart rate, no instrument needed; single once, double twice through the heart; Harvey's two circuits.
+- 3.5a: tissue fluid leaks from capillaries with nutrients; some back into venules, the rest by lymph vessels to the
+  bloodstream; lymph means water; lymph, tissue fluid and serum told apart; oedema; skeletal muscles push, valves stop
+  backflow.
+
+Named mistakes: in `batches/class10_biological_science_ch03_blockD.json` (5 or 6 per topic).
+
+Block D review notes (for the teacher who reads it):
+1. Answers the book does not print, worked out by us: 3.4b q6 (60 / 0.8 = 75 beats a minute), 3.4b q8 (the three phase
+   times add to 0.78 to 0.89 s, "about 0.8 s"), 3.4b q11 (Harvey's two circuits give double circulation, joining p. 55 and
+   p. 59), 3.5a q10 (sitting still lets fluid collect because the skeletal muscles are not pumping, joining the oedema
+   example with the muscle pumps), 3.5a q8 (why lymph is "the link", from where tissue fluid comes from and goes).
+2. The animal heart table on p. 59 is not asked (scrambled in both readings). Serum's colour (p. 63) is left to Block E.
+3. 3.5a q6 and q12 use the book's own simple definition, "lymph is blood without its solid particles"; the blind solver
+   noted that lymph does carry white cells. A teacher may want to say so in class.
+4. 3.4a q3 and q8 depend on the book's numbering of the five steps; q3 names only the venae cavae, so it stands without it.
+5. 3.4b q7 uses Eshwar's 72 from Activity-3 (Block A, 3.1c): it must not share a quiz with 3.1c q9 or q11.
+6. Blind tagging: 105 of 108 match. The three that do not are options rewritten after the check, from the agent's notes:
+   3.4a q9 D (was "closing the arterial valves", a loose fit; now the atria pushing blood back into the veins, EXIT);
+   3.5a q10 D (was "the capillaries stop leaking", no good fit; now a blood clot in the feet, OED); 3.5a q11 B (Q, P, R,
+   S: the agent read it as a wrong source; the RET description now names "into the lymph vessels straight from the
+   capillary" and the stem says where to start). Also from the notes: the DEF description now covers calling the
+   swelling lymph or serum, and PUMP covers the muscle layer of the vessel walls.
+7. Questions that show each other's answers and must not share a quiz: 3.4a q2 with q10 and q12; 3.4a q7 with q10; 3.4a
+   q6 and q9 with q11; 3.4a q1 with q12; 3.4b q1, q2 and q9 with q8; 3.4b q1 with q6; 3.4b q3 with q10 and q11; 3.4b q4
+   with q12; 3.5a q4 and q6 with q8 and q12; 3.5a q3 and q5 with q10; 3.5a q2 with q9; 3.5a q7 with q11. 3.4a q12, 3.4b
+   q12 and 3.5a q12 ("which judgement is best") can be answered by elimination, as in earlier blocks.
