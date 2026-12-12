@@ -43,10 +43,10 @@ the versatile nature of carbon: Berzelius 1807, the vital force, Woehler 1828 (p
 | B | 4 | 12.2b | Hybridisation (Pauling, 1931; the Pauling box); sp3 in methane: four hybrids, the tetrahedron, 109 degrees 28 minutes, sp3-s sigma bonds (pp. 255-257) | 12 questions drafted |
 | B | 5 | 12.2c | sp2 in ethene: three hybrids at 120 degrees, the unhybridised 2pz, one pi bond, 5 sigma and 1 pi (pp. 257-258) | 12 questions drafted |
 | B | 6 | 12.2d | sp in ethyne: two hybrids, two unhybridised p orbitals, 3 sigma and 2 pi; Think and Discuss (pp. 258-259) | 12 questions drafted |
-| C | 7 | 12.3a | Allotropy: the definition; amorphous and crystalline forms (pp. 259-260) | to do |
-| C | 8 | 12.3b | Diamond and graphite: sp3 and sp2, hardness, layers 3.35 angstrom apart, delocalised pi electrons, lubricant, pencils (pp. 260-261) | to do |
-| C | 9 | 12.3c | Buckminsterfullerene, nanotubes and graphene (pp. 261-263) | to do |
-| C | 10 | 12.4a | The versatile nature of carbon: Berzelius, the vital force, Woehler's urea (pp. 262-263) | to do |
+| C | 7 | 12.3a | Allotropy: the definition; amorphous and crystalline forms (pp. 259-260) | 12 questions drafted |
+| C | 8 | 12.3b | Diamond and graphite: sp3 and sp2, hardness, layers 3.35 angstrom apart, delocalised pi electrons, lubricant, pencils (pp. 260-261) | 12 questions drafted |
+| C | 9 | 12.3c | Buckminsterfullerene, nanotubes and graphene (pp. 261-263) | 12 questions drafted |
+| C | 10 | 12.4a | The versatile nature of carbon: Berzelius, the vital force, Woehler's urea (pp. 262-263) | 12 questions drafted |
 
 Not used: every figure (orbital pictures, structures), which is asked about in words only. The ethyne bond angle and
 shape are not stated in the notes, so no question asks for them. The graphene strength sentence is cut off online and
@@ -180,3 +180,70 @@ For a teacher (A PERSON MUST LOOK):
    q10 (one s, two p, one 2pz left); 12.2c q6, q8 and q12 (5 sigma, 1 pi); 12.2c q3 and 12.2d q3 (the names and
    formulae); 12.2d q4, q5, q10 and q11 (3 sigma, 2 pi); 12.2d q2, q9 and q12 (two p left on each carbon); 12.2c q11
    and 12.2d q8 (which carbon is which hybrid).
+
+## Block C briefs
+
+Textbook facts used (pp. 259-263): allotropy is the property of an element to exist in two or more physical forms with
+similar chemical but different physical properties; the allotropes differ in the arrangement of their atoms; amorphous
+forms: coal, coke, wood charcoal, animal charcoal, lamp black, gas carbon, petroleum coke, sugar charcoal; crystalline
+forms: diamond, graphite, buckminsterfullerene; diamond and graphite are covalent network solids, C60 a molecular
+solid; diamond: each carbon sp3 in a tetrahedral arrangement, strong C-C bonds, one of the hardest materials known;
+graphite: two-dimensional layers, C-C bonds within a layer and weak interactions between layers, 3.35 angstrom apart,
+each carbon sp2 and trigonal planar, the unhybridised p orbitals forming a delocalised pi system across each layer, so
+graphite conducts; the layers slide, so it is a lubricant and pencil 'lead', and pencil marks rub out easily because the
+layers are only weakly bound to the paper; fullerenes (hollow spheres, ellipsoids, tubes) form when vaporised carbon
+condenses in an inert gas; spherical ones are buckyballs; C60 like a soccer ball, 12 pentagonal and 20 hexagonal faces,
+each carbon sp2; discovered in 1985 by Curl, Kroto and Smalley, three of whom shared the 1996 Nobel Prize in Chemistry;
+named after the architect Buckminster Fuller; possible medical uses; nanotubes discovered in 1991 by Sumio Iijima,
+hexagonal arrays of carbon like graphite sheets rolled into cylinders, conduct electricity, molecular wires used in
+place of copper in integrated circuits, biomolecules carried into a single cell; graphene, taken from graphite, one
+layer of carbon in a hexagonal honeycomb about 0.3 nm thick, some 3 million layers in 1 mm of graphite, conducts better
+than copper; Berzelius (1807): organic compounds from living things, inorganic from non-living matter, organic
+compounds needing a vital force found only in living bodies, so not made in a laboratory; Woehler (1828) made urea by
+heating the inorganic salt ammonium cyanate (NH4CNO); chemists then made methane, acetic acid and others in
+laboratories, a death blow to the vital force idea, and a new definition of organic compounds was needed (the online
+text stops here).
+
+Core ideas and must-knows:
+- 12.3a: the definition (one element, similar chemical, different physical properties, different arrangement); the
+  two classes and their members; network and molecular solids.
+- 12.3b: diamond sp3 and tetrahedral, hard from strong bonds in all directions; graphite sp2 in layers, three sigma
+  bonds and a delocalised pi system, conducts, weakly held layers explain lubricant and pencil; 3.35 angstrom.
+- 12.3c: C60's faces, sp2, discoverers and years; nanotubes as rolled sheets that conduct; graphene as one layer;
+  the 3 million layers in 1 mm and the layer thickness.
+- 12.4a: Berzelius's classes by source; the vital force; Woehler's urea from ammonium cyanate; why that broke the old
+  idea; methane and acetic acid made next.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch12_blockC.json` (5 or 6 per topic), each with
+its detailed code and the Physical Science short code (CON, CALC, MECH, UNIT, FORM).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 48 of 48. Blind tagging 135 of 144; all 9 worked out:
+- 12.3b q8 C (diamond and graphite both in strongly bonded layers, LAYER or HYB): rewritten so only graphite's layers
+  are wrongly bonded (LAYER).
+- 12.3c q9 D ("33 nm") and q10 C ("300 million") (NONE, off by 100): SCALE widened to any power-of-ten slip.
+- 12.4a q1 C and q10 A (organic = made in a laboratory, VITAL or LOGIC against DEF): retagged DEF.
+- 12.4a q7 B (NONE) replaced by "only compounds taken from living bodies, as before" (LOGIC); q7 C retagged LOGIC.
+- 12.4a q10 B (a vital force in Woehler's lab, VITAL or LOGIC): retagged LOGIC (reads the result as proof).
+- 12.4a q12 A (NONE) replaced by "Woehler's urea really came from a living body" (UREA); the three wrong options no
+  longer share one ending (a give-away the solving agent noticed), and C is now a plain swap of the classes (DEF).
+- The 7 changed questions were solved and tagged again by a second pair of agents: 7 of 7; 19 of 21. The two left
+  (12.4a q10 A, DEF or LOGIC; 12.4a q12 D, VITAL or LOGIC) are kept: two agents of three agreed with the file each
+  time. 12.4a q12 after its rewording was checked by a third agent: 1 of 1; 3 of 3 (C then made a plain class swap).
+- Kept with a reason: 12.3a q9 D (coal and coke as network solids) is CLASS; SOLID also fits. 12.3b q11 D is LAYER;
+  HARD also fits. 12.3b q12 C ("strong tetrahedral bonds resist wear") is USE; HYB also fits. 12.3c q4 C and D and q8
+  D are SHAPE cases the description does not list one by one. 12.4a q9 B is LOGIC; UREA also fits.
+
+For a teacher (A PERSON MUST LOOK):
+1. The two lists of amorphous and crystalline forms (8 and 3) and the "methane and acetic acid" of 12.4a q7 should be
+   checked on the printed page.
+2. 12.3b q7 gives 1 angstrom = 0.1 nm in the question; the notes do not show the book saying this. 12.3c q9 and q10
+   give 1 mm = 1,000,000 nm and 10,000,000 angstrom in the question.
+3. The book gives graphene as "about 0.3 nm" thick and the layer spacing as 3.35 angstrom (0.335 nm); 12.3c q9 works
+   out 0.33 nm from the 3 million layers.
+4. 12.3b q10 (three sigma bonds per graphite carbon) and 12.4a q12 (why a rule by source fails for urea) are our
+   reasoning from the book's statements. The online text stops before the book's new definition of organic compounds,
+   so no question gives it.
+5. Several questions show each other's answers and must not share a quiz: 12.3a q2, q3, q7 and q10 (the crystalline
+   forms); 12.3a q5, q9, q10 and q12 (network and molecular solids); 12.3b q1, q2, q8 and q10 (sp3 and sp2); 12.3b q4,
+   q6 and q12 (weakly held layers); 12.3c q1, q6 and q11 (the faces); 12.3c q2, q3 and q12 (the years); 12.3c q9 and
+   q10 (3 million layers); 12.4a q3, q6 and q11 (1807 and 1828); 12.4a q5, q9, q10 and q12 (what the urea showed).
