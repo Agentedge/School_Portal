@@ -36,9 +36,9 @@ Went's experiment (pp. 109-112); key words, summary and exercises (pp. 112-115).
 | A | 1 | 5.1a | Coordination, stimulus and response: actions that need coordination, the meaning of stimulus, the order of a response, Activity-1 the falling stick (pp. 94-95) | 12 questions drafted |
 | A | 2 | 5.2a | Nervous coordination and the nerve cell: the Greeks, Galen, the late 18th century, the parts of a nerve cell, the myelin sheath, where cell bodies lie (pp. 96-97) | 12 questions drafted |
 | A | 3 | 5.2b | The synapse, the three kinds of nerves and the pathway from sense organ to muscle (pp. 97-98) | 12 questions drafted |
-| B | 4 | 5.3a | Voluntary and involuntary responses, reflexes, Activity-3 the knee jerk, the 1875 box (pp. 98-99) | to do |
-| B | 5 | 5.3b | The reflex arc: its steps, short and long pathways, stepping on a sharp object, the speed of nerve signals (p. 99) | to do |
-| B | 6 | 5.4a | The central nervous system: the brain's protection (cranium, meninges, cerebrospinal fluid), grey and white matter, the three divisions (p. 100) | to do |
+| B | 4 | 5.3a | Voluntary and involuntary responses, reflexes, the knee jerk activity, the 1875 box (pp. 98-99) | 12 questions drafted |
+| B | 5 | 5.3b | The reflex arc: its steps, short and long pathways, stepping on a sharp object, the speed of nerve signals (p. 99) | 12 questions drafted |
+| B | 6 | 5.4a | The central nervous system: the brain's protection (cranium, meninges, cerebrospinal fluid), grey and white matter, the three divisions (p. 100) | 12 questions drafted |
 | C | 7 | 5.4b | The forebrain: olfactory lobes, cerebrum, diencephalon (thalamus, hypothalamus) and their work (p. 101) | to do |
 | C | 8 | 5.4c | The midbrain and the hindbrain: cerebellum, pons, medulla oblongata and their work (p. 101) | to do |
 | C | 9 | 5.4d | Brain weight and the spinal cord: grey and white matter reversed, Leonardo da Vinci and Stephen Hales (p. 102) | to do |
@@ -141,3 +141,68 @@ Block A review notes (for the teacher who reads it):
 6. The solver noted that in several questions the correct option is the longest and most detailed (5.1a q8, 5.2a q10,
    5.2a q11, 5.2b q6, 5.2b q11, 5.2b q12), and that in the "which judgement is best" questions the correct option is the
    only one built on a true fact. Kept, as in Chapters 1 to 4; a reviewer may shorten them.
+
+## Block B briefs
+
+Textbook facts used (three passes of the reading tool on pp. 97-99 and two on p. 100, which agreed on everything below):
+- p. 98: some responses happen without conscious control; these are reflexes, a kind of involuntary action; voluntary
+  responses are under conscious control.
+- pp. 98-99, the knee jerk: sit with the legs crossed so that the leg hangs freely, strike just below the kneecap
+  sharply while holding the front of the thigh, and note the change in the thigh muscle; even when fully conscious the
+  person cannot stop the thigh muscle contracting, so the response is involuntary; the same muscle acts voluntarily in
+  kicking a football; the book asks whether most functions of the body work involuntarily. (Two readings call this
+  Activity-3; one shows it without a number, so the questions say "the knee jerk activity".)
+- p. 99, Do you know: the knee jerk was first noted in 1875; at first it was doubted that a nerve reflex was involved;
+  in an anaesthetized monkey whose spinal nerves to the limb were cut, there was no knee jerk, showing that a nerve
+  pathway is involved.
+- p. 99: reflexes were understood in terms of pathways only at the end of the 19th century; a reflex arc is a single
+  pathway from the detector up to the spinal cord (or the nerve cell bodies near it) and back to the effector; fig-9:
+  detector, sensory nerve, inter neuron in the spinal cord, motor nerve, effector muscle; quick involuntary actions use
+  short pathways that do not go up to the brain; voluntary pathways are usually longer and pass through the brain;
+  stepping on a sharp object sets off several arcs that withdraw the foot, and the book asks which other effectors act
+  and what this says about the association of nerves; thinking about where the feet go when running upstairs often
+  causes stumbling; in football the leg muscles work both by reflex and voluntarily, and most actions of the body use
+  both kinds of pathway together; the book asks the student to sketch the reflex arc of any action.
+- p. 99 or 100, Do you know: nerve transmission reaches a maximum speed of about 100 metres per second; shrews have the
+  highest brain-to-body mass ratio.
+- p. 100: the nervous system has two divisions, the central nervous system (brain and spinal cord, coordinating all
+  neural functions) and the peripheral nervous system; the brain lies in the cranium, a hard bony box; three meninges
+  cover it and continue over the spinal cord (their names are not printed); cerebrospinal fluid fills the space
+  between the inner meninges, absorbs shocks and with the meninges and cranium protects the brain; grey matter (nerve
+  cell bodies and capillaries) lies at the outside of the brain and white matter (myelinated axons) towards the centre;
+  Greek physiologists knew the brain as a control centre nearly 2000 years ago; forebrain (cerebrum, diencephalon),
+  midbrain (optic lobes), hindbrain (cerebellum, medulla oblongata).
+- p. 96 (Block A): the myelin sheath is mostly fatty material (used in 5.4a q10).
+
+Not used: the sentence on p. 100 that "when compared to body weight the human brain is the largest of all the animals"
+(both readings), because the box on p. 99 or 100 says shrews have the highest brain-to-body mass ratio; the book
+contradicts itself, so neither fact is asked. The meninges' names (not printed). The pons (named on p. 101; Block C).
+
+Core ideas and must-knows:
+- 5.3a: reflex means involuntary, without conscious control; the knee jerk: where to strike, what to watch, why it is
+  involuntary; the same muscle can act voluntarily (football); the 1875 box and what the monkey experiment showed.
+- 5.3b: the reflex arc and its five parts in order; the inter neuron in the spinal cord; short reflex pathways skip the
+  brain, voluntary pathways are longer and pass through it; several arcs work together; most actions use both kinds of
+  pathway; 100 metres per second; reflexes understood as pathways at the end of the 19th century.
+- 5.4a: the CNS is the brain and the spinal cord; the cranium, three meninges and the fluid between the inner ones;
+  grey and white matter, what each contains and where it lies in the brain; the parts in each of the three divisions.
+
+Named mistakes: in `batches/class10_biological_science_ch05_blockB.json` (5, 5 and 4), with the Biological Science
+short codes.
+
+Block B review notes (for the teacher who reads it):
+1. Answers the book asks for but does not print, worked out by us: 5.3a q12 (pulling the foot back from a sharp object
+   works like the knee jerk; the book calls it a set of reflex arcs); 5.3b q9 (thinking about each step upsets running
+   upstairs because much of it runs on reflex pathways; the book states the stumbling and that the same muscles can be
+   used voluntarily, not the reason in these words); 5.4a q10 (white matter looks white because of the fatty myelin
+   sheaths; the book gives the two facts on pp. 96 and 100 but does not join them).
+2. 5.4a q9 follows the book's "between the inner layers of the meninges"; textbooks for higher classes name this the
+   subarachnoid space. Not asked.
+3. 5.3b q1 A (the arc going up to the brain) is wrong by the book's definition; some reflexes elsewhere are described
+   as passing through the brain stem. The stem says "How does the book describe".
+4. Blind solve 36 of 36. Blind tagging 102 of 108. Changes: 5.3b q1 D and q7 D replaced (no named mistake led to them);
+   5.4a q3 D, q6 C, q7 D and q10 B retagged, and the descriptions of BIO-COORD-CNS-PROT and BIO-COORD-CNS-GREY sharpened
+   to cover them. A fresh solve of the 7 changed questions agreed 7 of 7 and a fresh tag check 21 of 21.
+5. Questions that show each other's answers and must not share a quiz: 5.3a q3 with 5.3b q5 (option D names 1875);
+   5.3a q4 with q11; 5.3a q5 with q9; 5.3a q6 with q10; 5.3b q1 with q2 and q6; 5.3b q4 with q8 and q12; 5.4a q2 with q12;
+   5.4a q4 with q8 and q11; 5.4a q5 with q9 and q12; 5.4a q6 with q7 and q10.
