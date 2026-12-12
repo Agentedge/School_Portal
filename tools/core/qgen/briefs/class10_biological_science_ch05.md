@@ -47,10 +47,10 @@ Went's experiment (pp. 109-112); key words, summary and exercises (pp. 112-115).
 | E | 12 | 5.6a | Chemical coordination: the story of insulin, the islets of Langerhans, hormones (pp. 105-106) | 12 questions drafted |
 | E | 13 | 5.6b | Adrenalin and the feedback mechanism (pp. 106-107) | 12 questions drafted |
 | E2 | 14 | 5.6c | The endocrine glands, their hormones and work (pp. 107-108) | blocked: the table on p. 108 cannot be read row by row online |
-| F | 15 | 5.7a | Coordination in plants: phytohormones and their work (pp. 109-110) | to do |
-| F | 16 | 5.7b | Tropisms (pp. 110-111) | to do |
-| F | 17 | 5.7c | Nastic movements (p. 111) | to do |
-| F | 18 | 5.7d | Went's experiment and auxin (pp. 111-112) | to do |
+| F | 15 | 5.7a | Coordination in plants: phytohormones and their work (pp. 109-110) | 12 questions drafted |
+| F | 16 | 5.7b | Tropisms (pp. 110-111) | 12 questions drafted |
+| F | 17 | 5.7c | Nastic movements (p. 111) | 12 questions drafted |
+| F | 18 | 5.7d | Went's experiment and auxin (pp. 111-112) | 12 questions drafted |
 
 Watch points for later blocks (from the outline readings, to be checked on the page before use):
 - p. 100 against p. 99: one reading says p. 100 calls the human brain the largest for body weight among animals, while
@@ -419,4 +419,80 @@ Block E review notes (for the teacher who reads it):
 6. Questions that show each other's answers and must not share a quiz: 5.6a q1 with q8, q10 and q11; 5.6a q5 with q9;
    5.6a q6 with q7, q9 and q10; 5.6a q3 with q8; 5.6a q2 with q12; 5.6b q1 with q12; 5.6b q2 with q7 and q12; 5.6b q4
    and q5 with q10; 5.6b q6 with q11; 5.6b q8 with q9; 5.6b q3 with q11.
+
+## Block F briefs
+
+Textbook facts used (two passes of the reading tool on pp. 110-112 and two on pp. 108-110, which agreed on everything
+below; the readings put Activity-4 on p. 108 or p. 109):
+- pp. 108-109, Activity-4: touch the leaves of Mimosa pudica (touch-me-not, athipathi) and see whether and which way
+  they fold; list other plant responses to stimuli. Do you know: pulvini, pad-like swellings at the leaf base whose
+  cells hold much water with large intercellular spaces; water pressure in them keeps the leaf erect; touch generates
+  an electrical impulse that acts on a plant hormone (not named); water in the pulvini cells moves to the other side;
+  the pulvini lose firmness and the leaf folds; water returns after about 20 to 30 minutes and the leaf opens again;
+  this response is called thigmonasty.
+- p. 110: the book asks whether tendrils growing towards a support is a response to a stimulus; higher animals use a
+  nervous and an endocrine system; plants have no well-defined nervous or endocrine system and coordinate through
+  chemicals (hormones); plants sense light, heat, water, touch, pressure, chemicals and gravity; phytohormones ('phyto',
+  plant) usually coordinate by controlling some aspect of growth, so are also called growth substances.
+- p. 110, Table-3 (rows that both readings place clearly): auxins, cell elongation and differentiation of shoots and
+  roots; cytokinins, promoting cell division, sprouting of lateral buds, delaying ageing of leaves, opening of stomata;
+  gibberellins, seed germination and bud sprouting, stem elongation, stimulating flowering, seedless fruits, breaking
+  dormancy in seeds and buds.
+- pp. 110-111, Activity-5: a bean seed sown against the wall of a jar of soil, germinating in 4 to 5 days, the jar in
+  sunlight, then tilted so the plant lies on its side and watched for more than a week; the book asks whether the shoot
+  turns and which side grows more; auxin collects on the shaded side, whose cells elongate faster, so the stem bends
+  towards light; students compare sections of bent and straight stems (no result printed; not asked).
+- p. 111, the Darwins (Charles and his son Francis, in one reading; no year): a metal-foil cylinder over the coleoptile
+  tip stopped bending in side light; bending was normal when light could reach the tip; some influence passes from the
+  upper part to the lower part and causes bending.
+- p. 111, Went: F. W. Went, Dutch plant physiologist, 1926, oat seedlings; tips cut off and stood on agar for about an
+  hour; the agar cut into small blocks; a block put on one side of each cut stump; all in the dark; within an hour the
+  stumps bent away from the side with the block; plain agar gave no or only slight bending; so the tip acts through a
+  chemical, not a physical stimulus such as an electrical impulse; this is auxin, from a Greek word meaning 'to
+  increase'.
+- pp. 111-112: tropic movement, the direction set by the direction of the stimulus; nastic, the direction not set by
+  it; phototropism (creeper shoots bending to sunlight; plants called positive to light), geotropism (roots always
+  downwards; positive), hydrotropism (roots near a rock or wall growing away from it towards soil water), thigmotropism
+  (tendrils growing to a support and winding round it), chemotropism (pollen tubes towards the sugary secretion of the
+  stigma); a high concentration of auxin stimulates stem growth and inhibits root growth.
+
+Not used: the abscisic acid and ethylene rows of Table-3 (online, the label "Abscisic acid" comes after the ethylene
+row, so which work belongs to which cannot be read; most books give abscisic acid stomatal closing, dormancy and leaf
+ageing, and ethylene fruit ripening, as the first reading guessed); the p. 113 sentence on growth promoters and
+inhibitors (one reading only); "first plant hormone discovered" (one reading only); the climbers cucumber and bitter
+gourd (one reading only); the figures (fig-18 to fig-22), which cannot be seen online.
+
+Core ideas and must-knows:
+- 5.7a: no nervous system in plants, chemicals instead; what plants sense; 'phyto' and growth substances; the work of
+  auxins, cytokinins and gibberellins.
+- 5.7b: tropic movement; the five tropisms with stimulus and example; auxin on the shaded side and bending to light;
+  the tilted bean seedling; a high auxin concentration and stem and root.
+- 5.7c: nastic movement; Mimosa, the pulvini, water pressure, the electrical impulse, folding, 20 to 30 minutes,
+  thigmonasty; thigmonasty against thigmotropism.
+- 5.7d: the Darwins' foil cylinder and conclusion; Went's steps, dark, result, control and conclusion; the word auxin.
+
+Named mistakes: in `batches/class10_biological_science_ch05_blockF.json` (6, 5, 5 and 6), with the Biological Science
+short codes. The three Table-3 mistakes are named by the pair of hormones mixed up (auxins and cytokinins, auxins and
+gibberellins, cytokinins and gibberellins), so each wrong hormone or work leads to one tag.
+
+Block F review notes (for the teacher who reads it):
+1. **Check Table-3 on p. 110** for the abscisic acid and ethylene rows; if the teacher types them in, a later run can add
+   questions on them.
+2. Answers worked out by us: 5.7b q7 (the tilted seedling's shoot bends up and its root down; the book asks but does not
+   answer); 5.7b q10 (the chain for a plant by a window, from the book's sentence on auxin); 5.7c q8 and q10 (why Mimosa's
+   folding is nastic and tendrils' winding tropic, from the book's two definitions); 5.7d q12 (Went's stump bends away
+   because auxin from the block makes that side elongate more; the book gives both facts but does not join them).
+3. 5.7d q11 orders Went's steps; the book prints them in this order. The Darwins' year is not printed; no question asks it.
+4. Blind solve 48 of 48. Blind tagging 131 of 144. Changes: the three hormone mistakes were redrawn as pairs and nine
+   options retagged; 5.7a q10 and q12 were rebuilt so each wrong option mixes up one pair only; 5.7c q8 A and q10 C
+   were retagged; 5.7d q9 was rebuilt (one option had no named mistake and the control and conclusion mistakes
+   overlapped), with both mistake descriptions sharpened; the right options of 5.7a q11 and 5.7c q11 were shortened. A
+   fresh solve of the 12 changed questions agreed 12 of 12 and a fresh tag check 36 of 36; the "senses" and "nastic"
+   mistakes were then widened slightly from that agent's notes.
+5. The solver found 5.7a q4 easy (three of its options are plainly wrong) and some wrong options in 5.7a q5, q8 and q9
+   filler. Kept; a reviewer may replace them.
+6. Questions that show each other's answers and must not share a quiz: 5.7a q1 with q11; 5.7a q5 with q8 and q10;
+   5.7a q6 with q7; 5.7a q7 and q9 with q12; 5.7b q3 with 5.7c q5 and q8; 5.7b q6 with q10 and q11; 5.7b q8 with q11;
+   5.7b q1, q2, q4, q5 and q9 with q12; 5.7c q2 with q6, q7 and q11; 5.7c q3 with q10; 5.7c q4 with q9 and q12; 5.7d q1
+   with q2; 5.7d q4 with q6 and q7; 5.7d q5 with q9 and q12; 5.7d q8 with q9 and q10; 5.7b q6 with 5.7d q12.
 
