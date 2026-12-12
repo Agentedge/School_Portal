@@ -48,8 +48,8 @@ fusion work of Potu Narasimha Rao and Johnson (pp. 134-135); Activity-4 and Tabl
 | E | 13 | 6.5d | Activity-3 seed germination and the life cycle of a flowering plant (p. 131) | 12 questions drafted |
 | E | 14 | 6.6a | The history of cell division: Virchow to Watson and Crick (pp. 132-134) | 12 questions drafted |
 | E | 15 | 6.6b | Cell division in humans: why cells divide, wound healing, cancer, the cell cycle, cell fusion (pp. 134-135) | 12 questions drafted |
-| F | 16 | 6.6c | Mitosis: Activity-4, the stages in Table-1 (pp. 135-136) | to do |
-| F | 17 | 6.6d | Meiosis: reduction division, four haploid cells, mitosis against meiosis (p. 136) | to do |
+| F | 16 | 6.6c | Mitosis: Activity-4, the stages in Table-1 (pp. 135-136) | 12 questions drafted |
+| F | 17 | 6.6d | Meiosis: reduction division, four haploid cells, mitosis against meiosis (p. 136) | 12 questions drafted |
 | G | 18 | 6.7a | Reproductive health: STDs and AIDS (pp. 137-138) | to do |
 | G | 19 | 6.7b | Birth control methods (pp. 138-139) | to do |
 | G | 20 | 6.7c | Fighting social ills: teenage motherhood, child marriage, female foeticide (pp. 139-140) | to do |
@@ -386,3 +386,52 @@ Block E review notes (for the teacher who reads it):
 5. Questions that show each other's answers and must not share a quiz: 6.5d q4 with q11; 6.5d q3 with q12; 6.5d q6 and q9
    with q10; 6.5d q5 with q8; 6.6a q2 and q3 with q11; 6.6a q4 with q11; 6.6a q5 with q8 and q10; 6.6a q7 and q9 with q10;
    6.6b q3 with q7 and q12; 6.6b q4 with q8; 6.6b q2 with q9; 6.6b q5 with q11.
+
+## Block F briefs
+
+Textbook facts used (two passes of the reading tool on pp. 135-136 for Table-1, three for the meiosis paragraph, which agreed on
+everything below except where noted):
+- p. 135, Activity-4: permanent slides of different mitotic stages from the lab kit, observed carefully under the microscope,
+  drawn and compared with fig-29. The division of the nucleus (karyokinesis) followed by the division of the cytoplasm
+  (cytokinesis) forms two daughter cells.
+- pp. 135-136, Table-1, mitosis (both readings place every event below in the same stage): prophase: chromosomes condense and
+  get coiled, become visible even in a light microscope, nucleoli become smaller; chromosomes split lengthwise into chromatids
+  connected by centromeres; the nuclear membrane disappears; the centrosome with its rod-like centrioles divides and forms the
+  ends of the spindle (probably animal cells only); metaphase: chromosomes move to the spindle equator, spindle fibres
+  attached to the centromeres; anaphase: centromeres split, separating the chromatids; the fibres attached to the centromeres
+  contract and pull the chromatids towards the poles; telophase: chromatids elongate and become hard to see; nuclear
+  membranes form round the daughter nuclei; the cell membrane pinches in (animals), new cell wall material is laid down across
+  the spindle equator (plants); the nucleus divides into two and the cytoplasm divides, two cells.
+- Where Table-1 reads oddly online: the anaphase row's number "1." shows under the metaphase heading in both readings (the
+  events themselves are clearly anaphase); the telophase row adds "replication at this stage to become chromosomes" in both
+  readings, which does not agree with the S phase of p. 135. Neither the numbering nor the replication line is asked.
+- p. 136, meiosis: only during the formation of gametes, unlike mitosis, which goes on in most cells; the parent cell with
+  two sets of chromosomes divides twice; the second phase is like mitosis but the chromosomes do not duplicate and are
+  shared equally; four daughter cells, each with one set, half the parent's number, called haploid; reduction division;
+  the questions: a table of differences between mitosis and meiosis, and what would happen if gametes did not have half the
+  parent's number and how that would affect the progeny.
+- Not used: "the chromosomes divide only once" (meiosis; ambiguous in both readings); "no pairing of chromosomes, unlike
+  meiosis" and "stages are hard to tell apart in tissue" (one reading only); the labels of fig-29 and fig-30.
+
+Core ideas and must-knows:
+- 6.6c: Activity-4; karyokinesis and cytokinesis; the events of each stage of Table-1; the order of the stages; the spindle
+  pulls chromatids by contracting; animal and plant cells at the end; one mitosis gives two cells.
+- 6.6d: only in gamete formation; two divisions, four haploid cells with one set; reduction division; no duplication before
+  the second phase; mitosis (2n, two cells) against meiosis (n, four cells); without halving the number would double each
+  generation.
+
+Named mistakes: in `batches/class10_biological_science_ch06_blockF.json` (7 per topic).
+
+Block F review notes (for the teacher who reads it):
+1. Table-1 (p. 135-136) reads oddly online in two places (see above). Check on the page that centromeres splitting is under
+   anaphase (6.6c q7, q10, q11) and that telophase uses the word "chromatids" (6.6c q5, q9); a solver noted that most books say
+   "chromosomes" there.
+2. 6.6d q7 (46 chromosomes, two sets, gives four cells of 23) and q10 (46, 92, 184 without halving) are worked out by us from
+   the book's facts on pp. 132-133 and 136.
+3. Blind solve 24 of 24. Blind tagging 69 of 72. Changes: 6.6c q11 C rewritten (it fitted two mistakes); 6.6c q12 D moved to the
+   karyokinesis-and-count mistake and 6.6d q8 C to the comparison mistake; 6.6d q11 and q12 options rebalanced (the solver found
+   the right ones give-aways). A fresh agent solved the 3 changed questions 3 of 3 and tagged 9 of 9; from its notes 6.6d q11 A
+   was reworded and two descriptions widened (centromeres in prophase; mitosis given four cells).
+4. Questions that show each other's answers and must not share a quiz: 6.6c q6 with q7, q9 and q11; 6.6c q2 and q3 with q10;
+   6.6c q4 with q12; 6.6c q5 with q9; 6.6d q2 and q5 with q7, q11 and q12; 6.6d q4 with q7 and q9; 6.6d q6 with q11;
+   6.6d q8 with q12; 6.6d q3 with q8 and q12.
