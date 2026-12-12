@@ -44,9 +44,9 @@ Went's experiment (pp. 109-112); key words, summary and exercises (pp. 112-115).
 | C | 9 | 5.4d | Brain weight and the spinal cord: grey and white matter reversed, Leonardo da Vinci and Stephen Hales (p. 102) | 12 questions drafted |
 | D | 10 | 5.5a | The peripheral nervous system: cranial and spinal nerves, dorsal and ventral roots, Bell and Magendie (pp. 102-103) | 12 questions drafted |
 | D | 11 | 5.5b | The autonomic nervous system: sympathetic and parasympathetic, their effects (pp. 103-104) | 12 questions drafted |
-| E | 12 | 5.6a | Chemical coordination: the story of insulin, the islets of Langerhans, hormones (pp. 105-106) | to do |
-| E | 13 | 5.6b | Adrenalin and the feedback mechanism (pp. 106-107) | to do |
-| E | 14 | 5.6c | The endocrine glands, their hormones and work (pp. 107-108) | to do |
+| E | 12 | 5.6a | Chemical coordination: the story of insulin, the islets of Langerhans, hormones (pp. 105-106) | 12 questions drafted |
+| E | 13 | 5.6b | Adrenalin and the feedback mechanism (pp. 106-107) | 12 questions drafted |
+| E2 | 14 | 5.6c | The endocrine glands, their hormones and work (pp. 107-108) | blocked: the table on p. 108 cannot be read row by row online |
 | F | 15 | 5.7a | Coordination in plants: phytohormones and their work (pp. 109-110) | to do |
 | F | 16 | 5.7b | Tropisms (pp. 110-111) | to do |
 | F | 17 | 5.7c | Nastic movements (p. 111) | to do |
@@ -348,4 +348,75 @@ Block D review notes (for the teacher who reads it):
 6. Questions that show each other's answers and must not share a quiz: 5.5a q3 with q6, q8, q10 and q12; 5.5a q4 with
    q7 and q11; 5.5a q1 with q9; 5.5a q2 with q12; 5.5b q1 with q2 and q10; 5.5b q3 with q7 and q12; 5.5b q8 with q12;
    5.5b q4 with q11; 5.5b q5 with q6 and q9.
+
+## Block E briefs
+
+Textbook facts used (two passes of the reading tool on pp. 105-108, which agreed on everything below; a third pass read
+only the table):
+- p. 105: some functions are controlled by chemicals, not nerves; people with diabetes take tablets or insulin
+  injections when their blood sugar rises; Paul Langerhans, professor of pathology at the University of Freiburg,
+  Germany, in 1868 saw patches of cells in the pancreas that looked different from the rest and had a rich blood supply,
+  later called the islets of Langerhans, their work then unknown; removing the pancreas of experimental animals caused a
+  disease like human sugar diabetes, with abnormally high free sugar in blood and urine, so the pancreas was suspected.
+- p. 106: tying the pancreatic duct made the pancreas degenerate, but the islets stayed normal and the animals did not
+  get diabetes, so blood sugar is linked to the islet cells; by 1912 the islets were believed to release a secretion
+  directly into the blood, and it was named insulin (Latin insula, island) before it had been isolated; ten years later
+  Banting, Best and Macleod in Toronto extracted insulin from the degenerate pancreases of animals whose ducts had been
+  tied, and injected into a vein of a dog with no pancreas it kept the dog alive (with low blood sugar); insulin is now
+  made in large quantities and given by injection; insulin enters the blood directly from the cells that make it.
+- p. 106: Starling, an English physiologist, in 1905 coined the word hormone from the Greek hormao, to impel; ductless
+  (endocrine) glands have no duct and release their secretions straight into the blood; glands such as the liver and
+  pancreas have ducts that carry secretions to other organs; glands do not secrete at a steady rate, the adrenal gland's
+  output being normally low.
+- pp. 106-107: Think and discuss (a dog chasing you); in fear the heart rate rises, breathing quickens, blood pressure
+  rises, body hair stands erect and goose bumps appear, the pupils dilate, the skin is more sensitive, and rarely the
+  bladder and rectum empty; the normal state returns after reaching a safe place; these changes happen under adrenalin
+  from the adrenal gland, so the nervous and endocrine systems work together; the book asks the student to ask the
+  teacher why adrenalin is called the "fight or flight" hormone (not answered in the book; not asked).
+- pp. 107-108: adrenalin rises sharply in a frightening, angry or exciting situation; anger is short-lived, and as
+  adrenalin falls slowly the body returns to normal; if adrenalin stays high for a long time the regular metabolic
+  activities are disturbed; when blood sugar rises above normal the pancreas cells detect it and make more insulin, and
+  when sugar returns to normal insulin secretion falls automatically; the timing and amount of hormone release are
+  controlled by an inbuilt feedback mechanism; nervous and chemical control are not completely separate.
+
+Not used: **the table of endocrine glands on p. 108 (topic 5.6c, now blocked).** Online the table comes out as separate
+lists of glands, locations, hormones and responses. Three readings agree only that the pituitary is on the floor of the
+brain (seven hormones named: somatotropin, thyrotropin, gonadotropin, adrenocorticotrophic hormone, luteinising hormone,
+follicle stimulating hormone, vasopressin; the numbering repeats 5), that the pancreas is near the duodenum with insulin
+and glucagon, that the adrenal glands are attached to the kidneys, and that the testes are in the scrotal sac. Which
+response belongs to which hormone (for example which of insulin and glucagon raises blood glucose, what thyroxine,
+estrogen and progesterone do) cannot be read, and the third reading could not place the thyroid next to "neck". A
+person must type the table in from the book before 5.6c can be written. Also not used: the "fight or flight" answer (not
+printed); the year of the extraction (the book says "ten years later", so q11 works from about 1922).
+
+Core ideas and must-knows:
+- 5.6a: Langerhans and the islets (1868, Freiburg); the two experiments and what each showed; insulin named in 1912
+  before isolation (insula, island); Banting, Best and Macleod in Toronto, the dog; ductless glands send secretions
+  straight into the blood; Starling, 1905, hormone from hormao, to impel.
+- 5.6b: adrenalin from the adrenal gland; the changes of fear; nerves and hormones together; the adrenal gland's output
+  normally low; the two feedback examples; long-lasting high adrenalin disturbs metabolism; nervous and chemical control
+  not completely separate.
+
+Named mistakes: in `batches/class10_biological_science_ch05_blockE.json` (5 per topic), with the Biological Science
+short codes.
+
+Block E review notes (for the teacher who reads it):
+1. **Type in the table on p. 108** if 5.6c is wanted; nothing in this block uses it.
+2. Answers worked out by us: 5.6a q9 (insulin could be taken from duct-tied pancreases because their islets were still
+   normal; the book gives both facts, not the reason); 5.6a q11 (time order 1868, 1905, 1912, about 1922); 5.6a q12 (the
+   injection into a vein is the result that involves the blood directly; our judgement); 5.6b q8 (anger passes because
+   adrenalin falls slowly, from the book's sentence).
+3. The book's "kept the dog alive with low blood sugar" is read as keeping its blood sugar down; no question uses the
+   word low.
+4. Blind solve 24 of 24. Blind tagging 67 of 72. Changes: 5.6a q5 D and 5.6a q9 A were replaced (no named mistake led
+   to them); 5.6b q9 B was replaced (no named mistake); 5.6b q8 A was retagged to the feedback mistake; 5.6b q12 D was
+   replaced as it carried two mistakes; the history mistake was widened to cover Freiburg, 1868 and an early isolation.
+   From the solver's notes the right options of 5.6a q2, q12 and 5.6b q10, q11 were shortened and 5.6b q11 no longer says
+   "the book says". A fresh solve of the 9 changed questions agreed 9 of 9 and a fresh tag check 27 of 27.
+5. The solvers found 5.6b q8 and q9 easy (their wrong options are plainly wrong) and 5.6b q10 to q12 easy for Hard. Kept;
+   a reviewer may lower them. 5.6b q11 D ("adrenalin is made by nerve cells") could be argued by a well-read student,
+   since the adrenal medulla is modified nerve tissue; by the book adrenalin comes from the adrenal gland.
+6. Questions that show each other's answers and must not share a quiz: 5.6a q1 with q8, q10 and q11; 5.6a q5 with q9;
+   5.6a q6 with q7, q9 and q10; 5.6a q3 with q8; 5.6a q2 with q12; 5.6b q1 with q12; 5.6b q2 with q7 and q12; 5.6b q4
+   and q5 with q10; 5.6b q6 with q11; 5.6b q8 with q9; 5.6b q3 with q11.
 
