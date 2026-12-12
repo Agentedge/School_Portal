@@ -1,0 +1,127 @@
+# Class 10 Biological Science, Chapter 4: Excretion - The wastage disposing system
+
+Source: SCERT Telangana, *Biology, Class X*, first published 2014, new impressions 2015 to 2019 ("Free distribution by
+T.S. Government 2019-20"), Chapter 4, pp. 74-93 (p. 93 is the annexure on organ donation). Chapter 5 begins on p. 94.
+Official copy: https://scert.telangana.gov.in/pdf/publication/ebooks2019/x%20biology%20em.pdf
+Read on 2026-12-12 (detailed notes asked of the reading tool, not a word-for-word copy). This is the copy named in
+`PROGRESS.md`. The school (Stephen) confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27. That is his
+word, not a page-by-page comparison; a teacher should still check this topic list against the book used in class.
+
+**The notes show no section numbers in this chapter.** The section numbers in the topic codes below (4.1 to 4.9) are
+ours: one number per main part, in the order the parts appear. Page numbers come from the reading tool and two
+readings sometimes differ by one page. Biological Science has no `check` lines, so every fact a question rests on is
+listed under its block below with its page.
+
+Textbook parts that can be read: the factory comparison, metabolism, Table-1 (p. 74); excretion and the wastes, the
+blood and urine reports (p. 75); Table-2 (blood) and Table-3 (urine) (p. 76); the lab activity on a sheep or goat
+kidney, the human excretory system (p. 77); the kidneys, outside and inside (pp. 77-78); the nephron (pp. 78-79);
+the four stages of urine formation and the box on nephrons lost with age (p. 80); vasopressin, diabetes insipidus,
+the ureters (p. 81); the bladder, the urethra, micturition, Think and discuss (p. 82); the composition of urine, kidney
+failure, uremia, dialysis (p. 83); the Do you know box on kidney transplants and transplantation (p. 84); other
+excretory organs in man, Table-4 (excretion in other organisms), the contractile vacuole (p. 85); excretion in plants
+(p. 86); primary and secondary metabolites, Table-5 (alkaloids), tannins, resins, gums, latex (pp. 87-88); roots,
+excretion and secretion (p. 89); key words, summary and exercises (pp. 89-92); the annexure "We can live even after
+death" (p. 93).
+
+## Topic list (16 topics, 5 blocks, all unverified)
+
+| Block | Seq | Code | Topic | Status |
+|---|---|---|---|---|
+| A | 1 | 4.1a | Metabolism and metabolic wastes: anabolism and catabolism, the meaning of excretion, the wastes, ammonia the most poisonous (pp. 74-75) | 12 questions drafted |
+| A | 2 | 4.1b | Blood and urine reports: the 24-hour urine sample, the units, reading results against normal ranges (pp. 75-76) | 12 questions drafted |
+| A | 3 | 4.2a | The human excretory system and the kidney from outside: the lab activity, the organs, position, shape, size, the hilum (pp. 77-78) | 12 questions drafted |
+| B | 4 | 4.2b | Inside the kidney: cortex and medulla, the nephron and its parts, afferent and efferent arterioles, podocytes, peritubular capillaries (pp. 78-79) | to do |
+| B | 5 | 4.3a | Urine formation 1: glomerular filtration and tubular reabsorption (p. 80) | to do |
+| B | 6 | 4.3b | Urine formation 2: tubular secretion, concentration, vasopressin and diabetes insipidus, nephrons lost with age (pp. 80-81) | to do |
+| C | 7 | 4.4a | Ureters, urinary bladder, urethra and micturition (pp. 81-82) | to do |
+| C | 8 | 4.4b | The composition of urine: water, organic and inorganic parts, urochrome, pH, daily amount (pp. 82-83) | to do |
+| C | 9 | 4.5a | Kidney failure and dialysis: uremia, the dialyser, heparin, the dialysing fluid (p. 83) | to do |
+| D | 10 | 4.5b | Kidney transplantation and organ donation: the first transplants, donors, the annexure (pp. 84, 93) | to do |
+| D | 11 | 4.6a | Other excretory organs in man: lungs, skin, liver, large intestine, saliva and tears (p. 85) | to do |
+| D | 12 | 4.7a | Excretion in other organisms: Table-4, the contractile vacuole (p. 85) | to do |
+| E | 13 | 4.8a | Excretion in plants: no excretory organs, storing and shedding wastes, oxygen, raphides (p. 86) | to do |
+| E | 14 | 4.8b | Primary and secondary metabolites; alkaloids and their uses, Table-5 (p. 87) | to do |
+| E | 15 | 4.8c | Tannins, resins, gums and latex (pp. 87-88) | to do |
+| E | 16 | 4.9a | Excretion and secretion; substances secreted by roots (p. 89) | to do |
+
+Not used: every figure; Table-3 (urine) values and ranges (scrambled in both readings; only its test names are used);
+the Latin root of the word excretion (garbled in both readings).
+
+Watch points for later blocks (from the first reading, to be checked on the page before use):
+- p. 87: the first reading says the rows of Table-5 (alkaloid, plant part, use) are garbled online and the pairing was
+  inferred. Block E must read the table again, at least twice, and ask only rows that agree in both readings.
+- p. 84: the Do you know box gives the first kidney transplant (1954, identical twins, a named doctor, Washington) and
+  the first in India (1 December 1971, Christian Medical College, Vellore). Check the doctor's name on the page before
+  any question uses it.
+- p. 79: the book's own answer to why the efferent arteriole is narrower (the narrow outlet builds pressure in the
+  glomerulus) is printed; use it for Block B.
+- Exercises (pp. 90-92) came back only in outline; read them again for Blocks B to E.
+
+## Block A briefs
+
+Textbook facts used (two passes of the reading tool on pp. 74-78, which agreed, and Chapter 2, pp. 42-43):
+- p. 74: the chapter opens by comparing the body with a factory that makes waste, and asks where wastes are made, how,
+  and what they contain; living things need energy; anabolism is building up and catabolism breaking down, and
+  together they are the metabolic activities; Table-1 has the columns "Life processes" and "Products" with the rows
+  photosynthesis, respiration and digestion, the products left blank for the student.
+- p. 75: excretion is the biological process of separating and removing wastes or non-useful products from the body;
+  the wastes are carbon dioxide, water, nitrogenous compounds (ammonia, urea, uric acid), bile pigments and excess
+  salts; ammonia is the most poisonous waste product of metabolism.
+- p. 75: the reports show blood and urine tests of one person; for the 24-hour urine test, urine is collected for 24
+  hours and 100-150 ml of it is tested; m moles/L means millimoles per litre and mg/dl milligrams per decilitre; the
+  book asks which substances are in blood, which in urine, which in both, which are above normal limits, and what a
+  reading above normal indicates.
+- p. 76, Table-2 (blood), result and normal range: glucose fasting 82 (60-100) mg/dl; sodium 137 (135-145) m moles/L;
+  potassium 4.10 (3.5-5.0) m moles/L; chlorides 101 (95-106) m moles/L; urea 29 (15-40) mg/dl; creatinine 2.8
+  (0.6-1.5) mg/dl; uric acid 7.50 (3.0-5.0) mg/dl; total cholesterol 221 (150-200) mg/dl; triglycerides 167 (60-200)
+  mg/dl; calcium 9.40 (8.0-10.5) mg/dl; phosphorus 4.50 (3-4.5) mg/dl; bilirubin total 0.70 (0.1-0.8) mg/dl; total
+  proteins 7.20 (6.0-7.5) g/dl; albumin 4.60 (3.0-5.0) g/dl.
+- p. 76, Table-3 (urine), test names only: 24-hour protein, creatinine, calcium, phosphorus, uric acid; electrolytes
+  sodium, potassium, osmolality, glucose, chlorides, urea.
+- p. 77, lab activity: aim, to study the outside and inside of a kidney; a fresh sheep or goat kidney from a butcher or
+  a 3D model, a sharp blade or scalpel, a tray, a jug of water; wash the kidney so the blood drains out, place it in the
+  tray and observe, note the observations, cut a longitudinal section under the teacher's guidance, draw it and compare
+  with fig-1 and fig-2; questions on shape, colour, attachments, the colour of the outer part, the dark brown part and
+  the number of tubes leaving the fissure; wash hands with antibacterial lotion after the dissection.
+- p. 77: the human excretory system is a pair of kidneys, a pair of ureters, the urinary bladder and the urethra.
+- pp. 77-78: the kidneys are bean-shaped and reddish-brown, in the abdominal cavity against the back (dorsal) wall, one
+  on each side of the backbone; the right one is slightly lower because the liver is above it; about 10 cm long, 5-6
+  cm broad and 4 cm thick; convex on the outer side and concave on the inner side; at the hilum (fissure) on the inner
+  side are the renal artery (bringing blood with wastes), the renal vein (carrying blood away) and the ureter.
+- Chapter 2, pp. 42-43: photosynthesis is an anabolic process and respiration a catabolic one.
+
+Core ideas and must-knows:
+- 4.1a: anabolism builds up, catabolism breaks down, together the metabolic activities; the body makes wastes as a
+  factory does; excretion removes wastes and non-useful products; the book's list of wastes; ammonia the most
+  poisonous.
+- 4.1b: the 24-hour collection and the 100-150 ml sample; the two units; a result between its two limits is normal, one
+  beyond the upper limit is above normal; which tests are in which report.
+- 4.2a: the four organs; where the kidneys lie and why the right one is lower; shape, colour, size, convex and concave
+  sides; the hilum and its three structures; the steps and the safety rule of the lab activity.
+
+Named mistakes: in `batches/class10_biological_science_ch04_blockA.json` (5 per topic), each with a detailed code and
+the Biological Science short code (TERM, DIA, LABEL, PROC, EX, MECH).
+
+Block A review notes (for the teacher who reads it):
+1. Answers the book does not print, worked out by us: 4.1b q5 to q8, q10 and q12 (reading results in Table-2 against
+   their ranges; the book only asks which are above normal); 4.1b q11 (results above normal are read as wastes building
+   up in the blood, for the doctor to look into; the book asks what such a reading indicates but prints no answer; the
+   chapter later links urea building up in the blood to kidney failure, p. 83); 4.1a q8 rests on Chapter 2.
+2. Table-2 came back the same in two readings, but both readings said the rows were matched to their ranges by
+   position; check the values on the page, especially creatinine (printed "2.8." with a stray dot) and phosphorus
+   4.50 against 3-4.5 (4.1b q8 says a value at the upper limit is within the range).
+3. 4.1a q10 asks for the book's grouping, not chemistry: bile pigments do contain nitrogen, but the book names only
+   ammonia, urea and uric acid as its nitrogenous compounds. The question was reworded after the blind solve pointed
+   this out, and "bile pigments" was taken out of the options of 4.1a q4.
+4. Blind tagging: 101 of 108 agreed. 4.2a q6 C and q9 C were retagged (to the position and hilum mistakes). For 4.1a
+   q2 B and D, q3 D, q7 A and D the agent found no mistake that fits; the descriptions of BIO-EXCR-WASTE-DEF (calling a
+   metabolic activity excretion, egestion or digestion) and BIO-EXCR-WASTE-NITRO (carbon dioxide as the most
+   poisonous) were sharpened to cover them, and the tags kept.
+5. 4.1b q9 (urea is the only one of the four tested in both reports) rests on the test names of Table-3, which are the
+   same in both readings though the table's values are scrambled. Bilirubin can be tested in urine elsewhere, but it is
+   not in this book's urine report.
+6. Questions that show each other's answers and must not share a quiz: 4.1a q1 with q11; 4.1a q3 with q12; 4.1a q4
+   with q10; 4.1a q2 with q7 and q8; 4.1b q1 with q2; 4.1b q5 with q10; 4.2a q3 with q6 and q11; 4.2a q4 and q1 with
+   q12; 4.2a q5 with q8 and q9; 4.2a q7 with q10.
+7. In 4.1a q11, 4.1b q12 and 4.2a q11 ("which judgement is best") the correct option is the only one built on a true
+   fact, so a careful student can answer by elimination. Kept, as in Chapters 1 to 3.
