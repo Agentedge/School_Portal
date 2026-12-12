@@ -38,9 +38,9 @@ exercises (pp. 43-46).
 | C | 7 | 2.3b | The lungs: spongy, the left one smaller, pleura, breathing at rest and in exercise, nerves, lung volumes (p. 31) | 12 questions drafted |
 | C | 8 | 2.4a | Exchange of gases in the alveoli by diffusion; the table of inhaled and exhaled air (pp. 31-32) | 12 questions drafted |
 | C | 9 | 2.4b | Transport of gases by blood and exchange at the tissues: haemoglobin, oxyhaemoglobin, iron, bicarbonate, altitude (pp. 32-33) | 12 questions drafted |
-| D | 10 | 2.5a | Cellular respiration: aerobic and anaerobic, cytoplasm and mitochondria, ATP (pp. 33-34) | to do |
-| D | 11 | 2.5b | The breakdown of glucose: pyruvate, yeast and Lactobacillus, lactic acid in vigorous exercise (pp. 34-36) | to do |
-| D | 12 | 2.5c | The yeast lab activity and fermentation (pp. 36-37) | to do |
+| D | 10 | 2.5a | Cellular respiration: aerobic and anaerobic, cytoplasm and mitochondria, ATP (pp. 33-34) | 12 questions drafted |
+| D | 11 | 2.5b | The breakdown of glucose: pyruvate, yeast and Lactobacillus, lactic acid in vigorous exercise (pp. 34-36) | 12 questions drafted |
+| D | 12 | 2.5c | The yeast lab activity and fermentation (pp. 36-37) | 12 questions drafted |
 | E | 13 | 2.6a | Respiration and combustion: Lavoisier (1783), Activity-2, why cells do not burn (p. 38) | to do |
 | E | 14 | 2.7a | Gas exchange in other animals: body surface, tracheae, gills, skin, lungs (p. 39) | to do |
 | E | 15 | 2.8a | Respiration in plants: stomata, lenticels, roots, mangroves, air spaces (p. 40) | to do |
@@ -51,8 +51,10 @@ Not used: every figure (the respiratory system, the chest in breathing, the alve
 graph of lactic acid in exercise (its values cannot be read online); the Pranayama annexure (p. 47).
 
 Watch points for later blocks (from the first reading, to be checked on the page before use):
-- p. 34: the ATP figure is given in the notes as "7200 calories" per molecule. Do not ask it unless read cleanly again.
-- p. 37: the notes give ethanol's boiling point as 70 degrees C. Do not ask it unless read cleanly again.
+- p. 34: the ATP figure is given in the notes as "7200 calories" per molecule. Block D read it three times and got
+  the same figure each time, but it is still not asked (a teacher should check it on the page).
+- p. 37: the notes give ethanol's boiling point as 70 degrees C. Block D read it twice and got 70 both times; it is not
+  asked (questions say only that ethanol boils at a lower temperature than the sugar solution).
 - p. 33: the altitude box (about half as many oxygen molecules at 13 km; a second fraction unclear) is partly garbled.
   Block C read it again: oxygen about one fifth of its sea-level value, about half as many molecules combining. The two
   readings do not agree cleanly, so Block C asks no fraction from this box.
@@ -212,3 +214,67 @@ Block C review notes (for the teacher who reads it):
 5. Questions that show each other's answers and must not share a quiz: 2.3b q12 with q1, q2 and q3; 2.3b q11 with q7;
    2.4a q12 with q2, q3 and q7; 2.4a q5 with q11; 2.4b q12 with q1, q2 and q3; 2.4b q11 with q4 and q5; 2.4b q8 with
    q9 and q10. In 2.3b q4, 2.4a q10, 2.4a q11 and 2.4b q11 the correct option is a little longer than the others.
+
+## Block D briefs
+
+Textbook facts used (three passes of the reading tool on pp. 33-38, which agreed, and one pass on pp. 43-46):
+- p. 33: cellular respiration is "the pathway by which cells release energy by breaking the chemical bonds of glucose
+  molecules"; aerobic in the presence of oxygen, anaerobic in its absence; bacterial anaerobic respiration is called
+  fermentation; in prokaryotes such as bacteria it happens within the cytoplasm; in eukaryotes the cytoplasm and
+  mitochondria are the sites; the energy is stored in mitochondria as ATP; mitochondria are the "power houses of the
+  cell"; the breakdown is not one reaction but a series of small steps, each change slight, so a small amount of energy
+  is released at each step; anaerobic respiration gives few ATP molecules.
+- p. 34: ATP (adenosine triphosphate) is the energy currency of the cell, an energy rich compound; its energy is held in
+  phosphate bonds and released when a bond is broken (also Fill in the blanks item 3 and Multiple choice item 10,
+  "Energy is stored in ... mitochondria"); the figure of 7200 calories is not used.
+- p. 34, flow chart: glucose gives pyruvate (3 carbon compound) and energy (glycolysis); without oxygen, ethanol, carbon
+  dioxide and energy (eg yeast) or lactic acid and energy (eg Lactobacillus, printed 'Lactobocilus', beside lactic acid);
+  with oxygen, carbon dioxide, water and energy (eg plants and animals).
+- pp. 34-35: without enough oxygen nearly one tenth of the energy is released compared with adequate oxygen; Think
+  questions: do the cells of the alveoli or lungs also need oxygen for cellular respiration; can energy be released
+  without oxygen; after strenuous exercise our muscles hurt, does adequate oxygen reach them, what is formed in them.
+- pp. 35-36: if the oxygen is not sufficient during vigorous exercise the muscles start anaerobic respiration and lactic
+  acid is formed; its build-up causes muscle pain and is the main cause of muscle fatigue; sprinters pant for some
+  minutes after a race; an oxygen debt is built up and repaid later; lactic acid is only gradually removed from the
+  blood, the athlete takes in oxygen to remove it, and rest removes the tiredness. Summary (p. 44): multicellular
+  organisms usually cannot sustain anaerobic respiration for long.
+- p. 37, the yeast activity: aim, to check for a rise in temperature and for carbon dioxide when oxygen is kept away;
+  heat the glucose solution for a minute to remove the dissolved oxygen and cool it without shaking; add yeast; cut off
+  the oxygen of the air with a one centimetre layer of liquid paraffin; a few drops of a blue dye (printed "diazine green
+  (Janus Green B)") added before the paraffin turn pink when oxygen is in short supply; the gas is passed through lime
+  water, which turns milky with carbon dioxide; the temperature is watched; a test-tube version is warmed to about 37
+  degrees C; the baker's dough questions (what happens, why the volume increased, which gas).
+- pp. 37-38: yeast and sugar left without oxygen for some days make ethanol with a characteristic smell, the same as
+  preserved idli or dosa dough kept out of the refrigerator; ethanol is separated by fractional distillation because it
+  boils at a lower temperature than the sugar solution (the printed 70 degrees C is not used).
+- p. 45: Exercises 9 (Mala says lungs, Raziya says muscles), 13 (muscle pain and respiration) and 17 (studying anaerobic
+  respiration in the school lab).
+
+Core ideas and must-knows:
+- 2.5a: what cellular respiration is; aerobic and anaerobic; the cytoplasm in bacteria, the cytoplasm and mitochondria
+  in our cells; mitochondria as power houses; ATP as the energy currency, energy in phosphate bonds; small steps; few
+  ATP, nearly one tenth of the energy, without oxygen; every living cell, lung cells too, needs oxygen for itself.
+- 2.5b: glycolysis to pyruvate (3 carbons); the three ways on, their conditions and their examples; muscles short of
+  oxygen make lactic acid; pain and fatigue; the oxygen debt, panting and rest.
+- 2.5c: each step of the yeast activity and why; the dye; lime water; ethanol and its smell; fractional distillation;
+  rising dough.
+
+Named mistakes: in `batches/class10_biological_science_ch02_blockD.json` (6 or 7 per topic).
+
+Block D review notes (for the teacher who reads it):
+1. Answers the book does not print, worked out by us: 2.5a q9 (lung cells need oxygen too), 2.5a q10 (Exercise 9:
+   Raziya is "nearer", since energy is released inside every living cell), 2.5c q7 (the dough rises from the carbon
+   dioxide yeast gives out; the book only asks the question), 2.5c q10 and q11 (shaking or leaving off the paraffin lets
+   oxygen back in; a dye that stays blue means oxygen is still there). Check them against the book's intent.
+2. The figures 7200 calories (p. 34) and 70 degrees C (p. 37) were read cleanly but look unusual, so no question asks
+   them. Please check both on the page.
+3. 2.5c q8 follows the book: the smell of preserved idli or dosa dough is the smell of ethanol. A checking agent noted
+   that the sour smell of real idli batter also comes from lactic acid bacteria. Keep or drop as the teacher decides.
+4. 2.5c q5 names the dye as printed, "diazine green, Janus Green B", and calls it blue as the notes do; a checking
+   agent noted that Janus Green is often called green or blue-green. Check the colour words on p. 37.
+5. Questions that show each other's answers and must not share a quiz: 2.5a q8 with q12 (one tenth); 2.5a q9 with q10;
+   2.5a q4 with q3 and q11; 2.5b q1 with q11 (3 carbons); 2.5b q2 with q8 and q11, and with 2.5c q4 and q7 (yeast makes
+   ethanol and carbon dioxide); 2.5b q5 with q10 and q12; 2.5c q1 and q2 with q10 and q12. In 2.5a q11 and 2.5b q11
+   ("which set is fully right") the right set shares most parts with the others, as in earlier blocks. In 2.5c q11 the
+   right option is the only careful, hedged one.
+
