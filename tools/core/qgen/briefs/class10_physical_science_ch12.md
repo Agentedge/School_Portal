@@ -40,9 +40,9 @@ the versatile nature of carbon: Berzelius 1807, the vital force, Woehler 1828 (p
 | A | 1 | 12.1a | Carbon and its place: group 14, four valence electrons, 1s2 2s2 2p2; why not C4- or C4+; four covalent bonds (tetravalency) (p. 253) | 12 questions drafted |
 | A | 2 | 12.1b | The bonds carbon forms: four single bonds (same or different elements), a double bond, a triple bond, two double bonds (p. 254) | 12 questions drafted |
 | A | 3 | 12.2a | Ground and excited state: two and four unpaired electrons, promotion of a 2s electron, the energy from bond formation, methane's identical bonds (pp. 254-256) | 12 questions drafted |
-| B | 4 | 12.2b | Hybridisation (Pauling, 1931; the Pauling box); sp3 in methane: four hybrids, the tetrahedron, 109 degrees 28 minutes, sp3-s sigma bonds (pp. 255-257) | to do |
-| B | 5 | 12.2c | sp2 in ethene: three hybrids at 120 degrees, the unhybridised 2pz, one pi bond, 5 sigma and 1 pi (pp. 257-258) | to do |
-| B | 6 | 12.2d | sp in ethyne: two hybrids, two unhybridised p orbitals, 3 sigma and 2 pi; Think and Discuss (pp. 258-259) | to do |
+| B | 4 | 12.2b | Hybridisation (Pauling, 1931; the Pauling box); sp3 in methane: four hybrids, the tetrahedron, 109 degrees 28 minutes, sp3-s sigma bonds (pp. 255-257) | 12 questions drafted |
+| B | 5 | 12.2c | sp2 in ethene: three hybrids at 120 degrees, the unhybridised 2pz, one pi bond, 5 sigma and 1 pi (pp. 257-258) | 12 questions drafted |
+| B | 6 | 12.2d | sp in ethyne: two hybrids, two unhybridised p orbitals, 3 sigma and 2 pi; Think and Discuss (pp. 258-259) | 12 questions drafted |
 | C | 7 | 12.3a | Allotropy: the definition; amorphous and crystalline forms (pp. 259-260) | to do |
 | C | 8 | 12.3b | Diamond and graphite: sp3 and sp2, hardness, layers 3.35 angstrom apart, delocalised pi electrons, lubricant, pencils (pp. 260-261) | to do |
 | C | 9 | 12.3c | Buckminsterfullerene, nanotubes and graphene (pp. 261-263) | to do |
@@ -118,3 +118,65 @@ For a teacher (A PERSON MUST LOOK):
    bonds, why not ions); 12.1a q4, q7, q10 and q12 (electrons of C4- and C4+); 12.1b q2 and q11 (CHCl3); 12.1b q6 and q12
    (CH3-C#N); 12.1b q5 and q10 (two double bonds); 12.2a q1, q3, q8, q9 and q12 (the two configurations); 12.2a q7,
    q8 and q10 (the energy of promotion).
+
+## Block B briefs
+
+Textbook facts used (pp. 255-259): the Linus Pauling box (a great scientist and humanist; Nobel Prize in Chemistry
+1954, Nobel Peace Prize 1962); hybridisation introduced by Pauling in 1931: the redistribution (mixing) of orbitals of
+nearly equal energy in one atom to give an equal number of new identical orbitals, the hybrid orbitals; sp3 (read "s p
+three"): one 2s and three 2p orbitals give four identical sp3 orbitals, one electron in each (Hund's rule), pointing to
+the corners of a tetrahedron so that repulsion is least, at 109 degrees 28 minutes; each overlaps a hydrogen 1s orbital,
+giving four sp3-s sigma bonds of equal energy in methane; sp2 in ethene (ethylene, C2H4): one 2s and two 2p (2px, 2py)
+give three sp2 orbitals at 120 degrees, each with one electron, and the 2pz of each carbon stays unhybridised; one
+sp2 orbital of each carbon overlaps to give the C-C sigma bond, the other two overlap hydrogen 1s orbitals; the two 2pz
+orbitals overlap laterally (sideways) to give a pi bond; 5 sigma and 1 pi bonds in all; sp in ethyne (acetylene, C2H2):
+one 2s and one 2p (2px) give two sp orbitals, 2py and 2pz stay unhybridised; one sp-sp sigma C-C bond and one s-sp
+sigma C-H bond on each carbon, and two pi bonds (py-py and pz-pz); 3 sigma and 2 pi bonds in all.
+
+Core ideas and must-knows:
+- 12.2b: what hybridisation is (nearly equal energy, one atom, as many new identical orbitals as were mixed); sp3 from
+  one s and three p; one electron in each; 109 degrees 28 minutes and why (least repulsion); sp3-s sigma bonds; 1931.
+- 12.2c: sp2 from one s and two p, three hybrids at 120 degrees, one 2pz left; how the sigma and pi bonds of the double
+  bond form; 5 sigma and 1 pi; ethene = ethylene = C2H4.
+- 12.2d: sp from one s and one p, two hybrids, two p left; the triple bond as one sigma and two pi; 3 sigma and 2 pi;
+  ethyne = acetylene = C2H2; matching sp3, sp2 and sp to methane, ethene and ethyne.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch12_blockB.json` (6 or 7 per topic), each with
+its detailed code and the Physical Science short code (CON, FORM, CALC, MECH).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 35 of 36; the one difference (12.2d q9, both carbons of
+ethyne: the agent said "4 sp and 2 p", the key is "4 sp and 4 p", two of each per carbon) was the agent's slip, and a
+second agent answered it as keyed. Blind tagging 99 of 108; all 9 worked out:
+- 12.2b q9 C ("one s and three p, making three hybrids", COUNT or DEF): retagged DEF (fewer hybrids than orbitals
+  mixed).
+- 12.2b q10 C ("all four bonds straight from p orbitals at 90 degrees", ANGLE or OVER): retagged OVER.
+- 12.2c q11 A and C (120 degrees given to methane's sp3 or to every hybrid; NONE): ANGLE widened to cover 120 degrees
+  given to orbitals that are not sp2.
+- 12.2d q4 D and q11 D ("4 sigma and 1 pi" for ethyne, COUNT or TRIPLE): retagged TRIPLE (a triple bond taken as two
+  sigma and one pi); COUNT narrowed to counting one carbon only or forgetting a C-H bond.
+- 12.2d q7 A ("three sp-sp sigma bonds between the carbons", OVER or TRIPLE): retagged TRIPLE.
+- 12.2d q12 C and D (electrons in sigma and pi bonds, TRIPLE or LEFT): retagged LEFT, the stem now says each carbon
+  gives one of its own electrons to each bond, and LEFT now names the electrons left for the pi bonds.
+- From the agents' notes: 12.2b q1 had a distractor that was right on the year and wrong only on a side detail (the
+  question now asks only for the year; the fourth option is 1807, Berzelius's year in the same chapter).
+- The 9 changed questions were solved and tagged again by a second pair of agents: 9 of 9; 27 of 27.
+- Kept with a reason: 12.2b q10 B ("the 2s electron does not bond, so three C-H bonds") is COUNT; OVER is a weak second.
+  12.2b q11 C ("90 degrees until the hydrogens pull them out") is WHY; ANGLE also fits, but the pulling is the slip.
+  12.2c q7 B (three C-H and one C-C from three orbitals) adds to four and is a weak distractor. 12.2c q9 D ("8 sp2") is
+  MIX (four hybrids per carbon); COUNT also fits. 12.2c q11 A and B pair sp3 with 120 degrees, which a careful student
+  can rule out without knowing which molecule is which. 12.2d q11 A and C also hold an ethene slip (topic 12.2c's
+  COUNT), which this topic's list cannot name.
+
+For a teacher (A PERSON MUST LOOK):
+1. The notes do not state ethyne's bond angle or shape, so no question asks for them; the Think and Discuss box's
+   angles for C2H4 and C2H2 are not printed online.
+2. The book's sigma and pi are shown through figures and overlaps; it does not define sigma and pi in general words or
+   say which is stronger, so no question asks that.
+3. 12.2d q8 (sp3, sp2, sp matched to methane, ethene, ethyne) and 12.2d q12 (electrons per carbon in sigma and pi
+   bonds) are our reasoning from the book's three examples.
+4. 12.2b q1 uses 1807 (Berzelius, p. 262) as a wrong year.
+5. Several questions show each other's answers and must not share a quiz: 12.2b q4, q5 and q11 (109 degrees 28 minutes,
+   least repulsion); 12.2b q3, q8, q9 and q10 (one s and three p give four identical orbitals); 12.2c q1, q4, q9 and
+   q10 (one s, two p, one 2pz left); 12.2c q6, q8 and q12 (5 sigma, 1 pi); 12.2c q3 and 12.2d q3 (the names and
+   formulae); 12.2d q4, q5, q10 and q11 (3 sigma, 2 pi); 12.2d q2, q9 and q12 (two p left on each carbon); 12.2c q11
+   and 12.2d q8 (which carbon is which hybrid).
