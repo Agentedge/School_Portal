@@ -45,9 +45,9 @@ fusion work of Potu Narasimha Rao and Johnson (pp. 134-135); Activity-4 and Tabl
 | D | 10 | 6.5a | Why sexual reproduction is needed (box); the flower, unisexual and bisexual (p. 127) | 12 questions drafted |
 | D | 11 | 6.5b | Pollination: self and cross, the Darwin box (p. 128) | 12 questions drafted |
 | D | 12 | 6.5c | Pollen, the ovule and embryo sac, fertilisation and double fertilisation (pp. 129-131) | 12 questions drafted |
-| E | 13 | 6.5d | Activity-3 seed germination and the life cycle of a flowering plant (p. 131) | to do |
-| E | 14 | 6.6a | The history of cell division: Virchow to Watson and Crick (pp. 132-134) | to do |
-| E | 15 | 6.6b | Cell division in humans: why cells divide, wound healing, cancer, the cell cycle, cell fusion (pp. 134-135) | to do |
+| E | 13 | 6.5d | Activity-3 seed germination and the life cycle of a flowering plant (p. 131) | 12 questions drafted |
+| E | 14 | 6.6a | The history of cell division: Virchow to Watson and Crick (pp. 132-134) | 12 questions drafted |
+| E | 15 | 6.6b | Cell division in humans: why cells divide, wound healing, cancer, the cell cycle, cell fusion (pp. 134-135) | 12 questions drafted |
 | F | 16 | 6.6c | Mitosis: Activity-4, the stages in Table-1 (pp. 135-136) | to do |
 | F | 17 | 6.6d | Meiosis: reduction division, four haploid cells, mitosis against meiosis (p. 136) | to do |
 | G | 18 | 6.7a | Reproductive health: STDs and AIDS (pp. 137-138) | to do |
@@ -318,3 +318,71 @@ Block D review notes (for the teacher who reads it):
 5. Questions that show each other's answers and must not share a quiz: 6.5a q2 with q12; 6.5a q4 and q7 with q10;
    6.5a q5 and q6 with q11; 6.5b q2 with q8 and q10; 6.5b q3 and q6 with q11; 6.5b q1 with q7 and q12; 6.5c q4 with q8;
    6.5c q7 with q10 and q11; 6.5c q2 with q10.
+
+## Block E briefs
+
+Textbook facts used (three passes of the reading tool on pp. 131-135, which agreed on everything below except where noted):
+- p. 131, Activity-3: groundnut or bengal gram (chana) soaked overnight; the extra water drained; the seeds covered with a
+  wet cloth and left for a day, water sprinkled at intervals so they do not dry; opened carefully; cotyledon, plumule and
+  radicle identified by comparing with fig-23; the question "How are cotyledons useful to the plant?" (our answer, food for
+  the embryo, rests on the bean fact of pp. 130-131: the cotyledons absorb and store the endosperm's food).
+- p. 131: the seed holds the future plant, the embryo, which under suitable conditions develops into a seedling; this is
+  germination. Fig-24, the life cycle: pollination, fertilisation, zygote, embryo, seed, germination, seedling, mature plant
+  (one reading gave this order; the other said the figure's layout is garbled, so the questions rest on the text's own
+  sequence: pollination before fertilisation (p. 128-129), the zygote from fertilisation, the embryo in the seed, the seed
+  germinating into a seedling).
+- pp. 132-133: Virchow (1821-1902), supporter of the cell theory: cells arise only from pre-existing cells; Robert Remak (1852),
+  cell division in embryos, binary fission as the way animal cells reproduce; Walther Flemming (1843-1905), 1879: thread-like
+  structures in the nucleus splitting lengthwise, named mitosis ("mitos" = fine threads), a decade later named chromosomes
+  ("coloured bodies") because dyes stained them strongly, chromosomes double in nature; Wilhelm Roux (1850-1924): chromosomes
+  carry heritable elements and the lengthwise splitting shares them equally; the rediscovery of Mendel's 1866 paper; the
+  puzzle: if egg and sperm "must contain" 46 like other cells, the zygote would have 92, then 184, 368 and so on, and "the
+  situation is not like that"; August Weismann (1834-1914): the same chromosome number in successive generations and
+  through successive divisions; the box: his poor eyesight made him rely on thinking, analysing and interpreting data;
+  Boveri, 1904 (mitosis); the chemical nature of genetic material over the next fifty years; the structure of DNA, 1953
+  (the name is garbled online: "James Watson(DNA)", so the questions name only the year); fig-27: mitosis 2n, meiosis n.
+- pp. 133-135: a fertilised egg becomes a baby in nine months and an adult in the next 20 years; division is tightly
+  regulated and happens only when needed; heart and brain cells never divide; bone marrow cells divide actively to make red
+  blood cells, which live about 120 days; after a cut a clot forms, chemicals released at the site stimulate skin cells to
+  divide, division stops when the wound is healed; cancer cells do not respond to growth-regulating factors and divide
+  continuously at the expense of normal cells; mitosis takes 40 to 60 minutes; interphase is the time between divisions;
+  fig-28: M 1 hr, G1 10.5 hrs, S 10.5 hrs, G2 3.5 hrs (both readings agree); G1 the cell grows (end of mitosis to the start
+  of DNA replication), S DNA synthesis and duplication of chromosomes, G2 organelles divide and chromosomes are prepared,
+  M prophase, metaphase, anaphase, telophase and cytokinesis; Potu Narasimha Rao and Johnson, cell fusion ("combining two
+  cells in experimental conditions"), showed for the first time the interphase (G1, S, G2) chromosomes, not ordinarily
+  visible, and that the cycle goes on in a sequential, unidirectional and controlled way through chemical signals that move
+  freely between nucleus and cytoplasm, a "mile stone".
+- Not used: the "Do you know?" box on double fertilisation and the tube cell (pp. 131-132), which reads oddly online (as in
+  Block D); Activity-3's second question on floral parts in a fruit (one reading only); the Virchow phrase in Latin (one
+  reading only); "cancer eventually kills the host" (one reading only); the annexure on Dr. Potu Narasimha Rao (p. 143),
+  whose dates read oddly online.
+
+Core ideas and must-knows:
+- 6.5d: the steps and seeds of Activity-3; cotyledon, plumule, radicle; what cotyledons are for; germination; the life cycle
+  in order; the embryo comes from the zygote.
+- 6.6a: who found what and when (Virchow, Remak 1852, Flemming 1879, Roux, Weismann, Boveri 1904, DNA 1953); mitosis and
+  chromosome and what the words mean; lengthwise splitting and equal shares; the doubling puzzle; Weismann's two hypotheses
+  and the point of the eyesight box.
+- 6.6b: which human cells divide and why; wound healing in order; cancer cells; mitosis time against the whole cycle; G1, S,
+  G2, M; interphase is not a rest; the cell fusion work.
+
+Named mistakes: in `batches/class10_biological_science_ch06_blockE.json` (6 per topic).
+
+Block E review notes (for the teacher who reads it):
+1. 6.6b q8 gives the fig-28 hours in the stem (M 1, G1 10.5, S 10.5, G2 3.5). Both readings agree, but they add up to 25.5
+   hours while the annexure says cells in culture divide every 20 to 24 hours. The question asks only that interphase is far
+   longer than M, which holds either way. Check fig-28 on p. 134.
+2. 6.6a q5 and q8 name only the year of the DNA structure (1953); the scientists' names are garbled online.
+3. 6.5d q7 (cotyledons hold food for the embryo) is our answer to the book's question, from the bean fact on pp. 130-131.
+   6.5d q6, q9 and q10 rest on the life-cycle order worked out from the text, as the figure's layout is unclear online.
+4. Blind solve 36 of 36. Blind tagging 107 of 108 (6.6a q12 B: Weismann's microscope against the wrong scientist; the
+   option was rewritten). The solver found give-aways in 6.5d q7, q11, q12, 6.6a q11 and 6.6b q9, q12; their options were
+   rebalanced, and 6.6a q7 reworded. Five descriptions widened from the tagger's loose fits (the steps mistake to include
+   boiling, the origin mistake, the who-found-what mistake, the times mistake, the which-cells mistake). A fresh agent solved
+   the 8 changed questions 8 of 8 and tagged 23 of 24; 6.5d q12 C was moved to the germination-definition mistake, and two
+   more descriptions were widened (mitosis named by Weismann; DNA made in M). Kept with a reason: 6.6b q12 D stays with the
+   times mistake, as the option argues from "M lasts 10.5 hours"; 6.6a q11 A and C stay with the year and word mistakes, the
+   one wrong thing each adds. 6.6a q2 C ("Chromosome", not a process) is a weak wrong option; a teacher may replace it.
+5. Questions that show each other's answers and must not share a quiz: 6.5d q4 with q11; 6.5d q3 with q12; 6.5d q6 and q9
+   with q10; 6.5d q5 with q8; 6.6a q2 and q3 with q11; 6.6a q4 with q11; 6.6a q5 with q8 and q10; 6.6a q7 and q9 with q10;
+   6.6b q3 with q7 and q12; 6.6b q4 with q8; 6.6b q2 with q9; 6.6b q5 with q11.
