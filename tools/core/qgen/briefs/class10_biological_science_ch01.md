@@ -1,0 +1,99 @@
+# Class 10 Biological Science, Chapter 1: Nutrition - Food supplying system
+
+Source: SCERT Telangana, *Biology, Class X*, first published 2014, new impressions 2015 to 2019 ("Free distribution by
+T.S. Government 2019-20"), Chapter 1, pp. 1-23.
+Official copy: https://scert.telangana.gov.in/pdf/publication/ebooks2019/x%20biology%20em.pdf
+Read on 2026-12-12 (detailed notes asked of the reading tool, not a word-for-word copy). This is the copy named in
+`PROGRESS.md`. The school (Stephen) confirmed on 9 Dec 2026 that the syllabus is unchanged for 2026-27. That is his
+word, not a page-by-page comparison; a teacher should still check this topic list against the book used in class.
+
+**The notes show no section numbers in this chapter.** The section numbers in the topic codes below (1.1 to 1.7) are
+ours: one number per main part, in the order the parts appear. Page numbers come from the reading tool and may be off
+by one. Biological Science has no `check` lines, so every fact a question rests on is listed under its block below
+with its page.
+
+Textbook parts that can be read: introduction, autotrophic nutrition, photosynthesis and its equation (Van Niel,
+Robert Hill) (pp. 1-3); Activity-1, testing a leaf for starch (p. 3); water (Van Helmont) and air (Priestley) (pp. 4-5);
+Activity-2, Mohl's half-leaf experiment, carbon dioxide (pp. 5-6); light (Ingenhousz, the Hydrilla lab activity,
+Engelmann) and Activity-3, the black paper experiment (pp. 6-8); chlorophyll and other pigments, chloroplasts (Sachs,
+Arnon), chloroplast structure, the light-harvesting unit, the three events in the chloroplast (pp. 8-10); the
+light-dependent and light-independent reactions (pp. 10-12); heterotrophic nutrition: saprophytes, parasites, Amoeba,
+Paramecium (p. 12); Cuscuta (p. 13); human digestion: mouth and saliva, oesophagus, stomach, chyme, small intestine,
+bile, pancreatic and intestinal juices, Table 1 of enzymes (pp. 13-15); absorption, villi, large intestine (p. 16);
+vomiting, indigestion, ulcers (p. 17); malnutrition, kwashiorkor, marasmus, obesity (pp. 17-18); vitamins and Table 2
+(pp. 18-19); key words, summary and exercises (pp. 20-23).
+
+## Topic list (19 topics, 6 blocks, all unverified)
+
+| Block | Seq | Code | Topic | Status |
+|---|---|---|---|---|
+| A | 1 | 1.1a | Autotrophic and heterotrophic nutrition; raw materials and their sources; why plants are the food base (pp. 1-2) | 12 questions drafted |
+| A | 2 | 1.1b | The photosynthesis equation: Van Niel (1931), purple sulphur bacteria, Robert Hill, 6CO2 + 12H2O -> C6H12O6 + 6H2O + 6O2, the needs and end products (pp. 2-3) | 12 questions drafted |
+| A | 3 | 1.1c | Activity-1: testing a leaf for starch (boiling, methylated spirit, iodine, blue-black) (p. 3) | 12 questions drafted |
+| B | 4 | 1.2a | Water and air: Van Helmont; Priestley's bell jar experiments (1770), candle, mouse and mint; stomata (pp. 4-5) | to do |
+| B | 5 | 1.2b | Carbon dioxide: Activity-2, Mohl's half-leaf experiment, destarching, potassium hydroxide (pp. 5-6) | to do |
+| B | 6 | 1.2c | Light: Ingenhousz (1779), the Hydrilla lab activity and the glowing splint, Engelmann, Activity-3 black paper (pp. 6-8) | to do |
+| C | 7 | 1.3a | Chlorophyll and other pigments: Pelletier and Caventou (1817), carotenoids and phycobilins, magnesium, chlorophyll a and b (pp. 8-10) | to do |
+| C | 8 | 1.3b | The chloroplast: Sachs (1883), Arnon (1954), grana, stroma, thylakoids, the light-harvesting unit, the three events (pp. 9-10) | to do |
+| C | 9 | 1.4a | The light-dependent reaction: grana, photons, photolysis (Hill's reaction), oxygen, NADPH, ATP, assimilatory power (pp. 10-11) | to do |
+| D | 10 | 1.4b | The light-independent reaction: stroma, not "night", CO2 and hydrogen from NADPH with ATP energy, RuBP, glucose to starch (pp. 11-12) | to do |
+| D | 11 | 1.5a | Heterotrophic nutrition: saprophytes, parasites, whole-food feeders; Amoeba and Paramecium (p. 12) | to do |
+| D | 12 | 1.5b | Parasitic nutrition in Cuscuta: haustoria, xylem and phloem of the host (p. 13) | to do |
+| E | 13 | 1.6a | Mouth to oesophagus: mastication, bolus, the three salivary glands, salivary amylase (ptyalin), digestion, peristalsis (pp. 13-14) | to do |
+| E | 14 | 1.6b | Stomach: gastric juice, hydrochloric acid, pepsin, chyme, the pyloric sphincter (pp. 14-15) | to do |
+| E | 15 | 1.6c | Small intestine: duodenum, bile and emulsification, pancreatic juice, intestinal juice, Table 1 and Activity-4 (p. 15) | to do |
+| F | 16 | 1.6d | Absorption: villi, blood and lymph, the large intestine, defecation, roughage (p. 16) | to do |
+| F | 17 | 1.7a | Health of the alimentary canal: vomiting, indigestion, ulcers (p. 17) | to do |
+| F | 18 | 1.7b | Malnutrition: protein, calorie and protein-calorie; kwashiorkor, marasmus, obesity (pp. 17-18) | to do |
+| F | 19 | 1.7c | Vitamins: water and fat soluble; Table 2 sources and deficiency diseases (pp. 18-19) | to do |
+
+Not used: every figure (the leaf section, the chloroplast drawing, Amoeba and Paramecium, the digestive system), which is
+asked about in words only. Watch points for later blocks: the reading tool scrambled parts of Table 2 (vitamins), so the
+rows for riboflavin (B2), pyridoxine (B6) and folic acid must be checked on p. 19 before Block F is written, or left
+out; the trypsin row of Table 1 was partly garbled; the book gives two different counts of years (over 200 and over 300)
+for the search for the equation, so neither is asked; the notes say "about three days" in the dark in Activity-2 while
+Multiple choice item 9 says "48 hours", so no question asks for the exact time.
+
+## Block A briefs
+
+Textbook facts used:
+- p. 1: all organisms need food for energy, growth, repair and body temperature; autotrophs use light energy to make
+  complex compounds from simple substances; they take water and minerals from the soil and some gases from the air;
+  they make carbohydrates, proteins and lipids; animals, including us, depend on plants directly or indirectly for food.
+- p. 20 (summary): heterotrophs take in complex food made by other organisms; photosynthesis needs light, carbon
+  dioxide, water and chlorophyll; the end products are glucose, water and oxygen.
+- p. 2: photosynthesis is the process by which plants with chlorophyll build complex organic molecules from simple
+  inorganic ones, using sunlight as the energy; plants make small sugars first, then starch and cellulose, and can also
+  make proteins and fats; animals cannot make carbohydrates and depend on plants.
+- pp. 2-3: Van Niel (1931) proposed the equation used widely; he studied purple sulphur bacteria, which used hydrogen
+  sulphide in place of water and released sulphur, not oxygen; Robert Hill showed that the oxygen comes from water; the
+  equation was revised to 6CO2 + 12H2O -> C6H12O6 + 6H2O + 6O2 (light, chlorophyll).
+- p. 3, Activity-1: a leaf from a plant in sunlight is boiled in water, then in methylated spirit in a water bath to
+  remove the chlorophyll (the leaf turns pale), spread in a petri dish and covered with iodine or betadine solution;
+  starch shows blue-black; the activity asks whether solar energy becomes chemical energy.
+- pp. 21-23: Exercise 2a (photosynthesis as the basic energy source), 4 (where plants get the raw materials), 6 (three
+  end products), 22 (the lab test for starch in leaves), 25 (life without green plants); Fill in the blanks item 1
+  (food stored as starch); Multiple choice item 12 (stomata take in carbon dioxide).
+- p. 8 (used only in 1.1c q11): light is needed for a leaf to make starch.
+
+Core ideas and must-knows:
+- 1.1a: autotroph and heterotroph; light as the energy; water and minerals from soil, carbon dioxide from air; what
+  plants make (sugars first, then starch, cellulose, proteins, fats) and that food is stored as starch; every animal
+  depends on plants, a meat-eater indirectly.
+- 1.1b: Van Niel and the bacteria (hydrogen sulphide in, sulphur out); Hill and oxygen from water; the balanced
+  equation and its molecule counts; the four needs and three end products; why 12 water molecules are written (12
+  oxygen atoms in 6O2 all come from water).
+- 1.1c: the order of the steps and why each is done; iodine and the blue-black colour; what a blue-black leaf shows
+  (starch, so photosynthesis, so light energy stored as chemical energy).
+
+Named mistakes: in the batch file `batches/class10_biological_science_ch01_blockA.json` (5 to 7 per topic), each
+with a detailed code and the Biological Science short code (TERM, DIA, LABEL, PROC, EX, MECH).
+
+Block A review notes (for the teacher who reads it):
+1. Tag kept with a reason: 1.1c q1 B (methylated spirit offered as the starch test) carries STARCH-REAGENT; one agent
+   chose STARCH-SPIRIT. Both fit; REAGENT is kept because the question asks which chemical does the test.
+2. 1.1b q7 and q11 test the same idea (the 12 oxygen atoms of 6O2 all come from water); do not serve them in one quiz.
+3. 1.1b q1 credits Robert Hill with showing that the oxygen comes from water, as the reading notes of p. 3 do. Check
+   the wording on the page.
+4. 1.1a q9 and q10: the correct option is still the longest; a reviewer may want to trim it.
+5. 1.1c q12 A assumes betadine may be used in place of iodine, as Activity-1 says (p. 3).
