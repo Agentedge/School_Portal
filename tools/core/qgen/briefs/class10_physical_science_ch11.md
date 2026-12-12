@@ -40,9 +40,9 @@ suggested experiment and project (pp. 250-252). No answers are printed for any e
 | A | 1 | 11.1a | Metallurgy and where metals come from: the crust and sea water, bronze, native and combined metals (pp. 237-238) | 12 questions drafted |
 | A | 2 | 11.1b | Minerals and ores; aluminium and bauxite; Think and Discuss (p. 238) | 12 questions drafted |
 | A | 3 | 11.1c | Activity 1 and Table 1: sixteen ores, their formulae and metals (p. 238) | 12 questions drafted |
-| B | 4 | 11.1d | Kinds of ores from their formulae: oxides, sulphides, chlorides, carbonates, sulphates; the chalcogen family (Multiple choice items 2, 3, 5, 6) (p. 239) | to do |
-| B | 5 | 11.1e | Reactivity and occurrence: highly, moderately and least reactive metals, the order; the three steps of extraction (Multiple choice items 7, 8) (p. 239) | to do |
-| B | 6 | 11.2a | Concentration (dressing): gangue, choosing a method by a difference in physical property (Multiple choice item 1) (p. 240) | to do |
+| B | 4 | 11.1d | Kinds of ores from their formulae: oxides, sulphides, chlorides, carbonates, sulphates; the chalcogen family (Multiple choice items 2, 3, 5, 6) (p. 239) | 12 questions drafted |
+| B | 5 | 11.1e | Reactivity and occurrence: highly, moderately and least reactive metals, the order; the three steps of extraction (Multiple choice items 7, 8) (p. 239) | 12 questions drafted |
+| B | 6 | 11.2a | Concentration (dressing): gangue, choosing a method by a difference in physical property (Multiple choice item 1) (p. 240) | 12 questions drafted |
 | C | 7 | 11.2b | Hand picking, washing, froth flotation, magnetic separation (Multiple choice item 4) (p. 241) | to do |
 | C | 8 | 11.3a | Table 4: metals with oxygen, cold water, steam, dilute acids and chlorine (p. 242) | to do |
 | C | 9 | 11.4a | The activity series; metals at the top: electrolysis of molten NaCl, why not in water (p. 243) | to do |
@@ -115,3 +115,66 @@ For a teacher (A PERSON MUST LOOK):
 5. Several questions show each other's answers and must not share a quiz: 11.1a q2, q3, q8, q10 and q11 (gold, silver
    and copper free); 11.1a q4 and q12 (bronze); 11.1b q1, q2 and q3 (the definitions); 11.1b q4, q5, q6, q8 and q9
    (bauxite, 50-70%); 11.1c q2, q5 and q10 (haematite and magnetite); 11.1c q6 and q11 (carnallite gives magnesium).
+
+## Block B briefs
+
+Textbook facts used (pp. 238-240, 252): Table 1 (the sixteen ores and their formulae, see Block A); Table 2 asks for the
+ores to be sorted as oxides, sulphides, chlorides, carbonates and sulphates, but its cells cannot be read online, so the
+sorting used here is done from the formulae of Table 1 (oxides: bauxite, pyrolusite, haematite, zincite, magnetite;
+sulphides: copper iron pyrites, zinc blende, cinnabar, galena; chlorides: horn silver, rock salt, carnallite;
+carbonates: magnesite, limestone; sulphates: Epsom salt, gypsum); many ores are oxides or sulphides; oxygen and sulphur
+in group 16 form the chalcogen family (chalco = ore, genus = produce); highly reactive metals (K, Na, Ca, Mg, Al) are
+never found free; moderately reactive metals (Zn, Fe, Pb and others) occur mainly as oxides, sulphides and carbonates;
+the least reactive (Au, Ag) occur even in the free state; the order K, Na, Ca, Mg, Al > Zn, Fe, Pb, Cu > Hg, Ag, Pt, Au;
+the three steps: concentration or dressing of the ore, extraction of the crude metal, refining or purification;
+mined ores carry soil, sand and other impurities; dressing removes as much unwanted rocky material as possible, so the
+ore becomes purer or more concentrated; the impurities such as sand and clay are called gangue; physical methods such as
+froth flotation are used, the method depending on the differences in physical properties between the ore and the gangue;
+Multiple choice items 1 (gangue), 2 (a carbonate ore), 3 (gypsum's formula), 5 (a sulphide ore), 6 (galena).
+
+Core ideas and must-knows:
+- 11.1d: sort an ore by what is joined to the metal (O, S, Cl, CO3, SO4), not by its metal or its name; sulphide
+  versus sulphate; the water part does not change the kind; the chalcogens and the meaning of the name.
+- 11.1e: the three reactivity groups and where each occurs; the order; the three steps in order and what each does.
+- 11.2a: gangue; dressing gives a purer ore, not the metal; physical methods; the method follows a physical property in
+  which ore and gangue differ; masses before and after dressing.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch11_blockB.json` (5 to 7 per topic), each with its
+detailed code and the Physical Science short code (CON, FORM, CALC).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 100 of 108; all 8 worked out:
+- 11.1d q6 D ("2" sulphides, COUNT or ANION): retagged ANION (2 is exactly the number of sulphates).
+- 11.1d q7 D (bauxite a carbonate "because of extra oxygen", OXY or WATER): replaced by "an oxide and also a water ore,
+  so two kinds" (WATER).
+- 11.1d q9 A ("4" oxides, leaving out bauxite; WATER or COUNT): kept WATER, and COUNT narrowed to ores with two metals,
+  skipping or double counting.
+- 11.1e q7 B ("least reactive, so found free", FREE or ORDER): retagged ORDER (magnesium put in the wrong group).
+- 11.1e q8 C ("mining the ore again", NONE): replaced by "none: the crude metal is already pure" and STEPS widened to
+  leaving out a step.
+- 11.1e q10 D ("X = zinc, Y = silver", FREE and ORDER both needed): replaced by "X = zinc, Y = iron" (ORDER).
+- 11.2a q10 D ("dressing turns the gangue into metal", GANGUE or RESULT): now "both loads are pure metal after
+  dressing" (RESULT).
+- 11.2a q12 B ("dressing already reduces the ore", CHEM or RESULT): now "dressing is a chemical reaction with acid" (CHEM).
+- From the agents' notes: 11.1e q5's right option no longer says "(concentration)"; 11.1d q5 and 11.2a q4's right
+  options were shortened; 11.2a q8 C's unexplained 60% is now 33% (200 out of 600); 11.2a q10 now says all the gangue is
+  removed, and its option C (equal starting masses) is covered by a widened CALC; 11.1d q5 D was "the Greek word for
+  metal", which a third agent noted is defensible (chalkos means copper), so it is now "salt-producing".
+- The 11 changed questions were solved and tagged again by a second pair of agents: 11 of 11; 29 of 33. Of the four:
+  11.1d q5 D and 11.2a q10 C were rewritten again and checked by a third agent (2 of 2; 6 of 6); 11.1d q6 D is kept as
+  ANION (see above); 11.1e q10 A ("X = gold, Y = silver") is kept as FREE (it needs silver never free); ORDER is a
+  second fit.
+- Kept with a reason: 11.1d q3 B (Epsom salt as the carbonate) is ANION; METAL is a weaker second fit. 11.1d q8 A
+  (carnallite an oxide "since the water has oxygen") is OXY; WATER also fits. 11.1d q11 C (11) is ANION (adds the
+  sulphates). 11.2a q2 A and q3 B (turning the ore into metal by reduction or heating) are CHEM; RESULT also fits.
+
+For a teacher (A PERSON MUST LOOK):
+1. Table 2 cannot be read online. Every "what kind of ore" question and every count (4 sulphides, 5 oxides, 9 oxides or
+   sulphides) is our sorting of Table 1 by formula; check it against the printed Table 2.
+2. Copper is in the book's middle group (Zn, Fe, Pb, Cu) but is also named on p. 238 as found free; no question asks
+   where copper occurs in this block.
+3. Every mass and percentage in 11.2a (500 kg with 40%, 800 kg with 200 kg, the two 1000 kg loads) is ours.
+4. 11.2a q12 (Rahim and Sita) is easy to guess, since Sita's sentence is the careful one; a second agent said so.
+5. Several questions show each other's answers and must not share a quiz: 11.1d q1 and q5 (oxygen and sulphur);
+   11.1d q6, q9 and q11 (the counts); 11.1d q7, q8 and q9 (water does not change the kind); 11.1e q2, q8 and q12 (the
+   order of the steps); 11.1e q5 and 11.2a q2 (dressing); 11.2a q3, q5, q7 and q11 (a property in which they differ);
+   11.2a q2 and q9 (removing the gangue).
