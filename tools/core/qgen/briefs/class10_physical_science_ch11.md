@@ -1,0 +1,117 @@
+# Class 10 Physical Science, Chapter 11: Principles of Metallurgy
+
+Source: SCERT Telangana, *Physical Sciences, Class X*, first published 2014, new impressions 2015 to 2021 ("Free
+distribution by Govt. of T.S. 2021-22"), Chapter 11, pp. 237-252 (the chapter and its exercises).
+Official copy: https://scert.telangana.gov.in/pdf/publication/ebooks2019/10%20physics%20em%202021.pdf
+Read on 2026-12-12 (detailed notes asked of the reading tool, not a word-for-word copy; the chapter sits between about
+character 445,000 and 490,000 of the file's text, so the whole chapter is inside the part the reading tool can reach;
+Chapter 12 starts on p. 253). This is the copy named in `PROGRESS.md`. The school (Stephen) confirmed on 9 Dec 2026 that
+the syllabus is unchanged for 2026-27. That is his word, not a page-by-page comparison; a teacher should still check
+this topic list against the book used in class.
+
+**The notes show no section numbers in this chapter** (only "Chapter 11", the headings and a "Section II" label on
+p. 243). The section numbers in the topic codes below (11.1 to 11.7) are ours: one number per main part, in the order
+the parts appear. Page numbers come from the reading tool and may be off by one.
+
+Textbook headings and content: opening (Class 8 properties of metals; jewellery, wires, utensils; what are ore,
+mineral and metallurgy; metallurgy = extraction of metals from their ores; the Bronze Age and the Iron Age, bronze =
+copper and tin; more than 75% of the known elements are metals; the Earth's crust the main source, sea water with
+soluble salts such as sodium chloride and magnesium chloride) (p. 237); occurrence: gold, silver, copper free (least
+reactive), others combined; minerals and ores; aluminium the most common metal in the crust, bauxite with about 50-70%
+aluminium oxide; Activity 1 and Table 1 (16 ores, formulae, metals); Think and Discuss "all ores are minerals, but all
+minerals need not be ores" (p. 238) = our 11.1a-c; Table 2 (oxides, sulphides, chlorides, carbonates, sulphates; its
+cells cannot be read online), the chalcogen family, where highly, moderately and least reactive metals occur, the
+order K, Na, Ca, Mg, Al > Zn, Fe, Pb, Cu > Hg, Ag, Pt, Au, the three steps of extraction (p. 239) = our 11.1d-e;
+concentration (dressing), gangue, the flow chart (p. 240) and Table 3: hand picking, washing, froth flotation (pine
+oil, Fig. 1), magnetic separation (Fig. 2) (p. 241) = our 11.2; Table 4, reactions of metals with oxygen, cold water,
+steam, dilute acids and chlorine (p. 242) = our 11.3; extraction of the crude metal and the activity series: top
+(electrolysis of molten NaCl), middle (roasting, reduction by carbon and CO, auto-reduction of Cu2S, reduction by Mg
+and Na, the thermite process), bottom (HgS to HgO to Hg; silver with cyanide and zinc) (pp. 243-245) = our 11.4;
+refining: distillation, poling, liquation, electrolytic refining of copper and anode mud (p. 246) = our 11.5;
+corrosion, Activity 2 (iron nails in three test tubes), the electrochemical mechanism, prevention, alloys (pp. 247-248)
+= our 11.6; the blast furnace and smelting, roasting, calcination, flux and slag, the parts and kinds of furnace
+(pp. 249-250) = our 11.7; Key words, What we have learnt, Reflections, Application, Multiple choice (10 items), a
+suggested experiment and project (pp. 250-252). No answers are printed for any exercise.
+
+## Topic list (21 topics, 7 blocks, all unverified)
+
+| Block | Seq | Code | Topic | Status |
+|---|---|---|---|---|
+| A | 1 | 11.1a | Metallurgy and where metals come from: the crust and sea water, bronze, native and combined metals (pp. 237-238) | 12 questions drafted |
+| A | 2 | 11.1b | Minerals and ores; aluminium and bauxite; Think and Discuss (p. 238) | 12 questions drafted |
+| A | 3 | 11.1c | Activity 1 and Table 1: sixteen ores, their formulae and metals (p. 238) | 12 questions drafted |
+| B | 4 | 11.1d | Kinds of ores from their formulae: oxides, sulphides, chlorides, carbonates, sulphates; the chalcogen family (Multiple choice items 2, 3, 5, 6) (p. 239) | to do |
+| B | 5 | 11.1e | Reactivity and occurrence: highly, moderately and least reactive metals, the order; the three steps of extraction (Multiple choice items 7, 8) (p. 239) | to do |
+| B | 6 | 11.2a | Concentration (dressing): gangue, choosing a method by a difference in physical property (Multiple choice item 1) (p. 240) | to do |
+| C | 7 | 11.2b | Hand picking, washing, froth flotation, magnetic separation (Multiple choice item 4) (p. 241) | to do |
+| C | 8 | 11.3a | Table 4: metals with oxygen, cold water, steam, dilute acids and chlorine (p. 242) | to do |
+| C | 9 | 11.4a | The activity series; metals at the top: electrolysis of molten NaCl, why not in water (p. 243) | to do |
+| D | 10 | 11.4b | Metals in the middle: roasting, reduction by carbon and CO, auto-reduction of Cu2S (p. 244) | to do |
+| D | 11 | 11.4c | Reduction by a more reactive metal: Ti by Mg or Na; the thermite process (Multiple choice item 9) (pp. 244-245) | to do |
+| D | 12 | 11.4d | Metals at the bottom: mercury from cinnabar, silver with cyanide and zinc (p. 245) | to do |
+| E | 13 | 11.5a | Refining: impurities, distillation, poling, liquation (p. 246) | to do |
+| E | 14 | 11.5b | Electrolytic refining of copper: anode, cathode, electrolyte, anode mud (p. 246) | to do |
+| E | 15 | 11.6a | Corrosion: examples, Activity 2 (the three test tubes) (p. 247) | to do |
+| F | 16 | 11.6b | How iron rusts: the electrochemical reactions, rust Fe2O3.xH2O (p. 248) | to do |
+| F | 17 | 11.6c | Preventing corrosion; alloys: steel, stainless steel, 22-carat gold (p. 248) | to do |
+| F | 18 | 11.7a | Smelting in the blast furnace: fuel, flux, the reactions, slag (Multiple choice item 10) (p. 249) | to do |
+| G | 19 | 11.7b | Roasting and calcination (p. 249) | to do |
+| G | 20 | 11.7c | Flux and slag: acidic and basic gangue (p. 250) | to do |
+| G | 21 | 11.7d | Furnaces: hearth, chimney, fire box; blast, reverberatory and retort furnaces (p. 250) | to do |
+
+Not used: the drawings asked for in the Reflections (froth flotation, magnetic separation, reverberatory furnace) and
+the suggested project; every figure, which is asked about in words only. Table 2's cells cannot be read online, so
+Block B sorts the ores of Table 1 by their formulae, which is our work, not a printed table. The blast furnace's
+temperature zones (Fig. 6) are read from the notes; if they cannot be asked honestly in words, those questions are left
+out.
+
+## Block A briefs
+
+Textbook facts used (pp. 237-238): metals in jewellery (gold, silver), conducting wires (copper, aluminium) and
+utensils; metallurgy is the extraction of metals from their ores; the Bronze Age and the Iron Age, bronze an alloy of
+copper and tin; more than 75% of the known elements are metals; the Earth's crust is the main source of metals, and
+sea water holds soluble salts such as sodium chloride and magnesium chloride; gold, silver and copper occur free
+(native) because they are the least reactive, most other metals occur combined; minerals = elements or compounds of
+metals found in the Earth's crust; ores = minerals from which the metal can be extracted profitably (economically);
+aluminium is the most common metal in the crust but cannot be extracted economically from most of its minerals; its
+usual ore is bauxite, with about 50-70% aluminium oxide; Activity 1: name the metal in each ore of Table 1 (bauxite
+Al2O3.2H2O Al; copper iron pyrites CuFeS2 Cu; zinc blende ZnS Zn; magnesite MgCO3 Mg; Epsom salt MgSO4.7H2O Mg;
+horn silver AgCl Ag; pyrolusite MnO2 Mn; haematite Fe2O3 Fe; zincite ZnO Zn; rock salt NaCl Na; cinnabar HgS Hg;
+magnetite Fe3O4 Fe; galena PbS Pb; gypsum CaSO4.2H2O Ca; limestone CaCO3 Ca; carnallite KCl.MgCl2.6H2O Mg);
+Think and Discuss: "all ores are minerals, but all minerals need not be ores".
+
+Core ideas and must-knows:
+- 11.1a: what metallurgy means; the crust as the main source and sea water's salts; bronze; which metals occur free
+  and why (least reactive), the rest combined; more than 75% of elements are metals.
+- 11.1b: mineral and ore and which is the wider group; an ore is decided by profit, not just by containing the metal;
+  native metals are minerals too (elements or compounds); aluminium the most common metal, bauxite its ore, 50-70%.
+- 11.1c: read Table 1 both ways (ore to metal, metal to ores); read a formula (symbols, subscripts, the water part);
+  a metal can have several ores; an ore with two metals is listed for one of them.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch11_blockA.json` (6 per topic), each with its
+detailed code and the Physical Science short code (CON, FORM, CALC).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 106 of 108; both worked out:
+- 11.1b q7 C ("neither: with so little profit it cannot even be a mineral", DEF or REV): retagged REV (treats the two
+  words as one).
+- 11.1c q5 C ("manganese, MnO2" for magnetite, MIXUP or NAME): retagged NAME, and NAME now names manganese.
+- From the agents' notes: 11.1c q10 D contradicted itself and gave away 11.1c q2 (now "both haematite and magnetite",
+  READ); 11.1c q2 B now says why a student would write HgO; right options that were the longest were shortened or the
+  wrong ones lengthened (11.1a q6, 11.1b q3, q6, q11).
+- The 8 changed questions were solved and tagged again by a second pair of agents: 8 of 8; 24 of 24.
+- Kept with a reason: 11.1a q6 C ("free sodium metal in sea water") is NATIVE; SOURCE also fits, but the option's
+  error is free sodium. 11.1a q9 C ("free, because reactive metals need not combine") is REASON; NATIVE is a second
+  fit. 11.1a q12 A and C are ALLOY; their second halves also touch NATIVE. 11.1c q10 A (haematite) is MIXUP; READ
+  (ignoring the subscript 3) also fits. 11.1b q11 D ("only ores can be elements") is DEF; REV is a weaker second fit.
+
+For a teacher (A PERSON MUST LOOK):
+1. No answers are printed for Activity 1 or the Think and Discuss; the answers used follow from Table 1 and the
+   definitions.
+2. The Rs costs (11.1b q7 and q12), the 200 kg load with 60% (11.1b q8), the 55% and 5% rocks (11.1b q9) and the
+   "100 elements" (11.1a q7) are ours; the book has no worked example with numbers here.
+3. 11.1b q11 uses the book's wording "elements or compounds" to call native gold a mineral.
+4. 11.1c q10 is tagged Hard but asks only to tell Fe3O4 from Fe2O3 by the subscript; a second agent thought it closer
+   to Medium.
+5. Several questions show each other's answers and must not share a quiz: 11.1a q2, q3, q8, q10 and q11 (gold, silver
+   and copper free); 11.1a q4 and q12 (bronze); 11.1b q1, q2 and q3 (the definitions); 11.1b q4, q5, q6, q8 and q9
+   (bauxite, 50-70%); 11.1c q2, q5 and q10 (haematite and magnetite); 11.1c q6 and q11 (carnallite gives magnesium).
