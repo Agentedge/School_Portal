@@ -42,9 +42,9 @@ fusion work of Potu Narasimha Rao and Johnson (pp. 134-135); Activity-4 and Tabl
 | C | 7 | 6.4a | Sexual reproduction, internal and external fertilisation, the male reproductive system (pp. 122-123) | 12 questions drafted |
 | C | 8 | 6.4b | The sperm and the female reproductive system: ovaries, follicles, ovulation, oviduct, uterus (p. 124) | 12 questions drafted |
 | C | 9 | 6.4c | The embryo: implantation, placenta, umbilical cord, the membranes; child birth (pp. 125-126) | 12 questions drafted |
-| D | 10 | 6.5a | Why sexual reproduction is needed (box); the flower, unisexual and bisexual (p. 127) | to do |
-| D | 11 | 6.5b | Pollination: self and cross, the Darwin box (p. 128) | to do |
-| D | 12 | 6.5c | Pollen, the ovule and embryo sac, fertilisation and double fertilisation (pp. 129-131) | to do |
+| D | 10 | 6.5a | Why sexual reproduction is needed (box); the flower, unisexual and bisexual (p. 127) | 12 questions drafted |
+| D | 11 | 6.5b | Pollination: self and cross, the Darwin box (p. 128) | 12 questions drafted |
+| D | 12 | 6.5c | Pollen, the ovule and embryo sac, fertilisation and double fertilisation (pp. 129-131) | 12 questions drafted |
 | E | 13 | 6.5d | Activity-3 seed germination and the life cycle of a flowering plant (p. 131) | to do |
 | E | 14 | 6.6a | The history of cell division: Virchow to Watson and Crick (pp. 132-134) | to do |
 | E | 15 | 6.6b | Cell division in humans: why cells divide, wound healing, cancer, the cell cycle, cell fusion (pp. 134-135) | to do |
@@ -253,3 +253,68 @@ Block C review notes (for the teacher who reads it):
 4. Questions that show each other's answers and must not share a quiz: 6.4a q4 with q10; 6.4a q3 with q12; 6.4a q2 with
    q6; 6.4a q9 with q11; 6.4b q1 and q5 with q11; 6.4b q3 with q7, q9 and q10; 6.4b q6 with q12; 6.4c q1 and q4 with q11;
    6.4c q2 with q12; 6.4c q3 with q10; 6.4c q7 with q12.
+
+## Block D briefs
+
+Textbook facts used (two passes of the reading tool on pp. 127-132, which agreed on everything below except where noted):
+- p. 127, the box on the need for sexual reproduction: asexual reproduction gives (near) copies of one parent and is more
+  efficient, as only one parent is needed and no time or energy goes into finding a mate; sexual reproduction needs two
+  parents, the offspring have characters of both, and it helps organisms develop characters that adapt them to their
+  surroundings; the box refers back to Paramoecium.
+- p. 127: about 275,000 species of flowering plants, nearly all giving seeds enclosed in fruits; from trees weighing many
+  tons to water plants about the size of a rice grain; a sal tree in the Himalayas, a giant cactus in the Sahara, an orchid
+  on a jungle tree branch (used only in the source line, not asked).
+- pp. 127-128: the reproductive parts are the stamens and carpels; unisexual flowers have only stamens or only carpels
+  (bottle gourd, papaya); bisexual flowers have both (Datura); stamen (androecium), male, male sex cells in pollen grains;
+  carpel (gynoecium), female, female sex cells in ovules inside the ovary; stigma receives pollen, style is the passage
+  (one reading: "for the pollen tube", the other: "for the male sex cells"; the questions say only "the passage down to
+  the ovary"), ovary is where the sex cells fuse to form the zygote.
+- pp. 128-129: self-pollination: pollen from the anther to the stigma of the same flower (pea, the pea family);
+  cross-pollination: pollen to the stigma of a different flower on the same plant or on another plant of the same species
+  (bottle gourd, ridged gourd, maize); birds and insects named as agents (wind and water are not named here); the sac-like
+  anthers hold the pollen, seen with a hand lens; the Darwin box: in 1876 he showed that isolated plants had the greatest
+  tendency to self-fertilise, while plants surrounded by other varieties of the same plant readily cross-fertilised.
+- p. 129, Activity-2: a few drops of water on a slide; an anther of hibiscus, tridax or marigold tapped over it; the
+  floating dots (pollen grains) seen with a hand lens and then a compound microscope; the figure shows two nuclei; pollen
+  germinates only on the stigma (both readings give "only").
+- p. 129: the ovule is egg-shaped, on a stalk on the inner side of the ovary; one, several or hundreds per ovary; the
+  embryo sac inside it holds food and water; in most flowering plants 7 cells and 8 nuclei after three mitotic divisions;
+  the central cell with two polar nuclei, three antipodals at the far end, two synergids and the egg at the micropylar end
+  where the pollen tube enters; the stigma secretes a sticky fluid of sugars that helps the pollen germinate; the pollen
+  tube carries two nuclei and bursts in the embryo sac.
+- pp. 129-131: one male nucleus fuses with the egg (zygote; fertilisation); the two polar nuclei form a fusion nucleus;
+  the second male nucleus fuses with it and starts the endosperm, a food tissue; double fertilisation occurs, as far as
+  known, only in flowering plants; the ovule grows a tough coat and becomes the seed, the ovary ripens into the fruit,
+  other parts may shrivel and fall off; in bean the cotyledons absorb and store the endosperm's food and enlarge and the
+  endosperm more or less disappears; in corn and castor the endosperm stays.
+- Not used: the incomplete sentence on anthers below the stigma (p. 128); "less complex in flowering plants than in
+  animals" and "made of gametophyte cells" (one reading only); the tube cell in the double fertilisation box (p. 131-132),
+  which reads oddly online; the labelled figures 18 to 22 (asked in words only). Activity-3 and the life cycle are Block E.
+
+Core ideas and must-knows:
+- 6.5a: what each kind of reproduction gives; unisexual and bisexual with the book's plants; stamen and carpel; the work of
+  stigma, style and ovary; sepals and petals are not reproductive parts.
+- 6.5b: self- and cross-pollination by the book's definitions (a different flower on the same plant is cross); the book's
+  plants; where pollen is held and where it must land; pollination is not fertilisation; the Darwin box.
+- 6.5c: pollen (two nuclei, germinates on the stigma); the ovule; the embryo sac's 7 cells and 8 nuclei and their places;
+  the two fusions; what becomes seed and fruit; bean against corn and castor.
+
+Named mistakes: in `batches/class10_biological_science_ch06_blockD.json` (6 or 7 per topic).
+
+Block D review notes (for the teacher who reads it):
+1. 6.5b q7 and q12 follow the book's definition, where pollen reaching a different flower on the same plant is
+   cross-pollination. Some other books call this self-pollination in effect; the solver flagged it. Check the wording on p. 128.
+2. 6.5c q1 rests on fig-19 showing two nuclei and 6.5c q2 on the word "only" (pollen germinates only on the stigma). Both
+   readings agree, but a solver noted that pollen also germinates in sugar solution in a laboratory. Check p. 129.
+3. 6.5c q8 (three mitotic divisions give 8 nuclei) is worked out by us from the book's two facts.
+4. Blind solve 36 of 36. Blind tagging 105 of 108. Changes: the unisexual/bisexual mistake narrowed and the sepals-and-
+   petals mistake widened, so 6.5a q1 D and q8 D stay with the sepals-and-petals mistake; 6.5a q12 D rewritten; 6.5c q1 A
+   changed from "Eight" to "Four"; 6.5c q2 C replaced (the water drop); four descriptions widened from the tagger's loose
+   fits (Darwin, cross-pollination between species, petals or endosperm forming the fruit, bean having no double
+   fertilisation); the right options of 6.5a q7, q8, q11, q12, 6.5b q8, 6.5c q11 and q12 shortened or the wrong ones
+   lengthened, as the solver found them give-aways. A fresh solve of the 15 changed questions agreed 15 of 15 and a fresh
+   tag check 44 of 45 (6.5a q9 C retagged to the sepals-and-petals mistake). 6.5b q8 was then rewritten twice (its stem gave
+   the answer away) and checked by a third agent: solve 1 of 1, tags 3 of 3.
+5. Questions that show each other's answers and must not share a quiz: 6.5a q2 with q12; 6.5a q4 and q7 with q10;
+   6.5a q5 and q6 with q11; 6.5b q2 with q8 and q10; 6.5b q3 and q6 with q11; 6.5b q1 with q7 and q12; 6.5c q4 with q8;
+   6.5c q7 with q10 and q11; 6.5c q2 with q10.
