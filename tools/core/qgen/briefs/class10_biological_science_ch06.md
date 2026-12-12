@@ -36,9 +36,9 @@ fusion work of Potu Narasimha Rao and Johnson (pp. 134-135); Activity-4 and Tabl
 | A | 1 | 6.1a | Why reproduction matters: Paramoecium in good and poor conditions, conjugation, how long reproduction takes, Activity-1 curd and Lactobacillus (pp. 116-117) | 12 questions drafted |
 | A | 2 | 6.1b | Asexual reproduction: fission (binary and multiple), budding in yeast, fragmentation (p. 117) | 12 questions drafted |
 | A | 3 | 6.1c | Parthenogenesis, parthenocarpy and regeneration (p. 118) | 12 questions drafted |
-| B | 4 | 6.2a | Natural vegetative propagation: leaves, stems (runners, stolons, bulbs, corms, rhizomes, tubers), roots (p. 118) | to do |
-| B | 5 | 6.2b | Artificial vegetative propagation: cutting, layering, grafting (stock and scion), the tissue culture box (pp. 119-120) | to do |
-| B | 6 | 6.3a | Spore formation: Rhizopus, sporangia, the bread activity, the temporary slide, the fern sporophyll and sori (pp. 120-122) | to do |
+| B | 4 | 6.2a | Natural vegetative propagation: leaves, stems (runners, stolons, bulbs, corms, rhizomes, tubers), roots (p. 118) | 12 questions drafted |
+| B | 5 | 6.2b | Artificial vegetative propagation: cutting, layering, grafting (stock and scion), the tissue culture box (pp. 119-120) | 12 questions drafted |
+| B | 6 | 6.3a | Spore formation: Rhizopus, sporangia, the bread activity, the temporary slide, the fern sporophyll and sori (pp. 120-122) | 12 questions drafted |
 | C | 7 | 6.4a | Sexual reproduction, internal and external fertilisation, the male reproductive system (pp. 122-123) | to do |
 | C | 8 | 6.4b | The sperm and the female reproductive system: ovaries, follicles, ovulation, oviduct, uterus (p. 124) | to do |
 | C | 9 | 6.4c | The embryo: implantation, placenta, umbilical cord, the membranes; child birth (pp. 125-126) | to do |
@@ -130,3 +130,61 @@ Block A review notes (for the teacher who reads it):
 4. Questions that show each other's answers and must not share a quiz: 6.1a q1 with q7 and q10; 6.1a q2 with q10;
    6.1a q3 with q4; 6.1a q6 with q12; 6.1a q8 with q11; 6.1b q3 with q10 and q12; 6.1b q5 with q11; 6.1c q1 with q11;
    6.1c q2 with q7, q9, q10 and q12; 6.1c q5 with q11; 6.1c q6 with q10.
+
+## Block B briefs
+
+Textbook facts used (two passes of the reading tool on pp. 118-122, which agreed on everything below; the two readings put
+the stolon examples on p. 118 and p. 119):
+- p. 118: in higher plants vegetative propagation is natural or artificial; by leaves: Bryophyllum forms small plants
+  along the leaf edges; by stems: weak aerial stems (runners and stolons) form adventitious roots when they touch the
+  ground, and the rooted part grows into an independent plant when its link with the parent breaks.
+- pp. 118-119: stolons in jasmine and strawberry; bulb, onion (Allium cepa); corm, Colocasia (printed "Colacasia");
+  rhizome, ginger; tuber, potato; by roots: Murraya, guava and Millingtonia.
+- p. 119: cutting: a piece with a bud is cut from the parent, its lower end buried in moist soil, roots in a few days
+  (rose, hibiscus); layering: a branch with at least one node bent to the ground and partly covered with moist soil, tip
+  exposed, roots form on the buried part, then it is cut from the parent (Nerium, jasmine); grafting: stock = the rooted
+  plant attached to the soil, scion = the cut stem of another plant without roots, tied with twine and covered, the two
+  grow as one; used to obtain desirable characters, improved varieties of flowers and fruits (mango, citrus, apple, rose).
+- p. 120, Do you know: cutting, layering and grafting are traditional methods (banana, pineapple, orange, grape, rose);
+  commercially they are being replaced by tissue culture: a few plant cells or tissue in a growth medium with plant
+  hormones grow into new plants, thousands in a short time.
+- pp. 120-122: whitish threads and a blackish powder on rotten fruit and bread; the powder is spores; Rhizopus makes
+  hundreds of spores inside a spore case, the sporangium, which bursts and spreads them through the air; spores landing
+  on food or soil germinate in damp, warm conditions; spore formers: Rhizopus, Mucor, a few bacteria, non-flowering
+  plants such as ferns and mosses. The bread mould activity: preservative-free bread, an hour in the open air, a plastic
+  bag, water sprinkled, sealed with some air inside, a dark warm place, mould in 2-3 days and spores in a week or more
+  (4-10 days), add water if dry, avoid opening, wash hands; not for people with mould allergies or severe asthma; mould
+  grows best in moist conditions. The slide: a drop of water, mould scraped in with a toothpick, the coverslip lowered at
+  an angle to avoid air bubbles, extra water blotted, low power first; hyphae (threads) and knob-like sporangia. The fern:
+  the spore-bearing leaf is the sporophyll; dot-like sori on its lower surface hold sporangia; a sorus is opened with a
+  needle and the spores seen with a lens.
+- Not used: the sentence that a very young scion flowers and fruits earliest (it reads oddly in both readings); the
+  book's questions on whether vegetatively grown plants are exact copies and on mushrooms (no answer printed); the
+  Millingtonia "radical buds" label.
+
+Core ideas and must-knows:
+- 6.2a: leaves, stems and roots with their example plants; the kinds of stem with their examples; how runners and
+  stolons root and become independent; natural against artificial.
+- 6.2b: the steps of cutting, layering and grafting and their examples; stock and scion; why grafting is done; what
+  tissue culture uses and gives.
+- 6.3a: what the powder and the threads are; sporangium, hyphae; damp and warm; the spore formers; the bread activity and
+  the slide steps; the fern sporophyll, sori and sporangia; the order from spore to spreading spores.
+
+Named mistakes: in `batches/class10_biological_science_ch06_blockB.json` (5, 6 and 7).
+
+Block B review notes (for the teacher who reads it):
+1. Answers worked out by us: 6.3a q10 (Rhizopus and the fern are alike in making spores inside sporangia; the book asks
+   but does not print the answer); 6.3a q12 (the order from a germinating spore to spreading spores, from the book's
+   activity timing: threads in 2-3 days, spores after a week); 6.2a q12 (jasmine is named both under stolons and under
+   layering).
+2. The book prints "Colacasia"; the questions use the usual spelling Colocasia.
+3. Blind solve 36 of 36. Blind tagging 98 of 108. Changes: the method mistake BIO-REPR-ART-METH widened to cover tissue
+   culture put in place of a traditional method, and seven options moved to it from the tissue culture, stock and scion
+   mistakes; 6.2b q12 D moved to the example mistake (widened: a plant grown by one method only); 6.3a q8 D retagged;
+   6.3a q9 A and D replaced. The solver found 6.2a q10 and q11 and 6.3a q10, q11 and q12 too easy or giving the answer
+   away; their wrong options were rebuilt to be closer to the right one. A fresh solve of the 12 changed questions agreed
+   12 of 12 and a fresh tag check 39 of 42; the three differences (6.3a q9 A and D, q11 B: drying the bread, or cold) were
+   settled by retagging two options to the steps mistake and rewriting 6.3a q9 D to name cold.
+4. Questions that show each other's answers and must not share a quiz: 6.2a q1 with q10; 6.2a q3 with q10; 6.2a q4
+   with q10; 6.2a q5 with q6 and q7; 6.2a q6 with q11 and q12; 6.2b q1 with q7; 6.2b q2 with q12; 6.2b q3 with q8;
+   6.2b q6 with q10 and q11; 6.3a q1 with q8; 6.3a q2 with q6, q9 and q11; 6.3a q5 with q10.
