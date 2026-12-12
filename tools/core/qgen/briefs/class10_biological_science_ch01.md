@@ -42,10 +42,10 @@ vomiting, indigestion, ulcers (p. 17); malnutrition, kwashiorkor, marasmus, obes
 | E | 13 | 1.6a | Mouth to oesophagus: mastication, bolus, the three salivary glands, salivary amylase (ptyalin), digestion, peristalsis (pp. 13-14) | 12 questions drafted |
 | E | 14 | 1.6b | Stomach: gastric juice, hydrochloric acid, pepsin, chyme, the pyloric sphincter (pp. 14-15) | 12 questions drafted |
 | E | 15 | 1.6c | Small intestine: duodenum, bile and emulsification, pancreatic juice, intestinal juice, Table 1 and Activity-4 (p. 15) | 12 questions drafted |
-| F | 16 | 1.6d | Absorption: villi, blood and lymph, the large intestine, defecation, roughage (p. 16) | to do |
-| F | 17 | 1.7a | Health of the alimentary canal: vomiting, indigestion, ulcers (p. 17) | to do |
-| F | 18 | 1.7b | Malnutrition: protein, calorie and protein-calorie; kwashiorkor, marasmus, obesity (pp. 17-18) | to do |
-| F | 19 | 1.7c | Vitamins: water and fat soluble; Table 2 sources and deficiency diseases (pp. 18-19) | to do |
+| F | 16 | 1.6d | Absorption: villi, blood and lymph, the large intestine, defecation, roughage (p. 16) | 12 questions drafted |
+| F | 17 | 1.7a | Health of the alimentary canal: vomiting, indigestion, ulcers (p. 17) | 12 questions drafted |
+| F | 18 | 1.7b | Malnutrition: protein, calorie and protein-calorie; kwashiorkor, marasmus, obesity (pp. 17-18) | 12 questions drafted |
+| F | 19 | 1.7c | Vitamins: water and fat soluble; Table 2 sources and deficiency diseases (pp. 18-19) | 12 questions drafted |
 
 Not used: every figure (the leaf section, the chloroplast drawing, Amoeba and Paramecium, the digestive system), which is
 asked about in words only. Watch points for later blocks: the reading tool scrambled parts of Table 2 (vitamins), so the
@@ -279,4 +279,68 @@ Block E review notes (for the teacher who reads it):
 5. Do not serve together: 1.6c q2, q3 and q10 (bile has no enzyme and emulsifies fat); 1.6a q1 and 1.6c q9 (digestion
    starts in the mouth); 1.6a q4 and q7 (salivary amylase); 1.6b q6 and q11 (pepsin gives peptones); 1.6a q12 and
    1.6b q12 and 1.6c q12 are long 'fully right' items and are best spread over different quizzes.
+
+## Block F briefs
+
+Table 2 check (done first, as asked): the reading tool was asked twice on 2026-12-12 to read Table 2 (p. 19) row by row.
+Both times the rows for riboflavin (B2), pyridoxine (B6), folic acid and biotin came back scrambled (diseases and
+symptoms in separate blocks that cannot be matched to their rows with confidence); niacin (pellagra), pantothenic acid
+and vitamin E were readable but marked uncertain. Those rows are **left out**. Only the rows read cleanly both times
+are used: thiamine (B1), cyanocobalamin (B12, its source only), ascorbic acid (C), retinol (A), calciferol (D) and
+phylloquinone (K). A teacher can add questions on the other rows from the printed page.
+
+Textbook facts used (two passes of the reading tool, which agreed):
+- p. 16: absorption is the passing of digested food from the intestine into the blood; finger-like projections
+  (villi) on the inner wall of the small intestine increase the surface area for absorption, with a network of blood
+  and lymph vessels inside; in the large intestine most of the water is taken up; the rest is expelled through the
+  anus, the last part of the canal (defecation), and still contains some proteins, fats, carbohydrates and roughage.
+  (The online text uses "microvilli" and "villi" for the same projections; the questions say villi, as Fill in the
+  blanks item 4 does.)
+- p. 17: vomiting: the peristaltic movements of the stomach and oesophagus reverse and the food is expelled; common
+  causes: overeating, especially fatty food, or something very indigestible or poisonous; a greenish, bitter vomit is
+  called 'bilious' or 'liverish'; indigestion is difficulty in digesting food, avoided by simple, well-balanced meals,
+  eating leisurely, chewing well, no violent exercise soon after eating, plenty of water and regular bowel movements;
+  stomach and duodenal ulcers are a more serious form of indigestion, more common in hurried or worried people;
+  research on peptic ulcers caused by some bacteria; fibre-rich food avoids constipation.
+- pp. 17-18: malnutrition is eating food that lacks one or more nutrients in the required amount; causes: poor
+  health, wilful starvation, lack of awareness of nutrition, socio-economic factors; protein, calorie and
+  protein-calorie malnutrition; kwashiorkor from protein deficiency (body swells as water collects between cells,
+  swollen legs, puffy face, diarrhoea, dry skin); marasmus from deficiency of both protein and calories, generally
+  after an immediate second pregnancy or repeated childbirth (lean, weak, less-developed muscles, dry skin, diarrhoea);
+  obesity from overeating and excess calories; obese children may later suffer diabetes, cardiovascular, renal and
+  gall bladder problems.
+- pp. 18-19: vitamins are organic substances, micronutrients needed in small quantities, from the diet and from
+  bacteria in the intestine; water-soluble B-complex and C, fat-soluble A, D, E and K; Table 2 rows as above (B1
+  beriberi; B12 made by bacteria in the intestine; C scurvy, slow healing of wounds; A night blindness, xerophthalmia,
+  from leafy vegetables, carrot, papaya, mango and more; D rickets, knock-knees, swollen wrists, weak bones, sun rays
+  help form it; K delay in blood clotting, from green leafy vegetables, milk, meat and egg).
+- pp. 21-23: Exercises 3, 12, 16, 17, 24; Fill in the blanks items 4 (villi) and 6 (the vitamin made by bacteria).
+
+Not used: the sentence on p. 18 about vitamins not being made in the body and deficiency being uncommon (garbled
+online); the role of roughage beyond avoiding constipation (Exercise 16 asks it, the notes give no more); the anal
+sphincter and the bacteria of the large intestine (not in the notes); the figures of kwashiorkor, marasmus, obesity and
+pellagra.
+
+Core ideas and must-knows:
+- 1.6d: absorption; villi and their surface; blood and lymph; the large intestine and water; defecation; what the
+  waste still holds; fibre and constipation; the order of the steps.
+- 1.7a: how vomiting happens and why; its common causes; bilious vomit; indigestion and the habits that avoid it;
+  ulcers, where, and who gets them; bacteria and peptic ulcers.
+- 1.7b: the meaning, causes and three types of malnutrition; kwashiorkor and marasmus, cause and signs; obesity and
+  its later risks.
+- 1.7c: what vitamins are; the two sources; water- and fat-soluble groups; the six clean rows of Table 2.
+
+Named mistakes: in `batches/class10_biological_science_ch01_blockF.json` (5 to 7 per topic).
+
+Block F review notes (for the teacher who reads it):
+1. Table 2 rows for B2, B6, folic acid, biotin, niacin, pantothenic acid and vitamin E are not used (see above).
+2. 1.7a q12 and the 1.7a ulcer questions follow p. 17 (hurried or worried people, and some bacteria). Check the
+   wording on the page.
+3. 1.7b q7 follows the book's link of marasmus to an immediate second pregnancy or repeated childbirth; check the
+   sentence on p. 18.
+4. Several right options are still the longest in their question (18 of 48, most by a few letters); a reviewer may
+   want to trim 1.7a q11, 1.7a q12, 1.7b q1 and 1.7b q12. The 'which judgement is best' questions were judged by one
+   checking agent to be easier than Hard.
+5. Do not serve together: 1.6d q1 and q2 and q10 (villi); 1.6d q4, q11 and q12 (the large intestine takes up water);
+   1.7b q2, q8, q9 and q10 (causes of kwashiorkor and marasmus); 1.7c q3 to q5, q8 and q11 (Table 2 diseases).
 
