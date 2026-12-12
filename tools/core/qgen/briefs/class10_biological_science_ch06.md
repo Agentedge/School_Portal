@@ -39,9 +39,9 @@ fusion work of Potu Narasimha Rao and Johnson (pp. 134-135); Activity-4 and Tabl
 | B | 4 | 6.2a | Natural vegetative propagation: leaves, stems (runners, stolons, bulbs, corms, rhizomes, tubers), roots (p. 118) | 12 questions drafted |
 | B | 5 | 6.2b | Artificial vegetative propagation: cutting, layering, grafting (stock and scion), the tissue culture box (pp. 119-120) | 12 questions drafted |
 | B | 6 | 6.3a | Spore formation: Rhizopus, sporangia, the bread activity, the temporary slide, the fern sporophyll and sori (pp. 120-122) | 12 questions drafted |
-| C | 7 | 6.4a | Sexual reproduction, internal and external fertilisation, the male reproductive system (pp. 122-123) | to do |
-| C | 8 | 6.4b | The sperm and the female reproductive system: ovaries, follicles, ovulation, oviduct, uterus (p. 124) | to do |
-| C | 9 | 6.4c | The embryo: implantation, placenta, umbilical cord, the membranes; child birth (pp. 125-126) | to do |
+| C | 7 | 6.4a | Sexual reproduction, internal and external fertilisation, the male reproductive system (pp. 122-123) | 12 questions drafted |
+| C | 8 | 6.4b | The sperm and the female reproductive system: ovaries, follicles, ovulation, oviduct, uterus (p. 124) | 12 questions drafted |
+| C | 9 | 6.4c | The embryo: implantation, placenta, umbilical cord, the membranes; child birth (pp. 125-126) | 12 questions drafted |
 | D | 10 | 6.5a | Why sexual reproduction is needed (box); the flower, unisexual and bisexual (p. 127) | to do |
 | D | 11 | 6.5b | Pollination: self and cross, the Darwin box (p. 128) | to do |
 | D | 12 | 6.5c | Pollen, the ovule and embryo sac, fertilisation and double fertilisation (pp. 129-131) | to do |
@@ -59,7 +59,8 @@ Watch points for later blocks (from the outline readings, to be checked on the p
   parthenogenesis part and reads oddly out of context (it seems to be about bees). Block A did not use it; a later block
   should not either unless a reading makes its meaning clear.
 - p. 118: one reading names Spirogyra as an example of parthenogenesis, the other does not. Not used.
-- p. 123: a temperature in the scrotum part comes out as "2-2.5 [symbol missing] C". Read again before asking it.
+- p. 123: a temperature in the scrotum part comes out as "2-2.5 [symbol missing] C" in both readings; Block C reads it as
+  2 to 2.5 degrees Celsius below body temperature (6.4a q6). A teacher should check the page.
 - p. 136: Table-1 (the stages of mitosis) comes out with its row numbers out of order. Block F must read it at least
   twice and ask only the order of events that agrees in both readings and with the page.
 - Figures 13, 14, 18, 20 and 22 are labelled diagrams. Ask about them in words only; a question that needs the picture is
@@ -188,3 +189,67 @@ Block B review notes (for the teacher who reads it):
 4. Questions that show each other's answers and must not share a quiz: 6.2a q1 with q10; 6.2a q3 with q10; 6.2a q4
    with q10; 6.2a q5 with q6 and q7; 6.2a q6 with q11 and q12; 6.2b q1 with q7; 6.2b q2 with q12; 6.2b q3 with q8;
    6.2b q6 with q10 and q11; 6.3a q1 with q8; 6.3a q2 with q6, q9 and q11; 6.3a q5 with q10.
+
+## Block C briefs
+
+Textbook facts used (two passes of the reading tool on pp. 122-126, which agreed on everything below; they placed some
+facts one page apart, so pages are given as ranges):
+- p. 122: sexual reproduction fuses gametes at fertilisation; external fertilisation, outside the body, is common in
+  aquatic animals such as most fishes and amphibians: the female lays many eggs in water and the male releases millions
+  of sperm on them; much depends on chance, so very large numbers are needed; internal fertilisation, inside the female,
+  in land animals.
+- pp. 123-124: the testes lie outside the abdominal cavity in the scrotum, which keeps them 2-2.5 degrees Celsius (the
+  degree sign is lost online) cooler than body temperature, as sperm formation needs; sperm are made in the seminiferous
+  tubules by meiosis, in hundreds of millions; testosterone is made in the testes; vasa efferentia carry sperm to the
+  epididymis, which stores them; the path: seminiferous tubules, vasa efferentia, epididymis, vas deferens, ejaculatory
+  duct, urethra; seminal vesicles make seminal fluid, the sperm's energy source; the prostate's fluid is part of semen and
+  nourishes sperm; Cowper's glands' secretion neutralises acidity in the urethra walls; the urethra carries both urine and
+  sperm; semen = seminal plasma (the fluids of the three glands) plus sperm; ejaculation; for normal fertility about 60% of
+  sperm should have normal shape and size and about 40% vigorous motility; sperm from about age 13-14.
+- p. 124: the sperm: acrosome (helps it get into the ovum), nucleus in the head (the male nucleus that fuses with the
+  female nucleus), neck, middle piece with mitochondria (energy for movement), tail (moves it forward); the female system:
+  a pair of ovaries in the abdominal cavity, a pair of fallopian tubes (oviducts), the uterus and the vagina; ova develop
+  in follicles (Graafian follicles); ovulation: the mature follicle bursts at the ovary's surface and releases the ovum;
+  fertilisation usually happens in the fallopian tube.
+- pp. 124-125: the zygote divides by mitosis while moving down the tube and is a solid ball of cells by the time it
+  reaches the uterus; the uterus is inverted pear-shaped and its inner lining is the endometrium, which thickens to be
+  ready for an embryo, breaks down and leaves as menstrual fluid without fertilisation, and stays thick to support the
+  embryo after it; implantation: the embryo sinks into the soft lining of the uterus.
+- pp. 125-126: four membranes, chorion, amnion, allantois and yolk sac; the chorion's finger-like projections and the
+  uterine tissue form the placenta, of cells from both, at about 12 weeks; the bloods do not flow into each other; thin
+  membranes let oxygen, carbon dioxide, food and wastes pass, mainly by diffusion; the amnion's fluid keeps the embryo
+  moist and protects it from minor injury; the allantois forms the umbilical cord with the blood vessels between embryo
+  and placenta; the yolk sac has no specific function in placental mammals; a foetus from the third month; gestation
+  about 9 months or 280 days.
+- p. 126: the head usually turns down towards the cervix; feet first is harder; labour is the rhythmic contraction and
+  relaxation of the uterus muscles; the amnion usually breaks and its fluid comes out; stronger contractions push the
+  baby out through the vagina; the cord is tied and cut, the stump falls off in a few days, the navel marks it; the
+  placenta is then pushed out (the afterbirth); colostrum, watery and yellowish, gathers in the mammary glands near the
+  end of pregnancy, is the only secretion for the first few days and helps develop the baby's immune system.
+- Not used: the garbled sentence on the ovum's second meiotic division and on how the yolk sac, amnion and allantois
+  join; the stage numbers of fig-16; the labelled figures 13(a), 13(b), 14 and 15 (asked in words only).
+
+Core ideas and must-knows:
+- 6.4a: external against internal fertilisation; where the testes lie and why; the path of sperm; the three glands and
+  their work; semen; the fertility figures.
+- 6.4b: the parts of the sperm and their work; the parts of the female system; ovulation; where fertilisation and
+  implantation happen; the order from fertilisation to implantation; the endometrium with and without fertilisation.
+- 6.4c: the four membranes; the placenta and how exchange happens; the times (12 weeks, third month, 9 months or 280
+  days); the order of birth; afterbirth, navel, labour; colostrum.
+
+Named mistakes: in `batches/class10_biological_science_ch06_blockC.json` (6 per topic).
+
+Block C review notes (for the teacher who reads it):
+1. This block covers the human reproductive system. The questions keep to the book's words and its level; a teacher
+   should still read them for tone before they reach students.
+2. 6.4a q6 rests on "2 to 2.5 degrees Celsius" (the sign is lost online) and 6.4a q8 on the book's 60 and 40 percent;
+   check both on p. 123-124. 6.4a q8 (a 70 and 30 percent report) is worked out by us from those figures.
+3. Blind solve 36 of 36. Blind tagging 100 of 108. Changes: 6.4a q7 B, 6.4b q4 D and 6.4c q12 C replaced (no named
+   mistake led to them); the endometrium mistake widened to cover the name given to another part, and two options moved
+   to it; three options retagged between the colostrum, term and membrane mistakes; 6.4b q7 rewritten (it repeated q2);
+   the wrong options of 6.4a q11, 6.4b q10, 6.4c q9 and q11 rebuilt (the solver found them too easy). A fresh solve of the
+   11 changed questions agreed 11 of 11 and a fresh tag check 29 of 33; the four differences were settled by widening the
+   order mistake (division before fertilisation) and the placenta mistake, and retagging three options.
+4. Questions that show each other's answers and must not share a quiz: 6.4a q4 with q10; 6.4a q3 with q12; 6.4a q2 with
+   q6; 6.4a q9 with q11; 6.4b q1 and q5 with q11; 6.4b q3 with q7, q9 and q10; 6.4b q6 with q12; 6.4c q1 and q4 with q11;
+   6.4c q2 with q12; 6.4c q3 with q10; 6.4c q7 with q12.
