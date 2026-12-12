@@ -31,9 +31,9 @@ experiment (pp. 67-68); key words, summary and exercises (pp. 68-72); annexures 
 | A | 1 | 3.1a | Why a transport system is needed: materials to every part, distances, diffusion and osmosis too slow in large bodies, the circulatory system (pp. 48, 62) | 12 questions drafted |
 | A | 2 | 3.1b | The pulse: Activity-1 and Activity-2, at rest and after jogging, fear and excitement, the matchstick, what the pulse shows (pp. 48-49) | 12 questions drafted |
 | A | 3 | 3.1c | The stethoscope: Laennec (1816), the paper and bamboo tubes; Activity-3, heartbeat and pulse compared (p. 50) | 12 questions drafted |
-| B | 4 | 3.2a | The heart from outside: the lab activity, shape, pericardium and its fluid, grooves, coronary vessels (pp. 50-51) | to do |
-| B | 5 | 3.2b | The chambers of the heart: two atria and two ventricles, wall thickness, septa, apertures (pp. 51-53) | to do |
-| B | 6 | 3.2c | Vessels and valves of the heart: aorta, pulmonary artery and veins, venae cavae, tricuspid, bicuspid and semilunar valves, which side does what (pp. 52-53) | to do |
+| B | 4 | 3.2a | The heart from outside: the lab activity, shape, pericardium and its fluid, grooves, coronary vessels (pp. 50-51) | 12 questions drafted |
+| B | 5 | 3.2b | The chambers of the heart: two atria and two ventricles, wall thickness, septa, apertures (pp. 51-53) | 12 questions drafted |
+| B | 6 | 3.2c | Vessels and valves of the heart: aorta, pulmonary artery and veins, venae cavae, tricuspid, bicuspid and semilunar valves, which side does what (pp. 52-53) | 12 questions drafted |
 | C | 7 | 3.3a | The history of circulation: Fabrici's valves (1574), Harvey's experiments and double circulation, Malpighi's capillaries (1661) (pp. 54-55) | to do |
 | C | 8 | 3.3b | The tourniquet activity and Activity-4: veins bulging, valves in veins (pp. 56-57) | to do |
 | C | 9 | 3.3c | Arteries, veins and capillaries compared: walls, valves, pressure, direction, the blood they carry, Table 3 (pp. 57-58) | to do |
@@ -60,7 +60,9 @@ Watch points for later blocks (from the first reading, to be checked on the page
   "Brownian movement"; check the wording before Block E.
 - Exercises: Multiple choice item 1 came back with its options out of order and item 2 with its fourth option garbled;
   do not copy their options.
-- The 'first reading' gave the outer heart as wider at the front ("anterior"); check before Block B.
+- p. 53: the book says the left atrium and left ventricle are smaller than the right ones (both readings); not asked.
+- p. 53: the book lists the inferior vena cava as bringing blood from the posterior parts, "hands, legs etc."; no question
+  puts the hands with either vena cava.
 
 ## Block A briefs
 
@@ -114,3 +116,55 @@ Block A review notes (for the teacher who reads it):
    q7 and q9; 3.1c q3 with q10.
 5. In 3.1a q12, 3.1b q12 and 3.1c q12 ("which judgement is best") the correct option is the only one built on a true
    fact, so a careful student can answer by elimination. Kept, as in Chapters 1 and 2.
+
+## Block B briefs
+
+Textbook facts used (two passes of the reading tool on pp. 50-54, which agreed, and the summary and Exercise 13 on pp.
+69-71):
+- pp. 50-51, lab activity: aim, to observe the internal structure of a mammalian heart; a fresh sheep or goat heart from
+  a butcher (mammalian hearts share the same basic structure); soda straws, used pen refills, a blade or scalpel, a
+  tray, a jug of water, dissection scissors, forceps; the heart washed before class so the blood drains from the
+  chambers; soda straws inserted into the stumps of the vessels; the figures to be used if no heart is available;
+  questions: how many layers cover it, its shape, how many vessel stumps, which end is broader, the coronary vessels.
+- p. 52: the heart laid with the large arch-like tube up (the ventral side) and cut open with a blade; questions on the
+  wall thickness, the number and size of the chambers, how they are joined and separated, the white structures below.
+- pp. 52-53: pear-shaped and triangular in outline, broader at the anterior end and narrower at the posterior end; a
+  two-layered pericardium with pericardial fluid between that protects the heart from shocks; grooves divide it into
+  four parts, two upper atria (auricles) and two lower ventricles; coronary vessels supply blood to the heart muscle;
+  ventricle walls relatively thicker than atrial walls; the atria and the ventricles are separated by muscular septa;
+  the openings between atria and ventricles are guarded by valves.
+- pp. 53-54: superior vena cava (precaval) from the head and neck and inferior vena cava (postcaval) from the posterior
+  parts open into the right atrium; pulmonary veins from the lungs into the left atrium; the aorta, the largest artery,
+  from the upper part of the left ventricle with oxygenated blood to the body; the pulmonary artery from the upper part
+  of the right ventricle with deoxygenated blood to the lungs; arteries thick-walled, carrying blood away from the
+  heart; veins thinner, carrying blood to it; tricuspid valve between the right atrium and ventricle; bicuspid (mitral)
+  between the left atrium and ventricle; pulmonary valves at the pulmonary artery and systemic valves at the aorta (the
+  figure labels a semilunar valve in the pulmonary artery).
+- pp. 69-71: interatrial septum between the atria, interventricular septum between the ventricles, an atrio-ventricular
+  aperture joining each atrium to the ventricle of its side, guarded by a valve; the right side receives blood from the
+  body and pumps it to the lungs, the left side receives blood from the lungs and pumps it to the body; arteries carry
+  oxygenated blood except the pulmonary artery, veins deoxygenated blood except the pulmonary veins; Exercise 13: a
+  valve closes an aperture and allows one-way movement.
+
+Core ideas and must-knows:
+- 3.2a: why a sheep or goat heart; washing and the straws; the shape and the broad anterior end; two pericardial layers
+  and the fluid against shocks; four parts made by grooves; coronary vessels feed the heart muscle.
+- 3.2b: four chambers, atria above and ventricles below; ventricles thicker; the two septa by name; the aperture on each
+  side and its valve; right side body-to-lungs, left side lungs-to-body.
+- 3.2c: each vessel's chamber, source or destination and blood; arteries away, veins to; the two pulmonary exceptions;
+  tricuspid right, bicuspid (mitral) left; pulmonary and systemic valves; valves allow one-way flow.
+
+Named mistakes: in `batches/class10_biological_science_ch03_blockB.json` (5 or 6 per topic).
+
+Block B review notes (for the teacher who reads it):
+1. The book's sentence that the left-side chambers are smaller than the right-side ones (p. 53) is not asked; it reads
+   oddly beside the usual teaching that the left ventricle has the thickest wall. A teacher should check it on the page.
+2. The book puts "hands, legs etc." with the inferior vena cava (p. 53). No question asks about the hands; 3.2c q5 offers
+   "the legs and the lower body" as a wrong option for the superior vena cava.
+3. 3.2a q6 (why a sheep or goat heart) and q7 (why it is washed) rest on the lab activity's own sentences; 3.2a q10 asks
+   what supplies the heart muscle, which is also q4: they must not share a quiz.
+4. 3.2c q11 A (the pulmonary vein on the way to the lungs) is tagged as swapping the direction of veins; a checking
+   agent saw it as mixing up the pulmonary artery and vein. Both fit; kept.
+5. Questions that show each other's answers and must not share a quiz: 3.2a q4 with q10; 3.2a q1 and q2 with q11; 3.2b
+   q6 and q7 with q11 and q12; 3.2b q2 and q3 with q9; 3.2c q4 and q5 with q11; 3.2c q6 and q7 with q9 and q10. In 3.2b
+   q10 the right set is the only one with every part right, as in earlier blocks.
