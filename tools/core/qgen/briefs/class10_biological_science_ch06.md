@@ -50,9 +50,9 @@ fusion work of Potu Narasimha Rao and Johnson (pp. 134-135); Activity-4 and Tabl
 | E | 15 | 6.6b | Cell division in humans: why cells divide, wound healing, cancer, the cell cycle, cell fusion (pp. 134-135) | 12 questions drafted |
 | F | 16 | 6.6c | Mitosis: Activity-4, the stages in Table-1 (pp. 135-136) | 12 questions drafted |
 | F | 17 | 6.6d | Meiosis: reduction division, four haploid cells, mitosis against meiosis (p. 136) | 12 questions drafted |
-| G | 18 | 6.7a | Reproductive health: STDs and AIDS (pp. 137-138) | to do |
-| G | 19 | 6.7b | Birth control methods (pp. 138-139) | to do |
-| G | 20 | 6.7c | Fighting social ills: teenage motherhood, child marriage, female foeticide (pp. 139-140) | to do |
+| G | 18 | 6.7a | Reproductive health: STDs and AIDS (pp. 137-138) | 12 questions drafted |
+| G | 19 | 6.7b | Birth control methods (pp. 138-139) | 12 questions drafted |
+| G | 20 | 6.7c | Fighting social ills: teenage motherhood, child marriage, female foeticide (pp. 139-140) | 12 questions drafted |
 
 Watch points for later blocks (from the outline readings, to be checked on the page before use):
 - p. 118: one sentence (sperm cells develop by mitosis in the male and ova by meiosis in the female) sits in the
@@ -435,3 +435,67 @@ Block F review notes (for the teacher who reads it):
 4. Questions that show each other's answers and must not share a quiz: 6.6c q6 with q7, q9 and q11; 6.6c q2 and q3 with q10;
    6.6c q4 with q12; 6.6c q5 with q9; 6.6d q2 and q5 with q7, q11 and q12; 6.6d q4 with q7 and q9; 6.6d q6 with q11;
    6.6d q8 with q12; 6.6d q3 with q8 and q12.
+
+## Block G briefs
+
+Textbook facts used (two passes of the reading tool on pp. 137-140 and a third on the summary, pp. 140-141, which agreed on
+everything below except where noted):
+- p. 137: young people face pressures: friends to join many activities, families to marry and have children, government and
+  voluntary organisations to avoid having children; making right choices matters. Sexually transmitted diseases: gonorrhoea
+  and syphilis (bacteria) and AIDS (virus), Acquired Immuno Deficiency Syndrome; spread by unsafe sexual contact, infected
+  devices, infected blood transfusion and from mother to child. Fig-31: AIDS Day, 1 December, the red ribbon.
+- p. 138: factors in the spread of HIV: illiteracy, poor health, unemployment, migration, non-traditional sex practices,
+  unethical contacts and trafficking; Anti Retroviral Therapy (ART) centres supply medicine to HIV patients; ASHA (Accredited
+  Social Health Activist) and the Red Ribbon Express spread awareness of the risks and symptoms; the activity (invite a local
+  health worker) and the question on social discrimination against AIDS patients; prevention: avoid sex with unknown or
+  multiple partners, contraceptives are available but ethical and healthy life practices are better, see a qualified doctor
+  early and complete the treatment.
+- pp. 138-139: contraception is preventing pregnancy by preventing fertilisation; any device or drug that does this is a
+  contraceptive; either partner can use a method; barrier devices (condom, diaphragm or cap) stop sperm reaching the ovum and
+  also protect against (some) STDs, and no other method does; chemical methods: pills, taken orally or placed in the vagina,
+  with hormones that stop the ovaries releasing ova; the copper-T and loop are very effective against pregnancy but give no
+  STD protection; vasectomy: a small part of the vas deferens removed and the ends tied; tubectomy: a small part of the
+  oviducts (fallopian tubes) removed and tied.
+- pp. 139-140: childbirth needs physical and mental maturity; a girl is ready only after 18; girls below 18 should not marry;
+  illiteracy, poverty and superstitions are the main reasons for early marriage; "according to the department of family
+  welfare 21% of teenage mothers die during delivery"; malnutrition; female foeticide is causing a declining sex ratio in
+  some sections of society; the government has laws banning the determination of foetal sex; "in spite of laws it's a social
+  responsibility of us to prevent female foeticide"; the question why doctors are prohibited from sex determination by
+  ultrasound.
+- p. 141, What we have learnt: "There is no cure for AIDS. Prevention is the only way to avoid it"; "Determination of sex
+  before birth is illegal"; "Stop female foeticide".
+- Not used: every HIV figure on p. 138 (24 lakh, 2011-12, the percentages, "one in every 300 adults", which state is
+  highest): both readings say they are scrambled online; the "male pills ... called spermicides" sentence, which does not
+  agree with the hormone description just before it; the diaphragm as STD protection (the questions say "barrier methods,
+  such as the condom"); the list of careers for the girl child (garbled at the end); the strain of pregnancy on body and
+  mind (one reading only).
+
+Core ideas and must-knows:
+- 6.7a: the three STDs and their causes; the full form of AIDS; the four routes; AIDS Day; ART against ASHA and the Red
+  Ribbon Express; the factors; prevention, and no cure.
+- 6.7b: the meaning of contraception; the four groups and their examples; how barriers and pills work; only barriers protect
+  against STDs; vasectomy and tubectomy; either partner.
+- 6.7c: the pressures and their sources; 18 years; the causes of child marriage; why teenage motherhood is risky and the 21
+  percent figure; female foeticide and the falling sex ratio; the law and the social responsibility.
+
+Named mistakes: in `batches/class10_biological_science_ch06_blockG.json` (6 or 7 per topic).
+
+Block G review notes (for the teacher who reads it):
+1. This block is reproductive health. The questions keep to the book's words; a teacher should read them for tone before
+   they reach students. Wrong options that could hurt (stigma against classmates with HIV, doubts about vaccination, a
+   foetus "only if a girl") were replaced after the first check.
+2. Check on p. 138 that the book counts the diaphragm with the condom as protecting against STDs; a solver noted that the
+   diaphragm protects little. The questions name only "barrier methods, such as the condom".
+3. 6.7a q12 and 6.7c q9 are worked out by us from the book's facts (what screening blood blocks; why the ultrasound ban
+   exists). 6.7a q8 ('Migration') can be got by ruling out the others; a teacher may want closer wrong options.
+4. Blind solve 36 of 36. Blind tagging 104 of 108: 6.7b q10 C kept with the "how it works" mistake, widened to cover giving
+   the copper-T the pills' way of working; 6.7c q6 D and q7 D replaced (no named mistake led to them); 6.7c q8 C moved to the
+   law mistake. From the solver's notes: 6.7a q3 no longer refers to fig-31, 6.7a q12 asks for one route left open, 6.7b q3
+   asks for the kind of method, 6.7b q10 and q12 now ask "which reply fits", the ages in 6.7c q1 sorted, and the wrong
+   options of 6.7a q8, q10, q11, 6.7c q10 and q12 changed. A fresh agent solved the 14 changed questions 14 of 14 and tagged 42
+   of 42; one more option (6.7c q8 B) was then replaced for tone and checked once more (1 of 1; 2 of 3). Kept with a reason:
+   6.7c q8 C ("tell them, as this will help the sex ratio") stays with the law mistake; it also misreads the sex ratio, and
+   checkers split between the two.
+5. Questions that show each other's answers and must not share a quiz: 6.7a q1 with q6 and q10; 6.7a q4 with q7 and q12;
+   6.7a q5 with q9 and q10; 6.7b q2 with q8 and q11; 6.7b q3 with q7 and q10; 6.7b q1 with q12; 6.7b q5 with q9 and q10;
+   6.7c q1 with q6 and q10; 6.7c q4 with q8, q9 and q12; 6.7c q3 with q9 and q11.
