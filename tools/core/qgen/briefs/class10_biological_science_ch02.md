@@ -41,9 +41,9 @@ exercises (pp. 43-46).
 | D | 10 | 2.5a | Cellular respiration: aerobic and anaerobic, cytoplasm and mitochondria, ATP (pp. 33-34) | 12 questions drafted |
 | D | 11 | 2.5b | The breakdown of glucose: pyruvate, yeast and Lactobacillus, lactic acid in vigorous exercise (pp. 34-36) | 12 questions drafted |
 | D | 12 | 2.5c | The yeast lab activity and fermentation (pp. 36-37) | 12 questions drafted |
-| E | 13 | 2.6a | Respiration and combustion: Lavoisier (1783), Activity-2, why cells do not burn (p. 38) | to do |
-| E | 14 | 2.7a | Gas exchange in other animals: body surface, tracheae, gills, skin, lungs (p. 39) | to do |
-| E | 15 | 2.8a | Respiration in plants: stomata, lenticels, roots, mangroves, air spaces (p. 40) | to do |
+| E | 13 | 2.6a | Respiration and combustion: Lavoisier (1783), Activity-2, why cells do not burn (p. 38) | 12 questions drafted |
+| E | 14 | 2.7a | Gas exchange in other animals: body surface, tracheae, gills, skin, lungs (p. 39) | 12 questions drafted |
+| E | 15 | 2.8a | Respiration in plants: stomata, lenticels, roots, mangroves, air spaces (p. 40) | 12 questions drafted |
 | F | 16 | 2.8b | Activity-3 and Activity-4: sprouts give out carbon dioxide and heat (pp. 41-42) | to do |
 | F | 17 | 2.8c | Photosynthesis and respiration compared: anabolic and catabolic, day and night (pp. 42-43) | to do |
 
@@ -277,4 +277,56 @@ Block D review notes (for the teacher who reads it):
    ethanol and carbon dioxide); 2.5b q5 with q10 and q12; 2.5c q1 and q2 with q10 and q12. In 2.5a q11 and 2.5b q11
    ("which set is fully right") the right set shares most parts with the others, as in earlier blocks. In 2.5c q11 the
    right option is the only careful, hedged one.
+
+## Block E briefs
+
+Textbook facts used (two passes of the reading tool on pp. 38-41, which agreed, and one pass on pp. 43-46):
+- p. 38: Lavoisier wrote in 1783 that respiration is a combustion process, "a very slow process", oxygen combining with
+  carbon and also with hydrogen; Robinson held that respiration is a kind of combustion and the source of body heat.
+- p. 38, Activity-2: glucose in a test tube, heated over a flame, a delivery tube to lime water; questions: does it melt,
+  what happens if you heat for some more time. No result is printed.
+- pp. 38-39: burning glucose gives carbon dioxide, water and energy as heat, the same products as respiration; but (1)
+  burning needs a high temperature, and if this happened in cells all the cells would burn; (2) once burning starts it
+  is hard to stop, while cells control the breakdown; (3) water normally stops combustion, yet cells hold a lot of water
+  and respiration goes on ("What can you conclude from this?"). Summary (p. 44): respiration is not essentially
+  combustion. Exercises 1(c) and 18.
+- p. 39: heat is lost from the body surface, so it must be produced continuously; in vigorous activity respiration
+  speeds up and more heat is produced; Think and discuss: is the rate of heat production always the same?
+- pp. 39-40: Amoeba, Hydra, planarians, roundworms and earthworms exchange gases directly through the body surface by
+  diffusion; insects (cockroach, grasshopper) have tracheae branching into tracheoles that carry air to the tissues;
+  fish have gills (branchiae): the mouth opens and its floor lowers to draw water in, then the mouth closes and the floor
+  rises to push water over the gill lamellae; the frog has cutaneous (skin), pulmonary (lungs) and buccopharyngeal
+  (mouth and throat) respiration; reptiles, birds and mammals use lungs; "Ask your teacher how crocodiles and dolphins
+  respire" (not asked). Exercise 19.
+- pp. 40-41: plants exchange gases through stomata (mainly in leaves), lenticels on stems and the surface of roots; the
+  air spaces between cells form a network, "very large in the leaves, much smaller in other parts"; oxygen dissolves in
+  the water lining them and passes through the cell walls into the cytoplasm; carbon dioxide diffuses out the same way;
+  each gas moves down its gradient; roots take oxygen from the air spaces between soil particles, through lenticels or
+  root hair surfaces; plants of waterlogged soil cannot get oxygen from it and have larger air spaces and usually hollow
+  stems; mangroves take in oxygen through roots above the soil. Fill in the blanks 4 (lenticels, stem) and 5 (mangroves,
+  breathing roots); Exercise 14 (Raju: stems also respire). One sentence on p. 40 about orchids is garbled and not used.
+
+Core ideas and must-knows:
+- 2.6a: Lavoisier (1783, very slow combustion) and Robinson (body heat); the same products; the three differences and
+  the conclusion that respiration is not simply combustion; heat lost from the surface and made all the time, faster in
+  vigorous activity.
+- 2.7a: the body surface, tracheae and tracheoles, gills and the fish's pumping, the frog's three ways, lungs.
+- 2.8a: stomata, lenticels and roots; the air spaces; oxygen dissolving and diffusing; the direction of the gases; roots
+  and soil air; waterlogged plants and mangroves; stems respire too.
+
+Named mistakes: in `batches/class10_biological_science_ch02_blockE.json` (7 per topic).
+
+Block E review notes (for the teacher who reads it):
+1. 2.6a q2 rests on the name Robinson as printed on p. 38 (two readings agree); a checking agent did not know the name.
+   Check it on the page.
+2. 2.6a q12 (the lime water turns milky in Activity-2) and 2.6a q11 (heat is still lost while running) are our answers;
+   the book prints no result for Activity-2.
+3. 2.7a covers only what p. 39 prints: no operculum, no tadpole gills, no crocodiles or dolphins. A checking agent noted
+   that some fish keep water moving by swimming with the mouth open; 2.7a q12 says "mouth shut" to avoid this.
+4. 2.8a q2 follows Fill in the blanks item 4 (lenticels, stem); the book also says roots take oxygen through lenticels
+   or root hair surfaces, so "mainly" may be wanted in class.
+5. Questions that show each other's answers and must not share a quiz: 2.6a q1 with q2 and q10; 2.6a q9 with q10;
+   2.6a q3 with q9 and q12; 2.6a q5 with q11; 2.6a q8 with q11; 2.7a q4 and q5 with q11; 2.7a q1, q2, q3 and q9 with
+   q8 and q10; 2.7a q7 with q12; 2.8a q3 with q10; 2.8a q2 with q7 and q11; 2.8a q1 and q4 with q12. In 2.6a q9, q10,
+   2.7a q10 and 2.8a q12 the right option shares most parts with the others or is the fullest one.
 
