@@ -36,9 +36,9 @@ death" (p. 93).
 | C | 7 | 4.4a | Ureters, urinary bladder, urethra and micturition (pp. 81-82) | 12 questions drafted |
 | C | 8 | 4.4b | The composition of urine: water, organic and inorganic parts, urochrome, pH, daily amount (pp. 82-83) | 12 questions drafted |
 | C | 9 | 4.5a | Kidney failure and dialysis: uremia, the dialyser, heparin, the dialysing fluid (p. 83) | 12 questions drafted |
-| D | 10 | 4.5b | Kidney transplantation and organ donation: the first transplants, donors, the annexure (pp. 84, 93) | to do |
-| D | 11 | 4.6a | Other excretory organs in man: lungs, skin, liver, large intestine, saliva and tears (p. 85) | to do |
-| D | 12 | 4.7a | Excretion in other organisms: Table-4, the contractile vacuole (p. 85) | to do |
+| D | 10 | 4.5b | Kidney transplantation and organ donation: the first transplants, donors, the annexure (pp. 84, 93) | 12 questions drafted |
+| D | 11 | 4.6a | Other excretory organs in man: lungs, skin, liver, large intestine, saliva and tears (p. 85) | 12 questions drafted |
+| D | 12 | 4.7a | Excretion in other organisms: Table-4, the contractile vacuole (p. 85) | 12 questions drafted |
 | E | 13 | 4.8a | Excretion in plants: no excretory organs, storing and shedding wastes, oxygen, raphides (p. 86) | to do |
 | E | 14 | 4.8b | Primary and secondary metabolites; alkaloids and their uses, Table-5 (p. 87) | to do |
 | E | 15 | 4.8c | Tannins, resins, gums and latex (pp. 87-88) | to do |
@@ -255,3 +255,82 @@ Block C review notes (for the teacher who reads it):
    4.4b q6 with q10; 4.5a q2 with q11; 4.5a q6 with q9 and q12; 4.5a q4 with q1.
 7. In 4.4a q12, 4.4b q12 and 4.5a q12 ("which judgement is best") the correct option is the only one built on a true
    fact, so a careful student can answer by elimination. Kept, as in Blocks A and B.
+
+## Block D briefs
+
+Textbook facts used (two readings of pp. 83-86, which agreed on everything below, and two of pp. 89-93):
+- p. 84: the best long term solution for kidney failure is kidney transplantation (the summary on p. 90 calls it a
+  permanent solution); a functioning kidney is taken from a donor, preferably a close relative; the kidney must be a
+  good match to the body, to lessen the chance of rejection; modern clinical procedures have raised the success rate;
+  organs are collected from brain dead patients and transplanted (see the annexure); the book asks, without answering,
+  where the new kidney is fixed, what happens to the failed kidneys and whether a donor can live normally with one.
+- p. 84, Do you know: the first kidney transplantation was between identical twins in 1954 (a surgeon at Washington,
+  USA); in India the first was on 1 December 1971 at Christian Medical College, Vellore, Tamil Nadu.
+- p. 93, annexure "We can live even after death" (a news report, Hyderabad, 20 June 2013): an 18-year-old in an accident
+  was declared brain dead by the neurosurgeons at NIMS; his father gave consent through the Jeevandan counsellors; the
+  kidneys, two heart valves and the liver were sent for transplantation; at least 25 patients per hospital wait for
+  kidney donors; 10-100 people meet with accidents every day in the State; organs collected in time from one brain dead
+  patient can save at least 5 lives; in Hyderabad transplantation is done in two government hospitals (NIMS and
+  Osmania) and more than 10 corporate hospitals; kidney, liver, heart, lungs, pancreas, skin, bone, intestines and eye
+  (cornea) can be transplanted; transplanting organs from brain dead patients to another is cadaver transplantation;
+  donors and patients must register at transplantation hospitals; hospital staff are not informing about brain dead
+  patients.
+- pp. 84-85, "Other pathways of excretion (accessory excretory organs)": lungs, skin and liver have their own specific
+  functions and excrete as a secondary function; the lungs remove carbon dioxide and water; the skin has many sweat
+  glands richly supplied with blood capillaries, from which they take sweat and some metabolic wastes, and sends out
+  plenty of water and a small amount of salts; sebaceous glands eliminate sebum (waxes, sterols, hydrocarbons and fatty
+  acids); the liver makes the bile pigments bilirubin, biliverdin and urochrome, wastes of the haemoglobin of dead red
+  blood cells; red blood cells live 120 days and are destroyed in the liver; urochrome leaves in urine, biliverdin and
+  bilirubin in bile; the liver also takes part in urea formation; excess salts of calcium, magnesium and iron are
+  excreted by the epithelial cells of the colon; small amounts of nitrogenous wastes leave in saliva and tears.
+- p. 85, Table-4 (the two columns come out online as two lists of nine; both readings matched them by position):
+  Protozoa, simple diffusion from the body surface into the surrounding water; Porifera and coelenterates, water bathes
+  almost all their cells; Platyhelminthes, flame cells; Nematoda, renette cells; Annelids, nephridia; Arthropoda, green
+  glands and Malpighian tubules; Mollusca, meta nephridia; Echinodermata, water vascular system; Reptiles, Aves and
+  Mammals, kidneys.
+- p. 85: specific excretory organs are absent in unicellular organisms; fresh water organisms such as Amoeba and
+  Paramoecium have an osmoregulatory organelle, the contractile vacuole, that collects water and waste, swells, reaches
+  the surface and bursts to release its content outside.
+- p. 86: the first excretory structures, in flatworms (Platyhelminthes), are the flame cells.
+- pp. 90-92, exercises: how Amoeba excretes; the excretory organ of the cockroach (options Malpighian tubules,
+  raphides, ureters, nephridia); Malpighian tubes are the excretory organs of (earthworm, house fly, flat worm, hen);
+  who performed the first kidney transplantation (blank); brain death and slogans on organ donation (open answers).
+
+Core ideas and must-knows:
+- 4.5b: transplantation as the best long term solution; a close relative and a good match against rejection; the two
+  first transplants; brain death, consent, registration and cadaver transplantation; the organs that can be given and
+  the 5 lives.
+- 4.6a: excretion as a secondary function of the lungs, skin and liver; the wastes of each; sweat and sebum; the three
+  bile pigments, where they come from and how each leaves; the colon's salts; saliva and tears.
+- 4.7a: the rows of Table-4; no special organs in unicellular organisms, sponges and coelenterates; the contractile
+  vacuole; flame cells first in flatworms.
+
+Named mistakes: in `batches/class10_biological_science_ch04_blockD.json` (5 or 6 per topic), each with a detailed code
+and the Biological Science short code.
+
+Block D review notes (for the teacher who reads it):
+1. The book names the surgeon of the 1954 transplant as Dr. Charles Hufnagel of Washington (both readings). Other
+   histories name Dr. Joseph Murray in Boston. No question asks the surgeon or the city; please check the box on p. 84,
+   and exercise item 10 on p. 92, which asks for the name.
+2. The book lists urochrome among the bile pigments (with bilirubin and biliverdin, both readings). The blind agents
+   noted that many books call only bilirubin and biliverdin bile pigments; 4.6a q7 and q10 follow this book.
+3. Exercise item 16 (special excretory organs are absent in: birds, amoeba, sponges, "a and b") is not used: by the
+   book's own Table-4 the right pair would be amoeba and sponges, so the printed option looks like a misprint.
+4. Table-4's columns come out online as two separate lists of nine; both readings paired them by position. Check the
+   pairings on p. 85 (4.7a q1, q4, q5, q8, q9, q11, q12).
+5. Answers the book does not print, worked out by us: 4.5b q10 and q11 (built from the book's advice on donors and the
+   annexure's complaint); 4.7a q2 and q8 (the cockroach and the house fly are taken as arthropods, as the exercises
+   expect); 4.7a q10 (what the contractile vacuole does, from "osmoregulatory" and its description).
+6. Not used: the 1954 surgeon and city; the first reading's extra list of what the liver sends out in bile (cholesterol,
+   drugs, vitamins; not in the second reading); the young man's name and the doctor quoted in the annexure; the cold
+   countries question and the sebum bulletin (open answers).
+7. Blind tagging, first pass: 101 of 108 agreed. 4.5b q4 D replaced (a mother and her son); BIO-EXCR-TRAN-CAD,
+   -TRAN-HIST, BIO-EXCR-ACC-LIVER and BIO-EXCR-ANIM-SIMPLE sharpened to name what their options test; 4.6a q12 B given
+   its reason; 4.7a q3 A and C and q10 C retagged to BIO-EXCR-ANIM-SIMPLE (a flame cell or nephridium in Amoeba). A
+   fresh agent then tagged the six changed questions: 18 of 18 agreed; 4.6a q12 B needs both a PRIM and a LIVER
+   mistake, tagged PRIM because that is the reason it states. The stem of 4.7a q10 no longer says "osmoregulatory".
+8. Questions that show each other's answers and must not share a quiz: 4.5b q1 with q12; 4.5b q3 with q11; 4.5b q5
+   and q6 with q10; 4.5b q8 with q7; 4.6a q1, q3 and q8 with q11; 4.6a q2 with q8; 4.6a q6 and q7 with q10; 4.6a q5 with
+   q12; 4.7a q3 with q6 and q10; 4.7a q1 with q7; 4.7a q5 and q9 with q12; 4.7a q2 and q8 with q11.
+9. In 4.5b q12, 4.6a q12 and 4.7a q12 ("which judgement is best") the correct option is the only one built on a true
+   fact, so a careful student can answer by elimination. Kept, as in Blocks A to C.
