@@ -30,9 +30,9 @@ death" (p. 93).
 | A | 1 | 4.1a | Metabolism and metabolic wastes: anabolism and catabolism, the meaning of excretion, the wastes, ammonia the most poisonous (pp. 74-75) | 12 questions drafted |
 | A | 2 | 4.1b | Blood and urine reports: the 24-hour urine sample, the units, reading results against normal ranges (pp. 75-76) | 12 questions drafted |
 | A | 3 | 4.2a | The human excretory system and the kidney from outside: the lab activity, the organs, position, shape, size, the hilum (pp. 77-78) | 12 questions drafted |
-| B | 4 | 4.2b | Inside the kidney: cortex and medulla, the nephron and its parts, afferent and efferent arterioles, podocytes, peritubular capillaries (pp. 78-79) | to do |
-| B | 5 | 4.3a | Urine formation 1: glomerular filtration and tubular reabsorption (p. 80) | to do |
-| B | 6 | 4.3b | Urine formation 2: tubular secretion, concentration, vasopressin and diabetes insipidus, nephrons lost with age (pp. 80-81) | to do |
+| B | 4 | 4.2b | Inside the kidney: cortex and medulla, the nephron and its parts, afferent and efferent arterioles, podocytes, peritubular capillaries (pp. 78-79) | 12 questions drafted |
+| B | 5 | 4.3a | Urine formation 1: glomerular filtration and tubular reabsorption (p. 80) | 12 questions drafted |
+| B | 6 | 4.3b | Urine formation 2: tubular secretion, concentration, vasopressin and diabetes insipidus, nephrons lost with age (pp. 80-81) | 12 questions drafted |
 | C | 7 | 4.4a | Ureters, urinary bladder, urethra and micturition (pp. 81-82) | to do |
 | C | 8 | 4.4b | The composition of urine: water, organic and inorganic parts, urochrome, pH, daily amount (pp. 82-83) | to do |
 | C | 9 | 4.5a | Kidney failure and dialysis: uremia, the dialyser, heparin, the dialysing fluid (p. 83) | to do |
@@ -125,3 +125,69 @@ Block A review notes (for the teacher who reads it):
    q12; 4.2a q5 with q8 and q9; 4.2a q7 with q10.
 7. In 4.1a q11, 4.1b q12 and 4.2a q11 ("which judgement is best") the correct option is the only one built on a true
    fact, so a careful student can answer by elimination. Kept, as in Chapters 1 to 3.
+
+## Block B briefs
+
+Textbook facts used (three passes of the reading tool on pp. 78-81, which agreed on everything below except where noted):
+- p. 78: in a longitudinal section the kidney has a dark outer zone, the cortex, and a pale inner zone, the medulla;
+  each kidney has about 1.3 to 1.8 million microscopic nephrons (uriniferous tubules), its structural and functional
+  units.
+- p. 79: a nephron has two parts, the Malpighian body and the renal tubule; the Bowman's capsule is the cup-shaped,
+  blind end, lined by a single layer of squamous cells, the podocytes, with pores between them that let filtered
+  material through; the glomerulus is a bunch of fine capillaries in the capsule, arising from the afferent arteriole
+  and giving rise to the efferent arteriole; the capsule and the glomerulus together are the malpighian capsule or
+  renal capsule; the book asks why the efferent arteriole is narrower and answers that the narrow outlet builds pressure
+  in the glomerulus; the renal tubule is the proximal convoluted tubule (PCT), the U-shaped loop of Henle and the distal
+  convoluted tubule (DCT); the DCTs open into collecting tubes, which form pyramids and calyces opening into the pelvis
+  and the ureter; the peritubular capillaries arise from the efferent arteriole, wrap round the tubule and join into a
+  renal venule and then the renal vein; the book asks why the nephron is the structural and functional unit.
+- pp. 79-80: glomerular filtration, also called pressure filtration or ultrafiltration: the narrowness of the efferent
+  arteriole pushes water, waste molecules and nutrient molecules into the Bowman's capsule; the filtrate, primary urine,
+  is almost the same as blood in chemical make-up but has no blood cells.
+- pp. 80-81: tubular reabsorption in the PCT into the peritubular capillaries: glucose, amino acids, vitamin C,
+  potassium, calcium, sodium, chlorides and 75% of the water.
+- pp. 80-81: tubular secretion, the active secretion of wastes from the peritubular capillaries into the tubule: urea,
+  uric acid, creatinine and K+, Na+ and H+ ions; it removes wastes from the blood and keeps the concentration and pH of
+  urine. Where: one reading said into the DCT, two said mostly into the DCT and a little into the PCT; only "mostly the
+  DCT" is asked. One reading also listed Cl- among the secreted ions; it is not used.
+- p. 81: concentration: about 10% of the water leaves the filtrate by osmosis in the loop of Henle; more is taken back
+  in the collecting tubes in the presence of vasopressin; vasopressin is secreted only when concentrated urine must be
+  passed, not when a person drinks a lot of water (the book asks why); without it the urine is dilute; its lack causes
+  excessive, repeated, dilute urination, diabetes insipidus.
+- p. 80, Do you know: after the age of 40 the number of working nephrons usually falls by about 10% every 10 years.
+
+Core ideas and must-knows:
+- 4.2b: cortex and medulla; 1.3 to 1.8 million nephrons; the Malpighian body (Bowman's capsule, podocytes, glomerulus)
+  and the renal tubule (PCT, loop of Henle, DCT) in order, then the collecting tubes, calyces, pelvis and ureter; in by
+  the afferent arteriole, out by the narrower efferent arteriole, which builds pressure; the peritubular capillaries.
+- 4.3a: filtration from the glomerulus into the Bowman's capsule under pressure; what is filtered; primary urine;
+  reabsorption in the PCT of the listed substances and 75% of the water, into the peritubular capillaries.
+- 4.3b: secretion of wastes and ions, mostly into the DCT, active, for removing wastes and keeping concentration and
+  pH; about 10% of the water by osmosis in the loop of Henle; vasopressin in the collecting tubes, when it is and is
+  not released, diabetes insipidus; the nephrons-and-age box.
+
+Named mistakes: in `batches/class10_biological_science_ch04_blockB.json` (5 or 6 per topic), each with a detailed code
+and the Biological Science short code.
+
+Block B review notes (for the teacher who reads it):
+1. Answers the book does not print, worked out by us: 4.3a q10 (if the PCT took nothing back, glucose, amino acids and
+   much water would be lost in the urine; the book asks what happens if water is not reabsorbed but prints no answer);
+   4.3b q10 (after drinking a lot of water vasopressin is not released, so less water is taken back in the collecting
+   tubes and more, dilute urine is passed; built from the book's statements on vasopressin).
+2. The book's shares of water (75% in the PCT, about 10% in the loop of Henle) are asked in 4.3a q5, 4.3b q4 and q11.
+   The blind solver noted that other references give other figures (about 65% in the PCT); the questions follow the
+   book.
+3. 4.2b q1 follows the book: a dark outer cortex and a pale inner medulla. The blind solver noted that in real sections
+   the medulla often looks darker; check the page.
+4. The book uses both "Malpighian body" (the first main part of the nephron) and "malpighian capsule or renal capsule"
+   (the capsule and glomerulus together); 4.2b q3 asks the first and q9 the second.
+5. Blind tagging, first pass: 90 of 108 agreed. 16 options that no named mistake fitted were replaced or their mistakes
+   sharpened (4.2b q1 rewritten as a question on the two zones; 4.3a q3 and 4.3b q2 rewritten with paired name and
+   description; options changed in 4.2b q8, q11, q12, 4.3b q7, q8, q10), and 2 retagged (4.3a q11 C, 4.3b q12 D). A
+   second fresh agent then tagged the whole block: 107 of 108 agreed; 4.2b q10 D (blood cells passing through the
+   podocytes) is kept, with BIO-EXCR-NEPH-POD sharpened to name it.
+6. Questions that show each other's answers and must not share a quiz: 4.2b q3 with q9; 4.2b q6 with q10 and q12;
+   4.2b q7 with q11; 4.3a q1 with q2; 4.3a q3 with q6; 4.3a q4 and q5 with q12 and q11; 4.3a q7 with q10; 4.3b q1 with
+   q2 and q12; 4.3b q3 and q4 with q11; 4.3b q9 with q10.
+7. In 4.2b q12, 4.3a q12 and 4.3b q12 ("which judgement is best") the correct option is the only one built on a true
+   fact, so a careful student can answer by elimination. Kept, as in Block A.
