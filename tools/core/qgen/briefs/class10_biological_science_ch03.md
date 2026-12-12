@@ -46,8 +46,8 @@ experiment (pp. 67-68); key words, summary and exercises (pp. 68-72); annexures 
 | F | 16 | 3.8a | Water into the root: xylem and phloem, root hairs, osmosis, Activity-5 (pp. 64-65) | 12 questions drafted |
 | F | 17 | 3.8b | Root pressure: Activity-6 (pp. 65-66) | 12 questions drafted |
 | F | 18 | 3.8c | Transpiration and the water column, the figures for oak, maize and mango; mineral salts (pp. 66-67) | 12 questions drafted |
-| G | 19 | 3.9a | Food in the phloem: aphids, the proboscis, sugars and amino acids, honeydew (pp. 67-68) | to do |
-| G | 20 | 3.9b | The ringing experiment: bark and phloem removed, food above the ring, voles and rabbits (p. 68) | to do |
+| G | 19 | 3.9a | Food in the phloem: aphids, the proboscis, sugars and amino acids, honeydew (pp. 67-68) | 12 questions drafted |
+| G | 20 | 3.9b | The ringing experiment: bark and phloem removed, food above the ring, voles and rabbits (pp. 68-69) | 12 questions drafted |
 
 Not used: every figure; the pulse-range box (six groups and six ranges are printed, but which range goes with which
 group cannot be read in either reading); the two annexures (the Rh factor and thalassemia, pp. 72-73), as the
@@ -417,4 +417,68 @@ Block F review notes (for the teacher who reads it):
    3.8a q5 with q7 and q12; 3.8a q2 with q8 and q11; 3.8b q2, q3 and q7 with q11; 3.8b q1 with q12; 3.8b q4 with q9, q10
    and q12; 3.8b q5 with q12; 3.8c q3 with q6, q10 and q12; 3.8c q2 with q11; 3.8c q5 with q8 and q12; 3.8c q1 with q4.
    3.8b q10 and 3.8c q10 answer each other. The three "which judgement is best" questions can be answered by elimination.
+
+## Block G briefs
+
+Textbook facts used (pp. 67-71 read three times on 2026-12-12 from three starting points; every fact below was given
+the same way by at least two readings unless it says otherwise):
+- p. 67, "Transport of materials in plants": sugar and other food are made mainly in the green parts, chiefly the
+  leaves, and must reach all living cells, especially actively growing cells and cells that store food (readings 1 and 3).
+- p. 68: the veins of a leaf contain xylem and phloem, continuous with the stem; the experiments that follow are
+  evidence that food is carried in the phloem; phloem sieve tubes are extremely small, so their contents are hard to
+  analyse (readings 1 and 3).
+- p. 68: aphids (greenfly) cluster round young stems and feed on plant juice; the proboscis is long, needle-like and
+  hollow, pierces the tissue and reaches only as far as a phloem sieve tube; a feeding aphid is killed and its body
+  carefully cut away, leaving the proboscis in the phloem; the sieve tube contents are under slight pressure, so fluid
+  oozes out in drops; the drops are collected and analysed and contain sugars and amino acids; aphids take in more
+  sugar than they can use and the extra leaves the body as a sticky syrup, honeydew; leaves attacked by aphids often
+  feel sticky (all three readings, the first sentences about aphids in readings 1 and 3).
+- pp. 68-69, the ringing experiment (Fig-20, "Removing ring of bark (Ringing experiment)", labels "some growth",
+  "no growth", "roots"): a ring of bark, including the phloem, is removed from a shoot so that the wood is exposed;
+  "after a few days" food has collected above the ring but not below it; "if it is left for some more time" the stem
+  thickens above the ring and there is no growth below it.
+- pp. 68-69: the book notes that a tree can be alive with more than half its bark damaged and asks how; it does not
+  answer; damage to the phloem all the way round the stem stops food reaching the roots and the tree dies in the end.
+- p. 69: voles, rat-like rodents, damage the bark of young saplings at ground level, especially in hard winters when
+  food is scarce, to get the food stored in the phloem (readings 2 and 3 say "scratch", reading 1 "gnaw", so the
+  questions say "damage" or "strip"); rabbits do much damage to older trees; foresters fence new plantations with wire
+  netting and encourage foxes, badgers, hawks and owls; grey squirrels damage a casuarina crop (the sentence is
+  garbled: "Casurina crop grown at beech and seashore"), so squirrels are not asked about.
+- p. 69: the bark survey: look for gnawed bark on trees nearby; note the kind of tree, the position of the damage,
+  whether it is recent or old and the size of the tooth marks; work out the animal and look at the effect on the tree.
+- pp. 69-71: summary ("water travels through xylem vessels and food material travels through phloem tissues";
+  biologists studied the phloem with the help of aphids); Improve your learning items 9c, 12, 17 and 18; Choose the
+  correct answer item 5 (the aphid's proboscis goes into the phloem).
+
+Core ideas and must-knows:
+- 3.9a: food made mainly in the leaves, needed by all living cells, carried in the phloem; why aphids were used; every
+  step of the aphid method and why the sap oozes out; sugars and amino acids; honeydew.
+- 3.9b: what the ring removes; food and growth above the ring, none below; what this shows; damage all the way round
+  against partial damage; voles, rabbits and the forester's two answers; the clues in the bark survey.
+
+Named mistakes: in `batches/class10_biological_science_ch03_blockG.json` (6 per topic).
+
+Block G review notes (for the teacher who reads it):
+1. Answers the book does not print, worked out by us: 3.9a q8 (why the sap oozes out with nobody sucking: the slight
+   pressure the book names), 3.9a q10 (food reaches both a shoot tip and a storage root through the phloem), 3.9a q11
+   (Exercise 12, answered with aphids), 3.9b q7 (no growth below the ring because food cannot pass), 3.9b q10 and q11
+   (the book asks how a tree with more than half its bark damaged can live but does not answer; the answer given, an
+   unbroken strip of phloem, follows from its own sentence on damage all the way round), 3.9b q12 (the forester's plan,
+   both parts from the book).
+2. The ringing experiment's removed layer: one reading says "all tissues from the centre outwards are removed,
+   including the phloem", which cannot be right as written (the wood is left exposed); the questions say only "a ring
+   of bark, including the phloem", which all three readings support. A teacher should check the sentence on p. 68.
+3. Not asked: grey squirrels and the casuarina crop (garbled), whether voles "gnaw" or "scratch" (the readings differ),
+   and anything from Fig-19 or Fig-20 beyond the captions.
+4. Blind checks: blind solve 24 of 24; tag check 70 of 72; both differences (3.9a q12 A and C, "the aphid must be kept
+   alive and sucking") were retagged from the sap-pressure mistake to the method mistake, and "sucking" moved into that
+   mistake's description. From the agents' notes: 3.9b q9's wrong options were rewritten so that all four list several
+   things (the right one alone listed several before), 3.9b q12 D (stripping the bark) and 3.9b q8 C (a self-contradicting
+   reason) were replaced; a second agent, given only the four changed questions, solved 4 of 4 and tagged 12 of 12 as
+   the file does. After that, three wrong options of 3.9b q9 lost "height of the tree" (arguable) and Ravi's statement
+   in 3.9a q12 lost "single"; those last wording changes did not change any tag and were not checked again by an agent.
+   3.9b q5 C ("Owls") is a weak option, kept because the answer space is small.
+5. Questions that show each other's answers and must not share a quiz: 3.9a q4 with q9 and q11; 3.9a q1 with q10 and
+   q11; 3.9a q2 with q12 and Choose the correct answer item 5; 3.9a q7 with q8 and q12; 3.9b q1 with q6 and q7; 3.9b q2
+   with q3; 3.9b q4 with q5, q8 and q12; 3.9b q10 with q11. 3.9a q11 and 3.9b q6 answer each other.
 
