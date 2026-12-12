@@ -30,9 +30,9 @@ vomiting, indigestion, ulcers (p. 17); malnutrition, kwashiorkor, marasmus, obes
 | A | 1 | 1.1a | Autotrophic and heterotrophic nutrition; raw materials and their sources; why plants are the food base (pp. 1-2) | 12 questions drafted |
 | A | 2 | 1.1b | The photosynthesis equation: Van Niel (1931), purple sulphur bacteria, Robert Hill, 6CO2 + 12H2O -> C6H12O6 + 6H2O + 6O2, the needs and end products (pp. 2-3) | 12 questions drafted |
 | A | 3 | 1.1c | Activity-1: testing a leaf for starch (boiling, methylated spirit, iodine, blue-black) (p. 3) | 12 questions drafted |
-| B | 4 | 1.2a | Water and air: Van Helmont; Priestley's bell jar experiments (1770), candle, mouse and mint; stomata (pp. 4-5) | to do |
-| B | 5 | 1.2b | Carbon dioxide: Activity-2, Mohl's half-leaf experiment, destarching, potassium hydroxide (pp. 5-6) | to do |
-| B | 6 | 1.2c | Light: Ingenhousz (1779), the Hydrilla lab activity and the glowing splint, Engelmann, Activity-3 black paper (pp. 6-8) | to do |
+| B | 4 | 1.2a | Water and air: Van Helmont; Priestley's bell jar experiments (1770), candle, mouse and mint; stomata (pp. 4-5) | 12 questions drafted |
+| B | 5 | 1.2b | Carbon dioxide: Activity-2, Mohl's half-leaf experiment, destarching, potassium hydroxide (pp. 5-6) | 12 questions drafted |
+| B | 6 | 1.2c | Light: Ingenhousz (1779), the Hydrilla lab activity and the glowing splint, Engelmann, Activity-3 black paper (pp. 6-8) | 12 questions drafted |
 | C | 7 | 1.3a | Chlorophyll and other pigments: Pelletier and Caventou (1817), carotenoids and phycobilins, magnesium, chlorophyll a and b (pp. 8-10) | to do |
 | C | 8 | 1.3b | The chloroplast: Sachs (1883), Arnon (1954), grana, stroma, thylakoids, the light-harvesting unit, the three events (pp. 9-10) | to do |
 | C | 9 | 1.4a | The light-dependent reaction: grana, photons, photolysis (Hill's reaction), oxygen, NADPH, ATP, assimilatory power (pp. 10-11) | to do |
@@ -97,3 +97,45 @@ Block A review notes (for the teacher who reads it):
    the wording on the page.
 4. 1.1a q9 and q10: the correct option is still the longest; a reviewer may want to trim it.
 5. 1.1c q12 A assumes betadine may be used in place of iodine, as Activity-1 says (p. 3).
+
+## Block B briefs
+
+Textbook facts used:
+- p. 4: Van Helmont found that water is essential for the increase of plant mass (his experiment is in Class VII); he
+  did not know about photosynthesis.
+- pp. 4-5: Priestley (1733-1804) did his experiments in 1770: a candle in a closed bell jar goes out, a mouse
+  suffocates; with a mint plant in the jar the mouse stays alive and the candle keeps burning; "plants restore the air
+  that breathing animals and burning candles remove"; oxygen discovered by Priestley in 1774 and named by Lavoisier in
+  1775; massive gas exchange through open stomata, and also through loose tissues in stems and roots; the task of
+  repeating the experiment with a candle, a potted plant and a bell jar.
+- pp. 5-6, Activity-2 (Mohl's half-leaf experiment): a plant kept in the dark for nearly three days to remove starch;
+  a wide-mouthed bottle, KOH pellets or solution, a split cork; one leaf put through the cork into the bottle; KOH
+  absorbs carbon dioxide; after a few hours of sun the part outside turns blue-black and the part inside stays
+  colourless; carbon dioxide is necessary; the questions on keeping the plant in the dark and on testing two parts.
+- pp. 6-7: Ingenhousz (1730-1799), Dutch, 1779: oxygen formed only in light; bubbles round Hydrilla in sunlight and
+  not in the dark. Lab activity: Hydrilla or Elodea under a short-stemmed funnel in a beaker of water, a water-filled
+  test tube over the stem, two identical sets in sunlight and in the dark for 2-3 hours; a glowing incense stick bursts
+  into flame in the gas. Engelmann: a strand of algae in the colours of the rainbow with oxygen-sensitive bacteria,
+  which crowded at red and blue light, showing where photosynthesis is fastest.
+- p. 8, Activity-3: a destarched leaf covered with black paper with a cut-out design, a few hours of bright sun, iodine;
+  only the parts that got light turn blue-black; sunlight is necessary to form starch.
+- pp. 21-23: Exercise 2c (why destarch), 23 (showing that a plant gives out oxygen in light); Multiple choice items 9
+  (dark before an experiment: leaves free of starch) and 12 (stomata).
+
+Core ideas and must-knows:
+- 1.2a: who did what and when (1770, 1774, 1775); the three bell jar results and the conclusion; Van Helmont's finding
+  and its limit; stomata and the loose tissues of stems and roots.
+- 1.2b: destarching and why; what KOH does; which part turns blue-black; carbon dioxide as the one difference.
+- 1.2c: Ingenhousz and light; the two Hydrilla sets and the glowing-stick test; Engelmann's red and blue light;
+  Activity-3 and why the leaf is destarched first.
+
+Named mistakes: in `batches/class10_biological_science_ch01_blockB.json` (5 or 6 per topic).
+
+Block B review notes (for the teacher who reads it):
+1. Dates are the book's as the reading notes give them: Priestley's experiments 1770, oxygen 1774, named by Lavoisier
+   1775, Ingenhousz 1779. One checking agent remarked that other sources give 1772 and 1777; the questions follow the
+   book. Check them on pp. 4-6.
+2. 1.2a q12 uses Ingenhousz's finding (1.2c) together with Priestley's; serve it after both topics.
+3. 1.2a q10 and 1.2c q10 both rest on the order of the years; do not serve them in one quiz.
+4. The time in the dark is given as "about three days" (Activity-2); no question uses the "48 hours" of Multiple
+   choice item 9.
