@@ -34,9 +34,9 @@ experiment (pp. 67-68); key words, summary and exercises (pp. 68-72); annexures 
 | B | 4 | 3.2a | The heart from outside: the lab activity, shape, pericardium and its fluid, grooves, coronary vessels (pp. 50-51) | 12 questions drafted |
 | B | 5 | 3.2b | The chambers of the heart: two atria and two ventricles, wall thickness, septa, apertures (pp. 51-53) | 12 questions drafted |
 | B | 6 | 3.2c | Vessels and valves of the heart: aorta, pulmonary artery and veins, venae cavae, tricuspid, bicuspid and semilunar valves, which side does what (pp. 52-53) | 12 questions drafted |
-| C | 7 | 3.3a | The history of circulation: Fabrici's valves (1574), Harvey's experiments and double circulation, Malpighi's capillaries (1661) (pp. 54-55) | to do |
-| C | 8 | 3.3b | The tourniquet activity and Activity-4: veins bulging, valves in veins (pp. 56-57) | to do |
-| C | 9 | 3.3c | Arteries, veins and capillaries compared: walls, valves, pressure, direction, the blood they carry, Table 3 (pp. 57-58) | to do |
+| C | 7 | 3.3a | The history of circulation: Fabrici's valves (1574), Harvey's experiments and double circulation, Malpighi's capillaries (1661) (pp. 54-55) | 12 questions drafted |
+| C | 8 | 3.3b | The tourniquet activity and Activity-4: veins bulging, valves in veins (pp. 56-57) | 12 questions drafted |
+| C | 9 | 3.3c | Arteries, veins and capillaries compared: walls, valves, pressure, direction, the blood they carry, Table 3 (pp. 57-58) | 12 questions drafted |
 | D | 10 | 3.4a | The cardiac cycle: diastole and systole, the steps in order, lub and dub (pp. 58-59) | to do |
 | D | 11 | 3.4b | Timing of the cycle, the pulse, single and double circulation (p. 59) | to do |
 | D | 12 | 3.5a | The lymphatic system: tissue fluid, lymph, serum, oedema, muscles as pumps (pp. 60-61) | to do |
@@ -168,3 +168,66 @@ Block B review notes (for the teacher who reads it):
 5. Questions that show each other's answers and must not share a quiz: 3.2a q4 with q10; 3.2a q1 and q2 with q11; 3.2b
    q6 and q7 with q11 and q12; 3.2b q2 and q3 with q9; 3.2c q4 and q5 with q11; 3.2c q6 and q7 with q9 and q10. In 3.2b
    q10 the right set is the only one with every part right, as in earlier blocks.
+
+## Block C briefs
+
+Textbook facts used (pp. 54-55 read three times: all three agree on the people, Harvey's experiments and Malpighi;
+two give Fabrici as Girolamo, an Italian doctor, in 1574, and the third prints no year; pp. 55-58 read twice, which
+agreed):
+- p. 54: Girolamo Fabrici, an Italian doctor, in 1574 noticed small valves in the veins of the leg; blood one way pressed
+  them against the wall and passed, blood the other way closed them, so blood could move up but not down; contracting
+  leg muscles squeeze the veins and push blood up against gravity; he missed the importance of his finding.
+- pp. 54-55: William Harvey (1578-1657), English, became a doctor and studied under Fabrici in Italy; in dead hearts the
+  valves between each atrium and ventricle were one-way; he tied veins and arteries in animals: veins swelled on the side
+  away from the heart, arteries on the side towards it; the heart pushes blood into the arteries and the veins bring it
+  back; a double circulation: pulmonary (right ventricle, arteries, lungs, veins, left atrium, left ventricle) and
+  systemic (left ventricle, arteries, body, veins, right atrium, right ventricle); in one hour the heart pumps out about
+  three times a man's body weight of blood, so the same blood must go round again and again; he could not see the
+  vessels that must join the smallest arteries and veins.
+- p. 55: Marcello Malpighi (1628-1694), with a microscope (lenses of the 1650s), in 1661, four years after Harvey's
+  death, studied the wings of bats and found very fine vessels joining the smallest arteries and veins; he called them
+  capillaries from the Latin for hair; the theory of circulation was then complete.
+- pp. 55-56, the activity: a tourniquet above the elbow of a person with prominent hand veins; a rolled cloth clenched in
+  the fist to make the veins more visible; an unbranched vein; pressed closed at its far end (away from the elbow), then
+  pressed slowly from the elbow towards the palm; questions: where are valves and what do they do; why do the veins
+  under the skin bulge on the side away from the heart; what does the bulging of deep arteries towards the heart show;
+  are the valves between atria and ventricles doing the same job as those in veins; why are arteries deep and veins near
+  the surface (not asked: the book prints no answer).
+- pp. 56-57: the figure of an artery (lumen, lining cells, muscle layer, elastic fibrous coat), a vein (lumen, lining
+  cells, tough fibrous coat) and a capillary (a single layer of cells; substances diffuse through it; white blood cells
+  squeeze out of it; it joins arteries and veins); arteries carry blood from the heart to the body parts and veins from
+  the organs to the heart; Table 3 (wall, valves, keeping shape when empty, direction, pressure, blood), no answers
+  printed; the pulmonary artery and vein to be compared.
+- p. 57, Activity-4: one leg over the other knee, the top leg moves slightly with each heartbeat; kept long, blood flow to
+  the leg falls and pins and needles come; the arm swung round to fill the veins, held down, a vein stroked gently
+  towards the hand, against the flow, and swellings appear where blood is pushed against valves.
+- pp. 57-58, Think and discuss: why artery walls are strong and elastic; the branching tree; why the lumen of veins is
+  larger than that of arteries. Also pp. 52-53 and 69: arteries thick-walled and rigid, veins thinner and less rigid;
+  Exercise 7: structures found in veins and lymph ducts but not in arteries.
+
+Core ideas and must-knows:
+- 3.3a: Fabrici's one-way valves in leg veins and his missed point; Harvey, his teacher, the dead hearts, the tying
+  results and what they show; the two circulations and their routes; three body weights an hour, so the blood is
+  reused; Malpighi's microscope, bat wings, 1661 and the word capillary.
+- 3.3b: each step of the tourniquet activity and why; veins bulge on the side away from the heart; valves stop blood
+  going back, in veins as in the heart; the crossed leg and the heartbeat, pins and needles; the stroked vein and the
+  swellings at the valves.
+- 3.3c: arteries away, veins to the heart; thick walls with a muscle layer and elastic coat against thinner walls and a
+  larger lumen; valves in veins; the capillary's single layer, diffusion and white cells; artery, capillary, vein.
+
+Named mistakes: in `batches/class10_biological_science_ch03_blockC.json` (5 or 6 per topic).
+
+Block C review notes (for the teacher who reads it):
+1. Fabrici's year (1574) and first name came in two of three readings; the third printed no year. 3.3a q10 uses 1574;
+   check it on p. 54.
+2. 3.3a q3 follows the book: Malpighi studied bat wings. Two checking agents recalled that he first saw capillaries in a
+   frog's lung; no option names a frog.
+3. Answers the book does not print, worked out by us: 3.3b q6 and q12 (the vein bulges away from the heart because its
+   blood flows towards the heart, from Harvey's result on p. 55), 3.3b q7 and q10 (the swellings are blood held by the
+   valves), 3.3b q8 (the arm is swung to fill the veins), 3.3b q9 (heart valves and vein valves both allow one-way flow),
+   3.3c q11 (Table 3's rows on valves and direction). Pressure and "keeping shape" in Table 3 are not asked.
+4. 3.3c q12 rests on the Think and discuss question "why is the lumen larger in veins than in arteries", which states
+   it as a fact.
+5. Questions that show each other's answers and must not share a quiz: 3.3a q2 with q9; 3.3a q6 and q11 with 3.3b q6 and
+   q12; 3.3a q1 with q12; 3.3c q4 with q8 and q11; 3.3c q1 with q11; 3.3b q3 with q9. 3.3a q12, 3.3b q12 and 3.3c q12
+   ("which judgement is best") can be answered by elimination, as in earlier blocks.
