@@ -43,9 +43,9 @@ experiment (pp. 67-68); key words, summary and exercises (pp. 68-72); annexures 
 | E | 13 | 3.6a | The evolution of transport in animals: streaming, flagella, gastrovascular cavity, open and closed circulation (p. 61) | 12 questions drafted |
 | E | 14 | 3.7a | Blood pressure: the sphygmomanometer, systolic and diastolic, 120 and 80, hypertension (p. 62) | 12 questions drafted |
 | E | 15 | 3.7b | Clotting: thrombokinase, prothrombin, thrombin, fibrinogen, fibrin, serum, vitamin K, haemophilia (pp. 63-64) | 12 questions drafted |
-| F | 16 | 3.8a | Water into the root: xylem and phloem, root hairs, osmosis, Activity-5 (pp. 64-65) | to do |
-| F | 17 | 3.8b | Root pressure: Activity-6 (pp. 65-66) | to do |
-| F | 18 | 3.8c | Transpiration and the water column, the figures for oak, maize and mango; mineral salts (pp. 66-67) | to do |
+| F | 16 | 3.8a | Water into the root: xylem and phloem, root hairs, osmosis, Activity-5 (pp. 64-65) | 12 questions drafted |
+| F | 17 | 3.8b | Root pressure: Activity-6 (pp. 65-66) | 12 questions drafted |
+| F | 18 | 3.8c | Transpiration and the water column, the figures for oak, maize and mango; mineral salts (pp. 66-67) | 12 questions drafted |
 | G | 19 | 3.9a | Food in the phloem: aphids, the proboscis, sugars and amino acids, honeydew (pp. 67-68) | to do |
 | G | 20 | 3.9b | The ringing experiment: bark and phloem removed, food above the ring, voles and rabbits (p. 68) | to do |
 
@@ -356,3 +356,65 @@ Block E review notes (for the teacher who reads it):
    and q12; 3.6a q1, q3 and q6 with q9; 3.6a q11 with 3.1a q7, q8 and q10 (Block A); 3.7a q2 and q6 with q7, q10 and
    q12; 3.7a q1 and q3 with q12; 3.7a q5 with q9, q10 and q11; 3.7b q2 and q4 with q6, q9 and q11; 3.7b q5 with q7, q9
    and q12; 3.7b q3 with q12. The three "which judgement is best" questions can be answered by elimination.
+
+## Block F briefs
+
+Textbook facts used (pp. 64-67 read twice on 2026-12-12 from two starting points, which agreed on every fact and number
+below; the first reading began just after the opening of the plant part, the second gave it):
+- p. 64: plants must move water with minerals from the roots and food made in the leaves to the rest of the plant; two
+  vascular tissues, xylem and phloem, in vascular bundles; xylem develops from the periphery towards the centre in roots
+  and from the centre towards the periphery in stems; xylem carries water and dissolved ions, phloem food (p. 67).
+- p. 64, Activity-5: bajra or mustard seeds germinated, mustard seedlings grown on wet filter paper, a hand lens to see
+  the fine roots, a piece of root hair squashed in a drop of water under a cover slip and seen under the microscope;
+  the walls of root hairs are very thin.
+- pp. 64-65: it is not fully understood how water passes from cell to cell to the xylem, but osmosis plays an important
+  part; root hairs grow into the spaces between soil particles, which hold moisture; soil water is a very dilute salt
+  solution, more dilute than the cell sap of the root hair, so water enters the root hair by osmosis; the root hair's
+  sap becomes dilute, water passes to the next cell, and so on to the xylem vessels.
+- p. 65: root pressure is the push in the xylem as the many root hairs and root cells force water up; it is seldom high,
+  nil in some seasons, not the main cause of water moving up, one factor among others.
+- p. 65, Activity-6: a regularly watered potted plant; the stem cut 1 cm above the ground; a glass tube joined with
+  strong rubber tubing of the same size as the stem, bound tightly so no water escapes; water poured in above the
+  tubing; the level marked M1; left 2 to 3 hours; the new level marked M2; questions: is there a rise, what is the role
+  of the xylem; the rise from M1 to M2 is put down to root pressure.
+- p. 66: transpiration is the evaporation of water, through the stomata of leaves and the lenticels of the stem; leaves
+  that transpire pull on continuous columns of water in the xylem, whose top ends lie among the mesophyll cells; water
+  evaporates from the mesophyll walls into the air spaces; the column does not break because water molecules keep
+  attracting one another (the straw); the evaporation pull is the main force, root pressure a minor, variable push from
+  below; the moving column is the transpiration stream; a question asks how water reaches 180 metres in a eucalyptus.
+- pp. 66-67, Do you know: forests make the air nearly saturated, and moist air reaching a forest becomes saturated and
+  falls as rain, so forest areas often get more rain; an oak transpires as much as 900 litres a day; a fully grown maize
+  plant 15 litres a week; an acre of maize more than 13,25,000 litres in a hundred-day season; a big mango tree 750 to
+  more than 3500 litres a day in the growing season (both readings paired every figure with the same plant and time).
+- p. 67: mineral salts are taken from the soil solution by the root hairs as charged ions (sodium chloride as Na+ and
+  Cl-, magnesium sulphate as Mg2+ and SO4 2-); not by simple diffusion; energy from the cytoplasm is used; the ions travel
+  with water in the xylem to the growing points and can pass sideways to the phloem.
+
+Core ideas and must-knows:
+- 3.8a: xylem for water and minerals, phloem for food; how xylem develops in roots and stems; root hairs, thin-walled,
+  in the moist soil spaces; soil water more dilute than cell sap, osmosis, cell to cell to the xylem.
+- 3.8b: root pressure is a push from below in the xylem, small and sometimes nil; every step of Activity-6 and what the
+  rise from M1 to M2 shows.
+- 3.8c: transpiration through stomata and lenticels; the pull and the unbroken column; the main force and the minor
+  push; the figures and their time units; forests and rain; mineral ions, energy, the xylem.
+
+Named mistakes: in `batches/class10_biological_science_ch03_blockF.json` (5 per topic).
+
+Block F review notes (for the teacher who reads it):
+1. Answers the book does not print, worked out by us: 3.8a q10 (very salty water would stop water entering, from the
+   direction of osmosis), 3.8b q6 (a rise from M1 to M2 is from root pressure; the book's own explanation), 3.8b q8 (why
+   the plant must be watered), 3.8b q9 (no rise is possible, since root pressure can be nil), 3.8b q10 (180 metres needs
+   a larger force), 3.8c q7 (15 litres a week for 4 weeks is 60 litres), 3.8c q11 (mango against oak, per day).
+2. The acre-of-maize figure (13,25,000 litres in a hundred days) and the Class IX activity with a cover over a plant are
+   not asked.
+3. Blind tagging: 104 of 108 at first. 3.8b q6 C (the leaves pulled the water up) was retagged to a misreading of the
+   result, and the READ description now names it. Three options the agent could not tag were rewritten (3.8b q7 B, q9 B,
+   q10 C), and a second agent, given only those questions, tagged all three as the file does; it could not tag 3.8b q7 A
+   ("so air can enter"), which was then rewritten (one mark only, no M2). 3.8b q7 C (the phloem carrying food into the
+   tube) fits the wrong-tissue mistake and the definition mistake about equally; kept as the wrong tissue. 3.8a q3 D was
+   rewritten after the solver noted it said the same as option A.
+4. Questions that show each other's answers and must not share a quiz: 3.8a q1 with q12; 3.8a q3 with q9, q10 and q11;
+   3.8a q5 with q7 and q12; 3.8a q2 with q8 and q11; 3.8b q2, q3 and q7 with q11; 3.8b q1 with q12; 3.8b q4 with q9, q10
+   and q12; 3.8b q5 with q12; 3.8c q3 with q6, q10 and q12; 3.8c q2 with q11; 3.8c q5 with q8 and q12; 3.8c q1 with q4.
+   3.8b q10 and 3.8c q10 answer each other. The three "which judgement is best" questions can be answered by elimination.
+
