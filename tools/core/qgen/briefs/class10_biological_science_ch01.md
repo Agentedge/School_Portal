@@ -36,9 +36,9 @@ vomiting, indigestion, ulcers (p. 17); malnutrition, kwashiorkor, marasmus, obes
 | C | 7 | 1.3a | Chlorophyll and other pigments: Pelletier and Caventou (1817), carotenoids and phycobilins, magnesium, chlorophyll a and b (pp. 8-10) | 12 questions drafted |
 | C | 8 | 1.3b | The chloroplast: Sachs (1883), Arnon (1954), grana, stroma, thylakoids, the light-harvesting unit, the three events (pp. 9-10) | 12 questions drafted |
 | C | 9 | 1.4a | The light-dependent reaction: grana, photons, photolysis (Hill's reaction), oxygen, NADPH, ATP, assimilatory power (pp. 10-11) | 12 questions drafted |
-| D | 10 | 1.4b | The light-independent reaction: stroma, not "night", CO2 and hydrogen from NADPH with ATP energy, RuBP, glucose to starch (pp. 11-12) | to do |
-| D | 11 | 1.5a | Heterotrophic nutrition: saprophytes, parasites, whole-food feeders; Amoeba and Paramecium (p. 12) | to do |
-| D | 12 | 1.5b | Parasitic nutrition in Cuscuta: haustoria, xylem and phloem of the host (p. 13) | to do |
+| D | 10 | 1.4b | The light-independent reaction: stroma, not "night", CO2 and hydrogen from NADPH with ATP energy, RuBP, glucose to starch (pp. 11-12) | 12 questions drafted |
+| D | 11 | 1.5a | Heterotrophic nutrition: saprophytes, parasites, whole-food feeders; Amoeba and Paramecium (p. 12) | 12 questions drafted |
+| D | 12 | 1.5b | Parasitic nutrition in Cuscuta: haustoria, xylem and phloem of the host (p. 13) | 12 questions drafted |
 | E | 13 | 1.6a | Mouth to oesophagus: mastication, bolus, the three salivary glands, salivary amylase (ptyalin), digestion, peristalsis (pp. 13-14) | to do |
 | E | 14 | 1.6b | Stomach: gastric juice, hydrochloric acid, pepsin, chyme, the pyloric sphincter (pp. 14-15) | to do |
 | E | 15 | 1.6c | Small intestine: duodenum, bile and emulsification, pancreatic juice, intestinal juice, Table 1 and Activity-4 (p. 15) | to do |
@@ -181,3 +181,54 @@ Block C review notes (for the teacher who reads it):
    that H+ goes to NADP to form NADPH, which the notes gave the same way twice. No question asks for numbers of ions or
    molecules in these steps.
 4. 1.3a q10 and 1.3b q1 / q10 all rest on Sachs and 1883; do not serve them in one quiz.
+
+## Block D briefs
+
+Textbook facts used (read again on 2026-12-12 in two separate passes of the reading tool, which agreed):
+- pp. 10-12: light-independent reactions occur in the stroma; the name does not mean they happen at night, only that
+  they do not depend on light; the gap between the light and dark phases is "less than even one thousandth of a
+  second", and in some plants the dark phase may go on after daytime; the hydrogen of NADPH is combined with CO2 using
+  ATP energy (ATP and NADPH are the assimilatory power); "RUBP (Ribulose 1-5 bis Phosphate) is the compound which
+  accepts CO2"; the synthesis goes in a number of steps using special intermediate compounds and enzymes; glucose is
+  produced and finally converted to starch. The text never says "Calvin cycle" or "thermochemical"; those words are
+  only labels in the diagram of Exercise 28 (p. 22), so no question uses them.
+- pp. 11-12: heterotrophs cannot capture light to make their own food; saprophytes (bread moulds, yeast, mushrooms)
+  break food down outside the body and then absorb it; parasites (Cuscuta, lice, leeches, tapeworms) take nutrition
+  from plants or animals; others take in whole material and break it down inside their bodies (the book does not use
+  the word "holozoic"); what can be taken in depends on the body's design.
+- p. 12: Amoeba takes in food with temporary finger-like extensions (pseudopodia) that fuse over the food particle to
+  form a food vacuole; inside it complex substances are broken into simpler ones, which diffuse into the cytoplasm;
+  undigested material is moved to the cell surface and thrown out. Paramecium has a definite shape; food is taken in at
+  a specific spot, the cytostome, and is moved there by cilia that cover the whole cell.
+- p. 13: Cuscuta (dodder), a leafless twining parasitic plant of the morning glory family (about 170 species); slender
+  string-like stems, yellow, orange, pink or brown; leaves reduced to minute scales; flowers in clusters, tiny yellow or
+  white bells; no chlorophyll (Cuscuta reflexa very little), takes food through haustoria, root-like structures that
+  penetrate the host's tissue and may kill it; water from the host's xylem and nutrients from its phloem; the seed
+  germinates and forms an anchoring root, the stem grows in a spiral until it reaches a host, the root rots away after
+  contact, new haustoria form as it grows into a dense tangled web.
+- pp. 21-23: Exercises 3(b), 7, 18; Multiple choice item 7 (parasitic nutrition: Cuscuta and leeches; 1.5a q8 asks it
+  without naming the item).
+
+Core ideas and must-knows:
+- 1.4b: stroma; what "dark" really means; the very short gap; hydrogen from NADPH and energy from ATP; RuBP accepts
+  CO2; several steps with enzymes; glucose, then starch; why the dark reaction stops soon after the light is gone.
+- 1.5a: heterotroph; the three ways (saprophytes, parasites, whole-material feeders) and the book's examples; Amoeba
+  and Paramecium, how each takes food in and what becomes of it.
+- 1.5b: Cuscuta as a parasitic plant; its stems, scale leaves and little or no chlorophyll; haustoria; water from the
+  xylem and food from the phloem; its life story; it may kill the host.
+
+Named mistakes: in `batches/class10_biological_science_ch01_blockD.json` (6 or 7 per topic).
+
+Block D review notes (for the teacher who reads it):
+1. The book says parasites take their food "without killing" the host (p. 12, where the online line is garbled), yet
+   says Cuscuta's haustoria "may kill" the host (p. 13). 1.5b q11 follows p. 13 and asks only about Cuscuta. Check both
+   sentences on the page.
+2. The book says Cuscuta "contains no chlorophyll" and also that Cuscuta reflexa has "very little"; 1.5b q6 says "no
+   chlorophyll, or very little" to cover both.
+3. 1.5a q12 treats Amoeba as one of the organisms that take in whole material; the book describes Amoeba right after
+   that sentence but does not say so in as many words.
+4. Do not serve together: 1.5b q3, q7 and q10 (xylem and phloem); 1.5a q2, q3, q8 and q11 and 1.5b q12 (the lists of
+   saprophytes and parasites); 1.4b q5, q6, q10 and q12 (ATP and NADPH); 1.5a q11 shows both lists in its stem.
+5. Multiple choice item 11 (single-celled animals take food in by A body surface, B mouth, C teeth, D vacuoles) is not
+   used: the book gives no key, and both A and D can be argued.
+
