@@ -33,9 +33,9 @@ vomiting, indigestion, ulcers (p. 17); malnutrition, kwashiorkor, marasmus, obes
 | B | 4 | 1.2a | Water and air: Van Helmont; Priestley's bell jar experiments (1770), candle, mouse and mint; stomata (pp. 4-5) | 12 questions drafted |
 | B | 5 | 1.2b | Carbon dioxide: Activity-2, Mohl's half-leaf experiment, destarching, potassium hydroxide (pp. 5-6) | 12 questions drafted |
 | B | 6 | 1.2c | Light: Ingenhousz (1779), the Hydrilla lab activity and the glowing splint, Engelmann, Activity-3 black paper (pp. 6-8) | 12 questions drafted |
-| C | 7 | 1.3a | Chlorophyll and other pigments: Pelletier and Caventou (1817), carotenoids and phycobilins, magnesium, chlorophyll a and b (pp. 8-10) | to do |
-| C | 8 | 1.3b | The chloroplast: Sachs (1883), Arnon (1954), grana, stroma, thylakoids, the light-harvesting unit, the three events (pp. 9-10) | to do |
-| C | 9 | 1.4a | The light-dependent reaction: grana, photons, photolysis (Hill's reaction), oxygen, NADPH, ATP, assimilatory power (pp. 10-11) | to do |
+| C | 7 | 1.3a | Chlorophyll and other pigments: Pelletier and Caventou (1817), carotenoids and phycobilins, magnesium, chlorophyll a and b (pp. 8-10) | 12 questions drafted |
+| C | 8 | 1.3b | The chloroplast: Sachs (1883), Arnon (1954), grana, stroma, thylakoids, the light-harvesting unit, the three events (pp. 9-10) | 12 questions drafted |
+| C | 9 | 1.4a | The light-dependent reaction: grana, photons, photolysis (Hill's reaction), oxygen, NADPH, ATP, assimilatory power (pp. 10-11) | 12 questions drafted |
 | D | 10 | 1.4b | The light-independent reaction: stroma, not "night", CO2 and hydrogen from NADPH with ATP energy, RuBP, glucose to starch (pp. 11-12) | to do |
 | D | 11 | 1.5a | Heterotrophic nutrition: saprophytes, parasites, whole-food feeders; Amoeba and Paramecium (p. 12) | to do |
 | D | 12 | 1.5b | Parasitic nutrition in Cuscuta: haustoria, xylem and phloem of the host (p. 13) | to do |
@@ -139,3 +139,45 @@ Block B review notes (for the teacher who reads it):
 3. 1.2a q10 and 1.2c q10 both rest on the order of the years; do not serve them in one quiz.
 4. The time in the dark is given as "about three days" (Activity-2); no question uses the "48 hours" of Multiple
    choice item 9.
+
+## Block C briefs
+
+Textbook facts used:
+- p. 8: Ingenhousz proposed that only the green parts of a plant photosynthesise; Pelletier and Caventou (1817)
+  isolated the green substance and named it chlorophyll, meaning green leaf; carotenoids and phycobilins pass the energy
+  of sunlight to chlorophyll.
+- p. 9: Julius von Sachs (1883): chlorophyll is held in chloroplasts, not spread through the whole cell; about 40-100
+  chloroplasts per cell, in cells such as stomatal guard cells and ground tissue.
+- p. 10: Daniel I. Arnon (1954) broke plant cells gently and got whole chloroplasts that could photosynthesise; grana
+  (stacked, sack-like) trap solar energy; the stroma (fluid-filled) holds the enzymes that make glucose, which joins to
+  form starch; chlorophyll has one magnesium atom, with a structure like haem of haemoglobin, which has iron;
+  chlorophyll a blue-green, chlorophyll b yellow-green; 250-400 pigment molecules form a light-harvesting complex
+  (photosynthetic unit) in each thylakoid; the three events (light energy to chemical energy, splitting of water,
+  reduction of carbon dioxide to carbohydrates); light reactions in the grana, light-independent reactions in the
+  stroma; once light energy is captured, some reactions can go on briefly without light.
+- p. 11: the light-dependent (photochemical) phase in the grana: chlorophyll absorbs photons (the smallest unit of light
+  energy) and is activated; the energy splits water into H+ and OH- (photolysis, found by Robert Hill, so Hill's
+  reaction); OH- gives water and oxygen, the oxygen mostly released to the air; H+ picked up by NADP to form NADPH;
+  ADP and inorganic phosphate trap energy as ATP; ATP and NADPH are the assimilatory power.
+- pp. 20-23: summary; Exercises 1(d) (chlorophyll and chloroplast) and 7 (what links the two reactions); Fill in the
+  blanks item 2 (chloroplasts are the sites of photosynthesis).
+
+Core ideas and must-knows:
+- 1.3a: who named chlorophyll and what the name means; the helper pigments and their job; magnesium against iron;
+  the colours of chlorophyll a and b; only green parts photosynthesise; pigment against organelle.
+- 1.3b: Sachs and Arnon; grana and stroma and what each does; chloroplast and pigment-unit numbers; the three events;
+  where each set of reactions happens.
+- 1.4a: where; photon; the steps in order; photolysis and Hill; what becomes of H+ and OH-; ATP and NADPH as
+  assimilatory power and the link to the dark reaction.
+
+Named mistakes: in `batches/class10_biological_science_ch01_blockC.json` (5 to 7 per topic).
+
+Block C review notes (for the teacher who reads it):
+1. The reading tool garbled the sentence on the chloroplast's membranes ("consisting of 3 membranes"), so no question
+   asks how many membranes it has. The book's figure labels (lipid globule, starch grain) are used only as wrong options.
+2. 1.3b q5 follows the book's wording: about 40-100 chloroplasts per cell "in cells such as stomatal guard cells and
+   ground tissues". One checking agent remarked that guard cells usually have far fewer; check the sentence on p. 9.
+3. Step III of the light reaction is partly garbled online; the questions use only that OH- gives water and oxygen and
+   that H+ goes to NADP to form NADPH, which the notes gave the same way twice. No question asks for numbers of ions or
+   molecules in these steps.
+4. 1.3a q10 and 1.3b q1 / q10 all rest on Sachs and 1883; do not serve them in one quiz.
