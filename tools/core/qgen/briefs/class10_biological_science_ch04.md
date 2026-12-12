@@ -33,9 +33,9 @@ death" (p. 93).
 | B | 4 | 4.2b | Inside the kidney: cortex and medulla, the nephron and its parts, afferent and efferent arterioles, podocytes, peritubular capillaries (pp. 78-79) | 12 questions drafted |
 | B | 5 | 4.3a | Urine formation 1: glomerular filtration and tubular reabsorption (p. 80) | 12 questions drafted |
 | B | 6 | 4.3b | Urine formation 2: tubular secretion, concentration, vasopressin and diabetes insipidus, nephrons lost with age (pp. 80-81) | 12 questions drafted |
-| C | 7 | 4.4a | Ureters, urinary bladder, urethra and micturition (pp. 81-82) | to do |
-| C | 8 | 4.4b | The composition of urine: water, organic and inorganic parts, urochrome, pH, daily amount (pp. 82-83) | to do |
-| C | 9 | 4.5a | Kidney failure and dialysis: uremia, the dialyser, heparin, the dialysing fluid (p. 83) | to do |
+| C | 7 | 4.4a | Ureters, urinary bladder, urethra and micturition (pp. 81-82) | 12 questions drafted |
+| C | 8 | 4.4b | The composition of urine: water, organic and inorganic parts, urochrome, pH, daily amount (pp. 82-83) | 12 questions drafted |
+| C | 9 | 4.5a | Kidney failure and dialysis: uremia, the dialyser, heparin, the dialysing fluid (p. 83) | 12 questions drafted |
 | D | 10 | 4.5b | Kidney transplantation and organ donation: the first transplants, donors, the annexure (pp. 84, 93) | to do |
 | D | 11 | 4.6a | Other excretory organs in man: lungs, skin, liver, large intestine, saliva and tears (p. 85) | to do |
 | D | 12 | 4.7a | Excretion in other organisms: Table-4, the contractile vacuole (p. 85) | to do |
@@ -191,3 +191,67 @@ Block B review notes (for the teacher who reads it):
    q2 and q12; 4.3b q3 and q4 with q11; 4.3b q9 with q10.
 7. In 4.2b q12, 4.3a q12 and 4.3b q12 ("which judgement is best") the correct option is the only one built on a true
    fact, so a careful student can answer by elimination. Kept, as in Block A.
+
+## Block C briefs
+
+Textbook facts used (two readings of pp. 81-83 and three of pp. 83-84, which agreed on everything below):
+- p. 81: the ureters are a pair of narrow, whitish, muscular, distensible tubes about 30 cm long; each starts at the
+  hilus of a kidney, runs down and slightly across, and opens into the urinary bladder; urine moves by peristalsis.
+- p. 82: the urinary bladder is a median, pear-shaped, distensible sac in the pelvic region, on the ventral side of the
+  rectum; it stores the urine from both ureters, 300-800 ml.
+- p. 82: the urethra carries urine from the bladder to the outside; about 4 cm in females, opening into the vestibule,
+  separate from the reproductive opening; about 20 cm in males, sharing its opening with the reproductive tract, so it
+  is called the urino-genital duct.
+- p. 82: two sets of circular sphincters, both closed while the bladder fills; when the stretched bladder wall
+  stimulates nerve endings, the upper set relaxes by an automatic reflex; the lower set is under the control of the
+  brain; the urge begins at about 300-400 ml; urine can be held up to about 700-800 ml, when the urge becomes painful;
+  very young children do not yet control urination and learn it gradually; about 1.6-1.8 litres of urine a day, more
+  with more fluid (water, fruit juice) and less with less.
+- p. 82, Think and discuss: do cells need excretion; why drink enough water; why some children pass urine in sleep up to
+  15 or 16 years of age.
+- p. 83: urine is a transparent fluid, amber from the pigment urochrome; about 96% water, 2.5% organic substances
+  (urea, uric acid, creatine, creatinine, water-soluble vitamins, hormones, oxalates) and 1.5% inorganic solutes (sodium,
+  chloride, phosphate, sulphate, magnesium, calcium, iodine); fresh urine is acidic, pH about 6.0, and turns alkaline
+  on standing as urea decomposes to ammonia; a protein-rich diet gives more urea because proteins are deaminated in the
+  liver; after much sugar, sugar can appear even in a normal person's urine; much fluid gives more urine.
+- p. 83: kidney failure can follow infections, injury, very high blood pressure, very high blood sugar or poor blood
+  flow to the kidneys; complete kidney failure is end stage renal disease (ESRD); wastes (one reading: and extra water)
+  build up in the body, uremia, which can lead to death.
+- pp. 83-84: haemodialysis, used when both kidneys are damaged: blood is taken from a main artery, the anticoagulant
+  heparin is added and it is pumped into a dialyser; there it flows through cellophane tubes in a dialysing fluid with
+  the same make-up as plasma except that it has no nitrogenous wastes, so the wastes move out of the blood; unlike the
+  kidney there is no reabsorption; the cleaned blood goes back through a vein; a session takes 3 to 6 hours.
+
+Core ideas and must-knows:
+- 4.4a: the ureters and how urine moves; the bladder, its shape, place and size; the two urethras; the two sphincter
+  sets; the urge, the maximum and the daily amount; children learning control.
+- 4.4b: the three shares; which substances are organic and which inorganic; urochrome; the pH and why it changes on
+  standing; protein, sugar and fluid.
+- 4.5a: the causes of kidney failure, ESRD and uremia; the dialyser, heparin, cellophane, the dialysing fluid and why
+  wastes leave the blood; no reabsorption; the length of a session.
+
+Named mistakes: in `batches/class10_biological_science_ch04_blockC.json` (5 or 6 per topic), each with a detailed code
+and the Biological Science short code.
+
+Block C review notes (for the teacher who reads it):
+1. Answers the book does not print, worked out by us: 4.4a q11 (500 ml is past the urge but below the maximum, and the
+   lower sphincter is under the brain); 4.4b q10 (fresh acidic, alkaline next day because urea becomes ammonia); 4.5a
+   q9 and q12 (wastes leave the blood because the fluid has none of them, so with equal amounts they would not move);
+   4.5a q11 (heparin, an anticoagulant, keeps the blood from clotting in the tubes; the book only names it as the
+   anticoagulant).
+2. The book's figures differ from some other books (the blind solver noted ureters of 25-30 cm, an urge at 200-300 ml,
+   and other shares for the organic and inorganic parts of urine); the questions follow this book: 30 cm, 300-400 ml,
+   2.5% and 1.5%.
+3. 4.4b q12 rests on the book's statement that much sugar can bring sugar into a normal person's urine. Check the page;
+   a doctor might put it more carefully.
+4. Two readings say heparin is added again when the blood goes back to the body; that is not asked.
+5. Blind tagging, first pass: 88 of 108 agreed. 20 options were replaced or their mistakes sharpened (4.5a q1 rewritten
+   as name and meaning; options changed in 4.4b q6, q8, q10, q12, 4.5a q8, q9, q11, q12; the descriptions of
+   BIO-EXCR-URIN-SIZE, -BLAD, -TUBE, BIO-EXCR-COMP-PH, BIO-EXCR-DIAL-PARTS and -REAB widened to name what the options
+   test). A fresh agent then solved the block again (36 of 36) and tagged it again: 107 of 108 agreed; 4.4a q11 D
+   ("can hold only about 50 ml") is kept as the bladder mistake (both the bladder and the volume mistake fit).
+6. Questions that show each other's answers and must not share a quiz: 4.4a q1 and q4 with each other and with q6;
+   4.4a q5 with q10; 4.4a q7 with q11; 4.4a q8 with q11 and q12; 4.4b q1 and q5 with q11; 4.4b q2 and q3 with q11;
+   4.4b q6 with q10; 4.5a q2 with q11; 4.5a q6 with q9 and q12; 4.5a q4 with q1.
+7. In 4.4a q12, 4.4b q12 and 4.5a q12 ("which judgement is best") the correct option is the only one built on a true
+   fact, so a careful student can answer by elimination. Kept, as in Blocks A and B.
