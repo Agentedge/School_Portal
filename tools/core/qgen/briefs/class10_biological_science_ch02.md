@@ -35,9 +35,9 @@ exercises (pp. 43-46).
 | B | 4 | 2.2a | Nasal cavity, pharynx, epiglottis and larynx; Activity-1, swallowing and breathing (pp. 27-29) | 12 questions drafted |
 | B | 5 | 2.2b | Trachea, bronchi, bronchioles and alveoli; millions of alveoli and their surface (pp. 28-29) | 12 questions drafted |
 | B | 6 | 2.3a | The mechanism of breathing: ribs, chest muscles and diaphragm in inspiration and expiration (p. 30) | 12 questions drafted |
-| C | 7 | 2.3b | The lungs: spongy, the left one smaller, pleura, breathing at rest and in exercise, nerves, lung volumes (p. 31) | to do |
-| C | 8 | 2.4a | Exchange of gases in the alveoli by diffusion; the table of inhaled and exhaled air (pp. 31-32) | to do |
-| C | 9 | 2.4b | Transport of gases by blood and exchange at the tissues: haemoglobin, oxyhaemoglobin, iron, bicarbonate, altitude (pp. 32-33) | to do |
+| C | 7 | 2.3b | The lungs: spongy, the left one smaller, pleura, breathing at rest and in exercise, nerves, lung volumes (p. 31) | 12 questions drafted |
+| C | 8 | 2.4a | Exchange of gases in the alveoli by diffusion; the table of inhaled and exhaled air (pp. 31-32) | 12 questions drafted |
+| C | 9 | 2.4b | Transport of gases by blood and exchange at the tissues: haemoglobin, oxyhaemoglobin, iron, bicarbonate, altitude (pp. 32-33) | 12 questions drafted |
 | D | 10 | 2.5a | Cellular respiration: aerobic and anaerobic, cytoplasm and mitochondria, ATP (pp. 33-34) | to do |
 | D | 11 | 2.5b | The breakdown of glucose: pyruvate, yeast and Lactobacillus, lactic acid in vigorous exercise (pp. 34-36) | to do |
 | D | 12 | 2.5c | The yeast lab activity and fermentation (pp. 36-37) | to do |
@@ -54,6 +54,8 @@ Watch points for later blocks (from the first reading, to be checked on the page
 - p. 34: the ATP figure is given in the notes as "7200 calories" per molecule. Do not ask it unless read cleanly again.
 - p. 37: the notes give ethanol's boiling point as 70 degrees C. Do not ask it unless read cleanly again.
 - p. 33: the altitude box (about half as many oxygen molecules at 13 km; a second fraction unclear) is partly garbled.
+  Block C read it again: oxygen about one fifth of its sea-level value, about half as many molecules combining. The two
+  readings do not agree cleanly, so Block C asks no fraction from this box.
 - p. 32: the notes give Hb + 4O2 with the arrow sign missing.
 - p. 46: Multiple choice item 6 (vocal cords) came back with two different option lists; do not copy its options.
 - The 19th-century chemist's name is printed "John Daper" in the notes; questions do not name him.
@@ -160,3 +162,53 @@ Block B review notes (for the teacher who reads it):
    "the moist surface for gas transfer".
 5. Questions that show each other's answers and must not share a quiz: 2.2a q12 with q3, q4 and q7; 2.2b q1 with q3;
    2.2b q2 with q12; 2.3a q1 with q6, q7 and q12; 2.3a q5 with q9. 2.2a q11 may be only Medium.
+
+## Block C briefs
+
+Textbook facts used (two passes of the reading tool on pp. 30-33, which agreed except on the fractions in the altitude
+box, which are not used):
+- p. 31, Do you know: the lungs are spongy and not the same size; the left lung is slightly smaller to leave room for
+  the heart; each lung is covered by two pleura with fluid between that protects the lung and lets it slide smoothly as
+  it expands; breathing is slow and shallow at rest and deeper and faster in hard exercise, matching the needs for oxygen
+  and carbon dioxide; all breathing movements stop at once when the nerves from the brain to the breathing muscles are
+  cut (Think and discuss: what can be concluded).
+- p. 31, Do you know: total lung capacity nearly 5800 ml; about 500 ml in or out per breath at rest; about 1200 ml left
+  after a complete breath out.
+- pp. 31-32: gases move by diffusion between the alveoli and the capillaries; carbon dioxide in the blood is exchanged
+  for oxygen; the walls of the alveoli and the capillaries are each one cell thick; the oxygen-rich blood returns to the
+  heart and is pumped to the body; the table (approximate %): oxygen 21 inhaled, 16 exhaled; carbon dioxide 0.03 and
+  4.4; nitrogen 78 and 78; Think and discuss: why oxygen differs, what raised the carbon dioxide.
+- pp. 32-33: at about 21% oxygen almost all oxygen is carried on haemoglobin in the red blood cells as oxyhaemoglobin;
+  haemoglobin is a protein like chlorophyll, with iron where chlorophyll has magnesium; carbon dioxide travels mainly as
+  bicarbonate, some on haemoglobin, the rest dissolved in plasma; Hb + 4O2 gives Hb(O2)4 in the lungs, and back in the
+  tissues (the arrow cannot be read online); at sea level nearly every haemoglobin combines with oxygen; at 13 km the
+  oxygen is much lower and fewer oxygen molecules combine; life there is impossible without extra oxygen, so aircraft
+  have pressurised cabins with enriched air; in the tissues oxygen is low, perhaps one third of that in the lungs, so
+  oxyhaemoglobin gives up its oxygen.
+- p. 45: Exercises 4 (breathing faster uphill in the mountains), 5 (air leaving the alveoli for the capillaries) and 7
+  (oxygen cylinders).
+
+Core ideas and must-knows:
+- 2.3b: the left lung smaller for the heart; two pleura and their fluid; breathing at rest and in exercise and why;
+  the brain's nerves; the three volumes and simple sums with them.
+- 2.4a: diffusion across walls one cell thick; the direction of the gases; the blood back to the heart; reading the
+  table and working with it; nitrogen unchanged; where the extra carbon dioxide comes from.
+- 2.4b: oxyhaemoglobin in red cells; iron and magnesium; carbon dioxide mainly as bicarbonate; Hb(O2)4 forms in the
+  lungs and gives up oxygen in the tissues, where oxygen is low; height, aircraft cabins and oxygen cylinders.
+
+Named mistakes: in `batches/class10_biological_science_ch02_blockC.json` (6 or 7 per topic).
+
+Block C review notes (for the teacher who reads it):
+1. The altitude box (p. 33) is used only for "much less oxygen, fewer molecules combine, extra oxygen needed". Its
+   fractions (one fifth, about half) came back differently in two readings and are not asked. 2.3b q10 (walking uphill)
+   uses this box together with the exercise box, so serve it after 2.4b.
+2. 2.3b q6 (16 breaths of 500 ml) and q7 (5800 - 1200 = 4600 ml) are our sums from the book's volumes; the book's
+   Pranayama annexure (p. 47, not used) gives the same 4600 ml.
+3. 2.4a q9 (nitrogen is neither used nor given out) and 2.4a q10 (where the extra carbon dioxide comes from) are our
+   answers to the book's table and Think and discuss; the book prints no answers. 2.4a q7 B (16) can be read as a
+   table slip or a skipped sum; it is tagged as a table slip.
+4. 2.4b q10 (a mountaineer's cylinder) answers only the mountaineer half of Exercise 7; the book says only that deep-sea
+   diving causes "other problems", so divers are not asked.
+5. Questions that show each other's answers and must not share a quiz: 2.3b q12 with q1, q2 and q3; 2.3b q11 with q7;
+   2.4a q12 with q2, q3 and q7; 2.4a q5 with q11; 2.4b q12 with q1, q2 and q3; 2.4b q11 with q4 and q5; 2.4b q8 with
+   q9 and q10. In 2.3b q4, 2.4a q10, 2.4a q11 and 2.4b q11 the correct option is a little longer than the others.
