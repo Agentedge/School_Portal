@@ -39,9 +39,9 @@ Went's experiment (pp. 109-112); key words, summary and exercises (pp. 112-115).
 | B | 4 | 5.3a | Voluntary and involuntary responses, reflexes, the knee jerk activity, the 1875 box (pp. 98-99) | 12 questions drafted |
 | B | 5 | 5.3b | The reflex arc: its steps, short and long pathways, stepping on a sharp object, the speed of nerve signals (p. 99) | 12 questions drafted |
 | B | 6 | 5.4a | The central nervous system: the brain's protection (cranium, meninges, cerebrospinal fluid), grey and white matter, the three divisions (p. 100) | 12 questions drafted |
-| C | 7 | 5.4b | The forebrain: olfactory lobes, cerebrum, diencephalon (thalamus, hypothalamus) and their work (p. 101) | to do |
-| C | 8 | 5.4c | The midbrain and the hindbrain: cerebellum, pons, medulla oblongata and their work (p. 101) | to do |
-| C | 9 | 5.4d | Brain weight and the spinal cord: grey and white matter reversed, Leonardo da Vinci and Stephen Hales (p. 102) | to do |
+| C | 7 | 5.4b | The forebrain: olfactory lobes, cerebrum, diencephalon (thalamus, hypothalamus) and their work (p. 101) | 12 questions drafted |
+| C | 8 | 5.4c | The midbrain and the hindbrain: cerebellum and medulla oblongata and their work (p. 101) | 12 questions drafted |
+| C | 9 | 5.4d | Brain weight and the spinal cord: grey and white matter reversed, Leonardo da Vinci and Stephen Hales (p. 102) | 12 questions drafted |
 | D | 10 | 5.5a | The peripheral nervous system: cranial and spinal nerves, dorsal and ventral roots, Bell and Magendie (pp. 102-103) | to do |
 | D | 11 | 5.5b | The autonomic nervous system: sympathetic and parasympathetic, their effects (pp. 103-104) | to do |
 | E | 12 | 5.6a | Chemical coordination: the story of insulin, the islets of Langerhans, hormones (pp. 105-106) | to do |
@@ -206,3 +206,68 @@ Block B review notes (for the teacher who reads it):
 5. Questions that show each other's answers and must not share a quiz: 5.3a q3 with 5.3b q5 (option D names 1875);
    5.3a q4 with q11; 5.3a q5 with q9; 5.3a q6 with q10; 5.3b q1 with q2 and q6; 5.3b q4 with q8 and q12; 5.4a q2 with q12;
    5.4a q4 with q8 and q11; 5.4a q5 with q9 and q12; 5.4a q6 with q7 and q10.
+
+## Block C briefs
+
+Textbook facts used (two passes of the reading tool on pp. 100-102, which agreed on everything below):
+- pp. 100-101, forebrain: the olfactory lobes, club-shaped, seen from below, for the sense of smell; the cerebrum, two
+  cerebral hemispheres, the surface folded into gyri (elevations) and sulci (depressions), the sulci dividing each
+  hemisphere into four lobes (their names left to the teacher); the cerebrum is the seat of thinking, memory,
+  reasoning, perception, emotions and speech and interprets cold, heat, pain and pressure; the diencephalon,
+  rhomboidal, between the cerebrum and the midbrain, made of the thalamus and the hypothalamus: a relay centre for
+  sensory impulses such as pain, temperature and light, a reflex centre for muscular activities, a centre for emotions
+  such as anger, and a centre for water balance, blood pressure, body temperature, sleep and hunger; the hypothalamus
+  controls the pituitary, the master gland.
+- p. 101, midbrain: small, thick and stalked, joining the forebrain to the cerebellum and the pons, with the optic
+  lobes; it relays motor impulses from the cerebral cortex to the spinal cord and sensory impulses from the spinal
+  cord to the thalamus, and has the reflexes for sight and hearing.
+- p. 101, hindbrain: the cerebellum, below the cerebrum and above the medulla oblongata, two cerebellar hemispheres,
+  keeps posture, equilibrium and muscle tone and coordinates the voluntary movements started by the cerebrum; the
+  medulla oblongata, almost triangular, from the pons to the spinal cord, with the centres for cardiac, respiratory and
+  vasomotor activities (vasomotor: action on blood vessels that changes their diameter) and the reflexes of
+  swallowing, coughing, sneezing and vomiting.
+- p. 101 or 102, Do you know: the average adult brain weighs about 1375 g in men and 1275 g in women; the brain is
+  about 1400 g, a little over 2% of body weight, and uses 20% of the body's energy.
+- pp. 101-102, the spinal cord: from the medulla oblongata through the neural canal of the vertebral column to the
+  lumbar region; almost cylindrical; white matter outside and grey matter at the centre, the reverse of the brain;
+  myelinated axons leave it on both sides; Leonardo da Vinci (1452-1519) and Stephen Hales (1677-1771) recorded that
+  frogs whose brains were destroyed still moved their muscles when the skin was pinched or pricked, but died as soon as
+  the spinal cord was destroyed by pushing a needle down it; so the cord is not just a route for the brain's
+  instructions but may be a control centre in its own right.
+
+Not used: the pons (named and drawn, but no work printed for it); which of the diencephalon's tasks belong to the
+thalamus and which to the hypothalamus (one reading gives the relay to the thalamus, the other lists the tasks for the
+diencephalon as a whole), so the questions say "the diencephalon", except that the hypothalamus controls the pituitary
+(both readings); one reading's "master control centre of the endocrine system" for the hypothalamus (not in the other);
+the four lobes and the part joining the hemispheres (not printed); one reading's sentence that 16th and 17th century
+workers showed the Greek view wrong (not in the other).
+
+Core ideas and must-knows:
+- 5.4b: smell, thinking and sensations, the diencephalon's centres, gyri and sulci, four lobes, the hypothalamus and the
+  master gland.
+- 5.4c: the midbrain's relays and reflexes; the cerebellum's position and work; the medulla's shape, position,
+  centres and reflexes; the meaning of vasomotor.
+- 5.4d: the brain weight figures; where the spinal cord runs and ends; grey and white matter reversed; the frog
+  experiments and what they showed.
+
+Named mistakes: in `batches/class10_biological_science_ch05_blockC.json` (5 per topic), with the Biological Science
+short codes.
+
+Block C review notes (for the teacher who reads it):
+1. Answers worked out by us: 5.4c q9 (a man who thinks clearly but loses his balance most likely has a hurt cerebellum;
+   the book gives the cerebellum's work but no such case); 5.4c q10 (the cerebellum coordinates a voluntary movement the
+   cerebrum starts, from the book's wording); 5.4d q8 (1400 g at a little over 2% gives a body of a little under 70 kg);
+   5.4b q12 (pain relayed by the diencephalon and interpreted by the cerebrum, joining two facts the book gives
+   separately).
+2. 5.4d q1 asks the men's average (1375 g) and q8 uses the book's other figure (about 1400 g); both are printed.
+3. 5.4b q10 A ("thinking, memory, smell") is wrong because the book gives smell to the olfactory lobes; the blind
+   solver noted that a student might think the cerebrum interprets every sensation. The book lists cold, heat, pain and
+   pressure only.
+4. Blind solve 36 of 36. Blind tagging 98 of 108. Changes: 5.4d q8 D, q9 D, q10 D and q12 D were replaced (no named
+   mistake led to them); 5.4b q10 A was retagged; the descriptions of FORE-PIT, FORE-CEREB, HIND-MED, HIND-MID, HIND-POS,
+   CORD-WT and CORD-HIST were sharpened to settle 5.4b q3 D, 5.4b q5 D, 5.4c q3 A and 5.4c q11 A and B. A fresh solve of
+   the 10 changed questions agreed 10 of 10 and a fresh tag check 28 of 30; the two differences (5.4d q9 D and q10 D each
+   carried two ideas) were reworded to one idea each.
+5. Questions that show each other's answers and must not share a quiz: 5.4b q3 and q5 with q11; 5.4b q8 with q12;
+   5.4b q4 with q10; 5.4c q2 and q7 with q11 and q12; 5.4c q1 with q9 and q10; 5.4d q2 and q8 with q12; 5.4d q6 with
+   q11; 5.4d q7 and q9 with q10.
