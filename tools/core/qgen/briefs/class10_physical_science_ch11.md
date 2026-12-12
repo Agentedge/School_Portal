@@ -49,9 +49,9 @@ suggested experiment and project (pp. 250-252). No answers are printed for any e
 | D | 10 | 11.4b | Metals in the middle: roasting, reduction by carbon and CO, auto-reduction of Cu2S (p. 244) | 12 questions drafted |
 | D | 11 | 11.4c | Reduction by a more reactive metal: Ti by Mg or Na; the thermite process (Multiple choice item 9) (pp. 244-245) | 12 questions drafted |
 | D | 12 | 11.4d | Metals at the bottom: mercury from cinnabar, silver with cyanide and zinc (p. 245) | 12 questions drafted |
-| E | 13 | 11.5a | Refining: impurities, distillation, poling, liquation (p. 246) | to do |
-| E | 14 | 11.5b | Electrolytic refining of copper: anode, cathode, electrolyte, anode mud (p. 246) | to do |
-| E | 15 | 11.6a | Corrosion: examples, Activity 2 (the three test tubes) (p. 247) | to do |
+| E | 13 | 11.5a | Refining: impurities, distillation, poling, liquation (p. 246) | 12 questions drafted |
+| E | 14 | 11.5b | Electrolytic refining of copper: anode, cathode, electrolyte, anode mud (p. 246) | 12 questions drafted |
+| E | 15 | 11.6a | Corrosion: examples, Activity 2 (the three test tubes) (p. 247) | 12 questions drafted |
 | F | 16 | 11.6b | How iron rusts: the electrochemical reactions, rust Fe2O3.xH2O (p. 248) | to do |
 | F | 17 | 11.6c | Preventing corrosion; alloys: steel, stainless steel, 22-carat gold (p. 248) | to do |
 | F | 18 | 11.7a | Smelting in the blast furnace: fuel, flux, the reactions, slag (Multiple choice item 10) (p. 249) | to do |
@@ -301,3 +301,67 @@ For a teacher (A PERSON MUST LOOK):
    gas); 11.4b q8, q10 and q11 (the auto-reduction equations); 11.4b q7 and q12 (Fe2O3 + 3CO); 11.4c q1, q9 and q11
    (aluminium the reducing agent, the thermite equation); 11.4c q3, q7 and q8 (the titanium equations); 11.4c q2 and q10
    (the rails); 11.4d q3, q4, q6, q7 and q10 (the mercury equations); 11.4d q5, q8 and q12 (zinc and the cyanide).
+
+## Block E briefs
+
+Textbook facts used (pp. 245-247, 251): the crude metal is contaminated with unchanged ore, other metals present in the
+ore and non-metals; blister copper from copper iron pyrites contains copper sulphide, iron and sulphur; refining methods:
+distillation (low-boiling metals such as zinc and mercury with high-boiling metals as impurities; the pure metal is
+collected as the distillate), poling (the molten metal stirred with logs (poles) of green wood; impurities leave as gases
+or are oxidised to scum (slag); the reducing gases from the wood prevent the oxidation of copper; used for blister
+copper), liquation (a low-melting metal such as tin made to flow on a sloping surface away from high-melting impurities),
+electrolytic refining (impure copper anode, pure copper strips as cathode, an acidified solution of copper sulphate;
+anode Cu -> Cu2+ + 2e-, cathode Cu2+ + 2e- -> Cu, in general M -> Mn+ + ne- and Mn+ + ne- -> M; soluble impurities go into
+solution, insoluble ones settle below the anode as anode mud with antimony, selenium, tellurium, silver, gold and
+platinum, whose recovery may meet the cost of refining; zinc may also be refined this way); corrosion: the metal is
+oxidised by losing electrons, generally to oxygen; the rusting of iron (iron oxide), the tarnishing of silver (silver
+sulphide), the green coating on copper (copper carbonate); rust is hydrated ferric oxide Fe2O3.XH2O; Activity 2: nails in
+A with water and air, in B with boiled distilled water and about 1 ml of oil (the oil floats and stops air dissolving),
+in C with anhydrous calcium chloride (it absorbs moisture from the air); the nails rust in A but not in B or C; both air
+and water are needed. Application item 2 (two methods that give very pure metals). The rusting equations (p. 248) are
+left for Block F (11.6b).
+
+Core ideas and must-knows:
+- 11.5a: what the crude metal holds; refining is the third step and is not concentration; which method suits which
+  metal and why (low boiling point, low melting point, blister copper); which part is collected in distillation and which
+  part flows in liquation; what the green wood's gases do.
+- 11.5b: the anode, the cathode and the electrolyte; the two electrode reactions and the general one; anode mud, where it
+  forms, what it holds and why it is worth recovering; electron and atom counts; the anode wears away and the cathode
+  grows.
+- 11.6a: corrosion as oxidation; the three examples and their substances; rust's formula; the three tubes, what the oil
+  and the calcium chloride do, where the nails rust, and what each pair of tubes shows.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch11_blockE.json` (5 or 6 per topic), each with its
+detailed code and the Physical Science short code (CON, FORM, CALC).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 99 of 108; all 9 worked out:
+- 11.5a q4 D ("the impurities boil away", NONE): MELT widened to working by boiling the impurities away; retagged MELT.
+- 11.5a q9 D (froth flotation for blister copper, STEP or MATCH): retagged MATCH, which now names a concentration method
+  used as refining.
+- 11.5a q11 B and C (P's "refining removes the sand and clay from the ore", STEP or IMP): P now says refining is done on
+  the ore, before the metal is got, to remove its gangue (STEP); IMP narrowed to what the crude metal holds.
+- 11.5b q4 C ("sodium and potassium", NONE): replaced by "the soluble impurities, which settle as mud" (MUD).
+- 11.6a q3 D, q7 C, q8 B and q11 B (CONTROL against NEED or TUBE): retagged CONTROL, which now names a wrong conclusion
+  from comparing tubes (including "the oil or the calcium chloride causes rusting"); TUBE narrowed to the job of the oil
+  or the calcium chloride.
+- From the agent's notes: the right options of 11.5a q1, q8, 11.5b q4, 11.6a q5 and q11, the longest, were shortened or
+  the wrong ones lengthened.
+- The 11 changed questions were solved and tagged again by a second pair of agents: 11 of 11; 33 of 33.
+- Kept with a reason: 11.6a q11 A ("B has water in it, so its nails rust") is NEED; CONTROL also fits, since it says the
+  nails in B rust. 11.6a q3 B and C (rust in B or in C) are CONTROL; NEED also fits. 11.6a q8 C ("water alone is enough")
+  is NEED; CONTROL is a weaker second fit. 11.5a q8 D ("the wood separates the gangue") is STEP; MATCH is a weaker fit.
+  11.5b q11 D (the set-up accepted as right) is ELEC; it also carries the SOLN mistake.
+
+For a teacher (A PERSON MUST LOOK):
+1. No answers are printed for this part of the chapter.
+2. The reading tool gives blister copper as holding "copper sulphide, iron and sulphur" (an agent noted blister copper is
+   usually described as copper with copper oxide and gases); 11.5a q9 quotes the book's list; check the page.
+3. The book gives no colours: rust, the silver tarnish and the copper coating are asked by substance only; "copper
+   carbonate" is the book's word (chemically a basic carbonate).
+4. The boiling and melting points in 11.5a q7 (900, 2500, 230 and 1500 degrees C) and the counts in 11.5b (50 atoms,
+   30 atoms, n = 3) are ours.
+5. Several questions show each other's answers and must not share a quiz: 11.5a q1 and q11 (the impurities, nearly the
+   same words); 11.5a q2, q6, q7 and q10 (distillation); 11.5a q3, q8, q9 and q12 (poling); 11.5a q4 and q7 (liquation);
+   11.5b q1, q2 and q11 (the electrodes and electrolyte); 11.5b q3, q4 and q8 (anode mud); 11.5b q5, q6, q10 and q12 (the
+   electrode reactions); 11.6a q3, q7, q8, q10, q11 and q12 (Activity 2's tubes); 11.6a q4 and q6 (the oil and the
+   calcium chloride).
