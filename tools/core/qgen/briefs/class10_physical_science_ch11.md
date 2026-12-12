@@ -52,9 +52,9 @@ suggested experiment and project (pp. 250-252). No answers are printed for any e
 | E | 13 | 11.5a | Refining: impurities, distillation, poling, liquation (p. 246) | 12 questions drafted |
 | E | 14 | 11.5b | Electrolytic refining of copper: anode, cathode, electrolyte, anode mud (p. 246) | 12 questions drafted |
 | E | 15 | 11.6a | Corrosion: examples, Activity 2 (the three test tubes) (p. 247) | 12 questions drafted |
-| F | 16 | 11.6b | How iron rusts: the electrochemical reactions, rust Fe2O3.xH2O (p. 248) | to do |
-| F | 17 | 11.6c | Preventing corrosion; alloys: steel, stainless steel, 22-carat gold (p. 248) | to do |
-| F | 18 | 11.7a | Smelting in the blast furnace: fuel, flux, the reactions, slag (Multiple choice item 10) (p. 249) | to do |
+| F | 16 | 11.6b | How iron rusts: the electrochemical reactions, rust Fe2O3.xH2O (p. 248) | 12 questions drafted |
+| F | 17 | 11.6c | Preventing corrosion; alloys: steel, stainless steel, 22-carat gold (p. 248) | 12 questions drafted |
+| F | 18 | 11.7a | Smelting in the blast furnace: fuel, flux, the reactions, slag (Multiple choice item 10) (p. 249) | 12 questions drafted |
 | G | 19 | 11.7b | Roasting and calcination (p. 249) | to do |
 | G | 20 | 11.7c | Flux and slag: acidic and basic gangue (p. 250) | to do |
 | G | 21 | 11.7d | Furnaces: hearth, chimney, fire box; blast, reverberatory and retort furnaces (p. 250) | to do |
@@ -365,3 +365,78 @@ For a teacher (A PERSON MUST LOOK):
    11.5b q1, q2 and q11 (the electrodes and electrolyte); 11.5b q3, q4 and q8 (anode mud); 11.5b q5, q6, q10 and q12 (the
    electrode reactions); 11.6a q3, q7, q8, q10, q11 and q12 (Activity 2's tubes); 11.6a q4 and q6 (the oil and the
    calcium chloride).
+
+## Block F briefs
+
+Textbook facts used (pp. 247-250, 252): corrosion is essentially an electrochemical phenomenon; at a spot where iron is
+oxidised, that spot behaves as the anode, 2Fe(s) -> 2Fe2+ + 4e-; the electrons travel through the metal to another spot,
+which behaves as the cathode, where oxygen is reduced in the presence of H+, O2(g) + 4H+(aq) + 4e- -> 2H2O(l); overall
+2Fe(s) + O2(g) + 4H+(aq) -> 2Fe2+(aq) + 2H2O(l); the H+ is believed to come from H2CO3, formed when carbon dioxide
+dissolves in moisture, and other acidic oxides; Fe2+ is further oxidised by atmospheric oxygen to Fe3+, which comes out
+as rust, hydrated ferric oxide Fe2O3.XH2O, with further production of H+; preventing corrosion is of prime importance:
+it saves money and prevents accidents such as a bridge collapse; covering the surface with paint or chemicals such as
+bisphenol keeps it from the atmosphere; covering with other metals such as Sn and Zn, generally by electroplating; a
+sacrificial electrode of a more reactive metal such as Mg or Zn corrodes itself but saves the object; pure iron is very
+soft and stretches easily when hot, and a small amount of carbon makes it hard and strong; iron with nickel and chromium
+gives stainless steel, which will not rust; pure 24-carat gold is very soft and is alloyed with silver or copper; in
+India 22-carat gold is 22 parts of pure gold with 2 parts of silver or copper; smelting is a pyrochemical (pyre = heat)
+process in which the ore is mixed with flux and fuel and strongly heated, the ore is reduced to the molten metal and the
+gangue joins the flux as slag, which is removed; the blast furnace for haematite: ore and coke, limestone as flux, hot
+air blown in; 2C(s) + O2(g) -> 2CO(g); Fe2O3(s) + 3CO(g) -> 2Fe(l) + 3CO2(g); CaCO3(s) -> CaO(s) + CO2(g); CaO(s) +
+SiO2(s) -> CaSiO3(l) (slag); Multiple choice item 10 (the purpose of smelting: oxidise, reduce, neutralise, none of
+these). The furnace's temperature zones (Fig. 6) cannot be read reliably online and are not asked; the acidic and basic
+flux rule is left for Block G (11.7c).
+
+Core ideas and must-knows:
+- 11.6b: the anodic and cathodic spots and their reactions; electrons through the metal; where H+ comes from; Fe2+ to
+  Fe3+ to rust; electron and charge counts.
+- 11.6c: why prevention matters; how paint, a metal coat and a sacrificial metal each protect; zinc or magnesium, not
+  copper, as the sacrificial metal; iron with carbon, stainless steel, 22-carat gold and its arithmetic.
+- 11.7a: smelting reduces; fuel, flux and hot air and the job of each; the four reactions and what happens to the
+  limestone; slag; counts from the equations.
+
+Named mistakes: in the batch file `batches/class10_physical_science_ch11_blockF.json` (6 per topic), each with its
+detailed code and the Physical Science short code (CON, FORM, CALC).
+
+Checks (CONTRACT.md rule 15): blind solve by a separate agent 36 of 36. Blind tagging 95 of 108; all 13 worked out:
+- 11.6b q2 D ("back to the Fe2+ at the same spot", SITE or ION): now "to oxygen at the same spot where the iron
+  dissolves" (SITE).
+- 11.6b q8 D ("the H2CO3 makes the electrons", NONE): replaced by "oxygen gives up the 4 electrons that iron takes"
+  (HALF).
+- 11.6b q10 D (+4 and 0, ION or CALC): retagged CALC, which now names leaving out the charge of H+ or Fe2+.
+- 11.6b q12 C (rust as iron carbonate, ACID or ION): retagged ION, which now names rust as some other compound.
+- 11.6c q1 D (paint as the answer for a sacrificial electrode, NONE): replaced by "any metal, more or less reactive,
+  joined to the object" (SACR).
+- 11.6c q3 B ("tin or zinc, melted into the iron", ALLOY or COAT): replaced by "tin or zinc, rubbed on as a dry powder"
+  (COAT) after a second agent also split on it.
+- 11.6c q4 B, q5 D and q8 D: retagged BARRIER, ALLOY and SACR, matching the descriptions.
+- 11.6c q9 C ("corrode in place of other metals", SACR or ALLOY): replaced by "soft enough for jewellery, like gold"
+  (ALLOY).
+- 11.6c q11 C ("only gold needs protecting, since it rusts", ALLOY or WHY): now "only worth doing for costly gold
+  ornaments" (WHY, widened).
+- 11.7a q1 D ("None of these", NONE): kept, because it is the book's own Multiple choice item 10; PURP now names not
+  knowing that the purpose is to reduce.
+- 11.7a q12 B ("Both", SLAG or PURP): Q now makes only the slag mistake, so Q and Both are SLAG.
+- From the agents' notes: 11.6c q7 D's "6 g" (no clear slip) replaced by "about 3.3 g" (dividing by 22); CALC in 11.7a
+  now also names multiplying where one should divide; the right options of 11.6b q3, 11.6c q1, q11 and 11.7a q8, the
+  longest, were evened out.
+- The 16 changed questions (and 11.7a q7, whose description changed) were solved and tagged again by a second pair of
+  agents: 17 of 17; 48 of 51. The three were fixed (CALC widened for 11.6b q10 A and D; 11.6c q3 B replaced) and checked
+  by a third agent: 2 of 2; 6 of 6.
+- Kept with a reason: 11.6b q1 C ("iron takes up electrons from the air") is HALF; PATH is a second fit. 11.6b q11 A
+  ("right on both counts") is SITE; it also carries PATH. 11.7a q3 C (slag as the flux) is SLAG; ROLE also fits. 11.7a
+  q11 D ("the hot air is the only fuel") is AIR; ROLE also fits. 11.6c q10 C ("painted badly") is BARRIER, a loose fit.
+
+For a teacher (A PERSON MUST LOOK):
+1. No answers are printed for this part; Multiple choice item 10 (reduce) is answered from the definition of smelting.
+2. The book says coating with Sn or Zn is "generally done by electroplating" (as read online); an agent noted that zinc
+   is often applied by dipping (galvanising), which the book does not mention here. Check 11.6c q3 against the page.
+3. Every count (6 Fe, 3 O2, 48 g and 36 g ornaments, 10 C, 8 Fe) is ours, worked from the printed equations and the
+   22-in-24 rule.
+4. The book's 2C + O2 -> 2CO is used as printed (coke burning straight to CO); 11.7a q9 says the hot air burns the coke
+   to CO.
+5. Several questions show each other's answers and must not share a quiz: 11.6b q1, q4, q8 and q10 (the electrode
+   reactions); 11.6b q2 and q11 (electrons through the metal); 11.6b q3 and q9 (H2CO3); 11.6b q5 and q12 (Fe3+ and
+   rust); 11.6c q1, q8 and q10 (the sacrificial metal); 11.6c q5, q6, q7 and q12 (22-carat gold); 11.6c q4 and q11 (the
+   reasons); 11.7a q1, q2 and q12 (smelting reduces); 11.7a q3, q4, q8, q10 and q11 (limestone, flux and slag); 11.7a
+   q5, q6 and q9 (coke and CO).
