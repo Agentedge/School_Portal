@@ -36,9 +36,9 @@ prevention and environmental ethics (pp. 209-210).
 | A | 1 | 9.1a | Environment, habitat and food chains: biotic and abiotic factors, the arrows, short chains, energy lost as heat (pp. 193-194) | 12 questions drafted |
 | A | 2 | 9.1b | Ecosystems and climate, the food web, niche and habitat, Activity-1 (pp. 194-196, 204) | 12 questions drafted |
 | A | 3 | 9.2a | Ecological pyramids and the pyramid of numbers: Charles Elton, the three types, the forest example, when it is not a pyramid (pp. 196-197) | 12 questions drafted |
-| B | 4 | 9.2b | The pyramid of biomass: biomass and biofuel, the inverted pond pyramid, 10-20 percent passed on (pp. 197-198) | to do |
-| B | 5 | 9.2c | The pyramid of energy: food as chemical energy, energy lost as heat, always upright (pp. 199-200) | to do |
-| B | 6 | 9.3a | Human activities and the story of Kolleru Lake: aquaculture, pollutants, eutrophication, low DO and high BOD, Operation Kolleru (pp. 201-203) | to do |
+| B | 4 | 9.2b | The pyramid of biomass: biomass and biofuel, the inverted pond pyramid, 10-20 percent passed on (pp. 197-198) | 12 questions drafted |
+| B | 5 | 9.2c | The pyramid of energy: food as chemical energy, energy lost as heat, always upright (pp. 199-200) | 12 questions drafted |
+| B | 6 | 9.3a | Human activities and the story of Kolleru Lake: aquaculture, pollutants, eutrophication, low DO and high BOD, Operation Kolleru (pp. 201-203) | 12 questions drafted |
 | C | 7 | 9.4a | Monoculture, pesticides, bioaccumulation and biomagnification (p. 205) | to do |
 | C | 8 | 9.4b | The Edulabad Water Reservoir study and Minamata disease (pp. 205-207) | to do |
 | C | 9 | 9.5a | The sparrow campaign in China (pp. 208-209) | to do |
@@ -125,3 +125,75 @@ Block A review notes (for the teacher who reads it):
 5. Questions that show each other's answers and must not share a quiz: 9.1a q3 with q11; 9.1a q6 with q7 and q11;
    9.1a q4 with q8 and q10; 9.1b q1 with q2 and q9; 9.1b q5 with q6 and q11; 9.2a q3 with q7 and q10; 9.2a q5 with q6;
    9.2a q8 with q10, q11 and q12.
+
+## Block B briefs
+
+Textbook facts used (two or three passes of the reading tool on pp. 197-203, which agreed on everything below unless
+noted):
+- p. 197: biomass is organic material made from carbon dioxide fixed in photosynthesis (trees, crops, grasses, algae,
+  aquatic plants, residues and waste); biomass used to produce energy is called biofuel; the pyramid of biomass shows the
+  quantity of living matter at each trophic level and on land decreases from producers to top carnivores. No units.
+- p. 198, "Are the pyramids always upright?": in an aquatic ecosystem the biomass of phytoplankton is very small compared
+  with that of the crustaceans and small herbivorous fish that feed on them, and the large carnivorous fish have still
+  more, so the pyramid of biomass is inverted; about 10 to 20 percent of biomass passes from one trophic level to the
+  next. "Do you know?" box: biomass as fuel reduces dependence on fossil fuels such as coal and petrol and reduces air
+  pollution; burning it gives back the same carbon dioxide it took in.
+- pp. 198-199: only a small part of the food eaten becomes new tissue; much is undigested or used for energy to stay
+  alive; many animals turn no more than 10 percent of their food into body tissue, some herbivores even less; the chain
+  plankton -> fish -> humans (no numbers).
+- pp. 199-200: food is chemical energy stored in organic matter; only green plants and photosynthetic bacteria with
+  chlorophyll change sunlight into chemical energy; organisms use most of the energy they take in for work, growth and
+  reproduction, and much is lost as heat, which other organisms cannot use; the pyramid of energy is always upright;
+  fig-7 labels: solar energy, producers (chemical energy), consumers (chemical energy), heat.
+- pp. 201-203, Kolleru: one of the largest freshwater lakes in India, between West Godavari and Krishna districts of
+  Andhra Pradesh; catchment up to 6121 km2; excess water to the Bay of Bengal through the Upputeru channel, about 65 km;
+  declared a bird sanctuary by the Government of India in November 1999; 193 bird species; migratory birds from northern
+  Asia and Eastern Europe from October to March, about 20,00,000 a year; shrinking and pollution over three decades seen
+  in satellite pictures; aquaculture from the eighties, almost the whole lake under cultivation by 1996, bunds that
+  diverted its natural flow and cut its water-holding capacity; pollutants from agricultural runoff, fish tank discharges,
+  industrial effluents and municipal and domestic sewage; excess nutrients and the explosive growth of Eichhornia and
+  Pistia (eutrophication); water more alkaline, turbid and nutrient-rich, with low dissolved oxygen and high BOD,
+  affecting water animals; water-borne diseases (diarrhoea, typhoid, amoebiasis) and more vector-borne diseases; fish and
+  prawn diseases and abandoned farms; siltation, encroachment and blocked canals; 15 local fish varieties endangered by
+  aquaculture; more fish in surface water as dissolved oxygen fell; Operation Kolleru, a committee of the Ministry of
+  Environment and Forest to restore the lake's balance (one reading puts it on p. 203, another on p. 204).
+- Not used: fig-6's labels (algae, insects, fish), which do not match the text's phytoplankton and fish; Table-1 and
+  Table-2 (garbled online); the rivers whose flood plains feed the lake (not named in the readings); the figure of "20
+  million residents" (unclear whether it means people); Operation Kolleru (not asked).
+
+Core ideas and must-knows:
+- 9.2b: what biomass is and is not; biofuel against fossil fuels; the land pyramid falls; the pond pyramid is inverted;
+  10 to 20 percent passed on; no more than 10 percent of food made into tissue; working the share backwards.
+- 9.2c: food as chemical energy; only plants and photosynthetic bacteria trap sunlight; energy used for work, growth and
+  reproduction and lost as heat; heat cannot be used again; the energy pyramid always upright, even where biomass is
+  inverted.
+- 9.3a: the lake's basic facts; aquaculture, bunds and shrinking; the four pollutant sources; eutrophication; low DO and
+  high BOD; the effects on fish, birds and people.
+
+Named mistakes: in `batches/class10_biological_science_ch09_blockB.json` (5, 5 and 6), each with a detailed code and
+the Biological Science short code.
+
+Block B review notes (for the teacher who reads it):
+1. Answers the book asks for but does not print, or that we worked out from its sentences: 9.2b q8 and q12 (10 percent
+   of 100 kg; working 10 to 20 percent backwards); 9.2c q9 and q12 (little energy reaches humans or the rabbit's eater);
+   9.2c q10 (a pond's energy pyramid is upright even though its biomass pyramid is inverted: the book says the energy
+   pyramid is always upright); 9.3a q8 (more fish near the surface as oxygen fell); 9.3a q10 (the order nutrients ->
+   weeds -> low oxygen -> fish suffer, from the order of the book's sentences); 9.3a q12 (why fewer birds came; the book
+   asks on p. 203 without answering).
+2. The book says the Government of India declared Kolleru a bird sanctuary in November 1999 (9.3a q3). The solver noted
+   that other sources give the state government as the body; the question asks only the year.
+3. 9.2c q5 and q12 follow the book's sentence that organisms use most of the energy they take in for work, growth and
+   reproduction. The solver noted that wider biology puts most of the loss in respiration.
+4. Blind solve 36 of 36. Blind tagging 94 of 108. Changes: 9.2b q1 D, q7 B, q9 D, 9.2c q5 B, q10 B and 9.3a q8 D
+   (tagged NONE) replaced; 9.2b q5 D and 9.2c q2 C kept with BIO-ENV-BIO-DEF and BIO-ENV-EN-FORM widened; 9.2b q12 C
+   moved to BIO-ENV-BIO-PCT, 9.2c q6 B to BIO-ENV-EN-SOURCE, 9.2c q11 D to BIO-ENV-EN-HEAT, 9.3a q10 D to
+   BIO-ENV-KOL-EUTRO, 9.3a q11 A and C to BIO-ENV-KOL-CAUSE, as the agent read them. From the solver's notes: 9.2b q4 D
+   (said the same as B) and 9.3a q4 B replaced, 9.2b q8's right option reworded, 9.3a q8's question reworded. A fresh
+   solve of the 16 changed questions agreed 16 of 16 and a fresh tag check 44 of 48; after it, 9.3a q4 was rewritten
+   (its question gave the answer away and D was NONE), 9.3a q10's statements were renumbered so the answer is not 1, 2,
+   3, 4, and BIO-ENV-EN-SOURCE was widened to cover 9.2c q10 D; those last changes were checked by us only.
+5. Kept as they are, for a teacher to judge: 9.2b q12 C fits BIO-PCT and BIO-LAND, 9.2c q6 B fits SOURCE and HEAT, and
+   9.2c q10 B fits SHAPE and HEAT (each kept on the first); weak wrong options in 9.2b q7, 9.2c q11 and 9.3a q11.
+6. Questions that show each other's answers and must not share a quiz: 9.2b q3 with q11 and q12; 9.2b q6 with q10 and
+   q11; 9.2b q7 with q9; 9.2c q1 with q6; 9.2c q3 with q7 and q10; 9.2c q4 with q11; 9.2c q5 with q12; 9.3a q4 with q10;
+   9.3a q6 with q8; 9.2b q6 with 9.2c q10.
