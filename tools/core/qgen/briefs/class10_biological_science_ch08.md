@@ -42,9 +42,9 @@ their dating, Archaeopteryx (p. 187), human evolution (p. 188); the human being 
 | B | 4 | 8.3a | The monohybrid cross: parents, F1, F2, assumptions 1-3, the law of dominance (pp. 172-173) | 12 questions drafted |
 | B | 5 | 8.3b | Phenotype and genotype: 3:1 and 1:2:1, homozygous and heterozygous, testing F2 plants by self-pollination (pp. 173-174) | 12 questions drafted |
 | B | 6 | 8.3c | The dihybrid cross, the law of segregation and Annexure-I on independent assortment (pp. 175, 192) | 12 questions drafted |
-| C | 7 | 8.3d | Activity-4, the bag-and-strip game (p. 176) | to do |
-| C | 8 | 8.4a | Heredity, genes, alleles and DNA, Watson and Crick (p. 177) | to do |
-| C | 9 | 8.4b | Sex determination, the X and Y chromosomes, the fruit fly box (p. 178) | to do |
+| C | 7 | 8.3d | Activity-4, the bag-and-strip game (p. 176) | blocked: see Block C notes |
+| C | 8 | 8.4a | Heredity, genes, alleles and DNA, Watson and Crick (p. 177) | 12 questions drafted |
+| C | 9 | 8.4b | Sex determination, the X and Y chromosomes, the fruit fly box (p. 178) | 12 questions drafted |
 | D | 10 | 8.5a | Activity-5: the beetle stories, natural selection and genetic drift (pp. 179-181) | to do |
 | D | 11 | 8.5b | Acquired and inherited traits: starvation, Lamarck, Weismann (pp. 181-182) | to do |
 | D | 12 | 8.6a | Darwin's voyage, the Galapagos finches, Lyell and Malthus (pp. 182-183) | to do |
@@ -194,3 +194,61 @@ Block B review notes (for the teacher who reads it):
 6. Questions that show each other's answers and must not share a quiz: 8.3a q1 with q9, q10 and q11; 8.3a q3 with q9;
    8.3a q4 with q11 and q12; 8.3a q5 with q10; 8.3b q2 with q3 and q11; 8.3b q3 with q9, q10 and q11; 8.3b q5 with q8;
    8.3b q6 with q7 and q12; 8.3c q1 with q5 and q11; 8.3c q2 with q7, q9 and q11; 8.3c q4 with q7; 8.3c q8 with q12.
+
+## Block C briefs
+
+Textbook facts used (two passes of the reading tool on pp. 176-178, which agreed on everything below):
+- p. 177: people say a child resembles a grandparent or an aunt; heredity is the passing of characters or traits from
+  parents to offspring; inheritance is traits passing from one generation to the next; Mendel's pair of factors for each
+  trait are the alleles, the pair of contrasting factors for one trait, now known as genes; a gene is a segment of DNA, a
+  nucleic acid, found in the nucleus of every cell, and controls the expression of a trait; in viruses RNA can also control
+  the expression of a character; traits depend on the chemical nature of DNA, and a slight change in it leads to
+  variations (hair colour, skin colour). "Do you know?" box: the structure of DNA worked out in 1953 at Cambridge by Francis
+  Crick and James Watson; a double helix like a spiral staircase; the sides of alternating sugar and phosphate groups; the
+  steps of paired bases adenine, guanine, thymine and cytosine. Fig-3: Crick, Watson and DNA.
+- p. 178: each human cell has 23 pairs (46) of chromosomes; 22 pairs of autosomes, alike in males and females; one pair of
+  allosomes (sex chromosomes), X and Y; females XX, males XY; every egg carries X; sperm carry X or Y; a Y sperm gives XY,
+  a boy; an X sperm gives XX, a girl. Fig-4: father 44+XY, mother 44+XX, sperm 22+X or 22+Y, eggs 22+X, boy 44+XY, girl
+  44+XX. The book asks who decides the sex of the baby (answer implied by Fig-4, not stated), whether sex is a trait
+  following Mendel's law of dominance and whether all your traits match your parents' (not answered). "Do you know?"
+  box: sex-linked traits in the fruit fly Drosophila melanogaster showed that genes are located on chromosomes.
+- Not used: the Nobel prize line of the DNA box (it names Franklin and Wilkins as sharing the prize with Watson and
+  Crick; in fact Rosalind Franklin had died before the 1962 prize, so no question asks about it); the scientist's name and
+  the year printed in the fruit fly box ("Walter Setton", 1956, Columbia University; both look like misprints, probably
+  for Walter Sutton and an earlier date), so the questions do not name them; the sex-and-dominance question (not answered).
+
+**Topic 8.3d (Activity-4, p. 176) is blocked.** The online copy gives the materials (long and short chart strips, red
+and white buttons, two bags A and B for the male and the female parent) and the steps (draw one strip from each bag, put
+the pair in a box of a 2 x 2 chart, repeat until the bags are empty, count pairs of two long, one long and one short,
+two short), but it first says "4 pairs" in each bag and then 2 long and 2 short; it does not say what the long and short
+strips stand for or which button colour matches which strip, and it prints no result. Twelve honest questions cannot be
+written from that without guessing. A person can unblock it by typing the activity in from the printed book.
+
+Core ideas and must-knows:
+- 8.4a: heredity; alleles now called genes; a gene a segment of DNA in the nucleus of every cell; RNA in viruses;
+  slight changes in DNA give variations; the double helix, its sides and steps, the four bases.
+- 8.4b: 23 pairs, 22 pairs of autosomes and one pair of allosomes; XX and XY; eggs with X, sperm with X or Y; reading
+  Fig-4 (22+X, 22+Y, 44+XX, 44+XY); the sperm decides the sex; the fruit fly finding.
+
+Named mistakes: in `batches/class10_biological_science_ch08_blockC.json` (6 and 6), each with a detailed code and the
+Biological Science short code.
+
+Block C review notes (for the teacher who reads it):
+1. Answers the book asks for but does not print, worked out by us from Fig-4: 8.4b q9 and q11 (the father's sperm decides
+   the sex, since every egg carries X); 8.4b q7 (an X sperm gives a girl, 44+XX).
+2. The book says alleles are "now known as genes" (p. 177); 8.4a q6 and q12 follow the book's wording. A teacher may
+   want to add that alleles are the different forms of one gene.
+3. Blind solve 24 of 24. Blind tagging 67 of 72. Changes: 8.4a q5 D and q9 C rewritten (both tagged NONE); 8.4b q8 C moved
+   to BIO-HER-SEX-AUTO, whose description now covers counting X and Y among the autosomes; 8.4b q11 C rewritten (it fitted
+   two mistakes); 8.4b q12 D moved to BIO-HER-SEX-FLY. The solver found the right option gave itself away in 8.4a q4 and
+   8.4b q9 (longest); those were reworded, and 8.4a q10 C, 8.4a q12 C and 8.4b q5 D were rewritten as each fitted two
+   mistakes. A fresh check of the 9 changed questions agreed 9 of 9 and 27 of 27. After it, 8.4b q12 D was changed once
+   more (to "the 3:1 ratio of peas holds in flies too", which BIO-HER-SEX-FLY names word for word) because it also fitted
+   BIO-HER-SEX-WHO; that last change was checked by us only.
+4. Kept as they are, for a teacher to judge: 8.4a q9 has two weak wrong options (food and sunlight; oil and soap); 8.4a q5 D
+   can be ruled out by the word "also" in the question; 8.4b q5 A (44+XY) fits two mistakes (a gamete with 44 autosomes,
+   a sperm with X and Y together) and is kept on BIO-HER-SEX-NUM; 8.4b q12 repeats in the question that sex goes with the
+   X and Y chromosomes, which points to the answer.
+5. Questions that show each other's answers and must not share a quiz: 8.4a q2 with q10 and q12; 8.4a q3 with q10;
+   8.4a q4 with q8; 8.4a q5 with q11; 8.4a q6 with q12; 8.4b q1 with q8; 8.4b q3 with q6; 8.4b q4 with q9 and q11;
+   8.4b q5 with q10; 8.4b q6 with q10.
