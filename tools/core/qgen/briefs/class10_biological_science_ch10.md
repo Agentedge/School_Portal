@@ -40,10 +40,10 @@ fuels, Fig-8 (p. 225); the Jatropha box, Minerals, Activity-3 (p. 226); Conserva
 | B | 4 | 10.2a | Water for all: salt and fresh water, ice, groundwater and surface water, the watershed box, the UN 1700 cubic metre mark, the FAO forecast, the water survey and sources of irrigation, the Australia box, Activity-1 (pp. 217, 220-222) | 12 questions drafted |
 | B | 5 | 10.3a | Case II, Kothapally: the village before, ICRISAT, community-based interventions, recharge of dry open wells, the Sri Rama Sagar Project box (pp. 217-218) | 12 questions drafted |
 | B | 6 | 10.3b | Case II, farmer-based interventions: broad bed furrows, contour planting and field bunding, Gliricidia, micro-irrigation, wasteland development and tree plantation, the results (p. 219) | 12 questions drafted |
-| C | 7 | 10.4a | Natural resources around us: renewable and non-renewable, waste, population and conflicting needs, sustainable development (pp. 222-223) | to do |
-| C | 8 | 10.4b | Forest: the world's lungs, deforestation and its effects, sustainable forestry, the Bishnoi movement, recycling paper, bamboo (pp. 223-224) | to do |
-| C | 9 | 10.4c | Soil and biodiversity: soil-wasting methods, contour strip cropping, extinction, medicinal plants, lawns, Activity-2, parks and sanctuaries (pp. 224-225) | to do |
-| C | 10 | 10.4d | Fossil fuels and minerals: what they are, uses, why to save them, alternatives, the Jatropha box, mining, Activity-3, recycling in Japan and the USA (pp. 225-227) | to do |
+| C | 7 | 10.4a | Natural resources around us: renewable and non-renewable, waste, population and conflicting needs, sustainable development (pp. 222-223) | 12 questions drafted |
+| C | 8 | 10.4b | Forest: the world's lungs, deforestation and its effects, sustainable forestry, the Bishnoi movement, recycling paper, bamboo (pp. 223-224) | 12 questions drafted |
+| C | 9 | 10.4c | Soil and biodiversity: soil-wasting methods, contour strip cropping, extinction, medicinal plants, lawns, Activity-2, parks and sanctuaries (pp. 224-225) | 12 questions drafted |
+| C | 10 | 10.4d | Fossil fuels and minerals: what they are, uses, why to save them, alternatives, the Jatropha box, mining, Activity-3, recycling in Japan and the USA (pp. 225-227) | 12 questions drafted |
 | - | - | rest | The four R's (from p. 227), key words, what we have learnt, improve your learning | blocked: beyond the 500,000 characters the reading tool returns |
 
 Watch points for later blocks (from the outline readings, to be checked on the page before use):
@@ -211,3 +211,88 @@ Block B review notes (for the teacher who reads it):
 6. Questions that show each other's answers and must not share a quiz: 10.2a q1 and q2 with q7 and q10; 10.2a q4 with q6;
    10.2a q9 with q12; 10.3a q3 with q9 and q10; 10.3a q4 with q10; 10.3a q8 with q12; 10.3a q6 with 10.3b q6;
    10.3b q1 and q2 with q10 and q11; 10.3b q4 and q9 with q12; 10.3b q5 with q7; 10.3b q8 with q11.
+
+## Block C briefs
+
+Textbook facts used (two passes of the reading tool on pp. 221-227, plus the outline reading, which agreed on
+everything below unless noted):
+- pp. 221-222, natural resources around us: air, water, soil, minerals, fuels, plants and animals; conservation is caring
+  for resources so that all living things can benefit from them now and in the future; renewable resources can be
+  replaced after use (water, and forest, "an important renewable resource"); non-renewable resources cannot be replaced
+  once used up (fossil fuels, which take a very long time to form but are used quickly); wasting resources: animals
+  overhunted, forests cleared and land left open to damage by wind and water, fertile soil exhausted and eroded by poor
+  farming, fuel used up, water and air polluted.
+- p. 222: the human population has grown enormously over the past two centuries; people use resources to eat, build
+  houses, make goods and burn fuel for transport and electricity; conflicting needs: a farmer clearing forest for a farm,
+  a timber company, a factory or shopping mall on forest land; the benefit must be weighed against the harm to wildlife and
+  to resources for the future.
+- pp. 222-223: sustainable development is using the environment in ways that make sure resources remain for the future;
+  development and conservation can go together. Fig-7 carries only its caption.
+- pp. 223-224, Forest: forests on every continent except Antarctica; the lungs of the world; about 36 million acres lost
+  to deforestation each year; deforestation destroys habitats, increases soil erosion, releases greenhouse gases that add
+  to global warming (15 percent of the world's greenhouse gas emissions) and harms people who depend on forests;
+  sustainable forestry: low-impact logging, harvesting with natural regeneration in mind, not removing all the high-value
+  or largest trees; the Bishnoi movement: Amrita Devi and her daughters and other villagers gave their lives against a
+  king's order to cut trees for his palace, in Rajasthan; the Bishnoi follow 29 rules (no year given); China and Mexico
+  reuse much of their wastepaper; recycling half the world's paper would meet much of the demand; bamboo, a fast-growing
+  grass, can replace some wood products; the Chenchu and Gondu tribes of Telangana take forest resources carefully.
+- p. 224, Soil: soil is vital for food and wild plants; growing the same crop in the same place depletes nutrients;
+  ploughing up and down hills increases erosion by water and wind; contour strip cropping: crops such as corn, wheat and
+  clover in alternating strips across the slope or across the prevailing wind, their different roots and leaves holding
+  the soil; selective harvesting (printed under Soil): mature commercial trees of a set diameter cut on a rotation, the
+  area closed for a set time so the forest regenerates.
+- pp. 224-225, Biodiversity: the variety of living things; food, building materials, medicines and a clean landscape
+  depend on it; extinction now about 1000 times the natural rate; 200 to 100,000 species lost a year (the total number of
+  species is not known); 19 trees in Panama gave 1200 beetle species, 80 percent unknown to science; 50,000 to 70,000
+  plant species used for medicines; many species removed to grow lawn grass, often brought from other countries; parks
+  and sanctuaries; ending hunting and fishing that cause extinction.
+- p. 225, Fossil fuels: coal, petroleum and natural gas from the remains of ancient plants and animals; used for energy,
+  vehicles, plastics, synthetic rubber, nylon, medicines, cosmetics, waxes, cleaning products and medical devices; to be
+  saved because they will run out and burning them pollutes; alternatives: renewable biofuels and electricity from sun,
+  wind and water. Fig-8, percentage consumption of some resources in India: coal 42, oil 24, waste 24, natural gas 7,
+  other 2, nuclear 1.
+- p. 226, "Do you know?" box: Jatropha curcas seeds give biofuel; Andhra Pradesh's agreement with Reliance Industries;
+  200 acres at Kakinada for biodiesel; turn off lights and electronics not in use, buy energy-efficient appliances, walk,
+  cycle or use public transport.
+- p. 226, Minerals: many deposits used up; ores of aluminium and iron harder to find and extract, so prices rise and tools
+  and machinery cost more; mountaintop removal mining destroys soil, plants and habitats; toxic chemicals leak into water
+  and air.
+- p. 227: car makers in Japan recycle many raw materials; nearly one-third of the iron produced in the USA comes from
+  recycled cars; in the 1960s most countries lived within their ecological resources, now three-quarters of the world's
+  people live in countries that use more than they can replenish.
+- Not used: the Indira Gandhi quote of 6 March 1980; the "process" name in the Jatropha box (printed as
+  "bio-esterification"); Activities 2 and 3 and the scrapbook task (no facts to test); the Uttarakhand question (asked,
+  not answered); the four R's (cut off).
+
+Core ideas and must-knows:
+- 10.4a: renewable and non-renewable with the book's examples; why fossil fuels cannot be replaced; conservation;
+  sustainable development; the harm of wasting resources; weighing conflicting needs.
+- 10.4b: where forests grow; the yearly loss and the 15 percent; the effects of deforestation; sustainable forestry; the
+  Bishnoi; recycling paper, bamboo, the Chenchu and Gondu.
+- 10.4c: two soil-wasting methods; contour strip cropping and why it works; selective harvesting; biodiversity and its
+  figures; lawns; parks and sanctuaries.
+- 10.4d: what fossil fuels are and why to save them; their alternatives; Fig-8; Jatropha; minerals and mining; recycling
+  and consumption then and now.
+
+Named mistakes: in `batches/class10_biological_science_ch10_blockC.json` (6, 6, 7 and 7), each with a detailed code and
+the Biological Science short code.
+
+Block C review notes (for the teacher who reads it):
+1. Fig-8's percentages are read from a chart (10.4d q7, q12). Please check them against the printed book. The solver
+   noted that the figure of 36 million acres a year (10.4b q2) differs from some other sources; it is the book's figure in
+   both readings.
+2. Answers the book does not spell out, worked out by us from its sentences: 10.4a q11 (a village plan judged against
+   sustainable development); 10.4a q12 (cleared land and erosion); 10.4b q10 (a timber plan judged against sustainable
+   forestry); 10.4b q11 (what the Bishnoi story shows); 10.4c q11 (advice to a hillside farmer); 10.4c q12 (why the
+   estimate of species lost is so wide); 10.4d q9 and q11 (what the recycling and consumption figures show).
+3. Blind solve 48 of 48. Blind tagging 140 of 144. Changes: 10.4a q9 C, 10.4b q5 D and 10.4b q12 C (tagged NONE)
+   replaced; 10.4c q6 D moved to BIO-NR-SB-STRIP as the agent read it. A fresh solve of the 3 changed questions agreed 3
+   of 3 and a fresh tag check 9 of 9.
+4. Kept as they are, for a teacher to judge: 10.4a q11 B fits CONS and SUST, 10.4a q11 C fits RENEW and CONS, 10.4c q7 C
+   fits SAME and STRIP, 10.4d q10 A and D fit WHY and FORM (each kept on the first); weak wrong options in 10.4a q1 D,
+   10.4a q6 B, 10.4b q4 A, 10.4b q5 C, 10.4b q11 D and 10.4d q8 A. The solver found the "X says ..." Hard questions
+   (10.4a q10, 10.4b q10, q12, 10.4d q10) easier than their label, because the right option is the longest.
+5. Questions that show each other's answers and must not share a quiz: 10.4a q1, q2 and q3 with q8 and q10; 10.4a q4
+   with q11; 10.4a q6 with q12; 10.4b q3 with q8 and q10; 10.4b q4 with q11; 10.4b q7 with q10; 10.4c q1 and q2 with q11;
+   10.4c q6 with q7 and q11; 10.4c q3 and q8 with q12; 10.4d q1 and q2 with q10; 10.4d q3 with q10 and q12; 10.4d q5
+   with q12.
