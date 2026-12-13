@@ -48,9 +48,9 @@ their dating, Archaeopteryx (p. 187), human evolution (p. 188); the human being 
 | D | 10 | 8.5a | Activity-5: the beetle stories, natural selection and genetic drift (pp. 179-180) | 12 questions drafted |
 | D | 11 | 8.5b | Acquired and inherited traits: Situation-3 and starvation, Lamarck, Weismann's rats (pp. 181-182) | 12 questions drafted |
 | D | 12 | 8.6a | Darwin's voyage, the Galapagos finches, Lyell and Malthus (pp. 182-183) | 12 questions drafted |
-| E | 13 | 8.6b | Darwin's theory in eight points, objections and newer ideas, Darwin and Wallace (pp. 183-184) | to do |
-| E | 14 | 8.7a | Speciation: micro- and macroevolution, how new species form (p. 185) | to do |
-| E | 15 | 8.8a | Evidence of evolution: homologous and analogous organs, divergent and convergent evolution (pp. 185-186) | to do |
+| E | 13 | 8.6b | Darwin's theory: survival of the fittest, the eight points, objections and newer ideas, Darwin and Wallace (pp. 183-184) | 12 questions drafted |
+| E | 14 | 8.7a | Speciation: micro- and macroevolution, how new species form (pp. 184-185) | 12 questions drafted |
+| E | 15 | 8.8a | Evidence of evolution: homologous and analogous organs, divergent and convergent evolution (pp. 185-186) | 12 questions drafted |
 | F | 16 | 8.8b | Evidence from embryology, Activity-6 (p. 186) | to do |
 | F | 17 | 8.8c | Evidence from fossils: dating, Archaeopteryx as a connecting link (p. 187) | to do |
 | F | 18 | 8.8d | Human evolution (p. 188) | to do |
@@ -329,3 +329,73 @@ Block D review notes (for the teacher who reads it):
 6. Questions that show each other's answers and must not share a quiz: 8.5a q3 with q5 and q8; 8.5a q4 with q9, q10 and
    q12; 8.5a q6 with q7; 8.5a q9 with q11; 8.5b q1 with q9 and q10; 8.5b q3 with q4, q6 and q11; 8.5b q5 with q7 and q11;
    8.5b q2 with q8; 8.6a q3 with q6 and q12; 8.6a q4 with q7, q11 and q12; 8.6a q5 with q9 and q10; 8.6a q9 with q10.
+
+## Block E briefs
+
+Textbook facts used (three passes of the reading tool on pp. 183-186, which agreed on everything below):
+- p. 183: useful variations are kept and the others lost; each species produces many offspring, which compete for food,
+  space and mating; only the fittest survive ("survival of the fittest"); over a long time this leads to new species; the
+  book asks the reader to watch seedlings and young animals. "Think and discuss": a fast and a slow kind of deer, hunted by
+  lions and tigers; which survives and why (no answer printed).
+- pp. 183-184, "Darwin's theory of evolution in a nutshell", eight points: (1) a population develops variations, so its
+  members are not identical; (2) variations pass from parent to offspring through heredity; (3) among the many offspring
+  there is a constant struggle for survival; (4) individuals with variations that help them survive and reproduce tend to
+  live longer (and have more offspring); (5) the offspring of survivors inherit the useful variations; (6) as the
+  environment changes, organisms adapt to the new conditions; (7) over a long time a species can gather so many changes
+  that it becomes a new species; (8) evolution is a slow and continuous process.
+- p. 184: "There are some limitations and objections to the Darwin theory"; newer theories such as the synthetic theory
+  and the mutation theory (not explained). "Identical thoughts" box: Wallace sent Darwin a letter with an article on
+  natural selection from his studies on an Indonesian island; Darwin was surprised; the same year they published a joint
+  article in the Journal of the Linnean Society; then Darwin published The Origin of Species in 1859; their ideas were
+  criticised because they did not explain how variations are inherited; this was understood after the discovery of mitosis
+  and meiosis.
+- pp. 184-185, speciation: small changes within a species, such as red and green beetles, are microevolution; speciation
+  is also known as macroevolution; crows accidentally drop some beetles in far-away places, and this goes on for long
+  years; even if the groups meet they cannot mate and produce offspring; each mates only within its own population; new
+  species have formed; organisms with traits that do not help perish slowly.
+- p. 185: evidences of evolution are listed under three headings (homologous and analogous organs, embryology, fossils).
+  Homologous organs: the forelimbs of the whale (swimming), bat (flying), cheetah (running), mole (digging) and human
+  (grasping) "show a common pattern in the arrangement of bones, even though their external form and functions are
+  different"; they evolved from a common ancestor; divergent evolution; a likeness in organ shape alone does not prove
+  common ancestry. Fig-13.
+- p. 186: analogous organs are "structurally different but functionally similar"; the bird wing and the insect wing; the
+  bat's wing is skin folds (patagium) stretched between elongated fingers and the bird's a feathery covering all along the
+  arm; they look similar because both are used for flying, but their origin is not common; convergent evolution.
+- Not used: the sentence on p. 185 that "birds and bats are more closely related to each other than squirrels or lizards"
+  (it follows a broken figure reference and reads oddly next to the warning that shape alone proves nothing; see note 2);
+  the garbled title line in the Wallace box; what the synthetic and mutation theories say (not explained in the book).
+
+Core ideas and must-knows:
+- 8.6b: the struggle for existence and survival of the fittest; the eight points in order; evolution slow and continuous;
+  the objection (how variations are inherited) and mitosis and meiosis; the newer theories by name; Wallace, the
+  Indonesian island, the joint article, The Origin of Species (1859); using the theory on the deer.
+- 8.7a: microevolution and macroevolution (speciation); the beetles separated by crows for long years; unable to mate when
+  they meet; why that, and not colour, marks a new species; why a short separation is not enough.
+- 8.8a: homologous organs (common bone pattern, different form and job, common ancestor, divergent evolution) and the five
+  forelimbs; analogous organs (different build, same job, no common origin, convergent evolution), bird and insect wings,
+  bat and bird wing details; shape alone does not prove a common ancestor.
+
+Named mistakes: in `batches/class10_biological_science_ch08_blockE.json` (6, 5 and 5), each with a detailed code and the
+Biological Science short code.
+
+Block E review notes (for the teacher who reads it):
+1. Answers the book asks for but does not print, worked out by us from its own sentences: 8.6b q7 (the fast deer survive,
+   from the eight points); 8.6b q8 (a useful variation spreads through the population, from points 4 and 5; one reading
+   adds "until it becomes common"). 8.7a q7, q8 and q10 apply the beetle account to new cases (birds on an island, beetles
+   in one bush, a separation of a few months).
+2. Bird and bat wings: the book lists the bat's wing among homologous forelimbs (p. 185) and compares bat and bird wings in
+   the analogous-organs paragraph (p. 186), and also prints that birds and bats are "more closely related" after a broken
+   figure reference. To avoid confusion no question asks whether bat and bird wings are homologous or analogous; 8.8a q4
+   asks only how the book describes each wing. Please check pp. 185-186 in the book.
+3. Blind solve 36 of 36. Blind tagging 106 of 108. Changes: 8.7a q12 C replaced (it fitted two mistakes); 8.8a q7 D
+   replaced (it fitted two mistakes). From the agents' notes: 8.8a q2 C (a made-up term) and 8.8a q12 C (it contradicted
+   the question) replaced; 8.8a q11 D changed so that not every wrong option begins "Right"; the right options of 8.6b q7,
+   8.6b q11 and 8.7a q6 shortened (they were the longest). A fresh solve of the 8 changed questions agreed 8 of 8 and a
+   fresh tag check 24 of 24.
+4. Kept as they are, for a teacher to judge: 8.8a q2 C ("organs that share a common origin") fits both BIO-HER-HOM-ORIG
+   and BIO-HER-HOM-SWAP (kept on ORIG); 8.8a q12 A fits EVO and SWAP (kept on EVO, as it names convergent evolution);
+   8.7a q12 A is still the longest option; 8.6b q11 B gives the right verdict for a wrong reason; 8.6b q1 C and 8.7a q4 D
+   are weak options.
+5. Questions that show each other's answers and must not share a quiz: 8.6b q1 with q11; 8.6b q5 with q9; 8.6b q6 with q10; 8.6b q8 with q9; 8.7a q1 with q8 and q11; 8.7a q2 with q5,
+   q7 and q11; 8.7a q3 with q9, q10 and q12; 8.7a q4 with q6, q7 and q12; 8.8a q2 with q7, q9 and q10; 8.8a q3 with q8,
+   q10 and q12; 8.8a q5 with q8 and q12; 8.8a q6 with q11 and q12; 8.8a q7 with q9 and q11.
