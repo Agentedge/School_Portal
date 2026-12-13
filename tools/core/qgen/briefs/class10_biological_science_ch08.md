@@ -45,9 +45,9 @@ their dating, Archaeopteryx (p. 187), human evolution (p. 188); the human being 
 | C | 7 | 8.3d | Activity-4, the bag-and-strip game (p. 176) | blocked: see Block C notes |
 | C | 8 | 8.4a | Heredity, genes, alleles and DNA, Watson and Crick (p. 177) | 12 questions drafted |
 | C | 9 | 8.4b | Sex determination, the X and Y chromosomes, the fruit fly box (p. 178) | 12 questions drafted |
-| D | 10 | 8.5a | Activity-5: the beetle stories, natural selection and genetic drift (pp. 179-181) | to do |
-| D | 11 | 8.5b | Acquired and inherited traits: starvation, Lamarck, Weismann (pp. 181-182) | to do |
-| D | 12 | 8.6a | Darwin's voyage, the Galapagos finches, Lyell and Malthus (pp. 182-183) | to do |
+| D | 10 | 8.5a | Activity-5: the beetle stories, natural selection and genetic drift (pp. 179-180) | 12 questions drafted |
+| D | 11 | 8.5b | Acquired and inherited traits: Situation-3 and starvation, Lamarck, Weismann's rats (pp. 181-182) | 12 questions drafted |
+| D | 12 | 8.6a | Darwin's voyage, the Galapagos finches, Lyell and Malthus (pp. 182-183) | 12 questions drafted |
 | E | 13 | 8.6b | Darwin's theory in eight points, objections and newer ideas, Darwin and Wallace (pp. 183-184) | to do |
 | E | 14 | 8.7a | Speciation: micro- and macroevolution, how new species form (p. 185) | to do |
 | E | 15 | 8.8a | Evidence of evolution: homologous and analogous organs, divergent and convergent evolution (pp. 185-186) | to do |
@@ -252,3 +252,80 @@ Block C review notes (for the teacher who reads it):
 5. Questions that show each other's answers and must not share a quiz: 8.4a q2 with q10 and q12; 8.4a q3 with q10;
    8.4a q4 with q8; 8.4a q5 with q11; 8.4a q6 with q12; 8.4b q1 with q8; 8.4b q3 with q6; 8.4b q4 with q9 and q11;
    8.4b q5 with q10; 8.4b q6 with q10.
+
+## Block D briefs
+
+Textbook facts used (three passes of the reading tool on pp. 179-183; they agreed on everything below unless noted):
+- p. 179: Activity-5 is "only an assumption": a group of twelve red beetles living in bushes on green leaves, increasing by
+  sexual reproduction, which gives variations (errors in copying DNA also give variations); crows eat the beetles. Fig-5,
+  Fig-6.
+- pp. 179-180, Situation-1: one green beetle arises; it passes its colour to its progeny, "so that all its progeny are
+  green"; crows cannot see green beetles on green leaves but see and eat the red ones; green beetles increase and red ones
+  decrease; the green variation gave a survival advantage and was "naturally selected", the crows doing the selecting;
+  natural selection directs evolution and leads to adaptation.
+- p. 180, Situation-2: a blue beetle arises and all its progeny are blue; crows see blue and red beetles on green leaves
+  alike, so blue gives no survival advantage; an elephant stamps on the bushes and kills most beetles; the survivors are
+  mostly blue and the population grows back mostly blue; accidents can change the characters of a population; "change in
+  the frequency of genes in small populations" is genetic drift, which provides diversity. Fig-7.
+- p. 181, Situation-3: a plant disease destroys the leaves; the beetles are poorly nourished and lose weight, but their
+  DNA does not change; after a few years the disease is gone. The book asks what the beetles' condition will be (no answer
+  printed). Weight lost by starvation does not change the DNA of the germ cells, which form in reproductive tissue, so it
+  is not inherited; even over several generations it is not evolution; changes in non-reproductive tissues cannot reach
+  germ-cell DNA. Fig-8.
+- pp. 181-182: Lamarck, the first person to propose a theory of evolution; giraffes once about the size of a deer; food
+  on the ground short; necks stretched to reach the branches of trees; long necks after several generations; acquired
+  characters are traits developed during life; his theory is the inheritance of acquired characters, "for example
+  elongation of neck and forelimbs in giraffe". Figs 9-10.
+- p. 182: Weismann removed the tails of parent rats for twenty-two generations; the offspring were always normal, with
+  tails; bodily changes are not inherited.
+- pp. 182-183: Charles Darwin (1809-1882), born in England; at 22 on the world survey ship HMS Beagle for five years; the
+  Galapagos Islands, flora and fauna; related finches differing in structure, especially their beaks; the book asks how
+  the beaks help them (no answer printed). Fig-11; Fig-12: large ground finch (seeds), vegetarian finch (buds), woodpecker
+  finch (insects). Lyell's "Principles of geology": geological changes at a uniform rate; Darwin "felt that large changes
+  occurred due to accumulation of small changes". Malthus's "An essay on the principles of population" (the book's
+  spelling): population grows in geometrical progression 1, 2, 4, 8 and food sources in arithmetic progression
+  1, 2, 3, 4, 5; Darwin was influenced by it.
+- Not used: the years printed under Lamarck's picture (1774-1829; most books give 1744); the food of the cactus ground
+  finch (garbled online); whether Lamarck's giraffes reached for higher or lower branches (two of three readings say
+  "lower"); whether Darwin agreed with Lyell (see note 2); what Darwin took from Malthus (not stated on these pages); the
+  survival of the fittest paragraph, the deer "Think and discuss" box and points 1-3 of Darwin's theory on p. 183 (they
+  belong to topic 8.6b, Block E).
+
+Core ideas and must-knows:
+- 8.5a: the set-up of Activity-5; why crows eat red and not green beetles; Situation-1 as natural selection (survival
+  advantage, crows selecting, adaptation); Situation-2 as genetic drift (no advantage, an accident, gene frequencies in a
+  small population, diversity); a new colour from variation in reproduction, passed to all the progeny; telling the two
+  apart in a new case.
+- 8.5b: Situation-3: weight lost, DNA unchanged, not inherited, not evolution; germ cells in reproductive tissue out of
+  reach of body changes; acquired characters; Lamarck and the giraffe; Weismann's rats and what they show.
+- 8.6a: the voyage (HMS Beagle, age 22, five years, Galapagos); the finches and their beaks and foods; Lyell's book and
+  idea; Darwin's small changes adding up; Malthus's book and his two series, population outrunning food.
+
+Named mistakes: in `batches/class10_biological_science_ch08_blockD.json` (6, 6 and 6), each with a detailed code and the
+Biological Science short code.
+
+Block D review notes (for the teacher who reads it):
+1. Answers the book asks for but does not print, worked out by us from its own sentences: 8.5b q9 (after the disease the
+   young are of normal weight, from "not inherited"); 8.6a q9 and q10 (each finch's beak suits its food, from Fig-12's
+   labels; the book asks "how do the beaks help them"). 8.5a q8 and q12 apply the beetle reasoning to new cases (red
+   leaves; a flood) that the book does not give.
+2. Lyell: two readings report that Darwin "disagreed" with Lyell's uniform rate, but the quoted sentence ("He felt that
+   large changes occurred due to accumulation of small changes") reads like agreement, and Darwin did build on Lyell. So no
+   question asks whether Darwin agreed; 8.6a q6 and q8 ask only what each man proposed. Please check p. 182-183 in the book.
+3. The book says Weismann used rats (all three readings); many other books say mice. The questions follow the book.
+4. Blind solve 36 of 36. Blind tagging 100 of 108. Changes: 8.6a q3 C and D, q6 D and q10 B were tagged NONE (ideas of
+   Lamarck or Mendel given to Lyell; Lyell's idea given to the finches): BIO-HER-DAR-BOOK was widened to cover giving Lyell
+   someone else's work, q3 D and q6 D moved to it, and q10 B was replaced by a finch option; 8.6a q4 was rebuilt (B and D
+   were filler series that no mistake explained); 8.5b q8 D replaced (it fitted two mistakes) and BIO-HER-ACQ-LAM widened
+   to the deer-sized giraffe; 8.5b q10 B moved to BIO-HER-ACQ-STARVE. From the solver's notes: 8.5a q12 C rewritten (it was
+   partly true), 8.6a q11 C rewritten (muddled), and the right options of 8.5a q11, 8.5b q11 and 8.6a q10 shortened. A fresh
+   solve of the 10 changed questions agreed 10 of 10 and a fresh tag check 30 of 30. After it, the right option of 8.6a q11
+   was shortened and BIO-HER-ACQ-TERM widened to cover calling an inherited trait acquired (8.5b q11 B); those last two
+   changes were checked by us only.
+5. Kept as they are, for a teacher to judge: 8.5a q11 B fits both BIO-HER-BTL-SEE and BIO-HER-BTL-DRIFT (kept on SEE, as
+   its reason is what crows see); 8.5b q10 B fits both BIO-HER-ACQ-STARVE and BIO-HER-ACQ-CONC (kept on STARVE, as the
+   question is about starvation); 8.5a q2 B ("elephants eat them") is a weak option; 8.5b q4 and 8.6a q1 to q2 are plain
+   recall of numbers and names.
+6. Questions that show each other's answers and must not share a quiz: 8.5a q3 with q5 and q8; 8.5a q4 with q9, q10 and
+   q12; 8.5a q6 with q7; 8.5a q9 with q11; 8.5b q1 with q9 and q10; 8.5b q3 with q4, q6 and q11; 8.5b q5 with q7 and q11;
+   8.5b q2 with q8; 8.6a q3 with q6 and q12; 8.6a q4 with q7, q11 and q12; 8.6a q5 with q9 and q10; 8.6a q9 with q10.
