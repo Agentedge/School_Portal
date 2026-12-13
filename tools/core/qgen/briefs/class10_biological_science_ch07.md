@@ -39,9 +39,9 @@ wastes, Fig-10 anal sphincter (p. 159); the annexure on Beaumont and the box on 
 | B | 4 | 7.2b | Taste, the tongue and the palate: Activity-4, how food reaches the taste buds, the taste flow chart (pp. 148-149) | 12 questions drafted |
 | B | 5 | 7.3a | Mouth - the munching machine: Activity-5 chalk in vinegar, Activity-6 the jaw model, the teeth in Fig-3 and Table-2 (pp. 149-150) | 12 questions drafted |
 | B | 6 | 7.3b | Mastication and saliva: muscles, the fifth cranial nerve, salivary glands, bolus, salivary amylase, swallowing, Activity-7 saliva and starch (p. 151) | 12 questions drafted |
-| C | 7 | 7.3c | pH in the mouth: Activity-8, the pH scale, the "Do you know" box (p. 152) | to do |
-| C | 8 | 7.4a | Travel of food through the oesophagus: Activity-9, peristalsis (pp. 153-154) | to do |
-| C | 9 | 7.5a | The stomach, the mixer and digester (pp. 154-155) | to do |
+| C | 7 | 7.3c | pH in the mouth: Activity-8, the pH scale, saliva and salivary amylase, the "Do you know" box (p. 152) | 12 questions drafted |
+| C | 8 | 7.4a | Travel of food through the oesophagus: mucus, Activity-9, peristalsis, the two muscle layers (pp. 152-154) | 12 questions drafted |
+| C | 9 | 7.5a | The stomach, the mixer and digester: the nerve message, hydrochloric acid, chyme, proteins, the pyloric sphincter (pp. 154-155) | 12 questions drafted |
 | D | 10 | 7.5b | Peristalsis in the stomach, the leaf and acid lab activity, Table-3 emptying times (pp. 155-156) | to do |
 | D | 11 | 7.6a | Travel of food from the stomach to the intestine: Activity-10 paper tubes, villi (p. 157) | to do |
 | D | 12 | 7.6b | The enteric nervous system, the "second brain" (p. 158) | to do |
@@ -195,3 +195,61 @@ Block B review notes (for the teacher who reads it):
    7.2b q3 with q10; 7.2b q4 with q5, q6 and q12; 7.2b q6 with q11; 7.3a q1 with q7, q8 and q12; 7.3a q2 with q8 and q11;
    7.3a q3 with q9; 7.3a q4 with q9 and q10; 7.3a q5 with q6; 7.3b q5 with q6 and q10; 7.3b q9 with q10 and q11. Also
    7.2b q2 with 7.2a q2 (Block A), both on what a taste bud is.
+
+## Block C briefs
+
+Textbook facts used (two passes of the reading tool on pp. 152-155, which agreed on everything below):
+- p. 152: Activity-8, testing the pH of the mouth (the heading says "at intervals of one hour"): a small piece of pH paper
+  touched to the tongue and matched with the colour chart; at least four readings, some after lunch and just after
+  swallowing different foods; compared with a friend. pH beyond 7 is alkaline, below 7 acidic, 7 neutral. The saliva
+  secreted changes the medium to alkaline, as it aids the action of the enzyme salivary amylase. The usual pH of the mouth
+  and the best pH for the enzyme are asked, not printed. Fig-4 pH scale (no numbers readable). "Do you know?": man is a
+  diurnal animal, active in the day, so saliva may ooze and wet the pillow during a daytime nap, but not at night; 1-1.5
+  litres of saliva a day.
+- pp. 152-154: the oesophagus wall secretes mucus, a slippery substance that lubricates and protects it and helps the
+  bolus slide down "just as the oiled potatoes" move in the tube; the oesophagus is a long, muscular, elastic tube joining
+  the pharynx (upper end) to the stomach (lower end); peristalsis is the wave-like contraction and relaxation of its
+  walls. Activity-9 (printed "Activity-99"): oiled potatoes pushed through an oiled piece of waste cycle tube by squeezing;
+  the book asks whether the oesophagus muscles do something like this. Fig-5 potato in cycle tube; Fig-6 peristaltic
+  movement of bolus. Inner circular and outer longitudinal muscle; circular muscles contracting behind the bolus narrow the
+  tube and squeeze the food down; longitudinal muscles contracting in front of it widen and shorten that part; peristalsis
+  is involuntary and controlled by the autonomous nervous system (the book's word).
+- pp. 154-155: the book asks why the stomach is a bag (not answered); food in the oral cavity stimulates nerves in the
+  cheek and tongue, which send impulses to the brain; the brain analyses the message and a motor nerve carries it to the
+  stomach wall, where the gastric glands produce gastric juice; the stomach walls secrete juice with hydrochloric acid
+  (HCl); the stomach muscles contract to squeeze and mix food with the acids and juices into a smooth porridge-like chyme;
+  some large protein molecules are broken down into simple molecules; the pyloric sphincter relaxes to release chyme in
+  small quantities into the duodenum, the first part of the small intestine.
+- Not used: the questions the book leaves open (the usual pH of the mouth, the bag shape, why burning follows belching,
+  what slows the stomach, why only small amounts pass into the duodenum); Fig-7 and peristalsis in the stomach (Block D);
+  enzymes of the stomach (none are named on these pages).
+
+Core ideas and must-knows:
+- 7.3c: the pH scale; saliva makes the mouth alkaline for salivary amylase; how Activity-8 is done and why readings after
+  eating; diurnal and the daytime nap; 1-1.5 litres a day.
+- 7.4a: mucus; the two ends; peristalsis; the two muscle layers and what each does around the bolus; involuntary;
+  Activity-9 as a model.
+- 7.5a: the nerve path from the mouth to the gastric glands; hydrochloric acid; the muscles mixing; chyme; proteins; the
+  pyloric sphincter and the duodenum.
+
+Named mistakes: in `batches/class10_biological_science_ch07_blockC.json` (5, 7 and 7).
+
+Block C review notes (for the teacher who reads it):
+1. Answers worked out by us: 7.4a q9 and q12 (in Activity-9 the oil stands for mucus and the squeezing for the circular
+   muscles contracting behind the bolus; the book compares mucus to the oil and asks whether the muscles do the same, but
+   does not spell out the match); 7.3c q10 (a reading of 7.5 is alkaline, from the book's scale).
+2. The book writes "autonomous nervous system" (pp. 151 and 154); the questions keep the book's word. Many books say
+   "autonomic". A teacher may want to tell students both.
+3. Blind solve 36 of 36. Blind tagging 104 of 108. Changes: three options no named mistake covered were replaced (7.3c q2 D,
+   q5 B and 7.4a q8 C); 7.4a q12 D moved to the model mistake; the descriptions of BIO-CLP-PH-SCALE, BIO-CLP-PH-SAL,
+   BIO-CLP-PH-ACT, BIO-CLP-PH-DIUR and BIO-CLP-OES-MODEL widened. The solver found weak wrong options in 7.3c q6, q10 and
+   q12; they were rewritten. 7.5a q7 C and q10 A reworded. A fresh solve of the 9 changed questions agreed 9 of 9 and a
+   fresh tag check 27 of 27.
+4. Kept as they are, for a teacher to judge: 7.4a q12 and 7.5a q10 (the right option is the only one that names the
+   muscle or the nerve chain); 7.3c q11, 7.4a q11 and 7.5a q12 are "two students" questions where one student plainly
+   follows the book.
+5. Questions that show each other's answers and must not share a quiz: 7.3c q1 with q2 and q10; 7.3c q5 with q9;
+   7.3c q6 with q10 and q11; 7.3c q7 with q8 and q12; 7.4a q1 with q9 and q11; 7.4a q3 with q11; 7.4a q4 with q9 and q12;
+   7.4a q6 with q7, q8 and q10; 7.4a q7 with q10 and q12; 7.4a q8 with q10; 7.5a q2 with q12; 7.5a q3 with q4 and q11;
+   7.5a q5 with q12; 7.5a q6 with q7, q9 and q10; 7.5a q7 with q9 and q10. Also 7.3b q3 and q4 (Block B) with 7.4a q5
+   (nerves and the autonomous nervous system).
