@@ -51,10 +51,10 @@ their dating, Archaeopteryx (p. 187), human evolution (p. 188); the human being 
 | E | 13 | 8.6b | Darwin's theory: survival of the fittest, the eight points, objections and newer ideas, Darwin and Wallace (pp. 183-184) | 12 questions drafted |
 | E | 14 | 8.7a | Speciation: micro- and macroevolution, how new species form (pp. 184-185) | 12 questions drafted |
 | E | 15 | 8.8a | Evidence of evolution: homologous and analogous organs, divergent and convergent evolution (pp. 185-186) | 12 questions drafted |
-| F | 16 | 8.8b | Evidence from embryology, Activity-6 (p. 186) | to do |
-| F | 17 | 8.8c | Evidence from fossils: dating, Archaeopteryx as a connecting link (p. 187) | to do |
-| F | 18 | 8.8d | Human evolution (p. 188) | to do |
-| F | 19 | 8.9a | The human being as a moving museum: vestigial organs, atavism (p. 189) | to do |
+| F | 16 | 8.8b | Evidence from embryology, Activity-6 (p. 186) | 12 questions drafted |
+| F | 17 | 8.8c | Evidence from fossils: remains and traces, dating, the Telangana dinosaur, Archaeopteryx as a connecting link (pp. 186-187) | 12 questions drafted |
+| F | 18 | 8.8d | Human evolution (p. 188) | 12 questions drafted |
+| F | 19 | 8.9a | The human being as a moving museum: vestigial organs, atavism (p. 189) | 12 questions drafted |
 
 Watch points for later blocks (from the outline readings, to be checked on the page before use):
 - The cross diagrams on pp. 172-175 and the checkerboard on p. 192 are drawings; the F3 grid on p. 172 read partly
@@ -399,3 +399,69 @@ Block E review notes (for the teacher who reads it):
 5. Questions that show each other's answers and must not share a quiz: 8.6b q1 with q11; 8.6b q5 with q9; 8.6b q6 with q10; 8.6b q8 with q9; 8.7a q1 with q8 and q11; 8.7a q2 with q5,
    q7 and q11; 8.7a q3 with q9, q10 and q12; 8.7a q4 with q6, q7 and q12; 8.8a q2 with q7, q9 and q10; 8.8a q3 with q8,
    q10 and q12; 8.8a q5 with q8 and q12; 8.8a q6 with q11 and q12; 8.8a q7 with q9 and q11.
+
+## Block F briefs
+
+Textbook facts used (three passes of the reading tool on pp. 186-189, which agreed on everything below unless noted):
+- p. 186, embryology: the study of embryos and their development; "Tadpole of a frog resembles fish more than the frog",
+  and the book asks whether frogs evolved from fish ancestors (no answer printed); remarkable similarities in the embryos
+  of animals from fish to man, so close at an early stage that "even an experienced embryologist would find difficulty to
+  distinguish one embryo from the other"; this strengthens the view of a common ancestor. Activity-6: observe the stages
+  of development of vertebrate embryos, find similarities and differences, discuss (no answers printed). Fig-14:
+  salamander, tortoise, chick, pig, calf, rabbit, human (one reading also lists a fish).
+- pp. 186-187, fossils: evidences of ancient life forms or habitats preserved by natural processes; remains (bones,
+  seeds) and traces (dinosaur footprints, ripple marks on a prehistoric shore); a dead insect caught in mud does not
+  decompose quickly; palaeontology; the carbon dating method, from the radioactive isotopes of carbon, uranium and
+  potassium; the dinosaur of the lower Jurassic, about 160 million years old, from Yamanapalli in Adilabad district,
+  14 m long and 5 m high, kept at BM Birla Science Centre, Hyderabad (its printed name, "ketosaurs", looks garbled and is
+  not used). "Do you know?" box: organisms bearing the characters of two different groups are connecting links;
+  Archaeopteryx has some avian and some reptilian characters, a connecting link between birds and reptiles.
+- p. 188, human evolution: early man-like forms about 7 lakh 50 thousand years ago; Homo habilis 1.6 to 2.5 million years
+  ago; Homo erectus 1 to 1.8 million years ago (both in the running text); we all come from Africa; some left a couple of
+  hundred thousand years ago; through west, central, south and east Asia, down Indonesia and the Philippines to
+  Australia, across the Bering land bridge to the Americas; groups went forwards and backwards, in and out of Africa;
+  all humans are a single species with a common ancestor; no biological basis to the notion of human races.
+- p. 189, the moving museum: vestigial organs are organs of no use in the animal; the appendix has no role in digestion
+  in man but an important role in rabbits; nearly 180 vestigial organs in human beings (pinna, hair on skin, mammary
+  glands in males, etc.); atavism, for example a baby with a tail.
+- Not used: the sentence giving true man at 2 lakh 50 thousand years (interleaved with chart labels online); the chart
+  "Evolution of man through ages" and its other dates (scrambled online), including Neanderthal man and present man
+  "about 10 thousand years ago"; the dinosaur's name; Figs 15-16.
+
+Core ideas and must-knows:
+- 8.8b: what embryology is; the tadpole and the fish; early embryos alike, later ones less so; a common ancestor, not one
+  living animal turning into another; Activity-6 and Fig-14 are vertebrates; telling embryology evidence from fossils.
+- 8.8c: what a fossil is; remains and traces; why mud helps; palaeontology; carbon dating and the three elements; the
+  Telangana dinosaur; connecting links and Archaeopteryx.
+- 8.8d: man-like forms 7 lakh 50 thousand years ago; habilis then erectus and their overlap; out of Africa; the route to
+  Australia and the Americas; back and forth; one species, no biological basis for races.
+- 8.9a: vestigial organs and the book's examples; the appendix in man and rabbit; nearly 180; atavism; the moving museum.
+
+Named mistakes: in `batches/class10_biological_science_ch08_blockF.json` (5, 6, 5 and 6), each with a detailed code and
+the Biological Science short code.
+
+Block F review notes (for the teacher who reads it):
+1. Answers the book asks for but does not print, or that we worked out from its sentences: 8.8b q7 (the tadpole suggests
+   frogs and fish share a common ancestry; the book only asks); 8.8b q10 (early embryos are alike, so later stages are
+   where they differ; the book stresses only the early likeness); 8.8d q12 (habilis and erectus overlap between 1.6 and
+   1.8 million years ago, from the two printed ranges); 8.9a q10 (one organ useful in one animal, useless in another).
+2. Figures that look wrong but are the book's own, used as printed: early man-like forms "7 lakhs 50 thousand" years ago,
+   which is later than the book's own dates for Homo habilis and Homo erectus (no question compares them); the dinosaur
+   "lower Jurassic, about 160 million years" (the lower Jurassic is usually given as older than that; 8.8c q12 uses the
+   book's figure). Please check p. 187-188 in the book.
+3. The book's date for present man ("about 10 thousand years ago") and the chart are not used.
+4. Blind solve 48 of 48. Blind tagging 138 of 144. Changes: 8.8c q9 A, 8.9a q3 C and D, 8.8d q8 D were tagged NONE and were
+   replaced; 8.8d q7 D (fitted two mistakes) and 8.9a q9 C replaced. From the solver's notes: 8.8b q6 D (a true subset made
+   wrong only by "only") replaced, and the right options of 8.8c q6, 8.8c q11 and 8.9a q6 shortened. A fresh solve of the
+   9 changed questions agreed 9 of 9 and a fresh tag check 25 of 27; after it, 8.9a q9 C was moved to BIO-HER-VES-MEAN
+   (whose description now names "a connecting link"), BIO-HER-VES-ATAV was widened to cover mixing atavism up with what
+   makes an organ vestigial (8.9a q6 D), and 8.8d q8 D was rewritten so that not only the right option says "one
+   species"; those last changes were checked by us only.
+5. Kept as they are, for a teacher to judge: 8.8b q6 can be answered by spotting the only all-vertebrate list; several
+   options are weak (8.8b q6 C, 8.8b q10 D, 8.8c q12 D, 8.8d q2 D, 8.8d q11 D); 8.8d q6 C and q12 B fit both TIME and ORDER
+   (kept on ORDER).
+6. Questions that show each other's answers and must not share a quiz: 8.8b q1 with q9 and q12; 8.8b q2 with q7; 8.8b q4
+   with q8, q10 and q11; 8.8b q5 with q7, q8 and q11; 8.8c q2 with q8 and q12; 8.8c q3 with q7 and
+   q10; 8.8c q4 with q12; 8.8c q5 with q11 and q12; 8.8d q3 with q6, q10 and q12; 8.8d q1 with q11; 8.8d q5 with q8 and
+   q11; 8.8d q4 with q7; 8.9a q1 with q9 and q12; 8.9a q2 with q12; 8.9a q3 with q6, q8 and q10; 8.9a q4 with q11; 8.9a q5
+   with q7, q12.
