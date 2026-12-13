@@ -45,9 +45,9 @@ wastes, Fig-10 anal sphincter (p. 159); the annexure on Beaumont and the box on 
 | D | 10 | 7.5b | Peristalsis in the stomach, the leaf and acid lab activity, Table-3 emptying times (pp. 155-156) | 12 questions drafted |
 | D | 11 | 7.6a | Travel of food from the stomach to the intestine: Activity-10 paper tubes, villi (p. 157) | 12 questions drafted |
 | D | 12 | 7.6b | The enteric nervous system, the "second brain" (p. 158) | 12 questions drafted |
-| E | 13 | 7.7a | Expulsion of wastes, the anal sphincter (p. 159) | to do |
-| E | 14 | 7.8a | The man with a window in his stomach: Beaumont and the list of discoveries (pp. 164-165) | to do |
-| E | 15 | 7.8b | Vomiting and belching (p. 165) | to do |
+| E | 13 | 7.7a | Expulsion of wastes, the anal sphincter (p. 159) | 12 questions drafted |
+| E | 14 | 7.8a | The man with a window in his stomach: Beaumont and the list of discoveries (pp. 164-165) | 12 questions drafted |
+| E | 15 | 7.8b | Vomiting and belching (p. 165) | 12 questions drafted |
 
 Watch points for later blocks (from the outline readings, to be checked on the page before use):
 - Activity-9 is printed "Activity-99" in the online copy (p. 153).
@@ -334,4 +334,71 @@ Block D review notes (for the teacher who reads it):
 7. Questions that show each other's answers and must not share a quiz: 7.5b q2 with q11; 7.5b q3 with q10; 7.5b q5 with q6 and q7; 7.5b q6 with q7 and q12; 7.5b q4 with
    q8; 7.6a q1 with q8, q10 and q11; 7.6a q2 with q9 and q12; 7.6a q6 with q7 and q10; 7.6a q10 with q11; 7.6b q1 with
    q5 and q12; 7.6b q2 with q6; 7.6b q7 with q12; 7.6b q9 with q10 and q11.
+
+## Block E briefs
+
+Textbook facts used (two passes of the reading tool on pp. 158-159 and two on pp. 164-165, which agreed on everything
+below; the expulsion page was also read once in Block D's pass at offset 352,000, in agreement):
+- pp. 158-159: two routes of waste removal: through the blood, kidneys and skin go mainly salts, water and urea; undigested
+  food leaves as stool. Leftover tea leaves rolled in tissue paper, pressed and opened: the tissue has taken up water from
+  the leaves (printed answer). Peristaltic waves push stool into the rectum; the left side of the colon is a storage tank for
+  faeces; water is reabsorbed and the remaining hard mass is stored in the rectum, the last part of the large intestine; the
+  smelly, yellowish faecal matter leaves through the anus. Two muscular layers: the inner internal anal sphincter is
+  involuntary, the outer external anal sphincter voluntary; together they open and close the anal canal. Fig-10 labels:
+  internal anal sphincter, anus, external anal sphincter. The book asks which route is only through the gut, what controls
+  the exit of stool, whether the control is voluntary, and whether there is a sphincter elsewhere in the canal (no answers
+  printed).
+- p. 164 annexure "The man with a window in his stomach": Alex St. Martin, a 19-year-old voyageur at Fort Mackinac (upper
+  Michigan peninsula); an accidental gunshot wound through the abdominal wall and stomach; Dr. Beaumont, an army surgeon,
+  cleaned and dressed it and was surprised he was alive next day; the stomach fused to the body wall leaving a hole; a small
+  flap acted like a natural valve; St. Martin turned on his left side, the flap pressed, a 5-6 inch tube put in and gastric
+  juice collected; food put in on a string and pulled back partly digested. Old beliefs: the stomach cooks food by producing
+  heat, or is a mill, a fermenting vat or a stew pan. Findings: the temperature stayed at 100 degrees F (38 degrees C) during
+  digestion; pure gastric juice holds large amounts of HCl, not mostly water as thought, HCl acting as a chemical agent;
+  gastric juice is not stored but secreted when food is taken; digestion begins as soon as food enters the stomach; fluid
+  taken 20 minutes after a meal of boiled, salted beef, potatoes, bread and turnips showed digestion under way; after
+  fasting from breakfast until 4 o'clock, food put straight into the stomach satisfied his hunger. The questions raised and
+  the quotation "I consider myself but a humble experimentor".
+- p. 165 box "Vomiting - Belching": spoiled or unfit food is recognised and refused; the stomach wall, under involuntary
+  (autonomous) nervous control, expels chyme with undigested food. Belching: digestive juices move back up the oesophagus
+  into the mouth, with burning in the throat and chest from acids moving back from the stomach. The muscle contractions are
+  controlled by the 10th cranial nerve under the autonomous nervous system.
+- Also used, from earlier pages: reverse peristalsis is mainly protective in humans (p. 155, Block D); the pyloric sphincter
+  (pp. 154-155, Blocks C and D); the vagus nerve is the 10th cranial nerve (p. 145, Block A).
+- Not used: the date of the gunshot (garbled online: read as June 16, 1822, while other accounts give June 6), the 'extra
+  fluid' question (not answered), the 'What we have learnt' list (pp. 160-161; it says 'autonomic' where the pages say
+  'autonomous', and 'nearly 100 million nerves' where p. 158 says neurons) and the exercises.
+
+Core ideas and must-knows:
+- 7.7a: the two routes; the tea roll and water taken back; peristalsis into the rectum; the left colon and the rectum;
+  the two anal sphincters, involuntary inside and voluntary outside; the pyloric sphincter as the other one met.
+- 7.8a: who, what, how the window worked; the old beliefs; the six findings.
+- 7.8b: the cause and contents of vomiting; belching and the burning; involuntary control by the 10th cranial nerve;
+  vomiting as protective reverse peristalsis.
+
+Named mistakes: in `batches/class10_biological_science_ch07_blockE.json` (6, 7 and 5).
+
+Block E review notes (for the teacher who reads it):
+1. Answers worked out by us from the book's own sentences: 7.7a q7 (undigested food leaving as stool is the route only
+   through the gut); q8 (the exit is partly voluntary: the outer sphincter is, the inner is not); q9 (the pyloric sphincter
+   met earlier); q10 (without water taken back the stool would be watery, from the tea roll and 'hard mass'); 7.8b q10
+   (vomiting as reverse peristalsis, joining p. 155 and p. 165).
+2. 7.8b: the box says belching brings digestive juices up to the mouth. A solver noted that in wider biology belching is
+   mostly gas; the questions follow the box and no option mentions gas as the right answer.
+3. 7.8b is a short box. It carries 12 questions only by joining it to reverse peristalsis (p. 155) and the vagus nerve
+   (p. 145); 7.8b q10 overlaps Block D 7.5b q10 and they must not share a quiz.
+4. Blind solve 36 of 36. Blind tagging 106 of 108; the two NONE options (7.7a q10 D, colon absorbing all; q11 D, no
+   sphincter) were covered by widening BIO-CLP-EXP-WATER and BIO-CLP-EXP-PUSH. From the agents' notes: 7.7a q12 C,
+   7.8a q2 B and C, 7.8b q6 B, q7 (three options), q8 (all four), q10 (all four) and q11 D rewritten against give-aways and
+   two-mistake options; descriptions of EXP-WATER, EXP-PUSH, BEAU-CASE, BEAU-FLAP and VOM-CAUSE widened. A fresh solve of
+   the 11 changed questions agreed 11 of 11 and a fresh tag check 32 of 33; the one difference (7.8a q2 B, an operation,
+   which fits both the case and the window mistakes) was replaced by 'a disease of the stomach wall' and checked again
+   (1 of 1, 3 of 3).
+5. Kept as they are, for a teacher to judge: 7.7a q12 (the right option is the only full sequence, which is the point);
+   7.7a q3 (two options differ only in 'first' and 'last' part, on purpose); 7.7a q11, 7.8a q12 and 7.8b q12 are "two
+   students" questions where one student plainly follows the book.
+6. Questions that show each other's answers and must not share a quiz: 7.7a q1 with q11 and q12; 7.7a q2 with q8 and q11;
+   7.7a q3 with q12; 7.7a q5 with q6 and q10; 7.8a q1 with q2; 7.8a q3 with q11; 7.8a q4 with q12; 7.8a q5 with q9; 7.8a q6
+   with q7 and q10; 7.8b q1 with q7 and q8; 7.8b q2 with q9; 7.8b q3 with q9 and q11; 7.8b q4 with q6; 7.8b q5 with q11;
+   7.8b q6 with q8 and q12.
 
