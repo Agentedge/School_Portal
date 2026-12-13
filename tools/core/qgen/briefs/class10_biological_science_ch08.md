@@ -39,9 +39,9 @@ their dating, Archaeopteryx (p. 187), human evolution (p. 188); the human being 
 | A | 1 | 8.1a | New characters and variations: the opening, Activity-1, Activity-2, Activity-3, what variations are (pp. 166-168) | 12 questions drafted |
 | A | 2 | 8.2a | Mendel and the garden pea: who he was, where and how he worked, why the pea, pure breeds, a pair of factors (pp. 168-171) | 12 questions drafted |
 | A | 3 | 8.2b | Table-3: the seven contrasting characters and the F2 counts and ratios (pp. 169-170) | 12 questions drafted |
-| B | 4 | 8.3a | The monohybrid cross: parents, F1, F2, assumptions 1-3, the law of dominance (pp. 172-173) | to do |
-| B | 5 | 8.3b | Phenotype and genotype: 3:1 and 1:2:1, the F3 (pp. 173-174) | to do |
-| B | 6 | 8.3c | The dihybrid cross, the law of segregation and Annexure-I on independent assortment (pp. 175, 192) | to do |
+| B | 4 | 8.3a | The monohybrid cross: parents, F1, F2, assumptions 1-3, the law of dominance (pp. 172-173) | 12 questions drafted |
+| B | 5 | 8.3b | Phenotype and genotype: 3:1 and 1:2:1, homozygous and heterozygous, testing F2 plants by self-pollination (pp. 173-174) | 12 questions drafted |
+| B | 6 | 8.3c | The dihybrid cross, the law of segregation and Annexure-I on independent assortment (pp. 175, 192) | 12 questions drafted |
 | C | 7 | 8.3d | Activity-4, the bag-and-strip game (p. 176) | to do |
 | C | 8 | 8.4a | Heredity, genes, alleles and DNA, Watson and Crick (p. 177) | to do |
 | C | 9 | 8.4b | Sex determination, the X and Y chromosomes, the fruit fly box (p. 178) | to do |
@@ -133,3 +133,64 @@ Block A review notes (for the teacher who reads it):
 6. Questions that show each other's answers and must not share a quiz: 8.1a q2 with q5, q10 and q11; 8.1a q3 with q12;
    8.1a q4 with q7; 8.1a q6 with q10 and q12; 8.2a q4 with q8 and q11; 8.2a q5 with q10; 8.2a q8 with q11;
    8.2b q1 with q12; 8.2b q5 with q12; 8.2b q6 with q11; 8.2b q9 with q10 and q11.
+
+## Block B briefs
+
+Textbook facts used (three passes of the reading tool on pp. 172-175 and p. 192, which agreed on everything below):
+- p. 172: pure yellow-seeded and pure green-seeded plants cross-pollinated; all F1 seeds yellow; filial means progeny (F1
+  the first filial generation, F2 the second); F1 plants self-pollinated give an F2 of about 75% yellow and 25% green;
+  testing the F2 by self-pollination: about 25% of the plants breed only yellow, about 50% give yellow and green, about
+  25% breed only green; assumption 1: each plant has two factors for a trait, a pure breed two identical ones, pure yellow
+  YY and pure green yy; assumption 2: one factor from each parent forms a new pair in the progeny; assumption 3: when two
+  different factors are together one dominates, the trait seen in the F1 dominant and the hidden one recessive. The F3
+  diagram is garbled online and is not used.
+- p. 173: Y dominant, y recessive, so Yy looks yellow; F1 Yy self-pollinated gives YY, Yy, yY and yy; phenotype is the
+  externally visible trait, F2 phenotype ratio 3:1; genotype is the make-up of factors in letters, F2 genotype ratio
+  1:2:1 (1 YY pure yellow, 2 Yy yellow, 1 yy pure green); a yellow seed does not show its genotype; the law of dominance:
+  the trait expressed in the F1 is dominant and the unexpressed one recessive.
+- p. 174: YY and yy are homozygous (pure), Yy heterozygous; self-pollinated, YY gives only yellow, Yy about 75% yellow and
+  25% green, yy only green.
+- p. 175: the dihybrid cross: pure round yellow (YYRR) x pure wrinkled green (yyrr); the F1 all round and yellow (YyRr);
+  four kinds of F2 seed: yellow round, green round, yellow wrinkled, green wrinkled; the book asks the percentage of each
+  (not answered on this page); alleles are a pair of factors for a character, one from each parent; the law of
+  segregation: the two alleles separate at gamete formation, each going randomly into a different gamete; independent
+  assortment is left to Annexure-I.
+- p. 192, Annexure-I: the law of independent assortment, the factors for each pair of characters assorting independently
+  of the other pairs; gametes RY, Ry, rY, ry; a 4 x 4 checkerboard of 16 boxes; 9 round yellow, 3 round green, 3 wrinkled
+  yellow, 1 wrinkled green, 9:3:3:1; homozygous YY, RR and heterozygous Yy, Rr; each factor keeps its identity in the
+  gametes.
+- Not used: the F3 diagram (garbled), the row order of the checkerboard (scrambled online), the word "monohybrid" ratio
+  remarks, the 1:2:1 line in "what we have learnt" (garbled).
+
+Core ideas and must-knows:
+- 8.3a: the F1 of two pure forms shows the dominant form; filial generations; the F2 about 75% to 25%; the three
+  assumptions; the law of dominance; the symbols; the recessive factor hidden in the F1, not lost; applying the same steps
+  to flower colour and stem length from Table-3.
+- 8.3b: phenotype and genotype; 3:1 and 1:2:1 and why both hold; homozygous and heterozygous; a yellow seed does not show
+  its genotype; what each genotype gives when self-pollinated, and using that to find a plant's genotype.
+- 8.3c: the dihybrid F1 and its genotype; the four kinds of F2 seed, two unlike either parent; gametes with one factor for
+  each character; 16 boxes and 9:3:3:1; 3:1 for one character inside 9:3:3:1; the law of segregation against the law of
+  independent assortment.
+
+Named mistakes: in `batches/class10_biological_science_ch08_blockB.json` (6, 6 and 6), each with a detailed code and the
+Biological Science short code.
+
+Block B review notes (for the teacher who reads it):
+1. Answers the book asks for but does not print, worked out by us: the share of each kind of dihybrid F2 seed (the book
+   asks on p. 175; Annexure-I gives 9:3:3:1, which the questions use); 8.3c q9 (3:1 for seed colour alone, by adding the
+   groups of 9:3:3:1).
+2. 8.3a q7 and q12 apply the yellow x green steps to flower colour and stem length; they rest on Table-3 giving purple and
+   tall as dominant (see the Table-3 watch point).
+3. Options with genotypes carry a few words such as "(both capital)" because the checker compares options without regard
+   to capital letters. In 8.3c q5 this lets a student pick the answer from the pattern of letters; a teacher may prefer
+   the bare letters on screen.
+4. Blind solve 36 of 36. Blind tagging 105 of 108. Changes: BIO-HER-MONO-F1 narrowed (an all-recessive F1 is now
+   BIO-HER-MONO-DOM, so 8.3a q1 A and q7 A carry DOM); 8.3b q9 D moved to BIO-HER-GENO-COUNT, whose description now
+   covers taking the 2 of 1:2:1 as all the yellow plants; 8.3b q7 rewritten (two options both said YY and one was weak);
+   8.3c q3 options brought to similar lengths (the right one was the longest). A fresh check of the 5 changed questions
+   agreed 5 of 5 and 15 of 15 apart from 8.3b q7 B, which was then rewritten with q7; a last check of 8.3b q7 agreed 1 of 1
+   and 3 of 3.
+5. Kept as it is, for a teacher to judge: all three wrong options of 8.3b q7 carry the same mistake (BIO-HER-GENO-SELF).
+6. Questions that show each other's answers and must not share a quiz: 8.3a q1 with q9, q10 and q11; 8.3a q3 with q9;
+   8.3a q4 with q11 and q12; 8.3a q5 with q10; 8.3b q2 with q3 and q11; 8.3b q3 with q9, q10 and q11; 8.3b q5 with q8;
+   8.3b q6 with q7 and q12; 8.3c q1 with q5 and q11; 8.3c q2 with q7, q9 and q11; 8.3c q4 with q7; 8.3c q8 with q12.
