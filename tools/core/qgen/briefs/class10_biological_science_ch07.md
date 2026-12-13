@@ -42,9 +42,9 @@ wastes, Fig-10 anal sphincter (p. 159); the annexure on Beaumont and the box on 
 | C | 7 | 7.3c | pH in the mouth: Activity-8, the pH scale, saliva and salivary amylase, the "Do you know" box (p. 152) | 12 questions drafted |
 | C | 8 | 7.4a | Travel of food through the oesophagus: mucus, Activity-9, peristalsis, the two muscle layers (pp. 152-154) | 12 questions drafted |
 | C | 9 | 7.5a | The stomach, the mixer and digester: the nerve message, hydrochloric acid, chyme, proteins, the pyloric sphincter (pp. 154-155) | 12 questions drafted |
-| D | 10 | 7.5b | Peristalsis in the stomach, the leaf and acid lab activity, Table-3 emptying times (pp. 155-156) | to do |
-| D | 11 | 7.6a | Travel of food from the stomach to the intestine: Activity-10 paper tubes, villi (p. 157) | to do |
-| D | 12 | 7.6b | The enteric nervous system, the "second brain" (p. 158) | to do |
+| D | 10 | 7.5b | Peristalsis in the stomach, the leaf and acid lab activity, Table-3 emptying times (pp. 155-156) | 12 questions drafted |
+| D | 11 | 7.6a | Travel of food from the stomach to the intestine: Activity-10 paper tubes, villi (p. 157) | 12 questions drafted |
+| D | 12 | 7.6b | The enteric nervous system, the "second brain" (p. 158) | 12 questions drafted |
 | E | 13 | 7.7a | Expulsion of wastes, the anal sphincter (p. 159) | to do |
 | E | 14 | 7.8a | The man with a window in his stomach: Beaumont and the list of discoveries (pp. 164-165) | to do |
 | E | 15 | 7.8b | Vomiting and belching (p. 165) | to do |
@@ -253,3 +253,85 @@ Block C review notes (for the teacher who reads it):
    7.4a q6 with q7, q8 and q10; 7.4a q7 with q10 and q12; 7.4a q8 with q10; 7.5a q2 with q12; 7.5a q3 with q4 and q11;
    7.5a q5 with q12; 7.5a q6 with q7, q9 and q10; 7.5a q7 with q9 and q10. Also 7.3b q3 and q4 (Block B) with 7.4a q5
    (nerves and the autonomous nervous system).
+
+## Block D briefs
+
+Textbook facts used (four passes of the reading tool on pp. 155-158; every fact below was in at least two passes and no
+two passes disagreed; page numbers differ by one between passes, as before):
+- p. 155: peristalsis in the stomach is the contraction of the muscle behind the food and the relaxation of the muscle in
+  front of it, a thrust that pushes the food forward. Fig-7, three stages: propulsion (peristaltic waves move food from
+  one part to the other), grinding (the most vigorous peristalsis and mixing occur close to the pylorus), retropulsion
+  (small amounts of chyme are pushed into the duodenum while most is forced back into the stomach). The book asks what is
+  involved in peristalsis, its direction, what happens if the direction is reversed, and to find reverse peristalsis in
+  Fig-7 (no answers printed). A cow or buffalo brings the bolus from near the stomach back to the mouth to chew it: reverse
+  peristalsis; ruminants have an extra stomach pouch to store quickly swallowed food; in humans reverse peristalsis is
+  mainly a protective mechanism to expel unwanted substances from the food canal.
+- p. 156: food does not move uniformly and settles at certain places; Table-3 times are "only averages" and vary among
+  individuals and with time after different meals. The stomach is an elastic pouch, not a bag of fixed volume, growing with
+  the food; the amount of digestive juice depends on the amount of food; if it were the same whatever the amount, the walls
+  of the stomach would be destroyed. HCl is strong enough to digest bone (the book's question on self-protection). Lab
+  activity: two similar green leaves, vaseline, petroleum jelly or grease on one, the other left free, one or two drops of
+  weak acid on both, seen after about half an hour; questions: which leaf was affected, what change, what saved the other.
+  Mucus from cells of the stomach wall forms a thin lining that counters acid, like the petroleum jelly; hence the stomach
+  is protected from its own acid.
+- p. 157: food leaves the stomach as a soup-like mixture; the acidity of chyme triggers secretin and cholecystokinin, which
+  stimulate the pancreas, the liver and the walls of the small intestine to secrete pancreatic juice, bile (juice) and
+  succus entericus; absorption by villi is "a very selective process", tiny nutrient particles passing the wall. The book
+  asks why the small intestine is long and coiled and which process absorption uses (no answers printed). Activity-10: a
+  tube from a smaller chart paper; a tube from a bigger chart paper will not go into it ("It is not possible"); a folded
+  paper (as many folds as possible) joined into a tube does go in; compare the areas. Villi are thousands of finger-like
+  projections on the inner surface of the small intestine; they increase the surface area so food retained in the folds
+  stays longer, enhancing absorption. Labels: epithelium, network of blood capillaries, mucus membrane, mucus glands,
+  lacteal (part of the lymphatic system). The book asks which systems work together and whether along the whole canal.
+- pp. 157-158: the gut meets a large variety of physiochemical stimuli in food and needs coordinated muscular and neural
+  activity for digestion, absorption and excretion, with mixing and propulsion; the "second brain"; at least 70 percent of
+  the immune system is aimed at the gut; trillions of gut bacteria and the gut's nerve cells; the gut's network connects
+  with the brain in the skull, partly determines mental state and plays a part in diseases; the book asks what loose
+  motions under tension show (no answer printed); the enteric nervous system is not the seat of conscious thought or
+  decisions; it is sheaths of neurons in the wall of the alimentary canal, about nine metres from oesophagus to anus; some
+  100 million neurons, more than the spinal cord or the peripheral nervous system; they let us "feel" what is in the gut;
+  it has its own reflexes and senses and controls several gut functions often independently of the brain; several
+  scientists believe it is too complicated to have evolved only to move material smoothly.
+- Not used: every number in Table-3 (the online copy gives "1", "2", "2 to 3 hours", "4 to 5 hours", "50%", "Total 100%",
+  "2½ hours" and "30 to 40 hours (transit through colon)" with no readable layout, so no time is asked); whether the
+  pyloric valve is open or closed in each stage of Fig-7 (two "closed" labels cannot be placed); the paper sizes in
+  Activity-10 (read as "10 20cm" and "20 20cm", a lost "x" most likely, so the questions say only smaller and bigger
+  sheet); the direction of peristalsis; the process of absorption (the book points back to Class 9).
+
+Core ideas and must-knows:
+- 7.5b: contraction behind, relaxation in front; the three stages of Fig-7; reverse peristalsis in ruminants and in
+  humans; the Table-3 note; the elastic stomach and matched juice; the leaf activity and the mucus lining.
+- 7.6a: chyme, secretin and cholecystokinin, the three organs and three juices; villi and surface area; selective
+  absorption; Activity-10; the lacteal.
+- 7.6b: what the second brain is and is not; its numbers; its independence; its link with mental state, immunity and gut
+  bacteria; why the gut needs coordinated nerves and muscles.
+
+Named mistakes: in `batches/class10_biological_science_ch07_blockD.json` (7, 6 and 5).
+
+Block D review notes (for the teacher who reads it):
+1. Answers worked out by us from the book's own sentences: 7.5b q7 (the uncoated leaf is the one affected; the book asks
+   what saved the other leaf but prints no result); 7.5b q10 (something unwanted pushed back up and out is reverse
+   peristalsis, the book's "protective mechanism"); 7.6a q6 and q10 (the folded tube fits because folding packs a large
+   area into a small space; the long, coiled intestine for the same reason); 7.6a q8 (flattened villi give less surface and
+   less absorption); 7.6b q9 (loose motions under tension show the gut and the brain are linked; the book asks this and
+   prints no answer, but says the gut's network connects with the brain in the skull and partly determines mental state).
+2. 7.6a q3 (bile from the liver) follows the book's order "pancreas, liver, walls of the small intestine ... pancreatic
+   juice, bile, succus entericus". Wider biology says cholecystokinin acts on the gall bladder; the book says liver.
+3. 7.6a q11 keeps the book's own sentence that food "retained in the folds can remain longer". A solver noted that the
+   time food spends comes mostly from the length of the gut; a teacher may want to say so in class.
+4. 7.6b q2: the book says "some 100 million" neurons. Other sources give 200-600 million; the question follows the book.
+5. Blind solve 36 of 36. Blind tagging 108 of 108. From the agents' notes: 7.5b q2 D (Swallowing, not a stage) and
+   q8 C replaced; 7.5b q11 D moved from the reverse-peristalsis mistake to the stage mistake; 7.6a q1 C and q11 D moved
+   to the villi mistake (villi called glands); 7.5b q8 reworded (no double negative); give-away lengths or wordings fixed
+   in 7.5b q9, 7.6a q9, q10, q12 and 7.6b q1, q2, q4, q6, q7, q8, q10, q11; the descriptions of BIO-CLP-STP-LEAF,
+   STP-MUC (the overlap on "a weak acid harms nothing" removed), STP-STAGE, STP-ELAS, STP-TIME, INT-VILLI, INT-ORG,
+   INT-HORM, ENS-NUM, ENS-WHAT and ENS-IND widened. A fresh solve of the 17 changed questions agreed 17 of 17 and a
+   fresh tag check 51 of 51.
+6. Kept as they are, for a teacher to judge: 7.5b q9 (the right option is the only hedged one, as the book's note is
+   itself the hedge); 7.6b q10 (the right option is the only one with several roles, which is the point asked); 7.6b q11
+   (the stem quotes the book's belief, which points to the answer); 7.6a q11, 7.5b q11 and 7.6b q12 are "two students"
+   questions where one student plainly follows the book.
+7. Questions that show each other's answers and must not share a quiz: 7.5b q2 with q11; 7.5b q3 with q10; 7.5b q5 with q6 and q7; 7.5b q6 with q7 and q12; 7.5b q4 with
+   q8; 7.6a q1 with q8, q10 and q11; 7.6a q2 with q9 and q12; 7.6a q6 with q7 and q10; 7.6a q10 with q11; 7.6b q1 with
+   q5 and q12; 7.6b q2 with q6; 7.6b q7 with q12; 7.6b q9 with q10 and q11.
+
