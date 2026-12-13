@@ -39,10 +39,10 @@ prevention and environmental ethics (pp. 209-210).
 | B | 4 | 9.2b | The pyramid of biomass: biomass and biofuel, the inverted pond pyramid, 10-20 percent passed on (pp. 197-198) | 12 questions drafted |
 | B | 5 | 9.2c | The pyramid of energy: food as chemical energy, energy lost as heat, always upright (pp. 199-200) | 12 questions drafted |
 | B | 6 | 9.3a | Human activities and the story of Kolleru Lake: aquaculture, pollutants, eutrophication, low DO and high BOD, Operation Kolleru (pp. 201-203) | 12 questions drafted |
-| C | 7 | 9.4a | Monoculture, pesticides, bioaccumulation and biomagnification (p. 205) | to do |
-| C | 8 | 9.4b | The Edulabad Water Reservoir study and Minamata disease (pp. 205-207) | to do |
-| C | 9 | 9.5a | The sparrow campaign in China (pp. 208-209) | to do |
-| C | 10 | 9.6a | Steps towards prevention: crop rotation, life histories of pests, biological control, sterility, resistant strains, environmental ethics (pp. 209-210) | to do |
+| C | 7 | 9.4a | Monoculture, pesticides, bioaccumulation and biomagnification (p. 205) | 12 questions drafted |
+| C | 8 | 9.4b | The Edulabad Water Reservoir study and Minamata disease (pp. 205-207) | 12 questions drafted |
+| C | 9 | 9.5a | The sparrow campaign in China (pp. 208-209) | 12 questions drafted |
+| C | 10 | 9.6a | Steps towards prevention: crop rotation, life histories of pests, biological control, sterility, resistant strains, environmental ethics (pp. 209-210) | 12 questions drafted |
 
 Watch points for later blocks (from the outline readings, to be checked on the page before use):
 - Table-1 (lake area in 1967 and 2004, p. 202) loses its alignment online: the numbers cannot be matched to rows or
@@ -197,3 +197,76 @@ Block B review notes (for the teacher who reads it):
 6. Questions that show each other's answers and must not share a quiz: 9.2b q3 with q11 and q12; 9.2b q6 with q10 and
    q11; 9.2b q7 with q9; 9.2c q1 with q6; 9.2c q3 with q7 and q10; 9.2c q4 with q11; 9.2c q5 with q12; 9.3a q4 with q10;
    9.3a q6 with q8; 9.2b q6 with 9.2c q10.
+
+## Block C briefs
+
+Textbook facts used (two or three passes of the reading tool on pp. 204-210, which agreed on everything below):
+- p. 205: a forest replaced by a monoculture favours pests and parasites; farmers use toxic chemicals (pesticides,
+  herbicides, fungicides); pesticides are often indiscriminate, so predators and prey can both be destroyed; no perfect
+  pesticide harming nothing else exists or is likely to; degradable pesticides are usually broken down into harmless
+  substances in about a year; non-degradable ones, including those with mercury, arsenic or lead, accumulate in bodies
+  and pass through the food web; bioaccumulation is the entry of pollutants into a food chain; biomagnification is the
+  tendency of pollutants to concentrate at each higher trophic level.
+- pp. 205-207, the Edulabad study: fish are bioindicators of metal contamination; the Edulabad Water Reservoir (EBWR) in
+  Medchal district, Telangana, is highly polluted with industrial effluents; the fish is Cyprinus carpio (common carp),
+  eaten as food; metals Pb, Cd, Cr, Mn, Ni and Fe; the Bibinagar reservoir in Yadadri-Bhuvanagiri district, about 30 km
+  away, is less polluted; Edulabad fish had more bioaccumulation and less glycogen and lipid; seasons pre-monsoon
+  (February-May), monsoon (June-September), post-monsoon (October-January); June 2005 to May 2007, three stations sampled
+  three times a season; metals in the water above Indian standards in the order Fe > Pb > Cr > Ni > Cd; in fish tissue
+  Cd > Cr > Fe > Ni > Pb; cadmium had the highest bioaccumulation factor in liver, gill and kidney (fish sensitive to Cd
+  even at low levels); bioaccumulation lower in the monsoon than before and after it; hypertension, sporadic fever, renal
+  damage and nausea; sources: unplanned urban settlements, unorganised small-scale industries, sewage and industrial
+  effluents.
+- p. 207, "Do you know?" box: Minamata disease, first found in Minamata city, Kumamoto prefecture, Japan, in 1956; methyl
+  mercury in the waste water of the Chisso chemical factory (1932-1968) built up in the shellfish and fish of Minamata Bay
+  and the Shiranui Sea, which local people ate; deaths of cats, dogs, pigs and humans went on for 36 years.
+- pp. 208-209, the sparrow campaign: China, 1958, a drive to raise industrial output quickly; rural co-operatives of up to
+  5000 families, crops at first doubled, then poor weather and grain figures overstated for fear of missing quotas;
+  sparrows blamed for about four pounds of grain each a year; almost half the labour force of the cities and outskirts in
+  an anti-sparrow army; trapping, poisoning, killing, free-fire zones, drums to keep the birds flying until they dropped,
+  nests torn down, eggs broken, nestlings killed; rewards for schools, work units and agencies by the number killed;
+  scientists found about three-fourths insects harmful to crops and one-fourth grain in sparrow stomachs; yields fell,
+  locusts swarmed, locusts and bad weather led to the Great Chinese Famine, pesticides used on the locusts degraded the
+  land further, millions of farmers left for industry, food ran short. No person is named.
+- pp. 209-210, steps towards prevention: "ban all pesticides" is easy to say, but pests must still be checked and losses
+  continue even with pesticides; the long-term answer is methods with fewer harmful effects based on biological
+  principles: crop rotation (different crops on the same land in successive years), studying the life history of pests
+  to time sowing, biological control (natural predators or parasites), making the males of a pest sterile, and
+  genetically modified strains resistant to certain pests; environmental ethics: the morality of human activities as
+  they affect the environment, knowing what is right and wrong beyond the law; the poem "Or will the dreamer wake" in the
+  Class 10 English reader (not asked).
+- Not used: the health effects list (not asked), the sampling details, the "Manavi" poem, the co-operatives' numbers
+  (not asked).
+
+Core ideas and must-knows:
+- 9.4a: monoculture and pests; indiscriminate pesticides; degradable and non-degradable; bioaccumulation against
+  biomagnification; where a non-degradable pesticide ends up strongest.
+- 9.4b: the setting of the Edulabad study; fish as bioindicators; the comparison with Bibinagar; the two orders of
+  metals; the seasons; the sources; Minamata, methyl mercury and the fish people ate.
+- 9.5a: China in 1958; the grain claim against what was in the stomachs; how the birds were killed; locusts and famine;
+  the lesson for food webs.
+- 9.6a: why a ban alone is not the answer; the five methods; environmental ethics.
+
+Named mistakes: in `batches/class10_biological_science_ch09_blockC.json` (5, 6, 5 and 6), each with a detailed code and
+the Biological Science short code.
+
+Block C review notes (for the teacher who reads it):
+1. Answers the book does not print, worked out by us from its sentences: 9.4a q8 (pests can come back once their
+   predators are killed; the book says pesticides destroy predators and prey and disrupt food chains); 9.4b q12 (a family
+   eating the fish is most at risk before and after the monsoon); 9.5a q10 and q12 (the food-web lesson and which step led
+   to the locusts); 9.6a q7 (paddy, pulses and groundnut are our example crops); 9.6a q9 (ladybirds against aphids as
+   biological control: the book gives ladybirds eating aphids on p. 195 and biological control on p. 210, not together).
+2. 9.4b q1 uses the book's "Medchal district" for Edulabad.
+3. Blind solve 48 of 48. Blind tagging 130 of 144. Changes: 9.4a q6 C and q8 B (NONE) replaced and q9 C replaced, later kept
+   with BIO-ENV-PEST-AIM widened; BIO-ENV-SPAR-DIET widened to other plant food (9.5a q3 B and D); 9.5a q6 D moved to DIET
+   and q7 D to FACT; BIO-ENV-SPAR-LESSON widened so 9.5a q12's three options (real parts of the campaign that did not
+   cause the locusts) carry it; BIO-ENV-PREV-BAN widened ("pesticides do no harm") for 9.6a q6 A and q12 C;
+   BIO-ENV-PREV-ETHIC widened ("nature can look after itself") for 9.6a q11 C; 9.6a q9 B moved to BIO. 9.5a q4's right
+   option was shortened. A fresh solve of the 9 changed questions agreed 9 of 9 and a fresh tag check 26 of 27; the one
+   difference (9.4a q9 C) was settled by widening BIO-ENV-PEST-AIM (checked by us only).
+4. Kept as they are, for a teacher to judge: weak or extreme wrong options in 9.4a q8 D, 9.4a q10 and q12, 9.5a q10 and
+   q11, 9.6a q6, q11 and q12 (the solver called the last three easy for their level); 9.4b q2's wrong options are not
+   fish; 9.5a q4 turns on the word "alone" in option B.
+5. Questions that show each other's answers and must not share a quiz: 9.4a q1 with q2 and q11; 9.4a q3 with q4;
+   9.4a q6 with q9; 9.4a q7 with q10 and q12; 9.4b q5 with q12; 9.4b q7 with q10; 9.4b q4 with q11; 9.5a q3 with q6, q10
+   and q11; 9.5a q5 with q8, q9 and q12; 9.6a q1 with q7; 9.6a q2 with q9; 9.6a q4 with q12; 9.6a q5 with q12.
