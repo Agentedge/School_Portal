@@ -37,9 +37,9 @@ fuels, Fig-8 (p. 225); the Jatropha box, Minerals, Activity-3 (p. 226); Conserva
 | A | 1 | 10.1a | Case I, the two villages: the survey, how Wanaparthy and Vaddicherla are alike and differ, Table 1, wells drying and bore wells (pp. 212-214) | 12 questions drafted |
 | A | 2 | 10.1b | Case I, costs and income: small and large farmers, costs per acre, over-exploitation of groundwater, Table 4 (pp. 213, 215-216) | 12 questions drafted |
 | A | 3 | 10.1c | Recharging wells: the percolation tank, the Centre for World Solidarity project, water sharing, micro-irrigation, soak pits and dykes (pp. 213, 216-217) | 12 questions drafted |
-| B | 4 | 10.2a | Water for all: salt and fresh water, ice, groundwater and surface water, the watershed box, the UN 1700 cubic metre mark, the FAO forecast, the water survey and sources of irrigation, the Australia box, Activity-1 (pp. 217, 220-222) | to do |
-| B | 5 | 10.3a | Case II, Kothapally: the village before, ICRISAT, community-based interventions, recharge of dry open wells, the Sri Rama Sagar Project box (pp. 217-218) | to do |
-| B | 6 | 10.3b | Case II, farmer-based interventions: broad bed furrows, contour planting and field bunding, Gliricidia, micro-irrigation, wasteland development and tree plantation, the results (p. 219) | to do |
+| B | 4 | 10.2a | Water for all: salt and fresh water, ice, groundwater and surface water, the watershed box, the UN 1700 cubic metre mark, the FAO forecast, the water survey and sources of irrigation, the Australia box, Activity-1 (pp. 217, 220-222) | 12 questions drafted |
+| B | 5 | 10.3a | Case II, Kothapally: the village before, ICRISAT, community-based interventions, recharge of dry open wells, the Sri Rama Sagar Project box (pp. 217-218) | 12 questions drafted |
+| B | 6 | 10.3b | Case II, farmer-based interventions: broad bed furrows, contour planting and field bunding, Gliricidia, micro-irrigation, wasteland development and tree plantation, the results (p. 219) | 12 questions drafted |
 | C | 7 | 10.4a | Natural resources around us: renewable and non-renewable, waste, population and conflicting needs, sustainable development (pp. 222-223) | to do |
 | C | 8 | 10.4b | Forest: the world's lungs, deforestation and its effects, sustainable forestry, the Bishnoi movement, recycling paper, bamboo (pp. 223-224) | to do |
 | C | 9 | 10.4c | Soil and biodiversity: soil-wasting methods, contour strip cropping, extinction, medicinal plants, lawns, Activity-2, parks and sanctuaries (pp. 224-225) | to do |
@@ -135,3 +135,79 @@ Block A review notes (for the teacher who reads it):
 6. Questions that show each other's answers and must not share a quiz: 10.1a q4 with q11; 10.1a q6 with q9; 10.1a q7
    with q10; 10.1a q1 and q2 with q8; 10.1b q1 and q2 with q7 and q10; 10.1b q3 with q12; 10.1b q5 with q11; 10.1c q2,
    q3 and q4 with q9, q10 and q12; 10.1c q5 with q11.
+
+## Block B briefs
+
+Textbook facts used (two passes of the reading tool on pp. 217-222, plus the outline reading, which agreed on
+everything below unless noted):
+- p. 217, Water for all: about 97 percent of Earth's water is salt water (oceans, seas, saline groundwater); fresh water
+  is 2.5 to 2.75 percent, of which 1.75 to 2 percent is frozen in glaciers, ice and snow ("nearly two-thirds" of the fresh
+  water), 0.7 to 0.8 percent is fresh groundwater and soil moisture, and less than 0.01 percent is surface water in lakes,
+  swamps and rivers. Water is called a renewable resource, but the book warns against limitless use: fresh water is a
+  meagre part of the whole.
+- p. 217, "Do you know?" box: in earlier times village boundaries were fixed on a watershed basis, the land between water
+  sources such as two rivers or streams, by expert farmers at a common point of the drainage system between two villages,
+  and everyone accepted them.
+- p. 218, Case II, Kothapally: before the work, more dry land than irrigated land, low literacy, scarce labour, more
+  fertiliser and pesticide on small farms, low crop yields, not a single water harvesting structure. The district is not
+  named. ICRISAT, given as the "International Crop Research Institute for Semi-Arid Tropics", educated the villagers and
+  gave technical support for cost-efficient water storage and soil conservation structures.
+- p. 218, community-based interventions: 14 water storage structures, one earthen dam and 13 masonry dams, each storing
+  300 to 2000 cubic metres; 60 mini-percolation pits; field bunding on 38 hectares. Figs 1 and 2 (masonry dam, contour
+  field bunding) are photographs.
+- p. 218, "Do you know?" box: the Sri Rama Sagar Project (Pochampadu Project) on the Godavari, a lifeline for a large
+  part of Telangana, irrigating Karimnagar, Warangal, Adilabad, Nalgonda and Khammam districts; most of its water is held
+  back by dams in another state; capacity 80.66 TMC in August 2013 (not asked).
+- p. 219, recharge of dry open wells: 28 dry open wells near the nalla canal or the Lakshmi canal (fed by the Sri Rama
+  Sagar reservoir) were recharged; dykes in the nala held back runoff rainwater; a users' group managed each storage
+  structure; the water was used only to recharge groundwater for the dried wells.
+- p. 219, farmer-based interventions: broad bed furrows and contour planting conserve soil and water and make fertiliser
+  use and weeding easier; field bunding round field boundaries to hold rainwater; Gliricidia (Madri), a leguminous plant
+  suited to dry areas, planted on bunds to strengthen them and make the soil rich in nitrogen; water sharing and
+  micro-irrigation; with broad bed furrows and micro-irrigation farmers got 250 kg more pigeon pea and 50 kg more maize
+  per hectare; drip can cut water use by about 70 percent, but only about 2 percent of the world's cultivable land is
+  irrigated this way.
+- pp. 219-220, wasteland development: saplings along roads, field bunds and nalas; contour trenches 10 m apart with bunds
+  0.3 m high; custard apple and other useful species in the trenches, Gliricidia on the bunds; 2500 fruit trees and teak
+  plants in all (where the teak went is not said).
+- p. 220, the 2004 water survey of Telangana and Andhra Pradesh: 3814 TMC available; 2300 TMC used, of which irrigation
+  2268, domestic 21, industries 10, power 1 (the parts add up). Fig-6, sources against area under irrigation:
+  groundwater 43, canals 37, tanks 15, other sources 5 percent.
+- p. 221: the UN Development Programme says water in an area is becoming scarce when the yearly supply drops below 1700
+  cubic metres per person; the FAO forecasts that by 2025, 1.8 billion people will live in countries or regions with
+  absolute water scarcity; Activity-1, a questionnaire on water use in at least five households.
+- p. 222, "Do you know?" box: in a drought Australia restricted watering lawns with sprinklers, washing vehicles, hosing
+  paved areas and refilling swimming pools.
+- Not used: the 2025 figures of the survey (the irrigation need reads 3814 TMC, the same as the total available, in both
+  readings; it may be a slip in the book or in the reading); the SRSP capacity and districts; the fertiliser and
+  pesticide sentence; Activity-1 (its steps carry no facts to test).
+
+Core ideas and must-knows:
+- 10.2a: how little of Earth's water is fresh and where it is; renewable but limited; the UN and FAO figures; irrigation
+  takes almost all the water used; groundwater the largest source of irrigation; the watershed box; the Australia cuts.
+- 10.3a: Kothapally before; what ICRISAT did; the community structures and their numbers; the 28 wells and the users'
+  groups; why the Sri Rama Sagar Project alone is not enough.
+- 10.3b: broad bed furrows, contour planting and bunding; Gliricidia; the yield gains; drip's 70 and 2 percent; the
+  wasteland trenches.
+
+Named mistakes: in `batches/class10_biological_science_ch10_blockB.json` (7, 6 and 6), each with a detailed code and
+the Biological Science short code.
+
+Block B review notes (for the teacher who reads it):
+1. Fig-6's percentages are read from a chart (10.2a q8). Please check them against the printed book.
+2. Answers the book asks for but does not print, worked out by us from its sentences: 10.2a q6 (saving water in
+   irrigation matters most); 10.2a q8 (why recharge groundwater; the book asks it on p. 220); 10.3a q11 (why local work
+   matters when the river's water is held back upstream; the book asks why rivers fail to benefit the state); 10.3b q7
+   (more land under drip would save more water); 10.3b q11 (why saplings go in the trenches and Gliricidia on the bunds).
+3. The solver noted that ICRISAT's own name is "International Crops Research Institute for the Semi-Arid Tropics". The
+   book (two readings) prints "Crop" and no "the"; 10.3a q1 follows the book.
+4. Blind solve 36 of 36. Blind tagging 104 of 108. Changes: 10.3b q4 D and q5 C (tagged NONE) replaced;
+   BIO-NR-FARM-YIELD widened (dividing by the hectares; adding the two gains) so 10.3b q9 D stays; BIO-NR-FARM-DRIP
+   widened (saves no water). From the solver's notes, 10.2a q3's right option now says "per year". A fresh solve of the 5
+   changed questions agreed 5 of 5 and a fresh tag check 14 of 15: 10.3b q10 B (custard apple on the bunds) was read once
+   as GLIR and once as WASTE; it is kept on WASTE, whose description names this exact slip.
+5. Kept as they are, for a teacher to judge: 10.2a q2 D fits SALT and STORE (kept on SALT); 10.3a q2's wrong options
+   fit BEFORE and NUM (kept on BEFORE); 10.3a q12 A fits WELL and COMM (kept on WELL); 10.3b q12 A is easy to rule out.
+6. Questions that show each other's answers and must not share a quiz: 10.2a q1 and q2 with q7 and q10; 10.2a q4 with q6;
+   10.2a q9 with q12; 10.3a q3 with q9 and q10; 10.3a q4 with q10; 10.3a q8 with q12; 10.3a q6 with 10.3b q6;
+   10.3b q1 and q2 with q10 and q11; 10.3b q4 and q9 with q12; 10.3b q5 with q7; 10.3b q8 with q11.
