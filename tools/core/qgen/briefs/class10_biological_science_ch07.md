@@ -36,9 +36,9 @@ wastes, Fig-10 anal sphincter (p. 159); the annexure on Beaumont and the box on 
 | A | 1 | 7.1a | What stimulates hunger: the opening, Activity-1, falling blood glucose, ghrelin, the diencephalon and the vagus nerve, how long hunger pangs last (pp. 144-145) | 12 questions drafted |
 | A | 2 | 7.1b | The outcome of hunger and flavour: leptin, eating at fixed times, several organ systems, taste and smell together, the five basic tastes and umami (p. 146) | 12 questions drafted |
 | A | 3 | 7.2a | Taste and smell: Activity-2 and Activity-3, food dissolved in saliva, taste buds and the papillae of Fig-1, olfactory receptors, choosing food by sight, smell and taste, Pavlov's conditioned reflex (pp. 146-147) | 12 questions drafted |
-| B | 4 | 7.2b | Taste, the tongue and the palate: Activity-4, how food reaches the taste buds, the taste flow chart (pp. 148-149) | to do |
-| B | 5 | 7.3a | Mouth - the munching machine: Activity-5 chalk in vinegar, Activity-6 the jaw model, Table-2, the dental formula (pp. 149-150) | to do |
-| B | 6 | 7.3b | Mastication and saliva: Activity-7 saliva and starch (p. 151) | to do |
+| B | 4 | 7.2b | Taste, the tongue and the palate: Activity-4, how food reaches the taste buds, the taste flow chart (pp. 148-149) | 12 questions drafted |
+| B | 5 | 7.3a | Mouth - the munching machine: Activity-5 chalk in vinegar, Activity-6 the jaw model, the teeth in Fig-3 and Table-2 (pp. 149-150) | 12 questions drafted |
+| B | 6 | 7.3b | Mastication and saliva: muscles, the fifth cranial nerve, salivary glands, bolus, salivary amylase, swallowing, Activity-7 saliva and starch (p. 151) | 12 questions drafted |
 | C | 7 | 7.3c | pH in the mouth: Activity-8, the pH scale, the "Do you know" box (p. 152) | to do |
 | C | 8 | 7.4a | Travel of food through the oesophagus: Activity-9, peristalsis (pp. 153-154) | to do |
 | C | 9 | 7.5a | The stomach, the mixer and digester (pp. 154-155) | to do |
@@ -102,7 +102,7 @@ Core ideas and must-knows:
 - 7.2a: food dissolved in saliva; taste buds and the four papillae; how smell is sensed; the steps of Activities 2 and 3;
   sight, smell and taste in choosing food; Pavlov and the conditioned reflex.
 
-Named mistakes: in `batches/class10_biological_science_ch07_blockA.json` (6, 5 and 6), each with a detailed code and the
+Named mistakes: in `batches/class10_biological_science_ch07_blockA.json` (7, 5 and 6), each with a detailed code and the
 Biological Science short code (TERM, DIA, LABEL, PROC, EX, MECH).
 
 Block A review notes (for the teacher who reads it):
@@ -131,3 +131,67 @@ Block A review notes (for the teacher who reads it):
    q6, q9 and q11; 7.1a q4 with q7 and q10; 7.1a q5 with q12; 7.1a q8 with q10; 7.1b q1 with q6 and q10; 7.1b q2 with
    q7; 7.1b q4 with q9 and q11; 7.1b q5 with q12; 7.2a q1 with q11; 7.2a q2 with q11; 7.2a q5 with q9; 7.2a q7 with q10;
    7.2a q8 with q12.
+
+## Block B briefs
+
+Textbook facts used (two passes of the reading tool on pp. 148-151, which agreed on everything below):
+- p. 148: Activity-4: sugar crystals on the tongue with the mouth open and the tongue not touching the palate, the time
+  until the taste is felt taken with a stopwatch; then the tongue pressed against the palate and timed again; or a drop of
+  sugar solution from a dropper; the book asks "Can we taste on dry tongue?" and which way was faster and why (no answers
+  printed). Then: taste can be identified easily when the tongue is pressed against the palate; the tongue is sensory and
+  carries taste buds, tiny papillae with an opening on top, each with several taste-sensitive cells; food dissolves in
+  saliva from the salivary glands; pressing the tongue to the palate presses the food against the openings of the taste
+  buds, and taste signals reach the brain. Fig-2 tongue and palate.
+- p. 149: the taste flow chart has the boxes nose, olfactory receptors, mouth, tongue, taste buds, salivary glands, taste
+  and brain (the arrows cannot be read online and are not asked); the book asks what happens if the salivary glands do not
+  work, how losing taste buds would affect interest in food, and whether one could munch after losing teeth (no answers).
+  Mouth - the munching machine, Activity-5: a piece of chalk broken into two halves, one crushed into tiny pieces and one
+  left whole, each put in a beaker (a half-litre water bottle cut in half) half filled with vinegar, observed after half an
+  hour or so (the result is asked, not printed); food must be broken into tiny pieces to increase the surface area for
+  digestive substances to act on; the book asks how the crushing happens in the mouth; teeth help in cutting and grinding.
+- p. 150: Activity-6: a jaw model or chart, whether all teeth are alike, the dental formula; questions on the job of
+  incisors, the set that grinds and the set that tears, "Write your dental formula" (no answers printed); Fig-3 Dentition
+  with incisors (2), canine (1), premolars (2), molars (3) (the page does not say per half jaw, so no total is asked);
+  incisors have sharp edges, canines sharp and pointed edges, molars and premolars blunt and nearly flat surfaces; Table-2
+  (type, number in each jaw, shape, function) is left blank for students.
+- p. 151: the circular muscles of the mouth push food into the oral cavity; the teeth grind, chew and shred food
+  (mastication); surface jaw muscles bite and chew and move the jaw up, down, forward and backward; the fifth cranial nerve
+  controls the jaw muscles; tongue movements spread the food and mix it with saliva; saliva is secreted under the
+  autonomous nervous system by three pairs of salivary glands and moistens food for chewing and swallowing; the chewed
+  slurry is the bolus, moved by the tongue into the oesophagus; salivary amylase breaks large starch molecules into smaller
+  subunits, usually sugars; the swallowing control centre is somewhere in the brain stem (medulla oblongata and others).
+  Activity-7: a pinch of flour (ata) in a test tube half filled with water; a few drops with a drop of diluted tincture
+  iodine on a watch glass, blue-black confirming starch; the mixture divided into two equal parts; a teaspoon of saliva in
+  one marked tube, nothing in the other; after 45 minutes a drop of iodine in both (the result is asked, not printed). The
+  book asks what happens if food is swallowed without mastication (no answer printed).
+- Not used: the arrows of the flow chart; the total number of teeth; the "Do you know" box and the daily amount of saliva
+  (p. 152, Block C).
+
+Core ideas and must-knows:
+- 7.2b: the steps of Activity-4 and what it shows; taste buds and their openings; saliva from the salivary glands; what
+  pressing does; the parts of the flow chart.
+- 7.3a: Activity-5 and surface area; the shapes of the four kinds of teeth and the jobs that follow from them; the numbers
+  in Fig-3.
+- 7.3b: mastication and bolus; the fifth cranial nerve and the brain stem; three pairs of glands under the autonomous
+  nervous system; salivary amylase on starch; the tongue's job; Activity-7 and its comparison tube.
+
+Named mistakes: in `batches/class10_biological_science_ch07_blockB.json` (5, 6 and 7).
+
+Block B review notes (for the teacher who reads it):
+1. Answers the book asks for but does not print, worked out by us from its own sentences: 7.2b q9 (a dry tongue tastes
+   poorly, as food must dissolve in saliva first); 7.2b q10 (without saliva little food dissolves and taste is poor);
+   7.3a q8 (the crushed chalk dissolves faster, from the book's surface-area sentence); 7.3a q9 and q10 (premolars and
+   molars grind, canines tear, from the shapes printed on p. 150); 7.3b q10 (the tube with saliva shows little or no
+   blue-black after 45 minutes, from the book's sentence on salivary amylase); 7.3b q12 (food swallowed without chewing).
+2. 7.3a q5 and q6 rest on the numbers printed beside each tooth in Fig-3 (incisors 2, canine 1, premolars 2, molars 3).
+   A teacher should check the figure.
+3. Blind solve 36 of 36. Blind tagging 105 of 108. Changes: the pressing mistake BIO-CLP-PAL-PRESS widened to cover
+   "pressing closes the taste-bud openings" and 7.2b q7 A moved to it; "making saliva" taken out of BIO-CLP-PAL-BUD (it
+   overlapped the saliva mistake) and 7.2b q10 B moved to BIO-CLP-PAL-SAL; 7.3b q10 B rewritten. Options that fitted two
+   mistakes or none were rewritten: 7.2b q1 C, q2 C, q9 D and 7.3b q12 D. The solver found the right option gave itself
+   away in 7.2b q2 and q10 and 7.3b q10; those were shortened. A fresh solve of the 7 changed questions agreed 7 of 7 and a
+   fresh tag check 21 of 21; two descriptions were then sharpened (BIO-CLP-PAL-PRESS, BIO-CLP-MAST-IOD) with no retag.
+4. Questions that show each other's answers and must not share a quiz: 7.2b q1 with q7 and q11; 7.2b q2 with q7 and q9;
+   7.2b q3 with q10; 7.2b q4 with q5, q6 and q12; 7.2b q6 with q11; 7.3a q1 with q7, q8 and q12; 7.3a q2 with q8 and q11;
+   7.3a q3 with q9; 7.3a q4 with q9 and q10; 7.3a q5 with q6; 7.3b q5 with q6 and q10; 7.3b q9 with q10 and q11. Also
+   7.2b q2 with 7.2a q2 (Block A), both on what a taste bud is.
