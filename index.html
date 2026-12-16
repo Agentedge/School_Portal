@@ -1375,7 +1375,7 @@ function AttendanceTab({ assignment, role, showToast, leaveGuardRef }) {
   useEffect(() => {
     let cancelled = false;
     if (role === "Principal") {
-      setErrorMessage("Principal-wide attendance view ships in a later stage. Stage 4 currently scopes to a class teacher's class.");
+      setErrorMessage("Attendance is marked by teachers. To read a class's attendance, open School and pick the class.");
       return;
     }
     if (!assignment || !assignment.class || !assignment.section) {
@@ -1793,7 +1793,7 @@ function MarksTab({ assignment, role, showToast, leaveGuardRef }) {
   useEffect(() => {
     let cancelled = false;
     if (role === "Principal") {
-      setErrorMessage("Principal-wide marks view ships in a later stage. Stage 5 currently scopes to a class teacher.");
+      setErrorMessage("Marks are entered by teachers. To read a class's results, open School and pick the class.");
       return;
     }
     if (!assignment || !assignment.class || !assignment.section) {
@@ -2689,7 +2689,7 @@ function HomeworkTab({ assignment, role, showToast, leaveGuardRef }) {
   useEffect(() => {
     let cancelled = false;
     if (role === "Principal") {
-      setErrorMessage("Principal-wide homework view ships in a later stage. Stage 6 currently scopes to a class teacher.");
+      setErrorMessage("Homework is set by teachers. To read a class's homework, open School and pick the class.");
       return;
     }
     if (!assignment || !assignment.class || !assignment.section) {
@@ -3134,7 +3134,7 @@ function HomeworkTab({ assignment, role, showToast, leaveGuardRef }) {
       {selectedSubject && homeworkOptions.length === 0 && loadingState === "idle" && !errorMessage && (
         <div style={{ background:"#f1f5f9", borderRadius:10, padding:"14px 16px",
           color:"#475569", fontSize:13, fontWeight:600, textAlign:"center", fontFamily:font }}>
-          No homework yet for this subject. (Create-Homework UI ships in Stage 6f.)
+          No homework yet for this subject. Use "+ New Homework" above to set one.
         </div>
       )}
       {pendingNavigation && (
@@ -7549,7 +7549,16 @@ function AnGapBar({ g }) {
     </div>);
 }
 
-function AnTeacherDetail({ r, days }) {
+// One class-subject line of a teacher: where the class average and the learning gaps are heading.
+function anProgressText(l) {
+  const ex = l.exams || [], pc = (x)=>anPct(x.score, x.max);
+  const exams = ex.length === 0 ? "no exam marks yet" : ex.length === 1 ? "class average " + pc(ex[0]) + "% in 1 exam" : "class average " + pc(ex[0]) + "% → " + pc(ex[ex.length - 1]) + "% over " + ex.length + " exams";
+  const all = Number(l.live) + Number(l.closed);
+  const gaps = all === 0 ? "no learning gaps opened" : Number(l.closed) + " of " + all + " gaps fixed" + (l.days_to_close !== null && l.days_to_close !== undefined ? ", about " + Number(l.days_to_close) + " day(s) each" : "");
+  return exams + " · " + gaps + " · last 30 days: " + Number(l.opened_30) + " opened, " + Number(l.closed_30) + " fixed";
+}
+function AnTeacherDetail({ r, days, lines=[], mine=false }) {
+  const nav = React.useContext(NavCtx);
   const t = anTeacherTasks(r), ai = r.ai || {};
   return (
     <div style={{ marginTop:8 }}>
@@ -7566,6 +7575,15 @@ function AnTeacherDetail({ r, days }) {
       <AnLine label="AI used" value={anAiTotal(r) === 0 ? "0" : Object.keys(ai).map(k=>(AN_AI[k] || k) + " " + ai[k]).join(" · ")} />
       <AnLine label="Days the app was opened" value={anOf(r.days_active, days)} />
       <AnLine label="Screens opened" value={r.screen_opens} />
+      {lines.length > 0 && (
+        <div style={{ marginTop:10 }}>
+          <div style={{ fontSize:12, fontWeight:800, color:"#1e293b" }}>Progress of {mine ? "your" : "her"} classes</div>
+          {lines.map(l=>(
+            <PgRow key={l.class + l.section + l.subject} onClick={()=>nav.openClass(l.class, l.section)}>
+              <div style={{ fontSize:13, fontWeight:700, color:"#1e293b" }}>{l.class}{l.section} · {l.subject}</div>
+              <div style={{ fontSize:11, color:"#64748b", marginTop:2 }}>{anProgressText(l)}</div>
+            </PgRow>))}
+        </div>)}
     </div>);
 }
 
@@ -7581,6 +7599,19 @@ function AnalyticsScreen({ role, assignments=[] }) {
   const [school, setSchool] = useState(null);
   const [assistUse, setAssistUse] = useState(null);
   const [err, setErr] = useState("");
+  const nav = React.useContext(NavCtx);
+  const [prog, setProg] = useState([]);       // class-subject progress lines of every teacher the caller may see
+  useEffect(()=>{
+    let alive = true;
+    (async ()=>{
+      const res = await dayRpc("analytics_teacher_progress");
+      if (!alive) return;
+      if (res.error) { console.error("[analytics progress]", res.error); return; }
+      setProg(res.data || []);
+    })();
+    return ()=>{ alive = false; };
+  }, []);
+  const linesOf = (id)=>prog.filter(l=>l.teacher_id === id);
   useEffect(()=>{ logEvent("screen", "Analytics:" + view); }, [view]);
   useEffect(()=>{
     if (view !== "teachers" && view !== "mine") return;
@@ -7650,7 +7681,7 @@ function AnalyticsScreen({ role, assignments=[] }) {
         <Card>
           <Ttl>My numbers · last {D} days</Ttl>
           <div style={{ fontSize:12, color:"#64748b" }}>These are the same numbers the principal sees for you. They count what was done in the app, not the quality of teaching.</div>
-          <AnTeacherDetail r={r} days={D} />
+          <AnTeacherDetail r={r} days={D} lines={linesOf(r.teacher_id)} mine={true} />
         </Card>);
     } else {
       const sum = (f)=>rows.reduce((a, r)=>a + Number(f(r)), 0);
@@ -7703,7 +7734,7 @@ function AnalyticsScreen({ role, assignments=[] }) {
                   </div>
                   {t.exp > 0 && <AnBar done={t.done} total={t.exp} color="#2F855A" />}
                 </button>
-                {open && <AnTeacherDetail r={r} days={D} />}
+                {open && <AnTeacherDetail r={r} days={D} lines={linesOf(r.teacher_id)} />}
               </Card>);
           })}
         </React.Fragment>);
@@ -7743,7 +7774,8 @@ function AnalyticsScreen({ role, assignments=[] }) {
           const g = x.gaps || {}, live = Number(g.open) + Number(g.practising) + Number(g.ready);
           return (
             <Card key={x.student_id}>
-              <div style={{ fontSize:14, fontWeight:900, color:"#1e293b" }}>{x.roll_number ? x.roll_number + " · " : ""}{x.name}</div>
+              <button onClick={()=>nav.openStudent(x.student_id)} style={{ display:"flex", justifyContent:"space-between", width:"100%", minHeight:40, padding:0, border:"none", background:"transparent", cursor:"pointer", fontFamily:font, textAlign:"left", fontSize:14, fontWeight:900, color:"#1e293b" }}>
+                <span>{x.roll_number ? x.roll_number + " · " : ""}{x.name}</span><span style={{ color:"#2B6CB0", fontSize:12 }}>Open ›</span></button>
               <AnLine label="Attendance, 30 days" value={Number(x.attendance.periods) > 0 ? anOf(x.attendance.present, x.attendance.periods) : "Not marked"} />
               <AnLine label="Exams" value={Number(x.exams.max) > 0 ? anOf(x.exams.score, x.exams.max) + " in " + x.exams.n + " exam" + (Number(x.exams.n) === 1 ? "" : "s") : "No marks yet"} />
               <AnLine label="Learning gaps" value={live + Number(g.closed) === 0 ? "None" : g.open + " to practise · " + g.practising + " practising · " + g.ready + " ready · " + g.closed + " closed" + (Number(g.reopened) > 0 ? " · " + g.reopened + " reopened" : "")} tone={live > 0 ? "#B7791F" : null} />
@@ -7779,7 +7811,8 @@ function AnalyticsScreen({ role, assignments=[] }) {
           </Card>)}
         {cl.map(c=>(
           <Card key={c.class + c.section}>
-            <div style={{ fontSize:14, fontWeight:900, color:"#1e293b" }}>Class {c.class}{c.section} · {c.students} students</div>
+            <button onClick={()=>nav.openClass(c.class, c.section)} style={{ display:"flex", justifyContent:"space-between", width:"100%", minHeight:40, padding:0, border:"none", background:"transparent", cursor:"pointer", fontFamily:font, textAlign:"left", fontSize:14, fontWeight:900, color:"#1e293b" }}>
+              <span>Class {c.class}{c.section} · {c.students} students</span><span style={{ color:"#2B6CB0", fontSize:12 }}>Open ›</span></button>
             <AnLine label="Students who signed in" value={anOf(c.signed_in, c.students)} />
             <AnLine label="Attendance" value={Number(c.attendance.periods) > 0 ? anOf(c.attendance.present, c.attendance.periods) : "Not marked"} />
             <AnLine label="Class average in exams" value={Number(c.exams.max) > 0 ? anOf(c.exams.score, c.exams.max) + " marks" : "No marks yet"} />
