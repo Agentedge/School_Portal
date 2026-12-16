@@ -92,7 +92,7 @@ const kid=(o)=>Object.assign({student_id:'s1',name:'Asha Rao',class:'9',section:
   const txt=[...doc.getElementsByTagName('text')].map(x=>x.textContent);
   for (const x of ["St. Stephen's School",'Weekly report · 7 to 12 Dec 2026','Asha <Rao> & "Co"','Class 9A · Blue House','Present in 12 of 21 periods marked','Homework: 2 of 3 handed in','Mathematics · Class Test: 18 / 25','House points earned: +5'])
     assert.ok(txt.includes(x),'picture is missing: '+x+'\n'+txt.join('|'));
-  assert.deepEqual([...doc.getElementsByTagName('circle')].map(c=>c.getAttribute('fill')),['#38A169','#D69E2E','#E53E3E','#CBD5E0','#CBD5E0','#CBD5E0']);
+  assert.deepEqual([...doc.getElementsByTagName('circle')].map(c=>c.getAttribute('fill')),['#38A169','#D69E2E','#E53E3E','#A9B4CC','#A9B4CC','#A9B4CC']);
   console.log('6 ok  today card, week report card (and its picture), house race');
   process.exit(0);
 })().catch(e=>{ console.error('FAILED',e); process.exit(1); });

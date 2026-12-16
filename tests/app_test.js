@@ -27,7 +27,7 @@ async function boot(role, rpc){
   const el=dom.window.document.getElementById('root');
   const click=async(t,exact)=>{ const b=[...el.querySelectorAll('button')].find(x=>exact?x.textContent===t:x.textContent.includes(t)); assert.ok(b,'no button '+t+' in '+[...el.querySelectorAll('button')].map(x=>x.textContent).join('|'));
     await act(async()=>{ b.dispatchEvent(new dom.window.MouseEvent('click',{bubbles:true})); }); await wait(); };
-  const nav=()=>[...el.querySelectorAll('button')].filter(b=>b.querySelectorAll('span').length===2 && b.style.flex).map(b=>b.textContent);
+  const nav=()=>[...el.querySelectorAll('button[data-nav]')].map(b=>b.textContent);
   return {dom,el,db,click,nav,errors,crashed:()=>errors.filter(e=>/Error: Uncaught|The above error occurred|is not defined|Cannot read prop/.test(e))};
 }
 const period=(o)=>Object.assign({period:2,class:'9',section:'B',subject_id:'soc',subject_name:'Social Studies',students:20,marked:0,absent:0,late:0,homework_today:0,recording:null},o);
@@ -35,22 +35,22 @@ const period=(o)=>Object.assign({period:2,class:'9',section:'B',subject_id:'soc'
   // 1. A teacher lands on Today, not on the tools.
   let a=await boot('Teacher',{teacher_today:()=>({date:'2026-12-09',weekday:3,max_period:7,timetable_slots:3,to_review:0,periods:[period({})],classes:[{class:'9',section:'A',students:25,periods_marked:[]},{class:'9',section:'B',students:20,periods_marked:[]}]})});
   assert.deepEqual(a.crashed(),[]); let t=a.el.textContent;
-  assert.ok(t.includes('Today') && t.includes('Period 2') && t.includes('Class 9-B') && t.includes('Take attendance') && !t.includes('your classes'),t.slice(0,400));
-  assert.deepEqual(a.nav(),['☀️Today','👥Classes','🧰All tools','📊Analytics']);
+  assert.ok(t.includes('Today') && t.includes('Period 2') && t.includes('Class 9-B') && t.includes('Mark attendance') && !t.includes('your classes'),t.slice(0,400));
+  assert.deepEqual(a.nav(),['Today','Classes','All tools','Analytics']);
   // the homework shortcut opens the tools on Class 9-B with the Homework tab chosen
-  await a.click('📚 Homework'); t=a.el.textContent; assert.deepEqual(a.crashed(),[]);
-  assert.ok(t.includes('your classes') && !t.includes('Take attendance'));
+  await a.click('Homework',true); t=a.el.textContent; assert.deepEqual(a.crashed(),[]);
+  assert.ok(t.includes('your classes') && !t.includes('Mark attendance'));
   const sel=[...a.el.querySelectorAll('select')].find(s=>[...s.options].some(o=>o.textContent.includes('Class 9-B'))); assert.equal(sel.value,'1','working on Class 9-B');
   const tab=(label)=>[...a.el.querySelectorAll('button')].find(b=>b.textContent.trim()===label);
   assert.equal(tab('📚 Homework').style.color,'white','Homework is the open tool'); assert.notEqual(tab('📝 Marks').style.color,'white');
-  await a.click('☀️Today'); assert.ok(a.el.textContent.includes('Take attendance') && !a.el.textContent.includes('your classes'));
+  await a.click('Today',true); assert.ok(a.el.textContent.includes('Mark attendance') && !a.el.textContent.includes('your classes'));
   // the bottom bar opens the tools too, and Sakha from a card lands on Sakha
-  await a.click('🎙️ Sakha'); assert.equal(tab('🎙️ Sakha').style.color,'white'); assert.deepEqual(a.crashed(),[]);
-  await a.click('☀️Today'); await a.click('🧰All tools'); assert.ok(a.el.textContent.includes('your classes'));
+  await a.click('Sakha',true); assert.equal(tab('🎙️ Sakha').style.color,'white'); assert.deepEqual(a.crashed(),[]);
+  await a.click('Today',true); await a.click('All tools',true); assert.ok(a.el.textContent.includes('your classes'));
   // signing out removes the class lists kept on the phone, keeps unsent attendance
   a.dom.window.localStorage.setItem('pathshala.classLists.v1','{"u1|9|A":{"students":[]}}'); a.dom.window.localStorage.setItem('pathshala.attendanceQueue.v1','[{"id":"k@1","key":"k","uid":"u1","args":{}}]');
   await a.click('Logout'); assert.equal(a.dom.window.localStorage.getItem('pathshala.classLists.v1'),null); assert.ok(a.dom.window.localStorage.getItem('pathshala.attendanceQueue.v1'));
-  assert.ok(a.el.querySelector('input[placeholder="Login ID"]'),'back on the sign-in screen');
+  assert.ok(a.el.querySelector('input#login-id'),'back on the sign-in screen');
   console.log('1 ok  teacher lands on Today; shortcuts open the right tool on the right class; logout clears class lists');
 
   // 2. The principal lands on Needs attention.
@@ -74,10 +74,10 @@ const period=(o)=>Object.assign({period:2,class:'9',section:'B',subject_id:'soc'
       months:[{month:'2026-12',opened:4,closed:0,quizzes:0}]})});
   assert.deepEqual(a.crashed(),[]); t=a.el.textContent;
   assert.ok(t.includes('Needs attention') && t.includes('class(es) with no attendance today, of 22') && t.includes('1 of 25'),t.slice(0,400));
-  assert.deepEqual(a.nav(),['🔔Attention','🏫School','📊Analytics','👩‍🏫Staff']);
+  assert.deepEqual(a.nav(),['Attention','School','Analytics','Staff']);
   assert.ok(!t.includes('Is it being used') && t.includes('Teacher analytics, this week'));
   // School = the class pages, not the teacher's entry screens
-  await a.click('🏫School'); t=a.el.textContent; assert.deepEqual(a.crashed(),[]);
+  await a.click('School',true); t=a.el.textContent; assert.deepEqual(a.crashed(),[]);
   assert.ok(t.includes('School tools') && t.includes('9-T') && t.includes('5 students') && t.includes('No attendance yet today') && t.includes('13 topic(s) to fix') && !t.includes('Teacher Admin Panel'),t.slice(0,500));
   await a.click('9-T'); t=a.el.textContent; assert.deepEqual(a.crashed(),[]);
   assert.ok(t.includes('Class 9-T') && t.includes('Class teacher: Ms Rao') && t.includes('1. TEST Student One') && t.includes('50% present') && t.includes('4 topic(s) to fix'),t.slice(0,600));
@@ -91,18 +91,18 @@ const period=(o)=>Object.assign({period:2,class:'9',section:'B',subject_id:'soc'
   // school tools: the principal gets no Marks, Attendance or Homework entry tabs
   await a.click('Exam papers'); t=a.el.textContent; assert.deepEqual(a.crashed(),[]);
   assert.ok(t.includes('Exam papers, learning gaps, recordings') && !t.includes('📝 Marks') && !t.includes('📅 Attend.') && t.includes('🧩 Gaps'),t.slice(0,400));
-  assert.deepEqual(a.nav(),['🔔Attention','🏫School','📊Analytics','👩‍🏫Staff']);
+  assert.deepEqual(a.nav(),['Attention','School','Analytics','Staff']);
   await a.click('← School'); assert.ok(a.el.textContent.includes('School tools'));
   // from Needs attention, a class chip opens that class
-  await a.click('🔔Attention'); assert.ok(a.el.textContent.includes('Needs attention'));
+  await a.click('Attention',true); assert.ok(a.el.textContent.includes('Needs attention'));
   await a.click('9-A ›'); assert.ok(a.el.textContent.includes('Class 9-A'),'the chip opens the class page'); assert.deepEqual(a.crashed(),[]);
   console.log('2 ok  principal: Needs attention, School = class pages, class -> student -> back, tools without entry tabs, chips open classes');
 
   // 3. Students, parents and office staff are where they were.
   a=await boot('Student',{family_overview:()=>({role:'Student',house_totals:[],children:[]})});
-  assert.deepEqual(a.crashed(),[]); assert.ok(a.el.textContent.includes('No student record linked yet')); assert.deepEqual(a.nav(),['🏠Home','🏆Houses','📖Study','📅Events']);
+  assert.deepEqual(a.crashed(),[]); assert.ok(a.el.textContent.includes('No student record linked yet')); assert.deepEqual(a.nav(),['Home','Houses','Study','Events']);
   a=await boot('Parent',{family_overview:()=>({role:'Parent',house_totals:[],children:[]})});
-  assert.deepEqual(a.crashed(),[]); assert.ok(a.el.textContent.includes('No child linked yet')); assert.deepEqual(a.nav(),['🏠My Child','📖Study','📅Events']);
+  assert.deepEqual(a.crashed(),[]); assert.ok(a.el.textContent.includes('No child linked yet')); assert.deepEqual(a.nav(),['My Child','Study','Events']);
   a=await boot('Admin_team',{});
   assert.deepEqual(a.crashed(),[]); assert.ok(a.el.textContent.includes('This login is for the school office'));
   console.log('3 ok  student, parent and office logins open as before');

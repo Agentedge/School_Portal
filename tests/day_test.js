@@ -60,15 +60,15 @@ const today=(o)=>Object.assign({date:'2026-12-09',weekday:3,max_period:7,timetab
     {period:5,class:'8',section:'A',subject_id:null,subject_name:null,students:30,marked:0,absent:0,late:0,homework_today:0,recording:'needs_review'}]}),
     attendance_period_sheet:()=>({students:kids().map((k,i)=>Object.assign(k,{status:i===0?'Leave':'Present'})),marked:3,can_save:true})});
   v=await mount(db,'TeacherToday',{onOpenTool:(a,b,c)=>jumps.push([a,b,c])}); t=v.el.textContent;
-  for (const x of ['Period 1','Class 9-A','Social Studies · 25 students','Attendance: 23 present · 2 absent','1 homework given today','Sakha: Confirmed','Attendance not taken','Subject not set · 30 students','Sakha: Needs your yes/no','2 recording(s) are waiting','Change my timetable'])
+  for (const x of ['Period 1','Class 9-A','Social Studies · 25 students','23 present · 2 absent','1 homework given today','Sakha: Confirmed','Attendance not marked','Subject not set · 30 students','Sakha: Needs your yes/no','2 recording(s) are waiting','Change my timetable'])
     assert.ok(t.includes(x),'missing: '+x+'\n'+t);
   assert.ok(!t.includes('Set your timetable once') && !t.includes('Your classes') && !t.includes('How this screen works'));
   assert.equal((t.match(/Next/g)||[]).length,1,'exactly one period is Next'); assert.ok(t.indexOf('Next')>t.indexOf('Class 9-B') - 200 && t.indexOf('Next')<t.indexOf('Class 8-A'));
-  assert.equal([...v.el.querySelectorAll('button')].filter(b=>b.textContent==='Change attendance').length,1); assert.equal([...v.el.querySelectorAll('button')].filter(b=>b.textContent==='Take attendance').length,2);
-  await click(v.el,'🎙️ Sakha'); await click(v.el,'Open Sakha'); assert.deepEqual(jumps,[['sakha','9','A'],['sakha',null,null]]);
+  assert.equal([...v.el.querySelectorAll('button')].filter(b=>b.textContent==='Change attendance').length,1); assert.equal([...v.el.querySelectorAll('button')].filter(b=>b.textContent==='Mark attendance').length,2);
+  await click(v.el,'Sakha'); await click(v.el,'Open Sakha'); assert.deepEqual(jumps,[['sakha','9','B'],['sakha',null,null]]);  // the first Sakha button is on the Next period, which is now at the top
   await click(v.el,'Another class or period'); assert.ok(v.el.textContent.includes('Class 9-B · 20 students'));
   await click(v.el,'Change attendance'); t=v.el.textContent;
-  assert.ok(t.includes('Already taken for this period') && t.includes('Social Studies') && t.includes('2 present · 0 absent · 1 on leave · 3 in class'),t);
+  assert.ok(t.includes('Already marked for this period') && t.includes('Social Studies') && t.includes('2 present · 0 absent · 1 on leave · 3 in class'),t);
   assert.ok(!v.el.querySelector('button[aria-label^="Class"]'),'no period picker when opened from a period card'); assert.ok(!btn(v.el,'P2',true));
   await click(v.el,'←'); assert.ok(v.el.textContent.includes('Period 5'),'back without a question when nothing changed');
   console.log('2 ok  teacher with a timetable: period cards, next period, shortcuts');
