@@ -42,10 +42,10 @@ const period=(o)=>Object.assign({period:2,class:'9',section:'B',subject_id:'soc'
   assert.ok(t.includes('your classes') && !t.includes('Mark attendance'));
   const sel=[...a.el.querySelectorAll('select')].find(s=>[...s.options].some(o=>o.textContent.includes('Class 9-B'))); assert.equal(sel.value,'1','working on Class 9-B');
   const tab=(label)=>[...a.el.querySelectorAll('button')].find(b=>b.textContent.trim()===label);
-  assert.equal(tab('📚 Homework').style.color,'white','Homework is the open tool'); assert.notEqual(tab('📝 Marks').style.color,'white');
+  assert.equal(tab('Homework').style.color,'white','Homework is the open tool'); assert.notEqual(tab('Marks').style.color,'white');
   await a.click('Today',true); assert.ok(a.el.textContent.includes('Mark attendance') && !a.el.textContent.includes('your classes'));
   // the bottom bar opens the tools too, and Sakha from a card lands on Sakha
-  await a.click('Sakha',true); assert.equal(tab('🎙️ Sakha').style.color,'white'); assert.deepEqual(a.crashed(),[]);
+  await a.click('Sakha',true); assert.equal(tab('Sakha').style.color,'white'); assert.deepEqual(a.crashed(),[]);
   await a.click('Today',true); await a.click('All tools',true); assert.ok(a.el.textContent.includes('your classes'));
   // signing out removes the class lists kept on the phone, keeps unsent attendance
   a.dom.window.localStorage.setItem('pathshala.classLists.v1','{"u1|9|A":{"students":[]}}'); a.dom.window.localStorage.setItem('pathshala.attendanceQueue.v1','[{"id":"k@1","key":"k","uid":"u1","args":{}}]');
@@ -90,7 +90,7 @@ const period=(o)=>Object.assign({period:2,class:'9',section:'B',subject_id:'soc'
   await a.click('← All classes'); assert.ok(a.el.textContent.includes('School tools'));
   // school tools: the principal gets no Marks, Attendance or Homework entry tabs
   await a.click('Exam papers'); t=a.el.textContent; assert.deepEqual(a.crashed(),[]);
-  assert.ok(t.includes('Exam papers, learning gaps, recordings') && !t.includes('📝 Marks') && !t.includes('📅 Attend.') && t.includes('🧩 Gaps'),t.slice(0,400));
+  assert.ok(t.includes('Exam papers, learning gaps, recordings') && !a.el.querySelector('button[data-tool="marks"]') && !a.el.querySelector('button[data-tool="attend"]') && a.el.querySelector('button[data-tool="gaps"]'),t.slice(0,400));
   assert.deepEqual(a.nav(),['Attention','School','Analytics','Staff']);
   await a.click('← School'); assert.ok(a.el.textContent.includes('School tools'));
   // from Needs attention, a class chip opens that class
