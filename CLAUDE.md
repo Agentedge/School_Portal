@@ -113,7 +113,7 @@ Ordered by go-live impact:
 - DPDP right-to-erasure simplicity: drop schema = full erasure
 
 ### Test auth users
-Password for all four: `AgentEdgeTest2026!`
+Passwords are NOT written in this repo (this file was readable on the public website until 2026-12-17). Ask the owner.
 - `principal.test@agentedge.in` → role `principal` → Sr. Philomena David
 - `teacher1.test@agentedge.in` → role `teacher` → Ramesh Babu Yerra (Class 9A Class Teacher)
 - `parent1.test@agentedge.in` → role `parent` → Venkat Reddy (parent of STU001)
