@@ -8,6 +8,7 @@
 //     { action: "restore", teacher_id }                              -> switch the teacher back on
 //     { action: "student_slips", class, section }                    -> a new password for every student of one class
 //     { action: "student_password", student_id }                     -> a new password for one student
+//     { action: "parent_slips", class, section }                     -> a new password for every parent with a child in one class
 //   A new password is returned once, to be handed over on paper. It is not stored anywhere readable.
 //
 // Refusals come back as { error } with status 200, so the screen can show the reason.
@@ -97,6 +98,21 @@ Deno.serve(async (req) => {
         const up = await admin.auth.admin.updateUserById(r.auth_user_id, { password });
         if (up.error) { failed++; continue; }
         slips.push({ student_id: r.student_id, name: r.name, roll_number: r.roll_number, class: r["class"], section: r.section, login_id: r.login_id, password });
+      }
+      return reply(200, { slips, failed });
+    }
+
+    if (action === "parent_slips") {
+      const cls = text(body["class"], 12), sec = text(body.section, 4);
+      if (!cls || !sec) return reply(200, { error: "Pick a class." });
+      const list = await admin.rpc("staff_class_parent_logins", { p_class: cls, p_section: sec });
+      if (list.error) return reply(200, { error: list.error.message });
+      const slips: any[] = []; let failed = 0;
+      for (const r of (list.data || []) as any[]) {
+        const password = studentPassword();
+        const up = await admin.auth.admin.updateUserById(r.auth_user_id, { password });
+        if (up.error) { failed++; continue; }
+        slips.push({ parent_id: r.parent_id, name: r.name, children: r.children, login_id: r.login_id, password });
       }
       return reply(200, { slips, failed });
     }

@@ -5,7 +5,7 @@ global.window=dom.window; global.document=dom.window.document; global.navigator=
 const React=require('react'), RDC=require('react-dom/client'), ReactDOM=require('react-dom'), {act}=require('react-dom/test-utils');
 const src=fs.readFileSync(require('path').join(__dirname,'..','index.html'),'utf8').match(/<script type="text\/babel">([\s\S]*?)<\/script>/)[1];
 const ui=src.slice(src.indexOf('const font '), src.indexOf('// ─── Change password'));
-const HOUSES=src.slice(src.indexOf('const HOUSES = {'), src.indexOf('const INITIAL_STUDENTS'));
+const HOUSES=src.slice(src.indexOf('const HOUSES = {'), src.indexOf('const font '));
 const err=src.slice(src.indexOf('function dbErrText'), src.indexOf('const REQ_STATUS'));
 const day=src.slice(src.indexOf('// ─── Day screens'), src.indexOf('// ─── Study / Learn Screen'));
 assert.ok(day.includes('function StaffScreen'),'staff block not found');
@@ -100,15 +100,28 @@ const type=async(el,label,v)=>{ const i=el.querySelector('input[aria-label="'+la
   assert.ok(v.el.textContent.includes('Only the principal') && btn(v.el,'Mathematics').getAttribute('aria-pressed')==='false' && v.toasts.length===0);
   db=mk(world(),()=>({__down:true})); v=await mount(db); await click(v.el,'Change Ms Manjula'); await click(v.el,'Give a login'); assert.ok(v.el.textContent.includes('could not be reached'));
   console.log('6 ok  class view shows gaps, to-confirm list, refusals and a down service are shown plainly');
-  w=world(); db=mk(w,(b)=>b.action==='student_slips'?{slips:[{student_id:'x1',name:'Asha Rao',roll_number:'1',class:'6',section:'A',login_id:'AR1001',password:'Kite-4827'},{student_id:'x2',name:'Bala K',roll_number:null,class:'6',section:'A',login_id:'BK1002',password:'Lamp-3956'}],failed:0}:{error:'x'});
+  w=world(); db=mk(w,(b)=>b.action==='student_slips'?{slips:[{student_id:'x1',name:'Asha Rao',roll_number:'1',class:'6',section:'A',login_id:'AR1001',password:'Kite-4827'},{student_id:'x2',name:'Bala K',roll_number:null,class:'6',section:'A',login_id:'BK1002',password:'Lamp-3956'}],failed:0}:b.action==='parent_slips'?{slips:[{parent_id:'p1',name:'Rao Srinivas',children:'Asha Rao (6A), Bala Rao (4B)',login_id:'PAR1001',password:'Moon-2734'}],failed:0}:{error:'x'});
   const rpc0=db.rpc; db.rpc=(n,a)=>n==='staff_student_login_summary'?(db.calls.push([n,a]),Promise.resolve({data:[{class:'6',section:'A',students:2,with_login:2,signed_in:0},{class:'6',section:'B',students:3,with_login:0,signed_in:0}],error:null})):rpc0(n,a);
-  v=await mount(db); await click(v.el,'Student logins'); assert.ok(v.el.textContent.includes('2 of 5 students have a login. 0 have signed in'));
+  v=await mount(db); await click(v.el,'Logins'); assert.ok(v.el.textContent.includes('2 of 5 students have a login. 0 have signed in'));
   await pick(v.el,'Class for logins','6|B'); assert.ok(btn(v.el,'Make login slips for 6B').disabled,'no slips for a class with no logins');
   await pick(v.el,'Class for logins','6|A'); await click(v.el,'Make login slips for 6A'); assert.equal(db.fn.length,0,'nothing happens on the first tap');
   assert.ok(v.el.textContent.includes('Any password given earlier stops working')); await click(v.el,'Yes, make the slips');
   assert.deepEqual(db.fn[0],['staff-admin',{action:'student_slips',class:'6',section:'A'}]);
   t=v.el.textContent; assert.ok(t.includes('Login slips: Class 6-A (2)') && t.includes('1. Asha Rao') && t.includes('AR1001') && t.includes('Kite-4827') && t.includes('Lamp-3956') && t.includes('not shown again'));
-  await click(v.el,'Teachers'); await click(v.el,'Student logins'); assert.ok(!v.el.textContent.includes('Kite-4827'),'slips are gone after leaving the view');
-  console.log('7 ok  student logins: counts per class, slips need a second tap, shown once');
+  await click(v.el,'Teachers'); await click(v.el,'Logins'); assert.ok(!v.el.textContent.includes('Kite-4827'),'slips are gone after leaving the view');
+  await pick(v.el,'Class for logins','6|A'); await click(v.el,'Make parent login slips for 6A'); assert.equal(db.fn.length,1,'nothing happens on the first tap');
+  await click(v.el,'Yes, make the parent slips'); assert.deepEqual(db.fn[1],['staff-admin',{action:'parent_slips',class:'6',section:'A'}]);
+  t=v.el.textContent; assert.ok(t.includes('Parent login slips: Class 6-A (1)') && t.includes('Rao Srinivas') && t.includes('PAR1001') && t.includes('Moon-2734') && t.includes('Parent of Asha Rao (6A), Bala Rao (4B)'));
+  console.log('7 ok  student and parent logins: counts per class, slips need a second tap, shown once');
+  // the labelled test class can be removed by the principal, after a second tap
+  w=world(); db=mk(w,()=>({})); const rpc1=db.rpc; let gone=false;
+  db.rpc=(n,a)=>n==='school_settings_get'?Promise.resolve({data:{quiz_pass_percent:80,quiz_passes_needed:2,alert_ready_days:3,alert_no_practice_days:5,approval_class_tests:false},error:null})
+    :n==='test_data_status'?Promise.resolve({data:gone?{students:0,papers:0,gaps:0}:{students:5,papers:1,gaps:13},error:null})
+    :n==='test_data_remove'?(db.calls.push([n,a]),gone=true,Promise.resolve({data:{papers:1,people:6},error:null})):rpc1(n,a);
+  v=await mount(db); await click(v.el,'Settings'); t=v.el.textContent;
+  assert.ok(t.includes('Test class 9-T') && t.includes('5 students named TEST, 1 exam paper(s) and 13 learning gap(s)'),t.slice(-600));
+  await click(v.el,'Remove the test class'); assert.ok(!db.calls.some(c=>c[0]==='test_data_remove'),'first tap only asks'); assert.ok(v.el.textContent.includes('Real classes are not touched'));
+  await click(v.el,'Yes, remove it'); assert.ok(db.calls.some(c=>c[0]==='test_data_remove')); assert.ok(!v.el.textContent.includes('Test class 9-T') && v.el.textContent.includes('The test class was removed'));
+  console.log('8 ok  test class: shown in Settings, removed only after a second tap');
   console.log('staff screen: all checks pass'); process.exit(0);
 })().catch(e=>{ console.error('FAIL',e); process.exit(1); });

@@ -5,7 +5,7 @@ global.window=dom.window; global.document=dom.window.document; global.navigator=
 const React=require('react'), RDC=require('react-dom/client'), ReactDOM=require('react-dom'), {act}=require('react-dom/test-utils');
 const src=fs.readFileSync(require('path').join(__dirname,'..','index.html'),'utf8').match(/<script type="text\/babel">([\s\S]*?)<\/script>/)[1];
 const ui=src.slice(src.indexOf('const font '), src.indexOf('// ─── Change password'));
-const HOUSES=src.slice(src.indexOf('const HOUSES = {'), src.indexOf('const INITIAL_STUDENTS'));
+const HOUSES=src.slice(src.indexOf('const HOUSES = {'), src.indexOf('const font '));
 const err=src.slice(src.indexOf('function dbErrText'), src.indexOf('const REQ_STATUS'));
 const gap=src.slice(src.indexOf('const GAP_STATUS'), src.indexOf('function gapCodesText'));
 const day=src.slice(src.indexOf('// ─── Day screens'), src.indexOf('// ─── Study / Learn Screen'));
@@ -25,6 +25,8 @@ const T=(o)=>Object.assign({teacher_id:'t1',name:'Akash Babu',has_login:true,las
   const series=[{day:'2026-12-09',active_teachers:1,attendance_periods:6,ai_uses:1},{day:'2026-12-10',active_teachers:0,attendance_periods:0,ai_uses:0},{day:'2026-12-11',active_teachers:2,attendance_periods:9,ai_uses:2}];
   let db=makeDb({ analytics_teachers:(a)=>({from:'2026-12-05',to:'2026-12-11',days:a.p_days,own_only:false,rows,series}),
     staff_class_sections:()=>[{class:'9',section:'A'},{class:'9',section:'B'}],
+    analytics_teacher_progress:()=>[{teacher_id:'t1',class:'9',section:'A',subject:'Mathematics',papers:2,exams:[{date:'2026-11-01',exam:'Class Test',score:50,max:100},{date:'2026-12-01',exam:'Unit Test 2',score:75,max:100}],live:7,closed:3,opened_30:4,closed_30:2,days_to_close:6},
+      {teacher_id:'t1',class:'9',section:'B',subject:'Mathematics',papers:0,exams:null,live:0,closed:0,opened_30:0,closed_30:0,days_to_close:null},{teacher_id:'t3',class:'10',section:'A',subject:'Mathematics',papers:0,exams:null,live:0,closed:0,opened_30:0,closed_30:0,days_to_close:null}],
     analytics_students:()=>({class:'9',section:'A',all_subjects:true,students:[
         {student_id:'s1',name:'Asha Rao',roll_number:'1',attendance:{periods:40,present:36},exams:{n:2,score:38,max:50},gaps:{open:1,practising:1,ready:0,closed:2,reopened:1},quizzes:{taken:3,passed:2,last:new Date().toISOString()},app:{days:4,tutor:2},last_sign_in:'2026-12-10T05:00:00Z'},
         {student_id:'s2',name:'Bala K',roll_number:'2',attendance:{periods:0,present:0},exams:{n:0,score:0,max:0},gaps:{open:0,practising:0,ready:0,closed:0,reopened:0},quizzes:{taken:0,passed:0,last:null},app:{days:0,tutor:0},last_sign_in:null}],
@@ -32,13 +34,15 @@ const T=(o)=>Object.assign({teacher_id:'t1',name:'Akash Babu',has_login:true,las
     analytics_school:()=>({days:30,classes:[{class:'9',section:'A',students:25,signed_in:10,attendance:{periods:100,present:90},exams:{n:50,score:300,max:500},gaps:{open:5,practising:2,ready:1,closed:4},quizzes:{taken:12,passed:7,students:6}}],
       ai:[{role:'Student',name:'tutor',uses:14,people:6}],app:[{role:'Teacher',people:12,screen_opens:300}],gap_flow:{opened:10,reopened:2,ready:3,closed:4},bank_short:9}) });
   let v=await mount(db,{role:'Principal',assignments:[]}); let t=v.el.textContent;
-  assert.deepEqual(db.calls[0],['analytics_teachers',{p_days:7}]);
+  assert.deepEqual(db.calls.find(c=>c[0]==='analytics_teachers'),['analytics_teachers',{p_days:7}]);
   for (const x of ['Teacher analytics · last 7 days','Teachers who opened the app1 of 2 (50%) with a login','Attendance periods marked15 of 20 (75%)','Answer sheets marked30 of 45 (67%)','Learning gaps waiting for teachers2',
     'Who to talk to','Manjula has no login yet','Sujatha did not open the app in these 7 days (last sign-in never)','Akash Babu 2 learning gaps ready to close, waiting for her','Sujatha 15 answer sheet(s) not marked yet','Akash Babu 1 recording(s) waiting for her review','Sujatha has not set her timetable',
     'tasks 43 of 50 (86%)','Teachers who opened the app, by day']) assert.ok(t.includes(x),'missing '+x+'\n'+t);
   assert.equal(v.el.querySelectorAll('svg rect').length,6,'two day charts, three days each');
   await click(v.el,'Akash Babu'); t=v.el.textContent;
-  for (const x of ['Attendance periods marked15 of 20 (75%)','Classes recorded3 · 2 confirmed','AI usedTalking points 3','Days the app was opened5 of 7 (71%)','Learning gaps decided3']) assert.ok(t.includes(x),'missing '+x);
+  for (const x of ['Attendance periods marked15 of 20 (75%)','Classes recorded3 · 2 confirmed','AI usedTalking points 3','Days the app was opened5 of 7 (71%)','Learning gaps decided3',
+    'Progress of her classes','9A · Mathematics','class average 50% → 75% over 2 exams · 3 of 10 gaps fixed, about 6 day(s) each · last 30 days: 4 opened, 2 fixed','9B · Mathematicsno exam marks yet · no learning gaps opened']) assert.ok(t.includes(x),'missing '+x+'\n'+t);
+  assert.ok(!t.includes('10A · Mathematics'),'another teacher\'s line is not shown under Akash');
   await click(v.el,'Last 30 days'); assert.deepEqual(db.calls[db.calls.length-1],['analytics_teachers',{p_days:30}]);
   console.log('1 ok  teacher analytics: counts beside percentages, who to talk to, day charts, detail per teacher');
 

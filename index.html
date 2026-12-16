@@ -72,27 +72,6 @@ const HOUSES = {
   Yellow: { color:"#D69E2E", light:"#FFFFF0", accent:"#F6E05E", emoji:"🟡", gradient:"linear-gradient(135deg,#D69E2E,#B7791F)" },
 };
 
-const INITIAL_STUDENTS = [
-  { id:1, name:"Koppula Thanmaya Sri", class:"9A", house:"Blue",   rollNo:"9A01", avatar:"KT", parentId:"PAR001", academics:{Math:92,Science:88,English:79,Social:85,Hindi:91,Telugu:87}, activities:["Basketball","Science Club"], points:145, attendance:91 },
-  { id:2, name:"Muddam Divya",         class:"7B", house:"Red",    rollNo:"7B05", avatar:"MD", parentId:"PAR002", academics:{Math:76,Science:82,English:91,Social:88,Hindi:74,Telugu:90}, activities:["Dance","Art Club"],          points:162, attendance:95 },
-  { id:3, name:"Gaddam Harini",        class:"5C", house:"Green",  rollNo:"5C12", avatar:"GH", parentId:"PAR003", academics:{Math:95,Science:90,English:85,Social:78,Hindi:88,Telugu:82}, activities:["Chess","Football"],          points:130, attendance:87 },
-  { id:4, name:"O. Charanya",          class:"8C", house:"Green",  rollNo:"8C03", avatar:"OC", parentId:"PAR004", academics:{Math:80,Science:75,English:88,Social:91,Hindi:82,Telugu:94}, activities:["Debate","Volleyball"],       points:138, attendance:93 },
-  { id:5, name:"Muddam Manoj",         class:"6A", house:"Yellow", rollNo:"6A07", avatar:"MM", parentId:"PAR002", academics:{Math:70,Science:78,English:72,Social:80,Hindi:68,Telugu:75}, activities:["Music","Cricket"],           points:129, attendance:80 },
-  { id:6, name:"Madagoni Nishitha",    class:"4B", house:"Red",    rollNo:"4B02", avatar:"MN", parentId:"PAR005", academics:{Math:88,Science:84,English:90,Social:76,Hindi:85,Telugu:88}, activities:["Drawing","Badminton"],       points:110, attendance:96 },
-  { id:7, name:"Gaddam Spandana",      class:"3A", house:"Yellow", rollNo:"3A09", avatar:"GS", parentId:"PAR006", academics:{Math:79,Science:81,English:75,Social:83,Hindi:77,Telugu:80}, activities:["Karate","Swimming"],          points:98,  attendance:88 },
-  { id:8, name:"Derangula Venkatesh",  class:"2B", house:"Blue",   rollNo:"2B11", avatar:"DV", parentId:"PAR007", academics:{Math:91,Science:86,English:93,Social:80,Hindi:89,Telugu:96}, activities:["Dance","Drawing"],            points:122, attendance:99 },
-];
-
-// PAR002 (Muddam Shankar) has two children — Divya & Manoj
-const INITIAL_HOUSE_POINTS = { Red:1842, Blue:1756, Green:1923, Yellow:1601 };
-
-const INITIAL_EVENTS = [
-  { id:1, title:"Annual Science Fair",    date:"Mar 13, 2026", category:"Academic", desc:"Showcase innovative science projects", icon:"🔬" },
-  { id:2, title:"Inter-House Cricket",    date:"Mar 18, 2026", category:"Sports",   desc:"Blue vs Green semifinal match",        icon:"🏏" },
-  { id:3, title:"Cultural Fest - Utsav", date:"Mar 22, 2026", category:"Cultural", desc:"Annual celebration of arts & culture", icon:"🎭" },
-  { id:4, title:"Math Olympiad",          date:"Mar 25, 2026", category:"Academic", desc:"Inter-school math competition",        icon:"📐" },
-];
-
 const font      = "'Nunito', sans-serif";
 // ─── Activity log: which screens are opened and which AI helpers are used. Names only, never content. ───
 const ACT_QUEUE = [];
@@ -113,6 +92,9 @@ function logEvent(kind, name, klass, section) {
   } catch(e) { console.error("[activity log]", e); }
 }
 try { document.addEventListener("visibilitychange", ()=>{ if (document.hidden) actFlush(); }); } catch(e) { console.error("[activity log]", e); }
+
+// Moving between screens: any screen can open a class page, a student page or another tab.
+const NavCtx = React.createContext({ openClass:()=>{}, openStudent:()=>{}, goTab:()=>{} });
 
 // ─── Shared UI ──────────────────────────────────────────────────────────────
 
@@ -659,6 +641,7 @@ function FamilyHome({ role }) {
       </Card>
 
       <FamilyGaps studentId={s.student_id} role={role} />
+      <FamilyProgress studentId={s.student_id} />
 
       {(feedback[s.student_id] || []).length > 0 && (
         <Card>
@@ -888,6 +871,100 @@ function FamilyGaps({ studentId, role }) {
           </div>);
       })}
     </Card>);
+}
+
+// ─── Strength map and progress — Stage 21: every topic an exam has tested, by where the student stands ───
+const STRENGTH = {
+  strong:     { label:"Strong",         color:"#2F855A", bg:"#F0FFF4" },
+  open:       { label:"To practise",    color:"#C53030", bg:"#FFF5F5" },
+  practising: { label:"Practising",     color:"#B7791F", bg:"#FFFBEB" },
+  ready:      { label:"Ready to close", color:"#2B6CB0", bg:"#EBF8FF" },
+  fixed:      { label:"Fixed",          color:"#0F766E", bg:"#E6FFFA" },
+};
+const PROG_MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+function progMonth(ym) { const p = String(ym || "").split("-"); return (PROG_MONTHS[Number(p[1]) - 1] || "") + " " + (p[0] || ""); }
+function progDay(d) { const p = String(d || "").slice(0, 10).split("-"); return p.length === 3 ? Number(p[2]) + " " + PROG_MONTHS[Number(p[1]) - 1] : ""; }
+function progPct(a, b) { return Number(b) > 0 ? Math.round(100 * Number(a) / Number(b)) : null; }
+function strengthCounts(topics) { const c = {}; (topics || []).forEach(t=>{ c[t.state] = (c[t.state] || 0) + 1; }); return c; }
+function StrengthMap({ progress }) {
+  const [pick, setPick] = useState("");
+  const topics = (progress && progress.topics) || [];
+  if (!topics.length) return <div style={{ fontSize:12, color:"#64748b" }}>No exam has been marked question by question yet. The map fills in after the first one.</div>;
+  const counts = strengthCounts(topics), subjects = [];
+  topics.forEach(t=>{ if (subjects.indexOf(t.subject) < 0) subjects.push(t.subject); });
+  const toFix = topics.length - (counts.strong || 0) - (counts.fixed || 0);
+  return (
+    <div>
+      <div style={{ fontSize:13, color:"#1e293b", fontWeight:700, marginBottom:8 }}>
+        {topics.length} topic{topics.length === 1 ? "" : "s"} tested · {(counts.strong || 0) + (counts.fixed || 0)} strong or fixed · {toFix} to fix
+      </div>
+      <div style={{ display:"flex", gap:6, flexWrap:"wrap", marginBottom:10 }}>
+        {Object.keys(STRENGTH).filter(k=>counts[k]).map(k=>(
+          <span key={k} style={{ fontSize:10, fontWeight:800, padding:"3px 8px", borderRadius:8, background:STRENGTH[k].bg, color:STRENGTH[k].color }}>{STRENGTH[k].label} {counts[k]}</span>
+        ))}
+      </div>
+      {subjects.map(sub=>(
+        <div key={sub} style={{ marginBottom:10 }}>
+          <div style={{ fontSize:11, fontWeight:800, color:"#64748b", textTransform:"uppercase", letterSpacing:0.4, marginBottom:5 }}>{sub}</div>
+          <div style={{ display:"flex", gap:6, flexWrap:"wrap" }}>
+            {topics.filter(t=>t.subject === sub).map(t=>{
+              const st = STRENGTH[t.state] || STRENGTH.open, key = sub + "|" + t.chapter_no + "|" + t.topic, on = pick === key;
+              return (
+                <button key={key} onClick={()=>setPick(on ? "" : key)} aria-pressed={on} style={{ maxWidth:"100%", textAlign:"left", padding:"7px 10px", borderRadius:10, cursor:"pointer", fontFamily:font,
+                  border:"1.5px solid " + (on ? st.color : "transparent"), background:st.bg, color:st.color, fontSize:11, fontWeight:700 }}>
+                  {t.topic}
+                  {on && <div style={{ fontWeight:600, marginTop:3, color:"#1e293b" }}>Chapter {t.chapter_no} · {st.label} · scored {Number(t.score)} of {Number(t.max)} · asked {Number(t.times_tested)} time{Number(t.times_tested) === 1 ? "" : "s"}</div>}
+                </button>);
+            })}
+          </div>
+        </div>
+      ))}
+      <div style={{ fontSize:11, color:"#64748b" }}>Tap a topic to see its marks. A topic is strong when it was tested and no marks were lost to a mistake.</div>
+    </div>);
+}
+function ProgressCard({ progress }) {
+  const p = progress || {}, exams = p.exams || [], months = p.months || [];
+  return (
+    <Card>
+      <Ttl>🧭 Strength map</Ttl>
+      <StrengthMap progress={p} />
+      {exams.length > 0 && (
+        <div style={{ marginTop:14 }}>
+          <div style={{ fontSize:12, fontWeight:800, color:"#1e293b", marginBottom:6 }}>Exam scores over time</div>
+          {exams.slice(-12).map((x, i)=>{ const pc = progPct(x.score, x.max); return (
+            <div key={i} style={{ marginBottom:7 }}>
+              <div style={{ display:"flex", justifyContent:"space-between", gap:8, fontSize:11, color:"#475569" }}>
+                <span>{progDay(x.date)} · {x.subject} · {x.exam}</span><b style={{ color:"#1e293b" }}>{Number(x.score)} of {Number(x.max)}{pc === null ? "" : " (" + pc + "%)"}</b>
+              </div>
+              <div style={{ height:6, borderRadius:4, background:"#e2e8f0", marginTop:3 }}><div style={{ height:6, borderRadius:4, width:(pc || 0) + "%", background:"#2B6CB0" }} /></div>
+            </div>); })}
+        </div>)}
+      {months.length > 0 && (
+        <div style={{ marginTop:12 }}>
+          <div style={{ fontSize:12, fontWeight:800, color:"#1e293b", marginBottom:4 }}>Month by month</div>
+          {months.map(m=>(
+            <div key={m.month} style={{ fontSize:12, color:"#475569", padding:"4px 0", borderBottom:"1px solid #f1f5f9" }}>
+              <b style={{ color:"#1e293b" }}>{progMonth(m.month)}</b> · {Number(m.opened)} topic{Number(m.opened) === 1 ? "" : "s"} opened · {Number(m.closed)} fixed · {Number(m.quizzes)} practice quiz{Number(m.quizzes) === 1 ? "" : "zes"}
+            </div>))}
+        </div>)}
+    </Card>);
+}
+function FamilyProgress({ studentId }) {
+  const [data, setData] = useState(null);
+  useEffect(()=>{
+    let alive = true;
+    (async ()=>{
+      try {
+        const res = await db.rpc("student_progress", { p_student:studentId });
+        if (!alive) return;
+        if (res.error) { console.error("[progress]", res.error); return; }
+        setData(res.data || null);
+      } catch(e) { console.error("[progress]", e); }
+    })();
+    return ()=>{ alive = false; };
+  }, [studentId]);
+  if (!data || (!(data.topics || []).length && !(data.exams || []).length)) return null;
+  return <ProgressCard progress={data} />;
 }
 
 // ─── Houses and events — Stage 12: saved in the database, same for everyone ───
@@ -1298,7 +1375,7 @@ function AttendanceTab({ assignment, role, showToast, leaveGuardRef }) {
   useEffect(() => {
     let cancelled = false;
     if (role === "Principal") {
-      setErrorMessage("Principal-wide attendance view ships in a later stage. Stage 4 currently scopes to a class teacher's class.");
+      setErrorMessage("Attendance is marked by teachers. To read a class's attendance, open School and pick the class.");
       return;
     }
     if (!assignment || !assignment.class || !assignment.section) {
@@ -1716,7 +1793,7 @@ function MarksTab({ assignment, role, showToast, leaveGuardRef }) {
   useEffect(() => {
     let cancelled = false;
     if (role === "Principal") {
-      setErrorMessage("Principal-wide marks view ships in a later stage. Stage 5 currently scopes to a class teacher.");
+      setErrorMessage("Marks are entered by teachers. To read a class's results, open School and pick the class.");
       return;
     }
     if (!assignment || !assignment.class || !assignment.section) {
@@ -2612,7 +2689,7 @@ function HomeworkTab({ assignment, role, showToast, leaveGuardRef }) {
   useEffect(() => {
     let cancelled = false;
     if (role === "Principal") {
-      setErrorMessage("Principal-wide homework view ships in a later stage. Stage 6 currently scopes to a class teacher.");
+      setErrorMessage("Homework is set by teachers. To read a class's homework, open School and pick the class.");
       return;
     }
     if (!assignment || !assignment.class || !assignment.section) {
@@ -3057,7 +3134,7 @@ function HomeworkTab({ assignment, role, showToast, leaveGuardRef }) {
       {selectedSubject && homeworkOptions.length === 0 && loadingState === "idle" && !errorMessage && (
         <div style={{ background:"#f1f5f9", borderRadius:10, padding:"14px 16px",
           color:"#475569", fontSize:13, fontWeight:600, textAlign:"center", fontFamily:font }}>
-          No homework yet for this subject. (Create-Homework UI ships in Stage 6f.)
+          No homework yet for this subject. Use "+ New Homework" above to set one.
         </div>
       )}
       {pendingNavigation && (
@@ -4497,8 +4574,8 @@ function examRowsFromPhoto(data, read) {
   return { rows, check, note };
 }
 const EXAM_QTYPES = [{ value:"", label:"Not said" }, { value:"written", label:"Written answer" }, { value:"mcq", label:"Multiple choice" }, { value:"fill", label:"Fill in the blank" }];
-function examAi(body) {
-  return db.functions.invoke("exam-ai", { body }).then(res=>{
+function examAi(body, fn) {
+  return db.functions.invoke(fn || "exam-ai", { body }).then(res=>{
     if (res.error) { console.error("[exam-ai]", res.error); return { error:"The AI helper could not be reached. Check the internet connection and try again." }; }
     return res.data || { error:"The AI helper gave no answer. Try again." };
   }, e=>{ console.error("[exam-ai]", e); return { error:"The AI helper could not be reached. Check the internet connection and try again." }; });
@@ -4587,6 +4664,44 @@ function examSummary(data) {
   const weak = Object.keys(topics).map(k=>topics[k]).map(t=>({ ...t, pct:Math.round(100 * t.got / t.max) }))
     .filter(t=>t.n >= 5 && t.pct < 60).sort((a, b)=>a.pct - b.pct);
   return { qs, weak };
+}
+
+// The question paper itself — Stage 21. Plain flowing pages; the printer breaks them where it needs to.
+const EXAM_QP_CSS =
+  "@page { size: A4; margin: 14mm; } " +
+  "#exam-print { display: none; } " +
+  ".qp-page { font-family: 'Times New Roman', Times, serif; color: #000; background: #fff; font-size: 12pt; line-height: 1.45; } " +
+  ".qp-q { display: flex; gap: 8px; margin: 0 0 10pt; break-inside: avoid; page-break-inside: avoid; } " +
+  "@media print { body > *:not(#exam-print) { display: none !important; } #exam-print { display: block !important; } " +
+  "html, body { background: #fff !important; margin: 0 !important; padding: 0 !important; } }";
+function examChoiceLines(questions) {
+  const groups = {};
+  (questions || []).forEach(q=>{ if (q.choice_group) (groups[q.choice_group] = groups[q.choice_group] || []).push(q); });
+  return Object.keys(groups).sort().map(g=>{
+    const qs = groups[g], labels = qs.map(q=>q.label);
+    return "Questions " + labels.slice(0, -1).join(", ") + " and " + labels[labels.length - 1] + ": answer any " + Number(qs[0].choice_pick) + ". Each carries " + Number(qs[0].max_marks) + " marks.";
+  });
+}
+function ExamQuestionPaper({ data, texts }) {
+  const p = data.paper, qs = data.questions || [], lines = examChoiceLines(qs);
+  return (
+    <div className="qp-page">
+      <div style={{ textAlign:"center", fontWeight:700, fontSize:"15pt" }}>St. Stephen's School</div>
+      <div style={{ textAlign:"center", fontWeight:700 }}>{p.exam_type} · {p.subject_name} · Class {p.class}</div>
+      <div style={{ display:"flex", justifyContent:"space-between", marginTop:"6pt" }}><span>Date: {examFmtDate(p.exam_date)}</span><span>Time: ____________</span><span>Maximum marks: {examTotal(qs)}</span></div>
+      <div style={{ display:"flex", justifyContent:"space-between", marginTop:"6pt" }}><span>Name: ______________________________</span><span>Roll no: ________</span></div>
+      <div style={{ borderTop:"1.5px solid #000", margin:"8pt 0" }} />
+      <div style={{ fontSize:"11pt", marginBottom:"8pt" }}>
+        <div>Write the question number before each answer. Answers can be written in any order.</div>
+        {lines.map((l, i)=><div key={i}>{l}</div>)}
+      </div>
+      {qs.map(q=>(
+        <div className="qp-q" key={q.q_no}>
+          <div style={{ minWidth:"9mm", fontWeight:700 }}>{q.label}.</div>
+          <div style={{ flex:1, whiteSpace:"pre-wrap" }}>{(texts[q.q_no] && texts[q.q_no].text) || "(question text not entered)"}</div>
+          <div style={{ minWidth:"10mm", textAlign:"right", fontWeight:700 }}>[{Number(q.max_marks)}]</div>
+        </div>))}
+    </div>);
 }
 
 function ExamSheetPage({ data, student, blocks, pageNo, pageCount }) {
@@ -4711,7 +4826,8 @@ function ExamsTab({ assignment, role, showToast }) {
   const [copyAsk, setCopyAsk]   = useState(null);    // { id, sections }
   const [extras, setExtras]     = useState({});      // paper id -> { approval_status, approval_note, choices }
   const [sendBack, setSendBack] = useState(null);    // { id, note } while the principal writes why
-  const [assist, setAssist]     = useState({ written:"3", mcq:"3", fill:"2", chapter:"", useOld:true, busy:false, list:null, err:"" });
+  const [assist, setAssist]     = useState({ written:"3", mcq:"3", fill:"2", chapter:"", useOld:true, busy:false, list:null, err:"", plan:null, level:"" });
+  const [qp, setQp]             = useState(null);    // the question paper to print: { data, texts }
   const [old, setOld]           = useState(null);    // old question papers: { cls, classes, data, f:{ subject_id, title, year, kind }, busy, err }
   const fileRef = useRef(null), oldFileRef = useRef(null);
   const [classTestApproval, setClassTestApproval] = useState(false);
@@ -4956,16 +5072,53 @@ function ExamsTab({ assignment, role, showToast }) {
     if (assist.busy) return;
     const n = Number(assist.written || 0) + Number(assist.mcq || 0) + Number(assist.fill || 0);
     if (!(n >= 1) || n > 25) { setAssist(a=>({ ...a, err:"Ask for between 1 and 25 questions in all." })); return; }
-    setAssist(a=>({ ...a, busy:true, err:"", list:null }));
+    setAssist(a=>({ ...a, busy:true, err:"", list:null, plan:null, level:"" }));
     logEvent("ai", "paper-assist", klass, section);
     const out = await examAi({ action:"suggest", class:klass, section, subject_id:form.subjectId, chapter_id:assist.chapter || null,
       written:Number(assist.written || 0), mcq:Number(assist.mcq || 0), fill:Number(assist.fill || 0), use_old:!!assist.useOld });
     setAssist(a=>({ ...a, busy:false, err:out.error || "", list:out.error ? null : (out.suggestions || []) }));
   };
-  const addSuggestion = (sg, idx) => {
+  // Whole paper at a chosen level. The plan (which topics, how hard) is arithmetic the teacher can read; the AI writes the wording.
+  const planPaper = async (level) => {
+    if (assist.busy) return;
+    const n = Number(assist.written || 0) + Number(assist.mcq || 0) + Number(assist.fill || 0);
+    if (!(n >= 3) || n > 30) { setAssist(a=>({ ...a, err:"A planned paper needs between 3 and 30 questions in all." })); return; }
+    setAssist(a=>({ ...a, busy:true, level, err:"", list:null, plan:null }));
+    logEvent("ai", "paper-plan", klass, section);
+    const out = await examAi({ class:klass, section, subject_id:form.subjectId, chapter_id:assist.chapter || null, level,
+      written:Number(assist.written || 0), mcq:Number(assist.mcq || 0), fill:Number(assist.fill || 0) }, "paper-plan");
+    setAssist(a=>({ ...a, busy:false, err:out.error || "", list:out.error ? null : (out.suggestions || []), plan:out.error ? null : (out.plan || null) }));
+  };
+  const sgToQ = (sg) => {
     const topic = ((setup && setup.topics) || []).find(t=>t.sub_concept_id === sg.sub_concept_id);
-    const q = { label:"", max_marks:String(Number(sg.marks)), chapter:topic ? topic.chapter_id : "", sub_concept_id:topic ? sg.sub_concept_id : "", choice_group:"", choice_pick:"",
+    return { label:"", max_marks:String(Number(sg.marks)), chapter:topic ? topic.chapter_id : "", sub_concept_id:topic ? sg.sub_concept_id : "", choice_group:"", choice_pick:"",
       text:sg.text, qtype:sg.type, source:sg.source === "old_paper" ? "old_paper" : "ai" };
+  };
+  const addAllSuggestions = () => {
+    const add = (assist.list || []).map(sgToQ);
+    if (!add.length) return;
+    setForm(f=>{
+      const empty = f.questions.length === 1 && !f.questions[0].max_marks && !f.questions[0].sub_concept_id && !(f.questions[0].text || "").trim();
+      return { ...f, askLock:false, questions:(empty ? [] : f.questions).concat(add).slice(0, 60) };
+    });
+    setAssist(a=>({ ...a, list:[] }));
+    showToast(add.length + " questions added. Read each one before you lock the paper.");
+  };
+  const openQuestionPaper = async (paperId) => {
+    setErr(""); setBusy("Preparing the question paper…");
+    try {
+      const out = await Promise.all([db.rpc("exam_paper_data", { p_paper_id:paperId, p_with_students:false }), db.rpc("exam_paper_texts", { p_paper_id:paperId })]);
+      if (out[0].error) { console.error("[question paper]", out[0].error); setErr(dbErrText(out[0].error)); return; }
+      if (out[1].error) { console.error("[question paper]", out[1].error); setErr(dbErrText(out[1].error)); return; }
+      const tx = {};
+      (out[1].data || []).forEach(t=>{ tx[t.q_no] = t; });
+      setForm(null); setSheets(null);
+      setQp({ data:examWithChoices(out[0].data, (extras[paperId] || {}).choices), texts:tx });
+    } catch(e) { console.error("[question paper]", e); setErr("Could not prepare the question paper. Try again."); }
+    finally { setBusy(""); }
+  };
+  const addSuggestion = (sg, idx) => {
+    const q = sgToQ(sg);
     setForm(f=>{
       const empty = f.questions.length === 1 && !f.questions[0].max_marks && !f.questions[0].sub_concept_id && !(f.questions[0].text || "").trim();
       return f.questions.length >= 60 && !empty ? f : { ...f, askLock:false, questions:empty ? [q] : f.questions.concat([q]) };
@@ -5216,6 +5369,36 @@ function ExamsTab({ assignment, role, showToast }) {
     );
   }
 
+  // ── The question paper, to read and print ──
+  if (qp) {
+    const d = qp.data, missing = d.questions.filter(q=>!(qp.texts[q.q_no] && qp.texts[q.q_no].text)).length;
+    return (
+      <div style={{ display:"flex", flexDirection:"column", gap:12 }}>
+        <style>{EXAM_QP_CSS}</style>
+        <Card>
+          <div style={{ display:"flex", justifyContent:"space-between", alignItems:"center", marginBottom:10 }}>
+            <Ttl>📄 Question paper</Ttl>
+            {smallBtn("← Back", ()=>setQp(null))}
+          </div>
+          <div style={{ fontSize:14, fontWeight:800, color:"#1e293b" }}>{d.paper.title}</div>
+          <div style={{ fontSize:12, color:"#64748b", marginTop:2 }}>Class {d.paper.class}{d.paper.section} · {d.paper.subject_name} · {d.paper.exam_type} · {examFmtDate(d.paper.exam_date)} · {d.questions.length} question(s) · {examTotal(d.questions)} marks</div>
+          <div style={{ display:"flex", flexDirection:"column", gap:10, marginTop:12 }}>
+            {missing > 0 && note(missing + " question(s) have no text yet. They print as \"(question text not entered)\". Open the paper with Edit and type them" + (d.paper.status === "locked" ? ". This paper is locked, so the text can no longer be changed." : "."), "bad")}
+            {d.paper.status === "draft" && note("This paper is still a draft. Lock it before the exam so the printed paper and the marks sheet stay the same.")}
+            {inApp
+              ? note("Printing does not work inside the phone app. Open Pathshala in a browser on a computer, sign in, and print from this screen.")
+              : <Btn onClick={()=>{ try { window.print(); } catch(e) { console.error("[question paper print]", e); } }}>Print or save as PDF</Btn>}
+          </div>
+        </Card>
+        <Card>
+          <Ttl>Preview</Ttl>
+          <div style={{ border:"1px solid #e2e8f0", borderRadius:8, padding:16, overflowX:"auto" }}><ExamQuestionPaper data={d} texts={qp.texts} /></div>
+        </Card>
+        {host && ReactDOM.createPortal(<ExamQuestionPaper data={d} texts={qp.texts} />, host)}
+      </div>
+    );
+  }
+
   // ── Answer sheets for one locked paper ──
   if (sheets) {
     const d = sheets.data, pages = examPaginate(d.questions);
@@ -5348,12 +5531,36 @@ function ExamsTab({ assignment, role, showToast }) {
                 <input type="checkbox" checked={!!assist.useOld} onChange={e=>{ const v = e.target.checked; setAssist(a=>({ ...a, useOld:v })); }} /> Use our old question papers too (their questions and their pattern)
               </label>
               {assist.err && note(assist.err, "bad")}
-              <Btn bg="#6B46C1" onClick={askAssistant}>{assist.busy ? "Writing questions. This can take a minute…" : "Suggest questions"}</Btn>
+              <Btn bg="#6B46C1" onClick={askAssistant}>{assist.busy && !assist.level ? "Writing questions. This can take a minute…" : "Suggest questions"}</Btn>
             </div>
+            <div style={{ borderTop:"1px solid #f1f5f9", marginTop:12, paddingTop:12 }}>
+              <div style={{ fontSize:13, fontWeight:800, color:"#1e293b" }}>Or plan the whole paper</div>
+              <div style={{ fontSize:12, color:"#64748b", margin:"4px 0 8px", lineHeight:1.5 }}>
+                Two things make a paper tough for this class: how many marks sit on topics the class is still weak in, and how hard each question is. Pick a level. The numbers above set how many questions of each kind.
+              </div>
+              <div style={{ display:"flex", gap:8, flexWrap:"wrap" }}>
+                {[["easy","Easy","Few questions on weak topics. Half are one-step.","#2F855A"],["medium","Medium","About a third on weak topics. Mostly two-step.","#B7791F"],["tough","Tough","Most marks on weak topics. Half need several ideas.","#C53030"]].map(l=>(
+                  <button key={l[0]} disabled={assist.busy} onClick={()=>planPaper(l[0])} style={{ flex:1, minWidth:130, textAlign:"left", padding:10, borderRadius:12, cursor:assist.busy ? "default" : "pointer", fontFamily:font,
+                    border:"1.5px solid " + (assist.level === l[0] ? l[3] : "#e2e8f0"), background:assist.level === l[0] ? "#f8fafc" : "white" }}>
+                    <div style={{ fontSize:13, fontWeight:900, color:l[3] }}>{assist.busy && assist.level === l[0] ? "Planning…" : l[1]}</div>
+                    <div style={{ fontSize:11, color:"#64748b", marginTop:2 }}>{l[2]}</div>
+                  </button>))}
+              </div>
+            </div>
+            {assist.plan && (()=>{ const pl = assist.plan, h = pl.hardness || {}, wp = Number(pl.total_marks) > 0 ? Math.round(100 * Number(pl.weak_marks) / Number(pl.total_marks)) : 0; return (
+              <div style={{ marginTop:12, padding:12, borderRadius:12, background:"#f8fafc", border:"1.5px solid #e2e8f0" }}>
+                <div style={{ fontSize:13, fontWeight:900, color:"#1e293b" }}>{pl.level_name} paper: {Number(pl.questions)} questions, {Number(pl.total_marks)} marks</div>
+                <div style={{ fontSize:12, color:"#1e293b", marginTop:6 }}><b>Why it is {String(pl.level_name).toLowerCase()}</b></div>
+                <div style={{ fontSize:12, color:"#475569", marginTop:3 }}>1. Weak topics: {Number(pl.weak_marks)} of {Number(pl.total_marks)} marks ({wp}%) are on topics where this class has open learning gaps.
+                  {(pl.weak_topics || []).length > 0 ? " " + pl.weak_topics.map(t=>t.topic + " (" + Number(t.gaps) + " of " + Number(pl.class_size) + " students)").join("; ") + "." : ""}</div>
+                <div style={{ fontSize:12, color:"#475569", marginTop:3 }}>2. Question level: {Number(h.hard || 0)} hard, {Number(h.medium || 0)} medium, {Number(h.easy || 0)} easy. The hard ones are the questions with the most marks.</div>
+                {(pl.notes || []).map((n, i)=><div key={i} style={{ fontSize:12, color:"#975A16", marginTop:6 }}>{n}</div>)}
+                {(assist.list || []).length > 0 && <div style={{ marginTop:10 }}><Btn bg="#2F855A" onClick={addAllSuggestions}>Add all {(assist.list || []).length} to the paper</Btn></div>}
+              </div>); })()}
             {assist.list && assist.list.length === 0 && <div style={{ fontSize:12, color:"#64748b", marginTop:10 }}>No suggestions left. Ask again for more.</div>}
             {(assist.list || []).map((sg, k)=>(
               <div key={k} style={{ borderTop:"1px solid #f1f5f9", marginTop:10, paddingTop:10 }}>
-                <div style={{ fontSize:11, fontWeight:800, color:"#6B46C1" }}>{(EXAM_QTYPES.find(x=>x.value === sg.type) || {}).label} · {Number(sg.marks)} mark{Number(sg.marks) === 1 ? "" : "s"}{sg.source === "old_paper" ? " · from an old paper, word for word" : ""}</div>
+                <div style={{ fontSize:11, fontWeight:800, color:"#6B46C1" }}>{(EXAM_QTYPES.find(x=>x.value === sg.type) || {}).label} · {Number(sg.marks)} mark{Number(sg.marks) === 1 ? "" : "s"}{sg.source === "old_paper" ? " · from an old paper, word for word" : ""}{sg.hardness ? " · " + sg.hardness : ""}{sg.weak ? " · weak topic" : ""}</div>
                 <div style={{ fontSize:13, color:"#1e293b", marginTop:4, whiteSpace:"pre-wrap" }}>{sg.text}</div>
                 <div style={{ fontSize:11, color:"#64748b", marginTop:4 }}>Topic: Ch {sg.chapter_no} · {sg.topic}{Number(sg.gaps) > 0 ? " · " + sg.gaps + " student(s) have a gap here" : ""}</div>
                 {sg.answer && <div style={{ fontSize:11, color:"#2F855A", marginTop:2 }}>Answer: {sg.answer}</div>}
@@ -5467,6 +5674,7 @@ function ExamsTab({ assignment, role, showToast }) {
             </div>) : null}
           <div style={{ display:"flex", gap:8, marginTop:10, flexWrap:"wrap" }}>
             {p.status === "draft" && p.can_edit && smallBtn("Edit", ()=>openDraft(p))}
+            {(p.status === "locked" || p.can_edit) && smallBtn("Question paper", ()=>openQuestionPaper(p.id), "#0F766E")}
             {p.status === "locked" && (!waiting || isPrincipal) && smallBtn(waiting ? "See the paper" : "Front pages", ()=>openSheets(p.id))}
             {p.status === "locked" && !waiting && smallBtn(p.can_edit ? "Enter marks" : "Marks", ()=>openMarks(p.id), "#2B6CB0")}
             {waiting && isPrincipal && smallBtn("Approve", ()=>decide(p, true), "#2F855A")}
@@ -5601,8 +5809,10 @@ function GapsTab({ assignment, role, showToast }) {
     </div>);
 }
 
-function AdminPanel({ students, setStudents, housePoints, setHousePoints, events, setEvents, assignment, assignments=[], asgIdx=0, onPickAssignment, role, initialTab, navGuardRef }) {
-  const [tab, setTab]     = useState(initialTab || "marks");
+function AdminPanel({ assignment, assignments=[], asgIdx=0, onPickAssignment, role, initialTab, navGuardRef, onBack }) {
+  // The principal reads attendance, marks and homework on the class pages; entering them is the teachers' work.
+  const isPrincipal = role === "Principal";
+  const [tab, setTab]     = useState(initialTab && !(isPrincipal && ["marks","attend","homework"].indexOf(initialTab) >= 0) ? initialTab : (isPrincipal ? "exams" : "marks"));
   const [toast, setToast] = useState("");
   useEffect(()=>{ logEvent("screen", "Tools:" + tab, assignment && assignment.class, assignment && assignment.section); }, [tab]);
 
@@ -5641,31 +5851,6 @@ function AdminPanel({ students, setStudents, housePoints, setHousePoints, events
     return ()=>{ navGuardRef.current = null; };
   }, [tab, navGuardRef]);
 
-  // House points
-  const [houseAdd, setHouseAdd] = useState({Red:0,Blue:0,Green:0,Yellow:0});
-  const saveHouse = () => {
-    setHousePoints(p=>{const n={...p};Object.keys(houseAdd).forEach(k=>{n[k]=p[k]+Number(houseAdd[k]||0);});return n;});
-    setHouseAdd({Red:0,Blue:0,Green:0,Yellow:0}); showToast("House points updated!");
-  };
-
-  // Student points
-  const [ptId, setPtId]         = useState(students[0].id);
-  const [ptAdd, setPtAdd]       = useState("");
-  const [ptReason, setPtReason] = useState("");
-  const savePt = () => {
-    if(!ptAdd) return;
-    setStudents(p=>p.map(s=>s.id===Number(ptId)?{...s,points:s.points+Number(ptAdd)}:s));
-    setPtAdd(""); setPtReason(""); showToast("Points awarded!");
-  };
-
-  // Events
-  const [ev, setEv] = useState({title:"",date:"",category:"Academic",desc:"",icon:"🎯"});
-  const addEvent = () => {
-    if(!ev.title||!ev.date) return;
-    setEvents(p=>[...p,{...ev,id:Date.now()}]);
-    setEv({title:"",date:"",category:"Academic",desc:"",icon:"🎯"}); showToast("Event added!");
-  };
-
   const adminTabs = [
     {id:"marks",  icon:"📝", label:"Marks"},
     {id:"attend", icon:"📅", label:"Attend."},
@@ -5676,15 +5861,12 @@ function AdminPanel({ students, setStudents, housePoints, setHousePoints, events
     {id:"gaps",   icon:"🧩", label:"Gaps"},
     {id:"house",  icon:"🏆", label:"Points"},
     {id:"events", icon:"🎯", label:"Events"},
-  ];
-
-  const ptStudent   = students.find(s=>s.id===Number(ptId))||students[0];
-  const studentOpts = students.map(s=>({value:s.id,label:`${s.name} (${s.class})`}));
-  const medals      = ["🥇","🥈","🥉","🏅"];
+  ].filter(t=>!(isPrincipal && ["marks","attend","homework"].indexOf(t.id) >= 0));
 
   return (
     <div style={{ padding:"16px 16px 90px", display:"flex", flexDirection:"column", gap:14, fontFamily:font }}>
       <Toast msg={toast} />
+      {onBack && <PgBack onClick={onBack} label="School" />}
 
       {/* Header */}
       <Card style={{ background:"linear-gradient(135deg,#1a1a2e,#16213e)", color:"white" }}>
@@ -5692,8 +5874,8 @@ function AdminPanel({ students, setStudents, housePoints, setHousePoints, events
           <div style={{ width:44, height:44, borderRadius:12, background:"rgba(255,255,255,0.1)",
             display:"flex", alignItems:"center", justifyContent:"center", fontSize:22 }}>📋</div>
           <div>
-            <div style={{ fontSize:16, fontWeight:800 }}>Teacher Admin Panel</div>
-            <div style={{ fontSize:11, opacity:0.6 }}>St. Stephen's · Manage Live Data</div>
+            <div style={{ fontSize:16, fontWeight:800 }}>{isPrincipal ? "School tools" : "All tools"}</div>
+            <div style={{ fontSize:11, opacity:0.6 }}>{isPrincipal ? "Exam papers, learning gaps, recordings, syllabus, points and events for every class" : "St. Stephen's · your classes"}</div>
           </div>
         </div>
         {assignments.length>1 && (
@@ -5710,7 +5892,7 @@ function AdminPanel({ students, setStudents, housePoints, setHousePoints, events
             </select>
           </div>
         )}
-        {assignments.length===1 && (
+        {assignments.length===1 && assignment && (
           <div style={{ fontSize:12, fontWeight:700, opacity:0.8, marginBottom:12 }}>Class {assignment.class}-{assignment.section}</div>
         )}
       </Card>
@@ -6422,6 +6604,7 @@ function PrincipalAlerts({ onOpenTool, onCount }) {
 }
 
 function PrincipalToday({ onOpenTool }) {
+  const nav = React.useContext(NavCtx);
   const [extra, setExtra] = useState(0);
   const [data, setData] = useState(null);
   const [err, setErr]   = useState("");
@@ -6472,7 +6655,7 @@ function PrincipalToday({ onOpenTool }) {
           {head(missing.length, "class(es) with no attendance today, of " + total, "#C53030")}
           <div style={{ display:"flex", gap:6, flexWrap:"wrap" }}>
             {(open.missing ? missing : missing.slice(0, 8)).map(m=>(
-              <span key={m.class + "-" + m.section} style={{ fontSize:12, fontWeight:700, padding:"6px 10px", borderRadius:10, background:"#FFF5F5", color:"#C53030" }}>{m.class}-{m.section}</span>
+              <button key={m.class + "-" + m.section} onClick={()=>nav.openClass(m.class, m.section)} style={{ minHeight:40, fontSize:12, fontWeight:800, padding:"6px 12px", borderRadius:10, border:"none", cursor:"pointer", fontFamily:font, background:"#FFF5F5", color:"#C53030" }}>{m.class}-{m.section} ›</button>
             ))}
           </div>
           {missing.length > 8 && <button onClick={()=>toggle("missing")} style={{ marginTop:8, minHeight:44, border:"none", background:"transparent", color:"#2B6CB0", fontWeight:800, fontSize:12, cursor:"pointer", fontFamily:font }}>{open.missing ? "Show fewer" : "Show all " + missing.length}</button>}
@@ -6483,9 +6666,11 @@ function PrincipalToday({ onOpenTool }) {
         <Card>
           {head(streak.length, "student(s) absent 3 or more days in a row", "#C53030")}
           {streak.map(s=>(
-            <div key={s.student_id} style={{ display:"flex", justifyContent:"space-between", gap:8, padding:"7px 0", borderBottom:"1px solid #f1f5f9", fontSize:13, color:"#1e293b" }}>
-              <span><b>{s.name}</b> · {s.class}-{s.section}</span><span style={{ color:"#C53030", fontWeight:800 }}>{Number(s.days)} days</span>
-            </div>
+            <PgRow key={s.student_id} onClick={()=>nav.openStudent(s.student_id)}>
+              <div style={{ display:"flex", justifyContent:"space-between", gap:8, fontSize:13, color:"#1e293b" }}>
+                <span><b>{s.name}</b> · {s.class}-{s.section}</span><span style={{ color:"#C53030", fontWeight:800 }}>{Number(s.days)} days</span>
+              </div>
+            </PgRow>
           ))}
         </Card>
       )}
@@ -6494,6 +6679,7 @@ function PrincipalToday({ onOpenTool }) {
         <Card>
           {head(away.length, "teacher(s) away today", "#B7791F")}
           {away.map((t, i)=><div key={i} style={{ fontSize:13, color:"#1e293b", padding:"5px 0" }}>{t.name} · {t.status}</div>)}
+          <div style={{ marginTop:8 }}><BigBtn onClick={()=>nav.goTab("staff")} bg="#f1f5f9" color="#1e293b" style={{ width:"100%" }}>Open Staff</BigBtn></div>
         </Card>
       )}
 
@@ -6525,7 +6711,7 @@ function PrincipalToday({ onOpenTool }) {
 
       {data && (
         <Card>
-          <Ttl>Is it being used?</Ttl>
+          <Ttl>Teacher analytics, this week</Ttl>
           <div style={{ display:"flex", gap:8, marginBottom:10 }}>
             {[[Number(use.signed_in_week || 0) + " of " + Number(use.teachers || 0), "teachers signed in this week"],
               [Number(use.timetable_set || 0) + " of " + Number(use.teachers || 0), "have set a timetable"],
@@ -6537,6 +6723,7 @@ function PrincipalToday({ onOpenTool }) {
             ))}
           </div>
           {never > 0 && <div style={{ fontSize:12, color:"#C53030", fontWeight:700, marginBottom:6 }}>{never} teacher(s) have never signed in.</div>}
+          <div style={{ marginBottom:6 }}><BigBtn onClick={()=>nav.goTab("analytics")} style={{ width:"100%" }}>Open Analytics</BigBtn></div>
           <button onClick={()=>toggle("usage")} style={{ minHeight:44, border:"none", background:"transparent", color:"#2B6CB0", fontWeight:800, fontSize:12, cursor:"pointer", fontFamily:font, padding:0 }}>{open.usage ? "Hide the list" : "Show each teacher"}</button>
           {open.usage && (use.rows || []).map((r, i)=>(
             <div key={i} style={{ padding:"7px 0", borderBottom:"1px solid #f1f5f9" }}>
@@ -6553,6 +6740,7 @@ function PrincipalToday({ onOpenTool }) {
 
       {data && (
         <div style={{ display:"flex", flexDirection:"column", gap:8 }}>
+          <BigBtn onClick={()=>nav.goTab("classes")} bg="#f1f5f9" color="#1e293b">Open a class or a student</BigBtn>
           <BigBtn onClick={()=>setView({ kind:"messages" })} bg="#f1f5f9" color="#1e293b">See today's message to parents</BigBtn>
           <BigBtn onClick={()=>setTick(t=>t + 1)} bg="#f1f5f9" color="#1e293b">Refresh</BigBtn>
         </div>
@@ -6593,6 +6781,10 @@ function StaffScreen({ showToast }) {
   const [logins, setLogins] = useState(null);         // per class: students, with a login, ever signed in
   const [slips, setSlips] = useState(null);           // login slips of one class, shown once
   const [sureSlips, setSureSlips] = useState(false);
+  const [pslips, setPslips] = useState(null);         // parent login slips of one class, shown once
+  const [surePar, setSurePar] = useState(false);
+  const [testData, setTestData] = useState(null);     // the labelled test class, if it is still there
+  const [sureTest, setSureTest] = useState(false);
   const [settings, setSettings] = useState(null);     // school settings, as typed
   const say = (m)=>{ setNote(m); if (showToast) showToast(m); };
   useEffect(()=>{ logEvent("screen", "Staff:" + view); }, [view]);
@@ -6600,6 +6792,17 @@ function StaffScreen({ showToast }) {
     const res = await dayRpc("school_settings_get");
     if (res.error) { console.error("[settings]", res.error); setErr(dbErrText(res.error)); return; }
     setSettings(res.data || {});
+    const td = await dayRpc("test_data_status");
+    if (td.error) console.error("[test data]", td.error); else setTestData(td.data || null);
+  };
+  const removeTestData = async ()=>{
+    if (busy) return;
+    setBusy("test"); setErr(""); setNote(""); setSureTest(false);
+    const res = await dayRpc("test_data_remove");
+    setBusy("");
+    if (res.error) { console.error("[test data]", res.error); setErr(dbErrText(res.error)); return; }
+    setTestData({ students:0, papers:0, gaps:0 });
+    say("The test class was removed: " + Number((res.data || {}).people || 0) + " test record(s) and " + Number((res.data || {}).papers || 0) + " paper(s).");
   };
   useEffect(()=>{ if (view === "settings" && !settings) loadSettings(); }, [view]);
   const saveSetting = async (key, value, label)=>{
@@ -6630,6 +6833,14 @@ function StaffScreen({ showToast }) {
     if (out.error) { setErr(out.error); return; }
     setSlips({ cls, section, rows:out.slips || [], failed:Number(out.failed || 0) });
     await loadLogins();
+  };
+  const makeParentSlips = async (cls, section)=>{
+    if (busy) return;
+    setBusy("pslips"); setErr(""); setNote(""); setPslips(null); setSurePar(false);
+    const out = await staffService({ action:"parent_slips", class:cls, section });
+    setBusy("");
+    if (out.error) { setErr(out.error); return; }
+    setPslips({ cls, section, rows:out.slips || [], failed:Number(out.failed || 0) });
   };
   const d = data || {};
   const sections = d.sections || [], subjects = d.subjects || [], teachers = d.teachers || [], flags = d.flags || [];
@@ -6796,8 +7007,8 @@ function StaffScreen({ showToast }) {
     body = (
       <React.Fragment>
         <Card>
-          <Ttl>Student logins</Ttl>
-          <div style={{ fontSize:12, color:"#64748b", paddingBottom:8 }}>{logins ? total.l + " of " + total.s + " students have a login. " + total.i + " have signed in so far." : "Loading…"}</div>
+          <Ttl>Student and parent logins</Ttl>
+          <div style={{ fontSize:12, color:"#64748b", paddingBottom:8 }}>A parent signs in with P and the login ID of the eldest child, for example PGA1726. {logins ? total.l + " of " + total.s + " students have a login. " + total.i + " have signed in so far." : "Loading…"}</div>
           {secPicker("Class for logins")}
           {sec && row && (
             <div style={{ marginTop:10, display:"flex", flexDirection:"column", gap:8 }}>
@@ -6811,8 +7022,36 @@ function StaffScreen({ showToast }) {
                     <BigBtn bg="white" color="#475569" style={{ border:"1.5px solid #e2e8f0" }} onClick={()=>setSureSlips(false)}>Not now</BigBtn>
                   </div>
                 </React.Fragment>)}
+              {!surePar && <BigBtn bg="#475569" disabled={busy !== ""} onClick={()=>setSurePar(true)}>Make parent login slips for {pc + ps}</BigBtn>}
+              {surePar && (
+                <React.Fragment>
+                  <DayNote tone="warn">Every parent with a child in {pc + ps} gets a new password now. A parent with children in two classes gets one login for both, so make that parent's slip only once. The slips are shown once.</DayNote>
+                  <div style={{ display:"flex", gap:8 }}>
+                    <BigBtn disabled={busy !== ""} onClick={()=>makeParentSlips(pc, ps)}>{busy === "pslips" ? "Making…" : "Yes, make the parent slips"}</BigBtn>
+                    <BigBtn bg="white" color="#475569" style={{ border:"1.5px solid #e2e8f0" }} onClick={()=>setSurePar(false)}>Not now</BigBtn>
+                  </div>
+                </React.Fragment>)}
             </div>)}
         </Card>
+        {pslips && (
+          <Card>
+            <div style={{ display:"flex", alignItems:"center", gap:10 }}>
+              <div style={{ flex:1 }}><Ttl>Parent login slips: Class {pslips.cls}-{pslips.section} ({pslips.rows.length})</Ttl></div>
+              <button onClick={()=>window.print()} style={{ minHeight:44, padding:"8px 14px", borderRadius:10, border:"1.5px solid #e2e8f0", background:"white", fontWeight:800, fontSize:13, cursor:"pointer", fontFamily:font }}>Print</button>
+            </div>
+            {pslips.failed > 0 && <DayNote tone="bad">{pslips.failed} parent(s) could not be given a new password. Make the slips again.</DayNote>}
+            {pslips.rows.length === 0 && <div style={{ fontSize:12, color:"#64748b", padding:"6px 0" }}>No parent of this class has a login.</div>}
+            <div style={{ fontSize:12, color:"#64748b", padding:"6px 0" }}>These passwords are not shown again. A parent can change the password after signing in (the key button at the top).</div>
+            {pslips.rows.map(r=>(
+              <div key={r.parent_id} style={{ padding:"8px 0", borderBottom:"1px dashed #cbd5e1", fontSize:13 }}>
+                <div style={{ display:"flex", gap:10, alignItems:"baseline" }}>
+                  <div style={{ flex:1, fontWeight:700, color:"#1e293b" }}>{r.name}</div>
+                  <div style={{ fontFamily:"monospace", color:"#1e293b" }}>{r.login_id}</div>
+                  <div style={{ fontFamily:"monospace", fontWeight:800, color:"#1e293b" }}>{r.password}</div>
+                </div>
+                <div style={{ fontSize:11, color:"#64748b", marginTop:2 }}>Parent of {r.children}</div>
+              </div>))}
+          </Card>)}
         {slips && (
           <Card>
             <div style={{ display:"flex", alignItems:"center", gap:10 }}>
@@ -6865,6 +7104,20 @@ function StaffScreen({ showToast }) {
           <BigBtn style={{ marginTop:10 }} bg={on ? "#475569" : "#1a1a2e"} disabled={busy !== ""}
             onClick={()=>saveSetting("approval_class_tests", !on, "Approval of class tests")}>{on ? "Stop asking approval for class tests" : "Ask my approval for class tests too"}</BigBtn>
         </Card>
+        {testData && Number(testData.students) + Number(testData.papers) > 0 && (
+          <Card>
+            <Ttl>Test class 9-T</Ttl>
+            <div style={{ fontSize:13, color:"#1e293b", lineHeight:1.5 }}>Class 9-T is not real. It holds {Number(testData.students)} students named TEST, {Number(testData.papers)} exam paper(s) and {Number(testData.gaps)} learning gap(s), added so the school can try the app. It shows in School, Analytics and the staff lists until you remove it.</div>
+            {!sureTest && <BigBtn style={{ marginTop:10 }} bg="#C53030" disabled={busy !== ""} onClick={()=>setSureTest(true)}>Remove the test class</BigBtn>}
+            {sureTest && (
+              <React.Fragment>
+                <DayNote tone="warn">This deletes the TEST students, their marks, gaps and attendance, and the test teacher's link to 9-T. Real classes are not touched. It cannot be undone.</DayNote>
+                <div style={{ display:"flex", gap:8 }}>
+                  <BigBtn bg="#C53030" disabled={busy !== ""} onClick={removeTestData}>{busy === "test" ? "Removing…" : "Yes, remove it"}</BigBtn>
+                  <BigBtn bg="white" color="#475569" style={{ border:"1.5px solid #e2e8f0" }} onClick={()=>setSureTest(false)}>Not now</BigBtn>
+                </div>
+              </React.Fragment>)}
+          </Card>)}
       </React.Fragment>);
   } else if (view === "add") {
     body = (
@@ -6915,7 +7168,7 @@ function StaffScreen({ showToast }) {
             <div style={{ fontSize:12, color:"#64748b" }}>{data ? teachers.filter(t=>t.active).length + " teachers · " + lineCount + " subject lines · " + flags.length + " to confirm" : "Loading…"}</div>
           </div>
           <div style={{ display:"flex", gap:6, flexWrap:"wrap" }}>
-            {tab("teachers", "Teachers")}{tab("classes", "Classes")}{tab("confirm", "To confirm" + (flags.length ? " · " + flags.length : ""))}{tab("students", "Student logins")}{tab("settings", "Settings")}{tab("add", "+ Add teacher")}
+            {tab("teachers", "Teachers")}{tab("classes", "Classes")}{tab("confirm", "To confirm" + (flags.length ? " · " + flags.length : ""))}{tab("students", "Logins")}{tab("settings", "Settings")}{tab("add", "+ Add teacher")}
           </div>
           {err && <DayNote tone="bad">{err}</DayNote>}
           {note && <DayNote tone="good">{note}</DayNote>}
@@ -6924,6 +7177,315 @@ function StaffScreen({ showToast }) {
       {data ? body : (!err && <Card><div style={{ fontSize:12, color:"#64748b" }}>Loading…</div></Card>)}
     </div>
   );
+}
+
+// ─── Class pages and student pages — Stage 21: read-only, every row opens its detail ───
+function pgOf(a, b) { const p = progPct(a, b); return Number(a) + " of " + Number(b) + (p === null ? "" : " (" + p + "%)"); }
+function pgAgo(ts) {
+  if (!ts) return "never signed in";
+  const d = Math.floor((Date.now() - new Date(ts).getTime()) / 86400000);
+  return d <= 0 ? "signed in today" : d === 1 ? "signed in yesterday" : "signed in " + d + " days ago";
+}
+function PgStat({ value, label, tone="#1e293b", onClick }) {
+  const inner = (<React.Fragment><div style={{ fontSize:17, fontWeight:900, color:tone }}>{value}</div><div style={{ fontSize:10, color:"#64748b", fontWeight:700, marginTop:2 }}>{label}</div></React.Fragment>);
+  const st = { flex:1, minWidth:72, background:"#f8fafc", borderRadius:12, padding:10, textAlign:"center", border:"none", fontFamily:font };
+  return onClick ? <button onClick={onClick} style={{ ...st, cursor:"pointer" }}>{inner}</button> : <div style={st}>{inner}</div>;
+}
+function PgRow({ onClick, children }) {
+  return (
+    <button onClick={onClick} style={{ display:"flex", alignItems:"center", gap:10, width:"100%", minHeight:48, textAlign:"left", padding:"8px 0", border:"none",
+      borderBottom:"1px solid #f1f5f9", background:"transparent", cursor:"pointer", fontFamily:font }}>
+      <div style={{ flex:1, minWidth:0 }}>{children}</div><span style={{ color:"#94a3b8", fontSize:16 }}>›</span>
+    </button>);
+}
+function PgBack({ onClick, label }) {
+  return <button onClick={onClick} style={{ alignSelf:"flex-start", minHeight:40, padding:"6px 12px", borderRadius:20, border:"1.5px solid #e2e8f0", background:"white", color:"#1e293b", fontWeight:800, fontSize:12, cursor:"pointer", fontFamily:font }}>← {label}</button>;
+}
+const SCHOOL_TOOLS = [["exams","🧾","Exam papers"],["gaps","🧩","Learning gaps"],["sakha","🎙️","Recordings"],["syllabus","📘","Syllabus"],["house","🏆","House points"],["events","🎯","Events"]];
+
+function StudentPage({ studentId, onBack, backLabel="Back" }) {
+  const [data, setData] = useState(null);
+  const [prog, setProg] = useState(null);
+  const [err, setErr]   = useState("");
+  const [day, setDay]   = useState("");
+  useEffect(()=>{
+    let alive = true;
+    setData(null); setProg(null); setErr("");
+    (async ()=>{
+      try {
+        const out = await Promise.all([db.rpc("student_page", { p_student:studentId }), db.rpc("student_progress", { p_student:studentId })]);
+        if (!alive) return;
+        if (out[0].error) { console.error("[student page]", out[0].error); setErr(dbErrText(out[0].error)); return; }
+        if (out[1].error) console.error("[student progress]", out[1].error);
+        setData(out[0].data || {}); setProg(out[1].data || null);
+      } catch(e) { console.error("[student page]", e); if (alive) setErr("Could not load this student. Try again."); }
+    })();
+    return ()=>{ alive = false; };
+  }, [studentId]);
+  const s = (data && data.student) || null, att = (data && data.attendance) || {}, marks = (data && data.marks) || [], gaps = (data && data.gaps) || [];
+  const days = ((data && data.days) || []).slice().reverse(), hw = (data && data.homework) || [];
+  const live = gaps.filter(g=>g.status !== "closed");
+  const mScore = marks.reduce((a, m)=>a + Number(m.score), 0), mMax = marks.reduce((a, m)=>a + Number(m.max), 0);
+  const picked = days.find(d=>d.date === day);
+  return (
+    <div style={{ padding:"16px 16px 90px", display:"flex", flexDirection:"column", gap:12, fontFamily:font }}>
+      <PgBack onClick={onBack} label={backLabel} />
+      {err && <Card><div style={{ fontSize:12, color:"#C53030", fontWeight:600 }}>{err}</div></Card>}
+      {!data && !err && <Card><div style={{ fontSize:12, color:"#64748b" }}>Loading…</div></Card>}
+      {s && (
+        <Card>
+          <div style={{ fontSize:19, fontWeight:900, color:"#1e293b" }}>{s.name}</div>
+          <div style={{ fontSize:13, color:"#64748b", marginTop:2 }}>Class {s.class}-{s.section}{s.roll_number ? " · Roll " + s.roll_number : ""}{s.house ? " · " + s.house + " House" : " · no house yet"}{s.admission_number ? " · Adm. " + s.admission_number : ""}</div>
+          <div style={{ fontSize:12, color:"#475569", marginTop:8 }}>Student login: {s.has_login ? <span><b>{s.login_id}</b> · {pgAgo(s.last_sign_in)}</span> : <b style={{ color:"#C53030" }}>none</b>}</div>
+          <div style={{ fontSize:12, color:"#475569", marginTop:3 }}>Parent: {s.parent ? <span><b>{s.parent.name}</b> · {s.parent.has_login ? "login " + s.parent.login_id + " · " + pgAgo(s.parent.last_sign_in) : "no login"}</span> : <b style={{ color:"#C53030" }}>not linked</b>}</div>
+          <div style={{ display:"flex", gap:8, marginTop:12, flexWrap:"wrap" }}>
+            <PgStat value={Number(att.periods) > 0 ? progPct(att.present, att.periods) + "%" : "–"} label={Number(att.periods) > 0 ? "present, " + Number(att.present) + " of " + Number(att.periods) + " periods" : "no attendance yet"} />
+            <PgStat value={mMax > 0 ? progPct(mScore, mMax) + "%" : "–"} label={mMax > 0 ? "in exams, " + mScore + " of " + mMax : "no exam marks yet"} />
+            <PgStat value={live.length} label="topics to fix" tone={live.length ? "#C53030" : "#2F855A"} />
+            <PgStat value={Number(s.house_points || 0)} label="house points" />
+          </div>
+          {data.whole_record === false && <div style={{ fontSize:11, color:"#64748b", marginTop:8 }}>Marks and topics are shown for the subjects you teach this class.</div>}
+        </Card>)}
+      {s && (
+        <Card>
+          <Ttl>📅 Attendance, last {days.length} marked day{days.length === 1 ? "" : "s"}</Ttl>
+          {days.length === 0 && <div style={{ fontSize:12, color:"#64748b" }}>No attendance has been marked for this student yet.</div>}
+          <div style={{ display:"flex", gap:5, flexWrap:"wrap" }}>
+            {days.map(d=>{ const bad = Number(d.absent) > 0, late = Number(d.late) > 0; return (
+              <button key={d.date} onClick={()=>setDay(day === d.date ? "" : d.date)} title={d.date} style={{ width:34, height:38, borderRadius:8, cursor:"pointer", fontFamily:font, fontSize:10, fontWeight:800,
+                border:day === d.date ? "2px solid #1a1a2e" : "2px solid transparent", color:"white", background:bad ? "#C53030" : late ? "#B7791F" : "#2F855A" }}>{progDay(d.date).split(" ")[0]}</button>); })}
+          </div>
+          {picked && <div style={{ fontSize:12, color:"#1e293b", marginTop:8 }}><b>{progDay(picked.date)}</b>: present {Number(picked.present)} of {Number(picked.periods)} period(s){Number(picked.absent) ? " · absent " + Number(picked.absent) : ""}{Number(picked.late) ? " · late " + Number(picked.late) : ""}</div>}
+          {days.length > 0 && !picked && <div style={{ fontSize:11, color:"#64748b", marginTop:8 }}>Green: present all marked periods. Amber: late. Red: absent for a period. Tap a day.</div>}
+        </Card>)}
+      {s && (
+        <Card>
+          <Ttl>📝 Exams</Ttl>
+          {marks.length === 0 && <div style={{ fontSize:12, color:"#64748b" }}>No exam marks yet.</div>}
+          {marks.map((m, i)=>{ const pc = progPct(m.score, m.max), cp = progPct(m.class_score, m.class_max); return (
+            <div key={i} style={{ padding:"8px 0", borderBottom:"1px solid #f1f5f9" }}>
+              <div style={{ display:"flex", justifyContent:"space-between", gap:8, fontSize:13, color:"#1e293b" }}><b>{m.subject} · {m.exam}</b><span>{Number(m.score)} of {Number(m.max)}{pc === null ? "" : " (" + pc + "%)"}</span></div>
+              <div style={{ height:6, borderRadius:4, background:"#e2e8f0", marginTop:5, position:"relative" }}>
+                <div style={{ height:6, borderRadius:4, width:(pc || 0) + "%", background:"#2B6CB0" }} />
+                {cp !== null && <div title="class average" style={{ position:"absolute", top:-3, left:"calc(" + cp + "% - 1px)", width:2, height:12, background:"#1a1a2e" }} />}
+              </div>
+              <div style={{ fontSize:11, color:"#64748b", marginTop:3 }}>{progDay(m.date)}{cp !== null ? " · class average " + cp + "% (the dark line)" : ""}</div>
+            </div>); })}
+        </Card>)}
+      {s && prog && <ProgressCard progress={prog} />}
+      {s && (
+        <Card>
+          <Ttl>🧩 Topics to fix</Ttl>
+          {gaps.length === 0 && <div style={{ fontSize:12, color:"#64748b" }}>No learning gap has been opened for this student.</div>}
+          {gaps.map(g=>{ const st = GAP_STATUS[g.status] || GAP_STATUS.open; return (
+            <div key={g.id} style={{ padding:"8px 0", borderBottom:"1px solid #f1f5f9" }}>
+              <div style={{ display:"flex", justifyContent:"space-between", gap:8, alignItems:"flex-start" }}>
+                <div style={{ fontSize:13, fontWeight:700, color:"#1e293b" }}>{g.topic}</div><Badge text={st.label} color={st.color} bg={st.bg} />
+              </div>
+              <div style={{ fontSize:11, color:"#64748b", marginTop:2 }}>{g.subject} · Chapter {g.chapter_no}{gapCodesText(g) ? " · " + gapCodesText(g) : ""}</div>
+              <div style={{ fontSize:11, color:"#64748b", marginTop:2 }}>Practice quizzes: {Number(g.attempts)} taken, passed on {Number(g.passes)} day(s){Number(g.bank) < 3 ? " · practice questions for this topic are not ready yet" : ""}</div>
+            </div>); })}
+        </Card>)}
+      {s && (
+        <Card>
+          <Ttl>📚 Homework</Ttl>
+          {hw.length === 0 && <div style={{ fontSize:12, color:"#64748b" }}>No homework has been set for this class.</div>}
+          {hw.map((h, i)=>(
+            <div key={i} style={{ display:"flex", justifyContent:"space-between", gap:8, padding:"7px 0", borderBottom:"1px solid #f1f5f9", fontSize:12, color:"#1e293b" }}>
+              <span><b>{h.title}</b> · {h.subject || ""} · due {progDay(h.due)}</span>
+              <span style={{ fontWeight:800, color:h.status === "Not Submitted" ? "#C53030" : "#2F855A", whiteSpace:"nowrap" }}>{h.status}</span>
+            </div>))}
+        </Card>)}
+    </div>);
+}
+
+function ClassPage({ cls, section, role, onBack, onStudent, onOpenTool }) {
+  const nav = React.useContext(NavCtx);
+  const [data, setData] = useState(null);
+  const [err, setErr]   = useState("");
+  const [tab, setTab]   = useState("students");
+  const [find, setFind] = useState("");
+  useEffect(()=>{
+    let alive = true;
+    setData(null); setErr("");
+    (async ()=>{
+      try {
+        const res = await db.rpc("class_page", { p_class:cls, p_section:section });
+        if (!alive) return;
+        if (res.error) { console.error("[class page]", res.error); setErr(dbErrText(res.error)); return; }
+        setData(res.data || {});
+      } catch(e) { console.error("[class page]", e); if (alive) setErr("Could not load this class. Try again."); }
+    })();
+    return ()=>{ alive = false; };
+  }, [cls, section]);
+  const d = data || {}, students = d.students || [], today = d.today || [], exams = d.exams || [], papers = d.papers || [], subjects = d.subjects || [], hw = d.homework || [], g = d.gaps || {};
+  const present = students.reduce((a, s)=>a + Number(s.att_present), 0), periods = students.reduce((a, s)=>a + Number(s.att_periods), 0);
+  const liveGaps = Number(g.open || 0) + Number(g.practising || 0) + Number(g.ready || 0);
+  const shown = students.filter(s=>!find.trim() || String(s.name).toLowerCase().indexOf(find.trim().toLowerCase()) >= 0 || String(s.roll_number || "") === find.trim());
+  const isTeacher = role === "Teacher";
+  const tabs = [["students","Students " + students.length],["today","Today"],["exams","Exams"],["teachers","Teachers"],["homework","Homework"]];
+  return (
+    <div style={{ padding:"16px 16px 90px", display:"flex", flexDirection:"column", gap:12, fontFamily:font }}>
+      <PgBack onClick={onBack} label={isTeacher ? "My classes" : "All classes"} />
+      <div>
+        <div style={{ fontSize:20, fontWeight:900, color:"#1e293b" }}>Class {cls}-{section}</div>
+        <div style={{ fontSize:13, color:"#64748b" }}>{data ? (d.class_teacher ? "Class teacher: " + d.class_teacher : "No class teacher recorded") : ""}</div>
+      </div>
+      {err && <Card><div style={{ fontSize:12, color:"#C53030", fontWeight:600 }}>{err}</div></Card>}
+      {!data && !err && <Card><div style={{ fontSize:12, color:"#64748b" }}>Loading…</div></Card>}
+      {data && (
+        <div style={{ display:"flex", gap:8, flexWrap:"wrap" }}>
+          <PgStat value={students.length} label="students" onClick={()=>setTab("students")} />
+          <PgStat value={periods > 0 ? progPct(present, periods) + "%" : "–"} label={periods > 0 ? "present, last 30 days" : "no attendance in 30 days"} onClick={()=>setTab("today")} />
+          <PgStat value={liveGaps} label={"topics to fix" + (Number(g.ready) ? ", " + Number(g.ready) + " ready" : "")} tone={liveGaps ? "#C53030" : "#2F855A"} onClick={()=>onOpenTool("gaps", cls, section)} />
+          <PgStat value={Number(d.recordings_30 || 0)} label="recordings, 30 days" onClick={()=>onOpenTool("sakha", cls, section)} />
+        </div>)}
+      {data && isTeacher && (
+        <div style={{ display:"flex", gap:8, flexWrap:"wrap" }}>
+          {[["attend","Attendance"],["marks","Marks"],["homework","Homework"],["exams","Exams"],["gaps","Gaps"]].map(x=>(
+            <button key={x[0]} onClick={()=>onOpenTool(x[0], cls, section)} style={{ minHeight:40, padding:"6px 12px", borderRadius:20, border:"none", background:"#1a1a2e", color:"white", fontWeight:800, fontSize:12, cursor:"pointer", fontFamily:font }}>{x[1]}</button>))}
+        </div>)}
+      {data && d.whole_class === false && <div style={{ fontSize:11, color:"#64748b" }}>Exams and topics to fix are shown for the subjects you teach here.</div>}
+      {data && (
+        <div style={{ display:"flex", gap:6, overflowX:"auto", paddingBottom:2 }}>
+          {tabs.map(t=>(
+            <button key={t[0]} onClick={()=>setTab(t[0])} style={{ padding:"8px 12px", borderRadius:20, border:"none", cursor:"pointer", whiteSpace:"nowrap", background:tab === t[0] ? "#1a1a2e" : "#f1f5f9",
+              color:tab === t[0] ? "white" : "#64748b", fontWeight:700, fontSize:12, fontFamily:font }}>{t[1]}</button>))}
+        </div>)}
+
+      {data && tab === "students" && (
+        <Card>
+          <Inp label="Find a student" value={find} onChange={e=>setFind(e.target.value)} placeholder="Name or roll number" />
+          {shown.length === 0 && <div style={{ fontSize:12, color:"#64748b", marginTop:10 }}>No student matches.</div>}
+          <div style={{ marginTop:6 }}>
+            {shown.map(s=>{ const pc = progPct(s.att_present, s.att_periods); return (
+              <PgRow key={s.id} onClick={()=>onStudent(s.id)}>
+                <div style={{ fontSize:13, fontWeight:700, color:"#1e293b" }}>{s.roll_number ? s.roll_number + ". " : ""}{s.name}
+                  {s.absent_today ? <span style={{ marginLeft:6, fontSize:10, fontWeight:800, color:"#C53030", background:"#FFF5F5", padding:"2px 6px", borderRadius:6 }}>absent today</span> : null}</div>
+                <div style={{ fontSize:11, color:"#64748b", marginTop:2 }}>
+                  {pc === null ? "no attendance yet" : pc + "% present"}{Number(s.gaps_live) ? " · " + Number(s.gaps_live) + " topic(s) to fix" : ""}{Number(s.gaps_ready) ? " · " + Number(s.gaps_ready) + " ready to close" : ""}{s.house ? " · " + s.house : ""}{s.has_login ? "" : " · no login"}
+                </div>
+              </PgRow>); })}
+          </div>
+        </Card>)}
+
+      {data && tab === "today" && (
+        <Card>
+          <Ttl>Attendance today</Ttl>
+          {today.length === 0 && <div style={{ fontSize:12, color:"#C53030", fontWeight:700 }}>No period has been marked today.</div>}
+          {today.map(p=>(
+            <div key={p.period} style={{ display:"flex", justifyContent:"space-between", gap:8, padding:"8px 0", borderBottom:"1px solid #f1f5f9", fontSize:13, color:"#1e293b" }}>
+              <b>Period {p.period}</b><span>{Number(p.present)} present · <span style={{ color:Number(p.absent) ? "#C53030" : "#64748b", fontWeight:700 }}>{Number(p.absent)} absent</span>{Number(p.late) ? " · " + Number(p.late) + " late" : ""}</span>
+            </div>))}
+          {students.filter(s=>s.absent_today).length > 0 && (
+            <div style={{ marginTop:10 }}>
+              <div style={{ fontSize:12, fontWeight:800, color:"#1e293b" }}>Absent for a period today</div>
+              {students.filter(s=>s.absent_today).map(s=>(<PgRow key={s.id} onClick={()=>onStudent(s.id)}><span style={{ fontSize:13, color:"#1e293b" }}>{s.name}</span></PgRow>))}
+            </div>)}
+        </Card>)}
+
+      {data && tab === "exams" && (
+        <Card>
+          <Ttl>Exam results</Ttl>
+          {exams.length === 0 && <div style={{ fontSize:12, color:"#64748b" }}>No exam marks have been entered for this class.</div>}
+          {exams.map((x, i)=>{ const pc = progPct(x.score, x.max); return (
+            <div key={i} style={{ padding:"8px 0", borderBottom:"1px solid #f1f5f9" }}>
+              <div style={{ display:"flex", justifyContent:"space-between", gap:8, fontSize:13, color:"#1e293b" }}><b>{x.subject} · {x.exam}</b><span>class average {pc === null ? "–" : pc + "%"}</span></div>
+              <div style={{ height:6, borderRadius:4, background:"#e2e8f0", marginTop:5 }}><div style={{ height:6, borderRadius:4, width:(pc || 0) + "%", background:"#2B6CB0" }} /></div>
+              <div style={{ fontSize:11, color:"#64748b", marginTop:3 }}>{progDay(x.date)} · {Number(x.students)} student(s) marked · {Number(x.score)} of {Number(x.max)} marks in all</div>
+            </div>); })}
+          <div style={{ fontSize:12, fontWeight:800, color:"#1e293b", margin:"12px 0 4px" }}>Exam papers</div>
+          {papers.length === 0 && <div style={{ fontSize:12, color:"#64748b" }}>No exam paper has been set up for this class.</div>}
+          {papers.map(p=>(
+            <PgRow key={p.id} onClick={()=>onOpenTool("exams", cls, section)}>
+              <div style={{ fontSize:13, fontWeight:700, color:"#1e293b" }}>{p.title}</div>
+              <div style={{ fontSize:11, color:"#64748b", marginTop:2 }}>{p.subject} · {p.exam} · {progDay(p.date)} · {p.status === "draft" ? "draft" : p.approval === "waiting" ? "waiting for approval" : pgOf(p.marked, students.length) + " sheets marked"}</div>
+            </PgRow>))}
+        </Card>)}
+
+      {data && tab === "teachers" && (
+        <Card>
+          <Ttl>Who teaches what</Ttl>
+          <div style={{ fontSize:13, color:"#1e293b", marginBottom:6 }}>Class teacher: <b>{d.class_teacher || "not recorded"}</b></div>
+          {subjects.map(sb=>(
+            <div key={sb.subject_id} style={{ display:"flex", justifyContent:"space-between", gap:8, padding:"7px 0", borderBottom:"1px solid #f1f5f9", fontSize:13, color:"#1e293b" }}>
+              <span>{sb.subject}</span><b style={{ color:sb.teacher ? "#1e293b" : "#C53030" }}>{sb.teacher || "No teacher"}</b>
+            </div>))}
+          {!isTeacher && <div style={{ marginTop:10 }}><Btn onClick={()=>nav.goTab("staff")} bg="#475569">Change this in Staff</Btn></div>}
+        </Card>)}
+
+      {data && tab === "homework" && (
+        <Card>
+          <Ttl>Homework, latest first</Ttl>
+          {hw.length === 0 && <div style={{ fontSize:12, color:"#64748b" }}>No homework has been set for this class.</div>}
+          {hw.map((h, i)=>(
+            <div key={i} style={{ padding:"8px 0", borderBottom:"1px solid #f1f5f9" }}>
+              <div style={{ fontSize:13, fontWeight:700, color:"#1e293b" }}>{h.title}</div>
+              <div style={{ fontSize:11, color:"#64748b", marginTop:2 }}>{h.subject || ""} · due {progDay(h.due)} · handed in {pgOf(h.done, h.total)}</div>
+            </div>))}
+        </Card>)}
+    </div>);
+}
+
+function SchoolScreen({ role, jump, onOpenTool }) {
+  const [stack, setStack] = useState([]);       // [{ kind:"class", cls, section } | { kind:"student", id }]
+  const [list, setList]   = useState(null);
+  const [err, setErr]     = useState("");
+  const [tick, setTick]   = useState(0);
+  const isTeacher = role === "Teacher";
+  useEffect(()=>{
+    if (!jump || !jump.kind) return;
+    setStack(jump.kind === "student" ? [{ kind:"student", id:jump.id }] : [{ kind:"class", cls:jump.cls, section:jump.section }]);
+  }, [jump && jump.n]);
+  useEffect(()=>{
+    let alive = true;
+    (async ()=>{
+      try {
+        const res = await db.rpc("school_classes");
+        if (!alive) return;
+        if (res.error) { console.error("[school classes]", res.error); setErr(dbErrText(res.error)); return; }
+        setErr(""); setList(res.data || []);
+      } catch(e) { console.error("[school classes]", e); if (alive) setErr("Could not load the classes. Try again."); }
+    })();
+    return ()=>{ alive = false; };
+  }, [tick]);
+  const top = stack[stack.length - 1];
+  const push = (v)=>setStack(s=>s.concat([v])), pop = ()=>setStack(s=>s.slice(0, -1));
+  if (top && top.kind === "student") return <StudentPage studentId={top.id} onBack={pop} backLabel={stack.length > 1 ? "Class" : "Back"} />;
+  if (top && top.kind === "class") return <ClassPage cls={top.cls} section={top.section} role={role} onBack={pop} onStudent={(id)=>push({ kind:"student", id })} onOpenTool={onOpenTool} />;
+  const rows = list || [], total = rows.reduce((a, c)=>a + Number(c.students), 0), unmarked = rows.filter(c=>Number(c.periods_today) === 0).length;
+  return (
+    <div style={{ padding:"16px 16px 90px", display:"flex", flexDirection:"column", gap:12, fontFamily:font }}>
+      <div>
+        <div style={{ fontSize:20, fontWeight:900, color:"#1e293b" }}>{isTeacher ? "My classes" : "School"}</div>
+        <div style={{ fontSize:13, color:"#64748b" }}>{list ? rows.length + " class" + (rows.length === 1 ? "" : "es") + " · " + total + " students · " + (unmarked ? unmarked + " with no attendance yet today" : "attendance started in every class today") : ""}</div>
+      </div>
+      {err && <Card><div style={{ fontSize:12, color:"#C53030", fontWeight:600, marginBottom:10 }}>{err}</div><Btn onClick={()=>setTick(t=>t + 1)}>Try again</Btn></Card>}
+      {!list && !err && <Card><div style={{ fontSize:12, color:"#64748b" }}>Loading…</div></Card>}
+      {!isTeacher && (
+        <Card>
+          <Ttl>School tools</Ttl>
+          <div style={{ display:"grid", gridTemplateColumns:"repeat(auto-fill, minmax(96px, 1fr))", gap:8 }}>
+            {SCHOOL_TOOLS.map(t=>(
+              <button key={t[0]} onClick={()=>onOpenTool(t[0], null, null)} style={{ minHeight:64, borderRadius:12, border:"1.5px solid #e2e8f0", background:"white", cursor:"pointer", fontFamily:font, fontSize:11, fontWeight:800, color:"#1e293b" }}>
+                <div style={{ fontSize:20 }}>{t[1]}</div>{t[2]}
+              </button>))}
+          </div>
+        </Card>)}
+      {list && rows.length === 0 && <Card><div style={{ fontSize:12, color:"#64748b" }}>No class is linked to this login.</div></Card>}
+      <div style={{ display:"grid", gridTemplateColumns:"repeat(auto-fill, minmax(158px, 1fr))", gap:10 }}>
+        {rows.map(c=>{ const pc = progPct(c.att_present, c.att_periods), none = Number(c.periods_today) === 0; return (
+          <button key={c.class + "-" + c.section} onClick={()=>push({ kind:"class", cls:c.class, section:c.section })} style={{ textAlign:"left", padding:12, borderRadius:14, border:"1.5px solid #e2e8f0", background:"white", cursor:"pointer", fontFamily:font }}>
+            <div style={{ display:"flex", justifyContent:"space-between", alignItems:"baseline" }}>
+              <span style={{ fontSize:17, fontWeight:900, color:"#1e293b" }}>{c.class}-{c.section}</span><span style={{ fontSize:11, color:"#64748b", fontWeight:700 }}>{Number(c.students)} students</span>
+            </div>
+            <div style={{ fontSize:11, color:"#64748b", marginTop:2, whiteSpace:"nowrap", overflow:"hidden", textOverflow:"ellipsis" }}>{c.class_teacher || "No class teacher"}</div>
+            <div style={{ fontSize:11, fontWeight:800, marginTop:8, color:none ? "#C53030" : "#2F855A" }}>{none ? "No attendance yet today" : Number(c.periods_today) + " period(s) marked · " + Number(c.absent_today) + " absent"}</div>
+            <div style={{ fontSize:11, color:"#475569", marginTop:3 }}>{pc === null ? "No attendance in 30 days" : pc + "% present in 30 days"}</div>
+            <div style={{ fontSize:11, color:Number(c.gaps_live) ? "#C53030" : "#475569", marginTop:3 }}>{Number(c.gaps_live)} topic(s) to fix{Number(c.gaps_ready) ? " · " + Number(c.gaps_ready) + " ready" : ""}</div>
+          </button>); })}
+      </div>
+    </div>);
 }
 
 // ─── Analytics — Stage 19: teacher analytics, student analytics, school view ───
@@ -6987,7 +7549,16 @@ function AnGapBar({ g }) {
     </div>);
 }
 
-function AnTeacherDetail({ r, days }) {
+// One class-subject line of a teacher: where the class average and the learning gaps are heading.
+function anProgressText(l) {
+  const ex = l.exams || [], pc = (x)=>anPct(x.score, x.max);
+  const exams = ex.length === 0 ? "no exam marks yet" : ex.length === 1 ? "class average " + pc(ex[0]) + "% in 1 exam" : "class average " + pc(ex[0]) + "% → " + pc(ex[ex.length - 1]) + "% over " + ex.length + " exams";
+  const all = Number(l.live) + Number(l.closed);
+  const gaps = all === 0 ? "no learning gaps opened" : Number(l.closed) + " of " + all + " gaps fixed" + (l.days_to_close !== null && l.days_to_close !== undefined ? ", about " + Number(l.days_to_close) + " day(s) each" : "");
+  return exams + " · " + gaps + " · last 30 days: " + Number(l.opened_30) + " opened, " + Number(l.closed_30) + " fixed";
+}
+function AnTeacherDetail({ r, days, lines=[], mine=false }) {
+  const nav = React.useContext(NavCtx);
   const t = anTeacherTasks(r), ai = r.ai || {};
   return (
     <div style={{ marginTop:8 }}>
@@ -7004,6 +7575,15 @@ function AnTeacherDetail({ r, days }) {
       <AnLine label="AI used" value={anAiTotal(r) === 0 ? "0" : Object.keys(ai).map(k=>(AN_AI[k] || k) + " " + ai[k]).join(" · ")} />
       <AnLine label="Days the app was opened" value={anOf(r.days_active, days)} />
       <AnLine label="Screens opened" value={r.screen_opens} />
+      {lines.length > 0 && (
+        <div style={{ marginTop:10 }}>
+          <div style={{ fontSize:12, fontWeight:800, color:"#1e293b" }}>Progress of {mine ? "your" : "her"} classes</div>
+          {lines.map(l=>(
+            <PgRow key={l.class + l.section + l.subject} onClick={()=>nav.openClass(l.class, l.section)}>
+              <div style={{ fontSize:13, fontWeight:700, color:"#1e293b" }}>{l.class}{l.section} · {l.subject}</div>
+              <div style={{ fontSize:11, color:"#64748b", marginTop:2 }}>{anProgressText(l)}</div>
+            </PgRow>))}
+        </div>)}
     </div>);
 }
 
@@ -7019,6 +7599,19 @@ function AnalyticsScreen({ role, assignments=[] }) {
   const [school, setSchool] = useState(null);
   const [assistUse, setAssistUse] = useState(null);
   const [err, setErr] = useState("");
+  const nav = React.useContext(NavCtx);
+  const [prog, setProg] = useState([]);       // class-subject progress lines of every teacher the caller may see
+  useEffect(()=>{
+    let alive = true;
+    (async ()=>{
+      const res = await dayRpc("analytics_teacher_progress");
+      if (!alive) return;
+      if (res.error) { console.error("[analytics progress]", res.error); return; }
+      setProg(res.data || []);
+    })();
+    return ()=>{ alive = false; };
+  }, []);
+  const linesOf = (id)=>prog.filter(l=>l.teacher_id === id);
   useEffect(()=>{ logEvent("screen", "Analytics:" + view); }, [view]);
   useEffect(()=>{
     if (view !== "teachers" && view !== "mine") return;
@@ -7088,7 +7681,7 @@ function AnalyticsScreen({ role, assignments=[] }) {
         <Card>
           <Ttl>My numbers · last {D} days</Ttl>
           <div style={{ fontSize:12, color:"#64748b" }}>These are the same numbers the principal sees for you. They count what was done in the app, not the quality of teaching.</div>
-          <AnTeacherDetail r={r} days={D} />
+          <AnTeacherDetail r={r} days={D} lines={linesOf(r.teacher_id)} mine={true} />
         </Card>);
     } else {
       const sum = (f)=>rows.reduce((a, r)=>a + Number(f(r)), 0);
@@ -7141,7 +7734,7 @@ function AnalyticsScreen({ role, assignments=[] }) {
                   </div>
                   {t.exp > 0 && <AnBar done={t.done} total={t.exp} color="#2F855A" />}
                 </button>
-                {open && <AnTeacherDetail r={r} days={D} />}
+                {open && <AnTeacherDetail r={r} days={D} lines={linesOf(r.teacher_id)} />}
               </Card>);
           })}
         </React.Fragment>);
@@ -7181,7 +7774,8 @@ function AnalyticsScreen({ role, assignments=[] }) {
           const g = x.gaps || {}, live = Number(g.open) + Number(g.practising) + Number(g.ready);
           return (
             <Card key={x.student_id}>
-              <div style={{ fontSize:14, fontWeight:900, color:"#1e293b" }}>{x.roll_number ? x.roll_number + " · " : ""}{x.name}</div>
+              <button onClick={()=>nav.openStudent(x.student_id)} style={{ display:"flex", justifyContent:"space-between", width:"100%", minHeight:40, padding:0, border:"none", background:"transparent", cursor:"pointer", fontFamily:font, textAlign:"left", fontSize:14, fontWeight:900, color:"#1e293b" }}>
+                <span>{x.roll_number ? x.roll_number + " · " : ""}{x.name}</span><span style={{ color:"#2B6CB0", fontSize:12 }}>Open ›</span></button>
               <AnLine label="Attendance, 30 days" value={Number(x.attendance.periods) > 0 ? anOf(x.attendance.present, x.attendance.periods) : "Not marked"} />
               <AnLine label="Exams" value={Number(x.exams.max) > 0 ? anOf(x.exams.score, x.exams.max) + " in " + x.exams.n + " exam" + (Number(x.exams.n) === 1 ? "" : "s") : "No marks yet"} />
               <AnLine label="Learning gaps" value={live + Number(g.closed) === 0 ? "None" : g.open + " to practise · " + g.practising + " practising · " + g.ready + " ready · " + g.closed + " closed" + (Number(g.reopened) > 0 ? " · " + g.reopened + " reopened" : "")} tone={live > 0 ? "#B7791F" : null} />
@@ -7217,7 +7811,8 @@ function AnalyticsScreen({ role, assignments=[] }) {
           </Card>)}
         {cl.map(c=>(
           <Card key={c.class + c.section}>
-            <div style={{ fontSize:14, fontWeight:900, color:"#1e293b" }}>Class {c.class}{c.section} · {c.students} students</div>
+            <button onClick={()=>nav.openClass(c.class, c.section)} style={{ display:"flex", justifyContent:"space-between", width:"100%", minHeight:40, padding:0, border:"none", background:"transparent", cursor:"pointer", fontFamily:font, textAlign:"left", fontSize:14, fontWeight:900, color:"#1e293b" }}>
+              <span>Class {c.class}{c.section} · {c.students} students</span><span style={{ color:"#2B6CB0", fontSize:12 }}>Open ›</span></button>
             <AnLine label="Students who signed in" value={anOf(c.signed_in, c.students)} />
             <AnLine label="Attendance" value={Number(c.attendance.periods) > 0 ? anOf(c.attendance.present, c.attendance.periods) : "Not marked"} />
             <AnLine label="Class average in exams" value={Number(c.exams.max) > 0 ? anOf(c.exams.score, c.exams.max) + " marks" : "No marks yet"} />
@@ -7294,7 +7889,7 @@ function buildSyllabus(rows) {
 // for a different syllabus and have been removed.
 const MOCK_QUESTIONS = {};
 
-function StudyScreen({ student }) {
+function StudyScreen() {
   const [subject, setSubject]       = useState(null);
   const [secIdx,  setSecIdx]        = useState(0);
   const [chapter, setChapter]       = useState(null);
@@ -7561,7 +8156,8 @@ function StudyScreen({ student }) {
         <div style={{display:"flex",flexDirection:"column",gap:12}}>
           {qs.length===0&&(
             <Card style={{textAlign:"center",padding:24}}>
-              <div style={{fontSize:13,color:"#94a3b8"}}>Quiz questions coming soon for this subject!</div>
+              <div style={{fontSize:14,fontWeight:800,color:"#1e293b"}}>Practice quizzes start from your exam results</div>
+              <div style={{fontSize:12,color:"#64748b",marginTop:6,lineHeight:1.5}}>After a teacher marks an exam, each topic where marks were lost appears on the Home screen under "Topics to fix", with a short quiz made for that mistake. There is no separate chapter quiz here.</div>
             </Card>
           )}
           {qs.length>0&&quizDone&&(
@@ -7707,9 +8303,6 @@ function App() {
   const assignment = assignments[asgIdx] || null;       // the one being worked on (null for Principal)
   const setAssignment = (list) => { setAssignments(list || []); setAsgIdx(0); };
   const [activeTab, setActiveTab]     = useState("home");
-  const [students, setStudents]       = useState(INITIAL_STUDENTS);
-  const [housePoints, setHousePoints] = useState(INITIAL_HOUSE_POINTS);
-  const [events, setEvents]           = useState(INITIAL_EVENTS);
   const [sessionLoading, setSessionLoading] = useState(true);
   const [pwdOpen, setPwdOpen] = useState(false);
   // Stage 14: Today (teacher) and Needs attention (principal) are the home screens; the older tabs
@@ -7727,6 +8320,13 @@ function App() {
     if (id === activeTab) return;
     if (activeTab === "tools" && toolsGuardRef.current) toolsGuardRef.current(()=>setActiveTab(id));
     else setActiveTab(id);
+  };
+  // Stage 21: class pages and student pages. Any screen can jump to one.
+  const [jump, setJump] = useState({ n:0 });
+  const nav = {
+    goTab,
+    openClass:(cls, section)=>{ setJump(j=>({ kind:"class", cls:String(cls), section:String(section), n:j.n + 1 })); goTab("classes"); },
+    openStudent:(id)=>{ setJump(j=>({ kind:"student", id, n:j.n + 1 })); goTab("classes"); },
   };
   // No internet: say so at the top instead of letting each screen fail in its own way.
   const [online, setOnline] = useState(typeof navigator === "undefined" || navigator.onLine !== false);
@@ -7847,21 +8447,22 @@ function App() {
     ],
     Teacher: [
       {id:"home",   icon:"☀️", label:"Today"},
+      {id:"classes", icon:"👥", label:"Classes"},
       {id:"tools",  icon:"🧰", label:"All tools"},
       {id:"analytics", icon:"📊", label:"Analytics"},
     ],
-    // STAGE 2: Principal shares AdminPanel with Teacher (unscoped via
-    // assignment=null). Stage 4 will add a dedicated Principal view
-    // with school-wide dashboards.
+    // The principal's School tab is the class pages; the school tools open from there.
     Principal: [
       {id:"home",   icon:"🔔", label:"Attention"},
-      {id:"tools",  icon:"🏫", label:"School"},
+      {id:"classes", icon:"🏫", label:"School"},
       {id:"analytics", icon:"📊", label:"Analytics"},
       {id:"staff",  icon:"👩‍🏫", label:"Staff"},
     ],
   };
 
   const tabs = tabConfig[role];
+  // the principal's school tools have no tab of their own; they belong to School
+  const tabOn = (id) => activeTab === id || (role === "Principal" && activeTab === "tools" && id === "classes");
 
   const roleLabels = {
     Student:   "👤 Student View",
@@ -7874,22 +8475,21 @@ function App() {
     if (role==="Student") {
       if (activeTab==="home")   return <StudentHome />;
       if (activeTab==="houses") return <StudentHouses />;
-      if (activeTab==="learn")  return <StudyScreen student={students[0]} />;
+      if (activeTab==="learn")  return <StudyScreen />;
       if (activeTab==="events") return <StudentEvents />;
     }
     if (role==="Parent") {
       if (activeTab==="home")   return <ParentHome />;
-      if (activeTab==="learn")  return <StudyScreen student={students[0]} />;
+      if (activeTab==="learn")  return <StudyScreen />;
       if (activeTab==="events") return <ParentEvents />;
     }
     if (role==="Teacher" || role==="Principal") {
       if (activeTab==="home") return role==="Teacher" ? <TeacherToday onOpenTool={openTool} /> : <PrincipalToday onOpenTool={openTool} />;
       if (activeTab==="analytics") return <AnalyticsScreen role={role} assignments={assignments} />;
       if (role==="Principal" && activeTab==="staff") return <StaffScreen />;
+      if (activeTab==="classes") return <SchoolScreen role={role} jump={jump} onOpenTool={openTool} />;
       return <AdminPanel key={"tools-" + toolJump.n} initialTab={toolJump.tab} navGuardRef={toolsGuardRef}
-        students={students} setStudents={setStudents}
-        housePoints={housePoints} setHousePoints={setHousePoints}
-        events={events} setEvents={setEvents}
+        onBack={role==="Principal" ? ()=>goTab("classes") : null}
         assignment={assignment} assignments={assignments} asgIdx={asgIdx}
         onPickAssignment={setAsgIdx} role={role} />;
     }
@@ -7953,7 +8553,7 @@ function App() {
           fontWeight:700, fontSize:11, cursor:"pointer", fontFamily:font }}>Logout</button>
       </div>
 
-      {renderContent()}
+      <NavCtx.Provider value={nav}>{renderContent()}</NavCtx.Provider>
       {pwdOpen && <ChangePassword onClose={()=>setPwdOpen(false)} />}
 
       {/* Bottom nav */}
@@ -7964,9 +8564,9 @@ function App() {
           <button key={t.id} onClick={()=>goTab(t.id)} style={{ flex:1, padding:"10px 0 8px",
             border:"none", background:"transparent", cursor:"pointer",
             display:"flex", flexDirection:"column", alignItems:"center", gap:2, fontFamily:font,
-            borderTop:activeTab===t.id?"2.5px solid #1a1a2e":"2.5px solid transparent" }}>
+            borderTop:tabOn(t.id)?"2.5px solid #1a1a2e":"2.5px solid transparent" }}>
             <span style={{ fontSize:20 }}>{t.icon}</span>
-            <span style={{ fontSize:9, fontWeight:700, color:activeTab===t.id?"#1a1a2e":"#94a3b8" }}>{t.label}</span>
+            <span style={{ fontSize:9, fontWeight:700, color:tabOn(t.id)?"#1a1a2e":"#94a3b8" }}>{t.label}</span>
           </button>
         ))}
       </div>

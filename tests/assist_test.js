@@ -7,7 +7,7 @@ const src=fs.readFileSync(require('path').join(__dirname,'..','index.html'),'utf
 const ui=src.slice(src.indexOf('const font '), src.indexOf('// ─── Login'));
 const err=src.slice(src.indexOf('function dbErrText'), src.indexOf('const REQ_STATUS'));
 const types=src.slice(src.indexOf('const EXAM_TYPES'), src.indexOf('];', src.indexOf('const EXAM_TYPES'))+2);
-const exams=src.slice(src.indexOf('// ─── Exams — Stage 9'), src.indexOf('function AdminPanel({ students'));
+const exams=src.slice(src.indexOf('// ─── Exams — Stage 9'), src.indexOf('function AdminPanel({ assignment'));
 const code=babel.transformSync('const HOUSES={};\n'+ui+err+types+exams+'\nmodule.exports={ExamsTab,examRowsFromPhoto,examParseQr};',{presets:[['@babel/preset-react',{runtime:'classic'}]]}).code;
 function load(db){ const mod={exports:{}};
   new Function('React','ReactDOM','useState','useRef','useEffect','db','module','window','document','setTimeout','clearTimeout',code)
@@ -85,5 +85,43 @@ const codes=['SE','CE','CON','STEP','UNIT','NOT','INC','NIL','OTH'].map((c,i)=>(
   assert.deepEqual(M.examParseQr('AE2:7:11111111-1111-4111-8111-111111111111:1:1'),{paperNo:7,studentId:'11111111-1111-4111-8111-111111111111'});
   assert.equal(M.examParseQr('AE1:7:x:1:1'),null); assert.equal(M.examParseQr('hello'),null);
   console.log('3 ok  photo rows: unsure rows flagged, totals compared, QR text checked');
+  // Whole paper at a level: the plan and its reasons are shown, add-all adds every question, nothing is added by itself.
+  {
+    const plan={level:'tough',level_name:'Tough',questions:3,total_marks:7,weak_marks:6,weak_questions:2,has_data:true,class_size:25,hardness:{easy:1,medium:0,hard:2},weak_topics:[{topic:'HCF',gaps:9}],notes:[]};
+    const sg=[{type:'mcq',text:'Pick one\n(a) 1   (b) 2   (c) 3   (d) 4',marks:1,sub_concept_id:'t1',topic:'Division algorithm',chapter_no:1,chapter:'Real Numbers',gaps:0,hardness:'easy',weak:false,answer:'(b)',why:'Not tested in this class yet',source:'ai'},
+      {type:'written',text:'Find the HCF of 96 and 404 by two methods.',marks:2,sub_concept_id:'t2',topic:'HCF',chapter_no:1,chapter:'Real Numbers',gaps:9,hardness:'hard',weak:true,answer:'4',why:'9 of 25 students have an open gap on this topic',source:'ai'},
+      {type:'written',text:'Explain why the HCF method works.',marks:4,sub_concept_id:'t2',topic:'HCF',chapter_no:1,chapter:'Real Numbers',gaps:9,hardness:'hard',weak:true,answer:'Key points',why:'9 of 25 students have an open gap on this topic',source:'ai'}];
+    const db3=makeDb({ exam_my_papers:()=>[], sakha_my_subjects:()=>[{subject_id:'sub1',subject_name:'Mathematics'}], exam_setup:()=>({topics,codes}) }, (b)=>b.level?{plan,suggestions:sg}:{error:'no'});
+    const w=await mount(db3,{assignment:{class:'10',section:'A'},role:'Teacher'});
+    await click(w.el,'New exam paper');
+    assert.ok(w.el.textContent.includes('Or plan the whole paper') && w.el.textContent.includes('Two things make a paper tough'));
+    await type(byLabel(w.el,'Written','input')[0],'1'); await type(byLabel(w.el,'Multiple choice','input')[0],'1'); await type(byLabel(w.el,'Fill in blank','input')[0],'0'); await click(w.el,'Tough');
+    assert.ok(w.el.textContent.includes('between 3 and 30 questions') && !db3.calls.some(c=>c[0]==='invoke:paper-plan'),'too few is stopped before the AI is called');
+    await type(byLabel(w.el,'Written','input')[0],'2'); await click(w.el,'Tough');
+    assert.deepEqual(db3.calls.find(c=>c[0]==='invoke:paper-plan')[1],{class:'10',section:'A',subject_id:'sub1',chapter_id:null,level:'tough',written:2,mcq:1,fill:0});
+    const t3=w.el.textContent;
+    for (const x of ['Tough paper: 3 questions, 7 marks','Why it is tough','6 of 7 marks (86%) are on topics where this class has open learning gaps','HCF (9 of 25 students)','2 hard, 0 medium, 1 easy','Add all 3 to the paper','· hard · weak topic','Why: 9 of 25 students have an open gap']) assert.ok(t3.includes(x),'missing '+x);
+    assert.equal(w.el.querySelectorAll('textarea').length,1,'nothing is added by itself');
+    await click(w.el,'Add all 3 to the paper');
+    assert.equal(w.el.querySelectorAll('textarea').length,3); assert.ok(w.el.textContent.includes('3 question(s) · 7 marks') && w.toasts.some(m=>m.includes('Read each one')));
+    console.log('5 ok  whole paper at a level: reasons shown with their numbers, add all, nothing added by itself');
+  }
+  // The question paper: texts, marks, choice instruction, missing text flagged.
+  {
+    const data={paper:{id:'p9',paper_no:9,class:'9',section:'T',subject_id:'sub1',subject_name:'Mathematics',exam_type:'Class Test',exam_date:'2026-12-15',title:'TEST paper',status:'locked'},
+      questions:[{q_no:1,label:'1',max_marks:1,sub_concept_id:'t1',chapter_id:'c1',chapter_no:1,chapter_name:'Real Numbers',topic:'Division algorithm'},{q_no:2,label:'2',max_marks:4,sub_concept_id:'t2',chapter_id:'c1',chapter_no:1,chapter_name:'Real Numbers',topic:'HCF'},
+        {q_no:3,label:'3',max_marks:4,sub_concept_id:'t2',chapter_id:'c1',chapter_no:1,chapter_name:'Real Numbers',topic:'HCF'}],codes,students:[]};
+    const db4=makeDb({ exam_my_papers:()=>[{id:'p9',paper_no:9,subject_id:'sub1',subject_name:'Mathematics',exam_type:'Class Test',exam_date:'2026-12-15',title:'TEST paper',status:'locked',question_count:3,total_marks:5,can_edit:true}],
+      sakha_my_subjects:()=>[{subject_id:'sub1',subject_name:'Mathematics'}], exam_paper_data:()=>data,
+      exam_paper_extras:()=>[{id:'p9',approval_status:'not_needed',approval_note:null,choices:[{q_no:2,choice_group:1,choice_pick:1},{q_no:3,choice_group:1,choice_pick:1}]}],
+      exam_paper_texts:()=>[{q_no:1,text:'The coefficient of x in 3x + 2 is ____.',type:'fill',source:'teacher'},{q_no:2,text:'Find the zero of 3x + 12.',type:'written',source:'ai'}] }, ()=>({}));
+    const q=await mount(db4,{assignment:{class:'9',section:'T'},role:'Teacher'});
+    await click(q.el,'Question paper'); const t4=q.el.textContent;
+    for (const x of ['St. Stephen\'s School','Class Test · Mathematics · Class 9','Maximum marks: 5','Questions 2 and 3: answer any 1. Each carries 4 marks.','The coefficient of x in 3x + 2 is ____.','[4]','(question text not entered)','1 question(s) have no text yet','Print or save as PDF'])
+      assert.ok(t4.includes(x),'missing '+x+' in '+t4.slice(0,900));
+    assert.ok([...document.querySelectorAll('#exam-print')].some(x=>x.textContent.includes('Find the zero of 3x + 12.')),'the printed copy holds the paper');
+    await click(q.el,'← Back'); assert.ok(q.el.textContent.includes('Front pages'));
+    console.log('6 ok  question paper: header, choice instruction, texts and marks, missing text flagged, sent to the printer holder');
+  }
   process.exit(0);
 })().catch(e=>{ console.error('FAILED', e); process.exit(1); });
