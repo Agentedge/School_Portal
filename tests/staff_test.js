@@ -5,7 +5,7 @@ global.window=dom.window; global.document=dom.window.document; global.navigator=
 const React=require('react'), RDC=require('react-dom/client'), ReactDOM=require('react-dom'), {act}=require('react-dom/test-utils');
 const src=fs.readFileSync(require('path').join(__dirname,'..','index.html'),'utf8').match(/<script type="text\/babel">([\s\S]*?)<\/script>/)[1];
 const ui=src.slice(src.indexOf('const font '), src.indexOf('// ─── Change password'));
-const HOUSES=src.slice(src.indexOf('const HOUSES = {'), src.indexOf('const INITIAL_STUDENTS'));
+const HOUSES=src.slice(src.indexOf('const HOUSES = {'), src.indexOf('const font '));
 const err=src.slice(src.indexOf('function dbErrText'), src.indexOf('const REQ_STATUS'));
 const day=src.slice(src.indexOf('// ─── Day screens'), src.indexOf('// ─── Study / Learn Screen'));
 assert.ok(day.includes('function StaffScreen'),'staff block not found');

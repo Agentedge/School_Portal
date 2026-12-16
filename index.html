@@ -72,27 +72,6 @@ const HOUSES = {
   Yellow: { color:"#D69E2E", light:"#FFFFF0", accent:"#F6E05E", emoji:"🟡", gradient:"linear-gradient(135deg,#D69E2E,#B7791F)" },
 };
 
-const INITIAL_STUDENTS = [
-  { id:1, name:"Koppula Thanmaya Sri", class:"9A", house:"Blue",   rollNo:"9A01", avatar:"KT", parentId:"PAR001", academics:{Math:92,Science:88,English:79,Social:85,Hindi:91,Telugu:87}, activities:["Basketball","Science Club"], points:145, attendance:91 },
-  { id:2, name:"Muddam Divya",         class:"7B", house:"Red",    rollNo:"7B05", avatar:"MD", parentId:"PAR002", academics:{Math:76,Science:82,English:91,Social:88,Hindi:74,Telugu:90}, activities:["Dance","Art Club"],          points:162, attendance:95 },
-  { id:3, name:"Gaddam Harini",        class:"5C", house:"Green",  rollNo:"5C12", avatar:"GH", parentId:"PAR003", academics:{Math:95,Science:90,English:85,Social:78,Hindi:88,Telugu:82}, activities:["Chess","Football"],          points:130, attendance:87 },
-  { id:4, name:"O. Charanya",          class:"8C", house:"Green",  rollNo:"8C03", avatar:"OC", parentId:"PAR004", academics:{Math:80,Science:75,English:88,Social:91,Hindi:82,Telugu:94}, activities:["Debate","Volleyball"],       points:138, attendance:93 },
-  { id:5, name:"Muddam Manoj",         class:"6A", house:"Yellow", rollNo:"6A07", avatar:"MM", parentId:"PAR002", academics:{Math:70,Science:78,English:72,Social:80,Hindi:68,Telugu:75}, activities:["Music","Cricket"],           points:129, attendance:80 },
-  { id:6, name:"Madagoni Nishitha",    class:"4B", house:"Red",    rollNo:"4B02", avatar:"MN", parentId:"PAR005", academics:{Math:88,Science:84,English:90,Social:76,Hindi:85,Telugu:88}, activities:["Drawing","Badminton"],       points:110, attendance:96 },
-  { id:7, name:"Gaddam Spandana",      class:"3A", house:"Yellow", rollNo:"3A09", avatar:"GS", parentId:"PAR006", academics:{Math:79,Science:81,English:75,Social:83,Hindi:77,Telugu:80}, activities:["Karate","Swimming"],          points:98,  attendance:88 },
-  { id:8, name:"Derangula Venkatesh",  class:"2B", house:"Blue",   rollNo:"2B11", avatar:"DV", parentId:"PAR007", academics:{Math:91,Science:86,English:93,Social:80,Hindi:89,Telugu:96}, activities:["Dance","Drawing"],            points:122, attendance:99 },
-];
-
-// PAR002 (Muddam Shankar) has two children — Divya & Manoj
-const INITIAL_HOUSE_POINTS = { Red:1842, Blue:1756, Green:1923, Yellow:1601 };
-
-const INITIAL_EVENTS = [
-  { id:1, title:"Annual Science Fair",    date:"Mar 13, 2026", category:"Academic", desc:"Showcase innovative science projects", icon:"🔬" },
-  { id:2, title:"Inter-House Cricket",    date:"Mar 18, 2026", category:"Sports",   desc:"Blue vs Green semifinal match",        icon:"🏏" },
-  { id:3, title:"Cultural Fest - Utsav", date:"Mar 22, 2026", category:"Cultural", desc:"Annual celebration of arts & culture", icon:"🎭" },
-  { id:4, title:"Math Olympiad",          date:"Mar 25, 2026", category:"Academic", desc:"Inter-school math competition",        icon:"📐" },
-];
-
 const font      = "'Nunito', sans-serif";
 // ─── Activity log: which screens are opened and which AI helpers are used. Names only, never content. ───
 const ACT_QUEUE = [];
@@ -113,6 +92,9 @@ function logEvent(kind, name, klass, section) {
   } catch(e) { console.error("[activity log]", e); }
 }
 try { document.addEventListener("visibilitychange", ()=>{ if (document.hidden) actFlush(); }); } catch(e) { console.error("[activity log]", e); }
+
+// Moving between screens: any screen can open a class page, a student page or another tab.
+const NavCtx = React.createContext({ openClass:()=>{}, openStudent:()=>{}, goTab:()=>{} });
 
 // ─── Shared UI ──────────────────────────────────────────────────────────────
 
@@ -659,6 +641,7 @@ function FamilyHome({ role }) {
       </Card>
 
       <FamilyGaps studentId={s.student_id} role={role} />
+      <FamilyProgress studentId={s.student_id} />
 
       {(feedback[s.student_id] || []).length > 0 && (
         <Card>
@@ -888,6 +871,100 @@ function FamilyGaps({ studentId, role }) {
           </div>);
       })}
     </Card>);
+}
+
+// ─── Strength map and progress — Stage 21: every topic an exam has tested, by where the student stands ───
+const STRENGTH = {
+  strong:     { label:"Strong",         color:"#2F855A", bg:"#F0FFF4" },
+  open:       { label:"To practise",    color:"#C53030", bg:"#FFF5F5" },
+  practising: { label:"Practising",     color:"#B7791F", bg:"#FFFBEB" },
+  ready:      { label:"Ready to close", color:"#2B6CB0", bg:"#EBF8FF" },
+  fixed:      { label:"Fixed",          color:"#0F766E", bg:"#E6FFFA" },
+};
+const PROG_MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+function progMonth(ym) { const p = String(ym || "").split("-"); return (PROG_MONTHS[Number(p[1]) - 1] || "") + " " + (p[0] || ""); }
+function progDay(d) { const p = String(d || "").slice(0, 10).split("-"); return p.length === 3 ? Number(p[2]) + " " + PROG_MONTHS[Number(p[1]) - 1] : ""; }
+function progPct(a, b) { return Number(b) > 0 ? Math.round(100 * Number(a) / Number(b)) : null; }
+function strengthCounts(topics) { const c = {}; (topics || []).forEach(t=>{ c[t.state] = (c[t.state] || 0) + 1; }); return c; }
+function StrengthMap({ progress }) {
+  const [pick, setPick] = useState("");
+  const topics = (progress && progress.topics) || [];
+  if (!topics.length) return <div style={{ fontSize:12, color:"#64748b" }}>No exam has been marked question by question yet. The map fills in after the first one.</div>;
+  const counts = strengthCounts(topics), subjects = [];
+  topics.forEach(t=>{ if (subjects.indexOf(t.subject) < 0) subjects.push(t.subject); });
+  const toFix = topics.length - (counts.strong || 0) - (counts.fixed || 0);
+  return (
+    <div>
+      <div style={{ fontSize:13, color:"#1e293b", fontWeight:700, marginBottom:8 }}>
+        {topics.length} topic{topics.length === 1 ? "" : "s"} tested · {(counts.strong || 0) + (counts.fixed || 0)} strong or fixed · {toFix} to fix
+      </div>
+      <div style={{ display:"flex", gap:6, flexWrap:"wrap", marginBottom:10 }}>
+        {Object.keys(STRENGTH).filter(k=>counts[k]).map(k=>(
+          <span key={k} style={{ fontSize:10, fontWeight:800, padding:"3px 8px", borderRadius:8, background:STRENGTH[k].bg, color:STRENGTH[k].color }}>{STRENGTH[k].label} {counts[k]}</span>
+        ))}
+      </div>
+      {subjects.map(sub=>(
+        <div key={sub} style={{ marginBottom:10 }}>
+          <div style={{ fontSize:11, fontWeight:800, color:"#64748b", textTransform:"uppercase", letterSpacing:0.4, marginBottom:5 }}>{sub}</div>
+          <div style={{ display:"flex", gap:6, flexWrap:"wrap" }}>
+            {topics.filter(t=>t.subject === sub).map(t=>{
+              const st = STRENGTH[t.state] || STRENGTH.open, key = sub + "|" + t.chapter_no + "|" + t.topic, on = pick === key;
+              return (
+                <button key={key} onClick={()=>setPick(on ? "" : key)} aria-pressed={on} style={{ maxWidth:"100%", textAlign:"left", padding:"7px 10px", borderRadius:10, cursor:"pointer", fontFamily:font,
+                  border:"1.5px solid " + (on ? st.color : "transparent"), background:st.bg, color:st.color, fontSize:11, fontWeight:700 }}>
+                  {t.topic}
+                  {on && <div style={{ fontWeight:600, marginTop:3, color:"#1e293b" }}>Chapter {t.chapter_no} · {st.label} · scored {Number(t.score)} of {Number(t.max)} · asked {Number(t.times_tested)} time{Number(t.times_tested) === 1 ? "" : "s"}</div>}
+                </button>);
+            })}
+          </div>
+        </div>
+      ))}
+      <div style={{ fontSize:11, color:"#64748b" }}>Tap a topic to see its marks. A topic is strong when it was tested and no marks were lost to a mistake.</div>
+    </div>);
+}
+function ProgressCard({ progress }) {
+  const p = progress || {}, exams = p.exams || [], months = p.months || [];
+  return (
+    <Card>
+      <Ttl>🧭 Strength map</Ttl>
+      <StrengthMap progress={p} />
+      {exams.length > 0 && (
+        <div style={{ marginTop:14 }}>
+          <div style={{ fontSize:12, fontWeight:800, color:"#1e293b", marginBottom:6 }}>Exam scores over time</div>
+          {exams.slice(-12).map((x, i)=>{ const pc = progPct(x.score, x.max); return (
+            <div key={i} style={{ marginBottom:7 }}>
+              <div style={{ display:"flex", justifyContent:"space-between", gap:8, fontSize:11, color:"#475569" }}>
+                <span>{progDay(x.date)} · {x.subject} · {x.exam}</span><b style={{ color:"#1e293b" }}>{Number(x.score)} of {Number(x.max)}{pc === null ? "" : " (" + pc + "%)"}</b>
+              </div>
+              <div style={{ height:6, borderRadius:4, background:"#e2e8f0", marginTop:3 }}><div style={{ height:6, borderRadius:4, width:(pc || 0) + "%", background:"#2B6CB0" }} /></div>
+            </div>); })}
+        </div>)}
+      {months.length > 0 && (
+        <div style={{ marginTop:12 }}>
+          <div style={{ fontSize:12, fontWeight:800, color:"#1e293b", marginBottom:4 }}>Month by month</div>
+          {months.map(m=>(
+            <div key={m.month} style={{ fontSize:12, color:"#475569", padding:"4px 0", borderBottom:"1px solid #f1f5f9" }}>
+              <b style={{ color:"#1e293b" }}>{progMonth(m.month)}</b> · {Number(m.opened)} topic{Number(m.opened) === 1 ? "" : "s"} opened · {Number(m.closed)} fixed · {Number(m.quizzes)} practice quiz{Number(m.quizzes) === 1 ? "" : "zes"}
+            </div>))}
+        </div>)}
+    </Card>);
+}
+function FamilyProgress({ studentId }) {
+  const [data, setData] = useState(null);
+  useEffect(()=>{
+    let alive = true;
+    (async ()=>{
+      try {
+        const res = await db.rpc("student_progress", { p_student:studentId });
+        if (!alive) return;
+        if (res.error) { console.error("[progress]", res.error); return; }
+        setData(res.data || null);
+      } catch(e) { console.error("[progress]", e); }
+    })();
+    return ()=>{ alive = false; };
+  }, [studentId]);
+  if (!data || (!(data.topics || []).length && !(data.exams || []).length)) return null;
+  return <ProgressCard progress={data} />;
 }
 
 // ─── Houses and events — Stage 12: saved in the database, same for everyone ───
@@ -5601,8 +5678,10 @@ function GapsTab({ assignment, role, showToast }) {
     </div>);
 }
 
-function AdminPanel({ students, setStudents, housePoints, setHousePoints, events, setEvents, assignment, assignments=[], asgIdx=0, onPickAssignment, role, initialTab, navGuardRef }) {
-  const [tab, setTab]     = useState(initialTab || "marks");
+function AdminPanel({ assignment, assignments=[], asgIdx=0, onPickAssignment, role, initialTab, navGuardRef, onBack }) {
+  // The principal reads attendance, marks and homework on the class pages; entering them is the teachers' work.
+  const isPrincipal = role === "Principal";
+  const [tab, setTab]     = useState(initialTab && !(isPrincipal && ["marks","attend","homework"].indexOf(initialTab) >= 0) ? initialTab : (isPrincipal ? "exams" : "marks"));
   const [toast, setToast] = useState("");
   useEffect(()=>{ logEvent("screen", "Tools:" + tab, assignment && assignment.class, assignment && assignment.section); }, [tab]);
 
@@ -5641,31 +5720,6 @@ function AdminPanel({ students, setStudents, housePoints, setHousePoints, events
     return ()=>{ navGuardRef.current = null; };
   }, [tab, navGuardRef]);
 
-  // House points
-  const [houseAdd, setHouseAdd] = useState({Red:0,Blue:0,Green:0,Yellow:0});
-  const saveHouse = () => {
-    setHousePoints(p=>{const n={...p};Object.keys(houseAdd).forEach(k=>{n[k]=p[k]+Number(houseAdd[k]||0);});return n;});
-    setHouseAdd({Red:0,Blue:0,Green:0,Yellow:0}); showToast("House points updated!");
-  };
-
-  // Student points
-  const [ptId, setPtId]         = useState(students[0].id);
-  const [ptAdd, setPtAdd]       = useState("");
-  const [ptReason, setPtReason] = useState("");
-  const savePt = () => {
-    if(!ptAdd) return;
-    setStudents(p=>p.map(s=>s.id===Number(ptId)?{...s,points:s.points+Number(ptAdd)}:s));
-    setPtAdd(""); setPtReason(""); showToast("Points awarded!");
-  };
-
-  // Events
-  const [ev, setEv] = useState({title:"",date:"",category:"Academic",desc:"",icon:"🎯"});
-  const addEvent = () => {
-    if(!ev.title||!ev.date) return;
-    setEvents(p=>[...p,{...ev,id:Date.now()}]);
-    setEv({title:"",date:"",category:"Academic",desc:"",icon:"🎯"}); showToast("Event added!");
-  };
-
   const adminTabs = [
     {id:"marks",  icon:"📝", label:"Marks"},
     {id:"attend", icon:"📅", label:"Attend."},
@@ -5676,15 +5730,12 @@ function AdminPanel({ students, setStudents, housePoints, setHousePoints, events
     {id:"gaps",   icon:"🧩", label:"Gaps"},
     {id:"house",  icon:"🏆", label:"Points"},
     {id:"events", icon:"🎯", label:"Events"},
-  ];
-
-  const ptStudent   = students.find(s=>s.id===Number(ptId))||students[0];
-  const studentOpts = students.map(s=>({value:s.id,label:`${s.name} (${s.class})`}));
-  const medals      = ["🥇","🥈","🥉","🏅"];
+  ].filter(t=>!(isPrincipal && ["marks","attend","homework"].indexOf(t.id) >= 0));
 
   return (
     <div style={{ padding:"16px 16px 90px", display:"flex", flexDirection:"column", gap:14, fontFamily:font }}>
       <Toast msg={toast} />
+      {onBack && <PgBack onClick={onBack} label="School" />}
 
       {/* Header */}
       <Card style={{ background:"linear-gradient(135deg,#1a1a2e,#16213e)", color:"white" }}>
@@ -5692,8 +5743,8 @@ function AdminPanel({ students, setStudents, housePoints, setHousePoints, events
           <div style={{ width:44, height:44, borderRadius:12, background:"rgba(255,255,255,0.1)",
             display:"flex", alignItems:"center", justifyContent:"center", fontSize:22 }}>📋</div>
           <div>
-            <div style={{ fontSize:16, fontWeight:800 }}>Teacher Admin Panel</div>
-            <div style={{ fontSize:11, opacity:0.6 }}>St. Stephen's · Manage Live Data</div>
+            <div style={{ fontSize:16, fontWeight:800 }}>{isPrincipal ? "School tools" : "All tools"}</div>
+            <div style={{ fontSize:11, opacity:0.6 }}>{isPrincipal ? "Exam papers, learning gaps, recordings, syllabus, points and events for every class" : "St. Stephen's · your classes"}</div>
           </div>
         </div>
         {assignments.length>1 && (
@@ -5710,7 +5761,7 @@ function AdminPanel({ students, setStudents, housePoints, setHousePoints, events
             </select>
           </div>
         )}
-        {assignments.length===1 && (
+        {assignments.length===1 && assignment && (
           <div style={{ fontSize:12, fontWeight:700, opacity:0.8, marginBottom:12 }}>Class {assignment.class}-{assignment.section}</div>
         )}
       </Card>
@@ -6422,6 +6473,7 @@ function PrincipalAlerts({ onOpenTool, onCount }) {
 }
 
 function PrincipalToday({ onOpenTool }) {
+  const nav = React.useContext(NavCtx);
   const [extra, setExtra] = useState(0);
   const [data, setData] = useState(null);
   const [err, setErr]   = useState("");
@@ -6472,7 +6524,7 @@ function PrincipalToday({ onOpenTool }) {
           {head(missing.length, "class(es) with no attendance today, of " + total, "#C53030")}
           <div style={{ display:"flex", gap:6, flexWrap:"wrap" }}>
             {(open.missing ? missing : missing.slice(0, 8)).map(m=>(
-              <span key={m.class + "-" + m.section} style={{ fontSize:12, fontWeight:700, padding:"6px 10px", borderRadius:10, background:"#FFF5F5", color:"#C53030" }}>{m.class}-{m.section}</span>
+              <button key={m.class + "-" + m.section} onClick={()=>nav.openClass(m.class, m.section)} style={{ minHeight:40, fontSize:12, fontWeight:800, padding:"6px 12px", borderRadius:10, border:"none", cursor:"pointer", fontFamily:font, background:"#FFF5F5", color:"#C53030" }}>{m.class}-{m.section} ›</button>
             ))}
           </div>
           {missing.length > 8 && <button onClick={()=>toggle("missing")} style={{ marginTop:8, minHeight:44, border:"none", background:"transparent", color:"#2B6CB0", fontWeight:800, fontSize:12, cursor:"pointer", fontFamily:font }}>{open.missing ? "Show fewer" : "Show all " + missing.length}</button>}
@@ -6483,9 +6535,11 @@ function PrincipalToday({ onOpenTool }) {
         <Card>
           {head(streak.length, "student(s) absent 3 or more days in a row", "#C53030")}
           {streak.map(s=>(
-            <div key={s.student_id} style={{ display:"flex", justifyContent:"space-between", gap:8, padding:"7px 0", borderBottom:"1px solid #f1f5f9", fontSize:13, color:"#1e293b" }}>
-              <span><b>{s.name}</b> · {s.class}-{s.section}</span><span style={{ color:"#C53030", fontWeight:800 }}>{Number(s.days)} days</span>
-            </div>
+            <PgRow key={s.student_id} onClick={()=>nav.openStudent(s.student_id)}>
+              <div style={{ display:"flex", justifyContent:"space-between", gap:8, fontSize:13, color:"#1e293b" }}>
+                <span><b>{s.name}</b> · {s.class}-{s.section}</span><span style={{ color:"#C53030", fontWeight:800 }}>{Number(s.days)} days</span>
+              </div>
+            </PgRow>
           ))}
         </Card>
       )}
@@ -6494,6 +6548,7 @@ function PrincipalToday({ onOpenTool }) {
         <Card>
           {head(away.length, "teacher(s) away today", "#B7791F")}
           {away.map((t, i)=><div key={i} style={{ fontSize:13, color:"#1e293b", padding:"5px 0" }}>{t.name} · {t.status}</div>)}
+          <div style={{ marginTop:8 }}><BigBtn onClick={()=>nav.goTab("staff")} bg="#f1f5f9" color="#1e293b" style={{ width:"100%" }}>Open Staff</BigBtn></div>
         </Card>
       )}
 
@@ -6525,7 +6580,7 @@ function PrincipalToday({ onOpenTool }) {
 
       {data && (
         <Card>
-          <Ttl>Is it being used?</Ttl>
+          <Ttl>Teacher analytics, this week</Ttl>
           <div style={{ display:"flex", gap:8, marginBottom:10 }}>
             {[[Number(use.signed_in_week || 0) + " of " + Number(use.teachers || 0), "teachers signed in this week"],
               [Number(use.timetable_set || 0) + " of " + Number(use.teachers || 0), "have set a timetable"],
@@ -6537,6 +6592,7 @@ function PrincipalToday({ onOpenTool }) {
             ))}
           </div>
           {never > 0 && <div style={{ fontSize:12, color:"#C53030", fontWeight:700, marginBottom:6 }}>{never} teacher(s) have never signed in.</div>}
+          <div style={{ marginBottom:6 }}><BigBtn onClick={()=>nav.goTab("analytics")} style={{ width:"100%" }}>Open Analytics</BigBtn></div>
           <button onClick={()=>toggle("usage")} style={{ minHeight:44, border:"none", background:"transparent", color:"#2B6CB0", fontWeight:800, fontSize:12, cursor:"pointer", fontFamily:font, padding:0 }}>{open.usage ? "Hide the list" : "Show each teacher"}</button>
           {open.usage && (use.rows || []).map((r, i)=>(
             <div key={i} style={{ padding:"7px 0", borderBottom:"1px solid #f1f5f9" }}>
@@ -6553,6 +6609,7 @@ function PrincipalToday({ onOpenTool }) {
 
       {data && (
         <div style={{ display:"flex", flexDirection:"column", gap:8 }}>
+          <BigBtn onClick={()=>nav.goTab("classes")} bg="#f1f5f9" color="#1e293b">Open a class or a student</BigBtn>
           <BigBtn onClick={()=>setView({ kind:"messages" })} bg="#f1f5f9" color="#1e293b">See today's message to parents</BigBtn>
           <BigBtn onClick={()=>setTick(t=>t + 1)} bg="#f1f5f9" color="#1e293b">Refresh</BigBtn>
         </div>
@@ -6926,6 +6983,315 @@ function StaffScreen({ showToast }) {
   );
 }
 
+// ─── Class pages and student pages — Stage 21: read-only, every row opens its detail ───
+function pgOf(a, b) { const p = progPct(a, b); return Number(a) + " of " + Number(b) + (p === null ? "" : " (" + p + "%)"); }
+function pgAgo(ts) {
+  if (!ts) return "never signed in";
+  const d = Math.floor((Date.now() - new Date(ts).getTime()) / 86400000);
+  return d <= 0 ? "signed in today" : d === 1 ? "signed in yesterday" : "signed in " + d + " days ago";
+}
+function PgStat({ value, label, tone="#1e293b", onClick }) {
+  const inner = (<React.Fragment><div style={{ fontSize:17, fontWeight:900, color:tone }}>{value}</div><div style={{ fontSize:10, color:"#64748b", fontWeight:700, marginTop:2 }}>{label}</div></React.Fragment>);
+  const st = { flex:1, minWidth:72, background:"#f8fafc", borderRadius:12, padding:10, textAlign:"center", border:"none", fontFamily:font };
+  return onClick ? <button onClick={onClick} style={{ ...st, cursor:"pointer" }}>{inner}</button> : <div style={st}>{inner}</div>;
+}
+function PgRow({ onClick, children }) {
+  return (
+    <button onClick={onClick} style={{ display:"flex", alignItems:"center", gap:10, width:"100%", minHeight:48, textAlign:"left", padding:"8px 0", border:"none",
+      borderBottom:"1px solid #f1f5f9", background:"transparent", cursor:"pointer", fontFamily:font }}>
+      <div style={{ flex:1, minWidth:0 }}>{children}</div><span style={{ color:"#94a3b8", fontSize:16 }}>›</span>
+    </button>);
+}
+function PgBack({ onClick, label }) {
+  return <button onClick={onClick} style={{ alignSelf:"flex-start", minHeight:40, padding:"6px 12px", borderRadius:20, border:"1.5px solid #e2e8f0", background:"white", color:"#1e293b", fontWeight:800, fontSize:12, cursor:"pointer", fontFamily:font }}>← {label}</button>;
+}
+const SCHOOL_TOOLS = [["exams","🧾","Exam papers"],["gaps","🧩","Learning gaps"],["sakha","🎙️","Recordings"],["syllabus","📘","Syllabus"],["house","🏆","House points"],["events","🎯","Events"]];
+
+function StudentPage({ studentId, onBack, backLabel="Back" }) {
+  const [data, setData] = useState(null);
+  const [prog, setProg] = useState(null);
+  const [err, setErr]   = useState("");
+  const [day, setDay]   = useState("");
+  useEffect(()=>{
+    let alive = true;
+    setData(null); setProg(null); setErr("");
+    (async ()=>{
+      try {
+        const out = await Promise.all([db.rpc("student_page", { p_student:studentId }), db.rpc("student_progress", { p_student:studentId })]);
+        if (!alive) return;
+        if (out[0].error) { console.error("[student page]", out[0].error); setErr(dbErrText(out[0].error)); return; }
+        if (out[1].error) console.error("[student progress]", out[1].error);
+        setData(out[0].data || {}); setProg(out[1].data || null);
+      } catch(e) { console.error("[student page]", e); if (alive) setErr("Could not load this student. Try again."); }
+    })();
+    return ()=>{ alive = false; };
+  }, [studentId]);
+  const s = (data && data.student) || null, att = (data && data.attendance) || {}, marks = (data && data.marks) || [], gaps = (data && data.gaps) || [];
+  const days = ((data && data.days) || []).slice().reverse(), hw = (data && data.homework) || [];
+  const live = gaps.filter(g=>g.status !== "closed");
+  const mScore = marks.reduce((a, m)=>a + Number(m.score), 0), mMax = marks.reduce((a, m)=>a + Number(m.max), 0);
+  const picked = days.find(d=>d.date === day);
+  return (
+    <div style={{ padding:"16px 16px 90px", display:"flex", flexDirection:"column", gap:12, fontFamily:font }}>
+      <PgBack onClick={onBack} label={backLabel} />
+      {err && <Card><div style={{ fontSize:12, color:"#C53030", fontWeight:600 }}>{err}</div></Card>}
+      {!data && !err && <Card><div style={{ fontSize:12, color:"#64748b" }}>Loading…</div></Card>}
+      {s && (
+        <Card>
+          <div style={{ fontSize:19, fontWeight:900, color:"#1e293b" }}>{s.name}</div>
+          <div style={{ fontSize:13, color:"#64748b", marginTop:2 }}>Class {s.class}-{s.section}{s.roll_number ? " · Roll " + s.roll_number : ""}{s.house ? " · " + s.house + " House" : " · no house yet"}{s.admission_number ? " · Adm. " + s.admission_number : ""}</div>
+          <div style={{ fontSize:12, color:"#475569", marginTop:8 }}>Student login: {s.has_login ? <span><b>{s.login_id}</b> · {pgAgo(s.last_sign_in)}</span> : <b style={{ color:"#C53030" }}>none</b>}</div>
+          <div style={{ fontSize:12, color:"#475569", marginTop:3 }}>Parent: {s.parent ? <span><b>{s.parent.name}</b> · {s.parent.has_login ? "login " + s.parent.login_id + " · " + pgAgo(s.parent.last_sign_in) : "no login"}</span> : <b style={{ color:"#C53030" }}>not linked</b>}</div>
+          <div style={{ display:"flex", gap:8, marginTop:12, flexWrap:"wrap" }}>
+            <PgStat value={Number(att.periods) > 0 ? progPct(att.present, att.periods) + "%" : "–"} label={Number(att.periods) > 0 ? "present, " + Number(att.present) + " of " + Number(att.periods) + " periods" : "no attendance yet"} />
+            <PgStat value={mMax > 0 ? progPct(mScore, mMax) + "%" : "–"} label={mMax > 0 ? "in exams, " + mScore + " of " + mMax : "no exam marks yet"} />
+            <PgStat value={live.length} label="topics to fix" tone={live.length ? "#C53030" : "#2F855A"} />
+            <PgStat value={Number(s.house_points || 0)} label="house points" />
+          </div>
+          {data.whole_record === false && <div style={{ fontSize:11, color:"#64748b", marginTop:8 }}>Marks and topics are shown for the subjects you teach this class.</div>}
+        </Card>)}
+      {s && (
+        <Card>
+          <Ttl>📅 Attendance, last {days.length} marked day{days.length === 1 ? "" : "s"}</Ttl>
+          {days.length === 0 && <div style={{ fontSize:12, color:"#64748b" }}>No attendance has been marked for this student yet.</div>}
+          <div style={{ display:"flex", gap:5, flexWrap:"wrap" }}>
+            {days.map(d=>{ const bad = Number(d.absent) > 0, late = Number(d.late) > 0; return (
+              <button key={d.date} onClick={()=>setDay(day === d.date ? "" : d.date)} title={d.date} style={{ width:34, height:38, borderRadius:8, cursor:"pointer", fontFamily:font, fontSize:10, fontWeight:800,
+                border:day === d.date ? "2px solid #1a1a2e" : "2px solid transparent", color:"white", background:bad ? "#C53030" : late ? "#B7791F" : "#2F855A" }}>{progDay(d.date).split(" ")[0]}</button>); })}
+          </div>
+          {picked && <div style={{ fontSize:12, color:"#1e293b", marginTop:8 }}><b>{progDay(picked.date)}</b>: present {Number(picked.present)} of {Number(picked.periods)} period(s){Number(picked.absent) ? " · absent " + Number(picked.absent) : ""}{Number(picked.late) ? " · late " + Number(picked.late) : ""}</div>}
+          {days.length > 0 && !picked && <div style={{ fontSize:11, color:"#64748b", marginTop:8 }}>Green: present all marked periods. Amber: late. Red: absent for a period. Tap a day.</div>}
+        </Card>)}
+      {s && (
+        <Card>
+          <Ttl>📝 Exams</Ttl>
+          {marks.length === 0 && <div style={{ fontSize:12, color:"#64748b" }}>No exam marks yet.</div>}
+          {marks.map((m, i)=>{ const pc = progPct(m.score, m.max), cp = progPct(m.class_score, m.class_max); return (
+            <div key={i} style={{ padding:"8px 0", borderBottom:"1px solid #f1f5f9" }}>
+              <div style={{ display:"flex", justifyContent:"space-between", gap:8, fontSize:13, color:"#1e293b" }}><b>{m.subject} · {m.exam}</b><span>{Number(m.score)} of {Number(m.max)}{pc === null ? "" : " (" + pc + "%)"}</span></div>
+              <div style={{ height:6, borderRadius:4, background:"#e2e8f0", marginTop:5, position:"relative" }}>
+                <div style={{ height:6, borderRadius:4, width:(pc || 0) + "%", background:"#2B6CB0" }} />
+                {cp !== null && <div title="class average" style={{ position:"absolute", top:-3, left:"calc(" + cp + "% - 1px)", width:2, height:12, background:"#1a1a2e" }} />}
+              </div>
+              <div style={{ fontSize:11, color:"#64748b", marginTop:3 }}>{progDay(m.date)}{cp !== null ? " · class average " + cp + "% (the dark line)" : ""}</div>
+            </div>); })}
+        </Card>)}
+      {s && prog && <ProgressCard progress={prog} />}
+      {s && (
+        <Card>
+          <Ttl>🧩 Topics to fix</Ttl>
+          {gaps.length === 0 && <div style={{ fontSize:12, color:"#64748b" }}>No learning gap has been opened for this student.</div>}
+          {gaps.map(g=>{ const st = GAP_STATUS[g.status] || GAP_STATUS.open; return (
+            <div key={g.id} style={{ padding:"8px 0", borderBottom:"1px solid #f1f5f9" }}>
+              <div style={{ display:"flex", justifyContent:"space-between", gap:8, alignItems:"flex-start" }}>
+                <div style={{ fontSize:13, fontWeight:700, color:"#1e293b" }}>{g.topic}</div><Badge text={st.label} color={st.color} bg={st.bg} />
+              </div>
+              <div style={{ fontSize:11, color:"#64748b", marginTop:2 }}>{g.subject} · Chapter {g.chapter_no}{gapCodesText(g) ? " · " + gapCodesText(g) : ""}</div>
+              <div style={{ fontSize:11, color:"#64748b", marginTop:2 }}>Practice quizzes: {Number(g.attempts)} taken, passed on {Number(g.passes)} day(s){Number(g.bank) < 3 ? " · practice questions for this topic are not ready yet" : ""}</div>
+            </div>); })}
+        </Card>)}
+      {s && (
+        <Card>
+          <Ttl>📚 Homework</Ttl>
+          {hw.length === 0 && <div style={{ fontSize:12, color:"#64748b" }}>No homework has been set for this class.</div>}
+          {hw.map((h, i)=>(
+            <div key={i} style={{ display:"flex", justifyContent:"space-between", gap:8, padding:"7px 0", borderBottom:"1px solid #f1f5f9", fontSize:12, color:"#1e293b" }}>
+              <span><b>{h.title}</b> · {h.subject || ""} · due {progDay(h.due)}</span>
+              <span style={{ fontWeight:800, color:h.status === "Not Submitted" ? "#C53030" : "#2F855A", whiteSpace:"nowrap" }}>{h.status}</span>
+            </div>))}
+        </Card>)}
+    </div>);
+}
+
+function ClassPage({ cls, section, role, onBack, onStudent, onOpenTool }) {
+  const nav = React.useContext(NavCtx);
+  const [data, setData] = useState(null);
+  const [err, setErr]   = useState("");
+  const [tab, setTab]   = useState("students");
+  const [find, setFind] = useState("");
+  useEffect(()=>{
+    let alive = true;
+    setData(null); setErr("");
+    (async ()=>{
+      try {
+        const res = await db.rpc("class_page", { p_class:cls, p_section:section });
+        if (!alive) return;
+        if (res.error) { console.error("[class page]", res.error); setErr(dbErrText(res.error)); return; }
+        setData(res.data || {});
+      } catch(e) { console.error("[class page]", e); if (alive) setErr("Could not load this class. Try again."); }
+    })();
+    return ()=>{ alive = false; };
+  }, [cls, section]);
+  const d = data || {}, students = d.students || [], today = d.today || [], exams = d.exams || [], papers = d.papers || [], subjects = d.subjects || [], hw = d.homework || [], g = d.gaps || {};
+  const present = students.reduce((a, s)=>a + Number(s.att_present), 0), periods = students.reduce((a, s)=>a + Number(s.att_periods), 0);
+  const liveGaps = Number(g.open || 0) + Number(g.practising || 0) + Number(g.ready || 0);
+  const shown = students.filter(s=>!find.trim() || String(s.name).toLowerCase().indexOf(find.trim().toLowerCase()) >= 0 || String(s.roll_number || "") === find.trim());
+  const isTeacher = role === "Teacher";
+  const tabs = [["students","Students " + students.length],["today","Today"],["exams","Exams"],["teachers","Teachers"],["homework","Homework"]];
+  return (
+    <div style={{ padding:"16px 16px 90px", display:"flex", flexDirection:"column", gap:12, fontFamily:font }}>
+      <PgBack onClick={onBack} label={isTeacher ? "My classes" : "All classes"} />
+      <div>
+        <div style={{ fontSize:20, fontWeight:900, color:"#1e293b" }}>Class {cls}-{section}</div>
+        <div style={{ fontSize:13, color:"#64748b" }}>{data ? (d.class_teacher ? "Class teacher: " + d.class_teacher : "No class teacher recorded") : ""}</div>
+      </div>
+      {err && <Card><div style={{ fontSize:12, color:"#C53030", fontWeight:600 }}>{err}</div></Card>}
+      {!data && !err && <Card><div style={{ fontSize:12, color:"#64748b" }}>Loading…</div></Card>}
+      {data && (
+        <div style={{ display:"flex", gap:8, flexWrap:"wrap" }}>
+          <PgStat value={students.length} label="students" onClick={()=>setTab("students")} />
+          <PgStat value={periods > 0 ? progPct(present, periods) + "%" : "–"} label={periods > 0 ? "present, last 30 days" : "no attendance in 30 days"} onClick={()=>setTab("today")} />
+          <PgStat value={liveGaps} label={"topics to fix" + (Number(g.ready) ? ", " + Number(g.ready) + " ready" : "")} tone={liveGaps ? "#C53030" : "#2F855A"} onClick={()=>onOpenTool("gaps", cls, section)} />
+          <PgStat value={Number(d.recordings_30 || 0)} label="recordings, 30 days" onClick={()=>onOpenTool("sakha", cls, section)} />
+        </div>)}
+      {data && isTeacher && (
+        <div style={{ display:"flex", gap:8, flexWrap:"wrap" }}>
+          {[["attend","Attendance"],["marks","Marks"],["homework","Homework"],["exams","Exams"],["gaps","Gaps"]].map(x=>(
+            <button key={x[0]} onClick={()=>onOpenTool(x[0], cls, section)} style={{ minHeight:40, padding:"6px 12px", borderRadius:20, border:"none", background:"#1a1a2e", color:"white", fontWeight:800, fontSize:12, cursor:"pointer", fontFamily:font }}>{x[1]}</button>))}
+        </div>)}
+      {data && d.whole_class === false && <div style={{ fontSize:11, color:"#64748b" }}>Exams and topics to fix are shown for the subjects you teach here.</div>}
+      {data && (
+        <div style={{ display:"flex", gap:6, overflowX:"auto", paddingBottom:2 }}>
+          {tabs.map(t=>(
+            <button key={t[0]} onClick={()=>setTab(t[0])} style={{ padding:"8px 12px", borderRadius:20, border:"none", cursor:"pointer", whiteSpace:"nowrap", background:tab === t[0] ? "#1a1a2e" : "#f1f5f9",
+              color:tab === t[0] ? "white" : "#64748b", fontWeight:700, fontSize:12, fontFamily:font }}>{t[1]}</button>))}
+        </div>)}
+
+      {data && tab === "students" && (
+        <Card>
+          <Inp label="Find a student" value={find} onChange={e=>setFind(e.target.value)} placeholder="Name or roll number" />
+          {shown.length === 0 && <div style={{ fontSize:12, color:"#64748b", marginTop:10 }}>No student matches.</div>}
+          <div style={{ marginTop:6 }}>
+            {shown.map(s=>{ const pc = progPct(s.att_present, s.att_periods); return (
+              <PgRow key={s.id} onClick={()=>onStudent(s.id)}>
+                <div style={{ fontSize:13, fontWeight:700, color:"#1e293b" }}>{s.roll_number ? s.roll_number + ". " : ""}{s.name}
+                  {s.absent_today ? <span style={{ marginLeft:6, fontSize:10, fontWeight:800, color:"#C53030", background:"#FFF5F5", padding:"2px 6px", borderRadius:6 }}>absent today</span> : null}</div>
+                <div style={{ fontSize:11, color:"#64748b", marginTop:2 }}>
+                  {pc === null ? "no attendance yet" : pc + "% present"}{Number(s.gaps_live) ? " · " + Number(s.gaps_live) + " topic(s) to fix" : ""}{Number(s.gaps_ready) ? " · " + Number(s.gaps_ready) + " ready to close" : ""}{s.house ? " · " + s.house : ""}{s.has_login ? "" : " · no login"}
+                </div>
+              </PgRow>); })}
+          </div>
+        </Card>)}
+
+      {data && tab === "today" && (
+        <Card>
+          <Ttl>Attendance today</Ttl>
+          {today.length === 0 && <div style={{ fontSize:12, color:"#C53030", fontWeight:700 }}>No period has been marked today.</div>}
+          {today.map(p=>(
+            <div key={p.period} style={{ display:"flex", justifyContent:"space-between", gap:8, padding:"8px 0", borderBottom:"1px solid #f1f5f9", fontSize:13, color:"#1e293b" }}>
+              <b>Period {p.period}</b><span>{Number(p.present)} present · <span style={{ color:Number(p.absent) ? "#C53030" : "#64748b", fontWeight:700 }}>{Number(p.absent)} absent</span>{Number(p.late) ? " · " + Number(p.late) + " late" : ""}</span>
+            </div>))}
+          {students.filter(s=>s.absent_today).length > 0 && (
+            <div style={{ marginTop:10 }}>
+              <div style={{ fontSize:12, fontWeight:800, color:"#1e293b" }}>Absent for a period today</div>
+              {students.filter(s=>s.absent_today).map(s=>(<PgRow key={s.id} onClick={()=>onStudent(s.id)}><span style={{ fontSize:13, color:"#1e293b" }}>{s.name}</span></PgRow>))}
+            </div>)}
+        </Card>)}
+
+      {data && tab === "exams" && (
+        <Card>
+          <Ttl>Exam results</Ttl>
+          {exams.length === 0 && <div style={{ fontSize:12, color:"#64748b" }}>No exam marks have been entered for this class.</div>}
+          {exams.map((x, i)=>{ const pc = progPct(x.score, x.max); return (
+            <div key={i} style={{ padding:"8px 0", borderBottom:"1px solid #f1f5f9" }}>
+              <div style={{ display:"flex", justifyContent:"space-between", gap:8, fontSize:13, color:"#1e293b" }}><b>{x.subject} · {x.exam}</b><span>class average {pc === null ? "–" : pc + "%"}</span></div>
+              <div style={{ height:6, borderRadius:4, background:"#e2e8f0", marginTop:5 }}><div style={{ height:6, borderRadius:4, width:(pc || 0) + "%", background:"#2B6CB0" }} /></div>
+              <div style={{ fontSize:11, color:"#64748b", marginTop:3 }}>{progDay(x.date)} · {Number(x.students)} student(s) marked · {Number(x.score)} of {Number(x.max)} marks in all</div>
+            </div>); })}
+          <div style={{ fontSize:12, fontWeight:800, color:"#1e293b", margin:"12px 0 4px" }}>Exam papers</div>
+          {papers.length === 0 && <div style={{ fontSize:12, color:"#64748b" }}>No exam paper has been set up for this class.</div>}
+          {papers.map(p=>(
+            <PgRow key={p.id} onClick={()=>onOpenTool("exams", cls, section)}>
+              <div style={{ fontSize:13, fontWeight:700, color:"#1e293b" }}>{p.title}</div>
+              <div style={{ fontSize:11, color:"#64748b", marginTop:2 }}>{p.subject} · {p.exam} · {progDay(p.date)} · {p.status === "draft" ? "draft" : p.approval === "waiting" ? "waiting for approval" : pgOf(p.marked, students.length) + " sheets marked"}</div>
+            </PgRow>))}
+        </Card>)}
+
+      {data && tab === "teachers" && (
+        <Card>
+          <Ttl>Who teaches what</Ttl>
+          <div style={{ fontSize:13, color:"#1e293b", marginBottom:6 }}>Class teacher: <b>{d.class_teacher || "not recorded"}</b></div>
+          {subjects.map(sb=>(
+            <div key={sb.subject_id} style={{ display:"flex", justifyContent:"space-between", gap:8, padding:"7px 0", borderBottom:"1px solid #f1f5f9", fontSize:13, color:"#1e293b" }}>
+              <span>{sb.subject}</span><b style={{ color:sb.teacher ? "#1e293b" : "#C53030" }}>{sb.teacher || "No teacher"}</b>
+            </div>))}
+          {!isTeacher && <div style={{ marginTop:10 }}><Btn onClick={()=>nav.goTab("staff")} bg="#475569">Change this in Staff</Btn></div>}
+        </Card>)}
+
+      {data && tab === "homework" && (
+        <Card>
+          <Ttl>Homework, latest first</Ttl>
+          {hw.length === 0 && <div style={{ fontSize:12, color:"#64748b" }}>No homework has been set for this class.</div>}
+          {hw.map((h, i)=>(
+            <div key={i} style={{ padding:"8px 0", borderBottom:"1px solid #f1f5f9" }}>
+              <div style={{ fontSize:13, fontWeight:700, color:"#1e293b" }}>{h.title}</div>
+              <div style={{ fontSize:11, color:"#64748b", marginTop:2 }}>{h.subject || ""} · due {progDay(h.due)} · handed in {pgOf(h.done, h.total)}</div>
+            </div>))}
+        </Card>)}
+    </div>);
+}
+
+function SchoolScreen({ role, jump, onOpenTool }) {
+  const [stack, setStack] = useState([]);       // [{ kind:"class", cls, section } | { kind:"student", id }]
+  const [list, setList]   = useState(null);
+  const [err, setErr]     = useState("");
+  const [tick, setTick]   = useState(0);
+  const isTeacher = role === "Teacher";
+  useEffect(()=>{
+    if (!jump || !jump.kind) return;
+    setStack(jump.kind === "student" ? [{ kind:"student", id:jump.id }] : [{ kind:"class", cls:jump.cls, section:jump.section }]);
+  }, [jump && jump.n]);
+  useEffect(()=>{
+    let alive = true;
+    (async ()=>{
+      try {
+        const res = await db.rpc("school_classes");
+        if (!alive) return;
+        if (res.error) { console.error("[school classes]", res.error); setErr(dbErrText(res.error)); return; }
+        setErr(""); setList(res.data || []);
+      } catch(e) { console.error("[school classes]", e); if (alive) setErr("Could not load the classes. Try again."); }
+    })();
+    return ()=>{ alive = false; };
+  }, [tick]);
+  const top = stack[stack.length - 1];
+  const push = (v)=>setStack(s=>s.concat([v])), pop = ()=>setStack(s=>s.slice(0, -1));
+  if (top && top.kind === "student") return <StudentPage studentId={top.id} onBack={pop} backLabel={stack.length > 1 ? "Class" : "Back"} />;
+  if (top && top.kind === "class") return <ClassPage cls={top.cls} section={top.section} role={role} onBack={pop} onStudent={(id)=>push({ kind:"student", id })} onOpenTool={onOpenTool} />;
+  const rows = list || [], total = rows.reduce((a, c)=>a + Number(c.students), 0), unmarked = rows.filter(c=>Number(c.periods_today) === 0).length;
+  return (
+    <div style={{ padding:"16px 16px 90px", display:"flex", flexDirection:"column", gap:12, fontFamily:font }}>
+      <div>
+        <div style={{ fontSize:20, fontWeight:900, color:"#1e293b" }}>{isTeacher ? "My classes" : "School"}</div>
+        <div style={{ fontSize:13, color:"#64748b" }}>{list ? rows.length + " class" + (rows.length === 1 ? "" : "es") + " · " + total + " students · " + (unmarked ? unmarked + " with no attendance yet today" : "attendance started in every class today") : ""}</div>
+      </div>
+      {err && <Card><div style={{ fontSize:12, color:"#C53030", fontWeight:600, marginBottom:10 }}>{err}</div><Btn onClick={()=>setTick(t=>t + 1)}>Try again</Btn></Card>}
+      {!list && !err && <Card><div style={{ fontSize:12, color:"#64748b" }}>Loading…</div></Card>}
+      {!isTeacher && (
+        <Card>
+          <Ttl>School tools</Ttl>
+          <div style={{ display:"grid", gridTemplateColumns:"repeat(auto-fill, minmax(96px, 1fr))", gap:8 }}>
+            {SCHOOL_TOOLS.map(t=>(
+              <button key={t[0]} onClick={()=>onOpenTool(t[0], null, null)} style={{ minHeight:64, borderRadius:12, border:"1.5px solid #e2e8f0", background:"white", cursor:"pointer", fontFamily:font, fontSize:11, fontWeight:800, color:"#1e293b" }}>
+                <div style={{ fontSize:20 }}>{t[1]}</div>{t[2]}
+              </button>))}
+          </div>
+        </Card>)}
+      {list && rows.length === 0 && <Card><div style={{ fontSize:12, color:"#64748b" }}>No class is linked to this login.</div></Card>}
+      <div style={{ display:"grid", gridTemplateColumns:"repeat(auto-fill, minmax(158px, 1fr))", gap:10 }}>
+        {rows.map(c=>{ const pc = progPct(c.att_present, c.att_periods), none = Number(c.periods_today) === 0; return (
+          <button key={c.class + "-" + c.section} onClick={()=>push({ kind:"class", cls:c.class, section:c.section })} style={{ textAlign:"left", padding:12, borderRadius:14, border:"1.5px solid #e2e8f0", background:"white", cursor:"pointer", fontFamily:font }}>
+            <div style={{ display:"flex", justifyContent:"space-between", alignItems:"baseline" }}>
+              <span style={{ fontSize:17, fontWeight:900, color:"#1e293b" }}>{c.class}-{c.section}</span><span style={{ fontSize:11, color:"#64748b", fontWeight:700 }}>{Number(c.students)} students</span>
+            </div>
+            <div style={{ fontSize:11, color:"#64748b", marginTop:2, whiteSpace:"nowrap", overflow:"hidden", textOverflow:"ellipsis" }}>{c.class_teacher || "No class teacher"}</div>
+            <div style={{ fontSize:11, fontWeight:800, marginTop:8, color:none ? "#C53030" : "#2F855A" }}>{none ? "No attendance yet today" : Number(c.periods_today) + " period(s) marked · " + Number(c.absent_today) + " absent"}</div>
+            <div style={{ fontSize:11, color:"#475569", marginTop:3 }}>{pc === null ? "No attendance in 30 days" : pc + "% present in 30 days"}</div>
+            <div style={{ fontSize:11, color:Number(c.gaps_live) ? "#C53030" : "#475569", marginTop:3 }}>{Number(c.gaps_live)} topic(s) to fix{Number(c.gaps_ready) ? " · " + Number(c.gaps_ready) + " ready" : ""}</div>
+          </button>); })}
+      </div>
+    </div>);
+}
+
 // ─── Analytics — Stage 19: teacher analytics, student analytics, school view ───
 // Every percentage is shown with its two counts. Students are listed by roll number, never ranked.
 function anPct(done, total) { return Number(total) > 0 ? Math.round(100 * Number(done) / Number(total)) : null; }
@@ -7294,7 +7660,7 @@ function buildSyllabus(rows) {
 // for a different syllabus and have been removed.
 const MOCK_QUESTIONS = {};
 
-function StudyScreen({ student }) {
+function StudyScreen() {
   const [subject, setSubject]       = useState(null);
   const [secIdx,  setSecIdx]        = useState(0);
   const [chapter, setChapter]       = useState(null);
@@ -7561,7 +7927,8 @@ function StudyScreen({ student }) {
         <div style={{display:"flex",flexDirection:"column",gap:12}}>
           {qs.length===0&&(
             <Card style={{textAlign:"center",padding:24}}>
-              <div style={{fontSize:13,color:"#94a3b8"}}>Quiz questions coming soon for this subject!</div>
+              <div style={{fontSize:14,fontWeight:800,color:"#1e293b"}}>Practice quizzes start from your exam results</div>
+              <div style={{fontSize:12,color:"#64748b",marginTop:6,lineHeight:1.5}}>After a teacher marks an exam, each topic where marks were lost appears on the Home screen under "Topics to fix", with a short quiz made for that mistake. There is no separate chapter quiz here.</div>
             </Card>
           )}
           {qs.length>0&&quizDone&&(
@@ -7707,9 +8074,6 @@ function App() {
   const assignment = assignments[asgIdx] || null;       // the one being worked on (null for Principal)
   const setAssignment = (list) => { setAssignments(list || []); setAsgIdx(0); };
   const [activeTab, setActiveTab]     = useState("home");
-  const [students, setStudents]       = useState(INITIAL_STUDENTS);
-  const [housePoints, setHousePoints] = useState(INITIAL_HOUSE_POINTS);
-  const [events, setEvents]           = useState(INITIAL_EVENTS);
   const [sessionLoading, setSessionLoading] = useState(true);
   const [pwdOpen, setPwdOpen] = useState(false);
   // Stage 14: Today (teacher) and Needs attention (principal) are the home screens; the older tabs
@@ -7727,6 +8091,13 @@ function App() {
     if (id === activeTab) return;
     if (activeTab === "tools" && toolsGuardRef.current) toolsGuardRef.current(()=>setActiveTab(id));
     else setActiveTab(id);
+  };
+  // Stage 21: class pages and student pages. Any screen can jump to one.
+  const [jump, setJump] = useState({ n:0 });
+  const nav = {
+    goTab,
+    openClass:(cls, section)=>{ setJump(j=>({ kind:"class", cls:String(cls), section:String(section), n:j.n + 1 })); goTab("classes"); },
+    openStudent:(id)=>{ setJump(j=>({ kind:"student", id, n:j.n + 1 })); goTab("classes"); },
   };
   // No internet: say so at the top instead of letting each screen fail in its own way.
   const [online, setOnline] = useState(typeof navigator === "undefined" || navigator.onLine !== false);
@@ -7847,21 +8218,22 @@ function App() {
     ],
     Teacher: [
       {id:"home",   icon:"☀️", label:"Today"},
+      {id:"classes", icon:"👥", label:"Classes"},
       {id:"tools",  icon:"🧰", label:"All tools"},
       {id:"analytics", icon:"📊", label:"Analytics"},
     ],
-    // STAGE 2: Principal shares AdminPanel with Teacher (unscoped via
-    // assignment=null). Stage 4 will add a dedicated Principal view
-    // with school-wide dashboards.
+    // The principal's School tab is the class pages; the school tools open from there.
     Principal: [
       {id:"home",   icon:"🔔", label:"Attention"},
-      {id:"tools",  icon:"🏫", label:"School"},
+      {id:"classes", icon:"🏫", label:"School"},
       {id:"analytics", icon:"📊", label:"Analytics"},
       {id:"staff",  icon:"👩‍🏫", label:"Staff"},
     ],
   };
 
   const tabs = tabConfig[role];
+  // the principal's school tools have no tab of their own; they belong to School
+  const tabOn = (id) => activeTab === id || (role === "Principal" && activeTab === "tools" && id === "classes");
 
   const roleLabels = {
     Student:   "👤 Student View",
@@ -7874,22 +8246,21 @@ function App() {
     if (role==="Student") {
       if (activeTab==="home")   return <StudentHome />;
       if (activeTab==="houses") return <StudentHouses />;
-      if (activeTab==="learn")  return <StudyScreen student={students[0]} />;
+      if (activeTab==="learn")  return <StudyScreen />;
       if (activeTab==="events") return <StudentEvents />;
     }
     if (role==="Parent") {
       if (activeTab==="home")   return <ParentHome />;
-      if (activeTab==="learn")  return <StudyScreen student={students[0]} />;
+      if (activeTab==="learn")  return <StudyScreen />;
       if (activeTab==="events") return <ParentEvents />;
     }
     if (role==="Teacher" || role==="Principal") {
       if (activeTab==="home") return role==="Teacher" ? <TeacherToday onOpenTool={openTool} /> : <PrincipalToday onOpenTool={openTool} />;
       if (activeTab==="analytics") return <AnalyticsScreen role={role} assignments={assignments} />;
       if (role==="Principal" && activeTab==="staff") return <StaffScreen />;
+      if (activeTab==="classes") return <SchoolScreen role={role} jump={jump} onOpenTool={openTool} />;
       return <AdminPanel key={"tools-" + toolJump.n} initialTab={toolJump.tab} navGuardRef={toolsGuardRef}
-        students={students} setStudents={setStudents}
-        housePoints={housePoints} setHousePoints={setHousePoints}
-        events={events} setEvents={setEvents}
+        onBack={role==="Principal" ? ()=>goTab("classes") : null}
         assignment={assignment} assignments={assignments} asgIdx={asgIdx}
         onPickAssignment={setAsgIdx} role={role} />;
     }
@@ -7953,7 +8324,7 @@ function App() {
           fontWeight:700, fontSize:11, cursor:"pointer", fontFamily:font }}>Logout</button>
       </div>
 
-      {renderContent()}
+      <NavCtx.Provider value={nav}>{renderContent()}</NavCtx.Provider>
       {pwdOpen && <ChangePassword onClose={()=>setPwdOpen(false)} />}
 
       {/* Bottom nav */}
@@ -7964,9 +8335,9 @@ function App() {
           <button key={t.id} onClick={()=>goTab(t.id)} style={{ flex:1, padding:"10px 0 8px",
             border:"none", background:"transparent", cursor:"pointer",
             display:"flex", flexDirection:"column", alignItems:"center", gap:2, fontFamily:font,
-            borderTop:activeTab===t.id?"2.5px solid #1a1a2e":"2.5px solid transparent" }}>
+            borderTop:tabOn(t.id)?"2.5px solid #1a1a2e":"2.5px solid transparent" }}>
             <span style={{ fontSize:20 }}>{t.icon}</span>
-            <span style={{ fontSize:9, fontWeight:700, color:activeTab===t.id?"#1a1a2e":"#94a3b8" }}>{t.label}</span>
+            <span style={{ fontSize:9, fontWeight:700, color:tabOn(t.id)?"#1a1a2e":"#94a3b8" }}>{t.label}</span>
           </button>
         ))}
       </div>

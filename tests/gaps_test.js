@@ -8,7 +8,7 @@ const ui=src.slice(src.indexOf('const font '), src.indexOf('// ─── Login')
 const err=src.slice(src.indexOf('function dbErrText'), src.indexOf('const REQ_STATUS'));
 const fmt=src.slice(src.indexOf('function examFmtDate'), src.indexOf('function examTotal'));
 const fam=src.slice(src.indexOf('// ─── Learning gaps and practice'), src.indexOf('// ─── Houses and events'));
-const staff=src.slice(src.indexOf('// ─── Learning gaps (staff)'), src.indexOf('function AdminPanel({ students'));
+const staff=src.slice(src.indexOf('// ─── Learning gaps (staff)'), src.indexOf('function AdminPanel({ assignment'));
 const code=babel.transformSync('const HOUSES={};\n'+ui+err+fmt+fam+staff+'\nmodule.exports={FamilyGaps,GapsTab};',{presets:[['@babel/preset-react',{runtime:'classic'}]]}).code;
 function load(db){ const mod={exports:{}}; new Function('React','ReactDOM','useState','useRef','useEffect','db','module','window','document','setTimeout','clearTimeout',code)(React,ReactDOM,React.useState,React.useRef,React.useEffect,db,mod,dom.window,document,setTimeout,clearTimeout); return mod.exports; }
 function makeDb(rpc){ const calls=[]; return { calls, rpc:(n,a)=>{ calls.push([n,a]); const r=rpc[n]?rpc[n](a):null; return Promise.resolve(r&&r.__err?{data:null,error:r.__err}:{data:r,error:null}); } }; }

@@ -9,7 +9,7 @@ const src=html.match(/<script type="text\/babel">([\s\S]*?)<\/script>/)[1];
 // Take only the shared UI helpers and the Sakha block, so the test does not boot the whole app.
 const ui=src.slice(src.indexOf('const font '), src.indexOf('// ─── Login'));
 const err=src.slice(src.indexOf('function dbErrText'), src.indexOf('const REQ_STATUS'));
-const sakha=src.slice(src.indexOf('// ─── Sakha — Stage 8'), src.indexOf('function AdminPanel({ students'));
+const sakha=src.slice(src.indexOf('// ─── Sakha — Stage 8'), src.indexOf('function AdminPanel({ assignment'));
 const code=babel.transformSync('const HOUSES={};\n'+ui+err+sakha+'\nmodule.exports={SakhaTab};',{presets:[['@babel/preset-react',{runtime:'classic'}]]}).code;
 
 function makeDb(state){
