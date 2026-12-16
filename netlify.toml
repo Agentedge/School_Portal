@@ -1,0 +1,9 @@
+# The old Netlify site still builds from this repo. Publish the app page only, never the rest of the repo.
+[build]
+  command = "rm -rf _site && mkdir _site && cp index.html _site/index.html"
+  publish = "_site"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
