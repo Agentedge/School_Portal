@@ -71,8 +71,8 @@ const kid=(o)=>Object.assign({student_id:'s1',name:'Asha Rao',class:'9',section:
   const over=(role,totals,house)=>({role,house_totals:totals,children:[kid({house})]});
   db={ rpc:(n)=>Promise.resolve({data:n==='family_week'?week:n==='family_exam_feedback'?{}:over('Student',[{house:'Green',points:40},{house:'Blue',points:28},{house:'Red',points:28}],'Blue'),error:null}) };
   el=await mount(db,'StudentHome'); t=el.textContent;
-  for (const x of ['📩 Today','Attendance: absent in period 3. Present in 6 of 7.','• Mathematics: Exercise 3.2 (due Fri 11 Dec)','This week · 7 to 12 Dec 2026','Present in 12 of 21 periods marked','Homework: 2 of 3 handed in',
-    'Mathematics · Class Test: 18 / 25','House points earned: +5','Class recordings to listen to: 2','Share this week\'s report','🏁 House race','Blue · your house','Your house is 2nd, 12 points behind Green.'])
+  for (const x of ['Today','Attendance: absent in period 3. Present in 6 of 7.','• Mathematics: Exercise 3.2 (due Fri 11 Dec)','This week · 7 to 12 Dec 2026','Present in 12 of 21 periods marked','Homework: 2 of 3 handed in',
+    'Mathematics · Class Test: 18 / 25','House points earned: +5','Class recordings to listen to: 2','Share this week\'s report','House race','Blue · your house','Your house is 2nd, 12 points behind Green.'])
     assert.ok(t.includes(x),'missing: '+x+'\n'+t);
   assert.ok(!t.includes('Other Child') && !t.includes("St. Stephen's School · Wed 9 Dec") && !t.includes('It will also come on WhatsApp'),'own record only; header lines dropped; the WhatsApp note is for parents');
   assert.ok(t.indexOf('Yellow')>t.indexOf('Red'),'a house with no points is still listed, last');
@@ -92,7 +92,7 @@ const kid=(o)=>Object.assign({student_id:'s1',name:'Asha Rao',class:'9',section:
   const txt=[...doc.getElementsByTagName('text')].map(x=>x.textContent);
   for (const x of ["St. Stephen's School",'Weekly report · 7 to 12 Dec 2026','Asha <Rao> & "Co"','Class 9A · Blue House','Present in 12 of 21 periods marked','Homework: 2 of 3 handed in','Mathematics · Class Test: 18 / 25','House points earned: +5'])
     assert.ok(txt.includes(x),'picture is missing: '+x+'\n'+txt.join('|'));
-  assert.deepEqual([...doc.getElementsByTagName('circle')].map(c=>c.getAttribute('fill')),['#38A169','#D69E2E','#E53E3E','#CBD5E0','#CBD5E0','#CBD5E0']);
+  assert.deepEqual([...doc.getElementsByTagName('circle')].map(c=>c.getAttribute('fill')),['#0A2463','#3D5FB8','#111111','#A9B4CC','#A9B4CC','#A9B4CC']);
   console.log('6 ok  today card, week report card (and its picture), house race');
   process.exit(0);
 })().catch(e=>{ console.error('FAILED',e); process.exit(1); });

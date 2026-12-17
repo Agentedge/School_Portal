@@ -21,7 +21,7 @@ const byLabel=(el,l,tag)=>[...el.querySelectorAll('label')].filter(x=>x.textCont
 (async()=>{
   const empty={totals:['Red','Blue','Green','Yellow'].map(h=>({house:h,points:0})),top_students:[],recent:[]};
   let v=await mount(mk({house_board:()=>empty}),'StudentHouses');
-  assert.ok(v.el.textContent.includes('No house points have been awarded yet') && !v.el.textContent.includes('1842') && !v.el.textContent.includes('🥇'));
+  assert.ok(v.el.textContent.includes('No house points have been awarded yet') && !v.el.textContent.includes('1842') && !v.el.textContent.includes('1. '));
   v=await mount(mk({house_board:()=>({totals:[{house:'Red',points:20},{house:'Blue',points:3},{house:'Green',points:27},{house:'Yellow',points:0}],
     top_students:[{name:'Asha Rao',class:'9',section:'A',house:'Green',points:7}],recent:[{house:'Red',points:20,reason:'Won the relay',category:'Sports',date:'2026-12-08',student:null}]})}),'StudentHouses');
   let t=v.el.textContent; assert.ok(t.indexOf('Green') < t.indexOf('Red') && t.includes('1. Asha Rao · 9A · Green') && t.includes('+20 Red') && t.includes('Won the relay · Sports · 8 Dec 2026'));
