@@ -491,7 +491,7 @@ function LoginScreen({ onLogin }) {
 
           <button type="submit" disabled={loading}
             style={{ minHeight:56, borderRadius:8, border:"none", cursor:loading?"not-allowed":"pointer",
-              background:UI.navy, color:"white", fontSize:17, fontWeight:700, fontFamily:fontHead,
+              background:UI.navy, color:"white", fontSize:17, fontWeight:800, fontFamily:font,
               display:"flex", alignItems:"center", justifyContent:"center", gap:10, opacity:loading?0.7:1 }}>
             {loading ? "Signing in…" : "Sign in"}{!loading && <Ic n="arrow" w={2.4} />}
           </button>
