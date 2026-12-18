@@ -36,7 +36,23 @@ const period=(o)=>Object.assign({period:2,class:'9',section:'B',subject_id:'soc'
   let a=await boot('Teacher',{teacher_today:()=>({date:'2026-12-09',weekday:3,max_period:7,timetable_slots:3,to_review:0,periods:[period({})],classes:[{class:'9',section:'A',students:25,periods_marked:[]},{class:'9',section:'B',students:20,periods_marked:[]}]})});
   assert.deepEqual(a.crashed(),[]); let t=a.el.textContent;
   assert.ok(t.includes('Today') && t.includes('Period 2') && t.includes('Class 9-B') && t.includes('Mark attendance') && !t.includes('your classes'),t.slice(0,400));
-  assert.deepEqual(a.nav(),['Today','Classes','All tools','Analytics']);
+  assert.deepEqual(a.nav(),['Today','Classes','Ask','All tools','Analytics']);
+  // Ask: a teacher types a question, the service is called once with her question and the last turns, the answer is shown.
+  const asked=[], invoke0=a.db.functions.invoke; a.db.functions.invoke=(fn,o)=>{ asked.push([fn,o.body]); return Promise.resolve({data:asked.length===1?{heard:'How many are absent in 9 B today',language:'en',answer:'Two students are absent in 9 B today.'}:{error:'Ask is busy. Try again in a minute.'},error:null}); };
+  await a.click('Ask',true); let at=a.el.textContent; assert.deepEqual(a.crashed(),[]);
+  assert.ok(at.includes('Speak in Telugu, Hindi or English') && at.includes('Use it where students cannot hear') && at.includes('Tap, ask, then tap again'),at.slice(0,300));
+  // this file loads the page tools before a browser window exists, so a typed key cannot be faked; the box's own change handler is called instead
+  const askType=async(v)=>{ const i=a.el.querySelector('#ask-typed'); const k=Object.keys(i).find(x=>x.startsWith('__reactProps')); await act(async()=>{ i[k].onChange({ target:{ value:v } }); }); };
+  const askSend=async()=>{ await act(async()=>{ a.el.querySelector('[data-ask="send"]').dispatchEvent(new a.dom.window.MouseEvent('click',{bubbles:true})); }); await act(async()=>{ await new Promise(r=>setTimeout(r,60)); }); };
+  assert.ok(a.el.querySelector('[data-ask="send"]').disabled,'nothing to send yet');
+  await askType('How many are absent in 9B today?'); await askSend(); at=a.el.textContent;
+  assert.equal(asked.length,1); assert.equal(asked[0][0],'teacher-ai'); assert.deepEqual(asked[0][1],{history:[],text:'How many are absent in 9B today?'});
+  assert.ok(at.includes('Two students are absent in 9 B today.') && at.includes('How many are absent in 9 B today') && at.includes('Hear again'),at.slice(0,500));
+  await askType('And in 9A?'); await askSend(); at=a.el.textContent;
+  assert.deepEqual(asked[1][1].history,[{role:'user',content:'How many are absent in 9 B today'},{role:'assistant',content:'Two students are absent in 9 B today.'}]);
+  assert.ok(at.includes('Ask is busy. Try again in a minute.'),'a refusal from the service is shown as it is'); assert.deepEqual(a.crashed(),[]);
+  a.db.functions.invoke=invoke0; await a.click('Today',true); assert.ok(a.el.textContent.includes('Mark attendance'));
+  console.log('2b ok  teacher: Ask sends the typed question once, shows what was heard and the answer, and shows a refusal');
   // the homework shortcut opens the tools on Class 9-B with the Homework tab chosen
   await a.click('Homework',true); t=a.el.textContent; assert.deepEqual(a.crashed(),[]);
   assert.ok(t.includes('your classes') && !t.includes('Mark attendance'));
@@ -103,6 +119,7 @@ const period=(o)=>Object.assign({period:2,class:'9',section:'B',subject_id:'soc'
   assert.deepEqual(a.crashed(),[]); assert.ok(a.el.textContent.includes('No student record linked yet')); assert.deepEqual(a.nav(),['Home','Houses','Study','Events']);
   a=await boot('Parent',{family_overview:()=>({role:'Parent',house_totals:[],children:[]})});
   assert.deepEqual(a.crashed(),[]); assert.ok(a.el.textContent.includes('No child linked yet')); assert.deepEqual(a.nav(),['My Child','Study','Events']);
+  a=await boot('Principal',{}); assert.ok(!a.nav().includes('Ask'),'Ask is for teachers only');
   a=await boot('Admin_team',{});
   assert.deepEqual(a.crashed(),[]); assert.ok(a.el.textContent.includes('This login is for the school office'));
   console.log('3 ok  student, parent and office logins open as before');
