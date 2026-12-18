@@ -764,6 +764,7 @@ function FamilyHome({ role }) {
       <FamilyWeek wk={week} role={role} child={((week && week.children) || []).find(c=>c.student_id === s.student_id)} />
       <FamilyGaps studentId={s.student_id} role={role} />
       <FamilyProgress studentId={s.student_id} />
+      <FamilyLinks studentId={s.student_id} />
       {role === "Student" && <FamilyHouseRace totals={data.house_totals} house={s.house} />}
 
       <Card>
@@ -1142,6 +1143,86 @@ function FamilyProgress({ studentId }) {
   }, [studentId]);
   if (!data || (!(data.topics || []).length && !(data.exams || []).length)) return null;
   return <ProgressCard progress={data} />;
+}
+
+// ─── Stage 23: the journey, lessons missed, the re-teach link, and Ask (the teacher's voice assistant) ───
+// One line per class and year. Nothing is removed when a student moves up.
+function reteachText(rt) {
+  if (!rt) return "";
+  if (!Number(rt.times)) return "Not taught again since the mistake";
+  return "Taught again on " + progDay(rt.last_on) + (rt.present === "yes" ? " · the student was present" : rt.present === "no" ? " · the student was absent" : " · attendance was not marked that day");
+}
+function JourneyCard({ journey }) {
+  const rows = journey || [];
+  if (rows.length === 0) return null;
+  return (
+    <Card>
+      <Ttl>Journey, class by class</Ttl>
+      {rows.map((y, i)=>{
+        const sc = (y.marks || []).reduce((a, m)=>a + Number(m.score), 0), mx = (y.marks || []).reduce((a, m)=>a + Number(m.max), 0);
+        const opened = Number(y.gaps_opened), fixed = Number(y.gaps_fixed), open = Number(y.gaps_open), carried = Number(y.carried_in);
+        const att = y.attendance || {};
+        return (
+          <div key={i} data-journey={y.class} style={{ padding:"10px 0", borderBottom:i < rows.length - 1 ? "1px solid " + UI.pale : "none" }}>
+            <div style={{ display:"flex", justifyContent:"space-between", gap:8, alignItems:"baseline" }}>
+              <div style={{ fontSize:16, fontWeight:700, fontFamily:fontHead, color:UI.ink }}>Class {y.class}{y.section || ""}{y.year ? " · " + y.year : ""}</div>
+              {y.current && <Badge text="Now" />}
+            </div>
+            <div style={{ fontSize:13, color:UI.ink, marginTop:4 }}>
+              Topics to fix: {opened} opened, {fixed} fixed, <b>{open} still open</b>{carried ? " · " + carried + " came from an earlier class" : ""}
+            </div>
+            {opened > 0 && (
+              <div role="img" aria-label={fixed + " of " + opened + " fixed"} style={{ height:8, borderRadius:4, background:UI.soft, marginTop:6 }}>
+                <div style={{ height:8, borderRadius:4, width:Math.round(100 * fixed / opened) + "%", background:UI.navy }} />
+              </div>)}
+            <div style={{ fontSize:13, color:UI.sub, marginTop:6 }}>
+              {mx > 0 ? "Exams: " + sc + " of " + mx + " (" + progPct(sc, mx) + "%)" : "No exam marks yet"}
+              {Number(att.periods) > 0 ? " · Present " + Number(att.present) + " of " + Number(att.periods) + " periods (" + progPct(att.present, att.periods) + "%)" : ""}
+            </div>
+            {(y.marks || []).length > 1 && (
+              <div style={{ fontSize:12, color:UI.sub, marginTop:3 }}>{y.marks.map(m=>m.subject + " " + progPct(m.score, m.max) + "%").join(" · ")}</div>)}
+          </div>);
+      })}
+      {rows.length === 1 && <div style={{ fontSize:12, color:UI.sub, marginTop:8 }}>Each class adds a line here. Nothing is removed when the student moves up.</div>}
+    </Card>);
+}
+function MissedCard({ missed, family }) {
+  const rows = missed || [];
+  if (rows.length === 0) return null;
+  return (
+    <Card>
+      <Ttl>Lessons missed</Ttl>
+      <div style={{ fontSize:13, color:UI.sub, marginBottom:8 }}>
+        Topics taught on a day {family ? "of absence" : "the student was absent"}, and not attended since.{family ? " The class recording is under Class recordings." : ""}
+      </div>
+      {rows.map((m, i)=>(
+        <div key={i} style={{ padding:"7px 0", borderBottom:i < rows.length - 1 ? "1px solid " + UI.pale : "none" }}>
+          <div style={{ fontSize:14, fontWeight:700, color:UI.ink }}>{m.topic}</div>
+          <div style={{ fontSize:12, color:UI.sub, marginTop:2 }}>{m.subject}{m.chapter_no ? " · Chapter " + m.chapter_no : ""} · taught on {progDay(m.missed_on)}</div>
+        </div>))}
+    </Card>);
+}
+function FamilyLinks({ studentId }) {
+  const [data, setData] = useState(null);
+  useEffect(()=>{
+    let alive = true;
+    (async ()=>{
+      try {
+        const res = await db.rpc("family_links");
+        if (!alive) return;
+        if (res.error) { console.error("[family links]", res.error); return; }
+        setData((res.data && res.data.children) || {});
+      } catch(e) { console.error("[family links]", e); }
+    })();
+    return ()=>{ alive = false; };
+  }, [studentId]);
+  const mine = data && data[studentId];
+  if (!mine) return null;
+  return (
+    <React.Fragment>
+      <MissedCard missed={mine.missed} family={true} />
+      <JourneyCard journey={mine.journey} />
+    </React.Fragment>);
 }
 
 // ─── Houses and events — Stage 12: saved in the database, same for everyone ───
@@ -5879,10 +5960,17 @@ function GapsTab({ assignment, role, showToast }) {
   const [tick, setTick]   = useState(0);
   const [act, setAct]     = useState(null);     // { id, action, reason }
   const [busy, setBusy]   = useState(false);
+  const [carried, setCarried] = useState([]);
   useEffect(()=>{ if (assignment) setCs(assignment.class + "|" + assignment.section); }, [assignment && assignment.class, assignment && assignment.section]);
   useEffect(()=>{
     if (!isPrincipal) return;
     let alive = true;
+    (async ()=>{
+      try {
+        const cr = await db.rpc("gaps_carried");
+        if (alive && !cr.error) setCarried(cr.data || []); else if (cr.error) console.error("[gaps carried]", cr.error);
+      } catch(e) { console.error("[gaps carried]", e); }
+    })();
     (async ()=>{
       try {
         const res = await db.rpc("staff_class_sections");
@@ -5941,7 +6029,24 @@ function GapsTab({ assignment, role, showToast }) {
               <button key={k} onClick={()=>setFilter(k)} style={{ padding:"7px 10px", borderRadius:14, fontSize:13, fontWeight:800, cursor:"pointer", fontFamily:font,
                 border:"1.5px solid " + (shown === k ? GAP_STATUS[k].color : "#D6DEF5"), background:shown === k ? GAP_STATUS[k].bg : "white", color:GAP_STATUS[k].color }}>{GAP_STATUS[k].label} · {count(k)}</button>))}
           </div>)}
+        {data && data.reteach_summary && gaps.length > 0 && (
+          <div data-reteach-summary="1" style={{ marginTop:12, paddingTop:10, borderTop:"1px solid #D6DEF5", fontSize:13, color:"#111111", lineHeight:1.6 }}>
+            <b>Taught again?</b> Of the gaps still open: <b>{Number(data.reteach_summary.not_retaught)}</b> on topics not taught again since the mistake
+            · <b>{Number(data.reteach_summary.retaught_open)}</b> taught again and still open
+            {Number(data.reteach_summary.absent_when_retaught) ? " (" + Number(data.reteach_summary.absent_when_retaught) + " where the student was absent that day)" : ""}.
+            Fixed after being taught again: <b>{Number(data.reteach_summary.retaught_fixed)}</b>.
+            <div style={{ fontSize:12, color:"#4A5065" }}>Counted from confirmed class recordings only. A period that was not recorded is not known.</div>
+          </div>)}
       </Card>
+      {isPrincipal && carried.length > 0 && (
+        <Card>
+          <Ttl>Gaps carried up from an earlier class</Ttl>
+          {carried.map((c, i)=>(
+            <div key={i} style={{ padding:"7px 0", borderBottom:i < carried.length - 1 ? "1px solid #EEF3FF" : "none", fontSize:13, color:"#111111" }}>
+              <b>Class {c.from_class}{c.from_section || ""} · {c.subject}{c.from_year ? " · " + c.from_year : ""}</b> · {c.teachers}
+              <div style={{ color:"#4A5065", marginTop:2 }}>{Number(c.carried)} gap{Number(c.carried) === 1 ? "" : "s"} of {Number(c.students)} student{Number(c.students) === 1 ? "" : "s"} moved up open · <b style={{ color:"#111111" }}>{Number(c.still_open)} still open</b></div>
+            </div>))}
+        </Card>)}
       {cs && !data && !err && <Card><div style={{ fontSize:13, color:"#4A5065" }}>Loading…</div></Card>}
       {data && gaps.length === 0 && <Card><div style={{ fontSize:13, color:"#4A5065" }}>No learning gaps here yet. They appear after exam marks are entered with mistake circles.</div></Card>}
       {data && gaps.length > 0 && count(shown) === 0 && <Card><div style={{ fontSize:13, color:"#4A5065" }}>None in this list.</div></Card>}
@@ -5953,6 +6058,8 @@ function GapsTab({ assignment, role, showToast }) {
             <div style={{ fontSize:14, color:"#111111", marginTop:2 }}>{g.subject} · {g.topic}</div>
             {g.chapter_name && <div style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>Ch {g.chapter_no} · {g.chapter_name}</div>}
             {gapCodesText(g) && <div style={{ fontSize:13, color:"#111111", marginTop:4 }}>Mistake: {gapCodesText(g)}</div>}
+            {g.carried && <div style={{ marginTop:4 }}><Badge text={"From Class " + g.opened_class + (g.opened_year ? " · " + g.opened_year : "")} color="#111111" bg="white" /></div>}
+            {g.status !== "closed" && g.reteach && <div data-reteach={g.id} style={{ fontSize:13, color:"#111111", marginTop:4, fontWeight:700 }}>{reteachText(g.reteach)}</div>}
             <div style={{ fontSize:12, color:"#4A5065", marginTop:4 }}>
               Opened {gapDay(g.opened_at)} · seen in {g.times_seen} exam{Number(g.times_seen) === 1 ? "" : "s"}{g.reopened_count ? " · reopened " + g.reopened_count + " time" + (g.reopened_count === 1 ? "" : "s") : ""}
             </div>
@@ -7463,21 +7570,191 @@ function PgBack({ onClick, label }) {
 }
 const SCHOOL_TOOLS = [["exams","paper","Exam papers"],["gaps","target","Learning gaps"],["sakha","mic","Recordings"],["syllabus","list","Syllabus"],["house","trophy","House points"],["events","flag","Events"]];
 
+// ─── Stage 23: Ask (the teacher's voice assistant) ───
+// Ask: the teacher speaks, the answer is read aloud. The phone records 16 kHz mono sound (the kind the
+// service can read on every phone), and plays the voice the service sends back.
+const ASK_MAX_SECONDS = 45;
+const ASK_LANG = { te:"te-IN", hi:"hi-IN", en:"en-IN" };
+function askWavB64(chunks, fromRate) {
+  let len = 0; chunks.forEach(c=>{ len += c.length; });
+  const all = new Float32Array(len); let o = 0; chunks.forEach(c=>{ all.set(c, o); o += c.length; });
+  const step = fromRate / 16000, n = Math.floor(all.length / step);
+  const buf = new ArrayBuffer(44 + n * 2), v = new DataView(buf);
+  const put = (at, s)=>{ for (let i = 0; i < s.length; i++) v.setUint8(at + i, s.charCodeAt(i)); };
+  put(0, "RIFF"); v.setUint32(4, 36 + n * 2, true); put(8, "WAVE"); put(12, "fmt "); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+  v.setUint32(24, 16000, true); v.setUint32(28, 32000, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); put(36, "data"); v.setUint32(40, n * 2, true);
+  for (let i = 0; i < n; i++) {
+    const a = Math.floor(i * step), b = Math.min(all.length, Math.floor((i + 1) * step)); let sum = 0;
+    for (let j = a; j < b; j++) sum += all[j];
+    const x = Math.max(-1, Math.min(1, b > a ? sum / (b - a) : 0));
+    v.setInt16(44 + i * 2, x < 0 ? x * 0x8000 : x * 0x7FFF, true);
+  }
+  const bytes = new Uint8Array(buf); let bin = "";
+  for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+  return btoa(bin);
+}
+function AskScreen() {
+  const [turns, setTurns]   = useState([]);        // { q, a, lang, audio }
+  const [state, setState]   = useState("idle");    // idle | listening | thinking | speaking
+  const [secs, setSecs]     = useState(0);
+  const [typed, setTyped]   = useState("");
+  const [err, setErr]       = useState("");
+  const rec = useRef(null), player = useRef(null), timer = useRef(null), endRef = useRef(null);
+  useEffect(()=>{ logEvent("screen", "Teacher:ask"); return ()=>{ stopAll(); }; }, []);
+  useEffect(()=>{ try { if (endRef.current && endRef.current.scrollIntoView) endRef.current.scrollIntoView({ block:"end" }); } catch(e) { console.error("[ask scroll]", e); } }, [turns.length, state]);
+
+  const stopSpeaking = ()=>{
+    try { if (player.current) { player.current.pause(); player.current = null; } } catch(e) { console.error("[ask]", e); }
+    try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch(e) { console.error("[ask]", e); }
+  };
+  const closeMic = ()=>{
+    const r = rec.current; rec.current = null;
+    if (timer.current) { clearInterval(timer.current); timer.current = null; }
+    if (!r) return null;
+    try { r.proc.disconnect(); r.src.disconnect(); } catch(e) { console.error("[ask mic]", e); }
+    try { r.stream.getTracks().forEach(t=>t.stop()); } catch(e) { console.error("[ask mic]", e); }
+    try { r.ctx.close(); } catch(e) { console.error("[ask mic]", e); }
+    return r;
+  };
+  const stopAll = ()=>{ closeMic(); stopSpeaking(); };
+  const speak = (t)=>{
+    stopSpeaking();
+    if (t.audio) {
+      try {
+        const a = new Audio("data:" + (t.audio_mime || "audio/wav") + ";base64," + t.audio);
+        player.current = a; setState("speaking");
+        a.onended = ()=>{ player.current = null; setState("idle"); };
+        a.onerror = ()=>{ player.current = null; setState("idle"); };
+        const p = a.play(); if (p && p.catch) p.catch(e=>{ console.error("[ask play]", e); player.current = null; setState("idle"); });
+        return;
+      } catch(e) { console.error("[ask play]", e); }
+    }
+    try {
+      if (window.speechSynthesis && window.SpeechSynthesisUtterance) {
+        const u = new window.SpeechSynthesisUtterance(t.a); u.lang = ASK_LANG[t.lang] || "en-IN";
+        u.onend = ()=>setState("idle"); u.onerror = ()=>setState("idle");
+        setState("speaking"); window.speechSynthesis.speak(u); return;
+      }
+    } catch(e) { console.error("[ask speak]", e); }
+    setState("idle");
+  };
+  const send = async (body, shownQuestion)=>{
+    setErr(""); setState("thinking");
+    try {
+      logEvent("ai", "teacher-ai");
+      const history = [];
+      turns.slice(-3).forEach(t=>{ history.push({ role:"user", content:t.q }); history.push({ role:"assistant", content:t.a }); });
+      const res = await db.functions.invoke("teacher-ai", { body:Object.assign({ history }, body) });
+      if (res.error) { console.error("[ask]", res.error); setErr("Ask could not be reached. Check the internet connection and try again."); setState("idle"); return; }
+      const d = res.data || {};
+      if (d.error || !d.answer) { setErr(d.error || "Ask had no answer. Try again."); setState("idle"); return; }
+      const turn = { q:d.heard || shownQuestion || "", a:d.answer, lang:d.language || "en", audio:d.audio_b64 || "", audio_mime:d.audio_mime || "" };
+      setTurns(p=>p.concat([turn]));
+      speak(turn);
+    } catch(e) { console.error("[ask]", e); setErr("Ask could not be reached. Try again in a moment."); setState("idle"); }
+  };
+  const startMic = async ()=>{
+    setErr(""); stopSpeaking();
+    try {
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !(window.AudioContext || window.webkitAudioContext)) {
+        setErr("This phone cannot record here. Type your question below."); return;
+      }
+      const stream = await navigator.mediaDevices.getUserMedia({ audio:{ channelCount:1, echoCancellation:true, noiseSuppression:true } });
+      const Ctx = window.AudioContext || window.webkitAudioContext;
+      const ctx = new Ctx(), src = ctx.createMediaStreamSource(stream), proc = ctx.createScriptProcessor(4096, 1, 1);
+      const chunks = [];
+      proc.onaudioprocess = (e)=>{ chunks.push(new Float32Array(e.inputBuffer.getChannelData(0))); };
+      src.connect(proc); proc.connect(ctx.destination);
+      rec.current = { stream, ctx, src, proc, chunks, rate:ctx.sampleRate };
+      setSecs(0); setState("listening");
+      const t0 = Date.now();
+      timer.current = setInterval(()=>{
+        const s = Math.floor((Date.now() - t0) / 1000); setSecs(s);
+        if (s >= ASK_MAX_SECONDS) stopMic();
+      }, 500);
+    } catch(e) {
+      console.error("[ask mic]", e); closeMic(); setState("idle");
+      setErr(e && (e.name === "NotAllowedError" || e.name === "SecurityError") ? "The microphone is not allowed for this app. Allow it in the phone settings, or type your question." : "The microphone could not be started. Type your question below.");
+    }
+  };
+  const stopMic = ()=>{
+    const r = closeMic();
+    if (!r) return;
+    let n = 0; r.chunks.forEach(c=>{ n += c.length; });
+    if (n < r.rate * 0.6) { setState("idle"); setErr("That was too short. Tap the microphone, ask, then tap again."); return; }
+    let b64 = "";
+    try { b64 = askWavB64(r.chunks, r.rate); } catch(e) { console.error("[ask wav]", e); }
+    if (!b64) { setState("idle"); setErr("The recording could not be read. Try again."); return; }
+    send({ audio_b64:b64, audio_mime:"audio/wav" }, "");
+  };
+  const sendTyped = ()=>{ const q = typed.trim(); if (!q || state === "thinking" || state === "listening") return; setTyped(""); stopSpeaking(); send({ text:q }, q); };
+  const listening = state === "listening", thinking = state === "thinking", speaking = state === "speaking";
+  const micLabel = listening ? "Stop and send" : "Ask by voice";
+  return (
+    <div className="ps-ask" style={{ padding:"16px 16px 90px", display:"flex", flexDirection:"column", gap:12, fontFamily:font }}>
+      <Card>
+        <Ttl>Ask</Ttl>
+        <div style={{ fontSize:14, color:UI.body, lineHeight:1.5 }}>
+          Speak in Telugu, Hindi or English. Ask about your students, your classes, the school day, or any topic you teach. The answer is read aloud.
+        </div>
+        <div style={{ display:"flex", gap:8, alignItems:"flex-start", marginTop:10, fontSize:13, color:UI.ink }}>
+          <Ic n="warn" s={18} /><span>Answers can name students and their marks. Use it where students cannot hear.</span>
+        </div>
+      </Card>
+      {turns.map((t, i)=>(
+        <Card key={i}>
+          <div style={{ fontSize:12, fontWeight:800, color:UI.sub, textTransform:"uppercase", letterSpacing:0.4 }}>You asked</div>
+          <div data-ask="heard" style={{ fontSize:14, color:UI.ink, marginTop:2 }}>{t.q || "(by voice)"}</div>
+          <div style={{ fontSize:12, fontWeight:800, color:UI.sub, textTransform:"uppercase", letterSpacing:0.4, marginTop:10 }}>Answer</div>
+          <div data-ask="answer" style={{ fontSize:16, color:UI.ink, marginTop:2, lineHeight:1.55, whiteSpace:"pre-wrap" }}>{t.a}</div>
+          <div style={{ marginTop:10 }}><SoftBtn onClick={()=>speak(t)} label="Hear this answer again"><Ic n="mic" s={16} /> Hear again</SoftBtn></div>
+        </Card>))}
+      {err && <Card style={{ background:UI.badBg, borderColor:UI.bad }}><div role="alert" style={{ fontSize:14, color:UI.bad, fontWeight:600 }}>{err}</div></Card>}
+      <Card>
+        <div style={{ display:"flex", flexDirection:"column", alignItems:"center", gap:10 }}>
+          <button data-ask="mic" onClick={()=>{ if (listening) stopMic(); else if (!thinking) startMic(); }} disabled={thinking} aria-label={micLabel}
+            style={{ width:96, height:96, borderRadius:"50%", border:"2px solid " + UI.ink, cursor:thinking ? "default" : "pointer",
+              background:listening ? UI.ink : UI.navy, color:"white", display:"flex", alignItems:"center", justifyContent:"center", opacity:thinking ? 0.5 : 1 }}>
+            <Ic n={listening ? "check" : "mic"} s={40} />
+          </button>
+          <div role="status" data-ask="state" style={{ fontSize:15, fontWeight:700, color:UI.ink, minHeight:22, textAlign:"center" }}>
+            {listening ? "Listening… " + secs + " of " + ASK_MAX_SECONDS + " seconds. Tap to send."
+              : thinking ? "Finding the answer…" : speaking ? "Reading the answer aloud" : "Tap, ask, then tap again"}
+          </div>
+          {speaking && <SoftBtn onClick={()=>{ stopSpeaking(); setState("idle"); }} label="Stop reading aloud">Stop reading</SoftBtn>}
+        </div>
+        <div style={{ display:"flex", gap:8, marginTop:14, alignItems:"flex-end" }}>
+          <div style={{ flex:1, minWidth:0 }}>
+            <label style={{ fontSize:13, fontWeight:700, color:UI.body, display:"block", marginBottom:4 }} htmlFor="ask-typed">Or type your question</label>
+            <input id="ask-typed" value={typed} onChange={e=>setTyped(e.target.value.slice(0, 1500))} onKeyDown={e=>{ if (e.key === "Enter") sendTyped(); }}
+              style={{ width:"100%", minHeight:46, padding:"10px 12px", borderRadius:8, border:"1.5px solid " + UI.ink, fontSize:16, fontFamily:font, boxSizing:"border-box" }} />
+          </div>
+          <button data-ask="send" onClick={sendTyped} disabled={!typed.trim() || thinking || listening}
+            style={{ minHeight:46, padding:"0 16px", borderRadius:8, border:"none", background:UI.navy, color:"white", fontWeight:800, fontSize:15, fontFamily:font,
+              cursor:"pointer", opacity:!typed.trim() || thinking || listening ? 0.5 : 1 }}>Ask</button>
+        </div>
+      </Card>
+      <div ref={endRef} />
+    </div>);
+}
+
 function StudentPage({ studentId, onBack, backLabel="Back" }) {
   const [data, setData] = useState(null);
   const [prog, setProg] = useState(null);
+  const [links, setLinks] = useState(null);
   const [err, setErr]   = useState("");
   const [day, setDay]   = useState("");
   useEffect(()=>{
     let alive = true;
-    setData(null); setProg(null); setErr("");
+    setData(null); setProg(null); setLinks(null); setErr("");
     (async ()=>{
       try {
-        const out = await Promise.all([db.rpc("student_page", { p_student:studentId }), db.rpc("student_progress", { p_student:studentId })]);
+        const out = await Promise.all([db.rpc("student_page", { p_student:studentId }), db.rpc("student_progress", { p_student:studentId }), db.rpc("student_links", { p_student:studentId })]);
         if (!alive) return;
         if (out[0].error) { console.error("[student page]", out[0].error); setErr(dbErrText(out[0].error)); return; }
         if (out[1].error) console.error("[student progress]", out[1].error);
-        setData(out[0].data || {}); setProg(out[1].data || null);
+        if (out[2].error) console.error("[student links]", out[2].error);
+        setData(out[0].data || {}); setProg(out[1].data || null); setLinks(out[2].error ? null : (out[2].data || null));
       } catch(e) { console.error("[student page]", e); if (alive) setErr("Could not load this student. Try again."); }
     })();
     return ()=>{ alive = false; };
@@ -7544,8 +7821,11 @@ function StudentPage({ studentId, onBack, backLabel="Back" }) {
               </div>
               <div style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>{g.subject} · Chapter {g.chapter_no}{gapCodesText(g) ? " · " + gapCodesText(g) : ""}</div>
               <div style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>Practice quizzes: {Number(g.attempts)} taken, passed on {Number(g.passes)} day(s){Number(g.bank) < 3 ? " · practice questions for this topic are not ready yet" : ""}</div>
+              {g.status !== "closed" && links && links.reteach && links.reteach[g.id] && <div data-reteach={g.id} style={{ fontSize:12, color:"#111111", marginTop:2, fontWeight:700 }}>{reteachText(links.reteach[g.id])}</div>}
             </div>); })}
         </Card>)}
+      {s && links && <MissedCard missed={links.missed} family={false} />}
+      {s && links && <JourneyCard journey={links.journey} />}
       {s && (
         <Card>
           <Ttl>Homework</Ttl>
@@ -8699,6 +8979,7 @@ function App() {
     Teacher: [
       {id:"home",   icon:"sun", label:"Today"},
       {id:"classes", icon:"users", label:"Classes"},
+      {id:"ask",    icon:"mic", label:"Ask"},
       {id:"tools",  icon:"grid", label:"All tools"},
       {id:"analytics", icon:"chart", label:"Analytics"},
     ],
@@ -8732,6 +9013,7 @@ function App() {
     if (role==="Teacher" || role==="Principal") {
       if (activeTab==="home") return role==="Teacher" ? <TeacherToday onOpenTool={openTool} /> : <PrincipalToday onOpenTool={openTool} />;
       if (activeTab==="analytics") return <AnalyticsScreen role={role} assignments={assignments} />;
+      if (role==="Teacher" && activeTab==="ask") return <AskScreen />;
       if (role==="Principal" && activeTab==="staff") return <StaffScreen />;
       if (activeTab==="classes") return <SchoolScreen role={role} jump={jump} onOpenTool={openTool} />;
       return <AdminPanel key={"tools-" + toolJump.n} initialTab={toolJump.tab} navGuardRef={toolsGuardRef}

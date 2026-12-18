@@ -9,7 +9,7 @@ const err=src.slice(src.indexOf('function dbErrText'), src.indexOf('const REQ_ST
 const fmt=src.slice(src.indexOf('function examFmtDate'), src.indexOf('function examTotal'));
 const fam=src.slice(src.indexOf('// ─── Learning gaps and practice'), src.indexOf('// ─── Houses and events'));
 const staff=src.slice(src.indexOf('// ─── Learning gaps (staff)'), src.indexOf('function AdminPanel({ assignment'));
-const code=babel.transformSync('const HOUSES={};\n'+ui+err+fmt+fam+staff+'\nmodule.exports={FamilyGaps,GapsTab};',{presets:[['@babel/preset-react',{runtime:'classic'}]]}).code;
+const code=babel.transformSync('const HOUSES={};\n'+ui+err+fmt+fam+staff+'\nmodule.exports={FamilyGaps,GapsTab,JourneyCard,MissedCard};',{presets:[['@babel/preset-react',{runtime:'classic'}]]}).code;
 function load(db){ const mod={exports:{}}; new Function('React','ReactDOM','useState','useRef','useEffect','db','module','window','document','setTimeout','clearTimeout',code)(React,ReactDOM,React.useState,React.useRef,React.useEffect,db,mod,dom.window,document,setTimeout,clearTimeout); return mod.exports; }
 function makeDb(rpc){ const calls=[]; return { calls, rpc:(n,a)=>{ calls.push([n,a]); const r=rpc[n]?rpc[n](a):null; return Promise.resolve(r&&r.__err?{data:null,error:r.__err}:{data:r,error:null}); } }; }
 const wait=()=>act(async()=>{ await new Promise(r=>setTimeout(r,30)); });
@@ -73,5 +73,26 @@ const reasons=['Ran out of time','Did not know the answer','Did not understand t
   await click(v.el,'Close without quiz evidence'); await click(v.el,'Close the gap now');
   assert.ok(v.el.textContent.includes('Write why you are closing it'),'the refusal is shown');
   console.log('3 ok  teacher: ready first, close, keep open with a reason, early close needs a reason');
+
+  // 4. The links: was the topic taught again, was the student there; a gap carried up from an earlier class.
+  rows=[gap({id:'g1',name:'Asha Rao',status:'open',can_decide:true,carried:true,opened_class:'8',opened_year:'2025-26',reteach:{times:0,last_on:null,present:null}}),
+    gap({id:'g2',name:'Bala K',status:'open',can_decide:true,carried:false,opened_class:'9',reteach:{times:1,last_on:'2026-12-12',present:'no'}}),
+    gap({id:'g3',name:'Chitra',status:'open',can_decide:true,reteach:{times:2,last_on:'2026-12-14',present:'yes'}})];
+  db=makeDb({ gaps_class:()=>({passes_needed:2,pass_percent:80,gaps:rows,reteach_summary:{not_retaught:1,retaught_open:2,retaught_fixed:0,absent_when_retaught:1}}),
+    gaps_carried:()=>[{from_year:'2025-26',from_class:'8',from_section:'A',subject:'Mathematics',teachers:'Ms Rao',carried:3,still_open:2,students:2}], staff_class_sections:()=>[{class:'9',section:'A'}] });
+  v=await mount(db,'GapsTab',{assignment:{class:'9',section:'A'},role:'Teacher'}); t=v.el.textContent;
+  for (const x of ['From Class 8 · 2025-26','Not taught again since the mistake','Taught again on 12 Dec · the student was absent','Taught again on 14 Dec · the student was present',
+    'Taught again? Of the gaps still open: 1 on topics not taught again since the mistake','2 taught again and still open (1 where the student was absent that day)','Counted from confirmed class recordings only']) assert.ok(t.includes(x),'missing '+x+'\n'+t);
+  assert.ok(!t.includes('Gaps carried up from an earlier class') && !db.calls.some(c=>c[0]==='gaps_carried'),'the carried list is the principal\'s');
+  v=await mount(db,'GapsTab',{role:'Principal'}); t=v.el.textContent;
+  assert.ok(t.includes('Gaps carried up from an earlier class') && t.includes('Class 8A · Mathematics · 2025-26 · Ms Rao') && t.includes('3 gaps of 2 students moved up open · 2 still open'),t);
+  v=await mount(db,'JourneyCard',{journey:[{year:'2025-26',class:'8',section:'A',current:false,gaps_opened:5,gaps_fixed:3,gaps_open:2,carried_in:0,marks:[{subject:'Mathematics',score:60,max:100,exams:2},{subject:'English',score:40,max:50,exams:1}],attendance:{periods:200,present:180}},
+    {year:'2026-27',class:'9',section:'B',current:true,gaps_opened:1,gaps_fixed:0,gaps_open:1,carried_in:2,marks:[],attendance:{periods:0,present:0}}]}); t=v.el.textContent;
+  for (const x of ['Journey, class by class','Class 8A · 2025-26','Topics to fix: 5 opened, 3 fixed, 2 still open','Exams: 100 of 150 (67%) · Present 180 of 200 periods (90%)','Mathematics 60% · English 80%','Class 9B · 2026-27','Now','2 came from an earlier class','No exam marks yet']) assert.ok(t.includes(x),'missing '+x+'\n'+t);
+  assert.ok(!t.includes('Each class adds a line here'),'the note is only for a single line');
+  v=await mount(db,'MissedCard',{missed:[{topic:'Zeros of a polynomial',subject:'Mathematics',chapter_no:2,missed_on:'2026-12-10'}],family:true}); t=v.el.textContent;
+  assert.ok(t.includes('Lessons missed') && t.includes('Zeros of a polynomial') && t.includes('Mathematics · Chapter 2 · taught on 10 Dec') && t.includes('The class recording is under Class recordings.'),t);
+  v=await mount(db,'MissedCard',{missed:[],family:false}); assert.equal(v.el.textContent,'','nothing missed, no card');
+  console.log('4 ok  taught-again line and counts, carried-up gaps for the principal, the journey, lessons missed');
   process.exit(0);
 })().catch(e=>{ console.error('FAILED',e); process.exit(1); });
