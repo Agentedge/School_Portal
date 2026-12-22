@@ -8609,7 +8609,177 @@ function anProgressText(l) {
   const gaps = all === 0 ? "no learning gaps opened" : Number(l.closed) + " of " + all + " gaps fixed" + (l.days_to_close !== null && l.days_to_close !== undefined ? ", about " + Number(l.days_to_close) + " day(s) each" : "");
   return exams + " · " + gaps + " · last 30 days: " + Number(l.opened_30) + " opened, " + Number(l.closed_30) + " fixed";
 }
-function AnTeacherDetail({ r, days, lines=[], mine=false }) {
+// ─── Stage 25: the teacher profile, on four outcomes ─────────────────────────────────────────────
+// 1. mistake types her classes keep repeating  2. gaps closed after she taught the topic again
+// 3. whether the gaps she closed pass the re-test  4. how quickly she confirms habits.
+// The principal opens any teacher. A teacher opens her own. Never a ranking: counts sit beside every percentage.
+function tpOf(a, b) { return Number(b) > 0 ? anOf(a, b) : "none yet"; }
+function tpDay(d) { const p = String(d || "").slice(0, 10).split("-"); return p.length === 3 ? Number(p[2]) + " " + ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][Number(p[1]) - 1] : ""; }
+function tpN(n, one, many) { return Number(n) + " " + (Number(n) === 1 ? one : (many || one + "s")); }
+function tpRetestLine(x) {
+  const parts = [];
+  if (Number(x.passed)) parts.push("re-test passed " + Number(x.passed));
+  if (Number(x.failed)) parts.push("re-test not passed " + Number(x.failed));
+  if (Number(x.came_back)) parts.push("came back in an exam " + Number(x.came_back));
+  if (Number(x.due)) parts.push("re-test due and not taken " + Number(x.due));
+  if (Number(x.waiting)) parts.push("re-test not due yet " + Number(x.waiting));
+  return parts.join(" · ");
+}
+// one line of the list, and the headline of the profile
+function tpSummaryLines(s) {
+  const out = [];
+  if (Number(s.lines_two_exams) > 0) out.push(Number(s.repeating) > 0 ? tpN(s.repeating, "mistake type") + " repeating in the same students" : "No mistake type repeating in the same students");
+  if (Number(s.retaught) + Number(s.not_retaught) > 0) out.push("Taught again: " + tpOf(s.retaught_closed, s.retaught) + " gaps closed · not taught again: " + tpOf(s.not_retaught_closed, s.not_retaught));
+  if (Number(s.closed_by_her) > 0) out.push("Gaps closed: " + Number(s.closed_by_her) + " · re-tests passed " + Number(s.retests_passed) + ", not passed " + Number(s.retests_failed));
+  if (Number(s.habits_waiting) > 0) out.push(tpN(s.habits_waiting, "habit") + " waiting for confirmation, oldest " + tpN(s.habits_oldest_days, "day"));
+  if (Number(s.habits_timed) > 0) out.push("Habits decided in " + Number(s.habit_avg_days) + " days on average");
+  return out;
+}
+function TeacherProfile({ teacherId, mine=false, onBack }) {
+  const nav = React.useContext(NavCtx);
+  const [data, setData] = useState(null);
+  const [err, setErr]   = useState("");
+  useEffect(()=>{ logEvent("screen", mine ? "TeacherProfile:mine" : "TeacherProfile"); }, []);
+  useEffect(()=>{
+    let alive = true; setData(null); setErr("");
+    (async ()=>{
+      const res = await dayRpc("teacher_profile", { p_teacher:teacherId || null });
+      if (!alive) return;
+      if (res.error) { console.error("[teacher profile]", res.error); setErr(dayIsNetErr(res.error) ? "No internet. The profile could not be loaded." : dbErrText(res.error)); return; }
+      setData(res.data || {});
+    })();
+    return ()=>{ alive = false; };
+  }, [teacherId]);
+  const d = data || {}, t = d.teacher || {}, lines = d.lines || [], s = d.summary || {}, rt = d.retest || {}, hd = d.habit_decisions || {};
+  const ev = rt.evidence || {}, early = rt.early || {}, her = mine ? "your" : "her", she = mine ? "you" : "she", She = mine ? "You" : "She";
+  const withGaps = lines.filter(l=>Number((l.reteach || {}).retaught) + Number((l.reteach || {}).not_retaught) > 0);
+  const sub = { fontSize:13, color:"#4A5065", marginBottom:8 };
+  return (
+    <div data-teacher-profile="1" style={{ display:"flex", flexDirection:"column", gap:12 }}>
+      {onBack && <PgBack onClick={onBack} label="All teachers" />}
+      {err && <DayNote tone="bad">{err}</DayNote>}
+      {!data && !err && <Card><div style={{ fontSize:13, color:"#4A5065" }}>Loading…</div></Card>}
+      {data && (
+        <Card>
+          <div style={{ fontFamily:fontHead, fontSize:22, fontWeight:700, color:UI.ink }}>{mine ? "My profile" : "Teacher profile"}</div>
+          <div style={{ fontSize:15, fontWeight:700, color:UI.ink, marginTop:2 }}>{t.name}{t.has_login === false ? " · no login yet" : ""}</div>
+          <div style={{ fontSize:13, color:"#111111", marginTop:8, lineHeight:1.5 }}>
+            Four things that show whether teaching is working, taken from exam marks, class recordings and decisions in Pathshala.
+            Read the counts as well as the percentages: small numbers say little.{mine ? " The principal sees this same page." : ""}
+          </div>
+          {tpSummaryLines(s).length === 0
+            ? <div style={{ fontSize:14, fontWeight:700, color:UI.ink, marginTop:10 }}>Nothing to show yet. The profile fills in after two exams of a subject are marked.</div>
+            : <div style={{ marginTop:10 }}>{tpSummaryLines(s).map((x, i)=><div key={i} style={{ fontSize:14, color:UI.ink, padding:"3px 0" }}>{x}</div>)}</div>}
+        </Card>)}
+      {data && (
+        <Card>
+          <Ttl>1. Mistakes {her} classes keep repeating</Ttl>
+          <div style={sub}>For each class and subject: students who made the same kind of mistake in both of the last two marked exams.</div>
+          {lines.length === 0 && <div style={{ fontSize:14, color:"#4A5065" }}>No class and subject is given to {mine ? "you" : "this teacher"} yet.</div>}
+          {lines.map(l=>{
+            const rep = (l.mistakes || []).filter(m=>Number(m.both) > 0), hb = l.habits || {}, lt = l.latest || {}, pv = l.previous || {};
+            return (
+              <div key={l.class + l.section + l.subject} data-tp-line={l.class + l.section + "|" + l.subject} style={{ padding:"10px 0", borderBottom:"1px solid #EEF3FF" }}>
+                <button onClick={()=>nav.openClass(l.class, l.section)} style={{ border:"none", background:"none", padding:0, minHeight:44, display:"inline-flex", alignItems:"center", cursor:"pointer", fontFamily:font, fontSize:15, fontWeight:800, color:UI.navy, textAlign:"left", textDecoration:"underline" }}>Class {l.class}{l.section} · {l.subject}</button>
+                {Number(l.papers) < 2
+                  ? <div style={{ fontSize:13, color:"#4A5065", marginTop:2 }}>Needs two marked exams of this subject. {tpN(l.papers, "exam")} so far.</div>
+                  : <React.Fragment>
+                      <div style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>{pv.exam} ({tpDay(pv.date)}) and {lt.exam} ({tpDay(lt.date)}) · {Number(lt.sat)} of {Number(l.students)} students marked in the latest</div>
+                      {Number(lt.sat) * 2 < Number(l.students) && <div style={{ fontSize:12, color:"#111111", marginTop:2 }}>The latest exam is still being marked, so these counts will change.</div>}
+                      {rep.length === 0 && <div style={{ fontSize:14, color:UI.ink, marginTop:4 }}>No kind of mistake repeated for the same students.</div>}
+                      {rep.map(m=>(
+                        <div key={m.code} style={{ fontSize:14, color:UI.ink, marginTop:4 }}>
+                          <b>{m.meaning}</b>: {tpN(m.both, "student")} in both exams <span style={{ color:"#4A5065" }}>({Number(m.previous)} before, {Number(m.latest)} now)</span>
+                        </div>))}
+                    </React.Fragment>}
+                {Number(hb.live) + Number(hb.confirm) + Number(hb.closed) > 0 && (
+                  <div style={{ fontSize:13, color:"#111111", marginTop:4 }}>Habits: {Number(hb.live)} open · {Number(hb.confirm)} waiting for confirmation · {Number(hb.closed)} fixed</div>)}
+              </div>);
+          })}
+        </Card>)}
+      {data && (
+        <Card>
+          <Ttl>2. After teaching a topic again</Ttl>
+          <div style={sub}>Of the gaps in {her} classes, how many closed where the topic was taught again after the exam mistake, and how many where it was not.</div>
+          <AnLine label="Taught again, gap closed" value={tpOf(s.retaught_closed, s.retaught)} />
+          {Number(s.retaught) > 0 && <AnBar done={s.retaught_closed} total={s.retaught} color="#0A2463" />}
+          <AnLine label="Not taught again, gap closed" value={tpOf(s.not_retaught_closed, s.not_retaught)} />
+          {Number(s.not_retaught) > 0 && <AnBar done={s.not_retaught_closed} total={s.not_retaught} color="#111111" />}
+          {withGaps.length > 1 && withGaps.map(l=>(
+            <div key={l.class + l.section + l.subject} style={{ fontSize:13, color:"#374151", marginTop:6 }}>
+              <b style={{ color:UI.ink }}>{l.class}{l.section} · {l.subject}</b>: taught again {tpOf(l.reteach.retaught_closed, l.reteach.retaught)} · not taught again {tpOf(l.reteach.not_retaught_closed, l.reteach.not_retaught)}
+            </div>))}
+          <div style={{ fontSize:12, color:"#4A5065", marginTop:8 }}>Counted from confirmed class recordings only. A period that was not recorded is not known. A recording shows a topic was taught, not that it was learned.</div>
+        </Card>)}
+      {data && (
+        <Card>
+          <Ttl>3. Re-tests of the gaps {she} closed</Ttl>
+          <div style={sub}>A closed gap is tested once more some weeks later. This shows whether the gaps {she} closed stayed fixed.</div>
+          {Number(ev.n) + Number(early.n) === 0 && <div style={{ fontSize:14, color:UI.ink, fontWeight:700 }}>{She} {mine ? "have" : "has"} not closed a gap yet.</div>}
+          {Number(ev.n) > 0 && (
+            <div data-tp-retest="evidence" style={{ padding:"6px 0" }}>
+              <div style={{ fontSize:14, fontWeight:800, color:UI.ink }}>Closed after the quizzes were passed: {Number(ev.n)}</div>
+              <div style={{ fontSize:13, color:"#111111", marginTop:2 }}>{tpRetestLine(ev)}</div>
+            </div>)}
+          {Number(early.n) > 0 && (
+            <div data-tp-retest="early" style={{ padding:"6px 0" }}>
+              <div style={{ fontSize:14, fontWeight:800, color:UI.ink }}>Closed early, without the quizzes: {Number(early.n)}</div>
+              <div style={{ fontSize:13, color:"#111111", marginTop:2 }}>{tpRetestLine(early)}</div>
+            </div>)}
+        </Card>)}
+      {data && (
+        <Card>
+          <Ttl>4. Confirming habits</Ttl>
+          <div style={sub}>When an exam comes back clean of a habit, the habit waits for the teacher. This shows how long it waits.</div>
+          <AnLine label="Waiting now" value={Number(hd.waiting) > 0 ? tpN(hd.waiting, "habit") + ", oldest " + tpN(hd.oldest_days, "day") : "None"} tone={Number(hd.waiting) > 0 ? "#111111" : null} />
+          <AnLine label="Confirmed as fixed" value={Number(hd.confirmed || 0)} />
+          <AnLine label="Kept open" value={Number(hd.kept_open || 0)} />
+          <AnLine label="Closed before a clean exam" value={Number(hd.closed_early || 0)} />
+          <AnLine label="Time from the clean exam to the decision" value={Number(hd.timed) > 0 ? "average " + Number(hd.avg_days) + " days, longest " + tpN(hd.max_days, "day") + ", over " + tpN(hd.timed, "decision") : "No decision yet"} />
+        </Card>)}
+    </div>);
+}
+// The principal's list. Name order, never a ranking.
+function TeacherProfileList({ onOpen }) {
+  const [rows, setRows] = useState(null);
+  const [err, setErr]   = useState("");
+  useEffect(()=>{
+    let alive = true;
+    (async ()=>{
+      const res = await dayRpc("teacher_profiles");
+      if (!alive) return;
+      if (res.error) { console.error("[teacher profiles]", res.error); setErr(dayIsNetErr(res.error) ? "No internet. The list could not be loaded." : dbErrText(res.error)); return; }
+      setRows(res.data || []);
+    })();
+    return ()=>{ alive = false; };
+  }, []);
+  return (
+    <React.Fragment>
+      <Card>
+        <Ttl>Teacher profiles</Ttl>
+        <div style={{ fontSize:13, color:"#4A5065" }}>
+          Whether the teaching is working, on four measures: repeating mistakes, gaps closed after teaching again, re-tests of closed gaps, and time taken to confirm habits.
+          In name order. This is not a ranking: classes, subjects and the number of marked exams differ from teacher to teacher.
+        </div>
+      </Card>
+      {err && <DayNote tone="bad">{err}</DayNote>}
+      {!rows && !err && <Card><div style={{ fontSize:13, color:"#4A5065" }}>Loading…</div></Card>}
+      {rows && rows.length === 0 && <Card><div style={{ fontSize:14, color:"#4A5065" }}>No teacher has a class and subject yet.</div></Card>}
+      {rows && rows.length > 0 && (
+        <Card>
+          {rows.map(r=>{ const ls = tpSummaryLines(r.summary || {}); return (
+            <PgRow key={r.teacher.id} onClick={()=>onOpen(r.teacher.id)}>
+              <div data-tp-row={r.teacher.id} style={{ fontSize:15, fontWeight:800, color:UI.ink }}>{r.teacher.name}</div>
+              <div style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>{tpN((r.summary || {}).lines, "class-subject line")} · {Number((r.summary || {}).lines_two_exams)} with two marked exams</div>
+              {ls.length === 0
+                ? <div style={{ fontSize:13, color:"#4A5065", marginTop:2 }}>Nothing to show yet.</div>
+                : ls.map((x, i)=><div key={i} style={{ fontSize:13, color:"#111111", marginTop:2 }}>{x}</div>)}
+            </PgRow>); })}
+        </Card>)}
+    </React.Fragment>);
+}
+
+function AnTeacherDetail({ r, days, lines=[], mine=false, onProfile }) {
   const nav = React.useContext(NavCtx);
   const t = anTeacherTasks(r), ai = r.ai || {};
   return (
@@ -8636,6 +8806,11 @@ function AnTeacherDetail({ r, days, lines=[], mine=false }) {
               <div style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>{anProgressText(l)}</div>
             </PgRow>))}
         </div>)}
+      {onProfile && (
+        <div style={{ marginTop:12 }}>
+          <div style={{ fontSize:12, color:"#4A5065", marginBottom:6 }}>The numbers above count what was done in the app. The profile shows whether the teaching is working.</div>
+          <SoftBtn onClick={onProfile} label={mine ? "Open my profile" : "Open her profile"}>{mine ? "Open my profile" : "Open her profile"}</SoftBtn>
+        </div>)}
     </div>);
 }
 
@@ -8653,6 +8828,7 @@ function AnalyticsScreen({ role, assignments=[] }) {
   const [err, setErr] = useState("");
   const nav = React.useContext(NavCtx);
   const [prog, setProg] = useState([]);       // class-subject progress lines of every teacher the caller may see
+  const [prof, setProf] = useState(null);     // the teacher whose profile is open (principal)
   useEffect(()=>{
     let alive = true;
     (async ()=>{
@@ -8714,7 +8890,7 @@ function AnalyticsScreen({ role, assignments=[] }) {
     return ()=>{ alive = false; };
   }, [view]);
   const tab = (id, label)=>(
-    <button key={id} onClick={()=>{ setErr(""); setView(id); }} style={{ padding:"9px 12px", borderRadius:12, border:"1.5px solid " + (view === id ? "#0A2463" : "#D6DEF5"),
+    <button key={id} data-an-tab={id} onClick={()=>{ setErr(""); setProf(null); setView(id); }} style={{ padding:"9px 12px", borderRadius:12, border:"1.5px solid " + (view === id ? "#0A2463" : "#D6DEF5"),
       background:view === id ? "#0A2463" : "white", color:view === id ? "white" : "#111111", fontWeight:800, fontSize:14, cursor:"pointer", fontFamily:font }}>{label}</button>);
   const dayChips = (
     <div style={{ display:"flex", gap:6 }}>
@@ -8733,7 +8909,7 @@ function AnalyticsScreen({ role, assignments=[] }) {
         <Card>
           <Ttl>My numbers · last {D} days</Ttl>
           <div style={{ fontSize:13, color:"#4A5065" }}>These are the same numbers the principal sees for you. They count what was done in the app, not the quality of teaching.</div>
-          <AnTeacherDetail r={r} days={D} lines={linesOf(r.teacher_id)} mine={true} />
+          <AnTeacherDetail r={r} days={D} lines={linesOf(r.teacher_id)} mine={true} onProfile={()=>setView("myprofile")} />
         </Card>);
     } else {
       const sum = (f)=>rows.reduce((a, r)=>a + Number(f(r)), 0);
@@ -8786,7 +8962,7 @@ function AnalyticsScreen({ role, assignments=[] }) {
                   </div>
                   {t.exp > 0 && <AnBar done={t.done} total={t.exp} color="#0A2463" />}
                 </button>
-                {open && <AnTeacherDetail r={r} days={D} lines={linesOf(r.teacher_id)} />}
+                {open && <AnTeacherDetail r={r} days={D} lines={linesOf(r.teacher_id)} onProfile={()=>{ setProf(r.teacher_id); setView("profiles"); }} />}
               </Card>);
           })}
         </React.Fragment>);
@@ -8873,11 +9049,13 @@ function AnalyticsScreen({ role, assignments=[] }) {
           </Card>))}
       </React.Fragment>);
   }
+  if (view === "profiles") body = prof ? <TeacherProfile teacherId={prof} onBack={()=>setProf(null)} /> : <TeacherProfileList onOpen={setProf} />;
+  if (view === "myprofile") body = <TeacherProfile mine={true} />;
   return (
     <div style={{ padding:"16px 16px 90px", display:"flex", flexDirection:"column", gap:12, fontFamily:font }}>
       <div style={{ fontSize:19, fontWeight:700, fontFamily:fontHead, color:"#111111" }}>Analytics</div>
       <div style={{ display:"flex", gap:6, flexWrap:"wrap" }}>
-        {isPrincipal ? [tab("teachers", "Teacher analytics"), tab("students", "Student analytics"), tab("school", "School")] : [tab("mine", "My numbers"), tab("students", "Student analytics")]}
+        {isPrincipal ? [tab("teachers", "Teacher analytics"), tab("profiles", "Teacher profiles"), tab("students", "Student analytics"), tab("school", "School")] : [tab("mine", "My numbers"), tab("myprofile", "My profile"), tab("students", "Student analytics")]}
       </div>
       {err && <DayNote tone="bad">{err}</DayNote>}
       {body}
