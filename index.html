@@ -703,6 +703,8 @@ function FamilyHome({ role }) {
   const [tick, setTick] = useState(0);
   const [feedback, setFeedback] = useState({});
   const [week, setWeek] = useState(null);
+  const [profile, setProfile] = useState(false);     // the full mistake profile of the chosen child
+  const [hwTopics, setHwTopics] = useState({});      // { student id: { homework id: [topic, ...] } }
   useEffect(()=>{
     let alive = true;
     (async ()=>{
@@ -719,6 +721,10 @@ function FamilyHome({ role }) {
         const wk = await db.rpc("family_week");
         if (!alive) return;
         if (wk.error) console.error("[family week]", wk.error); else setWeek(wk.data || null);
+        // The topics behind each piece of homework. Optional too.
+        const ht = await db.rpc("family_homework_topics");
+        if (!alive) return;
+        if (ht.error) console.error("[family homework topics]", ht.error); else setHwTopics((ht.data && ht.data.children) || {});
       } catch(e) { console.error("[family load]", e); if (alive) setErr("Could not load. Check the internet connection and try again."); }
     })();
     return ()=>{ alive = false; };
@@ -739,6 +745,7 @@ function FamilyHome({ role }) {
   const first = (s.name || "").split(" ")[0];
   const exams = familyExamGroups(s.marks);
   const statusTone = { "Graded":["#0A2463","#EEF3FF"], "Submitted":["#0A2463","#EEF3FF"], "Late":["#111111","#E9E9EC"], "Not Submitted":["#FFFFFF","#111111"] };
+  if (profile) return wrap(<MistakeProfile studentId={s.student_id} role={role} onBack={()=>setProfile(false)} />);
 
   return wrap(
     <React.Fragment>
@@ -763,6 +770,7 @@ function FamilyHome({ role }) {
 
       <FamilyWeek wk={week} role={role} child={((week && week.children) || []).find(c=>c.student_id === s.student_id)} />
       <FamilyGaps studentId={s.student_id} role={role} />
+      <FamilyHabits studentId={s.student_id} role={role} onOpenProfile={()=>setProfile(true)} />
       <FamilyProgress studentId={s.student_id} />
       <FamilyLinks studentId={s.student_id} />
       {role === "Student" && <FamilyHouseRace totals={data.house_totals} house={s.house} />}
@@ -848,6 +856,11 @@ function FamilyHome({ role }) {
                 {w.subject || "General"}{w.due_date ? " · due " + examFmtDate(w.due_date) : ""}
                 {w.score !== null && w.score !== undefined ? " · " + Number(w.score) + (w.max_score ? " / " + Number(w.max_score) : "") + " marks" : ""}
               </div>
+              {((hwTopics[s.student_id] || {})[w.homework_id] || []).length > 0 && (
+                <div data-hw-topics={w.homework_id} style={{ fontSize:12, color:"#111111", marginTop:3 }}>
+                  On: {hwTopics[s.student_id][w.homework_id].map(t=>t.topic).join(", ")}
+                  {hwTopics[s.student_id][w.homework_id].some(t=>t.to_fix) && <b> · covers one of the topics to fix</b>}
+                </div>)}
             </div>
           );
         })}
@@ -871,7 +884,7 @@ const GAP_STATUS = {
 function gapCodesText(g) { return ((g && g.codes) || []).map(c=>c.meaning).join("; "); }
 function gapDay(ts) { return ts ? examFmtDate(String(ts).slice(0, 10)) : ""; }
 
-function GapQuiz({ gap, onDone }) {
+function GapQuiz({ gap, onDone, kind="gap" }) {
   const [quiz, setQuiz]     = useState(null);     // { attempt_id, questions }
   const [ans, setAns]       = useState({});
   const [at, setAt]         = useState(0);
@@ -883,11 +896,16 @@ function GapQuiz({ gap, onDone }) {
     let alive = true;
     (async ()=>{
       try {
-        const res = await db.rpc("gap_quiz_start", { p_gap_id:gap.id });
+        const res = kind === "habit" ? await db.rpc("habit_quiz_start", { p_habit_id:gap.id }) : await db.rpc("gap_quiz_start", { p_gap_id:gap.id });
         if (!alive) return;
         if (res.error) { console.error("[quiz start]", res.error); setErr(dbErrText(res.error)); return; }
-        if (!res.data || !res.data.available) { setErr("Practice questions for this topic are not ready yet. We have been told and they are being prepared."); return; }
-        logEvent("action", "quiz-start");
+        if (!res.data || !res.data.available) {
+          setErr(kind === "habit" ? "Practice questions for this mistake are not ready yet. We have been told and they are being prepared."
+            : res.data && res.data.retest ? "Re-test questions for this topic are not ready yet. We have been told and they are being prepared."
+            : "Practice questions for this topic are not ready yet. We have been told and they are being prepared.");
+          return;
+        }
+        logEvent("action", kind === "habit" ? "habit-quiz-start" : res.data.retest ? "retest-start" : "quiz-start");
         setQuiz(res.data);
       } catch(e) { console.error("[quiz start]", e); if (alive) setErr("Could not open the quiz. Check the internet connection and try again."); }
     })();
@@ -897,7 +915,7 @@ function GapQuiz({ gap, onDone }) {
     if (busy) return;
     setBusy(true); setErr("");
     try {
-      const res = await db.rpc("gap_quiz_submit", { p_attempt_id:quiz.attempt_id, p_answers:ans });
+      const res = await db.rpc(kind === "habit" ? "habit_quiz_submit" : "gap_quiz_submit", { p_attempt_id:quiz.attempt_id, p_answers:ans });
       if (res.error) { console.error("[quiz submit]", res.error); setErr(dbErrText(res.error)); return; }
       setResult(res.data);
     } catch(e) { console.error("[quiz submit]", e); setErr("Could not send the answers. Check the internet connection and try again."); }
@@ -906,7 +924,7 @@ function GapQuiz({ gap, onDone }) {
   const head = (
     <Card>
       <div style={{ display:"flex", justifyContent:"space-between", alignItems:"center", gap:8 }}>
-        <Ttl>Practice quiz</Ttl>
+        <Ttl>{quiz && quiz.retest ? "Re-test" : "Practice quiz"}</Ttl>
         <button onClick={()=>onDone()} style={{ padding:"7px 12px", borderRadius:10, border:"1.5px solid #0A2463", background:"white", color:"#0A2463", fontWeight:800, fontSize:13, cursor:"pointer", fontFamily:font }}>{result ? "Done" : "← Back"}</button>
       </div>
       <div style={{ fontSize:14, fontWeight:800, color:"#111111" }}>{gap.subject} · {gap.topic}</div>
@@ -917,7 +935,8 @@ function GapQuiz({ gap, onDone }) {
   const qs = quiz.questions || [];
   if (result) {
     const byId = {}; (result.review || []).forEach(r=>{ byId[r.question_id] = r; });
-    const line = result.status === "ready" ? "Well done. The quizzes are passed. Your teacher will now check and close this topic."
+    const line = result.retest ? (result.passed ? "Passed. This topic has stayed fixed." : "Not passed. You need " + result.pass_percent + "%. This topic is open again and practice starts over. Read the notes below.")
+      : result.status === "ready" ? (kind === "habit" ? "Well done. The practice is done. The next exam will show whether the habit is gone." : "Well done. The quizzes are passed. Your teacher will now check and close this topic.")
       : result.passed ? "Passed. " + result.passes + " of " + result.needed + " quizzes done. Take the next one on another day."
       : "Not yet. You need " + result.pass_percent + "% to pass. Read the notes below and try again.";
     return (
@@ -1015,7 +1034,7 @@ function FamilyGaps({ studentId, role }) {
           <span style={{ display:"inline-flex", alignItems:"center", gap:6, padding:"5px 11px 5px 9px", borderRadius:20, background:UI.ink, color:"white", fontSize:12, fontWeight:800 }}>
             <Ic n="warn" s={15} w={2.2} />{gaps.filter(g=>g.status === "open" || g.status === "practising").length} need practice</span>)}
       </div>
-      <div style={{ fontSize:12, color:"#4A5065", marginBottom:8 }}>Each one comes from an exam question that lost marks. Pass {needed} short quiz{needed === 1 ? "" : "zes"} on different days, then the teacher checks and closes it.</div>
+      <div style={{ fontSize:12, color:"#4A5065", marginBottom:8 }}>Each one comes from an exam question that lost marks. Pass {needed} short quiz{needed === 1 ? "" : "zes"} on different days, then the teacher checks and closes it.{Number(data.retest_weeks) ? " " + plural(data.retest_weeks, "week") + " after it is closed there is one re-test." : ""}</div>
       {err && <div style={{ fontSize:13, color:"#B42318", fontWeight:600, marginBottom:8 }}>{err}</div>}
       {gaps.map(g=>{
         const st = GAP_STATUS[g.status] || GAP_STATUS.open, live = g.status === "open" || g.status === "practising";
@@ -1023,12 +1042,21 @@ function FamilyGaps({ studentId, role }) {
           <div key={g.id} style={{ padding:"10px 0", borderBottom:"1px solid #EEF3FF" }}>
             <div style={{ display:"flex", justifyContent:"space-between", gap:8, alignItems:"flex-start" }}>
               <div style={{ fontSize:14, fontWeight:800, color:"#111111" }}>{g.subject} · {g.topic}</div>
-              <Badge text={g.status === "ready" ? "Waiting for teacher" : g.status === "closed" ? "Fixed ✓" : st.label} color={st.color} bg={st.bg} />
+              <Badge text={g.status === "ready" ? "Waiting for teacher" : g.status === "closed" ? (g.retest_due ? "Re-test due" : g.retest_result === "passed" ? "Fixed ✓ · re-test passed" : "Fixed ✓") : st.label}
+                color={g.retest_due ? "white" : st.color} bg={g.retest_due ? UI.ink : st.bg} />
             </div>
             {g.chapter_name && <div style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>Ch {g.chapter_no} · {g.chapter_name}</div>}
             {gapCodesText(g) && <div style={{ fontSize:13, color:"#111111", marginTop:4 }}>What went wrong: {gapCodesText(g)}</div>}
             {g.status !== "closed" && <div style={{ fontSize:13, color:"#111111", marginTop:4 }}>{g.passes} of {needed} quiz{needed === 1 ? "" : "zes"} passed{g.last_percent !== null && g.last_percent !== undefined ? " · last quiz " + g.last_percent + "%" : ""}</div>}
             {g.na_reason && <div style={{ fontSize:12, color:"#4A5065", marginTop:4 }}>Not attempted in the exam: {g.na_reason}{g.na_note ? " (" + g.na_note + ")" : ""}</div>}
+            {g.status !== "closed" && g.retest_result === "failed" && <div data-retest-failed={g.id} style={{ fontSize:13, color:"#111111", marginTop:4, fontWeight:700 }}>The re-test on {gapDay(g.retest_at)} was not passed{g.retest_percent !== null && g.retest_percent !== undefined ? " (" + g.retest_percent + "%)" : ""}, so this topic is open again.</div>}
+            {(g.homework || []).length > 0 && <div data-gap-homework={g.id} style={{ fontSize:12, color:"#4A5065", marginTop:4 }}>Homework on this topic: {g.homework.slice(0, 3).map(w=>w.title + " (" + w.status + ")").join(", ")}</div>}
+            {g.retest_due && (role === "Student"
+              ? (Number(g.bank) >= 3
+                  ? <div style={{ marginTop:8 }}><div style={{ fontSize:13, color:"#111111", marginBottom:6 }}>One short quiz to check this has stayed fixed. If it is not passed, the topic opens again.</div><Btn onClick={()=>setQuizGap(g)}>Start the re-test</Btn></div>
+                  : <div style={{ fontSize:12, color:"#111111", marginTop:6 }}>A re-test is due, and its questions are not ready yet.</div>)
+              : <div style={{ fontSize:12, color:"#4A5065", marginTop:6 }}>A re-test is due. It is taken from the student's own login.</div>)}
+            {g.status === "closed" && !g.retest_due && !g.retest_at && g.retest_due_on && <div style={{ fontSize:12, color:"#4A5065", marginTop:4 }}>Re-test from {gapDay(g.retest_due_on)}, to check it has stayed fixed.</div>}
             {g.needs_reason && (
               <div style={{ background:"#EEF3FF", borderRadius:10, padding:10, marginTop:8 }}>
                 <div style={{ fontSize:13, fontWeight:800, color:"#111111", marginBottom:6 }}>This question was not attempted in the exam. What happened?</div>
@@ -1223,6 +1251,280 @@ function FamilyLinks({ studentId }) {
       <MissedCard missed={mine.missed} family={true} />
       <JourneyCard journey={mine.journey} />
     </React.Fragment>);
+}
+
+// ─── Stage 24: mistake habits, the mistake-type profile and exam skills ───────────────────────────
+// A topic gap belongs to one chapter. A habit is the same kind of mistake in two exams in a row of a subject, whatever
+// the chapters. Practice moves it on; it is fixed only when a later exam comes back clean and the teacher confirms.
+const HABIT_STATUS = {
+  open:       { label:"To practise",            color:"#111111", bg:"#E9E9EC" },
+  practising: { label:"Practising",             color:"#0A2463", bg:"#EEF3FF" },
+  ready:      { label:"Practice done",          color:"#0A2463", bg:"#C9D4F0" },
+  confirm:    { label:"Clean in the last exam", color:"#0A2463", bg:"#C9D4F0" },
+  closed:     { label:"Fixed",                  color:"#4A5065", bg:"#F1F3F8" },
+};
+// The six families sit behind the subject mistakes. Teachers never tag them; they show what repeats across subjects.
+const MISTAKE_FAMILY = { "Conceptual":"Concept", "Computational":"Calculation", "Procedural":"Steps", "Precision":"Precision", "Visual":"Diagrams", "Language gap":"Language" };
+const QTYPE_LABEL = { written:"written questions", mcq:"multiple choice questions", fill:"fill in the blanks" };
+function plural(n, one, many) { return Number(n) + " " + (Number(n) === 1 ? one : (many || one + "s")); }
+function habitProgress(h, needed) {
+  if (h.status === "closed") return "Fixed" + (h.closed_at ? " on " + gapDay(h.closed_at) : "") + (h.close_kind === "clean_exam" ? " · a later exam came back clean" : " · teacher's decision");
+  if (h.status === "confirm") return "No such mistake in " + (h.clean ? h.clean.exam + " (" + progDay(h.clean.date) + ")" : "the last exam") + ". Waiting for the teacher to confirm.";
+  if (h.status === "ready") return "Practice done: " + Number(h.passes) + " of " + needed + " quizzes passed. The next exam will show whether the habit is gone.";
+  return Number(h.attempts) === 0 ? "No practice quiz taken yet" : Number(h.passes) + " of " + needed + " quizzes passed" + (h.last_percent !== null && h.last_percent !== undefined ? " · last quiz " + h.last_percent + "%" : "");
+}
+// What the numbers say about how the student sits an exam. Each line carries its counts and one thing to do.
+function skillFlags(sk) {
+  const s = sk || {}, na = s.not_attempted || {}, inc = s.incomplete || {}, lg = s.long || {}, sh = s.short || {}, out = [];
+  if (na.last_two) out.push({ key:"nil", text:"Left " + plural(na.last_two_questions, "question") + " unanswered across the last two exams",
+    advice:"Ask what happened on each one. If it was time, practise one paper against the clock. If it was not knowing, the topic is already under Topics to fix." });
+  if (inc.last_two) out.push({ key:"inc", text:"Left " + plural(inc.last_two_questions, "answer") + " unfinished across the last two exams",
+    advice:"See where the answers stop. Practise writing the full answer, last line included." });
+  const lp = progPct(lg.score, lg.max), sp = progPct(sh.score, sh.max);
+  if (Number(lg.n) >= 4 && Number(sh.n) >= 4 && lp !== null && sp !== null && lp <= sp - 20) out.push({ key:"long",
+    text:"Scores " + lp + "% on long questions (4 marks or more) and " + sp + "% on short ones",
+    advice:"Practise planning a long answer: list the points first, then write." });
+  const ts = (s.types || []).filter(t=>Number(t.n) >= 4 && Number(t.max) > 0).map(t=>({ type:t.type, pct:progPct(t.score, t.max) }));
+  if (ts.length >= 2) {
+    const lo = ts.reduce((a, b)=>b.pct < a.pct ? b : a), hi = ts.reduce((a, b)=>b.pct > a.pct ? b : a);
+    if (hi.pct - lo.pct >= 20) out.push({ key:"type", text:"Scores " + lo.pct + "% on " + (QTYPE_LABEL[lo.type] || lo.type) + " and " + hi.pct + "% on " + (QTYPE_LABEL[hi.type] || hi.type),
+      advice:"Give more practice in the weaker kind of question." });
+  }
+  return out;
+}
+// One square per exam of that subject, oldest first: black with the count where the mistake was marked, a tick where it was not.
+function HabitExams({ exams }) {
+  const rows = (exams || []).slice(-8);
+  if (rows.length === 0) return null;
+  return (
+    <div data-habit-exams="1" style={{ display:"flex", gap:6, flexWrap:"wrap", marginTop:8 }}>
+      {rows.map((x, i)=>{ const n = Number(x.n); return (
+        <div key={i} title={x.title} style={{ minWidth:70, padding:"6px 8px", borderRadius:8, border:"1.5px solid " + (n ? UI.ink : UI.soft), background:n ? UI.ink : "white", color:n ? "white" : UI.navy, textAlign:"center" }}>
+          <div style={{ fontSize:16, fontWeight:800, lineHeight:1.1 }}>{n ? n : "✓"}</div>
+          <div style={{ fontSize:12, fontWeight:700 }}>{x.exam}</div>
+          <div style={{ fontSize:12 }}>{progDay(x.date)}{x.class ? " · Cl " + x.class : ""}</div>
+        </div>); })}
+    </div>);
+}
+// The teacher's buttons on one habit: confirm when an exam came back clean, keep open, or close early with a reason.
+function HabitActions({ h, busy, onDecide }) {
+  const [act, setAct] = useState(null);      // { action, reason }
+  if (!h.can_decide || h.status === "closed") return null;
+  const small = (label, onClick, color)=>(
+    <button onClick={onClick} disabled={busy} style={{ padding:"8px 12px", borderRadius:10, border:"1.5px solid " + (color || "#0A2463"), background:"white", color:color || "#0A2463", fontWeight:800, fontSize:13, cursor:"pointer", fontFamily:font }}>{label}</button>);
+  return (
+    <div style={{ marginTop:10 }}>
+      {act && (
+        <div style={{ marginBottom:8 }}>
+          <Inp label={act.action === "close" ? (h.status === "confirm" ? "Note (optional)" : "Why are you closing it before an exam has come back clean?") : "Why should it stay open?"}
+            value={act.reason} onChange={e=>{ const v = e.target.value; setAct(a=>a ? { ...a, reason:v.slice(0, 300) } : a); }} />
+        </div>)}
+      <div style={{ display:"flex", gap:8, flexWrap:"wrap" }}>
+        {act
+          ? <React.Fragment>{small(act.action === "close" ? "Close the habit now" : "Keep it open", ()=>{ onDecide(h, act.action, act.reason); setAct(null); }, act.action === "close" ? "#0A2463" : "#111111")}{small("Cancel", ()=>setAct(null), "#4A5065")}</React.Fragment>
+          : h.status === "confirm"
+            ? <React.Fragment>{small("Confirm it is fixed", ()=>setAct({ action:"close", reason:"" }), "#0A2463")}{small("Keep open", ()=>setAct({ action:"keep_open", reason:"" }), "#111111")}</React.Fragment>
+            : small("Close without a clean exam", ()=>setAct({ action:"close", reason:"" }), "#4A5065")}
+      </div>
+    </div>);
+}
+function HabitRow({ h, needed, role, busy, onPractise, onDecide, showName }) {
+  const st = HABIT_STATUS[h.status] || HABIT_STATUS.open, live = h.status === "open" || h.status === "practising";
+  return (
+    <div data-habit={h.id} style={{ padding:"10px 0", borderBottom:"1px solid #EEF3FF" }}>
+      {showName && <div style={{ fontSize:14, fontWeight:800, color:"#111111" }}>{h.roll_number ? h.roll_number + " · " : ""}{h.name}</div>}
+      <div style={{ display:"flex", justifyContent:"space-between", gap:8, alignItems:"flex-start" }}>
+        <div style={{ fontSize:14, fontWeight:showName ? 600 : 800, color:"#111111" }}>{h.subject} · {h.meaning}</div>
+        <Badge text={st.label} color={st.color} bg={st.bg} />
+      </div>
+      {h.example && <div style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>For example: {h.example}</div>}
+      <HabitExams exams={h.exams} />
+      <div style={{ fontSize:13, color:"#111111", marginTop:6, fontWeight:700 }}>{habitProgress(h, needed)}</div>
+      {h.carried && <div style={{ marginTop:4 }}><Badge text={"From Class " + h.opened_class + (h.opened_year ? " · " + h.opened_year : "")} color="#111111" bg="white" /></div>}
+      {Number(h.reopened_count) > 0 && <div style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>Came back {plural(h.reopened_count, "time")} after being fixed.</div>}
+      {h.status !== "closed" && h.decision_note && h.kept_open_at && <div style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>Kept open {gapDay(h.kept_open_at)}: {h.decision_note}</div>}
+      {live && role === "Student" && (Number(h.bank) >= 3
+        ? <div style={{ marginTop:8 }}><Btn onClick={()=>onPractise(h)}>Practise this mistake</Btn></div>
+        : <div style={{ fontSize:12, color:"#111111", marginTop:6 }}>Practice questions for this mistake are not ready yet. The habit is still tracked in every exam.</div>)}
+      {live && role === "Parent" && <div style={{ fontSize:12, color:"#4A5065", marginTop:6 }}>{Number(h.bank) >= 3 ? "The practice quiz is taken from the student's own login." : "Practice questions for this mistake are not ready yet. The habit is still tracked in every exam."}</div>}
+      {live && role !== "Student" && role !== "Parent" && Number(h.bank) < 3 && <div style={{ fontSize:12, color:"#111111", marginTop:6 }}>Practice is not available yet for this mistake. AgentEdge has been told.</div>}
+      {onDecide && <HabitActions h={h} busy={busy} onDecide={onDecide} />}
+    </div>);
+}
+
+// Student and parent home: the habits to fix, with the way into the full profile.
+function FamilyHabits({ studentId, role, onOpenProfile }) {
+  const [data, setData] = useState(null);
+  const [tick, setTick] = useState(0);
+  const [quiz, setQuiz] = useState(null);
+  useEffect(()=>{
+    let alive = true;
+    (async ()=>{
+      try {
+        const res = await db.rpc("mistake_profile", { p_student:studentId });
+        if (!alive) return;
+        if (res.error) { console.error("[mistake profile]", res.error); return; }
+        setData(res.data || null);
+      } catch(e) { console.error("[mistake profile]", e); }
+    })();
+    return ()=>{ alive = false; };
+  }, [studentId, tick]);
+  if (quiz) return <GapQuiz gap={quiz} kind="habit" onDone={()=>{ setQuiz(null); setTick(t=>t + 1); }} />;
+  if (!data || (data.exams || []).length === 0) return null;
+  const habits = (data.habits || []), live = habits.filter(h=>h.status !== "closed"), needed = Number(data.passes_needed) || 2;
+  const flags = skillFlags(data.skills), top = (data.types || []).slice().sort((a, b)=>Number(b.total) - Number(a.total)).slice(0, 3);
+  return (
+    <Card style={live.length ? { border:"1.5px solid " + UI.ink } : {}}>
+      <div style={{ display:"flex", alignItems:"center", justifyContent:"space-between", gap:8, flexWrap:"wrap", marginBottom:8 }}>
+        <div style={{ display:"flex", alignItems:"center", gap:8, color:UI.navy }}><Ic n="target" s={22} /><span style={{ fontFamily:fontHead, fontSize:20, fontWeight:700, color:UI.ink }}>Mistake habits</span></div>
+        {live.length > 0 && (
+          <span style={{ display:"inline-flex", alignItems:"center", gap:6, padding:"5px 11px 5px 9px", borderRadius:20, background:UI.ink, color:"white", fontSize:12, fontWeight:800 }}>
+            <Ic n="warn" s={15} w={2.2} />{live.length} to fix</span>)}
+      </div>
+      <div style={{ fontSize:12, color:"#4A5065", marginBottom:4 }}>A habit is the same kind of mistake in two exams in a row, whatever the chapter. Practice helps. It is fixed when a later exam comes back clean and the teacher confirms.</div>
+      {habits.length === 0 && <div style={{ fontSize:14, color:"#111111", fontWeight:700, padding:"6px 0" }}>No mistake has repeated in two exams in a row.</div>}
+      {live.map(h=><HabitRow key={h.id} h={h} needed={needed} role={role} onPractise={(x)=>setQuiz({ id:x.id, subject:x.subject, topic:x.meaning })} />)}
+      {top.length > 0 && <div style={{ fontSize:13, color:"#111111", marginTop:10 }}>Most marks lost to: {top.map(t=>t.meaning + " (" + plural(t.total, "question") + ")").join(", ")}</div>}
+      {flags.length > 0 && <div style={{ fontSize:13, color:"#111111", marginTop:4 }}>{plural(flags.length, "exam skill")} to work on.</div>}
+      <div style={{ marginTop:10 }}><SoftBtn onClick={onOpenProfile} label="Open the full mistake profile">Open the full mistake profile</SoftBtn></div>
+    </Card>);
+}
+
+// The profile, on its own screen: every exam in order, class after class.
+function MistakeProfile({ studentId, role, onBack, showToast }) {
+  const [data, setData] = useState(null);
+  const [err, setErr]   = useState("");
+  const [tick, setTick] = useState(0);
+  const [busy, setBusy] = useState(false);
+  const [quiz, setQuiz] = useState(null);
+  const staff = role === "Teacher" || role === "Principal";
+  useEffect(()=>{ logEvent("screen", "MistakeProfile"); }, []);
+  useEffect(()=>{
+    let alive = true;
+    (async ()=>{
+      try {
+        const res = await db.rpc("mistake_profile", { p_student:studentId });
+        if (!alive) return;
+        if (res.error) { console.error("[mistake profile]", res.error); setErr(dbErrText(res.error)); return; }
+        setErr(""); setData(res.data || {});
+      } catch(e) { console.error("[mistake profile]", e); if (alive) setErr("Could not load the mistake profile. Check the internet connection and try again."); }
+    })();
+    return ()=>{ alive = false; };
+  }, [studentId, tick]);
+  const decide = async (h, action, reason)=>{
+    if (busy) return;
+    setBusy(true); setErr("");
+    try {
+      const res = await db.rpc("habit_decide", { p_habit_id:h.id, p_action:action, p_reason:reason || null });
+      if (res.error) { console.error("[habit decide]", res.error); setErr(dbErrText(res.error)); return; }
+      setTick(t=>t + 1);
+      if (showToast) showToast(action === "close" ? "Habit closed" : "Habit kept open");
+    } catch(e) { console.error("[habit decide]", e); setErr("Could not save. Try again."); }
+    finally { setBusy(false); }
+  };
+  const back = <button onClick={onBack} style={{ alignSelf:"flex-start", minHeight:44, padding:"8px 14px", borderRadius:10, border:"1.5px solid #0A2463", background:"white", color:"#0A2463", fontWeight:800, fontSize:14, cursor:"pointer", fontFamily:font }}>← Back</button>;
+  if (quiz) return <GapQuiz gap={quiz} kind="habit" onDone={()=>{ setQuiz(null); setTick(t=>t + 1); }} />;
+  const d = data || {}, exams = d.exams || [], types = d.types || [], habits = d.habits || [], fams = d.families || [], sk = d.skills || {};
+  const needed = Number(d.passes_needed) || 2, flags = skillFlags(sk), s = d.student || {};
+  const subjects = []; exams.forEach(x=>{ if (subjects.indexOf(x.subject) < 0) subjects.push(x.subject); });
+  const th = { padding:"6px 8px", fontSize:12, fontWeight:800, color:"#4A5065", textAlign:"center", borderBottom:"1.5px solid " + UI.ink, verticalAlign:"bottom", whiteSpace:"nowrap" };
+  const td = { padding:"7px 8px", fontSize:14, textAlign:"center", borderBottom:"1px solid #EEF3FF", minWidth:56 };
+  const stick = { position:"sticky", left:0, background:"white", zIndex:1, maxWidth:150 };     // the mistake name stays in view when the exams scroll sideways on a phone
+  const maxFam = fams.reduce((a, f)=>Math.max(a, Number(f.total)), 0), na = sk.not_attempted || {}, inc = sk.incomplete || {};
+  return (
+    <div data-mistake-profile="1" style={{ display:"flex", flexDirection:"column", gap:12, fontFamily:font }}>
+      {back}
+      {err && <Card><div style={{ fontSize:13, color:"#B42318", fontWeight:600 }}>{err}</div></Card>}
+      {!data && !err && <Card><div style={{ fontSize:13, color:"#4A5065" }}>Loading…</div></Card>}
+      {data && (
+        <Card>
+          <div style={{ fontFamily:fontHead, fontSize:22, fontWeight:700, color:UI.ink }}>Mistake profile</div>
+          <div style={{ fontSize:14, color:"#4A5065", marginTop:2 }}>{s.name}{s.class ? " · Class " + s.class + (s.section || "") : ""}</div>
+          <div style={{ fontSize:13, color:"#111111", marginTop:8, lineHeight:1.5 }}>
+            Every exam marked in Pathshala, in order, class after class. The chapters change from exam to exam; the kind of mistake often does not.
+            {exams.length > 0 ? " " + plural(exams.length, "exam") + " so far, from " + progDay(exams[0].date) + "." : ""}
+          </div>
+          {d.whole === false && <div style={{ fontSize:12, color:"#4A5065", marginTop:6 }}>Shown for the subjects you teach this class.</div>}
+        </Card>)}
+      {data && exams.length === 0 && <Card><div style={{ fontSize:14, color:"#111111" }}>No exam has been marked question by question yet. The profile starts with the first one.</div></Card>}
+      {data && exams.length > 0 && (
+        <Card style={habits.some(h=>h.status !== "closed") ? { border:"1.5px solid " + UI.ink } : {}}>
+          <Ttl>Habits</Ttl>
+          <div style={{ fontSize:12, color:"#4A5065", marginBottom:4 }}>The same kind of mistake in two exams in a row of a subject. Each square is one exam: the number of questions with that mistake, or a tick.</div>
+          {habits.length === 0 && <div style={{ fontSize:14, color:"#111111", fontWeight:700 }}>No mistake has repeated in two exams in a row.</div>}
+          {habits.map(h=><HabitRow key={h.id} h={h} needed={needed} role={role} busy={busy} onPractise={(x)=>setQuiz({ id:x.id, subject:x.subject, topic:x.meaning })} onDecide={staff ? decide : null} />)}
+        </Card>)}
+      {data && subjects.map(sub=>{
+        const ex = exams.filter(x=>x.subject === sub), ty = types.filter(t=>t.subject === sub);
+        return (
+          <Card key={sub}>
+            <Ttl>{sub}: mistakes, exam by exam</Ttl>
+            {ty.length === 0 && <div style={{ fontSize:13, color:"#4A5065", marginBottom:6 }}>No marks were lost to a named mistake in {plural(ex.length, "exam")}.</div>}
+            <div style={{ overflowX:"auto" }}>
+              <table data-mistake-grid={sub} style={{ borderCollapse:"collapse", width:"100%" }}>
+                <thead>
+                  <tr>
+                    <th style={{ ...th, ...stick, textAlign:"left" }}>Mistake</th>
+                    {ex.map((x, i)=>(
+                      <th key={x.paper_id} style={th}>
+                        {(i === 0 || ex[i - 1].class !== x.class) && <div style={{ color:UI.navy }}>Class {x.class}{x.year ? " · " + x.year : ""}</div>}
+                        <div style={{ color:UI.ink }}>{x.exam}</div><div style={{ fontWeight:600 }}>{progDay(x.date)}</div>
+                      </th>))}
+                    <th style={th}>All</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {ty.map(t=>(
+                    <tr key={t.code}>
+                      <td style={{ ...td, ...stick, textAlign:"left", fontWeight:700, color:UI.ink }}>{t.meaning}{t.habit && t.habit !== "closed" ? <span style={{ marginLeft:6 }}><Badge text="Habit" color="white" bg={UI.ink} /></span> : null}</td>
+                      {ex.map(x=>{ const n = Number((t.by_paper || {})[x.paper_id] || 0); return (
+                        <td key={x.paper_id} style={{ ...td, fontWeight:800, color:n ? "white" : "#A9B4CC", background:n ? UI.ink : "transparent" }}>{n || "·"}</td>); })}
+                      <td style={{ ...td, fontWeight:800, color:UI.ink }}>{Number(t.total)}</td>
+                    </tr>))}
+                  <tr>
+                    <td style={{ ...td, ...stick, textAlign:"left", fontSize:12, color:"#4A5065" }}>Questions that lost marks</td>
+                    {ex.map(x=><td key={x.paper_id} style={{ ...td, fontSize:12, color:"#4A5065", whiteSpace:"nowrap" }}>{Number(x.lost)} of {Number(x.questions)}</td>)}
+                    <td style={td}></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </Card>);
+      })}
+      {data && fams.length > 0 && (
+        <Card>
+          <Ttl>Across subjects</Ttl>
+          <div style={{ fontSize:12, color:"#4A5065", marginBottom:8 }}>The subject mistakes grouped by kind, so a pattern that runs through more than one subject shows up.</div>
+          {fams.map(f=>(
+            <div key={f.family} style={{ marginBottom:9 }}>
+              <div style={{ display:"flex", justifyContent:"space-between", gap:8, fontSize:14, color:UI.ink }}>
+                <b>{MISTAKE_FAMILY[f.family] || f.family}{(f.subjects || []).length > 1 ? " · in " + f.subjects.length + " subjects" : ""}</b><span>{plural(f.total, "question")}</span>
+              </div>
+              <div style={{ height:6, borderRadius:4, background:"#D6DEF5", marginTop:4 }}><div style={{ height:6, borderRadius:4, width:(maxFam ? Math.round(100 * Number(f.total) / maxFam) : 0) + "%", background:(f.subjects || []).length > 1 ? UI.ink : UI.navy }} /></div>
+              <div style={{ fontSize:12, color:"#4A5065", marginTop:3 }}>{(f.subjects || []).map(x=>x.subject + " " + Number(x.n)).join(" · ")}</div>
+            </div>))}
+          {subjects.length < 2 && <div style={{ fontSize:12, color:"#4A5065" }}>Only one subject has exams so far. This fills in as other subjects are marked.</div>}
+        </Card>)}
+      {data && exams.length > 0 && (
+        <Card>
+          <Ttl>Exam skills</Ttl>
+          <div style={{ fontSize:12, color:"#4A5065", marginBottom:8 }}>How the exam is sat, apart from any one topic.</div>
+          {flags.length === 0 && <div style={{ fontSize:14, color:"#111111", fontWeight:700, marginBottom:6 }}>{Number(sk.papers) < 2 ? "Two exams are needed before a pattern can show." : "No pattern to work on in the exams so far."}</div>}
+          {flags.map(f=>(
+            <div key={f.key} data-skill={f.key} style={{ display:"flex", gap:8, padding:"8px 0", borderBottom:"1px solid #EEF3FF" }}>
+              <span style={{ color:UI.ink, flexShrink:0 }}><Ic n="warn" s={18} w={2.2} /></span>
+              <div><div style={{ fontSize:14, fontWeight:800, color:UI.ink }}>{f.text}</div><div style={{ fontSize:13, color:"#374151", marginTop:2 }}>{f.advice}</div></div>
+            </div>))}
+          <div style={{ fontSize:13, color:"#374151", marginTop:8, lineHeight:1.7 }}>
+            Not attempted: {plural(na.questions || 0, "question")} in {Number(na.papers || 0)} of {plural(sk.papers || 0, "exam")}
+            <br />Left unfinished: {plural(inc.questions || 0, "answer")} in {Number(inc.papers || 0)} of {plural(sk.papers || 0, "exam")}
+            {Number((sk.long || {}).max) > 0 && <React.Fragment><br />Long questions (4 marks or more): {Number(sk.long.score)} of {Number(sk.long.max)} marks ({progPct(sk.long.score, sk.long.max)}%)</React.Fragment>}
+            {Number((sk.short || {}).max) > 0 && <React.Fragment><br />Short questions (2 marks or less): {Number(sk.short.score)} of {Number(sk.short.max)} marks ({progPct(sk.short.score, sk.short.max)}%)</React.Fragment>}
+            {(sk.types || []).filter(t=>Number(t.max) > 0).map(t=><React.Fragment key={t.type}><br />{(QTYPE_LABEL[t.type] || t.type).replace(/^./, c=>c.toUpperCase())}: {Number(t.score)} of {Number(t.max)} marks ({progPct(t.score, t.max)}%) in {plural(t.n, "question")}</React.Fragment>)}
+            {(sk.reasons || []).length > 0 && <React.Fragment><br />Reasons given for not attempting: {sk.reasons.map(r=>r.reason + " (" + Number(r.n) + ")").join(", ")}</React.Fragment>}
+          </div>
+        </Card>)}
+    </div>);
 }
 
 // ─── Houses and events — Stage 12: saved in the database, same for everyone ───
@@ -3148,6 +3450,39 @@ function HomeworkTab({ assignment, role, showToast, leaveGuardRef }) {
     if (showToast) showToast("Saved " + dirtyRows.length + " homework record(s)");
   };
 
+  // Stage 24: the topics a piece of homework covers, and what the class needs on each
+  const [topicOptions, setTopicOptions] = useState([]);
+  const [pickedTopics, setPickedTopics] = useState([]);
+  const [topicChapter, setTopicChapter] = useState("");
+  const [hwLinks, setHwLinks]           = useState({});
+  const [linksTick, setLinksTick]       = useState(0);
+  useEffect(()=>{
+    if (!showCreateModal || !createForm.subjectId || !assignment) { setTopicOptions([]); setPickedTopics([]); setTopicChapter(""); return; }
+    let alive = true;
+    (async ()=>{
+      try {
+        const res = await db.rpc("homework_topic_options", { p_class:assignment.class, p_section:assignment.section, p_subject_id:createForm.subjectId });
+        if (!alive) return;
+        setPickedTopics([]); setTopicChapter("");
+        if (res.error) { console.error("[homework topics]", res.error); setTopicOptions([]); return; }
+        setTopicOptions(res.data || []);
+      } catch(e) { console.error("[homework topics]", e); }
+    })();
+    return ()=>{ alive = false; };
+  }, [showCreateModal, createForm.subjectId]);
+  useEffect(()=>{
+    if (!assignment) return;
+    let alive = true;
+    (async ()=>{
+      try {
+        const res = await db.rpc("homework_links", { p_class:assignment.class, p_section:assignment.section });
+        if (!alive) return;
+        if (res.error) console.error("[homework links]", res.error); else setHwLinks(res.data || {});
+      } catch(e) { console.error("[homework links]", e); }
+    })();
+    return ()=>{ alive = false; };
+  }, [assignment && assignment.class, assignment && assignment.section, linksTick]);
+
   const openCreateModal = () => {
     setCreateForm({
       title: "",
@@ -3227,6 +3562,11 @@ function HomeworkTab({ assignment, role, showToast, leaveGuardRef }) {
         if (showToast) showToast("Failed to create homework: " + msg);
         setCreating(false);
         return;
+      }
+      if (pickedTopics.length > 0) {
+        const tr = await db.rpc("homework_topics_set", { p_homework_id:data.homework_id, p_topics:pickedTopics });
+        if (tr.error) { console.error("[homework topics set]", tr.error); if (showToast) showToast("The homework is created, but its topics were not saved: " + dbErrText(tr.error)); }
+        setLinksTick(t=>t + 1);
       }
       const sameSubject = data.subject_id === selectedSubject;
       if (sameSubject) {
@@ -3313,6 +3653,17 @@ function HomeworkTab({ assignment, role, showToast, leaveGuardRef }) {
           {selectedHomework.instructions && (
             <div style={{ fontSize:13, color:"#4A5065", marginTop:6, lineHeight:1.4, fontFamily:font }}>
               {selectedHomework.instructions}
+            </div>
+          )}
+          {((hwLinks[selectedHomework.homework_id] || {}).topics || []).length > 0 && (
+            <div data-hw-links={selectedHomework.homework_id} style={{ marginTop:8, paddingTop:8, borderTop:"1px solid #D6DEF5", fontFamily:font }}>
+              <div style={{ fontSize:13, fontWeight:800, color:"#111111" }}>
+                Topics covered · {plural(hwLinks[selectedHomework.homework_id].gap_students, "student")} with a gap on them, {Number(hwLinks[selectedHomework.homework_id].gap_students_done)} of them handed it in
+              </div>
+              {hwLinks[selectedHomework.homework_id].topics.map(t=>(
+                <div key={t.sub_concept_id} style={{ fontSize:13, color:"#111111", marginTop:4 }}>
+                  <b>{t.topic}</b> · {plural(t.gaps, "student")} with a gap · {t.taught_on ? "taught on " + progDay(t.taught_on) : "no recorded lesson"} · {t.exam ? "tested in " + t.exam.title + " (class scored " + progPct(t.exam.score, t.exam.max) + "%)" : "not tested yet"}
+                </div>))}
             </div>
           )}
         </div>
@@ -3520,6 +3871,28 @@ function HomeworkTab({ assignment, role, showToast, leaveGuardRef }) {
                 </div>
               </div>
             </div>
+
+            {createForm.subjectId && topicOptions.length > 0 && (()=>{
+              const sugg = topicOptions.filter(t=>Number(t.gaps) > 0).sort((a, b)=>Number(b.gaps) - Number(a.gaps)).slice(0, 6);
+              const chapters = []; topicOptions.forEach(t=>{ const k = t.subject + "|" + t.chapter_no; if (!chapters.some(c=>c.key === k)) chapters.push({ key:k, label:"Ch " + t.chapter_no + " · " + t.chapter_name }); });
+              const inCh = topicOptions.filter(t=>t.subject + "|" + t.chapter_no === topicChapter && !sugg.some(x=>x.sub_concept_id === t.sub_concept_id));
+              const toggle = (id)=>setPickedTopics(pk=>pk.indexOf(id) >= 0 ? pk.filter(x=>x !== id) : pk.length >= 8 ? pk : pk.concat([id]));
+              const chip = (t, extra)=>{ const on = pickedTopics.indexOf(t.sub_concept_id) >= 0; return (
+                <button key={t.sub_concept_id} type="button" onClick={()=>toggle(t.sub_concept_id)} aria-pressed={on} style={{ textAlign:"left", minHeight:44, padding:"8px 10px", borderRadius:10, cursor:"pointer", fontFamily:font,
+                  border:"1.5px solid " + (on ? "#0A2463" : "#D6DEF5"), background:on ? "#0A2463" : "white", color:on ? "white" : "#111111", fontWeight:700, fontSize:13 }}>{t.topic}{extra}</button>); };
+              return (
+                <div data-hw-topic-picker="1" style={{ marginTop:12 }}>
+                  <div style={{ fontSize:13, fontWeight:700, color:"#374151" }}>Topics this homework covers (optional)</div>
+                  <div style={{ fontSize:12, color:"#4A5065", margin:"2px 0 8px" }}>A linked topic shows this homework beside the students' gaps, the exam and the lesson on that topic. {pickedTopics.length} of 8 chosen.</div>
+                  {sugg.length > 0 && <div style={{ fontSize:12, fontWeight:800, color:"#111111", marginBottom:4 }}>Students of this class have gaps here</div>}
+                  <div style={{ display:"flex", flexDirection:"column", gap:6 }}>{sugg.map(t=>chip(t, " · " + plural(t.gaps, "student")))}</div>
+                  <div style={{ marginTop:8 }}>
+                    <Sel label="Or choose from a chapter" value={topicChapter} onChange={e=>setTopicChapter(e.target.value)}
+                      options={[{ value:"", label:"— Choose chapter —" }].concat(chapters.map(c=>({ value:c.key, label:c.label })))} />
+                  </div>
+                  <div style={{ display:"flex", flexDirection:"column", gap:6, marginTop:6 }}>{inCh.map(t=>chip(t, ""))}</div>
+                </div>);
+            })()}
 
             <div style={{ display:"flex", gap:8, marginTop:16 }}>
               <button onClick={closeCreateModal} disabled={creating}
@@ -3990,6 +4363,7 @@ function SakhaTab({ assignment, role, showToast }) {
   const [open, setOpen]         = useState(null);     // { session, review, verdicts, added, transcript, audioUrl }
   const [consentForm, setConsentForm] = useState(null);
   const [prep, setPrep]         = useState(null);     // { setup_done, chapters, next, revise }
+  const [reteach, setReteach]   = useState({});       // { topic id: { students, mistakes:[{ meaning, students, moves }] } }
   const [plan, setPlan]         = useState([]);       // topic ids ticked for this period
   const [briefs, setBriefs]     = useState({});       // topic id -> "loading" | { note } | brief
   const [openBrief, setOpenBrief] = useState("");
@@ -4049,6 +4423,21 @@ function SakhaTab({ assignment, role, showToast }) {
   // A different class or subject starts a fresh plan.
   useEffect(()=>{ setPlan([]); setChaptersEdit(null); setOpenBrief(""); setPrep(null); }, [klass, section, subjectId]);
 
+  // Stage 24: the mistakes the class made on each topic with open gaps, and how to re-teach them.
+  useEffect(()=>{
+    if (!klass || !section) { setReteach({}); return; }
+    let alive = true;
+    (async ()=>{
+      try {
+        const res = await db.rpc("reteach_plan", { p_class:klass, p_section:section });
+        if (!alive) return;
+        if (res.error) { console.error("[reteach plan]", res.error); return; }
+        const map = {}; ((res.data && res.data.topics) || []).forEach(t=>{ map[t.sub_concept_id] = t; });
+        setReteach(map);
+      } catch(e) { console.error("[reteach plan]", e); }
+    })();
+    return ()=>{ alive = false; };
+  }, [klass, section]);
   // What to teach: finished chapters, next topics, revise list.
   useEffect(()=>{
     if (!isTeacher || !klass || !subjectId) return;
@@ -4532,6 +4921,11 @@ function SakhaTab({ assignment, role, showToast }) {
           <span>
             <span style={{ color:"#4A5065", fontSize:12, fontWeight:700 }}>Ch {t.chapter_no} · </span>{t.topic}
             {reason && <span style={{ display:"block", fontSize:12, color:"#111111", fontWeight:700 }}>{reason}</span>}
+            {reteach[id] && (reteach[id].mistakes || []).length > 0 && (
+              <span data-reteach-moves={id} style={{ display:"block", fontSize:12, color:"#111111", marginTop:2 }}>
+                Main mistake of {plural(reteach[id].mistakes[0].students, "student")}: <b>{reteach[id].mistakes[0].meaning}</b>.
+                {(reteach[id].mistakes[0].moves || []).length > 0 ? " To re-teach: " + reteach[id].mistakes[0].moves[0] : ""}
+              </span>)}
           </span>
         </label>
         <button onClick={()=>toggleBrief(id)}
@@ -5961,6 +6355,9 @@ function GapsTab({ assignment, role, showToast }) {
   const [act, setAct]     = useState(null);     // { id, action, reason }
   const [busy, setBusy]   = useState(false);
   const [carried, setCarried] = useState([]);
+  const [view, setView]       = useState("gaps");     // gaps | habits | reteach
+  const [habits, setHabits]   = useState(null);       // { habits, skills }
+  const [plan, setPlan]       = useState(null);       // { students, topics }
   useEffect(()=>{ if (assignment) setCs(assignment.class + "|" + assignment.section); }, [assignment && assignment.class, assignment && assignment.section]);
   useEffect(()=>{
     if (!isPrincipal) return;
@@ -5992,6 +6389,13 @@ function GapsTab({ assignment, role, showToast }) {
         if (!alive) return;
         if (res.error) { console.error("[gaps]", res.error); setErr(dbErrText(res.error)); return; }
         setErr(""); setData(res.data || { gaps:[] });
+        // Habits and the re-teach plan of the same class. If either read fails the gaps still show.
+        const hb = await db.rpc("habits_class", { p_class:p[0], p_section:p[1] });
+        if (!alive) return;
+        if (hb.error) console.error("[habits]", hb.error); else setHabits(hb.data || null);
+        const rp = await db.rpc("reteach_plan", { p_class:p[0], p_section:p[1] });
+        if (!alive) return;
+        if (rp.error) console.error("[reteach plan]", rp.error); else setPlan(rp.data || null);
       } catch(e) { console.error("[gaps]", e); if (alive) setErr("Could not load the learning gaps. Try again."); }
     })();
     return ()=>{ alive = false; };
@@ -6007,7 +6411,20 @@ function GapsTab({ assignment, role, showToast }) {
     } catch(e) { console.error("[gap decide]", e); setErr("Could not save. Try again."); }
     finally { setBusy(false); }
   };
+  const decideHabit = async (h, action, reason)=>{
+    if (busy) return;
+    setBusy(true); setErr("");
+    try {
+      const res = await db.rpc("habit_decide", { p_habit_id:h.id, p_action:action, p_reason:reason || null });
+      if (res.error) { console.error("[habit decide]", res.error); setErr(dbErrText(res.error)); return; }
+      setTick(t=>t + 1);
+      if (showToast) showToast(action === "close" ? "Habit closed for " + h.name : "Habit kept open for " + h.name);
+    } catch(e) { console.error("[habit decide]", e); setErr("Could not save. Try again."); }
+    finally { setBusy(false); }
+  };
   const gaps = (data && data.gaps) || [], needed = Number(data && data.passes_needed) || 2;
+  const hl = (habits && habits.habits) || [], skills = (habits && habits.skills) || [], topics = (plan && plan.topics) || [];
+  const liveHabits = hl.filter(h=>h.status !== "closed").length, rs = (data && data.retest_summary) || null;
   const order = ["ready", "open", "practising", "closed"];
   const count = (k)=>gaps.filter(g=>g.status === k).length;
   const shown = filter || order.find(k=>count(k) > 0) || "ready";
@@ -6024,12 +6441,18 @@ function GapsTab({ assignment, role, showToast }) {
         {!isPrincipal && !cs && <div style={{ fontSize:13, color:"#111111" }}>Choose a class first.</div>}
         {err && <div style={{ fontSize:13, color:"#B42318", fontWeight:600, marginTop:8 }}>{err}</div>}
         {data && (
+          <div data-gap-views="1" style={{ display:"flex", gap:6, flexWrap:"wrap", marginTop:10, paddingBottom:10, borderBottom:"1px solid #D6DEF5" }}>
+            {[["gaps", "Topic gaps · " + gaps.filter(g=>g.status !== "closed").length], ["habits", "Mistake habits · " + liveHabits], ["reteach", "How to re-teach · " + topics.length]].map(x=>(
+              <button key={x[0]} data-view={x[0]} aria-pressed={view === x[0]} onClick={()=>setView(x[0])} style={{ minHeight:44, padding:"8px 14px", borderRadius:10, fontSize:14, fontWeight:800, cursor:"pointer", fontFamily:font,
+                border:"1.5px solid " + UI.navy, background:view === x[0] ? UI.navy : "white", color:view === x[0] ? "white" : UI.navy }}>{x[1]}</button>))}
+          </div>)}
+        {data && view === "gaps" && (
           <div style={{ display:"flex", gap:6, flexWrap:"wrap", marginTop:10 }}>
             {order.map(k=>(
               <button key={k} onClick={()=>setFilter(k)} style={{ padding:"7px 10px", borderRadius:14, fontSize:13, fontWeight:800, cursor:"pointer", fontFamily:font,
                 border:"1.5px solid " + (shown === k ? GAP_STATUS[k].color : "#D6DEF5"), background:shown === k ? GAP_STATUS[k].bg : "white", color:GAP_STATUS[k].color }}>{GAP_STATUS[k].label} · {count(k)}</button>))}
           </div>)}
-        {data && data.reteach_summary && gaps.length > 0 && (
+        {data && view === "gaps" && data.reteach_summary && gaps.length > 0 && (
           <div data-reteach-summary="1" style={{ marginTop:12, paddingTop:10, borderTop:"1px solid #D6DEF5", fontSize:13, color:"#111111", lineHeight:1.6 }}>
             <b>Taught again?</b> Of the gaps still open: <b>{Number(data.reteach_summary.not_retaught)}</b> on topics not taught again since the mistake
             · <b>{Number(data.reteach_summary.retaught_open)}</b> taught again and still open
@@ -6037,8 +6460,55 @@ function GapsTab({ assignment, role, showToast }) {
             Fixed after being taught again: <b>{Number(data.reteach_summary.retaught_fixed)}</b>.
             <div style={{ fontSize:12, color:"#4A5065" }}>Counted from confirmed class recordings only. A period that was not recorded is not known.</div>
           </div>)}
+        {data && view === "gaps" && rs && Number(rs.due) + Number(rs.waiting) + Number(rs.passed) + Number(rs.failed) > 0 && (
+          <div data-retest-summary="1" style={{ marginTop:10, paddingTop:10, borderTop:"1px solid #D6DEF5", fontSize:13, color:"#111111", lineHeight:1.6 }}>
+            <b>Re-tests.</b> A closed gap is tested once more {plural(Number(data.retest_weeks) || 3, "week")} later. <b>{Number(rs.due)}</b> due and not taken
+            · <b>{Number(rs.waiting)}</b> waiting for their date · <b>{Number(rs.passed)}</b> passed · <b>{Number(rs.failed)}</b> not passed and open again.
+          </div>)}
       </Card>
-      {isPrincipal && carried.length > 0 && (
+      {view === "habits" && (
+        <Card>
+          <Ttl>Mistake habits</Ttl>
+          <div style={{ fontSize:13, color:"#4A5065", marginBottom:6 }}>
+            A habit opens when the same kind of mistake is marked in two exams in a row of a subject, whatever the chapters. Practice moves it on. It closes when a later exam comes back clean of that mistake and you confirm.
+          </div>
+          {!habits && <div style={{ fontSize:13, color:"#4A5065" }}>Loading…</div>}
+          {habits && hl.length === 0 && <div style={{ fontSize:14, color:"#111111", fontWeight:700 }}>No habit has opened in this class. The first can open after the second marked exam of a subject.</div>}
+          {hl.map(h=><HabitRow key={h.id} h={h} needed={needed} role={role} busy={busy} showName={true} onDecide={decideHabit} />)}
+        </Card>)}
+      {view === "habits" && skills.length > 0 && (
+        <Card>
+          <Ttl>Exam skills to work on</Ttl>
+          <div style={{ fontSize:13, color:"#4A5065", marginBottom:6 }}>Students who left questions unanswered, or answers unfinished, in both of their last two exams.</div>
+          {skills.map(x=>(
+            <div key={x.student_id} data-skill-student={x.student_id} style={{ padding:"8px 0", borderBottom:"1px solid #EEF3FF" }}>
+              <div style={{ fontSize:14, fontWeight:800, color:"#111111" }}>{x.roll_number ? x.roll_number + " · " : ""}{x.name}</div>
+              {skillFlags(x.skills).map(f=><div key={f.key} style={{ fontSize:13, color:"#111111", marginTop:2 }}>{f.text}. <span style={{ color:"#4A5065" }}>{f.advice}</span></div>)}
+            </div>))}
+        </Card>)}
+      {view === "reteach" && (
+        <Card>
+          <Ttl>How to re-teach</Ttl>
+          <div style={{ fontSize:13, color:"#4A5065", marginBottom:6 }}>
+            Topics where students of this class still have a gap, the mistakes behind them, and what to do in class. The steps are suggestions from AgentEdge; use what fits your class.
+          </div>
+          {!plan && <div style={{ fontSize:13, color:"#4A5065" }}>Loading…</div>}
+          {plan && topics.length === 0 && <div style={{ fontSize:14, color:"#111111", fontWeight:700 }}>No topic has an open gap in this class.</div>}
+          {topics.map(t=>(
+            <div key={t.subject + t.sub_concept_id} data-reteach-topic={t.sub_concept_id} style={{ padding:"10px 0", borderBottom:"1px solid #EEF3FF" }}>
+              <div style={{ fontSize:15, fontWeight:800, color:"#111111" }}>{t.topic}</div>
+              <div style={{ fontSize:13, color:"#111111", marginTop:2 }}>
+                {t.subject}{t.chapter_no ? " · Ch " + t.chapter_no : ""} · <b>{Number(t.students)} of {Number(plan.students)} students</b> · {t.taught_again_on ? "taught again on " + progDay(t.taught_again_on) : "not taught again since the mistakes"}
+              </div>
+              {(t.mistakes || []).slice(0, 3).map(m=>(
+                <div key={m.code} style={{ marginTop:8, paddingLeft:10, borderLeft:"3px solid " + UI.navy }}>
+                  <div style={{ fontSize:14, fontWeight:800, color:UI.navy }}>{m.meaning} · {plural(m.students, "student")}</div>
+                  {m.example && <div style={{ fontSize:12, color:"#4A5065" }}>For example: {m.example}</div>}
+                  {(m.moves || []).map((mv, i)=><div key={i} style={{ fontSize:13, color:"#111111", marginTop:3 }}>{i + 1}. {mv}</div>)}
+                </div>))}
+            </div>))}
+        </Card>)}
+      {view === "gaps" && isPrincipal && carried.length > 0 && (
         <Card>
           <Ttl>Gaps carried up from an earlier class</Ttl>
           {carried.map((c, i)=>(
@@ -6048,9 +6518,9 @@ function GapsTab({ assignment, role, showToast }) {
             </div>))}
         </Card>)}
       {cs && !data && !err && <Card><div style={{ fontSize:13, color:"#4A5065" }}>Loading…</div></Card>}
-      {data && gaps.length === 0 && <Card><div style={{ fontSize:13, color:"#4A5065" }}>No learning gaps here yet. They appear after exam marks are entered with mistake circles.</div></Card>}
-      {data && gaps.length > 0 && count(shown) === 0 && <Card><div style={{ fontSize:13, color:"#4A5065" }}>None in this list.</div></Card>}
-      {gaps.filter(g=>g.status === shown).map(g=>{
+      {view === "gaps" && data && gaps.length === 0 && <Card><div style={{ fontSize:13, color:"#4A5065" }}>No learning gaps here yet. They appear after exam marks are entered with mistake circles.</div></Card>}
+      {view === "gaps" && data && gaps.length > 0 && count(shown) === 0 && <Card><div style={{ fontSize:13, color:"#4A5065" }}>None in this list.</div></Card>}
+      {view === "gaps" && gaps.filter(g=>g.status === shown).map(g=>{
         const mine = act && act.id === g.id;
         return (
           <Card key={g.id}>
@@ -6072,6 +6542,14 @@ function GapsTab({ assignment, role, showToast }) {
             {g.needs_reason && <div style={{ fontSize:12, color:"#111111", marginTop:4 }}>The family has not yet said why the question was not attempted.</div>}
             {g.status === "closed" && <div style={{ fontSize:12, color:"#0A2463", marginTop:4, fontWeight:700 }}>Closed {gapDay(g.closed_at)} · {g.close_kind === "quiz_evidence" ? "after the quizzes" : "teacher's decision"}{g.decision_note ? " · " + g.decision_note : ""}</div>}
             {g.status !== "closed" && g.kept_open_at && g.decision_note && <div style={{ fontSize:12, color:"#4A5065", marginTop:4 }}>Kept open {gapDay(g.kept_open_at)}: {g.decision_note}</div>}
+            {g.status === "closed" && (g.retest_due || g.retest_at || g.retest_due_on) && (
+              <div data-retest={g.id} style={{ fontSize:13, color:"#111111", marginTop:4, fontWeight:700 }}>
+                {g.retest_due ? "Re-test due since " + gapDay(g.retest_due_on) + ". The student has not taken it."
+                  : g.retest_result === "passed" ? "Re-test passed on " + gapDay(g.retest_at) + (g.retest_percent !== null && g.retest_percent !== undefined ? " (" + g.retest_percent + "%)" : "") + ". It has stayed fixed."
+                  : "Re-test from " + gapDay(g.retest_due_on)}
+              </div>)}
+            {g.status !== "closed" && g.retest_result === "failed" && <div data-retest={g.id} style={{ fontSize:13, color:"#111111", marginTop:4, fontWeight:700 }}>Open again: the re-test on {gapDay(g.retest_at)} was not passed{g.retest_percent !== null && g.retest_percent !== undefined ? " (" + g.retest_percent + "%)" : ""}.</div>}
+            {(g.homework || []).length > 0 && <div data-gap-homework={g.id} style={{ fontSize:12, color:"#4A5065", marginTop:4 }}>Homework on this topic: {g.homework.slice(0, 3).map(w=>w.title + " (" + w.status + ")").join(", ")}</div>}
             {g.can_decide && g.status !== "closed" && (
               <div style={{ marginTop:10 }}>
                 {mine && (
@@ -6940,13 +7418,13 @@ function PrincipalAlerts({ onOpenTool, onCount }) {
       const res = await dayRpc("principal_alerts");
       if (!alive) return;
       if (res.error) { console.error("[principal alerts]", res.error); return; }
-      if (res.data) { setA(res.data); if (onCount) onCount((res.data.papers_waiting || []).length + (res.data.ready_untouched || []).length + (res.data.no_practice || []).length); }
+      if (res.data) { setA(res.data); if (onCount) onCount((res.data.papers_waiting || []).length + (res.data.ready_untouched || []).length + (res.data.no_practice || []).length + (res.data.habits_waiting || []).length + (res.data.retests_overdue || []).length); }
     })();
     return ()=>{ alive = false; };
   }, []);
   if (!a) return null;
-  const pw = a.papers_waiting || [], ru = a.ready_untouched || [], np = a.no_practice || [];
-  if (pw.length + ru.length + np.length === 0) return null;
+  const pw = a.papers_waiting || [], ru = a.ready_untouched || [], np = a.no_practice || [], hw = a.habits_waiting || [], ro = a.retests_overdue || [];
+  if (pw.length + ru.length + np.length + hw.length + ro.length === 0) return null;
   const row = { fontSize:14, color:"#111111", padding:"5px 0", borderBottom:"1px solid #EEF3FF" };
   return (
     <React.Fragment>
@@ -6966,6 +7444,17 @@ function PrincipalAlerts({ onOpenTool, onCount }) {
         <Card>
           <Ttl>No practice for {a.idle_days}+ days</Ttl>
           {np.map((x, i)=><div key={i} style={row}><b>Class {x.class}{x.section}</b> · {x.students} student{x.students === 1 ? "" : "s"} · {x.gaps} open gap{x.gaps === 1 ? "" : "s"}</div>)}
+        </Card>)}
+      {hw.length > 0 && (
+        <Card>
+          <Ttl>Habits clean in an exam, not confirmed for {a.ready_days}+ days</Ttl>
+          {hw.map((x, i)=><div key={i} style={row}><b>Class {x.class}{x.section} · {x.subject}</b> · {plural(x.habits, "habit")} · oldest {x.oldest_days} days</div>)}
+          <BigBtn style={{ width:"100%", marginTop:10 }} bg="#EEF3FF" color="#111111" onClick={()=>onOpenTool("gaps", null, null)}>Open learning gaps</BigBtn>
+        </Card>)}
+      {ro.length > 0 && (
+        <Card>
+          <Ttl>Re-tests not taken for {a.idle_days}+ days</Ttl>
+          {ro.map((x, i)=><div key={i} style={row}><b>Class {x.class}{x.section}</b> · {plural(x.students, "student")} · {plural(x.gaps, "re-test")} due</div>)}
         </Card>)}
     </React.Fragment>);
 }
@@ -7458,6 +7947,7 @@ function StaffScreen({ showToast }) {
           <Ttl>Closing a learning gap</Ttl>
           {num("quiz_pass_percent", "Quiz pass mark (%)", "A quiz counts towards closing a gap when the student scores this much or more.", 50, 100)}
           {num("quiz_passes_needed", "Quizzes needed", "How many passed quizzes, on different days, before a gap shows as Ready to close.", 1, 5)}
+          {num("retest_weeks", "Re-test after (weeks)", "A closed gap is tested once more after this many weeks. If the student does not pass, the gap opens again.", 1, 12)}
         </Card>
         <Card>
           <Ttl>Alerts to the principal</Ttl>
@@ -7742,19 +8232,22 @@ function StudentPage({ studentId, onBack, backLabel="Back" }) {
   const [data, setData] = useState(null);
   const [prog, setProg] = useState(null);
   const [links, setLinks] = useState(null);
+  const [mp, setMp]     = useState(null);      // the mistake profile, for the summary card
+  const [profile, setProfile] = useState(false);
   const [err, setErr]   = useState("");
   const [day, setDay]   = useState("");
   useEffect(()=>{
     let alive = true;
-    setData(null); setProg(null); setLinks(null); setErr("");
+    setData(null); setProg(null); setLinks(null); setMp(null); setProfile(false); setErr("");
     (async ()=>{
       try {
-        const out = await Promise.all([db.rpc("student_page", { p_student:studentId }), db.rpc("student_progress", { p_student:studentId }), db.rpc("student_links", { p_student:studentId })]);
+        const out = await Promise.all([db.rpc("student_page", { p_student:studentId }), db.rpc("student_progress", { p_student:studentId }), db.rpc("student_links", { p_student:studentId }), db.rpc("mistake_profile", { p_student:studentId })]);
         if (!alive) return;
         if (out[0].error) { console.error("[student page]", out[0].error); setErr(dbErrText(out[0].error)); return; }
         if (out[1].error) console.error("[student progress]", out[1].error);
         if (out[2].error) console.error("[student links]", out[2].error);
-        setData(out[0].data || {}); setProg(out[1].data || null); setLinks(out[2].error ? null : (out[2].data || null));
+        if (out[3].error) console.error("[mistake profile]", out[3].error);
+        setData(out[0].data || {}); setProg(out[1].data || null); setLinks(out[2].error ? null : (out[2].data || null)); setMp(out[3].error ? null : (out[3].data || null));
       } catch(e) { console.error("[student page]", e); if (alive) setErr("Could not load this student. Try again."); }
     })();
     return ()=>{ alive = false; };
@@ -7764,6 +8257,10 @@ function StudentPage({ studentId, onBack, backLabel="Back" }) {
   const live = gaps.filter(g=>g.status !== "closed");
   const mScore = marks.reduce((a, m)=>a + Number(m.score), 0), mMax = marks.reduce((a, m)=>a + Number(m.max), 0);
   const picked = days.find(d=>d.date === day);
+  const mpHabits = ((mp && mp.habits) || []).filter(h=>h.status !== "closed"), mpFlags = skillFlags(mp && mp.skills);
+  const mpTop = ((mp && mp.types) || []).slice().sort((a, b)=>Number(b.total) - Number(a.total)).slice(0, 3);
+  if (profile) return (
+    <div style={{ padding:"16px 16px 90px" }}><MistakeProfile studentId={studentId} role="Teacher" onBack={()=>setProfile(false)} /></div>);
   return (
     <div style={{ padding:"16px 16px 90px", display:"flex", flexDirection:"column", gap:12, fontFamily:font }}>
       <PgBack onClick={onBack} label={backLabel} />
@@ -7810,6 +8307,18 @@ function StudentPage({ studentId, onBack, backLabel="Back" }) {
             </div>); })}
         </Card>)}
       {s && prog && <ProgressCard progress={prog} />}
+      {s && mp && (mp.exams || []).length > 0 && (
+        <Card style={mpHabits.length ? { border:"1.5px solid " + UI.ink } : {}}>
+          <div style={{ display:"flex", justifyContent:"space-between", alignItems:"center", gap:8, flexWrap:"wrap" }}>
+            <Ttl>Mistake profile</Ttl>
+            {mpHabits.length > 0 && <span style={{ display:"inline-flex", alignItems:"center", gap:6, padding:"5px 11px 5px 9px", borderRadius:20, background:UI.ink, color:"white", fontSize:12, fontWeight:800 }}><Ic n="warn" s={15} w={2.2} />{plural(mpHabits.length, "habit")} to fix</span>}
+          </div>
+          {mpHabits.length === 0 && <div style={{ fontSize:14, color:"#111111" }}>No mistake has repeated in two exams in a row.</div>}
+          {mpHabits.map(h=><div key={h.id} style={{ fontSize:14, color:"#111111", padding:"4px 0" }}><b>{h.subject} · {h.meaning}</b> · {(HABIT_STATUS[h.status] || HABIT_STATUS.open).label} · in {plural((h.exams || []).filter(x=>Number(x.n) > 0).length, "exam")}</div>)}
+          {mpTop.length > 0 && <div style={{ fontSize:13, color:"#374151", marginTop:6 }}>Most marks lost to: {mpTop.map(t=>t.meaning + " (" + plural(t.total, "question") + ")").join(", ")}</div>}
+          {mpFlags.map(f=><div key={f.key} style={{ fontSize:13, color:"#111111", marginTop:4 }}>Exam skill: {f.text}</div>)}
+          <div style={{ marginTop:10 }}><SoftBtn onClick={()=>setProfile(true)} label="Open the mistake profile">Open the mistake profile</SoftBtn></div>
+        </Card>)}
       {s && (
         <Card>
           <Ttl>Topics to fix</Ttl>
@@ -7822,6 +8331,9 @@ function StudentPage({ studentId, onBack, backLabel="Back" }) {
               <div style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>{g.subject} · Chapter {g.chapter_no}{gapCodesText(g) ? " · " + gapCodesText(g) : ""}</div>
               <div style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>Practice quizzes: {Number(g.attempts)} taken, passed on {Number(g.passes)} day(s){Number(g.bank) < 3 ? " · practice questions for this topic are not ready yet" : ""}</div>
               {g.status !== "closed" && links && links.reteach && links.reteach[g.id] && <div data-reteach={g.id} style={{ fontSize:12, color:"#111111", marginTop:2, fontWeight:700 }}>{reteachText(links.reteach[g.id])}</div>}
+              {(g.homework || []).length > 0 && <div data-gap-homework={g.id} style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>Homework on this topic: {g.homework.slice(0, 3).map(w=>w.title + " (" + w.status + ")").join(", ")}</div>}
+              {g.status === "closed" && (g.retest_due || g.retest_result === "passed") && <div style={{ fontSize:12, color:"#111111", marginTop:2, fontWeight:700 }}>{g.retest_due ? "Re-test due since " + gapDay(g.retest_due_on) + ", not taken yet" : "Re-test passed on " + gapDay(g.retest_at)}</div>}
+              {g.status !== "closed" && g.retest_result === "failed" && <div style={{ fontSize:12, color:"#111111", marginTop:2, fontWeight:700 }}>Open again after the re-test on {gapDay(g.retest_at)}</div>}
             </div>); })}
         </Card>)}
       {s && links && <MissedCard missed={links.missed} family={false} />}
