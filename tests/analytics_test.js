@@ -64,5 +64,52 @@ const T=(o)=>Object.assign({teacher_id:'t1',name:'Akash Babu',has_login:true,las
   assert.ok(v.el.textContent.includes('for the subjects you teach') && !db.calls.some(c=>c[0]==='staff_class_sections'));
   assert.equal(v.M.anOf(0,0),'0 of 0'); assert.deepEqual(v.M.anTeacherTasks(T({att_done:99})),{exp:50,done:48});
   console.log('3 ok  a teacher sees her own numbers and her own classes only');
+
+  // 4. Stage 25: the teacher profile on four outcomes. The principal opens any teacher from a list in name order; a teacher opens her own.
+  const line=(o)=>Object.assign({class:'9',section:'A',subject:'Mathematics',students:30,papers:2,latest:{title:'HY',exam:'Half Yearly',date:'2027-01-06',sat:30},previous:{title:'UT2',exam:'Unit Test 2',date:'2026-10-12',sat:29},
+    mistakes:[{code:'SE',meaning:'Sign error',latest:9,previous:11,both:7},{code:'CON',meaning:'Wrong concept or method',latest:4,previous:0,both:0}],habits:{live:6,confirm:2,closed:1},
+    reteach:{retaught:9,retaught_closed:6,not_retaught:12,not_retaught_closed:3}},o);
+  const P=(o)=>Object.assign({teacher:{id:'t1',name:'Akash Babu',has_login:true},own:false,
+    lines:[line({}), line({class:'9',section:'B',papers:1,latest:{title:'UT2',exam:'Unit Test 2',date:'2026-10-12',sat:28},previous:null,mistakes:[],habits:{live:0,confirm:0,closed:0},reteach:{retaught:0,retaught_closed:0,not_retaught:0,not_retaught_closed:0}}),
+      line({class:'10',section:'A',latest:{title:'HY',exam:'Half Yearly',date:'2027-01-07',sat:4},mistakes:[],habits:{live:0,confirm:0,closed:0},reteach:{retaught:1,retaught_closed:1,not_retaught:2,not_retaught_closed:0}})],
+    retest:{evidence:{n:8,passed:5,failed:1,came_back:0,due:1,waiting:1},early:{n:4,passed:1,failed:2,came_back:1,due:0,waiting:0}},
+    habit_decisions:{confirmed:3,kept_open:1,closed_early:0,timed:4,avg_days:2.5,max_days:6,waiting:2,oldest_days:5},
+    summary:{lines:3,lines_two_exams:2,repeating:1,habits_live:8,retaught:10,retaught_closed:7,not_retaught:14,not_retaught_closed:3,closed_by_her:12,retests_passed:6,retests_failed:3,habits_waiting:2,habits_oldest_days:5,habit_avg_days:2.5,habits_timed:4}},o);
+  const empty={lines:2,lines_two_exams:0,repeating:0,habits_live:0,retaught:0,retaught_closed:0,not_retaught:0,not_retaught_closed:0,closed_by_her:0,retests_passed:0,retests_failed:0,habits_waiting:0,habits_oldest_days:null,habit_avg_days:null,habits_timed:0};
+  db=makeDb({ analytics_teachers:()=>({days:7,own_only:false,rows:[T({})],series:[]}),
+    teacher_profiles:()=>[{teacher:{id:'t1',name:'Akash Babu',has_login:true},summary:P({}).summary},{teacher:{id:'t2',name:'Aruna',has_login:true},summary:empty}],
+    teacher_profile:(a)=>a.p_teacher==='t2'?P({teacher:{id:'t2',name:'Aruna',has_login:true},lines:[],summary:empty,retest:{evidence:{n:0},early:{n:0}},habit_decisions:{waiting:0,timed:0}}):P({}) });
+  v=await mount(db,{role:'Principal'});
+  await click(v.el,'Teacher profiles'); t=v.el.textContent;
+  for (const x of ['This is not a ranking','Akash Babu','3 class-subject lines · 2 with two marked exams','1 mistake type repeating in the same students','Taught again: 7 of 10 (70%) gaps closed · not taught again: 3 of 14 (21%)',
+    'Gaps closed: 12 · re-tests passed 6, not passed 3','2 habits waiting for confirmation, oldest 5 days','Habits decided in 2.5 days on average','Aruna','Nothing to show yet.']) assert.ok(t.includes(x),'missing '+x+'\n'+t);
+  assert.ok(t.indexOf('Akash Babu') < t.indexOf('Aruna'),'name order as the database gave it');
+  await click(v.el,'Akash Babu'); t=v.el.textContent;
+  assert.deepEqual(db.calls[db.calls.length-1],['teacher_profile',{p_teacher:'t1'}]);
+  for (const x of ['Teacher profile','Akash Babu','small numbers say little','1. Mistakes her classes keep repeating','Class 9A · Mathematics','Unit Test 2 (12 Oct) and Half Yearly (6 Jan) · 30 of 30 students marked in the latest',
+    'Sign error: 7 students in both exams (11 before, 9 now)','Habits: 6 open · 2 waiting for confirmation · 1 fixed','Class 9B · Mathematics','Needs two marked exams of this subject. 1 exam so far.',
+    'The latest exam is still being marked, so these counts will change.','No kind of mistake repeated for the same students.',
+    '2. After teaching a topic again','Taught again, gap closed7 of 10 (70%)','Not taught again, gap closed3 of 14 (21%)','9A · Mathematics: taught again 6 of 9 (67%) · not taught again 3 of 12 (25%)','Counted from confirmed class recordings only.',
+    '3. Re-tests of the gaps she closed','Closed after the quizzes were passed: 8','re-test passed 5 · re-test not passed 1 · re-test due and not taken 1 · re-test not due yet 1','Closed early, without the quizzes: 4','re-test passed 1 · re-test not passed 2 · came back in an exam 1',
+    '4. Confirming habits','Waiting now2 habits, oldest 5 days','Confirmed as fixed3','Kept open1','average 2.5 days, longest 6 days, over 4 decisions']) assert.ok(t.includes(x),'missing '+x+'\n'+t);
+  assert.ok(!t.includes('Wrong concept or method'),'a mistake that did not repeat in the same students is not listed');
+  assert.ok(!t.includes('The principal sees this same page'));
+  await click(v.el,'All teachers'); await click(v.el,'Aruna'); t=v.el.textContent;
+  for (const x of ['Nothing to show yet. The profile fills in after two exams of a subject are marked.','No class and subject is given to this teacher yet.','She has not closed a gap yet.','Waiting nowNone','No decision yet']) assert.ok(t.includes(x),'missing '+x+'\n'+t);
+  // from the teacher's analytics card straight to her profile
+  await click(v.el,'Teacher analytics'); await click(v.el,'Akash Babu'); await click(v.el,'Open her profile');
+  assert.deepEqual(db.calls[db.calls.length-1],['teacher_profile',{p_teacher:'t1'}]); assert.ok(v.el.textContent.includes('1. Mistakes her classes keep repeating'));
+  // a teacher: her own page, her own wording, no list
+  db=makeDb({ analytics_teachers:()=>({days:7,own_only:true,rows:[T({})],series:null}), teacher_profile:()=>P({own:true}), teacher_profiles:()=>({__err:{message:'Only the principal can open the list of teacher profiles',code:'42501'}}) });
+  v=await mount(db,{role:'Teacher',assignments:[{class:'9',section:'A'}]});
+  assert.ok(![...v.el.querySelectorAll('button')].some(b=>b.textContent==='Teacher profiles'),'no list for a teacher');
+  await click(v.el,'My profile'); t=v.el.textContent;
+  assert.deepEqual(db.calls[db.calls.length-1],['teacher_profile',{p_teacher:null}]);
+  for (const x of ['My profile','The principal sees this same page.','1. Mistakes your classes keep repeating','3. Re-tests of the gaps you closed']) assert.ok(t.includes(x),'missing '+x+'\n'+t);
+  assert.ok(!db.calls.some(c=>c[0]==='teacher_profiles') && !t.includes('All teachers'));
+  await click(v.el,'My numbers'); await click(v.el,'Open my profile'); assert.ok(v.el.textContent.includes('4. Confirming habits'));
+  db=makeDb({ analytics_teachers:()=>({days:7,own_only:true,rows:[T({})],series:null}), teacher_profile:()=>({__err:{message:'A teacher can open only her own profile',code:'42501'}}) });
+  v=await mount(db,{role:'Teacher',assignments:[]}); await click(v.el,'My profile'); assert.ok(v.el.textContent.includes('A teacher can open only her own profile'),'a refusal is shown');
+  console.log('4 ok  teacher profile: list in name order without ranks, four measures with counts, empty profile said plainly, a teacher sees only her own');
   process.exit(0);
 })().catch(e=>{ console.error('FAILED',e); process.exit(1); });
