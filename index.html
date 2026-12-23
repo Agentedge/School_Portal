@@ -7639,7 +7639,7 @@ function StaffScreen({ showToast }) {
   const [sureSlips, setSureSlips] = useState(false);
   const [pslips, setPslips] = useState(null);         // parent login slips of one class, shown once
   const [surePar, setSurePar] = useState(false);
-  const [testData, setTestData] = useState(null);     // the labelled test class, if it is still there
+  const [testData, setTestData] = useState(null);     // the mock classes 9 T and 10 T, if they are still there
   const [sureTest, setSureTest] = useState(false);
   const [settings, setSettings] = useState(null);     // school settings, as typed
   const say = (m)=>{ setNote(m); if (showToast) showToast(m); };
@@ -7651,14 +7651,21 @@ function StaffScreen({ showToast }) {
     const td = await dayRpc("test_data_status");
     if (td.error) console.error("[test data]", td.error); else setTestData(td.data || null);
   };
+  // The mock classes hold many marks, so the database removes them a part at a time: call until it says done.
   const removeTestData = async ()=>{
     if (busy) return;
     setBusy("test"); setErr(""); setNote(""); setSureTest(false);
-    const res = await dayRpc("test_data_remove");
+    let last = null;
+    for (let i = 0; i < 40; i++) {
+      const res = await dayRpc("test_data_remove");
+      if (res.error) { console.error("[test data]", res.error); setBusy(""); setErr(dbErrText(res.error)); loadSettings(); return; }
+      last = res.data || {};
+      if (last.done !== false) break;
+    }
     setBusy("");
-    if (res.error) { console.error("[test data]", res.error); setErr(dbErrText(res.error)); return; }
+    if (!last || last.done === false) { setErr("The mock classes are only partly removed. Tap Remove again."); loadSettings(); return; }
     setTestData({ students:0, papers:0, gaps:0 });
-    say("The test class was removed: " + Number((res.data || {}).people || 0) + " test record(s) and " + Number((res.data || {}).papers || 0) + " paper(s).");
+    say("The mock classes were removed: " + Number(last.people || 0) + " mock record(s) and " + Number(last.papers || 0) + " paper(s).");
   };
   useEffect(()=>{ if (view === "settings" && !settings) loadSettings(); }, [view]);
   const saveSetting = async (key, value, label)=>{
@@ -7963,12 +7970,12 @@ function StaffScreen({ showToast }) {
         </Card>
         {testData && Number(testData.students) + Number(testData.papers) > 0 && (
           <Card>
-            <Ttl>Test class 9-T</Ttl>
-            <div style={{ fontSize:14, color:"#111111", lineHeight:1.5 }}>Class 9-T is not real. It holds {Number(testData.students)} students named TEST, {Number(testData.papers)} exam paper(s) and {Number(testData.gaps)} learning gap(s), added so the school can try the app. It shows in School, Analytics and the staff lists until you remove it.</div>
-            {!sureTest && <BigBtn style={{ marginTop:10 }} bg="#B42318" disabled={busy !== ""} onClick={()=>setSureTest(true)}>Remove the test class</BigBtn>}
+            <Ttl>Mock classes 9 T and 10 T</Ttl>
+            <div style={{ fontSize:14, color:"#111111", lineHeight:1.5 }}>Classes 9 T and 10 T are not real. They hold {Number(testData.students)} students with invented names, {Number(testData.teachers || 0)} mock teachers marked (demo), {Number(testData.papers)} exam paper(s), {Number(testData.gaps)} learning gap(s) and {Number(testData.habits || 0)} mistake habit(s), with attendance, homework, recordings and app use, so that every screen can be tried before the school starts. They show in School, Analytics and the staff lists until you remove them. Remove them before the school uses Class 9 or Class 10 for real.</div>
+            {!sureTest && <BigBtn style={{ marginTop:10 }} bg="#B42318" disabled={busy !== ""} onClick={()=>setSureTest(true)}>{busy === "test" ? "Removing…" : "Remove the mock classes"}</BigBtn>}
             {sureTest && (
               <React.Fragment>
-                <DayNote tone="warn">This deletes the TEST students, their marks, gaps and attendance, and the test teacher's link to 9-T. Real classes are not touched. It cannot be undone.</DayNote>
+                <DayNote tone="warn">This deletes the mock students, parents and teachers with everything recorded for them, and puts the teacher test login back on the teacher record it came from. Real classes are not touched. It cannot be undone, and it takes about half a minute.</DayNote>
                 <div style={{ display:"flex", gap:8 }}>
                   <BigBtn bg="#111111" disabled={busy !== ""} onClick={removeTestData}>{busy === "test" ? "Removing…" : "Yes, remove it"}</BigBtn>
                   <BigBtn bg="white" color="#374151" style={{ border:"1.5px solid #D6DEF5" }} onClick={()=>setSureTest(false)}>Not now</BigBtn>
