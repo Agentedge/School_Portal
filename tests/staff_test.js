@@ -113,15 +113,18 @@ const type=async(el,label,v)=>{ const i=el.querySelector('input[aria-label="'+la
   await click(v.el,'Yes, make the parent slips'); assert.deepEqual(db.fn[1],['staff-admin',{action:'parent_slips',class:'6',section:'A'}]);
   t=v.el.textContent; assert.ok(t.includes('Parent login slips: Class 6-A (1)') && t.includes('Rao Srinivas') && t.includes('PAR1001') && t.includes('Moon-2734') && t.includes('Parent of Asha Rao (6A), Bala Rao (4B)'));
   console.log('7 ok  student and parent logins: counts per class, slips need a second tap, shown once');
-  // the labelled test class can be removed by the principal, after a second tap
-  w=world(); db=mk(w,()=>({})); const rpc1=db.rpc; let gone=false;
+  // the mock classes can be removed by the principal, after a second tap; the database removes them a part at a time
+  w=world(); db=mk(w,()=>({})); const rpc1=db.rpc; let gone=false, parts=0;
   db.rpc=(n,a)=>n==='school_settings_get'?Promise.resolve({data:{quiz_pass_percent:80,quiz_passes_needed:2,alert_ready_days:3,alert_no_practice_days:5,approval_class_tests:false},error:null})
-    :n==='test_data_status'?Promise.resolve({data:gone?{students:0,papers:0,gaps:0}:{students:5,papers:1,gaps:13},error:null})
-    :n==='test_data_remove'?(db.calls.push([n,a]),gone=true,Promise.resolve({data:{papers:1,people:6},error:null})):rpc1(n,a);
+    :n==='test_data_status'?Promise.resolve({data:gone?{students:0,papers:0,gaps:0}:{students:60,teachers:7,papers:50,gaps:2679,habits:320},error:null})
+    :n==='test_data_remove'?(db.calls.push([n,a]),parts++,parts<3?Promise.resolve({data:{done:false,students_left:60-parts*10},error:null})
+        :(gone=true,Promise.resolve({data:{done:true,papers:50,people:126},error:null}))):rpc1(n,a);
   v=await mount(db); await click(v.el,'Settings'); t=v.el.textContent;
-  assert.ok(t.includes('Test class 9-T') && t.includes('5 students named TEST, 1 exam paper(s) and 13 learning gap(s)'),t.slice(-600));
-  await click(v.el,'Remove the test class'); assert.ok(!db.calls.some(c=>c[0]==='test_data_remove'),'first tap only asks'); assert.ok(v.el.textContent.includes('Real classes are not touched'));
-  await click(v.el,'Yes, remove it'); assert.ok(db.calls.some(c=>c[0]==='test_data_remove')); assert.ok(!v.el.textContent.includes('Test class 9-T') && v.el.textContent.includes('The test class was removed'));
-  console.log('8 ok  test class: shown in Settings, removed only after a second tap');
+  assert.ok(t.includes('Mock classes 9 T and 10 T') && t.includes('60 students with invented names, 7 mock teachers marked (demo), 50 exam paper(s), 2679 learning gap(s) and 320 mistake habit(s)'),t.slice(-900));
+  await click(v.el,'Remove the mock classes'); assert.ok(!db.calls.some(c=>c[0]==='test_data_remove'),'first tap only asks'); assert.ok(v.el.textContent.includes('Real classes are not touched'));
+  await click(v.el,'Yes, remove it'); await wait(); await wait();
+  assert.equal(db.calls.filter(c=>c[0]==='test_data_remove').length,3,'called again until the database says done');
+  assert.ok(!v.el.textContent.includes('Mock classes 9 T and 10 T') && v.el.textContent.includes('The mock classes were removed: 126 mock record(s) and 50 paper(s)'),v.el.textContent.slice(-500));
+  console.log('8 ok  mock classes: shown in Settings, removed only after a second tap, in parts until done');
   console.log('staff screen: all checks pass'); process.exit(0);
 })().catch(e=>{ console.error('FAIL',e); process.exit(1); });
