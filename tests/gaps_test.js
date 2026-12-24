@@ -62,13 +62,19 @@ const reasons=['Ran out of time','Did not know the answer','Did not understand t
     gap({id:'g2',name:'Bala K',roll_number:'5',status:'open',bank:0,can_decide:true,needs_reason:true}), gap({id:'g3',name:'Chitra',status:'open',can_decide:false})];
   db=makeDb({ gaps_class:()=>({passes_needed:2,pass_percent:80,gaps:rows}), gap_decide:(a)=>{ done.push(a); if(a.p_action==='close'&&a.p_gap_id==='g2'&&!a.p_reason) return {__err:{message:'The quizzes have not shown this gap is fixed yet. Write why you are closing it',code:'22023'}}; return null; } });
   v=await mount(db,'GapsTab',{assignment:{class:'9',section:'A'},role:'Teacher'}); t=v.el.textContent;
-  for (const x of ['Learning gaps · Class 9A','Ready to close · 1','To practise · 2','4 · Asha Rao','2 of 2 quizzes passed · 3 taken · last 80% on 9 Dec 2026 · ready for 4 days']) assert.ok(t.includes(x),'missing '+x+'\n'+t);
+  for (const x of ['Learning gaps · Class 9A','1 to decide','Ready to close · 1','4 · Asha Rao','2 of 2 quizzes passed · ready for 4 days','To practise, by topic','Division algorithm2 students']) assert.ok(t.includes(x),'missing '+x+'\n'+t);
+  assert.equal(v.el.querySelector('[data-tile="gap-open"]').textContent,'2To practise'); assert.equal(v.el.querySelector('[data-tile="gap-ready"]').textContent,'1Ready to close');
+  assert.ok(!t.includes('3 taken'),'the detail of a gap is one tap away');
+  await click(v.el,'4 · Asha Rao'); assert.ok(v.el.textContent.includes('2 of 2 quizzes passed · 3 taken · last 80% on 9 Dec 2026 · ready for 4 days'));
   assert.deepEqual(db.calls[0],['gaps_class',{p_class:'9',p_section:'A'}]);
   await click(v.el,'Close gap'); await click(v.el,'Close the gap now'); assert.deepEqual(done[0],{p_gap_id:'g1',p_action:'close',p_reason:null}); assert.equal(v.toasts[0],'Gap closed for Asha Rao');
   await click(v.el,'Keep open'); await type(v.el.querySelector('input'),'One more quiz first'); await click(v.el,'Keep it open');
   assert.deepEqual(done[1],{p_gap_id:'g1',p_action:'keep_open',p_reason:'One more quiz first'});
-  await click(v.el,'To practise'); t=v.el.textContent;
+  await click(v.el,'To practise'); await click(v.el,'Division algorithm'); t=v.el.textContent;
+  assert.ok(t.includes('5 · Bala K') && t.includes('Chitra') && t.includes('Main mistake: Calculation slip · 2 students') && !t.includes('Practice is not available yet'),t);
+  await click(v.el,'5 · Bala K'); t=v.el.textContent;
   assert.ok(t.includes('Practice is not available yet') && t.includes('The family has not yet said why') && t.includes('No quiz taken yet'));
+  assert.equal(v.el.querySelectorAll('[data-open-student="s1"]').length,1,'the open gap leads to the student page');
   assert.equal([...v.el.querySelectorAll('button')].filter(b=>b.textContent==='Close without quiz evidence').length,1,'only where she teaches the subject');
   await click(v.el,'Close without quiz evidence'); await click(v.el,'Close the gap now');
   assert.ok(v.el.textContent.includes('Write why you are closing it'),'the refusal is shown');
@@ -81,8 +87,15 @@ const reasons=['Ran out of time','Did not know the answer','Did not understand t
   db=makeDb({ gaps_class:()=>({passes_needed:2,pass_percent:80,gaps:rows,reteach_summary:{not_retaught:1,retaught_open:2,retaught_fixed:0,absent_when_retaught:1}}),
     gaps_carried:()=>[{from_year:'2025-26',from_class:'8',from_section:'A',subject:'Mathematics',teachers:'Ms Rao',carried:3,still_open:2,students:2}], staff_class_sections:()=>[{class:'9',section:'A'}] });
   v=await mount(db,'GapsTab',{assignment:{class:'9',section:'A'},role:'Teacher'}); t=v.el.textContent;
-  for (const x of ['From Class 8 · 2025-26','Not taught again since the mistake','Taught again on 12 Dec · the student was absent','Taught again on 14 Dec · the student was present',
-    'Taught again? Of the gaps still open: 1 on topics not taught again since the mistake','2 taught again and still open (1 where the student was absent that day)','Counted from confirmed class recordings only']) assert.ok(t.includes(x),'missing '+x+'\n'+t);
+  assert.ok(t.includes('Taught again? · 1 not taught again') && !t.includes('Counted from confirmed class recordings only'),t);
+  await click(v.el,'Taught again?'); t=v.el.textContent;
+  for (const x of ['1Not taught again','2Taught again, still open1 absent that day','0Fixed after teaching again','Counted from confirmed class recordings only']) assert.ok(t.includes(x),'missing '+x+'\n'+t);
+  await click(v.el,'Division algorithm'); assert.ok(v.el.textContent.includes('Not taught again for 1 of 3'));
+  await click(v.el,'Asha Rao'); t=v.el.textContent; for (const x of ['From Class 8 · 2025-26','Not taught again since the mistake']) assert.ok(t.includes(x),'missing '+x+'\n'+t);
+  await click(v.el,'Bala K'); assert.ok(v.el.textContent.includes('Taught again on 12 Dec · the student was absent'));
+  await click(v.el,'Chitra'); assert.ok(v.el.textContent.includes('Taught again on 14 Dec · the student was present'));
+  await act(async()=>{ v.el.querySelector('[data-view-as="list"]').dispatchEvent(new dom.window.MouseEvent('click',{bubbles:true})); }); await wait();
+  assert.ok(v.el.textContent.includes('To practise, by student') && v.el.querySelectorAll('[data-gap]').length===3,'the same gaps as a list');
   assert.ok(!t.includes('Gaps carried up from an earlier class') && !db.calls.some(c=>c[0]==='gaps_carried'),'the carried list is the principal\'s');
   v=await mount(db,'GapsTab',{role:'Principal'}); t=v.el.textContent;
   assert.ok(t.includes('Gaps carried up from an earlier class') && t.includes('Class 8A · Mathematics · 2025-26 · Ms Rao') && t.includes('3 gaps of 2 students moved up open · 2 still open'),t);

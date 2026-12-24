@@ -208,6 +208,7 @@ const ICONS = {
   flag:     <path d="M5 21V4M5 4h11l-2 4 2 4H5" />,
   spark:    <path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4zM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z" />,
   camera:   <React.Fragment><path d="M4 8h3l2-3h6l2 3h3v11H4z" /><circle cx="12" cy="13" r="3.5" /></React.Fragment>,
+  chev:     <path d="M9 6l6 6-6 6" />,
   eyeoff:   <React.Fragment><path d="M3 3l18 18M10.6 5.1A10.6 10.6 0 0 1 12 5c6.4 0 10 7 10 7a17 17 0 0 1-3.2 4M6.5 6.6A17 17 0 0 0 2 12s3.6 7 10 7a10.4 10.4 0 0 0 4.2-.9" /><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2" /></React.Fragment>,
 };
 function Ic({ n, s=20, w=2 }) {
@@ -321,6 +322,138 @@ function Toast({ msg }) {
       background:UI.ink, color:"white", padding:"11px 18px", borderRadius:24, display:"flex", alignItems:"center", gap:8,
       fontSize:14, fontWeight:700, fontFamily:font, zIndex:999, maxWidth:"calc(100vw - 32px)" }}><Ic n="check" s={16} w={2.8} />{msg}</div>
   ) : null;
+}
+
+// ─── Glance-first pieces — Stage 27: a few numbers and one chart first, the detail one tap away ───
+// A number tile. With onClick it is a button; `on` marks the tile whose chart is showing; `alert` is black, for what needs attention.
+function Tile({ value, label, sub, on=false, alert=false, small=false, onClick, name }) {
+  const dark = on || alert;
+  const st = { textAlign:"left", minWidth:0, padding:small ? "10px 8px 9px" : "12px 12px 11px", borderRadius:14, fontFamily:font,
+    border:"1.5px solid " + (on ? UI.navy : UI.ink), background:on ? UI.navy : alert ? UI.ink : "white", color:dark ? "white" : UI.ink };
+  const inner = (
+    <React.Fragment>
+      <span style={{ display:"block", fontFamily:fontHead, fontSize:small ? 22 : 26, fontWeight:700, lineHeight:1.1 }}>{value}</span>
+      <span style={{ display:"block", fontSize:small ? 12 : 13, fontWeight:700, marginTop:5 }}>{label}</span>
+      {sub ? <span style={{ display:"block", fontSize:12, marginTop:1, color:dark ? "#E3E8F6" : UI.sub }}>{sub}</span> : null}
+    </React.Fragment>);
+  return onClick
+    ? <button data-tile={name} aria-pressed={on} onClick={onClick} style={{ ...st, cursor:"pointer" }}>{inner}</button>
+    : <div data-tile={name} style={st}>{inner}</div>;
+}
+// Tiles side by side: two across on a phone, more on a wide screen. `cols` fixes the number across.
+function TileGrid({ children, cols=0 }) {
+  return <div style={{ display:"grid", gap:cols ? 8 : 10, gridTemplateColumns:cols ? "repeat(" + cols + ", minmax(0, 1fr))" : "repeat(auto-fit, minmax(148px, 1fr))" }}>{children}</div>;
+}
+// One choice out of a few, as one joined bar. options: [[id, label], ...]
+function Seg({ options, value, onChange, name }) {
+  return (
+    <div role="tablist" data-seg-group={name} style={{ display:"grid", gridTemplateColumns:"repeat(" + options.length + ", minmax(0, 1fr))", border:"1.5px solid " + UI.navy, borderRadius:12, overflow:"hidden", flexShrink:0, background:"white" }}>
+      {options.map(o=>{ const on = value === o[0]; return (
+        <button key={o[0]} role="tab" aria-selected={on} data-seg={o[0]} onClick={()=>onChange(o[0])} style={{ minHeight:44, padding:"6px 4px", border:"none", cursor:"pointer", fontFamily:font,
+          fontSize:13, fontWeight:800, background:on ? UI.navy : "white", color:on ? "white" : UI.navy }}>{o[1]}</button>); })}
+    </div>);
+}
+// The same numbers as a chart or as a list.
+function ViewSwitch({ view, onChange }) {
+  const b = (id, icon, label)=>(
+    <button data-view-as={id} aria-label={label} aria-pressed={view === id} onClick={()=>onChange(id)} style={{ width:46, minHeight:44, border:"none", cursor:"pointer", display:"flex",
+      alignItems:"center", justifyContent:"center", background:view === id ? UI.navy : "white", color:view === id ? "white" : UI.navy }}><Ic n={icon} s={20} w={2.2} /></button>);
+  return <div style={{ display:"flex", border:"1.5px solid " + UI.navy, borderRadius:10, overflow:"hidden", flexShrink:0 }}>{b("chart", "chart", "Show as a chart")}{b("list", "list", "Show as a list")}</div>;
+}
+// The heading of a card that holds a chart: title, one short line under it, and the switch (or anything else) on the right.
+function ChartHead({ title, sub, right }) {
+  return (
+    <div style={{ display:"flex", justifyContent:"space-between", alignItems:"center", gap:8, marginBottom:6 }}>
+      <div style={{ minWidth:0 }}>
+        <div style={{ fontFamily:fontHead, fontSize:18, fontWeight:700, color:UI.ink, letterSpacing:-0.2 }}>{title}</div>
+        {sub ? <div style={{ fontSize:12, color:UI.sub, marginTop:1 }}>{sub}</div> : null}
+      </div>
+      {right || null}
+    </div>);
+}
+// One bar of a chart: a name, its number in words, and the bar. `part` is 0 to 1. `mark` (0 to 1) draws a small black line, used for the class average.
+// With onClick the whole row is a button.
+function BarRow({ label, text, part, dark=false, mark=null, sub, onClick, open, name }) {
+  const w = Math.max(0, Math.min(100, Math.round(100 * (Number(part) || 0))));
+  const inner = (
+    <React.Fragment>
+      <span style={{ display:"flex", justifyContent:"space-between", gap:8, fontSize:14, color:UI.ink }}><span style={{ fontWeight:700, minWidth:0 }}>{label}</span><span style={{ fontWeight:600, whiteSpace:"nowrap" }}>{text}</span></span>
+      <span style={{ display:"block", position:"relative", height:8, borderRadius:4, background:UI.soft, marginTop:6 }}>
+        <span style={{ display:"block", height:8, borderRadius:4, width:w + "%", background:dark ? UI.ink : UI.navy }} />
+        {mark !== null && mark !== undefined && <span title="class average" style={{ position:"absolute", top:-4, left:"calc(" + Math.round(100 * Number(mark)) + "% - 1px)", width:3, height:16, borderRadius:2, background:UI.ink }} />}
+      </span>
+      {sub ? <span style={{ display:"block", fontSize:12, color:UI.sub, marginTop:4 }}>{sub}</span> : null}
+    </React.Fragment>);
+  const st = { display:"block", width:"100%", minHeight:50, padding:"8px 0", border:"none", borderTop:"1px solid " + UI.pale, background:"none", textAlign:"left", fontFamily:font };
+  return onClick
+    ? <button data-bar={name} aria-expanded={open} onClick={onClick} style={{ ...st, cursor:"pointer" }}>{inner}</button>
+    : <div data-bar={name} style={st}>{inner}</div>;
+}
+// A row that opens something: the text on the left, an arrow on the right.
+function RowLink({ onClick, children, name, open }) {
+  return (
+    <button data-row={name} aria-expanded={open} onClick={onClick} style={{ display:"flex", alignItems:"center", justifyContent:"space-between", gap:10, width:"100%", minHeight:52, padding:"8px 0",
+      border:"none", borderTop:"1px solid " + UI.pale, background:"none", textAlign:"left", cursor:"pointer", fontFamily:font, color:UI.ink }}>
+      <span style={{ flex:1, minWidth:0 }}>{children}</span>
+      <span style={{ color:UI.navy, flexShrink:0, transform:open ? "rotate(90deg)" : "none" }}><Ic n="chev" s={18} w={2.4} /></span>
+    </button>);
+}
+// Detail that stays shut until asked for.
+function Fold({ title, note, open:init=false, children, name }) {
+  const [open, setOpen] = useState(init);
+  return (
+    <div data-fold={name}>
+      <RowLink onClick={()=>setOpen(o=>!o)} open={open}>
+        <span style={{ fontSize:14, fontWeight:800 }}>{title}</span>{note ? <span style={{ fontSize:13, color:UI.sub }}> · {note}</span> : null}
+      </RowLink>
+      {open && <div style={{ paddingBottom:10 }}>{children}</div>}
+    </div>);
+}
+// The first few of a long list, and one button for the rest.
+function ShowMore({ items, first=5, render, label }) {
+  const [all, setAll] = useState(false);
+  const list = all ? items : items.slice(0, first);
+  return (
+    <React.Fragment>
+      {list.map(render)}
+      {!all && items.length > first && (
+        <button data-show-all="1" onClick={()=>setAll(true)} style={{ width:"100%", minHeight:46, marginTop:8, borderRadius:12, border:"1.5px solid " + UI.navy, background:"white", color:UI.navy,
+          fontSize:14, fontWeight:800, cursor:"pointer", fontFamily:font }}>{label || "Show all " + items.length}</button>)}
+    </React.Fragment>);
+}
+// A black pill with a warning sign: something here needs a person.
+function WarnPill({ children, onClick }) {
+  const st = { display:"inline-flex", alignItems:"center", gap:6, padding:"5px 11px 5px 9px", borderRadius:20, background:UI.ink, color:"white", fontSize:12, fontWeight:800, border:"none", fontFamily:font };
+  return onClick ? <button onClick={onClick} style={{ ...st, cursor:"pointer", minHeight:44, padding:"5px 14px 5px 12px" }}><Ic n="warn" s={15} w={2.2} />{children}</button>
+    : <span style={st}><Ic n="warn" s={15} w={2.2} />{children}</span>;
+}
+// Marks across exams as a line. points: [{ label, a, b }] in percent; a is the student (navy), b the class average (dashed), which may be missing.
+function TrendChart({ points, who="", other="Class average" }) {
+  const pts = (points || []).filter(p=>p.a !== null && p.a !== undefined).slice(-6), n = pts.length;
+  if (n === 0) return null;
+  const W = 330, x = (i)=>n === 1 ? W / 2 : 42 + i * (W - 84) / (n - 1), y = (v)=>114 - Math.max(0, Math.min(100, Number(v))) * 1.04;
+  const hasB = pts.some(p=>p.b !== null && p.b !== undefined);
+  const line = (k)=>pts.filter(p=>p[k] !== null && p[k] !== undefined).map(p=>x(pts.indexOf(p)).toFixed(1) + "," + y(p[k]).toFixed(1)).join(" ");
+  const say = pts.map(p=>p.label + " " + Math.round(p.a) + "%" + (p.b !== null && p.b !== undefined ? " (" + other.toLowerCase() + " " + Math.round(p.b) + "%)" : "")).join(", ");
+  return (
+    <div data-trend="1">
+      <svg role="img" aria-label={(who ? who + ": " : "") + say} viewBox={"0 0 " + W + " 138"} style={{ display:"block", width:"100%", maxWidth:520 }}>
+        <path d={"M24 " + y(50) + "H" + (W - 4) + "M24 " + y(100) + "H" + (W - 4) + "M24 " + y(0) + "H" + (W - 4)} stroke={UI.soft} strokeWidth="1" />
+        <text x="0" y={y(50) + 4} fontSize="11" fill={UI.sub}>50</text><text x="0" y={y(100) + 4} fontSize="11" fill={UI.sub}>100</text>
+        {hasB && <polyline points={line("b")} fill="none" stroke={UI.sub} strokeWidth="2" strokeDasharray="5 4" />}
+        <polyline points={line("a")} fill="none" stroke={UI.navy} strokeWidth="3" strokeLinejoin="round" strokeLinecap="round" />
+        {pts.map((p, i)=>{ const below = hasB && p.b !== null && p.b !== undefined && Number(p.b) > Number(p.a); return (
+          <g key={i}>
+            <circle cx={x(i)} cy={y(p.a)} r="4.5" fill={UI.navy} />
+            <text x={x(i)} y={below ? y(p.a) + 17 : y(p.a) - 9} fontSize="13" fontWeight="700" fill={UI.navy} textAnchor="middle">{Math.round(p.a)}</text>
+            <text x={x(i)} y="134" fontSize="11" fill={UI.ink} textAnchor="middle">{String(p.label).length > 12 ? String(p.label).slice(0, 11) + "…" : p.label}</text>
+          </g>); })}
+      </svg>
+      <div style={{ display:"flex", gap:16, flexWrap:"wrap", marginTop:6, fontSize:12, color:UI.body }}>
+        <span style={{ display:"inline-flex", alignItems:"center", gap:6 }}><span style={{ width:18, height:3, background:UI.navy, borderRadius:2 }} />{who || "Marks"}, %</span>
+        {hasB && <span style={{ display:"inline-flex", alignItems:"center", gap:6 }}><span style={{ width:18, borderTop:"2px dashed " + UI.sub }} />{other}</span>}
+      </div>
+    </div>);
 }
 
 // ─── Login ──────────────────────────────────────────────────────────────────
@@ -703,6 +836,7 @@ function FamilyHome({ role }) {
   const [tick, setTick] = useState(0);
   const [feedback, setFeedback] = useState({});
   const [week, setWeek] = useState(null);
+  const [sec, setSec] = useState("today");          // today | fix | marks | more
   const [profile, setProfile] = useState(false);     // the full mistake profile of the chosen child
   const [hwTopics, setHwTopics] = useState({});      // { student id: { homework id: [topic, ...] } }
   useEffect(()=>{
@@ -745,6 +879,15 @@ function FamilyHome({ role }) {
   const first = (s.name || "").split(" ")[0];
   const exams = familyExamGroups(s.marks);
   const statusTone = { "Graded":["#0A2463","#EEF3FF"], "Submitted":["#0A2463","#EEF3FF"], "Late":["#111111","#E9E9EC"], "Not Submitted":["#FFFFFF","#111111"] };
+  // Exams oldest first, for the line; the newest one is the number on the tile.
+  const examPct = (g)=>{ const got = g.rows.reduce((a, m)=>a + Number(m.score), 0), max = g.rows.reduce((a, m)=>a + Number(m.max_marks), 0); return max > 0 ? Math.round(100 * got / max) : null; };
+  const examsByDate = exams.slice().sort((a, b)=>String(a.exam_date).localeCompare(String(b.exam_date)));
+  const lastExam = examsByDate[examsByDate.length - 1] || null;
+  const hwOpen = (s.homework || []).filter(w=>w.status === "Not Submitted").length;
+  const toHomework = ()=>{
+    setSec("today");
+    setTimeout(()=>{ try { const el = document.getElementById("home-homework"); if (el && el.scrollIntoView) el.scrollIntoView({ behavior:"smooth", block:"start" }); } catch(e) { console.error("[home scroll]", e); } }, 60);
+  };
   if (profile) return wrap(<MistakeProfile studentId={s.student_id} role={role} onBack={()=>setProfile(false)} />);
 
   return wrap(
@@ -768,13 +911,93 @@ function FamilyHome({ role }) {
         </div>
       </div>
 
-      <FamilyWeek wk={week} role={role} child={((week && week.children) || []).find(c=>c.student_id === s.student_id)} />
-      <FamilyGaps studentId={s.student_id} role={role} />
-      <FamilyHabits studentId={s.student_id} role={role} onOpenProfile={()=>setProfile(true)} />
-      <FamilyProgress studentId={s.student_id} />
-      <FamilyLinks studentId={s.student_id} />
-      {role === "Student" && <FamilyHouseRace totals={data.house_totals} house={s.house} />}
+      <TileGrid cols={3}>
+        <Tile small name="home-att" value={pct === null ? "–" : pct + "%"} label="present" sub={pct === null ? "not marked yet" : att.present + " of " + att.periods + " periods"} onClick={()=>setSec("more")} />
+        <Tile small name="home-exam" value={lastExam && examPct(lastExam) !== null ? examPct(lastExam) + "%" : "–"} label={lastExam ? lastExam.exam_type : "no exam yet"} sub={lastExam ? "latest exam" : null} onClick={()=>setSec("marks")} />
+        <Tile small name="home-hw" value={hwOpen} label="homework to hand in" alert={hwOpen > 0} onClick={toHomework} />
+      </TileGrid>
+      <Seg name="home" value={sec} onChange={setSec} options={[["today", "Today"], ["fix", "To fix"], ["marks", "Marks"], ["more", "More"]]} />
 
+      {sec === "today" && (
+        <React.Fragment>
+          <FamilyGaps studentId={s.student_id} role={role} brief={true} onOpen={()=>setSec("fix")} />
+          <FamilyWeek wk={week} role={role} child={((week && week.children) || []).find(c=>c.student_id === s.student_id)} />
+      <Card>
+        <div id="home-homework" />
+        <Ttl>Homework</Ttl>
+        {(s.homework || []).length === 0 ? quiet("No homework has been given yet.") : <ShowMore items={s.homework} first={3} render={w=>{
+          const tone = statusTone[w.status] || ["#374151","#EEF3FF"];
+          return (
+            <div key={w.homework_id} style={{ padding:"8px 0", borderBottom:"1px solid #EEF3FF" }}>
+              <div style={{ display:"flex", justifyContent:"space-between", gap:8, alignItems:"flex-start" }}>
+                <div style={{ fontSize:14, fontWeight:700, color:"#111111" }}>{w.title}</div>
+                <Badge text={w.status} color={tone[0]} bg={tone[1]} />
+              </div>
+              <div style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>
+                {w.subject || "General"}{w.due_date ? " · due " + examFmtDate(w.due_date) : ""}
+                {w.score !== null && w.score !== undefined ? " · " + Number(w.score) + (w.max_score ? " / " + Number(w.max_score) : "") + " marks" : ""}
+              </div>
+              {((hwTopics[s.student_id] || {})[w.homework_id] || []).length > 0 && (
+                <div data-hw-topics={w.homework_id} style={{ fontSize:12, color:"#111111", marginTop:3 }}>
+                  On: {hwTopics[s.student_id][w.homework_id].map(t=>t.topic).join(", ")}
+                  {hwTopics[s.student_id][w.homework_id].some(t=>t.to_fix) && <b> · covers one of the topics to fix</b>}
+                </div>)}
+            </div>
+          );
+        }} />}
+      </Card>
+
+          {role === "Student" && <FamilyHouseRace totals={data.house_totals} house={s.house} />}
+        </React.Fragment>)}
+
+      {sec === "fix" && (
+        <React.Fragment>
+          <FamilyGaps studentId={s.student_id} role={role} empty={true} />
+          <FamilyHabits studentId={s.student_id} role={role} onOpenProfile={()=>setProfile(true)} />
+          <FamilyLinks studentId={s.student_id} part="missed" />
+        </React.Fragment>)}
+
+      {sec === "marks" && (
+        <React.Fragment>
+          <Card>
+            <Ttl>Marks</Ttl>
+            {exams.length === 0 ? quiet("No marks have been entered yet.") : (
+              <React.Fragment>
+                {examsByDate.length > 1 && <TrendChart who={first} points={examsByDate.map(g=>({ label:g.exam_type, a:examPct(g), b:null }))} />}
+                <div style={{ marginTop:examsByDate.length > 1 ? 10 : 0 }}>
+                  {examsByDate.slice().reverse().map((g, i)=>{
+                    const got = g.rows.reduce((a, m)=>a + Number(m.score), 0), max = g.rows.reduce((a, m)=>a + Number(m.max_marks), 0);
+                    return (
+                      <Fold key={g.key} name={g.key} open={i === 0} title={g.exam_type + " · " + examFmtDate(g.exam_date)} note={got + " / " + max}>
+                        {g.rows.map(m=><BarRow key={m.subject} label={m.subject} text={Number(m.score) + " / " + Number(m.max_marks)} part={Number(m.max_marks) > 0 ? Number(m.score) / Number(m.max_marks) : 0} />)}
+                      </Fold>);
+                  })}
+                </div>
+              </React.Fragment>)}
+          </Card>
+      {(feedback[s.student_id] || []).length > 0 && (
+        <Card>
+          <Ttl>Where to improve</Ttl>
+          <div style={{ fontSize:12, color:"#4A5065", marginBottom:8 }}>Questions where marks were lost in recent exams, and the topic each one tests.</div>
+          <ShowMore items={feedback[s.student_id].slice(0, 12)} first={4} render={(f, i)=>(
+            <div key={i} style={{ padding:"7px 0", borderBottom:"1px solid #EEF3FF" }}>
+              <div style={{ display:"flex", justifyContent:"space-between", gap:8, fontSize:13, color:"#111111", fontWeight:700 }}>
+                <span>{f.subject} · {f.topic || "Question " + f.question}</span><span>{Number(f.score)} / {Number(f.max_marks)}</span>
+              </div>
+              <div style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>
+                {f.title} · {examFmtDate(f.exam_date)} · Q {f.question}{f.chapter_name ? " · Ch " + f.chapter_no + " " + f.chapter_name : ""}
+              </div>
+              {f.meaning && <div style={{ fontSize:12, color:"#111111", marginTop:2 }}>Main mistake: {f.meaning}</div>}
+            </div>
+          )} />
+        </Card>
+      )}
+
+          <FamilyProgress studentId={s.student_id} />
+        </React.Fragment>)}
+
+      {sec === "more" && (
+        <React.Fragment>
       <Card>
         <Ttl>Attendance</Ttl>
         {pct === null ? quiet("No attendance has been marked yet.") : (
@@ -804,69 +1027,9 @@ function FamilyHome({ role }) {
         )}
       </Card>
 
-      <Card>
-        <Ttl>Marks</Ttl>
-        {exams.length === 0 ? quiet("No marks have been entered yet.") : exams.map(g=>{
-          const got = g.rows.reduce((a, m)=>a + Number(m.score), 0), max = g.rows.reduce((a, m)=>a + Number(m.max_marks), 0);
-          return (
-            <div key={g.key} style={{ marginBottom:12 }}>
-              <div style={{ display:"flex", justifyContent:"space-between", fontSize:13, fontWeight:800, color:"#111111", marginBottom:4 }}>
-                <span>{g.exam_type} · {examFmtDate(g.exam_date)}</span><span>{got} / {max}</span>
-              </div>
-              {g.rows.map(m=>(
-                <div key={m.subject} style={{ display:"flex", justifyContent:"space-between", fontSize:13, color:"#374151", padding:"4px 0", borderBottom:"1px solid #EEF3FF" }}>
-                  <span>{m.subject}</span><span style={{ fontWeight:700 }}>{Number(m.score)} / {Number(m.max_marks)}</span>
-                </div>
-              ))}
-            </div>
-          );
-        })}
-      </Card>
-
-
-      {(feedback[s.student_id] || []).length > 0 && (
-        <Card>
-          <Ttl>Where to improve</Ttl>
-          <div style={{ fontSize:12, color:"#4A5065", marginBottom:8 }}>Questions where marks were lost in recent exams, and the topic each one tests.</div>
-          {feedback[s.student_id].slice(0, 12).map((f, i)=>(
-            <div key={i} style={{ padding:"7px 0", borderBottom:"1px solid #EEF3FF" }}>
-              <div style={{ display:"flex", justifyContent:"space-between", gap:8, fontSize:13, color:"#111111", fontWeight:700 }}>
-                <span>{f.subject} · {f.topic || "Question " + f.question}</span><span>{Number(f.score)} / {Number(f.max_marks)}</span>
-              </div>
-              <div style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>
-                {f.title} · {examFmtDate(f.exam_date)} · Q {f.question}{f.chapter_name ? " · Ch " + f.chapter_no + " " + f.chapter_name : ""}
-              </div>
-              {f.meaning && <div style={{ fontSize:12, color:"#111111", marginTop:2 }}>Main mistake: {f.meaning}</div>}
-            </div>
-          ))}
-        </Card>
-      )}
-
-      <Card>
-        <Ttl>Homework</Ttl>
-        {(s.homework || []).length === 0 ? quiet("No homework has been given yet.") : s.homework.map(w=>{
-          const tone = statusTone[w.status] || ["#374151","#EEF3FF"];
-          return (
-            <div key={w.homework_id} style={{ padding:"8px 0", borderBottom:"1px solid #EEF3FF" }}>
-              <div style={{ display:"flex", justifyContent:"space-between", gap:8, alignItems:"flex-start" }}>
-                <div style={{ fontSize:14, fontWeight:700, color:"#111111" }}>{w.title}</div>
-                <Badge text={w.status} color={tone[0]} bg={tone[1]} />
-              </div>
-              <div style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>
-                {w.subject || "General"}{w.due_date ? " · due " + examFmtDate(w.due_date) : ""}
-                {w.score !== null && w.score !== undefined ? " · " + Number(w.score) + (w.max_score ? " / " + Number(w.max_score) : "") + " marks" : ""}
-              </div>
-              {((hwTopics[s.student_id] || {})[w.homework_id] || []).length > 0 && (
-                <div data-hw-topics={w.homework_id} style={{ fontSize:12, color:"#111111", marginTop:3 }}>
-                  On: {hwTopics[s.student_id][w.homework_id].map(t=>t.topic).join(", ")}
-                  {hwTopics[s.student_id][w.homework_id].some(t=>t.to_fix) && <b> · covers one of the topics to fix</b>}
-                </div>)}
-            </div>
-          );
-        })}
-      </Card>
-
-      <FamilyRecordings />
+          <FamilyLinks studentId={s.student_id} part="journey" />
+          <FamilyRecordings />
+        </React.Fragment>)}
     </React.Fragment>
   );
 }
@@ -881,6 +1044,22 @@ const GAP_STATUS = {
   ready:      { label:"Ready to close", color:"#0A2463", bg:"#C9D4F0" },
   closed:     { label:"Closed",         color:"#4A5065", bg:"#F1F3F8" },
 };
+const GAP_PARTS = [["open", "#111111"], ["practising", "#0A2463"], ["ready", "#7C96DB"], ["closed", "#C9D4F0"]];
+// Gaps by state as one bar, with the counts under it.
+function GapStack({ g, legend=true }) {
+  const n = (k)=>Number((g || {})[k] || 0), total = GAP_PARTS.reduce((a, p)=>a + n(p[0]), 0);
+  if (total === 0) return <div style={{ fontSize:13, color:"#4A5065" }}>No learning gaps yet.</div>;
+  return (
+    <div data-gap-stack="1">
+      <div role="img" aria-label={GAP_PARTS.map(p=>GAP_STATUS[p[0]].label + " " + n(p[0])).join(", ")} style={{ display:"flex", gap:2, height:14, borderRadius:7, overflow:"hidden" }}>
+        {GAP_PARTS.map(p=>n(p[0]) > 0 ? <span key={p[0]} style={{ width:100 * n(p[0]) / total + "%", background:p[1] }} /> : null)}
+      </div>
+      {legend && (
+        <div style={{ display:"flex", flexWrap:"wrap", gap:"4px 12px", fontSize:12, color:"#374151", marginTop:6 }}>
+          {GAP_PARTS.map(p=><span key={p[0]} style={{ display:"inline-flex", alignItems:"center", gap:5 }}><span style={{ width:10, height:10, borderRadius:3, background:p[1] }} />{GAP_STATUS[p[0]].label} <b style={{ color:"#111111" }}>{n(p[0])}</b></span>)}
+        </div>)}
+    </div>);
+}
 function gapCodesText(g) { return ((g && g.codes) || []).map(c=>c.meaning).join("; "); }
 function gapDay(ts) { return ts ? examFmtDate(String(ts).slice(0, 10)) : ""; }
 
@@ -992,13 +1171,15 @@ function GapQuiz({ gap, onDone, kind="gap" }) {
 }
 
 // Student and parent: the child's topics to fix. The student practises; either of them can say why a question was not attempted.
-function FamilyGaps({ studentId, role }) {
+function FamilyGaps({ studentId, role, brief=false, onOpen, empty=false }) {
   const [data, setData] = useState(null);
   const [tick, setTick] = useState(0);
   const [quizGap, setQuizGap] = useState(null);
   const [why, setWhy]   = useState(null);      // { id, note } while "Something else" is being written
   const [err, setErr]   = useState("");
   const [busy, setBusy] = useState(false);
+  const [all, setAll]   = useState(false);     // the whole list instead of the summary
+  const [sub, setSub]   = useState("");        // one subject of the whole list
   useEffect(()=>{
     let alive = true;
     (async ()=>{
@@ -1023,20 +1204,31 @@ function FamilyGaps({ studentId, role }) {
     finally { setBusy(false); }
   };
   if (quizGap) return <GapQuiz gap={quizGap} onDone={()=>{ setQuizGap(null); setTick(t=>t + 1); }} />;
-  if (gaps.length === 0) return null;
+  if (gaps.length === 0) return empty ? <Card><div style={{ fontSize:14, color:"#111111", fontWeight:700 }}>No topic to fix right now.</div><div style={{ fontSize:13, color:"#4A5065", marginTop:4 }}>A topic comes here when an exam question loses marks.</div></Card> : null;
   const needed = Number(data.passes_needed) || 2;
   const chip = { padding:"8px 10px", borderRadius:10, border:"1.5px solid #D6DEF5", background:"white", color:"#111111", fontWeight:700, fontSize:13, cursor:"pointer", fontFamily:font };
-  return (
-    <Card style={{ border:"1.5px solid " + UI.ink }}>
-      <div style={{ display:"flex", alignItems:"center", justifyContent:"space-between", gap:8, flexWrap:"wrap", marginBottom:8 }}>
-        <div style={{ display:"flex", alignItems:"center", gap:8, color:UI.navy }}><Ic n="target" s={22} /><span style={{ fontFamily:fontHead, fontSize:20, fontWeight:700, color:UI.ink }}>Topics to fix</span></div>
-        {gaps.filter(g=>g.status === "open" || g.status === "practising").length > 0 && (
-          <span style={{ display:"inline-flex", alignItems:"center", gap:6, padding:"5px 11px 5px 9px", borderRadius:20, background:UI.ink, color:"white", fontSize:12, fontWeight:800 }}>
-            <Ic n="warn" s={15} w={2.2} />{gaps.filter(g=>g.status === "open" || g.status === "practising").length} need practice</span>)}
-      </div>
-      <div style={{ fontSize:12, color:"#4A5065", marginBottom:8 }}>Each one comes from an exam question that lost marks. Pass {needed} short quiz{needed === 1 ? "" : "zes"} on different days, then the teacher checks and closes it.{Number(data.retest_weeks) ? " " + plural(data.retest_weeks, "week") + " after it is closed there is one re-test." : ""}</div>
-      {err && <div style={{ fontSize:13, color:"#B42318", fontWeight:600, marginBottom:8 }}>{err}</div>}
-      {gaps.map(g=>{
+  const needPractice = gaps.filter(g=>g.status === "open" || g.status === "practising").length;
+  // What is still to do: every gap that is not closed, and a closed one whose re-test is due.
+  const todo = gaps.filter(g=>g.status !== "closed" || g.retest_due);
+  if (brief) return todo.length === 0 ? null : (
+    <button data-gaps-brief="1" onClick={onOpen} style={{ display:"flex", alignItems:"center", justifyContent:"space-between", gap:10, width:"100%", textAlign:"left", padding:"14px 16px", borderRadius:16, cursor:"pointer", fontFamily:font,
+      border:"2px solid " + UI.ink, background:"white", color:UI.ink }}>
+      <span style={{ display:"flex", alignItems:"center", gap:12, minWidth:0 }}>
+        <span style={{ fontFamily:fontHead, fontSize:34, fontWeight:700, lineHeight:1 }}>{todo.length}</span>
+        <span><span style={{ display:"block", fontSize:15, fontWeight:800 }}>{plural(todo.length, "topic").replace(/^\d+ /, "")} to fix</span>
+          <span style={{ display:"block", fontSize:13, color:UI.sub, marginTop:2 }}>{needPractice > 0 ? needPractice + " need practice" : "waiting for the teacher"}</span></span>
+      </span>
+      <span style={{ color:UI.navy, flexShrink:0 }}><Ic n="chev" s={20} w={2.4} /></span>
+    </button>);
+  // What to do first: a re-test that is due, a question to answer, a topic that came back, then topics nobody has practised.
+  const rank = (g)=>(g.retest_due ? 100 : 0) + (g.needs_reason ? 90 : 0) + (g.status !== "closed" && g.retest_result === "failed" ? 80 : 0)
+    + (g.status === "open" ? 50 : g.status === "practising" ? 40 : g.status === "ready" ? 5 : 0) + Math.min(9, Number(g.times_seen) || 0);
+  const big = gaps.length > 4;     // a short list is simply shown; a long one opens with a chart by subject and the first three
+  const bySub = (rows)=>{ const out = []; rows.forEach(g=>{ let x = out.find(y=>y.name === g.subject); if (!x) { x = { name:g.subject, n:0 }; out.push(x); } x.n += 1; }); return out.sort((a, b)=>b.n - a.n); };
+  const subjects = bySub(todo), maxSub = subjects.reduce((a, x)=>Math.max(a, x.n), 0), allSubjects = bySub(gaps);
+  const first3 = todo.slice().sort((a, b)=>rank(b) - rank(a)).slice(0, 3);
+  const pill = (on)=>({ minHeight:44, padding:"0 12px", borderRadius:22, border:"1.5px solid " + UI.navy, background:on ? UI.navy : "white", color:on ? "white" : UI.navy, fontSize:13, fontWeight:800, cursor:"pointer", fontFamily:font });
+  const block = (g)=>{
         const st = GAP_STATUS[g.status] || GAP_STATUS.open, live = g.status === "open" || g.status === "practising";
         return (
           <div key={g.id} style={{ padding:"10px 0", borderBottom:"1px solid #EEF3FF" }}>
@@ -1075,7 +1267,35 @@ function FamilyGaps({ studentId, role }) {
               : <div style={{ fontSize:12, color:"#111111", marginTop:6 }}>Practice questions for this topic are not ready yet.</div>)}
             {live && role !== "Student" && <div style={{ fontSize:12, color:"#4A5065", marginTop:6 }}>{Number(g.bank) >= 3 ? "The practice quiz is taken from the student's own login." : "Practice questions for this topic are not ready yet."}</div>}
           </div>);
-      })}
+  };
+  return (
+    <Card style={{ border:"1.5px solid " + UI.ink }}>
+      <div style={{ display:"flex", alignItems:"center", justifyContent:"space-between", gap:8, flexWrap:"wrap", marginBottom:8 }}>
+        <div style={{ display:"flex", alignItems:"center", gap:8, color:UI.navy }}><Ic n="target" s={22} /><span style={{ fontFamily:fontHead, fontSize:20, fontWeight:700, color:UI.ink }}>Topics to fix</span></div>
+        {gaps.filter(g=>g.status === "open" || g.status === "practising").length > 0 && (
+          <span style={{ display:"inline-flex", alignItems:"center", gap:6, padding:"5px 11px 5px 9px", borderRadius:20, background:UI.ink, color:"white", fontSize:12, fontWeight:800 }}>
+            <Ic n="warn" s={15} w={2.2} />{gaps.filter(g=>g.status === "open" || g.status === "practising").length} need practice</span>)}
+      </div>
+      <div style={{ fontSize:12, color:"#4A5065", marginBottom:8 }}>Each one comes from an exam question that lost marks. Pass {needed} short quiz{needed === 1 ? "" : "zes"} on different days, then the teacher checks and closes it.{Number(data.retest_weeks) ? " " + plural(data.retest_weeks, "week") + " after it is closed there is one re-test." : ""}</div>
+      {err && <div style={{ fontSize:13, color:"#B42318", fontWeight:600, marginBottom:8 }}>{err}</div>}
+      {big && !all && (
+        <div data-gap-subjects="1">
+          <div style={{ fontSize:12, color:UI.sub, marginBottom:2 }}>By subject · tap a subject</div>
+          {subjects.map(x=><BarRow key={x.name} name={x.name} label={x.name} text={String(x.n)} part={x.n / Math.max(1, maxSub)} dark={true} onClick={()=>{ setSub(x.name); setAll(true); }} />)}
+          <div style={{ fontSize:13, fontWeight:800, color:UI.navy, letterSpacing:0.3, marginTop:12, paddingTop:12, borderTop:"1.5px solid " + UI.ink }}>{role === "Student" ? "DO THESE FIRST" : "FIX THESE FIRST"}</div>
+          {first3.map(block)}
+          <button data-gap-all="1" onClick={()=>{ setSub(""); setAll(true); }} style={{ width:"100%", minHeight:48, marginTop:12, borderRadius:12, border:"none", background:UI.navy, color:"white", fontSize:15, fontWeight:800, cursor:"pointer", fontFamily:font }}>See all {gaps.length}</button>
+        </div>)}
+      {big && all && (
+        <div data-gap-list="1">
+          <div style={{ display:"flex", flexWrap:"wrap", gap:6, marginBottom:4 }}>
+            <button aria-pressed={sub === ""} onClick={()=>setSub("")} style={pill(sub === "")}>All {gaps.length}</button>
+            {allSubjects.map(x=><button key={x.name} aria-pressed={sub === x.name} onClick={()=>setSub(x.name)} style={pill(sub === x.name)}>{x.name} {x.n}</button>)}
+          </div>
+          <ShowMore key={sub} items={gaps.filter(g=>!sub || g.subject === sub).sort((a, b)=>rank(b) - rank(a))} first={6} render={block} />
+          <button onClick={()=>{ setAll(false); setSub(""); }} style={{ width:"100%", minHeight:46, marginTop:10, borderRadius:12, border:"1.5px solid " + UI.ink, background:"white", color:UI.ink, fontSize:14, fontWeight:800, cursor:"pointer", fontFamily:font }}>Back to the summary</button>
+        </div>)}
+      {!big && gaps.map(block)}
     </Card>);
 }
 
@@ -1136,7 +1356,7 @@ function ProgressCard({ progress }) {
       <StrengthMap progress={p} />
       {exams.length > 0 && (
         <div style={{ marginTop:14 }}>
-          <div style={{ fontSize:13, fontWeight:800, color:"#111111", marginBottom:6 }}>Exam scores over time</div>
+          <Fold name="exam-scores" title="Exam scores over time" note={plural(exams.length, "exam")}>
           {exams.slice(-12).map((x, i)=>{ const pc = progPct(x.score, x.max); return (
             <div key={i} style={{ marginBottom:7 }}>
               <div style={{ display:"flex", justifyContent:"space-between", gap:8, fontSize:12, color:"#374151" }}>
@@ -1144,14 +1364,16 @@ function ProgressCard({ progress }) {
               </div>
               <div style={{ height:6, borderRadius:4, background:"#D6DEF5", marginTop:3 }}><div style={{ height:6, borderRadius:4, width:(pc || 0) + "%", background:"#0A2463" }} /></div>
             </div>); })}
+          </Fold>
         </div>)}
       {months.length > 0 && (
-        <div style={{ marginTop:12 }}>
-          <div style={{ fontSize:13, fontWeight:800, color:"#111111", marginBottom:4 }}>Month by month</div>
+        <div>
+          <Fold name="months" title="Month by month" note={plural(months.length, "month")}>
           {months.map(m=>(
             <div key={m.month} style={{ fontSize:13, color:"#374151", padding:"4px 0", borderBottom:"1px solid #EEF3FF" }}>
               <b style={{ color:"#111111" }}>{progMonth(m.month)}</b> · {Number(m.opened)} topic{Number(m.opened) === 1 ? "" : "s"} opened · {Number(m.closed)} fixed · {Number(m.quizzes)} practice quiz{Number(m.quizzes) === 1 ? "" : "zes"}
             </div>))}
+          </Fold>
         </div>)}
     </Card>);
 }
@@ -1230,7 +1452,7 @@ function MissedCard({ missed, family }) {
         </div>))}
     </Card>);
 }
-function FamilyLinks({ studentId }) {
+function FamilyLinks({ studentId, part="" }) {
   const [data, setData] = useState(null);
   useEffect(()=>{
     let alive = true;
@@ -1248,8 +1470,8 @@ function FamilyLinks({ studentId }) {
   if (!mine) return null;
   return (
     <React.Fragment>
-      <MissedCard missed={mine.missed} family={true} />
-      <JourneyCard journey={mine.journey} />
+      {part !== "journey" && <MissedCard missed={mine.missed} family={true} />}
+      {part !== "missed" && <JourneyCard journey={mine.journey} />}
     </React.Fragment>);
 }
 
@@ -1328,26 +1550,35 @@ function HabitActions({ h, busy, onDecide }) {
       </div>
     </div>);
 }
-function HabitRow({ h, needed, role, busy, onPractise, onDecide, showName }) {
+function HabitRow({ h, needed, role, busy, onPractise, onDecide, showName, fold=false }) {
+  const [open, setOpen] = useState(!fold);
   const st = HABIT_STATUS[h.status] || HABIT_STATUS.open, live = h.status === "open" || h.status === "practising";
-  return (
-    <div data-habit={h.id} style={{ padding:"10px 0", borderBottom:"1px solid #EEF3FF" }}>
+  const head = (
+    <React.Fragment>
       {showName && <div style={{ fontSize:14, fontWeight:800, color:"#111111" }}>{h.roll_number ? h.roll_number + " · " : ""}{h.name}</div>}
       <div style={{ display:"flex", justifyContent:"space-between", gap:8, alignItems:"flex-start" }}>
         <div style={{ fontSize:14, fontWeight:showName ? 600 : 800, color:"#111111" }}>{h.subject} · {h.meaning}</div>
         <Badge text={st.label} color={st.color} bg={st.bg} />
       </div>
-      {h.example && <div style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>For example: {h.example}</div>}
-      <HabitExams exams={h.exams} />
+    </React.Fragment>);
+  return (
+    <div data-habit={h.id} style={{ padding:"10px 0", borderBottom:"1px solid #EEF3FF" }}>
+      {fold
+        ? <button aria-expanded={open} onClick={()=>setOpen(o=>!o)} style={{ display:"block", width:"100%", padding:0, border:"none", background:"none", textAlign:"left", cursor:"pointer", fontFamily:font }}>
+            {head}<span style={{ display:"inline-flex", alignItems:"center", gap:4, fontSize:12, color:UI.navy, fontWeight:800, marginTop:4 }}>{open ? "Hide the exams" : "See exam by exam"}<span style={{ transform:open ? "rotate(90deg)" : "none" }}><Ic n="chev" s={14} w={2.6} /></span></span>
+          </button>
+        : head}
+      {open && h.example && <div style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>For example: {h.example}</div>}
+      {open && <HabitExams exams={h.exams} />}
       <div style={{ fontSize:13, color:"#111111", marginTop:6, fontWeight:700 }}>{habitProgress(h, needed)}</div>
-      {h.carried && <div style={{ marginTop:4 }}><Badge text={"From Class " + h.opened_class + (h.opened_year ? " · " + h.opened_year : "")} color="#111111" bg="white" /></div>}
-      {Number(h.reopened_count) > 0 && <div style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>Came back {plural(h.reopened_count, "time")} after being fixed.</div>}
-      {h.status !== "closed" && h.decision_note && h.kept_open_at && <div style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>Kept open {gapDay(h.kept_open_at)}: {h.decision_note}</div>}
+      {open && h.carried && <div style={{ marginTop:4 }}><Badge text={"From Class " + h.opened_class + (h.opened_year ? " · " + h.opened_year : "")} color="#111111" bg="white" /></div>}
+      {open && Number(h.reopened_count) > 0 && <div style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>Came back {plural(h.reopened_count, "time")} after being fixed.</div>}
+      {open && h.status !== "closed" && h.decision_note && h.kept_open_at && <div style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>Kept open {gapDay(h.kept_open_at)}: {h.decision_note}</div>}
       {live && role === "Student" && (Number(h.bank) >= 3
         ? <div style={{ marginTop:8 }}><Btn onClick={()=>onPractise(h)}>Practise this mistake</Btn></div>
         : <div style={{ fontSize:12, color:"#111111", marginTop:6 }}>Practice questions for this mistake are not ready yet. The habit is still tracked in every exam.</div>)}
       {live && role === "Parent" && <div style={{ fontSize:12, color:"#4A5065", marginTop:6 }}>{Number(h.bank) >= 3 ? "The practice quiz is taken from the student's own login." : "Practice questions for this mistake are not ready yet. The habit is still tracked in every exam."}</div>}
-      {live && role !== "Student" && role !== "Parent" && Number(h.bank) < 3 && <div style={{ fontSize:12, color:"#111111", marginTop:6 }}>Practice is not available yet for this mistake. AgentEdge has been told.</div>}
+      {open && live && role !== "Student" && role !== "Parent" && Number(h.bank) < 3 && <div style={{ fontSize:12, color:"#111111", marginTop:6 }}>Practice is not available yet for this mistake. AgentEdge has been told.</div>}
       {onDecide && <HabitActions h={h} busy={busy} onDecide={onDecide} />}
     </div>);
 }
@@ -1383,8 +1614,12 @@ function FamilyHabits({ studentId, role, onOpenProfile }) {
       </div>
       <div style={{ fontSize:12, color:"#4A5065", marginBottom:4 }}>A habit is the same kind of mistake in two exams in a row, whatever the chapter. Practice helps. It is fixed when a later exam comes back clean and the teacher confirms.</div>
       {habits.length === 0 && <div style={{ fontSize:14, color:"#111111", fontWeight:700, padding:"6px 0" }}>No mistake has repeated in two exams in a row.</div>}
-      {live.map(h=><HabitRow key={h.id} h={h} needed={needed} role={role} onPractise={(x)=>setQuiz({ id:x.id, subject:x.subject, topic:x.meaning })} />)}
-      {top.length > 0 && <div style={{ fontSize:13, color:"#111111", marginTop:10 }}>Most marks lost to: {top.map(t=>t.meaning + " (" + plural(t.total, "question") + ")").join(", ")}</div>}
+      <ShowMore items={live} first={2} label={"Show all " + live.length + " habits"} render={h=><HabitRow key={h.id} h={h} needed={needed} role={role} fold={live.length > 1} onPractise={(x)=>setQuiz({ id:x.id, subject:x.subject, topic:x.meaning })} />} />
+      {top.length > 0 && (
+        <div data-top-mistakes="1" style={{ marginTop:12 }}>
+          <div style={{ fontSize:12, color:UI.sub, marginBottom:2 }}>Most marks lost to</div>
+          {top.map((t, i)=><BarRow key={i} label={t.meaning} text={plural(t.total, "question")} part={Number(t.total) / Math.max(1, Number(top[0].total))} />)}
+        </div>)}
       {flags.length > 0 && <div style={{ fontSize:13, color:"#111111", marginTop:4 }}>{plural(flags.length, "exam skill")} to work on.</div>}
       <div style={{ marginTop:10 }}><SoftBtn onClick={onOpenProfile} label="Open the full mistake profile">Open the full mistake profile</SoftBtn></div>
     </Card>);
@@ -1397,6 +1632,7 @@ function MistakeProfile({ studentId, role, onBack, showToast }) {
   const [tick, setTick] = useState(0);
   const [busy, setBusy] = useState(false);
   const [quiz, setQuiz] = useState(null);
+  const [part, setPart] = useState("habits");     // habits | exams | across | skills
   const staff = role === "Teacher" || role === "Principal";
   useEffect(()=>{ logEvent("screen", "MistakeProfile"); }, []);
   useEffect(()=>{
@@ -1427,6 +1663,7 @@ function MistakeProfile({ studentId, role, onBack, showToast }) {
   const d = data || {}, exams = d.exams || [], types = d.types || [], habits = d.habits || [], fams = d.families || [], sk = d.skills || {};
   const needed = Number(d.passes_needed) || 2, flags = skillFlags(sk), s = d.student || {};
   const subjects = []; exams.forEach(x=>{ if (subjects.indexOf(x.subject) < 0) subjects.push(x.subject); });
+  const liveHabits = habits.filter(h=>h.status !== "closed"), topType = types.slice().sort((a, b)=>Number(b.total) - Number(a.total))[0] || null;
   const th = { padding:"6px 8px", fontSize:12, fontWeight:800, color:"#4A5065", textAlign:"center", borderBottom:"1.5px solid " + UI.ink, verticalAlign:"bottom", whiteSpace:"nowrap" };
   const td = { padding:"7px 8px", fontSize:14, textAlign:"center", borderBottom:"1px solid #EEF3FF", minWidth:56 };
   const stick = { position:"sticky", left:0, background:"white", zIndex:1, maxWidth:150 };     // the mistake name stays in view when the exams scroll sideways on a phone
@@ -1440,21 +1677,35 @@ function MistakeProfile({ studentId, role, onBack, showToast }) {
         <Card>
           <div style={{ fontFamily:fontHead, fontSize:22, fontWeight:700, color:UI.ink }}>Mistake profile</div>
           <div style={{ fontSize:14, color:"#4A5065", marginTop:2 }}>{s.name}{s.class ? " · Class " + s.class + (s.section || "") : ""}</div>
-          <div style={{ fontSize:13, color:"#111111", marginTop:8, lineHeight:1.5 }}>
-            Every exam marked in Pathshala, in order, class after class. The chapters change from exam to exam; the kind of mistake often does not.
+          <div style={{ fontSize:13, color:"#4A5065", marginTop:6 }}>
+            The chapters change from exam to exam; the kind of mistake often does not.
             {exams.length > 0 ? " " + plural(exams.length, "exam") + " so far, from " + progDay(exams[0].date) + "." : ""}
           </div>
           {d.whole === false && <div style={{ fontSize:12, color:"#4A5065", marginTop:6 }}>Shown for the subjects you teach this class.</div>}
         </Card>)}
       {data && exams.length === 0 && <Card><div style={{ fontSize:14, color:"#111111" }}>No exam has been marked question by question yet. The profile starts with the first one.</div></Card>}
       {data && exams.length > 0 && (
+        <React.Fragment>
+          <TileGrid cols={3}>
+            <Tile small name="mp-habits" value={liveHabits.length} label={liveHabits.length === 1 ? "habit to fix" : "habits to fix"} alert={liveHabits.length > 0} onClick={()=>setPart("habits")} />
+            <Tile small name="mp-top" value={topType ? Number(topType.total) : 0} label={topType ? topType.meaning : "no named mistake"} sub={topType ? "questions, the most" : null} onClick={()=>setPart("exams")} />
+            <Tile small name="mp-skills" value={flags.length} label={flags.length === 1 ? "exam skill to work on" : "exam skills to work on"} alert={flags.length > 0} onClick={()=>setPart("skills")} />
+          </TileGrid>
+          <Seg name="mistake-part" value={part} onChange={setPart} options={[["habits", "Habits"], ["exams", "By exam"], ["across", "Across"], ["skills", "Exam skills"]]} />
+        </React.Fragment>)}
+      {data && exams.length > 0 && part === "habits" && (
         <Card style={habits.some(h=>h.status !== "closed") ? { border:"1.5px solid " + UI.ink } : {}}>
           <Ttl>Habits</Ttl>
           <div style={{ fontSize:12, color:"#4A5065", marginBottom:4 }}>The same kind of mistake in two exams in a row of a subject. Each square is one exam: the number of questions with that mistake, or a tick.</div>
           {habits.length === 0 && <div style={{ fontSize:14, color:"#111111", fontWeight:700 }}>No mistake has repeated in two exams in a row.</div>}
-          {habits.map(h=><HabitRow key={h.id} h={h} needed={needed} role={role} busy={busy} onPractise={(x)=>setQuiz({ id:x.id, subject:x.subject, topic:x.meaning })} onDecide={staff ? decide : null} />)}
+          {habits.length > 0 && liveHabits.length === 0 && <div style={{ fontSize:14, color:"#111111", fontWeight:700 }}>No habit is open now.</div>}
+          {liveHabits.map(h=><HabitRow key={h.id} h={h} needed={needed} role={role} busy={busy} onPractise={(x)=>setQuiz({ id:x.id, subject:x.subject, topic:x.meaning })} onDecide={staff ? decide : null} />)}
+          {habits.length > liveHabits.length && (
+            <Fold name="fixed-habits" title="Fixed habits" note={String(habits.length - liveHabits.length)}>
+              {habits.filter(h=>h.status === "closed").map(h=><HabitRow key={h.id} h={h} needed={needed} role={role} busy={busy} onDecide={null} />)}
+            </Fold>)}
         </Card>)}
-      {data && subjects.map(sub=>{
+      {data && part === "exams" && subjects.map(sub=>{
         const ex = exams.filter(x=>x.subject === sub), ty = types.filter(t=>t.subject === sub);
         return (
           <Card key={sub}>
@@ -1491,7 +1742,8 @@ function MistakeProfile({ studentId, role, onBack, showToast }) {
             </div>
           </Card>);
       })}
-      {data && fams.length > 0 && (
+      {data && exams.length > 0 && part === "across" && fams.length === 0 && <Card><div style={{ fontSize:14, color:"#111111", fontWeight:700 }}>No marks were lost to a named mistake yet.</div></Card>}
+      {data && part === "across" && fams.length > 0 && (
         <Card>
           <Ttl>Across subjects</Ttl>
           <div style={{ fontSize:12, color:"#4A5065", marginBottom:8 }}>The subject mistakes grouped by kind, so a pattern that runs through more than one subject shows up.</div>
@@ -1505,7 +1757,7 @@ function MistakeProfile({ studentId, role, onBack, showToast }) {
             </div>))}
           {subjects.length < 2 && <div style={{ fontSize:12, color:"#4A5065" }}>Only one subject has exams so far. This fills in as other subjects are marked.</div>}
         </Card>)}
-      {data && exams.length > 0 && (
+      {data && exams.length > 0 && part === "skills" && (
         <Card>
           <Ttl>Exam skills</Ttl>
           <div style={{ fontSize:12, color:"#4A5065", marginBottom:8 }}>How the exam is sat, apart from any one topic.</div>
@@ -6422,113 +6674,80 @@ function GapsTab({ assignment, role, showToast }) {
     } catch(e) { console.error("[habit decide]", e); setErr("Could not save. Try again."); }
     finally { setBusy(false); }
   };
+  const nav = React.useContext(NavCtx);
+  const [as, setAs]               = useState("chart");    // the chosen state as a chart by topic, or as a list by student
+  const [openTopic, setOpenTopic] = useState("");
+  const [openGap, setOpenGap]     = useState("");
+  const [hFilter, setHFilter]     = useState("");
+  const [hKind, setHKind]         = useState("");
+  const [openRt, setOpenRt]       = useState("");
+  const [openSkill, setOpenSkill] = useState("");
   const gaps = (data && data.gaps) || [], needed = Number(data && data.passes_needed) || 2;
   const hl = (habits && habits.habits) || [], skills = (habits && habits.skills) || [], topics = (plan && plan.topics) || [];
   const liveHabits = hl.filter(h=>h.status !== "closed").length, rs = (data && data.retest_summary) || null;
-  const order = ["ready", "open", "practising", "closed"];
+  const order = ["open", "practising", "ready", "closed"];
   const count = (k)=>gaps.filter(g=>g.status === k).length;
-  const shown = filter || order.find(k=>count(k) > 0) || "ready";
+  const shown = filter || order.find(k=>count(k) > 0) || "open";
+  const readyGaps = gaps.filter(g=>g.status === "ready"), toDecide = readyGaps.filter(g=>g.can_decide).length;
   const small = (label, onClick, color)=>(
     <button onClick={onClick} disabled={busy} style={{ padding:"8px 12px", borderRadius:10, border:"1.5px solid " + (color || "#0A2463"), background:"white", color:color || "#0A2463", fontWeight:800, fontSize:13, cursor:"pointer", fontFamily:font }}>{label}</button>);
-  return (
-    <div style={{ display:"flex", flexDirection:"column", gap:12 }}>
-      <Card>
-        <Ttl>Learning gaps{cs ? " · Class " + cs.replace("|", "") : ""}</Ttl>
-        <div style={{ fontSize:13, color:"#4A5065", marginBottom:10 }}>
-          A gap opens when an exam question loses marks. The student practises with quizzes. After {needed} passed quiz{needed === 1 ? "" : "zes"} on different days it shows as Ready to close, and you decide.
+  // The gaps of the chosen state, by topic, the topic with most students first.
+  const groups = [];
+  gaps.filter(g=>g.status === shown).forEach(g=>{
+    const key = g.subject + "|" + g.topic; let t = groups.find(x=>x.key === key);
+    if (!t) { t = { key, topic:g.topic, subject:g.subject, chapter_no:g.chapter_no, items:[] }; groups.push(t); }
+    t.items.push(g);
+  });
+  groups.sort((a, b)=>b.items.length - a.items.length);
+  const maxGroup = groups.reduce((a, t)=>Math.max(a, t.items.length), 0);
+  const topMistake = (items)=>{
+    const c = {}; items.forEach(g=>(g.codes || []).forEach(x=>{ c[x.meaning] = (c[x.meaning] || 0) + 1; }));
+    const k = Object.keys(c).sort((a, b)=>c[b] - c[a])[0];
+    return k ? k + " · " + plural(c[k], "student") : "";
+  };
+  const gapShort = (g)=>g.status === "closed" ? "Closed " + gapDay(g.closed_at)
+    : (Number(g.attempts) === 0 ? "No quiz taken yet" : g.passes + " of " + needed + " quizzes passed")
+      + (g.status === "ready" && g.days_ready !== null && g.days_ready !== undefined ? " · ready for " + g.days_ready + " day" + (g.days_ready === 1 ? "" : "s") : "");
+  const toDecideCard = ()=>{
+    setView("gaps");
+    setTimeout(()=>{ try { const el = document.getElementById("gap-decide"); if (el && el.scrollIntoView) el.scrollIntoView({ behavior:"smooth", block:"start" }); } catch(e) { console.error("[gaps scroll]", e); } }, 60);
+  };
+  // One gap: a short row that opens its detail. A ready gap is decided in the "Ready to close" card (here = true); any other from its detail.
+  const gapRow = (g, withTopic, here)=>{
+    const key = g.id + (here ? "!" : ""), on = openGap === key, mine = act && act.id === g.id;
+    const canAct = g.can_decide && g.status !== "closed" && (here ? g.status === "ready" : g.status !== "ready");
+    const acts = canAct ? (
+      <div style={{ marginTop:8 }}>
+        {mine && (
+          <div style={{ marginBottom:8 }}>
+            <Inp label={act.action === "close" ? (g.status === "ready" ? "Note (optional)" : "Why are you closing it without the quizzes?") : "Why should it stay open?"}
+              value={act.reason} onChange={e=>{ const v = e.target.value; setAct(a=>a ? { ...a, reason:v.slice(0, 300) } : a); }} />
+          </div>)}
+        <div style={{ display:"flex", gap:8, flexWrap:"wrap" }}>
+          {mine
+            ? <React.Fragment>{small(act.action === "close" ? "Close the gap now" : "Keep it open", ()=>decide(g, act.action, act.reason), act.action === "close" ? "#0A2463" : "#111111")}{small("Cancel", ()=>setAct(null), "#4A5065")}</React.Fragment>
+            : g.status === "ready"
+              ? <React.Fragment>{small("Close gap", ()=>setAct({ id:g.id, action:"close", reason:"" }), "#0A2463")}{small("Keep open", ()=>setAct({ id:g.id, action:"keep_open", reason:"" }), "#111111")}</React.Fragment>
+              : small("Close without quiz evidence", ()=>setAct({ id:g.id, action:"close", reason:"" }), "#4A5065")}
         </div>
-        {isPrincipal && sections.length > 0 && <Sel label="Class" value={cs} onChange={e=>{ setCs(e.target.value); setFilter(""); }} options={sections.map(x=>({ value:x.class + "|" + x.section, label:"Class " + x.class + x.section }))} />}
-        {!isPrincipal && !cs && <div style={{ fontSize:13, color:"#111111" }}>Choose a class first.</div>}
-        {err && <div style={{ fontSize:13, color:"#B42318", fontWeight:600, marginTop:8 }}>{err}</div>}
-        {data && (
-          <div data-gap-views="1" style={{ display:"flex", gap:6, flexWrap:"wrap", marginTop:10, paddingBottom:10, borderBottom:"1px solid #D6DEF5" }}>
-            {[["gaps", "Topic gaps · " + gaps.filter(g=>g.status !== "closed").length], ["habits", "Mistake habits · " + liveHabits], ["reteach", "How to re-teach · " + topics.length]].map(x=>(
-              <button key={x[0]} data-view={x[0]} aria-pressed={view === x[0]} onClick={()=>setView(x[0])} style={{ minHeight:44, padding:"8px 14px", borderRadius:10, fontSize:14, fontWeight:800, cursor:"pointer", fontFamily:font,
-                border:"1.5px solid " + UI.navy, background:view === x[0] ? UI.navy : "white", color:view === x[0] ? "white" : UI.navy }}>{x[1]}</button>))}
-          </div>)}
-        {data && view === "gaps" && (
-          <div style={{ display:"flex", gap:6, flexWrap:"wrap", marginTop:10 }}>
-            {order.map(k=>(
-              <button key={k} onClick={()=>setFilter(k)} style={{ padding:"7px 10px", borderRadius:14, fontSize:13, fontWeight:800, cursor:"pointer", fontFamily:font,
-                border:"1.5px solid " + (shown === k ? GAP_STATUS[k].color : "#D6DEF5"), background:shown === k ? GAP_STATUS[k].bg : "white", color:GAP_STATUS[k].color }}>{GAP_STATUS[k].label} · {count(k)}</button>))}
-          </div>)}
-        {data && view === "gaps" && data.reteach_summary && gaps.length > 0 && (
-          <div data-reteach-summary="1" style={{ marginTop:12, paddingTop:10, borderTop:"1px solid #D6DEF5", fontSize:13, color:"#111111", lineHeight:1.6 }}>
-            <b>Taught again?</b> Of the gaps still open: <b>{Number(data.reteach_summary.not_retaught)}</b> on topics not taught again since the mistake
-            · <b>{Number(data.reteach_summary.retaught_open)}</b> taught again and still open
-            {Number(data.reteach_summary.absent_when_retaught) ? " (" + Number(data.reteach_summary.absent_when_retaught) + " where the student was absent that day)" : ""}.
-            Fixed after being taught again: <b>{Number(data.reteach_summary.retaught_fixed)}</b>.
-            <div style={{ fontSize:12, color:"#4A5065" }}>Counted from confirmed class recordings only. A period that was not recorded is not known.</div>
-          </div>)}
-        {data && view === "gaps" && rs && Number(rs.due) + Number(rs.waiting) + Number(rs.passed) + Number(rs.failed) > 0 && (
-          <div data-retest-summary="1" style={{ marginTop:10, paddingTop:10, borderTop:"1px solid #D6DEF5", fontSize:13, color:"#111111", lineHeight:1.6 }}>
-            <b>Re-tests.</b> A closed gap is tested once more {plural(Number(data.retest_weeks) || 3, "week")} later. <b>{Number(rs.due)}</b> due and not taken
-            · <b>{Number(rs.waiting)}</b> waiting for their date · <b>{Number(rs.passed)}</b> passed · <b>{Number(rs.failed)}</b> not passed and open again.
-          </div>)}
-      </Card>
-      {view === "habits" && (
-        <Card>
-          <Ttl>Mistake habits</Ttl>
-          <div style={{ fontSize:13, color:"#4A5065", marginBottom:6 }}>
-            A habit opens when the same kind of mistake is marked in two exams in a row of a subject, whatever the chapters. Practice moves it on. It closes when a later exam comes back clean of that mistake and you confirm.
-          </div>
-          {!habits && <div style={{ fontSize:13, color:"#4A5065" }}>Loading…</div>}
-          {habits && hl.length === 0 && <div style={{ fontSize:14, color:"#111111", fontWeight:700 }}>No habit has opened in this class. The first can open after the second marked exam of a subject.</div>}
-          {hl.map(h=><HabitRow key={h.id} h={h} needed={needed} role={role} busy={busy} showName={true} onDecide={decideHabit} />)}
-        </Card>)}
-      {view === "habits" && skills.length > 0 && (
-        <Card>
-          <Ttl>Exam skills to work on</Ttl>
-          <div style={{ fontSize:13, color:"#4A5065", marginBottom:6 }}>Students who left questions unanswered, or answers unfinished, in both of their last two exams.</div>
-          {skills.map(x=>(
-            <div key={x.student_id} data-skill-student={x.student_id} style={{ padding:"8px 0", borderBottom:"1px solid #EEF3FF" }}>
-              <div style={{ fontSize:14, fontWeight:800, color:"#111111" }}>{x.roll_number ? x.roll_number + " · " : ""}{x.name}</div>
-              {skillFlags(x.skills).map(f=><div key={f.key} style={{ fontSize:13, color:"#111111", marginTop:2 }}>{f.text}. <span style={{ color:"#4A5065" }}>{f.advice}</span></div>)}
-            </div>))}
-        </Card>)}
-      {view === "reteach" && (
-        <Card>
-          <Ttl>How to re-teach</Ttl>
-          <div style={{ fontSize:13, color:"#4A5065", marginBottom:6 }}>
-            Topics where students of this class still have a gap, the mistakes behind them, and what to do in class. The steps are suggestions from AgentEdge; use what fits your class.
-          </div>
-          {!plan && <div style={{ fontSize:13, color:"#4A5065" }}>Loading…</div>}
-          {plan && topics.length === 0 && <div style={{ fontSize:14, color:"#111111", fontWeight:700 }}>No topic has an open gap in this class.</div>}
-          {topics.map(t=>(
-            <div key={t.subject + t.sub_concept_id} data-reteach-topic={t.sub_concept_id} style={{ padding:"10px 0", borderBottom:"1px solid #EEF3FF" }}>
-              <div style={{ fontSize:15, fontWeight:800, color:"#111111" }}>{t.topic}</div>
-              <div style={{ fontSize:13, color:"#111111", marginTop:2 }}>
-                {t.subject}{t.chapter_no ? " · Ch " + t.chapter_no : ""} · <b>{Number(t.students)} of {Number(plan.students)} students</b> · {t.taught_again_on ? "taught again on " + progDay(t.taught_again_on) : "not taught again since the mistakes"}
-              </div>
-              {(t.mistakes || []).slice(0, 3).map(m=>(
-                <div key={m.code} style={{ marginTop:8, paddingLeft:10, borderLeft:"3px solid " + UI.navy }}>
-                  <div style={{ fontSize:14, fontWeight:800, color:UI.navy }}>{m.meaning} · {plural(m.students, "student")}</div>
-                  {m.example && <div style={{ fontSize:12, color:"#4A5065" }}>For example: {m.example}</div>}
-                  {(m.moves || []).map((mv, i)=><div key={i} style={{ fontSize:13, color:"#111111", marginTop:3 }}>{i + 1}. {mv}</div>)}
-                </div>))}
-            </div>))}
-        </Card>)}
-      {view === "gaps" && isPrincipal && carried.length > 0 && (
-        <Card>
-          <Ttl>Gaps carried up from an earlier class</Ttl>
-          {carried.map((c, i)=>(
-            <div key={i} style={{ padding:"7px 0", borderBottom:i < carried.length - 1 ? "1px solid #EEF3FF" : "none", fontSize:13, color:"#111111" }}>
-              <b>Class {c.from_class}{c.from_section || ""} · {c.subject}{c.from_year ? " · " + c.from_year : ""}</b> · {c.teachers}
-              <div style={{ color:"#4A5065", marginTop:2 }}>{Number(c.carried)} gap{Number(c.carried) === 1 ? "" : "s"} of {Number(c.students)} student{Number(c.students) === 1 ? "" : "s"} moved up open · <b style={{ color:"#111111" }}>{Number(c.still_open)} still open</b></div>
-            </div>))}
-        </Card>)}
-      {cs && !data && !err && <Card><div style={{ fontSize:13, color:"#4A5065" }}>Loading…</div></Card>}
-      {view === "gaps" && data && gaps.length === 0 && <Card><div style={{ fontSize:13, color:"#4A5065" }}>No learning gaps here yet. They appear after exam marks are entered with mistake circles.</div></Card>}
-      {view === "gaps" && data && gaps.length > 0 && count(shown) === 0 && <Card><div style={{ fontSize:13, color:"#4A5065" }}>None in this list.</div></Card>}
-      {view === "gaps" && gaps.filter(g=>g.status === shown).map(g=>{
-        const mine = act && act.id === g.id;
-        return (
-          <Card key={g.id}>
-            <div style={{ fontSize:14, fontWeight:800, color:"#111111" }}>{g.roll_number ? g.roll_number + " · " : ""}{g.name}</div>
-            <div style={{ fontSize:14, color:"#111111", marginTop:2 }}>{g.subject} · {g.topic}</div>
+      </div>) : null;
+    return (
+      <div key={key} data-gap={g.id} style={{ borderTop:"1px solid #D6DEF5", padding:"2px 0 8px" }}>
+        <button aria-expanded={on} onClick={()=>setOpenGap(on ? "" : key)} style={{ display:"flex", alignItems:"center", justifyContent:"space-between", gap:10, width:"100%", minHeight:48, padding:"6px 0",
+          border:"none", background:"none", textAlign:"left", cursor:"pointer", fontFamily:font, color:UI.ink }}>
+          <span style={{ minWidth:0 }}>
+            <span style={{ display:"block", fontSize:14, fontWeight:800 }}>{g.roll_number ? g.roll_number + " · " : ""}{g.name}</span>
+            <span style={{ display:"block", fontSize:12, color:UI.sub, marginTop:2 }}>{withTopic ? g.subject + " · " + g.topic + " · " : ""}{gapShort(g)}</span>
+          </span>
+          <span style={{ color:UI.navy, flexShrink:0, transform:on ? "rotate(90deg)" : "none" }}><Ic n="chev" s={18} w={2.4} /></span>
+        </button>
+        {here && acts}
+        {on && (
+          <div style={{ background:"white", border:"1px solid #D6DEF5", borderRadius:10, padding:10, marginTop:6 }}>
+            {!withTopic && <div style={{ fontSize:13, color:"#111111", fontWeight:700 }}>{g.subject} · {g.topic}</div>}
             {g.chapter_name && <div style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>Ch {g.chapter_no} · {g.chapter_name}</div>}
             {gapCodesText(g) && <div style={{ fontSize:13, color:"#111111", marginTop:4 }}>Mistake: {gapCodesText(g)}</div>}
-            {g.carried && <div style={{ marginTop:4 }}><Badge text={"From Class " + g.opened_class + (g.opened_year ? " · " + g.opened_year : "")} color="#111111" bg="white" /></div>}
+            {g.carried && <div style={{ marginTop:4 }}><Badge text={"From Class " + g.opened_class + (g.opened_year ? " · " + g.opened_year : "")} color="#111111" bg={UI.pale} /></div>}
             {g.status !== "closed" && g.reteach && <div data-reteach={g.id} style={{ fontSize:13, color:"#111111", marginTop:4, fontWeight:700 }}>{reteachText(g.reteach)}</div>}
             <div style={{ fontSize:12, color:"#4A5065", marginTop:4 }}>
               Opened {gapDay(g.opened_at)} · seen in {g.times_seen} exam{Number(g.times_seen) === 1 ? "" : "s"}{g.reopened_count ? " · reopened " + g.reopened_count + " time" + (g.reopened_count === 1 ? "" : "s") : ""}
@@ -6550,23 +6769,180 @@ function GapsTab({ assignment, role, showToast }) {
               </div>)}
             {g.status !== "closed" && g.retest_result === "failed" && <div data-retest={g.id} style={{ fontSize:13, color:"#111111", marginTop:4, fontWeight:700 }}>Open again: the re-test on {gapDay(g.retest_at)} was not passed{g.retest_percent !== null && g.retest_percent !== undefined ? " (" + g.retest_percent + "%)" : ""}.</div>}
             {(g.homework || []).length > 0 && <div data-gap-homework={g.id} style={{ fontSize:12, color:"#4A5065", marginTop:4 }}>Homework on this topic: {g.homework.slice(0, 3).map(w=>w.title + " (" + w.status + ")").join(", ")}</div>}
-            {g.can_decide && g.status !== "closed" && (
-              <div style={{ marginTop:10 }}>
-                {mine && (
-                  <div style={{ marginBottom:8 }}>
-                    <Inp label={act.action === "close" ? (g.status === "ready" ? "Note (optional)" : "Why are you closing it without the quizzes?") : "Why should it stay open?"}
-                      value={act.reason} onChange={e=>{ const v = e.target.value; setAct(a=>a ? { ...a, reason:v.slice(0, 300) } : a); }} />
+            {!here && acts}
+            {g.student_id && (
+              <button data-open-student={g.student_id} onClick={()=>nav.openStudent(g.student_id)} style={{ marginTop:10, minHeight:44, padding:"8px 12px", borderRadius:10, border:"1.5px solid " + UI.navy, background:UI.navy, color:"white",
+                fontWeight:800, fontSize:13, cursor:"pointer", fontFamily:font }}>Open the student page</button>)}
+          </div>)}
+      </div>);
+  };
+  // Habits in four groups; "Practice done" sits with Practising until an exam comes back clean.
+  const HG = [["open", "To practise"], ["practising", "Practising"], ["confirm", "To confirm"], ["closed", "Fixed"]];
+  const hGroup = (h)=>h.status === "ready" ? "practising" : h.status;
+  const hCount = (k)=>hl.filter(h=>hGroup(h) === k).length;
+  const hShown = hFilter || ["confirm", "open", "practising", "closed"].find(k=>hCount(k) > 0) || "open";
+  const kinds = [];
+  hl.filter(h=>hGroup(h) === hShown).forEach(h=>{
+    const key = h.subject + "|" + h.meaning; let k = kinds.find(x=>x.key === key);
+    if (!k) { k = { key, subject:h.subject, meaning:h.meaning, n:0 }; kinds.push(k); }
+    k.n += 1;
+  });
+  kinds.sort((a, b)=>b.n - a.n);
+  const maxKind = kinds.reduce((a, k)=>Math.max(a, k.n), 0);
+  const hRows = hl.filter(h=>hGroup(h) === hShown && (!hKind || h.subject + "|" + h.meaning === hKind));
+  const rsum = data && data.reteach_summary, rsTotal = rs ? Number(rs.due) + Number(rs.waiting) + Number(rs.passed) + Number(rs.failed) : 0;
+  return (
+    <div style={{ display:"flex", flexDirection:"column", gap:12 }}>
+      <Card>
+        <div style={{ display:"flex", justifyContent:"space-between", alignItems:"flex-start", gap:8, flexWrap:"wrap" }}>
+          <Ttl>Learning gaps{cs ? " · Class " + cs.replace("|", "") : ""}</Ttl>
+          {toDecide > 0 && <WarnPill onClick={toDecideCard}>{toDecide} to decide</WarnPill>}
+        </div>
+        {isPrincipal && sections.length > 0 && <Sel label="Class" value={cs} onChange={e=>{ setCs(e.target.value); setFilter(""); setOpenTopic(""); setOpenGap(""); }} options={sections.map(x=>({ value:x.class + "|" + x.section, label:"Class " + x.class + x.section }))} />}
+        {!isPrincipal && !cs && <div style={{ fontSize:13, color:"#111111" }}>Choose a class first.</div>}
+        {err && <div style={{ fontSize:13, color:"#B42318", fontWeight:600, marginTop:8 }}>{err}</div>}
+        {data && (
+          <div data-gap-views="1" style={{ marginTop:10 }}>
+            <Seg name="gap-view" value={view} onChange={setView} options={[["gaps", "Topics · " + (gaps.length - count("closed"))], ["habits", "Habits · " + liveHabits], ["reteach", "Re-teach · " + topics.length]]} />
+          </div>)}
+      </Card>
+      {cs && !data && !err && <Card><div style={{ fontSize:13, color:"#4A5065" }}>Loading…</div></Card>}
+
+      {view === "gaps" && data && gaps.length === 0 && <Card><div style={{ fontSize:13, color:"#4A5065" }}>No learning gaps here yet. They appear after exam marks are entered with mistake circles.</div></Card>}
+      {view === "gaps" && data && gaps.length > 0 && (
+        <div>
+          <GapStack g={{ open:count("open"), practising:count("practising"), ready:count("ready"), closed:count("closed") }} legend={false} />
+          <div style={{ marginTop:10 }}>
+            <TileGrid cols={4}>
+              {order.map(k=><Tile key={k} small name={"gap-" + k} value={count(k)} label={GAP_STATUS[k].label} on={shown === k} onClick={()=>{ setFilter(k); setOpenTopic(""); setOpenGap(""); }} />)}
+            </TileGrid>
+          </div>
+        </div>)}
+      {view === "gaps" && data && gaps.length > 0 && (
+        <Card>
+          <ChartHead title={GAP_STATUS[shown].label + (as === "chart" ? ", by topic" : ", by student")} sub={as === "chart" ? "Tap a topic for its students" : "Tap a student for the detail"} right={<ViewSwitch view={as} onChange={(v)=>{ setAs(v); setOpenGap(""); }} />} />
+          {count(shown) === 0 && <div style={{ fontSize:13, color:"#4A5065", padding:"6px 0" }}>None in this list.</div>}
+          {as === "chart" && <ShowMore key={shown} items={groups} first={6} label={"Show all " + groups.length + " topics"} render={t=>{
+            const on = openTopic === t.key, nrt = t.items.filter(g=>g.reteach && !Number(g.reteach.times)).length, rt = t.items.filter(g=>g.reteach && Number(g.reteach.times)).length, tm = topMistake(t.items);
+            return (
+              <div key={t.key} data-gap-topic={t.key}>
+                <BarRow label={t.topic} text={plural(t.items.length, "student")} part={t.items.length / Math.max(1, maxGroup)} dark={shown === "open"}
+                  sub={t.subject + (t.chapter_no ? " · Ch " + t.chapter_no : "")} open={on} onClick={()=>{ setOpenTopic(on ? "" : t.key); setOpenGap(""); }} />
+                {on && (
+                  <div style={{ background:UI.pale, borderRadius:12, padding:"10px 12px 4px", marginBottom:10 }}>
+                    {shown !== "closed" && nrt > 0 && <WarnPill>Not taught again{nrt < t.items.length ? " for " + nrt + " of " + t.items.length : " since the exam"}</WarnPill>}
+                    {shown !== "closed" && nrt === 0 && rt > 0 && <Badge text="Taught again since the exam" color="white" bg={UI.navy} />}
+                    {tm && <div style={{ fontSize:13, color:UI.ink, margin:"8px 0 6px" }}><b>Main mistake:</b> {tm}</div>}
+                    {t.items.map(g=>gapRow(g, false, false))}
                   </div>)}
-                <div style={{ display:"flex", gap:8, flexWrap:"wrap" }}>
-                  {mine
-                    ? <React.Fragment>{small(act.action === "close" ? "Close the gap now" : "Keep it open", ()=>decide(g, act.action, act.reason), act.action === "close" ? "#0A2463" : "#111111")}{small("Cancel", ()=>setAct(null), "#4A5065")}</React.Fragment>
-                    : g.status === "ready"
-                      ? <React.Fragment>{small("Close gap", ()=>setAct({ id:g.id, action:"close", reason:"" }), "#0A2463")}{small("Keep open", ()=>setAct({ id:g.id, action:"keep_open", reason:"" }), "#111111")}</React.Fragment>
-                      : small("Close without quiz evidence", ()=>setAct({ id:g.id, action:"close", reason:"" }), "#4A5065")}
-                </div>
-              </div>)}
-          </Card>);
-      })}
+              </div>);
+          }} />}
+          {as === "list" && <ShowMore key={shown} items={gaps.filter(g=>g.status === shown)} first={8} render={g=>gapRow(g, true, false)} />}
+        </Card>)}
+      {view === "gaps" && readyGaps.length > 0 && (
+        <Card style={{ border:"2px solid " + UI.ink }}>
+          <div id="gap-decide" style={{ display:"flex", alignItems:"center", gap:8, fontFamily:fontHead, fontSize:18, fontWeight:700, color:UI.ink }}><Ic n="warn" s={20} w={2.2} />Ready to close · {readyGaps.length}</div>
+          <div style={{ fontSize:12, color:UI.sub, margin:"2px 0 8px" }}>Passed {plural(needed, "quiz", "quizzes")} on different days. {toDecide > 0 ? "You decide." : "Waiting for the subject teacher."}</div>
+          <ShowMore items={readyGaps} first={3} render={g=>gapRow(g, true, true)} />
+        </Card>)}
+      {view === "gaps" && data && (rsum || rsTotal > 0) && gaps.length > 0 && (
+        <Card style={{ padding:"2px 16px" }}>
+          {rsum && (
+            <Fold name="reteach" title="Taught again?" note={Number(rsum.not_retaught) + " not taught again"}>
+              <div data-reteach-summary="1">
+                <TileGrid cols={3}>
+                  <Tile small value={Number(rsum.not_retaught)} label="Not taught again" alert={Number(rsum.not_retaught) > 0} />
+                  <Tile small value={Number(rsum.retaught_open)} label="Taught again, still open" sub={Number(rsum.absent_when_retaught) ? Number(rsum.absent_when_retaught) + " absent that day" : null} />
+                  <Tile small value={Number(rsum.retaught_fixed)} label="Fixed after teaching again" />
+                </TileGrid>
+                <div style={{ fontSize:12, color:"#4A5065", marginTop:8 }}>The first two count gaps still open. Counted from confirmed class recordings only. A period that was not recorded is not known.</div>
+              </div>
+            </Fold>)}
+          {rsTotal > 0 && (
+            <Fold name="retest" title="Re-tests" note={Number(rs.due) + " due and not taken"}>
+              <div data-retest-summary="1">
+                <TileGrid cols={4}>
+                  <Tile small value={Number(rs.due)} label="Due, not taken" alert={Number(rs.due) > 0} />
+                  <Tile small value={Number(rs.waiting)} label="Not due yet" />
+                  <Tile small value={Number(rs.passed)} label="Passed" />
+                  <Tile small value={Number(rs.failed)} label="Not passed" />
+                </TileGrid>
+                <div style={{ fontSize:12, color:"#4A5065", marginTop:8 }}>A closed gap is tested once more {plural(Number(data.retest_weeks) || 3, "week")} later. Not passed means it is open again.</div>
+              </div>
+            </Fold>)}
+        </Card>)}
+      {view === "gaps" && isPrincipal && carried.length > 0 && (
+        <Card>
+          <Ttl>Gaps carried up from an earlier class</Ttl>
+          <ShowMore items={carried} first={4} render={(c, i)=>(
+            <div key={i} style={{ padding:"7px 0", borderTop:i > 0 ? "1px solid #EEF3FF" : "none", fontSize:13, color:"#111111" }}>
+              <b>Class {c.from_class}{c.from_section || ""} · {c.subject}{c.from_year ? " · " + c.from_year : ""}</b> · {c.teachers}
+              <div style={{ color:"#4A5065", marginTop:2 }}>{Number(c.carried)} gap{Number(c.carried) === 1 ? "" : "s"} of {Number(c.students)} student{Number(c.students) === 1 ? "" : "s"} moved up open · <b style={{ color:"#111111" }}>{Number(c.still_open)} still open</b></div>
+            </div>)} />
+        </Card>)}
+
+      {view === "habits" && (
+        <Card>
+          <ChartHead title="Mistake habits" sub="The same kind of mistake in two exams in a row of a subject" />
+          {!habits && <div style={{ fontSize:13, color:"#4A5065" }}>Loading…</div>}
+          {habits && hl.length === 0 && <div style={{ fontSize:14, color:"#111111", fontWeight:700 }}>No habit has opened in this class. The first can open after the second marked exam of a subject.</div>}
+          {hl.length > 0 && (
+            <React.Fragment>
+              <TileGrid cols={4}>
+                {HG.map(x=><Tile key={x[0]} small name={"habit-" + x[0]} value={hCount(x[0])} label={x[1]} on={hShown === x[0]} alert={x[0] === "confirm" && hCount("confirm") > 0} onClick={()=>{ setHFilter(x[0]); setHKind(""); }} />)}
+              </TileGrid>
+              {kinds.length > 1 && (
+                <div style={{ marginTop:10 }}>
+                  <div style={{ fontSize:12, color:UI.sub, marginBottom:2 }}>By kind of mistake · tap one to see only its students</div>
+                  {kinds.map(k=><BarRow key={k.key} name={k.key} label={k.meaning} sub={k.subject} text={plural(k.n, "student")} part={k.n / Math.max(1, maxKind)} dark={hShown === "open"} open={hKind === k.key} onClick={()=>setHKind(hKind === k.key ? "" : k.key)} />)}
+                </div>)}
+              <div style={{ marginTop:10 }}>
+                {hRows.length === 0 && <div style={{ fontSize:13, color:"#4A5065" }}>None in this list.</div>}
+                <ShowMore key={hShown + hKind} items={hRows} first={5} render={h=><HabitRow key={h.id} h={h} needed={needed} role={role} busy={busy} showName={true} fold={true} onDecide={decideHabit} />} />
+              </div>
+              <div style={{ fontSize:12, color:"#4A5065", marginTop:8 }}>Practice moves a habit on. It closes when a later exam comes back clean of that mistake and you confirm.</div>
+            </React.Fragment>)}
+        </Card>)}
+      {view === "habits" && skills.length > 0 && (
+        <Card>
+          <ChartHead title="Exam skills to work on" sub="Unanswered or unfinished in both of the last two exams" />
+          <ShowMore items={skills} first={5} render={x=>{ const fl = skillFlags(x.skills), on = openSkill === x.student_id; return (
+            <div key={x.student_id} data-skill-student={x.student_id}>
+              <RowLink open={on} onClick={()=>setOpenSkill(on ? "" : x.student_id)}>
+                <span style={{ display:"block", fontSize:14, fontWeight:800 }}>{x.roll_number ? x.roll_number + " · " : ""}{x.name}</span>
+                <span style={{ display:"block", fontSize:12, color:UI.sub, marginTop:2 }}>{fl.length === 0 ? "Nothing to work on" : fl[0].text + (fl.length > 1 ? " · and " + (fl.length - 1) + " more" : "")}</span>
+              </RowLink>
+              {on && (
+                <div style={{ background:UI.pale, borderRadius:12, padding:12, marginBottom:10 }}>
+                  {fl.map(f=><div key={f.key} style={{ fontSize:13, color:"#111111", marginBottom:6 }}><b>{f.text}.</b> <span style={{ color:"#374151" }}>{f.advice}</span></div>)}
+                  <button data-open-student={x.student_id} onClick={()=>nav.openStudent(x.student_id)} style={{ minHeight:44, padding:"8px 12px", borderRadius:10, border:"1.5px solid " + UI.navy, background:UI.navy, color:"white", fontWeight:800, fontSize:13, cursor:"pointer", fontFamily:font }}>Open the student page</button>
+                </div>)}
+            </div>); }} />
+        </Card>)}
+
+      {view === "reteach" && (
+        <Card>
+          <ChartHead title="How to re-teach" sub="Topics where this class still has a gap · tap a topic for the steps" />
+          {!plan && <div style={{ fontSize:13, color:"#4A5065" }}>Loading…</div>}
+          {plan && topics.length === 0 && <div style={{ fontSize:14, color:"#111111", fontWeight:700 }}>No topic has an open gap in this class.</div>}
+          {topics.map(t=>{ const key = t.subject + t.sub_concept_id, on = openRt === key; return (
+            <div key={key} data-reteach-topic={t.sub_concept_id}>
+              <BarRow label={t.topic} text={Number(t.students) + " of " + Number(plan.students) + " students"} part={Number(t.students) / Math.max(1, Number(plan.students))} dark={!t.taught_again_on}
+                sub={t.subject + (t.chapter_no ? " · Ch " + t.chapter_no : "") + " · " + (t.taught_again_on ? "taught again on " + progDay(t.taught_again_on) : "not taught again since the mistakes")}
+                open={on} onClick={()=>setOpenRt(on ? "" : key)} />
+              {on && (
+                <div style={{ background:UI.pale, borderRadius:12, padding:"4px 12px 12px", marginBottom:10 }}>
+                  {(t.mistakes || []).length === 0 && <div style={{ fontSize:13, color:"#4A5065", paddingTop:8 }}>No named mistake is behind these gaps.</div>}
+                  {(t.mistakes || []).slice(0, 3).map(m=>(
+                    <div key={m.code} style={{ marginTop:8, paddingLeft:10, borderLeft:"3px solid " + UI.navy }}>
+                      <div style={{ fontSize:14, fontWeight:800, color:UI.navy }}>{m.meaning} · {plural(m.students, "student")}</div>
+                      {m.example && <div style={{ fontSize:12, color:"#4A5065" }}>For example: {m.example}</div>}
+                      {(m.moves || []).map((mv, i)=><div key={i} style={{ fontSize:13, color:"#111111", marginTop:3 }}>{i + 1}. {mv}</div>)}
+                    </div>))}
+                </div>)}
+            </div>); })}
+          {topics.length > 0 && <div style={{ fontSize:12, color:"#4A5065", marginTop:8 }}>The steps are suggestions from AgentEdge; use what fits your class.</div>}
+        </Card>)}
     </div>);
 }
 
@@ -8243,9 +8619,12 @@ function StudentPage({ studentId, onBack, backLabel="Back" }) {
   const [profile, setProfile] = useState(false);
   const [err, setErr]   = useState("");
   const [day, setDay]   = useState("");
+  const [tab, setTab]   = useState("overview");     // overview | gaps | exams | mistakes | record
+  const [sub, setSub]   = useState("");             // one subject on the To fix tab
+  const [openGap, setOpenGap] = useState("");
   useEffect(()=>{
     let alive = true;
-    setData(null); setProg(null); setLinks(null); setMp(null); setProfile(false); setErr("");
+    setData(null); setProg(null); setLinks(null); setMp(null); setProfile(false); setErr(""); setTab("overview"); setSub(""); setOpenGap("");
     (async ()=>{
       try {
         const out = await Promise.all([db.rpc("student_page", { p_student:studentId }), db.rpc("student_progress", { p_student:studentId }), db.rpc("student_links", { p_student:studentId }), db.rpc("mistake_profile", { p_student:studentId })]);
@@ -8266,95 +8645,174 @@ function StudentPage({ studentId, onBack, backLabel="Back" }) {
   const picked = days.find(d=>d.date === day);
   const mpHabits = ((mp && mp.habits) || []).filter(h=>h.status !== "closed"), mpFlags = skillFlags(mp && mp.skills);
   const mpTop = ((mp && mp.types) || []).slice().sort((a, b)=>Number(b.total) - Number(a.total)).slice(0, 3);
+  // One point per exam sitting (the same exam in the same month), every subject added up: the student against the class average.
+  const sittings = [];
+  marks.slice().sort((a, b)=>String(a.date).localeCompare(String(b.date))).forEach(m=>{
+    const key = m.exam + "|" + String(m.date).slice(0, 7); let x = sittings.find(y=>y.key === key);
+    if (!x) { x = { key, label:m.exam, s:0, m:0, cs:0, cm:0 }; sittings.push(x); }
+    x.s += Number(m.score); x.m += Number(m.max); x.cs += Number(m.class_score || 0); x.cm += Number(m.class_max || 0);
+  });
+  const points = sittings.map(x=>({ label:x.label, a:x.m > 0 ? 100 * x.s / x.m : null, b:x.cm > 0 ? 100 * x.cs / x.cm : null }));
+  const countBy = (rows)=>{ const out = []; rows.forEach(g=>{ let x = out.find(y=>y.name === g.subject); if (!x) { x = { name:g.subject, n:0 }; out.push(x); } x.n += 1; }); return out.sort((a, b)=>b.n - a.n); };
+  const liveSubjects = countBy(live), allSubjects = countBy(gaps), maxSub = liveSubjects.reduce((a, x)=>Math.max(a, x.n), 0);
+  const rt = (g)=>links && links.reteach && links.reteach[g.id];
+  // What to fix first: a topic that came back after its re-test, then one seen in more exams, then one nobody has practised.
+  const rank = (g)=>(g.status !== "closed" && g.retest_result === "failed" ? 80 : 0) + (g.status === "open" ? 50 : g.status === "practising" ? 40 : g.status === "ready" ? 5 : 0)
+    + Math.min(9, Number(g.times_seen) || 0) + (rt(g) && !Number(rt(g).times) ? 3 : 0);
+  const why = (g)=>g.retest_result === "failed" ? "Re-test not passed" : Number(g.times_seen) > 1 ? "Seen in " + Number(g.times_seen) + " exams"
+    : rt(g) && !Number(rt(g).times) ? "Not taught again" : g.status === "ready" ? "Ready to close" : Number(g.attempts) === 0 ? "No quiz taken yet" : "Practising";
+  const first3 = live.slice().sort((a, b)=>rank(b) - rank(a)).slice(0, 3);
+  const toGap = (g)=>{ setSub(g ? g.subject : ""); setOpenGap(g ? g.id : ""); setTab("gaps"); };
+  const pill = (on)=>({ minHeight:44, padding:"0 12px", borderRadius:22, border:"1.5px solid " + UI.navy, background:on ? UI.navy : "white", color:on ? "white" : UI.navy, fontSize:13, fontWeight:800, cursor:"pointer", fontFamily:font });
+  const quiet = (text)=><div style={{ fontSize:13, color:"#4A5065" }}>{text}</div>;
   if (profile) return (
     <div style={{ padding:"16px 16px 90px" }}><MistakeProfile studentId={studentId} role="Teacher" onBack={()=>setProfile(false)} /></div>);
   return (
-    <div style={{ padding:"16px 16px 90px", display:"flex", flexDirection:"column", gap:12, fontFamily:font }}>
+    <div data-student-page="1" style={{ padding:"16px 16px 90px", display:"flex", flexDirection:"column", gap:12, fontFamily:font }}>
       <PgBack onClick={onBack} label={backLabel} />
       {err && <Card><div style={{ fontSize:13, color:"#B42318", fontWeight:600 }}>{err}</div></Card>}
       {!data && !err && <Card><div style={{ fontSize:13, color:"#4A5065" }}>Loading…</div></Card>}
       {s && (
-        <Card>
-          <div style={{ fontSize:19, fontWeight:700, fontFamily:fontHead, color:"#111111" }}>{s.name}</div>
-          <div style={{ fontSize:14, color:"#4A5065", marginTop:2 }}>Class {s.class}-{s.section}{s.roll_number ? " · Roll " + s.roll_number : ""}{s.house ? " · " + s.house + " House" : " · no house yet"}{s.admission_number ? " · Adm. " + s.admission_number : ""}</div>
-          <div style={{ fontSize:13, color:"#374151", marginTop:8 }}>Student login: {s.has_login ? <span><b>{s.login_id}</b> · {pgAgo(s.last_sign_in)}</span> : <b style={{ color:"#111111" }}>none</b>}</div>
-          <div style={{ fontSize:13, color:"#374151", marginTop:3 }}>Parent: {s.parent ? <span><b>{s.parent.name}</b> · {s.parent.has_login ? "login " + s.parent.login_id + " · " + pgAgo(s.parent.last_sign_in) : "no login"}</span> : <b style={{ color:"#111111" }}>not linked</b>}</div>
-          <div style={{ display:"flex", gap:8, marginTop:12, flexWrap:"wrap" }}>
-            <PgStat value={Number(att.periods) > 0 ? progPct(att.present, att.periods) + "%" : "–"} label={Number(att.periods) > 0 ? "present, " + Number(att.present) + " of " + Number(att.periods) + " periods" : "no attendance yet"} />
-            <PgStat value={mMax > 0 ? progPct(mScore, mMax) + "%" : "–"} label={mMax > 0 ? "in exams, " + mScore + " of " + mMax : "no exam marks yet"} />
-            <PgStat value={live.length} label="topics to fix" tone={live.length ? "#111111" : "#0A2463"} />
-            <PgStat value={Number(s.house_points || 0)} label="house points" />
-          </div>
-          {data.whole_record === false && <div style={{ fontSize:12, color:"#4A5065", marginTop:8 }}>Marks and topics are shown for the subjects you teach this class.</div>}
-        </Card>)}
+        <div>
+          <div style={{ fontSize:24, fontWeight:700, fontFamily:fontHead, color:"#111111", letterSpacing:-0.3 }}>{s.name}</div>
+          <div style={{ fontSize:14, color:"#4A5065", marginTop:2 }}>Class {s.class}-{s.section}{s.roll_number ? " · Roll " + s.roll_number : ""}{s.house ? " · " + s.house + " House" : " · no house yet"}</div>
+        </div>)}
       {s && (
+        <TileGrid>
+          <Tile name="sp-att" value={Number(att.periods) > 0 ? progPct(att.present, att.periods) + "%" : "–"} label="present" sub={Number(att.periods) > 0 ? Number(att.present) + " of " + Number(att.periods) + " periods" : "no attendance yet"} on={false} onClick={()=>setTab("record")} />
+          <Tile name="sp-exams" value={mMax > 0 ? progPct(mScore, mMax) + "%" : "–"} label="in exams" sub={mMax > 0 ? mScore + " of " + mMax + " marks" : "no exam marks yet"} onClick={()=>setTab("exams")} />
+          <Tile name="sp-gaps" value={live.length} label={live.length === 1 ? "topic to fix" : "topics to fix"} sub={gaps.length - live.length > 0 ? (gaps.length - live.length) + " fixed" : null} alert={live.length > 0} onClick={()=>toGap(null)} />
+          <Tile name="sp-habits" value={mpHabits.length} label={mpHabits.length === 1 ? "mistake habit" : "mistake habits"} sub={Number(s.house_points || 0) + " house points"} alert={mpHabits.length > 0} onClick={()=>setTab("mistakes")} />
+        </TileGrid>)}
+      {s && data.whole_record === false && <div style={{ fontSize:12, color:"#4A5065" }}>Marks and topics are shown for the subjects you teach this class.</div>}
+      {s && <Seg name="student" value={tab} onChange={setTab} options={[["overview", "Overview"], ["gaps", "To fix"], ["exams", "Exams"], ["mistakes", "Mistakes"], ["record", "Record"]]} />}
+
+      {s && tab === "overview" && (
         <Card>
-          <Ttl>Attendance, last {days.length} marked day{days.length === 1 ? "" : "s"}</Ttl>
-          {days.length === 0 && <div style={{ fontSize:13, color:"#4A5065" }}>No attendance has been marked for this student yet.</div>}
-          <div style={{ display:"flex", gap:5, flexWrap:"wrap" }}>
-            {days.map(d=>{ const bad = Number(d.absent) > 0, late = Number(d.late) > 0; return (
-              <button key={d.date} onClick={()=>setDay(day === d.date ? "" : d.date)} title={d.date} style={{ width:34, height:38, borderRadius:8, cursor:"pointer", fontFamily:font, fontSize:12, fontWeight:800,
-                border:day === d.date ? "2px solid #0A2463" : "2px solid transparent", color:"white", background:bad ? "#B42318" : late ? "#111111" : "#0A2463" }}>{progDay(d.date).split(" ")[0]}</button>); })}
-          </div>
-          {picked && <div style={{ fontSize:13, color:"#111111", marginTop:8 }}><b>{progDay(picked.date)}</b>: present {Number(picked.present)} of {Number(picked.periods)} period(s){Number(picked.absent) ? " · absent " + Number(picked.absent) : ""}{Number(picked.late) ? " · late " + Number(picked.late) : ""}</div>}
-          {days.length > 0 && !picked && <div style={{ fontSize:12, color:"#4A5065", marginTop:8 }}>Green: present all marked periods. Amber: late. Red: absent for a period. Tap a day.</div>}
+          <ChartHead title="Exam marks" sub={points.length > 1 ? "Every subject added up, exam by exam" : null}
+            right={marks.length > 0 ? <button onClick={()=>setTab("exams")} style={{ minHeight:44, padding:"0 2px", border:"none", background:"none", color:UI.navy, fontSize:13, fontWeight:800, cursor:"pointer", fontFamily:font, whiteSpace:"nowrap" }}>Each exam ›</button> : null} />
+          {points.length === 0 && quiet("No exam marks yet.")}
+          {points.length === 1 && (
+            <div style={{ display:"flex", alignItems:"baseline", gap:10 }}>
+              <div style={{ fontFamily:fontHead, fontSize:34, fontWeight:700, lineHeight:1, color:UI.ink }}>{Math.round(points[0].a)}%</div>
+              <div style={{ fontSize:13, color:"#374151" }}>{points[0].label}{points[0].b !== null ? " · class average " + Math.round(points[0].b) + "%" : ""}</div>
+            </div>)}
+          {points.length > 1 && <TrendChart who={String(s.name || "").split(" ").slice(-1)[0]} points={points} />}
         </Card>)}
-      {s && (
+      {s && tab === "overview" && (
+        <Card style={live.length ? { border:"2px solid " + UI.ink } : {}}>
+          <div style={{ display:"flex", alignItems:"center", gap:8, fontFamily:fontHead, fontSize:18, fontWeight:700, color:UI.ink }}>{live.length > 0 && <Ic n="warn" s={20} w={2.2} />}{live.length === 0 ? "Topics to fix" : plural(live.length, "topic") + " to fix"}</div>
+          {live.length === 0 && <div style={{ fontSize:14, color:"#111111", fontWeight:700, marginTop:6 }}>{gaps.length === 0 ? "No learning gap has been opened for this student." : "Nothing open. " + plural(gaps.length, "topic") + " fixed."}</div>}
+          {liveSubjects.length > 1 && (
+            <div data-sp-subjects="1" style={{ marginTop:4 }}>
+              <div style={{ fontSize:12, color:UI.sub, marginBottom:2 }}>By subject · tap a subject</div>
+              {liveSubjects.map(x=><BarRow key={x.name} name={x.name} label={x.name} text={String(x.n)} part={x.n / Math.max(1, maxSub)} dark={true} onClick={()=>{ setSub(x.name); setOpenGap(""); setTab("gaps"); }} />)}
+            </div>)}
+          {live.length > 0 && (
+            <div data-sp-first="1" style={liveSubjects.length > 1 ? { marginTop:12, paddingTop:12, borderTop:"1.5px solid " + UI.ink } : { marginTop:8 }}>
+              <div style={{ fontSize:13, fontWeight:800, color:UI.navy, letterSpacing:0.3 }}>FIX THESE FIRST</div>
+              {first3.map(g=>(
+                <RowLink key={g.id} name={g.id} onClick={()=>toGap(g)}>
+                  <span style={{ display:"block", fontSize:14, fontWeight:700 }}>{g.topic}</span>
+                  <span style={{ display:"block", fontSize:12, color:UI.sub, marginTop:2 }}>{g.subject}{g.chapter_no ? " · Chapter " + g.chapter_no : ""}</span>
+                  <span style={{ display:"inline-block", marginTop:5, padding:"3px 9px", borderRadius:12, background:UI.ink, color:"white", fontSize:12, fontWeight:700 }}>{why(g)}</span>
+                </RowLink>))}
+              {live.length > 3 && <button data-sp-all="1" onClick={()=>toGap(null)} style={{ width:"100%", minHeight:48, marginTop:10, borderRadius:12, border:"none", background:UI.navy, color:"white", fontSize:15, fontWeight:800, cursor:"pointer", fontFamily:font }}>See all {live.length}</button>}
+            </div>)}
+        </Card>)}
+
+      {s && tab === "gaps" && gaps.length === 0 && <Card>{quiet("No learning gap has been opened for this student.")}</Card>}
+      {s && tab === "gaps" && gaps.length > 0 && (
+        <React.Fragment>
+          {allSubjects.length > 1 && (
+            <div style={{ display:"flex", flexWrap:"wrap", gap:6 }}>
+              <button aria-pressed={sub === ""} onClick={()=>{ setSub(""); setOpenGap(""); }} style={pill(sub === "")}>All {gaps.length}</button>
+              {allSubjects.map(x=><button key={x.name} aria-pressed={sub === x.name} onClick={()=>{ setSub(x.name); setOpenGap(""); }} style={pill(sub === x.name)}>{x.name} {x.n}</button>)}
+            </div>)}
+          <Card style={{ padding:"4px 16px 10px" }}>
+            <ShowMore key={sub} items={gaps.filter(g=>!sub || g.subject === sub).sort((a, b)=>rank(b) - rank(a))} first={Math.max(8, openGap ? 99 : 8)} render={g=>{
+              const st = GAP_STATUS[g.status] || GAP_STATUS.open, on = openGap === g.id;
+              return (
+                <div key={g.id} data-sp-gap={g.id}>
+                  <RowLink open={on} onClick={()=>setOpenGap(on ? "" : g.id)}>
+                    <span style={{ display:"flex", justifyContent:"space-between", gap:8, alignItems:"flex-start" }}>
+                      <span style={{ fontSize:14, fontWeight:700 }}>{g.topic}</span><Badge text={st.label} color={st.color} bg={st.bg} />
+                    </span>
+                    <span style={{ display:"block", fontSize:12, color:UI.sub, marginTop:2 }}>{g.subject} · Chapter {g.chapter_no}</span>
+                  </RowLink>
+                  {on && (
+                    <div style={{ background:UI.pale, borderRadius:12, padding:12, marginBottom:10 }}>
+                      {gapCodesText(g) && <div style={{ fontSize:13, color:"#111111" }}><b>Mistake:</b> {gapCodesText(g)}</div>}
+                      <div style={{ fontSize:13, color:"#111111", marginTop:4 }}>Practice quizzes: {Number(g.attempts)} taken, passed on {Number(g.passes)} day(s){Number(g.bank) < 3 ? " · practice questions for this topic are not ready yet" : ""}</div>
+                      {g.status !== "closed" && rt(g) && <div data-reteach={g.id} style={{ fontSize:13, color:"#111111", marginTop:4, fontWeight:700 }}>{reteachText(rt(g))}</div>}
+                      {(g.homework || []).length > 0 && <div data-gap-homework={g.id} style={{ fontSize:12, color:"#4A5065", marginTop:4 }}>Homework on this topic: {g.homework.slice(0, 3).map(w=>w.title + " (" + w.status + ")").join(", ")}</div>}
+                      {g.status === "closed" && (g.retest_due || g.retest_result === "passed") && <div style={{ fontSize:13, color:"#111111", marginTop:4, fontWeight:700 }}>{g.retest_due ? "Re-test due since " + gapDay(g.retest_due_on) + ", not taken yet" : "Re-test passed on " + gapDay(g.retest_at)}</div>}
+                      {g.status !== "closed" && g.retest_result === "failed" && <div style={{ fontSize:13, color:"#111111", marginTop:4, fontWeight:700 }}>Open again after the re-test on {gapDay(g.retest_at)}</div>}
+                    </div>)}
+                </div>);
+            }} />
+          </Card>
+        </React.Fragment>)}
+
+      {s && tab === "exams" && (
         <Card>
-          <Ttl>Exams</Ttl>
-          {marks.length === 0 && <div style={{ fontSize:13, color:"#4A5065" }}>No exam marks yet.</div>}
-          {marks.map((m, i)=>{ const pc = progPct(m.score, m.max), cp = progPct(m.class_score, m.class_max); return (
-            <div key={i} style={{ padding:"8px 0", borderBottom:"1px solid #EEF3FF" }}>
-              <div style={{ display:"flex", justifyContent:"space-between", gap:8, fontSize:14, color:"#111111" }}><b>{m.subject} · {m.exam}</b><span>{Number(m.score)} of {Number(m.max)}{pc === null ? "" : " (" + pc + "%)"}</span></div>
-              <div style={{ height:6, borderRadius:4, background:"#D6DEF5", marginTop:5, position:"relative" }}>
-                <div style={{ height:6, borderRadius:4, width:(pc || 0) + "%", background:"#0A2463" }} />
-                {cp !== null && <div title="class average" style={{ position:"absolute", top:-3, left:"calc(" + cp + "% - 1px)", width:2, height:12, background:"#0A2463" }} />}
-              </div>
-              <div style={{ fontSize:12, color:"#4A5065", marginTop:3 }}>{progDay(m.date)}{cp !== null ? " · class average " + cp + "% (the dark line)" : ""}</div>
-            </div>); })}
+          <ChartHead title="Exams" sub={marks.length > 0 ? "The small black mark is the class average" : null} />
+          {marks.length === 0 && quiet("No exam marks yet.")}
+          <ShowMore items={marks} first={6} render={(m, i)=>{ const pc = progPct(m.score, m.max), cp = progPct(m.class_score, m.class_max); return (
+            <BarRow key={i} label={m.subject + " · " + m.exam} text={Number(m.score) + " of " + Number(m.max) + (pc === null ? "" : " (" + pc + "%)")} part={(pc || 0) / 100} mark={cp === null ? null : cp / 100}
+              sub={progDay(m.date) + (cp !== null ? " · class average " + cp + "%" : "")} />); }} />
         </Card>)}
-      {s && prog && <ProgressCard progress={prog} />}
-      {s && mp && (mp.exams || []).length > 0 && (
-        <Card style={mpHabits.length ? { border:"1.5px solid " + UI.ink } : {}}>
+      {s && tab === "exams" && prog && <ProgressCard progress={prog} />}
+
+      {s && tab === "mistakes" && (!mp || (mp.exams || []).length === 0) && <Card>{quiet("No exam has been marked question by question yet. The mistake profile starts with the first one.")}</Card>}
+      {s && tab === "mistakes" && mp && (mp.exams || []).length > 0 && (
+        <Card style={mpHabits.length ? { border:"2px solid " + UI.ink } : {}}>
           <div style={{ display:"flex", justifyContent:"space-between", alignItems:"center", gap:8, flexWrap:"wrap" }}>
             <Ttl>Mistake profile</Ttl>
-            {mpHabits.length > 0 && <span style={{ display:"inline-flex", alignItems:"center", gap:6, padding:"5px 11px 5px 9px", borderRadius:20, background:UI.ink, color:"white", fontSize:12, fontWeight:800 }}><Ic n="warn" s={15} w={2.2} />{plural(mpHabits.length, "habit")} to fix</span>}
+            {mpHabits.length > 0 && <WarnPill>{plural(mpHabits.length, "habit")} to fix</WarnPill>}
           </div>
           {mpHabits.length === 0 && <div style={{ fontSize:14, color:"#111111" }}>No mistake has repeated in two exams in a row.</div>}
           {mpHabits.map(h=><div key={h.id} style={{ fontSize:14, color:"#111111", padding:"4px 0" }}><b>{h.subject} · {h.meaning}</b> · {(HABIT_STATUS[h.status] || HABIT_STATUS.open).label} · in {plural((h.exams || []).filter(x=>Number(x.n) > 0).length, "exam")}</div>)}
-          {mpTop.length > 0 && <div style={{ fontSize:13, color:"#374151", marginTop:6 }}>Most marks lost to: {mpTop.map(t=>t.meaning + " (" + plural(t.total, "question") + ")").join(", ")}</div>}
-          {mpFlags.map(f=><div key={f.key} style={{ fontSize:13, color:"#111111", marginTop:4 }}>Exam skill: {f.text}</div>)}
-          <div style={{ marginTop:10 }}><SoftBtn onClick={()=>setProfile(true)} label="Open the mistake profile">Open the mistake profile</SoftBtn></div>
+          {mpTop.length > 0 && (
+            <div style={{ marginTop:10 }}>
+              <div style={{ fontSize:12, color:UI.sub, marginBottom:2 }}>Most marks lost to</div>
+              {mpTop.map((t, i)=><BarRow key={i} label={t.meaning} text={plural(t.total, "question")} part={Number(t.total) / Math.max(1, Number(mpTop[0].total))} />)}
+            </div>)}
+          {mpFlags.map(f=><div key={f.key} style={{ fontSize:13, color:"#111111", marginTop:6 }}><b>Exam skill:</b> {f.text}</div>)}
+          <div style={{ marginTop:12 }}><SoftBtn onClick={()=>setProfile(true)} label="Open the mistake profile">Open the mistake profile</SoftBtn></div>
         </Card>)}
-      {s && (
+
+      {s && tab === "record" && (
         <Card>
-          <Ttl>Topics to fix</Ttl>
-          {gaps.length === 0 && <div style={{ fontSize:13, color:"#4A5065" }}>No learning gap has been opened for this student.</div>}
-          {gaps.map(g=>{ const st = GAP_STATUS[g.status] || GAP_STATUS.open; return (
-            <div key={g.id} style={{ padding:"8px 0", borderBottom:"1px solid #EEF3FF" }}>
-              <div style={{ display:"flex", justifyContent:"space-between", gap:8, alignItems:"flex-start" }}>
-                <div style={{ fontSize:14, fontWeight:700, color:"#111111" }}>{g.topic}</div><Badge text={st.label} color={st.color} bg={st.bg} />
-              </div>
-              <div style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>{g.subject} · Chapter {g.chapter_no}{gapCodesText(g) ? " · " + gapCodesText(g) : ""}</div>
-              <div style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>Practice quizzes: {Number(g.attempts)} taken, passed on {Number(g.passes)} day(s){Number(g.bank) < 3 ? " · practice questions for this topic are not ready yet" : ""}</div>
-              {g.status !== "closed" && links && links.reteach && links.reteach[g.id] && <div data-reteach={g.id} style={{ fontSize:12, color:"#111111", marginTop:2, fontWeight:700 }}>{reteachText(links.reteach[g.id])}</div>}
-              {(g.homework || []).length > 0 && <div data-gap-homework={g.id} style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>Homework on this topic: {g.homework.slice(0, 3).map(w=>w.title + " (" + w.status + ")").join(", ")}</div>}
-              {g.status === "closed" && (g.retest_due || g.retest_result === "passed") && <div style={{ fontSize:12, color:"#111111", marginTop:2, fontWeight:700 }}>{g.retest_due ? "Re-test due since " + gapDay(g.retest_due_on) + ", not taken yet" : "Re-test passed on " + gapDay(g.retest_at)}</div>}
-              {g.status !== "closed" && g.retest_result === "failed" && <div style={{ fontSize:12, color:"#111111", marginTop:2, fontWeight:700 }}>Open again after the re-test on {gapDay(g.retest_at)}</div>}
-            </div>); })}
+          <Ttl>Logins</Ttl>
+          <div style={{ fontSize:14, color:"#374151" }}>Student login: {s.has_login ? <span><b>{s.login_id}</b> · {pgAgo(s.last_sign_in)}</span> : <b style={{ color:"#111111" }}>none</b>}</div>
+          <div style={{ fontSize:14, color:"#374151", marginTop:4 }}>Parent: {s.parent ? <span><b>{s.parent.name}</b> · {s.parent.has_login ? "login " + s.parent.login_id + " · " + pgAgo(s.parent.last_sign_in) : "no login"}</span> : <b style={{ color:"#111111" }}>not linked</b>}</div>
+          {s.admission_number && <div style={{ fontSize:13, color:"#4A5065", marginTop:4 }}>Admission number {s.admission_number}</div>}
         </Card>)}
-      {s && links && <MissedCard missed={links.missed} family={false} />}
-      {s && links && <JourneyCard journey={links.journey} />}
-      {s && (
+      {s && tab === "record" && (
+        <Card>
+          <Ttl>Attendance, last {days.length} marked day{days.length === 1 ? "" : "s"}</Ttl>
+          {days.length === 0 && quiet("No attendance has been marked for this student yet.")}
+          <div style={{ display:"flex", gap:5, flexWrap:"wrap" }}>
+            {days.map(d=>{ const bad = Number(d.absent) > 0, late = Number(d.late) > 0; return (
+              <button key={d.date} onClick={()=>setDay(day === d.date ? "" : d.date)} title={d.date} aria-pressed={day === d.date} style={{ width:44, height:44, borderRadius:8, cursor:"pointer", fontFamily:font, fontSize:13, fontWeight:800,
+                border:day === d.date ? "3px solid #7C96DB" : "3px solid transparent", color:"white", background:bad ? "#B42318" : late ? "#111111" : "#0A2463" }}>{progDay(d.date).split(" ")[0]}</button>); })}
+          </div>
+          {picked && <div style={{ fontSize:13, color:"#111111", marginTop:8 }}><b>{progDay(picked.date)}</b>: present {Number(picked.present)} of {Number(picked.periods)} period(s){Number(picked.absent) ? " · absent " + Number(picked.absent) : ""}{Number(picked.late) ? " · late " + Number(picked.late) : ""}</div>}
+          {days.length > 0 && !picked && <div style={{ fontSize:12, color:"#4A5065", marginTop:8 }}>Navy: present in every marked period. Black: late. Red: absent for a period. Tap a day.</div>}
+        </Card>)}
+      {s && tab === "record" && (
         <Card>
           <Ttl>Homework</Ttl>
-          {hw.length === 0 && <div style={{ fontSize:13, color:"#4A5065" }}>No homework has been set for this class.</div>}
-          {hw.map((h, i)=>(
+          {hw.length === 0 && quiet("No homework has been set for this class.")}
+          <ShowMore items={hw} first={5} render={(h, i)=>(
             <div key={i} style={{ display:"flex", justifyContent:"space-between", gap:8, padding:"7px 0", borderBottom:"1px solid #EEF3FF", fontSize:13, color:"#111111" }}>
               <span><b>{h.title}</b> · {h.subject || ""} · due {progDay(h.due)}</span>
               <span style={{ fontWeight:800, color:h.status === "Not Submitted" ? "#111111" : "#0A2463", whiteSpace:"nowrap" }}>{h.status}</span>
-            </div>))}
+            </div>)} />
         </Card>)}
+      {s && tab === "record" && links && <MissedCard missed={links.missed} family={false} />}
+      {s && tab === "record" && links && <JourneyCard journey={links.journey} />}
     </div>);
 }
 
@@ -8580,34 +9038,19 @@ function AnDayChart({ title, values, color="#0A2463" }) {
   return (
     <div style={{ marginTop:10 }}>
       <div style={{ fontSize:13, fontWeight:800, color:"#111111", marginBottom:4 }}>{title}</div>
-      <svg viewBox={"0 0 " + Math.max(1, values.length) * w + " 74"} style={{ width:"100%", maxHeight:120 }} role="img" aria-label={title}>
+      <svg viewBox={"0 0 " + Math.max(1, values.length) * w + " 84"} style={{ width:"100%", maxHeight:130 }} role="img" aria-label={title}>
         {values.map((v, i)=>{
           const h = Math.round(44 * Number(v.n) / max);
           return (
             <g key={i}>
-              <rect x={i * w + 4} y={50 - h} width={w - 8} height={Math.max(h, 1)} rx="2" fill={Number(v.n) > 0 ? color : "#D6DEF5"} />
-              <text x={i * w + w / 2} y={50 - h - 3} fontSize="8" textAnchor="middle" fill="#111111">{Number(v.n) > 0 ? v.n : ""}</text>
-              <text x={i * w + w / 2} y="64" fontSize="8" textAnchor="middle" fill="#4A5065">{v.label}</text>
+              <rect x={i * w + 4} y={60 - h} width={w - 8} height={Math.max(h, 1)} rx="2" fill={Number(v.n) > 0 ? color : "#D6DEF5"} />
+              <text x={i * w + w / 2} y={60 - h - 3} fontSize="8" textAnchor="middle" fill="#111111">{Number(v.n) > 0 ? v.n : ""}</text>
+              <text x={i * w + w / 2} y="74" fontSize="8" textAnchor="middle" fill="#4A5065">{v.label}</text>
             </g>);
         })}
       </svg>
     </div>);
 }
-function AnGapBar({ g }) {
-  const parts = [["open", "#111111"], ["practising", "#111111"], ["ready", "#0A2463"], ["closed", "#0A2463"]];
-  const total = parts.reduce((a, p)=>a + Number((g || {})[p[0]] || 0), 0);
-  if (total === 0) return <div style={{ fontSize:13, color:"#4A5065" }}>No learning gaps yet.</div>;
-  return (
-    <div>
-      <div style={{ display:"flex", height:12, borderRadius:6, overflow:"hidden" }}>
-        {parts.map(p=>Number(g[p[0]]) > 0 ? <div key={p[0]} style={{ width:100 * Number(g[p[0]]) / total + "%", background:p[1] }} /> : null)}
-      </div>
-      <div style={{ fontSize:12, color:"#4A5065", marginTop:4 }}>
-        {parts.map(p=><span key={p[0]} style={{ marginRight:10 }}><span style={{ color:p[1], fontWeight:800 }}>{GAP_STATUS[p[0]].label}</span> {Number(g[p[0]] || 0)}</span>)}
-      </div>
-    </div>);
-}
-
 // One class-subject line of a teacher: where the class average and the learning gaps are heading.
 function anProgressText(l) {
   const ex = l.exams || [], pc = (x)=>anPct(x.score, x.max);
@@ -8642,10 +9085,11 @@ function tpSummaryLines(s) {
   if (Number(s.habits_timed) > 0) out.push("Habits decided in " + Number(s.habit_avg_days) + " days on average");
   return out;
 }
-function TeacherProfile({ teacherId, mine=false, onBack }) {
+function TeacherProfile({ teacherId, mine=false, onBack, head=true }) {
   const nav = React.useContext(NavCtx);
   const [data, setData] = useState(null);
   const [err, setErr]   = useState("");
+  const [m, setM]       = useState(1);     // which of the four measures is open
   useEffect(()=>{ logEvent("screen", mine ? "TeacherProfile:mine" : "TeacherProfile"); }, []);
   useEffect(()=>{
     let alive = true; setData(null); setErr("");
@@ -8661,64 +9105,66 @@ function TeacherProfile({ teacherId, mine=false, onBack }) {
   const ev = rt.evidence || {}, early = rt.early || {}, her = mine ? "your" : "her", she = mine ? "you" : "she", She = mine ? "You" : "She";
   const withGaps = lines.filter(l=>Number((l.reteach || {}).retaught) + Number((l.reteach || {}).not_retaught) > 0);
   const sub = { fontSize:13, color:"#4A5065", marginBottom:8 };
+  const taken = Number(s.retests_passed || 0) + Number(s.retests_failed || 0), waiting = Number(hd.waiting || s.habits_waiting || 0);
   return (
     <div data-teacher-profile="1" style={{ display:"flex", flexDirection:"column", gap:12 }}>
       {onBack && <PgBack onClick={onBack} label="All teachers" />}
       {err && <DayNote tone="bad">{err}</DayNote>}
       {!data && !err && <Card><div style={{ fontSize:13, color:"#4A5065" }}>Loading…</div></Card>}
-      {data && (
-        <Card>
+      {data && head && (
+        <div>
           <div style={{ fontFamily:fontHead, fontSize:22, fontWeight:700, color:UI.ink }}>{mine ? "My profile" : "Teacher profile"}</div>
           <div style={{ fontSize:15, fontWeight:700, color:UI.ink, marginTop:2 }}>{t.name}{t.has_login === false ? " · no login yet" : ""}</div>
-          <div style={{ fontSize:13, color:"#111111", marginTop:8, lineHeight:1.5 }}>
-            Four things that show whether teaching is working, taken from exam marks, class recordings and decisions in Pathshala.
-            Read the counts as well as the percentages: small numbers say little.{mine ? " The principal sees this same page." : ""}
-          </div>
-          {tpSummaryLines(s).length === 0
-            ? <div style={{ fontSize:14, fontWeight:700, color:UI.ink, marginTop:10 }}>Nothing to show yet. The profile fills in after two exams of a subject are marked.</div>
-            : <div style={{ marginTop:10 }}>{tpSummaryLines(s).map((x, i)=><div key={i} style={{ fontSize:14, color:UI.ink, padding:"3px 0" }}>{x}</div>)}</div>}
-        </Card>)}
+        </div>)}
+      {data && tpSummaryLines(s).length === 0 && <Card><div style={{ fontSize:14, fontWeight:700, color:UI.ink }}>Nothing to show yet. The profile fills in after two exams of a subject are marked.</div></Card>}
       {data && (
+        <TileGrid>
+          <Tile name="tp-1" on={m === 1} onClick={()=>setM(1)} value={Number(s.lines_two_exams) > 0 ? Number(s.repeating || 0) : "–"} label={Number(s.repeating) === 1 ? "mistake type repeating" : "mistake types repeating"}
+            sub={Number(s.lines_two_exams || 0) + " of " + tpN(s.lines || 0, "class", "classes") + " with two exams"} />
+          <Tile name="tp-2" on={m === 2} onClick={()=>setM(2)} value={Number(s.retaught) > 0 ? anPct(s.retaught_closed, s.retaught) + "%" : "–"} label="fixed after teaching again"
+            sub={Number(s.retaught) > 0 ? Number(s.retaught_closed) + " of " + tpN(s.retaught, "gap") : "nothing taught again yet"} />
+          <Tile name="tp-3" on={m === 3} onClick={()=>setM(3)} value={taken > 0 ? anPct(s.retests_passed, taken) + "%" : "–"} label="re-tests passed"
+            sub={taken > 0 ? Number(s.retests_passed) + " of " + taken + " taken" : "no re-test taken yet"} />
+          <Tile name="tp-4" on={m === 4} onClick={()=>setM(4)} alert={waiting > 0} value={waiting} label={"habits waiting for " + (mine ? "you" : "her")}
+            sub={waiting > 0 ? "oldest " + tpN(hd.oldest_days !== undefined && hd.oldest_days !== null ? hd.oldest_days : s.habits_oldest_days, "day") : "none waiting"} />
+        </TileGrid>)}
+      {data && <div style={{ fontSize:12, color:"#4A5065" }}>Tap a number for what is behind it. Read the counts as well as the percentages: small numbers say little.{mine ? " The principal sees this same page." : ""}</div>}
+      {data && m === 1 && (
         <Card>
           <Ttl>1. Mistakes {her} classes keep repeating</Ttl>
-          <div style={sub}>For each class and subject: students who made the same kind of mistake in both of the last two marked exams.</div>
+          <div style={sub}>Students who made the same kind of mistake in both of the last two marked exams.</div>
           {lines.length === 0 && <div style={{ fontSize:14, color:"#4A5065" }}>No class and subject is given to {mine ? "you" : "this teacher"} yet.</div>}
-          {lines.map(l=>{
-            const rep = (l.mistakes || []).filter(m=>Number(m.both) > 0), hb = l.habits || {}, lt = l.latest || {}, pv = l.previous || {};
+          <ShowMore items={lines} first={4} label={"Show all " + lines.length + " classes"} render={l=>{
+            const rep = (l.mistakes || []).filter(x=>Number(x.both) > 0), hb = l.habits || {}, lt = l.latest || {}, pv = l.previous || {};
             return (
-              <div key={l.class + l.section + l.subject} data-tp-line={l.class + l.section + "|" + l.subject} style={{ padding:"10px 0", borderBottom:"1px solid #EEF3FF" }}>
-                <button onClick={()=>nav.openClass(l.class, l.section)} style={{ border:"none", background:"none", padding:0, minHeight:44, display:"inline-flex", alignItems:"center", cursor:"pointer", fontFamily:font, fontSize:15, fontWeight:800, color:UI.navy, textAlign:"left", textDecoration:"underline" }}>Class {l.class}{l.section} · {l.subject}</button>
+              <div key={l.class + l.section + l.subject} data-tp-line={l.class + l.section + "|" + l.subject} style={{ padding:"6px 0 10px", borderTop:"1px solid #EEF3FF" }}>
+                <button onClick={()=>nav.openClass(l.class, l.section)} style={{ border:"none", background:"none", padding:0, minHeight:44, display:"inline-flex", alignItems:"center", gap:4, cursor:"pointer", fontFamily:font, fontSize:15, fontWeight:800, color:UI.navy, textAlign:"left" }}>Class {l.class}{l.section} · {l.subject}<Ic n="chev" s={16} w={2.6} /></button>
                 {Number(l.papers) < 2
                   ? <div style={{ fontSize:13, color:"#4A5065", marginTop:2 }}>Needs two marked exams of this subject. {tpN(l.papers, "exam")} so far.</div>
                   : <React.Fragment>
                       <div style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>{pv.exam} ({tpDay(pv.date)}) and {lt.exam} ({tpDay(lt.date)}) · {Number(lt.sat)} of {Number(l.students)} students marked in the latest</div>
                       {Number(lt.sat) * 2 < Number(l.students) && <div style={{ fontSize:12, color:"#111111", marginTop:2 }}>The latest exam is still being marked, so these counts will change.</div>}
                       {rep.length === 0 && <div style={{ fontSize:14, color:UI.ink, marginTop:4 }}>No kind of mistake repeated for the same students.</div>}
-                      {rep.map(m=>(
-                        <div key={m.code} style={{ fontSize:14, color:UI.ink, marginTop:4 }}>
-                          <b>{m.meaning}</b>: {tpN(m.both, "student")} in both exams <span style={{ color:"#4A5065" }}>({Number(m.previous)} before, {Number(m.latest)} now)</span>
-                        </div>))}
+                      {rep.map(x=><BarRow key={x.code} label={x.meaning} text={tpN(x.both, "student") + " in both exams"} part={Number(x.both) / Math.max(1, Number(l.students))} dark={true} sub={Number(x.previous) + " before, " + Number(x.latest) + " now"} />)}
                     </React.Fragment>}
                 {Number(hb.live) + Number(hb.confirm) + Number(hb.closed) > 0 && (
-                  <div style={{ fontSize:13, color:"#111111", marginTop:4 }}>Habits: {Number(hb.live)} open · {Number(hb.confirm)} waiting for confirmation · {Number(hb.closed)} fixed</div>)}
+                  <div style={{ fontSize:13, color:"#111111", marginTop:6 }}>Habits: {Number(hb.live)} open · {Number(hb.confirm)} waiting for confirmation · {Number(hb.closed)} fixed</div>)}
               </div>);
-          })}
+          }} />
         </Card>)}
-      {data && (
+      {data && m === 2 && (
         <Card>
           <Ttl>2. After teaching a topic again</Ttl>
-          <div style={sub}>Of the gaps in {her} classes, how many closed where the topic was taught again after the exam mistake, and how many where it was not.</div>
-          <AnLine label="Taught again, gap closed" value={tpOf(s.retaught_closed, s.retaught)} />
-          {Number(s.retaught) > 0 && <AnBar done={s.retaught_closed} total={s.retaught} color="#0A2463" />}
-          <AnLine label="Not taught again, gap closed" value={tpOf(s.not_retaught_closed, s.not_retaught)} />
-          {Number(s.not_retaught) > 0 && <AnBar done={s.not_retaught_closed} total={s.not_retaught} color="#111111" />}
+          <div style={sub}>Of the gaps in {her} classes: how many closed where the topic was taught again after the exam mistake, and how many where it was not.</div>
+          <BarRow label="Taught again, gap closed" text={tpOf(s.retaught_closed, s.retaught)} part={Number(s.retaught) > 0 ? Number(s.retaught_closed) / Number(s.retaught) : 0} />
+          <BarRow label="Not taught again, gap closed" text={tpOf(s.not_retaught_closed, s.not_retaught)} part={Number(s.not_retaught) > 0 ? Number(s.not_retaught_closed) / Number(s.not_retaught) : 0} dark={true} />
           {withGaps.length > 1 && withGaps.map(l=>(
             <div key={l.class + l.section + l.subject} style={{ fontSize:13, color:"#374151", marginTop:6 }}>
               <b style={{ color:UI.ink }}>{l.class}{l.section} · {l.subject}</b>: taught again {tpOf(l.reteach.retaught_closed, l.reteach.retaught)} · not taught again {tpOf(l.reteach.not_retaught_closed, l.reteach.not_retaught)}
             </div>))}
           <div style={{ fontSize:12, color:"#4A5065", marginTop:8 }}>Counted from confirmed class recordings only. A period that was not recorded is not known. A recording shows a topic was taught, not that it was learned.</div>
         </Card>)}
-      {data && (
+      {data && m === 3 && (
         <Card>
           <Ttl>3. Re-tests of the gaps {she} closed</Ttl>
           <div style={sub}>A closed gap is tested once more some weeks later. This shows whether the gaps {she} closed stayed fixed.</div>
@@ -8734,7 +9180,7 @@ function TeacherProfile({ teacherId, mine=false, onBack }) {
               <div style={{ fontSize:13, color:"#111111", marginTop:2 }}>{tpRetestLine(early)}</div>
             </div>)}
         </Card>)}
-      {data && (
+      {data && m === 4 && (
         <Card>
           <Ttl>4. Confirming habits</Ttl>
           <div style={sub}>When an exam comes back clean of a habit, the habit waits for the teacher. This shows how long it waits.</div>
@@ -8746,64 +9192,35 @@ function TeacherProfile({ teacherId, mine=false, onBack }) {
         </Card>)}
     </div>);
 }
-// The principal's list. Name order, never a ranking.
-function TeacherProfileList({ onOpen }) {
-  const [rows, setRows] = useState(null);
-  const [err, setErr]   = useState("");
-  useEffect(()=>{
-    let alive = true;
-    (async ()=>{
-      const res = await dayRpc("teacher_profiles");
-      if (!alive) return;
-      if (res.error) { console.error("[teacher profiles]", res.error); setErr(dayIsNetErr(res.error) ? "No internet. The list could not be loaded." : dbErrText(res.error)); return; }
-      setRows(res.data || []);
-    })();
-    return ()=>{ alive = false; };
-  }, []);
-  return (
-    <React.Fragment>
-      <Card>
-        <Ttl>Teacher profiles</Ttl>
-        <div style={{ fontSize:13, color:"#4A5065" }}>
-          Whether the teaching is working, on four measures: repeating mistakes, gaps closed after teaching again, re-tests of closed gaps, and time taken to confirm habits.
-          In name order. This is not a ranking: classes, subjects and the number of marked exams differ from teacher to teacher.
-        </div>
-      </Card>
-      {err && <DayNote tone="bad">{err}</DayNote>}
-      {!rows && !err && <Card><div style={{ fontSize:13, color:"#4A5065" }}>Loading…</div></Card>}
-      {rows && rows.length === 0 && <Card><div style={{ fontSize:14, color:"#4A5065" }}>No teacher has a class and subject yet.</div></Card>}
-      {rows && rows.length > 0 && (
-        <Card>
-          {rows.map(r=>{ const ls = tpSummaryLines(r.summary || {}); return (
-            <PgRow key={r.teacher.id} onClick={()=>onOpen(r.teacher.id)}>
-              <div data-tp-row={r.teacher.id} style={{ fontSize:15, fontWeight:800, color:UI.ink }}>{r.teacher.name}</div>
-              <div style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>{tpN((r.summary || {}).lines, "class-subject line")} · {Number((r.summary || {}).lines_two_exams)} with two marked exams</div>
-              {ls.length === 0
-                ? <div style={{ fontSize:13, color:"#4A5065", marginTop:2 }}>Nothing to show yet.</div>
-                : ls.map((x, i)=><div key={i} style={{ fontSize:13, color:"#111111", marginTop:2 }}>{x}</div>)}
-            </PgRow>); })}
-        </Card>)}
-    </React.Fragment>);
-}
 
+// What a teacher did in the app in the period: four numbers first, every count behind "All numbers".
 function AnTeacherDetail({ r, days, lines=[], mine=false, onProfile }) {
   const nav = React.useContext(NavCtx);
   const t = anTeacherTasks(r), ai = r.ai || {};
   return (
     <div style={{ marginTop:8 }}>
-      <AnLine label="Tasks done in this period" value={t.exp > 0 ? anOf(t.done, t.exp) : "Nothing was due"} />
-      {t.exp > 0 && <AnBar done={t.done} total={t.exp} color="#0A2463" />}
-      <AnLine label="Attendance periods marked" value={Number(r.att_expected) > 0 ? anOf(Math.min(r.att_done, r.att_expected), r.att_expected) : r.att_done + (Number(r.timetable_slots) === 0 ? " (timetable not set, so no target)" : "")} />
-      <AnLine label="Homework given" value={r.homework} />
-      <AnLine label="Classes recorded" value={r.rec_total + (Number(r.rec_total) > 0 ? " · " + r.rec_confirmed + " confirmed" : "")} />
-      <AnLine label="Recordings waiting for her review" value={r.rec_to_review} tone={Number(r.rec_to_review) > 0 ? "#111111" : null} />
-      <AnLine label="Exam papers set" value={r.papers_set} />
-      <AnLine label="Answer sheets marked" value={Number(r.sheets_expected) > 0 ? anOf(r.sheets_done, r.sheets_expected) : "No exam in this period"} />
-      <AnLine label="Learning gaps waiting for her" value={r.gaps_ready} tone={Number(r.gaps_ready) > 0 ? "#111111" : null} />
-      <AnLine label="Learning gaps decided" value={r.gaps_decided} />
-      <AnLine label="AI used" value={anAiTotal(r) === 0 ? "0" : Object.keys(ai).map(k=>(AN_AI[k] || k) + " " + ai[k]).join(" · ")} />
-      <AnLine label="Days the app was opened" value={anOf(r.days_active, days)} />
-      <AnLine label="Screens opened" value={r.screen_opens} />
+      <TileGrid>
+        <Tile name="td-tasks" value={t.exp > 0 ? anPct(t.done, t.exp) + "%" : "–"} label="tasks done" sub={t.exp > 0 ? t.done + " of " + t.exp + " due" : "nothing was due"} />
+        <Tile name="td-days" value={Number(r.days_active) + " of " + Number(days)} label="days the app was opened" sub={Number(r.screen_opens) + " screens opened"} />
+        <Tile name="td-wait" value={Number(r.gaps_ready)} label={"gaps waiting for " + (mine ? "you" : "her")} sub={Number(r.gaps_decided) + " decided"} alert={Number(r.gaps_ready) > 0} />
+        <Tile name="td-ai" value={anAiTotal(r)} label={anAiTotal(r) === 1 ? "use of AI" : "uses of AI"} sub={Number(r.rec_total) + " classes recorded"} />
+      </TileGrid>
+      <div style={{ marginTop:8 }}>
+        <Fold name="all-numbers" title="All numbers" note={"last " + Number(days) + " days"}>
+          <AnLine label="Tasks done in this period" value={t.exp > 0 ? anOf(t.done, t.exp) : "Nothing was due"} />
+          <AnLine label="Attendance periods marked" value={Number(r.att_expected) > 0 ? anOf(Math.min(r.att_done, r.att_expected), r.att_expected) : r.att_done + (Number(r.timetable_slots) === 0 ? " (timetable not set, so no target)" : "")} />
+          <AnLine label="Homework given" value={r.homework} />
+          <AnLine label="Classes recorded" value={r.rec_total + (Number(r.rec_total) > 0 ? " · " + r.rec_confirmed + " confirmed" : "")} />
+          <AnLine label={"Recordings waiting for " + (mine ? "your" : "her") + " review"} value={r.rec_to_review} tone={Number(r.rec_to_review) > 0 ? "#111111" : null} />
+          <AnLine label="Exam papers set" value={r.papers_set} />
+          <AnLine label="Answer sheets marked" value={Number(r.sheets_expected) > 0 ? anOf(r.sheets_done, r.sheets_expected) : "No exam in this period"} />
+          <AnLine label={"Learning gaps waiting for " + (mine ? "you" : "her")} value={r.gaps_ready} tone={Number(r.gaps_ready) > 0 ? "#111111" : null} />
+          <AnLine label="Learning gaps decided" value={r.gaps_decided} />
+          <AnLine label="AI used" value={anAiTotal(r) === 0 ? "0" : Object.keys(ai).map(k=>(AN_AI[k] || k) + " " + ai[k]).join(" · ")} />
+          <AnLine label="Days the app was opened" value={anOf(r.days_active, days)} />
+          <AnLine label="Screens opened" value={r.screen_opens} />
+        </Fold>
+      </div>
       {lines.length > 0 && (
         <div style={{ marginTop:10 }}>
           <div style={{ fontSize:13, fontWeight:800, color:"#111111" }}>Progress of {mine ? "your" : "her"} classes</div>
@@ -8821,12 +9238,31 @@ function AnTeacherDetail({ r, days, lines=[], mine=false, onProfile }) {
     </div>);
 }
 
+// One teacher, opened by the principal from any row of Analytics: whether the teaching is working, and the work done in the app.
+function AnTeacherPage({ r, days, lines, onBack }) {
+  const [tab, setTab] = useState("teaching");
+  return (
+    <React.Fragment>
+      <PgBack onClick={onBack} label="All teachers" />
+      <div data-teacher-page={r.teacher_id}>
+        <div style={{ fontSize:24, fontWeight:700, fontFamily:fontHead, color:"#111111", letterSpacing:-0.3 }}>{r.name}</div>
+        <div style={{ fontSize:14, color:"#4A5065", marginTop:2 }}>{r.has_login ? "Last sign-in " + anAgo(r.last_sign_in) : "No login yet"}</div>
+      </div>
+      <Seg name="teacher" value={tab} onChange={setTab} options={[["teaching", "Is the teaching working?"], ["work", "Work in the app"]]} />
+      {tab === "teaching" && <TeacherProfile teacherId={r.teacher_id} head={false} />}
+      {tab === "work" && (
+        <Card>
+          <ChartHead title="Work in the app" sub={"Last " + Number(days) + " days. What was done, not how well."} />
+          <AnTeacherDetail r={r} days={days} lines={lines} />
+        </Card>)}
+    </React.Fragment>);
+}
+
 function AnalyticsScreen({ role, assignments=[] }) {
   const isPrincipal = role === "Principal";
   const [view, setView] = useState(isPrincipal ? "teachers" : "mine");
   const [days, setDays] = useState(7);
   const [teach, setTeach] = useState(null);
-  const [openId, setOpenId] = useState(null);
   const [sections, setSections] = useState(isPrincipal ? [] : assignments.map(a=>({ class:String(a.class), section:String(a.section) })));
   const [cs, setCs] = useState(!isPrincipal && assignments[0] ? assignments[0].class + "|" + assignments[0].section : "");
   const [stud, setStud] = useState(null);
@@ -8835,7 +9271,13 @@ function AnalyticsScreen({ role, assignments=[] }) {
   const [err, setErr] = useState("");
   const nav = React.useContext(NavCtx);
   const [prog, setProg] = useState([]);       // class-subject progress lines of every teacher the caller may see
-  const [prof, setProf] = useState(null);     // the teacher whose profile is open (principal)
+  const [prof, setProf] = useState(null);     // the teacher whose page is open (principal)
+  const [metric, setMetric] = useState("att");    // the tile whose chart shows on Teachers
+  const [as, setAs]         = useState("chart");
+  const [sMetric, setSMetric] = useState("exam"); // the same on Students
+  const [sAs, setSAs]       = useState("chart");
+  const [cMetric, setCMetric] = useState("gaps"); // and for the classes on School
+  const [cAs, setCAs]       = useState("chart");
   useEffect(()=>{
     let alive = true;
     (async ()=>{
@@ -8896,32 +9338,32 @@ function AnalyticsScreen({ role, assignments=[] }) {
     })();
     return ()=>{ alive = false; };
   }, [view]);
-  const tab = (id, label)=>(
-    <button key={id} data-an-tab={id} onClick={()=>{ setErr(""); setProf(null); setView(id); }} style={{ padding:"9px 12px", borderRadius:12, border:"1.5px solid " + (view === id ? "#0A2463" : "#D6DEF5"),
-      background:view === id ? "#0A2463" : "white", color:view === id ? "white" : "#111111", fontWeight:800, fontSize:14, cursor:"pointer", fontFamily:font }}>{label}</button>);
-  const dayChips = (
-    <div style={{ display:"flex", gap:6 }}>
-      {[7, 14, 30].map(n=>(
-        <button key={n} onClick={()=>setDays(n)} style={{ padding:"6px 10px", borderRadius:14, fontSize:13, fontWeight:800, cursor:"pointer", fontFamily:font,
-          border:"1.5px solid " + (days === n ? "#0A2463" : "#D6DEF5"), background:days === n ? "#EEF3FF" : "white", color:"#0A2463" }}>Last {n} days</button>))}
-    </div>);
+  const pick = (id)=>{ setErr(""); setProf(null); setView(id); };
+  const dayPick = <Seg name="days" value={String(days)} onChange={(v)=>setDays(Number(v))} options={[["7", "7 days"], ["14", "14 days"], ["30", "30 days"]]} />;
   const loading = <Card><div style={{ fontSize:13, color:"#4A5065" }}>Loading…</div></Card>;
-  let body = null;
+  const two = (a, b)=>(<React.Fragment><span style={{ display:"block", fontSize:14, fontWeight:700 }}>{a}</span><span style={{ display:"block", fontSize:12, color:UI.sub, marginTop:2 }}>{b}</span></React.Fragment>);
+  let body = null, page = null;
   if (view === "teachers" || view === "mine") {
     const rows = (teach && teach.rows) || [], D = (teach && teach.days) || days;
     if (!teach) body = err ? null : loading;
     else if (view === "mine") {
       const r = rows[0];
       body = !r ? <Card><div style={{ fontSize:14, color:"#4A5065" }}>No teacher record is linked to this login.</div></Card> : (
-        <Card>
-          <Ttl>My numbers · last {D} days</Ttl>
-          <div style={{ fontSize:13, color:"#4A5065" }}>These are the same numbers the principal sees for you. They count what was done in the app, not the quality of teaching.</div>
-          <AnTeacherDetail r={r} days={D} lines={linesOf(r.teacher_id)} mine={true} onProfile={()=>setView("myprofile")} />
-        </Card>);
+        <React.Fragment>
+          {dayPick}
+          <Card>
+            <ChartHead title={"My numbers · last " + D + " days"} sub="These are the same numbers the principal sees for you. They count what was done in the app, not the quality of teaching." />
+            <AnTeacherDetail r={r} days={D} lines={linesOf(r.teacher_id)} mine={true} onProfile={()=>setView("myprofile")} />
+          </Card>
+        </React.Fragment>);
+    } else if (prof && rows.find(r=>r.teacher_id === prof)) {
+      const r = rows.find(x=>x.teacher_id === prof);
+      page = <AnTeacherPage key={prof} r={r} days={D} lines={linesOf(prof)} onBack={()=>setProf(null)} />;
     } else {
       const sum = (f)=>rows.reduce((a, r)=>a + Number(f(r)), 0);
       const signed = rows.filter(r=>Number(r.days_active) > 0).length, withLogin = rows.filter(r=>r.has_login).length;
       const attE = sum(r=>r.att_expected), attD = sum(r=>Math.min(r.att_done, r.att_expected)), shE = sum(r=>r.sheets_expected), shD = sum(r=>r.sheets_done);
+      const waitAll = sum(r=>r.gaps_ready), maxWait = rows.reduce((a, r)=>Math.max(a, Number(r.gaps_ready)), 0);
       const nudge = [];
       rows.forEach(r=>{
         if (!r.has_login) nudge.push([r, "has no login yet"]);
@@ -8931,47 +9373,54 @@ function AnalyticsScreen({ role, assignments=[] }) {
         if (Number(r.rec_to_review) > 0) nudge.push([r, r.rec_to_review + " recording(s) waiting for her review"]);
         if (r.has_login && Number(r.timetable_slots) === 0 && Number(r.subject_lines) > 0) nudge.push([r, "has not set her timetable, so attendance has no target"]);
       });
+      // One row per teacher, with every reason on it.
+      const talk = [];
+      nudge.forEach(n=>{ let x = talk.find(y=>y.r.teacher_id === n[0].teacher_id); if (!x) { x = { r:n[0], why:[] }; talk.push(x); } x.why.push(n[1]); });
       const series = (teach.series || []).slice(-14);
+      // The four numbers on top. Tapping one shows it teacher by teacher.
+      const M = {
+        open:   { label:"opened the app", value:signed + " of " + withLogin, sub:"teachers with a login", title:"Days the app was opened", chart:"Teachers who opened the app, by day", key:"active_teachers",
+                  per:(r)=>r.has_login ? { part:Number(r.days_active) / Math.max(1, D), text:Number(r.days_active) + " of " + D + " days", dark:Number(r.days_active) === 0 } : { part:0, text:"no login yet" } },
+        att:    { label:"attendance marked", value:attE > 0 ? anPct(attD, attE) + "%" : String(sum(r=>r.att_done)), sub:attE > 0 ? attD + " of " + attE + " periods" : "periods · no timetable is set yet", title:"Attendance periods marked", chart:"Attendance periods marked, by day", key:"attendance_periods",
+                  per:(r)=>Number(r.att_expected) > 0 ? { part:Math.min(r.att_done, r.att_expected) / Number(r.att_expected), text:Math.min(r.att_done, r.att_expected) + " of " + Number(r.att_expected) } : { part:0, text:Number(r.att_done) + " · no timetable" } },
+        sheets: { label:"answer sheets marked", value:shE > 0 ? anPct(shD, shE) + "%" : "–", sub:shE > 0 ? shD + " of " + shE + " sheets" : "no exam in this period", title:"Answer sheets marked",
+                  per:(r)=>Number(r.sheets_expected) > 0 ? { part:Number(r.sheets_done) / Number(r.sheets_expected), text:Number(r.sheets_done) + " of " + Number(r.sheets_expected) } : { part:0, text:"no exam" } },
+        wait:   { label:waitAll === 1 ? "gap waiting for a teacher" : "gaps waiting for teachers", value:String(waitAll), sub:"ready to close", title:"Learning gaps waiting for a decision", alert:waitAll > 0,
+                  per:(r)=>({ part:maxWait ? Number(r.gaps_ready) / maxWait : 0, text:Number(r.gaps_ready) + " waiting", dark:true }) },
+      };
+      const cur = M[metric];
       body = (
         <React.Fragment>
+          {dayPick}
+          <TileGrid>
+            {["open", "att", "sheets", "wait"].map(k=><Tile key={k} name={"an-" + k} value={M[k].value} label={M[k].label} sub={M[k].sub} on={metric === k} alert={!!M[k].alert} onClick={()=>setMetric(k)} />)}
+          </TileGrid>
           <Card>
-            <Ttl>Teacher analytics · last {D} days</Ttl>
-            {dayChips}
-            <div style={{ marginTop:10 }}>
-              <AnLine label="Teachers who opened the app" value={anOf(signed, withLogin) + " with a login"} />
-              <AnLine label="Attendance periods marked" value={attE > 0 ? anOf(attD, attE) : sum(r=>r.att_done) + " (no timetable is set yet)"} />
-              <AnLine label="Answer sheets marked" value={shE > 0 ? anOf(shD, shE) : "No exam in this period"} />
-              <AnLine label="Homework given" value={sum(r=>r.homework)} />
-              <AnLine label="Classes recorded" value={sum(r=>r.rec_total)} />
-              <AnLine label="Learning gaps waiting for teachers" value={sum(r=>r.gaps_ready)} />
-              <AnLine label="AI used by teachers" value={sum(anAiTotal)} />
+            <ChartHead title={cur.title} sub="By teacher, in name order. This is not a ranking." right={<ViewSwitch view={as} onChange={setAs} />} />
+            {cur.chart && series.length > 0 && <AnDayChart title={cur.chart} values={series.map(x=>({ label:String(x.day).slice(8, 10), n:x[cur.key] }))} />}
+            {rows.length === 0 && <div style={{ fontSize:14, color:"#4A5065" }}>No teacher has a class and subject yet.</div>}
+            <div data-an-teachers={as} style={{ marginTop:8 }}>
+              {as === "chart" && rows.map(r=>{ const p = cur.per(r); return <BarRow key={r.teacher_id} name={r.teacher_id} label={r.name} text={p.text} part={p.part} dark={!!p.dark} onClick={()=>setProf(r.teacher_id)} />; })}
+              {as === "list" && rows.map(r=>{ const t = anTeacherTasks(r); return (
+                <RowLink key={r.teacher_id} name={r.teacher_id} onClick={()=>setProf(r.teacher_id)}>
+                  {two(r.name, (r.has_login ? "Last sign-in " + anAgo(r.last_sign_in) : "No login yet") + " · " + (t.exp > 0 ? "tasks " + anOf(t.done, t.exp) : "nothing due") + " · AI " + anAiTotal(r))}
+                </RowLink>); })}
             </div>
-            {series.length > 0 && <AnDayChart title="Teachers who opened the app, by day" values={series.map(x=>({ label:String(x.day).slice(8, 10), n:x.active_teachers }))} />}
-            {series.length > 0 && <AnDayChart title="Attendance periods marked, by day" color="#0A2463" values={series.map(x=>({ label:String(x.day).slice(8, 10), n:x.attendance_periods }))} />}
           </Card>
-          <Card>
-            <Ttl>Who to talk to · {nudge.length}</Ttl>
-            {nudge.length === 0 ? <div style={{ fontSize:14, color:"#0A2463", fontWeight:700 }}>Nobody needs a reminder in this period.</div>
-              : nudge.slice(0, 40).map((n, i)=><div key={i} style={{ fontSize:14, color:"#111111", padding:"5px 0", borderBottom:"1px solid #EEF3FF" }}><b>{n[0].name}</b> {n[1]}</div>)}
+          <Card style={talk.length ? { border:"2px solid " + UI.ink } : {}}>
+            <div style={{ display:"flex", alignItems:"center", gap:8, fontFamily:fontHead, fontSize:18, fontWeight:700, color:UI.ink, marginBottom:4 }}>{talk.length > 0 && <Ic n="warn" s={20} w={2.2} />}Who to talk to · {talk.length}</div>
+            {talk.length === 0 ? <div style={{ fontSize:14, color:"#0A2463", fontWeight:700 }}>Nobody needs a reminder in this period.</div>
+              : <ShowMore items={talk} first={4} render={x=>(
+                  <RowLink key={x.r.teacher_id} name={"talk-" + x.r.teacher_id} onClick={()=>setProf(x.r.teacher_id)}>
+                    <span style={{ display:"block", fontSize:14, fontWeight:700 }}>{x.r.name}</span>
+                    {x.why.map((w, i)=><span key={i} style={{ display:"block", fontSize:13, color:UI.body, marginTop:2 }}>{w}</span>)}
+                  </RowLink>)} />}
           </Card>
-          {rows.map(r=>{
-            const t = anTeacherTasks(r), open = openId === r.teacher_id;
-            return (
-              <Card key={r.teacher_id}>
-                <button onClick={()=>setOpenId(open ? null : r.teacher_id)} aria-label={"Numbers of " + r.name}
-                  style={{ display:"block", width:"100%", textAlign:"left", background:"none", border:"none", padding:0, cursor:"pointer", fontFamily:font }}>
-                  <div style={{ display:"flex", justifyContent:"space-between", gap:8 }}>
-                    <span style={{ fontSize:14, fontWeight:800, color:"#111111" }}>{r.name}</span>
-                    <span style={{ fontSize:13, color:"#4A5065" }}>{open ? "▲" : "▼"}</span>
-                  </div>
-                  <div style={{ fontSize:13, color:"#4A5065", marginTop:2 }}>
-                    {r.has_login ? "Last sign-in " + anAgo(r.last_sign_in) : "No login yet"} · {t.exp > 0 ? "tasks " + anOf(t.done, t.exp) : "nothing due"} · AI {anAiTotal(r)}
-                  </div>
-                  {t.exp > 0 && <AnBar done={t.done} total={t.exp} color="#0A2463" />}
-                </button>
-                {open && <AnTeacherDetail r={r} days={D} lines={linesOf(r.teacher_id)} onProfile={()=>{ setProf(r.teacher_id); setView("profiles"); }} />}
-              </Card>);
-          })}
+          <TileGrid cols={3}>
+            <Tile small name="an-hw" value={sum(r=>r.homework)} label="homework given" />
+            <Tile small name="an-rec" value={sum(r=>r.rec_total)} label="classes recorded" />
+            <Tile small name="an-ai" value={sum(anAiTotal)} label="uses of AI by teachers" />
+          </TileGrid>
         </React.Fragment>);
     }
   } else if (view === "students") {
@@ -8979,93 +9428,132 @@ function AnalyticsScreen({ role, assignments=[] }) {
     const tot = (k)=>list.reduce((a, x)=>a + Number(((x.gaps || {})[k]) || 0), 0);
     const ex = list.reduce((a, x)=>({ s:a.s + Number(x.exams.score), m:a.m + Number(x.exams.max) }), { s:0, m:0 });
     const at = list.reduce((a, x)=>({ p:a.p + Number(x.attendance.present), n:a.n + Number(x.attendance.periods) }), { p:0, n:0 });
+    const liveOf = (x)=>{ const g = x.gaps || {}; return Number(g.open || 0) + Number(g.practising || 0) + Number(g.ready || 0); };
+    const liveAll = tot("open") + tot("practising") + tot("ready"), maxLive = list.reduce((a, x)=>Math.max(a, liveOf(x)), 0);
+    const SM = {
+      att:  { label:"present, last 30 days", value:at.n > 0 ? anPct(at.p, at.n) + "%" : "–", sub:at.n > 0 ? at.p + " of " + at.n + " periods" : "not marked yet", title:"Attendance, last 30 days",
+              per:(x)=>Number(x.attendance.periods) > 0 ? { part:Number(x.attendance.present) / Number(x.attendance.periods), text:anOf(x.attendance.present, x.attendance.periods) } : { part:0, text:"Not marked" } },
+      exam: { label:"class average in exams", value:ex.m > 0 ? anPct(ex.s, ex.m) + "%" : "–", sub:ex.m > 0 ? ex.s + " of " + ex.m + " marks" : "no exam marks yet", title:"Exam marks",
+              per:(x)=>Number(x.exams.max) > 0 ? { part:Number(x.exams.score) / Number(x.exams.max), text:anOf(x.exams.score, x.exams.max) } : { part:0, text:"No marks yet" } },
+      gaps: { label:liveAll === 1 ? "topic to fix" : "topics to fix", value:String(liveAll), sub:tot("ready") + " ready to close", title:"Topics to fix", alert:liveAll > 0,
+              per:(x)=>({ part:maxLive ? liveOf(x) / maxLive : 0, text:liveOf(x) + " to fix", dark:true }) },
+    };
+    const cur = SM[sMetric], topics = ((stud && stud.topics) || []).filter(t=>Number(t.live) > 0), mistakes = (stud && stud.mistakes) || [];
+    const maxMis = mistakes.reduce((a, x)=>Math.max(a, Number(x.n)), 0);
+    const who = (x)=>(x.roll_number ? x.roll_number + " · " : "") + x.name;
     body = (
       <React.Fragment>
-        <Card>
-          <Ttl>Student analytics{cs ? " · Class " + cs.replace("|", "") : ""}</Ttl>
-          {sections.length > 1 && <Sel label="Class" value={cs} onChange={e=>setCs(e.target.value)} options={sections.map(x=>({ value:x.class + "|" + x.section, label:"Class " + x.class + x.section }))} />}
-          {sections.length === 0 && !isPrincipal && <div style={{ fontSize:14, color:"#4A5065" }}>You have no class yet.</div>}
-          {stud && (
-            <div style={{ marginTop:10 }}>
-              {!stud.all_subjects && <div style={{ fontSize:12, color:"#4A5065", marginBottom:6 }}>Exam marks, gaps and quizzes are for the subjects you teach in this class.</div>}
-              <AnLine label="Students" value={list.length} />
-              <AnLine label="Attendance, last 30 days" value={at.n > 0 ? anOf(at.p, at.n) + " periods" : "Not marked yet"} />
-              <AnLine label="Class average in exams" value={ex.m > 0 ? anOf(ex.s, ex.m) + " marks" : "No exam marks yet"} />
-              <div style={{ marginTop:10 }}><AnGapBar g={{ open:tot("open"), practising:tot("practising"), ready:tot("ready"), closed:tot("closed") }} /></div>
-            </div>)}
-        </Card>
+        {sections.length > 1 && <Card><Sel label="Class" value={cs} onChange={e=>setCs(e.target.value)} options={sections.map(x=>({ value:x.class + "|" + x.section, label:"Class " + x.class + x.section }))} /></Card>}
+        {sections.length === 0 && !isPrincipal && <Card><div style={{ fontSize:14, color:"#4A5065" }}>You have no class yet.</div></Card>}
         {!stud && cs && !err && loading}
-        {stud && (stud.topics || []).filter(t=>Number(t.live) > 0).length > 0 && (
-          <Card>
-            <Ttl>Topics where most students have a gap</Ttl>
-            {stud.topics.filter(t=>Number(t.live) > 0).map((t, i)=><AnLine key={i} label={t.subject + " · " + t.topic} value={t.live + " open" + (Number(t.closed) > 0 ? " · " + t.closed + " closed" : "")} />)}
-          </Card>)}
-        {stud && (stud.mistakes || []).length > 0 && (
-          <Card>
-            <Ttl>Most common mistakes in exams</Ttl>
-            {stud.mistakes.map(m=><AnLine key={m.code} label={m.meaning || m.code} value={m.n + " time" + (Number(m.n) === 1 ? "" : "s")} />)}
-          </Card>)}
-        {stud && list.map(x=>{
-          const g = x.gaps || {}, live = Number(g.open) + Number(g.practising) + Number(g.ready);
-          return (
-            <Card key={x.student_id}>
-              <button onClick={()=>nav.openStudent(x.student_id)} style={{ display:"flex", justifyContent:"space-between", width:"100%", minHeight:44, padding:0, border:"none", background:"transparent", cursor:"pointer", fontFamily:font, textAlign:"left", fontSize:14, fontWeight:800, color:"#111111" }}>
-                <span>{x.roll_number ? x.roll_number + " · " : ""}{x.name}</span><span style={{ color:"#0A2463", fontSize:13 }}>Open ›</span></button>
-              <AnLine label="Attendance, 30 days" value={Number(x.attendance.periods) > 0 ? anOf(x.attendance.present, x.attendance.periods) : "Not marked"} />
-              <AnLine label="Exams" value={Number(x.exams.max) > 0 ? anOf(x.exams.score, x.exams.max) + " in " + x.exams.n + " exam" + (Number(x.exams.n) === 1 ? "" : "s") : "No marks yet"} />
-              <AnLine label="Learning gaps" value={live + Number(g.closed) === 0 ? "None" : g.open + " to practise · " + g.practising + " practising · " + g.ready + " ready · " + g.closed + " closed" + (Number(g.reopened) > 0 ? " · " + g.reopened + " reopened" : "")} tone={live > 0 ? "#111111" : null} />
-              <AnLine label="Practice quizzes" value={Number(x.quizzes.taken) > 0 ? x.quizzes.taken + " taken · " + x.quizzes.passed + " passed · last " + anAgo(x.quizzes.last) : live > 0 ? "None taken yet" : "None"} />
-              <AnLine label="App, 30 days" value={x.last_sign_in ? "opened on " + x.app.days + " day" + (Number(x.app.days) === 1 ? "" : "s") + " · AI tutor " + x.app.tutor : "Never signed in"} />
-            </Card>);
-        })}
+        {stud && (
+          <React.Fragment>
+            <div>
+              <div style={{ fontFamily:fontHead, fontSize:18, fontWeight:700, color:UI.ink }}>Student analytics{cs ? " · Class " + cs.replace("|", "") : ""} · {tpN(list.length, "student")}</div>
+              {!stud.all_subjects && <div style={{ fontSize:12, color:"#4A5065", marginTop:2 }}>Exam marks, gaps and quizzes are for the subjects you teach in this class.</div>}
+            </div>
+            <TileGrid>
+              {["att", "exam", "gaps"].map(k=><Tile key={k} name={"st-" + k} value={SM[k].value} label={SM[k].label} sub={SM[k].sub} on={sMetric === k} alert={!!SM[k].alert} onClick={()=>setSMetric(k)} />)}
+            </TileGrid>
+            <Card>
+              <ChartHead title="Learning gaps" sub="Every student of the class, by where each gap stands" />
+              <GapStack g={{ open:tot("open"), practising:tot("practising"), ready:tot("ready"), closed:tot("closed") }} />
+            </Card>
+            <Card>
+              <ChartHead title={cur.title} sub="By student, in roll order. Tap a student." right={<ViewSwitch view={sAs} onChange={setSAs} />} />
+              {list.length === 0 && <div style={{ fontSize:14, color:"#4A5065" }}>No student in this class.</div>}
+              <div data-an-students={sAs}>
+                {sAs === "chart" && <ShowMore items={list} first={10} label={"Show all " + list.length + " students"} render={x=>{ const p = cur.per(x); return <BarRow key={x.student_id} name={x.student_id} label={who(x)} text={p.text} part={p.part} dark={!!p.dark} onClick={()=>nav.openStudent(x.student_id)} />; }} />}
+                {sAs === "list" && <ShowMore items={list} first={10} label={"Show all " + list.length + " students"} render={x=>{
+                  const g = x.gaps || {}, live = liveOf(x);
+                  return (
+                    <RowLink key={x.student_id} name={x.student_id} onClick={()=>nav.openStudent(x.student_id)}>
+                      <span style={{ display:"block", fontSize:14, fontWeight:700 }}>{who(x)}</span>
+                      <span style={{ display:"block", fontSize:12, color:UI.sub, marginTop:2 }}>
+                        {Number(x.attendance.periods) > 0 ? "Present " + anOf(x.attendance.present, x.attendance.periods) : "Attendance not marked"} · {Number(x.exams.max) > 0 ? "exams " + anOf(x.exams.score, x.exams.max) + " in " + tpN(x.exams.n, "exam") : "No marks yet"}
+                      </span>
+                      <span style={{ display:"block", fontSize:12, color:live > 0 ? UI.ink : UI.sub, marginTop:2 }}>
+                        {live + Number(g.closed || 0) === 0 ? "No learning gaps" : Number(g.open) + " to practise · " + Number(g.practising) + " practising · " + Number(g.ready) + " ready · " + Number(g.closed) + " closed" + (Number(g.reopened) > 0 ? " · " + Number(g.reopened) + " reopened" : "")}
+                      </span>
+                      <span style={{ display:"block", fontSize:12, color:UI.sub, marginTop:2 }}>
+                        {Number(x.quizzes.taken) > 0 ? "Quizzes " + x.quizzes.taken + " taken, " + x.quizzes.passed + " passed, last " + anAgo(x.quizzes.last) : live > 0 ? "No quiz taken yet" : "No quiz"} · {x.last_sign_in ? "app on " + tpN(x.app.days, "day") + " · AI tutor " + x.app.tutor : "Never signed in"}
+                      </span>
+                    </RowLink>);
+                }} />}
+              </div>
+            </Card>
+            {topics.length > 0 && (
+              <Card>
+                <ChartHead title="Topics where most students have a gap" sub={"Students of " + list.length + " with the gap still open"} />
+                <ShowMore items={topics} first={5} render={(t, i)=><BarRow key={i} label={t.topic} sub={t.subject} text={t.live + " open" + (Number(t.closed) > 0 ? " · " + t.closed + " closed" : "")} part={Number(t.live) / Math.max(1, list.length)} dark={true} />} />
+              </Card>)}
+            {mistakes.length > 0 && (
+              <Card>
+                <ChartHead title="Most common mistakes in exams" />
+                <ShowMore items={mistakes} first={5} render={x=><BarRow key={x.code} label={x.meaning || x.code} text={x.n + " time" + (Number(x.n) === 1 ? "" : "s")} part={Number(x.n) / Math.max(1, maxMis)} />} />
+              </Card>)}
+          </React.Fragment>)}
       </React.Fragment>);
   } else if (view === "school") {
     const cl = (school && school.classes) || [], flow = (school && school.gap_flow) || {};
+    const liveOf = (c)=>Number((c.gaps || {}).open || 0) + Number((c.gaps || {}).practising || 0) + Number((c.gaps || {}).ready || 0), maxLive = cl.reduce((a, c)=>Math.max(a, liveOf(c)), 0);
+    const CM = {
+      gaps: { tab:"To fix", per:(c)=>({ part:maxLive ? liveOf(c) / maxLive : 0, text:liveOf(c) + " to fix", dark:true }) },
+      exam: { tab:"Marks", per:(c)=>Number(c.exams.max) > 0 ? { part:Number(c.exams.score) / Number(c.exams.max), text:anPct(c.exams.score, c.exams.max) + "% class average" } : { part:0, text:"No marks yet" } },
+      att:  { tab:"Present", per:(c)=>Number(c.attendance.periods) > 0 ? { part:Number(c.attendance.present) / Number(c.attendance.periods), text:anOf(c.attendance.present, c.attendance.periods) } : { part:0, text:"Not marked" } },
+      into: { tab:"Signed in", per:(c)=>({ part:Number(c.students) > 0 ? Number(c.signed_in) / Number(c.students) : 0, text:anOf(c.signed_in, c.students) }) },
+    };
     body = !school ? (err ? null : loading) : (
       <React.Fragment>
+        <div style={{ fontFamily:fontHead, fontSize:18, fontWeight:700, color:UI.ink }}>School view · last {school.days} days</div>
+        <TileGrid>
+          <Tile name="sc-opened" value={Number(flow.opened || 0) + Number(flow.reopened || 0)} label="learning gaps opened" sub={Number(flow.reopened || 0) + " of them reopened"} />
+          <Tile name="sc-ready" value={Number(flow.ready || 0)} label="reached ready to close" />
+          <Tile name="sc-closed" value={Number(flow.closed || 0)} label="closed by teachers" />
+          <Tile name="sc-bank" value={Number(school.bank_short || 0)} label="topics short of practice questions" alert={Number(school.bank_short) > 0} />
+        </TileGrid>
         <Card>
-          <Ttl>School view · last {school.days} days</Ttl>
-          <AnLine label="Learning gaps opened" value={Number(flow.opened || 0) + Number(flow.reopened || 0)} />
-          <AnLine label="Reached Ready to close" value={flow.ready || 0} />
-          <AnLine label="Closed by teachers" value={flow.closed || 0} />
-          <AnLine label="Topics short of practice questions" value={school.bank_short} tone={Number(school.bank_short) > 0 ? "#111111" : null} />
-          {(school.app || []).map(a=><AnLine key={a.role} label={a.role + "s who opened the app"} value={a.people + " · " + a.screen_opens + " screens"} />)}
+          <ChartHead title="Classes" sub="Tap a class to open it" right={<ViewSwitch view={cAs} onChange={setCAs} />} />
+          {cAs === "chart" && <Seg name="class-metric" value={cMetric} onChange={setCMetric} options={["gaps", "exam", "att", "into"].map(k=>[k, CM[k].tab])} />}
+          {cl.length === 0 && <div style={{ fontSize:14, color:"#4A5065", marginTop:8 }}>No class yet.</div>}
+          <div data-an-classes={cAs} style={{ marginTop:8 }}>
+            {cAs === "chart" && cl.map(c=>{ const p = CM[cMetric].per(c); return <BarRow key={c.class + c.section} name={c.class + c.section} label={"Class " + c.class + c.section} text={p.text} part={p.part} dark={!!p.dark} onClick={()=>nav.openClass(c.class, c.section)} />; })}
+            {cAs === "list" && cl.map(c=>(
+              <RowLink key={c.class + c.section} name={c.class + c.section} onClick={()=>nav.openClass(c.class, c.section)}>
+                <span style={{ display:"block", fontSize:14, fontWeight:700 }}>Class {c.class}{c.section} · {c.students} students</span>
+                <span style={{ display:"block", fontSize:12, color:UI.sub, marginTop:2 }}>Signed in {anOf(c.signed_in, c.students)} · present {Number(c.attendance.periods) > 0 ? anOf(c.attendance.present, c.attendance.periods) : "not marked"}</span>
+                <span style={{ display:"block", fontSize:12, color:UI.sub, marginTop:2 }}>Class average {Number(c.exams.max) > 0 ? anOf(c.exams.score, c.exams.max) + " marks" : "no marks yet"} · quizzes {c.quizzes.taken} taken by {tpN(c.quizzes.students, "student")}</span>
+                <span style={{ display:"block", marginTop:6 }}><GapStack g={c.gaps} /></span>
+              </RowLink>))}
+          </div>
         </Card>
-        <Card>
-          <Ttl>AI use</Ttl>
-          {(school.ai || []).length === 0 ? <div style={{ fontSize:14, color:"#4A5065" }}>No AI helper was used in this period.</div>
-            : school.ai.map((a, i)=><AnLine key={i} label={(AN_AI[a.name] || a.name) + " · " + a.role + "s"} value={a.uses + " use" + (Number(a.uses) === 1 ? "" : "s") + " by " + a.people} />)}
+        {(school.app || []).length > 0 && (
+          <TileGrid cols={Math.min(3, school.app.length)}>
+            {school.app.map(a=><Tile small key={a.role} name={"sc-app-" + a.role} value={a.people} label={a.role + "s opened the app"} sub={a.screen_opens + " screens"} />)}
+          </TileGrid>)}
+        <Card style={{ padding:"2px 16px" }}>
+          <Fold name="ai" title="AI use" note={(school.ai || []).reduce((a, x)=>a + Number(x.uses), 0) + " uses"}>
+            {(school.ai || []).length === 0 ? <div style={{ fontSize:14, color:"#4A5065" }}>No AI helper was used in this period.</div>
+              : school.ai.map((a, i)=><AnLine key={i} label={(AN_AI[a.name] || a.name) + " · " + a.role + "s"} value={a.uses + " use" + (Number(a.uses) === 1 ? "" : "s") + " by " + a.people} />)}
+          </Fold>
+          {assistUse && (
+            <Fold name="assist" title="AI paper assistant and old papers" note={assistUse.old_papers.total + " old papers"}>
+              <AnLine label="Old papers uploaded" value={assistUse.old_papers.total + " · " + assistUse.old_papers.read + " read" + (Number(assistUse.old_papers.failed) > 0 ? " · " + assistUse.old_papers.failed + " could not be read" : "")} />
+              {(assistUse.rows || []).length === 0 ? <div style={{ fontSize:14, color:"#4A5065", marginTop:6 }}>No teacher has set a paper or used the assistant in this period.</div>
+                : assistUse.rows.map((r, i)=>(
+                  <AnLine key={i} label={r.name} value={r.requests + " request" + (Number(r.requests) === 1 ? "" : "s") + " · " + r.suggested + " suggested · used " + (Number(r.used_ai) + Number(r.used_old)) + " of " + r.questions_set + " questions set" + (Number(r.used_old) > 0 ? " (" + r.used_old + " from old papers)" : "")} />))}
+            </Fold>)}
         </Card>
-        {assistUse && (
-          <Card>
-            <Ttl>AI paper assistant and old papers</Ttl>
-            <AnLine label="Old papers uploaded" value={assistUse.old_papers.total + " · " + assistUse.old_papers.read + " read" + (Number(assistUse.old_papers.failed) > 0 ? " · " + assistUse.old_papers.failed + " could not be read" : "")} />
-            {(assistUse.rows || []).length === 0 ? <div style={{ fontSize:14, color:"#4A5065", marginTop:6 }}>No teacher has set a paper or used the assistant in this period.</div>
-              : assistUse.rows.map((r, i)=>(
-                <AnLine key={i} label={r.name} value={r.requests + " request" + (Number(r.requests) === 1 ? "" : "s") + " · " + r.suggested + " suggested · used " + (Number(r.used_ai) + Number(r.used_old)) + " of " + r.questions_set + " questions set" + (Number(r.used_old) > 0 ? " (" + r.used_old + " from old papers)" : "")} />))}
-          </Card>)}
-        {cl.map(c=>(
-          <Card key={c.class + c.section}>
-            <button onClick={()=>nav.openClass(c.class, c.section)} style={{ display:"flex", justifyContent:"space-between", width:"100%", minHeight:44, padding:0, border:"none", background:"transparent", cursor:"pointer", fontFamily:font, textAlign:"left", fontSize:14, fontWeight:800, color:"#111111" }}>
-              <span>Class {c.class}{c.section} · {c.students} students</span><span style={{ color:"#0A2463", fontSize:13 }}>Open ›</span></button>
-            <AnLine label="Students who signed in" value={anOf(c.signed_in, c.students)} />
-            <AnLine label="Attendance" value={Number(c.attendance.periods) > 0 ? anOf(c.attendance.present, c.attendance.periods) : "Not marked"} />
-            <AnLine label="Class average in exams" value={Number(c.exams.max) > 0 ? anOf(c.exams.score, c.exams.max) + " marks" : "No marks yet"} />
-            <AnLine label="Practice quizzes" value={c.quizzes.taken + " taken by " + c.quizzes.students + " student" + (Number(c.quizzes.students) === 1 ? "" : "s")} />
-            <div style={{ marginTop:8 }}><AnGapBar g={c.gaps} /></div>
-          </Card>))}
       </React.Fragment>);
   }
-  if (view === "profiles") body = prof ? <TeacherProfile teacherId={prof} onBack={()=>setProf(null)} /> : <TeacherProfileList onOpen={setProf} />;
   if (view === "myprofile") body = <TeacherProfile mine={true} />;
+  const tabs = isPrincipal ? [["teachers", "Teachers"], ["students", "Students"], ["school", "School"]] : [["mine", "My numbers"], ["myprofile", "My profile"], ["students", "Students"]];
   return (
     <div style={{ padding:"16px 16px 90px", display:"flex", flexDirection:"column", gap:12, fontFamily:font }}>
-      <div style={{ fontSize:19, fontWeight:700, fontFamily:fontHead, color:"#111111" }}>Analytics</div>
-      <div style={{ display:"flex", gap:6, flexWrap:"wrap" }}>
-        {isPrincipal ? [tab("teachers", "Teacher analytics"), tab("profiles", "Teacher profiles"), tab("students", "Student analytics"), tab("school", "School")] : [tab("mine", "My numbers"), tab("myprofile", "My profile"), tab("students", "Student analytics")]}
-      </div>
+      {!page && <div style={{ fontSize:24, fontWeight:700, fontFamily:fontHead, color:"#111111", letterSpacing:-0.3 }}>Analytics</div>}
+      {!page && <Seg name="analytics" value={view} onChange={pick} options={tabs} />}
       {err && <DayNote tone="bad">{err}</DayNote>}
-      {body}
+      {page || body}
     </div>);
 }
 

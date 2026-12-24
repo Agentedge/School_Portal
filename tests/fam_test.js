@@ -27,14 +27,28 @@ const kid=(o)=>Object.assign({student_id:'s1',name:'Asha Rao',class:'9',section:
     marks:[{subject:'Mathematics',exam_type:'Class Test',exam_date:'2026-12-01',score:18,max_marks:25},{subject:'English',exam_type:'Class Test',exam_date:'2026-12-01',score:20,max_marks:25}],
     homework:[{homework_id:'h1',title:'Worksheet 3',subject:'Mathematics',due_date:'2026-12-10',status:'Graded',score:8,max_score:10},{homework_id:'h2',title:'Essay',subject:null,due_date:null,status:'Not Submitted',score:null,max_score:null}]})]},error:null}); } };
   let el=await mount(db,'StudentHome'); let t=el.textContent;
-  assert.deepEqual(calls.filter(c=>c!=='family_gaps' && c!=='student_progress' && c!=='family_links' && c!=='mistake_profile'),['family_overview','family_exam_feedback','family_week','family_homework_topics']); assert.ok(calls.includes('mistake_profile'),'the habits card asks for the profile'); assert.ok(calls.includes('family_gaps') && calls.includes('student_progress') && calls.includes('family_links'));
-  for (const x of ['Hi, Asha','Class 9A · Roll no 4 · Adm no 1446','Red House · 10 points earned','90%','present in 36 of 40 periods','3 absent · 2 late · 1 on leave · 6 day(s) marked · last on 8 Dec 2026','75%','Nov 26','Class Test · 1 Dec 2026','38 / 50','Mathematics18 / 25','Worksheet 3','Graded','Mathematics · due 10 Dec 2026 · 8 / 10 marks','Essay','Not Submitted','General','Where to improve','Social Studies · Time zones3 / 5','Class Test 3 · 1 Dec 2026 · Q 1 · Ch 1 Our Earth','Main mistake: Factual error']) assert.ok(t.includes(x),'missing: '+x+'\n'+t);
-  assert.ok(!t.includes('Thanmaya') && !t.includes('report cards') && !t.includes('Other child'),'no sample data, no other child');
+  assert.deepEqual(calls.filter(c=>c!=='family_gaps' && c!=='student_progress' && c!=='family_links' && c!=='mistake_profile'),['family_overview','family_exam_feedback','family_week','family_homework_topics']);
+  const has=(tt,xs)=>{ for (const x of xs) assert.ok(tt.includes(x),'missing: '+x+'\n'+tt); };
+  // Stage 27: three numbers and four sections; Today opens first.
+  has(t,['Hi, Asha','Class 9A · Roll no 4 · Adm no 1446','Red House · 10 points earned','90%present36 of 40 periods','76%Class Testlatest exam','1homework to hand in',
+    'Worksheet 3','Graded','Mathematics · due 10 Dec 2026 · 8 / 10 marks','Essay','Not Submitted','General']);
+  assert.ok(calls.includes('family_gaps') && !calls.includes('student_progress') && !t.includes('Where to improve') && !t.includes('present in 36 of 40 periods'),'the other sections wait for a tap');
+  await click(el,'Marks'); t=el.textContent;
+  has(t,['Class Test · 1 Dec 2026 · 38 / 50','Mathematics18 / 25','Where to improve','Social Studies · Time zones3 / 5','Class Test 3 · 1 Dec 2026 · Q 1 · Ch 1 Our Earth','Main mistake: Factual error']); assert.ok(calls.includes('student_progress'));
+  assert.ok(!t.includes('Other child') && !t.includes('Worksheet 3'),'own record only; one section at a time');
+  await click(el,'More'); t=el.textContent;
+  has(t,['present in 36 of 40 periods','3 absent · 2 late · 1 on leave · 6 day(s) marked · last on 8 Dec 2026','75%','Nov 26']); assert.ok(calls.includes('family_links'));
+  await click(el,'To fix'); t=el.textContent;
+  has(t,['No topic to fix right now.']); assert.ok(calls.includes('mistake_profile'),'the habits card asks for the profile');
+  await click(el,'present'); assert.ok(el.textContent.includes('present in 36 of 40 periods'),'a number tile opens its section');
+  assert.ok(!el.textContent.includes('Thanmaya') && !el.textContent.includes('report cards'),'no sample data');
   console.log('1 ok  student sees own attendance, marks, homework');
   // 2. Parent with two children, second has nothing yet.
   db={ rpc:(n)=>n==='family_exam_feedback' ? Promise.resolve({data:null,error:{message:'feedback down'}}) : Promise.resolve({data:{role:'Parent',children:[kid({}),kid({student_id:'s2',name:'Bala Rao',class:'6',section:'B'})]},error:null}) };
   el=await mount(db,'ParentHome'); t=el.textContent;
-  assert.ok(t.includes('Asha Rao') && t.includes('No attendance has been marked yet') && t.includes('No marks have been entered yet') && t.includes('No homework has been given yet'));
+  assert.ok(t.includes('Asha Rao') && t.includes('No homework has been given yet') && t.includes('–presentnot marked yet') && t.includes('–no exam yet'),t);
+  await click(el,'Marks'); assert.ok(el.textContent.includes('No marks have been entered yet'));
+  await click(el,'More'); assert.ok(el.textContent.includes('No attendance has been marked yet'));
   await click(el,'Bala · 6B'); assert.ok(el.textContent.includes('Bala Rao') && el.textContent.includes('Class 6B'));
   console.log('2 ok  parent switches between children; empty states are honest');
   // 3. Not linked, and error with retry.

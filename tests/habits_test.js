@@ -57,7 +57,7 @@ const qs=[1,2,3].map(i=>({id:'q'+i,text:'Question '+i,hint:null,options:['A','B'
   let db=makeDb({ mistake_profile:()=>profile({}), habit_quiz_start:()=>({available:true,attempt_id:'a9',pass_percent:80,questions:qs}),
     habit_quiz_submit:(a)=>{ submitted=a; return {correct:3,total:3,percent:100,passed:true,pass_percent:80,passes:2,needed:2,status:'ready',review:[]}; } });
   let v=await mount(db,'FamilyHabits',{studentId:'s1',role:'Student',onOpenProfile:()=>{ opened++; }}); let t=v.el.textContent;
-  has(t,['Mistake habits','1 to fix','Mathematics · Sign error','For example: 17 - 5 = 22','Unit Test 1','Unit Test 2','No practice quiz taken yet','Most marks lost to: Sign error (4 questions)','3 exam skills to work on']);
+  has(t,['Mistake habits','1 to fix','Mathematics · Sign error','For example: 17 - 5 = 22','Unit Test 1','Unit Test 2','No practice quiz taken yet','Most marks lost to','Sign error4 questions','3 exam skills to work on']);
   assert.deepEqual(db.calls[0],['mistake_profile',{p_student:'s1'}]);
   assert.equal(v.el.querySelectorAll('[data-habit-exams] > div').length,2,'one square per exam of the subject');
   await click(v.el,'Practise this mistake'); has(v.el.textContent,['Practice quiz','Mathematics · Sign error','Question 1 of 3']);
@@ -85,14 +85,20 @@ const qs=[1,2,3].map(i=>({id:'q'+i,text:'Question '+i,hint:null,options:['A','B'
       habit({id:'h2',code:'CON',meaning:'Wrong concept or method',status:'open',can_decide:true})]}),
     habit_decide:(a)=>{ done.push(a); if(a.p_habit_id==='h2'&&!a.p_reason) return {__err:{message:'No exam has come back clean of this mistake yet. Write why you are closing it',code:'22023'}}; return null; } });
   v=await mount(db,'MistakeProfile',{studentId:'s1',role:'Teacher',onBack:()=>{ backs++; }}); t=v.el.textContent;
-  has(t,['Mistake profile','Asha Rao · Class 9A','4 exams so far, from 20 Mar','Habits','Clean in the last exam','No such mistake in Half Yearly (6 Jan). Waiting for the teacher to confirm.',
-    'Mathematics: mistakes, exam by exam','Class 8 · 2025-26','Class 9 · 2026-27','Annual','Questions that lost marks','3 of 10','Physical Science: mistakes, exam by exam',
-    'Across subjects','Calculation · in 2 subjects','5 questions','Mathematics 4 · Physical Science 1','Concept','Exam skills','Left 2 questions unanswered across the last two exams',
-    'Not attempted: 3 questions in 3 of 3 exams','Long questions (4 marks or more): 9 of 24 marks (38%)','Reasons given for not attempting: Ran out of time (2)']);
+  // Stage 27: three numbers, then one part at a time. Habits opens first.
+  has(t,['Mistake profile','Asha Rao · Class 9A','4 exams so far, from 20 Mar','2habits to fix','4Sign errorquestions, the most','3exam skills to work on',
+    'Habits','Clean in the last exam','No such mistake in Half Yearly (6 Jan). Waiting for the teacher to confirm.']);
+  assert.ok(!t.includes('mistakes, exam by exam') && !t.includes('Across subjects') && !t.includes('Not attempted: 3 questions'),'the other parts wait for a tap');
+  await click(v.el,'By exam');
+  has(v.el.textContent,['Mathematics: mistakes, exam by exam','Class 8 · 2025-26','Class 9 · 2026-27','Annual','Questions that lost marks','3 of 10','Physical Science: mistakes, exam by exam']);
   const grid=v.el.querySelector('[data-mistake-grid="Mathematics"]');
   assert.equal(grid.querySelectorAll('thead th').length,5,'mistake + three exams + all');
   assert.deepEqual([...grid.querySelectorAll('tbody tr')[0].querySelectorAll('td')].map(c=>c.textContent),['Sign errorHabit','1','2','1','4']);
   assert.deepEqual([...grid.querySelectorAll('tbody tr')[1].querySelectorAll('td')].map(c=>c.textContent),['Wrong concept or method','·','1','·','1']);
+  await click(v.el,'Across'); has(v.el.textContent,['Across subjects','Calculation · in 2 subjects','5 questions','Mathematics 4 · Physical Science 1','Concept']);
+  await click(v.el,'Exam skills'); has(v.el.textContent,['Exam skills','Left 2 questions unanswered across the last two exams',
+    'Not attempted: 3 questions in 3 of 3 exams','Long questions (4 marks or more): 9 of 24 marks (38%)','Reasons given for not attempting: Ran out of time (2)']);
+  await click(v.el,'Habits');
   await click(v.el,'Confirm it is fixed'); await click(v.el,'Close the habit now');
   assert.deepEqual(done[0],{p_habit_id:'h1',p_action:'close',p_reason:null}); assert.equal(v.toasts[0],'Habit closed');
   await click(v.el,'Keep open'); await type(v.el.querySelector('input'),'One clean test is not enough'); await click(v.el,'Keep it open');
@@ -142,20 +148,24 @@ const qs=[1,2,3].map(i=>({id:'q'+i,text:'Question '+i,hint:null,options:['A','B'
     habit_decide:(a)=>{ hdone.push(a); return null; } });
   v=await mount(db,'GapsTab',{assignment:{class:'9',section:'A'},role:'Teacher'}); t=v.el.textContent;
   assert.deepEqual(db.calls.map(c=>c[0]),['gaps_class','habits_class','reteach_plan']);
-  has(t,['Topic gaps · 1','Mistake habits · 2','How to re-teach · 2','Re-tests. A closed gap is tested once more 3 weeks later. 1 due and not taken','1 not passed and open again.']);
+  has(t,['Topics · 1','Habits · 2','Re-teach · 2','Re-tests · 1 due and not taken']);
   assert.ok(!t.includes('Sign error'),'habits are on their own view');
-  await click(v.el,'Closed'); has(v.el.textContent,['Re-test due since 31 Dec 2026. The student has not taken it.']);
-  await click(v.el,'To practise'); has(v.el.textContent,['Open again: the re-test on 21 Dec 2026 was not passed (40%).']);
-  await click(v.el,'Mistake habits'); t=v.el.textContent;
-  has(t,['4 · Asha Rao','Mathematics · Sign error','Clean in the last exam','From Class 8 · 2025-26','Practice is not available yet for this mistake. AgentEdge has been told.',
-    'Exam skills to work on','7 · Dev','Left 2 questions unanswered across the last two exams']);
-  assert.ok(!t.includes('Learning gaps here yet') && !t.includes('Bala K'),'the gap list is hidden on this view');
+  await click(v.el,'Re-tests'); has(v.el.textContent,['1Due, not taken','1Not passed','A closed gap is tested once more 3 weeks later.']);
+  await click(v.el,'Closed'); await click(v.el,'Division algorithm'); await click(v.el,'4 · Asha Rao'); has(v.el.textContent,['Re-test due since 31 Dec 2026. The student has not taken it.']);
+  await click(v.el,'To practise'); await click(v.el,'Division algorithm'); await click(v.el,'5 · Bala K'); has(v.el.textContent,['Open again: the re-test on 21 Dec 2026 was not passed (40%).']);
+  await click(v.el,'Habits'); t=v.el.textContent;
+  has(t,['1To confirm','1To practise','4 · Asha Rao','Mathematics · Sign error','Clean in the last exam','Exam skills to work on','7 · Dev','Left 2 questions unanswered across the last two exams · and 2 more']);
+  assert.ok(!t.includes('Learning gaps here yet') && !t.includes('Bala K') && !t.includes('Chitra'),'the gap list is hidden on this view; the habit waiting for her comes first');
   assert.equal([...v.el.querySelectorAll('button')].filter(b=>b.textContent==='Confirm it is fixed').length,1,'only where she can decide and an exam came back clean');
   await click(v.el,'Confirm it is fixed'); await click(v.el,'Close the habit now');
   assert.deepEqual(hdone[0],{p_habit_id:'h1',p_action:'close',p_reason:null}); assert.equal(v.toasts[0],'Habit closed for Asha Rao');
-  await click(v.el,'How to re-teach'); t=v.el.textContent;
-  has(t,['Zeros of a polynomial','Mathematics · Ch 2 · 12 of 30 students · not taught again since the mistakes','Sign error · 9 students','1. Say each sign aloud as it moves across the equals sign.','2. Box the sign before calculating.',
-    'Wrong concept or method · 3 students','Degree of a polynomial','taught again on 18 Dec','The steps are suggestions from AgentEdge']);
+  await click(v.el,'To practise'); await click(v.el,'Chitra');
+  has(v.el.textContent,['From Class 8 · 2025-26','Practice is not available yet for this mistake. AgentEdge has been told.']);
+  await click(v.el,'Re-teach'); t=v.el.textContent;
+  has(t,['Zeros of a polynomial12 of 30 students','Mathematics · Ch 2 · not taught again since the mistakes','Degree of a polynomial','taught again on 18 Dec','The steps are suggestions from AgentEdge']);
+  assert.ok(!t.includes('Say each sign aloud'),'the steps open with the topic');
+  await click(v.el,'Zeros of a polynomial');
+  has(v.el.textContent,['Sign error · 9 students','1. Say each sign aloud as it moves across the equals sign.','2. Box the sign before calculating.','Wrong concept or method · 3 students']);
   console.log('5 ok  teacher: gaps with re-test lines, habits with confirm, exam skills, how to re-teach with the class counts');
   process.exit(0);
 })().catch(e=>{ console.error('FAILED',e); process.exit(1); });

@@ -100,8 +100,16 @@ const period=(o)=>Object.assign({period:2,class:'9',section:'B',subject_id:'soc'
   await a.click('Teachers'); t=a.el.textContent; assert.ok(t.includes('Mathematics') && t.includes('No teacher') && t.includes('Change this in Staff'));
   await a.click('Exams'); t=a.el.textContent; assert.ok(t.includes('class average 69%') && t.includes('TEST paper') && t.includes('4 of 5 (80%) sheets marked'),t.slice(0,900));
   await a.click('Students 5'); await a.click('TEST Student One'); t=a.el.textContent; assert.deepEqual(a.crashed(),[]);
-  assert.ok(t.includes('Class 9-T · Roll 1 · Red House') && t.includes('Student login: TEST01') && t.includes('never signed in') && t.includes('Strength map') && t.includes('2 topics tested · 1 strong or fixed · 1 to fix')
-    && t.includes('10 of 16 (63%)') && t.includes('class average 69%') && t.includes('To practise') && t.includes('practice questions for this topic are not ready yet'),t.slice(0,1200));
+  // Stage 27: numbers and one chart first, then one tab at a time.
+  assert.ok(t.includes('Class 9-T · Roll 1 · Red House') && t.includes('63%in exams10 of 16 marks') && t.includes('1topic to fix') && t.includes('Class Test · class average 69%')
+    && t.includes('FIX THESE FIRST') && t.includes('Degree of a polynomial') && t.includes('No quiz taken yet') && !t.includes('Student login') && !t.includes('Strength map'),t.slice(0,1200));
+  await a.click('Degree of a polynomial'); t=a.el.textContent; assert.deepEqual(a.crashed(),[]);
+  assert.ok(t.includes('To practise') && t.includes('Mistake: Concept not understood') && t.includes('practice questions for this topic are not ready yet'),t.slice(0,1200));
+  await a.click('Exams',true); t=a.el.textContent; assert.deepEqual(a.crashed(),[]);
+  assert.ok(t.includes('10 of 16 (63%)') && t.includes('class average 69%') && t.includes('Strength map') && t.includes('2 topics tested · 1 strong or fixed · 1 to fix'),t.slice(0,1200));
+  await a.click('Mistakes',true); assert.ok(a.el.textContent.includes('No exam has been marked question by question yet')); assert.deepEqual(a.crashed(),[]);
+  await a.click('Record',true); t=a.el.textContent; assert.deepEqual(a.crashed(),[]);
+  assert.ok(t.includes('Student login: TEST01') && t.includes('never signed in') && t.includes('Parent: TEST Parent') && t.includes('No homework has been set'),t.slice(0,1200));
   await a.click('← Class'); assert.ok(a.el.textContent.includes('Class teacher: Ms Rao'));
   await a.click('← All classes'); assert.ok(a.el.textContent.includes('School tools'));
   // school tools: the principal gets no Marks, Attendance or Homework entry tabs
