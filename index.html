@@ -6681,6 +6681,7 @@ function GapsTab({ assignment, role, showToast }) {
   const [hFilter, setHFilter]     = useState("");
   const [hKind, setHKind]         = useState("");
   const [openRt, setOpenRt]       = useState("");
+  const [openSkill, setOpenSkill] = useState("");
   const gaps = (data && data.gaps) || [], needed = Number(data && data.passes_needed) || 2;
   const hl = (habits && habits.habits) || [], skills = (habits && habits.skills) || [], topics = (plan && plan.topics) || [];
   const liveHabits = hl.filter(h=>h.status !== "closed").length, rs = (data && data.retest_summary) || null;
@@ -6821,7 +6822,7 @@ function GapsTab({ assignment, role, showToast }) {
         <Card>
           <ChartHead title={GAP_STATUS[shown].label + (as === "chart" ? ", by topic" : ", by student")} sub={as === "chart" ? "Tap a topic for its students" : "Tap a student for the detail"} right={<ViewSwitch view={as} onChange={(v)=>{ setAs(v); setOpenGap(""); }} />} />
           {count(shown) === 0 && <div style={{ fontSize:13, color:"#4A5065", padding:"6px 0" }}>None in this list.</div>}
-          {as === "chart" && groups.map(t=>{
+          {as === "chart" && <ShowMore key={shown} items={groups} first={6} label={"Show all " + groups.length + " topics"} render={t=>{
             const on = openTopic === t.key, nrt = t.items.filter(g=>g.reteach && !Number(g.reteach.times)).length, rt = t.items.filter(g=>g.reteach && Number(g.reteach.times)).length, tm = topMistake(t.items);
             return (
               <div key={t.key} data-gap-topic={t.key}>
@@ -6835,7 +6836,7 @@ function GapsTab({ assignment, role, showToast }) {
                     {t.items.map(g=>gapRow(g, false, false))}
                   </div>)}
               </div>);
-          })}
+          }} />}
           {as === "list" && <ShowMore key={shown} items={gaps.filter(g=>g.status === shown)} first={8} render={g=>gapRow(g, true, false)} />}
         </Card>)}
       {view === "gaps" && readyGaps.length > 0 && (
@@ -6905,11 +6906,18 @@ function GapsTab({ assignment, role, showToast }) {
       {view === "habits" && skills.length > 0 && (
         <Card>
           <ChartHead title="Exam skills to work on" sub="Unanswered or unfinished in both of the last two exams" />
-          <ShowMore items={skills} first={4} render={x=>(
-            <div key={x.student_id} data-skill-student={x.student_id} style={{ padding:"8px 0", borderTop:"1px solid #EEF3FF" }}>
-              <button onClick={()=>nav.openStudent(x.student_id)} style={{ minHeight:44, padding:0, border:"none", background:"none", cursor:"pointer", fontFamily:font, fontSize:14, fontWeight:800, color:UI.navy, textAlign:"left", textDecoration:"underline" }}>{x.roll_number ? x.roll_number + " · " : ""}{x.name}</button>
-              {skillFlags(x.skills).map(f=><div key={f.key} style={{ fontSize:13, color:"#111111", marginTop:2 }}>{f.text}. <span style={{ color:"#4A5065" }}>{f.advice}</span></div>)}
-            </div>)} />
+          <ShowMore items={skills} first={5} render={x=>{ const fl = skillFlags(x.skills), on = openSkill === x.student_id; return (
+            <div key={x.student_id} data-skill-student={x.student_id}>
+              <RowLink open={on} onClick={()=>setOpenSkill(on ? "" : x.student_id)}>
+                <span style={{ display:"block", fontSize:14, fontWeight:800 }}>{x.roll_number ? x.roll_number + " · " : ""}{x.name}</span>
+                <span style={{ display:"block", fontSize:12, color:UI.sub, marginTop:2 }}>{fl.length === 0 ? "Nothing to work on" : fl[0].text + (fl.length > 1 ? " · and " + (fl.length - 1) + " more" : "")}</span>
+              </RowLink>
+              {on && (
+                <div style={{ background:UI.pale, borderRadius:12, padding:12, marginBottom:10 }}>
+                  {fl.map(f=><div key={f.key} style={{ fontSize:13, color:"#111111", marginBottom:6 }}><b>{f.text}.</b> <span style={{ color:"#374151" }}>{f.advice}</span></div>)}
+                  <button data-open-student={x.student_id} onClick={()=>nav.openStudent(x.student_id)} style={{ minHeight:44, padding:"8px 12px", borderRadius:10, border:"1.5px solid " + UI.navy, background:UI.navy, color:"white", fontWeight:800, fontSize:13, cursor:"pointer", fontFamily:font }}>Open the student page</button>
+                </div>)}
+            </div>); }} />
         </Card>)}
 
       {view === "reteach" && (
@@ -9030,14 +9038,14 @@ function AnDayChart({ title, values, color="#0A2463" }) {
   return (
     <div style={{ marginTop:10 }}>
       <div style={{ fontSize:13, fontWeight:800, color:"#111111", marginBottom:4 }}>{title}</div>
-      <svg viewBox={"0 0 " + Math.max(1, values.length) * w + " 74"} style={{ width:"100%", maxHeight:120 }} role="img" aria-label={title}>
+      <svg viewBox={"0 0 " + Math.max(1, values.length) * w + " 84"} style={{ width:"100%", maxHeight:130 }} role="img" aria-label={title}>
         {values.map((v, i)=>{
           const h = Math.round(44 * Number(v.n) / max);
           return (
             <g key={i}>
-              <rect x={i * w + 4} y={50 - h} width={w - 8} height={Math.max(h, 1)} rx="2" fill={Number(v.n) > 0 ? color : "#D6DEF5"} />
-              <text x={i * w + w / 2} y={50 - h - 3} fontSize="8" textAnchor="middle" fill="#111111">{Number(v.n) > 0 ? v.n : ""}</text>
-              <text x={i * w + w / 2} y="64" fontSize="8" textAnchor="middle" fill="#4A5065">{v.label}</text>
+              <rect x={i * w + 4} y={60 - h} width={w - 8} height={Math.max(h, 1)} rx="2" fill={Number(v.n) > 0 ? color : "#D6DEF5"} />
+              <text x={i * w + w / 2} y={60 - h - 3} fontSize="8" textAnchor="middle" fill="#111111">{Number(v.n) > 0 ? v.n : ""}</text>
+              <text x={i * w + w / 2} y="74" fontSize="8" textAnchor="middle" fill="#4A5065">{v.label}</text>
             </g>);
         })}
       </svg>
@@ -9365,6 +9373,9 @@ function AnalyticsScreen({ role, assignments=[] }) {
         if (Number(r.rec_to_review) > 0) nudge.push([r, r.rec_to_review + " recording(s) waiting for her review"]);
         if (r.has_login && Number(r.timetable_slots) === 0 && Number(r.subject_lines) > 0) nudge.push([r, "has not set her timetable, so attendance has no target"]);
       });
+      // One row per teacher, with every reason on it.
+      const talk = [];
+      nudge.forEach(n=>{ let x = talk.find(y=>y.r.teacher_id === n[0].teacher_id); if (!x) { x = { r:n[0], why:[] }; talk.push(x); } x.why.push(n[1]); });
       const series = (teach.series || []).slice(-14);
       // The four numbers on top. Tapping one shows it teacher by teacher.
       const M = {
@@ -9396,10 +9407,14 @@ function AnalyticsScreen({ role, assignments=[] }) {
                 </RowLink>); })}
             </div>
           </Card>
-          <Card style={nudge.length ? { border:"2px solid " + UI.ink } : {}}>
-            <div style={{ display:"flex", alignItems:"center", gap:8, fontFamily:fontHead, fontSize:18, fontWeight:700, color:UI.ink, marginBottom:4 }}>{nudge.length > 0 && <Ic n="warn" s={20} w={2.2} />}Who to talk to · {nudge.length}</div>
-            {nudge.length === 0 ? <div style={{ fontSize:14, color:"#0A2463", fontWeight:700 }}>Nobody needs a reminder in this period.</div>
-              : <ShowMore items={nudge} first={4} render={(n, i)=><RowLink key={i} onClick={()=>setProf(n[0].teacher_id)}>{two(n[0].name, n[1])}</RowLink>} />}
+          <Card style={talk.length ? { border:"2px solid " + UI.ink } : {}}>
+            <div style={{ display:"flex", alignItems:"center", gap:8, fontFamily:fontHead, fontSize:18, fontWeight:700, color:UI.ink, marginBottom:4 }}>{talk.length > 0 && <Ic n="warn" s={20} w={2.2} />}Who to talk to · {talk.length}</div>
+            {talk.length === 0 ? <div style={{ fontSize:14, color:"#0A2463", fontWeight:700 }}>Nobody needs a reminder in this period.</div>
+              : <ShowMore items={talk} first={4} render={x=>(
+                  <RowLink key={x.r.teacher_id} name={"talk-" + x.r.teacher_id} onClick={()=>setProf(x.r.teacher_id)}>
+                    <span style={{ display:"block", fontSize:14, fontWeight:700 }}>{x.r.name}</span>
+                    {x.why.map((w, i)=><span key={i} style={{ display:"block", fontSize:13, color:UI.body, marginTop:2 }}>{w}</span>)}
+                  </RowLink>)} />}
           </Card>
           <TileGrid cols={3}>
             <Tile small name="an-hw" value={sum(r=>r.homework)} label="homework given" />
@@ -9448,8 +9463,8 @@ function AnalyticsScreen({ role, assignments=[] }) {
               <ChartHead title={cur.title} sub="By student, in roll order. Tap a student." right={<ViewSwitch view={sAs} onChange={setSAs} />} />
               {list.length === 0 && <div style={{ fontSize:14, color:"#4A5065" }}>No student in this class.</div>}
               <div data-an-students={sAs}>
-                {sAs === "chart" && list.map(x=>{ const p = cur.per(x); return <BarRow key={x.student_id} name={x.student_id} label={who(x)} text={p.text} part={p.part} dark={!!p.dark} onClick={()=>nav.openStudent(x.student_id)} />; })}
-                {sAs === "list" && list.map(x=>{
+                {sAs === "chart" && <ShowMore items={list} first={10} label={"Show all " + list.length + " students"} render={x=>{ const p = cur.per(x); return <BarRow key={x.student_id} name={x.student_id} label={who(x)} text={p.text} part={p.part} dark={!!p.dark} onClick={()=>nav.openStudent(x.student_id)} />; }} />}
+                {sAs === "list" && <ShowMore items={list} first={10} label={"Show all " + list.length + " students"} render={x=>{
                   const g = x.gaps || {}, live = liveOf(x);
                   return (
                     <RowLink key={x.student_id} name={x.student_id} onClick={()=>nav.openStudent(x.student_id)}>
@@ -9464,7 +9479,7 @@ function AnalyticsScreen({ role, assignments=[] }) {
                         {Number(x.quizzes.taken) > 0 ? "Quizzes " + x.quizzes.taken + " taken, " + x.quizzes.passed + " passed, last " + anAgo(x.quizzes.last) : live > 0 ? "No quiz taken yet" : "No quiz"} · {x.last_sign_in ? "app on " + tpN(x.app.days, "day") + " · AI tutor " + x.app.tutor : "Never signed in"}
                       </span>
                     </RowLink>);
-                })}
+                }} />}
               </div>
             </Card>
             {topics.length > 0 && (

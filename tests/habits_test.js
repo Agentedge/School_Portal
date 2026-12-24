@@ -154,7 +154,7 @@ const qs=[1,2,3].map(i=>({id:'q'+i,text:'Question '+i,hint:null,options:['A','B'
   await click(v.el,'Closed'); await click(v.el,'Division algorithm'); await click(v.el,'4 · Asha Rao'); has(v.el.textContent,['Re-test due since 31 Dec 2026. The student has not taken it.']);
   await click(v.el,'To practise'); await click(v.el,'Division algorithm'); await click(v.el,'5 · Bala K'); has(v.el.textContent,['Open again: the re-test on 21 Dec 2026 was not passed (40%).']);
   await click(v.el,'Habits'); t=v.el.textContent;
-  has(t,['1To confirm','1To practise','4 · Asha Rao','Mathematics · Sign error','Clean in the last exam','Exam skills to work on','7 · Dev','Left 2 questions unanswered across the last two exams']);
+  has(t,['1To confirm','1To practise','4 · Asha Rao','Mathematics · Sign error','Clean in the last exam','Exam skills to work on','7 · Dev','Left 2 questions unanswered across the last two exams · and 2 more']);
   assert.ok(!t.includes('Learning gaps here yet') && !t.includes('Bala K') && !t.includes('Chitra'),'the gap list is hidden on this view; the habit waiting for her comes first');
   assert.equal([...v.el.querySelectorAll('button')].filter(b=>b.textContent==='Confirm it is fixed').length,1,'only where she can decide and an exam came back clean');
   await click(v.el,'Confirm it is fixed'); await click(v.el,'Close the habit now');

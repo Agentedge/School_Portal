@@ -44,9 +44,9 @@ const T=(o)=>Object.assign({teacher_id:'t1',name:'Akash Babu',has_login:true,las
   assert.equal(tile(v.el,'an-sheets'),'67%answer sheets marked30 of 45 sheets');
   assert.equal(tile(v.el,'an-wait'),'2gaps waiting for teachersready to close');
   has(t,['Attendance periods marked','By teacher, in name order. This is not a ranking.','Attendance periods marked, by day','Akash Babu15 of 20','Manjula0 · no timetable','Sujatha4 · no timetable',
-    'Who to talk to · 6','Akash Babu2 learning gaps ready to close, waiting for her','Akash Babu1 recording(s) waiting for her review','Manjulahas no login yet','Sujathadid not open the app in these 7 days (last sign-in never)','Show all 6']);
-  assert.ok(!t.includes('15 answer sheet(s) not marked yet'),'a long list shows its first four');
-  await click(v.el,'Show all 6'); has(v.el.textContent,['Sujatha15 answer sheet(s) not marked yet','Sujathahas not set her timetable']);
+    'Who to talk to · 3','Akash Babu2 learning gaps ready to close, waiting for her1 recording(s) waiting for her review','Manjulahas no login yet',
+    'Sujathadid not open the app in these 7 days (last sign-in never)15 answer sheet(s) not marked yethas not set her timetable, so attendance has no target']);
+  assert.equal(v.el.querySelectorAll('[data-row^="talk-"]').length,3,'one row per teacher, every reason on it');
   assert.equal(v.el.querySelectorAll('svg rect').length,3,'one day chart, three days');
   await tap(v.el,'[data-tile="an-open"]'); t=v.el.textContent;
   has(t,['Days the app was opened','Teachers who opened the app, by day','Akash Babu5 of 7 days','Manjulano login yet','Sujatha0 of 7 days']);
