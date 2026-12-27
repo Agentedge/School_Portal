@@ -22,6 +22,7 @@ waiting line that points at its topics. Links to Class 10 can be made at once wh
 
 - `python3 check_map.py` checks every file (codes exist, right order, path exists, no loops, no repeats) and counts.
 - `python3 check_map.py before <class> "<subject>" <topic> ...` lists the earlier mistakes on the route to these topics.
+- `python3 check_map.py after <class> "<subject>" <topic> ...` lists the later topics, up to four steps on, with their mistakes.
 - `python3 check_map.py waiting` lists the waiting lines and says which can now be filled in.
 
 Nothing here is in the database. Loading it needs a new table and the owner's yes.

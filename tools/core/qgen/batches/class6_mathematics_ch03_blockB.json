@@ -1,0 +1,1342 @@
+{
+ "class": 6,
+ "subject": "Mathematics",
+ "chapter_no": 3,
+ "chapter_name": "Playing with Numbers",
+ "source": "SCERT Telangana, Mathematics Class VI, English medium, 2025-26 edition, Chapter 3 Playing with Numbers, pp. 38-47 (sections 3.6 to 3.9, Exercises 3.4 to 3.7) and the summary on pp. 47-48",
+ "block": "B - HCF, LCM, how they are related, and tests for 4, 8 and 11",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "3.6",
+   "seq": 6,
+   "facts_from": "pp. 38-40, 48",
+   "name": "Highest common factor (HCF)",
+   "mistakes": [
+    {
+     "code": "NUM-PLAY6-HCF-LCM",
+     "short": "CON",
+     "text": "Finds the LCM, or multiplies the numbers, when the HCF is asked"
+    },
+    {
+     "code": "NUM-PLAY6-HCF-LOW",
+     "short": "STEP",
+     "text": "Stops at a common factor that is not the highest, instead of taking every common prime factor"
+    },
+    {
+     "code": "NUM-PLAY6-HCF-ZERO",
+     "short": "CON",
+     "text": "Says that the HCF is 0 when the numbers have no common prime factor, instead of 1"
+    },
+    {
+     "code": "NUM-PLAY6-HCF-NOTALL",
+     "short": "CON",
+     "text": "Takes a factor of only one or some of the numbers, instead of a factor of all of them"
+    },
+    {
+     "code": "NUM-PLAY6-HCF-DIVN",
+     "short": "STEP",
+     "text": "Reads off the wrong number in the division method: a quotient, the last remainder 0 or an earlier divisor, instead of the last divisor"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the HCF of 16 and 24?",
+     "hint": "Write the factors of both. Which is the highest in both lists?",
+     "check": "gcd(16, 24) == 8 and lcm(16, 24) == 48",
+     "opts": [
+      [
+       "8",
+       null
+      ],
+      [
+       "4",
+       "NUM-PLAY6-HCF-LOW"
+      ],
+      [
+       "16",
+       "NUM-PLAY6-HCF-NOTALL"
+      ],
+      [
+       "48",
+       "NUM-PLAY6-HCF-LCM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the HCF of two numbers?",
+     "hint": "H stands for highest, and F for factor.",
+     "opts": [
+      [
+       "The biggest number that divides one of them exactly",
+       "NUM-PLAY6-HCF-NOTALL"
+      ],
+      [
+       "Any number that divides both exactly",
+       "NUM-PLAY6-HCF-LOW"
+      ],
+      [
+       "The smallest number that both divide exactly",
+       "NUM-PLAY6-HCF-LCM"
+      ],
+      [
+       "The biggest number that divides both exactly",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the HCF of 4 and 15?",
+     "hint": "Which number is a factor of every number?",
+     "check": "gcd(4, 15) == 1 and 4*15 == 60",
+     "opts": [
+      [
+       "1",
+       null
+      ],
+      [
+       "0",
+       "NUM-PLAY6-HCF-ZERO"
+      ],
+      [
+       "4",
+       "NUM-PLAY6-HCF-NOTALL"
+      ],
+      [
+       "60",
+       "NUM-PLAY6-HCF-LCM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Gopi finds the HCF of 36 and 84. He divides 84 by 36 and gets quotient 2 and remainder 12. Then he divides 36 by 12 and gets quotient 3 and remainder 0. What is the HCF?",
+     "hint": "It is the number you divide by when the remainder becomes 0.",
+     "check": "84 == 36*2 + 12 and 36 == 12*3 and gcd(36, 84) == 12",
+     "opts": [
+      [
+       "0",
+       "NUM-PLAY6-HCF-DIVN"
+      ],
+      [
+       "3",
+       "NUM-PLAY6-HCF-DIVN"
+      ],
+      [
+       "36",
+       "NUM-PLAY6-HCF-DIVN"
+      ],
+      [
+       "12",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "30 = 2 × 3 × 5 and 42 = 2 × 3 × 7. What is the HCF of 30 and 42?",
+     "hint": "Multiply only the primes that are in both.",
+     "check": "gcd(30, 42) == 6 and lcm(30, 42) == 210 and 5*7 == 35",
+     "opts": [
+      [
+       "6",
+       null
+      ],
+      [
+       "2",
+       "NUM-PLAY6-HCF-LOW"
+      ],
+      [
+       "35",
+       "NUM-PLAY6-HCF-NOTALL"
+      ],
+      [
+       "210",
+       "NUM-PLAY6-HCF-LCM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the HCF of 28, 42 and 70?",
+     "hint": "The number must divide all three.",
+     "check": "gcd(gcd(28, 42), 70) == 14 and lcm(lcm(28, 42), 70) == 420",
+     "opts": [
+      [
+       "14",
+       null
+      ],
+      [
+       "7",
+       "NUM-PLAY6-HCF-LOW"
+      ],
+      [
+       "28",
+       "NUM-PLAY6-HCF-NOTALL"
+      ],
+      [
+       "420",
+       "NUM-PLAY6-HCF-LCM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Three ropes are 18 m, 24 m and 42 m long. They are cut into pieces of the same length, with nothing left over. What is the greatest length each piece can have?",
+     "hint": "The length of a piece must divide 18, 24 and 42 exactly.",
+     "check": "gcd(gcd(18, 24), 42) == 6 and lcm(lcm(18, 24), 42) == 504",
+     "opts": [
+      [
+       "3 m",
+       "NUM-PLAY6-HCF-LOW"
+      ],
+      [
+       "18 m",
+       "NUM-PLAY6-HCF-NOTALL"
+      ],
+      [
+       "6 m",
+       null
+      ],
+      [
+       "504 m",
+       "NUM-PLAY6-HCF-LCM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Look at pairs of numbers that come one after the other, such as 8 and 9, or 35 and 36. What is the HCF of every such pair?",
+     "hint": "Find the common factors of 8 and 9.",
+     "check": "all(gcd(n, n + 1) == 1 for n in range(1, 200))",
+     "opts": [
+      [
+       "Always 1",
+       null
+      ],
+      [
+       "The smaller number",
+       "NUM-PLAY6-HCF-NOTALL"
+      ],
+      [
+       "Always 0",
+       "NUM-PLAY6-HCF-ZERO"
+      ],
+      [
+       "The product of the two",
+       "NUM-PLAY6-HCF-LCM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the HCF of 17 and 68?",
+     "hint": "Does 17 divide 68 exactly?",
+     "check": "gcd(17, 68) == 17 and 68 // 17 == 4",
+     "opts": [
+      [
+       "17",
+       null
+      ],
+      [
+       "1",
+       "NUM-PLAY6-HCF-LOW"
+      ],
+      [
+       "4",
+       "NUM-PLAY6-HCF-DIVN"
+      ],
+      [
+       "68",
+       "NUM-PLAY6-HCF-LCM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A teacher shares 50 pens and 65 pencils equally among some children. In the end 2 pens and 5 pencils are left over. What is the greatest number of children there can be?",
+     "hint": "How many pens and how many pencils were really given out?",
+     "check": "gcd(50 - 2, 65 - 5) == 12 and lcm(48, 60) == 240 and 48 % 24 == 0 and 60 % 24 != 0",
+     "opts": [
+      [
+       "12",
+       null
+      ],
+      [
+       "6",
+       "NUM-PLAY6-HCF-LOW"
+      ],
+      [
+       "24",
+       "NUM-PLAY6-HCF-NOTALL"
+      ],
+      [
+       "240",
+       "NUM-PLAY6-HCF-LCM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Arun writes 24 = 2 × 2 × 2 × 3 and 36 = 2 × 2 × 3 × 3. He says that the HCF is 2 × 3 = 6. What is the best reply?",
+     "hint": "Can a bigger number divide both 24 and 36?",
+     "check": "gcd(24, 36) == 12 and 2*2*3 == 12 and lcm(24, 36) == 72",
+     "opts": [
+      [
+       "He is right, as 6 divides both numbers exactly",
+       "NUM-PLAY6-HCF-LOW"
+      ],
+      [
+       "2 is common two times, so the HCF is 2 × 2 × 3 = 12",
+       null
+      ],
+      [
+       "24 has 2 three times, so the HCF is 2 × 2 × 2 × 3 = 24",
+       "NUM-PLAY6-HCF-NOTALL"
+      ],
+      [
+       "He must use all the primes, so the HCF is 2 × 2 × 2 × 3 × 3 = 72",
+       "NUM-PLAY6-HCF-LCM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The HCF of 36 and another number is 12. The other number is between 50 and 80. What is it?",
+     "hint": "It must be a multiple of 12. Then check the HCF.",
+     "check": "[n for n in range(51, 80) if gcd(36, n) == 12] == [60]",
+     "opts": [
+      [
+       "54",
+       "NUM-PLAY6-HCF-NOTALL"
+      ],
+      [
+       "60",
+       null
+      ],
+      [
+       "66",
+       "NUM-PLAY6-HCF-NOTALL"
+      ],
+      [
+       "72",
+       "NUM-PLAY6-HCF-LOW"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "3.7",
+   "seq": 7,
+   "facts_from": "pp. 40-42, 48",
+   "name": "Least common multiple (LCM)",
+   "mistakes": [
+    {
+     "code": "NUM-PLAY6-LCM-HCF",
+     "short": "CON",
+     "text": "Finds the HCF or common factors when the LCM or common multiples are asked"
+    },
+    {
+     "code": "NUM-PLAY6-LCM-PROD",
+     "short": "CON",
+     "text": "Always multiplies the numbers to get the LCM, even when they have a common factor"
+    },
+    {
+     "code": "NUM-PLAY6-LCM-PART",
+     "short": "CON",
+     "text": "Gives a multiple of only one or some of the numbers, instead of a multiple of all of them"
+    },
+    {
+     "code": "NUM-PLAY6-LCM-BIG",
+     "short": "STEP",
+     "text": "Stops at a common multiple that is not the least, without looking for a smaller one"
+    },
+    {
+     "code": "NUM-PLAY6-LCM-LAST",
+     "short": "STEP",
+     "text": "Finds the LCM but goes wrong at the last step of the problem: forgets to add or subtract the remainder or the starting day, or does the opposite"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the LCM of 6 and 8?",
+     "hint": "Write the multiples of 8. Which is the first that 6 divides?",
+     "check": "lcm(6, 8) == 24 and gcd(6, 8) == 2",
+     "opts": [
+      [
+       "24",
+       null
+      ],
+      [
+       "2",
+       "NUM-PLAY6-LCM-HCF"
+      ],
+      [
+       "8",
+       "NUM-PLAY6-LCM-PART"
+      ],
+      [
+       "48",
+       "NUM-PLAY6-LCM-PROD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the LCM of two numbers?",
+     "hint": "L stands for least, and M for multiple.",
+     "opts": [
+      [
+       "The biggest number that is a factor of both",
+       "NUM-PLAY6-LCM-HCF"
+      ],
+      [
+       "The smallest number that is a multiple of both",
+       null
+      ],
+      [
+       "The number we get when we multiply the two",
+       "NUM-PLAY6-LCM-PROD"
+      ],
+      [
+       "The smallest number that is a multiple of one of them",
+       "NUM-PLAY6-LCM-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which list has only common multiples of 12 and 18?",
+     "hint": "Every number in the list must be in both tables.",
+     "check": "all(n % 12 == 0 and n % 18 == 0 for n in (36, 72, 108)) and 24 % 18 != 0 and 54 % 12 != 0",
+     "opts": [
+      [
+       "12, 24, 36",
+       "NUM-PLAY6-LCM-PART"
+      ],
+      [
+       "36, 72, 108",
+       null
+      ],
+      [
+       "18, 36, 54",
+       "NUM-PLAY6-LCM-PART"
+      ],
+      [
+       "2, 3, 6",
+       "NUM-PLAY6-LCM-HCF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the LCM of 4, 12 and 24?",
+     "hint": "Is 24 a multiple of 4 and of 12?",
+     "check": "lcm(lcm(4, 12), 24) == 24 and 4*12*24 == 1152",
+     "opts": [
+      [
+       "4",
+       "NUM-PLAY6-LCM-HCF"
+      ],
+      [
+       "48",
+       "NUM-PLAY6-LCM-BIG"
+      ],
+      [
+       "1152",
+       "NUM-PLAY6-LCM-PROD"
+      ],
+      [
+       "24",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Two bells ring together. After that, one rings every 6 minutes and the other every 10 minutes. After how many minutes will they next ring together?",
+     "hint": "Write the times at which each bell rings.",
+     "check": "lcm(6, 10) == 30 and gcd(6, 10) == 2",
+     "opts": [
+      [
+       "2 minutes",
+       "NUM-PLAY6-LCM-HCF"
+      ],
+      [
+       "30 minutes",
+       null
+      ],
+      [
+       "10 minutes",
+       "NUM-PLAY6-LCM-PART"
+      ],
+      [
+       "60 minutes",
+       "NUM-PLAY6-LCM-PROD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "28 = 2 × 2 × 7 and 42 = 2 × 3 × 7. What is the LCM of 28 and 42?",
+     "hint": "Take the common primes once, and then the primes that are left.",
+     "check": "lcm(28, 42) == 84 and gcd(28, 42) == 14 and 28*42 == 1176",
+     "opts": [
+      [
+       "84",
+       null
+      ],
+      [
+       "14",
+       "NUM-PLAY6-LCM-HCF"
+      ],
+      [
+       "42",
+       "NUM-PLAY6-LCM-PART"
+      ],
+      [
+       "1176",
+       "NUM-PLAY6-LCM-PROD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the smallest number that must be added to 7 so that the sum is exactly divisible by 4, 6 and 10?",
+     "hint": "First find the smallest number that 4, 6 and 10 all divide.",
+     "check": "min(n for n in range(500) if all((7 + n) % k == 0 for k in (4, 6, 10))) == 53",
+     "opts": [
+      [
+       "60",
+       "NUM-PLAY6-LCM-LAST"
+      ],
+      [
+       "67",
+       "NUM-PLAY6-LCM-LAST"
+      ],
+      [
+       "113",
+       "NUM-PLAY6-LCM-BIG"
+      ],
+      [
+       "53",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "To find the LCM of 20 and 30, Latha divides both by 2 and gets 10 and 15. Then she divides both by 5 and gets 2 and 3. What is the LCM?",
+     "hint": "Multiply the divisors and also the numbers left at the end.",
+     "check": "2*5*2*3 == 60 and lcm(20, 30) == 60 and 2*5 == 10",
+     "opts": [
+      [
+       "60",
+       null
+      ],
+      [
+       "10",
+       "NUM-PLAY6-LCM-HCF"
+      ],
+      [
+       "30",
+       "NUM-PLAY6-LCM-PART"
+      ],
+      [
+       "600",
+       "NUM-PLAY6-LCM-PROD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "When is the LCM of two numbers equal to their product?",
+     "hint": "Compare 3 and 4 with 4 and 6.",
+     "opts": [
+      [
+       "Always, whatever the two numbers are",
+       "NUM-PLAY6-LCM-PROD"
+      ],
+      [
+       "Never, as the LCM is smaller than both numbers",
+       "NUM-PLAY6-LCM-HCF"
+      ],
+      [
+       "When their only common factor is 1",
+       null
+      ],
+      [
+       "When one is a multiple of the other",
+       "NUM-PLAY6-LCM-PROD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Prasad and Raju both go to the market on 1 March. Prasad goes every 4 days, on 1, 5, 9 March and so on. Raju goes every 6 days, on 1, 7, 13 March and so on. On which date will they next go on the same day?",
+     "hint": "After how many days do they meet? Count these days from 1 March.",
+     "check": "1 + lcm(4, 6) == 13 and min(d for d in range(2, 32) if (d - 1) % 4 == 0 and (d - 1) % 6 == 0) == 13",
+     "opts": [
+      [
+       "3 March",
+       "NUM-PLAY6-LCM-HCF"
+      ],
+      [
+       "13 March",
+       null
+      ],
+      [
+       "12 March",
+       "NUM-PLAY6-LCM-LAST"
+      ],
+      [
+       "25 March",
+       "NUM-PLAY6-LCM-PROD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "What is the greatest three-digit number that leaves the remainder 3 when it is divided by 12, by 15 and by 20?",
+     "hint": "First find the greatest three-digit number that all three divide exactly.",
+     "check": "max(n for n in range(100, 1000) if all(n % k == 3 for k in (12, 15, 20))) == 963 and 960 - 3 == 957 and 980 + 3 == 983",
+     "opts": [
+      [
+       "957",
+       "NUM-PLAY6-LCM-LAST"
+      ],
+      [
+       "960",
+       "NUM-PLAY6-LCM-LAST"
+      ],
+      [
+       "963",
+       null
+      ],
+      [
+       "983",
+       "NUM-PLAY6-LCM-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The LCM of 12 and another number is 36. Which of these can be the other number?",
+     "hint": "Find the LCM of 12 with each number in the options.",
+     "check": "lcm(12, 18) == 36 and lcm(12, 3) == 12 and lcm(12, 6) == 12 and lcm(12, 8) == 24",
+     "opts": [
+      [
+       "3, as 12 × 3 is 36",
+       "NUM-PLAY6-LCM-PROD"
+      ],
+      [
+       "18, as 36 is the first number in both tables",
+       null
+      ],
+      [
+       "6, as both 12 and 6 divide 36",
+       "NUM-PLAY6-LCM-BIG"
+      ],
+      [
+       "8, as 36 is a multiple of 12",
+       "NUM-PLAY6-LCM-PART"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "3.8",
+   "seq": 8,
+   "facts_from": "p. 43, 48",
+   "name": "Relationship between LCM and HCF",
+   "mistakes": [
+    {
+     "code": "NUM-PLAY6-REL-SUM",
+     "short": "CON",
+     "text": "Adds or subtracts: thinks LCM + HCF is the sum of the two numbers, instead of LCM × HCF being their product"
+    },
+    {
+     "code": "NUM-PLAY6-REL-STOP",
+     "short": "STEP",
+     "text": "Stops halfway or multiplies where division is needed: gives a product or another number found on the way, instead of dividing to get what is asked"
+    },
+    {
+     "code": "NUM-PLAY6-REL-HALF",
+     "short": "CON",
+     "text": "Uses only part of the relation: takes the LCM alone as the product, or divides the LCM by one number or by the HCF and forgets the rest, instead of using LCM × HCF"
+    },
+    {
+     "code": "NUM-PLAY6-REL-SWAP",
+     "short": "CON",
+     "text": "Puts the LCM and the HCF in each other's place, as if the HCF were the bigger one"
+    },
+    {
+     "code": "NUM-PLAY6-REL-FIT",
+     "short": "CON",
+     "text": "Accepts an HCF that cannot belong to the numbers or to the LCM, without checking that the HCF divides both numbers and also the LCM"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which of these is true for any two numbers?",
+     "hint": "Test it with 4 and 6. Their HCF is 2 and their LCM is 12.",
+     "opts": [
+      [
+       "LCM + HCF = sum of the two numbers",
+       "NUM-PLAY6-REL-SUM"
+      ],
+      [
+       "HCF is always more than the LCM",
+       "NUM-PLAY6-REL-SWAP"
+      ],
+      [
+       "LCM = product of the two numbers",
+       "NUM-PLAY6-REL-HALF"
+      ],
+      [
+       "LCM × HCF = product of the two numbers",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The LCM of 6 and 15 is 30. Use this to find their HCF.",
+     "hint": "Divide the product of the two numbers by the LCM.",
+     "check": "6*15 // 30 == 3 and gcd(6, 15) == 3 and 30 - (15 + 6) == 9",
+     "opts": [
+      [
+       "5",
+       "NUM-PLAY6-REL-HALF"
+      ],
+      [
+       "3",
+       null
+      ],
+      [
+       "9",
+       "NUM-PLAY6-REL-SUM"
+      ],
+      [
+       "90",
+       "NUM-PLAY6-REL-STOP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The HCF of two numbers is 4 and their LCM is 40. What is the product of the two numbers?",
+     "hint": "Product of the numbers = LCM × HCF",
+     "check": "4*40 == 160 and gcd(8, 20) == 4 and lcm(8, 20) == 40 and 8*20 == 160",
+     "opts": [
+      [
+       "10",
+       "NUM-PLAY6-REL-HALF"
+      ],
+      [
+       "40",
+       "NUM-PLAY6-REL-HALF"
+      ],
+      [
+       "160",
+       null
+      ],
+      [
+       "44",
+       "NUM-PLAY6-REL-SUM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The product of two numbers is 360 and their LCM is 60. What is their HCF?",
+     "hint": "What must 60 be multiplied by to get 360?",
+     "check": "360 // 60 == 6 and gcd(12, 30) == 6 and lcm(12, 30) == 60 and 12*30 == 360",
+     "opts": [
+      [
+       "60",
+       "NUM-PLAY6-REL-SWAP"
+      ],
+      [
+       "300",
+       "NUM-PLAY6-REL-SUM"
+      ],
+      [
+       "6",
+       null
+      ],
+      [
+       "21600",
+       "NUM-PLAY6-REL-STOP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which are the HCF and the LCM of 15 and 24?",
+     "hint": "The HCF is a factor of both, and the LCM is a multiple of both.",
+     "opts": [
+      [
+       "The HCF is 3 and the LCM is 36",
+       "NUM-PLAY6-REL-SUM"
+      ],
+      [
+       "The HCF is 120 and the LCM is 3",
+       "NUM-PLAY6-REL-SWAP"
+      ],
+      [
+       "The HCF is 3 and the LCM is 120",
+       null
+      ],
+      [
+       "The HCF is 3 and the LCM is 360",
+       "NUM-PLAY6-REL-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The product of two numbers is 1080 and their HCF is 6. What is their LCM?",
+     "hint": "LCM × 6 = 1080",
+     "check": "1080 // 6 == 180 and gcd(30, 36) == 6 and lcm(30, 36) == 180 and 30*36 == 1080",
+     "opts": [
+      [
+       "1074",
+       "NUM-PLAY6-REL-SUM"
+      ],
+      [
+       "1080",
+       "NUM-PLAY6-REL-HALF"
+      ],
+      [
+       "6480",
+       "NUM-PLAY6-REL-STOP"
+      ],
+      [
+       "180",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The HCF of two numbers is 5 and their LCM is 60. One of the numbers is 15. What is the other number?",
+     "hint": "First find the product of the two numbers.",
+     "check": "5*60 // 15 == 20 and gcd(15, 20) == 5 and lcm(15, 20) == 60",
+     "opts": [
+      [
+       "4",
+       "NUM-PLAY6-REL-HALF"
+      ],
+      [
+       "20",
+       null
+      ],
+      [
+       "50",
+       "NUM-PLAY6-REL-SUM"
+      ],
+      [
+       "300",
+       "NUM-PLAY6-REL-STOP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Raju says that the LCM of 27 and 36 is 108 and their HCF is 3. Which working shows that he has made a mistake?",
+     "hint": "Use the relation between LCM, HCF and the two numbers.",
+     "check": "108*3 == 324 and 27*36 == 972 and gcd(27, 36) == 9",
+     "opts": [
+      [
+       "108 + 3 is 111, but 27 + 36 is 63",
+       "NUM-PLAY6-REL-SUM"
+      ],
+      [
+       "The LCM is 108, but 27 × 36 is 972",
+       "NUM-PLAY6-REL-HALF"
+      ],
+      [
+       "The HCF is 3, but it must be bigger than 36",
+       "NUM-PLAY6-REL-SWAP"
+      ],
+      [
+       "108 × 3 is 324, but 27 × 36 is 972",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "11 and 13 are twin primes. What are their HCF and LCM?",
+     "hint": "What are the factors of 11 and of 13?",
+     "opts": [
+      [
+       "The HCF is 2 and the LCM is 143",
+       "NUM-PLAY6-REL-FIT"
+      ],
+      [
+       "The HCF is 1 and the LCM is 23",
+       "NUM-PLAY6-REL-SUM"
+      ],
+      [
+       "The HCF is 1 and the LCM is 143",
+       null
+      ],
+      [
+       "The HCF is 143 and the LCM is 1",
+       "NUM-PLAY6-REL-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Can two numbers have 8 as their HCF and 60 as their LCM?",
+     "hint": "8 must divide both numbers, and both numbers must divide 60.",
+     "check": "60 % 8 != 0 and all(not (gcd(a, b) == 8 and lcm(a, b) == 60) for a in range(1, 61) for b in range(1, 61))",
+     "opts": [
+      [
+       "No, as the HCF must be bigger than the LCM",
+       "NUM-PLAY6-REL-SWAP"
+      ],
+      [
+       "No, as 8 does not divide 60 exactly",
+       null
+      ],
+      [
+       "Yes, as 8 × 60 is 480, and 480 = 20 × 24",
+       "NUM-PLAY6-REL-FIT"
+      ],
+      [
+       "Yes, as 8 is smaller than 60",
+       "NUM-PLAY6-REL-FIT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The HCF of two numbers is 4 and their LCM is 24. Neither of the numbers is 4. What are the two numbers?",
+     "hint": "Find their product, and then check the HCF of each pair.",
+     "check": "[(a, b) for a in range(1, 25) for b in range(a, 25) if gcd(a, b) == 4 and lcm(a, b) == 24 and a != 4] == [(8, 12)]",
+     "opts": [
+      [
+       "6 and 16",
+       "NUM-PLAY6-REL-FIT"
+      ],
+      [
+       "12 and 16",
+       "NUM-PLAY6-REL-SUM"
+      ],
+      [
+       "2 and 12",
+       "NUM-PLAY6-REL-HALF"
+      ],
+      [
+       "8 and 12",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Sita multiplies the LCM and the HCF of two numbers and gets 84. One of the numbers is 6. What is the LCM of the two numbers?",
+     "hint": "Find the other number first.",
+     "check": "84 // 6 == 14 and lcm(6, 14) == 42 and gcd(6, 14) == 2",
+     "opts": [
+      [
+       "2",
+       "NUM-PLAY6-REL-SWAP"
+      ],
+      [
+       "14",
+       "NUM-PLAY6-REL-STOP"
+      ],
+      [
+       "42",
+       null
+      ],
+      [
+       "84",
+       "NUM-PLAY6-REL-HALF"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "3.9",
+   "seq": 9,
+   "facts_from": "pp. 44-47, 48",
+   "name": "Divisibility by 4, 8 and 11",
+   "mistakes": [
+    {
+     "code": "NUM-PLAY6-TEST-EVEN",
+     "short": "CON",
+     "text": "Looks only at the ones digit, or takes every even number as divisible by 4 or 8, instead of testing the number formed by the last two or three digits"
+    },
+    {
+     "code": "NUM-PLAY6-TEST-PLACES",
+     "short": "CON",
+     "text": "Uses the wrong number of last digits: the last two for 8 or the last three for 4, or thinks that a number divisible by 4 is also divisible by 8"
+    },
+    {
+     "code": "NUM-PLAY6-TEST-SUM",
+     "short": "CON",
+     "text": "Adds all the digits to test for 4, 8 or 11, as is done for 3 and 9"
+    },
+    {
+     "code": "NUM-PLAY6-TEST-ALT",
+     "short": "STEP",
+     "text": "Splits the digits wrongly in the test for 11: subtracts the sum of the last digits from the sum of the first ones, instead of using every second digit"
+    },
+    {
+     "code": "NUM-PLAY6-TEST-ZERO",
+     "short": "CON",
+     "text": "Thinks that a difference of 0 in the test for 11 means the number is not divisible by 11, instead of divisible"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these numbers is divisible by 4?",
+     "hint": "Test the number formed by the last two digits.",
+     "check": "3516 % 4 == 0 and 3518 % 4 != 0 and 3514 % 4 != 0 and 3513 % 4 != 0 and (3+5+1+3) % 4 == 0",
+     "opts": [
+      [
+       "3514",
+       "NUM-PLAY6-TEST-EVEN"
+      ],
+      [
+       "3518",
+       "NUM-PLAY6-TEST-EVEN"
+      ],
+      [
+       "3513",
+       "NUM-PLAY6-TEST-SUM"
+      ],
+      [
+       "3516",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "A number has five digits. What do we test to know whether it is divisible by 8?",
+     "hint": "1000 is divisible by 8, but 100 is not.",
+     "opts": [
+      [
+       "The number formed by its last two digits",
+       "NUM-PLAY6-TEST-PLACES"
+      ],
+      [
+       "The sum of all its five digits",
+       "NUM-PLAY6-TEST-SUM"
+      ],
+      [
+       "The number formed by its last three digits",
+       null
+      ],
+      [
+       "Only the digit in its ones place",
+       "NUM-PLAY6-TEST-EVEN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Is 2541 divisible by 11?",
+     "hint": "Add every second digit from the right, and then add the others.",
+     "check": "2541 % 11 == 0 and (1 + 5) - (4 + 2) == 0 and (2 + 5) - (4 + 1) == 2",
+     "opts": [
+      [
+       "No, as (2 + 5) - (4 + 1) is 2",
+       "NUM-PLAY6-TEST-ALT"
+      ],
+      [
+       "No, as 2 + 5 + 4 + 1 is 12",
+       "NUM-PLAY6-TEST-SUM"
+      ],
+      [
+       "Yes, as (1 + 5) - (4 + 2) is 0",
+       null
+      ],
+      [
+       "No, as (1 + 5) - (4 + 2) is 0",
+       "NUM-PLAY6-TEST-ZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Is 1500 divisible by 4 and by 8?",
+     "hint": "Two digits are enough for 4. How many are needed for 8?",
+     "check": "1500 % 4 == 0 and 1500 % 8 != 0 and 500 % 8 == 4",
+     "opts": [
+      [
+       "By 4 but not by 8, as 500 ÷ 8 leaves 4",
+       null
+      ],
+      [
+       "By both 4 and 8, as its last two digits are 00",
+       "NUM-PLAY6-TEST-PLACES"
+      ],
+      [
+       "By neither 4 nor 8, as its digits add up to 6",
+       "NUM-PLAY6-TEST-SUM"
+      ],
+      [
+       "By both 4 and 8, as its ones digit is even",
+       "NUM-PLAY6-TEST-EVEN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "To test whether 76532 is divisible by 4, why is it enough to test 32?",
+     "hint": "76532 = 76500 + 32",
+     "opts": [
+      [
+       "Because 32 is even, and every even number is divisible by 4",
+       "NUM-PLAY6-TEST-EVEN"
+      ],
+      [
+       "Because 76500 is made of hundreds, and 100 is divisible by 4",
+       null
+      ],
+      [
+       "Because 7, 6 and 5 add up to 18, and 18 is divisible by 4",
+       "NUM-PLAY6-TEST-SUM"
+      ],
+      [
+       "Because 32 is divisible by 8, and the test for 4 is the same as for 8",
+       "NUM-PLAY6-TEST-PLACES"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the smallest number that must be added to 6517 to make it divisible by 8?",
+     "hint": "Divide 517 by 8 and look at the remainder.",
+     "check": "min(n for n in range(20) if (6517 + n) % 8 == 0) == 3 and (17 + 7) % 8 == 0 and (6 + 5 + 1 + 7 + 5) % 8 == 0",
+     "opts": [
+      [
+       "1",
+       "NUM-PLAY6-TEST-EVEN"
+      ],
+      [
+       "5",
+       "NUM-PLAY6-TEST-SUM"
+      ],
+      [
+       "7",
+       "NUM-PLAY6-TEST-PLACES"
+      ],
+      [
+       "3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "One digit is missing in 57_2. How many different digits can fill the blank to make the number divisible by 4?",
+     "hint": "Test 02, 12, 22, 32 and so on.",
+     "check": "len([d for d in range(10) if (5702 + 10*d) % 4 == 0]) == 5 and len([d for d in range(10) if (5702 + 10*d) % 8 == 0]) == 3 and len([d for d in range(10) if (14 + d) % 4 == 0]) == 2",
+     "opts": [
+      [
+       "2",
+       "NUM-PLAY6-TEST-SUM"
+      ],
+      [
+       "5",
+       null
+      ],
+      [
+       "3",
+       "NUM-PLAY6-TEST-PLACES"
+      ],
+      [
+       "10",
+       "NUM-PLAY6-TEST-EVEN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The middle digit of 5_3 is missing. The number is divisible by 11. What is the digit?",
+     "hint": "The two outer digits are at odd places.",
+     "check": "[d for d in range(10) if (503 + 10*d) % 11 == 0] == [8] and 5 + 3 + 3 == 11 and (5 + 9) - 3 == 11",
+     "opts": [
+      [
+       "9",
+       "NUM-PLAY6-TEST-ALT"
+      ],
+      [
+       "No digit fits",
+       "NUM-PLAY6-TEST-ZERO"
+      ],
+      [
+       "3",
+       "NUM-PLAY6-TEST-SUM"
+      ],
+      [
+       "8",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Which of these is always true?",
+     "hint": "Test each one with 12, 18, 26 and 80.",
+     "opts": [
+      [
+       "A number whose digits add up to 8 is divisible by 8",
+       "NUM-PLAY6-TEST-SUM"
+      ],
+      [
+       "A number divisible by 2 is also divisible by 4",
+       "NUM-PLAY6-TEST-EVEN"
+      ],
+      [
+       "A number divisible by 4 is also divisible by 8",
+       "NUM-PLAY6-TEST-PLACES"
+      ],
+      [
+       "A number divisible by 8 is also divisible by 4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A palindrome reads the same from both ends, like 353. Anil says, \"Every palindrome is divisible by 11.\" Which number shows that he is wrong, and why?",
+     "hint": "Find the difference between the two sums, using every second digit.",
+     "check": "353 % 11 != 0 and (3 + 3) - 5 == 1 and 4554 % 11 == 0 and 616 % 11 == 0 and 979 % 11 == 0",
+     "opts": [
+      [
+       "353, as (3 + 3) - 5 is 1",
+       null
+      ],
+      [
+       "4554, as (4 + 5) - (5 + 4) is 0",
+       "NUM-PLAY6-TEST-ZERO"
+      ],
+      [
+       "616, as 6 + 1 + 6 is 13",
+       "NUM-PLAY6-TEST-SUM"
+      ],
+      [
+       "979, as (9 + 7) - 9 is 7",
+       "NUM-PLAY6-TEST-ALT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi says, \"48 is divisible by 8, so 3148 is also divisible by 8.\" What is the best reply?",
+     "hint": "How many of the last digits do we test for 8?",
+     "check": "3148 % 8 != 0 and 148 % 8 == 4 and 48 % 8 == 0 and 3 + 1 + 4 + 8 == 16",
+     "opts": [
+      [
+       "He is right, as the last two digits decide it",
+       "NUM-PLAY6-TEST-PLACES"
+      ],
+      [
+       "He is right, as the digits add up to 16",
+       "NUM-PLAY6-TEST-SUM"
+      ],
+      [
+       "He is wrong, as 148 is not divisible by 8",
+       null
+      ],
+      [
+       "He is right, as 3148 is an even number",
+       "NUM-PLAY6-TEST-EVEN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A five-digit number is divisible by 8. Which change will always give another number divisible by 8?",
+     "hint": "Which places does the test for 8 not look at?",
+     "check": "all((93624 + 1000*k) % 8 == 0 for k in range(-3, 7)) and (93624 + 100) % 8 != 0 and (93624 + 10) % 8 != 0 and 93642 % 8 != 0",
+     "opts": [
+      [
+       "Changing only the order of its digits",
+       "NUM-PLAY6-TEST-SUM"
+      ],
+      [
+       "Changing only its tens digit",
+       "NUM-PLAY6-TEST-EVEN"
+      ],
+      [
+       "Changing only its thousands digit",
+       null
+      ],
+      [
+       "Changing only its hundreds digit",
+       "NUM-PLAY6-TEST-PLACES"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

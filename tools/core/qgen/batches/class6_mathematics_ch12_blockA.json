@@ -1,0 +1,671 @@
+{
+ "class": 6,
+ "subject": "Mathematics",
+ "chapter_no": 12,
+ "chapter_name": "Symmetry",
+ "source": "SCERT Telangana, Mathematics Class VI, English medium, 2025-26 edition, Chapter 12 Symmetry, pp. 158-167 (sections 12.1 to 12.3, Exercises 12.1 and 12.2, the grid project and the summary on p. 167)",
+ "block": "A - line symmetry and multiple lines of symmetry",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "12.1",
+   "seq": 1,
+   "facts_from": "pp. 158-162",
+   "name": "Line symmetry",
+   "mistakes": [
+    {
+     "code": "GEO-SYMM6-LINE-AREA",
+     "short": "CON",
+     "text": "Takes any line that gives two parts of equal size or number as a line of symmetry, instead of checking that the two parts coincide when the figure is folded along it"
+    },
+    {
+     "code": "GEO-SYMM6-LINE-AXIS",
+     "short": "CON",
+     "text": "Mixes up the directions: takes a horizontal line of symmetry for a vertical one, moves top to bottom instead of left to right, or allows only one direction for a line of symmetry"
+    },
+    {
+     "code": "GEO-SYMM6-LINE-SLIDE",
+     "short": "CON",
+     "text": "Makes the mirror image by sliding a plain copy across that still faces the same way, instead of turning it over in the line"
+    },
+    {
+     "code": "GEO-SYMM6-LINE-TURN",
+     "short": "CON",
+     "text": "Takes a figure that looks the same after half a turn, such as S, N or Z, as symmetric about a line, instead of folding it to check"
+    },
+    {
+     "code": "GEO-SYMM6-LINE-SIZE",
+     "short": "CON",
+     "text": "Gives the mirror image a different size, angle or distance from the line, instead of keeping them all equal"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is a line of symmetry of a figure?",
+     "hint": "Think of folding the paper.",
+     "opts": [
+      [
+       "A line along which it folds so that both parts coincide",
+       null
+      ],
+      [
+       "A line along which one part slides over to cover the other",
+       "GEO-SYMM6-LINE-SLIDE"
+      ],
+      [
+       "Any line that cuts it into two parts of the same area",
+       "GEO-SYMM6-LINE-AREA"
+      ],
+      [
+       "A line that goes straight up and down, and never slants or lies flat",
+       "GEO-SYMM6-LINE-AXIS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "These words are written in capital letters. Which one looks the same in a mirror kept upright beside it?",
+     "hint": "Each letter and also the order of letters must stay the same.",
+     "check": "all(c in \"AHIMOTUVWXY\" for c in \"WOW\") and \"WOW\" == \"WOW\"[::-1] and all(any(c not in \"AHIMOTUVWXY\" for c in w) for w in (\"HIDE\", \"SWIMS\", \"POP\"))",
+     "opts": [
+      [
+       "HIDE",
+       "GEO-SYMM6-LINE-AXIS"
+      ],
+      [
+       "POP",
+       "GEO-SYMM6-LINE-SLIDE"
+      ],
+      [
+       "WOW",
+       null
+      ],
+      [
+       "SWIMS",
+       "GEO-SYMM6-LINE-TURN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which capital letter has a vertical line of symmetry?",
+     "hint": "Fold the letter from left to right in your mind.",
+     "opts": [
+      [
+       "E",
+       "GEO-SYMM6-LINE-AXIS"
+      ],
+      [
+       "Z",
+       "GEO-SYMM6-LINE-TURN"
+      ],
+      [
+       "T",
+       null
+      ],
+      [
+       "S",
+       "GEO-SYMM6-LINE-TURN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A drawing of a butterfly is folded along its line of symmetry. What do you see?",
+     "hint": "What does \"coincide\" mean?",
+     "opts": [
+      [
+       "One wing looks smaller than the other wing",
+       "GEO-SYMM6-LINE-SIZE"
+      ],
+      [
+       "One wing covers the other wing exactly",
+       null
+      ],
+      [
+       "One wing has to be slid to cover the other",
+       "GEO-SYMM6-LINE-SLIDE"
+      ],
+      [
+       "One wing has to be turned upside down to cover the other",
+       "GEO-SYMM6-LINE-TURN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A figure is reflected in a vertical mirror line. What changes in the image?",
+     "hint": "Think of your own image in a mirror on the wall.",
+     "opts": [
+      [
+       "Nothing changes, and it faces the same way as before",
+       "GEO-SYMM6-LINE-SLIDE"
+      ],
+      [
+       "Its left and right sides are interchanged",
+       null
+      ],
+      [
+       "Its top and bottom are interchanged",
+       "GEO-SYMM6-LINE-AXIS"
+      ],
+      [
+       "Its angles become smaller than before",
+       "GEO-SYMM6-LINE-SIZE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A sheet of paper is folded once along a vertical line. A pin is pushed through both layers, 3 cm from the fold. The sheet is opened. Where are the two holes?",
+     "hint": "How far is each hole from the fold?",
+     "check": "3 + 3 == 6",
+     "opts": [
+      [
+       "6 cm apart, one on each side of the fold",
+       null
+      ],
+      [
+       "6 cm apart, one straight above the other",
+       "GEO-SYMM6-LINE-AXIS"
+      ],
+      [
+       "Less than 3 cm apart, one on each side of the fold",
+       "GEO-SYMM6-LINE-SIZE"
+      ],
+      [
+       "3 cm apart, one on each side of the fold",
+       "GEO-SYMM6-LINE-SIZE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A grid has 10 rows and 10 columns. The line of symmetry is vertical, between column 5 and column 6. The square in row 3, column 2 is coloured. Which square must be coloured to match it?",
+     "hint": "Count how many squares it is away from the line.",
+     "check": "5 - 2 == 9 - 6 and 2 + 9 == 5 + 6",
+     "opts": [
+      [
+       "Row 3, column 9",
+       null
+      ],
+      [
+       "Row 8, column 9",
+       "GEO-SYMM6-LINE-TURN"
+      ],
+      [
+       "Row 8, column 2",
+       "GEO-SYMM6-LINE-AXIS"
+      ],
+      [
+       "Row 3, column 7",
+       "GEO-SYMM6-LINE-SLIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Which statement about line symmetry is true?",
+     "hint": "Test each statement with letters such as F, B and S.",
+     "opts": [
+      [
+       "The letter S has a line of symmetry, as it looks the same upside down",
+       "GEO-SYMM6-LINE-TURN"
+      ],
+      [
+       "A line of symmetry is always vertical",
+       "GEO-SYMM6-LINE-AXIS"
+      ],
+      [
+       "Some figures have no line of symmetry",
+       null
+      ],
+      [
+       "Every figure that can be cut into two equal parts has a line of symmetry",
+       "GEO-SYMM6-LINE-AREA"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "How many letters of the word BOXES, written in capitals, have a horizontal line of symmetry?",
+     "hint": "Fold each letter so that its top falls on its bottom.",
+     "check": "len([c for c in \"BOXES\" if c in \"BCDEHIOX\"]) == 4 and len([c for c in \"BOXES\" if c in \"AHIMOTUVWXY\"]) == 2",
+     "opts": [
+      [
+       "2",
+       "GEO-SYMM6-LINE-AXIS"
+      ],
+      [
+       "4",
+       null
+      ],
+      [
+       "3",
+       "GEO-SYMM6-LINE-TURN"
+      ],
+      [
+       "5",
+       "GEO-SYMM6-LINE-TURN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Meena draws a line from top to bottom through the middle of the capital letter N. She says it is a line of symmetry. What is the best reply?",
+     "hint": "Fold the letter along her line in your mind.",
+     "check": "(lambda p: set((4 - x, y) for x, y in p) != p and set((x, 4 - y) for x, y in p) != p)(set((0, y) for y in range(5)) | set((4, y) for y in range(5)) | {(1, 3), (2, 2), (3, 1)})",
+     "opts": [
+      [
+       "She is right, because the two parts have the same size",
+       "GEO-SYMM6-LINE-AREA"
+      ],
+      [
+       "She is right, because N looks the same after half a turn",
+       "GEO-SYMM6-LINE-TURN"
+      ],
+      [
+       "She is wrong, because the line of symmetry of N goes from side to side",
+       "GEO-SYMM6-LINE-AXIS"
+      ],
+      [
+       "She is wrong, because the two parts do not coincide when folded",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "One row of a grid has 12 squares, and the line of symmetry is vertical, between squares 6 and 7. Squares 2, 5, 8, 10 and 11 are coloured. Which one more square must be coloured to make the row symmetric?",
+     "hint": "Pair the squares at the same distance from the line.",
+     "check": "[c for c in range(1, 13) if c not in {2, 5, 8, 10, 11} and 13 - c in {2, 5, 8, 10, 11}] == [3]",
+     "opts": [
+      [
+       "The square just below square 10, in the next row",
+       "GEO-SYMM6-LINE-AXIS"
+      ],
+      [
+       "Any square on the left, as each side then has three",
+       "GEO-SYMM6-LINE-AREA"
+      ],
+      [
+       "Square 3",
+       null
+      ],
+      [
+       "Square 4",
+       "GEO-SYMM6-LINE-SLIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Kabir completes a figure across a vertical line of symmetry. On the left, corner P is 3 cm from the line and corner Q is 5 cm from it. On the right, he puts the match of P at 5 cm and the match of Q at 3 cm. What should he do?",
+     "hint": "Take one corner at a time and measure to the line.",
+     "check": "(abs(-3), abs(-5)) == (3, 5) and (-3 + 8, -5 + 8) == (5, 3)",
+     "opts": [
+      [
+       "Put the match of P 3 cm below P and the match of Q 5 cm below Q",
+       "GEO-SYMM6-LINE-AXIS"
+      ],
+      [
+       "Put the match of P at 3 cm and the match of Q at 5 cm",
+       null
+      ],
+      [
+       "Change nothing, as the image must face the same way as the figure",
+       "GEO-SYMM6-LINE-SLIDE"
+      ],
+      [
+       "Put the match of P at 6 cm and the match of Q at 10 cm",
+       "GEO-SYMM6-LINE-SIZE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "12.2",
+   "seq": 2,
+   "facts_from": "pp. 163-167",
+   "name": "Multiple lines of symmetry",
+   "mistakes": [
+    {
+     "code": "GEO-SYMM6-MULT-HALF",
+     "short": "CON",
+     "text": "Counts every line that cuts a figure into two equal halves, such as a diagonal of a rectangle or a middle line of a rhombus, instead of checking that the halves coincide when folded"
+    },
+    {
+     "code": "GEO-SYMM6-MULT-STOP",
+     "short": "CE",
+     "text": "Stops after the first one or two lines of symmetry, instead of trying folds in every direction"
+    },
+    {
+     "code": "GEO-SYMM6-MULT-SIDES",
+     "short": "CON",
+     "text": "Gets the number of lines from the number of sides, or sides and corners together, in every figure, instead of testing the folds"
+    },
+    {
+     "code": "GEO-SYMM6-MULT-TRI",
+     "short": "CON",
+     "text": "Mixes up the triangles: gives the lines of symmetry of one kind of triangle to another kind, or to a shape made from such triangles"
+    },
+    {
+     "code": "GEO-SYMM6-MULT-CIRCLE",
+     "short": "CON",
+     "text": "Thinks a circle has no line of symmetry or only one or two, or that every line across it is one, instead of countless lines that all pass through its centre"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "How many lines of symmetry does a regular hexagon have?",
+     "hint": "Some pass through corners and some through the middles of sides.",
+     "opts": [
+      [
+       "2",
+       "GEO-SYMM6-MULT-STOP"
+      ],
+      [
+       "3",
+       "GEO-SYMM6-MULT-STOP"
+      ],
+      [
+       "12",
+       "GEO-SYMM6-MULT-SIDES"
+      ],
+      [
+       "6",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A rectangle is not a square. Which are all its lines of symmetry?",
+     "hint": "Fold a postcard and see.",
+     "opts": [
+      [
+       "Only the line that joins the middles of the two longer sides",
+       "GEO-SYMM6-MULT-STOP"
+      ],
+      [
+       "The two diagonals",
+       "GEO-SYMM6-MULT-HALF"
+      ],
+      [
+       "The two diagonals and the two lines that join the middles of opposite sides",
+       "GEO-SYMM6-MULT-HALF"
+      ],
+      [
+       "The two lines that join the middles of opposite sides",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "How many lines of symmetry does a circle have?",
+     "hint": "Turn a round paper a little and fold it again.",
+     "opts": [
+      [
+       "Countless",
+       null
+      ],
+      [
+       "Only one",
+       "GEO-SYMM6-MULT-CIRCLE"
+      ],
+      [
+       "None",
+       "GEO-SYMM6-MULT-CIRCLE"
+      ],
+      [
+       "Only two",
+       "GEO-SYMM6-MULT-CIRCLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these figures has no line of symmetry?",
+     "hint": "Look for the figure with no equal sides.",
+     "opts": [
+      [
+       "An isosceles triangle",
+       "GEO-SYMM6-MULT-TRI"
+      ],
+      [
+       "A scalene triangle",
+       null
+      ],
+      [
+       "A circle",
+       "GEO-SYMM6-MULT-CIRCLE"
+      ],
+      [
+       "An equilateral triangle",
+       "GEO-SYMM6-MULT-TRI"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In how many different ways can a square sheet be folded into two halves that coincide exactly?",
+     "hint": "Try straight folds and slanting folds.",
+     "check": "(lambda p: sum([set((-x, y) for x, y in p) == p, set((x, -y) for x, y in p) == p, set((y, x) for x, y in p) == p, set((-y, -x) for x, y in p) == p]))({(1, 1), (1, -1), (-1, 1), (-1, -1)}) == 4",
+     "opts": [
+      [
+       "4",
+       null
+      ],
+      [
+       "1",
+       "GEO-SYMM6-MULT-STOP"
+      ],
+      [
+       "2",
+       "GEO-SYMM6-MULT-STOP"
+      ],
+      [
+       "8",
+       "GEO-SYMM6-MULT-SIDES"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "A rhombus is not a square. Which are all its lines of symmetry?",
+     "hint": "Its opposite corners are pointed. Think of folding a rhombus-shaped sweet paper.",
+     "opts": [
+      [
+       "Only its longer diagonal",
+       "GEO-SYMM6-MULT-STOP"
+      ],
+      [
+       "Four lines, one for each side",
+       "GEO-SYMM6-MULT-SIDES"
+      ],
+      [
+       "The two lines that join the middles of opposite sides",
+       "GEO-SYMM6-MULT-HALF"
+      ],
+      [
+       "Its two diagonals",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which list goes from the fewest lines of symmetry to the most?",
+     "hint": "Write the number beside each figure first.",
+     "check": "[sum([a == b, b == c, a == c]) for a, b, c in [(3, 4, 5), (4, 4, 5), (4, 4, 4)]] == [0, 1, 3] and 3 < 4",
+     "opts": [
+      [
+       "Equilateral triangle, isosceles triangle, scalene triangle, square",
+       "GEO-SYMM6-MULT-TRI"
+      ],
+      [
+       "Scalene triangle, isosceles triangle, square, equilateral triangle",
+       "GEO-SYMM6-MULT-STOP"
+      ],
+      [
+       "Scalene triangle, isosceles triangle, equilateral triangle, square",
+       null
+      ],
+      [
+       "Isosceles triangle, scalene triangle, equilateral triangle, square",
+       "GEO-SYMM6-MULT-TRI"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Two identical set squares with angles 30°, 60° and 90° are joined along their longest sides to make a kite. How many lines of symmetry does the kite have?",
+     "hint": "Fold one set square over the other.",
+     "check": "len({30 + 30, 90, 60 + 60, 90}) == 3 and 30 + 30 != 60 + 60",
+     "opts": [
+      [
+       "2, along both its diagonals",
+       "GEO-SYMM6-MULT-HALF"
+      ],
+      [
+       "1, along the joined sides",
+       null
+      ],
+      [
+       "4, one for each side of the kite",
+       "GEO-SYMM6-MULT-SIDES"
+      ],
+      [
+       "0, as each set square is a scalene triangle",
+       "GEO-SYMM6-MULT-TRI"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A square paper is folded in half vertically, and then in half horizontally. A design is cut out through all the layers and the paper is opened. How many lines of symmetry do the folds give to the design?",
+     "hint": "Every fold acts like a mirror.",
+     "check": "(lambda p: [set((-x, y) for x, y in p) == p, set((x, -y) for x, y in p) == p, set((y, x) for x, y in p) == p])(set((a*x, b*y) for x, y in [(1, 2), (1, 3), (2, 5)] for a in (1, -1) for b in (1, -1))) == [True, True, False]",
+     "opts": [
+      [
+       "1, only the last fold line",
+       "GEO-SYMM6-MULT-STOP"
+      ],
+      [
+       "4, one for each side of the paper",
+       "GEO-SYMM6-MULT-SIDES"
+      ],
+      [
+       "2, the two fold lines",
+       null
+      ],
+      [
+       "4, the two fold lines and both diagonals",
+       "GEO-SYMM6-MULT-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Lines l and m cross at right angles, and both are lines of symmetry of a pattern on grid paper. In one of the four corners made by l and m, 3 squares are coloured, and none of them touches l or m. How many squares are coloured in the whole pattern?",
+     "hint": "Reflect in l first. Then reflect everything you have in m.",
+     "check": "len(set((a*x, b*y) for x, y in [(2, 3), (3, 5), (4, 2)] for a in (1, -1) for b in (1, -1))) == 12",
+     "opts": [
+      [
+       "12",
+       null
+      ],
+      [
+       "6",
+       "GEO-SYMM6-MULT-STOP"
+      ],
+      [
+       "9",
+       "GEO-SYMM6-MULT-STOP"
+      ],
+      [
+       "24",
+       "GEO-SYMM6-MULT-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Anu says, \"Every figure with 4 sides has 4 lines of symmetry.\" Which figure shows that she is wrong, and why?",
+     "hint": "Find a figure with 4 sides and fewer folds that work.",
+     "check": "(lambda p: set((-x, y) for x, y in p) == p and set((x, -y) for x, y in p) == p and set((y, x) for x, y in p) != p)({(2, 1), (2, -1), (-2, 1), (-2, -1)})",
+     "opts": [
+      [
+       "A square, as only its two middle lines work",
+       "GEO-SYMM6-MULT-STOP"
+      ],
+      [
+       "No figure, as each side always gives one line",
+       "GEO-SYMM6-MULT-SIDES"
+      ],
+      [
+       "A long rhombus, as only its two middle lines work",
+       "GEO-SYMM6-MULT-HALF"
+      ],
+      [
+       "A long rectangle, as only its two middle lines work",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Sita says, \"A circle has only 2 lines of symmetry, one upright and one flat.\" Gita says, \"Every line drawn across a circle is a line of symmetry.\" Who is right?",
+     "hint": "Fold a round paper along a line that is far from the centre.",
+     "check": "(2*0 - 5)**2 == 25 and (2*1 - 5)**2 != 25",
+     "opts": [
+      [
+       "Sita, as a circle can be folded in half only in these two ways",
+       "GEO-SYMM6-MULT-CIRCLE"
+      ],
+      [
+       "Gita, as every line across a circle gives two halves that coincide",
+       "GEO-SYMM6-MULT-CIRCLE"
+      ],
+      [
+       "Neither, as a circle has no sides and so has no line of symmetry",
+       "GEO-SYMM6-MULT-CIRCLE"
+      ],
+      [
+       "Neither, as only lines through the centre work, and they are countless",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

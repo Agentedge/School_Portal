@@ -1,0 +1,1337 @@
+{
+ "class": 6,
+ "subject": "Mathematics",
+ "chapter_no": 8,
+ "chapter_name": "Data Handling",
+ "source": "SCERT Telangana, Mathematics Class VI, English medium, 2025-26 edition, Chapter 8 Data Handling, pp. 107-118 (sections 8.1 to 8.4.2, Exercises 8.1, 8.2 and 8.3) and the summary on p. 118",
+ "block": "A - recording data, tally marks, pictographs and bar graphs",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "8.1",
+   "seq": 1,
+   "facts_from": "pp. 107-108",
+   "name": "Recording data",
+   "mistakes": [
+    {
+     "code": "STA-DATA6-REC-NUMONLY",
+     "short": "CON",
+     "text": "Thinks that only numbers are data, instead of counting information in words as data too"
+    },
+    {
+     "code": "STA-DATA6-REC-PURPOSE",
+     "short": "CON",
+     "text": "Does not link the data to the decision to be made: goes by a guess, by the place in the list or by just any survey, instead of using the information that answers the question"
+    },
+    {
+     "code": "STA-DATA6-REC-COUNT",
+     "short": "CE",
+     "text": "Misses one entry or counts one twice while going through a list, so the frequency is out by one, instead of counting each entry exactly once"
+    },
+    {
+     "code": "STA-DATA6-REC-VALUE",
+     "short": "CON",
+     "text": "Mixes up the item with its frequency: gives the shoe size where the number of people is wanted, or takes the biggest size for the most common one, instead of reading how many times the item comes"
+    },
+    {
+     "code": "STA-DATA6-REC-WHICH",
+     "short": "CON",
+     "text": "Mixes up three counts: how many times one item comes, how many different items there are, and how many entries there are in all, instead of giving the one that is asked"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What do we call data?",
+     "hint": "Think of a table with prices and with \"yes\" or \"no\" for a camera.",
+     "opts": [
+      [
+       "Information in numbers only, never information in words",
+       "STA-DATA6-REC-NUMONLY"
+      ],
+      [
+       "The biggest number that we can find in a table",
+       "STA-DATA6-REC-VALUE"
+      ],
+      [
+       "Information in numbers or words that helps us to decide",
+       null
+      ],
+      [
+       "The number of different items that are in a list",
+       "STA-DATA6-REC-WHICH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these gives data in words?",
+     "hint": "Think of what you would write down for each child.",
+     "opts": [
+      [
+       "The marks of each child in a test",
+       "STA-DATA6-REC-NUMONLY"
+      ],
+      [
+       "The number of times that mango comes in a list",
+       "STA-DATA6-REC-VALUE"
+      ],
+      [
+       "The favourite fruit of each child",
+       null
+      ],
+      [
+       "The height of each child in centimetres",
+       "STA-DATA6-REC-NUMONLY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Some children named the fruit they want for a picnic: orange, guava, banana, orange, apple, guava, papaya, orange. What is the frequency of orange?",
+     "hint": "Count how many times orange comes.",
+     "check": "len([f for f in (\"orange\",\"guava\",\"banana\",\"orange\",\"apple\",\"guava\",\"papaya\",\"orange\") if f == \"orange\"]) == 3",
+     "opts": [
+      [
+       "3",
+       null
+      ],
+      [
+       "2",
+       "STA-DATA6-REC-COUNT"
+      ],
+      [
+       "5",
+       "STA-DATA6-REC-WHICH"
+      ],
+      [
+       "8",
+       "STA-DATA6-REC-WHICH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Red comes 6 times in a list of favourite colours. What is the number 6 called?",
+     "hint": "It tells how often red comes.",
+     "opts": [
+      [
+       "The number of different colours",
+       "STA-DATA6-REC-WHICH"
+      ],
+      [
+       "The item that is being counted",
+       "STA-DATA6-REC-VALUE"
+      ],
+      [
+       "The number of all entries in the list",
+       "STA-DATA6-REC-WHICH"
+      ],
+      [
+       "The frequency of red",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A shop asked 60 people their shoe size. Size 5: 9 people. Size 6: 15 people. Size 7: 28 people. Size 8: 8 people. Which size should the shop keep the most of?",
+     "hint": "Look at the number of people, not at the size.",
+     "check": "9 + 15 + 28 + 8 == 60 and max(9, 15, 28, 8) == 28",
+     "opts": [
+      [
+       "The same number of each size, to be fair",
+       "STA-DATA6-REC-PURPOSE"
+      ],
+      [
+       "Size 5, as it comes first in the list",
+       "STA-DATA6-REC-PURPOSE"
+      ],
+      [
+       "Size 7, as 28 people wear it",
+       null
+      ],
+      [
+       "Size 8, as 8 is the biggest size",
+       "STA-DATA6-REC-VALUE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Each child in a class named one favourite fruit. Mango: 6, guava: 3, banana: 5, sapota: 2. How many children named a fruit?",
+     "hint": "Every child is counted under one fruit.",
+     "check": "6 + 3 + 5 + 2 == 16",
+     "opts": [
+      [
+       "4",
+       "STA-DATA6-REC-WHICH"
+      ],
+      [
+       "6",
+       "STA-DATA6-REC-WHICH"
+      ],
+      [
+       "15",
+       "STA-DATA6-REC-COUNT"
+      ],
+      [
+       "16",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Rahul wants to choose one game for his class picnic, so that most children enjoy it. What should he write down?",
+     "hint": "Which information answers his question?",
+     "opts": [
+      [
+       "The favourite game of each child",
+       null
+      ],
+      [
+       "The games that were on TV yesterday",
+       "STA-DATA6-REC-PURPOSE"
+      ],
+      [
+       "The roll numbers only, as data must be numbers",
+       "STA-DATA6-REC-NUMONLY"
+      ],
+      [
+       "The height and weight of each child",
+       "STA-DATA6-REC-PURPOSE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "A table of three phones shows the price, \"yes\" or \"no\" for a camera, and the guarantee period. Asha says that only the price is data. Which reply is correct?",
+     "hint": "What does the word data cover?",
+     "opts": [
+      [
+       "No, the guarantee is data too, but \"yes\" and \"no\" are only words",
+       "STA-DATA6-REC-NUMONLY"
+      ],
+      [
+       "Yes, because the price is the only row that is just a number",
+       "STA-DATA6-REC-NUMONLY"
+      ],
+      [
+       "No, all three rows are data, as each helps in choosing",
+       null
+      ],
+      [
+       "Yes, because nothing except the price can matter in choosing",
+       "STA-DATA6-REC-PURPOSE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The number of children in each of 10 families is: 2, 3, 2, 5, 3, 4, 3, 3, 2, 3. What is the frequency of 3?",
+     "hint": "How many families have 3 children?",
+     "check": "len([x for x in (2,3,2,5,3,4,3,3,2,3) if x == 3]) == 5",
+     "opts": [
+      [
+       "6",
+       "STA-DATA6-REC-COUNT"
+      ],
+      [
+       "5",
+       null
+      ],
+      [
+       "3",
+       "STA-DATA6-REC-VALUE"
+      ],
+      [
+       "10",
+       "STA-DATA6-REC-WHICH"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Kiran has a list of 8 favourite colours. He counts and writes: red 4, blue 3, green 1, white 1. How can he know that a count is wrong, even without the list?",
+     "hint": "Add his four counts.",
+     "check": "4 + 3 + 1 + 1 == 9 and 9 != 8",
+     "opts": [
+      [
+       "Colours are words, so they cannot be counted as data",
+       "STA-DATA6-REC-NUMONLY"
+      ],
+      [
+       "The count for red must be 8, as the list has 8 entries",
+       "STA-DATA6-REC-WHICH"
+      ],
+      [
+       "The counts must add up to 4, as there are 4 colours",
+       "STA-DATA6-REC-WHICH"
+      ],
+      [
+       "The counts add up to 9, but there are 8 entries",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A shop wants to sell school shoes for Class 6 children. Survey A asked 200 grown-ups, and size 9 came most often, 90 times. Survey B asked 50 Class 6 children, and size 4 came most often, 22 times. Which size should the shop keep the most of?",
+     "hint": "Who is going to wear the shoes?",
+     "check": "90 > 22 and 200 > 50",
+     "opts": [
+      [
+       "Size 90, as 90 is the biggest number in the surveys",
+       "STA-DATA6-REC-VALUE"
+      ],
+      [
+       "Size 4, as survey B asked the children who will wear them",
+       null
+      ],
+      [
+       "Size 9, as 9 is a bigger size than 4",
+       "STA-DATA6-REC-VALUE"
+      ],
+      [
+       "Size 9, as survey A asked many more people than survey B",
+       "STA-DATA6-REC-PURPOSE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A list of 15 pets has only dogs, cats, cows and parrots. Dog comes 5 times and parrot comes once. Cat comes twice as many times as cow. What is the frequency of cat?",
+     "hint": "First find how many entries are left for cat and cow together.",
+     "check": "15 - 5 - 1 == 9 and 6 + 3 == 9 and 6 == 2*3",
+     "opts": [
+      [
+       "9",
+       "STA-DATA6-REC-WHICH"
+      ],
+      [
+       "4",
+       "STA-DATA6-REC-WHICH"
+      ],
+      [
+       "7",
+       "STA-DATA6-REC-COUNT"
+      ],
+      [
+       "6",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.2",
+   "seq": 2,
+   "facts_from": "pp. 108-111",
+   "name": "Organisation of data: tally marks",
+   "mistakes": [
+    {
+     "code": "STA-DATA6-TAL-GROUP",
+     "short": "CON",
+     "text": "Makes or reads a bundle with the wrong number of marks: takes a crossed bundle as 4, or takes a circle of ten as five, instead of counting what the bundle really holds, which is usually four marks and a fifth across them"
+    },
+    {
+     "code": "STA-DATA6-TAL-BUNDLE",
+     "short": "CON",
+     "text": "Counts a whole bundle as one mark, instead of as five"
+    },
+    {
+     "code": "STA-DATA6-TAL-LEFT",
+     "short": "CE",
+     "text": "Loses some of the marks or entries: counts only the full bundles and leaves out the single marks, or skips an entry in the list, instead of counting them all"
+    },
+    {
+     "code": "STA-DATA6-TAL-SWAP",
+     "short": "CON",
+     "text": "Mixes up the item column with the frequency column: gives the marks scored where the number of students is wanted, or the other way round, instead of reading the right column"
+    },
+    {
+     "code": "STA-DATA6-TAL-ZERO",
+     "short": "CON",
+     "text": "Goes wrong with a row that has no tally marks: says 1, or says that nothing can be told, instead of reading the frequency as 0"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "We usually make tally marks in groups of five. How do we draw the fifth mark?",
+     "hint": "It ties the group together.",
+     "opts": [
+      [
+       "As a standing line beside the first four marks",
+       "STA-DATA6-TAL-GROUP"
+      ],
+      [
+       "As the first mark of the next group",
+       "STA-DATA6-TAL-GROUP"
+      ],
+      [
+       "As one big mark in place of the first four marks",
+       "STA-DATA6-TAL-BUNDLE"
+      ],
+      [
+       "As a line across the first four marks",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In a tally table, the row for bus has 2 bundles of five and 3 single marks. How many buses were counted?",
+     "hint": "Count the bundles in fives, and then go on.",
+     "check": "2*5 + 3 == 13",
+     "opts": [
+      [
+       "5",
+       "STA-DATA6-TAL-BUNDLE"
+      ],
+      [
+       "10",
+       "STA-DATA6-TAL-LEFT"
+      ],
+      [
+       "11",
+       "STA-DATA6-TAL-GROUP"
+      ],
+      [
+       "13",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "How do we show the number 9 with tally marks?",
+     "hint": "Make one full bundle first.",
+     "check": "1*5 + 4 == 9",
+     "opts": [
+      [
+       "1 bundle of five and 4 single marks",
+       null
+      ],
+      [
+       "2 bundles of four and 1 single mark",
+       "STA-DATA6-TAL-GROUP"
+      ],
+      [
+       "9 bundles of five and no single marks",
+       "STA-DATA6-TAL-BUNDLE"
+      ],
+      [
+       "1 bundle of five and no single marks",
+       "STA-DATA6-TAL-LEFT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What does a frequency distribution table show?",
+     "hint": "Think of the last column of the table.",
+     "opts": [
+      [
+       "How big each item in the data is",
+       "STA-DATA6-TAL-SWAP"
+      ],
+      [
+       "How many bundles of tally marks there are",
+       "STA-DATA6-TAL-BUNDLE"
+      ],
+      [
+       "How many times each item comes in the data",
+       null
+      ],
+      [
+       "Only the one item that comes the most often",
+       "STA-DATA6-TAL-LEFT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In a table of test marks, the row for 8 marks has 1 bundle of five and 2 single tally marks. How many students got 8 marks?",
+     "hint": "The tally marks count the students.",
+     "check": "1*5 + 2 == 7",
+     "opts": [
+      [
+       "8",
+       "STA-DATA6-TAL-SWAP"
+      ],
+      [
+       "7",
+       null
+      ],
+      [
+       "3",
+       "STA-DATA6-TAL-BUNDLE"
+      ],
+      [
+       "5",
+       "STA-DATA6-TAL-LEFT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Children named these colours: blue, red, green, blue, white, red, blue, green, blue, blue, white, blue. Which tally row is right for blue?",
+     "hint": "Count blue in the list first.",
+     "check": "len([c for c in (\"blue\",\"red\",\"green\",\"blue\",\"white\",\"red\",\"blue\",\"green\",\"blue\",\"blue\",\"white\",\"blue\") if c == \"blue\"]) == 6",
+     "opts": [
+      [
+       "1 bundle of five and no single marks",
+       "STA-DATA6-TAL-LEFT"
+      ],
+      [
+       "6 bundles of five and no single marks",
+       "STA-DATA6-TAL-BUNDLE"
+      ],
+      [
+       "1 bundle of five and 1 single mark",
+       null
+      ],
+      [
+       "1 bundle of four and 2 single marks",
+       "STA-DATA6-TAL-GROUP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In a table of test marks, there are tally marks beside 6, 7, 9 and 10. There are no tally marks beside 8. What does this tell us?",
+     "hint": "Each tally mark stands for one student.",
+     "opts": [
+      [
+       "8 students got no marks",
+       "STA-DATA6-TAL-SWAP"
+      ],
+      [
+       "We cannot tell who got 8 marks",
+       "STA-DATA6-TAL-ZERO"
+      ],
+      [
+       "One student got 8 marks",
+       "STA-DATA6-TAL-ZERO"
+      ],
+      [
+       "No student got 8 marks",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Vehicles that passed a gate are shown in tally marks. Bus: 2 bundles of five and 1 single. Lorry: 2 bundles and 4 singles. Car: 1 bundle and 2 singles. Auto: 3 singles. How many vehicles passed in all?",
+     "hint": "Find the four frequencies first.",
+     "check": "11 + 14 + 7 + 3 == 35 and 5*(2 + 2 + 1) + 1 + 4 + 2 + 3 == 35",
+     "opts": [
+      [
+       "15",
+       "STA-DATA6-TAL-BUNDLE"
+      ],
+      [
+       "35",
+       null
+      ],
+      [
+       "25",
+       "STA-DATA6-TAL-LEFT"
+      ],
+      [
+       "30",
+       "STA-DATA6-TAL-GROUP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A tally table of test marks shows this. 4 marks: 1 bundle of five. 5 marks: 1 bundle and 3 singles. 7 marks: 1 bundle and 1 single. 10 marks: 2 singles. Which marks did the greatest number of students get?",
+     "hint": "Compare the number of students in each row.",
+     "check": "max(5, 8, 6, 2) == 8 and 5 + 3 == 8",
+     "opts": [
+      [
+       "10 marks",
+       "STA-DATA6-TAL-SWAP"
+      ],
+      [
+       "8 marks",
+       "STA-DATA6-TAL-SWAP"
+      ],
+      [
+       "4, 5 and 7 marks equally",
+       "STA-DATA6-TAL-LEFT"
+      ],
+      [
+       "5 marks",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Rahim circles every ten tally marks. His row for 4-member families has 2 circles and 3 single marks. Sarala crosses every four marks with a fifth. Her row for the same data has 4 bundles and 3 single marks. What can we say?",
+     "hint": "Work out the number in each row.",
+     "check": "2*10 + 3 == 23 and 4*5 + 3 == 23",
+     "opts": [
+      [
+       "Both are right, as each row shows 23",
+       null
+      ],
+      [
+       "Both are wrong, as the rows show 5 and 7",
+       "STA-DATA6-TAL-BUNDLE"
+      ],
+      [
+       "Both are right, as each row shows 20",
+       "STA-DATA6-TAL-LEFT"
+      ],
+      [
+       "Only Sarala is right, as Rahim's row shows 13",
+       "STA-DATA6-TAL-GROUP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "40 children chose one game each. Kabaddi: 2 bundles of five and 4 singles. Cricket: 2 bundles and 1 single. Kho-kho: 1 bundle and 3 singles. The row for chess is torn off. What was in it?",
+     "hint": "The four frequencies add up to 40.",
+     "check": "40 - (14 + 11 + 8) == 7 and 1*5 + 2 == 7",
+     "opts": [
+      [
+       "5 bundles and 2 single marks",
+       "STA-DATA6-TAL-BUNDLE"
+      ],
+      [
+       "1 bundle and 2 single marks",
+       null
+      ],
+      [
+       "3 bundles and no single marks",
+       "STA-DATA6-TAL-LEFT"
+      ],
+      [
+       "2 bundles and 2 single marks",
+       "STA-DATA6-TAL-GROUP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The marks of 12 students are 5, 6, 7, 5, 4, 7, 5, 5, 4, 6, 5, 7. Latha's tally table has 2 marks beside 4, 1 bundle of five beside 5, 2 marks beside 6 and 2 marks beside 7. What is wrong in her table?",
+     "hint": "Add up her tally marks. Do you get 12?",
+     "check": "2 + 5 + 2 + 2 == 11 and [len([x for x in (5,6,7,5,4,7,5,5,4,6,5,7) if x == m]) for m in (4, 5, 6, 7)] == [2, 5, 2, 3]",
+     "opts": [
+      [
+       "The row for 7 should show 7",
+       "STA-DATA6-TAL-SWAP"
+      ],
+      [
+       "The row for 5 shows only 1",
+       "STA-DATA6-TAL-BUNDLE"
+      ],
+      [
+       "The row for 7 should show 3",
+       null
+      ],
+      [
+       "The row for 5 shows only 4",
+       "STA-DATA6-TAL-GROUP"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.3",
+   "seq": 3,
+   "facts_from": "pp. 111-115",
+   "name": "Pictographs",
+   "mistakes": [
+    {
+     "code": "STA-DATA6-PIC-SCALE",
+     "short": "CON",
+     "text": "Does not use the scale: gives the number of pictures, or only the number written in the scale, instead of number of pictures × scale"
+    },
+    {
+     "code": "STA-DATA6-PIC-PART",
+     "short": "CON",
+     "text": "Leaves out a part of a picture or takes it as a full one, instead of giving it its part of the scale"
+    },
+    {
+     "code": "STA-DATA6-PIC-OPER",
+     "short": "STEP",
+     "text": "Does the wrong operation with the scale: multiplies to find the number of pictures, or divides, adds or takes away where it does not fit, instead of picture count × scale = number, and number ÷ scale = picture count"
+    },
+    {
+     "code": "STA-DATA6-PIC-ASK",
+     "short": "STEP",
+     "text": "Answers another question than the one asked: gives a sum for a difference, or takes one number for the total, instead of going back to what the question wants"
+    },
+    {
+     "code": "STA-DATA6-PIC-FIT",
+     "short": "CON",
+     "text": "Does not see what a scale is for: chooses one that needs too many pictures or many odd parts of pictures, or thinks the scale fixes how many pictures to draw, instead of choosing a number that goes well into all the data"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Beside a pictograph of books it says \"1 picture = 5 books\". What does this mean?",
+     "hint": "It is the scale of the pictograph.",
+     "opts": [
+      [
+       "There are 5 books in all",
+       "STA-DATA6-PIC-SCALE"
+      ],
+      [
+       "Each row must have 5 pictures",
+       "STA-DATA6-PIC-FIT"
+      ],
+      [
+       "Each picture stands for 1 book",
+       "STA-DATA6-PIC-SCALE"
+      ],
+      [
+       "Each picture stands for 5 books",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In a pictograph, 1 picture stands for 4 tractors. A village has 8 pictures. How many tractors does it have?",
+     "hint": "Each of the 8 pictures is worth 4.",
+     "check": "8*4 == 32",
+     "opts": [
+      [
+       "8",
+       "STA-DATA6-PIC-SCALE"
+      ],
+      [
+       "32",
+       null
+      ],
+      [
+       "2",
+       "STA-DATA6-PIC-OPER"
+      ],
+      [
+       "12",
+       "STA-DATA6-PIC-OPER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Ahmed sold 80 fruits on Wednesday. In his pictograph, 1 picture stands for 5 fruits. How many pictures does he draw for Wednesday?",
+     "hint": "How many fives are there in 80?",
+     "check": "80//5 == 16 and 80 % 5 == 0",
+     "opts": [
+      [
+       "16",
+       null
+      ],
+      [
+       "400",
+       "STA-DATA6-PIC-OPER"
+      ],
+      [
+       "80",
+       "STA-DATA6-PIC-SCALE"
+      ],
+      [
+       "75",
+       "STA-DATA6-PIC-OPER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In a pictograph, 1 picture stands for 10 cycles. The row for Class 8 has 4 full pictures and half a picture. How many cycles are there in Class 8?",
+     "hint": "What is half of 10?",
+     "check": "4*10 + 10//2 == 45",
+     "opts": [
+      [
+       "45",
+       null
+      ],
+      [
+       "40",
+       "STA-DATA6-PIC-PART"
+      ],
+      [
+       "50",
+       "STA-DATA6-PIC-PART"
+      ],
+      [
+       "4 and a half",
+       "STA-DATA6-PIC-SCALE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A school has 350 children. Why do we let one picture stand for many children in its pictograph?",
+     "hint": "Think of the work if each child has a picture.",
+     "opts": [
+      [
+       "Each picture then shows only one child",
+       "STA-DATA6-PIC-SCALE"
+      ],
+      [
+       "A pictograph must have the same number in each row",
+       "STA-DATA6-PIC-FIT"
+      ],
+      [
+       "Otherwise we would have to draw 350 pictures",
+       null
+      ],
+      [
+       "A pictograph can have only one picture in a row",
+       "STA-DATA6-PIC-FIT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In a pictograph of watches, 1 picture stands for 100 watches. Thursday has 4 pictures. Wednesday has 2 pictures and half a picture. How many more watches were made on Thursday than on Wednesday?",
+     "hint": "Find the watches for each day first.",
+     "check": "4*100 - (2*100 + 50) == 150",
+     "opts": [
+      [
+       "200",
+       "STA-DATA6-PIC-PART"
+      ],
+      [
+       "150",
+       null
+      ],
+      [
+       "650",
+       "STA-DATA6-PIC-ASK"
+      ],
+      [
+       "1 and a half",
+       "STA-DATA6-PIC-SCALE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A factory made 300, 350, 250 and 400 watches on four days. You want only whole pictures in the pictograph, and not too many of them. Which scale is best?",
+     "hint": "The scale must divide all four numbers.",
+     "check": "gcd(gcd(300, 350), gcd(250, 400)) == 50 and 350 % 30 != 0 and 300 % 400 != 0",
+     "opts": [
+      [
+       "1 picture = 50 watches",
+       null
+      ],
+      [
+       "1 picture = 1 watch",
+       "STA-DATA6-PIC-FIT"
+      ],
+      [
+       "1 picture = 30 watches",
+       "STA-DATA6-PIC-FIT"
+      ],
+      [
+       "1 picture = 400 watches",
+       "STA-DATA6-PIC-FIT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In a pictograph, a row of 7 pictures stands for 42 students. All pictures are full ones. How many students does 1 picture stand for?",
+     "hint": "7 equal parts make 42.",
+     "check": "42//7 == 6 and 42 % 7 == 0",
+     "opts": [
+      [
+       "35",
+       "STA-DATA6-PIC-OPER"
+      ],
+      [
+       "6",
+       null
+      ],
+      [
+       "294",
+       "STA-DATA6-PIC-OPER"
+      ],
+      [
+       "7",
+       "STA-DATA6-PIC-SCALE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A class has 35 students. A pictograph shows how many of them play each game, and 1 picture stands for 3 students. There are 4 pictures for cricket, 3 for kabaddi and 2 for chess. Nobody plays two games. How many students play none of these games?",
+     "hint": "First find how many students play.",
+     "check": "35 - (3 + 2 + 4)*3 == 8",
+     "opts": [
+      [
+       "26",
+       "STA-DATA6-PIC-SCALE"
+      ],
+      [
+       "8",
+       null
+      ],
+      [
+       "27",
+       "STA-DATA6-PIC-ASK"
+      ],
+      [
+       "9",
+       "STA-DATA6-PIC-SCALE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The scale of a pictograph is missing. The row for Class 6 has 8 pictures, and we know that Class 6 has 160 books. The row for Class 7 has 5 pictures and half a picture. How many books does Class 7 have?",
+     "hint": "Find what one picture is worth from the Class 6 row.",
+     "check": "160//8 == 20 and 5*20 + 10 == 110",
+     "opts": [
+      [
+       "100",
+       "STA-DATA6-PIC-PART"
+      ],
+      [
+       "120",
+       "STA-DATA6-PIC-PART"
+      ],
+      [
+       "110",
+       null
+      ],
+      [
+       "5 and a half",
+       "STA-DATA6-PIC-SCALE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "School P shows its trees with 6 pictures, and 1 picture is 10 trees. School Q shows its trees with 4 pictures, and 1 picture is 20 trees. Sunil says that P has more trees. What is the best reply?",
+     "hint": "Find the number of trees in each school.",
+     "check": "6*10 == 60 and 4*20 == 80 and 80 > 60",
+     "opts": [
+      [
+       "He is wrong, as P has 60 trees and Q has 80",
+       null
+      ],
+      [
+       "He is right, as 6 pictures are more than 4 pictures",
+       "STA-DATA6-PIC-SCALE"
+      ],
+      [
+       "He is wrong, as P has 16 trees and Q has 24",
+       "STA-DATA6-PIC-OPER"
+      ],
+      [
+       "No one can tell, as the two scales are not the same",
+       "STA-DATA6-PIC-FIT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A row has 15 pictures, and 1 picture stands for 4 children. The same pictograph is drawn again with 1 picture for 8 children. How many pictures does the row have now?",
+     "hint": "How many children does the row stand for?",
+     "check": "15*4 == 60 and 60/8 == 7.5",
+     "opts": [
+      [
+       "8",
+       "STA-DATA6-PIC-PART"
+      ],
+      [
+       "7 and a half",
+       null
+      ],
+      [
+       "15",
+       "STA-DATA6-PIC-SCALE"
+      ],
+      [
+       "30",
+       "STA-DATA6-PIC-OPER"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.4",
+   "seq": 4,
+   "facts_from": "pp. 116-118",
+   "name": "Bar graphs",
+   "mistakes": [
+    {
+     "code": "STA-DATA6-BAR-WIDTH",
+     "short": "CON",
+     "text": "Thinks that the width of a bar or the gap beside it shows the amount, so bars may have different widths, instead of the same width, equal gaps and only the length showing the amount"
+    },
+    {
+     "code": "STA-DATA6-BAR-SCALE",
+     "short": "CON",
+     "text": "Does not use the scale: takes the centimetres as the number, or the number as the centimetres, instead of working with what 1 cm stands for"
+    },
+    {
+     "code": "STA-DATA6-BAR-OPER",
+     "short": "STEP",
+     "text": "Does the wrong operation with the scale: multiplies, adds or takes away, instead of number ÷ scale = length, and length × scale = number"
+    },
+    {
+     "code": "STA-DATA6-BAR-BETWEEN",
+     "short": "CE",
+     "text": "Goes wrong with a bar that ends between two marks: reads the mark below or above it, or chooses a scale that gives many such bars, instead of working out the value in between"
+    },
+    {
+     "code": "STA-DATA6-BAR-AXIS",
+     "short": "CON",
+     "text": "Mixes up what goes along the two axes, or thinks that bars must stand upright, instead of names along one axis and numbers along the other, with upright or sideways bars"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In a bar graph, what shows the frequency of an item?",
+     "hint": "It is different for different bars.",
+     "opts": [
+      [
+       "The gap beside its bar",
+       "STA-DATA6-BAR-WIDTH"
+      ],
+      [
+       "The width of its bar",
+       "STA-DATA6-BAR-WIDTH"
+      ],
+      [
+       "The length of its bar",
+       null
+      ],
+      [
+       "The name of its bar",
+       "STA-DATA6-BAR-AXIS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which sentence is true for the bars of a bar graph?",
+     "hint": "Think of how a neat bar graph is drawn.",
+     "opts": [
+      [
+       "All bars have the same width",
+       null
+      ],
+      [
+       "All bars must stand upright",
+       "STA-DATA6-BAR-AXIS"
+      ],
+      [
+       "A longer bar must be wider too",
+       "STA-DATA6-BAR-WIDTH"
+      ],
+      [
+       "A longer bar needs a bigger gap after it",
+       "STA-DATA6-BAR-WIDTH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "35 people in a colony work for the government. On a bar graph, 1 cm stands for 5 people. How long is their bar?",
+     "hint": "How many fives are there in 35?",
+     "check": "35//5 == 7 and 35 % 5 == 0",
+     "opts": [
+      [
+       "30 cm",
+       "STA-DATA6-BAR-OPER"
+      ],
+      [
+       "35 cm",
+       "STA-DATA6-BAR-SCALE"
+      ],
+      [
+       "175 cm",
+       "STA-DATA6-BAR-OPER"
+      ],
+      [
+       "7 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In a bar graph of library books, 1 cm stands for 10 books. The bar for story books is 6 cm long. How many story books are there?",
+     "hint": "Each centimetre is worth 10 books.",
+     "check": "6*10 == 60",
+     "opts": [
+      [
+       "60",
+       null
+      ],
+      [
+       "6",
+       "STA-DATA6-BAR-SCALE"
+      ],
+      [
+       "10",
+       "STA-DATA6-BAR-SCALE"
+      ],
+      [
+       "16",
+       "STA-DATA6-BAR-OPER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "You draw upright bars to show how many hours a car, a bus and a train take to reach Tirupati. What do you mark along the upright line, the Y-axis?",
+     "hint": "The height of the bar shows this.",
+     "opts": [
+      [
+       "Only centimetres, without any hours",
+       "STA-DATA6-BAR-SCALE"
+      ],
+      [
+       "The names car, bus and train",
+       "STA-DATA6-BAR-AXIS"
+      ],
+      [
+       "The width of each bar",
+       "STA-DATA6-BAR-WIDTH"
+      ],
+      [
+       "The number of hours",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The Y-axis of a bar graph is marked 0, 20, 40, 60, 80 and so on, 1 cm apart. It shows the number of persons. A bar ends exactly half way between 60 and 80. How many persons does it show?",
+     "hint": "What number is in the middle of 60 and 80?",
+     "check": "(60 + 80)//2 == 70",
+     "opts": [
+      [
+       "70",
+       null
+      ],
+      [
+       "60",
+       "STA-DATA6-BAR-BETWEEN"
+      ],
+      [
+       "80",
+       "STA-DATA6-BAR-BETWEEN"
+      ],
+      [
+       "3 and a half",
+       "STA-DATA6-BAR-SCALE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Some animals live for 40, 50, 15, 10 and 70 years. Your page has room for bars up to 15 cm. You want every bar to be a whole number of centimetres. Which scale should you take?",
+     "hint": "Find the longest bar for each scale.",
+     "check": "all(x % 5 == 0 and x//5 <= 15 for x in (40, 50, 15, 10, 70)) and 70 > 15 and 70 % 4 != 0 and 50 % 20 != 0",
+     "opts": [
+      [
+       "1 cm = 1 year",
+       "STA-DATA6-BAR-SCALE"
+      ],
+      [
+       "1 cm = 5 years",
+       null
+      ],
+      [
+       "1 cm = 4 years",
+       "STA-DATA6-BAR-BETWEEN"
+      ],
+      [
+       "1 cm = 20 years",
+       "STA-DATA6-BAR-BETWEEN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Ravi draws the same data twice with the same scale, once with upright bars and once with sideways bars. What is the same in both graphs?",
+     "hint": "Which part of a bar shows the frequency?",
+     "opts": [
+      [
+       "The place of the names, always on the X-axis",
+       "STA-DATA6-BAR-AXIS"
+      ],
+      [
+       "Nothing, as sideways bars show other data",
+       "STA-DATA6-BAR-AXIS"
+      ],
+      [
+       "The length of the bar for each item",
+       null
+      ],
+      [
+       "Nothing, as sideways bars must be wider",
+       "STA-DATA6-BAR-WIDTH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "120 students each chose one hobby: playing 45, reading 30, TV 20, music 10, and the rest painting. On a bar graph, 1 cm stands for 5 students. How long is the bar for painting?",
+     "hint": "First find how many chose painting.",
+     "check": "(120 - 45 - 30 - 20 - 10) == 15 and 15//5 == 3",
+     "opts": [
+      [
+       "3 cm",
+       null
+      ],
+      [
+       "10 cm",
+       "STA-DATA6-BAR-OPER"
+      ],
+      [
+       "15 cm",
+       "STA-DATA6-BAR-SCALE"
+      ],
+      [
+       "75 cm",
+       "STA-DATA6-BAR-OPER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In a bar graph of farm animals, the bar for cows is 6 cm long and shows 48 cows. The bar for goats is 4 cm longer. How many goats are there?",
+     "hint": "Find what 1 cm stands for.",
+     "check": "48//6 == 8 and (6 + 4)*8 == 80",
+     "opts": [
+      [
+       "52",
+       "STA-DATA6-BAR-SCALE"
+      ],
+      [
+       "10",
+       "STA-DATA6-BAR-SCALE"
+      ],
+      [
+       "80",
+       null
+      ],
+      [
+       "480",
+       "STA-DATA6-BAR-OPER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Anu's graph shows her rice sales with a 5 cm bar, and 1 cm is 20 kg. Babu's graph shows his rice sales with an 8 cm bar, and 1 cm is 10 kg. Babu says that he sold more, as his bar is longer. What is the best reply?",
+     "hint": "Find the kilograms for each one.",
+     "check": "5*20 == 100 and 8*10 == 80 and 100 > 80",
+     "opts": [
+      [
+       "No one can tell until we know how wide the bars are",
+       "STA-DATA6-BAR-WIDTH"
+      ],
+      [
+       "He is right, as 8 cm is longer than 5 cm",
+       "STA-DATA6-BAR-SCALE"
+      ],
+      [
+       "He is wrong, as Anu sold 25 kg and he sold 18 kg",
+       "STA-DATA6-BAR-OPER"
+      ],
+      [
+       "He is wrong, as Anu sold 100 kg and he sold 80 kg",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Neha shows 40 farmers, 10 shopkeepers, 15 drivers and 5 tailors, and 1 cm stands for 5 people. Her bars are 8 cm, 2 cm, 3 cm and 1 cm long. She makes the farmers' bar twice as wide as the others, because most people are farmers. What should she change?",
+     "hint": "Check the lengths first, and then the widths.",
+     "check": "[n//5 for n in (40, 10, 15, 5)] == [8, 2, 3, 1]",
+     "opts": [
+      [
+       "The farmers' bar should be 40 cm long",
+       "STA-DATA6-BAR-SCALE"
+      ],
+      [
+       "The farmers' bar should be as wide as the others",
+       null
+      ],
+      [
+       "Nothing, as the biggest group needs the widest bar",
+       "STA-DATA6-BAR-WIDTH"
+      ],
+      [
+       "The shopkeepers' bar should be 50 cm long",
+       "STA-DATA6-BAR-OPER"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

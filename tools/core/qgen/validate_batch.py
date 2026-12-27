@@ -7,6 +7,7 @@ from math import gcd, lcm, sqrt, log, log10, log2, isclose
 SHORT = {"Mathematics": {"SE", "CE", "CON", "STEP", "UNIT", "NOT"},
          "Physical Science": {"CON", "FORM", "UNIT", "CALC", "DIA", "MECH"},
          "Biological Science": {"TERM", "DIA", "LABEL", "PROC", "EX", "MECH"},
+         "General Science": {"TERM", "DIA", "LABEL", "PROC", "EX", "MECH", "UNIT", "CALC"},
          "Social Studies": {"FACT", "CHRON", "CAUSE", "DEF", "MAP", "ANAL"},
          "English": {"GRAM", "VOCAB", "SPELL", "STRUCT", "CONT", "L1"},
          "Telugu": {"GRAM", "SCRIPT", "VOCAB", "SPELL", "STRUCT", "REG"},
