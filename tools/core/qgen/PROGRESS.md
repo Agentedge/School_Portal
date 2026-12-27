@@ -115,103 +115,103 @@ Languages wait. Topic codes and names are the ones in the database. Each block b
 
 | Chapter | Block | Topics | Status |
 |---|---|---|---|
-| 1 Integers | A | 1.1, 1.2, 1.3 | to do |
-| 1 Integers | B | 1.4, 1.5, 1.6 | to do |
-| 2 Fractions, Decimals and Rational Numbers | A | 2.1, 2.2, 2.3, 2.4 | to do |
-| 2 Fractions, Decimals and Rational Numbers | B | 2.5, 2.6, 2.7, 2.8 | to do |
-| 3 Simple Equations | A | 3.1, 3.2, 3.3 | to do |
-| 4 Lines and Angles | A | 4.1, 4.2, 4.3 | to do |
-| 4 Lines and Angles | B | 4.4, 4.5, 4.6 | to do |
-| 5 Triangle and Its Properties | A | 5.1, 5.2, 5.3 | to do |
-| 5 Triangle and Its Properties | B | 5.4, 5.5, 5.6 | to do |
-| 6 Ratio - Applications | A | 6.1, 6.2, 6.3, 6.4, 6.5 | to do |
-| 6 Ratio - Applications | B | 6.6, 6.7, 6.8, 6.9, 6.10 | to do |
-| 7 Data Handling | A | 7.1, 7.2, 7.3 | to do |
-| 7 Data Handling | B | 7.4, 7.5, 7.6 | to do |
-| 8 Congruency of Triangles | A | 8.1, 8.2, 8.3 | to do |
-| 8 Congruency of Triangles | B | 8.4, 8.5, 8.6 | to do |
-| 9 Construction of Triangles | A | 9.1, 9.2, 9.3, 9.4, 9.5 | to do |
-| 10 Algebraic Expressions | A | 10.1, 10.2, 10.3, 10.4, 10.5 | to do |
-| 10 Algebraic Expressions | B | 10.6, 10.7, 10.8, 10.9, 10.10 | to do |
-| 11 Powers and Exponents | A | 11.1, 11.2, 11.3, 11.4, 11.5 | to do |
-| 11 Powers and Exponents | B | 11.6, 11.7, 11.8, 11.9 | to do |
-| 12 Quadrilaterals | A | 12.1, 12.2, 12.3, 12.4 | to do |
-| 12 Quadrilaterals | B | 12.5, 12.6, 12.7, 12.8 | to do |
-| 13 Area and Perimeter | A | 13.1, 13.2, 13.3, 13.4, 13.5 | to do |
-| 14 Understanding 3D and 2D Shapes | A | 14.1, 14.2, 14.3 | to do |
-| 15 Symmetry | A | 15.1, 15.2, 15.3 | to do |
+| 1 Integers | A | 1.1, 1.2, 1.3 | drafted (36) |
+| 1 Integers | B | 1.4, 1.5, 1.6 | drafted (36) |
+| 2 Fractions, Decimals and Rational Numbers | A | 2.1, 2.2, 2.3, 2.4 | drafted (48) |
+| 2 Fractions, Decimals and Rational Numbers | B | 2.5, 2.6, 2.7, 2.8 | drafted (48) |
+| 3 Simple Equations | A | 3.1, 3.2, 3.3 | drafted (36) |
+| 4 Lines and Angles | A | 4.1, 4.2, 4.3 | drafted (36) |
+| 4 Lines and Angles | B | 4.4, 4.5, 4.6 | drafted (36) |
+| 5 Triangle and Its Properties | A | 5.1, 5.2, 5.3 | drafted (36) |
+| 5 Triangle and Its Properties | B | 5.4, 5.5, 5.6 | drafted (36) |
+| 6 Ratio - Applications | A | 6.1, 6.2, 6.3, 6.4, 6.5 | drafted (60) |
+| 6 Ratio - Applications | B | 6.6, 6.7, 6.8, 6.9, 6.10 | drafted (60) |
+| 7 Data Handling | A | 7.1, 7.2, 7.3 | drafted (36) |
+| 7 Data Handling | B | 7.4, 7.5, 7.6 | drafted (36) |
+| 8 Congruency of Triangles | A | 8.1, 8.2, 8.3 | drafted (36) |
+| 8 Congruency of Triangles | B | 8.4, 8.5, 8.6 | drafted (36) |
+| 9 Construction of Triangles | A | 9.1, 9.2, 9.3, 9.4, 9.5 | drafted (60) |
+| 10 Algebraic Expressions | A | 10.1, 10.2, 10.3, 10.4, 10.5 | drafted (60) |
+| 10 Algebraic Expressions | B | 10.6, 10.7, 10.8, 10.9, 10.10 | drafted (60) |
+| 11 Powers and Exponents | A | 11.1, 11.2, 11.3, 11.4, 11.5 | drafted (60) |
+| 11 Powers and Exponents | B | 11.6, 11.7, 11.8, 11.9 | drafted (48) |
+| 12 Quadrilaterals | A | 12.1, 12.2, 12.3, 12.4 | drafted (48) |
+| 12 Quadrilaterals | B | 12.5, 12.6, 12.7, 12.8 | drafted (48) |
+| 13 Area and Perimeter | A | 13.1, 13.2, 13.3, 13.4, 13.5 | drafted (60) |
+| 14 Understanding 3D and 2D Shapes | A | 14.1, 14.2, 14.3 | drafted (36) |
+| 15 Symmetry | A | 15.1, 15.2, 15.3 | drafted (36) |
 
 ### Class 7 General Science
 
 | Chapter | Block | Topics | Status |
 |---|---|---|---|
-| 1 Food Components | A | 1.1, 1.2, 1.3, 1.4, 1.5 | to do |
-| 2 Acids and Bases | A | 2.1, 2.2, 2.3, 2.4 | to do |
-| 2 Acids and Bases | B | 2.5, 2.6, 2.7 | to do |
-| 3 Silk - Wool | A | 3.1, 3.2, 3.3, 3.4, 3.5 | to do |
-| 4 Motion - Time | A | 4.1, 4.2, 4.3, 4.4, 4.5 | to do |
-| 5 Heat - Measurement | A | 5.1, 5.2, 5.3, 5.4, 5.5 | to do |
-| 6 Weather - Climate | A | 6.1, 6.2, 6.3 | to do |
-| 6 Weather - Climate | B | 6.4, 6.5, 6.6 | to do |
-| 7 Electric Current - It's Effect | A | 7.1, 7.2, 7.3 | to do |
-| 7 Electric Current - It's Effect | B | 7.4, 7.5, 7.6 | to do |
-| 8 Air, Winds and Cyclones | A | 8.1, 8.2, 8.3, 8.4, 8.5 | to do |
-| 9 Reflection of Light | A | 9.1, 9.2, 9.3, 9.4 | to do |
-| 9 Reflection of Light | B | 9.5, 9.6, 9.7, 9.8 | to do |
-| 10 Nutrition in Plants | A | 10.1, 10.2, 10.3, 10.4, 10.5 | to do |
-| 11 Respiration in Organisms | A | 11.1, 11.2, 11.3, 11.4 | to do |
-| 12 Reproduction in Plants | A | 12.1, 12.2, 12.3, 12.4 | to do |
-| 12 Reproduction in Plants | B | 12.5, 12.6, 12.7, 12.8 | to do |
-| 13 Seed Dispersal | A | 13.1, 13.2, 13.3, 13.4 | to do |
-| 14 Water - Too Little to Waste | A | 14.1, 14.2, 14.3, 14.4 | to do |
-| 14 Water - Too Little to Waste | B | 14.5, 14.6, 14.7 | to do |
-| 15 Soil - Our Life | A | 15.1, 15.2, 15.3, 15.4 | to do |
-| 15 Soil - Our Life | B | 15.5, 15.6, 15.7, 15.8 | to do |
-| 16 Forest - Our Life | A | 16.1, 16.2, 16.3, 16.4, 16.5 | to do |
-| 17 Changes Around Us | A | 17.1, 17.2, 17.3 | to do |
-| 17 Changes Around Us | B | 17.4, 17.5, 17.6 | to do |
+| 1 Food Components | A | 1.1, 1.2, 1.3, 1.4, 1.5 | drafted (60) |
+| 2 Acids and Bases | A | 2.1, 2.2, 2.3, 2.4 | drafted (48) |
+| 2 Acids and Bases | B | 2.5, 2.6, 2.7 | drafted (36) |
+| 3 Silk - Wool | A | 3.1, 3.2, 3.3, 3.4, 3.5 | drafted (60) |
+| 4 Motion - Time | A | 4.1, 4.2, 4.3, 4.4, 4.5 | drafted (60) |
+| 5 Heat - Measurement | A | 5.1, 5.2, 5.3, 5.4, 5.5 | drafted (60) |
+| 6 Weather - Climate | A | 6.1, 6.2, 6.3 | drafted (36) |
+| 6 Weather - Climate | B | 6.4, 6.5, 6.6 | drafted (36) |
+| 7 Electric Current - It's Effect | A | 7.1, 7.2, 7.3 | drafted (36) |
+| 7 Electric Current - It's Effect | B | 7.4, 7.5, 7.6 | drafted (36) |
+| 8 Air, Winds and Cyclones | A | 8.1, 8.2, 8.3, 8.4, 8.5 | drafted (60) |
+| 9 Reflection of Light | A | 9.1, 9.2, 9.3, 9.4 | drafted (48) |
+| 9 Reflection of Light | B | 9.5, 9.6, 9.7, 9.8 | drafted (48) |
+| 10 Nutrition in Plants | A | 10.1, 10.2, 10.3, 10.4, 10.5 | drafted (60) |
+| 11 Respiration in Organisms | A | 11.1, 11.2, 11.3, 11.4 | drafted (48) |
+| 12 Reproduction in Plants | A | 12.1, 12.2, 12.3, 12.4 | drafted (48) |
+| 12 Reproduction in Plants | B | 12.5, 12.6, 12.7, 12.8 | drafted (48) |
+| 13 Seed Dispersal | A | 13.1, 13.2, 13.3, 13.4 | drafted (48) |
+| 14 Water - Too Little to Waste | A | 14.1, 14.2, 14.3, 14.4 | drafted (48) |
+| 14 Water - Too Little to Waste | B | 14.5, 14.6, 14.7 | drafted (36) |
+| 15 Soil - Our Life | A | 15.1, 15.2, 15.3, 15.4 | drafted (48) |
+| 15 Soil - Our Life | B | 15.5, 15.6, 15.7, 15.8 | drafted (48) |
+| 16 Forest - Our Life | A | 16.1, 16.2, 16.3, 16.4, 16.5 | drafted (60) |
+| 17 Changes Around Us | A | 17.1, 17.2, 17.3 | drafted (36) |
+| 17 Changes Around Us | B | 17.4, 17.5, 17.6 | drafted (36) |
 
 ### Class 7 Social Studies
 
 | Chapter | Block | Topics | Status |
 |---|---|---|---|
-| 1 Reading Maps of Different kinds | A | 1.1, 1.2, 1.3, 1.4, 1.5 | to do |
-| 2 Rain and Rivers | A | 2.1, 2.2, 2.3, 2.4, 2.5 | to do |
-| 2 Rain and Rivers | B | 2.6, 2.7, 2.8, 2.9 | to do |
-| 3 Tanks and Ground Water | A | 3.1, 3.2, 3.3, 3.4 | to do |
-| 3 Tanks and Ground Water | B | 3.5, 3.6, 3.7 | to do |
-| 4 Oceans and Fishing | A | 4.1, 4.2, 4.3 | to do |
-| 4 Oceans and Fishing | B | 4.4, 4.5, 4.6 | to do |
-| 5 Europe | A | 5.1, 5.2, 5.3, 5.4 | to do |
-| 5 Europe | B | 5.5, 5.6, 5.7 | to do |
-| 6 Africa | A | 6.1, 6.2, 6.3 | to do |
-| 6 Africa | B | 6.4, 6.5, 6.6 | to do |
-| 7 Handicrafts and Handlooms | A | 7.1, 7.2, 7.3, 7.4, 7.5 | to do |
-| 8 Industrial Revolution | A | 8.1, 8.2, 8.3, 8.4 | to do |
-| 8 Industrial Revolution | B | 8.5, 8.6, 8.7, 8.8 | to do |
-| 9 Production in a Factory - A Paper Mill | A | 9.1, 9.2, 9.3 | to do |
-| 9 Production in a Factory - A Paper Mill | B | 9.4, 9.5, 9.6 | to do |
-| 10 Importance of Transport System | A | 10.1, 10.2, 10.3 | to do |
-| 10 Importance of Transport System | B | 10.4, 10.5, 10.6 | to do |
-| 11 New Kings and Kingdoms | A | 11.1, 11.2, 11.3 | to do |
-| 11 New Kings and Kingdoms | B | 11.4, 11.5, 11.6 | to do |
-| 12 The Kakatiyas - Emergence of a Regional Kingdom | A | 12.1, 12.2, 12.3 | to do |
-| 12 The Kakatiyas - Emergence of a Regional Kingdom | B | 12.4, 12.5, 12.6 | to do |
-| 13 The Kings of Vijayanagara | A | 13.1, 13.2, 13.3, 13.4, 13.5 | to do |
-| 14 Mughal Empire | A | 14.1, 14.2, 14.3 | to do |
-| 14 Mughal Empire | B | 14.4, 14.5, 14.6 | to do |
-| 15 Establishment of the British Empire in India | A | 15.1, 15.2, 15.3, 15.4 | to do |
-| 15 Establishment of the British Empire in India | B | 15.5, 15.6, 15.7 | to do |
-| 16 Making of Laws in the State Assembly | A | 16.1, 16.2, 16.3, 16.4 | to do |
-| 17 Implementation of Laws in the District | A | 17.1, 17.2, 17.3, 17.4 | to do |
-| 18 Caste Discrimination and the Struggle for Equalities | A | 18.1, 18.2, 18.3, 18.4 | to do |
-| 19 Livelihood and Struggles of Urban Workers | A | 19.1, 19.2, 19.3 | to do |
-| 19 Livelihood and Struggles of Urban Workers | B | 19.4, 19.5, 19.6 | to do |
-| 20 Folk - Religion | A | 20.1, 20.2, 20.3, 20.4, 20.5 | to do |
-| 21 Devotional Paths to the Divine | A | 21.1, 21.2, 21.3, 21.4 | to do |
-| 21 Devotional Paths to the Divine | B | 21.5, 21.6, 21.7, 21.8 | to do |
-| 22 Rulers and Buildings | A | 22.1, 22.2, 22.3, 22.4 | to do |
-| 22 Rulers and Buildings | B | 22.5, 22.6, 22.7 | to do |
+| 1 Reading Maps of Different kinds | A | 1.1, 1.2, 1.3, 1.4, 1.5 | drafted (60) |
+| 2 Rain and Rivers | A | 2.1, 2.2, 2.3, 2.4, 2.5 | drafted (60) |
+| 2 Rain and Rivers | B | 2.6, 2.7, 2.8, 2.9 | drafted (48) |
+| 3 Tanks and Ground Water | A | 3.1, 3.2, 3.3, 3.4 | drafted (48) |
+| 3 Tanks and Ground Water | B | 3.5, 3.6, 3.7 | drafted (36) |
+| 4 Oceans and Fishing | A | 4.1, 4.2, 4.3 | drafted (36) |
+| 4 Oceans and Fishing | B | 4.4, 4.5, 4.6 | drafted (36) |
+| 5 Europe | A | 5.1, 5.2, 5.3, 5.4 | drafted (48) |
+| 5 Europe | B | 5.5, 5.6, 5.7 | drafted (36) |
+| 6 Africa | A | 6.1, 6.2, 6.3 | drafted (36) |
+| 6 Africa | B | 6.4, 6.5, 6.6 | drafted (36) |
+| 7 Handicrafts and Handlooms | A | 7.1, 7.2, 7.3, 7.4, 7.5 | drafted (60) |
+| 8 Industrial Revolution | A | 8.1, 8.2, 8.3, 8.4 | drafted (48) |
+| 8 Industrial Revolution | B | 8.5, 8.6, 8.7, 8.8 | drafted (48) |
+| 9 Production in a Factory - A Paper Mill | A | 9.1, 9.2, 9.3 | drafted (36) |
+| 9 Production in a Factory - A Paper Mill | B | 9.4, 9.5, 9.6 | drafted (36) |
+| 10 Importance of Transport System | A | 10.1, 10.2, 10.3 | drafted (36) |
+| 10 Importance of Transport System | B | 10.4, 10.5, 10.6 | drafted (36) |
+| 11 New Kings and Kingdoms | A | 11.1, 11.2, 11.3 | drafted (36) |
+| 11 New Kings and Kingdoms | B | 11.4, 11.5, 11.6 | drafted (36) |
+| 12 The Kakatiyas - Emergence of a Regional Kingdom | A | 12.1, 12.2, 12.3 | drafted (36) |
+| 12 The Kakatiyas - Emergence of a Regional Kingdom | B | 12.4, 12.5, 12.6 | drafted (36) |
+| 13 The Kings of Vijayanagara | A | 13.1, 13.2, 13.3, 13.4, 13.5 | drafted (60) |
+| 14 Mughal Empire | A | 14.1, 14.2, 14.3 | drafted (36) |
+| 14 Mughal Empire | B | 14.4, 14.5, 14.6 | drafted (36) |
+| 15 Establishment of the British Empire in India | A | 15.1, 15.2, 15.3, 15.4 | drafted (48) |
+| 15 Establishment of the British Empire in India | B | 15.5, 15.6, 15.7 | drafted (36) |
+| 16 Making of Laws in the State Assembly | A | 16.1, 16.2, 16.3, 16.4 | drafted (48) |
+| 17 Implementation of Laws in the District | A | 17.1, 17.2, 17.3, 17.4 | drafted (48) |
+| 18 Caste Discrimination and the Struggle for Equalities | A | 18.1, 18.2, 18.3, 18.4 | drafted (48) |
+| 19 Livelihood and Struggles of Urban Workers | A | 19.1, 19.2, 19.3 | drafted (36) |
+| 19 Livelihood and Struggles of Urban Workers | B | 19.4, 19.5, 19.6 | drafted (36) |
+| 20 Folk - Religion | A | 20.1, 20.2, 20.3, 20.4, 20.5 | drafted (60) |
+| 21 Devotional Paths to the Divine | A | 21.1, 21.2, 21.3, 21.4 | drafted (48) |
+| 21 Devotional Paths to the Divine | B | 21.5, 21.6, 21.7, 21.8 | drafted (48) |
+| 22 Rulers and Buildings | A | 22.1, 22.2, 22.3, 22.4 | drafted (48) |
+| 22 Rulers and Buildings | B | 22.5, 22.6, 22.7 | drafted (36) |
 
 ### Class 8 Mathematics
 
@@ -788,6 +788,9 @@ Languages wait. Topic codes and names are the ones in the database. Each block b
 | 10 Natural resources | rest | the four R's (from p. 227), key words, what we have learnt, improve your learning | blocked: the reading tool returns only the first 500,000 characters of the textbook file, and those stop on p. 227 in the middle of the four R's; the rest of the chapter and all its exercises cannot be read, and no other copy of the Class 10 book was found on the SCERT site. A person must supply those pages (as a PDF or text file in the repo) or say which other copy to use |
 
 ## Run log (newest first; one line per run: date, block, questions, anything a person must look at)
+- 2026-12-27: Class 7 Social Studies complete: 37 blocks, 133 topics, 1,596 questions. Blind solve agreed 1,595 of 1,596 (the last, 19.2 q2, is as the book says). Tag check: 14 of 4,788 wrong options differed, all settled; 12 rewritten questions went round again; three small changes after that (2.8 q7, 12.6 q11, 20.4 q5) were read by the writer only. Mistake map: 215 links.
+- 2026-12-27: Class 7 General Science complete: 25 blocks, 99 topics, 1,188 questions. Blind solve agreed 1,188 of 1,188. Tag check: 20 of 3,564 wrong options differed, all settled; rewritten questions went round again and agreed. Mistake map: 230 links.
+- 2026-12-27: Class 7 Mathematics complete: 25 blocks, 94 topics, 1,128 questions. Blind solve agreed 1,128 of 1,128. Tag check: 37 of 3,384 wrong options differed, all settled; rewritten questions went round again and agreed. Mistake map: 250 links.
 - 2026-12-27: Class 6 Social Studies complete: 33 blocks, 125 topics, 1,500 questions. Blind solve agreed 1,498 of 1,500; of the two that differed, one key rests on a single line of the book (5.7 q5) and one option was rewritten (3.7 q4). Tag check: about 130 of 4,500 wrong options differed, all settled; 29 rewritten questions went round again and agreed. Mistake map: 189 links, all within Class 6, as Class 10 Social Studies has no named mistakes yet. Chapter names in the block list now match the live topic list.
 - 2026-12-27: Class 6 General Science complete: 28 blocks, 101 topics, 1,212 questions. Blind solve agreed 1,212 of 1,212. Tag check: about 70 of 3,636 wrong options differed, all settled; 21 rewritten questions went round again and agreed (one stem, 16.4 q12, was changed after that). Mistake map: 207 links.
 - 2026-12-27: Class 6 Mathematics complete: 21 blocks, 78 topics, 936 questions, written by Claude with several writers side by side. Blind solve by separate agents agreed 936 of 936. Tag check: 123 of 2,808 wrong options differed; 91 were settled by a better tag or a sharper mistake, and the questions with rewritten options (34, then 8) went round the check again; one last option (6.4 q12) was rewritten after that and only read by the writer. Mistake map: 188 links. Points for a teacher: TEACHER_NOTES.md.

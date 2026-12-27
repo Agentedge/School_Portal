@@ -1,0 +1,1678 @@
+{
+ "class": 7,
+ "subject": "Mathematics",
+ "chapter_no": 6,
+ "chapter_name": "Ratio - Applications",
+ "source": "SCERT Telangana, Mathematics Class VII, English medium, 2025-26 edition, Chapter 6 Ratio - Applications, pp. 121-141 (sections 6.6 and 6.7, Exercises 6.4 to 6.6) and the summary on p. 142",
+ "block": "B - percentages, profit and loss, discount and simple interest",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "6.6",
+   "seq": 6,
+   "facts_from": "pp. 121-127",
+   "name": "Percentages",
+   "mistakes": [
+    {
+     "code": "NUM-RATIO7-PCT-NUM",
+     "short": "CON",
+     "text": "Takes a percent and a plain number for the same thing: 30 girls means 30%, and 60% of a number means 60, whatever the total is"
+    },
+    {
+     "code": "NUM-RATIO7-PCT-PART",
+     "short": "CON",
+     "text": "Compares a part with the other part, instead of with the total, when finding or using a percent"
+    },
+    {
+     "code": "NUM-RATIO7-PCT-DEC",
+     "short": "CE",
+     "text": "Puts the decimal point or the zeros in the wrong place: writes 9% as 0.9, or gets an answer ten times too big or too small"
+    },
+    {
+     "code": "NUM-RATIO7-PCT-BASE",
+     "short": "CON",
+     "text": "Takes the percent of the wrong amount: of the new price instead of the old price, or of the known part instead of the whole"
+    },
+    {
+     "code": "NUM-RATIO7-PCT-REST",
+     "short": "STEP",
+     "text": "Gives the percent or the amount of the part that is left, instead of the part that is asked"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What does 27% mean?",
+     "hint": "\"Per cent\" means for every hundred.",
+     "opts": [
+      [
+       "27 out of every 100",
+       null
+      ],
+      [
+       "27 things, whatever the total is",
+       "NUM-RATIO7-PCT-NUM"
+      ],
+      [
+       "27 out of every 1000",
+       "NUM-RATIO7-PCT-DEC"
+      ],
+      [
+       "27 taken away from every 100",
+       "NUM-RATIO7-PCT-REST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Write 9% as a decimal.",
+     "hint": "9% is 9 out of 100.",
+     "check": "isclose(9/100, 0.09)",
+     "opts": [
+      [
+       "0.9",
+       "NUM-RATIO7-PCT-DEC"
+      ],
+      [
+       "9",
+       "NUM-RATIO7-PCT-NUM"
+      ],
+      [
+       "0.09",
+       null
+      ],
+      [
+       "0.91",
+       "NUM-RATIO7-PCT-REST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In a class there are 30 girls and 20 boys. What percent of the class are girls?",
+     "hint": "Find the total number of children first.",
+     "check": "30*100/(30 + 20) == 60",
+     "opts": [
+      [
+       "30%",
+       "NUM-RATIO7-PCT-NUM"
+      ],
+      [
+       "60%",
+       null
+      ],
+      [
+       "40%",
+       "NUM-RATIO7-PCT-REST"
+      ],
+      [
+       "150%",
+       "NUM-RATIO7-PCT-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Out of 12,000 voters, 60% voted. How many people voted?",
+     "hint": "Find 60/100 of 12,000.",
+     "check": "12000*60//100 == 7200",
+     "opts": [
+      [
+       "4800",
+       "NUM-RATIO7-PCT-REST"
+      ],
+      [
+       "7200",
+       null
+      ],
+      [
+       "60",
+       "NUM-RATIO7-PCT-NUM"
+      ],
+      [
+       "720",
+       "NUM-RATIO7-PCT-DEC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "3/4 of the material in a shirt is cotton. What percent is cotton?",
+     "hint": "Change 3/4 to a fraction with 100 below.",
+     "check": "3*100/4 == 75",
+     "opts": [
+      [
+       "75%",
+       null
+      ],
+      [
+       "25%",
+       "NUM-RATIO7-PCT-REST"
+      ],
+      [
+       "7.5%",
+       "NUM-RATIO7-PCT-DEC"
+      ],
+      [
+       "3%",
+       "NUM-RATIO7-PCT-NUM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A box of sweets cost Rs 40 last year. It costs Rs 50 this year. What is the percent increase in its price?",
+     "hint": "Compare the change with last year's price.",
+     "check": "(50 - 40)*100/40 == 25",
+     "opts": [
+      [
+       "25%",
+       null
+      ],
+      [
+       "20%",
+       "NUM-RATIO7-PCT-BASE"
+      ],
+      [
+       "10%",
+       "NUM-RATIO7-PCT-NUM"
+      ],
+      [
+       "2.5%",
+       "NUM-RATIO7-PCT-DEC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "40% of a number is 800. What is the number?",
+     "hint": "800 is only a part of the number.",
+     "check": "40*2000//100 == 800",
+     "opts": [
+      [
+       "320",
+       "NUM-RATIO7-PCT-BASE"
+      ],
+      [
+       "20,000",
+       "NUM-RATIO7-PCT-DEC"
+      ],
+      [
+       "1200",
+       "NUM-RATIO7-PCT-REST"
+      ],
+      [
+       "2000",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In School X, 36 of the 48 students passed. In School Y, 24 of the 30 students passed. Which school has the better pass percent?",
+     "hint": "Find the percent passed in each school.",
+     "check": "36*100/48 == 75 and 24*100/30 == 80",
+     "opts": [
+      [
+       "School Y, with 80% against 75%",
+       null
+      ],
+      [
+       "School X, with 36% against 24%",
+       "NUM-RATIO7-PCT-NUM"
+      ],
+      [
+       "School Y, with 400% against 300%",
+       "NUM-RATIO7-PCT-PART"
+      ],
+      [
+       "School X, with 25% against 20%",
+       "NUM-RATIO7-PCT-REST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A basket has 200 fruits. 50% are bananas, 15% are oranges and the rest are mangoes. How many mangoes are there?",
+     "hint": "What percent are mangoes?",
+     "check": "200*(100 - 50 - 15)//100 == 70",
+     "opts": [
+      [
+       "35",
+       "NUM-RATIO7-PCT-NUM"
+      ],
+      [
+       "70",
+       null
+      ],
+      [
+       "130",
+       "NUM-RATIO7-PCT-REST"
+      ],
+      [
+       "7",
+       "NUM-RATIO7-PCT-DEC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "The price of a bag went up from Rs 50 to Rs 80. Later it came down from Rs 80 to Rs 50. Ravi says, \"The percent increase and the percent decrease are equal.\" Is he right?",
+     "hint": "Which price is the old price in each change?",
+     "check": "(80 - 50)*100/50 == 60 and (80 - 50)*100/80 == 37.5",
+     "opts": [
+      [
+       "Yes, as both are worked out on Rs 50 and give 60%",
+       "NUM-RATIO7-PCT-BASE"
+      ],
+      [
+       "Yes, as Rs 30 each time means 30% each time",
+       "NUM-RATIO7-PCT-NUM"
+      ],
+      [
+       "No, it went up by 60% and came down by 37.5%",
+       null
+      ],
+      [
+       "No, it went up by 37.5% and came down by 60%",
+       "NUM-RATIO7-PCT-BASE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Shyam spends 60% of his income on his family and 15% on medicines. He saves the rest, which is Rs 3000. What is his income in rupees?",
+     "hint": "What percent of his income is Rs 3000?",
+     "check": "12000*(100 - 60 - 15)//100 == 3000",
+     "opts": [
+      [
+       "750",
+       "NUM-RATIO7-PCT-BASE"
+      ],
+      [
+       "12,000",
+       null
+      ],
+      [
+       "4000",
+       "NUM-RATIO7-PCT-REST"
+      ],
+      [
+       "1200",
+       "NUM-RATIO7-PCT-DEC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In a class 40% of the students are boys. There are 30 girls. How many students are there in the class?",
+     "hint": "What percent of the class are the 30 girls?",
+     "check": "50*(100 - 40)//100 == 30",
+     "opts": [
+      [
+       "75",
+       "NUM-RATIO7-PCT-REST"
+      ],
+      [
+       "50",
+       null
+      ],
+      [
+       "70",
+       "NUM-RATIO7-PCT-NUM"
+      ],
+      [
+       "42",
+       "NUM-RATIO7-PCT-BASE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.7",
+   "seq": 7,
+   "facts_from": "pp. 127-135",
+   "name": "Profit and loss",
+   "mistakes": [
+    {
+     "code": "NUM-RATIO7-PRL-BASE",
+     "short": "CON",
+     "text": "Works out the profit or loss percent on the selling price instead of on the cost price"
+    },
+    {
+     "code": "NUM-RATIO7-PRL-SIGN",
+     "short": "CON",
+     "text": "Mixes up profit and loss or cost price and selling price: calls a profit a loss, or adds where it should subtract"
+    },
+    {
+     "code": "NUM-RATIO7-PRL-AMT",
+     "short": "CON",
+     "text": "Treats rupees and percent as the same: takes a profit of Rs 40 for 40%, or a gain of 10% for Rs 10"
+    },
+    {
+     "code": "NUM-RATIO7-PRL-COST",
+     "short": "STEP",
+     "text": "Leaves out a part of the cost, such as repairs or painting, instead of adding everything that was spent"
+    },
+    {
+     "code": "NUM-RATIO7-PRL-CANCEL",
+     "short": "CON",
+     "text": "Adds or cancels percents that were taken on different amounts, instead of finding the rupees or the cost price first"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "How do you find the profit percent on a thing that is sold at a profit?",
+     "hint": "With which price do you compare the profit?",
+     "opts": [
+      [
+       "It is the profit in rupees",
+       "NUM-RATIO7-PRL-AMT"
+      ],
+      [
+       "(Profit ÷ selling price) × 100",
+       "NUM-RATIO7-PRL-BASE"
+      ],
+      [
+       "(Profit ÷ cost price) × 100",
+       null
+      ],
+      [
+       "(Loss ÷ cost price) × 100",
+       "NUM-RATIO7-PRL-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A toy maker makes a toy for Rs 50 and sells it for Rs 75. What is the result?",
+     "hint": "Is the selling price more or less than the cost price?",
+     "check": "75 - 50 == 25",
+     "opts": [
+      [
+       "A profit of 25%",
+       "NUM-RATIO7-PRL-AMT"
+      ],
+      [
+       "A loss of Rs 25",
+       "NUM-RATIO7-PRL-SIGN"
+      ],
+      [
+       "A profit of Rs 125",
+       "NUM-RATIO7-PRL-SIGN"
+      ],
+      [
+       "A profit of Rs 25",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For each pot a potter spends Rs 3 on material, Rs 2 on baking and Rs 1 on paint. He sells a pot for Rs 10. What is his profit on one pot, in rupees?",
+     "hint": "Add all that he spends.",
+     "check": "10 - (3 + 2 + 1) == 4",
+     "opts": [
+      [
+       "7",
+       "NUM-RATIO7-PRL-COST"
+      ],
+      [
+       "5",
+       "NUM-RATIO7-PRL-COST"
+      ],
+      [
+       "16",
+       "NUM-RATIO7-PRL-SIGN"
+      ],
+      [
+       "4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A bag is bought for Rs 200 and sold for Rs 250. What is the profit or loss percent?",
+     "hint": "Compare the change with the cost price.",
+     "check": "(250 - 200)*100/200 == 25",
+     "opts": [
+      [
+       "20% profit",
+       "NUM-RATIO7-PRL-BASE"
+      ],
+      [
+       "25% profit",
+       null
+      ],
+      [
+       "50% profit",
+       "NUM-RATIO7-PRL-AMT"
+      ],
+      [
+       "25% loss",
+       "NUM-RATIO7-PRL-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A chair is bought for Rs 900 and sold at a profit of 10%. What is its selling price in rupees?",
+     "hint": "Find 10% of the cost price.",
+     "check": "900 + 900*10//100 == 990",
+     "opts": [
+      [
+       "910",
+       "NUM-RATIO7-PRL-AMT"
+      ],
+      [
+       "990",
+       null
+      ],
+      [
+       "810",
+       "NUM-RATIO7-PRL-SIGN"
+      ],
+      [
+       "1000",
+       "NUM-RATIO7-PRL-BASE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A radio is bought for Rs 500 and sold for Rs 400. What is the profit or loss percent?",
+     "hint": "Compare the change with Rs 500.",
+     "check": "(500 - 400)*100/500 == 20",
+     "opts": [
+      [
+       "20% loss",
+       null
+      ],
+      [
+       "25% loss",
+       "NUM-RATIO7-PRL-BASE"
+      ],
+      [
+       "20% profit",
+       "NUM-RATIO7-PRL-SIGN"
+      ],
+      [
+       "100% loss",
+       "NUM-RATIO7-PRL-AMT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Ramesh sells a fan for Rs 1200 and gains 20%. For how many rupees did he buy it?",
+     "hint": "If the cost price is 100, what is the selling price?",
+     "check": "1000 + 1000*20//100 == 1200",
+     "opts": [
+      [
+       "960",
+       "NUM-RATIO7-PRL-BASE"
+      ],
+      [
+       "1180",
+       "NUM-RATIO7-PRL-AMT"
+      ],
+      [
+       "1000",
+       null
+      ],
+      [
+       "1440",
+       "NUM-RATIO7-PRL-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Ramu buys pens for Rs 200 and sells them for Rs 240. Somu buys pens for Rs 500 and sells them for Rs 575. Who has the greater profit percent?",
+     "hint": "Compare each profit with its own cost price.",
+     "check": "40*100/200 == 20 and 75*100/500 == 15",
+     "opts": [
+      [
+       "Ramu, with 20% against 15%",
+       null
+      ],
+      [
+       "Neither, as both made a loss",
+       "NUM-RATIO7-PRL-SIGN"
+      ],
+      [
+       "Ramu, with about 17% against 13%",
+       "NUM-RATIO7-PRL-BASE"
+      ],
+      [
+       "Somu, with 75% against 40%",
+       "NUM-RATIO7-PRL-AMT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Latha buys an old cycle for Rs 1500 and spends Rs 500 on repairs. She sells it for Rs 2400. What is her profit percent?",
+     "hint": "What did the cycle cost her in all?",
+     "check": "(2400 - 2000)*100/(1500 + 500) == 20",
+     "opts": [
+      [
+       "60%",
+       "NUM-RATIO7-PRL-COST"
+      ],
+      [
+       "16 2/3%",
+       "NUM-RATIO7-PRL-BASE"
+      ],
+      [
+       "20%",
+       null
+      ],
+      [
+       "400%",
+       "NUM-RATIO7-PRL-AMT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A man sells two cycles for Rs 3000 each. On one he gains 20%, and on the other he loses 20%. He says, \"I made no profit and no loss.\" Is he right?",
+     "hint": "Find the cost price of each cycle.",
+     "check": "2500*120//100 == 3000 and 3750*80//100 == 3000 and 2500 + 3750 - 6000 == 250",
+     "opts": [
+      [
+       "Yes, as he gained Rs 600 and lost Rs 600",
+       "NUM-RATIO7-PRL-BASE"
+      ],
+      [
+       "No, he gained Rs 250 in all",
+       "NUM-RATIO7-PRL-SIGN"
+      ],
+      [
+       "Yes, as 20% - 20% is 0",
+       "NUM-RATIO7-PRL-CANCEL"
+      ],
+      [
+       "No, he lost Rs 250 in all",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A shopkeeper loses 10% when he sells a phone for Rs 720. For how many rupees must he sell it to gain 5%?",
+     "hint": "Find the cost price first.",
+     "check": "800*90//100 == 720 and 800*105//100 == 840",
+     "opts": [
+      [
+       "840",
+       null
+      ],
+      [
+       "756",
+       "NUM-RATIO7-PRL-BASE"
+      ],
+      [
+       "828",
+       "NUM-RATIO7-PRL-CANCEL"
+      ],
+      [
+       "735",
+       "NUM-RATIO7-PRL-AMT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The cost price of 5 pens is equal to the selling price of 4 pens. What is the profit or loss percent?",
+     "hint": "Let one pen cost Rs 4. For how much is one pen sold?",
+     "check": "5*4 == 4*5 and (5 - 4)*100/4 == 25",
+     "opts": [
+      [
+       "25% profit",
+       null
+      ],
+      [
+       "20% profit",
+       "NUM-RATIO7-PRL-BASE"
+      ],
+      [
+       "25% loss",
+       "NUM-RATIO7-PRL-SIGN"
+      ],
+      [
+       "1% profit",
+       "NUM-RATIO7-PRL-AMT"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.8",
+   "seq": 8,
+   "facts_from": "pp. 135-137",
+   "name": "Discount",
+   "mistakes": [
+    {
+     "code": "NUM-RATIO7-DSC-CP",
+     "short": "CON",
+     "text": "Works out the discount on the cost price instead of on the marked price, and so also takes \"mark up 50%, discount 20%\" as a gain of 30%"
+    },
+    {
+     "code": "NUM-RATIO7-DSC-SP",
+     "short": "CON",
+     "text": "Works out the discount percent on the selling price, or takes the selling price for the marked price"
+    },
+    {
+     "code": "NUM-RATIO7-DSC-AMT",
+     "short": "CON",
+     "text": "Takes the discount percent for rupees: 10% off means Rs 10 off"
+    },
+    {
+     "code": "NUM-RATIO7-DSC-PAY",
+     "short": "STEP",
+     "text": "Mixes up the discount and the price to be paid: gives one where the other is asked"
+    },
+    {
+     "code": "NUM-RATIO7-DSC-PCT",
+     "short": "CON",
+     "text": "Adds or compares the percents of different discounts as they stand, instead of finding each discount in rupees"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A shop gives a discount of 10%. This means 10% of what is taken off?",
+     "hint": "Which price is written on the tag?",
+     "opts": [
+      [
+       "The cost price",
+       "NUM-RATIO7-DSC-CP"
+      ],
+      [
+       "The selling price",
+       "NUM-RATIO7-DSC-SP"
+      ],
+      [
+       "The marked price",
+       null
+      ],
+      [
+       "Nothing, just Rs 10 is taken off",
+       "NUM-RATIO7-DSC-AMT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The marked price of a T-shirt is Rs 500. The discount is 25%. What is the selling price in rupees?",
+     "hint": "Find 25% of Rs 500 and take it away.",
+     "check": "500 - 500*25//100 == 375",
+     "opts": [
+      [
+       "375",
+       null
+      ],
+      [
+       "125",
+       "NUM-RATIO7-DSC-PAY"
+      ],
+      [
+       "475",
+       "NUM-RATIO7-DSC-AMT"
+      ],
+      [
+       "400",
+       "NUM-RATIO7-DSC-SP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A bag has a marked price of Rs 800 and is sold for Rs 600. What is the discount percent?",
+     "hint": "Compare the discount with the marked price.",
+     "check": "(800 - 600)*100/800 == 25",
+     "opts": [
+      [
+       "25%",
+       null
+      ],
+      [
+       "33 1/3%",
+       "NUM-RATIO7-DSC-SP"
+      ],
+      [
+       "75%",
+       "NUM-RATIO7-DSC-PAY"
+      ],
+      [
+       "200%",
+       "NUM-RATIO7-DSC-AMT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A fan with a marked price of Rs 1200 is sold for Rs 1080, after a discount of 10%. How many rupees are taken off the price?",
+     "hint": "How much less than Rs 1200 is Rs 1080?",
+     "check": "1200 - 1080 == 120 and 1200*10//100 == 120",
+     "opts": [
+      [
+       "10",
+       "NUM-RATIO7-DSC-AMT"
+      ],
+      [
+       "1080",
+       "NUM-RATIO7-DSC-PAY"
+      ],
+      [
+       "108",
+       "NUM-RATIO7-DSC-SP"
+      ],
+      [
+       "120",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The tag on a book says Rs 300. Rahul pays Rs 270 for it. Which statement is right?",
+     "hint": "The tag shows the price before the discount.",
+     "opts": [
+      [
+       "The marked price is Rs 300, the discount Rs 270",
+       "NUM-RATIO7-DSC-PAY"
+      ],
+      [
+       "The marked price is Rs 300, the discount Rs 30",
+       null
+      ],
+      [
+       "The marked price is Rs 270, the discount Rs 30",
+       "NUM-RATIO7-DSC-SP"
+      ],
+      [
+       "The cost price is Rs 300, the discount Rs 30",
+       "NUM-RATIO7-DSC-CP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A carpenter gives a discount of 15% and sells a chair for Rs 680. What is the marked price of the chair in rupees?",
+     "hint": "Rs 680 is what percent of the marked price?",
+     "check": "800 - 800*15//100 == 680",
+     "opts": [
+      [
+       "782",
+       "NUM-RATIO7-DSC-SP"
+      ],
+      [
+       "695",
+       "NUM-RATIO7-DSC-AMT"
+      ],
+      [
+       "800",
+       null
+      ],
+      [
+       "120",
+       "NUM-RATIO7-DSC-PAY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The cost price of a clock is Rs 400 and its marked price is Rs 500. The shop gives a discount of 10%. What is the selling price in rupees?",
+     "hint": "On which price is the discount given?",
+     "check": "500 - 500*10//100 == 450",
+     "opts": [
+      [
+       "460",
+       "NUM-RATIO7-DSC-CP"
+      ],
+      [
+       "490",
+       "NUM-RATIO7-DSC-AMT"
+      ],
+      [
+       "50",
+       "NUM-RATIO7-DSC-PAY"
+      ],
+      [
+       "450",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The same bag has a marked price of Rs 1000 with 20% discount in Shop A, and Rs 880 with 10% discount in Shop B. Where is it cheaper, and by how much?",
+     "hint": "Find the price to be paid in each shop.",
+     "check": "1000*80//100 == 800 and 880*90//100 == 792",
+     "opts": [
+      [
+       "In Shop B, by Rs 112",
+       "NUM-RATIO7-DSC-PAY"
+      ],
+      [
+       "In Shop A, by 10%",
+       "NUM-RATIO7-DSC-PCT"
+      ],
+      [
+       "In Shop B, by Rs 110",
+       "NUM-RATIO7-DSC-AMT"
+      ],
+      [
+       "In Shop B, by Rs 8",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A sari has a marked price of Rs 2000 with 30% discount. A shirt has a marked price of Rs 500 with 10% discount. How many rupees do you pay for both?",
+     "hint": "Find the price of each one after its own discount.",
+     "check": "2000*70//100 + 500*90//100 == 1850",
+     "opts": [
+      [
+       "1500",
+       "NUM-RATIO7-DSC-PCT"
+      ],
+      [
+       "650",
+       "NUM-RATIO7-DSC-PAY"
+      ],
+      [
+       "1850",
+       null
+      ],
+      [
+       "2460",
+       "NUM-RATIO7-DSC-AMT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A shopkeeper buys a lamp for Rs 200. He marks it 50% above the cost price and gives a discount of 20%. What is his profit percent?",
+     "hint": "Find the marked price, and then the selling price.",
+     "check": "200*150//100 == 300 and 300*80//100 == 240 and (240 - 200)*100/200 == 20",
+     "opts": [
+      [
+       "30%",
+       "NUM-RATIO7-DSC-CP"
+      ],
+      [
+       "40%",
+       "NUM-RATIO7-DSC-AMT"
+      ],
+      [
+       "25%",
+       "NUM-RATIO7-DSC-SP"
+      ],
+      [
+       "20%",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "The marked price of a watch is Rs 1000. A shop takes off 20%, and then takes 10% off the new price. Ravi says, \"That is Rs 300 off in all.\" Is he right?",
+     "hint": "On what amount is the 10% worked out?",
+     "check": "1000*20//100 == 200 and 800*10//100 == 80 and 200 + 80 == 280",
+     "opts": [
+      [
+       "No, Rs 30 is taken off in all",
+       "NUM-RATIO7-DSC-AMT"
+      ],
+      [
+       "No, Rs 720 is taken off in all",
+       "NUM-RATIO7-DSC-PAY"
+      ],
+      [
+       "No, Rs 280 is taken off in all",
+       null
+      ],
+      [
+       "Yes, as 20% and 10% make 30%",
+       "NUM-RATIO7-DSC-PCT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A dealer buys a table for Rs 900. He wants to give a discount of 10% and still gain 10%. What should the marked price be, in rupees?",
+     "hint": "Find the selling price first. It is 90% of the marked price.",
+     "check": "900*110//100 == 990 and 1100*90//100 == 990",
+     "opts": [
+      [
+       "1089",
+       "NUM-RATIO7-DSC-SP"
+      ],
+      [
+       "1080",
+       "NUM-RATIO7-DSC-CP"
+      ],
+      [
+       "1100",
+       null
+      ],
+      [
+       "1000",
+       "NUM-RATIO7-DSC-AMT"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.9",
+   "seq": 9,
+   "facts_from": "pp. 121-138",
+   "name": "Situations that use percentages",
+   "mistakes": [
+    {
+     "code": "NUM-RATIO7-USE-BASE",
+     "short": "CON",
+     "text": "Takes the wrong amount as the 100 percent, such as the new value or the marked price, instead of the amount that the percent is taken of"
+    },
+    {
+     "code": "NUM-RATIO7-USE-ADD",
+     "short": "CON",
+     "text": "Adds, cancels or subtracts percents of different amounts directly, for example takes a fall of 20% in each of two years as 40% of the first value"
+    },
+    {
+     "code": "NUM-RATIO7-USE-NUM",
+     "short": "CON",
+     "text": "Takes a percent for plain rupees or a plain number, or thinks that percents compare plain amounts"
+    },
+    {
+     "code": "NUM-RATIO7-USE-TERM",
+     "short": "NOT",
+     "text": "Mixes up the words profit, loss, discount and interest, and uses one where another is meant"
+    },
+    {
+     "code": "NUM-RATIO7-USE-SIDE",
+     "short": "STEP",
+     "text": "Finds the percent part correctly but goes on wrongly: adds it where it must be taken away, or gives one part where the other part or the total is asked"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Two traders invest different amounts. Why is it useful to give their profits as percents?",
+     "hint": "What does \"per cent\" compare with?",
+     "opts": [
+      [
+       "It shows each profit for every Rs 100 invested",
+       null
+      ],
+      [
+       "It shows who earned more rupees in all",
+       "NUM-RATIO7-USE-NUM"
+      ],
+      [
+       "It lets us add the two percents to find the total profit",
+       "NUM-RATIO7-USE-ADD"
+      ],
+      [
+       "It shows each profit for every Rs 100 of sales",
+       "NUM-RATIO7-USE-BASE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In the festival season a shop sells TVs at 10% less than the marked price. What is this 10% called?",
+     "hint": "The customer pays less than the price on the tag.",
+     "opts": [
+      [
+       "Profit",
+       "NUM-RATIO7-USE-TERM"
+      ],
+      [
+       "Interest",
+       "NUM-RATIO7-USE-TERM"
+      ],
+      [
+       "Loss",
+       "NUM-RATIO7-USE-TERM"
+      ],
+      [
+       "Discount",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Anita borrows Rs 10,000 from a bank for one year. She has to pay 10% interest. How many rupees must she pay back in all?",
+     "hint": "She pays back the loan and the interest.",
+     "check": "10000 + 10000*10//100 == 11000",
+     "opts": [
+      [
+       "10,010",
+       "NUM-RATIO7-USE-NUM"
+      ],
+      [
+       "9000",
+       "NUM-RATIO7-USE-SIDE"
+      ],
+      [
+       "11,000",
+       null
+      ],
+      [
+       "1000",
+       "NUM-RATIO7-USE-SIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Soumya got 65% in a test of 200 marks. How many marks did she get?",
+     "hint": "65 marks for every 100.",
+     "check": "200*65//100 == 130",
+     "opts": [
+      [
+       "130",
+       null
+      ],
+      [
+       "65",
+       "NUM-RATIO7-USE-NUM"
+      ],
+      [
+       "70",
+       "NUM-RATIO7-USE-SIDE"
+      ],
+      [
+       "135",
+       "NUM-RATIO7-USE-NUM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A village has 5000 people. The population goes up by 3% in a year. What is it after one year?",
+     "hint": "Find 3% of 5000 first.",
+     "check": "5000 + 5000*3//100 == 5150",
+     "opts": [
+      [
+       "5003",
+       "NUM-RATIO7-USE-NUM"
+      ],
+      [
+       "5150",
+       null
+      ],
+      [
+       "4850",
+       "NUM-RATIO7-USE-SIDE"
+      ],
+      [
+       "150",
+       "NUM-RATIO7-USE-SIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A machine costs Rs 10,000. Each year its value goes down by 20% of its value at the start of that year. What is its value in rupees after 2 years?",
+     "hint": "Find the value after one year first.",
+     "check": "10000*80//100*80//100 == 6400",
+     "opts": [
+      [
+       "6400",
+       null
+      ],
+      [
+       "6000",
+       "NUM-RATIO7-USE-ADD"
+      ],
+      [
+       "14,400",
+       "NUM-RATIO7-USE-SIDE"
+      ],
+      [
+       "9960",
+       "NUM-RATIO7-USE-NUM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A trader makes 25% profit on silk saris that cost him Rs 2000, and 10% profit on cotton saris that cost him Rs 1000. What is his total profit in rupees?",
+     "hint": "Find each profit in rupees.",
+     "check": "2000*25//100 + 1000*10//100 == 600",
+     "opts": [
+      [
+       "1050",
+       "NUM-RATIO7-USE-ADD"
+      ],
+      [
+       "35",
+       "NUM-RATIO7-USE-NUM"
+      ],
+      [
+       "3600",
+       "NUM-RATIO7-USE-SIDE"
+      ],
+      [
+       "600",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A shop buys a shirt for Rs 400, marks it at Rs 600 and sells it for Rs 550. Which statement is right?",
+     "hint": "Profit is about the cost price. Discount is about the marked price.",
+     "check": "550 - 400 == 150 and 600 - 550 == 50",
+     "opts": [
+      [
+       "The profit is 150% and the discount is 50%",
+       "NUM-RATIO7-USE-NUM"
+      ],
+      [
+       "The profit is Rs 200 and the discount is Rs 50",
+       "NUM-RATIO7-USE-BASE"
+      ],
+      [
+       "The profit is Rs 50 and the discount is Rs 150",
+       "NUM-RATIO7-USE-TERM"
+      ],
+      [
+       "The profit is Rs 150 and the discount is Rs 50",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In an election 1200 people voted. Asha got 55% of the votes and Bala got the rest. How many more votes did Asha get than Bala?",
+     "hint": "What percent did Bala get?",
+     "check": "1200*55//100 - 1200*45//100 == 120",
+     "opts": [
+      [
+       "10",
+       "NUM-RATIO7-USE-NUM"
+      ],
+      [
+       "120",
+       null
+      ],
+      [
+       "540",
+       "NUM-RATIO7-USE-SIDE"
+      ],
+      [
+       "660",
+       "NUM-RATIO7-USE-SIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "The value of a machine goes down every year by 20% of its value at the start of that year. After 2 years its value is Rs 19,200. What was its value in rupees at the beginning?",
+     "hint": "If it was 100 at first, what is it after 2 years?",
+     "check": "30000*80//100*80//100 == 19200",
+     "opts": [
+      [
+       "30,000",
+       null
+      ],
+      [
+       "32,000",
+       "NUM-RATIO7-USE-ADD"
+      ],
+      [
+       "27,648",
+       "NUM-RATIO7-USE-BASE"
+      ],
+      [
+       "19,240",
+       "NUM-RATIO7-USE-NUM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A TV costs Rs 20,000. A shop first raises the price by 10%, and then gives a discount of 10% on the new price. Ravi says, \"The customer pays Rs 20,000 again.\" Is he right?",
+     "hint": "Find the new price, and then 10% of it.",
+     "check": "20000*110//100 == 22000 and 22000*90//100 == 19800",
+     "opts": [
+      [
+       "Yes, because 10% up and 10% down make 0%",
+       "NUM-RATIO7-USE-ADD"
+      ],
+      [
+       "Yes, because Rs 10 is added and Rs 10 is taken off",
+       "NUM-RATIO7-USE-NUM"
+      ],
+      [
+       "No, the customer pays Rs 4200 more",
+       "NUM-RATIO7-USE-SIDE"
+      ],
+      [
+       "No, the customer pays Rs 200 less",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A bank gives schools 5% interest for a year, but 6% if the deposit is more than Rs 10,000. School A deposits Rs 9000 and School B deposits Rs 12,000. How many rupees more interest does School B get in a year?",
+     "hint": "Find the interest of each school.",
+     "check": "12000*6//100 - 9000*5//100 == 270",
+     "opts": [
+      [
+       "30",
+       "NUM-RATIO7-USE-ADD"
+      ],
+      [
+       "1170",
+       "NUM-RATIO7-USE-SIDE"
+      ],
+      [
+       "270",
+       null
+      ],
+      [
+       "1",
+       "NUM-RATIO7-USE-NUM"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.10",
+   "seq": 10,
+   "facts_from": "pp. 137-141",
+   "name": "Simple interest",
+   "mistakes": [
+    {
+     "code": "NUM-RATIO7-SIN-YEAR",
+     "short": "STEP",
+     "text": "Leaves the time out: gives or uses the interest for one year only, however long the money is kept"
+    },
+    {
+     "code": "NUM-RATIO7-SIN-AMT",
+     "short": "CON",
+     "text": "Mixes up principal, interest and amount: gives the principal and interest together where only the interest is asked, or the other way round"
+    },
+    {
+     "code": "NUM-RATIO7-SIN-MONTH",
+     "short": "UNIT",
+     "text": "Handles the months wrongly: counts them as years, or writes 6 months as 0.6 year, instead of as a fraction of 12 months"
+    },
+    {
+     "code": "NUM-RATIO7-SIN-HUND",
+     "short": "CON",
+     "text": "Forgets that the rate is for every Rs 100: takes the percent for plain rupees, or does not divide by 100"
+    },
+    {
+     "code": "NUM-RATIO7-SIN-COMP",
+     "short": "CON",
+     "text": "Adds the interest to the principal and takes interest on this too, though simple interest is the same every year"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the principal?",
+     "hint": "It is the starting sum of money.",
+     "opts": [
+      [
+       "The interest paid at the end of one year",
+       "NUM-RATIO7-SIN-AMT"
+      ],
+      [
+       "The money borrowed and its interest together",
+       "NUM-RATIO7-SIN-AMT"
+      ],
+      [
+       "The money that is borrowed or lent",
+       null
+      ],
+      [
+       "The money paid for every Rs 100",
+       "NUM-RATIO7-SIN-HUND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A bank lends money at 10% per annum. What does this mean?",
+     "hint": "\"Per annum\" means for each year.",
+     "opts": [
+      [
+       "Rs 10 interest on the whole loan for each year",
+       "NUM-RATIO7-SIN-HUND"
+      ],
+      [
+       "Rs 10 interest on every Rs 100 for each year",
+       null
+      ],
+      [
+       "Rs 10 interest on every Rs 100, for any number of years",
+       "NUM-RATIO7-SIN-YEAR"
+      ],
+      [
+       "Rs 10 to be paid back in all for every Rs 100",
+       "NUM-RATIO7-SIN-AMT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Sunita takes a loan of Rs 5000 at 12% per annum. How many rupees of interest must she pay for one year?",
+     "hint": "Rs 12 for every Rs 100.",
+     "check": "5000*12//100 == 600",
+     "opts": [
+      [
+       "5600",
+       "NUM-RATIO7-SIN-AMT"
+      ],
+      [
+       "12",
+       "NUM-RATIO7-SIN-HUND"
+      ],
+      [
+       "60,000",
+       "NUM-RATIO7-SIN-HUND"
+      ],
+      [
+       "600",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the simple interest in rupees on Rs 2000 for 3 years at 8% per annum.",
+     "hint": "Find the interest for one year first.",
+     "check": "2000*8*3//100 == 480",
+     "opts": [
+      [
+       "160",
+       "NUM-RATIO7-SIN-YEAR"
+      ],
+      [
+       "2480",
+       "NUM-RATIO7-SIN-AMT"
+      ],
+      [
+       "480",
+       null
+      ],
+      [
+       "24",
+       "NUM-RATIO7-SIN-HUND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Ramayya borrows Rs 5000 for one year at 6% per annum. How many rupees must he pay back in all?",
+     "hint": "Amount = principal + interest",
+     "check": "5000 + 5000*6//100 == 5300",
+     "opts": [
+      [
+       "300",
+       "NUM-RATIO7-SIN-AMT"
+      ],
+      [
+       "5300",
+       null
+      ],
+      [
+       "5006",
+       "NUM-RATIO7-SIN-HUND"
+      ],
+      [
+       "35,000",
+       "NUM-RATIO7-SIN-HUND"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the simple interest in rupees on Rs 3000 for 2 years 6 months at 9% per annum.",
+     "hint": "6 months is what part of a year?",
+     "check": "3000*9*2.5/100 == 675",
+     "opts": [
+      [
+       "702",
+       "NUM-RATIO7-SIN-MONTH"
+      ],
+      [
+       "675",
+       null
+      ],
+      [
+       "270",
+       "NUM-RATIO7-SIN-YEAR"
+      ],
+      [
+       "3675",
+       "NUM-RATIO7-SIN-AMT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "At 10% per annum simple interest, in how much time will Rs 2000 become Rs 2600?",
+     "hint": "How much interest is added? How much is added in one year?",
+     "check": "2600 - 2000 == 600 and 2000*10//100 == 200 and 600//200 == 3",
+     "opts": [
+      [
+       "3 months",
+       "NUM-RATIO7-SIN-MONTH"
+      ],
+      [
+       "13 years",
+       "NUM-RATIO7-SIN-AMT"
+      ],
+      [
+       "60 years",
+       "NUM-RATIO7-SIN-HUND"
+      ],
+      [
+       "3 years",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Rs 4000 becomes Rs 4960 in 3 years at simple interest. What is the rate per annum?",
+     "hint": "Find the interest for one year first.",
+     "check": "4000*8*3//100 == 960 and 4000 + 960 == 4960",
+     "opts": [
+      [
+       "24%",
+       "NUM-RATIO7-SIN-YEAR"
+      ],
+      [
+       "320%",
+       "NUM-RATIO7-SIN-HUND"
+      ],
+      [
+       "41 1/3%",
+       "NUM-RATIO7-SIN-AMT"
+      ],
+      [
+       "8%",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A loan of Rs 5000 is taken for 2 years at 12% per annum simple interest. How much is the interest for the second year alone?",
+     "hint": "On what sum is simple interest worked out each year?",
+     "check": "5000*12//100 == 600 and 5000*12*2//100 - 600 == 600",
+     "opts": [
+      [
+       "Rs 0",
+       "NUM-RATIO7-SIN-YEAR"
+      ],
+      [
+       "Rs 672",
+       "NUM-RATIO7-SIN-COMP"
+      ],
+      [
+       "Rs 600",
+       null
+      ],
+      [
+       "Rs 5600",
+       "NUM-RATIO7-SIN-AMT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "At what rate per annum will a sum of money double itself in 8 years at simple interest?",
+     "hint": "The interest must be equal to the principal.",
+     "check": "100*12.5*8/100 == 100",
+     "opts": [
+      [
+       "25%",
+       "NUM-RATIO7-SIN-AMT"
+      ],
+      [
+       "12.5%",
+       null
+      ],
+      [
+       "100%",
+       "NUM-RATIO7-SIN-YEAR"
+      ],
+      [
+       "0.125%",
+       "NUM-RATIO7-SIN-HUND"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Rs 5000 is lent for 2 years at 10% per annum simple interest. Asha says the interest is Rs 1050. Banu says it is Rs 1000. Who is right?",
+     "hint": "How much is the interest in each year?",
+     "check": "5000*10*2//100 == 1000 and 5000*10//100 + 5500*10//100 == 1050",
+     "opts": [
+      [
+       "Banu, as the interest is Rs 500 in each year",
+       null
+      ],
+      [
+       "Asha, as the second year's interest is on Rs 5500",
+       "NUM-RATIO7-SIN-COMP"
+      ],
+      [
+       "Neither, as it is Rs 500 for any number of years",
+       "NUM-RATIO7-SIN-YEAR"
+      ],
+      [
+       "Neither, as the interest is Rs 6000 in all",
+       "NUM-RATIO7-SIN-AMT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "What sum of money gives a simple interest of Rs 540 in 2 years 3 months at 8% per annum?",
+     "hint": "3 months is what part of a year?",
+     "check": "3000*8*2.25/100 == 540",
+     "opts": [
+      [
+       "Rs 1350",
+       "NUM-RATIO7-SIN-MONTH"
+      ],
+      [
+       "Rs 3000",
+       null
+      ],
+      [
+       "Rs 6750",
+       "NUM-RATIO7-SIN-YEAR"
+      ],
+      [
+       "Rs 30",
+       "NUM-RATIO7-SIN-HUND"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
