@@ -1,0 +1,1325 @@
+{
+ "class": 9,
+ "subject": "Mathematics",
+ "chapter_no": 14,
+ "chapter_name": "Probability",
+ "source": "SCERT Telangana, Mathematics Class IX, English medium, 2025-26 edition, Chapter 14 Probability, pp. 292-300 (sections 14.1 to 14.2.3, Example 1 and the tables on coins and dice) and the summary on p. 309",
+ "block": "A - words of chance, random experiments, equally likely outcomes, trials and events",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "14.1",
+   "seq": 1,
+   "facts_from": "pp. 292-294",
+   "name": "Words of chance and likelihood",
+   "mistakes": [
+    {
+     "code": "STA-PROB9-WRD-EDGE",
+     "short": "CON",
+     "text": "Takes \"more likely\" to mean certain to happen, or \"less likely\" to mean impossible, instead of only a great or a small chance"
+    },
+    {
+     "code": "STA-PROB9-WRD-DOUBT",
+     "short": "CON",
+     "text": "Thinks nothing is ever fully certain or impossible, so calls what must happen \"more likely\" and what cannot happen \"less likely\""
+    },
+    {
+     "code": "STA-PROB9-WRD-FIFTY",
+     "short": "CON",
+     "text": "Calls things equally likely only because there are two or a few possibilities (it happens or it does not), instead of comparing the chances"
+    },
+    {
+     "code": "STA-PROB9-WRD-REV",
+     "short": "NOT",
+     "text": "Turns the words of chance round: uses certain for impossible, more likely for less likely, or gives the smaller share the greater chance"
+    },
+    {
+     "code": "STA-PROB9-WRD-LUCK",
+     "short": "CON",
+     "text": "Thinks the last results, a turn that is due or a person's luck changes the chance, instead of looking at what can happen now"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which word do we use for something that cannot happen at all?",
+     "hint": "It has no chance, not even a small one.",
+     "opts": [
+      [
+       "Impossible",
+       null
+      ],
+      [
+       "Certain",
+       "STA-PROB9-WRD-REV"
+      ],
+      [
+       "Less likely",
+       "STA-PROB9-WRD-DOUBT"
+      ],
+      [
+       "Equally likely",
+       "STA-PROB9-WRD-FIFTY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A bag has 5 red balls and nothing else. Sita takes out one ball without looking. Which word fits \"the ball is red\"?",
+     "hint": "Could any other colour come out?",
+     "opts": [
+      [
+       "Certain",
+       null
+      ],
+      [
+       "Equally likely",
+       "STA-PROB9-WRD-FIFTY"
+      ],
+      [
+       "Impossible",
+       "STA-PROB9-WRD-REV"
+      ],
+      [
+       "More likely",
+       "STA-PROB9-WRD-DOUBT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A bag has 9 red balls and 1 blue ball of the same size. One ball is taken out without looking. Which word fits \"the ball is red\"?",
+     "hint": "Compare the red balls with the blue ball.",
+     "check": "9 > 1 and 9 != 9 + 1",
+     "opts": [
+      [
+       "Less likely",
+       "STA-PROB9-WRD-REV"
+      ],
+      [
+       "Certain",
+       "STA-PROB9-WRD-EDGE"
+      ],
+      [
+       "More likely",
+       null
+      ],
+      [
+       "Equally likely",
+       "STA-PROB9-WRD-FIFTY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Two cricket captains toss a fair coin. Which is right about their chances of winning the toss?",
+     "hint": "Does a coin remember or choose?",
+     "opts": [
+      [
+       "Both captains have an equal chance",
+       null
+      ],
+      [
+       "The captain who lost the last toss has a better chance",
+       "STA-PROB9-WRD-LUCK"
+      ],
+      [
+       "The captain who won the last toss has a better chance",
+       "STA-PROB9-WRD-LUCK"
+      ],
+      [
+       "The captain who is a lucky person has a better chance",
+       "STA-PROB9-WRD-LUCK"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A lottery sells 10,000 tickets and only one ticket wins the jackpot. Rafi has one ticket. Which words fit \"Rafi wins the jackpot\"?",
+     "hint": "One ticket out of 10,000 does win.",
+     "opts": [
+      [
+       "Less likely",
+       null
+      ],
+      [
+       "Equally likely to happen or not",
+       "STA-PROB9-WRD-FIFTY"
+      ],
+      [
+       "Impossible",
+       "STA-PROB9-WRD-EDGE"
+      ],
+      [
+       "More likely",
+       "STA-PROB9-WRD-REV"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A dice has the numbers 1 to 6 on its faces. It is rolled once. Which of these is impossible?",
+     "hint": "Look for a number that is on no face.",
+     "check": "7 not in range(1, 7) and 6 in range(1, 7)",
+     "opts": [
+      [
+       "Getting a 7",
+       null
+      ],
+      [
+       "Getting a 6, as only one face out of six has it",
+       "STA-PROB9-WRD-EDGE"
+      ],
+      [
+       "None of these, as anything can come on a dice",
+       "STA-PROB9-WRD-DOUBT"
+      ],
+      [
+       "Getting a number from 1 to 6",
+       "STA-PROB9-WRD-REV"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A bag has 6 white and 4 black balls of the same size. A ball is taken out, seen and put back each time. The last three balls were black. What is right about the next ball?",
+     "hint": "Is the bag any different now?",
+     "check": "6 > 4 and 4 > 0",
+     "opts": [
+      [
+       "White is more likely, as there are more white balls",
+       null
+      ],
+      [
+       "White is certain, as there are more white balls",
+       "STA-PROB9-WRD-EDGE"
+      ],
+      [
+       "White and black are equally likely, as there are two colours",
+       "STA-PROB9-WRD-FIFTY"
+      ],
+      [
+       "Black is more likely, as it is coming again and again",
+       "STA-PROB9-WRD-LUCK"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "The morning report says, \"Rain is more likely today.\" It does not rain. What can we say?",
+     "hint": "Does \"more likely\" promise anything?",
+     "opts": [
+      [
+       "The report was wrong, as rain and no rain always have equal chances",
+       "STA-PROB9-WRD-FIFTY"
+      ],
+      [
+       "The report can still be right, as rain was likely but not certain",
+       null
+      ],
+      [
+       "The report was right, as \"more likely\" means a small chance",
+       "STA-PROB9-WRD-REV"
+      ],
+      [
+       "The report was wrong, as a more likely thing has to happen",
+       "STA-PROB9-WRD-EDGE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A spinner has 8 equal parts: 4 are red, 3 are blue and 1 is green. Which statement about one spin is right?",
+     "hint": "Compare the numbers of parts.",
+     "check": "4 > 3 > 1 > 0",
+     "opts": [
+      [
+       "The three colours are equally likely",
+       "STA-PROB9-WRD-FIFTY"
+      ],
+      [
+       "Green is impossible",
+       "STA-PROB9-WRD-EDGE"
+      ],
+      [
+       "Blue is more likely than red",
+       "STA-PROB9-WRD-REV"
+      ],
+      [
+       "Green is less likely than blue",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A bag has 12 balls, some red and the rest blue. For one ball taken out without looking, red is more likely than blue, but red is not certain. Which of these can be the number of red balls?",
+     "hint": "How many blue balls does each answer leave?",
+     "check": "[r for r in (4, 6, 8, 12) if r > 12 - r and r < 12] == [8]",
+     "opts": [
+      [
+       "4",
+       "STA-PROB9-WRD-REV"
+      ],
+      [
+       "6",
+       "STA-PROB9-WRD-FIFTY"
+      ],
+      [
+       "8",
+       null
+      ],
+      [
+       "12",
+       "STA-PROB9-WRD-EDGE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A dice numbered 1 to 6 will be rolled once. Sita says, \"A number less than 7 is certain.\" Ravi says, \"It is only more likely.\" Who is right?",
+     "hint": "Check each face of the dice.",
+     "check": "all(n < 7 for n in range(1, 7))",
+     "opts": [
+      [
+       "Neither, because \"certain\" is the word for what cannot happen",
+       "STA-PROB9-WRD-REV"
+      ],
+      [
+       "Neither, because it will be less than 7 or not, so the chances are equal",
+       "STA-PROB9-WRD-FIFTY"
+      ],
+      [
+       "Sita, because every face has a number less than 7",
+       null
+      ],
+      [
+       "Ravi, because nothing about a roll can ever be certain",
+       "STA-PROB9-WRD-DOUBT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Cards numbered 1 to 20 are mixed and one is taken out without looking. P: the number is more than 18. Q: the number is even. R: the number is less than 16. Which order goes from the least chance to the greatest?",
+     "hint": "Count the cards for P, Q and R.",
+     "check": "len([n for n in range(1, 21) if n > 18]) < len([n for n in range(1, 21) if n % 2 == 0]) < len([n for n in range(1, 21) if n < 16])",
+     "opts": [
+      [
+       "All three are equal, as each one happens or does not happen",
+       "STA-PROB9-WRD-FIFTY"
+      ],
+      [
+       "P, Q, R",
+       null
+      ],
+      [
+       "There is no order, as it depends on how lucky the person is",
+       "STA-PROB9-WRD-LUCK"
+      ],
+      [
+       "R, Q, P",
+       "STA-PROB9-WRD-REV"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "14.2",
+   "seq": 2,
+   "facts_from": "pp. 294-295, 298-299",
+   "name": "Random experiments and outcomes",
+   "mistakes": [
+    {
+     "code": "STA-PROB9-RND-PRED",
+     "short": "CON",
+     "text": "Thinks the exact result of a random experiment can be known or fixed beforehand, so mixes it up with work that has one sure result"
+    },
+    {
+     "code": "STA-PROB9-RND-UNK",
+     "short": "CON",
+     "text": "Thinks \"random\" means that even the list of possible outcomes cannot be known beforehand"
+    },
+    {
+     "code": "STA-PROB9-RND-MISS",
+     "short": "STEP",
+     "text": "Leaves out some possible outcomes, for example an unlikely one, or takes head-tail and tail-head as one outcome"
+    },
+    {
+     "code": "STA-PROB9-RND-EXTRA",
+     "short": "CE",
+     "text": "Puts in outcomes that cannot occur, such as 0 on a dice, or counts the same outcome more than once"
+    },
+    {
+     "code": "STA-PROB9-RND-ADD",
+     "short": "CON",
+     "text": "When two things are done together, keeps them apart and adds the numbers of outcomes instead of pairing each outcome of one with each of the other"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which of these describes a random experiment?",
+     "hint": "Think of tossing a coin: what do you know before the toss?",
+     "opts": [
+      [
+       "Its exact outcome is known before it is done",
+       "STA-PROB9-RND-PRED"
+      ],
+      [
+       "Its possible outcomes are not known until it is done",
+       "STA-PROB9-RND-UNK"
+      ],
+      [
+       "Its possible outcomes are known, but not which one will come",
+       null
+      ],
+      [
+       "Its outcome can be chosen by the person who does it",
+       "STA-PROB9-RND-PRED"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A dice numbered 1 to 6 is rolled once. What are the possible outcomes for the top face?",
+     "hint": "Think of what is written on the faces.",
+     "opts": [
+      [
+       "1, 2, 3, 4, 5, 6",
+       null
+      ],
+      [
+       "They cannot be listed before the roll",
+       "STA-PROB9-RND-UNK"
+      ],
+      [
+       "1, 2, 3, 4, 5",
+       "STA-PROB9-RND-MISS"
+      ],
+      [
+       "0, 1, 2, 3, 4, 5, 6",
+       "STA-PROB9-RND-EXTRA"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is a random experiment?",
+     "hint": "In which one can you not tell the result in advance?",
+     "opts": [
+      [
+       "Counting the faces of a dice",
+       "STA-PROB9-RND-PRED"
+      ],
+      [
+       "Rolling a dice and noting the number",
+       null
+      ],
+      [
+       "Finding the number of sides of a triangle",
+       "STA-PROB9-RND-PRED"
+      ],
+      [
+       "Adding 7 and 5 and noting the sum",
+       "STA-PROB9-RND-PRED"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Mr. Rao tries to start his old scooter. What are the possible outcomes?",
+     "hint": "List everything that can happen, and nothing more.",
+     "opts": [
+      [
+       "It starts",
+       "STA-PROB9-RND-MISS"
+      ],
+      [
+       "It starts, it does not start, or both together",
+       "STA-PROB9-RND-EXTRA"
+      ],
+      [
+       "It starts, or it does not start",
+       null
+      ],
+      [
+       "They cannot be told before he tries",
+       "STA-PROB9-RND-UNK"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A box has 3 red pens and 2 blue pens. One pen is taken out without looking and only its colour is noted. What are the possible outcomes?",
+     "hint": "Which colours can be written down?",
+     "opts": [
+      [
+       "Red",
+       "STA-PROB9-RND-MISS"
+      ],
+      [
+       "They cannot be listed until a pen is taken out",
+       "STA-PROB9-RND-UNK"
+      ],
+      [
+       "Red, red, red, blue, blue",
+       "STA-PROB9-RND-EXTRA"
+      ],
+      [
+       "Red, blue",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Two coins are tossed together. H means head and T means tail. Which list shows all the possible outcomes?",
+     "hint": "Fix the first coin, then change the second.",
+     "opts": [
+      [
+       "HH, HT, TT",
+       "STA-PROB9-RND-MISS"
+      ],
+      [
+       "H, T for one coin and H, T for the other, kept apart",
+       "STA-PROB9-RND-ADD"
+      ],
+      [
+       "HH, HT, TH, TT",
+       null
+      ],
+      [
+       "HH, TT",
+       "STA-PROB9-RND-MISS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A dice numbered 1 to 6 is rolled and a coin is tossed together. How many possible outcomes are there?",
+     "hint": "Each number can come with head or with tail.",
+     "check": "len([(d, c) for d in range(1, 7) for c in \"HT\"]) == 12",
+     "opts": [
+      [
+       "8",
+       "STA-PROB9-RND-ADD"
+      ],
+      [
+       "12",
+       null
+      ],
+      [
+       "6",
+       "STA-PROB9-RND-MISS"
+      ],
+      [
+       "14",
+       "STA-PROB9-RND-EXTRA"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Three coins are tossed together. How many possible outcomes are there?",
+     "hint": "List them as HHH, HHT and so on.",
+     "check": "len([(a, b, c) for a in \"HT\" for b in \"HT\" for c in \"HT\"]) == 8",
+     "opts": [
+      [
+       "6",
+       "STA-PROB9-RND-ADD"
+      ],
+      [
+       "4",
+       "STA-PROB9-RND-MISS"
+      ],
+      [
+       "7",
+       "STA-PROB9-RND-MISS"
+      ],
+      [
+       "8",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "An ordinary coin is tossed high in the air. A captain says, \"I know the result will be a head, because I want a head.\" What is the best reply?",
+     "hint": "What is known before a toss, and what is not?",
+     "opts": [
+      [
+       "A head will come if he tosses the coin in the way he has practised",
+       "STA-PROB9-RND-PRED"
+      ],
+      [
+       "Head and tail are possible, but no one can fix which will come",
+       null
+      ],
+      [
+       "Head, tail and both together are possible, so he should wait",
+       "STA-PROB9-RND-EXTRA"
+      ],
+      [
+       "He cannot even say that head is one of the possible results",
+       "STA-PROB9-RND-UNK"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Two dice, one red and one blue, are rolled together. In how many of the possible outcomes is the sum of the two numbers 4?",
+     "hint": "Red 1 with blue 3 is not the same as red 3 with blue 1.",
+     "check": "len([(a, b) for a in range(1, 7) for b in range(1, 7) if a + b == 4]) == 3",
+     "opts": [
+      [
+       "3",
+       null
+      ],
+      [
+       "2",
+       "STA-PROB9-RND-MISS"
+      ],
+      [
+       "4",
+       "STA-PROB9-RND-EXTRA"
+      ],
+      [
+       "5",
+       "STA-PROB9-RND-EXTRA"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "In a game you spin a spinner marked A, B, C, D and also toss a coin. The teacher wants one card for each possible outcome of the game and makes 6 cards. Is that right?",
+     "hint": "Write the outcomes with A first.",
+     "check": "len([(s, c) for s in \"ABCD\" for c in \"HT\"]) == 8",
+     "opts": [
+      [
+       "No one can say before the game is played many times",
+       "STA-PROB9-RND-UNK"
+      ],
+      [
+       "No, 4 cards are enough, as there are only 4 letters",
+       "STA-PROB9-RND-MISS"
+      ],
+      [
+       "Yes, 6 cards are right, for 4 letters and 2 sides of the coin",
+       "STA-PROB9-RND-ADD"
+      ],
+      [
+       "No, 8 cards are needed, as each letter can come with head or tail",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A coin is tossed and a spinner is spun together. The spinner has equal parts numbered 1, 2, 3 and so on. There are 10 possible outcomes in all. How many parts does the spinner have?",
+     "hint": "Each part comes with head and with tail.",
+     "check": "[p for p in range(1, 20) if 2*p == 10] == [5]",
+     "opts": [
+      [
+       "8",
+       "STA-PROB9-RND-ADD"
+      ],
+      [
+       "10",
+       "STA-PROB9-RND-MISS"
+      ],
+      [
+       "5",
+       null
+      ],
+      [
+       "4",
+       "STA-PROB9-RND-EXTRA"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "14.3",
+   "seq": 3,
+   "facts_from": "pp. 295-297",
+   "name": "Equally likely outcomes",
+   "mistakes": [
+    {
+     "code": "STA-PROB9-EQL-NAME",
+     "short": "CON",
+     "text": "Takes outcomes to be equally likely only because each has one name or one part, instead of checking how many things or how much space each one has"
+    },
+    {
+     "code": "STA-PROB9-EQL-TURN",
+     "short": "CON",
+     "text": "Thinks past results or taking turns change the next chance: a number that has just come has less or more chance, or one that has not come is due"
+    },
+    {
+     "code": "STA-PROB9-EQL-EXACT",
+     "short": "CON",
+     "text": "Thinks equally likely outcomes must come exactly the same number of times, so a small difference in a few trials shows an unequal chance"
+    },
+    {
+     "code": "STA-PROB9-EQL-SPEC",
+     "short": "CON",
+     "text": "Thinks a big, small or special number such as 6 is harder or easier to get than the other numbers"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "When do we say that the outcomes of an experiment are equally likely?",
+     "hint": "Think of the two sides of a fair coin.",
+     "opts": [
+      [
+       "When they come one after another in turn",
+       "STA-PROB9-EQL-TURN"
+      ],
+      [
+       "When each one comes exactly the same number of times in ten trials",
+       "STA-PROB9-EQL-EXACT"
+      ],
+      [
+       "When each one has a name of its own",
+       "STA-PROB9-EQL-NAME"
+      ],
+      [
+       "When each one has the same chance of occurring",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A fair dice is rolled once. Which number has the greatest chance of coming on top?",
+     "hint": "Is any face different from the others in shape?",
+     "opts": [
+      [
+       "The number that came in the last roll",
+       "STA-PROB9-EQL-TURN"
+      ],
+      [
+       "No number, as all six have the same chance",
+       null
+      ],
+      [
+       "1, as a small number comes easily",
+       "STA-PROB9-EQL-SPEC"
+      ],
+      [
+       "6, as it is the greatest number",
+       "STA-PROB9-EQL-SPEC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In which of these are the two outcomes equally likely?",
+     "hint": "Compare how much there is behind each outcome.",
+     "opts": [
+      [
+       "A marble from a bag of 5 green and 2 red marbles is green, or it is red",
+       "STA-PROB9-EQL-NAME"
+      ],
+      [
+       "A fair dice shows a 6, or it does not show a 6",
+       "STA-PROB9-EQL-NAME"
+      ],
+      [
+       "A spinner that is three-fourths blue stops on blue, or it does not",
+       "STA-PROB9-EQL-NAME"
+      ],
+      [
+       "A fair coin shows a head, or it shows a tail",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Asha rolls a fair dice and gets a 6. Now Bala rolls the same dice. What is Bala's chance of getting a 6?",
+     "hint": "Does the dice remember Asha's roll?",
+     "opts": [
+      [
+       "More than Asha's, as 6 is coming today",
+       "STA-PROB9-EQL-TURN"
+      ],
+      [
+       "Less than his chance of a 1, as 6 is hard to get",
+       "STA-PROB9-EQL-SPEC"
+      ],
+      [
+       "Less than Asha's, as a 6 has just come",
+       "STA-PROB9-EQL-TURN"
+      ],
+      [
+       "The same as Asha's chance was",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A bag has 5 green, 3 blue, 2 red and 2 yellow marbles of the same size. One is taken out without looking. Are the four colours equally likely?",
+     "hint": "Count the marbles of each colour.",
+     "check": "len(set((5, 3, 2, 2))) > 1",
+     "opts": [
+      [
+       "No, as the numbers of marbles are not the same",
+       null
+      ],
+      [
+       "Yes, as each colour will get its turn",
+       "STA-PROB9-EQL-TURN"
+      ],
+      [
+       "Yes, as each one is one colour out of four",
+       "STA-PROB9-EQL-NAME"
+      ],
+      [
+       "Yes, but only if each colour comes equally often in 12 draws",
+       "STA-PROB9-EQL-EXACT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "A coin is tossed 10 times. It shows 6 heads and 4 tails. What can we say about the coin?",
+     "hint": "Would you be surprised if this happened with a new coin?",
+     "opts": [
+      [
+       "It may well be fair, as small differences are common",
+       null
+      ],
+      [
+       "It is fair, and the next toss is more likely to be a tail",
+       "STA-PROB9-EQL-TURN"
+      ],
+      [
+       "It is fair, and the next toss is more likely to be a head",
+       "STA-PROB9-EQL-TURN"
+      ],
+      [
+       "It is not fair, as a fair coin must give 5 heads and 5 tails",
+       "STA-PROB9-EQL-EXACT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A dice is rolled 300 times. The numbers 1 to 6 come 48, 47, 49, 52, 52 and 52 times. What does this suggest?",
+     "hint": "How far is each count from 50?",
+     "check": "sum((48, 47, 49, 52, 52, 52)) == 300 and max(abs(c - 50) for c in (48, 47, 49, 52, 52, 52)) <= 3",
+     "opts": [
+      [
+       "1, 2 and 3 have a greater chance next time, as they came less",
+       "STA-PROB9-EQL-TURN"
+      ],
+      [
+       "The six numbers are not equally likely, as the counts are not all 50",
+       "STA-PROB9-EQL-EXACT"
+      ],
+      [
+       "4, 5 and 6 are easier to get, as they are the bigger numbers",
+       "STA-PROB9-EQL-SPEC"
+      ],
+      [
+       "The six numbers are equally likely, as the counts are close",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Half of a round spinner is red, one quarter is blue and one quarter is green. Which colours are equally likely to be shown?",
+     "hint": "Compare the sizes of the parts.",
+     "check": "1/4 == 1/4 and 1/2 != 1/4",
+     "opts": [
+      [
+       "Red, blue and green, as each has one part",
+       "STA-PROB9-EQL-NAME"
+      ],
+      [
+       "Red, blue and green, as the pointer passes them in turn",
+       "STA-PROB9-EQL-TURN"
+      ],
+      [
+       "Blue and green only",
+       null
+      ],
+      [
+       "None, until all colours come equally often in 20 spins",
+       "STA-PROB9-EQL-EXACT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which statement about rolling a fair dice is right?",
+     "hint": "Count the faces for each part of the statement.",
+     "check": "len([n for n in range(1, 7) if n == 2]) == len([n for n in range(1, 7) if n == 6]) and len([n for n in range(1, 7) if n != 6]) == 5",
+     "opts": [
+      [
+       "Getting the number that has just come has a smaller chance",
+       "STA-PROB9-EQL-TURN"
+      ],
+      [
+       "Getting a 2 and getting a 6 have equal chances",
+       null
+      ],
+      [
+       "Getting a 6 and not getting a 6 have equal chances",
+       "STA-PROB9-EQL-NAME"
+      ],
+      [
+       "Getting a 1 has a greater chance than getting a 6",
+       "STA-PROB9-EQL-SPEC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A bag has 6 red and 2 blue balls of the same size. What should be done so that red and blue are equally likely when one ball is taken out?",
+     "hint": "What has to be the same for both colours?",
+     "check": "6 - 4 == 2",
+     "opts": [
+      [
+       "Draw 8 times and see that each colour comes 4 times",
+       "STA-PROB9-EQL-EXACT"
+      ],
+      [
+       "Nothing, but draw red and blue in turn",
+       "STA-PROB9-EQL-TURN"
+      ],
+      [
+       "Take out 4 red balls",
+       null
+      ],
+      [
+       "Nothing, as there are just two colours",
+       "STA-PROB9-EQL-NAME"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A spinner has four equal parts numbered 1 to 4. In 20 spins they come 4, 6, 5 and 5 times. Anil says, \"2 has the greatest chance.\" Bina says, \"All four have the same chance.\" Who is right?",
+     "hint": "What do the equal parts tell you?",
+     "check": "sum((4, 6, 5, 5)) == 20 and max(abs(c - 20/4) for c in (4, 6, 5, 5)) == 1",
+     "opts": [
+      [
+       "Neither, as with equal chances each number must come 5 times",
+       "STA-PROB9-EQL-EXACT"
+      ],
+      [
+       "Bina, as the parts are equal and small differences are common",
+       null
+      ],
+      [
+       "Neither, as 1 came the least and so is now due",
+       "STA-PROB9-EQL-TURN"
+      ],
+      [
+       "Neither, as 4 is the biggest number and comes most easily",
+       "STA-PROB9-EQL-SPEC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Meena and Tarun roll one fair dice for a game. Which rule gives both of them an equal chance of winning?",
+     "hint": "Count the winning numbers for each player.",
+     "check": "len((1, 3, 5)) == len((2, 4, 6)) and 1 != 5 and 3 != 2 and 2 != 4",
+     "opts": [
+      [
+       "Meena wins on 1 or 2 and Tarun on 3 to 6, if 3 to 6 have just come",
+       "STA-PROB9-EQL-TURN"
+      ],
+      [
+       "Meena wins on 1, 3 or 5 and Tarun wins on 2, 4 or 6",
+       null
+      ],
+      [
+       "Meena wins on a 6 and Tarun wins if it is not a 6",
+       "STA-PROB9-EQL-NAME"
+      ],
+      [
+       "Meena wins on 5 or 6 and Tarun on 1, 2 or 3, as big numbers come easily",
+       "STA-PROB9-EQL-SPEC"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "14.4",
+   "seq": 4,
+   "facts_from": "pp. 297-298, 300",
+   "name": "Trials and events",
+   "mistakes": [
+    {
+     "code": "STA-PROB9-EVT-SINGLE",
+     "short": "CON",
+     "text": "Thinks an event is always one single outcome, so names only one outcome where several belong"
+    },
+    {
+     "code": "STA-PROB9-EVT-TRIAL",
+     "short": "CON",
+     "text": "Mixes up the trial (one toss or one roll) with its outcomes or events, or with how many times an event happened"
+    },
+    {
+     "code": "STA-PROB9-EVT-BOUND",
+     "short": "CE",
+     "text": "Goes wrong with \"more than\", \"less than\", \"at least\" and \"exactly\": takes in a case at the limit that does not belong, or drops one that does, or reads \"more than\" as \"less than\""
+    },
+    {
+     "code": "STA-PROB9-EVT-KIND",
+     "short": "CON",
+     "text": "Mixes up kinds of numbers: takes 1 as prime or 5 as composite, leaves out 2, 1 or the number itself, or mixes even with odd and factors with multiples"
+    },
+    {
+     "code": "STA-PROB9-EVT-ALL",
+     "short": "CON",
+     "text": "Counts every possible outcome of the experiment instead of only those that suit the event"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is an event in a random experiment?",
+     "hint": "Think of \"getting an even number\" on a dice.",
+     "opts": [
+      [
+       "Only the full list of all possible outcomes",
+       "STA-PROB9-EVT-ALL"
+      ],
+      [
+       "One outcome only, and never a collection",
+       "STA-PROB9-EVT-SINGLE"
+      ],
+      [
+       "The act of tossing the coin or rolling the dice",
+       "STA-PROB9-EVT-TRIAL"
+      ],
+      [
+       "One outcome, or a collection of some outcomes",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Ravi rolls a dice once and gets a 4. Which of these is the trial?",
+     "hint": "The trial is what is done.",
+     "opts": [
+      [
+       "Getting an even number",
+       "STA-PROB9-EVT-TRIAL"
+      ],
+      [
+       "Rolling the dice once",
+       null
+      ],
+      [
+       "The six numbers 1 to 6",
+       "STA-PROB9-EVT-TRIAL"
+      ],
+      [
+       "Getting the number 4",
+       "STA-PROB9-EVT-TRIAL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A dice is rolled once. Which outcomes make the event \"getting an even number\"?",
+     "hint": "Even numbers are divisible by 2.",
+     "check": "[n for n in range(1, 7) if n % 2 == 0] == [2, 4, 6]",
+     "opts": [
+      [
+       "2 only",
+       "STA-PROB9-EVT-SINGLE"
+      ],
+      [
+       "2, 4, 6",
+       null
+      ],
+      [
+       "1, 3, 5",
+       "STA-PROB9-EVT-KIND"
+      ],
+      [
+       "1, 2, 3, 4, 5, 6",
+       "STA-PROB9-EVT-ALL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A dice is rolled once. How many outcomes suit the event \"getting a number more than 5\"?",
+     "hint": "Does 5 itself belong?",
+     "check": "len([n for n in range(1, 7) if n > 5]) == 1",
+     "opts": [
+      [
+       "2",
+       "STA-PROB9-EVT-BOUND"
+      ],
+      [
+       "6",
+       "STA-PROB9-EVT-ALL"
+      ],
+      [
+       "4",
+       "STA-PROB9-EVT-BOUND"
+      ],
+      [
+       "1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A coin is tossed 20 times and head comes 12 times. How many trials were there?",
+     "hint": "Each toss is one trial.",
+     "opts": [
+      [
+       "12",
+       "STA-PROB9-EVT-TRIAL"
+      ],
+      [
+       "20",
+       null
+      ],
+      [
+       "2",
+       "STA-PROB9-EVT-TRIAL"
+      ],
+      [
+       "8",
+       "STA-PROB9-EVT-TRIAL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A dice is rolled once. Which outcomes make the event \"getting a prime number\"?",
+     "hint": "A prime number has exactly two factors.",
+     "check": "[n for n in range(1, 7) if len([d for d in range(1, n + 1) if n % d == 0]) == 2] == [2, 3, 5]",
+     "opts": [
+      [
+       "1, 2, 3, 5",
+       "STA-PROB9-EVT-KIND"
+      ],
+      [
+       "1, 3, 5",
+       "STA-PROB9-EVT-KIND"
+      ],
+      [
+       "5 only",
+       "STA-PROB9-EVT-SINGLE"
+      ],
+      [
+       "2, 3, 5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A dice is rolled once. How many outcomes suit the event \"getting at least 3\"?",
+     "hint": "\"At least 3\" means 3 or more.",
+     "check": "len([n for n in range(1, 7) if n >= 3]) == 4",
+     "opts": [
+      [
+       "4",
+       null
+      ],
+      [
+       "3",
+       "STA-PROB9-EVT-BOUND"
+      ],
+      [
+       "1",
+       "STA-PROB9-EVT-SINGLE"
+      ],
+      [
+       "6",
+       "STA-PROB9-EVT-ALL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A dice is rolled once. Which outcomes make the event \"getting a factor of 6\"?",
+     "hint": "Which numbers divide 6 exactly?",
+     "check": "[n for n in range(1, 7) if 6 % n == 0] == [1, 2, 3, 6]",
+     "opts": [
+      [
+       "1, 2, 3, 6",
+       null
+      ],
+      [
+       "2, 3",
+       "STA-PROB9-EVT-KIND"
+      ],
+      [
+       "1, 2, 3",
+       "STA-PROB9-EVT-KIND"
+      ],
+      [
+       "1, 2, 3, 4, 5, 6",
+       "STA-PROB9-EVT-ALL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Two coins are tossed together. H means head and T means tail. Which outcomes make the event \"getting exactly one head\"?",
+     "hint": "\"Exactly one\" means not two and not none.",
+     "opts": [
+      [
+       "HT, TH, HH",
+       "STA-PROB9-EVT-BOUND"
+      ],
+      [
+       "HH, HT, TH, TT",
+       "STA-PROB9-EVT-ALL"
+      ],
+      [
+       "HT only",
+       "STA-PROB9-EVT-SINGLE"
+      ],
+      [
+       "HT, TH",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Kiran says, \"On a dice, getting an odd number is not an event, because three different numbers give it.\" What is the best reply?",
+     "hint": "Must an event be one single outcome?",
+     "check": "len([n for n in range(1, 7) if n % 2 == 1]) == 3",
+     "opts": [
+      [
+       "He is right, as an event must have all six outcomes",
+       "STA-PROB9-EVT-ALL"
+      ],
+      [
+       "He is wrong, as rolling the dice is itself the event",
+       "STA-PROB9-EVT-TRIAL"
+      ],
+      [
+       "He is wrong, as a collection of outcomes is also an event",
+       null
+      ],
+      [
+       "He is right, as an event has only one outcome",
+       "STA-PROB9-EVT-SINGLE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A dice is rolled once. The outcomes that suit an event are 4, 5 and 6, and no others. Which event is it?",
+     "hint": "Test 3, 4 and 5 in each answer.",
+     "check": "[n for n in range(1, 7) if n > 3] == [4, 5, 6] and [n for n in range(1, 7) if n > 4] == [5, 6] and [n for n in range(1, 7) if n >= 3] == [3, 4, 5, 6]",
+     "opts": [
+      [
+       "Getting a composite number",
+       "STA-PROB9-EVT-KIND"
+      ],
+      [
+       "Getting a number more than 4",
+       "STA-PROB9-EVT-BOUND"
+      ],
+      [
+       "Getting a number more than 3",
+       null
+      ],
+      [
+       "Getting at least 3",
+       "STA-PROB9-EVT-BOUND"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Cards numbered 1 to 20 are mixed and one is taken out. How many outcomes suit the event \"getting a multiple of 3 that is less than 15\"?",
+     "hint": "List the multiples of 3, and check the last one.",
+     "check": "len([n for n in range(1, 21) if n % 3 == 0 and n < 15]) == 4",
+     "opts": [
+      [
+       "5",
+       "STA-PROB9-EVT-BOUND"
+      ],
+      [
+       "2",
+       "STA-PROB9-EVT-KIND"
+      ],
+      [
+       "4",
+       null
+      ],
+      [
+       "20",
+       "STA-PROB9-EVT-ALL"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

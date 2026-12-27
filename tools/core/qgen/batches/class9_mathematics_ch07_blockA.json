@@ -1,0 +1,1321 @@
+{
+ "class": 9,
+ "subject": "Mathematics",
+ "chapter_no": 7,
+ "chapter_name": "Triangles",
+ "source": "SCERT Telangana, Mathematics Class IX, English medium, 2025-26 edition, Chapter 7 Triangles, pp. 148-163 (sections 7.1 to 7.4, Theorems 7.1 to 7.3, Examples 1 to 11, Exercises 7.1 and 7.2) and the summary on p. 173",
+ "block": "A - congruence, SAS, ASA and AAS, isosceles triangles",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "7.1",
+   "seq": 1,
+   "facts_from": "pp. 148-152",
+   "name": "Congruence of figures and triangles",
+   "mistakes": [
+    {
+     "code": "GEO-TRI9-CON-SHAPE",
+     "short": "CON",
+     "text": "Thinks the same shape, the same kind of figure or equal angles make figures congruent, instead of checking that the size is the same too"
+    },
+    {
+     "code": "GEO-TRI9-CON-PART",
+     "short": "CON",
+     "text": "Thinks one equal measure, such as one side, the perimeter or the area, is enough for any two figures, instead of all matching sides and angles"
+    },
+    {
+     "code": "GEO-TRI9-CON-MATCH",
+     "short": "NOT",
+     "text": "Matches the wrong vertices, sides or angles in ΔABC ≅ ΔPQR, or thinks the order of the letters does not matter, instead of matching letters in the same places"
+    },
+    {
+     "code": "GEO-TRI9-CON-POS",
+     "short": "CON",
+     "text": "Thinks figures that are turned, flipped or named with other letters are not congruent, or cannot be compared, instead of knowing that moving or renaming changes no length and no angle"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Two squares have equal diagonals. Are the squares congruent?",
+     "hint": "What does the diagonal tell you about the side of a square?",
+     "opts": [
+      [
+       "Yes, because their sides must then be equal too",
+       null
+      ],
+      [
+       "Yes, because one equal length is enough for any two figures",
+       "GEO-TRI9-CON-PART"
+      ],
+      [
+       "Yes, because all squares have the same shape",
+       "GEO-TRI9-CON-SHAPE"
+      ],
+      [
+       "Only if both squares are drawn the same way up",
+       "GEO-TRI9-CON-POS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "ΔPQR ≅ ΔABC. Which side of ΔABC is equal to RP?",
+     "hint": "R and P are the third and the first letters.",
+     "opts": [
+      [
+       "None, as the triangles have different letters",
+       "GEO-TRI9-CON-POS"
+      ],
+      [
+       "AB",
+       "GEO-TRI9-CON-MATCH"
+      ],
+      [
+       "BC",
+       "GEO-TRI9-CON-MATCH"
+      ],
+      [
+       "CA",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Two triangles have been proved congruent. What can you now say by CPCT?",
+     "hint": "CPCT: corresponding parts of congruent triangles.",
+     "opts": [
+      [
+       "The two triangles must be facing the same way",
+       "GEO-TRI9-CON-POS"
+      ],
+      [
+       "Matching angles are equal, but matching sides may be different",
+       "GEO-TRI9-CON-SHAPE"
+      ],
+      [
+       "Any side of one is equal to any side of the other",
+       "GEO-TRI9-CON-MATCH"
+      ],
+      [
+       "Every pair of matching sides and matching angles is equal",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which statement is always true?",
+     "hint": "Try to draw two different ones for each option.",
+     "opts": [
+      [
+       "Two right triangles are congruent",
+       "GEO-TRI9-CON-SHAPE"
+      ],
+      [
+       "Two line segments of the same length are congruent",
+       null
+      ],
+      [
+       "Two rectangles with the same area are congruent",
+       "GEO-TRI9-CON-PART"
+      ],
+      [
+       "Two circles are congruent",
+       "GEO-TRI9-CON-SHAPE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "ΔABC ≅ ΔPQR. ∠A = 50° and ∠B = 70°. What is ∠R?",
+     "hint": "Which angle of ΔABC matches ∠R?",
+     "check": "180 - 50 - 70 == 60 and \"ABC\"[\"PQR\".index(\"R\")] == \"C\"",
+     "opts": [
+      [
+       "50°",
+       "GEO-TRI9-CON-MATCH"
+      ],
+      [
+       "Not known, as ΔPQR may be turned another way",
+       "GEO-TRI9-CON-POS"
+      ],
+      [
+       "70°",
+       "GEO-TRI9-CON-MATCH"
+      ],
+      [
+       "60°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "ΔABC ≅ ΔFDE. AB = 5 cm, BC = 6 cm and CA = 4 cm. How long is EF?",
+     "hint": "Write the two names one below the other.",
+     "check": "{\"AB\": 5, \"BC\": 6, \"CA\": 4}[\"ABC\"[\"FDE\".index(\"E\")] + \"ABC\"[\"FDE\".index(\"F\")]] == 4",
+     "opts": [
+      [
+       "Not known, as F, D, E are not in the order of the alphabet",
+       "GEO-TRI9-CON-POS"
+      ],
+      [
+       "6 cm",
+       "GEO-TRI9-CON-MATCH"
+      ],
+      [
+       "4 cm",
+       null
+      ],
+      [
+       "5 cm",
+       "GEO-TRI9-CON-MATCH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In ΔABC and ΔPQR, AB = QR, BC = RP and CA = PQ. Which statement is written correctly?",
+     "hint": "Which letter is in both QR and PQ? It matches A.",
+     "check": "all(set(\"QRP\"[\"ABC\".index(s[0])] + \"QRP\"[\"ABC\".index(s[1])]) == set(t) for s, t in ((\"AB\", \"QR\"), (\"BC\", \"RP\"), (\"CA\", \"PQ\")))",
+     "opts": [
+      [
+       "ΔABC ≅ ΔQRP",
+       null
+      ],
+      [
+       "ΔABC ≅ ΔRPQ",
+       "GEO-TRI9-CON-MATCH"
+      ],
+      [
+       "ΔABC ≅ ΔPQR",
+       "GEO-TRI9-CON-MATCH"
+      ],
+      [
+       "ΔABC ≅ ΔQPR",
+       "GEO-TRI9-CON-MATCH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "What is the least you must check to be sure that two rectangles are congruent?",
+     "hint": "Can two rectangles be equal in this and still look different?",
+     "opts": [
+      [
+       "That their lengths are equal",
+       "GEO-TRI9-CON-PART"
+      ],
+      [
+       "That their lengths are equal and their breadths are equal",
+       null
+      ],
+      [
+       "That their perimeters are equal",
+       "GEO-TRI9-CON-PART"
+      ],
+      [
+       "Nothing, as all their angles are 90° anyway",
+       "GEO-TRI9-CON-SHAPE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Two triangles both have angles of 50°, 60° and 70°. Are they congruent?",
+     "hint": "Think of a small and a large triangle with the same angles.",
+     "opts": [
+      [
+       "Only if they are placed the same way up",
+       "GEO-TRI9-CON-POS"
+      ],
+      [
+       "Always, as they are both of the same kind",
+       "GEO-TRI9-CON-SHAPE"
+      ],
+      [
+       "Not always, as one may be bigger than the other",
+       null
+      ],
+      [
+       "Always, as three equal angles fix the triangle",
+       "GEO-TRI9-CON-SHAPE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "ΔABC ≅ ΔDEF. AB = 3x − 1, DE = x + 7 and EF = 2x (all in cm). How long is BC?",
+     "hint": "First match AB with the correct side to find x.",
+     "check": "3*4 - 1 == 4 + 7 and 2*4 == 8",
+     "opts": [
+      [
+       "11 cm",
+       "GEO-TRI9-CON-MATCH"
+      ],
+      [
+       "2 cm",
+       "GEO-TRI9-CON-MATCH"
+      ],
+      [
+       "8 cm",
+       null
+      ],
+      [
+       "Not known, as congruent triangles may differ in size",
+       "GEO-TRI9-CON-SHAPE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "ΔPQR ≅ ΔABC is given. PQ, QR and RP are all different. Rahul says, \"Then I can also write ΔQRP ≅ ΔABC.\" What is the best reply?",
+     "hint": "Which side would match AB in his statement?",
+     "check": "\"QRP\"[0:2] == \"QR\" and \"PQR\"[1:3] == \"QR\" and \"ABC\"[1:3] == \"BC\"",
+     "opts": [
+      [
+       "He is right: one pair of equal sides is enough for this",
+       "GEO-TRI9-CON-PART"
+      ],
+      [
+       "He is wrong: it would make QR equal to AB, not to BC",
+       null
+      ],
+      [
+       "He is wrong: a turned triangle is no longer congruent",
+       "GEO-TRI9-CON-POS"
+      ],
+      [
+       "He is right: the letters of a triangle can be in any order",
+       "GEO-TRI9-CON-MATCH"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Which two figures must be congruent?",
+     "hint": "Try to draw two different figures for each option.",
+     "check": "12/3 == 4 and 2*(4 + 2) == 2*(5 + 1) == 12 and 3*4/2 == 2*6/2 == 6",
+     "opts": [
+      [
+       "Two triangles with angles of 30°, 60° and 90°",
+       "GEO-TRI9-CON-SHAPE"
+      ],
+      [
+       "Two right triangles with an area of 6 sq cm",
+       "GEO-TRI9-CON-PART"
+      ],
+      [
+       "Two rectangles with a perimeter of 12 cm",
+       "GEO-TRI9-CON-PART"
+      ],
+      [
+       "Two equilateral triangles with a perimeter of 12 cm",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.2",
+   "seq": 2,
+   "facts_from": "pp. 150-153, 157",
+   "name": "SAS congruence rule",
+   "mistakes": [
+    {
+     "code": "GEO-TRI9-SAS-NOTIN",
+     "short": "CON",
+     "text": "Accepts two sides and any angle, instead of the angle between the two sides"
+    },
+    {
+     "code": "GEO-TRI9-SAS-TWO",
+     "short": "CON",
+     "text": "Thinks two pairs of equal sides are enough with no angle, instead of two sides and the angle between them"
+    },
+    {
+     "code": "GEO-TRI9-SAS-MATCH",
+     "short": "NOT",
+     "text": "Matches the wrong vertices, so that wrong sides or angles are taken as equal, instead of matching the ends of the equal sides"
+    },
+    {
+     "code": "GEO-TRI9-SAS-FREE",
+     "short": "STEP",
+     "text": "Uses only what is given in words and misses the equal part that is there anyway, such as a common side or vertically opposite angles"
+    },
+    {
+     "code": "GEO-TRI9-SAS-LATER",
+     "short": "CON",
+     "text": "Thinks only the three given pairs are equal after SAS, instead of all the other matching sides and angles too (CPCT)"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which parts must be equal for the SAS rule?",
+     "hint": "Look at the place of the letter A in SAS.",
+     "opts": [
+      [
+       "Two sides and the angle opposite one of them",
+       "GEO-TRI9-SAS-NOTIN"
+      ],
+      [
+       "Two sides and the angle between them",
+       null
+      ],
+      [
+       "Two sides, whatever the angles are",
+       "GEO-TRI9-SAS-TWO"
+      ],
+      [
+       "Two sides and any one of the angles",
+       "GEO-TRI9-SAS-NOTIN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "You want to use sides AB and BC of ΔABC in the SAS rule. Which angle do you need?",
+     "hint": "At which vertex do AB and BC meet?",
+     "opts": [
+      [
+       "∠C",
+       "GEO-TRI9-SAS-NOTIN"
+      ],
+      [
+       "∠A",
+       "GEO-TRI9-SAS-NOTIN"
+      ],
+      [
+       "∠B",
+       null
+      ],
+      [
+       "No angle is needed",
+       "GEO-TRI9-SAS-TWO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "AB = PQ and ∠B = ∠Q. Which third pair shows by SAS that ΔABC ≅ ΔPQR?",
+     "hint": "∠B has to lie between the two sides.",
+     "opts": [
+      [
+       "AC = PR",
+       "GEO-TRI9-SAS-NOTIN"
+      ],
+      [
+       "AC = QR",
+       "GEO-TRI9-SAS-MATCH"
+      ],
+      [
+       "BC = QR",
+       null
+      ],
+      [
+       "BC = PR",
+       "GEO-TRI9-SAS-MATCH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "AB and CD cross at O. OA = OB and OD = OC. Are ΔAOD and ΔBOC congruent?",
+     "hint": "What do you know about the angles where two lines cross?",
+     "opts": [
+      [
+       "It cannot be shown, as no equal angles are given",
+       "GEO-TRI9-SAS-FREE"
+      ],
+      [
+       "Yes, as two pairs of equal sides are always enough",
+       "GEO-TRI9-SAS-TWO"
+      ],
+      [
+       "Yes, by SAS, as the angles AOD and BOC are equal",
+       null
+      ],
+      [
+       "Yes, as any pair of equal angles will do, wherever it is",
+       "GEO-TRI9-SAS-NOTIN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In ΔABC, AB = 4 cm, BC = 6 cm and ∠B = 50°. Which triangle is congruent to it by SAS?",
+     "hint": "The angle must be where the 4 cm and 6 cm sides meet.",
+     "opts": [
+      [
+       "PQ = 4 cm, QR = 6 cm, ∠P = 50°",
+       "GEO-TRI9-SAS-NOTIN"
+      ],
+      [
+       "PQ = 4 cm, QR = 6 cm, ∠Q = 80°",
+       "GEO-TRI9-SAS-TWO"
+      ],
+      [
+       "PQ = 4 cm, QR = 6 cm, ∠Q = 50°",
+       null
+      ],
+      [
+       "PQ = 4 cm, QR = 6 cm, ∠R = 50°",
+       "GEO-TRI9-SAS-NOTIN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "AB and CD cut each other in half at O. ∠OAD = 35° and ∠AOD = 100°. What is ∠OCB?",
+     "hint": "ΔAOD ≅ ΔBOC. Which angle of ΔAOD matches ∠OCB?",
+     "check": "180 - 35 - 100 == 45",
+     "opts": [
+      [
+       "Not known, as nothing is given about ΔBOC",
+       "GEO-TRI9-SAS-LATER"
+      ],
+      [
+       "100°",
+       "GEO-TRI9-SAS-MATCH"
+      ],
+      [
+       "45°",
+       null
+      ],
+      [
+       "35°",
+       "GEO-TRI9-SAS-MATCH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In ΔABC and ΔPQR, AB = QP, AC = QR and ∠A = ∠Q. Which statement is correct?",
+     "hint": "A matches Q. Which letter matches B?",
+     "check": "\"QPR\"[\"ABC\".index(\"A\")] == \"Q\" and \"QPR\"[\"ABC\".index(\"B\")] == \"P\" and \"QPR\"[\"ABC\".index(\"C\")] == \"R\"",
+     "opts": [
+      [
+       "ΔABC ≅ ΔQPR",
+       null
+      ],
+      [
+       "ΔABC ≅ ΔPQR",
+       "GEO-TRI9-SAS-MATCH"
+      ],
+      [
+       "None, as ∠A is not between AB and AC",
+       "GEO-TRI9-SAS-NOTIN"
+      ],
+      [
+       "ΔABC ≅ ΔQRP",
+       "GEO-TRI9-SAS-MATCH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In quadrilateral ACBD, AC = AD and the diagonal AB cuts ∠A into two equal angles. Why is ΔABC ≅ ΔABD?",
+     "hint": "Which side is in both triangles?",
+     "opts": [
+      [
+       "AC = AD and AB is common, and that is enough",
+       "GEO-TRI9-SAS-TWO"
+      ],
+      [
+       "AC = AD, AB is common, and any one angle will do",
+       "GEO-TRI9-SAS-NOTIN"
+      ],
+      [
+       "It cannot be shown, as only one pair of sides is equal",
+       "GEO-TRI9-SAS-FREE"
+      ],
+      [
+       "AC = AD, ∠CAB = ∠DAB, and AB is common",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "C is the mid-point of AB, and PC is perpendicular to AB. AC = 5 cm, PC = 12 cm and PA = 13 cm. What is the perimeter of ΔPAB?",
+     "hint": "Compare ΔPCA and ΔPCB.",
+     "check": "5**2 + 12**2 == 13**2 and 13 + 13 + 5 + 5 == 36",
+     "opts": [
+      [
+       "35 cm",
+       "GEO-TRI9-SAS-MATCH"
+      ],
+      [
+       "28 cm",
+       "GEO-TRI9-SAS-MATCH"
+      ],
+      [
+       "Not known, as PB is not given",
+       "GEO-TRI9-SAS-LATER"
+      ],
+      [
+       "36 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "How many different triangles ABC can be drawn with AB = 5 cm, BC = 8 cm and ∠C = 30°?",
+     "hint": "Is ∠C between AB and BC? Picture an arc of 5 cm drawn from B.",
+     "check": "8*0.5 == 4 and 4 < 5 < 8",
+     "opts": [
+      [
+       "Two, as the 30° angle is not between AB and BC",
+       null
+      ],
+      [
+       "One, as the two sides alone fix a triangle",
+       "GEO-TRI9-SAS-TWO"
+      ],
+      [
+       "One, as two sides and any angle fix a triangle",
+       "GEO-TRI9-SAS-NOTIN"
+      ],
+      [
+       "One, as the angle need only be opposite one of the sides",
+       "GEO-TRI9-SAS-NOTIN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "In ΔPAB, PA = PB, so ∠A = ∠B. C is a point on AB. Tara says, \"PA = PB, PC is common and ∠A = ∠B, so ΔPAC ≅ ΔPBC by SAS.\" What is the best reply?",
+     "hint": "At which vertex do PA and PC meet?",
+     "check": "set(\"PA\") & set(\"PC\") == {\"P\"} and \"PAC\"[1] != \"P\"",
+     "opts": [
+      [
+       "She is wrong: PC was never given as an equal side",
+       "GEO-TRI9-SAS-FREE"
+      ],
+      [
+       "She is wrong: ∠A is not between PA and PC",
+       null
+      ],
+      [
+       "She is right: two sides and an angle are equal",
+       "GEO-TRI9-SAS-NOTIN"
+      ],
+      [
+       "She is right, and she did not even need ∠A = ∠B",
+       "GEO-TRI9-SAS-TWO"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "In ΔABC, ∠A = 50°, ∠B = 60° and ∠C = 70°. M is the mid-point of AB. CM is made longer up to D so that DM = CM, and D is joined to B. What is ∠DBC?",
+     "hint": "ΔAMC ≅ ΔBMD. Which angle at B is equal to ∠A?",
+     "check": "50 + 60 == 110",
+     "opts": [
+      [
+       "Not known, as no angles at M are given",
+       "GEO-TRI9-SAS-FREE"
+      ],
+      [
+       "130°",
+       "GEO-TRI9-SAS-MATCH"
+      ],
+      [
+       "110°",
+       null
+      ],
+      [
+       "120°",
+       "GEO-TRI9-SAS-MATCH"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.3",
+   "seq": 3,
+   "facts_from": "pp. 153-158",
+   "name": "ASA and AAS congruence rules",
+   "mistakes": [
+    {
+     "code": "GEO-TRI9-ASA-SIDE",
+     "short": "CON",
+     "text": "Uses any pair of equal sides, even when they do not lie in matching places (between or opposite the equal angles), instead of a pair of matching sides"
+    },
+    {
+     "code": "GEO-TRI9-ASA-AAA",
+     "short": "CON",
+     "text": "Thinks equal angles alone are enough, with no side, instead of needing one pair of matching sides too"
+    },
+    {
+     "code": "GEO-TRI9-ASA-ONLYIN",
+     "short": "CON",
+     "text": "Thinks the equal side must lie between the two equal angles, so it turns down the AAS rule, instead of accepting any matching side"
+    },
+    {
+     "code": "GEO-TRI9-ASA-MATCH",
+     "short": "NOT",
+     "text": "Matches the wrong vertices, so that wrong sides or angles are taken as equal, instead of matching the equal angles"
+    },
+    {
+     "code": "GEO-TRI9-ASA-FREE",
+     "short": "STEP",
+     "text": "Misses equal parts that are not written down: the third angle from 180°, a common side or angle, equal angles made by parallel lines, or a side equal by CPCT"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "∠B = ∠E and ∠C = ∠F. Which third pair shows by the ASA rule that ΔABC ≅ ΔDEF?",
+     "hint": "The side must join the two angles.",
+     "opts": [
+      [
+       "None is needed, as the angles are enough",
+       "GEO-TRI9-ASA-AAA"
+      ],
+      [
+       "BC = EF",
+       null
+      ],
+      [
+       "BC = DE",
+       "GEO-TRI9-ASA-MATCH"
+      ],
+      [
+       "Any side of ΔABC equal to any side of ΔDEF",
+       "GEO-TRI9-ASA-SIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In ΔABC and ΔPQR, ∠A = ∠P, ∠B = ∠Q and BC = QR. Are the triangles congruent?",
+     "hint": "BC is opposite ∠A. Which side is opposite ∠P?",
+     "opts": [
+      [
+       "No, as BC does not lie between ∠A and ∠B",
+       "GEO-TRI9-ASA-ONLYIN"
+      ],
+      [
+       "Yes, as two pairs of equal angles are enough",
+       "GEO-TRI9-ASA-AAA"
+      ],
+      [
+       "Yes, by AAS, as BC and QR are matching sides",
+       null
+      ],
+      [
+       "No, as BC matches PQ and not QR",
+       "GEO-TRI9-ASA-MATCH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In quadrilateral ABCD, AB is parallel to DC, and AD is parallel to BC. The diagonal AC is drawn. Are ΔABC and ΔCDA congruent?",
+     "hint": "Look for alternate angles, and for a side in both triangles.",
+     "opts": [
+      [
+       "Yes, as the alternate angles are enough without a side",
+       "GEO-TRI9-ASA-AAA"
+      ],
+      [
+       "It cannot be shown, as no equal sides or angles are given",
+       "GEO-TRI9-ASA-FREE"
+      ],
+      [
+       "Yes, by ASA, but only if AB is also equal to AD",
+       "GEO-TRI9-ASA-SIDE"
+      ],
+      [
+       "Yes, by ASA, with AC as the side in both triangles",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "∠B = ∠E = 50°, ∠C = ∠F = 60° and BC = EF. What is ∠D?",
+     "hint": "The three angles of a triangle add up to 180°.",
+     "check": "180 - 50 - 60 == 70",
+     "opts": [
+      [
+       "Not known, as nothing is given about ∠D",
+       "GEO-TRI9-ASA-FREE"
+      ],
+      [
+       "70°",
+       null
+      ],
+      [
+       "50°",
+       "GEO-TRI9-ASA-MATCH"
+      ],
+      [
+       "60°",
+       "GEO-TRI9-ASA-MATCH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "All three angles of one triangle are equal to the three angles of another. What more is needed to say they are congruent?",
+     "hint": "A small and a large triangle can have the same angles.",
+     "opts": [
+      [
+       "One pair of matching sides must be equal",
+       null
+      ],
+      [
+       "Any side of one must be equal to any side of the other",
+       "GEO-TRI9-ASA-SIDE"
+      ],
+      [
+       "Nothing more, as the angles fix the triangle",
+       "GEO-TRI9-ASA-AAA"
+      ],
+      [
+       "Nothing more, if the angles add up to 180° in both",
+       "GEO-TRI9-ASA-AAA"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In ΔABC, ∠A = 50°, ∠B = 55° and AB = 5 cm. In ΔPQR, ∠P = 50°, ∠R = 75° and PQ = 5 cm. Are they congruent?",
+     "hint": "Find ∠Q first.",
+     "check": "180 - 50 - 75 == 55",
+     "opts": [
+      [
+       "No, as PQ does not lie between the angles P and R",
+       "GEO-TRI9-ASA-ONLYIN"
+      ],
+      [
+       "Yes, as ∠Q = 55° and AB matches PQ",
+       null
+      ],
+      [
+       "Yes, as the angles are the same, and the sides do not matter",
+       "GEO-TRI9-ASA-AAA"
+      ],
+      [
+       "No, as ∠B = 55° but ∠R = 75°",
+       "GEO-TRI9-ASA-MATCH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "AB is parallel to CD. AD and BC cross at O. OA = OD = 4 cm, OB = 5 cm and AB = 7 cm. How long is BC?",
+     "hint": "Show that ΔAOB ≅ ΔDOC, and find OC.",
+     "check": "5 + 5 == 10",
+     "opts": [
+      [
+       "12 cm",
+       "GEO-TRI9-ASA-MATCH"
+      ],
+      [
+       "10 cm",
+       null
+      ],
+      [
+       "Not known, as OC is not given",
+       "GEO-TRI9-ASA-FREE"
+      ],
+      [
+       "9 cm",
+       "GEO-TRI9-ASA-MATCH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In ΔABC, BD is perpendicular to AC, CE is perpendicular to AB, and BD = CE. Can we show that ΔABD ≅ ΔACE?",
+     "hint": "Which angle is in both triangles?",
+     "opts": [
+      [
+       "No, as BD does not lie between ∠A and the right angle",
+       "GEO-TRI9-ASA-ONLYIN"
+      ],
+      [
+       "Yes, using ∠A and the right angles, even without BD = CE",
+       "GEO-TRI9-ASA-AAA"
+      ],
+      [
+       "No, as the right angles are the only pair of equal angles",
+       "GEO-TRI9-ASA-FREE"
+      ],
+      [
+       "Yes, by AAS, using ∠A, the right angles and BD = CE",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "∠A = ∠R, ∠B = ∠P and AB = RP. Which statement is correct?",
+     "hint": "Which letter matches A, and which one matches B?",
+     "check": "\"RPQ\"[\"ABC\".index(\"A\")] == \"R\" and \"RPQ\"[\"ABC\".index(\"B\")] == \"P\" and \"RPQ\"[:2] == \"RP\"",
+     "opts": [
+      [
+       "ΔABC ≅ ΔRQP",
+       "GEO-TRI9-ASA-MATCH"
+      ],
+      [
+       "ΔABC ≅ ΔPRQ",
+       "GEO-TRI9-ASA-MATCH"
+      ],
+      [
+       "ΔABC ≅ ΔRPQ",
+       null
+      ],
+      [
+       "ΔABC ≅ ΔPQR",
+       "GEO-TRI9-ASA-MATCH"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "In ΔABC, ∠A = 60°, ∠B = 40° and AB = 6 cm. In ΔPQR, ∠P = 60°, ∠Q = 40° and QR = 6 cm. Kavya says they are congruent. What is the best reply?",
+     "hint": "Which angle is opposite each 6 cm side?",
+     "check": "180 - 60 - 40 == 80 and 80 != 60",
+     "opts": [
+      [
+       "She is wrong: QR can never be used, as it is not between ∠P and ∠Q",
+       "GEO-TRI9-ASA-ONLYIN"
+      ],
+      [
+       "She is right: two angles and a side of 6 cm are equal",
+       "GEO-TRI9-ASA-SIDE"
+      ],
+      [
+       "She is right: the equal angles alone make them congruent",
+       "GEO-TRI9-ASA-AAA"
+      ],
+      [
+       "She is wrong: AB is opposite 80°, but QR is opposite 60°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In ΔABC, AD cuts ∠A into two equal angles and is perpendicular to BC at D. AB = 3x + 1, AC = x + 9, BD = x + 3 and DC = 7 (all in cm). What is x?",
+     "hint": "Compare ΔABD and ΔACD.",
+     "check": "3*4 + 1 == 4 + 9 and 4 + 3 == 7",
+     "opts": [
+      [
+       "It cannot be found, as no sides are said to be equal",
+       "GEO-TRI9-ASA-FREE"
+      ],
+      [
+       "2, from AB = DC",
+       "GEO-TRI9-ASA-MATCH"
+      ],
+      [
+       "4, from AB = AC",
+       null
+      ],
+      [
+       "1, from AB = BD",
+       "GEO-TRI9-ASA-MATCH"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Two triangles have two pairs of equal angles, and one side of the first is equal to one side of the second. What must be true of these two sides for the triangles to be congruent?",
+     "hint": "Think of a 3, 4, 5 triangle and one with the same angles whose shortest side is 4.",
+     "check": "isclose(3*4/3, 4) and not isclose(4*4/3, 4)",
+     "opts": [
+      [
+       "Nothing, as equal angles alone are enough",
+       "GEO-TRI9-ASA-AAA"
+      ],
+      [
+       "They must be opposite equal angles",
+       null
+      ],
+      [
+       "Nothing more, as any pair of equal sides will do",
+       "GEO-TRI9-ASA-SIDE"
+      ],
+      [
+       "They must lie between the two equal angles",
+       "GEO-TRI9-ASA-ONLYIN"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.4",
+   "seq": 4,
+   "facts_from": "pp. 158-163",
+   "name": "Properties of an isosceles triangle",
+   "mistakes": [
+    {
+     "code": "GEO-TRI9-ISO-OPP",
+     "short": "CON",
+     "text": "Picks the wrong pair of angles or sides, such as an angle between the equal sides, instead of the angles opposite the equal sides (or the sides opposite the equal angles)"
+    },
+    {
+     "code": "GEO-TRI9-ISO-TWICE",
+     "short": "STEP",
+     "text": "Forgets that there are two equal angles: does not halve what is left after the top angle, or takes a base angle away only once"
+    },
+    {
+     "code": "GEO-TRI9-ISO-CONV",
+     "short": "CON",
+     "text": "Thinks equal angles tell nothing about the sides, instead of knowing that the sides opposite equal angles are equal"
+    },
+    {
+     "code": "GEO-TRI9-ISO-EQUI",
+     "short": "CON",
+     "text": "Treats every isosceles triangle as equilateral, with 60° angles or three equal sides, instead of only two equal sides and two equal angles"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In ΔABC, AB = AC. Which angles must be equal?",
+     "hint": "Look at the angles opposite the equal sides.",
+     "opts": [
+      [
+       "∠A and ∠B",
+       "GEO-TRI9-ISO-OPP"
+      ],
+      [
+       "All three angles",
+       "GEO-TRI9-ISO-EQUI"
+      ],
+      [
+       "∠A and ∠C",
+       "GEO-TRI9-ISO-OPP"
+      ],
+      [
+       "∠B and ∠C",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In ΔABC, AB = AC and ∠A = 40°. What is ∠B?",
+     "hint": "What do ∠B and ∠C add up to?",
+     "check": "(180 - 40)/2 == 70",
+     "opts": [
+      [
+       "140°",
+       "GEO-TRI9-ISO-TWICE"
+      ],
+      [
+       "40°",
+       "GEO-TRI9-ISO-OPP"
+      ],
+      [
+       "60°",
+       "GEO-TRI9-ISO-EQUI"
+      ],
+      [
+       "70°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In ΔABC, AB = AC and ∠B = 50°. What is ∠A?",
+     "hint": "∠C is equal to one of the other angles.",
+     "check": "180 - 2*50 == 80",
+     "opts": [
+      [
+       "130°",
+       "GEO-TRI9-ISO-TWICE"
+      ],
+      [
+       "80°",
+       null
+      ],
+      [
+       "50°",
+       "GEO-TRI9-ISO-OPP"
+      ],
+      [
+       "60°",
+       "GEO-TRI9-ISO-EQUI"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In ΔPQR, ∠P = ∠Q. Which sides must be equal?",
+     "hint": "Which side is opposite ∠P, and which is opposite ∠Q?",
+     "opts": [
+      [
+       "PQ, QR and PR",
+       "GEO-TRI9-ISO-EQUI"
+      ],
+      [
+       "None, as only the angles are equal",
+       "GEO-TRI9-ISO-CONV"
+      ],
+      [
+       "PQ and PR",
+       "GEO-TRI9-ISO-OPP"
+      ],
+      [
+       "QR and PR",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In ΔABC, ∠B = ∠C. AB = 7 cm and BC = 5 cm. How long is AC?",
+     "hint": "AC is opposite ∠B.",
+     "opts": [
+      [
+       "7 cm",
+       null
+      ],
+      [
+       "5 cm",
+       "GEO-TRI9-ISO-OPP"
+      ],
+      [
+       "Not known, as only angles are said to be equal",
+       "GEO-TRI9-ISO-CONV"
+      ],
+      [
+       "There is no such triangle, as AB and BC must be equal",
+       "GEO-TRI9-ISO-EQUI"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In ΔABC, AB = AC. BC is made longer up to D, and ∠ACD = 110°. What is ∠A?",
+     "hint": "Find ∠ACB first.",
+     "check": "180 - 110 == 70 and 180 - 2*70 == 40",
+     "opts": [
+      [
+       "40°",
+       null
+      ],
+      [
+       "110°",
+       "GEO-TRI9-ISO-TWICE"
+      ],
+      [
+       "70°",
+       "GEO-TRI9-ISO-OPP"
+      ],
+      [
+       "60°",
+       "GEO-TRI9-ISO-EQUI"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In ΔABC, ∠B = ∠C. AB = 3x − 2, AC = x + 8 and BC = 2x + 1 (all in cm). What is x?",
+     "hint": "Which two sides are opposite the equal angles?",
+     "check": "3*5 - 2 == 5 + 8 and 2*5 + 1 != 13",
+     "opts": [
+      [
+       "5",
+       null
+      ],
+      [
+       "3",
+       "GEO-TRI9-ISO-OPP"
+      ],
+      [
+       "It cannot be found, as no sides are said to be equal",
+       "GEO-TRI9-ISO-CONV"
+      ],
+      [
+       "7",
+       "GEO-TRI9-ISO-OPP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In ΔABC, AB = AC and ∠B = 65°. AD cuts ∠A into two equal angles. What is ∠BAD?",
+     "hint": "Find ∠A first.",
+     "check": "(180 - 2*65)/2 == 25",
+     "opts": [
+      [
+       "57.5°",
+       "GEO-TRI9-ISO-TWICE"
+      ],
+      [
+       "25°",
+       null
+      ],
+      [
+       "32.5°",
+       "GEO-TRI9-ISO-OPP"
+      ],
+      [
+       "30°",
+       "GEO-TRI9-ISO-EQUI"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A triangle has angles of 50° and 80°. Is it isosceles?",
+     "hint": "Find the third angle.",
+     "check": "180 - 50 - 80 == 50",
+     "opts": [
+      [
+       "Yes, as the third angle is 50°, so two sides are equal",
+       null
+      ],
+      [
+       "It cannot be said, as angles tell nothing about sides",
+       "GEO-TRI9-ISO-CONV"
+      ],
+      [
+       "No, as all the angles of such a triangle must be 60°",
+       "GEO-TRI9-ISO-EQUI"
+      ],
+      [
+       "No, as two angles are equal, but the sides need not be",
+       "GEO-TRI9-ISO-CONV"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "B, C and D are on one line, with C between B and D. A is joined to B, C and D. AB = BC, AC = CD and ∠ADC = 25°. What is ∠BAD?",
+     "hint": "Start with ΔACD, and then find ∠ACB.",
+     "check": "25 + 25 == 50 and 50 + 25 == 75",
+     "opts": [
+      [
+       "75°",
+       null
+      ],
+      [
+       "105°",
+       "GEO-TRI9-ISO-OPP"
+      ],
+      [
+       "50°",
+       "GEO-TRI9-ISO-TWICE"
+      ],
+      [
+       "85°",
+       "GEO-TRI9-ISO-EQUI"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "One angle of an isosceles triangle is 70°. Ravi says the other angles must be 55° and 55°. Sita says they can also be 70° and 40°. Who is right?",
+     "hint": "The 70° angle can be in two different places.",
+     "check": "70 + 55 + 55 == 180 and 70 + 70 + 40 == 180",
+     "opts": [
+      [
+       "Sita, as 70° may be the top angle or a base angle",
+       null
+      ],
+      [
+       "Neither, as each of the other two angles is 180° − 70° = 110°",
+       "GEO-TRI9-ISO-TWICE"
+      ],
+      [
+       "Neither, as every angle of such a triangle is 60°",
+       "GEO-TRI9-ISO-EQUI"
+      ],
+      [
+       "Ravi, as the given angle is always the one between the equal sides",
+       "GEO-TRI9-ISO-OPP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In ΔABC, AB = AC and ∠A is 4 times ∠B. What is ∠A?",
+     "hint": "Call ∠B x and write all three angles.",
+     "check": "4*30 + 30 + 30 == 180",
+     "opts": [
+      [
+       "120°",
+       null
+      ],
+      [
+       "144°",
+       "GEO-TRI9-ISO-TWICE"
+      ],
+      [
+       "80°",
+       "GEO-TRI9-ISO-OPP"
+      ],
+      [
+       "60°",
+       "GEO-TRI9-ISO-EQUI"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

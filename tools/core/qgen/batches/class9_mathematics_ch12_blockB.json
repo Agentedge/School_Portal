@@ -1,0 +1,1337 @@
+{
+ "class": 9,
+ "subject": "Mathematics",
+ "chapter_no": 12,
+ "chapter_name": "Circles",
+ "source": "SCERT Telangana, Mathematics Class IX, English medium, 2025-26 edition, Chapter 12 Circles, pp. 268-279 (sections 12.3.2 to 12.5, Examples 2 to 7, Exercises 12.4 and 12.5 and the summary)",
+ "block": "B - equal chords, angles made by an arc, same segment, cyclic quadrilaterals",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "12.5",
+   "seq": 5,
+   "facts_from": "pp. 268-270, 275, 279",
+   "name": "Equal chords and their distance from the centre",
+   "mistakes": [
+    {
+     "code": "GEO-CIRC9-EQD-INV",
+     "short": "CON",
+     "text": "Links length and distance the wrong way: thinks a longer chord lies farther from the centre, or that all chords of a circle are equally far whatever their length, instead of a longer chord being nearer"
+    },
+    {
+     "code": "GEO-CIRC9-EQD-SLANT",
+     "short": "CON",
+     "text": "Measures the distance of a chord from the centre to an end of the chord or to any point on it (so it comes out as the radius), instead of along the perpendicular"
+    },
+    {
+     "code": "GEO-CIRC9-EQD-HALFC",
+     "short": "STEP",
+     "text": "Mixes up the chord, half of the chord and the distance from the centre: halves or doubles without need, or gives a chord length where the distance is asked"
+    },
+    {
+     "code": "GEO-CIRC9-EQD-PROP",
+     "short": "CON",
+     "text": "Thinks distance and length change in the opposite ratio, so a chord half as long is twice as far from the centre, instead of using the right triangle"
+    },
+    {
+     "code": "GEO-CIRC9-EQD-WHEN",
+     "short": "CON",
+     "text": "Does not know when the rule holds: uses it for circles of different radii, or does not trust it for two equal chords of one circle, for example because they are not parallel"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "PQ and RS are chords of a circle. They are equally far from the centre, and PQ = 6 cm. What is the length of RS?",
+     "hint": "What do you know about chords at the same distance from the centre?",
+     "opts": [
+      [
+       "12 cm, as each half of the chord is 6 cm",
+       "GEO-CIRC9-EQD-HALFC"
+      ],
+      [
+       "3 cm, as the perpendicular cuts the chord in half",
+       "GEO-CIRC9-EQD-HALFC"
+      ],
+      [
+       "It cannot be known, as the chords may not be parallel",
+       "GEO-CIRC9-EQD-WHEN"
+      ],
+      [
+       "6 cm, as chords at equal distances are equal",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In a circle, chord AB is longer than chord CD. Which chord is nearer to the centre?",
+     "hint": "Where does the longest chord of all lie?",
+     "opts": [
+      [
+       "It cannot be known unless AB and CD are parallel",
+       "GEO-CIRC9-EQD-WHEN"
+      ],
+      [
+       "CD",
+       "GEO-CIRC9-EQD-INV"
+      ],
+      [
+       "Both are equally near, as all chords of a circle are",
+       "GEO-CIRC9-EQD-INV"
+      ],
+      [
+       "AB",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "O is the centre of a circle and AB is a chord. How do you measure the distance of AB from O?",
+     "hint": "Distance from a point to a line is the shortest one.",
+     "opts": [
+      [
+       "From O to AB along the perpendicular",
+       null
+      ],
+      [
+       "From O to the end A of the chord",
+       "GEO-CIRC9-EQD-SLANT"
+      ],
+      [
+       "From A to the mid-point of AB",
+       "GEO-CIRC9-EQD-HALFC"
+      ],
+      [
+       "From O to any point you choose on AB",
+       "GEO-CIRC9-EQD-SLANT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "AB and CD are equal chords of length 8 cm in a circle of radius 5 cm. How far is CD from the centre?",
+     "hint": "Use half of the chord and the radius.",
+     "check": "sqrt(5**2 - (8/2)**2) == 3",
+     "opts": [
+      [
+       "4 cm",
+       "GEO-CIRC9-EQD-HALFC"
+      ],
+      [
+       "3 cm",
+       null
+      ],
+      [
+       "Only the distance of AB can be found",
+       "GEO-CIRC9-EQD-WHEN"
+      ],
+      [
+       "5 cm",
+       "GEO-CIRC9-EQD-SLANT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A circle has radius 7 cm. How far is a diameter of this circle from the centre?",
+     "hint": "Through which point does a diameter pass?",
+     "check": "7**2 - (14/2)**2 == 0",
+     "opts": [
+      [
+       "0 cm",
+       null
+      ],
+      [
+       "Just under 7 cm, as the longest chord is the farthest",
+       "GEO-CIRC9-EQD-INV"
+      ],
+      [
+       "14 cm",
+       "GEO-CIRC9-EQD-HALFC"
+      ],
+      [
+       "7 cm",
+       "GEO-CIRC9-EQD-SLANT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In one circle, chord PQ is 2 cm from the centre, chord RS is 5 cm from it and chord TU is 3.5 cm from it. Which list gives the chords from the longest to the shortest?",
+     "hint": "The nearer the chord, the ...",
+     "check": "sqrt(10**2 - 2**2) > sqrt(10**2 - 3.5**2) > sqrt(10**2 - 5**2)",
+     "opts": [
+      [
+       "RS, TU, PQ",
+       "GEO-CIRC9-EQD-INV"
+      ],
+      [
+       "All three are equal, as they are in one circle",
+       "GEO-CIRC9-EQD-INV"
+      ],
+      [
+       "They cannot be put in order unless they are parallel",
+       "GEO-CIRC9-EQD-WHEN"
+      ],
+      [
+       "PQ, TU, RS",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In a circle, a chord of length 30 cm is 20 cm from the centre. How far from the centre is a chord of length 48 cm?",
+     "hint": "Find the radius first.",
+     "check": "sqrt(20**2 + 15**2) == 25 and sqrt(25**2 - 24**2) == 7",
+     "opts": [
+      [
+       "12.5 cm",
+       "GEO-CIRC9-EQD-PROP"
+      ],
+      [
+       "25 cm",
+       "GEO-CIRC9-EQD-SLANT"
+      ],
+      [
+       "7 cm",
+       null
+      ],
+      [
+       "24 cm",
+       "GEO-CIRC9-EQD-HALFC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "One circle has radius 5 cm and another has radius 8 cm. Each has a chord of length 6 cm. Which statement is true?",
+     "hint": "Work out the distance in each circle.",
+     "check": "sqrt(5**2 - 3**2) == 4 and sqrt(8**2 - 3**2) > 4",
+     "opts": [
+      [
+       "Both chords are at the same distance from their centres",
+       "GEO-CIRC9-EQD-WHEN"
+      ],
+      [
+       "The chords are 5 cm and 8 cm from their centres",
+       "GEO-CIRC9-EQD-SLANT"
+      ],
+      [
+       "Each chord is 3 cm from its centre",
+       "GEO-CIRC9-EQD-HALFC"
+      ],
+      [
+       "The chord in the bigger circle is farther from its centre",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "AB and CD are equal chords of one circle. AB is level and CD is slanting. Anil says, \"So they are not equally far from the centre.\" What is the best reply?",
+     "hint": "Does turning the paper change a distance?",
+     "opts": [
+      [
+       "He is right, as CD is measured from the centre to its lower end",
+       "GEO-CIRC9-EQD-SLANT"
+      ],
+      [
+       "He is right, as the rule holds only for chords that do not cross",
+       "GEO-CIRC9-EQD-WHEN"
+      ],
+      [
+       "He is wrong, as equal chords are equally far in any position",
+       null
+      ],
+      [
+       "He is right, as the rule holds only for parallel chords",
+       "GEO-CIRC9-EQD-WHEN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "In a circle of radius 10 cm, a chord of length 12 cm is 8 cm from the centre. Devi says, \"So a chord of length 6 cm is 16 cm from the centre.\" What is the best reply?",
+     "hint": "Can a chord lie outside the circle?",
+     "check": "sqrt(10**2 - 6**2) == 8 and 8 < sqrt(10**2 - 3**2) < 10",
+     "opts": [
+      [
+       "She is wrong, as no chord can be 16 cm from the centre here",
+       null
+      ],
+      [
+       "She is right, as a chord half as long is twice as far",
+       "GEO-CIRC9-EQD-PROP"
+      ],
+      [
+       "She is wrong, as every chord is 10 cm from the centre",
+       "GEO-CIRC9-EQD-SLANT"
+      ],
+      [
+       "She is wrong, as a shorter chord must be nearer than 8 cm",
+       "GEO-CIRC9-EQD-INV"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Two parallel chords, each 24 cm long, lie on opposite sides of the centre of a circle of radius 13 cm. How far apart are the chords?",
+     "hint": "Find the distance of one chord from the centre first.",
+     "check": "2*sqrt(13**2 - (24/2)**2) == 10",
+     "opts": [
+      [
+       "24 cm",
+       "GEO-CIRC9-EQD-HALFC"
+      ],
+      [
+       "10 cm",
+       null
+      ],
+      [
+       "It cannot be found, as the second chord may be at another distance",
+       "GEO-CIRC9-EQD-WHEN"
+      ],
+      [
+       "26 cm",
+       "GEO-CIRC9-EQD-SLANT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "AB and CD are equal chords of a circle of radius 17 cm with centre O. OM and ON are the perpendiculars to AB and CD. OM = (3x - 1) cm and ON = (x + 5) cm. Find the length of AB.",
+     "hint": "First find x.",
+     "check": "[2*sqrt(17**2 - (x + 5)**2) for x in range(1, 12) if 3*x - 1 == x + 5] == [30]",
+     "opts": [
+      [
+       "15 cm",
+       "GEO-CIRC9-EQD-HALFC"
+      ],
+      [
+       "60 cm",
+       "GEO-CIRC9-EQD-HALFC"
+      ],
+      [
+       "30 cm",
+       null
+      ],
+      [
+       "It cannot be found, as OM and ON may not be equal",
+       "GEO-CIRC9-EQD-WHEN"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "12.6",
+   "seq": 6,
+   "facts_from": "pp. 271-273, 279",
+   "name": "Angle subtended by an arc at the centre and on the circle",
+   "mistakes": [
+    {
+     "code": "GEO-CIRC9-ARC-EQ",
+     "short": "CON",
+     "text": "Takes the angle at a point on the circle to be equal to the angle at the centre on the same arc, instead of half of it"
+    },
+    {
+     "code": "GEO-CIRC9-ARC-REV",
+     "short": "CON",
+     "text": "Uses the double rule backwards: takes the angle on the circle as twice the angle at the centre, instead of the angle at the centre being twice the one on the circle"
+    },
+    {
+     "code": "GEO-CIRC9-ARC-SUPP",
+     "short": "CON",
+     "text": "Thinks the angle at the centre and the angle on the circle add up to 180°, instead of one being double the other"
+    },
+    {
+     "code": "GEO-CIRC9-ARC-WRARC",
+     "short": "CON",
+     "text": "Works with the wrong arc: uses the smaller angle at the centre where the reflex angle is needed, or the reflex one where the smaller is needed, instead of the angle on the arc that does not contain the point"
+    },
+    {
+     "code": "GEO-CIRC9-ARC-SEMI",
+     "short": "CON",
+     "text": "Does not know that the angle in a semicircle is always 90°: gives another size, or thinks it depends on the point"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "O is the centre of a circle. The minor arc AB makes an angle of 100° at O. D is a point on the major arc AB. Find angle ADB.",
+     "hint": "Compare the angle at the centre with the angle on the circle.",
+     "check": "100/2 == 50",
+     "opts": [
+      [
+       "100°",
+       "GEO-CIRC9-ARC-EQ"
+      ],
+      [
+       "50°",
+       null
+      ],
+      [
+       "200°",
+       "GEO-CIRC9-ARC-REV"
+      ],
+      [
+       "80°",
+       "GEO-CIRC9-ARC-SUPP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A, B and C are points on a circle with centre O, and C is on the major arc AB. Angle ACB = 40°. Find angle AOB.",
+     "hint": "Which of the two angles is the bigger one?",
+     "check": "2*40 == 80",
+     "opts": [
+      [
+       "40°",
+       "GEO-CIRC9-ARC-EQ"
+      ],
+      [
+       "80°",
+       null
+      ],
+      [
+       "20°",
+       "GEO-CIRC9-ARC-REV"
+      ],
+      [
+       "140°",
+       "GEO-CIRC9-ARC-SUPP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "PQ is a diameter of a circle, and R is another point on the circle. What is the size of angle PRQ?",
+     "hint": "The angle PQ makes at the centre is 180°.",
+     "opts": [
+      [
+       "90° for every such point R",
+       null
+      ],
+      [
+       "45° for every such point R",
+       "GEO-CIRC9-ARC-SEMI"
+      ],
+      [
+       "180° for every such point R",
+       "GEO-CIRC9-ARC-EQ"
+      ],
+      [
+       "It changes with the place of R",
+       "GEO-CIRC9-ARC-SEMI"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "An arc makes one angle at the centre and another angle at a point on the remaining part of the circle. How are the two angles related?",
+     "hint": "Think of a diameter: 180° at the centre and 90° on the circle.",
+     "opts": [
+      [
+       "The two angles are equal",
+       "GEO-CIRC9-ARC-EQ"
+      ],
+      [
+       "The angle at the centre is double the other",
+       null
+      ],
+      [
+       "The angle at the centre is half of the other",
+       "GEO-CIRC9-ARC-REV"
+      ],
+      [
+       "The two angles add up to 180°",
+       "GEO-CIRC9-ARC-SUPP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A, B and C are points on a circle with centre O. C is on the major arc AB, and angle ACB = 40°. Find the reflex angle AOB.",
+     "hint": "The reflex angle and angle AOB together make a full turn.",
+     "check": "360 - 2*40 == 280",
+     "opts": [
+      [
+       "80°",
+       "GEO-CIRC9-ARC-WRARC"
+      ],
+      [
+       "320°",
+       "GEO-CIRC9-ARC-EQ"
+      ],
+      [
+       "280°",
+       null
+      ],
+      [
+       "340°",
+       "GEO-CIRC9-ARC-REV"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The minor arc PR makes an angle of 130° at the centre O of a circle. S is a point on this minor arc. Find angle PSR.",
+     "hint": "The arc that does not contain S is the major arc PR.",
+     "check": "(360 - 130)/2 == 115",
+     "opts": [
+      [
+       "115°",
+       null
+      ],
+      [
+       "65°",
+       "GEO-CIRC9-ARC-WRARC"
+      ],
+      [
+       "130°",
+       "GEO-CIRC9-ARC-EQ"
+      ],
+      [
+       "50°",
+       "GEO-CIRC9-ARC-SUPP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "PQ is a diameter of a circle with centre O, and R is another point on the circle. Kavya says angle PRQ is 180°, as PQ is a straight line. What is the best reply?",
+     "hint": "At which point is the angle 180°?",
+     "opts": [
+      [
+       "The angle at R has no fixed size, as R can move",
+       "GEO-CIRC9-ARC-SEMI"
+      ],
+      [
+       "The angle at O is 180°, and the angle at R is half of it",
+       null
+      ],
+      [
+       "She is right, as the angles at O and R are equal",
+       "GEO-CIRC9-ARC-EQ"
+      ],
+      [
+       "The angle at O is 180°, and the angle at R is double it",
+       "GEO-CIRC9-ARC-REV"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A, B and C are points on a circle with centre O, and C is on the major arc AB. Angle OAB = 35°. Find angle ACB.",
+     "hint": "Find angle AOB in the isosceles triangle OAB.",
+     "check": "(180 - 2*35)/2 == 55",
+     "opts": [
+      [
+       "55°",
+       null
+      ],
+      [
+       "110°",
+       "GEO-CIRC9-ARC-EQ"
+      ],
+      [
+       "220°",
+       "GEO-CIRC9-ARC-REV"
+      ],
+      [
+       "70°",
+       "GEO-CIRC9-ARC-SUPP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "An arc AB is one fourth of a circle. C is a point on the rest of the circle. Find angle ACB.",
+     "hint": "What part of 360° does the arc make at the centre?",
+     "check": "360/4/2 == 45",
+     "opts": [
+      [
+       "90°",
+       "GEO-CIRC9-ARC-EQ"
+      ],
+      [
+       "135°",
+       "GEO-CIRC9-ARC-WRARC"
+      ],
+      [
+       "180°",
+       "GEO-CIRC9-ARC-REV"
+      ],
+      [
+       "45°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "O is the centre of a circle, and C is a point on the major arc AB. Angle AOB is 40° more than angle ACB. Find angle AOB.",
+     "hint": "Call angle ACB x. Write angle AOB in two ways.",
+     "check": "[2*x for x in range(1, 90) if 2*x == x + 40] == [80]",
+     "opts": [
+      [
+       "110°",
+       "GEO-CIRC9-ARC-SUPP"
+      ],
+      [
+       "40°",
+       "GEO-CIRC9-ARC-EQ"
+      ],
+      [
+       "80°",
+       null
+      ],
+      [
+       "20°",
+       "GEO-CIRC9-ARC-REV"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "O is the centre of a circle, and the minor arc AB makes an angle of 140° at O. Ramu says, \"From every other point P on the circle, angle APB is 70°.\" What is the best reply?",
+     "hint": "P can be on either of the two arcs.",
+     "check": "140/2 == 70 and (360 - 140)/2 == 110",
+     "opts": [
+      [
+       "He is right, as it is half of 140° from every point",
+       "GEO-CIRC9-ARC-WRARC"
+      ],
+      [
+       "He is wrong, as from every point it is 280°",
+       "GEO-CIRC9-ARC-REV"
+      ],
+      [
+       "He is wrong, as from points on the minor arc it is 110°",
+       null
+      ],
+      [
+       "He is wrong, as from every point it is 140°",
+       "GEO-CIRC9-ARC-EQ"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A, B and C lie in this order on a circle with centre O. Angle AOB = 90° and angle BOC = 110°, and these two angles are next to each other. Find angle ABC.",
+     "hint": "Angle ABC stands on the arc AC that does not contain B.",
+     "check": "(360 - (90 + 110))/2 == 80",
+     "opts": [
+      [
+       "80°",
+       null
+      ],
+      [
+       "100°",
+       "GEO-CIRC9-ARC-WRARC"
+      ],
+      [
+       "160°",
+       "GEO-CIRC9-ARC-EQ"
+      ],
+      [
+       "20°",
+       "GEO-CIRC9-ARC-SUPP"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "12.7",
+   "seq": 7,
+   "facts_from": "pp. 273-274, 279",
+   "name": "Angles in the same segment",
+   "mistakes": [
+    {
+     "code": "GEO-CIRC9-SEG-OPP",
+     "short": "CON",
+     "text": "Mixes up the two sides of the chord: takes angles in the two different segments as equal, or thinks the points must be on opposite sides of the chord, instead of the same side"
+    },
+    {
+     "code": "GEO-CIRC9-SEG-MOVE",
+     "short": "CON",
+     "text": "Thinks the angle depends on where the point is on the arc, for example smaller when the point is farther from the chord, instead of staying the same along the whole arc"
+    },
+    {
+     "code": "GEO-CIRC9-SEG-DBL",
+     "short": "CON",
+     "text": "Brings in the double rule for the centre: makes one angle twice or half of another angle in the same segment, or gives the angle at the centre in its place, instead of taking the two as equal"
+    },
+    {
+     "code": "GEO-CIRC9-SEG-SUPS",
+     "short": "CON",
+     "text": "Thinks two angles in the same segment add up to 180°, instead of being equal"
+    },
+    {
+     "code": "GEO-CIRC9-SEG-DIFARC",
+     "short": "CON",
+     "text": "Takes two angles as equal although they stand on different arcs, instead of checking that both stand on the same arc"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "P and Q are two points on the major arc AB of a circle. Angle APB = 52°. Find angle AQB.",
+     "hint": "Both points are in the same segment.",
+     "check": "52 == 104/2",
+     "opts": [
+      [
+       "104°",
+       "GEO-CIRC9-SEG-DBL"
+      ],
+      [
+       "26°",
+       "GEO-CIRC9-SEG-DBL"
+      ],
+      [
+       "128°",
+       "GEO-CIRC9-SEG-SUPS"
+      ],
+      [
+       "52°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A and B are fixed points on a circle. A point P moves along the major arc from near A to near B. What happens to angle APB?",
+     "hint": "What is angle APB half of?",
+     "opts": [
+      [
+       "It is the greatest when P is farthest from AB",
+       "GEO-CIRC9-SEG-MOVE"
+      ],
+      [
+       "It is the smallest when P is farthest from AB",
+       "GEO-CIRC9-SEG-MOVE"
+      ],
+      [
+       "It stays the same all the way",
+       null
+      ],
+      [
+       "It grows all the way from A to B",
+       "GEO-CIRC9-SEG-MOVE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A, B, C and D lie in this order on a circle. Which two angles must be equal?",
+     "hint": "Look for two angles that stand on the same arc.",
+     "opts": [
+      [
+       "Angle ACB and angle ADB",
+       null
+      ],
+      [
+       "Angle ABC and angle ADC",
+       "GEO-CIRC9-SEG-OPP"
+      ],
+      [
+       "Angle BAC and angle BCA",
+       "GEO-CIRC9-SEG-DIFARC"
+      ],
+      [
+       "Angle ABD and angle BDC",
+       "GEO-CIRC9-SEG-DIFARC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "AB is a chord of a circle, and C and D are points on the circle. When are the angles ACB and ADB in the same segment?",
+     "hint": "A chord cuts the circle into two segments.",
+     "opts": [
+      [
+       "Only when C and D are very close to each other",
+       "GEO-CIRC9-SEG-MOVE"
+      ],
+      [
+       "When C and D are on the same side of AB",
+       null
+      ],
+      [
+       "When C and D are on opposite sides of AB",
+       "GEO-CIRC9-SEG-OPP"
+      ],
+      [
+       "Only when C and D are equally far from AB",
+       "GEO-CIRC9-SEG-MOVE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "C and D are points on a circle, on the same side of chord AB. Angle ACB = (2x + 10)° and angle ADB = 50°. Find x.",
+     "hint": "Write an equation with the two angles.",
+     "check": "[x for x in range(1, 90) if 2*x + 10 == 50] == [20]",
+     "opts": [
+      [
+       "20",
+       null
+      ],
+      [
+       "45",
+       "GEO-CIRC9-SEG-DBL"
+      ],
+      [
+       "7.5",
+       "GEO-CIRC9-SEG-DBL"
+      ],
+      [
+       "60",
+       "GEO-CIRC9-SEG-SUPS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "C and D are points on a circle, on the same side of chord AB. Angle ADB = 48° and angle CAB = 70°. Find angle ABC.",
+     "hint": "Find angle ACB first.",
+     "check": "180 - 70 - 48 == 62",
+     "opts": [
+      [
+       "14°",
+       "GEO-CIRC9-SEG-DBL"
+      ],
+      [
+       "86°",
+       "GEO-CIRC9-SEG-DBL"
+      ],
+      [
+       "62°",
+       null
+      ],
+      [
+       "48°",
+       "GEO-CIRC9-SEG-DIFARC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "C and D are on the same side of a line segment AB. Angle ACB = angle ADB = 65°. What does this tell you about A, B, C and D?",
+     "hint": "This is the converse of \"angles in the same segment are equal\".",
+     "opts": [
+      [
+       "They do not lie on one circle, as 65° and 65° do not add up to 180°",
+       "GEO-CIRC9-SEG-SUPS"
+      ],
+      [
+       "They would lie on one circle only if C and D were on opposite sides of AB",
+       "GEO-CIRC9-SEG-OPP"
+      ],
+      [
+       "They lie on one circle",
+       null
+      ],
+      [
+       "They lie on one circle only if C and D are equally far from AB",
+       "GEO-CIRC9-SEG-MOVE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "P is a point on the major arc AB of a circle, and Q is a point on the minor arc AB. Angle APB = 55°. Find angle AQB.",
+     "hint": "Find the reflex angle AOB at the centre O.",
+     "check": "(360 - 2*55)/2 == 125",
+     "opts": [
+      [
+       "55°",
+       "GEO-CIRC9-SEG-OPP"
+      ],
+      [
+       "110°",
+       "GEO-CIRC9-SEG-DBL"
+      ],
+      [
+       "27.5°",
+       "GEO-CIRC9-SEG-DBL"
+      ],
+      [
+       "125°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A, B, C and D lie in this order on a circle. Angle BAC = 32° and angle CAD = 41°. Find angle BDC.",
+     "hint": "Which arc does angle BDC stand on?",
+     "check": "32 == 73 - 41",
+     "opts": [
+      [
+       "41°",
+       "GEO-CIRC9-SEG-DIFARC"
+      ],
+      [
+       "32°",
+       null
+      ],
+      [
+       "148°",
+       "GEO-CIRC9-SEG-SUPS"
+      ],
+      [
+       "64°",
+       "GEO-CIRC9-SEG-DBL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A, B, C and D lie in this order on a circle. Angle BAC = 40° and angle DBC = 55°. Find angle BCD.",
+     "hint": "Look at triangle BCD and find its angle at D first.",
+     "check": "180 - 40 - 55 == 85",
+     "opts": [
+      [
+       "70°",
+       "GEO-CIRC9-SEG-DIFARC"
+      ],
+      [
+       "45°",
+       "GEO-CIRC9-SEG-DBL"
+      ],
+      [
+       "105°",
+       "GEO-CIRC9-SEG-DBL"
+      ],
+      [
+       "85°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "O is the centre of a circle and angle AOB = 96°. P is on the major arc AB, far from the chord AB. Suresh moves P along this arc to a place close to A and says, \"P is nearer to the chord now, so angle APB is bigger.\" What is the best reply?",
+     "hint": "What is angle APB half of?",
+     "check": "96/2 == 48",
+     "opts": [
+      [
+       "He is wrong, as the angle is 48° at both places",
+       null
+      ],
+      [
+       "He is wrong, as the angle is 96° at both places",
+       "GEO-CIRC9-SEG-DBL"
+      ],
+      [
+       "He is right, as the angle is now more than 48°",
+       "GEO-CIRC9-SEG-MOVE"
+      ],
+      [
+       "He is wrong, as the angle is now less than 48°",
+       "GEO-CIRC9-SEG-MOVE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "C and D are on the same side of a line segment AB. Angle ACB = (3x - 5)° and angle ADB = (2x + 15)°. For which value of x do A, B, C and D lie on one circle?",
+     "hint": "What must be true of the two angles?",
+     "check": "[x for x in range(2, 60) if 3*x - 5 == 2*x + 15] == [20]",
+     "opts": [
+      [
+       "6.25",
+       "GEO-CIRC9-SEG-DBL"
+      ],
+      [
+       "20",
+       null
+      ],
+      [
+       "No value, as C and D are not on opposite sides of AB",
+       "GEO-CIRC9-SEG-OPP"
+      ],
+      [
+       "34",
+       "GEO-CIRC9-SEG-SUPS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "12.8",
+   "seq": 8,
+   "facts_from": "pp. 275-279",
+   "name": "Cyclic quadrilaterals",
+   "mistakes": [
+    {
+     "code": "GEO-CIRC9-CYC-EQOPP",
+     "short": "CON",
+     "text": "Takes the opposite angles of a cyclic quadrilateral as equal, as in a parallelogram, instead of adding up to 180°"
+    },
+    {
+     "code": "GEO-CIRC9-CYC-ADJ",
+     "short": "CON",
+     "text": "Uses the 180° rule for neighbouring angles, or thinks nothing is known about opposite angles, instead of using it for each pair of opposite angles"
+    },
+    {
+     "code": "GEO-CIRC9-CYC-TOTAL",
+     "short": "CE",
+     "text": "Uses a wrong total for a pair of opposite angles, such as 360° or 90°, instead of 180°"
+    },
+    {
+     "code": "GEO-CIRC9-CYC-ANYQ",
+     "short": "CON",
+     "text": "Thinks every quadrilateral, or every parallelogram, rhombus or trapezium, has a circle through its four vertices, instead of only those with opposite angles adding up to 180°"
+    },
+    {
+     "code": "GEO-CIRC9-CYC-ONLYR",
+     "short": "CON",
+     "text": "Thinks only squares and rectangles can be cyclic, instead of any quadrilateral whose opposite angles add up to 180°"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "ABCD is a cyclic quadrilateral, and angle A = 115°. Find angle C.",
+     "hint": "A and C are opposite angles.",
+     "check": "180 - 115 == 65",
+     "opts": [
+      [
+       "65°",
+       null
+      ],
+      [
+       "It cannot be found, as only B and D can be found from A",
+       "GEO-CIRC9-CYC-ADJ"
+      ],
+      [
+       "115°",
+       "GEO-CIRC9-CYC-EQOPP"
+      ],
+      [
+       "245°",
+       "GEO-CIRC9-CYC-TOTAL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "When is a quadrilateral called a cyclic quadrilateral?",
+     "hint": "Think of the place of its vertices.",
+     "opts": [
+      [
+       "When all four vertices lie on one circle",
+       null
+      ],
+      [
+       "When its opposite angles are equal",
+       "GEO-CIRC9-CYC-EQOPP"
+      ],
+      [
+       "When all four of its angles are 90°",
+       "GEO-CIRC9-CYC-ONLYR"
+      ],
+      [
+       "When it is closed and has four sides",
+       "GEO-CIRC9-CYC-ANYQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "ABCD is a cyclic quadrilateral. Which of these is always true?",
+     "hint": "Which angles are opposite each other?",
+     "opts": [
+      [
+       "Angle A + angle B = 180°",
+       "GEO-CIRC9-CYC-ADJ"
+      ],
+      [
+       "Angle A + angle C = 360°",
+       "GEO-CIRC9-CYC-TOTAL"
+      ],
+      [
+       "Angle A + angle C = 180°",
+       null
+      ],
+      [
+       "Angle A = angle C",
+       "GEO-CIRC9-CYC-EQOPP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which angles, in the order A, B, C, D, can be the angles of a cyclic quadrilateral ABCD?",
+     "hint": "Add A and C, and then B and D.",
+     "check": "80 + 100 == 180 and 70 + 110 == 180 and 80 + 70 != 180",
+     "opts": [
+      [
+       "80°, 100°, 70°, 110°",
+       "GEO-CIRC9-CYC-ADJ"
+      ],
+      [
+       "80°, 70°, 100°, 110°",
+       null
+      ],
+      [
+       "60°, 120°, 95°, 85°",
+       "GEO-CIRC9-CYC-ADJ"
+      ],
+      [
+       "70°, 80°, 120°, 90°",
+       "GEO-CIRC9-CYC-ANYQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "ABCD is a cyclic quadrilateral with angle A = 85° and angle B = 110°. Find angle C and angle D.",
+     "hint": "Pair each angle with the one opposite to it.",
+     "check": "180 - 85 == 95 and 180 - 110 == 70 and 85 + 110 + 95 + 70 == 360",
+     "opts": [
+      [
+       "C = 70°, D = 95°",
+       "GEO-CIRC9-CYC-ADJ"
+      ],
+      [
+       "C = 95°, D = 70°",
+       null
+      ],
+      [
+       "C = 85°, D = 110°",
+       "GEO-CIRC9-CYC-EQOPP"
+      ],
+      [
+       "C = 275°, D = 250°",
+       "GEO-CIRC9-CYC-TOTAL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "ABCD is a cyclic quadrilateral. Angle B is three times angle D. Find angle D.",
+     "hint": "Write B in terms of D and add the two.",
+     "check": "[d for d in range(1, 180) if d + 3*d == 180] == [45]",
+     "opts": [
+      [
+       "90°",
+       "GEO-CIRC9-CYC-TOTAL"
+      ],
+      [
+       "No such quadrilateral, as B and D must be equal",
+       "GEO-CIRC9-CYC-EQOPP"
+      ],
+      [
+       "It cannot be found, as B and D need not add up to 180°",
+       "GEO-CIRC9-CYC-ADJ"
+      ],
+      [
+       "45°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Which of these figures always has a circle through its four vertices?",
+     "hint": "In which one do opposite angles always add up to 180°?",
+     "opts": [
+      [
+       "A rhombus",
+       "GEO-CIRC9-CYC-ANYQ"
+      ],
+      [
+       "A trapezium",
+       "GEO-CIRC9-CYC-ANYQ"
+      ],
+      [
+       "A rectangle",
+       null
+      ],
+      [
+       "A parallelogram",
+       "GEO-CIRC9-CYC-ANYQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A parallelogram is also a cyclic quadrilateral. What can you say about its angles?",
+     "hint": "Opposite angles of a parallelogram are equal. What must they add up to here?",
+     "check": "2*90 == 180",
+     "opts": [
+      [
+       "They can be of any size, as every parallelogram is cyclic",
+       "GEO-CIRC9-CYC-ANYQ"
+      ],
+      [
+       "Each angle is 45°, as opposite angles add up to 90°",
+       "GEO-CIRC9-CYC-TOTAL"
+      ],
+      [
+       "Only neighbouring angles are fixed, so opposite angles can be of any size",
+       "GEO-CIRC9-CYC-ADJ"
+      ],
+      [
+       "Each angle is 90°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "ABCD is a cyclic quadrilateral. Side AB is made longer to a point E beyond B, and angle CBE = 75°. Find angle ADC.",
+     "hint": "Find angle ABC first.",
+     "check": "180 - (180 - 75) == 75",
+     "opts": [
+      [
+       "It cannot be found, as only A and C can be found from angle ABC",
+       "GEO-CIRC9-CYC-ADJ"
+      ],
+      [
+       "75°",
+       null
+      ],
+      [
+       "105°",
+       "GEO-CIRC9-CYC-EQOPP"
+      ],
+      [
+       "255°",
+       "GEO-CIRC9-CYC-TOTAL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "ABCD is a cyclic quadrilateral. Angle A = (2x + 10)°, angle B = (x + 50)° and angle C = (4x - 10)°. Find x.",
+     "hint": "You do not need all three angles.",
+     "check": "[x for x in range(3, 90) if (2*x + 10) + (4*x - 10) == 180] == [30]",
+     "opts": [
+      [
+       "10",
+       "GEO-CIRC9-CYC-EQOPP"
+      ],
+      [
+       "60",
+       "GEO-CIRC9-CYC-TOTAL"
+      ],
+      [
+       "30",
+       null
+      ],
+      [
+       "40",
+       "GEO-CIRC9-CYC-ADJ"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "In a quadrilateral ABCD, angle A = 75°, angle B = 105°, angle C = 75° and angle D = 105°. Asha says that ABCD is cyclic. What is the best reply?",
+     "hint": "Test one pair of opposite angles.",
+     "check": "75 + 75 == 150 and 75 + 105 + 75 + 105 == 360",
+     "opts": [
+      [
+       "She is right, as A + B is 180° and C + D is 180°",
+       "GEO-CIRC9-CYC-ADJ"
+      ],
+      [
+       "She is right, as A = C and B = D",
+       "GEO-CIRC9-CYC-EQOPP"
+      ],
+      [
+       "She is wrong, as all four angles of a cyclic quadrilateral are 90°",
+       "GEO-CIRC9-CYC-ONLYR"
+      ],
+      [
+       "She is wrong, as A + C is 150° and not 180°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In a cyclic quadrilateral ABCD, the angles A, B and C are in the ratio 4 : 5 : 2. Find angle D.",
+     "hint": "A and C are opposite. Use them to find the size of one part.",
+     "check": "[180 - 5*k for k in range(1, 60) if 4*k + 2*k == 180] == [30]",
+     "opts": [
+      [
+       "150°",
+       "GEO-CIRC9-CYC-EQOPP"
+      ],
+      [
+       "140°",
+       "GEO-CIRC9-CYC-ADJ"
+      ],
+      [
+       "60°",
+       "GEO-CIRC9-CYC-TOTAL"
+      ],
+      [
+       "30°",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

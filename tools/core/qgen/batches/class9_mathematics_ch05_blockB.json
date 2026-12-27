@@ -1,0 +1,1000 @@
+{
+ "class": 9,
+ "subject": "Mathematics",
+ "chapter_no": 5,
+ "chapter_name": "Co-Ordinate Geometry",
+ "source": "SCERT Telangana, Mathematics Class IX, English medium, 2025-26 edition, Chapter 5 Co-Ordinate Geometry, pp. 111-122 (sections 5.2.1 to 5.3, Examples 3 to 8, Exercises 5.2 and 5.3) and the summary on p. 123",
+ "block": "B - points on the axes, plotting points and signs in the quadrants",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "5.4",
+   "seq": 4,
+   "facts_from": "pp. 113-117",
+   "name": "Points lying on the axes",
+   "mistakes": [
+    {
+     "code": "GEO-COORD9-ONAX-WHICH",
+     "short": "CON",
+     "text": "Puts a point with x-coordinate 0 on the X-axis and a point with y-coordinate 0 on the Y-axis, instead of the other way round"
+    },
+    {
+     "code": "GEO-COORD9-ONAX-QUAD",
+     "short": "CON",
+     "text": "Places a point that lies on an axis, or the origin, inside a quadrant"
+    },
+    {
+     "code": "GEO-COORD9-ONAX-EQ",
+     "short": "NOT",
+     "text": "Mixes up the equations of the axes: takes x = 0 for the X-axis and y = 0 for the Y-axis, because of the letter"
+    },
+    {
+     "code": "GEO-COORD9-ONAX-ORIGIN",
+     "short": "CON",
+     "text": "Goes wrong with the origin: thinks it is on only one axis or on neither, does not have the coordinates (0, 0), or takes any point with one 0 as the origin"
+    },
+    {
+     "code": "GEO-COORD9-ONAX-DIST",
+     "short": "CON",
+     "text": "Thinks a point on an axis is at some distance from that same axis, so gives it a second number that is not 0, instead of 0"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is true of every point on the X-axis?",
+     "hint": "How far is it from the X-axis?",
+     "opts": [
+      [
+       "Its y-coordinate is its distance from the origin",
+       "GEO-COORD9-ONAX-DIST"
+      ],
+      [
+       "Its x-coordinate is 0",
+       "GEO-COORD9-ONAX-WHICH"
+      ],
+      [
+       "Its y-coordinate is 0",
+       null
+      ],
+      [
+       "Both its coordinates are positive",
+       "GEO-COORD9-ONAX-QUAD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Where does the point (0, -6) lie?",
+     "hint": "Go 0 units left or right first.",
+     "opts": [
+      [
+       "On the X-axis",
+       "GEO-COORD9-ONAX-WHICH"
+      ],
+      [
+       "On the Y-axis",
+       null
+      ],
+      [
+       "In the fourth quadrant",
+       "GEO-COORD9-ONAX-QUAD"
+      ],
+      [
+       "In the third quadrant",
+       "GEO-COORD9-ONAX-QUAD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the equation of the Y-axis?",
+     "hint": "What stays the same for all points on it?",
+     "opts": [
+      [
+       "x = 1",
+       "GEO-COORD9-ONAX-DIST"
+      ],
+      [
+       "x = 0 and y = 0 together",
+       "GEO-COORD9-ONAX-ORIGIN"
+      ],
+      [
+       "x = 0",
+       null
+      ],
+      [
+       "y = 0",
+       "GEO-COORD9-ONAX-EQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What are the coordinates of the origin?",
+     "hint": "It is on both axes.",
+     "opts": [
+      [
+       "(0, 0)",
+       null
+      ],
+      [
+       "0, a single number",
+       "GEO-COORD9-ONAX-ORIGIN"
+      ],
+      [
+       "It has none, as it is only a crossing",
+       "GEO-COORD9-ONAX-ORIGIN"
+      ],
+      [
+       "(1, 1)",
+       "GEO-COORD9-ONAX-ORIGIN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Point A is on the X-axis, 3 units to the left of the origin. What are its coordinates?",
+     "hint": "How far up or down is it?",
+     "check": "(0 - 3, 0) == (-3, 0)",
+     "opts": [
+      [
+       "(-3, 0)",
+       null
+      ],
+      [
+       "(-3, 3)",
+       "GEO-COORD9-ONAX-DIST"
+      ],
+      [
+       "(-3, -3)",
+       "GEO-COORD9-ONAX-DIST"
+      ],
+      [
+       "(0, -3)",
+       "GEO-COORD9-ONAX-WHICH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "How many of these points lie on the X-axis: (-5, 0), (7, 0), (3, 0), (0, 5), (-2, -3), (0, 0)?",
+     "hint": "Look at the second number of each.",
+     "check": "len([p for p in ((-5, 0), (7, 0), (3, 0), (0, 5), (-2, -3), (0, 0)) if p[1] == 0]) == 4",
+     "opts": [
+      [
+       "1",
+       "GEO-COORD9-ONAX-WHICH"
+      ],
+      [
+       "2",
+       "GEO-COORD9-ONAX-WHICH"
+      ],
+      [
+       "3",
+       "GEO-COORD9-ONAX-ORIGIN"
+      ],
+      [
+       "4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "How far is the point (0, -4) from the Y-axis?",
+     "hint": "Which axis is this point on?",
+     "opts": [
+      [
+       "4 units, as it is on the X-axis",
+       "GEO-COORD9-ONAX-WHICH"
+      ],
+      [
+       "4 units, as every point is some way from the Y-axis",
+       "GEO-COORD9-ONAX-DIST"
+      ],
+      [
+       "0 units, as it is on the Y-axis",
+       null
+      ],
+      [
+       "4 units, as it is inside the third quadrant",
+       "GEO-COORD9-ONAX-QUAD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Numbers a and b are not 0. Where are the points (a, 0) and (0, b)?",
+     "hint": "Which coordinate is 0 in each?",
+     "opts": [
+      [
+       "(a, 0) is on the Y-axis and (0, b) is on the X-axis",
+       "GEO-COORD9-ONAX-WHICH"
+      ],
+      [
+       "Both are inside the first quadrant",
+       "GEO-COORD9-ONAX-QUAD"
+      ],
+      [
+       "(a, 0) is on the X-axis and (0, b) is on the Y-axis",
+       null
+      ],
+      [
+       "Both are at the origin, as each has a 0",
+       "GEO-COORD9-ONAX-ORIGIN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The points (1, 0), (3, 0), (-2, 0) and (6, 0) are plotted and joined. Which line do they make, and what is its equation?",
+     "hint": "What is the same in all four points?",
+     "check": "all(p[1] == 0 for p in ((1, 0), (3, 0), (-2, 0), (6, 0)))",
+     "opts": [
+      [
+       "The X-axis, with equation y = 0",
+       null
+      ],
+      [
+       "A line above the X-axis, with equation y = 1",
+       "GEO-COORD9-ONAX-DIST"
+      ],
+      [
+       "The Y-axis, with equation x = 0",
+       "GEO-COORD9-ONAX-WHICH"
+      ],
+      [
+       "The X-axis, with equation x = 0",
+       "GEO-COORD9-ONAX-EQ"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The point (p - 2, p + 3) lies on the Y-axis. Which point is it?",
+     "hint": "Which coordinate must be 0?",
+     "check": "[(p - 2, p + 3) for p in range(-20, 21) if p - 2 == 0] == [(0, 5)]",
+     "opts": [
+      [
+       "(-5, 0)",
+       "GEO-COORD9-ONAX-WHICH"
+      ],
+      [
+       "(0, 0)",
+       "GEO-COORD9-ONAX-ORIGIN"
+      ],
+      [
+       "None, as such a point is always inside a quadrant",
+       "GEO-COORD9-ONAX-QUAD"
+      ],
+      [
+       "(0, 5)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Sonu says, \"The origin is on the Y-axis, so it cannot be on the X-axis.\" What is the best reply?",
+     "hint": "Look at both coordinates of the origin.",
+     "check": "(0, 0)[0] == 0 and (0, 0)[1] == 0",
+     "opts": [
+      [
+       "Wrong, the origin is inside the first quadrant",
+       "GEO-COORD9-ONAX-QUAD"
+      ],
+      [
+       "Right, a point can be on one axis only",
+       "GEO-COORD9-ONAX-ORIGIN"
+      ],
+      [
+       "Wrong, the origin is on neither of the two axes",
+       "GEO-COORD9-ONAX-ORIGIN"
+      ],
+      [
+       "Wrong, both its coordinates are 0, so it is on both axes",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A point lies on the X-axis and is 5 units from the origin. Which list gives every place where it can be?",
+     "hint": "The X-axis goes both ways from the origin.",
+     "check": "[(x, 0) for x in range(-20, 21) if abs(x) == 5] == [(-5, 0), (5, 0)]",
+     "opts": [
+      [
+       "(5, 0) and (-5, 0)",
+       null
+      ],
+      [
+       "(5, 5) and (-5, -5)",
+       "GEO-COORD9-ONAX-DIST"
+      ],
+      [
+       "(0, 5) and (0, -5)",
+       "GEO-COORD9-ONAX-WHICH"
+      ],
+      [
+       "One place in each of the four quadrants",
+       "GEO-COORD9-ONAX-QUAD"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.5",
+   "seq": 5,
+   "facts_from": "pp. 118-122",
+   "name": "Plotting a point on the plane",
+   "mistakes": [
+    {
+     "code": "GEO-COORD9-PLOT-SWAP",
+     "short": "STEP",
+     "text": "Uses the first number for going up or down and the second for going right or left, instead of the other way round"
+    },
+    {
+     "code": "GEO-COORD9-PLOT-DIR",
+     "short": "CE",
+     "text": "Goes the wrong way for a sign: moves right or up for a minus number, or left or down for a plus number"
+    },
+    {
+     "code": "GEO-COORD9-PLOT-START",
+     "short": "STEP",
+     "text": "Begins from a wrong place: not from the origin, or goes back to the origin for the second move, or forgets where the point already is"
+    },
+    {
+     "code": "GEO-COORD9-PLOT-ORDER",
+     "short": "CON",
+     "text": "Thinks (x, y) and (y, x) are plotted at the same place"
+    },
+    {
+     "code": "GEO-COORD9-PLOT-LEN",
+     "short": "STEP",
+     "text": "Goes wrong in finding lengths and areas from plotted points: takes a coordinate itself as a length, forgets the half for a triangle, or adds the sides"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "How do you plot the point (4, 6), starting from the origin?",
+     "hint": "The first number is for right or left.",
+     "opts": [
+      [
+       "4 units up, and from there 6 units right",
+       "GEO-COORD9-PLOT-SWAP"
+      ],
+      [
+       "4 units left, and from there 6 units up",
+       "GEO-COORD9-PLOT-DIR"
+      ],
+      [
+       "4 units right, back to the origin, and then 6 units up",
+       "GEO-COORD9-PLOT-START"
+      ],
+      [
+       "4 units right, and from there 6 units up",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "How do you plot the point (-2, 4), starting from the origin?",
+     "hint": "What does the minus sign tell you?",
+     "opts": [
+      [
+       "2 units right, then 4 units up",
+       "GEO-COORD9-PLOT-DIR"
+      ],
+      [
+       "2 units down, then 4 units right",
+       "GEO-COORD9-PLOT-SWAP"
+      ],
+      [
+       "2 units left, then 4 units down",
+       "GEO-COORD9-PLOT-DIR"
+      ],
+      [
+       "2 units left, then 4 units up",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "From the origin, go 1 unit right and then 6 units down. Which point do you reach?",
+     "hint": "Down is the negative side of the Y-axis.",
+     "check": "(0 + 1, 0 - 6) == (1, -6)",
+     "opts": [
+      [
+       "(-1, -6)",
+       "GEO-COORD9-PLOT-DIR"
+      ],
+      [
+       "(1, -6)",
+       null
+      ],
+      [
+       "(1, 6)",
+       "GEO-COORD9-PLOT-DIR"
+      ],
+      [
+       "(-6, 1)",
+       "GEO-COORD9-PLOT-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "From where do we start counting when we plot a point whose coordinates are given?",
+     "hint": "It is the point (0, 0).",
+     "opts": [
+      [
+       "From the left end of the X-axis",
+       "GEO-COORD9-PLOT-START"
+      ],
+      [
+       "From the origin",
+       null
+      ],
+      [
+       "From the point marked 1 on the X-axis",
+       "GEO-COORD9-PLOT-START"
+      ],
+      [
+       "From the lowest point of the Y-axis",
+       "GEO-COORD9-PLOT-START"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Are (4, -2) and (-2, 4) plotted at the same place?",
+     "hint": "Is each point above or below the X-axis?",
+     "opts": [
+      [
+       "No, but both of them are above the X-axis",
+       "GEO-COORD9-PLOT-DIR"
+      ],
+      [
+       "No, (4, -2) is below the X-axis and (-2, 4) is above it",
+       null
+      ],
+      [
+       "Yes, as both have the numbers 4 and -2",
+       "GEO-COORD9-PLOT-ORDER"
+      ],
+      [
+       "No, (4, -2) is above the X-axis and (-2, 4) is below it",
+       "GEO-COORD9-PLOT-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The points (1, 2), (1, 3), (1, 4), (1, 0) and (1, 8) are plotted. What do you see?",
+     "hint": "Which number is the same in all of them?",
+     "check": "all(p[0] == 1 for p in ((1, 2), (1, 3), (1, 4), (1, 0), (1, 8)))",
+     "opts": [
+      [
+       "They are on a horizontal line, 1 unit above the X-axis",
+       "GEO-COORD9-PLOT-SWAP"
+      ],
+      [
+       "They are on a vertical line, 1 unit left of the Y-axis",
+       "GEO-COORD9-PLOT-DIR"
+      ],
+      [
+       "They are on the Y-axis, as we start from 1",
+       "GEO-COORD9-PLOT-START"
+      ],
+      [
+       "They are on a vertical line, 1 unit right of the Y-axis",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "From the point (2, 3), Leela moves 5 units left and 1 unit up. Which point does she reach?",
+     "hint": "Left makes the first number smaller.",
+     "check": "(2 - 5, 3 + 1) == (-3, 4)",
+     "opts": [
+      [
+       "(-3, 4)",
+       null
+      ],
+      [
+       "(-5, 1)",
+       "GEO-COORD9-PLOT-START"
+      ],
+      [
+       "(7, 4)",
+       "GEO-COORD9-PLOT-DIR"
+      ],
+      [
+       "(3, -2)",
+       "GEO-COORD9-PLOT-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The points (2, 2), (6, 2) and (6, 5) are three corners of a rectangle. What is the fourth corner?",
+     "hint": "It is above one corner and level with another.",
+     "check": "(2, 2 + (5 - 2)) == (2, 5) and 6 - 2 == 4 and 5 - 2 == 3",
+     "opts": [
+      [
+       "(2, -1)",
+       "GEO-COORD9-PLOT-DIR"
+      ],
+      [
+       "(2, 5)",
+       null
+      ],
+      [
+       "(5, 2)",
+       "GEO-COORD9-PLOT-SWAP"
+      ],
+      [
+       "(4, 3)",
+       "GEO-COORD9-PLOT-LEN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The points (1, 1), (6, 1), (6, 4) and (1, 4) are joined in order to make a rectangle. What is its area in square units?",
+     "hint": "Find how long each side is by counting the units between the corners.",
+     "check": "(6 - 1)*(4 - 1) == 15",
+     "opts": [
+      [
+       "15",
+       null
+      ],
+      [
+       "16",
+       "GEO-COORD9-PLOT-LEN"
+      ],
+      [
+       "20",
+       "GEO-COORD9-PLOT-LEN"
+      ],
+      [
+       "24",
+       "GEO-COORD9-PLOT-LEN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "The points (-2, 1), (4, 1) and (1, 6) are joined to make a triangle. What is its area in square units?",
+     "hint": "Take the side joining (-2, 1) and (4, 1) as the base.",
+     "check": "(4 - (-2))*(6 - 1)/2 == 15",
+     "opts": [
+      [
+       "5",
+       "GEO-COORD9-PLOT-DIR"
+      ],
+      [
+       "18",
+       "GEO-COORD9-PLOT-LEN"
+      ],
+      [
+       "15",
+       null
+      ],
+      [
+       "30",
+       "GEO-COORD9-PLOT-LEN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "To plot (-3, 5), Geeta starts at the origin, goes 3 units right and then 5 units up. What is the best advice for her?",
+     "hint": "Which of her two moves is wrong?",
+     "check": "(0 + 3, 0 + 5) != (-3, 5) and (0 - 3, 0 + 5) == (-3, 5)",
+     "opts": [
+      [
+       "The first move should be 3 units down",
+       "GEO-COORD9-PLOT-SWAP"
+      ],
+      [
+       "The second move should be 5 units down",
+       "GEO-COORD9-PLOT-DIR"
+      ],
+      [
+       "She should come back to the origin before going up",
+       "GEO-COORD9-PLOT-START"
+      ],
+      [
+       "The first move should be 3 units left",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "An ant starts at (-2, -1). It goes 6 units right, then 4 units up, and then 3 units left. Where does it stop?",
+     "hint": "Change only one number in each move.",
+     "check": "(-2 + 6 - 3, -1 + 4) == (1, 3)",
+     "opts": [
+      [
+       "(2, 2)",
+       "GEO-COORD9-PLOT-SWAP"
+      ],
+      [
+       "(1, 3)",
+       null
+      ],
+      [
+       "(3, 4)",
+       "GEO-COORD9-PLOT-START"
+      ],
+      [
+       "(7, 3)",
+       "GEO-COORD9-PLOT-DIR"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.6",
+   "seq": 6,
+   "facts_from": "pp. 115-117",
+   "name": "Signs of coordinates in each quadrant",
+   "mistakes": [
+    {
+     "code": "GEO-COORD9-SGN-TWOFOUR",
+     "short": "CON",
+     "text": "Interchanges the second and the fourth quadrants: takes (+, -) for the second and (-, +) for the fourth"
+    },
+    {
+     "code": "GEO-COORD9-SGN-NEG",
+     "short": "CON",
+     "text": "Thinks one minus sign makes the whole point negative, and so puts it in the third quadrant or gives both numbers a minus sign"
+    },
+    {
+     "code": "GEO-COORD9-SGN-IGNORE",
+     "short": "CE",
+     "text": "Ignores the minus signs and uses only the numbers, so that the point is taken to be in the first quadrant"
+    },
+    {
+     "code": "GEO-COORD9-SGN-AXIS",
+     "short": "CON",
+     "text": "Goes wrong with 0: puts a point that is on an axis in a quadrant, or puts a point with no 0 on an axis"
+    },
+    {
+     "code": "GEO-COORD9-SGN-LETTER",
+     "short": "CON",
+     "text": "Judges a letter by its look: takes x or k as positive because no minus sign is written, or -a as negative because one is written, instead of using what is given"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What are the signs of (abscissa, ordinate) in the second quadrant?",
+     "hint": "It is to the left of the Y-axis and above the X-axis.",
+     "opts": [
+      [
+       "(-, -)",
+       "GEO-COORD9-SGN-NEG"
+      ],
+      [
+       "(-, +)",
+       null
+      ],
+      [
+       "(+, +)",
+       "GEO-COORD9-SGN-IGNORE"
+      ],
+      [
+       "(+, -)",
+       "GEO-COORD9-SGN-TWOFOUR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In which quadrant does the point (5, -3) lie?",
+     "hint": "Is it right or left, and is it up or down?",
+     "opts": [
+      [
+       "The fourth",
+       null
+      ],
+      [
+       "The second",
+       "GEO-COORD9-SGN-TWOFOUR"
+      ],
+      [
+       "The third",
+       "GEO-COORD9-SGN-NEG"
+      ],
+      [
+       "The first",
+       "GEO-COORD9-SGN-IGNORE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these points lies in the third quadrant?",
+     "hint": "What signs do both numbers have there?",
+     "opts": [
+      [
+       "(4, 7)",
+       "GEO-COORD9-SGN-IGNORE"
+      ],
+      [
+       "(-4, 7)",
+       "GEO-COORD9-SGN-NEG"
+      ],
+      [
+       "(-4, -7)",
+       null
+      ],
+      [
+       "(4, -7)",
+       "GEO-COORD9-SGN-NEG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In which quadrant does the point (0, 8) lie?",
+     "hint": "How far is it from the Y-axis?",
+     "opts": [
+      [
+       "In the first, as 8 is positive",
+       "GEO-COORD9-SGN-AXIS"
+      ],
+      [
+       "In the second, as 0 is less than 8",
+       "GEO-COORD9-SGN-AXIS"
+      ],
+      [
+       "In none, as it lies on the Y-axis",
+       null
+      ],
+      [
+       "In both the first and the second",
+       "GEO-COORD9-SGN-AXIS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In which quadrants is the abscissa of every point positive?",
+     "hint": "Which side of the Y-axis has positive numbers?",
+     "opts": [
+      [
+       "The first only",
+       "GEO-COORD9-SGN-NEG"
+      ],
+      [
+       "The first and the second",
+       "GEO-COORD9-SGN-TWOFOUR"
+      ],
+      [
+       "The first and the fourth",
+       null
+      ],
+      [
+       "All four",
+       "GEO-COORD9-SGN-IGNORE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which two points lie in the same quadrant?",
+     "hint": "Write the signs of each pair first.",
+     "check": "{(p[0] > 0, p[1] > 0) for p in ((-3, 5), (-1, 7))} == {(False, True)}",
+     "opts": [
+      [
+       "(-3, 5) and (-3, -5)",
+       "GEO-COORD9-SGN-NEG"
+      ],
+      [
+       "(-3, 5) and (-3, 0)",
+       "GEO-COORD9-SGN-AXIS"
+      ],
+      [
+       "(3, 5) and (-3, -5)",
+       "GEO-COORD9-SGN-IGNORE"
+      ],
+      [
+       "(-3, 5) and (-1, 7)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A point in the second quadrant is 7 units from the Y-axis and 4 units from the X-axis. What are its coordinates?",
+     "hint": "Fix the signs first, and then put in the numbers.",
+     "check": "-7 < 0 and 4 > 0 and abs(-7) == 7",
+     "opts": [
+      [
+       "(7, 4)",
+       "GEO-COORD9-SGN-IGNORE"
+      ],
+      [
+       "(-7, 4)",
+       null
+      ],
+      [
+       "(7, -4)",
+       "GEO-COORD9-SGN-TWOFOUR"
+      ],
+      [
+       "(-7, -4)",
+       "GEO-COORD9-SGN-NEG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Sita says, \"The point (x, y) with x < 0 and y < 0 lies in the first quadrant.\" What is the best reply?",
+     "hint": "What does \"less than 0\" tell you about a number?",
+     "opts": [
+      [
+       "Wrong, it lies in the third, as both numbers are negative",
+       null
+      ],
+      [
+       "Right, as x and y are written without a minus sign",
+       "GEO-COORD9-SGN-LETTER"
+      ],
+      [
+       "Right, as only the size of a number matters, not its sign",
+       "GEO-COORD9-SGN-IGNORE"
+      ],
+      [
+       "Wrong, it lies on an axis, as there is a 0 in x < 0 and y < 0",
+       "GEO-COORD9-SGN-AXIS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "One coordinate of a point is positive and the other is negative. Where can the point lie?",
+     "hint": "Try the points (2, -3) and (-2, 3).",
+     "check": "[n for n, x, y in ((1, 1, 1), (2, -1, 1), (3, -1, -1), (4, 1, -1)) if x*y < 0] == [2, 4]",
+     "opts": [
+      [
+       "In the third quadrant only",
+       "GEO-COORD9-SGN-NEG"
+      ],
+      [
+       "In the second or the fourth quadrant",
+       null
+      ],
+      [
+       "On the X-axis or the Y-axis",
+       "GEO-COORD9-SGN-AXIS"
+      ],
+      [
+       "In the first quadrant only",
+       "GEO-COORD9-SGN-IGNORE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The point (a, b) lies in the second quadrant. Where does the point (-a, b) lie?",
+     "hint": "Try it with a = -3 and b = 2.",
+     "check": "all(-a > 0 and b > 0 for a in range(-5, 0) for b in range(1, 6))",
+     "opts": [
+      [
+       "On the Y-axis, as a and -a add up to 0",
+       "GEO-COORD9-SGN-AXIS"
+      ],
+      [
+       "In the third, as one minus sign makes the point negative",
+       "GEO-COORD9-SGN-NEG"
+      ],
+      [
+       "In the first, as -a is positive and b is positive",
+       null
+      ],
+      [
+       "In the second, as -a is negative and b is positive",
+       "GEO-COORD9-SGN-LETTER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Nikhil says, \"In (-3, 8) the first number is negative and the second is positive, so it lies in the fourth quadrant.\" What is the best reply?",
+     "hint": "Check the signs first, and then the quadrant.",
+     "check": "-3 < 0 and 8 > 0",
+     "opts": [
+      [
+       "The signs are right, but the point is in the second quadrant",
+       null
+      ],
+      [
+       "The signs are right, and the point is in the fourth quadrant",
+       "GEO-COORD9-SGN-TWOFOUR"
+      ],
+      [
+       "The point is in the first quadrant, as 3 and 8 are its distances",
+       "GEO-COORD9-SGN-IGNORE"
+      ],
+      [
+       "The point is in the third quadrant, as it has a minus sign",
+       "GEO-COORD9-SGN-NEG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For which values of k does the point (k - 5, 3) lie in the second quadrant?",
+     "hint": "What must be true of k - 5?",
+     "check": "all((k - 5 < 0) == (k < 5) for k in range(-20, 21))",
+     "opts": [
+      [
+       "k greater than 5",
+       "GEO-COORD9-SGN-TWOFOUR"
+      ],
+      [
+       "k less than 0",
+       "GEO-COORD9-SGN-LETTER"
+      ],
+      [
+       "k less than 5 or equal to 5",
+       "GEO-COORD9-SGN-AXIS"
+      ],
+      [
+       "k less than 5",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

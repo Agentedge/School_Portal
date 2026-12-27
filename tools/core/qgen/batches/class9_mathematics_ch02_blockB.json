@@ -1,0 +1,1332 @@
+{
+ "class": 9,
+ "subject": "Mathematics",
+ "chapter_no": 2,
+ "chapter_name": "Polynomials and Factorisation",
+ "source": "SCERT Telangana, Mathematics Class IX, English medium, 2025-26 edition, Chapter 2 Polynomials and Factorisation, pp. 29-37 (sections 2.3, 2.4 (a) and 2.4 (b), Examples 1 to 5, Exercises 2.1 and 2.2)",
+ "block": "B - kinds by degree, constant and zero polynomials, values and zeroes",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "2.2b",
+   "seq": 5,
+   "facts_from": "p. 30, p. 32",
+   "name": "Classify by degree: linear / quadratic / cubic",
+   "mistakes": [
+    {
+     "code": "ALG-POLY9-KIND-TERMS",
+     "short": "CON",
+     "text": "Names the kind by the number of terms: one term linear, two terms quadratic, three terms cubic, instead of by the highest power"
+    },
+    {
+     "code": "ALG-POLY9-KIND-FOUR",
+     "short": "NOT",
+     "text": "Thinks that \"quadratic\" has to do with four: degree 4 or four terms, instead of degree 2"
+    },
+    {
+     "code": "ALG-POLY9-KIND-ENDS",
+     "short": "STEP",
+     "text": "Goes by the first or the last term as it is written, instead of looking for the highest power in all the terms"
+    },
+    {
+     "code": "ALG-POLY9-KIND-FULL",
+     "short": "CON",
+     "text": "Thinks that all the lower terms must be there: says that x^2 + 4 is not quadratic because it has no x term, or that a linear polynomial needs a constant term"
+    },
+    {
+     "code": "ALG-POLY9-KIND-VANISH",
+     "short": "STEP",
+     "text": "Does not see when the highest term goes away: forgets to cancel it, or does not find when its coefficient is 0"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the degree of a quadratic polynomial?",
+     "hint": "x^2 + 5x + 4 is quadratic.",
+     "opts": [
+      [
+       "2",
+       null
+      ],
+      [
+       "The same as its number of terms",
+       "ALG-POLY9-KIND-TERMS"
+      ],
+      [
+       "4",
+       "ALG-POLY9-KIND-FOUR"
+      ],
+      [
+       "The same as the power in its first term",
+       "ALG-POLY9-KIND-ENDS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What kind of polynomial is 5 + x^3 - x^2 + 2x?",
+     "hint": "Which is the highest power?",
+     "opts": [
+      [
+       "Quadratic",
+       "ALG-POLY9-KIND-FOUR"
+      ],
+      [
+       "Cubic",
+       null
+      ],
+      [
+       "Constant",
+       "ALG-POLY9-KIND-ENDS"
+      ],
+      [
+       "Linear",
+       "ALG-POLY9-KIND-ENDS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is a linear polynomial?",
+     "hint": "The highest power must be 1.",
+     "opts": [
+      [
+       "r^2",
+       "ALG-POLY9-KIND-TERMS"
+      ],
+      [
+       "3p",
+       null
+      ],
+      [
+       "x^3 + x^2 - 2x",
+       "ALG-POLY9-KIND-ENDS"
+      ],
+      [
+       "x - x^2 + 1",
+       "ALG-POLY9-KIND-ENDS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is a quadratic polynomial?",
+     "hint": "Check the highest power, not the first term.",
+     "opts": [
+      [
+       "x^2 + x^3 + 1",
+       "ALG-POLY9-KIND-ENDS"
+      ],
+      [
+       "5 + 2y - y^2",
+       null
+      ],
+      [
+       "3x + 5",
+       "ALG-POLY9-KIND-TERMS"
+      ],
+      [
+       "x^4 + x + 2",
+       "ALG-POLY9-KIND-FOUR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Is 6x^2 a quadratic polynomial?",
+     "hint": "What decides the kind?",
+     "opts": [
+      [
+       "No, as its power should be 4",
+       "ALG-POLY9-KIND-FOUR"
+      ],
+      [
+       "No, as one term makes it linear",
+       "ALG-POLY9-KIND-TERMS"
+      ],
+      [
+       "No, as it has no x term and no constant",
+       "ALG-POLY9-KIND-FULL"
+      ],
+      [
+       "Yes, as its highest power is 2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Simplify 3 + 2x^3 + 4x - 2x^3 + x. What kind of polynomial is it?",
+     "hint": "Collect the like terms first.",
+     "check": "all(3 + 2*x**3 + 4*x - 2*x**3 + x == 5*x + 3 for x in range(-5, 6))",
+     "opts": [
+      [
+       "Constant",
+       "ALG-POLY9-KIND-ENDS"
+      ],
+      [
+       "Cubic",
+       "ALG-POLY9-KIND-VANISH"
+      ],
+      [
+       "Linear",
+       null
+      ],
+      [
+       "Quadratic",
+       "ALG-POLY9-KIND-TERMS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Which statement is true?",
+     "hint": "Only the highest power decides the kind.",
+     "opts": [
+      [
+       "A linear polynomial must have a constant term",
+       "ALG-POLY9-KIND-FULL"
+      ],
+      [
+       "A cubic polynomial must have three terms",
+       "ALG-POLY9-KIND-TERMS"
+      ],
+      [
+       "A quadratic polynomial must have the degree 4",
+       "ALG-POLY9-KIND-FOUR"
+      ],
+      [
+       "A cubic polynomial can have only one term",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Which list has a linear, a quadratic and a cubic polynomial, in this order?",
+     "hint": "Find the highest power of each one.",
+     "opts": [
+      [
+       "x + x^2, x^2 + x^3, x^3 + x^4",
+       "ALG-POLY9-KIND-ENDS"
+      ],
+      [
+       "x + 8, 3x^2, x^3 - 1",
+       null
+      ],
+      [
+       "x + 8, x^4, x^3 - 1",
+       "ALG-POLY9-KIND-FOUR"
+      ],
+      [
+       "5x^2, x + 8, x^2 + x + 1",
+       "ALG-POLY9-KIND-TERMS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "What must be true for ax^2 + bx + c to be a quadratic polynomial in x?",
+     "hint": "Which term gives the power 2?",
+     "opts": [
+      [
+       "Nothing, as a, b and c can be any numbers",
+       "ALG-POLY9-KIND-VANISH"
+      ],
+      [
+       "a, b and c must all not be 0",
+       "ALG-POLY9-KIND-FULL"
+      ],
+      [
+       "b must not be 0",
+       "ALG-POLY9-KIND-FULL"
+      ],
+      [
+       "a must not be 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For which value of k is (k - 2)x^3 + 5x^2 + x - 1 a quadratic polynomial?",
+     "hint": "The x^3 term must go away.",
+     "check": "2 - 2 == 0 and 0 - 2 != 0 and 3 - 2 != 0",
+     "opts": [
+      [
+       "k = 0",
+       "ALG-POLY9-KIND-VANISH"
+      ],
+      [
+       "k = 3",
+       "ALG-POLY9-KIND-VANISH"
+      ],
+      [
+       "No value, as x^3 is there",
+       "ALG-POLY9-KIND-VANISH"
+      ],
+      [
+       "k = 2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Simplify 1 + (x + 3)^2 - x^2 + 2x - 10. What kind of polynomial is it?",
+     "hint": "Open the square first.",
+     "check": "all(1 + (x + 3)**2 - x**2 + 2*x - 10 == 8*x for x in range(-5, 6))",
+     "opts": [
+      [
+       "Quadratic",
+       "ALG-POLY9-KIND-VANISH"
+      ],
+      [
+       "Linear",
+       null
+      ],
+      [
+       "Constant",
+       "ALG-POLY9-KIND-ENDS"
+      ],
+      [
+       "Not linear, as no constant is left",
+       "ALG-POLY9-KIND-FULL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Add x^2 + x^3 and 4 - x^3. What kind of polynomial is the sum?",
+     "hint": "Which terms cancel?",
+     "check": "all((x**2 + x**3) + (4 - x**3) == x**2 + 4 for x in range(-5, 6))",
+     "opts": [
+      [
+       "Quadratic, as the highest power left is 2",
+       null
+      ],
+      [
+       "Constant, as the sum ends with 4",
+       "ALG-POLY9-KIND-ENDS"
+      ],
+      [
+       "It is not quadratic, as there is no x term",
+       "ALG-POLY9-KIND-FULL"
+      ],
+      [
+       "Cubic, as both polynomials have x^3 in them",
+       "ALG-POLY9-KIND-VANISH"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "2.2c",
+   "seq": 6,
+   "facts_from": "pp. 29-30, pp. 32-34",
+   "name": "Constant polynomial and the zero polynomial",
+   "mistakes": [
+    {
+     "code": "ALG-POLY9-CST-ZEROPOLY",
+     "short": "CON",
+     "text": "Mixes up the zero polynomial with others, such as 7 (degree 0) or x (its zero is 0), and so gives the polynomial 0 the degree 0, instead of saying that its degree is not defined"
+    },
+    {
+     "code": "ALG-POLY9-CST-NODEGREE",
+     "short": "CON",
+     "text": "Gives a non-zero constant like 7 no degree, or the degree 1, or the number itself as the degree, instead of 0, as 7 = 7x^0"
+    },
+    {
+     "code": "ALG-POLY9-CST-HASZERO",
+     "short": "CON",
+     "text": "Thinks that a non-zero constant like 3 has a zero, or becomes 0 at x = 0, instead of seeing that it is never 0"
+    },
+    {
+     "code": "ALG-POLY9-CST-HOWMANY",
+     "short": "CON",
+     "text": "Mixes up how many zeroes the constants have: gives the zero polynomial none or only x = 0, or gives a non-zero constant all numbers, instead of the other way round"
+    },
+    {
+     "code": "ALG-POLY9-CST-CHANGES",
+     "short": "CON",
+     "text": "Thinks that the value of a constant polynomial changes with x: from p(x) = 5 gets p(2) = 10 or 7 or 2, instead of 5"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What are the degrees of the polynomials 0 and 7?",
+     "hint": "7 can be written as 7x^0.",
+     "opts": [
+      [
+       "Both of them have the degree 0",
+       "ALG-POLY9-CST-ZEROPOLY"
+      ],
+      [
+       "0 has no defined degree, and 7 has the degree 1",
+       "ALG-POLY9-CST-NODEGREE"
+      ],
+      [
+       "0 has no defined degree, and 7 has the degree 0",
+       null
+      ],
+      [
+       "Neither of them has a defined degree",
+       "ALG-POLY9-CST-NODEGREE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "If p(x) = 5, what is p(2)?",
+     "hint": "Is there any x to replace?",
+     "check": "[5 for x in (0, 1, 2)][2] == 5",
+     "opts": [
+      [
+       "2",
+       "ALG-POLY9-CST-CHANGES"
+      ],
+      [
+       "7",
+       "ALG-POLY9-CST-CHANGES"
+      ],
+      [
+       "10",
+       "ALG-POLY9-CST-CHANGES"
+      ],
+      [
+       "5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which of these is the zero polynomial?",
+     "hint": "All its coefficients are 0.",
+     "opts": [
+      [
+       "p(x) = 0",
+       null
+      ],
+      [
+       "p(x) = 7",
+       "ALG-POLY9-CST-ZEROPOLY"
+      ],
+      [
+       "p(x) = x^0",
+       "ALG-POLY9-CST-ZEROPOLY"
+      ],
+      [
+       "p(x) = x",
+       "ALG-POLY9-CST-ZEROPOLY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which are the zeroes of the constant polynomial 3?",
+     "hint": "Can 3 ever be equal to 0?",
+     "opts": [
+      [
+       "All real numbers",
+       "ALG-POLY9-CST-HOWMANY"
+      ],
+      [
+       "It has no zeroes",
+       null
+      ],
+      [
+       "Only x = 0",
+       "ALG-POLY9-CST-HASZERO"
+      ],
+      [
+       "Only x = 3",
+       "ALG-POLY9-CST-HASZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why is the degree of the polynomial 7 equal to 0?",
+     "hint": "What is x^0?",
+     "opts": [
+      [
+       "7 becomes 0 at x = 0",
+       "ALG-POLY9-CST-HASZERO"
+      ],
+      [
+       "7 is a zero polynomial",
+       "ALG-POLY9-CST-ZEROPOLY"
+      ],
+      [
+       "7 has no degree, and 0 stands for \"none\"",
+       "ALG-POLY9-CST-NODEGREE"
+      ],
+      [
+       "7 can be written as 7x^0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "p(x) = 0 and q(x) = 4 for every x. How many zeroes do they have?",
+     "hint": "A zero is a value of x that makes the polynomial 0.",
+     "opts": [
+      [
+       "p has only one, and q has none",
+       "ALG-POLY9-CST-HOWMANY"
+      ],
+      [
+       "p has none, and q has infinitely many",
+       "ALG-POLY9-CST-HOWMANY"
+      ],
+      [
+       "p has infinitely many, and q has one",
+       "ALG-POLY9-CST-HASZERO"
+      ],
+      [
+       "p has infinitely many, and q has none",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "If p(x) = -6, what is p(0) + p(3)?",
+     "hint": "Find each value on its own.",
+     "check": "sum([-6 for x in (0, 3)]) == -12",
+     "opts": [
+      [
+       "-18",
+       "ALG-POLY9-CST-CHANGES"
+      ],
+      [
+       "-12",
+       null
+      ],
+      [
+       "-9",
+       "ALG-POLY9-CST-CHANGES"
+      ],
+      [
+       "-6",
+       "ALG-POLY9-CST-HASZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Simplify (x + 2) - (x - 3). What is its degree?",
+     "hint": "First see what is left.",
+     "check": "all((x + 2) - (x - 3) == 5 for x in range(-5, 6))",
+     "opts": [
+      [
+       "5",
+       "ALG-POLY9-CST-NODEGREE"
+      ],
+      [
+       "1",
+       "ALG-POLY9-CST-NODEGREE"
+      ],
+      [
+       "0",
+       null
+      ],
+      [
+       "Not defined",
+       "ALG-POLY9-CST-NODEGREE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Simplify x^2 + 3 - x^2 - 3. Which statement about the result is correct?",
+     "hint": "Is anything left?",
+     "check": "all(x**2 + 3 - x**2 - 3 == 0 for x in range(-5, 6))",
+     "opts": [
+      [
+       "It is a polynomial with no zeroes",
+       "ALG-POLY9-CST-HOWMANY"
+      ],
+      [
+       "It is a polynomial of degree 0",
+       "ALG-POLY9-CST-ZEROPOLY"
+      ],
+      [
+       "It is the zero polynomial",
+       null
+      ],
+      [
+       "It is a polynomial whose value changes with x",
+       "ALG-POLY9-CST-CHANGES"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ramu says, \"0 is a constant, and a constant has the degree 0. So the degree of the zero polynomial is 0.\" What is the best reply?",
+     "hint": "Compare 0x, 0x^2 and 0x^5.",
+     "check": "all(0*x == 0*x**5 for x in range(-5, 6)) and 7*2 != 7*2**5",
+     "opts": [
+      [
+       "He is wrong, as 0 is also 0x and 0x^5, so no one power fits",
+       null
+      ],
+      [
+       "He is wrong, as no constant, not even 7, has a degree",
+       "ALG-POLY9-CST-NODEGREE"
+      ],
+      [
+       "He is wrong, as the zero polynomial has no zeroes and so no degree",
+       "ALG-POLY9-CST-HOWMANY"
+      ],
+      [
+       "He is right, as 0 can be written as 0x^0, just like 7x^0",
+       "ALG-POLY9-CST-ZEROPOLY"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "When is (a - 4)x + b a constant polynomial of degree 0?",
+     "hint": "The x term must go away, but something must be left.",
+     "check": "all((4 - 4)*x + 9 == 9 for x in range(-5, 6)) and (4 - 4)*3 + 0 == 0",
+     "opts": [
+      [
+       "When a = 4 and b = 0",
+       "ALG-POLY9-CST-ZEROPOLY"
+      ],
+      [
+       "When a = 4 and b is any number",
+       "ALG-POLY9-CST-ZEROPOLY"
+      ],
+      [
+       "Never, as its value changes when x changes",
+       "ALG-POLY9-CST-CHANGES"
+      ],
+      [
+       "When a = 4 and b is not 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "p(x) = k for every x, and p(1) + p(2) + p(3) = 12. What is p(10)?",
+     "hint": "What are p(1), p(2) and p(3)?",
+     "check": "12/3 == 4 and 4 + 4 + 4 == 12",
+     "opts": [
+      [
+       "10",
+       "ALG-POLY9-CST-CHANGES"
+      ],
+      [
+       "12",
+       "ALG-POLY9-CST-CHANGES"
+      ],
+      [
+       "4",
+       null
+      ],
+      [
+       "20",
+       "ALG-POLY9-CST-CHANGES"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "2.3a",
+   "seq": 7,
+   "facts_from": "pp. 32-33, pp. 36-37",
+   "name": "Value of a polynomial p(a) by substitution",
+   "mistakes": [
+    {
+     "code": "ALG-POLY9-VAL-NEGPOWER",
+     "short": "SE",
+     "text": "Gets the sign of a power of a negative number wrong: takes (-3)^2 as -9 or (-2)^3 as 8"
+    },
+    {
+     "code": "ALG-POLY9-VAL-COEFFIRST",
+     "short": "STEP",
+     "text": "Multiplies by the coefficient before taking the power: takes 3 × 5^2 as 15^2, instead of 3 × 25"
+    },
+    {
+     "code": "ALG-POLY9-VAL-POWERTIMES",
+     "short": "CE",
+     "text": "Takes a power as a multiplication: 5^2 as 5 × 2 or x^3 as 3x, instead of 5 × 5"
+    },
+    {
+     "code": "ALG-POLY9-VAL-PARTLY",
+     "short": "STEP",
+     "text": "Puts in the value only in part: leaves out a term, often the constant, or works with the coefficients or powers without the value of x"
+    },
+    {
+     "code": "ALG-POLY9-VAL-TERMSIGN",
+     "short": "SE",
+     "text": "Loses a minus sign when a coefficient or a minus in front meets a negative number: takes -3 × (-2) as -6 or 5 × (-3) as 15, or -(-2)^2 as +4"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "If p(x) = x^2 + 5x + 4, what is p(3)?",
+     "hint": "Put 3 in place of every x.",
+     "check": "3**2 + 5*3 + 4 == 28",
+     "opts": [
+      [
+       "13",
+       "ALG-POLY9-VAL-PARTLY"
+      ],
+      [
+       "24",
+       "ALG-POLY9-VAL-PARTLY"
+      ],
+      [
+       "28",
+       null
+      ],
+      [
+       "25",
+       "ALG-POLY9-VAL-POWERTIMES"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "If p(x) = 3x^2 - 4, what is p(5)?",
+     "hint": "Take the square first.",
+     "check": "3*5**2 - 4 == 71",
+     "opts": [
+      [
+       "26",
+       "ALG-POLY9-VAL-POWERTIMES"
+      ],
+      [
+       "75",
+       "ALG-POLY9-VAL-PARTLY"
+      ],
+      [
+       "71",
+       null
+      ],
+      [
+       "221",
+       "ALG-POLY9-VAL-COEFFIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the value of 4x^2 - 5x + 3 at x = 0?",
+     "hint": "What is 0 times any number?",
+     "check": "4*0**2 - 5*0 + 3 == 3",
+     "opts": [
+      [
+       "0",
+       "ALG-POLY9-VAL-PARTLY"
+      ],
+      [
+       "2",
+       "ALG-POLY9-VAL-PARTLY"
+      ],
+      [
+       "3",
+       null
+      ],
+      [
+       "-1",
+       "ALG-POLY9-VAL-PARTLY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "If p(x) = x^2 + 2, what is p(-3)?",
+     "hint": "(-3)^2 = (-3) × (-3)",
+     "check": "(-3)**2 + 2 == 11",
+     "opts": [
+      [
+       "-7",
+       "ALG-POLY9-VAL-NEGPOWER"
+      ],
+      [
+       "11",
+       null
+      ],
+      [
+       "-4",
+       "ALG-POLY9-VAL-POWERTIMES"
+      ],
+      [
+       "9",
+       "ALG-POLY9-VAL-PARTLY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "For p(x) = 5x^2, which working gives p(3)?",
+     "hint": "Which comes first: taking the square or multiplying by 5?",
+     "opts": [
+      [
+       "15 × 15",
+       "ALG-POLY9-VAL-COEFFIRST"
+      ],
+      [
+       "5 × 9",
+       null
+      ],
+      [
+       "5 × 6",
+       "ALG-POLY9-VAL-POWERTIMES"
+      ],
+      [
+       "5 × 2",
+       "ALG-POLY9-VAL-PARTLY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the value of 2x^2 - 3x + 1 at x = -3?",
+     "hint": "Work out the three terms one at a time.",
+     "check": "2*(-3)**2 - 3*(-3) + 1 == 28",
+     "opts": [
+      [
+       "28",
+       null
+      ],
+      [
+       "-8",
+       "ALG-POLY9-VAL-NEGPOWER"
+      ],
+      [
+       "10",
+       "ALG-POLY9-VAL-TERMSIGN"
+      ],
+      [
+       "46",
+       "ALG-POLY9-VAL-COEFFIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "If p(t) = t^3 + 5t, what is p(-2)?",
+     "hint": "(-2)^3 = (-2) × (-2) × (-2)",
+     "check": "(-2)**3 + 5*(-2) == -18",
+     "opts": [
+      [
+       "-18",
+       null
+      ],
+      [
+       "-2",
+       "ALG-POLY9-VAL-NEGPOWER"
+      ],
+      [
+       "-16",
+       "ALG-POLY9-VAL-POWERTIMES"
+      ],
+      [
+       "2",
+       "ALG-POLY9-VAL-TERMSIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the value of 8x^2 - 3 at x = 1/2?",
+     "hint": "First find the square of 1/2.",
+     "check": "8*(1/2)**2 - 3 == -1",
+     "opts": [
+      [
+       "13",
+       "ALG-POLY9-VAL-COEFFIRST"
+      ],
+      [
+       "5",
+       "ALG-POLY9-VAL-POWERTIMES"
+      ],
+      [
+       "-1",
+       null
+      ],
+      [
+       "2",
+       "ALG-POLY9-VAL-PARTLY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A ball rolls 5t^2 + 2t metres in t seconds. How far does it roll in 4 seconds?",
+     "hint": "Put t = 4 in both terms.",
+     "check": "5*4**2 + 2*4 == 88",
+     "opts": [
+      [
+       "88 m",
+       null
+      ],
+      [
+       "408 m",
+       "ALG-POLY9-VAL-COEFFIRST"
+      ],
+      [
+       "48 m",
+       "ALG-POLY9-VAL-POWERTIMES"
+      ],
+      [
+       "80 m",
+       "ALG-POLY9-VAL-PARTLY"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "p(x) = x^2 - 3x + k and p(-1) = 10. What is k?",
+     "hint": "Put x = -1 and make an equation.",
+     "check": "(-1)**2 - 3*(-1) + 6 == 10",
+     "opts": [
+      [
+       "12",
+       "ALG-POLY9-VAL-TERMSIGN"
+      ],
+      [
+       "8",
+       "ALG-POLY9-VAL-NEGPOWER"
+      ],
+      [
+       "9",
+       "ALG-POLY9-VAL-POWERTIMES"
+      ],
+      [
+       "6",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "To find p(-2) for p(x) = x^3 - x^2 + 5, Sunil writes -8 + 4 + 5 = 1. What is the best remark?",
+     "hint": "Check the three terms one at a time.",
+     "check": "(-2)**3 - (-2)**2 + 5 == -7",
+     "opts": [
+      [
+       "-x^2 should be -4, so the value is -7",
+       null
+      ],
+      [
+       "(-2)^3 should be 8, so the value is 17",
+       "ALG-POLY9-VAL-NEGPOWER"
+      ],
+      [
+       "Nothing is wrong, so the value is 1",
+       "ALG-POLY9-VAL-TERMSIGN"
+      ],
+      [
+       "(-2)^3 should be -6, so the value is 3",
+       "ALG-POLY9-VAL-POWERTIMES"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "If p(x) = 3x^2 + 5x, what is p(3) - p(-3)?",
+     "hint": "Find the two values separately.",
+     "check": "(3*9 + 15) - (3*9 - 15) == 30",
+     "opts": [
+      [
+       "0",
+       "ALG-POLY9-VAL-TERMSIGN"
+      ],
+      [
+       "84",
+       "ALG-POLY9-VAL-NEGPOWER"
+      ],
+      [
+       "30",
+       null
+      ],
+      [
+       "66",
+       "ALG-POLY9-VAL-POWERTIMES"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "2.3b",
+   "seq": 8,
+   "facts_from": "pp. 33-37",
+   "name": "Zero of a polynomial; the value-vs-zero distinction",
+   "mistakes": [
+    {
+     "code": "ALG-POLY9-ZRO-ATZERO",
+     "short": "CON",
+     "text": "Takes p(0), the value at x = 0, for a zero of the polynomial, instead of a number a for which p(a) = 0"
+    },
+    {
+     "code": "ALG-POLY9-ZRO-RESULT",
+     "short": "CON",
+     "text": "Gives the result 0 as the zero, instead of the value of x that makes the result 0"
+    },
+    {
+     "code": "ALG-POLY9-ZRO-FLIP",
+     "short": "SE",
+     "text": "Gets a sign wrong when solving p(x) = 0: says that the zeroes of (x - 1)(x + 5) are -1 and 5, instead of 1 and -5, or takes x^2 + 1 = 0 as x^2 = 1"
+    },
+    {
+     "code": "ALG-POLY9-ZRO-ONLYONE",
+     "short": "STEP",
+     "text": "Stops after finding one zero and thinks that there cannot be another, instead of testing the other values too"
+    },
+    {
+     "code": "ALG-POLY9-ZRO-SAMENUMBER",
+     "short": "CON",
+     "text": "Looks for a number that comes back unchanged, p(a) = a, instead of one that gives p(a) = 0"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is a zero of a polynomial p(x)?",
+     "hint": "Read p(a) = 0 in words.",
+     "opts": [
+      [
+       "The value of p(x) for which x is 0",
+       "ALG-POLY9-ZRO-ATZERO"
+      ],
+      [
+       "The number 0 that p(x) becomes",
+       "ALG-POLY9-ZRO-RESULT"
+      ],
+      [
+       "A value of x for which p(x) is 0",
+       null
+      ],
+      [
+       "A value of x for which p(x) is x",
+       "ALG-POLY9-ZRO-SAMENUMBER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which number is the zero of p(x) = 2x - 8?",
+     "hint": "Try each number in place of x.",
+     "check": "2*4 - 8 == 0 and 2*(-4) - 8 != 0 and 2*(-8) - 8 != 0 and 2*0 - 8 != 0",
+     "opts": [
+      [
+       "-4",
+       "ALG-POLY9-ZRO-FLIP"
+      ],
+      [
+       "-8",
+       "ALG-POLY9-ZRO-ATZERO"
+      ],
+      [
+       "0",
+       "ALG-POLY9-ZRO-RESULT"
+      ],
+      [
+       "4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "For p(x) = x^2 - 9, p(3) = 0. What does this tell you?",
+     "hint": "What did you put in place of x?",
+     "opts": [
+      [
+       "0 is a zero of p(x)",
+       "ALG-POLY9-ZRO-RESULT"
+      ],
+      [
+       "3 is a zero of p(x)",
+       null
+      ],
+      [
+       "-9 is a zero of p(x)",
+       "ALG-POLY9-ZRO-ATZERO"
+      ],
+      [
+       "3 is the only zero of p(x)",
+       "ALG-POLY9-ZRO-ONLYONE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which number is a zero of p(x) = x^2 + x - 6?",
+     "hint": "Put each number in place of x.",
+     "check": "2**2 + 2 - 6 == 0 and 3**2 + 3 - 6 != 0 and (-6)**2 - 6 - 6 != 0 and 0 - 6 != 0",
+     "opts": [
+      [
+       "3",
+       "ALG-POLY9-ZRO-FLIP"
+      ],
+      [
+       "-6",
+       "ALG-POLY9-ZRO-ATZERO"
+      ],
+      [
+       "2",
+       null
+      ],
+      [
+       "0",
+       "ALG-POLY9-ZRO-RESULT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which statement about p(x) = 2x - 1 is correct?",
+     "hint": "The value and the zero are two different things.",
+     "opts": [
+      [
+       "The value at 1/2 is 0, so the zero is 0",
+       "ALG-POLY9-ZRO-RESULT"
+      ],
+      [
+       "The value at 1 is 1, so the zero is 1",
+       "ALG-POLY9-ZRO-SAMENUMBER"
+      ],
+      [
+       "The value at 0 is -1, so the zero is -1",
+       "ALG-POLY9-ZRO-ATZERO"
+      ],
+      [
+       "The value at 1/2 is 0, so the zero is 1/2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which of the numbers -2, -1, 1 and 2 are zeroes of x^2 - 3x + 2?",
+     "hint": "Test all four numbers.",
+     "check": "[a for a in (-2, -1, 1, 2) if a*a - 3*a + 2 == 0] == [1, 2]",
+     "opts": [
+      [
+       "1 and 2",
+       null
+      ],
+      [
+       "Only 1",
+       "ALG-POLY9-ZRO-ONLYONE"
+      ],
+      [
+       "None, as 0 is not one of them",
+       "ALG-POLY9-ZRO-RESULT"
+      ],
+      [
+       "-1 and -2",
+       "ALG-POLY9-ZRO-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Which statement about the zeroes of x^2 + 1 is correct? Take only real numbers for x.",
+     "hint": "Can x^2 be less than 0?",
+     "opts": [
+      [
+       "It has no zero, as x^2 + 1 is never less than 1",
+       null
+      ],
+      [
+       "Its zero is 0, as we make x^2 + 1 equal to 0",
+       "ALG-POLY9-ZRO-RESULT"
+      ],
+      [
+       "Its zeroes are 1 and -1, as it is 0 when x^2 = 1",
+       "ALG-POLY9-ZRO-FLIP"
+      ],
+      [
+       "Its zero is 1, as its value at x = 0 is 1",
+       "ALG-POLY9-ZRO-ATZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which are all the zeroes of p(x) = x^2 - 2x?",
+     "hint": "Write it as x(x - 2).",
+     "check": "[a for a in range(-5, 6) if a*a - 2*a == 0] == [0, 2]",
+     "opts": [
+      [
+       "0 and -2",
+       "ALG-POLY9-ZRO-FLIP"
+      ],
+      [
+       "0 and 2",
+       null
+      ],
+      [
+       "2 only",
+       "ALG-POLY9-ZRO-ONLYONE"
+      ],
+      [
+       "0 only",
+       "ALG-POLY9-ZRO-ONLYONE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "For a polynomial p(x), p(0) = 7, p(3) = 3 and p(9) = 0. Which number must be a zero of p(x)?",
+     "hint": "In which of the three is the value 0?",
+     "opts": [
+      [
+       "9",
+       null
+      ],
+      [
+       "7",
+       "ALG-POLY9-ZRO-ATZERO"
+      ],
+      [
+       "3",
+       "ALG-POLY9-ZRO-SAMENUMBER"
+      ],
+      [
+       "0",
+       "ALG-POLY9-ZRO-RESULT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "3 is a zero of p(x) = x^2 + 2x - a. What is a?",
+     "hint": "What is p(3) equal to?",
+     "check": "3**2 + 2*3 - 15 == 0",
+     "opts": [
+      [
+       "3",
+       "ALG-POLY9-ZRO-FLIP"
+      ],
+      [
+       "15",
+       null
+      ],
+      [
+       "-3",
+       "ALG-POLY9-ZRO-ATZERO"
+      ],
+      [
+       "12",
+       "ALG-POLY9-ZRO-SAMENUMBER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For p(x) = x^2 - 4x + 3, Hari says, \"3 is a zero, because p(0) = 3.\" What is the best reply?",
+     "hint": "Find p(3) and compare it with p(0).",
+     "check": "3**2 - 4*3 + 3 == 0 and 1 - 4 + 3 == 0 and 0 - 0 + 3 == 3",
+     "opts": [
+      [
+       "3 is a zero, and his reason is right too",
+       "ALG-POLY9-ZRO-ATZERO"
+      ],
+      [
+       "3 is not a zero, as p(1) = 0 makes 1 the only one",
+       "ALG-POLY9-ZRO-ONLYONE"
+      ],
+      [
+       "3 is not a zero, as a zero can only be the number 0",
+       "ALG-POLY9-ZRO-RESULT"
+      ],
+      [
+       "3 is a zero, but the reason is that p(3) = 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "What is the sum of all the zeroes of p(x) = (x - 1)(x + 5)?",
+     "hint": "When is a product equal to 0?",
+     "check": "sum([a for a in range(-10, 11) if (a - 1)*(a + 5) == 0]) == -4",
+     "opts": [
+      [
+       "-4",
+       null
+      ],
+      [
+       "4",
+       "ALG-POLY9-ZRO-FLIP"
+      ],
+      [
+       "1",
+       "ALG-POLY9-ZRO-ONLYONE"
+      ],
+      [
+       "-5",
+       "ALG-POLY9-ZRO-ATZERO"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

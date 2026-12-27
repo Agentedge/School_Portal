@@ -1,0 +1,1342 @@
+{
+ "class": 9,
+ "subject": "Mathematics",
+ "chapter_no": 1,
+ "chapter_name": "Real Numbers",
+ "source": "SCERT Telangana, Mathematics Class IX, English medium, 2025-26 edition, Chapter 1 Real Numbers, pp. 17-25 (sections 1.5, 1.5.1 and 1.5.2, Surd, Examples 13 to 21, Exercise 1.4) and the summary on p. 26",
+ "block": "B - operations, rationalising, exponents and surds",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "1.6",
+   "seq": 6,
+   "facts_from": "pp. 17-19, p. 24",
+   "name": "Operations on real numbers",
+   "mistakes": [
+    {
+     "code": "NUM-REAL9-OPS-UNLIKE",
+     "short": "CON",
+     "text": "Adds the numbers under the root signs: takes √2 + √7 as √9, 5√3 + 2√7 as 7√10 or 3√2 + 2√2 as 5√4, instead of adding only the outside numbers of like roots"
+    },
+    {
+     "code": "NUM-REAL9-OPS-ALWAYSIRR",
+     "short": "CON",
+     "text": "Thinks that working with irrational numbers always gives an irrational number, instead of checking, since √3 - √3 = 0 and √2 × √8 = 4"
+    },
+    {
+     "code": "NUM-REAL9-OPS-CROSS",
+     "short": "STEP",
+     "text": "Leaves out the cross terms, or takes the middle term only once: writes (√5 + √2)^2 as 5 + 2, instead of 5 + 2√10 + 2"
+    },
+    {
+     "code": "NUM-REAL9-OPS-OUTSIDE",
+     "short": "CE",
+     "text": "Mixes up the rules for adding and multiplying roots: multiplies the outside numbers in a sum, adds numbers in a product, swaps a sum with a product, or takes √3 × √3 as √3 or 9 instead of 3"
+    },
+    {
+     "code": "NUM-REAL9-OPS-SIGN",
+     "short": "SE",
+     "text": "Slips on a sign: adds where it should subtract, or the other way, or changes the sign of only one term when a bracket is subtracted"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find 3√2 + 2√2.",
+     "hint": "Both terms have the same root.",
+     "check": "isclose(3*sqrt(2) + 2*sqrt(2), 5*sqrt(2))",
+     "opts": [
+      [
+       "5√2",
+       null
+      ],
+      [
+       "5√4",
+       "NUM-REAL9-OPS-UNLIKE"
+      ],
+      [
+       "6√2",
+       "NUM-REAL9-OPS-OUTSIDE"
+      ],
+      [
+       "√2",
+       "NUM-REAL9-OPS-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Multiply 6√3 by 13√3.",
+     "hint": "Multiply the outside numbers, and then the roots.",
+     "check": "isclose(6*sqrt(3)*13*sqrt(3), 234)",
+     "opts": [
+      [
+       "78√3",
+       "NUM-REAL9-OPS-OUTSIDE"
+      ],
+      [
+       "234",
+       null
+      ],
+      [
+       "57",
+       "NUM-REAL9-OPS-OUTSIDE"
+      ],
+      [
+       "702",
+       "NUM-REAL9-OPS-OUTSIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find (√5 + √2)(√5 - √2).",
+     "hint": "Use (a + b)(a - b) = a^2 - b^2.",
+     "check": "isclose((sqrt(5)+sqrt(2))*(sqrt(5)-sqrt(2)), 3)",
+     "opts": [
+      [
+       "7",
+       "NUM-REAL9-OPS-SIGN"
+      ],
+      [
+       "-3",
+       "NUM-REAL9-OPS-SIGN"
+      ],
+      [
+       "3",
+       null
+      ],
+      [
+       "21",
+       "NUM-REAL9-OPS-OUTSIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Can the sum of two irrational numbers be rational?",
+     "hint": "Try a number and the same number with a minus sign.",
+     "opts": [
+      [
+       "Yes, for example √2 + √7 = √9 = 3",
+       "NUM-REAL9-OPS-UNLIKE"
+      ],
+      [
+       "No, the sum is always irrational",
+       "NUM-REAL9-OPS-ALWAYSIRR"
+      ],
+      [
+       "Yes, for example √5 + √5 = 0",
+       "NUM-REAL9-OPS-SIGN"
+      ],
+      [
+       "Yes, for example √3 + (-√3) = 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these numbers is irrational?",
+     "hint": "Work out the other three.",
+     "opts": [
+      [
+       "√2 × √2",
+       "NUM-REAL9-OPS-ALWAYSIRR"
+      ],
+      [
+       "√7 ÷ √7",
+       "NUM-REAL9-OPS-ALWAYSIRR"
+      ],
+      [
+       "21 + √3",
+       null
+      ],
+      [
+       "√5 - √5",
+       "NUM-REAL9-OPS-ALWAYSIRR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find (√5 + √2)^2.",
+     "hint": "Use a^2 + 2ab + b^2.",
+     "check": "isclose((sqrt(5)+sqrt(2))**2, 7 + 2*sqrt(10))",
+     "opts": [
+      [
+       "7",
+       "NUM-REAL9-OPS-CROSS"
+      ],
+      [
+       "7 + √10",
+       "NUM-REAL9-OPS-CROSS"
+      ],
+      [
+       "7 + 2√10",
+       null
+      ],
+      [
+       "29 + 2√10",
+       "NUM-REAL9-OPS-OUTSIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Subtract 5√3 + 7√5 from 3√5 - 7√3.",
+     "hint": "Write 3√5 - 7√3 first, and then open the bracket.",
+     "check": "isclose((3*sqrt(5)-7*sqrt(3)) - (5*sqrt(3)+7*sqrt(5)), -4*sqrt(5)-12*sqrt(3))",
+     "opts": [
+      [
+       "-4√5 - 12√3",
+       null
+      ],
+      [
+       "10√5 - 12√3",
+       "NUM-REAL9-OPS-SIGN"
+      ],
+      [
+       "4√5 + 12√3",
+       "NUM-REAL9-OPS-SIGN"
+      ],
+      [
+       "-16√8",
+       "NUM-REAL9-OPS-UNLIKE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Simplify (3 + √3)(2 + √2).",
+     "hint": "Multiply each term of one bracket by each term of the other.",
+     "check": "isclose((3+sqrt(3))*(2+sqrt(2)), 6 + 3*sqrt(2) + 2*sqrt(3) + sqrt(6))",
+     "opts": [
+      [
+       "6 + √6",
+       "NUM-REAL9-OPS-CROSS"
+      ],
+      [
+       "6 + 5√5 + √6",
+       "NUM-REAL9-OPS-UNLIKE"
+      ],
+      [
+       "6 + 3√2 + 2√3 + √6",
+       null
+      ],
+      [
+       "6 + 3√2 + 2√3 + √5",
+       "NUM-REAL9-OPS-OUTSIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Hasith says that 5√3 + 2√7 = 7√10. What is the best reply?",
+     "hint": "Are √3 and √7 like roots?",
+     "opts": [
+      [
+       "It is wrong: √3 and √7 cannot be joined into one root",
+       null
+      ],
+      [
+       "It is wrong: 5 × 2 is 10 and 3 × 7 is 21, so it is 10√21",
+       "NUM-REAL9-OPS-OUTSIDE"
+      ],
+      [
+       "It is right: 5 + 2 is 7, and 3 + 7 is 10",
+       "NUM-REAL9-OPS-UNLIKE"
+      ],
+      [
+       "It is right: 3√2 + 2√2 = 5√2 is worked in the same way",
+       "NUM-REAL9-OPS-UNLIKE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Write 5√2 + √8 as a single term.",
+     "hint": "Write √8 as a number times √2.",
+     "check": "isclose(5*sqrt(2) + sqrt(8), 7*sqrt(2))",
+     "opts": [
+      [
+       "6√10",
+       "NUM-REAL9-OPS-UNLIKE"
+      ],
+      [
+       "10√2",
+       "NUM-REAL9-OPS-OUTSIDE"
+      ],
+      [
+       "7√2",
+       null
+      ],
+      [
+       "3√2",
+       "NUM-REAL9-OPS-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Which positive number has the square 5 + 2√6?",
+     "hint": "Find two numbers with the sum 5 and the product 6.",
+     "check": "isclose((sqrt(3)+sqrt(2))**2, 5 + 2*sqrt(6))",
+     "opts": [
+      [
+       "√3 - √2",
+       "NUM-REAL9-OPS-SIGN"
+      ],
+      [
+       "√5 + 1",
+       "NUM-REAL9-OPS-OUTSIDE"
+      ],
+      [
+       "√3 + √2",
+       null
+      ],
+      [
+       "√5",
+       "NUM-REAL9-OPS-UNLIKE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ganga says, \"The product of two irrational numbers is always irrational.\" Which reply is correct?",
+     "hint": "Look for two roots whose product is the root of a perfect square.",
+     "check": "isclose(sqrt(2)*sqrt(8), 4)",
+     "opts": [
+      [
+       "She is wrong, because √2 × √8 = √16 = 4",
+       null
+      ],
+      [
+       "She is wrong, because √2 × √7 = √9 = 3",
+       "NUM-REAL9-OPS-UNLIKE"
+      ],
+      [
+       "She is wrong, because (√5 + √2)^2 = 5 + 2 = 7",
+       "NUM-REAL9-OPS-CROSS"
+      ],
+      [
+       "She is right, because √2 × √3 = √6",
+       "NUM-REAL9-OPS-ALWAYSIRR"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "1.7",
+   "seq": 7,
+   "facts_from": "pp. 20-21, p. 25",
+   "name": "Rationalising the denominator",
+   "mistakes": [
+    {
+     "code": "NUM-REAL9-RAT-ONLYONE",
+     "short": "STEP",
+     "text": "Multiplies only the denominator or only the numerator by the rationalising factor, so the value of the fraction changes, instead of multiplying both"
+    },
+    {
+     "code": "NUM-REAL9-RAT-FACTOR",
+     "short": "CON",
+     "text": "Picks a factor that does not remove the root: the same sum again, only the root part of it, or a root that merely divides the number, instead of the one that makes the product rational"
+    },
+    {
+     "code": "NUM-REAL9-RAT-BOTTOM",
+     "short": "CE",
+     "text": "Works out the new denominator wrongly: takes √2 × √2 as 4, takes (a + b)(a - b) as a^2 + b^2 or as b^2 - a^2, or forgets to square a part"
+    },
+    {
+     "code": "NUM-REAL9-RAT-BREAK",
+     "short": "CON",
+     "text": "Breaks a fraction at the plus or minus sign in the denominator: takes 1/(a + b) as 1/a + 1/b, or cancels term by term, instead of treating the denominator as one number"
+    },
+    {
+     "code": "NUM-REAL9-RAT-DROP",
+     "short": "CE",
+     "text": "Finishes the division wrongly: leaves out the new denominator, or divides only one term of the numerator by it"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Rationalise the denominator of 1/√2.",
+     "hint": "Multiply the numerator and the denominator by √2.",
+     "check": "isclose(1/sqrt(2), sqrt(2)/2)",
+     "opts": [
+      [
+       "√2",
+       "NUM-REAL9-RAT-DROP"
+      ],
+      [
+       "1/2",
+       "NUM-REAL9-RAT-ONLYONE"
+      ],
+      [
+       "√2/4",
+       "NUM-REAL9-RAT-BOTTOM"
+      ],
+      [
+       "√2/2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these is a rationalising factor of 4 + √5?",
+     "hint": "The product must have no root left in it.",
+     "check": "isclose((4+sqrt(5))*(4-sqrt(5)), 11) and (4+sqrt(5))**2 > 38.8 and (4+sqrt(5))**2 < 38.9",
+     "opts": [
+      [
+       "-√5",
+       "NUM-REAL9-RAT-FACTOR"
+      ],
+      [
+       "4 - √5",
+       null
+      ],
+      [
+       "4 + √5",
+       "NUM-REAL9-RAT-FACTOR"
+      ],
+      [
+       "√5",
+       "NUM-REAL9-RAT-FACTOR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these is a rationalising factor of √18?",
+     "hint": "18 times the number under the other root must be a perfect square.",
+     "check": "isclose(sqrt(18)*sqrt(2), 6) and 7**2 < 18*3 < 8**2 and 10**2 < 18*6 < 11**2 and 12**2 < 18*9 < 13**2",
+     "opts": [
+      [
+       "√6",
+       "NUM-REAL9-RAT-FACTOR"
+      ],
+      [
+       "√2",
+       null
+      ],
+      [
+       "√9",
+       "NUM-REAL9-RAT-FACTOR"
+      ],
+      [
+       "√3",
+       "NUM-REAL9-RAT-FACTOR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Rationalise the denominator of 6/√3 and simplify.",
+     "hint": "√3 × √3 = 3.",
+     "check": "isclose(6/sqrt(3), 2*sqrt(3))",
+     "opts": [
+      [
+       "2√3",
+       null
+      ],
+      [
+       "2",
+       "NUM-REAL9-RAT-ONLYONE"
+      ],
+      [
+       "6√3",
+       "NUM-REAL9-RAT-DROP"
+      ],
+      [
+       "(2√3)/3",
+       "NUM-REAL9-RAT-BOTTOM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "By which fraction do you multiply 1/(√7 - √6) to rationalise its denominator?",
+     "hint": "The fraction you use must be equal to 1.",
+     "opts": [
+      [
+       "(√7 - √6)/(√7 - √6)",
+       "NUM-REAL9-RAT-FACTOR"
+      ],
+      [
+       "(√7 + √6)/(√7 + √6)",
+       null
+      ],
+      [
+       "1/(√7 + √6)",
+       "NUM-REAL9-RAT-ONLYONE"
+      ],
+      [
+       "(√7 + √6)/1",
+       "NUM-REAL9-RAT-ONLYONE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Rationalise the denominator of 1/(4 + √5).",
+     "hint": "(4 + √5)(4 - √5) = 4^2 - (√5)^2.",
+     "check": "isclose(1/(4+sqrt(5)), (4-sqrt(5))/11)",
+     "opts": [
+      [
+       "(4 - √5)/21",
+       "NUM-REAL9-RAT-BOTTOM"
+      ],
+      [
+       "1/4 + √5/5",
+       "NUM-REAL9-RAT-BREAK"
+      ],
+      [
+       "1/11",
+       "NUM-REAL9-RAT-ONLYONE"
+      ],
+      [
+       "(4 - √5)/11",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Simplify 1/(7 + 4√3) by rationalising the denominator.",
+     "hint": "The square of 4√3 is 16 × 3.",
+     "check": "isclose(1/(7+4*sqrt(3)), 7-4*sqrt(3))",
+     "opts": [
+      [
+       "1",
+       "NUM-REAL9-RAT-ONLYONE"
+      ],
+      [
+       "(7 - 4√3)/37",
+       "NUM-REAL9-RAT-BOTTOM"
+      ],
+      [
+       "1/7 + √3/12",
+       "NUM-REAL9-RAT-BREAK"
+      ],
+      [
+       "7 - 4√3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Simplify (√3 + √2)/(√3 - √2) by rationalising the denominator.",
+     "hint": "The numerator becomes (√3 + √2)^2.",
+     "check": "isclose((sqrt(3)+sqrt(2))/(sqrt(3)-sqrt(2)), 5+2*sqrt(6))",
+     "opts": [
+      [
+       "5 + 2√6",
+       null
+      ],
+      [
+       "(5 + 2√6)/5",
+       "NUM-REAL9-RAT-BOTTOM"
+      ],
+      [
+       "√3 + √2",
+       "NUM-REAL9-RAT-ONLYONE"
+      ],
+      [
+       "0",
+       "NUM-REAL9-RAT-BREAK"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Sai multiplies the numerator and the denominator of 1/(3 - √2) by 3 + √2 and gets (3 + √2)/(9 + 2) = (3 + √2)/11. What should he change?",
+     "hint": "Work out (3 - √2)(3 + √2) again.",
+     "check": "isclose(1/(3-sqrt(2)), (3+sqrt(2))/7)",
+     "opts": [
+      [
+       "The factor, which should be 3 - √2",
+       "NUM-REAL9-RAT-FACTOR"
+      ],
+      [
+       "The numerator, which should stay 1",
+       "NUM-REAL9-RAT-ONLYONE"
+      ],
+      [
+       "Nothing, as the denominator is 9 + 2 = 11",
+       "NUM-REAL9-RAT-BOTTOM"
+      ],
+      [
+       "The denominator, which should be 9 - 2 = 7",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "If x = 5 + 2√6, what is x + 1/x?",
+     "hint": "Rationalise 1/x first.",
+     "check": "isclose(5+2*sqrt(6) + 1/(5+2*sqrt(6)), 10)",
+     "opts": [
+      [
+       "6 + 2√6",
+       "NUM-REAL9-RAT-ONLYONE"
+      ],
+      [
+       "10 + 4√6",
+       "NUM-REAL9-RAT-FACTOR"
+      ],
+      [
+       "10",
+       null
+      ],
+      [
+       "4√6",
+       "NUM-REAL9-RAT-BOTTOM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Simplify 1/(√2 + 1) + 1/(√3 + √2).",
+     "hint": "Rationalise each fraction, and then add.",
+     "check": "isclose(1/(sqrt(2)+1) + 1/(sqrt(3)+sqrt(2)), sqrt(3)-1)",
+     "opts": [
+      [
+       "√3 - 1",
+       null
+      ],
+      [
+       "2",
+       "NUM-REAL9-RAT-ONLYONE"
+      ],
+      [
+       "1 + 2√2 + √3",
+       "NUM-REAL9-RAT-FACTOR"
+      ],
+      [
+       "1 - √3",
+       "NUM-REAL9-RAT-BOTTOM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "The area of a rectangle is 8 square cm and its breadth is (√7 - √3) cm. What is its length?",
+     "hint": "Length = area ÷ breadth.",
+     "check": "isclose(8/(sqrt(7)-sqrt(3)), 2*sqrt(7)+2*sqrt(3))",
+     "opts": [
+      [
+       "(2√7 + 8√3) cm",
+       "NUM-REAL9-RAT-DROP"
+      ],
+      [
+       "2 cm",
+       "NUM-REAL9-RAT-ONLYONE"
+      ],
+      [
+       "(4√7 + 4√3)/5 cm",
+       "NUM-REAL9-RAT-BOTTOM"
+      ],
+      [
+       "(2√7 + 2√3) cm",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "1.8",
+   "seq": 8,
+   "facts_from": "pp. 22-23, p. 25",
+   "name": "Laws of exponents for real numbers",
+   "mistakes": [
+    {
+     "code": "NUM-REAL9-EXP-ADDMULT",
+     "short": "CON",
+     "text": "Mixes up the laws: multiplies the exponents when powers are multiplied, adds them for a power of a power, or adds or divides them when powers are divided"
+    },
+    {
+     "code": "NUM-REAL9-EXP-TIMES",
+     "short": "CE",
+     "text": "Multiplies the base by the exponent, or divides it, as if a power were a plain product: takes 64^(1/2) as 32, or 2^3 as 6"
+    },
+    {
+     "code": "NUM-REAL9-EXP-MINUS",
+     "short": "SE",
+     "text": "Goes wrong with a minus sign in the exponent: makes the answer negative, leaves the minus out, or reads 1/3 in the exponent as -3, instead of taking a^(-n) as 1/a^n"
+    },
+    {
+     "code": "NUM-REAL9-EXP-ROOTPOWER",
+     "short": "NOT",
+     "text": "Mixes up the two parts of a fractional exponent: reads 1/n as the power n, swaps the root and the power, or uses only one of them"
+    },
+    {
+     "code": "NUM-REAL9-EXP-BASES",
+     "short": "CON",
+     "text": "Handles the bases wrongly: multiplies, divides or adds the bases when it should keep them, or adds the exponents when only the bases should be multiplied"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the value of 49^(1/2).",
+     "hint": "An exponent of 1/2 means the square root.",
+     "check": "7**2 == 49",
+     "opts": [
+      [
+       "24.5",
+       "NUM-REAL9-EXP-TIMES"
+      ],
+      [
+       "7",
+       null
+      ],
+      [
+       "98",
+       "NUM-REAL9-EXP-TIMES"
+      ],
+      [
+       "2401",
+       "NUM-REAL9-EXP-ROOTPOWER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Simplify 2^(2/3) × 2^(1/3).",
+     "hint": "The bases are the same.",
+     "check": "isclose(2**(2/3) * 2**(1/3), 2)",
+     "opts": [
+      [
+       "2^(2/9)",
+       "NUM-REAL9-EXP-ADDMULT"
+      ],
+      [
+       "4",
+       "NUM-REAL9-EXP-BASES"
+      ],
+      [
+       "8/9",
+       "NUM-REAL9-EXP-TIMES"
+      ],
+      [
+       "2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Simplify (2^3)^7.",
+     "hint": "It is 2^3 multiplied by itself, seven factors in all.",
+     "check": "(2**3)**7 == 2**21",
+     "opts": [
+      [
+       "2^10",
+       "NUM-REAL9-EXP-ADDMULT"
+      ],
+      [
+       "2^21",
+       null
+      ],
+      [
+       "6^7",
+       "NUM-REAL9-EXP-TIMES"
+      ],
+      [
+       "2^(3/7)",
+       "NUM-REAL9-EXP-ADDMULT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the value of 2^(-3).",
+     "hint": "A negative exponent means 1 over the power.",
+     "check": "2**(-3) == 1/8",
+     "opts": [
+      [
+       "-8",
+       "NUM-REAL9-EXP-MINUS"
+      ],
+      [
+       "1/8",
+       null
+      ],
+      [
+       "8",
+       "NUM-REAL9-EXP-MINUS"
+      ],
+      [
+       "-6",
+       "NUM-REAL9-EXP-TIMES"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "How is the cube root of 8 written with an exponent?",
+     "hint": "The cube of the answer must give back 8.",
+     "opts": [
+      [
+       "8^3",
+       "NUM-REAL9-EXP-ROOTPOWER"
+      ],
+      [
+       "8^(1/3)",
+       null
+      ],
+      [
+       "8^(-3)",
+       "NUM-REAL9-EXP-MINUS"
+      ],
+      [
+       "8 × 1/3",
+       "NUM-REAL9-EXP-TIMES"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the value of 64^(2/3).",
+     "hint": "Take the cube root first.",
+     "check": "4**3 == 64 and 4**2 == 16",
+     "opts": [
+      [
+       "512",
+       "NUM-REAL9-EXP-ROOTPOWER"
+      ],
+      [
+       "4",
+       "NUM-REAL9-EXP-ROOTPOWER"
+      ],
+      [
+       "128/3",
+       "NUM-REAL9-EXP-TIMES"
+      ],
+      [
+       "16",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Simplify 3^(1/5) ÷ 3^(1/3).",
+     "hint": "Subtract the exponents.",
+     "check": "isclose(3**(1/5) / 3**(1/3), 3**(-2/15))",
+     "opts": [
+      [
+       "3^(-2/15)",
+       null
+      ],
+      [
+       "3^(2/15)",
+       "NUM-REAL9-EXP-MINUS"
+      ],
+      [
+       "3^(3/5)",
+       "NUM-REAL9-EXP-ADDMULT"
+      ],
+      [
+       "1^(-2/15)",
+       "NUM-REAL9-EXP-BASES"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Simplify 7^(1/17) × 11^(1/17).",
+     "hint": "The exponents are the same, but the bases are different.",
+     "check": "isclose(7**(1/17) * 11**(1/17), 77**(1/17))",
+     "opts": [
+      [
+       "77^(2/17)",
+       "NUM-REAL9-EXP-BASES"
+      ],
+      [
+       "77^(1/17)",
+       null
+      ],
+      [
+       "77^(1/289)",
+       "NUM-REAL9-EXP-ADDMULT"
+      ],
+      [
+       "18^(1/17)",
+       "NUM-REAL9-EXP-BASES"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which of these is equal to 1?",
+     "hint": "Find the total exponent each time.",
+     "check": "7**3 * 7**(-3) == 1 and (7**1)**(-1) != 1 and 7**3 / 7**(-3) != 1 and 2**(1/2) != 1",
+     "opts": [
+      [
+       "2^(1/2)",
+       "NUM-REAL9-EXP-TIMES"
+      ],
+      [
+       "7^3 × 7^(-3)",
+       null
+      ],
+      [
+       "7^3 ÷ 7^(-3)",
+       "NUM-REAL9-EXP-ADDMULT"
+      ],
+      [
+       "(7^1)^(-1)",
+       "NUM-REAL9-EXP-ADDMULT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "If 2^x = 8√2, what is x?",
+     "hint": "Write 8 and √2 as powers of 2.",
+     "check": "isclose(2**(7/2), 8*sqrt(2))",
+     "opts": [
+      [
+       "7/2",
+       null
+      ],
+      [
+       "3/2",
+       "NUM-REAL9-EXP-ADDMULT"
+      ],
+      [
+       "5",
+       "NUM-REAL9-EXP-ROOTPOWER"
+      ],
+      [
+       "4√2",
+       "NUM-REAL9-EXP-TIMES"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Find the value of (64/125)^(-2/3).",
+     "hint": "Turn the fraction over to make the exponent positive.",
+     "check": "isclose((64/125)**(-2/3), 25/16)",
+     "opts": [
+      [
+       "16/25",
+       "NUM-REAL9-EXP-MINUS"
+      ],
+      [
+       "-16/25",
+       "NUM-REAL9-EXP-MINUS"
+      ],
+      [
+       "25/16",
+       null
+      ],
+      [
+       "5/4",
+       "NUM-REAL9-EXP-ROOTPOWER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Meera simplifies 8^(2/3) × 8^(1/3). Step 1: 64^(2/3 + 1/3). Step 2: 64^1. Step 3: 64. Which statement is correct?",
+     "hint": "Find the value of each power and multiply.",
+     "check": "isclose(8**(2/3) * 8**(1/3), 8)",
+     "opts": [
+      [
+       "Step 1 is wrong, as it should have 2/3 × 1/3",
+       "NUM-REAL9-EXP-ADDMULT"
+      ],
+      [
+       "Step 1 is wrong, as 8^(2/3) is only the cube root of 8",
+       "NUM-REAL9-EXP-ROOTPOWER"
+      ],
+      [
+       "No step is wrong, as 8 × 8 is 64",
+       "NUM-REAL9-EXP-BASES"
+      ],
+      [
+       "Step 1 is wrong, as the base should stay 8",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "1.9",
+   "seq": 9,
+   "facts_from": "pp. 24-25",
+   "name": "Surds",
+   "mistakes": [
+    {
+     "code": "NUM-REAL9-SRD-ANYROOT",
+     "short": "CON",
+     "text": "Calls every number with a root sign a surd, without checking whether the root comes out exactly, as in √16 = 4, the cube root of 64 = 4 or √(9/16) = 3/4"
+    },
+    {
+     "code": "NUM-REAL9-SRD-ORDER",
+     "short": "NOT",
+     "text": "Mixes up the order of the root with the number under it or with a power, or treats every surd as a square root"
+    },
+    {
+     "code": "NUM-REAL9-SRD-ALLIRR",
+     "short": "CON",
+     "text": "Takes \"surd\" as just another name for \"irrational number\", and so calls π a surd, instead of asking for a root of a positive rational number"
+    },
+    {
+     "code": "NUM-REAL9-SRD-NESTED",
+     "short": "STEP",
+     "text": "For a root of a root, adds the two orders or keeps only one of them, instead of multiplying them"
+    },
+    {
+     "code": "NUM-REAL9-SRD-SQUARETEST",
+     "short": "CE",
+     "text": "Tests for a perfect square whatever the order is: says that the cube root of 9 is not a surd because 9 = 3^2, instead of testing for a perfect cube"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "The cube root of 9 is a surd. What is its order?",
+     "hint": "The order tells which root is taken.",
+     "opts": [
+      [
+       "3",
+       null
+      ],
+      [
+       "9",
+       "NUM-REAL9-SRD-ORDER"
+      ],
+      [
+       "2",
+       "NUM-REAL9-SRD-ORDER"
+      ],
+      [
+       "1/3",
+       "NUM-REAL9-SRD-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these numbers is a surd?",
+     "hint": "A surd is a root that does not come out exactly.",
+     "check": "2**2 < 7 < 3**2 and 4**2 == 16 and 4**3 == 64",
+     "opts": [
+      [
+       "π",
+       "NUM-REAL9-SRD-ALLIRR"
+      ],
+      [
+       "√16",
+       "NUM-REAL9-SRD-ANYROOT"
+      ],
+      [
+       "√7",
+       null
+      ],
+      [
+       "The cube root of 64",
+       "NUM-REAL9-SRD-ANYROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "How is the fifth root of 20 written with an exponent?",
+     "hint": "The order goes into the exponent as 1/n.",
+     "opts": [
+      [
+       "5^(1/20)",
+       "NUM-REAL9-SRD-ORDER"
+      ],
+      [
+       "20^(1/5)",
+       null
+      ],
+      [
+       "20^5",
+       "NUM-REAL9-SRD-ORDER"
+      ],
+      [
+       "20^(1/2)",
+       "NUM-REAL9-SRD-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why is the cube root of 8 not a surd?",
+     "hint": "Find a number whose cube is 8.",
+     "opts": [
+      [
+       "Because 8 is not a perfect square",
+       "NUM-REAL9-SRD-SQUARETEST"
+      ],
+      [
+       "Because only square roots are surds",
+       "NUM-REAL9-SRD-ORDER"
+      ],
+      [
+       "Because 8 is the cube of 2",
+       null
+      ],
+      [
+       "Because 8 is greater than the order 3",
+       "NUM-REAL9-SRD-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "\"Every irrational number is a surd.\" Is this true?",
+     "hint": "Think about π.",
+     "opts": [
+      [
+       "No, as π is irrational but is not a surd",
+       null
+      ],
+      [
+       "No, as the cube root of 5 is irrational but is not a surd",
+       "NUM-REAL9-SRD-ORDER"
+      ],
+      [
+       "No, as √16 is a surd but is not irrational",
+       "NUM-REAL9-SRD-ANYROOT"
+      ],
+      [
+       "Yes, as surd means irrational number",
+       "NUM-REAL9-SRD-ALLIRR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which of these is not a surd?",
+     "hint": "Test each number against the right power.",
+     "check": "3**3 == 27 and all(k**3 != 9 and k**3 != 5 and k**4 != 9 for k in range(1, 10))",
+     "opts": [
+      [
+       "The cube root of 27",
+       null
+      ],
+      [
+       "The fourth root of 9",
+       "NUM-REAL9-SRD-SQUARETEST"
+      ],
+      [
+       "The cube root of 5",
+       "NUM-REAL9-SRD-ORDER"
+      ],
+      [
+       "The cube root of 9",
+       "NUM-REAL9-SRD-SQUARETEST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The cube root of √2 can be written as a single root. Which one?",
+     "hint": "(2^(1/2))^(1/3)",
+     "check": "isclose((2**(1/2))**(1/3), 2**(1/6))",
+     "opts": [
+      [
+       "The fifth root of 2",
+       "NUM-REAL9-SRD-NESTED"
+      ],
+      [
+       "The cube root of 4",
+       "NUM-REAL9-SRD-ORDER"
+      ],
+      [
+       "The cube root of 2",
+       "NUM-REAL9-SRD-NESTED"
+      ],
+      [
+       "The sixth root of 2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Look at √4, √5, the cube root of 4, the cube root of 8, and π. Which of them are surds?",
+     "hint": "Test squares for the square roots and cubes for the cube roots.",
+     "check": "2*2 == 4 and 2**3 == 8 and 2**2 < 5 < 3**2 and 1**3 < 4 < 2**3",
+     "opts": [
+      [
+       "√5 and the cube root of 8",
+       "NUM-REAL9-SRD-SQUARETEST"
+      ],
+      [
+       "√5 only",
+       "NUM-REAL9-SRD-ORDER"
+      ],
+      [
+       "√5 and the cube root of 4",
+       null
+      ],
+      [
+       "√5, the cube root of 4, and π",
+       "NUM-REAL9-SRD-ALLIRR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For which of these values of n is the nth root of 64 a surd?",
+     "hint": "Is 64 a perfect nth power?",
+     "check": "8**2 == 64 and 4**3 == 64 and 2**6 == 64 and all(k**4 != 64 for k in range(1, 9))",
+     "opts": [
+      [
+       "n = 6",
+       "NUM-REAL9-SRD-ANYROOT"
+      ],
+      [
+       "n = 2",
+       "NUM-REAL9-SRD-ANYROOT"
+      ],
+      [
+       "n = 4",
+       null
+      ],
+      [
+       "n = 3",
+       "NUM-REAL9-SRD-ANYROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The cube root of √a is not a surd. Which of these can a be?",
+     "hint": "Turn the two roots into one root first.",
+     "check": "2**6 == 64 and all(k**6 != 32 and k**6 != 27 for k in range(1, 5))",
+     "opts": [
+      [
+       "32",
+       "NUM-REAL9-SRD-NESTED"
+      ],
+      [
+       "No number, as any root is a surd",
+       "NUM-REAL9-SRD-ANYROOT"
+      ],
+      [
+       "27",
+       "NUM-REAL9-SRD-NESTED"
+      ],
+      [
+       "64",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Only one of these four roots is a surd. Which one is it?",
+     "hint": "Write each decimal as a fraction.",
+     "check": "isclose(0.2**2, 0.04) and (3/4)**2 == 9/16 and isclose(0.2**3, 0.008) and all(5*p*p != 2*q*q for p in range(1, 60) for q in range(1, 60))",
+     "opts": [
+      [
+       "The cube root of 0.008",
+       "NUM-REAL9-SRD-ANYROOT"
+      ],
+      [
+       "√0.4",
+       null
+      ],
+      [
+       "√(9/16)",
+       "NUM-REAL9-SRD-ANYROOT"
+      ],
+      [
+       "√0.04",
+       "NUM-REAL9-SRD-ANYROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "x is a positive number and x^3 = 16. Which statement about x is true?",
+     "hint": "Which root of 16 is x?",
+     "check": "2**3 < 16 < 3**3 and 4**2 == 16",
+     "opts": [
+      [
+       "x is not a surd, as 16 is a perfect square",
+       "NUM-REAL9-SRD-SQUARETEST"
+      ],
+      [
+       "x is a surd of order 2",
+       "NUM-REAL9-SRD-ORDER"
+      ],
+      [
+       "x is a surd of order 16",
+       "NUM-REAL9-SRD-ORDER"
+      ],
+      [
+       "x is a surd of order 3",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

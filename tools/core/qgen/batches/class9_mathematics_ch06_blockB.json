@@ -1,0 +1,995 @@
+{
+ "class": 9,
+ "subject": "Mathematics",
+ "chapter_no": 6,
+ "chapter_name": "Linear Equations in Two variables",
+ "source": "SCERT Telangana, Mathematics Class IX, English medium, 2025-26 edition, Chapter 6 Linear Equations in Two Variables, pp. 138-147 (Exercise 6.3 questions 7 to 10, Example 12, Exercise 6.4, section 6.5, Exercise 6.5) and the summary on p. 147",
+ "block": "B - graphs in real life, lines parallel to the axes, the axes themselves",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "6.5",
+   "seq": 5,
+   "facts_from": "pp. 138-143",
+   "name": "Solving real-life problems using graphs",
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ9-REAL-NOFIX",
+     "short": "CE",
+     "text": "Leaves out the fixed charge or the starting amount and uses only the rate, instead of adding both parts"
+    },
+    {
+     "code": "ALG-LINEQ9-REAL-FIRST",
+     "short": "CON",
+     "text": "Charges the first units twice: uses the rate for every unit, even those the fixed charge already covers, instead of only for the units after them"
+    },
+    {
+     "code": "ALG-LINEQ9-REAL-PART",
+     "short": "CON",
+     "text": "Takes a percentage or a ratio of the wrong total: treats 25% of all as 25% of the other part, instead of 25% of the two parts together"
+    },
+    {
+     "code": "ALG-LINEQ9-REAL-AXIS",
+     "short": "STEP",
+     "text": "Reads the graph from the wrong axis: takes the given number as the other quantity, or gives x when y is asked, instead of starting on the right axis"
+    },
+    {
+     "code": "ALG-LINEQ9-REAL-ONCE",
+     "short": "CON",
+     "text": "Uses the rate only once, or just adds or subtracts it, instead of multiplying the rate by the number of units"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A car goes at a steady 60 km per hour. Its graph is y = 60x, where x is hours and y is km. How far does it go in 2.5 hours?",
+     "hint": "Go along the X-axis to 2.5 and then up to the line.",
+     "check": "60*2.5 == 150",
+     "opts": [
+      [
+       "60 km",
+       "ALG-LINEQ9-REAL-ONCE"
+      ],
+      [
+       "62.5 km",
+       "ALG-LINEQ9-REAL-ONCE"
+      ],
+      [
+       "2.5 km",
+       "ALG-LINEQ9-REAL-AXIS"
+      ],
+      [
+       "150 km",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Parking costs ₹50 for the first 2 hours in all, and ₹15 for each hour after that. What is the charge for 6 hours?",
+     "hint": "How many hours come after the first 2?",
+     "check": "50 + 15*(6 - 2) == 110",
+     "opts": [
+      [
+       "₹110",
+       null
+      ],
+      [
+       "₹60",
+       "ALG-LINEQ9-REAL-NOFIX"
+      ],
+      [
+       "₹65",
+       "ALG-LINEQ9-REAL-ONCE"
+      ],
+      [
+       "₹140",
+       "ALG-LINEQ9-REAL-FIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Rupa's father was 25 years old when she was born. Rupa's age is x, her father's age is y, and y = x + 25. Where does the graph meet the Y-axis, and what does it mean?",
+     "hint": "On the Y-axis x is 0.",
+     "opts": [
+      [
+       "At (0, 1): her father grows older by 1 year each year",
+       "ALG-LINEQ9-REAL-NOFIX"
+      ],
+      [
+       "At (0, 0): she and her father both start from age 0",
+       "ALG-LINEQ9-REAL-NOFIX"
+      ],
+      [
+       "At (0, 25): her father was 25 when she was born",
+       null
+      ],
+      [
+       "At (25, 0): she was 25 when her father was born",
+       "ALG-LINEQ9-REAL-AXIS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "25% of the students in a school are girls. The graph of girls (x) and boys (y) is a straight line. If there are 15 girls, how many boys are there?",
+     "hint": "If 25% are girls, what per cent are boys?",
+     "check": "15*100/25 - 15 == 45",
+     "opts": [
+      [
+       "60",
+       "ALG-LINEQ9-REAL-PART"
+      ],
+      [
+       "5",
+       "ALG-LINEQ9-REAL-AXIS"
+      ],
+      [
+       "45",
+       null
+      ],
+      [
+       "40",
+       "ALG-LINEQ9-REAL-ONCE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "F = (9/5)C + 32 changes Celsius (C) to Fahrenheit (F). What is 50°C in Fahrenheit?",
+     "hint": "Multiply first, and then add 32.",
+     "check": "9*50/5 + 32 == 122",
+     "opts": [
+      [
+       "90°F",
+       "ALG-LINEQ9-REAL-NOFIX"
+      ],
+      [
+       "10°F",
+       "ALG-LINEQ9-REAL-AXIS"
+      ],
+      [
+       "33.8°F",
+       "ALG-LINEQ9-REAL-ONCE"
+      ],
+      [
+       "122°F",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "An auto charges ₹20 for the first km and ₹10 for each km after that. The fare is ₹80. How far did the auto go?",
+     "hint": "Take away the charge for the first km.",
+     "check": "20 + 10*(7 - 1) == 80",
+     "opts": [
+      [
+       "6 km",
+       "ALG-LINEQ9-REAL-FIRST"
+      ],
+      [
+       "8 km",
+       "ALG-LINEQ9-REAL-NOFIX"
+      ],
+      [
+       "810 km",
+       "ALG-LINEQ9-REAL-AXIS"
+      ],
+      [
+       "7 km",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A library charges ₹x in all for the first 3 days and ₹y for each day after that. John pays ₹27 for a book kept for 7 days. Which equation should he use for the graph?",
+     "hint": "How many days come after the first 3?",
+     "check": "7 - 3 == 4 and 7 + 4*5 == 27 and 11 + 4*4 == 27",
+     "opts": [
+      [
+       "x + y = 27",
+       "ALG-LINEQ9-REAL-ONCE"
+      ],
+      [
+       "x + 4y = 27",
+       null
+      ],
+      [
+       "x + 7y = 27",
+       "ALG-LINEQ9-REAL-FIRST"
+      ],
+      [
+       "4y = 27",
+       "ALG-LINEQ9-REAL-NOFIX"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In an election 60% of all the voters cast their votes. 1200 votes were cast. How many voters were there in all?",
+     "hint": "1200 is 60% of which number?",
+     "check": "2000*60/100 == 1200",
+     "opts": [
+      [
+       "720",
+       "ALG-LINEQ9-REAL-AXIS"
+      ],
+      [
+       "2000",
+       null
+      ],
+      [
+       "1260",
+       "ALG-LINEQ9-REAL-ONCE"
+      ],
+      [
+       "3200",
+       "ALG-LINEQ9-REAL-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A mixture has only milk and water in the ratio 5 : 2. There are x litres of mixture and y litres of milk. Which equation gives the right graph?",
+     "hint": "In 7 litres of mixture, how much is milk?",
+     "check": "5 + 2 == 7 and 28*5/7 == 20 and 28 - 20 == 8 and 20*2 == 8*5",
+     "opts": [
+      [
+       "y = (5/7)x",
+       null
+      ],
+      [
+       "y = x + 5",
+       "ALG-LINEQ9-REAL-ONCE"
+      ],
+      [
+       "y = (7/5)x",
+       "ALG-LINEQ9-REAL-AXIS"
+      ],
+      [
+       "y = (5/2)x",
+       "ALG-LINEQ9-REAL-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Parking costs ₹50 for the first 2 hours in all, and ₹10 for each hour after that. For 5 hours, Anu says ₹100 and Banu says ₹80. Who is right?",
+     "hint": "Which hours does the ₹50 pay for?",
+     "check": "50 + 10*(5 - 2) == 80 and 50 + 10*5 == 100",
+     "opts": [
+      [
+       "Neither, as ₹50 and ₹10 make ₹60",
+       "ALG-LINEQ9-REAL-ONCE"
+      ],
+      [
+       "Anu, as all 5 hours cost ₹10 each",
+       "ALG-LINEQ9-REAL-FIRST"
+      ],
+      [
+       "Banu, as only 3 hours cost ₹10 each",
+       null
+      ],
+      [
+       "Neither, as 3 hours at ₹10 cost ₹30",
+       "ALG-LINEQ9-REAL-NOFIX"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A cycle shop takes a fixed amount, and then the same rate for every hour of use. The graph of hours (x) and cost (y) passes through (2, 50) and (5, 80). What is the fixed amount?",
+     "hint": "Find the rate per hour from the two points first.",
+     "check": "(80 - 50)/(5 - 2) == 10 and 50 - 2*10 == 30 and 80 - 5*10 == 30",
+     "opts": [
+      [
+       "₹40",
+       "ALG-LINEQ9-REAL-ONCE"
+      ],
+      [
+       "₹0",
+       "ALG-LINEQ9-REAL-NOFIX"
+      ],
+      [
+       "₹10",
+       "ALG-LINEQ9-REAL-NOFIX"
+      ],
+      [
+       "₹30",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In a school 25% of the students are girls. On the graph of girls (x) and boys (y), Mani finds the point where there are 240 students in all. How many boys are there at that point?",
+     "hint": "At each point x + y is the total.",
+     "check": "240*25/100 == 60 and 240 - 60 == 180",
+     "opts": [
+      [
+       "180",
+       null
+      ],
+      [
+       "192",
+       "ALG-LINEQ9-REAL-PART"
+      ],
+      [
+       "60",
+       "ALG-LINEQ9-REAL-AXIS"
+      ],
+      [
+       "215",
+       "ALG-LINEQ9-REAL-ONCE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.6",
+   "seq": 6,
+   "facts_from": "pp. 144-147",
+   "name": "Equations of lines parallel to the axes",
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ9-PAR-LETTER",
+     "short": "CON",
+     "text": "Goes by the letter: thinks x = k is parallel to the X-axis and y = k is parallel to the Y-axis, instead of the other way round"
+    },
+    {
+     "code": "ALG-LINEQ9-PAR-COORD",
+     "short": "STEP",
+     "text": "Mixes up which coordinate stays the same: writes x = 5 for the upright line through (3, 5), or thinks x is fixed on y = 5, instead of fixing the coordinate that the equation names"
+    },
+    {
+     "code": "ALG-LINEQ9-PAR-SIDE",
+     "short": "SE",
+     "text": "Loses the minus sign or puts the line on the wrong side of the axis, instead of left or below for a negative number"
+    },
+    {
+     "code": "ALG-LINEQ9-PAR-POINT",
+     "short": "CON",
+     "text": "Thinks x = 3 is only one point or has only one solution even on the coordinate plane, instead of a whole line of points"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Where is the graph of x = −4 on the coordinate plane?",
+     "hint": "Mark (−4, 0), (−4, 1) and (−4, 2) in your mind.",
+     "opts": [
+      [
+       "On a line 4 units below the X-axis",
+       "ALG-LINEQ9-PAR-LETTER"
+      ],
+      [
+       "At the point (−4, 0) and nowhere else",
+       "ALG-LINEQ9-PAR-POINT"
+      ],
+      [
+       "On a line 4 units to the left of the Y-axis",
+       null
+      ],
+      [
+       "On a line 4 units to the right of the Y-axis",
+       "ALG-LINEQ9-PAR-SIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which line is parallel to the X-axis and passes through (0, −3)?",
+     "hint": "What is the y-coordinate of every point on this line?",
+     "check": "all(y == -3 for x, y in ((0, -3), (1, -3), (-2, -3)))",
+     "opts": [
+      [
+       "y = −3",
+       null
+      ],
+      [
+       "y = 0",
+       "ALG-LINEQ9-PAR-COORD"
+      ],
+      [
+       "y = 3",
+       "ALG-LINEQ9-PAR-SIDE"
+      ],
+      [
+       "x = −3",
+       "ALG-LINEQ9-PAR-LETTER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which points lie on the line y = 4?",
+     "hint": "Look at the second number in each pair.",
+     "check": "all(y == 4 for x, y in ((-2, 4), (5, 4))) and not any(y == 4 for x, y in ((4, -2), (4, 5), (-2, -4), (5, -4)))",
+     "opts": [
+      [
+       "(0, 4) and no other point",
+       "ALG-LINEQ9-PAR-POINT"
+      ],
+      [
+       "(4, −2) and (4, 5)",
+       "ALG-LINEQ9-PAR-COORD"
+      ],
+      [
+       "(−2, 4) and (5, 4)",
+       null
+      ],
+      [
+       "(−2, −4) and (5, −4)",
+       "ALG-LINEQ9-PAR-SIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "y = 5 is treated as an equation in two variables. How many solutions does it have?",
+     "hint": "It can be written as 0·x + y = 5.",
+     "opts": [
+      [
+       "As many as we like: x is 5, and y can be any number",
+       "ALG-LINEQ9-PAR-COORD"
+      ],
+      [
+       "None: x is missing, so there is no pair",
+       "ALG-LINEQ9-PAR-POINT"
+      ],
+      [
+       "As many as we like: y is 5, and x can be any number",
+       null
+      ],
+      [
+       "Only one: y is 5, and that is all",
+       "ALG-LINEQ9-PAR-POINT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which line is parallel to the Y-axis and passes through (3, 5)?",
+     "hint": "Which coordinate stays the same as you go straight up?",
+     "check": "all(x == 3 for x, y in ((3, 5), (3, 0), (3, -2)))",
+     "opts": [
+      [
+       "y = 5",
+       "ALG-LINEQ9-PAR-LETTER"
+      ],
+      [
+       "y = 3",
+       "ALG-LINEQ9-PAR-LETTER"
+      ],
+      [
+       "x = 5",
+       "ALG-LINEQ9-PAR-COORD"
+      ],
+      [
+       "x = 3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is true about the lines x = −2 and x = 4?",
+     "hint": "On which side of the Y-axis is each one?",
+     "check": "4 - (-2) == 6",
+     "opts": [
+      [
+       "They are two points, 6 units apart, and not lines",
+       "ALG-LINEQ9-PAR-POINT"
+      ],
+      [
+       "They are parallel to the X-axis and 6 units apart",
+       "ALG-LINEQ9-PAR-LETTER"
+      ],
+      [
+       "They are parallel to the Y-axis and 6 units apart",
+       null
+      ],
+      [
+       "They are parallel to the Y-axis and 2 units apart",
+       "ALG-LINEQ9-PAR-SIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the graph of 2x − 9 = 0 on the coordinate plane?",
+     "hint": "Solve for x first.",
+     "check": "2*4.5 - 9 == 0",
+     "opts": [
+      [
+       "A line parallel to the X-axis through (0, 4.5)",
+       "ALG-LINEQ9-PAR-LETTER"
+      ],
+      [
+       "One single point, which is (4.5, 0)",
+       "ALG-LINEQ9-PAR-POINT"
+      ],
+      [
+       "A line parallel to the Y-axis through (−4.5, 0)",
+       "ALG-LINEQ9-PAR-SIDE"
+      ],
+      [
+       "A line parallel to the Y-axis through (4.5, 0)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Where do the lines x = 3 and y = −2 meet?",
+     "hint": "The meeting point must fit both equations.",
+     "check": "(3, -2)[0] == 3 and (3, -2)[1] == -2 and (-2, 3)[0] != 3",
+     "opts": [
+      [
+       "At (3, −2)",
+       null
+      ],
+      [
+       "Nowhere, as each one is only a point",
+       "ALG-LINEQ9-PAR-POINT"
+      ],
+      [
+       "At (3, 2)",
+       "ALG-LINEQ9-PAR-SIDE"
+      ],
+      [
+       "At (−2, 3)",
+       "ALG-LINEQ9-PAR-COORD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Ajay says, \"The line y = 2 is parallel to the Y-axis.\" What should he be told?",
+     "hint": "Mark (0, 2), (1, 2) and (2, 2) in your mind.",
+     "opts": [
+      [
+       "He is wrong: y = 2 is only the point (0, 2), so it is not a line at all",
+       "ALG-LINEQ9-PAR-POINT"
+      ],
+      [
+       "He is wrong: y stays 2 as x changes, so it is parallel to the X-axis",
+       null
+      ],
+      [
+       "He is right: the equation has only y in it, so it goes along the Y-axis",
+       "ALG-LINEQ9-PAR-LETTER"
+      ],
+      [
+       "He is right: x stays 2 as y changes, so the line goes straight up",
+       "ALG-LINEQ9-PAR-COORD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Solve 5x + 1 = 2x − 8. Where is its graph on the coordinate plane?",
+     "hint": "First bring the x terms together.",
+     "check": "5*(-3) + 1 == 2*(-3) - 8",
+     "opts": [
+      [
+       "At one point, 3 units to the left of (0, 0)",
+       "ALG-LINEQ9-PAR-POINT"
+      ],
+      [
+       "On a line 3 units to the left of the Y-axis",
+       null
+      ],
+      [
+       "On a line 3 units below the X-axis",
+       "ALG-LINEQ9-PAR-LETTER"
+      ],
+      [
+       "On a line 3 units to the right of the Y-axis",
+       "ALG-LINEQ9-PAR-SIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Three sides of a square lie on the lines x = 1, x = 5 and y = −1. The fourth side is above the line y = −1. On which line is it?",
+     "hint": "How long is each side of the square?",
+     "check": "5 - 1 == 4 and -1 + 4 == 3",
+     "opts": [
+      [
+       "y = 3",
+       null
+      ],
+      [
+       "x = 3",
+       "ALG-LINEQ9-PAR-LETTER"
+      ],
+      [
+       "y = −5",
+       "ALG-LINEQ9-PAR-SIDE"
+      ],
+      [
+       "y = 5",
+       "ALG-LINEQ9-PAR-SIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A line passes through (3, 5) and (3, −2). Meena says it is y = 3, Ravi says x = 3 and Sonu says x = 5. Who is right?",
+     "hint": "What do the two points have in common?",
+     "check": "(3, 5)[0] == (3, -2)[0] == 3 and 5 != -2",
+     "opts": [
+      [
+       "Meena, as it goes up like the Y-axis, so it must be y",
+       "ALG-LINEQ9-PAR-LETTER"
+      ],
+      [
+       "None of them, as such equations stand for a point",
+       "ALG-LINEQ9-PAR-POINT"
+      ],
+      [
+       "Ravi, as x is 3 at both points and only y changes",
+       null
+      ],
+      [
+       "Sonu, as the 5 in (3, 5) is the number that stays fixed",
+       "ALG-LINEQ9-PAR-COORD"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.7",
+   "seq": 7,
+   "facts_from": "pp. 145-147",
+   "name": "Equations of the x-axis and y-axis",
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ9-AXES-NAME",
+     "short": "CON",
+     "text": "Goes by the name: thinks x = 0 is the X-axis and y = 0 is the Y-axis, so that points on the X-axis have x-coordinate 0, instead of the other way round"
+    },
+    {
+     "code": "ALG-LINEQ9-AXES-ORIGIN",
+     "short": "CON",
+     "text": "Thinks an axis or its equation stands for (0, 0) only, or that both coordinates are 0 on it, instead of just one coordinate being 0"
+    },
+    {
+     "code": "ALG-LINEQ9-AXES-NONE",
+     "short": "CON",
+     "text": "Thinks an axis is only a guide with no equation, or that x = 0 or y = 0 is not a proper equation of a line, instead of a line like any other"
+    },
+    {
+     "code": "ALG-LINEQ9-AXES-HALF",
+     "short": "CON",
+     "text": "Takes only the positive side of an axis as the graph, instead of the whole line that goes on both ways"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the equation of the X-axis?",
+     "hint": "Think of the points (1, 0), (2, 0) and (−3, 0).",
+     "opts": [
+      [
+       "y = 0",
+       null
+      ],
+      [
+       "x = 0 and y = 0 together",
+       "ALG-LINEQ9-AXES-ORIGIN"
+      ],
+      [
+       "It has no equation, as it is an axis",
+       "ALG-LINEQ9-AXES-NONE"
+      ],
+      [
+       "x = 0",
+       "ALG-LINEQ9-AXES-NAME"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the graph of x = 0?",
+     "hint": "Think of points such as (0, 2) and (0, −5).",
+     "opts": [
+      [
+       "The point (0, 0) and no other point",
+       "ALG-LINEQ9-AXES-ORIGIN"
+      ],
+      [
+       "The part of the Y-axis above (0, 0)",
+       "ALG-LINEQ9-AXES-HALF"
+      ],
+      [
+       "The whole of the X-axis",
+       "ALG-LINEQ9-AXES-NAME"
+      ],
+      [
+       "The whole of the Y-axis",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is true for every point on the X-axis?",
+     "hint": "How far above or below the X-axis is such a point?",
+     "opts": [
+      [
+       "Its x-coordinate is 0",
+       "ALG-LINEQ9-AXES-NAME"
+      ],
+      [
+       "Its x-coordinate is more than 0",
+       "ALG-LINEQ9-AXES-HALF"
+      ],
+      [
+       "Its y-coordinate is 0",
+       null
+      ],
+      [
+       "Both its coordinates are 0",
+       "ALG-LINEQ9-AXES-ORIGIN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which statement about the Y-axis is correct?",
+     "hint": "Look for the 0 in each pair.",
+     "opts": [
+      [
+       "(0, 3) lies on it, but (0, −5) does not",
+       "ALG-LINEQ9-AXES-HALF"
+      ],
+      [
+       "(0, 3) and (0, −5) both lie on it",
+       null
+      ],
+      [
+       "(3, 0) and (−5, 0) both lie on it",
+       "ALG-LINEQ9-AXES-NAME"
+      ],
+      [
+       "(0, 0) lies on it, but (0, 3) and (0, −5) do not",
+       "ALG-LINEQ9-AXES-ORIGIN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "How can the equation of the X-axis be written in the form ax + by + c = 0?",
+     "hint": "Which letter must be 0, and which one can be anything?",
+     "opts": [
+      [
+       "0·x + 1·y + 0 = 0",
+       null
+      ],
+      [
+       "1·x + 0·y + 0 = 0",
+       "ALG-LINEQ9-AXES-NAME"
+      ],
+      [
+       "It cannot be written, as an axis has no equation",
+       "ALG-LINEQ9-AXES-NONE"
+      ],
+      [
+       "It takes two equations: x = 0 and y = 0",
+       "ALG-LINEQ9-AXES-ORIGIN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The point (3, k − 4) lies on the X-axis. What is k?",
+     "hint": "Which coordinate must be 0?",
+     "check": "4 - 4 == 0",
+     "opts": [
+      [
+       "It cannot be found, as the axis has no equation to use",
+       "ALG-LINEQ9-AXES-NONE"
+      ],
+      [
+       "4, as the y-coordinate must be 0 on this axis",
+       null
+      ],
+      [
+       "No value fits, as 3 would have to be 0 on this axis",
+       "ALG-LINEQ9-AXES-NAME"
+      ],
+      [
+       "No value fits, as (0, 0) is the only point given by y = 0",
+       "ALG-LINEQ9-AXES-ORIGIN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "The line y = k moves down from y = 3 until k becomes 0. What is it now?",
+     "hint": "It stays parallel to the X-axis all the time.",
+     "opts": [
+      [
+       "It is the Y-axis, as only y is left in its equation",
+       "ALG-LINEQ9-AXES-NAME"
+      ],
+      [
+       "It is the X-axis, as its equation is now y = 0",
+       null
+      ],
+      [
+       "It has shrunk to the point (0, 0)",
+       "ALG-LINEQ9-AXES-ORIGIN"
+      ],
+      [
+       "It is no longer a line, as 0 gives no equation",
+       "ALG-LINEQ9-AXES-NONE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Where does the line 3x − 2y = 6 meet the X-axis?",
+     "hint": "Use the equation of the X-axis.",
+     "check": "3*2 - 2*0 == 6",
+     "opts": [
+      [
+       "At (0, 0)",
+       "ALG-LINEQ9-AXES-ORIGIN"
+      ],
+      [
+       "At (0, −3)",
+       "ALG-LINEQ9-AXES-NAME"
+      ],
+      [
+       "It cannot be found, as only one equation is given",
+       "ALG-LINEQ9-AXES-NONE"
+      ],
+      [
+       "At (2, 0)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "How many solutions does x = 0 have as an equation in two variables?",
+     "hint": "It can be written as x + 0·y = 0.",
+     "opts": [
+      [
+       "As many as we like, such as (0, 2), but not (0, −7)",
+       "ALG-LINEQ9-AXES-HALF"
+      ],
+      [
+       "As many as we like, such as (0, 2) and (0, −7)",
+       null
+      ],
+      [
+       "As many as we like, such as (2, 0) and (−7, 0)",
+       "ALG-LINEQ9-AXES-NAME"
+      ],
+      [
+       "Only one, and it is (0, 0)",
+       "ALG-LINEQ9-AXES-ORIGIN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Sita says, \"The X-axis is marked X, so its equation is x = 0.\" Which reply is best?",
+     "hint": "Take a point such as (4, 0) and test it.",
+     "check": "(4, 0)[1] == 0 and (4, 0)[0] != 0",
+     "opts": [
+      [
+       "She is wrong: the X-axis is a guide line and can have no equation",
+       "ALG-LINEQ9-AXES-NONE"
+      ],
+      [
+       "She is wrong: the X-axis needs both x = 0 and y = 0 to be true",
+       "ALG-LINEQ9-AXES-ORIGIN"
+      ],
+      [
+       "She is right: x is 0 at every point on the X-axis, as its name says",
+       "ALG-LINEQ9-AXES-NAME"
+      ],
+      [
+       "She is wrong: (4, 0) is on the X-axis, and there x is 4 and y is 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The point P(a − 2, a + 3) lies on the X-axis. What is P?",
+     "hint": "Find a first.",
+     "check": "-3 + 3 == 0 and -3 - 2 == -5",
+     "opts": [
+      [
+       "(0, 5)",
+       "ALG-LINEQ9-AXES-NAME"
+      ],
+      [
+       "(−5, 0)",
+       null
+      ],
+      [
+       "(5, 0)",
+       "ALG-LINEQ9-AXES-HALF"
+      ],
+      [
+       "(0, 0)",
+       "ALG-LINEQ9-AXES-ORIGIN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The lines x = 0, y = 0, x = 4 and y = −3 enclose a rectangle. Which of its corners lie on the X-axis?",
+     "hint": "Find all four corners first.",
+     "check": "[p for p in ((0, 0), (4, 0), (4, -3), (0, -3)) if p[1] == 0] == [(0, 0), (4, 0)]",
+     "opts": [
+      [
+       "(0, 0) and (4, 0)",
+       null
+      ],
+      [
+       "No corner, as the X-axis is only a guide and not a side",
+       "ALG-LINEQ9-AXES-NONE"
+      ],
+      [
+       "(0, 0) and (0, −3)",
+       "ALG-LINEQ9-AXES-NAME"
+      ],
+      [
+       "(0, 0) and no other corner",
+       "ALG-LINEQ9-AXES-ORIGIN"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1337 @@
+{
+ "class": 9,
+ "subject": "Mathematics",
+ "chapter_no": 8,
+ "chapter_name": "Quadrilaterals",
+ "source": "SCERT Telangana, Mathematics Class IX, English medium, 2025-26 edition, Chapter 8 Quadrilaterals, pp. 180-192 (Theorems 8.3 to 8.8, Corollaries 1 to 5, Examples 5 to 10, Exercises 8.3 and 8.4) and the summary on p. 193",
+ "block": "B - tests for a parallelogram, diagonals, special parallelograms and the midpoint theorem",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "8.5",
+   "seq": 5,
+   "facts_from": "pp. 180-182, 186-188",
+   "name": "Conditions for a quadrilateral to be a parallelogram",
+   "mistakes": [
+    {
+     "code": "GEO-QUAD9-COND-ONE",
+     "short": "CON",
+     "text": "Takes one pair as enough: one pair of equal sides, one pair of parallel sides, one pair of equal opposite angles or one bisected diagonal"
+    },
+    {
+     "code": "GEO-QUAD9-COND-MIX",
+     "short": "CON",
+     "text": "Mixes the pairs: accepts one pair of parallel sides together with the other pair being equal, as in an isosceles trapezium"
+    },
+    {
+     "code": "GEO-QUAD9-COND-NEXT",
+     "short": "CON",
+     "text": "Takes parts that are next to each other as equal (sides, angles or half diagonals), as in a kite, instead of parts that are opposite each other"
+    },
+    {
+     "code": "GEO-QUAD9-COND-DIAG",
+     "short": "CON",
+     "text": "Thinks that the diagonals must be equal or perpendicular, instead of bisecting each other"
+    },
+    {
+     "code": "GEO-QUAD9-COND-WAY",
+     "short": "CON",
+     "text": "Thinks that the results work one way only: that equal opposite sides or angles are found in a parallelogram but can never prove that a figure is one"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these makes sure that ABCD is a parallelogram?",
+     "hint": "Look for both pairs of opposite sides.",
+     "opts": [
+      [
+       "AB = AD and BC = DC",
+       "GEO-QUAD9-COND-NEXT"
+      ],
+      [
+       "AB = DC and BC = AD",
+       null
+      ],
+      [
+       "AB = DC",
+       "GEO-QUAD9-COND-ONE"
+      ],
+      [
+       "AB parallel to DC, and BC = AD",
+       "GEO-QUAD9-COND-MIX"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The angles A, B, C and D of a quadrilateral are given in order. Which set makes ABCD a parallelogram?",
+     "hint": "Compare A with C, and B with D.",
+     "check": "70 + 110 + 70 + 110 == 360 and 80 + 120 + 80 + 80 == 360 and 70 + 70 + 110 + 110 == 360",
+     "opts": [
+      [
+       "70°, 70°, 110°, 110°",
+       "GEO-QUAD9-COND-NEXT"
+      ],
+      [
+       "110°, 70°, 70°, 110°",
+       "GEO-QUAD9-COND-NEXT"
+      ],
+      [
+       "80°, 120°, 80°, 80°",
+       "GEO-QUAD9-COND-ONE"
+      ],
+      [
+       "70°, 110°, 70°, 110°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The diagonals of PQRS meet at O. Which fact makes sure that PQRS is a parallelogram?",
+     "hint": "Each diagonal must be cut in the middle.",
+     "opts": [
+      [
+       "PR = QS",
+       "GEO-QUAD9-COND-DIAG"
+      ],
+      [
+       "PR is perpendicular to QS",
+       "GEO-QUAD9-COND-DIAG"
+      ],
+      [
+       "PO = OR and QO = OS",
+       null
+      ],
+      [
+       "PO = OQ and RO = OS",
+       "GEO-QUAD9-COND-NEXT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In quadrilateral ABCD, AB = 6 cm and BC = 4 cm. Which lengths of CD and DA make it a parallelogram?",
+     "hint": "Which side is opposite AB?",
+     "check": "2*(6 + 4) == 6 + 4 + 6 + 4",
+     "opts": [
+      [
+       "CD = 6 cm and DA of any length",
+       "GEO-QUAD9-COND-ONE"
+      ],
+      [
+       "CD = 4 cm and DA = 6 cm",
+       "GEO-QUAD9-COND-NEXT"
+      ],
+      [
+       "CD = 6 cm and DA = 4 cm",
+       null
+      ],
+      [
+       "No lengths can make sure of it",
+       "GEO-QUAD9-COND-WAY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Gita measures a quadrilateral. Both pairs of opposite sides are equal. She says that it must be a parallelogram. Is she right?",
+     "hint": "Draw a diagonal and compare the two triangles.",
+     "opts": [
+      [
+       "No, she must also find that the diagonals are equal",
+       "GEO-QUAD9-COND-DIAG"
+      ],
+      [
+       "Yes, both pairs of equal opposite sides are enough",
+       null
+      ],
+      [
+       "Yes, and even one pair of equal sides is enough",
+       "GEO-QUAD9-COND-ONE"
+      ],
+      [
+       "No, this is true only after we know it is a parallelogram",
+       "GEO-QUAD9-COND-WAY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The diagonals of ABCD meet at O. OA = 2x + 1, OC = 9, OB = y - 1 and OD = 7. For which values is ABCD a parallelogram?",
+     "hint": "O must be the midpoint of AC and also of BD.",
+     "check": "2*4 + 1 == 9 and 8 - 1 == 7",
+     "opts": [
+      [
+       "x = 4 and y = 8, as then OA = OC and OB = OD",
+       null
+      ],
+      [
+       "x = 4 and y = 12, as then AC = BD",
+       "GEO-QUAD9-COND-DIAG"
+      ],
+      [
+       "x = 4 and any y, as then OA = OC",
+       "GEO-QUAD9-COND-ONE"
+      ],
+      [
+       "x = 3 and y = 10, as then OA = OD and OB = OC",
+       "GEO-QUAD9-COND-NEXT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In triangle ABC, D is the midpoint of BC. AD is made longer up to E, so that AD = DE. Which reason proves that ABEC is a parallelogram?",
+     "hint": "AE and BC are the diagonals of ABEC.",
+     "opts": [
+      [
+       "AE and BC are equal in length",
+       "GEO-QUAD9-COND-DIAG"
+      ],
+      [
+       "AE and BC cut each other in the middle at D",
+       null
+      ],
+      [
+       "BC is cut in the middle at D, and that is enough",
+       "GEO-QUAD9-COND-ONE"
+      ],
+      [
+       "AB = AC, and EB = EC",
+       "GEO-QUAD9-COND-NEXT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In ABCD, AB is parallel to DC. Which extra fact makes sure that ABCD is a parallelogram?",
+     "hint": "An isosceles trapezium also has AB parallel to DC.",
+     "opts": [
+      [
+       "AC = BD",
+       "GEO-QUAD9-COND-DIAG"
+      ],
+      [
+       "AD = BC",
+       "GEO-QUAD9-COND-MIX"
+      ],
+      [
+       "AB = DC",
+       null
+      ],
+      [
+       "AB = BC",
+       "GEO-QUAD9-COND-NEXT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "ABCD is a parallelogram with AB = 10 cm. P and Q are the midpoints of AB and DC. Why is PBCQ a parallelogram?",
+     "hint": "Look at PB and QC only.",
+     "check": "10/2 == 5",
+     "opts": [
+      [
+       "PB and QC are parallel, and both are 5 cm long",
+       null
+      ],
+      [
+       "PB and QC are parallel, and PC = QB",
+       "GEO-QUAD9-COND-DIAG"
+      ],
+      [
+       "PB and QC are parallel, and this alone is enough",
+       "GEO-QUAD9-COND-ONE"
+      ],
+      [
+       "PB and QC are parallel, and PQ = BC is all we need to add",
+       "GEO-QUAD9-COND-MIX"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi draws AB = 12 cm parallel to DC = 6 cm, with AD = BC = 5 cm. He says, \"One pair is parallel and the other pair is equal, so ABCD is a parallelogram.\" Is he right?",
+     "hint": "In a parallelogram, how do AB and DC compare?",
+     "check": "3**2 + 4**2 == 5**2 and 6 + 3 + 3 == 12 and 12 != 6",
+     "opts": [
+      [
+       "No, as he has not shown that AC and BD are equal",
+       "GEO-QUAD9-COND-DIAG"
+      ],
+      [
+       "Yes, as AB parallel to DC is enough by itself",
+       "GEO-QUAD9-COND-ONE"
+      ],
+      [
+       "Yes, as a parallel pair and an equal pair are enough",
+       "GEO-QUAD9-COND-MIX"
+      ],
+      [
+       "No, as AB and DC are opposite sides and are not equal",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In ABCD, angle A = (2x + 10)°, angle B = (4x - 10)°, angle C = 70° and angle D = 110°. What can you say about ABCD?",
+     "hint": "Use the angle sum to find x. Then compare opposite angles.",
+     "check": "(2*30 + 10) + (4*30 - 10) + 70 + 110 == 360 and 2*30 + 10 == 70 and 4*30 - 10 == 110",
+     "opts": [
+      [
+       "x = 30, and it is a parallelogram",
+       null
+      ],
+      [
+       "x = 30, but angles can never prove that it is a parallelogram",
+       "GEO-QUAD9-COND-WAY"
+      ],
+      [
+       "x = 30, but it is a parallelogram only if AC = BD",
+       "GEO-QUAD9-COND-DIAG"
+      ],
+      [
+       "x = 30, and it is not a parallelogram, as angle A and angle B differ",
+       "GEO-QUAD9-COND-NEXT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Which of these are enough to prove that ABCD is a parallelogram? (i) AB = DC and AD = BC (ii) AC and BD bisect each other (iii) AB is parallel to DC, and AD = BC (iv) angle A = angle C and angle B = angle D",
+     "hint": "Can you draw a trapezium that fits one of them?",
+     "check": "3**2 + 4**2 == 5**2 and 12 - 6 == 2*3",
+     "opts": [
+      [
+       "All the four",
+       "GEO-QUAD9-COND-MIX"
+      ],
+      [
+       "(i) and (iv) only, as in (ii) the diagonals must also be equal",
+       "GEO-QUAD9-COND-DIAG"
+      ],
+      [
+       "(i), (ii) and (iv) only",
+       null
+      ],
+      [
+       "None of the four, as they only follow from being a parallelogram",
+       "GEO-QUAD9-COND-WAY"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.6",
+   "seq": 6,
+   "facts_from": "pp. 181-184, 188",
+   "name": "Properties of diagonals",
+   "mistakes": [
+    {
+     "code": "GEO-QUAD9-DIA-EQUAL",
+     "short": "CON",
+     "text": "Takes the two diagonals of every parallelogram as equal, as in a rectangle"
+    },
+    {
+     "code": "GEO-QUAD9-DIA-PERP",
+     "short": "CON",
+     "text": "Takes the diagonals of every parallelogram, or of a rectangle, as perpendicular, as in a rhombus"
+    },
+    {
+     "code": "GEO-QUAD9-DIA-WHOLE",
+     "short": "STEP",
+     "text": "Mixes up the half and the whole: gives a whole diagonal or angle for its half, or halves or doubles once too often"
+    },
+    {
+     "code": "GEO-QUAD9-DIA-PAIR",
+     "short": "CON",
+     "text": "Joins the wrong halves: reads \"bisect each other\" as if a half of one diagonal were equal to a half of the other (OA = OB, or OA = OD), instead of OA = OC and OB = OD"
+    },
+    {
+     "code": "GEO-QUAD9-DIA-ANGLE",
+     "short": "CON",
+     "text": "Thinks that the diagonals of every parallelogram or rectangle cut the corner angles into two equal parts"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is true of the diagonals of every parallelogram?",
+     "hint": "Think of the point where they meet.",
+     "opts": [
+      [
+       "They are perpendicular",
+       "GEO-QUAD9-DIA-PERP"
+      ],
+      [
+       "They bisect the corner angles",
+       "GEO-QUAD9-DIA-ANGLE"
+      ],
+      [
+       "They are equal in length",
+       "GEO-QUAD9-DIA-EQUAL"
+      ],
+      [
+       "They bisect each other",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The diagonals of parallelogram ABCD meet at O. AC = 14 cm and BD = 10 cm. What is OA?",
+     "hint": "O is the midpoint of one of these.",
+     "check": "14/2 == 7",
+     "opts": [
+      [
+       "14 cm",
+       "GEO-QUAD9-DIA-WHOLE"
+      ],
+      [
+       "28 cm",
+       "GEO-QUAD9-DIA-WHOLE"
+      ],
+      [
+       "5 cm",
+       "GEO-QUAD9-DIA-PAIR"
+      ],
+      [
+       "7 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The diagonals of parallelogram ABCD meet at O. OA = 6 cm and OB = 4 cm. What is BD?",
+     "hint": "O is the midpoint of BD.",
+     "check": "2*4 == 8",
+     "opts": [
+      [
+       "12 cm",
+       "GEO-QUAD9-DIA-EQUAL"
+      ],
+      [
+       "4 cm",
+       "GEO-QUAD9-DIA-WHOLE"
+      ],
+      [
+       "10 cm",
+       "GEO-QUAD9-DIA-PAIR"
+      ],
+      [
+       "8 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is true of the diagonals of every rectangle?",
+     "hint": "A rectangle is a parallelogram. What more do its right angles give?",
+     "opts": [
+      [
+       "They are equal and bisect each other",
+       null
+      ],
+      [
+       "They are equal and perpendicular",
+       "GEO-QUAD9-DIA-PERP"
+      ],
+      [
+       "They are equal and bisect the corner angles",
+       "GEO-QUAD9-DIA-ANGLE"
+      ],
+      [
+       "They bisect each other at right angles",
+       "GEO-QUAD9-DIA-PERP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The diagonals of parallelogram PQRS meet at O. PO = 5 cm and QO = 3 cm. What are RO and SO?",
+     "hint": "R is opposite P, and S is opposite Q.",
+     "check": "5 + 5 == 10 and 3 + 3 == 6",
+     "opts": [
+      [
+       "RO = 3 cm and SO = 5 cm",
+       "GEO-QUAD9-DIA-PAIR"
+      ],
+      [
+       "RO = 5 cm and SO = 5 cm",
+       "GEO-QUAD9-DIA-EQUAL"
+      ],
+      [
+       "RO = 10 cm and SO = 6 cm",
+       "GEO-QUAD9-DIA-WHOLE"
+      ],
+      [
+       "RO = 5 cm and SO = 3 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The diagonals of parallelogram ABCD meet at O. OA = (x + 3) cm, OC = (2x - 1) cm and OB = 5 cm. What is AC?",
+     "hint": "Which two of these lengths must be equal?",
+     "check": "4 + 3 == 2*4 - 1 and (4 + 3) + (2*4 - 1) == 14",
+     "opts": [
+      [
+       "14 cm",
+       null
+      ],
+      [
+       "7 cm",
+       "GEO-QUAD9-DIA-WHOLE"
+      ],
+      [
+       "10 cm",
+       "GEO-QUAD9-DIA-EQUAL"
+      ],
+      [
+       "8 cm",
+       "GEO-QUAD9-DIA-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The diagonals of rhombus ABCD meet at O. Angle OAB = 35°. What is angle OBA?",
+     "hint": "What is the angle at O?",
+     "check": "180 - 90 - 35 == 55",
+     "opts": [
+      [
+       "35°",
+       "GEO-QUAD9-DIA-EQUAL"
+      ],
+      [
+       "110°",
+       "GEO-QUAD9-DIA-WHOLE"
+      ],
+      [
+       "55°",
+       null
+      ],
+      [
+       "70°",
+       "GEO-QUAD9-DIA-WHOLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The diagonals of parallelogram ABCD meet at O. AC = 16 cm, BD = 12 cm and AB = 11 cm. What is the perimeter of triangle OAB?",
+     "hint": "Find OA and OB first.",
+     "check": "16/2 + 12/2 + 11 == 25",
+     "opts": [
+      [
+       "39 cm",
+       "GEO-QUAD9-DIA-WHOLE"
+      ],
+      [
+       "25 cm",
+       null
+      ],
+      [
+       "27 cm",
+       "GEO-QUAD9-DIA-EQUAL"
+      ],
+      [
+       "19.5 cm",
+       "GEO-QUAD9-DIA-WHOLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "The diagonals of parallelogram ABCD are perpendicular. What does this tell you?",
+     "hint": "Compare triangle AOB with triangle BOC.",
+     "opts": [
+      [
+       "Its diagonals are also equal",
+       "GEO-QUAD9-DIA-EQUAL"
+      ],
+      [
+       "Nothing new, as this is so in every parallelogram",
+       "GEO-QUAD9-DIA-PERP"
+      ],
+      [
+       "All its angles are right angles, as in a rectangle",
+       "GEO-QUAD9-DIA-PERP"
+      ],
+      [
+       "All its four sides are equal",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "The diagonals of parallelogram ABCD meet at O. Devi writes, \"OA = OC and OB = OD. So AC = BD.\" What is the best comment?",
+     "hint": "Try OA = 5 cm and OB = 3 cm.",
+     "check": "5 + 5 != 3 + 3",
+     "opts": [
+      [
+       "Both lines are right, as AC and BD are always equal",
+       "GEO-QUAD9-DIA-EQUAL"
+      ],
+      [
+       "Her first line is true only if AC is perpendicular to BD",
+       "GEO-QUAD9-DIA-PERP"
+      ],
+      [
+       "Her first line is right, but AC and BD need not be equal",
+       null
+      ],
+      [
+       "Her first line is wrong. It should be OA = OB and OC = OD",
+       "GEO-QUAD9-DIA-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The diagonals of rectangle ABCD meet at O. Angle AOB = 110°. What is angle OAB?",
+     "hint": "What kind of triangle is OAB?",
+     "check": "(180 - 110) / 2 == 35",
+     "opts": [
+      [
+       "45°",
+       "GEO-QUAD9-DIA-ANGLE"
+      ],
+      [
+       "35°",
+       null
+      ],
+      [
+       "70°",
+       "GEO-QUAD9-DIA-WHOLE"
+      ],
+      [
+       "55°",
+       "GEO-QUAD9-DIA-WHOLE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The diagonals of parallelogram ABCD meet at O. AC = 14 cm and BD = 18 cm. P lies on BD, between O and B, and BP = 6 cm. How long is OP?",
+     "hint": "O is the midpoint of BD.",
+     "check": "18/2 - 6 == 3",
+     "opts": [
+      [
+       "12 cm",
+       "GEO-QUAD9-DIA-WHOLE"
+      ],
+      [
+       "1 cm",
+       "GEO-QUAD9-DIA-EQUAL"
+      ],
+      [
+       "3 cm",
+       null
+      ],
+      [
+       "1.5 cm",
+       "GEO-QUAD9-DIA-WHOLE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.7",
+   "seq": 7,
+   "facts_from": "pp. 182-186",
+   "name": "Rectangle, rhombus and square as special parallelograms",
+   "mistakes": [
+    {
+     "code": "GEO-QUAD9-SPEC-SWAP",
+     "short": "CON",
+     "text": "Gives a rhombus what belongs to a rectangle (right angles, equal diagonals), or a rectangle what belongs to a rhombus (equal sides, perpendicular diagonals)"
+    },
+    {
+     "code": "GEO-QUAD9-SPEC-MORE",
+     "short": "CON",
+     "text": "Asks for more than is needed: thinks that every side, angle or diagonal must be measured, though the rest follows because the figure is a parallelogram"
+    },
+    {
+     "code": "GEO-QUAD9-SPEC-LESS",
+     "short": "CON",
+     "text": "Is satisfied with too little: uses only one of two facts, or takes one sign as enough for a square or a rhombus when more is needed"
+    },
+    {
+     "code": "GEO-QUAD9-SPEC-HALF",
+     "short": "STEP",
+     "text": "Takes a half for the whole or the whole for a half, when a diagonal or a bisector cuts an angle, or when sides or diagonals are added up"
+    },
+    {
+     "code": "GEO-QUAD9-SPEC-GEN",
+     "short": "CON",
+     "text": "Forgets what holds in every parallelogram: that opposite sides are equal and parallel, and that adjacent angles add up to 180°"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "One angle of a parallelogram is 90°. What about its other three angles?",
+     "hint": "Use adjacent angles and opposite angles.",
+     "opts": [
+      [
+       "They are 90° only if all the sides are equal",
+       "GEO-QUAD9-SPEC-SWAP"
+      ],
+      [
+       "All three must also be 90°",
+       null
+      ],
+      [
+       "Only one more is surely 90°, the rest must be measured",
+       "GEO-QUAD9-SPEC-MORE"
+      ],
+      [
+       "They can be any angles that add up to 270°",
+       "GEO-QUAD9-SPEC-GEN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which of these is true of every rhombus, but not of every parallelogram?",
+     "hint": "What is special when all the sides are equal?",
+     "opts": [
+      [
+       "Its diagonals are equal",
+       "GEO-QUAD9-SPEC-SWAP"
+      ],
+      [
+       "Its opposite sides are parallel",
+       "GEO-QUAD9-SPEC-GEN"
+      ],
+      [
+       "Its diagonals are perpendicular",
+       null
+      ],
+      [
+       "Its angles are all 90°",
+       "GEO-QUAD9-SPEC-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The diagonals of a parallelogram are equal, and they are also perpendicular. What is the most exact name for it?",
+     "hint": "Each of the two facts tells you something.",
+     "opts": [
+      [
+       "Just parallelogram, until its sides are measured",
+       "GEO-QUAD9-SPEC-MORE"
+      ],
+      [
+       "Square",
+       null
+      ],
+      [
+       "Rhombus",
+       "GEO-QUAD9-SPEC-LESS"
+      ],
+      [
+       "Rectangle",
+       "GEO-QUAD9-SPEC-LESS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "ABCD is a rhombus. Diagonal AC makes an angle of 32° with side AB. What is angle BAD?",
+     "hint": "In a rhombus the diagonal cuts the angle at A equally.",
+     "check": "2*32 == 64",
+     "opts": [
+      [
+       "32°",
+       "GEO-QUAD9-SPEC-HALF"
+      ],
+      [
+       "16°",
+       "GEO-QUAD9-SPEC-HALF"
+      ],
+      [
+       "90°",
+       "GEO-QUAD9-SPEC-SWAP"
+      ],
+      [
+       "64°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In rhombus ABCD, angle A = 70°. What is angle B?",
+     "hint": "A rhombus is a parallelogram.",
+     "check": "180 - 70 == 110",
+     "opts": [
+      [
+       "70°",
+       "GEO-QUAD9-SPEC-GEN"
+      ],
+      [
+       "110°",
+       null
+      ],
+      [
+       "90°",
+       "GEO-QUAD9-SPEC-SWAP"
+      ],
+      [
+       "55°",
+       "GEO-QUAD9-SPEC-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In parallelogram ABCD, AB = 7 cm. Diagonal AC cuts angle A into two equal parts. What is the perimeter?",
+     "hint": "What does this tell you about AB and BC?",
+     "check": "4*7 == 28",
+     "opts": [
+      [
+       "It cannot be found, as AD and BC may be unequal",
+       "GEO-QUAD9-SPEC-GEN"
+      ],
+      [
+       "14 cm, as two sides are 7 cm each",
+       "GEO-QUAD9-SPEC-HALF"
+      ],
+      [
+       "28 cm, as all the sides are equal",
+       null
+      ],
+      [
+       "It cannot be found, until the other angles are measured",
+       "GEO-QUAD9-SPEC-MORE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In parallelogram ABCD, angle A = 80°. The bisectors of angle A and angle B meet at P. What is angle APB?",
+     "hint": "Use triangle APB.",
+     "check": "180 - 80/2 - (180 - 80)/2 == 90",
+     "opts": [
+      [
+       "100°",
+       "GEO-QUAD9-SPEC-GEN"
+      ],
+      [
+       "40°",
+       "GEO-QUAD9-SPEC-HALF"
+      ],
+      [
+       "90°",
+       null
+      ],
+      [
+       "50°",
+       "GEO-QUAD9-SPEC-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "You know that a figure is a parallelogram. What is the least you must check, to be sure that it is a square?",
+     "hint": "It must be a rectangle and a rhombus.",
+     "opts": [
+      [
+       "One right angle, and two adjacent sides that are equal",
+       null
+      ],
+      [
+       "One right angle only",
+       "GEO-QUAD9-SPEC-LESS"
+      ],
+      [
+       "All the four sides and all the four angles, one by one",
+       "GEO-QUAD9-SPEC-MORE"
+      ],
+      [
+       "Two adjacent sides that are equal only",
+       "GEO-QUAD9-SPEC-LESS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "ABCD is a rectangle with diagonals AC = (2x + 6) cm and BD = (4x - 10) cm. They meet at O. How long is OA?",
+     "hint": "First use what you know about AC and BD.",
+     "check": "2*8 + 6 == 4*8 - 10 and (2*8 + 6)/2 == 11",
+     "opts": [
+      [
+       "11 cm",
+       null
+      ],
+      [
+       "22 cm",
+       "GEO-QUAD9-SPEC-HALF"
+      ],
+      [
+       "It cannot be found, until a side is measured",
+       "GEO-QUAD9-SPEC-MORE"
+      ],
+      [
+       "5.5 cm",
+       "GEO-QUAD9-SPEC-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "ABCD is a rhombus with side 6 cm, and angle A = 60°. How long is diagonal BD?",
+     "hint": "Find all the angles of triangle ABD.",
+     "check": "(180 - 60)/2 == 60",
+     "opts": [
+      [
+       "6 cm",
+       null
+      ],
+      [
+       "About 8.5 cm, as angle A is taken as a right angle",
+       "GEO-QUAD9-SPEC-SWAP"
+      ],
+      [
+       "3 cm",
+       "GEO-QUAD9-SPEC-HALF"
+      ],
+      [
+       "12 cm",
+       "GEO-QUAD9-SPEC-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A carpenter makes a door frame ABCD with AB = DC = 80 cm and AD = BC = 200 cm. He finds that AC = BD. Can he be sure that it is a rectangle?",
+     "hint": "Compare triangle ABC with triangle BAD. Then add angle A and angle B.",
+     "check": "180/2 == 90 and 80 != 200",
+     "opts": [
+      [
+       "No, as AB may still not be parallel to DC",
+       "GEO-QUAD9-SPEC-GEN"
+      ],
+      [
+       "No, equal diagonals show that it is a rhombus",
+       "GEO-QUAD9-SPEC-SWAP"
+      ],
+      [
+       "Yes, as angle A and angle B are equal and add up to 180°",
+       null
+      ],
+      [
+       "No, he must also measure each of the four angles",
+       "GEO-QUAD9-SPEC-MORE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "The diagonals of quadrilateral ABCD are perpendicular. Ajay says, \"So ABCD must be a rhombus.\" What is the best reply?",
+     "hint": "Must perpendicular lines cut each other in the middle?",
+     "check": "2**2 + 3**2 != 5**2 + 3**2",
+     "opts": [
+      [
+       "Not surely, as the diagonals may not bisect each other",
+       null
+      ],
+      [
+       "Not surely, as a rhombus must have equal diagonals",
+       "GEO-QUAD9-SPEC-SWAP"
+      ],
+      [
+       "Surely, as perpendicular diagonals are enough",
+       "GEO-QUAD9-SPEC-LESS"
+      ],
+      [
+       "Not surely, until all the four angles at the crossing are measured",
+       "GEO-QUAD9-SPEC-MORE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.8",
+   "seq": 8,
+   "facts_from": "pp. 188-192",
+   "name": "Midpoint theorem and its converse",
+   "mistakes": [
+    {
+     "code": "GEO-QUAD9-MID-HALF",
+     "short": "STEP",
+     "text": "Goes wrong with the halving: doubles where it should halve, halves where it should double, or halves once too often or once too few"
+    },
+    {
+     "code": "GEO-QUAD9-MID-SAME",
+     "short": "CON",
+     "text": "Takes the segment joining the midpoints as equal to the third side, instead of half of it"
+    },
+    {
+     "code": "GEO-QUAD9-MID-SIDE",
+     "short": "CON",
+     "text": "Joins the segment to a wrong side: takes it as half of, or parallel to, a side other than the third side, or equal to a piece of another line"
+    },
+    {
+     "code": "GEO-QUAD9-MID-WHERE",
+     "short": "CON",
+     "text": "Does not see where the theorem may be used: uses it for points that are not midpoints, or refuses it where it can be used"
+    },
+    {
+     "code": "GEO-QUAD9-MID-ANG",
+     "short": "CON",
+     "text": "Goes wrong with the angles: halves the angle along with the length, or takes corresponding angles as adding up to 180°, instead of equal"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In triangle ABC, E and F are the midpoints of AB and AC. AB = 10 cm and BC = 14 cm. How long is EF?",
+     "hint": "Which side does EF not touch?",
+     "check": "14/2 == 7",
+     "opts": [
+      [
+       "28 cm",
+       "GEO-QUAD9-MID-HALF"
+      ],
+      [
+       "14 cm",
+       "GEO-QUAD9-MID-SAME"
+      ],
+      [
+       "5 cm",
+       "GEO-QUAD9-MID-SIDE"
+      ],
+      [
+       "7 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "A line segment joins the midpoints of two sides of a triangle. How is it related to the third side?",
+     "hint": "There are two facts, one on direction and one on length.",
+     "opts": [
+      [
+       "It is parallel to it and equally long",
+       "GEO-QUAD9-MID-SAME"
+      ],
+      [
+       "It is parallel to it and half as long",
+       null
+      ],
+      [
+       "It is parallel to it and one fourth as long",
+       "GEO-QUAD9-MID-HALF"
+      ],
+      [
+       "It is parallel to it and twice as long",
+       "GEO-QUAD9-MID-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "E is the midpoint of side AB of triangle ABC. A line through E, parallel to BC, meets AC at F. What must be true?",
+     "hint": "This is the converse of the midpoint theorem.",
+     "opts": [
+      [
+       "AF = AE",
+       "GEO-QUAD9-MID-SIDE"
+      ],
+      [
+       "AF = FC",
+       null
+      ],
+      [
+       "EF = 2 × BC",
+       "GEO-QUAD9-MID-HALF"
+      ],
+      [
+       "EF = BC",
+       "GEO-QUAD9-MID-SAME"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "D and E are the midpoints of sides PQ and PR of triangle PQR. PQ = 7 cm and DE = 4.5 cm. How long is QR?",
+     "hint": "QR is the third side.",
+     "check": "2*4.5 == 9",
+     "opts": [
+      [
+       "2.25 cm",
+       "GEO-QUAD9-MID-HALF"
+      ],
+      [
+       "4.5 cm",
+       "GEO-QUAD9-MID-SAME"
+      ],
+      [
+       "3.5 cm",
+       "GEO-QUAD9-MID-SIDE"
+      ],
+      [
+       "9 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "E and F are the midpoints of sides AB and AC of triangle ABC. Angle ABC = 50° and angle ACB = 70°. What is angle AEF?",
+     "hint": "EF is parallel to BC, and AB cuts both.",
+     "check": "180 - 130 == 50 and 50 + 70 < 180",
+     "opts": [
+      [
+       "25°",
+       "GEO-QUAD9-MID-ANG"
+      ],
+      [
+       "50°",
+       null
+      ],
+      [
+       "130°",
+       "GEO-QUAD9-MID-ANG"
+      ],
+      [
+       "70°",
+       "GEO-QUAD9-MID-SIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The sides of a triangle are 8 cm, 10 cm and 12 cm. The midpoints of the three sides are joined to make a smaller triangle. What is its perimeter?",
+     "hint": "Each side of the small triangle is half of one side of the big one.",
+     "check": "(8 + 10 + 12)/2 == 15",
+     "opts": [
+      [
+       "15 cm",
+       null
+      ],
+      [
+       "30 cm",
+       "GEO-QUAD9-MID-SAME"
+      ],
+      [
+       "60 cm",
+       "GEO-QUAD9-MID-HALF"
+      ],
+      [
+       "7.5 cm",
+       "GEO-QUAD9-MID-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In triangle ABC, D is on AB with AD = 1/4 of AB, and E is on AC with AE = 1/4 of AC. DE = 3 cm. How long is BC?",
+     "hint": "Join the midpoints of AB and AC too, and use the theorem two times.",
+     "check": "3*2*2 == 12",
+     "opts": [
+      [
+       "6 cm",
+       "GEO-QUAD9-MID-WHERE"
+      ],
+      [
+       "3 cm",
+       "GEO-QUAD9-MID-SAME"
+      ],
+      [
+       "12 cm",
+       null
+      ],
+      [
+       "0.75 cm",
+       "GEO-QUAD9-MID-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Triangle ABC has a right angle at C. AC = 8 cm, BC = 6 cm and AB = 10 cm. M is the midpoint of AB. The line through M, parallel to BC, meets AC at D. How long is MD?",
+     "hint": "Where on AC is D?",
+     "check": "6/2 == 3 and 6**2 + 8**2 == 10**2",
+     "opts": [
+      [
+       "3 cm",
+       null
+      ],
+      [
+       "4 cm",
+       "GEO-QUAD9-MID-SIDE"
+      ],
+      [
+       "6 cm",
+       "GEO-QUAD9-MID-SAME"
+      ],
+      [
+       "12 cm",
+       "GEO-QUAD9-MID-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Three parallel lines cut a line p at A, B and C, and a line q at D, E and F, in the same order. AB = BC = 4 cm and DE = 5 cm. How long is EF?",
+     "hint": "Equal pieces on p give equal pieces on q.",
+     "check": "4 == 4 and 5 + 5 == 10",
+     "opts": [
+      [
+       "4 cm",
+       "GEO-QUAD9-MID-SIDE"
+      ],
+      [
+       "5 cm",
+       null
+      ],
+      [
+       "10 cm",
+       "GEO-QUAD9-MID-HALF"
+      ],
+      [
+       "2.5 cm",
+       "GEO-QUAD9-MID-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In triangle ABC, D is the midpoint of BC and E is the midpoint of AC. The line through D, parallel to BE, meets AC at F. BC = 16 cm and AC = 20 cm. How long is CF?",
+     "hint": "Look at triangle BEC first. Where is F on CE?",
+     "check": "20/2/2 == 5",
+     "opts": [
+      [
+       "10 cm",
+       "GEO-QUAD9-MID-HALF"
+      ],
+      [
+       "2.5 cm",
+       "GEO-QUAD9-MID-HALF"
+      ],
+      [
+       "4 cm",
+       "GEO-QUAD9-MID-SIDE"
+      ],
+      [
+       "5 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "In triangle ABC, AB = 6 cm, AC = 6 cm and BC = 10 cm. P is on AB with AP = 3 cm, and Q is on AC with AQ = 2 cm. Mohan says, \"PQ is half of BC, so PQ = 5 cm.\" What is the best reply?",
+     "hint": "Check P and Q one at a time.",
+     "check": "6/2 == 3 and 6/2 != 2",
+     "opts": [
+      [
+       "He cannot say so, as Q is not the midpoint of AC",
+       null
+      ],
+      [
+       "He is right, as it is enough that P is a midpoint",
+       "GEO-QUAD9-MID-WHERE"
+      ],
+      [
+       "He is wrong, as PQ is half of AB, which is 3 cm",
+       "GEO-QUAD9-MID-SIDE"
+      ],
+      [
+       "He is wrong, as PQ is equal to BC, which is 10 cm",
+       "GEO-QUAD9-MID-SAME"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The diagonals of quadrilateral ABCD are AC = 10 cm and BD = 14 cm. The midpoints of its four sides are joined in order. What is the perimeter of the new figure?",
+     "hint": "Each new side joins two midpoints in a triangle made by a diagonal.",
+     "check": "10/2 + 14/2 + 10/2 + 14/2 == 24",
+     "opts": [
+      [
+       "48 cm",
+       "GEO-QUAD9-MID-SAME"
+      ],
+      [
+       "It cannot be found, as ABCD is not a triangle",
+       "GEO-QUAD9-MID-WHERE"
+      ],
+      [
+       "12 cm",
+       "GEO-QUAD9-MID-HALF"
+      ],
+      [
+       "24 cm",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

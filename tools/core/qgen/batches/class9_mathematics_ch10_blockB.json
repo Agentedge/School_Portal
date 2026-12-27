@@ -1,0 +1,1343 @@
+{
+ "class": 9,
+ "subject": "Mathematics",
+ "chapter_no": 10,
+ "chapter_name": "Surface areas and Volumes",
+ "source": "SCERT Telangana, Mathematics Class IX, English medium, 2025-26 edition, Chapter 10 Surface Areas and Volumes, pp. 226-241 (sections 10.4 to 10.5.3, Examples 6 to 15, Exercises 10.3 and 10.4) and the summary on pp. 242-243",
+ "block": "B - cone, sphere and hemisphere",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "10.5",
+   "seq": 5,
+   "facts_from": "pp. 226-234",
+   "name": "Slant height and surface area of a cone",
+   "mistakes": [
+    {
+     "code": "MEN-VOL9-CNS-HL",
+     "short": "CON",
+     "text": "Mixes up the vertical height and the slant height of a cone: uses h where l is needed, or gives one when the other is asked"
+    },
+    {
+     "code": "MEN-VOL9-CNS-PYTH",
+     "short": "STEP",
+     "text": "Goes wrong in l² = h² + r²: adds or subtracts the lengths without squaring them, or forgets to take the square root"
+    },
+    {
+     "code": "MEN-VOL9-CNS-BASE",
+     "short": "CON",
+     "text": "Mixes up the curved and the total surface area: adds the circular base when it is not wanted, or leaves it out when it is"
+    },
+    {
+     "code": "MEN-VOL9-CNS-DIA",
+     "short": "CON",
+     "text": "Uses the diameter of the base as if it were the radius"
+    },
+    {
+     "code": "MEN-VOL9-CNS-CYL",
+     "short": "CON",
+     "text": "Uses the rule for the curved surface of a cylinder, with a 2 in it, so it takes 2πrl in place of πrl"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A right circular cone has radius 5 cm and height 12 cm. What is its slant height?",
+     "hint": "r, h and l make a right-angled triangle.",
+     "check": "sqrt(5**2 + 12**2) == 13",
+     "opts": [
+      [
+       "13 cm",
+       null
+      ],
+      [
+       "17 cm",
+       "MEN-VOL9-CNS-PYTH"
+      ],
+      [
+       "169 cm",
+       "MEN-VOL9-CNS-PYTH"
+      ],
+      [
+       "12 cm",
+       "MEN-VOL9-CNS-HL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "A cone has base radius r, height h and slant height l. What is its curved surface area?",
+     "hint": "Opened out, the curved surface is a sector.",
+     "opts": [
+      [
+       "πr(r + l)",
+       "MEN-VOL9-CNS-BASE"
+      ],
+      [
+       "πrh",
+       "MEN-VOL9-CNS-HL"
+      ],
+      [
+       "2πrl",
+       "MEN-VOL9-CNS-CYL"
+      ],
+      [
+       "πrl",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A cone has radius 7 cm, height 24 cm and slant height 25 cm. What is its curved surface area? (Take π = 22/7.)",
+     "hint": "Not every length that is given is needed.",
+     "check": "22*7*25/7 == 550",
+     "opts": [
+      [
+       "550 sq cm",
+       null
+      ],
+      [
+       "528 sq cm",
+       "MEN-VOL9-CNS-HL"
+      ],
+      [
+       "1100 sq cm",
+       "MEN-VOL9-CNS-CYL"
+      ],
+      [
+       "704 sq cm",
+       "MEN-VOL9-CNS-BASE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is the slant height of a right circular cone?",
+     "hint": "Think of the path of an ant that climbs straight up the outside.",
+     "opts": [
+      [
+       "The distance from its vertex to a point on the edge of the base",
+       null
+      ],
+      [
+       "The sum of its height and the radius of its base",
+       "MEN-VOL9-CNS-PYTH"
+      ],
+      [
+       "The difference between its height and the radius of its base",
+       "MEN-VOL9-CNS-PYTH"
+      ],
+      [
+       "The distance from its vertex to the centre of the base",
+       "MEN-VOL9-CNS-HL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A solid cone has a base of diameter 14 cm and a slant height of 13 cm. What is its total surface area? (Take π = 22/7.)",
+     "hint": "Add the circular base to the curved surface.",
+     "check": "22*7*(7 + 13)/7 == 440",
+     "opts": [
+      [
+       "286 sq cm",
+       "MEN-VOL9-CNS-BASE"
+      ],
+      [
+       "1188 sq cm",
+       "MEN-VOL9-CNS-DIA"
+      ],
+      [
+       "726 sq cm",
+       "MEN-VOL9-CNS-CYL"
+      ],
+      [
+       "440 sq cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A tent is a cone of height 8 m and base radius 6 m. How much cloth is needed for its curved surface? (Take π = 3.14.)",
+     "hint": "Find the slant height first.",
+     "check": "sqrt(8**2 + 6**2) == 10 and isclose(3.14*6*10, 188.4)",
+     "opts": [
+      [
+       "150.72 sq m",
+       "MEN-VOL9-CNS-HL"
+      ],
+      [
+       "376.8 sq m",
+       "MEN-VOL9-CNS-CYL"
+      ],
+      [
+       "188.4 sq m",
+       null
+      ],
+      [
+       "263.76 sq m",
+       "MEN-VOL9-CNS-PYTH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The curved surface area of a cone is 550 sq cm, and its base radius is 7 cm. What is its vertical height? (Take π = 22/7.)",
+     "hint": "Find l first, and then h.",
+     "check": "550/(22*7/7) == 25 and sqrt(25**2 - 7**2) == 24",
+     "opts": [
+      [
+       "25 cm",
+       "MEN-VOL9-CNS-HL"
+      ],
+      [
+       "24 cm",
+       null
+      ],
+      [
+       "18 cm",
+       "MEN-VOL9-CNS-PYTH"
+      ],
+      [
+       "576 cm",
+       "MEN-VOL9-CNS-PYTH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A sector is cut from a paper circle of radius 10 cm. The arc of the sector is 44 cm long. The two straight edges are joined to make a cone. What are the measures of the cone? (Take π = 22/7.)",
+     "hint": "The arc becomes the edge of the base.",
+     "check": "2*22*7/7 == 44",
+     "opts": [
+      [
+       "Base radius 7 cm and slant height 17 cm",
+       "MEN-VOL9-CNS-PYTH"
+      ],
+      [
+       "Base radius 7 cm and slant height 10 cm",
+       null
+      ],
+      [
+       "Base radius 7 cm and vertical height 10 cm",
+       "MEN-VOL9-CNS-HL"
+      ],
+      [
+       "Base radius 14 cm and slant height 10 cm",
+       "MEN-VOL9-CNS-DIA"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A joker's cap is a cone, open at the bottom. Its base radius is 5 cm and its height is 12 cm. How much paper do 10 such caps need? (Take π = 3.14.)",
+     "hint": "Is the bottom of a cap covered?",
+     "check": "sqrt(5**2 + 12**2) == 13 and isclose(10*3.14*5*13, 2041)",
+     "opts": [
+      [
+       "1884 sq cm",
+       "MEN-VOL9-CNS-HL"
+      ],
+      [
+       "2826 sq cm",
+       "MEN-VOL9-CNS-BASE"
+      ],
+      [
+       "2041 sq cm",
+       null
+      ],
+      [
+       "4082 sq cm",
+       "MEN-VOL9-CNS-CYL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A tent is a cylinder of radius 21 m and height 3 m, with a cone of the same radius on top of it. The height of the cone part is 20 m. How much cloth is needed for the wall and the roof? (Take π = 22/7.)",
+     "hint": "The cloth covers two curved surfaces.",
+     "check": "sqrt(20**2 + 21**2) == 29 and 2*22*21*3/7 + 22*21*29/7 == 2310",
+     "opts": [
+      [
+       "2310 sq m",
+       null
+      ],
+      [
+       "1716 sq m",
+       "MEN-VOL9-CNS-HL"
+      ],
+      [
+       "3696 sq m",
+       "MEN-VOL9-CNS-BASE"
+      ],
+      [
+       "4224 sq m",
+       "MEN-VOL9-CNS-CYL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A cone has base radius 6 cm and height 8 cm. To find its curved surface area, Kiran writes 22/7 × 6 × 8. What should he change?",
+     "hint": "What does each letter in πrl stand for?",
+     "check": "sqrt(6**2 + 8**2) == 10",
+     "opts": [
+      [
+       "He should write a 2 in front of 22/7",
+       "MEN-VOL9-CNS-CYL"
+      ],
+      [
+       "He should write 14 in place of the 8",
+       "MEN-VOL9-CNS-PYTH"
+      ],
+      [
+       "He should add 22/7 × 6 × 6 to it",
+       "MEN-VOL9-CNS-BASE"
+      ],
+      [
+       "He should write 10 in place of the 8",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The total surface area of a solid cone is 704 sq cm, and the area of its base is 154 sq cm. What is its slant height? (Take π = 22/7.)",
+     "hint": "Take away the base, and find r from the base.",
+     "check": "22*7*7/7 == 154 and (704 - 154)/(22*7/7) == 25",
+     "opts": [
+      [
+       "32 cm",
+       "MEN-VOL9-CNS-BASE"
+      ],
+      [
+       "25 cm",
+       null
+      ],
+      [
+       "12.5 cm",
+       "MEN-VOL9-CNS-CYL"
+      ],
+      [
+       "24 cm",
+       "MEN-VOL9-CNS-HL"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "10.6",
+   "seq": 6,
+   "facts_from": "pp. 229-234",
+   "name": "Volume of a cone",
+   "mistakes": [
+    {
+     "code": "MEN-VOL9-CNV-THIRD",
+     "short": "CON",
+     "text": "Goes wrong with the one third: takes the cone as equal to, half of or 3 times the cylinder of the same base and height, or uses the one third the wrong way when working back"
+    },
+    {
+     "code": "MEN-VOL9-CNV-SLANT",
+     "short": "CON",
+     "text": "Uses the slant height where the vertical height is needed"
+    },
+    {
+     "code": "MEN-VOL9-CNV-DIA",
+     "short": "CON",
+     "text": "Uses the diameter of the base as if it were the radius"
+    },
+    {
+     "code": "MEN-VOL9-CNV-SQ",
+     "short": "STEP",
+     "text": "Does not square the radius when working out a volume: uses r only once, as in 1/3 × πrh"
+    },
+    {
+     "code": "MEN-VOL9-CNV-SCALE",
+     "short": "CON",
+     "text": "Goes wrong about how the volume grows when every length of a cone becomes some times as long: takes that number itself, 3 times it, or its square, in place of its cube, and makes the same slip when working back from the volumes"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A cone has a base of diameter 14 cm, and its height is 12 cm. What is its volume? (Take π = 22/7.)",
+     "hint": "Find the radius first.",
+     "check": "22*7*7*12/7/3 == 616",
+     "opts": [
+      [
+       "1848 cu cm",
+       "MEN-VOL9-CNV-THIRD"
+      ],
+      [
+       "88 cu cm",
+       "MEN-VOL9-CNV-SQ"
+      ],
+      [
+       "616 cu cm",
+       null
+      ],
+      [
+       "2464 cu cm",
+       "MEN-VOL9-CNV-DIA"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A cone and a cylinder have the same base radius and the same height. The cylinder holds 90 cu cm of water. How much does the cone hold?",
+     "hint": "How many cones full of water fill the cylinder?",
+     "opts": [
+      [
+       "45 cu cm",
+       "MEN-VOL9-CNV-THIRD"
+      ],
+      [
+       "90 cu cm",
+       "MEN-VOL9-CNV-THIRD"
+      ],
+      [
+       "30 cu cm",
+       null
+      ],
+      [
+       "270 cu cm",
+       "MEN-VOL9-CNV-THIRD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "A cone has base radius r, vertical height h and slant height l. What is its volume?",
+     "hint": "Compare it with the cylinder πr²h.",
+     "opts": [
+      [
+       "1/3 × πrh",
+       "MEN-VOL9-CNV-SQ"
+      ],
+      [
+       "πr²h",
+       "MEN-VOL9-CNV-THIRD"
+      ],
+      [
+       "1/3 × πr²l",
+       "MEN-VOL9-CNV-SLANT"
+      ],
+      [
+       "1/3 × πr²h",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A cone has base radius 3 cm, vertical height 4 cm and slant height 5 cm. What is its volume, in terms of π?",
+     "hint": "One of these lengths is not needed.",
+     "check": "3*3*4/3 == 12",
+     "opts": [
+      [
+       "15π cu cm",
+       "MEN-VOL9-CNV-SLANT"
+      ],
+      [
+       "36π cu cm",
+       "MEN-VOL9-CNV-THIRD"
+      ],
+      [
+       "4π cu cm",
+       "MEN-VOL9-CNV-SQ"
+      ],
+      [
+       "12π cu cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "An ice-cream cone is 7 cm wide at the top, straight across, and 12 cm deep. How much ice cream just fills it to the brim? (Take π = 22/7.)",
+     "hint": "\"Straight across\" gives the diameter.",
+     "check": "22*3.5*3.5*12/7/3 == 154",
+     "opts": [
+      [
+       "616 cu cm",
+       "MEN-VOL9-CNV-DIA"
+      ],
+      [
+       "154 cu cm",
+       null
+      ],
+      [
+       "462 cu cm",
+       "MEN-VOL9-CNV-THIRD"
+      ],
+      [
+       "44 cu cm",
+       "MEN-VOL9-CNV-SQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A cone has base radius 9 cm and slant height 15 cm. What is its volume, in terms of π?",
+     "hint": "Find the vertical height first.",
+     "check": "sqrt(15**2 - 9**2) == 12 and 9*9*12/3 == 324",
+     "opts": [
+      [
+       "405π cu cm",
+       "MEN-VOL9-CNV-SLANT"
+      ],
+      [
+       "972π cu cm",
+       "MEN-VOL9-CNV-THIRD"
+      ],
+      [
+       "36π cu cm",
+       "MEN-VOL9-CNV-SQ"
+      ],
+      [
+       "324π cu cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The volume of a cone is 1232 cu cm, and its base radius is 7 cm. What is its height? (Take π = 22/7.)",
+     "hint": "Multiply the volume by 3 first.",
+     "check": "3*1232/(22*7*7/7) == 24",
+     "opts": [
+      [
+       "8 cm",
+       "MEN-VOL9-CNV-THIRD"
+      ],
+      [
+       "24 cm",
+       null
+      ],
+      [
+       "168 cm",
+       "MEN-VOL9-CNV-SQ"
+      ],
+      [
+       "6 cm",
+       "MEN-VOL9-CNV-DIA"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "An empty tank has the shape of a cone standing on its point. It is 7 m across at the top and 6 m deep. Water runs in at 2.2 cu m a minute. In how many minutes is it full? (Take π = 22/7.)",
+     "hint": "Find the volume first, and then divide.",
+     "check": "isclose(22/7*3.5**2*6/3/2.2, 35)",
+     "opts": [
+      [
+       "105 minutes",
+       "MEN-VOL9-CNV-THIRD"
+      ],
+      [
+       "140 minutes",
+       "MEN-VOL9-CNV-DIA"
+      ],
+      [
+       "10 minutes",
+       "MEN-VOL9-CNV-SQ"
+      ],
+      [
+       "35 minutes",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The radius and the height of a cone are both made 2 times as long. How does its volume change?",
+     "hint": "Try r = 1 and h = 3, and then r = 2 and h = 6.",
+     "check": "2*2*6/(1*1*3) == 8",
+     "opts": [
+      [
+       "It becomes 8 times, because 2 × 2 × 2 is 8",
+       null
+      ],
+      [
+       "It becomes 4 times, because 2 × 2 is 4",
+       "MEN-VOL9-CNV-SCALE"
+      ],
+      [
+       "It becomes 6 times, because 2 + 2 + 2 is 6",
+       "MEN-VOL9-CNV-SCALE"
+      ],
+      [
+       "It becomes 2 times, because each length is 2 times",
+       "MEN-VOL9-CNV-SCALE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Two cones have the same shape. The volume of the small cone is 2 cu cm, and the volume of the big cone is 128 cu cm. The small cone is 3 cm high. How high is the big cone?",
+     "hint": "If each length is 2 times as long, how many times is the volume? And if it is 3 times as long?",
+     "check": "128/2 == 64 and 4**3 == 64 and 3*4 == 12",
+     "opts": [
+      [
+       "24 cm",
+       "MEN-VOL9-CNV-SCALE"
+      ],
+      [
+       "64 cm",
+       "MEN-VOL9-CNV-SCALE"
+      ],
+      [
+       "12 cm",
+       null
+      ],
+      [
+       "192 cm",
+       "MEN-VOL9-CNV-SCALE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A cone has base radius 6 cm and slant height 10 cm. Lata writes: volume = 1/3 × π × 6 × 6 × 10 = 120π cu cm. What is the best reply?",
+     "hint": "Which height goes into the formula?",
+     "check": "sqrt(10**2 - 6**2) == 8 and 6*6*8/3 == 96",
+     "opts": [
+      [
+       "The working is right, so it is 120π cu cm",
+       "MEN-VOL9-CNV-SLANT"
+      ],
+      [
+       "Use 8 in place of 10, so it is 96π cu cm",
+       null
+      ],
+      [
+       "Write 6 only once, so it is 20π cu cm",
+       "MEN-VOL9-CNV-SQ"
+      ],
+      [
+       "Leave out the 1/3, so it is 360π cu cm",
+       "MEN-VOL9-CNV-THIRD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A solid metal cone has a base of diameter 12 cm and a height of 24 cm. It is melted and made into a cylinder of radius 4 cm. No metal is lost. How high is the cylinder?",
+     "hint": "The volume stays the same, and π cancels out.",
+     "check": "6*6*24/3 == 288 and 288/(4*4) == 18",
+     "opts": [
+      [
+       "54 cm",
+       "MEN-VOL9-CNV-THIRD"
+      ],
+      [
+       "72 cm",
+       "MEN-VOL9-CNV-DIA"
+      ],
+      [
+       "18 cm",
+       null
+      ],
+      [
+       "12 cm",
+       "MEN-VOL9-CNV-SQ"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "10.7",
+   "seq": 7,
+   "facts_from": "pp. 234-241",
+   "name": "Surface area of a sphere and hemisphere",
+   "mistakes": [
+    {
+     "code": "MEN-VOL9-SPS-FOUR",
+     "short": "CON",
+     "text": "Takes the wrong number of circles (πr²) for the curved surface: one, two or three for a sphere instead of four, or one or four for a hemisphere instead of two"
+    },
+    {
+     "code": "MEN-VOL9-SPS-FLAT",
+     "short": "CON",
+     "text": "Goes wrong with the flat face of a hemisphere: leaves it out when the whole surface is wanted, adds it when only the curved surface is wanted, forgets that cutting makes new flat faces, or takes whole circles for a ring-shaped rim"
+    },
+    {
+     "code": "MEN-VOL9-SPS-DIA",
+     "short": "CON",
+     "text": "Uses the diameter as if it were the radius"
+    },
+    {
+     "code": "MEN-VOL9-SPS-SCALE",
+     "short": "CON",
+     "text": "Goes wrong about how the surface area grows with the radius: takes the same number of times, 2 times that number, or its cube, instead of its square"
+    },
+    {
+     "code": "MEN-VOL9-SPS-VOL",
+     "short": "CON",
+     "text": "Uses a volume where a surface area is wanted, for example 4/3 × πr³ for a sphere or 2/3 × πr³ for a hemisphere"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A ball has a diameter of 14 cm. What is its surface area? (Take π = 22/7.)",
+     "hint": "It is equal to four circles of the same radius.",
+     "check": "4*22*7*7/7 == 616",
+     "opts": [
+      [
+       "154 sq cm",
+       "MEN-VOL9-SPS-FOUR"
+      ],
+      [
+       "616 sq cm",
+       null
+      ],
+      [
+       "308 sq cm",
+       "MEN-VOL9-SPS-FOUR"
+      ],
+      [
+       "2464 sq cm",
+       "MEN-VOL9-SPS-DIA"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "A string is wound once all over a ball, so that it just covers it. The same string is then used to fill circles that have the same radius as the ball. How many circles does it fill?",
+     "hint": "Think of the formula for the surface area of a sphere.",
+     "opts": [
+      [
+       "1",
+       "MEN-VOL9-SPS-FOUR"
+      ],
+      [
+       "4",
+       null
+      ],
+      [
+       "2",
+       "MEN-VOL9-SPS-FOUR"
+      ],
+      [
+       "3",
+       "MEN-VOL9-SPS-FOUR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A solid hemisphere has a diameter of 24 cm. What is its total surface area, in terms of π?",
+     "hint": "It has a curved face and a flat face.",
+     "check": "3*12*12 == 432",
+     "opts": [
+      [
+       "432π sq cm",
+       null
+      ],
+      [
+       "288π sq cm",
+       "MEN-VOL9-SPS-FLAT"
+      ],
+      [
+       "1152π sq cm",
+       "MEN-VOL9-SPS-VOL"
+      ],
+      [
+       "1728π sq cm",
+       "MEN-VOL9-SPS-DIA"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "A hemisphere has radius r. What is its curved surface area?",
+     "hint": "It is half of a sphere.",
+     "opts": [
+      [
+       "3πr²",
+       "MEN-VOL9-SPS-FLAT"
+      ],
+      [
+       "2πr²",
+       null
+      ],
+      [
+       "4πr²",
+       "MEN-VOL9-SPS-FOUR"
+      ],
+      [
+       "2/3 × πr³",
+       "MEN-VOL9-SPS-VOL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A globe has a radius of 10.5 cm. What is its surface area? (Take π = 22/7.)",
+     "hint": "Use 4πr².",
+     "check": "4*22*10.5*10.5/7 == 1386",
+     "opts": [
+      [
+       "693 sq cm",
+       "MEN-VOL9-SPS-FOUR"
+      ],
+      [
+       "5544 sq cm",
+       "MEN-VOL9-SPS-DIA"
+      ],
+      [
+       "4851 sq cm",
+       "MEN-VOL9-SPS-VOL"
+      ],
+      [
+       "1386 sq cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The equator of a globe is a circle 88 cm long. What is the surface area of the globe? (Take π = 22/7.)",
+     "hint": "The equator has the same radius as the globe.",
+     "check": "2*22*14/7 == 88 and 4*22*14*14/7 == 2464",
+     "opts": [
+      [
+       "2464 sq cm",
+       null
+      ],
+      [
+       "616 sq cm",
+       "MEN-VOL9-SPS-FOUR"
+      ],
+      [
+       "1232 sq cm",
+       "MEN-VOL9-SPS-FOUR"
+      ],
+      [
+       "9856 sq cm",
+       "MEN-VOL9-SPS-DIA"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The radii of two balls are in the ratio 1 : 3. What is the ratio of their surface areas?",
+     "hint": "Try radii of 1 cm and 3 cm.",
+     "check": "4*3**2/(4*1**2) == 9",
+     "opts": [
+      [
+       "1 : 3",
+       "MEN-VOL9-SPS-SCALE"
+      ],
+      [
+       "1 : 6",
+       "MEN-VOL9-SPS-SCALE"
+      ],
+      [
+       "1 : 27",
+       "MEN-VOL9-SPS-SCALE"
+      ],
+      [
+       "1 : 9",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The dome of a hall is a hemisphere of radius 7 m. Only its curved outside is painted, at Rs 10 for each sq m. What does the painting cost? (Take π = 22/7.)",
+     "hint": "Find the curved area first.",
+     "check": "2*22*7*7/7*10 == 3080",
+     "opts": [
+      [
+       "Rs 4620",
+       "MEN-VOL9-SPS-FLAT"
+      ],
+      [
+       "Rs 6160",
+       "MEN-VOL9-SPS-FOUR"
+      ],
+      [
+       "Rs 1540",
+       "MEN-VOL9-SPS-FOUR"
+      ],
+      [
+       "Rs 3080",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A sphere just fits inside a cylinder, touching its side, its top and its bottom. Compare the surface area of the sphere with the curved surface area of the cylinder.",
+     "hint": "If the radius is r, how high is the cylinder?",
+     "check": "4*1*1 == 2*1*(2*1)",
+     "opts": [
+      [
+       "The area of the sphere is half as much",
+       "MEN-VOL9-SPS-FOUR"
+      ],
+      [
+       "The area of the sphere is two thirds as much",
+       "MEN-VOL9-SPS-VOL"
+      ],
+      [
+       "The two areas are equal",
+       null
+      ],
+      [
+       "The area of the sphere is one fourth as much",
+       "MEN-VOL9-SPS-FOUR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A bowl is a hemisphere made of stone 1 cm thick. Its inner radius is 6 cm. Find its total surface area, in terms of π: outside, inside and the flat rim.",
+     "hint": "The rim is a ring between two circles.",
+     "check": "2*7**2 + 2*6**2 + (7**2 - 6**2) == 183",
+     "opts": [
+      [
+       "183π sq cm",
+       null
+      ],
+      [
+       "170π sq cm",
+       "MEN-VOL9-SPS-FLAT"
+      ],
+      [
+       "255π sq cm",
+       "MEN-VOL9-SPS-FLAT"
+      ],
+      [
+       "353π sq cm",
+       "MEN-VOL9-SPS-FOUR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A solid ball of radius r is cut into two equal halves. Radha says, \"The two halves together have the same surface area as the ball.\" What is the best reply?",
+     "hint": "What new faces did the knife make?",
+     "check": "2*(2 + 1) == 6 and 6 - 4 == 2",
+     "opts": [
+      [
+       "She is wrong. Each half has a surface of 4πr², so it is now 8πr²",
+       "MEN-VOL9-SPS-FOUR"
+      ],
+      [
+       "She is right. Each half has a surface of 2πr², so it is still 4πr²",
+       "MEN-VOL9-SPS-FLAT"
+      ],
+      [
+       "She is right. The amount of material in the ball has not changed",
+       "MEN-VOL9-SPS-VOL"
+      ],
+      [
+       "She is wrong. There are two new flat faces, so it is now 6πr²",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Two equal solid hemispheres are joined at their flat faces to make a full sphere. The total surface area of each hemisphere was 1386 sq cm. What is the surface area of the sphere?",
+     "hint": "How many circles (πr²) make up 1386 sq cm?",
+     "check": "1386/3*4 == 1848",
+     "opts": [
+      [
+       "2772 sq cm",
+       "MEN-VOL9-SPS-FLAT"
+      ],
+      [
+       "1848 sq cm",
+       null
+      ],
+      [
+       "924 sq cm",
+       "MEN-VOL9-SPS-FOUR"
+      ],
+      [
+       "1386 sq cm",
+       "MEN-VOL9-SPS-FOUR"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "10.8",
+   "seq": 8,
+   "facts_from": "pp. 237-241",
+   "name": "Volume of a sphere and hemisphere",
+   "mistakes": [
+    {
+     "code": "MEN-VOL9-SPV-FRAC",
+     "short": "STEP",
+     "text": "Takes the wrong fraction in 4/3 × πr³: leaves out the 4/3, or uses 1/3 as for a cone"
+    },
+    {
+     "code": "MEN-VOL9-SPV-HALF",
+     "short": "CON",
+     "text": "Mixes up a whole sphere and a hemisphere: does not take half for a hemisphere, or halves when it should double"
+    },
+    {
+     "code": "MEN-VOL9-SPV-DIA",
+     "short": "CON",
+     "text": "Uses the diameter as if it were the radius"
+    },
+    {
+     "code": "MEN-VOL9-SPV-AREA",
+     "short": "CON",
+     "text": "Uses a surface area where the volume is wanted, for example 4πr² for a sphere or 2πr² for a hemisphere, with the radius squared and not cubed"
+    },
+    {
+     "code": "MEN-VOL9-SPV-SCALE",
+     "short": "CON",
+     "text": "Goes wrong about how the volume grows with the radius: takes the same number of times, 3 times that number, or its square, instead of its cube"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A sphere has a diameter of 12 cm. What is its volume, in terms of π?",
+     "hint": "Find the radius, and then cube it.",
+     "check": "4*6**3/3 == 288",
+     "opts": [
+      [
+       "216π cu cm",
+       "MEN-VOL9-SPV-FRAC"
+      ],
+      [
+       "144π cu cm",
+       "MEN-VOL9-SPV-AREA"
+      ],
+      [
+       "288π cu cm",
+       null
+      ],
+      [
+       "2304π cu cm",
+       "MEN-VOL9-SPV-DIA"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "A hemisphere has radius r. What is its volume?",
+     "hint": "It is half of a sphere.",
+     "opts": [
+      [
+       "4/3 × πr³",
+       "MEN-VOL9-SPV-HALF"
+      ],
+      [
+       "2/3 × πr³",
+       null
+      ],
+      [
+       "1/3 × πr³",
+       "MEN-VOL9-SPV-FRAC"
+      ],
+      [
+       "2πr²",
+       "MEN-VOL9-SPV-AREA"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A solid hemisphere has a radius of 9 cm. What is its volume, in terms of π?",
+     "hint": "Find the volume of the full sphere, and take half.",
+     "check": "2*9**3/3 == 486",
+     "opts": [
+      [
+       "972π cu cm",
+       "MEN-VOL9-SPV-HALF"
+      ],
+      [
+       "162π cu cm",
+       "MEN-VOL9-SPV-AREA"
+      ],
+      [
+       "486π cu cm",
+       null
+      ],
+      [
+       "364.5π cu cm",
+       "MEN-VOL9-SPV-FRAC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "How much rubber is needed to make a solid ball of radius 10.5 cm? (Take π = 22/7.)",
+     "hint": "The ball is solid, so find its volume.",
+     "check": "4*22*10.5**3/7/3 == 4851",
+     "opts": [
+      [
+       "1386 cu cm",
+       "MEN-VOL9-SPV-AREA"
+      ],
+      [
+       "4851 cu cm",
+       null
+      ],
+      [
+       "38808 cu cm",
+       "MEN-VOL9-SPV-DIA"
+      ],
+      [
+       "2425.5 cu cm",
+       "MEN-VOL9-SPV-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "For which of these do you need the volume of a sphere?",
+     "hint": "Which one is about filling, and not about covering?",
+     "opts": [
+      [
+       "The metal melted to make a solid ball",
+       null
+      ],
+      [
+       "The paint for the outside of a ball",
+       "MEN-VOL9-SPV-AREA"
+      ],
+      [
+       "The foil wrapped once round a round sweet",
+       "MEN-VOL9-SPV-AREA"
+      ],
+      [
+       "The cloth stitched to cover a ball",
+       "MEN-VOL9-SPV-AREA"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A bowl is a hemisphere with an inner diameter of 42 cm. How many litres of water does it hold? (Take π = 22/7 and 1 litre = 1000 cu cm.)",
+     "hint": "Find the volume in cu cm first.",
+     "check": "2*22*21**3/7/3 == 19404 and 19404/1000 == 19.404",
+     "opts": [
+      [
+       "38.808 litres",
+       "MEN-VOL9-SPV-HALF"
+      ],
+      [
+       "155.232 litres",
+       "MEN-VOL9-SPV-DIA"
+      ],
+      [
+       "19.404 litres",
+       null
+      ],
+      [
+       "2.772 litres",
+       "MEN-VOL9-SPV-AREA"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The radii of two solid balls are in the ratio 1 : 4. What is the ratio of their volumes?",
+     "hint": "Try radii of 1 cm and 4 cm.",
+     "check": "4**3/1**3 == 64",
+     "opts": [
+      [
+       "1 : 64",
+       null
+      ],
+      [
+       "1 : 4",
+       "MEN-VOL9-SPV-SCALE"
+      ],
+      [
+       "1 : 12",
+       "MEN-VOL9-SPV-SCALE"
+      ],
+      [
+       "1 : 16",
+       "MEN-VOL9-SPV-SCALE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A solid metal ball has a diameter of 4.2 cm. Each cu cm of the metal has a mass of 10 g. What is the mass of the ball? (Take π = 22/7.)",
+     "hint": "Mass = volume × mass of 1 cu cm.",
+     "check": "isclose(4/3*22/7*2.1**3*10, 388.08)",
+     "opts": [
+      [
+       "388.08 g",
+       null
+      ],
+      [
+       "291.06 g",
+       "MEN-VOL9-SPV-FRAC"
+      ],
+      [
+       "554.4 g",
+       "MEN-VOL9-SPV-AREA"
+      ],
+      [
+       "3104.64 g",
+       "MEN-VOL9-SPV-DIA"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The volume of a sphere in cu cm and its surface area in sq cm are the same number. What is its radius?",
+     "hint": "Write 4/3 × πr³ = 4πr².",
+     "check": "isclose(4/3*3**3, 4*3**2)",
+     "opts": [
+      [
+       "4 cm",
+       "MEN-VOL9-SPV-FRAC"
+      ],
+      [
+       "6 cm",
+       "MEN-VOL9-SPV-HALF"
+      ],
+      [
+       "3 cm",
+       null
+      ],
+      [
+       "12 cm",
+       "MEN-VOL9-SPV-FRAC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A bowl is a hemisphere with an inner diameter of 18 cm. It is full of juice. The juice is poured into cylindrical cups of radius 3 cm and height 3 cm. How many cups can be filled?",
+     "hint": "Find both volumes in terms of π.",
+     "check": "2*9**3/3 == 486 and 486/(3*3*3) == 18",
+     "opts": [
+      [
+       "18",
+       null
+      ],
+      [
+       "36",
+       "MEN-VOL9-SPV-HALF"
+      ],
+      [
+       "6",
+       "MEN-VOL9-SPV-AREA"
+      ],
+      [
+       "144",
+       "MEN-VOL9-SPV-DIA"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Arjun has a solid metal ball of radius 6 cm. He says, \"If I melt it, I can make only 2 balls of radius 3 cm.\" What is the best reply?",
+     "hint": "Compare 6 × 6 × 6 with 3 × 3 × 3.",
+     "check": "6**3/3**3 == 8",
+     "opts": [
+      [
+       "He is wrong. He can make 4, because 2 × 2 is 4",
+       "MEN-VOL9-SPV-SCALE"
+      ],
+      [
+       "He is right. He can make 2, because 6 ÷ 3 is 2",
+       "MEN-VOL9-SPV-SCALE"
+      ],
+      [
+       "He is wrong. He can make 8, because 2 × 2 × 2 is 8",
+       null
+      ],
+      [
+       "He is wrong. He can make 6, because 3 × 2 is 6",
+       "MEN-VOL9-SPV-SCALE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A solid wooden toy is a hemisphere of radius 9 cm with a cone on its flat face. The cone has the same radius and is 10 cm high. What is the volume of the toy, in terms of π?",
+     "hint": "Find the two volumes one by one, and add.",
+     "check": "2*9**3/3 + 9*9*10/3 == 756",
+     "opts": [
+      [
+       "1242π cu cm",
+       "MEN-VOL9-SPV-HALF"
+      ],
+      [
+       "432π cu cm",
+       "MEN-VOL9-SPV-AREA"
+      ],
+      [
+       "634.5π cu cm",
+       "MEN-VOL9-SPV-FRAC"
+      ],
+      [
+       "756π cu cm",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1657 @@
+{
+ "class": 9,
+ "subject": "Mathematics",
+ "chapter_no": 4,
+ "chapter_name": "Lines and Angles",
+ "source": "SCERT Telangana, Mathematics Class IX, English medium, 2025-26 edition, Chapter 4 Lines and Angles, pp. 71-84 (sections 4.1 to 4.3, Exercises 4.1 and 4.2) and the summary on p. 105",
+ "block": "A - basic terms, intersecting and concurrent lines, pairs of angles",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "4.1",
+   "seq": 1,
+   "facts_from": "pp. 71-75",
+   "name": "Basic terms: line, ray, segment, collinear points",
+   "mistakes": [
+    {
+     "code": "GEO-LINE9-BASIC-ENDS",
+     "short": "CON",
+     "text": "Mixes up the end points of a line, a ray and a line segment: gives a ray none or two, or gives a line ends or a fixed length, instead of line none, ray one, segment two"
+    },
+    {
+     "code": "GEO-LINE9-BASIC-RAYDIR",
+     "short": "CON",
+     "text": "Takes ray AB and ray BA as the same ray, so that either letter may be the starting point, instead of starting at the first letter"
+    },
+    {
+     "code": "GEO-LINE9-BASIC-NEXT",
+     "short": "STEP",
+     "text": "Leaves out the longer line segments that pass over other marked points, and counts only those between neighbouring points or a few more, instead of joining every two points"
+    },
+    {
+     "code": "GEO-LINE9-BASIC-TWICE",
+     "short": "CON",
+     "text": "Takes PQ and QP as two different line segments, or a reversed order as a new line, instead of the same one"
+    },
+    {
+     "code": "GEO-LINE9-BASIC-COLLIN",
+     "short": "CON",
+     "text": "Calls points collinear because they are near each other, equally spaced or can be joined two at a time, instead of checking that one single line passes through all of them"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "How many end points does a ray have?",
+     "hint": "Think of light starting from a torch.",
+     "opts": [
+      [
+       "None, as it goes on both ways",
+       "GEO-LINE9-BASIC-ENDS"
+      ],
+      [
+       "Two, one at each end of it",
+       "GEO-LINE9-BASIC-ENDS"
+      ],
+      [
+       "One, the point where it begins",
+       null
+      ],
+      [
+       "One, and it can be either letter of its name",
+       "GEO-LINE9-BASIC-RAYDIR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "When are three points called collinear?",
+     "hint": "Think of the word \"line\" inside \"collinear\".",
+     "opts": [
+      [
+       "When any two of them can be joined",
+       "GEO-LINE9-BASIC-COLLIN"
+      ],
+      [
+       "When they are close to each other",
+       "GEO-LINE9-BASIC-COLLIN"
+      ],
+      [
+       "When they are equally far from each other",
+       "GEO-LINE9-BASIC-COLLIN"
+      ],
+      [
+       "When all of them lie on one line",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "P, R and Q are marked on a line in that order. Which statement is right?",
+     "hint": "A line segment is fixed by its two end points.",
+     "opts": [
+      [
+       "PQ and QP are the same line segment",
+       null
+      ],
+      [
+       "PQ and QP are two different line segments",
+       "GEO-LINE9-BASIC-TWICE"
+      ],
+      [
+       "Line segment PQ goes on beyond P and Q",
+       "GEO-LINE9-BASIC-ENDS"
+      ],
+      [
+       "There is no line segment PQ, as R is in between",
+       "GEO-LINE9-BASIC-NEXT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A, B and C lie on a line in that order. Which of these is the same as ray AB?",
+     "hint": "Look at where it starts and which way it goes.",
+     "opts": [
+      [
+       "Ray BA",
+       "GEO-LINE9-BASIC-RAYDIR"
+      ],
+      [
+       "Line segment AB",
+       "GEO-LINE9-BASIC-ENDS"
+      ],
+      [
+       "Ray AC",
+       null
+      ],
+      [
+       "Ray CA",
+       "GEO-LINE9-BASIC-RAYDIR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A beam of light starts from the sun and goes on in one direction without end. Which figure shows it best?",
+     "hint": "How many ends does the beam have?",
+     "opts": [
+      [
+       "A line with no end point",
+       "GEO-LINE9-BASIC-ENDS"
+      ],
+      [
+       "A ray that may start at either end",
+       "GEO-LINE9-BASIC-RAYDIR"
+      ],
+      [
+       "A ray that starts at the sun",
+       null
+      ],
+      [
+       "A line segment with two end points",
+       "GEO-LINE9-BASIC-ENDS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Four points are marked on a line. How many different line segments have two of these points as their ends?",
+     "hint": "Name the points A, B, C and D and list the pairs.",
+     "check": "len([1 for a in range(4) for b in range(4) if a < b]) == 6",
+     "opts": [
+      [
+       "3",
+       "GEO-LINE9-BASIC-NEXT"
+      ],
+      [
+       "4",
+       "GEO-LINE9-BASIC-NEXT"
+      ],
+      [
+       "12",
+       "GEO-LINE9-BASIC-TWICE"
+      ],
+      [
+       "6",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Which of these statements is true?",
+     "hint": "Test each one with a small sketch.",
+     "opts": [
+      [
+       "Only one line passes through two given points",
+       null
+      ],
+      [
+       "Ray AB is the same as ray BA",
+       "GEO-LINE9-BASIC-RAYDIR"
+      ],
+      [
+       "A line has a definite length",
+       "GEO-LINE9-BASIC-ENDS"
+      ],
+      [
+       "A ray has no end point",
+       "GEO-LINE9-BASIC-ENDS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A, B, C and D lie on a line in that order, and AB = BC = CD = 2 cm. How many different line segments with ends at these points are 4 cm long?",
+     "hint": "A 4 cm segment passes over one marked point.",
+     "check": "len([1 for a in (0, 2, 4, 6) for b in (0, 2, 4, 6) if b - a == 4]) == 2",
+     "opts": [
+      [
+       "0",
+       "GEO-LINE9-BASIC-NEXT"
+      ],
+      [
+       "1",
+       "GEO-LINE9-BASIC-NEXT"
+      ],
+      [
+       "2",
+       null
+      ],
+      [
+       "4",
+       "GEO-LINE9-BASIC-TWICE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A and B are two different points. Which points belong to both ray AB and ray BA?",
+     "hint": "Shade each ray in a sketch and look where the shading overlaps.",
+     "check": "set(range(0, 50)) & set(range(-50, 8)) == set(range(0, 8))",
+     "opts": [
+      [
+       "The points of line segment AB",
+       null
+      ],
+      [
+       "All the points, as it is one ray",
+       "GEO-LINE9-BASIC-RAYDIR"
+      ],
+      [
+       "The point A only, as both start at A",
+       "GEO-LINE9-BASIC-RAYDIR"
+      ],
+      [
+       "All the points of line AB, as rays have no ends",
+       "GEO-LINE9-BASIC-ENDS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A, B and C are three points on a line. Kiran lists the line segments as AB, BA, BC, CB, AC, CA and says there are 6. Lata lists AB and BC and says there are 2. Who is right?",
+     "hint": "Join every two points, once each.",
+     "check": "len([1 for a in range(3) for b in range(3) if a < b]) == 3",
+     "opts": [
+      [
+       "Neither, as a part of a line has no ends to name it by",
+       "GEO-LINE9-BASIC-ENDS"
+      ],
+      [
+       "Lata, there are 2",
+       "GEO-LINE9-BASIC-NEXT"
+      ],
+      [
+       "Kiran, there are 6",
+       "GEO-LINE9-BASIC-TWICE"
+      ],
+      [
+       "Neither, there are 3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A, B and C lie on line p. B, C and D lie on line q. The four points are all different. What must be true?",
+     "hint": "How many lines can pass through both B and C?",
+     "check": "all(y == 2*x + 1 for x, y in ((0, 1), (1, 3), (2, 5), (4, 9))) and (5 - 3)/(2 - 1) == 2",
+     "opts": [
+      [
+       "p ends at C and q ends at D, so they are two lines",
+       "GEO-LINE9-BASIC-ENDS"
+      ],
+      [
+       "p and q are the same line, so all four are collinear",
+       null
+      ],
+      [
+       "A and D are too far apart to be collinear with B and C",
+       "GEO-LINE9-BASIC-COLLIN"
+      ],
+      [
+       "p has BC and q has CB, so they are two different lines",
+       "GEO-LINE9-BASIC-TWICE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A, B, C and D are marked on a line in that order. One more point E is marked on the line beyond D. How many new line segments, with E as one end, are formed?",
+     "hint": "E can be joined to every point already there.",
+     "check": "5*4//2 - 4*3//2 == 4",
+     "opts": [
+      [
+       "4",
+       null
+      ],
+      [
+       "1",
+       "GEO-LINE9-BASIC-NEXT"
+      ],
+      [
+       "2",
+       "GEO-LINE9-BASIC-NEXT"
+      ],
+      [
+       "8",
+       "GEO-LINE9-BASIC-TWICE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.2",
+   "seq": 2,
+   "facts_from": "pp. 73-75",
+   "name": "Intersecting and non-intersecting lines",
+   "mistakes": [
+    {
+     "code": "GEO-LINE9-INT-TWO",
+     "short": "CON",
+     "text": "Thinks two different straight lines can meet at two or more points, instead of at one point at the most"
+    },
+    {
+     "code": "GEO-LINE9-INT-DRAWN",
+     "short": "CON",
+     "text": "Judges only by the part that is drawn: says lines do not intersect because they do not meet on the page, instead of extending them"
+    },
+    {
+     "code": "GEO-LINE9-INT-ANGLE",
+     "short": "CON",
+     "text": "Thinks lines count as intersecting only when they cross at a right angle, instead of at any angle"
+    },
+    {
+     "code": "GEO-LINE9-INT-PARGAP",
+     "short": "CON",
+     "text": "Thinks parallel lines come closer or meet somewhere far away, instead of staying the same distance apart and never meeting"
+    },
+    {
+     "code": "GEO-LINE9-INT-BOTH",
+     "short": "CON",
+     "text": "Thinks a line can cross one of two parallel lines and stay parallel to the other, so that two crossing lines are both parallel to a third line"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Two lines on a flat sheet are parallel. What is true of them?",
+     "hint": "Think of the two edges of a ruler.",
+     "opts": [
+      [
+       "They meet, but not at a right angle",
+       "GEO-LINE9-INT-ANGLE"
+      ],
+      [
+       "They meet at one point that is very far away",
+       "GEO-LINE9-INT-PARGAP"
+      ],
+      [
+       "They slowly come closer to each other",
+       "GEO-LINE9-INT-PARGAP"
+      ],
+      [
+       "They never meet, however far they are extended",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "At how many points do two different intersecting lines meet?",
+     "hint": "Draw two straight lines that cross.",
+     "opts": [
+      [
+       "At one point if the angle is 90°, or else at none",
+       "GEO-LINE9-INT-ANGLE"
+      ],
+      [
+       "At exactly two points",
+       "GEO-LINE9-INT-TWO"
+      ],
+      [
+       "At two or more points",
+       "GEO-LINE9-INT-TWO"
+      ],
+      [
+       "At exactly one point",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The two long edges of a ruler are 3 cm apart all along. If both edges are drawn as lines and extended, what happens?",
+     "hint": "Does the gap change?",
+     "opts": [
+      [
+       "They come closer and closer but never meet",
+       "GEO-LINE9-INT-PARGAP"
+      ],
+      [
+       "They stay 3 cm apart and never meet",
+       null
+      ],
+      [
+       "They meet at two points, one on each side",
+       "GEO-LINE9-INT-TWO"
+      ],
+      [
+       "They meet at one point far away",
+       "GEO-LINE9-INT-PARGAP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Two lines do not meet on Anil's page, but the gap between them gets smaller towards the right. What are they?",
+     "hint": "A line does not stop at the edge of the page.",
+     "opts": [
+      [
+       "Intersecting lines that will meet at two points",
+       "GEO-LINE9-INT-TWO"
+      ],
+      [
+       "Parallel lines, as the gap may get smaller",
+       "GEO-LINE9-INT-PARGAP"
+      ],
+      [
+       "Intersecting lines that meet at one point off the page",
+       null
+      ],
+      [
+       "Non-intersecting lines, as they do not meet on the page",
+       "GEO-LINE9-INT-DRAWN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Two straight roads cross at an angle of 40°. Do they show intersecting lines?",
+     "hint": "What is needed for two lines to be called intersecting?",
+     "opts": [
+      [
+       "No, because the angle is not 90°",
+       "GEO-LINE9-INT-ANGLE"
+      ],
+      [
+       "Yes, but only after they are turned to 90°",
+       "GEO-LINE9-INT-ANGLE"
+      ],
+      [
+       "Yes, because they have one common point",
+       null
+      ],
+      [
+       "No, because they need two common points",
+       "GEO-LINE9-INT-TWO"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Lines p and q are different and meet at A. B is another point on p. Can B lie on q as well?",
+     "hint": "How many lines pass through two given points?",
+     "opts": [
+      [
+       "Yes, if p and q do not cross at 90°",
+       "GEO-LINE9-INT-ANGLE"
+      ],
+      [
+       "No, two different lines share only one point",
+       null
+      ],
+      [
+       "Yes, B will be on q when q is drawn longer",
+       "GEO-LINE9-INT-TWO"
+      ],
+      [
+       "Yes, two lines can share two points",
+       "GEO-LINE9-INT-TWO"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Lines a and b cross each other. Line c, on the same flat page, is parallel to a. What about b and c?",
+     "hint": "Can two crossing lines both be parallel to c?",
+     "opts": [
+      [
+       "b crosses c only if b is at 90° to a",
+       "GEO-LINE9-INT-ANGLE"
+      ],
+      [
+       "b crosses c at one point",
+       null
+      ],
+      [
+       "b is also parallel to c",
+       "GEO-LINE9-INT-BOTH"
+      ],
+      [
+       "b crosses c at two points",
+       "GEO-LINE9-INT-TWO"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Lines l and m are parallel. Line t, on the same page, is not parallel to them. At how many points in all do these three lines cross one another?",
+     "hint": "Take the lines two at a time.",
+     "check": "len([1 for a, b in ((0, 0), (0, 1), (0, 1)) if a != b]) == 2",
+     "opts": [
+      [
+       "2",
+       null
+      ],
+      [
+       "1",
+       "GEO-LINE9-INT-BOTH"
+      ],
+      [
+       "3",
+       "GEO-LINE9-INT-PARGAP"
+      ],
+      [
+       "4",
+       "GEO-LINE9-INT-TWO"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The gap between two straight lines is 6 cm at one place and 4 cm at a place 10 cm further to the right. What can you say about them?",
+     "hint": "How much does the gap fall in every 10 cm?",
+     "check": "6 - 4 == 2 and 4 // 2 * 10 == 20",
+     "opts": [
+      [
+       "They meet once on the right and once on the left",
+       "GEO-LINE9-INT-TWO"
+      ],
+      [
+       "They are parallel, as a gap may become smaller",
+       "GEO-LINE9-INT-PARGAP"
+      ],
+      [
+       "They do not meet, as there is still a gap of 4 cm",
+       "GEO-LINE9-INT-DRAWN"
+      ],
+      [
+       "They meet 20 cm further to the right",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi draws lines l and m, each parallel to line n, on one page. He then says, \"l and m cross each other at a point.\" What is the best reply?",
+     "hint": "Can two crossing lines both be parallel to n?",
+     "check": "not any(a == n and b == n and a != b for a in range(6) for b in range(6) for n in range(6))",
+     "opts": [
+      [
+       "It is possible, but only if they cross at 90°",
+       "GEO-LINE9-INT-ANGLE"
+      ],
+      [
+       "It is not possible, as they would cross at two points",
+       "GEO-LINE9-INT-TWO"
+      ],
+      [
+       "It is possible, as both can be parallel to n and cross",
+       "GEO-LINE9-INT-BOTH"
+      ],
+      [
+       "It is not possible, as both are parallel to n",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Three lines are parallel to one another. Two more lines on the same page are parallel to each other, but not to the first three. How many crossing points are there in all?",
+     "hint": "Each of the two lines crosses how many of the three?",
+     "check": "len([1 for i in range(5) for j in range(5) if i < j and (0, 0, 0, 1, 1)[i] != (0, 0, 0, 1, 1)[j]]) == 6",
+     "opts": [
+      [
+       "3",
+       "GEO-LINE9-INT-BOTH"
+      ],
+      [
+       "6",
+       null
+      ],
+      [
+       "10",
+       "GEO-LINE9-INT-PARGAP"
+      ],
+      [
+       "12",
+       "GEO-LINE9-INT-TWO"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The gap between lines a and b is 5 cm at the top of a sheet and 5 cm at the bottom. The gap between lines c and d is 5 cm at the top and 4.9 cm at the bottom. No lines meet on the sheet. Which lines meet when extended?",
+     "hint": "Compare the two gaps of each pair.",
+     "check": "5 - 5 == 0 and 5 - 4.9 > 0",
+     "opts": [
+      [
+       "None of them, as none meet on the sheet",
+       "GEO-LINE9-INT-DRAWN"
+      ],
+      [
+       "Both pairs, at points far away",
+       "GEO-LINE9-INT-PARGAP"
+      ],
+      [
+       "Only c and d, at two points",
+       "GEO-LINE9-INT-TWO"
+      ],
+      [
+       "Only c and d, at one point",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.10",
+   "seq": 3,
+   "facts_from": "p. 74",
+   "name": "Concurrent lines",
+   "mistakes": [
+    {
+     "code": "GEO-LINE9-CONC-PAIR",
+     "short": "CON",
+     "text": "Calls two lines that meet concurrent, instead of asking for at least three lines"
+    },
+    {
+     "code": "GEO-LINE9-CONC-MANY",
+     "short": "CON",
+     "text": "Calls lines concurrent when they cross one another at different points, instead of all at one point"
+    },
+    {
+     "code": "GEO-LINE9-CONC-PAR",
+     "short": "CON",
+     "text": "Thinks concurrent lines are lines that run along together without meeting, like parallel lines"
+    },
+    {
+     "code": "GEO-LINE9-CONC-POINTS",
+     "short": "CON",
+     "text": "Mixes up concurrent lines (many lines through one point) with collinear points (many points on one line)"
+    },
+    {
+     "code": "GEO-LINE9-CONC-LIMIT",
+     "short": "CON",
+     "text": "Thinks only one, two or a few lines can pass through the same point, instead of as many as we like"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What are concurrent lines?",
+     "hint": "Count the lines and count the meeting points.",
+     "opts": [
+      [
+       "Three or more lines that pass through one point",
+       null
+      ],
+      [
+       "Any two lines that pass through one point",
+       "GEO-LINE9-CONC-PAIR"
+      ],
+      [
+       "Three or more lines that never meet",
+       "GEO-LINE9-CONC-PAR"
+      ],
+      [
+       "Three or more points that lie on one line",
+       "GEO-LINE9-CONC-POINTS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Lines p and q meet at K. Line r also passes through K. M is a point on p only, and N is a point on q only. Which is the point of concurrence of p, q and r?",
+     "hint": "Which point is on all three lines?",
+     "opts": [
+      [
+       "K only",
+       null
+      ],
+      [
+       "None, as concurrent lines do not meet",
+       "GEO-LINE9-CONC-PAR"
+      ],
+      [
+       "None, as a third line cannot pass through K",
+       "GEO-LINE9-CONC-LIMIT"
+      ],
+      [
+       "K, M and N together",
+       "GEO-LINE9-CONC-MANY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these shows concurrent lines?",
+     "hint": "Look for one meeting point and enough lines.",
+     "opts": [
+      [
+       "Three straight roads that cross to make a triangle",
+       "GEO-LINE9-CONC-MANY"
+      ],
+      [
+       "Two straight roads that cross at one spot",
+       "GEO-LINE9-CONC-PAIR"
+      ],
+      [
+       "Three straight roads that all cross at one spot",
+       null
+      ],
+      [
+       "Three straight roads that run side by side",
+       "GEO-LINE9-CONC-PAR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "How are concurrent lines different from a pair of intersecting lines?",
+     "hint": "Think of how many lines are needed.",
+     "opts": [
+      [
+       "There is no difference, two lines are enough",
+       "GEO-LINE9-CONC-PAIR"
+      ],
+      [
+       "At least three lines pass through the same point",
+       null
+      ],
+      [
+       "The lines must not meet at any point",
+       "GEO-LINE9-CONC-PAR"
+      ],
+      [
+       "The lines must meet at three different points",
+       "GEO-LINE9-CONC-MANY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "How many lines can be drawn through one given point?",
+     "hint": "Keep turning a ruler about the point.",
+     "opts": [
+      [
+       "Only one",
+       "GEO-LINE9-CONC-LIMIT"
+      ],
+      [
+       "Only two",
+       "GEO-LINE9-CONC-LIMIT"
+      ],
+      [
+       "As many as we like",
+       null
+      ],
+      [
+       "Only four",
+       "GEO-LINE9-CONC-LIMIT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Five different lines are concurrent. How many meeting points do these five lines have in all?",
+     "hint": "Where does each pair of these lines meet?",
+     "check": "len({(0, m*0) for m in range(1, 6)}) == 1 and 5*4//2 == 10",
+     "opts": [
+      [
+       "1",
+       null
+      ],
+      [
+       "0",
+       "GEO-LINE9-CONC-PAR"
+      ],
+      [
+       "5",
+       "GEO-LINE9-CONC-MANY"
+      ],
+      [
+       "10",
+       "GEO-LINE9-CONC-MANY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Lines a and b meet at P. Lines b and c meet at Q, which is a different point. Are a, b and c concurrent?",
+     "hint": "Is there one point that is on all three?",
+     "opts": [
+      [
+       "Yes, because P and Q lie on the same line",
+       "GEO-LINE9-CONC-POINTS"
+      ],
+      [
+       "No, because no one point is on all three lines",
+       null
+      ],
+      [
+       "Yes, because two lines meeting at P is enough",
+       "GEO-LINE9-CONC-PAIR"
+      ],
+      [
+       "Yes, because each line meets another line",
+       "GEO-LINE9-CONC-MANY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Lines a, b and c pass through X. Line d does not pass through X, but it crosses a, b and c at three other points. Which lines are concurrent?",
+     "hint": "Find the point shared by at least three lines.",
+     "opts": [
+      [
+       "a and d",
+       "GEO-LINE9-CONC-PAIR"
+      ],
+      [
+       "None, as X can be on only two of the lines",
+       "GEO-LINE9-CONC-LIMIT"
+      ],
+      [
+       "a, b, c and d",
+       "GEO-LINE9-CONC-MANY"
+      ],
+      [
+       "a, b and c",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Two lines cross at O. What is the least that must be done to get concurrent lines?",
+     "hint": "How many lines must share the point?",
+     "check": "2 + 1 == 3",
+     "opts": [
+      [
+       "Draw 1 more line through O",
+       null
+      ],
+      [
+       "Draw 1 more line that cuts both, but not at O",
+       "GEO-LINE9-CONC-MANY"
+      ],
+      [
+       "Start at a new point, as O can take no more lines",
+       "GEO-LINE9-CONC-LIMIT"
+      ],
+      [
+       "Draw nothing, the 2 lines are already concurrent",
+       "GEO-LINE9-CONC-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Kavya extends the three sides of a triangle as lines. She says, \"Every two of these lines meet, so the three lines are concurrent.\" What is the best reply?",
+     "hint": "Where are the meeting points?",
+     "check": "len({(0, 0), (1, 0), (0, 1)}) == 3",
+     "opts": [
+      [
+       "She is right, as two lines that meet are enough",
+       "GEO-LINE9-CONC-PAIR"
+      ],
+      [
+       "She is wrong, as three lines can never share a point",
+       "GEO-LINE9-CONC-LIMIT"
+      ],
+      [
+       "She is wrong, as they meet at three different points",
+       null
+      ],
+      [
+       "She is right, as every line meets the other two",
+       "GEO-LINE9-CONC-MANY"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Six lines are drawn. Four of them pass through P. The other two do not pass through P, and they meet each other at Q. No other line passes through Q. Which statement is right?",
+     "hint": "Count the lines at P and at Q.",
+     "check": "[n for n in (4, 2) if n >= 3] == [4]",
+     "opts": [
+      [
+       "The four lines at P are concurrent, and so are the two at Q",
+       "GEO-LINE9-CONC-PAIR"
+      ],
+      [
+       "All six lines are concurrent, as they cross one another",
+       "GEO-LINE9-CONC-MANY"
+      ],
+      [
+       "No lines are concurrent, as P can be on only two lines",
+       "GEO-LINE9-CONC-LIMIT"
+      ],
+      [
+       "The four lines at P are concurrent, the two at Q are not",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Lines l, m and n are concurrent at O. Line t does not pass through O and is not parallel to any of them. At how many points do these four lines cross in all?",
+     "hint": "Count O first, and then the points on t.",
+     "check": "len({(0.0, 0.0)} | {(6/(m + 1), 6*m/(m + 1)) for m in (1, 2, 3)}) == 4",
+     "opts": [
+      [
+       "6: a different point for every two lines",
+       "GEO-LINE9-CONC-MANY"
+      ],
+      [
+       "3: the points on t, as l, m and n do not meet",
+       "GEO-LINE9-CONC-PAR"
+      ],
+      [
+       "4: O and three points on t",
+       null
+      ],
+      [
+       "2: O, and one for t as its points are collinear",
+       "GEO-LINE9-CONC-POINTS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.3",
+   "seq": 4,
+   "facts_from": "pp. 75-79",
+   "name": "Pairs of angles: complementary, supplementary, adjacent, linear pair",
+   "mistakes": [
+    {
+     "code": "GEO-LINE9-PAIR-SWAP",
+     "short": "CON",
+     "text": "Mixes up the totals: 90° for complementary, 180° for supplementary angles and a linear pair, and 360° for conjugate angles"
+    },
+    {
+     "code": "GEO-LINE9-PAIR-LINEAR",
+     "short": "CON",
+     "text": "Thinks that angles adding up to 180° always form a linear pair, or that adjacent angles always add up to 180°, instead of a linear pair needing both"
+    },
+    {
+     "code": "GEO-LINE9-PAIR-ADJ",
+     "short": "CON",
+     "text": "Judges adjacent angles wrongly: looks only for a common vertex or arm, or is put off because the other arms differ, instead of checking that the common arm lies between the two angles"
+    },
+    {
+     "code": "GEO-LINE9-PAIR-EQ",
+     "short": "CON",
+     "text": "Thinks the two angles of a pair must be equal to each other"
+    },
+    {
+     "code": "GEO-LINE9-PAIR-PART",
+     "short": "STEP",
+     "text": "Stops at the wrong quantity in a ratio or x question: gives one part, the other angle, or an angle where x is asked"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the complementary angle of 62°?",
+     "hint": "The two angles together make a right angle.",
+     "check": "90 - 62 == 28",
+     "opts": [
+      [
+       "62°",
+       "GEO-LINE9-PAIR-EQ"
+      ],
+      [
+       "118°",
+       "GEO-LINE9-PAIR-SWAP"
+      ],
+      [
+       "28°",
+       null
+      ],
+      [
+       "298°",
+       "GEO-LINE9-PAIR-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the supplementary angle of 75°?",
+     "hint": "The two angles together make a straight angle.",
+     "check": "180 - 75 == 105",
+     "opts": [
+      [
+       "105°",
+       null
+      ],
+      [
+       "15°",
+       "GEO-LINE9-PAIR-SWAP"
+      ],
+      [
+       "75°",
+       "GEO-LINE9-PAIR-EQ"
+      ],
+      [
+       "285°",
+       "GEO-LINE9-PAIR-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "When are two angles called supplementary?",
+     "hint": "Think of a straight angle.",
+     "opts": [
+      [
+       "When their sum is 180°",
+       null
+      ],
+      [
+       "When their sum is 90°",
+       "GEO-LINE9-PAIR-SWAP"
+      ],
+      [
+       "When their sum is 360°",
+       "GEO-LINE9-PAIR-SWAP"
+      ],
+      [
+       "When they are equal to each other",
+       "GEO-LINE9-PAIR-EQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What must two angles have to be called adjacent angles?",
+     "hint": "Think of two rooms with one wall between them.",
+     "opts": [
+      [
+       "A common vertex, a common arm and a sum of 180°",
+       "GEO-LINE9-PAIR-LINEAR"
+      ],
+      [
+       "A common vertex, and nothing more",
+       "GEO-LINE9-PAIR-ADJ"
+      ],
+      [
+       "A common vertex, and a common arm between them",
+       null
+      ],
+      [
+       "A common vertex, a common arm and the same size",
+       "GEO-LINE9-PAIR-EQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "O is a point on line AB, and ray OC stands on the line at O. What are angles AOC and COB?",
+     "hint": "Together they make the straight angle AOB.",
+     "opts": [
+      [
+       "A linear pair, with a sum of 90°",
+       "GEO-LINE9-PAIR-SWAP"
+      ],
+      [
+       "A linear pair, with a sum of 180°",
+       null
+      ],
+      [
+       "A linear pair, with two equal angles",
+       "GEO-LINE9-PAIR-EQ"
+      ],
+      [
+       "Not adjacent, as OA and OB are different arms",
+       "GEO-LINE9-PAIR-ADJ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Two complementary angles are in the ratio 2 : 3. What is the larger angle?",
+     "hint": "First find how many equal parts make the total.",
+     "check": "90/(2 + 3)*3 == 54",
+     "opts": [
+      [
+       "18°",
+       "GEO-LINE9-PAIR-PART"
+      ],
+      [
+       "36°",
+       "GEO-LINE9-PAIR-PART"
+      ],
+      [
+       "54°",
+       null
+      ],
+      [
+       "108°",
+       "GEO-LINE9-PAIR-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The two angles of a linear pair are 3x and x + 40°. What is the value of x?",
+     "hint": "Write the sum of the two angles.",
+     "check": "3*35 + (35 + 40) == 180",
+     "opts": [
+      [
+       "12.5°",
+       "GEO-LINE9-PAIR-SWAP"
+      ],
+      [
+       "35°",
+       null
+      ],
+      [
+       "20°",
+       "GEO-LINE9-PAIR-EQ"
+      ],
+      [
+       "105°",
+       "GEO-LINE9-PAIR-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "An angle of 120° is drawn on one page and an angle of 60° on another page. What are these two angles?",
+     "hint": "Add them, and then look for a common arm.",
+     "opts": [
+      [
+       "Complementary, but not a linear pair",
+       "GEO-LINE9-PAIR-SWAP"
+      ],
+      [
+       "Supplementary, but not a linear pair",
+       null
+      ],
+      [
+       "Supplementary, and so also a linear pair",
+       "GEO-LINE9-PAIR-LINEAR"
+      ],
+      [
+       "Not supplementary, as they are not equal",
+       "GEO-LINE9-PAIR-EQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Angle AOB is 70°. Ray OC lies inside it, and angle AOC is 30°. Are angles AOB and AOC adjacent angles?",
+     "hint": "On which side of OA are OB and OC?",
+     "opts": [
+      [
+       "No, OB and OC are on the same side of OA",
+       null
+      ],
+      [
+       "Yes, they have the vertex O and the arm OA in common",
+       "GEO-LINE9-PAIR-ADJ"
+      ],
+      [
+       "No, the sum of the two angles is not 180°",
+       "GEO-LINE9-PAIR-LINEAR"
+      ],
+      [
+       "No, the two angles are not equal",
+       "GEO-LINE9-PAIR-EQ"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "An angle is 30° more than its complementary angle. What is the angle?",
+     "hint": "Call the smaller angle x.",
+     "check": "60 + (60 - 30) == 90",
+     "opts": [
+      [
+       "30°",
+       "GEO-LINE9-PAIR-PART"
+      ],
+      [
+       "60°",
+       null
+      ],
+      [
+       "75°",
+       "GEO-LINE9-PAIR-EQ"
+      ],
+      [
+       "105°",
+       "GEO-LINE9-PAIR-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The supplementary angle of an angle is 4 times its complementary angle. What is the angle?",
+     "hint": "Write both in terms of x: 180 - x and 90 - x.",
+     "check": "180 - 60 == 4*(90 - 60)",
+     "opts": [
+      [
+       "60°",
+       null
+      ],
+      [
+       "30°",
+       "GEO-LINE9-PAIR-PART"
+      ],
+      [
+       "45°",
+       "GEO-LINE9-PAIR-EQ"
+      ],
+      [
+       "120°",
+       "GEO-LINE9-PAIR-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Angles AOB and BOC are adjacent, with OB between them. They measure 110° and 70°. Arun says, \"So A, O and C lie on one line.\" Is he right?",
+     "hint": "Add the angles, and remember when the outer arms form a line.",
+     "check": "110 + 70 == 180",
+     "opts": [
+      [
+       "Yes, as these two adjacent angles add up to 180°",
+       null
+      ],
+      [
+       "No, as each angle must be 90° for a line",
+       "GEO-LINE9-PAIR-EQ"
+      ],
+      [
+       "No, as the sum must be 90° for a line",
+       "GEO-LINE9-PAIR-SWAP"
+      ],
+      [
+       "No, as OA and OC differ, so the angles are not adjacent",
+       "GEO-LINE9-PAIR-ADJ"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.4",
+   "seq": 5,
+   "facts_from": "pp. 79-83",
+   "name": "Vertically opposite angles",
+   "mistakes": [
+    {
+     "code": "GEO-LINE9-VOA-SUPP",
+     "short": "CON",
+     "text": "Thinks vertically opposite angles add up to 180°, instead of being equal"
+    },
+    {
+     "code": "GEO-LINE9-VOA-NEXT",
+     "short": "CON",
+     "text": "Takes two angles that are next to each other, with a common arm, as vertically opposite, and so as equal, instead of adding up to 180°"
+    },
+    {
+     "code": "GEO-LINE9-VOA-ANY",
+     "short": "CON",
+     "text": "Thinks any two angles, or any two equal angles, with a common vertex are vertically opposite, instead of checking that their arms form two straight lines"
+    },
+    {
+     "code": "GEO-LINE9-VOA-PART",
+     "short": "STEP",
+     "text": "Stops half-way: gives only the first pair, the value of x, or one part of a ratio, or gives the angle where x is asked"
+    },
+    {
+     "code": "GEO-LINE9-VOA-TOTAL",
+     "short": "CON",
+     "text": "Uses the wrong total: 360° or 90° for the angles on one side of a line, instead of 180°"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Two lines cross each other. What is always true of a pair of vertically opposite angles?",
+     "hint": "Open a pair of scissors and look at the two sides.",
+     "opts": [
+      [
+       "They add up to 180°",
+       "GEO-LINE9-VOA-SUPP"
+      ],
+      [
+       "They are equal",
+       null
+      ],
+      [
+       "They need only a common vertex, not straight lines",
+       "GEO-LINE9-VOA-ANY"
+      ],
+      [
+       "They have a common arm",
+       "GEO-LINE9-VOA-NEXT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Lines AB and CD cross at O, and angle AOC is 50°. Which other angle must be 50°?",
+     "hint": "Look straight across O.",
+     "opts": [
+      [
+       "Angle COB",
+       "GEO-LINE9-VOA-NEXT"
+      ],
+      [
+       "Angle AOD",
+       "GEO-LINE9-VOA-NEXT"
+      ],
+      [
+       "None, as the angle opposite to it is 130°",
+       "GEO-LINE9-VOA-SUPP"
+      ],
+      [
+       "Angle BOD",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Two lines cross, and one of the four angles is 75°. What is the angle next to it?",
+     "hint": "The two angles stand on one line.",
+     "check": "180 - 75 == 105",
+     "opts": [
+      [
+       "15°",
+       "GEO-LINE9-VOA-TOTAL"
+      ],
+      [
+       "75°",
+       "GEO-LINE9-VOA-NEXT"
+      ],
+      [
+       "285°",
+       "GEO-LINE9-VOA-TOTAL"
+      ],
+      [
+       "105°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "How many pairs of vertically opposite angles are formed when two lines cross?",
+     "hint": "Number the four angles 1, 2, 3 and 4 in order.",
+     "opts": [
+      [
+       "1",
+       "GEO-LINE9-VOA-PART"
+      ],
+      [
+       "4",
+       "GEO-LINE9-VOA-NEXT"
+      ],
+      [
+       "2",
+       null
+      ],
+      [
+       "6",
+       "GEO-LINE9-VOA-ANY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What makes two angles a pair of vertically opposite angles?",
+     "hint": "Think of the letter X.",
+     "opts": [
+      [
+       "They have the same vertex, and nothing more is needed",
+       "GEO-LINE9-VOA-ANY"
+      ],
+      [
+       "They are made by two crossing lines and share no arm",
+       null
+      ],
+      [
+       "They have the same vertex and add up to 180°",
+       "GEO-LINE9-VOA-SUPP"
+      ],
+      [
+       "They have the same vertex and one common arm",
+       "GEO-LINE9-VOA-NEXT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Lines PQ and RS cross at O. Angle POR : angle ROQ = 3 : 7. What is angle SOQ, which is vertically opposite to angle POR?",
+     "hint": "Angles POR and ROQ form a linear pair.",
+     "check": "180/(3 + 7)*3 == 54",
+     "opts": [
+      [
+       "54°",
+       null
+      ],
+      [
+       "18°",
+       "GEO-LINE9-VOA-PART"
+      ],
+      [
+       "27°",
+       "GEO-LINE9-VOA-TOTAL"
+      ],
+      [
+       "108°",
+       "GEO-LINE9-VOA-TOTAL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Two vertically opposite angles are 3x + 10° and x + 50°. What is x?",
+     "hint": "What do you know about the two angles?",
+     "check": "3*20 + 10 == 20 + 50",
+     "opts": [
+      [
+       "30°",
+       "GEO-LINE9-VOA-SUPP"
+      ],
+      [
+       "40°",
+       "GEO-LINE9-VOA-PART"
+      ],
+      [
+       "70°",
+       "GEO-LINE9-VOA-PART"
+      ],
+      [
+       "20°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "O is a point on line AB. Two rays from O, on the same side of AB, make three angles 2x, 3x and 40° in a row. What is x?",
+     "hint": "The three angles fill the straight angle AOB.",
+     "check": "2*28 + 3*28 + 40 == 180",
+     "opts": [
+      [
+       "10°",
+       "GEO-LINE9-VOA-TOTAL"
+      ],
+      [
+       "64°",
+       "GEO-LINE9-VOA-TOTAL"
+      ],
+      [
+       "84°",
+       "GEO-LINE9-VOA-PART"
+      ],
+      [
+       "28°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Three lines cross at one point and make six angles. One of them, x, lies between an angle of 40° and an angle of 60°. What is x?",
+     "hint": "These three angles in a row lie on one line.",
+     "check": "180 - 40 - 60 == 80",
+     "opts": [
+      [
+       "40°",
+       "GEO-LINE9-VOA-NEXT"
+      ],
+      [
+       "80°",
+       null
+      ],
+      [
+       "60°",
+       "GEO-LINE9-VOA-NEXT"
+      ],
+      [
+       "260°",
+       "GEO-LINE9-VOA-TOTAL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Two lines cross. The sum of one pair of vertically opposite angles is 130°. What is each of the other two angles?",
+     "hint": "How large is each angle of the first pair?",
+     "check": "180 - 130/2 == 115",
+     "opts": [
+      [
+       "295°",
+       "GEO-LINE9-VOA-TOTAL"
+      ],
+      [
+       "No such lines, as the sum must be 180°",
+       "GEO-LINE9-VOA-SUPP"
+      ],
+      [
+       "115°",
+       null
+      ],
+      [
+       "25°",
+       "GEO-LINE9-VOA-TOTAL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Rays OA, OB, OC and OD start from O, going round in that order. Angles AOB and COD are both 60°. Rita says, \"They are equal, so they are vertically opposite.\" What is the best reply?",
+     "hint": "Must OA and OC make one straight line?",
+     "check": "60 - 0 == 160 - 100 and 100 - 0 != 180",
+     "opts": [
+      [
+       "Never, as vertically opposite angles share an arm",
+       "GEO-LINE9-VOA-NEXT"
+      ],
+      [
+       "Always, as they are equal and have the same vertex",
+       "GEO-LINE9-VOA-ANY"
+      ],
+      [
+       "Never, as one should be 60° and the other 120°",
+       "GEO-LINE9-VOA-SUPP"
+      ],
+      [
+       "Not always, the rays must also make two straight lines",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Three lines cross at O. Three angles in a row, which together make a straight angle, are in the ratio 2 : 3 : 4. What is the angle vertically opposite to the largest of them?",
+     "hint": "Find the largest angle first.",
+     "check": "180/(2 + 3 + 4)*4 == 80",
+     "opts": [
+      [
+       "20°",
+       "GEO-LINE9-VOA-PART"
+      ],
+      [
+       "80°",
+       null
+      ],
+      [
+       "100°",
+       "GEO-LINE9-VOA-SUPP"
+      ],
+      [
+       "160°",
+       "GEO-LINE9-VOA-TOTAL"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

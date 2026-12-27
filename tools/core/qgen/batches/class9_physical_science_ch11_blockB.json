@@ -1,0 +1,1324 @@
+{
+ "class": 9,
+ "subject": "Physical Science",
+ "chapter_no": 11,
+ "chapter_name": "Heat",
+ "source": "SCERT Telangana, Physical Science Class IX, English medium, 2025-26 edition, Chapter 11 Heat, pp. 197-201 (lab activity with lead shots and calorimeter, Activities 8-10, evaporation, condensation, humidity, dew and fog), the \"Think and discuss\" box and the summary on p. 204 and the exercises on pp. 205-206",
+ "block": "B - finding the specific heat of a solid, evaporation, condensation, humidity, dew and fog",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "11.11",
+   "seq": 5,
+   "facts_from": "pp. 197-198",
+   "name": "Finding the specific heat of a solid",
+   "mistakes": [
+    {
+     "code": "PS-HEAT9-LAB-MASS",
+     "short": "CALC",
+     "text": "Uses a combined mass (calorimeter with water, or everything together) or the wrong subtraction as the mass of the water or of the solid, instead of subtracting to get each one alone"
+    },
+    {
+     "code": "PS-HEAT9-LAB-CAL",
+     "short": "MECH",
+     "text": "Counts only one of the two things that gain heat, mostly forgetting the calorimeter, instead of adding the heat gained by the water and by the calorimeter"
+    },
+    {
+     "code": "PS-HEAT9-LAB-CHG",
+     "short": "CALC",
+     "text": "Mixes up the changes in temperature: swaps the solid's fall with the water's rise, takes them to be equal, or uses a reading or the gap between the two starting temperatures as the change"
+    },
+    {
+     "code": "PS-HEAT9-LAB-LEAK",
+     "short": "MECH",
+     "text": "Thinks heat lost to the air on the way does not matter or is meant to happen, instead of moving the hot solid quickly so that very little heat is lost"
+    },
+    {
+     "code": "PS-HEAT9-LAB-INV",
+     "short": "FORM",
+     "text": "Turns S = Q/(mass x fall in temperature) upside down, or thinks S goes up when Q goes down or when the fall goes up"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Hot lead shots are dropped into water in a calorimeter. Which things gain heat?",
+     "hint": "What is the water touching?",
+     "opts": [
+      [
+       "Mainly the air around, which is meant to take the heat",
+       "PS-HEAT9-LAB-LEAK"
+      ],
+      [
+       "Only the water",
+       "PS-HEAT9-LAB-CAL"
+      ],
+      [
+       "Only the calorimeter",
+       "PS-HEAT9-LAB-CAL"
+      ],
+      [
+       "The water and the calorimeter",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why should the hot lead shots be moved quickly into the calorimeter?",
+     "hint": "What happens to a hot thing left in the air?",
+     "opts": [
+      [
+       "So that the calorimeter has no time to gain any heat",
+       "PS-HEAT9-LAB-CAL"
+      ],
+      [
+       "So that all their heat goes into the air and not the water",
+       "PS-HEAT9-LAB-LEAK"
+      ],
+      [
+       "So that very little of their heat is lost to the air",
+       null
+      ],
+      [
+       "So that time is saved; a slow transfer gives the same result",
+       "PS-HEAT9-LAB-LEAK"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Water in a calorimeter is at 25 °C. Lead shots at 100 °C are put in, and the final temperature is 30 °C. By how many degrees did the lead shots cool?",
+     "hint": "Start and end of the lead shots only.",
+     "check": "100 - 30 == 70",
+     "opts": [
+      [
+       "5 °C",
+       "PS-HEAT9-LAB-CHG"
+      ],
+      [
+       "70 °C",
+       null
+      ],
+      [
+       "75 °C",
+       "PS-HEAT9-LAB-CHG"
+      ],
+      [
+       "30 °C",
+       "PS-HEAT9-LAB-CHG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "An empty calorimeter has a mass of 100 g. With water it is 250 g. With water and lead shots it is 330 g. What is the mass of the lead shots?",
+     "hint": "What was added last?",
+     "check": "330 - 250 == 80",
+     "opts": [
+      [
+       "80 g",
+       null
+      ],
+      [
+       "230 g",
+       "PS-HEAT9-LAB-MASS"
+      ],
+      [
+       "330 g",
+       "PS-HEAT9-LAB-MASS"
+      ],
+      [
+       "580 g",
+       "PS-HEAT9-LAB-MASS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which statement is used to find the specific heat of the solid, if no heat goes to the surroundings?",
+     "hint": "All the heat that is lost must be counted somewhere.",
+     "opts": [
+      [
+       "Heat lost by solid = heat lost to the air while the solid is moved",
+       "PS-HEAT9-LAB-LEAK"
+      ],
+      [
+       "Heat lost by solid = heat gained by water, with the calorimeter left out",
+       "PS-HEAT9-LAB-CAL"
+      ],
+      [
+       "Heat lost by solid = heat gained by calorimeter + heat gained by water",
+       null
+      ],
+      [
+       "Fall in temperature of solid = rise in temperature of calorimeter and water",
+       "PS-HEAT9-LAB-CHG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A calorimeter of mass 100 g (specific heat 0.1 cal/g-°C) has water in it. Together they are 250 g. When a hot solid is put in, both become 5 °C hotter. How much heat do they gain in all? (Specific heat of water = 1 cal/g-°C)",
+     "hint": "Find the mass of the water alone first.",
+     "check": "isclose((100 * 0.1 + (250 - 100) * 1) * 5, 800)",
+     "opts": [
+      [
+       "800 cal",
+       null
+      ],
+      [
+       "750 cal",
+       "PS-HEAT9-LAB-CAL"
+      ],
+      [
+       "1300 cal",
+       "PS-HEAT9-LAB-MASS"
+      ],
+      [
+       "1800 cal",
+       "PS-HEAT9-LAB-MASS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "200 g of a solid at 100 °C is put into water at 20 °C in a calorimeter. The final temperature is 28 °C. The water and calorimeter gain 432 cal in all. With the solid in, everything together has a mass of 450 g. What is the specific heat of the solid in cal/g-°C?",
+     "hint": "Use the mass and the fall in temperature of the solid.",
+     "check": "isclose(432 / (200 * (100 - 28)), 0.03)",
+     "opts": [
+      [
+       "0.03",
+       null
+      ],
+      [
+       "0.27",
+       "PS-HEAT9-LAB-CHG"
+      ],
+      [
+       "0.013",
+       "PS-HEAT9-LAB-MASS"
+      ],
+      [
+       "33.3",
+       "PS-HEAT9-LAB-INV"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "A student forgets to count the heat gained by the calorimeter. What happens to the value of the specific heat of the solid?",
+     "hint": "Is the heat lost by the solid counted too big or too small?",
+     "opts": [
+      [
+       "It comes out too low, as the heat lost by the solid is counted too small",
+       null
+      ],
+      [
+       "It comes out right, as some heat is meant to be lost in any case",
+       "PS-HEAT9-LAB-LEAK"
+      ],
+      [
+       "It comes out too high, as a smaller heat gives a bigger specific heat",
+       "PS-HEAT9-LAB-INV"
+      ],
+      [
+       "It comes out right, as only the water gains heat from the solid",
+       "PS-HEAT9-LAB-CAL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Water in a calorimeter is at 20 °C and the lead shots are at 100 °C. The final temperature is 24 °C. A student writes, \"Fall of the lead shots 4 °C, rise of the water 76 °C.\" What should be corrected?",
+     "hint": "Work out each change from its own start.",
+     "check": "(100 - 24, 24 - 20) == (76, 4)",
+     "opts": [
+      [
+       "Nothing, but the final reading should be taken after the water has cooled to 20 °C",
+       "PS-HEAT9-LAB-LEAK"
+      ],
+      [
+       "The two should be exchanged: the lead shots fell by 76 °C and the water rose by 4 °C",
+       null
+      ],
+      [
+       "Both should be 80 °C, as that is the gap between the two starting temperatures",
+       "PS-HEAT9-LAB-CHG"
+      ],
+      [
+       "Both should be 76 °C, as the fall and the rise in temperature are always equal",
+       "PS-HEAT9-LAB-CHG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A calorimeter of mass 100 g (specific heat 0.1 cal/g-°C) and the water in it are 240 g together, at 20 °C. 200 g of a solid at 100 °C is put in, and the final temperature is 25 °C. No heat is lost. What is the specific heat of the solid in cal/g-°C? (Water: 1 cal/g-°C)",
+     "hint": "First the mass of the water, then the heat gained by both.",
+     "check": "isclose((100 * 0.1 + 140) * 5 / (200 * (100 - 25)), 0.05)",
+     "opts": [
+      [
+       "0.047",
+       "PS-HEAT9-LAB-CAL"
+      ],
+      [
+       "0.083",
+       "PS-HEAT9-LAB-MASS"
+      ],
+      [
+       "0.05",
+       null
+      ],
+      [
+       "0.75",
+       "PS-HEAT9-LAB-CHG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "200 g of a solid was heated to 100 °C but moved slowly, so it was really at 90 °C when it entered the water. The final temperature was 30 °C, and the water and calorimeter gained 600 cal. The students used 100 °C in their working. What is true of their specific heat?",
+     "hint": "Compare the fall they used with the real fall.",
+     "check": "600 / (200 * (100 - 30)) < 600 / (200 * (90 - 30))",
+     "opts": [
+      [
+       "It is correct, as heat lost on the way does not matter in this experiment",
+       "PS-HEAT9-LAB-LEAK"
+      ],
+      [
+       "It is too low, as they used a fall of 70 °C when it was really 60 °C",
+       null
+      ],
+      [
+       "It is too low, as the real fall was 10 °C, the same as the gap between 100 °C and 90 °C",
+       "PS-HEAT9-LAB-CHG"
+      ],
+      [
+       "It is too high, as using a bigger fall gives a bigger specific heat",
+       "PS-HEAT9-LAB-INV"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A calorimeter of mass 100 g (specific heat 0.1 cal/g-°C) and the water in it are 240 g together, at 20 °C. 200 g of a solid of specific heat 0.25 cal/g-°C at 100 °C is put in. No heat is lost. What is the final temperature? (Water: 1 cal/g-°C)",
+     "hint": "Find mass x specific heat for all three things.",
+     "check": "isclose((200 * 0.25 * 100 + (100 * 0.1 + 140) * 20) / (200 * 0.25 + 100 * 0.1 + 140), 40)",
+     "opts": [
+      [
+       "41.1 °C",
+       "PS-HEAT9-LAB-CAL"
+      ],
+      [
+       "40 °C",
+       null
+      ],
+      [
+       "33.3 °C",
+       "PS-HEAT9-LAB-MASS"
+      ],
+      [
+       "60 °C",
+       "PS-HEAT9-LAB-CHG"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "11.5",
+   "seq": 6,
+   "facts_from": "pp. 198-199, 204",
+   "name": "Evaporation",
+   "mistakes": [
+    {
+     "code": "PS-HEAT9-EVA-BOIL",
+     "short": "CON",
+     "text": "Thinks a liquid turns to vapour only when it is boiling or being strongly heated, or that evaporation goes on all through the liquid, instead of at the surface and at any temperature"
+    },
+    {
+     "code": "PS-HEAT9-EVA-COOL",
+     "short": "MECH",
+     "text": "Thinks evaporation warms what is left behind (the liquid, the skin or the pot) or leaves its temperature unchanged, instead of cooling it, as the escaping molecules take energy away"
+    },
+    {
+     "code": "PS-HEAT9-EVA-AREA",
+     "short": "MECH",
+     "text": "Thinks a larger open surface slows evaporation down, or that the surface area makes no difference, instead of a larger surface making it faster"
+    },
+    {
+     "code": "PS-HEAT9-EVA-HUM",
+     "short": "MECH",
+     "text": "Gets the effect of air wrong: thinks still or damp air dries things faster, or that wind slows drying or does nothing, instead of dry, moving air making evaporation faster"
+    },
+    {
+     "code": "PS-HEAT9-EVA-GONE",
+     "short": "CON",
+     "text": "Thinks water that dries up is destroyed or changed into heat or some other thing, or that a molecule that leaves can never come back, instead of water molecules moving into the air as vapour"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Where in a liquid does evaporation take place, and when?",
+     "hint": "Water in a puddle dries up on a cool day too.",
+     "opts": [
+      [
+       "At the surface, at any temperature",
+       null
+      ],
+      [
+       "At the surface, only at the boiling point",
+       "PS-HEAT9-EVA-BOIL"
+      ],
+      [
+       "All through the liquid, only at the boiling point",
+       "PS-HEAT9-EVA-BOIL"
+      ],
+      [
+       "All through the liquid, at any temperature",
+       "PS-HEAT9-EVA-BOIL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A washed floor becomes dry in a few minutes. Where has the water gone?",
+     "hint": "It has changed its form, not vanished.",
+     "opts": [
+      [
+       "Into the air, after boiling on the floor",
+       "PS-HEAT9-EVA-BOIL"
+      ],
+      [
+       "Nowhere, as it has been used up",
+       "PS-HEAT9-EVA-GONE"
+      ],
+      [
+       "Into the floor, as heat",
+       "PS-HEAT9-EVA-GONE"
+      ],
+      [
+       "Into the air, as water vapour",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A few drops of spirit on your palm make it feel cold. Why?",
+     "hint": "What do the escaping molecules carry away?",
+     "opts": [
+      [
+       "The spirit is destroyed, and its heat with it",
+       "PS-HEAT9-EVA-GONE"
+      ],
+      [
+       "The escaping molecules take energy from the palm",
+       null
+      ],
+      [
+       "The spirit gives energy to the palm as it dries",
+       "PS-HEAT9-EVA-COOL"
+      ],
+      [
+       "The spirit cannot dry on the palm unless it boils there",
+       "PS-HEAT9-EVA-BOIL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why do wet clothes dry slowly on a rainy day?",
+     "hint": "What is the air already full of?",
+     "opts": [
+      [
+       "The air already has a large amount of water vapour in it",
+       null
+      ],
+      [
+       "The air does not have enough heat to destroy the water",
+       "PS-HEAT9-EVA-GONE"
+      ],
+      [
+       "The air is too dry to take in more water vapour",
+       "PS-HEAT9-EVA-HUM"
+      ],
+      [
+       "The air is not hot enough to make the water boil",
+       "PS-HEAT9-EVA-BOIL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Four equal wet towels are hung up at the same temperature. Which one dries first?",
+     "hint": "Think of the surface and of the air.",
+     "opts": [
+      [
+       "One spread out in damp, still air",
+       "PS-HEAT9-EVA-HUM"
+      ],
+      [
+       "One spread out in dry, still air",
+       "PS-HEAT9-EVA-HUM"
+      ],
+      [
+       "One folded up in dry, moving air",
+       "PS-HEAT9-EVA-AREA"
+      ],
+      [
+       "One spread out in dry, moving air",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Spirit in an open dish dries faster under a fan. How does the moving air help?",
+     "hint": "Some molecules that escape normally fall back.",
+     "opts": [
+      [
+       "It carries escaped molecules away, so fewer return to the liquid",
+       null
+      ],
+      [
+       "It pushes the escaped molecules back, so more return to the liquid",
+       "PS-HEAT9-EVA-HUM"
+      ],
+      [
+       "It breaks up the molecules at the surface until nothing is left of them",
+       "PS-HEAT9-EVA-GONE"
+      ],
+      [
+       "It heats the spirit until it reaches its boiling point",
+       "PS-HEAT9-EVA-BOIL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "5 ml of water is put in each of three open vessels in the same room: P with an open surface of 2 square cm, Q with 10 square cm and R with 40 square cm. In what order do they dry, fastest first?",
+     "hint": "From where do the molecules escape?",
+     "check": "40 > 10 > 2",
+     "opts": [
+      [
+       "R, Q, P",
+       null
+      ],
+      [
+       "All three together, as each has 5 ml",
+       "PS-HEAT9-EVA-AREA"
+      ],
+      [
+       "None of them dries, as none is heated",
+       "PS-HEAT9-EVA-BOIL"
+      ],
+      [
+       "P, Q, R",
+       "PS-HEAT9-EVA-AREA"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Water seeps through the tiny holes of a clay pot and dries up on its outside. The room is at 32 °C. Which reading is possible for the water left inside the pot after some hours?",
+     "hint": "Think of what the escaping molecules take away.",
+     "check": "27 < 32",
+     "opts": [
+      [
+       "27 °C, as evaporation takes energy from the water left behind",
+       null
+      ],
+      [
+       "32 °C, as evaporation does not change the temperature of the water",
+       "PS-HEAT9-EVA-COOL"
+      ],
+      [
+       "37 °C, as evaporation gives energy to the water left behind",
+       "PS-HEAT9-EVA-COOL"
+      ],
+      [
+       "100 °C, as the water cannot dry up at a lower temperature",
+       "PS-HEAT9-EVA-BOIL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Equal amounts of water are left to dry. In a wide dish under a fan it takes 40 minutes, in the same kind of dish in a closed cupboard 120 minutes, and in a test tube under the fan 300 minutes. What do these times show?",
+     "hint": "Compare two at a time, with only one thing different.",
+     "check": "40 < 120 and 40 < 300",
+     "opts": [
+      [
+       "Wind makes evaporation faster, but a larger surface makes it slower",
+       "PS-HEAT9-EVA-AREA"
+      ],
+      [
+       "A larger surface makes evaporation faster, but wind makes it slower",
+       "PS-HEAT9-EVA-HUM"
+      ],
+      [
+       "Wind and a larger surface both make evaporation faster",
+       null
+      ],
+      [
+       "The water in the dish under the fan boiled, and the rest did not",
+       "PS-HEAT9-EVA-BOIL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In still air, 900 molecules leave the surface of some spirit each moment and 650 come back. When a fan is switched on, 900 still leave but only 200 come back. How does the number that the liquid loses each moment change?",
+     "hint": "Loss = those that leave minus those that return.",
+     "check": "(900 - 650, 900 - 200) == (250, 700)",
+     "opts": [
+      [
+       "It is 0 both times, as the spirit is not boiling",
+       "PS-HEAT9-EVA-BOIL"
+      ],
+      [
+       "It goes down from 650 to 200",
+       "PS-HEAT9-EVA-HUM"
+      ],
+      [
+       "It is 900 both times, as those that leave are gone for good",
+       "PS-HEAT9-EVA-GONE"
+      ],
+      [
+       "It goes up from 250 to 700",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Two thermometers both read 30 °C. The bulb of one is wrapped in a wet cloth. After ten minutes the wet one reads 24 °C and the dry one still reads 30 °C. Which explanation is right?",
+     "hint": "What was going on at the surface of the cloth?",
+     "check": "30 - 24 == 6",
+     "opts": [
+      [
+       "Water in the cloth was destroyed, and 6 °C of heat was destroyed along with it",
+       "PS-HEAT9-EVA-GONE"
+      ],
+      [
+       "Water drying on the cloth gives out heat, so the readings must have been exchanged",
+       "PS-HEAT9-EVA-COOL"
+      ],
+      [
+       "Water left the cloth as vapour and took energy with it, so the reading fell by 6 °C",
+       null
+      ],
+      [
+       "Water cannot have turned to vapour at 30 °C, so the wet thermometer must be faulty",
+       "PS-HEAT9-EVA-BOIL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "The same wet shirt took 60 minutes to dry on Monday, when it was dry and windy, and 240 minutes on Tuesday, when it was damp and still. Both days were at 30 °C. Lata says, \"The temperature was the same, so one of the times must be wrong.\" What do you say?",
+     "hint": "Temperature is not the only thing that matters.",
+     "check": "60 < 240",
+     "opts": [
+      [
+       "She is wrong: it must have been spread out wider on Tuesday, which slows drying",
+       "PS-HEAT9-EVA-AREA"
+      ],
+      [
+       "She is right: only strong heating can turn the water into vapour",
+       "PS-HEAT9-EVA-BOIL"
+      ],
+      [
+       "She is right: damp, still air should have dried it faster on Tuesday",
+       "PS-HEAT9-EVA-HUM"
+      ],
+      [
+       "She is wrong: dry, moving air made evaporation faster on Monday",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "11.6",
+   "seq": 7,
+   "facts_from": "p. 200",
+   "name": "Condensation",
+   "mistakes": [
+    {
+     "code": "PS-HEAT9-CON-SRC",
+     "short": "MECH",
+     "text": "Thinks the drops on the outside of a cold glass come from the water inside it (through the glass or over the rim), instead of from water vapour in the air"
+    },
+    {
+     "code": "PS-HEAT9-CON-WARM",
+     "short": "MECH",
+     "text": "Thinks condensation takes heat from the surroundings and cools them, or passes on no heat, or that evaporation, boiling or melting warms them, instead of condensation being the change that gives out heat"
+    },
+    {
+     "code": "PS-HEAT9-CON-PHASE",
+     "short": "CON",
+     "text": "Names the wrong change of state for condensation, mostly liquid to gas (evaporation), instead of gas to liquid"
+    },
+    {
+     "code": "PS-HEAT9-CON-SURF",
+     "short": "MECH",
+     "text": "Thinks vapour condenses on surfaces that are as warm as the air or warmer, or that the surface's temperature does not matter, instead of on a surface colder than the air"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What change takes place in condensation?",
+     "hint": "It is the reverse of evaporation.",
+     "opts": [
+      [
+       "Solid to liquid",
+       "PS-HEAT9-CON-PHASE"
+      ],
+      [
+       "Gas to liquid",
+       null
+      ],
+      [
+       "Liquid to gas",
+       "PS-HEAT9-CON-PHASE"
+      ],
+      [
+       "Liquid to solid",
+       "PS-HEAT9-CON-PHASE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Cold water is poured into a dry glass. Soon there are drops on the outside of the glass. Where did this water come from?",
+     "hint": "It could not be seen before.",
+     "opts": [
+      [
+       "From the water inside, through the glass",
+       "PS-HEAT9-CON-SRC"
+      ],
+      [
+       "From the outer part of the glass, which melted a little",
+       "PS-HEAT9-CON-PHASE"
+      ],
+      [
+       "From water vapour in the air around the glass",
+       null
+      ],
+      [
+       "From the water inside, over the rim",
+       "PS-HEAT9-CON-SRC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Water vapour from the air condenses on a cold glass. What happens to the energy that the vapour molecules lose?",
+     "hint": "Energy moves from the hotter thing to the colder one.",
+     "opts": [
+      [
+       "It goes away from the glass, which becomes colder",
+       "PS-HEAT9-CON-WARM"
+      ],
+      [
+       "It goes into the drops, which then change to gas",
+       "PS-HEAT9-CON-PHASE"
+      ],
+      [
+       "It is not given to anything, so the glass stays as cold as before",
+       "PS-HEAT9-CON-WARM"
+      ],
+      [
+       "It goes to the molecules of the glass, which becomes warmer",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which of these is a warming process for the surroundings?",
+     "hint": "In which one is heat given out?",
+     "opts": [
+      [
+       "Condensation",
+       null
+      ],
+      [
+       "Boiling",
+       "PS-HEAT9-CON-WARM"
+      ],
+      [
+       "Evaporation",
+       "PS-HEAT9-CON-WARM"
+      ],
+      [
+       "Melting",
+       "PS-HEAT9-CON-WARM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Four dry glasses stand in a damp room at 30 °C. Water at a different temperature is poured into each of them. On which glass will drops form on the outside?",
+     "hint": "Vapour must lose energy to the glass.",
+     "check": "5 < 30",
+     "opts": [
+      [
+       "The glass filled right up to the brim, as its water comes over the rim",
+       "PS-HEAT9-CON-SRC"
+      ],
+      [
+       "The glass with water at 5 °C",
+       null
+      ],
+      [
+       "The glass with water at 60 °C",
+       "PS-HEAT9-CON-SURF"
+      ],
+      [
+       "The glass with water at 30 °C",
+       "PS-HEAT9-CON-SURF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "After a shower on a hot day, you feel warm for a while in the bathroom, where there is a lot of vapour. Why?",
+     "hint": "What does the vapour do when it touches your skin?",
+     "opts": [
+      [
+       "Vapour condenses on your skin and takes heat from it",
+       "PS-HEAT9-CON-WARM"
+      ],
+      [
+       "Vapour condenses on your skin because the skin is hotter than the vapour",
+       "PS-HEAT9-CON-SURF"
+      ],
+      [
+       "Water on your skin turns into vapour and gives heat to it",
+       "PS-HEAT9-CON-WARM"
+      ],
+      [
+       "Vapour condenses on your skin and gives heat to it",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A dry glass of ice-cold water is covered with a tight lid. Its mass is 250 g. Half an hour later its mass is 253 g, and its outside is wet. How do you explain this?",
+     "hint": "Did anything leave the glass, or come to it?",
+     "check": "253 - 250 == 3",
+     "opts": [
+      [
+       "3 g of water from inside came out through the glass",
+       "PS-HEAT9-CON-SRC"
+      ],
+      [
+       "3 g of water on the glass became water vapour",
+       "PS-HEAT9-CON-PHASE"
+      ],
+      [
+       "3 g of water vapour from the air became water on the glass",
+       null
+      ],
+      [
+       "3 g of water from inside came over the rim, under the lid",
+       "PS-HEAT9-CON-SRC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "A glass is filled with ice-cold red sherbet. Drops appear on the outside. What colour are they, and why?",
+     "hint": "Where do the drops come from?",
+     "opts": [
+      [
+       "Pale red, as only a part of the colour comes through",
+       "PS-HEAT9-CON-SRC"
+      ],
+      [
+       "Red, as they come through the glass from the sherbet",
+       "PS-HEAT9-CON-SRC"
+      ],
+      [
+       "There can be no drops, as the glass is colder than the air",
+       "PS-HEAT9-CON-SURF"
+      ],
+      [
+       "Colourless, as they come from water vapour in the air",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "When 1 g of steam at 100 °C becomes water at 100 °C, 540 calories pass between it and the surroundings. 4 g of steam condenses on a steel plate. What happens?",
+     "hint": "Does vapour gain energy or lose it when it condenses?",
+     "check": "4 * 540 == 2160",
+     "opts": [
+      [
+       "The steam gives 2160 calories to the plate",
+       null
+      ],
+      [
+       "The steam gives 2160 calories to the plate and becomes ice",
+       "PS-HEAT9-CON-PHASE"
+      ],
+      [
+       "No heat passes, as the steam and the water are both at 100 °C",
+       "PS-HEAT9-CON-WARM"
+      ],
+      [
+       "The steam takes 2160 calories from the plate",
+       "PS-HEAT9-CON-WARM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Two like glasses of water at 8 °C are kept in two rooms at 30 °C, one with dry air and one with damp air. After ten minutes the water is at 12 °C in the dry room and at 15 °C in the damp room. Why did it warm up more in the damp room?",
+     "hint": "Which glass had more drops on it?",
+     "check": "15 - 8 > 12 - 8",
+     "opts": [
+      [
+       "More water came out through that glass, leaving less to be warmed",
+       "PS-HEAT9-CON-SRC"
+      ],
+      [
+       "No vapour condensed on that glass, as it was colder than the air",
+       "PS-HEAT9-CON-SURF"
+      ],
+      [
+       "Less vapour condensed on that glass, as condensation cools the glass",
+       "PS-HEAT9-CON-WARM"
+      ],
+      [
+       "More vapour condensed on that glass and passed its energy to it",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Kiran says that drops on a cold glass are water that has leaked out through it. An empty, dry, closed glass is cooled to 5 °C and put in the same room, which is at 30 °C. What will be seen, and what does it show?",
+     "hint": "There is no water inside this time.",
+     "check": "5 < 30",
+     "opts": [
+      [
+       "No drops form on it, so Kiran's idea is right",
+       "PS-HEAT9-CON-SRC"
+      ],
+      [
+       "No drops form on it, as only a glass as warm as the air can get them",
+       "PS-HEAT9-CON-SURF"
+      ],
+      [
+       "Drops form on it, so Kiran's idea is wrong",
+       null
+      ],
+      [
+       "Drops form on it, and they make the glass colder than 5 °C",
+       "PS-HEAT9-CON-WARM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "On a cold night it is 22 °C inside a room and 6 °C outside. The window glass is at 8 °C. On which side of the glass are drops likely to form?",
+     "hint": "Compare the glass with the air on each side.",
+     "check": "8 < 22 and 8 > 6",
+     "opts": [
+      [
+       "On both sides equally, as the temperature of the glass does not matter",
+       "PS-HEAT9-CON-SURF"
+      ],
+      [
+       "On the outside, as the glass is warmer than the air there",
+       "PS-HEAT9-CON-SURF"
+      ],
+      [
+       "On the inside, as water from outside comes through the glass",
+       "PS-HEAT9-CON-SRC"
+      ],
+      [
+       "On the inside, as the glass is colder than the air of the room",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "11.7",
+   "seq": 8,
+   "facts_from": "pp. 199-201",
+   "name": "Humidity, dew and fog",
+   "mistakes": [
+    {
+     "code": "PS-HEAT9-DEW-HUM",
+     "short": "CON",
+     "text": "Takes humidity for something else: how hot the air is, how much it rains or the most vapour the air could hold, instead of the amount of water vapour present in the air"
+    },
+    {
+     "code": "PS-HEAT9-DEW-FALL",
+     "short": "MECH",
+     "text": "Thinks dew falls from the sky like fine rain, instead of forming where vapour in the air condenses on a cold surface"
+    },
+    {
+     "code": "PS-HEAT9-DEW-MIX",
+     "short": "CON",
+     "text": "Swaps dew and fog: takes dew for droplets floating in the air, or fog for drops lying on surfaces, instead of dew on surfaces and fog in the air"
+    },
+    {
+     "code": "PS-HEAT9-DEW-TEMP",
+     "short": "MECH",
+     "text": "Thinks dew and fog need the air or the surfaces to get warmer, or that cool air can hold more vapour than warm air, instead of vapour condensing when they cool"
+    },
+    {
+     "code": "PS-HEAT9-DEW-DUST",
+     "short": "CON",
+     "text": "Thinks fog is smoke or dust, or a white gas (the vapour itself), instead of tiny drops of liquid water formed on dust particles"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is humidity?",
+     "hint": "It is about something in the air that we cannot see.",
+     "opts": [
+      [
+       "The degree of hotness of the air",
+       "PS-HEAT9-DEW-HUM"
+      ],
+      [
+       "The most water vapour that the air could ever hold",
+       "PS-HEAT9-DEW-HUM"
+      ],
+      [
+       "The amount of water vapour in the air",
+       null
+      ],
+      [
+       "The amount of rain that falls in a day",
+       "PS-HEAT9-DEW-HUM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is dew, which is seen early in the morning?",
+     "hint": "Look at the grass early on a winter morning.",
+     "opts": [
+      [
+       "Fine rain that falls quietly late at night",
+       "PS-HEAT9-DEW-FALL"
+      ],
+      [
+       "Water drops formed on cold surfaces such as grass",
+       null
+      ],
+      [
+       "Tiny water drops floating in the air near the ground",
+       "PS-HEAT9-DEW-MIX"
+      ],
+      [
+       "Rain water that is left on the grass from the night",
+       "PS-HEAT9-DEW-FALL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is fog made of?",
+     "hint": "You feel wet when you walk through it.",
+     "opts": [
+      [
+       "Smoke and dust that stay close to the ground in winter",
+       "PS-HEAT9-DEW-DUST"
+      ],
+      [
+       "Water vapour, which is a white gas when it is cold",
+       "PS-HEAT9-DEW-DUST"
+      ],
+      [
+       "Tiny drops of water formed on dust particles in the air",
+       null
+      ],
+      [
+       "Drops of water that lie on grass and window panes",
+       "PS-HEAT9-DEW-MIX"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why is dew often seen early on winter mornings?",
+     "hint": "What happens to grass and window panes at night?",
+     "opts": [
+      [
+       "Air can hold more vapour as it cools, so it wets the surfaces",
+       "PS-HEAT9-DEW-TEMP"
+      ],
+      [
+       "Surfaces become warm at night, so vapour condenses on them",
+       "PS-HEAT9-DEW-TEMP"
+      ],
+      [
+       "Surfaces become very cold at night, so vapour condenses on them",
+       null
+      ],
+      [
+       "Fine drops of water fall from the sky at night onto the surfaces",
+       "PS-HEAT9-DEW-FALL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "How is dew different from fog?",
+     "hint": "Where would you find the drops of each?",
+     "opts": [
+      [
+       "Dew is made of water drops, but fog is made of smoke",
+       "PS-HEAT9-DEW-DUST"
+      ],
+      [
+       "Dew floats in the air, but fog lies on cold surfaces",
+       "PS-HEAT9-DEW-MIX"
+      ],
+      [
+       "Dew falls from the clouds, but fog rises from the ground",
+       "PS-HEAT9-DEW-FALL"
+      ],
+      [
+       "Dew lies on cold surfaces, but fog floats in the air",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Why is it hard to see far ahead on a foggy morning?",
+     "hint": "What is hanging in the air?",
+     "opts": [
+      [
+       "Many drops of water lying on the road and leaves form a thick layer",
+       "PS-HEAT9-DEW-MIX"
+      ],
+      [
+       "Many tiny drops of water floating in the air form a thick mist",
+       null
+      ],
+      [
+       "The water vapour in the air turns white without becoming liquid",
+       "PS-HEAT9-DEW-DUST"
+      ],
+      [
+       "The cold air keeps smoke and dust near the ground, without any water",
+       "PS-HEAT9-DEW-DUST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "One cubic metre of air has 15 g of water vapour in it. At 25 °C it can hold at most 23 g, and at 10 °C at most 9 g. The air cools from 25 °C to 10 °C. How much water vapour must condense?",
+     "hint": "How much can stay as vapour at 10 °C?",
+     "check": "15 - 9 == 6",
+     "opts": [
+      [
+       "8 g, as cool air can hold more vapour",
+       "PS-HEAT9-DEW-TEMP"
+      ],
+      [
+       "6 g",
+       null
+      ],
+      [
+       "14 g",
+       "PS-HEAT9-DEW-HUM"
+      ],
+      [
+       "0 g",
+       "PS-HEAT9-DEW-TEMP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "On Monday night the grass cooled from 18 °C to 6 °C. On Tuesday night it cooled from 18 °C to 16 °C. The air had the same amount of vapour on both nights, and there was no rain. On which night was more dew likely to form?",
+     "hint": "What makes vapour condense?",
+     "check": "18 - 6 > 18 - 16",
+     "opts": [
+      [
+       "Tuesday, as the grass stayed warmer that night",
+       "PS-HEAT9-DEW-TEMP"
+      ],
+      [
+       "Tuesday, as warmer air has the higher humidity",
+       "PS-HEAT9-DEW-HUM"
+      ],
+      [
+       "Monday, as the grass became much colder that night",
+       null
+      ],
+      [
+       "Neither, as no fine drops fell from the sky on either night",
+       "PS-HEAT9-DEW-FALL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A cubic metre of air has 12 g of water vapour in town A, where it is 35 °C. It has 18 g in town B, where it is 28 °C. Going by the amount of vapour present, which town has the higher humidity?",
+     "hint": "Use the meaning of the word.",
+     "check": "18 - 12 == 6",
+     "opts": [
+      [
+       "Town A, as its hotter air could hold more vapour",
+       "PS-HEAT9-DEW-HUM"
+      ],
+      [
+       "Town B, as its air has 6 g more vapour",
+       null
+      ],
+      [
+       "Town A, as its air is 7 °C hotter",
+       "PS-HEAT9-DEW-HUM"
+      ],
+      [
+       "Neither town, unless it has rained in one of them",
+       "PS-HEAT9-DEW-HUM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "At 7 a.m. each cubic metre of foggy air has 8 g of water as vapour and 2 g as fog. By 10 a.m. the air is warmer, and each cubic metre can hold up to 11 g as vapour. What happens to the fog?",
+     "hint": "Add up the water and see if the air can hold it all.",
+     "check": "8 + 2 <= 11",
+     "opts": [
+      [
+       "It gets thicker, as warmer air makes more vapour condense",
+       "PS-HEAT9-DEW-TEMP"
+      ],
+      [
+       "It stays as it is, as fog is dust and 11 g is only for vapour",
+       "PS-HEAT9-DEW-DUST"
+      ],
+      [
+       "It goes away, as the 2 g of water falls to the ground as dew",
+       "PS-HEAT9-DEW-FALL"
+      ],
+      [
+       "It goes away, as all 10 g of water can now stay in the air as vapour",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A metal plate was left on a table under a wide roof on a clear night. It cooled from 20 °C to 7 °C and had dew on it in the morning. Sunil says, \"Dew falls from the sky.\" What does the plate show?",
+     "hint": "Could anything fall on the plate?",
+     "check": "7 < 20",
+     "opts": [
+      [
+       "He is wrong: vapour near the plate condensed on it as it cooled",
+       null
+      ],
+      [
+       "He is wrong: drops lying on a plate are fog, as dew floats in the air",
+       "PS-HEAT9-DEW-MIX"
+      ],
+      [
+       "He is right: the fine drops must have come in from the sides of the roof",
+       "PS-HEAT9-DEW-FALL"
+      ],
+      [
+       "He is wrong: vapour near the plate condensed as the plate became warmer",
+       "PS-HEAT9-DEW-TEMP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "One night the vapour in the air begins to condense on anything colder than 9 °C. The glass of a car parked outside cools to 6 °C. The glass of a car in an open shed cools to 14 °C. On which car will dew form?",
+     "hint": "Compare each glass with 9 °C.",
+     "check": "6 < 9 < 14",
+     "opts": [
+      [
+       "Only the car in the shed, as its glass is above 9 °C",
+       "PS-HEAT9-DEW-TEMP"
+      ],
+      [
+       "Only the car outside, as its glass is colder than 9 °C",
+       null
+      ],
+      [
+       "Only the car outside, as dew falls on it from the sky",
+       "PS-HEAT9-DEW-FALL"
+      ],
+      [
+       "Neither car, as dew floats in the air and is not found on glass",
+       "PS-HEAT9-DEW-MIX"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

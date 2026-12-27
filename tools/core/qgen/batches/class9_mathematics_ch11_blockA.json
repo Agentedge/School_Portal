@@ -1,0 +1,996 @@
+{
+ "class": 9,
+ "subject": "Mathematics",
+ "chapter_no": 11,
+ "chapter_name": "Areas",
+ "source": "SCERT Telangana, Mathematics Class IX, English medium, 2025-26 edition, Chapter 11 Areas, pp. 244-253 (sections 11.1 to 11.5, Theorem 11.1, Examples 1 to 3, Exercises 11.1 and 11.2) and the summary on p. 259",
+ "block": "A - area of a region, same base and same parallels, parallelograms",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "11.1",
+   "seq": 1,
+   "facts_from": "pp. 244-248",
+   "name": "Area of a planar region and its properties",
+   "mistakes": [
+    {
+     "code": "GEO-AREA9-REG-CONG",
+     "short": "CON",
+     "text": "Mixes up \"congruent\" with \"equal in area\": thinks that equal areas make figures congruent, that figures which are not congruent cannot have equal areas, or that a congruent figure in another position can have another area"
+    },
+    {
+     "code": "GEO-AREA9-REG-PART",
+     "short": "STEP",
+     "text": "Goes wrong when putting the areas of parts together: leaves a part out, adds a part that should not be added, or counts an overlap wrongly"
+    },
+    {
+     "code": "GEO-AREA9-REG-PERI",
+     "short": "CON",
+     "text": "Mixes up area with the distance round a figure: adds the sides, or thinks that the same or a longer boundary means the same or a larger area"
+    },
+    {
+     "code": "GEO-AREA9-REG-UNIT",
+     "short": "UNIT",
+     "text": "Changes square units as if they were units of length, for example takes 1 sq m as 100 sq cm, or gives an area in units of length"
+    },
+    {
+     "code": "GEO-AREA9-REG-HALF",
+     "short": "STEP",
+     "text": "Goes wrong with the half: leaves it out in the area of a triangle, or halves an area that should not be halved"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the area of a closed figure?",
+     "hint": "Think of the unit 1 sq cm.",
+     "opts": [
+      [
+       "A number, in square units, for the whole part of the plane inside it",
+       null
+      ],
+      [
+       "A number, in units of length, for the distance once round its boundary",
+       "GEO-AREA9-REG-PERI"
+      ],
+      [
+       "A number, in square units, for only the largest of the parts inside it",
+       "GEO-AREA9-REG-PART"
+      ],
+      [
+       "A number, in units of length, for the whole part of the plane inside it",
+       "GEO-AREA9-REG-UNIT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Two triangles are congruent. The area of one is 20 sq cm. What is the area of the other?",
+     "hint": "Congruent figures cover each other exactly.",
+     "opts": [
+      [
+       "20 sq cm",
+       null
+      ],
+      [
+       "It can be any number, if the triangle is turned round",
+       "GEO-AREA9-REG-CONG"
+      ],
+      [
+       "10 sq cm",
+       "GEO-AREA9-REG-HALF"
+      ],
+      [
+       "40 sq cm",
+       "GEO-AREA9-REG-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which statement is always true?",
+     "hint": "Try to find one example that breaks each statement.",
+     "opts": [
+      [
+       "Two figures with equal perimeters have equal areas",
+       "GEO-AREA9-REG-PERI"
+      ],
+      [
+       "Two figures with equal areas have the same shape",
+       "GEO-AREA9-REG-CONG"
+      ],
+      [
+       "Two figures with equal areas are congruent",
+       "GEO-AREA9-REG-CONG"
+      ],
+      [
+       "Two congruent figures have equal areas",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "How many square centimetres make 1 square metre?",
+     "hint": "Draw a square of side 1 m, and mark each side in cm.",
+     "check": "100*100 == 10000",
+     "opts": [
+      [
+       "100",
+       "GEO-AREA9-REG-UNIT"
+      ],
+      [
+       "200",
+       "GEO-AREA9-REG-PERI"
+      ],
+      [
+       "10,000",
+       null
+      ],
+      [
+       "400",
+       "GEO-AREA9-REG-PERI"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A plot is made of two rectangles that share only an edge. One is 6 m by 4 m, and the other is 5 m by 3 m. What is the area of the plot?",
+     "hint": "The two parts do not overlap.",
+     "check": "6*4 + 5*3 == 39",
+     "opts": [
+      [
+       "39 sq m",
+       null
+      ],
+      [
+       "24 sq m",
+       "GEO-AREA9-REG-PART"
+      ],
+      [
+       "36 sq m",
+       "GEO-AREA9-REG-PERI"
+      ],
+      [
+       "19.5 sq m",
+       "GEO-AREA9-REG-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In quadrilateral PQRS, the diagonal SQ is 10 cm long. Angle QPS = 90°, PQ = 8 cm and PS = 6 cm. Angle SQR = 90° and QR = 24 cm. What is the area of PQRS?",
+     "hint": "The diagonal cuts it into two right-angled triangles.",
+     "check": "8**2 + 6**2 == 10**2 and 8*6/2 + 10*24/2 == 144",
+     "opts": [
+      [
+       "144 sq cm",
+       null
+      ],
+      [
+       "288 sq cm",
+       "GEO-AREA9-REG-HALF"
+      ],
+      [
+       "120 sq cm",
+       "GEO-AREA9-REG-PART"
+      ],
+      [
+       "64 sq cm",
+       "GEO-AREA9-REG-PERI"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "On a map, 1 cm stands for 10 m. A field is a rectangle 3 cm long and 2 cm broad on the map. What is the real area of the field?",
+     "hint": "Find the real length and the real breadth first.",
+     "check": "(3*10)*(2*10) == 600",
+     "opts": [
+      [
+       "60 sq m",
+       "GEO-AREA9-REG-UNIT"
+      ],
+      [
+       "100 sq m",
+       "GEO-AREA9-REG-PERI"
+      ],
+      [
+       "600 sq m",
+       null
+      ],
+      [
+       "300 sq m",
+       "GEO-AREA9-REG-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Rectangle P is 8 cm by 3 cm. Rectangle Q is 6 cm by 4 cm. Which statement is right?",
+     "hint": "Find both areas. Then think: can P cover Q exactly?",
+     "check": "8*3 == 6*4 and 2*(8 + 3) != 2*(6 + 4)",
+     "opts": [
+      [
+       "P and Q are not congruent, and so their areas are not equal",
+       "GEO-AREA9-REG-CONG"
+      ],
+      [
+       "P and Q are equal in area, but they are not congruent",
+       null
+      ],
+      [
+       "P and Q are equal in area, and so they are congruent",
+       "GEO-AREA9-REG-CONG"
+      ],
+      [
+       "P has the larger area, because the distance round it is longer",
+       "GEO-AREA9-REG-PERI"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Two mats of 9 sq m each lie on a floor. They overlap, and the overlap has an area of 2 sq m. How much floor is covered?",
+     "hint": "The overlap covers one piece of floor, not two.",
+     "check": "9 + 9 - 2 == 16",
+     "opts": [
+      [
+       "18 sq m",
+       "GEO-AREA9-REG-PART"
+      ],
+      [
+       "16 sq m",
+       null
+      ],
+      [
+       "14 sq m",
+       "GEO-AREA9-REG-PART"
+      ],
+      [
+       "20 sq m",
+       "GEO-AREA9-REG-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A rectangular sheet 20 cm by 10 cm is cut along a diagonal. The two pieces are put together, with no overlap, to make one big triangle. What can you say about the area of the triangle?",
+     "hint": "Was any paper added or thrown away?",
+     "check": "20*10/2 + 20*10/2 == 200",
+     "opts": [
+      [
+       "It is 200 sq cm, because it is made of the same two pieces",
+       null
+      ],
+      [
+       "It is 100 sq cm, because a triangle is half of a rectangle",
+       "GEO-AREA9-REG-HALF"
+      ],
+      [
+       "It is more than 200 sq cm, because its boundary is longer",
+       "GEO-AREA9-REG-PERI"
+      ],
+      [
+       "It is not 200 sq cm, because it is not congruent to the sheet",
+       "GEO-AREA9-REG-CONG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A floor is 4 m long and 2 m broad. It is to be covered with square tiles of side 20 cm. How many tiles are needed?",
+     "hint": "Change the area of the floor to sq cm.",
+     "check": "400*200/(20*20) == 200",
+     "opts": [
+      [
+       "2",
+       "GEO-AREA9-REG-UNIT"
+      ],
+      [
+       "200",
+       null
+      ],
+      [
+       "15",
+       "GEO-AREA9-REG-PERI"
+      ],
+      [
+       "100",
+       "GEO-AREA9-REG-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Field A is a square of side 20 m. Field B is 30 m long and 10 m broad. Ramu says, \"Both fields need the same amount of seed.\" What is the best reply?",
+     "hint": "Does seed depend on the boundary or on the land inside?",
+     "check": "20*20 == 400 and 30*10 == 300 and 4*20 == 2*(30 + 10)",
+     "opts": [
+      [
+       "He is wrong, because A has 200 sq m and B has only 150 sq m",
+       "GEO-AREA9-REG-HALF"
+      ],
+      [
+       "He is wrong, because A has 400 sq m and B has only 300 sq m",
+       null
+      ],
+      [
+       "He is wrong, because only congruent fields can need the same seed",
+       "GEO-AREA9-REG-CONG"
+      ],
+      [
+       "He is right, because the distance round each field is 80 m",
+       "GEO-AREA9-REG-PERI"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "11.2",
+   "seq": 2,
+   "facts_from": "pp. 248-249",
+   "name": "Figures on the same base and between the same parallels",
+   "mistakes": [
+    {
+     "code": "GEO-AREA9-BSP-BASE",
+     "short": "CON",
+     "text": "Does not check for one whole common side: accepts figures that share only a corner or a part of a side, or whose bases are different sides, as being on the same base"
+    },
+    {
+     "code": "GEO-AREA9-BSP-LINE",
+     "short": "CON",
+     "text": "Looks only at the common base, and does not check that all the opposite vertices lie on one line parallel to it"
+    },
+    {
+     "code": "GEO-AREA9-BSP-WHICH",
+     "short": "CON",
+     "text": "Picks the wrong lines as the two parallels: the slanting sides, or some other side, in place of the line of the base and the line through the opposite vertices"
+    },
+    {
+     "code": "GEO-AREA9-BSP-SHAPE",
+     "short": "CON",
+     "text": "Thinks that the two figures must be of the same kind, the same shape or congruent, though any two figures can be on the same base and between the same parallels"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "When are two figures on the same base and between the same parallels?",
+     "hint": "There are two things to check.",
+     "opts": [
+      [
+       "They have a common corner, and the opposite vertices are on one line parallel to a side",
+       "GEO-AREA9-BSP-BASE"
+      ],
+      [
+       "They have a common side, and the opposite vertices can be at any height above it",
+       "GEO-AREA9-BSP-LINE"
+      ],
+      [
+       "They have a common side, and the opposite vertices are on one line parallel to it",
+       null
+      ],
+      [
+       "They have a common side, and the two figures have the same shape and the same size",
+       "GEO-AREA9-BSP-SHAPE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Triangles ABC and DBC are on the same base and between the same parallels. Which is the base, and which lines are the parallels?",
+     "hint": "Which side do both triangles have? Which vertices are left?",
+     "opts": [
+      [
+       "The base is BC, and the parallels are AB and DC",
+       "GEO-AREA9-BSP-WHICH"
+      ],
+      [
+       "The base is AB, and the parallels are BC and AD",
+       "GEO-AREA9-BSP-BASE"
+      ],
+      [
+       "The base is BC, and the parallels are BC and AD",
+       null
+      ],
+      [
+       "The base is BC, and the parallels are AC and DB",
+       "GEO-AREA9-BSP-WHICH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Parallelogram ABCD and rectangle ABEF are on the same base AB and between the same parallels. Where are the points C, D, E and F?",
+     "hint": "They are the vertices opposite to the base.",
+     "opts": [
+      [
+       "All four are on one line that crosses AB",
+       "GEO-AREA9-BSP-WHICH"
+      ],
+      [
+       "E is at the same point as C, and F is at the same point as D",
+       "GEO-AREA9-BSP-SHAPE"
+      ],
+      [
+       "C and D are on one line parallel to AB, and E and F are on another",
+       "GEO-AREA9-BSP-LINE"
+      ],
+      [
+       "All four are on one line parallel to AB",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Must two figures be of the same kind to be on the same base and between the same parallels?",
+     "hint": "Think of a triangle drawn inside a trapezium.",
+     "opts": [
+      [
+       "No, one can be a triangle and the other a trapezium",
+       null
+      ],
+      [
+       "Yes, a triangle can go only with another triangle",
+       "GEO-AREA9-BSP-SHAPE"
+      ],
+      [
+       "No, and one can also be higher than the other",
+       "GEO-AREA9-BSP-LINE"
+      ],
+      [
+       "No, and they do not need to have a common side either",
+       "GEO-AREA9-BSP-BASE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Triangles PQR and SQR have the common base QR. P is 5 cm above the line QR, and S is on the same side of QR as P. How high must S be for the triangles to be between the same parallels?",
+     "hint": "PS must be parallel to QR.",
+     "opts": [
+      [
+       "5 cm above QR, and only at the point P",
+       "GEO-AREA9-BSP-SHAPE"
+      ],
+      [
+       "On the line QR itself",
+       "GEO-AREA9-BSP-WHICH"
+      ],
+      [
+       "5 cm above QR",
+       null
+      ],
+      [
+       "At any height above QR",
+       "GEO-AREA9-BSP-LINE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "ABCD is a parallelogram. Which triangle is on the same base DC as ABCD, and between the same parallels?",
+     "hint": "Look for the common side first, and then for the third vertex.",
+     "opts": [
+      [
+       "Triangle PDC, where P is a point inside ABCD",
+       "GEO-AREA9-BSP-LINE"
+      ],
+      [
+       "Triangle PDC, where P is a point on side AB",
+       null
+      ],
+      [
+       "Triangle PDE, where P is on AB and E is the middle of DC",
+       "GEO-AREA9-BSP-BASE"
+      ],
+      [
+       "Triangle PDC, where P is the midpoint of side AD",
+       "GEO-AREA9-BSP-LINE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "ABCD is a trapezium with AB parallel to DC. A parallelogram EFCD is drawn on the base DC, on the same side as AB. When are the two figures between the same parallels?",
+     "hint": "Name the vertices opposite to DC in both figures.",
+     "opts": [
+      [
+       "When the side DE is on the line DA",
+       "GEO-AREA9-BSP-WHICH"
+      ],
+      [
+       "Always, because DC is a side of both",
+       "GEO-AREA9-BSP-LINE"
+      ],
+      [
+       "When EF is as long as AB",
+       "GEO-AREA9-BSP-SHAPE"
+      ],
+      [
+       "When E and F are on the line AB",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "On a graph sheet, parallelogram ABCD has vertices A(1, 3), B(5, 3), C(6, 0) and D(2, 0). Which triangle is on the same base DC and between the same parallels?",
+     "hint": "How high are A and B above the line DC?",
+     "check": "[p for p in ((8, 3), (3, 5), (4, 2)) if p[1] == 3] == [(8, 3)]",
+     "opts": [
+      [
+       "The triangle with vertices D, C and (8, 3)",
+       null
+      ],
+      [
+       "The triangle with vertices D, (5, 0) and (3, 3)",
+       "GEO-AREA9-BSP-BASE"
+      ],
+      [
+       "The triangle with vertices D, C and (4, 2)",
+       "GEO-AREA9-BSP-LINE"
+      ],
+      [
+       "The triangle with vertices D, C and (3, 5)",
+       "GEO-AREA9-BSP-LINE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "ABCD is a parallelogram. Triangle PBC and ABCD are on the same base BC and between the same parallels. Where can P be?",
+     "hint": "Which side of ABCD is opposite to BC?",
+     "opts": [
+      [
+       "Only at A or at D, to fit the corners of ABCD",
+       "GEO-AREA9-BSP-SHAPE"
+      ],
+      [
+       "Anywhere on the same side of BC as A",
+       "GEO-AREA9-BSP-LINE"
+      ],
+      [
+       "Anywhere on the line AB",
+       "GEO-AREA9-BSP-WHICH"
+      ],
+      [
+       "Anywhere on the line AD",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Parallelograms PQRS and TURS have the common side RS. The line PQ is 6 cm from RS, and the line TU is 4 cm from RS on the same side. Vani says, \"PQ and TU are both parallel to RS, so the figures are between the same parallels.\" What is the best reply?",
+     "hint": "How many different lines are parallel to RS here?",
+     "check": "6 != 4",
+     "opts": [
+      [
+       "She is right, because RS is a side of both the figures",
+       "GEO-AREA9-BSP-LINE"
+      ],
+      [
+       "She is wrong, because the two parallelograms are not congruent",
+       "GEO-AREA9-BSP-SHAPE"
+      ],
+      [
+       "She is wrong, because the lines PS and TS are not parallel",
+       "GEO-AREA9-BSP-WHICH"
+      ],
+      [
+       "She is wrong, because P, Q, T and U are not all on one line",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Points A, B and C are on a line m. Points P and Q are on another line n, which is parallel to m. How many triangles with vertices at these points are on the same base PQ and between the lines m and n?",
+     "hint": "The base is fixed. Which points can be the third vertex?",
+     "check": "len([(p, \"P\", \"Q\") for p in \"ABC\"]) == 3 and 3 + 3*2 == 9",
+     "opts": [
+      [
+       "1, as the triangles must all be congruent",
+       "GEO-AREA9-BSP-SHAPE"
+      ],
+      [
+       "3, as each of A, B and C can be the third vertex",
+       null
+      ],
+      [
+       "6, as AB, BC and AC can also be the bases",
+       "GEO-AREA9-BSP-BASE"
+      ],
+      [
+       "9, as every triangle between the lines counts",
+       "GEO-AREA9-BSP-BASE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Four triangles are drawn on a graph sheet, all with the base from (0, 0) to (5, 0). Their third vertices are K(1, 4), L(7, 4), M(3, -4) and N(2, 6). Which triangles are between the same parallels?",
+     "hint": "The third vertices must be on one line parallel to the base.",
+     "check": "[k for k, y in ((\"K\", 4), (\"L\", 4), (\"M\", -4), (\"N\", 6)) if y == 4] == [\"K\", \"L\"]",
+     "opts": [
+      [
+       "None of them, as no two of the triangles are congruent",
+       "GEO-AREA9-BSP-SHAPE"
+      ],
+      [
+       "Those of K, L and M, as all three are 4 units away from the base",
+       "GEO-AREA9-BSP-LINE"
+      ],
+      [
+       "Only those of K and L, as both are on one line parallel to the base",
+       null
+      ],
+      [
+       "All four, as all of them have the same base",
+       "GEO-AREA9-BSP-LINE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "11.3",
+   "seq": 3,
+   "facts_from": "pp. 250-252",
+   "name": "Parallelograms on the same base and between the same parallels",
+   "mistakes": [
+    {
+     "code": "GEO-AREA9-PGM-SLANT",
+     "short": "CON",
+     "text": "Uses a slanting length, such as the side next to the base, in place of the height, and so takes side × side as the area of a parallelogram"
+    },
+    {
+     "code": "GEO-AREA9-PGM-LEAN",
+     "short": "CON",
+     "text": "Thinks that the area depends on how much a parallelogram leans or how long its slanting sides are, even when the base and the height are the same"
+    },
+    {
+     "code": "GEO-AREA9-PGM-RULE",
+     "short": "CON",
+     "text": "Goes wrong about when two parallelograms are equal in area: thinks that only the base or only the parallels must be the same, or that equal bases are not enough and one common base is needed"
+    },
+    {
+     "code": "GEO-AREA9-PGM-HALF",
+     "short": "CON",
+     "text": "Mixes this up with the rule for a triangle: halves or doubles where nothing should be halved or doubled"
+    },
+    {
+     "code": "GEO-AREA9-PGM-PAIR",
+     "short": "STEP",
+     "text": "Matches a side with the wrong height: uses the height that belongs to the other pair of sides"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Two parallelograms are on the same base and between the same parallels. What can you say about their areas?",
+     "hint": "They have the same base and the same height.",
+     "opts": [
+      [
+       "The two areas are equal",
+       null
+      ],
+      [
+       "The one that leans more has the larger area",
+       "GEO-AREA9-PGM-LEAN"
+      ],
+      [
+       "The one that leans more has the smaller area",
+       "GEO-AREA9-PGM-LEAN"
+      ],
+      [
+       "One area is half of the other",
+       "GEO-AREA9-PGM-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A parallelogram has a base of 9 cm. The height to this base is 5 cm, and the slanting side is 6 cm long. What is its area?",
+     "hint": "Which length is at right angles to the base?",
+     "check": "9*5 == 45",
+     "opts": [
+      [
+       "54 sq cm",
+       "GEO-AREA9-PGM-SLANT"
+      ],
+      [
+       "22.5 sq cm",
+       "GEO-AREA9-PGM-HALF"
+      ],
+      [
+       "90 sq cm",
+       "GEO-AREA9-PGM-HALF"
+      ],
+      [
+       "45 sq cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Parallelograms ABCD and ABEF are on the same base AB and between the same parallels. The area of ABCD is 36 sq cm. ABEF leans much more than ABCD. What is the area of ABEF?",
+     "hint": "Has the base or the height changed?",
+     "opts": [
+      [
+       "More than 36 sq cm",
+       "GEO-AREA9-PGM-LEAN"
+      ],
+      [
+       "72 sq cm",
+       "GEO-AREA9-PGM-HALF"
+      ],
+      [
+       "18 sq cm",
+       "GEO-AREA9-PGM-HALF"
+      ],
+      [
+       "36 sq cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The area of a parallelogram is 60 sq cm. The height to its base is 5 cm, and its slanting side is 6 cm. How long is the base?",
+     "hint": "Area = base × height.",
+     "check": "60/5 == 12",
+     "opts": [
+      [
+       "10 cm",
+       "GEO-AREA9-PGM-SLANT"
+      ],
+      [
+       "24 cm",
+       "GEO-AREA9-PGM-HALF"
+      ],
+      [
+       "12 cm",
+       null
+      ],
+      [
+       "6 cm",
+       "GEO-AREA9-PGM-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "AB is the base of a parallelogram ABCD. Which length is the height for this base?",
+     "hint": "The height makes a right angle with the base.",
+     "opts": [
+      [
+       "The length of the side AD",
+       "GEO-AREA9-PGM-SLANT"
+      ],
+      [
+       "The perpendicular distance between AB and DC",
+       null
+      ],
+      [
+       "The length of the diagonal AC",
+       "GEO-AREA9-PGM-SLANT"
+      ],
+      [
+       "The perpendicular distance between AD and BC",
+       "GEO-AREA9-PGM-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In parallelogram ABCD, AB = 12 cm. The distance between AB and DC is 6 cm. The distance between AD and BC is 8 cm. How long is AD?",
+     "hint": "Write the area in two ways.",
+     "check": "12*6 == 72 and 9*8 == 72",
+     "opts": [
+      [
+       "16 cm",
+       "GEO-AREA9-PGM-PAIR"
+      ],
+      [
+       "4.5 cm",
+       "GEO-AREA9-PGM-HALF"
+      ],
+      [
+       "18 cm",
+       "GEO-AREA9-PGM-HALF"
+      ],
+      [
+       "9 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Parallelograms ABCD and ABEF are on the same base and between the same parallels. The area of ABCD is 54 sq cm, AB = 9 cm and AF = 10 cm. What is the height of ABEF?",
+     "hint": "First, what is the area of ABEF?",
+     "check": "54/9 == 6",
+     "opts": [
+      [
+       "10 cm",
+       "GEO-AREA9-PGM-SLANT"
+      ],
+      [
+       "6 cm",
+       null
+      ],
+      [
+       "12 cm",
+       "GEO-AREA9-PGM-HALF"
+      ],
+      [
+       "3 cm",
+       "GEO-AREA9-PGM-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Parallelograms P and Q are between the same two parallel lines, but at different places. The base of each is 7 cm long, on the same line. What can you say about their areas?",
+     "hint": "Could you slide P along until its base fits on that of Q?",
+     "opts": [
+      [
+       "They are equal, but they would be equal with any bases there",
+       "GEO-AREA9-PGM-RULE"
+      ],
+      [
+       "They are equal, because the bases and the heights are equal",
+       null
+      ],
+      [
+       "They are not equal, because the two do not have one common base",
+       "GEO-AREA9-PGM-RULE"
+      ],
+      [
+       "They are equal only if both lean in the same direction",
+       "GEO-AREA9-PGM-LEAN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Parallelograms P and Q are between the same two parallel lines. The base of P is 6 cm and its area is 24 sq cm. The base of Q is 9 cm. What is the area of Q?",
+     "hint": "Find the distance between the parallel lines.",
+     "check": "24/6*9 == 36",
+     "opts": [
+      [
+       "36 sq cm",
+       null
+      ],
+      [
+       "18 sq cm",
+       "GEO-AREA9-PGM-HALF"
+      ],
+      [
+       "It depends on how much Q leans",
+       "GEO-AREA9-PGM-LEAN"
+      ],
+      [
+       "24 sq cm",
+       "GEO-AREA9-PGM-RULE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Four sticks of 8 cm, 5 cm, 8 cm and 5 cm are joined to make a rectangle. The frame is then pushed sideways, so that it becomes a leaning parallelogram. Nikhil says, \"Its area is still 40 sq cm.\" What is the best reply?",
+     "hint": "What happens to the distance between the two long sticks?",
+     "check": "8*5 == 40 and 8*4 < 40",
+     "opts": [
+      [
+       "He is wrong. A frame that leans covers more, so the area is larger",
+       "GEO-AREA9-PGM-LEAN"
+      ],
+      [
+       "He is right. The base is still 8 cm, so the area cannot change",
+       "GEO-AREA9-PGM-RULE"
+      ],
+      [
+       "He is wrong. The height is now less than 5 cm, so the area is smaller",
+       null
+      ],
+      [
+       "He is right. The sides are still 8 cm and 5 cm, and 8 × 5 is 40",
+       "GEO-AREA9-PGM-SLANT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Parallelograms ABCD and ABEF are on the same base AB and between the same parallels. The area of ABCD is 50 sq cm. The part that is common to both has an area of 32 sq cm. What is the area of the part of ABEF that is outside ABCD?",
+     "hint": "How large is ABEF?",
+     "check": "50 - 32 == 18",
+     "opts": [
+      [
+       "It depends on how much ABEF leans",
+       "GEO-AREA9-PGM-LEAN"
+      ],
+      [
+       "It cannot be found, as this part has no common base with ABCD",
+       "GEO-AREA9-PGM-RULE"
+      ],
+      [
+       "9 sq cm",
+       "GEO-AREA9-PGM-HALF"
+      ],
+      [
+       "18 sq cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Rectangle ABEF and parallelogram ABCD are on the same base AB and between the same parallels. The perimeter of the rectangle is 26 cm, AB = 8 cm and BC = 6 cm. What is the area of ABCD?",
+     "hint": "Find BE from the perimeter.",
+     "check": "26/2 - 8 == 5 and 8*5 == 40",
+     "opts": [
+      [
+       "48 sq cm",
+       "GEO-AREA9-PGM-SLANT"
+      ],
+      [
+       "20 sq cm",
+       "GEO-AREA9-PGM-HALF"
+      ],
+      [
+       "40 sq cm",
+       null
+      ],
+      [
+       "80 sq cm",
+       "GEO-AREA9-PGM-HALF"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

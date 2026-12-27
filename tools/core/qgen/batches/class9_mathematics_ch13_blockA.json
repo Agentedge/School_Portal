@@ -1,0 +1,1004 @@
+{
+ "class": 9,
+ "subject": "Mathematics",
+ "chapter_no": 13,
+ "chapter_name": "Geometrical Constructions",
+ "source": "SCERT Telangana, Mathematics Class IX, English medium, 2025-26 edition, Chapter 13 Geometrical Constructions, pp. 280-286 (sections 13.1 to 13.3.1, Examples 1 to 4, Exercise 13.1), Exercise 13.2 questions 1 and 4 on pp. 290-291 and the summary on p. 291",
+ "block": "A - bisectors, standard angles, triangle from base, base angle and sum",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "13.1",
+   "seq": 1,
+   "facts_from": "pp. 280-283, 291",
+   "name": "Basic constructions: perpendicular bisector and angle bisector",
+   "mistakes": [
+    {
+     "code": "GEO-CONS9-BAS-SMALL",
+     "short": "STEP",
+     "text": "Does not see that the compass must be opened to more than half the distance between the two centres: uses half or less, so the two arcs do not cross at two points"
+    },
+    {
+     "code": "GEO-CONS9-BAS-UNEQ",
+     "short": "STEP",
+     "text": "Thinks the two arcs drawn from the two ends (or from D and E on the arms) may have different radii, as long as they cross, instead of needing equal radii"
+    },
+    {
+     "code": "GEO-CONS9-BAS-REASON",
+     "short": "CON",
+     "text": "Gives a wrong reason in the proof: names a congruence rule that does not fit the known parts, or uses the result that is still to be proved"
+    },
+    {
+     "code": "GEO-CONS9-BAS-ONE",
+     "short": "CON",
+     "text": "Sees only one part of \"perpendicular bisector\": either cutting into halves or meeting at 90°, instead of both together"
+    },
+    {
+     "code": "GEO-CONS9-BAS-MEAS",
+     "short": "CON",
+     "text": "Thinks a geometrical construction is done or shown right by measuring with a graduated scale, set square or protractor, instead of using only an ungraduated ruler and a compass"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which two instruments are used in a geometrical construction?",
+     "hint": "None of the two is used to read a measurement.",
+     "opts": [
+      [
+       "A set square and a graduated scale",
+       "GEO-CONS9-BAS-MEAS"
+      ],
+      [
+       "A protractor and a compass",
+       "GEO-CONS9-BAS-MEAS"
+      ],
+      [
+       "An ungraduated ruler and a compass",
+       null
+      ],
+      [
+       "A graduated scale and a protractor",
+       "GEO-CONS9-BAS-MEAS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "AB = 8 cm. To draw its perpendicular bisector, arcs of the same radius are drawn from A and from B on both sides of AB. Which radius will work?",
+     "hint": "The arcs must cross on both sides of AB.",
+     "check": "[r for r in (2, 3, 4, 5) if r > 8/2] == [5]",
+     "opts": [
+      [
+       "4 cm",
+       "GEO-CONS9-BAS-SMALL"
+      ],
+      [
+       "3 cm",
+       "GEO-CONS9-BAS-SMALL"
+      ],
+      [
+       "5 cm",
+       null
+      ],
+      [
+       "2 cm",
+       "GEO-CONS9-BAS-SMALL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What does the perpendicular bisector of a line segment AB do?",
+     "hint": "The name has two words, and each word tells you something.",
+     "opts": [
+      [
+       "It cuts AB into two equal parts at 90°",
+       null
+      ],
+      [
+       "It meets AB at 90° at the end A",
+       "GEO-CONS9-BAS-ONE"
+      ],
+      [
+       "It meets AB at 90° at any point of AB",
+       "GEO-CONS9-BAS-ONE"
+      ],
+      [
+       "It cuts AB into two equal parts at any angle",
+       "GEO-CONS9-BAS-ONE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "AB = 9 cm. The perpendicular bisector of AB meets AB at O. What are the length AO and the angle AOP, where P is another point on the bisector?",
+     "hint": "Use both words: perpendicular and bisector.",
+     "check": "9/2 == 4.5 and 180/2 == 90",
+     "opts": [
+      [
+       "AO = 4.5 cm and angle AOP = 90°",
+       null
+      ],
+      [
+       "AO = 9 cm and angle AOP = 90°",
+       "GEO-CONS9-BAS-ONE"
+      ],
+      [
+       "Angle AOP = 90°, but AO can be any length up to 9 cm",
+       "GEO-CONS9-BAS-ONE"
+      ],
+      [
+       "AO = 4.5 cm, but angle AOP can be any angle",
+       "GEO-CONS9-BAS-ONE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "To bisect angle ABC, an arc with centre B is drawn. It cuts BA at D and BC at E. What is the next step?",
+     "hint": "The next two arcs start from D and E.",
+     "opts": [
+      [
+       "Draw arcs from D and E with a radius less than half of DE",
+       "GEO-CONS9-BAS-SMALL"
+      ],
+      [
+       "Measure angle DBE with a protractor and mark half of it",
+       "GEO-CONS9-BAS-MEAS"
+      ],
+      [
+       "Draw arcs from D and E that cross at F, with any two radii",
+       "GEO-CONS9-BAS-UNEQ"
+      ],
+      [
+       "Draw arcs of equal radii from D and E that cross at F",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "To bisect angle ABC, D and E are marked on the arms with BD = BE. Equal arcs from D and E cross at F. Which rule shows at once that triangles BDF and BEF are congruent?",
+     "hint": "List the equal parts: BD and BE, DF and EF, and BF.",
+     "opts": [
+      [
+       "ASA",
+       "GEO-CONS9-BAS-REASON"
+      ],
+      [
+       "RHS",
+       "GEO-CONS9-BAS-REASON"
+      ],
+      [
+       "SSS",
+       null
+      ],
+      [
+       "SAS",
+       "GEO-CONS9-BAS-REASON"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "To draw the perpendicular bisector of AB, arcs are drawn from A and B, and they cross at P and Q. Why is PA = PB?",
+     "hint": "Think of the opening of the compass.",
+     "opts": [
+      [
+       "Any two arcs that cross have this property",
+       "GEO-CONS9-BAS-UNEQ"
+      ],
+      [
+       "The two lengths look equal when read on a scale",
+       "GEO-CONS9-BAS-MEAS"
+      ],
+      [
+       "PQ is known to be the perpendicular bisector of AB",
+       "GEO-CONS9-BAS-REASON"
+      ],
+      [
+       "Both arcs were drawn with the same radius",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "AB = 8 cm. Raju draws arcs of radius 5 cm from A and arcs of radius 6 cm from B. They cross at P and Q, and he joins PQ. Is PQ the perpendicular bisector of AB?",
+     "hint": "Compare PA with PB.",
+     "check": "5 + 6 > 8 and isclose((5**2 - 6**2 + 8**2)/(2*8), 3.3125) and 3.3125 != 8/2",
+     "opts": [
+      [
+       "No, PQ does not pass through the mid-point of AB",
+       null
+      ],
+      [
+       "No, as he did not measure 4 cm from A with a scale",
+       "GEO-CONS9-BAS-MEAS"
+      ],
+      [
+       "Yes, any two arcs that cross on both sides will do",
+       "GEO-CONS9-BAS-UNEQ"
+      ],
+      [
+       "No, as 5 cm and 6 cm are too small for the arcs to cross",
+       "GEO-CONS9-BAS-SMALL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "To bisect angle ABC, D and E are marked on the arms, and DE = 6 cm. Equal arcs are now drawn from D and E so that they cross at two points. Which of the radii 2 cm, 3 cm, 4 cm and 7 cm will work?",
+     "hint": "Compare each radius with half of DE.",
+     "check": "[r for r in (2, 3, 4, 7) if r > 6/2] == [4, 7]",
+     "opts": [
+      [
+       "All four of them",
+       "GEO-CONS9-BAS-SMALL"
+      ],
+      [
+       "3 cm, 4 cm and 7 cm",
+       "GEO-CONS9-BAS-SMALL"
+      ],
+      [
+       "2 cm and 3 cm",
+       "GEO-CONS9-BAS-SMALL"
+      ],
+      [
+       "4 cm and 7 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "AB = 12 cm. Four students try to draw its perpendicular bisector with ruler and compass. Whose line will be correct for sure?",
+     "hint": "The two arcs must be equal, and they must cross at two points.",
+     "check": "7 > 12/2 and not (6 > 12/2) and 7 != 8",
+     "opts": [
+      [
+       "Charan, who draws arcs of radius 7 cm from A and 8 cm from B",
+       "GEO-CONS9-BAS-UNEQ"
+      ],
+      [
+       "Divya, who marks 6 cm on a scale and draws a line that looks upright",
+       "GEO-CONS9-BAS-MEAS"
+      ],
+      [
+       "Anu, who draws arcs of radius 7 cm from both A and B",
+       null
+      ],
+      [
+       "Bala, who draws arcs of radius 6 cm from both A and B",
+       "GEO-CONS9-BAS-SMALL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "D and E are on the arms of angle ABC, with BD = BE = 5 cm and DE = 6 cm. Geeta draws an arc of radius 4 cm from D and an arc of radius 5 cm from E. They cross at F inside the angle. She says BF bisects the angle. What is the best reply?",
+     "hint": "Check the sides of triangles BDF and BEF.",
+     "check": "4 != 5 and 4 + 5 > 6",
+     "opts": [
+      [
+       "She is wrong, as DF and EF must be equal",
+       null
+      ],
+      [
+       "She is right, as only BD and BE must be equal",
+       "GEO-CONS9-BAS-UNEQ"
+      ],
+      [
+       "She is wrong, as 4 cm and 5 cm are too small for DE = 6 cm",
+       "GEO-CONS9-BAS-SMALL"
+      ],
+      [
+       "She is right, as two pairs of equal sides prove triangles congruent",
+       "GEO-CONS9-BAS-REASON"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "AB = 6 cm. Arcs of radius 5 cm from A and B cross at P and Q, and PQ meets AB at O. To prove that O is the mid-point, Hari says, \"Triangles APO and BPO are congruent by SSS, as AP = BP, OP = OP and AO = BO.\" What is the best reply?",
+     "hint": "What did Hari want to prove?",
+     "check": "[x for x in range(0, 7) if x**2 + 4**2 == 5**2 and (6 - x)**2 + 4**2 == 5**2] == [3]",
+     "opts": [
+      [
+       "He is right, as three pairs of equal sides are given here",
+       "GEO-CONS9-BAS-REASON"
+      ],
+      [
+       "He is wrong, as AO = BO is what he has to prove",
+       null
+      ],
+      [
+       "He is wrong, as AP and BP may have different lengths",
+       "GEO-CONS9-BAS-UNEQ"
+      ],
+      [
+       "He is wrong, as only a scale can show that O is the mid-point",
+       "GEO-CONS9-BAS-MEAS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "13.2",
+   "seq": 2,
+   "facts_from": "pp. 283-284",
+   "name": "Constructing standard angles",
+   "mistakes": [
+    {
+     "code": "GEO-CONS9-STD-COUNT",
+     "short": "CE",
+     "text": "Loses count of the halvings: stops one bisection too early or does one too many, instead of halving exactly as often as needed"
+    },
+    {
+     "code": "GEO-CONS9-STD-PAIR",
+     "short": "CON",
+     "text": "Bisects the angle between the wrong pair of rays, or measures the new ray from the wrong arm, instead of the pair whose middle is the wanted angle"
+    },
+    {
+     "code": "GEO-CONS9-STD-RADIUS",
+     "short": "STEP",
+     "text": "Thinks the second arc for 60° may have a different radius from the first arc, instead of the same radius"
+    },
+    {
+     "code": "GEO-CONS9-STD-JOIN",
+     "short": "CE",
+     "text": "Puts wrong parts together: adds or subtracts angles that do not make the wanted angle, for example 60° + 30° for 75°"
+    },
+    {
+     "code": "GEO-CONS9-STD-WHY60",
+     "short": "CON",
+     "text": "Gives a wrong reason for the 60°: takes the triangle made by the arcs as only isosceles or as right-angled, instead of equilateral"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "To make 60° at A on ray AB, an arc with centre A cuts AB at D. An arc with centre D and the same radius cuts the first arc at E. What kind of triangle is ADE?",
+     "hint": "Compare AD, AE and DE.",
+     "opts": [
+      [
+       "Right-angled",
+       "GEO-CONS9-STD-WHY60"
+      ],
+      [
+       "Scalene, as each arc has its own radius",
+       "GEO-CONS9-STD-RADIUS"
+      ],
+      [
+       "Isosceles, with only two sides equal",
+       "GEO-CONS9-STD-WHY60"
+      ],
+      [
+       "Equilateral",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "An angle of 60° has arms AB and AC. It is bisected, and then the half next to AB is bisected again. What angle does the last ray make with AB?",
+     "hint": "Halve two times.",
+     "check": "60/2/2 == 15",
+     "opts": [
+      [
+       "15°",
+       null
+      ],
+      [
+       "30°",
+       "GEO-CONS9-STD-COUNT"
+      ],
+      [
+       "7.5°",
+       "GEO-CONS9-STD-COUNT"
+      ],
+      [
+       "45°",
+       "GEO-CONS9-STD-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "To make an angle of 60° at A, the first arc has centre A and cuts the ray at D. What radius is used for the arc with centre D?",
+     "hint": "The triangle formed must have three equal sides.",
+     "opts": [
+      [
+       "Double the radius of the first arc",
+       "GEO-CONS9-STD-RADIUS"
+      ],
+      [
+       "The same radius as the first arc",
+       null
+      ],
+      [
+       "Any radius that cuts the first arc",
+       "GEO-CONS9-STD-RADIUS"
+      ],
+      [
+       "Half the radius of the first arc",
+       "GEO-CONS9-STD-RADIUS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Rays making 60° and 120° with ray AB are drawn at A. Which angle should you bisect to get a ray at 90° to AB?",
+     "hint": "90 is midway between which two numbers?",
+     "opts": [
+      [
+       "The angle between the 120° ray and BA made longer",
+       "GEO-CONS9-STD-PAIR"
+      ],
+      [
+       "The angle between the 60° ray and the 120° ray",
+       null
+      ],
+      [
+       "The angle between AB and the 120° ray",
+       "GEO-CONS9-STD-PAIR"
+      ],
+      [
+       "The angle between AB and the 60° ray",
+       "GEO-CONS9-STD-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which two angles, drawn side by side, make an angle of 75°?",
+     "hint": "Both must be angles you can make with ruler and compass.",
+     "check": "60 + 15 == 75",
+     "opts": [
+      [
+       "60° and 30°",
+       "GEO-CONS9-STD-JOIN"
+      ],
+      [
+       "45° and 15°",
+       "GEO-CONS9-STD-JOIN"
+      ],
+      [
+       "45° and 45°",
+       "GEO-CONS9-STD-JOIN"
+      ],
+      [
+       "60° and 15°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which steps give an angle of 45° with ruler and compass?",
+     "hint": "Which angle is double of 45°?",
+     "check": "90/2 == 45",
+     "opts": [
+      [
+       "Make 60° and add 30° to it",
+       "GEO-CONS9-STD-JOIN"
+      ],
+      [
+       "Make 60° and 90°, and bisect the angle between those two rays",
+       "GEO-CONS9-STD-PAIR"
+      ],
+      [
+       "Make 90° and bisect it twice",
+       "GEO-CONS9-STD-COUNT"
+      ],
+      [
+       "Make 90° and bisect it once",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Rays making 60° and 90° with ray AB are drawn at A, on the same side of AB. The angle between these two rays is bisected. What angle does the new ray make with AB?",
+     "hint": "Measure from AB and not from the 60° ray.",
+     "check": "(60 + 90)/2 == 75",
+     "opts": [
+      [
+       "75°",
+       null
+      ],
+      [
+       "15°",
+       "GEO-CONS9-STD-PAIR"
+      ],
+      [
+       "150°",
+       "GEO-CONS9-STD-JOIN"
+      ],
+      [
+       "67.5°",
+       "GEO-CONS9-STD-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which steps give an angle of 22.5°?",
+     "hint": "Double 22.5, and double again.",
+     "check": "90/2/2 == 22.5",
+     "opts": [
+      [
+       "Make 90°, and bisect three times",
+       "GEO-CONS9-STD-COUNT"
+      ],
+      [
+       "Make 60°, and take away 30°",
+       "GEO-CONS9-STD-JOIN"
+      ],
+      [
+       "Make 90°, and bisect two times",
+       null
+      ],
+      [
+       "Make 45°, and bisect two times",
+       "GEO-CONS9-STD-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "To make 60° at A, Vani draws the first arc from A with radius 4 cm. It cuts the ray at D. From D she draws an arc of radius 5 cm, which cuts the first arc at E. What is true of angle DAE?",
+     "hint": "Compare DE with AD and AE.",
+     "check": "(4**2 + 4**2 - 5**2)/(2*4*4) < 1/2 and (4**2 + 4**2 - 5**2) > 0",
+     "opts": [
+      [
+       "It is exactly 60°, as the arcs cut each other",
+       "GEO-CONS9-STD-RADIUS"
+      ],
+      [
+       "It is exactly 60°, as ADE is an isosceles triangle",
+       "GEO-CONS9-STD-WHY60"
+      ],
+      [
+       "It is more than 60°, as DE is longer than AD",
+       null
+      ],
+      [
+       "It is exactly 90°, as ADE is a right-angled triangle",
+       "GEO-CONS9-STD-WHY60"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Rays at 60°, 90° and 120° to ray AB are drawn at A. Which angle should you bisect to get a ray at 105° to AB?",
+     "hint": "105 is midway between which two numbers?",
+     "check": "(90 + 120)/2 == 105 and (60 + 120)/2 != 105 and (0 + 120)/2 != 105",
+     "opts": [
+      [
+       "The angle between the 60° and the 120° rays",
+       "GEO-CONS9-STD-PAIR"
+      ],
+      [
+       "The angle between the 90° and the 120° rays",
+       null
+      ],
+      [
+       "None of them, as 105° is 90° and 30° together",
+       "GEO-CONS9-STD-JOIN"
+      ],
+      [
+       "The angle between AB and the 120° ray",
+       "GEO-CONS9-STD-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "XAB is a straight line, with A between X and B. Ravi draws ray AC at 90° to AB. Then he bisects angle CAX and says, \"The new ray makes 135° with AB.\" What is the best reply?",
+     "hint": "Add the 90° and the new part.",
+     "check": "90 + 90/2 == 135",
+     "opts": [
+      [
+       "He is wrong, as he should bisect once more to get 135°",
+       "GEO-CONS9-STD-COUNT"
+      ],
+      [
+       "He is right, as 90° and 45° make 135°",
+       null
+      ],
+      [
+       "He is wrong, as 135° is 90° and 30° together",
+       "GEO-CONS9-STD-JOIN"
+      ],
+      [
+       "He is wrong, as the new ray makes 45° with AB",
+       "GEO-CONS9-STD-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "XAB is a straight line, with A between X and B. Latha wants a ray at A that makes 165° with AB. Which plan works?",
+     "hint": "How far is the new ray from AX?",
+     "check": "180 - 60/2/2 == 165",
+     "opts": [
+      [
+       "Make 60° with ray AB, and bisect twice towards AB",
+       "GEO-CONS9-STD-PAIR"
+      ],
+      [
+       "Make 60° with ray AX, and bisect once towards AX",
+       "GEO-CONS9-STD-COUNT"
+      ],
+      [
+       "Make 60° with ray AX, and bisect twice towards AX",
+       null
+      ],
+      [
+       "Make 90° with ray AB, and add 60° next to it",
+       "GEO-CONS9-STD-JOIN"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "13.3",
+   "seq": 3,
+   "facts_from": "pp. 284-286, 290-291",
+   "name": "Triangle given base, a base angle and sum of the other two sides",
+   "mistakes": [
+    {
+     "code": "GEO-CONS9-SUM-CUT",
+     "short": "STEP",
+     "text": "Cuts off a wrong length BD on the ray: the base, the sum with the base added, or the sum with the base taken away, instead of the sum AB + AC"
+    },
+    {
+     "code": "GEO-CONS9-SUM-PBIS",
+     "short": "STEP",
+     "text": "Draws the perpendicular bisector of the wrong segment, such as BC, BD or a side, instead of CD"
+    },
+    {
+     "code": "GEO-CONS9-SUM-PAIR",
+     "short": "CON",
+     "text": "Uses a wrong equal pair, such as AB = AD, AC = BC or AC = BD, or does not see that AC = AD, instead of AC = AD"
+    },
+    {
+     "code": "GEO-CONS9-SUM-INEQ",
+     "short": "CON",
+     "text": "Thinks the triangle can be drawn for any given sum, instead of only when the sum of the two sides is more than the base"
+    },
+    {
+     "code": "GEO-CONS9-SUM-HALF",
+     "short": "CON",
+     "text": "Thinks the two sides must be equal halves of the sum, instead of any two lengths that add up to it"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "You want to construct triangle ABC with BC = 5 cm, angle B = 60° and AB + AC = 8 cm. Ray BX is drawn with angle CBX = 60°. How long is BD, the length to be cut off on BX?",
+     "hint": "D is chosen so that BD holds both sides, one after the other.",
+     "check": "isclose(39/11 + sqrt((39/11)**2 + 5**2 - 5*39/11), 8) and 8 > 5",
+     "opts": [
+      [
+       "8 cm",
+       null
+      ],
+      [
+       "5 cm",
+       "GEO-CONS9-SUM-CUT"
+      ],
+      [
+       "13 cm",
+       "GEO-CONS9-SUM-CUT"
+      ],
+      [
+       "4 cm",
+       "GEO-CONS9-SUM-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "To construct triangle ABC from BC, angle B and AB + AC, a point D is marked on ray BX with BD = AB + AC. C is joined to D. What is the next step?",
+     "hint": "A must be equally far from C and D.",
+     "opts": [
+      [
+       "Draw the perpendicular bisector of BC to meet BD at A",
+       "GEO-CONS9-SUM-PBIS"
+      ],
+      [
+       "Mark A on BD so that DA is equal to the base BC",
+       "GEO-CONS9-SUM-PAIR"
+      ],
+      [
+       "Draw the perpendicular bisector of CD to meet BD at A",
+       null
+      ],
+      [
+       "Mark A on BD so that BA is half of the given sum",
+       "GEO-CONS9-SUM-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In this construction D is on ray BA with BD = AB + AC, and A lies on BD. Why is AC = AD?",
+     "hint": "Which line was drawn to find A?",
+     "opts": [
+      [
+       "A is on the perpendicular bisector of BC",
+       "GEO-CONS9-SUM-PBIS"
+      ],
+      [
+       "A is the mid-point of BD",
+       "GEO-CONS9-SUM-HALF"
+      ],
+      [
+       "AC and AD are both equal to BC",
+       "GEO-CONS9-SUM-PAIR"
+      ],
+      [
+       "A is on the perpendicular bisector of CD",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In constructing triangle ABC, BD = AB + AC = 11 cm is cut off, and A is found on BD with AB = 6.5 cm. How long is AC?",
+     "hint": "AC is equal to a part of BD.",
+     "check": "11 - 6.5 == 4.5",
+     "opts": [
+      [
+       "6.5 cm",
+       "GEO-CONS9-SUM-PAIR"
+      ],
+      [
+       "4.5 cm",
+       null
+      ],
+      [
+       "11 cm",
+       "GEO-CONS9-SUM-PAIR"
+      ],
+      [
+       "5.5 cm",
+       "GEO-CONS9-SUM-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In triangle ABC, BC = 6 cm. Which of these can be the length AB + AC?",
+     "hint": "Two sides together compared with the third side.",
+     "check": "[s for s in (4, 5, 6, 7) if s > 6] == [7]",
+     "opts": [
+      [
+       "6 cm",
+       "GEO-CONS9-SUM-INEQ"
+      ],
+      [
+       "7 cm",
+       null
+      ],
+      [
+       "5 cm",
+       "GEO-CONS9-SUM-INEQ"
+      ],
+      [
+       "4 cm",
+       "GEO-CONS9-SUM-INEQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Can you construct triangle ABC with BC = 6 cm, angle B = 60° and AB + AC = 5 cm?",
+     "hint": "Compare the way from B to C through A with the straight way.",
+     "check": "not (5 > 6)",
+     "opts": [
+      [
+       "Yes, by cutting off BD = 6 + 5 = 11 cm",
+       "GEO-CONS9-SUM-CUT"
+      ],
+      [
+       "No, as AB + AC must be more than BC",
+       null
+      ],
+      [
+       "Yes, by taking AB = AC = 2.5 cm",
+       "GEO-CONS9-SUM-HALF"
+      ],
+      [
+       "Yes, as three measures are given",
+       "GEO-CONS9-SUM-INEQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "To construct triangle ABC with BC = 6 cm, angle B = 50° and AB + AC = 10 cm, Ravi cuts off BD = 10 cm on ray BX and joins CD. Then he draws the perpendicular bisector of BC to find A. What is his mistake?",
+     "hint": "Which two lengths must become equal?",
+     "opts": [
+      [
+       "He should bisect CD, as A must be equally far from C and D",
+       null
+      ],
+      [
+       "He should bisect BD, as A must be equally far from B and D",
+       "GEO-CONS9-SUM-PBIS"
+      ],
+      [
+       "He should cut off BD = 16 cm, as the base must be added",
+       "GEO-CONS9-SUM-CUT"
+      ],
+      [
+       "He should mark A so that AC = BC = 6 cm",
+       "GEO-CONS9-SUM-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "To construct triangle PQR with QR = 8 cm, angle Q = 60° and PQ + PR = 13 cm, S is marked on ray QX with QS = 13 cm. The perpendicular bisector of which segment gives the point P?",
+     "hint": "P must be equally far from R and one more point.",
+     "opts": [
+      [
+       "QR",
+       "GEO-CONS9-SUM-PBIS"
+      ],
+      [
+       "RS",
+       null
+      ],
+      [
+       "QS",
+       "GEO-CONS9-SUM-PBIS"
+      ],
+      [
+       "PQ",
+       "GEO-CONS9-SUM-PBIS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Triangle ABC has BC = 7 cm, angle B = 75° and AB + AC = 12 cm. What are the length BD to be cut off on ray BX and the perimeter of the triangle?",
+     "hint": "The perimeter has three sides, but BD holds only two.",
+     "check": "12 + 7 == 19",
+     "opts": [
+      [
+       "BD = 5 cm, perimeter 19 cm",
+       "GEO-CONS9-SUM-CUT"
+      ],
+      [
+       "BD = 19 cm, perimeter 19 cm",
+       "GEO-CONS9-SUM-CUT"
+      ],
+      [
+       "BD = 6 cm, perimeter 19 cm",
+       "GEO-CONS9-SUM-HALF"
+      ],
+      [
+       "BD = 12 cm, perimeter 19 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In triangle ABC, BC = 6 cm, angle B = 90° and AB + AC = 18 cm. What are AB and AC?",
+     "hint": "Call AB x. Then AC is 18 - x, and it is the hypotenuse.",
+     "check": "[(x, 18 - x) for x in range(1, 18) if x**2 + 6**2 == (18 - x)**2] == [(8, 10)]",
+     "opts": [
+      [
+       "AB = 4.5 cm and AC = 7.5 cm",
+       "GEO-CONS9-SUM-CUT"
+      ],
+      [
+       "AB = 9 cm and AC = 9 cm",
+       "GEO-CONS9-SUM-HALF"
+      ],
+      [
+       "AB = 8 cm and AC = 10 cm",
+       null
+      ],
+      [
+       "AB = 12 cm and AC = 6 cm",
+       "GEO-CONS9-SUM-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For triangle ABC, BC = 5 cm, angle B = 60° and AB + AC = 8 cm. Sunita says, \"A is the mid-point of BD, so AB = AC = 4 cm.\" What is the best reply?",
+     "hint": "With AB = AC and angle B = 60°, what would BC be?",
+     "check": "4**2 + 5**2 - 4*5 != 4**2",
+     "opts": [
+      [
+       "She is wrong, as AB and AC add up to 8 cm but need not be equal",
+       null
+      ],
+      [
+       "She is right, as the perpendicular bisector of BD gives A",
+       "GEO-CONS9-SUM-PBIS"
+      ],
+      [
+       "She is right, as two sides with sum 8 cm are 4 cm each",
+       "GEO-CONS9-SUM-HALF"
+      ],
+      [
+       "She is wrong, as AC must be 5 cm, the same as BC",
+       "GEO-CONS9-SUM-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Triangle ABC is constructed from BC, angle B = 40° and the sum AB + AC. D is on ray BA with BD = AB + AC, and angle BDC = 30°. Find angle ACB.",
+     "hint": "Find angle BCD, and then use the isosceles triangle ACD.",
+     "check": "180 - 40 - 30 - 30 == 80",
+     "opts": [
+      [
+       "It cannot be found, as AC and AD may be different",
+       "GEO-CONS9-SUM-PAIR"
+      ],
+      [
+       "100°",
+       "GEO-CONS9-SUM-PAIR"
+      ],
+      [
+       "40°",
+       "GEO-CONS9-SUM-HALF"
+      ],
+      [
+       "80°",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

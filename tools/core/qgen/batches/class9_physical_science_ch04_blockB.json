@@ -1,0 +1,1000 @@
+{
+ "class": 9,
+ "subject": "Physical Science",
+ "chapter_no": 4,
+ "chapter_name": "Refraction of light at plane surfaces",
+ "source": "SCERT Telangana, Physical Science Class IX, English medium, 2025-26 edition, Chapter 4 Refraction of Light at Plane Surfaces, pp. 58-62 (mirages, applications of total internal reflection, refraction through a glass slab, lateral shift, vertical shift) and the summary and exercises on pp. 63-65",
+ "block": "B - mirage, optical fibre, diamond, refraction through a glass slab, lateral and vertical shift",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "4.5",
+   "seq": 5,
+   "facts_from": "pp. 58-60",
+   "name": "Applications: mirage, optical fibre, diamond",
+   "mistakes": [
+    {
+     "code": "PS-REFR9-APP-WATER",
+     "short": "CON",
+     "text": "Takes a mirage for real water, for a shiny thing on the road or for a thing only in the mind, instead of real light from the sky turned back by hot air"
+    },
+    {
+     "code": "PS-REFR9-APP-HOT",
+     "short": "CON",
+     "text": "Gets the air above a hot road wrong: thinks the hot air near the road is denser, or has a higher index or the same index as the air above, instead of thinner with a lower index in which light is faster"
+    },
+    {
+     "code": "PS-REFR9-APP-FIBRE",
+     "short": "MECH",
+     "text": "Thinks light stays in an optical fibre because of a metal coat, a hollow tube, electric current or because light simply bends with the fibre, instead of total internal reflection at its wall again and again"
+    },
+    {
+     "code": "PS-REFR9-APP-SHINE",
+     "short": "CON",
+     "text": "Thinks a diamond shines because it makes light, is coated or polished to shine, or has a large critical angle, instead of its very small critical angle turning light back many times inside it"
+    },
+    {
+     "code": "PS-REFR9-APP-BELOW",
+     "short": "CON",
+     "text": "Thinks light is held inside a fibre or a gem when it meets the wall at less than the critical angle, and gets out when the angle is more, instead of the other way round"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "On a hot day a pool of water seems to lie far ahead on a dry road. What is it?",
+     "hint": "When we get there, the road is dry.",
+     "opts": [
+      [
+       "Water vapour that has collected on the road",
+       "PS-REFR9-APP-WATER"
+      ],
+      [
+       "An image of the sky made by light turned back in hot air",
+       null
+      ],
+      [
+       "A picture in the mind, with no light coming from there",
+       "PS-REFR9-APP-WATER"
+      ],
+      [
+       "Melted tar that shines on the road",
+       "PS-REFR9-APP-WATER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What makes light stay inside an optical fibre?",
+     "hint": "It happens at the wall again and again.",
+     "opts": [
+      [
+       "Electric current in it",
+       "PS-REFR9-APP-FIBRE"
+      ],
+      [
+       "Total internal reflection",
+       null
+      ],
+      [
+       "Light bending with the fibre by itself",
+       "PS-REFR9-APP-FIBRE"
+      ],
+      [
+       "A metal coat inside it",
+       "PS-REFR9-APP-FIBRE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why does a cut diamond sparkle so much?",
+     "hint": "Its critical angle is about 24°.",
+     "opts": [
+      [
+       "Its critical angle is small, so light is turned back many times inside",
+       null
+      ],
+      [
+       "It has a thin shining coat that throws light back from outside",
+       "PS-REFR9-APP-SHINE"
+      ],
+      [
+       "Its critical angle is large, so light is turned back many times inside",
+       "PS-REFR9-APP-SHINE"
+      ],
+      [
+       "It makes some light of its own and gives it out at its edges",
+       "PS-REFR9-APP-SHINE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "How is the air just above a hot road different from the air higher up?",
+     "hint": "Does air become thicker or thinner when it is heated?",
+     "opts": [
+      [
+       "It is thinner and has a lower refractive index",
+       null
+      ],
+      [
+       "It is thinner but has the same refractive index",
+       "PS-REFR9-APP-HOT"
+      ],
+      [
+       "It is thicker and has a higher refractive index",
+       "PS-REFR9-APP-HOT"
+      ],
+      [
+       "It is thinner but has a higher refractive index",
+       "PS-REFR9-APP-HOT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "How does a light pipe let a doctor see inside the stomach?",
+     "hint": "The light has to go in and also come back.",
+     "opts": [
+      [
+       "It is a hollow tube through which the doctor looks straight in",
+       "PS-REFR9-APP-FIBRE"
+      ],
+      [
+       "One set of fibres carries light in, and another brings it back",
+       null
+      ],
+      [
+       "It carries electric current that lights a lamp in the stomach",
+       "PS-REFR9-APP-FIBRE"
+      ],
+      [
+       "Its fibres have a metal coat that works like a row of mirrors",
+       "PS-REFR9-APP-FIBRE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The critical angle of a fibre is 42°. Four rays inside it meet the wall at 75°, 60°, 50° and 35° to the normal. How many get out through the wall?",
+     "hint": "Which angles are not large enough to be turned back?",
+     "check": "sum([a < 42 for a in [75, 60, 50, 35]]) == 1",
+     "opts": [
+      [
+       "None: all light bends with the fibre by itself",
+       "PS-REFR9-APP-FIBRE"
+      ],
+      [
+       "One: the ray at 35°",
+       null
+      ],
+      [
+       "None: the metal coat of the fibre holds all four",
+       "PS-REFR9-APP-FIBRE"
+      ],
+      [
+       "Three: the rays at 75°, 60° and 50°",
+       "PS-REFR9-APP-BELOW"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "You walk towards the \"water\" of a mirage, and it is no longer there. Why?",
+     "hint": "From where does the turned light reach the eye?",
+     "opts": [
+      [
+       "It was only in your mind, so it went when you looked with care",
+       "PS-REFR9-APP-WATER"
+      ],
+      [
+       "The water dried up before you could reach that place",
+       "PS-REFR9-APP-WATER"
+      ],
+      [
+       "Only light that meets the hot air at a large slant is turned back to the eye",
+       null
+      ],
+      [
+       "The hot air at that place has a higher index than the air above it",
+       "PS-REFR9-APP-HOT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The refractive index of air is 1.00020 just above a hot road, 1.00024 at 10 cm and 1.00027 at 1 m. Where is light the fastest?",
+     "hint": "A lower index means a higher speed.",
+     "check": "min(1.00020, 1.00024, 1.00027) == 1.00020",
+     "opts": [
+      [
+       "At 1 m, where the index is highest",
+       "PS-REFR9-APP-HOT"
+      ],
+      [
+       "Just above the road, where the index is lowest",
+       null
+      ],
+      [
+       "At 1 m, where the air is thinnest",
+       "PS-REFR9-APP-HOT"
+      ],
+      [
+       "Nowhere, as heating does not change the speed of light in air",
+       "PS-REFR9-APP-HOT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A diamond (critical angle 24°) and a piece of glass (critical angle 42°) are cut to the same shape. In each, a ray inside meets a face at 30° to the normal. What happens?",
+     "hint": "Compare 30° with each critical angle.",
+     "check": "24 < 30 < 42",
+     "opts": [
+      [
+       "It gets out of both; the diamond shines by its own light",
+       "PS-REFR9-APP-SHINE"
+      ],
+      [
+       "It is turned back in the diamond, but gets out of the glass",
+       null
+      ],
+      [
+       "It gets out of the diamond, but is turned back in the glass",
+       "PS-REFR9-APP-BELOW"
+      ],
+      [
+       "It is turned back in both; the diamond only has a better coat",
+       "PS-REFR9-APP-SHINE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Light in a fibre of index 1.5 meets the wall with sin i = 0.8. In air sin C is 0.67. When the bare fibre is dipped in a certain liquid, sin C becomes 0.9. What happens in the liquid?",
+     "hint": "Compare 0.8 with each value of sin C.",
+     "check": "1 / 1.5 < 0.8 < 0.9",
+     "opts": [
+      [
+       "Light stays in, as the angle is now less than the critical angle",
+       "PS-REFR9-APP-BELOW"
+      ],
+      [
+       "Light stays in, as the metal coat of the fibre keeps liquid away",
+       "PS-REFR9-APP-FIBRE"
+      ],
+      [
+       "Light gets out, as the angle is now less than the critical angle",
+       null
+      ],
+      [
+       "Light stays in, as it bends with the fibre whatever is outside",
+       "PS-REFR9-APP-FIBRE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A mirage is seen on a road at 60°C while the air above is at 35°C. Rohan takes a clear photo of the \"water\" and says, \"The camera saw it, so there is water there.\" What is the best reply?",
+     "hint": "What does a camera catch?",
+     "check": "60 > 35",
+     "opts": [
+      [
+       "The camera catches real light from the sky that hot air has turned back, so water is not needed",
+       null
+      ],
+      [
+       "The camera catches light that was turned back because air at 60°C is denser than air at 35°C",
+       "PS-REFR9-APP-HOT"
+      ],
+      [
+       "He must be wrong about the photo, as a mirage is only in the mind and cannot be photographed",
+       "PS-REFR9-APP-WATER"
+      ],
+      [
+       "He is right, as a camera shows only the things that are really present at that place",
+       "PS-REFR9-APP-WATER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Three clear stones are cut to the same shape. Their critical angles are 25° for P, 42° for Q and 50° for R. Which one will sparkle the most, and why?",
+     "hint": "Which stone turns back the most rays?",
+     "check": "min(25, 42, 50) == 25",
+     "opts": [
+      [
+       "P, as most rays inside meet its faces above 25° and are turned back",
+       null
+      ],
+      [
+       "R, as most rays inside meet its faces below 50° and are turned back",
+       "PS-REFR9-APP-BELOW"
+      ],
+      [
+       "R, as the stone with the largest critical angle holds light the longest",
+       "PS-REFR9-APP-SHINE"
+      ],
+      [
+       "All alike, as the sparkle comes only from the polish on the outside",
+       "PS-REFR9-APP-SHINE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.6",
+   "seq": 6,
+   "facts_from": "pp. 60-61",
+   "name": "Refraction through a glass slab",
+   "mistakes": [
+    {
+     "code": "PS-REFR9-SLB-PAR",
+     "short": "CON",
+     "text": "Thinks the ray leaves a parallel-sided slab at a different angle from the one at which it came, such as the angle it had inside the glass or straight along the normal, instead of leaving at an equal angle, parallel to the incident ray"
+    },
+    {
+     "code": "PS-REFR9-SLB-LINE",
+     "short": "DIA",
+     "text": "Thinks a slab does not bend a slanting ray at all, or brings it out along the same straight line, instead of shifting it to one side"
+    },
+    {
+     "code": "PS-REFR9-SLB-NORM",
+     "short": "CON",
+     "text": "Thinks a ray that falls perpendicular on a face of the slab also bends or shifts, instead of going straight through"
+    },
+    {
+     "code": "PS-REFR9-SLB-SECOND",
+     "short": "CON",
+     "text": "Gets the second face wrong: thinks the ray bends towards the normal again, instead of bending away from the normal as it goes from glass into air"
+    },
+    {
+     "code": "PS-REFR9-SLB-SPEED",
+     "short": "CON",
+     "text": "Thinks light stays slow, or gets slower still, after it leaves the glass, instead of getting back its speed in air"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "A ray falls at a slant on a glass slab with parallel faces. How is the ray that comes out related to the incident ray?",
+     "hint": "It bends twice, by equal amounts.",
+     "opts": [
+      [
+       "It makes a smaller angle with the normal",
+       "PS-REFR9-SLB-PAR"
+      ],
+      [
+       "It makes a larger angle with the normal",
+       "PS-REFR9-SLB-PAR"
+      ],
+      [
+       "It is on the same straight line",
+       "PS-REFR9-SLB-LINE"
+      ],
+      [
+       "It is parallel to it, but shifted to one side",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A ray falls on a slab at 40° to the normal and makes 25° with the normal inside the glass. At what angle to the normal does it come out?",
+     "hint": "It turns 15° one way, then 15° the other way.",
+     "check": "25 + (40 - 25) == 40",
+     "opts": [
+      [
+       "25°",
+       "PS-REFR9-SLB-PAR"
+      ],
+      [
+       "65°",
+       "PS-REFR9-SLB-PAR"
+      ],
+      [
+       "15°",
+       "PS-REFR9-SLB-PAR"
+      ],
+      [
+       "40°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A ray falls perpendicular to one face of a glass slab. What is its path?",
+     "hint": "Its angle of incidence is 0°.",
+     "opts": [
+      [
+       "It bends towards the edge of the slab at the first face",
+       "PS-REFR9-SLB-NORM"
+      ],
+      [
+       "It bends inside and comes out shifted to one side",
+       "PS-REFR9-SLB-NORM"
+      ],
+      [
+       "It goes straight through without bending",
+       null
+      ],
+      [
+       "It goes straight in, then bends as it comes out",
+       "PS-REFR9-SLB-NORM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A slanting ray inside a slab comes to the second face and goes out into the air. What happens there?",
+     "hint": "Air is the rarer medium.",
+     "opts": [
+      [
+       "It speeds up and bends away from the normal",
+       null
+      ],
+      [
+       "It keeps its slow speed and bends away from the normal",
+       "PS-REFR9-SLB-SPEED"
+      ],
+      [
+       "It speeds up and keeps the angle it had in the glass",
+       "PS-REFR9-SLB-PAR"
+      ],
+      [
+       "It speeds up and bends towards the normal",
+       "PS-REFR9-SLB-SECOND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why is the ray that comes out of a slab parallel to the incident ray?",
+     "hint": "Compare what happens at the two faces.",
+     "opts": [
+      [
+       "A flat piece of glass does not bend light at all",
+       "PS-REFR9-SLB-LINE"
+      ],
+      [
+       "Every ray bends in the same way, even one along the normal",
+       "PS-REFR9-SLB-NORM"
+      ],
+      [
+       "The bending at both faces is towards the normal",
+       "PS-REFR9-SLB-SECOND"
+      ],
+      [
+       "The bending at the second face undoes the bending at the first",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Light falls from air on a slab of refractive index 1.5 with sin i = 0.75. What is the sine of the angle at which it comes out into the air?",
+     "hint": "Divide by 1.5 on the way in. What do you do on the way out?",
+     "check": "isclose(0.75 / 1.5 * 1.5, 0.75)",
+     "opts": [
+      [
+       "0.75",
+       null
+      ],
+      [
+       "0.50",
+       "PS-REFR9-SLB-PAR"
+      ],
+      [
+       "0.33",
+       "PS-REFR9-SLB-SECOND"
+      ],
+      [
+       "0, as it comes out along the normal",
+       "PS-REFR9-SLB-PAR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Shiva draws a ray that falls on a glass slab at 50° to the normal, makes 31° inside the glass and comes out at 31°. What should be changed?",
+     "hint": "Compare the first and the last angle.",
+     "check": "50 - (50 - 31) + (50 - 31) == 50",
+     "opts": [
+      [
+       "The angle inside should also be 50°, as a slab does not bend light",
+       "PS-REFR9-SLB-LINE"
+      ],
+      [
+       "The last angle should be about 20°, as it bends inward again",
+       "PS-REFR9-SLB-SECOND"
+      ],
+      [
+       "Nothing: it should come out at the angle it had inside",
+       "PS-REFR9-SLB-PAR"
+      ],
+      [
+       "The last angle should be 50°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Two pins stand in line in front of a slab, at a slant to it. Two more pins behind the slab are fixed so that all four look to be in one line. When the slab is taken away, the two pairs are not in one line. Why?",
+     "hint": "What did the slab do to the ray?",
+     "opts": [
+      [
+       "The pins were fixed wrongly, as a slab keeps a ray in one line",
+       "PS-REFR9-SLB-LINE"
+      ],
+      [
+       "The ray fell along the normal, and the slab bent it to one side",
+       "PS-REFR9-SLB-NORM"
+      ],
+      [
+       "The slab moved the ray to one side",
+       null
+      ],
+      [
+       "The slab sent the ray out at a smaller angle than it came in",
+       "PS-REFR9-SLB-PAR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Light travels at 3 x 10^8 m/s in air. It passes through a slab of refractive index 1.5 and comes out into the air again. What is its speed now?",
+     "hint": "In the glass it was 2 x 10^8 m/s.",
+     "check": "3 / 1.5 * 1.5 == 3",
+     "opts": [
+      [
+       "3 x 10^8 m/s, the speed it had before the slab",
+       null
+      ],
+      [
+       "2 x 10^8 m/s, the speed it had in the glass",
+       "PS-REFR9-SLB-SPEED"
+      ],
+      [
+       "2.5 x 10^8 m/s, as it gets back only a part",
+       "PS-REFR9-SLB-SPEED"
+      ],
+      [
+       "1.33 x 10^8 m/s, as it slows down at each face",
+       "PS-REFR9-SLB-SPEED"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Two flat slabs, of index 1.5 and 1.6, are placed one on the other. A ray falls from air on the first at 45° to the normal and passes through both into air. How does it come out?",
+     "hint": "The product of index and sine is the same in every flat layer.",
+     "check": "isclose(0.71 / 1.5 * 1.5 / 1.6 * 1.6, 0.71)",
+     "opts": [
+      [
+       "At about 26°, the angle it has in the second slab",
+       "PS-REFR9-SLB-PAR"
+      ],
+      [
+       "At 45°, along the same line as before",
+       "PS-REFR9-SLB-LINE"
+      ],
+      [
+       "At less than 26°, as it bends towards the normal at each face",
+       "PS-REFR9-SLB-SECOND"
+      ],
+      [
+       "At 45°, along a line shifted to one side",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The two faces of a piece of glass (index 1.5) are not parallel: there is a small angle of 10° between them. A ray falls perpendicular on the first face. What is its path?",
+     "hint": "Find its angle to the normal at each face.",
+     "check": "1.5 * 10 > 10",
+     "opts": [
+      [
+       "Straight in at the first face, then towards the normal at the second",
+       "PS-REFR9-SLB-SECOND"
+      ],
+      [
+       "Straight in at the first face, then away from the normal at the second",
+       null
+      ],
+      [
+       "Straight through both faces, as flat faces do not bend a ray",
+       "PS-REFR9-SLB-LINE"
+      ],
+      [
+       "Towards the normal at the first face, then away from it at the second",
+       "PS-REFR9-SLB-NORM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A ray goes through a slab in air. The sines of its angles are 0.6 as it enters, 0.4 inside and 0.6 as it leaves. Four students find the refractive index of the glass. Who is right?",
+     "hint": "Use the two angles at one face.",
+     "check": "isclose(0.6 / 0.4, 1.5)",
+     "opts": [
+      [
+       "Divya: it cannot be found, as only a ray along the normal shows full bending",
+       "PS-REFR9-SLB-NORM"
+      ],
+      [
+       "Bala: 1, from 0.6 ÷ 0.6, as the slab has not bent the ray",
+       "PS-REFR9-SLB-LINE"
+      ],
+      [
+       "Charan: 2.25, from 1.5 x 1.5, as it bends inward at both faces",
+       "PS-REFR9-SLB-SECOND"
+      ],
+      [
+       "Asha: 1.5, from 0.6 ÷ 0.4 at the first face",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.7",
+   "seq": 7,
+   "facts_from": "pp. 61-62",
+   "name": "Lateral shift and vertical shift",
+   "mistakes": [
+    {
+     "code": "PS-REFR9-SHF-MIX",
+     "short": "CON",
+     "text": "Mixes up the lateral shift, the vertical shift, the thickness of the slab and the length of the path in it, or thinks one shift cannot be there without the other, instead of lateral shift being the sideways distance between the parallel rays and vertical shift the distance an object seems to be raised"
+    },
+    {
+     "code": "PS-REFR9-SHF-FORM",
+     "short": "FORM",
+     "text": "Uses the slab formula wrongly: turns it upside down, divides the thickness by the shift, multiplies the thickness by the shift, by the index or by (index - 1), or takes thickness ÷ index as the shift, instead of index = thickness ÷ (thickness - vertical shift)"
+    },
+    {
+     "code": "PS-REFR9-SHF-DIST",
+     "short": "CON",
+     "text": "Thinks a shift depends on how far the object or pin is from the slab, instead of being the same at every distance for a given slab"
+    },
+    {
+     "code": "PS-REFR9-SHF-REAL",
+     "short": "CON",
+     "text": "Thinks the slab really moves the object, or that the object seems farther away, instead of only seeming nearer because of refraction"
+    },
+    {
+     "code": "PS-REFR9-SHF-ANG",
+     "short": "CON",
+     "text": "Thinks the lateral shift is the same at all angles, becomes smaller as the ray slants more or is there even at 0°, instead of being zero at 0° and growing with the angle of incidence"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "A ray passes at a slant through a glass slab. What is the lateral shift?",
+     "hint": "\"Lateral\" means sideways.",
+     "opts": [
+      [
+       "The distance by which a thing under the slab seems raised",
+       "PS-REFR9-SHF-MIX"
+      ],
+      [
+       "The distance between the two parallel faces of the slab",
+       "PS-REFR9-SHF-MIX"
+      ],
+      [
+       "The distance between the parallel incident and emergent rays",
+       null
+      ],
+      [
+       "The distance the ray travels inside the glass of the slab",
+       "PS-REFR9-SHF-MIX"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A thick glass slab is placed over some printed letters. How do they look from above?",
+     "hint": "Think of the coin in water.",
+     "opts": [
+      [
+       "Moved to one side by the thickness of the slab",
+       "PS-REFR9-SHF-MIX"
+      ],
+      [
+       "Raised, as the slab has lifted the letters",
+       "PS-REFR9-SHF-REAL"
+      ],
+      [
+       "Lower, as if they were farther from the eye",
+       "PS-REFR9-SHF-REAL"
+      ],
+      [
+       "Raised, though the letters have not moved",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A slab is 6 cm thick and gives a vertical shift of 2 cm. What is its refractive index?",
+     "hint": "Index = thickness ÷ (thickness - shift)",
+     "check": "6 / (6 - 2) == 1.5",
+     "opts": [
+      [
+       "0.67",
+       "PS-REFR9-SHF-FORM"
+      ],
+      [
+       "3",
+       "PS-REFR9-SHF-FORM"
+      ],
+      [
+       "1.5",
+       null
+      ],
+      [
+       "12",
+       "PS-REFR9-SHF-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A pin seen through a slab has a vertical shift of 2 cm. The pin is then moved from 15 cm to 25 cm from the slab. What happens to the shift?",
+     "hint": "Does the slab change?",
+     "opts": [
+      [
+       "It is still 2 cm",
+       null
+      ],
+      [
+       "It becomes more than 2 cm",
+       "PS-REFR9-SHF-DIST"
+      ],
+      [
+       "It becomes zero, as the pin is too far",
+       "PS-REFR9-SHF-DIST"
+      ],
+      [
+       "It becomes less than 2 cm",
+       "PS-REFR9-SHF-DIST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A ray falls on a slab at an angle of incidence of 0°. How large is its lateral shift?",
+     "hint": "The ray goes straight through.",
+     "opts": [
+      [
+       "The same as for a ray at 30°",
+       "PS-REFR9-SHF-ANG"
+      ],
+      [
+       "Equal to the thickness of the slab",
+       "PS-REFR9-SHF-MIX"
+      ],
+      [
+       "Zero, as the ray does not bend",
+       null
+      ],
+      [
+       "The largest possible for that slab",
+       "PS-REFR9-SHF-ANG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A glass slab is 9 cm thick and its refractive index is 1.5. By how much does a dot under it seem to be raised?",
+     "hint": "9 ÷ (9 - shift) = 1.5",
+     "check": "9 / (9 - 3) == 1.5",
+     "opts": [
+      [
+       "6 cm",
+       "PS-REFR9-SHF-FORM"
+      ],
+      [
+       "4.5 cm",
+       "PS-REFR9-SHF-FORM"
+      ],
+      [
+       "3 cm",
+       null
+      ],
+      [
+       "13.5 cm",
+       "PS-REFR9-SHF-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For one slab, the lateral shift was 1.0 cm at 30°, 1.6 cm at 45° and 2.6 cm at 60°. What do the readings show?",
+     "hint": "Look at the shift as the angle grows.",
+     "check": "1.0 < 1.6 < 2.6 and 30 < 45 < 60",
+     "opts": [
+      [
+       "The shift grew because the pins were moved farther away",
+       "PS-REFR9-SHF-DIST"
+      ],
+      [
+       "The shift would be largest for a ray at 0°",
+       "PS-REFR9-SHF-ANG"
+      ],
+      [
+       "The shift is the same, and the differences are errors",
+       "PS-REFR9-SHF-ANG"
+      ],
+      [
+       "The shift grows as the angle of incidence grows",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A slab is 6 cm thick with index 1.5. A pin 15 cm from it seems 2 cm nearer than it is. What is seen when the pin is 30 cm from the slab?",
+     "hint": "Which quantities are in the formula?",
+     "check": "6 - 6 / 1.5 == 2",
+     "opts": [
+      [
+       "It seems 4 cm nearer",
+       "PS-REFR9-SHF-DIST"
+      ],
+      [
+       "It seems 2 cm nearer",
+       null
+      ],
+      [
+       "It seems 2 cm farther",
+       "PS-REFR9-SHF-REAL"
+      ],
+      [
+       "It seems 1 cm nearer",
+       "PS-REFR9-SHF-DIST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Meena wants to find the refractive index of a slab by looking at a pin through it. Which two lengths does she need?",
+     "hint": "The pin's place does not matter.",
+     "opts": [
+      [
+       "The lateral shift and the vertical shift",
+       "PS-REFR9-SHF-MIX"
+      ],
+      [
+       "The thickness of the slab and the vertical shift",
+       null
+      ],
+      [
+       "The vertical shift and the distance of the pin from the slab",
+       "PS-REFR9-SHF-DIST"
+      ],
+      [
+       "The thickness of the slab and the lateral shift",
+       "PS-REFR9-SHF-MIX"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Slabs P and Q are each 12 cm thick. The vertical shift is 4 cm with P and 6 cm with Q. In which one is light slower?",
+     "hint": "Find the refractive index of each.",
+     "check": "12 / (12 - 6) == 2 and 12 / (12 - 4) == 1.5",
+     "opts": [
+      [
+       "In P: its index is 3, and that of Q is 2",
+       "PS-REFR9-SHF-FORM"
+      ],
+      [
+       "In P: its index is 0.67, and that of Q is 0.5",
+       "PS-REFR9-SHF-FORM"
+      ],
+      [
+       "In Q: its index is 2, and that of P is 1.5",
+       null
+      ],
+      [
+       "It cannot be known until the distance of the object is given",
+       "PS-REFR9-SHF-DIST"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A slab 3 cm thick, with index 1.5, makes a letter seem raised by 1 cm. A second slab just like it is placed on top. By how much does the letter seem raised now?",
+     "hint": "The two together are like one slab of 6 cm.",
+     "check": "6 - 6 / 1.5 == 2",
+     "opts": [
+      [
+       "Less than 2 cm, as the upper slab is farther from the letter",
+       "PS-REFR9-SHF-DIST"
+      ],
+      [
+       "1 cm up and 1 cm to the side, one for each slab",
+       "PS-REFR9-SHF-MIX"
+      ],
+      [
+       "4 cm, as 6 ÷ 1.5 = 4",
+       "PS-REFR9-SHF-FORM"
+      ],
+      [
+       "2 cm, as each slab adds 1 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A dot under a slab 6 cm thick is seen from straight above, and it seems to be 4 cm below the top. Ravi says, \"Light that comes straight up has no lateral shift, so the dot cannot seem raised.\" What is the best judgement?",
+     "hint": "Are the two shifts the same thing?",
+     "check": "6 - 4 == 2 and 6 / 4 == 1.5",
+     "opts": [
+      [
+       "Wrong: the lateral shift is zero, but there is a vertical shift of 2 cm",
+       null
+      ],
+      [
+       "Wrong: light that comes straight up has the largest lateral shift",
+       "PS-REFR9-SHF-ANG"
+      ],
+      [
+       "Wrong: the slab has really lifted the dot by 2 cm",
+       "PS-REFR9-SHF-REAL"
+      ],
+      [
+       "Right: with no lateral shift there can be no vertical shift",
+       "PS-REFR9-SHF-MIX"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

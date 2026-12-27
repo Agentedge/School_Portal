@@ -1,0 +1,1006 @@
+{
+ "class": 9,
+ "subject": "Mathematics",
+ "chapter_no": 14,
+ "chapter_name": "Probability",
+ "source": "SCERT Telangana, Mathematics Class IX, English medium, 2025-26 edition, Chapter 14 Probability, pp. 298-308 (sections 14.2.4, 14.2.5 and 14.3, Examples 3 and 4, Exercise 14.1) and the summary on p. 309",
+ "block": "B - experimental probability, frequency data and uses",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "14.5",
+   "seq": 5,
+   "facts_from": "pp. 298-304",
+   "name": "Experimental probability",
+   "mistakes": [
+    {
+     "code": "STA-PROB9-EXP-THEO",
+     "short": "CON",
+     "text": "Gives the value expected from equally likely outcomes (such as 1/2 or 1/6) when the results of an actual experiment are asked for"
+    },
+    {
+     "code": "STA-PROB9-EXP-PART",
+     "short": "CON",
+     "text": "Mixes in the times the event did not happen: divides by these instead of by all the trials, or gives these as the answer"
+    },
+    {
+     "code": "STA-PROB9-EXP-COUNT",
+     "short": "CON",
+     "text": "Takes the number of times the event happened as the probability, without dividing by the number of trials"
+    },
+    {
+     "code": "STA-PROB9-EXP-MORE",
+     "short": "CON",
+     "text": "Has a wrong idea of what more trials do: thinks the number of trials does not matter, or that few trials are better, or that the fraction must become exact"
+    },
+    {
+     "code": "STA-PROB9-EXP-JOIN",
+     "short": "STEP",
+     "text": "When results of groups are put together, adds the fractions, forgets to add the trials, or uses one group only"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "How do we find the experimental probability of an event?",
+     "hint": "It uses the results you really got.",
+     "opts": [
+      [
+       "Times the event happened ÷ times it did not happen",
+       "STA-PROB9-EXP-PART"
+      ],
+      [
+       "Times the event happened ÷ total number of trials",
+       null
+      ],
+      [
+       "Number of favourable outcomes ÷ number of possible outcomes",
+       "STA-PROB9-EXP-THEO"
+      ],
+      [
+       "Times the event happened, with no division",
+       "STA-PROB9-EXP-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A coin is tossed 20 times and head comes 7 times. What is the experimental probability of a head?",
+     "hint": "How many tosses were there in all?",
+     "check": "7/20 == 0.35 and 20 - 7 == 13",
+     "opts": [
+      [
+       "7/13",
+       "STA-PROB9-EXP-PART"
+      ],
+      [
+       "7/20",
+       null
+      ],
+      [
+       "1/2",
+       "STA-PROB9-EXP-THEO"
+      ],
+      [
+       "7",
+       "STA-PROB9-EXP-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A dice is rolled 30 times and the number 1 comes 6 times. What is the experimental probability of getting 1?",
+     "hint": "Divide by all the rolls.",
+     "check": "6/30 == 1/5",
+     "opts": [
+      [
+       "1/6",
+       "STA-PROB9-EXP-THEO"
+      ],
+      [
+       "1/4",
+       "STA-PROB9-EXP-PART"
+      ],
+      [
+       "1/5",
+       null
+      ],
+      [
+       "6",
+       "STA-PROB9-EXP-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A fair coin is tossed again and again, thousands of times. What happens to the fraction \"number of heads ÷ number of tosses\"?",
+     "hint": "Both the numbers in the fraction grow.",
+     "opts": [
+      [
+       "It stays just as it was after the first ten tosses",
+       "STA-PROB9-EXP-MORE"
+      ],
+      [
+       "It tends to come closer to 1/2",
+       null
+      ],
+      [
+       "It becomes exactly 1/2 at 100 tosses and stays there",
+       "STA-PROB9-EXP-MORE"
+      ],
+      [
+       "It keeps growing, as the number of heads keeps growing",
+       "STA-PROB9-EXP-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A spinner has five equal parts of different colours, one of them red. In 1000 spins, red comes 185 times. What is the experimental probability of red?",
+     "hint": "Use the results of the spins.",
+     "check": "185/1000 == 0.185",
+     "opts": [
+      [
+       "0.2",
+       "STA-PROB9-EXP-THEO"
+      ],
+      [
+       "0.185",
+       null
+      ],
+      [
+       "185",
+       "STA-PROB9-EXP-COUNT"
+      ],
+      [
+       "0.815",
+       "STA-PROB9-EXP-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "One group tosses a coin 20 times and gets 7 heads. A second group tosses it 20 times and gets 14 heads. What is the experimental probability of a head from both groups together?",
+     "hint": "Add the heads, and add the tosses.",
+     "check": "(7 + 14)/(20 + 20) == 21/40",
+     "opts": [
+      [
+       "21/40",
+       null
+      ],
+      [
+       "21/20",
+       "STA-PROB9-EXP-JOIN"
+      ],
+      [
+       "14/20",
+       "STA-PROB9-EXP-JOIN"
+      ],
+      [
+       "21/19",
+       "STA-PROB9-EXP-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Two coins are tossed together 80 times. No head comes 16 times, one head comes 40 times and two heads come 24 times. What is the experimental probability of two heads?",
+     "hint": "Divide the right count by all the tosses.",
+     "check": "16 + 40 + 24 == 80 and 24/80 == 3/10",
+     "opts": [
+      [
+       "3/10",
+       null
+      ],
+      [
+       "1/4",
+       "STA-PROB9-EXP-THEO"
+      ],
+      [
+       "3/7",
+       "STA-PROB9-EXP-PART"
+      ],
+      [
+       "24",
+       "STA-PROB9-EXP-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Four friends toss the same coin to find its chance of showing a head. Asha gets 5 heads in 10 tosses, Bala 13 in 20, Charan 30 in 50 and Divya 260 in 500. Whose result should we trust most?",
+     "hint": "What makes such a result more dependable?",
+     "opts": [
+      [
+       "Asha's, because a coin must give exactly 1/2",
+       "STA-PROB9-EXP-THEO"
+      ],
+      [
+       "All equally, because the number of tosses does not matter",
+       "STA-PROB9-EXP-MORE"
+      ],
+      [
+       "Asha's, because fewer tosses leave less room for error",
+       "STA-PROB9-EXP-MORE"
+      ],
+      [
+       "Divya's, because she has the most tosses",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A drawing pin is dropped 50 times. It lands with its point up 30 times and with its point down the other times. What is the experimental probability of \"point down\"?",
+     "hint": "First find how many times it was point down.",
+     "check": "(50 - 30)/50 == 2/5",
+     "opts": [
+      [
+       "2/3",
+       "STA-PROB9-EXP-PART"
+      ],
+      [
+       "1/2",
+       "STA-PROB9-EXP-THEO"
+      ],
+      [
+       "20",
+       "STA-PROB9-EXP-COUNT"
+      ],
+      [
+       "2/5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi tosses a coin 10 times and gets 3 heads. He says, \"The experimental probability of a head here is 3/10.\" Sita says, \"No, it is 1/2.\" Who is right?",
+     "hint": "Which value comes from what really happened?",
+     "check": "3/10 == 0.3 and 3/10 != 1/2",
+     "opts": [
+      [
+       "Ravi, as it is worked out from the results he got",
+       null
+      ],
+      [
+       "Sita, as a coin has two sides with equal chances",
+       "STA-PROB9-EXP-THEO"
+      ],
+      [
+       "Neither, as it is 3 heads to 7 tails, or 3/7",
+       "STA-PROB9-EXP-PART"
+      ],
+      [
+       "Neither, as it is 3, the number of heads",
+       "STA-PROB9-EXP-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A dice is rolled 150 times. The experimental probability of getting 5 is 0.18. How many times did 5 come?",
+     "hint": "Work backwards from \"times it came ÷ 150\".",
+     "check": "round(0.18*150) == 27 and 27/150 == 0.18",
+     "opts": [
+      [
+       "25",
+       "STA-PROB9-EXP-THEO"
+      ],
+      [
+       "18",
+       "STA-PROB9-EXP-COUNT"
+      ],
+      [
+       "27",
+       null
+      ],
+      [
+       "123",
+       "STA-PROB9-EXP-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Group A rolls a dice 40 times and gets 1 on 8 rolls. Group B rolls the same dice 60 times and gets 1 on 7 rolls. What is the experimental probability of 1 when the results are put together?",
+     "hint": "Find the total rolls before you divide.",
+     "check": "(8 + 7)/(40 + 60) == 3/20",
+     "opts": [
+      [
+       "3/20",
+       null
+      ],
+      [
+       "19/60",
+       "STA-PROB9-EXP-JOIN"
+      ],
+      [
+       "1/6",
+       "STA-PROB9-EXP-THEO"
+      ],
+      [
+       "3/17",
+       "STA-PROB9-EXP-PART"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "14.6",
+   "seq": 6,
+   "facts_from": "pp. 304-305, 307-308",
+   "name": "Probability from frequency data",
+   "mistakes": [
+    {
+     "code": "STA-PROB9-FRQ-TOT",
+     "short": "STEP",
+     "text": "Divides by a wrong total, such as one row, one column or only the remaining things, instead of everything that can be chosen"
+    },
+    {
+     "code": "STA-PROB9-FRQ-EDGE",
+     "short": "CE",
+     "text": "Goes wrong at the limit in \"more than\", \"or more\", \"exactly\" or \"or younger\": takes in a value or group that does not belong, or drops one that does"
+    },
+    {
+     "code": "STA-PROB9-FRQ-BOX",
+     "short": "STEP",
+     "text": "Leaves out one of the conditions or a part of the event: takes in both men and women when only one is asked, or takes one entry when two have to be added"
+    },
+    {
+     "code": "STA-PROB9-FRQ-KIND",
+     "short": "CON",
+     "text": "Counts the kinds, rows or groups in the data, or equal values only once, instead of all the people or things in them"
+    },
+    {
+     "code": "STA-PROB9-FRQ-OPP",
+     "short": "CE",
+     "text": "Gives the answer for the opposite event, the people or things that do not suit"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Eleven bags marked 5 kg really weigh, in kg: 4.97, 5.05, 5.08, 5.03, 5.00, 5.06, 5.08, 4.98, 5.04, 5.07, 5.00. One bag is chosen at random. What is the probability that it weighs more than 5 kg?",
+     "hint": "Is 5.00 more than 5?",
+     "check": "len([w for w in (4.97, 5.05, 5.08, 5.03, 5.00, 5.06, 5.08, 4.98, 5.04, 5.07, 5.00) if w > 5]) == 7 and len((4.97, 5.05, 5.08, 5.03, 5.00, 5.06, 5.08, 4.98, 5.04, 5.07, 5.00)) == 11",
+     "opts": [
+      [
+       "7/11",
+       null
+      ],
+      [
+       "9/11",
+       "STA-PROB9-FRQ-EDGE"
+      ],
+      [
+       "4/11",
+       "STA-PROB9-FRQ-OPP"
+      ],
+      [
+       "6/9",
+       "STA-PROB9-FRQ-KIND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The blood groups of 40 students are: A 12, B 10, O 14 and AB 4. One student is chosen at random. What is the probability that the blood group is O?",
+     "hint": "How many students can be chosen?",
+     "check": "12 + 10 + 14 + 4 == 40 and 14/40 == 7/20",
+     "opts": [
+      [
+       "1/4",
+       "STA-PROB9-FRQ-KIND"
+      ],
+      [
+       "7/20",
+       null
+      ],
+      [
+       "7/13",
+       "STA-PROB9-FRQ-TOT"
+      ],
+      [
+       "13/20",
+       "STA-PROB9-FRQ-OPP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A factory checks 500 bulbs and finds 25 of them faulty. One of these bulbs is chosen at random. What is the probability that it is faulty?",
+     "hint": "Divide by all the bulbs checked.",
+     "check": "25/500 == 1/20",
+     "opts": [
+      [
+       "1/20",
+       null
+      ],
+      [
+       "1/19",
+       "STA-PROB9-FRQ-TOT"
+      ],
+      [
+       "19/20",
+       "STA-PROB9-FRQ-OPP"
+      ],
+      [
+       "1/2",
+       "STA-PROB9-FRQ-KIND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "150 people are at a film. Under 18 years: 30 male and 20 female. 18 years and above: 60 male and 40 female. One person is chosen at random. What is the probability that the person is female?",
+     "hint": "Females are in both age groups.",
+     "check": "(20 + 40)/(30 + 20 + 60 + 40) == 2/5",
+     "opts": [
+      [
+       "4/15",
+       "STA-PROB9-FRQ-BOX"
+      ],
+      [
+       "2/5",
+       null
+      ],
+      [
+       "2/3",
+       "STA-PROB9-FRQ-TOT"
+      ],
+      [
+       "3/5",
+       "STA-PROB9-FRQ-OPP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A table shows 505 people in a theatre in 6 age groups. One of them is chosen at random. To find the probability that the person is over 60, by what number do we divide?",
+     "hint": "Who can be chosen?",
+     "opts": [
+      [
+       "The number of age groups, 6",
+       "STA-PROB9-FRQ-KIND"
+      ],
+      [
+       "The number of people who are 60 or younger",
+       "STA-PROB9-FRQ-TOT"
+      ],
+      [
+       "The number of people in the largest age group",
+       "STA-PROB9-FRQ-TOT"
+      ],
+      [
+       "The number of all the people, 505",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A company studies 2000 drivers. In the age group 18-29 there are 806 drivers: 440 had no accident in a year, 160 had 1, 110 had 2, 61 had 3 and 35 had more than 3. In all the age groups together, 98 drivers had exactly 3. One of the 2000 drivers is chosen at random. What is the probability that the driver is aged 18-29 and had exactly 3 accidents?",
+     "hint": "The driver is chosen from all 2000.",
+     "check": "440 + 160 + 110 + 61 + 35 == 806 and 61 + 35 == 96",
+     "opts": [
+      [
+       "61/2000",
+       null
+      ],
+      [
+       "61/806",
+       "STA-PROB9-FRQ-TOT"
+      ],
+      [
+       "96/2000",
+       "STA-PROB9-FRQ-EDGE"
+      ],
+      [
+       "98/2000",
+       "STA-PROB9-FRQ-BOX"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A company studies 2000 drivers. In the age group 30-50, 505 had no accident in a year, 125 had 1, 60 had 2, 22 had 3 and 18 had more than 3. One of the 2000 drivers is chosen at random. What is the probability that the driver is aged 30-50 and had one or more accidents?",
+     "hint": "\"One or more\" begins with 1.",
+     "check": "(125 + 60 + 22 + 18)/2000 == 225/2000 and 505 + 225 == 730",
+     "opts": [
+      [
+       "100/2000",
+       "STA-PROB9-FRQ-EDGE"
+      ],
+      [
+       "225/730",
+       "STA-PROB9-FRQ-TOT"
+      ],
+      [
+       "505/2000",
+       "STA-PROB9-FRQ-OPP"
+      ],
+      [
+       "225/2000",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A theatre has 505 people: 259 male and 246 female. Up to 2 years: 3 male, 5 female. 3-10 years: 24 male, 35 female. 11-16 years: 42 male, 53 female. The others are older. One person is chosen at random. What is the probability of a female aged 16 years or younger?",
+     "hint": "Add only the numbers that suit both conditions.",
+     "check": "5 + 35 + 53 == 93 and 93 + 3 + 24 + 42 == 162",
+     "opts": [
+      [
+       "93/505",
+       null
+      ],
+      [
+       "93/246",
+       "STA-PROB9-FRQ-TOT"
+      ],
+      [
+       "40/505",
+       "STA-PROB9-FRQ-EDGE"
+      ],
+      [
+       "162/505",
+       "STA-PROB9-FRQ-BOX"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The marks of 50 students are: 0-9, 4 students; 10-19, 8 students; 20-29, 15 students; 30-39, 13 students; 40-50, 10 students. One student is chosen at random. What is the probability of 30 marks or more?",
+     "hint": "Which groups have 30 or more?",
+     "check": "4 + 8 + 15 + 13 + 10 == 50 and 13 + 10 == 23",
+     "opts": [
+      [
+       "10/50",
+       "STA-PROB9-FRQ-EDGE"
+      ],
+      [
+       "27/50",
+       "STA-PROB9-FRQ-OPP"
+      ],
+      [
+       "2/5",
+       "STA-PROB9-FRQ-KIND"
+      ],
+      [
+       "23/50",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "There are 80 students. For a student chosen at random, the probability of coming to school by bus is 3/8. 18 of the students who come by bus are boys. How many girls come by bus?",
+     "hint": "First find how many students come by bus.",
+     "check": "80*3/8 - 18 == 12",
+     "opts": [
+      [
+       "30",
+       "STA-PROB9-FRQ-BOX"
+      ],
+      [
+       "32",
+       "STA-PROB9-FRQ-OPP"
+      ],
+      [
+       "12",
+       null
+      ],
+      [
+       "50",
+       "STA-PROB9-FRQ-OPP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A class has 30 boys and 20 girls. 12 boys and 10 girls like cricket. One student is chosen from the whole class. Ramu says the probability of \"a girl who likes cricket\" is 10/20. What should we tell him?",
+     "hint": "Which students can be chosen?",
+     "check": "10/(30 + 20) == 1/5",
+     "opts": [
+      [
+       "It is 22/50, as 22 students like cricket",
+       "STA-PROB9-FRQ-BOX"
+      ],
+      [
+       "It is 10/50, as any of the 50 students can be chosen",
+       null
+      ],
+      [
+       "He is right, as there are only 20 girls",
+       "STA-PROB9-FRQ-TOT"
+      ],
+      [
+       "It is 1/4, as there are four kinds of students",
+       "STA-PROB9-FRQ-KIND"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "200 families are asked how many children they have. 50 families have 1 child, 90 have 2, 40 have 3 and 20 have more than 3. One family is chosen at random. Which event has the probability 3/10?",
+     "hint": "How many families make 3/10 of 200?",
+     "check": "50 + 90 + 40 + 20 == 200 and (40 + 20)/200 == 3/10 and 40/200 != 3/10",
+     "opts": [
+      [
+       "The family has more than 3 children",
+       "STA-PROB9-FRQ-EDGE"
+      ],
+      [
+       "The family has fewer than 3 children",
+       "STA-PROB9-FRQ-OPP"
+      ],
+      [
+       "The family has 3 or more children",
+       null
+      ],
+      [
+       "The family has 2 or more children",
+       "STA-PROB9-FRQ-EDGE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "14.7",
+   "seq": 7,
+   "facts_from": "p. 306",
+   "name": "Uses of probability in daily life",
+   "mistakes": [
+    {
+     "code": "STA-PROB9-USE-SURE",
+     "short": "CON",
+     "text": "Takes a probability as a promise: thinks what is likely must happen, or that one miss proves the prediction wrong"
+    },
+    {
+     "code": "STA-PROB9-USE-GUESS",
+     "short": "CON",
+     "text": "Thinks a prediction is only a blind guess or luck that tells us nothing, instead of something worked out from collected data"
+    },
+    {
+     "code": "STA-PROB9-USE-SAMPLE",
+     "short": "CON",
+     "text": "Goes wrong about whom to ask in a survey: thinks a few people or one kind of place is enough, or that every single person must be asked"
+    },
+    {
+     "code": "STA-PROB9-USE-REV",
+     "short": "CON",
+     "text": "Turns the chance round: treats the more likely thing as the less likely one, or asks for less money where the risk is greater"
+    },
+    {
+     "code": "STA-PROB9-USE-MIX",
+     "short": "CON",
+     "text": "Mixes up the different uses: takes the work of a weather office, an insurance company, an exit poll or vote counting for one another"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What does an insurance company work out before it decides its premiums?",
+     "hint": "A premium is what people pay to be insured.",
+     "opts": [
+      [
+       "Nothing, as accidents are only a matter of luck",
+       "STA-PROB9-USE-GUESS"
+      ],
+      [
+       "The chance of each party winning an election",
+       "STA-PROB9-USE-MIX"
+      ],
+      [
+       "The chance of an accident, from past records",
+       null
+      ],
+      [
+       "The exact people who will have an accident",
+       "STA-PROB9-USE-SURE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "How does the weather department predict the weather?",
+     "hint": "It needs many years of work.",
+     "opts": [
+      [
+       "By making a guess each morning, without any records",
+       "STA-PROB9-USE-GUESS"
+      ],
+      [
+       "By finding out what will surely happen tomorrow",
+       "STA-PROB9-USE-SURE"
+      ],
+      [
+       "By asking many people as they come out after voting",
+       "STA-PROB9-USE-MIX"
+      ],
+      [
+       "By studying trends in data collected over many years",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is an exit poll?",
+     "hint": "Think of people going out of the polling station.",
+     "opts": [
+      [
+       "One person's guess about the winner, without asking any voters",
+       "STA-PROB9-USE-GUESS"
+      ],
+      [
+       "The official counting of votes after an election",
+       "STA-PROB9-USE-MIX"
+      ],
+      [
+       "A survey of accidents made by an insurance company",
+       "STA-PROB9-USE-MIX"
+      ],
+      [
+       "A survey that asks people whom they voted for, after they vote",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The weather report says, \"The chance of rain tomorrow is 80%.\" What does it mean?",
+     "hint": "80% is great, but it is not 100%.",
+     "opts": [
+      [
+       "It will surely rain tomorrow",
+       "STA-PROB9-USE-SURE"
+      ],
+      [
+       "Nothing, as no one can know anything about rain",
+       "STA-PROB9-USE-GUESS"
+      ],
+      [
+       "Rain is quite likely, but it may not come",
+       null
+      ],
+      [
+       "A dry day is more likely than rain",
+       "STA-PROB9-USE-REV"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "An insurance company finds from its records that young drivers have more accidents than older drivers. What is it likely to ask young drivers to pay?",
+     "hint": "A greater risk costs the company more.",
+     "opts": [
+      [
+       "The full cost of an accident, as each one will surely have one",
+       "STA-PROB9-USE-SURE"
+      ],
+      [
+       "A higher premium than older drivers",
+       null
+      ],
+      [
+       "The same premium, as records tell nothing about accidents",
+       "STA-PROB9-USE-GUESS"
+      ],
+      [
+       "A lower premium than older drivers",
+       "STA-PROB9-USE-REV"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In an exit poll, 1000 voters are asked. 520 voted for party A, 400 for party B and 80 for others. What can we say before the votes are counted?",
+     "hint": "It is a survey of some voters, not all.",
+     "check": "520 + 400 + 80 == 1000 and 520 > 400",
+     "opts": [
+      [
+       "Nothing at all, as winning is only a matter of luck",
+       "STA-PROB9-USE-GUESS"
+      ],
+      [
+       "A has a better chance of winning, but the result may differ",
+       null
+      ],
+      [
+       "A has already won, as it is ahead in the poll",
+       "STA-PROB9-USE-SURE"
+      ],
+      [
+       "B has a better chance of winning than A",
+       "STA-PROB9-USE-REV"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Records show that 100 out of 5000 insured riders had an accident in a year. The company now insures 300 more riders of the same kind. What should it expect in a year?",
+     "hint": "Find the chance for one rider first.",
+     "check": "100/5000*300 == 6",
+     "opts": [
+      [
+       "About 6 of them may have an accident",
+       null
+      ],
+      [
+       "About 294 of them may have an accident",
+       "STA-PROB9-USE-REV"
+      ],
+      [
+       "No number can be thought of, as accidents are only luck",
+       "STA-PROB9-USE-GUESS"
+      ],
+      [
+       "Exactly 6 of them will have an accident, never 5 or 7",
+       "STA-PROB9-USE-SURE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Poll P asks 50 voters at one polling station. Poll Q asks 5000 voters at many different polling stations. Which poll gives a better idea of the result in the whole state?",
+     "hint": "Which one hears from more kinds of voters?",
+     "opts": [
+      [
+       "Neither, as a poll is of use only if every voter is asked",
+       "STA-PROB9-USE-SAMPLE"
+      ],
+      [
+       "Neither, as any survey is only a blind guess",
+       "STA-PROB9-USE-GUESS"
+      ],
+      [
+       "Q, as it asks many voters in many places",
+       null
+      ],
+      [
+       "P, as 50 voters at one place are easier to ask and enough",
+       "STA-PROB9-USE-SAMPLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In a town it rained on 15 August in 40 of the last 50 years. The school plans a programme in the open ground on that day. What is the best plan?",
+     "hint": "Find the chance of rain from the records.",
+     "check": "40/50 == 4/5",
+     "opts": [
+      [
+       "Do not worry, as the chance of rain is only about 1/5",
+       "STA-PROB9-USE-REV"
+      ],
+      [
+       "Cancel the programme, as it will surely rain",
+       "STA-PROB9-USE-SURE"
+      ],
+      [
+       "Keep a hall ready, as the chance of rain is about 4/5",
+       null
+      ],
+      [
+       "Forget the records, as rain is only a matter of luck",
+       "STA-PROB9-USE-GUESS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "The report gave a 70% chance of rain, but the day was dry. Lata says, \"So the report was useless.\" What is the best reply?",
+     "hint": "What is the chance of no rain?",
+     "check": "100 - 70 == 30",
+     "opts": [
+      [
+       "She is wrong, as 70% means that a dry day was more likely",
+       "STA-PROB9-USE-REV"
+      ],
+      [
+       "She is right, as a thing with a 70% chance has to happen",
+       "STA-PROB9-USE-SURE"
+      ],
+      [
+       "She is right, as such numbers are made up without data",
+       "STA-PROB9-USE-GUESS"
+      ],
+      [
+       "She is wrong, as the report left a 30% chance of a dry day",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In a year, 400 of 4000 young drivers and 250 of 5000 older drivers had an accident. From this, who should pay the higher premium?",
+     "hint": "Find the chance for each group.",
+     "check": "400/4000 == 1/10 and 250/5000 == 1/20",
+     "opts": [
+      [
+       "Only those 650 drivers, as they will surely have an accident again",
+       "STA-PROB9-USE-SURE"
+      ],
+      [
+       "No one, as these numbers say nothing about next year",
+       "STA-PROB9-USE-GUESS"
+      ],
+      [
+       "The older drivers, as 1/20 is less than 1/10",
+       "STA-PROB9-USE-REV"
+      ],
+      [
+       "The young drivers, as their chance is 1/10 against 1/20",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "An exit poll asks 2000 voters, all in one big city, and 1100 of them voted for party A. From this, the reporter speaks about the whole state, which also has many villages. What is wrong with this?",
+     "hint": "Who was not asked?",
+     "check": "1100/2000 == 0.55",
+     "opts": [
+      [
+       "Nothing, as 55% is more than half and so A has surely won",
+       "STA-PROB9-USE-SURE"
+      ],
+      [
+       "He must ask every voter in the state, or he can say nothing",
+       "STA-PROB9-USE-SAMPLE"
+      ],
+      [
+       "Voters in the villages may have voted in a different way",
+       null
+      ],
+      [
+       "Nothing, as 2000 voters from any one place are enough",
+       "STA-PROB9-USE-SAMPLE"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

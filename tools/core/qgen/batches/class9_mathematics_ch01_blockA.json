@@ -1,0 +1,1669 @@
+{
+ "class": 9,
+ "subject": "Mathematics",
+ "chapter_no": 1,
+ "chapter_name": "Real Numbers",
+ "source": "SCERT Telangana, Mathematics Class IX, English medium, 2025-26 edition, Chapter 1 Real Numbers, pp. 1-17 (sections 1.1 to 1.4, Examples 1 to 12, Exercises 1.1 to 1.3) and the summary on p. 26",
+ "block": "A - rational and irrational numbers, and the real number line",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "1.1",
+   "seq": 1,
+   "facts_from": "pp. 1-7",
+   "name": "Rational numbers and their decimal forms",
+   "mistakes": [
+    {
+     "code": "NUM-REAL9-DEC-FAMILY",
+     "short": "CON",
+     "text": "Mixes up the number families: leaves 0, negative numbers or integers out of the rational numbers, or takes every rational number for an integer, instead of seeing natural numbers inside whole numbers, inside integers, inside rational numbers"
+    },
+    {
+     "code": "NUM-REAL9-DEC-ENDLESS",
+     "short": "CON",
+     "text": "Thinks that a decimal which never ends cannot be a rational number, instead of seeing that a recurring decimal can be written as p/q"
+    },
+    {
+     "code": "NUM-REAL9-DEC-BOTTOM",
+     "short": "CON",
+     "text": "Uses the wrong test for a terminating decimal: goes by whether the denominator is even, big or small, or by the numerator, or tests the denominator before reducing, instead of checking that the simplest form has only 2s and 5s in its denominator"
+    },
+    {
+     "code": "NUM-REAL9-DEC-NINES",
+     "short": "STEP",
+     "text": "Turns a recurring decimal into a fraction wrongly: treats it as if it ended (0.3636... as 36/100), divides by the wrong number such as 90, or does not subtract to cancel the repeating part, or treats an ending decimal as recurring, instead of taking 100x - x = 99x"
+    },
+    {
+     "code": "NUM-REAL9-DEC-DIVIDE",
+     "short": "CE",
+     "text": "Goes wrong between a fraction and a decimal: divides the denominator by the numerator, writes the two numbers on the two sides of the point, or puts the point in the wrong place, instead of dividing the numerator by the denominator"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which statement about rational numbers is true?",
+     "hint": "Can -3, 0 and 8 be written as p/q?",
+     "opts": [
+      [
+       "Zero is not a rational number",
+       "NUM-REAL9-DEC-FAMILY"
+      ],
+      [
+       "A decimal that never ends is not a rational number",
+       "NUM-REAL9-DEC-ENDLESS"
+      ],
+      [
+       "Every integer is a rational number",
+       null
+      ],
+      [
+       "Every rational number is an integer",
+       "NUM-REAL9-DEC-FAMILY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Write 7/16 in decimal form.",
+     "hint": "Divide the numerator by the denominator.",
+     "check": "7/16 == 0.4375",
+     "opts": [
+      [
+       "4.375",
+       "NUM-REAL9-DEC-DIVIDE"
+      ],
+      [
+       "7.16",
+       "NUM-REAL9-DEC-DIVIDE"
+      ],
+      [
+       "2.2857...",
+       "NUM-REAL9-DEC-DIVIDE"
+      ],
+      [
+       "0.4375",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "When 1 is divided by 3, the answer is 0.333..., and the 3s go on for ever. What kind of number is 0.333...?",
+     "hint": "Where did the number come from?",
+     "opts": [
+      [
+       "An integer, because 1 and 3 are integers",
+       "NUM-REAL9-DEC-FAMILY"
+      ],
+      [
+       "Not rational, because it never ends",
+       "NUM-REAL9-DEC-ENDLESS"
+      ],
+      [
+       "Rational, because it is equal to 1/3",
+       null
+      ],
+      [
+       "Rational, because it is equal to 3/10",
+       "NUM-REAL9-DEC-NINES"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these fractions has a terminating decimal form?",
+     "hint": "Find the prime factors of each denominator.",
+     "check": "3*4/100 == 3/25 and 10**9 % 18 != 0 and 10**9 % 3 != 0 and 10**9 % 6 != 0",
+     "opts": [
+      [
+       "11/18",
+       "NUM-REAL9-DEC-BOTTOM"
+      ],
+      [
+       "3/25",
+       null
+      ],
+      [
+       "2/3",
+       "NUM-REAL9-DEC-BOTTOM"
+      ],
+      [
+       "5/6",
+       "NUM-REAL9-DEC-BOTTOM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Write 3.28 as a fraction in its simplest form.",
+     "hint": "The 8 is in the hundredths place.",
+     "check": "328*25 == 82*100 and gcd(82, 25) == 1",
+     "opts": [
+      [
+       "82/25",
+       null
+      ],
+      [
+       "3/28",
+       "NUM-REAL9-DEC-DIVIDE"
+      ],
+      [
+       "164/5",
+       "NUM-REAL9-DEC-DIVIDE"
+      ],
+      [
+       "325/99",
+       "NUM-REAL9-DEC-NINES"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Write 0.3636... (36 repeats for ever) as a fraction in its simplest form.",
+     "hint": "Let x = 0.3636... and find 100x - x.",
+     "check": "36*11 == 99*4 and isclose(4/11, 0.363636363636)",
+     "opts": [
+      [
+       "9/25",
+       "NUM-REAL9-DEC-NINES"
+      ],
+      [
+       "2/5",
+       "NUM-REAL9-DEC-NINES"
+      ],
+      [
+       "4/11",
+       null
+      ],
+      [
+       "11/4",
+       "NUM-REAL9-DEC-DIVIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "41/42 is in its simplest form. How can you tell, without dividing, that its decimal form does not terminate?",
+     "hint": "Break up 42 into prime factors.",
+     "opts": [
+      [
+       "42 is an even number",
+       "NUM-REAL9-DEC-BOTTOM"
+      ],
+      [
+       "42 has the prime factors 3 and 7",
+       null
+      ],
+      [
+       "42 is a big denominator",
+       "NUM-REAL9-DEC-BOTTOM"
+      ],
+      [
+       "41 is a prime number",
+       "NUM-REAL9-DEC-BOTTOM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Which of the numbers 9, 0, -3 and 3/7 are rational numbers?",
+     "hint": "Try to write each one as p/q with q not 0.",
+     "opts": [
+      [
+       "All four of them",
+       null
+      ],
+      [
+       "Only 9, 0 and 3/7",
+       "NUM-REAL9-DEC-FAMILY"
+      ],
+      [
+       "Only 3/7",
+       "NUM-REAL9-DEC-FAMILY"
+      ],
+      [
+       "Only 9 and 3/7",
+       "NUM-REAL9-DEC-FAMILY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Let x = 1.6262... (62 repeats for ever). Which step helps you to write x as a fraction?",
+     "hint": "You want the repeating parts to cancel.",
+     "opts": [
+      [
+       "Find 10x, and then subtract x from it",
+       "NUM-REAL9-DEC-NINES"
+      ],
+      [
+       "Find 100x, and then subtract x from it",
+       null
+      ],
+      [
+       "Find 100x, and then divide it by 100",
+       "NUM-REAL9-DEC-NINES"
+      ],
+      [
+       "Take x as 1.62, and then write 162/100",
+       "NUM-REAL9-DEC-NINES"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Rahul says, \"9/15 cannot have a terminating decimal form, because 15 has the prime factor 3.\" What is the best reply?",
+     "hint": "Is 9/15 in its simplest form?",
+     "check": "9*5 == 15*3 and 9/15 == 0.6",
+     "opts": [
+      [
+       "He is wrong, because 9/15 is the same as 3/5",
+       null
+      ],
+      [
+       "He is right, and so 9/15 is not a rational number",
+       "NUM-REAL9-DEC-ENDLESS"
+      ],
+      [
+       "He is right, because the 3 in 15 decides it",
+       "NUM-REAL9-DEC-BOTTOM"
+      ],
+      [
+       "He is wrong, because 15 is a small denominator",
+       "NUM-REAL9-DEC-BOTTOM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "What is 0.333... + 0.222... as a fraction? In both numbers the digit repeats for ever.",
+     "hint": "Write each number as a fraction first.",
+     "check": "isclose(5/9, 0.333333333333 + 0.222222222222)",
+     "opts": [
+      [
+       "1/2",
+       "NUM-REAL9-DEC-NINES"
+      ],
+      [
+       "It is not a fraction, as it never ends",
+       "NUM-REAL9-DEC-ENDLESS"
+      ],
+      [
+       "1/18",
+       "NUM-REAL9-DEC-NINES"
+      ],
+      [
+       "5/9",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Which of the fractions 6/12, 6/15 and 6/18 have terminating decimal forms?",
+     "hint": "Reduce each one first.",
+     "check": "6*2 == 12 and 6*5 == 15*2 and 6*3 == 18 and 10**9 % 2 == 0 and 10**9 % 5 == 0 and 10**9 % 3 != 0",
+     "opts": [
+      [
+       "Only 6/12 and 6/15",
+       null
+      ],
+      [
+       "None of them",
+       "NUM-REAL9-DEC-BOTTOM"
+      ],
+      [
+       "Only 6/12",
+       "NUM-REAL9-DEC-BOTTOM"
+      ],
+      [
+       "Only 6/12 and 6/18",
+       "NUM-REAL9-DEC-BOTTOM"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "1.2",
+   "seq": 2,
+   "facts_from": "p. 4, p. 7",
+   "name": "Finding rational numbers between two rationals",
+   "mistakes": [
+    {
+     "code": "NUM-REAL9-BTW-MEAN",
+     "short": "STEP",
+     "text": "Goes wrong in the mean method: adds the two numbers without halving, halves only one of them, or halves their difference, instead of halving their sum"
+    },
+    {
+     "code": "NUM-REAL9-BTW-PARTS",
+     "short": "STEP",
+     "text": "Uses a wrong number of equal parts when n numbers are wanted in one step, for example n parts, and so gets too few or too many numbers, instead of making n + 1 parts"
+    },
+    {
+     "code": "NUM-REAL9-BTW-ENDS",
+     "short": "CON",
+     "text": "Counts one of the two given numbers as lying between them, instead of taking only the numbers strictly inside"
+    },
+    {
+     "code": "NUM-REAL9-BTW-FEW",
+     "short": "CON",
+     "text": "Thinks that there is no number, only one, or only a few numbers between two rational numbers, instead of infinitely many"
+    },
+    {
+     "code": "NUM-REAL9-BTW-HALFFRAC",
+     "short": "CON",
+     "text": "Works with only the top or only the bottom numbers of fractions: compares only the numerators, changes a denominator without the numerator, or adds tops and bottoms on their own, instead of using equal fractions with a common denominator"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Use the mean method to find a rational number between 5 and 6.",
+     "hint": "Add the two numbers and take half.",
+     "check": "(5 + 6)/2 == 11/2 and 5 < 11/2 < 6",
+     "opts": [
+      [
+       "11",
+       "NUM-REAL9-BTW-MEAN"
+      ],
+      [
+       "1/2",
+       "NUM-REAL9-BTW-MEAN"
+      ],
+      [
+       "8",
+       "NUM-REAL9-BTW-MEAN"
+      ],
+      [
+       "11/2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "How many rational numbers are there between 3 and 4?",
+     "hint": "After you find one, can you find another between it and 3?",
+     "opts": [
+      [
+       "Only 9, from 3.1 to 3.9",
+       "NUM-REAL9-BTW-FEW"
+      ],
+      [
+       "None, as 4 comes just after 3",
+       "NUM-REAL9-BTW-FEW"
+      ],
+      [
+       "Only 1, the mean 7/2",
+       "NUM-REAL9-BTW-FEW"
+      ],
+      [
+       "Infinitely many",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these numbers lies between 3/11 and 8/11?",
+     "hint": "Compare the whole fractions, not only the numerators.",
+     "check": "3/11 < 6/11 < 8/11 and not 3/11 < 6/7 < 8/11 and not 3/11 < 4/25 < 8/11",
+     "opts": [
+      [
+       "6/11",
+       null
+      ],
+      [
+       "8/11",
+       "NUM-REAL9-BTW-ENDS"
+      ],
+      [
+       "6/7",
+       "NUM-REAL9-BTW-HALFFRAC"
+      ],
+      [
+       "4/25",
+       "NUM-REAL9-BTW-HALFFRAC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "You want exactly five fractions with the same denominator between 3 and 4. How should you write 3 and 4?",
+     "hint": "Five numbers inside make six equal parts.",
+     "check": "len([n for n in range(19, 24)]) == 5 and 18/6 == 3 and 24/6 == 4",
+     "opts": [
+      [
+       "15/5 and 20/5",
+       "NUM-REAL9-BTW-PARTS"
+      ],
+      [
+       "18/6 and 24/6",
+       null
+      ],
+      [
+       "21/7 and 28/7",
+       "NUM-REAL9-BTW-PARTS"
+      ],
+      [
+       "3/6 and 4/6",
+       "NUM-REAL9-BTW-HALFFRAC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Is there a rational number between 1/5 and 2/5?",
+     "hint": "Write both fractions with the denominator 10.",
+     "opts": [
+      [
+       "Yes, 3/10 is one",
+       null
+      ],
+      [
+       "No, as nothing comes between 1 and 2",
+       "NUM-REAL9-BTW-FEW"
+      ],
+      [
+       "Yes, 2/5 is one",
+       "NUM-REAL9-BTW-ENDS"
+      ],
+      [
+       "Yes, 3/5 is one",
+       "NUM-REAL9-BTW-MEAN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the mean of 3/5 and 2/3?",
+     "hint": "Add with a common denominator, and then take half.",
+     "check": "isclose((3/5 + 2/3)/2, 19/30)",
+     "opts": [
+      [
+       "19/15",
+       "NUM-REAL9-BTW-MEAN"
+      ],
+      [
+       "1/30",
+       "NUM-REAL9-BTW-MEAN"
+      ],
+      [
+       "19/30",
+       null
+      ],
+      [
+       "5/16",
+       "NUM-REAL9-BTW-HALFFRAC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The mean of 3 and 4 is 7/2. Use the mean method again to find a number between 3 and 7/2.",
+     "hint": "Write 3 as 6/2.",
+     "check": "(3 + 7/2)/2 == 13/4 and 3 < 13/4 < 7/2",
+     "opts": [
+      [
+       "13/2",
+       "NUM-REAL9-BTW-MEAN"
+      ],
+      [
+       "13/4",
+       null
+      ],
+      [
+       "1/4",
+       "NUM-REAL9-BTW-MEAN"
+      ],
+      [
+       "5/2",
+       "NUM-REAL9-BTW-HALFFRAC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Ritu wants to list ten fractions with the same denominator between 3/11 and 8/11. Which first step works?",
+     "hint": "Count the numerators that lie inside.",
+     "check": "9/33 == 3/11 and 24/33 == 8/11 and 24 - 9 - 1 >= 10 and 16 - 6 - 1 == 9",
+     "opts": [
+      [
+       "None, as only four numbers lie inside",
+       "NUM-REAL9-BTW-FEW"
+      ],
+      [
+       "Write them as 3/33 and 8/33",
+       "NUM-REAL9-BTW-HALFFRAC"
+      ],
+      [
+       "Write them as 9/33 and 24/33",
+       null
+      ],
+      [
+       "Write them as 6/22 and 16/22",
+       "NUM-REAL9-BTW-PARTS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Arun finds that 5/2 lies between 2 and 3. He says, \"There are no more rational numbers between them.\" What is the best reply?",
+     "hint": "Look at the gap between 2 and 5/2.",
+     "opts": [
+      [
+       "He is wrong: the mean of 2 and 5/2 is another one",
+       null
+      ],
+      [
+       "He is wrong: there are nine in all, from 2.1 to 2.9",
+       "NUM-REAL9-BTW-FEW"
+      ],
+      [
+       "He is wrong: 2 and 3 also lie between 2 and 3",
+       "NUM-REAL9-BTW-ENDS"
+      ],
+      [
+       "He is right: the mean is the only number between them",
+       "NUM-REAL9-BTW-FEW"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The mean method gave 17/4 as a number between a and 5. What is a?",
+     "hint": "Half of the sum is 17/4, so what is the sum?",
+     "check": "2*(17/4) - 5 == 7/2",
+     "opts": [
+      [
+       "-3/4",
+       "NUM-REAL9-BTW-MEAN"
+      ],
+      [
+       "-7/2",
+       "NUM-REAL9-BTW-MEAN"
+      ],
+      [
+       "7/2",
+       null
+      ],
+      [
+       "3",
+       "NUM-REAL9-BTW-HALFFRAC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Three rational numbers between 1 and 2 are wanted. Meena writes 1 and 2 as 4/4 and 8/4 and lists 5/4, 6/4, 7/4. Tarun writes them as 3/3 and 6/3 and lists 4/3, 5/3, 6/3. Who is right?",
+     "hint": "Check every number in each list.",
+     "check": "all(1 < n/4 < 2 for n in (5, 6, 7)) and not 1 < 6/3 < 2",
+     "opts": [
+      [
+       "Only Meena, because 6/3 is 2 itself",
+       null
+      ],
+      [
+       "Only Tarun, because three numbers need three parts",
+       "NUM-REAL9-BTW-PARTS"
+      ],
+      [
+       "Neither, because 5, 6 and 7 are greater than 2",
+       "NUM-REAL9-BTW-HALFFRAC"
+      ],
+      [
+       "Both, because each list goes from 1 to 2",
+       "NUM-REAL9-BTW-ENDS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Four rational numbers are put between 1/2 and 3/4 so that all the gaps are equal. What is the smallest of the four numbers?",
+     "hint": "Four numbers inside make how many equal gaps?",
+     "check": "isclose(1/2 + (3/4 - 1/2)/5, 11/20)",
+     "opts": [
+      [
+       "9/16",
+       "NUM-REAL9-BTW-PARTS"
+      ],
+      [
+       "11/20",
+       null
+      ],
+      [
+       "7/12",
+       "NUM-REAL9-BTW-PARTS"
+      ],
+      [
+       "1/2",
+       "NUM-REAL9-BTW-ENDS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "1.3",
+   "seq": 3,
+   "facts_from": "pp. 7-14",
+   "name": "Irrational numbers",
+   "mistakes": [
+    {
+     "code": "NUM-REAL9-IRR-ROOTSIGN",
+     "short": "CON",
+     "text": "Goes by the root sign, or by only a part of the number under it: calls every square root irrational, even √441 = 21, or looks at one factor only, instead of checking whether the whole number under the root is a perfect square"
+    },
+    {
+     "code": "NUM-REAL9-IRR-PATTERN",
+     "short": "CON",
+     "text": "Takes a decimal that follows a pattern but has no fixed repeating block, like 0.3030030003..., for a recurring decimal, instead of asking for the same block of digits again and again"
+    },
+    {
+     "code": "NUM-REAL9-IRR-ENDLESS",
+     "short": "CON",
+     "text": "Thinks that going on for ever is enough to make a number irrational, and so calls 0.333... or 22/7 irrational, instead of asking whether the digits also recur"
+    },
+    {
+     "code": "NUM-REAL9-IRR-ROUNDED",
+     "short": "CON",
+     "text": "Takes a rounded or handy value for the exact number, such as 22/7 or 3.14 for π and 1.414 for √2, instead of seeing that it is only close"
+    },
+    {
+     "code": "NUM-REAL9-IRR-ANYRATIO",
+     "short": "CON",
+     "text": "Calls any number written as a ratio rational, like √2/1 or C/d, instead of checking that the top and the bottom are both integers"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the decimal form of an irrational number like?",
+     "hint": "Think of √2 = 1.41421356...",
+     "opts": [
+      [
+       "Non-terminating and recurring, like 0.333...",
+       "NUM-REAL9-IRR-ENDLESS"
+      ],
+      [
+       "Non-terminating, whether recurring or not",
+       "NUM-REAL9-IRR-ENDLESS"
+      ],
+      [
+       "Non-terminating and non-recurring",
+       null
+      ],
+      [
+       "Terminating, like 3.14 for π",
+       "NUM-REAL9-IRR-ROUNDED"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these numbers is irrational?",
+     "hint": "Look for perfect squares and for a repeating block.",
+     "check": "5**2 < 27 < 6**2 and 21**2 == 441 and 7**2 == 49",
+     "opts": [
+      [
+       "√441",
+       "NUM-REAL9-IRR-ROOTSIGN"
+      ],
+      [
+       "7.4848... (48 repeats)",
+       "NUM-REAL9-IRR-ENDLESS"
+      ],
+      [
+       "√49",
+       "NUM-REAL9-IRR-ROOTSIGN"
+      ],
+      [
+       "√27",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these numbers is rational?",
+     "hint": "One of them is equal to an integer.",
+     "check": "4**2 == 16 and 2**2 < 5 < 3**2",
+     "opts": [
+      [
+       "0.303003000... (one more 0 each time)",
+       "NUM-REAL9-IRR-PATTERN"
+      ],
+      [
+       "√16",
+       null
+      ],
+      [
+       "π",
+       "NUM-REAL9-IRR-ROUNDED"
+      ],
+      [
+       "√5/1",
+       "NUM-REAL9-IRR-ANYRATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Latha uses 22/7 for π in a sum. Which statement is true?",
+     "hint": "Compare 22/7 = 3.1428... with π = 3.1415...",
+     "opts": [
+      [
+       "π is rational, because it is equal to 22/7",
+       "NUM-REAL9-IRR-ROUNDED"
+      ],
+      [
+       "22/7 is also irrational, as its decimal never ends",
+       "NUM-REAL9-IRR-ENDLESS"
+      ],
+      [
+       "π is rational, because it is the ratio C/d",
+       "NUM-REAL9-IRR-ANYRATIO"
+      ],
+      [
+       "π is irrational, and 22/7 is only close to it",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which list has only irrational numbers?",
+     "hint": "Cross out every list that has a perfect square under a root.",
+     "check": "all(k*k not in (2, 3, 8) for k in range(1, 4)) and 2*2 == 4 and 3*3 == 9",
+     "opts": [
+      [
+       "√2, √3, √4",
+       "NUM-REAL9-IRR-ROOTSIGN"
+      ],
+      [
+       "√9, √10, √11",
+       "NUM-REAL9-IRR-ROOTSIGN"
+      ],
+      [
+       "√2, √3, √8",
+       null
+      ],
+      [
+       "√5, √6, 0.666...",
+       "NUM-REAL9-IRR-ENDLESS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Read the digits with care. Which of these numbers is irrational?",
+     "hint": "In which one is there no fixed block that repeats?",
+     "opts": [
+      [
+       "0.303030303030303... (30 repeats for ever)",
+       "NUM-REAL9-IRR-ENDLESS"
+      ],
+      [
+       "√(9/25)",
+       "NUM-REAL9-IRR-ROOTSIGN"
+      ],
+      [
+       "3.1416",
+       "NUM-REAL9-IRR-ROUNDED"
+      ],
+      [
+       "0.303003000300003... (one more 0 each time)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "How many of the ten numbers √1, √2, √3, ..., √10 are irrational?",
+     "hint": "Which of the numbers 1 to 10 are perfect squares?",
+     "check": "10 - len([n for n in range(1, 11) if round(sqrt(n))**2 == n]) == 7",
+     "opts": [
+      [
+       "10",
+       "NUM-REAL9-IRR-ROOTSIGN"
+      ],
+      [
+       "7",
+       null
+      ],
+      [
+       "9",
+       "NUM-REAL9-IRR-ROOTSIGN"
+      ],
+      [
+       "0",
+       "NUM-REAL9-IRR-ROUNDED"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Kruthi says, \"√2 can be written as √2/1, which is in the form p/q. So √2 is rational.\" What is wrong with her argument?",
+     "hint": "What kind of numbers must p and q be?",
+     "opts": [
+      [
+       "The number on top, √2, is not an integer",
+       null
+      ],
+      [
+       "She should write 1.414/1, which is exact",
+       "NUM-REAL9-IRR-ROUNDED"
+      ],
+      [
+       "Nothing, as every number over 1 is rational",
+       "NUM-REAL9-IRR-ANYRATIO"
+      ],
+      [
+       "The decimal of √2 never ends, and that is enough",
+       "NUM-REAL9-IRR-ENDLESS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which of these is an irrational number between 3 and 4?",
+     "hint": "Square 3 and 4, and look between the squares.",
+     "check": "9 < 12 < 16 and 3.5**2 == 12.25",
+     "opts": [
+      [
+       "√12.25",
+       "NUM-REAL9-IRR-ROOTSIGN"
+      ],
+      [
+       "3.14",
+       "NUM-REAL9-IRR-ROUNDED"
+      ],
+      [
+       "√12",
+       null
+      ],
+      [
+       "3.333...",
+       "NUM-REAL9-IRR-ENDLESS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Look at A = 5.232332333... (one more 3 each time) and B = 5.232323... (23 repeats). Which statement is correct?",
+     "hint": "A pattern is not the same as a repeating block.",
+     "check": "isclose(518/99, 5.232323232323)",
+     "opts": [
+      [
+       "Both are rational, as each is really 5.23",
+       "NUM-REAL9-IRR-ROUNDED"
+      ],
+      [
+       "Both are irrational, as each never ends",
+       "NUM-REAL9-IRR-ENDLESS"
+      ],
+      [
+       "A is irrational, but B is rational",
+       null
+      ],
+      [
+       "Both are rational, as each shows a pattern",
+       "NUM-REAL9-IRR-PATTERN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The number √(12 × k) is rational. Which of these can k be?",
+     "hint": "Work out 12 × k each time.",
+     "check": "12*3 == 6**2 and round(sqrt(48))**2 != 48 and round(sqrt(108))**2 != 108",
+     "opts": [
+      [
+       "3",
+       null
+      ],
+      [
+       "No number, as there is a root sign",
+       "NUM-REAL9-IRR-ROOTSIGN"
+      ],
+      [
+       "9",
+       "NUM-REAL9-IRR-ROOTSIGN"
+      ],
+      [
+       "4",
+       "NUM-REAL9-IRR-ROOTSIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "C is the circumference and d is the diameter of a circle. Sameer says, \"π = C/d, so π is rational.\" What is the best reply?",
+     "hint": "What must be true of p and q in a rational number p/q?",
+     "check": "abs(22/7 - 3.14159265358979) > 0.001",
+     "opts": [
+      [
+       "He is right, as C/d always comes to exactly 22/7",
+       "NUM-REAL9-IRR-ROUNDED"
+      ],
+      [
+       "He is wrong, as C and d cannot both be integers",
+       null
+      ],
+      [
+       "He is right, as every ratio is a rational number",
+       "NUM-REAL9-IRR-ANYRATIO"
+      ],
+      [
+       "He is wrong, as every decimal that never ends is irrational",
+       "NUM-REAL9-IRR-ENDLESS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "1.4",
+   "seq": 4,
+   "facts_from": "pp. 11-12, p. 15",
+   "name": "Locating irrational numbers on the number line",
+   "mistakes": [
+    {
+     "code": "NUM-REAL9-LOC-ADDSIDES",
+     "short": "CE",
+     "text": "Adds the two sides of the right angle as they are to get the hypotenuse, 2 and 1 giving 3, instead of adding their squares and taking the root"
+    },
+    {
+     "code": "NUM-REAL9-LOC-NOROOT",
+     "short": "STEP",
+     "text": "Stops at the squares and forgets the square root: says that sides 2 and 1 give a hypotenuse of 5, instead of √5"
+    },
+    {
+     "code": "NUM-REAL9-LOC-CHAIN",
+     "short": "STEP",
+     "text": "Is one step out in the chain of right triangles: thinks that √n and 1 give √n, or stops a triangle too early or too late, instead of getting √n from √(n - 1) and 1"
+    },
+    {
+     "code": "NUM-REAL9-LOC-COMPASS",
+     "short": "CON",
+     "text": "Sets the compass wrongly: opens it to a side instead of the hypotenuse, or does not mind where its point stands, instead of putting it at 0 and opening it to the hypotenuse"
+    },
+    {
+     "code": "NUM-REAL9-LOC-HALF",
+     "short": "CE",
+     "text": "Places a root wrongly by eye: takes half of the number (√10 at 5) or puts it near the number itself (√10 near 10), instead of using the perfect squares on both sides"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A rectangle is 2 units long and 1 unit wide. How long is its diagonal?",
+     "hint": "Use the Pythagoras theorem.",
+     "check": "2**2 + 1**2 == 5",
+     "opts": [
+      [
+       "2.5 units",
+       "NUM-REAL9-LOC-HALF"
+      ],
+      [
+       "5 units",
+       "NUM-REAL9-LOC-NOROOT"
+      ],
+      [
+       "3 units",
+       "NUM-REAL9-LOC-ADDSIDES"
+      ],
+      [
+       "√5 units",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Between which two whole numbers does √10 lie?",
+     "hint": "Find the perfect squares just below and just above 10.",
+     "check": "3**2 < 10 < 4**2",
+     "opts": [
+      [
+       "4 and 6",
+       "NUM-REAL9-LOC-HALF"
+      ],
+      [
+       "9 and 11",
+       "NUM-REAL9-LOC-HALF"
+      ],
+      [
+       "3 and 4",
+       null
+      ],
+      [
+       "9 and 16",
+       "NUM-REAL9-LOC-NOROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A square of side 1 unit is drawn on the number line with one corner at 0. How do you use the compass to mark √2?",
+     "hint": "Which line in the square is √2 units long?",
+     "opts": [
+      [
+       "Point at 0, opened to one side",
+       "NUM-REAL9-LOC-COMPASS"
+      ],
+      [
+       "Point at 0, opened to the diagonal",
+       null
+      ],
+      [
+       "Point at 0, opened to two sides in a row",
+       "NUM-REAL9-LOC-ADDSIDES"
+      ],
+      [
+       "Point at 1, opened to the diagonal",
+       "NUM-REAL9-LOC-COMPASS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A right triangle has sides √5 and 1 at the right angle. How long is the hypotenuse?",
+     "hint": "The square of √5 is 5.",
+     "check": "isclose(sqrt(5)**2 + 1**2, 6)",
+     "opts": [
+      [
+       "6",
+       "NUM-REAL9-LOC-NOROOT"
+      ],
+      [
+       "√5 + 1",
+       "NUM-REAL9-LOC-ADDSIDES"
+      ],
+      [
+       "√5",
+       "NUM-REAL9-LOC-CHAIN"
+      ],
+      [
+       "√6",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which two sides at the right angle give a hypotenuse of √10?",
+     "hint": "The squares of the two sides must add up to 10.",
+     "check": "3**2 + 1**2 == 10 and 9**2 + 1 != 10 and 5**2 + 5**2 != 10",
+     "opts": [
+      [
+       "5 and 5",
+       "NUM-REAL9-LOC-ADDSIDES"
+      ],
+      [
+       "9 and 1, as 9 + 1 = 10",
+       "NUM-REAL9-LOC-ADDSIDES"
+      ],
+      [
+       "3 and 1",
+       null
+      ],
+      [
+       "√10 and 1",
+       "NUM-REAL9-LOC-CHAIN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A right triangle has sides 2 and 1 at the right angle. On its hypotenuse a second right triangle is drawn with the other side 1. A third is drawn on the second in the same way. How long is the hypotenuse of the third triangle?",
+     "hint": "Find the three hypotenuses one after another.",
+     "check": "2**2 + 1 + 1 + 1 == 7",
+     "opts": [
+      [
+       "7",
+       "NUM-REAL9-LOC-NOROOT"
+      ],
+      [
+       "5",
+       "NUM-REAL9-LOC-ADDSIDES"
+      ],
+      [
+       "√6",
+       "NUM-REAL9-LOC-CHAIN"
+      ],
+      [
+       "√7",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Where does √50 lie on the number line?",
+     "hint": "Which perfect square is just below 50?",
+     "check": "7**2 == 49 and 49 < 50 < 8**2 and 50 - 49 < 64 - 50",
+     "opts": [
+      [
+       "Just to the right of 49",
+       "NUM-REAL9-LOC-NOROOT"
+      ],
+      [
+       "Just to the left of 50",
+       "NUM-REAL9-LOC-HALF"
+      ],
+      [
+       "Exactly at 25",
+       "NUM-REAL9-LOC-HALF"
+      ],
+      [
+       "Just to the right of 7",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "A line from 0 is √2 units long. What do you draw next to get a line √3 units long?",
+     "hint": "Which two squares add up to 3?",
+     "opts": [
+      [
+       "A 1 unit line at a right angle to its end, joined to 0",
+       null
+      ],
+      [
+       "A 1 unit line at a right angle to a line of √3 units",
+       "NUM-REAL9-LOC-CHAIN"
+      ],
+      [
+       "An arc from 0 with the compass opened to 1 unit",
+       "NUM-REAL9-LOC-COMPASS"
+      ],
+      [
+       "A 1 unit line straight on from its end",
+       "NUM-REAL9-LOC-ADDSIDES"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Anil draws a right triangle with sides 3 and 2 at the right angle. Its hypotenuse starts at 0. With the compass point at 0, he opens the compass to the hypotenuse and cuts the number line to the right of 0. Which number does he mark?",
+     "hint": "Add the squares of 3 and 2.",
+     "check": "3**2 + 2**2 == 13",
+     "opts": [
+      [
+       "13",
+       "NUM-REAL9-LOC-NOROOT"
+      ],
+      [
+       "√13",
+       null
+      ],
+      [
+       "3",
+       "NUM-REAL9-LOC-COMPASS"
+      ],
+      [
+       "5",
+       "NUM-REAL9-LOC-ADDSIDES"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Kiran draws a line √5 units long. He opens the compass to this length, puts its point at 1 and not at 0, and cuts the number line on the right. Which number does he mark?",
+     "hint": "Where does the length begin?",
+     "check": "isclose((1 + sqrt(5)) - 1, sqrt(2**2 + 1**2))",
+     "opts": [
+      [
+       "√5",
+       "NUM-REAL9-LOC-COMPASS"
+      ],
+      [
+       "3.5",
+       "NUM-REAL9-LOC-HALF"
+      ],
+      [
+       "1 + √5",
+       null
+      ],
+      [
+       "6",
+       "NUM-REAL9-LOC-NOROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "The hypotenuse of a right triangle is √20 units, and one side at the right angle is 2 units. How long is the other side at the right angle?",
+     "hint": "Work with the squares: 20 and 4.",
+     "check": "20 - 2**2 == 4**2",
+     "opts": [
+      [
+       "4 units",
+       null
+      ],
+      [
+       "√20 - 2 units",
+       "NUM-REAL9-LOC-ADDSIDES"
+      ],
+      [
+       "8 units",
+       "NUM-REAL9-LOC-HALF"
+      ],
+      [
+       "16 units",
+       "NUM-REAL9-LOC-NOROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "To get a length of √8, Asif uses sides 2 and 2 at the right angle. Banu uses sides √7 and 1. Who is right?",
+     "hint": "Add the squares of the sides for each of them.",
+     "check": "2**2 + 2**2 == 8 and isclose(sqrt(7)**2 + 1, 8)",
+     "opts": [
+      [
+       "Neither, as the sides do not add up to 8",
+       "NUM-REAL9-LOC-ADDSIDES"
+      ],
+      [
+       "Both, as the squares add up to 8 each time",
+       null
+      ],
+      [
+       "Only Asif, as Banu must take √8 and 1",
+       "NUM-REAL9-LOC-CHAIN"
+      ],
+      [
+       "Neither, as both get 8 and not √8",
+       "NUM-REAL9-LOC-NOROOT"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "1.5",
+   "seq": 5,
+   "facts_from": "pp. 12-13, pp. 15-17",
+   "name": "Real numbers and successive magnification",
+   "mistakes": [
+    {
+     "code": "NUM-REAL9-MAG-NOTALL",
+     "short": "CON",
+     "text": "Thinks that only some numbers are real numbers or have a place on the number line (only the rational ones, for example), or that some points have no number, instead of taking all rational and irrational numbers together, one for every point"
+    },
+    {
+     "code": "NUM-REAL9-MAG-NEXTDOOR",
+     "short": "STEP",
+     "text": "Magnifies the wrong part of the number line, the one just before or just after, instead of the part in which the number really lies"
+    },
+    {
+     "code": "NUM-REAL9-MAG-TENTH",
+     "short": "CE",
+     "text": "Gets the size of the small parts wrong by ten times or more, instead of making the parts ten times smaller at each step"
+    },
+    {
+     "code": "NUM-REAL9-MAG-MARKS",
+     "short": "CE",
+     "text": "Counts the marks wrongly: counts the starting point as the first mark, or counts from the right end, instead of counting the marks after the left end"
+    },
+    {
+     "code": "NUM-REAL9-MAG-REPEAT",
+     "short": "CON",
+     "text": "Reads a decimal that never ends wrongly: stops it as if it ended, or repeats the wrong digits, instead of carrying on with exactly the digits that recur"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which numbers make up the real numbers?",
+     "hint": "Think of all the points on the number line.",
+     "opts": [
+      [
+       "All the rational and irrational numbers",
+       null
+      ],
+      [
+       "Only the rational numbers",
+       "NUM-REAL9-MAG-NOTALL"
+      ],
+      [
+       "Only the numbers whose decimals end",
+       "NUM-REAL9-MAG-NOTALL"
+      ],
+      [
+       "Only the irrational numbers",
+       "NUM-REAL9-MAG-NOTALL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The part of the number line from 2 to 3 is cut into ten equal parts. Between which two neighbouring marks does 2.776 lie?",
+     "hint": "Look at the first digit after the point.",
+     "check": "2.7 < 2.776 < 2.8",
+     "opts": [
+      [
+       "2.6 and 2.7",
+       "NUM-REAL9-MAG-NEXTDOOR"
+      ],
+      [
+       "2.8 and 2.9",
+       "NUM-REAL9-MAG-NEXTDOOR"
+      ],
+      [
+       "2.77 and 2.78",
+       "NUM-REAL9-MAG-TENTH"
+      ],
+      [
+       "2.7 and 2.8",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The part from 2.77 to 2.78 is cut into ten equal parts. How long is each part?",
+     "hint": "The whole part is 0.01 long.",
+     "check": "isclose((2.78 - 2.77)/10, 0.001)",
+     "opts": [
+      [
+       "0.001",
+       null
+      ],
+      [
+       "0.1",
+       "NUM-REAL9-MAG-TENTH"
+      ],
+      [
+       "0.01",
+       "NUM-REAL9-MAG-TENTH"
+      ],
+      [
+       "0.0001",
+       "NUM-REAL9-MAG-TENTH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The part from 3.58 to 3.59 is cut into ten equal parts. Which number is at the 4th mark after 3.58?",
+     "hint": "The first mark is 3.581.",
+     "check": "isclose(3.58 + 4*0.001, 3.584)",
+     "opts": [
+      [
+       "3.583",
+       "NUM-REAL9-MAG-MARKS"
+      ],
+      [
+       "3.586",
+       "NUM-REAL9-MAG-MARKS"
+      ],
+      [
+       "3.584",
+       null
+      ],
+      [
+       "3.62",
+       "NUM-REAL9-MAG-TENTH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In the number 3.58 there is a bar over the 8 only. How do you write it up to five decimal places?",
+     "hint": "The bar shows what repeats.",
+     "opts": [
+      [
+       "3.58585",
+       "NUM-REAL9-MAG-REPEAT"
+      ],
+      [
+       "3.58000",
+       "NUM-REAL9-MAG-REPEAT"
+      ],
+      [
+       "3.58358",
+       "NUM-REAL9-MAG-REPEAT"
+      ],
+      [
+       "3.58888",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "You are looking for 3.5888... (8 repeats) on the number line and have magnified the part from 3.58 to 3.59. Which part should you magnify next?",
+     "hint": "What is the third digit after the point?",
+     "check": "3.588 < 3.58888888 < 3.589",
+     "opts": [
+      [
+       "From 3.588 to 3.589",
+       null
+      ],
+      [
+       "From 3.585 to 3.586",
+       "NUM-REAL9-MAG-REPEAT"
+      ],
+      [
+       "From 3.589 to 3.590",
+       "NUM-REAL9-MAG-NEXTDOOR"
+      ],
+      [
+       "From 3.587 to 3.588",
+       "NUM-REAL9-MAG-NEXTDOOR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A part of the number line is cut into ten equal parts again and again. Which number will be exactly on a mark after some steps?",
+     "hint": "Which decimal comes to an end?",
+     "check": "4.0625*10**4 == 40625",
+     "opts": [
+      [
+       "√2 = 1.4142...",
+       "NUM-REAL9-MAG-REPEAT"
+      ],
+      [
+       "3.5888... (8 repeats)",
+       "NUM-REAL9-MAG-REPEAT"
+      ],
+      [
+       "0.3636... (36 repeats)",
+       "NUM-REAL9-MAG-REPEAT"
+      ],
+      [
+       "4.0625",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The part from 2.77 to 2.78 is cut into ten equal parts. P is the 3rd mark after 2.77 and Q is the 8th mark after 2.77. How far apart are P and Q?",
+     "hint": "How long is one small part?",
+     "check": "isclose((8 - 3)*0.001, 0.005)",
+     "opts": [
+      [
+       "0.05",
+       "NUM-REAL9-MAG-TENTH"
+      ],
+      [
+       "0.005",
+       null
+      ],
+      [
+       "0.5",
+       "NUM-REAL9-MAG-TENTH"
+      ],
+      [
+       "0.006",
+       "NUM-REAL9-MAG-MARKS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Sana says, \"There are infinitely many rational numbers between any two points, so every point on the number line is a rational number.\" What is the best reply?",
+     "hint": "Where is the length of the diagonal of a unit square?",
+     "opts": [
+      [
+       "She is right: the rational numbers leave no room for others",
+       "NUM-REAL9-MAG-NOTALL"
+      ],
+      [
+       "She is wrong: points like √2 are also on the line",
+       null
+      ],
+      [
+       "She is wrong: the points between them have no number",
+       "NUM-REAL9-MAG-NOTALL"
+      ],
+      [
+       "She is right: √2 is a number but has no place on the line",
+       "NUM-REAL9-MAG-NOTALL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi looks for 5.2828... (28 repeats) on the number line. He magnifies 5 to 6, then 5.2 to 5.3, then 5.28 to 5.29, and then 5.288 to 5.289. Which statement is correct?",
+     "hint": "Write more digits of the number.",
+     "check": "5.282 < 5.28282828 < 5.283 and not 5.288 < 5.28282828 < 5.289",
+     "opts": [
+      [
+       "The third part should be 5.29 to 5.30",
+       "NUM-REAL9-MAG-NEXTDOOR"
+      ],
+      [
+       "The second part should be 5.28 to 5.29",
+       "NUM-REAL9-MAG-TENTH"
+      ],
+      [
+       "The last part should be 5.282 to 5.283",
+       null
+      ],
+      [
+       "All four parts are correct",
+       "NUM-REAL9-MAG-REPEAT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The part from 4.23 to 4.24 is magnified and cut into ten equal parts. A number lies exactly in the middle of it. Which number is it?",
+     "hint": "How many small parts are there on each side of it?",
+     "check": "isclose((4.23 + 4.24)/2, 4.235)",
+     "opts": [
+      [
+       "4.28",
+       "NUM-REAL9-MAG-TENTH"
+      ],
+      [
+       "4.235",
+       null
+      ],
+      [
+       "4.2305",
+       "NUM-REAL9-MAG-TENTH"
+      ],
+      [
+       "4.234",
+       "NUM-REAL9-MAG-MARKS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The part from 1.4 to 1.5 is cut into ten equal parts. The small part that begins at the 7th mark after 1.4 is cut into ten again. Which number is at the 3rd mark inside this small part?",
+     "hint": "Find the 7th mark first.",
+     "check": "isclose(1.4 + 7*0.01 + 3*0.001, 1.473)",
+     "opts": [
+      [
+       "1.462",
+       "NUM-REAL9-MAG-MARKS"
+      ],
+      [
+       "1.50",
+       "NUM-REAL9-MAG-TENTH"
+      ],
+      [
+       "1.463",
+       "NUM-REAL9-MAG-NEXTDOOR"
+      ],
+      [
+       "1.473",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1663 @@
+{
+ "class": 9,
+ "subject": "Physical Science",
+ "chapter_no": 8,
+ "chapter_name": "Floating bodies",
+ "source": "SCERT Telangana, Physical Science Class IX, English medium, 2025-26 edition, Chapter 8 Floating Bodies, pp. 138-146 (Activities 7 to 9, sections 8.6 to 8.8.1, the crown story) and the exercises on pp. 147-148",
+ "block": "B - atmospheric pressure, pressure in liquids, Archimedes principle and Pascal's principle",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "8.5",
+   "seq": 6,
+   "facts_from": "pp. 138-141",
+   "name": "Atmospheric pressure and the barometer",
+   "mistakes": [
+    {
+     "code": "PS-FLOAT9-ATM-VAC",
+     "short": "DIA",
+     "text": "Gets the empty space wrong: thinks the vacuum above the mercury pulls it up, that air fills that space, or that an upturned glass holds a vacuum, instead of a space with nothing in it that does not pull"
+    },
+    {
+     "code": "PS-FLOAT9-ATM-NOPUSH",
+     "short": "CON",
+     "text": "Thinks air does not press on things because we do not feel it, so it has no part in holding up mercury or keeping water out, instead of air pressing on every surface"
+    },
+    {
+     "code": "PS-FLOAT9-ATM-AREA",
+     "short": "CON",
+     "text": "Uses area wrongly: thinks a wider tube holds a shorter or a taller column, or does not multiply the pressure by the area to get a force, instead of the same height in every tube and force = pressure x area"
+    },
+    {
+     "code": "PS-FLOAT9-ATM-DENS",
+     "short": "CON",
+     "text": "Gets the part of the liquid's density wrong: thinks a lighter liquid stands lower than mercury or at the same 76 cm, instead of higher"
+    },
+    {
+     "code": "PS-FLOAT9-ATM-UNIT",
+     "short": "UNIT",
+     "text": "Mixes up units or numbers in the barometer working: cm with m, height with pascals, g/cm3 with kg/m3, or leaves out g, instead of height in m x density in kg/m3 x g"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "How high does mercury stand in a barometer at normal atmospheric pressure?",
+     "hint": "It is a bit less than one metre.",
+     "opts": [
+      [
+       "76 m",
+       "PS-FLOAT9-ATM-UNIT"
+      ],
+      [
+       "76 cm",
+       null
+      ],
+      [
+       "7.6 m",
+       "PS-FLOAT9-ATM-UNIT"
+      ],
+      [
+       "1.01 x 10^5 cm",
+       "PS-FLOAT9-ATM-UNIT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the value of 1 atmospheric pressure?",
+     "hint": "It is a very large number of newtons on each square metre.",
+     "opts": [
+      [
+       "About 1.01 x 10^5 pascal",
+       null
+      ],
+      [
+       "About 1.01 x 10^5 newton",
+       "PS-FLOAT9-ATM-UNIT"
+      ],
+      [
+       "About 76 pascal",
+       "PS-FLOAT9-ATM-UNIT"
+      ],
+      [
+       "About 13.6 pascal",
+       "PS-FLOAT9-ATM-UNIT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What holds up the mercury column in a barometer?",
+     "hint": "Look at the open bowl, not at the top of the tube.",
+     "opts": [
+      [
+       "The empty space at the top pulling it up",
+       "PS-FLOAT9-ATM-VAC"
+      ],
+      [
+       "Air inside the top of the tube pulling it up",
+       "PS-FLOAT9-ATM-VAC"
+      ],
+      [
+       "The glass of the tube, as air does not press",
+       "PS-FLOAT9-ATM-NOPUSH"
+      ],
+      [
+       "Air pressing on the mercury in the bowl",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Cotton is stuck inside the bottom of a glass tumbler. The tumbler is pushed upside down into water, and the cotton stays dry. Why?",
+     "hint": "The tumbler looks empty, but is it?",
+     "opts": [
+      [
+       "The water stays low by itself, as air cannot press on it",
+       "PS-FLOAT9-ATM-NOPUSH"
+      ],
+      [
+       "The cotton drives the water back, as air has no force",
+       "PS-FLOAT9-ATM-NOPUSH"
+      ],
+      [
+       "The tumbler has a vacuum in it, which keeps the water out",
+       "PS-FLOAT9-ATM-VAC"
+      ],
+      [
+       "The air in the tumbler presses on the water and keeps it out",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The atmosphere presses with about 10 N on every 1 cm2. What force does it put on a table top of area 5,000 cm2?",
+     "hint": "Count how many square centimetres there are.",
+     "check": "10*5000 == 50000",
+     "opts": [
+      [
+       "50,000 N",
+       null
+      ],
+      [
+       "0 N",
+       "PS-FLOAT9-ATM-NOPUSH"
+      ],
+      [
+       "10 N",
+       "PS-FLOAT9-ATM-AREA"
+      ],
+      [
+       "500 N",
+       "PS-FLOAT9-ATM-AREA"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Two mercury barometers stand side by side at normal pressure. The tube of the second has twice the area of cross section of the first. How high is the mercury in the second?",
+     "hint": "In the working for pressure, the area cancels out.",
+     "check": "isclose((101000*2)/(2*13600*9.8), 101000/(13600*9.8)) and round(101000/(13600*9.8)*100) == 76",
+     "opts": [
+      [
+       "76 cm, as the air pressure is the same",
+       null
+      ],
+      [
+       "38 cm, as the mercury has twice the room to spread",
+       "PS-FLOAT9-ATM-AREA"
+      ],
+      [
+       "152 cm, as the air lifts on twice the area",
+       "PS-FLOAT9-ATM-AREA"
+      ],
+      [
+       "0 cm, as air cannot hold up so much mercury",
+       "PS-FLOAT9-ATM-NOPUSH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "On a hill, the mercury in a barometer stands at 70 cm. Mercury has a density of 13,600 kg/m3, and g = 9.8 m/s2. What is the air pressure there?",
+     "hint": "Change 70 cm into metres first.",
+     "check": "round(0.70*13600*9.8) == 93296",
+     "opts": [
+      [
+       "About 93.3 Pa",
+       "PS-FLOAT9-ATM-UNIT"
+      ],
+      [
+       "About 93,300 Pa",
+       null
+      ],
+      [
+       "About 9,330,000 Pa",
+       "PS-FLOAT9-ATM-UNIT"
+      ],
+      [
+       "About 9,520 Pa",
+       "PS-FLOAT9-ATM-UNIT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "A barometer is taken from the plains to a place where the air pressure is lower. What happens to the mercury column?",
+     "hint": "What was holding it up?",
+     "opts": [
+      [
+       "It does not change, as air has no part in it",
+       "PS-FLOAT9-ATM-NOPUSH"
+      ],
+      [
+       "It becomes taller, as the vacuum pulls more",
+       "PS-FLOAT9-ATM-VAC"
+      ],
+      [
+       "It does not change, as only the tube's width matters",
+       "PS-FLOAT9-ATM-AREA"
+      ],
+      [
+       "It becomes shorter, as less push holds it up",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A barometer is made with water instead of mercury. Mercury is 13.6 times as dense as water. How tall a water column will normal air pressure hold up?",
+     "hint": "The same pressure needs more of a lighter liquid.",
+     "check": "isclose(76*13.6/100, 10.336)",
+     "opts": [
+      [
+       "About 10.3 m",
+       null
+      ],
+      [
+       "About 5.6 cm",
+       "PS-FLOAT9-ATM-DENS"
+      ],
+      [
+       "About 1,034 m",
+       "PS-FLOAT9-ATM-UNIT"
+      ],
+      [
+       "About 76 cm",
+       "PS-FLOAT9-ATM-DENS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The Moon has no atmosphere. A mercury barometer that works on the Earth is set up there. What will be seen?",
+     "hint": "Which push is missing on the Moon?",
+     "check": "0/(13600*1.6) == 0",
+     "opts": [
+      [
+       "The mercury in the tube falls to the level in the bowl",
+       null
+      ],
+      [
+       "The mercury rises to the top, pulled by the vacuum above it",
+       "PS-FLOAT9-ATM-VAC"
+      ],
+      [
+       "The mercury stays at 76 cm, held by the vacuum above it",
+       "PS-FLOAT9-ATM-VAC"
+      ],
+      [
+       "The mercury stays at 76 cm, as air never pressed on it",
+       "PS-FLOAT9-ATM-NOPUSH"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A liquid with half the density of mercury is used in a barometer tube that has 3 times the usual area of cross section. How high does it stand at normal pressure?",
+     "hint": "One of the two changes makes no difference.",
+     "check": "76/0.5 == 152",
+     "opts": [
+      [
+       "38 cm",
+       "PS-FLOAT9-ATM-DENS"
+      ],
+      [
+       "50.7 cm",
+       "PS-FLOAT9-ATM-AREA"
+      ],
+      [
+       "152 cm",
+       null
+      ],
+      [
+       "456 cm",
+       "PS-FLOAT9-ATM-AREA"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A tiny hole is made at the closed top end of a barometer tube, above the mercury. What happens?",
+     "hint": "Now the air can press on both ends of the column.",
+     "check": "(101000-101000)/(13600*9.8) == 0",
+     "opts": [
+      [
+       "Nothing, as that space had air in it already",
+       "PS-FLOAT9-ATM-VAC"
+      ],
+      [
+       "The mercury rises, as more pull acts from above",
+       "PS-FLOAT9-ATM-VAC"
+      ],
+      [
+       "Nothing, as air does not press on mercury",
+       "PS-FLOAT9-ATM-NOPUSH"
+      ],
+      [
+       "The mercury falls to the level in the bowl",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.4",
+   "seq": 7,
+   "facts_from": "p. 142",
+   "name": "Pressure differences in fluids",
+   "mistakes": [
+    {
+     "code": "PS-FLOAT9-DIF-ATM",
+     "short": "CON",
+     "text": "Adds air pressure to the difference between two levels, or thinks a change in air pressure changes this difference, instead of seeing that it is present at both levels and cancels"
+    },
+    {
+     "code": "PS-FLOAT9-DIF-DEEP",
+     "short": "CALC",
+     "text": "Uses the full depth of one level, or the sum of the two depths, instead of the vertical gap between the levels"
+    },
+    {
+     "code": "PS-FLOAT9-DIF-AREA",
+     "short": "CON",
+     "text": "Uses area wrongly: thinks a wider vessel or block has a larger or smaller pressure difference, or leaves the area out when a force is asked, instead of a difference that does not depend on area"
+    },
+    {
+     "code": "PS-FLOAT9-DIF-DENS",
+     "short": "CON",
+     "text": "Uses the wrong density: that of the block, of water when it is another liquid, or of one liquid for two layers, instead of the density of the liquid between the levels"
+    },
+    {
+     "code": "PS-FLOAT9-DIF-FACT",
+     "short": "FORM",
+     "text": "Leaves out or misplaces a factor in height x density x g, for example forgets g or divides by the height, instead of multiplying all three"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Two levels in a still liquid are a height h apart. What is the pressure difference between them?",
+     "hint": "Two of the three factors are constant for one liquid.",
+     "opts": [
+      [
+       "h x density",
+       "PS-FLOAT9-DIF-FACT"
+      ],
+      [
+       "Air pressure + h x density x g",
+       "PS-FLOAT9-DIF-ATM"
+      ],
+      [
+       "Area x h x density x g",
+       "PS-FLOAT9-DIF-AREA"
+      ],
+      [
+       "h x density x g",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A cube is held under water with one face up. Why is the pressure on its lower face more than on its upper face?",
+     "hint": "How far below the surface is each face?",
+     "opts": [
+      [
+       "The lower face is deeper in the water",
+       null
+      ],
+      [
+       "The lower face has a larger area",
+       "PS-FLOAT9-DIF-AREA"
+      ],
+      [
+       "Only the lower face gets the air pressure",
+       "PS-FLOAT9-DIF-ATM"
+      ],
+      [
+       "The cube's own density adds to the pressure below",
+       "PS-FLOAT9-DIF-DENS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Two fish swim in a lake, one at a depth of 2 m and the other at 5 m. The density of water is 1,000 kg/m3, g = 10 m/s2 and the air pressure is 100 kPa. What is the difference in pressure between the two places?",
+     "hint": "How much water lies between the two levels?",
+     "check": "(5-2)*1000*10/1000 == 30",
+     "opts": [
+      [
+       "50 kPa",
+       "PS-FLOAT9-DIF-DEEP"
+      ],
+      [
+       "70 kPa",
+       "PS-FLOAT9-DIF-DEEP"
+      ],
+      [
+       "30 kPa",
+       null
+      ],
+      [
+       "130 kPa",
+       "PS-FLOAT9-DIF-ATM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In a still liquid, the gap between two levels is doubled. What happens to the pressure difference between them?",
+     "hint": "Look at what h does in the formula.",
+     "opts": [
+      [
+       "It stays the same unless the vessel is made wider",
+       "PS-FLOAT9-DIF-AREA"
+      ],
+      [
+       "It doubles",
+       null
+      ],
+      [
+       "It becomes half",
+       "PS-FLOAT9-DIF-FACT"
+      ],
+      [
+       "It rises by less than double, as air pressure is a fixed part of it",
+       "PS-FLOAT9-DIF-ATM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Two levels in a tank of oil are 4 m apart. The density of the oil is 800 kg/m3 and that of water is 1,000 kg/m3. Take g = 10 m/s2 and air pressure 100 kPa. What is the pressure difference between the levels?",
+     "hint": "Which liquid lies between the levels?",
+     "check": "4*800*10/1000 == 32",
+     "opts": [
+      [
+       "3.2 kPa",
+       "PS-FLOAT9-DIF-FACT"
+      ],
+      [
+       "40 kPa",
+       "PS-FLOAT9-DIF-DENS"
+      ],
+      [
+       "32 kPa",
+       null
+      ],
+      [
+       "132 kPa",
+       "PS-FLOAT9-DIF-ATM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A wide tank and a thin pipe both hold still water. The tank's area is 50 times that of the pipe. In each, we compare two levels 1 m apart. Density of water 1,000 kg/m3, g = 10 m/s2, air pressure 100 kPa. What are the pressure differences?",
+     "hint": "Does the area come into the formula?",
+     "check": "1*1000*10/1000 == 10",
+     "opts": [
+      [
+       "500 kPa in the tank and 10 kPa in the pipe",
+       "PS-FLOAT9-DIF-AREA"
+      ],
+      [
+       "10 kPa in the tank and 10 kPa in the pipe",
+       null
+      ],
+      [
+       "0.2 kPa in the tank and 10 kPa in the pipe",
+       "PS-FLOAT9-DIF-AREA"
+      ],
+      [
+       "110 kPa in the tank and 110 kPa in the pipe",
+       "PS-FLOAT9-DIF-ATM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The total pressure is 120 kPa at point P in a pond and 150 kPa at point Q below it. The air pressure is 100 kPa, the density of water is 1,000 kg/m3 and g = 10 m/s2. How far below P is Q?",
+     "hint": "Each metre of water adds the same pressure.",
+     "check": "(150-120)*1000/(1000*10) == 3",
+     "opts": [
+      [
+       "5 m",
+       "PS-FLOAT9-DIF-DEEP"
+      ],
+      [
+       "7 m",
+       "PS-FLOAT9-DIF-DEEP"
+      ],
+      [
+       "3 m",
+       null
+      ],
+      [
+       "30 m",
+       "PS-FLOAT9-DIF-FACT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A block of wood 0.5 m tall is held upright and fully under water. The density of the wood is 600 kg/m3 and that of water is 1,000 kg/m3. Take g = 10 m/s2 and air pressure 100 kPa. What is the pressure difference between its bottom and top faces?",
+     "hint": "Which of the two densities belongs to the thing that presses?",
+     "check": "0.5*1000*10/1000 == 5",
+     "opts": [
+      [
+       "0.5 kPa",
+       "PS-FLOAT9-DIF-FACT"
+      ],
+      [
+       "3 kPa",
+       "PS-FLOAT9-DIF-DENS"
+      ],
+      [
+       "5 kPa",
+       null
+      ],
+      [
+       "105 kPa",
+       "PS-FLOAT9-DIF-ATM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "On a clear day the air pressure over a lake goes up by 2 kPa. What happens to the pressure difference between the levels at 2 m and 5 m?",
+     "hint": "The air presses on the whole lake.",
+     "opts": [
+      [
+       "It goes up, as we must add the two depths, 2 m and 5 m",
+       "PS-FLOAT9-DIF-DEEP"
+      ],
+      [
+       "It goes down by 2 kPa, as only the upper level gains",
+       "PS-FLOAT9-DIF-ATM"
+      ],
+      [
+       "It goes up by 2 kPa, as air pressure is part of it",
+       "PS-FLOAT9-DIF-ATM"
+      ],
+      [
+       "It stays the same, as both levels gain 2 kPa",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A block 0.4 m tall has a flat top and a flat base, each of area 0.1 m2. It is held upright and fully under water (1,000 kg/m3). Take g = 10 m/s2 and air pressure 100,000 Pa. What is the net upward force of the water on it?",
+     "hint": "Find the pressure difference, then turn it into a force.",
+     "check": "isclose(0.4*1000*10*0.1, 400)",
+     "opts": [
+      [
+       "40 N",
+       "PS-FLOAT9-DIF-FACT"
+      ],
+      [
+       "400 N",
+       null
+      ],
+      [
+       "4,000 N",
+       "PS-FLOAT9-DIF-AREA"
+      ],
+      [
+       "10,400 N",
+       "PS-FLOAT9-DIF-ATM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A layer of oil 1 m deep (800 kg/m3) floats on water (1,000 kg/m3). Level P is in the oil, 0.5 m below the oil's surface. Level Q is in the water, 1 m below the bottom of the oil. Take g = 10 m/s2. What is the pressure difference between P and Q?",
+     "hint": "Add up the layers that lie between P and Q.",
+     "check": "(0.5*800*10 + 1*1000*10)/1000 == 14",
+     "opts": [
+      [
+       "12 kPa",
+       "PS-FLOAT9-DIF-DENS"
+      ],
+      [
+       "15 kPa",
+       "PS-FLOAT9-DIF-DENS"
+      ],
+      [
+       "18 kPa",
+       "PS-FLOAT9-DIF-DEEP"
+      ],
+      [
+       "14 kPa",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "An iron block and a wooden block, both 0.2 m tall and of the same size, are held upright under water. Raju says, \"Iron is denser, so the pressure difference between its top and base is larger.\" What is the best reply? (Density of water 1,000 kg/m3, g = 10 m/s2)",
+     "hint": "The formula uses the density of only one material here.",
+     "check": "0.2*1000*10 == 2000",
+     "opts": [
+      [
+       "Wrong: only the block with the wider base has a larger one",
+       "PS-FLOAT9-DIF-AREA"
+      ],
+      [
+       "Wrong: it is 2,000 Pa for both blocks",
+       null
+      ],
+      [
+       "Wrong: it is larger for the less dense wooden block",
+       "PS-FLOAT9-DIF-DENS"
+      ],
+      [
+       "Right: a denser block has a larger difference",
+       "PS-FLOAT9-DIF-DENS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.6",
+   "seq": 8,
+   "facts_from": "p. 141",
+   "name": "Pressure at a depth in a liquid",
+   "mistakes": [
+    {
+     "code": "PS-FLOAT9-DEP-NOAIR",
+     "short": "CON",
+     "text": "Leaves the air pressure on the surface out of the total pressure at a depth, or forgets to take it away when working backwards, instead of using P = air pressure + h x density x g"
+    },
+    {
+     "code": "PS-FLOAT9-DEP-MULT",
+     "short": "CALC",
+     "text": "Works out h x density x g wrongly: leaves out g, the density or the depth, or keeps cm or kPa where m or Pa are needed"
+    },
+    {
+     "code": "PS-FLOAT9-DEP-SHAPE",
+     "short": "CON",
+     "text": "Thinks the pressure at a depth depends on how wide the vessel is or how much liquid it holds, instead of only on the depth, the liquid and the air pressure"
+    },
+    {
+     "code": "PS-FLOAT9-DEP-PROP",
+     "short": "CON",
+     "text": "Multiplies the whole pressure by the depth or by how many times deeper the place is, instead of only the part h x density x g growing with depth"
+    },
+    {
+     "code": "PS-FLOAT9-DEP-SAME",
+     "short": "CON",
+     "text": "Thinks the pressure in a liquid is the same at all depths, or falls with depth, instead of growing with depth"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the total pressure at a depth h in a liquid that is open to the air?",
+     "hint": "Two things press on that place: one is the liquid.",
+     "opts": [
+      [
+       "Air pressure + h x density x g",
+       null
+      ],
+      [
+       "Air pressure + h x density",
+       "PS-FLOAT9-DEP-MULT"
+      ],
+      [
+       "h x density x g only",
+       "PS-FLOAT9-DEP-NOAIR"
+      ],
+      [
+       "Air pressure x h",
+       "PS-FLOAT9-DEP-PROP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A diver goes deeper and deeper into a lake. What happens to the water pressure on the diver?",
+     "hint": "How much water lies above the diver now?",
+     "opts": [
+      [
+       "It stays the same",
+       "PS-FLOAT9-DEP-SAME"
+      ],
+      [
+       "It increases",
+       null
+      ],
+      [
+       "It increases only if the lake is wide",
+       "PS-FLOAT9-DEP-SHAPE"
+      ],
+      [
+       "It decreases",
+       "PS-FLOAT9-DEP-SAME"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The air pressure is 100 kPa. What is the total pressure at a depth of 10 m in water? (Density of water 1,000 kg/m3, g = 9.8 m/s2)",
+     "hint": "Find the part due to water, then add what presses on the surface.",
+     "check": "isclose(100 + 10*1000*9.8/1000, 198)",
+     "opts": [
+      [
+       "98 kPa",
+       "PS-FLOAT9-DEP-NOAIR"
+      ],
+      [
+       "110 kPa",
+       "PS-FLOAT9-DEP-MULT"
+      ],
+      [
+       "198 kPa",
+       null
+      ],
+      [
+       "1,000 kPa",
+       "PS-FLOAT9-DEP-PROP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A wide drum and a thin pipe stand open side by side. Both are filled with water to the same height. What is true of the pressure at their bottoms?",
+     "hint": "The formula has no width in it.",
+     "opts": [
+      [
+       "More in the pipe, as it is thinner",
+       "PS-FLOAT9-DEP-SHAPE"
+      ],
+      [
+       "More in the drum, as it holds more water",
+       "PS-FLOAT9-DEP-SHAPE"
+      ],
+      [
+       "The same in both, and more than at the surface",
+       null
+      ],
+      [
+       "The same in both, and less than at the surface",
+       "PS-FLOAT9-DEP-SAME"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is the pressure right at the surface of a pond?",
+     "hint": "Put h = 0 in the formula.",
+     "opts": [
+      [
+       "It is zero, as there is no water above",
+       "PS-FLOAT9-DEP-NOAIR"
+      ],
+      [
+       "It is equal to density x g",
+       "PS-FLOAT9-DEP-MULT"
+      ],
+      [
+       "It is higher than the pressure deep below",
+       "PS-FLOAT9-DEP-SAME"
+      ],
+      [
+       "It is equal to the air pressure",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The total pressure at a depth of 2 m in water is 120 kPa. The air pressure is 100 kPa. What is the total pressure at 4 m?",
+     "hint": "Only the part due to the water doubles.",
+     "check": "100 + (120-100)*(4/2) == 140",
+     "opts": [
+      [
+       "140 kPa",
+       null
+      ],
+      [
+       "40 kPa",
+       "PS-FLOAT9-DEP-NOAIR"
+      ],
+      [
+       "120 kPa",
+       "PS-FLOAT9-DEP-SAME"
+      ],
+      [
+       "240 kPa",
+       "PS-FLOAT9-DEP-PROP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "At what depth in water is the total pressure 150 kPa? (Air pressure 100 kPa, density of water 1,000 kg/m3, g = 10 m/s2)",
+     "hint": "How much of the 150 kPa is due to the water?",
+     "check": "(150-100)*1000/(1000*10) == 5",
+     "opts": [
+      [
+       "1.5 m",
+       "PS-FLOAT9-DEP-PROP"
+      ],
+      [
+       "5 m",
+       null
+      ],
+      [
+       "15 m",
+       "PS-FLOAT9-DEP-NOAIR"
+      ],
+      [
+       "50 m",
+       "PS-FLOAT9-DEP-MULT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A bucket holds a liquid of density 1,200 kg/m3 to a depth of 50 cm. The air pressure is 100 kPa and g = 10 m/s2. What is the total pressure at the bottom?",
+     "hint": "Write the depth in metres.",
+     "check": "100 + 0.5*1200*10/1000 == 106",
+     "opts": [
+      [
+       "6 kPa",
+       "PS-FLOAT9-DEP-NOAIR"
+      ],
+      [
+       "100.6 kPa",
+       "PS-FLOAT9-DEP-MULT"
+      ],
+      [
+       "106 kPa",
+       null
+      ],
+      [
+       "700 kPa",
+       "PS-FLOAT9-DEP-MULT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Think of an upright column of still water, from the surface down to a depth h in a tank. What does the upward force on its base balance?",
+     "hint": "Two forces act downward on this column.",
+     "opts": [
+      [
+       "Its own weight and nothing else",
+       "PS-FLOAT9-DEP-NOAIR"
+      ],
+      [
+       "The push of the air on its top and nothing else",
+       "PS-FLOAT9-DEP-SAME"
+      ],
+      [
+       "Its own weight and the push of the air on its top",
+       null
+      ],
+      [
+       "The weight of all the water in the tank",
+       "PS-FLOAT9-DEP-SHAPE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Tank A is wide and holds water (1,000 kg/m3) to a depth of 3 m. Tank B is narrow and holds a salt solution (1,200 kg/m3) to a depth of 2.5 m. Both are open to the air. At which bottom is the pressure more?",
+     "hint": "Work out depth x density for each tank.",
+     "check": "3*1000 == 2.5*1200",
+     "opts": [
+      [
+       "In A, as it holds more liquid",
+       "PS-FLOAT9-DEP-SHAPE"
+      ],
+      [
+       "In A, as 3 m is deeper than 2.5 m",
+       "PS-FLOAT9-DEP-MULT"
+      ],
+      [
+       "In B, as it is narrower",
+       "PS-FLOAT9-DEP-SHAPE"
+      ],
+      [
+       "At neither, as it is equal in both",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "At a depth of 3 m in a liquid, the total pressure is 136 kPa. The air pressure is 100 kPa and g = 10 m/s2. What is the density of the liquid?",
+     "hint": "Take away what is not due to the liquid.",
+     "check": "(136-100)*1000/(3*10) == 1200",
+     "opts": [
+      [
+       "1.2 kg/m3",
+       "PS-FLOAT9-DEP-MULT"
+      ],
+      [
+       "1,200 kg/m3",
+       null
+      ],
+      [
+       "4,533 kg/m3",
+       "PS-FLOAT9-DEP-NOAIR"
+      ],
+      [
+       "12,000 kg/m3",
+       "PS-FLOAT9-DEP-MULT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Kavya says, \"When I go from 5 m to 10 m deep in water, the total pressure doubles.\" The air pressure is 100 kPa, the density of water is 1,000 kg/m3 and g = 10 m/s2. What do you say?",
+     "hint": "Work out both totals.",
+     "check": "100+5*10 == 150 and 100+10*10 == 200 and 200 != 2*150",
+     "opts": [
+      [
+       "Wrong: it goes from 150 kPa to 200 kPa",
+       null
+      ],
+      [
+       "Right: it goes from 50 kPa to 100 kPa",
+       "PS-FLOAT9-DEP-NOAIR"
+      ],
+      [
+       "Wrong: it is 150 kPa at both depths",
+       "PS-FLOAT9-DEP-SAME"
+      ],
+      [
+       "Right: it goes from 150 kPa to 300 kPa",
+       "PS-FLOAT9-DEP-PROP"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.7",
+   "seq": 9,
+   "facts_from": "pp. 142-145",
+   "name": "Buoyancy and Archimedes principle",
+   "mistakes": [
+    {
+     "code": "PS-FLOAT9-BUO-READ",
+     "short": "CON",
+     "text": "Mixes up the weight in air, the reading in the liquid and the loss of weight: takes one for another or adds where they must be subtracted, instead of buoyant force = weight in air - reading in the liquid"
+    },
+    {
+     "code": "PS-FLOAT9-BUO-OBJ",
+     "short": "CON",
+     "text": "Thinks the buoyant force is fixed by the object's own weight or material, or is absent when the object sinks, instead of by the volume and weight of the liquid pushed aside"
+    },
+    {
+     "code": "PS-FLOAT9-BUO-LIQ",
+     "short": "CON",
+     "text": "Leaves out what liquid it is: thinks the buoyant force is the same in all liquids or depends on how deep or how much the liquid is, instead of being larger in a denser liquid"
+    },
+    {
+     "code": "PS-FLOAT9-BUO-REAL",
+     "short": "CON",
+     "text": "Thinks an object really loses mass or gravity stops pulling it in water, instead of only seeming lighter because of the upward force"
+    },
+    {
+     "code": "PS-FLOAT9-BUO-CROWN",
+     "short": "CON",
+     "text": "Reads the crown test wrongly: thinks a crown mixed with a less dense metal pushes aside less water than pure gold of the same mass, or that more water means purer or denser, instead of more water showing a lower density"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "By Archimedes' principle, what is the buoyant force on an object in a fluid equal to?",
+     "hint": "Think of the fluid that had to make room.",
+     "opts": [
+      [
+       "The weight of the object in air",
+       "PS-FLOAT9-BUO-OBJ"
+      ],
+      [
+       "The weight of all the fluid in the vessel",
+       "PS-FLOAT9-BUO-LIQ"
+      ],
+      [
+       "The weight of the fluid it displaces",
+       null
+      ],
+      [
+       "The weight that a balance shows in the fluid",
+       "PS-FLOAT9-BUO-READ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A stone weighs 5 N in air and 3 N when it is fully under water. What is the buoyant force on it?",
+     "hint": "How much weight does it seem to lose?",
+     "check": "5-3 == 2",
+     "opts": [
+      [
+       "3 N",
+       "PS-FLOAT9-BUO-READ"
+      ],
+      [
+       "5 N",
+       "PS-FLOAT9-BUO-READ"
+      ],
+      [
+       "8 N",
+       "PS-FLOAT9-BUO-READ"
+      ],
+      [
+       "2 N",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why does a stone hanging from a spring balance seem lighter in water?",
+     "hint": "Which force is new?",
+     "opts": [
+      [
+       "It loses some of its mass in water",
+       "PS-FLOAT9-BUO-REAL"
+      ],
+      [
+       "Its own material makes an upward force",
+       "PS-FLOAT9-BUO-OBJ"
+      ],
+      [
+       "The water pushes it up against its weight",
+       null
+      ],
+      [
+       "Gravity stops pulling it in water",
+       "PS-FLOAT9-BUO-REAL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A wooden block hangs from a spring balance and is lowered until it floats on water. What does the balance read?",
+     "hint": "The thread has gone slack.",
+     "opts": [
+      [
+       "Zero, as gravity does not pull it any more",
+       "PS-FLOAT9-BUO-REAL"
+      ],
+      [
+       "Zero, as buoyancy balances its weight",
+       null
+      ],
+      [
+       "It depends on how deep the water in the vessel is",
+       "PS-FLOAT9-BUO-LIQ"
+      ],
+      [
+       "Its full weight, as measured in air",
+       "PS-FLOAT9-BUO-READ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A crown and a bar of pure gold have the same mass. The crown pushes out more water than the bar. What does this show?",
+     "hint": "The crown has more volume for the same mass.",
+     "opts": [
+      [
+       "The crown is less dense than pure gold",
+       null
+      ],
+      [
+       "The crown is denser than pure gold",
+       "PS-FLOAT9-BUO-CROWN"
+      ],
+      [
+       "The crown has less volume than the bar",
+       "PS-FLOAT9-BUO-CROWN"
+      ],
+      [
+       "The crown is made of pure gold",
+       "PS-FLOAT9-BUO-CROWN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A stone weighs 5 N in air. When it is fully under water, it displaces water weighing 2 N. What will the spring balance read when only half of the stone is under water?",
+     "hint": "How much water does half the stone push aside?",
+     "check": "5 - 2/2 == 4",
+     "opts": [
+      [
+       "1 N",
+       "PS-FLOAT9-BUO-READ"
+      ],
+      [
+       "2.5 N",
+       "PS-FLOAT9-BUO-OBJ"
+      ],
+      [
+       "4 N",
+       null
+      ],
+      [
+       "6 N",
+       "PS-FLOAT9-BUO-READ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A solid iron block and a solid aluminium block of the same size are fully under water. On which is the buoyant force greater?",
+     "hint": "What decides the amount of water pushed aside?",
+     "check": "100*1.0 == 100 and 7.8 > 2.7",
+     "opts": [
+      [
+       "On neither, as there is none on things that sink",
+       "PS-FLOAT9-BUO-OBJ"
+      ],
+      [
+       "On the aluminium block, as it is lighter",
+       "PS-FLOAT9-BUO-OBJ"
+      ],
+      [
+       "On the iron block, as it is heavier",
+       "PS-FLOAT9-BUO-OBJ"
+      ],
+      [
+       "On neither, as both displace the same water",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Why is it easier to float in sea water than in fresh water?",
+     "hint": "Salt changes one property of water.",
+     "opts": [
+      [
+       "Our body really loses some mass in salty water",
+       "PS-FLOAT9-BUO-REAL"
+      ],
+      [
+       "Sea water is denser, so what we displace weighs more",
+       null
+      ],
+      [
+       "Sea water is deeper, so it pushes up more",
+       "PS-FLOAT9-BUO-LIQ"
+      ],
+      [
+       "Both push equally, but the sea has more water",
+       "PS-FLOAT9-BUO-LIQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A stone reads 7 N in air and 5 N in water on a spring balance. What will it read when it is fully under a liquid 1.5 times as dense as water?",
+     "hint": "Find the loss of weight in the new liquid first.",
+     "check": "7 - 1.5*(7-5) == 4",
+     "opts": [
+      [
+       "3 N",
+       "PS-FLOAT9-BUO-READ"
+      ],
+      [
+       "5 N",
+       "PS-FLOAT9-BUO-LIQ"
+      ],
+      [
+       "10 N",
+       "PS-FLOAT9-BUO-READ"
+      ],
+      [
+       "4 N",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A crown and a pure gold bar, 1,930 g each, balance on the two arms of a beam in air. The density of gold is 19.3 g/cm3. When both are lowered into water, the beam tilts down on the side of the bar. What is the best explanation?",
+     "hint": "Which side gets the bigger upward push?",
+     "check": "1930/19.3 < 1930/15",
+     "opts": [
+      [
+       "The crown loses some of its mass in the water",
+       "PS-FLOAT9-BUO-REAL"
+      ],
+      [
+       "The crown displaces more water, so it is pushed up more",
+       null
+      ],
+      [
+       "The crown displaces less water, so it is pushed up more",
+       "PS-FLOAT9-BUO-CROWN"
+      ],
+      [
+       "The bar is pushed up more, as gold is a heavier material",
+       "PS-FLOAT9-BUO-OBJ"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A metal piece reads 10 N in air, 6 N in water and 7 N in liquid L, fully dipped each time. What is the relative density of L?",
+     "hint": "Compare the losses of weight, not the readings.",
+     "check": "(10-7)/(10-6) == 0.75",
+     "opts": [
+      [
+       "0.7",
+       "PS-FLOAT9-BUO-READ"
+      ],
+      [
+       "1",
+       "PS-FLOAT9-BUO-LIQ"
+      ],
+      [
+       "1.17",
+       "PS-FLOAT9-BUO-READ"
+      ],
+      [
+       "0.75",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A solid crown has a mass of 1,500 g and displaces 100 cm3 of water. The density of gold is 19.3 g/cm3. What do you conclude?",
+     "hint": "What volume would 1,500 g of pure gold have?",
+     "check": "1500/19.3 < 100 and 1500/100 == 15",
+     "opts": [
+      [
+       "Not pure, as pure gold would displace less water",
+       null
+      ],
+      [
+       "Not pure, as pure gold would displace more water",
+       "PS-FLOAT9-BUO-CROWN"
+      ],
+      [
+       "Pure, as it displaces more water than gold would",
+       "PS-FLOAT9-BUO-CROWN"
+      ],
+      [
+       "We cannot say, as equal masses displace equal water",
+       "PS-FLOAT9-BUO-CROWN"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.8",
+   "seq": 10,
+   "facts_from": "pp. 145-146",
+   "name": "Pascal principle and hydraulic machines",
+   "mistakes": [
+    {
+     "code": "PS-FLOAT9-PAS-FORCE",
+     "short": "CON",
+     "text": "Thinks the force, not the pressure, is passed on unchanged, so both pistons have equal forces, instead of equal pressure and a larger force on the larger piston"
+    },
+    {
+     "code": "PS-FLOAT9-PAS-RATIO",
+     "short": "CALC",
+     "text": "Uses the two areas wrongly: turns the ratio upside down, or adds or subtracts, instead of force out = force in x (large area / small area)"
+    },
+    {
+     "code": "PS-FLOAT9-PAS-LOSE",
+     "short": "CON",
+     "text": "Thinks the pressure weakens on its way, is shared out, or goes only in the direction of the push, instead of being passed on equally in all directions"
+    },
+    {
+     "code": "PS-FLOAT9-PAS-OPEN",
+     "short": "CON",
+     "text": "Thinks the liquid need not be enclosed, or must be open, for the pressure to be raised and passed on, instead of an enclosed liquid"
+    },
+    {
+     "code": "PS-FLOAT9-PAS-DIAM",
+     "short": "CALC",
+     "text": "Uses the radius or width of round pistons in place of their area, instead of squaring the radius"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What does Pascal's principle say about extra pressure put on an enclosed liquid?",
+     "hint": "Think of all the walls of the vessel.",
+     "opts": [
+      [
+       "It is passed on equally in all directions",
+       null
+      ],
+      [
+       "It is passed on only when the vessel is opened",
+       "PS-FLOAT9-PAS-OPEN"
+      ],
+      [
+       "It is passed on only in the direction of the push",
+       "PS-FLOAT9-PAS-LOSE"
+      ],
+      [
+       "It gets weaker the farther it travels",
+       "PS-FLOAT9-PAS-LOSE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In a hydraulic jack, a small piston is pushed and a large piston lifts a car. How do the two pistons compare?",
+     "hint": "One quantity is the same and the other is not.",
+     "opts": [
+      [
+       "Same pressure, smaller force on the large piston",
+       "PS-FLOAT9-PAS-RATIO"
+      ],
+      [
+       "Same force on both, whatever their areas",
+       "PS-FLOAT9-PAS-FORCE"
+      ],
+      [
+       "Same pressure, larger force on the large piston",
+       null
+      ],
+      [
+       "Lower pressure at the large piston, as it is far away",
+       "PS-FLOAT9-PAS-LOSE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A force of 10 N acts on a piston of area 2 cm2. The liquid passes the pressure on to a piston of area 20 cm2. What is the force on the larger piston?",
+     "hint": "How many times larger is the second area?",
+     "check": "10*20/2 == 100",
+     "opts": [
+      [
+       "1 N",
+       "PS-FLOAT9-PAS-RATIO"
+      ],
+      [
+       "10 N",
+       "PS-FLOAT9-PAS-FORCE"
+      ],
+      [
+       "100 N",
+       null
+      ],
+      [
+       "50 N",
+       "PS-FLOAT9-PAS-LOSE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A piston of area 4 cm2 closes a vessel full of water. It is pushed with 20 N. By how much does the pressure rise at the far side wall?",
+     "hint": "Find the pressure under the piston first.",
+     "check": "20/4 == 5",
+     "opts": [
+      [
+       "5 N/cm2, as at every place in the water",
+       null
+      ],
+      [
+       "Less than 5 N/cm2, as the wall is far away",
+       "PS-FLOAT9-PAS-LOSE"
+      ],
+      [
+       "0 N/cm2, as the push is not towards that wall",
+       "PS-FLOAT9-PAS-LOSE"
+      ],
+      [
+       "20 N/cm2, as the 20 N is passed on unchanged",
+       "PS-FLOAT9-PAS-FORCE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why must the liquid in a hydraulic jack be enclosed, with leak-proof pistons?",
+     "hint": "Think of pushing down on water in an open bucket.",
+     "opts": [
+      [
+       "So that the forces on both pistons stay equal",
+       "PS-FLOAT9-PAS-FORCE"
+      ],
+      [
+       "So that a push on it raises its pressure",
+       null
+      ],
+      [
+       "It need not be: an open liquid works as well",
+       "PS-FLOAT9-PAS-OPEN"
+      ],
+      [
+       "So that the pressure goes only straight down",
+       "PS-FLOAT9-PAS-LOSE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A load of 3,600 N stands on a large piston of area 450 cm2. The small piston has an area of 50 cm2. What force on the small piston can hold up the load?",
+     "hint": "The pressure is the same under both pistons.",
+     "check": "3600*50/450 == 400",
+     "opts": [
+      [
+       "9 N",
+       "PS-FLOAT9-PAS-RATIO"
+      ],
+      [
+       "400 N",
+       null
+      ],
+      [
+       "3,600 N",
+       "PS-FLOAT9-PAS-FORCE"
+      ],
+      [
+       "32,400 N",
+       "PS-FLOAT9-PAS-RATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In a jack, 40 N on the small piston holds up 800 N on the large one. The small piston has an area of 3 cm2. What is the area of the large piston?",
+     "hint": "By how many times has the force grown?",
+     "check": "3*800/40 == 60",
+     "opts": [
+      [
+       "0.15 cm2",
+       "PS-FLOAT9-PAS-RATIO"
+      ],
+      [
+       "60 cm2",
+       null
+      ],
+      [
+       "3 cm2",
+       "PS-FLOAT9-PAS-FORCE"
+      ],
+      [
+       "23 cm2",
+       "PS-FLOAT9-PAS-RATIO"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "A plastic bag full of water is tied tightly. Small equal holes are pricked all round it at the same height, and the bag is squeezed at one place. How does the water come out?",
+     "hint": "Which way does pressure go in an enclosed liquid?",
+     "opts": [
+      [
+       "With equal speed from all the holes",
+       null
+      ],
+      [
+       "From none of them, as an enclosed liquid cannot pass on pressure",
+       "PS-FLOAT9-PAS-OPEN"
+      ],
+      [
+       "Only from the hole opposite the squeezed place",
+       "PS-FLOAT9-PAS-LOSE"
+      ],
+      [
+       "Fast near the squeezed place and slowly far from it",
+       "PS-FLOAT9-PAS-LOSE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A closed vessel of water has three pistons: P of 1 cm2, Q of 4 cm2 near P, and R of 10 cm2 far from P. P is pushed with 5 N. What extra forces act on Q and R?",
+     "hint": "Find the extra pressure first.",
+     "check": "5/1*4 == 20 and 5/1*10 == 50",
+     "opts": [
+      [
+       "5 N on Q and 5 N on R",
+       "PS-FLOAT9-PAS-FORCE"
+      ],
+      [
+       "1.25 N on Q and 0.5 N on R",
+       "PS-FLOAT9-PAS-RATIO"
+      ],
+      [
+       "20 N on Q and 50 N on R",
+       null
+      ],
+      [
+       "20 N on Q and less than 50 N on R",
+       "PS-FLOAT9-PAS-LOSE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "The round pistons of a hydraulic lift have radii of 2 cm and 10 cm. A force of 30 N acts on the small one. What is the force on the large one?",
+     "hint": "The area of a circle grows with the square of its radius.",
+     "check": "30*10**2/2**2 == 750",
+     "opts": [
+      [
+       "1.2 N",
+       "PS-FLOAT9-PAS-RATIO"
+      ],
+      [
+       "30 N",
+       "PS-FLOAT9-PAS-FORCE"
+      ],
+      [
+       "150 N",
+       "PS-FLOAT9-PAS-DIAM"
+      ],
+      [
+       "750 N",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "In a jack, 20 N on a piston of 5 cm2 gives 400 N on a piston of 100 cm2. Arun says, \"The force is larger there, so the pressure must also be larger there.\" What do you say?",
+     "hint": "Work out force / area on each side.",
+     "check": "20/5 == 4 and 400/100 == 4",
+     "opts": [
+      [
+       "Wrong: the pressure is 4 N/cm2 on both sides",
+       null
+      ],
+      [
+       "Wrong: the force too is the same, 20 N, on both sides",
+       "PS-FLOAT9-PAS-FORCE"
+      ],
+      [
+       "Right, if the liquid is left open so that pressure can build up",
+       "PS-FLOAT9-PAS-OPEN"
+      ],
+      [
+       "Wrong: the pressure is smaller there, as some is lost on the way",
+       "PS-FLOAT9-PAS-LOSE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A jack with round pistons lifts 1,000 N when the small piston is pushed with 50 N. Which single change makes the same 50 N just hold up 3,000 N?",
+     "hint": "The force must grow 3 times more.",
+     "check": "1000/50*3 == 3000/50",
+     "opts": [
+      [
+       "Make the radius of the large piston 3 times as big",
+       "PS-FLOAT9-PAS-DIAM"
+      ],
+      [
+       "None, as the force out always equals the force in",
+       "PS-FLOAT9-PAS-FORCE"
+      ],
+      [
+       "Make the area of the small piston 3 times as big",
+       "PS-FLOAT9-PAS-RATIO"
+      ],
+      [
+       "Make the area of the large piston 3 times as big",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

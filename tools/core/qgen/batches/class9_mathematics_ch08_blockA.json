@@ -1,0 +1,1335 @@
+{
+ "class": 9,
+ "subject": "Mathematics",
+ "chapter_no": 8,
+ "chapter_name": "Quadrilaterals",
+ "source": "SCERT Telangana, Mathematics Class IX, English medium, 2025-26 edition, Chapter 8 Quadrilaterals, pp. 174-181 (sections 8.1 to 8.4, Examples 1 to 4, Exercises 8.1 and 8.2, Theorems 8.1 and 8.2) and the summary on p. 193",
+ "block": "A - angle sum, types, parallelogram properties and the diagonal",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "8.1",
+   "seq": 1,
+   "facts_from": "pp. 174-175, 178",
+   "name": "Angle sum property of a quadrilateral",
+   "mistakes": [
+    {
+     "code": "GEO-QUAD9-SUM-TRI",
+     "short": "CON",
+     "text": "Takes the angle sum of a quadrilateral as 180°, as in a triangle, instead of 360°"
+    },
+    {
+     "code": "GEO-QUAD9-SUM-STOP",
+     "short": "STEP",
+     "text": "Stops one step early: gives the sum of all or of the known angles, the value of x or of one part, or a pair of angles together, instead of the angle that is asked"
+    },
+    {
+     "code": "GEO-QUAD9-SUM-EQUAL",
+     "short": "CON",
+     "text": "Takes the angles of every quadrilateral as right angles, or its opposite angles as equal, instead of using only what is given"
+    },
+    {
+     "code": "GEO-QUAD9-SUM-SPLIT",
+     "short": "CON",
+     "text": "Goes wrong with the triangles a diagonal makes: counts three triangles (540°) or four (720°) instead of two, or takes one part of a corner cut by the diagonal for the whole angle"
+    },
+    {
+     "code": "GEO-QUAD9-SUM-RATIO",
+     "short": "CE",
+     "text": "Shares 360° wrongly in a ratio: divides by one of the numbers in the ratio instead of by the total of all the parts"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the sum of the four angles of a quadrilateral?",
+     "hint": "A diagonal cuts it into triangles.",
+     "opts": [
+      [
+       "180°",
+       "GEO-QUAD9-SUM-TRI"
+      ],
+      [
+       "540°",
+       "GEO-QUAD9-SUM-SPLIT"
+      ],
+      [
+       "720°",
+       "GEO-QUAD9-SUM-SPLIT"
+      ],
+      [
+       "360°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Three angles of a quadrilateral are 80°, 95° and 110°. What is the fourth angle?",
+     "hint": "Add the three, and compare with the sum of all four.",
+     "check": "360 - (80 + 95 + 110) == 75",
+     "opts": [
+      [
+       "105°",
+       "GEO-QUAD9-SUM-TRI"
+      ],
+      [
+       "75°",
+       null
+      ],
+      [
+       "285°",
+       "GEO-QUAD9-SUM-STOP"
+      ],
+      [
+       "90°",
+       "GEO-QUAD9-SUM-EQUAL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A diagonal is drawn in a quadrilateral. How does it show that the four angles add up to 360°?",
+     "hint": "How many triangles do you see, and what do you know about each?",
+     "opts": [
+      [
+       "It makes two triangles, and the angles of each add up to 180°",
+       null
+      ],
+      [
+       "It makes three triangles, and the angles of each add up to 120°",
+       "GEO-QUAD9-SUM-SPLIT"
+      ],
+      [
+       "It makes four triangles, and the angles of each add up to 90°",
+       "GEO-QUAD9-SUM-SPLIT"
+      ],
+      [
+       "It joins two corners, and every corner is a right angle",
+       "GEO-QUAD9-SUM-EQUAL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "All four angles of a quadrilateral are equal. How big is each angle?",
+     "hint": "Share the angle sum equally.",
+     "check": "360 / 4 == 90",
+     "opts": [
+      [
+       "90°",
+       null
+      ],
+      [
+       "45°",
+       "GEO-QUAD9-SUM-TRI"
+      ],
+      [
+       "135°",
+       "GEO-QUAD9-SUM-SPLIT"
+      ],
+      [
+       "360°",
+       "GEO-QUAD9-SUM-STOP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Two angles of a quadrilateral are 70° and 130°. The other two angles are equal to each other. How big is each of them?",
+     "hint": "First find what is left for the two angles together.",
+     "check": "(360 - 70 - 130) / 2 == 80",
+     "opts": [
+      [
+       "160°",
+       "GEO-QUAD9-SUM-STOP"
+      ],
+      [
+       "10°",
+       "GEO-QUAD9-SUM-TRI"
+      ],
+      [
+       "80°",
+       null
+      ],
+      [
+       "90°",
+       "GEO-QUAD9-SUM-EQUAL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The angles of a quadrilateral are in the ratio 2 : 3 : 5 : 8. How big is the largest angle?",
+     "hint": "How many equal parts are there in all?",
+     "check": "360 / (2 + 3 + 5 + 8) * 8 == 160",
+     "opts": [
+      [
+       "80°",
+       "GEO-QUAD9-SUM-TRI"
+      ],
+      [
+       "20°",
+       "GEO-QUAD9-SUM-STOP"
+      ],
+      [
+       "45°",
+       "GEO-QUAD9-SUM-RATIO"
+      ],
+      [
+       "160°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The angles of a quadrilateral are x°, (x + 20)°, (x + 40)° and (x + 60)°. How big is the greatest angle?",
+     "hint": "Add all four and make the sum equal to the angle sum.",
+     "check": "(360 - 120) / 4 + 60 == 120",
+     "opts": [
+      [
+       "75°",
+       "GEO-QUAD9-SUM-TRI"
+      ],
+      [
+       "120°",
+       null
+      ],
+      [
+       "60°",
+       "GEO-QUAD9-SUM-STOP"
+      ],
+      [
+       "90°",
+       "GEO-QUAD9-SUM-EQUAL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which of these can be the four angles of a quadrilateral, taken in order?",
+     "hint": "Add each set of four.",
+     "check": "100 + 85 + 105 + 70 == 360 and 40 + 50 + 60 + 30 == 180 and 150 + 140 + 130 + 120 == 540 and 60 + 110 + 60 + 110 == 340",
+     "opts": [
+      [
+       "100°, 85°, 105°, 70°",
+       null
+      ],
+      [
+       "40°, 50°, 60°, 30°",
+       "GEO-QUAD9-SUM-TRI"
+      ],
+      [
+       "150°, 140°, 130°, 120°",
+       "GEO-QUAD9-SUM-SPLIT"
+      ],
+      [
+       "60°, 110°, 60°, 110°",
+       "GEO-QUAD9-SUM-EQUAL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In quadrilateral ABCD the diagonal AC is drawn. Angle BAC = 40°, angle CAD = 35°, angle BCA = 60° and angle ACD = 65°. What is angle B + angle D?",
+     "hint": "First find the whole angle at A and the whole angle at C.",
+     "check": "360 - (40 + 35) - (60 + 65) == 160",
+     "opts": [
+      [
+       "200°",
+       "GEO-QUAD9-SUM-STOP"
+      ],
+      [
+       "160°",
+       null
+      ],
+      [
+       "260°",
+       "GEO-QUAD9-SUM-SPLIT"
+      ],
+      [
+       "20°",
+       "GEO-QUAD9-SUM-TRI"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi measures the angles of a quadrilateral and writes 95°, 80°, 110° and 85°. What should his friend tell him?",
+     "hint": "Add his four angles.",
+     "check": "95 + 80 + 110 + 85 == 370 and 370 != 360",
+     "opts": [
+      [
+       "There is a mistake, as the sum should be 360° and not 370°",
+       null
+      ],
+      [
+       "There is a mistake, as all the four angles should be 90°",
+       "GEO-QUAD9-SUM-EQUAL"
+      ],
+      [
+       "There is a mistake, as the sum should be 540° and not 370°",
+       "GEO-QUAD9-SUM-SPLIT"
+      ],
+      [
+       "There is a mistake, as the sum should be 180° and not 370°",
+       "GEO-QUAD9-SUM-TRI"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "At most how many angles of a quadrilateral can be greater than 90°, if none is more than 180°?",
+     "hint": "Try angles of 100° and see what is left.",
+     "check": "360 - 3*100 == 60 and 4*91 > 360",
+     "opts": [
+      [
+       "1, because two angles of 100° already pass 180°",
+       "GEO-QUAD9-SUM-TRI"
+      ],
+      [
+       "3, because three angles of 100° still leave 60°",
+       null
+      ],
+      [
+       "None, because every angle must be exactly 90°",
+       "GEO-QUAD9-SUM-EQUAL"
+      ],
+      [
+       "4, because four angles of 100° are less than 540°",
+       "GEO-QUAD9-SUM-SPLIT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In quadrilateral ABCD, angle A = 100° and angle B = 70°. The bisectors of angle C and angle D meet at O. What is angle COD?",
+     "hint": "Find angle C + angle D first, then look at triangle COD.",
+     "check": "180 - (360 - 100 - 70) / 2 == 85",
+     "opts": [
+      [
+       "95°",
+       "GEO-QUAD9-SUM-STOP"
+      ],
+      [
+       "175°",
+       "GEO-QUAD9-SUM-TRI"
+      ],
+      [
+       "85°",
+       null
+      ],
+      [
+       "90°",
+       "GEO-QUAD9-SUM-EQUAL"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.2",
+   "seq": 2,
+   "facts_from": "pp. 175-176, 178",
+   "name": "Types of quadrilaterals",
+   "mistakes": [
+    {
+     "code": "GEO-QUAD9-TYPE-CONV",
+     "short": "CON",
+     "text": "Turns an \"every\" sentence round: from \"every square is a rhombus\" says that every rhombus is a square"
+    },
+    {
+     "code": "GEO-QUAD9-TYPE-SEP",
+     "short": "CON",
+     "text": "Treats the types as separate boxes: says that a square cannot also be a rhombus, a rectangle or a parallelogram, because it has its own name"
+    },
+    {
+     "code": "GEO-QUAD9-TYPE-ONE",
+     "short": "CON",
+     "text": "Judges by the sides alone or by the angles alone, instead of checking both: calls a figure a square only because its sides are equal, or only because its angles are 90°"
+    },
+    {
+     "code": "GEO-QUAD9-TYPE-PAIR",
+     "short": "CON",
+     "text": "Mixes up the pairs: takes one pair of parallel sides for two pairs, or equal adjacent sides for equal opposite sides, so confuses trapezium, kite and parallelogram"
+    },
+    {
+     "code": "GEO-QUAD9-TYPE-SWAP",
+     "short": "CON",
+     "text": "Swaps rhombus and rectangle: thinks that a rhombus is the one with right angles and a rectangle is the one with equal sides"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In PQRS, PQ is parallel to SR, but PS is not parallel to QR. Also PS = QR. What is PQRS?",
+     "hint": "How many pairs of sides are parallel?",
+     "opts": [
+      [
+       "Rhombus, as there are equal sides in it",
+       "GEO-QUAD9-TYPE-ONE"
+      ],
+      [
+       "Isosceles trapezium, as just one pair of sides is parallel",
+       null
+      ],
+      [
+       "Kite, as the adjacent sides PS and QR are equal",
+       "GEO-QUAD9-TYPE-PAIR"
+      ],
+      [
+       "Parallelogram, as one pair of sides is parallel",
+       "GEO-QUAD9-TYPE-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A parallelogram has four right angles. Its adjacent sides are 5 cm and 3 cm. What is it called?",
+     "hint": "Look at the angles and also at the sides.",
+     "opts": [
+      [
+       "Rhombus",
+       "GEO-QUAD9-TYPE-SWAP"
+      ],
+      [
+       "Rectangle",
+       null
+      ],
+      [
+       "Kite",
+       "GEO-QUAD9-TYPE-PAIR"
+      ],
+      [
+       "Square",
+       "GEO-QUAD9-TYPE-ONE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What makes a parallelogram a rhombus?",
+     "hint": "Think of the shape on a playing card, the diamond.",
+     "opts": [
+      [
+       "Only one pair of its sides is parallel",
+       "GEO-QUAD9-TYPE-PAIR"
+      ],
+      [
+       "Its adjacent sides are equal",
+       null
+      ],
+      [
+       "Its opposite sides are equal",
+       "GEO-QUAD9-TYPE-PAIR"
+      ],
+      [
+       "Its angles are right angles",
+       "GEO-QUAD9-TYPE-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which sentence is true?",
+     "hint": "Test each one with a \"pushed over\" figure that has no right angle.",
+     "opts": [
+      [
+       "No square is a rhombus",
+       "GEO-QUAD9-TYPE-SEP"
+      ],
+      [
+       "Every parallelogram is a rectangle",
+       "GEO-QUAD9-TYPE-CONV"
+      ],
+      [
+       "Every square is a rhombus",
+       null
+      ],
+      [
+       "Every rhombus is a square",
+       "GEO-QUAD9-TYPE-CONV"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In ABCD, AB = AD = 4 cm and BC = CD = 7 cm. What is ABCD?",
+     "hint": "Are the equal sides next to each other or opposite each other?",
+     "opts": [
+      [
+       "Rectangle",
+       "GEO-QUAD9-TYPE-PAIR"
+      ],
+      [
+       "Rhombus",
+       "GEO-QUAD9-TYPE-ONE"
+      ],
+      [
+       "Kite",
+       null
+      ],
+      [
+       "Parallelogram",
+       "GEO-QUAD9-TYPE-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "One angle of a rhombus is 90°. What can you say about it?",
+     "hint": "Find its other angles too.",
+     "check": "180 - 90 == 90",
+     "opts": [
+      [
+       "It is also a square, as all its angles become 90°",
+       null
+      ],
+      [
+       "It is not a square, as only its angles are now known",
+       "GEO-QUAD9-TYPE-ONE"
+      ],
+      [
+       "It is a trapezium, as only one pair of sides is parallel",
+       "GEO-QUAD9-TYPE-PAIR"
+      ],
+      [
+       "It is not a square, as a rhombus is never a square",
+       "GEO-QUAD9-TYPE-SEP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Lalita says, \"All rectangles are parallelograms.\" Then what about \"All parallelograms are rectangles\"?",
+     "hint": "Think of a parallelogram with an angle of 60°.",
+     "opts": [
+      [
+       "It is false, as no rectangle is a parallelogram",
+       "GEO-QUAD9-TYPE-SEP"
+      ],
+      [
+       "It is true, as it only says the same thing the other way round",
+       "GEO-QUAD9-TYPE-CONV"
+      ],
+      [
+       "It is false, as a rectangle needs four equal sides",
+       "GEO-QUAD9-TYPE-SWAP"
+      ],
+      [
+       "It is false, as a parallelogram can have an angle of 60°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Which other names fit every square?",
+     "hint": "Test the sides and the angles for each name.",
+     "opts": [
+      [
+       "None, as it is only a square",
+       "GEO-QUAD9-TYPE-SEP"
+      ],
+      [
+       "Parallelogram and rhombus, by its sides, but not rectangle",
+       "GEO-QUAD9-TYPE-ONE"
+      ],
+      [
+       "Parallelogram, rectangle and rhombus",
+       null
+      ],
+      [
+       "Parallelogram and rectangle, by its angles, but not rhombus",
+       "GEO-QUAD9-TYPE-ONE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Tara says, \"A quadrilateral with four sides of 6 cm must be a square.\" Which figure shows that she is wrong?",
+     "hint": "It must have four sides of 6 cm and still not be a square.",
+     "check": "50 + 130 == 180 and 50 != 90",
+     "opts": [
+      [
+       "A rhombus with sides of 6 cm and an angle of 50°",
+       null
+      ],
+      [
+       "A rectangle of 6 cm by 4 cm, as it has four right angles",
+       "GEO-QUAD9-TYPE-ONE"
+      ],
+      [
+       "No figure, as four equal sides alone make a square",
+       "GEO-QUAD9-TYPE-ONE"
+      ],
+      [
+       "A rectangle with four sides of 6 cm, as no rectangle is a square",
+       "GEO-QUAD9-TYPE-SEP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Anil: \"Every square is a rectangle, and every rectangle is a parallelogram, so every square is a parallelogram.\" Kiran: \"Every square is a rhombus, and every square is a rectangle, so every rhombus is a rectangle.\" Who is right?",
+     "hint": "Try each last sentence with a rhombus that has an angle of 60°.",
+     "check": "60 + 120 == 180 and 60 != 90",
+     "opts": [
+      [
+       "Only Kiran, as a rhombus has four right angles",
+       "GEO-QUAD9-TYPE-SWAP"
+      ],
+      [
+       "Both, as every rhombus is then also a square",
+       "GEO-QUAD9-TYPE-CONV"
+      ],
+      [
+       "Only Anil, as a rhombus can have an angle of 60°",
+       null
+      ],
+      [
+       "Neither, as a square is not a parallelogram",
+       "GEO-QUAD9-TYPE-SEP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "ABCD has four angles of 90°, and AB = BC = 5 cm. How many of the names parallelogram, rectangle, rhombus and square fit it?",
+     "hint": "Test the four names one at a time.",
+     "check": "90 + 90 == 180 and 2*(5 + 5) == 4*5",
+     "opts": [
+      [
+       "1, as it is a square and so none of the others",
+       "GEO-QUAD9-TYPE-SEP"
+      ],
+      [
+       "4, as it is a square and so all the others too",
+       null
+      ],
+      [
+       "2, parallelogram and rectangle, by its angles",
+       "GEO-QUAD9-TYPE-ONE"
+      ],
+      [
+       "2, parallelogram and rhombus, by its sides",
+       "GEO-QUAD9-TYPE-ONE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Meena has 24 paper parallelograms. In all, 10 of them are rectangles and 8 are rhombuses. 3 of them are squares, and these are already counted in both numbers. How many are neither rectangles nor rhombuses?",
+     "hint": "The squares have been counted two times.",
+     "check": "24 - (10 + 8 - 3) == 9",
+     "opts": [
+      [
+       "9",
+       null
+      ],
+      [
+       "3",
+       "GEO-QUAD9-TYPE-SEP"
+      ],
+      [
+       "6",
+       "GEO-QUAD9-TYPE-SEP"
+      ],
+      [
+       "14",
+       "GEO-QUAD9-TYPE-ONE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.3",
+   "seq": 3,
+   "facts_from": "pp. 176-181",
+   "name": "Properties of a parallelogram",
+   "mistakes": [
+    {
+     "code": "GEO-QUAD9-PROP-ADJ",
+     "short": "CON",
+     "text": "Takes adjacent angles of a parallelogram as equal, instead of adding up to 180°"
+    },
+    {
+     "code": "GEO-QUAD9-PROP-OPP",
+     "short": "CON",
+     "text": "Takes opposite angles of a parallelogram as adding up to 180°, instead of being equal"
+    },
+    {
+     "code": "GEO-QUAD9-PROP-SUM",
+     "short": "CON",
+     "text": "Uses 90° or 360° as the total of two angles that should add up to 180°, or as the total of two angles that should be equal"
+    },
+    {
+     "code": "GEO-QUAD9-PROP-PERI",
+     "short": "STEP",
+     "text": "Goes wrong with the perimeter: adds only two or three of the four sides, or takes away or halves only once when working back"
+    },
+    {
+     "code": "GEO-QUAD9-PROP-SIDE",
+     "short": "CON",
+     "text": "Pairs the wrong sides: takes adjacent sides, or a side and a diagonal, as equal, instead of opposite sides"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In parallelogram ABCD, angle A = 65°. What is angle B?",
+     "hint": "A and B are next to each other.",
+     "check": "180 - 65 == 115",
+     "opts": [
+      [
+       "65°",
+       "GEO-QUAD9-PROP-ADJ"
+      ],
+      [
+       "25°",
+       "GEO-QUAD9-PROP-SUM"
+      ],
+      [
+       "295°",
+       "GEO-QUAD9-PROP-SUM"
+      ],
+      [
+       "115°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "PQRS is a parallelogram. Which of these is always true?",
+     "hint": "P and R are opposite corners.",
+     "opts": [
+      [
+       "Angle P = angle Q",
+       "GEO-QUAD9-PROP-ADJ"
+      ],
+      [
+       "Angle P + angle Q = 360°",
+       "GEO-QUAD9-PROP-SUM"
+      ],
+      [
+       "Angle P = angle R",
+       null
+      ],
+      [
+       "Angle P + angle R = 180°",
+       "GEO-QUAD9-PROP-OPP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Two adjacent sides of a parallelogram are 7.5 cm and 4 cm. What is its perimeter?",
+     "hint": "How long are the other two sides?",
+     "check": "2 * (7.5 + 4) == 23",
+     "opts": [
+      [
+       "11.5 cm",
+       "GEO-QUAD9-PROP-PERI"
+      ],
+      [
+       "19 cm",
+       "GEO-QUAD9-PROP-PERI"
+      ],
+      [
+       "23 cm",
+       null
+      ],
+      [
+       "30 cm",
+       "GEO-QUAD9-PROP-SIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which side of parallelogram ABCD is always equal to AB?",
+     "hint": "It does not touch AB.",
+     "opts": [
+      [
+       "AD",
+       "GEO-QUAD9-PROP-SIDE"
+      ],
+      [
+       "AC",
+       "GEO-QUAD9-PROP-SIDE"
+      ],
+      [
+       "BC",
+       "GEO-QUAD9-PROP-SIDE"
+      ],
+      [
+       "DC",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In parallelogram ABCD, angle A = 40°. What are angle B, angle C and angle D, in this order?",
+     "hint": "Go round the corners one by one.",
+     "check": "180 - 40 == 140 and 40 + 140 + 40 + 140 == 360",
+     "opts": [
+      [
+       "40°, 140°, 140°",
+       "GEO-QUAD9-PROP-ADJ"
+      ],
+      [
+       "140°, 40°, 140°",
+       null
+      ],
+      [
+       "90°, 140°, 90°",
+       "GEO-QUAD9-PROP-OPP"
+      ],
+      [
+       "50°, 40°, 50°",
+       "GEO-QUAD9-PROP-SUM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Two opposite angles of a parallelogram are (2x + 15)° and (x + 45)°. What is x?",
+     "hint": "What do you know about opposite angles?",
+     "check": "2*30 + 15 == 30 + 45",
+     "opts": [
+      [
+       "40",
+       "GEO-QUAD9-PROP-OPP"
+      ],
+      [
+       "10",
+       "GEO-QUAD9-PROP-SUM"
+      ],
+      [
+       "30",
+       null
+      ],
+      [
+       "100",
+       "GEO-QUAD9-PROP-SUM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Two opposite angles of a parallelogram add up to 150°. How big is each of the other two angles?",
+     "hint": "First find one of the two opposite angles.",
+     "check": "180 - 150/2 == 105",
+     "opts": [
+      [
+       "75°",
+       "GEO-QUAD9-PROP-ADJ"
+      ],
+      [
+       "15°",
+       "GEO-QUAD9-PROP-SUM"
+      ],
+      [
+       "285°",
+       "GEO-QUAD9-PROP-SUM"
+      ],
+      [
+       "105°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The perimeter of a parallelogram is 28 cm. One side is 9 cm. How long is the side next to it?",
+     "hint": "Two sides of each length make up the perimeter.",
+     "check": "28/2 - 9 == 5",
+     "opts": [
+      [
+       "9 cm",
+       "GEO-QUAD9-PROP-SIDE"
+      ],
+      [
+       "10 cm",
+       "GEO-QUAD9-PROP-PERI"
+      ],
+      [
+       "19 cm",
+       "GEO-QUAD9-PROP-PERI"
+      ],
+      [
+       "5 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In parallelogram ABCD, angle A = 50°. Side AB is made longer beyond B, up to a point E. What is angle CBE?",
+     "hint": "Angle ABC and angle CBE together make a straight line.",
+     "check": "180 - (180 - 50) == 50",
+     "opts": [
+      [
+       "50°",
+       null
+      ],
+      [
+       "130°",
+       "GEO-QUAD9-PROP-ADJ"
+      ],
+      [
+       "140°",
+       "GEO-QUAD9-PROP-SUM"
+      ],
+      [
+       "230°",
+       "GEO-QUAD9-PROP-SUM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Meena says, \"In every parallelogram two opposite angles add up to 180°. I checked it with a rectangle.\" What is the best reply?",
+     "hint": "Try a parallelogram with an angle of 60°.",
+     "check": "60 + 60 == 120 and 90 + 90 == 180",
+     "opts": [
+      [
+       "It is not so, as opposite angles can be 60° and 60°",
+       null
+      ],
+      [
+       "It is not so, as it is adjacent angles that are equal",
+       "GEO-QUAD9-PROP-ADJ"
+      ],
+      [
+       "It is so, as opposite angles can be 60° and 120°",
+       "GEO-QUAD9-PROP-OPP"
+      ],
+      [
+       "It is not so, as two adjacent angles add up to 360°",
+       "GEO-QUAD9-PROP-SUM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "In parallelogram ABCD, angle B is 30° less than twice angle A. How big is angle B?",
+     "hint": "Call angle A x. What do angle A and angle B add up to?",
+     "check": "(180 + 30) / 3 == 70 and 2*70 - 30 == 110 and 70 + 110 == 180",
+     "opts": [
+      [
+       "110°",
+       null
+      ],
+      [
+       "30°",
+       "GEO-QUAD9-PROP-ADJ"
+      ],
+      [
+       "50°",
+       "GEO-QUAD9-PROP-SUM"
+      ],
+      [
+       "230°",
+       "GEO-QUAD9-PROP-SUM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In parallelogram ABCD, AB = (3x + 2) cm, BC = (x + 8) cm and CD = (5x - 8) cm. What is the perimeter?",
+     "hint": "Which two of these sides must be equal?",
+     "check": "3*5 + 2 == 5*5 - 8 and 2*((3*5 + 2) + (5 + 8)) == 60",
+     "opts": [
+      [
+       "44 cm",
+       "GEO-QUAD9-PROP-SIDE"
+      ],
+      [
+       "30 cm",
+       "GEO-QUAD9-PROP-PERI"
+      ],
+      [
+       "60 cm",
+       null
+      ],
+      [
+       "47 cm",
+       "GEO-QUAD9-PROP-PERI"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.4",
+   "seq": 4,
+   "facts_from": "pp. 179-180",
+   "name": "A diagonal divides a parallelogram into two congruent triangles",
+   "mistakes": [
+    {
+     "code": "GEO-QUAD9-CONG-ORDER",
+     "short": "NOT",
+     "text": "Matches the wrong corners: writes triangle ABC congruent to triangle ADC, and so AB = AD, instead of triangle CDA, where A goes with C and B with D"
+    },
+    {
+     "code": "GEO-QUAD9-CONG-BIS",
+     "short": "CON",
+     "text": "Thinks that the diagonal of every parallelogram cuts the corner angles into two equal parts"
+    },
+    {
+     "code": "GEO-QUAD9-CONG-REASON",
+     "short": "CON",
+     "text": "Gives a wrong reason: calls alternate angles corresponding, opposite or co-interior (adding up to 180°), calls other angles alternate, or thinks that three equal angles, with no side, make triangles congruent"
+    },
+    {
+     "code": "GEO-QUAD9-CONG-ONLY",
+     "short": "CON",
+     "text": "Ties the result to the wrong figures: thinks that it holds only for a rectangle or for one of the diagonals, or that only a parallelogram can be cut into congruent triangles"
+    },
+    {
+     "code": "GEO-QUAD9-CONG-PERI",
+     "short": "CE",
+     "text": "Goes wrong with the diagonal in a perimeter: leaves it out of the triangle, counts it twice, or adds it to the perimeter of the parallelogram"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A paper parallelogram is cut along a diagonal. What do you get?",
+     "hint": "Think of laying one piece on the other after turning it.",
+     "opts": [
+      [
+       "Two congruent triangles, but only if it is a rectangle",
+       "GEO-QUAD9-CONG-ONLY"
+      ],
+      [
+       "Two congruent triangles, whichever diagonal is cut",
+       null
+      ],
+      [
+       "Two triangles, and both the cut corners are halved exactly",
+       "GEO-QUAD9-CONG-BIS"
+      ],
+      [
+       "Two congruent triangles, but only for the shorter diagonal",
+       "GEO-QUAD9-CONG-ONLY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "AC is a diagonal of parallelogram ABCD. Triangle ABC is congruent to which triangle, with the corners in the right order?",
+     "hint": "AB is equal to CD. So which corner goes with A?",
+     "opts": [
+      [
+       "Triangle ACD",
+       "GEO-QUAD9-CONG-ORDER"
+      ],
+      [
+       "Triangle DAC",
+       "GEO-QUAD9-CONG-ORDER"
+      ],
+      [
+       "Triangle ADC",
+       "GEO-QUAD9-CONG-ORDER"
+      ],
+      [
+       "Triangle CDA",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "AC is a diagonal of parallelogram ABCD. Why is angle BAC equal to angle DCA?",
+     "hint": "AC cuts two parallel lines.",
+     "opts": [
+      [
+       "They are opposite angles of the parallelogram",
+       "GEO-QUAD9-CONG-REASON"
+      ],
+      [
+       "AC cuts the angles at A and C into equal parts",
+       "GEO-QUAD9-CONG-BIS"
+      ],
+      [
+       "They are corresponding angles, as AB is parallel to DC",
+       "GEO-QUAD9-CONG-REASON"
+      ],
+      [
+       "They are alternate angles, as AB is parallel to DC",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which facts are enough to prove that diagonal AC cuts parallelogram ABCD into two congruent triangles?",
+     "hint": "The rule used is angle, side, angle.",
+     "opts": [
+      [
+       "AB = AD and BC = DC, and the common side AC",
+       "GEO-QUAD9-CONG-ORDER"
+      ],
+      [
+       "The two equal parts of angle A, and the common side AC",
+       "GEO-QUAD9-CONG-BIS"
+      ],
+      [
+       "Two pairs of equal alternate angles, and the common side AC",
+       null
+      ],
+      [
+       "Three pairs of equal angles, without using any side",
+       "GEO-QUAD9-CONG-REASON"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "AC is a diagonal of parallelogram ABCD. Angle ABC = 110° and angle BAC = 40°. What is angle DCA?",
+     "hint": "Which angle is alternate to angle DCA?",
+     "check": "180 - 110 - 40 == 30 and (180 - 110) - 30 == 40",
+     "opts": [
+      [
+       "30°",
+       "GEO-QUAD9-CONG-ORDER"
+      ],
+      [
+       "40°",
+       null
+      ],
+      [
+       "140°",
+       "GEO-QUAD9-CONG-REASON"
+      ],
+      [
+       "35°",
+       "GEO-QUAD9-CONG-BIS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In parallelogram ABCD, AB = 8 cm, BC = 5 cm and diagonal AC = 10 cm. What is the perimeter of triangle CDA?",
+     "hint": "Name the three sides of triangle CDA.",
+     "check": "8 + 5 + 10 == 23",
+     "opts": [
+      [
+       "13 cm",
+       "GEO-QUAD9-CONG-PERI"
+      ],
+      [
+       "23 cm",
+       null
+      ],
+      [
+       "33 cm",
+       "GEO-QUAD9-CONG-PERI"
+      ],
+      [
+       "36 cm",
+       "GEO-QUAD9-CONG-PERI"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The perimeter of parallelogram ABCD is 30 cm. The perimeter of triangle ABC is 24 cm. How long is diagonal AC?",
+     "hint": "AB + BC is half of one of these numbers.",
+     "check": "24 - 30/2 == 9",
+     "opts": [
+      [
+       "18 cm",
+       "GEO-QUAD9-CONG-PERI"
+      ],
+      [
+       "4.5 cm",
+       "GEO-QUAD9-CONG-PERI"
+      ],
+      [
+       "9 cm",
+       null
+      ],
+      [
+       "It cannot be found, as ABCD may not be a rectangle",
+       "GEO-QUAD9-CONG-ONLY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In parallelogram ABCD, triangle ABC is congruent to triangle CDA. Which of these follows for every such parallelogram?",
+     "hint": "Match the corners: A with C, B with D, C with A.",
+     "opts": [
+      [
+       "AB = AD",
+       "GEO-QUAD9-CONG-ORDER"
+      ],
+      [
+       "BC = DC",
+       "GEO-QUAD9-CONG-ORDER"
+      ],
+      [
+       "Angle BAC = angle DAC",
+       "GEO-QUAD9-CONG-BIS"
+      ],
+      [
+       "AB = CD",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "AC is a diagonal of parallelogram ABCD. Angle DAC = 30° and angle DCA = 45°. What is angle ABC?",
+     "hint": "Which angle of triangle CDA matches angle ABC?",
+     "check": "180 - 30 - 45 == 105",
+     "opts": [
+      [
+       "120°",
+       "GEO-QUAD9-CONG-BIS"
+      ],
+      [
+       "90°",
+       "GEO-QUAD9-CONG-BIS"
+      ],
+      [
+       "75°",
+       "GEO-QUAD9-CONG-ORDER"
+      ],
+      [
+       "105°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "AC is a diagonal of parallelogram ABCD. Ramu says, \"The angles of triangle ABC and triangle CDA are equal in three pairs. This alone proves that they are congruent.\" What is the best reply?",
+     "hint": "Can a small and a big triangle have the same angles?",
+     "check": "3*2 == 6 and 60*3 == 180 and 3 != 6",
+     "opts": [
+      [
+       "He also needs a pair of equal sides, like the common side AC",
+       null
+      ],
+      [
+       "He must first use that AC cuts angle A into two equal parts",
+       "GEO-QUAD9-CONG-BIS"
+      ],
+      [
+       "He is right, as three equal angles always make triangles congruent",
+       "GEO-QUAD9-CONG-REASON"
+      ],
+      [
+       "He is wrong, as they are congruent only if ABCD is a rectangle",
+       "GEO-QUAD9-CONG-ONLY"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In kite ABCD, AB = AD = 5 cm and CB = CD = 8 cm. The diagonal AC is drawn. What is true?",
+     "hint": "Compare the three sides of the two triangles.",
+     "check": "5 == 5 and 8 == 8 and 5 != 8",
+     "opts": [
+      [
+       "The two triangles are congruent, so ABCD must be a parallelogram",
+       "GEO-QUAD9-CONG-ONLY"
+      ],
+      [
+       "ABCD is a parallelogram, as the equal angles at A are alternate angles",
+       "GEO-QUAD9-CONG-REASON"
+      ],
+      [
+       "Triangle ABC is congruent to triangle CDA, but ABCD is not a parallelogram",
+       "GEO-QUAD9-CONG-ORDER"
+      ],
+      [
+       "Triangle ABC is congruent to triangle ADC, but ABCD is not a parallelogram",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "AC is a diagonal of parallelogram ABCD. Angle BAC = (2x + 10)°, angle DCA = (3x - 10)° and angle DAC = 35°. What is angle ABC?",
+     "hint": "Find x from the alternate angles. Then find the whole angle at A.",
+     "check": "2*20 + 10 == 3*20 - 10 and 180 - (50 + 35) == 95",
+     "opts": [
+      [
+       "95°",
+       null
+      ],
+      [
+       "63°",
+       "GEO-QUAD9-CONG-REASON"
+      ],
+      [
+       "80°",
+       "GEO-QUAD9-CONG-BIS"
+      ],
+      [
+       "110°",
+       "GEO-QUAD9-CONG-BIS"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

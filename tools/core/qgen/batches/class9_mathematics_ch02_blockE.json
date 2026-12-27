@@ -1,0 +1,1344 @@
+{
+ "class": 9,
+ "subject": "Mathematics",
+ "chapter_no": 2,
+ "chapter_name": "Polynomials and Factorisation",
+ "source": "SCERT Telangana, Mathematics Class IX, English medium, 2025-26 edition, Chapter 2 Polynomials and Factorisation, pp. 48-57 (section 2.7, Identities I to VIII, Examples 18 to 27, Exercise 2.5) and the summary on p. 58",
+ "block": "E - algebraic identities and their use",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "2.6a",
+   "seq": 17,
+   "facts_from": "pp. 48-50, 56",
+   "name": "Square identities: (a+b)^2, (a-b)^2 and a^2 - b^2",
+   "mistakes": [
+    {
+     "code": "ALG-FACT9-SQID-MIDDLE",
+     "short": "CON",
+     "text": "Leaves out the middle term: writes (a + b)^2 or (a - b)^2 as a^2 + b^2"
+    },
+    {
+     "code": "ALG-FACT9-SQID-HALF",
+     "short": "CE",
+     "text": "Forgets the 2 in the middle term: writes ab in place of 2ab"
+    },
+    {
+     "code": "ALG-FACT9-SQID-LASTSIGN",
+     "short": "SE",
+     "text": "Gives the last square, b^2, the wrong sign: -b^2 in (a - b)^2, or +b^2 in (a + b)(a - b)"
+    },
+    {
+     "code": "ALG-FACT9-SQID-COEF",
+     "short": "CE",
+     "text": "Handles the number in front of the letter wrongly: does not square it, so (3x)^2 becomes 3x^2, or does not take its square root, so 4x^2 is taken as (4x)^2"
+    },
+    {
+     "code": "ALG-FACT9-SQID-MIXUP",
+     "short": "CON",
+     "text": "Mixes up the three identities: takes a^2 - b^2 for (a - b)^2, or gives the middle term the sign that belongs to the other square"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Expand (x + 5)^2.",
+     "hint": "a = x and b = 5.",
+     "check": "all((x+5)**2 == x*x + 10*x + 25 for x in range(-9, 10))",
+     "opts": [
+      [
+       "x^2 + 10x - 25",
+       "ALG-FACT9-SQID-LASTSIGN"
+      ],
+      [
+       "x^2 + 5x + 25",
+       "ALG-FACT9-SQID-HALF"
+      ],
+      [
+       "x^2 + 10x + 25",
+       null
+      ],
+      [
+       "x^2 + 25",
+       "ALG-FACT9-SQID-MIDDLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the product (x + 7)(x - 7).",
+     "hint": "Use (a + b)(a - b).",
+     "check": "all((x+7)*(x-7) == x*x - 49 for x in range(-9, 10))",
+     "opts": [
+      [
+       "x^2 + 49",
+       "ALG-FACT9-SQID-LASTSIGN"
+      ],
+      [
+       "x^2 - 49",
+       null
+      ],
+      [
+       "x^2 + 14x + 49",
+       "ALG-FACT9-SQID-MIXUP"
+      ],
+      [
+       "x^2 - 14x + 49",
+       "ALG-FACT9-SQID-MIXUP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Expand (3x - 2)^2.",
+     "hint": "a = 3x and b = 2.",
+     "check": "all((3*x-2)**2 == 9*x*x - 12*x + 4 for x in range(-9, 10))",
+     "opts": [
+      [
+       "3x^2 - 12x + 4",
+       "ALG-FACT9-SQID-COEF"
+      ],
+      [
+       "9x^2 - 6x + 4",
+       "ALG-FACT9-SQID-HALF"
+      ],
+      [
+       "9x^2 - 12x + 4",
+       null
+      ],
+      [
+       "9x^2 - 12x - 4",
+       "ALG-FACT9-SQID-LASTSIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What must be added to a^2 + b^2 to get (a + b)^2?",
+     "hint": "Multiply (a + b)(a + b) term by term.",
+     "opts": [
+      [
+       "ab",
+       "ALG-FACT9-SQID-HALF"
+      ],
+      [
+       "-2ab",
+       "ALG-FACT9-SQID-MIXUP"
+      ],
+      [
+       "2ab",
+       null
+      ],
+      [
+       "Nothing, they are equal",
+       "ALG-FACT9-SQID-MIDDLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Expand (2a + 3b)^2.",
+     "hint": "Square 2a, square 3b, and find twice their product.",
+     "check": "all((2*a+3*b)**2 == 4*a*a + 12*a*b + 9*b*b for a in range(-5, 6) for b in range(-5, 6))",
+     "opts": [
+      [
+       "2a^2 + 12ab + 3b^2",
+       "ALG-FACT9-SQID-COEF"
+      ],
+      [
+       "4a^2 + 6ab + 9b^2",
+       "ALG-FACT9-SQID-HALF"
+      ],
+      [
+       "4a^2 + 9b^2",
+       "ALG-FACT9-SQID-MIDDLE"
+      ],
+      [
+       "4a^2 + 12ab + 9b^2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Factorise 25a^2 - 30ab + 9b^2.",
+     "hint": "Is it the square of a sum or of a difference?",
+     "check": "all((5*a-3*b)**2 == 25*a*a - 30*a*b + 9*b*b for a in range(-5, 6) for b in range(-5, 6))",
+     "opts": [
+      [
+       "(5a + 3b)^2",
+       "ALG-FACT9-SQID-MIXUP"
+      ],
+      [
+       "(25a - 9b)^2",
+       "ALG-FACT9-SQID-COEF"
+      ],
+      [
+       "(5a - 3b)^2",
+       null
+      ],
+      [
+       "(5a + 3b)(5a - 3b)",
+       "ALG-FACT9-SQID-MIXUP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which term must be put in the blank to make 4x^2 + ___ + 25 equal to the square of a sum?",
+     "hint": "What are the square roots of 4x^2 and 25?",
+     "check": "all(4*x*x + 20*x + 25 == (2*x+5)**2 for x in range(-9, 10))",
+     "opts": [
+      [
+       "10x",
+       "ALG-FACT9-SQID-HALF"
+      ],
+      [
+       "40x",
+       "ALG-FACT9-SQID-COEF"
+      ],
+      [
+       "0",
+       "ALG-FACT9-SQID-MIDDLE"
+      ],
+      [
+       "20x",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Simplify (x + 4)^2 - (x - 4)^2.",
+     "hint": "Expand both squares, and take care with the signs when subtracting.",
+     "check": "all((x+4)**2 - (x-4)**2 == 16*x for x in range(-9, 10))",
+     "opts": [
+      [
+       "8x",
+       "ALG-FACT9-SQID-HALF"
+      ],
+      [
+       "0",
+       "ALG-FACT9-SQID-MIDDLE"
+      ],
+      [
+       "16x + 32",
+       "ALG-FACT9-SQID-LASTSIGN"
+      ],
+      [
+       "16x",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Ajay writes (4y - 3)^2 = 16y^2 - 9. He puts y = 1 and gets 1 on the left and 7 on the right. What is the correction?",
+     "hint": "Compare the left side with (a - b)^2.",
+     "check": "(4*1-3)**2 == 1 and 16 - 9 == 7 and all((4*y-3)**2 == 16*y*y - 24*y + 9 for y in range(-9, 10))",
+     "opts": [
+      [
+       "The right side should be 16y^2 + 9",
+       "ALG-FACT9-SQID-MIDDLE"
+      ],
+      [
+       "The left side should be tested again: (a - b)^2 is a^2 - b^2",
+       "ALG-FACT9-SQID-MIXUP"
+      ],
+      [
+       "The right side should be 16y^2 - 24y + 9",
+       null
+      ],
+      [
+       "The right side should be 16y^2 - 12y + 9",
+       "ALG-FACT9-SQID-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "a + b = 9 and ab = 20. What is a^2 + b^2?",
+     "hint": "Write (a + b)^2 in terms of a^2 + b^2 and ab.",
+     "check": "4 + 5 == 9 and 4*5 == 20 and 4**2 + 5**2 == 41 and 9**2 - 2*20 == 41",
+     "opts": [
+      [
+       "41",
+       null
+      ],
+      [
+       "81",
+       "ALG-FACT9-SQID-MIDDLE"
+      ],
+      [
+       "61",
+       "ALG-FACT9-SQID-HALF"
+      ],
+      [
+       "121",
+       "ALG-FACT9-SQID-MIXUP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Is (a - b)^2 always equal to (b - a)^2?",
+     "hint": "Expand both, or try a = 5 and b = 2.",
+     "check": "all((a-b)**2 == (b-a)**2 == a*a - 2*a*b + b*b for a in range(-5, 6) for b in range(-5, 6))",
+     "opts": [
+      [
+       "No: one is a^2 - 2ab - b^2 and the other is b^2 - 2ab - a^2",
+       "ALG-FACT9-SQID-LASTSIGN"
+      ],
+      [
+       "Yes: both are equal to a^2 - 2ab + b^2",
+       null
+      ],
+      [
+       "No: one is a^2 - b^2 and the other is b^2 - a^2",
+       "ALG-FACT9-SQID-MIXUP"
+      ],
+      [
+       "Yes: both are equal to a^2 + b^2",
+       "ALG-FACT9-SQID-MIDDLE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Each side of a square garden of side x metres is made 3 m longer. The area grows by 51 square metres. What is x?",
+     "hint": "The growth in area is (x + 3)^2 - x^2.",
+     "check": "(7+3)**2 - 7**2 == 51",
+     "opts": [
+      [
+       "10",
+       "ALG-FACT9-SQID-LASTSIGN"
+      ],
+      [
+       "No value of x, because the area always grows by 9",
+       "ALG-FACT9-SQID-MIDDLE"
+      ],
+      [
+       "7",
+       null
+      ],
+      [
+       "14",
+       "ALG-FACT9-SQID-HALF"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "2.6b",
+   "seq": 18,
+   "facts_from": "pp. 52-54, 57",
+   "name": "Cube identities: (a+b)^3, (a-b)^3, a^3 +/- b^3",
+   "mistakes": [
+    {
+     "code": "ALG-FACT9-CUBE-NOMID",
+     "short": "CON",
+     "text": "Leaves out the middle terms: takes (a + b)^3 and a^3 + b^3 (or (a - b)^3 and a^3 - b^3) as the same thing"
+    },
+    {
+     "code": "ALG-FACT9-CUBE-THREE",
+     "short": "CE",
+     "text": "Forgets the 3 in the middle terms: writes ab(a + b) in place of 3ab(a + b)"
+    },
+    {
+     "code": "ALG-FACT9-CUBE-SIGN",
+     "short": "SE",
+     "text": "Gets a sign wrong in a cube identity: for example +ab in the factors of a^3 + b^3, or -3ab(a + b) in (a + b)^3"
+    },
+    {
+     "code": "ALG-FACT9-CUBE-DOUBLE",
+     "short": "CON",
+     "text": "Writes 2ab in place of ab in the second factor of a^3 + b^3 or a^3 - b^3, as if it were (a - b)^2 or (a + b)^2"
+    },
+    {
+     "code": "ALG-FACT9-CUBE-COEF",
+     "short": "CE",
+     "text": "Handles the number in front of the letter wrongly: does not cube it, or multiplies it by 3, or does not take its cube root when factorising"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which of these is equal to (a + b)^3?",
+     "hint": "Test with a = 1 and b = 1.",
+     "opts": [
+      [
+       "a^3 + b^3 + 3ab(a + b)",
+       null
+      ],
+      [
+       "a^3 + b^3",
+       "ALG-FACT9-CUBE-NOMID"
+      ],
+      [
+       "a^3 + b^3 - 3ab(a + b)",
+       "ALG-FACT9-CUBE-SIGN"
+      ],
+      [
+       "a^3 + b^3 + ab(a + b)",
+       "ALG-FACT9-CUBE-THREE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which of these is equal to a^3 + b^3?",
+     "hint": "Test with a = 2 and b = 1. The value must be 9.",
+     "opts": [
+      [
+       "(a + b)(a^2 - 2ab + b^2)",
+       "ALG-FACT9-CUBE-DOUBLE"
+      ],
+      [
+       "(a + b)(a^2 - ab + b^2)",
+       null
+      ],
+      [
+       "(a + b)^3",
+       "ALG-FACT9-CUBE-NOMID"
+      ],
+      [
+       "(a + b)(a^2 + ab + b^2)",
+       "ALG-FACT9-CUBE-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Expand (x + 2)^3.",
+     "hint": "The middle terms are 3 × x^2 × 2 and 3 × x × 4.",
+     "check": "all((x+2)**3 == x**3 + 6*x*x + 12*x + 8 for x in range(-9, 10))",
+     "opts": [
+      [
+       "x^3 + 8",
+       "ALG-FACT9-CUBE-NOMID"
+      ],
+      [
+       "x^3 + 6x^2 - 12x + 8",
+       "ALG-FACT9-CUBE-SIGN"
+      ],
+      [
+       "x^3 + 2x^2 + 4x + 8",
+       "ALG-FACT9-CUBE-THREE"
+      ],
+      [
+       "x^3 + 6x^2 + 12x + 8",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Factorise x^3 - 27.",
+     "hint": "27 is the cube of 3.",
+     "check": "all(x**3 - 27 == (x-3)*(x*x + 3*x + 9) for x in range(-9, 10))",
+     "opts": [
+      [
+       "(x - 3)^3",
+       "ALG-FACT9-CUBE-NOMID"
+      ],
+      [
+       "(x - 3)(x^2 - 3x + 9)",
+       "ALG-FACT9-CUBE-SIGN"
+      ],
+      [
+       "(x - 3)(x^2 + 6x + 9)",
+       "ALG-FACT9-CUBE-DOUBLE"
+      ],
+      [
+       "(x - 3)(x^2 + 3x + 9)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "(2a + b)^3 is expanded. Which term has a^3 in it?",
+     "hint": "The whole of 2a is cubed.",
+     "check": "2**3 == 8 and all((2*a)**3 == 8*a**3 for a in range(-9, 10))",
+     "opts": [
+      [
+       "2a^3",
+       "ALG-FACT9-CUBE-COEF"
+      ],
+      [
+       "8a^3",
+       null
+      ],
+      [
+       "6a^3",
+       "ALG-FACT9-CUBE-COEF"
+      ],
+      [
+       "4a^3",
+       "ALG-FACT9-CUBE-COEF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Expand (3p - 2)^3.",
+     "hint": "Use a = 3p and b = 2 in a^3 - 3a^2b + 3ab^2 - b^3.",
+     "check": "all((3*p-2)**3 == 27*p**3 - 54*p*p + 36*p - 8 for p in range(-9, 10))",
+     "opts": [
+      [
+       "27p^3 - 54p^2 - 36p - 8",
+       "ALG-FACT9-CUBE-SIGN"
+      ],
+      [
+       "3p^3 - 54p^2 + 36p - 8",
+       "ALG-FACT9-CUBE-COEF"
+      ],
+      [
+       "27p^3 - 18p^2 + 12p - 8",
+       "ALG-FACT9-CUBE-THREE"
+      ],
+      [
+       "27p^3 - 54p^2 + 36p - 8",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Factorise 8x^3 + 125.",
+     "hint": "Write it as (2x)^3 + 5^3.",
+     "check": "all(8*x**3 + 125 == (2*x+5)*(4*x*x - 10*x + 25) for x in range(-9, 10))",
+     "opts": [
+      [
+       "(8x + 5)(64x^2 - 40x + 25)",
+       "ALG-FACT9-CUBE-COEF"
+      ],
+      [
+       "(2x + 5)(4x^2 + 10x + 25)",
+       "ALG-FACT9-CUBE-SIGN"
+      ],
+      [
+       "(2x + 5)(4x^2 - 20x + 25)",
+       "ALG-FACT9-CUBE-DOUBLE"
+      ],
+      [
+       "(2x + 5)(4x^2 - 10x + 25)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Factorise 8x^3 + 12x^2y + 6xy^2 + y^3.",
+     "hint": "Which two terms are cubes?",
+     "check": "all((2*x+y)**3 == 8*x**3 + 12*x*x*y + 6*x*y*y + y**3 for x in range(-5, 6) for y in range(-5, 6))",
+     "opts": [
+      [
+       "(2x + y)(4x^2 - 2xy + y^2)",
+       "ALG-FACT9-CUBE-NOMID"
+      ],
+      [
+       "(2x - y)^3",
+       "ALG-FACT9-CUBE-SIGN"
+      ],
+      [
+       "(2x + y)^3",
+       null
+      ],
+      [
+       "(8x + y)^3",
+       "ALG-FACT9-CUBE-COEF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Priya thinks that (a - b)^3 = a^3 - b^3. With a = 2 and b = 1 she gets 1 on the left and 7 on the right. What must be subtracted from a^3 - b^3 to make it right for all a and b?",
+     "hint": "For a = 2 and b = 1, the part to subtract must be 6.",
+     "check": "(2-1)**3 == 2**3 - 1**3 - 3*2*1*(2-1) and all((a-b)**3 == a**3 - b**3 - 3*a*b*(a-b) for a in range(-5, 6) for b in range(-5, 6))",
+     "opts": [
+      [
+       "Nothing: only this one test fails",
+       "ALG-FACT9-CUBE-NOMID"
+      ],
+      [
+       "ab(a - b)",
+       "ALG-FACT9-CUBE-THREE"
+      ],
+      [
+       "3ab(a - b)",
+       null
+      ],
+      [
+       "3ab(a + b)",
+       "ALG-FACT9-CUBE-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "a + b = 5 and ab = 6. What is a^3 + b^3?",
+     "hint": "Start from (a + b)^3.",
+     "check": "2 + 3 == 5 and 2*3 == 6 and 2**3 + 3**3 == 35 and 5**3 - 3*6*5 == 35",
+     "opts": [
+      [
+       "35",
+       null
+      ],
+      [
+       "125",
+       "ALG-FACT9-CUBE-NOMID"
+      ],
+      [
+       "95",
+       "ALG-FACT9-CUBE-THREE"
+      ],
+      [
+       "215",
+       "ALG-FACT9-CUBE-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "x + y = 7, xy = 10 and x^2 + y^2 = 29. What is (x^3 + y^3) ÷ (x + y)?",
+     "hint": "Factorise x^3 + y^3. You do not need x and y.",
+     "check": "2 + 5 == 7 and 2*5 == 10 and 4 + 25 == 29 and (8 + 125)/7 == 19",
+     "opts": [
+      [
+       "19",
+       null
+      ],
+      [
+       "39",
+       "ALG-FACT9-CUBE-SIGN"
+      ],
+      [
+       "9",
+       "ALG-FACT9-CUBE-DOUBLE"
+      ],
+      [
+       "49",
+       "ALG-FACT9-CUBE-NOMID"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "When is (a + b)^3 equal to a^3 + b^3?",
+     "hint": "When does the middle part become 0?",
+     "check": "all(((a+b)**3 == a**3 + b**3) == (a == 0 or b == 0 or a + b == 0) for a in range(-6, 7) for b in range(-6, 7))",
+     "opts": [
+      [
+       "For all values of a and b",
+       "ALG-FACT9-CUBE-NOMID"
+      ],
+      [
+       "Only when a = 0, b = 0 or a - b = 0",
+       "ALG-FACT9-CUBE-SIGN"
+      ],
+      [
+       "Only when a = 0, b = 0 or a + b = 0",
+       null
+      ],
+      [
+       "For all positive a and b",
+       "ALG-FACT9-CUBE-NOMID"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "2.6c",
+   "seq": 19,
+   "facts_from": "pp. 54-57",
+   "name": "The identity a^3 + b^3 + c^3 - 3abc",
+   "mistakes": [
+    {
+     "code": "ALG-FACT9-ABC-DROP",
+     "short": "CON",
+     "text": "Leaves out the term 3abc: takes a^3 + b^3 + c^3 alone as the product of the two brackets, so 0 when a + b + c = 0"
+    },
+    {
+     "code": "ALG-FACT9-ABC-ONE",
+     "short": "CE",
+     "text": "Forgets the 3 and works with abc in place of 3abc"
+    },
+    {
+     "code": "ALG-FACT9-ABC-BRACKET",
+     "short": "SE",
+     "text": "Gets the second bracket wrong: writes the products ab, bc and ca with plus signs, with a 2, or not at all"
+    },
+    {
+     "code": "ALG-FACT9-ABC-NEG",
+     "short": "SE",
+     "text": "Loses the minus sign of a negative number in the identity: works with c in place of -c, or with 3 in place of -3"
+    },
+    {
+     "code": "ALG-FACT9-ABC-ALWAYS",
+     "short": "CON",
+     "text": "Uses a^3 + b^3 + c^3 = 3abc for any three numbers, without the condition a + b + c = 0"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "a^3 + b^3 + c^3 - 3abc = (a + b + c) × ( ? ). What is the second bracket?",
+     "hint": "Test with a = b = c = 1. Then the left side is 0.",
+     "opts": [
+      [
+       "a^2 + b^2 + c^2 - 2ab - 2bc - 2ca",
+       "ALG-FACT9-ABC-BRACKET"
+      ],
+      [
+       "a^2 + b^2 + c^2",
+       "ALG-FACT9-ABC-BRACKET"
+      ],
+      [
+       "a^2 + b^2 + c^2 + ab + bc + ca",
+       "ALG-FACT9-ABC-BRACKET"
+      ],
+      [
+       "a^2 + b^2 + c^2 - ab - bc - ca",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "If a + b + c = 0, what is a^3 + b^3 + c^3 equal to?",
+     "hint": "Put 0 for the first bracket in the identity.",
+     "opts": [
+      [
+       "0",
+       "ALG-FACT9-ABC-DROP"
+      ],
+      [
+       "abc",
+       "ALG-FACT9-ABC-ONE"
+      ],
+      [
+       "3abc",
+       null
+      ],
+      [
+       "-3abc",
+       "ALG-FACT9-ABC-NEG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "8 + (-5) + (-3) = 0. Use this to find 8^3 + (-5)^3 + (-3)^3.",
+     "hint": "Use 3abc. Count the minus signs.",
+     "check": "8**3 + (-5)**3 + (-3)**3 == 360 and 3*8*(-5)*(-3) == 360",
+     "opts": [
+      [
+       "360",
+       null
+      ],
+      [
+       "0",
+       "ALG-FACT9-ABC-DROP"
+      ],
+      [
+       "120",
+       "ALG-FACT9-ABC-ONE"
+      ],
+      [
+       "-360",
+       "ALG-FACT9-ABC-NEG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Multiply out (a + b + c)(a^2 + b^2 + c^2 - ab - bc - ca). What is the result?",
+     "hint": "Test with a = 1, b = 1 and c = 0.",
+     "opts": [
+      [
+       "a^3 + b^3 + c^3 - abc",
+       "ALG-FACT9-ABC-ONE"
+      ],
+      [
+       "0, whatever a, b and c are",
+       "ALG-FACT9-ABC-ALWAYS"
+      ],
+      [
+       "a^3 + b^3 + c^3",
+       "ALG-FACT9-ABC-DROP"
+      ],
+      [
+       "a^3 + b^3 + c^3 - 3abc",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "a, b and c are three different numbers. When can we write a^3 + b^3 + c^3 = 3abc?",
+     "hint": "Which bracket of the identity can then be 0?",
+     "opts": [
+      [
+       "For any a, b and c",
+       "ALG-FACT9-ABC-ALWAYS"
+      ],
+      [
+       "When a, b and c are all positive",
+       "ALG-FACT9-ABC-ALWAYS"
+      ],
+      [
+       "When a + b + c = 0",
+       null
+      ],
+      [
+       "When none of them is 0",
+       "ALG-FACT9-ABC-ALWAYS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "One factor of x^3 + 8y^3 + 27z^3 - 18xyz is x + 2y + 3z. What is the other factor?",
+     "hint": "Use a = x, b = 2y and c = 3z.",
+     "check": "all(x**3 + 8*y**3 + 27*z**3 - 18*x*y*z == (x+2*y+3*z)*(x*x + 4*y*y + 9*z*z - 2*x*y - 6*y*z - 3*z*x) for x in range(-3, 4) for y in range(-3, 4) for z in range(-3, 4))",
+     "opts": [
+      [
+       "x^2 + 4y^2 + 9z^2",
+       "ALG-FACT9-ABC-BRACKET"
+      ],
+      [
+       "x^2 + 4y^2 + 9z^2 - 2xy - 6yz - 3zx",
+       null
+      ],
+      [
+       "x^2 + 4y^2 + 9z^2 - 4xy - 12yz - 6zx",
+       "ALG-FACT9-ABC-BRACKET"
+      ],
+      [
+       "x^2 + 4y^2 + 9z^2 + 2xy + 6yz + 3zx",
+       "ALG-FACT9-ABC-BRACKET"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which of these has a + b - c as a factor?",
+     "hint": "Put -c in place of c in the identity.",
+     "check": "all(a**3 + b**3 - (a+b)**3 + 3*a*b*(a+b) == 0 for a in range(-5, 6) for b in range(-5, 6)) and 1 + 1 - 8 - 6 != 0 and 1 + 1 - 8 != 0 and 1 + 1 - 8 + 2 != 0",
+     "opts": [
+      [
+       "a^3 + b^3 - c^3 + 3abc",
+       null
+      ],
+      [
+       "a^3 + b^3 - c^3 + abc",
+       "ALG-FACT9-ABC-ONE"
+      ],
+      [
+       "a^3 + b^3 - c^3 - 3abc",
+       "ALG-FACT9-ABC-NEG"
+      ],
+      [
+       "a^3 + b^3 - c^3",
+       "ALG-FACT9-ABC-DROP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is (x - y)^3 + (y - z)^3 + (z - x)^3 equal to?",
+     "hint": "Add the three brackets first.",
+     "check": "all((x-y)**3 + (y-z)**3 + (z-x)**3 == 3*(x-y)*(y-z)*(z-x) for x in range(-4, 5) for y in range(-4, 5) for z in range(-4, 5))",
+     "opts": [
+      [
+       "3(x - y)(y - z)(z - x)",
+       null
+      ],
+      [
+       "0",
+       "ALG-FACT9-ABC-DROP"
+      ],
+      [
+       "3(x + y)(y + z)(z + x)",
+       "ALG-FACT9-ABC-NEG"
+      ],
+      [
+       "(x - y)(y - z)(z - x)",
+       "ALG-FACT9-ABC-ONE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "For three numbers, a + b + c = 7, abc = 8 and a^2 + b^2 + c^2 - ab - bc - ca = 7. What is a^3 + b^3 + c^3?",
+     "hint": "Multiply the two brackets, and then bring 3abc to the other side.",
+     "check": "1 + 2 + 4 == 7 and 1*2*4 == 8 and 21 - 14 == 7 and 1 + 8 + 64 == 73 and 7*7 + 3*8 == 73",
+     "opts": [
+      [
+       "49",
+       "ALG-FACT9-ABC-DROP"
+      ],
+      [
+       "57",
+       "ALG-FACT9-ABC-ONE"
+      ],
+      [
+       "24",
+       "ALG-FACT9-ABC-ALWAYS"
+      ],
+      [
+       "73",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "a + b + c = 9, ab + bc + ca = 26 and a^2 + b^2 + c^2 = 29. What is a^3 + b^3 + c^3 - 3abc?",
+     "hint": "Work out each bracket of the identity.",
+     "check": "2 + 3 + 4 == 9 and 6 + 12 + 8 == 26 and 4 + 9 + 16 == 29 and 8 + 27 + 64 - 3*24 == 27 and 9*(29-26) == 27",
+     "opts": [
+      [
+       "495",
+       "ALG-FACT9-ABC-BRACKET"
+      ],
+      [
+       "27",
+       null
+      ],
+      [
+       "261",
+       "ALG-FACT9-ABC-BRACKET"
+      ],
+      [
+       "0",
+       "ALG-FACT9-ABC-ALWAYS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "To find 5^3 + (-2)^3 + (-1)^3, Teja writes 3 × 5 × (-2) × (-1) = 30. What do you say about his method?",
+     "hint": "Add 5, -2 and -1.",
+     "check": "5 - 2 - 1 == 2 and 5**3 + (-2)**3 + (-1)**3 == 116",
+     "opts": [
+      [
+       "It is correct: it works for any three numbers",
+       "ALG-FACT9-ABC-ALWAYS"
+      ],
+      [
+       "It fails: 5, -2 and -1 add up to 2, not 0",
+       null
+      ],
+      [
+       "A minus sign is lost: the answer is -30",
+       "ALG-FACT9-ABC-NEG"
+      ],
+      [
+       "The 3 must go: the answer is 5 × (-2) × (-1) = 10",
+       "ALG-FACT9-ABC-ONE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "a + b + c = 0, and none of a, b, c is 0. What is a^2/(bc) + b^2/(ca) + c^2/(ab)?",
+     "hint": "Make the denominators the same: use abc.",
+     "check": "isclose(1/(2*(-3)) + 4/((-3)*1) + 9/(1*2), 3) and isclose(4/(3*(-5)) + 9/((-5)*2) + 25/(2*3), 3)",
+     "opts": [
+      [
+       "0",
+       "ALG-FACT9-ABC-DROP"
+      ],
+      [
+       "1",
+       "ALG-FACT9-ABC-ONE"
+      ],
+      [
+       "-3",
+       "ALG-FACT9-ABC-NEG"
+      ],
+      [
+       "3",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "2.6d",
+   "seq": 20,
+   "facts_from": "pp. 49-57",
+   "name": "Use identities to factorise and evaluate",
+   "mistakes": [
+    {
+     "code": "ALG-FACT9-USE-MID",
+     "short": "CON",
+     "text": "Treats (a + b)^2 as a^2 + b^2, (a - b)^2 as a^2 - b^2, or (a + b)^3 as a^3 + b^3, and so leaves out or does not expect the middle terms"
+    },
+    {
+     "code": "ALG-FACT9-USE-SIGN",
+     "short": "SE",
+     "text": "Goes wrong with the signs of an identity: adds what should be subtracted, or gives both brackets the same sign"
+    },
+    {
+     "code": "ALG-FACT9-USE-HALF",
+     "short": "CE",
+     "text": "Forgets the 2 or the 3 in the middle terms: uses ab for 2ab, or a^2b for 3a^2b"
+    },
+    {
+     "code": "ALG-FACT9-USE-COMMON",
+     "short": "STEP",
+     "text": "Takes out a common factor, but leaves it out of the final answer"
+    },
+    {
+     "code": "ALG-FACT9-USE-ROOT",
+     "short": "CE",
+     "text": "Does not square a number that must be squared, or does not take its square root when factorising: uses 49x in place of 7x, or 4 in place of 4^2"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Use (a + b)(a - b) to find 104 × 96.",
+     "hint": "104 = 100 + 4 and 96 = 100 - 4.",
+     "check": "104*96 == 9984 and 100**2 - 4**2 == 9984",
+     "opts": [
+      [
+       "9984",
+       null
+      ],
+      [
+       "10016",
+       "ALG-FACT9-USE-SIGN"
+      ],
+      [
+       "9996",
+       "ALG-FACT9-USE-ROOT"
+      ],
+      [
+       "9216",
+       "ALG-FACT9-USE-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Use an identity to find 103^2.",
+     "hint": "103 = 100 + 3.",
+     "check": "103**2 == 10609",
+     "opts": [
+      [
+       "10609",
+       null
+      ],
+      [
+       "10009",
+       "ALG-FACT9-USE-MID"
+      ],
+      [
+       "10309",
+       "ALG-FACT9-USE-HALF"
+      ],
+      [
+       "9409",
+       "ALG-FACT9-USE-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Factorise 49x^2 - 16.",
+     "hint": "Both terms are squares.",
+     "check": "all(49*x*x - 16 == (7*x+4)*(7*x-4) for x in range(-9, 10))",
+     "opts": [
+      [
+       "(7x + 16)(7x - 16)",
+       "ALG-FACT9-USE-ROOT"
+      ],
+      [
+       "(7x + 4)(7x - 4)",
+       null
+      ],
+      [
+       "(49x + 16)(49x - 16)",
+       "ALG-FACT9-USE-ROOT"
+      ],
+      [
+       "(7x + 4)(7x + 4)",
+       "ALG-FACT9-USE-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Factorise 2x^2 - 18.",
+     "hint": "Take out the common factor first.",
+     "check": "all(2*x*x - 18 == 2*(x+3)*(x-3) for x in range(-9, 10))",
+     "opts": [
+      [
+       "(x + 3)(x - 3)",
+       "ALG-FACT9-USE-COMMON"
+      ],
+      [
+       "2(x + 3)(x - 3)",
+       null
+      ],
+      [
+       "2(x + 9)(x - 9)",
+       "ALG-FACT9-USE-ROOT"
+      ],
+      [
+       "2(x + 3)(x + 3)",
+       "ALG-FACT9-USE-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Use an identity to find 98^2.",
+     "hint": "98 = 100 - 2.",
+     "check": "98**2 == 9604",
+     "opts": [
+      [
+       "9604",
+       null
+      ],
+      [
+       "9996",
+       "ALG-FACT9-USE-MID"
+      ],
+      [
+       "9804",
+       "ALG-FACT9-USE-HALF"
+      ],
+      [
+       "10404",
+       "ALG-FACT9-USE-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Use an identity to find 101^3.",
+     "hint": "101 = 100 + 1.",
+     "check": "101**3 == 1030301",
+     "opts": [
+      [
+       "1000001",
+       "ALG-FACT9-USE-MID"
+      ],
+      [
+       "1010101",
+       "ALG-FACT9-USE-HALF"
+      ],
+      [
+       "969701",
+       "ALG-FACT9-USE-SIGN"
+      ],
+      [
+       "1030301",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Factorise 3p^2 - 24p + 48.",
+     "hint": "Take out 3 first.",
+     "check": "all(3*p*p - 24*p + 48 == 3*(p-4)**2 for p in range(-9, 10))",
+     "opts": [
+      [
+       "3(p + 4)^2",
+       "ALG-FACT9-USE-SIGN"
+      ],
+      [
+       "(p - 4)^2",
+       "ALG-FACT9-USE-COMMON"
+      ],
+      [
+       "3(p - 4)^2",
+       null
+      ],
+      [
+       "3(p - 16)^2",
+       "ALG-FACT9-USE-ROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which of these gives the exact value of 50.5 × 49.5?",
+     "hint": "Write both numbers using 50.",
+     "check": "50.5*49.5 == 50**2 - 0.5**2",
+     "opts": [
+      [
+       "(50 + 0.5)^2",
+       "ALG-FACT9-USE-SIGN"
+      ],
+      [
+       "50^2 - (0.5)^2",
+       null
+      ],
+      [
+       "50^2 - 0.5",
+       "ALG-FACT9-USE-ROOT"
+      ],
+      [
+       "50^2 + (0.5)^2",
+       "ALG-FACT9-USE-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find 65^2 - 35^2 without squaring the numbers.",
+     "hint": "Use the sum and the difference of 65 and 35.",
+     "check": "65**2 - 35**2 == 3000 and (65+35)*(65-35) == 3000",
+     "opts": [
+      [
+       "900",
+       "ALG-FACT9-USE-MID"
+      ],
+      [
+       "3000",
+       null
+      ],
+      [
+       "10000",
+       "ALG-FACT9-USE-SIGN"
+      ],
+      [
+       "30",
+       "ALG-FACT9-USE-ROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Factorise x^4 - 16 as far as you can.",
+     "hint": "x^4 is the square of x^2. Look again after the first step.",
+     "check": "all(x**4 - 16 == (x*x+4)*(x+2)*(x-2) for x in range(-9, 10))",
+     "opts": [
+      [
+       "(x^2 + 4)(x + 2)(x - 2)",
+       null
+      ],
+      [
+       "(x + 2)(x - 2)(x + 2)(x - 2)",
+       "ALG-FACT9-USE-SIGN"
+      ],
+      [
+       "(x - 2)^4",
+       "ALG-FACT9-USE-MID"
+      ],
+      [
+       "(x^2 + 16)(x + 4)(x - 4)",
+       "ALG-FACT9-USE-ROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Use 102 = 100 + 2 and 98 = 100 - 2 to find 102^3 - 98^3.",
+     "hint": "Expand both cubes with a = 100 and b = 2. Which terms cancel?",
+     "check": "102**3 - 98**3 == 120016 and 2*(3*100**2*2 + 2**3) == 120016",
+     "opts": [
+      [
+       "120016",
+       null
+      ],
+      [
+       "16",
+       "ALG-FACT9-USE-MID"
+      ],
+      [
+       "40016",
+       "ALG-FACT9-USE-HALF"
+      ],
+      [
+       "2002400",
+       "ALG-FACT9-USE-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The area of a square hall is 9x^2 + 30x + 25 square metres. What is its perimeter when x = 5?",
+     "hint": "Find the side as an expression in x first.",
+     "check": "all(9*x*x + 30*x + 25 == (3*x+5)**2 for x in range(-9, 10)) and 4*(3*5+5) == 80",
+     "opts": [
+      [
+       "280 m",
+       "ALG-FACT9-USE-ROOT"
+      ],
+      [
+       "80 m",
+       null
+      ],
+      [
+       "40 m",
+       "ALG-FACT9-USE-SIGN"
+      ],
+      [
+       "It cannot be a square, as 30x is extra",
+       "ALG-FACT9-USE-MID"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1339 @@
+{
+ "class": 9,
+ "subject": "Mathematics",
+ "chapter_no": 6,
+ "chapter_name": "Linear Equations in Two variables",
+ "source": "SCERT Telangana, Mathematics Class IX, English medium, 2025-26 edition, Chapter 6 Linear Equations in Two Variables, pp. 124-139 (sections 6.1 to 6.4, Examples 1 to 11, Exercises 6.1 to 6.3), Example 13 on pp. 141-142 and the summary on p. 147",
+ "block": "A - forming the equation, standard form, solutions, graph",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "6.1",
+   "seq": 1,
+   "facts_from": "pp. 124-129",
+   "name": "Forming a linear equation in two variables",
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ9-FORM-SWAP",
+     "short": "CON",
+     "text": "Puts a number with the wrong letter: writes y = 4x for \"x is 4 times y\", or swaps the two counts or prices, instead of trying easy numbers to see which letter needs it"
+    },
+    {
+     "code": "ALG-LINEQ9-FORM-OP",
+     "short": "CON",
+     "text": "Picks the wrong operation: adds for \"times\" or for so many items at one price, or adds where the story takes away, instead of matching each word with its operation"
+    },
+    {
+     "code": "ALG-LINEQ9-FORM-LEAVE",
+     "short": "CE",
+     "text": "Leaves out a part of the story, such as how many items were bought, a \"times\" or an extra amount, instead of using every number that is given"
+    },
+    {
+     "code": "ALG-LINEQ9-FORM-DIG",
+     "short": "CON",
+     "text": "Forgets place value in a two-digit number: adds the digits or writes the two letters side by side, instead of 10 × tens digit + units digit"
+    },
+    {
+     "code": "ALG-LINEQ9-FORM-LIN",
+     "short": "CON",
+     "text": "Calls any equation with two letters linear, even when the letters are multiplied together or squared, instead of checking that each is alone with power 1"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "3 notebooks and 5 pens cost ₹190 in all. A notebook costs ₹x and a pen costs ₹y. Which equation is correct?",
+     "hint": "Write the cost of 3 notebooks first.",
+     "check": "3*30 + 5*20 == 190 and 5*30 + 3*20 != 190 and 30 + 20 != 190",
+     "opts": [
+      [
+       "x + y = 190",
+       "ALG-LINEQ9-FORM-LEAVE"
+      ],
+      [
+       "(x + 3) + (y + 5) = 190",
+       "ALG-LINEQ9-FORM-OP"
+      ],
+      [
+       "3x + 5y = 190",
+       null
+      ],
+      [
+       "5x + 3y = 190",
+       "ALG-LINEQ9-FORM-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A mango costs 3 times as much as a banana. A mango costs ₹x and a banana costs ₹y. Which equation is correct?",
+     "hint": "Try a banana that costs ₹5.",
+     "check": "15 == 3*5 and 5 != 3*15 and 15 != 5 + 3",
+     "opts": [
+      [
+       "x = y + 3",
+       "ALG-LINEQ9-FORM-OP"
+      ],
+      [
+       "x = y",
+       "ALG-LINEQ9-FORM-LEAVE"
+      ],
+      [
+       "y = 3x",
+       "ALG-LINEQ9-FORM-SWAP"
+      ],
+      [
+       "x = 3y",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is a linear equation in two variables?",
+     "hint": "Look at the power of each letter, and see if letters are multiplied together.",
+     "opts": [
+      [
+       "p + q^2 = 50",
+       "ALG-LINEQ9-FORM-LIN"
+      ],
+      [
+       "pq + 3 = 50",
+       "ALG-LINEQ9-FORM-LIN"
+      ],
+      [
+       "p + 3q = 50",
+       null
+      ],
+      [
+       "p^2 + 3q = 50",
+       "ALG-LINEQ9-FORM-LIN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In 5x + 3y = 90, x is the price of one notebook and y is the price of one pen. What does 5x stand for?",
+     "hint": "5x means 5 × x.",
+     "opts": [
+      [
+       "The cost of 1 notebook",
+       "ALG-LINEQ9-FORM-LEAVE"
+      ],
+      [
+       "The cost of 5 pens",
+       "ALG-LINEQ9-FORM-SWAP"
+      ],
+      [
+       "₹5 more than the cost of 1 notebook",
+       "ALG-LINEQ9-FORM-OP"
+      ],
+      [
+       "The cost of 5 notebooks",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The tens digit of a two-digit number is y and its units digit is x. Which expression gives the number?",
+     "hint": "In 47 the 4 is worth 40.",
+     "check": "10*4 + 7 == 47 and 4 + 7 != 47 and 10*7 + 4 != 47",
+     "opts": [
+      [
+       "10y + x",
+       null
+      ],
+      [
+       "yx",
+       "ALG-LINEQ9-FORM-DIG"
+      ],
+      [
+       "y + x",
+       "ALG-LINEQ9-FORM-DIG"
+      ],
+      [
+       "10x + y",
+       "ALG-LINEQ9-FORM-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Which story fits the equation 2x + 15y = 100?",
+     "hint": "What do 2x and 15y mean, one at a time?",
+     "opts": [
+      [
+       "x pencils at ₹15 each and y pens at ₹2 each cost ₹100 in all",
+       "ALG-LINEQ9-FORM-SWAP"
+      ],
+      [
+       "x pencils at ₹2 each and y pens at ₹15 each cost ₹100 in all",
+       null
+      ],
+      [
+       "One pencil at ₹x and one pen at ₹y cost ₹100 in all",
+       "ALG-LINEQ9-FORM-LEAVE"
+      ],
+      [
+       "A ₹x pencil goes up by ₹2, a ₹y pen goes up by ₹15, and the two now cost ₹100",
+       "ALG-LINEQ9-FORM-OP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A ball pen costs ₹x and a fountain pen costs ₹y. The ball pen costs ₹5 less than half the cost of the fountain pen. Which equation is correct?",
+     "hint": "Take a fountain pen of ₹40 and find the cost of the ball pen.",
+     "check": "40/2 - 5 == 15 and 15/2 - 5 != 40 and 40 - 5 != 15 and 40 - 2 - 5 != 15",
+     "opts": [
+      [
+       "x = y − 5",
+       "ALG-LINEQ9-FORM-LEAVE"
+      ],
+      [
+       "x = y/2 − 5",
+       null
+      ],
+      [
+       "x = y − 2 − 5",
+       "ALG-LINEQ9-FORM-OP"
+      ],
+      [
+       "y = x/2 − 5",
+       "ALG-LINEQ9-FORM-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A two-digit number has units digit x and tens digit y. The sum of the number and the number with its digits reversed is 121. Which equation shows this?",
+     "hint": "Write both numbers with place value, and then add.",
+     "check": "all(((10*y + x) + (10*x + y) == 121) == (11*x + 11*y == 121) for x in range(1, 10) for y in range(1, 10)) and 47 + 74 == 121",
+     "opts": [
+      [
+       "10y + x = 121",
+       "ALG-LINEQ9-FORM-LEAVE"
+      ],
+      [
+       "2x + 2y = 121",
+       "ALG-LINEQ9-FORM-DIG"
+      ],
+      [
+       "11x + 11y = 121",
+       null
+      ],
+      [
+       "yx + xy = 121",
+       "ALG-LINEQ9-FORM-DIG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Which story gives a linear equation in two variables?",
+     "hint": "Write the equation for each story and look for squares and products.",
+     "opts": [
+      [
+       "The areas of two squares with sides x cm and y cm add up to 40 sq cm",
+       "ALG-LINEQ9-FORM-LIN"
+      ],
+      [
+       "The area of a rectangle x cm long and y cm broad is 40 sq cm",
+       "ALG-LINEQ9-FORM-LIN"
+      ],
+      [
+       "The perimeter of a rectangle x cm long and y cm broad is 40 cm",
+       null
+      ],
+      [
+       "The area of a square with side x cm is y sq cm",
+       "ALG-LINEQ9-FORM-LIN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A two-digit number is 27 more than the number with its digits reversed. The units digit is x and the tens digit is y. Which equation is correct?",
+     "hint": "Subtract the two numbers and divide every term by 9.",
+     "check": "all(((10*y + x) - (10*x + y) == 27) == (y - x == 3) for x in range(1, 10) for y in range(1, 10))",
+     "opts": [
+      [
+       "y − x = 0",
+       "ALG-LINEQ9-FORM-LEAVE"
+      ],
+      [
+       "x − y = 3",
+       "ALG-LINEQ9-FORM-SWAP"
+      ],
+      [
+       "x + y = 3",
+       "ALG-LINEQ9-FORM-OP"
+      ],
+      [
+       "y − x = 3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Anil says, \"xy = 6 is a linear equation in two variables.\" What is the best reply?",
+     "hint": "Some solutions are (1, 6), (2, 3) and (3, 2). Does y go down by the same step each time?",
+     "check": "1*6 == 2*3 == 3*2 == 6 and 6 - 3 != 3 - 2",
+     "opts": [
+      [
+       "He is right, because xy means x + y, so the letters are only added",
+       "ALG-LINEQ9-FORM-OP"
+      ],
+      [
+       "He is right, because no letter in it has a square on it",
+       "ALG-LINEQ9-FORM-LIN"
+      ],
+      [
+       "He is right, because the equation has two different letters",
+       "ALG-LINEQ9-FORM-LIN"
+      ],
+      [
+       "He is wrong, because x and y are multiplied together",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Hari is 4 times as old as his sister. His age is x years and his sister's age is y years. Gita writes y = 4x. What is the best reply?",
+     "hint": "Test the equation with a sister who is 3 years old.",
+     "check": "12 == 4*3 and 3 != 4*12 and 12 != 3 + 4",
+     "opts": [
+      [
+       "She is wrong, as the 4 must go with y: x = 4y",
+       null
+      ],
+      [
+       "She is right, as Hari is the older one and so the 4 goes with x",
+       "ALG-LINEQ9-FORM-SWAP"
+      ],
+      [
+       "She is wrong, as 4 has to be added: x = y + 4",
+       "ALG-LINEQ9-FORM-OP"
+      ],
+      [
+       "She is right, as y = 4x and x = 4y say the same thing",
+       "ALG-LINEQ9-FORM-SWAP"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.2",
+   "seq": 2,
+   "facts_from": "pp. 125-129",
+   "name": "Standard form ax + by + c = 0",
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ9-STD-SIGN",
+     "short": "SE",
+     "text": "Takes a term to the other side of the equals sign without changing its sign, instead of changing + to − and − to +"
+    },
+    {
+     "code": "ALG-LINEQ9-STD-DROP",
+     "short": "SE",
+     "text": "Leaves out the minus sign when reading a, b or c, or thinks they can only be positive, instead of reading −5y as b = −5"
+    },
+    {
+     "code": "ALG-LINEQ9-STD-ZERO",
+     "short": "CON",
+     "text": "Goes wrong when x or y is missing: gives it the coefficient 1, or says the form is not possible, instead of using the coefficient 0"
+    },
+    {
+     "code": "ALG-LINEQ9-STD-ORDER",
+     "short": "CON",
+     "text": "Mixes up which number is a, which is b and which is c, for example by going in the order they are written, instead of taking a with x, b with y and c alone"
+    },
+    {
+     "code": "ALG-LINEQ9-STD-HIDE",
+     "short": "CON",
+     "text": "Misreads a coefficient that is not a plain number in front: says 0 for the 1 in x or y, says 2 for the 1/2 in x/2, or thinks a fraction cannot be a coefficient"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In the general form ax + by + c = 0, what can a, b and c be?",
+     "hint": "Think of equations such as y − 2 = 0.",
+     "opts": [
+      [
+       "Any real numbers, but none of the three is ever 0",
+       "ALG-LINEQ9-STD-ZERO"
+      ],
+      [
+       "Any real numbers, but a and b are not both 0",
+       null
+      ],
+      [
+       "Any real numbers, but none of the three is ever negative",
+       "ALG-LINEQ9-STD-DROP"
+      ],
+      [
+       "Any real numbers, but none of the three is ever a fraction",
+       "ALG-LINEQ9-STD-HIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Write 5x = 3y + 8 in the form ax + by + c = 0.",
+     "hint": "Bring both terms from the right side to the left side.",
+     "check": "all((5*x == 3*y + 8) == (5*x - 3*y - 8 == 0) for x in range(-9, 10) for y in range(-9, 10)) and 5*4 == 3*4 + 8",
+     "opts": [
+      [
+       "5x + 3y + 8 = 0",
+       "ALG-LINEQ9-STD-SIGN"
+      ],
+      [
+       "5x − 3y + 8 = 0",
+       "ALG-LINEQ9-STD-SIGN"
+      ],
+      [
+       "5x − 3y − 8 = 0",
+       null
+      ],
+      [
+       "5x + 3y − 8 = 0",
+       "ALG-LINEQ9-STD-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the value of b in 4x − 7y + 2 = 0?",
+     "hint": "b goes with y.",
+     "check": "(4*0 - 7*1 + 2) - (4*0 - 7*0 + 2) == -7",
+     "opts": [
+      [
+       "−7",
+       null
+      ],
+      [
+       "4",
+       "ALG-LINEQ9-STD-ORDER"
+      ],
+      [
+       "7",
+       "ALG-LINEQ9-STD-DROP"
+      ],
+      [
+       "2",
+       "ALG-LINEQ9-STD-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which equation is y = 2 written in the form ax + by + c = 0?",
+     "hint": "There is no x, so how many x are there?",
+     "check": "all((0*x + 1*y - 2 == 0) == (y == 2) for x in range(-5, 6) for y in range(-5, 6))",
+     "opts": [
+      [
+       "1x + 1y − 2 = 0",
+       "ALG-LINEQ9-STD-ZERO"
+      ],
+      [
+       "0x + 1y + 2 = 0",
+       "ALG-LINEQ9-STD-SIGN"
+      ],
+      [
+       "0x + 0y − 2 = 0",
+       "ALG-LINEQ9-STD-HIDE"
+      ],
+      [
+       "0x + 1y − 2 = 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is the coefficient of x in x + 6y − 4 = 0?",
+     "hint": "How many times is x taken?",
+     "opts": [
+      [
+       "6",
+       "ALG-LINEQ9-STD-ORDER"
+      ],
+      [
+       "1",
+       null
+      ],
+      [
+       "−4",
+       "ALG-LINEQ9-STD-ORDER"
+      ],
+      [
+       "0",
+       "ALG-LINEQ9-STD-HIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What are a, b and c in −5y + 9x − 10 = 0?",
+     "hint": "First find the number that goes with x.",
+     "check": "(-5*0 + 9*1 - 10) - (-10) == 9 and (-5*1 + 9*0 - 10) - (-10) == -5 and -5*0 + 9*0 - 10 == -10",
+     "opts": [
+      [
+       "a = 9, b = −5, c = −10",
+       null
+      ],
+      [
+       "a = 9, b = 5, c = 10",
+       "ALG-LINEQ9-STD-DROP"
+      ],
+      [
+       "a = 9, b = −5, c = 10",
+       "ALG-LINEQ9-STD-DROP"
+      ],
+      [
+       "a = −5, b = 9, c = −10",
+       "ALG-LINEQ9-STD-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What are a and b in x/2 − y/3 + 5 = 0?",
+     "hint": "x/2 is the same as (1/2) × x.",
+     "check": "isclose((1/2 - 0 + 5) - 5, 1/2) and isclose((0 - 1/3 + 5) - 5, -1/3)",
+     "opts": [
+      [
+       "a = −1/3, b = 1/2",
+       "ALG-LINEQ9-STD-ORDER"
+      ],
+      [
+       "a = 1/2, b = 1/3",
+       "ALG-LINEQ9-STD-DROP"
+      ],
+      [
+       "a = 2, b = −3",
+       "ALG-LINEQ9-STD-HIDE"
+      ],
+      [
+       "a = 1/2, b = −1/3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The equation 2x − 3 = 0 is treated as an equation in two variables, ax + by + c = 0. What are a, b and c?",
+     "hint": "Which letter is missing?",
+     "check": "all((2*x + 0*y - 3 == 0) == (2*x == 3) for x in (0, 1, 1.5, 2) for y in range(-5, 6)) and 2*1.5 == 3",
+     "opts": [
+      [
+       "a = 2, b = 1, c = −3",
+       "ALG-LINEQ9-STD-ZERO"
+      ],
+      [
+       "They cannot be given, as there is no y",
+       "ALG-LINEQ9-STD-ZERO"
+      ],
+      [
+       "a = 2, b = 0, c = −3",
+       null
+      ],
+      [
+       "a = 2, b = −3, c = 0",
+       "ALG-LINEQ9-STD-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Sunil changes 8x = 20 − 3y into 8x − 3y − 20 = 0. What is wrong?",
+     "hint": "Test both equations with x = 1 and y = 4.",
+     "check": "8*1 == 20 - 3*4 and 8*1 + 3*4 - 20 == 0 and 8*1 - 3*4 - 20 != 0",
+     "opts": [
+      [
+       "The −3y should have become +3y",
+       null
+      ],
+      [
+       "Nothing, as a term keeps its sign when it moves",
+       "ALG-LINEQ9-STD-SIGN"
+      ],
+      [
+       "The −20 should have stayed as +20",
+       "ALG-LINEQ9-STD-SIGN"
+      ],
+      [
+       "The 20 should come before the 3y, as it was written first",
+       "ALG-LINEQ9-STD-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In the equation 3x + ky − 8 = 0, the value of b is 5 more than the value of c. What is k?",
+     "hint": "Write down c with its sign.",
+     "check": "-8 + 5 == -3",
+     "opts": [
+      [
+       "−3",
+       null
+      ],
+      [
+       "8",
+       "ALG-LINEQ9-STD-ORDER"
+      ],
+      [
+       "13",
+       "ALG-LINEQ9-STD-DROP"
+      ],
+      [
+       "3",
+       "ALG-LINEQ9-STD-DROP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Two students rewrite x/4 = y + 2. Asha gets x − 4y − 8 = 0. Bala gets x/4 − y − 2 = 0. Who is right?",
+     "hint": "Try x = 12 and y = 1 in each equation.",
+     "check": "all((x/4 == y + 2) == (x - 4*y - 8 == 0) == (x/4 - y - 2 == 0) for x in range(-20, 21) for y in range(-9, 10)) and 12/4 == 1 + 2",
+     "opts": [
+      [
+       "Neither, as y and 2 keep their plus signs when they move",
+       "ALG-LINEQ9-STD-SIGN"
+      ],
+      [
+       "Only Asha, as a coefficient cannot be a fraction such as 1/4",
+       "ALG-LINEQ9-STD-HIDE"
+      ],
+      [
+       "Neither, as a, b and c can never be negative",
+       "ALG-LINEQ9-STD-DROP"
+      ],
+      [
+       "Both, as Asha only multiplied every term by 4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "An equation ax + by + c = 0 has a = 0, b = 4 and c = −12. Which simpler equation says the same thing?",
+     "hint": "Put the three values in their places first.",
+     "check": "all((0*x + 4*y - 12 == 0) == (y == 3) for x in range(-9, 10) for y in range(-9, 10))",
+     "opts": [
+      [
+       "y = 3",
+       null
+      ],
+      [
+       "x + 4y = 12",
+       "ALG-LINEQ9-STD-ZERO"
+      ],
+      [
+       "y = 1/3",
+       "ALG-LINEQ9-STD-ORDER"
+      ],
+      [
+       "x = 3",
+       "ALG-LINEQ9-STD-ORDER"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.3",
+   "seq": 3,
+   "facts_from": "pp. 129-133",
+   "name": "Solutions of a linear equation",
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ9-SOL-PAIR",
+     "short": "NOT",
+     "text": "Puts the two numbers of a pair in the wrong places, taking the first for y and the second for x, instead of reading (3, 2) as x = 3 and y = 2"
+    },
+    {
+     "code": "ALG-LINEQ9-SOL-ALONE",
+     "short": "CON",
+     "text": "Takes one number, such as x = 3, as a full solution, instead of a pair with one value for x and one for y"
+    },
+    {
+     "code": "ALG-LINEQ9-SOL-COUNT",
+     "short": "CON",
+     "text": "Thinks an equation in two variables has only one solution or a small fixed number of them, instead of as many as we like"
+    },
+    {
+     "code": "ALG-LINEQ9-SOL-ADD",
+     "short": "CON",
+     "text": "Adds the coefficient to the value, so that 3x becomes 3 + 2 when x = 2, instead of multiplying to get 6"
+    },
+    {
+     "code": "ALG-LINEQ9-SOL-NEG",
+     "short": "SE",
+     "text": "Loses a minus sign while putting values in or while taking a number across, instead of keeping the sign with its number"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "How many solutions does the equation 3x − 2y = 5 have?",
+     "hint": "Choose any x you like. Can you always find a y?",
+     "opts": [
+      [
+       "Three, as there are three numbers",
+       "ALG-LINEQ9-SOL-COUNT"
+      ],
+      [
+       "As many as we like",
+       null
+      ],
+      [
+       "Two, as there are two letters",
+       "ALG-LINEQ9-SOL-COUNT"
+      ],
+      [
+       "Only one",
+       "ALG-LINEQ9-SOL-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which pair (x, y) is a solution of x + 3y = 9?",
+     "hint": "Put the first number for x and the second for y.",
+     "check": "3 + 3*2 == 9 and 2 + 3*3 != 9 and 4 + 3*2 != 9 and 3 + 3*(-2) != 9",
+     "opts": [
+      [
+       "(3, 2)",
+       null
+      ],
+      [
+       "(3, −2)",
+       "ALG-LINEQ9-SOL-NEG"
+      ],
+      [
+       "(2, 3)",
+       "ALG-LINEQ9-SOL-PAIR"
+      ],
+      [
+       "(4, 2)",
+       "ALG-LINEQ9-SOL-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In 3x + y = 10, x is 2. What is y?",
+     "hint": "3x means 3 × x.",
+     "check": "10 - 3*2 == 4",
+     "opts": [
+      [
+       "5",
+       "ALG-LINEQ9-SOL-ADD"
+      ],
+      [
+       "16",
+       "ALG-LINEQ9-SOL-NEG"
+      ],
+      [
+       "8/3",
+       "ALG-LINEQ9-SOL-PAIR"
+      ],
+      [
+       "4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is a solution of a linear equation in x and y?",
+     "hint": "Think of what (3, 2) does in 3x − 2y = 5.",
+     "opts": [
+      [
+       "A pair, y first and then x, that makes the equation true",
+       "ALG-LINEQ9-SOL-PAIR"
+      ],
+      [
+       "A pair, x first and then y, that makes the equation true",
+       null
+      ],
+      [
+       "The one and only pair that makes the equation true",
+       "ALG-LINEQ9-SOL-COUNT"
+      ],
+      [
+       "One value of x that makes the equation true by itself",
+       "ALG-LINEQ9-SOL-ALONE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the solution of 2x − 5y = 10 that has y = 0.",
+     "hint": "Put 0 in place of y and solve for x.",
+     "check": "2*5 - 5*0 == 10",
+     "opts": [
+      [
+       "(13, 0)",
+       "ALG-LINEQ9-SOL-ADD"
+      ],
+      [
+       "(0, 5)",
+       "ALG-LINEQ9-SOL-PAIR"
+      ],
+      [
+       "x = 5, and y has no value",
+       "ALG-LINEQ9-SOL-ALONE"
+      ],
+      [
+       "(5, 0)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "x = 2, y = −1 is a solution of 5x − 3y = k. What is k?",
+     "hint": "Subtracting a negative number is the same as adding.",
+     "check": "5*2 - 3*(-1) == 13",
+     "opts": [
+      [
+       "−11",
+       "ALG-LINEQ9-SOL-PAIR"
+      ],
+      [
+       "7",
+       "ALG-LINEQ9-SOL-NEG"
+      ],
+      [
+       "13",
+       null
+      ],
+      [
+       "5",
+       "ALG-LINEQ9-SOL-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "x = 2, y = 3 is a solution of 4x + ay = 2. What is a?",
+     "hint": "Put in both values. Then solve for a.",
+     "check": "4*2 + (-2)*3 == 2",
+     "opts": [
+      [
+       "−5",
+       "ALG-LINEQ9-SOL-PAIR"
+      ],
+      [
+       "−2",
+       null
+      ],
+      [
+       "2",
+       "ALG-LINEQ9-SOL-NEG"
+      ],
+      [
+       "−7",
+       "ALG-LINEQ9-SOL-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Meena says, \"x = 3 is the solution of 3x − 2y = 5.\" What should she be told?",
+     "hint": "Put x = 3. Can you check the equation now?",
+     "check": "3*3 - 2*2 == 5 and 3*2 - 2*3 != 5 and 3*1 - 2*(-1) == 5",
+     "opts": [
+      [
+       "She is right: the equation is true as soon as x is 3",
+       "ALG-LINEQ9-SOL-ALONE"
+      ],
+      [
+       "She needs a y too: (2, 3) is one of many solutions",
+       "ALG-LINEQ9-SOL-PAIR"
+      ],
+      [
+       "She needs a y too: (3, 2) is one of many solutions",
+       null
+      ],
+      [
+       "She needs a y too: (3, 2) is then the only solution",
+       "ALG-LINEQ9-SOL-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "(0, a) and (b, 0) are solutions of 2x − y = 8. What are a and b?",
+     "hint": "Put x = 0 to find a, and y = 0 to find b.",
+     "check": "2*0 - (-8) == 8 and 2*4 - 0 == 8",
+     "opts": [
+      [
+       "a = 8, b = 4",
+       "ALG-LINEQ9-SOL-NEG"
+      ],
+      [
+       "a = −8, b = 4",
+       null
+      ],
+      [
+       "a = −6, b = 6",
+       "ALG-LINEQ9-SOL-ADD"
+      ],
+      [
+       "a = 4, b = −8",
+       "ALG-LINEQ9-SOL-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "x = k + 1, y = 2k is a solution of 3x − y = 8. What is k?",
+     "hint": "Put both in and get an equation in k alone.",
+     "check": "3*(5 + 1) - 2*5 == 8",
+     "opts": [
+      [
+       "9/5",
+       "ALG-LINEQ9-SOL-PAIR"
+      ],
+      [
+       "−4",
+       "ALG-LINEQ9-SOL-ADD"
+      ],
+      [
+       "1",
+       "ALG-LINEQ9-SOL-NEG"
+      ],
+      [
+       "5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "(−4, p) and (q, 3) are both solutions of x + 2y = 10. What is p + q?",
+     "hint": "Find p from the first pair and q from the second.",
+     "check": "-4 + 2*7 == 10 and 4 + 2*3 == 10 and 7 + 4 == 11",
+     "opts": [
+      [
+       "7",
+       "ALG-LINEQ9-SOL-NEG"
+      ],
+      [
+       "17",
+       "ALG-LINEQ9-SOL-ADD"
+      ],
+      [
+       "11",
+       null
+      ],
+      [
+       "21.5",
+       "ALG-LINEQ9-SOL-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For 4x + y = 9, Ravi finds the solution (1, 5) and Sita finds (2, 1). Which comment is correct?",
+     "hint": "Test both pairs. Then try x = 3.",
+     "check": "4*1 + 5 == 9 and 4*2 + 1 == 9 and 4*3 + (-3) == 9",
+     "opts": [
+      [
+       "Both are right, and there are no more solutions",
+       "ALG-LINEQ9-SOL-COUNT"
+      ],
+      [
+       "Both are right, and there are more solutions",
+       null
+      ],
+      [
+       "Both are wrong, as 4 + 1 + 5 = 10 and 4 + 2 + 1 = 7",
+       "ALG-LINEQ9-SOL-ADD"
+      ],
+      [
+       "Only Ravi is right, as an equation has one solution",
+       "ALG-LINEQ9-SOL-COUNT"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.4",
+   "seq": 4,
+   "facts_from": "pp. 133-139, 141-142",
+   "name": "Graph of a linear equation",
+   "mistakes": [
+    {
+     "code": "ALG-LINEQ9-GRA-PLOT",
+     "short": "NOT",
+     "text": "Swaps the two coordinates of a point: takes the first number along the Y-axis and the second along the X-axis, instead of x first and then y"
+    },
+    {
+     "code": "ALG-LINEQ9-GRA-AXIS",
+     "short": "CON",
+     "text": "Mixes up the rule for the two axes: puts y = 0 to find where the line meets the Y-axis, instead of x = 0"
+    },
+    {
+     "code": "ALG-LINEQ9-GRA-PTS",
+     "short": "CON",
+     "text": "Thinks the solutions are just the points in the table or between them, instead of every point on the line, which goes on without end"
+    },
+    {
+     "code": "ALG-LINEQ9-GRA-ORIG",
+     "short": "CON",
+     "text": "Thinks the graph of every linear equation passes through (0, 0), or drops the constant number, instead of knowing that only equations such as y = mx do so"
+    },
+    {
+     "code": "ALG-LINEQ9-GRA-NEAR",
+     "short": "CON",
+     "text": "Judges by eye and accepts a point or a line that is only near, instead of checking exactly by putting the coordinates in the equation"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the graph of a linear equation in two variables?",
+     "hint": "Think of what you get when you join the points.",
+     "opts": [
+      [
+       "A straight line that must pass through (0, 0)",
+       "ALG-LINEQ9-GRA-ORIG"
+      ],
+      [
+       "The two or three points that were in the table",
+       "ALG-LINEQ9-GRA-PTS"
+      ],
+      [
+       "A straight line that goes on without end both ways",
+       null
+      ],
+      [
+       "A line segment that ends at the first and last points in the table",
+       "ALG-LINEQ9-GRA-PTS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "How do you find where the graph of 3x + 2y = 12 meets the Y-axis?",
+     "hint": "What is the x-coordinate of every point on the Y-axis?",
+     "opts": [
+      [
+       "Put y = 0 and find x",
+       "ALG-LINEQ9-GRA-AXIS"
+      ],
+      [
+       "Draw it by hand and take the nearest whole number",
+       "ALG-LINEQ9-GRA-NEAR"
+      ],
+      [
+       "Nothing to find, as it meets the axis at (0, 0)",
+       "ALG-LINEQ9-GRA-ORIG"
+      ],
+      [
+       "Put x = 0 and find y",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which point lies on the graph of y − 2x = 4?",
+     "hint": "Put the coordinates in the equation.",
+     "check": "6 - 2*1 == 4 and 1 - 2*6 != 4 and 5 - 2*1 != 4 and 0 - 2*0 != 4",
+     "opts": [
+      [
+       "(0, 0)",
+       "ALG-LINEQ9-GRA-ORIG"
+      ],
+      [
+       "(1, 6)",
+       null
+      ],
+      [
+       "(6, 1)",
+       "ALG-LINEQ9-GRA-PLOT"
+      ],
+      [
+       "(1, 5)",
+       "ALG-LINEQ9-GRA-NEAR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The point (3, −2) lies on the graph of 2x + y = 4. What does this tell you?",
+     "hint": "Every point on the line has a meaning for the equation.",
+     "opts": [
+      [
+       "x = 3, y = −2 is a solution of the equation",
+       null
+      ],
+      [
+       "x = −2, y = 3 is a solution of the equation",
+       "ALG-LINEQ9-GRA-PLOT"
+      ],
+      [
+       "x = 3, y = −2 is a solution only if it was in the table",
+       "ALG-LINEQ9-GRA-PTS"
+      ],
+      [
+       "x = 3, y = −2 is close to a solution, but may not be exact",
+       "ALG-LINEQ9-GRA-NEAR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which equation has a graph that passes through (0, 0)?",
+     "hint": "Put x = 0 and y = 0 in each one.",
+     "check": "0 == 3*0 and 0 != 3*0 + 1 and 0 + 0 != 3 and 0 != 0 - 3",
+     "opts": [
+      [
+       "y = 3x + 1",
+       "ALG-LINEQ9-GRA-ORIG"
+      ],
+      [
+       "y = x − 3",
+       "ALG-LINEQ9-GRA-ORIG"
+      ],
+      [
+       "y = 3x",
+       null
+      ],
+      [
+       "x + y = 3",
+       "ALG-LINEQ9-GRA-ORIG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "On the graph of x − 2y = 3, what is y at the point where x = −5?",
+     "hint": "Put −5 in place of x.",
+     "check": "-5 - 2*(-4) == 3",
+     "opts": [
+      [
+       "−4",
+       null
+      ],
+      [
+       "−3.9",
+       "ALG-LINEQ9-GRA-NEAR"
+      ],
+      [
+       "−7",
+       "ALG-LINEQ9-GRA-PLOT"
+      ],
+      [
+       "−2.5",
+       "ALG-LINEQ9-GRA-ORIG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "At which points does the graph of 2x + 3y = 12 cut the axes?",
+     "hint": "On the X-axis y is 0.",
+     "check": "2*6 + 3*0 == 12 and 2*0 + 3*4 == 12",
+     "opts": [
+      [
+       "X-axis at (6, 0), Y-axis at (0, 4)",
+       null
+      ],
+      [
+       "Both axes at (0, 0)",
+       "ALG-LINEQ9-GRA-ORIG"
+      ],
+      [
+       "X-axis at (0, 6), Y-axis at (4, 0)",
+       "ALG-LINEQ9-GRA-PLOT"
+      ],
+      [
+       "X-axis at (0, 4), Y-axis at (6, 0)",
+       "ALG-LINEQ9-GRA-AXIS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Two points are enough to draw a line. Why is it better to find a third solution as well?",
+     "hint": "What if one of the first two was worked out wrongly?",
+     "opts": [
+      [
+       "The third point has to be (0, 0), and every line needs it",
+       "ALG-LINEQ9-GRA-ORIG"
+      ],
+      [
+       "It shows up a mistake, if the three points are not in one line",
+       null
+      ],
+      [
+       "The equation has only as many solutions as the points you plot",
+       "ALG-LINEQ9-GRA-PTS"
+      ],
+      [
+       "A line only has to pass close to its points, not through them",
+       "ALG-LINEQ9-GRA-NEAR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Look at the points (1, 3) and (7, 3) and the graph of y = 2x + 1. Which statement is correct?",
+     "hint": "Test each point in the equation.",
+     "check": "3 == 2*1 + 1 and 3 != 2*7 + 1 and 7 == 2*3 + 1",
+     "opts": [
+      [
+       "Neither point is on it, as the line goes through (0, 0)",
+       "ALG-LINEQ9-GRA-ORIG"
+      ],
+      [
+       "(1, 3) is on it, but (7, 3) is not",
+       null
+      ],
+      [
+       "(7, 3) is on it, but (1, 3) is not",
+       "ALG-LINEQ9-GRA-PLOT"
+      ],
+      [
+       "It cannot be known unless both points are in the table",
+       "ALG-LINEQ9-GRA-PTS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A straight line passes through (0, 3), (1, 5) and (−2, −1). Which equation has this graph?",
+     "hint": "All three points must fit exactly.",
+     "check": "all(y == 2*x + 3 for x, y in ((0, 3), (1, 5), (-2, -1))) and not any(y == 2*x + 2 for x, y in ((0, 3), (1, 5), (-2, -1)))",
+     "opts": [
+      [
+       "x = 2y + 3",
+       "ALG-LINEQ9-GRA-PLOT"
+      ],
+      [
+       "y = 2x",
+       "ALG-LINEQ9-GRA-ORIG"
+      ],
+      [
+       "y = 2x + 3",
+       null
+      ],
+      [
+       "y = 2x + 2",
+       "ALG-LINEQ9-GRA-NEAR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Kiran plots (0, 4) and (2, 0) for y = 4 − 2x and draws the line. He says, \"(1, 2) and (5, −6) are not solutions, as I did not plot them.\" What is the best reply?",
+     "hint": "Put x = 1 and x = 5 in the equation.",
+     "check": "4 - 2*1 == 2 and 4 - 2*5 == -6",
+     "opts": [
+      [
+       "He is right: only (0, 4) and (2, 0) are solutions",
+       "ALG-LINEQ9-GRA-PTS"
+      ],
+      [
+       "He is wrong about (1, 2), but (5, −6) is beyond the plotted points",
+       "ALG-LINEQ9-GRA-PTS"
+      ],
+      [
+       "He is wrong: the solutions are (2, 1) and (−6, 5)",
+       "ALG-LINEQ9-GRA-PLOT"
+      ],
+      [
+       "He is wrong: both are on the line, so both are solutions",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Rani plots (1, 1), (2, 3), (3, 5) and (4, 6) as solutions of one linear equation. Which point is a mistake?",
+     "hint": "By how much should y go up each time x goes up by 1?",
+     "check": "[2*x - 1 for x in (1, 2, 3, 4)] == [1, 3, 5, 7] and 6 != 7",
+     "opts": [
+      [
+       "(4, 6), as y must go up by 2 each time",
+       null
+      ],
+      [
+       "All of them, as (0, 0) is not in line with them",
+       "ALG-LINEQ9-GRA-ORIG"
+      ],
+      [
+       "None, as every point you plot is a solution",
+       "ALG-LINEQ9-GRA-PTS"
+      ],
+      [
+       "None, as (4, 6) is close enough to the line",
+       "ALG-LINEQ9-GRA-NEAR"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
