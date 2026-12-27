@@ -6,12 +6,12 @@ const src=fs.readFileSync(require('path').join(__dirname,'..','index.html'),'utf
 const ui=src.slice(src.indexOf('const font '), src.indexOf('// ─── Change password'));
 const pwd=src.slice(src.indexOf('// ─── Change password'), src.indexOf('function LoginScreen'));
 const fam=src.slice(src.indexOf('// ─── Family home'), src.indexOf('// ─── Houses and events'));
-const par='function FamilyRecordings(){ return null; }\n';
+const par='function FamilyRecordings(){ return null; }\n'+[/const DAY_MONTHS =.*\n/, /function dayTodayISO[\s\S]*?\n}\n/, /function dayParse[\s\S]*?\n}\n/, /function dayLong[\s\S]*?\n}\n/].map(r=>src.match(r)[0]).join('');
 const err=src.slice(src.indexOf('function dbErrText'), src.indexOf('const REQ_STATUS'));
 const fmt=src.slice(src.indexOf('function examFmtDate'), src.indexOf('function examTotal'));
 const study=src.slice(src.indexOf('const SUBJECT_STYLE'), src.indexOf('function App('));
 const HOUSES=src.slice(src.indexOf('const HOUSES = {'), src.indexOf('const font '));
-const code=babel.transformSync(ui.replace(HOUSES,'')+HOUSES+pwd+fam+par+err+fmt+study+'\nmodule.exports={StudentHome,ParentHome,ChangePassword,StudyScreen,weekCardSvg,weekRange,weekDayState};',{presets:[['@babel/preset-react',{runtime:'classic'}]]}).code;
+const code=babel.transformSync(ui.replace(HOUSES,'')+HOUSES+pwd+fam+par+err+fmt+study+'\nconst KidHome=(p)=><KidFrame tab="home"><StudentHome {...p} /></KidFrame>;\nmodule.exports={KidHome,StudentHome,ParentHome,ChangePassword,StudyScreen,weekCardSvg,weekRange,weekDayState};',{presets:[['@babel/preset-react',{runtime:'classic'}]]}).code;
 function load(db){ const mod={exports:{}}; new Function('React','ReactDOM','useState','useRef','useEffect','db','module','window','document','setTimeout','clearTimeout',code)(React,ReactDOM,React.useState,React.useRef,React.useEffect,db,mod,dom.window,document,setTimeout,clearTimeout); return mod.exports; }
 const wait=()=>act(async()=>{ await new Promise(r=>setTimeout(r,30)); });
 async function mount(db,name,props){ const M=load(db); const el=document.createElement('div'); document.body.appendChild(el); const root=RDC.createRoot(el);
@@ -108,5 +108,23 @@ const kid=(o)=>Object.assign({student_id:'s1',name:'Asha Rao',class:'9',section:
     assert.ok(txt.includes(x),'picture is missing: '+x+'\n'+txt.join('|'));
   assert.deepEqual([...doc.getElementsByTagName('circle')].map(c=>c.getAttribute('fill')),['#0A2463','#3D5FB8','#111111','#A9B4CC','#A9B4CC','#A9B4CC']);
   console.log('6 ok  today card, week report card (and its picture), house race');
+  // 7. Stage 31: inside the frame the same record is drawn from blocks that can be tapped.
+  const g=(o)=>Object.assign({id:'g1',student_id:'s1',subject:'Mathematics',topic:'Surds',chapter_no:1,chapter_name:'Real Numbers',codes:[],status:'open',times_seen:1,attempts:0,passes:0,bank:12},o);
+  const asks=[]; const quiz=[1,2].map(i=>({id:'q'+i,text:'Question text '+i,options:['A','B'].map(l=>({label:l,text:'Option '+l}))}));
+  db={ rpc:(n,a)=>{ asks.push([n,a]); return Promise.resolve({error:null,data:n==='family_week'?week:n==='family_exam_feedback'?{}:n==='family_gaps'?{passes_needed:2,pass_percent:80,children:{s1:[g({}),g({id:'g2',topic:'HCF',status:'closed'}),g({id:'g3',topic:'LCM',status:'ready'}),g({id:'g4',topic:'Primes',bank:0})]}}
+    :n==='gap_quiz_start'?{available:true,attempt_id:'a1',pass_percent:80,questions:quiz}:n==='gap_quiz_submit'?{correct:1,total:2,percent:50,passed:false,pass_percent:80,passes:0,needed:2,status:'open',review:[{question_id:'q1',chosen:'A',correct:'A'},{question_id:'q2',chosen:'A',correct:'B'}]}
+    :n==='family_overview'?{role:'Student',house_totals:[],children:[kid({house:'Blue',marks:[{subject:'English',exam_type:'Class Test',exam_date:'2026-12-01',score:20,max_marks:25}]})]}:null}); } };
+  el=await mount(db,'KidHome'); const pic=()=>el.querySelector('.os-stage'), say=()=>pic().querySelector('.kd-say').textContent;
+  const press=async(label)=>{ const b=[...el.querySelectorAll('button')].find(x=>(x.getAttribute('aria-label')||'').startsWith(label)); assert.ok(b,'no '+label); await act(async()=>{ b.dispatchEvent(new dom.window.MouseEvent('click',{bubbles:true})); }); await wait(); };
+  assert.equal(pic().getAttribute('data-view'),'draw'); assert.equal(say(),'0 of 7Wednesday, periods present'); await press('Tue:'); assert.equal(say(),'5 of 7Tuesday, periods present');
+  await click(el,'Marks'); assert.equal(say(),'80%Class Test, 1 Dec 2026');
+  await click(el,'To fix'); assert.equal(say(),'3 topics to fixTap a hole to fill it');
+  await press('HCF, Fixed'); assert.ok(!pic().querySelector('.kd-go')); await press('LCM, Waiting for the teacher'); assert.ok(!pic().querySelector('.kd-go'),'nothing to practise while the teacher checks');
+  await press('Primes, To practise'); assert.ok(!pic().querySelector('.kd-go'),'no quiz is offered when there are no questions'); await press('Surds, To practise'); await click(el,'Practise');
+  assert.deepEqual(asks.find(c=>c[0]==='gap_quiz_start')[1],{p_gap_id:'g1'}); assert.ok(el.querySelector('[data-focus]')); assert.equal(say(),'Question 12 questions to answer');
+  await click(el,'A. Option A'); assert.equal(say(),'Question 11 question to answer'); await press('Question 2, to answer'); assert.ok(el.textContent.includes('Question text 2')); await click(el,'A. Option A'); await click(el,'Finish quiz');
+  assert.deepEqual(asks.find(c=>c[0]==='gap_quiz_submit')[1],{p_attempt_id:'a1',p_answers:{q1:'A',q2:'A'}}); assert.equal(say(),'1 of 2right'); assert.ok(pic().querySelector('[aria-label="Question 2, wrong"]'));
+  await click(el,'Done'); assert.ok(!el.querySelector('[data-focus]') && say().startsWith('3 topics to fix'),'back to the wall');
+  console.log('7 ok  the block pictures: week, marks, the wall, a quiz from a hole');
   process.exit(0);
 })().catch(e=>{ console.error('FAILED',e); process.exit(1); });

@@ -203,6 +203,32 @@
     .ot-kids b { flex:none; font-size:13px; font-weight:750; } .ot-kids [aria-pressed=true] { background:var(--navy); color:#fff; box-shadow:0 2px 0 #0f3c60; } .ot-kids [data-st=Absent] { background:var(--hot); box-shadow:0 2px 0 #7f2b17; }
     .ot-save { position:sticky; z-index:5; bottom:calc(var(--ps-navh) + 10px); display:flex; flex-direction:column; gap:10px; padding:13px; border-radius:18px; background:#fff; font-size:15px; font-weight:700; box-shadow:0 0 0 1px #d7e2eb, 0 10px 30px -6px rgba(16,50,82,.45); }
     @media (min-width:1024px) { .ot-save { bottom:0; } }
+    /* the student and the parent (Stage 31): pictures made of blocks */
+    .os-stage[data-view=draw] { aspect-ratio:auto; background:linear-gradient(#dfe8ef,#f1f5f8); padding:6px 16px 16px; } .os-stage[data-view=empty] { background:#c8ab8c; }
+    .kd { max-width:620px; margin:0 auto; color:var(--ink); } .kd svg { display:block; width:100%; height:auto; touch-action:pan-y; cursor:pointer; }
+    .kd-say { display:flex; flex-wrap:wrap; align-items:center; gap:2px 12px; min-height:58px; } .kd-say b { font-family:var(--head); font-size:27px; font-weight:650; line-height:1.12; letter-spacing:-.02em; } .kd-say span { flex:1 1 130px; font-size:15px; font-weight:600; color:var(--sub); line-height:1.3; }
+    .kd .kd-go { display:inline-flex; align-items:center; gap:7px; min-height:44px; padding:0 15px; border:none; border-radius:14px; background:var(--navy); color:#fff; font-size:15px; font-weight:700; box-shadow:0 2px 0 #0f3c60; cursor:pointer; }
+    .kd-tabs { display:grid; margin-top:4px; } .kd-tabs button { min-width:0; min-height:44px; padding:0 1px; border:none; border-radius:13px; background:none; color:var(--ink); font-size:14px; font-weight:700; line-height:1.1; cursor:pointer; } .kd-tabs [aria-pressed=true] { background:#fff; box-shadow:0 1px 3px rgba(16,50,82,.3); }
+    .kd-wall { display:flex; flex-direction:column; gap:7px; } .kd-wall small { display:block; margin:2px 0 1px 3px; font-size:13.5px; font-weight:700; color:var(--text); } .kd-wall > div > div { display:grid; grid-template-columns:repeat(auto-fill, minmax(60px, 1fr)); gap:3px 2px; }
+    .kd-wall button { min-height:44px; padding:0; border:none; border-radius:9px; background:none; cursor:pointer; } .kd-wall svg { width:auto; height:42px; max-width:none; margin:0 auto; } .kd-wall [aria-pressed=true] { background:#fff; box-shadow:0 0 0 2.5px var(--ink); }
+    .kd-shelf { padding-top:12px; } .kd-shelf > div { display:flex; align-items:flex-end; justify-content:center; gap:3px; } .kd-shelf hr { height:15px; margin:0 -6px; border:none; border-radius:3px; background:linear-gradient(#c89a68 0 45%,#8d6238 45%); box-shadow:0 9px 14px -6px rgba(16,50,82,.45); }
+    .kd-shelf button { position:relative; flex:0 1 62px; min-width:0; padding:12px 0 34px; border:none; border-radius:5px 5px 1px 1px; background:linear-gradient(90deg,rgba(0,0,0,.26),rgba(255,255,255,.2) 14%,rgba(255,255,255,0) 34%,rgba(0,0,0,.2)),var(--b); color:#fff; box-shadow:inset 0 9px 0 -4px rgba(255,255,255,.5), inset 0 -31px 0 -29px rgba(255,255,255,.55); cursor:pointer; transition:transform .16s; } .kd-shelf button:hover { transform:translateY(-7px); }
+    .kd-shelf span { writing-mode:vertical-rl; transform:rotate(180deg); max-height:128px; font-size:14.5px; font-weight:700; line-height:1.1; text-align:left; } .kd-shelf i { position:absolute; left:0; right:0; bottom:8px; font-size:13.5px; font-style:normal; font-weight:700; text-align:center; }
+    .kd-turn { display:flex; align-items:center; justify-content:space-between; } .kd-turn b { font-size:16px; } .kd-turn button { display:grid; place-items:center; width:46px; height:44px; border:none; border-radius:13px; background:#fff; color:var(--ink); box-shadow:var(--lift); cursor:pointer; }
+    .kd-month { display:grid; grid-template-columns:repeat(7, minmax(0, 1fr)); gap:5px; margin-top:9px; } .kd-month small { font-size:13px; font-weight:700; text-align:center; color:var(--sub); } .kd-month span, .kd-month button { display:grid; place-items:center; min-width:0; height:38px; border-radius:10px; font-size:14.5px; font-weight:650; color:#4a5f70; background:#fff; box-shadow:0 2px 0 #cbd8e2; } .kd-month .now { box-shadow:0 0 0 2px var(--navy); color:var(--ink); }
+    .kd-month button { height:44px; margin-top:-6px; border:none; background:linear-gradient(#d25337,#b94025); color:#fff; box-shadow:0 5px 0 #7f2b17; cursor:pointer; } .kd-month [aria-pressed=true] { outline:3px solid var(--ink); outline-offset:1px; }
+    .kd-turn svg, .ps-kid .os-back svg { width:20px; height:20px; } .kd.fx { background:none; padding:0; } .kd[data-draw=wall] .kd-say { min-height:76px; }
+    .kd-quiz { display:flex; flex-wrap:wrap; gap:4px; } .kd-quiz button { width:72px; min-height:58px; padding:4px 0; border:none; border-radius:12px; background:none; cursor:pointer; } .kd-quiz button:disabled { cursor:default; } .kd-quiz svg { display:block; width:58px; margin:0 auto; } .kd-quiz [aria-pressed=true] { background:#fff; box-shadow:0 0 0 2.5px var(--ink); }
+    .ps-kid .os-tabs { margin:0 -14px; padding:3px 14px; } .ps-kid .os-page.kd-focus { padding:0; } .ps-kid .os-page:has([data-focus]) > :not([data-focus]):not(:has([data-focus])) { display:none !important; }
+    .kd-no { font-family:var(--head); font-size:19px; font-weight:650; } .ps-open .ai-btn { border:none !important; box-shadow:0 2px 0 #0f3c60, 0 12px 24px -6px rgba(16,50,82,.5); }
+    .os-stage .fx-pic { padding-top:8px; } .ps-kid .ps-content h1 { overflow-wrap:break-word; } .kd-key { display:flex; flex-wrap:wrap; gap:4px 15px; margin-top:10px; font-size:14px; font-weight:600; color:var(--sub); } .kd-key i { display:inline-block; width:15px; height:15px; margin-right:7px; border-radius:4px; vertical-align:-2px; background:#2a7ab8; } .kd-key .half { background:#9cc6e3; } .kd-key .hole { background:#fff; box-shadow:inset 0 0 0 2px #c9482d; }
+    @media (max-width:419px) { .kd-shelf > div { gap:2px; } .ps-kid .kd-shelf button { min-width:0 !important; } }
+    @media (min-width:700px) { .kd-say b { font-size:34px; } .kd-say span { font-size:17px; } .kd-tabs button { font-size:16px; } .kd-month span { height:48px; } .kd-month button { height:54px; } }
+    @media (min-width:1024px) {
+      .os-stage[data-view=draw] { display:grid; align-items:center; padding:84px 34px 34px 498px; overflow-y:auto; } .os-stage[data-view=draw] > * { width:100%; max-width:720px; } .os-stage[data-view=empty] { background:url(img/open-school-l.webp) 62% 50% / cover no-repeat; }
+      .kd-quiz { gap:14px; margin-top:14px; } .kd-quiz button { width:128px; min-height:98px; } .kd-quiz svg { width:106px; }
+      .kd-wall { gap:4px; } .kd-say b { font-size:44px; } .kd-say span { font-size:19px; } .kd-wall small { font-size:16px; } .kd-wall svg { height:50px; } .kd-wall > div > div { grid-template-columns:repeat(auto-fill, minmax(80px, 1fr)); } .kd-shelf > div { gap:5px; zoom:1.55; } .kd-shelf button { flex-basis:56px; } .kd-month span { height:62px; font-size:18px; } .kd-month button { height:66px; font-size:18px; }
+    }
     .ps-open .pg-row { min-height:56px !important; border-bottom:1px solid var(--soft) !important; }
     @media (max-width:359px) { .ps-open .ps-school { font-size:18px; } .ps-main .os-row { gap:10px; } .os-row em { max-width:92px; padding:5px 8px; font-size:13px; } .os-page { padding-left:14px; padding-right:14px; } .os-room span { font-size:11px; padding:2px 3px; } .os-seat span { min-width:22px; font-size:12px; } .os-stage[data-view=staff] .os-seat span { font-size:10.5px; } .ps-open [data-seg-group]:has(> :nth-child(5)) [data-seg] { font-size:11.5px !important; letter-spacing:-.02em; } }
     @media (min-width:700px) { .os-page { padding:26px 28px 100px; } .os-classes { grid-template-columns:repeat(3, minmax(0, 1fr)); } .os-stage, .os-stage[data-view=school] { aspect-ratio:760/470; } .os-stage[data-view=class], .os-stage[data-view=staff] { aspect-ratio:760/620; }
@@ -855,6 +881,126 @@ function OpenFrame({ nav, tab, mine=false, children }) {
       </div>
     </OpenCtx.Provider>);
 }
+// ─── Pictures made of blocks — Stage 31: the student's and the parent's look. Each one is drawn from the child's own numbers and answers a tap ───
+const CUBE = { on:["#2a7ab8", "#74b9e4", "#155079"], half:["#9cc6e3", "#cde4f3", "#6f9fc2"], off:["#e3ebf1", "#f8fafc", "#c0ced9"], hot:["#c9482d", "#ee947b", "#8a2c18"] };
+// One solid block with a lid and a side; a hole is a block that is missing.
+function Cube({ x, y, w, h, d=9, tone="on", faces }) {
+  const c = faces || CUBE[tone] || CUBE.on, k = d * 0.62;
+  if (tone === "hole") return <rect x={x + 1.5} y={y + 1.5} width={w - 3} height={h - 3} rx="3" fill="#fff" fillOpacity=".7" stroke="#c9482d" strokeWidth="2" strokeDasharray="5 4" />;
+  return (
+    <g>
+      <path d={"M" + x + " " + y + "l" + d + " " + -k + "h" + w + "l" + -d + " " + k + "z"} fill={c[1]} />
+      <path d={"M" + (x + w) + " " + y + "l" + d + " " + -k + "v" + h + "l" + -d + " " + k + "z"} fill={c[2]} />
+      <rect x={x} y={y} width={w} height={h} fill={c[0]} /><rect x={x} y={y} width={w} height="1.6" fill="#fff" opacity=".28" />
+    </g>);
+}
+function DrawSay({ big, text, children }) { return <div className="kd-say" role="status"><b>{big}</b><span>{text}</span>{children}</div>; }
+// Stacks side by side: days, exams, months, houses. cols: [{ id, label, blocks:[tone, ...] from the ground up, faces, big, text }]
+function DrawTowers({ name, cols, start=0, rows }) {
+  const [at, setAt] = useState(start), n = cols.length, i = Math.min(at, n - 1), top = rows || Math.max(4, ...cols.map(c=>c.blocks.length)), svg = useRef(null);
+  const cell = 360 / n, w = Math.min(58, cell - 20), h = Math.min(26, 168 / top), base = 190, x0 = (k)=>cell * k + (cell - w) / 2 - 4;
+  const slide = (e)=>{ if (e.type === "pointermove" && !e.buttons) return; const r = svg.current.getBoundingClientRect(); setAt(Math.max(0, Math.min(n - 1, Math.floor((e.clientX - r.left) / r.width * n)))); };
+  return (
+    <div className="kd" data-draw={name}>
+      <DrawSay big={cols[i].big} text={cols[i].text} />
+      <svg ref={svg} viewBox="0 0 360 204" aria-hidden="true" onPointerDown={slide} onPointerMove={slide}>
+        <path d="M4 190h340l14 -9h-340z" fill="#cbd8e2" /><path d="M4 190h340l14 -9v5l-14 9h-340z" fill="#b3c3d0" />
+        {cols.map((c, k)=>(
+          <g key={c.id} opacity={k === i ? 1 : 0.62}>
+            {c.blocks.length === 0 && <path d={"M" + x0(k) + " 188h" + w} stroke="#8ea3b4" strokeWidth="3" strokeLinecap="round" />}
+            {c.blocks.map((t, j)=><Cube key={j} x={x0(k)} y={base - (j + 1) * h} w={w} h={h - 1.5} tone={t} faces={t === "on" ? c.faces : null} />)}
+          </g>))}
+      </svg>
+      <div className="kd-tabs" style={{ gridTemplateColumns:"repeat(" + n + ", minmax(0, 1fr))" }}>
+        {cols.map((c, k)=><button key={c.id} aria-pressed={k === i} aria-label={c.label + ": " + c.big + " " + c.text} onClick={()=>setAt(k)}>{c.label}</button>)}
+      </div>
+    </div>);
+}
+// A wall with a row for each subject: a fixed topic is a brick, a topic to fix is a hole. A tap on a hole starts its practice.
+function DrawWall({ rows, onAct, big, text }) {
+  const [at, setAt] = useState(""), all = rows.reduce((a, r)=>a.concat(r.items), []), one = all.find(x=>x.id === at);
+  return (
+    <div className="kd" data-draw="wall">
+      <DrawSay big={one ? one.topic : big} text={one ? one.note : text}>{one && one.act && <button className="kd-go" onClick={()=>onAct(one.id)}>{one.act}<Ic n="arrow" s={18} w={2.4} /></button>}</DrawSay>
+      <div className="kd-wall">
+        {rows.map(r=>(
+          <div key={r.name}><small>{r.name}</small>
+            <div>{r.items.map(x=>(
+              <button key={x.id} aria-pressed={at === x.id} aria-label={x.topic + ", " + x.note} onClick={()=>setAt(at === x.id ? "" : x.id)}>
+                <svg viewBox="0 0 56 40" aria-hidden="true"><Cube x={3} y={9} w={43} h={27} tone={x.tone} /></svg></button>))}</div>
+          </div>))}
+      </div>
+    </div>);
+}
+// The subjects as books on a shelf. A tap takes one down.
+const BOOK_TONE = ["#2a7ab8", "#c9482d", "#2f8a5b", "#b98a2f", "#4a5f8f", "#8c4a6b", "#2c7f86", "#7d5a3c"];
+function DrawShelf({ books, onPick }) {
+  const per = books.length > 8 ? Math.ceil(books.length / 2) : 8, rows = [books.slice(0, per), books.slice(per)].filter(r=>r.length);
+  return (
+    <div className="kd kd-shelf" data-draw="shelf">
+      {rows.map((r, j)=><React.Fragment key={j}><div>{r.map((b, i)=>(
+        <button key={b.id} aria-label={b.id + ", " + b.note} onClick={()=>onPick(b.id)} style={{ "--b":BOOK_TONE[(i + j * per) % BOOK_TONE.length], height:[176, 162, 184, 168][i % 4] }}><span>{b.id}</span><i>{b.n}</i></button>))}</div>
+      <hr /></React.Fragment>)}
+    </div>);
+}
+// A month of days; a day with an event stands up.
+const DRAW_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+function DrawMonth({ events }) {
+  const today = dayTodayISO();
+  const key = (d)=>String(d).slice(0, 7), next = events.map(e=>e.date).filter(d=>d >= today).sort()[0], [ym, setYm] = useState(key(next || today)), [at, setAt] = useState(next || "");
+  const p = ym.split("-").map(Number), days = new Date(p[0], p[1], 0).getDate(), lead = (new Date(p[0], p[1] - 1, 1).getDay() + 6) % 7, on = events.filter(e=>e.date === at);
+  const move = (k)=>{ const d = new Date(p[0], p[1] - 1 + k, 1); setYm(d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0")); setAt(""); };
+  const here = events.filter(e=>key(e.date) === ym).length;
+  return (
+    <div className="kd" data-draw="month">
+      <DrawSay big={on.length ? on[0].title : DRAW_MONTHS[p[1] - 1]} text={on.length ? Number(at.slice(8)) + " " + DRAW_MONTHS[p[1] - 1] + (on.length > 1 ? ", and " + (on.length - 1) + " more" : "") : here ? openCount(here, "event") : "No events yet"} />
+      <div className="kd-turn"><button aria-label="Month before" onClick={()=>move(-1)}><Ic n="back" s={20} w={2.2} /></button><b>{DRAW_MONTHS[p[1] - 1]} {p[0]}</b><button aria-label="Month after" onClick={()=>move(1)}><Ic n="arrow" s={20} w={2.2} /></button></div>
+      <div className="kd-month">
+        {["M", "T", "W", "T", "F", "S", "S"].map((d, i)=><small key={i} aria-hidden="true">{d}</small>)}
+        {Array.from({ length:lead }, (_, i)=><u key={"u" + i} />)}
+        {Array.from({ length:days }, (_, i)=>{ const d = ym + "-" + String(i + 1).padStart(2, "0"), ev = events.find(e=>e.date === d); return ev
+          ? <button key={d} aria-pressed={d === at} aria-label={(i + 1) + " " + DRAW_MONTHS[p[1] - 1] + ", " + ev.title} onClick={()=>setAt(d)}>{i + 1}</button>
+          : <span key={d} className={d === today ? "now" : ""}>{i + 1}</span>; })}
+      </div>
+    </div>);
+}
+// A quiz as a row of bricks: an answered question is a brick. After the marks come, a wrong one is a hole.
+function DrawQuiz({ tones, at, big, text, onPick }) {
+  return (
+    <div className="kd" data-draw="quiz">
+      <DrawSay big={big} text={text} />
+      <div className="kd-quiz">{tones.map((t, k)=>(
+        <button key={k} aria-pressed={k === at} aria-label={"Question " + (k + 1) + { on:", done", hole:", to answer", hot:", wrong" }[t]} disabled={!onPick} onClick={()=>onPick(k)}>
+          <svg viewBox="0 0 56 40" aria-hidden="true"><Cube x={3} y={9} w={43} h={27} tone={t} /></svg></button>))}</div>
+    </div>);
+}
+function drawTens(p) { return Array.from({ length:10 }, (_, i)=>i < Math.round((Number(p) || 0) / 10) ? "on" : "off"); }
+// The frame around the student's and the parent's screens: the picture that a screen put up last, then the page. With none, a phone shows only the page.
+function KidFrame({ tab, children }) {
+  const [stack, setStack] = useState([]), pane = useRef(null);
+  const ctx = React.useMemo(()=>({ kid:true, mine:true, nav:{ goTab:()=>{}, openClass:()=>{}, openStudent:()=>{} }, classes:{ current:{} }, setScene:()=>{}, setToday:()=>{},
+    putDraw:(id, node)=>setStack(l=>l.filter(x=>x.id !== id).concat([{ id, node }])), dropDraw:(id)=>setStack(l=>l.filter(x=>x.id !== id)) }), []);
+  const top = stack[stack.length - 1];
+  return (
+    <OpenCtx.Provider value={ctx}>
+      <div className="os-frame" data-phone={top ? "on" : "off"}>
+        <section className="os-stage" data-view={top ? "draw" : "empty"} aria-label="Picture">{top ? top.node : null}</section>
+        <div ref={pane} className="os-pane" key={tab}>{children}</div>
+      </div>
+    </OpenCtx.Provider>);
+}
+// A screen puts up its picture with useDraw(<DrawTowers ... />, sig). sig holds what the picture shows; "" takes it down.
+function useDraw(node, sig) {
+  const open = React.useContext(OpenCtx), id = useRef({}).current, on = !!(open && open.kid && sig);
+  useEffect(()=>{ if (!on) return; open.putDraw(id, node); return ()=>open.dropDraw(id); }, [on, sig]);
+}
+function useKid() { const open = React.useContext(OpenCtx); return !!(open && open.kid); }
+// One thing at a time: while a quiz or a fix is open, the rest of the page steps back (see [data-focus] in the styles).
+function KidFocus({ step, children }) {
+  const kid = useKid(), top = useRef(null);
+  useEffect(()=>{ if (!kid || !top.current) return; const pane = top.current.closest(".os-pane"); if (pane) pane.scrollTop = 0; try { window.scrollTo(0, 0); } catch(e) { console.error("[focus]", e); } }, [kid, step]);
+  return kid ? <div className="os-page kd-focus" data-focus="1" ref={top}>{children}</div> : <React.Fragment>{children}</React.Fragment>;
+}
 // A row with an icon, a title and a count. It opens what is behind it, on the spot or on another screen.
 function OpenRow({ icon, title, sub, tag, hot=false, onClick, open, href, name, children }) {
   const inner = (
@@ -1174,7 +1320,7 @@ async function weekCardShare(svg, name) {
 }
 function FamilyWeek({ wk, child, role }) {
   const [said, setSaid] = useState("");
-  const [busy, setBusy] = useState(false);
+  const [busy, setBusy] = useState(false), lit = useKid();      // lit: the week already stands above the page as blocks
   if (!wk || !wk.week_start || !child || !Array.isArray(child.days)) return null;
   const t = weekTotals(child);
   const lines = String(child.today_message || "").split("\n").slice(2);   // the first two lines are the school and the child
@@ -1198,7 +1344,7 @@ function FamilyWeek({ wk, child, role }) {
       )}
       <Card>
         <Ttl>This week · {weekRange(wk.week_start, wk.week_end)}</Ttl>
-        <div style={{ display:"flex", gap:6, marginBottom:10 }}>
+        <div style={{ display:lit ? "none" : "flex", gap:6, marginBottom:10 }}>
           {child.days.slice(0, 6).map((d, i)=>(
             <div key={i} style={{ flex:1, textAlign:"center" }}>
               <div title={weekDayState(d)} style={{ height:34, borderRadius:10, background:WEEK_TONE[weekDayState(d)], color:"white", fontSize:12, fontWeight:800, display:"flex", alignItems:"center", justifyContent:"center" }}>{WEEK_LETTERS[i]} {WEEK_MARK[weekDayState(d)]}</div>
@@ -1212,7 +1358,7 @@ function FamilyWeek({ wk, child, role }) {
           {Number(child.house_points) > 0 && <div>House points earned: +{Number(child.house_points)}</div>}
           {Number(child.recordings) > 0 && <div>Class recordings to listen to: {Number(child.recordings)}</div>}
         </div>
-        <div style={{ fontSize:12, color:"var(--sub)", margin:"8px 0 10px" }}>✓ present all day · ½ missed some periods · ✕ absent · – not marked</div>
+        <div style={lit ? { height:12, overflow:"hidden", color:"transparent" } : { fontSize:12, color:"var(--sub)", margin:"8px 0 10px" }} aria-hidden={lit}>✓ present all day · ½ missed some periods · ✕ absent · – not marked</div>
         <Btn onClick={share}>{busy ? "Making the picture…" : "Share this week's report"}</Btn>
         {said && <div style={{ fontSize:13, color:"var(--text)", fontWeight:600, marginTop:8 }}>{said}</div>}
       </Card>
@@ -1245,13 +1391,33 @@ function FamilyHouseRace({ totals, house }) {
     </Card>
   );
 }
+// The picture above Home: this week's periods, the exams or the months of attendance, whatever the open part is about.
+const WEEK_BLANK = { name:"week", cols:WEEK_LETTERS.map((l, i)=>({ id:String(i), label:l, blocks:Array.from({ length:7 }, ()=>"off"), big:"This week", text:"Loading…" })) };
+function homePicture(sec, s, child) {
+  const days = ((child && child.days) || []).slice(0, 6), iso = dayTodayISO();
+  const exams = familyExamGroups(s.marks).slice().sort((a, b)=>String(a.exam_date).localeCompare(String(b.exam_date))).slice(-6).map(g=>{
+    const got = g.rows.reduce((a, m)=>a + Number(m.score), 0), max = g.rows.reduce((a, m)=>a + Number(m.max_marks), 0), p = max > 0 ? Math.round(100 * got / max) : 0;
+    return { id:g.key, label:g.exam_type, day:examFmtDate(g.exam_date).split(" ").slice(0, 2).join(" "), blocks:drawTens(p), big:p + "%", text:g.exam_type + ", " + examFmtDate(g.exam_date) }; });
+  // Long or repeated exam names do not fit under the blocks; then the dates stand there.
+  if (exams.length > 5 || new Set(exams.map(e=>e.label)).size < exams.length || exams.some(e=>e.label.length > 11)) exams.forEach(e=>{ e.label = e.day; });
+  if (sec === "today" && days.some(d=>Number(d.periods) > 0)) {
+    const at = days.findIndex(d=>String(d.date).slice(0, 10) === iso), marked = days.map((d, i)=>Number(d.periods) > 0 ? i : -1).filter(i=>i >= 0);
+    return { name:"week", start:at >= 0 && Number(days[at].periods) > 0 ? at : marked[marked.length - 1], cols:days.map((d, i)=>{ const n = Number(d.periods), p = Number(d.present), long = dayLong(d.date).split(",")[0];
+      return { id:String(i), label:WEEK_LETTERS[i], blocks:Array.from({ length:n }, (_, k)=>k < p ? "on" : "hole"), big:n ? p + " of " + n : "Not marked", text:n ? long + ", periods present" : long }; }) };
+  }
+  if (sec === "more" && (s.attendance_months || []).length) {
+    const cols = s.attendance_months.slice(-6).map(m=>{ const p = Number(m.periods) > 0 ? Math.round(100 * m.present / m.periods) : 0; return { id:m.month, label:familyMonthLabel(m.month).split(" ")[0], blocks:drawTens(p), big:p + "%", text:"Present in " + familyMonthLabel(m.month) + ", " + m.present + " of " + m.periods + " periods" }; });
+    return { name:"months", start:cols.length - 1, cols };
+  }
+  return exams.length && sec !== "fix" ? { name:"exams", start:exams.length - 1, cols:exams } : null;
+}
 function FamilyHome({ role }) {
   const [data, setData] = useState(null);
   const [err, setErr]   = useState("");
   const [sel, setSel]   = useState(0);
   const [tick, setTick] = useState(0);
   const [feedback, setFeedback] = useState({});
-  const [week, setWeek] = useState(null);
+  const [week, setWeek] = useState(null), [weekIn, setWeekIn] = useState(false);
   const [sec, setSec] = useState("today");          // today | fix | marks | more
   const [profile, setProfile] = useState(false);     // the full mistake profile of the chosen child
   const [hwTopics, setHwTopics] = useState({});      // { student id: { homework id: [topic, ...] } }
@@ -1264,13 +1430,13 @@ function FamilyHome({ role }) {
         if (res.error) { console.error("[family load]", res.error); setErr(dbErrText(res.error)); return; }
         setErr(""); setData(res.data || { children:[] });
         // Where marks were lost in exams. If this read fails the rest of the screen still shows.
-        const fb = await db.rpc("family_exam_feedback");
+        const asks = [db.rpc("family_exam_feedback"), db.rpc("family_week")];
+        const [fb, wk] = await Promise.all(asks);
         if (!alive) return;
         if (fb.error) console.error("[family feedback]", fb.error); else setFeedback(fb.data || {});
         // Today's message and this week's report card. Also optional.
-        const wk = await db.rpc("family_week");
-        if (!alive) return;
         if (wk.error) console.error("[family week]", wk.error); else setWeek(wk.data || null);
+        setWeekIn(true);
         // The topics behind each piece of homework. Optional too.
         const ht = await db.rpc("family_homework_topics");
         if (!alive) return;
@@ -1280,7 +1446,10 @@ function FamilyHome({ role }) {
     return ()=>{ alive = false; };
   }, [tick]);
 
-  const wrap = (children)=><div style={{ padding:"16px 16px 80px", display:"flex", flexDirection:"column", gap:14 }}>{children}</div>;
+  const lit = useKid(), shownKid = data && (data.children || [])[Math.min(sel, (data.children || []).length - 1)];
+  const pic = lit && shownKid && !profile ? sec === "today" && !weekIn ? WEEK_BLANK : homePicture(sec, shownKid, ((week && week.children) || []).find(c=>c.student_id === shownKid.student_id)) : null, picSig = pic ? JSON.stringify(pic) : "";
+  useDraw(pic && <DrawTowers key={picSig} {...pic} />, picSig);
+  const wrap = (children)=><div className={lit ? "os-page" : undefined} style={lit ? undefined : { padding:"16px 16px 80px", display:"flex", flexDirection:"column", gap:14 }}>{children}</div>;
   const quiet = (text)=><div style={{ fontSize:13, color:"var(--sub)" }}>{text}</div>;
   if (err) return wrap(<Card><Ttl>Could not load</Ttl><div style={{ fontSize:13, color:"#B42318", fontWeight:600, marginBottom:12 }}>{err}</div><Btn onClick={()=>setTick(t=>t + 1)}>Try again</Btn></Card>);
   if (!data) return wrap(<Card>{quiet("Loading…")}</Card>);
@@ -1318,10 +1487,10 @@ function FamilyHome({ role }) {
         </div>
       )}
       <div style={{ display:"flex", alignItems:"center", gap:14 }}>
-        <div aria-hidden="true" style={{ width:60, height:60, flexShrink:0, borderRadius:"50%", background:UI.navy, color:"white", display:"flex", alignItems:"center", justifyContent:"center", fontFamily:fontHead, fontSize:26, fontWeight:700 }}>{first.slice(0, 1)}</div>
+        {!lit && <div aria-hidden="true" style={{ width:60, height:60, flexShrink:0, borderRadius:"50%", background:UI.navy, color:"white", display:"flex", alignItems:"center", justifyContent:"center", fontFamily:fontHead, fontSize:26, fontWeight:700 }}>{first.slice(0, 1)}</div>}
         <div style={{ flex:1, minWidth:0 }}>
           <h1 style={{ fontFamily:fontHead, fontSize:"clamp(24px, 6vw, 32px)", fontWeight:700, letterSpacing:-0.4, lineHeight:1.15, color:UI.ink }}>{role === "Student" ? "Hi, " + first + "!" : s.name}</h1>
-          <div style={{ fontSize:14, color:UI.sub, marginTop:3 }}>Class {s.class}{s.section}{s.roll_number ? " · Roll no " + s.roll_number : ""}{s.admission_number ? " · Adm no " + s.admission_number : ""}</div>
+          <div style={{ fontSize:14, color:UI.sub, marginTop:3 }}>Class {s.class}{s.section}{s.roll_number ? " · Roll no " + s.roll_number : ""}{s.admission_number && !lit ? " · Adm no " + s.admission_number : ""}</div>
           {h && <div style={{ display:"inline-flex", alignItems:"center", gap:6, background:"white", border:"1px solid " + UI.ink, borderRadius:20, padding:"3px 10px", marginTop:6, fontSize:12, fontWeight:800 }}>
             <HouseDot house={s.house} /> {s.house} House{Number(s.house_points) ? " · " + Number(s.house_points) + " points earned" : ""}</div>}
         </div>
@@ -1362,7 +1531,7 @@ function FamilyHome({ role }) {
         }} />}
       </Card>
 
-          {role === "Student" && <FamilyHouseRace totals={data.house_totals} house={s.house} />}
+          {role === "Student" && !lit && <FamilyHouseRace totals={data.house_totals} house={s.house} />}
         </React.Fragment>)}
 
       {sec === "fix" && (
@@ -1378,7 +1547,7 @@ function FamilyHome({ role }) {
           <Card>
                   {exams.length === 0 ? quiet("No marks have been entered yet.") : (
               <React.Fragment>
-                {examsByDate.length > 1 && <TrendChart who={first} points={examsByDate.map(g=>({ label:g.exam_type, a:examPct(g), b:null }))} />}
+                {examsByDate.length > (lit ? 6 : 1) && <TrendChart who={first} points={examsByDate.map(g=>({ label:g.exam_type, a:examPct(g), b:null }))} />}
                 <div style={{ marginTop:examsByDate.length > 1 ? 10 : 0 }}>
                   {examsByDate.slice().reverse().map((g, i)=>{
                     const got = g.rows.reduce((a, m)=>a + Number(m.score), 0), max = g.rows.reduce((a, m)=>a + Number(m.max_marks), 0);
@@ -1423,7 +1592,7 @@ function FamilyHome({ role }) {
             <div style={{ fontSize:13, color:"var(--sub)", marginTop:4 }}>
               {att.absent} absent · {att.late} late · {att.leave} on leave · {att.days} day(s) marked · last on {examFmtDate(att.last_date)}
             </div>
-            {(s.attendance_months || []).length > 1 && (
+            {(s.attendance_months || []).length > (lit ? 6 : 1) && (
               <div style={{ display:"flex", gap:8, alignItems:"flex-end", marginTop:12 }}>
                 {s.attendance_months.map(m=>{
                   const p = m.periods > 0 ? Math.round(100 * m.present / m.periods) : 0;
@@ -1477,7 +1646,8 @@ function GapStack({ g, legend=true }) {
 function gapCodesText(g) { return ((g && g.codes) || []).map(c=>c.meaning).join("; "); }
 function gapDay(ts) { return ts ? examFmtDate(String(ts).slice(0, 10)) : ""; }
 
-function GapQuiz({ gap, onDone, kind="gap" }) {
+function GapQuiz(props) { const [step, setStep] = useState(0); return <KidFocus step={step}><GapQuizPage {...props} onMarked={()=>setStep(1)} /></KidFocus>; }
+function GapQuizPage({ gap, onDone, onMarked, kind="gap" }) {
   const [quiz, setQuiz]     = useState(null);     // { attempt_id, questions }
   const [ans, setAns]       = useState({});
   const [at, setAt]         = useState(0);
@@ -1510,10 +1680,12 @@ function GapQuiz({ gap, onDone, kind="gap" }) {
     try {
       const res = await db.rpc(kind === "habit" ? "habit_quiz_submit" : "gap_quiz_submit", { p_attempt_id:quiz.attempt_id, p_answers:ans });
       if (res.error) { console.error("[quiz submit]", res.error); setErr(dbErrText(res.error)); return; }
-      setResult(res.data);
+      setResult(res.data); if (onMarked) onMarked();
     } catch(e) { console.error("[quiz submit]", e); setErr("Could not send the answers. Check the internet connection and try again."); }
     finally { setBusy(false); }
   };
+  const asked = (quiz && quiz.questions) || [], tones = asked.map(x=>{ const r = result && (result.review || []).find(y=>y.question_id === x.id); return result ? (r && r.chosen === r.correct ? "on" : "hot") : ans[x.id] ? "on" : "hole"; });
+  useDraw(asked.length ? <DrawQuiz tones={tones} at={result ? -1 : at} big={result ? result.correct + " of " + result.total : "Question " + (at + 1)} text={result ? "right" : openCount(tones.filter(x=>x === "hole").length, "question") + " to answer"} onPick={result ? null : (k)=>{ setAt(k); setHint(false); }} /> : null, asked.length ? tones.join() + at + (result ? "r" : "") : "");
   const head = (
     <Card>
       <div style={{ display:"flex", justifyContent:"space-between", alignItems:"center", gap:8 }}>
@@ -1571,7 +1743,7 @@ function GapQuiz({ gap, onDone, kind="gap" }) {
         </div>
         {q.hint && (hint
           ? <div style={{ fontSize:13, color:"var(--ink)", background:"var(--pale)", borderRadius:10, padding:"8px 10px", marginTop:10 }}>Hint: {q.hint}</div>
-          : <button onClick={()=>setHint(true)} style={{ marginTop:10, background:"none", border:"none", color:"var(--navy)", fontWeight:800, fontSize:13, cursor:"pointer", fontFamily:font, padding:0 }}>Show a hint</button>)}
+          : <button onClick={()=>setHint(true)} style={{ marginTop:10, background:"none", border:"none", color:"var(--navy)", fontWeight:800, fontSize:13, cursor:"pointer", fontFamily:font, padding:0, minHeight:44 }}>Show a hint</button>)}
       </Card>
       {err && <Card><div style={{ fontSize:13, color:"#B42318", fontWeight:600 }}>{err}</div></Card>}
       <div style={{ display:"flex", gap:8 }}>
@@ -1617,6 +1789,14 @@ function FamilyGaps({ studentId, role, brief=false, onOpen, empty=false }) {
     } catch(e) { console.error("[gap reason]", e); setErr("Could not save. Try again."); }
     finally { setBusy(false); }
   };
+  const wall = useKid() && !brief && !quizGap && gaps.length > 0 ? gaps.reduce((rows, g)=>{
+    let r = rows.find(x=>x.name === g.subject); if (!r) { r = { name:g.subject, items:[] }; rows.push(r); }
+    const due = !!g.retest_due, done = g.status === "closed" && !due, wait = g.status === "ready", ask = role === "Student" && Number(g.bank) >= 3;
+    r.items.push({ id:g.id, topic:g.topic, tone:done ? "on" : wait ? "half" : "hole", o:done ? 0 : wait ? 1 : 2, note:done ? "Fixed" : wait ? "Waiting for the teacher" : due ? "Time to check it again" : g.passes > 0 ? "One more quiz to pass" : "To practise", act:!done && !wait && ask ? (due ? "Check again" : "Practise") : "" });
+    return rows; }, []) : null;
+  if (wall) wall.forEach(r=>r.items.sort((a, b)=>a.o - b.o));
+  const left = gaps.filter(g=>g.status !== "closed" || g.retest_due).length, wallSig = wall ? JSON.stringify(wall) : "";
+  useDraw(wall && <DrawWall rows={wall} big={left ? openCount(left, "topic") + " to fix" : "All fixed"} text={left ? (role === "Student" ? "Tap a hole to fill it" : "Tap a brick to see it") : ""} onAct={(id)=>setQuizGap(gaps.find(g=>g.id === id))} />, wallSig);
   if (quizGap) return <GapQuiz gap={quizGap} onDone={()=>{ setQuizGap(null); setTick(t=>t + 1); }} />;
   if (gaps.length === 0) return empty ? <Card><div style={{ fontSize:14, color:"var(--ink)", fontWeight:700 }}>No topic to fix right now.</div><div style={{ fontSize:13, color:"var(--sub)", marginTop:4 }}>A topic comes here when an exam question loses marks.</div></Card> : null;
   const needed = Number(data.passes_needed) || 2;
@@ -2428,8 +2608,11 @@ function StudentFixes() {
     })();
     return ()=>{ alive = false; };
   }, []);
+  const lit = useKid(), f = list.find(x=>x.id === open);
+  // Inside the frame the picture to move stands above the page (beside it on a computer).
+  const found = (i)=>setSeen(s=>(s[open] || []).indexOf(i) >= 0 ? s : { ...s, [open]:(s[open] || []).concat([i]) });
+  useDraw(f && <div className="kd fx" data-draw="fix"><FixPicture key={f.id} name={f.picture} onFound={found} /></div>, f ? "fix " + f.id : "");
   if (list.length === 0) return null;
-  const f = list.find(x=>x.id === open);
   // Mistakes of the student (marks or teacher) come first. The ones opened to the whole class are named as common, never as the student's own.
   const mine = list.filter(x=>x.from !== "common"), common = list.filter(x=>x.from === "common"), todo = mine.filter(x=>!x.passed).length;
   const why = (x)=>x.from === "common" ? "" : Number(x.others) > 0 ? plural(x.others, "classmate") + " got this too" : x.from === "teacher" ? "From your teacher" : x.by_topic ? "Your marks point to this" : "Your marks show a " + String(x.meaning || "").toLowerCase() + " mistake. This is a common one.";
@@ -2441,15 +2624,15 @@ function StudentFixes() {
   if (f) {
     const got = seen[f.id] || [];
     return (
-      <div className="fx" data-fix={f.id}>
+      <KidFocus key={f.id}><div className="fx" data-fix={f.id}>
         <button className="fx-back" onClick={()=>setOpen("")}><Ic n="back" />All mistakes</button>
         <div><h1>{f.content.why}</h1><div className="fx-sub" style={{ marginTop:4 }}>{f.subject}</div></div>
         <FixAnswer c={f.content} />
-        <div className="fx-stage"><FixPicture name={f.picture} onFound={i=>setSeen(s=>(s[f.id] || []).indexOf(i) >= 0 ? s : { ...s, [f.id]:(s[f.id] || []).concat([i]) })} /></div>
+        {!lit && <div className="fx-stage"><FixPicture name={f.picture} onFound={found} /></div>}
         <div className="fx-card"><h2>What to find</h2><FixFinds c={f.content} seen={got} /></div>
         <FixCheck key={f.id} fix={f} onPassed={()=>setList(l=>l.map(x=>x.id === f.id ? { ...x, passed:true } : x))} />
         <FixVideo v={f.content.video} />
-      </div>);
+      </div></KidFocus>);
   }
   return (
     <div className="fx" data-fixes="1">
@@ -2599,6 +2782,7 @@ function TeacherFixes({ cs, showToast }) {
 // ─── Houses and events — Stage 12: saved in the database, same for everyone ───
 const HOUSE_NAMES = ["Red","Blue","Green","Yellow"];
 const POINT_CATEGORIES = ["Academic","Sports","Cultural","Behaviour","Other"];
+const HOUSE_CUBE = { Red:["#d64545", "#f29a9a", "#8f2525"], Blue:["#3182ce", "#8fc4ee", "#1d5488"], Green:["#38a169", "#93d9b2", "#226a43"], Yellow:["#d69e2e", "#f2cf7e", "#91681a"] };
 function HouseBoard({ refresh }) {
   const [board, setBoard] = useState(null);
   const [err, setErr] = useState("");
@@ -2614,7 +2798,10 @@ function HouseBoard({ refresh }) {
     })();
     return ()=>{ alive = false; };
   }, [refresh]);
-  const lit = !!React.useContext(OpenCtx);
+  const lit = !!React.useContext(OpenCtx), kid = useKid(), race = ((board && board.totals) || []).slice().sort((a, b)=>Number(b.points) - Number(a.points)), best = race.length ? Number(race[0].points) : 0;
+  const stacks = kid && best > 0 ? race.map((x, i)=>({ id:x.house, label:x.house, blocks:Array.from({ length:Math.max(1, Math.round(9 * Number(x.points) / best)) }, ()=>"on"), faces:HOUSE_CUBE[x.house], big:String(Number(x.points)),
+    text:x.house + (i === 0 ? (race[1] && Number(race[1].points) === best ? ", level at the top" : ", in the lead") : Number(x.points) === best ? ", level at the top" : ", " + (best - Number(x.points)) + " behind " + race[0].house) })) : null, stackSig = stacks ? JSON.stringify(stacks) : "";
+  useDraw(stacks && <DrawTowers name="houses" cols={stacks} rows={9} />, stackSig);
   if (err) return <Card><div style={{ fontSize:13, color:"#B42318", fontWeight:600 }}>{err}</div></Card>;
   if (!board) return <Card><div style={{ fontSize:13, color:"var(--sub)" }}>Loading…</div></Card>;
   const totals = (board.totals || []).slice().sort((a, b)=>Number(b.points) - Number(a.points));
@@ -2622,7 +2809,7 @@ function HouseBoard({ refresh }) {
   const any = totals.some(t=>Number(t.points) > 0);
   return (
     <React.Fragment>
-      <Card style={lit ? {} : { background:"linear-gradient(135deg,var(--navy),var(--navy))" }}>
+      {stacks ? null : <Card style={lit ? {} : { background:"linear-gradient(135deg,var(--navy),var(--navy))" }}>
         {lit ? <Ttl>House standings</Ttl> : <div style={{ textAlign:"center", color:"rgba(255,255,255,0.5)", fontSize:12, fontWeight:700, letterSpacing:2, textTransform:"uppercase", marginBottom:14 }}>House standings</div>}
         {!any && <div style={{ color:lit ? "var(--sub)" : "rgba(255,255,255,0.7)", fontSize:13, textAlign:"center", marginBottom:10 }}>No house points have been awarded yet.</div>}
         {totals.map((t, i)=>{
@@ -2638,7 +2825,7 @@ function HouseBoard({ refresh }) {
             </div>
           );
         })}
-      </Card>
+      </Card>}
       {(board.top_students || []).length > 0 && (
         <Card>
           <Ttl>Top students</Ttl>
@@ -2665,8 +2852,8 @@ function HouseBoard({ refresh }) {
 }
 function StudentHouses() {
   return (
-    <div style={{ padding:"16px 16px 80px", display:"flex", flexDirection:"column", gap:14 }}>
-      <div style={{ fontSize:20, fontWeight:700, fontFamily:fontHead, color:"var(--ink)" }}>Houses</div>
+    <div className="os-page" style={{ padding:"16px 16px 80px", display:"flex", flexDirection:"column", gap:14 }}>
+      <h1 style={{ fontSize:20, fontWeight:700, fontFamily:fontHead, color:"var(--ink)" }}>Houses</h1>
       <HouseBoard refresh={0} />
     </div>
   );
@@ -2823,6 +3010,8 @@ function EventsList({ canAdd, showToast }) {
     } catch(x) { console.error("[event cancel]", x); setErr("Could not remove the event. Try again."); }
     finally { setBusy(false); }
   };
+  const dates = (events || []).filter(e=>e.event_date).map(e=>({ date:String(e.event_date).slice(0, 10), title:e.title }));
+  useDraw(!canAdd && events ? <DrawMonth events={dates} /> : null, !canAdd && events ? "month" + JSON.stringify(dates) : "");
   const cc = { Academic:["var(--navy)","var(--pale)"], Sports:["var(--navy)","var(--pale)"], Cultural:["var(--navy)","var(--pale)"] };
   const shown = (events || []).filter(e=>filter === "All" || e.category === filter);
   return (
@@ -2873,8 +3062,8 @@ function EventsList({ canAdd, showToast }) {
 }
 function StudentEvents() {
   return (
-    <div style={{ padding:"16px 16px 80px", display:"flex", flexDirection:"column", gap:14 }}>
-      <div style={{ fontSize:20, fontWeight:700, fontFamily:fontHead, color:"var(--ink)" }}>Events</div>
+    <div className="os-page" style={{ padding:"16px 16px 80px", display:"flex", flexDirection:"column", gap:14 }}>
+      <h1 style={{ fontSize:20, fontWeight:700, fontFamily:fontHead, color:"var(--ink)" }}>Events</h1>
       <EventsList canAdd={false} />
     </div>
   );
@@ -10317,6 +10506,8 @@ function StudyScreen() {
     setAiLoading(false);
   };
 
+  const shelf = syllabus && !subject ? Object.keys(syllabus).map(k=>{ const n = syllabus[k].sections.reduce((a, x)=>a + x.chapters.length, 0); return { id:k, n, note:openCount(n, "chapter") }; }) : [];
+  useDraw(shelf.length ? <DrawShelf books={shelf} onPick={(k)=>{ setSubject(k); setSecIdx(0); setChapter(null); }} /> : null, shelf.length ? klass + JSON.stringify(shelf) : "");
   if (studyErr) return (
     <div style={{padding:"16px 16px 80px"}}><Card style={{background:"#FEF3F2"}}><div style={{fontSize:14,color:"#B42318"}}>{studyErr}</div></Card></div>
   );
@@ -10327,42 +10518,20 @@ function StudyScreen() {
 
   // ── Subject Selection ──────────────────────────────────────────────────────
   if (!subject) return (
-    <div style={{padding:"16px 16px 80px",display:"flex",flexDirection:"column",gap:14}}>
-      <div style={{fontSize:20, fontWeight:700, fontFamily:fontHead,color:"var(--ink)"}}>Study & Learn</div>
-      <Card style={{background:"linear-gradient(135deg,var(--navy),var(--navy))",color:"white"}}>
-        <div style={{fontSize:14,fontWeight:800}}>Class {klass} — Telangana State Board</div>
-        <div style={{fontSize:12,opacity:0.6,marginTop:4}}>
-          {subjectList.length>0 ? subjectList.length + " books · SCERT textbooks · Tap to explore" : "The syllabus for this class is not loaded yet"}
+    <div className="os-page">
+      <div>
+        <h1>Study</h1>
+        <div className="os-sub">{subjectList.length>0 ? "Class " + klass + ", " + openCount(subjectList.length, "book") : "The syllabus for Class " + klass + " is not loaded yet"}</div>
+      </div>
+      {classes.length>1 && (
+        <div className="os-tabs" style={{display:"flex"}}>
+          {classes.map(c=><button key={c} aria-pressed={c===klass} onClick={()=>{ setKlass(c); setSubject(null); setChapter(null); }}>Class {c}</button>)}
         </div>
-        {classes.length>1 && (
-          <div style={{display:"flex",gap:6,marginTop:12,flexWrap:"wrap"}}>
-            {classes.map(c=>(
-              <div key={c} onClick={()=>{ setKlass(c); setSubject(null); setChapter(null); }}
-                style={{background:c===klass?"#FFFFFF":"rgba(255,255,255,0.1)",color:c===klass?"var(--navy)":"white",
-                  borderRadius:8,padding:"5px 11px",fontSize:12,fontWeight:800,cursor:"pointer"}}>Class {c}</div>
-            ))}
-          </div>
-        )}
-      </Card>
-      <div style={{display:"flex",flexDirection:"column",gap:10}}>
+      )}
+      <div className="os-rows">
         {subjectList.map(sub=>{
-          const sd=syllabus[sub];
-          const chapCount = sd.sections.reduce((t,s)=>t+s.chapters.length,0);
-          return (
-            <div key={sub} onClick={()=>{setSubject(sub);setSecIdx(0);setChapter(null);}}
-              style={{background:"white",borderRadius:14,padding:"14px 16px",cursor:"pointer",
-                border:"1px solid var(--ink)",display:"flex",alignItems:"center",gap:14,
-                border:`1.5px solid ${sd.light}`}}>
-              <div style={{width:50,height:50,borderRadius:12,background:sd.light,
-                display:"flex",alignItems:"center",justifyContent:"center",fontSize:26,flexShrink:0,color:UI.navy}}><Ic n="book" s={26} /></div>
-              <div style={{flex:1}}>
-                <div style={{fontSize:15,fontWeight:800,color:"var(--ink)"}}>{sub}</div>
-                <div style={{fontSize:12,color:"#5B6478",marginTop:2}}>{chapCount} {chapCount===1?"chapter":"chapters"}</div>
-                {sd.exam && <div style={{fontSize:12,color:sd.color,fontWeight:700,marginTop:2}}>{sd.exam}</div>}
-              </div>
-              <div style={{fontSize:20,color:"#5B6478"}}>›</div>
-            </div>
-          );
+          const n = syllabus[sub].sections.reduce((a,s)=>a+s.chapters.length,0);
+          return <OpenRow key={sub} name={sub} icon="book" title={sub} sub={openCount(n, "chapter")} onClick={()=>{setSubject(sub);setSecIdx(0);setChapter(null);}} />;
         })}
       </div>
       <AiBtn onOpen={()=>setAiOpen(true)}/>
@@ -10376,39 +10545,25 @@ function StudyScreen() {
 
   // ── Chapter Selection ──────────────────────────────────────────────────────
   if (!chapter) return (
-    <div style={{padding:"16px 16px 80px",display:"flex",flexDirection:"column",gap:14}}>
-      <div style={{display:"flex",alignItems:"center",gap:10}}>
-        <BtnBack onClick={()=>setSubject(null)}/>
-        <div style={{fontSize:17, fontWeight:700, fontFamily:fontHead,color:"var(--ink)"}}>{subject}</div>
+    <div className="os-page">
+      <BtnBack onClick={()=>setSubject(null)}/>
+      <div>
+        <h1>{subject}</h1>
+        <div className="os-sub">Class {klass}, {openCount(sections.reduce((a,s)=>a+s.chapters.length,0), "chapter")}</div>
       </div>
-      <Card style={{background:`linear-gradient(135deg,${sd.color}cc,${sd.color})`,color:"white"}}>
-        <div style={{fontSize:13,fontWeight:800}}>{sd.exam || ("Class " + klass + " · " + subject)}</div>
-      </Card>
       {sections.length>1&&(
-        <div style={{display:"flex",gap:6,overflowX:"auto"}}>
-          {sections.map((s,i)=>(
-            <button key={i} onClick={()=>setSecIdx(i)} style={{padding:"8px 14px",borderRadius:20,border:"none",
-              cursor:"pointer",whiteSpace:"nowrap",background:secIdx===i?sd.color:"var(--pale)",
-              color:secIdx===i?"white":"var(--sub)",fontWeight:700,fontSize:12,fontFamily:font}}>{s.title}</button>
-          ))}
+        <div className="os-tabs" style={{display:"flex"}}>
+          {sections.map((s,i)=><button key={i} aria-pressed={secIdx===i} onClick={()=>setSecIdx(i)}>{s.title}</button>)}
         </div>
       )}
-      <div style={{fontSize:13,fontWeight:800,color:"#5B6478",textTransform:"uppercase",letterSpacing:1}}>{curSec.title}</div>
-      {curSec.chapters.map((ch,i)=>(
-        <div key={ch.id} onClick={()=>{setChapter(ch);setTab("notes");resetQuiz();}}
-          style={{background:"white",borderRadius:14,padding:"14px 16px",cursor:"pointer",
-            border:"1px solid var(--ink)",border:`1.5px solid ${sd.light}`}}>
-          <div style={{display:"flex",alignItems:"flex-start",gap:12}}>
-            <div style={{width:34,height:34,borderRadius:8,background:sd.light,display:"flex",
-              alignItems:"center",justifyContent:"center",fontSize:14,fontWeight:800,color:sd.color,flexShrink:0}}>{ch.no}</div>
-            <div style={{flex:1}}>
-              <div style={{fontSize:14,fontWeight:800,color:"var(--ink)"}}>{ch.title}</div>
-              <div style={{fontSize:12,color:"#5B6478",marginTop:4,lineHeight:1.5}}>{[ch.translit, ch.topics.slice(0,3).join(" · ")].filter(Boolean).join(" · ")}</div>
-            </div>
-            <div style={{fontSize:18,color:"#5B6478"}}>›</div>
-          </div>
-        </div>
-      ))}
+      <div className="os-rows">
+        {curSec.chapters.map(ch=>(
+          <div key={ch.id} className="os-rowbox"><button className="os-row" onClick={()=>{setChapter(ch);setTab("notes");resetQuiz();}}>
+            <span className="os-ic kd-no">{ch.no}</span>
+            <span className="os-tx"><b>{ch.title}</b><small>{ch.translit || openCount(ch.topics.length, "topic")}</small></span>
+            <span className="os-chev"><Ic n="chev" s={18} w={2.4} /></span></button></div>
+        ))}
+      </div>
       <AiBtn onOpen={()=>setAiOpen(true)}/>
       {aiOpen&&<AiTutorModal messages={aiMsgs} input={aiInput} setInput={setAiInput} onSend={sendAI} loading={aiLoading} onClose={()=>setAiOpen(false)}/>}
     </div>
@@ -10419,10 +10574,11 @@ function StudyScreen() {
   const cq = qs[quizIdx];
 
   return (
-    <div style={{padding:"16px 16px 80px",display:"flex",flexDirection:"column",gap:14}}>
-      <div style={{display:"flex",alignItems:"center",gap:8}}>
-        <BtnBack onClick={()=>setChapter(null)}/>
-        <div style={{fontSize:14,fontWeight:800,color:"var(--ink)",flex:1,fontFamily:font,lineHeight:1.3}}>{chapter.title}</div>
+    <div className="os-page">
+      <BtnBack onClick={()=>setChapter(null)}/>
+      <div>
+        <h1>{chapter.title}</h1>
+        <div className="os-sub">{subject}, chapter {chapter.no}</div>
       </div>
 
       {/* Readings / parts of this chapter */}
@@ -10457,10 +10613,10 @@ function StudyScreen() {
             {chapter.unit && <div style={{fontSize:13,color:"var(--sub)",marginBottom:6}}>{chapter.unit}</div>}
             <div style={{fontSize:13,color:"var(--sub)",lineHeight:1.6}}>Study notes for this chapter have not been added yet. Use the videos tab or ask the AI Tutor.</div>
           </Card>
-          <div onClick={()=>setAiOpen(true)} style={{background:`linear-gradient(135deg,${sd.color},${sd.color}cc)`,
-            borderRadius:12,padding:"14px",textAlign:"center",cursor:"pointer",color:"white",fontWeight:800,fontSize:14,fontFamily:font}}>
-            Ask AI Tutor to explain "{chapter.title}"
-          </div>
+          <button onClick={()=>setAiOpen(true)} style={{background:"var(--navy)",border:"none",minHeight:52,
+            borderRadius:14,padding:"14px",textAlign:"center",cursor:"pointer",color:"white",fontWeight:700,fontSize:15,fontFamily:font}}>
+            Ask the AI tutor to explain it
+          </button>
         </div>
       )}
 
@@ -10571,15 +10727,14 @@ function StudyScreen() {
 
 function AiBtn({onOpen}){
   return (
-    <button onClick={onOpen} aria-label="Ask the AI tutor" style={{position:"fixed",bottom:"calc(var(--ps-navh, 66px) + 16px)",right:16,minHeight:56,padding:"0 18px 0 14px",borderRadius:28,border:"1.5px solid var(--ink)",
+    <button className="ai-btn" onClick={onOpen} aria-label="Ask the AI tutor" style={{position:"fixed",bottom:"calc(var(--ps-navh, 66px) + 16px)",right:16,minHeight:56,padding:"0 18px 0 14px",borderRadius:28,border:"1.5px solid var(--ink)",
       background:UI.navy,color:"white",display:"flex",alignItems:"center",gap:8,fontSize:15,fontWeight:800,fontFamily:font,cursor:"pointer",zIndex:200}}><Ic n="spark" s={22} />Ask AI</button>
   );
 }
 
 function BtnBack({onClick}){
   return (
-    <button onClick={onClick} style={{background:"var(--pale)",border:"none",borderRadius:10,
-      padding:"8px 12px",cursor:"pointer",fontFamily:font,fontWeight:700,fontSize:13,color:"var(--sub)",flexShrink:0}}>← Back</button>
+    <button className="os-back" onClick={onClick} style={{fontFamily:font,flexShrink:0}}><Ic n="back" s={18} w={2.2} />Back</button>
   );
 }
 
@@ -10682,7 +10837,7 @@ function App() {
   }, []);
   // Stage 22: the width of the page and where the menu sits are set in the page styles (.ps-app):
   // bottom tabs on a phone, a rail on a tablet, a sidebar on a computer. Staff screens get more room than family screens.
-  const staffRole = role === "Teacher" || role === "Principal";
+  const staffRole = role === "Teacher" || role === "Principal", kidLook = (role === "Student" || role === "Parent");
 
   useEffect(() => {
     let cancelled = false;
@@ -10868,7 +11023,7 @@ function App() {
   );
 
   return (
-    <div className={"ps-app " + (staffRole ? "ps-role-staff" : "ps-role-family") + (staffRole ? " ps-open" : "")}>
+    <div className={"ps-app " + (staffRole ? "ps-role-staff" : "ps-role-family") + (staffRole ? " ps-open" : kidLook ? " ps-open ps-kid" : "")}>
       <header className="ps-top">
         <div className="ps-brand">
           <div className="ps-mark" aria-hidden="true">S</div>
@@ -10900,7 +11055,7 @@ function App() {
           </div>
         )}
         <div className="ps-content">
-          <NavCtx.Provider value={nav}>{staffRole ? <OpenFrame nav={nav} tab={activeTab} mine={role === "Teacher"}>{renderContent()}</OpenFrame> : renderContent()}</NavCtx.Provider>
+          <NavCtx.Provider value={nav}>{staffRole ? <OpenFrame nav={nav} tab={activeTab} mine={role === "Teacher"}>{renderContent()}</OpenFrame> : kidLook ? <KidFrame tab={activeTab}>{renderContent()}</KidFrame> : renderContent()}</NavCtx.Provider>
         </div>
       </main>
       {pwdOpen && <ChangePassword onClose={()=>setPwdOpen(false)} />}

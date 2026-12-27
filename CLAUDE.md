@@ -145,6 +145,13 @@ GTM constraint: Telugu AI tutor content tied to SCERT syllabus. School product i
   **All tools** opens on nine tiles; the nav button always leads back to them. Leaving with unsaved edits still asks first, now also from a desk.
   **Checked:** test files changed for the new wording (`day_test.js`, `app_test.js`), every behaviour in them kept; 32 screens at 320, 390, 768, 1024 and 1366 with invented people, every kind of button pressed at 390, text contrast of at least 4 to 1; the two ways of saving attendance. **Fixed on the way:** House standings were white on white in the principal's House points. The class picture inside a mistake fix had no height on a computer; inside the frame the big classroom is now the one to tap (`TeacherFixes`). **NOT checked:** a real sign-in, a real phone, the Android app.
 
+- **Stage 31 (2026-12-27)**: **The student's and the parent's login: pictures made of blocks.** `KidFrame` puts one picture above the page on a phone and beside it on a computer; the styles are Stage 29's (`ps-open ps-kid`). Both roles share screens, so they changed together. Nothing in the database changes, and every number comes from the reads that were already there.
+  **How a screen puts up its picture:** `useDraw(<DrawTowers ... />, sig)`, where `sig` holds what the picture shows ("" takes it down). Outside `KidFrame` it does nothing, so the staff's screens and the tests see the pages as before. `useKid()` says whether the frame is there.
+  **Pictures:** `DrawTowers` (periods of the week, exams, months, houses; a tap or a slide picks one), `DrawWall` (topics to fix: a brick is fixed, a hole is not, a hole with 3 or more questions starts its quiz), `DrawQuiz` (one brick for each question), `DrawShelf` (subjects), `DrawMonth` (events), and the six moving pictures of the mistake fixes.
+  **One thing at a time:** a quiz or an open fix sits in `KidFocus`; the rest of the page is hidden by `:has([data-focus])` until Back or Done. **Home** asks for the feedback and the week side by side, so the week shows sooner.
+  **Fixed on the way:** "Ask AI Tutor to explain" was white on white, and was not a button.
+  **Checked:** a new group in `fam_test.js`; 29 student and 20 parent screens at 320, 390, 768, 1024 and 1366 with an invented family; every kind of button pressed at 390; text contrast of at least 4 to 1. **NOT checked:** a real sign-in, a real phone, the Android app.
+
 ### Still on mock data
 - ClassOverview / Performance / Insights tabs (teacher view)
 - Study tab quizzes: empty ("coming soon")
