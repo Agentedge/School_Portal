@@ -239,3 +239,5 @@ They could not be read in the online copy before. They are not in the live sylla
 - Maths p. 38: the letter d is missing from the overlap in the third Venn picture.
 - Biology p. 114 gives milk secretion to the wrong hormone (p. 115 is right). p. 186 "4 pairs each" does not fit its own list of strips.
 - "Recover" means getting something useful out of waste in Class 8, but making good what was taken, as by planting trees, in Class 10 (p. 241).
+
+- Class 10 Maths ch 1, "Which rational numbers terminate", question on 27/150, option C ("both 2 and 5, and that is enough"): the mistake named there (both 2 and 5 must be present) is not the one the option shows (2 or 5 being present is enough, whatever else is there). The right answer is right. Found on 2026-12-28.

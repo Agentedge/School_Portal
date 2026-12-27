@@ -223,6 +223,12 @@
     .kd-no { font-family:var(--head); font-size:19px; font-weight:650; } .ps-open .ai-btn { border:none !important; box-shadow:0 2px 0 #0f3c60, 0 12px 24px -6px rgba(16,50,82,.5); }
     .os-stage .fx-pic { padding-top:8px; } .ps-kid .ps-content h1 { overflow-wrap:break-word; } .kd-key { display:flex; flex-wrap:wrap; gap:4px 15px; margin-top:10px; font-size:14px; font-weight:600; color:var(--sub); } .kd-key i { display:inline-block; width:15px; height:15px; margin-right:7px; border-radius:4px; vertical-align:-2px; background:#2a7ab8; } .kd-key .half { background:#9cc6e3; } .kd-key .hole { background:#fff; box-shadow:inset 0 0 0 2px #c9482d; }
     /* the concept map: what a topic builds on, the topic, what it leads to. One under the other on a phone, side by side where there is room */
+    .qb-card { background:#fff; border-radius:18px; padding:15px 16px; box-shadow:0 1px 0 #cfdde8, 0 8px 18px -14px rgba(16,50,80,.5), 0 0 0 1px #e1eaf1; display:flex; flex-direction:column; gap:10px; min-width:0; }
+    .qb-card p { margin:0; overflow-wrap:break-word; } .qb-q { font-size:16px; font-weight:700; line-height:1.4; color:var(--ink); white-space:pre-line; } .qb-top { display:flex; flex-wrap:wrap; gap:6px 10px; font-size:13.5px; font-weight:700; color:var(--sub); }
+    .qb-opts { display:grid; gap:6px; margin:0; padding:0; list-style:none; } .qb-opts li { display:grid; grid-template-columns:24px minmax(0,1fr) auto; gap:8px; align-items:start; padding:9px 11px; border-radius:12px; background:var(--ground); font-size:15px; line-height:1.35; color:var(--ink); overflow-wrap:anywhere; } .qb-opts li > b { font-weight:800; color:var(--sub); }
+    .qb-opts li.right { background:#e3f3e8; box-shadow:inset 0 0 0 1.5px #2e7d4f; font-weight:700; } .qb-opts li.right > b, .qb-opts em { color:#1f6b40; } .qb-opts em { font-style:normal; font-size:13.5px; font-weight:800; white-space:nowrap; }
+    .qb-why { font-size:14px; line-height:1.45; color:var(--text); } .qb-why b { color:var(--ink); }
+    @media (max-width:419px) { .qb-opts li { grid-template-columns:20px minmax(0,1fr); } .qb-opts em { grid-column:2; } }
     .cm-box { container-type:inline-size; } .cm { display:grid; grid-template-columns:minmax(0, 1fr); } .cm small { font-size:13.5px; font-weight:600; line-height:1.3; }
     .cm-side { display:flex; flex-direction:column; gap:8px; } .cm-side > small { color:var(--text); font-weight:700; }
     .cm-side button, .cm-none { display:block; width:100%; padding:11px 13px; border:none; border-radius:14px; background:#fff; color:var(--ink); font:inherit; text-align:left; box-shadow:0 0 0 1.5px var(--soft); cursor:pointer; }
@@ -448,6 +454,7 @@ const ICONS = {
   eye:      <React.Fragment><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z" /><circle cx="12" cy="12" r="3" /></React.Fragment>,
   list:     <path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01" />,
   paper:    <React.Fragment><path d="M6 3h8l4 4v14H6z" /><path d="M14 3v4h4M9 12h6M9 16h6" /></React.Fragment>,
+  help:     <React.Fragment><circle cx="12" cy="12" r="9" /><path d="M9.4 9.4a2.7 2.7 0 1 1 3.9 2.4c-.9.5-1.3 1-1.3 1.9M12 17v.2" /></React.Fragment>,
   target:   <React.Fragment><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="5" /><circle cx="12" cy="12" r="1" /></React.Fragment>,
   flag:     <path d="M5 21V4M5 4h11l-2 4 2 4H5" />,
   spark:    <path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4zM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z" />,
@@ -8014,7 +8021,7 @@ function AdminPanel({ assignment, assignments=[], asgIdx=0, onPickAssignment, ro
         <div>
           <h1 style={{ fontFamily:fontHead, fontSize:"clamp(26px, 5vw, 34px)", fontWeight:700, letterSpacing:-0.5, lineHeight:1.1, color:UI.ink }}>{toolName(tab)}</h1>
         </div>
-        {assignments.length>1 && tab!=="concepts" && (
+        {assignments.length>1 && !["concepts","questions"].includes(tab) && (
           <div style={{ display:"flex", flexDirection:"column", gap:6, flex:"1 1 100%", maxWidth:420 }}>
                         <select id="tools-class" aria-label="Class to work on" value={asgIdx} onChange={e=>requestAssignmentChange(Number(e.target.value))}
               style={{ width:"100%", minHeight:48, padding:"10px 12px", borderRadius:8, border:"1.5px solid " + UI.ink,
@@ -8027,7 +8034,7 @@ function AdminPanel({ assignment, assignments=[], asgIdx=0, onPickAssignment, ro
             </select>
           </div>
         )}
-        {assignments.length===1 && assignment && tab!=="concepts" && (
+        {assignments.length===1 && assignment && !["concepts","questions"].includes(tab) && (
           <div style={{ fontSize:14, fontWeight:800, padding:"8px 14px", borderRadius:20, background:UI.pale, color:UI.navy, border:"1px solid " + UI.navy }}>Class {assignment.class}-{assignment.section}</div>
         )}
       </div>
@@ -8074,6 +8081,7 @@ function AdminPanel({ assignment, assignments=[], asgIdx=0, onPickAssignment, ro
       )}
 
       {/* CONCEPT MAP — Stage 32: what each topic builds on, read only */}
+      {tab==="questions" && <QuestionBank klass={assignment && SYLLABUS_CLASSES.includes(String(assignment.class)) ? String(assignment.class) : "9"} />}
       {tab==="concepts" && <ConceptMap klass={assignment && SYLLABUS_CLASSES.includes(String(assignment.class)) ? String(assignment.class) : "9"} pickClass />}
 
       {/* SAKHA — Stage 8: record a period, confirm what was covered */}
@@ -9241,8 +9249,8 @@ function PgBack({ onClick, label }) {
   if (React.useContext(OpenCtx)) return <button className="os-back" onClick={onClick}><Ic n="back" s={18} w={2.2} />{label}</button>;
   return <button onClick={onClick} style={{ alignSelf:"flex-start", minHeight:44, padding:"6px 12px", borderRadius:20, border:"1.5px solid var(--soft)", background:"white", color:"var(--ink)", fontWeight:800, fontSize:13, cursor:"pointer", fontFamily:font }}>← {label}</button>;
 }
-const SCHOOL_TOOLS = [["exams","paper","Exam papers"],["gaps","target","Learning gaps"],["sakha","mic","Recordings"],["syllabus","list","Syllabus"],["concepts","map","Concept map"],["house","trophy","House points"],["events","flag","Events"]];
-const TEACHER_TOOLS = [["marks","pen","Marks"],["attend","calendar","Attendance"],["homework","book","Homework"],["sakha","mic","Sakha"],["exams","paper","Exams"],["gaps","target","Gaps"],["syllabus","list","Syllabus"],["concepts","map","Concept map"],["house","trophy","Points"],["events","flag","Events"]];
+const SCHOOL_TOOLS = [["exams","paper","Exam papers"],["gaps","target","Learning gaps"],["sakha","mic","Recordings"],["syllabus","list","Syllabus"],["concepts","map","Concept map"],["questions","help","Questions"],["house","trophy","House points"],["events","flag","Events"]];
+const TEACHER_TOOLS = [["marks","pen","Marks"],["attend","calendar","Attendance"],["homework","book","Homework"],["sakha","mic","Sakha"],["exams","paper","Exams"],["gaps","target","Gaps"],["syllabus","list","Syllabus"],["concepts","map","Concept map"],["questions","help","Questions"],["house","trophy","Points"],["events","flag","Events"]];
 
 // ─── Stage 23: Ask (the teacher's voice assistant) ───
 // Ask: the teacher speaks, the answer is read aloud. The phone records 16 kHz mono sound (the kind the
@@ -10588,6 +10596,90 @@ function ConceptMap({ klass, subject, no, title, pickClass=false }) {
 }
 // The five subjects that have a concept map; the languages have none.
 const CONCEPT_SUBJECTS = ["Mathematics", "General Science", "Physical Science", "Biological Science", "Social Studies"];
+
+// ─── Question bank — Stage 33 ─────────────────────────────────────────────────
+// Teachers and the principal read every question with its right answer and the mistake each wrong answer shows.
+// Read only: biz_001.question_bank_read refuses everybody else, and nothing on this page can change or approve a question.
+function topicTitle(name) {
+  const n = String(name || ""); if (n.length <= 80) return n;
+  const whole = (t)=>t.split("(").length === t.split(")").length;      // never cut inside a bracket
+  const cut = [...n.matchAll(/[:;](?= )/g)].map(m=>m.index).find(i=>i >= 12 && i <= 80 && whole(n.slice(0, i)) && !/^(?:Theorem [\d.]+|Activity[- ]?\d+|Example \d+)$/.test(n.slice(0, i)));
+  if (cut) return n.slice(0, cut);
+  let t = n.slice(0, 78).replace(/[\s,;:(]+\S*$/, ""); if (!whole(t)) t = t.slice(0, t.lastIndexOf("(")).trim();
+  return t.length >= 12 ? t + "…" : n;
+}
+function QuestionCard({ q, no }) {
+  const why = [];                                  // wrong answers that show the same mistake stand together
+  q.options.filter(o=>!o.right && o.mistake).forEach(o=>{ const w = why.find(x=>x.text === o.mistake); if (w) w.labels.push(o.label); else why.push({ text:o.mistake, labels:[o.label] }); });
+  return (
+    <article className="qb-card" data-question={q.id}>
+      <div className="qb-top"><span>Question {no}</span>{q.level && <span>{q.level}</span>}{!q.open && <span style={{ color:"#b42318" }}>Not open to students</span>}</div>
+      <p className="qb-q">{q.text}</p>
+      <ul className="qb-opts">{q.options.map(o=><li key={o.label} className={o.right ? "right" : ""}><b>{o.label}</b><span>{o.text}</span>{o.right && <em>Right answer</em>}</li>)}</ul>
+      {why.map(w=><p key={w.text} className="qb-why"><b>{w.labels.join(", ")} {w.labels.length > 1 ? "show" : "shows"} this mistake.</b> {w.text}</p>)}
+      {q.hint && <p className="qb-why"><b>Hint for the student.</b> {q.hint}</p>}
+    </article>);
+}
+function QuestionBank({ klass }) {
+  const top = useRef(null), moved = useRef(false), back = useRef("");
+  const [cls, setCls] = useState(klass);
+  const [sub, setSub] = useState("");
+  const [rows, setRows] = useState(null);          // the chapters of the class
+  const [ch, setCh] = useState(null);
+  const [topics, setTopics] = useState(null);
+  const [topic, setTopic] = useState(null);
+  const [list, setList] = useState(null);
+  const [err, setErr] = useState("");
+  const [tick, setTick] = useState(0);
+  useEffect(()=>{ setCls(klass); setCh(null); setTopic(null); }, [klass]);
+  const load = (what, args, put)=>{
+    let alive = true; setErr(""); put(null);
+    (async ()=>{
+      try {
+        const { data, error } = await db.rpc(what, args);
+        if (!alive) return;
+        if (error) { console.error("[questions]", error); setErr(/fetch|network/i.test(error.message || "") ? "Could not load the questions. Check your connection." : dbErrText(error)); return; }
+        put(data || []);
+      } catch (e) { console.error("[questions]", e); if (alive) setErr("Could not load the questions. Check your connection."); }
+    })();
+    return ()=>{ alive = false; };
+  };
+  useEffect(()=>load("get_syllabus", { p_class:Number(cls) }, setRows), [cls, tick]);
+  useEffect(()=>{ if (ch) return load("question_bank_read", { p_chapter:ch.chapter_id }, setTopics); }, [ch, tick]);
+  useEffect(()=>{ if (ch && topic) return load("question_bank_read", { p_chapter:ch.chapter_id, p_topic:topic.id }, setList); }, [topic, tick]);
+  // A step in opens at its top; a step back lands on the row it came from.
+  useEffect(()=>{
+    const el = top.current, from = back.current; back.current = ""; if (!moved.current) { moved.current = true; return; }
+    const to = (from && el && el.querySelector(from)) || el; if (to && to.scrollIntoView) to.scrollIntoView({ block:to === el ? "start" : "center" });
+  }, [ch, topic]);
+  const goBack = ()=>{ setErr(""); if (topic) { back.current = "[data-topic='" + topic.id + "']"; setTopic(null); } else { back.current = "[data-chapter='" + ch.chapter_no + "']"; setCh(null); } };
+
+  const has = (rows || []).filter(r=>CONCEPT_SUBJECTS.includes(r.subject)), subs = sortSubjects([...new Set(has.map(r=>r.subject))]), curSub = subs.includes(sub) ? sub : subs[0] || "";
+  const chapters = has.filter(r=>r.subject === curSub).sort((a, b)=>a.chapter_no - b.chapter_no);
+  const wait = <Card><div style={{ fontSize:14, color:"var(--sub)" }}>Loading…</div></Card>;
+  const none = (t)=><Card><div style={{ fontSize:14, color:"var(--sub)" }}>{t}</div></Card>;
+  const row = (key, attr, onClick, icon, title, sub2, tag)=>(
+    <div key={key} className="os-rowbox"><button className="os-row" {...attr} onClick={onClick}>
+      {icon != null && <span className="os-ic kd-no">{icon}</span>}
+      <span className="os-tx"><b>{title}</b><small>{sub2}</small></span>{tag}
+      <span className="os-chev"><Ic n="chev" s={18} w={2.4} /></span></button></div>);
+  return (
+    <div ref={top} data-bank={topic ? "questions" : ch ? "topics" : "chapters"} style={{ display:"flex", flexDirection:"column", gap:12 }}>
+      {!ch && <Sel label="Class" value={cls} onChange={e=>setCls(e.target.value)} options={SYLLABUS_CLASSES.map(c=>({ value:c, label:"Class " + c }))} />}
+      {!ch && subs.length > 0 && <div className="os-tabs cm-chips" style={{ display:"flex" }}>{subs.map(s=><button key={s} data-chip={s} aria-pressed={s === curSub} onClick={()=>setSub(s)}>{s}</button>)}</div>}
+      {ch && <PgBack onClick={goBack} label={topic ? "Topics" : "Chapters"} />}
+      {ch && <div><h2 style={{ marginTop:0 }}>{topic ? topicTitle(topic.name) : ch.chapter_name}</h2>
+        <div className="os-sub">{"Class " + cls + ", " + ch.subject + ", chapter " + ch.chapter_no}</div>
+        {topic && topicTitle(topic.name) !== topic.name && <div style={{ marginTop:8, fontSize:14, lineHeight:1.5, color:"var(--text)" }}>{topic.name}</div>}</div>}
+      {!err && !(topic && list && !list.length) && <div data-note="unchecked" style={{ fontSize:14, color:"var(--text)", lineHeight:1.5 }}><b>No teacher has checked these questions yet.</b> Students get them as practice when a marked exam shows a mistake on the topic.</div>}
+      {err ? <Card><div style={{ fontSize:14, color:"var(--text)", marginBottom:10 }}>{err}</div><SoftBtn onClick={()=>setTick(n=>n + 1)}>Try again</SoftBtn></Card>
+        : !ch ? (!rows ? wait : chapters.length === 0 ? none("No chapters for this class yet.")
+            : <div className="os-rows">{chapters.map(r=>row(r.chapter_id, { "data-chapter":r.chapter_no }, ()=>{ setTopic(null); setCh(r); }, r.chapter_no, r.chapter_name, openCount(r.sub_concept_count || 0, "topic")))}</div>)
+        : !topic ? (!topics ? wait : topics.length === 0 ? none("This chapter has no topics yet.")
+            : <div className="os-rows">{topics.map(t=>row(t.id, { "data-topic":t.id }, ()=>setTopic(t), null, topicTitle(t.name), t.questions ? openCount(t.questions, "question") + (t.open < t.questions ? ", " + (t.open ? t.open + " open to students" : "not open to students") : "") : "No questions yet"))}</div>)
+        : (!list ? wait : list.length === 0 ? none("No questions on this topic yet.") : list.map((q, i)=><QuestionCard key={q.id} q={q} no={i + 1} />))}
+    </div>);
+}
 
 function StudyScreen() {
   const [mapOpen, setMapOpen]       = useState(false);
