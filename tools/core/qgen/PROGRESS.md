@@ -513,69 +513,69 @@ Languages wait. Topic codes and names are the ones in the database. Each block b
 
 | Chapter | Block | Topics | Status |
 |---|---|---|---|
-| 14 Statistics | A | 14.1, 14.2, 14.3, 14.4 | to do |
-| 14 Statistics | B | 14.5, 14.6, 14.7 | to do |
-| 14 Statistics | C | 14.8, 14.9, 14.10 | to do |
-| 14 Statistics | D | 14.11, 14.12, 14.13 | to do |
+| 14 Statistics | A | 14.1, 14.2, 14.3, 14.4 | drafted (48) |
+| 14 Statistics | B | 14.5, 14.6, 14.7 | drafted (36) |
+| 14 Statistics | C | 14.8, 14.9, 14.10 | drafted (36) |
+| 14 Statistics | D | 14.11, 14.12, 14.13 | drafted (36) |
 
 ### Class 10 Physical Science
 
 | Chapter | Block | Topics | Status |
 |---|---|---|---|
-| 12 Carbon and its Compounds | D | 12.5, 12.6, 12.7, 12.8 | to do |
-| 12 Carbon and its Compounds | E | 12.9, 12.10, 12.11, 12.12 | to do |
-| 12 Carbon and its Compounds | F | 12.13, 12.14, 12.15, 12.16 | to do |
-| 12 Carbon and its Compounds | G | 12.17, 12.18, 12.19, 12.20 | to do |
+| 12 Carbon and its Compounds | D | 12.5, 12.6, 12.7, 12.8 | drafted (48) |
+| 12 Carbon and its Compounds | E | 12.9, 12.10, 12.11, 12.12 | drafted (48) |
+| 12 Carbon and its Compounds | F | 12.13, 12.14, 12.15, 12.16 | drafted (48) |
+| 12 Carbon and its Compounds | G | 12.17, 12.18, 12.19, 12.20 | drafted (48) |
 
 ### Class 10 Social Studies
 
 | Chapter | Block | Topics | Status |
 |---|---|---|---|
-| 1 India: Relief Features | A | 1.1, 1.2, 1.3, 1.4, 1.5 | to do |
-| 1 India: Relief Features | B | 1.6, 1.7, 1.8, 1.9 | to do |
-| 2 Ideas of Development | A | 2.1, 2.2, 2.3 | to do |
-| 2 Ideas of Development | B | 2.4, 2.5, 2.6 | to do |
-| 3 Production and Employment | A | 3.1, 3.2, 3.3, 3.4 | to do |
-| 3 Production and Employment | B | 3.5, 3.6, 3.7 | to do |
-| 4 Climate of India | A | 4.1, 4.2, 4.3, 4.4 | to do |
-| 4 Climate of India | B | 4.5, 4.6, 4.7 | to do |
-| 5 Indian Rivers and Water Resources | A | 5.1, 5.2, 5.3 | to do |
-| 5 Indian Rivers and Water Resources | B | 5.4, 5.5, 5.6 | to do |
-| 6 The Population | A | 6.1, 6.2, 6.3, 6.4 | to do |
-| 6 The Population | B | 6.5, 6.6, 6.7 | to do |
-| 7 Settlements - Migrations | A | 7.1, 7.2, 7.3, 7.4 | to do |
-| 7 Settlements - Migrations | B | 7.5, 7.6, 7.7, 7.8 | to do |
-| 7 Settlements - Migrations | C | 7.9, 7.10, 7.11 | to do |
-| 8 Rampur : A Village Economy | A | 8.1, 8.2, 8.3, 8.4 | to do |
-| 8 Rampur : A Village Economy | B | 8.5, 8.6, 8.7, 8.8 | to do |
-| 9 Globalisation | A | 9.1, 9.2, 9.3, 9.4, 9.5 | to do |
-| 9 Globalisation | B | 9.6, 9.7, 9.8, 9.9, 9.10 | to do |
-| 10 Food Security | A | 10.1, 10.2, 10.3 | to do |
-| 10 Food Security | B | 10.4, 10.5, 10.6 | to do |
-| 11 Sustainable Development with Equity | A | 11.1, 11.2, 11.3, 11.4 | to do |
-| 11 Sustainable Development with Equity | B | 11.5, 11.6, 11.7 | to do |
-| 12 World Between the World Wars | A | 12.1, 12.2, 12.3, 12.4 | to do |
-| 12 World Between the World Wars | B | 12.5, 12.6, 12.7, 12.8 | to do |
-| 12 World Between the World Wars | C | 12.9, 12.10, 12.11, 12.12 | to do |
-| 13 National Liberation Movements in the Colonies | A | 13.1, 13.2, 13.3, 13.4 | to do |
-| 13 National Liberation Movements in the Colonies | B | 13.5, 13.6, 13.7, 13.8 | to do |
-| 14 National Movement in India–Partition & Independence : 1939-1947 | A | 14.1, 14.2, 14.3, 14.4 | to do |
-| 14 National Movement in India–Partition & Independence : 1939-1947 | B | 14.5, 14.6, 14.7 | to do |
-| 15 The Making of Independent India's Constitution | A | 15.1, 15.2, 15.3, 15.4 | to do |
-| 15 The Making of Independent India's Constitution | B | 15.5, 15.6, 15.7 | to do |
-| 16 Election Process in India | A | 16.1, 16.2, 16.3, 16.4, 16.5 | to do |
-| 17 Independent India (The First 30 years - 1947-77) | A | 17.1, 17.2, 17.3, 17.4 | to do |
-| 17 Independent India (The First 30 years - 1947-77) | B | 17.5, 17.6, 17.7, 17.8 | to do |
-| 17 Independent India (The First 30 years - 1947-77) | C | 17.9, 17.10, 17.11 | to do |
-| 18 Emerging Political Trends 1977 to 2000 | A | 18.1, 18.2, 18.3, 18.4, 18.5 | to do |
-| 18 Emerging Political Trends 1977 to 2000 | B | 18.6, 18.7, 18.8, 18.9, 18.10 | to do |
-| 19 Post - War World and India | A | 19.1, 19.2, 19.3, 19.4 | to do |
-| 19 Post - War World and India | B | 19.5, 19.6, 19.7, 19.8 | to do |
-| 19 Post - War World and India | C | 19.9, 19.10, 19.11, 19.12 | to do |
-| 20 Social Movements in Our Times | A | 20.1, 20.2, 20.3, 20.4, 20.5 | to do |
-| 20 Social Movements in Our Times | B | 20.6, 20.7, 20.8, 20.9, 20.10 | to do |
-| 21 The Movement for the Formation of Telangana State | A | 21.1, 21.2, 21.3, 21.4, 21.5 | to do |
-| 21 The Movement for the Formation of Telangana State | B | 21.6, 21.7, 21.8, 21.9 | to do |
+| 1 India: Relief Features | A | 1.1, 1.2, 1.3, 1.4, 1.5 | drafted (60) |
+| 1 India: Relief Features | B | 1.6, 1.7, 1.8, 1.9 | drafted (48) |
+| 2 Ideas of Development | A | 2.1, 2.2, 2.3 | drafted (36) |
+| 2 Ideas of Development | B | 2.4, 2.5, 2.6 | drafted (36) |
+| 3 Production and Employment | A | 3.1, 3.2, 3.3, 3.4 | drafted (48) |
+| 3 Production and Employment | B | 3.5, 3.6, 3.7 | drafted (36) |
+| 4 Climate of India | A | 4.1, 4.2, 4.3, 4.4 | drafted (48) |
+| 4 Climate of India | B | 4.5, 4.6, 4.7 | drafted (36) |
+| 5 Indian Rivers and Water Resources | A | 5.1, 5.2, 5.3 | drafted (36) |
+| 5 Indian Rivers and Water Resources | B | 5.4, 5.5, 5.6 | drafted (36) |
+| 6 The Population | A | 6.1, 6.2, 6.3, 6.4 | drafted (48) |
+| 6 The Population | B | 6.5, 6.6, 6.7 | drafted (36) |
+| 7 Settlements - Migrations | A | 7.1, 7.2, 7.3, 7.4 | drafted (48) |
+| 7 Settlements - Migrations | B | 7.5, 7.6, 7.7, 7.8 | drafted (48) |
+| 7 Settlements - Migrations | C | 7.9, 7.10, 7.11 | drafted (36) |
+| 8 Rampur : A Village Economy | A | 8.1, 8.2, 8.3, 8.4 | drafted (48) |
+| 8 Rampur : A Village Economy | B | 8.5, 8.6, 8.7, 8.8 | drafted (48) |
+| 9 Globalisation | A | 9.1, 9.2, 9.3, 9.4, 9.5 | drafted (60) |
+| 9 Globalisation | B | 9.6, 9.7, 9.8, 9.9, 9.10 | drafted (60) |
+| 10 Food Security | A | 10.1, 10.2, 10.3 | drafted (36) |
+| 10 Food Security | B | 10.4, 10.5, 10.6 | drafted (36) |
+| 11 Sustainable Development with Equity | A | 11.1, 11.2, 11.3, 11.4 | drafted (48) |
+| 11 Sustainable Development with Equity | B | 11.5, 11.6, 11.7 | drafted (36) |
+| 12 World Between the World Wars | A | 12.1, 12.2, 12.3, 12.4 | drafted (48) |
+| 12 World Between the World Wars | B | 12.5, 12.6, 12.7, 12.8 | drafted (48) |
+| 12 World Between the World Wars | C | 12.9, 12.10, 12.11, 12.12 | drafted (48) |
+| 13 National Liberation Movements in the Colonies | A | 13.1, 13.2, 13.3, 13.4 | drafted (48) |
+| 13 National Liberation Movements in the Colonies | B | 13.5, 13.6, 13.7, 13.8 | drafted (48) |
+| 14 National Movement in India–Partition & Independence : 1939-1947 | A | 14.1, 14.2, 14.3, 14.4 | drafted (48) |
+| 14 National Movement in India–Partition & Independence : 1939-1947 | B | 14.5, 14.6, 14.7 | drafted (36) |
+| 15 The Making of Independent India's Constitution | A | 15.1, 15.2, 15.3, 15.4 | drafted (48) |
+| 15 The Making of Independent India's Constitution | B | 15.5, 15.6, 15.7 | drafted (36) |
+| 16 Election Process in India | A | 16.1, 16.2, 16.3, 16.4, 16.5 | drafted (60) |
+| 17 Independent India (The First 30 years - 1947-77) | A | 17.1, 17.2, 17.3, 17.4 | drafted (48) |
+| 17 Independent India (The First 30 years - 1947-77) | B | 17.5, 17.6, 17.7, 17.8 | drafted (48) |
+| 17 Independent India (The First 30 years - 1947-77) | C | 17.9, 17.10, 17.11 | drafted (36) |
+| 18 Emerging Political Trends 1977 to 2000 | A | 18.1, 18.2, 18.3, 18.4, 18.5 | drafted (60) |
+| 18 Emerging Political Trends 1977 to 2000 | B | 18.6, 18.7, 18.8, 18.9, 18.10 | drafted (60) |
+| 19 Post - War World and India | A | 19.1, 19.2, 19.3, 19.4 | drafted (48) |
+| 19 Post - War World and India | B | 19.5, 19.6, 19.7, 19.8 | drafted (48) |
+| 19 Post - War World and India | C | 19.9, 19.10, 19.11, 19.12 | drafted (48) |
+| 20 Social Movements in Our Times | A | 20.1, 20.2, 20.3, 20.4, 20.5 | drafted (60) |
+| 20 Social Movements in Our Times | B | 20.6, 20.7, 20.8, 20.9, 20.10 | drafted (60) |
+| 21 The Movement for the Formation of Telangana State | A | 21.1, 21.2, 21.3, 21.4, 21.5 | drafted (60) |
+| 21 The Movement for the Formation of Telangana State | B | 21.6, 21.7, 21.8, 21.9 | drafted (48) |
 
 ## Class 10 Mathematics (textbook: https://scert.telangana.gov.in/pdf/publication/ebooks/10%20mathematics%20em%202024-25.pdf)
 
@@ -588,12 +588,12 @@ Languages wait. Topic codes and names are the ones in the database. Each block b
 | 1 Real Numbers | E | 1.4a, 1.4.1a-1.4.1e | drafted (72) |
 | 2 Sets | A | 2.2a-2.2e | drafted (60) |
 | 2 Sets | B | 2.3a, 2.4a, 2.4.1a-2.4.1c | drafted (60) |
-| 2 Sets | V | 2.5a (Venn diagrams) | blocked: every question needs a picture, and nothing draws pictures yet |
+| 2 Sets | V | 2.5a (Venn diagrams) | drafted (12) |
 | 2 Sets | C | 2.6.1a, 2.6.2a, 2.6.2b, 2.6.3a, 2.6a | drafted (60) |
 | 2 Sets | D | 2.7a, 2.7b, 2.8a, 2.9a, 2.9b | drafted (60) |
 | 3 Polynomials | A | 3.2a, 3.2.1a, 3.2.1b, 3.2.2a, 3.2.3a | drafted (60) |
 | 3 Polynomials | B | 3.3a, 3.4.1a, 3.4.2a, 3.4.2b, 3.4.3a, 3.4.3b | drafted (72) |
-| 3 Polynomials | G | 3.4a (reading zeroes from a drawn graph) | blocked: every question needs a picture, and nothing draws pictures yet |
+| 3 Polynomials | G | 3.4a (reading zeroes from a drawn graph) | drafted (12) |
 | 3 Polynomials | C | 3.5a, 3.5b, 3.5c, 3.6a, 3.6b | drafted (60) |
 | 3 Polynomials | D | 3.7a-3.7e | drafted (60) |
 | 4 Pair of Linear Equations in Two Variables | A | 4.1a, 4.1.1a, 4.1.2a, 4.1.2b, 4.2a | drafted (60) |
@@ -650,7 +650,7 @@ Languages wait. Topic codes and names are the ones in the database. Each block b
 | 13 Probability | B | 13.4.1b, 13.4.2a, 13.4.3a, 13.5a, 13.5b | drafted (60) |
 | 13 Probability | C | 13.7a-13.7c | drafted (36) |
 | 13 Probability | D | 13.7d-13.7f | drafted (36) |
-| 14 Statistics | - | topic list not made yet | blocked: the online copy can be read only up to p. 332 (the start of section 14.2); pp. 333-356 (the rest of the mean, mode, median, ogives and every exercise) come back empty, so no topic list can be made. A person must supply those pages or say which other copy to use |
+| 14 Statistics | - | topic list not made yet | done as blocks A to D (see the Class 10 table above) |
 
 ## Class 10 Physical Science (textbook: https://scert.telangana.gov.in/pdf/publication/ebooks2019/10%20physics%20em%202021.pdf)
 
@@ -723,7 +723,7 @@ Languages wait. Topic codes and names are the ones in the database. Each block b
 | 12 Carbon and its Compounds | A | 12.1a, 12.1b, 12.2a | drafted (36) |
 | 12 Carbon and its Compounds | B | 12.2b, 12.2c, 12.2d | drafted (36) |
 | 12 Carbon and its Compounds | C | 12.3a, 12.3b, 12.3c, 12.4a | drafted (48) |
-| 12 Carbon and its Compounds | rest | everything after p. 263 | blocked: the reading tool returns only the first 500,000 characters of the textbook file, and those stop on p. 263 (inside the Graphene box, just as the versatile nature of carbon begins); the rest of the chapter and all its exercises cannot be read, and the other copy on the site did not answer. A person must supply those pages (as a PDF or text file in the repo) or say which other copy to use |
+| 12 Carbon and its Compounds | rest | everything after p. 263 | done as blocks D to G (see the Class 10 table above) |
 
 ## Class 10 Biological Science (textbook: https://scert.telangana.gov.in/pdf/publication/ebooks2019/x%20biology%20em.pdf)
 
@@ -758,7 +758,7 @@ Languages wait. Topic codes and names are the ones in the database. Each block b
 | 5 Coordination - The linking system | C | 5.4b, 5.4c, 5.4d | drafted (36) |
 | 5 Coordination - The linking system | D | 5.5a, 5.5b | drafted (24; the table of sympathetic and parasympathetic effects on p. 104 not used: its columns cannot be read online) |
 | 5 Coordination - The linking system | E | 5.6a, 5.6b | drafted (24) |
-| 5 Coordination - The linking system | E2 | 5.6c (the table of endocrine glands) | blocked: the table on p. 108 comes out online as separate lists, so which hormone does what (insulin or glucagon, thyroxine, estrogen, the pituitary hormones) cannot be read; a person must type the table in from the book |
+| 5 Coordination - The linking system | E2 | 5.6c (the table of endocrine glands) | drafted (12), file block G |
 | 5 Coordination - The linking system | F | 5.7a, 5.7b, 5.7c, 5.7d | drafted (48; the abscisic acid and ethylene rows of Table-3 not used: their placement cannot be read online) |
 | 6 Reproduction - The generating system | A | 6.1a, 6.1b, 6.1c | drafted (36) |
 | 6 Reproduction - The generating system | B | 6.2a, 6.2b, 6.3a | drafted (36) |
@@ -775,7 +775,7 @@ Languages wait. Topic codes and names are the ones in the database. Each block b
 | 8 Heredity - From parent to progeny | A | 8.1a, 8.2a, 8.2b | drafted (36; Table-3 read from row order online, a teacher should check it against the book) |
 | 8 Heredity - From parent to progeny | B | 8.3a, 8.3b, 8.3c | drafted (36) |
 | 8 Heredity - From parent to progeny | C | 8.4a, 8.4b | drafted (24) |
-| 8 Heredity - From parent to progeny | C2 | 8.3d (Activity-4, the bag-and-strip game) | blocked: the online copy of p. 176 gives the steps but not how many strips go in each bag (it says both "4 pairs" and 2 long and 2 short), what the long and short strips stand for, which button colour matches which strip, or any result; a person must type the activity in from the book |
+| 8 Heredity - From parent to progeny | C2 | 8.3d (Activity-4, the bag-and-strip game) | drafted (12), file block G |
 | 8 Heredity - From parent to progeny | D | 8.5a, 8.5b, 8.6a | drafted (36) |
 | 8 Heredity - From parent to progeny | E | 8.6b, 8.7a, 8.8a | drafted (36) |
 | 8 Heredity - From parent to progeny | F | 8.8b, 8.8c, 8.8d, 8.9a | drafted (48) |
@@ -785,9 +785,12 @@ Languages wait. Topic codes and names are the ones in the database. Each block b
 | 10 Natural resources | A | 10.1a, 10.1b, 10.1c | drafted (36; Table 1 columns and Table 4 rows matched from the order of the numbers online, a teacher should check them against the book) |
 | 10 Natural resources | B | 10.2a, 10.3a, 10.3b | drafted (36; Fig-6 percentages read from a chart online, a teacher should check them) |
 | 10 Natural resources | C | 10.4a, 10.4b, 10.4c, 10.4d | drafted (48; Fig-8 percentages read from a chart online, a teacher should check them) |
-| 10 Natural resources | rest | the four R's (from p. 227), key words, what we have learnt, improve your learning | blocked: the reading tool returns only the first 500,000 characters of the textbook file, and those stop on p. 227 in the middle of the four R's; the rest of the chapter and all its exercises cannot be read, and no other copy of the Class 10 book was found on the SCERT site. A person must supply those pages (as a PDF or text file in the repo) or say which other copy to use |
+| 10 Natural resources | rest | the four R's (from p. 227), key words, what we have learnt, improve your learning | drafted (12), file block D |
 
 ## Run log (newest first; one line per run: date, block, questions, anything a person must look at)
+- 2026-12-27: Class 10 Social Studies, the chapters that were left, with mistake links for the whole of Class 10. Blind solve and blind tagging by separate agents; every rewritten question went round again.
+- 2026-12-27: Class 10 Physical Science, the chapters that were left, with mistake links for the whole of Class 10. Blind solve and blind tagging by separate agents; every rewritten question went round again.
+- 2026-12-27: Class 10 Mathematics, the chapters that were left, with mistake links for the whole of Class 10. Blind solve and blind tagging by separate agents; every rewritten question went round again.
 - 2026-12-27: Class 9 Social Studies, all chapters, 1884 questions, 12 a topic, with mistake links. Blind solve and blind tagging by separate agents; every rewritten question went round again. Doubts for teachers are in TEACHER_NOTES.md.
 - 2026-12-27: Class 9 Biological Science, all chapters, 1260 questions, 12 a topic, with mistake links. Blind solve and blind tagging by separate agents; every rewritten question went round again. Doubts for teachers are in TEACHER_NOTES.md.
 - 2026-12-27: Class 9 Physical Science, all chapters, 1404 questions, 12 a topic, with mistake links. Blind solve and blind tagging by separate agents; every rewritten question went round again. Doubts for teachers are in TEACHER_NOTES.md.

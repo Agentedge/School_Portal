@@ -1,0 +1,343 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 2,
+ "chapter_name": "Sets",
+ "source": "SCERT Telangana, Mathematics Class X, English medium, 2025-26 edition, Chapter 2 Sets, p. 38 (section 2.5 Venn diagrams, its three pictures) with the Venn diagrams on pp. 39-41 (union, intersection, disjoint sets, difference) and the summary on p. 50",
+ "block": "V - Venn diagrams",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "2.5a",
+   "seq": 11,
+   "facts_from": "pp. 38-41",
+   "name": "Venn diagrams: reading and making them",
+   "mistakes": [
+    {
+     "code": "SET-SETS-VENN-OUT",
+     "short": "CON",
+     "text": "Does not take the whole rectangle as the universal set: takes only the circles, or only the space outside them, as μ, or leaves out the elements written outside the circles"
+    },
+    {
+     "code": "SET-SETS-VENN-ONLY",
+     "short": "CON",
+     "text": "Reads only the part of a circle that is not shared: forgets that the elements in the overlap, or in a smaller circle inside, belong to the whole circle too"
+    },
+    {
+     "code": "SET-SETS-VENN-PLACE",
+     "short": "CON",
+     "text": "Puts or counts a common element in the wrong place: writes it twice, once in each circle's own part, or in one circle's own part only, or outside both, instead of once in the overlap"
+    },
+    {
+     "code": "SET-SETS-VENN-SHAPE",
+     "short": "CON",
+     "text": "Picks the wrong picture for the way two sets are related: mixes up one circle inside the other (subset), overlapping circles (some common elements) and separate circles (no common element), or turns the inner and the outer circle round"
+    },
+    {
+     "code": "SET-SETS-VENN-REGION",
+     "short": "CON",
+     "text": "Reads the wrong region: gives the overlap when a whole circle or both circles are asked, gives both circles when one is asked, or takes an element outside a circle as inside it"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In a Venn diagram, what usually stands for the universal set μ?",
+     "hint": "It must have room for every element.",
+     "opts": [
+      [
+       "The space outside the circles",
+       "SET-SETS-VENN-OUT"
+      ],
+      [
+       "The whole rectangle",
+       null
+      ],
+      [
+       "The largest of the circles",
+       "SET-SETS-VENN-OUT"
+      ],
+      [
+       "The circles, taken together",
+       "SET-SETS-VENN-OUT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A rectangle shows μ = {1, 2, 3, ..., 10}. Inside it is one circle, A, with 2, 4, 6, 8 and 10 written in it. The other numbers are written in the rectangle but outside the circle. What does the place of 7 tell us?",
+     "hint": "Look at the rectangle and at the circle, one after the other.",
+     "opts": [
+      [
+       "7 is neither in μ nor in A",
+       "SET-SETS-VENN-OUT"
+      ],
+      [
+       "7 is in μ and also in A",
+       "SET-SETS-VENN-REGION"
+      ],
+      [
+       "7 is in A but not in μ",
+       "SET-SETS-VENN-REGION"
+      ],
+      [
+       "7 is in μ but not in A",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Two circles A and B overlap. 3 and 9 are written in A only, 6 and 12 in the overlap, and 4, 8 and 10 in B only. What is the set A?",
+     "hint": "The overlap is a part of circle A as well.",
+     "check": "{3, 9} | {6, 12} == {3, 6, 9, 12} and {3, 9} & {4, 8, 10} == set()",
+     "opts": [
+      [
+       "{3, 9}",
+       "SET-SETS-VENN-ONLY"
+      ],
+      [
+       "{6, 12}",
+       "SET-SETS-VENN-REGION"
+      ],
+      [
+       "{3, 6, 9, 12}",
+       null
+      ],
+      [
+       "{3, 4, 6, 8, 9, 10, 12}",
+       "SET-SETS-VENN-REGION"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A = {1, 2, 3, 5} and B = {5, 7, 9}. They are shown by two overlapping circles. Where should 5 be written?",
+     "hint": "Is 5 in one of the sets, or in both?",
+     "check": "{1, 2, 3, 5} & {5, 7, 9} == {5}",
+     "opts": [
+      [
+       "Twice, once in A only and once in B only",
+       "SET-SETS-VENN-PLACE"
+      ],
+      [
+       "Once, outside both the circles",
+       "SET-SETS-VENN-PLACE"
+      ],
+      [
+       "Once, in the overlap of A and B",
+       null
+      ],
+      [
+       "Once, in the part that is A only",
+       "SET-SETS-VENN-PLACE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A = {2, 4, 6, 8, 10} and B = {4, 6}. How should the circles for A and B be drawn?",
+     "hint": "Is there any element of B that is not in A?",
+     "opts": [
+      [
+       "Two circles that do not meet at all",
+       "SET-SETS-VENN-SHAPE"
+      ],
+      [
+       "The circle A wholly inside the circle B",
+       "SET-SETS-VENN-SHAPE"
+      ],
+      [
+       "The circle B wholly inside the circle A",
+       null
+      ],
+      [
+       "Two circles that overlap only in part",
+       "SET-SETS-VENN-SHAPE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In a Venn diagram, circles A and B overlap inside a rectangle. 1 and 2 are in A only, 3 is in the overlap, 4 and 5 are in B only, and 6, 7 and 8 are outside both circles. What is the universal set μ?",
+     "hint": "Which elements are inside the rectangle?",
+     "check": "{1, 2} | {3} | {4, 5} | {6, 7, 8} == set(range(1, 9))",
+     "opts": [
+      [
+       "{1, 2, 3, 4, 5}",
+       "SET-SETS-VENN-OUT"
+      ],
+      [
+       "{1, 2, 4, 5, 6, 7, 8}",
+       "SET-SETS-VENN-ONLY"
+      ],
+      [
+       "{6, 7, 8}",
+       "SET-SETS-VENN-OUT"
+      ],
+      [
+       "{1, 2, 3, 4, 5, 6, 7, 8}",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Circle C shows the students who play cricket and circle K those who play kabaddi. Ravi, Sita and Arun are in C only. Meena and John are in the overlap. Fatima is in K only. Kiran and Lata are outside both circles. How many of these students play kabaddi?",
+     "hint": "Count every name that lies anywhere in circle K.",
+     "check": "len({\"Meena\", \"John\"} | {\"Fatima\"}) == 3",
+     "opts": [
+      [
+       "1",
+       "SET-SETS-VENN-ONLY"
+      ],
+      [
+       "3",
+       null
+      ],
+      [
+       "2",
+       "SET-SETS-VENN-REGION"
+      ],
+      [
+       "6",
+       "SET-SETS-VENN-REGION"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For which pair of sets do we need two circles that overlap, where the overlap and both the other parts have elements in them?",
+     "hint": "Look for a common element, and then for elements that are not common.",
+     "check": "{2, 4, 6, 10} & {5, 10, 15} == {10} and {2, 4, 6, 10} - {5, 10, 15} == {2, 4, 6} and {5, 10, 15} - {2, 4, 6, 10} == {5, 15} and {4, 8} <= {2, 4, 6, 8} and not ({1, 3, 5} & {2, 4, 6}) and {3, 6} <= {3, 6, 9}",
+     "opts": [
+      [
+       "{3, 6} and {3, 6, 9}",
+       "SET-SETS-VENN-SHAPE"
+      ],
+      [
+       "{2, 4, 6, 10} and {5, 10, 15}",
+       null
+      ],
+      [
+       "{1, 3, 5} and {2, 4, 6}",
+       "SET-SETS-VENN-SHAPE"
+      ],
+      [
+       "{2, 4, 6, 8} and {4, 8}",
+       "SET-SETS-VENN-SHAPE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "μ = {1, 2, 3, ..., 9}, A = {1, 2, 3, 4} and B = {3, 4, 5}. In her Venn diagram Meena writes 1 and 2 in A only, 3 and 4 in the overlap, 3, 4 and 5 in B only, and 6, 7, 8 and 9 outside the circles. What should she correct?",
+     "hint": "How many times should each number be written?",
+     "check": "{1, 2, 3, 4} & {3, 4, 5} == {3, 4} and {3, 4, 5} - {1, 2, 3, 4} == {5}",
+     "opts": [
+      [
+       "Take 3 and 4 out of the part that is B only",
+       null
+      ],
+      [
+       "Write 3 and 4 in the part that is A only as well",
+       "SET-SETS-VENN-PLACE"
+      ],
+      [
+       "Leave 6, 7, 8 and 9 out of the diagram",
+       "SET-SETS-VENN-OUT"
+      ],
+      [
+       "Write A = {1, 2} below it, as 3 and 4 are not in circle A",
+       "SET-SETS-VENN-ONLY"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A class has 40 students. In a Venn diagram, the whole circle T (tea) holds 15 names and the whole circle M (milk) holds 12 names. The overlap of the two circles holds 5 of these names. How many names are outside both circles?",
+     "hint": "First find how many different names are inside the circles.",
+     "check": "40 - (15 + 12 - 5) == 18",
+     "opts": [
+      [
+       "18",
+       null
+      ],
+      [
+       "13",
+       "SET-SETS-VENN-PLACE"
+      ],
+      [
+       "8",
+       "SET-SETS-VENN-ONLY"
+      ],
+      [
+       "35",
+       "SET-SETS-VENN-REGION"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In a Venn diagram, circle C is inside circle B, and circle B is inside circle A. 6 is written in C. 4 and 8 are in B but outside C. 2 and 10 are in A but outside B. 1, 3 and 5 are outside A. Which line gives A and B correctly?",
+     "hint": "An element of an inner circle is in every circle around it.",
+     "check": "{6} | {4, 8} == {4, 6, 8} and {6} | {4, 8} | {2, 10} == {2, 4, 6, 8, 10}",
+     "opts": [
+      [
+       "A = {4, 6, 8} and B = {2, 4, 6, 8, 10}",
+       "SET-SETS-VENN-SHAPE"
+      ],
+      [
+       "A = {1, 2, 3, 4, 5, 6, 8, 10} and B = {4, 6, 8}",
+       "SET-SETS-VENN-REGION"
+      ],
+      [
+       "A = {2, 10} and B = {4, 8}",
+       "SET-SETS-VENN-ONLY"
+      ],
+      [
+       "A = {2, 4, 6, 8, 10} and B = {4, 6, 8}",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Circle Q is drawn wholly inside circle P. 3, 5 and 7 are written in Q, and 2 is written in P but outside Q. Ravi says, \"(1) 7 is written in Q, so 7 is not in P. (2) 2 is written outside Q, so 2 is not in Q.\" Which of his statements are true?",
+     "hint": "Q lies inside P, so what do you know about each element of Q?",
+     "check": "7 in {2, 3, 5, 7} and 2 not in {3, 5, 7}",
+     "opts": [
+      [
+       "Only (2) is true",
+       null
+      ],
+      [
+       "Only (1) is true",
+       "SET-SETS-VENN-SHAPE"
+      ],
+      [
+       "Neither (1) nor (2) is true",
+       "SET-SETS-VENN-REGION"
+      ],
+      [
+       "Both (1) and (2) are true",
+       "SET-SETS-VENN-ONLY"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

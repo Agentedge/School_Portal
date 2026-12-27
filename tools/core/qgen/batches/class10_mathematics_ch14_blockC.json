@@ -1,0 +1,1005 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 14,
+ "chapter_name": "Statistics",
+ "source": "SCERT Telangana, Mathematics Class X, English medium, 2025-26 edition, Chapter 14 Statistics, pp. 337 and 343-351 (section 14.4, Examples 7 and 8, Exercise 14.1 question 3, Exercise 14.3) and the summary on p. 356",
+ "block": "C - cumulative frequency, median of grouped data and missing frequencies",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "14.8",
+   "seq": 8,
+   "facts_from": "pp. 343-345",
+   "name": "Cumulative frequency tables: less than and greater than",
+   "mistakes": [
+    {
+     "code": "STA-GROUP10-CUM-PLAIN",
+     "short": "CON",
+     "text": "Mixes up a class frequency and a running total: gives the frequency of one class where the cumulative frequency is wanted, or the other way round"
+    },
+    {
+     "code": "STA-GROUP10-CUM-DIR",
+     "short": "NOT",
+     "text": "Mixes up the less than type and the more than type, so counts from the wrong end of the table"
+    },
+    {
+     "code": "STA-GROUP10-CUM-BOUND",
+     "short": "CON",
+     "text": "Reads the running total at the boundary next to the right one, so one class is wrongly left out, put in or taken in place of another"
+    },
+    {
+     "code": "STA-GROUP10-CUM-ADDALL",
+     "short": "STEP",
+     "text": "Adds cumulative frequencies to one another as if they were class frequencies, instead of adding class frequencies or subtracting two totals"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Marks: 0-10 for 5 students, 10-20 for 8, 20-30 for 12, 30-40 for 9 and 40-50 for 6. How many students got less than 30 marks?",
+     "hint": "Which classes lie fully below 30?",
+     "check": "5 + 8 + 12 == 25",
+     "opts": [
+      [
+       "12",
+       "STA-GROUP10-CUM-PLAIN"
+      ],
+      [
+       "15",
+       "STA-GROUP10-CUM-DIR"
+      ],
+      [
+       "25",
+       null
+      ],
+      [
+       "13",
+       "STA-GROUP10-CUM-BOUND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Ages of people in a yoga class: 20-30 for 7 people, 30-40 for 10, 40-50 for 14, 50-60 for 6 and 60-70 for 3. How many people are 40 or older?",
+     "hint": "Which classes begin at 40 or later?",
+     "check": "14 + 6 + 3 == 23",
+     "opts": [
+      [
+       "14",
+       "STA-GROUP10-CUM-PLAIN"
+      ],
+      [
+       "23",
+       null
+      ],
+      [
+       "17",
+       "STA-GROUP10-CUM-DIR"
+      ],
+      [
+       "9",
+       "STA-GROUP10-CUM-BOUND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In a less than type table with classes 0-10, 10-20, 20-30 and so on, what does the cumulative frequency of the class 10-20 tell you?",
+     "hint": "It is a running total from the first class.",
+     "opts": [
+      [
+       "The number of observations less than 10",
+       "STA-GROUP10-CUM-BOUND"
+      ],
+      [
+       "The number of observations from 10 to 20 only",
+       "STA-GROUP10-CUM-PLAIN"
+      ],
+      [
+       "The number of observations that are 20 or more",
+       "STA-GROUP10-CUM-DIR"
+      ],
+      [
+       "The number of observations less than 20",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In a test, 4 students got less than 10 marks, 11 got less than 20 and 29 got less than 30. How many students got marks in the class 20-30?",
+     "hint": "Who is in the 29 but not in the class 20-30?",
+     "check": "29 - 11 == 18",
+     "opts": [
+      [
+       "18",
+       null
+      ],
+      [
+       "29",
+       "STA-GROUP10-CUM-PLAIN"
+      ],
+      [
+       "7",
+       "STA-GROUP10-CUM-BOUND"
+      ],
+      [
+       "40",
+       "STA-GROUP10-CUM-ADDALL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is the last cumulative frequency in a less than type table always equal to?",
+     "hint": "By then every class has been added.",
+     "opts": [
+      [
+       "The frequency of the last class",
+       "STA-GROUP10-CUM-PLAIN"
+      ],
+      [
+       "The number of observations above the last boundary",
+       "STA-GROUP10-CUM-DIR"
+      ],
+      [
+       "The sum of all the cumulative frequencies above it",
+       "STA-GROUP10-CUM-ADDALL"
+      ],
+      [
+       "The total number of observations",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Profits of 30 shops, in lakhs of rupees: 5 or more for 30 shops, 10 or more for 28, 15 or more for 16 and 20 or more for 14. How many shops are in the class 10-15?",
+     "hint": "Which shops are in the 28 but not in the class 10-15?",
+     "check": "28 - 16 == 12",
+     "opts": [
+      [
+       "28",
+       "STA-GROUP10-CUM-PLAIN"
+      ],
+      [
+       "2",
+       "STA-GROUP10-CUM-BOUND"
+      ],
+      [
+       "12",
+       null
+      ],
+      [
+       "44",
+       "STA-GROUP10-CUM-ADDALL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In a class of 60 students, 27 got less than 25 marks and 42 got less than 35 marks. How many students got 25 marks or more?",
+     "hint": "Use the total number of students.",
+     "check": "60 - 27 == 33",
+     "opts": [
+      [
+       "27",
+       "STA-GROUP10-CUM-DIR"
+      ],
+      [
+       "15",
+       "STA-GROUP10-CUM-PLAIN"
+      ],
+      [
+       "18",
+       "STA-GROUP10-CUM-BOUND"
+      ],
+      [
+       "33",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The running totals of a table are: less than 10, 3; less than 20, 8; less than 30, 17; less than 40, 25. The first class is 0-10. What are the totals for 0 or more, 10 or more, 20 or more and 30 or more, in order?",
+     "hint": "Take away from the total of 25 the number below each boundary.",
+     "check": "[25 - c for c in (0, 3, 8, 17)] == [25, 22, 17, 8]",
+     "opts": [
+      [
+       "3, 5, 9, 8",
+       "STA-GROUP10-CUM-PLAIN"
+      ],
+      [
+       "25, 22, 17, 8",
+       null
+      ],
+      [
+       "3, 8, 17, 25",
+       "STA-GROUP10-CUM-DIR"
+      ],
+      [
+       "22, 17, 8, 0",
+       "STA-GROUP10-CUM-BOUND"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The frequencies of four classes, in order, are 4, 6, 10 and 5. What are the less than type cumulative frequencies?",
+     "hint": "Keep adding the next class frequency to the last total.",
+     "check": "[4, 4 + 6, 4 + 6 + 10, 4 + 6 + 10 + 5] == [4, 10, 20, 25]",
+     "opts": [
+      [
+       "4, 10, 24, 43",
+       "STA-GROUP10-CUM-ADDALL"
+      ],
+      [
+       "25, 21, 15, 5",
+       "STA-GROUP10-CUM-DIR"
+      ],
+      [
+       "4, 10, 20, 25",
+       null
+      ],
+      [
+       "4, 6, 10, 5",
+       "STA-GROUP10-CUM-PLAIN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In a test taken by 50 students, 32 got less than 40 marks and 10 got 60 marks or more. How many students got from 40 marks up to just below 60?",
+     "hint": "The 50 students fall into three separate groups.",
+     "check": "50 - 32 - 10 == 8",
+     "opts": [
+      [
+       "22",
+       "STA-GROUP10-CUM-DIR"
+      ],
+      [
+       "42",
+       "STA-GROUP10-CUM-ADDALL"
+      ],
+      [
+       "18",
+       "STA-GROUP10-CUM-BOUND"
+      ],
+      [
+       "8",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A less than type table reads: less than 10, 5 students; less than 20, 12 students; less than 30, 10 students; less than 40, 20 students. Sarala says one entry must be wrong. What is the best reply?",
+     "hint": "Can some students who got less than 20 fail to be less than 30?",
+     "check": "10 < 12 and 5 < 12 < 20",
+     "opts": [
+      [
+       "She is wrong, as the class 20-30 may have only 10 students",
+       "STA-GROUP10-CUM-PLAIN"
+      ],
+      [
+       "She is right, as the total cannot fall from 12 to 10",
+       null
+      ],
+      [
+       "She is right, as the last total should be 5 + 12 + 10 = 27",
+       "STA-GROUP10-CUM-ADDALL"
+      ],
+      [
+       "She is right, as the totals should fall all the way down",
+       "STA-GROUP10-CUM-DIR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "The marks of 80 students are given as: 0 or more, 80 students; 10 or more, 72; 20 or more, 56; 30 or more, 30; 40 or more, 16. What per cent of the students got from 20 marks up to just below 40?",
+     "hint": "Subtract two of the totals first.",
+     "check": "(56 - 16)/80*100 == 50",
+     "opts": [
+      [
+       "50%",
+       null
+      ],
+      [
+       "70%",
+       "STA-GROUP10-CUM-PLAIN"
+      ],
+      [
+       "80%",
+       "STA-GROUP10-CUM-DIR"
+      ],
+      [
+       "32.5%",
+       "STA-GROUP10-CUM-BOUND"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "14.9",
+   "seq": 9,
+   "facts_from": "pp. 345-348, 350-351",
+   "name": "Median of grouped data: median class and formula",
+   "mistakes": [
+    {
+     "code": "STA-GROUP10-MEDG-CLASS",
+     "short": "CON",
+     "text": "Takes the class with the highest frequency, or the middle class of the table, as the median class, instead of the class where the cumulative frequency first passes n/2"
+    },
+    {
+     "code": "STA-GROUP10-MEDG-CF",
+     "short": "STEP",
+     "text": "Uses the cumulative frequency of the median class itself, instead of that of the class before it"
+    },
+    {
+     "code": "STA-GROUP10-MEDG-HALFN",
+     "short": "CON",
+     "text": "Mixes up n, n/2 and the median: gives n/2 (a place) as the median, or uses n where n/2 is needed"
+    },
+    {
+     "code": "STA-GROUP10-MEDG-GAP",
+     "short": "CON",
+     "text": "Uses the printed limits of classes like 118-126 and 127-135, instead of making them continuous first (117.5-126.5 and so on)"
+    },
+    {
+     "code": "STA-GROUP10-MEDG-UPPER",
+     "short": "CON",
+     "text": "Uses the upper boundary of the median class where the lower boundary l belongs"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Marks of 40 students: 0-10 for 4 students, 10-20 for 13, 20-30 for 9, 30-40 for 5, 40-50 for 4, 50-60 for 3 and 60-70 for 2. Which is the median class?",
+     "hint": "Find where the running total first passes 20.",
+     "check": "4 + 13 < 40/2 < 4 + 13 + 9 and 4 + 13 + 9 + 5 + 4 + 3 + 2 == 40",
+     "opts": [
+      [
+       "20-30",
+       null
+      ],
+      [
+       "10-20",
+       "STA-GROUP10-MEDG-CLASS"
+      ],
+      [
+       "30-40",
+       "STA-GROUP10-MEDG-CLASS"
+      ],
+      [
+       "60-70",
+       "STA-GROUP10-MEDG-HALFN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What does cf stand for in the formula for the median of grouped data?",
+     "hint": "n/2 - cf tells how far we must go into the median class.",
+     "opts": [
+      [
+       "The cumulative frequency of the median class itself",
+       "STA-GROUP10-MEDG-CF"
+      ],
+      [
+       "The cumulative frequency of the class before the median class",
+       null
+      ],
+      [
+       "The cumulative frequency of the class with the highest frequency",
+       "STA-GROUP10-MEDG-CLASS"
+      ],
+      [
+       "Half of the total frequency of the table",
+       "STA-GROUP10-MEDG-HALFN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For a table, l = 30, n = 50, cf = 17, f = 20 and h = 10. What is the median?",
+     "hint": "Find n/2 - cf first.",
+     "check": "30 + (50/2 - 17)/20*10 == 34",
+     "opts": [
+      [
+       "34",
+       null
+      ],
+      [
+       "24",
+       "STA-GROUP10-MEDG-CF"
+      ],
+      [
+       "25",
+       "STA-GROUP10-MEDG-HALFN"
+      ],
+      [
+       "44",
+       "STA-GROUP10-MEDG-UPPER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The median height of 51 girls is found to be about 149 cm. What does this mean?",
+     "hint": "The median cuts the group into two halves.",
+     "opts": [
+      [
+       "The 149th girl in order of height is the middle one",
+       "STA-GROUP10-MEDG-HALFN"
+      ],
+      [
+       "More girls have the height 149 cm than any other height",
+       "STA-GROUP10-MEDG-CLASS"
+      ],
+      [
+       "About half of the girls are shorter than 149 cm",
+       null
+      ],
+      [
+       "No girl in the median class is taller than 149 cm",
+       "STA-GROUP10-MEDG-UPPER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Lengths of leaves in mm, measured to the nearest mm, are put in the classes 127-135, 136-144, 145-153 and 154-162. The median class is 145-153. What is l in the median formula?",
+     "hint": "The class before it ends at 144. Where do the two classes meet?",
+     "check": "(144 + 145)/2 == 144.5",
+     "opts": [
+      [
+       "145",
+       "STA-GROUP10-MEDG-GAP"
+      ],
+      [
+       "153.5",
+       "STA-GROUP10-MEDG-UPPER"
+      ],
+      [
+       "144",
+       "STA-GROUP10-MEDG-GAP"
+      ],
+      [
+       "144.5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Monthly use of electricity in units: 65-85 for 4 homes, 85-105 for 5, 105-125 for 13, 125-145 for 20, 145-165 for 14, 165-185 for 8 and 185-205 for 4 homes. What is the median?",
+     "hint": "n = 68, and the running totals are 4, 9, 22, 42 and so on.",
+     "check": "125 + (68/2 - 22)/20*20 == 137 and 4 + 5 + 13 + 20 + 14 + 8 + 4 == 68",
+     "opts": [
+      [
+       "117 units",
+       "STA-GROUP10-MEDG-CF"
+      ],
+      [
+       "157 units",
+       "STA-GROUP10-MEDG-UPPER"
+      ],
+      [
+       "137 units",
+       null
+      ],
+      [
+       "34 units",
+       "STA-GROUP10-MEDG-HALFN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Lengths of 40 leaves in mm: 118-126 for 3 leaves, 127-135 for 5, 136-144 for 9, 145-153 for 12, 154-162 for 5, 163-171 for 4 and 172-180 for 2. What is the median length?",
+     "hint": "Make the classes continuous. The size of each class is then 9.",
+     "check": "144.5 + (40/2 - 17)/12*9 == 146.75 and 3 + 5 + 9 == 17",
+     "opts": [
+      [
+       "147 mm",
+       "STA-GROUP10-MEDG-GAP"
+      ],
+      [
+       "155.75 mm",
+       "STA-GROUP10-MEDG-UPPER"
+      ],
+      [
+       "146.75 mm",
+       null
+      ],
+      [
+       "137.75 mm",
+       "STA-GROUP10-MEDG-CF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In a test of 50 students, 6 got less than 10 marks, 16 less than 20, 36 less than 30, 46 less than 40 and all 50 less than 50. The first class is 0-10. What is the median?",
+     "hint": "How many students are in the class 20-30?",
+     "check": "20 + (50/2 - 16)/(36 - 16)*10 == 24.5",
+     "opts": [
+      [
+       "14.5",
+       "STA-GROUP10-MEDG-CF"
+      ],
+      [
+       "24.5",
+       null
+      ],
+      [
+       "34.5",
+       "STA-GROUP10-MEDG-UPPER"
+      ],
+      [
+       "25",
+       "STA-GROUP10-MEDG-HALFN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The classes 0-20, 20-40, 40-60, 60-80 and 80-100 have frequencies 8, 13, 12, 15 and 12. Which values go into the median formula?",
+     "hint": "Write the running totals and find where they pass n/2.",
+     "check": "8 + 13 + 12 + 15 + 12 == 60 and 8 + 13 == 21 and 21 < 30 < 21 + 12",
+     "opts": [
+      [
+       "l = 40, cf = 21, f = 12",
+       null
+      ],
+      [
+       "l = 80, cf = 48, f = 12",
+       "STA-GROUP10-MEDG-HALFN"
+      ],
+      [
+       "l = 60, cf = 33, f = 15",
+       "STA-GROUP10-MEDG-CLASS"
+      ],
+      [
+       "l = 40, cf = 33, f = 12",
+       "STA-GROUP10-MEDG-CF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "The classes 0-5, 5-10, 10-15, 15-20 and 20-25 have frequencies 5, 11, 10, 9 and 5. Latha writes 10 + (20 - 26)/10 × 5 and gets a median of 7. What is the best comment on her answer?",
+     "hint": "Is 7 inside the median class?",
+     "check": "5 + 11 == 16 and 16 < 40/2 < 26 and 10 + (20 - 16)/10*5 == 12",
+     "opts": [
+      [
+       "It is right, as 26 is the running total of the median class",
+       "STA-GROUP10-MEDG-CF"
+      ],
+      [
+       "It is wrong, as 15 should be used for 10, and the median is 17",
+       "STA-GROUP10-MEDG-UPPER"
+      ],
+      [
+       "It is wrong, as 16 should be used for 26, and the median is 12",
+       null
+      ],
+      [
+       "It is wrong, as the median is half of the 40 observations, 20",
+       "STA-GROUP10-MEDG-HALFN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In a table of 100 marks, 20 are less than 20, 50 are less than 30, 80 are less than 40 and all are less than 50. The classes have size 10. What is the median?",
+     "hint": "How many marks are below 30, and how many are not?",
+     "check": "100/2 == 50 and 20 + (50 - 20)/(50 - 20)*10 == 30 and 30 + (50 - 50)/(80 - 50)*10 == 30",
+     "opts": [
+      [
+       "30",
+       null
+      ],
+      [
+       "50",
+       "STA-GROUP10-MEDG-HALFN"
+      ],
+      [
+       "40",
+       "STA-GROUP10-MEDG-UPPER"
+      ],
+      [
+       "20",
+       "STA-GROUP10-MEDG-CF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "The weights of 60 parcels in kg are given as: 0 or more, 60 parcels; 10 or more, 54; 20 or more, 40; 30 or more, 20; 40 or more, 8. The last class is 40-50. What is the median weight?",
+     "hint": "First turn these totals into class frequencies.",
+     "check": "[60 - 54, 54 - 40, 40 - 20, 20 - 8, 8] == [6, 14, 20, 12, 8] and 20 + (30 - 20)/20*10 == 25",
+     "opts": [
+      [
+       "15 kg",
+       "STA-GROUP10-MEDG-CF"
+      ],
+      [
+       "35 kg",
+       "STA-GROUP10-MEDG-UPPER"
+      ],
+      [
+       "25 kg",
+       null
+      ],
+      [
+       "30 kg",
+       "STA-GROUP10-MEDG-HALFN"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "14.10",
+   "seq": 10,
+   "facts_from": "pp. 337, 348-350",
+   "name": "Missing frequencies from a given mean or median",
+   "mistakes": [
+    {
+     "code": "STA-GROUP10-MISS-NOF",
+     "short": "STEP",
+     "text": "Leaves the unknown frequency out of the total Σf or n, and uses only the known frequencies there"
+    },
+    {
+     "code": "STA-GROUP10-MISS-SIGN",
+     "short": "SE",
+     "text": "Moves a term to the other side of the equation without changing its sign, so adds where it should subtract, or subtracts where it should add"
+    },
+    {
+     "code": "STA-GROUP10-MISS-CFX",
+     "short": "CON",
+     "text": "Writes the cumulative frequency before the median class without one of the frequencies above it, such as the unknown x or the first class"
+    },
+    {
+     "code": "STA-GROUP10-MISS-ONEEQ",
+     "short": "CON",
+     "text": "Mixes up work with one unknown and with two: gives x + y, or half of it, as the value of one unknown, or wants two equations when there is only one unknown"
+    },
+    {
+     "code": "STA-GROUP10-MISS-CLASS",
+     "short": "CON",
+     "text": "Picks the median class from the look of the table, instead of taking the class in which the given median lies"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The frequencies of six classes are 5, x, 20, 15, y and 5, and their total is 60. What is x + y?",
+     "hint": "Add the known frequencies first.",
+     "check": "60 - (5 + 20 + 15 + 5) == 15",
+     "opts": [
+      [
+       "15",
+       null
+      ],
+      [
+       "105",
+       "STA-GROUP10-MISS-SIGN"
+      ],
+      [
+       "45",
+       "STA-GROUP10-MISS-NOF"
+      ],
+      [
+       "7.5",
+       "STA-GROUP10-MISS-ONEEQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In a table the known frequencies add up to 44 and one frequency f is missing. Its class mark is 20. For the other classes, Σfx is 752. Which expression gives the mean?",
+     "hint": "The class with the missing frequency adds to both the top and the bottom.",
+     "opts": [
+      [
+       "(752 + 20f)/(44 + f)",
+       null
+      ],
+      [
+       "(752 + 20f)/44",
+       "STA-GROUP10-MISS-NOF"
+      ],
+      [
+       "752/44",
+       "STA-GROUP10-MISS-NOF"
+      ],
+      [
+       "(752 - 20f)/(44 - f)",
+       "STA-GROUP10-MISS-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The classes 20-30, 30-40, 40-50 and 50-60 have frequencies x, 8, 12 and 15, and there are other classes before 20. The median is given as 46. Which class is used as the median class when finding x?",
+     "hint": "The median always lies inside the median class.",
+     "check": "40 < 46 < 50",
+     "opts": [
+      [
+       "50-60",
+       "STA-GROUP10-MISS-CLASS"
+      ],
+      [
+       "20-30",
+       "STA-GROUP10-MISS-CLASS"
+      ],
+      [
+       "40-50",
+       null
+      ],
+      [
+       "30-40",
+       "STA-GROUP10-MISS-CLASS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The value 10 occurs 4 times and the value 20 occurs p times. The mean is 16. What is p?",
+     "hint": "Write Σfx and Σf with p in them.",
+     "check": "(4*10 + 6*20)/(4 + 6) == 16",
+     "opts": [
+      [
+       "26",
+       "STA-GROUP10-MISS-SIGN"
+      ],
+      [
+       "6",
+       null
+      ],
+      [
+       "1.2",
+       "STA-GROUP10-MISS-NOF"
+      ],
+      [
+       "It cannot be found, as two equations are needed",
+       "STA-GROUP10-MISS-ONEEQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The classes 0-10, 10-20 and 20-30 have frequencies 5, x and 20, and the median lies in 20-30. What is cf in the median formula?",
+     "hint": "Which classes come before the median class?",
+     "opts": [
+      [
+       "x - 5",
+       "STA-GROUP10-MISS-SIGN"
+      ],
+      [
+       "5",
+       "STA-GROUP10-MISS-CFX"
+      ],
+      [
+       "x",
+       "STA-GROUP10-MISS-CFX"
+      ],
+      [
+       "5 + x",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Daily pocket money in rupees: 11-13 for 7 children, 13-15 for 6, 15-17 for 9, 17-19 for 13, 19-21 for f, 21-23 for 5 and 23-25 for 4 children. The mean is Rs 18. What is f?",
+     "hint": "Without f, Σfx is 752 and Σf is 44.",
+     "check": "(7*12 + 6*14 + 9*16 + 13*18 + 20*20 + 5*22 + 4*24)/(44 + 20) == 18",
+     "opts": [
+      [
+       "2",
+       "STA-GROUP10-MISS-NOF"
+      ],
+      [
+       "20",
+       null
+      ],
+      [
+       "772",
+       "STA-GROUP10-MISS-SIGN"
+      ],
+      [
+       "About 1",
+       "STA-GROUP10-MISS-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The classes 0-10, 10-20, 20-30, 30-40 and 40-50 have frequencies 4, x, 20, 10 and 6. The median is 25. What is x?",
+     "hint": "Here n = 40 + x, and cf = 4 + x.",
+     "check": "20 + ((40 + 12)/2 - (4 + 12))/20*10 == 25",
+     "opts": [
+      [
+       "6",
+       "STA-GROUP10-MISS-NOF"
+      ],
+      [
+       "12",
+       null
+      ],
+      [
+       "52",
+       "STA-GROUP10-MISS-SIGN"
+      ],
+      [
+       "16",
+       "STA-GROUP10-MISS-CLASS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The classes 0-10, 10-20, 20-30, 30-40 and 40-50 have frequencies 4, x, 15, y and 6. The total is 50 and the median is 28. What are x and y?",
+     "hint": "The median gives x, and then the total gives y.",
+     "check": "20 + (25 - (4 + 9))/15*10 == 28 and 4 + 9 + 15 + 16 + 6 == 50",
+     "opts": [
+      [
+       "x = 9, y = 66",
+       "STA-GROUP10-MISS-SIGN"
+      ],
+      [
+       "x = 13, y = 12",
+       "STA-GROUP10-MISS-CFX"
+      ],
+      [
+       "x = 12.5, y = 12.5",
+       "STA-GROUP10-MISS-ONEEQ"
+      ],
+      [
+       "x = 9, y = 16",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The value 10 occurs 5 times, 20 occurs p times, 30 occurs q times and 40 occurs 5 times. There are 30 observations and their mean is 24. What is q?",
+     "hint": "The total gives p + q, and the mean gives 20p + 30q.",
+     "check": "5 + 13 + 7 + 5 == 30 and (50 + 20*13 + 30*7 + 200)/30 == 24",
+     "opts": [
+      [
+       "10",
+       "STA-GROUP10-MISS-ONEEQ"
+      ],
+      [
+       "20",
+       "STA-GROUP10-MISS-ONEEQ"
+      ],
+      [
+       "57",
+       "STA-GROUP10-MISS-SIGN"
+      ],
+      [
+       "7",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The classes 0-10, 10-20, 20-30, 30-40, 40-50 and 50-60 have frequencies 10, x, 25, 30, y and 10. The total is 100 and the median is 32. What is y?",
+     "hint": "Find x from the median first. Here cf = 35 + x.",
+     "check": "30 + (50 - (10 + 9 + 25))/30*10 == 32 and 10 + 9 + 25 + 30 + 16 + 10 == 100",
+     "opts": [
+      [
+       "12.5",
+       "STA-GROUP10-MISS-ONEEQ"
+      ],
+      [
+       "4",
+       "STA-GROUP10-MISS-SIGN"
+      ],
+      [
+       "6",
+       "STA-GROUP10-MISS-CFX"
+      ],
+      [
+       "16",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "The class marks 10, 30, 50 and 70 have frequencies 5, 8, f and 3, and the mean is 40. Neela writes (500 + 50f)/16 = 40 and gets f = 2.8. What is the best comment?",
+     "hint": "Can the number of students in a class be 2.8?",
+     "check": "(5*10 + 8*30 + 14*50 + 3*70)/(5 + 8 + 14 + 3) == 40 and isclose((500 + 50*2.8)/16, 40)",
+     "opts": [
+      [
+       "The working is right, and 2.8 should be rounded to 3",
+       "STA-GROUP10-MISS-NOF"
+      ],
+      [
+       "The 16 should be 16 + f, and then f = 14",
+       null
+      ],
+      [
+       "The 500 should be added to 640, and then f = 22.8",
+       "STA-GROUP10-MISS-SIGN"
+      ],
+      [
+       "The value of f cannot be found from only one equation",
+       "STA-GROUP10-MISS-ONEEQ"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The classes 0-10, 10-20, 20-30, 30-40 and 40-50 have frequencies 6, 9, 15, x and 5. The median is 28. What is x?",
+     "hint": "Find n from the median formula first.",
+     "check": "6 + 9 + 15 + 19 + 5 == 54 and 20 + (54/2 - 15)/15*10 == 28",
+     "opts": [
+      [
+       "19",
+       null
+      ],
+      [
+       "It cannot be found without a second equation",
+       "STA-GROUP10-MISS-ONEEQ"
+      ],
+      [
+       "1",
+       "STA-GROUP10-MISS-CFX"
+      ],
+      [
+       "89",
+       "STA-GROUP10-MISS-SIGN"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

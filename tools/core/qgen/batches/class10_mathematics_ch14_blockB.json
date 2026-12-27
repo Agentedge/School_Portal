@@ -1,0 +1,1009 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 14,
+ "chapter_name": "Statistics",
+ "source": "SCERT Telangana, Mathematics Class X, English medium, 2025-26 edition, Chapter 14 Statistics, pp. 338-343 (sections 14.3 and 14.4, Examples 4 to 6, Do This, Exercise 14.2) and the summary on p. 356",
+ "block": "B - mode of ungrouped and grouped data, median of ungrouped data",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "14.5",
+   "seq": 5,
+   "facts_from": "p. 338",
+   "name": "Mode of ungrouped data",
+   "mistakes": [
+    {
+     "code": "STA-GROUP10-MODEU-FREQ",
+     "short": "CON",
+     "text": "Gives the number of times the commonest value occurs, instead of the value itself"
+    },
+    {
+     "code": "STA-GROUP10-MODEU-MAX",
+     "short": "CON",
+     "text": "Takes the largest value as the mode, instead of the value that occurs most often"
+    },
+    {
+     "code": "STA-GROUP10-MODEU-MID",
+     "short": "CON",
+     "text": "Takes the middle of the data as the mode, or thinks the mode must lie at the centre, mixing it up with the median"
+    },
+    {
+     "code": "STA-GROUP10-MODEU-ONE",
+     "short": "CON",
+     "text": "Does not deal with a tie: names only one of two values that occur equally often, or a number between them, instead of giving both"
+    },
+    {
+     "code": "STA-GROUP10-MODEU-CHANGE",
+     "short": "CON",
+     "text": "Thinks any new or changed observation must change the mode, instead of counting again how often each value occurs"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The numbers of goals in 7 matches are 5, 2, 9, 2, 6, 8 and 2. What is the mode?",
+     "hint": "Which number comes again and again?",
+     "check": "max((5, 2, 9, 2, 6, 8, 2).count(v) for v in range(10)) == (5, 2, 9, 2, 6, 8, 2).count(2) and [v for v in range(10) if (5, 2, 9, 2, 6, 8, 2).count(v) == 3] == [2]",
+     "opts": [
+      [
+       "3",
+       "STA-GROUP10-MODEU-FREQ"
+      ],
+      [
+       "9",
+       "STA-GROUP10-MODEU-MAX"
+      ],
+      [
+       "5",
+       "STA-GROUP10-MODEU-MID"
+      ],
+      [
+       "2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A shop finds that the mode of the shoe sizes it sold this month is 7. What does this mean?",
+     "hint": "What does the mode tell you about a value?",
+     "opts": [
+      [
+       "Size 7 was the largest size sold",
+       "STA-GROUP10-MODEU-MAX"
+      ],
+      [
+       "Half of the shoes sold were smaller than size 7",
+       "STA-GROUP10-MODEU-MID"
+      ],
+      [
+       "The commonest size was sold 7 times",
+       "STA-GROUP10-MODEU-FREQ"
+      ],
+      [
+       "Size 7 was sold more often than any other size",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Out of 30 families, 12 have no child, 9 have 1 child, 5 have 2 children and 4 have 3 children. What is the mode of the number of children?",
+     "hint": "Which number of children is found in the most families?",
+     "check": "max((12, 0), (9, 1), (5, 2), (4, 3))[1] == 0 and 12 + 9 + 5 + 4 == 30",
+     "opts": [
+      [
+       "12",
+       "STA-GROUP10-MODEU-FREQ"
+      ],
+      [
+       "3",
+       "STA-GROUP10-MODEU-MAX"
+      ],
+      [
+       "0",
+       null
+      ],
+      [
+       "1",
+       "STA-GROUP10-MODEU-MID"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the mode of 5, 8, 3, 8, 5, 9 and 1.",
+     "hint": "Arrange the numbers and count each one.",
+     "check": "[v for v in range(10) if (5, 8, 3, 8, 5, 9, 1).count(v) == 2] == [5, 8] and max((5, 8, 3, 8, 5, 9, 1).count(v) for v in range(10)) == 2",
+     "opts": [
+      [
+       "8 only",
+       "STA-GROUP10-MODEU-ONE"
+      ],
+      [
+       "6.5",
+       "STA-GROUP10-MODEU-ONE"
+      ],
+      [
+       "9",
+       "STA-GROUP10-MODEU-MAX"
+      ],
+      [
+       "5 and 8",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which statement about the mode is true?",
+     "hint": "Think of the data 1, 1, 1, 5, 9.",
+     "opts": [
+      [
+       "It is always the largest value of the data",
+       "STA-GROUP10-MODEU-MAX"
+      ],
+      [
+       "It can be any value of the data, even the smallest",
+       null
+      ],
+      [
+       "It is always at the centre of the arranged data",
+       "STA-GROUP10-MODEU-MID"
+      ],
+      [
+       "There is never more than one mode in any data",
+       "STA-GROUP10-MODEU-ONE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The wickets taken by a bowler in 10 matches are 0, 0, 0, 1, 3, 4, 6, 6, 7 and 8. He takes 6 wickets in the next match. What is the mode now?",
+     "hint": "Count the 0s and the 6s again.",
+     "check": "[v for v in range(9) if (0, 0, 0, 1, 3, 4, 6, 6, 7, 8, 6).count(v) == 3] == [0, 6]",
+     "opts": [
+      [
+       "0 only",
+       "STA-GROUP10-MODEU-ONE"
+      ],
+      [
+       "4",
+       "STA-GROUP10-MODEU-MID"
+      ],
+      [
+       "8",
+       "STA-GROUP10-MODEU-MAX"
+      ],
+      [
+       "0 and 6",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In the data 0, 1, 2, 2, 2, 3, 3, 4, 5 and 6, the last value 6 is changed to 8. What happens to the mode?",
+     "hint": "Does any value now occur more often than before?",
+     "check": "max((0, 1, 2, 2, 2, 3, 3, 4, 5, 8).count(v) for v in range(9)) == 3 and [v for v in range(9) if (0, 1, 2, 2, 2, 3, 3, 4, 5, 8).count(v) == 3] == [2]",
+     "opts": [
+      [
+       "It stays 3",
+       "STA-GROUP10-MODEU-FREQ"
+      ],
+      [
+       "It rises from 2 to 4",
+       "STA-GROUP10-MODEU-CHANGE"
+      ],
+      [
+       "It changes from 6 to 8",
+       "STA-GROUP10-MODEU-MAX"
+      ],
+      [
+       "It stays 2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The colours of 40 vehicles in a parking place are: white 16, black 11, red 9 and blue 4. What is the mode of the colours?",
+     "hint": "The mode need not be a number.",
+     "check": "max((16, \"white\"), (11, \"black\"), (9, \"red\"), (4, \"blue\"))[1] == \"white\" and 16 + 11 + 9 + 4 == 40",
+     "opts": [
+      [
+       "There is none, as no colour is the largest",
+       "STA-GROUP10-MODEU-MAX"
+      ],
+      [
+       "16",
+       "STA-GROUP10-MODEU-FREQ"
+      ],
+      [
+       "There is none, as colours have no middle",
+       "STA-GROUP10-MODEU-MID"
+      ],
+      [
+       "White",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In the data 4, 9, 2, 7, 4, 9, 7, 4 and 9, one of the 9s was written by mistake and is removed. What is the mode of the corrected data?",
+     "hint": "Write the 8 values that are left and count.",
+     "check": "[v for v in range(10) if (4, 2, 7, 4, 9, 7, 4, 9).count(v) == 3] == [4]",
+     "opts": [
+      [
+       "9",
+       "STA-GROUP10-MODEU-MAX"
+      ],
+      [
+       "4",
+       null
+      ],
+      [
+       "3",
+       "STA-GROUP10-MODEU-FREQ"
+      ],
+      [
+       "5.5",
+       "STA-GROUP10-MODEU-MID"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A shoe shop sold 3 pairs of size 5, 17 of size 6, 12 of size 7, 10 of size 8 and 8 of size 9. The owner wants to buy more of the size that is most in demand. Which advice is best?",
+     "hint": "Which average tells what is most in demand?",
+     "check": "max((3, 5), (17, 6), (12, 7), (10, 8), (8, 9))[1] == 6",
+     "opts": [
+      [
+       "Buy more of size 9, as it has the largest value",
+       "STA-GROUP10-MODEU-MAX"
+      ],
+      [
+       "Buy more of size 7, as it is the middle size",
+       "STA-GROUP10-MODEU-MID"
+      ],
+      [
+       "Do not go by size 6, as one more sale will change the mode",
+       "STA-GROUP10-MODEU-CHANGE"
+      ],
+      [
+       "Buy more of size 6, as it was sold most often",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In a test, 12 marks was scored by 4 students, 15 marks by x students, 18 marks by 6 students and 20 marks by 5 students. The only mode is 15 marks. What is the least possible value of x?",
+     "hint": "How must x compare with the other three frequencies?",
+     "check": "min(x for x in range(1, 30) if x > max(4, 6, 5)) == 7",
+     "opts": [
+      [
+       "15",
+       "STA-GROUP10-MODEU-FREQ"
+      ],
+      [
+       "6",
+       "STA-GROUP10-MODEU-ONE"
+      ],
+      [
+       "No value of x is possible, as 20 is the largest mark",
+       "STA-GROUP10-MODEU-MAX"
+      ],
+      [
+       "7",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "The marks of five students are 5, 5, 8, 9 and 11. The teacher doubles every mark and then adds 3. What is the mode of the new marks?",
+     "hint": "What happens to the value that occurs most often?",
+     "check": "[2*v + 3 for v in (5, 5, 8, 9, 11)].count(13) == 2 and 2*5 + 3 == 13",
+     "opts": [
+      [
+       "2",
+       "STA-GROUP10-MODEU-FREQ"
+      ],
+      [
+       "13",
+       null
+      ],
+      [
+       "19",
+       "STA-GROUP10-MODEU-MID"
+      ],
+      [
+       "25",
+       "STA-GROUP10-MODEU-MAX"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "14.6",
+   "seq": 6,
+   "facts_from": "pp. 339-342",
+   "name": "Mode of grouped data: modal class and formula",
+   "mistakes": [
+    {
+     "code": "STA-GROUP10-MODEG-CLASS",
+     "short": "CON",
+     "text": "Picks the modal class by its place in the table (first, middle or last) or by the highest running total, instead of by the highest class frequency"
+    },
+    {
+     "code": "STA-GROUP10-MODEG-SWAP",
+     "short": "STEP",
+     "text": "Interchanges f0 and f2, the frequencies of the classes just before and just after the modal class"
+    },
+    {
+     "code": "STA-GROUP10-MODEG-POINT",
+     "short": "CON",
+     "text": "Uses the upper boundary or the class mark of the modal class where the lower boundary l belongs, or gives it as the mode"
+    },
+    {
+     "code": "STA-GROUP10-MODEG-DENOM",
+     "short": "STEP",
+     "text": "Writes the denominator as f1 - f0 - f2 instead of 2f1 - f0 - f2"
+    },
+    {
+     "code": "STA-GROUP10-MODEG-FREQ",
+     "short": "CON",
+     "text": "Gives the highest frequency as the mode or the modal class, instead of a value of the data"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Marks of students: 0-10 for 4 students, 10-20 for 15, 20-30 for 12, 30-40 for 9 and 40-50 for 8. What is the modal class?",
+     "hint": "Look for the highest frequency.",
+     "check": "max((4, 0), (15, 10), (12, 20), (9, 30), (8, 40))[1] == 10",
+     "opts": [
+      [
+       "20-30",
+       "STA-GROUP10-MODEG-CLASS"
+      ],
+      [
+       "40-50",
+       "STA-GROUP10-MODEG-CLASS"
+      ],
+      [
+       "10-20",
+       null
+      ],
+      [
+       "15",
+       "STA-GROUP10-MODEG-FREQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What does f0 stand for in the formula for the mode of grouped data?",
+     "hint": "f1 belongs to the modal class itself.",
+     "opts": [
+      [
+       "The frequency of the class just before the modal class",
+       null
+      ],
+      [
+       "The frequency of the class just after the modal class",
+       "STA-GROUP10-MODEG-SWAP"
+      ],
+      [
+       "The frequency of the first class of the table",
+       "STA-GROUP10-MODEG-CLASS"
+      ],
+      [
+       "The highest frequency in the table",
+       "STA-GROUP10-MODEG-FREQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Family size in 20 homes: 1-3 in 7 homes, 3-5 in 8, 5-7 in 2, 7-9 in 2 and 9-11 in 1. Which values go into the formula for the mode?",
+     "hint": "First find the modal class.",
+     "check": "max((7, 1), (8, 3), (2, 5), (2, 7), (1, 9)) == (8, 3)",
+     "opts": [
+      [
+       "l = 3, f1 = 8, f0 = 7, f2 = 2",
+       null
+      ],
+      [
+       "l = 3, f1 = 8, f0 = 2, f2 = 7",
+       "STA-GROUP10-MODEG-SWAP"
+      ],
+      [
+       "l = 5, f1 = 8, f0 = 7, f2 = 2",
+       "STA-GROUP10-MODEG-POINT"
+      ],
+      [
+       "l = 5, f1 = 2, f0 = 8, f2 = 2",
+       "STA-GROUP10-MODEG-CLASS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For a table, l = 20, h = 10, f1 = 12, f0 = 8 and f2 = 6. What is the mode?",
+     "hint": "Find f1 - f0 and 2f1 - f0 - f2 first.",
+     "check": "20 + (12 - 8)/(2*12 - 8 - 6)*10 == 24",
+     "opts": [
+      [
+       "26",
+       "STA-GROUP10-MODEG-SWAP"
+      ],
+      [
+       "34",
+       "STA-GROUP10-MODEG-POINT"
+      ],
+      [
+       "24",
+       null
+      ],
+      [
+       "12",
+       "STA-GROUP10-MODEG-FREQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The modal class of a table is 30-40. What can you say about the mode before using the formula?",
+     "hint": "The formula starts from 30 and adds a part of the class size.",
+     "opts": [
+      [
+       "It is some value in the middle class of the table",
+       "STA-GROUP10-MODEG-CLASS"
+      ],
+      [
+       "It is the number of observations in 30-40",
+       "STA-GROUP10-MODEG-FREQ"
+      ],
+      [
+       "It is some value between 30 and 40",
+       null
+      ],
+      [
+       "It is exactly 35, the class mark",
+       "STA-GROUP10-MODEG-POINT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Lifetimes of 225 electric parts, in hours: 0-20 for 10 parts, 20-40 for 35, 40-60 for 52, 60-80 for 61, 80-100 for 38 and 100-120 for 29. What is the modal lifetime?",
+     "hint": "The modal class is 60-80.",
+     "check": "60 + (61 - 52)/(2*61 - 52 - 38)*20 == 65.625",
+     "opts": [
+      [
+       "74.375 hours",
+       "STA-GROUP10-MODEG-SWAP"
+      ],
+      [
+       "85.625 hours",
+       "STA-GROUP10-MODEG-POINT"
+      ],
+      [
+       "65.625 hours",
+       null
+      ],
+      [
+       "53.79 hours",
+       "STA-GROUP10-MODEG-DENOM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Marks: 0-10 for 12 students, 10-20 for 8 and 20-30 for 5. There is no class before 0-10, so its frequency is taken as 0. What is the mode?",
+     "hint": "Here f0 = 0.",
+     "check": "0 + (12 - 0)/(2*12 - 0 - 8)*10 == 7.5",
+     "opts": [
+      [
+       "2.5",
+       "STA-GROUP10-MODEG-SWAP"
+      ],
+      [
+       "17.5",
+       "STA-GROUP10-MODEG-POINT"
+      ],
+      [
+       "30",
+       "STA-GROUP10-MODEG-DENOM"
+      ],
+      [
+       "7.5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The modal class of a table is 30-40, with frequency 15. The classes 20-30 and 40-50 both have frequency 9. What is the mode?",
+     "hint": "Here f0 and f2 are equal.",
+     "check": "30 + (15 - 9)/(2*15 - 9 - 9)*10 == 35",
+     "opts": [
+      [
+       "45",
+       "STA-GROUP10-MODEG-POINT"
+      ],
+      [
+       "35",
+       null
+      ],
+      [
+       "10",
+       "STA-GROUP10-MODEG-DENOM"
+      ],
+      [
+       "15",
+       "STA-GROUP10-MODEG-FREQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In a table with classes of size 10, the modal class is 40-50 with f1 = 20, f0 = 15 and f2 = 8. Where in the modal class does the mode lie?",
+     "hint": "Find the fraction of the class size that is added to 40.",
+     "check": "(20 - 15)/(2*20 - 15 - 8) < 0.5 and 2*20 - 15 - 8 == 17",
+     "opts": [
+      [
+       "Just outside, as 5/3 of the class size is taken away from 40",
+       "STA-GROUP10-MODEG-DENOM"
+      ],
+      [
+       "Nearer to 50, as 12/17 of the class size is added to 40",
+       "STA-GROUP10-MODEG-SWAP"
+      ],
+      [
+       "Nearer to 40, as 5/17 of the class size is added to 40",
+       null
+      ],
+      [
+       "Exactly at 45, as the mode is the class mark of 40-50",
+       "STA-GROUP10-MODEG-POINT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In a table with classes of size 10, the class 20-30 has frequency 14, the modal class 30-40 has frequency x, and 40-50 has frequency 8. The mode is 32. What is x?",
+     "hint": "The part added to 30 is 2, so the fraction in the formula is 2/10.",
+     "check": "30 + (16 - 14)/(2*16 - 14 - 8)*10 == 32",
+     "opts": [
+      [
+       "16",
+       null
+      ],
+      [
+       "6",
+       "STA-GROUP10-MODEG-SWAP"
+      ],
+      [
+       "12",
+       "STA-GROUP10-MODEG-DENOM"
+      ],
+      [
+       "32",
+       "STA-GROUP10-MODEG-FREQ"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Marks: 0-10 for 5 students, 10-20 for 9, 20-30 for 14, 30-40 for 11 and 40-50 for 6. Meena works out the mode as 11.7. How can she see at once, without working again, that this is wrong?",
+     "hint": "Where must the mode lie?",
+     "check": "round(20 + (14 - 9)/(14 - 9 - 11)*10, 1) == 11.7 and 20 < 20 + (14 - 9)/(2*14 - 9 - 11)*10 < 30",
+     "opts": [
+      [
+       "The mode must be 25, the class mark of 20-30",
+       "STA-GROUP10-MODEG-POINT"
+      ],
+      [
+       "The mode must lie in the class 20-30",
+       null
+      ],
+      [
+       "The mode must be 14, the highest frequency",
+       "STA-GROUP10-MODEG-FREQ"
+      ],
+      [
+       "The mode must lie in the last class, 40-50",
+       "STA-GROUP10-MODEG-CLASS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Of 40 students, 4 scored less than 10 marks, 12 less than 20, 26 less than 30, 36 less than 40 and all 40 less than 50. The classes are 0-10, 10-20 and so on. What is the mode?",
+     "hint": "First find how many students are in each class.",
+     "check": "(4, 12 - 4, 26 - 12, 36 - 26, 40 - 36) == (4, 8, 14, 10, 4) and isclose(20 + (14 - 8)/(2*14 - 8 - 10)*10, 26)",
+     "opts": [
+      [
+       "24",
+       "STA-GROUP10-MODEG-SWAP"
+      ],
+      [
+       "36",
+       "STA-GROUP10-MODEG-POINT"
+      ],
+      [
+       "26",
+       null
+      ],
+      [
+       "40.9",
+       "STA-GROUP10-MODEG-CLASS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "14.7",
+   "seq": 7,
+   "facts_from": "pp. 342-343",
+   "name": "Median of ungrouped data",
+   "mistakes": [
+    {
+     "code": "STA-GROUP10-MEDU-NOSORT",
+     "short": "STEP",
+     "text": "Takes the middle of the list as it is written, instead of arranging the observations in order first"
+    },
+    {
+     "code": "STA-GROUP10-MEDU-POS",
+     "short": "CON",
+     "text": "Gives the place of the middle observation, such as (n + 1)/2, as the median, instead of the observation at that place"
+    },
+    {
+     "code": "STA-GROUP10-MEDU-EVEN",
+     "short": "STEP",
+     "text": "When the number of observations is even, takes only one of the two middle ones as the median, instead of their average"
+    },
+    {
+     "code": "STA-GROUP10-MEDU-NOFREQ",
+     "short": "CON",
+     "text": "In a frequency table, takes the middle of the different values, instead of counting each value as many times as it occurs"
+    },
+    {
+     "code": "STA-GROUP10-MEDU-AVG",
+     "short": "CON",
+     "text": "Mixes up the median with an average of the values: works out the mean, or the number midway between the smallest and the largest"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the median of 12, 5, 19, 8 and 15?",
+     "hint": "Arrange the numbers first.",
+     "check": "sum(1 for v in (12, 5, 19, 8, 15) if v < 12) == 2 and sum(1 for v in (12, 5, 19, 8, 15) if v > 12) == 2",
+     "opts": [
+      [
+       "19",
+       "STA-GROUP10-MEDU-NOSORT"
+      ],
+      [
+       "3",
+       "STA-GROUP10-MEDU-POS"
+      ],
+      [
+       "12",
+       null
+      ],
+      [
+       "11.8",
+       "STA-GROUP10-MEDU-AVG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the median of 10, 3, 12, 8, 4 and 7?",
+     "hint": "There are 6 numbers, so there are two middle ones.",
+     "check": "(7 + 8)/2 == 7.5 and sum(1 for v in (10, 3, 12, 8, 4, 7) if v < 7) == 2 and sum(1 for v in (10, 3, 12, 8, 4, 7) if v > 8) == 2",
+     "opts": [
+      [
+       "7.5",
+       null
+      ],
+      [
+       "7",
+       "STA-GROUP10-MEDU-EVEN"
+      ],
+      [
+       "10",
+       "STA-GROUP10-MEDU-NOSORT"
+      ],
+      [
+       "3.5",
+       "STA-GROUP10-MEDU-POS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the first step in finding the median of ungrouped data?",
+     "hint": "The word \"middle\" has a meaning only after this step.",
+     "opts": [
+      [
+       "Add the smallest and the largest observations",
+       "STA-GROUP10-MEDU-AVG"
+      ],
+      [
+       "Arrange the observations in ascending order",
+       null
+      ],
+      [
+       "Pick the observation in the middle of the given list",
+       "STA-GROUP10-MEDU-NOSORT"
+      ],
+      [
+       "Write each different value once and cross out repeats",
+       "STA-GROUP10-MEDU-NOFREQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The median mark of a class of 60 students is 28. What does this tell us?",
+     "hint": "The median divides the data into two halves.",
+     "opts": [
+      [
+       "About half the class got less than 28, and about half got more",
+       null
+      ],
+      [
+       "The 28th student in order of marks is the middle one",
+       "STA-GROUP10-MEDU-POS"
+      ],
+      [
+       "28 is the middle one of the different marks, however many got each",
+       "STA-GROUP10-MEDU-NOFREQ"
+      ],
+      [
+       "The total of all the marks divided by 60 is 28",
+       "STA-GROUP10-MEDU-AVG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The marks of 100 students are arranged in ascending order. Which observations are used to find the median?",
+     "hint": "100 is even.",
+     "opts": [
+      [
+       "The average of the 50th and the 51st",
+       null
+      ],
+      [
+       "The 51st only",
+       "STA-GROUP10-MEDU-EVEN"
+      ],
+      [
+       "The 50th only",
+       "STA-GROUP10-MEDU-EVEN"
+      ],
+      [
+       "The average of the 1st and the 100th",
+       "STA-GROUP10-MEDU-AVG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In a quiz, 9 students got 10 marks, 6 got 20 marks, 3 got 30 marks, 2 got 40 marks and 1 got 50 marks. What is the median mark?",
+     "hint": "There are 21 students. Whose mark is in the middle?",
+     "check": "9 + 6 + 3 + 2 + 1 == 21 and 9 < 11 <= 9 + 6",
+     "opts": [
+      [
+       "30",
+       "STA-GROUP10-MEDU-NOFREQ"
+      ],
+      [
+       "20",
+       null
+      ],
+      [
+       "11",
+       "STA-GROUP10-MEDU-POS"
+      ],
+      [
+       "20.5",
+       "STA-GROUP10-MEDU-AVG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The value 1 occurs 6 times, 2 occurs 4 times, 4 occurs 5 times, 6 occurs 3 times and 9 occurs 2 times. What is the median?",
+     "hint": "Find the 10th and the 11th observations.",
+     "check": "6 + 4 + 5 + 3 + 2 == 20 and 6 + 4 == 10 and (2 + 4)/2 == 3",
+     "opts": [
+      [
+       "2",
+       "STA-GROUP10-MEDU-EVEN"
+      ],
+      [
+       "10.5",
+       "STA-GROUP10-MEDU-POS"
+      ],
+      [
+       "3",
+       null
+      ],
+      [
+       "3.5",
+       "STA-GROUP10-MEDU-AVG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Five workers earn 8, 9, 10, 12 and 15 thousand rupees a month. The highest pay is raised from 15 to 60 thousand rupees. What is the median pay now?",
+     "hint": "Arrange the new list and look at the middle.",
+     "check": "sum(1 for v in (8, 9, 10, 12, 60) if v < 10) == 2 and sum(1 for v in (8, 9, 10, 12, 60) if v > 10) == 2",
+     "opts": [
+      [
+       "10 thousand rupees",
+       null
+      ],
+      [
+       "19.8 thousand rupees",
+       "STA-GROUP10-MEDU-AVG"
+      ],
+      [
+       "34 thousand rupees",
+       "STA-GROUP10-MEDU-AVG"
+      ],
+      [
+       "3 thousand rupees",
+       "STA-GROUP10-MEDU-POS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The observations 9, 11, x, x + 4, 20 and 25 are in ascending order. Their median is 16. What is x?",
+     "hint": "The two middle observations are x and x + 4.",
+     "check": "(14 + 14 + 4)/2 == 16 and 11 < 14 < 18 < 20",
+     "opts": [
+      [
+       "14",
+       null
+      ],
+      [
+       "16",
+       "STA-GROUP10-MEDU-EVEN"
+      ],
+      [
+       "12",
+       "STA-GROUP10-MEDU-EVEN"
+      ],
+      [
+       "13.5",
+       "STA-GROUP10-MEDU-AVG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A batter's runs in 8 innings are 45, 12, 60, 3, 28, 70, 15 and 40. Raju says the median is 15.5. Sita says it is 28. Who is right?",
+     "hint": "Arrange the 8 scores and find the two middle ones.",
+     "check": "(28 + 40)/2 == 34 and sum(1 for v in (45, 12, 60, 3, 28, 70, 15, 40) if v < 28) == 3 and sum(1 for v in (45, 12, 60, 3, 28, 70, 15, 40) if v > 40) == 3",
+     "opts": [
+      [
+       "Neither, as the median is (8 + 1) ÷ 2 = 4.5",
+       "STA-GROUP10-MEDU-POS"
+      ],
+      [
+       "Neither, as the median is (28 + 40) ÷ 2 = 34",
+       null
+      ],
+      [
+       "Sita, as 28 is the 4th of the 8 scores in order",
+       "STA-GROUP10-MEDU-EVEN"
+      ],
+      [
+       "Raju, as 3 and 28 are in the middle of the list",
+       "STA-GROUP10-MEDU-NOSORT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The median of 15 different numbers is 40. Each of the seven largest is increased by 5, and each of the seven smallest is decreased by 3. What is the median now?",
+     "hint": "Which number is in the middle after the change?",
+     "check": "all(v - 3 < 40 for v in range(33, 40)) and all(v + 5 > 40 for v in range(41, 48))",
+     "opts": [
+      [
+       "40",
+       null
+      ],
+      [
+       "8",
+       "STA-GROUP10-MEDU-POS"
+      ],
+      [
+       "41",
+       "STA-GROUP10-MEDU-AVG"
+      ],
+      [
+       "About 40.9",
+       "STA-GROUP10-MEDU-AVG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "In a class of 20 students, 3 got 5 marks, 6 got 15 marks, 5 got 20 marks and the rest got 10 marks. What is the median mark?",
+     "hint": "Find how many got 10 marks, and then arrange the marks in order.",
+     "check": "20 - 3 - 6 - 5 == 6 and 3 + 6 == 9 and 9 < 10 and 11 <= 9 + 6",
+     "opts": [
+      [
+       "12.5",
+       "STA-GROUP10-MEDU-NOFREQ"
+      ],
+      [
+       "15",
+       null
+      ],
+      [
+       "10.5",
+       "STA-GROUP10-MEDU-POS"
+      ],
+      [
+       "13.25",
+       "STA-GROUP10-MEDU-AVG"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

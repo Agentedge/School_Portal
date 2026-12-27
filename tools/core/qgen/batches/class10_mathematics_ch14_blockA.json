@@ -1,0 +1,1341 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 14,
+ "chapter_name": "Statistics",
+ "source": "SCERT Telangana, Mathematics Class X, English medium, 2025-26 edition, Chapter 14 Statistics, pp. 327-338 (sections 14.1 and 14.2, Examples 1 to 3, Exercise 14.1) and the summary on p. 356",
+ "block": "A - the mean of ungrouped and grouped data",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "14.1",
+   "seq": 1,
+   "facts_from": "pp. 328-329",
+   "name": "Mean of ungrouped data with frequencies",
+   "mistakes": [
+    {
+     "code": "STA-GROUP10-MEANF-NOFREQ",
+     "short": "CON",
+     "text": "Takes each different value (or each group's mean) only once and averages these, instead of counting each one as many times as it occurs"
+    },
+    {
+     "code": "STA-GROUP10-MEANF-DIVK",
+     "short": "STEP",
+     "text": "Finds the sum of fx correctly but divides it by the number of different values or groups, instead of by the total frequency"
+    },
+    {
+     "code": "STA-GROUP10-MEANF-SEPSUM",
+     "short": "CON",
+     "text": "Adds the values and the frequencies separately and then multiplies or divides the two totals, instead of multiplying each value by its own frequency first"
+    },
+    {
+     "code": "STA-GROUP10-MEANF-ZERO",
+     "short": "CON",
+     "text": "Leaves out the observations whose value is 0, so the total frequency is too small, instead of counting them with the rest"
+    },
+    {
+     "code": "STA-GROUP10-MEANF-TOTAL",
+     "short": "CON",
+     "text": "Mixes up the total of all the observations and their mean: gives one where the other is wanted, or uses the mean as if it were the total"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In a table, x is a mark and f is the number of students who got that mark. What does Σfx give?",
+     "hint": "Think of one row: 4 students with 50 marks each give 4 × 50.",
+     "opts": [
+      [
+       "The average mark of one student",
+       "STA-GROUP10-MEANF-TOTAL"
+      ],
+      [
+       "The total marks of all the students together",
+       null
+      ],
+      [
+       "The total of the marks times the total number of students",
+       "STA-GROUP10-MEANF-SEPSUM"
+      ],
+      [
+       "The total of the different marks, each counted once",
+       "STA-GROUP10-MEANF-NOFREQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In a quiz, 3 students scored 10 marks, 5 students scored 20 marks and 2 students scored 30 marks. What is the mean mark?",
+     "hint": "Find the total marks of all 10 students first.",
+     "check": "(3*10 + 5*20 + 2*30)/10 == 19",
+     "opts": [
+      [
+       "20",
+       "STA-GROUP10-MEANF-NOFREQ"
+      ],
+      [
+       "6",
+       "STA-GROUP10-MEANF-SEPSUM"
+      ],
+      [
+       "63.3",
+       "STA-GROUP10-MEANF-DIVK"
+      ],
+      [
+       "19",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In a test, 4 students got 40 marks each and 3 students got 50 marks each. What is Σfx for this data?",
+     "hint": "Multiply each mark by its own number of students.",
+     "check": "4*40 + 3*50 == 310",
+     "opts": [
+      [
+       "310",
+       null
+      ],
+      [
+       "About 44.3",
+       "STA-GROUP10-MEANF-TOTAL"
+      ],
+      [
+       "90",
+       "STA-GROUP10-MEANF-NOFREQ"
+      ],
+      [
+       "630",
+       "STA-GROUP10-MEANF-SEPSUM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A table shows 8 different marks for 25 students. The 8 different marks add up to 360, and Σfx is 1200. What is the mean mark?",
+     "hint": "The mean is the total marks shared among all the students.",
+     "check": "1200/25 == 48",
+     "opts": [
+      [
+       "48",
+       null
+      ],
+      [
+       "45",
+       "STA-GROUP10-MEANF-NOFREQ"
+      ],
+      [
+       "150",
+       "STA-GROUP10-MEANF-DIVK"
+      ],
+      [
+       "14.4",
+       "STA-GROUP10-MEANF-SEPSUM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A football team played 10 matches. It scored 0 goals in 4 matches, 1 goal in 3 matches and 2 goals in 3 matches. What is the mean number of goals per match?",
+     "hint": "A match with no goal is still a match.",
+     "check": "(4*0 + 3*1 + 3*2)/(4 + 3 + 3) == 0.9",
+     "opts": [
+      [
+       "1.5",
+       "STA-GROUP10-MEANF-ZERO"
+      ],
+      [
+       "1",
+       "STA-GROUP10-MEANF-NOFREQ"
+      ],
+      [
+       "0.9",
+       null
+      ],
+      [
+       "3",
+       "STA-GROUP10-MEANF-DIVK"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The mean number of books read by 12 students is 5. A new student, who has read 18 books, joins them. What is the mean for all 13 students?",
+     "hint": "How many books did the 12 students read in all?",
+     "check": "(12*5 + 18)/13 == 6",
+     "opts": [
+      [
+       "39",
+       "STA-GROUP10-MEANF-DIVK"
+      ],
+      [
+       "11.5",
+       "STA-GROUP10-MEANF-NOFREQ"
+      ],
+      [
+       "6",
+       null
+      ],
+      [
+       "About 1.8",
+       "STA-GROUP10-MEANF-TOTAL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The value 2 occurs once, 3 occurs once and 4 occurs 8 times. Ravi says the mean is (2 + 3 + 4) ÷ 3 = 3. Which correction is right?",
+     "hint": "How many observations are there in all?",
+     "check": "(1*2 + 1*3 + 8*4)/10 == 3.7",
+     "opts": [
+      [
+       "It should be 2 + 3 + 32 = 37",
+       "STA-GROUP10-MEANF-TOTAL"
+      ],
+      [
+       "It should be (2 + 3 + 32) ÷ 3 = 12.3",
+       "STA-GROUP10-MEANF-DIVK"
+      ],
+      [
+       "It should be (2 + 3 + 4) ÷ 10 = 0.9",
+       "STA-GROUP10-MEANF-SEPSUM"
+      ],
+      [
+       "It should be (2 + 3 + 32) ÷ 10 = 3.7",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A survey of 20 families gives the number of children: 0 children in 5 families, 1 in 4 families, 2 in 8 families and 3 in 3 families. What is the mean number of children per family?",
+     "hint": "All 20 families are counted.",
+     "check": "(5*0 + 4*1 + 8*2 + 3*3)/20 == 1.45",
+     "opts": [
+      [
+       "1.93",
+       "STA-GROUP10-MEANF-ZERO"
+      ],
+      [
+       "1.5",
+       "STA-GROUP10-MEANF-NOFREQ"
+      ],
+      [
+       "0.3",
+       "STA-GROUP10-MEANF-SEPSUM"
+      ],
+      [
+       "1.45",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Every frequency in a table is doubled, but the values stay the same. What happens to the mean?",
+     "hint": "Try it with the value 2 occurring once and the value 5 occurring twice.",
+     "check": "(2*2 + 4*5)/(2 + 4) == (1*2 + 2*5)/(1 + 2)",
+     "opts": [
+      [
+       "It stays the same, as Σfx and Σf both double",
+       null
+      ],
+      [
+       "It becomes half, as Σx is the same but Σf doubles",
+       "STA-GROUP10-MEANF-SEPSUM"
+      ],
+      [
+       "It doubles, as Σfx doubles but the number of rows does not",
+       "STA-GROUP10-MEANF-DIVK"
+      ],
+      [
+       "It stays the same, as frequencies never matter for a mean",
+       "STA-GROUP10-MEANF-NOFREQ"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Section A has 20 students with a mean of 60 marks. Section B has 30 students with a mean of 70 marks, and Section C has 50 students with a mean of 64 marks. Which working gives the mean of all 100 students?",
+     "hint": "Find the total marks of each section first.",
+     "check": "(20*60 + 30*70 + 50*64)/(20 + 30 + 50) == 65",
+     "opts": [
+      [
+       "(60 + 70 + 64) ÷ 3 = 64.7",
+       "STA-GROUP10-MEANF-NOFREQ"
+      ],
+      [
+       "(60 + 70 + 64) ÷ 100 = 1.94",
+       "STA-GROUP10-MEANF-SEPSUM"
+      ],
+      [
+       "(1200 + 2100 + 3200) ÷ 100 = 65",
+       null
+      ],
+      [
+       "(1200 + 2100 + 3200) ÷ 3 = 2166.7",
+       "STA-GROUP10-MEANF-DIVK"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The mean number of goals scored by a player in 20 matches is 1.5. In 4 of these matches she scored no goal. What is her mean for only the matches in which she scored?",
+     "hint": "The total number of goals is the same for both means.",
+     "check": "20*1.5/(20 - 4) == 1.875",
+     "opts": [
+      [
+       "1.875",
+       null
+      ],
+      [
+       "About 0.09",
+       "STA-GROUP10-MEANF-TOTAL"
+      ],
+      [
+       "1.5, as the matches with 0 goals were left out anyway",
+       "STA-GROUP10-MEANF-ZERO"
+      ],
+      [
+       "30",
+       "STA-GROUP10-MEANF-TOTAL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The value 5 occurs 2 times, 10 occurs 3 times and p occurs 5 times. The mean of these 10 observations is 14. What is p?",
+     "hint": "Work back from the total of all 10 observations.",
+     "check": "(2*5 + 3*10 + 5*20)/10 == 14",
+     "opts": [
+      [
+       "27",
+       "STA-GROUP10-MEANF-NOFREQ"
+      ],
+      [
+       "0.4",
+       "STA-GROUP10-MEANF-DIVK"
+      ],
+      [
+       "20",
+       null
+      ],
+      [
+       "125",
+       "STA-GROUP10-MEANF-SEPSUM"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "14.2",
+   "seq": 2,
+   "facts_from": "pp. 329-331",
+   "name": "Mean of grouped data: direct method and class marks",
+   "mistakes": [
+    {
+     "code": "STA-GROUP10-DIR-WIDTH",
+     "short": "CON",
+     "text": "Brings in the class size where the class mark belongs: subtracts the limits instead of adding them, or uses the whole class size where only half of it is needed"
+    },
+    {
+     "code": "STA-GROUP10-DIR-LIMIT",
+     "short": "CON",
+     "text": "Lets the lower or the upper limit stand for the whole class, instead of the class mark"
+    },
+    {
+     "code": "STA-GROUP10-DIR-NOHALF",
+     "short": "STEP",
+     "text": "Adds the two limits of a class but does not divide by 2, instead of taking half of the sum as the class mark"
+    },
+    {
+     "code": "STA-GROUP10-DIR-DIVK",
+     "short": "STEP",
+     "text": "Divides Σfx by the number of classes, instead of by the total frequency Σf"
+    },
+    {
+     "code": "STA-GROUP10-DIR-EXACT",
+     "short": "CON",
+     "text": "Thinks the mean of grouped data is exact and must equal the mean of the original observations, instead of an estimate that uses class marks"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the class mark of the class 25-40?",
+     "hint": "It is the middle of the class.",
+     "check": "(25 + 40)/2 == 32.5",
+     "opts": [
+      [
+       "7.5",
+       "STA-GROUP10-DIR-WIDTH"
+      ],
+      [
+       "32.5",
+       null
+      ],
+      [
+       "25",
+       "STA-GROUP10-DIR-LIMIT"
+      ],
+      [
+       "65",
+       "STA-GROUP10-DIR-NOHALF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "How do you find the class mark of a class?",
+     "hint": "The class mark is the mid-point of the class.",
+     "opts": [
+      [
+       "Add the two limits of the class",
+       "STA-GROUP10-DIR-NOHALF"
+      ],
+      [
+       "Add the two limits and divide by 2",
+       null
+      ],
+      [
+       "Take the upper limit of the class",
+       "STA-GROUP10-DIR-LIMIT"
+      ],
+      [
+       "Subtract the two limits and divide by 2",
+       "STA-GROUP10-DIR-WIDTH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The marks of 30 students have a mean of 59.3. When the same marks are put into classes, the direct method gives 62. Why are the two answers different?",
+     "hint": "What do we take each student's mark to be after grouping?",
+     "opts": [
+      [
+       "There is a mistake, as the grouped mean must be exactly 59.3",
+       "STA-GROUP10-DIR-EXACT"
+      ],
+      [
+       "Grouping corrects the marks, so 62 is the exact mean",
+       "STA-GROUP10-DIR-EXACT"
+      ],
+      [
+       "Each mark was replaced by its class mark, so 62 is an estimate",
+       null
+      ],
+      [
+       "Class marks were used, but the lower limits give exactly 59.3",
+       "STA-GROUP10-DIR-LIMIT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Marks: 0-10 for 2 students, 10-20 for 3 students, 20-30 for 5 students. What is the mean by the direct method?",
+     "hint": "The class marks are 5, 15 and 25.",
+     "check": "(2*5 + 3*15 + 5*25)/10 == 18",
+     "opts": [
+      [
+       "18",
+       null
+      ],
+      [
+       "13",
+       "STA-GROUP10-DIR-LIMIT"
+      ],
+      [
+       "60",
+       "STA-GROUP10-DIR-DIVK"
+      ],
+      [
+       "36",
+       "STA-GROUP10-DIR-NOHALF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In a table, the class 70-85 has frequency 6. What is fx for this class?",
+     "hint": "First find the class mark.",
+     "check": "6*(70 + 85)/2 == 465",
+     "opts": [
+      [
+       "465",
+       null
+      ],
+      [
+       "420",
+       "STA-GROUP10-DIR-LIMIT"
+      ],
+      [
+       "45",
+       "STA-GROUP10-DIR-WIDTH"
+      ],
+      [
+       "930",
+       "STA-GROUP10-DIR-NOHALF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The number of plants in 20 houses is: 0-2 in 1 house, 2-4 in 2, 4-6 in 1, 6-8 in 5, 8-10 in 6, 10-12 in 2 and 12-14 in 3 houses. What is the mean number of plants per house?",
+     "hint": "The class marks are 1, 3, 5 and so on.",
+     "check": "(1*1 + 2*3 + 1*5 + 5*7 + 6*9 + 2*11 + 3*13)/20 == 8.1",
+     "opts": [
+      [
+       "7.1",
+       "STA-GROUP10-DIR-LIMIT"
+      ],
+      [
+       "23.1",
+       "STA-GROUP10-DIR-DIVK"
+      ],
+      [
+       "16.2",
+       "STA-GROUP10-DIR-NOHALF"
+      ],
+      [
+       "8.1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The classes in a table have equal sizes, and three class marks in a row are 15, 25 and 35. Which class has the class mark 25?",
+     "hint": "The gap between two class marks in a row is the class size.",
+     "check": "(20 + 30)/2 == 25 and 30 - 20 == 35 - 25",
+     "opts": [
+      [
+       "25-35",
+       "STA-GROUP10-DIR-LIMIT"
+      ],
+      [
+       "15-25",
+       "STA-GROUP10-DIR-LIMIT"
+      ],
+      [
+       "20-30",
+       null
+      ],
+      [
+       "10-15",
+       "STA-GROUP10-DIR-NOHALF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Which statement about the mean found from a grouped table is true?",
+     "hint": "In a grouped table we do not know the actual marks.",
+     "opts": [
+      [
+       "It is more accurate than the mean of the original marks",
+       "STA-GROUP10-DIR-EXACT"
+      ],
+      [
+       "It is always equal to the mean of the original marks",
+       "STA-GROUP10-DIR-EXACT"
+      ],
+      [
+       "It is close to the real mean but may not be equal to it",
+       null
+      ],
+      [
+       "It is found by dividing Σfx by the number of classes",
+       "STA-GROUP10-DIR-DIVK"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Waiting times at a clinic: 0-10 minutes for 4 patients, 10-30 minutes for 10 patients, 30-60 minutes for 6 patients. What is the mean waiting time by the direct method?",
+     "hint": "The classes are not equal, but each still has a class mark.",
+     "check": "(4*5 + 10*20 + 6*45)/20 == 24.5",
+     "opts": [
+      [
+       "14 minutes",
+       "STA-GROUP10-DIR-LIMIT"
+      ],
+      [
+       "10.5 minutes",
+       "STA-GROUP10-DIR-WIDTH"
+      ],
+      [
+       "49 minutes",
+       "STA-GROUP10-DIR-NOHALF"
+      ],
+      [
+       "24.5 minutes",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "All the classes in a wage table have size 50. Rafi used the upper limits in place of the class marks and got a mean of Rs 338. What is the mean when class marks are used?",
+     "hint": "How far is each upper limit from its class mark?",
+     "check": "338 - 50/2 == 313",
+     "opts": [
+      [
+       "Rs 288",
+       "STA-GROUP10-DIR-WIDTH"
+      ],
+      [
+       "Rs 338, as any point of the class can be used",
+       "STA-GROUP10-DIR-LIMIT"
+      ],
+      [
+       "Rs 313",
+       null
+      ],
+      [
+       "Rs 169",
+       "STA-GROUP10-DIR-NOHALF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "The marks 4, 11, 13 and 28 have a mean of 14. Asha puts them in classes 0-10, 10-20 and 20-30 and gets a mean of 15. Bala puts them in classes 0-15 and 15-30 and gets 11.25. What is the best conclusion?",
+     "hint": "Check the working of each one with class marks.",
+     "check": "(5 + 2*15 + 25)/4 == 15 and (3*7.5 + 22.5)/4 == 11.25 and (4 + 11 + 13 + 28)/4 == 14",
+     "opts": [
+      [
+       "Both worked correctly, as a grouped mean is only an estimate",
+       null
+      ],
+      [
+       "Both worked wrongly, as a grouped mean must be exactly 14",
+       "STA-GROUP10-DIR-EXACT"
+      ],
+      [
+       "Both would get 14 if they divided by the number of classes",
+       "STA-GROUP10-DIR-DIVK"
+      ],
+      [
+       "Both would get 14 if they used the lower limits",
+       "STA-GROUP10-DIR-LIMIT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Daily spending on food in 25 houses: Rs 100-150 in 4 houses, 150-200 in 5, 200-250 in 12, 250-300 in 2 and 300-350 in 2 houses. If every house now spends Rs 50 more each day, what is the new mean?",
+     "hint": "What happens to every class mark?",
+     "check": "(4*175 + 5*225 + 12*275 + 2*325 + 2*375)/25 == 261",
+     "opts": [
+      [
+       "Rs 236",
+       "STA-GROUP10-DIR-LIMIT"
+      ],
+      [
+       "Rs 261",
+       null
+      ],
+      [
+       "Rs 1105",
+       "STA-GROUP10-DIR-DIVK"
+      ],
+      [
+       "Rs 75",
+       "STA-GROUP10-DIR-WIDTH"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "14.3",
+   "seq": 3,
+   "facts_from": "pp. 331-332, 334-335",
+   "name": "Assumed mean (deviation) method",
+   "mistakes": [
+    {
+     "code": "STA-GROUP10-DEV-NOADD",
+     "short": "STEP",
+     "text": "Stops at the mean of the deviations, instead of adding the assumed mean a back to it"
+    },
+    {
+     "code": "STA-GROUP10-DEV-SIGN",
+     "short": "SE",
+     "text": "Drops the minus signs, so class marks below a are treated as if they were above it, instead of keeping their deviations negative"
+    },
+    {
+     "code": "STA-GROUP10-DEV-REV",
+     "short": "CON",
+     "text": "Goes the wrong way from a: takes d as a - x, or subtracts the mean of the deviations from a, instead of d = x - a and adding"
+    },
+    {
+     "code": "STA-GROUP10-DEV-NODIV",
+     "short": "STEP",
+     "text": "Uses the whole sum Σfd as the shift from a, instead of dividing it by Σf first"
+    },
+    {
+     "code": "STA-GROUP10-DEV-DEPEND",
+     "short": "CON",
+     "text": "Thinks a must be one special number, such as the middle class mark, or that changing a changes the mean, instead of seeing that any a gives the same mean"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which formula gives the mean by the assumed mean method?",
+     "hint": "The deviations are measured from a.",
+     "opts": [
+      [
+       "a + Σfd/Σf",
+       null
+      ],
+      [
+       "a + Σfd",
+       "STA-GROUP10-DEV-NODIV"
+      ],
+      [
+       "Σfd/Σf",
+       "STA-GROUP10-DEV-NOADD"
+      ],
+      [
+       "a - Σfd/Σf",
+       "STA-GROUP10-DEV-REV"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The class marks are 17.5, 32.5, 47.5, 62.5 and 77.5. The assumed mean is a = 32.5. What are the deviations d, in order?",
+     "hint": "Subtract a from each class mark.",
+     "check": "[x - 32.5 for x in (17.5, 32.5, 47.5, 62.5, 77.5)] == [-15, 0, 15, 30, 45]",
+     "opts": [
+      [
+       "-30, -15, 0, 15, 30",
+       "STA-GROUP10-DEV-DEPEND"
+      ],
+      [
+       "15, 0, -15, -30, -45",
+       "STA-GROUP10-DEV-REV"
+      ],
+      [
+       "15, 0, 15, 30, 45",
+       "STA-GROUP10-DEV-SIGN"
+      ],
+      [
+       "-15, 0, 15, 30, 45",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For a table, a = 47.5, Σfd = 435 and Σf = 30. What is the mean?",
+     "hint": "First find the mean of the deviations.",
+     "check": "47.5 + 435/30 == 62",
+     "opts": [
+      [
+       "14.5",
+       "STA-GROUP10-DEV-NOADD"
+      ],
+      [
+       "33",
+       "STA-GROUP10-DEV-REV"
+      ],
+      [
+       "482.5",
+       "STA-GROUP10-DEV-NODIV"
+      ],
+      [
+       "62",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Kavya takes a = 40 as the assumed mean and finds that Σfd = 0. What does this tell her?",
+     "hint": "Put Σfd = 0 in the formula.",
+     "opts": [
+      [
+       "Every class mark in the table is 40",
+       "STA-GROUP10-DEV-SIGN"
+      ],
+      [
+       "The mean is 40",
+       null
+      ],
+      [
+       "The mean is 0",
+       "STA-GROUP10-DEV-NOADD"
+      ],
+      [
+       "She must choose a different a, as 40 cannot be used",
+       "STA-GROUP10-DEV-DEPEND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The class marks 10, 20, 30 and 40 have frequencies 3, 2, 2 and 3. Take a = 20. What is the mean?",
+     "hint": "One of the deviations is negative.",
+     "check": "20 + sum(f*(x - 20) for x, f in ((10, 3), (20, 2), (30, 2), (40, 3)))/10 == 25",
+     "opts": [
+      [
+       "31",
+       "STA-GROUP10-DEV-SIGN"
+      ],
+      [
+       "15",
+       "STA-GROUP10-DEV-REV"
+      ],
+      [
+       "5",
+       "STA-GROUP10-DEV-NOADD"
+      ],
+      [
+       "25",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Marks of 20 students in a test: 10-20 for 5 students, 20-30 for 8, 30-40 for 4 and 40-50 for 3. Take a = 35. What is the mean mark?",
+     "hint": "The deviations of the first two classes are negative.",
+     "check": "35 + (5*(-20) + 8*(-10) + 4*0 + 3*10)/20 == 27.5",
+     "opts": [
+      [
+       "42.5",
+       "STA-GROUP10-DEV-REV"
+      ],
+      [
+       "27.5",
+       null
+      ],
+      [
+       "45.5",
+       "STA-GROUP10-DEV-SIGN"
+      ],
+      [
+       "-7.5",
+       "STA-GROUP10-DEV-NOADD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For one table, Anu takes a = 45 and finds that the mean of her deviations is 7. Binu takes a = 55 for the same table. What is the mean of Binu's deviations?",
+     "hint": "Find the mean of the data from Anu's work.",
+     "check": "(45 + 7) - 55 == -3",
+     "opts": [
+      [
+       "7",
+       "STA-GROUP10-DEV-DEPEND"
+      ],
+      [
+       "3",
+       "STA-GROUP10-DEV-SIGN"
+      ],
+      [
+       "17",
+       "STA-GROUP10-DEV-REV"
+      ],
+      [
+       "-3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "The class marks are 45, 55, 65 and 75. Deepa takes a = 50, which is not a class mark. What will happen?",
+     "hint": "Does the formula need a to be one of the class marks?",
+     "opts": [
+      [
+       "She cannot go on, as a must be a class mark",
+       "STA-GROUP10-DEV-DEPEND"
+      ],
+      [
+       "She will get the same mean as with any other a",
+       null
+      ],
+      [
+       "She will get the mean without adding 50 back",
+       "STA-GROUP10-DEV-NOADD"
+      ],
+      [
+       "She will get a mean that is nearer to 50",
+       "STA-GROUP10-DEV-DEPEND"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The mean of a table is 43. Here Σfd = 84 and Σf = 12. What assumed mean was taken?",
+     "hint": "Work back from mean = a + Σfd/Σf.",
+     "check": "43 - 84/12 == 36",
+     "opts": [
+      [
+       "50",
+       "STA-GROUP10-DEV-REV"
+      ],
+      [
+       "-41",
+       "STA-GROUP10-DEV-NODIV"
+      ],
+      [
+       "36",
+       null
+      ],
+      [
+       "7",
+       "STA-GROUP10-DEV-NOADD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "The class marks 25, 35 and 45 have frequencies 6, 4 and 10. Geeta takes a = 35, writes the deviations as 10, 0 and 10, gets Σfd = 160 and says the mean is 35 + 8 = 43. What is the right correction?",
+     "hint": "Check the first deviation.",
+     "check": "35 + (6*(-10) + 4*0 + 10*10)/20 == 37",
+     "opts": [
+      [
+       "The first deviation is -10, so the mean is 37",
+       null
+      ],
+      [
+       "The 160 must not be divided, so the mean is 195",
+       "STA-GROUP10-DEV-NODIV"
+      ],
+      [
+       "The 35 must not be added, so the mean is 8",
+       "STA-GROUP10-DEV-NOADD"
+      ],
+      [
+       "The 8 must be subtracted, so the mean is 27",
+       "STA-GROUP10-DEV-REV"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For a table with Σf = 40, taking a = 60 gives Σfd = 120. What will Σfd be if a = 65 is taken?",
+     "hint": "Each of the 40 deviations changes by the same amount.",
+     "check": "120 - 40*5 == -80 and 60 + 120/40 == 65 + (-80)/40",
+     "opts": [
+      [
+       "-80",
+       null
+      ],
+      [
+       "120",
+       "STA-GROUP10-DEV-DEPEND"
+      ],
+      [
+       "80",
+       "STA-GROUP10-DEV-SIGN"
+      ],
+      [
+       "115",
+       "STA-GROUP10-DEV-NODIV"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Heart beats per minute of 30 women: 65-68 for 2 women, 68-71 for 4, 71-74 for 3, 74-77 for 8, 77-80 for 7, 80-83 for 4 and 83-86 for 2. Take a = 75.5. What is the mean?",
+     "hint": "The deviations are -9, -6, -3, 0, 3, 6 and 9.",
+     "check": "isclose(75.5 + sum(f*d for f, d in ((2,-9),(4,-6),(3,-3),(8,0),(7,3),(4,6),(2,9)))/30, 75.9)",
+     "opts": [
+      [
+       "75.1",
+       "STA-GROUP10-DEV-REV"
+      ],
+      [
+       "79.3",
+       "STA-GROUP10-DEV-SIGN"
+      ],
+      [
+       "87.5",
+       "STA-GROUP10-DEV-NODIV"
+      ],
+      [
+       "75.9",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "14.4",
+   "seq": 4,
+   "facts_from": "pp. 332-336",
+   "name": "Step-deviation method",
+   "mistakes": [
+    {
+     "code": "STA-GROUP10-STEPD-NOH",
+     "short": "STEP",
+     "text": "Leaves out h: does not divide the deviation by h, or does not multiply the mean of u by h at the end, instead of doing both"
+    },
+    {
+     "code": "STA-GROUP10-STEPD-NOA",
+     "short": "STEP",
+     "text": "Leaves out a: divides the class mark itself by h, or does not add a at the end, instead of measuring from a and adding it back"
+    },
+    {
+     "code": "STA-GROUP10-STEPD-WRONGH",
+     "short": "CON",
+     "text": "Takes h to be half the class size or the number of classes, instead of the common divisor of the deviations, which is usually the class size"
+    },
+    {
+     "code": "STA-GROUP10-STEPD-SIGN",
+     "short": "SE",
+     "text": "Drops or refuses the minus signs of u, instead of letting u and Σfu be negative"
+    },
+    {
+     "code": "STA-GROUP10-STEPD-RIGID",
+     "short": "CON",
+     "text": "Thinks the step-deviation method gives a different mean from the other methods, or works only when all the classes have the same size, instead of being the same sum made shorter"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Take a = 47.5 and h = 15. What is u for the class mark 77.5?",
+     "hint": "u is the deviation from a, divided by h.",
+     "check": "(77.5 - 47.5)/15 == 2",
+     "opts": [
+      [
+       "30",
+       "STA-GROUP10-STEPD-NOH"
+      ],
+      [
+       "2",
+       null
+      ],
+      [
+       "About 5.2",
+       "STA-GROUP10-STEPD-NOA"
+      ],
+      [
+       "4",
+       "STA-GROUP10-STEPD-WRONGH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Here u = (x - a)/h. Which formula gives the mean by the step-deviation method?",
+     "hint": "Undo the two changes that were made to x.",
+     "opts": [
+      [
+       "a + (Σfu/Σf) × (h/2)",
+       "STA-GROUP10-STEPD-WRONGH"
+      ],
+      [
+       "a + (Σfu/Σf)",
+       "STA-GROUP10-STEPD-NOH"
+      ],
+      [
+       "(Σfu/Σf) × h",
+       "STA-GROUP10-STEPD-NOA"
+      ],
+      [
+       "a + (Σfu/Σf) × h",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For a table, a = 47.5, h = 15, Σfu = 29 and Σf = 30. What is the mean?",
+     "hint": "Find 29/30 of 15 first.",
+     "check": "isclose(47.5 + 29/30*15, 62)",
+     "opts": [
+      [
+       "48.47",
+       "STA-GROUP10-STEPD-NOH"
+      ],
+      [
+       "14.5",
+       "STA-GROUP10-STEPD-NOA"
+      ],
+      [
+       "62",
+       null
+      ],
+      [
+       "54.75",
+       "STA-GROUP10-STEPD-WRONGH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "When is the step-deviation method most useful?",
+     "hint": "Think of what h does to the deviations.",
+     "opts": [
+      [
+       "When a more exact mean than the direct method is needed",
+       "STA-GROUP10-STEPD-RIGID"
+      ],
+      [
+       "When all the deviations have a common factor",
+       null
+      ],
+      [
+       "When none of the deviations is negative",
+       "STA-GROUP10-STEPD-SIGN"
+      ],
+      [
+       "When the number of classes is the same as the class size",
+       "STA-GROUP10-STEPD-WRONGH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The deviations from a are -160, -120, -75, 0, 100 and 200. Take h = 20. What are the values of u, in order?",
+     "hint": "Divide each deviation by 20 and keep its sign.",
+     "check": "[d/20 for d in (-160, -120, -75, 0, 100, 200)] == [-8, -6, -3.75, 0, 5, 10]",
+     "opts": [
+      [
+       "-8, -6, -3.75, 0, 5, 10",
+       null
+      ],
+      [
+       "8, 6, 3.75, 0, 5, 10",
+       "STA-GROUP10-STEPD-SIGN"
+      ],
+      [
+       "-160, -120, -75, 0, 100, 200",
+       "STA-GROUP10-STEPD-NOH"
+      ],
+      [
+       "-16, -12, -7.5, 0, 10, 20",
+       "STA-GROUP10-STEPD-WRONGH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Marks of 40 students: 0-20 for 5 students, 20-40 for 8, 40-60 for 12, 60-80 for 10 and 80-100 for 5. Take a = 50 and h = 20. What is the mean?",
+     "hint": "The values of u are -2, -1, 0, 1 and 2.",
+     "check": "50 + (5*(-2) + 8*(-1) + 12*0 + 10*1 + 5*2)/40*20 == 51",
+     "opts": [
+      [
+       "50.05",
+       "STA-GROUP10-STEPD-NOH"
+      ],
+      [
+       "51",
+       null
+      ],
+      [
+       "69",
+       "STA-GROUP10-STEPD-SIGN"
+      ],
+      [
+       "50.5",
+       "STA-GROUP10-STEPD-WRONGH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "For a table, a = 50, h = 10, Σfu = -28 and Σf = 35. What is the mean?",
+     "hint": "Is the mean more than a or less than a?",
+     "check": "50 + (-28)/35*10 == 42",
+     "opts": [
+      [
+       "58",
+       "STA-GROUP10-STEPD-SIGN"
+      ],
+      [
+       "42",
+       null
+      ],
+      [
+       "49.2",
+       "STA-GROUP10-STEPD-NOH"
+      ],
+      [
+       "-8",
+       "STA-GROUP10-STEPD-NOA"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The mean of a table is 153. The working used a = 200, h = 20 and Σf = 40. What was Σfu?",
+     "hint": "Write the formula and work back.",
+     "check": "(153 - 200)/20*40 == -94",
+     "opts": [
+      [
+       "94",
+       "STA-GROUP10-STEPD-SIGN"
+      ],
+      [
+       "-94",
+       null
+      ],
+      [
+       "-1880",
+       "STA-GROUP10-STEPD-NOH"
+      ],
+      [
+       "306",
+       "STA-GROUP10-STEPD-NOA"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "The direct method gives a mean of 39.71 for a table. Ramya now uses the step-deviation method on the same table, with a = 50 and h = 10, and makes no mistake. What mean will she get?",
+     "hint": "Is the step-deviation method a new kind of mean, or a shorter way?",
+     "opts": [
+      [
+       "A little less exact than 39.71, as the numbers are smaller",
+       "STA-GROUP10-STEPD-RIGID"
+      ],
+      [
+       "A mean that depends on the values of a and h",
+       "STA-GROUP10-STEPD-RIGID"
+      ],
+      [
+       "39.71 again, as it is the same mean found in a shorter way",
+       null
+      ],
+      [
+       "3.971, as each deviation is divided by 10",
+       "STA-GROUP10-STEPD-NOH"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "The classes 0-20, 20-60, 60-100 and 100-200 have class marks 10, 40, 80 and 150. Kiran says the step-deviation method cannot be used here. With a = 80, what is the best reply?",
+     "hint": "Write the four deviations and look for a common factor.",
+     "check": "[x - 80 for x in (10, 40, 80, 150)] == [-70, -40, 0, 70] and all((x - 80) % 10 == 0 for x in (10, 40, 80, 150))",
+     "opts": [
+      [
+       "He is wrong, as h can be 10, which divides all four deviations",
+       null
+      ],
+      [
+       "He is right, as h must be the size of every class",
+       "STA-GROUP10-STEPD-RIGID"
+      ],
+      [
+       "He is wrong, but h has to be 4, as there are four classes",
+       "STA-GROUP10-STEPD-WRONGH"
+      ],
+      [
+       "He is right, as two of the four deviations are negative",
+       "STA-GROUP10-STEPD-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The class marks 15, 25, 35 and 45 have frequencies 4, 6, 8 and 2. Suresh takes a = 35 and h = 10, finds Σfu/Σf = -0.6 and says the mean is 34.4. What is the right mean?",
+     "hint": "Check what is to be done with h at the end.",
+     "check": "35 + (4*(-2) + 6*(-1) + 8*0 + 2*1)/20*10 == 29",
+     "opts": [
+      [
+       "34.4, as -0.6 is to be added to 35",
+       "STA-GROUP10-STEPD-NOH"
+      ],
+      [
+       "43, as the values of u must be 2, 1, 0 and 1",
+       "STA-GROUP10-STEPD-SIGN"
+      ],
+      [
+       "-6, as only -0.6 is to be multiplied by 10",
+       "STA-GROUP10-STEPD-NOA"
+      ],
+      [
+       "29, as -0.6 must be multiplied by 10 before adding",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "The level of a gas in the air, in ppm, at 30 places: 0.00-0.04 at 4 places, 0.04-0.08 at 9, 0.08-0.12 at 9, 0.12-0.16 at 2, 0.16-0.20 at 4 and 0.20-0.24 at 2. Take a = 0.10 and h = 0.04. What is the mean, to three decimal places?",
+     "hint": "Find u for each class mark. They go from -2 to 3.",
+     "check": "round(0.10 + (4*(-2) + 9*(-1) + 9*0 + 2*1 + 4*2 + 2*3)/30*0.04, 3) == 0.099",
+     "opts": [
+      [
+       "0.067",
+       "STA-GROUP10-STEPD-NOH"
+      ],
+      [
+       "0.144",
+       "STA-GROUP10-STEPD-SIGN"
+      ],
+      [
+       "0.099",
+       null
+      ],
+      [
+       "-0.001",
+       "STA-GROUP10-STEPD-NOA"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
