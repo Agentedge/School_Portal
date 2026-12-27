@@ -199,3 +199,43 @@ Read 12, 14, 15 (revolutions, protest, slavery and the Congo), 17 to 20 (democra
   life) are the book's; the 2006 trafficking act, the 2013 dates and the legal aid limit are doubtful and not asked. Please check the law.
 - Ch 21: preparedness, first aid and roles (21.3 to 21.5) have no sections of their own. Ch 22: "orange means get ready to go" is unsafe;
   the answer used is to be ready but wait for green.
+
+# Class 10
+
+## Class 10 Social Studies
+Read 2.1, 7, 12 (Nazi rule), 14 (partition), 17 to 21 first.
+- Ch 1: Luni is called an inland river; the Khasi hills and the highest Eastern Ghats peak are doubtful. Not asked. Nagpur's rain is ours.
+- Ch 2: incomes on p. 22 and in Table 3 differ; Table 3 is used. Table 6 does not support "Himachal had clearly greater development".
+- Ch 3: p. 33's value added for the miller should be Rs 1,100; the sector shares on pp. 31, 35 and 36 disagree.
+- Ch 4: the 2015 Paris meeting was the UN climate conference. Climograph values are approximate and given in words.
+- Ch 5: the Alakananda's source is unclear. Ch 6: the sex ratio is per 1000 males, not a percentage; 6.2 is built from the census pages.
+- Ch 7: p. 96 gives 307 million migrants for 2011 (it looks like 2001); ration cards now work in other states.
+- Ch 9: "nearly 150" WTO members and Ford at Chennai are out of date. Ch 10: ration prices are given with their Act; grain is now free.
+- Ch 11: Chipko's start is given to one person. Ch 12: many dates are wrong (Lusitania, the treaty with Russia, the attack on the USSR,
+  the Nuremberg sentences); not asked. A third of people jobless in "many other countries" is the book's.
+- Ch 13: Ken Saro-Wiwa's year and the Comintern's are wrong. Ch 14: Gandhi was in Calcutta on 15 August 1947. His assassination and
+  Direct Action Day are left out.
+- Ch 16: the rules for recognising parties and for proposers are out of date; not asked. No party or politician is named.
+- Ch 15: the 1948 draft is given 395 Articles (that is the adopted Constitution); the number of seats differs between pages.
+- Ch 17: Tamil Nadu is used for Madras State; "super powers did not intervene" in 1971 is the book's. Ch 18: read 18.5 (Punjab) and
+  18.7 (Shah Bano) first; several years are wrong (Assam agreement, NTR's election, V P Singh's government) and not asked; the mosque and
+  the Rath Yatra are not asked.
+- Ch 19: Truman, Afghanistan, NATO and Nkrumah have wrong dates or places; 9/11, hijackings and assassinations are not asked.
+- Ch 20: Bhopal and Vietnam lines are out of date or doubtful; please look at the Special Powers Act questions (20.9). Violence against
+  women is not asked. Ch 21: the growth percentages on p. 309 do not match the table; pp. 308 and 309 differ on the Regional Council;
+  no figures of deaths, no party names.
+
+## Class 10 Mathematics, chapter 14
+- p. 340 prints a modal class as 40-65 (40-55); Exercise 14.2 Q5 prints 300-4000 (3000-4000). One question has the first class as the
+  modal class (f0 = 0), which the book does not work.
+
+## Class 10 Physical Science, chapter 12 (from p. 263)
+- p. 294: ethanol burning should give 2 CO2. p. 297: the breath test should say ethanal. p. 282: the three ester names are wrong.
+- pp. 298 and 305 differ on vinegar (5-8% used). p. 288's lowest sum rule is older than today's; only cases where both agree are used.
+
+## Class 10, five topics written last
+They could not be read in the online copy before. They are not in the live syllabus yet: Mathematics 2.5a (Venn diagrams) and 3.4a
+(zeroes from a graph), described in words; Biology 5.6c (glands), 8.3d (Activity 4) and 10.5a (the four R's).
+- Maths p. 38: the letter d is missing from the overlap in the third Venn picture.
+- Biology p. 114 gives milk secretion to the wrong hormone (p. 115 is right). p. 186 "4 pairs each" does not fit its own list of strips.
+- "Recover" means getting something useful out of waste in Class 8, but making good what was taken, as by planting trees, in Class 10 (p. 241).

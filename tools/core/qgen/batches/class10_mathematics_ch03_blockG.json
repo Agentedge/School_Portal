@@ -1,0 +1,343 @@
+{
+ "class": 10,
+ "subject": "Mathematics",
+ "chapter_no": 3,
+ "chapter_name": "Polynomials",
+ "source": "SCERT Telangana, Mathematics Class X, English medium, 2025-26 edition, Chapter 3 Polynomials, pp. 55-64 (section 3.4 Geometrical meaning of the zeroes of a polynomial, the note and Example-1 with its six graphs on p. 62, and Exercise 3.2 items 1 and 3 on p. 64); every graph is described in words",
+ "block": "G - zeroes from the graph",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "3.4a",
+   "seq": 12,
+   "facts_from": "pp. 55-64",
+   "name": "Zeroes of a polynomial from its graph",
+   "mistakes": [
+    {
+     "code": "ALG-POLY-GRZERO-YAX",
+     "short": "CON",
+     "text": "Mixes up the two axes: counts or reads the point where the graph meets the Y-axis, or takes a y-value for a zero, instead of the x-coordinates of the points on the X-axis"
+    },
+    {
+     "code": "ALG-POLY-GRZERO-TOUCH",
+     "short": "CON",
+     "text": "Does not count a point where the graph only touches the X-axis, or counts it as two different zeroes, instead of as one zero"
+    },
+    {
+     "code": "ALG-POLY-GRZERO-TURN",
+     "short": "CON",
+     "text": "Counts or reads the turning points of the curve (its highest and lowest points) instead of the points where it meets the X-axis"
+    },
+    {
+     "code": "ALG-POLY-GRZERO-DEGREE",
+     "short": "CON",
+     "text": "Fixes the number of zeroes from the degree or from the kind of graph (every straight line one, every parabola two, every cubic three) without looking where the graph meets the X-axis"
+    },
+    {
+     "code": "ALG-POLY-GRZERO-SIDE",
+     "short": "CON",
+     "text": "Counts only the points to the right of the origin, and leaves out a zero that is negative or is 0"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "You are given the graph of y = p(x). What do you count to find the number of zeroes of p(x)?",
+     "hint": "At a zero, the value of y is 0.",
+     "opts": [
+      [
+       "The points where it meets the X-axis",
+       null
+      ],
+      [
+       "The points where it meets the X-axis to the right of the origin",
+       "ALG-POLY-GRZERO-SIDE"
+      ],
+      [
+       "The points where it turns up or down",
+       "ALG-POLY-GRZERO-TURN"
+      ],
+      [
+       "The points where it meets the Y-axis",
+       "ALG-POLY-GRZERO-YAX"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The graph of y = p(x) meets the X-axis only at (-1, 0), (1, 0) and (3, 0). It meets the Y-axis at (0, 3). How many zeroes does p(x) have?",
+     "hint": "Only the points on one of the axes matter.",
+     "check": "[x for x in range(-9, 10) if (x + 1)*(x - 1)*(x - 3) == 0] == [-1, 1, 3] and (0 + 1)*(0 - 1)*(0 - 3) == 3",
+     "opts": [
+      [
+       "4",
+       "ALG-POLY-GRZERO-YAX"
+      ],
+      [
+       "1",
+       "ALG-POLY-GRZERO-YAX"
+      ],
+      [
+       "2",
+       "ALG-POLY-GRZERO-SIDE"
+      ],
+      [
+       "3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The graph of y = p(x) is a straight line parallel to the X-axis, 2 units above it. How many zeroes does p(x) have?",
+     "hint": "Does this line ever reach the X-axis?",
+     "opts": [
+      [
+       "One, as every straight line has one zero",
+       "ALG-POLY-GRZERO-DEGREE"
+      ],
+      [
+       "One, as it meets the Y-axis at one point",
+       "ALG-POLY-GRZERO-YAX"
+      ],
+      [
+       "None, as it never meets the X-axis",
+       null
+      ],
+      [
+       "One, and the zero is 2, the height of the line",
+       "ALG-POLY-GRZERO-YAX"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A curve y = p(x) comes down, touches the X-axis at (3, 0) and goes up again. It does not meet the X-axis at any other point. What are the zeroes of p(x)?",
+     "hint": "What is y at the point (3, 0)?",
+     "opts": [
+      [
+       "There is one zero, and it is 3",
+       null
+      ],
+      [
+       "There is one zero, and it is 0, the y-value at that point",
+       "ALG-POLY-GRZERO-YAX"
+      ],
+      [
+       "There are two different zeroes, as it comes down and goes up",
+       "ALG-POLY-GRZERO-TOUCH"
+      ],
+      [
+       "There is no zero, as it does not cross the axis",
+       "ALG-POLY-GRZERO-TOUCH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The graph of y = p(x) meets the axes only at (-2, 0), (0, -4) and (2, 0). What are the zeroes of p(x)?",
+     "hint": "Which of these points are on the X-axis?",
+     "check": "[x for x in range(-9, 10) if x*x - 4 == 0] == [-2, 2] and 0*0 - 4 == -4",
+     "opts": [
+      [
+       "-4 only",
+       "ALG-POLY-GRZERO-YAX"
+      ],
+      [
+       "2 only",
+       "ALG-POLY-GRZERO-SIDE"
+      ],
+      [
+       "-2 and 2",
+       null
+      ],
+      [
+       "-4, -2 and 2",
+       "ALG-POLY-GRZERO-YAX"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "From left to right, a curve y = p(x) goes up through (-2, 0), comes down through (-1, 0), goes up through (1, 0) and comes down through (3, 0). It meets the Y-axis at (0, -6), and it turns three times. How many zeroes does p(x) have?",
+     "hint": "Pick out the points where y is 0.",
+     "check": "len([x for x in range(-9, 10) if -(x + 2)*(x + 1)*(x - 1)*(x - 3) == 0]) == 4 and -(0 + 2)*(0 + 1)*(0 - 1)*(0 - 3) == -6",
+     "opts": [
+      [
+       "3",
+       "ALG-POLY-GRZERO-TURN"
+      ],
+      [
+       "2",
+       "ALG-POLY-GRZERO-SIDE"
+      ],
+      [
+       "4",
+       null
+      ],
+      [
+       "5",
+       "ALG-POLY-GRZERO-YAX"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The graph of y = x^4 - 4x^2 cuts the X-axis at (-2, 0) and (2, 0), and touches it at (0, 0). It does not meet the X-axis anywhere else. How many zeroes does x^4 - 4x^2 have?",
+     "hint": "List every point that is on the X-axis, the origin too.",
+     "check": "[x for x in range(-9, 10) if x**4 - 4*x**2 == 0] == [-2, 0, 2]",
+     "opts": [
+      [
+       "Four, as the degree is 4",
+       "ALG-POLY-GRZERO-DEGREE"
+      ],
+      [
+       "Three: -2, 0 and 2",
+       null
+      ],
+      [
+       "Two: only -2 and 2",
+       "ALG-POLY-GRZERO-TOUCH"
+      ],
+      [
+       "One: only 2",
+       "ALG-POLY-GRZERO-SIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The graph of a cubic polynomial p(x) goes up to a turning point at (-1, -16), comes down to a turning point at (1, -20), and then goes up for ever, through (3, 0). It meets the Y-axis at (0, -18). What are the zeroes of p(x)?",
+     "hint": "Both turning points are below the X-axis.",
+     "check": "[x for x in range(-99, 100) if x**3 - 3*x - 18 == 0] == [3] and (-1)**3 + 3 - 18 == -16 and 1 - 3 - 18 == -20",
+     "opts": [
+      [
+       "There must be three zeroes, as it is cubic",
+       "ALG-POLY-GRZERO-DEGREE"
+      ],
+      [
+       "There is one zero: -18",
+       "ALG-POLY-GRZERO-YAX"
+      ],
+      [
+       "There are two zeroes: -1 and 1",
+       "ALG-POLY-GRZERO-TURN"
+      ],
+      [
+       "There is one zero: 3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A parabola y = p(x) opens upward. Its lowest point is (-3, -1). It cuts the X-axis at (-4, 0) and (-2, 0), and the Y-axis at (0, 8). What are the zeroes of p(x)?",
+     "hint": "A zero can be a negative number.",
+     "check": "[x for x in range(-9, 10) if x*x + 6*x + 8 == 0] == [-4, -2] and 9 - 18 + 8 == -1",
+     "opts": [
+      [
+       "-4 and -2",
+       null
+      ],
+      [
+       "8 only",
+       "ALG-POLY-GRZERO-YAX"
+      ],
+      [
+       "-3 only",
+       "ALG-POLY-GRZERO-TURN"
+      ],
+      [
+       "None, as it cuts nothing to the right of the origin",
+       "ALG-POLY-GRZERO-SIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A parabola y = p(x) opens upward and its lowest point is (2, -3). The whole curve is moved straight up by 3 units, and this gives the graph of a new polynomial q(x). What are the zeroes of q(x)?",
+     "hint": "Where is the lowest point after the move?",
+     "check": "[x for x in range(-9, 10) if (x - 2)**2 - 3 + 3 == 0] == [2] and (2 - 2)**2 - 3 == -3",
+     "opts": [
+      [
+       "Two different zeroes, as a parabola always has two",
+       "ALG-POLY-GRZERO-DEGREE"
+      ],
+      [
+       "One zero: 2",
+       null
+      ],
+      [
+       "No zero, as the curve only touches the X-axis",
+       "ALG-POLY-GRZERO-TOUCH"
+      ],
+      [
+       "One zero: 0, the y-value of the lowest point",
+       "ALG-POLY-GRZERO-YAX"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Four points are marked on the graph of y = p(x). A(-2, 0): the curve goes up through it. B(-1, 4): the curve turns down. C(0, 2): on the Y-axis. D(1, 0): the curve turns up without going below the X-axis. Which of the marked points give zeroes of p(x)?",
+     "hint": "Check the y-coordinate of each point.",
+     "check": "[x for x in (-2, -1, 0, 1) if x**3 - 3*x + 2 == 0] == [-2, 1] and (-1)**3 + 3 + 2 == 4",
+     "opts": [
+      [
+       "B and D",
+       "ALG-POLY-GRZERO-TURN"
+      ],
+      [
+       "A and D",
+       null
+      ],
+      [
+       "A only",
+       "ALG-POLY-GRZERO-TOUCH"
+      ],
+      [
+       "D only",
+       "ALG-POLY-GRZERO-SIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The graph of y = p(x) meets the axes only at (-2, 0), (5, 0) and (0, -10). For a new graph, every point (a, b) of it is moved to (a, -b). What are the zeroes of the polynomial with the new graph?",
+     "hint": "Work out where each of the three points goes.",
+     "check": "[x for x in range(-19, 20) if -(x + 2)*(x - 5) == 0] == [-2, 5] and (0 + 2)*(0 - 5) == -10",
+     "opts": [
+      [
+       "10 only, as (0, -10) moves to (0, 10)",
+       "ALG-POLY-GRZERO-YAX"
+      ],
+      [
+       "5 only, as the other point is left of the origin",
+       "ALG-POLY-GRZERO-SIDE"
+      ],
+      [
+       "-2, 5 and 10, as it meets the axes at three points",
+       "ALG-POLY-GRZERO-YAX"
+      ],
+      [
+       "-2 and 5, the same as before",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
