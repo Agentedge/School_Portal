@@ -18,7 +18,7 @@ async function boot(role, rpc){
       onAuthStateChange:()=>({data:{subscription:{unsubscribe(){}}}}), signOut:()=>{ signedOut=true; return Promise.resolve({error:null}); },
       signInWithPassword:()=>Promise.resolve({data:{session:{user:{id:'u1'}}},error:null}) },
     rpc:(n,a)=>{ calls.push([n,a]); const all=Object.assign({get_user_role:()=>role},rpc); return Promise.resolve({data:all[n]?all[n](a):null,error:null}); },
-    from:(tbl)=>chain({data:tbl==='teacher_assignments'?[{class:'9',section:'A',role:'Subject Teacher'},{class:'9',section:'B',role:'Subject Teacher'}]:[],error:null}),
+    from:(tbl)=>chain({data:tbl==='teacher_assignments'?[{class:'9',section:'A',role:'Subject Teacher'},{class:'9',section:'B',role:'Subject Teacher'}]:tbl==='student_profiles'?[{class:'9'}]:[],error:null}),
     storage:{ from:()=>chain({data:[],error:null}) }, functions:{ invoke:()=>Promise.resolve({data:null,error:null}) } };
   dom.window.supabase={ createClient:()=>db };
   dom.window.fetch=(u)=>{ calls.push(['fetch',u]); return boot.offline ? Promise.reject(new Error('offline')) : Promise.resolve({ok:true,json:()=>Promise.resolve(JSON.parse(MAP))}); };
