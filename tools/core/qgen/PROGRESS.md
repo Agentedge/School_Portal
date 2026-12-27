@@ -18,27 +18,27 @@ Languages wait. Topic codes and names are the ones in the database. Each block b
 
 | Chapter | Block | Topics | Status |
 |---|---|---|---|
-| 1 Knowing Our Numbers | A | 1.1, 1.2, 1.3 | to do |
-| 1 Knowing Our Numbers | B | 1.4, 1.5, 1.6 | to do |
-| 2 Whole Numbers | A | 2.1, 2.2, 2.3, 2.4 | to do |
-| 3 Playing with Numbers | A | 3.1, 3.2, 3.3, 3.4, 3.5 | to do |
-| 3 Playing with Numbers | B | 3.6, 3.7, 3.8, 3.9 | to do |
-| 4 Basic Geometrical Ideas | A | 4.1, 4.2, 4.3, 4.4 | to do |
-| 4 Basic Geometrical Ideas | B | 4.5, 4.6, 4.7 | to do |
-| 5 Measures of Lines and Angles | A | 5.1, 5.2, 5.3, 5.4, 5.5 | to do |
-| 6 Integers | A | 6.1, 6.2, 6.3, 6.4, 6.5 | to do |
-| 7 Fractions and Decimals | A | 7.1, 7.2, 7.3, 7.4 | to do |
-| 7 Fractions and Decimals | B | 7.5, 7.6, 7.7, 7.8 | to do |
-| 8 Data Handling | A | 8.1, 8.2, 8.3, 8.4 | to do |
-| 9 Introduction to Algebra | A | 9.1, 9.2, 9.3, 9.4 | to do |
-| 9 Introduction to Algebra | B | 9.5, 9.6, 9.7 | to do |
-| 10 Perimeter and Area | A | 10.1, 10.2, 10.3, 10.4 | to do |
-| 11 Ratio and Proportion | A | 11.1, 11.2, 11.3 | to do |
-| 11 Ratio and Proportion | B | 11.4, 11.5, 11.6 | to do |
-| 12 Symmetry | A | 12.1, 12.2 | to do |
-| 13 Practical Geometry | A | 13.1, 13.2, 13.3, 13.4 | to do |
-| 13 Practical Geometry | B | 13.5, 13.6, 13.7 | to do |
-| 14 Understanding 3D and 2D Shapes | A | 14.1, 14.2, 14.3, 14.4 | to do |
+| 1 Knowing Our Numbers | A | 1.1, 1.2, 1.3 | drafted (36) |
+| 1 Knowing Our Numbers | B | 1.4, 1.5, 1.6 | drafted (36) |
+| 2 Whole Numbers | A | 2.1, 2.2, 2.3, 2.4 | drafted (48) |
+| 3 Playing with Numbers | A | 3.1, 3.2, 3.3, 3.4, 3.5 | drafted (60) |
+| 3 Playing with Numbers | B | 3.6, 3.7, 3.8, 3.9 | drafted (48) |
+| 4 Basic Geometrical Ideas | A | 4.1, 4.2, 4.3, 4.4 | drafted (48) |
+| 4 Basic Geometrical Ideas | B | 4.5, 4.6, 4.7 | drafted (36) |
+| 5 Measures of Lines and Angles | A | 5.1, 5.2, 5.3, 5.4, 5.5 | drafted (60) |
+| 6 Integers | A | 6.1, 6.2, 6.3, 6.4, 6.5 | drafted (60) |
+| 7 Fractions and Decimals | A | 7.1, 7.2, 7.3, 7.4 | drafted (48) |
+| 7 Fractions and Decimals | B | 7.5, 7.6, 7.7, 7.8 | drafted (48) |
+| 8 Data Handling | A | 8.1, 8.2, 8.3, 8.4 | drafted (48) |
+| 9 Introduction to Algebra | A | 9.1, 9.2, 9.3, 9.4 | drafted (48) |
+| 9 Introduction to Algebra | B | 9.5, 9.6, 9.7 | drafted (36) |
+| 10 Perimeter and Area | A | 10.1, 10.2, 10.3, 10.4 | drafted (48) |
+| 11 Ratio and Proportion | A | 11.1, 11.2, 11.3 | drafted (36) |
+| 11 Ratio and Proportion | B | 11.4, 11.5, 11.6 | drafted (36) |
+| 12 Symmetry | A | 12.1, 12.2 | drafted (24) |
+| 13 Practical Geometry | A | 13.1, 13.2, 13.3, 13.4 | drafted (48) |
+| 13 Practical Geometry | B | 13.5, 13.6, 13.7 | drafted (36) |
+| 14 Understanding 3D and 2D Shapes | A | 14.1, 14.2, 14.3, 14.4 | drafted (48) |
 
 ### Class 6 General Science
 
@@ -106,8 +106,8 @@ Languages wait. Topic codes and names are the ones in the database. Each block b
 | 17 Religion and Society in Early Times | B | 17.4, 17.5, 17.6 | to do |
 | 18 Devotion and Love towards God | A | 18.1, 18.2, 18.3 | to do |
 | 18 Devotion and Love towards God | B | 18.4, 18.5, 18.6 | to do |
-| 19 Language, Writing and Great Books | A | 19.1, 19.2, 19.3, 19.4 | to do |
-| 19 Language, Writing and Great Books | B | 19.5, 19.6, 19.7 | to do |
+| 19 Language, Script and Scriptures | A | 19.1, 19.2, 19.3, 19.4 | to do |
+| 19 Language, Script and Scriptures | B | 19.5, 19.6, 19.7 | to do |
 | 20 Sculptures and Buildings | A | 20.1, 20.2, 20.3, 20.4, 20.5 | to do |
 | 21 Greenery in Telangana | A | 21.1, 21.2, 21.3, 21.4 | to do |
 
@@ -149,12 +149,12 @@ Languages wait. Topic codes and names are the ones in the database. Each block b
 | 2 Acids and Bases | A | 2.1, 2.2, 2.3, 2.4 | to do |
 | 2 Acids and Bases | B | 2.5, 2.6, 2.7 | to do |
 | 3 Silk - Wool | A | 3.1, 3.2, 3.3, 3.4, 3.5 | to do |
-| 4 Motion and Time | A | 4.1, 4.2, 4.3, 4.4, 4.5 | to do |
+| 4 Motion - Time | A | 4.1, 4.2, 4.3, 4.4, 4.5 | to do |
 | 5 Heat - Measurement | A | 5.1, 5.2, 5.3, 5.4, 5.5 | to do |
-| 6 Weather and Climate | A | 6.1, 6.2, 6.3 | to do |
-| 6 Weather and Climate | B | 6.4, 6.5, 6.6 | to do |
-| 7 Electricity | A | 7.1, 7.2, 7.3 | to do |
-| 7 Electricity | B | 7.4, 7.5, 7.6 | to do |
+| 6 Weather - Climate | A | 6.1, 6.2, 6.3 | to do |
+| 6 Weather - Climate | B | 6.4, 6.5, 6.6 | to do |
+| 7 Electric Current - It's Effect | A | 7.1, 7.2, 7.3 | to do |
+| 7 Electric Current - It's Effect | B | 7.4, 7.5, 7.6 | to do |
 | 8 Air, Winds and Cyclones | A | 8.1, 8.2, 8.3, 8.4, 8.5 | to do |
 | 9 Reflection of Light | A | 9.1, 9.2, 9.3, 9.4 | to do |
 | 9 Reflection of Light | B | 9.5, 9.6, 9.7, 9.8 | to do |
@@ -163,11 +163,11 @@ Languages wait. Topic codes and names are the ones in the database. Each block b
 | 12 Reproduction in Plants | A | 12.1, 12.2, 12.3, 12.4 | to do |
 | 12 Reproduction in Plants | B | 12.5, 12.6, 12.7, 12.8 | to do |
 | 13 Seed Dispersal | A | 13.1, 13.2, 13.3, 13.4 | to do |
-| 14 Water | A | 14.1, 14.2, 14.3, 14.4 | to do |
-| 14 Water | B | 14.5, 14.6, 14.7 | to do |
-| 15 Soil : Our Life | A | 15.1, 15.2, 15.3, 15.4 | to do |
-| 15 Soil : Our Life | B | 15.5, 15.6, 15.7, 15.8 | to do |
-| 16 Forest : Our Life | A | 16.1, 16.2, 16.3, 16.4, 16.5 | to do |
+| 14 Water - Too Little to Waste | A | 14.1, 14.2, 14.3, 14.4 | to do |
+| 14 Water - Too Little to Waste | B | 14.5, 14.6, 14.7 | to do |
+| 15 Soil - Our Life | A | 15.1, 15.2, 15.3, 15.4 | to do |
+| 15 Soil - Our Life | B | 15.5, 15.6, 15.7, 15.8 | to do |
+| 16 Forest - Our Life | A | 16.1, 16.2, 16.3, 16.4, 16.5 | to do |
 | 17 Changes Around Us | A | 17.1, 17.2, 17.3 | to do |
 | 17 Changes Around Us | B | 17.4, 17.5, 17.6 | to do |
 
@@ -264,13 +264,13 @@ Languages wait. Topic codes and names are the ones in the database. Each block b
 | 4 Metals and non-metals | B | 4.4, 4.5, 4.6 | to do |
 | 5 Sound | A | 5.1, 5.2, 5.3, 5.4, 5.5 | to do |
 | 5 Sound | B | 5.6, 5.7, 5.8, 5.9 | to do |
-| 6 Reflection of light at plane surfaces | A | 6.1, 6.2, 6.3, 6.4, 6.5 | to do |
+| 6 Reflection of light by plane surfaces | A | 6.1, 6.2, 6.3, 6.4, 6.5 | to do |
 | 7 Coal and petroleum | A | 7.1, 7.2, 7.3, 7.4 | to do |
 | 7 Coal and petroleum | B | 7.5, 7.6, 7.7 | to do |
 | 8 Combustion, fuels and flame | A | 8.1, 8.2, 8.3 | to do |
 | 8 Combustion, fuels and flame | B | 8.4, 8.5, 8.6 | to do |
-| 9 Electric conductivity of liquids | A | 9.1, 9.2, 9.3, 9.4 | to do |
-| 9 Electric conductivity of liquids | B | 9.5, 9.6, 9.7 | to do |
+| 9 Electrical conductivity of liquids | A | 9.1, 9.2, 9.3, 9.4 | to do |
+| 9 Electrical conductivity of liquids | B | 9.5, 9.6, 9.7 | to do |
 | 10 Some natural phenomena | A | 10.1, 10.2, 10.3, 10.4, 10.5 | to do |
 | 10 Some natural phenomena | B | 10.6, 10.7, 10.8, 10.9 | to do |
 | 11 Stars and solar system | A | 11.1, 11.2, 11.3, 11.4, 11.5 | to do |
@@ -317,8 +317,8 @@ Languages wait. Topic codes and names are the ones in the database. Each block b
 | 3 Earth Movements and Seasons | A | 3.1, 3.2, 3.3, 3.4, 3.5 | to do |
 | 4 The Polar Regions | A | 4.1, 4.2, 4.3, 4.4 | to do |
 | 4 The Polar Regions | B | 4.5, 4.6, 4.7 | to do |
-| 5 Forests: Using and Protecting | A | 5.1, 5.2, 5.3, 5.4 | to do |
-| 5 Forests: Using and Protecting | B | 5.5, 5.6, 5.7, 5.8 | to do |
+| 5 Forests: Uses and Protection | A | 5.1, 5.2, 5.3, 5.4 | to do |
+| 5 Forests: Uses and Protection | B | 5.5, 5.6, 5.7, 5.8 | to do |
 | 6 Minerals and Mining | A | 6.1, 6.2, 6.3, 6.4, 6.5 | to do |
 | 6 Minerals and Mining | B | 6.6, 6.7, 6.8, 6.9 | to do |
 | 7 Money and Banking | A | 7.1, 7.2, 7.3, 7.4 | to do |
@@ -788,6 +788,7 @@ Languages wait. Topic codes and names are the ones in the database. Each block b
 | 10 Natural resources | rest | the four R's (from p. 227), key words, what we have learnt, improve your learning | blocked: the reading tool returns only the first 500,000 characters of the textbook file, and those stop on p. 227 in the middle of the four R's; the rest of the chapter and all its exercises cannot be read, and no other copy of the Class 10 book was found on the SCERT site. A person must supply those pages (as a PDF or text file in the repo) or say which other copy to use |
 
 ## Run log (newest first; one line per run: date, block, questions, anything a person must look at)
+- 2026-12-27: Class 6 Mathematics complete: 21 blocks, 78 topics, 936 questions, written by Claude with several writers side by side. Blind solve by separate agents agreed 936 of 936. Tag check: 123 of 2,808 wrong options differed; 91 were settled by a better tag or a sharper mistake, and the questions with rewritten options (34, then 8) went round the check again; one last option (6.4 q12) was rewritten after that and only read by the writer. Mistake map: 188 links. Points for a teacher: TEACHER_NOTES.md.
 - 2026-12-27: Class 9 Biological Science Ch 1 Block A (the typical cell, cell membrane, cell wall, nucleus), 48 questions, 19 named mistakes, from the 2025-26 textbook pp. 1-4. Blind solve by a separate agent agreed 48 of 48; one question with a second defensible option and one unclear question were rewritten. Tag check 138 of 144; 3 of the 6 differences fixed by rewriting the option and 3 by sharpening the mistake (the rewritten options were not sent round again). Mistake map started: 11 links to Class 10 and 8 waiting. For a teacher: the book says the cell membrane defines the shape and size of an animal cell and that the wall gives a definite shape to a plant cell; both are used as printed.
 - 2026-12-13: Biological Science Ch 10 Block C (natural resources around us: renewable water and forest, non-renewable fossil fuels slow to form and used quickly, conservation, the harm of wasting resources, population and the farmer, timber company and mall on forest land, sustainable development; Forest: every continent but Antarctica, 36 million acres lost a year, erosion, greenhouse gases and 15 percent of emissions, sustainable forestry, Amrita Devi and the Bishnoi in Rajasthan with 29 rules, paper recycled in China and Mexico, bamboo, the Chenchu and Gondu; Soil and biodiversity: the same crop and ploughing up and down hills, contour strip cropping with corn, wheat and clover, selective harvesting, extinction 1000 times the natural rate, 200 to 100,000 species a year, 1200 beetle species on 19 trees in Panama, 50,000 to 70,000 medicinal plants, lawns, parks; fossil fuels and their alternatives, Fig-8 with coal 42 percent, Jatropha at Kakinada, aluminium and iron ores, mountaintop removal mining, one-third of US iron from recycled cars, three-quarters of people in countries using more than they replenish), 48 questions, 26 named mistakes, pp. 221-227 read twice; blind solve 48 of 48; tag check 140 of 144, all 4 worked out (3 replaced, 1 retagged); a fresh check of the 3 changed questions agreed 3 of 3 and 9 of 9. Chapter 10 is now drafted as far as the online text goes (120 questions); the end of the chapter stays blocked. For a teacher: Fig-8's percentages come from a chart (see the Block C review notes in `briefs/class10_biological_science_ch10.md`).
 - 2026-12-13: Biological Science Ch 10 Block B (Water for all: about 97 percent salt water, 2.5 to 2.75 percent fresh, most of it frozen, groundwater and soil moisture 0.7 to 0.8, surface water under 0.01 percent, renewable but limited, the watershed box, the 2004 survey with irrigation 2268 of 2300 TMC, Fig-6 with groundwater 43 percent, the UNDP 1700 cubic metres per person a year, the FAO 1.8 billion by 2025, the Australia cuts; Kothapally: the village before, ICRISAT, one earthen and 13 masonry dams of 300 to 2000 cubic metres, 60 mini-percolation pits, 38 hectares of bunding, 28 dry open wells recharged under users' groups, the Sri Rama Sagar Project held back upstream; broad bed furrows, contour planting, Gliricidia (Madri), 250 kg more pigeon pea and 50 kg more maize per hectare, drip saving 70 percent on 2 percent of the world's farmland, trenches 10 m apart with 0.3 m bunds), 36 questions, 19 named mistakes, pp. 217-222 read twice; blind solve 36 of 36; tag check 104 of 108, all 4 worked out (2 replaced, 2 kept with descriptions widened, 1 retagged then restored), and 1 option reworded from the solver's notes; a fresh check of the 5 changed questions agreed 5 of 5 and 14 of 15 (the one difference fits two mistakes and is kept). For a teacher: Fig-6's percentages come from a chart (see the Block B review notes in `briefs/class10_biological_science_ch10.md`).

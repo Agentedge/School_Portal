@@ -52,6 +52,18 @@ def main(a):
             for x, n in sorted(before(needs, (c, s, t)).items(), key=lambda i: i[1]):
                 for code in have.get(x, []): print("  %d back, class %d %s %s  %s: %s" % (n, x[0], x[1], x[2], code, text[code][:200]))
         return 0
+    if a and a[0] == "after":
+        c, s = int(a[1]), a[2]; have = collections.defaultdict(list)
+        for code, w in where.items():
+            for x in w: have[x].append(code)
+        for t in a[3:]:
+            print("== %s leads to" % t)
+            later = sorted((before(needs, x)[(c, s, t)], x) for x in topics if (c, s, t) in before(needs, x))
+            for n, x in later:
+                if n > 4: continue
+                if x not in have: print("  %d on, class %d %s %s  (no mistakes written yet)" % (n, x[0], x[1], x[2]))
+                for code in have.get(x, []): print("  %d on, class %d %s %s  %s: %s" % (n, x[0], x[1], x[2], code, text[code][:200]))
+        return 0
     rows, errs = read(where)
     if a and a[0] == "waiting":
         done = {x for w in where.values() for x in w}

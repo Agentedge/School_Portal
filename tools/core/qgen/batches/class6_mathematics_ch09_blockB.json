@@ -1,0 +1,1008 @@
+{
+ "class": 6,
+ "subject": "Mathematics",
+ "chapter_no": 9,
+ "chapter_name": "Introduction to Algebra",
+ "source": "SCERT Telangana, Mathematics Class VI, English medium, 2025-26 edition, Chapter 9 Introduction to Algebra, pp. 127-130 (sections 9.7 and 9.8, Exercise 9.3) and the summary on p. 130",
+ "block": "B - rules from arithmetic, equations and their solutions",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "9.5",
+   "seq": 5,
+   "facts_from": "p. 127",
+   "name": "Rules from arithmetic",
+   "mistakes": [
+    {
+     "code": "ALG-ALGE6-ART-JUMP",
+     "short": "CON",
+     "text": "Adds the jump of the pattern to n: writes n + 3 for a pattern that goes up in threes, instead of multiplying n by 3"
+    },
+    {
+     "code": "ALG-ALGE6-ART-ADJUST",
+     "short": "STEP",
+     "text": "Multiplies n by the jump but does not adjust to fit the first number, or adjusts by a wrong amount: writes 3n for 2, 5, 8, 11, instead of 3n - 1"
+    },
+    {
+     "code": "ALG-ALGE6-ART-PLACE",
+     "short": "CON",
+     "text": "Mixes up the place n with the number that stands there, instead of putting the place into the rule to get the number"
+    },
+    {
+     "code": "ALG-ALGE6-ART-FIRST",
+     "short": "CON",
+     "text": "Looks only at the first number: takes a rule that fits it and does not test the others, instead of checking several numbers"
+    },
+    {
+     "code": "ALG-ALGE6-ART-POWER",
+     "short": "NOT",
+     "text": "Mixes up n × n × n with 3 × n or with n × n, instead of multiplying n by itself three times"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Look at the even numbers 2, 4, 6, 8 and so on. What is the 10th number in this pattern?",
+     "hint": "The 4th number is 2 × 4.",
+     "check": "2*10 == 20",
+     "opts": [
+      [
+       "12",
+       "ALG-ALGE6-ART-JUMP"
+      ],
+      [
+       "20",
+       null
+      ],
+      [
+       "10",
+       "ALG-ALGE6-ART-PLACE"
+      ],
+      [
+       "5",
+       "ALG-ALGE6-ART-PLACE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the nth number of the pattern 3, 6, 9, 12 and so on?",
+     "hint": "Write each number as 3 × something.",
+     "check": "[3*n for n in (1, 2, 3, 4)] == [3, 6, 9, 12]",
+     "opts": [
+      [
+       "3n",
+       null
+      ],
+      [
+       "n × n × n",
+       "ALG-ALGE6-ART-POWER"
+      ],
+      [
+       "n + 3",
+       "ALG-ALGE6-ART-JUMP"
+      ],
+      [
+       "2n + 1",
+       "ALG-ALGE6-ART-FIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The nth number of a pattern is 5n. What are its first four numbers?",
+     "hint": "Put 1, 2, 3 and 4 in place of n.",
+     "check": "[5*n for n in (1, 2, 3, 4)] == [5, 10, 15, 20]",
+     "opts": [
+      [
+       "5, 10, 15, 20",
+       null
+      ],
+      [
+       "6, 7, 8, 9",
+       "ALG-ALGE6-ART-JUMP"
+      ],
+      [
+       "5, 6, 7, 8",
+       "ALG-ALGE6-ART-FIRST"
+      ],
+      [
+       "1, 2, 3, 4",
+       "ALG-ALGE6-ART-PLACE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The nth number of the pattern 2, 4, 6, 8 and so on is 2n. What does n stand for?",
+     "hint": "For the number 8, n is 4.",
+     "opts": [
+      [
+       "The first number of the pattern",
+       "ALG-ALGE6-ART-FIRST"
+      ],
+      [
+       "The place of a number in the pattern",
+       null
+      ],
+      [
+       "The jump from one number to the next",
+       "ALG-ALGE6-ART-JUMP"
+      ],
+      [
+       "The even number that is in the pattern",
+       "ALG-ALGE6-ART-PLACE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The pattern 1, 8, 27, 64 is made from 1 × 1 × 1, 2 × 2 × 2, 3 × 3 × 3 and 4 × 4 × 4. What is the next number?",
+     "hint": "Use 5 three times.",
+     "check": "5*5*5 == 125",
+     "opts": [
+      [
+       "15",
+       "ALG-ALGE6-ART-POWER"
+      ],
+      [
+       "25",
+       "ALG-ALGE6-ART-POWER"
+      ],
+      [
+       "125",
+       null
+      ],
+      [
+       "101",
+       "ALG-ALGE6-ART-JUMP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the nth number of the pattern 2, 5, 8, 11 and so on?",
+     "hint": "Compare it with 3, 6, 9, 12.",
+     "check": "[3*n - 1 for n in (1, 2, 3, 4)] == [2, 5, 8, 11]",
+     "opts": [
+      [
+       "2n",
+       "ALG-ALGE6-ART-FIRST"
+      ],
+      [
+       "3n",
+       "ALG-ALGE6-ART-ADJUST"
+      ],
+      [
+       "n + 3",
+       "ALG-ALGE6-ART-JUMP"
+      ],
+      [
+       "3n - 1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A pattern goes 5, 8, 11, 14 and so on. What is its 20th number?",
+     "hint": "Compare it with 3, 6, 9, 12.",
+     "check": "3*20 + 2 == 62 and [3*n + 2 for n in (1, 2, 3, 4)] == [5, 8, 11, 14]",
+     "opts": [
+      [
+       "62",
+       null
+      ],
+      [
+       "60",
+       "ALG-ALGE6-ART-ADJUST"
+      ],
+      [
+       "65",
+       "ALG-ALGE6-ART-ADJUST"
+      ],
+      [
+       "23",
+       "ALG-ALGE6-ART-JUMP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In the pattern 3, 6, 9, 12 and so on, which place does the number 42 have?",
+     "hint": "The number is 3 times its place.",
+     "check": "42//3 == 14 and 3*14 == 42",
+     "opts": [
+      [
+       "The 14th place",
+       null
+      ],
+      [
+       "The 39th place",
+       "ALG-ALGE6-ART-JUMP"
+      ],
+      [
+       "The 126th place",
+       "ALG-ALGE6-ART-PLACE"
+      ],
+      [
+       "The 42nd place",
+       "ALG-ALGE6-ART-PLACE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which rule gives the odd numbers 1, 3, 5, 7 and so on?",
+     "hint": "Test each rule for n = 1, 2 and 3.",
+     "check": "[2*n - 1 for n in (1, 2, 3, 4)] == [1, 3, 5, 7]",
+     "opts": [
+      [
+       "2n",
+       "ALG-ALGE6-ART-ADJUST"
+      ],
+      [
+       "n + 2",
+       "ALG-ALGE6-ART-JUMP"
+      ],
+      [
+       "2n - 1",
+       null
+      ],
+      [
+       "3n - 2",
+       "ALG-ALGE6-ART-FIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A pattern goes 4, 7, 10, 13 and so on. Ajay says that its nth number is 4n, because 4 × 1 = 4. What is the best reply?",
+     "hint": "Test his rule on the second number.",
+     "check": "4*1 == 4 and 4*2 == 8 and 8 != 7 and [3*n + 1 for n in (1, 2, 3, 4)] == [4, 7, 10, 13]",
+     "opts": [
+      [
+       "He is wrong, as the rule is 3n for a jump of 3",
+       "ALG-ALGE6-ART-ADJUST"
+      ],
+      [
+       "He is wrong, as 4n gives 8 for the second number",
+       null
+      ],
+      [
+       "He is wrong, as the rule is n + 3 for a jump of 3",
+       "ALG-ALGE6-ART-JUMP"
+      ],
+      [
+       "He is right, as his rule gives the first number",
+       "ALG-ALGE6-ART-FIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The nth number of the pattern 2, 5, 8, 11 and so on is 3n - 1. Is 50 in this pattern?",
+     "hint": "Which number, less 1, is 50?",
+     "check": "[n for n in range(1, 200) if 3*n - 1 == 50] == [17]",
+     "opts": [
+      [
+       "Yes, it is the 47th number",
+       "ALG-ALGE6-ART-JUMP"
+      ],
+      [
+       "No, as 50 is not in the 3 times table",
+       "ALG-ALGE6-ART-ADJUST"
+      ],
+      [
+       "Yes, it is the 17th number",
+       null
+      ],
+      [
+       "Yes, it is the 149th number",
+       "ALG-ALGE6-ART-PLACE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Pattern A is 2, 4, 6, 8 and so on. Pattern B is 2, 5, 8, 11 and so on. Add the 8th number of A and the 8th number of B. What do you get?",
+     "hint": "Find the rule for each pattern first.",
+     "check": "2*8 + (3*8 - 1) == 39",
+     "opts": [
+      [
+       "40",
+       "ALG-ALGE6-ART-ADJUST"
+      ],
+      [
+       "21",
+       "ALG-ALGE6-ART-JUMP"
+      ],
+      [
+       "16",
+       "ALG-ALGE6-ART-PLACE"
+      ],
+      [
+       "39",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "9.6",
+   "seq": 6,
+   "facts_from": "pp. 127-128",
+   "name": "Simple equations: L.H.S. and R.H.S.",
+   "mistakes": [
+    {
+     "code": "ALG-ALGE6-EQN-SIGN",
+     "short": "CON",
+     "text": "Does not read = as \"both sides have the same value\": takes a statement with < or > as an equation, or thinks that the sides are equal for every value of the letter, instead of checking for = and for equal values"
+    },
+    {
+     "code": "ALG-ALGE6-EQN-EXPR",
+     "short": "CON",
+     "text": "Does not look for the = sign to tell an equation from an expression: calls 2m + 4 an equation, or says that it depends on having letters or knowing their value, instead of looking for two sides with = between them"
+    },
+    {
+     "code": "ALG-ALGE6-EQN-SWAP",
+     "short": "NOT",
+     "text": "Changes the left hand side and the right hand side with each other, or puts the numbers of an equation on the wrong sides, instead of L.H.S. to the left of = and R.H.S. to the right of ="
+    },
+    {
+     "code": "ALG-ALGE6-EQN-PART",
+     "short": "STEP",
+     "text": "Takes only a part of a side, such as 2x for the L.H.S. of 2x + 1 = 10, instead of everything on that side of the = sign"
+    },
+    {
+     "code": "ALG-ALGE6-EQN-FORM",
+     "short": "CON",
+     "text": "Thinks that the letter must be on the left, stand alone or be on one side only, instead of letting it stand on either side or on both"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is an equation?",
+     "hint": "Look at the sign between the two sides.",
+     "opts": [
+      [
+       "2x + 4",
+       "ALG-ALGE6-EQN-EXPR"
+      ],
+      [
+       "3x < 15",
+       "ALG-ALGE6-EQN-SIGN"
+      ],
+      [
+       "x + 5 > 9",
+       "ALG-ALGE6-EQN-SIGN"
+      ],
+      [
+       "x - 3 = 7",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the R.H.S. of an equation?",
+     "hint": "R stands for right.",
+     "opts": [
+      [
+       "Only the last number after the = sign",
+       "ALG-ALGE6-EQN-PART"
+      ],
+      [
+       "Everything to the right of the = sign",
+       null
+      ],
+      [
+       "Everything to the left of the = sign",
+       "ALG-ALGE6-EQN-SWAP"
+      ],
+      [
+       "Only the numbers on the right, not the letters",
+       "ALG-ALGE6-EQN-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is the L.H.S. of the equation 2x + 1 = 10?",
+     "hint": "Look to the left of the = sign.",
+     "opts": [
+      [
+       "2x",
+       "ALG-ALGE6-EQN-PART"
+      ],
+      [
+       "2x + 1",
+       null
+      ],
+      [
+       "10",
+       "ALG-ALGE6-EQN-SWAP"
+      ],
+      [
+       "x",
+       "ALG-ALGE6-EQN-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is the R.H.S. of the equation 9 = y - 2?",
+     "hint": "Do not look for the number. Look for the right side.",
+     "opts": [
+      [
+       "9",
+       "ALG-ALGE6-EQN-SWAP"
+      ],
+      [
+       "y",
+       "ALG-ALGE6-EQN-PART"
+      ],
+      [
+       "y - 2",
+       null
+      ],
+      [
+       "It has none, as y is not on the left",
+       "ALG-ALGE6-EQN-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Each face needs 2 stickers. Exactly 10 stickers were used to make m faces. Which equation says this?",
+     "hint": "The stickers for m faces are the same as 10.",
+     "check": "2*5 == 10",
+     "opts": [
+      [
+       "2m > 10",
+       "ALG-ALGE6-EQN-SIGN"
+      ],
+      [
+       "2m = 10",
+       null
+      ],
+      [
+       "2m + 10",
+       "ALG-ALGE6-EQN-EXPR"
+      ],
+      [
+       "10m = 2",
+       "ALG-ALGE6-EQN-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Is x + 5 > 6 an equation?",
+     "hint": "What must stand between the two sides of an equation?",
+     "opts": [
+      [
+       "No, because it has no = sign",
+       null
+      ],
+      [
+       "No, because x does not stand alone",
+       "ALG-ALGE6-EQN-FORM"
+      ],
+      [
+       "Yes, because it has a letter and numbers",
+       "ALG-ALGE6-EQN-EXPR"
+      ],
+      [
+       "Yes, because > compares the two sides",
+       "ALG-ALGE6-EQN-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "How many of these four are equations: 4 = x - 2, 2x - 5 = 3, p - 4 < 10, z = 4?",
+     "hint": "Look for the = sign in each one.",
+     "check": "len([e for e in (\"4 = x - 2\", \"2x - 5 = 3\", \"p - 4 < 10\", \"z = 4\") if \"=\" in e]) == 3",
+     "opts": [
+      [
+       "3, as three have the = sign",
+       null
+      ],
+      [
+       "2, as the letter must be on the left",
+       "ALG-ALGE6-EQN-FORM"
+      ],
+      [
+       "4, as < makes an equation too",
+       "ALG-ALGE6-EQN-SIGN"
+      ],
+      [
+       "0, as we do not know the letters",
+       "ALG-ALGE6-EQN-EXPR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In the equation 3p + 5 = 2p + 10, put p = 5 on both sides. What do you find?",
+     "hint": "Work out each side fully.",
+     "check": "3*5 + 5 == 20 and 2*5 + 10 == 20",
+     "opts": [
+      [
+       "Both sides are 20, so they are equal",
+       null
+      ],
+      [
+       "The sides are 20 and 10, so they are not equal",
+       "ALG-ALGE6-EQN-PART"
+      ],
+      [
+       "The sides are 15 and 10, so they are not equal",
+       "ALG-ALGE6-EQN-PART"
+      ],
+      [
+       "We cannot do it, as p is on both sides",
+       "ALG-ALGE6-EQN-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "\"5 more than a number y is 12.\" Which equation says this?",
+     "hint": "Write \"5 more than y\" first.",
+     "check": "7 + 5 == 12",
+     "opts": [
+      [
+       "y + 5 + 12",
+       "ALG-ALGE6-EQN-EXPR"
+      ],
+      [
+       "y + 5 > 12",
+       "ALG-ALGE6-EQN-SIGN"
+      ],
+      [
+       "y + 12 = 5",
+       "ALG-ALGE6-EQN-SWAP"
+      ],
+      [
+       "y + 5 = 12",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Mohan sees 12 = 3z. He says, \"This is not an equation. It becomes one only when I write 3z = 12.\" What is the best reply?",
+     "hint": "Which values of z make each one true?",
+     "check": "[z for z in range(100) if 12 == 3*z] == [z for z in range(100) if 3*z == 12] == [4]",
+     "opts": [
+      [
+       "He is wrong, as 12 is the R.H.S. in both of them",
+       "ALG-ALGE6-EQN-SWAP"
+      ],
+      [
+       "He is wrong, as neither is one until we know z",
+       "ALG-ALGE6-EQN-EXPR"
+      ],
+      [
+       "He is wrong, as both are equations and z is 4 in both",
+       null
+      ],
+      [
+       "He is right, as the letter must be on the left side",
+       "ALG-ALGE6-EQN-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Put x = 7 in the equation 2x + 1 = 11. How do the L.H.S. and the R.H.S. compare?",
+     "hint": "Work out 2 × 7 + 1.",
+     "check": "(2*7 + 1) - 11 == 4",
+     "opts": [
+      [
+       "The L.H.S. is 3 more than the R.H.S.",
+       "ALG-ALGE6-EQN-PART"
+      ],
+      [
+       "They are equal, as there is an = sign",
+       "ALG-ALGE6-EQN-SIGN"
+      ],
+      [
+       "The R.H.S. is 4 more than the L.H.S.",
+       "ALG-ALGE6-EQN-SWAP"
+      ],
+      [
+       "The L.H.S. is 4 more than the R.H.S.",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Three times a number x, less 4, is the same as 10 more than x. Which equation says this?",
+     "hint": "Write each side by itself first.",
+     "check": "3*7 - 4 == 17 and 7 + 10 == 17",
+     "opts": [
+      [
+       "3x = x + 10",
+       "ALG-ALGE6-EQN-PART"
+      ],
+      [
+       "3x - 4 = 10, as x can be on one side only",
+       "ALG-ALGE6-EQN-FORM"
+      ],
+      [
+       "3x - 4 = x + 10",
+       null
+      ],
+      [
+       "3x - 4 > x + 10",
+       "ALG-ALGE6-EQN-SIGN"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "9.7",
+   "seq": 7,
+   "facts_from": "pp. 128-130",
+   "name": "Solution of an equation by trial and error",
+   "mistakes": [
+    {
+     "code": "ALG-ALGE6-SOL-RHS",
+     "short": "CON",
+     "text": "Takes a number that stands in the equation or comes out on one side as the solution, such as the number on the right, instead of the value of the letter that makes both sides equal"
+    },
+    {
+     "code": "ALG-ALGE6-SOL-SHOWN",
+     "short": "STEP",
+     "text": "Does the shown operation with the numbers in the equation: gives 8 for x + 3 = 5, instead of looking for the value that makes it true"
+    },
+    {
+     "code": "ALG-ALGE6-SOL-PART",
+     "short": "STEP",
+     "text": "Uses only a part of a side when testing a value: forgets the + 5 in 2x + 5, instead of working out the whole side"
+    },
+    {
+     "code": "ALG-ALGE6-SOL-BESIDE",
+     "short": "NOT",
+     "text": "Puts the value beside the number or adds it: takes 3m for m = 5 as 35 or as 3 + 5, instead of as 3 × 5"
+    },
+    {
+     "code": "ALG-ALGE6-SOL-NEAR",
+     "short": "CON",
+     "text": "Stops at a value that makes the two sides nearly equal, instead of going on until they are exactly equal"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the solution of an equation?",
+     "hint": "It is also called the root of the equation.",
+     "opts": [
+      [
+       "The value of the letter that makes both sides equal",
+       null
+      ],
+      [
+       "The value of the letter that makes both sides nearly equal",
+       "ALG-ALGE6-SOL-NEAR"
+      ],
+      [
+       "The number that stands on the right hand side",
+       "ALG-ALGE6-SOL-RHS"
+      ],
+      [
+       "The number we get by adding all the numbers in it",
+       "ALG-ALGE6-SOL-SHOWN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the solution of x + 3 = 5?",
+     "hint": "Try 1, 2, 3 and so on.",
+     "check": "[x for x in range(100) if x + 3 == 5] == [2]",
+     "opts": [
+      [
+       "3",
+       "ALG-ALGE6-SOL-RHS"
+      ],
+      [
+       "2",
+       null
+      ],
+      [
+       "5",
+       "ALG-ALGE6-SOL-RHS"
+      ],
+      [
+       "8",
+       "ALG-ALGE6-SOL-SHOWN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the solution of 5y = 15?",
+     "hint": "5y means 5 × y.",
+     "check": "[y for y in range(100) if 5*y == 15] == [3]",
+     "opts": [
+      [
+       "10",
+       "ALG-ALGE6-SOL-BESIDE"
+      ],
+      [
+       "15",
+       "ALG-ALGE6-SOL-RHS"
+      ],
+      [
+       "75",
+       "ALG-ALGE6-SOL-SHOWN"
+      ],
+      [
+       "3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the value of 2x + 5 when x = 3?",
+     "hint": "Multiply first, and then add.",
+     "check": "2*3 + 5 == 11",
+     "opts": [
+      [
+       "6",
+       "ALG-ALGE6-SOL-PART"
+      ],
+      [
+       "10",
+       "ALG-ALGE6-SOL-BESIDE"
+      ],
+      [
+       "28",
+       "ALG-ALGE6-SOL-BESIDE"
+      ],
+      [
+       "11",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Asha wants to solve 3m = 15. She tries m = 4 and gets 12 on the left side. What does this tell her?",
+     "hint": "Are the two sides equal?",
+     "opts": [
+      [
+       "4 is the solution, as 12 is close to 15",
+       "ALG-ALGE6-SOL-NEAR"
+      ],
+      [
+       "4 is not the solution, as 12 is not 15",
+       null
+      ],
+      [
+       "12 is the solution, as it came out on the left",
+       "ALG-ALGE6-SOL-RHS"
+      ],
+      [
+       "12 is wrong, as 3m is 34 when m is 4",
+       "ALG-ALGE6-SOL-BESIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the solution of y - 2 = 7?",
+     "hint": "Which number, less 2, is 7?",
+     "check": "[y for y in range(100) if y - 2 == 7] == [9]",
+     "opts": [
+      [
+       "5",
+       "ALG-ALGE6-SOL-SHOWN"
+      ],
+      [
+       "7",
+       "ALG-ALGE6-SOL-RHS"
+      ],
+      [
+       "9",
+       null
+      ],
+      [
+       "8",
+       "ALG-ALGE6-SOL-NEAR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the solution of 2x + 6 = 20?",
+     "hint": "Try 5, 6, 7 and so on, and work out the whole left side.",
+     "check": "[x for x in range(100) if 2*x + 6 == 20] == [7]",
+     "opts": [
+      [
+       "10",
+       "ALG-ALGE6-SOL-PART"
+      ],
+      [
+       "12",
+       "ALG-ALGE6-SOL-BESIDE"
+      ],
+      [
+       "20",
+       "ALG-ALGE6-SOL-RHS"
+      ],
+      [
+       "7",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which of these equations has the solution x = 4?",
+     "hint": "Put 4 in place of x in each one.",
+     "check": "3*4 - 5 == 7 and 3*4 + 2 != 12 and 2*4 != 24 and 4 + 1 != 4",
+     "opts": [
+      [
+       "2x = 24",
+       "ALG-ALGE6-SOL-BESIDE"
+      ],
+      [
+       "x + 1 = 4",
+       "ALG-ALGE6-SOL-RHS"
+      ],
+      [
+       "3x - 5 = 7",
+       null
+      ],
+      [
+       "3x + 2 = 12",
+       "ALG-ALGE6-SOL-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Ila is solving 2x + 1 = 15. For x = 5 the left side is 11. For x = 9 it is 19. What should she try next?",
+     "hint": "One value is too small and the other is too big.",
+     "check": "2*5 + 1 == 11 and 2*9 + 1 == 19 and [x for x in range(100) if 2*x + 1 == 15] == [7]",
+     "opts": [
+      [
+       "A number between 5 and 9",
+       null
+      ],
+      [
+       "The number 15, as it is on the right side",
+       "ALG-ALGE6-SOL-RHS"
+      ],
+      [
+       "Nothing, as 5 and 9 are both close enough",
+       "ALG-ALGE6-SOL-NEAR"
+      ],
+      [
+       "A number less than 5, as 25 + 1 is too big",
+       "ALG-ALGE6-SOL-BESIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Farid says that the solution of 3z = 27 is 24, because 3 + 24 = 27. What is the best reply?",
+     "hint": "What does 3z mean?",
+     "check": "3*9 == 27 and 3*24 == 72",
+     "opts": [
+      [
+       "He is right, as 3z means 3 and z together",
+       "ALG-ALGE6-SOL-BESIDE"
+      ],
+      [
+       "He is wrong. It is 81, as 3 × 27 = 81",
+       "ALG-ALGE6-SOL-SHOWN"
+      ],
+      [
+       "He is wrong. It is 9, as 3 × 9 = 27",
+       null
+      ],
+      [
+       "He is wrong. It is 27, the number on the right",
+       "ALG-ALGE6-SOL-RHS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "What is the solution of 3p + 5 = 2p + 10?",
+     "hint": "Try a value on both sides, and compare.",
+     "check": "[p for p in range(100) if 3*p + 5 == 2*p + 10] == [5]",
+     "opts": [
+      [
+       "4",
+       "ALG-ALGE6-SOL-NEAR"
+      ],
+      [
+       "5",
+       null
+      ],
+      [
+       "10",
+       "ALG-ALGE6-SOL-RHS"
+      ],
+      [
+       "15",
+       "ALG-ALGE6-SOL-SHOWN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Dhamini thinks of a number. She multiplies it by 4 and then takes away 3. The result is 29. What is her number?",
+     "hint": "Write an equation, and try some values.",
+     "check": "[x for x in range(200) if 4*x - 3 == 29] == [8]",
+     "opts": [
+      [
+       "7",
+       "ALG-ALGE6-SOL-NEAR"
+      ],
+      [
+       "28",
+       "ALG-ALGE6-SOL-BESIDE"
+      ],
+      [
+       "113",
+       "ALG-ALGE6-SOL-SHOWN"
+      ],
+      [
+       "8",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

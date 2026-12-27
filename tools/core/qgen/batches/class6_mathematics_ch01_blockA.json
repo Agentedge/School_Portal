@@ -1,0 +1,1011 @@
+{
+ "class": 6,
+ "subject": "Mathematics",
+ "chapter_no": 1,
+ "chapter_name": "Knowing Our Numbers",
+ "source": "SCERT Telangana, Mathematics Class VI, English medium, 2025-26 edition, Chapter 1 Knowing our Numbers, pp. 1-6 (sections 1.1 to 1.4, Exercises 1.1 and 1.2) and the summary on pp. 14-15",
+ "block": "A - comparing, rounding off and place value",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "1.1",
+   "seq": 1,
+   "facts_from": "pp. 2-3",
+   "name": "Estimating and comparing numbers",
+   "mistakes": [
+    {
+     "code": "NUM-KNOW6-CMP-FIRST",
+     "short": "CON",
+     "text": "Compares only the first digits, or picks the number with the bigger-looking digits, without first counting how many digits each number has"
+    },
+    {
+     "code": "NUM-KNOW6-CMP-LAST",
+     "short": "CON",
+     "text": "Compares from the right (the ones place) instead of from the leftmost place"
+    },
+    {
+     "code": "NUM-KNOW6-CMP-ZERO",
+     "short": "CON",
+     "text": "Goes wrong with 0 when making numbers from digits: puts 0 in the first place, leaves 0 out, repeats another digit in its place, or puts 0 last when the smallest number is wanted"
+    },
+    {
+     "code": "NUM-KNOW6-CMP-SIGN",
+     "short": "NOT",
+     "text": "Reads the signs < and >, or the words ascending and descending, greatest and smallest, the wrong way round"
+    },
+    {
+     "code": "NUM-KNOW6-CMP-EDGE",
+     "short": "CE",
+     "text": "Is out by one at the edges: takes 1001 for the smallest four-digit number, counts an end that does not belong or drops one that does, or gives a number with one digit too few or too many"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which number is the greatest: 856, 1459, 35851 or 23?",
+     "hint": "Count the digits first.",
+     "opts": [
+      [
+       "856",
+       "NUM-KNOW6-CMP-FIRST"
+      ],
+      [
+       "1459",
+       "NUM-KNOW6-CMP-LAST"
+      ],
+      [
+       "35851",
+       null
+      ],
+      [
+       "23",
+       "NUM-KNOW6-CMP-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which number is greater, 58672 or 57875, and why?",
+     "hint": "Move from the left until the digits differ.",
+     "check": "58672 > 57875 and 58672//1000 == 58 and 57875//1000 == 57",
+     "opts": [
+      [
+       "57875, because 5 ones is more than 2 ones",
+       "NUM-KNOW6-CMP-LAST"
+      ],
+      [
+       "They are equal, because both begin with 5",
+       "NUM-KNOW6-CMP-FIRST"
+      ],
+      [
+       "57875, because 75 is more than 72",
+       "NUM-KNOW6-CMP-LAST"
+      ],
+      [
+       "58672, because 8 thousands is more than 7 thousands",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the smallest four-digit number?",
+     "hint": "It comes just after 999.",
+     "opts": [
+      [
+       "1001",
+       "NUM-KNOW6-CMP-EDGE"
+      ],
+      [
+       "1000",
+       null
+      ],
+      [
+       "0001",
+       "NUM-KNOW6-CMP-ZERO"
+      ],
+      [
+       "999",
+       "NUM-KNOW6-CMP-EDGE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which sign makes this true: 4895 ___ 4864?",
+     "hint": "The thousands and hundreds are the same.",
+     "check": "4895 > 4864",
+     "opts": [
+      [
+       "<, because 5 ones is more than 4 ones",
+       "NUM-KNOW6-CMP-LAST"
+      ],
+      [
+       "<",
+       "NUM-KNOW6-CMP-SIGN"
+      ],
+      [
+       ">",
+       null
+      ],
+      [
+       "=, because both begin with 48",
+       "NUM-KNOW6-CMP-FIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which list is in ascending order?",
+     "hint": "Ascending means going up.",
+     "check": "375 < 1475 < 4713 < 15951",
+     "opts": [
+      [
+       "15951, 4713, 1475, 375",
+       "NUM-KNOW6-CMP-SIGN"
+      ],
+      [
+       "1475, 15951, 375, 4713",
+       "NUM-KNOW6-CMP-FIRST"
+      ],
+      [
+       "15951, 4713, 375, 1475",
+       "NUM-KNOW6-CMP-LAST"
+      ],
+      [
+       "375, 1475, 4713, 15951",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the greatest four-digit number you can make with 4, 0, 3 and 7, using each digit once?",
+     "hint": "Put the biggest digit in the biggest place.",
+     "check": "7430 == max(int(a+b+c+d) for a in \"4037\" for b in \"4037\" for c in \"4037\" for d in \"4037\" if len(set(a+b+c+d)) == 4)",
+     "opts": [
+      [
+       "7443",
+       "NUM-KNOW6-CMP-ZERO"
+      ],
+      [
+       "0347",
+       "NUM-KNOW6-CMP-ZERO"
+      ],
+      [
+       "7430",
+       null
+      ],
+      [
+       "3047",
+       "NUM-KNOW6-CMP-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the smallest four-digit number you can make with 4, 0, 3 and 7, using each digit once?",
+     "hint": "A four-digit number cannot begin with 0.",
+     "check": "3047 == min(int(a+b+c+d) for a in \"437\" for b in \"4037\" for c in \"4037\" for d in \"4037\" if len(set(a+b+c+d)) == 4)",
+     "opts": [
+      [
+       "0347",
+       "NUM-KNOW6-CMP-ZERO"
+      ],
+      [
+       "3047",
+       null
+      ],
+      [
+       "3347",
+       "NUM-KNOW6-CMP-ZERO"
+      ],
+      [
+       "7430",
+       "NUM-KNOW6-CMP-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "99454 and 99445 are compared. Which place decides the answer?",
+     "hint": "Go from the left and stop at the first difference.",
+     "check": "99454//100 == 99445//100 and 99454//10 % 10 == 5 and 99445//10 % 10 == 4",
+     "opts": [
+      [
+       "The ten thousands place",
+       "NUM-KNOW6-CMP-FIRST"
+      ],
+      [
+       "The tens place",
+       null
+      ],
+      [
+       "The ones place",
+       "NUM-KNOW6-CMP-LAST"
+      ],
+      [
+       "The thousands place",
+       "NUM-KNOW6-CMP-FIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "How many whole numbers are greater than 14499 and less than 14501?",
+     "hint": "List them.",
+     "check": "len([n for n in range(14400, 14600) if n > 14499 and n < 14501]) == 1",
+     "opts": [
+      [
+       "1",
+       null
+      ],
+      [
+       "2",
+       "NUM-KNOW6-CMP-EDGE"
+      ],
+      [
+       "3",
+       "NUM-KNOW6-CMP-EDGE"
+      ],
+      [
+       "0",
+       "NUM-KNOW6-CMP-EDGE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Mani says, \"9876 is greater than 10234, because 9 is greater than 1.\" What is the best reply?",
+     "hint": "What should he look at before the first digit?",
+     "check": "10234 > 9876",
+     "opts": [
+      [
+       "He is right, because 9, 8, 7 and 6 are bigger digits than 1, 0, 2 and 3",
+       "NUM-KNOW6-CMP-FIRST"
+      ],
+      [
+       "He is wrong, because 10234 has more digits",
+       null
+      ],
+      [
+       "He is right, because the first digit always decides",
+       "NUM-KNOW6-CMP-FIRST"
+      ],
+      [
+       "He is right, because 6 ones is more than 4 ones",
+       "NUM-KNOW6-CMP-LAST"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The number 34_91 has one digit missing in the hundreds place. It is greater than 34695 and less than 34895. Which digits can go in the blank?",
+     "hint": "Try 6, 7 and 8 one at a time.",
+     "check": "[d for d in range(10) if 34695 < 34091 + 100*d < 34895] == [7, 8]",
+     "opts": [
+      [
+       "6, 7 or 8",
+       "NUM-KNOW6-CMP-EDGE"
+      ],
+      [
+       "7 only",
+       "NUM-KNOW6-CMP-EDGE"
+      ],
+      [
+       "0 to 6",
+       "NUM-KNOW6-CMP-SIGN"
+      ],
+      [
+       "7 or 8",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Find the difference between the greatest and the smallest five-digit numbers made from 5, 3, 4, 0 and 7, using each digit once.",
+     "hint": "Make both numbers first, and watch the 0.",
+     "check": "75430 - 30457 == 44973",
+     "opts": [
+      [
+       "71973",
+       "NUM-KNOW6-CMP-ZERO"
+      ],
+      [
+       "41973",
+       "NUM-KNOW6-CMP-ZERO"
+      ],
+      [
+       "44973",
+       null
+      ],
+      [
+       "40860",
+       "NUM-KNOW6-CMP-ZERO"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "1.2",
+   "seq": 2,
+   "facts_from": "pp. 3-6",
+   "name": "Estimation and rounding off",
+   "mistakes": [
+    {
+     "code": "NUM-KNOW6-RND-DOWN",
+     "short": "CON",
+     "text": "Always cuts down: replaces the last digits with zeros without checking which of the two ends is nearer"
+    },
+    {
+     "code": "NUM-KNOW6-RND-HALF",
+     "short": "CON",
+     "text": "Rounds a number exactly in the middle, ending in 5, 50 or 500, down instead of up, or thinks it cannot be rounded"
+    },
+    {
+     "code": "NUM-KNOW6-RND-PLACE",
+     "short": "CON",
+     "text": "Rounds to the wrong place, for example to tens when hundreds are asked, or looks at the wrong digit to decide"
+    },
+    {
+     "code": "NUM-KNOW6-RND-CARRY",
+     "short": "CE",
+     "text": "Goes wrong when a 9 rounds up: forgets to carry to the next place, or changes only the 9"
+    },
+    {
+     "code": "NUM-KNOW6-RND-EXACT",
+     "short": "CON",
+     "text": "Treats an estimate as the exact number, or an exact count as an estimate"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Round off 87 to the nearest ten.",
+     "hint": "Is it nearer to 80 or to 90?",
+     "check": "(87 + 5)//10*10 == 90",
+     "opts": [
+      [
+       "80",
+       "NUM-KNOW6-RND-DOWN"
+      ],
+      [
+       "100",
+       "NUM-KNOW6-RND-PLACE"
+      ],
+      [
+       "87",
+       "NUM-KNOW6-RND-EXACT"
+      ],
+      [
+       "90",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Round off 85 to the nearest ten.",
+     "hint": "It is exactly in the middle. Remember the rule.",
+     "check": "(85 + 5)//10*10 == 90",
+     "opts": [
+      [
+       "It cannot be rounded off",
+       "NUM-KNOW6-RND-HALF"
+      ],
+      [
+       "100",
+       "NUM-KNOW6-RND-PLACE"
+      ],
+      [
+       "80",
+       "NUM-KNOW6-RND-HALF"
+      ],
+      [
+       "90",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "\"About 25,000 people visited the museum in November.\" What does this tell us?",
+     "hint": "Look at the word \"about\".",
+     "opts": [
+      [
+       "25,000 is the full count, and \"about\" adds nothing",
+       "NUM-KNOW6-RND-EXACT"
+      ],
+      [
+       "The visitors were counted, and the last one was number 25,000",
+       "NUM-KNOW6-RND-EXACT"
+      ],
+      [
+       "Exactly 25,000 people visited",
+       "NUM-KNOW6-RND-EXACT"
+      ],
+      [
+       "The number was about 25,000, a little less or more",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Round off 312 to the nearest hundred.",
+     "hint": "Which hundreds is it between?",
+     "check": "(312 + 50)//100*100 == 300",
+     "opts": [
+      [
+       "300",
+       null
+      ],
+      [
+       "310",
+       "NUM-KNOW6-RND-PLACE"
+      ],
+      [
+       "0",
+       "NUM-KNOW6-RND-PLACE"
+      ],
+      [
+       "312",
+       "NUM-KNOW6-RND-EXACT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Round off 8765 to the nearest thousand.",
+     "hint": "Look at the hundreds digit.",
+     "check": "(8765 + 500)//1000*1000 == 9000",
+     "opts": [
+      [
+       "8000",
+       "NUM-KNOW6-RND-DOWN"
+      ],
+      [
+       "8800",
+       "NUM-KNOW6-RND-PLACE"
+      ],
+      [
+       "8770",
+       "NUM-KNOW6-RND-PLACE"
+      ],
+      [
+       "9000",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Round off 695 to the nearest hundred.",
+     "hint": "It lies between 600 and 700.",
+     "check": "(695 + 50)//100*100 == 700",
+     "opts": [
+      [
+       "700",
+       null
+      ],
+      [
+       "600",
+       "NUM-KNOW6-RND-DOWN"
+      ],
+      [
+       "690",
+       "NUM-KNOW6-RND-PLACE"
+      ],
+      [
+       "610",
+       "NUM-KNOW6-RND-CARRY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Round off 3951 to the nearest hundred.",
+     "hint": "What is 1 more hundred than 39 hundreds?",
+     "check": "(3951 + 50)//100*100 == 4000",
+     "opts": [
+      [
+       "4000",
+       null
+      ],
+      [
+       "3900",
+       "NUM-KNOW6-RND-DOWN"
+      ],
+      [
+       "3000",
+       "NUM-KNOW6-RND-CARRY"
+      ],
+      [
+       "3950",
+       "NUM-KNOW6-RND-PLACE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "To round 36152 to the nearest hundred, which digit do you look at to decide?",
+     "hint": "It is the digit just after the place you want.",
+     "check": "36152//10 % 10 == 5 and (36152 + 50)//100*100 == 36200",
+     "opts": [
+      [
+       "The ones digit, 2",
+       "NUM-KNOW6-RND-PLACE"
+      ],
+      [
+       "The thousands digit, 6",
+       "NUM-KNOW6-RND-PLACE"
+      ],
+      [
+       "The tens digit, 5",
+       null
+      ],
+      [
+       "The hundreds digit, 1",
+       "NUM-KNOW6-RND-PLACE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "For which of these should you give the exact number and not an estimate?",
+     "hint": "Where would \"about\" cause trouble?",
+     "opts": [
+      [
+       "The crowd at a cricket match, told to a friend",
+       "NUM-KNOW6-RND-EXACT"
+      ],
+      [
+       "The number of trees in a forest, told on the news",
+       "NUM-KNOW6-RND-EXACT"
+      ],
+      [
+       "The change to give back to a customer in a shop",
+       null
+      ],
+      [
+       "The number of birds in a large flock",
+       "NUM-KNOW6-RND-EXACT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A number rounded off to the nearest ten is 90. What is the smallest whole number it can be?",
+     "hint": "Numbers in the middle go up.",
+     "check": "min(n for n in range(200) if (n + 5)//10*10 == 90) == 85",
+     "opts": [
+      [
+       "86",
+       "NUM-KNOW6-RND-HALF"
+      ],
+      [
+       "90",
+       "NUM-KNOW6-RND-DOWN"
+      ],
+      [
+       "85",
+       null
+      ],
+      [
+       "50",
+       "NUM-KNOW6-RND-PLACE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Rani rounds 4,449 to the nearest thousand in two steps: first to 4,400, and then to 4,000. Ravi first rounds to tens (4,450), then hundreds (4,500), then thousands (5,000). Who is right?",
+     "hint": "How far is 4,449 from each thousand?",
+     "check": "(4449 + 500)//1000*1000 == 4000 and 4449 - 4000 < 5000 - 4449",
+     "opts": [
+      [
+       "Rani, because 4,449 is nearer to 4,000 than to 5,000",
+       null
+      ],
+      [
+       "Both, because 4,449 is exactly in the middle",
+       "NUM-KNOW6-RND-HALF"
+      ],
+      [
+       "Neither, because 4,449 can only stay 4,449",
+       "NUM-KNOW6-RND-EXACT"
+      ],
+      [
+       "Ravi, because he looked at every digit from the right",
+       "NUM-KNOW6-RND-PLACE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A shop sold 415, 389 and 206 pens on three days. Round each number to the nearest hundred and add. What estimate do you get?",
+     "hint": "Round first, and then add.",
+     "check": "sum((n + 50)//100*100 for n in (415, 389, 206)) == 1000",
+     "opts": [
+      [
+       "900",
+       "NUM-KNOW6-RND-DOWN"
+      ],
+      [
+       "1010",
+       "NUM-KNOW6-RND-EXACT"
+      ],
+      [
+       "1020",
+       "NUM-KNOW6-RND-PLACE"
+      ],
+      [
+       "1000",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "1.3",
+   "seq": 3,
+   "facts_from": "pp. 5-6",
+   "name": "Place value",
+   "mistakes": [
+    {
+     "code": "NUM-KNOW6-PV-FACE",
+     "short": "CON",
+     "text": "Gives the digit itself in place of its place value: says the 7 in 5078 is worth 7"
+    },
+    {
+     "code": "NUM-KNOW6-PV-SHIFT",
+     "short": "CON",
+     "text": "Puts a digit one or more places too far to the left or right, so its value is ten times or a hundred times too big or too small"
+    },
+    {
+     "code": "NUM-KNOW6-PV-SKIPZERO",
+     "short": "CON",
+     "text": "Leaves out a zero when no digit is given for a place, and closes the gap: writes 3000 + 400 + 7 as 347"
+    },
+    {
+     "code": "NUM-KNOW6-PV-JOIN",
+     "short": "NOT",
+     "text": "Writes the parts of a number one after another: writes 3000 + 400 + 7 as 30004007 or keeps extra zeros"
+    },
+    {
+     "code": "NUM-KNOW6-PV-REVERSE",
+     "short": "CE",
+     "text": "Reads or writes the digits in the reverse order, or swaps two of them"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the place value of 7 in 5078?",
+     "hint": "Which place is the 7 in?",
+     "check": "5078//10 % 10 == 7 and 7*10 == 70",
+     "opts": [
+      [
+       "70",
+       null
+      ],
+      [
+       "7",
+       "NUM-KNOW6-PV-FACE"
+      ],
+      [
+       "700",
+       "NUM-KNOW6-PV-SHIFT"
+      ],
+      [
+       "7000",
+       "NUM-KNOW6-PV-SHIFT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Write 3000 + 400 + 7 in short form.",
+     "hint": "Which place has nothing in it?",
+     "check": "3000 + 400 + 7 == 3407",
+     "opts": [
+      [
+       "347",
+       "NUM-KNOW6-PV-SKIPZERO"
+      ],
+      [
+       "3407",
+       null
+      ],
+      [
+       "30004007",
+       "NUM-KNOW6-PV-JOIN"
+      ],
+      [
+       "3470",
+       "NUM-KNOW6-PV-SHIFT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which is the expanded form of 325?",
+     "hint": "Hundreds, tens and ones.",
+     "check": "325 == 300 + 20 + 5",
+     "opts": [
+      [
+       "3 + 2 + 5",
+       "NUM-KNOW6-PV-FACE"
+      ],
+      [
+       "300 + 20 + 5",
+       null
+      ],
+      [
+       "500 + 20 + 3",
+       "NUM-KNOW6-PV-REVERSE"
+      ],
+      [
+       "30 + 200 + 5",
+       "NUM-KNOW6-PV-REVERSE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which place comes just to the left of the thousands place?",
+     "hint": "Each place is ten times the one on its right.",
+     "opts": [
+      [
+       "Hundreds",
+       "NUM-KNOW6-PV-REVERSE"
+      ],
+      [
+       "Lakhs",
+       "NUM-KNOW6-PV-SHIFT"
+      ],
+      [
+       "Ten thousands",
+       null
+      ],
+      [
+       "Ten lakhs",
+       "NUM-KNOW6-PV-SHIFT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which number has 2 in the ten thousands place, 9 in the thousands place, 5 in the hundreds place, and no tens or ones?",
+     "hint": "Every place must be filled.",
+     "check": "2*10000 + 9*1000 + 5*100 == 29500",
+     "opts": [
+      [
+       "295",
+       "NUM-KNOW6-PV-SKIPZERO"
+      ],
+      [
+       "29500",
+       null
+      ],
+      [
+       "59200",
+       "NUM-KNOW6-PV-REVERSE"
+      ],
+      [
+       "20950",
+       "NUM-KNOW6-PV-SHIFT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the difference between the place values of the first two 5s in 55345?",
+     "hint": "Find what each 5 is worth.",
+     "check": "50000 - 5000 == 45000",
+     "opts": [
+      [
+       "0",
+       "NUM-KNOW6-PV-FACE"
+      ],
+      [
+       "45000",
+       null
+      ],
+      [
+       "4500",
+       "NUM-KNOW6-PV-SHIFT"
+      ],
+      [
+       "450000",
+       "NUM-KNOW6-PV-SHIFT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Write 30000 + 500 + 20 + 5 in short form.",
+     "hint": "Is there any thousands part?",
+     "check": "30000 + 500 + 20 + 5 == 30525",
+     "opts": [
+      [
+       "30525",
+       null
+      ],
+      [
+       "3525",
+       "NUM-KNOW6-PV-SKIPZERO"
+      ],
+      [
+       "30000500205",
+       "NUM-KNOW6-PV-JOIN"
+      ],
+      [
+       "35025",
+       "NUM-KNOW6-PV-SHIFT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In which number is the digit 4 worth 400?",
+     "hint": "Look for 4 in the hundreds place.",
+     "check": "71402//100 % 10 == 4 and 34075//100 % 10 != 4 and 25040//100 % 10 != 4 and 14025//100 % 10 != 4",
+     "opts": [
+      [
+       "34075",
+       "NUM-KNOW6-PV-SHIFT"
+      ],
+      [
+       "71402",
+       null
+      ],
+      [
+       "25040",
+       "NUM-KNOW6-PV-SHIFT"
+      ],
+      [
+       "25104",
+       "NUM-KNOW6-PV-SHIFT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In 22222, how many times the value of the 2 in the tens place is the value of the 2 in the thousands place?",
+     "hint": "Write the two values and divide.",
+     "check": "2000 // 20 == 100",
+     "opts": [
+      [
+       "1 time, as both are 2",
+       "NUM-KNOW6-PV-FACE"
+      ],
+      [
+       "10 times",
+       "NUM-KNOW6-PV-SHIFT"
+      ],
+      [
+       "100 times",
+       null
+      ],
+      [
+       "1000 times",
+       "NUM-KNOW6-PV-SHIFT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A three-digit number is 300 more after one of its digits is changed from 2 to 5. Which digit was changed?",
+     "hint": "What is each place worth if the digit goes up by 3?",
+     "check": "(5 - 2)*100 == 300 and (5 - 2)*10 == 30 and (5 - 2) == 3",
+     "opts": [
+      [
+       "The hundreds digit",
+       null
+      ],
+      [
+       "The ones digit",
+       "NUM-KNOW6-PV-SHIFT"
+      ],
+      [
+       "Any of the digits, as 5 - 2 is 3 everywhere",
+       "NUM-KNOW6-PV-FACE"
+      ],
+      [
+       "The tens digit",
+       "NUM-KNOW6-PV-SHIFT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Sita writes 20050 as 2 × 1000 + 5 × 10. What is her mistake?",
+     "hint": "Read the place of the 2 again.",
+     "check": "20050 == 2*10000 + 5*10 and 2*1000 + 5*10 == 2050",
+     "opts": [
+      [
+       "The 5 is in the hundreds place",
+       "NUM-KNOW6-PV-SHIFT"
+      ],
+      [
+       "The 5 is in the ones place",
+       "NUM-KNOW6-PV-SHIFT"
+      ],
+      [
+       "She should write 2 + 5, as only these digits count",
+       "NUM-KNOW6-PV-FACE"
+      ],
+      [
+       "The 2 is in the ten thousands place",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "I am a four-digit number. My thousands digit is 4, my ones digit is twice my tens digit, my tens digit is 3, and I have no hundreds. What am I?",
+     "hint": "Fill the four places one at a time.",
+     "check": "4*1000 + 0*100 + 3*10 + 6 == 4036",
+     "opts": [
+      [
+       "4036",
+       null
+      ],
+      [
+       "436",
+       "NUM-KNOW6-PV-SKIPZERO"
+      ],
+      [
+       "4063",
+       "NUM-KNOW6-PV-REVERSE"
+      ],
+      [
+       "4306",
+       "NUM-KNOW6-PV-SHIFT"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

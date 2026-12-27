@@ -1,0 +1,1340 @@
+{
+ "class": 6,
+ "subject": "Mathematics",
+ "chapter_no": 7,
+ "chapter_name": "Fractions and Decimals",
+ "source": "SCERT Telangana, Mathematics Class VI, English medium, 2025-26 edition, Chapter 7 Fractions and Decimals, pp. 85-94 (sections 7.1 to 7.8, Exercises 7.1 and 7.2), questions 1 to 6 of Exercise 7.3 on pp. 97-98 and the summary on p. 106",
+ "block": "A - what a fraction is, number line, equivalent and like fractions, comparing",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "7.1",
+   "seq": 1,
+   "facts_from": "pp. 85-88, 90",
+   "name": "What a fraction is: proper, improper and mixed",
+   "mistakes": [
+    {
+     "code": "NUM-FRAC6-FRA-FLIP",
+     "short": "NOT",
+     "text": "Swaps the two numbers of a fraction: puts the number of all equal parts on top and the parts taken below, instead of parts taken over all equal parts"
+    },
+    {
+     "code": "NUM-FRAC6-FRA-LEFT",
+     "short": "CON",
+     "text": "Compares the parts taken with the parts left over, or gives the parts left over, instead of comparing the parts taken with all the parts"
+    },
+    {
+     "code": "NUM-FRAC6-FRA-UNEQ",
+     "short": "CON",
+     "text": "Counts the pieces without checking that they are all equal in size, instead of using only equal parts"
+    },
+    {
+     "code": "NUM-FRAC6-FRA-KIND",
+     "short": "CON",
+     "text": "Mixes up proper, improper and mixed fractions, for example calls 7/4 proper or thinks an improper fraction is less than 1, instead of checking whether the numerator is less than the denominator"
+    },
+    {
+     "code": "NUM-FRAC6-FRA-CHANGE",
+     "short": "STEP",
+     "text": "Goes wrong when changing between mixed and improper fractions: swaps quotient and remainder, adds the whole number to the numerator, or leaves out a step, instead of whole number times denominator plus numerator"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In the fraction 5/12, what does the 12 stand for?",
+     "hint": "It is the denominator.",
+     "opts": [
+      [
+       "The number of equal parts in the whole",
+       null
+      ],
+      [
+       "The number of parts taken from the whole",
+       "NUM-FRAC6-FRA-FLIP"
+      ],
+      [
+       "The number of pieces in the whole, equal or not",
+       "NUM-FRAC6-FRA-UNEQ"
+      ],
+      [
+       "The number of parts left over in the whole",
+       "NUM-FRAC6-FRA-LEFT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A roti is cut into 8 equal pieces. Ravi eats 3 of them. What fraction of the roti does he eat?",
+     "hint": "How many equal pieces make the whole roti?",
+     "check": "3 + 5 == 8 and 3 < 8",
+     "opts": [
+      [
+       "8/3",
+       "NUM-FRAC6-FRA-FLIP"
+      ],
+      [
+       "3/5",
+       "NUM-FRAC6-FRA-LEFT"
+      ],
+      [
+       "5/8",
+       "NUM-FRAC6-FRA-LEFT"
+      ],
+      [
+       "3/8",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is a proper fraction?",
+     "hint": "A proper fraction is less than 1 whole.",
+     "opts": [
+      [
+       "7/4",
+       "NUM-FRAC6-FRA-KIND"
+      ],
+      [
+       "4/7",
+       null
+      ],
+      [
+       "7/7",
+       "NUM-FRAC6-FRA-KIND"
+      ],
+      [
+       "1 4/7",
+       "NUM-FRAC6-FRA-KIND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Write 7/3 as a mixed fraction.",
+     "hint": "How many full groups of 3 are there in 7?",
+     "check": "divmod(7, 3) == (2, 1) and 2*3 + 1 == 7",
+     "opts": [
+      [
+       "1 2/3",
+       "NUM-FRAC6-FRA-CHANGE"
+      ],
+      [
+       "2 1/7",
+       "NUM-FRAC6-FRA-CHANGE"
+      ],
+      [
+       "2 1/3",
+       null
+      ],
+      [
+       "2 3/1",
+       "NUM-FRAC6-FRA-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Write 3 2/5 as an improper fraction.",
+     "hint": "How many fifths are there in 3 wholes?",
+     "check": "3*5 + 2 == 17",
+     "opts": [
+      [
+       "5/17",
+       "NUM-FRAC6-FRA-FLIP"
+      ],
+      [
+       "15/5",
+       "NUM-FRAC6-FRA-CHANGE"
+      ],
+      [
+       "5/5",
+       "NUM-FRAC6-FRA-CHANGE"
+      ],
+      [
+       "17/5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "A paper strip is cut into 4 pieces. One piece is much bigger than the other three. Sita colours one small piece and says, \"I coloured 1/4 of the strip.\" Is she right?",
+     "hint": "What must be true of the parts of a fraction?",
+     "opts": [
+      [
+       "No, because four pieces over one piece is 4/1",
+       "NUM-FRAC6-FRA-FLIP"
+      ],
+      [
+       "No, because the four pieces are not equal",
+       null
+      ],
+      [
+       "Yes, because she coloured one of four pieces",
+       "NUM-FRAC6-FRA-UNEQ"
+      ],
+      [
+       "No, because it is one piece against three, which is 1/3",
+       "NUM-FRAC6-FRA-LEFT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A basket has 5 mangoes and 4 oranges, and no other fruit. What fraction of the fruits are mangoes?",
+     "hint": "How many fruits are there in all?",
+     "check": "5 + 4 == 9",
+     "opts": [
+      [
+       "5/4",
+       "NUM-FRAC6-FRA-LEFT"
+      ],
+      [
+       "4/9",
+       "NUM-FRAC6-FRA-LEFT"
+      ],
+      [
+       "9/5",
+       "NUM-FRAC6-FRA-FLIP"
+      ],
+      [
+       "5/9",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Three rotis of the same size are each cut into 4 equal parts. Meena's family eats 2 full rotis and 3 parts of the third one. If one roti is one whole, which improper fraction shows what they ate?",
+     "hint": "Count the fourths they ate.",
+     "check": "2*4 + 3 == 11",
+     "opts": [
+      [
+       "4/11",
+       "NUM-FRAC6-FRA-FLIP"
+      ],
+      [
+       "5/4",
+       "NUM-FRAC6-FRA-CHANGE"
+      ],
+      [
+       "11/4",
+       null
+      ],
+      [
+       "11/1",
+       "NUM-FRAC6-FRA-LEFT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which statement about 9/4 is true?",
+     "hint": "How many fourths make one whole?",
+     "check": "9 > 2*4 and 9 < 3*4 and divmod(9, 4) == (2, 1)",
+     "opts": [
+      [
+       "It is equal to 1 2/4",
+       "NUM-FRAC6-FRA-CHANGE"
+      ],
+      [
+       "It is less than 1 whole",
+       "NUM-FRAC6-FRA-KIND"
+      ],
+      [
+       "It has 9 as its denominator",
+       "NUM-FRAC6-FRA-FLIP"
+      ],
+      [
+       "It is more than 2 wholes",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Kiran changes 4 3/5 to an improper fraction. He says, \"4 + 3 = 7, so it is 7/5.\" What should he have done?",
+     "hint": "How many fifths are there in 4 wholes?",
+     "check": "4*5 + 3 == 23",
+     "opts": [
+      [
+       "Nothing, because 7/5 is improper and so it must be right",
+       "NUM-FRAC6-FRA-KIND"
+      ],
+      [
+       "Multiply 4 by 3, to get 12/5",
+       "NUM-FRAC6-FRA-CHANGE"
+      ],
+      [
+       "Multiply 4 by 5 and add 3, to get 23/5",
+       null
+      ],
+      [
+       "Multiply 4 by 5 and stop, to get 20/5",
+       "NUM-FRAC6-FRA-CHANGE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Ramu cuts an apple into two equal halves. He then cuts one of the halves into two equal pieces. What fraction of the whole apple is one of these small pieces?",
+     "hint": "How many such small pieces would make the whole apple?",
+     "check": "2*2 == 4",
+     "opts": [
+      [
+       "1/3",
+       "NUM-FRAC6-FRA-UNEQ"
+      ],
+      [
+       "1/4",
+       null
+      ],
+      [
+       "3/4",
+       "NUM-FRAC6-FRA-LEFT"
+      ],
+      [
+       "4/1",
+       "NUM-FRAC6-FRA-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A mixed fraction has the whole number 4. When it is changed to an improper fraction, it becomes 29/6. What is the numerator of its fraction part?",
+     "hint": "How many sixths are there in 4 wholes?",
+     "check": "29 - 4*6 == 5",
+     "opts": [
+      [
+       "25",
+       "NUM-FRAC6-FRA-CHANGE"
+      ],
+      [
+       "23",
+       "NUM-FRAC6-FRA-CHANGE"
+      ],
+      [
+       "5",
+       null
+      ],
+      [
+       "6",
+       "NUM-FRAC6-FRA-FLIP"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.2",
+   "seq": 2,
+   "facts_from": "pp. 88-89",
+   "name": "Fractions on the number line",
+   "mistakes": [
+    {
+     "code": "NUM-FRAC6-LIN-PARTS",
+     "short": "CON",
+     "text": "Cuts the gap between two whole numbers into the wrong number of parts: uses the numerator, adds both numbers or counts the marks, instead of making as many equal parts as the denominator says"
+    },
+    {
+     "code": "NUM-FRAC6-LIN-START",
+     "short": "CE",
+     "text": "Counts the steps from the wrong place: takes the starting mark as the first step or starts from 1, instead of taking the first step from 0"
+    },
+    {
+     "code": "NUM-FRAC6-LIN-ONLY1",
+     "short": "CON",
+     "text": "Thinks every fraction lies between 0 and 1, or loses the whole-number part, instead of seeing that an improper fraction lies after 1"
+    },
+    {
+     "code": "NUM-FRAC6-LIN-WHOLE",
+     "short": "CON",
+     "text": "Uses the numerator or the denominator as if it were a whole number on the line, for example puts 4/3 between 3 and 4, instead of finding the value of the fraction"
+    },
+    {
+     "code": "NUM-FRAC6-LIN-BIGDEN",
+     "short": "CON",
+     "text": "Thinks a bigger denominator puts the point farther to the right, instead of seeing that more parts mean shorter steps"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Where does 3/5 lie on the number line?",
+     "hint": "Is 3/5 more than 1 or less than 1?",
+     "opts": [
+      [
+       "Between 1 and 2",
+       "NUM-FRAC6-LIN-START"
+      ],
+      [
+       "Exactly on 3",
+       "NUM-FRAC6-LIN-WHOLE"
+      ],
+      [
+       "Between 0 and 1",
+       null
+      ],
+      [
+       "Between 3 and 5",
+       "NUM-FRAC6-LIN-WHOLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "You want to show 2/3 on the number line. Into how many equal parts should you divide the gap between 0 and 1?",
+     "hint": "Which number of the fraction tells the number of equal parts?",
+     "opts": [
+      [
+       "2",
+       "NUM-FRAC6-LIN-PARTS"
+      ],
+      [
+       "4",
+       "NUM-FRAC6-LIN-PARTS"
+      ],
+      [
+       "3",
+       null
+      ],
+      [
+       "5",
+       "NUM-FRAC6-LIN-PARTS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The gap between 0 and 1 is divided into 5 equal parts. Which fraction is at the third mark after 0?",
+     "hint": "Take one step at a time from 0.",
+     "check": "[n for n in range(1, 5)][2] == 3",
+     "opts": [
+      [
+       "2/5",
+       "NUM-FRAC6-LIN-START"
+      ],
+      [
+       "3/4",
+       "NUM-FRAC6-LIN-PARTS"
+      ],
+      [
+       "3/5",
+       null
+      ],
+      [
+       "3/6",
+       "NUM-FRAC6-LIN-PARTS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Between which two whole numbers does 4/3 lie?",
+     "hint": "How many thirds make 1?",
+     "check": "1*3 < 4 < 2*3",
+     "opts": [
+      [
+       "1 and 2",
+       null
+      ],
+      [
+       "0 and 1",
+       "NUM-FRAC6-LIN-ONLY1"
+      ],
+      [
+       "3 and 4",
+       "NUM-FRAC6-LIN-WHOLE"
+      ],
+      [
+       "2 and 3",
+       "NUM-FRAC6-LIN-START"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which statement about 7/5 on the number line is true?",
+     "hint": "How many fifths make one whole?",
+     "opts": [
+      [
+       "It lies before 1, as all fractions do",
+       "NUM-FRAC6-LIN-ONLY1"
+      ],
+      [
+       "It lies before 7/9, as 9 is more than 5",
+       "NUM-FRAC6-LIN-BIGDEN"
+      ],
+      [
+       "It lies between 5 and 7, near 6",
+       "NUM-FRAC6-LIN-WHOLE"
+      ],
+      [
+       "It lies after 1, as 5 fifths make 1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Where on the number line is 9/4?",
+     "hint": "How many wholes can you make from 9 fourths?",
+     "check": "divmod(9, 4) == (2, 1)",
+     "opts": [
+      [
+       "At 1/4 after 2",
+       null
+      ],
+      [
+       "At 1/4 after 9",
+       "NUM-FRAC6-LIN-WHOLE"
+      ],
+      [
+       "At 1/4 after 3",
+       "NUM-FRAC6-LIN-START"
+      ],
+      [
+       "At 1/9 after 2",
+       "NUM-FRAC6-LIN-PARTS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which is farther from 0 on the number line, 1/3 or 1/5, and why?",
+     "hint": "In which case is one step longer?",
+     "check": "1*5 > 1*3",
+     "opts": [
+      [
+       "Neither, because both gaps are cut into 1 part",
+       "NUM-FRAC6-LIN-PARTS"
+      ],
+      [
+       "1/5, because more parts make longer steps",
+       "NUM-FRAC6-LIN-BIGDEN"
+      ],
+      [
+       "1/3, because thirds are longer steps than fifths",
+       null
+      ],
+      [
+       "1/5, because it is at 5 and 1/3 is at 3",
+       "NUM-FRAC6-LIN-WHOLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which of these fractions lies between 2 and 3?",
+     "hint": "Change each one to a mixed fraction if you can.",
+     "check": "2*4 < 11 < 3*4 and not 2*4 < 7 < 3*4 and not 2*3 < 2 < 3*3 and not 2*2 < 3 < 3*2",
+     "opts": [
+      [
+       "7/4",
+       "NUM-FRAC6-LIN-START"
+      ],
+      [
+       "11/4",
+       null
+      ],
+      [
+       "2/3",
+       "NUM-FRAC6-LIN-WHOLE"
+      ],
+      [
+       "3/2",
+       "NUM-FRAC6-LIN-WHOLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "You start at 0 and move along the number line in steps of 1/4. How many steps take you to 2?",
+     "hint": "How many steps take you to 1?",
+     "check": "2*4 == 8",
+     "opts": [
+      [
+       "8",
+       null
+      ],
+      [
+       "9",
+       "NUM-FRAC6-LIN-START"
+      ],
+      [
+       "6",
+       "NUM-FRAC6-LIN-PARTS"
+      ],
+      [
+       "4",
+       "NUM-FRAC6-LIN-START"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The gap between 1 and 2 is divided into 4 equal parts. Which improper fraction is at the third mark after 1?",
+     "hint": "First write how many fourths there are in 1.",
+     "check": "1*4 + 3 == 7",
+     "opts": [
+      [
+       "6/4",
+       "NUM-FRAC6-LIN-START"
+      ],
+      [
+       "3/4",
+       "NUM-FRAC6-LIN-ONLY1"
+      ],
+      [
+       "7/4",
+       null
+      ],
+      [
+       "8/5",
+       "NUM-FRAC6-LIN-PARTS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Lata says, \"7/3 cannot be shown on a number line, because it is more than 1.\" What is the best reply?",
+     "hint": "Write 7/3 as a mixed fraction.",
+     "check": "divmod(7, 3) == (2, 1)",
+     "opts": [
+      [
+       "It can be shown, at 1/3 after 3",
+       "NUM-FRAC6-LIN-START"
+      ],
+      [
+       "It can be shown, at 1/3 after 2",
+       null
+      ],
+      [
+       "She is right, as fractions stop at 1",
+       "NUM-FRAC6-LIN-ONLY1"
+      ],
+      [
+       "It can be shown, between 3 and 7",
+       "NUM-FRAC6-LIN-WHOLE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A toy frog starts at 0 and jumps 1/5 each time along the number line. Where is it after 8 jumps?",
+     "hint": "How many jumps take it to 1?",
+     "check": "8*1 - 5 == 3",
+     "opts": [
+      [
+       "At 3/8 after 1",
+       "NUM-FRAC6-LIN-PARTS"
+      ],
+      [
+       "At 2/5 after 1",
+       "NUM-FRAC6-LIN-START"
+      ],
+      [
+       "Between 0 and 1, as each jump is less than 1",
+       "NUM-FRAC6-LIN-ONLY1"
+      ],
+      [
+       "At 3/5 after 1",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.3",
+   "seq": 3,
+   "facts_from": "pp. 90-91, 106",
+   "name": "Equivalent fractions and standard form",
+   "mistakes": [
+    {
+     "code": "NUM-FRAC6-EQV-ADD",
+     "short": "CON",
+     "text": "Adds the same number to, or takes it away from, the numerator and the denominator, or judges by the difference between them, instead of multiplying or dividing both by the same number"
+    },
+    {
+     "code": "NUM-FRAC6-EQV-ONE",
+     "short": "STEP",
+     "text": "Changes or looks at only one of the two numbers and leaves the other as it was, instead of treating both alike"
+    },
+    {
+     "code": "NUM-FRAC6-EQV-HALT",
+     "short": "STEP",
+     "text": "Stops reducing too early: divides once by a common factor and does not check that another common factor is left"
+    },
+    {
+     "code": "NUM-FRAC6-EQV-BIG",
+     "short": "CON",
+     "text": "Thinks a fraction written with bigger numbers is a bigger fraction, instead of seeing that 3/6 and 1/2 are the same amount"
+    },
+    {
+     "code": "NUM-FRAC6-EQV-LOOK",
+     "short": "CON",
+     "text": "Decides that a fraction is in standard form from its look (an odd number, a numerator of 1, or proper), instead of checking for common factors"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which fraction is equivalent to 1/3?",
+     "hint": "Multiply both numbers by the same number.",
+     "check": "1*12 == 3*4 and 3*3 != 5*1 and 4*3 != 3*1 and 1*3 != 6*1",
+     "opts": [
+      [
+       "3/5",
+       "NUM-FRAC6-EQV-ADD"
+      ],
+      [
+       "4/12",
+       null
+      ],
+      [
+       "4/3",
+       "NUM-FRAC6-EQV-ONE"
+      ],
+      [
+       "1/6",
+       "NUM-FRAC6-EQV-ONE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which number makes 3/5 and __/20 equivalent?",
+     "hint": "What was 5 multiplied by to get 20?",
+     "check": "3*(20//5) == 12 and 3*20 == 5*12",
+     "opts": [
+      [
+       "3",
+       "NUM-FRAC6-EQV-ONE"
+      ],
+      [
+       "18",
+       "NUM-FRAC6-EQV-ADD"
+      ],
+      [
+       "23",
+       "NUM-FRAC6-EQV-ADD"
+      ],
+      [
+       "12",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "When is a fraction in its standard form?",
+     "hint": "Think of what can still be divided out.",
+     "opts": [
+      [
+       "When top and bottom have both been divided by 2 once",
+       "NUM-FRAC6-EQV-HALT"
+      ],
+      [
+       "When top and bottom have no common factor except 1",
+       null
+      ],
+      [
+       "When the numerator or the denominator is an odd number",
+       "NUM-FRAC6-EQV-LOOK"
+      ],
+      [
+       "When the numerator is less than the denominator",
+       "NUM-FRAC6-EQV-LOOK"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the standard form of 15/90?",
+     "hint": "Look for the biggest number that divides both.",
+     "check": "gcd(15, 90) == 15 and 15//15 == 1 and 90//15 == 6",
+     "opts": [
+      [
+       "1/6",
+       null
+      ],
+      [
+       "3/18",
+       "NUM-FRAC6-EQV-HALT"
+      ],
+      [
+       "5/30",
+       "NUM-FRAC6-EQV-HALT"
+      ],
+      [
+       "1/90",
+       "NUM-FRAC6-EQV-ONE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Two cakes are the same size. Asha eats 1/2 of one cake and Bindu eats 3/6 of the other. Who eats more?",
+     "hint": "What happens to 1/2 when both numbers are multiplied by 3?",
+     "opts": [
+      [
+       "They eat the same, as 1/2 and 3/6 are equivalent",
+       null
+      ],
+      [
+       "Asha, because 1/2 is 1 part short and 3/6 is 3 parts short",
+       "NUM-FRAC6-EQV-ADD"
+      ],
+      [
+       "Asha, because halves are bigger than sixths",
+       "NUM-FRAC6-EQV-ONE"
+      ],
+      [
+       "Bindu, because 3 and 6 are bigger numbers",
+       "NUM-FRAC6-EQV-BIG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Change 36/48 into its standard form.",
+     "hint": "After dividing, check again for a common factor.",
+     "check": "gcd(36, 48) == 12 and (36//12, 48//12) == (3, 4)",
+     "opts": [
+      [
+       "9/12",
+       "NUM-FRAC6-EQV-HALT"
+      ],
+      [
+       "18/24",
+       "NUM-FRAC6-EQV-HALT"
+      ],
+      [
+       "24/36",
+       "NUM-FRAC6-EQV-ADD"
+      ],
+      [
+       "3/4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which of these fractions is already in standard form?",
+     "hint": "Try dividing both numbers by 3, by 7 and by 11.",
+     "check": "gcd(8, 15) == 1 and gcd(7, 28) == 7 and gcd(9, 15) == 3 and gcd(11, 33) == 11",
+     "opts": [
+      [
+       "7/28",
+       "NUM-FRAC6-EQV-LOOK"
+      ],
+      [
+       "9/15",
+       "NUM-FRAC6-EQV-LOOK"
+      ],
+      [
+       "8/15",
+       null
+      ],
+      [
+       "11/33",
+       "NUM-FRAC6-EQV-LOOK"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Meena wants a fraction equivalent to 2/7. She adds 3 to both numbers and gets 5/10. What is wrong?",
+     "hint": "Is 5/10 the same amount as 2/7?",
+     "opts": [
+      [
+       "Every fraction with bigger numbers is more than 2/7",
+       "NUM-FRAC6-EQV-BIG"
+      ],
+      [
+       "She should multiply both numbers, not add to them",
+       null
+      ],
+      [
+       "She should change only the denominator, not both",
+       "NUM-FRAC6-EQV-ONE"
+      ],
+      [
+       "Nothing, because she did the same to both numbers",
+       "NUM-FRAC6-EQV-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A chocolate bar has 12 equal squares. Ravi eats 1/4 of the bar. How many squares does he eat?",
+     "hint": "Write 1/4 as a fraction with denominator 12.",
+     "check": "12*1//4 == 3 and 1*12 == 4*3",
+     "opts": [
+      [
+       "1",
+       "NUM-FRAC6-EQV-ONE"
+      ],
+      [
+       "4",
+       "NUM-FRAC6-EQV-ONE"
+      ],
+      [
+       "3",
+       null
+      ],
+      [
+       "9",
+       "NUM-FRAC6-EQV-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Anil divides both numbers of 24/60 by 4 and gets 6/15. He says, \"15 is odd, so this is the standard form.\" What is the best reply?",
+     "hint": "Does any number other than 2 divide both?",
+     "check": "(24//4, 60//4) == (6, 15) and gcd(6, 15) == 3",
+     "opts": [
+      [
+       "He is wrong, because 3 divides both 6 and 15",
+       null
+      ],
+      [
+       "He is right, because he has divided both numbers once",
+       "NUM-FRAC6-EQV-HALT"
+      ],
+      [
+       "He is wrong, because 6 alone can still be halved to 3",
+       "NUM-FRAC6-EQV-ONE"
+      ],
+      [
+       "He is right, because 15 cannot be halved",
+       "NUM-FRAC6-EQV-LOOK"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Which fraction with denominator 9 is equivalent to 4/6?",
+     "hint": "First find the standard form of 4/6.",
+     "check": "4*9 == 6*6 and 9 % 6 != 0",
+     "opts": [
+      [
+       "7/9",
+       "NUM-FRAC6-EQV-ADD"
+      ],
+      [
+       "4/9",
+       "NUM-FRAC6-EQV-ONE"
+      ],
+      [
+       "2/9",
+       "NUM-FRAC6-EQV-ONE"
+      ],
+      [
+       "6/9",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A fraction is equivalent to 3/4. Its numerator and denominator add up to 35. Which fraction is it?",
+     "hint": "What do 3 and 4 add up to?",
+     "check": "15*4 == 20*3 and 15 + 20 == 35 and 17 + 18 == 35 and 3 + 32 == 35 and 31 + 4 == 35 and 17*4 != 18*3",
+     "opts": [
+      [
+       "15/20",
+       null
+      ],
+      [
+       "17/18",
+       "NUM-FRAC6-EQV-ADD"
+      ],
+      [
+       "3/32",
+       "NUM-FRAC6-EQV-ONE"
+      ],
+      [
+       "31/4",
+       "NUM-FRAC6-EQV-ONE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.4",
+   "seq": 4,
+   "facts_from": "pp. 91-94, 97-98",
+   "name": "Like and unlike fractions; comparing and ordering",
+   "mistakes": [
+    {
+     "code": "NUM-FRAC6-CMP-TOPS",
+     "short": "CON",
+     "text": "Compares only the numerators when the denominators are different, instead of changing to like fractions first"
+    },
+    {
+     "code": "NUM-FRAC6-CMP-BIGDEN",
+     "short": "CON",
+     "text": "Judges by the denominators alone, or thinks a bigger denominator makes a bigger fraction, instead of seeing that more equal parts mean smaller parts"
+    },
+    {
+     "code": "NUM-FRAC6-CMP-LIKE",
+     "short": "CON",
+     "text": "Mixes up like and unlike fractions: calls fractions like because the numerators match, the values are equal or the numbers make a pattern, or thinks unlike fractions can never be compared, instead of looking for the same denominator"
+    },
+    {
+     "code": "NUM-FRAC6-CMP-KEEP",
+     "short": "STEP",
+     "text": "Writes a common denominator but keeps the old numerators, for example changes 2/5 to 2/100, instead of multiplying the numerator too"
+    },
+    {
+     "code": "NUM-FRAC6-CMP-SIGN",
+     "short": "NOT",
+     "text": "Reads the signs < and > or the words ascending and descending, most and least, the wrong way round"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In which group are all the fractions like fractions?",
+     "hint": "Which number must be the same in like fractions?",
+     "opts": [
+      [
+       "1/9, 2/9, 4/9",
+       null
+      ],
+      [
+       "2/3, 2/5, 2/7",
+       "NUM-FRAC6-CMP-LIKE"
+      ],
+      [
+       "1/2, 2/4, 3/6",
+       "NUM-FRAC6-CMP-LIKE"
+      ],
+      [
+       "5/6, 6/7, 7/8",
+       "NUM-FRAC6-CMP-LIKE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which sign goes between 3/8 and 5/8, and why?",
+     "hint": "The parts are of the same size. How many are there of each?",
+     "check": "3*8 < 5*8",
+     "opts": [
+      [
+       "=, because both denominators are 8",
+       "NUM-FRAC6-CMP-BIGDEN"
+      ],
+      [
+       "No sign, because the numerators are different",
+       "NUM-FRAC6-CMP-LIKE"
+      ],
+      [
+       ">, because 3 parts are fewer than 5 parts",
+       "NUM-FRAC6-CMP-SIGN"
+      ],
+      [
+       "<, because 3 parts are fewer than 5 parts",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which is greater, 1/4 or 1/7, and why?",
+     "hint": "Would you get more if a cake is shared by 4 or by 7?",
+     "check": "1*7 > 1*4",
+     "opts": [
+      [
+       "1/7, because 7 is more than 4",
+       "NUM-FRAC6-CMP-BIGDEN"
+      ],
+      [
+       "1/4, because fourths are bigger than sevenths",
+       null
+      ],
+      [
+       "1/7, because 1/4 > 1/7",
+       "NUM-FRAC6-CMP-SIGN"
+      ],
+      [
+       "Neither, because both numerators are 1",
+       "NUM-FRAC6-CMP-TOPS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "These fractions are in ascending order: 2/5, 3/5, __, 16/5. Which fraction can fill the blank?",
+     "hint": "It must be more than 3/5 and less than 16/5.",
+     "check": "3*5 < 7*5 < 16*5 and not (3*2 < 10*5 and 10*5 < 16*2) and not 3*25 < 7*5 and not 3*9 < 3*5",
+     "opts": [
+      [
+       "10/2",
+       "NUM-FRAC6-CMP-TOPS"
+      ],
+      [
+       "7/5",
+       null
+      ],
+      [
+       "7/25",
+       "NUM-FRAC6-CMP-TOPS"
+      ],
+      [
+       "3/9",
+       "NUM-FRAC6-CMP-BIGDEN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "You want to compare 2/3 and 3/5. Which is the correct way?",
+     "hint": "The parts must be of the same size before you count them.",
+     "opts": [
+      [
+       "Change them to 10/15 and 9/15, and compare",
+       null
+      ],
+      [
+       "Change them to 2/15 and 3/15, and compare",
+       "NUM-FRAC6-CMP-KEEP"
+      ],
+      [
+       "Compare only the denominators, 3 and 5",
+       "NUM-FRAC6-CMP-BIGDEN"
+      ],
+      [
+       "Compare only the numerators, 2 and 3",
+       "NUM-FRAC6-CMP-TOPS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which is the greatest: 2/3, 5/9 or 3/10?",
+     "hint": "Think of a denominator that works for all three.",
+     "check": "2*9 > 5*3 and 2*10 > 3*3",
+     "opts": [
+      [
+       "3/10",
+       "NUM-FRAC6-CMP-BIGDEN"
+      ],
+      [
+       "2/3",
+       null
+      ],
+      [
+       "They cannot be compared, as they are unlike",
+       "NUM-FRAC6-CMP-LIKE"
+      ],
+      [
+       "5/9",
+       "NUM-FRAC6-CMP-TOPS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which list is in ascending order?",
+     "hint": "Use the denominator 24.",
+     "check": "3*3 < 12*1 < 8*2 < 4*5 and 24//8 == 3 and 24//2 == 12 and 24//3 == 8 and 24//6 == 4",
+     "opts": [
+      [
+       "1/2, 2/3, 3/8, 5/6",
+       "NUM-FRAC6-CMP-TOPS"
+      ],
+      [
+       "1/2, 2/3, 5/6, 3/8",
+       "NUM-FRAC6-CMP-BIGDEN"
+      ],
+      [
+       "5/6, 2/3, 1/2, 3/8",
+       "NUM-FRAC6-CMP-SIGN"
+      ],
+      [
+       "3/8, 1/2, 2/3, 5/6",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which statement about 2/4 and 6/12 is true?",
+     "hint": "Check the value and the denominators.",
+     "check": "2*12 == 4*6 and 4 != 12",
+     "opts": [
+      [
+       "They are equivalent, but they are unlike fractions",
+       null
+      ],
+      [
+       "They are like fractions, because they are equal",
+       "NUM-FRAC6-CMP-LIKE"
+      ],
+      [
+       "6/12 is greater, because 12 is more than 4",
+       "NUM-FRAC6-CMP-BIGDEN"
+      ],
+      [
+       "6/12 is greater, because 6 is more than 2",
+       "NUM-FRAC6-CMP-TOPS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Varshith read 25 pages of a storybook of 100 pages. Lalitha read 2/5 of the same storybook. Who read less, and why?",
+     "hint": "Write both as fractions with denominator 100.",
+     "check": "2*100//5 == 40 and 25 < 40",
+     "opts": [
+      [
+       "Lalitha, because 2 is less than 25",
+       "NUM-FRAC6-CMP-TOPS"
+      ],
+      [
+       "Lalitha, because 25/100 < 40/100",
+       "NUM-FRAC6-CMP-SIGN"
+      ],
+      [
+       "Varshith, because 25/100 is less than 40/100",
+       null
+      ],
+      [
+       "Lalitha, because 2/100 is less than 25/100",
+       "NUM-FRAC6-CMP-KEEP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ritu compares 3/11 and 7/9. She changes them to 3/99 and 7/99, and says 7/9 is greater. What is the best comment?",
+     "hint": "What must happen to 3 when 11 becomes 99?",
+     "check": "3*9 == 27 and 7*11 == 77 and 77 > 27",
+     "opts": [
+      [
+       "Her answer is right, and so is each step of her work",
+       "NUM-FRAC6-CMP-KEEP"
+      ],
+      [
+       "Her answer is wrong, because 27/99 > 77/99",
+       "NUM-FRAC6-CMP-SIGN"
+      ],
+      [
+       "Her answer is wrong, because 11 is more than 9",
+       "NUM-FRAC6-CMP-BIGDEN"
+      ],
+      [
+       "Her answer is right, but it should be 27/99 and 77/99",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Four friends have dosas of the same size. Asha eats 3/8 of hers, Bindu eats 2/5, Charan eats 3/4 and Divya eats 5/6. Who has the most dosa left?",
+     "hint": "The one with the most left has eaten the least.",
+     "check": "3*5 < 2*8 and 3*4 < 3*8 and 3*6 < 5*8",
+     "opts": [
+      [
+       "Charan",
+       "NUM-FRAC6-CMP-BIGDEN"
+      ],
+      [
+       "Asha",
+       null
+      ],
+      [
+       "Divya",
+       "NUM-FRAC6-CMP-SIGN"
+      ],
+      [
+       "Bindu",
+       "NUM-FRAC6-CMP-TOPS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Which whole numbers can go in the box to make 1/6 < 1/[ ] < 1/3 true?",
+     "hint": "As the denominator grows, what happens to the size of the part?",
+     "check": "[n for n in range(1, 50) if n < 6 and n > 3] == [4, 5]",
+     "opts": [
+      [
+       "4 or 5",
+       null
+      ],
+      [
+       "None, because all the numerators are 1",
+       "NUM-FRAC6-CMP-TOPS"
+      ],
+      [
+       "1 or 2",
+       "NUM-FRAC6-CMP-BIGDEN"
+      ],
+      [
+       "None, because 1/6 is more than 1/3",
+       "NUM-FRAC6-CMP-BIGDEN"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

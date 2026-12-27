@@ -1,0 +1,1672 @@
+{
+ "class": 6,
+ "subject": "Mathematics",
+ "chapter_no": 3,
+ "chapter_name": "Playing with Numbers",
+ "source": "SCERT Telangana, Mathematics Class VI, English medium, 2025-26 edition, Chapter 3 Playing with Numbers, pp. 29-38 (sections 3.1 to 3.5, Exercises 3.1, 3.2 and 3.3) and the summary on pp. 47-48",
+ "block": "A - tests for 2, 3, 5, 6, 9 and 10, factors, primes and prime factorisation",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "3.1",
+   "seq": 1,
+   "facts_from": "pp. 30-32, 48",
+   "name": "Divisibility by 2, 5 and 10",
+   "mistakes": [
+    {
+     "code": "NUM-PLAY6-LAST-ANY",
+     "short": "CON",
+     "text": "Looks at the first digit or at any digit of the number instead of only the digit in the ones place"
+    },
+    {
+     "code": "NUM-PLAY6-LAST-ZERO",
+     "short": "CON",
+     "text": "Forgets that 0 in the ones place also counts: thinks a number divisible by 2 must end in 2, 4, 6 or 8, or one divisible by 5 must end in 5, instead of allowing 0 too"
+    },
+    {
+     "code": "NUM-PLAY6-LAST-MIX",
+     "short": "CON",
+     "text": "Mixes up the tests of 2, 5 and 10 with one another, for example takes a number ending in 5 as divisible by 10, instead of keeping 0 alone for 10"
+    },
+    {
+     "code": "NUM-PLAY6-LAST-SUM",
+     "short": "CON",
+     "text": "Adds the digits to test for 2, 5 or 10, as is done for 3 and 9, instead of looking at the ones digit"
+    },
+    {
+     "code": "NUM-PLAY6-LAST-REM",
+     "short": "STEP",
+     "text": "Gives the wrong number at the end of a \"how much more\" or \"how much is left\" question: the remainder instead of what is still needed, what is needed instead of the remainder, or the new number itself"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these numbers is divisible by 2?",
+     "hint": "Look at one digit only. Which one?",
+     "check": "9534 % 2 == 0 and 4621 % 2 == 1 and 8463 % 2 == 1 and 9531 % 2 == 1 and (9+5+3+1) % 2 == 0",
+     "opts": [
+      [
+       "4621",
+       "NUM-PLAY6-LAST-ANY"
+      ],
+      [
+       "8463",
+       "NUM-PLAY6-LAST-ANY"
+      ],
+      [
+       "9531",
+       "NUM-PLAY6-LAST-SUM"
+      ],
+      [
+       "9534",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which rule finds all the numbers divisible by 5, and no others?",
+     "hint": "Think of 5, 10, 15, 20, 25 and so on.",
+     "opts": [
+      [
+       "One of the digits must be 0 or 5",
+       "NUM-PLAY6-LAST-ANY"
+      ],
+      [
+       "The ones digit must be 5",
+       "NUM-PLAY6-LAST-ZERO"
+      ],
+      [
+       "The ones digit must be 0 or 5",
+       null
+      ],
+      [
+       "The sum of the digits must be 5 or 10",
+       "NUM-PLAY6-LAST-SUM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What can we say about 70985?",
+     "hint": "Look at its ones digit. Is that enough for 5? Is it enough for 10?",
+     "check": "70985 % 5 == 0 and 70985 % 10 != 0 and 7+0+9+8+5 == 29",
+     "opts": [
+      [
+       "It is not divisible by 5, as its digits add up to 29",
+       "NUM-PLAY6-LAST-SUM"
+      ],
+      [
+       "It is divisible by both 5 and 10, as it ends in 5",
+       "NUM-PLAY6-LAST-MIX"
+      ],
+      [
+       "It is divisible by 10, as there is a 0 in it",
+       "NUM-PLAY6-LAST-ANY"
+      ],
+      [
+       "It is divisible by 5 but not by 10, as it ends in 5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which digits can be in the ones place of a number that is divisible by 2?",
+     "hint": "Think of 2, 4, 6, 8, 10, 12 and so on.",
+     "opts": [
+      [
+       "0, 2, 4, 6 or 8",
+       null
+      ],
+      [
+       "Only 0 or 5",
+       "NUM-PLAY6-LAST-MIX"
+      ],
+      [
+       "Any digit, if the first digit is even",
+       "NUM-PLAY6-LAST-ANY"
+      ],
+      [
+       "Only 2, 4, 6 or 8",
+       "NUM-PLAY6-LAST-ZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these numbers is divisible by 10?",
+     "hint": "What do 10, 20, 30 and 40 have in common?",
+     "check": "1240 % 10 == 0 and 1245 % 10 != 0 and 1034 % 10 != 0 and 1234 % 10 != 0 and 1+2+3+4 == 10",
+     "opts": [
+      [
+       "1245",
+       "NUM-PLAY6-LAST-MIX"
+      ],
+      [
+       "1034",
+       "NUM-PLAY6-LAST-ANY"
+      ],
+      [
+       "1240",
+       null
+      ],
+      [
+       "1234",
+       "NUM-PLAY6-LAST-SUM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the smallest number that must be added to 132 to make it divisible by 5?",
+     "hint": "Which number after 132 ends in 0 or 5?",
+     "check": "min(n for n in range(20) if (132 + n) % 5 == 0) == 3",
+     "opts": [
+      [
+       "2",
+       "NUM-PLAY6-LAST-REM"
+      ],
+      [
+       "8",
+       "NUM-PLAY6-LAST-MIX"
+      ],
+      [
+       "3",
+       null
+      ],
+      [
+       "135",
+       "NUM-PLAY6-LAST-REM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the smallest number that must be subtracted from 347 to make it divisible by 10?",
+     "hint": "Go down from 347 to a number that ends in 0.",
+     "check": "min(n for n in range(20) if (347 - n) % 10 == 0) == 7",
+     "opts": [
+      [
+       "3",
+       "NUM-PLAY6-LAST-REM"
+      ],
+      [
+       "2",
+       "NUM-PLAY6-LAST-MIX"
+      ],
+      [
+       "340",
+       "NUM-PLAY6-LAST-REM"
+      ],
+      [
+       "7",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The ones digit of the number 63_ is missing. The number is divisible by both 2 and 5. Which digit is missing?",
+     "hint": "Which digit is on the list for 2 and also on the list for 5?",
+     "check": "[d for d in range(10) if (630 + d) % 2 == 0 and (630 + d) % 5 == 0] == [0]",
+     "opts": [
+      [
+       "5",
+       "NUM-PLAY6-LAST-MIX"
+      ],
+      [
+       "1",
+       "NUM-PLAY6-LAST-SUM"
+      ],
+      [
+       "No digit fits",
+       "NUM-PLAY6-LAST-ZERO"
+      ],
+      [
+       "0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "372 is the same as 370 + 2. Why is it enough to look at the 2 to know that 372 is divisible by 2?",
+     "hint": "What kind of number is 370?",
+     "opts": [
+      [
+       "Because the first digit, 3, is odd and so it does not count",
+       "NUM-PLAY6-LAST-ANY"
+      ],
+      [
+       "Because 370 ends in 0, and only numbers ending in 0 are divisible by 2",
+       "NUM-PLAY6-LAST-MIX"
+      ],
+      [
+       "Because 370 is made of tens, and every ten is divisible by 2",
+       null
+      ],
+      [
+       "Because 3 + 7 is 10, and 10 is divisible by 2",
+       "NUM-PLAY6-LAST-SUM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi says, \"Every number divisible by 5 is also divisible by 10.\" Which number shows that he is wrong?",
+     "hint": "You need a number that passes one test and fails the other.",
+     "check": "45 % 5 == 0 and 45 % 10 != 0 and 52 % 5 != 0 and 32 % 5 != 0",
+     "opts": [
+      [
+       "None, as Ravi is right",
+       "NUM-PLAY6-LAST-MIX"
+      ],
+      [
+       "32, as 3 + 2 is 5",
+       "NUM-PLAY6-LAST-SUM"
+      ],
+      [
+       "52, as it begins with 5",
+       "NUM-PLAY6-LAST-ANY"
+      ],
+      [
+       "45",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Three-digit numbers are made with the digits 0, 2 and 5, using each digit once. How many of them are divisible by 5?",
+     "hint": "List them all first. A three-digit number cannot begin with 0.",
+     "check": "len([n for n in (205, 250, 502, 520) if n % 5 == 0]) == 3",
+     "opts": [
+      [
+       "1",
+       "NUM-PLAY6-LAST-ZERO"
+      ],
+      [
+       "2",
+       "NUM-PLAY6-LAST-MIX"
+      ],
+      [
+       "3",
+       null
+      ],
+      [
+       "4",
+       "NUM-PLAY6-LAST-ANY"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Sita packs her marbles in fives and none are left. She packs the same marbles in twos and 1 is left. What is the ones digit of the number of marbles?",
+     "hint": "Which digits are allowed by the fives? Which of them is not allowed by the twos?",
+     "check": "[d for d in range(10) if d % 5 == 0 and d % 2 == 1] == [5]",
+     "opts": [
+      [
+       "It must be 1",
+       "NUM-PLAY6-LAST-REM"
+      ],
+      [
+       "It must be 5",
+       null
+      ],
+      [
+       "It can be any digit, if the digits add up to 5",
+       "NUM-PLAY6-LAST-SUM"
+      ],
+      [
+       "It can be 0 or 5",
+       "NUM-PLAY6-LAST-MIX"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "3.2",
+   "seq": 2,
+   "facts_from": "pp. 30-32, 48",
+   "name": "Divisibility by 3, 6 and 9",
+   "mistakes": [
+    {
+     "code": "NUM-PLAY6-DSUM-LAST",
+     "short": "CON",
+     "text": "Looks for a 3, 6 or 9 in the number, mostly in the ones place, instead of adding all the digits"
+    },
+    {
+     "code": "NUM-PLAY6-DSUM-NINE",
+     "short": "CON",
+     "text": "Mixes up how 3 and 9 are related: takes every number divisible by 3 as divisible by 9, or thinks a number divisible by 9 may not be divisible by 3, instead of the other way round"
+    },
+    {
+     "code": "NUM-PLAY6-DSUM-ONE6",
+     "short": "CON",
+     "text": "Checks only one part of the test for 6, only for 2 or only for 3, instead of both"
+    },
+    {
+     "code": "NUM-PLAY6-DSUM-ADD",
+     "short": "CE",
+     "text": "Gets the sum of the digits wrong or leaves out a digit, instead of adding every digit correctly"
+    },
+    {
+     "code": "NUM-PLAY6-DSUM-BLANK",
+     "short": "STEP",
+     "text": "Goes wrong at the last step of a missing digit question: gives the first digit that fits when the greatest is wanted, or the extra part of the sum instead of what is still needed"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these numbers is divisible by 3?",
+     "hint": "Add all the digits of each number.",
+     "check": "4215 % 3 == 0 and 4213 % 3 != 0 and 5026 % 3 != 0 and 6335 % 3 != 0 and (6+3+3) % 3 == 0",
+     "opts": [
+      [
+       "4215",
+       null
+      ],
+      [
+       "4213",
+       "NUM-PLAY6-DSUM-LAST"
+      ],
+      [
+       "5026",
+       "NUM-PLAY6-DSUM-LAST"
+      ],
+      [
+       "6335",
+       "NUM-PLAY6-DSUM-LAST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "How do we test whether a number is divisible by 9 without dividing?",
+     "hint": "Try your rule on 81 and on 12.",
+     "opts": [
+      [
+       "See if the sum of all its digits is divisible by 9",
+       null
+      ],
+      [
+       "See if the digit in its ones place is 9",
+       "NUM-PLAY6-DSUM-LAST"
+      ],
+      [
+       "See if the sum of all its digits is divisible by 3",
+       "NUM-PLAY6-DSUM-NINE"
+      ],
+      [
+       "See if the sum of its first and last digits is divisible by 9",
+       "NUM-PLAY6-DSUM-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Is 4875 divisible by 3 and by 9?",
+     "hint": "Add the four digits carefully.",
+     "check": "4+8+7+5 == 24 and 4875 % 3 == 0 and 4875 % 9 != 0",
+     "opts": [
+      [
+       "By 3 but not by 9, as the digits add up to 24",
+       null
+      ],
+      [
+       "By both 3 and 9, as the digits add up to 27",
+       "NUM-PLAY6-DSUM-ADD"
+      ],
+      [
+       "By both 3 and 9, as the digits add up to 24",
+       "NUM-PLAY6-DSUM-NINE"
+      ],
+      [
+       "By neither 3 nor 9, as the ones digit is 5",
+       "NUM-PLAY6-DSUM-LAST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which numbers are divisible by 6?",
+     "hint": "6 = 2 × 3.",
+     "opts": [
+      [
+       "All numbers divisible by 2 or by 3",
+       "NUM-PLAY6-DSUM-ONE6"
+      ],
+      [
+       "All numbers divisible by 3, odd or even",
+       "NUM-PLAY6-DSUM-ONE6"
+      ],
+      [
+       "All numbers with 6 in the ones place",
+       "NUM-PLAY6-DSUM-LAST"
+      ],
+      [
+       "All numbers divisible by both 2 and 3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Is 7224 divisible by 6?",
+     "hint": "There are two things to check.",
+     "check": "7224 % 6 == 0 and 7+2+2+4 == 15",
+     "opts": [
+      [
+       "Yes, as it is even, and that is enough",
+       "NUM-PLAY6-DSUM-ONE6"
+      ],
+      [
+       "Yes, as it is even and its digits add up to 15",
+       null
+      ],
+      [
+       "No, as its digits add up to 14",
+       "NUM-PLAY6-DSUM-ADD"
+      ],
+      [
+       "No, as its ones digit is 4 and not 6",
+       "NUM-PLAY6-DSUM-LAST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which is the greatest digit that can fill the blank in 7_24 to make the number divisible by 3?",
+     "hint": "Add the three digits you can see first.",
+     "check": "max(d for d in range(10) if (7024 + 100*d) % 3 == 0) == 8",
+     "opts": [
+      [
+       "8",
+       null
+      ],
+      [
+       "2",
+       "NUM-PLAY6-DSUM-BLANK"
+      ],
+      [
+       "5",
+       "NUM-PLAY6-DSUM-BLANK"
+      ],
+      [
+       "9",
+       "NUM-PLAY6-DSUM-LAST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which digit must fill the blank in 523_ to make the number divisible by 9?",
+     "hint": "What do 5, 2 and 3 add up to? Which multiple of 9 comes next?",
+     "check": "[d for d in range(10) if (5230 + d) % 9 == 0] == [8]",
+     "opts": [
+      [
+       "8",
+       null
+      ],
+      [
+       "1",
+       "NUM-PLAY6-DSUM-BLANK"
+      ],
+      [
+       "2",
+       "NUM-PLAY6-DSUM-NINE"
+      ],
+      [
+       "9",
+       "NUM-PLAY6-DSUM-LAST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Both 27 and 37 have 7 in the ones place. What do we learn from them about divisibility by 3?",
+     "hint": "Divide each number by 3 and see.",
+     "opts": [
+      [
+       "Both are divisible by 3, as 2 + 7 is 9 and 3 + 7 is also 9",
+       "NUM-PLAY6-DSUM-ADD"
+      ],
+      [
+       "27 is divisible by 9 and so not by 3, and 37 is divisible by neither",
+       "NUM-PLAY6-DSUM-NINE"
+      ],
+      [
+       "Only 27 is divisible by 3, so the ones digit does not decide it",
+       null
+      ],
+      [
+       "Neither is divisible by 3, as their ones digit, 7, is not",
+       "NUM-PLAY6-DSUM-LAST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which digit must fill the blank in 41_ to make the number divisible by 6?",
+     "hint": "The digit must be even. What else is needed?",
+     "check": "[d for d in range(10) if (410 + d) % 6 == 0] == [4]",
+     "opts": [
+      [
+       "2",
+       "NUM-PLAY6-DSUM-ONE6"
+      ],
+      [
+       "6",
+       "NUM-PLAY6-DSUM-LAST"
+      ],
+      [
+       "7",
+       "NUM-PLAY6-DSUM-ONE6"
+      ],
+      [
+       "4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Kiran says, \"9 is 3 × 3, so every number divisible by 3 is also divisible by 9.\" What is the best reply?",
+     "hint": "Try his rule on some small numbers.",
+     "check": "12 % 3 == 0 and 12 % 9 != 0 and 18 % 3 == 0",
+     "opts": [
+      [
+       "He is right, as 9 is made of threes",
+       "NUM-PLAY6-DSUM-NINE"
+      ],
+      [
+       "He is wrong, as 12 is divisible by 3 but not by 9",
+       null
+      ],
+      [
+       "He is right, but only for numbers that end in 9",
+       "NUM-PLAY6-DSUM-LAST"
+      ],
+      [
+       "He is wrong, as 18 is divisible by 9 but not by 3",
+       "NUM-PLAY6-DSUM-NINE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Three-digit numbers are made with the digits 4, 5 and 6, using each digit once. How many of them are divisible by 6?",
+     "hint": "Does the sum of the digits change when you change their order?",
+     "check": "len([n for n in (456, 465, 546, 564, 645, 654) if n % 6 == 0]) == 4",
+     "opts": [
+      [
+       "6",
+       "NUM-PLAY6-DSUM-ONE6"
+      ],
+      [
+       "2",
+       "NUM-PLAY6-DSUM-LAST"
+      ],
+      [
+       "4",
+       null
+      ],
+      [
+       "0",
+       "NUM-PLAY6-DSUM-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "4536 is divisible by 9. Its digits are now written in a different order. What can we say about the new number?",
+     "hint": "What happens to the sum of the digits?",
+     "check": "all((1000*a + 100*b + 10*c + d) % 9 == 0 for a in (3,4,5,6) for b in (3,4,5,6) for c in (3,4,5,6) for d in (3,4,5,6) if len(set((a,b,c,d))) == 4)",
+     "opts": [
+      [
+       "It is always divisible by 9, and so also by 3",
+       null
+      ],
+      [
+       "It is not divisible by 9, as the sum of its digits changes",
+       "NUM-PLAY6-DSUM-ADD"
+      ],
+      [
+       "It is always divisible by 9, but may not be by 3",
+       "NUM-PLAY6-DSUM-NINE"
+      ],
+      [
+       "It is divisible by 9 only if it does not end in 4 or 5",
+       "NUM-PLAY6-DSUM-LAST"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "3.3",
+   "seq": 3,
+   "facts_from": "pp. 33-34, 47",
+   "name": "Factors",
+   "mistakes": [
+    {
+     "code": "NUM-PLAY6-FAC-MULT",
+     "short": "CON",
+     "text": "Mixes up factors with multiples: gives numbers got by multiplying the number, instead of numbers that divide it"
+    },
+    {
+     "code": "NUM-PLAY6-FAC-ENDS",
+     "short": "CON",
+     "text": "Leaves out 1 or the number itself, instead of counting both as factors"
+    },
+    {
+     "code": "NUM-PLAY6-FAC-MISS",
+     "short": "STEP",
+     "text": "Stops the list too early or misses a pair, instead of trying every number in order and writing both numbers of each pair"
+    },
+    {
+     "code": "NUM-PLAY6-FAC-EXACT",
+     "short": "CON",
+     "text": "Does not test for exact division: calls a smaller number a factor although it leaves a remainder, or says that a number is not a factor although it divides exactly"
+    },
+    {
+     "code": "NUM-PLAY6-FAC-TWICE",
+     "short": "CE",
+     "text": "Counts the same factor two times, such as 6 in 6 × 6, or 5 and 8 again in 8 × 5, instead of once"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is a factor of a number?",
+     "hint": "3 is a factor of 12. What does 3 do to 12?",
+     "opts": [
+      [
+       "Any number got by multiplying it by 1, 2, 3 and so on",
+       "NUM-PLAY6-FAC-MULT"
+      ],
+      [
+       "Any number that divides it exactly",
+       null
+      ],
+      [
+       "Any number, except 1 and itself, that divides it exactly",
+       "NUM-PLAY6-FAC-ENDS"
+      ],
+      [
+       "Any number that is smaller than it",
+       "NUM-PLAY6-FAC-EXACT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which list has all the factors of 28 and nothing else?",
+     "hint": "Find the pairs: 1 × 28, 2 × 14 and so on.",
+     "check": "[n for n in range(1, 29) if 28 % n == 0] == [1, 2, 4, 7, 14, 28]",
+     "opts": [
+      [
+       "1, 2, 14, 28",
+       "NUM-PLAY6-FAC-MISS"
+      ],
+      [
+       "1, 2, 4, 7, 14, 28",
+       null
+      ],
+      [
+       "2, 4, 7, 14",
+       "NUM-PLAY6-FAC-ENDS"
+      ],
+      [
+       "28, 56, 84, 112",
+       "NUM-PLAY6-FAC-MULT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these is a factor of 16?",
+     "hint": "Which one divides 16 with nothing left over?",
+     "check": "16 % 8 == 0 and 16 % 6 != 0 and 16 % 32 != 0 and 16 % 10 != 0",
+     "opts": [
+      [
+       "6",
+       "NUM-PLAY6-FAC-EXACT"
+      ],
+      [
+       "10",
+       "NUM-PLAY6-FAC-EXACT"
+      ],
+      [
+       "32",
+       "NUM-PLAY6-FAC-MULT"
+      ],
+      [
+       "8",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the biggest factor of 45?",
+     "hint": "Does 45 divide 45 exactly?",
+     "check": "max(n for n in range(1, 200) if 45 % n == 0) == 45",
+     "opts": [
+      [
+       "15",
+       "NUM-PLAY6-FAC-ENDS"
+      ],
+      [
+       "44",
+       "NUM-PLAY6-FAC-EXACT"
+      ],
+      [
+       "45",
+       null
+      ],
+      [
+       "90",
+       "NUM-PLAY6-FAC-MULT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A student wants to name one number that is a factor of every number. Which number is it?",
+     "hint": "It must divide 7, 8, 9 and all others with nothing left over.",
+     "opts": [
+      [
+       "There is none, as 1 is not counted as a factor",
+       "NUM-PLAY6-FAC-ENDS"
+      ],
+      [
+       "1",
+       null
+      ],
+      [
+       "0, as any number times 0 is 0",
+       "NUM-PLAY6-FAC-MULT"
+      ],
+      [
+       "2, as every number can be halved",
+       "NUM-PLAY6-FAC-EXACT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "How many factors does 36 have?",
+     "hint": "Write the pairs. What happens at 6 × 6?",
+     "check": "len([n for n in range(1, 37) if 36 % n == 0]) == 9",
+     "opts": [
+      [
+       "9",
+       null
+      ],
+      [
+       "7",
+       "NUM-PLAY6-FAC-ENDS"
+      ],
+      [
+       "5",
+       "NUM-PLAY6-FAC-MISS"
+      ],
+      [
+       "10",
+       "NUM-PLAY6-FAC-TWICE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Devi puts 18 laddoos in columns, with the same number in each column and none left over. One long column is also allowed. How many different numbers of laddoos can a column have?",
+     "hint": "Each such number must divide 18 exactly.",
+     "check": "len([n for n in range(1, 19) if 18 % n == 0]) == 6",
+     "opts": [
+      [
+       "3",
+       "NUM-PLAY6-FAC-MISS"
+      ],
+      [
+       "6",
+       null
+      ],
+      [
+       "5",
+       "NUM-PLAY6-FAC-ENDS"
+      ],
+      [
+       "18",
+       "NUM-PLAY6-FAC-EXACT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "7 is a factor of 35 and also of 56. What can we say about 56 + 35 and 56 - 35?",
+     "hint": "35 is 5 sevens and 56 is 8 sevens.",
+     "check": "(56 + 35) % 7 == 0 and (56 - 35) % 7 == 0",
+     "opts": [
+      [
+       "7 is a factor of the sum, but not of the difference",
+       "NUM-PLAY6-FAC-EXACT"
+      ],
+      [
+       "7 is a factor of both",
+       null
+      ],
+      [
+       "7 is a factor of neither, as they are new numbers",
+       "NUM-PLAY6-FAC-EXACT"
+      ],
+      [
+       "7 is a multiple of both",
+       "NUM-PLAY6-FAC-MULT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Which of these is true for every number?",
+     "hint": "Test each one with the number 10.",
+     "opts": [
+      [
+       "Its biggest factor is the number itself",
+       null
+      ],
+      [
+       "Its factors go on and on without end",
+       "NUM-PLAY6-FAC-MULT"
+      ],
+      [
+       "The number itself is never one of its factors",
+       "NUM-PLAY6-FAC-ENDS"
+      ],
+      [
+       "Every number smaller than it is one of its factors",
+       "NUM-PLAY6-FAC-EXACT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "All the factors of a number, from smallest to biggest, are 1, 2, 4, A, 14 and B. What are A and B?",
+     "hint": "The first and last factors make a pair. So do the second and the fifth.",
+     "check": "[n for n in range(1, 29) if 28 % n == 0] == [1, 2, 4, 7, 14, 28]",
+     "opts": [
+      [
+       "A is 8 and B is 16",
+       "NUM-PLAY6-FAC-EXACT"
+      ],
+      [
+       "A is 7 and B is 28",
+       null
+      ],
+      [
+       "A is 7 and B is 42",
+       "NUM-PLAY6-FAC-EXACT"
+      ],
+      [
+       "A is 8 and B is 28",
+       "NUM-PLAY6-FAC-EXACT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi says, \"A bigger number always has more factors.\" Which true statement shows that he is wrong?",
+     "hint": "Check the number of factors given in each statement.",
+     "check": "[len([k for k in range(1, n + 1) if n % k == 0]) for n in (24, 25, 12, 18, 6, 9, 16, 17)] == [8, 3, 6, 6, 4, 3, 5, 2]",
+     "opts": [
+      [
+       "12 has 6 factors, but 18 has only 4",
+       "NUM-PLAY6-FAC-MISS"
+      ],
+      [
+       "6 has 2 factors, but 9 has only 1",
+       "NUM-PLAY6-FAC-ENDS"
+      ],
+      [
+       "16 has 6 factors, but 17 has only 2",
+       "NUM-PLAY6-FAC-TWICE"
+      ],
+      [
+       "24 has 8 factors, but 25 has only 3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "To find the factors of 40, Meena writes 1 × 40, 2 × 20, 4 × 10 and 5 × 8, and then stops. Has she found all the factors?",
+     "hint": "What would happen if she tried 6 and 7?",
+     "check": "40 % 6 != 0 and 40 % 7 != 0 and len([n for n in range(1, 41) if 40 % n == 0]) == 8",
+     "opts": [
+      [
+       "No, as 8 × 5, 10 × 4, 20 × 2 and 40 × 1 give 8 more factors",
+       "NUM-PLAY6-FAC-TWICE"
+      ],
+      [
+       "Yes, but 1 and 40 must be taken out of the list",
+       "NUM-PLAY6-FAC-ENDS"
+      ],
+      [
+       "Yes, as 6 and 7 do not divide 40, and 8 is already there",
+       null
+      ],
+      [
+       "No, as 6 and 7 are less than 40 but are left out",
+       "NUM-PLAY6-FAC-EXACT"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "3.4",
+   "seq": 4,
+   "facts_from": "pp. 34-36, 48",
+   "name": "Prime and composite numbers; co-primes and twin primes",
+   "mistakes": [
+    {
+     "code": "NUM-PLAY6-PRM-ONE",
+     "short": "CON",
+     "text": "Goes wrong with the number 1: calls it prime or composite, or gives its special place, neither prime nor composite, to another number"
+    },
+    {
+     "code": "NUM-PLAY6-PRM-ODD",
+     "short": "CON",
+     "text": "Thinks that every odd number is prime and every even number is not, instead of checking the factors, so 9 or 51 becomes prime and 2 does not"
+    },
+    {
+     "code": "NUM-PLAY6-PRM-COPR",
+     "short": "CON",
+     "text": "Thinks that co-prime numbers must themselves be prime, instead of having only 1 as a common factor"
+    },
+    {
+     "code": "NUM-PLAY6-PRM-TWIN",
+     "short": "CON",
+     "text": "Takes any two numbers that differ by 2, or any two primes that come one after the other, as twin primes or co-primes, instead of checking both that they are prime and that they differ by 2"
+    },
+    {
+     "code": "NUM-PLAY6-PRM-COMMON",
+     "short": "CE",
+     "text": "Checks for a common factor wrongly: misses one that is there or names one that is not, instead of comparing the two lists of factors"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is a prime number?",
+     "hint": "Think of the factors of 5 and of 7.",
+     "opts": [
+      [
+       "A number that has one or two factors",
+       "NUM-PLAY6-PRM-ONE"
+      ],
+      [
+       "A number that is not divisible by 2",
+       "NUM-PLAY6-PRM-ODD"
+      ],
+      [
+       "A number that has exactly two factors",
+       null
+      ],
+      [
+       "A number that has only 1 in common with another number",
+       "NUM-PLAY6-PRM-COPR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is true of the number 2?",
+     "hint": "Write all its factors.",
+     "opts": [
+      [
+       "It is prime, as its only factors are 1 and 2",
+       null
+      ],
+      [
+       "It is a twin prime of 4, as they differ by 2",
+       "NUM-PLAY6-PRM-TWIN"
+      ],
+      [
+       "It is neither prime nor composite",
+       "NUM-PLAY6-PRM-ONE"
+      ],
+      [
+       "It is composite, as it is an even number",
+       "NUM-PLAY6-PRM-ODD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these is a prime number?",
+     "hint": "Try dividing each one by 3.",
+     "check": "[n for n in (1, 27, 29, 51) if n > 1 and all(n % k != 0 for k in range(2, n))] == [29]",
+     "opts": [
+      [
+       "1",
+       "NUM-PLAY6-PRM-ONE"
+      ],
+      [
+       "29",
+       null
+      ],
+      [
+       "27",
+       "NUM-PLAY6-PRM-ODD"
+      ],
+      [
+       "51",
+       "NUM-PLAY6-PRM-ODD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which two numbers are co-prime?",
+     "hint": "Look for a factor, other than 1, that divides both.",
+     "check": "gcd(8, 15) == 1 and gcd(17, 68) == 17 and gcd(14, 16) == 2 and gcd(12, 39) == 3",
+     "opts": [
+      [
+       "8 and 15",
+       null
+      ],
+      [
+       "17 and 68",
+       "NUM-PLAY6-PRM-COMMON"
+      ],
+      [
+       "14 and 16",
+       "NUM-PLAY6-PRM-TWIN"
+      ],
+      [
+       "12 and 39",
+       "NUM-PLAY6-PRM-COMMON"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which two numbers are twin primes?",
+     "hint": "Both must be prime. How far apart must they be?",
+     "check": "all(n % k != 0 for n in (17, 19, 23) for k in range(2, n)) and 19 - 17 == 2 and 23 - 19 == 4 and 21 % 3 == 0",
+     "opts": [
+      [
+       "19 and 23",
+       "NUM-PLAY6-PRM-TWIN"
+      ],
+      [
+       "19 and 21",
+       "NUM-PLAY6-PRM-TWIN"
+      ],
+      [
+       "14 and 16",
+       "NUM-PLAY6-PRM-TWIN"
+      ],
+      [
+       "17 and 19",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "How many prime numbers are there from 1 to 20?",
+     "hint": "Remember the one even prime number, and be careful with 1.",
+     "check": "len([n for n in range(2, 21) if all(n % k != 0 for k in range(2, n))]) == 8",
+     "opts": [
+      [
+       "7",
+       "NUM-PLAY6-PRM-ODD"
+      ],
+      [
+       "8",
+       null
+      ],
+      [
+       "9",
+       "NUM-PLAY6-PRM-ONE"
+      ],
+      [
+       "10",
+       "NUM-PLAY6-PRM-ODD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which of these is true of 4 and 9?",
+     "hint": "Write the factors of each number.",
+     "check": "gcd(4, 9) == 1 and 4 % 2 == 0 and 9 % 3 == 0",
+     "opts": [
+      [
+       "They are not co-prime, as neither of them is prime",
+       "NUM-PLAY6-PRM-COPR"
+      ],
+      [
+       "They are co-prime, and only 9 is a prime number",
+       "NUM-PLAY6-PRM-ODD"
+      ],
+      [
+       "They are not co-prime, as 3 is a factor of both",
+       "NUM-PLAY6-PRM-COMMON"
+      ],
+      [
+       "They are co-prime, although both are composite",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "To find the primes up to 100 we write all the numbers and cross some out. Why is 1 crossed out at the start?",
+     "hint": "How many factors does 1 have?",
+     "opts": [
+      [
+       "Because it is the only odd number that is not prime",
+       "NUM-PLAY6-PRM-ODD"
+      ],
+      [
+       "Because it is composite, like 4 and 6",
+       "NUM-PLAY6-PRM-ONE"
+      ],
+      [
+       "Because it has only one factor, so it is not prime",
+       null
+      ],
+      [
+       "Because it is prime, but too small to be useful",
+       "NUM-PLAY6-PRM-ONE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which of these shows 24 as the sum of two prime numbers?",
+     "hint": "Check both numbers in each sum.",
+     "check": "7 + 17 == 24 and all(n % k != 0 for n in (7, 17) for k in range(2, n)) and 9 % 3 == 0 and 21 % 3 == 0",
+     "opts": [
+      [
+       "1 + 23",
+       "NUM-PLAY6-PRM-ONE"
+      ],
+      [
+       "9 + 15",
+       "NUM-PLAY6-PRM-ODD"
+      ],
+      [
+       "7 + 17",
+       null
+      ],
+      [
+       "3 + 21",
+       "NUM-PLAY6-PRM-ODD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Three different prime numbers add up to 20. Which number must be one of them?",
+     "hint": "What do three odd numbers add up to, an odd or an even number?",
+     "check": "[2 in (a, b, c) for a in (2,3,5,7,11,13,17,19) for b in (2,3,5,7,11,13,17,19) for c in (2,3,5,7,11,13,17,19) if a < b < c and a + b + c == 20] == [True, True]",
+     "opts": [
+      [
+       "It cannot be done, as all primes are odd",
+       "NUM-PLAY6-PRM-ODD"
+      ],
+      [
+       "1",
+       "NUM-PLAY6-PRM-ONE"
+      ],
+      [
+       "3",
+       "NUM-PLAY6-PRM-ODD"
+      ],
+      [
+       "2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Meena says, \"Any two different prime numbers are co-prime.\" Raju says, \"Any two co-prime numbers are prime.\" Who is right?",
+     "hint": "Test both with 3 and 5, and then with 4 and 5.",
+     "check": "all(gcd(a, b) == 1 for a in (2,3,5,7,11,13) for b in (2,3,5,7,11,13) if a != b) and gcd(4, 5) == 1 and 4 % 2 == 0",
+     "opts": [
+      [
+       "Only Raju, as co-prime numbers are always prime",
+       "NUM-PLAY6-PRM-COPR"
+      ],
+      [
+       "Both, as prime and co-prime mean the same",
+       "NUM-PLAY6-PRM-COPR"
+      ],
+      [
+       "Neither, as two different primes can have the common factor 3",
+       "NUM-PLAY6-PRM-COMMON"
+      ],
+      [
+       "Only Meena, as 4 and 5 are co-prime but 4 is not prime",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "How many pairs of twin primes are there below 20?",
+     "hint": "List the primes first, and then look for those that differ by 2.",
+     "check": "len([n for n in range(2, 18) if all(n % k != 0 for k in range(2, n)) and all((n + 2) % k != 0 for k in range(2, n + 2))]) == 4",
+     "opts": [
+      [
+       "5",
+       "NUM-PLAY6-PRM-ONE"
+      ],
+      [
+       "7",
+       "NUM-PLAY6-PRM-TWIN"
+      ],
+      [
+       "4",
+       null
+      ],
+      [
+       "8",
+       "NUM-PLAY6-PRM-ODD"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "3.5",
+   "seq": 5,
+   "facts_from": "pp. 37-38",
+   "name": "Prime factorisation",
+   "mistakes": [
+    {
+     "code": "NUM-PLAY6-PFA-STOP",
+     "short": "STEP",
+     "text": "Stops while a factor is still composite, such as 4, 9 or 15, or counts composite factors as prime ones, instead of going on until every factor is prime"
+    },
+    {
+     "code": "NUM-PLAY6-PFA-REPEAT",
+     "short": "CON",
+     "text": "Goes wrong with a prime that comes more than once: writes it only once in the product, or uses or counts it more often than it is there"
+    },
+    {
+     "code": "NUM-PLAY6-PFA-ONE",
+     "short": "CON",
+     "text": "Takes 1 as a prime factor, instead of using only primes"
+    },
+    {
+     "code": "NUM-PLAY6-PFA-SLIP",
+     "short": "CE",
+     "text": "Makes a dividing mistake, so that the factors do not multiply back to the number, or uses a number that does not divide it exactly"
+    },
+    {
+     "code": "NUM-PLAY6-PFA-ADD",
+     "short": "CON",
+     "text": "Splits the number by adding, or adds the prime factors, instead of multiplying them"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the prime factorisation of 84?",
+     "hint": "Every factor must be prime, and the product must be 84.",
+     "check": "2*2*3*7 == 84 and 4*3*7 == 84 and 4 % 2 == 0 and 2*3*7 != 84",
+     "opts": [
+      [
+       "2 × 2 × 3 × 7",
+       null
+      ],
+      [
+       "4 × 3 × 7",
+       "NUM-PLAY6-PFA-STOP"
+      ],
+      [
+       "2 × 3 × 7",
+       "NUM-PLAY6-PFA-REPEAT"
+      ],
+      [
+       "2 + 2 + 3 + 7",
+       "NUM-PLAY6-PFA-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What does prime factorisation of a number mean?",
+     "hint": "42 = 2 × 3 × 7",
+     "opts": [
+      [
+       "Writing it as a product of prime numbers only",
+       null
+      ],
+      [
+       "Writing it as a sum of prime numbers only",
+       "NUM-PLAY6-PFA-ADD"
+      ],
+      [
+       "Writing it as a product of any two of its factors",
+       "NUM-PLAY6-PFA-STOP"
+      ],
+      [
+       "Writing it as a product of 1 and the number itself",
+       "NUM-PLAY6-PFA-ONE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In a factor tree, 90 splits into 10 and 9. Then 10 splits into 2 and A, and 9 splits into 3 and B. What are A and B?",
+     "hint": "The two branches are multiplied to give the number above.",
+     "check": "2*5 == 10 and 3*3 == 9 and 10*9 == 90",
+     "opts": [
+      [
+       "A is 8 and B is 6",
+       "NUM-PLAY6-PFA-ADD"
+      ],
+      [
+       "A is 6 and B is 3",
+       "NUM-PLAY6-PFA-SLIP"
+      ],
+      [
+       "A is 5 and B is 2",
+       "NUM-PLAY6-PFA-SLIP"
+      ],
+      [
+       "A is 5 and B is 3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In the division method we begin with the least prime factor. By which number do we first divide 75?",
+     "hint": "Test the prime numbers in order: does 2 divide 75?",
+     "check": "min(p for p in range(2, 76) if 75 % p == 0) == 3",
+     "opts": [
+      [
+       "3",
+       null
+      ],
+      [
+       "1",
+       "NUM-PLAY6-PFA-ONE"
+      ],
+      [
+       "2",
+       "NUM-PLAY6-PFA-SLIP"
+      ],
+      [
+       "15",
+       "NUM-PLAY6-PFA-STOP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In the division method of prime factorisation, when do we stop dividing?",
+     "hint": "Think of the last number written when you do it for 42.",
+     "opts": [
+      [
+       "When the number left is 1",
+       null
+      ],
+      [
+       "When the number left is odd",
+       "NUM-PLAY6-PFA-STOP"
+      ],
+      [
+       "When we have divided by 1 also",
+       "NUM-PLAY6-PFA-ONE"
+      ],
+      [
+       "When each prime is used once",
+       "NUM-PLAY6-PFA-REPEAT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which number has the prime factorisation 2 × 2 × 3 × 3 × 5?",
+     "hint": "Multiply step by step.",
+     "check": "2*2*3*3*5 == 180 and 2*3*5 == 30 and 2+2+3+3+5 == 15",
+     "opts": [
+      [
+       "15",
+       "NUM-PLAY6-PFA-ADD"
+      ],
+      [
+       "180",
+       null
+      ],
+      [
+       "30",
+       "NUM-PLAY6-PFA-REPEAT"
+      ],
+      [
+       "90",
+       "NUM-PLAY6-PFA-REPEAT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which number is missing in 126 = 2 × 3 × __ × 7?",
+     "hint": "First multiply the three numbers that you can see.",
+     "check": "2*3*3*7 == 126 and 126 - (2+3+7) == 114 and 126 // 6 == 21",
+     "opts": [
+      [
+       "1",
+       "NUM-PLAY6-PFA-ONE"
+      ],
+      [
+       "3",
+       null
+      ],
+      [
+       "21",
+       "NUM-PLAY6-PFA-STOP"
+      ],
+      [
+       "114",
+       "NUM-PLAY6-PFA-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Ravi writes the prime factorisation of 72 as 2 × 2 × 2 × 9. What must he correct?",
+     "hint": "Look at each factor: is it prime?",
+     "check": "2*2*2*9 == 72 and 9 == 3*3 and 2*2*2*3*3 == 72",
+     "opts": [
+      [
+       "2 is written three times, but it must be written once",
+       "NUM-PLAY6-PFA-REPEAT"
+      ],
+      [
+       "1 is a prime factor too, so he must begin with 1",
+       "NUM-PLAY6-PFA-ONE"
+      ],
+      [
+       "9 is not prime, so he must write it as 3 × 3",
+       null
+      ],
+      [
+       "The product of his factors is not 72",
+       "NUM-PLAY6-PFA-SLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "How many different prime factors does 100 have?",
+     "hint": "Write 100 as a product of primes first.",
+     "check": "len([p for p in range(2, 101) if 100 % p == 0 and all(p % k != 0 for k in range(2, p))]) == 2 and 2*2*5*5 == 100 and len([n for n in range(1, 101) if 100 % n == 0]) == 9",
+     "opts": [
+      [
+       "3",
+       "NUM-PLAY6-PFA-ONE"
+      ],
+      [
+       "2",
+       null
+      ],
+      [
+       "4",
+       "NUM-PLAY6-PFA-REPEAT"
+      ],
+      [
+       "9",
+       "NUM-PLAY6-PFA-STOP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Anu begins a factor tree for 60 with 4 × 15, and Balu begins with 6 × 10. Both go on until every factor is prime. What will happen?",
+     "hint": "Finish both trees.",
+     "check": "2*2 * 3*5 == 60 and 2*3 * 2*5 == 60",
+     "opts": [
+      [
+       "Both are wrong, as a factor tree must begin with 1",
+       "NUM-PLAY6-PFA-ONE"
+      ],
+      [
+       "Anu gets 4 and 15, but Balu gets 6 and 10",
+       "NUM-PLAY6-PFA-STOP"
+      ],
+      [
+       "Anu gets 2, 2, 3 and 5, but Balu gets 2, 3 and 5",
+       "NUM-PLAY6-PFA-REPEAT"
+      ],
+      [
+       "Both get 2, 2, 3 and 5, in some order",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "What is the smallest number that has three different prime factors?",
+     "hint": "Which are the three smallest prime numbers?",
+     "check": "min(n for n in range(2, 200) if len([p for p in range(2, n + 1) if n % p == 0 and all(p % k != 0 for k in range(2, p))]) == 3) == 30",
+     "opts": [
+      [
+       "6",
+       "NUM-PLAY6-PFA-ONE"
+      ],
+      [
+       "8",
+       "NUM-PLAY6-PFA-REPEAT"
+      ],
+      [
+       "30",
+       null
+      ],
+      [
+       "24",
+       "NUM-PLAY6-PFA-STOP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The prime factorisation of a number is 2 × 3 × 3 × 7. Which of these is a factor of the number?",
+     "hint": "A factor must be made only from the primes in the product.",
+     "check": "126 == 2*3*3*7 and 126 % 18 == 0 and 126 % 10 != 0 and 126 % 12 != 0 and 126 % 27 != 0",
+     "opts": [
+      [
+       "10",
+       "NUM-PLAY6-PFA-ADD"
+      ],
+      [
+       "18",
+       null
+      ],
+      [
+       "12",
+       "NUM-PLAY6-PFA-REPEAT"
+      ],
+      [
+       "27",
+       "NUM-PLAY6-PFA-REPEAT"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

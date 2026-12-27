@@ -1,0 +1,1327 @@
+{
+ "class": 6,
+ "subject": "Mathematics",
+ "chapter_no": 4,
+ "chapter_name": "Basic Geometrical Ideas",
+ "source": "SCERT Telangana, Mathematics Class VI, English medium, 2025-26 edition, Chapter 4 Basic Geometrical Ideas, pp. 49-55 (sections 4.1 to 4.7, Exercises 4.1 to 4.3) and the summary on pp. 59-60",
+ "block": "A - points, lines, curves and angles",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "4.1",
+   "seq": 1,
+   "facts_from": "pp. 49, 59",
+   "name": "Point",
+   "mistakes": [
+    {
+     "code": "GEO-BASIC6-PT-SIZE",
+     "short": "CON",
+     "text": "Thinks a point has a size, so that a bigger dot is a bigger point or a dot on a map shows how big the place is, instead of a point showing only a position"
+    },
+    {
+     "code": "GEO-BASIC6-PT-NAME",
+     "short": "NOT",
+     "text": "Names a point with a small letter or a number instead of with one capital letter"
+    },
+    {
+     "code": "GEO-BASIC6-PT-FIG",
+     "short": "CON",
+     "text": "Mixes up a point with a figure that has length, such as a line segment, a stretched thread or a road between two places, instead of taking it as a single position"
+    },
+    {
+     "code": "GEO-BASIC6-PT-COUNT",
+     "short": "CE",
+     "text": "Counts points wrongly: counts a shared point again, leaves out end points, or counts the points in place of the gaps between them"
+    },
+    {
+     "code": "GEO-BASIC6-PT-LOC",
+     "short": "STEP",
+     "text": "Goes the wrong way or measures from the wrong point when finding a position, instead of using the starting point and the direction that are given"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What does a point show in geometry?",
+     "hint": "Think of a dot on a map.",
+     "opts": [
+      [
+       "Where something is",
+       null
+      ],
+      [
+       "How long something is",
+       "GEO-BASIC6-PT-FIG"
+      ],
+      [
+       "Which way a line is drawn",
+       "GEO-BASIC6-PT-FIG"
+      ],
+      [
+       "How big something is",
+       "GEO-BASIC6-PT-SIZE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "How do we usually name a point?",
+     "hint": "Think of the letters you see at the corners of figures.",
+     "opts": [
+      [
+       "With one small letter, such as p",
+       "GEO-BASIC6-PT-NAME"
+      ],
+      [
+       "With one capital letter, such as P",
+       null
+      ],
+      [
+       "With one number, such as 1",
+       "GEO-BASIC6-PT-NAME"
+      ],
+      [
+       "With two capital letters, such as PQ",
+       "GEO-BASIC6-PT-FIG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these gives the best idea of a point?",
+     "hint": "It should be as tiny as possible.",
+     "opts": [
+      [
+       "The edge of a wooden ruler",
+       "GEO-BASIC6-PT-FIG"
+      ],
+      [
+       "The tip of a sharp needle",
+       null
+      ],
+      [
+       "The face of a round coin",
+       "GEO-BASIC6-PT-SIZE"
+      ],
+      [
+       "A tightly stretched thread",
+       "GEO-BASIC6-PT-FIG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Ravi marks a point with a thick marker. Sita marks a point with a sharp pencil. Which statement is true?",
+     "hint": "What is a point meant to tell us?",
+     "opts": [
+      [
+       "Sita's dot is not a point, because it is too small",
+       "GEO-BASIC6-PT-SIZE"
+      ],
+      [
+       "Ravi's point is bigger, because his dot is bigger",
+       "GEO-BASIC6-PT-SIZE"
+      ],
+      [
+       "Both are line segments, because each dot has a width",
+       "GEO-BASIC6-PT-FIG"
+      ],
+      [
+       "Neither point is bigger, as each only shows a place",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "On a straight road, a shop P is 40 m to the right of a school S. A post box B is 10 m to the left of P. How far is B from S?",
+     "hint": "Draw a line and mark S, P and B on it.",
+     "check": "0 + 40 - 10 == 30",
+     "opts": [
+      [
+       "50 m",
+       "GEO-BASIC6-PT-LOC"
+      ],
+      [
+       "30 m",
+       null
+      ],
+      [
+       "10 m",
+       "GEO-BASIC6-PT-LOC"
+      ],
+      [
+       "40 m",
+       "GEO-BASIC6-PT-LOC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "On a map, Hyderabad and Warangal are shown by two dots of the same size. What do the dots tell you?",
+     "hint": "What is a dot on a map used for?",
+     "opts": [
+      [
+       "Where the two cities are on the map",
+       null
+      ],
+      [
+       "That the two cities are equally big",
+       "GEO-BASIC6-PT-SIZE"
+      ],
+      [
+       "How wide each of the two cities is",
+       "GEO-BASIC6-PT-SIZE"
+      ],
+      [
+       "That a straight road joins the two cities",
+       "GEO-BASIC6-PT-FIG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The corners of one triangle are the points A, B and C. The corners of another triangle are B, C and D. How many different points are named?",
+     "hint": "Write each letter only once.",
+     "check": "len(set(\"ABC\") | set(\"BCD\")) == 4",
+     "opts": [
+      [
+       "6",
+       "GEO-BASIC6-PT-COUNT"
+      ],
+      [
+       "5",
+       "GEO-BASIC6-PT-COUNT"
+      ],
+      [
+       "2",
+       "GEO-BASIC6-PT-COUNT"
+      ],
+      [
+       "4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Points A, B, C and D are marked in this order on a straight line. Each point is 2 cm from the next one. How far is A from D?",
+     "hint": "Count the gaps, not the letters.",
+     "check": "(4 - 1)*2 == 6",
+     "opts": [
+      [
+       "8 cm",
+       "GEO-BASIC6-PT-COUNT"
+      ],
+      [
+       "4 cm",
+       "GEO-BASIC6-PT-COUNT"
+      ],
+      [
+       "2 cm",
+       "GEO-BASIC6-PT-LOC"
+      ],
+      [
+       "6 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which list names four different points in the usual way?",
+     "hint": "Check the kind of letter, and look for repeats.",
+     "check": "[w for w in ([\"A\", \"K\", \"P\", \"T\"], [\"m\", \"n\", \"r\", \"s\"], [\"A\", \"K\", \"K\", \"T\"], [\"AK\", \"KP\", \"PT\", \"TA\"]) if len(set(w)) == 4 and all(len(x) == 1 and x.isupper() for x in w)] == [[\"A\", \"K\", \"P\", \"T\"]]",
+     "opts": [
+      [
+       "m, n, r, s",
+       "GEO-BASIC6-PT-NAME"
+      ],
+      [
+       "A, K, P, T",
+       null
+      ],
+      [
+       "AK, KP, PT, TA",
+       "GEO-BASIC6-PT-FIG"
+      ],
+      [
+       "A, K, K, T",
+       "GEO-BASIC6-PT-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A straight rope is 20 m long. A flag is tied at each end, and also at every 5 m along the rope. How many flags are there?",
+     "hint": "Start with the flag at 0 m.",
+     "check": "len([d for d in range(0, 21) if d % 5 == 0]) == 5",
+     "opts": [
+      [
+       "4",
+       "GEO-BASIC6-PT-COUNT"
+      ],
+      [
+       "3",
+       "GEO-BASIC6-PT-COUNT"
+      ],
+      [
+       "5",
+       null
+      ],
+      [
+       "6",
+       "GEO-BASIC6-PT-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A triangle has 4 points marked on each side. The corners are marked, and they are counted among the 4. How many points are marked in all?",
+     "hint": "Each corner belongs to two sides.",
+     "check": "3*4 - 3 == 9 and 3 + 3*2 == 9",
+     "opts": [
+      [
+       "12",
+       "GEO-BASIC6-PT-COUNT"
+      ],
+      [
+       "6",
+       "GEO-BASIC6-PT-COUNT"
+      ],
+      [
+       "11",
+       "GEO-BASIC6-PT-COUNT"
+      ],
+      [
+       "9",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "O, P and Q are points on one straight line. P is 6 cm from O, and Q is 4 cm from O. Meena says, \"P and Q must be 10 cm apart.\" What is the best reply?",
+     "hint": "On which side of O can Q be?",
+     "check": "{abs(6 - 4), abs(6 + 4)} == {2, 10}",
+     "opts": [
+      [
+       "She may be wrong, as they can also be 2 cm apart",
+       null
+      ],
+      [
+       "She is right, as 6 + 4 is 10",
+       "GEO-BASIC6-PT-LOC"
+      ],
+      [
+       "She is wrong, as they must be 2 cm apart",
+       "GEO-BASIC6-PT-LOC"
+      ],
+      [
+       "She is wrong, as the dots take up some space",
+       "GEO-BASIC6-PT-SIZE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.2",
+   "seq": 2,
+   "facts_from": "pp. 50-51, 59-60",
+   "name": "Line segment, line and ray",
+   "mistakes": [
+    {
+     "code": "GEO-BASIC6-LN-ENDS",
+     "short": "CON",
+     "text": "Gives the wrong number of end points, instead of two for a line segment, one for a ray and none for a line"
+    },
+    {
+     "code": "GEO-BASIC6-LN-LENGTH",
+     "short": "CON",
+     "text": "Thinks a line or a ray stops somewhere and has a length, or that a line segment goes on without end, instead of only the line segment having a fixed length"
+    },
+    {
+     "code": "GEO-BASIC6-LN-RAYNAME",
+     "short": "NOT",
+     "text": "Names or reads a ray from the wrong starting point, for example ray AO for the ray that begins at O, instead of putting the starting point first"
+    },
+    {
+     "code": "GEO-BASIC6-LN-THROUGH",
+     "short": "CON",
+     "text": "Mixes up how many lines can pass through given points, instead of many through one point and only one through two points"
+    },
+    {
+     "code": "GEO-BASIC6-LN-COUNT",
+     "short": "CE",
+     "text": "Counts joined pairs of points wrongly: takes only the points next to each other, or counts AB and BA as two, instead of counting each pair once"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "How many end points does a ray have?",
+     "hint": "It begins at a point and goes on in one direction.",
+     "opts": [
+      [
+       "2",
+       "GEO-BASIC6-LN-ENDS"
+      ],
+      [
+       "0",
+       "GEO-BASIC6-LN-ENDS"
+      ],
+      [
+       "1",
+       null
+      ],
+      [
+       "Too many to count",
+       "GEO-BASIC6-LN-ENDS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which of these has a fixed length?",
+     "hint": "Which one stops at both sides?",
+     "opts": [
+      [
+       "Both a ray and a line segment",
+       "GEO-BASIC6-LN-LENGTH"
+      ],
+      [
+       "Only a line",
+       "GEO-BASIC6-LN-LENGTH"
+      ],
+      [
+       "Only a ray",
+       "GEO-BASIC6-LN-LENGTH"
+      ],
+      [
+       "Only a line segment",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A ray starts at O and passes through A and then through B. What is another name for ray OA?",
+     "hint": "The starting point stays the same.",
+     "opts": [
+      [
+       "Ray OB",
+       null
+      ],
+      [
+       "Ray AB",
+       "GEO-BASIC6-LN-RAYNAME"
+      ],
+      [
+       "Ray AO",
+       "GEO-BASIC6-LN-RAYNAME"
+      ],
+      [
+       "Ray BO",
+       "GEO-BASIC6-LN-RAYNAME"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these gives the best idea of a ray?",
+     "hint": "It has a start, but no end that you can point to.",
+     "opts": [
+      [
+       "A straight edge of a book",
+       "GEO-BASIC6-LN-LENGTH"
+      ],
+      [
+       "Light going out from a torch",
+       null
+      ],
+      [
+       "A thread tied between two nails",
+       "GEO-BASIC6-LN-ENDS"
+      ],
+      [
+       "A straight track with no start and no end",
+       "GEO-BASIC6-LN-ENDS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Kavita draws 4 separate line segments that do not touch each other. How many end points are there in all?",
+     "hint": "How many ends does each one have?",
+     "check": "4*2 == 8",
+     "opts": [
+      [
+       "0",
+       "GEO-BASIC6-LN-ENDS"
+      ],
+      [
+       "8",
+       null
+      ],
+      [
+       "Too many to count",
+       "GEO-BASIC6-LN-ENDS"
+      ],
+      [
+       "4",
+       "GEO-BASIC6-LN-ENDS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "How many straight lines can be drawn through one point, and how many through two different points?",
+     "hint": "Mark the points and try with a ruler.",
+     "opts": [
+      [
+       "Many through one point, and many through two points",
+       "GEO-BASIC6-LN-THROUGH"
+      ],
+      [
+       "Only one through one point, many through two points",
+       "GEO-BASIC6-LN-THROUGH"
+      ],
+      [
+       "Many through one point, only one through two points",
+       null
+      ],
+      [
+       "Only one through one point, only two through two points",
+       "GEO-BASIC6-LN-THROUGH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Line segment AB is made longer beyond B without any end. Nothing is changed at A. What do we get?",
+     "hint": "Where does it begin now?",
+     "opts": [
+      [
+       "Line AB",
+       "GEO-BASIC6-LN-ENDS"
+      ],
+      [
+       "Ray AB",
+       null
+      ],
+      [
+       "A longer line segment AB",
+       "GEO-BASIC6-LN-LENGTH"
+      ],
+      [
+       "Ray BA",
+       "GEO-BASIC6-LN-RAYNAME"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Points P, Q, R and S are marked in this order on a line. How many different line segments have two of these points as their ends?",
+     "hint": "Do not forget the long ones, such as PS.",
+     "check": "len([1 for a in range(4) for b in range(4) if a < b]) == 6",
+     "opts": [
+      [
+       "3",
+       "GEO-BASIC6-LN-COUNT"
+      ],
+      [
+       "4",
+       "GEO-BASIC6-LN-COUNT"
+      ],
+      [
+       "6",
+       null
+      ],
+      [
+       "12",
+       "GEO-BASIC6-LN-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "On a sheet there are 3 line segments, 2 rays and 1 line, all drawn apart from each other. How many end points are there in all?",
+     "hint": "Work out each kind separately, and then add.",
+     "check": "3*2 + 2*1 + 1*0 == 8",
+     "opts": [
+      [
+       "10",
+       "GEO-BASIC6-LN-ENDS"
+      ],
+      [
+       "12",
+       "GEO-BASIC6-LN-ENDS"
+      ],
+      [
+       "8",
+       null
+      ],
+      [
+       "5",
+       "GEO-BASIC6-LN-ENDS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Five points are marked so that no three of them are on one line. A straight line is drawn through every pair of points. How many lines are drawn?",
+     "hint": "Each point is joined to 4 others, but do not count a line twice.",
+     "check": "len([1 for a in range(5) for b in range(5) if a < b]) == 10",
+     "opts": [
+      [
+       "10",
+       null
+      ],
+      [
+       "20",
+       "GEO-BASIC6-LN-COUNT"
+      ],
+      [
+       "5",
+       "GEO-BASIC6-LN-COUNT"
+      ],
+      [
+       "Too many to count",
+       "GEO-BASIC6-LN-THROUGH"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "O and A are two points 5 cm apart. X is a point on ray AO, and X is 8 cm from A. How far is X from O?",
+     "hint": "Where does ray AO begin, and does it stop at O?",
+     "check": "abs(5 - 8) == 3",
+     "opts": [
+      [
+       "8 cm",
+       "GEO-BASIC6-LN-RAYNAME"
+      ],
+      [
+       "3 cm",
+       null
+      ],
+      [
+       "13 cm",
+       "GEO-BASIC6-LN-RAYNAME"
+      ],
+      [
+       "There is no such point, as the ray stops at O",
+       "GEO-BASIC6-LN-LENGTH"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi says, \"Line OA and line AO are the same. So ray OA and ray AO are also the same.\" What is the best reply?",
+     "hint": "Where does each ray begin?",
+     "check": "set(\"OA\") == set(\"AO\") and \"OA\"[0] != \"AO\"[0]",
+     "opts": [
+      [
+       "He is right, because the order of letters does not matter",
+       "GEO-BASIC6-LN-RAYNAME"
+      ],
+      [
+       "He is wrong, because the two rays begin at different points",
+       null
+      ],
+      [
+       "He is wrong, because ray OA is longer than ray AO",
+       "GEO-BASIC6-LN-LENGTH"
+      ],
+      [
+       "He is wrong, because a ray has no end point at all",
+       "GEO-BASIC6-LN-ENDS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.3",
+   "seq": 3,
+   "facts_from": "pp. 52-53, 60",
+   "name": "Curves",
+   "mistakes": [
+    {
+     "code": "GEO-BASIC6-CRV-OPEN",
+     "short": "CON",
+     "text": "Mixes up open and closed: takes a curve whose ends do not meet as closed, or one with no gap as open"
+    },
+    {
+     "code": "GEO-BASIC6-CRV-SIMPLE",
+     "short": "CON",
+     "text": "Goes wrong on the word simple: takes it to mean closed, easy to draw or not bent, instead of a curve that does not cross itself"
+    },
+    {
+     "code": "GEO-BASIC6-CRV-STRAIGHT",
+     "short": "CON",
+     "text": "Thinks a straight line, or a figure with a straight part, cannot be a curve, instead of any figure drawn without lifting the pencil"
+    },
+    {
+     "code": "GEO-BASIC6-CRV-POLY",
+     "short": "CON",
+     "text": "Calls a figure with a curved part a polygon, instead of only a simple closed figure made up of line segments"
+    },
+    {
+     "code": "GEO-BASIC6-CRV-REGION",
+     "short": "CON",
+     "text": "Mixes up the interior, the boundary and the exterior of a closed figure, for example leaves the boundary out of the region"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is a simple curve?",
+     "hint": "Think of moving your pencil along it.",
+     "opts": [
+      [
+       "A curve that does not cross itself",
+       null
+      ],
+      [
+       "A curve that is quick and easy to draw",
+       "GEO-BASIC6-CRV-SIMPLE"
+      ],
+      [
+       "A curve that ends where it began",
+       "GEO-BASIC6-CRV-SIMPLE"
+      ],
+      [
+       "A curve that has no straight part",
+       "GEO-BASIC6-CRV-STRAIGHT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What do we call the interior of a closed figure together with its boundary?",
+     "hint": "It is all the space the figure covers, edge included.",
+     "opts": [
+      [
+       "Its polygon",
+       "GEO-BASIC6-CRV-POLY"
+      ],
+      [
+       "Its exterior",
+       "GEO-BASIC6-CRV-REGION"
+      ],
+      [
+       "Its interior",
+       "GEO-BASIC6-CRV-REGION"
+      ],
+      [
+       "Its region",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Write these capital letters in the usual way: C, D, S, U. Which one is a closed curve?",
+     "hint": "Which one has no gap?",
+     "opts": [
+      [
+       "S",
+       "GEO-BASIC6-CRV-OPEN"
+      ],
+      [
+       "U",
+       "GEO-BASIC6-CRV-OPEN"
+      ],
+      [
+       "C",
+       "GEO-BASIC6-CRV-OPEN"
+      ],
+      [
+       "D",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In mathematics, is a straight line also a curve?",
+     "hint": "Think of how you draw it with a pencil.",
+     "opts": [
+      [
+       "No, as every curve must bend at least once",
+       "GEO-BASIC6-CRV-STRAIGHT"
+      ],
+      [
+       "Only when it is joined to a part that is bent",
+       "GEO-BASIC6-CRV-STRAIGHT"
+      ],
+      [
+       "No, as a curve has to cross itself somewhere",
+       "GEO-BASIC6-CRV-SIMPLE"
+      ],
+      [
+       "Yes, as it can be drawn without lifting the pencil",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is a polygon?",
+     "hint": "It must be closed and have only straight sides.",
+     "opts": [
+      [
+       "A triangle",
+       null
+      ],
+      [
+       "A half circle",
+       "GEO-BASIC6-CRV-POLY"
+      ],
+      [
+       "The letter V",
+       "GEO-BASIC6-CRV-OPEN"
+      ],
+      [
+       "A circle",
+       "GEO-BASIC6-CRV-POLY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "A string lies on the floor. It goes from one nail to another nail in a wavy path and never crosses itself. What kind of curve does it make?",
+     "hint": "Check two things: do the ends meet, and does it cross itself?",
+     "opts": [
+      [
+       "Open but not simple",
+       "GEO-BASIC6-CRV-SIMPLE"
+      ],
+      [
+       "Closed and simple",
+       "GEO-BASIC6-CRV-OPEN"
+      ],
+      [
+       "Closed but not simple",
+       "GEO-BASIC6-CRV-OPEN"
+      ],
+      [
+       "Open and simple",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "A simple closed figure is made up of 3 line segments and 1 bent part. Which statement is true?",
+     "hint": "What must every side of a polygon be?",
+     "opts": [
+      [
+       "It is a closed figure but not a polygon",
+       null
+      ],
+      [
+       "It is a polygon with four sides",
+       "GEO-BASIC6-CRV-POLY"
+      ],
+      [
+       "It is a polygon with three sides",
+       "GEO-BASIC6-CRV-POLY"
+      ],
+      [
+       "It is not a curve, as it has straight parts",
+       "GEO-BASIC6-CRV-STRAIGHT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Write the capital letters C, D, L, O and S in the usual way. How many of them are closed curves?",
+     "hint": "Look for the letters with no loose ends.",
+     "check": "[k for k, loose in {\"C\": 2, \"D\": 0, \"L\": 2, \"O\": 0, \"S\": 2}.items() if loose == 0] == [\"D\", \"O\"]",
+     "opts": [
+      [
+       "2",
+       null
+      ],
+      [
+       "1",
+       "GEO-BASIC6-CRV-STRAIGHT"
+      ],
+      [
+       "3",
+       "GEO-BASIC6-CRV-OPEN"
+      ],
+      [
+       "5",
+       "GEO-BASIC6-CRV-OPEN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Some points are marked near a closed figure: 5 in its interior, 3 on its boundary and 4 in its exterior. How many of them are in the region of the figure?",
+     "hint": "Which two parts make up the region?",
+     "check": "5 + 3 == 8",
+     "opts": [
+      [
+       "5",
+       "GEO-BASIC6-CRV-REGION"
+      ],
+      [
+       "7",
+       "GEO-BASIC6-CRV-REGION"
+      ],
+      [
+       "8",
+       null
+      ],
+      [
+       "9",
+       "GEO-BASIC6-CRV-REGION"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A triangle and a square are made with matchsticks, one stick for each side. They are joined so that one stick is shared by both. How many sticks lie on the boundary of the whole figure?",
+     "hint": "Is the shared stick on the outside?",
+     "check": "3 + 4 - 1 == 6 and 6 - 1 == 5",
+     "opts": [
+      [
+       "5",
+       null
+      ],
+      [
+       "6",
+       "GEO-BASIC6-CRV-REGION"
+      ],
+      [
+       "7",
+       "GEO-BASIC6-CRV-REGION"
+      ],
+      [
+       "1",
+       "GEO-BASIC6-CRV-REGION"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A park has a wall all round it with no gap. A cat starts inside the park and crosses the wall 7 times. Where is the cat now?",
+     "hint": "Where is it after 1 crossing, 2 crossings and 3 crossings?",
+     "check": "7 % 2 == 1 and [\"inside\", \"outside\"][7 % 2] == \"outside\"",
+     "opts": [
+      [
+       "In the exterior, as 7 is an odd number",
+       null
+      ],
+      [
+       "It cannot be known, as a wall round a park is an open curve",
+       "GEO-BASIC6-CRV-OPEN"
+      ],
+      [
+       "On the boundary, as it crossed it so often",
+       "GEO-BASIC6-CRV-REGION"
+      ],
+      [
+       "In the interior, as it started there",
+       "GEO-BASIC6-CRV-REGION"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Anil says, \"Every simple curve is closed.\" Which example shows that he is wrong?",
+     "hint": "Find a curve that is simple and also open.",
+     "check": "[k for k, v in {\"S\": (0, 2), \"O\": (0, 0), \"triangle\": (0, 0)}.items() if v[0] == 0 and v[1] > 0] == [\"S\"]",
+     "opts": [
+      [
+       "The letter O, as it does not cross itself and it has no loose ends",
+       "GEO-BASIC6-CRV-OPEN"
+      ],
+      [
+       "The letter S, as it does not cross itself and its ends do not meet",
+       null
+      ],
+      [
+       "The letter C, as its two ends meet and it does not cross itself",
+       "GEO-BASIC6-CRV-OPEN"
+      ],
+      [
+       "A triangle, as it is closed but its straight sides cannot be a curve",
+       "GEO-BASIC6-CRV-STRAIGHT"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.4",
+   "seq": 4,
+   "facts_from": "pp. 54-55, 60",
+   "name": "Angles",
+   "mistakes": [
+    {
+     "code": "GEO-BASIC6-ANG-VERTEX",
+     "short": "NOT",
+     "text": "Takes a wrong point as the vertex or puts a wrong letter in the middle of the name, instead of the common end point of the two rays"
+    },
+    {
+     "code": "GEO-BASIC6-ANG-ARMS",
+     "short": "CON",
+     "text": "Names the arms wrongly: takes rays that do not start at the vertex, the segment joining the ends, or two points of the same arm, instead of the two rays from the vertex"
+    },
+    {
+     "code": "GEO-BASIC6-ANG-EXTEND",
+     "short": "CON",
+     "text": "Thinks the angle depends on how long the arms are drawn or stops where the drawing stops, instead of the arms being rays that go on and only the opening counting"
+    },
+    {
+     "code": "GEO-BASIC6-ANG-REGION",
+     "short": "CON",
+     "text": "Mixes up the interior of an angle, the angle itself (its vertex and arms) and the exterior"
+    },
+    {
+     "code": "GEO-BASIC6-ANG-COUNT",
+     "short": "CE",
+     "text": "Counts angles wrongly: takes only the smallest ones, or takes one angle with its letters turned round, such as ∠AOB and ∠BOA, as two different angles"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the common end point of the two rays of an angle called?",
+     "hint": "It is the corner of the angle.",
+     "opts": [
+      [
+       "The interior",
+       "GEO-BASIC6-ANG-REGION"
+      ],
+      [
+       "The exterior",
+       "GEO-BASIC6-ANG-REGION"
+      ],
+      [
+       "The arm",
+       "GEO-BASIC6-ANG-ARMS"
+      ],
+      [
+       "The vertex",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which point is the vertex of ∠PQR?",
+     "hint": "Look at the place of the letter in the name.",
+     "opts": [
+      [
+       "R",
+       "GEO-BASIC6-ANG-VERTEX"
+      ],
+      [
+       "All of P, Q and R",
+       "GEO-BASIC6-ANG-VERTEX"
+      ],
+      [
+       "Q",
+       null
+      ],
+      [
+       "P",
+       "GEO-BASIC6-ANG-VERTEX"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What are the arms of ∠PQR?",
+     "hint": "Both arms begin at the vertex.",
+     "opts": [
+      [
+       "Rays QP and PR",
+       "GEO-BASIC6-ANG-ARMS"
+      ],
+      [
+       "Rays PQ and RQ",
+       "GEO-BASIC6-ANG-ARMS"
+      ],
+      [
+       "Rays PQ and PR",
+       "GEO-BASIC6-ANG-VERTEX"
+      ],
+      [
+       "Rays QP and QR",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which is another name for ∠AOB?",
+     "hint": "The vertex must keep its place.",
+     "opts": [
+      [
+       "None, as ∠BOA is a different angle",
+       "GEO-BASIC6-ANG-COUNT"
+      ],
+      [
+       "∠ABO",
+       "GEO-BASIC6-ANG-VERTEX"
+      ],
+      [
+       "∠BOA",
+       null
+      ],
+      [
+       "∠OAB",
+       "GEO-BASIC6-ANG-VERTEX"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Three separate angles are drawn. How many arms and how many vertices are there in all?",
+     "hint": "Count for one angle first.",
+     "check": "3*2 == 6 and 3*1 == 3",
+     "opts": [
+      [
+       "6 arms and 3 vertices",
+       null
+      ],
+      [
+       "3 arms and 3 vertices",
+       "GEO-BASIC6-ANG-ARMS"
+      ],
+      [
+       "9 arms and 3 vertices",
+       "GEO-BASIC6-ANG-ARMS"
+      ],
+      [
+       "6 arms and 6 vertices",
+       "GEO-BASIC6-ANG-VERTEX"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Ria opens a door wider. What happens to the angle between the door and the line where it was closed?",
+     "hint": "Think of the opening, not of the door's size.",
+     "opts": [
+      [
+       "It becomes bigger only if the door is made longer",
+       "GEO-BASIC6-ANG-EXTEND"
+      ],
+      [
+       "It stays the same, as the door is still as long as before",
+       "GEO-BASIC6-ANG-EXTEND"
+      ],
+      [
+       "It becomes smaller, as the door looks shorter from there",
+       "GEO-BASIC6-ANG-EXTEND"
+      ],
+      [
+       "It becomes bigger, as the opening grows",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Point Y is beyond the drawn ends of the arms of ∠PQR. When the arms are made longer, Y lies between them. Where is Y?",
+     "hint": "The arms are rays. Do rays stop?",
+     "opts": [
+      [
+       "In the exterior, as it is past the ends of the arms",
+       "GEO-BASIC6-ANG-EXTEND"
+      ],
+      [
+       "In no part of the angle, until longer arms are drawn",
+       "GEO-BASIC6-ANG-EXTEND"
+      ],
+      [
+       "In the interior, as the arms go on without end",
+       null
+      ],
+      [
+       "On the angle itself, as it is between the arms",
+       "GEO-BASIC6-ANG-REGION"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Nine points are marked on a page with an angle. 3 are in its interior and 4 are on the angle itself. The rest are in its exterior. How many are in the exterior?",
+     "hint": "An angle divides the page into three parts.",
+     "check": "9 - 3 - 4 == 2",
+     "opts": [
+      [
+       "5",
+       "GEO-BASIC6-ANG-REGION"
+      ],
+      [
+       "6",
+       "GEO-BASIC6-ANG-REGION"
+      ],
+      [
+       "2",
+       null
+      ],
+      [
+       "7",
+       "GEO-BASIC6-ANG-REGION"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Rays OA, OB and OC start at O, and OB lies between OA and OC. Which arm do ∠AOB and ∠BOC share?",
+     "hint": "Write the two arms of each angle.",
+     "check": "{\"OA\", \"OB\"} & {\"OB\", \"OC\"} == {\"OB\"}",
+     "opts": [
+      [
+       "Ray BO",
+       "GEO-BASIC6-ANG-ARMS"
+      ],
+      [
+       "No arm, as they share only the vertex B",
+       "GEO-BASIC6-ANG-VERTEX"
+      ],
+      [
+       "Ray OB",
+       null
+      ],
+      [
+       "Line segment AC",
+       "GEO-BASIC6-ANG-ARMS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "The arms of an angle are ray KL and ray KM. N is another point on ray KM. Which is another name for this angle?",
+     "hint": "Use one point from each arm.",
+     "check": "[n for n in (\"LKN\", \"KLN\", \"LNK\", \"MKN\") if n[1] == \"K\" and set((n[0], n[2])) in (set(\"LM\"), set(\"LN\"))] == [\"LKN\"]",
+     "opts": [
+      [
+       "∠MKN",
+       "GEO-BASIC6-ANG-ARMS"
+      ],
+      [
+       "∠LNK",
+       "GEO-BASIC6-ANG-VERTEX"
+      ],
+      [
+       "∠LKN",
+       null
+      ],
+      [
+       "∠KLN",
+       "GEO-BASIC6-ANG-VERTEX"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Rays OA, OB, OC and OD start at O. They are drawn in this order inside one corner of a page. How many different angles can you name with two of these rays as arms?",
+     "hint": "Count the small angles, and then the bigger ones made by joining them.",
+     "check": "len([1 for a in range(4) for b in range(4) if a < b]) == 6",
+     "opts": [
+      [
+       "3",
+       "GEO-BASIC6-ANG-COUNT"
+      ],
+      [
+       "6",
+       null
+      ],
+      [
+       "4",
+       "GEO-BASIC6-ANG-COUNT"
+      ],
+      [
+       "12",
+       "GEO-BASIC6-ANG-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "At 4 o'clock, a small watch and a big wall clock both show the right time. In which one do the two hands make the bigger angle?",
+     "hint": "How many hour marks are there between the hands in each one?",
+     "check": "(4 - 12) % 12 == 4 and 4*30 == 120",
+     "opts": [
+      [
+       "The wall clock, as the tips of its hands are farther apart",
+       "GEO-BASIC6-ANG-EXTEND"
+      ],
+      [
+       "Neither, as the hands are 4 hour marks apart in both",
+       null
+      ],
+      [
+       "The small watch, as its hands are shorter",
+       "GEO-BASIC6-ANG-EXTEND"
+      ],
+      [
+       "The wall clock, as its hands are longer",
+       "GEO-BASIC6-ANG-EXTEND"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

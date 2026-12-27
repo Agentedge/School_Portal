@@ -1,0 +1,1340 @@
+{
+ "class": 6,
+ "subject": "Mathematics",
+ "chapter_no": 9,
+ "chapter_name": "Introduction to Algebra",
+ "source": "SCERT Telangana, Mathematics Class VI, English medium, 2025-26 edition, Chapter 9 Introduction to Algebra, pp. 119-127 (sections 9.1 to 9.6, Exercises 9.1 and 9.2) and the summary on p. 130",
+ "block": "A - patterns, variables, expressions and rules from geometry",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "9.1",
+   "seq": 1,
+   "facts_from": "pp. 119-123",
+   "name": "Patterns and making rules",
+   "mistakes": [
+    {
+     "code": "ALG-ALGE6-PAT-ADD",
+     "short": "CON",
+     "text": "Adds where the pattern multiplies: takes 3 + number of triangles, instead of 3 times the number of triangles"
+    },
+    {
+     "code": "ALG-ALGE6-PAT-JOIN",
+     "short": "CON",
+     "text": "Mixes up separate and joined shapes: counts a shared stick for both shapes, or uses the rule of a joined row for separate shapes, instead of looking at which sticks are shared"
+    },
+    {
+     "code": "ALG-ALGE6-PAT-EXTRA",
+     "short": "STEP",
+     "text": "Goes wrong with the extra number at the start of a pattern: leaves out the + 1 or counts it more than once, instead of adding it exactly once"
+    },
+    {
+     "code": "ALG-ALGE6-PAT-BACK",
+     "short": "STEP",
+     "text": "Turns the rule the wrong way round: multiplies to find the number of shapes, or divides to find the number of sticks, instead of the opposite"
+    },
+    {
+     "code": "ALG-ALGE6-PAT-NEXT",
+     "short": "CE",
+     "text": "Stops one shape too early or too late, or thinks that a rule gives only the next step, instead of using the rule for exactly the number asked"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Triangles are made with matchsticks. Each triangle is separate and needs 3 matchsticks. Which rule gives the number of matchsticks?",
+     "hint": "Think of 1, 2 and 3 triangles.",
+     "opts": [
+      [
+       "3 times the number of triangles",
+       null
+      ],
+      [
+       "2 times the number of triangles, and 1 more",
+       "ALG-ALGE6-PAT-JOIN"
+      ],
+      [
+       "3 more than the number of triangles",
+       "ALG-ALGE6-PAT-ADD"
+      ],
+      [
+       "The number of triangles divided by 3",
+       "ALG-ALGE6-PAT-BACK"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A face needs 2 black stickers for the eyes. How many stickers are needed for 9 faces?",
+     "hint": "Every face needs 2.",
+     "check": "2*9 == 18",
+     "opts": [
+      [
+       "11",
+       "ALG-ALGE6-PAT-ADD"
+      ],
+      [
+       "20",
+       "ALG-ALGE6-PAT-NEXT"
+      ],
+      [
+       "18",
+       null
+      ],
+      [
+       "4 and a half",
+       "ALG-ALGE6-PAT-BACK"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A square needs 4 matchsticks. How many matchsticks are needed for 12 separate squares?",
+     "hint": "No stick is shared here.",
+     "check": "4*12 == 48",
+     "opts": [
+      [
+       "48",
+       null
+      ],
+      [
+       "16",
+       "ALG-ALGE6-PAT-ADD"
+      ],
+      [
+       "37",
+       "ALG-ALGE6-PAT-JOIN"
+      ],
+      [
+       "44",
+       "ALG-ALGE6-PAT-NEXT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "You have 21 matchsticks. How many separate triangles can you make, with 3 matchsticks for each one?",
+     "hint": "How many threes are there in 21?",
+     "check": "21//3 == 7 and 21 % 3 == 0",
+     "opts": [
+      [
+       "7",
+       null
+      ],
+      [
+       "63",
+       "ALG-ALGE6-PAT-BACK"
+      ],
+      [
+       "18",
+       "ALG-ALGE6-PAT-ADD"
+      ],
+      [
+       "8",
+       "ALG-ALGE6-PAT-NEXT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The rule for stickers is \"2 times the number of faces\". How does the rule help us?",
+     "hint": "Could you use it for 69 faces?",
+     "opts": [
+      [
+       "It gives the stickers for any number of faces",
+       null
+      ],
+      [
+       "It gives the stickers only for the next face",
+       "ALG-ALGE6-PAT-NEXT"
+      ],
+      [
+       "It tells us to add 2 to the number of faces",
+       "ALG-ALGE6-PAT-ADD"
+      ],
+      [
+       "It tells us to take half the number of faces",
+       "ALG-ALGE6-PAT-BACK"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Squares are made in a row with matchsticks. Each new square shares one side with the square before it. 1 square needs 4 sticks, 2 squares need 7 and 3 squares need 10. How many sticks do 6 squares need?",
+     "hint": "How many sticks does each new square add?",
+     "check": "4 + 3*(6 - 1) == 19 and 3*6 + 1 == 19",
+     "opts": [
+      [
+       "24",
+       "ALG-ALGE6-PAT-JOIN"
+      ],
+      [
+       "18",
+       "ALG-ALGE6-PAT-EXTRA"
+      ],
+      [
+       "16",
+       "ALG-ALGE6-PAT-NEXT"
+      ],
+      [
+       "19",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A pattern of 1, 2, 3 and 4 squares needs 4, 7, 10 and 13 matchsticks. Which rule fits all four?",
+     "hint": "Test each rule on all the numbers.",
+     "check": "[3*s + 1 for s in (1, 2, 3, 4)] == [4, 7, 10, 13]",
+     "opts": [
+      [
+       "3 times the number of squares",
+       "ALG-ALGE6-PAT-EXTRA"
+      ],
+      [
+       "4 times the number of squares",
+       "ALG-ALGE6-PAT-JOIN"
+      ],
+      [
+       "The number of squares, and 3 more",
+       "ALG-ALGE6-PAT-ADD"
+      ],
+      [
+       "3 times the number of squares, and 1 more",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "How many matchsticks fewer do you need for 5 squares joined in a row (each shares one side with the next) than for 5 separate squares?",
+     "hint": "Work out both numbers.",
+     "check": "4*5 - (3*5 + 1) == 4",
+     "opts": [
+      [
+       "5",
+       "ALG-ALGE6-PAT-EXTRA"
+      ],
+      [
+       "3",
+       "ALG-ALGE6-PAT-NEXT"
+      ],
+      [
+       "4",
+       null
+      ],
+      [
+       "0",
+       "ALG-ALGE6-PAT-JOIN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Triangles are joined in a row. The rule is: number of sticks = 2 times the number of triangles, and 1 more. Which numbers of sticks do we get for 1, 2, 3 and 4 triangles?",
+     "hint": "Put 1, 2, 3 and 4 into the rule.",
+     "check": "[2*n + 1 for n in (1, 2, 3, 4)] == [3, 5, 7, 9]",
+     "opts": [
+      [
+       "2, 4, 6, 8",
+       "ALG-ALGE6-PAT-EXTRA"
+      ],
+      [
+       "3, 5, 7, 9",
+       null
+      ],
+      [
+       "4, 5, 6, 7",
+       "ALG-ALGE6-PAT-ADD"
+      ],
+      [
+       "3, 6, 9, 12",
+       "ALG-ALGE6-PAT-JOIN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Squares are joined in a row, and each new square shares one side with the one before it. A row uses exactly 31 matchsticks. How many squares are in it?",
+     "hint": "Take away the one extra stick first.",
+     "check": "(31 - 1)//3 == 10 and 3*10 + 1 == 31",
+     "opts": [
+      [
+       "10",
+       null
+      ],
+      [
+       "7",
+       "ALG-ALGE6-PAT-JOIN"
+      ],
+      [
+       "11",
+       "ALG-ALGE6-PAT-NEXT"
+      ],
+      [
+       "94",
+       "ALG-ALGE6-PAT-BACK"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "4 squares joined in a row need 13 matchsticks. Moulika says, \"So 8 squares joined in a row need 26.\" What is the best reply?",
+     "hint": "Use the rule: 3 times the squares, and 1 more.",
+     "check": "3*4 + 1 == 13 and 3*8 + 1 == 25",
+     "opts": [
+      [
+       "She is wrong. 25 are needed, as the extra 1 comes only once",
+       null
+      ],
+      [
+       "She is wrong. 32 are needed, as every square has 4 sides",
+       "ALG-ALGE6-PAT-JOIN"
+      ],
+      [
+       "She is right, as twice the squares need twice the matchsticks",
+       "ALG-ALGE6-PAT-EXTRA"
+      ],
+      [
+       "She is wrong. 24 are needed, as every square adds 3",
+       "ALG-ALGE6-PAT-EXTRA"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The shapes in a pattern use 5, 8, 11, 14 and so on matchsticks. Which shape uses 26 matchsticks?",
+     "hint": "Each shape uses 3 more than the one before. What is extra at the start?",
+     "check": "[n for n in range(1, 100) if 3*n + 2 == 26] == [8] and [3*n + 2 for n in (1, 2, 3, 4)] == [5, 8, 11, 14]",
+     "opts": [
+      [
+       "The 8th shape",
+       null
+      ],
+      [
+       "No shape, as 26 is not in the 3 times table",
+       "ALG-ALGE6-PAT-EXTRA"
+      ],
+      [
+       "The 80th shape",
+       "ALG-ALGE6-PAT-BACK"
+      ],
+      [
+       "The 23rd shape",
+       "ALG-ALGE6-PAT-ADD"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "9.2",
+   "seq": 2,
+   "facts_from": "pp. 121-124",
+   "name": "Variable",
+   "mistakes": [
+    {
+     "code": "ALG-ALGE6-VAR-FIXED",
+     "short": "CON",
+     "text": "Thinks that a letter has one fixed value, such as 1, instead of a value that can change"
+    },
+    {
+     "code": "ALG-ALGE6-VAR-LABEL",
+     "short": "CON",
+     "text": "Takes the letter as a short name for a thing or a unit, instead of as a number"
+    },
+    {
+     "code": "ALG-ALGE6-VAR-BESIDE",
+     "short": "NOT",
+     "text": "Reads 2m as 2 + m or puts the value beside the 2 as a digit, instead of as 2 × m"
+    },
+    {
+     "code": "ALG-ALGE6-VAR-LETTER",
+     "short": "CON",
+     "text": "Thinks that the choice of the letter matters, or that its place in the alphabet is its value, instead of seeing that any letter can stand for the number"
+    },
+    {
+     "code": "ALG-ALGE6-VAR-MIX",
+     "short": "CON",
+     "text": "Mixes up the quantities in a rule: takes the letter for the price or the total when it stands for the number of things, or works the rule backwards, instead of checking what the letter stands for"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is a variable?",
+     "hint": "Think of m in the rule 2m for the stickers on m faces.",
+     "opts": [
+      [
+       "A letter that is the short name of a thing",
+       "ALG-ALGE6-VAR-LABEL"
+      ],
+      [
+       "A letter for a number that can change",
+       null
+      ],
+      [
+       "A letter for one number that never changes",
+       "ALG-ALGE6-VAR-FIXED"
+      ],
+      [
+       "A letter for its own place in the alphabet",
+       "ALG-ALGE6-VAR-LETTER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "The number of stickers for m faces is 2m. What does 2m mean?",
+     "hint": "Each face needs 2 stickers.",
+     "opts": [
+      [
+       "2 + m",
+       "ALG-ALGE6-VAR-BESIDE"
+      ],
+      [
+       "2 × m",
+       null
+      ],
+      [
+       "A two-digit number that begins with 2",
+       "ALG-ALGE6-VAR-BESIDE"
+      ],
+      [
+       "2 metres",
+       "ALG-ALGE6-VAR-LABEL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The number of stickers for m faces is 2m. How many stickers are needed when m = 7?",
+     "hint": "Put 7 in place of m.",
+     "check": "2*7 == 14",
+     "opts": [
+      [
+       "9",
+       "ALG-ALGE6-VAR-BESIDE"
+      ],
+      [
+       "14",
+       null
+      ],
+      [
+       "26",
+       "ALG-ALGE6-VAR-LETTER"
+      ],
+      [
+       "27",
+       "ALG-ALGE6-VAR-BESIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "One pen costs ₹7. Which rule gives the cost of n pens in rupees?",
+     "hint": "What is the cost of 2 pens, and of 3 pens?",
+     "check": "[sum([7]*n) for n in (1, 2, 3, 4)] == [7*n for n in (1, 2, 3, 4)]",
+     "opts": [
+      [
+       "7, as n is always 1",
+       "ALG-ALGE6-VAR-FIXED"
+      ],
+      [
+       "7n",
+       null
+      ],
+      [
+       "7 + n",
+       "ALG-ALGE6-VAR-BESIDE"
+      ],
+      [
+       "n ÷ 7",
+       "ALG-ALGE6-VAR-MIX"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The number of matchsticks for y triangles is 3y. Reema writes t for the number of triangles in place of y. What happens to the rule?",
+     "hint": "Does the number of matchsticks depend on the letter?",
+     "opts": [
+      [
+       "It is wrong, as only y can be used here",
+       "ALG-ALGE6-VAR-LETTER"
+      ],
+      [
+       "It becomes 3t and gives smaller numbers",
+       "ALG-ALGE6-VAR-LETTER"
+      ],
+      [
+       "It is right only because triangle begins with t",
+       "ALG-ALGE6-VAR-LABEL"
+      ],
+      [
+       "It becomes 3t and gives the same numbers",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The number of matchsticks for y triangles is 3y. What happens to the number of matchsticks when y goes up by 1?",
+     "hint": "Try y = 4 and y = 5.",
+     "check": "all(3*(y + 1) - 3*y == 3 for y in range(1, 50))",
+     "opts": [
+      [
+       "It goes up by 3",
+       null
+      ],
+      [
+       "It changes to 3z",
+       "ALG-ALGE6-VAR-LETTER"
+      ],
+      [
+       "It goes up by 1",
+       "ALG-ALGE6-VAR-BESIDE"
+      ],
+      [
+       "It stays the same",
+       "ALG-ALGE6-VAR-FIXED"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "The cost of m bags is ₹90m. What does the letter m stand for?",
+     "hint": "What do we multiply by 90?",
+     "opts": [
+      [
+       "The cost of all the bags",
+       "ALG-ALGE6-VAR-MIX"
+      ],
+      [
+       "The number of bags",
+       null
+      ],
+      [
+       "The word \"money\"",
+       "ALG-ALGE6-VAR-LABEL"
+      ],
+      [
+       "The cost of one bag",
+       "ALG-ALGE6-VAR-MIX"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The cost of q books is ₹23q. What is the price of one book?",
+     "hint": "Put q = 1.",
+     "check": "23*1 == 23",
+     "opts": [
+      [
+       "₹17",
+       "ALG-ALGE6-VAR-LETTER"
+      ],
+      [
+       "₹24",
+       "ALG-ALGE6-VAR-BESIDE"
+      ],
+      [
+       "₹23",
+       null
+      ],
+      [
+       "₹231",
+       "ALG-ALGE6-VAR-BESIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A fan has 3 blades, so n fans have 3n blades. A hall has fans with 36 blades in all. What is n?",
+     "hint": "3 times which number is 36?",
+     "check": "36//3 == 12 and 3*12 == 36",
+     "opts": [
+      [
+       "6",
+       "ALG-ALGE6-VAR-BESIDE"
+      ],
+      [
+       "12",
+       null
+      ],
+      [
+       "33",
+       "ALG-ALGE6-VAR-BESIDE"
+      ],
+      [
+       "108",
+       "ALG-ALGE6-VAR-MIX"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In a hall there are 4 chairs at each table. There are t tables and c chairs. Which rule is right, and why?",
+     "hint": "Test the rules with 2 tables.",
+     "check": "4*2 == 8 and 4*5 == 20 and 4*8 != 2 and 4 + 2 != 8",
+     "opts": [
+      [
+       "c = 4, as the number of chairs is always 4",
+       "ALG-ALGE6-VAR-FIXED"
+      ],
+      [
+       "c = 4 + t, as we put 4 chairs and the tables together",
+       "ALG-ALGE6-VAR-BESIDE"
+      ],
+      [
+       "4c = t, as 4 chairs go with one table",
+       "ALG-ALGE6-VAR-LABEL"
+      ],
+      [
+       "c = 4t, as each table brings 4 chairs",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "One rule uses 2m and another rule uses 2n. Anil says, \"m and n are different letters, so they can never stand for the same number.\" What is the best reply?",
+     "hint": "Can both letters take the value 5?",
+     "check": "any(2*m == 2*n for m in (5, 6) for n in (5, 6)) and any(2*m != 2*n for m in (5, 6) for n in (5, 6))",
+     "opts": [
+      [
+       "He is right, as n is always 1 more than m",
+       "ALG-ALGE6-VAR-LETTER"
+      ],
+      [
+       "He is right, as each letter has its own number",
+       "ALG-ALGE6-VAR-LETTER"
+      ],
+      [
+       "He is wrong, as every letter always stands for 1",
+       "ALG-ALGE6-VAR-FIXED"
+      ],
+      [
+       "He is wrong, as m and n can both be 5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A paper face needs 2 stickers and a paper flower needs 5 stickers. So m faces need 2m stickers and k flowers need 5k stickers. How many stickers are needed when m = 4 and k = 3?",
+     "hint": "Work out 2m and 5k, and then add.",
+     "check": "2*4 + 5*3 == 23",
+     "opts": [
+      [
+       "7",
+       "ALG-ALGE6-VAR-FIXED"
+      ],
+      [
+       "14",
+       "ALG-ALGE6-VAR-BESIDE"
+      ],
+      [
+       "77",
+       "ALG-ALGE6-VAR-BESIDE"
+      ],
+      [
+       "23",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "9.3",
+   "seq": 3,
+   "facts_from": "pp. 123-126",
+   "name": "Expressions with variables",
+   "mistakes": [
+    {
+     "code": "ALG-ALGE6-EXP-ORDER",
+     "short": "CON",
+     "text": "Writes a subtraction or division the wrong way round: writes 16 - 2y for \"16 is subtracted from 2y\", instead of 2y - 16"
+    },
+    {
+     "code": "ALG-ALGE6-EXP-OPER",
+     "short": "CON",
+     "text": "Chooses the wrong operation for the words: takes \"times\" as adding, or \"more than\" as multiplying, instead of the operation the words mean"
+    },
+    {
+     "code": "ALG-ALGE6-EXP-STEPS",
+     "short": "STEP",
+     "text": "Goes wrong when there are two steps: does them in the wrong order or does only one, instead of doing first what the statement does first"
+    },
+    {
+     "code": "ALG-ALGE6-EXP-CLOSE",
+     "short": "CON",
+     "text": "Joins a part with the letter and a part without it into one: writes 3m + 11 as 14m, instead of leaving the sum as it is"
+    },
+    {
+     "code": "ALG-ALGE6-EXP-WHO",
+     "short": "CON",
+     "text": "Gives the bigger or smaller amount to the wrong person, instead of checking who has more"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Tony got x marks. Ram got 5 marks more than Tony. How many marks did Ram get?",
+     "hint": "If Tony got 45, Ram got 50.",
+     "check": "45 + 5 == 50 and 56 + 5 == 61",
+     "opts": [
+      [
+       "x - 5",
+       "ALG-ALGE6-EXP-WHO"
+      ],
+      [
+       "x ÷ 5",
+       "ALG-ALGE6-EXP-OPER"
+      ],
+      [
+       "x + 5",
+       null
+      ],
+      [
+       "5x",
+       "ALG-ALGE6-EXP-OPER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which expression means \"y is divided by 4\"?",
+     "hint": "Try it with y = 20.",
+     "check": "20/4 == 5",
+     "opts": [
+      [
+       "y - 4",
+       "ALG-ALGE6-EXP-OPER"
+      ],
+      [
+       "4 ÷ y",
+       "ALG-ALGE6-EXP-ORDER"
+      ],
+      [
+       "y ÷ 4",
+       null
+      ],
+      [
+       "4y",
+       "ALG-ALGE6-EXP-OPER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Leela has p marbles. Renu has 3 marbles fewer than Leela. How many marbles does Renu have?",
+     "hint": "If Leela has 10, how many does Renu have?",
+     "check": "10 - 3 == 7",
+     "opts": [
+      [
+       "p ÷ 3",
+       "ALG-ALGE6-EXP-OPER"
+      ],
+      [
+       "p - 3",
+       null
+      ],
+      [
+       "p + 3",
+       "ALG-ALGE6-EXP-WHO"
+      ],
+      [
+       "3 - p",
+       "ALG-ALGE6-EXP-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Seema has p rupees and Raju has 2p rupees. Which sentence is true for every value of p that is more than 0?",
+     "hint": "2p means 2 × p.",
+     "opts": [
+      [
+       "Raju has 2 rupees more than Seema",
+       "ALG-ALGE6-EXP-OPER"
+      ],
+      [
+       "Raju has 2 rupees less than Seema",
+       "ALG-ALGE6-EXP-OPER"
+      ],
+      [
+       "Seema has twice as much as Raju",
+       "ALG-ALGE6-EXP-WHO"
+      ],
+      [
+       "Raju has twice as much as Seema",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which expression means \"5 is added to three times z\"?",
+     "hint": "First find three times z.",
+     "check": "3*4 + 5 == 17 and 3*(4 + 5) == 27",
+     "opts": [
+      [
+       "3 × (z + 5)",
+       "ALG-ALGE6-EXP-STEPS"
+      ],
+      [
+       "8z",
+       "ALG-ALGE6-EXP-CLOSE"
+      ],
+      [
+       "z + 3 + 5",
+       "ALG-ALGE6-EXP-OPER"
+      ],
+      [
+       "3z + 5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which expression means \"16 is subtracted from two times y\"?",
+     "hint": "What do you start with, and what do you take away?",
+     "check": "2*10 - 16 == 4 and 16 - 2*10 == -4",
+     "opts": [
+      [
+       "2 × (y - 16)",
+       "ALG-ALGE6-EXP-STEPS"
+      ],
+      [
+       "16 - 2y",
+       "ALG-ALGE6-EXP-ORDER"
+      ],
+      [
+       "y + 2 - 16",
+       "ALG-ALGE6-EXP-OPER"
+      ],
+      [
+       "2y - 16",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Suresh has y books. Rekha has 3 books more than twice the books of Suresh. How many books does Rekha have when y = 9?",
+     "hint": "Write the expression first.",
+     "check": "2*9 + 3 == 21",
+     "opts": [
+      [
+       "24",
+       "ALG-ALGE6-EXP-STEPS"
+      ],
+      [
+       "45",
+       "ALG-ALGE6-EXP-CLOSE"
+      ],
+      [
+       "21",
+       null
+      ],
+      [
+       "14",
+       "ALG-ALGE6-EXP-OPER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Which statement goes with the expression 2y - 5?",
+     "hint": "Which step comes first?",
+     "opts": [
+      [
+       "y is doubled, and then 5 is taken away",
+       null
+      ],
+      [
+       "5 is taken away from y, and then it is doubled",
+       "ALG-ALGE6-EXP-STEPS"
+      ],
+      [
+       "y is doubled, and then it is taken away from 5",
+       "ALG-ALGE6-EXP-ORDER"
+      ],
+      [
+       "2 is added to y, and then 5 is taken away",
+       "ALG-ALGE6-EXP-OPER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Farah has ₹100. She buys n pencils at ₹4 each. How many rupees does she have left?",
+     "hint": "How much do the n pencils cost?",
+     "check": "100 - 4*10 == 60 and 100 - 4*5 == 80",
+     "opts": [
+      [
+       "4n - 100",
+       "ALG-ALGE6-EXP-ORDER"
+      ],
+      [
+       "100 - 4n",
+       null
+      ],
+      [
+       "96n",
+       "ALG-ALGE6-EXP-CLOSE"
+      ],
+      [
+       "100 - n",
+       "ALG-ALGE6-EXP-STEPS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Gita has n books. Sita has 3 books more than Gita. Hari has twice as many books as Sita. How many books does Hari have when n = 7?",
+     "hint": "Find Sita's books before Hari's.",
+     "check": "2*(7 + 3) == 20",
+     "opts": [
+      [
+       "17",
+       "ALG-ALGE6-EXP-STEPS"
+      ],
+      [
+       "20",
+       null
+      ],
+      [
+       "8",
+       "ALG-ALGE6-EXP-WHO"
+      ],
+      [
+       "42",
+       "ALG-ALGE6-EXP-OPER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Tarun says that 3m + 11 is always the same as 14m. He tries m = 1 and gets 14 both times. What is the best reply?",
+     "hint": "Try one more value of m.",
+     "check": "3*1 + 11 == 14*1 and 3*2 + 11 == 17 and 14*2 == 28",
+     "opts": [
+      [
+       "He is right, as 3m + 11 can be joined into 14m",
+       "ALG-ALGE6-EXP-CLOSE"
+      ],
+      [
+       "He is right, as 3 and 11 make 14",
+       "ALG-ALGE6-EXP-CLOSE"
+      ],
+      [
+       "He is wrong, as m = 2 gives 17 and 28",
+       null
+      ],
+      [
+       "He is wrong, as 3m + 11 is the same as m + 14",
+       "ALG-ALGE6-EXP-OPER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "\"First take away 4 from x. Then multiply the result by 3.\" Nisha writes 3x - 4 for this. Is she right?",
+     "hint": "Try x = 10 in the statement and in her expression.",
+     "check": "3*(10 - 4) == 18 and 3*10 - 4 == 26",
+     "opts": [
+      [
+       "Yes, as it has × 3 and - 4 in it",
+       "ALG-ALGE6-EXP-STEPS"
+      ],
+      [
+       "No, it should be 3 × (4 - x)",
+       "ALG-ALGE6-EXP-ORDER"
+      ],
+      [
+       "No, it should be 3 × (x - 4)",
+       null
+      ],
+      [
+       "No, it should be x - 4 + 3",
+       "ALG-ALGE6-EXP-OPER"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "9.4",
+   "seq": 4,
+   "facts_from": "pp. 126-127",
+   "name": "Rules from geometry",
+   "mistakes": [
+    {
+     "code": "ALG-ALGE6-GEO-AREA",
+     "short": "CON",
+     "text": "Mixes up the rules for perimeter and area, instead of adding the sides for the perimeter and multiplying side by side for the area"
+    },
+    {
+     "code": "ALG-ALGE6-GEO-MISS",
+     "short": "STEP",
+     "text": "Leaves out some of the sides: takes l + b for the perimeter of a rectangle or 2s for a square, instead of adding all the sides"
+    },
+    {
+     "code": "ALG-ALGE6-GEO-PLUS",
+     "short": "CON",
+     "text": "Adds the number of sides to the side: takes s + 4 for the perimeter of a square, instead of 4 × s"
+    },
+    {
+     "code": "ALG-ALGE6-GEO-DOUBLE",
+     "short": "NOT",
+     "text": "Takes s × s as 2 × s, or 2l as l × l, instead of keeping \"two times\" and \"times itself\" apart"
+    },
+    {
+     "code": "ALG-ALGE6-GEO-SHAPE",
+     "short": "CON",
+     "text": "Uses the rule of another shape or takes all sides as equal, instead of looking at how many sides there are and which ones are equal"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "The side of a square is s. What is the rule for its perimeter?",
+     "hint": "Add its four equal sides.",
+     "opts": [
+      [
+       "2s",
+       "ALG-ALGE6-GEO-MISS"
+      ],
+      [
+       "4s",
+       null
+      ],
+      [
+       "s × s",
+       "ALG-ALGE6-GEO-AREA"
+      ],
+      [
+       "s + 4",
+       "ALG-ALGE6-GEO-PLUS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The perimeter of a square is 4s. What is the perimeter of a square with side 9 cm?",
+     "hint": "Put 9 in place of s.",
+     "check": "4*9 == 36",
+     "opts": [
+      [
+       "13 cm",
+       "ALG-ALGE6-GEO-PLUS"
+      ],
+      [
+       "81 cm",
+       "ALG-ALGE6-GEO-AREA"
+      ],
+      [
+       "36 cm",
+       null
+      ],
+      [
+       "18 cm",
+       "ALG-ALGE6-GEO-MISS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Each side of an equilateral triangle is a. What is the rule for its perimeter?",
+     "hint": "How many equal sides does it have?",
+     "check": "sum([5]*3) == 3*5 and sum([8]*3) == 3*8",
+     "opts": [
+      [
+       "a + 3",
+       "ALG-ALGE6-GEO-PLUS"
+      ],
+      [
+       "a × a",
+       "ALG-ALGE6-GEO-AREA"
+      ],
+      [
+       "3a",
+       null
+      ],
+      [
+       "4a",
+       "ALG-ALGE6-GEO-SHAPE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The area of a square is s × s. What is the area of a square with side 6 cm?",
+     "hint": "Put 6 in both places.",
+     "check": "6*6 == 36",
+     "opts": [
+      [
+       "36 square cm",
+       null
+      ],
+      [
+       "12 square cm",
+       "ALG-ALGE6-GEO-DOUBLE"
+      ],
+      [
+       "24 square cm",
+       "ALG-ALGE6-GEO-AREA"
+      ],
+      [
+       "10 square cm",
+       "ALG-ALGE6-GEO-PLUS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The perimeter of a rectangle with length l and breadth b is 2l + 2b. Why do we write 2l?",
+     "hint": "Look at the sides of a page.",
+     "opts": [
+      [
+       "We add the number 2 to the length",
+       "ALG-ALGE6-GEO-PLUS"
+      ],
+      [
+       "The length is multiplied by itself",
+       "ALG-ALGE6-GEO-DOUBLE"
+      ],
+      [
+       "Two of its sides have the length l",
+       null
+      ],
+      [
+       "A rectangle has only two sides",
+       "ALG-ALGE6-GEO-MISS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A rectangle has length l = 8 cm and breadth b = 5 cm. What is its perimeter?",
+     "hint": "Go all the way round.",
+     "check": "2*8 + 2*5 == 26",
+     "opts": [
+      [
+       "13 cm",
+       "ALG-ALGE6-GEO-MISS"
+      ],
+      [
+       "40 cm",
+       "ALG-ALGE6-GEO-AREA"
+      ],
+      [
+       "32 cm",
+       "ALG-ALGE6-GEO-SHAPE"
+      ],
+      [
+       "26 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "An isosceles triangle has two equal sides of length a. Its third side has length b. What is the rule for its perimeter?",
+     "hint": "Add its three sides.",
+     "check": "7 + 7 + 4 == 2*7 + 4 and 5 + 5 + 6 == 2*5 + 6",
+     "opts": [
+      [
+       "a + b",
+       "ALG-ALGE6-GEO-MISS"
+      ],
+      [
+       "a + b + 2",
+       "ALG-ALGE6-GEO-PLUS"
+      ],
+      [
+       "3a",
+       "ALG-ALGE6-GEO-SHAPE"
+      ],
+      [
+       "2a + b",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The perimeter of a square is 64 cm. What is its side s?",
+     "hint": "4 times which number is 64?",
+     "check": "64//4 == 16 and 4*16 == 64",
+     "opts": [
+      [
+       "16 cm",
+       null
+      ],
+      [
+       "8 cm",
+       "ALG-ALGE6-GEO-AREA"
+      ],
+      [
+       "32 cm",
+       "ALG-ALGE6-GEO-MISS"
+      ],
+      [
+       "60 cm",
+       "ALG-ALGE6-GEO-PLUS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Why do we write the perimeter of a square as 4s and not as just one number, such as 20 cm?",
+     "hint": "The letter s can take different values.",
+     "opts": [
+      [
+       "4s works for every shape with straight sides",
+       "ALG-ALGE6-GEO-SHAPE"
+      ],
+      [
+       "4s works for the area of the square as well",
+       "ALG-ALGE6-GEO-AREA"
+      ],
+      [
+       "4s works for a square of any size",
+       null
+      ],
+      [
+       "4s tells us that the side grows by 4",
+       "ALG-ALGE6-GEO-PLUS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The side of a square is s cm. Each side is made 1 cm longer. How does the perimeter change?",
+     "hint": "Try s = 5 and s = 6.",
+     "check": "all(4*(s + 1) - 4*s == 4 for s in range(1, 60))",
+     "opts": [
+      [
+       "It goes up by 4 cm",
+       null
+      ],
+      [
+       "It goes up by 1 cm",
+       "ALG-ALGE6-GEO-PLUS"
+      ],
+      [
+       "It goes up by more when s is bigger",
+       "ALG-ALGE6-GEO-AREA"
+      ],
+      [
+       "It goes up by 2 cm",
+       "ALG-ALGE6-GEO-MISS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "The side of a square is 4 cm. Rahul finds that 4s = 16 and s × s = 16. He says, \"So the rules for perimeter and area are the same.\" What is the best reply?",
+     "hint": "Try a square with side 5 cm.",
+     "check": "4*4 == 16 and 4*5 == 20 and 5*5 == 25",
+     "opts": [
+      [
+       "He is wrong, as 4s is 8 when s is 4",
+       "ALG-ALGE6-GEO-PLUS"
+      ],
+      [
+       "He is wrong, as side 5 cm gives 20 and 25",
+       null
+      ],
+      [
+       "He is right, as both rules give the same for every square",
+       "ALG-ALGE6-GEO-AREA"
+      ],
+      [
+       "He is wrong, as s × s is 8 when s is 4",
+       "ALG-ALGE6-GEO-DOUBLE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A wire is bent into a square with side 9 cm. The same wire is then bent into a rectangle of length 12 cm. What is the breadth of the rectangle?",
+     "hint": "The perimeter stays the same.",
+     "check": "4*9 == 36 and 2*12 + 2*6 == 36",
+     "opts": [
+      [
+       "12 cm",
+       "ALG-ALGE6-GEO-MISS"
+      ],
+      [
+       "24 cm",
+       "ALG-ALGE6-GEO-MISS"
+      ],
+      [
+       "6 and 3/4 cm",
+       "ALG-ALGE6-GEO-AREA"
+      ],
+      [
+       "6 cm",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
