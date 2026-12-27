@@ -222,6 +222,48 @@
     .ps-tile { min-height:56px; padding:6px 4px; border-radius:8px; background:var(--pale); color:var(--navy); border:1px solid var(--navy); font-size:13px; font-weight:700; cursor:pointer;
       display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3px; }
     @media (min-width:480px) { .ps-tile { flex-direction:row; gap:8px; font-size:14px; } }
+
+    /* ── Mistake fixes (Stage 28), in the Open school look the owner picked: coral, blue and white ── */
+    :root { --p-ink:#10283d; --p-sub:#526575; --p-card:#fff; --p-under:#c1d2df; --p-line:#d3dee7; --p-main:#1f6aa5; --p-dark:#0f3c60; --p-warm:#c2452b; --p-wrong:#a5341b; --p-wood:#7d5a3c; }   /* read by FIX_PICTURES */
+    .fx { --fi:#10283d; --fs:#526575; --fa:#1a5d94; --fd:#0f3c60; --fh:#c2452b; --fhb:#fbe4dc; --fhi:#96301a; --fw:#e6edf3; --fp:#e2eef8;
+      display:flex; flex-direction:column; gap:14px; color:var(--fi); font-size:16px; line-height:1.45; }
+    .fx h1, .fx h2 { font-family:var(--head); font-weight:700; letter-spacing:-0.01em; line-height:1.15; } .fx h1 { font-size:27px; } .fx h2 { font-size:19px; } .fx h2 small { font:600 14px var(--body); color:var(--fs); margin-left:6px; }
+    .fx button { cursor:pointer; text-align:left; border:none; background:none; color:inherit; font-size:inherit; }
+    .fx-back { white-space:nowrap; align-self:flex-start; display:flex; align-items:center; gap:7px; font-weight:700; color:var(--fs) !important; font-size:15px !important; }
+    .fx-sub { color:var(--fs); font-size:14px; }
+    .fx-card, .fx-row { border-radius:16px; background:linear-gradient(#fff,#f8fbfd) !important; box-shadow:0 0 0 1px #d7e2eb, 0 2px 0 #c1d2df, 0 9px 18px -8px rgba(16,50,82,.28); }
+    .fx-card { padding:15px 17px 17px; } .fx-card.ok { background:var(--fp) !important; box-shadow:0 0 0 1px #bcd4e8; } .fx-card > h2 { margin-bottom:8px; }
+    .fx-row { display:flex; align-items:center; gap:13px; width:100%; min-height:64px; padding:11px 13px 12px 15px; color:inherit; text-decoration:none; }
+    .fx-row > .tx { flex:1; min-width:0; } .fx-row b { display:block; font-weight:700; line-height:1.25; overflow-wrap:anywhere; } .fx-row small { display:block; color:var(--fs); font-size:14px; line-height:1.35; }
+    .fx-tag { flex:none; font-weight:700; font-size:13px; padding:6px 11px; border-radius:15px; background:var(--fp); color:#164a75; white-space:nowrap; } .fx-tag.hot { background:var(--fhb); color:var(--fhi); }
+    .fx-play { flex:none; width:42px; height:42px; display:grid; place-items:center; border-radius:12px; background:var(--fhb); color:var(--fh); }
+    .fx-paper { font-size:20px; font-weight:600; line-height:1.7; overflow-wrap:anywhere; } .fx-bad { color:var(--fhi); border:2.5px solid var(--fh); border-radius:50%/48%; padding:0 9px 1px; white-space:nowrap; }
+    .fx .fx-btn { min-height:48px; padding:6px 18px; border-radius:13px; font-weight:700; font-size:15px; text-align:center; background:#fff; box-shadow:0 0 0 1px #bdd0de, 0 2px 0 #bdd0de; }
+    .fx .fx-btn.main { background:var(--fa); color:#fff; box-shadow:0 2px 0 var(--fd); } .fx .fx-btn:disabled { background:var(--fw); color:var(--fs); box-shadow:none; cursor:default; }
+    .fx-stage { border-radius:20px; padding:15px 14px 16px; background:linear-gradient(#dfe8ef,#f1f5f8); box-shadow:inset 0 0 0 1px #cfdce6; } .fx-pic { max-width:620px; margin:0 auto; } .fx-pic svg { display:block; width:100%; height:auto; margin:6px 0 10px; }
+    .fx-pic .ask { font-weight:700; font-size:15px; line-height:1.35; } .fx-pic .ctl { display:flex; flex-wrap:wrap; gap:9px; } .fx-pic .grp { display:flex; gap:6px; }
+    .fx .chip { min-height:44px; min-width:44px; padding:5px 14px; border-radius:12px; background:#fff; box-shadow:0 0 0 1px #bdd0de, 0 2px 0 #bdd0de; font-weight:700; font-size:15px; white-space:nowrap; text-align:center; }
+    .fx .chip[aria-pressed=true] { background:var(--fa); color:#fff; box-shadow:0 2px 0 var(--fd); } .fx .chip:disabled { color:#6a7c8b; background:transparent; box-shadow:0 0 0 1px #cfdce6; cursor:default; }
+    .fx .sl { display:flex; align-items:center; gap:10px; width:100%; min-height:44px; font-weight:700; font-size:15px; } .fx .sl input { flex:1; min-width:0; height:44px; accent-color:var(--fa); } .fx .sl output { min-width:24px; text-align:right; }
+    .fx-finds { list-style:none; display:grid; gap:11px; } .fx-finds li { display:flex; gap:11px; font-size:15px; line-height:1.4; color:var(--fs); } .fx-finds i { flex:none; width:26px; height:26px; display:grid; place-items:center; border-radius:9px; background:var(--fw); font:700 14px/1 var(--body); }
+    .fx-finds .on { color:var(--fi); font-weight:600; } .fx-finds .on i { background:var(--fa); color:#fff; }
+    .fx .fx-opt { display:block; width:100%; min-height:48px; padding:9px 15px; margin-top:9px; border-radius:13px; background:#fff; box-shadow:0 0 0 1px #bdd0de, 0 2px 0 #bdd0de; font-weight:600; } .fx .fx-opt.right { background:var(--fa); color:#fff; } .fx .fx-opt.wrong { background:var(--fhb); color:var(--fhi); box-shadow:0 0 0 2px var(--fh); }
+    .fx-say { min-height:22px; margin:10px 0; font-weight:600; font-size:15px; }
+    .fx-tick { display:flex; align-items:center; gap:12px; min-height:46px; font-weight:600; font-size:15px; line-height:1.3; cursor:pointer; } .fx-tick input { flex:none; }
+    .fx-key { display:flex; flex-wrap:wrap; gap:6px 16px; font-size:14px; font-weight:600; color:var(--fs); } .fx-key i { display:inline-block; width:14px; height:14px; border-radius:5px; margin-right:7px; vertical-align:-2px; background:var(--fh); } .fx-key .done { background:var(--fa); } .fx-key .may { background:#fff; box-shadow:inset 0 0 0 3px var(--fh); }
+    /* the 3D classroom: one ready-made picture; the board and the desks are placed in per cent of it */
+    .fx-room { position:relative; overflow:hidden; border-radius:20px; aspect-ratio:1222/1310; background:linear-gradient(#dfe8ef,#f1f5f8); container-type:inline-size; } .fx-room img { position:absolute; inset:0; width:100%; height:100%; }
+    .fx-world { position:absolute; width:106.38%; aspect-ratio:1300/1560; left:-3.19%; top:-7.14%; }
+    .fx-board { position:absolute; left:33.54%; top:15%; width:32.92%; height:7.44%; display:grid; place-items:center; clip-path:polygon(0 0,100% 0,97.9% 100%,2.3% 100%); background:linear-gradient(100deg,#2a5145,#1c3d34); color:#f4f6ee; font-family:var(--head); font-weight:600; font-size:15px; font-size:3.9cqw; line-height:1.1; white-space:nowrap; }
+    .fx .fx-seat { position:absolute; width:46px; height:46px; margin:-23px 0 0 -23px; display:grid; place-items:center; }
+    .fx-seat span { min-width:25px; padding:0 5px; height:23px; border-radius:8px; background:rgba(255,255,255,.95); color:var(--fi); font-size:13px; font-weight:700; line-height:23px; text-align:center; box-shadow:0 1px 4px rgba(8,22,36,.4); }
+    .fx-seat.may span { box-shadow:inset 0 0 0 2.5px var(--fh); } .fx-seat.hot span { background:var(--fh); color:#fff; } .fx-seat.done span { background:var(--fa); color:#fff; } .fx-seat.on span { outline:3px solid var(--fi); outline-offset:2px; }
+    .fx-extra { display:flex; flex-wrap:wrap; gap:8px; } .fx-extra .fx-seat { position:static; margin:0; }
+    .fx-big { display:block !important; position:fixed; inset:0; z-index:300; overflow:auto; background:#f1f5f8; padding:16px 18px 40px; } .fx-big header { display:flex; align-items:center; justify-content:space-between; gap:16px; }
+    .fx-side, .fx-two { display:flex; flex-direction:column; gap:14px; min-width:0; }
+    @media (min-width:1024px) { .fx h1 { font-size:32px; } .fx-two { display:grid; grid-template-columns:minmax(0, 1fr) minmax(0, 1.15fr); gap:20px; align-items:start; } .fx-two > .fx-side:first-child, .fx-two > .fx-stage { position:sticky; top:16px; order:2; } .fx-big { padding:28px 40px; } .fx-big h1 { font-size:44px; } .fx-big .fx-finds li { font-size:20px; } .fx-seat span { font-size:14px; } }
+    @media (max-width:359px) { .fx .fx-seat { height:36px; min-height:36px; margin-top:-18px; } .fx-bad { padding:0 6px 1px; } .fx-paper { font-size:18px; } }
+    .os-pane .fx-two { display:flex; } .os-pane .fx-two > * { position:static !important; order:0 !important; }   /* the floating page is one column */
   </style>
 </head>
 <body>
@@ -1286,6 +1328,7 @@ function FamilyHome({ role }) {
 
       {sec === "fix" && (
         <React.Fragment>
+          {role === "Student" && <StudentFixes />}
           <FamilyGaps studentId={s.student_id} role={role} empty={true} />
           <FamilyHabits studentId={s.student_id} role={role} onOpenProfile={()=>setProfile(true)} />
           <FamilyLinks studentId={s.student_id} part="missed" />
@@ -2110,6 +2153,404 @@ function MistakeProfile({ studentId, role, onBack, showToast }) {
             {(sk.reasons || []).length > 0 && <React.Fragment><br />Reasons given for not attempting: {sk.reasons.map(r=>r.reason + " (" + Number(r.n) + ")").join(", ")}</React.Fragment>}
           </div>
         </Card>)}
+    </div>);
+}
+
+// ─── Mistake fixes — Stage 28: a common mistake, a picture that shows why, two check questions, one video ───
+// It starts from the mistake. The marks suggest who needs it, a teacher of the subject checks it and gives it, then the student sees it.
+// The portal does not store what a student wrote, so every screen says "a common wrong answer".
+const FIX_SEATS = [[28.7,34.2],[39.2,34.1],[50.1,34.2],[60.7,34.2],[71.3,34.3],[27.7,40.3],[38.7,40.2],[50.3,40.3],[61.1,40],[72.4,40.1],[26.6,46.7],[38.3,46.6],[50.1,46.8],[62,46.9],[73.9,46.7],
+  [25.2,53.9],[37.9,54],[50,54.1],[62.7,54.1],[75,54],[23.6,62],[36.6,62],[50.3,62.3],[63.5,62],[76.6,62.3],[22.2,71.1],[35.9,71.4],[49.9,71.2],[64.3,71.3],[78.3,71.4]];
+const FIX_SOON = "Mistake fixes are not switched on yet.";
+function fixErrText(e) { return e && (e.code === "PGRST202" || e.code === "42883") ? FIX_SOON : dbErrText(e); }
+
+// The moving pictures. Each is a function (box, found): it draws into the box and calls found(i) when thing number i is discovered.
+const FIX_PICTURES = (() => {
+const col = n => getComputedStyle(document.documentElement).getPropertyValue('--p-' + n).trim() || '#000';
+const still = () => !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+const rad = d => d * Math.PI / 180, clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const F = "font-family=\"Inter,'Noto Sans Devanagari',sans-serif\"";
+const txt = (x, y, s, o = {}) => `<text x="${x}" y="${y}" ${F} font-size="${o.size || 14}" font-weight="${o.w || 650}" text-anchor="${o.a || 'start'}" fill="${o.fill || col('ink')}">${s}</text>`;
+// a raised tile with the same lower lip as the portal's own tiles
+const tile = (x, y, w, h, o = {}) => `<rect x="${x}" y="${y + (o.lip || 5)}" width="${w}" height="${h}" rx="${o.r || 10}" fill="${o.under || col('under')}"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${o.r || 10}" fill="${o.fill || col('card')}"${o.fill && o.fill !== col('card') ? '' : (' stroke="' + col('under') + '" stroke-width="1"')}/>`;
+function frame(box, ask, ctl, label, h = 280) {
+  box.innerHTML = `<p class="ask">${ask}</p><svg viewBox="0 0 360 ${h}" role="img" aria-label="${label}"></svg><div class="ctl">${ctl}</div>`;
+  return { svg: box.querySelector('svg'), ctl: box.querySelector('.ctl') };
+}
+const chips = (name, list, on) => list.map(([v, l]) => `<button type="button" class="chip" data-${name}="${v}" aria-pressed="${v === on}">${l}</button>`).join('');
+const group = (label, s) => `<div class="grp" role="group" aria-label="${label}">${s}</div>`;
+const press = (ctl, name, v) => ctl.querySelectorAll(`[data-${name}]`).forEach(b => b.setAttribute('aria-pressed', b.dataset[name] === v));
+
+/* Maths 1. A balance that stays level only when both sides change together. x is 4. */
+function balance(box, found) {
+  let b = 2, L = 4, R = 12, ang = 0, fair = true;
+  const { svg, ctl } = frame(box, 'Try the step in the answer. Then start again and keep it level.',
+    `<button type="button" class="chip" data-do="slip">Try 12 + 4</button><button type="button" class="chip" data-do="left">Take 1 off left</button><button type="button" class="chip" data-do="right">Take 1 off right</button><button type="button" class="chip" data-do="half">Halve both</button><button type="button" class="chip" data-do="reset">Start again</button>`,
+    'A balance with x boxes and weights', 272);
+  function draw() {
+    const c = [180, 76], arm = 104, a = rad(ang), e = s => [c[0] + s * arm * Math.cos(a), c[1] + s * arm * Math.sin(a)];
+    const wt = (x, y, side) => `<g data-off="${side}" style="cursor:pointer"><circle cx="${x}" cy="${y}" r="9" fill="${col('dark')}"/><circle cx="${x - 2.5}" cy="${y - 3}" r="3" fill="#fff" opacity=".35"/></g>`;
+    const pan = (p, side) => {
+      const y = p[1] + 104; let s = `<path d="M${p[0]} ${p[1]}L${p[0] - 60} ${y}M${p[0]} ${p[1]}L${p[0] + 60} ${y}" stroke="${col('sub')}" stroke-width="1.5"/><path d="M${p[0] - 66} ${y}h132q-10 18 -30 18h-72q-20 0 -30 -18z" fill="${col('wood')}"/>`;
+      if (side === 'left') {
+        for (let i = 0; i < b; i++) s += tile(p[0] - 54 + i * 34, y - 33, 30, 29, { r: 6, lip: 4, fill: col('main'), under: col('dark') }) + txt(p[0] - 39 + i * 34, y - 12, 'x', { a: 'middle', fill: '#fff', size: 17, w: 750 });
+        for (let i = 0; i < L; i++) s += wt(p[0] - 54 + b * 34 + 9 + (i % 2) * 20, y - 10 - Math.floor(i / 2) * 20, 'left');
+      } else for (let i = 0; i < R; i++) s += wt(p[0] - 50 + (i % 6) * 20, y - 10 - Math.floor(i / 6) * 20, 'right');
+      return s;
+    };
+    const left = (b > 1 ? b + 'x' : 'x') + (L ? ' + ' + L : ''), level = b * 4 + L === R, l = e(-1), r = e(1);
+    svg.innerHTML = `${txt(180, 34, ('' + left + ' ' + (level ? '=' : '≠') + ' ' + R), { a: 'middle', size: 24, w: 800, fill: level ? col('dark') : col('wrong') })}
+      <path d="M180 76V250M136 254H224" stroke="${col('wood')}" stroke-width="9" stroke-linecap="round"/>
+      <path d="M${l[0]} ${l[1]}L${r[0]} ${r[1]}" stroke="${col('wood')}" stroke-width="8" stroke-linecap="round"/><circle cx="180" cy="76" r="9" fill="${col('dark')}"/>${pan(l, 'left')}${pan(r, 'right')}`;
+  }
+  const want = () => clamp((R - b * 4 - L) * 2.2, -12, 12);
+  function act(k) {
+    if (k === 'slip') { b = 2; L = 0; R = 16; fair = false; } if (k === 'reset') { b = 2; L = 4; R = 12; fair = true; }
+    if (k === 'left' && L) L--; if (k === 'right' && R) R--;
+    if (k === 'half' && b === 2 && L % 2 === 0 && R % 2 === 0) { b = 1; L /= 2; R /= 2; }
+    if (k === 'slip') found(0); if (fair && !L && b === 2 && R === 8) found(1); if (fair && !L && b === 1 && R === 4) found(2);
+    ctl.querySelector('[data-do=half]').disabled = b === 1 || L % 2 === 1 || R % 2 === 1; ctl.querySelector('[data-do=left]').disabled = !L; ctl.querySelector('[data-do=right]').disabled = !R;
+    if (still() || !window.requestAnimationFrame) { ang = want(); draw(); return; }
+    const go = () => { if (!svg.isConnected) return; const w = want(); ang += (w - ang) * .2; if (Math.abs(w - ang) > .1) requestAnimationFrame(go); else ang = w; draw(); }; go();
+  }
+  ctl.onclick = e => { const k = e.target.closest('[data-do]'); if (k && !k.disabled) act(k.dataset.do); };
+  svg.onclick = e => { const o = e.target.closest('[data-off]'); if (o) act(o.dataset.off); };
+  draw();
+}
+
+/* Maths 2. A square of side x + 3. Their two pieces leave two gaps; each gap is a strip 3 by x. */
+function square(box, found) {
+  let x = 2; const on = { xx: false, nn: false, up: false, side: false };
+  const { svg, ctl } = frame(box, 'Fill the big square. Start with the answer, x² + 9.',
+    `<button type="button" class="chip" data-p="own">Put in x² + 9</button><button type="button" class="chip" data-p="up" aria-pressed="false">Top strip</button><button type="button" class="chip" data-p="side" aria-pressed="false">Side strip</button><label class="sl"><span>x</span><input type="range" min="1" max="5" step="1" value="2" aria-label="Value of x"><output>2</output></label>`,
+    'A square of side x plus 3 being filled with four pieces', 290);
+  const all = () => on.xx && on.nn && on.up && on.side;
+  function draw() {
+    const S = 190, u = S / (x + 3), a = x * u, n = 3 * u, X = 60, Y = 52, g = 2;
+    const piece = (px, py, w, h, label, val, fill, ink) => `<rect x="${px + g}" y="${py + g + 3}" width="${w - g * 2}" height="${h - g * 2 - 3}" rx="6" fill="${col('under')}"/><rect x="${px + g}" y="${py + g}" width="${w - g * 2}" height="${h - g * 2 - 4}" rx="6" fill="${fill}"/>${txt(px + w / 2, py + h / 2 + (h > 46 ? -1 : 4), label, { a: 'middle', size: 17, w: 750, fill: ink })}${h > 46 ? txt(px + w / 2, py + h / 2 + 17, val, { a: 'middle', size: 13, w: 550, fill: ink }) : ''}`;
+    const gap = (px, py, w, h) => `<rect x="${px + 3}" y="${py + 3}" width="${w - 6}" height="${h - 6}" rx="6" fill="none" stroke="${col('wrong')}" stroke-width="2" stroke-dasharray="6 5"/>${on.xx ? txt(px + w / 2, py + h / 2 + 5, 'gap', { a: 'middle', size: 14, fill: col('wrong') }) : ''}`;
+    const whole = (x + 3) ** 2, now = (on.xx ? x * x : 0) + (on.nn ? 9 : 0) + (on.up ? 3 * x : 0) + (on.side ? 3 * x : 0);
+    const br = (x1, x2, y, s) => `<path d="M${x1 + 2} ${y}H${x2 - 2}" stroke="${col('ink')}" stroke-width="2"/>${txt((x1 + x2) / 2, y - 7, s, { a: 'middle', size: 15, w: 750 })}`;
+    const bs = (y1, y2, s) => `<path d="M${X - 10} ${y1 + 2}V${y2 - 2}" stroke="${col('ink')}" stroke-width="2"/>${txt(X - 20, (y1 + y2) / 2 + 5, s, { a: 'end', size: 15, w: 750 })}`;
+    svg.innerHTML = `<rect x="${X}" y="${Y}" width="${S}" height="${S}" rx="8" fill="${col('card')}" stroke="${col('line')}" stroke-width="2"/>
+      ${br(X, X + a, Y - 10, 'x')}${br(X + a, X + S, Y - 10, '3')}${bs(Y, Y + n, '3')}${bs(Y + n, Y + S, 'x')}
+      ${on.xx ? piece(X, Y + n, a, a, 'x²', x * x, col('main'), '#fff') : ''}${on.nn ? piece(X + a, Y, n, n, '9', '3 × 3', col('dark'), '#fff') : ''}
+      ${on.up ? piece(X, Y, a, n, '3x', 3 * x, col('warm'), '#fff') : gap(X, Y, a, n)}${on.side ? piece(X + a, Y + n, n, a, '3x', 3 * x, col('warm'), '#fff') : gap(X + a, Y + n, n, a)}
+      ${txt(268, 92, 'Whole', { size: 13, w: 550, fill: col('sub') })}${txt(268, 116, ('' + (x + 3) + ' × ' + (x + 3)), { size: 15 })}${txt(268, 138, '= ' + whole, { size: 20, w: 800 })}
+      ${txt(268, 178, 'Filled', { size: 13, w: 550, fill: col('sub') })}${txt(268, 204, now, { size: 24, w: 800, fill: now === whole ? col('dark') : col('wrong') })}
+      ${txt(180, 278, all() ? '(x + 3)² = x² + 3x + 3x + 9' : on.xx ? 'x² + 9' + (on.up || on.side ? ' + 3x' : '') + ' is not enough' : 'The whole square is (x + 3)²', { a: 'middle', size: 17, w: 750, fill: all() ? col('dark') : on.xx ? col('wrong') : col('ink') })}`;
+    ctl.querySelectorAll('[data-p]').forEach(b => { const k = b.dataset.p; b.setAttribute('aria-pressed', k === 'own' ? on.xx : on[k]); });
+  }
+  ctl.onclick = e => { const b = e.target.closest('[data-p]'); if (!b) return; const k = b.dataset.p; if (k === 'own') { on.xx = on.nn = true; found(0); } else on[k] = !on[k]; if (all()) found(1); draw(); };
+  const r = ctl.querySelector('input'); r.oninput = () => { x = +r.value; ctl.querySelector('output').textContent = x; if (all()) found(2); draw(); };
+  draw();
+}
+
+/* Maths 3. Walk to a point: across first, then up. */
+function grid(box, found) {
+  let p = [0, 0]; const U = 25, O = [180, 145], N = 5;
+  const { svg, ctl } = frame(box, 'Tap the grid, or use the sliders, to walk to a point.',
+    `<label class="sl"><span>Across</span><input type="range" min="-5" max="5" value="0" data-a="0" aria-label="Steps across"><output>0</output></label><label class="sl"><span>Up</span><input type="range" min="-5" max="5" value="0" data-a="1" aria-label="Steps up"><output>0</output></label>`,
+    'A grid with a path from the centre to a point', 306);
+  function draw() {
+    let g = ''; for (let i = -N; i <= N; i++) g += `<path d="M${O[0] + i * U} ${O[1] - N * U}V${O[1] + N * U}M${O[0] - N * U} ${O[1] + i * U}H${O[0] + N * U}" stroke="${col('line')}" stroke-width="1"/>` + (i ? txt(O[0] + i * U, O[1] + 14, i < 0 ? '−' + -i : i, { a: 'middle', size: 10.5, w: 550, fill: col('sub') }) + txt(O[0] - 6, O[1] - i * U + 4, i < 0 ? '−' + -i : i, { a: 'end', size: 10.5, w: 550, fill: col('sub') }) : '');
+    const [a, b] = p, X = O[0] + a * U, Y = O[1] - b * U, n = v => v < 0 ? '−' + -v : v, mark = (q, s, c) => `<circle cx="${O[0] + q[0] * U}" cy="${O[1] - q[1] * U}" r="8" fill="none" stroke="${c}" stroke-width="2.5" stroke-dasharray="4 3"/>${txt(O[0] + q[0] * U + 13, O[1] - q[1] * U + 5, s, { size: 13, fill: c })}`;
+    const way = (a || b) ? `${a ? Math.abs(a) + (a > 0 ? ' right' : ' left') : '0 across'}, ${b ? Math.abs(b) + (b > 0 ? ' up' : ' down') : '0 up'}` : 'Start at the centre';
+    svg.innerHTML = `<rect x="${O[0] - N * U}" y="${O[1] - N * U}" width="${N * U * 2}" height="${N * U * 2}" fill="${col('card')}"/>${g}<path d="M${O[0] - N * U} ${O[1]}H${O[0] + N * U}M${O[0]} ${O[1] - N * U}V${O[1] + N * U}" stroke="${col('ink')}" stroke-width="2"/>
+      ${txt(O[0] + N * U + 8, O[1] + 5, 'x', { size: 16, w: 750 })}${txt(O[0], O[1] - N * U - 7, 'y', { a: 'middle', size: 16, w: 750 })}
+      ${a === 5 && b === 2 ? '' : mark([5, 2], '', col('wrong'))}
+      ${a ? ('<path d="M' + O[0] + ' ' + O[1] + 'H' + X + '" stroke="' + col('main') + '" stroke-width="6" stroke-linecap="round"/>') : ''}${b ? ('<path d="M' + X + ' ' + O[1] + 'V' + Y + '" stroke="' + col('warm') + '" stroke-width="6" stroke-linecap="round"/>') : ''}<circle cx="${X}" cy="${Y}" r="8" fill="${col('dark')}" stroke="#fff" stroke-width="2"/>
+      ${txt(180, 297, ('(' + n(a) + ', ' + n(b) + '): ' + way), { a: 'middle', size: 17, w: 750 })}`;
+  }
+  const set = (a, b) => { p = [clamp(a, -N, N), clamp(b, -N, N)]; ctl.querySelectorAll('input').forEach(i => { i.value = p[+i.dataset.a]; i.parentNode.querySelector('output').textContent = p[+i.dataset.a]; });
+    const k = p.join(); if (k === '5,2') found(0); if (k === '2,5') found(1); if (k === '-2,5') found(2); draw(); };
+  svg.onclick = e => { const q = svg.getBoundingClientRect(), s = 360 / q.width; set(Math.round(((e.clientX - q.left) * s - O[0]) / U), Math.round((O[1] - (e.clientY - q.top) * s) / U)); };
+  ctl.oninput = e => { const i = e.target; if (i.dataset.a) set(i.dataset.a === '0' ? +i.value : p[0], i.dataset.a === '1' ? +i.value : p[1]); };
+  draw();
+}
+
+/* a row of Hindi words with an arrow from one to the word it follows */
+function words(parts, from, to, foot, head, under) {
+  const tot = parts.reduce((a, q) => a + q[1], 0) + 10 * (parts.length - 1); let x = 180 - tot / 2; const X = parts.map(q => { const v = x; x += q[1] + 10; return v; }), mid = i => X[i] + parts[i][1] / 2;
+  return `<path d="M${mid(from)} 76C${mid(from)} 22 ${mid(to)} 22 ${mid(to)} 66" fill="none" stroke="${col('warm')}" stroke-width="5"/><path d="M${mid(to)} 78l-9 -15h18z" fill="${col('warm')}"/>
+    ${parts.map((q, i) => { const hot = i === from || i === to; return tile(X[i], 82, q[1], 56, { fill: hot ? col('main') : col('card'), under: hot ? col('dark') : col('under') }) + txt(mid(i), 118, q[0], { a: 'middle', size: 22, w: 700, fill: hot ? '#fff' : col('ink') }) + (under[i] ? txt(mid(i), 164, under[i], { a: 'middle', size: 13, w: 500 }) : ''); }).join('')}
+    ${head ? txt(14, 24, head, { fill: col('sub') }) : ''}${txt(180, 208, foot, { a: 'middle', size: 17, w: 750 })}`;
+}
+
+/* Hindi 1. Which word the verb is tied to, with ने and without it. */
+function verb(box, found) {
+  let who = 'राम', what = 'रोटी', ne = 'yes'; const fem = { 'राम': false, 'मीरा': true, 'रोटी': true, 'आम': false }, g = w => fem[w] ? 'feminine' : 'masculine';
+  const { svg, ctl } = frame(box, 'Change each word. Watch which one the verb follows.', group('Who', chips('who', [['राम', 'राम'], ['मीरा', 'मीरा']], who)) + group('What', chips('what', [['रोटी', 'रोटी'], ['आम', 'आम']], what)) + group('Tense', chips('ne', [['yes', 'Past, with ने'], ['no', 'Present, no ने']], ne)), 'A Hindi sentence with an arrow from the verb to the word it follows', 226);
+  function draw() {
+    const on = ne === 'yes', boss = on ? what : who, f = fem[boss], v = on ? (f ? 'खाई' : 'खाया') : (f ? 'खाती है' : 'खाता है');
+    svg.innerHTML = on ? words([[who, 74], ['ने', 44], [what, 74], [v, 88]], 3, 2, `The verb follows ${boss}`, 'Past: ate', [g(who), '', g(what), '']) : words([[who, 80], [what, 80], [v, 116]], 2, 0, `The verb follows ${boss}`, 'Present: eats', [g(who), g(what), '']);
+  }
+  ctl.onclick = e => { const b = e.target.closest('button'); if (!b) return; const d = b.dataset, on = ne === 'yes';
+    if (d.who) { if (d.who !== who && on) found(0); who = d.who; press(ctl, 'who', who); } if (d.what) { if (d.what !== what && on) found(1); what = d.what; press(ctl, 'what', what); }
+    if (d.ne) { ne = d.ne; press(ctl, 'ne', ne); if (ne === 'no') found(2); } draw(); };
+  draw();
+}
+
+/* Hindi 2. का, की, के follow the thing owned, not the owner. */
+function owner(box, found) {
+  let who = 'राम', what = 'बहन'; const T = { 'बहन': ['की', 'sister: feminine'], 'भाई': ['का', 'brother: masculine'], 'जूते': ['के', 'shoes: masculine, many'] };
+  const { svg, ctl } = frame(box, 'Change the owner. Then change what is owned.', group('Owner', chips('who', [['राम', 'राम'], ['मीरा', 'मीरा']], who)) + group('Owned', chips('what', [['बहन', 'बहन'], ['भाई', 'भाई'], ['जूते', 'जूते']], what)), 'Two Hindi words joined by का, की or के, with an arrow to the word it follows', 226);
+  const draw = () => { svg.innerHTML = words([[who, 90], [T[what][0], 62], [what, 90]], 1, 2, `${T[what][0]} follows ${what}`, '', [who === 'राम' ? 'masculine' : 'feminine', '', '']) + txt(180, 188, T[what][1], { a: 'middle', size: 14, w: 550 }); };
+  ctl.onclick = e => { const b = e.target.closest('button'); if (!b) return; const d = b.dataset; if (d.who) { if (d.who !== who) found(0); who = d.who; press(ctl, 'who', who); } if (d.what) { what = d.what; press(ctl, 'what', what); if (what === 'भाई') found(1); if (what === 'जूते') found(2); } draw(); };
+  draw();
+}
+
+/* Hindi 3. A short sound and a long sound make two different words. */
+function matra(box, found) {
+  const W = { pita: [['पिता', 'father'], ['पीता', 'drinks']], din: [['दिन', 'day'], ['दीन', 'poor']], mil: [['मिल', 'meet'], ['मील', 'mile']] }; let w = 'pita', s = 1;
+  const { svg, ctl } = frame(box, 'Say each word aloud. Hold the long one for two beats.', group('Word', chips('w', [['pita', 'पिता'], ['din', 'दिन'], ['mil', 'मिल']], w)) + group('Sound', chips('s', [['0', 'Short इ'], ['1', 'Long ई']], '1')), 'A short and a long form of a Hindi word, with one beat and two beats', 226);
+  function draw() {
+    svg.innerHTML = W[w].map((q, i) => { const x = i ? 190 : 20, on = i === s, ink = on ? '#fff' : col('ink'); let beats = '';
+      for (let k = 0; k <= i; k++) beats += `<rect x="${x + 75 - (i ? 37 : 17) + k * 40}" y="150" width="34" height="12" rx="6" fill="${on ? '#fff' : col('warm')}"/>`;
+      return `<g data-side="${i}" style="cursor:pointer">${tile(x, 40, 150, 140, { r: 14, fill: on ? col('main') : col('card'), under: on ? col('dark') : col('under') })}${txt(x + 75, 94, q[0], { a: 'middle', size: 36, w: 700, fill: ink })}${txt(x + 75, 126, q[1], { a: 'middle', size: 16, w: 650, fill: ink })}${beats}</g>`; }).join('')
+      + txt(95, 26, 'Short इ, one beat', { a: 'middle', size: 13, fill: col('sub') }) + txt(265, 26, 'Long ई, two beats', { a: 'middle', size: 13, fill: col('sub') }) + txt(180, 214, `${W[w][s][0]} means ${W[w][s][1]}`, { a: 'middle', size: 17, w: 750 });
+  }
+  const side = i => { s = i; press(ctl, 's', String(s)); if (w === 'pita' && s === 0) found(0); if (w === 'din') found(1); if (w === 'mil') found(2); draw(); };
+  ctl.onclick = e => { const b = e.target.closest('button'); if (!b) return; const d = b.dataset; if (d.w) { w = d.w; press(ctl, 'w', w); if (w === 'din' || w === 'mil') s = 0; side(s); } if (d.s) side(+d.s); };
+  svg.onclick = e => { const g = e.target.closest('[data-side]'); if (g) side(+g.dataset.side); };
+  draw();
+}
+return { balance, square, grid, verb, owner, matra };
+})();
+function FixPicture({ name, onFound }) {
+  const el = useRef(null), cb = useRef(onFound);
+  cb.current = onFound;
+  useEffect(()=>{ const draw = FIX_PICTURES[name], box = el.current; if (draw && box) draw(box, i=>cb.current(i)); return ()=>{ if (box) box.innerHTML = ""; }; }, [name]);
+  return <div className="fx-pic" ref={el} />;
+}
+function FixFinds({ c, seen }) {
+  return <ol className="fx-finds">{c.finds.map((t, i)=>{ const on = seen.indexOf(i) >= 0; return <li key={i} className={on ? "on" : ""}><i>{on ? <Ic n="check" s={16} /> : i + 1}</i><span>{on ? t : c.hints[i]}</span></li>; })}</ol>;
+}
+function FixAnswer({ c, children }) {
+  return (
+    <div className="fx-card">
+      <div className="fx-sub">{c.question}</div>
+      <div className="fx-paper">{c.answer.map((p, i)=>p.bad ? <span key={i} className="fx-bad">{p.t}</span> : <React.Fragment key={i}>{p.t}</React.Fragment>)}</div>
+      {children || <div className="fx-sub">A common wrong answer</div>}
+    </div>);
+}
+function FixVideo({ v }) {
+  return (
+    <a className="fx-row" href={"https://www.youtube.com/watch?v=" + v.id} target="_blank" rel="noopener noreferrer">
+      <span className="fx-play"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path d="M7 4v16l13-8z" fill="currentColor" /></svg></span>
+      <span className="tx"><b>{v.title}</b><small>{v.by}, {v.length}. Opens YouTube</small></span>
+    </a>);
+}
+// Two short questions: the same mistake in a new sum or a new sentence. The last answers go to the database, which checks them again.
+function FixCheck({ fix, onPassed }) {
+  const checks = fix.content.checks;
+  const [n, setN]       = useState(0);
+  const [pick, setPick] = useState(-1);
+  const [ans, setAns]   = useState([]);
+  const [busy, setBusy] = useState(false);
+  const [err, setErr]   = useState("");
+  if (fix.passed) return <div className="fx-card ok"><h2>Check passed</h2><div>Next, pass two practice quizzes on different days. Then your teacher closes it.</div></div>;
+  const q = checks[n], o = pick >= 0 ? q.options[pick] : null, last = n + 1 >= checks.length;
+  const next = async ()=>{
+    const all = ans.concat([pick]);
+    if (!last) { setAns(all); setN(n + 1); setPick(-1); return; }
+    if (busy) return;
+    setBusy(true); setErr("");
+    try {
+      const res = await db.rpc("mistake_fix_done", { p_fix_id:fix.id, p_answers:all });
+      if (res.error) { console.error("[fix done]", res.error); setErr(fixErrText(res.error)); return; }
+      if (res.data && res.data.passed) onPassed(); else setErr("Could not save. Try again.");
+    } catch(e) { console.error("[fix done]", e); setErr("Could not save. Try again."); }
+    finally { setBusy(false); }
+  };
+  return (
+    <div className="fx-card">
+      <h2>Check yourself<small>{n + 1} of {checks.length}</small></h2>
+      <div style={{ fontSize:17, fontWeight:700 }}>{q.q}</div>
+      {q.options.map((x, i)=><button key={n + "-" + i} className={"fx-opt" + (pick === i ? (x.ok ? " right" : " wrong") : "")} aria-pressed={pick === i} onClick={()=>setPick(i)}>{x.t}</button>)}
+      <div className="fx-say" role="status">{o ? (o.ok ? "Right." : o.say) : ""}</div>
+      {err && <div style={{ color:"#B42318", fontWeight:600, fontSize:14, marginBottom:8 }}>{err}</div>}
+      {o && o.ok && <button className="fx-btn main" disabled={busy} onClick={next}>{busy ? "Saving…" : last ? "Finish" : "Next question"}</button>}
+    </div>);
+}
+
+// Student: the fixes a teacher has given, on the "To fix" part of the home screen. Nothing shows until there is one.
+function StudentFixes() {
+  const [list, setList] = useState([]);
+  const [open, setOpen] = useState("");
+  const [seen, setSeen] = useState({});
+  useEffect(()=>{
+    let alive = true;
+    (async ()=>{
+      try {
+        const res = await db.rpc("my_mistake_fixes");
+        if (!alive) return;
+        if (res.error) { console.error("[my fixes]", res.error); return; }
+        setList(Array.isArray(res.data) ? res.data : []);
+      } catch(e) { console.error("[my fixes]", e); }
+    })();
+    return ()=>{ alive = false; };
+  }, []);
+  if (list.length === 0) return null;
+  const f = list.find(x=>x.id === open);
+  // Mistakes of the student (marks or teacher) come first. The ones opened to the whole class are named as common, never as the student's own.
+  const mine = list.filter(x=>x.from !== "common"), common = list.filter(x=>x.from === "common"), todo = mine.filter(x=>!x.passed).length;
+  const why = (x)=>x.from === "common" ? "" : Number(x.others) > 0 ? plural(x.others, "classmate") + " got this too" : x.from === "teacher" ? "From your teacher" : x.by_topic ? "Your marks point to this" : "Your marks show a " + String(x.meaning || "").toLowerCase() + " mistake. This is a common one.";
+  const row = (x)=>(
+    <button key={x.id} data-from={x.from} className="fx-row" onClick={()=>{ setOpen(x.id); logEvent("screen", "MistakeFix"); }}>
+      <span className="tx"><small>{x.subject}</small><b>{x.name}</b>{why(x) && <small>{why(x)}</small>}</span>
+      <span className={"fx-tag" + (x.passed || x.from === "common" ? "" : " hot")}>{x.passed ? "Check passed" : x.from === "common" ? "Try it" : "Fix it"}</span>
+    </button>);
+  if (f) {
+    const got = seen[f.id] || [];
+    return (
+      <div className="fx" data-fix={f.id}>
+        <button className="fx-back" onClick={()=>setOpen("")}><Ic n="back" />All mistakes</button>
+        <div><h1>{f.content.why}</h1><div className="fx-sub" style={{ marginTop:4 }}>{f.subject}</div></div>
+        <FixAnswer c={f.content} />
+        <div className="fx-stage"><FixPicture name={f.picture} onFound={i=>setSeen(s=>(s[f.id] || []).indexOf(i) >= 0 ? s : { ...s, [f.id]:(s[f.id] || []).concat([i]) })} /></div>
+        <div className="fx-card"><h2>What to find</h2><FixFinds c={f.content} seen={got} /></div>
+        <FixCheck key={f.id} fix={f} onPassed={()=>setList(l=>l.map(x=>x.id === f.id ? { ...x, passed:true } : x))} />
+        <FixVideo v={f.content.video} />
+      </div>);
+  }
+  return (
+    <div className="fx" data-fixes="1">
+      {mine.length > 0 && <h2>Fix your mistakes{todo > 0 && <small>{todo} to fix</small>}</h2>}
+      {mine.map(row)}
+      {common.length > 0 && <h2 style={mine.length ? { marginTop:8 } : undefined}>Common mistakes in your class</h2>}
+      {common.map(row)}
+    </div>);
+}
+
+// The 3D classroom. Desks are filled in roll order; a class of more than 30 has the rest in a row below.
+function FixRoom({ board, students, kindOf, onTap, sel, label }) {
+  const seat = (s, i, st)=>(
+    <button key={s.id} data-seat={s.id} className={"fx-seat " + kindOf(s).cls + (sel === s.id ? " on" : "")} style={st} aria-pressed={sel === s.id} aria-label={(s.roll ? "Roll " + s.roll + ", " : "") + s.name + ", " + kindOf(s).say} onClick={()=>onTap(s)}><span>{s.roll || i + 1}</span></button>);
+  return (
+    <div className="fx-side">
+      <div className="fx-room" role="group" aria-label={label}>
+        <div className="fx-world">
+          <img src="/img/classroom.webp" alt="" width="1300" height="1560" />
+          <div className="fx-board">{board}</div>
+          {students.slice(0, 30).map((s, i)=>seat(s, i, { left:FIX_SEATS[i][0] + "%", top:FIX_SEATS[i][1] + "%" }))}
+        </div>
+      </div>
+      {students.length > 30 && <div className="fx-extra">{students.slice(30).map((s, i)=>seat(s, i + 30))}</div>}
+    </div>);
+}
+
+// Teacher: the shared mistakes of a class, who needs each fix, and the check before students see it. The principal sees the same without the buttons.
+function TeacherFixes({ cs, showToast }) {
+  const [data, setData]   = useState(null);
+  const [err, setErr]     = useState("");
+  const [tick, setTick]   = useState(0);
+  const [open, setOpen]   = useState("");
+  const [picked, setPicked] = useState({});      // { fix id: [student id, ...] } while the teacher is choosing
+  const [ticks, setTicks] = useState({});        // { fix id: [bool, bool, bool] }
+  const [sel, setSel]     = useState("");
+  const [big, setBig]     = useState(false);
+  const [seen, setSeen]   = useState([]);
+  const [busy, setBusy]   = useState(false);
+  const closeRef = useRef(null);
+  const p = cs.split("|");
+  useEffect(()=>{ setOpen(""); setPicked({}); setTicks({}); setData(null); }, [cs]);
+  useEffect(()=>{
+    let alive = true;
+    (async ()=>{
+      try {
+        const res = await db.rpc("mistake_fixes_class", { p_class:p[0], p_section:p[1] });
+        if (!alive) return;
+        if (res.error) { console.error("[fixes]", res.error); setErr(fixErrText(res.error)); return; }
+        setErr(""); setData(res.data || {});
+      } catch(e) { console.error("[fixes]", e); if (alive) setErr("Could not load the fixes. Try again."); }
+    })();
+    return ()=>{ alive = false; };
+  }, [cs, tick]);
+  useEffect(()=>{
+    if (!big) return;
+    if (closeRef.current) closeRef.current.focus();
+    const k = (e)=>{ if (e.key === "Escape") setBig(false); };
+    document.addEventListener("keydown", k);
+    return ()=>document.removeEventListener("keydown", k);
+  }, [big]);
+  if (err) return <Card><div style={{ fontSize:14, color:err === FIX_SOON ? UI.ink : "#B42318", fontWeight:600 }}>{err}</div></Card>;
+  if (!data) return <Card><div style={{ fontSize:13, color:"#4A5065" }}>Loading…</div></Card>;
+  const students = data.students || [], fixes = data.fixes || [];
+  if (fixes.length === 0) return <Card><div style={{ fontSize:14, color:UI.ink, fontWeight:700 }}>No fix has been written for this class and subject yet.</div><div style={{ fontSize:13, color:UI.sub, marginTop:4 }}>The first six are for Class 9, in Mathematics and Hindi.</div></Card>;
+  // Someone in f.given with self set opened an approved fix and passed it without a teacher giving it.
+  const givenIds = (f)=>f.given.map(g=>g.id), byTeacher = (f)=>f.given.some(g=>!g.self), passed = (f, id)=>f.given.some(g=>g.id === id && g.passed);
+  // Who is chosen now. Marks that point to the exact topic choose for the teacher; a mistake type alone only suggests.
+  const chosen = (f)=>picked[f.id] || (byTeacher(f) ? givenIds(f) : f.by_topic ? f.suggested : []);
+  const f = fixes.find(x=>x.id === open);
+  if (!f) {
+    const need = (x)=>byTeacher(x) ? x.given.length : x.suggested.length, max = Math.max(1, students.length);
+    return (
+      <Card>
+        <ChartHead title="Fixes for shared mistakes" sub="Tap a mistake to see who made it and to give its fix" />
+        {fixes.slice().sort((a, b)=>need(b) - need(a)).map(x=>(
+          <div key={x.id} data-fix-row={x.id}>
+            <BarRow label={x.name} text={plural(need(x), "student")} part={need(x) / max} dark={!x.checked_at && !x.open}
+              sub={x.subject + " · " + (x.open ? "Open to the class, " + x.given.filter(g=>g.passed).length + " of " + students.length + " passed the check" : x.checked_at && x.given.length ? x.given.filter(g=>g.passed).length + " of " + x.given.length + " passed the check" : x.checked_at ? "Checked, not given to anyone" : x.can_give ? "Waiting for your check" : "Waiting for the subject teacher")}
+              onClick={()=>{ setOpen(x.id); setSel(""); setSeen([]); }} />
+          </div>))}
+      </Card>);
+  }
+  const c = f.content, now = chosen(f), t = ticks[f.id] || [false, false, false], sure = !!f.checked_at || !!f.open, ready = sure || t.every(Boolean);
+  const kindOf = (s)=>passed(f, s.id) ? { cls:"done", say:"passed the check" } : now.indexOf(s.id) >= 0 ? { cls:"hot", say:"chosen" } : f.suggested.indexOf(s.id) >= 0 ? { cls:"may", say:"suggested by the marks" } : { cls:"", say:"not chosen" };
+  const tap = (s)=>{
+    setSel(s.id);
+    if (!f.can_give || passed(f, s.id)) return;
+    setPicked(m=>({ ...m, [f.id]:now.indexOf(s.id) >= 0 ? now.filter(x=>x !== s.id) : now.concat([s.id]) }));
+  };
+  const one = students.find(s=>s.id === sel), k = one ? kindOf(one) : null;
+  const same = now.length === f.given.length && now.every(x=>givenIds(f).indexOf(x) >= 0);
+  const give = async ()=>{
+    if (busy) return;
+    setBusy(true);
+    try {
+      const res = await db.rpc("mistake_fix_give", { p_fix_id:f.id, p_class:p[0], p_section:p[1], p_students:now, p_ticks:sure ? null : t });
+      if (res.error) { console.error("[fix give]", res.error); if (showToast) showToast(fixErrText(res.error)); return; }
+      setPicked(m=>{ const n = { ...m }; delete n[f.id]; return n; }); setTick(x=>x + 1);
+      if (showToast) showToast(now.length ? "Given to " + plural(now.length, "student") : "Taken back");
+    } catch(e) { console.error("[fix give]", e); if (showToast) showToast("Could not save. Try again."); }
+    finally { setBusy(false); }
+  };
+  const need3 = [f.subject === "Hindi" || f.subject === "Telugu" ? "I have read the " + f.subject + " wording and it is right" : "The explanation is right", "The picture is right", "I watched the video and it suits my class"];
+  return (
+    <div className="fx" data-fix-open={f.id}>
+      <button className="fx-back" onClick={()=>setOpen("")}><Ic n="back" />All mistakes</button>
+      <div className="fx-two">
+        <FixRoom label={"Class " + cs.replace("|", "") + ": " + f.name} board={c.board} students={students} kindOf={kindOf} onTap={tap} sel={sel} />
+        <div className="fx-side">
+          <div className="fx-key"><span><i />Chosen</span><span><i className="may" />Marks suggest</span><span><i className="done" />Check passed</span></div>
+          <div className="fx-sub" role="status" style={{ fontWeight:600 }}>{one ? one.name + ": " + k.say + "." : f.can_give ? "Tap a desk to add or remove a student." : "Tap a desk to see the student."}</div>
+          <div><h1>{f.name}</h1><div className="fx-sub" style={{ marginTop:4 }}>{f.subject} · {f.meaning}</div></div>
+          {!f.by_topic && f.can_give && <div className="fx-sub">The marks say {String(f.meaning || "").toLowerCase()}, not which rule went wrong. Choose the students who made this one.</div>}
+          <FixAnswer c={c}><div style={{ fontWeight:700, fontSize:15, marginTop:6 }}>{c.why}</div></FixAnswer>
+          <button className="fx-btn main" onClick={()=>{ setSeen([]); setBig(true); }}>Show it in class</button>
+          <div className="fx-sub">{c.teach}</div>
+          <FixVideo v={c.video} />
+          {f.can_give && (
+            <div className="fx-card">
+              <h2>{f.open ? "Open to the whole class" : f.checked_at ? "Who has it" : "Check it before students see it"}</h2>
+              {f.open && <div className="fx-sub">Checked by Pathshala, not by a teacher of this school. Every student in the class can open it. Give it to the students who made this mistake, and it comes first for them.</div>}
+              {!sure && need3.map((x, i)=><label key={i} className="fx-tick"><input type="checkbox" checked={t[i]} onChange={()=>setTicks(m=>({ ...m, [f.id]:t.map((y, j)=>j === i ? !y : y) }))} /><span>{x}</span></label>)}
+              {sure && <div className="fx-sub">{f.given.filter(g=>g.passed).length} of {f.open ? students.length : f.given.length} passed the check. Closing the gap stays with you, after the practice quizzes.</div>}
+              <button className="fx-btn main" style={{ width:"100%", marginTop:12 }} disabled={busy || !ready || same} onClick={give}>
+                {busy ? "Saving…" : !ready ? "Tick all three first" : same ? (now.length ? "Given to " + plural(now.length, "student") : "Choose a student first") : now.length ? "Give it to " + plural(now.length, "student") : "Take it back from everyone"}</button>
+            </div>)}
+        </div>
+      </div>
+      {/* on the body, so nothing of the page (the menu, a floating panel) can lie over it */}
+      {big && ReactDOM.createPortal(
+        <div className="fx fx-big" role="dialog" aria-modal="true" aria-label={c.why}>
+          <header><h1>{c.why}</h1><button className="fx-btn" ref={closeRef} onClick={()=>setBig(false)}>Close</button></header>
+          <div className="fx-two" style={{ marginTop:16 }}>
+            <div className="fx-stage"><FixPicture name={f.picture} onFound={i=>setSeen(s=>s.indexOf(i) >= 0 ? s : s.concat([i]))} /></div>
+            <div className="fx-card"><FixFinds c={c} seen={seen} /></div>
+          </div>
+        </div>, document.body)}
     </div>);
 }
 
@@ -6941,7 +7382,7 @@ function GapsTab({ assignment, role, showToast }) {
   const [act, setAct]     = useState(null);     // { id, action, reason }
   const [busy, setBusy]   = useState(false);
   const [carried, setCarried] = useState([]);
-  const [view, setView]       = useState("gaps");     // gaps | habits | reteach
+  const [view, setView]       = useState("gaps");     // gaps | habits | reteach | fixes
   const [habits, setHabits]   = useState(null);       // { habits, skills }
   const [plan, setPlan]       = useState(null);       // { students, topics }
   useEffect(()=>{ if (assignment) setCs(assignment.class + "|" + assignment.section); }, [assignment && assignment.class, assignment && assignment.section]);
@@ -7138,7 +7579,7 @@ function GapsTab({ assignment, role, showToast }) {
         {err && <div style={{ fontSize:13, color:"#B42318", fontWeight:600, marginTop:8 }}>{err}</div>}
         {data && (
           <div data-gap-views="1" style={{ marginTop:10 }}>
-            <Seg name="gap-view" value={view} onChange={setView} options={[["gaps", "Topics · " + (gaps.length - count("closed"))], ["habits", "Habits · " + liveHabits], ["reteach", "Re-teach · " + topics.length]]} />
+            <Seg name="gap-view" value={view} onChange={setView} options={[["gaps", "Topics · " + (gaps.length - count("closed"))], ["habits", "Habits · " + liveHabits], ["reteach", "Re-teach · " + topics.length], ["fixes", "Fixes"]]} />
           </div>)}
       </Card>
       {cs && !data && !err && <Card><div style={{ fontSize:13, color:"var(--sub)" }}>Loading…</div></Card>}
@@ -7255,6 +7696,7 @@ function GapsTab({ assignment, role, showToast }) {
             </div>); }} />
         </Card>)}
 
+      {view === "fixes" && cs && <TeacherFixes cs={cs} showToast={showToast} />}
       {view === "reteach" && (
         <Card>
           <ChartHead title="How to re-teach" sub="Topics where this class still has a gap · tap a topic for the steps" />
