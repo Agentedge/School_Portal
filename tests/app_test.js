@@ -65,7 +65,7 @@ const period=(o)=>Object.assign({period:2,class:'9',section:'B',subject_id:'soc'
   // the bottom bar opens the tools too, and Sakha from a card lands on Sakha
   await a.click('Sakha',true); assert.ok(open('sakha')); assert.deepEqual(a.crashed(),[]);
   await a.click('Today',true); await a.click('All tools',true);
-  assert.equal(a.el.querySelectorAll('[data-tool]').length,10,'All tools opens on ten tiles'); assert.ok(!a.el.querySelector('[data-tool][aria-selected=true]'),'no tool is open yet');
+  assert.equal(a.el.querySelectorAll('[data-tool]').length,11,'All tools opens on eleven tiles'); assert.ok(!a.el.querySelector('[data-tool][aria-selected=true]'),'no tool is open yet');
   await a.click('Points',true); assert.ok(open('house')); await a.click('All tools',true); assert.ok(!open('house'),'All tools leads back to the tiles'); assert.deepEqual(a.crashed(),[]);
   // signing out removes the class lists kept on the phone, keeps unsent attendance
   a.dom.window.localStorage.setItem('pathshala.classLists.v1','{"u1|9|A":{"students":[]}}'); a.dom.window.localStorage.setItem('pathshala.attendanceQueue.v1','[{"id":"k@1","key":"k","uid":"u1","args":{}}]');
@@ -165,5 +165,22 @@ const period=(o)=>Object.assign({period:2,class:'9',section:'B',subject_id:'soc'
   boot.offline=true; a=await boot('Student',Object.assign({family_overview:()=>({role:'Student',house_totals:[],children:[]})},syl)); await a.click('Study',true); await a.click('Concept map'); assert.ok(a.el.textContent.includes('could not be loaded') && a.el.textContent.includes('Try again'));
   boot.offline=false; await a.click('Try again'); assert.ok(a.el.querySelector('[data-chapter]')); assert.deepEqual(a.crashed(),[]);
   console.log('4 ok  concept map: 2,491 topics, 2,936 links, no loops; teacher, student and parent walk it both ways; no signal is said plainly');
+
+  // 5. The question bank: teacher and principal read a topic's questions with the right answer and the mistakes; nobody else has the page; nothing is saved.
+  const bank=(x)=>!x.p_topic ? [{id:'t1',name:'Osmosis',questions:2,open:1},{id:'t2',name:'VSEPR theory: electron pairs as charge clouds that repel and stay as far apart as possible, and the shapes of five molecules',questions:0,open:0}]
+    : x.p_topic==='t2' ? [] : [{id:'q1',text:'Which way does water move?',hint:'Think of the membrane.',level:'Easy',open:true,options:[{label:'A',text:'In',right:true,mistake:null},{label:'B',text:'Out',right:false,mistake:'Turns the direction round'},{label:'C',text:'Both',right:false,mistake:'Turns the direction round'},{label:'D',text:'Neither',right:false,mistake:'Thinks nothing moves'}]},
+      {id:'q2',text:'A second question',hint:null,level:'Hard',open:false,options:[{label:'A',text:'x',right:false,mistake:'M'},{label:'B',text:'y',right:true,mistake:null}]}];
+  const chs=()=>[{chapter_id:'c4',class:9,subject:'Biological Science',chapter_no:4,chapter_name:'Plasma membrane',parts:[],sub_concept_count:2},{chapter_id:'e1',class:9,subject:'English',chapter_no:1,chapter_name:'A lesson',parts:[]}];
+  a=await boot('Teacher',{teacher_today:()=>({date:'2026-12-09',weekday:3,max_period:7,timetable_slots:0,to_review:0,periods:[],classes:[]}),get_syllabus:chs,question_bank_read:bank}); const w5=a.db.calls.length;
+  await a.click('All tools',true); await tap(a,'[data-tool=questions]'); t=a.el.textContent; assert.deepEqual(a.crashed(),[]); assert.ok(t.includes('Plasma membrane') && !t.includes('English') && t.includes('No teacher has checked these questions yet'),t.slice(0,400));
+  await tap(a,'[data-chapter="4"]'); t=a.el.textContent; assert.ok(t.includes('2 questions, 1 open to students') && t.includes('VSEPR theory') && !t.includes('charge clouds') && t.includes('No questions yet'),t.slice(0,400));
+  await tap(a,'[data-topic=t1]'); t=a.el.textContent; assert.deepEqual(a.crashed(),[]); assert.equal(a.el.querySelectorAll('[data-question]').length,2);
+  assert.equal(a.el.querySelector('[data-question=q1] li.right').textContent,'AInRight answer'); assert.ok(t.includes('B, C show this mistake. Turns the direction round') && t.includes('D shows this mistake. Thinks nothing moves') && t.includes('Hint for the student. Think of the membrane.') && t.includes('Not open to students'),t.slice(0,600));
+  assert.ok(![...a.el.querySelectorAll('[data-bank] button')].some(b=>/approve|edit|delete|save/i.test(b.textContent)),'reading only');
+  await a.click('Topics',true); await tap(a,'[data-topic=t2]'); t=a.el.textContent; assert.ok(t.includes('No questions on this topic yet') && t.includes('charge clouds')); await a.click('Topics',true); await a.click('Chapters',true); assert.ok(a.el.querySelector('[data-chapter="4"]'));
+  assert.ok(a.db.calls.slice(w5).every(c=>/^(get_|question_bank_read|teacher_today|class_page|fetch|activity_log)/.test(c[0])),'reads only: '+a.db.calls.slice(w5).map(c=>c[0]).join());
+  a=await boot('Teacher',{teacher_today:()=>({date:'2026-12-09',weekday:3,max_period:7,timetable_slots:0,to_review:0,periods:[],classes:[]}),get_syllabus:()=>{ throw new Error('boom'); }}); await a.click('All tools',true); await tap(a,'[data-tool=questions]'); assert.ok(a.el.textContent.includes('Check your connection') && a.el.textContent.includes('Try again'));
+  a=await boot('Student',{family_overview:()=>({role:'Student',house_totals:[],children:[]})}); await a.click('Study',true); assert.ok(!a.el.querySelector('[data-bank]') && !a.db.calls.some(c=>c[0]==='question_bank_read'));
+  console.log('5 ok  question bank: right answer, mistakes grouped, hint, closed questions named; reading only; not in the student login');
   process.exit(0);
 })().catch(e=>{ say('FAILED',e); process.exit(1); });
