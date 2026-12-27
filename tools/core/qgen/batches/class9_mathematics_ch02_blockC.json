@@ -1,0 +1,1334 @@
+{
+ "class": 9,
+ "subject": "Mathematics",
+ "chapter_no": 2,
+ "chapter_name": "Polynomials and Factorisation",
+ "source": "SCERT Telangana, Mathematics Class IX, English medium, 2025-26 edition, Chapter 2 Polynomials and Factorisation, pp. 32-48 (sections 2.4 to 2.6, Examples 1 to 14, Exercises 2.2 to 2.4) and the summary on p. 58",
+ "block": "C - zero of a linear polynomial, Remainder Theorem, Factor Theorem",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "2.3c",
+   "seq": 9,
+   "facts_from": "pp. 33-37",
+   "name": "Find the zero of a linear polynomial",
+   "mistakes": [
+    {
+     "code": "ALG-FACT9-ZERO-SIGN",
+     "short": "SE",
+     "text": "Loses the minus sign when the constant is taken to the other side: gives b/a as the zero of ax + b, instead of -b/a"
+    },
+    {
+     "code": "ALG-FACT9-ZERO-FLIP",
+     "short": "CE",
+     "text": "Divides the wrong way round: divides the coefficient of x by the constant, instead of the constant by the coefficient"
+    },
+    {
+     "code": "ALG-FACT9-ZERO-NODIV",
+     "short": "STEP",
+     "text": "Does not divide by the coefficient of x: stops at ax = -b and gives -b, or subtracts the coefficient, instead of dividing by it"
+    },
+    {
+     "code": "ALG-FACT9-ZERO-ATZERO",
+     "short": "CON",
+     "text": "Puts x = 0 and takes p(0), the constant term, as the zero, instead of finding the x that makes p(x) equal to 0"
+    },
+    {
+     "code": "ALG-FACT9-ZERO-COUNT",
+     "short": "CON",
+     "text": "Is wrong about how many zeroes there are: thinks a linear polynomial can have none, two or many, or that the number 0 cannot be a zero, instead of exactly one zero, which can be any real number"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What does it mean to say that 4 is the zero of a linear polynomial p(x)?",
+     "hint": "What happens when you put the zero in place of x?",
+     "opts": [
+      [
+       "p(4) = 0, and one more number also makes p(x) equal to 0",
+       "ALG-FACT9-ZERO-COUNT"
+      ],
+      [
+       "p(-4) = 0",
+       "ALG-FACT9-ZERO-SIGN"
+      ],
+      [
+       "p(4) = 0",
+       null
+      ],
+      [
+       "p(0) = 4",
+       "ALG-FACT9-ZERO-ATZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the zero of 3x + 12.",
+     "hint": "Solve 3x + 12 = 0.",
+     "check": "3*(-4) + 12 == 0",
+     "opts": [
+      [
+       "-4",
+       null
+      ],
+      [
+       "4",
+       "ALG-FACT9-ZERO-SIGN"
+      ],
+      [
+       "-12",
+       "ALG-FACT9-ZERO-NODIV"
+      ],
+      [
+       "12",
+       "ALG-FACT9-ZERO-ATZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the zero of 2x - 5.",
+     "hint": "Solve 2x - 5 = 0.",
+     "check": "2*(5/2) - 5 == 0",
+     "opts": [
+      [
+       "5/2",
+       null
+      ],
+      [
+       "-5/2",
+       "ALG-FACT9-ZERO-SIGN"
+      ],
+      [
+       "2/5",
+       "ALG-FACT9-ZERO-FLIP"
+      ],
+      [
+       "5",
+       "ALG-FACT9-ZERO-NODIV"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "How many zeroes does a linear polynomial ax + b (a not 0) have?",
+     "hint": "How many answers does ax + b = 0 have?",
+     "opts": [
+      [
+       "As many as we like",
+       "ALG-FACT9-ZERO-COUNT"
+      ],
+      [
+       "None",
+       "ALG-FACT9-ZERO-COUNT"
+      ],
+      [
+       "Exactly two",
+       "ALG-FACT9-ZERO-COUNT"
+      ],
+      [
+       "Exactly one",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the zero of 4x + 6.",
+     "hint": "Solve 4x + 6 = 0 and simplify the fraction.",
+     "check": "4*(-3/2) + 6 == 0",
+     "opts": [
+      [
+       "3/2",
+       "ALG-FACT9-ZERO-SIGN"
+      ],
+      [
+       "-2/3",
+       "ALG-FACT9-ZERO-FLIP"
+      ],
+      [
+       "-3/2",
+       null
+      ],
+      [
+       "6",
+       "ALG-FACT9-ZERO-ATZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The zero of 2x + k is 3. What is k?",
+     "hint": "Put 3 in place of x. The value must be 0.",
+     "check": "2*3 + (-6) == 0",
+     "opts": [
+      [
+       "-6",
+       null
+      ],
+      [
+       "6",
+       "ALG-FACT9-ZERO-SIGN"
+      ],
+      [
+       "-3",
+       "ALG-FACT9-ZERO-NODIV"
+      ],
+      [
+       "3",
+       "ALG-FACT9-ZERO-ATZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A tank holds 180 litres of water. Every day 15 litres are used, so 180 - 15x litres are left after x days. What does the zero of 180 - 15x tell us?",
+     "hint": "For which x is nothing left?",
+     "check": "180 - 15*12 == 0",
+     "opts": [
+      [
+       "It is 180: the tank has 180 litres at the start",
+       "ALG-FACT9-ZERO-ATZERO"
+      ],
+      [
+       "It is 12: the tank is empty after 12 days",
+       null
+      ],
+      [
+       "It is -12: the tank was empty 12 days before",
+       "ALG-FACT9-ZERO-SIGN"
+      ],
+      [
+       "There are two zeroes: one at the start and one at the end",
+       "ALG-FACT9-ZERO-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which of these polynomials has -2/3 as its zero?",
+     "hint": "Find the zero of each one.",
+     "check": "isclose(3*(-2/3) + 2, 0, abs_tol=1e-9) and not isclose(2*(-2/3) + 3, 0, abs_tol=1e-9) and not isclose(3*(-2/3) - 2, 0, abs_tol=1e-9)",
+     "opts": [
+      [
+       "3x + 2",
+       null
+      ],
+      [
+       "3x - 2",
+       "ALG-FACT9-ZERO-SIGN"
+      ],
+      [
+       "2x + 3",
+       "ALG-FACT9-ZERO-FLIP"
+      ],
+      [
+       "3x + 2/3",
+       "ALG-FACT9-ZERO-NODIV"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Ravi wants the zero of 4x - 10. He writes 4x = 10 and says the zero is 10. What should he do to put it right?",
+     "hint": "Is 4 times 10 equal to 10?",
+     "check": "4*(5/2) - 10 == 0 and 4*10 - 10 != 0",
+     "opts": [
+      [
+       "Divide 10 by 4, to get 5/2",
+       null
+      ],
+      [
+       "Put x = 0 in 4x - 10, to get -10",
+       "ALG-FACT9-ZERO-ATZERO"
+      ],
+      [
+       "Divide by 4 and change the sign, to get -5/2",
+       "ALG-FACT9-ZERO-SIGN"
+      ],
+      [
+       "Divide 4 by 10, to get 2/5",
+       "ALG-FACT9-ZERO-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The polynomials 2x + k and 3x - 12 have the same zero. What is k?",
+     "hint": "Find the zero of 3x - 12 first.",
+     "check": "3*4 - 12 == 0 and 2*4 + (-8) == 0",
+     "opts": [
+      [
+       "-8",
+       null
+      ],
+      [
+       "8",
+       "ALG-FACT9-ZERO-SIGN"
+      ],
+      [
+       "-24",
+       "ALG-FACT9-ZERO-NODIV"
+      ],
+      [
+       "-1/2",
+       "ALG-FACT9-ZERO-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Meena says, \"5x has no zero, because it has no constant term.\" What is the best reply?",
+     "hint": "For which x is 5x equal to 0?",
+     "check": "[x for x in range(-20, 21) if 5*x == 0] == [0]",
+     "opts": [
+      [
+       "She is wrong: every number is a zero of 5x",
+       "ALG-FACT9-ZERO-COUNT"
+      ],
+      [
+       "She is right: the number 0 can never be called a zero",
+       "ALG-FACT9-ZERO-COUNT"
+      ],
+      [
+       "She is wrong: 5 goes to the other side, so its zero is -5",
+       "ALG-FACT9-ZERO-NODIV"
+      ],
+      [
+       "She is wrong: 5x is 0 when x = 0, so its zero is 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "The zero of p(x) = ax + 6 is 3. What is p(5)?",
+     "hint": "Use p(3) = 0 to find a first.",
+     "check": "-2*3 + 6 == 0 and -2*5 + 6 == -4",
+     "opts": [
+      [
+       "16",
+       "ALG-FACT9-ZERO-SIGN"
+      ],
+      [
+       "-4",
+       null
+      ],
+      [
+       "-84",
+       "ALG-FACT9-ZERO-FLIP"
+      ],
+      [
+       "-39",
+       "ALG-FACT9-ZERO-NODIV"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "2.4a",
+   "seq": 10,
+   "facts_from": "pp. 38-41",
+   "name": "Remainder Theorem: remainder of p(x) / (x-a) equals p(a)",
+   "mistakes": [
+    {
+     "code": "ALG-FACT9-RTH-SIGN",
+     "short": "SE",
+     "text": "Uses the number in the divisor with the wrong sign: p(-a) for x - a and p(a) for x + a, instead of the value of x that makes the divisor 0"
+    },
+    {
+     "code": "ALG-FACT9-RTH-QUOT",
+     "short": "CON",
+     "text": "Mixes up quotient and remainder: takes p(a) as the quotient, or gives the quotient or its value as the remainder"
+    },
+    {
+     "code": "ALG-FACT9-RTH-ATZERO",
+     "short": "CON",
+     "text": "Thinks the remainder is always the constant term p(0), whatever the divisor is, instead of p(a)"
+    },
+    {
+     "code": "ALG-FACT9-RTH-DEG",
+     "short": "CON",
+     "text": "Thinks the remainder on dividing by a linear polynomial can still have x in it, instead of being only a number"
+    },
+    {
+     "code": "ALG-FACT9-RTH-WHEN",
+     "short": "CON",
+     "text": "Does not know where the theorem works: uses it as it is for a divisor of degree 2, or allows it only when the division is exact or the divisor has a minus sign, instead of for every linear divisor"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What does the Remainder Theorem say about dividing p(x) by x - a?",
+     "hint": "Which value of x makes x - a equal to 0?",
+     "opts": [
+      [
+       "The remainder is p(0)",
+       "ALG-FACT9-RTH-ATZERO"
+      ],
+      [
+       "The remainder is p(-a)",
+       "ALG-FACT9-RTH-SIGN"
+      ],
+      [
+       "The remainder is p(a)",
+       null
+      ],
+      [
+       "The quotient is p(a)",
+       "ALG-FACT9-RTH-QUOT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What does the Remainder Theorem give when p(x) is divided by x + 3?",
+     "hint": "Write x + 3 as x - (-3).",
+     "opts": [
+      [
+       "Nothing, because the divisor has a plus sign",
+       "ALG-FACT9-RTH-WHEN"
+      ],
+      [
+       "The remainder p(-3)",
+       null
+      ],
+      [
+       "The remainder p(0)",
+       "ALG-FACT9-RTH-ATZERO"
+      ],
+      [
+       "The remainder p(3)",
+       "ALG-FACT9-RTH-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "For a polynomial p(x), p(5) = 8. Which statement is certainly true?",
+     "hint": "Which divisor becomes 0 when x is 5?",
+     "opts": [
+      [
+       "Dividing p(x) by x + 5 leaves remainder 8",
+       "ALG-FACT9-RTH-SIGN"
+      ],
+      [
+       "Dividing p(x) by x - 5 gives quotient 8",
+       "ALG-FACT9-RTH-QUOT"
+      ],
+      [
+       "The constant term of p(x) is 8",
+       "ALG-FACT9-RTH-ATZERO"
+      ],
+      [
+       "Dividing p(x) by x - 5 leaves remainder 8",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A polynomial is divided by x - 4 until the division is complete. Which of these can be the remainder?",
+     "hint": "The degree of the remainder is less than the degree of the divisor.",
+     "opts": [
+      [
+       "x + 7",
+       "ALG-FACT9-RTH-DEG"
+      ],
+      [
+       "7",
+       null
+      ],
+      [
+       "7x",
+       "ALG-FACT9-RTH-DEG"
+      ],
+      [
+       "x^2",
+       "ALG-FACT9-RTH-DEG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "When does the Remainder Theorem give the remainder as p(a)?",
+     "hint": "Look at the degree of the divisor x - a.",
+     "opts": [
+      [
+       "When the divisor is quadratic, like x^2 - 2",
+       "ALG-FACT9-RTH-WHEN"
+      ],
+      [
+       "When the divisor is linear, like x - 2",
+       null
+      ],
+      [
+       "Only when the divisor has a minus sign",
+       "ALG-FACT9-RTH-WHEN"
+      ],
+      [
+       "Only when the division is exact",
+       "ALG-FACT9-RTH-WHEN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "We write p(x) = (x - 2) × q(x) + K, where K is the remainder. Why do we then put x = 2?",
+     "hint": "What is x - 2 when x is 2?",
+     "opts": [
+      [
+       "It leaves the constant term of p(x), which is always K",
+       "ALG-FACT9-RTH-ATZERO"
+      ],
+      [
+       "It takes away the term with x that K always has",
+       "ALG-FACT9-RTH-DEG"
+      ],
+      [
+       "It makes (x - 2) × q(x) zero, so only K is left",
+       null
+      ],
+      [
+       "It makes K zero, so only the quotient q(x) is left",
+       "ALG-FACT9-RTH-QUOT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "p(x) = (x - 3)(x^2 + 2) + 5. What is the remainder when p(x) is divided by x - 3?",
+     "hint": "Compare with: dividend = divisor × quotient + remainder.",
+     "check": "(3-3)*(3**2+2) + 5 == 5",
+     "opts": [
+      [
+       "-61",
+       "ALG-FACT9-RTH-SIGN"
+      ],
+      [
+       "-1",
+       "ALG-FACT9-RTH-ATZERO"
+      ],
+      [
+       "5",
+       null
+      ],
+      [
+       "11",
+       "ALG-FACT9-RTH-QUOT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "For p(x) = x^2 - 4x + 7 we find p(1) = 4, p(0) = 7 and p(-1) = 12. What is the remainder when p(x) is divided by x - 1?",
+     "hint": "Choose the value of x that makes x - 1 zero.",
+     "check": "1 - 4 + 7 == 4 and 1 + 4 + 7 == 12 and all(x*x - 4*x + 7 == (x-1)*(x-3) + 4 for x in range(-9, 10))",
+     "opts": [
+      [
+       "4",
+       null
+      ],
+      [
+       "12",
+       "ALG-FACT9-RTH-SIGN"
+      ],
+      [
+       "7",
+       "ALG-FACT9-RTH-ATZERO"
+      ],
+      [
+       "-3x + 7",
+       "ALG-FACT9-RTH-DEG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Sunil divides a cubic polynomial by x - 6 and stops with the remainder 2x + 1. What should you tell him?",
+     "hint": "Can 2x + 1 still be divided by x - 6?",
+     "opts": [
+      [
+       "He cannot divide by x - 6 unless the division is exact",
+       "ALG-FACT9-RTH-WHEN"
+      ],
+      [
+       "The division is not finished: the remainder must be a number",
+       null
+      ],
+      [
+       "He has the quotient there: the quotient is always the number p(6)",
+       "ALG-FACT9-RTH-QUOT"
+      ],
+      [
+       "It is correct: a linear divisor can leave a linear remainder",
+       "ALG-FACT9-RTH-DEG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "p(x) = ax + b leaves remainder 7 when divided by x - 2, and remainder 3 when divided by x + 2. What is p(x)?",
+     "hint": "Write p(2) and p(-2) in terms of a and b.",
+     "check": "1*2 + 5 == 7 and 1*(-2) + 5 == 3",
+     "opts": [
+      [
+       "2x + 7",
+       "ALG-FACT9-RTH-ATZERO"
+      ],
+      [
+       "x + 5",
+       null
+      ],
+      [
+       "-x + 5",
+       "ALG-FACT9-RTH-SIGN"
+      ],
+      [
+       "2x + 3",
+       "ALG-FACT9-RTH-ATZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Anu says, \"If x^3 + 2x + 9 is divided by x - a, the remainder is always 9, because 9 has no x.\" What is the best reply?",
+     "hint": "Try x - 1.",
+     "check": "1**3 + 2*1 + 9 == 12 and (-1)**3 + 2*(-1) + 9 == 6",
+     "opts": [
+      [
+       "She is wrong: for x - 1 the remainder is 6",
+       "ALG-FACT9-RTH-SIGN"
+      ],
+      [
+       "She is right: the term with no x is always left over",
+       "ALG-FACT9-RTH-ATZERO"
+      ],
+      [
+       "She is wrong: for x - 1 the remainder is 12",
+       null
+      ],
+      [
+       "She is wrong: the remainder is always 2x + 9",
+       "ALG-FACT9-RTH-DEG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Kiran divides x^3 + x by x^2 - 1. He puts x = 1 and says that the remainder is 2. In fact it is 2x. Where is the fault?",
+     "hint": "What is the degree of his divisor?",
+     "check": "all(x**3 + x == (x*x - 1)*x + 2*x for x in range(-9, 10)) and 1**3 + 1 == 2",
+     "opts": [
+      [
+       "He has found the quotient: putting x = 1 gives the quotient",
+       "ALG-FACT9-RTH-QUOT"
+      ],
+      [
+       "In the answer 2x: p(1) gives the remainder for every divisor",
+       "ALG-FACT9-RTH-WHEN"
+      ],
+      [
+       "He should put x = -1, because the divisor has -1 in it",
+       "ALG-FACT9-RTH-SIGN"
+      ],
+      [
+       "The divisor is not linear, so p(1) need not be the remainder",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "2.4b",
+   "seq": 11,
+   "facts_from": "pp. 41-43",
+   "name": "Apply the Remainder Theorem to find a remainder",
+   "mistakes": [
+    {
+     "code": "ALG-FACT9-REM-SIGN",
+     "short": "SE",
+     "text": "Puts in the zero of the divisor with the wrong sign: 3 for x + 3, or -3 for x - 3"
+    },
+    {
+     "code": "ALG-FACT9-REM-NEGPOW",
+     "short": "SE",
+     "text": "Gets the sign of a power of a negative number wrong: takes (-3)^2 as -9 or (-1)^3 as 1"
+    },
+    {
+     "code": "ALG-FACT9-REM-POWMUL",
+     "short": "CE",
+     "text": "Multiplies by the power: takes 3^2 as 6 or 2^3 as 6, instead of 9 and 8"
+    },
+    {
+     "code": "ALG-FACT9-REM-COEF",
+     "short": "CE",
+     "text": "Forgets the number in front of x in the divisor: puts x = 1 for 2x - 1, instead of 1/2"
+    },
+    {
+     "code": "ALG-FACT9-REM-CONST",
+     "short": "STEP",
+     "text": "Leaves out the constant term when working out the value of the polynomial"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the remainder when x^2 + 3x + 5 is divided by x - 3.",
+     "hint": "Work out p(3).",
+     "check": "3**2 + 3*3 + 5 == 23",
+     "opts": [
+      [
+       "5",
+       "ALG-FACT9-REM-SIGN"
+      ],
+      [
+       "20",
+       "ALG-FACT9-REM-POWMUL"
+      ],
+      [
+       "18",
+       "ALG-FACT9-REM-CONST"
+      ],
+      [
+       "23",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the remainder when x^2 + 4x + 1 is divided by x + 3.",
+     "hint": "The zero of x + 3 is -3.",
+     "check": "(-3)**2 + 4*(-3) + 1 == -2",
+     "opts": [
+      [
+       "22",
+       "ALG-FACT9-REM-SIGN"
+      ],
+      [
+       "-2",
+       null
+      ],
+      [
+       "-20",
+       "ALG-FACT9-REM-NEGPOW"
+      ],
+      [
+       "-3",
+       "ALG-FACT9-REM-CONST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the remainder when 2x^2 - 3x + 4 is divided by x - 1.",
+     "hint": "Work out p(1).",
+     "check": "2*1**2 - 3*1 + 4 == 3",
+     "opts": [
+      [
+       "3",
+       null
+      ],
+      [
+       "9",
+       "ALG-FACT9-REM-SIGN"
+      ],
+      [
+       "5",
+       "ALG-FACT9-REM-POWMUL"
+      ],
+      [
+       "-1",
+       "ALG-FACT9-REM-CONST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which working gives the remainder when x^3 - 2x + 5 is divided by x + 2?",
+     "hint": "The zero of x + 2 is -2.",
+     "opts": [
+      [
+       "3(-2) - 2(-2) + 5",
+       "ALG-FACT9-REM-POWMUL"
+      ],
+      [
+       "(-2)^3 - 2(-2) + 5",
+       null
+      ],
+      [
+       "(2)^3 - 2(2) + 5",
+       "ALG-FACT9-REM-SIGN"
+      ],
+      [
+       "(-2)^3 - 2(-2)",
+       "ALG-FACT9-REM-CONST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the remainder when 3x^2 + x + 2 is divided by x + 1.",
+     "hint": "What is (-1)^2?",
+     "check": "3*(-1)**2 + (-1) + 2 == 4",
+     "opts": [
+      [
+       "6",
+       "ALG-FACT9-REM-SIGN"
+      ],
+      [
+       "-2",
+       "ALG-FACT9-REM-NEGPOW"
+      ],
+      [
+       "2",
+       "ALG-FACT9-REM-CONST"
+      ],
+      [
+       "4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the remainder when 4x^2 + 2x + 3 is divided by 2x - 1.",
+     "hint": "Solve 2x - 1 = 0 first.",
+     "check": "4*(1/2)**2 + 2*(1/2) + 3 == 5",
+     "opts": [
+      [
+       "9",
+       "ALG-FACT9-REM-COEF"
+      ],
+      [
+       "3",
+       "ALG-FACT9-REM-SIGN"
+      ],
+      [
+       "5",
+       null
+      ],
+      [
+       "2",
+       "ALG-FACT9-REM-CONST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the remainder when x^4 + x^3 - 2x^2 + x + 1 is divided by x + 1.",
+     "hint": "Even powers of -1 are 1. Odd powers of -1 are -1.",
+     "check": "(-1)**4 + (-1)**3 - 2*(-1)**2 + (-1) + 1 == -2",
+     "opts": [
+      [
+       "2",
+       "ALG-FACT9-REM-SIGN"
+      ],
+      [
+       "0",
+       "ALG-FACT9-REM-NEGPOW"
+      ],
+      [
+       "-3",
+       "ALG-FACT9-REM-CONST"
+      ],
+      [
+       "-2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "When x^2 + kx + 6 is divided by x - 3, the remainder is 3. What is k?",
+     "hint": "Write p(3) and make it equal to 3.",
+     "check": "3**2 + (-4)*3 + 6 == 3",
+     "opts": [
+      [
+       "4",
+       "ALG-FACT9-REM-SIGN"
+      ],
+      [
+       "-2",
+       "ALG-FACT9-REM-CONST"
+      ],
+      [
+       "-4",
+       null
+      ],
+      [
+       "-3",
+       "ALG-FACT9-REM-POWMUL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Divya wants the remainder when x^3 + 2x^2 + 5 is divided by x + 2. She writes (-2)^3 + 2(-2)^2 + 5 = -8 - 8 + 5 = -11. What is the correction?",
+     "hint": "Check each power of -2.",
+     "check": "(-2)**3 + 2*(-2)**2 + 5 == 5",
+     "opts": [
+      [
+       "(-2)^2 is 4, so the remainder is 5",
+       null
+      ],
+      [
+       "x should be 2, so the remainder is 21",
+       "ALG-FACT9-REM-SIGN"
+      ],
+      [
+       "(-2)^3 is -6, so the remainder is -9",
+       "ALG-FACT9-REM-POWMUL"
+      ],
+      [
+       "5 should not be added, so the remainder is -16",
+       "ALG-FACT9-REM-CONST"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "ax^2 + 3x - 4 and x^3 + a leave the same remainder when divided by x - 2. What is a?",
+     "hint": "Make the two values at x = 2 equal.",
+     "check": "2*2**2 + 3*2 - 4 == 2**3 + 2",
+     "opts": [
+      [
+       "2/3",
+       "ALG-FACT9-REM-SIGN"
+      ],
+      [
+       "2",
+       null
+      ],
+      [
+       "4/3",
+       "ALG-FACT9-REM-POWMUL"
+      ],
+      [
+       "1/2",
+       "ALG-FACT9-REM-CONST"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "When x^3 + ax + b is divided by x - 1 the remainder is 6, and when it is divided by x + 1 the remainder is 0. What are a and b?",
+     "hint": "Write one equation from p(1) and one from p(-1).",
+     "check": "1 + 2 + 3 == 6 and (-1)**3 + 2*(-1) + 3 == 0",
+     "opts": [
+      [
+       "a = 0, b = 3",
+       "ALG-FACT9-REM-POWMUL"
+      ],
+      [
+       "a = -4, b = 3",
+       "ALG-FACT9-REM-SIGN"
+      ],
+      [
+       "a = 3, b = 2",
+       "ALG-FACT9-REM-NEGPOW"
+      ],
+      [
+       "a = 2, b = 3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "x^50 + 3 is divided by x + 1. Four students give the remainder. Who is right?",
+     "hint": "How many times is -1 multiplied by itself in (-1)^50?",
+     "check": "(-1)**50 + 3 == 4",
+     "opts": [
+      [
+       "Ravi: 2, because (-1)^50 is -1",
+       "ALG-FACT9-REM-NEGPOW"
+      ],
+      [
+       "Mohan: -47, because (-1)^50 is -50",
+       "ALG-FACT9-REM-POWMUL"
+      ],
+      [
+       "Sita: 4, because (-1)^50 is 1",
+       null
+      ],
+      [
+       "Leela: 1, because only (-1)^50 is needed",
+       "ALG-FACT9-REM-CONST"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "2.5a",
+   "seq": 12,
+   "facts_from": "pp. 43-45",
+   "name": "Factor Theorem: (x-a) is a factor iff p(a) = 0",
+   "mistakes": [
+    {
+     "code": "ALG-FACT9-FTH-SIGN",
+     "short": "SE",
+     "text": "Changes the sign: links p(a) = 0 with the factor x + a, or p(-a) = 0 with x - a, instead of p(a) = 0 with x - a"
+    },
+    {
+     "code": "ALG-FACT9-FTH-CONV",
+     "short": "CON",
+     "text": "Thinks the theorem works only one way, so that even when one half (p(a) = 0, or x - a is a factor) is known, the other half is left in doubt"
+    },
+    {
+     "code": "ALG-FACT9-FTH-NONZERO",
+     "short": "CON",
+     "text": "Reads the test the wrong way: takes a value that is not 0 as the sign of a factor, or 0 as the sign that there is no factor"
+    },
+    {
+     "code": "ALG-FACT9-FTH-P0",
+     "short": "CON",
+     "text": "Mixes up p(a) = 0 with p(0): puts x = 0, or looks at the constant term, instead of putting x = a"
+    },
+    {
+     "code": "ALG-FACT9-FTH-ONLY",
+     "short": "CON",
+     "text": "Takes the factor that was found as the whole polynomial, or as its only factor"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "When is x - a a factor of the polynomial p(x)?",
+     "hint": "What remainder does a factor leave?",
+     "opts": [
+      [
+       "When p(a) = 0",
+       null
+      ],
+      [
+       "When p(a) is not 0",
+       "ALG-FACT9-FTH-NONZERO"
+      ],
+      [
+       "When p(0) = a",
+       "ALG-FACT9-FTH-P0"
+      ],
+      [
+       "When p(-a) = 0",
+       "ALG-FACT9-FTH-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "p(x) is a cubic polynomial and p(5) = 0. What does this tell us?",
+     "hint": "Which linear divisor becomes 0 at x = 5?",
+     "opts": [
+      [
+       "x + 5 is a factor of p(x)",
+       "ALG-FACT9-FTH-SIGN"
+      ],
+      [
+       "x - 5 is a factor of p(x)",
+       null
+      ],
+      [
+       "x - 5 is not a factor, because the value is 0",
+       "ALG-FACT9-FTH-NONZERO"
+      ],
+      [
+       "p(x) has no factor other than x - 5",
+       "ALG-FACT9-FTH-ONLY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "x + 2 is a factor of p(x). What must be true?",
+     "hint": "For which x is x + 2 equal to 0?",
+     "opts": [
+      [
+       "p(-2) = 0",
+       null
+      ],
+      [
+       "p(0) = -2",
+       "ALG-FACT9-FTH-P0"
+      ],
+      [
+       "We cannot be sure about p(-2)",
+       "ALG-FACT9-FTH-CONV"
+      ],
+      [
+       "p(2) = 0",
+       "ALG-FACT9-FTH-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "For a polynomial p(x), p(3) = 4. What does this tell us about x - 3?",
+     "hint": "What is the remainder on dividing by x - 3?",
+     "opts": [
+      [
+       "It may still be a factor, although p(3) is not 0",
+       "ALG-FACT9-FTH-CONV"
+      ],
+      [
+       "It is a factor, because p(3) is not 0",
+       "ALG-FACT9-FTH-NONZERO"
+      ],
+      [
+       "It is not a factor of p(x)",
+       null
+      ],
+      [
+       "It is a factor only if p(0) = 3",
+       "ALG-FACT9-FTH-P0"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "p(x) has degree 3. When it is divided by x - 7, the remainder is 0. Which statement is correct?",
+     "hint": "The remainder is the value of p(x) at the zero of x - 7.",
+     "opts": [
+      [
+       "p(-7) = 0, and x - 7 is a factor",
+       "ALG-FACT9-FTH-SIGN"
+      ],
+      [
+       "x - 7 is a factor, and p(x) is equal to x - 7",
+       "ALG-FACT9-FTH-ONLY"
+      ],
+      [
+       "p(7) = 0, and x - 7 is a factor",
+       null
+      ],
+      [
+       "p(7) = 0, but x - 7 may not be a factor",
+       "ALG-FACT9-FTH-CONV"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For p(x) = x^2 - 5x + 6 we find p(1) = 2, p(2) = 0, p(3) = 0 and p(-2) = 20. Which are its factors?",
+     "hint": "Look for the values that are 0.",
+     "check": "[a for a in (1, 2, 3, -2) if a*a - 5*a + 6 == 0] == [2, 3]",
+     "opts": [
+      [
+       "x - 2, and no other factor",
+       "ALG-FACT9-FTH-ONLY"
+      ],
+      [
+       "x + 2 and x + 3",
+       "ALG-FACT9-FTH-SIGN"
+      ],
+      [
+       "x - 2 and x - 3",
+       null
+      ],
+      [
+       "x - 1 and x + 2",
+       "ALG-FACT9-FTH-NONZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "The coefficients of a polynomial p(x), with its constant term, add up to 0. Which factor does p(x) surely have?",
+     "hint": "For which x is p(x) just the sum of the coefficients?",
+     "opts": [
+      [
+       "x + 1",
+       "ALG-FACT9-FTH-SIGN"
+      ],
+      [
+       "x, because we put x = 0",
+       "ALG-FACT9-FTH-P0"
+      ],
+      [
+       "None, because a sum of 0 means no factor",
+       "ALG-FACT9-FTH-NONZERO"
+      ],
+      [
+       "x - 1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "p(x) = (x - 4)(x^2 + x + 3). What is p(4)?",
+     "hint": "Put 4 in the first bracket.",
+     "check": "(4-4)*(4**2+4+3) == 0",
+     "opts": [
+      [
+       "-12",
+       "ALG-FACT9-FTH-P0"
+      ],
+      [
+       "It is not certain, though x - 4 is a factor",
+       "ALG-FACT9-FTH-CONV"
+      ],
+      [
+       "-120",
+       "ALG-FACT9-FTH-SIGN"
+      ],
+      [
+       "0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "We know that p(x) = (x - a) × q(x) + p(a). Why does p(a) = 0 make x - a a factor of p(x)?",
+     "hint": "What is left on the right side?",
+     "opts": [
+      [
+       "Because then p(x) has no constant term",
+       "ALG-FACT9-FTH-P0"
+      ],
+      [
+       "Because then p(x) = x - a",
+       "ALG-FACT9-FTH-ONLY"
+      ],
+      [
+       "Because then p(x) = (x + a) × q(x)",
+       "ALG-FACT9-FTH-SIGN"
+      ],
+      [
+       "Because then p(x) = (x - a) × q(x)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "p(x) is a cubic polynomial with p(2) = 0 and p(-3) = 0. Which statement is certain?",
+     "hint": "Write a factor for each zero, then think about the degree.",
+     "check": "(2-2)*(2+3) == 0 and (-3-2)*(-3+3) == 0 and 1 + 1 < 3",
+     "opts": [
+      [
+       "(x - 2)(x + 3) is a factor of p(x)",
+       null
+      ],
+      [
+       "p(x) is equal to (x - 2)(x + 3)",
+       "ALG-FACT9-FTH-ONLY"
+      ],
+      [
+       "The constant term of p(x) is 2 or -3",
+       "ALG-FACT9-FTH-P0"
+      ],
+      [
+       "(x + 2)(x - 3) is a factor of p(x)",
+       "ALG-FACT9-FTH-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Let p(x) = x^2 - 2x - 3. Arun says, \"x - 3 is a factor, so p(3) must be 0.\" Bina says, \"p(3) is 0, so x - 3 must be a factor.\" Whose argument is correct?",
+     "hint": "Does the theorem work in both directions?",
+     "check": "3**2 - 2*3 - 3 == 0 and (-3)**2 - 2*(-3) - 3 == 12",
+     "opts": [
+      [
+       "Only Bina's: a factor x - 3 need not give p(3) = 0",
+       "ALG-FACT9-FTH-CONV"
+      ],
+      [
+       "Both arguments are correct",
+       null
+      ],
+      [
+       "Only Arun's: p(3) = 0 does not make x - 3 a factor",
+       "ALG-FACT9-FTH-CONV"
+      ],
+      [
+       "Neither: for x - 3 we must look at p(-3)",
+       "ALG-FACT9-FTH-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "x - 2 is a factor of both p(x) and r(x), which are two different quadratic polynomials. What is certain about p(x) + r(x)?",
+     "hint": "What are p(2) and r(2)?",
+     "check": "(2-2)*(2+1) + (2-2)*(2+5) == 0",
+     "opts": [
+      [
+       "It is equal to (x - 2) + (x - 2) = 2x - 4",
+       "ALG-FACT9-FTH-ONLY"
+      ],
+      [
+       "Its value at x = 0 is 2 + 2 = 4",
+       "ALG-FACT9-FTH-P0"
+      ],
+      [
+       "Its value at x = -2 is 0",
+       "ALG-FACT9-FTH-SIGN"
+      ],
+      [
+       "Its value at x = 2 is 0",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

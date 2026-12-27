@@ -1,0 +1,1658 @@
+{
+ "class": 9,
+ "subject": "Physical Science",
+ "chapter_no": 12,
+ "chapter_name": "Sound",
+ "source": "SCERT Telangana, Physical Science Class IX, English medium, 2025-26 edition, Chapter 12 Sound, pp. 217-223 (Activity 4, echo and Example 3, reverberation, uses of multiple reflection, range of hearing and its box, uses of ultrasound in industry and medicine, SONAR and Example 4), the summary on pp. 224-225 and the exercises on pp. 225-226",
+ "block": "B - reflection of sound and echo, reverberation, range of hearing, ultrasound, SONAR",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "12.6",
+   "seq": 6,
+   "facts_from": "pp. 217-219",
+   "name": "Reflection of sound and echo",
+   "mistakes": [
+    {
+     "code": "PS-ECHO9-ECH-ONEWAY",
+     "short": "CALC",
+     "text": "Forgets that sound goes to the obstacle and comes back: uses d in place of 2d, or corrects for the two ways wrongly (twice, or by doubling where it should halve)"
+    },
+    {
+     "code": "PS-ECHO9-ECH-ANGLE",
+     "short": "CON",
+     "text": "Gets the direction of reflected sound wrong: thinks it always comes back along the normal, goes along the wall or leaves at some other angle, instead of an equal angle with the normal, in the same plane"
+    },
+    {
+     "code": "PS-ECHO9-ECH-TIME",
+     "short": "CON",
+     "text": "Has the wrong time rule for an echo: thinks an echo is heard at any distance or after any delay, or only when the delay is less than 0.1 s, or takes a value other than 0.1 s, instead of a delay of at least 0.1 s"
+    },
+    {
+     "code": "PS-ECHO9-ECH-SOFT",
+     "short": "CON",
+     "text": "Thinks soft or soaking materials, or only polished surfaces, reflect sound well, instead of hard surfaces, rough ones too"
+    },
+    {
+     "code": "PS-ECHO9-ECH-FORM",
+     "short": "FORM",
+     "text": "Turns speed = distance/time round wrongly: multiplies where it should divide or divides upside down"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is an echo?",
+     "hint": "You hear it a little later.",
+     "opts": [
+      [
+       "A sound that is heard again after a soft surface has soaked it up",
+       "PS-ECHO9-ECH-SOFT"
+      ],
+      [
+       "A reflected sound that is heard at the same moment as the first sound",
+       "PS-ECHO9-ECH-TIME"
+      ],
+      [
+       "A reflected sound that is heard at least 0.1 s after the first sound",
+       null
+      ],
+      [
+       "A reflected sound that is heard less than 0.1 s after the first sound",
+       "PS-ECHO9-ECH-TIME"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these would reflect sound best?",
+     "hint": "Think of the material of the surface.",
+     "opts": [
+      [
+       "A thick cushion",
+       "PS-ECHO9-ECH-SOFT"
+      ],
+      [
+       "A tray covered with cloth",
+       "PS-ECHO9-ECH-SOFT"
+      ],
+      [
+       "A steel tray",
+       null
+      ],
+      [
+       "A woollen blanket",
+       "PS-ECHO9-ECH-SOFT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A girl claps in front of a cliff 340 m away. The speed of sound in air is 340 m/s. After how long does she hear the echo?",
+     "hint": "How far does the sound travel in all?",
+     "check": "2 * 340 / 340 == 2",
+     "opts": [
+      [
+       "1 s",
+       "PS-ECHO9-ECH-ONEWAY"
+      ],
+      [
+       "4 s",
+       "PS-ECHO9-ECH-ONEWAY"
+      ],
+      [
+       "0.5 s",
+       "PS-ECHO9-ECH-FORM"
+      ],
+      [
+       "2 s",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Sound strikes a wall, making an angle of 40° with the normal to the wall. How is it reflected?",
+     "hint": "Sound follows the same laws of reflection as light.",
+     "opts": [
+      [
+       "Sideways, along the surface of the wall",
+       "PS-ECHO9-ECH-ANGLE"
+      ],
+      [
+       "At 40° with the normal, on its other side",
+       null
+      ],
+      [
+       "At 80° with the normal, on its other side",
+       "PS-ECHO9-ECH-ANGLE"
+      ],
+      [
+       "Straight back, along the normal",
+       "PS-ECHO9-ECH-ANGLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "At least how much time must pass between a sound and its reflection for us to hear a clear, separate echo?",
+     "hint": "It is as long as the feeling of a sound stays in our brain.",
+     "opts": [
+      [
+       "No time at all",
+       "PS-ECHO9-ECH-TIME"
+      ],
+      [
+       "1 s",
+       "PS-ECHO9-ECH-TIME"
+      ],
+      [
+       "0.1 s",
+       null
+      ],
+      [
+       "0.01 s",
+       "PS-ECHO9-ECH-TIME"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The speed of sound in air is 340 m/s. How far away, at the least, must a wall be for a clear echo to be heard?",
+     "hint": "The sound must take at least 0.1 s to go and come back.",
+     "check": "isclose(340 * 0.1 / 2, 17)",
+     "opts": [
+      [
+       "34 m",
+       "PS-ECHO9-ECH-ONEWAY"
+      ],
+      [
+       "17 m",
+       null
+      ],
+      [
+       "3400 m",
+       "PS-ECHO9-ECH-FORM"
+      ],
+      [
+       "68 m",
+       "PS-ECHO9-ECH-ONEWAY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A boy bursts a cracker 255 m away from a tall building and hears the echo after 1.5 s. What is the speed of sound?",
+     "hint": "Use the whole path of the sound.",
+     "check": "2 * 255 / 1.5 == 340",
+     "opts": [
+      [
+       "340 m/s",
+       null
+      ],
+      [
+       "170 m/s",
+       "PS-ECHO9-ECH-ONEWAY"
+      ],
+      [
+       "765 m/s",
+       "PS-ECHO9-ECH-FORM"
+      ],
+      [
+       "382.5 m/s",
+       "PS-ECHO9-ECH-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Two long tubes lie on a table and point at a wall at equal angles. Asha speaks into one, and Ben hears her well through the other. When Ben's tube is lifted a little above the table, her voice is no longer clear. Why?",
+     "hint": "In which plane does the reflected sound travel?",
+     "opts": [
+      [
+       "The upper part of the wall is rough, and only a polished part reflects sound",
+       "PS-ECHO9-ECH-SOFT"
+      ],
+      [
+       "The lifted tube is no longer in the same plane as the reflected sound",
+       null
+      ],
+      [
+       "The sound now takes more than 0.1 s, and only a shorter delay can be heard",
+       "PS-ECHO9-ECH-TIME"
+      ],
+      [
+       "Sound is reflected only along the normal, so both tubes must lie on it",
+       "PS-ECHO9-ECH-ANGLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Ravi stands 10 m from a wall and claps. The speed of sound is 340 m/s. Does he hear a clear echo?",
+     "hint": "Find the time for the whole path.",
+     "check": "round(2 * 10 / 340, 2) == 0.06 and 2 * 10 / 340 < 0.1",
+     "opts": [
+      [
+       "No, as the reflected sound comes back in about 0.03 s",
+       "PS-ECHO9-ECH-ONEWAY"
+      ],
+      [
+       "Yes, as any reflected sound is heard as an echo",
+       "PS-ECHO9-ECH-TIME"
+      ],
+      [
+       "Yes, as the reflected sound comes back in 17 s",
+       "PS-ECHO9-ECH-FORM"
+      ],
+      [
+       "No, as the reflected sound comes back in about 0.06 s",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A man stands between two parallel cliffs and claps once. He hears one echo after 1 s and another after 1.5 s. The speed of sound is 340 m/s. How far apart are the cliffs?",
+     "hint": "Find his distance from each cliff.",
+     "check": "340 * 1 / 2 + 340 * 1.5 / 2 == 425",
+     "opts": [
+      [
+       "About 283 m",
+       "PS-ECHO9-ECH-FORM"
+      ],
+      [
+       "425 m",
+       null
+      ],
+      [
+       "850 m",
+       "PS-ECHO9-ECH-ONEWAY"
+      ],
+      [
+       "1700 m",
+       "PS-ECHO9-ECH-ONEWAY"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A girl claps and hears the echo from a wall after 0.5 s. The speed of sound is 340 m/s. How far can she walk towards the wall before she is too near to hear a separate echo?",
+     "hint": "Find where she is now and the least distance for an echo.",
+     "check": "isclose(340 * 0.5 / 2 - 340 * 0.1 / 2, 68)",
+     "opts": [
+      [
+       "68 m",
+       null
+      ],
+      [
+       "136 m",
+       "PS-ECHO9-ECH-ONEWAY"
+      ],
+      [
+       "51 m",
+       "PS-ECHO9-ECH-ONEWAY"
+      ],
+      [
+       "85 m",
+       "PS-ECHO9-ECH-TIME"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Sita claps 100 m away from a wall and hears the echo after 0.6 s. She divides 100 by 0.6 and says that the speed of sound is about 167 m/s. What do you say?",
+     "hint": "Which path did the sound take in 0.6 s?",
+     "check": "round(2 * 100 / 0.6) == 333",
+     "opts": [
+      [
+       "She should divide 200 by 0.6, which gives about 333 m/s",
+       null
+      ],
+      [
+       "She is right, as the wall is 100 m away from her",
+       "PS-ECHO9-ECH-ONEWAY"
+      ],
+      [
+       "She cannot have heard an echo, as 0.6 s is more than 0.1 s",
+       "PS-ECHO9-ECH-TIME"
+      ],
+      [
+       "She should multiply 200 by 0.6, which gives 120 m/s",
+       "PS-ECHO9-ECH-FORM"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "12.7",
+   "seq": 7,
+   "facts_from": "pp. 219-220",
+   "name": "Reverberation",
+   "mistakes": [
+    {
+     "code": "PS-ECHO9-REV-ECHO",
+     "short": "CON",
+     "text": "Mixes up reverberation and echo: thinks reverberation is a separate repeat heard more than 0.1 s later, or gives one name to every reflection, instead of reflections that come in less than 0.1 s and join the first sound"
+    },
+    {
+     "code": "PS-ECHO9-REV-SOFT",
+     "short": "MECH",
+     "text": "Thinks soft materials reflect more sound or increase reverberation, and that hard, bare walls soak up sound and reduce it, instead of soft materials absorbing sound"
+    },
+    {
+     "code": "PS-ECHO9-REV-GOOD",
+     "short": "CON",
+     "text": "Thinks a sound that lasts longer in a hall is always better and makes speech clearer, instead of too much reverberation making speech unclear"
+    },
+    {
+     "code": "PS-ECHO9-REV-SOURCE",
+     "short": "MECH",
+     "text": "Thinks the sound lasts longer because the source itself goes on sounding, instead of reflected sound joining the first sound"
+    },
+    {
+     "code": "PS-ECHO9-REV-DIST",
+     "short": "CALC",
+     "text": "Makes a mistake with the two-way path: works out the delay or the distance for one way only, or corrects for the two ways twice"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is reverberation?",
+     "hint": "We hear one long sound, not two.",
+     "opts": [
+      [
+       "A sound made longer by reflections that come in less than 0.1 s",
+       null
+      ],
+      [
+       "A sound that is longer because its source goes on sounding",
+       "PS-ECHO9-REV-SOURCE"
+      ],
+      [
+       "A sound made longer by soft walls that soak it up",
+       "PS-ECHO9-REV-SOFT"
+      ],
+      [
+       "A sound heard again, separately, after more than 0.1 s",
+       "PS-ECHO9-REV-ECHO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "You say \"hello\" in a closed box and hear \"hellooooo\". Why?",
+     "hint": "The reflected sound comes back very soon.",
+     "opts": [
+      [
+       "The reflected sounds join your voice and make it longer",
+       null
+      ],
+      [
+       "Each reflected sound is heard as a separate \"hello\"",
+       "PS-ECHO9-REV-ECHO"
+      ],
+      [
+       "The hard sides of the box soak up your voice and hold it",
+       "PS-ECHO9-REV-SOFT"
+      ],
+      [
+       "Your voice keeps on sounding by itself for longer in a box",
+       "PS-ECHO9-REV-SOURCE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these would reduce reverberation the most in a big hall?",
+     "hint": "Which one absorbs sound?",
+     "opts": [
+      [
+       "Smooth tiles on the walls",
+       "PS-ECHO9-REV-SOFT"
+      ],
+      [
+       "Polished stone on the walls",
+       "PS-ECHO9-REV-SOFT"
+      ],
+      [
+       "Thick curtains on the walls",
+       null
+      ],
+      [
+       "Large sheets of glass on the walls",
+       "PS-ECHO9-REV-SOFT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What does too much reverberation do to a speech in a hall?",
+     "hint": "One word is still heard when the next one begins.",
+     "opts": [
+      [
+       "The speaker's voice goes on after the speaker has stopped",
+       "PS-ECHO9-REV-SOURCE"
+      ],
+      [
+       "Each word is heard twice, with a silent gap between",
+       "PS-ECHO9-REV-ECHO"
+      ],
+      [
+       "The words run into one another and are not clear",
+       null
+      ],
+      [
+       "Each word lasts longer and so is clearer",
+       "PS-ECHO9-REV-GOOD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why are the seats and floor of a cinema hall often covered with cushions and carpet?",
+     "hint": "What do such materials do to sound?",
+     "opts": [
+      [
+       "To absorb sound, so that there is less reverberation",
+       null
+      ],
+      [
+       "To reflect more sound, so that there is less reverberation",
+       "PS-ECHO9-REV-SOFT"
+      ],
+      [
+       "To make the loudspeakers stop sounding sooner",
+       "PS-ECHO9-REV-SOURCE"
+      ],
+      [
+       "To make every sound last longer, so that it is clearer",
+       "PS-ECHO9-REV-GOOD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A boy claps in a room 8 m away from the only bare wall. The speed of sound is 340 m/s. What does he notice because of the sound reflected by this wall?",
+     "hint": "Find the time for the sound to go and come back.",
+     "check": "round(2 * 8 / 340, 2) == 0.05 and 2 * 8 / 340 < 0.1",
+     "opts": [
+      [
+       "A separate echo, as the sound comes back after about 0.05 s",
+       "PS-ECHO9-REV-ECHO"
+      ],
+      [
+       "Reverberation, as the sound comes back after about 0.05 s",
+       null
+      ],
+      [
+       "Nothing from the wall; the clap itself just lasts longer",
+       "PS-ECHO9-REV-SOURCE"
+      ],
+      [
+       "Reverberation, as the sound comes back after about 0.02 s",
+       "PS-ECHO9-REV-DIST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In a hall, sound reflected from wall P reaches a listener 0.04 s after the direct sound, from wall Q 0.09 s after it and from wall R 0.3 s after it. Which walls cause reverberation?",
+     "hint": "Compare each delay with 0.1 s.",
+     "check": "max(0.04, 0.09) < 0.1 < 0.3",
+     "opts": [
+      [
+       "R only",
+       "PS-ECHO9-REV-ECHO"
+      ],
+      [
+       "P only, as 0.09 s must be doubled to 0.18 s",
+       "PS-ECHO9-REV-DIST"
+      ],
+      [
+       "P, Q and R, as every reflection is reverberation",
+       "PS-ECHO9-REV-ECHO"
+      ],
+      [
+       "P and Q only",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Voices boom in a new, empty house. After curtains, beds and sofas are brought in, the booming is much less. Why?",
+     "hint": "What has been added to the rooms?",
+     "opts": [
+      [
+       "The reflections now come after 0.1 s, which makes them reverberation",
+       "PS-ECHO9-REV-ECHO"
+      ],
+      [
+       "The soft things absorb sound, so fewer reflections are heard",
+       null
+      ],
+      [
+       "People's voices last for a shorter time once the rooms are full",
+       "PS-ECHO9-REV-SOURCE"
+      ],
+      [
+       "The soft things reflect sound better than the bare walls",
+       "PS-ECHO9-REV-SOFT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The speed of sound is 340 m/s. A person claps in front of a wall. Up to about what distance of the wall is the reflected sound heard as reverberation, and not as an echo?",
+     "hint": "The sound must come back in less than 0.1 s.",
+     "check": "isclose(340 * 0.1 / 2, 17)",
+     "opts": [
+      [
+       "Up to 8.5 m",
+       "PS-ECHO9-REV-DIST"
+      ],
+      [
+       "Up to 17 m",
+       null
+      ],
+      [
+       "Up to any distance",
+       "PS-ECHO9-REV-ECHO"
+      ],
+      [
+       "Up to 34 m",
+       "PS-ECHO9-REV-DIST"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "In a bare hall, the sound of a clap lasts 3.0 s. With curtains it lasts 1.2 s. The manager says, \"Take the curtains away, and speeches will be clearer.\" What do you say?",
+     "hint": "How does a long-lasting sound affect the next word?",
+     "check": "isclose(3.0 - 1.2, 1.8)",
+     "opts": [
+      [
+       "He is wrong: the curtains cut the time by 1.8 s, which makes speech clearer",
+       null
+      ],
+      [
+       "He is right: the curtains reflect sound and so add to the reverberation",
+       "PS-ECHO9-REV-SOFT"
+      ],
+      [
+       "He is wrong: only the person clapping decides how long the sound lasts",
+       "PS-ECHO9-REV-SOURCE"
+      ],
+      [
+       "He is right: a word that lasts 1.8 s longer is easier to understand",
+       "PS-ECHO9-REV-GOOD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A speaker on a stage is 25 m from the back wall and 6 m from a side wall. Both are hard and bare. The speed of sound is 340 m/s. The speaker claps once. What can be heard because of the reflections from these walls?",
+     "hint": "Find the time for the path to each wall and back.",
+     "check": "2 * 25 / 340 > 0.1 > 2 * 6 / 340",
+     "opts": [
+      [
+       "An echo from both, as every sound reflected by a wall is an echo",
+       "PS-ECHO9-REV-ECHO"
+      ],
+      [
+       "Reverberation from the back wall and an echo from the side wall",
+       "PS-ECHO9-REV-ECHO"
+      ],
+      [
+       "An echo from the back wall and reverberation from the side wall",
+       null
+      ],
+      [
+       "Reverberation from both, as sound covers 25 m in about 0.07 s",
+       "PS-ECHO9-REV-DIST"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A hard wall sends back 90 parts of every 100 parts of sound that strike it, and a curtain only 40. In a hard room and in a curtained room, a sound is reflected twice. In which room is speech less clear, and why?",
+     "hint": "Find what is left after two reflections.",
+     "check": "isclose(100 * 0.9 * 0.9, 81) and isclose(100 * 0.4 * 0.4, 16)",
+     "opts": [
+      [
+       "Neither room, as only the source decides how long a sound lasts",
+       "PS-ECHO9-REV-SOURCE"
+      ],
+      [
+       "The hard room, as 81 parts of the sound are left and make it last longer",
+       null
+      ],
+      [
+       "The curtained room, as only 16 parts are left and longer sounds are clearer",
+       "PS-ECHO9-REV-GOOD"
+      ],
+      [
+       "The curtained room, as soft curtains add to the sound at each reflection",
+       "PS-ECHO9-REV-SOFT"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "12.8",
+   "seq": 8,
+   "facts_from": "pp. 220-221",
+   "name": "Range of hearing",
+   "mistakes": [
+    {
+     "code": "PS-ECHO9-RNG-SWAP",
+     "short": "CON",
+     "text": "Swaps infrasonic and ultrasonic: calls sounds below 20 Hz ultrasonic, or sounds above 20 kHz infrasonic"
+    },
+    {
+     "code": "PS-ECHO9-RNG-UNIT",
+     "short": "UNIT",
+     "text": "Changes kHz and Hz wrongly (uses 10, 100 or 10,000 in place of 1000, divides for multiplies, or drops the \"kilo\"), or takes the total number of vibrations for the number in one second"
+    },
+    {
+     "code": "PS-ECHO9-RNG-ANIM",
+     "short": "CON",
+     "text": "Thinks animals hear just the same range of frequencies as people, or that people hear all that a dog or a bat can hear, instead of different animals having different ranges"
+    },
+    {
+     "code": "PS-ECHO9-RNG-LOUD",
+     "short": "CON",
+     "text": "Mixes up frequency with loudness: thinks any frequency can be heard if the sound is loud enough, or that infrasonic and ultrasonic sounds are just faint sounds"
+    },
+    {
+     "code": "PS-ECHO9-RNG-AGE",
+     "short": "CON",
+     "text": "Thinks the range of hearing is the same at every age or grows as people get older, instead of the upper limit falling with age"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the range of hearing of an average person?",
+     "hint": "It ends at 20 kHz.",
+     "opts": [
+      [
+       "20 Hz to 20,000 Hz",
+       null
+      ],
+      [
+       "20 Hz to 2000 Hz",
+       "PS-ECHO9-RNG-UNIT"
+      ],
+      [
+       "20 Hz to 200 Hz",
+       "PS-ECHO9-RNG-UNIT"
+      ],
+      [
+       "20 Hz to 200,000 Hz",
+       "PS-ECHO9-RNG-UNIT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is a sound of frequency less than 20 Hz called?",
+     "hint": "\"Infra\" means below.",
+     "opts": [
+      [
+       "Faint sound",
+       "PS-ECHO9-RNG-LOUD"
+      ],
+      [
+       "Ultrasonic sound",
+       "PS-ECHO9-RNG-SWAP"
+      ],
+      [
+       "Whispered sound",
+       "PS-ECHO9-RNG-LOUD"
+      ],
+      [
+       "Infrasonic sound",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A bat makes a sound of 25 kHz. What is its frequency in hertz?",
+     "hint": "\"Kilo\" means one thousand.",
+     "check": "25 * 1000 == 25000",
+     "opts": [
+      [
+       "2500 Hz",
+       "PS-ECHO9-RNG-UNIT"
+      ],
+      [
+       "250 Hz",
+       "PS-ECHO9-RNG-UNIT"
+      ],
+      [
+       "0.025 Hz",
+       "PS-ECHO9-RNG-UNIT"
+      ],
+      [
+       "25,000 Hz",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What usually happens to the range of hearing as people grow old?",
+     "hint": "Which sounds do elders fail to hear?",
+     "opts": [
+      [
+       "It takes in every frequency, if the sound is loud",
+       "PS-ECHO9-RNG-LOUD"
+      ],
+      [
+       "Its upper limit becomes higher",
+       "PS-ECHO9-RNG-AGE"
+      ],
+      [
+       "It stays the same all through life",
+       "PS-ECHO9-RNG-AGE"
+      ],
+      [
+       "Its upper limit becomes lower",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A whistle gives a sound of 30 kHz. A dog runs up to it, but the grown-ups near by hear nothing. Why?",
+     "hint": "Compare 30 kHz with the range of each.",
+     "opts": [
+      [
+       "The sound is too faint for us, though we can hear 30 kHz",
+       "PS-ECHO9-RNG-LOUD"
+      ],
+      [
+       "30 kHz is above our range but within the dog's range",
+       null
+      ],
+      [
+       "A dog hears the same range as we do, so it only saw the whistle",
+       "PS-ECHO9-RNG-ANIM"
+      ],
+      [
+       "The sound is infrasonic, which only a dog can hear",
+       "PS-ECHO9-RNG-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Four sources give sounds of 15 Hz, 500 Hz, 18 kHz and 45 kHz. Which of them can an average person hear?",
+     "hint": "Put all four in hertz.",
+     "check": "15 < 20 < 500 < 18000 < 20000 < 45000",
+     "opts": [
+      [
+       "All four, if they are loud enough",
+       "PS-ECHO9-RNG-LOUD"
+      ],
+      [
+       "500 Hz, 18 kHz and 45 kHz, as a dog can",
+       "PS-ECHO9-RNG-ANIM"
+      ],
+      [
+       "500 Hz and 45 kHz",
+       "PS-ECHO9-RNG-UNIT"
+      ],
+      [
+       "500 Hz and 18 kHz",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The upper limit of hearing is about 20 kHz for people, 50 kHz for dogs and 100 kHz for bats. A sound of 70 kHz is made near a person, a dog and a bat. Who can hear it?",
+     "hint": "Whose limit is above 70 kHz?",
+     "check": "20 < 50 < 70 < 100",
+     "opts": [
+      [
+       "All three, if the sound is made loud enough",
+       "PS-ECHO9-RNG-LOUD"
+      ],
+      [
+       "None of them, as all three hear the same range",
+       "PS-ECHO9-RNG-ANIM"
+      ],
+      [
+       "All three, as 70 kHz is the same as 70 Hz",
+       "PS-ECHO9-RNG-UNIT"
+      ],
+      [
+       "Only the bat, as only its limit is above 70 kHz",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Our ears are most sensitive to sounds of about 2000 Hz to 3000 Hz. Very faint sounds of 2500 Hz and 15,000 Hz, equally strong, are played to a class. What is likely?",
+     "hint": "Being in the range is not the same as being heard equally well.",
+     "opts": [
+      [
+       "The 15,000 Hz sound is heard more easily, as a higher frequency is a louder sound",
+       "PS-ECHO9-RNG-LOUD"
+      ],
+      [
+       "The 2500 Hz sound is heard more easily, as our ears are more sensitive to it",
+       null
+      ],
+      [
+       "Only the 2500 Hz sound is heard, as 15,000 Hz is 150 kHz",
+       "PS-ECHO9-RNG-UNIT"
+      ],
+      [
+       "Both are heard equally easily, as only the strength of a sound matters",
+       "PS-ECHO9-RNG-LOUD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A grandfather can hear sounds up to 12 kHz, and his grandchild up to 25 kHz. A machine gives a sound of 14,000 Hz. Who can hear it?",
+     "hint": "Change 14,000 Hz to kilohertz.",
+     "check": "12000 < 14000 < 25000",
+     "opts": [
+      [
+       "Only the grandfather, as hearing grows with age",
+       "PS-ECHO9-RNG-AGE"
+      ],
+      [
+       "Neither, as 14,000 Hz is 140 kHz",
+       "PS-ECHO9-RNG-UNIT"
+      ],
+      [
+       "Only the grandchild, as 14,000 Hz is 14 kHz",
+       null
+      ],
+      [
+       "Both, as the range is the same at every age",
+       "PS-ECHO9-RNG-AGE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A metal strip makes 300 vibrations in 20 seconds. What kind of sound is it, and can we hear it?",
+     "hint": "Frequency is the number of vibrations in one second.",
+     "check": "300 / 20 == 15 and 300 / 20 < 20",
+     "opts": [
+      [
+       "At 15 Hz, we can hear it if the strip is made to vibrate strongly",
+       "PS-ECHO9-RNG-LOUD"
+      ],
+      [
+       "Infrasonic, at 15 Hz, so we cannot hear it",
+       null
+      ],
+      [
+       "At 300 Hz, it is in our range, so we can hear it",
+       "PS-ECHO9-RNG-UNIT"
+      ],
+      [
+       "Ultrasonic, at 15 Hz, so we cannot hear it",
+       "PS-ECHO9-RNG-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A small device makes 1200 vibrations in 0.04 second. People can hear up to 20 kHz and dogs up to 50 kHz. Who can hear the device?",
+     "hint": "Find the vibrations in one second.",
+     "check": "isclose(1200 / 0.04, 30000) and 20000 < 30000 < 50000",
+     "opts": [
+      [
+       "Both, as 30 kHz is heard by all if it is loud",
+       "PS-ECHO9-RNG-LOUD"
+      ],
+      [
+       "Dogs only, as its frequency is 30 kHz",
+       null
+      ],
+      [
+       "Both, as its frequency is 1200 Hz",
+       "PS-ECHO9-RNG-UNIT"
+      ],
+      [
+       "Neither, as at 30 kHz dogs hear no more than people do",
+       "PS-ECHO9-RNG-ANIM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Raju, who can hear up to 20 kHz, listens to a sound of 25 kHz and hears nothing. His friend says, \"Make it four times as strong, and you will hear it.\" What do you say?",
+     "hint": "What would have to change: the strength or the frequency?",
+     "check": "25 - 20 == 5",
+     "opts": [
+      [
+       "The friend is right: a strong sound can be heard at any frequency",
+       "PS-ECHO9-RNG-LOUD"
+      ],
+      [
+       "The friend is wrong: 25 kHz is infrasonic, so it is below Raju's limit",
+       "PS-ECHO9-RNG-SWAP"
+      ],
+      [
+       "The friend is right, but only later: Raju's limit will rise to 25 kHz with age",
+       "PS-ECHO9-RNG-AGE"
+      ],
+      [
+       "The friend is wrong: 25 kHz is 5 kHz above Raju's limit at any strength",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "12.9",
+   "seq": 9,
+   "facts_from": "pp. 221-222",
+   "name": "Ultrasound and its applications",
+   "mistakes": [
+    {
+     "code": "PS-ECHO9-ULT-LOUD",
+     "short": "CON",
+     "text": "Thinks ultrasound means a very loud or very fast sound, or that it works by loudness, instead of a sound of frequency above 20 kHz"
+    },
+    {
+     "code": "PS-ECHO9-ULT-LIGHT",
+     "short": "CON",
+     "text": "Takes ultrasound for some kind of light, X-ray or other ray, or thinks an ultrasound picture needs them, instead of pictures made from reflected sound waves"
+    },
+    {
+     "code": "PS-ECHO9-ULT-MECH",
+     "short": "MECH",
+     "text": "Thinks ultrasound cleans, cuts or breaks things by heating, melting, dissolving or a chemical change, instead of by very fast vibrations"
+    },
+    {
+     "code": "PS-ECHO9-ULT-FLAW",
+     "short": "CALC",
+     "text": "Reads ultrasonic echoes in a solid wrongly: thinks a crack gives a later echo or none, or forgets that the time covers the path there and back (or corrects for it twice), instead of a crack sending an echo back early"
+    },
+    {
+     "code": "PS-ECHO9-ULT-SAFE",
+     "short": "CON",
+     "text": "Thinks ultrasound harms tissues as much as or more than X-rays, or that repeated X-rays are harmless, instead of ultrasound being the safer one, above all for a foetus"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is ultrasound?",
+     "hint": "It is named for its frequency.",
+     "opts": [
+      [
+       "Sound that is faster than other sounds",
+       "PS-ECHO9-ULT-LOUD"
+      ],
+      [
+       "A ray of light that our eyes cannot see",
+       "PS-ECHO9-ULT-LIGHT"
+      ],
+      [
+       "Sound of frequency above 20 kHz",
+       null
+      ],
+      [
+       "Sound that is too loud for our ears",
+       "PS-ECHO9-ULT-LOUD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In echocardiography, what is used to form a picture of the heart?",
+     "hint": "\"Echo\" is a part of the name.",
+     "opts": [
+      [
+       "X-rays that pass through parts of the heart",
+       "PS-ECHO9-ULT-LIGHT"
+      ],
+      [
+       "Very loud sounds that are heard through the chest",
+       "PS-ECHO9-ULT-LOUD"
+      ],
+      [
+       "Ultrasonic waves reflected from parts of the heart",
+       null
+      ],
+      [
+       "Light that is reflected from parts of the heart",
+       "PS-ECHO9-ULT-LIGHT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A small machine part is kept in a cleaning solution, and ultrasonic waves are sent in. How is the part cleaned?",
+     "hint": "What do waves do to the liquid?",
+     "opts": [
+      [
+       "Bright rays burn the dirt and grease away",
+       "PS-ECHO9-ULT-LIGHT"
+      ],
+      [
+       "A chemical made by the waves dissolves the dirt and grease",
+       "PS-ECHO9-ULT-MECH"
+      ],
+      [
+       "Fast vibrations knock the dirt and grease off",
+       null
+      ],
+      [
+       "Strong heat melts the dirt and grease away",
+       "PS-ECHO9-ULT-MECH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "How does ultrasound help to remove small stones from a kidney?",
+     "hint": "The pieces must be small enough to go out with urine.",
+     "opts": [
+      [
+       "It burns them up with rays, as strong light would do",
+       "PS-ECHO9-ULT-LIGHT"
+      ],
+      [
+       "It melts them into a liquid, which goes out with urine",
+       "PS-ECHO9-ULT-MECH"
+      ],
+      [
+       "It breaks them into fine grains, which go out with urine",
+       null
+      ],
+      [
+       "It changes them into a salt that dissolves in urine",
+       "PS-ECHO9-ULT-MECH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why do doctors use ultrasound and not X-rays to follow the growth of a foetus?",
+     "hint": "The check is made several times.",
+     "opts": [
+      [
+       "Both harm the foetus equally, but ultrasound costs less",
+       "PS-ECHO9-ULT-SAFE"
+      ],
+      [
+       "Ultrasound is a brighter kind of X-ray, which shows more",
+       "PS-ECHO9-ULT-LIGHT"
+      ],
+      [
+       "X-rays are harmless, but they take much longer",
+       "PS-ECHO9-ULT-SAFE"
+      ],
+      [
+       "Repeated X-rays can harm the tissues of the foetus",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "How does an ultrasonic horn make a hole in a glass plate?",
+     "hint": "Think of a tiny, very quick hammer.",
+     "opts": [
+      [
+       "Its sound is so loud that it cracks the glass open at one go",
+       "PS-ECHO9-ULT-LOUD"
+      ],
+      [
+       "Its tip sends out a strong ray that cuts through the glass",
+       "PS-ECHO9-ULT-LIGHT"
+      ],
+      [
+       "Its tip becomes very hot and melts the glass at that place",
+       "PS-ECHO9-ULT-MECH"
+      ],
+      [
+       "Its tip vibrates and hammers the plate many thousand times a second",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which of these is ultrasound?",
+     "hint": "Only one thing decides it.",
+     "check": "40 > 20 > 15",
+     "opts": [
+      [
+       "A very loud sound of 15 kHz",
+       "PS-ECHO9-ULT-LOUD"
+      ],
+      [
+       "A very soft sound of 40 kHz",
+       null
+      ],
+      [
+       "A sound of 15 kHz moving very fast through steel",
+       "PS-ECHO9-ULT-LOUD"
+      ],
+      [
+       "An X-ray used to take a picture of a bone",
+       "PS-ECHO9-ULT-LIGHT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Ultrasonic waves are sent into a metal block of the same thickness everywhere, and the time of the first echo is noted at four places. It is 40 units at P, 40 at Q, 15 at R and 40 at S. Where is there likely to be a crack inside?",
+     "hint": "A crack sends the wave back before it reaches the far side.",
+     "check": "min(40, 40, 15, 40) == 15",
+     "opts": [
+      [
+       "It cannot be found, as no ray can enter a metal",
+       "PS-ECHO9-ULT-LIGHT"
+      ],
+      [
+       "At P, Q and S, where the echo comes back late",
+       "PS-ECHO9-ULT-FLAW"
+      ],
+      [
+       "At R, where the echo comes back early",
+       null
+      ],
+      [
+       "Nowhere, as an echo came back at every place",
+       "PS-ECHO9-ULT-FLAW"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Why is ultrasonic cleaning useful for parts that have very narrow holes and bends?",
+     "hint": "A brush cannot get into these places.",
+     "opts": [
+      [
+       "The vibrations of the solution reach places that cannot be rubbed",
+       null
+      ],
+      [
+       "The loudness of the sound blows the dirt out of such places",
+       "PS-ECHO9-ULT-LOUD"
+      ],
+      [
+       "The rays shine into such places, so the dirt can be seen and picked out",
+       "PS-ECHO9-ULT-LIGHT"
+      ],
+      [
+       "The solution becomes hot enough to melt the dirt in such places",
+       "PS-ECHO9-ULT-MECH"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Ultrasonic waves travel at 5000 m/s in a steel block. An echo from a crack comes back after 0.00002 s. How deep is the crack?",
+     "hint": "How far did the wave travel in all?",
+     "check": "isclose(5000 * 0.00002 / 2 * 100, 5)",
+     "opts": [
+      [
+       "5 cm",
+       null
+      ],
+      [
+       "10 cm",
+       "PS-ECHO9-ULT-FLAW"
+      ],
+      [
+       "20 cm",
+       "PS-ECHO9-ULT-FLAW"
+      ],
+      [
+       "2.5 cm",
+       "PS-ECHO9-ULT-FLAW"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "An ultrasonic horn strikes a glass plate 100,000 times every second, but each stroke is very tiny. It makes a neat hole in 5 seconds. What is the best explanation?",
+     "hint": "How many strokes are there in all?",
+     "check": "100000 * 5 == 500000",
+     "opts": [
+      [
+       "500,000 tiny strokes chip the glass away little by little",
+       null
+      ],
+      [
+       "The loudness of 500,000 strokes adds up to one big blast",
+       "PS-ECHO9-ULT-LOUD"
+      ],
+      [
+       "In 5 seconds the horn's ray becomes strong enough to cut glass",
+       "PS-ECHO9-ULT-LIGHT"
+      ],
+      [
+       "In 5 seconds the strokes make the glass hot enough to melt",
+       "PS-ECHO9-ULT-MECH"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A foetus has to be checked 5 times. Four plans are made. P: 5 X-ray pictures. Q: 1 X-ray picture and 4 ultrasound checks. R: 5 ultrasound checks. S: 1 X-ray picture and no other check. Which plan is best, and why?",
+     "hint": "Look for all 5 checks with the least harm.",
+     "check": "(0 + 5, 1 + 4) == (5, 5) and min(5, 1, 0, 1) == 0",
+     "opts": [
+      [
+       "Q, as an ultrasound picture needs an X-ray to begin with",
+       "PS-ECHO9-ULT-LIGHT"
+      ],
+      [
+       "R, as all 5 checks are made without any X-ray",
+       null
+      ],
+      [
+       "S, as one X-ray does less harm than 5 ultrasound checks",
+       "PS-ECHO9-ULT-SAFE"
+      ],
+      [
+       "P, as X-rays do no harm even if they are repeated",
+       "PS-ECHO9-ULT-SAFE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "12.10",
+   "seq": 10,
+   "facts_from": "pp. 222-223",
+   "name": "SONAR",
+   "mistakes": [
+    {
+     "code": "PS-ECHO9-SON-ONEWAY",
+     "short": "CALC",
+     "text": "Forgets that the wave goes to the object and comes back: uses d = ut in place of 2d = ut, or corrects for the two ways wrongly (twice, or the wrong way)"
+    },
+    {
+     "code": "PS-ECHO9-SON-WAVE",
+     "short": "CON",
+     "text": "Thinks SONAR (or a bat) works with light, radio waves or sound that we can hear, instead of ultrasonic waves"
+    },
+    {
+     "code": "PS-ECHO9-SON-FORM",
+     "short": "FORM",
+     "text": "Turns 2d = ut round wrongly: divides where it should multiply, multiplies where it should divide, or takes a longer time to mean a smaller distance"
+    },
+    {
+     "code": "PS-ECHO9-SON-AIR",
+     "short": "CALC",
+     "text": "Uses the speed of sound in air (about 340 m/s) for sound in sea water, or thinks the speed is the same in both, instead of about 1500 m/s"
+    },
+    {
+     "code": "PS-ECHO9-SON-PART",
+     "short": "CON",
+     "text": "Mixes up what each part or reading of SONAR is for (transmitter and receiver, time and direction), or thinks the object itself makes the waves, instead of only reflecting them"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What does SONAR stand for?",
+     "hint": "It works with sound.",
+     "opts": [
+      [
+       "Sound Navigation And Ranging",
+       null
+      ],
+      [
+       "Solar Navigation And Ranging",
+       "PS-ECHO9-SON-WAVE"
+      ],
+      [
+       "Signals Of Navigation And Radio",
+       "PS-ECHO9-SON-WAVE"
+      ],
+      [
+       "Searchlight Of Navy And Radio",
+       "PS-ECHO9-SON-WAVE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which waves does a ship's SONAR send into the sea?",
+     "hint": "Their frequency may be about 100 kHz.",
+     "opts": [
+      [
+       "Radio waves",
+       "PS-ECHO9-SON-WAVE"
+      ],
+      [
+       "Light waves",
+       "PS-ECHO9-SON-WAVE"
+      ],
+      [
+       "Sound waves that we can hear",
+       "PS-ECHO9-SON-WAVE"
+      ],
+      [
+       "Ultrasonic waves",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What does the receiver of a SONAR do?",
+     "hint": "It works together with the transmitter.",
+     "opts": [
+      [
+       "It sends the waves out into the water",
+       "PS-ECHO9-SON-PART"
+      ],
+      [
+       "It turns the ship towards the object",
+       "PS-ECHO9-SON-PART"
+      ],
+      [
+       "It takes in the waves reflected by the object",
+       null
+      ],
+      [
+       "It takes in waves that the object makes by itself",
+       "PS-ECHO9-SON-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A ship sends an ultrasonic wave straight down, and the echo comes back after 4 s. The speed of sound in sea water is 1500 m/s. How deep is the sea?",
+     "hint": "The wave goes down and comes up.",
+     "check": "1500 * 4 / 2 == 3000",
+     "opts": [
+      [
+       "3000 m",
+       null
+      ],
+      [
+       "6000 m",
+       "PS-ECHO9-SON-ONEWAY"
+      ],
+      [
+       "12,000 m",
+       "PS-ECHO9-SON-ONEWAY"
+      ],
+      [
+       "187.5 m",
+       "PS-ECHO9-SON-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "How does the SONAR of a ship tell the direction in which a sunken ship lies?",
+     "hint": "The wave comes back from the object.",
+     "opts": [
+      [
+       "From the time that the reflected wave takes to come",
+       "PS-ECHO9-SON-PART"
+      ],
+      [
+       "From the direction in which the reflected wave comes",
+       null
+      ],
+      [
+       "From the direction of the light that the sunken ship reflects",
+       "PS-ECHO9-SON-WAVE"
+      ],
+      [
+       "From the direction of the noise that the sunken ship makes",
+       "PS-ECHO9-SON-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The sea is 2250 m deep at a place. The speed of sound in sea water is 1500 m/s. After how long does a ship's SONAR receive the echo from the sea bed?",
+     "hint": "Find the whole path first.",
+     "check": "2 * 2250 / 1500 == 3",
+     "opts": [
+      [
+       "3 s",
+       null
+      ],
+      [
+       "1.5 s",
+       "PS-ECHO9-SON-ONEWAY"
+      ],
+      [
+       "0.33 s",
+       "PS-ECHO9-SON-FORM"
+      ],
+      [
+       "13.2 s",
+       "PS-ECHO9-SON-AIR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A submarine is 1200 m from a ship. An ultrasonic wave sent from the ship comes back after 1.6 s. What is the speed of sound in this water?",
+     "hint": "Speed = whole path divided by time.",
+     "check": "isclose(2 * 1200 / 1.6, 1500)",
+     "opts": [
+      [
+       "750 m/s",
+       "PS-ECHO9-SON-ONEWAY"
+      ],
+      [
+       "3840 m/s",
+       "PS-ECHO9-SON-FORM"
+      ],
+      [
+       "340 m/s",
+       "PS-ECHO9-SON-AIR"
+      ],
+      [
+       "1500 m/s",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A ship moves in a straight line, sending waves down to the sea bed. The echo times are 2 s, 2 s, 1.2 s and 2 s at four places. The speed of sound in sea water is 1500 m/s. What is there under the third place?",
+     "hint": "Is the sea bed nearer or farther there?",
+     "check": "isclose(1500 * 2 / 2 - 1500 * 1.2 / 2, 600)",
+     "opts": [
+      [
+       "A hill 1200 m high",
+       "PS-ECHO9-SON-ONEWAY"
+      ],
+      [
+       "A hill 136 m high",
+       "PS-ECHO9-SON-AIR"
+      ],
+      [
+       "A valley 600 m deep",
+       "PS-ECHO9-SON-FORM"
+      ],
+      [
+       "A hill 600 m high",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "How does a bat that flies in the dark find an obstacle in its way?",
+     "hint": "It uses the same idea as SONAR.",
+     "opts": [
+      [
+       "It sends out radio waves and receives them back",
+       "PS-ECHO9-SON-WAVE"
+      ],
+      [
+       "It hears ultrasonic sounds that the obstacle sends out",
+       "PS-ECHO9-SON-PART"
+      ],
+      [
+       "It sends out ultrasonic sounds and hears them reflected",
+       null
+      ],
+      [
+       "It sends out light from its eyes and sees it reflected",
+       "PS-ECHO9-SON-WAVE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A ship sends a wave straight down. One echo comes from a group of fish after 0.4 s and another from the sea bed after 2 s. The speed of sound in sea water is 1500 m/s. How high above the sea bed are the fish?",
+     "hint": "Find the depth of each.",
+     "check": "isclose(1500 * 2 / 2 - 1500 * 0.4 / 2, 1200)",
+     "opts": [
+      [
+       "2400 m",
+       "PS-ECHO9-SON-ONEWAY"
+      ],
+      [
+       "272 m",
+       "PS-ECHO9-SON-AIR"
+      ],
+      [
+       "600 m",
+       "PS-ECHO9-SON-ONEWAY"
+      ],
+      [
+       "1200 m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "The echo from a sea bed comes back after 5 s. A student works out 340 x 5/2 and says the sea is 850 m deep. The speed of sound is 340 m/s in air and 1500 m/s in sea water. What do you say?",
+     "hint": "In what did the wave travel?",
+     "check": "1500 * 5 / 2 == 3750",
+     "opts": [
+      [
+       "Only the halving is wrong: the depth is 340 x 5, which is 1700 m",
+       "PS-ECHO9-SON-ONEWAY"
+      ],
+      [
+       "Only the multiplying is wrong: the depth is 340/(5 x 2), which is 34 m",
+       "PS-ECHO9-SON-FORM"
+      ],
+      [
+       "The speed is wrong: the depth is 1500 x 5/2, which is 3750 m",
+       null
+      ],
+      [
+       "The answer is right: sound has the same speed in air and in water",
+       "PS-ECHO9-SON-AIR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A submarine is coming straight towards a ship. A SONAR echo from it takes 4 s, and one minute later an echo takes 3 s. The speed of sound in sea water is 1500 m/s. How much nearer has the submarine come in that minute?",
+     "hint": "Find its distance both times.",
+     "check": "1500 * 4 / 2 - 1500 * 3 / 2 == 750",
+     "opts": [
+      [
+       "750 m",
+       null
+      ],
+      [
+       "1500 m",
+       "PS-ECHO9-SON-ONEWAY"
+      ],
+      [
+       "3000 m",
+       "PS-ECHO9-SON-ONEWAY"
+      ],
+      [
+       "170 m",
+       "PS-ECHO9-SON-AIR"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1345 @@
+{
+ "class": 9,
+ "subject": "Mathematics",
+ "chapter_no": 2,
+ "chapter_name": "Polynomials and Factorisation",
+ "source": "SCERT Telangana, Mathematics Class IX, English medium, 2025-26 edition, Chapter 2 Polynomials and Factorisation, pp. 41-48 (section 2.6, Examples 9 to 17, Exercise 2.4), with the area question of p. 55",
+ "block": "D - testing factors, unknown coefficients, factorising quadratics and cubics",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "2.5b",
+   "seq": 13,
+   "facts_from": "pp. 41-48",
+   "name": "Test whether a linear polynomial is a factor",
+   "mistakes": [
+    {
+     "code": "ALG-FACT9-TEST-SIGN",
+     "short": "SE",
+     "text": "Puts in the zero of the divisor with the wrong sign: x = 2 for x + 2, or x = -2 for x - 2"
+    },
+    {
+     "code": "ALG-FACT9-TEST-POWER",
+     "short": "CE",
+     "text": "Gets the sign of a power of a negative number wrong: takes (-1)^2 as -1, or (-1)^3 as 1"
+    },
+    {
+     "code": "ALG-FACT9-TEST-COEF",
+     "short": "CE",
+     "text": "Forgets the number in front of x in the divisor: puts x = -1 for 2x + 1, instead of -1/2"
+    },
+    {
+     "code": "ALG-FACT9-TEST-READ",
+     "short": "CON",
+     "text": "Works out the value but reads it the wrong way: says 0 means it is not a factor, or accepts a value that is not 0"
+    },
+    {
+     "code": "ALG-FACT9-TEST-LOOK",
+     "short": "CON",
+     "text": "Decides by looking at the constant term: says yes because the number in the divisor is the same as the constant term, instead of working out the value at the zero of the divisor"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Is x - 1 a factor of p(x) = x^3 - 2x + 1?",
+     "hint": "Work out p(1).",
+     "check": "1**3 - 2*1 + 1 == 0 and (-1)**3 - 2*(-1) + 1 == 2",
+     "opts": [
+      [
+       "No, because p(1) = 0",
+       "ALG-FACT9-TEST-READ"
+      ],
+      [
+       "No, because p(-1) = 2",
+       "ALG-FACT9-TEST-SIGN"
+      ],
+      [
+       "Yes, because the constant term is also 1",
+       "ALG-FACT9-TEST-LOOK"
+      ],
+      [
+       "Yes, because p(1) = 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these is a factor of x^2 + 5x + 6?",
+     "hint": "Work out the value at the zero of each one.",
+     "check": "(-2)**2 + 5*(-2) + 6 == 0 and 2**2 + 5*2 + 6 != 0 and (-1)**2 + 5*(-1) + 6 != 0 and (-6)**2 + 5*(-6) + 6 != 0",
+     "opts": [
+      [
+       "x + 2",
+       null
+      ],
+      [
+       "x + 6",
+       "ALG-FACT9-TEST-LOOK"
+      ],
+      [
+       "x - 2",
+       "ALG-FACT9-TEST-SIGN"
+      ],
+      [
+       "x + 1",
+       "ALG-FACT9-TEST-POWER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which value should you work out to test whether 2x - 3 is a factor of p(x)?",
+     "hint": "Solve 2x - 3 = 0.",
+     "opts": [
+      [
+       "p(0), which is the constant term",
+       "ALG-FACT9-TEST-LOOK"
+      ],
+      [
+       "p(3)",
+       "ALG-FACT9-TEST-COEF"
+      ],
+      [
+       "p(3/2)",
+       null
+      ],
+      [
+       "p(-3/2)",
+       "ALG-FACT9-TEST-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Is x + 3 a factor of x^3 + 3x^2 + x + 3?",
+     "hint": "Work out the value at x = -3.",
+     "check": "(-3)**3 + 3*(-3)**2 + (-3) + 3 == 0",
+     "opts": [
+      [
+       "No, because the value is 60",
+       "ALG-FACT9-TEST-SIGN"
+      ],
+      [
+       "Yes, because the value is 0",
+       null
+      ],
+      [
+       "No, because the value is -54",
+       "ALG-FACT9-TEST-POWER"
+      ],
+      [
+       "No, because the value is 0",
+       "ALG-FACT9-TEST-READ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Ramu works out p(2) correctly and gets 1. What should he say about x - 2?",
+     "hint": "What is the remainder when a factor divides p(x)?",
+     "opts": [
+      [
+       "He cannot say yet, because he must find p(-2)",
+       "ALG-FACT9-TEST-SIGN"
+      ],
+      [
+       "It is a factor, because p(2) is 1",
+       "ALG-FACT9-TEST-READ"
+      ],
+      [
+       "He cannot say yet: it depends on the constant term being 2",
+       "ALG-FACT9-TEST-LOOK"
+      ],
+      [
+       "It is not a factor, because p(2) is not 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which of these polynomials has x + 2 as a factor?",
+     "hint": "Put x = -2 in each one.",
+     "check": "(-2)**2 + 5*(-2) + 6 == 0 and (-2)**2 - 5*(-2) + 6 != 0 and (-2)**2 + (-2) + 6 != 0 and (-2)**2 + 2*(-2) + 2 != 0",
+     "opts": [
+      [
+       "x^2 + 5x + 6",
+       null
+      ],
+      [
+       "x^2 + x + 6",
+       "ALG-FACT9-TEST-POWER"
+      ],
+      [
+       "x^2 - 5x + 6",
+       "ALG-FACT9-TEST-SIGN"
+      ],
+      [
+       "x^2 + 2x + 2",
+       "ALG-FACT9-TEST-LOOK"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Is 2x + 1 a factor of p(x) = 2x^3 + x^2 + 4x + 2?",
+     "hint": "Solve 2x + 1 = 0 to know which value to put in.",
+     "check": "2*(-1/2)**3 + (-1/2)**2 + 4*(-1/2) + 2 == 0 and 2*(-1)**3 + (-1)**2 + 4*(-1) + 2 == -3 and 2*(1/2)**3 + (1/2)**2 + 4*(1/2) + 2 == 4.5",
+     "opts": [
+      [
+       "No, because p(-1/2) = 0",
+       "ALG-FACT9-TEST-READ"
+      ],
+      [
+       "No, because p(1/2) = 4.5",
+       "ALG-FACT9-TEST-SIGN"
+      ],
+      [
+       "Yes, because p(-1/2) = 0",
+       null
+      ],
+      [
+       "No, because p(-1) = -3",
+       "ALG-FACT9-TEST-COEF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Latha tests x + 1 for x^3 + 2x^2 - 1. She writes: value = -1 - 2 - 1 = -4, so x + 1 is not a factor. What is correct?",
+     "hint": "What is (-1)^2?",
+     "check": "(-1)**3 + 2*(-1)**2 - 1 == 0",
+     "opts": [
+      [
+       "(-1)^3 is 1, so the value is -2 and it is not a factor",
+       "ALG-FACT9-TEST-POWER"
+      ],
+      [
+       "Her value -4 is right, and it shows that x + 1 is a factor",
+       "ALG-FACT9-TEST-READ"
+      ],
+      [
+       "She should put x = 1: the value is 2, so it is not a factor",
+       "ALG-FACT9-TEST-SIGN"
+      ],
+      [
+       "The value is -1 + 2 - 1 = 0, so x + 1 is a factor",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which of these is a factor of 3x^2 + 4x - 4?",
+     "hint": "Find the zero of each divisor, and then the value there.",
+     "check": "isclose(3*(2/3)**2 + 4*(2/3) - 4, 0, abs_tol=1e-9) and abs(3*(-2/5)**2 + 4*(-2/5) - 4) > 1 and 3*4**2 + 4*4 - 4 != 0 and abs(3*(-2/3)**2 + 4*(-2/3) - 4) > 1",
+     "opts": [
+      [
+       "3x - 2",
+       null
+      ],
+      [
+       "3x + 2",
+       "ALG-FACT9-TEST-SIGN"
+      ],
+      [
+       "5x + 2",
+       "ALG-FACT9-TEST-COEF"
+      ],
+      [
+       "x - 4",
+       "ALG-FACT9-TEST-LOOK"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi says, \"x + 1 is a factor of x^n + 1 for every whole number n above 0.\" What is correct?",
+     "hint": "Try n = 2 and n = 3.",
+     "check": "all(((-1)**n + 1 == 0) == (n % 2 == 1) for n in range(1, 30))",
+     "opts": [
+      [
+       "It is a factor only when n is odd",
+       null
+      ],
+      [
+       "It is a factor only when n is even",
+       "ALG-FACT9-TEST-POWER"
+      ],
+      [
+       "It is never a factor, because x = 1 gives 2",
+       "ALG-FACT9-TEST-SIGN"
+      ],
+      [
+       "He is right, because (-1)^n is always -1",
+       "ALG-FACT9-TEST-POWER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "x^2 - 3x + 2 = (x - 1)(x - 2). Which facts are enough to show that x^2 - 3x + 2 is a factor of p(x)?",
+     "hint": "Test each linear factor.",
+     "check": "1 - 3 + 2 == 0 and 4 - 6 + 2 == 0 and all(a**3 - 2*a**2 - a + 2 == 0 for a in (1, 2))",
+     "opts": [
+      [
+       "p(1) = 5 and p(2) = 5",
+       "ALG-FACT9-TEST-READ"
+      ],
+      [
+       "p(1) = 0 and p(2) = 0",
+       null
+      ],
+      [
+       "p(-1) = 0 and p(-2) = 0",
+       "ALG-FACT9-TEST-SIGN"
+      ],
+      [
+       "The constant term of p(x) is also 2",
+       "ALG-FACT9-TEST-LOOK"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Which of x - 1, x + 1, x - 2 and x + 2 are factors of x^3 + x^2 - 4x - 4?",
+     "hint": "Work out the values at 1, -1, 2 and -2.",
+     "check": "[a for a in (1, -1, 2, -2) if a**3 + a**2 - 4*a - 4 == 0] == [-1, 2, -2]",
+     "opts": [
+      [
+       "x - 1 only",
+       "ALG-FACT9-TEST-READ"
+      ],
+      [
+       "x + 1, x - 2 and x + 2",
+       null
+      ],
+      [
+       "x - 1, x + 2 and x - 2",
+       "ALG-FACT9-TEST-SIGN"
+      ],
+      [
+       "x - 2 only",
+       "ALG-FACT9-TEST-POWER"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "2.5c",
+   "seq": 14,
+   "facts_from": "pp. 44-48",
+   "name": "Find an unknown coefficient using the factor condition",
+   "mistakes": [
+    {
+     "code": "ALG-FACT9-COEFF-SIGN",
+     "short": "SE",
+     "text": "Puts in the zero of the factor with the wrong sign: x = -2 for the factor x - 2"
+    },
+    {
+     "code": "ALG-FACT9-COEFF-MOVE",
+     "short": "SE",
+     "text": "Makes the right equation, but loses a minus sign in the last step and gives the unknown with the opposite sign"
+    },
+    {
+     "code": "ALG-FACT9-COEFF-POWER",
+     "short": "CE",
+     "text": "Works out a power wrongly: takes 4^2 as 8, 1^2 as 2 or (-2)^2 as -4"
+    },
+    {
+     "code": "ALG-FACT9-COEFF-NODIV",
+     "short": "STEP",
+     "text": "Stops too early: gives the value of 3k or 4k as k, without dividing"
+    },
+    {
+     "code": "ALG-FACT9-COEFF-RHS",
+     "short": "CON",
+     "text": "Makes the value of the polynomial equal to the number a in the factor x - a, instead of equal to 0"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "x - 4 is a factor of x^2 + 2x + k. What is k?",
+     "hint": "The value at x = 4 must be 0.",
+     "check": "4**2 + 2*4 + (-24) == 0",
+     "opts": [
+      [
+       "-8",
+       "ALG-FACT9-COEFF-SIGN"
+      ],
+      [
+       "-24",
+       null
+      ],
+      [
+       "24",
+       "ALG-FACT9-COEFF-MOVE"
+      ],
+      [
+       "-16",
+       "ALG-FACT9-COEFF-POWER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "x - 3 is a factor of x^2 + kx - 12. Which equation helps us to find k?",
+     "hint": "Put the zero of x - 3 in place of x.",
+     "opts": [
+      [
+       "9 - 3k - 12 = 0",
+       "ALG-FACT9-COEFF-SIGN"
+      ],
+      [
+       "9 + 3k - 12 = 3",
+       "ALG-FACT9-COEFF-RHS"
+      ],
+      [
+       "9 + 3k - 12 = 0",
+       null
+      ],
+      [
+       "6 + 3k - 12 = 0",
+       "ALG-FACT9-COEFF-POWER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "x + 1 is a factor of x^2 + 5x + k. What is k?",
+     "hint": "The zero of x + 1 is -1.",
+     "check": "(-1)**2 + 5*(-1) + 4 == 0",
+     "opts": [
+      [
+       "4",
+       null
+      ],
+      [
+       "-6",
+       "ALG-FACT9-COEFF-SIGN"
+      ],
+      [
+       "-4",
+       "ALG-FACT9-COEFF-MOVE"
+      ],
+      [
+       "6",
+       "ALG-FACT9-COEFF-POWER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "x - 2 is a factor of kx^2 - 3x - 2. What is k?",
+     "hint": "Put x = 2 and solve for k.",
+     "check": "2*2**2 - 3*2 - 2 == 0",
+     "opts": [
+      [
+       "8",
+       "ALG-FACT9-COEFF-NODIV"
+      ],
+      [
+       "2",
+       null
+      ],
+      [
+       "-1",
+       "ALG-FACT9-COEFF-SIGN"
+      ],
+      [
+       "-2",
+       "ALG-FACT9-COEFF-MOVE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "x - 1 is a factor of 3x^2 + x + k. What is k?",
+     "hint": "Add the coefficients. The sum must be 0.",
+     "check": "3*1**2 + 1 + (-4) == 0",
+     "opts": [
+      [
+       "-2",
+       "ALG-FACT9-COEFF-SIGN"
+      ],
+      [
+       "-4",
+       null
+      ],
+      [
+       "4",
+       "ALG-FACT9-COEFF-MOVE"
+      ],
+      [
+       "-3",
+       "ALG-FACT9-COEFF-RHS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "x - 3 is a factor of x^3 - 2x^2 + kx - 6. What is k?",
+     "hint": "Collect the numbers first, and then solve for k.",
+     "check": "3**3 - 2*3**2 + (-1)*3 - 6 == 0",
+     "opts": [
+      [
+       "-3",
+       "ALG-FACT9-COEFF-NODIV"
+      ],
+      [
+       "1",
+       "ALG-FACT9-COEFF-MOVE"
+      ],
+      [
+       "-1",
+       null
+      ],
+      [
+       "-17",
+       "ALG-FACT9-COEFF-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "x + 2 is a factor of kx^2 + 3x - 10. What is k?",
+     "hint": "Work out the value at x = -2.",
+     "check": "4*(-2)**2 + 3*(-2) - 10 == 0",
+     "opts": [
+      [
+       "16",
+       "ALG-FACT9-COEFF-NODIV"
+      ],
+      [
+       "1",
+       "ALG-FACT9-COEFF-SIGN"
+      ],
+      [
+       "4",
+       null
+      ],
+      [
+       "3.5",
+       "ALG-FACT9-COEFF-RHS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "x + 3 is a factor of x^2 + kx + 18. Sahil writes 9 + 3k + 18 = 0 and gets k = -9. What is the correction?",
+     "hint": "Which value of x makes x + 3 zero?",
+     "check": "(-3)**2 + 9*(-3) + 18 == 0 and 3**2 + (-9)*3 + 18 == 0",
+     "opts": [
+      [
+       "He should put x = -3, which gives k = 9",
+       null
+      ],
+      [
+       "He should take 3^2 as 6, so k = -8",
+       "ALG-FACT9-COEFF-POWER"
+      ],
+      [
+       "He should not divide by 3, so k = -27",
+       "ALG-FACT9-COEFF-NODIV"
+      ],
+      [
+       "He should make the value -3 and not 0, so k = -10",
+       "ALG-FACT9-COEFF-RHS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "x - 1 is a factor of x^3 + kx^2 - 7x + 2k. What is k?",
+     "hint": "Two terms have k in them.",
+     "check": "1 + 2 - 7 + 2*2 == 0",
+     "opts": [
+      [
+       "6",
+       "ALG-FACT9-COEFF-NODIV"
+      ],
+      [
+       "7/3",
+       "ALG-FACT9-COEFF-RHS"
+      ],
+      [
+       "1",
+       "ALG-FACT9-COEFF-POWER"
+      ],
+      [
+       "2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "x - 1 and x + 2 are both factors of x^3 + ax^2 + bx - 6. What are a and b?",
+     "hint": "Each factor gives one equation.",
+     "check": "1 + 4 + 1 - 6 == 0 and (-2)**3 + 4*(-2)**2 + 1*(-2) - 6 == 0",
+     "opts": [
+      [
+       "a = 2, b = -5",
+       "ALG-FACT9-COEFF-SIGN"
+      ],
+      [
+       "a = -12, b = 17",
+       "ALG-FACT9-COEFF-POWER"
+      ],
+      [
+       "a = -4, b = -1",
+       "ALG-FACT9-COEFF-MOVE"
+      ],
+      [
+       "a = 4, b = 1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "x - 2 is a factor of x^2 - 7x + k. What is the other factor?",
+     "hint": "Find k, and then see what gives the constant term.",
+     "check": "2**2 - 7*2 + 10 == 0 and all(x*x - 7*x + 10 == (x-2)*(x-5) for x in range(-9, 10))",
+     "opts": [
+      [
+       "x + 5",
+       "ALG-FACT9-COEFF-MOVE"
+      ],
+      [
+       "x + 9",
+       "ALG-FACT9-COEFF-SIGN"
+      ],
+      [
+       "x - 5",
+       null
+      ],
+      [
+       "x - 6",
+       "ALG-FACT9-COEFF-RHS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "x - 1 is a factor of ax^2 + bx + c. Which statement must be true?",
+     "hint": "Work out the value at x = 1.",
+     "check": "2 - 5 + 3 == 0 and all(2*x*x - 5*x + 3 == (x-1)*(2*x-3) for x in range(-9, 10))",
+     "opts": [
+      [
+       "a - b + c = 0",
+       "ALG-FACT9-COEFF-SIGN"
+      ],
+      [
+       "2a + b + c = 0",
+       "ALG-FACT9-COEFF-POWER"
+      ],
+      [
+       "a + b + c = 0",
+       null
+      ],
+      [
+       "a + b + c = 1",
+       "ALG-FACT9-COEFF-RHS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "2.5d",
+   "seq": 15,
+   "facts_from": "pp. 45-46, 55",
+   "name": "Factorise a quadratic by splitting the middle term",
+   "mistakes": [
+    {
+     "code": "ALG-FACT9-SPLIT-PAIR",
+     "short": "CON",
+     "text": "Picks two numbers with the right product and does not check that their sum is the middle coefficient"
+    },
+    {
+     "code": "ALG-FACT9-SPLIT-AC",
+     "short": "CON",
+     "text": "Uses only the constant term c as the product, and forgets to multiply it by the coefficient of x^2"
+    },
+    {
+     "code": "ALG-FACT9-SPLIT-SIGN",
+     "short": "SE",
+     "text": "Gets the signs wrong: takes the opposite sign for one or both of the numbers"
+    },
+    {
+     "code": "ALG-FACT9-SPLIT-GROUP",
+     "short": "STEP",
+     "text": "Stops after grouping: gives x(x + 2) + 3(x + 2) or its two parts as the answer, and does not take out the common bracket"
+    },
+    {
+     "code": "ALG-FACT9-SPLIT-LEAD",
+     "short": "CE",
+     "text": "Drops the coefficient of x in a factor: writes x + 1 in place of 2x + 1"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Factorise x^2 + 7x + 12.",
+     "hint": "Two numbers: product 12 and sum 7.",
+     "check": "all(x*x + 7*x + 12 == (x+3)*(x+4) for x in range(-9, 10))",
+     "opts": [
+      [
+       "(x - 3)(x - 4)",
+       "ALG-FACT9-SPLIT-SIGN"
+      ],
+      [
+       "(x + 1)(x + 12)",
+       "ALG-FACT9-SPLIT-PAIR"
+      ],
+      [
+       "(x + 3)(x + 4)",
+       null
+      ],
+      [
+       "(x + 2)(x + 6)",
+       "ALG-FACT9-SPLIT-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "To factorise 2x^2 + 9x + 10, the middle term 9x is split using two numbers. Which two?",
+     "hint": "Their product is 2 × 10.",
+     "check": "4 + 5 == 9 and 4*5 == 2*10",
+     "opts": [
+      [
+       "2 and 5",
+       "ALG-FACT9-SPLIT-AC"
+      ],
+      [
+       "2 and 10",
+       "ALG-FACT9-SPLIT-PAIR"
+      ],
+      [
+       "-4 and -5",
+       "ALG-FACT9-SPLIT-SIGN"
+      ],
+      [
+       "4 and 5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "To factorise ax^2 + bx + c, we split b into two numbers. What must be true of them?",
+     "hint": "Think of 3x^2 + 11x + 6, where 11 is split into 2 and 9.",
+     "opts": [
+      [
+       "Their sum is b and their product is c",
+       "ALG-FACT9-SPLIT-AC"
+      ],
+      [
+       "Their product is ac and their sum can be anything",
+       "ALG-FACT9-SPLIT-PAIR"
+      ],
+      [
+       "Their sum is -b and their product is ac",
+       "ALG-FACT9-SPLIT-SIGN"
+      ],
+      [
+       "Their sum is b and their product is ac",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Write x^2 - 5x + 6 as a product of two linear factors.",
+     "hint": "Both numbers are negative.",
+     "check": "all(x*x - 5*x + 6 == (x-2)*(x-3) for x in range(-9, 10))",
+     "opts": [
+      [
+       "x(x - 2) - 3(x - 2)",
+       "ALG-FACT9-SPLIT-GROUP"
+      ],
+      [
+       "(x - 2)(x - 3)",
+       null
+      ],
+      [
+       "(x - 1)(x - 6)",
+       "ALG-FACT9-SPLIT-PAIR"
+      ],
+      [
+       "(x + 2)(x + 3)",
+       "ALG-FACT9-SPLIT-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Factorise 2x^2 + 7x + 3.",
+     "hint": "Two numbers: product 6 and sum 7.",
+     "check": "all(2*x*x + 7*x + 3 == (2*x+1)*(x+3) for x in range(-9, 10))",
+     "opts": [
+      [
+       "(2x + 1)(x + 3)",
+       null
+      ],
+      [
+       "(2x - 1)(x - 3)",
+       "ALG-FACT9-SPLIT-SIGN"
+      ],
+      [
+       "(2x + 3)(x + 1)",
+       "ALG-FACT9-SPLIT-PAIR"
+      ],
+      [
+       "(x + 1)(x + 3)",
+       "ALG-FACT9-SPLIT-LEAD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Factorise 6x^2 + 17x + 12.",
+     "hint": "Two numbers: product 72 and sum 17.",
+     "check": "all(6*x*x + 17*x + 12 == (2*x+3)*(3*x+4) for x in range(-9, 10)) and 8 + 9 == 17 and 8*9 == 72",
+     "opts": [
+      [
+       "(2x + 3)(3x + 4)",
+       null
+      ],
+      [
+       "(6x + 6)(x + 2)",
+       "ALG-FACT9-SPLIT-PAIR"
+      ],
+      [
+       "(2x - 3)(3x - 4)",
+       "ALG-FACT9-SPLIT-SIGN"
+      ],
+      [
+       "(x + 3)(x + 4)",
+       "ALG-FACT9-SPLIT-LEAD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Factorise 2x^2 + 5x - 12.",
+     "hint": "The product is negative, so the two numbers have different signs.",
+     "check": "all(2*x*x + 5*x - 12 == (2*x-3)*(x+4) for x in range(-9, 10))",
+     "opts": [
+      [
+       "(2x + 3)(x - 4)",
+       "ALG-FACT9-SPLIT-SIGN"
+      ],
+      [
+       "(x - 3)(x + 4)",
+       "ALG-FACT9-SPLIT-LEAD"
+      ],
+      [
+       "(2x - 3)(x + 4)",
+       null
+      ],
+      [
+       "(2x - 4)(x + 3)",
+       "ALG-FACT9-SPLIT-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Geeta wants to factorise 3x^2 + 10x + 8. She looks for two whole numbers with sum 10 and product 8, and finds none. What should she do?",
+     "hint": "Which product does the method need?",
+     "check": "4 + 6 == 10 and 4*6 == 3*8 and all(3*x*x + 10*x + 8 == (3*x+4)*(x+2) for x in range(-9, 10))",
+     "opts": [
+      [
+       "Use 4 and 6, because the product must be 3 × 8 = 24",
+       null
+      ],
+      [
+       "Use 3 and 8, because their product is 3 × 8 = 24",
+       "ALG-FACT9-SPLIT-PAIR"
+      ],
+      [
+       "Use -4 and -6, because their product is 24",
+       "ALG-FACT9-SPLIT-SIGN"
+      ],
+      [
+       "Stop, because no two whole numbers have sum 10 and product 8",
+       "ALG-FACT9-SPLIT-AC"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The area of a rectangle is 3x^2 + 14x + 8. Which can be its length and breadth?",
+     "hint": "Two numbers: product 24 and sum 14.",
+     "check": "all(3*x*x + 14*x + 8 == (3*x+2)*(x+4) for x in range(-9, 10))",
+     "opts": [
+      [
+       "3x + 2 and x + 4",
+       null
+      ],
+      [
+       "x(3x + 2) and 4(3x + 2)",
+       "ALG-FACT9-SPLIT-GROUP"
+      ],
+      [
+       "3x + 4 and x + 2",
+       "ALG-FACT9-SPLIT-PAIR"
+      ],
+      [
+       "x + 2 and x + 4",
+       "ALG-FACT9-SPLIT-LEAD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "To factorise 4x^2 + 4x - 3, Ravi splits the middle term with 6 and -2. Sita splits it with 3 and -4. Who is right?",
+     "hint": "Check both the sum and the product.",
+     "check": "6 + (-2) == 4 and 6*(-2) == 4*(-3) and 3 + (-4) == -1 and all(4*x*x + 4*x - 3 == (2*x+3)*(2*x-1) for x in range(-9, 10))",
+     "opts": [
+      [
+       "Neither, because the product of the numbers must be -3",
+       "ALG-FACT9-SPLIT-AC"
+      ],
+      [
+       "Ravi, because the sum is 4 and the product is -12",
+       null
+      ],
+      [
+       "Both, because each product is -12 and that is enough",
+       "ALG-FACT9-SPLIT-PAIR"
+      ],
+      [
+       "Neither, because the numbers must be -6 and 2",
+       "ALG-FACT9-SPLIT-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "The area of a rectangle is 2x^2 + 7x + 6. Its sides are the two linear factors, with whole number coefficients. What is its perimeter?",
+     "hint": "Factorise first. Perimeter = 2 × (length + breadth).",
+     "check": "all(2*x*x + 7*x + 6 == (2*x+3)*(x+2) and 2*((2*x+3)+(x+2)) == 6*x + 10 for x in range(-9, 10))",
+     "opts": [
+      [
+       "4x + 10",
+       "ALG-FACT9-SPLIT-LEAD"
+      ],
+      [
+       "6x + 10",
+       null
+      ],
+      [
+       "6x + 14",
+       "ALG-FACT9-SPLIT-PAIR"
+      ],
+      [
+       "6x - 10",
+       "ALG-FACT9-SPLIT-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "x^2 + kx - 10 is factorised by splitting kx with two integers. Which of these can be k?",
+     "hint": "List the pairs of integers whose product is -10.",
+     "check": "[k for k in (3, 7, 11) if any(p*(k-p) == -10 for p in range(-20, 21))] == [3]",
+     "opts": [
+      [
+       "3",
+       null
+      ],
+      [
+       "7",
+       "ALG-FACT9-SPLIT-SIGN"
+      ],
+      [
+       "11",
+       "ALG-FACT9-SPLIT-SIGN"
+      ],
+      [
+       "Any integer, because only the product -10 matters",
+       "ALG-FACT9-SPLIT-PAIR"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "2.5e",
+   "seq": 16,
+   "facts_from": "pp. 46-48",
+   "name": "Factorise a cubic using the Factor Theorem",
+   "mistakes": [
+    {
+     "code": "ALG-FACT9-CUBIC-SIGN",
+     "short": "SE",
+     "text": "Writes the factor for a zero with the wrong sign: from p(1) = 0 gives x + 1, instead of x - 1"
+    },
+    {
+     "code": "ALG-FACT9-CUBIC-STOP",
+     "short": "STEP",
+     "text": "Stops at a linear factor times a quadratic, or thinks the quadratic cannot be factorised further"
+    },
+    {
+     "code": "ALG-FACT9-CUBIC-QUAD",
+     "short": "SE",
+     "text": "Finds the first factor correctly, but factorises the quadratic quotient with wrong signs"
+    },
+    {
+     "code": "ALG-FACT9-CUBIC-MISS",
+     "short": "STEP",
+     "text": "Leaves the first factor out of the answer, and gives only the factors of the quotient"
+    },
+    {
+     "code": "ALG-FACT9-CUBIC-PROD",
+     "short": "CON",
+     "text": "Chooses factors only because their numbers multiply to the constant term, and does not check the zeroes or the other terms"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "For p(x) = x^3 - 6x^2 + 11x - 6, p(1) = 0. Which linear factor does this give?",
+     "hint": "Which divisor is 0 when x is 1?",
+     "check": "1 - 6 + 11 - 6 == 0 and (-1)**3 - 6*(-1)**2 + 11*(-1) - 6 != 0 and 6**3 - 6*6**2 + 11*6 - 6 != 0",
+     "opts": [
+      [
+       "x + 6",
+       "ALG-FACT9-CUBIC-PROD"
+      ],
+      [
+       "x + 1",
+       "ALG-FACT9-CUBIC-SIGN"
+      ],
+      [
+       "x - 1",
+       null
+      ],
+      [
+       "x - 6",
+       "ALG-FACT9-CUBIC-PROD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "x^3 - 4x^2 + x + 6 = (x - 2)(x^2 - 2x - 3). What is its complete factorisation?",
+     "hint": "Two numbers: product -3 and sum -2.",
+     "check": "all(x**3 - 4*x*x + x + 6 == (x-2)*(x-3)*(x+1) for x in range(-9, 10))",
+     "opts": [
+      [
+       "(x - 3)(x + 1)",
+       "ALG-FACT9-CUBIC-MISS"
+      ],
+      [
+       "(x - 2)(x - 3)(x + 1)",
+       null
+      ],
+      [
+       "(x - 2)(x^2 - 2x - 3)",
+       "ALG-FACT9-CUBIC-STOP"
+      ],
+      [
+       "(x - 2)(x + 3)(x - 1)",
+       "ALG-FACT9-CUBIC-QUAD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Factorise x^3 - x completely.",
+     "hint": "x is a common factor.",
+     "check": "all(x**3 - x == x*(x-1)*(x+1) for x in range(-9, 10))",
+     "opts": [
+      [
+       "x(x - 1)(x - 1)",
+       "ALG-FACT9-CUBIC-QUAD"
+      ],
+      [
+       "(x - 1)(x + 1)",
+       "ALG-FACT9-CUBIC-MISS"
+      ],
+      [
+       "x(x^2 - 1)",
+       "ALG-FACT9-CUBIC-STOP"
+      ],
+      [
+       "x(x - 1)(x + 1)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "When x^3 + 6x^2 + 11x + 6 is divided by x + 1, the quotient is x^2 + 5x + 6 and the remainder is 0. What are the factors of the cubic?",
+     "hint": "Factorise the quotient, and keep the divisor.",
+     "check": "all(x**3 + 6*x*x + 11*x + 6 == (x+1)*(x+2)*(x+3) for x in range(-9, 10))",
+     "opts": [
+      [
+       "(x + 1)(x - 2)(x - 3)",
+       "ALG-FACT9-CUBIC-QUAD"
+      ],
+      [
+       "(x + 2)(x + 3)",
+       "ALG-FACT9-CUBIC-MISS"
+      ],
+      [
+       "(x + 1)(x + 1)(x + 6)",
+       "ALG-FACT9-CUBIC-PROD"
+      ],
+      [
+       "(x + 1)(x + 2)(x + 3)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In a cubic polynomial p(x) the coefficient of x^3 is 1, and p(1), p(-2) and p(4) are all 0. What is p(x)?",
+     "hint": "Each zero gives one factor.",
+     "opts": [
+      [
+       "(x + 2)(x - 4)",
+       "ALG-FACT9-CUBIC-MISS"
+      ],
+      [
+       "(x + 1)(x - 2)(x + 4)",
+       "ALG-FACT9-CUBIC-SIGN"
+      ],
+      [
+       "(x - 1)(x + 2)(x - 4)",
+       null
+      ],
+      [
+       "(x - 1)(x - 2)(x - 4)",
+       "ALG-FACT9-CUBIC-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Factorise x^3 - 3x^2 - x + 3 completely.",
+     "hint": "Try x = 1 first.",
+     "check": "all(x**3 - 3*x*x - x + 3 == (x-1)*(x+1)*(x-3) for x in range(-9, 10))",
+     "opts": [
+      [
+       "(x + 1)(x + 1)(x - 3)",
+       "ALG-FACT9-CUBIC-SIGN"
+      ],
+      [
+       "(x - 1)(x^2 - 2x - 3)",
+       "ALG-FACT9-CUBIC-STOP"
+      ],
+      [
+       "(x - 1)(x + 1)(x - 3)",
+       null
+      ],
+      [
+       "(x - 1)(x - 1)(x + 3)",
+       "ALG-FACT9-CUBIC-QUAD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The volume of a box is x^3 + 9x^2 + 26x + 24. One side is x + 2, and the other two sides are also linear polynomials in x. What can they be?",
+     "hint": "Divide the volume by x + 2, and factorise the quotient.",
+     "check": "all(x**3 + 9*x*x + 26*x + 24 == (x+2)*(x+3)*(x+4) for x in range(-9, 10))",
+     "opts": [
+      [
+       "x + 2 and x + 6",
+       "ALG-FACT9-CUBIC-PROD"
+      ],
+      [
+       "x + 3 and x + 4",
+       null
+      ],
+      [
+       "x - 3 and x - 4",
+       "ALG-FACT9-CUBIC-QUAD"
+      ],
+      [
+       "x + 1 and x + 12",
+       "ALG-FACT9-CUBIC-PROD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For p(x) = x^3 - 4x^2 - 7x + 10, Salma finds p(-2) = 0 and writes x - 2 as a factor. What do you tell her?",
+     "hint": "Which divisor becomes 0 at x = -2?",
+     "check": "(-2)**3 - 4*(-2)**2 - 7*(-2) + 10 == 0 and 2**3 - 4*2**2 - 7*2 + 10 == -12",
+     "opts": [
+      [
+       "She is right: p(-2) = 0 gives x - 2",
+       "ALG-FACT9-CUBIC-SIGN"
+      ],
+      [
+       "She is right: 2 divides the constant term 10",
+       "ALG-FACT9-CUBIC-PROD"
+      ],
+      [
+       "The factor is x + 2, and the quotient has no factors",
+       "ALG-FACT9-CUBIC-STOP"
+      ],
+      [
+       "p(-2) = 0 gives the factor x + 2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "x - 3 is a factor of a cubic polynomial, and the quotient is x^2 - 4. What should be done next to factorise the cubic completely?",
+     "hint": "Can x^2 - 4 be factorised?",
+     "opts": [
+      [
+       "Nothing: (x - 3)(x^2 - 4) is the last step",
+       "ALG-FACT9-CUBIC-STOP"
+      ],
+      [
+       "Write x^2 - 4 as (x - 2)(x - 2) and keep x - 3",
+       "ALG-FACT9-CUBIC-QUAD"
+      ],
+      [
+       "Write x^2 - 4 as (x - 2)(x + 2) and leave out x - 3",
+       "ALG-FACT9-CUBIC-MISS"
+      ],
+      [
+       "Write x^2 - 4 as (x - 2)(x + 2) and keep x - 3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Factorise 2x^3 + 3x^2 - 3x - 2 completely.",
+     "hint": "Find a small number that makes it 0, then factorise the quotient.",
+     "check": "all(2*x**3 + 3*x*x - 3*x - 2 == (x-1)*(2*x+1)*(x+2) for x in range(-9, 10))",
+     "opts": [
+      [
+       "(x - 1)(2x + 1)(x + 2)",
+       null
+      ],
+      [
+       "(x - 1)(2x - 1)(x - 2)",
+       "ALG-FACT9-CUBIC-QUAD"
+      ],
+      [
+       "(x + 1)(2x + 1)(x + 2)",
+       "ALG-FACT9-CUBIC-SIGN"
+      ],
+      [
+       "(2x + 1)(x + 2)",
+       "ALG-FACT9-CUBIC-MISS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Rahul says, \"x^3 - 7x + 6 = (x + 1)(x + 2)(x + 3), because 1 × 2 × 3 = 6.\" What is the best reply?",
+     "hint": "Test x = 1. Is there an x^2 term?",
+     "check": "all(x**3 - 7*x + 6 == (x-1)*(x-2)*(x+3) for x in range(-9, 10)) and any(x**3 - 7*x + 6 != (x+1)*(x+2)*(x+3) for x in range(-9, 10))",
+     "opts": [
+      [
+       "He is right: the constant term is all that matters",
+       "ALG-FACT9-CUBIC-PROD"
+      ],
+      [
+       "He is wrong: p(1) = 0 and p(2) = 0 give (x + 1)(x + 2)(x - 3)",
+       "ALG-FACT9-CUBIC-SIGN"
+      ],
+      [
+       "He is wrong: (x - 1)(x^2 + x - 6) cannot be factorised further",
+       "ALG-FACT9-CUBIC-STOP"
+      ],
+      [
+       "He is wrong: it is (x - 1)(x - 2)(x + 3)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "x - 1 is a factor of x^3 + 5x^2 + 2x + k. What are the other two linear factors?",
+     "hint": "Find k first, and then divide by x - 1.",
+     "check": "1 + 5 + 2 - 8 == 0 and all(x**3 + 5*x*x + 2*x - 8 == (x-1)*(x+2)*(x+4) for x in range(-9, 10))",
+     "opts": [
+      [
+       "x + 1 and x + 8",
+       "ALG-FACT9-CUBIC-PROD"
+      ],
+      [
+       "x + 2 and x + 4",
+       null
+      ],
+      [
+       "x - 2 and x - 4",
+       "ALG-FACT9-CUBIC-QUAD"
+      ],
+      [
+       "There are none: x^2 + 6x + 8 cannot be factorised",
+       "ALG-FACT9-CUBIC-STOP"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

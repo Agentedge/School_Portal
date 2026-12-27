@@ -1,0 +1,999 @@
+{
+ "class": 9,
+ "subject": "Mathematics",
+ "chapter_no": 15,
+ "chapter_name": "Proofs in Mathematics",
+ "source": "SCERT Telangana, Mathematics Class IX, English medium, 2025-26 edition, Chapter 15 Proofs in Mathematics, pp. 312-313 (counter-examples) and pp. 317-327 (sections 15.5 and 15.6, Exercises 15.3 and 15.4, summary)",
+ "block": "B - theorems, conjectures, axioms, proofs and counter-examples",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "15.4",
+   "seq": 4,
+   "facts_from": "pp. 317-323",
+   "name": "Theorems, conjectures and axioms",
+   "mistakes": [
+    {
+     "code": "GEO-PROOF9-THM-AXI",
+     "short": "CON",
+     "text": "Goes wrong about axioms: thinks an axiom has been proved, or is a guess still to be settled, or can never be questioned"
+    },
+    {
+     "code": "GEO-PROOF9-THM-THM",
+     "short": "CON",
+     "text": "Thinks a theorem needs no proof: takes it for a self-evident statement or for a guess that is not yet proved"
+    },
+    {
+     "code": "GEO-PROOF9-THM-CON",
+     "short": "CON",
+     "text": "Takes a conjecture as already settled: calls it false because it is not proved, or thinks it can never turn out false"
+    },
+    {
+     "code": "GEO-PROOF9-THM-FEW",
+     "short": "CON",
+     "text": "Thinks that checking several cases is enough to settle a statement, and so makes a conjecture a theorem"
+    },
+    {
+     "code": "GEO-PROOF9-THM-PATT",
+     "short": "STEP",
+     "text": "Reads a number pattern wrongly: repeats the last step, uses the wrong term or place, or drops a part of the rule"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is a theorem?",
+     "hint": "\"The sum of the angles of a triangle is 180°\" is a theorem.",
+     "opts": [
+      [
+       "A mathematical statement that has been proved",
+       null
+      ],
+      [
+       "A statement that we believe, but have not yet proved",
+       "GEO-PROOF9-THM-THM"
+      ],
+      [
+       "A statement that has been checked in several cases",
+       "GEO-PROOF9-THM-FEW"
+      ],
+      [
+       "A statement that is accepted as true without a proof",
+       "GEO-PROOF9-THM-THM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is an axiom?",
+     "hint": "We need some place to start from.",
+     "opts": [
+      [
+       "A statement that may be true or false, still to be settled",
+       "GEO-PROOF9-THM-AXI"
+      ],
+      [
+       "A statement that is accepted as true without a proof",
+       null
+      ],
+      [
+       "A statement that is found true by checking many cases",
+       "GEO-PROOF9-THM-FEW"
+      ],
+      [
+       "A statement that is proved from other statements",
+       "GEO-PROOF9-THM-AXI"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "\"A straight line may be drawn from any point to any other point.\" What kind of statement did Euclid take this to be?",
+     "hint": "It seems clearly true, and he did not prove it.",
+     "opts": [
+      [
+       "A theorem, as it was tried with many pairs of points",
+       "GEO-PROOF9-THM-FEW"
+      ],
+      [
+       "A conjecture, which was still to be settled",
+       "GEO-PROOF9-THM-AXI"
+      ],
+      [
+       "An axiom, or postulate",
+       null
+      ],
+      [
+       "A theorem, which he proved from other results",
+       "GEO-PROOF9-THM-AXI"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "\"The sum of the interior angles of a triangle is 180°.\" What kind of statement is this, and why?",
+     "hint": "We use alternate and corresponding angles to show it.",
+     "opts": [
+      [
+       "A theorem, as many triangles have been measured",
+       "GEO-PROOF9-THM-FEW"
+      ],
+      [
+       "An axiom, as it is clear and needs no proof",
+       "GEO-PROOF9-THM-THM"
+      ],
+      [
+       "A theorem, as it has been proved by logic",
+       null
+      ],
+      [
+       "A conjecture, as no one has yet proved it",
+       "GEO-PROOF9-THM-THM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Look at the pattern 2, 6, 12, 20, ... Here 2 = 1 × 2, 6 = 2 × 3, 12 = 3 × 4 and 20 = 4 × 5. What is the next number?",
+     "hint": "Continue the products.",
+     "check": "[n*(n + 1) for n in range(1, 6)] == [2, 6, 12, 20, 30]",
+     "opts": [
+      [
+       "30",
+       null
+      ],
+      [
+       "28",
+       "GEO-PROOF9-THM-PATT"
+      ],
+      [
+       "25",
+       "GEO-PROOF9-THM-PATT"
+      ],
+      [
+       "24",
+       "GEO-PROOF9-THM-PATT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In the pattern 2, 6, 12, 20, ... the 1st number is 1 × 2, the 2nd is 2 × 3 and the 3rd is 3 × 4. What is the 100th number?",
+     "hint": "What are the two numbers to be multiplied?",
+     "check": "[n*(n + 1) for n in range(1, 101)][99] == 10100",
+     "opts": [
+      [
+       "200",
+       "GEO-PROOF9-THM-PATT"
+      ],
+      [
+       "10100",
+       null
+      ],
+      [
+       "10000",
+       "GEO-PROOF9-THM-PATT"
+      ],
+      [
+       "9900",
+       "GEO-PROOF9-THM-PATT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "\"Every even number greater than 4 is the sum of two primes.\" This has worked in every case tried, but no one has proved it or found a case where it fails. What should we call it?",
+     "hint": "It is believed, but not settled.",
+     "opts": [
+      [
+       "A false statement, as no one has proved it",
+       "GEO-PROOF9-THM-CON"
+      ],
+      [
+       "A theorem, as it has worked in so many cases",
+       "GEO-PROOF9-THM-FEW"
+      ],
+      [
+       "An axiom, as an axiom is a guess not yet proved",
+       "GEO-PROOF9-THM-AXI"
+      ],
+      [
+       "A conjecture",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Raju's rule: multiply three whole numbers in a row, add the middle number, and you get the cube of the middle number. For example, 3 × 4 × 5 + 4 = 64. What should 9 × 10 × 11 + 10 be?",
+     "hint": "Which is the middle number?",
+     "check": "9*10*11 + 10 == 1000 and 10**3 == 1000",
+     "opts": [
+      [
+       "1000",
+       null
+      ],
+      [
+       "990",
+       "GEO-PROOF9-THM-PATT"
+      ],
+      [
+       "729",
+       "GEO-PROOF9-THM-PATT"
+      ],
+      [
+       "1331",
+       "GEO-PROOF9-THM-PATT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Rectangles of 3 by 3, 3 by 4, 3 by 5 and 3 by 6 cm lead Janvi to a conjecture: \"When the perimeter increases, the area also increases.\" A 1 by 6 cm rectangle has a greater perimeter than the 3 by 3 one, but a smaller area. What follows?",
+     "hint": "Did the conjecture promise this for all rectangles?",
+     "check": "2*(1 + 6) > 2*(3 + 3) and 1*6 < 3*3",
+     "opts": [
+      [
+       "The conjecture is false",
+       null
+      ],
+      [
+       "The conjecture is proved, as four rectangles agree with it",
+       "GEO-PROOF9-THM-FEW"
+      ],
+      [
+       "It is now a theorem, as a theorem needs no proof",
+       "GEO-PROOF9-THM-THM"
+      ],
+      [
+       "The conjecture stays true, as a conjecture is never false",
+       "GEO-PROOF9-THM-CON"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Rahul puts x = 1, 2, 3 and so on up to 20 in x^2 + x + 41 and gets a prime number each time. He says, \"So it is a theorem that this is always prime.\" What is the best reply?",
+     "hint": "Try x = 41.",
+     "check": "all(all((x*x + x + 41) % d for d in range(2, x*x + x + 41)) for x in range(1, 21)) and 41*41 + 41 + 41 == 41*43",
+     "opts": [
+      [
+       "He should call it an axiom, as an axiom is a guess like this",
+       "GEO-PROOF9-THM-AXI"
+      ],
+      [
+       "He is wrong, as x = 41 gives 41 × 43, which is not prime",
+       null
+      ],
+      [
+       "He is right, as 20 cases are enough to prove it",
+       "GEO-PROOF9-THM-FEW"
+      ],
+      [
+       "He is wrong, as anything not yet proved is false",
+       "GEO-PROOF9-THM-CON"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Someone takes two axioms. First: \"No whole number is equal to the next whole number.\" Second: \"A whole number divided by 0 is a whole number.\" The second one leads to 1 = 0. What do we learn?",
+     "hint": "Can 1 = 0 agree with the first one?",
+     "check": "not any(a*0 == 1 for a in range(1000)) and 0 + 1 == 1",
+     "opts": [
+      [
+       "Both must be right, as an axiom can never be questioned",
+       "GEO-PROOF9-THM-AXI"
+      ],
+      [
+       "1 = 0 becomes a theorem, as a theorem needs no proof",
+       "GEO-PROOF9-THM-THM"
+      ],
+      [
+       "Both are false, as neither of them has been proved",
+       "GEO-PROOF9-THM-CON"
+      ],
+      [
+       "The two cannot be kept together as axioms",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Sums of three even numbers in a row: 2 + 4 + 6 = 12, 4 + 6 + 8 = 18, 6 + 8 + 10 = 24. A student guesses that the sum is always 3 times the middle number. By this rule, three even numbers in a row add up to 90. What is the greatest of them?",
+     "hint": "Find the middle number first.",
+     "check": "[n + 4 for n in range(2, 90, 2) if n + (n + 2) + (n + 4) == 90] == [32] and 90/3 == 30",
+     "opts": [
+      [
+       "28",
+       "GEO-PROOF9-THM-PATT"
+      ],
+      [
+       "32",
+       null
+      ],
+      [
+       "30",
+       "GEO-PROOF9-THM-PATT"
+      ],
+      [
+       "31",
+       "GEO-PROOF9-THM-PATT"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "15.5",
+   "seq": 5,
+   "facts_from": "pp. 323-327",
+   "name": "What is a mathematical proof",
+   "mistakes": [
+    {
+     "code": "GEO-PROOF9-PRF-EXAM",
+     "short": "CON",
+     "text": "Takes checking examples, few or many, as a proof"
+    },
+    {
+     "code": "GEO-PROOF9-PRF-LOOK",
+     "short": "CON",
+     "text": "Trusts looks: takes how a figure or a pattern looks, or what is measured on a figure, as a reason in a proof"
+    },
+    {
+     "code": "GEO-PROOF9-PRF-CIRC",
+     "short": "CON",
+     "text": "Uses the result that has to be proved as a reason for itself"
+    },
+    {
+     "code": "GEO-PROOF9-PRF-REASON",
+     "short": "STEP",
+     "text": "Gives the wrong rule as the reason for a step, for example corresponding angles for alternate angles or the wrong axiom"
+    },
+    {
+     "code": "GEO-PROOF9-PRF-FORM",
+     "short": "STEP",
+     "text": "Writes or reads the letter form of numbers wrongly: uses 2n for an odd number, the same letter for two different numbers, or a wrong sum of the terms"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is a mathematical proof?",
+     "hint": "It has to cover every case.",
+     "opts": [
+      [
+       "Showing that a statement is true by measuring a neat figure",
+       "GEO-PROOF9-PRF-LOOK"
+      ],
+      [
+       "Showing that a statement is true by first taking it as true",
+       "GEO-PROOF9-PRF-CIRC"
+      ],
+      [
+       "Showing that a statement is true in many examples",
+       "GEO-PROOF9-PRF-EXAM"
+      ],
+      [
+       "Showing that a statement is true by logical arguments only",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these can be used as a reason for a step in a proof?",
+     "hint": "A reason must be something already settled.",
+     "opts": [
+      [
+       "The way the figure looks to us",
+       "GEO-PROOF9-PRF-LOOK"
+      ],
+      [
+       "Ten examples that agree with the step",
+       "GEO-PROOF9-PRF-EXAM"
+      ],
+      [
+       "A theorem that was proved earlier",
+       null
+      ],
+      [
+       "The result that we have to prove",
+       "GEO-PROOF9-PRF-CIRC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why can we not prove \"the product of two even numbers is even\" by checking pairs of even numbers?",
+     "hint": "How many pairs of even numbers are there?",
+     "opts": [
+      [
+       "We can prove it so, if we check small and big numbers",
+       "GEO-PROOF9-PRF-EXAM"
+      ],
+      [
+       "The pairs are endless, so we can never check them all",
+       null
+      ],
+      [
+       "We can prove it so, if we check at least a thousand pairs",
+       "GEO-PROOF9-PRF-EXAM"
+      ],
+      [
+       "We can prove it so, if we first agree that the product is even",
+       "GEO-PROOF9-PRF-CIRC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "n is a natural number: 1, 2, 3 and so on. Which form gives all the odd natural numbers and no even ones?",
+     "hint": "Put n = 1, 2 and 3 in each form.",
+     "check": "[2*n - 1 for n in range(1, 6)] == [1, 3, 5, 7, 9] and [2*n for n in range(1, 4)] == [2, 4, 6] and [n + 1 for n in range(1, 4)] == [2, 3, 4]",
+     "opts": [
+      [
+       "2n",
+       "GEO-PROOF9-PRF-FORM"
+      ],
+      [
+       "2n - 1",
+       null
+      ],
+      [
+       "n + 2",
+       "GEO-PROOF9-PRF-FORM"
+      ],
+      [
+       "n + 1",
+       "GEO-PROOF9-PRF-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "ABC is a triangle. The line CE is drawn through C parallel to BA, with E on the other side of AC from B. Why is angle CAB equal to angle ACE?",
+     "hint": "AC is a transversal of the two parallel lines.",
+     "opts": [
+      [
+       "They are alternate angles",
+       null
+      ],
+      [
+       "They are vertically opposite angles",
+       "GEO-PROOF9-PRF-REASON"
+      ],
+      [
+       "They are corresponding angles",
+       "GEO-PROOF9-PRF-REASON"
+      ],
+      [
+       "They look equal in a neat figure",
+       "GEO-PROOF9-PRF-LOOK"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In a proof a student writes, \"This angle is 90°, because the two lines look perpendicular in the figure.\" What is wrong?",
+     "hint": "Can a figure deceive us?",
+     "opts": [
+      [
+       "The angle should be measured with a protractor to prove it",
+       "GEO-PROOF9-PRF-LOOK"
+      ],
+      [
+       "Nothing is wrong, if the figure is drawn neatly",
+       "GEO-PROOF9-PRF-LOOK"
+      ],
+      [
+       "The angle must be shown to be 90° by logic from known facts",
+       null
+      ],
+      [
+       "The student should draw many such figures to prove it",
+       "GEO-PROOF9-PRF-EXAM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In a proof we know that p = q and r = s. The next step is p + r = q + s. Which reason is right for this step?",
+     "hint": "What was done to both sides?",
+     "opts": [
+      [
+       "Things equal to the same thing are equal to each other",
+       "GEO-PROOF9-PRF-REASON"
+      ],
+      [
+       "It is true, because p + r = q + s",
+       "GEO-PROOF9-PRF-CIRC"
+      ],
+      [
+       "The whole is greater than the part",
+       "GEO-PROOF9-PRF-REASON"
+      ],
+      [
+       "If equals are added to equals, the wholes are equal",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "We want to prove that the product of any two odd natural numbers is odd. m and n are natural numbers. How should the proof begin?",
+     "hint": "The two odd numbers need not be equal.",
+     "check": "len(set((2*m - 1, 2*n - 1) for m in range(1, 5) for n in range(1, 5))) == 16 and all((2*m - 1)*(2*n - 1) % 2 == 1 for m in range(1, 50) for n in range(1, 50))",
+     "opts": [
+      [
+       "Let the numbers be 3 and 5",
+       "GEO-PROOF9-PRF-EXAM"
+      ],
+      [
+       "Let the numbers be 2m - 1 and 2n - 1",
+       null
+      ],
+      [
+       "Let the numbers be 2m - 1 and 2m - 1",
+       "GEO-PROOF9-PRF-FORM"
+      ],
+      [
+       "Let the numbers be 2m and 2n",
+       "GEO-PROOF9-PRF-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "11^2 = 121, 11^3 = 1331 and 11^4 = 14641 agree with the lines 1 2 1, 1 3 3 1 and 1 4 6 4 1 of a number triangle. The next line is 1 5 10 10 5 1, so Tara writes 11^5 = 15101051. The true value is 161051. What does this teach us?",
+     "hint": "The pattern had worked three times.",
+     "check": "11**2 == 121 and 11**3 == 1331 and 11**4 == 14641 and 11**5 == 161051",
+     "opts": [
+      [
+       "Two more cases that agree would have proved the pattern",
+       "GEO-PROOF9-PRF-EXAM"
+      ],
+      [
+       "161051 must be wrong, as it does not look like the line",
+       "GEO-PROOF9-PRF-LOOK"
+      ],
+      [
+       "The pattern was proved, as it had already worked three times",
+       "GEO-PROOF9-PRF-EXAM"
+      ],
+      [
+       "A pattern that works in some cases may fail in the next one",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Reena has to prove that the sum of two odd numbers is even. She writes, \"Let the sum be even. Then it is 2k. So the sum is even.\" What should we say about her proof?",
+     "hint": "What did she begin with?",
+     "check": "all((2*m - 1 + 2*n - 1) == 2*(m + n - 1) for m in range(1, 30) for n in range(1, 30))",
+     "opts": [
+      [
+       "It is not a proof, as she must add at least ten pairs of odd numbers",
+       "GEO-PROOF9-PRF-EXAM"
+      ],
+      [
+       "It is a good proof, as it begins and ends with an even sum",
+       "GEO-PROOF9-PRF-CIRC"
+      ],
+      [
+       "It is not a proof, as an even number must be written as 2k - 1",
+       "GEO-PROOF9-PRF-FORM"
+      ],
+      [
+       "It is not a proof, as she begins with what she has to prove",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "m and n are any two natural numbers. We see that (2m - 1) + (2n - 1) = 2(m + n - 1). What does this prove?",
+     "hint": "What does the 2 outside the bracket tell you?",
+     "check": "all((2*m - 1) + (2*n - 1) == 2*(m + n - 1) for m in range(1, 30) for n in range(1, 30))",
+     "opts": [
+      [
+       "The sum of two odd natural numbers is even only if they are equal",
+       "GEO-PROOF9-PRF-FORM"
+      ],
+      [
+       "The sum of any two even natural numbers is even",
+       "GEO-PROOF9-PRF-FORM"
+      ],
+      [
+       "The sum of any two odd natural numbers is even",
+       null
+      ],
+      [
+       "Nothing, until many values of m and n are tried",
+       "GEO-PROOF9-PRF-EXAM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Choose a number, double it, add 9, add the number you chose, divide by 3, add 4 and subtract the number you chose. Which of these proves that the result is always 7?",
+     "hint": "A proof must cover every number you may choose.",
+     "check": "all(abs((2*n + 9 + n)/3 + 4 - n - 7) < 1e-9 for n in range(-50, 51))",
+     "opts": [
+      [
+       "With 5, 10 and 20 the result is 7, so it is 7 every time",
+       "GEO-PROOF9-PRF-EXAM"
+      ],
+      [
+       "The result has to be 7, so any number n must give 7",
+       "GEO-PROOF9-PRF-CIRC"
+      ],
+      [
+       "With n, (3n + 9) ÷ 3 = n + 3, and n + 3 + 4 - n = 7",
+       null
+      ],
+      [
+       "With n, (2n + 9) ÷ 3 = n + 3, and n + 3 + 4 - n = 7",
+       "GEO-PROOF9-PRF-FORM"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "15.6",
+   "seq": 6,
+   "facts_from": "pp. 312-313, 324, 326",
+   "name": "Counter-examples",
+   "mistakes": [
+    {
+     "code": "GEO-PROOF9-CTR-FITS",
+     "short": "CON",
+     "text": "Gives an example that agrees with the statement as a counter-example"
+    },
+    {
+     "code": "GEO-PROOF9-CTR-COND",
+     "short": "CON",
+     "text": "Gives an example that the statement does not speak about, because it does not meet the statement's own condition"
+    },
+    {
+     "code": "GEO-PROOF9-CTR-MANY",
+     "short": "CON",
+     "text": "Thinks that one counter-example is not enough and that several or many are needed to disprove a statement"
+    },
+    {
+     "code": "GEO-PROOF9-CTR-SLIP",
+     "short": "STEP",
+     "text": "Chooses an example but works it out wrongly or does not check it fully, for example multiplies where adding is asked or misses a smaller case"
+    },
+    {
+     "code": "GEO-PROOF9-CTR-NONE",
+     "short": "CON",
+     "text": "Thinks that a statement is proved when no counter-example has been found so far"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is a counter-example to a statement?",
+     "hint": "\"Counter\" means against.",
+     "opts": [
+      [
+       "An example of a thing that the statement does not speak about",
+       "GEO-PROOF9-CTR-COND"
+      ],
+      [
+       "A long list of examples, all of which go against the statement",
+       "GEO-PROOF9-CTR-MANY"
+      ],
+      [
+       "An example that shows that the statement is false",
+       null
+      ],
+      [
+       "An example that agrees with the statement",
+       "GEO-PROOF9-CTR-FITS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which number is a counter-example to \"All prime numbers are odd\"?",
+     "hint": "It must be prime, and it must not be odd.",
+     "opts": [
+      [
+       "2",
+       null
+      ],
+      [
+       "7",
+       "GEO-PROOF9-CTR-FITS"
+      ],
+      [
+       "4",
+       "GEO-PROOF9-CTR-COND"
+      ],
+      [
+       "10",
+       "GEO-PROOF9-CTR-COND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which figure is a counter-example to \"Every rectangle is a square\"?",
+     "hint": "It must be a rectangle first.",
+     "opts": [
+      [
+       "A rhombus with angles 60° and 120°",
+       "GEO-PROOF9-CTR-COND"
+      ],
+      [
+       "A triangle with all sides 5 cm",
+       "GEO-PROOF9-CTR-COND"
+      ],
+      [
+       "A rectangle with sides 4 cm and 6 cm",
+       null
+      ],
+      [
+       "A rectangle with all sides 5 cm",
+       "GEO-PROOF9-CTR-FITS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "How many counter-examples are needed to show that a general statement is false?",
+     "hint": "What does the word \"all\" promise?",
+     "opts": [
+      [
+       "At least ten",
+       "GEO-PROOF9-CTR-MANY"
+      ],
+      [
+       "More than half of all the cases",
+       "GEO-PROOF9-CTR-MANY"
+      ],
+      [
+       "One is enough",
+       null
+      ],
+      [
+       "More than the examples that agree with it",
+       "GEO-PROOF9-CTR-MANY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "\"If x is greater than y, then x^2 is greater than y^2.\" Which is a counter-example?",
+     "hint": "First check that x is greater than y.",
+     "check": "1 > -2 and not 1**2 > (-2)**2 and 3 > 2 and 9 > 4 and not 2 > 3 and not -3 > 1",
+     "opts": [
+      [
+       "x = 1, y = -2",
+       null
+      ],
+      [
+       "x = 3, y = 2",
+       "GEO-PROOF9-CTR-FITS"
+      ],
+      [
+       "x = -3, y = 1",
+       "GEO-PROOF9-CTR-COND"
+      ],
+      [
+       "x = 2, y = 3",
+       "GEO-PROOF9-CTR-COND"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "\"If n is a whole number, then 2n^2 + 11 is a prime number.\" Which is a counter-example?",
+     "hint": "Work out the value and look for its factors.",
+     "check": "2*11**2 + 11 == 253 and 253 == 11*23 and all(211 % d for d in range(2, 211)) and 2*10**2 + 11 == 211 and 2*9 + 11 == 29",
+     "opts": [
+      [
+       "n = 11, as the value is 253 = 11 × 23",
+       null
+      ],
+      [
+       "n = 1/2, as the value is 11.5",
+       "GEO-PROOF9-CTR-COND"
+      ],
+      [
+       "n = 10, as the value 211 is divisible by 3",
+       "GEO-PROOF9-CTR-SLIP"
+      ],
+      [
+       "n = 3, as the value is 29",
+       "GEO-PROOF9-CTR-FITS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "\"For any integers x and y, the square root of (x^2 + y^2) is equal to x + y.\" Which is a counter-example?",
+     "hint": "Work out both sides for each pair.",
+     "check": "sqrt(3**2 + 4**2) == 5 and 3 + 4 != 5 and sqrt(0 + 25) == 5 and sqrt(36) == 6 and sqrt(1.5**2 + 2**2) == 2.5",
+     "opts": [
+      [
+       "x = 3, y = 4",
+       null
+      ],
+      [
+       "x = 1.5, y = 2",
+       "GEO-PROOF9-CTR-COND"
+      ],
+      [
+       "x = 0, y = 5",
+       "GEO-PROOF9-CTR-FITS"
+      ],
+      [
+       "x = 6, y = 0",
+       "GEO-PROOF9-CTR-FITS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "\"If the angles of two triangles are equal, the triangles are congruent.\" Which pair is a counter-example?",
+     "hint": "The angles must be equal, but the triangles must not fit on each other.",
+     "opts": [
+      [
+       "Two equilateral triangles, both with sides 4 cm",
+       "GEO-PROOF9-CTR-FITS"
+      ],
+      [
+       "A triangle with sides 3, 4, 5 cm and one with sides 5, 5, 5 cm",
+       "GEO-PROOF9-CTR-COND"
+      ],
+      [
+       "A triangle with angles 60°, 60°, 60° and one with 90°, 45°, 45°",
+       "GEO-PROOF9-CTR-COND"
+      ],
+      [
+       "Two equilateral triangles with sides 3 cm and 5 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Gopi tests a statement about all whole numbers with 50 numbers. He finds no counter-example. What can he say?",
+     "hint": "How many whole numbers are there?",
+     "opts": [
+      [
+       "It is false, as each of the 50 numbers is a counter-example",
+       "GEO-PROOF9-CTR-FITS"
+      ],
+      [
+       "It may be true, but it is not yet proved",
+       null
+      ],
+      [
+       "It is proved, as no number has gone against it",
+       "GEO-PROOF9-CTR-NONE"
+      ],
+      [
+       "It cannot be disproved now, unless 50 numbers go against it",
+       "GEO-PROOF9-CTR-MANY"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "\"If a number is divisible by 4 and by 6, then it is divisible by 24.\" Rohan gives 8 as a counter-example. What is the best reply?",
+     "hint": "Does 8 meet both the conditions?",
+     "check": "8 % 6 != 0 and 12 % 4 == 0 and 12 % 6 == 0 and 12 % 24 != 0",
+     "opts": [
+      [
+       "8 is a counter-example, as it is not divisible by 24",
+       "GEO-PROOF9-CTR-COND"
+      ],
+      [
+       "8 will not do, as it is not divisible by 6; 12 is a counter-example",
+       null
+      ],
+      [
+       "8 will not do; 48 is a counter-example, as it is divisible by 4, 6 and 24",
+       "GEO-PROOF9-CTR-FITS"
+      ],
+      [
+       "12 is not enough; he also needs 36, 60 and some more",
+       "GEO-PROOF9-CTR-MANY"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "\"The sum of two numbers is always greater than each of them.\" Which example disproves this?",
+     "hint": "Work out each sum.",
+     "check": "not 5 + (-5) > 5 and 0.5 + 0.25 > 0.5 and 0.5 + 0.5 == 1 and 0.5*0.5 == 0.25",
+     "opts": [
+      [
+       "1/2 and 1/4, as the sum is 3/4",
+       "GEO-PROOF9-CTR-FITS"
+      ],
+      [
+       "0.5 and 0.5, as the sum is 0.25",
+       "GEO-PROOF9-CTR-SLIP"
+      ],
+      [
+       "5 and -5, as the product is -25",
+       "GEO-PROOF9-CTR-SLIP"
+      ],
+      [
+       "5 and -5, as the sum is 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "\"For every natural number n, 6n - 1 is a prime number.\" What is the smallest n that is a counter-example?",
+     "hint": "Go up from n = 1 and look for factors.",
+     "check": "min(n for n in range(1, 50) if any((6*n - 1) % d == 0 for d in range(2, 6*n - 1))) == 6 and 6*6 - 1 == 35 and 6*11 - 1 == 65 and 6*5 - 1 == 29",
+     "opts": [
+      [
+       "5",
+       "GEO-PROOF9-CTR-FITS"
+      ],
+      [
+       "0",
+       "GEO-PROOF9-CTR-COND"
+      ],
+      [
+       "11",
+       "GEO-PROOF9-CTR-SLIP"
+      ],
+      [
+       "6",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

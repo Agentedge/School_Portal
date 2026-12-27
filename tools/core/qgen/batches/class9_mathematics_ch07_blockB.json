@@ -1,0 +1,1338 @@
+{
+ "class": 9,
+ "subject": "Mathematics",
+ "chapter_no": 7,
+ "chapter_name": "Triangles",
+ "source": "SCERT Telangana, Mathematics Class IX, English medium, 2025-26 edition, Chapter 7 Triangles, pp. 163-172 (sections 7.5 and 7.6, Theorems 7.4 to 7.7 and the theorem on the sum of two sides, Examples 12 to 15, Exercises 7.3 and 7.4) and the summary on p. 173",
+ "block": "B - SSS, RHS, sides and angles, triangle inequality",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "7.5",
+   "seq": 5,
+   "facts_from": "pp. 163-164, 166-168",
+   "name": "SSS congruence rule",
+   "mistakes": [
+    {
+     "code": "GEO-TRI9-SSS-AAA",
+     "short": "CON",
+     "text": "Thinks three pairs of equal angles work just as well as three pairs of equal sides, instead of knowing that equal angles give only the same shape"
+    },
+    {
+     "code": "GEO-TRI9-SSS-LESS",
+     "short": "CON",
+     "text": "Thinks two pairs of equal sides, or equal perimeters, are enough, instead of all three pairs of sides"
+    },
+    {
+     "code": "GEO-TRI9-SSS-MATCH",
+     "short": "NOT",
+     "text": "Matches the wrong vertices, so that wrong sides or angles are taken as equal, instead of matching angles opposite the equal sides"
+    },
+    {
+     "code": "GEO-TRI9-SSS-FREE",
+     "short": "STEP",
+     "text": "Does not see a third pair that is equal without being told, such as a common side or halves of equal sides, and so stops at two pairs"
+    },
+    {
+     "code": "GEO-TRI9-SSS-LATER",
+     "short": "CON",
+     "text": "Thinks SSS tells only about the sides, instead of knowing that all the matching angles are then equal too (CPCT)"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which parts must be equal for the SSS rule?",
+     "hint": "What does each S stand for?",
+     "opts": [
+      [
+       "The three angles of one and the three angles of the other",
+       "GEO-TRI9-SSS-AAA"
+      ],
+      [
+       "The three sides of one and the three sides of the other",
+       null
+      ],
+      [
+       "The perimeter of one and the perimeter of the other",
+       "GEO-TRI9-SSS-LESS"
+      ],
+      [
+       "Any two sides of one and two sides of the other",
+       "GEO-TRI9-SSS-LESS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A triangle has sides of 4 cm, 7 cm and 8 cm. Which triangle is congruent to it?",
+     "hint": "The order of the sides does not matter.",
+     "check": "{8, 4, 7} == {4, 7, 8} and 8/4 == 14/7 == 16/8 and 4 + 7 + 8 == 5 + 6 + 8",
+     "opts": [
+      [
+       "8 cm, 14 cm, 16 cm",
+       "GEO-TRI9-SSS-AAA"
+      ],
+      [
+       "5 cm, 6 cm, 8 cm",
+       "GEO-TRI9-SSS-LESS"
+      ],
+      [
+       "8 cm, 4 cm, 7 cm",
+       null
+      ],
+      [
+       "4 cm, 7 cm, 9 cm",
+       "GEO-TRI9-SSS-LESS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In quadrilateral ABCD, AB = CD and BC = AD. The diagonal AC is drawn. What completes the proof that ΔABC ≅ ΔCDA by SSS?",
+     "hint": "Look for a side that both triangles use.",
+     "opts": [
+      [
+       "Nothing is needed, as two pairs of sides are enough",
+       "GEO-TRI9-SSS-LESS"
+      ],
+      [
+       "Nothing can, as only two pairs of sides are equal",
+       "GEO-TRI9-SSS-FREE"
+      ],
+      [
+       "AC is a side of both triangles, so it is the third pair",
+       null
+      ],
+      [
+       "All three pairs of angles must be shown to be equal",
+       "GEO-TRI9-SSS-AAA"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In ΔPQR and ΔXYZ, PQ = XY, QR = YZ and PR = XZ. ∠P = 65° and ∠Q = 45°. What is ∠Z?",
+     "hint": "Which vertex of ΔPQR matches Z?",
+     "check": "180 - 65 - 45 == 70 and \"PQR\"[\"XYZ\".index(\"Z\")] == \"R\"",
+     "opts": [
+      [
+       "45°",
+       "GEO-TRI9-SSS-MATCH"
+      ],
+      [
+       "70°",
+       null
+      ],
+      [
+       "Not known, as only sides are equal",
+       "GEO-TRI9-SSS-LATER"
+      ],
+      [
+       "65°",
+       "GEO-TRI9-SSS-MATCH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "ΔABC and ΔDBC have the common side BC. AB = DB and AC = DC. Which angle is equal to ∠BAC?",
+     "hint": "Both angles are opposite BC.",
+     "opts": [
+      [
+       "None that we can be sure of",
+       "GEO-TRI9-SSS-LATER"
+      ],
+      [
+       "∠DBC",
+       "GEO-TRI9-SSS-MATCH"
+      ],
+      [
+       "∠BDC",
+       null
+      ],
+      [
+       "∠DCB",
+       "GEO-TRI9-SSS-MATCH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In ΔABC, AB = 5 cm, BC = x + 3 cm and CA = 7 cm. In ΔPQR, PQ = 5 cm, QR = 9 cm and RP = 7 cm. For which x is ΔABC ≅ ΔPQR by SSS?",
+     "hint": "Which side of ΔPQR matches BC?",
+     "check": "6 + 3 == 9",
+     "opts": [
+      [
+       "6",
+       null
+      ],
+      [
+       "4",
+       "GEO-TRI9-SSS-MATCH"
+      ],
+      [
+       "2",
+       "GEO-TRI9-SSS-MATCH"
+      ],
+      [
+       "Any x, as two pairs of sides are already equal",
+       "GEO-TRI9-SSS-LESS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "P and Q are on opposite sides of AB. PA = PB and QA = QB. PQ is joined. ∠PAQ = 100° and ∠APQ = 35°. What is ∠APB?",
+     "hint": "Compare ΔPAQ and ΔPBQ.",
+     "check": "180 - 100 - 35 == 45 and 35 + 35 == 70",
+     "opts": [
+      [
+       "80°",
+       "GEO-TRI9-SSS-MATCH"
+      ],
+      [
+       "Not known, as SSS says nothing about angles at P",
+       "GEO-TRI9-SSS-LATER"
+      ],
+      [
+       "Not known, as only two pairs of sides are equal",
+       "GEO-TRI9-SSS-FREE"
+      ],
+      [
+       "70°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In ΔABC and ΔXYZ, AB = XZ, BC = ZY and CA = YX. Which statement is correct?",
+     "hint": "X is in both XZ and YX. Which letter does it match?",
+     "check": "all(set(\"XZY\"[\"ABC\".index(s[0])] + \"XZY\"[\"ABC\".index(s[1])]) == set(t) for s, t in ((\"AB\", \"XZ\"), (\"BC\", \"ZY\"), (\"CA\", \"YX\")))",
+     "opts": [
+      [
+       "ΔABC ≅ ΔXZY",
+       null
+      ],
+      [
+       "ΔABC ≅ ΔZXY",
+       "GEO-TRI9-SSS-MATCH"
+      ],
+      [
+       "ΔABC ≅ ΔXYZ",
+       "GEO-TRI9-SSS-MATCH"
+      ],
+      [
+       "ΔABC ≅ ΔYZX",
+       "GEO-TRI9-SSS-MATCH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Two triangles each have a perimeter of 18 cm. Are they congruent?",
+     "hint": "Compare 5, 6, 7 with 4, 6, 8.",
+     "opts": [
+      [
+       "Always, as equal perimeters mean equal sides",
+       "GEO-TRI9-SSS-LESS"
+      ],
+      [
+       "Always, if both have three different sides",
+       "GEO-TRI9-SSS-LESS"
+      ],
+      [
+       "Not always, as their sides may be different",
+       null
+      ],
+      [
+       "Always, if one side of the first is also equal to one of the second",
+       "GEO-TRI9-SSS-LESS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "AM is a median of ΔABC and PN is a median of ΔPQR. AB = PQ, AM = PN and BC = QR = 10 cm. Can we show that ΔABM ≅ ΔPQN by SSS?",
+     "hint": "What does a median do to the side it meets?",
+     "check": "10/2 == 5",
+     "opts": [
+      [
+       "Yes, as AB = PQ and AM = PN are enough",
+       "GEO-TRI9-SSS-LESS"
+      ],
+      [
+       "No, as the three pairs of angles must be equal first",
+       "GEO-TRI9-SSS-AAA"
+      ],
+      [
+       "No, as nothing is given about BM and QN",
+       "GEO-TRI9-SSS-FREE"
+      ],
+      [
+       "Yes, as BM and QN are both 5 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "In ΔABC, AB = AC and D is the mid-point of BC. ∠BAD = 25°. A student wants to find ∠ABD by using ΔABD and ΔACD. What is it?",
+     "hint": "First find ∠ADB. It makes a straight line with ∠ADC.",
+     "check": "180/2 == 90 and 180 - 90 - 25 == 65",
+     "opts": [
+      [
+       "Not known, as only two pairs of sides are equal",
+       "GEO-TRI9-SSS-FREE"
+      ],
+      [
+       "65°",
+       null
+      ],
+      [
+       "25°",
+       "GEO-TRI9-SSS-MATCH"
+      ],
+      [
+       "Not known, as SSS gives nothing about ∠ADB and ∠ADC",
+       "GEO-TRI9-SSS-LATER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ganesh has two triangles, both with angles of 40°, 60° and 80°. Lata has two triangles, both with sides of 4 cm, 7 cm and 8 cm. Who can be sure that the two triangles are congruent?",
+     "hint": "A triangle can be made bigger without changing its angles.",
+     "check": "40 + 60 + 80 == 180 and 8/4 == 14/7 == 16/8 and 8 != 4",
+     "opts": [
+      [
+       "Only Lata, and she needs all three pairs of sides",
+       null
+      ],
+      [
+       "Only Ganesh, as angles fix both shape and size",
+       "GEO-TRI9-SSS-AAA"
+      ],
+      [
+       "Only Lata, and any two pairs of sides would be enough",
+       "GEO-TRI9-SSS-LESS"
+      ],
+      [
+       "Both, as three equal pairs of any kind are enough",
+       "GEO-TRI9-SSS-AAA"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.6",
+   "seq": 6,
+   "facts_from": "pp. 165-168",
+   "name": "RHS congruence rule",
+   "mistakes": [
+    {
+     "code": "GEO-TRI9-RHS-HYP",
+     "short": "CON",
+     "text": "Does not check which side is the hypotenuse: matches the hypotenuse of one triangle with a shorter side of the other, or names the wrong side, instead of the side opposite the right angle"
+    },
+    {
+     "code": "GEO-TRI9-RHS-NORIGHT",
+     "short": "CON",
+     "text": "Uses the rule for triangles with no right angle, as if two sides and any other angle were enough, instead of only for right triangles"
+    },
+    {
+     "code": "GEO-TRI9-RHS-ONE",
+     "short": "CON",
+     "text": "Thinks a right angle and one equal side (or only the hypotenuse) are enough, instead of the hypotenuse and one more side"
+    },
+    {
+     "code": "GEO-TRI9-RHS-BETWEEN",
+     "short": "CON",
+     "text": "Thinks the right angle has to lie between the two sides that are used, and turns the rule down when it does not, instead of knowing that RHS does not need this"
+    },
+    {
+     "code": "GEO-TRI9-RHS-MATCH",
+     "short": "NOT",
+     "text": "Matches the wrong vertices, so that wrong sides or angles are taken as equal, instead of matching the right angles and the ends of the hypotenuses"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What does the RHS rule need?",
+     "hint": "R stands for right angle and H for hypotenuse.",
+     "opts": [
+      [
+       "Two right triangles, with the hypotenuse of one equal to a short side of the other",
+       "GEO-TRI9-RHS-HYP"
+      ],
+      [
+       "Two right triangles with equal hypotenuses and one more pair of equal sides",
+       null
+      ],
+      [
+       "Two right triangles with equal hypotenuses, and nothing more",
+       "GEO-TRI9-RHS-ONE"
+      ],
+      [
+       "Any two triangles with two pairs of equal sides and one pair of equal angles",
+       "GEO-TRI9-RHS-NORIGHT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In ΔABC, ∠B = 90°. Which side is the hypotenuse?",
+     "hint": "It is opposite the right angle.",
+     "opts": [
+      [
+       "AB",
+       "GEO-TRI9-RHS-HYP"
+      ],
+      [
+       "AC",
+       null
+      ],
+      [
+       "Whichever side is drawn slanting",
+       "GEO-TRI9-RHS-HYP"
+      ],
+      [
+       "BC",
+       "GEO-TRI9-RHS-HYP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "∠B = ∠E = 90° and AC = DF. What more shows by RHS that ΔABC ≅ ΔDEF?",
+     "hint": "You need one pair of matching sides next to the right angles.",
+     "opts": [
+      [
+       "BC = EF",
+       null
+      ],
+      [
+       "Nothing more",
+       "GEO-TRI9-RHS-ONE"
+      ],
+      [
+       "BC = DE",
+       "GEO-TRI9-RHS-MATCH"
+      ],
+      [
+       "AB = DF",
+       "GEO-TRI9-RHS-HYP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Two right triangles each have a hypotenuse of 13 cm and another side of 5 cm. Are they congruent?",
+     "hint": "Say the letters R, H and S one by one.",
+     "opts": [
+      [
+       "No, as the right angle is not between these two sides",
+       "GEO-TRI9-RHS-BETWEEN"
+      ],
+      [
+       "Yes, and it would be the same with any equal angle in place of 90°",
+       "GEO-TRI9-RHS-NORIGHT"
+      ],
+      [
+       "Yes, as the 13 cm hypotenuses alone are enough",
+       "GEO-TRI9-RHS-ONE"
+      ],
+      [
+       "Yes, as the hypotenuses and one more side are equal",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "∠B = ∠E = 90°, AC = DF = 10 cm and BC = EF = 6 cm. AB is 8 cm. How long is DE?",
+     "hint": "Which side of ΔABC matches DE?",
+     "check": "10**2 - 6**2 == 8**2",
+     "opts": [
+      [
+       "Not known, as 90° is not between the equal sides",
+       "GEO-TRI9-RHS-BETWEEN"
+      ],
+      [
+       "8 cm",
+       null
+      ],
+      [
+       "10 cm",
+       "GEO-TRI9-RHS-HYP"
+      ],
+      [
+       "6 cm",
+       "GEO-TRI9-RHS-MATCH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Lines l and m meet at A. P is a point with PB perpendicular to l, PC perpendicular to m, and PB = PC. ∠PAB = 25°. What is ∠BAC?",
+     "hint": "Which side do ΔPAB and ΔPAC share? P lies between l and m.",
+     "check": "25 + 25 == 50 and 180 - 90 - 25 == 65",
+     "opts": [
+      [
+       "90°",
+       "GEO-TRI9-RHS-MATCH"
+      ],
+      [
+       "Not known, as 90° is not between the equal sides",
+       "GEO-TRI9-RHS-BETWEEN"
+      ],
+      [
+       "Not known, as no hypotenuse is given to be equal",
+       "GEO-TRI9-RHS-HYP"
+      ],
+      [
+       "50°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In which case can RHS be used to show that ΔABC ≅ ΔDEF?",
+     "hint": "Check the right angle, then the hypotenuse, then a side.",
+     "opts": [
+      [
+       "∠B = ∠E = 80°, AC = DF, AB = DE",
+       "GEO-TRI9-RHS-NORIGHT"
+      ],
+      [
+       "∠B = ∠E = 90°, AC = DF",
+       "GEO-TRI9-RHS-ONE"
+      ],
+      [
+       "∠B = ∠E = 90°, AB = DF, BC = EF",
+       "GEO-TRI9-RHS-HYP"
+      ],
+      [
+       "∠B = ∠E = 90°, AC = DF, AB = DE",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In ΔABC, AB = AC = 13 cm. AP is perpendicular to BC, AP = 12 cm and BP = 5 cm. How long is BC?",
+     "hint": "Show that ΔABP ≅ ΔACP, and find PC.",
+     "check": "5**2 + 12**2 == 13**2 and 5 + 5 == 10",
+     "opts": [
+      [
+       "17 cm",
+       "GEO-TRI9-RHS-MATCH"
+      ],
+      [
+       "18 cm",
+       "GEO-TRI9-RHS-HYP"
+      ],
+      [
+       "10 cm",
+       null
+      ],
+      [
+       "Not known, as RHS fails when 90° is not between the sides",
+       "GEO-TRI9-RHS-BETWEEN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "∠Q = ∠Y = 90° and PR = XZ = 17 cm. PQ = 15 cm, QR = 2x cm and YZ = x + 4 cm. Which x makes ΔPQR ≅ ΔXYZ by RHS?",
+     "hint": "Which side of ΔPQR matches YZ?",
+     "check": "2*4 == 4 + 4 and 15**2 + 8**2 == 17**2",
+     "opts": [
+      [
+       "4",
+       null
+      ],
+      [
+       "13",
+       "GEO-TRI9-RHS-HYP"
+      ],
+      [
+       "Any x, as the hypotenuses are equal",
+       "GEO-TRI9-RHS-ONE"
+      ],
+      [
+       "11",
+       "GEO-TRI9-RHS-MATCH"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "One right triangle has a hypotenuse of 5 cm and a side of 3 cm. In another right triangle, the two sides that make the right angle are 5 cm and 3 cm. Deepa says they are congruent by RHS. What is the best reply?",
+     "hint": "Is the 5 cm side opposite the right angle in both?",
+     "check": "5**2 - 3**2 == 4**2 and 5**2 + 3**2 != 5**2",
+     "opts": [
+      [
+       "She is wrong: RHS needs 90° between the sides, as in the second one",
+       "GEO-TRI9-RHS-BETWEEN"
+      ],
+      [
+       "She is right: it does not matter which side is the hypotenuse",
+       "GEO-TRI9-RHS-HYP"
+      ],
+      [
+       "She is wrong: 5 cm is the hypotenuse in only one of them",
+       null
+      ],
+      [
+       "She is right: a right angle and one equal side are enough",
+       "GEO-TRI9-RHS-ONE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "In ΔABC, AB = AC = 17 cm. AP is perpendicular to BC, AP = 15 cm and BP = 8 cm. What is the perimeter of ΔABC?",
+     "hint": "Find PC by comparing ΔABP and ΔACP.",
+     "check": "8**2 + 15**2 == 17**2 and 17 + 17 + 8 + 8 == 50",
+     "opts": [
+      [
+       "59 cm",
+       "GEO-TRI9-RHS-HYP"
+      ],
+      [
+       "57 cm",
+       "GEO-TRI9-RHS-MATCH"
+      ],
+      [
+       "Not known, as RHS fails when 90° is not between the sides",
+       "GEO-TRI9-RHS-BETWEEN"
+      ],
+      [
+       "50 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Two sides and an angle that is not between them do not always fix a triangle. Why do they fix it in the RHS rule?",
+     "hint": "Take a hypotenuse of 13 cm and a side of 5 cm. What can the third side be?",
+     "check": "13**2 - 5**2 == 12**2",
+     "opts": [
+      [
+       "The right angle always lies between the hypotenuse and the given side",
+       "GEO-TRI9-RHS-BETWEEN"
+      ],
+      [
+       "It is not special, as two sides and any angle always fix a triangle",
+       "GEO-TRI9-RHS-NORIGHT"
+      ],
+      [
+       "A right angle and one side already fix the whole triangle",
+       "GEO-TRI9-RHS-ONE"
+      ],
+      [
+       "With a right angle, only one length is possible for the third side",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.7",
+   "seq": 7,
+   "facts_from": "pp. 168-172",
+   "name": "Relation between sides and angles of a triangle",
+   "mistakes": [
+    {
+     "code": "GEO-TRI9-REL-NEXT",
+     "short": "CON",
+     "text": "Pairs an angle with a side that touches it (one of its arms), instead of with the side opposite it"
+    },
+    {
+     "code": "GEO-TRI9-REL-REVERSE",
+     "short": "CON",
+     "text": "Turns the rule round: puts the smaller angle opposite the longer side, instead of the larger angle opposite the longer side"
+    },
+    {
+     "code": "GEO-TRI9-REL-PROP",
+     "short": "CON",
+     "text": "Thinks sides grow in the same ratio as the angles, so double the angle means double the side, instead of only longer or shorter"
+    },
+    {
+     "code": "GEO-TRI9-REL-THIRD",
+     "short": "STEP",
+     "text": "Compares only the angles that are given and forgets to find the third angle, instead of using 180° first"
+    },
+    {
+     "code": "GEO-TRI9-REL-NOLINK",
+     "short": "CON",
+     "text": "Thinks sides cannot be compared from angles, or angles from sides, without measuring them, instead of using the rule"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In ΔABC, AB = 5 cm, BC = 8 cm and CA = 6 cm. Which angle is the largest?",
+     "hint": "Find the angle opposite the longest side.",
+     "check": "max({\"C\": 5, \"A\": 8, \"B\": 6}.items(), key=lambda p: p[1])[0] == \"A\"",
+     "opts": [
+      [
+       "It cannot be said, as no angle is given",
+       "GEO-TRI9-REL-NOLINK"
+      ],
+      [
+       "∠B, as it is at one end of BC",
+       "GEO-TRI9-REL-NEXT"
+      ],
+      [
+       "∠A, as it is opposite BC",
+       null
+      ],
+      [
+       "∠C, as it is opposite the shortest side",
+       "GEO-TRI9-REL-REVERSE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In ΔPQR, ∠P = 50°, ∠Q = 70° and ∠R = 60°. Which side is the longest?",
+     "hint": "Which side does not touch the largest angle?",
+     "check": "50 + 70 + 60 == 180 and max(50, 70, 60) == 70",
+     "opts": [
+      [
+       "PR, as it is opposite 70°",
+       null
+      ],
+      [
+       "QR, as it is opposite 50°",
+       "GEO-TRI9-REL-REVERSE"
+      ],
+      [
+       "PQ, as it is an arm of the 70° angle",
+       "GEO-TRI9-REL-NEXT"
+      ],
+      [
+       "It cannot be said, as no side is given",
+       "GEO-TRI9-REL-NOLINK"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which side of a right triangle is the longest, and why?",
+     "hint": "The other two angles are each less than 90°.",
+     "opts": [
+      [
+       "The hypotenuse, as it is opposite the largest angle",
+       null
+      ],
+      [
+       "A side next to the right angle, as it touches the largest angle",
+       "GEO-TRI9-REL-NEXT"
+      ],
+      [
+       "The side opposite the smallest angle",
+       "GEO-TRI9-REL-REVERSE"
+      ],
+      [
+       "It can be any side, as angles do not decide this",
+       "GEO-TRI9-REL-NOLINK"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In ΔABC, AB = 7 cm, BC = 4 cm and CA = 9 cm. Which list has the angles from smallest to largest?",
+     "hint": "Write the opposite angle beside each side.",
+     "check": "[a for s, a in ((4, \"A\"), (7, \"C\"), (9, \"B\"))] == [\"A\", \"C\", \"B\"] and 4 < 7 < 9 and 4 + 7 > 9",
+     "opts": [
+      [
+       "∠B, ∠A, ∠C, as AB starts at A, BC at B and CA at C",
+       "GEO-TRI9-REL-NEXT"
+      ],
+      [
+       "∠A, ∠C, ∠B",
+       null
+      ],
+      [
+       "It cannot be made without measuring the angles",
+       "GEO-TRI9-REL-NOLINK"
+      ],
+      [
+       "∠B, ∠C, ∠A",
+       "GEO-TRI9-REL-REVERSE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In ΔABC, AC is longer than AB. Which statement is true?",
+     "hint": "Which angles are opposite AC and AB?",
+     "opts": [
+      [
+       "Nothing can be said about ∠B and ∠C",
+       "GEO-TRI9-REL-NOLINK"
+      ],
+      [
+       "∠B is larger than ∠C",
+       null
+      ],
+      [
+       "∠B is smaller than ∠C",
+       "GEO-TRI9-REL-REVERSE"
+      ],
+      [
+       "∠A is the largest, as AC and AB both start at A",
+       "GEO-TRI9-REL-NEXT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In ΔABC, ∠A = 40° and ∠B = 60°. Which side is the longest?",
+     "hint": "There is one more angle to find.",
+     "check": "180 - 40 - 60 == 80 and 80 > 60 > 40",
+     "opts": [
+      [
+       "BC, as it is opposite the smallest angle",
+       "GEO-TRI9-REL-REVERSE"
+      ],
+      [
+       "It cannot be said, as no lengths are given",
+       "GEO-TRI9-REL-NOLINK"
+      ],
+      [
+       "AC, as 60° is the larger of the two angles",
+       "GEO-TRI9-REL-THIRD"
+      ],
+      [
+       "AB, as it is opposite the largest angle",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In ΔABC, AB = AC = 8 cm and BC = 5 cm. Which statement about the angles is true?",
+     "hint": "Which angle is opposite the shortest side?",
+     "check": "(64 + 64 - 25)/(2*64) > (5/2)/8",
+     "opts": [
+      [
+       "∠A is larger than each of ∠B and ∠C, as it is opposite the shortest side",
+       "GEO-TRI9-REL-REVERSE"
+      ],
+      [
+       "∠A is smaller than each of ∠B and ∠C, as BC is the shortest side",
+       null
+      ],
+      [
+       "∠A is the largest, as it lies between the two longer sides",
+       "GEO-TRI9-REL-NEXT"
+      ],
+      [
+       "∠A is exactly 5/8 of ∠B, as the sides are 5 cm and 8 cm",
+       "GEO-TRI9-REL-PROP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In ΔABC, side AB is made longer up to P and side AC up to Q. ∠PBC = 110° and ∠QCB = 130°. Which is longer, AB or AC?",
+     "hint": "Find ∠ABC and ∠ACB first.",
+     "check": "180 - 110 == 70 and 180 - 130 == 50 and 70 > 50",
+     "opts": [
+      [
+       "AB, as it is opposite the smaller angle, 50°",
+       "GEO-TRI9-REL-REVERSE"
+      ],
+      [
+       "AB, as it is an arm of the larger angle, 70°",
+       "GEO-TRI9-REL-NEXT"
+      ],
+      [
+       "It cannot be said, as only angles are given",
+       "GEO-TRI9-REL-NOLINK"
+      ],
+      [
+       "AC, as it is opposite the larger angle, 70°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The angles A, B and C of a triangle are in the ratio 2 : 3 : 4. What can be said about its sides?",
+     "hint": "Find the angles. Then look at the opposite sides.",
+     "check": "2*20 + 3*20 + 4*20 == 180 and 40 < 60 < 80",
+     "opts": [
+      [
+       "BC is the shortest and AB is the longest",
+       null
+      ],
+      [
+       "Nothing can be said until one side is measured",
+       "GEO-TRI9-REL-NOLINK"
+      ],
+      [
+       "BC is the longest and AB is the shortest",
+       "GEO-TRI9-REL-REVERSE"
+      ],
+      [
+       "BC, CA and AB are also in the ratio 2 : 3 : 4",
+       "GEO-TRI9-REL-PROP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "D is a point on side BC of ΔABC, and AD = AC. ∠C = 70° and ∠B = 40°. Which is the longest side of ΔABD?",
+     "hint": "Find ∠ADC, and then ∠ADB.",
+     "check": "180 - 70 == 110 and 180 - 110 - 40 == 30 and 110 > 40 > 30",
+     "opts": [
+      [
+       "It cannot be said, as no side is measured",
+       "GEO-TRI9-REL-NOLINK"
+      ],
+      [
+       "BD, as it is opposite ∠BAD = 30°",
+       "GEO-TRI9-REL-REVERSE"
+      ],
+      [
+       "AB, as it is opposite ∠ADB = 110°",
+       null
+      ],
+      [
+       "AD, as it is an arm of ∠ADB = 110°",
+       "GEO-TRI9-REL-NEXT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A triangle has angles of 45°, 45° and 90°. Each side opposite a 45° angle is 6 cm. Arun says the side opposite 90° is 12 cm. What is the best reply?",
+     "hint": "Use the right angle to find the third side, or add the two 6 cm sides.",
+     "check": "6 < sqrt(6**2 + 6**2) < 12 and 6 + 6 == 12",
+     "opts": [
+      [
+       "He is wrong: angles cannot tell us if it is longer than 6 cm",
+       "GEO-TRI9-REL-NOLINK"
+      ],
+      [
+       "He is wrong: the larger angle has a shorter side, less than 6 cm",
+       "GEO-TRI9-REL-REVERSE"
+      ],
+      [
+       "He is right: 90° is double 45°, so the side is double 6 cm",
+       "GEO-TRI9-REL-PROP"
+      ],
+      [
+       "He is wrong: it is longer than 6 cm, but less than 12 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In quadrilateral ABCD, AB = 3 cm, BC = 7 cm, CD = 9 cm and DA = 6 cm. The diagonal AC is drawn. What does this show about ∠A and ∠C of ABCD?",
+     "hint": "In each triangle, compare the two parts of ∠A and ∠C.",
+     "check": "7 > 3 and 9 > 6",
+     "opts": [
+      [
+       "∠C is larger, as shorter sides are opposite larger angles",
+       "GEO-TRI9-REL-REVERSE"
+      ],
+      [
+       "∠A is larger, as BC > AB and CD > DA",
+       null
+      ],
+      [
+       "Nothing, as the length of AC is not given",
+       "GEO-TRI9-REL-NOLINK"
+      ],
+      [
+       "∠A is exactly 3 times ∠C, as CD is 3 times AB",
+       "GEO-TRI9-REL-PROP"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.8",
+   "seq": 8,
+   "facts_from": "pp. 171-173",
+   "name": "Triangle inequality",
+   "mistakes": [
+    {
+     "code": "GEO-TRI9-SUM-EQUAL",
+     "short": "CON",
+     "text": "Allows the sum of two sides to be equal to the third side, instead of asking for a sum that is greater"
+    },
+    {
+     "code": "GEO-TRI9-SUM-ONEPAIR",
+     "short": "STEP",
+     "text": "Checks only one pair that works, such as the two given sides or a pair with the longest side, instead of making sure that the two shorter sides beat the longest"
+    },
+    {
+     "code": "GEO-TRI9-SUM-ANY",
+     "short": "CON",
+     "text": "Thinks there is no rule and any three lengths can be joined to make a triangle, instead of testing them"
+    },
+    {
+     "code": "GEO-TRI9-SUM-LONG",
+     "short": "CON",
+     "text": "Thinks the third side has to be the longest one, instead of any length between the difference and the sum of the other two"
+    },
+    {
+     "code": "GEO-TRI9-SUM-RIGHT",
+     "short": "CON",
+     "text": "Uses the rule for right triangles (the squares of two sides add up to the square of the third) as if it were needed in every triangle"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is true for the sides of every triangle?",
+     "hint": "Think of walking from one corner to another in two ways.",
+     "opts": [
+      [
+       "The squares of two sides add up to the square of the third side",
+       "GEO-TRI9-SUM-RIGHT"
+      ],
+      [
+       "The sum of one pair of sides is greater, and other pairs need not be",
+       "GEO-TRI9-SUM-ONEPAIR"
+      ],
+      [
+       "The sum of any two sides is greater than the third side",
+       null
+      ],
+      [
+       "The sum of any two sides is equal to or greater than the third side",
+       "GEO-TRI9-SUM-EQUAL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Can a triangle have sides of 2 cm, 5 cm and 9 cm?",
+     "hint": "Add the two shorter sides.",
+     "check": "2 + 5 < 9",
+     "opts": [
+      [
+       "Yes, as 5 + 9 is more than 2",
+       "GEO-TRI9-SUM-ONEPAIR"
+      ],
+      [
+       "No, as 2 + 5 is less than 9",
+       null
+      ],
+      [
+       "Yes, as any three lengths can be joined",
+       "GEO-TRI9-SUM-ANY"
+      ],
+      [
+       "Yes, as the third side, 9 cm, is the longest",
+       "GEO-TRI9-SUM-LONG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Can a triangle have sides of 3 cm, 4 cm and 7 cm?",
+     "hint": "What happens if you lay the 3 cm and 4 cm sticks along the 7 cm stick?",
+     "check": "3 + 4 == 7",
+     "opts": [
+      [
+       "No, as 3 + 4 is not greater than 7",
+       null
+      ],
+      [
+       "No, as 9 + 16 is not equal to 49",
+       "GEO-TRI9-SUM-RIGHT"
+      ],
+      [
+       "Yes, as 4 + 7 is greater than 3",
+       "GEO-TRI9-SUM-ONEPAIR"
+      ],
+      [
+       "Yes, as 3 + 4 is equal to 7",
+       "GEO-TRI9-SUM-EQUAL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A, B and C are the corners of a triangular park. Ravi walks from B to C along the edge BC. Salma walks from B to A and then from A to C along the edges. Whose walk is longer?",
+     "hint": "Compare BA + AC with BC.",
+     "opts": [
+      [
+       "Salma's walk is longer or just as long, depending on the park",
+       "GEO-TRI9-SUM-EQUAL"
+      ],
+      [
+       "Salma's walk is always longer, whatever the park's shape",
+       null
+      ],
+      [
+       "Either can be longer, as there is no rule for the sides",
+       "GEO-TRI9-SUM-ANY"
+      ],
+      [
+       "Salma's walk is longer only if BC is the shortest edge",
+       "GEO-TRI9-SUM-ONEPAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Two sides of a triangle are 5 cm and 9 cm. What can the third side be?",
+     "hint": "Think of the smallest it can be as well as the greatest.",
+     "check": "[n/2 for n in range(1, 40) if n/2 + 5 > 9 and 5 + 9 > n/2 and n/2 + 9 > 5] == [n/2 for n in range(1, 40) if 4 < n/2 < 14]",
+     "opts": [
+      [
+       "More than 4 cm and less than 14 cm",
+       null
+      ],
+      [
+       "From 4 cm to 14 cm, both 4 and 14 included",
+       "GEO-TRI9-SUM-EQUAL"
+      ],
+      [
+       "More than 9 cm and less than 14 cm",
+       "GEO-TRI9-SUM-LONG"
+      ],
+      [
+       "Any length less than 14 cm",
+       "GEO-TRI9-SUM-ONEPAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Two sides of a triangle are 5 cm and 8 cm. The third side is a whole number of centimetres. How many different lengths can it have?",
+     "hint": "List them from the smallest to the greatest.",
+     "check": "len([n for n in range(1, 30) if n + 5 > 8 and n + 8 > 5 and 5 + 8 > n]) == 9",
+     "opts": [
+      [
+       "11",
+       "GEO-TRI9-SUM-EQUAL"
+      ],
+      [
+       "12",
+       "GEO-TRI9-SUM-ONEPAIR"
+      ],
+      [
+       "9",
+       null
+      ],
+      [
+       "4",
+       "GEO-TRI9-SUM-LONG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Two sides of an isosceles triangle are 4 cm and 9 cm. What is its perimeter?",
+     "hint": "The third side is 4 cm or 9 cm. Test both.",
+     "check": "4 + 4 < 9 and 4 + 9 > 9 and 4 + 9 + 9 == 22",
+     "opts": [
+      [
+       "17 cm or 22 cm, as the third side can be either",
+       "GEO-TRI9-SUM-ANY"
+      ],
+      [
+       "Neither 17 cm nor 22 cm, as the squares do not add up",
+       "GEO-TRI9-SUM-RIGHT"
+      ],
+      [
+       "17 cm only, as 4 + 9 is greater than 4",
+       "GEO-TRI9-SUM-ONEPAIR"
+      ],
+      [
+       "22 cm only, as 4 + 4 is less than 9",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "You have four sticks of 2 cm, 4 cm, 6 cm and 9 cm. How many different triangles can you make with three sticks at a time?",
+     "hint": "There are four ways to choose three sticks. Test each one.",
+     "check": "[2 + 4 > 6, 2 + 4 > 9, 2 + 6 > 9, 4 + 6 > 9] == [False, False, False, True]",
+     "opts": [
+      [
+       "1, as only 4, 6, 9 passes the test",
+       null
+      ],
+      [
+       "2, as 2, 4, 6 works as well as 4, 6, 9",
+       "GEO-TRI9-SUM-EQUAL"
+      ],
+      [
+       "4, as any three sticks can be joined",
+       "GEO-TRI9-SUM-ANY"
+      ],
+      [
+       "0, as no three sticks give a right angle",
+       "GEO-TRI9-SUM-RIGHT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Village A is 12 km from village B, and B is 7 km from village C. The three villages are the corners of a triangle with straight sides. Which can be the distance from A to C?",
+     "hint": "It lies between the difference and the sum of 12 and 7.",
+     "check": "12 - 7 < 15 < 12 + 7 and 3 + 7 < 12",
+     "opts": [
+      [
+       "19 km, as 12 + 7 = 19",
+       "GEO-TRI9-SUM-EQUAL"
+      ],
+      [
+       "5 km, as 12 − 7 = 5",
+       "GEO-TRI9-SUM-EQUAL"
+      ],
+      [
+       "15 km, as it is between 5 and 19",
+       null
+      ],
+      [
+       "3 km, as 12 + 7 is more than 3",
+       "GEO-TRI9-SUM-ONEPAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Sunil says, \"I can bend a 20 cm wire into a triangle with one side of 11 cm.\" What is the best reply?",
+     "hint": "How much wire is left for the other two sides?",
+     "check": "20 - 11 == 9 and 9 < 11 and 20 - 10 == 10",
+     "opts": [
+      [
+       "He is wrong: but a side of exactly 10 cm would work",
+       "GEO-TRI9-SUM-EQUAL"
+      ],
+      [
+       "He is right: 11 cm and one more side are longer than the third",
+       "GEO-TRI9-SUM-ONEPAIR"
+      ],
+      [
+       "He is wrong: the other two sides add up to only 9 cm",
+       null
+      ],
+      [
+       "He is right: a wire can be bent into sides of any length",
+       "GEO-TRI9-SUM-ANY"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "D is a point on side BC of ΔABC. AB = 7 cm, BC = 8 cm and CA = 9 cm. AB + BD > AD and AC + CD > AD. What do you get by adding these two?",
+     "hint": "BD + CD = BC, and there are two ADs on the other side.",
+     "check": "(7 + 8 + 9)/2 == 12",
+     "opts": [
+      [
+       "AD is less than 12 cm or exactly 12 cm",
+       "GEO-TRI9-SUM-EQUAL"
+      ],
+      [
+       "Nothing, as AD can have any length",
+       "GEO-TRI9-SUM-ANY"
+      ],
+      [
+       "AD is more than 9 cm, as it must be the longest",
+       "GEO-TRI9-SUM-LONG"
+      ],
+      [
+       "AD is less than 12 cm, which is half of 24 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The sides of a triangle are x cm, x + 2 cm and 10 cm, and x is a whole number. What is the smallest x can be?",
+     "hint": "When x is small, which side is the longest?",
+     "check": "min(x for x in range(1, 30) if x + x + 2 > 10 and x + 10 > x + 2 and x + 2 + 10 > x) == 5",
+     "opts": [
+      [
+       "5",
+       null
+      ],
+      [
+       "4",
+       "GEO-TRI9-SUM-EQUAL"
+      ],
+      [
+       "1",
+       "GEO-TRI9-SUM-ONEPAIR"
+      ],
+      [
+       "6",
+       "GEO-TRI9-SUM-RIGHT"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1003 @@
+{
+ "class": 9,
+ "subject": "Mathematics",
+ "chapter_no": 13,
+ "chapter_name": "Geometrical Constructions",
+ "source": "SCERT Telangana, Mathematics Class IX, English medium, 2025-26 edition, Chapter 13 Geometrical Constructions, pp. 286-291 (sections 13.3.2 to 13.3.4, Examples 5 to 8, Exercise 13.2 and the summary)",
+ "block": "B - triangle from difference, triangle from perimeter, circle segment",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "13.4",
+   "seq": 4,
+   "facts_from": "pp. 286-287, 290",
+   "name": "Triangle given base, a base angle and difference of the other two sides",
+   "mistakes": [
+    {
+     "code": "GEO-CONS9-DIFF-PLACE",
+     "short": "STEP",
+     "text": "Marks D in the wrong place although it is clear which side is longer: on the base BC, or on the wrong side of B, instead of on ray BX when AB is longer and on XB made longer beyond B when AC is longer"
+    },
+    {
+     "code": "GEO-CONS9-DIFF-LENGTH",
+     "short": "CON",
+     "text": "Uses a wrong length: cuts off the base, or the base with the difference added or taken away, as BD, or takes the difference or the base as one of the two sides, instead of BD = the difference"
+    },
+    {
+     "code": "GEO-CONS9-DIFF-PBIS",
+     "short": "STEP",
+     "text": "Bisects the wrong thing, such as BC, BD or an angle, instead of drawing the perpendicular bisector of CD"
+    },
+    {
+     "code": "GEO-CONS9-DIFF-LONGER",
+     "short": "NOT",
+     "text": "Reads the difference the wrong way round: takes AC as the longer side when AB - AC is given, or AB when AC - AB is given"
+    },
+    {
+     "code": "GEO-CONS9-DIFF-INEQ",
+     "short": "CON",
+     "text": "Thinks any difference will do, even one equal to or more than the base, instead of the difference being less than the base"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "You want to construct triangle ABC with BC = 4.2 cm, angle B = 30° and AB - AC = 1.6 cm. D is marked on ray BX, where angle CBX = 30°. How long is BD?",
+     "hint": "BD stands for how much AB is longer than AC.",
+     "check": "[isclose(x - sqrt(x**2 + 4.2**2 - x*4.2*sqrt(3)), 1.6) for x in [(4.2**2 - 1.6**2)/(4.2*sqrt(3) - 2*1.6)]] == [True]",
+     "opts": [
+      [
+       "4.2 cm",
+       "GEO-CONS9-DIFF-LENGTH"
+      ],
+      [
+       "5.8 cm",
+       "GEO-CONS9-DIFF-LENGTH"
+      ],
+      [
+       "2.6 cm",
+       "GEO-CONS9-DIFF-LENGTH"
+      ],
+      [
+       "1.6 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In a triangle ABC, AB - AC = 2 cm. What does this tell you?",
+     "hint": "Which side do you take away from which?",
+     "opts": [
+      [
+       "AB is 2 cm longer than AC",
+       null
+      ],
+      [
+       "AC is 2 cm longer than AB",
+       "GEO-CONS9-DIFF-LONGER"
+      ],
+      [
+       "AC is 2 cm long",
+       "GEO-CONS9-DIFF-LENGTH"
+      ],
+      [
+       "AB is 2 cm long",
+       "GEO-CONS9-DIFF-LENGTH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In triangle ABC, AC is 1.8 cm longer than AB. BC is drawn, and ray BX is drawn for angle B. Where should D be marked, with BD = 1.8 cm?",
+     "hint": "AD must be equal to AC, and AC is longer than AB.",
+     "opts": [
+      [
+       "On XB made longer beyond B",
+       null
+      ],
+      [
+       "On BC made longer beyond C",
+       "GEO-CONS9-DIFF-PLACE"
+      ],
+      [
+       "On ray BX, above B",
+       "GEO-CONS9-DIFF-PLACE"
+      ],
+      [
+       "On BC, between B and C",
+       "GEO-CONS9-DIFF-PLACE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "AB is longer than AC. BC, angle B and the point D with BD = AB - AC are drawn, and C is joined to D. How is A found on ray BX?",
+     "hint": "A must be equally far from C and D.",
+     "opts": [
+      [
+       "Draw the perpendicular bisector of BC",
+       "GEO-CONS9-DIFF-PBIS"
+      ],
+      [
+       "Draw the perpendicular bisector of BD",
+       "GEO-CONS9-DIFF-PBIS"
+      ],
+      [
+       "Draw the perpendicular bisector of CD",
+       null
+      ],
+      [
+       "Draw the bisector of angle BCD",
+       "GEO-CONS9-DIFF-PBIS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In triangle ABC, BC = 5 cm. Which of these can be the difference between AB and AC?",
+     "hint": "The difference of two sides compared with the third side.",
+     "check": "[d for d in (3, 5, 6, 8) if d < 5] == [3]",
+     "opts": [
+      [
+       "5 cm",
+       "GEO-CONS9-DIFF-INEQ"
+      ],
+      [
+       "3 cm",
+       null
+      ],
+      [
+       "6 cm",
+       "GEO-CONS9-DIFF-INEQ"
+      ],
+      [
+       "8 cm",
+       "GEO-CONS9-DIFF-INEQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Triangle ABC is constructed with BC = 4.2 cm and AB - AC = 1.6 cm. In the finished triangle AC = 3.5 cm. How long is AB?",
+     "hint": "AB is the longer side here.",
+     "check": "isclose(3.5 + 1.6, 5.1)",
+     "opts": [
+      [
+       "5.1 cm",
+       null
+      ],
+      [
+       "1.9 cm",
+       "GEO-CONS9-DIFF-LONGER"
+      ],
+      [
+       "1.6 cm",
+       "GEO-CONS9-DIFF-LENGTH"
+      ],
+      [
+       "5.8 cm",
+       "GEO-CONS9-DIFF-LENGTH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Mohan wants triangle ABC with BC = 6 cm, angle B = 45° and AB - AC = 2 cm. He knows AB is longer, but he marks D on XB made longer beyond B, with BD = 2 cm. He finishes the other steps correctly. What does he get?",
+     "hint": "In his figure AD = AB + 2 cm, and AD = AC.",
+     "opts": [
+      [
+       "A triangle in which AB is 2 cm long",
+       "GEO-CONS9-DIFF-LENGTH"
+      ],
+      [
+       "A triangle in which AC is 2 cm longer than AB",
+       null
+      ],
+      [
+       "The triangle he wanted, as D can be on either side of B",
+       "GEO-CONS9-DIFF-PLACE"
+      ],
+      [
+       "A triangle in which AC is 2 cm long",
+       "GEO-CONS9-DIFF-LENGTH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Can you construct triangle ABC with BC = 4 cm, angle B = 60° and AB - AC = 6 cm?",
+     "hint": "Compare the difference of two sides with the third side.",
+     "check": "not (6 < 4)",
+     "opts": [
+      [
+       "Yes, by cutting off BD = 4 + 6 = 10 cm",
+       "GEO-CONS9-DIFF-LENGTH"
+      ],
+      [
+       "Yes, if D is marked on the other side of B",
+       "GEO-CONS9-DIFF-PLACE"
+      ],
+      [
+       "Yes, as the difference can be of any length",
+       "GEO-CONS9-DIFF-INEQ"
+      ],
+      [
+       "No, as the difference must be less than BC",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "You want to construct triangle PQR with QR = 8 cm, angle Q = 60° and PQ - PR = 2 cm. Ray QX is drawn with angle RQX = 60°. Where is the point S to be marked, so that P is on the perpendicular bisector of RS?",
+     "hint": "PQ is longer, so S lies between Q and P.",
+     "check": "15 - sqrt(15**2 + 8**2 - 8*15) == 2",
+     "opts": [
+      [
+       "On ray QX, 6 cm from Q",
+       "GEO-CONS9-DIFF-LENGTH"
+      ],
+      [
+       "On QR, 2 cm from Q",
+       "GEO-CONS9-DIFF-PLACE"
+      ],
+      [
+       "On ray QX, 2 cm from Q",
+       null
+      ],
+      [
+       "On ray QX, 8 cm from Q",
+       "GEO-CONS9-DIFF-LENGTH"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In triangle ABC, BC = 12 cm, angle B = 90° and AC - AB = 8 cm. What are AB and AC?",
+     "hint": "Call AB x. Then AC is x + 8, and it is the hypotenuse.",
+     "check": "[(x, x + 8) for x in range(1, 60) if x**2 + 12**2 == (x + 8)**2] == [(5, 13)]",
+     "opts": [
+      [
+       "AB = 12 cm, AC = 20 cm",
+       "GEO-CONS9-DIFF-LENGTH"
+      ],
+      [
+       "AB = 13 cm, AC = 5 cm",
+       "GEO-CONS9-DIFF-LONGER"
+      ],
+      [
+       "AB = 5 cm, AC = 13 cm",
+       null
+      ],
+      [
+       "AB = 8 cm, AC = √208 cm",
+       "GEO-CONS9-DIFF-LENGTH"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Rani wants triangle ABC with BC = 6 cm, angle B = 45° and AB - AC = 2 cm. She marks D on ray BX with BD = 2 cm. Then she draws the perpendicular bisector of BC, and it meets BX at A. What is the best reply to her?",
+     "hint": "Compare AB and AC in her triangle.",
+     "check": "sqrt(3**2 + 3**2) - sqrt((6 - 3)**2 + 3**2) == 0",
+     "opts": [
+      [
+       "Her triangle is right, as A must be equally far from B and C",
+       "GEO-CONS9-DIFF-PBIS"
+      ],
+      [
+       "Her triangle is wrong, as it has AB = AC",
+       null
+      ],
+      [
+       "Her triangle is wrong, as AC is the longer side and D must be beyond B",
+       "GEO-CONS9-DIFF-LONGER"
+      ],
+      [
+       "Her triangle is wrong, as BD should be 6 + 2 = 8 cm",
+       "GEO-CONS9-DIFF-LENGTH"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In triangle ABC, BC = 7 cm. Both AB + AC and AB - AC are whole numbers of centimetres. What is the smallest sum and the greatest difference possible?",
+     "hint": "Compare each of them with BC.",
+     "check": "(min(s for s in range(1, 30) if s > 7), max(d for d in range(1, 30) if d < 7)) == (8, 6)",
+     "opts": [
+      [
+       "Sum 8 cm, difference 8 cm",
+       "GEO-CONS9-DIFF-INEQ"
+      ],
+      [
+       "Sum 8 cm, difference 7 cm",
+       "GEO-CONS9-DIFF-INEQ"
+      ],
+      [
+       "Sum 8 cm, difference 6 cm",
+       null
+      ],
+      [
+       "Sum 8 cm, and no limit for the difference",
+       "GEO-CONS9-DIFF-INEQ"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "13.5",
+   "seq": 5,
+   "facts_from": "pp. 288-289, 290",
+   "name": "Triangle given perimeter and two base angles",
+   "mistakes": [
+    {
+     "code": "GEO-CONS9-PERI-NOHALF",
+     "short": "STEP",
+     "text": "Forgets that the base angles are halved at X and Y: uses the full angles there, or takes the half angles for the angles of the triangle, instead of angle AXY = half of B and angle AYX = half of C"
+    },
+    {
+     "code": "GEO-CONS9-PERI-PBIS",
+     "short": "STEP",
+     "text": "Uses a wrong bisector to find B or C: the one of XY, the one belonging to the other point, or the bisector of an angle, instead of the perpendicular bisector of AX for B and of AY for C"
+    },
+    {
+     "code": "GEO-CONS9-PERI-PART",
+     "short": "CON",
+     "text": "Takes XY as only a part of the perimeter, such as the base BC or two of the sides, instead of the whole perimeter AB + BC + CA"
+    },
+    {
+     "code": "GEO-CONS9-PERI-PAIR",
+     "short": "CON",
+     "text": "Uses wrong equal lengths, such as XB = BC or CY = BC, instead of XB = AB and CY = AC"
+    },
+    {
+     "code": "GEO-CONS9-PERI-ANGSUM",
+     "short": "CE",
+     "text": "Goes wrong with the angle sum of a triangle: allows base angles that add up to 180° or more, or stops at a wrong angle after adding or subtracting"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "To construct triangle ABC from its perimeter and the angles B and C, a line segment XY is drawn first. What is the length of XY?",
+     "hint": "The whole triangle is \"opened out\" on this line.",
+     "opts": [
+      [
+       "BC only",
+       "GEO-CONS9-PERI-PART"
+      ],
+      [
+       "AB + CA only",
+       "GEO-CONS9-PERI-PART"
+      ],
+      [
+       "AB + BC only",
+       "GEO-CONS9-PERI-PART"
+      ],
+      [
+       "AB + BC + CA",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Triangle ABC has angle B = 60°, angle C = 45° and perimeter 11 cm. XY = 11 cm is drawn, and A is found by bisecting angles made at X and Y. What are the angles AXY and AYX?",
+     "hint": "What is done to the angles at X and Y before A is found?",
+     "check": "60/2 == 30 and 45/2 == 22.5",
+     "opts": [
+      [
+       "30° and 22.5°",
+       null
+      ],
+      [
+       "60° and 45°",
+       "GEO-CONS9-PERI-NOHALF"
+      ],
+      [
+       "30° and 45°",
+       "GEO-CONS9-PERI-NOHALF"
+      ],
+      [
+       "60° and 22.5°",
+       "GEO-CONS9-PERI-NOHALF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "XY is the perimeter of triangle ABC, and the point A has been found. B is next to X on XY. Which line meets XY at B?",
+     "hint": "B must be equally far from A and X.",
+     "opts": [
+      [
+       "The perpendicular bisector of AX",
+       null
+      ],
+      [
+       "The perpendicular bisector of AY",
+       "GEO-CONS9-PERI-PBIS"
+      ],
+      [
+       "The bisector of angle XAY",
+       "GEO-CONS9-PERI-PBIS"
+      ],
+      [
+       "The perpendicular bisector of XY",
+       "GEO-CONS9-PERI-PBIS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In constructing triangle ABC, XY = 12 cm is the perimeter. B and C are found on XY with XB = 4 cm and CY = 5 cm. How long is BC?",
+     "hint": "XY is made of three parts.",
+     "check": "12 - 4 - 5 == 3",
+     "opts": [
+      [
+       "4 cm",
+       "GEO-CONS9-PERI-PAIR"
+      ],
+      [
+       "3 cm",
+       null
+      ],
+      [
+       "5 cm",
+       "GEO-CONS9-PERI-PAIR"
+      ],
+      [
+       "12 cm",
+       "GEO-CONS9-PERI-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "XY is the perimeter of triangle ABC, and B lies on XY next to X. Why is XB = AB?",
+     "hint": "Which line was drawn to find B?",
+     "opts": [
+      [
+       "Angle AXB is equal to angle ABC",
+       "GEO-CONS9-PERI-NOHALF"
+      ],
+      [
+       "B is on the perpendicular bisector of XY",
+       "GEO-CONS9-PERI-PBIS"
+      ],
+      [
+       "B is on the perpendicular bisector of AX",
+       null
+      ],
+      [
+       "XB and AB are both equal to BC",
+       "GEO-CONS9-PERI-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which pair of base angles can be used to construct a triangle of perimeter 10 cm?",
+     "hint": "The third angle needs some room too.",
+     "check": "[p for p in ((70, 80), (90, 90), (100, 80), (120, 70)) if sum(p) < 180] == [(70, 80)]",
+     "opts": [
+      [
+       "90° and 90°",
+       "GEO-CONS9-PERI-ANGSUM"
+      ],
+      [
+       "100° and 80°",
+       "GEO-CONS9-PERI-ANGSUM"
+      ],
+      [
+       "120° and 70°",
+       "GEO-CONS9-PERI-ANGSUM"
+      ],
+      [
+       "70° and 80°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "XY is the perimeter of triangle ABC, and B lies on XY with XB = AB. Angle AXB = 35°. Find angle ABC.",
+     "hint": "Angle ABC is an exterior angle of triangle AXB.",
+     "check": "180 - (180 - 2*35) == 70",
+     "opts": [
+      [
+       "70°",
+       null
+      ],
+      [
+       "35°",
+       "GEO-CONS9-PERI-NOHALF"
+      ],
+      [
+       "110°",
+       "GEO-CONS9-PERI-ANGSUM"
+      ],
+      [
+       "145°",
+       "GEO-CONS9-PERI-ANGSUM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "To construct triangle ABC from its perimeter, XY is drawn, and A is found with angle AXY = 25° and angle AYX = 40°. B is next to X, and C is next to Y. What are the angles A, B and C of the triangle?",
+     "hint": "Angles B and C are found first.",
+     "check": "2*25 == 50 and 2*40 == 80 and 180 - 50 - 80 == 50",
+     "opts": [
+      [
+       "A = 147.5°, B = 12.5°, C = 20°",
+       "GEO-CONS9-PERI-NOHALF"
+      ],
+      [
+       "A = 50°, B = 50°, C = 80°",
+       null
+      ],
+      [
+       "A = 115°, B = 50°, C = 80°",
+       "GEO-CONS9-PERI-ANGSUM"
+      ],
+      [
+       "A = 115°, B = 25°, C = 40°",
+       "GEO-CONS9-PERI-NOHALF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Salma wants triangle ABC with perimeter 11 cm, angle B = 60° and angle C = 45°. She draws BC = 11 cm and makes angles of 60° and 45° at B and C. What is the best reply?",
+     "hint": "What does the 11 cm stand for?",
+     "opts": [
+      [
+       "She is wrong, as 60° and 45° do not add up to 180°",
+       "GEO-CONS9-PERI-ANGSUM"
+      ],
+      [
+       "She is wrong, as her triangle has a perimeter of more than 11 cm",
+       null
+      ],
+      [
+       "She is wrong, but with 30° and 22.5° at B and C it would be right",
+       "GEO-CONS9-PERI-NOHALF"
+      ],
+      [
+       "She is right, as BC is 11 cm and the angles are as given",
+       "GEO-CONS9-PERI-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Triangle ABC has angle B = 70° and angle C = 60°. In constructing it from its perimeter XY, what is the size of angle XAY, where A is the point found first?",
+     "hint": "Look at triangle AXY.",
+     "check": "180 - 70/2 - 60/2 == 115",
+     "opts": [
+      [
+       "50°",
+       "GEO-CONS9-PERI-NOHALF"
+      ],
+      [
+       "65°",
+       "GEO-CONS9-PERI-ANGSUM"
+      ],
+      [
+       "130°",
+       "GEO-CONS9-PERI-ANGSUM"
+      ],
+      [
+       "115°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Vikas wants a triangle with a given perimeter and base angles of 40° and 30°. He draws XY equal to the perimeter, but takes angle AXY = 40° and angle AYX = 30° without halving. He finds B and C with the perpendicular bisectors of AX and AY. What is true of his triangle ABC?",
+     "hint": "Angle ABC is an exterior angle of triangle AXB.",
+     "check": "2*40 == 80 and 2*30 == 60 and 80 + 60 < 180",
+     "opts": [
+      [
+       "It is the triangle he wanted, with base angles of 40° and 30°",
+       "GEO-CONS9-PERI-NOHALF"
+      ],
+      [
+       "It cannot be drawn, as its base angles are 140° and 150°",
+       "GEO-CONS9-PERI-ANGSUM"
+      ],
+      [
+       "Its perimeter is right, but its base angles are 80° and 60°",
+       null
+      ],
+      [
+       "Its base BC is equal to XY, so its perimeter is too big",
+       "GEO-CONS9-PERI-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A triangle ABC with angle B = 90° is constructed from its perimeter XY. B and C are found on XY with XB = 3 cm and CY = 5 cm. How long is XY?",
+     "hint": "Which sides of the triangle are equal to XB and CY?",
+     "check": "[3 + b + 5 for b in range(1, 20) if 3**2 + b**2 == 5**2] == [12]",
+     "opts": [
+      [
+       "11 cm",
+       "GEO-CONS9-PERI-PAIR"
+      ],
+      [
+       "12 cm",
+       null
+      ],
+      [
+       "13 cm",
+       "GEO-CONS9-PERI-PAIR"
+      ],
+      [
+       "8 cm",
+       "GEO-CONS9-PERI-PART"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "13.6",
+   "seq": 6,
+   "facts_from": "pp. 289-291",
+   "name": "Circle segment given a chord and an angle",
+   "mistakes": [
+    {
+     "code": "GEO-CONS9-SEGM-SAME",
+     "short": "CON",
+     "text": "Draws the given angle of the segment itself at the ends A and B of the chord, or thinks the angle drawn there is the angle of the segment, instead of finding the base angles of triangle OAB from the angle at the centre"
+    },
+    {
+     "code": "GEO-CONS9-SEGM-CENTRE",
+     "short": "CON",
+     "text": "Takes the angle AOB at the centre as equal to the angle of the segment, or as half of it, instead of double"
+    },
+    {
+     "code": "GEO-CONS9-SEGM-SUB",
+     "short": "STEP",
+     "text": "Goes wrong in the 180° step: subtracts and stops without halving, or subtracts the angle of the segment itself from 180° in place of doubling or halving"
+    },
+    {
+     "code": "GEO-CONS9-SEGM-KIND",
+     "short": "CON",
+     "text": "Mixes up which angle goes with which segment, instead of an acute angle in a major segment, a right angle in a semicircle and an obtuse angle in a minor segment"
+    },
+    {
+     "code": "GEO-CONS9-SEGM-COMPASS",
+     "short": "CON",
+     "text": "Sets the compass wrongly for the circle: puts the point at A, or takes the chord AB (or double of it) as the radius, instead of centre O and radius OA"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A segment on chord AB has to contain an angle of 50°. O is the centre of its circle. Find angle AOB.",
+     "hint": "Compare the angle at the centre with the angle on the circle.",
+     "check": "2*50 == 100",
+     "opts": [
+      [
+       "50°",
+       "GEO-CONS9-SEGM-CENTRE"
+      ],
+      [
+       "100°",
+       null
+      ],
+      [
+       "25°",
+       "GEO-CONS9-SEGM-CENTRE"
+      ],
+      [
+       "130°",
+       "GEO-CONS9-SEGM-SUB"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "On a chord AB = 7 cm, a segment containing an angle of 50° is to be constructed. What angle should be drawn at A and at B to find the centre O?",
+     "hint": "Find angle AOB first. Triangle OAB is isosceles.",
+     "check": "(180 - 2*50)/2 == 40",
+     "opts": [
+      [
+       "50°",
+       "GEO-CONS9-SEGM-SAME"
+      ],
+      [
+       "80°",
+       "GEO-CONS9-SEGM-SUB"
+      ],
+      [
+       "65°",
+       "GEO-CONS9-SEGM-CENTRE"
+      ],
+      [
+       "40°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A segment of a circle contains an angle of 90°. What kind of segment is it?",
+     "hint": "What angle does its chord make at the centre?",
+     "opts": [
+      [
+       "A quarter of a circle",
+       "GEO-CONS9-SEGM-KIND"
+      ],
+      [
+       "A major segment",
+       "GEO-CONS9-SEGM-KIND"
+      ],
+      [
+       "A minor segment",
+       "GEO-CONS9-SEGM-KIND"
+      ],
+      [
+       "A semicircle",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "To construct a segment on chord AB = 7 cm, the point O has been found with OA = OB. How should the circle be drawn?",
+     "hint": "The circle must pass through both A and B.",
+     "opts": [
+      [
+       "Centre O and radius 7 cm",
+       "GEO-CONS9-SEGM-COMPASS"
+      ],
+      [
+       "Centre O and radius OA",
+       null
+      ],
+      [
+       "Centre A and radius OA",
+       "GEO-CONS9-SEGM-COMPASS"
+      ],
+      [
+       "Centre A and radius 7 cm",
+       "GEO-CONS9-SEGM-COMPASS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A segment on a chord AB contains an angle of 60°. What kind of segment is it?",
+     "hint": "Is 60° less than the angle in a semicircle or more?",
+     "opts": [
+      [
+       "A minor segment",
+       "GEO-CONS9-SEGM-KIND"
+      ],
+      [
+       "A semicircle",
+       "GEO-CONS9-SEGM-KIND"
+      ],
+      [
+       "A major segment",
+       null
+      ],
+      [
+       "It can be a major or a minor segment",
+       "GEO-CONS9-SEGM-KIND"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A chord AB of a circle is as long as the radius. What angle does the major segment on AB contain?",
+     "hint": "What kind of triangle is OAB?",
+     "check": "(180/3)/2 == 30",
+     "opts": [
+      [
+       "30°",
+       null
+      ],
+      [
+       "60°",
+       "GEO-CONS9-SEGM-CENTRE"
+      ],
+      [
+       "120°",
+       "GEO-CONS9-SEGM-SUB"
+      ],
+      [
+       "150°",
+       "GEO-CONS9-SEGM-KIND"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "On a chord AB = 5 cm, a segment containing an angle of 90° is constructed. What is the radius of the circle?",
+     "hint": "Where is the centre when the angle is 90°?",
+     "check": "5/2 == 2.5 and 2*90 == 180",
+     "opts": [
+      [
+       "5 cm",
+       "GEO-CONS9-SEGM-COMPASS"
+      ],
+      [
+       "10 cm",
+       "GEO-CONS9-SEGM-COMPASS"
+      ],
+      [
+       "5/√2 cm",
+       "GEO-CONS9-SEGM-CENTRE"
+      ],
+      [
+       "2.5 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "On a chord AB, a segment containing an angle of 120° is constructed. Where is the centre O of the circle?",
+     "hint": "Is this a major or a minor segment?",
+     "opts": [
+      [
+       "At the end A of the chord",
+       "GEO-CONS9-SEGM-COMPASS"
+      ],
+      [
+       "On AB, at its mid-point",
+       "GEO-CONS9-SEGM-KIND"
+      ],
+      [
+       "On the other side of AB from the segment",
+       null
+      ],
+      [
+       "On the same side of AB as the segment",
+       "GEO-CONS9-SEGM-KIND"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "AB = 7 cm. Angles of 30° are drawn at A and B to get O, and the circle with centre O and radius OA is drawn. C is a point on the major arc. Why is angle ACB = 60°?",
+     "hint": "Find angle AOB.",
+     "opts": [
+      [
+       "Angle AOB is 120°, and angle ACB is half of it",
+       null
+      ],
+      [
+       "Angle AOB is 60°, and angle ACB is equal to it",
+       "GEO-CONS9-SEGM-CENTRE"
+      ],
+      [
+       "Angle AOB is 150°, as 180° - 30° = 150°",
+       "GEO-CONS9-SEGM-SUB"
+      ],
+      [
+       "The radius is 7 cm, so triangle ACB is equilateral",
+       "GEO-CONS9-SEGM-COMPASS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "On a chord AB, a segment containing an angle of 110° is to be constructed. What angle should be drawn at A and at B to find the centre O, on the other side of AB?",
+     "hint": "The angle 110° is half of the reflex angle AOB.",
+     "check": "(180 - (360 - 2*110))/2 == 20",
+     "opts": [
+      [
+       "35°",
+       "GEO-CONS9-SEGM-CENTRE"
+      ],
+      [
+       "40°",
+       "GEO-CONS9-SEGM-SUB"
+      ],
+      [
+       "70°",
+       "GEO-CONS9-SEGM-SUB"
+      ],
+      [
+       "20°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Imran wants a segment containing an angle of 40° on a chord AB = 6 cm. He draws angles of 40° at A and B, which meet at O. He draws the circle with centre O and radius OA. What angle does the major segment on AB contain?",
+     "hint": "Find angle AOB in his figure.",
+     "check": "(180 - 2*40)/2 == 50 and 50 != 40",
+     "opts": [
+      [
+       "40°, so his segment is right",
+       "GEO-CONS9-SEGM-SAME"
+      ],
+      [
+       "100°, so his segment is wrong",
+       "GEO-CONS9-SEGM-CENTRE"
+      ],
+      [
+       "50°, so his segment is wrong",
+       null
+      ],
+      [
+       "140°, so his segment is wrong",
+       "GEO-CONS9-SEGM-SUB"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "On the same chord AB, one segment containing an angle of 50° and another containing an angle of 80° are constructed. Which circle has its centre farther from AB?",
+     "hint": "Find the base angles of triangle OAB for each circle.",
+     "check": "(180 - 2*50)/2 == 40 and (180 - 2*80)/2 == 10 and 40 > 10",
+     "opts": [
+      [
+       "The one for 50°, as its base angles are 40° and not 10°",
+       null
+      ],
+      [
+       "Neither, as both circles have a radius equal to AB",
+       "GEO-CONS9-SEGM-COMPASS"
+      ],
+      [
+       "The one for 80°, as its base angles are 80° and not 50°",
+       "GEO-CONS9-SEGM-SAME"
+      ],
+      [
+       "Neither, as each segment is a semicircle with its centre on AB",
+       "GEO-CONS9-SEGM-KIND"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

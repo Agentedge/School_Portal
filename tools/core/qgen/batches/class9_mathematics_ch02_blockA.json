@@ -1,0 +1,1314 @@
+{
+ "class": 9,
+ "subject": "Mathematics",
+ "chapter_no": 2,
+ "chapter_name": "Polynomials and Factorisation",
+ "source": "SCERT Telangana, Mathematics Class IX, English medium, 2025-26 edition, Chapter 2 Polynomials and Factorisation, pp. 27-32 (sections 2.1 to 2.3, the tables on pp. 30-31, Exercise 2.1)",
+ "block": "A - what a polynomial is, its terms, its names by terms and its degree",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "2.1a",
+   "seq": 1,
+   "facts_from": "pp. 27-29, p. 32",
+   "name": "Recognise a polynomial in one variable",
+   "mistakes": [
+    {
+     "code": "ALG-POLY9-ONE-BELOW",
+     "short": "CON",
+     "text": "Does not see that a variable in a denominator has a negative power, and so calls 2x^2 - 3/x + 5 a polynomial, instead of reading 3/x as 3x^(-1)"
+    },
+    {
+     "code": "ALG-POLY9-ONE-ROOTVAR",
+     "short": "CON",
+     "text": "Accepts a root or a fractional power of the variable, like √x = x^(1/2), in a polynomial, instead of asking for the powers 0, 1, 2, 3, ..."
+    },
+    {
+     "code": "ALG-POLY9-ONE-COEFF",
+     "short": "CON",
+     "text": "Thinks that the coefficients must be whole numbers, and so rejects (√2)x^2 or (3/4)x, instead of testing only the powers of the variable"
+    },
+    {
+     "code": "ALG-POLY9-ONE-LETTERS",
+     "short": "CON",
+     "text": "Counts the variables wrongly: counts the terms or repeated letters, takes π or √x for one more variable, or misses a second letter, instead of counting the different letters that stand for variables"
+    },
+    {
+     "code": "ALG-POLY9-ONE-LONELY",
+     "short": "CON",
+     "text": "Thinks that a number alone, a term without the variable or an expression with one term spoils a polynomial, instead of reading 5 as 5x^0"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which powers may the variable have in a polynomial?",
+     "hint": "Think of the terms of x^3 + 4x + 7.",
+     "opts": [
+      [
+       "Only 1, 2, 3 and so on, but never 0",
+       "ALG-POLY9-ONE-LONELY"
+      ],
+      [
+       "Any integer, such as -1 or 2",
+       "ALG-POLY9-ONE-BELOW"
+      ],
+      [
+       "Any positive number, such as 1/2 or 3",
+       "ALG-POLY9-ONE-ROOTVAR"
+      ],
+      [
+       "0, 1, 2, 3 and so on",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is not a polynomial?",
+     "hint": "Look at the powers of x, not at the coefficients.",
+     "opts": [
+      [
+       "(3/4)x - 1",
+       "ALG-POLY9-ONE-COEFF"
+      ],
+      [
+       "5",
+       "ALG-POLY9-ONE-LONELY"
+      ],
+      [
+       "(√2)x^2 + 5x - 1",
+       "ALG-POLY9-ONE-COEFF"
+      ],
+      [
+       "2x^2 - 3/x + 5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is a polynomial in one variable?",
+     "hint": "It must pass two tests: the powers, and the number of letters.",
+     "opts": [
+      [
+       "3x^2 - 2x + 5",
+       null
+      ],
+      [
+       "p^2 - 3p + q",
+       "ALG-POLY9-ONE-LETTERS"
+      ],
+      [
+       "y + 2/y",
+       "ALG-POLY9-ONE-BELOW"
+      ],
+      [
+       "√t + 4",
+       "ALG-POLY9-ONE-ROOTVAR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "How many variables does the polynomial x^2 + 2xy + y^2 have?",
+     "hint": "Count the different letters.",
+     "opts": [
+      [
+       "1",
+       "ALG-POLY9-ONE-LETTERS"
+      ],
+      [
+       "2",
+       null
+      ],
+      [
+       "3",
+       "ALG-POLY9-ONE-LETTERS"
+      ],
+      [
+       "4",
+       "ALG-POLY9-ONE-LETTERS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why is √x + 3/4 not a polynomial?",
+     "hint": "Write √x as a power of x.",
+     "opts": [
+      [
+       "The number 3/4 is not a whole number",
+       "ALG-POLY9-ONE-COEFF"
+      ],
+      [
+       "The term 3/4 has no x in it",
+       "ALG-POLY9-ONE-LONELY"
+      ],
+      [
+       "The power of x is 1/2",
+       null
+      ],
+      [
+       "It has two variables, x and √x",
+       "ALG-POLY9-ONE-LETTERS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Look at x^2 + 1/x, 7, (√5)x and x^(3/2). Which of them are polynomials?",
+     "hint": "Write each power of x and check it.",
+     "opts": [
+      [
+       "7 and (√5)x",
+       null
+      ],
+      [
+       "7, (√5)x and x^(3/2)",
+       "ALG-POLY9-ONE-ROOTVAR"
+      ],
+      [
+       "Only 7",
+       "ALG-POLY9-ONE-COEFF"
+      ],
+      [
+       "Only (√5)x",
+       "ALG-POLY9-ONE-LONELY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "5x^2 + 4/x is not a polynomial. Which change makes it a polynomial?",
+     "hint": "Which term causes the trouble?",
+     "opts": [
+      [
+       "Change 5x^2 to 5x",
+       "ALG-POLY9-ONE-BELOW"
+      ],
+      [
+       "Change 4/x to 4x^(-2)",
+       "ALG-POLY9-ONE-BELOW"
+      ],
+      [
+       "Change 4/x to 4√x",
+       "ALG-POLY9-ONE-ROOTVAR"
+      ],
+      [
+       "Change 4/x to 4x",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "The area of a circle of radius r is πr^2. Which statement about πr^2 is correct?",
+     "hint": "Is π a fixed number, or can it change?",
+     "opts": [
+      [
+       "It is a polynomial in one variable, r",
+       null
+      ],
+      [
+       "It is not a polynomial, as π is not a whole number",
+       "ALG-POLY9-ONE-COEFF"
+      ],
+      [
+       "It is a polynomial in two variables, π and r",
+       "ALG-POLY9-ONE-LETTERS"
+      ],
+      [
+       "It is not a polynomial, as it has only one term",
+       "ALG-POLY9-ONE-LONELY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Which of these is a polynomial, but not in one variable?",
+     "hint": "First check the powers, and then count the letters.",
+     "opts": [
+      [
+       "x/y + 3",
+       "ALG-POLY9-ONE-BELOW"
+      ],
+      [
+       "x^2 + 2x + 3",
+       "ALG-POLY9-ONE-LETTERS"
+      ],
+      [
+       "(x^2)y + 3",
+       null
+      ],
+      [
+       "x + √y",
+       "ALG-POLY9-ONE-ROOTVAR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Take n = -2, 0, 1/2 and 5 in turn. For which of these values of n is 3x^n + 2x a polynomial?",
+     "hint": "Which powers are allowed?",
+     "check": "[n for n in (-2, 0, 0.5, 5) if n >= 0 and n == int(n)] == [0, 5]",
+     "opts": [
+      [
+       "Only n = 5",
+       "ALG-POLY9-ONE-LONELY"
+      ],
+      [
+       "n = -2, n = 0 and n = 5",
+       "ALG-POLY9-ONE-BELOW"
+      ],
+      [
+       "n = 0, n = 1/2 and n = 5",
+       "ALG-POLY9-ONE-ROOTVAR"
+      ],
+      [
+       "n = 0 and n = 5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Compare A = (√2)x + 1 and B = 2√x + 1. Which of them is a polynomial?",
+     "hint": "Is the root on the number or on the variable?",
+     "check": "int(1) == 1 and int(0.5) != 0.5",
+     "opts": [
+      [
+       "Only A, as √2 is just a number",
+       null
+      ],
+      [
+       "Both, as both have only the letter x",
+       "ALG-POLY9-ONE-ROOTVAR"
+      ],
+      [
+       "Neither, as both have a root sign in front",
+       "ALG-POLY9-ONE-COEFF"
+      ],
+      [
+       "Neither, as both have the term 1 without x",
+       "ALG-POLY9-ONE-LONELY"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "60 laddus are shared equally among x children, and each child also gets 2 bananas. So each child gets 60/x + 2 things. Is this a polynomial in x?",
+     "hint": "Write 60/x as 60 times a power of x.",
+     "check": "60*4**(-1) == 60/4 and -1 < 0",
+     "opts": [
+      [
+       "Yes, as 60 and 2 are whole numbers",
+       "ALG-POLY9-ONE-COEFF"
+      ],
+      [
+       "No, as the term 2 has no x",
+       "ALG-POLY9-ONE-LONELY"
+      ],
+      [
+       "Yes, as x has the power 1",
+       "ALG-POLY9-ONE-BELOW"
+      ],
+      [
+       "No, as x has the power -1",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "2.1b",
+   "seq": 2,
+   "facts_from": "pp. 29-32",
+   "name": "Terms, coefficients, and the constant term",
+   "mistakes": [
+    {
+     "code": "ALG-POLY9-TRM-MINUS",
+     "short": "SE",
+     "text": "Leaves out the minus sign that belongs to a term: gives 7 as the constant term of x^3 - 7, instead of -7"
+    },
+    {
+     "code": "ALG-POLY9-TRM-UNSEEN1",
+     "short": "CON",
+     "text": "Takes the coefficient as 0, or as missing, when no number is written before the variable, instead of 1 in x^2 and -1 in -x^2"
+    },
+    {
+     "code": "ALG-POLY9-TRM-ABSENT",
+     "short": "CON",
+     "text": "Takes the coefficient of some other power, or says that there is no answer, when a power does not appear, instead of saying that its coefficient is 0"
+    },
+    {
+     "code": "ALG-POLY9-TRM-PART",
+     "short": "NOT",
+     "text": "Mixes up a term with its parts: gives the power or the whole term as the coefficient, or lists coefficients or powers of x as terms"
+    },
+    {
+     "code": "ALG-POLY9-TRM-POSITION",
+     "short": "STEP",
+     "text": "Goes by position: takes the first number for the coefficient that is asked and the last term for the constant term, instead of looking at the power of the variable"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is the coefficient of x in 3x^2 + 7x + 5?",
+     "hint": "Find the term with x to the power 1.",
+     "opts": [
+      [
+       "7",
+       null
+      ],
+      [
+       "3",
+       "ALG-POLY9-TRM-POSITION"
+      ],
+      [
+       "1",
+       "ALG-POLY9-TRM-PART"
+      ],
+      [
+       "7x",
+       "ALG-POLY9-TRM-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is the coefficient of x^2 in 4x - x^2 + 6?",
+     "hint": "-x^2 means a number times x^2.",
+     "opts": [
+      [
+       "-1",
+       null
+      ],
+      [
+       "1",
+       "ALG-POLY9-TRM-MINUS"
+      ],
+      [
+       "0",
+       "ALG-POLY9-TRM-UNSEEN1"
+      ],
+      [
+       "2",
+       "ALG-POLY9-TRM-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is the constant term of 4x^2 - 9 + 2x?",
+     "hint": "It is the term without x.",
+     "opts": [
+      [
+       "9",
+       "ALG-POLY9-TRM-MINUS"
+      ],
+      [
+       "2x",
+       "ALG-POLY9-TRM-POSITION"
+      ],
+      [
+       "0",
+       "ALG-POLY9-TRM-PART"
+      ],
+      [
+       "-9",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which are the terms of 3x^2 - 7x + 5?",
+     "hint": "The sign in front belongs to the term.",
+     "opts": [
+      [
+       "3x^2, -7x and 5",
+       null
+      ],
+      [
+       "3, -7 and 5",
+       "ALG-POLY9-TRM-PART"
+      ],
+      [
+       "x^2 and x",
+       "ALG-POLY9-TRM-PART"
+      ],
+      [
+       "3x^2, 7x and 5",
+       "ALG-POLY9-TRM-MINUS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is the coefficient of x^3 in 5 + 4x + 2x^2?",
+     "hint": "Is there any term with x^3?",
+     "opts": [
+      [
+       "5",
+       "ALG-POLY9-TRM-POSITION"
+      ],
+      [
+       "2",
+       "ALG-POLY9-TRM-ABSENT"
+      ],
+      [
+       "0",
+       null
+      ],
+      [
+       "3",
+       "ALG-POLY9-TRM-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Add the coefficients of x^5, x^2 and x in -x^5 + 4x^2 - x + 9. What do you get?",
+     "hint": "Write each coefficient with its sign.",
+     "check": "(-1) + 4 + (-1) == 2",
+     "opts": [
+      [
+       "4",
+       "ALG-POLY9-TRM-UNSEEN1"
+      ],
+      [
+       "2",
+       null
+      ],
+      [
+       "6",
+       "ALG-POLY9-TRM-MINUS"
+      ],
+      [
+       "8",
+       "ALG-POLY9-TRM-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In a polynomial the coefficient of x^2 is -3, the coefficient of x is 0 and the constant term is 8. Which polynomial is it?",
+     "hint": "What happens to the x term?",
+     "opts": [
+      [
+       "3x^2 + 8",
+       "ALG-POLY9-TRM-MINUS"
+      ],
+      [
+       "-3x^2 + x + 8",
+       "ALG-POLY9-TRM-UNSEEN1"
+      ],
+      [
+       "8x^2 - 3",
+       "ALG-POLY9-TRM-POSITION"
+      ],
+      [
+       "-3x^2 + 8",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In which polynomial is the coefficient of x^2 equal to 1?",
+     "hint": "Look only at the x^2 term.",
+     "opts": [
+      [
+       "6 + 4x - x^2",
+       "ALG-POLY9-TRM-MINUS"
+      ],
+      [
+       "x^3 + 5x^2",
+       "ALG-POLY9-TRM-POSITION"
+      ],
+      [
+       "x + 4",
+       "ALG-POLY9-TRM-ABSENT"
+      ],
+      [
+       "5 - 3x + x^2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "An auto fare for x km is 30 + 15x rupees. Which statement is correct?",
+     "hint": "Which part does not change with x?",
+     "opts": [
+      [
+       "15x is the constant term",
+       "ALG-POLY9-TRM-POSITION"
+      ],
+      [
+       "30 is the constant term",
+       null
+      ],
+      [
+       "15x is the coefficient of x",
+       "ALG-POLY9-TRM-PART"
+      ],
+      [
+       "1 is the coefficient of x",
+       "ALG-POLY9-TRM-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "What is the coefficient of x^2 in x(5 - x) + 4x?",
+     "hint": "Open the bracket first.",
+     "check": "(((1*(5-1) + 4) + (-1*(5+1) - 4) - 0)/2) == -1",
+     "opts": [
+      [
+       "1",
+       "ALG-POLY9-TRM-MINUS"
+      ],
+      [
+       "0",
+       "ALG-POLY9-TRM-UNSEEN1"
+      ],
+      [
+       "-1",
+       null
+      ],
+      [
+       "5",
+       "ALG-POLY9-TRM-POSITION"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "About 2x^3 - x + 6, Anu says that the coefficient of x^2 is 0. Binu says that the coefficient of x is -1. Who is right?",
+     "hint": "Write the polynomial as 2x^3 + __x^2 + __x + 6.",
+     "check": "all(2*x**3 - x + 6 == 2*x**3 + 0*x**2 + (-1)*x + 6 for x in range(-5, 6))",
+     "opts": [
+      [
+       "Only Binu, as there is no x^2 term to have a coefficient",
+       "ALG-POLY9-TRM-ABSENT"
+      ],
+      [
+       "Only Anu, as Binu should say 1",
+       "ALG-POLY9-TRM-MINUS"
+      ],
+      [
+       "Both of them are right",
+       null
+      ],
+      [
+       "Only Anu, as no number is written before x",
+       "ALG-POLY9-TRM-UNSEEN1"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The constant term of kx^2 - 3x + k is 5. What is the sum of the coefficients of x^2 and x?",
+     "hint": "Find k first.",
+     "check": "5 + (-3) == 2",
+     "opts": [
+      [
+       "2",
+       null
+      ],
+      [
+       "8",
+       "ALG-POLY9-TRM-MINUS"
+      ],
+      [
+       "-3",
+       "ALG-POLY9-TRM-UNSEEN1"
+      ],
+      [
+       "3",
+       "ALG-POLY9-TRM-PART"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "2.1c",
+   "seq": 3,
+   "facts_from": "p. 31, p. 32",
+   "name": "Classify by number of terms: monomial / binomial / trinomial",
+   "mistakes": [
+    {
+     "code": "ALG-POLY9-CNT-SIGNS",
+     "short": "CE",
+     "text": "Counts the plus and minus signs between the terms, and so gets one too few, instead of counting the terms"
+    },
+    {
+     "code": "ALG-POLY9-CNT-LETTERS",
+     "short": "CON",
+     "text": "Counts the numbers and letters inside a term as separate terms: takes 5pq for three terms, instead of one product, which is one term"
+    },
+    {
+     "code": "ALG-POLY9-CNT-POWER",
+     "short": "CON",
+     "text": "Goes by the highest power and not by the number of terms: calls x^3 + 1 a trinomial, or says that every binomial has degree 2"
+    },
+    {
+     "code": "ALG-POLY9-CNT-UNLIKE",
+     "short": "STEP",
+     "text": "Counts before collecting like terms, or joins terms that are not alike, instead of adding only the like terms first"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is 2x^3 + 5x called by its number of terms?",
+     "hint": "A term is one product, like 5x.",
+     "opts": [
+      [
+       "Monomial",
+       "ALG-POLY9-CNT-SIGNS"
+      ],
+      [
+       "Binomial",
+       null
+      ],
+      [
+       "Multinomial",
+       "ALG-POLY9-CNT-LETTERS"
+      ],
+      [
+       "Trinomial",
+       "ALG-POLY9-CNT-POWER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is a monomial?",
+     "hint": "It has just one term.",
+     "opts": [
+      [
+       "x^3 - y^3",
+       "ALG-POLY9-CNT-SIGNS"
+      ],
+      [
+       "x^2 + 4x",
+       "ALG-POLY9-CNT-SIGNS"
+      ],
+      [
+       "5xyz",
+       null
+      ],
+      [
+       "x + y + z",
+       "ALG-POLY9-CNT-UNLIKE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "How many terms does 5x^6 - 2x^2 + 7x - 5 have?",
+     "hint": "Count the parts that are added or subtracted.",
+     "opts": [
+      [
+       "3",
+       "ALG-POLY9-CNT-SIGNS"
+      ],
+      [
+       "6",
+       "ALG-POLY9-CNT-POWER"
+      ],
+      [
+       "4",
+       null
+      ],
+      [
+       "7",
+       "ALG-POLY9-CNT-LETTERS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is a trinomial?",
+     "hint": "Count the terms in each one.",
+     "opts": [
+      [
+       "p^4 - 3p + 2",
+       null
+      ],
+      [
+       "5pq",
+       "ALG-POLY9-CNT-LETTERS"
+      ],
+      [
+       "x^3 + 1",
+       "ALG-POLY9-CNT-POWER"
+      ],
+      [
+       "x^4 + x^2 - x + 6",
+       "ALG-POLY9-CNT-SIGNS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is a polynomial with only one term, such as 7x^2, called?",
+     "hint": "\"Mono\" means one.",
+     "opts": [
+      [
+       "A monomial",
+       null
+      ],
+      [
+       "It has no such name, as it has no plus or minus sign",
+       "ALG-POLY9-CNT-SIGNS"
+      ],
+      [
+       "A trinomial, as 7, x and 2 are three things",
+       "ALG-POLY9-CNT-LETTERS"
+      ],
+      [
+       "A binomial, as the power is 2",
+       "ALG-POLY9-CNT-POWER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "How many terms are left when 4x + 3 - 2x + x^4 + 5 is simplified?",
+     "hint": "Add the like terms first.",
+     "check": "all(4*x + 3 - 2*x + x**4 + 5 == x**4 + 2*x + 8 for x in range(-5, 6)) and len((1, 2, 8)) == 3",
+     "opts": [
+      [
+       "5",
+       "ALG-POLY9-CNT-UNLIKE"
+      ],
+      [
+       "2",
+       "ALG-POLY9-CNT-SIGNS"
+      ],
+      [
+       "3",
+       null
+      ],
+      [
+       "4",
+       "ALG-POLY9-CNT-POWER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Simplify x^5 + 3x^3 - x^5 + 7. What is the result called by its number of terms?",
+     "hint": "What happens to x^5 and -x^5?",
+     "check": "all(x**5 + 3*x**3 - x**5 + 7 == 3*x**3 + 7 for x in range(-5, 6))",
+     "opts": [
+      [
+       "Multinomial",
+       "ALG-POLY9-CNT-UNLIKE"
+      ],
+      [
+       "Trinomial",
+       "ALG-POLY9-CNT-POWER"
+      ],
+      [
+       "Monomial",
+       "ALG-POLY9-CNT-SIGNS"
+      ],
+      [
+       "Binomial",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Which statement is true?",
+     "hint": "The number of terms and the degree are two different things.",
+     "opts": [
+      [
+       "A trinomial must have a term with x^3",
+       "ALG-POLY9-CNT-POWER"
+      ],
+      [
+       "The polynomial xyz is a trinomial",
+       "ALG-POLY9-CNT-LETTERS"
+      ],
+      [
+       "A binomial must have degree 2",
+       "ALG-POLY9-CNT-POWER"
+      ],
+      [
+       "A binomial can have degree 10",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Which of these is a trinomial of degree 10?",
+     "hint": "Check the number of terms first, and then the highest power.",
+     "opts": [
+      [
+       "x^3 + 10",
+       "ALG-POLY9-CNT-POWER"
+      ],
+      [
+       "xyz^8",
+       "ALG-POLY9-CNT-LETTERS"
+      ],
+      [
+       "x^10 + x^5 - x + 1",
+       "ALG-POLY9-CNT-SIGNS"
+      ],
+      [
+       "x^10 + x - 1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "How many terms does (x^3 + 2)(x^3 + 3) have after multiplying and simplifying?",
+     "hint": "Two of the four products are alike.",
+     "check": "all((x**3 + 2)*(x**3 + 3) == x**6 + 5*x**3 + 6 for x in range(-5, 6))",
+     "opts": [
+      [
+       "4",
+       "ALG-POLY9-CNT-UNLIKE"
+      ],
+      [
+       "3",
+       null
+      ],
+      [
+       "2",
+       "ALG-POLY9-CNT-SIGNS"
+      ],
+      [
+       "6",
+       "ALG-POLY9-CNT-POWER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For which value of k is 5x^3 + kx^3 + 2x + 1 a binomial?",
+     "hint": "Which terms are alike?",
+     "check": "5 + (-5) == 0 and 5 + 0 != 0 and 5 + (-2) != 0 and 5 + (-1) != 0",
+     "opts": [
+      [
+       "0",
+       "ALG-POLY9-CNT-SIGNS"
+      ],
+      [
+       "-5",
+       null
+      ],
+      [
+       "-2",
+       "ALG-POLY9-CNT-UNLIKE"
+      ],
+      [
+       "-1",
+       "ALG-POLY9-CNT-UNLIKE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ram says that x^2 + 3x - 3x + 1 is a multinomial. Sita says that it is a binomial. Who is right, and why?",
+     "hint": "Simplify it first.",
+     "check": "all(x**2 + 3*x - 3*x + 1 == x**2 + 1 for x in range(-5, 6))",
+     "opts": [
+      [
+       "Neither, as one plus sign is left, so it is a monomial",
+       "ALG-POLY9-CNT-SIGNS"
+      ],
+      [
+       "Sita, as 3x and -3x cancel",
+       null
+      ],
+      [
+       "Sita, as the highest power is 2",
+       "ALG-POLY9-CNT-POWER"
+      ],
+      [
+       "Ram, as four terms are written",
+       "ALG-POLY9-CNT-UNLIKE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "2.2a",
+   "seq": 4,
+   "facts_from": "pp. 29-30, p. 32",
+   "name": "Degree of a polynomial in one variable",
+   "mistakes": [
+    {
+     "code": "ALG-POLY9-DEG-FIRSTTERM",
+     "short": "STEP",
+     "text": "Reads the degree from the term written first, without comparing the powers or cancelling, instead of taking the largest power that is left"
+    },
+    {
+     "code": "ALG-POLY9-DEG-ADDUP",
+     "short": "CON",
+     "text": "Adds the powers of all the terms, instead of taking the largest one"
+    },
+    {
+     "code": "ALG-POLY9-DEG-BIGNUMBER",
+     "short": "CON",
+     "text": "Takes the largest coefficient or number as the degree, instead of the largest power of the variable"
+    },
+    {
+     "code": "ALG-POLY9-DEG-HOWMANY",
+     "short": "CON",
+     "text": "Gives the number of terms as the degree, or thinks that more terms mean a higher degree"
+    },
+    {
+     "code": "ALG-POLY9-DEG-NOPOWER",
+     "short": "CON",
+     "text": "Goes wrong where no power is written: gives x the degree 0, or says that a number like 5 has no degree, instead of reading x as x^1 and 5 as 5x^0"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is the degree of 7x^3 + 5x^2 + 2x - 6?",
+     "hint": "Compare the powers of x.",
+     "opts": [
+      [
+       "4",
+       "ALG-POLY9-DEG-HOWMANY"
+      ],
+      [
+       "6",
+       "ALG-POLY9-DEG-ADDUP"
+      ],
+      [
+       "3",
+       null
+      ],
+      [
+       "7",
+       "ALG-POLY9-DEG-BIGNUMBER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is the degree of 4 - 6y^2 + y^5?",
+     "hint": "Look at every term, not only at the first one.",
+     "opts": [
+      [
+       "0",
+       "ALG-POLY9-DEG-FIRSTTERM"
+      ],
+      [
+       "5",
+       null
+      ],
+      [
+       "6",
+       "ALG-POLY9-DEG-BIGNUMBER"
+      ],
+      [
+       "7",
+       "ALG-POLY9-DEG-ADDUP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is the degree of the constant polynomial 5?",
+     "hint": "Write 5 with a power of x.",
+     "opts": [
+      [
+       "0",
+       null
+      ],
+      [
+       "1",
+       "ALG-POLY9-DEG-HOWMANY"
+      ],
+      [
+       "5",
+       "ALG-POLY9-DEG-BIGNUMBER"
+      ],
+      [
+       "Not defined",
+       "ALG-POLY9-DEG-NOPOWER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is the degree of 8x - 3?",
+     "hint": "What power does x have here?",
+     "opts": [
+      [
+       "0",
+       "ALG-POLY9-DEG-NOPOWER"
+      ],
+      [
+       "1",
+       null
+      ],
+      [
+       "2",
+       "ALG-POLY9-DEG-HOWMANY"
+      ],
+      [
+       "8",
+       "ALG-POLY9-DEG-BIGNUMBER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the degree of a polynomial in one variable, after like terms are collected?",
+     "hint": "Think of x^4 + 9x, which has the degree 4.",
+     "opts": [
+      [
+       "The number of terms in it",
+       "ALG-POLY9-DEG-HOWMANY"
+      ],
+      [
+       "The sum of all the powers of the variable",
+       "ALG-POLY9-DEG-ADDUP"
+      ],
+      [
+       "The largest power of the variable",
+       null
+      ],
+      [
+       "The largest coefficient in it",
+       "ALG-POLY9-DEG-BIGNUMBER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "What is the degree of 2x + 3x^4 - x^2 + 9x^3?",
+     "hint": "The terms need not be written in order.",
+     "opts": [
+      [
+       "4",
+       null
+      ],
+      [
+       "1",
+       "ALG-POLY9-DEG-FIRSTTERM"
+      ],
+      [
+       "9",
+       "ALG-POLY9-DEG-BIGNUMBER"
+      ],
+      [
+       "10",
+       "ALG-POLY9-DEG-ADDUP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the degree of 6x^5 + 2x - 6x^5 + 4x^2?",
+     "hint": "Collect the like terms first.",
+     "check": "all(6*x**5 + 2*x - 6*x**5 + 4*x**2 == 4*x**2 + 2*x for x in range(-5, 6))",
+     "opts": [
+      [
+       "5",
+       "ALG-POLY9-DEG-FIRSTTERM"
+      ],
+      [
+       "2",
+       null
+      ],
+      [
+       "6",
+       "ALG-POLY9-DEG-BIGNUMBER"
+      ],
+      [
+       "3",
+       "ALG-POLY9-DEG-ADDUP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Which of these polynomials has the degree 4?",
+     "hint": "Find the largest power in each one.",
+     "opts": [
+      [
+       "x^4 + x^7",
+       "ALG-POLY9-DEG-FIRSTTERM"
+      ],
+      [
+       "4x^2 + 1",
+       "ALG-POLY9-DEG-BIGNUMBER"
+      ],
+      [
+       "2 + x^4",
+       null
+      ],
+      [
+       "x^3 + x",
+       "ALG-POLY9-DEG-ADDUP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Which change to 5x^3 + 2x + 7 keeps its degree the same?",
+     "hint": "Which term decides the degree?",
+     "opts": [
+      [
+       "Changing 5x^3 to 5x^2",
+       "ALG-POLY9-DEG-HOWMANY"
+      ],
+      [
+       "Changing 5x^3 to 5x^4 and leaving out 2x",
+       "ALG-POLY9-DEG-ADDUP"
+      ],
+      [
+       "Changing 2x to 2x^4",
+       "ALG-POLY9-DEG-FIRSTTERM"
+      ],
+      [
+       "Changing 7 to 70",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "What is the degree of (x^2 + 1)(x^3 + 2)?",
+     "hint": "Multiply the terms with the largest powers.",
+     "check": "all((x**2 + 1)*(x**3 + 2) == x**5 + x**3 + 2*x**2 + 2 for x in range(-5, 6))",
+     "opts": [
+      [
+       "2",
+       "ALG-POLY9-DEG-FIRSTTERM"
+      ],
+      [
+       "5",
+       null
+      ],
+      [
+       "4",
+       "ALG-POLY9-DEG-HOWMANY"
+      ],
+      [
+       "10",
+       "ALG-POLY9-DEG-ADDUP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "What is the degree of (k - 3)x^5 + 4x^3 + 2x + 9 when k = 3?",
+     "hint": "Work out the first coefficient.",
+     "check": "3 - 3 == 0 and all((3-3)*x**5 + 4*x**3 + 2*x + 9 == 4*x**3 + 2*x + 9 for x in range(-5, 6))",
+     "opts": [
+      [
+       "4",
+       "ALG-POLY9-DEG-ADDUP"
+      ],
+      [
+       "5",
+       "ALG-POLY9-DEG-FIRSTTERM"
+      ],
+      [
+       "3",
+       null
+      ],
+      [
+       "9",
+       "ALG-POLY9-DEG-BIGNUMBER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "P = x^7 + 1 and Q = x^4 + x^3 + x^2 + x + 1. Which one has the greater degree, and why?",
+     "hint": "Find the largest power in each.",
+     "check": "7 > 4 and 4 + 3 + 2 + 1 == 10",
+     "opts": [
+      [
+       "Q, as 4 + 3 + 2 + 1 is 10",
+       "ALG-POLY9-DEG-ADDUP"
+      ],
+      [
+       "P, as its largest power is 7",
+       null
+      ],
+      [
+       "Q, as it has five terms",
+       "ALG-POLY9-DEG-HOWMANY"
+      ],
+      [
+       "Neither, as every coefficient is 1",
+       "ALG-POLY9-DEG-BIGNUMBER"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

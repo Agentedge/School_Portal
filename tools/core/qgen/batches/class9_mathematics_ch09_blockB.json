@@ -1,0 +1,1333 @@
+{
+ "class": 9,
+ "subject": "Mathematics",
+ "chapter_no": 9,
+ "chapter_name": "Statistics",
+ "source": "SCERT Telangana, Mathematics Class IX, English medium, 2025-26 edition, Chapter 9 Statistics, pp. 202-203 and 206-212 (sections 9.4 to 9.5, Examples 8 to 10, Exercise 9.2) and the summary on pp. 212-213",
+ "block": "B - deviation method, median, mode and choosing a measure",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "9.5",
+   "seq": 5,
+   "facts_from": "p. 206",
+   "name": "Mean by the deviation method",
+   "mistakes": [
+    {
+     "code": "STA-DATA9-DEV-SIGN",
+     "short": "CE",
+     "text": "Goes wrong with the signs: takes the assumed mean minus the observation, treats minus deviations as plus, or subtracts where the formula adds"
+    },
+    {
+     "code": "STA-DATA9-DEV-ADD",
+     "short": "STEP",
+     "text": "Leaves out the assumed mean: does not add it at the end, or does not take it away when working back"
+    },
+    {
+     "code": "STA-DATA9-DEV-NOF",
+     "short": "CON",
+     "text": "Leaves out the frequencies: uses the deviations alone, or adds the frequency instead of multiplying by it"
+    },
+    {
+     "code": "STA-DATA9-DEV-DIV",
+     "short": "CON",
+     "text": "Uses the total frequency wrongly: divides by the number of rows, leaves out a row, or does not divide at all"
+    },
+    {
+     "code": "STA-DATA9-DEV-ASSUME",
+     "short": "CON",
+     "text": "Takes the assumed mean for the real mean, or thinks that the answer changes with the assumed mean that is chosen"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In the deviation method, how do we get the deviation of an observation?",
+     "hint": "It is negative when the observation is smaller than the assumed mean.",
+     "opts": [
+      [
+       "Subtract the smaller of the two from the greater",
+       "STA-DATA9-DEV-SIGN"
+      ],
+      [
+       "Subtract the real mean from the observation",
+       "STA-DATA9-DEV-ASSUME"
+      ],
+      [
+       "Subtract the observation from the assumed mean",
+       "STA-DATA9-DEV-SIGN"
+      ],
+      [
+       "Subtract the assumed mean from the observation",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "A is the assumed mean, f the frequency and d the deviation. Which formula gives the mean?",
+     "hint": "We begin at A and then correct it.",
+     "opts": [
+      [
+       "A + (sum of f × d) ÷ (sum of f)",
+       null
+      ],
+      [
+       "A + (sum of d) ÷ (sum of f)",
+       "STA-DATA9-DEV-NOF"
+      ],
+      [
+       "A - (sum of f × d) ÷ (sum of f)",
+       "STA-DATA9-DEV-SIGN"
+      ],
+      [
+       "(sum of f × d) ÷ (sum of f)",
+       "STA-DATA9-DEV-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The assumed mean is 16. The observation 12 has the frequency 5. What is f × d for it?",
+     "hint": "Find d first, with its sign.",
+     "check": "5*(12 - 16) == -20",
+     "opts": [
+      [
+       "20",
+       "STA-DATA9-DEV-SIGN"
+      ],
+      [
+       "-20",
+       null
+      ],
+      [
+       "-4",
+       "STA-DATA9-DEV-NOF"
+      ],
+      [
+       "1",
+       "STA-DATA9-DEV-NOF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The assumed mean is 20. The sum of f × d is -30, and the sum of the frequencies is 15. What is the mean?",
+     "hint": "Correct the assumed mean by -30 ÷ 15.",
+     "check": "20 + (-30)/15 == 18",
+     "opts": [
+      [
+       "22",
+       "STA-DATA9-DEV-SIGN"
+      ],
+      [
+       "18",
+       null
+      ],
+      [
+       "-2",
+       "STA-DATA9-DEV-ADD"
+      ],
+      [
+       "20",
+       "STA-DATA9-DEV-ASSUME"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Two friends find the mean of the same data. Hema takes 14 as the assumed mean, and Joseph takes 18. Both work correctly. What will they find?",
+     "hint": "The assumed mean only makes the work easier.",
+     "opts": [
+      [
+       "Joseph finds a greater mean than Hema",
+       "STA-DATA9-DEV-ASSUME"
+      ],
+      [
+       "Hema finds 14 and Joseph finds 18",
+       "STA-DATA9-DEV-ASSUME"
+      ],
+      [
+       "Both find the same mean",
+       null
+      ],
+      [
+       "The one who guessed nearer finds a truer mean",
+       "STA-DATA9-DEV-ASSUME"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The observations 10, 15 and 20 have the frequencies 2, 5 and 3. Take 15 as the assumed mean. What is the mean?",
+     "hint": "The deviations are -5, 0 and 5.",
+     "check": "15 + (2*(-5) + 5*0 + 3*5)/(2 + 5 + 3) == 15.5",
+     "opts": [
+      [
+       "0.5",
+       "STA-DATA9-DEV-ADD"
+      ],
+      [
+       "17.5",
+       "STA-DATA9-DEV-SIGN"
+      ],
+      [
+       "15.5",
+       null
+      ],
+      [
+       "14.5",
+       "STA-DATA9-DEV-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The observations 20, 30, 40 and 50 have the frequencies 2, 3, 3 and 2. Take 30 as the assumed mean. What is the mean?",
+     "hint": "Find d, then f × d, then the two totals.",
+     "check": "30 + (2*(-10) + 3*0 + 3*10 + 2*20)/(2 + 3 + 3 + 2) == 35",
+     "opts": [
+      [
+       "35",
+       null
+      ],
+      [
+       "39",
+       "STA-DATA9-DEV-SIGN"
+      ],
+      [
+       "32",
+       "STA-DATA9-DEV-NOF"
+      ],
+      [
+       "42.5",
+       "STA-DATA9-DEV-DIV"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "With 24 as the assumed mean, the sum of f × d is 0. What does this tell us?",
+     "hint": "Put 0 into the formula.",
+     "opts": [
+      [
+       "The mean is 24",
+       null
+      ],
+      [
+       "The mean is 0",
+       "STA-DATA9-DEV-ADD"
+      ],
+      [
+       "There is a mistake, as deviations never cancel out",
+       "STA-DATA9-DEV-SIGN"
+      ],
+      [
+       "The mean cannot be known, as 24 was only assumed",
+       "STA-DATA9-DEV-ASSUME"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The mean of 40 observations is 52. With 50 as the assumed mean, what must the sum of f × d be?",
+     "hint": "The correction to 50 was 2.",
+     "check": "(52 - 50)*40 == 80",
+     "opts": [
+      [
+       "80",
+       null
+      ],
+      [
+       "2080",
+       "STA-DATA9-DEV-ADD"
+      ],
+      [
+       "-80",
+       "STA-DATA9-DEV-SIGN"
+      ],
+      [
+       "2",
+       "STA-DATA9-DEV-DIV"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The observations 15, 20, 25, 30 and 35 have the frequencies 3, 6, 5, 4 and 2. With 25 as the assumed mean, Raju gets 30 as the mean. What is the right mean, and what went wrong?",
+     "hint": "Find the sum of f × d with the signs.",
+     "check": "25 + (3*(-10) + 6*(-5) + 0 + 4*5 + 2*10)/20 == 24 and 25 + (30 + 30 + 0 + 20 + 20)/20 == 30",
+     "opts": [
+      [
+       "It is -1, as he should not have added 25",
+       "STA-DATA9-DEV-ADD"
+      ],
+      [
+       "It is 25, as the deviations alone add up to 0",
+       "STA-DATA9-DEV-NOF"
+      ],
+      [
+       "It is 24, as he took the minus deviations as plus",
+       null
+      ],
+      [
+       "It is 30, as nothing is wrong with his work",
+       "STA-DATA9-DEV-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "The observations are 205, 215, 225, 235 and 245, once each. Meera takes 225 as the assumed mean. Arun takes 0. What will happen?",
+     "hint": "What are Arun's deviations?",
+     "check": "225 + (-20 - 10 + 0 + 10 + 20)/5 == 225 and 0 + (205 + 215 + 225 + 235 + 245)/5 == 225",
+     "opts": [
+      [
+       "Both get 225, but Arun has to work with bigger numbers",
+       null
+      ],
+      [
+       "Meera gets 0 and Arun gets 225, as Meera's deviations add up to 0",
+       "STA-DATA9-DEV-ADD"
+      ],
+      [
+       "Arun gets a wrong mean, as 0 is too far from the real mean",
+       "STA-DATA9-DEV-ASSUME"
+      ],
+      [
+       "Arun gets a smaller mean, as 0 is less than 225",
+       "STA-DATA9-DEV-ASSUME"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The observations 4, 6 and 8 have the frequencies 3, K and 5. With 6 as the assumed mean, the mean comes to 6.25. What is K?",
+     "hint": "The row of 6 adds nothing to the sum of f × d, but it counts in the total frequency.",
+     "check": "6 + (3*(-2) + 0 + 5*2)/(3 + 8 + 5) == 6.25",
+     "opts": [
+      [
+       "56",
+       "STA-DATA9-DEV-SIGN"
+      ],
+      [
+       "Any number, as the deviation of 6 is 0",
+       "STA-DATA9-DEV-DIV"
+      ],
+      [
+       "16",
+       "STA-DATA9-DEV-DIV"
+      ],
+      [
+       "8",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "9.6",
+   "seq": 6,
+   "facts_from": "pp. 202-203, 207-208, 211",
+   "name": "Median",
+   "mistakes": [
+    {
+     "code": "STA-DATA9-MED-ORDER",
+     "short": "CON",
+     "text": "Takes the middle of the list as it is written, without first arranging the observations in order"
+    },
+    {
+     "code": "STA-DATA9-MED-EVEN",
+     "short": "CON",
+     "text": "Goes wrong with an even number of observations: takes just one of the two middle ones, or treats one of them as the median, instead of their average"
+    },
+    {
+     "code": "STA-DATA9-MED-PLACE",
+     "short": "CON",
+     "text": "Gives the place of the middle observation in place of its value, or finds that place wrongly, as n/2 when n is odd"
+    },
+    {
+     "code": "STA-DATA9-MED-NOF",
+     "short": "CON",
+     "text": "In a frequency table takes the middle of the different values, without looking at the frequencies"
+    },
+    {
+     "code": "STA-DATA9-MED-OTHER",
+     "short": "CON",
+     "text": "Gives the mean or the mode in place of the median"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the median of some observations?",
+     "hint": "Half of the data lies on each side of it.",
+     "opts": [
+      [
+       "The observation that occurs most often",
+       "STA-DATA9-MED-OTHER"
+      ],
+      [
+       "The middle observation when they are arranged in order",
+       null
+      ],
+      [
+       "The sum of the observations divided by their number",
+       "STA-DATA9-MED-OTHER"
+      ],
+      [
+       "The middle observation in the list, in any order",
+       "STA-DATA9-MED-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the median of 12, 5, 20, 9 and 17.",
+     "hint": "Arrange them first.",
+     "check": "sum(1 for v in (12, 5, 20, 9, 17) if v < 12) == 2 and sum(1 for v in (12, 5, 20, 9, 17) if v > 12) == 2",
+     "opts": [
+      [
+       "20",
+       "STA-DATA9-MED-ORDER"
+      ],
+      [
+       "3",
+       "STA-DATA9-MED-PLACE"
+      ],
+      [
+       "12",
+       null
+      ],
+      [
+       "12.6",
+       "STA-DATA9-MED-OTHER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the median of 8, 3, 15, 4, 10 and 6.",
+     "hint": "There are two middle observations.",
+     "check": "(6 + 8)/2 == 7 and sum(1 for v in (8, 3, 15, 4, 10, 6) if v < 7) == 3",
+     "opts": [
+      [
+       "6",
+       "STA-DATA9-MED-EVEN"
+      ],
+      [
+       "7",
+       null
+      ],
+      [
+       "9.5",
+       "STA-DATA9-MED-ORDER"
+      ],
+      [
+       "3.5",
+       "STA-DATA9-MED-PLACE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The marks of 25 students are arranged in ascending order. Which observation is the median?",
+     "hint": "There must be equally many before it and after it.",
+     "check": "(25 + 1)/2 == 13",
+     "opts": [
+      [
+       "The 12th",
+       "STA-DATA9-MED-PLACE"
+      ],
+      [
+       "The 13th",
+       null
+      ],
+      [
+       "The average of the 12th and the 13th",
+       "STA-DATA9-MED-PLACE"
+      ],
+      [
+       "The 12.5th",
+       "STA-DATA9-MED-PLACE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The median of 7 different numbers is 20. What must be true?",
+     "hint": "The numbers are arranged in order, and one is in the middle.",
+     "opts": [
+      [
+       "20 is written 4th in the list, even if the list is not in order",
+       "STA-DATA9-MED-ORDER"
+      ],
+      [
+       "The sum of the numbers is 7 × 20 = 140",
+       "STA-DATA9-MED-OTHER"
+      ],
+      [
+       "3 of the numbers are less than 20, and 3 are greater",
+       null
+      ],
+      [
+       "20 numbers come before the middle one",
+       "STA-DATA9-MED-PLACE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In a test, 3 students got 5 marks, 4 got 10 marks, 6 got 15 marks and 8 got 20 marks. What is the median mark?",
+     "hint": "Which student is in the middle of all the 21? Add the frequencies one by one.",
+     "check": "3 + 4 + 6 + 8 == 21 and 3 + 4 < 11 and 3 + 4 + 6 >= 11",
+     "opts": [
+      [
+       "12.5",
+       "STA-DATA9-MED-NOF"
+      ],
+      [
+       "15",
+       null
+      ],
+      [
+       "11",
+       "STA-DATA9-MED-PLACE"
+      ],
+      [
+       "20",
+       "STA-DATA9-MED-OTHER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The observations 10, 12, 14, 16 and 18 have the frequencies 10, 5, 2, 2 and 1. What is the median?",
+     "hint": "There are 20 observations. Find the 10th and the 11th.",
+     "check": "10 + 5 + 2 + 2 + 1 == 20 and (10 + 12)/2 == 11",
+     "opts": [
+      [
+       "12",
+       "STA-DATA9-MED-EVEN"
+      ],
+      [
+       "14",
+       "STA-DATA9-MED-NOF"
+      ],
+      [
+       "11",
+       null
+      ],
+      [
+       "10.5",
+       "STA-DATA9-MED-PLACE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The numbers 4, 9, x, x + 2, 20 and 26 are in ascending order. Their median is 14. What is x?",
+     "hint": "Which two numbers are in the middle?",
+     "check": "(13 + (13 + 2))/2 == 14 and 9 < 13 and 15 < 20",
+     "opts": [
+      [
+       "14",
+       "STA-DATA9-MED-EVEN"
+      ],
+      [
+       "12",
+       "STA-DATA9-MED-EVEN"
+      ],
+      [
+       "11.5",
+       "STA-DATA9-MED-OTHER"
+      ],
+      [
+       "13",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Five scores are 21, 12, 24, 15 and 18. Then it is found that the score 24 should have been 94. What is the median of the corrected scores?",
+     "hint": "Arrange the corrected scores in order.",
+     "check": "sum(1 for v in (21, 12, 94, 15, 18) if v < 18) == 2 and sum(1 for v in (21, 12, 94, 15, 18) if v > 18) == 2",
+     "opts": [
+      [
+       "18",
+       null
+      ],
+      [
+       "32",
+       "STA-DATA9-MED-OTHER"
+      ],
+      [
+       "94",
+       "STA-DATA9-MED-ORDER"
+      ],
+      [
+       "3",
+       "STA-DATA9-MED-PLACE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The ages of five members of a club are 10, 20, 30, 40 and 50 years. A sixth member, 90 years old, joins. What happens to the median age?",
+     "hint": "How many members are there now?",
+     "check": "(30 + 40)/2 == 35 and (10 + 20 + 30 + 40 + 50 + 90)/6 == 40",
+     "opts": [
+      [
+       "It becomes 40 years, as the total is now 240",
+       "STA-DATA9-MED-OTHER"
+      ],
+      [
+       "It becomes 35 years",
+       null
+      ],
+      [
+       "It stays 30 years",
+       "STA-DATA9-MED-EVEN"
+      ],
+      [
+       "It becomes 3.5 years",
+       "STA-DATA9-MED-PLACE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In a class of 25 students, 4 got 2 marks, 7 got 3 marks, K got 4 marks and 5 got 5 marks. What is the median mark?",
+     "hint": "Find K first. Then find who is in the middle.",
+     "check": "25 - 4 - 7 - 5 == 9 and 4 + 7 < 13 and 4 + 7 + 9 >= 13",
+     "opts": [
+      [
+       "4",
+       null
+      ],
+      [
+       "3.5",
+       "STA-DATA9-MED-NOF"
+      ],
+      [
+       "13",
+       "STA-DATA9-MED-PLACE"
+      ],
+      [
+       "3.6",
+       "STA-DATA9-MED-OTHER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Heights of 17 boys: 4 are 140 cm, 9 are 145 cm, 3 are 150 cm and 1 is 155 cm. Heights of 15 girls: 1 is 140 cm, 3 are 145 cm, 5 are 150 cm and 6 are 155 cm. By their medians, who are taller?",
+     "hint": "Find the 9th boy and the 8th girl.",
+     "check": "4 < 9 and 4 + 9 >= 9 and 1 + 3 < 8 and 1 + 3 + 5 >= 8 and 4 + 9 + 3 + 1 == 17 and 1 + 3 + 5 + 6 == 15",
+     "opts": [
+      [
+       "The girls, 155 cm against 145 cm",
+       "STA-DATA9-MED-OTHER"
+      ],
+      [
+       "The boys, 9 against 8",
+       "STA-DATA9-MED-PLACE"
+      ],
+      [
+       "Neither, as both medians are 147.5 cm",
+       "STA-DATA9-MED-NOF"
+      ],
+      [
+       "The girls, 150 cm against 145 cm",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "9.7",
+   "seq": 7,
+   "facts_from": "pp. 202-203, 208-209, 211",
+   "name": "Mode",
+   "mistakes": [
+    {
+     "code": "STA-DATA9-MODE-FREQ",
+     "short": "CON",
+     "text": "Mixes up the observation and its frequency: gives how many times the commonest observation occurs instead of the observation itself, or the observation for its frequency"
+    },
+    {
+     "code": "STA-DATA9-MODE-BIG",
+     "short": "CON",
+     "text": "Takes the greatest observation, or the highest class, as the mode"
+    },
+    {
+     "code": "STA-DATA9-MODE-MID",
+     "short": "CON",
+     "text": "Gives the median or the mean in place of the mode, or reads the mode as a middle value"
+    },
+    {
+     "code": "STA-DATA9-MODE-COUNT",
+     "short": "CE",
+     "text": "Counts the frequencies wrongly or compares them badly: picks one that is not the greatest, accepts a tie, or goes by an old count"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the mode of some observations?",
+     "hint": "It is about how often, not about how big.",
+     "opts": [
+      [
+       "The middle one when they are arranged in order",
+       "STA-DATA9-MODE-MID"
+      ],
+      [
+       "The greatest of the observations",
+       "STA-DATA9-MODE-BIG"
+      ],
+      [
+       "The observation that occurs most often",
+       null
+      ],
+      [
+       "The number of times the commonest observation occurs",
+       "STA-DATA9-MODE-FREQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the mode of 2, 9, 6, 2, 7, 2, 8, 5 and 8.",
+     "hint": "Arrange them, so that equal numbers come together.",
+     "check": "sum(1 for v in (2, 9, 6, 2, 7, 2, 8, 5, 8) if v == 2) == 3 and sum(1 for v in (2, 9, 6, 2, 7, 2, 8, 5, 8) if v == 8) == 2",
+     "opts": [
+      [
+       "2",
+       null
+      ],
+      [
+       "3",
+       "STA-DATA9-MODE-FREQ"
+      ],
+      [
+       "6",
+       "STA-DATA9-MODE-MID"
+      ],
+      [
+       "9",
+       "STA-DATA9-MODE-BIG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In a town, 55% of the people travel by bus, 20% by cycle, 15% by auto and 10% by car. What is the mode of the means of transport?",
+     "hint": "Which one is used by the most people?",
+     "opts": [
+      [
+       "Cycle",
+       "STA-DATA9-MODE-COUNT"
+      ],
+      [
+       "25%",
+       "STA-DATA9-MODE-MID"
+      ],
+      [
+       "55%",
+       "STA-DATA9-MODE-FREQ"
+      ],
+      [
+       "Bus",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A shop sold 4 pairs of shoes of size 5, 13 pairs of size 6, 8 pairs of size 7, 9 pairs of size 8 and 6 pairs of size 9. What is the mode of the sizes?",
+     "hint": "Look for the greatest frequency, and then read the size.",
+     "check": "max(4, 13, 8, 9, 6) == 13 and 4 + 13 < 20 and 4 + 13 + 8 >= 21",
+     "opts": [
+      [
+       "13",
+       "STA-DATA9-MODE-FREQ"
+      ],
+      [
+       "7",
+       "STA-DATA9-MODE-MID"
+      ],
+      [
+       "9",
+       "STA-DATA9-MODE-BIG"
+      ],
+      [
+       "6",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The mode of the heights in a class is 148 cm. What does this tell us?",
+     "hint": "Mode is about the most common value.",
+     "opts": [
+      [
+       "The tallest student in the class is 148 cm tall",
+       "STA-DATA9-MODE-BIG"
+      ],
+      [
+       "More students are 148 cm tall than any other height",
+       null
+      ],
+      [
+       "Half of the students are shorter than 148 cm",
+       "STA-DATA9-MODE-MID"
+      ],
+      [
+       "148 students have the same height",
+       "STA-DATA9-MODE-FREQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In a test, 12 students are in the class 0-10, 6 in 10-20, 7 in 20-30, 10 in 30-40 and 5 in 40-50. Which is the modal class?",
+     "hint": "The modal class has the greatest frequency.",
+     "check": "max(12, 6, 7, 10, 5) == 12 and 12 + 6 < 20 and 12 + 6 + 7 >= 21",
+     "opts": [
+      [
+       "40-50",
+       "STA-DATA9-MODE-BIG"
+      ],
+      [
+       "0-10",
+       null
+      ],
+      [
+       "20-30",
+       "STA-DATA9-MODE-MID"
+      ],
+      [
+       "30-40",
+       "STA-DATA9-MODE-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The mode of 5, 8, 5, 9, 8, 5, 8 and x is 5, and there is no other mode. What is x?",
+     "hint": "How many times do 5 and 8 occur without x?",
+     "check": "sum(1 for v in (5, 8, 5, 9, 8, 5, 8, 5) if v == 5) == 4 and sum(1 for v in (5, 8, 5, 9, 8, 5, 8, 5) if v == 8) == 3",
+     "opts": [
+      [
+       "4",
+       "STA-DATA9-MODE-FREQ"
+      ],
+      [
+       "5",
+       null
+      ],
+      [
+       "8",
+       "STA-DATA9-MODE-COUNT"
+      ],
+      [
+       "9",
+       "STA-DATA9-MODE-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "On Monday a shop sells 9 shirts of size 36, 12 of size 38, 8 of size 40 and 9 of size 42. On Tuesday it sells only 7 shirts: 6 of size 40 and 1 of size 38. What is the mode of the sizes sold on the two days together?",
+     "hint": "Add the two days for each size.",
+     "check": "8 + 6 == 14 and 12 + 1 == 13 and max(9, 13, 14, 9) == 14",
+     "opts": [
+      [
+       "40",
+       null
+      ],
+      [
+       "38",
+       "STA-DATA9-MODE-COUNT"
+      ],
+      [
+       "14",
+       "STA-DATA9-MODE-FREQ"
+      ],
+      [
+       "42",
+       "STA-DATA9-MODE-BIG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In a table of marks, 9 marks has the frequency 4, 6 marks has the frequency 11 and 3 marks has the frequency 5. Which sentence is right?",
+     "hint": "First find the greatest frequency. Then read the marks beside it.",
+     "opts": [
+      [
+       "The mode is 3, as it occurs 5 times",
+       "STA-DATA9-MODE-COUNT"
+      ],
+      [
+       "The mode is 11, as it is the greatest frequency",
+       "STA-DATA9-MODE-FREQ"
+      ],
+      [
+       "The mode is 9, as it is the highest mark",
+       "STA-DATA9-MODE-BIG"
+      ],
+      [
+       "The mode is 6, as it occurs 11 times",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A shop sold 8 pairs of size 6, K pairs of size 7, 11 pairs of size 8 and 5 pairs of size 9. The only mode is 7, and fewer than 37 pairs were sold in all. What is K?",
+     "hint": "K must be greater than each other frequency.",
+     "check": "[k for k in range(40) if k > 11 and 8 + k + 11 + 5 < 37] == [12]",
+     "opts": [
+      [
+       "12",
+       null
+      ],
+      [
+       "11",
+       "STA-DATA9-MODE-COUNT"
+      ],
+      [
+       "13",
+       "STA-DATA9-MODE-COUNT"
+      ],
+      [
+       "7",
+       "STA-DATA9-MODE-FREQ"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "The runs in seven overs are 4, 9, 4, 12, 4, 10 and 9. Meena says that the mode is 3, Latha says that it is 12, and Kiran says that it is 4. Who is right?",
+     "hint": "Count how often each number of runs comes.",
+     "check": "sum(1 for v in (4, 9, 4, 12, 4, 10, 9) if v == 4) == 3 and sum(1 for v in (4, 9, 4, 12, 4, 10, 9) if v == 9) == 2",
+     "opts": [
+      [
+       "None of them, as 9 is in the middle when they are in order",
+       "STA-DATA9-MODE-MID"
+      ],
+      [
+       "Kiran, as 4 occurs more often than any other number",
+       null
+      ],
+      [
+       "Latha, as 12 is the greatest number of runs",
+       "STA-DATA9-MODE-BIG"
+      ],
+      [
+       "Meena, as the commonest number occurs 3 times",
+       "STA-DATA9-MODE-FREQ"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The marks of 54 students are: 0-10: 3 students, 10-20: 16, 20-30: 14, 30-40: 15, 40-50: 4, 50-60: 2. A new table is made with the classes 0-20, 20-40 and 40-60. Which is its modal class?",
+     "hint": "Find the frequencies of the three new classes.",
+     "check": "3 + 16 == 19 and 14 + 15 == 29 and 4 + 2 == 6 and max(19, 29, 6) == 29",
+     "opts": [
+      [
+       "0-20",
+       "STA-DATA9-MODE-COUNT"
+      ],
+      [
+       "29",
+       "STA-DATA9-MODE-FREQ"
+      ],
+      [
+       "20-40",
+       null
+      ],
+      [
+       "40-60",
+       "STA-DATA9-MODE-BIG"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "9.8",
+   "seq": 8,
+   "facts_from": "pp. 202-203, 209-210",
+   "name": "Deviation in the values of central tendency: choosing a suitable measure",
+   "mistakes": [
+    {
+     "code": "STA-DATA9-CHG-STAY",
+     "short": "CON",
+     "text": "Thinks that some or all of the measures stay the same: that only the mean moves when every value changes, or that a very large value does not affect the mean"
+    },
+    {
+     "code": "STA-DATA9-CHG-TIMES",
+     "short": "CON",
+     "text": "Uses the number of observations wrongly: adds the change once for each observation, instead of moving the measure by one such change"
+    },
+    {
+     "code": "STA-DATA9-CHG-OP",
+     "short": "CON",
+     "text": "Mixes up the operations: adds where every value was multiplied, multiplies or divides where it was added or reduced, or undoes the steps wrongly when working back"
+    },
+    {
+     "code": "STA-DATA9-CHG-ONE",
+     "short": "CON",
+     "text": "Treats a change in one value as if every value had changed, so that the mean and the median both move by the whole change"
+    },
+    {
+     "code": "STA-DATA9-CHG-PICK",
+     "short": "CON",
+     "text": "Chooses an unsuitable measure: the mean for things that are named and not measured, the mean when a few values are very large, or the mode or median where the total must be shared equally"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The mean of 10 observations is 12. Then 5 is added to every observation. What is the new mean?",
+     "hint": "Every value moves up by the same amount.",
+     "check": "(10*12 + 10*5)/10 == 17",
+     "opts": [
+      [
+       "12",
+       "STA-DATA9-CHG-STAY"
+      ],
+      [
+       "60",
+       "STA-DATA9-CHG-OP"
+      ],
+      [
+       "62",
+       "STA-DATA9-CHG-TIMES"
+      ],
+      [
+       "17",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The median of 10 observations is 13. Every observation is multiplied by 2. What is the new median?",
+     "hint": "The order of the values does not change.",
+     "check": "13*2 == 26",
+     "opts": [
+      [
+       "13",
+       "STA-DATA9-CHG-STAY"
+      ],
+      [
+       "15",
+       "STA-DATA9-CHG-OP"
+      ],
+      [
+       "33",
+       "STA-DATA9-CHG-TIMES"
+      ],
+      [
+       "26",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The monthly salaries of ten workers, in thousand rupees, are 11, 12, 13, 14, 15, 16, 17, 18, 90 and 95. Which measure shows best what a typical worker earns?",
+     "hint": "Two of the salaries are very different from the rest.",
+     "opts": [
+      [
+       "Mode, as it is always near the middle",
+       "STA-DATA9-CHG-PICK"
+      ],
+      [
+       "Mean, as the two very high salaries do not affect it",
+       "STA-DATA9-CHG-STAY"
+      ],
+      [
+       "Median, as the two very high salaries hardly affect it",
+       null
+      ],
+      [
+       "Mean, as it is always the best for salaries",
+       "STA-DATA9-CHG-PICK"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A city wants to know its most popular means of transport: bus, train, car or two-wheeler. Which measure is suitable?",
+     "hint": "Can you add a bus and a train, or put them in order of size?",
+     "opts": [
+      [
+       "Mode",
+       null
+      ],
+      [
+       "Mean or median, but not mode",
+       "STA-DATA9-CHG-PICK"
+      ],
+      [
+       "Median",
+       "STA-DATA9-CHG-PICK"
+      ],
+      [
+       "Mean",
+       "STA-DATA9-CHG-PICK"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The mode of 6, 7, 7 and 10 is 7. If 3 is added to each of the four numbers, what is the new mode?",
+     "hint": "Write the four new numbers.",
+     "check": "[v + 3 for v in (6, 7, 7, 10)] == [9, 10, 10, 13]",
+     "opts": [
+      [
+       "7",
+       "STA-DATA9-CHG-STAY"
+      ],
+      [
+       "21",
+       "STA-DATA9-CHG-OP"
+      ],
+      [
+       "19",
+       "STA-DATA9-CHG-TIMES"
+      ],
+      [
+       "10",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Some data have the mean 12.2, the mode 14 and the median 13. Every value is multiplied by 3. What are the new mean, mode and median, in this order?",
+     "hint": "All three measures follow the values.",
+     "check": "abs(12.2*3 - 36.6) < 0.001 and 14*3 == 42 and 13*3 == 39",
+     "opts": [
+      [
+       "36.6, 42, 39",
+       null
+      ],
+      [
+       "36.6, 14, 13",
+       "STA-DATA9-CHG-STAY"
+      ],
+      [
+       "15.2, 17, 16",
+       "STA-DATA9-CHG-OP"
+      ],
+      [
+       "12.2, 14, 13",
+       "STA-DATA9-CHG-STAY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The mean of 5 numbers is 20. Each of the numbers is made 4 less. What is the new mean?",
+     "hint": "By how much does the total go down?",
+     "check": "(5*20 - 5*4)/5 == 16",
+     "opts": [
+      [
+       "0",
+       "STA-DATA9-CHG-TIMES"
+      ],
+      [
+       "16",
+       null
+      ],
+      [
+       "5",
+       "STA-DATA9-CHG-OP"
+      ],
+      [
+       "20",
+       "STA-DATA9-CHG-STAY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "50 students in a hostel eat 200 idlis at breakfast. 20 more students will join. Which measure helps the cook to find how many more idlis to make?",
+     "hint": "The cook needs the number of idlis for one student.",
+     "opts": [
+      [
+       "Mode, as it gives the food that most students like",
+       "STA-DATA9-CHG-PICK"
+      ],
+      [
+       "Median, as half of the students eat less than it",
+       "STA-DATA9-CHG-PICK"
+      ],
+      [
+       "Median, as it does not need the total number of idlis",
+       "STA-DATA9-CHG-PICK"
+      ],
+      [
+       "Mean, as it gives equal shares of the total",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The marks of five students are 10, 12, 14, 16 and 18. The mean and the median are both 14. Then the 18 is corrected to 68. What happens?",
+     "hint": "Only one value has changed. Find both measures again.",
+     "check": "(10 + 12 + 14 + 16 + 68)/5 == 24 and (10 + 12 + 14 + 16 + 18)/5 == 14",
+     "opts": [
+      [
+       "The mean becomes 264, and the median stays 14",
+       "STA-DATA9-CHG-TIMES"
+      ],
+      [
+       "The mean and the median both stay 14",
+       "STA-DATA9-CHG-STAY"
+      ],
+      [
+       "The mean becomes 24, and the median stays 14",
+       null
+      ],
+      [
+       "The mean and the median both become 64",
+       "STA-DATA9-CHG-ONE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Every value in some data is multiplied by 2, and then 3 is added to it. The new mean is 31. What was the old mean?",
+     "hint": "Undo the last step first.",
+     "check": "(31 - 3)/2 == 14 and 14*2 + 3 == 31",
+     "opts": [
+      [
+       "12.5",
+       "STA-DATA9-CHG-OP"
+      ],
+      [
+       "17",
+       "STA-DATA9-CHG-OP"
+      ],
+      [
+       "14",
+       null
+      ],
+      [
+       "31",
+       "STA-DATA9-CHG-STAY"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "The rents of eight houses in a lane, in thousand rupees, are 5, 5, 6, 6, 6, 7, 7 and 60. An agent says, \"The mean rent is 12.75 thousand rupees, so this is what a house here usually costs.\" What is the best comment?",
+     "hint": "Compare 12.75 with the eight rents.",
+     "check": "(5 + 5 + 6 + 6 + 6 + 7 + 7 + 60)/8 == 12.75 and (6 + 6)/2 == 6",
+     "opts": [
+      [
+       "No measure is fairer, as the rent of 60 pulls all of them up equally",
+       "STA-DATA9-CHG-ONE"
+      ],
+      [
+       "The agent is right, as the mean is the fairest measure for all data",
+       "STA-DATA9-CHG-PICK"
+      ],
+      [
+       "The agent is right, as the rent of 60 has no effect on the mean",
+       "STA-DATA9-CHG-STAY"
+      ],
+      [
+       "The median, 6, is fairer, as the rent of 60 pulls the mean up",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The mean of 10 numbers is 15. Then 2 is added to just one of the numbers. What is the new mean?",
+     "hint": "By how much does the total change?",
+     "check": "(10*15 + 2)/10 == 15.2",
+     "opts": [
+      [
+       "17",
+       "STA-DATA9-CHG-ONE"
+      ],
+      [
+       "35",
+       "STA-DATA9-CHG-TIMES"
+      ],
+      [
+       "15.2",
+       null
+      ],
+      [
+       "15",
+       "STA-DATA9-CHG-STAY"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

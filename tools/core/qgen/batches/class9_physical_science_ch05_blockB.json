@@ -1,0 +1,994 @@
+{
+ "class": 9,
+ "subject": "Physical Science",
+ "chapter_no": 5,
+ "chapter_name": "Gravitation",
+ "source": "SCERT Telangana, Physical Science Class IX, English medium, 2025-26 edition, Chapter 5 Gravitation, pp. 75-81 (sections 5.4 to 5.7, Activities 5 to 12) with the summary and exercises",
+ "block": "B - weight and weightlessness, centre of gravity and stability",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "5.5",
+   "seq": 5,
+   "facts_from": "pp. 75-76",
+   "name": "Weight and weightlessness",
+   "mistakes": [
+    {
+     "code": "PS-GRAV9-WGT-MASS",
+     "short": "CON",
+     "text": "Takes mass and weight for the same thing: gives a weight in kilograms, or uses the number of kilograms as the number of newtons"
+    },
+    {
+     "code": "PS-GRAV9-WGT-NOPULL",
+     "short": "CON",
+     "text": "Thinks that a weightless body is one on which gravity does not act or which has lost its mass, instead of one that nothing supports while it falls freely"
+    },
+    {
+     "code": "PS-GRAV9-WGT-FORMULA",
+     "short": "FORM",
+     "text": "Uses W = mg wrongly: divides instead of multiplying, multiplies instead of dividing, adds or subtracts g, or takes g itself for the weight"
+    },
+    {
+     "code": "PS-GRAV9-WGT-SUPPORT",
+     "short": "CON",
+     "text": "Thinks that a spring balance, a scale or stretched rubber bands go on showing the full weight, or show even more, during free fall, instead of showing zero"
+    },
+    {
+     "code": "PS-GRAV9-WGT-PLACE",
+     "short": "CON",
+     "text": "Thinks that weight never changes from place to place, or that the mass changes when g changes, instead of the mass staying the same while the weight follows g"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the weight of a body on the Earth?",
+     "hint": "It is a force. Who exerts it?",
+     "opts": [
+      [
+       "The acceleration with which it falls",
+       "PS-GRAV9-WGT-FORMULA"
+      ],
+      [
+       "A fixed amount that is the same at every place",
+       "PS-GRAV9-WGT-PLACE"
+      ],
+      [
+       "The amount of matter that is in it",
+       "PS-GRAV9-WGT-MASS"
+      ],
+      [
+       "The force with which the Earth pulls it",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In which unit is weight measured?",
+     "hint": "Weight is a force.",
+     "opts": [
+      [
+       "Kilogram",
+       "PS-GRAV9-WGT-MASS"
+      ],
+      [
+       "Metre per second squared",
+       "PS-GRAV9-WGT-FORMULA"
+      ],
+      [
+       "Gram",
+       "PS-GRAV9-WGT-MASS"
+      ],
+      [
+       "Newton",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The mass of a bag is 5 kg. What is its weight? (Take g as 9.8 m/s^2.)",
+     "hint": "Use W = mg.",
+     "check": "isclose(5*9.8, 49)",
+     "opts": [
+      [
+       "49 N",
+       null
+      ],
+      [
+       "5 N",
+       "PS-GRAV9-WGT-MASS"
+      ],
+      [
+       "14.8 N",
+       "PS-GRAV9-WGT-FORMULA"
+      ],
+      [
+       "0.51 N",
+       "PS-GRAV9-WGT-FORMULA"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A load hangs from a spring balance. The balance and the load are dropped together and fall freely. What does the balance show during the fall?",
+     "hint": "Does the load still stretch the spring?",
+     "opts": [
+      [
+       "A greater reading than before",
+       "PS-GRAV9-WGT-SUPPORT"
+      ],
+      [
+       "The mass of the load, which never changes",
+       "PS-GRAV9-WGT-MASS"
+      ],
+      [
+       "Zero",
+       null
+      ],
+      [
+       "The same reading as before",
+       "PS-GRAV9-WGT-SUPPORT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why does a diver feel weightless while falling freely towards a pool?",
+     "hint": "What pushes on your feet when you stand?",
+     "opts": [
+      [
+       "The diver's mass becomes zero",
+       "PS-GRAV9-WGT-NOPULL"
+      ],
+      [
+       "The Earth stops pulling the diver",
+       "PS-GRAV9-WGT-NOPULL"
+      ],
+      [
+       "Gravity begins to act only at the water",
+       "PS-GRAV9-WGT-NOPULL"
+      ],
+      [
+       "Nothing pushes back to support the diver",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A stone weighs 98 N. What is its mass? (Take g as 9.8 m/s^2.)",
+     "hint": "Work back from W = mg.",
+     "check": "isclose(98/9.8, 10)",
+     "opts": [
+      [
+       "98 kg",
+       "PS-GRAV9-WGT-MASS"
+      ],
+      [
+       "10 kg",
+       null
+      ],
+      [
+       "88.2 kg",
+       "PS-GRAV9-WGT-FORMULA"
+      ],
+      [
+       "960.4 kg",
+       "PS-GRAV9-WGT-FORMULA"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "A stone rests on rubber bands tied across a tray, and the bands bend. The tray is dropped with the stone on it. What happens to the bands during the free fall?",
+     "hint": "The bands bend only when they have to hold something up.",
+     "opts": [
+      [
+       "They bend more, as the stone now presses harder",
+       "PS-GRAV9-WGT-SUPPORT"
+      ],
+      [
+       "They stay bent as before, as the stone is still on them",
+       "PS-GRAV9-WGT-SUPPORT"
+      ],
+      [
+       "They become straight, as they no longer support the stone",
+       null
+      ],
+      [
+       "They become straight, as the Earth no longer pulls the stone",
+       "PS-GRAV9-WGT-NOPULL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The mass of a box is 40 kg. It is taken from a place where g is 9.8 m/s^2 to a very high place where g is 9.6 m/s^2. What changes?",
+     "hint": "Which of the two depends on g?",
+     "check": "isclose(40*9.8 - 40*9.6, 8)",
+     "opts": [
+      [
+       "Neither changes: it stays the same box everywhere",
+       "PS-GRAV9-WGT-PLACE"
+      ],
+      [
+       "Its weight falls by 8 N, and its mass stays 40 kg",
+       null
+      ],
+      [
+       "Its weight falls by 8 kg, and its mass falls by 8 kg",
+       "PS-GRAV9-WGT-MASS"
+      ],
+      [
+       "Its weight falls by 8 N, and its mass falls below 40 kg",
+       "PS-GRAV9-WGT-PLACE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "When is the reading of a weighing machine under your feet equal to your true weight, mg?",
+     "hint": "The machine shows how hard it has to push you up.",
+     "opts": [
+      [
+       "Only when the machine is marked in kilograms",
+       "PS-GRAV9-WGT-MASS"
+      ],
+      [
+       "When you stand still on it on a firm floor",
+       null
+      ],
+      [
+       "At all times, whether you stand still or fall",
+       "PS-GRAV9-WGT-SUPPORT"
+      ],
+      [
+       "When you and the machine are falling freely",
+       "PS-GRAV9-WGT-SUPPORT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A 3 kg load hangs at rest from a spring balance, which shows 29.4 N. Then the balance and the load fall freely near the ground. What are the mass, the Earth's pull and the reading during the fall?",
+     "hint": "Check the three one at a time.",
+     "check": "isclose(3*9.8, 29.4)",
+     "opts": [
+      [
+       "3 kg, 29.4 N and 0 N",
+       null
+      ],
+      [
+       "3 kg, 0 N and 0 N",
+       "PS-GRAV9-WGT-NOPULL"
+      ],
+      [
+       "0 kg, 0 N and 0 N",
+       "PS-GRAV9-WGT-NOPULL"
+      ],
+      [
+       "3 kg, 29.4 N and 29.4 N",
+       "PS-GRAV9-WGT-SUPPORT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A 2 kg book is on a scale. The scale and the book are dropped together, and the scale shows 0 during the fall. Anu says, \"So the Earth does not pull the book now.\" What is the best reply? (Take g as 9.8 m/s^2.)",
+     "hint": "Why does the book fall at all?",
+     "check": "isclose(2*9.8, 19.6)",
+     "opts": [
+      [
+       "She is right: a body with no reading on a scale has no pull on it",
+       "PS-GRAV9-WGT-NOPULL"
+      ],
+      [
+       "She is wrong: the pull is still 19.6 N, but the scale does not support the book",
+       null
+      ],
+      [
+       "She read it wrongly: a good scale would still show 19.6 N in free fall",
+       "PS-GRAV9-WGT-SUPPORT"
+      ],
+      [
+       "She is wrong: the pull is still 2 kg, as the book has not changed",
+       "PS-GRAV9-WGT-MASS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Box A has a mass of 6 kg. Box B has a weight of 49 N. Which box weighs more, and by how much? (Take g as 9.8 m/s^2.)",
+     "hint": "Bring both to newtons.",
+     "check": "isclose(6*9.8 - 49, 9.8)",
+     "opts": [
+      [
+       "A, by 9.8 N",
+       null
+      ],
+      [
+       "B, by 43 N",
+       "PS-GRAV9-WGT-MASS"
+      ],
+      [
+       "B, by 48.4 N",
+       "PS-GRAV9-WGT-FORMULA"
+      ],
+      [
+       "A, by 1 N",
+       "PS-GRAV9-WGT-MASS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.6",
+   "seq": 6,
+   "facts_from": "pp. 76-78",
+   "name": "Centre of gravity",
+   "mistakes": [
+    {
+     "code": "PS-GRAV9-CGR-INSIDE",
+     "short": "CON",
+     "text": "Thinks that the centre of gravity must be a point in the material of the body, instead of a point that can lie in empty space, as in a ring"
+    },
+    {
+     "code": "PS-GRAV9-CGR-HEAVY",
+     "short": "CON",
+     "text": "Puts the centre of gravity right at the heaviest, lowest or end part of the body, or thinks all the matter is there, instead of at the average position of the weight"
+    },
+    {
+     "code": "PS-GRAV9-CGR-MIDDLE",
+     "short": "CON",
+     "text": "Thinks that the centre of gravity is always at the middle of the length, even when the weight is not spread evenly"
+    },
+    {
+     "code": "PS-GRAV9-CGR-HANG",
+     "short": "MECH",
+     "text": "Goes wrong with hanging a body to find the centre of gravity: thinks one line is enough, or that the centre of gravity is at or above the point of hanging or to one side, instead of below it, where two lines cross"
+    },
+    {
+     "code": "PS-GRAV9-CGR-SHIFT",
+     "short": "CON",
+     "text": "Is wrong about when the centre of gravity moves: thinks it stays in place when the shape or the load changes, moves by the wrong amount or the wrong way, or follows the finger that holds the body"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the centre of gravity of a body?",
+     "hint": "It lets us use one force in place of many small ones.",
+     "opts": [
+      [
+       "The point from which it is hung",
+       "PS-GRAV9-CGR-HANG"
+      ],
+      [
+       "The point at which its whole weight appears to act",
+       null
+      ],
+      [
+       "The point that divides its length into two halves",
+       "PS-GRAV9-CGR-MIDDLE"
+      ],
+      [
+       "The point at which all its matter is packed",
+       "PS-GRAV9-CGR-HEAVY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Where is the centre of gravity of a uniform metre scale?",
+     "hint": "Its weight is spread evenly.",
+     "opts": [
+      [
+       "At any mark from which it is hung",
+       "PS-GRAV9-CGR-HANG"
+      ],
+      [
+       "At the 0 cm mark",
+       "PS-GRAV9-CGR-HEAVY"
+      ],
+      [
+       "At the 100 cm mark",
+       "PS-GRAV9-CGR-HEAVY"
+      ],
+      [
+       "At the 50 cm mark",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Where is the centre of gravity of a uniform ring?",
+     "hint": "It need not be a point that you can touch.",
+     "opts": [
+      [
+       "At a point on the metal of the ring",
+       "PS-GRAV9-CGR-INSIDE"
+      ],
+      [
+       "Nowhere, as its centre is empty",
+       "PS-GRAV9-CGR-INSIDE"
+      ],
+      [
+       "At the lowest point of the ring",
+       "PS-GRAV9-CGR-HEAVY"
+      ],
+      [
+       "At its centre, in the empty space",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A uniform square card hangs freely from a pin through a hole near its edge and has come to rest. Where is its centre of gravity?",
+     "hint": "Think of a weight at the end of a thread.",
+     "opts": [
+      [
+       "Straight below the pin",
+       null
+      ],
+      [
+       "At the hole with the pin",
+       "PS-GRAV9-CGR-HANG"
+      ],
+      [
+       "Level with the pin, to one side",
+       "PS-GRAV9-CGR-HANG"
+      ],
+      [
+       "Straight above the pin",
+       "PS-GRAV9-CGR-HANG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "We can balance a uniform metre scale on one finger. Why does one upward push hold up the whole scale?",
+     "hint": "Many small pulls act like one pull.",
+     "opts": [
+      [
+       "The push acts at the point where the whole weight seems to act",
+       null
+      ],
+      [
+       "Any body of any shape balances at the middle of its length",
+       "PS-GRAV9-CGR-MIDDLE"
+      ],
+      [
+       "The scale has no weight in any part other than the middle",
+       "PS-GRAV9-CGR-HEAVY"
+      ],
+      [
+       "The centre of gravity moves to wherever the finger is put",
+       "PS-GRAV9-CGR-SHIFT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "You want to find the centre of gravity of a flat card with an odd shape. Which method works?",
+     "hint": "One line tells you the line, but not the point on it.",
+     "opts": [
+      [
+       "Measure its greatest length and mark the middle of this length",
+       "PS-GRAV9-CGR-MIDDLE"
+      ],
+      [
+       "Hang it from two different points and see where the lines cross",
+       null
+      ],
+      [
+       "Hang it from one point and draw one straight line down from it",
+       "PS-GRAV9-CGR-HANG"
+      ],
+      [
+       "Find its widest part and mark a point at the edge of this part",
+       "PS-GRAV9-CGR-HEAVY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A uniform metre scale has its centre of gravity at 50 cm. A lump of clay as heavy as the scale is stuck at the 100 cm mark. Where is the centre of gravity of the two together?",
+     "hint": "Take the average of the two positions.",
+     "check": "(50 + 100)/2 == 75",
+     "opts": [
+      [
+       "At 50 cm",
+       "PS-GRAV9-CGR-SHIFT"
+      ],
+      [
+       "At 25 cm",
+       "PS-GRAV9-CGR-SHIFT"
+      ],
+      [
+       "At 75 cm",
+       null
+      ],
+      [
+       "At 100 cm",
+       "PS-GRAV9-CGR-HEAVY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "A cricket bat has a light handle and a heavy blade. Where will it balance on one finger?",
+     "hint": "More of the weight is on one side of the middle.",
+     "opts": [
+      [
+       "Between its middle and the end of the blade",
+       null
+      ],
+      [
+       "At any point where the finger is placed",
+       "PS-GRAV9-CGR-SHIFT"
+      ],
+      [
+       "At the very end of the blade",
+       "PS-GRAV9-CGR-HEAVY"
+      ],
+      [
+       "Exactly at the middle of its full length",
+       "PS-GRAV9-CGR-MIDDLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "A gymnast stands straight, and then bends far forward to touch the toes. What happens to the centre of gravity of the body?",
+     "hint": "The body now has the shape of an arch.",
+     "opts": [
+      [
+       "It stays at the same place, as the weight is the same",
+       "PS-GRAV9-CGR-SHIFT"
+      ],
+      [
+       "It moves to the feet, as the feet are the lowest part of the body",
+       "PS-GRAV9-CGR-HEAVY"
+      ],
+      [
+       "It moves forward, but it can never lie outside the body",
+       "PS-GRAV9-CGR-INSIDE"
+      ],
+      [
+       "It moves forward, and may even lie outside the body",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A flat card is ruled in squares: x goes from 0 to 12 and y from 0 to 8. Hung from one hole, its vertical line is x = 4. Hung from another hole, its line is y = x - 1. Where is its centre of gravity?",
+     "hint": "It must be on both lines.",
+     "check": "4 - 1 == 3",
+     "opts": [
+      [
+       "At any point of the line x = 4",
+       "PS-GRAV9-CGR-HANG"
+      ],
+      [
+       "At x = 4, y = 0",
+       "PS-GRAV9-CGR-HEAVY"
+      ],
+      [
+       "At x = 4, y = 3",
+       null
+      ],
+      [
+       "At x = 6, y = 4",
+       "PS-GRAV9-CGR-MIDDLE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A uniform ring of radius 10 cm is hung from two different points in turn. Both vertical lines pass through a point 10 cm from every part of the ring. Mohan says that this point cannot be the centre of gravity. What is the best reply?",
+     "hint": "Must there be metal at the point where weight seems to act?",
+     "check": "(10 + 10)/2 == 10",
+     "opts": [
+      [
+       "He is right: the point is in empty space, where no weight can act",
+       "PS-GRAV9-CGR-INSIDE"
+      ],
+      [
+       "He is right: the point must be at the lowest part of the ring",
+       "PS-GRAV9-CGR-HEAVY"
+      ],
+      [
+       "He is wrong: the lines cross there, and it need not have any metal",
+       null
+      ],
+      [
+       "He is wrong: but the first line alone was enough to fix the point",
+       "PS-GRAV9-CGR-HANG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A uniform metre scale, with its centre of gravity at 50 cm, carries two lumps of clay at the 20 cm and 80 cm marks. Each lump is as heavy as the scale. The lump at 80 cm is moved to 95 cm. Where is the centre of gravity of the whole now?",
+     "hint": "Three equal weights are at three positions. Find the average.",
+     "check": "(50 + 20 + 95)/3 == 55 and (50 + 20 + 80)/3 == 50",
+     "opts": [
+      [
+       "At 65 cm",
+       "PS-GRAV9-CGR-SHIFT"
+      ],
+      [
+       "At 55 cm",
+       null
+      ],
+      [
+       "At 95 cm",
+       "PS-GRAV9-CGR-HEAVY"
+      ],
+      [
+       "At 50 cm",
+       "PS-GRAV9-CGR-SHIFT"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.7",
+   "seq": 7,
+   "facts_from": "p. 78",
+   "name": "Stability of objects",
+   "mistakes": [
+    {
+     "code": "PS-GRAV9-STB-LEAN",
+     "short": "CON",
+     "text": "Thinks that any body that leans or hangs out must fall, instead of checking whether the vertical line from its centre of gravity falls inside the base"
+    },
+    {
+     "code": "PS-GRAV9-STB-HIGH",
+     "short": "CON",
+     "text": "Thinks that a higher centre of gravity makes a body steadier, instead of a lower one"
+    },
+    {
+     "code": "PS-GRAV9-STB-BASE",
+     "short": "CON",
+     "text": "Thinks that a narrower base makes a body steadier, instead of a wider one"
+    },
+    {
+     "code": "PS-GRAV9-STB-WEIGHT",
+     "short": "CON",
+     "text": "Decides by weight alone: thinks that heavy bodies cannot topple, that light ones must, or that equal weights mean equal stability"
+    },
+    {
+     "code": "PS-GRAV9-STB-BODY",
+     "short": "CON",
+     "text": "Explains the way we hold our body by a change in the weight or by the strength of our limbs, instead of by keeping the centre of gravity over the feet"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "When is a body stable?",
+     "hint": "Imagine a thread with a weight, hung from the centre of gravity.",
+     "opts": [
+      [
+       "When the vertical line from its centre of gravity falls inside its base",
+       null
+      ],
+      [
+       "When its centre of gravity is as high above its base as possible",
+       "PS-GRAV9-STB-HIGH"
+      ],
+      [
+       "When its weight is greater than that of the bodies around it",
+       "PS-GRAV9-STB-WEIGHT"
+      ],
+      [
+       "When it stands fully upright and does not lean to any side",
+       "PS-GRAV9-STB-LEAN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The leaning tower of Pisa leans, but it does not topple. Why?",
+     "hint": "Where does the line from its centre of gravity meet the ground?",
+     "opts": [
+      [
+       "Something must hold it up, as a leaning body always falls",
+       "PS-GRAV9-STB-LEAN"
+      ],
+      [
+       "The line from its centre of gravity falls inside its base",
+       null
+      ],
+      [
+       "It is too heavy to be turned over by its own weight",
+       "PS-GRAV9-STB-WEIGHT"
+      ],
+      [
+       "Its centre of gravity is very high above the ground",
+       "PS-GRAV9-STB-HIGH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why does a person with a heavy load on the back bend forward?",
+     "hint": "The load shifts the centre of gravity backward.",
+     "opts": [
+      [
+       "To let the strong arms carry the weight",
+       "PS-GRAV9-STB-BODY"
+      ],
+      [
+       "To raise the centre of gravity for more balance",
+       "PS-GRAV9-STB-HIGH"
+      ],
+      [
+       "To bring the centre of gravity back over the feet",
+       null
+      ],
+      [
+       "To make the weight of the load smaller",
+       "PS-GRAV9-STB-BODY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Four lamps have the same weight. Which one is the hardest to topple?",
+     "hint": "Think of the base and of the height.",
+     "opts": [
+      [
+       "All are the same, as their weights are the same",
+       "PS-GRAV9-STB-WEIGHT"
+      ],
+      [
+       "One with a wide base and a high centre of gravity",
+       "PS-GRAV9-STB-HIGH"
+      ],
+      [
+       "One with a narrow base and a low centre of gravity",
+       "PS-GRAV9-STB-BASE"
+      ],
+      [
+       "One with a wide base and a low centre of gravity",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A man standing in a moving bus keeps his feet apart. How does this help him?",
+     "hint": "What does he make bigger?",
+     "opts": [
+      [
+       "It makes his base wider",
+       null
+      ],
+      [
+       "It raises his centre of gravity",
+       "PS-GRAV9-STB-HIGH"
+      ],
+      [
+       "It makes his base narrower",
+       "PS-GRAV9-STB-BASE"
+      ],
+      [
+       "It makes him heavier, and heavy bodies cannot topple",
+       "PS-GRAV9-STB-WEIGHT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Ravi stands with his back and heels against a wall. He cannot touch his toes without falling forward. Why?",
+     "hint": "What do your hips do when you bend in open space?",
+     "opts": [
+      [
+       "The wall adds to his weight when he starts to bend forward",
+       "PS-GRAV9-STB-BODY"
+      ],
+      [
+       "His centre of gravity gets too low for him to stay balanced",
+       "PS-GRAV9-STB-HIGH"
+      ],
+      [
+       "He cannot move his hips back to keep the centre of gravity over his feet",
+       null
+      ],
+      [
+       "The wall takes away the strength of his legs when he bends",
+       "PS-GRAV9-STB-BODY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A box has a base 20 cm wide. It is tilted a little so that the vertical line from its centre of gravity meets the base 8 cm from the middle of the base. Will it topple?",
+     "hint": "How far is it from the middle to the edge of the base?",
+     "check": "8 < 20/2 and 20/2 - 8 == 2",
+     "opts": [
+      [
+       "No, as the line is still 2 cm inside the edge",
+       null
+      ],
+      [
+       "It cannot be known without the weight of the box",
+       "PS-GRAV9-STB-WEIGHT"
+      ],
+      [
+       "No, as tilting has raised its centre of gravity",
+       "PS-GRAV9-STB-HIGH"
+      ],
+      [
+       "Yes, as a box that has been tilted must fall",
+       "PS-GRAV9-STB-LEAN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "You sit straight on a chair with your feet in front of it. You cannot get up without bending your body or legs. Why?",
+     "hint": "Where is your centre of gravity, and where are your feet?",
+     "opts": [
+      [
+       "Your centre of gravity is too low when you sit",
+       "PS-GRAV9-STB-HIGH"
+      ],
+      [
+       "You are too heavy, and a light person can do it",
+       "PS-GRAV9-STB-WEIGHT"
+      ],
+      [
+       "Your centre of gravity is not over your feet",
+       null
+      ],
+      [
+       "Your weight becomes greater when you sit",
+       "PS-GRAV9-STB-BODY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "A bus carries heavy bags. Is it safer to put them on the roof or on the floor, and why?",
+     "hint": "Think of what the bags do to the centre of gravity.",
+     "opts": [
+      [
+       "On the roof, as the bags then take up less of the floor",
+       "PS-GRAV9-STB-BASE"
+      ],
+      [
+       "Either way, as the total weight is the same",
+       "PS-GRAV9-STB-WEIGHT"
+      ],
+      [
+       "On the roof, as this makes the centre of gravity high",
+       "PS-GRAV9-STB-HIGH"
+      ],
+      [
+       "On the floor, as this keeps the centre of gravity low",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Boxes A and B have equal weights and are both leaning. A's base is 30 cm wide and B's is 20 cm wide. For each box, the vertical line from the centre of gravity meets the ground 12 cm from the middle of the base. Which will topple?",
+     "hint": "Take half of each base.",
+     "check": "12 < 30/2 and 12 > 20/2",
+     "opts": [
+      [
+       "Only A",
+       "PS-GRAV9-STB-BASE"
+      ],
+      [
+       "Both A and B",
+       "PS-GRAV9-STB-LEAN"
+      ],
+      [
+       "Only B",
+       null
+      ],
+      [
+       "Neither A nor B",
+       "PS-GRAV9-STB-WEIGHT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A uniform book 20 cm wide lies on a table and is pushed out over the edge. Ravi says that it will stay when 9 cm is over the edge but will fall when 12 cm is over the edge. Is he right?",
+     "hint": "Where is the centre of gravity of the book?",
+     "check": "9 < 20/2 and 12 > 20/2",
+     "opts": [
+      [
+       "No, it stays in both cases, as its weight does not change",
+       "PS-GRAV9-STB-WEIGHT"
+      ],
+      [
+       "Yes, as its centre of gravity passes the edge after 10 cm",
+       null
+      ],
+      [
+       "No, it falls in both cases, as a part of it hangs out",
+       "PS-GRAV9-STB-LEAN"
+      ],
+      [
+       "No, it falls at 9 cm and stays at 12 cm, as it rests on less",
+       "PS-GRAV9-STB-BASE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Two lamps have equal weights and bases 20 cm wide. The centre of gravity is 15 cm high in lamp P and 45 cm high in lamp Q. When both are tilted equally, the vertical line from P's centre of gravity moves 4 cm from the middle of the base, and Q's moves 3 times as far. What happens?",
+     "hint": "Compare each shift with half of the base.",
+     "check": "4 < 20/2 and 4*45/15 > 20/2",
+     "opts": [
+      [
+       "Both of them stay",
+       "PS-GRAV9-STB-WEIGHT"
+      ],
+      [
+       "Both of them topple",
+       "PS-GRAV9-STB-LEAN"
+      ],
+      [
+       "Q stays and P topples",
+       "PS-GRAV9-STB-HIGH"
+      ],
+      [
+       "P stays and Q topples",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

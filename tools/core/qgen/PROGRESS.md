@@ -364,150 +364,150 @@ Languages wait. Topic codes and names are the ones in the database. Each block b
 
 | Chapter | Block | Topics | Status |
 |---|---|---|---|
-| 1 Real Numbers | A | 1.1, 1.2, 1.3, 1.4, 1.5 | to do |
-| 1 Real Numbers | B | 1.6, 1.7, 1.8, 1.9 | to do |
-| 2 Polynomials and Factorisation | A | 2.1a, 2.1b, 2.1c, 2.2a | to do |
-| 2 Polynomials and Factorisation | B | 2.2b, 2.2c, 2.3a, 2.3b | to do |
-| 2 Polynomials and Factorisation | C | 2.3c, 2.4a, 2.4b, 2.5a | to do |
-| 2 Polynomials and Factorisation | D | 2.5b, 2.5c, 2.5d, 2.5e | to do |
-| 2 Polynomials and Factorisation | E | 2.6a, 2.6b, 2.6c, 2.6d | to do |
-| 3 The Elements of Geometry | A | 3.1, 3.2, 3.3 | to do |
-| 3 The Elements of Geometry | B | 3.4, 3.5, 3.6 | to do |
-| 4 Lines and Angles | A | 4.1, 4.2, 4.10, 4.3, 4.4 | to do |
-| 4 Lines and Angles | B | 4.5, 4.6, 4.7, 4.8, 4.9 | to do |
-| 5 Co-Ordinate Geometry | A | 5.1, 5.2, 5.3 | to do |
-| 5 Co-Ordinate Geometry | B | 5.4, 5.5, 5.6 | to do |
-| 6 Linear Equations in Two variables | A | 6.1, 6.2, 6.3, 6.4 | to do |
-| 6 Linear Equations in Two variables | B | 6.5, 6.6, 6.7 | to do |
-| 7 Triangles | A | 7.1, 7.2, 7.3, 7.4 | to do |
-| 7 Triangles | B | 7.5, 7.6, 7.7, 7.8 | to do |
-| 8 Quadrilaterals | A | 8.1, 8.2, 8.3, 8.4 | to do |
-| 8 Quadrilaterals | B | 8.5, 8.6, 8.7, 8.8 | to do |
-| 9 Statistics | A | 9.1, 9.2, 9.3, 9.4 | to do |
-| 9 Statistics | B | 9.5, 9.6, 9.7, 9.8 | to do |
-| 10 Surface areas and Volumes | A | 10.1, 10.2, 10.3, 10.4 | to do |
-| 10 Surface areas and Volumes | B | 10.5, 10.6, 10.7, 10.8 | to do |
-| 11 Areas | A | 11.1, 11.2, 11.3 | to do |
-| 11 Areas | B | 11.4, 11.5, 11.6 | to do |
-| 12 Circles | A | 12.1, 12.2, 12.3, 12.4 | to do |
-| 12 Circles | B | 12.5, 12.6, 12.7, 12.8 | to do |
-| 13 Geometrical Constructions | A | 13.1, 13.2, 13.3 | to do |
-| 13 Geometrical Constructions | B | 13.4, 13.5, 13.6 | to do |
-| 14 Probability | A | 14.1, 14.2, 14.3, 14.4 | to do |
-| 14 Probability | B | 14.5, 14.6, 14.7 | to do |
-| 15 Proofs in Mathematics | A | 15.1, 15.2, 15.3 | to do |
-| 15 Proofs in Mathematics | B | 15.4, 15.5, 15.6 | to do |
+| 1 Real Numbers | A | 1.1, 1.2, 1.3, 1.4, 1.5 | drafted (60) |
+| 1 Real Numbers | B | 1.6, 1.7, 1.8, 1.9 | drafted (48) |
+| 2 Polynomials and Factorisation | A | 2.1a, 2.1b, 2.1c, 2.2a | drafted (48) |
+| 2 Polynomials and Factorisation | B | 2.2b, 2.2c, 2.3a, 2.3b | drafted (48) |
+| 2 Polynomials and Factorisation | C | 2.3c, 2.4a, 2.4b, 2.5a | drafted (48) |
+| 2 Polynomials and Factorisation | D | 2.5b, 2.5c, 2.5d, 2.5e | drafted (48) |
+| 2 Polynomials and Factorisation | E | 2.6a, 2.6b, 2.6c, 2.6d | drafted (48) |
+| 3 The Elements of Geometry | A | 3.1, 3.2, 3.3 | drafted (36) |
+| 3 The Elements of Geometry | B | 3.4, 3.5, 3.6 | drafted (36) |
+| 4 Lines and Angles | A | 4.1, 4.2, 4.10, 4.3, 4.4 | drafted (60) |
+| 4 Lines and Angles | B | 4.5, 4.6, 4.7, 4.8, 4.9 | drafted (60) |
+| 5 Co-Ordinate Geometry | A | 5.1, 5.2, 5.3 | drafted (36) |
+| 5 Co-Ordinate Geometry | B | 5.4, 5.5, 5.6 | drafted (36) |
+| 6 Linear Equations in Two variables | A | 6.1, 6.2, 6.3, 6.4 | drafted (48) |
+| 6 Linear Equations in Two variables | B | 6.5, 6.6, 6.7 | drafted (36) |
+| 7 Triangles | A | 7.1, 7.2, 7.3, 7.4 | drafted (48) |
+| 7 Triangles | B | 7.5, 7.6, 7.7, 7.8 | drafted (48) |
+| 8 Quadrilaterals | A | 8.1, 8.2, 8.3, 8.4 | drafted (48) |
+| 8 Quadrilaterals | B | 8.5, 8.6, 8.7, 8.8 | drafted (48) |
+| 9 Statistics | A | 9.1, 9.2, 9.3, 9.4 | drafted (48) |
+| 9 Statistics | B | 9.5, 9.6, 9.7, 9.8 | drafted (48) |
+| 10 Surface areas and Volumes | A | 10.1, 10.2, 10.3, 10.4 | drafted (48) |
+| 10 Surface areas and Volumes | B | 10.5, 10.6, 10.7, 10.8 | drafted (48) |
+| 11 Areas | A | 11.1, 11.2, 11.3 | drafted (36) |
+| 11 Areas | B | 11.4, 11.5, 11.6 | drafted (36) |
+| 12 Circles | A | 12.1, 12.2, 12.3, 12.4 | drafted (48) |
+| 12 Circles | B | 12.5, 12.6, 12.7, 12.8 | drafted (48) |
+| 13 Geometrical Constructions | A | 13.1, 13.2, 13.3 | drafted (36) |
+| 13 Geometrical Constructions | B | 13.4, 13.5, 13.6 | drafted (36) |
+| 14 Probability | A | 14.1, 14.2, 14.3, 14.4 | drafted (48) |
+| 14 Probability | B | 14.5, 14.6, 14.7 | drafted (36) |
+| 15 Proofs in Mathematics | A | 15.1, 15.2, 15.3 | drafted (36) |
+| 15 Proofs in Mathematics | B | 15.4, 15.5, 15.6 | drafted (36) |
 
 ### Class 9 Physical Science
 
 | Chapter | Block | Topics | Status |
 |---|---|---|---|
-| 1 Matter around us | A | 1.1, 1.2, 1.10, 1.3, 1.4 | to do |
-| 1 Matter around us | B | 1.6, 1.5, 1.7, 1.8, 1.9 | to do |
-| 2 Motion | A | 2.1, 2.2, 2.3, 2.4, 2.5 | to do |
-| 2 Motion | B | 2.6, 2.7, 2.8, 2.10, 2.9 | to do |
-| 3 Laws of motion | A | 3.1, 3.2, 3.3, 3.4, 3.5 | to do |
-| 3 Laws of motion | B | 3.6, 3.7, 3.8, 3.9, 3.10 | to do |
-| 4 Refraction of light at plane surfaces | A | 4.1, 4.2, 4.3, 4.4 | to do |
-| 4 Refraction of light at plane surfaces | B | 4.5, 4.6, 4.7 | to do |
-| 5 Gravitation | A | 5.1, 5.2, 5.3, 5.4 | to do |
-| 5 Gravitation | B | 5.5, 5.6, 5.7 | to do |
-| 6 Is matter pure? | A | 6.1, 6.2, 6.3, 6.4, 6.5 | to do |
-| 6 Is matter pure? | B | 6.6, 6.7, 6.8, 6.9 | to do |
-| 7 Atoms and molecules and chemical reactions | A | 7.1, 7.2, 7.3, 7.4, 7.6 | to do |
-| 7 Atoms and molecules and chemical reactions | B | 7.7, 7.5, 7.8, 7.9, 7.10 | to do |
-| 7 Atoms and molecules and chemical reactions | C | 7.11, 7.12, 7.13, 7.14 | to do |
-| 8 Floating bodies | A | 8.1, 8.2, 8.9, 8.3, 8.10 | to do |
-| 8 Floating bodies | B | 8.5, 8.4, 8.6, 8.7, 8.8 | to do |
-| 9 What is inside the atom | A | 9.1, 9.2, 9.3, 9.9, 9.4 | to do |
-| 9 What is inside the atom | B | 9.5, 9.6, 9.7, 9.8 | to do |
-| 10 Work and energy | A | 10.1, 10.2, 10.3, 10.4, 10.5 | to do |
-| 10 Work and energy | B | 10.6, 10.7, 10.8, 10.9, 10.10 | to do |
-| 11 Heat | A | 11.1, 11.2, 11.3, 11.4 | to do |
-| 11 Heat | B | 11.11, 11.5, 11.6, 11.7 | to do |
-| 11 Heat | C | 11.8, 11.9, 11.10 | to do |
-| 12 Sound | A | 12.1, 12.2, 12.3, 12.4, 12.5 | to do |
-| 12 Sound | B | 12.6, 12.7, 12.8, 12.9, 12.10 | to do |
+| 1 Matter around us | A | 1.1, 1.2, 1.10, 1.3, 1.4 | drafted (60) |
+| 1 Matter around us | B | 1.6, 1.5, 1.7, 1.8, 1.9 | drafted (60) |
+| 2 Motion | A | 2.1, 2.2, 2.3, 2.4, 2.5 | drafted (60) |
+| 2 Motion | B | 2.6, 2.7, 2.8, 2.10, 2.9 | drafted (60) |
+| 3 Laws of motion | A | 3.1, 3.2, 3.3, 3.4, 3.5 | drafted (60) |
+| 3 Laws of motion | B | 3.6, 3.7, 3.8, 3.9, 3.10 | drafted (60) |
+| 4 Refraction of light at plane surfaces | A | 4.1, 4.2, 4.3, 4.4 | drafted (48) |
+| 4 Refraction of light at plane surfaces | B | 4.5, 4.6, 4.7 | drafted (36) |
+| 5 Gravitation | A | 5.1, 5.2, 5.3, 5.4 | drafted (48) |
+| 5 Gravitation | B | 5.5, 5.6, 5.7 | drafted (36) |
+| 6 Is matter pure? | A | 6.1, 6.2, 6.3, 6.4, 6.5 | drafted (60) |
+| 6 Is matter pure? | B | 6.6, 6.7, 6.8, 6.9 | drafted (48) |
+| 7 Atoms and molecules and chemical reactions | A | 7.1, 7.2, 7.3, 7.4, 7.6 | drafted (60) |
+| 7 Atoms and molecules and chemical reactions | B | 7.7, 7.5, 7.8, 7.9, 7.10 | drafted (60) |
+| 7 Atoms and molecules and chemical reactions | C | 7.11, 7.12, 7.13, 7.14 | drafted (48) |
+| 8 Floating bodies | A | 8.1, 8.2, 8.9, 8.3, 8.10 | drafted (60) |
+| 8 Floating bodies | B | 8.5, 8.4, 8.6, 8.7, 8.8 | drafted (60) |
+| 9 What is inside the atom | A | 9.1, 9.2, 9.3, 9.9, 9.4 | drafted (60) |
+| 9 What is inside the atom | B | 9.5, 9.6, 9.7, 9.8 | drafted (48) |
+| 10 Work and energy | A | 10.1, 10.2, 10.3, 10.4, 10.5 | drafted (60) |
+| 10 Work and energy | B | 10.6, 10.7, 10.8, 10.9, 10.10 | drafted (60) |
+| 11 Heat | A | 11.1, 11.2, 11.3, 11.4 | drafted (48) |
+| 11 Heat | B | 11.11, 11.5, 11.6, 11.7 | drafted (48) |
+| 11 Heat | C | 11.8, 11.9, 11.10 | drafted (36) |
+| 12 Sound | A | 12.1, 12.2, 12.3, 12.4, 12.5 | drafted (60) |
+| 12 Sound | B | 12.6, 12.7, 12.8, 12.9, 12.10 | drafted (60) |
 
 ### Class 9 Biological Science
 
 | Chapter | Block | Topics | Status |
 |---|---|---|---|
 | 1 Cell - Structure and Functions | A | 1.10, 1.2, 1.3, 1.4 | drafted (48) |
-| 1 Cell - Structure and Functions | B | 1.9, 1.5, 1.6, 1.7 | to do |
-| 1 Cell - Structure and Functions | C | 1.11, 1.8, 1.12, 1.1 | to do |
-| 2 Plant Tissues | A | 2.7, 2.1, 2.2, 2.3 | to do |
-| 2 Plant Tissues | B | 2.4, 2.5, 2.6 | to do |
-| 3 Animal Tissues | A | 3.1, 3.2, 3.3, 3.4 | to do |
-| 3 Animal Tissues | B | 3.7, 3.5, 3.6 | to do |
-| 4 Transportation of materials through Plasma Membrane | A | 4.1, 4.9, 4.3, 4.11 | to do |
-| 4 Transportation of materials through Plasma Membrane | B | 4.10, 4.4, 4.8, 4.7 | to do |
-| 4 Transportation of materials through Plasma Membrane | C | 4.2, 4.12, 4.5, 4.6 | to do |
-| 5 Diversity in Living Organisms - Classification | A | 5.11, 5.12, 5.1, 5.13, 5.2 | to do |
-| 5 Diversity in Living Organisms - Classification | B | 5.3, 5.14, 5.4, 5.5, 5.6 | to do |
-| 5 Diversity in Living Organisms - Classification | C | 5.7, 5.8, 5.9, 5.10 | to do |
-| 6 Sense Organs | A | 6.1, 6.2, 6.3, 6.4 | to do |
-| 6 Sense Organs | B | 6.5, 6.6, 6.7 | to do |
-| 7 Animal Behaviour | A | 7.1, 7.2, 7.3, 7.4 | to do |
-| 7 Animal Behaviour | B | 7.5, 7.6, 7.8, 7.7 | to do |
-| 8 Challenges in Improving Agricultural Production | A | 8.1, 8.9, 8.2, 8.3 | to do |
-| 8 Challenges in Improving Agricultural Production | B | 8.5, 8.4, 8.10, 8.6 | to do |
-| 8 Challenges in Improving Agricultural Production | C | 8.11, 8.7, 8.8 | to do |
-| 9 Adaptations in Different Ecosystems | A | 9.1, 9.2, 9.3, 9.4, 9.7 | to do |
-| 9 Adaptations in Different Ecosystems | B | 9.6, 9.5, 9.8, 9.9 | to do |
-| 10 Soil Pollution | A | 10.1, 10.2, 10.9, 10.4 | to do |
-| 10 Soil Pollution | B | 10.3, 10.5, 10.10, 10.6 | to do |
-| 10 Soil Pollution | C | 10.7, 10.8, 10.11 | to do |
-| 11 Biogeochemical cycles | A | 11.1, 11.2, 11.3, 11.4 | to do |
-| 11 Biogeochemical cycles | B | 11.6, 11.5, 11.7 | to do |
+| 1 Cell - Structure and Functions | B | 1.9, 1.5, 1.6, 1.7 | drafted (48) |
+| 1 Cell - Structure and Functions | C | 1.11, 1.8, 1.12, 1.1 | drafted (48) |
+| 2 Plant Tissues | A | 2.7, 2.1, 2.2, 2.3 | drafted (48) |
+| 2 Plant Tissues | B | 2.4, 2.5, 2.6 | drafted (36) |
+| 3 Animal Tissues | A | 3.1, 3.2, 3.3, 3.4 | drafted (48) |
+| 3 Animal Tissues | B | 3.7, 3.5, 3.6 | drafted (36) |
+| 4 Transportation of materials through Plasma Membrane | A | 4.1, 4.9, 4.3, 4.11 | drafted (48) |
+| 4 Transportation of materials through Plasma Membrane | B | 4.10, 4.4, 4.8, 4.7 | drafted (48) |
+| 4 Transportation of materials through Plasma Membrane | C | 4.2, 4.12, 4.5, 4.6 | drafted (48) |
+| 5 Diversity in Living Organisms - Classification | A | 5.11, 5.12, 5.1, 5.13, 5.2 | drafted (60) |
+| 5 Diversity in Living Organisms - Classification | B | 5.3, 5.14, 5.4, 5.5, 5.6 | drafted (60) |
+| 5 Diversity in Living Organisms - Classification | C | 5.7, 5.8, 5.9, 5.10 | drafted (48) |
+| 6 Sense Organs | A | 6.1, 6.2, 6.3, 6.4 | drafted (48) |
+| 6 Sense Organs | B | 6.5, 6.6, 6.7 | drafted (36) |
+| 7 Animal Behaviour | A | 7.1, 7.2, 7.3, 7.4 | drafted (48) |
+| 7 Animal Behaviour | B | 7.5, 7.6, 7.8, 7.7 | drafted (48) |
+| 8 Challenges in Improving Agricultural Production | A | 8.1, 8.9, 8.2, 8.3 | drafted (48) |
+| 8 Challenges in Improving Agricultural Production | B | 8.5, 8.4, 8.10, 8.6 | drafted (48) |
+| 8 Challenges in Improving Agricultural Production | C | 8.11, 8.7, 8.8 | drafted (36) |
+| 9 Adaptations in Different Ecosystems | A | 9.1, 9.2, 9.3, 9.4, 9.7 | drafted (60) |
+| 9 Adaptations in Different Ecosystems | B | 9.6, 9.5, 9.8, 9.9 | drafted (48) |
+| 10 Soil Pollution | A | 10.1, 10.2, 10.9, 10.4 | drafted (48) |
+| 10 Soil Pollution | B | 10.3, 10.5, 10.10, 10.6 | drafted (48) |
+| 10 Soil Pollution | C | 10.7, 10.8, 10.11 | drafted (36) |
+| 11 Biogeochemical cycles | A | 11.1, 11.2, 11.3, 11.4 | drafted (48) |
+| 11 Biogeochemical cycles | B | 11.6, 11.5, 11.7 | drafted (36) |
 
 ### Class 9 Social Studies
 
 | Chapter | Block | Topics | Status |
 |---|---|---|---|
-| 1 Our Earth | A | 1.1, 1.6, 1.2 | to do |
-| 1 Our Earth | B | 1.3, 1.4, 1.5 | to do |
-| 2 The Natural Realms of the Earth - Lithosphere | A | 2.1, 2.2, 2.3, 2.4 | to do |
-| 2 The Natural Realms of the Earth - Lithosphere | B | 2.5, 2.6, 2.7 | to do |
-| 3 Hydrosphere | A | 3.1, 3.2, 3.3, 3.4 | to do |
-| 3 Hydrosphere | B | 3.5, 3.6, 3.7 | to do |
-| 4 Atmosphere | A | 4.1, 4.2, 4.4, 4.5 | to do |
-| 4 Atmosphere | B | 4.7, 4.6, 4.3 | to do |
-| 5 Biosphere | A | 5.1, 5.2, 5.6 | to do |
-| 5 Biosphere | B | 5.3, 5.4, 5.5 | to do |
-| 6 Agriculture in India | A | 6.1, 6.2, 6.3, 6.7 | to do |
-| 6 Agriculture in India | B | 6.8, 6.4, 6.5, 6.9 | to do |
-| 6 Agriculture in India | C | 6.10, 6.11, 6.6 | to do |
-| 7 Industries in India | A | 7.1, 7.2, 7.3, 7.4, 7.7 | to do |
-| 7 Industries in India | B | 7.8, 7.9, 7.5, 7.6 | to do |
-| 8 Service Activities in India | A | 8.1, 8.2, 8.3, 8.4 | to do |
-| 8 Service Activities in India | B | 8.5, 8.6, 8.7, 8.8 | to do |
-| 9 Credit in the Financial System | A | 9.1, 9.2, 9.6, 9.4 | to do |
-| 9 Credit in the Financial System | B | 9.7, 9.3, 9.5 | to do |
-| 10 Prices and Cost of Living | A | 10.6, 10.1, 10.2, 10.7 | to do |
-| 10 Prices and Cost of Living | B | 10.3, 10.4, 10.5 | to do |
-| 11 The Government Budget and Taxation | A | 11.1, 11.2, 11.3 | to do |
-| 11 The Government Budget and Taxation | B | 11.4, 11.5, 11.6 | to do |
-| 12 Democratic and Nationalist Revolutions: 17th, 18th & 19th Centuries | A | 12.6, 12.1, 12.2 | to do |
-| 12 Democratic and Nationalist Revolutions: 17th, 18th & 19th Centuries | B | 12.3, 12.4, 12.5 | to do |
-| 13 Industrialisation and Social Change | A | 13.1, 13.2, 13.3, 13.7 | to do |
-| 13 Industrialisation and Social Change | B | 13.4, 13.5, 13.8, 13.6 | to do |
-| 14 Social Protest Movements | A | 14.1, 14.2, 14.3, 14.4, 14.5 | to do |
-| 15 Colonialism in Latin America, Asia and Africa | A | 15.1, 15.2, 15.3, 15.4, 15.5 | to do |
-| 16 Impact of Colonialism in India | A | 16.6, 16.1, 16.2, 16.4 | to do |
-| 16 Impact of Colonialism in India | B | 16.5, 16.7, 16.3 | to do |
-| 17 Expansion of Democracy | A | 17.2, 17.3, 17.6 | to do |
-| 17 Expansion of Democracy | B | 17.1, 17.4, 17.5 | to do |
-| 18 Democracy: An Evolving Idea | A | 18.1, 18.2, 18.3, 18.4 | to do |
-| 18 Democracy: An Evolving Idea | B | 18.5, 18.7, 18.8, 18.6 | to do |
-| 19 Human Rights and Fundamental Rights | A | 19.1, 19.2, 19.3 | to do |
-| 19 Human Rights and Fundamental Rights | B | 19.4, 19.6, 19.5 | to do |
-| 20 Women Protection Acts | A | 20.7, 20.1, 20.2, 20.3 | to do |
-| 20 Women Protection Acts | B | 20.8, 20.4, 20.5, 20.6 | to do |
-| 21 Disaster Management | A | 21.1, 21.2, 21.6, 21.7, 21.8 | to do |
-| 21 Disaster Management | B | 21.9, 21.10, 21.3, 21.4, 21.5 | to do |
-| 22 Traffic Education | A | 22.1, 22.6, 22.5, 22.7 | to do |
-| 22 Traffic Education | B | 22.2, 22.3, 22.4 | to do |
+| 1 Our Earth | A | 1.1, 1.6, 1.2 | drafted (36) |
+| 1 Our Earth | B | 1.3, 1.4, 1.5 | drafted (36) |
+| 2 The Natural Realms of the Earth - Lithosphere | A | 2.1, 2.2, 2.3, 2.4 | drafted (48) |
+| 2 The Natural Realms of the Earth - Lithosphere | B | 2.5, 2.6, 2.7 | drafted (36) |
+| 3 Hydrosphere | A | 3.1, 3.2, 3.3, 3.4 | drafted (48) |
+| 3 Hydrosphere | B | 3.5, 3.6, 3.7 | drafted (36) |
+| 4 Atmosphere | A | 4.1, 4.2, 4.4, 4.5 | drafted (48) |
+| 4 Atmosphere | B | 4.7, 4.6, 4.3 | drafted (36) |
+| 5 Biosphere | A | 5.1, 5.2, 5.6 | drafted (36) |
+| 5 Biosphere | B | 5.3, 5.4, 5.5 | drafted (36) |
+| 6 Agriculture in India | A | 6.1, 6.2, 6.3, 6.7 | drafted (48) |
+| 6 Agriculture in India | B | 6.8, 6.4, 6.5, 6.9 | drafted (48) |
+| 6 Agriculture in India | C | 6.10, 6.11, 6.6 | drafted (36) |
+| 7 Industries in India | A | 7.1, 7.2, 7.3, 7.4, 7.7 | drafted (60) |
+| 7 Industries in India | B | 7.8, 7.9, 7.5, 7.6 | drafted (48) |
+| 8 Service Activities in India | A | 8.1, 8.2, 8.3, 8.4 | drafted (48) |
+| 8 Service Activities in India | B | 8.5, 8.6, 8.7, 8.8 | drafted (48) |
+| 9 Credit in the Financial System | A | 9.1, 9.2, 9.6, 9.4 | drafted (48) |
+| 9 Credit in the Financial System | B | 9.7, 9.3, 9.5 | drafted (36) |
+| 10 Prices and Cost of Living | A | 10.6, 10.1, 10.2, 10.7 | drafted (48) |
+| 10 Prices and Cost of Living | B | 10.3, 10.4, 10.5 | drafted (36) |
+| 11 The Government Budget and Taxation | A | 11.1, 11.2, 11.3 | drafted (36) |
+| 11 The Government Budget and Taxation | B | 11.4, 11.5, 11.6 | drafted (36) |
+| 12 Democratic and Nationalist Revolutions: 17th, 18th & 19th Centuries | A | 12.6, 12.1, 12.2 | drafted (36) |
+| 12 Democratic and Nationalist Revolutions: 17th, 18th & 19th Centuries | B | 12.3, 12.4, 12.5 | drafted (36) |
+| 13 Industrialisation and Social Change | A | 13.1, 13.2, 13.3, 13.7 | drafted (48) |
+| 13 Industrialisation and Social Change | B | 13.4, 13.5, 13.8, 13.6 | drafted (48) |
+| 14 Social Protest Movements | A | 14.1, 14.2, 14.3, 14.4, 14.5 | drafted (60) |
+| 15 Colonialism in Latin America, Asia and Africa | A | 15.1, 15.2, 15.3, 15.4, 15.5 | drafted (60) |
+| 16 Impact of Colonialism in India | A | 16.6, 16.1, 16.2, 16.4 | drafted (48) |
+| 16 Impact of Colonialism in India | B | 16.5, 16.7, 16.3 | drafted (36) |
+| 17 Expansion of Democracy | A | 17.2, 17.3, 17.6 | drafted (36) |
+| 17 Expansion of Democracy | B | 17.1, 17.4, 17.5 | drafted (36) |
+| 18 Democracy: An Evolving Idea | A | 18.1, 18.2, 18.3, 18.4 | drafted (48) |
+| 18 Democracy: An Evolving Idea | B | 18.5, 18.7, 18.8, 18.6 | drafted (48) |
+| 19 Human Rights and Fundamental Rights | A | 19.1, 19.2, 19.3 | drafted (36) |
+| 19 Human Rights and Fundamental Rights | B | 19.4, 19.6, 19.5 | drafted (36) |
+| 20 Women Protection Acts | A | 20.7, 20.1, 20.2, 20.3 | drafted (48) |
+| 20 Women Protection Acts | B | 20.8, 20.4, 20.5, 20.6 | drafted (48) |
+| 21 Disaster Management | A | 21.1, 21.2, 21.6, 21.7, 21.8 | drafted (60) |
+| 21 Disaster Management | B | 21.9, 21.10, 21.3, 21.4, 21.5 | drafted (60) |
+| 22 Traffic Education | A | 22.1, 22.6, 22.5, 22.7 | drafted (48) |
+| 22 Traffic Education | B | 22.2, 22.3, 22.4 | drafted (36) |
 
 ### Class 10 Mathematics
 
@@ -522,10 +522,10 @@ Languages wait. Topic codes and names are the ones in the database. Each block b
 
 | Chapter | Block | Topics | Status |
 |---|---|---|---|
-| 12 Carbon and its Compounds | A | 12.5, 12.6, 12.7, 12.8 | to do |
-| 12 Carbon and its Compounds | B | 12.9, 12.10, 12.11, 12.12 | to do |
-| 12 Carbon and its Compounds | C | 12.13, 12.14, 12.15, 12.16 | to do |
-| 12 Carbon and its Compounds | D | 12.17, 12.18, 12.19, 12.20 | to do |
+| 12 Carbon and its Compounds | D | 12.5, 12.6, 12.7, 12.8 | to do |
+| 12 Carbon and its Compounds | E | 12.9, 12.10, 12.11, 12.12 | to do |
+| 12 Carbon and its Compounds | F | 12.13, 12.14, 12.15, 12.16 | to do |
+| 12 Carbon and its Compounds | G | 12.17, 12.18, 12.19, 12.20 | to do |
 
 ### Class 10 Social Studies
 
@@ -788,6 +788,10 @@ Languages wait. Topic codes and names are the ones in the database. Each block b
 | 10 Natural resources | rest | the four R's (from p. 227), key words, what we have learnt, improve your learning | blocked: the reading tool returns only the first 500,000 characters of the textbook file, and those stop on p. 227 in the middle of the four R's; the rest of the chapter and all its exercises cannot be read, and no other copy of the Class 10 book was found on the SCERT site. A person must supply those pages (as a PDF or text file in the repo) or say which other copy to use |
 
 ## Run log (newest first; one line per run: date, block, questions, anything a person must look at)
+- 2026-12-27: Class 9 Social Studies, all chapters, 1884 questions, 12 a topic, with mistake links. Blind solve and blind tagging by separate agents; every rewritten question went round again. Doubts for teachers are in TEACHER_NOTES.md.
+- 2026-12-27: Class 9 Biological Science, all chapters, 1260 questions, 12 a topic, with mistake links. Blind solve and blind tagging by separate agents; every rewritten question went round again. Doubts for teachers are in TEACHER_NOTES.md.
+- 2026-12-27: Class 9 Physical Science, all chapters, 1404 questions, 12 a topic, with mistake links. Blind solve and blind tagging by separate agents; every rewritten question went round again. Doubts for teachers are in TEACHER_NOTES.md.
+- 2026-12-27: Class 9 Mathematics, all chapters, 1476 questions, 12 a topic, with mistake links. Blind solve and blind tagging by separate agents; every rewritten question went round again. Doubts for teachers are in TEACHER_NOTES.md.
 - 2026-12-27: Class 8 Social Studies, all chapters, 2208 questions, 12 a topic, with mistake links. Blind solve and blind tagging by separate agents; every rewritten question went round again. Doubts for teachers are in TEACHER_NOTES.md.
 - 2026-12-27: Class 8 Biological Science, all chapters, 1152 questions, 12 a topic, with mistake links. Blind solve and blind tagging by separate agents; every rewritten question went round again. Doubts for teachers are in TEACHER_NOTES.md.
 - 2026-12-27: Class 8 Physical Science, all chapters, 1032 questions, 12 a topic, with mistake links. Blind solve and blind tagging by separate agents; every rewritten question went round again. Doubts for teachers are in TEACHER_NOTES.md.

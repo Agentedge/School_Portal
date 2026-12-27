@@ -142,3 +142,60 @@ Read 11.9 and 11.13 (parties, partition), 12 (Hyderabad's freedom movement), 19 
 - Ch 24: tidal gauges are said to stop tsunamis; the Kumbakonam fire is dated 2003 (2004).
 - Ch 12: the State Congress is said to be banned after 1942 (the ban is usually dated 1938); ch 14: only elected MLAs and MPs elect
   the President; ch 17: a newer law of December 2025 is said to give 125 days in place of MNREGA's 100. Please check before use.
+
+
+# Class 9
+
+These topics are in the live syllabus but have no section in this edition of the book. They were written from standard Class 9
+facts that agree with it, so please read them first: Physical Science 1.7, 1.8, 1.9; Biology 4.6, 8.8; Social Studies 4.3, 5.5,
+14.5, 16.3, 17.4, 17.5.
+
+## Class 9 Mathematics
+- Ch 1: pp. 18 and 26 leave out that q must not be 0 when q times an irrational number is called irrational.
+- Ch 2: p. 36 says a quadratic polynomial has two zeroes, beside x^2 + 1, which has no real zero. (a + b + c)^2 has no topic of its own.
+- Ch 4: Example 12 (p. 92) should say alternate angles. Ch 5: p. 112 calls a coordinate a distance, yet gives negative values.
+- Ch 9: Example 10 (p. 209) says 20 students but lists 19 scores. The book finds no mean of grouped data, so it is not asked.
+- Ch 11: Theorem 11.2 holds only for triangles on the same side of the base; the question says so.
+- Ch 12: p. 267 should say perpendicular bisector. Ch 13: Ex. 13.2 Q2 gives a side of 51.75 cm; 2 cm is used in place of 3.5 cm.
+- Ch 14: p. 296 says the numbers of heads and tails come closer with more tosses; it is the fractions that do.
+- Ch 15: pp. 312-313 give x = 1 and 1/2 against "2x is greater than x", but both agree with it.
+
+## Class 9 Physical Science
+- g is taken as 10 m/s^2 and stated where it is needed. Equations of motion are used without the area under a graph (2.9).
+- Ch 3: the rope problem on p. 45 leaves out the man's weight. Ch 4: p. 63's answer for benzene (1.51) does not fit 42 degrees (1.49).
+- Ch 6: p. 88 calls mud a colloid and p. 87 calls soil in water a suspension; mud is not used. MCQ 8 (p. 99) has two right answers.
+- Ch 7: p. 102 swaps carbon and oxygen in copper carbonate; p. 121 has an unbalanced equation; balancing (7.11) is not taught in steps;
+  p. 123 explains copper's green coat as black copper oxide; p. 124 calls rising dough an oxidation.
+- Ch 9: p. 162 calls carbon-14 stable; p. 157 gives each sub-shell 2 electrons; the neutron is dated 1931 and 1932.
+- Ch 10: a power is given in joules on p. 188; p. 184 leaves open whether firewood is renewable. Not asked.
+- Ch 11: p. 191 says metal from a fridge is colder than wood from the same fridge; it only feels colder.
+- Ch 12: sound not crossing empty space (12.2) is worked out from the need for a medium.
+
+## Class 9 Biological Science
+- Ch 1: p. 9 says every cell has a nucleus (bacteria do not). Table 1 of ch 2 is blank in the book; 2.7 uses the usual answers.
+- Ch 3: which cells make bone salts, how much the heart pumps in a day and "nerve cells never regenerate" are doubtful.
+- Ch 4: p. 46 gives Graham's law wrongly; p. 49 calls filtering in the kidney osmosis.
+- Ch 5: the book calls Whittaker "Thomas" (Robert), and puts fungi in two places. Scientific names not in the book are given in the questions.
+- Ch 6: the tongue map, cones for yellow (green) and removing dust from the eye with the tongue are wrong; the last is a wrong option.
+  Blood groups go by A, B and O only.
+- Ch 8: the maize figures on p. 110 may be printed the wrong way round (used once in 8.9 with the figures given).
+- Ch 9: whales and seals are listed with fishes, corals with plants; Darwin's landing is dated 1885 (1835). Ch 10: contour ploughing is
+  described the wrong way.
+- Ch 11: "2% of this fresh water" is frozen should be about 2% of all water.
+
+## Class 9 Social Studies
+Read 12, 14, 15 (revolutions, protest, slavery and the Congo), 17 to 20 (democracy, rights, laws that protect women and children) first.
+- Ch 1: the shares of core and mantle on p. 5 are doubtful; p. 11 has Monday ending, not beginning, east of the date line.
+- Ch 3: the salt and fresh water figures on pp. 28, 31 and 34 disagree. Ch 4: the vapour figures on p. 46 are far too high.
+- Ch 6: check 45% farm labourers in 2011 on the page; Damodar Valley is placed in West Bengal alone.
+- Ch 7: production figures and ranks are old and not asked. Ch 8: doctors per 10,000 is given as 2011.
+- Ch 10 and 11: GST rates changed in September 2025, and MNREGA is said to have a new law; GST questions state their own rate.
+- Ch 12 to 14: several dates are doubtful (the German confederation, Italy's king, the "Combination Acts", women's vote in France).
+- Ch 15: Goa, the Cape, Leopold and Stanley, and the Opium Wars have doubtful dates. Whites holding about 90% of the land is the book's.
+- Ch 16: Birsa's movement is dated 1874 to 1901; his rising was about 1899 to 1900, against the British.
+- Ch 17: the voting age is given as 21 (18); several dates on Libya, Mexico and Myanmar are doubtful and the present day there has changed.
+  New Zealand (1893) and the 80% of seats in 1990 are the book's. Ch 18.6 (challenges) has no section of its own.
+- Ch 19: the names of the five writs are not in the chapter. Ch 20: the figures for dowry (5 years; Rs 15,000) and trafficking (7 years to
+  life) are the book's; the 2006 trafficking act, the 2013 dates and the legal aid limit are doubtful and not asked. Please check the law.
+- Ch 21: preparedness, first aid and roles (21.3 to 21.5) have no sections of their own. Ch 22: "orange means get ready to go" is unsafe;
+  the answer used is to be ready but wait for green.
