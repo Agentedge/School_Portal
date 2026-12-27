@@ -10494,7 +10494,7 @@ function ConceptPicture({ x, onPick }) {
       <div className="cm">
         {side(x.needs, "Learn first", "A starting topic. Nothing comes before it.", "needs")}
         <ConceptLines n={x.needs.length} side="in" />
-        <div className="cm-now" data-now={x.id} role="status"><b>{conceptName(x.name)}</b><small>{conceptPlace(x)}</small></div>
+        <div className="cm-now" data-topic-now={x.id} role="status"><b>{conceptName(x.name)}</b><small>{conceptPlace(x)}</small></div>
         <ConceptLines n={x.leads.length} side="out" />
         {side(x.leads, "Leads to", "No later topic up to Class 10 builds on it.", "leads")}
       </div>

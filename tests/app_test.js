@@ -149,10 +149,10 @@ const period=(o)=>Object.assign({period:2,class:'9',section:'B',subject_id:'soc'
   await a.click('All tools',true); await tap(a,'[data-tool=concepts]'); assert.deepEqual(a.crashed(),[]); t=a.el.textContent;
   assert.ok(t.includes('Concept map') && t.includes('Real Numbers') && a.db.calls.filter(c=>c[0]==='fetch').length===1,t.slice(0,300));
   await tap(a,'[data-chip="Biological Science"]'); await tap(a,'[data-chapter="4"]'); await tap(a,'[data-topic="'+osm+'"]'); assert.deepEqual(a.crashed(),[]);
-  assert.equal(a.el.querySelector('[data-now]').getAttribute('data-now'),String(osm)); assert.deepEqual(side(a,'needs'),T[osm][2]); assert.deepEqual(side(a,'leads'),leads);
+  assert.equal(a.el.querySelector('[data-topic-now]').getAttribute('data-topic-now'),String(osm)); assert.deepEqual(side(a,'needs'),T[osm][2]); assert.deepEqual(side(a,'leads'),leads);
   assert.ok(a.el.textContent.includes('Class 10, chapter 3') && a.el.textContent.includes('No teacher has checked the links yet'));
-  await tap(a,'[data-side=leads] [data-topic="'+leads[7]+'"]'); assert.ok(side(a,'needs').includes(osm),'the next topic points back'); await a.click('Topic before'); assert.equal(a.el.querySelector('[data-now]').getAttribute('data-now'),String(osm));
-  await a.click('All the way back'); assert.ok(a.el.querySelectorAll('[data-fold=roots] .pg-row').length>2); await a.click('Chapter 4'); assert.ok(!a.el.querySelector('[data-now]'));
+  await tap(a,'[data-side=leads] [data-topic="'+leads[7]+'"]'); assert.ok(side(a,'needs').includes(osm),'the next topic points back'); await a.click('Topic before'); assert.equal(a.el.querySelector('[data-topic-now]').getAttribute('data-topic-now'),String(osm));
+  await a.click('All the way back'); assert.ok(a.el.querySelectorAll('[data-fold=roots] .pg-row').length>2); await a.click('Chapter 4'); assert.ok(!a.el.querySelector('[data-topic-now]'));
   assert.ok(!a.db.calls.slice(writes).some(c=>/set|save|give|submit|decide/.test(c[0])),'reading the map saves nothing');
   const syl={get_syllabus:()=>[{chapter_id:'c4',class:9,subject:'Biological Science',chapter_no:4,chapter_name:map.chapters[T[osm][0]][3],parts:[]},{chapter_id:'e1',class:9,subject:'English',chapter_no:1,chapter_name:'A chapter',parts:[]}]};
   for (const role of ['Student','Parent']) {
