@@ -10602,8 +10602,11 @@ const CONCEPT_SUBJECTS = ["Mathematics", "General Science", "Physical Science", 
 // Read only: biz_001.question_bank_read refuses everybody else, and nothing on this page can change or approve a question.
 function topicTitle(name) {
   const n = String(name || ""); if (n.length <= 80) return n;
-  const cut = [...n.matchAll(/[:;](?= )/g)].map(m=>m.index).find(i=>i >= 12 && i <= 80 && !/^(?:Theorem [\d.]+|Activity[- ]?\d+|Example \d+)$/.test(n.slice(0, i)));
-  return cut ? n.slice(0, cut) : n.slice(0, 78).replace(/[\s,;:(]+\S*$/, "") + "…";
+  const whole = (t)=>t.split("(").length === t.split(")").length;      // never cut inside a bracket
+  const cut = [...n.matchAll(/[:;](?= )/g)].map(m=>m.index).find(i=>i >= 12 && i <= 80 && whole(n.slice(0, i)) && !/^(?:Theorem [\d.]+|Activity[- ]?\d+|Example \d+)$/.test(n.slice(0, i)));
+  if (cut) return n.slice(0, cut);
+  let t = n.slice(0, 78).replace(/[\s,;:(]+\S*$/, ""); if (!whole(t)) t = t.slice(0, t.lastIndexOf("(")).trim();
+  return t.length >= 12 ? t + "…" : n;
 }
 function QuestionCard({ q, no }) {
   const why = [];                                  // wrong answers that show the same mistake stand together
@@ -10618,7 +10621,7 @@ function QuestionCard({ q, no }) {
     </article>);
 }
 function QuestionBank({ klass }) {
-  const top = useRef(null), moved = useRef(false);
+  const top = useRef(null), moved = useRef(false), back = useRef("");
   const [cls, setCls] = useState(klass);
   const [sub, setSub] = useState("");
   const [rows, setRows] = useState(null);          // the chapters of the class
@@ -10635,7 +10638,7 @@ function QuestionBank({ klass }) {
       try {
         const { data, error } = await db.rpc(what, args);
         if (!alive) return;
-        if (error) { console.error("[questions]", error); setErr(dbErrText(error)); return; }
+        if (error) { console.error("[questions]", error); setErr(/fetch|network/i.test(error.message || "") ? "Could not load the questions. Check your connection." : dbErrText(error)); return; }
         put(data || []);
       } catch (e) { console.error("[questions]", e); if (alive) setErr("Could not load the questions. Check your connection."); }
     })();
@@ -10644,7 +10647,12 @@ function QuestionBank({ klass }) {
   useEffect(()=>load("get_syllabus", { p_class:Number(cls) }, setRows), [cls, tick]);
   useEffect(()=>{ if (ch) return load("question_bank_read", { p_chapter:ch.chapter_id }, setTopics); }, [ch, tick]);
   useEffect(()=>{ if (ch && topic) return load("question_bank_read", { p_chapter:ch.chapter_id, p_topic:topic.id }, setList); }, [topic, tick]);
-  useEffect(()=>{ if (moved.current && top.current && top.current.scrollIntoView) top.current.scrollIntoView({ block:"start" }); moved.current = true; }, [ch, topic]);
+  // A step in opens at its top; a step back lands on the row it came from.
+  useEffect(()=>{
+    const el = top.current, from = back.current; back.current = ""; if (!moved.current) { moved.current = true; return; }
+    const to = (from && el && el.querySelector(from)) || el; if (to && to.scrollIntoView) to.scrollIntoView({ block:to === el ? "start" : "center" });
+  }, [ch, topic]);
+  const goBack = ()=>{ setErr(""); if (topic) { back.current = "[data-topic='" + topic.id + "']"; setTopic(null); } else { back.current = "[data-chapter='" + ch.chapter_no + "']"; setCh(null); } };
 
   const has = (rows || []).filter(r=>CONCEPT_SUBJECTS.includes(r.subject)), subs = sortSubjects([...new Set(has.map(r=>r.subject))]), curSub = subs.includes(sub) ? sub : subs[0] || "";
   const chapters = has.filter(r=>r.subject === curSub).sort((a, b)=>a.chapter_no - b.chapter_no);
@@ -10659,17 +10667,17 @@ function QuestionBank({ klass }) {
     <div ref={top} data-bank={topic ? "questions" : ch ? "topics" : "chapters"} style={{ display:"flex", flexDirection:"column", gap:12 }}>
       {!ch && <Sel label="Class" value={cls} onChange={e=>setCls(e.target.value)} options={SYLLABUS_CLASSES.map(c=>({ value:c, label:"Class " + c }))} />}
       {!ch && subs.length > 0 && <div className="os-tabs cm-chips" style={{ display:"flex" }}>{subs.map(s=><button key={s} data-chip={s} aria-pressed={s === curSub} onClick={()=>setSub(s)}>{s}</button>)}</div>}
-      {ch && <PgBack onClick={()=>topic ? setTopic(null) : setCh(null)} label={topic ? "Topics" : "Chapters"} />}
+      {ch && <PgBack onClick={goBack} label={topic ? "Topics" : "Chapters"} />}
       {ch && <div><h2 style={{ marginTop:0 }}>{topic ? topicTitle(topic.name) : ch.chapter_name}</h2>
         <div className="os-sub">{"Class " + cls + ", " + ch.subject + ", chapter " + ch.chapter_no}</div>
         {topic && topicTitle(topic.name) !== topic.name && <div style={{ marginTop:8, fontSize:14, lineHeight:1.5, color:"var(--text)" }}>{topic.name}</div>}</div>}
+      {!err && !(topic && list && !list.length) && <div data-note="unchecked" style={{ fontSize:14, color:"var(--text)", lineHeight:1.5 }}><b>No teacher has checked these questions yet.</b> Students get them as practice when a marked exam shows a mistake on the topic.</div>}
       {err ? <Card><div style={{ fontSize:14, color:"var(--text)", marginBottom:10 }}>{err}</div><SoftBtn onClick={()=>setTick(n=>n + 1)}>Try again</SoftBtn></Card>
         : !ch ? (!rows ? wait : chapters.length === 0 ? none("No chapters for this class yet.")
             : <div className="os-rows">{chapters.map(r=>row(r.chapter_id, { "data-chapter":r.chapter_no }, ()=>{ setTopic(null); setCh(r); }, r.chapter_no, r.chapter_name, openCount(r.sub_concept_count || 0, "topic")))}</div>)
         : !topic ? (!topics ? wait : topics.length === 0 ? none("This chapter has no topics yet.")
             : <div className="os-rows">{topics.map(t=>row(t.id, { "data-topic":t.id }, ()=>setTopic(t), null, topicTitle(t.name), t.questions ? openCount(t.questions, "question") + (t.open < t.questions ? ", " + (t.open ? t.open + " open to students" : "not open to students") : "") : "No questions yet"))}</div>)
         : (!list ? wait : list.length === 0 ? none("No questions on this topic yet.") : list.map((q, i)=><QuestionCard key={q.id} q={q} no={i + 1} />))}
-      <div style={{ fontSize:13, color:"var(--sub)", lineHeight:1.5 }}>Made from the textbooks. No teacher has checked these questions yet. Students get them as practice when a marked exam shows a mistake on the topic.</div>
     </div>);
 }
 
