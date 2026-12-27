@@ -649,7 +649,7 @@ function OpenStage({ scene, wide, roomy, onHome, onStaff, onClass }) {
   const key = openSrc(scene, wide), ready = shown && shown.key === key, cur = ready ? { key, scene } : shown;
   useEffect(()=>{
     let alive = true; if (ready) { setShown({ key, scene }); return; }
-    const im = new Image(), go = ()=>{ if (alive) { setZoom(null); setShown({ key, scene }); } };
+    const im = new window.Image(), go = ()=>{ if (alive) { setZoom(null); setShown({ key, scene }); } };
     im.src = "img/" + key + ".webp"; if (im.decode) im.decode().then(go, go); else im.onload = im.onerror = go;
     return ()=>{ alive = false; };
   }, [key, scene]);
