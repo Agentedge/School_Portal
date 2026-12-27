@@ -1,0 +1,1338 @@
+{
+ "class": 8,
+ "subject": "Mathematics",
+ "chapter_no": 11,
+ "chapter_name": "Algebraic Expressions",
+ "source": "SCERT Telangana, Mathematics Class VIII, English medium, 2025-26 edition, Chapter 11 Algebraic Expressions, pp. 262-269 (sections 11.7 to 11.10, Exercises 11.4 and 11.5) and the summary on p. 269",
+ "block": "B - identities, their uses and their pictures",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "11.6",
+   "seq": 6,
+   "facts_from": "p. 262",
+   "name": "What an identity is",
+   "mistakes": [
+    {
+     "code": "ALG-EXPR8-IDEN-FEWTRY",
+     "short": "CON",
+     "text": "Tries one or two values, sees that they work and at once calls the equation an identity, instead of asking for every value"
+    },
+    {
+     "code": "ALG-EXPR8-IDEN-FIXED",
+     "short": "CON",
+     "text": "Thinks an identity, like an ordinary equation, is true only for a few fixed values of its letters, instead of for all values"
+    },
+    {
+     "code": "ALG-EXPR8-IDEN-LOOK",
+     "short": "CON",
+     "text": "Thinks the two sides of an identity must be written in the same way, so a true identity in two different forms is refused, instead of comparing their values"
+    },
+    {
+     "code": "ALG-EXPR8-IDEN-NEG",
+     "short": "CE",
+     "text": "Makes a sign slip with a negative number, for example takes (-3)^2 as -9, (-2) × (-4) as -8 or -2 - 2 as 0"
+    },
+    {
+     "code": "ALG-EXPR8-IDEN-FIRST",
+     "short": "STEP",
+     "text": "Tests an equation with a wrong product: multiplies only the first term of a bracket, so a(a - 2) is taken as a^2 - 2"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is an identity?",
+     "hint": "For how many values of the letters is it true?",
+     "opts": [
+      [
+       "An equation true for every value of its letters",
+       null
+      ],
+      [
+       "An equation with both sides written the same way",
+       "ALG-EXPR8-IDEN-LOOK"
+      ],
+      [
+       "An equation true for only a few fixed values",
+       "ALG-EXPR8-IDEN-FIXED"
+      ],
+      [
+       "An equation true for the first value we try",
+       "ALG-EXPR8-IDEN-FEWTRY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these is an identity?",
+     "hint": "Try more than one value of x in each.",
+     "check": "all((3*(x + 2)) == (3*x + 6) for x in range(-3, 5)) and 1*1 != 2*1 and 3*(1 + 2) != 3*1 + 2 and 1 + 5 != 9",
+     "opts": [
+      [
+       "3(x + 2) = 3x + 6",
+       null
+      ],
+      [
+       "3(x + 2) = 3x + 2",
+       "ALG-EXPR8-IDEN-FIRST"
+      ],
+      [
+       "x^2 = 2x, which works for x = 2",
+       "ALG-EXPR8-IDEN-FEWTRY"
+      ],
+      [
+       "x^2 = 3x, as it is true for 0 and also for 3",
+       "ALG-EXPR8-IDEN-FEWTRY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "To test a(a - 2) = a^2 - 2a, Kiran puts a = -2. What is the value of the left side?",
+     "hint": "First find -2 - 2.",
+     "check": "(-2)*(-2 - 2) == 8 and (-2)**2 - 2*(-2) == 8",
+     "opts": [
+      [
+       "-8",
+       "ALG-EXPR8-IDEN-NEG"
+      ],
+      [
+       "8",
+       null
+      ],
+      [
+       "0",
+       "ALG-EXPR8-IDEN-NEG"
+      ],
+      [
+       "2",
+       "ALG-EXPR8-IDEN-FIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "2x + 3 = 11 is true only for x = 4. Is it an identity?",
+     "hint": "An identity never fails.",
+     "opts": [
+      [
+       "No, because it is false for other values of x",
+       null
+      ],
+      [
+       "Yes, because an identity has a fixed value of x",
+       "ALG-EXPR8-IDEN-FIXED"
+      ],
+      [
+       "Yes, because we tried x = 4 and it works",
+       "ALG-EXPR8-IDEN-FEWTRY"
+      ],
+      [
+       "No, because its two sides look different",
+       "ALG-EXPR8-IDEN-LOOK"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "We write x + x ≡ 2x. What does the sign ≡ tell us?",
+     "hint": "It is read as \"is identically equal to\".",
+     "opts": [
+      [
+       "The two sides are written in the same way",
+       "ALG-EXPR8-IDEN-LOOK"
+      ],
+      [
+       "The two sides were equal for the value we tried",
+       "ALG-EXPR8-IDEN-FEWTRY"
+      ],
+      [
+       "The two sides are equal for one fixed value of x",
+       "ALG-EXPR8-IDEN-FIXED"
+      ],
+      [
+       "The two sides are equal for every value of x",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which of these equations is NOT an identity?",
+     "hint": "Put x = 1 in each.",
+     "check": "1**2 != 5*1 and all(x + 2 + x == 2*x + 2 and 5*x - 2*x == 3*x and x*x*x == x**3 for x in range(-3, 5))",
+     "opts": [
+      [
+       "x × x × x = x^3",
+       "ALG-EXPR8-IDEN-LOOK"
+      ],
+      [
+       "5x - 2x = 3x",
+       "ALG-EXPR8-IDEN-LOOK"
+      ],
+      [
+       "x^2 = 5x",
+       null
+      ],
+      [
+       "x + 2 + x = 2x + 2",
+       "ALG-EXPR8-IDEN-LOOK"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Ravi tests x^2 + 6 = 5x. It is true for x = 2 and for x = 3. What should he say?",
+     "hint": "Now try x = 1.",
+     "check": "2**2 + 6 == 5*2 and 3**2 + 6 == 5*3 and 1**2 + 6 != 5*1",
+     "opts": [
+      [
+       "It is an identity, because just 2 and 3 are its values",
+       "ALG-EXPR8-IDEN-FIXED"
+      ],
+      [
+       "It is not an identity, because it fails for x = 1",
+       null
+      ],
+      [
+       "It is an identity, because he tried two values and both work",
+       "ALG-EXPR8-IDEN-FEWTRY"
+      ],
+      [
+       "It is not an identity, because the two sides look different",
+       "ALG-EXPR8-IDEN-LOOK"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Put a = -3 in a(a + 4) = a^2 + 4. What are the values of the left side and the right side?",
+     "hint": "Find -3 + 4 first.",
+     "check": "(-3)*(-3 + 4) == -3 and (-3)**2 + 4 == 13",
+     "opts": [
+      [
+       "-3 and 13, so it is not an identity",
+       null
+      ],
+      [
+       "-3 and -5, so it is not an identity",
+       "ALG-EXPR8-IDEN-NEG"
+      ],
+      [
+       "3 and 13, so it is not an identity",
+       "ALG-EXPR8-IDEN-NEG"
+      ],
+      [
+       "13 and 13, so it may be an identity",
+       "ALG-EXPR8-IDEN-FIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Ila tests 3x + 2x = 5x with x = 1, 2 and 3. It is true each time. How can she be sure whether it is an identity?",
+     "hint": "Three values are not all the values.",
+     "opts": [
+      [
+       "She must show that 3x + 2x is 5x for every x",
+       null
+      ],
+      [
+       "She can be sure that it is not, because the two sides look different",
+       "ALG-EXPR8-IDEN-LOOK"
+      ],
+      [
+       "She can be sure that it is not, because an identity has only one or two values",
+       "ALG-EXPR8-IDEN-FIXED"
+      ],
+      [
+       "She can be sure that it is, because three values are enough",
+       "ALG-EXPR8-IDEN-FEWTRY"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For which number k is -3(x - k) = -3x + 12 an identity?",
+     "hint": "Multiply out the left side.",
+     "check": "[k for k in range(-20, 21) if all(-3*(x - k) == -3*x + 12 for x in range(-3, 5))] == [4]",
+     "opts": [
+      [
+       "-4",
+       "ALG-EXPR8-IDEN-NEG"
+      ],
+      [
+       "-12",
+       "ALG-EXPR8-IDEN-FIRST"
+      ],
+      [
+       "None, as the two sides look different",
+       "ALG-EXPR8-IDEN-LOOK"
+      ],
+      [
+       "4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Dev says x(x - 1) + x = x^2 is not an identity. Esha says it is. Who gives a good reason?",
+     "hint": "Multiply out the left side.",
+     "check": "all((x*(x - 1) + x) == (x**2) for x in range(-3, 5))",
+     "opts": [
+      [
+       "Esha, if she says that x = 1 works, so all values work",
+       "ALG-EXPR8-IDEN-FEWTRY"
+      ],
+      [
+       "Dev, if he says that the left side is x^2 - 1 + x",
+       "ALG-EXPR8-IDEN-FIRST"
+      ],
+      [
+       "Dev, if he says that only one side has a bracket",
+       "ALG-EXPR8-IDEN-LOOK"
+      ],
+      [
+       "Esha, if she says that x^2 - x + x is always x^2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Which equation is true for x = 0 and for x = 1, but is NOT an identity?",
+     "hint": "Put x = 2 in each one.",
+     "check": "0 == 0**2 and 1 == 1**2 and 2 != 2**2 and all(x - 3 + 5 == x + 2 and x + 2*x == 3*x for x in range(-3, 5)) and 2*0 != 2",
+     "opts": [
+      [
+       "x + 2x = 3x",
+       "ALG-EXPR8-IDEN-LOOK"
+      ],
+      [
+       "x - 3 + 5 = x + 2",
+       "ALG-EXPR8-IDEN-LOOK"
+      ],
+      [
+       "x^2 = x",
+       null
+      ],
+      [
+       "2x = 2",
+       "ALG-EXPR8-IDEN-FEWTRY"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "11.7",
+   "seq": 7,
+   "facts_from": "pp. 262-264",
+   "name": "Important identities",
+   "mistakes": [
+    {
+     "code": "ALG-EXPR8-IDS-NOMID",
+     "short": "CON",
+     "text": "Leaves out the middle term: writes (a + b)^2 as a^2 + b^2, or (x + a)(x + b) as x^2 + ab"
+    },
+    {
+     "code": "ALG-EXPR8-IDS-NOTWO",
+     "short": "CE",
+     "text": "Writes the middle term of a square without the 2: a^2 + ab + b^2 instead of a^2 + 2ab + b^2"
+    },
+    {
+     "code": "ALG-EXPR8-IDS-SIGN",
+     "short": "CE",
+     "text": "Uses a wrong sign: writes the last term of (a - b)^2 with minus, or (a + b)(a - b) as a^2 + b^2, or takes a plus middle term as minus and the other way round"
+    },
+    {
+     "code": "ALG-EXPR8-IDS-MIXUP",
+     "short": "CON",
+     "text": "Mixes up the identities: gives a^2 - b^2 for a square such as (a - b)^2, or a square for (a + b)(a - b)"
+    },
+    {
+     "code": "ALG-EXPR8-IDS-SUMPROD",
+     "short": "CON",
+     "text": "In (x + a)(x + b) mixes up a + b and ab: puts the product with x, or the sum at the end"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which of these is equal to (a + b)^2?",
+     "hint": "Multiply (a + b)(a + b).",
+     "opts": [
+      [
+       "a^2 + 2ab + b^2",
+       null
+      ],
+      [
+       "a^2 + b^2",
+       "ALG-EXPR8-IDS-NOMID"
+      ],
+      [
+       "a^2 + ab + b^2",
+       "ALG-EXPR8-IDS-NOTWO"
+      ],
+      [
+       "a^2 - b^2",
+       "ALG-EXPR8-IDS-MIXUP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which of these is equal to (a - b)^2?",
+     "hint": "What is (-b) × (-b)?",
+     "opts": [
+      [
+       "a^2 - 2ab - b^2",
+       "ALG-EXPR8-IDS-SIGN"
+      ],
+      [
+       "a^2 - 2ab + b^2",
+       null
+      ],
+      [
+       "a^2 - ab + b^2",
+       "ALG-EXPR8-IDS-NOTWO"
+      ],
+      [
+       "a^2 - b^2",
+       "ALG-EXPR8-IDS-MIXUP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which of these is equal to (a + b)(a - b)?",
+     "hint": "The two middle products are -ab and +ab.",
+     "opts": [
+      [
+       "a^2 + 2ab + b^2",
+       "ALG-EXPR8-IDS-MIXUP"
+      ],
+      [
+       "a^2 - b^2",
+       null
+      ],
+      [
+       "a^2 - 2ab + b^2",
+       "ALG-EXPR8-IDS-MIXUP"
+      ],
+      [
+       "a^2 + b^2",
+       "ALG-EXPR8-IDS-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which of these is equal to (x + a)(x + b)?",
+     "hint": "Two of the products are ax and bx.",
+     "opts": [
+      [
+       "x^2 + (a + b)x + (a + b)",
+       "ALG-EXPR8-IDS-SUMPROD"
+      ],
+      [
+       "x^2 + ab",
+       "ALG-EXPR8-IDS-NOMID"
+      ],
+      [
+       "x^2 + (a + b)x + ab",
+       null
+      ],
+      [
+       "x^2 + abx + (a + b)",
+       "ALG-EXPR8-IDS-SUMPROD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Use an identity to find (x + 2)(x + 6).",
+     "hint": "Find 2 + 6 and 2 × 6.",
+     "check": "all(((x + 2)*(x + 6)) == (x**2 + 8*x + 12) for x in range(-3, 5))",
+     "opts": [
+      [
+       "x^2 + 12x + 8",
+       "ALG-EXPR8-IDS-SUMPROD"
+      ],
+      [
+       "x^2 + 8x + 12",
+       null
+      ],
+      [
+       "x^2 + 12",
+       "ALG-EXPR8-IDS-NOMID"
+      ],
+      [
+       "x^2 + 8x + 8",
+       "ALG-EXPR8-IDS-SUMPROD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the value of (a - b)^2 for a = 5 and b = 2 with the identity for (a - b)^2. Which working is right?",
+     "hint": "The value must be the same as 3^2.",
+     "check": "25 - 20 + 4 == 9 and (5 - 2)**2 == 9",
+     "opts": [
+      [
+       "25 - 10 + 4 = 19",
+       "ALG-EXPR8-IDS-NOTWO"
+      ],
+      [
+       "25 - 20 - 4 = 1",
+       "ALG-EXPR8-IDS-SIGN"
+      ],
+      [
+       "25 - 20 + 4 = 9",
+       null
+      ],
+      [
+       "25 - 4 = 21",
+       "ALG-EXPR8-IDS-MIXUP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In (x + p)(x + q) = x^2 + (p + q)x + pq, we put p in place of q. What do we get?",
+     "hint": "What is p + p? What is p × p?",
+     "opts": [
+      [
+       "(x + p)^2 = x^2 - p^2",
+       "ALG-EXPR8-IDS-MIXUP"
+      ],
+      [
+       "(x + p)^2 = x^2 + p^2",
+       "ALG-EXPR8-IDS-NOMID"
+      ],
+      [
+       "(x + p)^2 = x^2 + px + p^2",
+       "ALG-EXPR8-IDS-NOTWO"
+      ],
+      [
+       "(x + p)^2 = x^2 + 2px + p^2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "What must be added to a^2 + b^2 to get (a + b)^2?",
+     "hint": "Try a = 1 and b = 1.",
+     "check": "all((a**2 + b**2 + 2*a*b) == ((a + b)**2) for a in range(-3, 5) for b in range(-3, 5))",
+     "opts": [
+      [
+       "-2ab",
+       "ALG-EXPR8-IDS-SIGN"
+      ],
+      [
+       "ab",
+       "ALG-EXPR8-IDS-NOTWO"
+      ],
+      [
+       "2ab",
+       null
+      ],
+      [
+       "0",
+       "ALG-EXPR8-IDS-NOMID"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find (x + 7)(x - 3) with an identity.",
+     "hint": "Here a = 7 and b = -3.",
+     "check": "all(((x + 7)*(x - 3)) == (x**2 + 4*x - 21) for x in range(-3, 5))",
+     "opts": [
+      [
+       "x^2 + 4x - 21",
+       null
+      ],
+      [
+       "x^2 + 4x + 21",
+       "ALG-EXPR8-IDS-SIGN"
+      ],
+      [
+       "x^2 - 21",
+       "ALG-EXPR8-IDS-NOMID"
+      ],
+      [
+       "x^2 - 21x + 4",
+       "ALG-EXPR8-IDS-SUMPROD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "a + b = 7 and ab = 10. What is a^2 + b^2?",
+     "hint": "Start from (a + b)^2 = 49.",
+     "check": "7**2 - 2*10 == 29 and 5 + 2 == 7 and 5*2 == 10 and 5**2 + 2**2 == 29",
+     "opts": [
+      [
+       "29",
+       null
+      ],
+      [
+       "49",
+       "ALG-EXPR8-IDS-NOMID"
+      ],
+      [
+       "39",
+       "ALG-EXPR8-IDS-NOTWO"
+      ],
+      [
+       "69",
+       "ALG-EXPR8-IDS-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Simplify (a + b)^2 - (a - b)^2.",
+     "hint": "Write out both squares, and then change the signs of the second.",
+     "check": "all(((a + b)**2 - (a - b)**2) == (4*a*b) for a in range(-3, 5) for b in range(-3, 5))",
+     "opts": [
+      [
+       "0",
+       "ALG-EXPR8-IDS-NOMID"
+      ],
+      [
+       "2ab",
+       "ALG-EXPR8-IDS-NOTWO"
+      ],
+      [
+       "4ab + 2b^2",
+       "ALG-EXPR8-IDS-SIGN"
+      ],
+      [
+       "4ab",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Sita says (a - b)^2 and (b - a)^2 are different. What is the best reply?",
+     "hint": "Try a = 5 and b = 3 in both.",
+     "check": "all(((a - b)**2) == ((b - a)**2) for a in range(-3, 5) for b in range(-3, 5)) and (5 - 3)**2 == 4 and (3 - 5)**2 == 4",
+     "opts": [
+      [
+       "She is right, because one is a^2 - b^2 and one is b^2 - a^2",
+       "ALG-EXPR8-IDS-MIXUP"
+      ],
+      [
+       "She is wrong, because both are a^2 - 2ab + b^2",
+       null
+      ],
+      [
+       "She is right, because one ends in -b^2 and one in -a^2",
+       "ALG-EXPR8-IDS-SIGN"
+      ],
+      [
+       "She is wrong, because both are a^2 + b^2",
+       "ALG-EXPR8-IDS-NOMID"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "11.8",
+   "seq": 8,
+   "facts_from": "pp. 264-266",
+   "name": "Applications of identities",
+   "mistakes": [
+    {
+     "code": "ALG-EXPR8-APPL-NOMID",
+     "short": "CON",
+     "text": "Uses only the first and the last parts and forgets the middle one: (3x + 4y)^2 as 9x^2 + 16y^2, or 204^2 as 200^2 + 4^2"
+    },
+    {
+     "code": "ALG-EXPR8-APPL-NOTWO",
+     "short": "CE",
+     "text": "Forgets to double the middle product: takes 200 × 4 instead of 2 × 200 × 4"
+    },
+    {
+     "code": "ALG-EXPR8-APPL-COEF",
+     "short": "CE",
+     "text": "Does not square properly: leaves the number as it is, (3x)^2 as 3x^2, or doubles it, 6x^2, instead of 9x^2"
+    },
+    {
+     "code": "ALG-EXPR8-APPL-SIGN",
+     "short": "CE",
+     "text": "Uses plus for minus or minus for plus in one of the terms of the identity"
+    },
+    {
+     "code": "ALG-EXPR8-APPL-ZEROS",
+     "short": "CE",
+     "text": "Loses zeros in a product of round numbers: takes 100^2 as 1000 or 100 × 8 as 80"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Expand (2x + 5y)^2.",
+     "hint": "Here a = 2x and b = 5y.",
+     "check": "all(((2*x + 5*y)**2) == (4*x**2 + 20*x*y + 25*y**2) for x in range(-3, 5) for y in range(-3, 5))",
+     "opts": [
+      [
+       "4x^2 + 25y^2",
+       "ALG-EXPR8-APPL-NOMID"
+      ],
+      [
+       "4x^2 + 20xy + 25y^2",
+       null
+      ],
+      [
+       "4x^2 + 10xy + 25y^2",
+       "ALG-EXPR8-APPL-NOTWO"
+      ],
+      [
+       "2x^2 + 20xy + 5y^2",
+       "ALG-EXPR8-APPL-COEF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find (3a + 7b)(3a - 7b).",
+     "hint": "It has the form (a + b)(a - b).",
+     "check": "all(((3*a + 7*b)*(3*a - 7*b)) == (9*a**2 - 49*b**2) for a in range(-3, 5) for b in range(-3, 5))",
+     "opts": [
+      [
+       "9a^2 + 49b^2",
+       "ALG-EXPR8-APPL-SIGN"
+      ],
+      [
+       "3a^2 - 7b^2",
+       "ALG-EXPR8-APPL-COEF"
+      ],
+      [
+       "6a^2 - 14b^2",
+       "ALG-EXPR8-APPL-COEF"
+      ],
+      [
+       "9a^2 - 49b^2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find 103^2 by using 103 = 100 + 3.",
+     "hint": "Three parts: 100^2, the middle part, and 3^2.",
+     "check": "100**2 + 2*100*3 + 3**2 == 10609 and 103**2 == 10609",
+     "opts": [
+      [
+       "10009",
+       "ALG-EXPR8-APPL-NOMID"
+      ],
+      [
+       "10309",
+       "ALG-EXPR8-APPL-NOTWO"
+      ],
+      [
+       "10609",
+       null
+      ],
+      [
+       "1609",
+       "ALG-EXPR8-APPL-ZEROS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find 98^2 by using 98 = 100 - 2.",
+     "hint": "The middle part is taken away. The last part is added.",
+     "check": "100**2 - 2*100*2 + 2**2 == 9604 and 98**2 == 9604",
+     "opts": [
+      [
+       "9604",
+       null
+      ],
+      [
+       "10404",
+       "ALG-EXPR8-APPL-SIGN"
+      ],
+      [
+       "9804",
+       "ALG-EXPR8-APPL-NOTWO"
+      ],
+      [
+       "10004",
+       "ALG-EXPR8-APPL-NOMID"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which step helps you to find 506 × 494 quickly?",
+     "hint": "506 is 500 + 6. What is 494?",
+     "opts": [
+      [
+       "500^2 + 6^2",
+       "ALG-EXPR8-APPL-SIGN"
+      ],
+      [
+       "50^2 - 6^2",
+       "ALG-EXPR8-APPL-ZEROS"
+      ],
+      [
+       "500^2 - 6^2",
+       null
+      ],
+      [
+       "500 × 2 - 6 × 2",
+       "ALG-EXPR8-APPL-COEF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Expand (5p - 2q)^2.",
+     "hint": "Only the middle term has a minus sign.",
+     "check": "all(((5*p - 2*q)**2) == (25*p**2 - 20*p*q + 4*q**2) for p in range(-3, 5) for q in range(-3, 5))",
+     "opts": [
+      [
+       "25p^2 - 20pq + 4q^2",
+       null
+      ],
+      [
+       "25p^2 - 20pq - 4q^2",
+       "ALG-EXPR8-APPL-SIGN"
+      ],
+      [
+       "25p^2 - 10pq + 4q^2",
+       "ALG-EXPR8-APPL-NOTWO"
+      ],
+      [
+       "5p^2 - 20pq + 2q^2",
+       "ALG-EXPR8-APPL-COEF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Use an identity to find 96^2 - 4^2.",
+     "hint": "Find 96 + 4 and 96 - 4.",
+     "check": "(96 + 4)*(96 - 4) == 9200 and 96**2 - 4**2 == 9200",
+     "opts": [
+      [
+       "9232",
+       "ALG-EXPR8-APPL-SIGN"
+      ],
+      [
+       "920",
+       "ALG-EXPR8-APPL-ZEROS"
+      ],
+      [
+       "9200",
+       null
+      ],
+      [
+       "184",
+       "ALG-EXPR8-APPL-COEF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find 105 × 103 by using (100 + 5)(100 + 3).",
+     "hint": "The middle part is (5 + 3) × 100.",
+     "check": "100**2 + (5 + 3)*100 + 5*3 == 10815 and 105*103 == 10815",
+     "opts": [
+      [
+       "10015",
+       "ALG-EXPR8-APPL-NOMID"
+      ],
+      [
+       "9215",
+       "ALG-EXPR8-APPL-SIGN"
+      ],
+      [
+       "10095",
+       "ALG-EXPR8-APPL-ZEROS"
+      ],
+      [
+       "10815",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "(3x + k)^2 = 9x^2 + 24x + 16 for every x. What is k?",
+     "hint": "Look at the last term, and then check the middle term.",
+     "check": "[k for k in range(-30, 31) if all((3*x + k)**2 == 9*x**2 + 24*x + 16 for x in range(-3, 5))] == [4]",
+     "opts": [
+      [
+       "8",
+       "ALG-EXPR8-APPL-NOTWO"
+      ],
+      [
+       "16",
+       "ALG-EXPR8-APPL-COEF"
+      ],
+      [
+       "-4",
+       "ALG-EXPR8-APPL-SIGN"
+      ],
+      [
+       "4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Which is greater, 60^2 or 57 × 63, and by how much?",
+     "hint": "Write 57 × 63 as (60 - 3)(60 + 3).",
+     "check": "60**2 - 57*63 == 9",
+     "opts": [
+      [
+       "57 × 63, by 9",
+       "ALG-EXPR8-APPL-SIGN"
+      ],
+      [
+       "60^2, by 9",
+       null
+      ],
+      [
+       "60^2, by 3",
+       "ALG-EXPR8-APPL-COEF"
+      ],
+      [
+       "60^2, by 6",
+       "ALG-EXPR8-APPL-COEF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Find 102^2 - 98^2 without finding the two squares fully.",
+     "hint": "Think of (100 + 2)^2 - (100 - 2)^2.",
+     "check": "102**2 - 98**2 == 800 and (102 + 98)*(102 - 98) == 800",
+     "opts": [
+      [
+       "0",
+       "ALG-EXPR8-APPL-NOMID"
+      ],
+      [
+       "400",
+       "ALG-EXPR8-APPL-NOTWO"
+      ],
+      [
+       "808",
+       "ALG-EXPR8-APPL-SIGN"
+      ],
+      [
+       "800",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Babu writes 205^2 = 200^2 + 5^2 = 40025. By how much is his answer too small?",
+     "hint": "Which part of the identity did he leave out?",
+     "check": "205**2 - 40025 == 2000 and 2*200*5 == 2000",
+     "opts": [
+      [
+       "1000",
+       "ALG-EXPR8-APPL-NOTWO"
+      ],
+      [
+       "200",
+       "ALG-EXPR8-APPL-ZEROS"
+      ],
+      [
+       "2000",
+       null
+      ],
+      [
+       "0, as his answer is right",
+       "ALG-EXPR8-APPL-NOMID"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "11.9",
+   "seq": 9,
+   "facts_from": "pp. 266-269",
+   "name": "Geometrical verification of the identities",
+   "mistakes": [
+    {
+     "code": "ALG-EXPR8-GEOM-TWOSQ",
+     "short": "CON",
+     "text": "Counts only the two small squares inside the square of side a + b, and forgets the two rectangles"
+    },
+    {
+     "code": "ALG-EXPR8-GEOM-ONERECT",
+     "short": "CE",
+     "text": "Counts only one rectangle or strip, though there are two of the kind"
+    },
+    {
+     "code": "ALG-EXPR8-GEOM-ADDSIDE",
+     "short": "CON",
+     "text": "Adds the sides of a rectangle to get its area, instead of multiplying them"
+    },
+    {
+     "code": "ALG-EXPR8-GEOM-CORNER",
+     "short": "CON",
+     "text": "In the picture for (a - b)^2 takes away two full strips a by b, and forgets that the corner b^2 is then taken away twice"
+    },
+    {
+     "code": "ALG-EXPR8-GEOM-SIDE",
+     "short": "CON",
+     "text": "Takes a wrong length for the side of a part, for example a or b in place of a - b, or a + b in place of a"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A square of side a + b is cut by one line across and one line down, so that each side is cut into a and b. Which parts do we get?",
+     "hint": "Multiply (a + b)(a + b) and count the products.",
+     "opts": [
+      [
+       "One square of side a, one of side b, and one rectangle a by b",
+       "ALG-EXPR8-GEOM-ONERECT"
+      ],
+      [
+       "Two squares of side a, and two rectangles a by b",
+       "ALG-EXPR8-GEOM-SIDE"
+      ],
+      [
+       "One square of side a and one square of side b, and no other part",
+       "ALG-EXPR8-GEOM-TWOSQ"
+      ],
+      [
+       "One square of side a, one of side b, and two rectangles a by b",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A square of side 4 + 2 units is cut into a square of side 4, a square of side 2 and two rectangles 4 by 2. What is the area of all the parts together?",
+     "hint": "Add four areas.",
+     "check": "16 + 4 + 8 + 8 == 36 and (4 + 2)**2 == 36",
+     "opts": [
+      [
+       "20",
+       "ALG-EXPR8-GEOM-TWOSQ"
+      ],
+      [
+       "36",
+       null
+      ],
+      [
+       "28",
+       "ALG-EXPR8-GEOM-ONERECT"
+      ],
+      [
+       "32",
+       "ALG-EXPR8-GEOM-ADDSIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A square of side 5 + 2 units is cut into a square of side 5, a square of side 2 and two equal rectangles. What is the area of one rectangle?",
+     "hint": "One side of it is 5. What is the other side?",
+     "check": "((5 + 2)**2 - 5**2 - 2**2)/2 == 10 and 5*2 == 10",
+     "opts": [
+      [
+       "10",
+       null
+      ],
+      [
+       "7",
+       "ALG-EXPR8-GEOM-ADDSIDE"
+      ],
+      [
+       "35",
+       "ALG-EXPR8-GEOM-SIDE"
+      ],
+      [
+       "15",
+       "ALG-EXPR8-GEOM-SIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A paper square has side 5 cm. A strip 2 cm wide is cut off from the top, and then a strip 2 cm wide from the right side. What is the area of the square that is left?",
+     "hint": "How long is each side now?",
+     "check": "(5 - 2)**2 == 9 and 5**2 - 2*5*2 + 2**2 == 9",
+     "opts": [
+      [
+       "5 square cm",
+       "ALG-EXPR8-GEOM-CORNER"
+      ],
+      [
+       "9 square cm",
+       null
+      ],
+      [
+       "15 square cm",
+       "ALG-EXPR8-GEOM-ONERECT"
+      ],
+      [
+       "4 square cm",
+       "ALG-EXPR8-GEOM-SIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A small square of side b is cut out from one corner of a big square of side a. What area is left?",
+     "hint": "Area of the big square take away area of the small one.",
+     "opts": [
+      [
+       "(a - b)^2",
+       "ALG-EXPR8-GEOM-SIDE"
+      ],
+      [
+       "a^2 - b^2",
+       null
+      ],
+      [
+       "2a - 2b",
+       "ALG-EXPR8-GEOM-ADDSIDE"
+      ],
+      [
+       "a^2 - 2ab",
+       "ALG-EXPR8-GEOM-CORNER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "On a square of side 6 cm, a border 2 cm wide is coloured along the top side and along the right side only. What area is coloured?",
+     "hint": "Find the area that is not coloured. It is a square.",
+     "check": "6**2 - (6 - 2)**2 == 20 and 6*2 + 6*2 - 2*2 == 20",
+     "opts": [
+      [
+       "24 square cm",
+       "ALG-EXPR8-GEOM-CORNER"
+      ],
+      [
+       "12 square cm",
+       "ALG-EXPR8-GEOM-ONERECT"
+      ],
+      [
+       "20 square cm",
+       null
+      ],
+      [
+       "16 square cm",
+       "ALG-EXPR8-GEOM-SIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A square of side 3 is cut out from a corner of a square of side 7. The piece left is cut into two strips, each 4 units wide, and they are joined end to end into one rectangle 4 units wide. How long is it?",
+     "hint": "One strip is 7 units long. How long is the other?",
+     "check": "(7**2 - 3**2)/4 == 10 and 7 + 3 == 10",
+     "opts": [
+      [
+       "7 units",
+       "ALG-EXPR8-GEOM-ONERECT"
+      ],
+      [
+       "10 units",
+       null
+      ],
+      [
+       "11 units",
+       "ALG-EXPR8-GEOM-SIDE"
+      ],
+      [
+       "14 units",
+       "ALG-EXPR8-GEOM-SIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In the picture for (a - b)^2, we take two strips a by b away from a^2. Why must we then add b^2?",
+     "hint": "The two strips cross in one corner.",
+     "opts": [
+      [
+       "The corner b^2 was taken away two times",
+       null
+      ],
+      [
+       "The square that is left in the picture has side b",
+       "ALG-EXPR8-GEOM-SIDE"
+      ],
+      [
+       "We need not, because a^2 - 2ab is already right",
+       "ALG-EXPR8-GEOM-CORNER"
+      ],
+      [
+       "Only one strip should go, and b^2 makes up for the other",
+       "ALG-EXPR8-GEOM-ONERECT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A square of side 9 is cut into a square of side 5, a square of side 4 and two equal rectangles. What is the area of the two rectangles together?",
+     "hint": "Take the two squares away from the whole.",
+     "check": "9**2 - 5**2 - 4**2 == 40 and 2*5*4 == 40",
+     "opts": [
+      [
+       "20",
+       "ALG-EXPR8-GEOM-ONERECT"
+      ],
+      [
+       "18",
+       "ALG-EXPR8-GEOM-ADDSIDE"
+      ],
+      [
+       "40",
+       null
+      ],
+      [
+       "72",
+       "ALG-EXPR8-GEOM-SIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A big square is cut into a square of area 49, a square of area 9 and two equal rectangles. What is the area of the big square?",
+     "hint": "Find the sides of the two squares first.",
+     "check": "(7 + 3)**2 == 100 and 49 + 9 + 2*7*3 == 100",
+     "opts": [
+      [
+       "58",
+       "ALG-EXPR8-GEOM-TWOSQ"
+      ],
+      [
+       "79",
+       "ALG-EXPR8-GEOM-ONERECT"
+      ],
+      [
+       "78",
+       "ALG-EXPR8-GEOM-ADDSIDE"
+      ],
+      [
+       "100",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Tara cuts a square of side 3 out of a corner of a square of side 8. She says, \"The piece left has area (8 - 3)^2.\" What is the best reply?",
+     "hint": "Find 64 - 9. Then find 5^2.",
+     "check": "8**2 - 3**2 == 55 and (8 - 3)**2 == 25",
+     "opts": [
+      [
+       "She is right, because the piece left is a square of side 5",
+       "ALG-EXPR8-GEOM-SIDE"
+      ],
+      [
+       "She is wrong, because 64 - 48 = 16 is left, not 25",
+       "ALG-EXPR8-GEOM-CORNER"
+      ],
+      [
+       "She is wrong, because 16 - 6 = 10 is left, not 25",
+       "ALG-EXPR8-GEOM-ADDSIDE"
+      ],
+      [
+       "She is wrong, because 64 - 9 = 55 is left, not 25",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A square of side a + 3 is cut into a square of side a, a square of side 3 and two equal rectangles. The two rectangles together have area 42. What is a?",
+     "hint": "Each rectangle is a by 3.",
+     "check": "[a for a in range(1, 60) if 2*3*a == 42] == [7]",
+     "opts": [
+      [
+       "14",
+       "ALG-EXPR8-GEOM-ONERECT"
+      ],
+      [
+       "18",
+       "ALG-EXPR8-GEOM-ADDSIDE"
+      ],
+      [
+       "7",
+       null
+      ],
+      [
+       "4",
+       "ALG-EXPR8-GEOM-SIDE"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

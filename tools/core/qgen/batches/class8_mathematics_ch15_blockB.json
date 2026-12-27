@@ -1,0 +1,1345 @@
+{
+ "class": 8,
+ "subject": "Mathematics",
+ "chapter_no": 15,
+ "chapter_name": "Playing with Numbers",
+ "source": "SCERT Telangana, Mathematics Class VIII, English medium, 2025-26 edition, Chapter 15 Playing with Numbers, pp. 327-339 (sections 15.2 to 15.8, Examples 6 to 20 and Exercises 15.4 to 15.6)",
+ "block": "B - more divisibility rules, 3-digit tricks, missing digits and sums of consecutive numbers",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "15.6",
+   "seq": 6,
+   "facts_from": "pp. 327-330, 335-337",
+   "name": "More divisibility rules and remainders",
+   "mistakes": [
+    {
+     "code": "NUM-PLAY8-MDR-JOIN",
+     "short": "CON",
+     "text": "Joins two divisors wrongly: takes the product even when the two have a common factor, for example 24 for 4 and 6, or adds the two divisors"
+    },
+    {
+     "code": "NUM-PLAY8-MDR-UPWARD",
+     "short": "CON",
+     "text": "Turns the rule for factors round: thinks that a number divisible by some factors of a number, or by the number itself, is also divisible by bigger multiples"
+    },
+    {
+     "code": "NUM-PLAY8-MDR-SUMDIFF",
+     "short": "CON",
+     "text": "Goes wrong with the rule for sums and differences: thinks it works for only one of them, or that a divisible sum makes each part divisible"
+    },
+    {
+     "code": "NUM-PLAY8-MDR-GROUP",
+     "short": "STEP",
+     "text": "For 7 with a long number, makes the groups from the left or not in threes, or adds or subtracts all the groups instead of taking alternate ones"
+    },
+    {
+     "code": "NUM-PLAY8-MDR-PLACE",
+     "short": "STEP",
+     "text": "When working with the remainders of the place values, leaves out the remainders or the digits, or pairs a digit with the remainder of another place"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A number is divisible by 12. Which other number surely divides it too?",
+     "hint": "Think of the factors of 12.",
+     "opts": [
+      [
+       "24",
+       "NUM-PLAY8-MDR-UPWARD"
+      ],
+      [
+       "6",
+       null
+      ],
+      [
+       "36",
+       "NUM-PLAY8-MDR-UPWARD"
+      ],
+      [
+       "8, as 2 and 4 divide it and 2 × 4 = 8",
+       "NUM-PLAY8-MDR-JOIN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A number is divisible by both 4 and 5. By which number is it surely divisible?",
+     "hint": "4 and 5 have no common factor except 1.",
+     "check": "gcd(4, 5) == 1 and lcm(4, 5) == 20 and 20 % 9 != 0 and 20 % 40 != 0 and 20 % 60 != 0",
+     "opts": [
+      [
+       "9",
+       "NUM-PLAY8-MDR-JOIN"
+      ],
+      [
+       "40",
+       "NUM-PLAY8-MDR-UPWARD"
+      ],
+      [
+       "60",
+       "NUM-PLAY8-MDR-UPWARD"
+      ],
+      [
+       "20",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "63 and 35 are both divisible by 7. Without dividing, what else is surely divisible by 7?",
+     "hint": "Think of 9 sevens and 5 sevens.",
+     "check": "(63 + 35) % 7 == 0 and (63 - 35) % 7 == 0",
+     "opts": [
+      [
+       "Neither 63 + 35 nor 63 − 35",
+       "NUM-PLAY8-MDR-SUMDIFF"
+      ],
+      [
+       "Only 63 − 35",
+       "NUM-PLAY8-MDR-SUMDIFF"
+      ],
+      [
+       "Only 63 + 35",
+       "NUM-PLAY8-MDR-SUMDIFF"
+      ],
+      [
+       "Both 63 + 35 and 63 − 35",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "To test a long number for 7, we first cut it into groups of digits. How is 52368134 cut?",
+     "hint": "Begin at the ones digit.",
+     "opts": [
+      [
+       "523, 681, 34",
+       "NUM-PLAY8-MDR-GROUP"
+      ],
+      [
+       "52, 36, 81, 34",
+       "NUM-PLAY8-MDR-GROUP"
+      ],
+      [
+       "52, 368, 134",
+       null
+      ],
+      [
+       "5236, 8134",
+       "NUM-PLAY8-MDR-GROUP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "100 leaves the remainder 2 and 10 leaves the remainder 3 when divided by 7. To test 245 for 7, we multiply each digit by the remainder of its place value and add. What do we get?",
+     "hint": "The place value of the last digit is 1. Its remainder is 1.",
+     "check": "2*2 + 4*3 + 5*1 == 21 and 245 % 7 == 0 and 2*3 + 4*2 + 5 == 19",
+     "opts": [
+      [
+       "11",
+       "NUM-PLAY8-MDR-PLACE"
+      ],
+      [
+       "6",
+       "NUM-PLAY8-MDR-PLACE"
+      ],
+      [
+       "21",
+       null
+      ],
+      [
+       "19",
+       "NUM-PLAY8-MDR-PLACE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A number is divisible by both 4 and 6. What is the greatest number that surely divides it?",
+     "hint": "Which numbers are in both tables, of 4 and of 6?",
+     "check": "lcm(4, 6) == 12 and 12 % 24 != 0",
+     "opts": [
+      [
+       "12",
+       null
+      ],
+      [
+       "24",
+       "NUM-PLAY8-MDR-JOIN"
+      ],
+      [
+       "10",
+       "NUM-PLAY8-MDR-JOIN"
+      ],
+      [
+       "36",
+       "NUM-PLAY8-MDR-UPWARD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which two tests together are enough to show that 25,110 is divisible by 45?",
+     "hint": "The two numbers must have the product 45 and no common factor except 1.",
+     "check": "gcd(5, 9) == 1 and 5*9 == 45 and 25110 % 45 == 0",
+     "opts": [
+      [
+       "The tests for 5 and 40",
+       "NUM-PLAY8-MDR-JOIN"
+      ],
+      [
+       "The tests for 5 and 3",
+       "NUM-PLAY8-MDR-UPWARD"
+      ],
+      [
+       "The tests for 3 and 15",
+       "NUM-PLAY8-MDR-JOIN"
+      ],
+      [
+       "The tests for 5 and 9",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "To test 3,126,508 for 7, we cut it into the groups 3, 126 and 508. Which number do we test in the end?",
+     "hint": "Add the alternate groups, and then subtract.",
+     "check": "(508 + 3) - 126 == 385 and 385 % 7 == 0 and 3126508 % 7 == 0 and 508 + 126 + 3 == 637 and 508 - 126 - 3 == 379 and 650 - (312 + 8) == 330",
+     "opts": [
+      [
+       "385",
+       null
+      ],
+      [
+       "637",
+       "NUM-PLAY8-MDR-GROUP"
+      ],
+      [
+       "379",
+       "NUM-PLAY8-MDR-GROUP"
+      ],
+      [
+       "330",
+       "NUM-PLAY8-MDR-GROUP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The sum of two whole numbers is divisible by 5. What can we say about the two numbers?",
+     "hint": "Try 7 and 8, and then 10 and 15.",
+     "check": "(7 + 8) % 5 == 0 and 7 % 5 != 0 and 8 % 5 != 0 and (8 - 7) % 5 != 0",
+     "opts": [
+      [
+       "Their difference must also be divisible by 5",
+       "NUM-PLAY8-MDR-SUMDIFF"
+      ],
+      [
+       "At least one of them must be divisible by 5",
+       "NUM-PLAY8-MDR-SUMDIFF"
+      ],
+      [
+       "They may or may not be divisible by 5",
+       null
+      ],
+      [
+       "Both of them must be divisible by 5",
+       "NUM-PLAY8-MDR-SUMDIFF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "The five-digit number A715B is divisible by 72. What are the digits A and B?",
+     "hint": "Use the test for 8 first. Then use the test for 9.",
+     "check": "[(a, b) for a in range(1, 10) for b in range(10) if (a*10000 + 7150 + b) % 72 == 0] == [(3, 2)] and 67152 % 24 == 0 and 97152 % 24 == 0 and 87156 % 36 == 0",
+     "opts": [
+      [
+       "A = 6 and B = 2",
+       "NUM-PLAY8-MDR-UPWARD"
+      ],
+      [
+       "A = 8 and B = 6",
+       "NUM-PLAY8-MDR-UPWARD"
+      ],
+      [
+       "A = 3 and B = 2",
+       null
+      ],
+      [
+       "A = 9 and B = 2",
+       "NUM-PLAY8-MDR-UPWARD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Farha finds that 1050 is divisible by 6 and also by 21. She says, \"So 1050 is divisible by 6 × 21 = 126.\" What is the best reply?",
+     "hint": "Do 6 and 21 have a common factor?",
+     "check": "1050 % 6 == 0 and 1050 % 21 == 0 and 1050 % 126 != 0 and lcm(6, 21) == 42 and 1050 % 42 == 0",
+     "opts": [
+      [
+       "Right, as it is divisible by 42, which is a factor of 126",
+       "NUM-PLAY8-MDR-UPWARD"
+      ],
+      [
+       "Wrong, as it is divisible by 6 + 21 = 27, and not by 126",
+       "NUM-PLAY8-MDR-JOIN"
+      ],
+      [
+       "Right, as the product of two divisors is always a divisor",
+       "NUM-PLAY8-MDR-JOIN"
+      ],
+      [
+       "Wrong, as 6 and 21 have the common factor 3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "When 10, 100 or 1000 is divided by 6, the remainder is always 4. Use this to find the remainder when 2145 is divided by 6.",
+     "hint": "Multiply each digit by the remainder of its place. Remember that 1 leaves the remainder 1.",
+     "check": "2145 % 6 == 3 and (4*2 + 4*1 + 4*4 + 5) % 6 == 3 and (2 + 1 + 4 + 5) % 6 == 0 and (4*7) % 6 == 4 and (4 + 4 + 4 + 1) % 6 == 1",
+     "opts": [
+      [
+       "0",
+       "NUM-PLAY8-MDR-PLACE"
+      ],
+      [
+       "3",
+       null
+      ],
+      [
+       "4",
+       "NUM-PLAY8-MDR-PLACE"
+      ],
+      [
+       "1",
+       "NUM-PLAY8-MDR-PLACE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "15.7",
+   "seq": 7,
+   "facts_from": "pp. 330-332",
+   "name": "Fun with 3-digit numbers",
+   "mistakes": [
+    {
+     "code": "NUM-PLAY8-FUN-TRICK",
+     "short": "CON",
+     "text": "Mixes up the numbers that belong to the tricks (11 for adding a two-digit number and its reverse, 9 for subtracting them, 99 for three-digit numbers): uses 9, 11 or 99 where another one is needed"
+    },
+    {
+     "code": "NUM-PLAY8-FUN-MIDDLE",
+     "short": "CON",
+     "text": "Thinks that the middle digit changes the difference between a three-digit number and its reverse, instead of seeing that it goes out when we subtract"
+    },
+    {
+     "code": "NUM-PLAY8-FUN-OUTER",
+     "short": "CON",
+     "text": "Links the difference with the outer digits wrongly: uses their sum, or takes the quotient by 99 as one of the digits, instead of using the difference of the two outer digits"
+    },
+    {
+     "code": "NUM-PLAY8-FUN-REVERSE",
+     "short": "CE",
+     "text": "Reverses a number wrongly, for example exchanges only two neighbouring digits"
+    },
+    {
+     "code": "NUM-PLAY8-FUN-ROUND",
+     "short": "CON",
+     "text": "When the digits go round, as in ABC, BCA and CAB, takes the sum as 3 times the number, or adds only the digits, or uses 111 for the reverse-and-subtract trick, instead of 111 × (A + B + C) for the sum"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Reverse the digits of 732 and subtract the smaller number from the bigger one. What do you get?",
+     "hint": "The first digit goes to the last place, and the last digit to the first.",
+     "check": "732 - 237 == 495 and 732 - 723 == 9 and 732 - 372 == 360 and 99*(7 + 2) == 891",
+     "opts": [
+      [
+       "9",
+       "NUM-PLAY8-FUN-REVERSE"
+      ],
+      [
+       "360",
+       "NUM-PLAY8-FUN-REVERSE"
+      ],
+      [
+       "495",
+       null
+      ],
+      [
+       "891",
+       "NUM-PLAY8-FUN-OUTER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Take any three-digit number, reverse its digits and subtract the smaller number from the bigger one. What is the greatest number that always divides the answer?",
+     "hint": "The answer is 100a + 10b + c − (100c + 10b + a).",
+     "opts": [
+      [
+       "9",
+       "NUM-PLAY8-FUN-TRICK"
+      ],
+      [
+       "11",
+       "NUM-PLAY8-FUN-TRICK"
+      ],
+      [
+       "99",
+       null
+      ],
+      [
+       "111",
+       "NUM-PLAY8-FUN-ROUND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Raju reverses 157, subtracts the smaller number from the bigger one, and divides the answer by 99. What is the quotient?",
+     "hint": "Use the first digit and the last digit.",
+     "check": "(751 - 157)//99 == 6 and (751 - 157) % 99 == 0",
+     "opts": [
+      [
+       "6",
+       null
+      ],
+      [
+       "8",
+       "NUM-PLAY8-FUN-OUTER"
+      ],
+      [
+       "4",
+       "NUM-PLAY8-FUN-MIDDLE"
+      ],
+      [
+       "13",
+       "NUM-PLAY8-FUN-ROUND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Reverse the digits of 575 and find the difference between the two numbers. What is it?",
+     "hint": "Compare the first digit with the last.",
+     "check": "575 - 575 == 0 and 575 - 557 == 18",
+     "opts": [
+      [
+       "0",
+       null
+      ],
+      [
+       "990",
+       "NUM-PLAY8-FUN-OUTER"
+      ],
+      [
+       "198",
+       "NUM-PLAY8-FUN-MIDDLE"
+      ],
+      [
+       "18",
+       "NUM-PLAY8-FUN-REVERSE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The digits of 213 go round to give 213, 132 and 321. What is the sum of these three numbers?",
+     "hint": "Each digit comes once in every place.",
+     "check": "213 + 132 + 321 == 666 and 111*(2 + 1 + 3) == 666 and 213 + 231 + 321 == 765",
+     "opts": [
+      [
+       "666",
+       null
+      ],
+      [
+       "639",
+       "NUM-PLAY8-FUN-ROUND"
+      ],
+      [
+       "6",
+       "NUM-PLAY8-FUN-ROUND"
+      ],
+      [
+       "765",
+       "NUM-PLAY8-FUN-REVERSE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In the reverse-and-subtract trick with three-digit numbers, does the middle digit change the answer?",
+     "hint": "In which place is the middle digit after reversing?",
+     "opts": [
+      [
+       "Yes, it moves to the hundreds place when we reverse",
+       "NUM-PLAY8-FUN-MIDDLE"
+      ],
+      [
+       "Yes, the middle digit is added twice in the answer",
+       "NUM-PLAY8-FUN-MIDDLE"
+      ],
+      [
+       "Yes, a bigger middle digit gives a bigger answer",
+       "NUM-PLAY8-FUN-MIDDLE"
+      ],
+      [
+       "No, it is in the tens place both times, so it goes out",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A three-digit number minus its reverse is 594. The last digit of the number is 2. What is its first digit?",
+     "hint": "Divide 594 by 99 first.",
+     "check": "594//99 == 6 and 6 + 2 == 8 and 802 - 208 == 594",
+     "opts": [
+      [
+       "6",
+       "NUM-PLAY8-FUN-OUTER"
+      ],
+      [
+       "8",
+       null
+      ],
+      [
+       "4",
+       "NUM-PLAY8-FUN-OUTER"
+      ],
+      [
+       "It cannot be found without the middle digit",
+       "NUM-PLAY8-FUN-MIDDLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A three-digit number is reversed, and the smaller number is subtracted from the bigger one. Which of these can be the answer?",
+     "hint": "Which one is a multiple of both 9 and 11?",
+     "check": "396 % 99 == 0 and 279 % 99 != 0 and 341 % 99 != 0 and 444 % 99 != 0 and 279 % 9 == 0 and 341 % 11 == 0 and 444 % 111 == 0",
+     "opts": [
+      [
+       "279",
+       "NUM-PLAY8-FUN-TRICK"
+      ],
+      [
+       "341",
+       "NUM-PLAY8-FUN-TRICK"
+      ],
+      [
+       "444",
+       "NUM-PLAY8-FUN-ROUND"
+      ],
+      [
+       "396",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Take any two-digit number, reverse its digits and add the two numbers. Which number always divides the sum?",
+     "hint": "Add 10a + b and 10b + a.",
+     "check": "all(((10*a + b) + (10*b + a)) % 11 == 0 for a in range(1, 10) for b in range(10)) and (12 + 21) % 9 != 0 and (12 + 21) % 99 != 0",
+     "opts": [
+      [
+       "11",
+       null
+      ],
+      [
+       "99",
+       "NUM-PLAY8-FUN-TRICK"
+      ],
+      [
+       "9",
+       "NUM-PLAY8-FUN-TRICK"
+      ],
+      [
+       "111",
+       "NUM-PLAY8-FUN-ROUND"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "In a three-digit number, the first digit is 3 more than the last digit. Raju says that this is enough to find the number minus its reverse. Is he right?",
+     "hint": "Write the difference with a, b and c.",
+     "check": "all((100*a + 10*b + c) - (100*c + 10*b + a) == 297 for c in range(1, 7) for a in (c + 3,) for b in range(10))",
+     "opts": [
+      [
+       "No, the middle digit must be known as well",
+       "NUM-PLAY8-FUN-MIDDLE"
+      ],
+      [
+       "Yes, it is always 99 × 3 = 297",
+       null
+      ],
+      [
+       "Yes, it is always 111 × 3 = 333",
+       "NUM-PLAY8-FUN-ROUND"
+      ],
+      [
+       "Yes, it is always 9 × 3 = 27",
+       "NUM-PLAY8-FUN-TRICK"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "The digits of a three-digit number ABC go round to give ABC, BCA and CAB. The sum of these three numbers is 1665. What is A + B + C?",
+     "hint": "How many times does each digit come in the ones, tens and hundreds places?",
+     "check": "1665//111 == 15 and 1665 % 111 == 0 and 1665//3 == 555 and 1 + 6 + 6 + 5 == 18 and 1665//9 == 185",
+     "opts": [
+      [
+       "555",
+       "NUM-PLAY8-FUN-ROUND"
+      ],
+      [
+       "15",
+       null
+      ],
+      [
+       "18",
+       "NUM-PLAY8-FUN-ROUND"
+      ],
+      [
+       "185",
+       "NUM-PLAY8-FUN-TRICK"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A three-digit number is 792 more than its reverse. Its last digit is not 0. What are its first and last digits?",
+     "hint": "792 = 99 × 8",
+     "check": "[(a, c) for a in range(1, 10) for c in range(1, 10) if 99*(a - c) == 792] == [(9, 1)]",
+     "opts": [
+      [
+       "9 and 1",
+       null
+      ],
+      [
+       "7 and 1",
+       "NUM-PLAY8-FUN-OUTER"
+      ],
+      [
+       "8 and 1",
+       "NUM-PLAY8-FUN-OUTER"
+      ],
+      [
+       "They cannot be found without the middle digit",
+       "NUM-PLAY8-FUN-MIDDLE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "15.8",
+   "seq": 8,
+   "facts_from": "pp. 332-335",
+   "name": "Puzzles with missing digits",
+   "mistakes": [
+    {
+     "code": "NUM-PLAY8-PUZ-CARRY",
+     "short": "STEP",
+     "text": "Forgets the ten that is carried in an addition, and works each column alone"
+    },
+    {
+     "code": "NUM-PLAY8-PUZ-BORROW",
+     "short": "STEP",
+     "text": "Forgets the ten that is borrowed in a subtraction: takes the smaller digit from the bigger one in a column, or does not make the next digit 1 less"
+    },
+    {
+     "code": "NUM-PLAY8-PUZ-ONETEST",
+     "short": "STEP",
+     "text": "Stops after one column or one condition fits, and does not check the whole puzzle"
+    },
+    {
+     "code": "NUM-PLAY8-PUZ-PRODUCT",
+     "short": "NOT",
+     "text": "Reads letters or digits written side by side as a product, for example AB as A × B, instead of as a two-digit number"
+    },
+    {
+     "code": "NUM-PLAY8-PUZ-RULES",
+     "short": "CON",
+     "text": "Breaks the rules of letter puzzles: gives one letter two values, lets a letter stand for more than one digit, or lets a number begin with 0"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "3A and 2A are two-digit numbers, and 3A + 2A = 64. What is the digit A?",
+     "hint": "Two digits fit the ones place. Which one makes the tens right too?",
+     "check": "[a for a in range(10) if (30 + a) + (20 + a) == 64] == [7]",
+     "opts": [
+      [
+       "2",
+       "NUM-PLAY8-PUZ-ONETEST"
+      ],
+      [
+       "7",
+       null
+      ],
+      [
+       "No digit, as 3 + 2 is 5 and not 6",
+       "NUM-PLAY8-PUZ-CARRY"
+      ],
+      [
+       "5 in the first number and 9 in the second",
+       "NUM-PLAY8-PUZ-RULES"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which of these is a rule for letter puzzles with missing digits?",
+     "hint": "Think of what must be the same all through one puzzle.",
+     "opts": [
+      [
+       "Two letters side by side must be multiplied",
+       "NUM-PLAY8-PUZ-PRODUCT"
+      ],
+      [
+       "The first digit of a number can be 0",
+       "NUM-PLAY8-PUZ-RULES"
+      ],
+      [
+       "Each letter stands for just one digit",
+       null
+      ],
+      [
+       "The same letter can stand for different digits",
+       "NUM-PLAY8-PUZ-RULES"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "8A and 47 are two-digit numbers, and 8A − 36 = 47. What is the digit A?",
+     "hint": "Add 36 to 47 and see.",
+     "check": "[a for a in range(10) if 80 + a - 36 == 47] == [3]",
+     "opts": [
+      [
+       "13",
+       "NUM-PLAY8-PUZ-RULES"
+      ],
+      [
+       "3",
+       null
+      ],
+      [
+       "No digit, as 8 − 3 is 5 and not 4",
+       "NUM-PLAY8-PUZ-BORROW"
+      ],
+      [
+       "1",
+       "NUM-PLAY8-PUZ-BORROW"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In Y + Y + Y = MY, MY is a two-digit number. What are M and Y?",
+     "hint": "Which digit Y comes back in the ones place when you take it 3 times?",
+     "check": "[(m, y) for m in range(1, 10) for y in range(10) if 3*y == 10*m + y] == [(1, 5)]",
+     "opts": [
+      [
+       "M = 0 and Y = 0",
+       "NUM-PLAY8-PUZ-RULES"
+      ],
+      [
+       "M = 2 and Y = 5",
+       "NUM-PLAY8-PUZ-ONETEST"
+      ],
+      [
+       "M = 3 and Y = 5",
+       "NUM-PLAY8-PUZ-ONETEST"
+      ],
+      [
+       "M = 1 and Y = 5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "1A and 9A are two-digit numbers, and 1A × A = 9A. What is the digit A?",
+     "hint": "Try the digits whose square ends in the same digit.",
+     "check": "[a for a in range(10) if (10 + a)*a == 90 + a] == [6]",
+     "opts": [
+      [
+       "5",
+       "NUM-PLAY8-PUZ-ONETEST"
+      ],
+      [
+       "6",
+       null
+      ],
+      [
+       "1",
+       "NUM-PLAY8-PUZ-ONETEST"
+      ],
+      [
+       "9",
+       "NUM-PLAY8-PUZ-PRODUCT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "DE is a two-digit number and FDE is a three-digit number. If DE × 3 = FDE, what are D, E and F?",
+     "hint": "FDE is 100F more than DE.",
+     "check": "[(d, e, f) for d in range(1, 10) for e in range(10) for f in range(1, 10) if 3*(10*d + e) == 100*f + 10*d + e] == [(5, 0, 1)]",
+     "opts": [
+      [
+       "F = 3, and D and E can be any digits",
+       "NUM-PLAY8-PUZ-PRODUCT"
+      ],
+      [
+       "D = 5, E = 0 and F = 1",
+       null
+      ],
+      [
+       "D = 0, E = 0 and F = 0",
+       "NUM-PLAY8-PUZ-RULES"
+      ],
+      [
+       "D = 4, E = 5 and F = 1",
+       "NUM-PLAY8-PUZ-ONETEST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "6A2 and 14A are three-digit numbers, and 6A2 − 14A = 525. What is the digit A?",
+     "hint": "In the ones place, 12 − A = 5.",
+     "check": "[a for a in range(10) if (602 + 10*a) - (140 + a) == 525] == [7]",
+     "opts": [
+      [
+       "3",
+       "NUM-PLAY8-PUZ-BORROW"
+      ],
+      [
+       "6",
+       "NUM-PLAY8-PUZ-BORROW"
+      ],
+      [
+       "7",
+       null
+      ],
+      [
+       "6 in the first number and 7 in the second",
+       "NUM-PLAY8-PUZ-RULES"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "4A and A4 are two-digit numbers, and 4A + A4 = 110. What is the digit A?",
+     "hint": "In the ones place, A + 4 gives 10.",
+     "check": "[a for a in range(1, 10) if (40 + a) + (10*a + 4) == 110] == [6]",
+     "opts": [
+      [
+       "7",
+       "NUM-PLAY8-PUZ-CARRY"
+      ],
+      [
+       "6 in the first number and 7 in the second",
+       "NUM-PLAY8-PUZ-RULES"
+      ],
+      [
+       "No digit, as A + 4 cannot be 0",
+       "NUM-PLAY8-PUZ-CARRY"
+      ],
+      [
+       "6",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "73K is a three-digit number and 9L is a two-digit number. If 73K ÷ 8 = 9L exactly, what are K and L?",
+     "hint": "Find a multiple of 8 between 730 and 739.",
+     "check": "[(k, l) for k in range(10) for l in range(10) if 730 + k == 8*(90 + l)] == [(6, 2)] and 8*91 == 728 and 8*93 == 744 and 8*94 == 752",
+     "opts": [
+      [
+       "K = 8 and L = 1",
+       "NUM-PLAY8-PUZ-ONETEST"
+      ],
+      [
+       "K = 6 and L = 2",
+       null
+      ],
+      [
+       "K = 4 and L = 3",
+       "NUM-PLAY8-PUZ-ONETEST"
+      ],
+      [
+       "K = 2 and L = 4",
+       "NUM-PLAY8-PUZ-ONETEST"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The seven-digit number 21358AB is divisible by 99. What are the digits A and B?",
+     "hint": "It must pass the test for 9 and also the test for 11.",
+     "check": "[(a, b) for a in range(10) for b in range(10) if (2135800 + 10*a + b) % 99 == 0] == [(2, 6)] and 2135808 % 9 == 0 and 2135871 % 9 == 0 and 2135815 % 11 == 0",
+     "opts": [
+      [
+       "A = 7 and B = 1",
+       "NUM-PLAY8-PUZ-ONETEST"
+      ],
+      [
+       "A = 0 and B = 8",
+       "NUM-PLAY8-PUZ-ONETEST"
+      ],
+      [
+       "A = 1 and B = 5",
+       "NUM-PLAY8-PUZ-ONETEST"
+      ],
+      [
+       "A = 2 and B = 6",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "AB and BA are two-digit numbers, and A and B are different digits. Someone makes the puzzle AB + BA = 121. What is wrong with it as a puzzle?",
+     "hint": "A good puzzle has just one answer. What is A + B here?",
+     "check": "len([(a, b) for a in range(1, 10) for b in range(1, 10) if a != b and (10*a + b) + (10*b + a) == 121]) == 8 and 29 + 92 == 121 and 38 + 83 == 121",
+     "opts": [
+      [
+       "Nothing, as A = 11 and B = 0 give 110 + 11, the only answer",
+       "NUM-PLAY8-PUZ-RULES"
+      ],
+      [
+       "It has no answer, as A × B and B × A add up to an even number",
+       "NUM-PLAY8-PUZ-PRODUCT"
+      ],
+      [
+       "It has many answers, such as 29 + 92 and 38 + 83",
+       null
+      ],
+      [
+       "It has no answer, as A + B cannot be 1",
+       "NUM-PLAY8-PUZ-CARRY"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "BA and B3 are two-digit numbers and 57A is a three-digit number. If BA × B3 = 57A, what are A and B?",
+     "hint": "A × 3 must end in A. Then see how big B can be.",
+     "check": "[(a, b) for a in range(10) for b in range(1, 10) if (10*b + a)*(10*b + 3) == 570 + a] == [(5, 2)]",
+     "opts": [
+      [
+       "A = 5 and B = 1",
+       "NUM-PLAY8-PUZ-ONETEST"
+      ],
+      [
+       "A = 0 and B = 2",
+       "NUM-PLAY8-PUZ-ONETEST"
+      ],
+      [
+       "A = 5 and B = 2",
+       null
+      ],
+      [
+       "A = 5 and B = 3",
+       "NUM-PLAY8-PUZ-ONETEST"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "15.9",
+   "seq": 9,
+   "facts_from": "pp. 338-339",
+   "name": "Sum of consecutive numbers",
+   "mistakes": [
+    {
+     "code": "NUM-PLAY8-SCN-NOHALF",
+     "short": "STEP",
+     "text": "Forgets to divide by 2, and takes the sum of the numbers from 1 to n as n × (n + 1)"
+    },
+    {
+     "code": "NUM-PLAY8-SCN-OUTBYONE",
+     "short": "CE",
+     "text": "Is out by one in the rule: uses n × n or n × (n − 1), or a pair total that is 1 too small, instead of n × (n + 1)"
+    },
+    {
+     "code": "NUM-PLAY8-SCN-START",
+     "short": "STEP",
+     "text": "When the sum does not start at the first number, forgets to take away the earlier part, or takes away one number too many"
+    },
+    {
+     "code": "NUM-PLAY8-SCN-MULT",
+     "short": "STEP",
+     "text": "For the multiples of a number, adds only 1, 2, 3 and so on and forgets to multiply by that number, or adds all the numbers up to the last one"
+    },
+    {
+     "code": "NUM-PLAY8-SCN-BOTH",
+     "short": "CON",
+     "text": "For numbers divisible by one number or another, counts those in both lists twice, or takes them away fully, instead of counting them once"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the sum of the numbers from 1 to 20?",
+     "hint": "Make pairs: 1 + 20, 2 + 19 and so on.",
+     "check": "sum(range(1, 21)) == 210",
+     "opts": [
+      [
+       "210",
+       null
+      ],
+      [
+       "420",
+       "NUM-PLAY8-SCN-NOHALF"
+      ],
+      [
+       "200",
+       "NUM-PLAY8-SCN-OUTBYONE"
+      ],
+      [
+       "190",
+       "NUM-PLAY8-SCN-OUTBYONE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the sum of the first n natural numbers, 1 + 2 + 3 + ... + n?",
+     "hint": "Test it with n = 3: the sum is 6.",
+     "opts": [
+      [
+       "n(n − 1)/2",
+       "NUM-PLAY8-SCN-OUTBYONE"
+      ],
+      [
+       "n(n + 1)",
+       "NUM-PLAY8-SCN-NOHALF"
+      ],
+      [
+       "n(n + 1)/2",
+       null
+      ],
+      [
+       "(n × n)/2",
+       "NUM-PLAY8-SCN-OUTBYONE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "To add the numbers from 1 to 100, we pair the first with the last, the second with the last but one, and so on. What do we get?",
+     "hint": "Each pair uses up two numbers.",
+     "check": "50*101 == sum(range(1, 101))",
+     "opts": [
+      [
+       "50 pairs, each with the sum 101",
+       null
+      ],
+      [
+       "100 pairs, each with the sum 101",
+       "NUM-PLAY8-SCN-NOHALF"
+      ],
+      [
+       "50 pairs, each with the sum 100",
+       "NUM-PLAY8-SCN-OUTBYONE"
+      ],
+      [
+       "50 pairs, each with the sum 99",
+       "NUM-PLAY8-SCN-OUTBYONE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is 5 + 10 + 15 + ... + 50?",
+     "hint": "It is 5 × (1 + 2 + 3 + ... + 10).",
+     "check": "sum(range(5, 51, 5)) == 275 and sum(range(1, 51)) == 1275",
+     "opts": [
+      [
+       "550",
+       "NUM-PLAY8-SCN-NOHALF"
+      ],
+      [
+       "275",
+       null
+      ],
+      [
+       "55",
+       "NUM-PLAY8-SCN-MULT"
+      ],
+      [
+       "1275",
+       "NUM-PLAY8-SCN-MULT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Bricks are stacked in rows. The top row has 1 brick, the next has 2, the next has 3, and so on. There are 16 rows. How many bricks are there?",
+     "hint": "The bottom row has 16 bricks.",
+     "check": "sum(range(1, 17)) == 136 and 16*15/2 == 120 and 16*16/2 == 128",
+     "opts": [
+      [
+       "272",
+       "NUM-PLAY8-SCN-NOHALF"
+      ],
+      [
+       "136",
+       null
+      ],
+      [
+       "120",
+       "NUM-PLAY8-SCN-OUTBYONE"
+      ],
+      [
+       "128",
+       "NUM-PLAY8-SCN-OUTBYONE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the sum of the numbers from 11 to 30, with both 11 and 30 counted?",
+     "hint": "Find the sum from 1 to 30 first. Which part is extra?",
+     "check": "sum(range(11, 31)) == 410 and 465 - 66 == 399 and 30*31 - 10*11 == 820",
+     "opts": [
+      [
+       "465",
+       "NUM-PLAY8-SCN-START"
+      ],
+      [
+       "399",
+       "NUM-PLAY8-SCN-START"
+      ],
+      [
+       "820",
+       "NUM-PLAY8-SCN-NOHALF"
+      ],
+      [
+       "410",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the sum of the multiples of 4 from 40 to 80, with both 40 and 80 counted?",
+     "hint": "It is 4 × (10 + 11 + ... + 20).",
+     "check": "sum(range(40, 81, 4)) == 660 and sum(range(4, 81, 4)) == 840 and sum(range(44, 81, 4)) == 620 and sum(range(10, 21)) == 165",
+     "opts": [
+      [
+       "660",
+       null
+      ],
+      [
+       "840",
+       "NUM-PLAY8-SCN-START"
+      ],
+      [
+       "620",
+       "NUM-PLAY8-SCN-START"
+      ],
+      [
+       "165",
+       "NUM-PLAY8-SCN-MULT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Rahul's father puts money in a bank on each of Rahul's birthdays: Rs 100 on the 1st, Rs 300 on the 2nd, Rs 600 on the 3rd, Rs 1000 on the 4th, and so on. How much does he put in on the 10th birthday?",
+     "hint": "100 = 100 × 1, 300 = 100 × (1 + 2), 600 = 100 × (1 + 2 + 3)",
+     "check": "100*sum(range(1, 11)) == 5500 and [100*k*(k + 1)//2 for k in (1, 2, 3, 4)] == [100, 300, 600, 1000]",
+     "opts": [
+      [
+       "Rs 5000",
+       "NUM-PLAY8-SCN-OUTBYONE"
+      ],
+      [
+       "Rs 11,000",
+       "NUM-PLAY8-SCN-NOHALF"
+      ],
+      [
+       "Rs 4500",
+       "NUM-PLAY8-SCN-OUTBYONE"
+      ],
+      [
+       "Rs 5500",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the sum of the numbers from 1 to 50 that are divisible by 2 or by 5?",
+     "hint": "Which numbers are in both lists?",
+     "check": "sum(n for n in range(1, 51) if n % 2 == 0 or n % 5 == 0) == 775 and 650 + 275 == 925 and 925 - 300 == 625 and 325 + 55 - 15 == 365",
+     "opts": [
+      [
+       "925",
+       "NUM-PLAY8-SCN-BOTH"
+      ],
+      [
+       "625",
+       "NUM-PLAY8-SCN-BOTH"
+      ],
+      [
+       "775",
+       null
+      ],
+      [
+       "365",
+       "NUM-PLAY8-SCN-MULT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "What is the sum of the numbers from 11 to 100 that are divisible by 3?",
+     "hint": "Take the multiples of 3 up to 100. Then see which of them are below 11.",
+     "check": "sum(n for n in range(11, 101) if n % 3 == 0) == 1665 and sum(range(3, 100, 3)) == 1683 and 1683 - 30 == 1653 and sum(range(4, 34)) == 555",
+     "opts": [
+      [
+       "1665",
+       null
+      ],
+      [
+       "1683",
+       "NUM-PLAY8-SCN-START"
+      ],
+      [
+       "1653",
+       "NUM-PLAY8-SCN-START"
+      ],
+      [
+       "555",
+       "NUM-PLAY8-SCN-MULT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The sum of the numbers from 1 to n is 210. What is n?",
+     "hint": "Find two consecutive numbers whose product is 2 × 210.",
+     "check": "20*21/2 == 210 and 14*15 == 210 and 21*20/2 == 210 and 19*18/2 != 210",
+     "opts": [
+      [
+       "20",
+       null
+      ],
+      [
+       "14",
+       "NUM-PLAY8-SCN-NOHALF"
+      ],
+      [
+       "21",
+       "NUM-PLAY8-SCN-OUTBYONE"
+      ],
+      [
+       "19",
+       "NUM-PLAY8-SCN-OUTBYONE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Divya wants the sum of the numbers from 1 to 60 that are divisible by 2 or by 3. She adds 930 (for the multiples of 2) and 630 (for the multiples of 3) and gets 1560. What should she do next?",
+     "hint": "Look at 6, 12, 18 and so on.",
+     "check": "sum(n for n in range(1, 61) if n % 2 == 0 or n % 3 == 0) == 1560 - 330 and sum(range(6, 61, 6)) == 330 and sum(range(2, 61, 2)) == 930 and sum(range(3, 61, 3)) == 630",
+     "opts": [
+      [
+       "Take away 55, as the multiples of 6 add up to 1 + 2 + ... + 10",
+       "NUM-PLAY8-SCN-MULT"
+      ],
+      [
+       "Take away 660, as the multiples of 6 must go from both lists",
+       "NUM-PLAY8-SCN-BOTH"
+      ],
+      [
+       "Nothing, as every number in both lists must be added",
+       "NUM-PLAY8-SCN-BOTH"
+      ],
+      [
+       "Take away 330, as the multiples of 6 were added twice",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1677 @@
+{
+ "class": 8,
+ "subject": "Mathematics",
+ "chapter_no": 12,
+ "chapter_name": "Factorisation",
+ "source": "SCERT Telangana, Mathematics Class VIII, English medium, 2025-26 edition, Chapter 12 Factorisation, pp. 270-278 (sections 12.0 to 12.5, Exercises 12.1 and 12.2) and the summary on p. 284",
+ "block": "A - factors, common factors, grouping and identities",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "12.1",
+   "seq": 1,
+   "facts_from": "pp. 270-271",
+   "name": "Factors of numbers and of algebraic expressions",
+   "mistakes": [
+    {
+     "code": "ALG-FACT8-FACT-MISS",
+     "short": "CE",
+     "text": "Leaves factors out of a list: 1, the number or term itself, or a factor got by multiplying smaller ones"
+    },
+    {
+     "code": "ALG-FACT8-FACT-HALFWAY",
+     "short": "STEP",
+     "text": "Stops too early: takes 42 = 6 × 7 or 7yz = 7(yz) as the final form, though a part can still be broken into smaller factors"
+    },
+    {
+     "code": "ALG-FACT8-FACT-MULTIPLE",
+     "short": "CON",
+     "text": "Mixes up factors and multiples, for example gives 84 as a factor of 42, or 6 as a number that has 42 as a factor"
+    },
+    {
+     "code": "ALG-FACT8-FACT-PLUS",
+     "short": "CON",
+     "text": "Takes parts joined by + as factors: says z and 3 are factors of z + 3, or joins factors with + signs, instead of seeing that factors are multiplied"
+    },
+    {
+     "code": "ALG-FACT8-FACT-REPEAT",
+     "short": "CE",
+     "text": "Writes a factor that comes many times only once, so 8x^2 becomes 2 × x, instead of writing it each time"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which list has all the factors of 30?",
+     "hint": "Find the pairs: 1 × 30, 2 × 15 and so on.",
+     "opts": [
+      [
+       "2, 3, 5, 6, 10, 15",
+       "ALG-FACT8-FACT-MISS"
+      ],
+      [
+       "1, 2, 3, 5, 6, 10, 15",
+       "ALG-FACT8-FACT-MISS"
+      ],
+      [
+       "30, 60, 90, 120, 150, 180",
+       "ALG-FACT8-FACT-MULTIPLE"
+      ],
+      [
+       "1, 2, 3, 5, 6, 10, 15, 30",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Write 72 as a product of prime factors.",
+     "hint": "Keep dividing until only prime numbers are left.",
+     "check": "2*2*2*3*3 == 72 and all(p in (2, 3) for p in (2, 2, 2, 3, 3))",
+     "opts": [
+      [
+       "2 × 2 × 2 × 3 × 3",
+       null
+      ],
+      [
+       "2 × 4 × 9",
+       "ALG-FACT8-FACT-HALFWAY"
+      ],
+      [
+       "2 × 3",
+       "ALG-FACT8-FACT-REPEAT"
+      ],
+      [
+       "2 + 2 + 2 + 3 + 3",
+       "ALG-FACT8-FACT-PLUS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is the irreducible form of 6ab, in which no factor can be broken further?",
+     "hint": "Look at the number as well as the letters.",
+     "opts": [
+      [
+       "2 × 3 × a × b",
+       null
+      ],
+      [
+       "6 × a × b",
+       "ALG-FACT8-FACT-HALFWAY"
+      ],
+      [
+       "2 × 3 × (ab)",
+       "ALG-FACT8-FACT-HALFWAY"
+      ],
+      [
+       "2 + 3 + a + b",
+       "ALG-FACT8-FACT-PLUS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What are the irreducible factors of 7y(z + 3)?",
+     "hint": "A bracket like z + 3 is one single factor.",
+     "opts": [
+      [
+       "7, y, z and 3",
+       "ALG-FACT8-FACT-PLUS"
+      ],
+      [
+       "7y and z + 3",
+       "ALG-FACT8-FACT-HALFWAY"
+      ],
+      [
+       "14y and 2z + 6",
+       "ALG-FACT8-FACT-MULTIPLE"
+      ],
+      [
+       "7, y and z + 3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is a factor of 8x^2 yz?",
+     "hint": "8x^2 yz must be this term multiplied by something.",
+     "opts": [
+      [
+       "16x^2 yz",
+       "ALG-FACT8-FACT-MULTIPLE"
+      ],
+      [
+       "4xy",
+       null
+      ],
+      [
+       "8x^3 yz",
+       "ALG-FACT8-FACT-MULTIPLE"
+      ],
+      [
+       "x + y + z",
+       "ALG-FACT8-FACT-PLUS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Write 8x^2 y as a product of irreducible factors.",
+     "hint": "How many 2s make 8?",
+     "check": "all((2*2*2*x*x*y) == (8*x**2*y) for x in range(-3, 5) for y in range(-3, 5))",
+     "opts": [
+      [
+       "2 × 2 × 2 × x × x × y",
+       null
+      ],
+      [
+       "2 × x × y",
+       "ALG-FACT8-FACT-REPEAT"
+      ],
+      [
+       "8 × x × x × y",
+       "ALG-FACT8-FACT-HALFWAY"
+      ],
+      [
+       "2 × 4 × x^2 × y",
+       "ALG-FACT8-FACT-HALFWAY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which of these is NOT a factor of 2xy(x + y)?",
+     "hint": "Divide 2xy(x + y) by each one.",
+     "check": "(2*3*1*(3 + 1)) % 3**2 != 0 and all((2*x*y*(x + y)) % (x + y) == 0 for x in range(1, 6) for y in range(1, 6))",
+     "opts": [
+      [
+       "x^2",
+       null
+      ],
+      [
+       "2xy(x + y)",
+       "ALG-FACT8-FACT-MISS"
+      ],
+      [
+       "x + y",
+       "ALG-FACT8-FACT-PLUS"
+      ],
+      [
+       "1",
+       "ALG-FACT8-FACT-MISS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "How many factors does 7yz have, if 1 and 7yz itself are counted?",
+     "hint": "7, y and z can also be multiplied two at a time.",
+     "check": "len({(a, b, c) for a in (0, 1) for b in (0, 1) for c in (0, 1)}) == 8",
+     "opts": [
+      [
+       "8",
+       null
+      ],
+      [
+       "3",
+       "ALG-FACT8-FACT-MISS"
+      ],
+      [
+       "More than we can count",
+       "ALG-FACT8-FACT-MULTIPLE"
+      ],
+      [
+       "6",
+       "ALG-FACT8-FACT-MISS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Ravi writes 96 = 2 × 2 × 2 × 12 and says these are its prime factors. What is wrong?",
+     "hint": "Is every number in his product a prime number?",
+     "check": "2*2*2*12 == 96 and 2*2*3 == 12 and 2*2*2*2*2*3 == 96",
+     "opts": [
+      [
+       "He should write the factor 2 only once",
+       "ALG-FACT8-FACT-REPEAT"
+      ],
+      [
+       "12 can be broken further into 2 × 2 × 3",
+       null
+      ],
+      [
+       "He should write 96, 192 and 288",
+       "ALG-FACT8-FACT-MULTIPLE"
+      ],
+      [
+       "The factors 1 and 96 are not in his product",
+       "ALG-FACT8-FACT-MISS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Salma says x and 3 are factors of x + 3, because x + 3 is made of x and 3. What is the best reply?",
+     "hint": "Put x = 4. Is 4 a factor of 4 + 3?",
+     "check": "(4 + 3) % 4 != 0 and (4 + 3) % 3 != 0",
+     "opts": [
+      [
+       "She is wrong, because its factors are 2x + 6 and 3x + 9",
+       "ALG-FACT8-FACT-MULTIPLE"
+      ],
+      [
+       "She is wrong, because x + 3 has no factors, not even itself",
+       "ALG-FACT8-FACT-MISS"
+      ],
+      [
+       "She is wrong, because x + 3 is not x multiplied by 3",
+       null
+      ],
+      [
+       "She is right, because x and 3 are the two parts of it",
+       "ALG-FACT8-FACT-PLUS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "What is the greatest number that is a factor of both 48 and 72?",
+     "hint": "Write both as products of primes, and see what they share.",
+     "check": "gcd(48, 72) == 24",
+     "opts": [
+      [
+       "6",
+       "ALG-FACT8-FACT-REPEAT"
+      ],
+      [
+       "12",
+       "ALG-FACT8-FACT-MISS"
+      ],
+      [
+       "24",
+       null
+      ],
+      [
+       "144",
+       "ALG-FACT8-FACT-MULTIPLE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "12x^2 y is a factor of one of these terms. Which one?",
+     "hint": "Divide each term by 12x^2 y.",
+     "check": "all((12*x**2*y*3*x*y) == (36*x**3*y**2) for x in range(-3, 5) for y in range(-3, 5)) and (24*1*3) % (12*1*2) == 0 and 24*3*1 % (12*9*1) != 0",
+     "opts": [
+      [
+       "6xy",
+       "ALG-FACT8-FACT-MULTIPLE"
+      ],
+      [
+       "24xy",
+       "ALG-FACT8-FACT-REPEAT"
+      ],
+      [
+       "36x^3 y^2",
+       null
+      ],
+      [
+       "12x^2 + y",
+       "ALG-FACT8-FACT-PLUS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "12.2",
+   "seq": 2,
+   "facts_from": "pp. 271-272",
+   "name": "Need of factorisation",
+   "mistakes": [
+    {
+     "code": "ALG-FACT8-NEED-PARTLY",
+     "short": "CON",
+     "text": "Takes the common factor out of only some of the terms and calls it factorised, though the whole is still a sum, for example 5(a + b) + 5"
+    },
+    {
+     "code": "ALG-FACT8-NEED-OPPOSITE",
+     "short": "CON",
+     "text": "Does the opposite of what is needed: multiplies out brackets, or multiplies where division is asked"
+    },
+    {
+     "code": "ALG-FACT8-NEED-CUT",
+     "short": "CON",
+     "text": "Cuts single terms of a sum in a division, for example the 3 in (6x + 3)/3 with only one term, instead of cutting only a common factor"
+    },
+    {
+     "code": "ALG-FACT8-NEED-VALUE",
+     "short": "CON",
+     "text": "Thinks factorising gives a new or smaller value, or simply drops a common factor, instead of keeping the value the same"
+    },
+    {
+     "code": "ALG-FACT8-NEED-ONE",
+     "short": "CE",
+     "text": "Goes wrong with the 1 that is left when a whole term is taken out: leaves it out, or writes it outside the bracket"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "To factorise an expression means to write it as",
+     "hint": "Think of 42 = 6 × 7.",
+     "opts": [
+      [
+       "a sum with at least one bracket in it",
+       "ALG-FACT8-NEED-PARTLY"
+      ],
+      [
+       "a sum of terms without any brackets",
+       "ALG-FACT8-NEED-OPPOSITE"
+      ],
+      [
+       "an expression with a smaller value",
+       "ALG-FACT8-NEED-VALUE"
+      ],
+      [
+       "a product of its factors",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which is the factorised form of 5a + 5b + 5?",
+     "hint": "Take 5 out of all three terms.",
+     "opts": [
+      [
+       "5(a + b)",
+       "ALG-FACT8-NEED-ONE"
+      ],
+      [
+       "5(a + b + 1)",
+       null
+      ],
+      [
+       "5(a + b) + 5",
+       "ALG-FACT8-NEED-PARTLY"
+      ],
+      [
+       "a + b + 1",
+       "ALG-FACT8-NEED-VALUE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is in factorised form?",
+     "hint": "The whole expression must be one product.",
+     "opts": [
+      [
+       "x(y + 2) + 5",
+       "ALG-FACT8-NEED-PARTLY"
+      ],
+      [
+       "5x(y + 2)",
+       null
+      ],
+      [
+       "5xy + 10x",
+       "ALG-FACT8-NEED-OPPOSITE"
+      ],
+      [
+       "5x + 2(y + 1)",
+       "ALG-FACT8-NEED-PARTLY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is true about 3x + 12 and 3(x + 4)?",
+     "hint": "Put x = 1 and x = 2 in both.",
+     "opts": [
+      [
+       "3(x + 4) has the smaller value for every x",
+       "ALG-FACT8-NEED-VALUE"
+      ],
+      [
+       "They have the same value for every x",
+       null
+      ],
+      [
+       "They have the same value only for x = 4",
+       "ALG-FACT8-NEED-VALUE"
+      ],
+      [
+       "3x + 12 is the factorised form of 3(x + 4)",
+       "ALG-FACT8-NEED-OPPOSITE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Use a common factor to find 17 × 46 + 17 × 53 + 17.",
+     "hint": "How many 17s are there in all?",
+     "check": "17*(46 + 53 + 1) == 1700 and 17*46 + 17*53 + 17 == 1700",
+     "opts": [
+      [
+       "1683",
+       "ALG-FACT8-NEED-ONE"
+      ],
+      [
+       "1684",
+       "ALG-FACT8-NEED-ONE"
+      ],
+      [
+       "100",
+       "ALG-FACT8-NEED-VALUE"
+      ],
+      [
+       "1700",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Factorise a^2 b + ab^2 + ab.",
+     "hint": "ab is common to all three terms.",
+     "check": "all((a**2*b + a*b**2 + a*b) == (a*b*(a + b + 1)) for a in range(-3, 5) for b in range(-3, 5))",
+     "opts": [
+      [
+       "ab(a + b)",
+       "ALG-FACT8-NEED-ONE"
+      ],
+      [
+       "a + b + 1",
+       "ALG-FACT8-NEED-VALUE"
+      ],
+      [
+       "ab(a + b + 1)",
+       null
+      ],
+      [
+       "ab(a + b) + ab",
+       "ALG-FACT8-NEED-PARTLY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Simplify (x^2 + 5x) ÷ (x + 5) by factorising.",
+     "hint": "First take x out of x^2 + 5x.",
+     "check": "all((x**2 + 5*x)/(x + 5) == x for x in range(1, 9))",
+     "opts": [
+      [
+       "2x",
+       "ALG-FACT8-NEED-CUT"
+      ],
+      [
+       "x^3 + 10x^2 + 25x",
+       "ALG-FACT8-NEED-OPPOSITE"
+      ],
+      [
+       "x",
+       null
+      ],
+      [
+       "x + 5",
+       "ALG-FACT8-NEED-VALUE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Mani writes 7p + 7q + 7 = 7(p + q) + 7 and says it is factorised. What is the best reply?",
+     "hint": "Is his answer one product, or still a sum?",
+     "check": "all((7*p + 7*q + 7) == (7*(p + q + 1)) for p in range(-3, 5) for q in range(-3, 5))",
+     "opts": [
+      [
+       "Not yet. It must be 7(p + q + 1)",
+       null
+      ],
+      [
+       "Yes. There is a bracket with 7 in front",
+       "ALG-FACT8-NEED-PARTLY"
+      ],
+      [
+       "Not yet. It must be 7(p + q)",
+       "ALG-FACT8-NEED-ONE"
+      ],
+      [
+       "Not yet. It must be p + q + 1",
+       "ALG-FACT8-NEED-VALUE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Simplify (9x - 36) ÷ (x - 4) by factorising.",
+     "hint": "Take 9 out of 9x - 36.",
+     "check": "all((9*x - 36)/(x - 4) == 9 for x in range(5, 15))",
+     "opts": [
+      [
+       "9",
+       null
+      ],
+      [
+       "18",
+       "ALG-FACT8-NEED-CUT"
+      ],
+      [
+       "x - 4",
+       "ALG-FACT8-NEED-VALUE"
+      ],
+      [
+       "9x^2 - 72x + 144",
+       "ALG-FACT8-NEED-OPPOSITE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Joy says (6x + 3) ÷ 3 = 6x + 1. Kavi says it is 2x + 1. Who is right?",
+     "hint": "Put x = 1 and see.",
+     "check": "all(((6*x + 3)/3) == (2*x + 1) for x in range(-3, 5))",
+     "opts": [
+      [
+       "Neither. It is 2x, as nothing is left of 3 ÷ 3",
+       "ALG-FACT8-NEED-ONE"
+      ],
+      [
+       "Kavi, because 6x + 3 = 3(2x + 1)",
+       null
+      ],
+      [
+       "Joy, because the 3 cuts with the 3",
+       "ALG-FACT8-NEED-CUT"
+      ],
+      [
+       "Neither. It is 18x + 9, as 3 goes with both terms",
+       "ALG-FACT8-NEED-OPPOSITE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "n is a whole number, and n^2 + n = n(n + 1). What does the factorised form show?",
+     "hint": "n and n + 1 come one after the other.",
+     "check": "all((n*n + n) % 2 == 0 and n*n + n == n*(n + 1) for n in range(0, 50))",
+     "opts": [
+      [
+       "n^2 + n is always equal to n + 1",
+       "ALG-FACT8-NEED-VALUE"
+      ],
+      [
+       "n^2 + n is always the square of n",
+       "ALG-FACT8-NEED-ONE"
+      ],
+      [
+       "n^2 + n is always more than n(n + 1)",
+       "ALG-FACT8-NEED-VALUE"
+      ],
+      [
+       "n^2 + n is always even",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "ab = 12 and a + b = 7. What is the value of a^2 b + ab^2 + ab?",
+     "hint": "Factorise first. You do not need a and b one by one.",
+     "check": "12*(7 + 1) == 96 and 3*4 == 12 and 3 + 4 == 7 and 3**2*4 + 3*4**2 + 3*4 == 96",
+     "opts": [
+      [
+       "84",
+       "ALG-FACT8-NEED-ONE"
+      ],
+      [
+       "85",
+       "ALG-FACT8-NEED-ONE"
+      ],
+      [
+       "8",
+       "ALG-FACT8-NEED-VALUE"
+      ],
+      [
+       "96",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "12.3",
+   "seq": 3,
+   "facts_from": "pp. 272-274",
+   "name": "Method of common factors",
+   "mistakes": [
+    {
+     "code": "ALG-FACT8-COMF-NOTFULL",
+     "short": "STEP",
+     "text": "Takes out only a part of the common factor, so the terms in the bracket still have something in common"
+    },
+    {
+     "code": "ALG-FACT8-COMF-FIRST",
+     "short": "CON",
+     "text": "Divides only the first term by the common factor and copies the other terms, so 5x + 20 becomes 5(x + 20)"
+    },
+    {
+     "code": "ALG-FACT8-COMF-TOOBIG",
+     "short": "CON",
+     "text": "Takes out a letter or a power that is not in every term, instead of only what all the terms share"
+    },
+    {
+     "code": "ALG-FACT8-COMF-ONE",
+     "short": "CE",
+     "text": "Writes 0 or nothing, in place of 1, when a whole term is taken out as the common factor"
+    },
+    {
+     "code": "ALG-FACT8-COMF-SIGN",
+     "short": "CE",
+     "text": "Changes a plus or minus sign inside the bracket when the common factor is taken out"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Factorise 5x + 20.",
+     "hint": "20 is 5 × 4.",
+     "check": "all((5*x + 20) == (5*(x + 4)) for x in range(-3, 5))",
+     "opts": [
+      [
+       "5(x + 20)",
+       "ALG-FACT8-COMF-FIRST"
+      ],
+      [
+       "5x(1 + 4)",
+       "ALG-FACT8-COMF-TOOBIG"
+      ],
+      [
+       "5(x + 4)",
+       null
+      ],
+      [
+       "5(x - 4)",
+       "ALG-FACT8-COMF-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the greatest common factor of 12x^2 y and 18xy^2?",
+     "hint": "Find the common part of the numbers, of the x's and of the y's.",
+     "check": "gcd(12, 18) == 6 and gcd(12*5**2*7, 18*5*7**2) == 6*5*7",
+     "opts": [
+      [
+       "2xy",
+       "ALG-FACT8-COMF-NOTFULL"
+      ],
+      [
+       "6x",
+       "ALG-FACT8-COMF-NOTFULL"
+      ],
+      [
+       "6xy",
+       null
+      ],
+      [
+       "6x^2 y^2",
+       "ALG-FACT8-COMF-TOOBIG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Factorise 9a^2 - 6a completely.",
+     "hint": "The common factor has a number and a letter.",
+     "check": "all((9*a**2 - 6*a) == (3*a*(3*a - 2)) for a in range(-3, 5))",
+     "opts": [
+      [
+       "3(3a^2 - 2a)",
+       "ALG-FACT8-COMF-NOTFULL"
+      ],
+      [
+       "3a(3a - 6a)",
+       "ALG-FACT8-COMF-FIRST"
+      ],
+      [
+       "3a(3a - 2)",
+       null
+      ],
+      [
+       "3a(3a + 2)",
+       "ALG-FACT8-COMF-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Factorise 7lm - 21lmn.",
+     "hint": "What is 7lm ÷ 7lm?",
+     "check": "all((7*l*m - 21*l*m*n) == (7*l*m*(1 - 3*n)) for l in range(-3, 5) for m in range(-3, 5) for n in range(-3, 5))",
+     "opts": [
+      [
+       "7lm(1 - 3n)",
+       null
+      ],
+      [
+       "7lm(0 - 3n)",
+       "ALG-FACT8-COMF-ONE"
+      ],
+      [
+       "7lmn(1 - 3)",
+       "ALG-FACT8-COMF-TOOBIG"
+      ],
+      [
+       "7lm(1 + 3n)",
+       "ALG-FACT8-COMF-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Factorise 6ab + 12b completely.",
+     "hint": "Is the letter a in both terms?",
+     "check": "all((6*a*b + 12*b) == (6*b*(a + 2)) for a in range(-3, 5) for b in range(-3, 5))",
+     "opts": [
+      [
+       "2b(3a + 6)",
+       "ALG-FACT8-COMF-NOTFULL"
+      ],
+      [
+       "6b(a + 12b)",
+       "ALG-FACT8-COMF-FIRST"
+      ],
+      [
+       "6b(a + 2)",
+       null
+      ],
+      [
+       "6ab(1 + 2)",
+       "ALG-FACT8-COMF-TOOBIG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Factorise 14a^2 b + 21ab^2 completely.",
+     "hint": "Which letters are in both terms, and to what power?",
+     "check": "all((14*a**2*b + 21*a*b**2) == (7*a*b*(2*a + 3*b)) for a in range(-3, 5) for b in range(-3, 5))",
+     "opts": [
+      [
+       "7a(2ab + 3b^2)",
+       "ALG-FACT8-COMF-NOTFULL"
+      ],
+      [
+       "7ab(2a + 21ab^2)",
+       "ALG-FACT8-COMF-FIRST"
+      ],
+      [
+       "7ab(2a + 3b)",
+       null
+      ],
+      [
+       "7a^2 b(2 + 3b)",
+       "ALG-FACT8-COMF-TOOBIG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Factorise 4x^2 + 8xy + 4x completely.",
+     "hint": "There must be three terms in the bracket.",
+     "check": "all((4*x**2 + 8*x*y + 4*x) == (4*x*(x + 2*y + 1)) for x in range(-3, 5) for y in range(-3, 5))",
+     "opts": [
+      [
+       "4x(x + 2y)",
+       "ALG-FACT8-COMF-ONE"
+      ],
+      [
+       "4x(x + 2y + 1)",
+       null
+      ],
+      [
+       "4(x^2 + 2xy + x)",
+       "ALG-FACT8-COMF-NOTFULL"
+      ],
+      [
+       "4x(x + 8xy + 4x)",
+       "ALG-FACT8-COMF-FIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Factorise 15a^3 b - 35ab^3 completely.",
+     "hint": "Take out only as many a's and b's as both terms have.",
+     "check": "all((15*a**3*b - 35*a*b**3) == (5*a*b*(3*a**2 - 7*b**2)) for a in range(-3, 5) for b in range(-3, 5))",
+     "opts": [
+      [
+       "5ab(3a^2 + 7b^2)",
+       "ALG-FACT8-COMF-SIGN"
+      ],
+      [
+       "5a(3a^2 b - 7b^3)",
+       "ALG-FACT8-COMF-NOTFULL"
+      ],
+      [
+       "5ab(3a^2 - 7b^2)",
+       null
+      ],
+      [
+       "5a^3 b(3 - 7b^2)",
+       "ALG-FACT8-COMF-TOOBIG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "18p^2 q - 12pq^2 = 6pq( ____ ). What goes in the bracket?",
+     "hint": "Divide each term by 6pq.",
+     "check": "all((18*p**2*q - 12*p*q**2) == (6*p*q*(3*p - 2*q)) for p in range(-3, 5) for q in range(-3, 5))",
+     "opts": [
+      [
+       "3p - 2q",
+       null
+      ],
+      [
+       "3p - 12pq^2",
+       "ALG-FACT8-COMF-FIRST"
+      ],
+      [
+       "3p + 2q",
+       "ALG-FACT8-COMF-SIGN"
+      ],
+      [
+       "9p - 6q",
+       "ALG-FACT8-COMF-NOTFULL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "The area of a rectangle is 12x^2 - 20x and its breadth is 4x. What is its length?",
+     "hint": "Write the area as 4x × ( ____ ).",
+     "check": "all((12*x**2 - 20*x) == (4*x*(3*x - 5)) for x in range(-3, 5))",
+     "opts": [
+      [
+       "3x - 20x",
+       "ALG-FACT8-COMF-FIRST"
+      ],
+      [
+       "6x - 10",
+       "ALG-FACT8-COMF-NOTFULL"
+      ],
+      [
+       "3x - 5",
+       null
+      ],
+      [
+       "3x + 5",
+       "ALG-FACT8-COMF-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Geeta writes 8m^2 + 12m^2 n = 4m^2(2 + 3n). Heena writes 8m^2 + 12m^2 n = 2m(4m + 6mn). Who has factorised it completely?",
+     "hint": "Do the terms in the bracket still share a factor?",
+     "check": "all((8*m**2 + 12*m**2*n) == (4*m**2*(2 + 3*n)) for m in range(-3, 5) for n in range(-3, 5)) and all((2*m*(4*m + 6*m*n)) == (4*m**2*(2 + 3*n)) for m in range(-3, 5) for n in range(-3, 5))",
+     "opts": [
+      [
+       "Only Geeta, because 4m + 6mn still has 2m in common",
+       null
+      ],
+      [
+       "Neither, because the answer is 4m^2 n(2 + 3)",
+       "ALG-FACT8-COMF-TOOBIG"
+      ],
+      [
+       "Both, because both answers multiply back to the same sum",
+       "ALG-FACT8-COMF-NOTFULL"
+      ],
+      [
+       "Neither, because the answer is 4m^2(2 + 12m^2 n)",
+       "ALG-FACT8-COMF-FIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Factorise p(a + b) - (a + b).",
+     "hint": "Treat a + b as one single thing.",
+     "check": "all((p*(a + b) - (a + b)) == ((a + b)*(p - 1)) for p in range(-3, 5) for a in range(-3, 5) for b in range(-3, 5))",
+     "opts": [
+      [
+       "(a + b)(p - a - b)",
+       "ALG-FACT8-COMF-FIRST"
+      ],
+      [
+       "(a + b)(p + 1)",
+       "ALG-FACT8-COMF-SIGN"
+      ],
+      [
+       "(a + b)p",
+       "ALG-FACT8-COMF-ONE"
+      ],
+      [
+       "(a + b)(p - 1)",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "12.4",
+   "seq": 4,
+   "facts_from": "pp. 273-274",
+   "name": "Factorisation by grouping the terms",
+   "mistakes": [
+    {
+     "code": "ALG-FACT8-GRPF-GIVEUP",
+     "short": "CON",
+     "text": "Says that an expression cannot be factorised because no factor is common to all four terms, or makes groups that share nothing, instead of grouping terms that share a factor"
+    },
+    {
+     "code": "ALG-FACT8-GRPF-STOP",
+     "short": "STEP",
+     "text": "Stops at a sum such as x(a + b) + y(a + b) and takes it as the final answer, instead of taking out the common bracket"
+    },
+    {
+     "code": "ALG-FACT8-GRPF-SIGN",
+     "short": "CE",
+     "text": "Goes wrong with a sign when a minus is taken out of a group or when the outside factors are put in a bracket"
+    },
+    {
+     "code": "ALG-FACT8-GRPF-TIMES",
+     "short": "CON",
+     "text": "Multiplies the factors outside the brackets, so x(a + b) + y(a + b) becomes xy(a + b), instead of adding them as (x + y)"
+    },
+    {
+     "code": "ALG-FACT8-GRPF-ONE",
+     "short": "CE",
+     "text": "Writes 0 or nothing, in place of 1, for a group or a term that is taken out whole"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Factorise ax + bx + ay + by.",
+     "hint": "Two terms have x and two have y.",
+     "check": "all((a*x + b*x + a*y + b*y) == ((a + b)*(x + y)) for a in range(-3, 5) for b in range(-3, 5) for x in range(-3, 5) for y in range(-3, 5))",
+     "opts": [
+      [
+       "xy(a + b)",
+       "ALG-FACT8-GRPF-TIMES"
+      ],
+      [
+       "It cannot be factorised",
+       "ALG-FACT8-GRPF-GIVEUP"
+      ],
+      [
+       "(a + b)(x + y)",
+       null
+      ],
+      [
+       "x(a + b) + y(a + b)",
+       "ALG-FACT8-GRPF-STOP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Factorise 5xy + 5x + 4y + 4.",
+     "hint": "5x is common to the first two terms.",
+     "check": "all((5*x*y + 5*x + 4*y + 4) == ((y + 1)*(5*x + 4)) for x in range(-3, 5) for y in range(-3, 5))",
+     "opts": [
+      [
+       "y(5x + 4)",
+       "ALG-FACT8-GRPF-ONE"
+      ],
+      [
+       "(y + 1)(5x + 4)",
+       null
+      ],
+      [
+       "5x(y + 1) + 4(y + 1)",
+       "ALG-FACT8-GRPF-STOP"
+      ],
+      [
+       "20x(y + 1)",
+       "ALG-FACT8-GRPF-TIMES"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is a good first step to factorise 2a + 2b + na + nb?",
+     "hint": "Look for two terms that share something.",
+     "opts": [
+      [
+       "Write (2a + nb) + (2b + na)",
+       "ALG-FACT8-GRPF-GIVEUP"
+      ],
+      [
+       "Write (2a + 2b) + (na + nb)",
+       null
+      ],
+      [
+       "Stop, as nothing is common to all four terms",
+       "ALG-FACT8-GRPF-GIVEUP"
+      ],
+      [
+       "Write 2n(a + b + a + b)",
+       "ALG-FACT8-GRPF-TIMES"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Factorise mn + m + n + 1.",
+     "hint": "m is common to the first two terms. What is common to n + 1?",
+     "check": "all((m*n + m + n + 1) == ((n + 1)*(m + 1)) for m in range(-3, 5) for n in range(-3, 5))",
+     "opts": [
+      [
+       "(n + 1)(m + 0)",
+       "ALG-FACT8-GRPF-ONE"
+      ],
+      [
+       "It cannot be factorised",
+       "ALG-FACT8-GRPF-GIVEUP"
+      ],
+      [
+       "m(n + 1) + (n + 1)",
+       "ALG-FACT8-GRPF-STOP"
+      ],
+      [
+       "(n + 1)(m + 1)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Factorise m^2 - mn + 4m - 4n.",
+     "hint": "m - n comes in both groups.",
+     "check": "all((m**2 - m*n + 4*m - 4*n) == ((m - n)*(m + 4)) for m in range(-3, 5) for n in range(-3, 5))",
+     "opts": [
+      [
+       "(m + n)(m + 4)",
+       "ALG-FACT8-GRPF-SIGN"
+      ],
+      [
+       "4m(m - n)",
+       "ALG-FACT8-GRPF-TIMES"
+      ],
+      [
+       "m(m - n) + 4(m - n)",
+       "ALG-FACT8-GRPF-STOP"
+      ],
+      [
+       "(m - n)(m + 4)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Factorise 4ab - b^2 - 3bc + 12ac.",
+     "hint": "Change the order of the last two terms.",
+     "check": "all((4*a*b - b**2 - 3*b*c + 12*a*c) == ((4*a - b)*(b + 3*c)) for a in range(-3, 5) for b in range(-3, 5) for c in range(-3, 5))",
+     "opts": [
+      [
+       "3bc(4a - b)",
+       "ALG-FACT8-GRPF-TIMES"
+      ],
+      [
+       "(4a - b)(b - 3c)",
+       "ALG-FACT8-GRPF-SIGN"
+      ],
+      [
+       "It cannot be factorised",
+       "ALG-FACT8-GRPF-GIVEUP"
+      ],
+      [
+       "(4a - b)(b + 3c)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Factorise x^3 + 3x^2 + 2x + 6.",
+     "hint": "x^2 is common to the first two terms.",
+     "check": "all((x**3 + 3*x**2 + 2*x + 6) == ((x + 3)*(x**2 + 2)) for x in range(-3, 5))",
+     "opts": [
+      [
+       "2x^2(x + 3)",
+       "ALG-FACT8-GRPF-TIMES"
+      ],
+      [
+       "(x + 3)(x^2 + 2)",
+       null
+      ],
+      [
+       "x^2(x + 3) + 2(x + 3)",
+       "ALG-FACT8-GRPF-STOP"
+      ],
+      [
+       "(x + 3)(x^2 - 2)",
+       "ALG-FACT8-GRPF-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Factorise 3ax - 6xy + 8by - 4ab.",
+     "hint": "Take out -4b from the last two terms.",
+     "check": "all((3*a*x - 6*x*y + 8*b*y - 4*a*b) == ((a - 2*y)*(3*x - 4*b)) for a in range(-3, 5) for b in range(-3, 5) for x in range(-3, 5) for y in range(-3, 5))",
+     "opts": [
+      [
+       "3x(a - 2y) - 4b(a - 2y)",
+       "ALG-FACT8-GRPF-STOP"
+      ],
+      [
+       "(a - 2y)(3x - 4b)",
+       null
+      ],
+      [
+       "-12bx(a - 2y)",
+       "ALG-FACT8-GRPF-TIMES"
+      ],
+      [
+       "(a - 2y)(3x + 4b)",
+       "ALG-FACT8-GRPF-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Neha writes x^2 - xy - 3x + 3y = x(x - y) - 3(x + y) and gets stuck. What must she correct?",
+     "hint": "Multiply out -3(x + y) and compare.",
+     "check": "all((x**2 - x*y - 3*x + 3*y) == (x*(x - y) - 3*(x - y)) for x in range(-3, 5) for y in range(-3, 5))",
+     "opts": [
+      [
+       "The second bracket must be x - y",
+       null
+      ],
+      [
+       "The first bracket must be x + y",
+       "ALG-FACT8-GRPF-SIGN"
+      ],
+      [
+       "She must stop, as the four terms share no factor",
+       "ALG-FACT8-GRPF-GIVEUP"
+      ],
+      [
+       "The x and -3 must be multiplied, to make -3x",
+       "ALG-FACT8-GRPF-TIMES"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For ax + ay + bx + by, Rani groups (ax + bx) + (ay + by). Soma groups (ax + ay) + (bx + by). What will they find?",
+     "hint": "Finish both ways and compare.",
+     "check": "all((x*(a + b) + y*(a + b)) == (a*(x + y) + b*(x + y)) for a in range(-3, 5) for b in range(-3, 5) for x in range(-3, 5) for y in range(-3, 5)) and all((a*x + a*y + b*x + b*y) == ((a + b)*(x + y)) for a in range(-3, 5) for b in range(-3, 5) for x in range(-3, 5) for y in range(-3, 5))",
+     "opts": [
+      [
+       "Rani gets xy(a + b), and Soma gets ab(x + y)",
+       "ALG-FACT8-GRPF-TIMES"
+      ],
+      [
+       "Neither gets factors, as no letter is in all four terms",
+       "ALG-FACT8-GRPF-GIVEUP"
+      ],
+      [
+       "Rani's last line is x(a + b) + y(a + b), and Soma's is different",
+       "ALG-FACT8-GRPF-STOP"
+      ],
+      [
+       "Both get the same factors, a + b and x + y",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Factorise p^2 q - pr^2 - pq + r^2.",
+     "hint": "The last two terms are -(pq - r^2).",
+     "check": "all((p**2*q - p*r**2 - p*q + r**2) == ((p*q - r**2)*(p - 1)) for p in range(-3, 5) for q in range(-3, 5) for r in range(-3, 5))",
+     "opts": [
+      [
+       "(pq - r^2)(p + 1)",
+       "ALG-FACT8-GRPF-SIGN"
+      ],
+      [
+       "(pq - r^2)p",
+       "ALG-FACT8-GRPF-ONE"
+      ],
+      [
+       "p(pq - r^2) - (pq - r^2)",
+       "ALG-FACT8-GRPF-STOP"
+      ],
+      [
+       "(pq - r^2)(p - 1)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "The area of a rectangle is 2ab - 6a + 5b - 15 and one side is b - 3. What is the other side?",
+     "hint": "Factorise the area by grouping.",
+     "check": "all((2*a*b - 6*a + 5*b - 15) == ((b - 3)*(2*a + 5)) for a in range(-3, 5) for b in range(-3, 5))",
+     "opts": [
+      [
+       "2a + 5",
+       null
+      ],
+      [
+       "2a - 5",
+       "ALG-FACT8-GRPF-SIGN"
+      ],
+      [
+       "10a",
+       "ALG-FACT8-GRPF-TIMES"
+      ],
+      [
+       "It cannot be found, as nothing is common to all four terms",
+       "ALG-FACT8-GRPF-GIVEUP"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "12.5",
+   "seq": 5,
+   "facts_from": "pp. 275-278",
+   "name": "Factorisation using identities",
+   "mistakes": [
+    {
+     "code": "ALG-FACT8-IDFC-ONESQ",
+     "short": "CON",
+     "text": "Puts two squares into one square: writes a^2 - b^2 as (a - b)^2, or a^2 + b^2 as (a + b)^2, though there is no middle term"
+    },
+    {
+     "code": "ALG-FACT8-IDFC-SIGN",
+     "short": "CE",
+     "text": "Uses a wrong sign: writes x^2 + 10x + 25 as (x - 5)^2 or (x + 5)(x - 5), or a^2 + b^2 as (a + b)(a - b), or changes a sign inside a bracket"
+    },
+    {
+     "code": "ALG-FACT8-IDFC-ROOT",
+     "short": "CE",
+     "text": "Does not take the square root of a number: uses 25 itself, or half of it, in place of 5"
+    },
+    {
+     "code": "ALG-FACT8-IDFC-LOST",
+     "short": "CE",
+     "text": "Takes a common factor out first and then leaves it out of the answer"
+    },
+    {
+     "code": "ALG-FACT8-IDFC-STOP",
+     "short": "STEP",
+     "text": "Stops too early: leaves a difference of two squares, such as p^2 - 4 or (x + 3)^2 - y^2, though it can still be factorised"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Factorise x^2 + 14x + 49.",
+     "hint": "49 is 7^2, and 14x is 2 × x × 7.",
+     "check": "all((x**2 + 14*x + 49) == ((x + 7)**2) for x in range(-3, 5))",
+     "opts": [
+      [
+       "(x + 49)^2",
+       "ALG-FACT8-IDFC-ROOT"
+      ],
+      [
+       "(x + 7)^2",
+       null
+      ],
+      [
+       "(x - 7)^2",
+       "ALG-FACT8-IDFC-SIGN"
+      ],
+      [
+       "(x + 7)(x - 7)",
+       "ALG-FACT8-IDFC-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Factorise x^2 - 36.",
+     "hint": "It is a difference of two squares.",
+     "check": "all((x**2 - 36) == ((x + 6)*(x - 6)) for x in range(-3, 5))",
+     "opts": [
+      [
+       "(x + 6)(x - 6)",
+       null
+      ],
+      [
+       "(x - 6)^2",
+       "ALG-FACT8-IDFC-ONESQ"
+      ],
+      [
+       "(x + 18)(x - 18)",
+       "ALG-FACT8-IDFC-ROOT"
+      ],
+      [
+       "(x + 36)(x - 36)",
+       "ALG-FACT8-IDFC-ROOT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Factorise 16p^2 - 9q^2 completely.",
+     "hint": "16p^2 is (4p)^2.",
+     "check": "all((16*p**2 - 9*q**2) == ((4*p + 3*q)*(4*p - 3*q)) for p in range(-3, 5) for q in range(-3, 5))",
+     "opts": [
+      [
+       "(16p + 9q)(16p - 9q)",
+       "ALG-FACT8-IDFC-ROOT"
+      ],
+      [
+       "(4p - 3q)^2",
+       "ALG-FACT8-IDFC-ONESQ"
+      ],
+      [
+       "(4p + 3q)(4p - 3q)",
+       null
+      ],
+      [
+       "(4p)^2 - (3q)^2",
+       "ALG-FACT8-IDFC-STOP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Factorise 4z^2 - 12z + 9.",
+     "hint": "The middle term is 2 × 2z × 3.",
+     "check": "all((4*z**2 - 12*z + 9) == ((2*z - 3)**2) for z in range(-3, 5))",
+     "opts": [
+      [
+       "(2z + 3)^2",
+       "ALG-FACT8-IDFC-SIGN"
+      ],
+      [
+       "(2z + 3)(2z - 3)",
+       "ALG-FACT8-IDFC-SIGN"
+      ],
+      [
+       "(4z - 9)^2",
+       "ALG-FACT8-IDFC-ROOT"
+      ],
+      [
+       "(2z - 3)^2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Factorise 6x^2 - 54 completely.",
+     "hint": "First take out the common factor 6.",
+     "check": "all((6*x**2 - 54) == (6*(x + 3)*(x - 3)) for x in range(-3, 5))",
+     "opts": [
+      [
+       "6(x + 3)(x - 3)",
+       null
+      ],
+      [
+       "(x + 3)(x - 3)",
+       "ALG-FACT8-IDFC-LOST"
+      ],
+      [
+       "6(x + 9)(x - 9)",
+       "ALG-FACT8-IDFC-ROOT"
+      ],
+      [
+       "6(x - 3)^2",
+       "ALG-FACT8-IDFC-ONESQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Factorise 8x^2 - 24x + 18 completely.",
+     "hint": "Take out 2, and then look for a square.",
+     "check": "all((8*x**2 - 24*x + 18) == (2*(2*x - 3)**2) for x in range(-3, 5))",
+     "opts": [
+      [
+       "2(4x - 9)^2",
+       "ALG-FACT8-IDFC-ROOT"
+      ],
+      [
+       "2(2x - 3)^2",
+       null
+      ],
+      [
+       "2(2x + 3)^2",
+       "ALG-FACT8-IDFC-SIGN"
+      ],
+      [
+       "(2x - 3)^2",
+       "ALG-FACT8-IDFC-LOST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Factorise 12a^2 - 75b^2 completely.",
+     "hint": "3 is common to both terms.",
+     "check": "all((12*a**2 - 75*b**2) == (3*(2*a + 5*b)*(2*a - 5*b)) for a in range(-3, 5) for b in range(-3, 5))",
+     "opts": [
+      [
+       "(2a + 5b)(2a - 5b)",
+       "ALG-FACT8-IDFC-LOST"
+      ],
+      [
+       "3(2a + 5b)(2a - 5b)",
+       null
+      ],
+      [
+       "3(4a^2 - 25b^2)",
+       "ALG-FACT8-IDFC-STOP"
+      ],
+      [
+       "3(2a - 5b)^2",
+       "ALG-FACT8-IDFC-ONESQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Factorise p^4 - 16 completely.",
+     "hint": "p^4 is (p^2)^2. After the first step, look again.",
+     "check": "all((p**4 - 16) == ((p**2 + 4)*(p + 2)*(p - 2)) for p in range(-3, 5))",
+     "opts": [
+      [
+       "(p^2 + 4)(p + 2)(p - 2)",
+       null
+      ],
+      [
+       "(p^2 - 4)^2",
+       "ALG-FACT8-IDFC-ONESQ"
+      ],
+      [
+       "(p^2 + 16)(p^2 - 16)",
+       "ALG-FACT8-IDFC-ROOT"
+      ],
+      [
+       "(p^2 + 4)(p^2 - 4)",
+       "ALG-FACT8-IDFC-STOP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which of these is a perfect square, that is, the square of a binomial?",
+     "hint": "The middle term must be twice the product of the two square roots.",
+     "check": "all((x**2 + 12*x + 36) == ((x + 6)**2) for x in range(-3, 5)) and 1 + 36 != 7**2 and 1 + 12 - 36 < 0 and 1 + 72 + 36 == 109",
+     "opts": [
+      [
+       "x^2 + 72x + 36",
+       "ALG-FACT8-IDFC-ROOT"
+      ],
+      [
+       "x^2 + 36",
+       "ALG-FACT8-IDFC-ONESQ"
+      ],
+      [
+       "x^2 + 12x + 36",
+       null
+      ],
+      [
+       "x^2 + 12x - 36",
+       "ALG-FACT8-IDFC-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Factorise x^2 + 6x + 9 - y^2 completely.",
+     "hint": "The first three terms make a square.",
+     "check": "all((x**2 + 6*x + 9 - y**2) == ((x + 3 + y)*(x + 3 - y)) for x in range(-3, 5) for y in range(-3, 5))",
+     "opts": [
+      [
+       "(x + 3 - y)^2",
+       "ALG-FACT8-IDFC-ONESQ"
+      ],
+      [
+       "(x + 3 + y)(x - 3 - y)",
+       "ALG-FACT8-IDFC-SIGN"
+      ],
+      [
+       "(x + 3)^2 - y^2",
+       "ALG-FACT8-IDFC-STOP"
+      ],
+      [
+       "(x + 3 + y)(x + 3 - y)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Factorise 2x - 32x^5 completely.",
+     "hint": "Take out 2x first.",
+     "check": "all((2*x - 32*x**5) == (2*x*(1 + 4*x**2)*(1 + 2*x)*(1 - 2*x)) for x in range(-3, 5))",
+     "opts": [
+      [
+       "(1 + 4x^2)(1 + 2x)(1 - 2x)",
+       "ALG-FACT8-IDFC-LOST"
+      ],
+      [
+       "2x(1 + 4x^2)(1 + 2x)(1 - 2x)",
+       null
+      ],
+      [
+       "2x(1 + 4x^2)(1 - 4x^2)",
+       "ALG-FACT8-IDFC-STOP"
+      ],
+      [
+       "2x(1 - 4x^2)^2",
+       "ALG-FACT8-IDFC-ONESQ"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Nitin says x^2 + 49 = (x + 7)^2, because both sides are 49 for x = 0. What is the best reply?",
+     "hint": "Try x = 1 as well.",
+     "check": "1**2 + 49 == 50 and (1 + 7)**2 == 64 and 0 + 49 == (0 + 7)**2",
+     "opts": [
+      [
+       "He is wrong, because x^2 + 49 is (x + 49)^2",
+       "ALG-FACT8-IDFC-ROOT"
+      ],
+      [
+       "He is right, because x^2 + 7^2 is (x + 7)^2",
+       "ALG-FACT8-IDFC-ONESQ"
+      ],
+      [
+       "He is wrong, because x^2 + 49 is (x + 7)(x - 7)",
+       "ALG-FACT8-IDFC-SIGN"
+      ],
+      [
+       "He is wrong, because x = 1 gives 50 and 64",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

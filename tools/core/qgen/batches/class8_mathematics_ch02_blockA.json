@@ -1,0 +1,1334 @@
+{
+ "class": 8,
+ "subject": "Mathematics",
+ "chapter_no": 2,
+ "chapter_name": "Linear Equations in One Variable",
+ "source": "SCERT Telangana, Mathematics Class VIII, English medium, 2025-26 edition, Chapter 2 Linear Equations in One Variable, pp. 37-47 (sections 2.0 to 2.3.1, Examples 1 to 10, Exercises 2.1 and 2.2)",
+ "block": "A - what a linear equation is, solving with the variable on one side, word problems",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "2.1",
+   "seq": 1,
+   "facts_from": "pp. 37-38",
+   "name": "Linear equations",
+   "mistakes": [
+    {
+     "code": "ALG-EQN8-LIN-VARS",
+     "short": "CON",
+     "text": "Mixes up the degree with the number of variables: thinks an equation with two or three variables cannot be linear"
+    },
+    {
+     "code": "ALG-EQN8-LIN-POWER",
+     "short": "CON",
+     "text": "Judges by a quick look and not by the highest power that is left: passes over a square, or counts a square that cancels"
+    },
+    {
+     "code": "ALG-EQN8-LIN-PRODUCT",
+     "short": "CON",
+     "text": "Thinks that variables multiplied together, such as xy or x × x, still have degree one"
+    },
+    {
+     "code": "ALG-EQN8-LIN-COEF",
+     "short": "CON",
+     "text": "Reads the degree from a coefficient or a constant, for example takes 5x = 9 as an equation of degree 5"
+    },
+    {
+     "code": "ALG-EQN8-LIN-EXPR",
+     "short": "NOT",
+     "text": "Takes an expression without an equal sign for an equation"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "When is an equation called linear?",
+     "hint": "Think of the word degree.",
+     "opts": [
+      [
+       "When it has only one variable",
+       "ALG-EQN8-LIN-VARS"
+      ],
+      [
+       "When its coefficients are all 1",
+       "ALG-EQN8-LIN-COEF"
+      ],
+      [
+       "When its degree is one",
+       null
+      ],
+      [
+       "When it has any variable in it",
+       "ALG-EQN8-LIN-POWER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is a linear equation?",
+     "hint": "It needs an equal sign, and the degree must be one.",
+     "opts": [
+      [
+       "5x^2 + 6 = 16",
+       "ALG-EQN8-LIN-POWER"
+      ],
+      [
+       "4x + 6",
+       "ALG-EQN8-LIN-EXPR"
+      ],
+      [
+       "xy + 2 = 11",
+       "ALG-EQN8-LIN-PRODUCT"
+      ],
+      [
+       "4x + 6 = 8",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Is 3x + 2y - 6 = 0 a linear equation?",
+     "hint": "What is the highest power of a variable in it?",
+     "opts": [
+      [
+       "No, because it has two variables",
+       "ALG-EQN8-LIN-VARS"
+      ],
+      [
+       "No, because 3x + 2y - 6 is only an expression",
+       "ALG-EQN8-LIN-EXPR"
+      ],
+      [
+       "Yes, because its degree is one",
+       null
+      ],
+      [
+       "No, because its first coefficient is 3",
+       "ALG-EQN8-LIN-COEF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is an equation?",
+     "hint": "An equation says that two sides are equal.",
+     "opts": [
+      [
+       "2x + 10",
+       "ALG-EQN8-LIN-EXPR"
+      ],
+      [
+       "2x = 10",
+       null
+      ],
+      [
+       "2 × (x + 10)",
+       "ALG-EQN8-LIN-EXPR"
+      ],
+      [
+       "10 - 2x",
+       "ALG-EQN8-LIN-EXPR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is the degree of the equation 7p + 6q + 13s = 11?",
+     "hint": "Look only at the powers of p, q and s.",
+     "opts": [
+      [
+       "3",
+       "ALG-EQN8-LIN-VARS"
+      ],
+      [
+       "13",
+       "ALG-EQN8-LIN-COEF"
+      ],
+      [
+       "1",
+       null
+      ],
+      [
+       "11",
+       "ALG-EQN8-LIN-COEF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Is xy + yz + zx = 11 a linear equation?",
+     "hint": "What is the degree of the term xy?",
+     "opts": [
+      [
+       "Yes, because each term has the coefficient 1",
+       "ALG-EQN8-LIN-COEF"
+      ],
+      [
+       "No, because each term is a product of two variables",
+       null
+      ],
+      [
+       "No, because it has three different variables",
+       "ALG-EQN8-LIN-VARS"
+      ],
+      [
+       "Yes, because no variable in it has a power of 2",
+       "ALG-EQN8-LIN-PRODUCT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "How many of these equations are linear? 4x - 5y = 9, x^2 + y = 4, 3 = 2x + y, 7x = 14",
+     "hint": "Write down the degree of each one.",
+     "check": "[max(1, 1), max(2, 1), max(1, 1), 1].count(1) == 3",
+     "opts": [
+      [
+       "3",
+       null
+      ],
+      [
+       "1",
+       "ALG-EQN8-LIN-VARS"
+      ],
+      [
+       "4",
+       "ALG-EQN8-LIN-POWER"
+      ],
+      [
+       "0",
+       "ALG-EQN8-LIN-COEF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Which single change makes x^2 + 3y = 7 a linear equation?",
+     "hint": "Which term has a degree that is not one?",
+     "opts": [
+      [
+       "Take away 3y",
+       "ALG-EQN8-LIN-VARS"
+      ],
+      [
+       "Change 3y to y",
+       "ALG-EQN8-LIN-COEF"
+      ],
+      [
+       "Change x^2 to x",
+       null
+      ],
+      [
+       "Change 7 to 1",
+       "ALG-EQN8-LIN-COEF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which situation gives a linear equation?",
+     "hint": "Write an equation for each one and find its degree.",
+     "check": "5*2 + 20*4 == 90",
+     "opts": [
+      [
+       "x pens at Rs 5 each and y books at Rs 20 each cost Rs 90 in all",
+       null
+      ],
+      [
+       "The cost of x pens at Rs 5 each and y books at Rs 20 each",
+       "ALG-EQN8-LIN-EXPR"
+      ],
+      [
+       "A square with sides of x m has an area of 81 sq. m",
+       "ALG-EQN8-LIN-POWER"
+      ],
+      [
+       "A field that is x m long and y m wide has an area of 90 sq. m",
+       "ALG-EQN8-LIN-PRODUCT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Is x^2 + 3x = x^2 + 12 a linear equation when it is simplified?",
+     "hint": "Take x^2 away from both sides.",
+     "check": "all((x*x + 3*x == x*x + 12) == (3*x == 12) for x in range(-20, 21))",
+     "opts": [
+      [
+       "Yes, because 3x = 12 is left",
+       null
+      ],
+      [
+       "No, because it has x^2 in it",
+       "ALG-EQN8-LIN-POWER"
+      ],
+      [
+       "Yes, because it has only one variable",
+       "ALG-EQN8-LIN-VARS"
+      ],
+      [
+       "No, because 3x has the coefficient 3",
+       "ALG-EQN8-LIN-COEF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi says, \"Every equation with only one variable is linear.\" What is the best reply?",
+     "hint": "Try to write an equation with only x that has another degree.",
+     "check": "3*3 == 9 and (-3)*(-3) == 9",
+     "opts": [
+      [
+       "He is wrong, because 5x = 9 has one variable and degree 5",
+       "ALG-EQN8-LIN-COEF"
+      ],
+      [
+       "He is right, because one variable means degree one",
+       "ALG-EQN8-LIN-VARS"
+      ],
+      [
+       "He is right, because even x × x = 9 has degree one",
+       "ALG-EQN8-LIN-PRODUCT"
+      ],
+      [
+       "He is wrong, because x^2 = 9 has one variable and degree 2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The power of x in this equation is n - 2: x^(n - 2) + 5y = 9. For which n is it a linear equation in x and y?",
+     "hint": "What must the power of x be?",
+     "check": "[n for n in range(3, 20) if n - 2 == 1] == [3]",
+     "opts": [
+      [
+       "None, as it has two variables",
+       "ALG-EQN8-LIN-VARS"
+      ],
+      [
+       "4",
+       "ALG-EQN8-LIN-POWER"
+      ],
+      [
+       "7",
+       "ALG-EQN8-LIN-COEF"
+      ],
+      [
+       "3",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "2.2",
+   "seq": 2,
+   "facts_from": "pp. 38-39",
+   "name": "Simple equations in one variable",
+   "mistakes": [
+    {
+     "code": "ALG-EQN8-ONE-COUNT",
+     "short": "CON",
+     "text": "Counts how often the variable is written, or how many terms or numbers there are, instead of how many different variables there are"
+    },
+    {
+     "code": "ALG-EQN8-ONE-TWOVAR",
+     "short": "CON",
+     "text": "Accepts any equation of degree one as a simple equation, even if it has two variables"
+    },
+    {
+     "code": "ALG-EQN8-ONE-DEGREE",
+     "short": "CON",
+     "text": "Accepts any equation with a single variable as a simple equation, even if the variable has the power 2"
+    },
+    {
+     "code": "ALG-EQN8-ONE-ZERO",
+     "short": "CON",
+     "text": "Goes wrong with the coefficient 0: does not see that 0 × x takes the variable away, so that a in ax + b = 0 must not be 0"
+    },
+    {
+     "code": "ALG-EQN8-ONE-FORM",
+     "short": "CON",
+     "text": "Thinks that a simple equation must have the letter x, or a coefficient that is 1 or a whole number, and turns down other letters and fractions"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is a simple equation (a linear equation in one variable)?",
+     "hint": "Check two things: one variable, and degree one.",
+     "opts": [
+      [
+       "3x + 5 = 14",
+       null
+      ],
+      [
+       "5m - 6n = 0",
+       "ALG-EQN8-ONE-TWOVAR"
+      ],
+      [
+       "x^2 + 5x + 3 = 0",
+       "ALG-EQN8-ONE-DEGREE"
+      ],
+      [
+       "3 = 2x + y",
+       "ALG-EQN8-ONE-TWOVAR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why is 4x - 1 = 2x + 5 an equation in one variable?",
+     "hint": "Which different letters do you see?",
+     "opts": [
+      [
+       "Because its degree is one",
+       "ALG-EQN8-ONE-TWOVAR"
+      ],
+      [
+       "Because x is the only variable in it",
+       null
+      ],
+      [
+       "Because x is written once on each side",
+       "ALG-EQN8-ONE-COUNT"
+      ],
+      [
+       "Because its variable is x and not another letter",
+       "ALG-EQN8-ONE-FORM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "ax + b = 0 is a simple equation. What must be true about a?",
+     "hint": "What happens to ax if a is 0?",
+     "opts": [
+      [
+       "a must be equal to 1",
+       "ALG-EQN8-ONE-FORM"
+      ],
+      [
+       "a can be any number, also 0",
+       "ALG-EQN8-ONE-ZERO"
+      ],
+      [
+       "a must be a whole number",
+       "ALG-EQN8-ONE-FORM"
+      ],
+      [
+       "a must not be 0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Is x/3 + 5 = 0 a simple equation?",
+     "hint": "x/3 is the same as 1/3 × x.",
+     "opts": [
+      [
+       "Yes, because one variable is enough, whatever its power",
+       "ALG-EQN8-ONE-DEGREE"
+      ],
+      [
+       "Yes, because it has one variable and degree one",
+       null
+      ],
+      [
+       "No, because the variable is divided by 3",
+       "ALG-EQN8-ONE-FORM"
+      ],
+      [
+       "No, because it has two terms on one side",
+       "ALG-EQN8-ONE-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "How many variables are there in 13t - 26 = 39?",
+     "hint": "Count the different letters.",
+     "opts": [
+      [
+       "None, as there is no x",
+       "ALG-EQN8-ONE-FORM"
+      ],
+      [
+       "One",
+       null
+      ],
+      [
+       "Three, 13t, 26 and 39",
+       "ALG-EQN8-ONE-COUNT"
+      ],
+      [
+       "Two, 13 and t",
+       "ALG-EQN8-ONE-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In which pair are both equations simple equations in one variable?",
+     "hint": "Check each equation for the number of variables and the degree.",
+     "check": "3*4 - 6 == 4 + 2 and 13*5 - 26 == 39",
+     "opts": [
+      [
+       "3x - 6 = x + 2 and 13t - 26 = 39",
+       null
+      ],
+      [
+       "0 × x = 5 and 2x = 8",
+       "ALG-EQN8-ONE-ZERO"
+      ],
+      [
+       "x^2 = 16 and 2x = 8",
+       "ALG-EQN8-ONE-DEGREE"
+      ],
+      [
+       "5m - 6n = 0 and 2x = 8",
+       "ALG-EQN8-ONE-TWOVAR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "For which value of k is kx + 5 = 0 not a simple equation?",
+     "hint": "For which k does x disappear?",
+     "opts": [
+      [
+       "None, it is a simple equation for every k",
+       "ALG-EQN8-ONE-ZERO"
+      ],
+      [
+       "1/2",
+       "ALG-EQN8-ONE-FORM"
+      ],
+      [
+       "-3",
+       "ALG-EQN8-ONE-FORM"
+      ],
+      [
+       "0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "How can you get a simple equation in one variable from 2x + 2y = 48?",
+     "hint": "One of the two variables must go.",
+     "opts": [
+      [
+       "Put y = 4 in it",
+       null
+      ],
+      [
+       "Divide it by 2, so that the coefficients are 1",
+       "ALG-EQN8-ONE-FORM"
+      ],
+      [
+       "Write it as 2x = 48 - 2y, with one variable on each side",
+       "ALG-EQN8-ONE-COUNT"
+      ],
+      [
+       "Do nothing, as its degree is one",
+       "ALG-EQN8-ONE-TWOVAR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which sentence gives a simple equation in one variable?",
+     "hint": "Write an equation for each sentence.",
+     "check": "2*21 - 7 == 35",
+     "opts": [
+      [
+       "Ravi is 7 years older than Sita",
+       "ALG-EQN8-ONE-TWOVAR"
+      ],
+      [
+       "The square of Ravi's age is 36",
+       "ALG-EQN8-ONE-DEGREE"
+      ],
+      [
+       "Twice Ravi's age less 7 is 35",
+       null
+      ],
+      [
+       "Ravi's age and Sita's age add up to 35",
+       "ALG-EQN8-ONE-TWOVAR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Is 2x + 5 = 2x + 9 a simple equation?",
+     "hint": "Bring 2x to the left side. What is left of x?",
+     "check": "all(2*x + 5 != 2*x + 9 for x in range(-50, 51)) and 2 - 2 == 0",
+     "opts": [
+      [
+       "No, because the coefficient of x becomes 0",
+       null
+      ],
+      [
+       "No, because x is written two times",
+       "ALG-EQN8-ONE-COUNT"
+      ],
+      [
+       "Yes, because its degree is one",
+       "ALG-EQN8-ONE-ZERO"
+      ],
+      [
+       "Yes, because x is there with the coefficient 2",
+       "ALG-EQN8-ONE-ZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Asha calls x^2 - x = 0 a simple equation. Bala calls 5m - 6n = 0 a simple equation. Who is right?",
+     "hint": "A simple equation has to pass two tests.",
+     "check": "all(x*x - x == 0 for x in (0, 1)) and 5*6 - 6*5 == 0",
+     "opts": [
+      [
+       "Only Asha, as hers has just one variable",
+       "ALG-EQN8-ONE-DEGREE"
+      ],
+      [
+       "Neither, as each of them has two terms on the left",
+       "ALG-EQN8-ONE-COUNT"
+      ],
+      [
+       "Only Bala, as his has degree one",
+       "ALG-EQN8-ONE-TWOVAR"
+      ],
+      [
+       "Neither, as one has degree 2 and the other has two variables",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For which value of k does 4x + (k - 3)y = 12 become an equation in x alone?",
+     "hint": "Which number must stand in front of y?",
+     "check": "[k for k in range(-20, 21) if k - 3 == 0] == [3]",
+     "opts": [
+      [
+       "Any value, as the degree is always one",
+       "ALG-EQN8-ONE-TWOVAR"
+      ],
+      [
+       "0",
+       "ALG-EQN8-ONE-ZERO"
+      ],
+      [
+       "3",
+       null
+      ],
+      [
+       "4",
+       "ALG-EQN8-ONE-FORM"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "2.3",
+   "seq": 3,
+   "facts_from": "pp. 37 and 39-40",
+   "name": "Solving equations with the variable on one side",
+   "mistakes": [
+    {
+     "code": "ALG-EQN8-SOL-SIGN",
+     "short": "SE",
+     "text": "Moves a number to the other side without changing its sign"
+    },
+    {
+     "code": "ALG-EQN8-SOL-COEF",
+     "short": "STEP",
+     "text": "Multiplies by the coefficient where it should divide, or divides where it should multiply"
+    },
+    {
+     "code": "ALG-EQN8-SOL-SUB",
+     "short": "STEP",
+     "text": "Tries to remove a coefficient or a denominator by adding or subtracting it: goes from 6m = 12 to m = 12 - 6"
+    },
+    {
+     "code": "ALG-EQN8-SOL-NEG",
+     "short": "SE",
+     "text": "Drops the minus sign of the answer, turns a difference round to avoid a negative number, or thinks an answer cannot be negative"
+    },
+    {
+     "code": "ALG-EQN8-SOL-LIKE",
+     "short": "CE",
+     "text": "Adds like terms wrongly: counts x alone as 0x, so that 3x + x + 5x becomes 8x"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Solve the equation 6m = 12.",
+     "hint": "6m means 6 × m. How do you undo × 6?",
+     "check": "6*2 == 12",
+     "opts": [
+      [
+       "m = 2",
+       null
+      ],
+      [
+       "m = 6",
+       "ALG-EQN8-SOL-SUB"
+      ],
+      [
+       "m = 18",
+       "ALG-EQN8-SOL-SUB"
+      ],
+      [
+       "m = 72",
+       "ALG-EQN8-SOL-COEF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Solve n/7 = -3.",
+     "hint": "How do you undo ÷ 7?",
+     "check": "-21/7 == -3",
+     "opts": [
+      [
+       "n = 4",
+       "ALG-EQN8-SOL-SUB"
+      ],
+      [
+       "n = -3/7",
+       "ALG-EQN8-SOL-COEF"
+      ],
+      [
+       "n = -21",
+       null
+      ],
+      [
+       "n = 21",
+       "ALG-EQN8-SOL-NEG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Solve 3x + 1 = 16.",
+     "hint": "Move the 1 first, and then deal with the 3.",
+     "check": "3*5 + 1 == 16",
+     "opts": [
+      [
+       "x = 5",
+       null
+      ],
+      [
+       "x = 12",
+       "ALG-EQN8-SOL-SUB"
+      ],
+      [
+       "x = 17/3",
+       "ALG-EQN8-SOL-SIGN"
+      ],
+      [
+       "x = 45",
+       "ALG-EQN8-SOL-COEF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Solve -5y = 30.",
+     "hint": "A negative number times which number gives a positive number?",
+     "check": "-5*(-6) == 30",
+     "opts": [
+      [
+       "y = 35",
+       "ALG-EQN8-SOL-SUB"
+      ],
+      [
+       "y = 6",
+       "ALG-EQN8-SOL-NEG"
+      ],
+      [
+       "y = -150",
+       "ALG-EQN8-SOL-COEF"
+      ],
+      [
+       "y = -6",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In 3y + 39 = 8, move 39 to the right side. What do you get?",
+     "hint": "What happens to the sign of a term that is moved?",
+     "opts": [
+      [
+       "3y = 8 - 39",
+       null
+      ],
+      [
+       "3y = 8 + 39",
+       "ALG-EQN8-SOL-SIGN"
+      ],
+      [
+       "3y = 39 - 8",
+       "ALG-EQN8-SOL-NEG"
+      ],
+      [
+       "3y = 8 ÷ 39",
+       "ALG-EQN8-SOL-COEF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Solve 13 - 6n = 7.",
+     "hint": "Move 13 first. Keep the minus sign of 6n.",
+     "check": "13 - 6*1 == 7",
+     "opts": [
+      [
+       "n = -10/3",
+       "ALG-EQN8-SOL-SIGN"
+      ],
+      [
+       "n = -1",
+       "ALG-EQN8-SOL-NEG"
+      ],
+      [
+       "n = 1",
+       null
+      ],
+      [
+       "n = 36",
+       "ALG-EQN8-SOL-COEF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Solve 4x - 5/3 = 9.",
+     "hint": "9 + 5/3 = 32/3.",
+     "check": "isclose(4*(8/3) - 5/3, 9)",
+     "opts": [
+      [
+       "x = 20/3",
+       "ALG-EQN8-SOL-SUB"
+      ],
+      [
+       "x = 128/3",
+       "ALG-EQN8-SOL-COEF"
+      ],
+      [
+       "x = 8/3",
+       null
+      ],
+      [
+       "x = 11/6",
+       "ALG-EQN8-SOL-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Solve 3x + x + 5x = 72.",
+     "hint": "x is the same as 1x.",
+     "check": "3*8 + 8 + 5*8 == 72",
+     "opts": [
+      [
+       "x = 9",
+       "ALG-EQN8-SOL-LIKE"
+      ],
+      [
+       "x = 63",
+       "ALG-EQN8-SOL-SUB"
+      ],
+      [
+       "x = 648",
+       "ALG-EQN8-SOL-COEF"
+      ],
+      [
+       "x = 8",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "To solve 2x/3 = 18, Ravi writes 2x = 6 and then x = 3. What is the matter with his work?",
+     "hint": "Put x = 3 in 2x/3 and see what you get.",
+     "check": "2*27/3 == 18 and 2*3/3 == 2",
+     "opts": [
+      [
+       "He should add 3 to 18",
+       "ALG-EQN8-SOL-SUB"
+      ],
+      [
+       "Nothing, as 3 stays a divisor when it is moved",
+       "ALG-EQN8-SOL-COEF"
+      ],
+      [
+       "He should multiply 18 by 3 and not divide it",
+       null
+      ],
+      [
+       "He should take 3 away from 18",
+       "ALG-EQN8-SOL-SUB"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "x = 4 is the solution of kx - 7 = 13. What is k?",
+     "hint": "Put 4 in place of x and solve for k.",
+     "check": "5*4 - 7 == 13",
+     "opts": [
+      [
+       "3/2",
+       "ALG-EQN8-SOL-SIGN"
+      ],
+      [
+       "5",
+       null
+      ],
+      [
+       "80",
+       "ALG-EQN8-SOL-COEF"
+      ],
+      [
+       "16",
+       "ALG-EQN8-SOL-SUB"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Three students solve 3y + 39 = 8. Asha gets -31/3, Binu gets 31/3 and Charan gets 47/3. Who is right?",
+     "hint": "Put each answer in place of y.",
+     "check": "isclose(3*(-31/3) + 39, 8)",
+     "opts": [
+      [
+       "Asha, because 3 × (-31/3) + 39 = 8",
+       null
+      ],
+      [
+       "None, because -31 must be multiplied by 3",
+       "ALG-EQN8-SOL-COEF"
+      ],
+      [
+       "Binu, because the answer cannot be negative",
+       "ALG-EQN8-SOL-NEG"
+      ],
+      [
+       "Charan, because 3y = 8 + 39 = 47",
+       "ALG-EQN8-SOL-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "If 5x - 2x + x - 9 = 15, what is the value of 2x + 1?",
+     "hint": "Find x first. You are not finished then.",
+     "check": "5*6 - 2*6 + 6 - 9 == 15 and 2*6 + 1 == 13",
+     "opts": [
+      [
+       "17",
+       "ALG-EQN8-SOL-LIKE"
+      ],
+      [
+       "13",
+       null
+      ],
+      [
+       "4",
+       "ALG-EQN8-SOL-SIGN"
+      ],
+      [
+       "41",
+       "ALG-EQN8-SOL-SUB"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "2.4",
+   "seq": 4,
+   "facts_from": "pp. 41-47",
+   "name": "Applications of simple equations",
+   "mistakes": [
+    {
+     "code": "ALG-EQN8-APP-ASK",
+     "short": "STEP",
+     "text": "Solves the equation correctly, but gives x or another number from the work instead of what was asked"
+    },
+    {
+     "code": "ALG-EQN8-APP-SPLIT",
+     "short": "CON",
+     "text": "Handles the parts of a total wrongly: leaves a part out, or shares the total equally and then puts the whole difference on or off"
+    },
+    {
+     "code": "ALG-EQN8-APP-PERI",
+     "short": "CON",
+     "text": "Uses the perimeter of a rectangle wrongly: takes length + breadth only once, or multiplies them as for the area"
+    },
+    {
+     "code": "ALG-EQN8-APP-YEARS",
+     "short": "CON",
+     "text": "In a problem about ages, forgets to add the years, or adds them for one person only"
+    },
+    {
+     "code": "ALG-EQN8-APP-WORDS",
+     "short": "NOT",
+     "text": "Turns the words into the wrong operation: adds for \"less than\" or \"deducted\", multiplies for \"more than\", or joins the words to the wrong number"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "When 5 is taken away from four times a number, the result is 19. What is the number?",
+     "hint": "Write 4x first, and then take 5 away.",
+     "check": "4*6 - 5 == 19",
+     "opts": [
+      [
+       "7/2",
+       "ALG-EQN8-APP-WORDS"
+      ],
+      [
+       "6",
+       null
+      ],
+      [
+       "39/4",
+       "ALG-EQN8-APP-WORDS"
+      ],
+      [
+       "24",
+       "ALG-EQN8-APP-ASK"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The sum of two numbers is 29. One number is 5 more than the other. The smaller number is x. Which equation is right?",
+     "hint": "How do you write the bigger number with x?",
+     "opts": [
+      [
+       "x + 5 = 29",
+       "ALG-EQN8-APP-SPLIT"
+      ],
+      [
+       "x + (x - 5) = 29",
+       "ALG-EQN8-APP-WORDS"
+      ],
+      [
+       "x + (x + 5) = 29",
+       null
+      ],
+      [
+       "x + 5x = 29",
+       "ALG-EQN8-APP-WORDS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The sum of two numbers is 43. One number is 9 more than the other. What is the bigger number?",
+     "hint": "Let the smaller number be x. Read again what is asked.",
+     "check": "26 + 17 == 43 and 26 - 17 == 9",
+     "opts": [
+      [
+       "17",
+       "ALG-EQN8-APP-ASK"
+      ],
+      [
+       "26",
+       null
+      ],
+      [
+       "34",
+       "ALG-EQN8-APP-SPLIT"
+      ],
+      [
+       "30 1/2",
+       "ALG-EQN8-APP-SPLIT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A park is x metres broad. It is 17 metres longer than it is broad. The perimeter is 178 metres. Which equation is right?",
+     "hint": "The perimeter is twice the sum of length and breadth.",
+     "opts": [
+      [
+       "2(17x + x) = 178",
+       "ALG-EQN8-APP-WORDS"
+      ],
+      [
+       "x + 17 + x = 178",
+       "ALG-EQN8-APP-PERI"
+      ],
+      [
+       "x(x + 17) = 178",
+       "ALG-EQN8-APP-PERI"
+      ],
+      [
+       "2(x + 17 + x) = 178",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Two supplementary angles differ by 34°. How big is the smaller angle?",
+     "hint": "Supplementary angles add up to 180°.",
+     "check": "73 + 107 == 180 and 107 - 73 == 34",
+     "opts": [
+      [
+       "107°",
+       "ALG-EQN8-APP-ASK"
+      ],
+      [
+       "56°",
+       "ALG-EQN8-APP-SPLIT"
+      ],
+      [
+       "146°",
+       "ALG-EQN8-APP-SPLIT"
+      ],
+      [
+       "73°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The sum of three consecutive multiples of 7 is 777. What is the greatest of them?",
+     "hint": "Call them x, x + 7 and x + 14.",
+     "check": "252 + 259 + 266 == 777 and 252 % 7 == 0",
+     "opts": [
+      [
+       "252",
+       "ALG-EQN8-APP-ASK"
+      ],
+      [
+       "259",
+       "ALG-EQN8-APP-ASK"
+      ],
+      [
+       "266",
+       null
+      ],
+      [
+       "273",
+       "ALG-EQN8-APP-SPLIT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A mother is four times as old as her daughter. After 5 years the sum of their ages will be 60 years. How old is the daughter now?",
+     "hint": "In 5 years, both of them are 5 years older.",
+     "check": "(10 + 5) + (40 + 5) == 60",
+     "opts": [
+      [
+       "10 years",
+       null
+      ],
+      [
+       "12 years",
+       "ALG-EQN8-APP-YEARS"
+      ],
+      [
+       "11 years",
+       "ALG-EQN8-APP-YEARS"
+      ],
+      [
+       "15 years",
+       "ALG-EQN8-APP-ASK"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A test has 50 questions. A right answer gets 2 marks, and for a wrong answer 1 mark is deducted. Meena answers all the questions and gets 70 marks. How many answers are right?",
+     "hint": "If x are right, then 50 - x are wrong.",
+     "check": "2*40 - 10 == 70",
+     "opts": [
+      [
+       "20",
+       "ALG-EQN8-APP-WORDS"
+      ],
+      [
+       "40",
+       null
+      ],
+      [
+       "35",
+       "ALG-EQN8-APP-SPLIT"
+      ],
+      [
+       "10",
+       "ALG-EQN8-APP-ASK"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Rs 500 is made up of Rs 5 notes and Rs 10 notes. There are 90 notes in all. How many Rs 10 notes are there?",
+     "hint": "Let x be the number of Rs 5 notes. Then 90 - x are Rs 10 notes.",
+     "check": "5*80 + 10*10 == 500 and 80 + 10 == 90",
+     "opts": [
+      [
+       "80",
+       "ALG-EQN8-APP-ASK"
+      ],
+      [
+       "10",
+       null
+      ],
+      [
+       "45",
+       "ALG-EQN8-APP-SPLIT"
+      ],
+      [
+       "50",
+       "ALG-EQN8-APP-SPLIT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "The length of a rectangle is 6 m less than twice its breadth. The perimeter is 48 m. How long is the rectangle?",
+     "hint": "Let the breadth be x. How do you write the length?",
+     "check": "2*(14 + 10) == 48 and 2*10 - 6 == 14",
+     "opts": [
+      [
+       "30 m",
+       "ALG-EQN8-APP-PERI"
+      ],
+      [
+       "14 m",
+       null
+      ],
+      [
+       "18 m",
+       "ALG-EQN8-APP-WORDS"
+      ],
+      [
+       "10 m",
+       "ALG-EQN8-APP-ASK"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The ages of Rahul and Laxmi are in the ratio 3 : 5. Four years from now, the sum of their ages will be 72 years. How old is Laxmi now?",
+     "hint": "Write the ages as 3x and 5x.",
+     "check": "3*8 + 4 + 5*8 + 4 == 72 and 5*8 == 40",
+     "opts": [
+      [
+       "45 years",
+       "ALG-EQN8-APP-YEARS"
+      ],
+      [
+       "42 1/2 years",
+       "ALG-EQN8-APP-YEARS"
+      ],
+      [
+       "24 years",
+       "ALG-EQN8-APP-ASK"
+      ],
+      [
+       "40 years",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A cake is cut into three pieces. The first piece is 7 g lighter than the second and 4 g heavier than the third. The first piece weighs x g. Rani writes x - 7 for the second and x + 4 for the third. What is the best judgement?",
+     "hint": "If the first is lighter than the second, which one is heavier?",
+     "check": "99 + 106 + 95 == 300 and 106 - 99 == 7 and 99 - 95 == 4",
+     "opts": [
+      [
+       "Wrong, as all three pieces must weigh x",
+       "ALG-EQN8-APP-SPLIT"
+      ],
+      [
+       "Wrong, as the second is 7x and the third is 4x",
+       "ALG-EQN8-APP-WORDS"
+      ],
+      [
+       "Right, as lighter means minus and heavier means plus",
+       "ALG-EQN8-APP-WORDS"
+      ],
+      [
+       "Wrong, as the second is x + 7 and the third is x - 4",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

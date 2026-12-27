@@ -1,0 +1,1004 @@
+{
+ "class": 8,
+ "subject": "Mathematics",
+ "chapter_no": 7,
+ "chapter_name": "Frequency Distribution Tables and Graphs",
+ "source": "SCERT Telangana, Mathematics Class VIII, English medium, 2025-26 edition, Chapter 7 Frequency Distribution Tables and Graphs, pp. 166-173 and 175 (sections 7.3, 7.4, 7.5.1.1, 7.5.1.2 and 7.5.1.4, Examples 14 and 15, Exercise 7.2) and the summary on pp. 182-183",
+ "block": "C - cumulative frequency, bar graph and histogram",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "7.8",
+   "seq": 8,
+   "facts_from": "pp. 166-170",
+   "name": "Cumulative frequency: less than and greater than",
+   "mistakes": [
+    {
+     "code": "STA-DATA8-CUM-DIR",
+     "short": "CON",
+     "text": "Swaps the two kinds: adds from the last class back for a less than cumulative frequency, or from the first class on for a greater than cumulative frequency"
+    },
+    {
+     "code": "STA-DATA8-CUM-BOUND",
+     "short": "CON",
+     "text": "Joins the cumulative frequency to the wrong boundary: takes less than with lower boundaries or greater than with upper boundaries, instead of less than with upper and greater than with lower boundaries"
+    },
+    {
+     "code": "STA-DATA8-CUM-PLAIN",
+     "short": "CON",
+     "text": "Takes the frequency of one class for its cumulative frequency, or a cumulative frequency for the frequency of that class alone"
+    },
+    {
+     "code": "STA-DATA8-CUM-STEP",
+     "short": "CE",
+     "text": "Goes one class too far or stops one class too early, for example leaves out the class itself from its cumulative frequency"
+    },
+    {
+     "code": "STA-DATA8-CUM-ADDON",
+     "short": "CE",
+     "text": "Adds cumulative frequencies to one another, instead of adding frequencies, or adds two neighbouring cumulative frequencies where they must be subtracted"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the less than cumulative frequency of a class?",
+     "hint": "We add as we go down the table.",
+     "opts": [
+      [
+       "The number of observations in this class alone",
+       "STA-DATA8-CUM-PLAIN"
+      ],
+      [
+       "The total of the frequencies from this class up to the last class",
+       "STA-DATA8-CUM-DIR"
+      ],
+      [
+       "The total of the frequencies from the first class up to this class",
+       null
+      ],
+      [
+       "The total of the frequencies of all classes before this class",
+       "STA-DATA8-CUM-STEP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Marks of 30 students: 0-10: 4 students, 10-20: 7, 20-30: 12, 30-40: 5, 40-50: 2. What is the less than cumulative frequency of the class 20-30?",
+     "hint": "Start from the first class.",
+     "check": "4 + 7 + 12 == 23",
+     "opts": [
+      [
+       "23",
+       null
+      ],
+      [
+       "19",
+       "STA-DATA8-CUM-DIR"
+      ],
+      [
+       "12",
+       "STA-DATA8-CUM-PLAIN"
+      ],
+      [
+       "11",
+       "STA-DATA8-CUM-STEP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Marks of 30 students: 0-10: 4 students, 10-20: 7, 20-30: 12, 30-40: 5, 40-50: 2. What is the greater than cumulative frequency of the class 30-40?",
+     "hint": "Start from the last class.",
+     "check": "5 + 2 == 7",
+     "opts": [
+      [
+       "28",
+       "STA-DATA8-CUM-DIR"
+      ],
+      [
+       "5",
+       "STA-DATA8-CUM-PLAIN"
+      ],
+      [
+       "2",
+       "STA-DATA8-CUM-STEP"
+      ],
+      [
+       "7",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "To which value of its class does a greater than cumulative frequency belong?",
+     "hint": "\"How many got 60 or more?\" Where does the class 60-70 begin?",
+     "opts": [
+      [
+       "Its upper boundary",
+       "STA-DATA8-CUM-BOUND"
+      ],
+      [
+       "Both its boundaries",
+       "STA-DATA8-CUM-BOUND"
+      ],
+      [
+       "Its lower boundary",
+       null
+      ],
+      [
+       "Its class mark",
+       "STA-DATA8-CUM-BOUND"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is the less than cumulative frequency of the last class always equal to?",
+     "hint": "Which classes have been added by then?",
+     "opts": [
+      [
+       "The sum of all the less than cumulative frequencies",
+       "STA-DATA8-CUM-ADDON"
+      ],
+      [
+       "The number of observations before the last class",
+       "STA-DATA8-CUM-STEP"
+      ],
+      [
+       "The frequency of the last class",
+       "STA-DATA8-CUM-PLAIN"
+      ],
+      [
+       "The number of all the observations",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The less than cumulative frequencies of the classes 1-10, 11-20, 21-30, 31-40 and 41-50 are 9, 21, 40, 52 and 60. What is the frequency of the class 21-30?",
+     "hint": "How many were there before this class?",
+     "check": "40 - 21 == 19",
+     "opts": [
+      [
+       "40",
+       "STA-DATA8-CUM-PLAIN"
+      ],
+      [
+       "61",
+       "STA-DATA8-CUM-ADDON"
+      ],
+      [
+       "12",
+       "STA-DATA8-CUM-STEP"
+      ],
+      [
+       "19",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Marks of 150 candidates: 0-20: 15 candidates, 20-40: 40, 40-60: 65, 60-80: 20, 80-100: 10. Upper limits are not included. Everyone with 40 or more marks gets a letter. How many get a letter?",
+     "hint": "Which class begins at 40?",
+     "check": "65 + 20 + 10 == 95",
+     "opts": [
+      [
+       "55",
+       "STA-DATA8-CUM-DIR"
+      ],
+      [
+       "135",
+       "STA-DATA8-CUM-STEP"
+      ],
+      [
+       "65",
+       "STA-DATA8-CUM-PLAIN"
+      ],
+      [
+       "95",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The greater than cumulative frequencies of the classes 1-10, 11-20, 21-30, 31-40 and 41-50 are 50, 41, 26, 12 and 5. What is the less than cumulative frequency of the class 21-30?",
+     "hint": "Find the frequencies of the first three classes.",
+     "check": "(50 - 41) + (41 - 26) + (26 - 12) == 38 and 50 - 12 == 38",
+     "opts": [
+      [
+       "26",
+       "STA-DATA8-CUM-DIR"
+      ],
+      [
+       "38",
+       null
+      ],
+      [
+       "14",
+       "STA-DATA8-CUM-PLAIN"
+      ],
+      [
+       "24",
+       "STA-DATA8-CUM-STEP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For the classes 0-10, 10-20, 20-30, 30-40 and 40-50 a table shows the cumulative frequencies 3, 8, 19, 25 and 30. Which kind are they?",
+     "hint": "Do the numbers grow or shrink as you go down the table?",
+     "check": "3 < 8 < 19 < 25 < 30",
+     "opts": [
+      [
+       "Less than, as each goes with the lower boundary of its class",
+       "STA-DATA8-CUM-BOUND"
+      ],
+      [
+       "Greater than, as they grow from the first class to the last",
+       "STA-DATA8-CUM-DIR"
+      ],
+      [
+       "Less than, as they grow from the first class to the last",
+       null
+      ],
+      [
+       "Neither, as they are the frequencies of the five classes",
+       "STA-DATA8-CUM-PLAIN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The marks of 60 students are grouped as 0-10, 10-20, 20-30, 30-40 and 40-50. The less than cumulative frequency of 20-30 is 22. The greater than cumulative frequency of 40-50 is 27. How many students are in the class 30-40?",
+     "hint": "Who is counted in neither of the two numbers?",
+     "check": "60 - 22 - 27 == 11",
+     "opts": [
+      [
+       "38",
+       "STA-DATA8-CUM-PLAIN"
+      ],
+      [
+       "5",
+       "STA-DATA8-CUM-DIR"
+      ],
+      [
+       "11",
+       null
+      ],
+      [
+       "49",
+       "STA-DATA8-CUM-ADDON"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A table has 30 observations. For the class 20-30, which has frequency 12, the less than cumulative frequency is 23 and the greater than cumulative frequency is 19. Ravi says that the two should add up to 30. Which reply is correct?",
+     "hint": "Is any class counted in both?",
+     "check": "23 + 19 == 42 and 42 - 12 == 30",
+     "opts": [
+      [
+       "He is wrong; they add up to 24, as both of them are 12",
+       "STA-DATA8-CUM-PLAIN"
+      ],
+      [
+       "He is wrong; they add up to 42, as the 12 are counted twice",
+       null
+      ],
+      [
+       "He is wrong; all the cumulative frequencies must add up to 30",
+       "STA-DATA8-CUM-ADDON"
+      ],
+      [
+       "He is right, as the class itself is counted in only one of them",
+       "STA-DATA8-CUM-STEP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The less than cumulative frequencies of five classes are 5, 14, x, 36 and 40. The third class has 4 more observations than the second class. What is x?",
+     "hint": "Find the frequency of the second class first.",
+     "check": "14 + ((14 - 5) + 4) == 27",
+     "opts": [
+      [
+       "18",
+       "STA-DATA8-CUM-PLAIN"
+      ],
+      [
+       "13",
+       "STA-DATA8-CUM-PLAIN"
+      ],
+      [
+       "22",
+       "STA-DATA8-CUM-STEP"
+      ],
+      [
+       "27",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.9",
+   "seq": 9,
+   "facts_from": "pp. 170-171",
+   "name": "Bar graph",
+   "mistakes": [
+    {
+     "code": "STA-DATA8-BAR-WIDE",
+     "short": "CON",
+     "text": "Thinks that the width or the area of a bar shows the value, so that a bigger value needs a wider bar, instead of equal widths and only the length showing the value"
+    },
+    {
+     "code": "STA-DATA8-BAR-SCALE",
+     "short": "CE",
+     "text": "Forgets the scale or uses it wrongly: takes centimetres, or the number of marks on the scale, for the value itself, or uses the scale of another graph"
+    },
+    {
+     "code": "STA-DATA8-BAR-HALFWAY",
+     "short": "CE",
+     "text": "Reads or draws a bar that ends between two marks as if it ended at the lower or the upper mark"
+    },
+    {
+     "code": "STA-DATA8-BAR-SIDE",
+     "short": "CON",
+     "text": "Looks at the wrong side of the graph: takes the name or the place of a bar for its value, or thinks that bars drawn sideways cannot show values by their length"
+    },
+    {
+     "code": "STA-DATA8-BAR-LINKED",
+     "short": "CON",
+     "text": "Thinks that the bars depend on one another: that they must have equal lengths, or that a change in one bar changes the others, instead of each bar showing its own value only"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What must be the same for all the bars of a bar graph?",
+     "hint": "It is the side that does not show the value.",
+     "opts": [
+      [
+       "The length",
+       "STA-DATA8-BAR-LINKED"
+      ],
+      [
+       "The width",
+       null
+      ],
+      [
+       "The area",
+       "STA-DATA8-BAR-WIDE"
+      ],
+      [
+       "Nothing, as a big value needs a wide bar",
+       "STA-DATA8-BAR-WIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In a bar graph, 1 cm stands for 10 students. The bar for Class 8 is 6 cm long. How many students are there in Class 8?",
+     "hint": "What does each centimetre stand for?",
+     "check": "6*10 == 60",
+     "opts": [
+      [
+       "6",
+       "STA-DATA8-BAR-SCALE"
+      ],
+      [
+       "60",
+       null
+      ],
+      [
+       "16",
+       "STA-DATA8-BAR-SCALE"
+      ],
+      [
+       "0.6",
+       "STA-DATA8-BAR-SCALE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A bar graph shows how many students got A, B or C grade. The bar for B is longer than the bar for A. What does this tell us?",
+     "hint": "What is counted here?",
+     "opts": [
+      [
+       "The bar for B must also be wider than the bar for A",
+       "STA-DATA8-BAR-WIDE"
+      ],
+      [
+       "The number of students with A has gone down",
+       "STA-DATA8-BAR-LINKED"
+      ],
+      [
+       "B is a better grade than A",
+       "STA-DATA8-BAR-SIDE"
+      ],
+      [
+       "More students got B than A",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A bar graph has bars drawn from left to right. What shows the number for each bar?",
+     "hint": "Turn the page in your mind so that the bars stand up.",
+     "opts": [
+      [
+       "How high above the bottom the bar is placed",
+       "STA-DATA8-BAR-SIDE"
+      ],
+      [
+       "How thick the bar is from top to bottom",
+       "STA-DATA8-BAR-WIDE"
+      ],
+      [
+       "How long the bar is from left to right",
+       null
+      ],
+      [
+       "Nothing, as only standing bars show numbers",
+       "STA-DATA8-BAR-SIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The marks on the number line of a bar graph are 0, 20, 40, 60, 80 and so on. A bar ends exactly halfway between 60 and 80. What value does it show?",
+     "hint": "What number is halfway?",
+     "check": "(60 + 80)/2 == 70",
+     "opts": [
+      [
+       "70",
+       null
+      ],
+      [
+       "60",
+       "STA-DATA8-BAR-HALFWAY"
+      ],
+      [
+       "80",
+       "STA-DATA8-BAR-HALFWAY"
+      ],
+      [
+       "3.5",
+       "STA-DATA8-BAR-SCALE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In a bar graph, 1 cm stands for 20 vehicles. The bars are 2 cm long for cars, 3.5 cm for autos and 6 cm for scooters. How many more scooters are there than cars and autos together?",
+     "hint": "Turn each length into a number of vehicles.",
+     "check": "6*20 - (2*20 + 3.5*20) == 10",
+     "opts": [
+      [
+       "0.5",
+       "STA-DATA8-BAR-SCALE"
+      ],
+      [
+       "10",
+       null
+      ],
+      [
+       "20",
+       "STA-DATA8-BAR-HALFWAY"
+      ],
+      [
+       "0",
+       "STA-DATA8-BAR-HALFWAY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In a bar graph, 1 cm stands for 20 books. How long must the bar for 90 books be?",
+     "hint": "How many 20s are there in 90?",
+     "check": "90/20 == 4.5",
+     "opts": [
+      [
+       "4.5 cm",
+       null
+      ],
+      [
+       "4 cm",
+       "STA-DATA8-BAR-HALFWAY"
+      ],
+      [
+       "5 cm",
+       "STA-DATA8-BAR-HALFWAY"
+      ],
+      [
+       "90 cm",
+       "STA-DATA8-BAR-SCALE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In a finished bar graph the bar for bicycles shows 200. The correct number is 150. What must be changed?",
+     "hint": "Does the number of cars depend on the number of bicycles?",
+     "opts": [
+      [
+       "All the bars must be made shorter by the same length",
+       "STA-DATA8-BAR-LINKED"
+      ],
+      [
+       "Only that bar must be made shorter",
+       null
+      ],
+      [
+       "Only that bar must be made narrower",
+       "STA-DATA8-BAR-WIDE"
+      ],
+      [
+       "That bar must be made shorter and the others longer",
+       "STA-DATA8-BAR-LINKED"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In one bar graph 1 cm stands for 5 students, and the bar for Class 8A is 6 cm long. In another, 1 cm stands for 10 students, and the bar for Class 8B is 4 cm long. Which class has more students, and by how many?",
+     "hint": "Find both numbers before you compare.",
+     "check": "4*10 - 6*5 == 10",
+     "opts": [
+      [
+       "8B, by 10",
+       null
+      ],
+      [
+       "8A, by 2",
+       "STA-DATA8-BAR-SCALE"
+      ],
+      [
+       "8A, by 40",
+       "STA-DATA8-BAR-SCALE"
+      ],
+      [
+       "8A, by 20",
+       "STA-DATA8-BAR-SCALE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi shows 40 cars with a bar 1 cm wide and 4 cm long, and 80 autos with a bar 2 cm wide and 8 cm long. What is the best remark?",
+     "hint": "Compare the areas of the two bars.",
+     "check": "(2*8) == 4*(1*4) and 80 == 2*40",
+     "opts": [
+      [
+       "The graph is right, as twice the number needs twice the width",
+       "STA-DATA8-BAR-WIDE"
+      ],
+      [
+       "The widths must be equal; now the autos look like 4 times the cars",
+       null
+      ],
+      [
+       "The bars must be 40 cm and 80 cm long to show 40 and 80",
+       "STA-DATA8-BAR-SCALE"
+      ],
+      [
+       "The lengths must be equal, so that the bars can be compared",
+       "STA-DATA8-BAR-LINKED"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "In a bar graph, 1 cm stands for 10 students, but the number line starts at 50 and not at 0. The bar for Class 7 is 1 cm long and the bar for Class 8 is 3 cm long. Lekhya says, \"Class 8 has 3 times as many students as Class 7.\" Which reply is correct?",
+     "hint": "Work out the two numbers.",
+     "check": "50 + 1*10 == 60 and 50 + 3*10 == 80 and 80 != 3*60",
+     "opts": [
+      [
+       "She is wrong; the numbers are 60 and 80",
+       null
+      ],
+      [
+       "She is wrong; the numbers are 51 and 53",
+       "STA-DATA8-BAR-SCALE"
+      ],
+      [
+       "She is wrong; the widths of the bars must be compared",
+       "STA-DATA8-BAR-WIDE"
+      ],
+      [
+       "She is right; the numbers are 10 and 30",
+       "STA-DATA8-BAR-SCALE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "100 students got A, B, C or D grade. In the bar graph 1 cm stands for 10 students. The bars for A, B and C are 2 cm, 3.5 cm and 2.5 cm long. How long must the bar for D be?",
+     "hint": "How many students are left for D?",
+     "check": "(100 - (2 + 3.5 + 2.5)*10)/10 == 2",
+     "opts": [
+      [
+       "2 cm",
+       null
+      ],
+      [
+       "3 cm",
+       "STA-DATA8-BAR-HALFWAY"
+      ],
+      [
+       "1 cm",
+       "STA-DATA8-BAR-HALFWAY"
+      ],
+      [
+       "20 cm",
+       "STA-DATA8-BAR-SCALE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.10",
+   "seq": 10,
+   "facts_from": "pp. 171-173, 175",
+   "name": "Histogram",
+   "mistakes": [
+    {
+     "code": "STA-DATA8-HIS-ASBAR",
+     "short": "CON",
+     "text": "Treats a histogram like a bar graph: thinks that gaps may be left between the rectangles or that they may be put in another order, instead of rectangles that touch and follow the order of the classes"
+    },
+    {
+     "code": "STA-DATA8-HIS-LIMITS",
+     "short": "CON",
+     "text": "Draws the rectangles of inclusive classes such as 11-20, 21-30 on their limits, or moves the limits inwards, instead of using the boundaries 10.5, 20.5, 30.5"
+    },
+    {
+     "code": "STA-DATA8-HIS-MARKS",
+     "short": "CON",
+     "text": "Uses class marks as the ends of the bases, instead of placing each class mark in the middle of its base"
+    },
+    {
+     "code": "STA-DATA8-HIS-SIDES",
+     "short": "CON",
+     "text": "Mixes up what the two sides show: takes the width or the horizontal axis for the frequency, or the height for the class, instead of width for the class and height for the frequency"
+    },
+    {
+     "code": "STA-DATA8-HIS-READ",
+     "short": "CE",
+     "text": "Reads the graph wrongly: forgets the scale or uses it wrongly, or begins one class too early or too late"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In a histogram with equal class lengths, what does the height of a rectangle show?",
+     "hint": "The number of students is marked on the Y-axis.",
+     "opts": [
+      [
+       "The upper boundary of the class",
+       "STA-DATA8-HIS-SIDES"
+      ],
+      [
+       "The length of the class",
+       "STA-DATA8-HIS-SIDES"
+      ],
+      [
+       "The class mark of the class",
+       "STA-DATA8-HIS-SIDES"
+      ],
+      [
+       "The frequency of the class",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why are there no gaps between the rectangles of a histogram for the classes 0-10, 10-20, 20-30?",
+     "hint": "Look at the numbers 10 and 20.",
+     "opts": [
+      [
+       "Equal widths show that the frequencies are equal",
+       "STA-DATA8-HIS-SIDES"
+      ],
+      [
+       "Each class begins where the one before it ends",
+       null
+      ],
+      [
+       "There is no reason; gaps can be left as in a bar graph",
+       "STA-DATA8-HIS-ASBAR"
+      ],
+      [
+       "Each class begins 1 more than where the last one ends",
+       "STA-DATA8-HIS-LIMITS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In a histogram, 1 cm on the Y-axis stands for 5 people. The rectangle for the age group 40-50 is 6 cm high. How many people are in this group?",
+     "hint": "Use the scale.",
+     "check": "6*5 == 30",
+     "opts": [
+      [
+       "6",
+       "STA-DATA8-HIS-READ"
+      ],
+      [
+       "30",
+       null
+      ],
+      [
+       "10",
+       "STA-DATA8-HIS-SIDES"
+      ],
+      [
+       "11",
+       "STA-DATA8-HIS-READ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A histogram is drawn for the inclusive classes 11-20, 21-30 and 31-40. Where does the base of the first rectangle begin and end?",
+     "hint": "Change the limits into boundaries first.",
+     "check": "(10 + 11)/2 == 10.5 and (20 + 21)/2 == 20.5",
+     "opts": [
+      [
+       "At 10.5 and 20.5",
+       null
+      ],
+      [
+       "At 11.5 and 19.5",
+       "STA-DATA8-HIS-LIMITS"
+      ],
+      [
+       "At 11 and 20",
+       "STA-DATA8-HIS-LIMITS"
+      ],
+      [
+       "At 15.5 and 25.5",
+       "STA-DATA8-HIS-MARKS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "How is a histogram different from a bar graph?",
+     "hint": "Think of the X-axis and of the gaps.",
+     "opts": [
+      [
+       "Its widths show how many observations there are",
+       "STA-DATA8-HIS-SIDES"
+      ],
+      [
+       "Its rectangles may stand in any order we like",
+       "STA-DATA8-HIS-ASBAR"
+      ],
+      [
+       "Its rectangles touch and stand on class intervals",
+       null
+      ],
+      [
+       "Its rectangles must have equal gaps between them",
+       "STA-DATA8-HIS-ASBAR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Marks are given by class marks: 150, 160, 170 and 180. In the histogram, on which part of the X-axis does the rectangle for 160 stand?",
+     "hint": "The class mark is the middle of the base.",
+     "check": "160 - 10/2 == 155 and 160 + 10/2 == 165",
+     "opts": [
+      [
+       "From 150 to 160",
+       "STA-DATA8-HIS-MARKS"
+      ],
+      [
+       "From 150 to 170",
+       "STA-DATA8-HIS-MARKS"
+      ],
+      [
+       "From 155 to 165",
+       null
+      ],
+      [
+       "From 160 to 170",
+       "STA-DATA8-HIS-MARKS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A histogram shows how many hours students watch TV. The heights are 3 cm for 1-2 hours, 5 cm for 2-3, 8 cm for 3-4, 6 cm for 4-5, 4 cm for 5-6 and 2 cm for 6-7. On the Y-axis 1 cm stands for 5 students. How many students watch for 4 hours or more?",
+     "hint": "Which rectangle begins at 4?",
+     "check": "(6 + 4 + 2)*5 == 60",
+     "opts": [
+      [
+       "60",
+       null
+      ],
+      [
+       "12",
+       "STA-DATA8-HIS-READ"
+      ],
+      [
+       "30",
+       "STA-DATA8-HIS-READ"
+      ],
+      [
+       "100",
+       "STA-DATA8-HIS-READ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Mani has drawn a histogram for the classes 0-10, 10-20, 20-30 and 30-40. He wants to draw it again with the tallest rectangle first and the shortest last. Is this right?",
+     "hint": "What is written on the X-axis?",
+     "opts": [
+      [
+       "Yes, if he leaves a gap between the rectangles",
+       "STA-DATA8-HIS-ASBAR"
+      ],
+      [
+       "Yes, if the widths are changed to show the frequencies",
+       "STA-DATA8-HIS-SIDES"
+      ],
+      [
+       "Yes, as the order does not matter in any graph with bars",
+       "STA-DATA8-HIS-ASBAR"
+      ],
+      [
+       "No, as the classes must stay in order on the X-axis",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In a histogram with equal class lengths, the frequencies marked by the heights are 4, 9, 12 and 5. What does their sum, 30, show?",
+     "hint": "What does each height count?",
+     "opts": [
+      [
+       "Where the last class ends on the X-axis",
+       "STA-DATA8-HIS-SIDES"
+      ],
+      [
+       "How long all the classes are together",
+       "STA-DATA8-HIS-SIDES"
+      ],
+      [
+       "How many observations there are in all",
+       null
+      ],
+      [
+       "What the class marks add up to",
+       "STA-DATA8-HIS-SIDES"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Sita draws rectangles for the inclusive classes 5-9, 10-14 and 15-19. She lets them stand from 5 to 9, from 10 to 14 and from 15 to 19, and gets gaps. How should she correct the bases?",
+     "hint": "Where is the boundary between 9 and 10?",
+     "check": "(9 + 10)/2 == 9.5 and (14 + 15)/2 == 14.5 and (4 + 5)/2 == 4.5 and (19 + 20)/2 == 19.5",
+     "opts": [
+      [
+       "Draw them from 4.5 to 9.5, 9.5 to 14.5 and 14.5 to 19.5",
+       null
+      ],
+      [
+       "Draw them from 5.5 to 8.5, 10.5 to 13.5 and 15.5 to 18.5",
+       "STA-DATA8-HIS-LIMITS"
+      ],
+      [
+       "Draw them from 7 to 12, 12 to 17 and 17 to 22",
+       "STA-DATA8-HIS-MARKS"
+      ],
+      [
+       "Leave them so, as gaps may be left in a histogram",
+       "STA-DATA8-HIS-ASBAR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A table gives the class marks 12, 20, 28 and 36. The class with mark 36 has frequency 14. On the Y-axis 1 cm stands for 4. Which rectangle is right for this class?",
+     "hint": "Find the base and the height one after the other.",
+     "check": "36 - 8/2 == 32 and 36 + 8/2 == 40 and 14/4 == 3.5",
+     "opts": [
+      [
+       "Base from 28 to 36, height 3.5 cm",
+       "STA-DATA8-HIS-MARKS"
+      ],
+      [
+       "Base from 36 to 44, height 3.5 cm",
+       "STA-DATA8-HIS-MARKS"
+      ],
+      [
+       "Base from 32 to 40, height 3.5 cm",
+       null
+      ],
+      [
+       "Base from 32 to 40, height 14 cm",
+       "STA-DATA8-HIS-READ"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A histogram has rectangles 4 cm, 6 cm and 5 cm high on the classes 0-10, 10-20 and 20-30. On the Y-axis 1 cm stands for 3 people. Who is right about the number of people?",
+     "hint": "What does 1 cm of height mean?",
+     "check": "(4 + 6 + 5)*3 == 45",
+     "opts": [
+      [
+       "Rani: 33, as the 4 cm of the first class are not counted",
+       "STA-DATA8-HIS-READ"
+      ],
+      [
+       "Gopi: 30, as the X-axis ends at 30",
+       "STA-DATA8-HIS-SIDES"
+      ],
+      [
+       "Ravi: 15, as the heights are 4, 6 and 5",
+       "STA-DATA8-HIS-READ"
+      ],
+      [
+       "Sita: 45, as each cm of height stands for 3 people",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

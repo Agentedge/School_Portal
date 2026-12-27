@@ -217,148 +217,148 @@ Languages wait. Topic codes and names are the ones in the database. Each block b
 
 | Chapter | Block | Topics | Status |
 |---|---|---|---|
-| 1 Rational Numbers | A | 1.1, 1.2, 1.3, 1.4 | to do |
-| 1 Rational Numbers | B | 1.5, 1.6, 1.7, 1.8 | to do |
-| 1 Rational Numbers | C | 1.9, 1.10, 1.11, 1.12 | to do |
-| 2 Linear Equations in One Variable | A | 2.1, 2.2, 2.3, 2.4 | to do |
-| 2 Linear Equations in One Variable | B | 2.5, 2.6, 2.7 | to do |
-| 3 Construction of Quadrilaterals | A | 3.1, 3.2, 3.3, 3.4 | to do |
-| 3 Construction of Quadrilaterals | B | 3.5, 3.6, 3.7 | to do |
-| 4 Exponents and Powers | A | 4.1, 4.2, 4.3, 4.4 | to do |
-| 5 Comparing Quantities using Proportion | A | 5.1, 5.2, 5.3, 5.4 | to do |
-| 5 Comparing Quantities using Proportion | B | 5.5, 5.6, 5.7, 5.8 | to do |
-| 5 Comparing Quantities using Proportion | C | 5.9, 5.10, 5.11 | to do |
-| 6 Square Roots and Cube Roots | A | 6.1, 6.2, 6.3, 6.4 | to do |
-| 6 Square Roots and Cube Roots | B | 6.5, 6.6, 6.7, 6.8 | to do |
-| 6 Square Roots and Cube Roots | C | 6.9, 6.10, 6.11, 6.12 | to do |
-| 7 Frequency Distribution Tables and Graphs | A | 7.1, 7.2, 7.3, 7.4 | to do |
-| 7 Frequency Distribution Tables and Graphs | B | 7.5, 7.6, 7.7 | to do |
-| 7 Frequency Distribution Tables and Graphs | C | 7.8, 7.9, 7.10 | to do |
-| 7 Frequency Distribution Tables and Graphs | D | 7.11, 7.12, 7.13 | to do |
-| 8 Exploring Geometrical Figures | A | 8.1, 8.2, 8.3, 8.4 | to do |
-| 8 Exploring Geometrical Figures | B | 8.5, 8.6, 8.7, 8.8 | to do |
-| 9 Area of Plane Figures | A | 9.1, 9.2, 9.3, 9.4, 9.5 | to do |
-| 9 Area of Plane Figures | B | 9.6, 9.7, 9.8, 9.9 | to do |
-| 10 Direct and Inverse Proportions | A | 10.1, 10.2, 10.3 | to do |
-| 11 Algebraic Expressions | A | 11.1, 11.2, 11.3, 11.4, 11.5 | to do |
-| 11 Algebraic Expressions | B | 11.6, 11.7, 11.8, 11.9 | to do |
-| 12 Factorisation | A | 12.1, 12.2, 12.3, 12.4, 12.5 | to do |
-| 12 Factorisation | B | 12.6, 12.7, 12.8, 12.9, 12.10 | to do |
-| 13 Visualising 3-D in 2-D | A | 13.1, 13.2, 13.3, 13.4 | to do |
-| 13 Visualising 3-D in 2-D | B | 13.5, 13.6, 13.7 | to do |
-| 14 Surface Areas and Volume (Cube and Cuboid) | A | 14.1, 14.2, 14.3, 14.4, 14.5 | to do |
-| 15 Playing with Numbers | A | 15.1, 15.2, 15.3, 15.4, 15.5 | to do |
-| 15 Playing with Numbers | B | 15.6, 15.7, 15.8, 15.9 | to do |
+| 1 Rational Numbers | A | 1.1, 1.2, 1.3, 1.4 | drafted (48) |
+| 1 Rational Numbers | B | 1.5, 1.6, 1.7, 1.8 | drafted (48) |
+| 1 Rational Numbers | C | 1.9, 1.10, 1.11, 1.12 | drafted (48) |
+| 2 Linear Equations in One Variable | A | 2.1, 2.2, 2.3, 2.4 | drafted (48) |
+| 2 Linear Equations in One Variable | B | 2.5, 2.6, 2.7 | drafted (36) |
+| 3 Construction of Quadrilaterals | A | 3.1, 3.2, 3.3, 3.4 | drafted (48) |
+| 3 Construction of Quadrilaterals | B | 3.5, 3.6, 3.7 | drafted (36) |
+| 4 Exponents and Powers | A | 4.1, 4.2, 4.3, 4.4 | drafted (48) |
+| 5 Comparing Quantities using Proportion | A | 5.1, 5.2, 5.3, 5.4 | drafted (48) |
+| 5 Comparing Quantities using Proportion | B | 5.5, 5.6, 5.7, 5.8 | drafted (48) |
+| 5 Comparing Quantities using Proportion | C | 5.9, 5.10, 5.11 | drafted (36) |
+| 6 Square Roots and Cube Roots | A | 6.1, 6.2, 6.3, 6.4 | drafted (48) |
+| 6 Square Roots and Cube Roots | B | 6.5, 6.6, 6.7, 6.8 | drafted (48) |
+| 6 Square Roots and Cube Roots | C | 6.9, 6.10, 6.11, 6.12 | drafted (48) |
+| 7 Frequency Distribution Tables and Graphs | A | 7.1, 7.2, 7.3, 7.4 | drafted (48) |
+| 7 Frequency Distribution Tables and Graphs | B | 7.5, 7.6, 7.7 | drafted (36) |
+| 7 Frequency Distribution Tables and Graphs | C | 7.8, 7.9, 7.10 | drafted (36) |
+| 7 Frequency Distribution Tables and Graphs | D | 7.11, 7.12, 7.13 | drafted (36) |
+| 8 Exploring Geometrical Figures | A | 8.1, 8.2, 8.3, 8.4 | drafted (48) |
+| 8 Exploring Geometrical Figures | B | 8.5, 8.6, 8.7, 8.8 | drafted (48) |
+| 9 Area of Plane Figures | A | 9.1, 9.2, 9.3, 9.4, 9.5 | drafted (60) |
+| 9 Area of Plane Figures | B | 9.6, 9.7, 9.8, 9.9 | drafted (48) |
+| 10 Direct and Inverse Proportions | A | 10.1, 10.2, 10.3 | drafted (36) |
+| 11 Algebraic Expressions | A | 11.1, 11.2, 11.3, 11.4, 11.5 | drafted (60) |
+| 11 Algebraic Expressions | B | 11.6, 11.7, 11.8, 11.9 | drafted (48) |
+| 12 Factorisation | A | 12.1, 12.2, 12.3, 12.4, 12.5 | drafted (60) |
+| 12 Factorisation | B | 12.6, 12.7, 12.8, 12.9, 12.10 | drafted (60) |
+| 13 Visualising 3-D in 2-D | A | 13.1, 13.2, 13.3, 13.4 | drafted (48) |
+| 13 Visualising 3-D in 2-D | B | 13.5, 13.6, 13.7 | drafted (36) |
+| 14 Surface Areas and Volume (Cube and Cuboid) | A | 14.1, 14.2, 14.3, 14.4, 14.5 | drafted (60) |
+| 15 Playing with Numbers | A | 15.1, 15.2, 15.3, 15.4, 15.5 | drafted (60) |
+| 15 Playing with Numbers | B | 15.6, 15.7, 15.8, 15.9 | drafted (48) |
 
 ### Class 8 Physical Science
 
 | Chapter | Block | Topics | Status |
 |---|---|---|---|
-| 1 Force | A | 1.1, 1.2, 1.3, 1.4 | to do |
-| 1 Force | B | 1.5, 1.6, 1.7, 1.8 | to do |
-| 2 Friction | A | 2.1, 2.2, 2.3 | to do |
-| 2 Friction | B | 2.4, 2.5, 2.6 | to do |
-| 3 Synthetic fibres and plastics | A | 3.1, 3.2, 3.3, 3.4 | to do |
-| 3 Synthetic fibres and plastics | B | 3.5, 3.6, 3.7, 3.8 | to do |
-| 4 Metals and non-metals | A | 4.1, 4.2, 4.3 | to do |
-| 4 Metals and non-metals | B | 4.4, 4.5, 4.6 | to do |
-| 5 Sound | A | 5.1, 5.2, 5.3, 5.4, 5.5 | to do |
-| 5 Sound | B | 5.6, 5.7, 5.8, 5.9 | to do |
-| 6 Reflection of light by plane surfaces | A | 6.1, 6.2, 6.3, 6.4, 6.5 | to do |
-| 7 Coal and petroleum | A | 7.1, 7.2, 7.3, 7.4 | to do |
-| 7 Coal and petroleum | B | 7.5, 7.6, 7.7 | to do |
-| 8 Combustion, fuels and flame | A | 8.1, 8.2, 8.3 | to do |
-| 8 Combustion, fuels and flame | B | 8.4, 8.5, 8.6 | to do |
-| 9 Electrical conductivity of liquids | A | 9.1, 9.2, 9.3, 9.4 | to do |
-| 9 Electrical conductivity of liquids | B | 9.5, 9.6, 9.7 | to do |
-| 10 Some natural phenomena | A | 10.1, 10.2, 10.3, 10.4, 10.5 | to do |
-| 10 Some natural phenomena | B | 10.6, 10.7, 10.8, 10.9 | to do |
-| 11 Stars and solar system | A | 11.1, 11.2, 11.3, 11.4, 11.5 | to do |
-| 11 Stars and solar system | B | 11.6, 11.7, 11.8, 11.9, 11.10 | to do |
-| 12 Graphs of motion | A | 12.1, 12.2, 12.3, 12.4, 12.5 | to do |
+| 1 Force | A | 1.1, 1.2, 1.3, 1.4 | drafted (48) |
+| 1 Force | B | 1.5, 1.6, 1.7, 1.8 | drafted (48) |
+| 2 Friction | A | 2.1, 2.2, 2.3 | drafted (36) |
+| 2 Friction | B | 2.4, 2.5, 2.6 | drafted (36) |
+| 3 Synthetic fibres and plastics | A | 3.1, 3.2, 3.3, 3.4 | drafted (48) |
+| 3 Synthetic fibres and plastics | B | 3.5, 3.6, 3.7, 3.8 | drafted (48) |
+| 4 Metals and non-metals | A | 4.1, 4.2, 4.3 | drafted (36) |
+| 4 Metals and non-metals | B | 4.4, 4.5, 4.6 | drafted (36) |
+| 5 Sound | A | 5.1, 5.2, 5.3, 5.4, 5.5 | drafted (60) |
+| 5 Sound | B | 5.6, 5.7, 5.8, 5.9 | drafted (48) |
+| 6 Reflection of light by plane surfaces | A | 6.1, 6.2, 6.3, 6.4, 6.5 | drafted (60) |
+| 7 Coal and petroleum | A | 7.1, 7.2, 7.3, 7.4 | drafted (48) |
+| 7 Coal and petroleum | B | 7.5, 7.6, 7.7 | drafted (36) |
+| 8 Combustion, fuels and flame | A | 8.1, 8.2, 8.3 | drafted (36) |
+| 8 Combustion, fuels and flame | B | 8.4, 8.5, 8.6 | drafted (36) |
+| 9 Electrical conductivity of liquids | A | 9.1, 9.2, 9.3, 9.4 | drafted (48) |
+| 9 Electrical conductivity of liquids | B | 9.5, 9.6, 9.7 | drafted (36) |
+| 10 Some natural phenomena | A | 10.1, 10.2, 10.3, 10.4, 10.5 | drafted (60) |
+| 10 Some natural phenomena | B | 10.6, 10.7, 10.8, 10.9 | drafted (48) |
+| 11 Stars and solar system | A | 11.1, 11.2, 11.3, 11.4, 11.5 | drafted (60) |
+| 11 Stars and solar system | B | 11.6, 11.7, 11.8, 11.9, 11.10 | drafted (60) |
+| 12 Graphs of motion | A | 12.1, 12.2, 12.3, 12.4, 12.5 | drafted (60) |
 
 ### Class 8 Biological Science
 
 | Chapter | Block | Topics | Status |
 |---|---|---|---|
-| 1 What is Science? | A | 1.1, 1.2, 1.3, 1.4 | to do |
-| 1 What is Science? | B | 1.5, 1.6, 1.7, 1.8 | to do |
-| 2 Cell - The Basic Unit of Life | A | 2.1, 2.2, 2.3, 2.4 | to do |
-| 2 Cell - The Basic Unit of Life | B | 2.5, 2.6, 2.7 | to do |
-| 3 The World of Microorganisms Part 1 & 2 | A | 3.1, 3.2, 3.3, 3.4, 3.5 | to do |
-| 3 The World of Microorganisms Part 1 & 2 | B | 3.6, 3.7, 3.8, 3.9, 3.10 | to do |
-| 4 Reproduction in Animals | A | 4.1, 4.2, 4.3, 4.4 | to do |
-| 4 Reproduction in Animals | B | 4.5, 4.6, 4.7, 4.8 | to do |
-| 5 The Age of Adolescence | A | 5.1, 5.2, 5.3, 5.4 | to do |
-| 5 The Age of Adolescence | B | 5.5, 5.6, 5.7, 5.8 | to do |
-| 5 The Age of Adolescence | C | 5.9, 5.10, 5.11 | to do |
-| 6 Biodiversity - Conservation | A | 6.1, 6.2, 6.3, 6.4, 6.5 | to do |
-| 6 Biodiversity - Conservation | B | 6.6, 6.7, 6.8, 6.9 | to do |
-| 7 Different Ecosystems | A | 7.1, 7.2, 7.3, 7.4 | to do |
-| 7 Different Ecosystems | B | 7.5, 7.6, 7.7, 7.8 | to do |
-| 8 Production of Food from Plants | A | 8.1, 8.2, 8.3, 8.4, 8.5 | to do |
-| 8 Production of Food from Plants | B | 8.6, 8.7, 8.8, 8.9 | to do |
-| 9 Production of Food from Animals | A | 9.1, 9.2, 9.3, 9.4 | to do |
-| 9 Production of Food from Animals | B | 9.5, 9.6, 9.7 | to do |
-| 10 Not for Breathing Not for Drinking | A | 10.1, 10.2, 10.3, 10.4, 10.5 | to do |
-| 10 Not for Breathing Not for Drinking | B | 10.6, 10.7, 10.8, 10.9 | to do |
-| 11 Why do we fall ill? | A | 11.1, 11.2, 11.3, 11.4, 11.5 | to do |
-| 11 Why do we fall ill? | B | 11.6, 11.7, 11.8, 11.9, 11.10 | to do |
+| 1 What is Science? | A | 1.1, 1.2, 1.3, 1.4 | drafted (48) |
+| 1 What is Science? | B | 1.5, 1.6, 1.7, 1.8 | drafted (48) |
+| 2 Cell - The Basic Unit of Life | A | 2.1, 2.2, 2.3, 2.4 | drafted (48) |
+| 2 Cell - The Basic Unit of Life | B | 2.5, 2.6, 2.7 | drafted (36) |
+| 3 The World of Microorganisms Part 1 & 2 | A | 3.1, 3.2, 3.3, 3.4, 3.5 | drafted (60) |
+| 3 The World of Microorganisms Part 1 & 2 | B | 3.6, 3.7, 3.8, 3.9, 3.10 | drafted (60) |
+| 4 Reproduction in Animals | A | 4.1, 4.2, 4.3, 4.4 | drafted (48) |
+| 4 Reproduction in Animals | B | 4.5, 4.6, 4.7, 4.8 | drafted (48) |
+| 5 The Age of Adolescence | A | 5.1, 5.2, 5.3, 5.4 | drafted (48) |
+| 5 The Age of Adolescence | B | 5.5, 5.6, 5.7, 5.8 | drafted (48) |
+| 5 The Age of Adolescence | C | 5.9, 5.10, 5.11 | drafted (36) |
+| 6 Biodiversity - Conservation | A | 6.1, 6.2, 6.3, 6.4, 6.5 | drafted (60) |
+| 6 Biodiversity - Conservation | B | 6.6, 6.7, 6.8, 6.9 | drafted (48) |
+| 7 Different Ecosystems | A | 7.1, 7.2, 7.3, 7.4 | drafted (48) |
+| 7 Different Ecosystems | B | 7.5, 7.6, 7.7, 7.8 | drafted (48) |
+| 8 Production of Food from Plants | A | 8.1, 8.2, 8.3, 8.4, 8.5 | drafted (60) |
+| 8 Production of Food from Plants | B | 8.6, 8.7, 8.8, 8.9 | drafted (48) |
+| 9 Production of Food from Animals | A | 9.1, 9.2, 9.3, 9.4 | drafted (48) |
+| 9 Production of Food from Animals | B | 9.5, 9.6, 9.7 | drafted (36) |
+| 10 Not for Breathing Not for Drinking | A | 10.1, 10.2, 10.3, 10.4, 10.5 | drafted (60) |
+| 10 Not for Breathing Not for Drinking | B | 10.6, 10.7, 10.8, 10.9 | drafted (48) |
+| 11 Why do we fall ill? | A | 11.1, 11.2, 11.3, 11.4, 11.5 | drafted (60) |
+| 11 Why do we fall ill? | B | 11.6, 11.7, 11.8, 11.9, 11.10 | drafted (60) |
 
 ### Class 8 Social Studies
 
 | Chapter | Block | Topics | Status |
 |---|---|---|---|
-| 1 Reading and Analysis of Maps | A | 1.1, 1.2, 1.3, 1.4, 1.5 | to do |
-| 1 Reading and Analysis of Maps | B | 1.6, 1.7, 1.8, 1.9 | to do |
-| 2 Energy from the Sun | A | 2.1, 2.2, 2.3, 2.4 | to do |
-| 2 Energy from the Sun | B | 2.5, 2.6, 2.7, 2.8 | to do |
-| 2 Energy from the Sun | C | 2.9, 2.10, 2.11 | to do |
-| 3 Earth Movements and Seasons | A | 3.1, 3.2, 3.3, 3.4, 3.5 | to do |
-| 4 The Polar Regions | A | 4.1, 4.2, 4.3, 4.4 | to do |
-| 4 The Polar Regions | B | 4.5, 4.6, 4.7 | to do |
-| 5 Forests: Uses and Protection | A | 5.1, 5.2, 5.3, 5.4 | to do |
-| 5 Forests: Uses and Protection | B | 5.5, 5.6, 5.7, 5.8 | to do |
-| 6 Minerals and Mining | A | 6.1, 6.2, 6.3, 6.4, 6.5 | to do |
-| 6 Minerals and Mining | B | 6.6, 6.7, 6.8, 6.9 | to do |
-| 7 Money and Banking | A | 7.1, 7.2, 7.3, 7.4 | to do |
-| 7 Money and Banking | B | 7.5, 7.6, 7.7, 7.8 | to do |
-| 7 Money and Banking | C | 7.9, 7.10, 7.11 | to do |
-| 8 Impact of Technology on Livelihoods | A | 8.1, 8.2, 8.3, 8.4 | to do |
-| 8 Impact of Technology on Livelihoods | B | 8.5, 8.6, 8.7 | to do |
-| 9 Public Health and the Government | A | 9.1, 9.2, 9.3, 9.4 | to do |
-| 9 Public Health and the Government | B | 9.5, 9.6, 9.7 | to do |
-| 10 Landlords and Tenants under the British and the Nizam | A | 10.1, 10.2, 10.3, 10.4 | to do |
-| 10 Landlords and Tenants under the British and the Nizam | B | 10.5, 10.6, 10.7, 10.8 | to do |
-| 11 National Movement - The Early Phase 1885-1919 / National Movement - The Last Phase 1919-1947 | A | 11.1, 11.2, 11.3, 11.4 | to do |
-| 11 National Movement - The Early Phase 1885-1919 / National Movement - The Last Phase 1919-1947 | B | 11.5, 11.6, 11.7 | to do |
-| 11 National Movement - The Early Phase 1885-1919 / National Movement - The Last Phase 1919-1947 | C | 11.8, 11.9, 11.10 | to do |
-| 11 National Movement - The Early Phase 1885-1919 / National Movement - The Last Phase 1919-1947 | D | 11.11, 11.12, 11.13 | to do |
-| 12 Freedom Movement in Hyderabad State | A | 12.1, 12.2, 12.3, 12.4, 12.5 | to do |
-| 12 Freedom Movement in Hyderabad State | B | 12.6, 12.7, 12.8, 12.9, 12.10 | to do |
-| 13 The Indian Constitution | A | 13.1, 13.2, 13.3 | to do |
-| 13 The Indian Constitution | B | 13.4, 13.5, 13.6 | to do |
-| 14 Parliament and Central Government | A | 14.1, 14.2, 14.3, 14.4 | to do |
-| 14 Parliament and Central Government | B | 14.5, 14.6, 14.7 | to do |
-| 15 Law and Justice - A Case Study | A | 15.1, 15.2, 15.3, 15.4 | to do |
-| 15 Law and Justice - A Case Study | B | 15.5, 15.6, 15.7, 15.8 | to do |
-| 16 Abolition of Zamindari System | A | 16.1, 16.2, 16.3, 16.4, 16.5 | to do |
-| 17 Understanding Poverty | A | 17.1, 17.2, 17.3, 17.4 | to do |
-| 17 Understanding Poverty | B | 17.5, 17.6, 17.7 | to do |
-| 18 Rights Approach to Development | A | 18.1, 18.2, 18.3 | to do |
-| 18 Rights Approach to Development | B | 18.4, 18.5, 18.6 | to do |
-| 19 Social and Religious Reform Movements | A | 19.1, 19.2, 19.3, 19.4 | to do |
-| 19 Social and Religious Reform Movements | B | 19.5, 19.6, 19.7, 19.8 | to do |
-| 19 Social and Religious Reform Movements | C | 19.9, 19.10, 19.11 | to do |
-| 20 Understanding Secularism | A | 20.1, 20.2, 20.3 | to do |
-| 21 Performing Arts and Artistes in Modern Times | A | 21.1, 21.2, 21.3, 21.4 | to do |
-| 21 Performing Arts and Artistes in Modern Times | B | 21.5, 21.6, 21.7 | to do |
-| 22 Film and Print Media | A | 22.1, 22.2, 22.3, 22.4 | to do |
-| 22 Film and Print Media | B | 22.5, 22.6, 22.7 | to do |
-| 23 Sports: Nationalism and Commerce | A | 23.1, 23.2, 23.3 | to do |
-| 23 Sports: Nationalism and Commerce | B | 23.4, 23.5, 23.6 | to do |
-| 24 Disaster Management | A | 24.1, 24.2, 24.3 | to do |
-| 24 Disaster Management | B | 24.4, 24.5, 24.6 | to do |
+| 1 Reading and Analysis of Maps | A | 1.1, 1.2, 1.3, 1.4, 1.5 | drafted (60) |
+| 1 Reading and Analysis of Maps | B | 1.6, 1.7, 1.8, 1.9 | drafted (48) |
+| 2 Energy from the Sun | A | 2.1, 2.2, 2.3, 2.4 | drafted (48) |
+| 2 Energy from the Sun | B | 2.5, 2.6, 2.7, 2.8 | drafted (48) |
+| 2 Energy from the Sun | C | 2.9, 2.10, 2.11 | drafted (36) |
+| 3 Earth Movements and Seasons | A | 3.1, 3.2, 3.3, 3.4, 3.5 | drafted (60) |
+| 4 The Polar Regions | A | 4.1, 4.2, 4.3, 4.4 | drafted (48) |
+| 4 The Polar Regions | B | 4.5, 4.6, 4.7 | drafted (36) |
+| 5 Forests: Uses and Protection | A | 5.1, 5.2, 5.3, 5.4 | drafted (48) |
+| 5 Forests: Uses and Protection | B | 5.5, 5.6, 5.7, 5.8 | drafted (48) |
+| 6 Minerals and Mining | A | 6.1, 6.2, 6.3, 6.4, 6.5 | drafted (60) |
+| 6 Minerals and Mining | B | 6.6, 6.7, 6.8, 6.9 | drafted (48) |
+| 7 Money and Banking | A | 7.1, 7.2, 7.3, 7.4 | drafted (48) |
+| 7 Money and Banking | B | 7.5, 7.6, 7.7, 7.8 | drafted (48) |
+| 7 Money and Banking | C | 7.9, 7.10, 7.11 | drafted (36) |
+| 8 Impact of Technology on Livelihoods | A | 8.1, 8.2, 8.3, 8.4 | drafted (48) |
+| 8 Impact of Technology on Livelihoods | B | 8.5, 8.6, 8.7 | drafted (36) |
+| 9 Public Health and the Government | A | 9.1, 9.2, 9.3, 9.4 | drafted (48) |
+| 9 Public Health and the Government | B | 9.5, 9.6, 9.7 | drafted (36) |
+| 10 Landlords and Tenants under the British and the Nizam | A | 10.1, 10.2, 10.3, 10.4 | drafted (48) |
+| 10 Landlords and Tenants under the British and the Nizam | B | 10.5, 10.6, 10.7, 10.8 | drafted (48) |
+| 11 National Movement - The Early Phase 1885-1919 / National Movement - The Last Phase 1919-1947 | A | 11.1, 11.2, 11.3, 11.4 | drafted (48) |
+| 11 National Movement - The Early Phase 1885-1919 / National Movement - The Last Phase 1919-1947 | B | 11.5, 11.6, 11.7 | drafted (36) |
+| 11 National Movement - The Early Phase 1885-1919 / National Movement - The Last Phase 1919-1947 | C | 11.8, 11.9, 11.10 | drafted (36) |
+| 11 National Movement - The Early Phase 1885-1919 / National Movement - The Last Phase 1919-1947 | D | 11.11, 11.12, 11.13 | drafted (36) |
+| 12 Freedom Movement in Hyderabad State | A | 12.1, 12.2, 12.3, 12.4, 12.5 | drafted (60) |
+| 12 Freedom Movement in Hyderabad State | B | 12.6, 12.7, 12.8, 12.9, 12.10 | drafted (60) |
+| 13 The Indian Constitution | A | 13.1, 13.2, 13.3 | drafted (36) |
+| 13 The Indian Constitution | B | 13.4, 13.5, 13.6 | drafted (36) |
+| 14 Parliament and Central Government | A | 14.1, 14.2, 14.3, 14.4 | drafted (48) |
+| 14 Parliament and Central Government | B | 14.5, 14.6, 14.7 | drafted (36) |
+| 15 Law and Justice - A Case Study | A | 15.1, 15.2, 15.3, 15.4 | drafted (48) |
+| 15 Law and Justice - A Case Study | B | 15.5, 15.6, 15.7, 15.8 | drafted (48) |
+| 16 Abolition of Zamindari System | A | 16.1, 16.2, 16.3, 16.4, 16.5 | drafted (60) |
+| 17 Understanding Poverty | A | 17.1, 17.2, 17.3, 17.4 | drafted (48) |
+| 17 Understanding Poverty | B | 17.5, 17.6, 17.7 | drafted (36) |
+| 18 Rights Approach to Development | A | 18.1, 18.2, 18.3 | drafted (36) |
+| 18 Rights Approach to Development | B | 18.4, 18.5, 18.6 | drafted (36) |
+| 19 Social and Religious Reform Movements | A | 19.1, 19.2, 19.3, 19.4 | drafted (48) |
+| 19 Social and Religious Reform Movements | B | 19.5, 19.6, 19.7, 19.8 | drafted (48) |
+| 19 Social and Religious Reform Movements | C | 19.9, 19.10, 19.11 | drafted (36) |
+| 20 Understanding Secularism | A | 20.1, 20.2, 20.3 | drafted (36) |
+| 21 Performing Arts and Artistes in Modern Times | A | 21.1, 21.2, 21.3, 21.4 | drafted (48) |
+| 21 Performing Arts and Artistes in Modern Times | B | 21.5, 21.6, 21.7 | drafted (36) |
+| 22 Film and Print Media | A | 22.1, 22.2, 22.3, 22.4 | drafted (48) |
+| 22 Film and Print Media | B | 22.5, 22.6, 22.7 | drafted (36) |
+| 23 Sports: Nationalism and Commerce | A | 23.1, 23.2, 23.3 | drafted (36) |
+| 23 Sports: Nationalism and Commerce | B | 23.4, 23.5, 23.6 | drafted (36) |
+| 24 Disaster Management | A | 24.1, 24.2, 24.3 | drafted (36) |
+| 24 Disaster Management | B | 24.4, 24.5, 24.6 | drafted (36) |
 
 ### Class 9 Mathematics
 
@@ -788,6 +788,10 @@ Languages wait. Topic codes and names are the ones in the database. Each block b
 | 10 Natural resources | rest | the four R's (from p. 227), key words, what we have learnt, improve your learning | blocked: the reading tool returns only the first 500,000 characters of the textbook file, and those stop on p. 227 in the middle of the four R's; the rest of the chapter and all its exercises cannot be read, and no other copy of the Class 10 book was found on the SCERT site. A person must supply those pages (as a PDF or text file in the repo) or say which other copy to use |
 
 ## Run log (newest first; one line per run: date, block, questions, anything a person must look at)
+- 2026-12-27: Class 8 Social Studies, all chapters, 2208 questions, 12 a topic, with mistake links. Blind solve and blind tagging by separate agents; every rewritten question went round again. Doubts for teachers are in TEACHER_NOTES.md.
+- 2026-12-27: Class 8 Biological Science, all chapters, 1152 questions, 12 a topic, with mistake links. Blind solve and blind tagging by separate agents; every rewritten question went round again. Doubts for teachers are in TEACHER_NOTES.md.
+- 2026-12-27: Class 8 Physical Science, all chapters, 1032 questions, 12 a topic, with mistake links. Blind solve and blind tagging by separate agents; every rewritten question went round again. Doubts for teachers are in TEACHER_NOTES.md.
+- 2026-12-27: Class 8 Mathematics, all chapters, 1512 questions, 12 a topic, with mistake links. Blind solve and blind tagging by separate agents; every rewritten question went round again. Doubts for teachers are in TEACHER_NOTES.md.
 - 2026-12-27: Class 7 Social Studies complete: 37 blocks, 133 topics, 1,596 questions. Blind solve agreed 1,595 of 1,596 (the last, 19.2 q2, is as the book says). Tag check: 14 of 4,788 wrong options differed, all settled; 12 rewritten questions went round again; three small changes after that (2.8 q7, 12.6 q11, 20.4 q5) were read by the writer only. Mistake map: 215 links.
 - 2026-12-27: Class 7 General Science complete: 25 blocks, 99 topics, 1,188 questions. Blind solve agreed 1,188 of 1,188. Tag check: 20 of 3,564 wrong options differed, all settled; rewritten questions went round again and agreed. Mistake map: 230 links.
 - 2026-12-27: Class 7 Mathematics complete: 25 blocks, 94 topics, 1,128 questions. Blind solve agreed 1,128 of 1,128. Tag check: 37 of 3,384 wrong options differed, all settled; rewritten questions went round again and agreed. Mistake map: 250 links.

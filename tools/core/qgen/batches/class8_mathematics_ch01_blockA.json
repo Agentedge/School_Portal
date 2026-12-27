@@ -1,0 +1,1338 @@
+{
+ "class": 8,
+ "subject": "Mathematics",
+ "chapter_no": 1,
+ "chapter_name": "Rational Numbers",
+ "source": "SCERT Telangana, Mathematics Class VIII, English medium, 2025-26 edition, Chapter 1 Rational Numbers, pp. 1-16 (sections 1.0 to 1.2.3 with their Do This tables), Example 1 on p. 20 and Exercises 1.1 and 1.3 (pp. 22-23 and 35)",
+ "block": "A - the four operations, closure, commutative and associative properties",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "1.1",
+   "seq": 1,
+   "facts_from": "pp. 3-5, 23 and 35",
+   "name": "Operations on rational numbers",
+   "mistakes": [
+    {
+     "code": "NUM-RAT8-OPS-ACROSS",
+     "short": "STEP",
+     "text": "Adds or subtracts the tops together and the bottoms together, instead of using a common denominator for a sum (or multiplying for a product)"
+    },
+    {
+     "code": "NUM-RAT8-OPS-SIGN",
+     "short": "SE",
+     "text": "Loses a sign: drops a minus sign, takes a minus as a plus, or takes minus a negative number as minus a positive one"
+    },
+    {
+     "code": "NUM-RAT8-OPS-NOFLIP",
+     "short": "STEP",
+     "text": "When dividing, multiplies by the second number as it stands, instead of by its reciprocal"
+    },
+    {
+     "code": "NUM-RAT8-OPS-FLIP",
+     "short": "STEP",
+     "text": "Turns the wrong number upside down: flips the first number or both numbers in a division, or flips a number in a product or a sum, instead of flipping only the divisor"
+    },
+    {
+     "code": "NUM-RAT8-OPS-NUMONLY",
+     "short": "CE",
+     "text": "Writes the common denominator but leaves the numerators unchanged, so that 1/2 + 1/5 becomes 2/10"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find 2/3 × (-5/7).",
+     "hint": "Multiply top by top and bottom by bottom, and look at the signs.",
+     "check": "2*(-5) == -10 and 3*7 == 21",
+     "opts": [
+      [
+       "-10/21",
+       null
+      ],
+      [
+       "10/21",
+       "NUM-RAT8-OPS-SIGN"
+      ],
+      [
+       "-14/15",
+       "NUM-RAT8-OPS-FLIP"
+      ],
+      [
+       "-3/10",
+       "NUM-RAT8-OPS-ACROSS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find 5/9 ÷ 3/4.",
+     "hint": "Which of the two numbers has to be changed into its reciprocal?",
+     "check": "isclose((5/9)/(3/4), 20/27)",
+     "opts": [
+      [
+       "5/12",
+       "NUM-RAT8-OPS-NOFLIP"
+      ],
+      [
+       "27/20",
+       "NUM-RAT8-OPS-FLIP"
+      ],
+      [
+       "12/5",
+       "NUM-RAT8-OPS-FLIP"
+      ],
+      [
+       "20/27",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find 9/10 + (-1/4).",
+     "hint": "Write both with the same denominator first.",
+     "check": "isclose(9/10 - 1/4, 13/20)",
+     "opts": [
+      [
+       "13/20",
+       null
+      ],
+      [
+       "4/7",
+       "NUM-RAT8-OPS-ACROSS"
+      ],
+      [
+       "2/5",
+       "NUM-RAT8-OPS-NUMONLY"
+      ],
+      [
+       "23/20",
+       "NUM-RAT8-OPS-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which product gives the answer to 3/4 ÷ 7/11?",
+     "hint": "Dividing by a number is the same as multiplying by its multiplicative inverse.",
+     "opts": [
+      [
+       "3/4 × 11/7",
+       null
+      ],
+      [
+       "3/4 × 7/11",
+       "NUM-RAT8-OPS-NOFLIP"
+      ],
+      [
+       "4/3 × 7/11",
+       "NUM-RAT8-OPS-FLIP"
+      ],
+      [
+       "4/3 × 11/7",
+       "NUM-RAT8-OPS-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "You want to add 2/5 and 3/8. What is the right first step?",
+     "hint": "The LCM of 5 and 8 is 40. Keep the value of each number the same.",
+     "opts": [
+      [
+       "Write them as 16/40 and 15/40",
+       null
+      ],
+      [
+       "Write them as 2/5 and 8/3",
+       "NUM-RAT8-OPS-FLIP"
+      ],
+      [
+       "Write them as 2/40 and 3/40",
+       "NUM-RAT8-OPS-NUMONLY"
+      ],
+      [
+       "Write them together as 5/13",
+       "NUM-RAT8-OPS-ACROSS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find -7/16 - (-9/20).",
+     "hint": "Taking away a negative number is the same as adding its opposite.",
+     "check": "isclose(-7/16 + 9/20, 1/80)",
+     "opts": [
+      [
+       "-71/80",
+       "NUM-RAT8-OPS-SIGN"
+      ],
+      [
+       "1/80",
+       null
+      ],
+      [
+       "1/40",
+       "NUM-RAT8-OPS-NUMONLY"
+      ],
+      [
+       "-1/2",
+       "NUM-RAT8-OPS-ACROSS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find 1 3/5 + 4 2/7.",
+     "hint": "Add the whole numbers, and find a common denominator for the fractions.",
+     "check": "isclose(1 + 3/5 + 4 + 2/7, 5 + 31/35)",
+     "opts": [
+      [
+       "5 5/12",
+       "NUM-RAT8-OPS-ACROSS"
+      ],
+      [
+       "5 1/7",
+       "NUM-RAT8-OPS-NUMONLY"
+      ],
+      [
+       "3 1/6",
+       "NUM-RAT8-OPS-ACROSS"
+      ],
+      [
+       "5 31/35",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A rope is 11 m long. Two pieces, 2 3/5 m and 3 3/10 m long, are cut off. How long is the rope that is left?",
+     "hint": "Find the total length cut off first.",
+     "check": "isclose(11 - (2 + 3/5) - (3 + 3/10), 5 + 1/10)",
+     "opts": [
+      [
+       "5 3/5 m",
+       "NUM-RAT8-OPS-ACROSS"
+      ],
+      [
+       "5 1/10 m",
+       null
+      ],
+      [
+       "5 2/5 m",
+       "NUM-RAT8-OPS-NUMONLY"
+      ],
+      [
+       "11 7/10 m",
+       "NUM-RAT8-OPS-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Ravi works out 4/9 ÷ 2/3 like this: 4/9 × 2/3 = 8/27. What went wrong?",
+     "hint": "What must happen to the divisor when ÷ becomes ×?",
+     "check": "isclose((4/9)/(2/3), 2/3) and not isclose((4/9)/(2/3), 8/27)",
+     "opts": [
+      [
+       "He did not turn both numbers upside down",
+       "NUM-RAT8-OPS-FLIP"
+      ],
+      [
+       "He did not turn 4/9 into 9/4",
+       "NUM-RAT8-OPS-FLIP"
+      ],
+      [
+       "He did not turn 2/3 into 3/2",
+       null
+      ],
+      [
+       "Nothing, as 4 × 2 = 8 and 9 × 3 = 27",
+       "NUM-RAT8-OPS-NOFLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "By what number must -33/16 be divided to get -11/4?",
+     "hint": "If a ÷ x = b, then x = a ÷ b.",
+     "check": "isclose((-33/16)/(3/4), -11/4)",
+     "opts": [
+      [
+       "4/3",
+       "NUM-RAT8-OPS-FLIP"
+      ],
+      [
+       "-3/4",
+       "NUM-RAT8-OPS-SIGN"
+      ],
+      [
+       "3/4",
+       null
+      ],
+      [
+       "363/64",
+       "NUM-RAT8-OPS-NOFLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "If x = 1/4 and y = 3/2, find (x + y) ÷ (x - y).",
+     "hint": "Find the sum and the difference separately. Which one is negative?",
+     "check": "isclose((1/4 + 3/2)/(1/4 - 3/2), -7/5)",
+     "opts": [
+      [
+       "7/5",
+       "NUM-RAT8-OPS-SIGN"
+      ],
+      [
+       "-5/7",
+       "NUM-RAT8-OPS-FLIP"
+      ],
+      [
+       "-7/5",
+       null
+      ],
+      [
+       "-2/3",
+       "NUM-RAT8-OPS-ACROSS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Asha writes 5/6 - 1/4 = 4/2 = 2. Which is the best judgement of her work?",
+     "hint": "Think about the size of the answer before you calculate.",
+     "check": "5*4 - 1*6 == 14 and 14 < 24",
+     "opts": [
+      [
+       "Right, because 5 - 1 = 4 and 6 - 4 = 2",
+       "NUM-RAT8-OPS-ACROSS"
+      ],
+      [
+       "Wrong, because taking 1/4 away from 5/6 leaves less than 1",
+       null
+      ],
+      [
+       "Wrong, because over the common denominator 12 it is 4/12",
+       "NUM-RAT8-OPS-NUMONLY"
+      ],
+      [
+       "Wrong, because 1/4 must first be turned upside down into 4",
+       "NUM-RAT8-OPS-FLIP"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "1.2",
+   "seq": 2,
+   "facts_from": "pp. 5-8",
+   "name": "Closure property",
+   "mistakes": [
+    {
+     "code": "NUM-RAT8-CLO-ZERO",
+     "short": "CON",
+     "text": "Goes wrong with zero in division: gives 5 ÷ 0 a value, forgets that 0 is in the set, or thinks that 0 is the only thing that can spoil closure"
+    },
+    {
+     "code": "NUM-RAT8-CLO-SET",
+     "short": "CON",
+     "text": "Is satisfied when the result is a number of any kind, instead of checking that it belongs to the same set"
+    },
+    {
+     "code": "NUM-RAT8-CLO-ONECASE",
+     "short": "CON",
+     "text": "Decides from one or two examples that work, instead of asking whether every pair works"
+    },
+    {
+     "code": "NUM-RAT8-CLO-NEG",
+     "short": "CON",
+     "text": "Thinks that a negative number or a fraction is not a rational number, or that a negative result falls outside the integers"
+    },
+    {
+     "code": "NUM-RAT8-CLO-MIXUP",
+     "short": "CON",
+     "text": "Mixes up closure with the commutative property, that is with changing the order of the two numbers"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What does \"rational numbers are closed under addition\" mean?",
+     "hint": "Closure is about what kind of number the answer is.",
+     "opts": [
+      [
+       "The sum of two rational numbers is always some number",
+       "NUM-RAT8-CLO-SET"
+      ],
+      [
+       "There are two rational numbers with a rational sum",
+       "NUM-RAT8-CLO-ONECASE"
+      ],
+      [
+       "Two rational numbers can be added in any order",
+       "NUM-RAT8-CLO-MIXUP"
+      ],
+      [
+       "The sum of any two rational numbers is a rational number",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What can you say about 5 ÷ 0?",
+     "hint": "Is there a number that gives 5 when it is multiplied by 0?",
+     "opts": [
+      [
+       "It is not defined",
+       null
+      ],
+      [
+       "It is equal to 0",
+       "NUM-RAT8-CLO-ZERO"
+      ],
+      [
+       "It is equal to 5",
+       "NUM-RAT8-CLO-ZERO"
+      ],
+      [
+       "It is the rational number 5/0",
+       "NUM-RAT8-CLO-ZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why are rational numbers not closed under division?",
+     "hint": "Look for a pair of rational numbers that cannot be divided at all.",
+     "opts": [
+      [
+       "Because the answer can be a fraction",
+       "NUM-RAT8-CLO-NEG"
+      ],
+      [
+       "Because the answer can be negative",
+       "NUM-RAT8-CLO-NEG"
+      ],
+      [
+       "Because we cannot divide by 0",
+       null
+      ],
+      [
+       "Because a ÷ b and b ÷ a can be different",
+       "NUM-RAT8-CLO-MIXUP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which example shows that integers are not closed under division?",
+     "hint": "Look for an answer that is not an integer.",
+     "check": "5 % 8 != 0 and 8 % -4 == 0 and -6 % 2 == 0 and 0 % 8 == 0",
+     "opts": [
+      [
+       "8 ÷ (-4) = -2",
+       "NUM-RAT8-CLO-NEG"
+      ],
+      [
+       "5 ÷ 8 = 5/8",
+       null
+      ],
+      [
+       "-6 ÷ 2 = -3",
+       "NUM-RAT8-CLO-NEG"
+      ],
+      [
+       "0 ÷ 8 = 0",
+       "NUM-RAT8-CLO-ZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "5/9 - 3/4 = -7/36. Is the answer a rational number?",
+     "hint": "A rational number is p/q, where p and q are integers and q is not 0.",
+     "opts": [
+      [
+       "Yes, because -7 and 36 are integers and 36 is not 0",
+       null
+      ],
+      [
+       "Yes, because any number at all is a rational number",
+       "NUM-RAT8-CLO-SET"
+      ],
+      [
+       "No, because a rational number cannot be a fraction",
+       "NUM-RAT8-CLO-NEG"
+      ],
+      [
+       "No, because a rational number cannot have a minus sign",
+       "NUM-RAT8-CLO-NEG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which of these sets is closed under subtraction but not closed under division?",
+     "hint": "Test each set with 5 - 7, with 1 - 1 and with 5 ÷ 8.",
+     "check": "5 - 7 == -2 and 5 % 8 != 0 and 1 - 1 == 0",
+     "opts": [
+      [
+       "Whole numbers",
+       "NUM-RAT8-CLO-SET"
+      ],
+      [
+       "Natural numbers",
+       "NUM-RAT8-CLO-SET"
+      ],
+      [
+       "Rational numbers without 0",
+       "NUM-RAT8-CLO-ZERO"
+      ],
+      [
+       "Integers",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "The number 0 is taken out of the set of rational numbers. What happens to closure under division?",
+     "hint": "What was the only reason that it failed before?",
+     "opts": [
+      [
+       "It is still not closed, because a ÷ b is not b ÷ a",
+       "NUM-RAT8-CLO-MIXUP"
+      ],
+      [
+       "It is still not closed, because answers can be negative",
+       "NUM-RAT8-CLO-NEG"
+      ],
+      [
+       "Nothing changes, because 5 ÷ 0 = 0 was already in the set",
+       "NUM-RAT8-CLO-ZERO"
+      ],
+      [
+       "The new set is closed, because no division by 0 is left",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Meena wants to be sure that rational numbers are closed under multiplication. Which reason is good enough?",
+     "hint": "The reason must cover every pair of rational numbers.",
+     "opts": [
+      [
+       "1/2 × 3/4 and 2/3 × 5/7 both give rational numbers when we try them",
+       "NUM-RAT8-CLO-ONECASE"
+      ],
+      [
+       "a/b × c/d is ac/bd, where ac and bd are integers and bd is not 0",
+       null
+      ],
+      [
+       "a/b × c/d always gives us an answer, and every answer is a number",
+       "NUM-RAT8-CLO-SET"
+      ],
+      [
+       "a/b × c/d is the same as c/d × a/b for all rational numbers we take",
+       "NUM-RAT8-CLO-MIXUP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In the set of natural numbers, take 4 - 4. What does it show?",
+     "hint": "Natural numbers begin with 1.",
+     "check": "4 - 4 == 0 and 0 not in range(1, 1000)",
+     "opts": [
+      [
+       "Natural numbers are closed under subtraction, as the order does not matter here",
+       "NUM-RAT8-CLO-MIXUP"
+      ],
+      [
+       "Natural numbers are closed under subtraction, as 0 is also a number",
+       "NUM-RAT8-CLO-SET"
+      ],
+      [
+       "Natural numbers are not closed under subtraction, as 0 is not one of them",
+       null
+      ],
+      [
+       "Natural numbers are closed under subtraction, as 9 - 4 = 5 still works",
+       "NUM-RAT8-CLO-ONECASE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi says, \"If we take 0 out of the integers, they become closed under division.\" What is the best reply?",
+     "hint": "Try to divide 5 by 8.",
+     "check": "5 % 8 != 0",
+     "opts": [
+      [
+       "He is right, because only 0 can spoil a division",
+       "NUM-RAT8-CLO-ZERO"
+      ],
+      [
+       "He is right, because 5 ÷ 8 also gives a number",
+       "NUM-RAT8-CLO-SET"
+      ],
+      [
+       "He is wrong, because 6 ÷ (-3) gives a negative number",
+       "NUM-RAT8-CLO-NEG"
+      ],
+      [
+       "He is wrong, because 5 ÷ 8 is still not an integer",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Under which operation is the set {-1, 0, 1} closed?",
+     "hint": "Test every pair, also a number with itself.",
+     "check": "all(a*b in (-1, 0, 1) for a in (-1, 0, 1) for b in (-1, 0, 1)) and 1 + 1 == 2 and 1 - (-1) == 2",
+     "opts": [
+      [
+       "Division, as 0 ÷ 1 and 1 ÷ 0 are both 0",
+       "NUM-RAT8-CLO-ZERO"
+      ],
+      [
+       "Addition, as 1 + (-1) = 0",
+       "NUM-RAT8-CLO-ONECASE"
+      ],
+      [
+       "Multiplication",
+       null
+      ],
+      [
+       "Subtraction, as 1 - 1 = 0",
+       "NUM-RAT8-CLO-ONECASE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Take all rational numbers that are greater than 0 and less than 1. Anu says this set is closed under addition. Bala says it is closed under multiplication. Who is right?",
+     "hint": "Try 1/2 and 3/4 for both.",
+     "check": "1/2 + 3/4 > 1 and all(0 < a/9*b/9 < 1 for a in range(1, 9) for b in range(1, 9))",
+     "opts": [
+      [
+       "Both, because 1/4 + 1/2 and 1/4 × 1/2 are in the set",
+       "NUM-RAT8-CLO-ONECASE"
+      ],
+      [
+       "Both, because sums and products are always numbers",
+       "NUM-RAT8-CLO-SET"
+      ],
+      [
+       "Both, because a + b = b + a and a × b = b × a",
+       "NUM-RAT8-CLO-MIXUP"
+      ],
+      [
+       "Only Bala, because 1/2 + 3/4 is more than 1",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "1.3",
+   "seq": 3,
+   "facts_from": "pp. 9-11 and 20",
+   "name": "Commutative property",
+   "mistakes": [
+    {
+     "code": "NUM-RAT8-COM-SUB",
+     "short": "CON",
+     "text": "Thinks that subtraction is commutative, so that a - b and b - a are the same"
+    },
+    {
+     "code": "NUM-RAT8-COM-DIV",
+     "short": "CON",
+     "text": "Thinks that the order does not matter in division, or only changes the sign, instead of seeing that b ÷ a is the reciprocal of a ÷ b"
+    },
+    {
+     "code": "NUM-RAT8-COM-NAME",
+     "short": "NOT",
+     "text": "Mixes up the names of the properties: takes grouping (associative), sharing out (distributive) or closure for a change of order"
+    },
+    {
+     "code": "NUM-RAT8-COM-SIGN",
+     "short": "SE",
+     "text": "Handles the minus sign wrongly when numbers change places: drops it, turns it into a plus or gives it to the wrong number"
+    },
+    {
+     "code": "NUM-RAT8-COM-SOME",
+     "short": "CON",
+     "text": "Thinks that the order matters in sums and products too as soon as there are fractions or negative numbers"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which property is shown by a + b = b + a?",
+     "hint": "Only the order of the two numbers has changed.",
+     "opts": [
+      [
+       "Closure property",
+       "NUM-RAT8-COM-NAME"
+      ],
+      [
+       "Commutative property",
+       null
+      ],
+      [
+       "Associative property",
+       "NUM-RAT8-COM-NAME"
+      ],
+      [
+       "Distributive property",
+       "NUM-RAT8-COM-NAME"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these is equal to 5/2 + (-3/4)?",
+     "hint": "When a number moves, its sign goes with it.",
+     "check": "-3/4 + 5/2 == 5/2 + (-3/4) and 3/4 - 5/2 != 7/4 and 3/4 + 5/2 != 7/4",
+     "opts": [
+      [
+       "-3/4 + 5/2",
+       null
+      ],
+      [
+       "3/4 + 5/2",
+       "NUM-RAT8-COM-SIGN"
+      ],
+      [
+       "3/4 - 5/2",
+       "NUM-RAT8-COM-SIGN"
+      ],
+      [
+       "None, as a sum with a negative number cannot be turned round",
+       "NUM-RAT8-COM-SOME"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "2/3 - 7/8 = -5/24. What is 7/8 - 2/3?",
+     "hint": "Which of the two numbers is greater?",
+     "check": "isclose(7/8 - 2/3, 5/24)",
+     "opts": [
+      [
+       "-5/24",
+       "NUM-RAT8-COM-SUB"
+      ],
+      [
+       "37/24",
+       "NUM-RAT8-COM-SIGN"
+      ],
+      [
+       "5/24",
+       null
+      ],
+      [
+       "-37/24",
+       "NUM-RAT8-COM-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which operations are commutative for rational numbers?",
+     "hint": "Try each one with 4 and 2, both ways round.",
+     "opts": [
+      [
+       "Addition and multiplication",
+       null
+      ],
+      [
+       "Multiplication and division",
+       "NUM-RAT8-COM-DIV"
+      ],
+      [
+       "None of the four operations",
+       "NUM-RAT8-COM-SOME"
+      ],
+      [
+       "Addition and subtraction",
+       "NUM-RAT8-COM-SUB"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Look at 1/2 × (-3/4) and (-3/4) × 1/2. What do you know about them without calculating?",
+     "hint": "Only the order has changed.",
+     "opts": [
+      [
+       "They are equal, as multiplication is associative",
+       "NUM-RAT8-COM-NAME"
+      ],
+      [
+       "They are different, as one number is negative",
+       "NUM-RAT8-COM-SOME"
+      ],
+      [
+       "They are equal, as multiplication is commutative",
+       null
+      ],
+      [
+       "They are different, as the numbers are fractions",
+       "NUM-RAT8-COM-SOME"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "7/3 ÷ 14/9 = 3/2. Which of these is true?",
+     "hint": "Work out 14/9 × 3/7.",
+     "check": "isclose((14/9)/(7/3), 2/3)",
+     "opts": [
+      [
+       "14/9 ÷ 7/3 = 3/2",
+       "NUM-RAT8-COM-DIV"
+      ],
+      [
+       "14/9 ÷ 7/3 = -3/2",
+       "NUM-RAT8-COM-DIV"
+      ],
+      [
+       "14/9 ÷ 7/3 = 2/3",
+       null
+      ],
+      [
+       "14/9 × 7/3 is not the same as 7/3 × 14/9",
+       "NUM-RAT8-COM-SOME"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For which numbers is a - b equal to b - a?",
+     "hint": "Work out both differences for each pair.",
+     "check": "[(a, b) for (a, b) in ((3, 3), (3, 5), (3, -3), (2, 3)) if a - b == b - a] == [(3, 3)]",
+     "opts": [
+      [
+       "a = 3/5 and b = 5/3",
+       "NUM-RAT8-COM-SUB"
+      ],
+      [
+       "a = 3/5 and b = 3/5",
+       null
+      ],
+      [
+       "a = 3/5 and b = -3/5",
+       "NUM-RAT8-COM-SIGN"
+      ],
+      [
+       "a = 2/5 and b = 3/5",
+       "NUM-RAT8-COM-SUB"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which rearrangement of 2/5 + 3/7 + (-6/5) + (-13/7) is correct?",
+     "hint": "Bring like denominators together and keep each sign with its number.",
+     "check": "isclose(2/5 + 3/7 - 6/5 - 13/7, (2/5 - 6/5) + (3/7 - 13/7))",
+     "opts": [
+      [
+       "(2/5 - 6/5) + (3/7 - 13/7)",
+       null
+      ],
+      [
+       "None, as numbers with a minus sign must stay in their places",
+       "NUM-RAT8-COM-SOME"
+      ],
+      [
+       "(2/5 + 6/5) + (3/7 + 13/7)",
+       "NUM-RAT8-COM-SIGN"
+      ],
+      [
+       "(6/5 - 2/5) + (13/7 - 3/7)",
+       "NUM-RAT8-COM-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Priya finds that 4 ÷ 2 = 2 and 2 ÷ 4 = 1/2. What can she conclude?",
+     "hint": "What did she change: the order or the brackets?",
+     "check": "4/2 == 2 and 2/4 == 1/2 and 4/2 != 2/4",
+     "opts": [
+      [
+       "No operation is commutative for rational numbers",
+       "NUM-RAT8-COM-SOME"
+      ],
+      [
+       "One answer must be a mistake, as the numbers are the same",
+       "NUM-RAT8-COM-DIV"
+      ],
+      [
+       "Division is not associative",
+       "NUM-RAT8-COM-NAME"
+      ],
+      [
+       "Division is not commutative",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Kiran says, \"8/9 - 8/9 is the same both ways round, so subtraction is commutative.\" What is the best reply?",
+     "hint": "Does the rule hold for every pair?",
+     "check": "1 - 2 != 2 - 1",
+     "opts": [
+      [
+       "He is right, because the two numbers of a subtraction can change places",
+       "NUM-RAT8-COM-SUB"
+      ],
+      [
+       "He is wrong, because 1 - 2 and 2 - 1 are different",
+       null
+      ],
+      [
+       "He is wrong, because he should have used brackets and three numbers",
+       "NUM-RAT8-COM-NAME"
+      ],
+      [
+       "He is right, because 1 - 2 and 2 - 1 are both 1",
+       "NUM-RAT8-COM-SUB"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "a and b are rational numbers and a - b = 5/6. What is (b - a) + (a × b) - (b × a)?",
+     "hint": "Which part becomes 0?",
+     "check": "isclose((1/6 - 1) + (1*(1/6)) - ((1/6)*1), -5/6)",
+     "opts": [
+      [
+       "2ab - 5/6",
+       "NUM-RAT8-COM-SIGN"
+      ],
+      [
+       "-5/6",
+       null
+      ],
+      [
+       "5/6",
+       "NUM-RAT8-COM-SUB"
+      ],
+      [
+       "It cannot be found, as a × b and b × a may be different",
+       "NUM-RAT8-COM-SOME"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Sita writes 3/7 × 11/13 as 11/13 × 3/7. Rohan writes 3/7 ÷ 11/13 as 11/13 ÷ 3/7. Whose step is allowed?",
+     "hint": "Test each step with easy numbers such as 6 and 2.",
+     "check": "6*2 == 2*6 and 6/2 != 2/6",
+     "opts": [
+      [
+       "Neither, because fractions must always be kept in their order",
+       "NUM-RAT8-COM-SOME"
+      ],
+      [
+       "Only Sita's, because she moved the brackets and not the numbers",
+       "NUM-RAT8-COM-NAME"
+      ],
+      [
+       "Only Sita's, because a product stays the same when the order changes",
+       null
+      ],
+      [
+       "Both, because the order does not matter in × or in ÷",
+       "NUM-RAT8-COM-DIV"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "1.4",
+   "seq": 4,
+   "facts_from": "pp. 12-16",
+   "name": "Associative property",
+   "mistakes": [
+    {
+     "code": "NUM-RAT8-ASC-SUB",
+     "short": "CON",
+     "text": "Thinks that the brackets can be moved in a subtraction without changing the answer: takes a - (b - c) as (a - b) - c"
+    },
+    {
+     "code": "NUM-RAT8-ASC-DIV",
+     "short": "CON",
+     "text": "Thinks that the brackets can be moved in a division without changing the answer: takes a ÷ (b ÷ c) as (a ÷ b) ÷ c"
+    },
+    {
+     "code": "NUM-RAT8-ASC-NAME",
+     "short": "NOT",
+     "text": "Takes another property for the associative one: changes the order (commutative), or joins the outside number to both numbers in the bracket (distributive)"
+    },
+    {
+     "code": "NUM-RAT8-ASC-SIGN",
+     "short": "SE",
+     "text": "Makes a sign slip while working with the brackets: loses a minus sign or gives a number the wrong sign"
+    },
+    {
+     "code": "NUM-RAT8-ASC-LIMIT",
+     "short": "CON",
+     "text": "Thinks that moving the brackets changes a sum or a product too, so that the first bracket must always be kept"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which statement is the associative property of addition?",
+     "hint": "The order stays the same. Only the brackets move.",
+     "opts": [
+      [
+       "a × (b + c) = a × b + a × c",
+       "NUM-RAT8-ASC-NAME"
+      ],
+      [
+       "(a - b) - c = a - (b - c)",
+       "NUM-RAT8-ASC-SUB"
+      ],
+      [
+       "a + b = b + a",
+       "NUM-RAT8-ASC-NAME"
+      ],
+      [
+       "(a + b) + c = a + (b + c)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "2/7 + (5 + 1/2) = 81/14. What is (2/7 + 5) + 1/2?",
+     "hint": "Only the brackets have moved, and this is a sum.",
+     "check": "isclose((2/7 + 5) + 1/2, 81/14)",
+     "opts": [
+      [
+       "It is more than 81/14",
+       "NUM-RAT8-ASC-LIMIT"
+      ],
+      [
+       "It is also 81/14",
+       null
+      ],
+      [
+       "It cannot be known without adding again",
+       "NUM-RAT8-ASC-LIMIT"
+      ],
+      [
+       "It is less than 81/14",
+       "NUM-RAT8-ASC-LIMIT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Fill the blank: -12 + (5/6 + 6/7) = (-12 + 5/6) + ____",
+     "hint": "The same three numbers are added on both sides.",
+     "check": "isclose(-12 + (5/6 + 6/7), (-12 + 5/6) + 6/7)",
+     "opts": [
+      [
+       "(-12 + 6/7)",
+       "NUM-RAT8-ASC-NAME"
+      ],
+      [
+       "6/7",
+       null
+      ],
+      [
+       "-6/7",
+       "NUM-RAT8-ASC-SIGN"
+      ],
+      [
+       "No number fits, as the brackets have moved",
+       "NUM-RAT8-ASC-LIMIT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these is equal to (7/9 × 5/4) × 4/5 and easier to work out?",
+     "hint": "Look for two numbers whose product is 1.",
+     "check": "isclose((7/9*5/4)*4/5, 7/9) and isclose(5/4*4/5, 1)",
+     "opts": [
+      [
+       "7/9 × 5/4 + 7/9 × 4/5",
+       "NUM-RAT8-ASC-NAME"
+      ],
+      [
+       "None, as 7/9 × 5/4 must be done first",
+       "NUM-RAT8-ASC-LIMIT"
+      ],
+      [
+       "7/9 × (5/4 × 4/5)",
+       null
+      ],
+      [
+       "(7/9 × 5/4) × (7/9 × 4/5)",
+       "NUM-RAT8-ASC-NAME"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which operations are associative for rational numbers?",
+     "hint": "Try each one with 8, 4 and 2, and move the brackets.",
+     "opts": [
+      [
+       "Addition and multiplication",
+       null
+      ],
+      [
+       "Addition and subtraction",
+       "NUM-RAT8-ASC-SUB"
+      ],
+      [
+       "Multiplication and division",
+       "NUM-RAT8-ASC-DIV"
+      ],
+      [
+       "None of the four operations",
+       "NUM-RAT8-ASC-LIMIT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find 5/6 - (1/2 - 1/3).",
+     "hint": "Work out the bracket first.",
+     "check": "isclose(5/6 - (1/2 - 1/3), 2/3)",
+     "opts": [
+      [
+       "0",
+       "NUM-RAT8-ASC-SUB"
+      ],
+      [
+       "1",
+       "NUM-RAT8-ASC-SIGN"
+      ],
+      [
+       "-1/6",
+       "NUM-RAT8-ASC-NAME"
+      ],
+      [
+       "2/3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find 10 ÷ [2 ÷ (-5)].",
+     "hint": "The bracket gives -2/5. Now divide 10 by it.",
+     "check": "isclose(10/(2/(-5)), -25)",
+     "opts": [
+      [
+       "-25",
+       null
+      ],
+      [
+       "-1",
+       "NUM-RAT8-ASC-DIV"
+      ],
+      [
+       "25",
+       "NUM-RAT8-ASC-SIGN"
+      ],
+      [
+       "-5/2",
+       "NUM-RAT8-ASC-NAME"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "(1/2 - 3/4) - 1/4 = -1/2, but 1/2 - (3/4 - 1/4) = 0. What does this show?",
+     "hint": "What is the difference between the two left sides?",
+     "check": "isclose((1/2 - 3/4) - 1/4, -1/2) and isclose(1/2 - (3/4 - 1/4), 0)",
+     "opts": [
+      [
+       "Addition is not associative for fractions",
+       "NUM-RAT8-ASC-LIMIT"
+      ],
+      [
+       "Subtraction is not commutative",
+       "NUM-RAT8-ASC-NAME"
+      ],
+      [
+       "Subtraction is not associative",
+       null
+      ],
+      [
+       "One of the two answers must be a mistake",
+       "NUM-RAT8-ASC-SUB"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "To find 3/8 + (5/8 + 1/9), Lata first adds 3/8 and 5/8. Is she allowed to do this?",
+     "hint": "Does the order change, or only the brackets?",
+     "check": "isclose(3/8 + (5/8 + 1/9), 1 + 1/9)",
+     "opts": [
+      [
+       "Yes, because she has changed the order of the numbers",
+       "NUM-RAT8-ASC-NAME"
+      ],
+      [
+       "No, because 3/8 must be added to both numbers in the bracket",
+       "NUM-RAT8-ASC-NAME"
+      ],
+      [
+       "No, because the numbers in brackets must be added first",
+       "NUM-RAT8-ASC-LIMIT"
+      ],
+      [
+       "Yes, because the brackets can be moved in a sum",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "When is (a - b) - c equal to a - (b - c)?",
+     "hint": "Remove the brackets: the left side is a - b - c. What is the right side?",
+     "check": "all(((a - b) - c == a - (b - c)) == (c == 0) for a in range(-3, 4) for b in range(-3, 4) for c in range(-3, 4))",
+     "opts": [
+      [
+       "Only when c = 0",
+       null
+      ],
+      [
+       "For all values of a, b and c",
+       "NUM-RAT8-ASC-SUB"
+      ],
+      [
+       "Only when c is negative",
+       "NUM-RAT8-ASC-SIGN"
+      ],
+      [
+       "Only when a = b",
+       "NUM-RAT8-ASC-NAME"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Look at two lines. Line 1: 3/5 × (5/3 × 2/7) = (3/5 × 5/3) × 2/7. Line 2: 12 ÷ (6 ÷ 2) = (12 ÷ 6) ÷ 2. Which lines are true?",
+     "hint": "Work out both sides of line 2.",
+     "check": "isclose(3/5*(5/3*2/7), (3/5*5/3)*2/7) and 12/(6/2) == 4 and (12/6)/2 == 1",
+     "opts": [
+      [
+       "Neither, because moving the brackets always changes the answer",
+       "NUM-RAT8-ASC-LIMIT"
+      ],
+      [
+       "Both, because the brackets can be moved in × and in ÷",
+       "NUM-RAT8-ASC-DIV"
+      ],
+      [
+       "Only line 1, because only there has the order of the numbers changed",
+       "NUM-RAT8-ASC-NAME"
+      ],
+      [
+       "Only line 1, because in line 2 the two sides are 4 and 1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "x - (5/2 - 1/4) = 3/4. What is x?",
+     "hint": "Find the bracket first. Then ask what x must be.",
+     "check": "isclose(3 - (5/2 - 1/4), 3/4)",
+     "opts": [
+      [
+       "7/2",
+       "NUM-RAT8-ASC-SUB"
+      ],
+      [
+       "3",
+       null
+      ],
+      [
+       "-3/2",
+       "NUM-RAT8-ASC-SIGN"
+      ],
+      [
+       "3/2",
+       "NUM-RAT8-ASC-SIGN"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

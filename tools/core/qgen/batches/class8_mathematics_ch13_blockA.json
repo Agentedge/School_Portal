@@ -1,0 +1,1329 @@
+{
+ "class": 8,
+ "subject": "Mathematics",
+ "chapter_no": 13,
+ "chapter_name": "Visualising 3-D in 2-D",
+ "source": "SCERT Telangana, Mathematics Class VIII, English medium, 2025-26 edition, Chapter 13 Visualising 3-D in 2-D, pp. 285-291 (sections 13.0 to 13.4, Examples 1 to 4 and Exercise 13.1)",
+ "block": "A - solids made with cubes, views, polyhedra, faces, edges and vertices",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "13.1",
+   "seq": 1,
+   "facts_from": "pp. 285-286",
+   "name": "3-D objects made with cubes",
+   "mistakes": [
+    {
+     "code": "GEO-SOLID8-CUBE-ALL",
+     "short": "CON",
+     "text": "Thinks that every cube of the solid gives one square in each view, so draws as many squares as there are cubes, instead of only the squares seen from that side"
+    },
+    {
+     "code": "GEO-SOLID8-CUBE-SWAP",
+     "short": "CON",
+     "text": "Mixes up the views: gives the front or side view when the top view is asked, or the other way round, instead of looking from the side that is named"
+    },
+    {
+     "code": "GEO-SOLID8-CUBE-HIDE",
+     "short": "CE",
+     "text": "When counting the cubes of a solid, leaves out the ones hidden under or behind other cubes, instead of counting every cube that is there"
+    },
+    {
+     "code": "GEO-SOLID8-CUBE-CHANGE",
+     "short": "CON",
+     "text": "Thinks that the solid itself changes, in shape or in its number of cubes, when it is looked at from another side, instead of only the view changing"
+    },
+    {
+     "code": "GEO-SOLID8-CUBE-ONEVIEW",
+     "short": "CON",
+     "text": "Thinks that all views of a solid must be alike, or that one view is enough to know the whole solid, instead of looking at the top, front and side views together"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Ravi looks at a solid made of unit cubes from the top and then from the front. He sees two different shapes. Why?",
+     "hint": "Did anyone move the cubes?",
+     "opts": [
+      [
+       "The solid took a new shape when he moved to the front",
+       "GEO-SOLID8-CUBE-CHANGE"
+      ],
+      [
+       "He made a mistake, as all views of a solid are alike",
+       "GEO-SOLID8-CUBE-ONEVIEW"
+      ],
+      [
+       "The same solid can look different from different sides",
+       null
+      ],
+      [
+       "The solid has fewer cubes when it is seen from the front",
+       "GEO-SOLID8-CUBE-CHANGE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A solid block of unit cubes is 4 cubes long from left to right, 2 cubes deep from front to back and 3 cubes high. How many squares are in its top view?",
+     "hint": "From the top you cannot see how high it is.",
+     "check": "4*2 == 8",
+     "opts": [
+      [
+       "24",
+       "GEO-SOLID8-CUBE-ALL"
+      ],
+      [
+       "8",
+       null
+      ],
+      [
+       "12",
+       "GEO-SOLID8-CUBE-SWAP"
+      ],
+      [
+       "6",
+       "GEO-SOLID8-CUBE-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Three unit cubes are in a row from left to right. One more cube is put on top of the middle one. What is the top view of this solid?",
+     "hint": "Look straight down. Can you see that one cube is higher?",
+     "check": "len({1, 2, 3} | {2}) == 3",
+     "opts": [
+      [
+       "3 squares in a row, with 1 square above the middle one",
+       "GEO-SOLID8-CUBE-SWAP"
+      ],
+      [
+       "2 squares, one above the other",
+       "GEO-SOLID8-CUBE-SWAP"
+      ],
+      [
+       "4 squares in a row",
+       "GEO-SOLID8-CUBE-ALL"
+      ],
+      [
+       "3 squares in a row",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which view of a solid do you get when you look straight down on it?",
+     "hint": "Think of a bird flying over it.",
+     "opts": [
+      [
+       "Any view, as all its views are alike",
+       "GEO-SOLID8-CUBE-ONEVIEW"
+      ],
+      [
+       "The top view",
+       null
+      ],
+      [
+       "The side view",
+       "GEO-SOLID8-CUBE-SWAP"
+      ],
+      [
+       "The front view",
+       "GEO-SOLID8-CUBE-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A solid block has 2 layers, with 4 unit cubes in each layer. Meera looks at it from one corner and can see only 7 cubes. How many cubes are in the block?",
+     "hint": "Use the layers, not only what Meera sees.",
+     "check": "2*4 == 8",
+     "opts": [
+      [
+       "7, as only these can be seen",
+       "GEO-SOLID8-CUBE-HIDE"
+      ],
+      [
+       "8",
+       null
+      ],
+      [
+       "4, as the lower layer is hidden",
+       "GEO-SOLID8-CUBE-HIDE"
+      ],
+      [
+       "7 or 8, as the number changes with the side you look from",
+       "GEO-SOLID8-CUBE-CHANGE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A solid has 3 columns from left to right. They are 4, 2 and 1 unit cubes high. The solid is 2 cubes deep from front to back everywhere. How many squares are in its top view?",
+     "hint": "From the top, each column is only 1 square wide. How deep is it?",
+     "check": "3*2 == 6 and (4 + 2 + 1)*2 == 14",
+     "opts": [
+      [
+       "14",
+       "GEO-SOLID8-CUBE-ALL"
+      ],
+      [
+       "7",
+       "GEO-SOLID8-CUBE-SWAP"
+      ],
+      [
+       "8",
+       "GEO-SOLID8-CUBE-SWAP"
+      ],
+      [
+       "6",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "The top view of a solid made of unit cubes is 4 squares that make a bigger square. Kiran says, \"So the solid has 4 cubes.\" What is the best reply?",
+     "hint": "What can the top view not show?",
+     "opts": [
+      [
+       "He cannot be sure, as there may be more cubes below",
+       null
+      ],
+      [
+       "He is right, as one view shows everything about a solid",
+       "GEO-SOLID8-CUBE-ONEVIEW"
+      ],
+      [
+       "It has 4 cubes only as long as it is seen from the top",
+       "GEO-SOLID8-CUBE-CHANGE"
+      ],
+      [
+       "He is right, as each cube always gives one square in a view",
+       "GEO-SOLID8-CUBE-ALL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "A solid is made with 6 unit cubes. Sita looks at it from the top and Ravi looks at it from the front. Which statement is surely true?",
+     "hint": "Think of the solid and the view as two different things.",
+     "opts": [
+      [
+       "Both of them must draw the same view",
+       "GEO-SOLID8-CUBE-ONEVIEW"
+      ],
+      [
+       "Both of them must draw 6 squares",
+       "GEO-SOLID8-CUBE-ALL"
+      ],
+      [
+       "The solid has 6 cubes for both, even if the views differ",
+       null
+      ],
+      [
+       "The solid has more cubes for the one who sees more squares",
+       "GEO-SOLID8-CUBE-CHANGE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A solid block of unit cubes is 3 cubes long, 2 cubes deep and 2 cubes high. How many cubes are in it?",
+     "hint": "How many cubes are in one layer?",
+     "check": "3*2*2 == 12 and 12 - (3 - 1)*(2 - 1)*(2 - 1) == 10",
+     "opts": [
+      [
+       "12",
+       null
+      ],
+      [
+       "6, counting those seen from the front",
+       "GEO-SOLID8-CUBE-HIDE"
+      ],
+      [
+       "It changes with the side you look from",
+       "GEO-SOLID8-CUBE-CHANGE"
+      ],
+      [
+       "10, counting those seen from one corner",
+       "GEO-SOLID8-CUBE-HIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Unit cubes are stacked in one row of 3 columns. From left to right, the columns are 3, 1 and 2 cubes high. What do you see when you look from the left side?",
+     "hint": "The tallest column stands in front of the other two.",
+     "check": "max(3, 1, 2) == 3 and 3 + 1 + 2 == 6",
+     "opts": [
+      [
+       "A row of 3 squares, side by side on the ground",
+       "GEO-SOLID8-CUBE-SWAP"
+      ],
+      [
+       "Columns of 3, 1 and 2 squares, side by side",
+       "GEO-SOLID8-CUBE-SWAP"
+      ],
+      [
+       "A column of 6 squares, one above another",
+       "GEO-SOLID8-CUBE-ALL"
+      ],
+      [
+       "A column of 3 squares, one above another",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Asha draws the front view of a solid block of unit cubes: a square of 2 by 2 squares. Bala draws the top view of the same block: a rectangle of 2 by 3 squares. Can both be right?",
+     "hint": "Try to give the block a width, a depth and a height.",
+     "check": "2*2 == 4 and 2*3 == 6 and 2*3*2 == 12",
+     "opts": [
+      [
+       "No, because each view must have as many squares as the block has cubes",
+       "GEO-SOLID8-CUBE-ALL"
+      ],
+      [
+       "Yes, because the block loses 2 cubes when seen from the front",
+       "GEO-SOLID8-CUBE-CHANGE"
+      ],
+      [
+       "No, because the views of one solid must all be alike",
+       "GEO-SOLID8-CUBE-ONEVIEW"
+      ],
+      [
+       "Yes, if the block is 2 wide, 3 deep and 2 high",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A solid block of unit cubes is 4 cubes long from left to right, 3 cubes deep and 2 cubes high. One corner cube of the upper layer is taken away. What is true now?",
+     "hint": "When you look down at that corner, what do you see?",
+     "check": "4*3*2 - 1 == 23 and 4*3 == 12 and 4*2 == 8",
+     "opts": [
+      [
+       "There are 23 cubes seen from the front, but 24 seen from the top",
+       "GEO-SOLID8-CUBE-CHANGE"
+      ],
+      [
+       "23 cubes are left, and the top view has 23 squares",
+       "GEO-SOLID8-CUBE-ALL"
+      ],
+      [
+       "23 cubes are left, and the top view has 12 squares",
+       null
+      ],
+      [
+       "23 cubes are left, and the top view has 8 squares",
+       "GEO-SOLID8-CUBE-SWAP"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "13.2",
+   "seq": 2,
+   "facts_from": "pp. 286-289",
+   "name": "Representing 3-D figures on 2-D",
+   "mistakes": [
+    {
+     "code": "GEO-SOLID8-ISO-LOOK",
+     "short": "CON",
+     "text": "Believes the look of an ordinary drawing: thinks that the edges of a real cube are unequal because some are drawn shorter, instead of knowing that only the drawing is like that"
+    },
+    {
+     "code": "GEO-SOLID8-ISO-PAIR",
+     "short": "CON",
+     "text": "Takes the wrong edges: exchanges length, breadth and height, or uses the wrong two of them for a view or a face"
+    },
+    {
+     "code": "GEO-SOLID8-ISO-HID",
+     "short": "CE",
+     "text": "Counts only the cubes or faces seen in the drawing and leaves out the hidden ones"
+    },
+    {
+     "code": "GEO-SOLID8-ISO-DOTS",
+     "short": "CE",
+     "text": "Counts the dots along an edge instead of the gaps between them, so each length comes out 1 unit too big"
+    },
+    {
+     "code": "GEO-SOLID8-ISO-ADD",
+     "short": "CON",
+     "text": "Adds where it should multiply, multiplies where it should add, or compares only the edges, for example takes a cube of edge 2 units as 2 or 6 unit cubes instead of 8"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A cube is drawn on plain paper. The edges that go to the back are drawn shorter than the front edges. What is true about the real cube?",
+     "hint": "What makes a solid a cube?",
+     "opts": [
+      [
+       "It has only the 3 faces that are seen in the drawing",
+       "GEO-SOLID8-ISO-HID"
+      ],
+      [
+       "Its edges at the back are really shorter",
+       "GEO-SOLID8-ISO-LOOK"
+      ],
+      [
+       "All its 12 edges are equal",
+       null
+      ],
+      [
+       "Only the 4 edges of its front face are equal",
+       "GEO-SOLID8-ISO-LOOK"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "On isometric dot paper, the gap between two neighbouring dots is 1 unit. A cuboid is drawn on it. Counting the dots at both ends, there are 7 dots along its length, 3 dots along its breadth and 4 dots along its height. What are its length, breadth and height?",
+     "hint": "With 3 dots in a line, how many gaps are there?",
+     "check": "(7 - 1, 3 - 1, 4 - 1) == (6, 2, 3)",
+     "opts": [
+      [
+       "7 units, 3 units and 4 units",
+       "GEO-SOLID8-ISO-DOTS"
+      ],
+      [
+       "6 units, 3 units and 2 units",
+       "GEO-SOLID8-ISO-PAIR"
+      ],
+      [
+       "2 units, 6 units and 3 units",
+       "GEO-SOLID8-ISO-PAIR"
+      ],
+      [
+       "6 units, 2 units and 3 units",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A pile of unit cubes has 6 cubes in the lower layer and 3 cubes in the upper layer. In the drawing, the upper 3 cubes hide 3 cubes of the lower layer. How many cubes are in the pile?",
+     "hint": "Every cube counts, seen or not.",
+     "check": "6 + 3 == 9",
+     "opts": [
+      [
+       "9",
+       null
+      ],
+      [
+       "6, as only these can be seen",
+       "GEO-SOLID8-ISO-HID"
+      ],
+      [
+       "3, as the others are under or behind these",
+       "GEO-SOLID8-ISO-HID"
+      ],
+      [
+       "18, as 6 × 3 = 18",
+       "GEO-SOLID8-ISO-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A cuboid is 6 units long, 2 units broad and 3 units high. It is drawn on dot paper with the dots 1 unit apart. What is the size of its top view?",
+     "hint": "Which measurement can you not see from above?",
+     "check": "{6, 2, 3} - {3} == {6, 2}",
+     "opts": [
+      [
+       "6 units by 3 units",
+       "GEO-SOLID8-ISO-PAIR"
+      ],
+      [
+       "6 units by 2 units",
+       null
+      ],
+      [
+       "2 units by 3 units",
+       "GEO-SOLID8-ISO-PAIR"
+      ],
+      [
+       "7 units by 3 units",
+       "GEO-SOLID8-ISO-DOTS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "How many unit cubes are needed to make a solid cube whose edges are 2 units long?",
+     "hint": "Find the cubes in one layer first.",
+     "check": "2*2*2 == 8",
+     "opts": [
+      [
+       "6",
+       "GEO-SOLID8-ISO-ADD"
+      ],
+      [
+       "2",
+       "GEO-SOLID8-ISO-ADD"
+      ],
+      [
+       "8",
+       null
+      ],
+      [
+       "7",
+       "GEO-SOLID8-ISO-HID"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A model house on dot paper is 6 units long, 4 units broad and 8 units high. Its flat roof slab covers the whole house and goes 1 unit further in front, along the full length. What is the area of the top of the slab?",
+     "hint": "The slab is as long as the house. How broad is it?",
+     "check": "6*(4 + 1) == 30",
+     "opts": [
+      [
+       "48 sq units",
+       "GEO-SOLID8-ISO-PAIR"
+      ],
+      [
+       "42 sq units",
+       "GEO-SOLID8-ISO-DOTS"
+      ],
+      [
+       "11 sq units",
+       "GEO-SOLID8-ISO-ADD"
+      ],
+      [
+       "30 sq units",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Solid cube P has edges of 2 units and solid cube Q has edges of 3 units. What is the ratio of the number of unit cubes in P to that in Q?",
+     "hint": "Count the unit cubes in each, layer by layer.",
+     "check": "2**3 == 8 and 3**3 == 27",
+     "opts": [
+      [
+       "8 : 27",
+       null
+      ],
+      [
+       "2 : 3",
+       "GEO-SOLID8-ISO-ADD"
+      ],
+      [
+       "7 : 19",
+       "GEO-SOLID8-ISO-HID"
+      ],
+      [
+       "27 : 64",
+       "GEO-SOLID8-ISO-DOTS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The front view of a solid cuboid is 5 units long and 3 units high. Its top view is 5 units by 2 units. How many unit cubes make this cuboid?",
+     "hint": "The two views together give all three measurements.",
+     "check": "5*3*2 == 30 and 30 - 4*2*1 == 22",
+     "opts": [
+      [
+       "10",
+       "GEO-SOLID8-ISO-ADD"
+      ],
+      [
+       "25",
+       "GEO-SOLID8-ISO-ADD"
+      ],
+      [
+       "22",
+       "GEO-SOLID8-ISO-HID"
+      ],
+      [
+       "30",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Rani draws a cube twice. On plain paper, the edges going back are drawn shorter. On isometric dot paper, every edge is 4 gaps long. Which statement is right?",
+     "hint": "Which paper keeps the real measurements?",
+     "opts": [
+      [
+       "Both show a solid that has only 3 faces",
+       "GEO-SOLID8-ISO-HID"
+      ],
+      [
+       "Only the one on dot paper is a cube, as the other has unequal edges",
+       "GEO-SOLID8-ISO-LOOK"
+      ],
+      [
+       "Both show a cube, and the dot paper keeps the edges equal",
+       null
+      ],
+      [
+       "The one on plain paper shows a cuboid with shorter sides",
+       "GEO-SOLID8-ISO-LOOK"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A solid cuboid is drawn on isometric dot paper with the dots 1 unit apart. Counting the end dots, there are 5 dots along its length, 4 along its breadth and 3 along its height. How many unit cubes fill it?",
+     "hint": "Turn dots into gaps before anything else.",
+     "check": "(5 - 1)*(4 - 1)*(3 - 1) == 24 and 24 - 3*2*1 == 18",
+     "opts": [
+      [
+       "24",
+       null
+      ],
+      [
+       "60",
+       "GEO-SOLID8-ISO-DOTS"
+      ],
+      [
+       "9",
+       "GEO-SOLID8-ISO-ADD"
+      ],
+      [
+       "18",
+       "GEO-SOLID8-ISO-HID"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "In a drawing of a solid cube of edge 3 units, Arjun can see 19 unit cubes. He says that the cube is made of 19 unit cubes. What is the best reply?",
+     "hint": "How many unit cubes are in each layer?",
+     "check": "3**3 == 27 and 27 - 19 == 8 and (3 - 1)**3 == 8",
+     "opts": [
+      [
+       "Yes, as he has counted all that the drawing shows",
+       "GEO-SOLID8-ISO-HID"
+      ],
+      [
+       "No, it has 27, as 8 unit cubes are hidden",
+       null
+      ],
+      [
+       "No, it has 64, as each edge has 4 dots",
+       "GEO-SOLID8-ISO-DOTS"
+      ],
+      [
+       "No, it has 9, as 3 + 3 + 3 = 9",
+       "GEO-SOLID8-ISO-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "From the front, a cuboid looks 6 units wide and 3 units high. From the top, it looks 6 units by 4 units. What is the area of its view from the side?",
+     "hint": "Which two measurements does the side view show?",
+     "check": "4*3 == 12",
+     "opts": [
+      [
+       "12 sq units",
+       null
+      ],
+      [
+       "18 sq units",
+       "GEO-SOLID8-ISO-PAIR"
+      ],
+      [
+       "24 sq units",
+       "GEO-SOLID8-ISO-PAIR"
+      ],
+      [
+       "7 sq units",
+       "GEO-SOLID8-ISO-ADD"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "13.3",
+   "seq": 3,
+   "facts_from": "pp. 285, 289-290",
+   "name": "Geometrical solids",
+   "mistakes": [
+    {
+     "code": "GEO-SOLID8-POLY-SOMEFLAT",
+     "short": "CON",
+     "text": "Thinks that one or some flat faces are enough to make a polyhedron, so counts a cylinder or a cone as one, instead of checking that every face is flat"
+    },
+    {
+     "code": "GEO-SOLID8-POLY-PLANE",
+     "short": "CON",
+     "text": "Mixes up flat 2-D figures and 3-D solids, for example takes a square for a solid or a sphere for a flat figure"
+    },
+    {
+     "code": "GEO-SOLID8-POLY-BOXONLY",
+     "short": "CON",
+     "text": "Thinks that only boxes, that is cubes and cuboids, are polyhedra, and leaves out pyramids, prisms with triangular ends and other solids with flat faces"
+    },
+    {
+     "code": "GEO-SOLID8-POLY-REV",
+     "short": "NOT",
+     "text": "Exchanges the words: calls solids with curved surfaces polyhedra, and solids with only flat faces non-polyhedra"
+    },
+    {
+     "code": "GEO-SOLID8-POLY-STUFF",
+     "short": "CON",
+     "text": "Decides by the material, size, weight or use of a thing instead of by the shape of its faces"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is a polyhedron?",
+     "hint": "Think of a dice and a book.",
+     "opts": [
+      [
+       "A solid that has a curved surface",
+       "GEO-SOLID8-POLY-REV"
+      ],
+      [
+       "A solid that has at least one flat face",
+       "GEO-SOLID8-POLY-SOMEFLAT"
+      ],
+      [
+       "A solid whose faces are all flat polygons",
+       null
+      ],
+      [
+       "A flat figure that has many sides",
+       "GEO-SOLID8-POLY-PLANE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is a polyhedron?",
+     "hint": "Check every face of each one.",
+     "opts": [
+      [
+       "A brick",
+       null
+      ],
+      [
+       "A round tin with a flat lid",
+       "GEO-SOLID8-POLY-SOMEFLAT"
+      ],
+      [
+       "A cricket ball",
+       "GEO-SOLID8-POLY-REV"
+      ],
+      [
+       "A square drawn on paper",
+       "GEO-SOLID8-POLY-PLANE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is a non-polyhedron?",
+     "hint": "Look for a surface that is not flat.",
+     "opts": [
+      [
+       "A matchbox",
+       "GEO-SOLID8-POLY-REV"
+      ],
+      [
+       "A prism with triangular ends",
+       "GEO-SOLID8-POLY-BOXONLY"
+      ],
+      [
+       "A marble",
+       null
+      ],
+      [
+       "A pyramid with a square base",
+       "GEO-SOLID8-POLY-BOXONLY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "How many dimensions do a circle and a sphere have?",
+     "hint": "Which of the two can you hold like a ball?",
+     "opts": [
+      [
+       "A circle has 3 and a sphere has 2",
+       "GEO-SOLID8-POLY-PLANE"
+      ],
+      [
+       "A circle has 2 and a sphere also has 2",
+       "GEO-SOLID8-POLY-PLANE"
+      ],
+      [
+       "A circle has 3 and a sphere also has 3",
+       "GEO-SOLID8-POLY-PLANE"
+      ],
+      [
+       "A circle has 2 and a sphere has 3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why is a solid cylinder not a polyhedron?",
+     "hint": "Roll it on the floor. What makes it roll?",
+     "opts": [
+      [
+       "It is not a cube or a cuboid",
+       "GEO-SOLID8-POLY-BOXONLY"
+      ],
+      [
+       "It is often made of metal",
+       "GEO-SOLID8-POLY-STUFF"
+      ],
+      [
+       "It has a curved surface",
+       null
+      ],
+      [
+       "It has only 2 dimensions",
+       "GEO-SOLID8-POLY-PLANE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Which list has only polyhedra?",
+     "hint": "One wrong thing is enough to spoil a list.",
+     "opts": [
+      [
+       "Square, triangle, rectangle",
+       "GEO-SOLID8-POLY-PLANE"
+      ],
+      [
+       "Dice, book, drum",
+       "GEO-SOLID8-POLY-SOMEFLAT"
+      ],
+      [
+       "Ball, egg, marble",
+       "GEO-SOLID8-POLY-REV"
+      ],
+      [
+       "Dice, book, square pyramid",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Sonu says, \"A solid cone is a polyhedron, because its base is flat.\" What is the best reply?",
+     "hint": "Look at the rest of the cone too.",
+     "opts": [
+      [
+       "Wrong, because its other surface is curved",
+       null
+      ],
+      [
+       "Wrong, because a cone is a 2-D figure",
+       "GEO-SOLID8-POLY-PLANE"
+      ],
+      [
+       "Wrong, because only cubes and cuboids are polyhedra",
+       "GEO-SOLID8-POLY-BOXONLY"
+      ],
+      [
+       "Right, because one flat face is enough",
+       "GEO-SOLID8-POLY-SOMEFLAT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Two pencil boxes have the same cuboid shape. One is plastic and the other is steel. Which statement is right?",
+     "hint": "Does the name depend on the faces or on something else?",
+     "opts": [
+      [
+       "Neither is a polyhedron, because people have made them",
+       "GEO-SOLID8-POLY-STUFF"
+      ],
+      [
+       "Both are polyhedra, because all their faces are flat",
+       null
+      ],
+      [
+       "Only the steel one is a polyhedron, because it is hard",
+       "GEO-SOLID8-POLY-STUFF"
+      ],
+      [
+       "Both are non-polyhedra, because all their faces are flat",
+       "GEO-SOLID8-POLY-REV"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Here are seven solids: a brick, a dice, a square pyramid, a prism with triangular ends, a drum, a ball and an egg. How many of them are polyhedra?",
+     "hint": "Put a tick only if every face is flat.",
+     "check": "sum([1, 1, 1, 1, 0, 0, 0]) == 4",
+     "opts": [
+      [
+       "5",
+       "GEO-SOLID8-POLY-SOMEFLAT"
+      ],
+      [
+       "2",
+       "GEO-SOLID8-POLY-BOXONLY"
+      ],
+      [
+       "4",
+       null
+      ],
+      [
+       "3",
+       "GEO-SOLID8-POLY-REV"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A solid piece of wood has 5 flat faces and 1 curved face. Is it a polyhedron?",
+     "hint": "What must be true of every face?",
+     "check": "5 + 1 == 6 and 5 < 6",
+     "opts": [
+      [
+       "Yes, because it has a curved face",
+       "GEO-SOLID8-POLY-REV"
+      ],
+      [
+       "No, because all its faces must be flat",
+       null
+      ],
+      [
+       "No, because only cubes and cuboids are polyhedra",
+       "GEO-SOLID8-POLY-BOXONLY"
+      ],
+      [
+       "Yes, because most of its faces are flat",
+       "GEO-SOLID8-POLY-SOMEFLAT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A solid wooden cuboid is a polyhedron. A round hole is now made right through it, from one face to the opposite face. Is it still a polyhedron?",
+     "hint": "Run a finger round the inside of the hole.",
+     "check": "6 + 1 == 7 and 6 < 7",
+     "opts": [
+      [
+       "Yes, because it now has a curved surface",
+       "GEO-SOLID8-POLY-REV"
+      ],
+      [
+       "Yes, because its outer faces are still flat",
+       "GEO-SOLID8-POLY-SOMEFLAT"
+      ],
+      [
+       "No, because it now has less wood and weighs less",
+       "GEO-SOLID8-POLY-STUFF"
+      ],
+      [
+       "No, because the inside of the hole is curved",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Solid P has 4 flat faces and no curved one. Q has 2 flat faces and 1 curved one. R has only 1 curved surface. S has 12 flat faces and no curved one. Which of them are polyhedra?",
+     "hint": "Look at the curved faces first.",
+     "check": "[k for k, curved in ((1, 0), (2, 1), (3, 1), (4, 0)) if curved == 0] == [1, 4]",
+     "opts": [
+      [
+       "Only Q and R",
+       "GEO-SOLID8-POLY-REV"
+      ],
+      [
+       "None, as none of them has the 6 faces of a box",
+       "GEO-SOLID8-POLY-BOXONLY"
+      ],
+      [
+       "Only P, Q and S",
+       "GEO-SOLID8-POLY-SOMEFLAT"
+      ],
+      [
+       "Only P and S",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "13.4",
+   "seq": 4,
+   "facts_from": "pp. 290-291",
+   "name": "Faces, edges and vertices",
+   "mistakes": [
+    {
+     "code": "GEO-SOLID8-FEV-WORD",
+     "short": "NOT",
+     "text": "Exchanges the words face, edge and vertex, so gives the number of one when another is asked"
+    },
+    {
+     "code": "GEO-SOLID8-FEV-SEEN",
+     "short": "CE",
+     "text": "Counts only the parts seen in a drawing or from one place, and leaves out the hidden ones"
+    },
+    {
+     "code": "GEO-SOLID8-FEV-TWICE",
+     "short": "CE",
+     "text": "Counts an edge or a vertex again for each face it belongs to, instead of only once"
+    },
+    {
+     "code": "GEO-SOLID8-FEV-PART",
+     "short": "CE",
+     "text": "Counts only a part of the solid: the side faces without the base or the top, or only the edges and corners of the base"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What do we call the line where two flat faces of a solid meet?",
+     "hint": "Run your finger along the place where two walls meet.",
+     "opts": [
+      [
+       "An edge",
+       null
+      ],
+      [
+       "A face",
+       "GEO-SOLID8-FEV-WORD"
+      ],
+      [
+       "A vertex",
+       "GEO-SOLID8-FEV-WORD"
+      ],
+      [
+       "Two edges, one for each face",
+       "GEO-SOLID8-FEV-TWICE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "How many edges does a cube have?",
+     "hint": "Count the top, the bottom and the standing ones.",
+     "opts": [
+      [
+       "8",
+       "GEO-SOLID8-FEV-WORD"
+      ],
+      [
+       "12",
+       null
+      ],
+      [
+       "24",
+       "GEO-SOLID8-FEV-TWICE"
+      ],
+      [
+       "9",
+       "GEO-SOLID8-FEV-SEEN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In a drawing of a cuboid box, 7 corners can be seen. How many vertices does the box have?",
+     "hint": "How many corners are at the top, and how many at the bottom?",
+     "check": "4 + 4 == 8",
+     "opts": [
+      [
+       "7",
+       "GEO-SOLID8-FEV-SEEN"
+      ],
+      [
+       "12",
+       "GEO-SOLID8-FEV-WORD"
+      ],
+      [
+       "8",
+       null
+      ],
+      [
+       "4",
+       "GEO-SOLID8-FEV-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A square pyramid has a square base and 4 triangular sides. In a drawing, only 2 of the triangles can be seen. How many faces does it have?",
+     "hint": "Do not forget what it stands on.",
+     "check": "1 + 4 == 5",
+     "opts": [
+      [
+       "4",
+       "GEO-SOLID8-FEV-PART"
+      ],
+      [
+       "5",
+       null
+      ],
+      [
+       "2",
+       "GEO-SOLID8-FEV-SEEN"
+      ],
+      [
+       "8",
+       "GEO-SOLID8-FEV-WORD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A solid has 2 triangular ends and 3 rectangular sides. How many edges does it have?",
+     "hint": "Count the edges of each end, and then those that join the ends.",
+     "check": "(2*3 + 3*4)//2 == 9",
+     "opts": [
+      [
+       "18",
+       "GEO-SOLID8-FEV-TWICE"
+      ],
+      [
+       "5",
+       "GEO-SOLID8-FEV-WORD"
+      ],
+      [
+       "3",
+       "GEO-SOLID8-FEV-PART"
+      ],
+      [
+       "9",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Tara makes the frame of a cuboid with sticks for the edges and clay balls for the corners. What does she need?",
+     "hint": "Each stick joins two corners.",
+     "check": "6*4//2 == 12 and 6*4//3 == 8",
+     "opts": [
+      [
+       "8 sticks and 12 balls",
+       "GEO-SOLID8-FEV-WORD"
+      ],
+      [
+       "4 sticks and 4 balls",
+       "GEO-SOLID8-FEV-PART"
+      ],
+      [
+       "12 sticks and 8 balls",
+       null
+      ],
+      [
+       "24 sticks and 24 balls",
+       "GEO-SOLID8-FEV-TWICE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A new pencil that is not sharpened is a solid with two hexagon ends and 6 flat sides. How many faces does it have?",
+     "hint": "Add the sides and the ends.",
+     "check": "6 + 2 == 8",
+     "opts": [
+      [
+       "8",
+       null
+      ],
+      [
+       "6",
+       "GEO-SOLID8-FEV-PART"
+      ],
+      [
+       "12",
+       "GEO-SOLID8-FEV-WORD"
+      ],
+      [
+       "18",
+       "GEO-SOLID8-FEV-WORD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A solid has 4 triangles as its faces. Mohan says, \"Each triangle has 3 sides, so the solid has 4 × 3 = 12 edges.\" What is right?",
+     "hint": "How many faces meet at one edge?",
+     "check": "4*3//2 == 6",
+     "opts": [
+      [
+       "It has 3 edges, as only those of the base count",
+       "GEO-SOLID8-FEV-PART"
+      ],
+      [
+       "It has 6 edges, as each edge belongs to two faces",
+       null
+      ],
+      [
+       "It has 4 edges, as edges are the corners where faces meet",
+       "GEO-SOLID8-FEV-WORD"
+      ],
+      [
+       "He is right, as each triangle has 3 edges of its own",
+       "GEO-SOLID8-FEV-TWICE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Which statement about a cuboid is right?",
+     "hint": "Look at one edge of a box and the faces beside it.",
+     "opts": [
+      [
+       "It has 24 edges, as each of its 6 faces has 4 edges",
+       "GEO-SOLID8-FEV-TWICE"
+      ],
+      [
+       "Each of its edges is shared by two faces",
+       null
+      ],
+      [
+       "Its top and bottom do not count as faces",
+       "GEO-SOLID8-FEV-PART"
+      ],
+      [
+       "Each of its faces is a line where two edges meet",
+       "GEO-SOLID8-FEV-WORD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A thread is pasted once along every edge of a solid cube. Each edge is 5 cm long. How much thread is needed?",
+     "hint": "First find how many edges there are in all.",
+     "check": "12*5 == 60",
+     "opts": [
+      [
+       "60 cm",
+       null
+      ],
+      [
+       "120 cm",
+       "GEO-SOLID8-FEV-TWICE"
+      ],
+      [
+       "40 cm",
+       "GEO-SOLID8-FEV-WORD"
+      ],
+      [
+       "45 cm",
+       "GEO-SOLID8-FEV-SEEN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Anu looks at a drawing of a cube on her page. She says that a cube has 3 faces, 9 edges and 7 vertices. What is the best reply?",
+     "hint": "What does the drawing not show?",
+     "check": "6 - 3 == 3 and 12 - 9 == 3 and 8 - 7 == 1",
+     "opts": [
+      [
+       "A cube has 6 faces, 12 edges and 8 vertices, as some are hidden",
+       null
+      ],
+      [
+       "A cube has 6 faces, 24 edges and 24 vertices, as each face has 4 of each",
+       "GEO-SOLID8-FEV-TWICE"
+      ],
+      [
+       "A cube has 6 faces, 8 edges and 12 vertices, as edges are its corners",
+       "GEO-SOLID8-FEV-WORD"
+      ],
+      [
+       "She is right, as only the parts that can be seen should be counted",
+       "GEO-SOLID8-FEV-SEEN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A solid stands on a square face. In all, it has 6 square faces and 8 triangular faces, and no others. How many edges does it have?",
+     "hint": "Add the sides of all the faces. How many times did you count each edge?",
+     "check": "(6*4 + 8*3)//2 == 24",
+     "opts": [
+      [
+       "48",
+       "GEO-SOLID8-FEV-TWICE"
+      ],
+      [
+       "24",
+       null
+      ],
+      [
+       "14",
+       "GEO-SOLID8-FEV-WORD"
+      ],
+      [
+       "4",
+       "GEO-SOLID8-FEV-PART"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1008 @@
+{
+ "class": 8,
+ "subject": "Mathematics",
+ "chapter_no": 5,
+ "chapter_name": "Comparing Quantities using Proportion",
+ "source": "SCERT Telangana, Mathematics Class VIII, English medium, 2025-26 edition, Chapter 5 Comparing Quantities using Proportion, pp. 117-122 (sections 5.8 to 5.10, Exercise 5.3) and the summary on p. 123",
+ "block": "C - the compound interest formula and its uses",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "5.9",
+   "seq": 9,
+   "facts_from": "pp. 117-118",
+   "name": "Deducing the compound interest formula",
+   "mistakes": [
+    {
+     "code": "NUM-PCT8-CF-MULT",
+     "short": "CON",
+     "text": "Multiplies by the number of years, or adds the yearly rates together, instead of multiplying by (1 + R/100) once for each year"
+    },
+    {
+     "code": "NUM-PCT8-CF-FACTOR",
+     "short": "CON",
+     "text": "Leaves out the 1 and multiplies by R/100 instead of by (1 + R/100)"
+    },
+    {
+     "code": "NUM-PCT8-CF-DEC",
+     "short": "CE",
+     "text": "Writes the number to multiply by wrongly: takes 7% more as 1.7 or as 107 instead of 1.07"
+    },
+    {
+     "code": "NUM-PCT8-CF-MINUS",
+     "short": "STEP",
+     "text": "Mixes up the amount and the compound interest: forgets to take away the principal, or takes it away when the amount is asked"
+    },
+    {
+     "code": "NUM-PCT8-CF-YEARS",
+     "short": "STEP",
+     "text": "Uses the wrong number of years as the power, for example one year too few"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "P is the principal, R is the rate per annum and n is the number of years. Which formula gives the amount at compound interest?",
+     "hint": "The amount grows by the same number of times each year.",
+     "opts": [
+      [
+       "P(1 + R/100)^n",
+       null
+      ],
+      [
+       "P(1 + R/100)^n − P",
+       "NUM-PCT8-CF-MINUS"
+      ],
+      [
+       "P(1 + R/100) × n",
+       "NUM-PCT8-CF-MULT"
+      ],
+      [
+       "P(R/100)^n",
+       "NUM-PCT8-CF-FACTOR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Compound interest = P(1 + R/100)^n − P. Why is P taken away at the end?",
+     "hint": "What does P(1 + R/100)^n give?",
+     "opts": [
+      [
+       "To make up for counting P once in every year",
+       "NUM-PCT8-CF-MULT"
+      ],
+      [
+       "To leave only the interest",
+       null
+      ],
+      [
+       "To get the whole amount to be paid",
+       "NUM-PCT8-CF-MINUS"
+      ],
+      [
+       "To leave out the interest of the first year",
+       "NUM-PCT8-CF-YEARS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the amount when ₹2,000 is invested for 2 years at 10% per annum, compounded annually.",
+     "hint": "Multiply by 110/100 for each year.",
+     "check": "2000*110/100*110/100 == 2420",
+     "opts": [
+      [
+       "₹2,400",
+       "NUM-PCT8-CF-MULT"
+      ],
+      [
+       "₹20",
+       "NUM-PCT8-CF-FACTOR"
+      ],
+      [
+       "₹2,420",
+       null
+      ],
+      [
+       "₹420",
+       "NUM-PCT8-CF-MINUS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A sum grows at 4% per annum compound interest. By which number is it multiplied each year?",
+     "hint": "₹100 becomes ₹104.",
+     "check": "(100 + 4)/100 == 1.04",
+     "opts": [
+      [
+       "1.4",
+       "NUM-PCT8-CF-DEC"
+      ],
+      [
+       "0.04",
+       "NUM-PCT8-CF-FACTOR"
+      ],
+      [
+       "104",
+       "NUM-PCT8-CF-DEC"
+      ],
+      [
+       "1.04",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which working gives the amount on ₹700 after 3 years at 5% per annum compound interest?",
+     "hint": "The sum grows once in every year.",
+     "check": "isclose(700*105/100*105/100*105/100, 700*(1 + 5/100)**3)",
+     "opts": [
+      [
+       "700 × 105/100 × 105/100",
+       "NUM-PCT8-CF-YEARS"
+      ],
+      [
+       "700 × 105/100 × 105/100 × 105/100",
+       null
+      ],
+      [
+       "700 × 105/100 × 3",
+       "NUM-PCT8-CF-MULT"
+      ],
+      [
+       "700 × 5/100 × 5/100 × 5/100",
+       "NUM-PCT8-CF-FACTOR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the compound interest on ₹2,500 for 2 years at 8% per annum.",
+     "hint": "Find the amount first.",
+     "check": "2500*108/100*108/100 - 2500 == 416",
+     "opts": [
+      [
+       "₹416",
+       null
+      ],
+      [
+       "₹200",
+       "NUM-PCT8-CF-YEARS"
+      ],
+      [
+       "₹400",
+       "NUM-PCT8-CF-MULT"
+      ],
+      [
+       "₹2,916",
+       "NUM-PCT8-CF-MINUS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What does ₹8,000 amount to in 3 years at 5% per annum compound interest?",
+     "hint": "How many times must you multiply by 105/100?",
+     "check": "8000*105*105*105 == 9261*100**3",
+     "opts": [
+      [
+       "₹9,200",
+       "NUM-PCT8-CF-MULT"
+      ],
+      [
+       "₹9,261",
+       null
+      ],
+      [
+       "₹8,820",
+       "NUM-PCT8-CF-YEARS"
+      ],
+      [
+       "₹1,261",
+       "NUM-PCT8-CF-MINUS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "The amount after 1 year is A = P(1 + R/100). How do we get the amount after 2 years from A?",
+     "hint": "A is the principal of the second year.",
+     "opts": [
+      [
+       "Multiply A by (1 + R/100)",
+       null
+      ],
+      [
+       "Multiply A by 2",
+       "NUM-PCT8-CF-MULT"
+      ],
+      [
+       "Multiply A by R/100",
+       "NUM-PCT8-CF-FACTOR"
+      ],
+      [
+       "Take P away from A",
+       "NUM-PCT8-CF-MINUS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "An amount is worked out as 6000 × 1.07 × 1.07 × 1.07 × 1.07. What are the rate and the time?",
+     "hint": "What does one 1.07 stand for?",
+     "check": "isclose(6000*1.07*1.07*1.07*1.07, 6000*(1 + 7/100)**4)",
+     "opts": [
+      [
+       "70% per annum for 4 years",
+       "NUM-PCT8-CF-DEC"
+      ],
+      [
+       "7% per annum for 3 years",
+       "NUM-PCT8-CF-YEARS"
+      ],
+      [
+       "7% per annum for 4 years",
+       null
+      ],
+      [
+       "28% per annum for 1 year",
+       "NUM-PCT8-CF-MULT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "At 5% per annum compound interest, a sum becomes ₹4,851 in 2 years. What was the sum?",
+     "hint": "Go back one year at a time.",
+     "check": "4400*105/100*105/100 == 4851",
+     "opts": [
+      [
+       "₹4,410",
+       "NUM-PCT8-CF-MULT"
+      ],
+      [
+       "₹4,620",
+       "NUM-PCT8-CF-YEARS"
+      ],
+      [
+       "₹4,400",
+       null
+      ],
+      [
+       "₹451",
+       "NUM-PCT8-CF-MINUS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Reena finds the amount on ₹1,000 for 2 years at 20% per annum compound interest as 1000 × 1.4 = ₹1,400. What should you tell her?",
+     "hint": "What is the principal of the second year?",
+     "check": "isclose(1000*1.2*1.2, 1440)",
+     "opts": [
+      [
+       "Multiply by 1.2 only one time, to get ₹1,200",
+       "NUM-PCT8-CF-YEARS"
+      ],
+      [
+       "Nothing is wrong, as 20% for 2 years is 40%",
+       "NUM-PCT8-CF-MULT"
+      ],
+      [
+       "Multiply by 0.2 two times, to get ₹40",
+       "NUM-PCT8-CF-FACTOR"
+      ],
+      [
+       "Multiply by 1.2 two times, to get ₹1,440",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "At compound interest, a sum becomes 1.44 times itself in 2 years. What is the rate per annum?",
+     "hint": "Which number multiplied by itself gives 1.44?",
+     "check": "12*12 == 144 and (12 - 10)*100/10 == 20",
+     "opts": [
+      [
+       "20%",
+       null
+      ],
+      [
+       "22%",
+       "NUM-PCT8-CF-MULT"
+      ],
+      [
+       "120%",
+       "NUM-PCT8-CF-FACTOR"
+      ],
+      [
+       "44%",
+       "NUM-PCT8-CF-YEARS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.10",
+   "seq": 10,
+   "facts_from": "pp. 118-120, 122",
+   "name": "Interest compounded annually or half yearly",
+   "mistakes": [
+    {
+     "code": "NUM-PCT8-HY-RATE",
+     "short": "CON",
+     "text": "Keeps the full yearly rate for every half year or quarter, instead of taking only that part of the yearly rate"
+    },
+    {
+     "code": "NUM-PCT8-HY-TIME",
+     "short": "CON",
+     "text": "Takes the smaller rate but does not increase the number of conversion periods: counts one for each year, instead of two (or four)"
+    },
+    {
+     "code": "NUM-PCT8-HY-NONE",
+     "short": "CON",
+     "text": "Does not notice that the interest is compounded half yearly or quarterly, and works with the yearly rate and the number of years"
+    },
+    {
+     "code": "NUM-PCT8-HY-FRAC",
+     "short": "STEP",
+     "text": "Goes wrong with the part of a year that is left: drops the extra months, counts them as a full year, or works their interest on the first principal"
+    },
+    {
+     "code": "NUM-PCT8-HY-AMT",
+     "short": "STEP",
+     "text": "Mixes up the amount and the compound interest, and gives the one that was not asked"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A sum is lent for 3 years at 6% per annum, compounded half yearly. What rate is used each time, and how many times is interest added?",
+     "hint": "A year has two half years.",
+     "check": "6/2 == 3 and 3*2 == 6",
+     "opts": [
+      [
+       "6%, 6 times",
+       "NUM-PCT8-HY-RATE"
+      ],
+      [
+       "3%, 3 times",
+       "NUM-PCT8-HY-TIME"
+      ],
+      [
+       "6%, 3 times",
+       "NUM-PCT8-HY-NONE"
+      ],
+      [
+       "3%, 6 times",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Interest is compounded half yearly. What happens at the end of the first 6 months?",
+     "hint": "Half a year is one conversion period here.",
+     "opts": [
+      [
+       "Nothing is added, as a full year is not over",
+       "NUM-PCT8-HY-NONE"
+      ],
+      [
+       "Interest for half a year is added to the principal",
+       null
+      ],
+      [
+       "Interest at the full yearly rate is added to the principal",
+       "NUM-PCT8-HY-RATE"
+      ],
+      [
+       "Interest is added, but it is not added again at the end of the year",
+       "NUM-PCT8-HY-TIME"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the amount on ₹2,000 after 1 year at 10% per annum, compounded half yearly.",
+     "hint": "Use 5%, and count the half years.",
+     "check": "2000*105/100*105/100 == 2205",
+     "opts": [
+      [
+       "₹2,200",
+       "NUM-PCT8-HY-NONE"
+      ],
+      [
+       "₹2,420",
+       "NUM-PCT8-HY-RATE"
+      ],
+      [
+       "₹2,100",
+       "NUM-PCT8-HY-TIME"
+      ],
+      [
+       "₹2,205",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "How many conversion periods are there in 1 1/2 years if the interest is compounded half yearly?",
+     "hint": "How many times do 6 months fit in 18 months?",
+     "check": "18//6 == 3",
+     "opts": [
+      [
+       "1 1/2",
+       "NUM-PCT8-HY-TIME"
+      ],
+      [
+       "2",
+       "NUM-PCT8-HY-FRAC"
+      ],
+      [
+       "3",
+       null
+      ],
+      [
+       "4",
+       "NUM-PCT8-HY-FRAC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A sum is lent for 1 year at 10% per annum. How does the interest change if it is compounded half yearly and not annually?",
+     "hint": "In the second half year, interest is also earned on the first interest.",
+     "opts": [
+      [
+       "It becomes a little more",
+       null
+      ],
+      [
+       "It becomes more than double, as 10% is charged two times",
+       "NUM-PCT8-HY-RATE"
+      ],
+      [
+       "It stays the same, as the rate is still 10%",
+       "NUM-PCT8-HY-NONE"
+      ],
+      [
+       "It becomes half, as only 5% is charged",
+       "NUM-PCT8-HY-TIME"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the compound interest on ₹8,000 for 1 1/2 years at 10% per annum, compounded half yearly.",
+     "hint": "There are 3 conversion periods.",
+     "check": "8000*105*105*105 == 9261*100**3 and 9261 - 8000 == 1261",
+     "opts": [
+      [
+       "₹1,261",
+       null
+      ],
+      [
+       "₹9,261",
+       "NUM-PCT8-HY-AMT"
+      ],
+      [
+       "₹820",
+       "NUM-PCT8-HY-FRAC"
+      ],
+      [
+       "₹2,648",
+       "NUM-PCT8-HY-RATE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the compound interest on ₹10,000 for 6 months at 8% per annum, compounded quarterly.",
+     "hint": "A quarter is 3 months.",
+     "check": "10000*102/100*102/100 - 10000 == 404",
+     "opts": [
+      [
+       "₹200",
+       "NUM-PCT8-HY-TIME"
+      ],
+      [
+       "₹10,404",
+       "NUM-PCT8-HY-AMT"
+      ],
+      [
+       "₹404",
+       null
+      ],
+      [
+       "₹1,664",
+       "NUM-PCT8-HY-RATE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Money is lent for 2 years 9 months, compounded annually. How do we find the amount?",
+     "hint": "A power like 2 3/4 is not easy to use. Split the time.",
+     "opts": [
+      [
+       "Find the amount for 2 years, then add 9 months' interest on the first sum",
+       "NUM-PCT8-HY-FRAC"
+      ],
+      [
+       "Find the amount for 2 years, and leave out the 9 months",
+       "NUM-PCT8-HY-FRAC"
+      ],
+      [
+       "Find the amount for 3 years, as 9 months is nearly a year",
+       "NUM-PCT8-HY-FRAC"
+      ],
+      [
+       "Find the amount for 2 years, then add simple interest on it for 9 months",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the amount on ₹10,000 after 2 years 6 months at 10% per annum, compounded annually.",
+     "hint": "For the last 6 months use simple interest on the amount after 2 years.",
+     "check": "12100 == 10000*110/100*110/100 and 12100 + 12100*10/100/2 == 12705",
+     "opts": [
+      [
+       "₹13,310",
+       "NUM-PCT8-HY-FRAC"
+      ],
+      [
+       "₹12,705",
+       null
+      ],
+      [
+       "₹2,705",
+       "NUM-PCT8-HY-AMT"
+      ],
+      [
+       "₹12,600",
+       "NUM-PCT8-HY-FRAC"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "₹20,000 is lent for 1 year at 10% per annum. How much more interest is paid if it is compounded half yearly and not annually?",
+     "hint": "Find both amounts.",
+     "check": "20000*105/100*105/100 - 20000*110/100 == 50",
+     "opts": [
+      [
+       "₹0",
+       "NUM-PCT8-HY-NONE"
+      ],
+      [
+       "₹22,050",
+       "NUM-PCT8-HY-AMT"
+      ],
+      [
+       "₹2,200",
+       "NUM-PCT8-HY-RATE"
+      ],
+      [
+       "₹50",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Bank A gives 12% per annum compounded half yearly. Bank B gives 12.5% per annum compounded annually. Which bank gives more interest on ₹10,000 in 1 year, and by how much?",
+     "hint": "Find the interest from each bank.",
+     "check": "10000*12.5/100 - (10000*106/100*106/100 - 10000) == 14",
+     "opts": [
+      [
+       "Bank B, by ₹50",
+       "NUM-PCT8-HY-NONE"
+      ],
+      [
+       "Bank B, by ₹14",
+       null
+      ],
+      [
+       "Bank B, by ₹650",
+       "NUM-PCT8-HY-TIME"
+      ],
+      [
+       "Bank A, by ₹1,294",
+       "NUM-PCT8-HY-RATE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Sunil finds the amount on ₹5,000 for 1 year at 8% per annum, compounded half yearly, as 5000 × 1.08 × 1.08. What should be changed?",
+     "hint": "What is the rate for 6 months?",
+     "check": "isclose(5000*1.04*1.04, 5000*(1 + 4/100)**2) and 8/2 == 4",
+     "opts": [
+      [
+       "Use 1.04 in place of 1.08, but only one time",
+       "NUM-PCT8-HY-TIME"
+      ],
+      [
+       "Nothing, as 8% is charged in each half year",
+       "NUM-PCT8-HY-RATE"
+      ],
+      [
+       "Use 1.04 in place of 1.08, two times",
+       null
+      ],
+      [
+       "Use 1.08, but only one time",
+       "NUM-PCT8-HY-NONE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.11",
+   "seq": 11,
+   "facts_from": "pp. 120-122",
+   "name": "Applications of the compound interest formula",
+   "mistakes": [
+    {
+     "code": "NUM-PCT8-GR-SIGN",
+     "short": "CON",
+     "text": "Uses growth for a decrease or a decrease for growth: 1 + R/100 where the value falls, or 1 − R/100 where it rises"
+    },
+    {
+     "code": "NUM-PCT8-GR-FLAT",
+     "short": "CON",
+     "text": "Takes the same change in every step, worked on the first value, instead of on the value just before"
+    },
+    {
+     "code": "NUM-PCT8-GR-PART",
+     "short": "STEP",
+     "text": "Mixes up the change and the new value: gives only the increase or decrease for the value, or the value for the change"
+    },
+    {
+     "code": "NUM-PCT8-GR-STEP",
+     "short": "STEP",
+     "text": "Takes the wrong number of steps: one year, hour or bounce too few or too many"
+    },
+    {
+     "code": "NUM-PCT8-GR-REV",
+     "short": "CON",
+     "text": "Thinks a fall of some percent undoes a rise of the same percent, and goes back in time by taking the percent off the new value"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A fridge was bought for ₹18,000. Its value falls by 5% in a year. What is its value after 1 year?",
+     "hint": "Find 5% of ₹18,000 first.",
+     "check": "18000*95/100 == 17100",
+     "opts": [
+      [
+       "₹900",
+       "NUM-PCT8-GR-PART"
+      ],
+      [
+       "₹16,245",
+       "NUM-PCT8-GR-STEP"
+      ],
+      [
+       "₹18,900",
+       "NUM-PCT8-GR-SIGN"
+      ],
+      [
+       "₹17,100",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What does depreciation of a machine mean?",
+     "hint": "Think of what an old phone sells for.",
+     "opts": [
+      [
+       "Its value that is left after some years",
+       "NUM-PCT8-GR-PART"
+      ],
+      [
+       "Its value goes down, and later comes back by itself",
+       "NUM-PCT8-GR-REV"
+      ],
+      [
+       "Its value goes down with use and age",
+       null
+      ],
+      [
+       "Its value goes up with use and age",
+       "NUM-PCT8-GR-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The population of a town is 10,000. It increases by 4% every year. What will it be after 2 years?",
+     "hint": "The second increase is on the new population.",
+     "check": "10000*104/100*104/100 == 10816",
+     "opts": [
+      [
+       "10,800",
+       "NUM-PCT8-GR-FLAT"
+      ],
+      [
+       "10,816",
+       null
+      ],
+      [
+       "816",
+       "NUM-PCT8-GR-PART"
+      ],
+      [
+       "10,400",
+       "NUM-PCT8-GR-STEP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A machine loses 10% of its value every year. By which number do we multiply its value to get its value one year later?",
+     "hint": "If it is worth ₹100 now, what is it worth after a year?",
+     "check": "(100 - 10)/100 == 0.9",
+     "opts": [
+      [
+       "1.1",
+       "NUM-PCT8-GR-SIGN"
+      ],
+      [
+       "0.9",
+       null
+      ],
+      [
+       "0.1",
+       "NUM-PCT8-GR-PART"
+      ],
+      [
+       "0.81",
+       "NUM-PCT8-GR-STEP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A ball is dropped from a height of 10 m. After each bounce it rises to 80% of the height before. How high does it rise after the second bounce?",
+     "hint": "Find the height after the first bounce.",
+     "check": "10*80/100*80/100 == 6.4",
+     "opts": [
+      [
+       "8 m",
+       "NUM-PCT8-GR-STEP"
+      ],
+      [
+       "6 m",
+       "NUM-PCT8-GR-FLAT"
+      ],
+      [
+       "6.4 m",
+       null
+      ],
+      [
+       "3.6 m",
+       "NUM-PCT8-GR-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "There are 40,000 bacteria in a dish. They increase by 5% every hour. By how many do they increase in 2 hours?",
+     "hint": "Find the number after 2 hours first.",
+     "check": "40000*105/100*105/100 - 40000 == 4100",
+     "opts": [
+      [
+       "4,000",
+       "NUM-PCT8-GR-FLAT"
+      ],
+      [
+       "44,100",
+       "NUM-PCT8-GR-PART"
+      ],
+      [
+       "4,100",
+       null
+      ],
+      [
+       "2,000",
+       "NUM-PCT8-GR-STEP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A machine is worth ₹50,000. Its value falls by 10% every year. What is it worth after 3 years?",
+     "hint": "Multiply by 90/100 for each year.",
+     "check": "50000*90*90*90 == 36450*100**3",
+     "opts": [
+      [
+       "₹66,550",
+       "NUM-PCT8-GR-SIGN"
+      ],
+      [
+       "₹35,000",
+       "NUM-PCT8-GR-FLAT"
+      ],
+      [
+       "₹40,500",
+       "NUM-PCT8-GR-STEP"
+      ],
+      [
+       "₹36,450",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The population of a town is 20,000. It rises by 10% in the first year and falls by 10% in the second year. What is it after the 2 years?",
+     "hint": "On which number is the second 10% taken?",
+     "check": "20000*110/100*90/100 == 19800",
+     "opts": [
+      [
+       "19,800",
+       null
+      ],
+      [
+       "20,000",
+       "NUM-PCT8-GR-REV"
+      ],
+      [
+       "24,200",
+       "NUM-PCT8-GR-SIGN"
+      ],
+      [
+       "22,000",
+       "NUM-PCT8-GR-STEP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In which of these do we multiply by (1 − 8/100) again and again?",
+     "hint": "Look for something that falls by a percent each time.",
+     "opts": [
+      [
+       "A car loses 8% of its value every year",
+       null
+      ],
+      [
+       "A town's population grows by 8% every year",
+       "NUM-PCT8-GR-SIGN"
+      ],
+      [
+       "A bank adds 8% compound interest every year",
+       "NUM-PCT8-GR-SIGN"
+      ],
+      [
+       "A car loses ₹8,000 of its value every year",
+       "NUM-PCT8-GR-FLAT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The population of a town grew by 10% every year and is now 12,100. What was it 2 years ago?",
+     "hint": "Which number, made 10% bigger two times, gives 12,100?",
+     "check": "10000*110/100*110/100 == 12100",
+     "opts": [
+      [
+       "9,801",
+       "NUM-PCT8-GR-REV"
+      ],
+      [
+       "10,000",
+       null
+      ],
+      [
+       "11,000",
+       "NUM-PCT8-GR-STEP"
+      ],
+      [
+       "14,641",
+       "NUM-PCT8-GR-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A shop raises the price of a ₹500 bag by 20%. Later it cuts the new price by 20%. Meena says, \"The price is ₹500 again.\" What is the best reply?",
+     "hint": "Find the price after each change.",
+     "check": "500*120/100*80/100 == 480",
+     "opts": [
+      [
+       "The price is now ₹720, as it changes by 20% two times",
+       "NUM-PCT8-GR-SIGN"
+      ],
+      [
+       "She is right, as a rise of 20% and a cut of 20% cancel each other",
+       "NUM-PCT8-GR-REV"
+      ],
+      [
+       "The price is now ₹600, as only the first 20% counts",
+       "NUM-PCT8-GR-STEP"
+      ],
+      [
+       "The price is now ₹480, as 20% of a bigger price is cut",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A car is worth ₹4,00,000. Its value falls by 20% every year. After how many full years is it worth less than half of this for the first time?",
+     "hint": "Work out the value year by year.",
+     "check": "400000*80**3 >= 200000*100**3 and 400000*80**4 < 200000*100**4",
+     "opts": [
+      [
+       "4",
+       null
+      ],
+      [
+       "3",
+       "NUM-PCT8-GR-FLAT"
+      ],
+      [
+       "5",
+       "NUM-PCT8-GR-STEP"
+      ],
+      [
+       "1",
+       "NUM-PCT8-GR-PART"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1007 @@
+{
+ "class": 8,
+ "subject": "Mathematics",
+ "chapter_no": 7,
+ "chapter_name": "Frequency Distribution Tables and Graphs",
+ "source": "SCERT Telangana, Mathematics Class VIII, English medium, 2025-26 edition, Chapter 7 Frequency Distribution Tables and Graphs, pp. 173-174 and 176-181 (sections 7.5.1.3, 7.5.2, 7.5.3 and 7.5.4, Exercise 7.3) and the summary on pp. 182-183",
+ "block": "D - unequal classes, frequency polygon, frequency curve and ogive",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "7.11",
+   "seq": 11,
+   "facts_from": "pp. 173-174",
+   "name": "Histogram with varying class intervals",
+   "mistakes": [
+    {
+     "code": "STA-DATA8-VAR-RAW",
+     "short": "CON",
+     "text": "Uses the frequency itself as the height of the rectangle, or takes the tallest rectangle for the greatest frequency, although the class lengths differ, instead of using frequency density"
+    },
+    {
+     "code": "STA-DATA8-VAR-NOLEAST",
+     "short": "STEP",
+     "text": "Divides the frequency by the class length and stops there, or multiplies back without dividing by the least length, instead of also using the least class length as the unit"
+    },
+    {
+     "code": "STA-DATA8-VAR-TURNED",
+     "short": "CE",
+     "text": "Turns the rule upside down: divides the length by the frequency, or multiplies by the class length and divides by the least length, so that a longer class gets a taller rectangle"
+    },
+    {
+     "code": "STA-DATA8-VAR-EQUALBASE",
+     "short": "CON",
+     "text": "Thinks that all bases must have the same width, instead of a base as long as its class"
+    },
+    {
+     "code": "STA-DATA8-VAR-UPPER",
+     "short": "CE",
+     "text": "Takes a boundary of a class, or the length of the first class, for the class length that is needed, instead of upper boundary minus lower boundary"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "The classes of a table have different lengths, and the least class length is taken as the unit. How do we find the height of a rectangle in the histogram?",
+     "hint": "The least class length is taken as 1 unit.",
+     "opts": [
+      [
+       "The frequency itself, as in any histogram",
+       "STA-DATA8-VAR-RAW"
+      ],
+      [
+       "Frequency ÷ class length × least class length",
+       null
+      ],
+      [
+       "Frequency ÷ class length, and nothing more",
+       "STA-DATA8-VAR-NOLEAST"
+      ],
+      [
+       "Frequency × class length ÷ least class length",
+       "STA-DATA8-VAR-TURNED"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Marks are grouped as 0-35, 35-50, 50-60 and 60-100. Why should the frequencies not be used directly as the heights in a histogram?",
+     "hint": "Subtract the boundaries of each class.",
+     "opts": [
+      [
+       "The classes end at different numbers",
+       "STA-DATA8-VAR-UPPER"
+      ],
+      [
+       "The bases must first be made equally wide",
+       "STA-DATA8-VAR-EQUALBASE"
+      ],
+      [
+       "There is no reason; they should be used directly",
+       "STA-DATA8-VAR-RAW"
+      ],
+      [
+       "The classes have different lengths",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The classes of a table are 0-20, 20-30, 30-45 and 45-50. What is the least class length?",
+     "hint": "Find the length of each class.",
+     "check": "min(20 - 0, 30 - 20, 45 - 30, 50 - 45) == 5",
+     "opts": [
+      [
+       "5",
+       null
+      ],
+      [
+       "20",
+       "STA-DATA8-VAR-UPPER"
+      ],
+      [
+       "0",
+       "STA-DATA8-VAR-UPPER"
+      ],
+      [
+       "12.5",
+       "STA-DATA8-VAR-EQUALBASE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In a table the least class length is 10. The class 40-60 has frequency 18. How high is its rectangle, in units of frequency?",
+     "hint": "How many tens long is this class?",
+     "check": "18/(60 - 40)*10 == 9",
+     "opts": [
+      [
+       "9",
+       null
+      ],
+      [
+       "18",
+       "STA-DATA8-VAR-RAW"
+      ],
+      [
+       "0.9",
+       "STA-DATA8-VAR-NOLEAST"
+      ],
+      [
+       "36",
+       "STA-DATA8-VAR-TURNED"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In a histogram with unequal classes, 1 cm on the X-axis stands for 10 marks. How wide is the base for the class 60-100?",
+     "hint": "How long is this class?",
+     "check": "(100 - 60)/10 == 4",
+     "opts": [
+      [
+       "1 cm",
+       "STA-DATA8-VAR-EQUALBASE"
+      ],
+      [
+       "10 cm",
+       "STA-DATA8-VAR-UPPER"
+      ],
+      [
+       "6 cm",
+       "STA-DATA8-VAR-UPPER"
+      ],
+      [
+       "4 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A table shows 0-20: 30 people, 20-30: 24, 30-60: 36, 60-100: 32. Which class gets the tallest rectangle in a correct histogram?",
+     "hint": "Find the height for each class, with 10 as the unit.",
+     "check": "[30/20*10, 24/10*10, 36/30*10, 32/40*10] == [15, 24, 12, 8]",
+     "opts": [
+      [
+       "30-60",
+       "STA-DATA8-VAR-RAW"
+      ],
+      [
+       "0-20",
+       "STA-DATA8-VAR-UPPER"
+      ],
+      [
+       "60-100",
+       "STA-DATA8-VAR-TURNED"
+      ],
+      [
+       "20-30",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In a histogram with unequal classes the least class length, 5, was taken as the unit. The rectangle for the class 30-50 is 6 units high. What is the frequency of this class?",
+     "hint": "Work backwards from the rule.",
+     "check": "24/(50 - 30)*5 == 6",
+     "opts": [
+      [
+       "6",
+       "STA-DATA8-VAR-RAW"
+      ],
+      [
+       "24",
+       null
+      ],
+      [
+       "120",
+       "STA-DATA8-VAR-NOLEAST"
+      ],
+      [
+       "1.5",
+       "STA-DATA8-VAR-TURNED"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The classes 0-10 and 10-40 both have the frequency 24. How do their rectangles compare in a correct histogram?",
+     "hint": "Over how long a base is each 24 spread?",
+     "check": "isclose((24/10)/(24/30), 3)",
+     "opts": [
+      [
+       "The first is 3 times as tall as the second",
+       null
+      ],
+      [
+       "The first is 4 times as tall as the second",
+       "STA-DATA8-VAR-UPPER"
+      ],
+      [
+       "The second is 3 times as tall as the first",
+       "STA-DATA8-VAR-TURNED"
+      ],
+      [
+       "Both are equally tall",
+       "STA-DATA8-VAR-RAW"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In a table the least class length is 5. The class 15-35 has frequency 28. How high is its rectangle, in units of frequency?",
+     "hint": "Divide first, and then use the least length.",
+     "check": "isclose(28/(35 - 15)*5, 7)",
+     "opts": [
+      [
+       "7",
+       null
+      ],
+      [
+       "28",
+       "STA-DATA8-VAR-RAW"
+      ],
+      [
+       "1.4",
+       "STA-DATA8-VAR-NOLEAST"
+      ],
+      [
+       "112",
+       "STA-DATA8-VAR-TURNED"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In a histogram the classes 0-10, 10-30 and 30-60 have rectangles 6, 9 and 5 units high. The least class length, 10, was taken as the unit. How many observations are there in all?",
+     "hint": "Find the frequency of each class first.",
+     "check": "6*10/10 + 9*20/10 + 5*30/10 == 39",
+     "opts": [
+      [
+       "20",
+       "STA-DATA8-VAR-RAW"
+      ],
+      [
+       "390",
+       "STA-DATA8-VAR-NOLEAST"
+      ],
+      [
+       "39",
+       null
+      ],
+      [
+       "63",
+       "STA-DATA8-VAR-UPPER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A correct histogram is drawn for 0-20: 12 people, 20-30: 15 and 30-70: 28. Ravi sees that the rectangle on 20-30 is the tallest. He says, \"Most people are in 20-30.\" Which reply is correct?",
+     "hint": "Heights and frequencies are not the same here.",
+     "check": "[12/20*10, 15/10*10, 28/40*10] == [6, 15, 7] and 28 > 15 > 12",
+     "opts": [
+      [
+       "He is right; the tallest rectangle has the most people",
+       "STA-DATA8-VAR-RAW"
+      ],
+      [
+       "He is wrong; bases of different widths are a mistake here",
+       "STA-DATA8-VAR-EQUALBASE"
+      ],
+      [
+       "He is wrong; the shortest rectangle, 0-20, has the most people",
+       "STA-DATA8-VAR-TURNED"
+      ],
+      [
+       "He is wrong; most people are in 30-70, on a longer base",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A table shows 0-5: 4, 5-15: 12 and 15-35: 20. Meena takes 5 as the unit length and gets the heights 4, 6 and 5. Arun takes 10 as the unit length and gets 8, 12 and 10. Who can be right?",
+     "hint": "Compare Arun's heights with Meena's, one by one.",
+     "check": "[4/5*5, 12/10*5, 20/20*5] == [4, 6, 5] and [4/5*10, 12/10*10, 20/20*10] == [8, 12, 10]",
+     "opts": [
+      [
+       "Neither, as the heights must be 4, 12 and 20",
+       "STA-DATA8-VAR-RAW"
+      ],
+      [
+       "Both, as all of Arun's heights are twice Meena's",
+       null
+      ],
+      [
+       "Neither, as the heights must be 0.8, 1.2 and 1",
+       "STA-DATA8-VAR-NOLEAST"
+      ],
+      [
+       "Neither, as the heights must be 4, 24 and 80",
+       "STA-DATA8-VAR-TURNED"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.12",
+   "seq": 12,
+   "facts_from": "pp. 176-179",
+   "name": "Frequency polygon and frequency curve",
+   "mistakes": [
+    {
+     "code": "STA-DATA8-POL-ENDS",
+     "short": "CON",
+     "text": "Plots the frequency above the beginning or the end of the class, instead of above its class mark"
+    },
+    {
+     "code": "STA-DATA8-POL-OPEN",
+     "short": "STEP",
+     "text": "Finishes the polygon wrongly: leaves it open, goes to (0, 0) or straight down below the first or the last point, or counts the imagined classes as part of the data, instead of ending at the class marks of an imagined class with frequency 0 on each side"
+    },
+    {
+     "code": "STA-DATA8-POL-MIDDLE",
+     "short": "CE",
+     "text": "Works out the class mark or the class around it wrongly: rounds it off, takes half the length for it, goes a whole length away from it instead of half, or goes half a length the wrong way"
+    },
+    {
+     "code": "STA-DATA8-POL-SWAP",
+     "short": "NOT",
+     "text": "Swaps the two numbers of a point: writes (frequency, class mark) instead of (class mark, frequency)"
+    },
+    {
+     "code": "STA-DATA8-POL-CURVE",
+     "short": "CON",
+     "text": "Mixes up polygon, curve and histogram: joins a polygon by free hand or a curve by a ruler, or thinks that a histogram must be drawn first"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is marked on the X-axis when we plot the points of a frequency polygon?",
+     "hint": "Each class is shown by one number.",
+     "opts": [
+      [
+       "The lower boundaries",
+       "STA-DATA8-POL-ENDS"
+      ],
+      [
+       "The upper boundaries",
+       "STA-DATA8-POL-ENDS"
+      ],
+      [
+       "The frequencies",
+       "STA-DATA8-POL-SWAP"
+      ],
+      [
+       "The class marks",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The class 10-20 has frequency 5. Which point do we plot for it in a frequency polygon?",
+     "hint": "Find the class mark first.",
+     "check": "(10 + 20)/2 == 15",
+     "opts": [
+      [
+       "(5, 15)",
+       "STA-DATA8-POL-SWAP"
+      ],
+      [
+       "(20, 5)",
+       "STA-DATA8-POL-ENDS"
+      ],
+      [
+       "(10, 5)",
+       "STA-DATA8-POL-ENDS"
+      ],
+      [
+       "(15, 5)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "How are the points joined in a frequency curve?",
+     "hint": "The name tells you that there are no corners.",
+     "opts": [
+      [
+       "One after another by straight lines with a ruler",
+       "STA-DATA8-POL-CURVE"
+      ],
+      [
+       "By one straight line from the first to the last point",
+       "STA-DATA8-POL-CURVE"
+      ],
+      [
+       "One after another by a smooth line drawn by hand",
+       null
+      ],
+      [
+       "By rectangles that touch one another",
+       "STA-DATA8-POL-CURVE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The first class of a table is 10-20, and all classes have length 10. To finish the frequency polygon we imagine one more class before it. Which point do we plot for this class?",
+     "hint": "What is the class mark of 0-10, and how many are in it?",
+     "check": "(0 + 10)/2 == 5",
+     "opts": [
+      [
+       "(0, 5)",
+       "STA-DATA8-POL-SWAP"
+      ],
+      [
+       "(5, 0)",
+       null
+      ],
+      [
+       "(0, 0)",
+       "STA-DATA8-POL-OPEN"
+      ],
+      [
+       "(10, 0)",
+       "STA-DATA8-POL-ENDS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A histogram is drawn. Which points do we join to get the frequency polygon?",
+     "hint": "The class mark lies in the middle of each base.",
+     "opts": [
+      [
+       "The top right corners of the rectangles",
+       "STA-DATA8-POL-ENDS"
+      ],
+      [
+       "The top left corners of the rectangles",
+       "STA-DATA8-POL-ENDS"
+      ],
+      [
+       "The middle points of the tops of the rectangles",
+       null
+      ],
+      [
+       "Any points on the tops that give a smooth curve",
+       "STA-DATA8-POL-CURVE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The classes of a table are 0-5, 5-10, 10-15, 15-20 and 20-25. At which point on the X-axis does the finished frequency polygon begin?",
+     "hint": "Imagine a class before 0-5, on the negative side.",
+     "check": "(-5 + 0)/2 == -2.5",
+     "opts": [
+      [
+       "(0, 0)",
+       "STA-DATA8-POL-OPEN"
+      ],
+      [
+       "(-2.5, 0)",
+       null
+      ],
+      [
+       "(-5, 0)",
+       "STA-DATA8-POL-ENDS"
+      ],
+      [
+       "(2.5, 0)",
+       "STA-DATA8-POL-OPEN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The inclusive class 21-30 has frequency 9. Which point do we plot for it in a frequency polygon?",
+     "hint": "Take the average of the two limits.",
+     "check": "(21 + 30)/2 == 25.5",
+     "opts": [
+      [
+       "(30.5, 9)",
+       "STA-DATA8-POL-ENDS"
+      ],
+      [
+       "(25.5, 9)",
+       null
+      ],
+      [
+       "(25, 9)",
+       "STA-DATA8-POL-MIDDLE"
+      ],
+      [
+       "(9, 25.5)",
+       "STA-DATA8-POL-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A frequency polygon goes through (8, 0), (12, 6), (16, 11), (20, 9), (24, 4) and (28, 0). All classes have the same length. Which class has the greatest frequency?",
+     "hint": "How long is each class, and where is its middle?",
+     "check": "max(6, 11, 9, 4) == 11 and 16 - 4/2 == 14 and 16 + 4/2 == 18",
+     "opts": [
+      [
+       "16-20",
+       "STA-DATA8-POL-ENDS"
+      ],
+      [
+       "12-16",
+       "STA-DATA8-POL-ENDS"
+      ],
+      [
+       "14-18",
+       null
+      ],
+      [
+       "12-20",
+       "STA-DATA8-POL-MIDDLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Can we draw a frequency polygon without drawing a histogram first?",
+     "hint": "What do we need for each point?",
+     "opts": [
+      [
+       "Yes, by plotting the frequencies above the upper boundaries",
+       "STA-DATA8-POL-ENDS"
+      ],
+      [
+       "Yes, by plotting the frequencies above the class marks",
+       null
+      ],
+      [
+       "Yes, but it is then called a frequency curve",
+       "STA-DATA8-POL-CURVE"
+      ],
+      [
+       "No, as only the tops of rectangles can be joined",
+       "STA-DATA8-POL-CURVE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A histogram has the classes 0-10, 10-20 and 20-30 with frequencies 4, 7 and 5. The frequency polygon is finished correctly on both sides. What is the area under the polygon, in the same units as the histogram?",
+     "hint": "How do the two areas compare?",
+     "check": "10*(4 + 7 + 5) == 160 and 10*(0+4)/2 + 10*(4+7)/2 + 10*(7+5)/2 + 10*(5+0)/2 == 160",
+     "opts": [
+      [
+       "115",
+       "STA-DATA8-POL-OPEN"
+      ],
+      [
+       "160",
+       null
+      ],
+      [
+       "137.5",
+       "STA-DATA8-POL-OPEN"
+      ],
+      [
+       "80",
+       "STA-DATA8-POL-MIDDLE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A table shows 10-20: 5 patients, 20-30: 9 and 30-40: 6. Which student plots the right points for the frequency polygon, before finishing the two ends?",
+     "hint": "Where on the X-axis does each frequency belong?",
+     "check": "[(10+20)/2, (20+30)/2, (30+40)/2] == [15, 25, 35]",
+     "opts": [
+      [
+       "Sita: (15, 5), (25, 9), (35, 6), as each class is shown by its middle",
+       null
+      ],
+      [
+       "Anu: (5, 15), (9, 25), (6, 35), as the frequency is written first",
+       "STA-DATA8-POL-SWAP"
+      ],
+      [
+       "Gopi: (5, 5), (15, 9), (25, 6), as we go back half a length",
+       "STA-DATA8-POL-MIDDLE"
+      ],
+      [
+       "Ravi: (20, 5), (30, 9), (40, 6), as each class is full at its end",
+       "STA-DATA8-POL-ENDS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A finished frequency polygon has the points (7, 0), (13, 4), (19, 10), (25, 6) and (31, 0). All classes have the same length. Between which two boundaries do all the observations lie?",
+     "hint": "Which two points stand for classes that are only imagined?",
+     "check": "13 - 6/2 == 10 and 25 + 6/2 == 28",
+     "opts": [
+      [
+       "10 and 28",
+       null
+      ],
+      [
+       "4 and 34",
+       "STA-DATA8-POL-OPEN"
+      ],
+      [
+       "13 and 25",
+       "STA-DATA8-POL-ENDS"
+      ],
+      [
+       "4 and 10",
+       "STA-DATA8-POL-SWAP"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.13",
+   "seq": 13,
+   "facts_from": "pp. 180-181",
+   "name": "Graph of a cumulative frequency distribution",
+   "mistakes": [
+    {
+     "code": "STA-DATA8-OGV-PLACE",
+     "short": "CON",
+     "text": "Plots a cumulative frequency above the wrong value: above the lower boundary, a limit or the class mark for less than, instead of above the upper boundary (lower boundary for greater than)"
+    },
+    {
+     "code": "STA-DATA8-OGV-PLAIN",
+     "short": "CON",
+     "text": "Plots or reads the frequencies of the single classes, instead of the cumulative frequencies"
+    },
+    {
+     "code": "STA-DATA8-OGV-DIR",
+     "short": "CON",
+     "text": "Mixes up the less than and the greater than curve, instead of less than growing from left to right and greater than falling"
+    },
+    {
+     "code": "STA-DATA8-OGV-ZERO",
+     "short": "CE",
+     "text": "Starts or ends the less than curve wrongly: starts it at (0, 0) or at a class mark as in a polygon, or brings it back down to the X-axis, instead of starting at the lower boundary of the first class with 0"
+    },
+    {
+     "code": "STA-DATA8-OGV-READ",
+     "short": "CE",
+     "text": "Reads a height of the curve wrongly: takes the number up to a value for the number in a class or above that value, or adds heights where they must be subtracted"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which points are plotted for a less than cumulative frequency curve?",
+     "hint": "\"Less than 20\" belongs to the class that ends at 20.",
+     "opts": [
+      [
+       "Lower boundaries with less than cumulative frequencies",
+       "STA-DATA8-OGV-PLACE"
+      ],
+      [
+       "Lower boundaries with greater than cumulative frequencies",
+       "STA-DATA8-OGV-DIR"
+      ],
+      [
+       "Upper boundaries with less than cumulative frequencies",
+       null
+      ],
+      [
+       "Upper boundaries with the frequencies of the classes",
+       "STA-DATA8-OGV-PLAIN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A table shows 0-4 days: 3 tenders, 4-8: 6, 8-12: 11, 12-16: 8, 16-20: 2. Which point do we plot for the class 8-12 on the less than curve?",
+     "hint": "How many came before the end of day 12?",
+     "check": "3 + 6 + 11 == 20",
+     "opts": [
+      [
+       "(12, 20)",
+       null
+      ],
+      [
+       "(8, 21)",
+       "STA-DATA8-OGV-DIR"
+      ],
+      [
+       "(8, 20)",
+       "STA-DATA8-OGV-PLACE"
+      ],
+      [
+       "(12, 11)",
+       "STA-DATA8-OGV-PLAIN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A table shows 0-4 days: 3 tenders, 4-8: 6, 8-12: 11, 12-16: 8, 16-20: 2. Which point do we plot for the class 12-16 on the greater than curve?",
+     "hint": "Which classes begin at day 12 or later?",
+     "check": "8 + 2 == 10",
+     "opts": [
+      [
+       "(12, 10)",
+       null
+      ],
+      [
+       "(12, 8)",
+       "STA-DATA8-OGV-PLAIN"
+      ],
+      [
+       "(16, 10)",
+       "STA-DATA8-OGV-PLACE"
+      ],
+      [
+       "(16, 28)",
+       "STA-DATA8-OGV-DIR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "How does a less than cumulative frequency curve run from left to right?",
+     "hint": "We keep adding frequencies.",
+     "opts": [
+      [
+       "It never goes up",
+       "STA-DATA8-OGV-DIR"
+      ],
+      [
+       "It goes up for big classes and down for small ones",
+       "STA-DATA8-OGV-PLAIN"
+      ],
+      [
+       "It goes up and comes back to the X-axis at the end",
+       "STA-DATA8-OGV-ZERO"
+      ],
+      [
+       "It never goes down",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The first class of a table is 10-20 and the last is 50-60. At which point does the less than curve start?",
+     "hint": "How many observations are less than 10?",
+     "opts": [
+      [
+       "(60, 0)",
+       "STA-DATA8-OGV-DIR"
+      ],
+      [
+       "(10, 0)",
+       null
+      ],
+      [
+       "(0, 0)",
+       "STA-DATA8-OGV-ZERO"
+      ],
+      [
+       "(5, 0)",
+       "STA-DATA8-OGV-ZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A less than curve of the marks of 50 students goes through (30, 24) and (40, 39). How many students have 30 or more marks, but less than 40?",
+     "hint": "How many are added between 30 and 40?",
+     "check": "39 - 24 == 15",
+     "opts": [
+      [
+       "39",
+       "STA-DATA8-OGV-READ"
+      ],
+      [
+       "63",
+       "STA-DATA8-OGV-READ"
+      ],
+      [
+       "11",
+       "STA-DATA8-OGV-READ"
+      ],
+      [
+       "15",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A less than curve of marks goes through (60, 35), and its last point is (100, 80). How many students have 60 or more marks?",
+     "hint": "How many students are there in all?",
+     "check": "80 - 35 == 45",
+     "opts": [
+      [
+       "35",
+       "STA-DATA8-OGV-READ"
+      ],
+      [
+       "80",
+       "STA-DATA8-OGV-READ"
+      ],
+      [
+       "45",
+       null
+      ],
+      [
+       "115",
+       "STA-DATA8-OGV-READ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In a test 2 students got less than 5 marks, 8 less than 10, 18 less than 15, 27 less than 20 and 35 less than 25. What are the frequencies of the classes 0-5, 5-10, 10-15, 15-20 and 20-25?",
+     "hint": "How many are new in each class?",
+     "check": "[2, 8 - 2, 18 - 8, 27 - 18, 35 - 27] == [2, 6, 10, 9, 8]",
+     "opts": [
+      [
+       "2, 8, 18, 27 and 35",
+       "STA-DATA8-OGV-PLAIN"
+      ],
+      [
+       "35, 33, 27, 17 and 8",
+       "STA-DATA8-OGV-DIR"
+      ],
+      [
+       "2, 10, 26, 45 and 62",
+       "STA-DATA8-OGV-READ"
+      ],
+      [
+       "2, 6, 10, 9 and 8",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The first class of a table with the inclusive classes 1-10, 11-20 and 21-30 has frequency 4. Which point do we plot for it on the less than curve?",
+     "hint": "Change the limits into boundaries first.",
+     "check": "(10 + 11)/2 == 10.5",
+     "opts": [
+      [
+       "(0.5, 4)",
+       "STA-DATA8-OGV-PLACE"
+      ],
+      [
+       "(10, 4)",
+       "STA-DATA8-OGV-PLACE"
+      ],
+      [
+       "(10.5, 4)",
+       null
+      ],
+      [
+       "(5.5, 4)",
+       "STA-DATA8-OGV-PLACE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "There are 50 observations. The less than curve goes through (20, 18), and the greater than curve goes through (30, 12). How many observations are 20 or more, but less than 30?",
+     "hint": "Who is left when both groups are taken away?",
+     "check": "50 - 18 - 12 == 20",
+     "opts": [
+      [
+       "6",
+       "STA-DATA8-OGV-DIR"
+      ],
+      [
+       "30",
+       "STA-DATA8-OGV-READ"
+      ],
+      [
+       "20",
+       null
+      ],
+      [
+       "38",
+       "STA-DATA8-OGV-READ"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For the classes 0-10, 10-20, 20-30 and 30-40 with frequencies 4, 7, 12 and 5, Anu plots (5, 4), (15, 11), (25, 23) and (35, 28) for the less than curve. What is the best remark?",
+     "hint": "Are 4 students below 5, or below 10?",
+     "check": "[4, 4 + 7, 4 + 7 + 12, 4 + 7 + 12 + 5] == [4, 11, 23, 28]",
+     "opts": [
+      [
+       "The totals are right, but they belong above 10, 20, 30 and 40",
+       null
+      ],
+      [
+       "The totals are wrong; 4, 7, 12 and 5 must be plotted",
+       "STA-DATA8-OGV-PLAIN"
+      ],
+      [
+       "The totals are right, but they belong above 0, 10, 20 and 30",
+       "STA-DATA8-OGV-PLACE"
+      ],
+      [
+       "All is right, as every such graph is plotted above class marks",
+       "STA-DATA8-OGV-PLACE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A less than curve goes through (0, 0), (10, 5), (20, 12), (30, 30), (40, 36) and (50, 40). Which class has the greatest frequency?",
+     "hint": "Where does the curve rise the most?",
+     "check": "[5 - 0, 12 - 5, 30 - 12, 36 - 30, 40 - 36] == [5, 7, 18, 6, 4]",
+     "opts": [
+      [
+       "40-50, as the curve is the highest there",
+       "STA-DATA8-OGV-READ"
+      ],
+      [
+       "30-40, as the big rise belongs to the class after 30",
+       "STA-DATA8-OGV-PLACE"
+      ],
+      [
+       "20-30, as the curve rises the most there",
+       null
+      ],
+      [
+       "0-10, as the most observations are counted at the start",
+       "STA-DATA8-OGV-DIR"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
