@@ -89,13 +89,13 @@ const period=(o)=>Object.assign({period:2,class:'9',section:'B',subject_id:'soc'
       topics:[{subject:'Mathematics',chapter_no:2,topic:'Degree of a polynomial',times_tested:1,score:0,max:1,state:'open'},{subject:'Mathematics',chapter_no:2,topic:'Recognise a polynomial',times_tested:1,score:1,max:1,state:'strong'}],
       months:[{month:'2026-12',opened:4,closed:0,quizzes:0}]})});
   assert.deepEqual(a.crashed(),[]); t=a.el.textContent;
-  assert.ok(t.includes('Needs attention') && t.includes('class(es) with no attendance today, of 22') && t.includes('1 of 25'),t.slice(0,400));
+  assert.ok(t.includes('Needs attention') && t.includes('Attendance not marked1 of 22') && t.includes('1 of 25'),t.slice(0,400));
   assert.deepEqual(a.nav(),['Attention','School','Analytics','Staff']);
-  assert.ok(!t.includes('Is it being used') && t.includes('Teacher analytics, this week'));
+  assert.ok(t.includes('AnalyticsTeachers, students and classes'));
   // School = the class pages, not the teacher's entry screens
   await a.click('School',true); t=a.el.textContent; assert.deepEqual(a.crashed(),[]);
-  assert.ok(t.includes('School tools') && t.includes('9-T') && t.includes('5 students') && t.includes('No attendance yet today') && t.includes('13 topic(s) to fix') && !t.includes('Teacher Admin Panel'),t.slice(0,500));
-  await a.click('9-T'); t=a.el.textContent; assert.deepEqual(a.crashed(),[]);
+  assert.ok(t.includes('2 classes, 30 students') && t.includes('Learning gaps') && t.includes('9-T') && t.includes('No attendance yet') && t.includes('13 topics to fix') && !t.includes('Teacher Admin Panel'),t.slice(0,500));
+  await a.click('9-T5 students'); t=a.el.textContent; assert.deepEqual(a.crashed(),[]);
   assert.ok(t.includes('Class 9-T') && t.includes('Class teacher: Ms Rao') && t.includes('1. TEST Student One') && t.includes('50% present') && t.includes('4 topic(s) to fix'),t.slice(0,600));
   await a.click('Teachers'); t=a.el.textContent; assert.ok(t.includes('Mathematics') && t.includes('No teacher') && t.includes('Change this in Staff'));
   await a.click('Exams'); t=a.el.textContent; assert.ok(t.includes('class average 69%') && t.includes('TEST paper') && t.includes('4 of 5 (80%) sheets marked'),t.slice(0,900));
@@ -110,16 +110,17 @@ const period=(o)=>Object.assign({period:2,class:'9',section:'B',subject_id:'soc'
   await a.click('Mistakes',true); assert.ok(a.el.textContent.includes('No exam has been marked question by question yet')); assert.deepEqual(a.crashed(),[]);
   await a.click('Record',true); t=a.el.textContent; assert.deepEqual(a.crashed(),[]);
   assert.ok(t.includes('Student login: TEST01') && t.includes('never signed in') && t.includes('Parent: TEST Parent') && t.includes('No homework has been set'),t.slice(0,1200));
-  await a.click('← Class'); assert.ok(a.el.textContent.includes('Class teacher: Ms Rao'));
-  await a.click('← All classes'); assert.ok(a.el.textContent.includes('School tools'));
+  await a.click('Class',true); assert.ok(a.el.textContent.includes('Class teacher: Ms Rao'));
+  await a.click('All classes',true); assert.ok(a.el.textContent.includes('2 classes, 30 students'));
   // school tools: the principal gets no Marks, Attendance or Homework entry tabs
   await a.click('Exam papers'); t=a.el.textContent; assert.deepEqual(a.crashed(),[]);
-  assert.ok(t.includes('Exam papers, learning gaps, recordings') && !a.el.querySelector('button[data-tool="marks"]') && !a.el.querySelector('button[data-tool="attend"]') && a.el.querySelector('button[data-tool="gaps"]'),t.slice(0,400));
+  assert.ok(t.includes('Exam papers') && a.el.querySelector('button[data-tool="exams"]').getAttribute('aria-pressed')==='true' && !a.el.querySelector('button[data-tool="marks"]') && !a.el.querySelector('button[data-tool="attend"]') && a.el.querySelector('button[data-tool="gaps"]'),t.slice(0,400));
   assert.deepEqual(a.nav(),['Attention','School','Analytics','Staff']);
-  await a.click('← School'); assert.ok(a.el.textContent.includes('School tools'));
+  await a.click('School',true); assert.ok(a.el.textContent.includes('2 classes, 30 students'));
   // from Needs attention, a class chip opens that class
   await a.click('Attention',true); assert.ok(a.el.textContent.includes('Needs attention'));
-  await a.click('9-A ›'); assert.ok(a.el.textContent.includes('Class 9-A'),'the chip opens the class page'); assert.deepEqual(a.crashed(),[]);
+  await a.click('Attendance not marked'); { const chip=a.el.querySelector('[data-need="missing"] .os-chips button'); assert.equal(chip.textContent,'9-A'); await act(async()=>{ chip.dispatchEvent(new a.dom.window.MouseEvent('click',{bubbles:true})); }); await act(async()=>{ await new Promise(r=>setTimeout(r,60)); }); }
+  assert.ok(a.el.textContent.includes('Class 9-A') && a.el.textContent.includes('Class teacher'),'the chip opens the class page'); assert.deepEqual(a.crashed(),[]);
   console.log('2 ok  principal: Needs attention, School = class pages, class -> student -> back, tools without entry tabs, chips open classes');
 
   // 3. Students, parents and office staff are where they were.

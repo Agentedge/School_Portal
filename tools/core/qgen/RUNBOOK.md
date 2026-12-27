@@ -42,3 +42,20 @@ the online copy is garbled where the facts matter; a diagram is needed to ask th
 
 Never: load anything into the database, change `index.html`, touch student data, or mark a block drafted
 with fewer questions than the contract asks without a `no_hard_reason`.
+
+# Classes 6 to 10 from the 2025-26 books (from 27 Dec 2026)
+
+Same rules and checks as above, with these differences.
+
+1. Take the first `to do` line in the section "Classes 6 to 10, from the 2025-26 textbooks" of `PROGRESS.md`.
+2. The books are the SCERT Telangana 2025-26 English medium editions, read from the full PDF, not through a web reader.
+   Use the topic codes, names and order that are in the database; do not make new ones.
+3. Write the block as a short text draft and turn it into the batch file with `text_to_batch.py` (it deals out the place of
+   the right answer evenly and warns when the right answer is too often the longest). The named mistakes, the pages
+   (`facts_from`) and the source line in the batch file take the place of the chapter's `.md` brief.
+4. Mistake codes are new for every topic and never repeat a code of another class (`check_map.py` finds repeats).
+5. Both blind checks, each by a fresh agent given only its sheet, as in step 6 above.
+6. Write the block's file in `mistake_map/links/` (`check_map.py before ...` lists the earlier mistakes on its route), settle
+   the waiting lines that point at its topics, and run `check_map.py`.
+7. A topic that needs a picture is asked in words when that is honest, or marked `blocked`.
+8. One branch, pull request and merge for each block, or for two to four blocks written side by side. Change only this folder.

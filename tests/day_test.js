@@ -141,10 +141,10 @@ const today=(o)=>Object.assign({date:'2026-12-09',weekday:3,max_period:7,timetab
   db=mk({principal_today:()=>({date:'2026-12-09',school_day:true,sections_total:22,absent_today:0,attendance_missing:[],absent_streak:[],teachers_absent:[],
     approvals:{students:0,syllabus:0},recordings:{failed:0,stuck:0,waiting_teacher:0},fees_overdue:{students:0,installments:0},usage:{teachers:25,signed_in_week:25,timetable_set:25,rows:[]}})});
   v=await mount(db,'PrincipalToday',{onOpenTool:()=>{}}); t=v.el.textContent;
-  assert.ok(t.includes('Nothing needs you right now') && t.includes('25 of 25') && !t.includes('no attendance today') && !t.includes('waiting for your approval') && !t.includes('never signed in'),t);
+  assert.ok(t.includes('Nothing needs you right now') && t.includes('25 of 25') && !t.includes('Attendance not marked') && !t.includes('Requests to approve') && !t.includes('never signed in'),t);
   jumps=[];
   db=mk({principal_today:()=>({date:'2026-12-09',school_day:true,sections_total:22,absent_today:14,
-    attendance_missing:Array.from({length:10},(_,i)=>({class:String(i+1),section:'A',students:20})),
+    attendance_missing:Array.from({length:14},(_,i)=>({class:String(i+1),section:'A',students:20})),
     absent_streak:[{student_id:'s1',name:'Asha Rao',class:'9',section:'A',days:4,since:'2026-12-04'}],
     teachers_absent:[{name:'K Indira Kumari',status:'Leave'}], approvals:{students:2,syllabus:1}, recordings:{failed:1,stuck:1,waiting_teacher:0},
     fees_overdue:{students:12,installments:15},
@@ -155,17 +155,21 @@ const today=(o)=>Object.assign({date:'2026-12-09',weekday:3,max_period:7,timetab
       {student_id:'s1',student:'Asha Rao',parent:'Ravi Rao',has_number:true,text:"St. Stephen's School · Wed 9 Dec\nAsha · Class 9A\nAttendance: absent in period 3. Present in 6 of 7.\nNo homework was given today."},
       {student_id:'s2',student:'Bala K',parent:'',has_number:false,text:'x'}]})});
   v=await mount(db,'PrincipalToday',{onOpenTool:(a,b,c)=>jumps.push([a,b,c])}); t=v.el.textContent;
-  for (const x of ['Needs attention','Wednesday, 9 Dec','10class(es) with no attendance today, of 22','1-A','Show all 10','1student(s) absent 3 or more days in a row','Asha Rao · 9-A4 days','1teacher(s) away today','K Indira Kumari · Leave',
-    '3request(s) waiting for your approval','2 student change(s) from the office · 1 syllabus change(s) from teachers','2class recording(s) did not go through','12student(s) with fees past the due date','15 instalment(s) overdue',
-    '3 of 25','teachers signed in this week','1 of 25','14','1 teacher(s) have never signed in']) assert.ok(t.includes(x),'missing: '+x+'\n'+t);
-  assert.ok(!t.includes('Nothing needs you') && !t.includes('9-A'.repeat(2)) && !t.includes('10-A'),'only the first eight classes until asked');
-  await click(v.el,'Show all 10'); assert.ok(v.el.textContent.includes('10-A'));
+  for (const x of ['Needs attention','Wednesday, 9 Dec','Attendance not marked14 of 22','Absent 3 days or more1 student','Teachers away today1 teacher','Requests to approve3 requests','Recordings that did not go through2','Fees past the due date12 students',
+    '3 of 25','Teachers signed in','1 of 25','Timetables set','14','Absent today','A dark room has no attendance yet']) assert.ok(t.includes(x),'missing: '+x+'\n'+t);
+  assert.ok(!t.includes('Nothing needs you') && !t.includes('1-A') && !t.includes('Asha Rao'),'the lists stay closed until asked');
+  for (const x of ['Attendance not marked','Absent 3 days or more','Teachers away today','Requests to approve','Recordings that did not go through','Fees past the due date']) await click(v.el,x);
+  t=v.el.textContent;
+  for (const x of ['1-A','12-A','Show all 14','Asha Rao, 9-A4 days','K Indira KumariLeave','Student changes from the office2','Syllabus changes from teachers1','Failed1','Not processed for over an hour1','Instalments overdue15'])
+    assert.ok(t.includes(x),'missing: '+x+'\n'+t);
+  assert.ok(!t.includes('13-A'),'only the first twelve classes until asked');
+  await click(v.el,'Show all 14'); assert.ok(v.el.textContent.includes('13-A'));
   assert.equal([...v.el.querySelectorAll('a')].filter(a=>a.href.includes('agent-edge-unified')).length,2);
-  await click(v.el,'Open Sakha recordings'); assert.deepEqual(jumps,[['sakha',null,null]]);
-  await click(v.el,'Show each teacher'); t=v.el.textContent;
-  assert.ok(t.includes('Laxmi Swaroopayesterday') && t.includes('4 period(s) of attendance · 1 homework · 2 recording(s)') && t.includes('Fareenanever signed in') && t.includes('· no timetable'),t);
+  await click(v.el,'Open recordings'); assert.deepEqual(jumps,[['sakha',null,null]]);
+  await click(v.el,'Teachers signed in'); t=v.el.textContent;
+  assert.ok(t.includes('1 teacher never signed in') && t.includes('Laxmi Swaroopa4 attendance, 1 homework, 2 recordingsyesterday') && t.includes('Fareena0 attendance, 0 homework, 0 recordings, no timetablenever signed in'),t);
   // 6. The parent message preview says plainly that nothing is sent, and never shows a phone number.
-  await click(v.el,"See today's message to parents"); t=v.el.textContent;
+  await click(v.el,"Today's message to parents"); t=v.el.textContent;
   assert.deepEqual({c:last(db,'parent_messages_preview').p_class,s:last(db,'parent_messages_preview').p_section},{c:'9',s:'A'});
   for (const x of ['Preview only. Nothing is sent to any parent yet','2 message(s) · 1 parent(s) have no phone number on record','To: Ravi Rao','Attendance: absent in period 3. Present in 6 of 7.','To: parent not recorded','No number'])
     assert.ok(t.includes(x),'missing: '+x+'\n'+t);

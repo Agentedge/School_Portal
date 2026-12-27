@@ -1,5 +1,5 @@
 -- 065_mistake_fixes.sql  (2026-12-27)
--- Stage 28. NOT APPLIED. Written for the owner's review; run it only after he approves it.
+-- Stage 28. The owner asked for it to go live on 2026-12-27.
 -- A fix = one common mistake, shown with a picture the student moves, two check questions and one video.
 -- It starts from the mistake, not from a lesson. Six to begin with, all Class 9: three in Mathematics, three in Hindi.
 --   1. The marks suggest which students need a fix.
@@ -7,8 +7,11 @@
 --      Each subject teacher approves for their own class (the owner's decision, 2026-12-27).
 --   3. Only then can those students see it. Passing the two check questions is recorded. It never closes a gap or a habit:
 --      the practice quizzes, the teacher's decision and the re-test stay exactly as they are.
+-- The first six are different: the owner approved them himself on 2026-12-27, so every Class 9 student can open them without
+-- a teacher. That is recorded on the fix as the owner's approval, never as a teacher's check. No teacher has read these six yet.
+-- It holds for the version he approved only. A changed fix, and every later fix, waits for a teacher as described above.
 -- The portal does not store what a student wrote, so a fix shows a common wrong answer, never the student's own.
--- Additive: three new tables, five new functions. No existing table, function or record is changed.
+-- Additive: three new tables, six new functions. No existing table, function or record is changed.
 
 BEGIN;
 
@@ -25,6 +28,8 @@ CREATE TABLE IF NOT EXISTS ae_curriculum.mistake_fixes (
   version         int NOT NULL DEFAULT 1,  -- raise it when the content changes: every class then needs its teacher's check again
   sort            int NOT NULL DEFAULT 0,
   is_active       boolean NOT NULL DEFAULT true,
+  owner_version   int,                     -- the version the owner approved for every student of the class; NULL = a teacher has to check it first
+  owner_at        timestamptz,
   updated_at      timestamptz NOT NULL DEFAULT now()
 );
 
@@ -40,7 +45,7 @@ CREATE TABLE IF NOT EXISTS biz_001.mistake_fix_checks (
   PRIMARY KEY (fix_id, class, section)
 );
 
--- One row = this student has been given this fix.
+-- One row = a teacher gave this student this fix, or (given_by NULL) the student opened an owner-approved one and passed its check.
 CREATE TABLE IF NOT EXISTS biz_001.mistake_fix_students (
   business_id text NOT NULL DEFAULT 'biz_001',
   fix_id      text NOT NULL REFERENCES ae_curriculum.mistake_fixes(id) ON DELETE CASCADE,
@@ -65,6 +70,21 @@ LANGUAGE sql STABLE SECURITY DEFINER SET search_path = '' AS $$
                     ORDER BY coalesce(sb.is_active, true) DESC LIMIT 1), false);
 $$;
 
+-- internal: the students of a class-section whose marks point to this fix
+CREATE OR REPLACE FUNCTION biz_001.mistake_fix_marked(p_fix_id text, p_class text, p_section text) RETURNS SETOF uuid
+LANGUAGE sql STABLE SECURITY DEFINER SET search_path = '' AS $$
+  SELECT DISTINCT x.student_id FROM ae_curriculum.mistake_fixes f CROSS JOIN LATERAL (
+      SELECT g.student_id FROM biz_001.learning_gaps g
+        JOIN biz_001.subjects sb ON sb.subject_id = g.subject_id AND lower(btrim(sb.subject_name)) = lower(btrim(f.subject_name))
+       WHERE g.status <> 'closed' AND f.error_code = ANY (g.error_codes)
+         AND (f.sub_concept_ids IS NULL OR g.sub_concept_id = ANY (f.sub_concept_ids))
+      UNION ALL
+      SELECT h.student_id FROM biz_001.mistake_habits h
+       WHERE f.sub_concept_ids IS NULL AND h.status <> 'closed' AND h.code = f.error_code AND lower(btrim(h.subject_name)) = lower(btrim(f.subject_name))) x
+    JOIN biz_001.student_profiles sp ON sp.entity_id = x.student_id AND sp.class = p_class AND sp.section = p_section AND sp.enrollment_status = 'enrolled'
+   WHERE f.id = p_fix_id AND f.class = p_class;
+$$;
+
 -- staff: the fixes of a class, whom the marks suggest, who has each one and who has passed its check
 CREATE OR REPLACE FUNCTION biz_001.mistake_fixes_class(p_class text, p_section text) RETURNS jsonb
 LANGUAGE plpgsql STABLE SECURITY DEFINER SET search_path = '' AS $$
@@ -84,19 +104,12 @@ BEGIN
         'meaning', (SELECT ec.meaning FROM ae_curriculum.error_codes ec WHERE ec.code = f.error_code
                        AND ec.subject_group = CASE WHEN f.subject_name IN ('Telugu', 'Hindi') THEN 'Regional Language' ELSE f.subject_name END LIMIT 1),
         'by_topic', f.sub_concept_ids IS NOT NULL,
+        'open', f.owner_version IS NOT DISTINCT FROM f.version,          -- approved by the owner: every student of the class can open it
         'can_give', biz_001.mistake_fix_can_give(f.subject_name, p_class, p_section),
         'checked_at', (SELECT c.checked_at FROM biz_001.mistake_fix_checks c
                         WHERE c.fix_id = f.id AND c.class = p_class AND c.section = p_section AND c.version = f.version),
-        'suggested', (SELECT coalesce(jsonb_agg(DISTINCT x.student_id), '[]'::jsonb) FROM (
-             SELECT g.student_id FROM biz_001.learning_gaps g
-               JOIN biz_001.subjects sb ON sb.subject_id = g.subject_id AND lower(btrim(sb.subject_name)) = lower(btrim(f.subject_name))
-              WHERE g.status <> 'closed' AND f.error_code = ANY (g.error_codes)
-                AND (f.sub_concept_ids IS NULL OR g.sub_concept_id = ANY (f.sub_concept_ids))
-             UNION ALL
-             SELECT h.student_id FROM biz_001.mistake_habits h
-              WHERE f.sub_concept_ids IS NULL AND h.status <> 'closed' AND h.code = f.error_code AND lower(btrim(h.subject_name)) = lower(btrim(f.subject_name))) x
-             JOIN biz_001.student_profiles sp ON sp.entity_id = x.student_id AND sp.class = p_class AND sp.section = p_section AND sp.enrollment_status = 'enrolled'),
-        'given', (SELECT coalesce(jsonb_agg(jsonb_build_object('id', s.student_id, 'passed', s.passed_at IS NOT NULL)), '[]'::jsonb)
+        'suggested', (SELECT coalesce(jsonb_agg(m), '[]'::jsonb) FROM biz_001.mistake_fix_marked(f.id, p_class, p_section) m),
+        'given', (SELECT coalesce(jsonb_agg(jsonb_build_object('id', s.student_id, 'passed', s.passed_at IS NOT NULL, 'self', s.given_by IS NULL)), '[]'::jsonb)
                     FROM biz_001.mistake_fix_students s
                     JOIN biz_001.student_profiles sp ON sp.entity_id = s.student_id AND sp.class = p_class AND sp.section = p_section AND sp.enrollment_status = 'enrolled'
                    WHERE s.fix_id = f.id)) ORDER BY f.sort), '[]'::jsonb)
@@ -118,7 +131,8 @@ BEGIN
                WHERE sp.entity_id = i AND sp.class = p_class AND sp.section = p_section AND sp.enrollment_status = 'enrolled')) THEN
     RAISE EXCEPTION 'A student in the list is not in this class' USING ERRCODE = '22023';
   END IF;
-  IF NOT EXISTS (SELECT 1 FROM biz_001.mistake_fix_checks c WHERE c.fix_id = p_fix_id AND c.class = p_class AND c.section = p_section AND c.version = v_f.version) THEN
+  IF v_f.owner_version IS DISTINCT FROM v_f.version
+     AND NOT EXISTS (SELECT 1 FROM biz_001.mistake_fix_checks c WHERE c.fix_id = p_fix_id AND c.class = p_class AND c.section = p_section AND c.version = v_f.version) THEN
     IF p_ticks IS DISTINCT FROM ARRAY[true, true, true] THEN
       RAISE EXCEPTION 'Check the wording, the picture and the video before students see it' USING ERRCODE = '22023';
     END IF;
@@ -133,23 +147,33 @@ BEGIN
                                        WHERE s.fix_id = p_fix_id AND sp.class = p_class AND sp.section = p_section));
 END $$;
 
--- student: the fixes given to the student who is signed in. Anyone else gets an empty list (parents too, until the owner decides).
+-- student: the fixes the student who is signed in can open. Anyone else gets an empty list (parents too, until the owner decides).
+-- 'from' says why it is there: 'teacher' gave it, their 'marks' point to it, or it is a 'common' one the owner opened to the whole class.
+-- 'others' counts classmates only where the exact mistake is known: the marks name the topic, or the teacher chose the students.
 CREATE OR REPLACE FUNCTION biz_001.my_mistake_fixes() RETURNS jsonb
 LANGUAGE plpgsql STABLE SECURITY DEFINER SET search_path = '' AS $$
-DECLARE v_me uuid;
+DECLARE v_me uuid; v_class text; v_section text;
 BEGIN
   IF biz_001.get_user_role() IS DISTINCT FROM 'Student' THEN RETURN '[]'::jsonb; END IF;
   v_me := biz_001.get_own_entity_id();
-  RETURN (SELECT coalesce(jsonb_agg(jsonb_build_object('id', f.id, 'subject', f.subject_name, 'name', f.name, 'picture', f.picture, 'content', f.content - 'teach',
-              'passed', s.passed_at IS NOT NULL,
-              'others', (SELECT count(*) FROM biz_001.mistake_fix_students o JOIN biz_001.student_profiles op ON op.entity_id = o.student_id
-                          WHERE o.fix_id = f.id AND o.student_id <> v_me AND op.class = sp.class AND op.section = sp.section AND op.enrollment_status = 'enrolled'))
-            ORDER BY s.passed_at IS NOT NULL, f.sort), '[]'::jsonb)
-    FROM biz_001.mistake_fix_students s
-    JOIN biz_001.student_profiles sp ON sp.entity_id = s.student_id AND sp.enrollment_status = 'enrolled'
-    JOIN ae_curriculum.mistake_fixes f ON f.id = s.fix_id AND f.is_active
-    JOIN biz_001.mistake_fix_checks c ON c.fix_id = f.id AND c.class = sp.class AND c.section = sp.section AND c.version = f.version
-   WHERE s.student_id = v_me);
+  SELECT sp.class, sp.section INTO v_class, v_section FROM biz_001.student_profiles sp WHERE sp.entity_id = v_me AND sp.enrollment_status = 'enrolled';
+  IF NOT FOUND THEN RETURN '[]'::jsonb; END IF;
+  RETURN (SELECT coalesce(jsonb_agg(jsonb_build_object('id', z.id, 'subject', z.subject_name, 'name', z.name, 'picture', z.picture, 'content', z.content - 'teach',
+              'passed', z.passed, 'from', z.why, 'by_topic', z.by_topic, 'meaning', z.meaning,
+              'others', CASE WHEN z.why = 'common' OR (z.why = 'marks' AND NOT z.by_topic) THEN 0 ELSE
+                 (SELECT count(*) FROM biz_001.student_profiles op WHERE op.class = v_class AND op.section = v_section AND op.enrollment_status = 'enrolled' AND op.entity_id <> v_me
+                     AND (EXISTS (SELECT 1 FROM biz_001.mistake_fix_students o WHERE o.fix_id = z.id AND o.student_id = op.entity_id AND o.given_by IS NOT NULL)
+                       OR (z.by_topic AND op.entity_id IN (SELECT biz_001.mistake_fix_marked(z.id, v_class, v_section))))) END)
+            ORDER BY z.passed, z.why = 'common', z.sort), '[]'::jsonb)
+    FROM (SELECT f.id, f.subject_name, f.name, f.picture, f.content, f.sort, s.passed_at IS NOT NULL AS passed, f.sub_concept_ids IS NOT NULL AS by_topic,
+                 (SELECT ec.meaning FROM ae_curriculum.error_codes ec WHERE ec.code = f.error_code
+                     AND ec.subject_group = CASE WHEN f.subject_name IN ('Telugu', 'Hindi') THEN 'Regional Language' ELSE f.subject_name END LIMIT 1) AS meaning,
+                 CASE WHEN s.given_by IS NOT NULL THEN 'teacher' WHEN v_me IN (SELECT biz_001.mistake_fix_marked(f.id, v_class, v_section)) THEN 'marks' ELSE 'common' END AS why
+            FROM ae_curriculum.mistake_fixes f
+            LEFT JOIN biz_001.mistake_fix_students s ON s.fix_id = f.id AND s.student_id = v_me
+           WHERE f.is_active AND f.class = v_class
+             AND (f.owner_version = f.version
+                  OR (s.student_id IS NOT NULL AND EXISTS (SELECT 1 FROM biz_001.mistake_fix_checks c WHERE c.fix_id = f.id AND c.class = v_class AND c.section = v_section AND c.version = f.version)))) z);
 END $$;
 
 -- student: the two check questions are answered. The answers (option numbers, from 0) are checked again here.
@@ -157,27 +181,29 @@ CREATE OR REPLACE FUNCTION biz_001.mistake_fix_done(p_fix_id text, p_answers int
 LANGUAGE plpgsql SECURITY DEFINER SET search_path = '' AS $$
 DECLARE v_me uuid := biz_001.get_own_entity_id(); v_checks jsonb; v_ok boolean;
 BEGIN
-  SELECT f.content->'checks' INTO v_checks FROM biz_001.mistake_fix_students s
-    JOIN biz_001.student_profiles sp ON sp.entity_id = s.student_id
-    JOIN ae_curriculum.mistake_fixes f ON f.id = s.fix_id AND f.is_active
-    JOIN biz_001.mistake_fix_checks c ON c.fix_id = f.id AND c.class = sp.class AND c.section = sp.section AND c.version = f.version
-   WHERE s.fix_id = p_fix_id AND s.student_id = v_me AND biz_001.get_user_role() = 'Student';
+  SELECT f.content->'checks' INTO v_checks FROM ae_curriculum.mistake_fixes f
+    JOIN biz_001.student_profiles sp ON sp.entity_id = v_me AND sp.class = f.class AND sp.enrollment_status = 'enrolled'
+   WHERE f.id = p_fix_id AND f.is_active AND biz_001.get_user_role() = 'Student'
+     AND (f.owner_version = f.version
+          OR (EXISTS (SELECT 1 FROM biz_001.mistake_fix_students s WHERE s.fix_id = f.id AND s.student_id = v_me)
+              AND EXISTS (SELECT 1 FROM biz_001.mistake_fix_checks c WHERE c.fix_id = f.id AND c.class = sp.class AND c.section = sp.section AND c.version = f.version)));
   IF NOT FOUND THEN RAISE EXCEPTION 'This fix has not been given to you' USING ERRCODE = '42501'; END IF;
   SELECT coalesce(array_length(p_answers, 1), 0) = jsonb_array_length(v_checks)
          AND bool_and(coalesce((k.q->'options'->(p_answers[k.n::int])->>'ok')::boolean, false)) INTO v_ok
     FROM jsonb_array_elements(v_checks) WITH ORDINALITY AS k(q, n);
   IF v_ok THEN
-    UPDATE biz_001.mistake_fix_students SET passed_at = coalesce(passed_at, now()) WHERE fix_id = p_fix_id AND student_id = v_me;
+    INSERT INTO biz_001.mistake_fix_students AS s (fix_id, student_id, passed_at) VALUES (p_fix_id, v_me, now())
+    ON CONFLICT (fix_id, student_id) DO UPDATE SET passed_at = coalesce(s.passed_at, now());
   END IF;
   RETURN jsonb_build_object('passed', coalesce(v_ok, false));
 END $$;
 
-REVOKE ALL ON FUNCTION biz_001.mistake_fix_can_give(text, text, text), biz_001.mistake_fixes_class(text, text), biz_001.mistake_fix_give(text, text, text, uuid[], boolean[]),
+REVOKE ALL ON FUNCTION biz_001.mistake_fix_can_give(text, text, text), biz_001.mistake_fix_marked(text, text, text), biz_001.mistake_fixes_class(text, text), biz_001.mistake_fix_give(text, text, text, uuid[], boolean[]),
   biz_001.my_mistake_fixes(), biz_001.mistake_fix_done(text, int[]) FROM PUBLIC, anon, authenticated;
 GRANT EXECUTE ON FUNCTION biz_001.mistake_fixes_class(text, text), biz_001.mistake_fix_give(text, text, text, uuid[], boolean[]),
   biz_001.my_mistake_fixes(), biz_001.mistake_fix_done(text, int[]) TO authenticated;
 
--- ── The first six. Every one is a draft until a teacher has checked it for a class. ──
+-- ── The first six, approved by the owner on 2026-12-27 for every Class 9 student. He kept all six videos; no Hindi teacher has read the wording. ──
 -- A Mathematics fix must find its topics in the syllabus; the migration stops if one has been renamed.
 CREATE OR REPLACE FUNCTION pg_temp.fix_seed(p_id text, p_subject text, p_code text, p_chapter int, p_topics text[], p_name text, p_picture text, p_sort int, p_content jsonb) RETURNS void
 LANGUAGE plpgsql AS $$
@@ -188,8 +214,8 @@ BEGIN
      WHERE ch.class = '9' AND ch.subject = p_subject AND ch.chapter_no = p_chapter AND sc.sub_concept_name = ANY (p_topics);
     IF coalesce(array_length(v_ids, 1), 0) <> array_length(p_topics, 1) THEN RAISE EXCEPTION 'Topic not found for fix %', p_id; END IF;
   END IF;
-  INSERT INTO ae_curriculum.mistake_fixes (id, class, subject_name, error_code, sub_concept_ids, name, picture, content, sort)
-  VALUES (p_id, '9', p_subject, p_code, v_ids, p_name, p_picture, p_content, p_sort) ON CONFLICT (id) DO NOTHING;
+  INSERT INTO ae_curriculum.mistake_fixes (id, class, subject_name, error_code, sub_concept_ids, name, picture, content, sort, owner_version, owner_at)
+  VALUES (p_id, '9', p_subject, p_code, v_ids, p_name, p_picture, p_content, p_sort, 1, now()) ON CONFLICT (id) DO NOTHING;
 END $$;
 
 SELECT pg_temp.fix_seed('sign', 'Mathematics', 'SE', 6, ARRAY['Solutions of a linear equation'], 'Sign flipped across =', 'balance', 1,
@@ -207,4 +233,4 @@ SELECT pg_temp.fix_seed('matra', 'Hindi', 'SPELL', NULL, NULL, 'Long ई in plac
 
 COMMIT;
 
--- To undo: DROP FUNCTION the five above, then DROP TABLE biz_001.mistake_fix_students, biz_001.mistake_fix_checks, ae_curriculum.mistake_fixes.
+-- To undo: DROP FUNCTION the six above, then DROP TABLE biz_001.mistake_fix_students, biz_001.mistake_fix_checks, ae_curriculum.mistake_fixes.

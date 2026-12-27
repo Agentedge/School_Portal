@@ -4,7 +4,7 @@
   "private": true,
   "description": "Android shell for Pathshala with the Sakha background recorder",
   "scripts": {
-    "copy-web": "mkdir -p www && cp ../index.html www/index.html",
+    "copy-web": "mkdir -p www && cp ../index.html www/index.html && rm -rf www/img && cp -r ../img www/img",
     "sync": "npm run copy-web && cap sync android"
   },
   "dependencies": {
