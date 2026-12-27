@@ -152,6 +152,12 @@ GTM constraint: Telugu AI tutor content tied to SCERT syllabus. School product i
   **Fixed on the way:** "Ask AI Tutor to explain" was white on white, and was not a button.
   **Checked:** a new group in `fam_test.js`; 29 student and 20 parent screens at 320, 390, 768, 1024 and 1366 with an invented family; every kind of button pressed at 390; text contrast of at least 4 to 1. **NOT checked:** a real sign-in, a real phone, the Android app.
 
+- **Stage 32 (2026-12-28)**: **The concept map on the screen.** The owner asked for it on 2026-12-28: a topic, what to learn first, and what it leads to, across Classes 6 to 10. **Where:** teacher All tools > Concept map and principal School tools > Concept map (any class); student and parent Study > Concept map, and a Concept map tab inside every chapter of Mathematics, Science and Social Studies. The languages have none.
+  **How:** `ConceptMap` and `ConceptPicture`. One under the other on a phone, side by side where the page is 600px or wider (a container query); on a computer the student's map stands in the picture beside the page (`useDraw`). "All the way back" lists everything a topic stands on, by class. Reads only.
+  **Data:** a signed-in user cannot read `ae_curriculum.concept_links`, and the owner's yes did not cover a database change for this screen, so the page reads a file, `img/concept-map-1.json` (2,491 topics, 2,936 links), made from the live tables on 2026-12-28 and compared with them. **It does not follow the database by itself:** when topics or links change, make a new file, raise the number in its name and in `CONCEPT_FILE`. A topic there is `[chapter, title, topics it needs, whole name]`; 491 of the older Class 10 names are whole paragraphs, so they carry a short title (72 letters at most) and the page shows the whole name under the picture.
+  **Limits:** no teacher has checked the links, and the screen says so. Five Class 10 topics added on 2026-12-28 have no links yet. A chapter the school renames is matched by its number.
+- **Question bank, all of it live (2026-12-28).** On the owner's word all 29,892 questions for Classes 6 to 10 (no languages) were loaded with `qbank_pull` / `qbank_pull_finish` and set to `approved`, which only means that students are served them; `reviewer_note` says that no teacher has read them. `approved_chapters` was not changed. The mistake-to-mistake links stay in the repo.
+
 ### Still on mock data
 - ClassOverview / Performance / Insights tabs (teacher view)
 - Study tab quizzes: empty ("coming soon")
