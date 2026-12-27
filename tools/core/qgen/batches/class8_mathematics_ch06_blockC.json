@@ -1,0 +1,1343 @@
+{
+ "class": 8,
+ "subject": "Mathematics",
+ "chapter_no": 6,
+ "chapter_name": "Square Roots and Cube Roots",
+ "source": "SCERT Telangana, Mathematics Class VIII, English medium, 2025-26 edition, Chapter 6 Square Roots and Cube Roots, pp. 141-149 (sections 6.9 to 6.14, Exercises 6.3 to 6.5)",
+ "block": "C - estimating square roots, cubes and cube roots",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "6.9",
+   "seq": 9,
+   "facts_from": "p. 141",
+   "name": "Estimating square roots",
+   "mistakes": [
+    {
+     "code": "NUM-ROOT8-ES-HALF",
+     "short": "CON",
+     "text": "Takes half of the number as an estimate of its square root"
+    },
+    {
+     "code": "NUM-ROOT8-ES-NEAR",
+     "short": "CON",
+     "text": "Picks the farther of the two whole numbers, for example always the lower one, instead of the one whose square is nearer"
+    },
+    {
+     "code": "NUM-ROOT8-ES-SQ",
+     "short": "STEP",
+     "text": "Gives the nearby perfect squares instead of their square roots, or squares the number"
+    },
+    {
+     "code": "NUM-ROOT8-ES-EXACT",
+     "short": "CON",
+     "text": "Thinks the root of a number that is not a perfect square does not exist, or takes the estimate as its exact value"
+    },
+    {
+     "code": "NUM-ROOT8-ES-WIDE",
+     "short": "STEP",
+     "text": "Uses squares that are not the nearest ones, for example guesses the middle of 10 and 20 for √300"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Estimate √97 to the nearest whole number.",
+     "hint": "97 is between 81 and 100.",
+     "check": "100 - 97 < 97 - 81 and 10*10 == 100",
+     "opts": [
+      [
+       "9",
+       "NUM-ROOT8-ES-NEAR"
+      ],
+      [
+       "100",
+       "NUM-ROOT8-ES-SQ"
+      ],
+      [
+       "10",
+       null
+      ],
+      [
+       "49",
+       "NUM-ROOT8-ES-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Between which two whole numbers, one after the other, does √30 lie?",
+     "hint": "Which square numbers are just below and just above 30?",
+     "check": "5*5 < 30 < 6*6",
+     "opts": [
+      [
+       "25 and 36",
+       "NUM-ROOT8-ES-SQ"
+      ],
+      [
+       "5 and 6",
+       null
+      ],
+      [
+       "15 and 16",
+       "NUM-ROOT8-ES-HALF"
+      ],
+      [
+       "6 and 7",
+       "NUM-ROOT8-ES-WIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Estimate √250 to the nearest whole number.",
+     "hint": "15^2 = 225 and 16^2 = 256.",
+     "check": "256 - 250 < 250 - 225",
+     "opts": [
+      [
+       "15",
+       "NUM-ROOT8-ES-NEAR"
+      ],
+      [
+       "16",
+       null
+      ],
+      [
+       "256",
+       "NUM-ROOT8-ES-SQ"
+      ],
+      [
+       "125",
+       "NUM-ROOT8-ES-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "300 is not a perfect square. What can we say about √300?",
+     "hint": "17^2 = 289 and 18^2 = 324.",
+     "opts": [
+      [
+       "It is 150",
+       "NUM-ROOT8-ES-HALF"
+      ],
+      [
+       "It does not exist",
+       "NUM-ROOT8-ES-EXACT"
+      ],
+      [
+       "It is exactly 17",
+       "NUM-ROOT8-ES-EXACT"
+      ],
+      [
+       "It lies between 17 and 18",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Estimate √20 to the nearest whole number.",
+     "hint": "Is 20 nearer to 16 or to 25?",
+     "check": "20 - 16 < 25 - 20",
+     "opts": [
+      [
+       "5",
+       "NUM-ROOT8-ES-NEAR"
+      ],
+      [
+       "4",
+       null
+      ],
+      [
+       "10",
+       "NUM-ROOT8-ES-HALF"
+      ],
+      [
+       "16",
+       "NUM-ROOT8-ES-SQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Estimate √780 to the nearest whole number.",
+     "hint": "27^2 = 729. Find the next square.",
+     "check": "28*28 - 780 < 780 - 27*27",
+     "opts": [
+      [
+       "28",
+       null
+      ],
+      [
+       "27",
+       "NUM-ROOT8-ES-NEAR"
+      ],
+      [
+       "25",
+       "NUM-ROOT8-ES-WIDE"
+      ],
+      [
+       "784",
+       "NUM-ROOT8-ES-SQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A square plot has an area of 150 sq. m. About how long is its side, to the nearest metre?",
+     "hint": "Which square number is nearest to 150?",
+     "check": "150 - 12*12 < 13*13 - 150",
+     "opts": [
+      [
+       "13 m",
+       "NUM-ROOT8-ES-NEAR"
+      ],
+      [
+       "75 m",
+       "NUM-ROOT8-ES-HALF"
+      ],
+      [
+       "144 m",
+       "NUM-ROOT8-ES-SQ"
+      ],
+      [
+       "12 m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which of these numbers has a square root that is nearest to 9?",
+     "hint": "What is 9^2?",
+     "check": "abs(83 - 81) == 2 and 97 - 81 > 100 - 97 and sqrt(83) - 9 < 0.2",
+     "opts": [
+      [
+       "18",
+       "NUM-ROOT8-ES-HALF"
+      ],
+      [
+       "97",
+       "NUM-ROOT8-ES-NEAR"
+      ],
+      [
+       "83",
+       null
+      ],
+      [
+       "3",
+       "NUM-ROOT8-ES-SQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "17^2 = 289 and 18^2 = 324. What is √310 to the nearest whole number, and why?",
+     "hint": "Compare 310 with both squares.",
+     "opts": [
+      [
+       "17, as 289 is the lower square",
+       "NUM-ROOT8-ES-NEAR"
+      ],
+      [
+       "15, as it is midway between 10 and 20",
+       "NUM-ROOT8-ES-WIDE"
+      ],
+      [
+       "324, as it is the nearest perfect square",
+       "NUM-ROOT8-ES-SQ"
+      ],
+      [
+       "18, as 324 is nearer to 310",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "How many whole numbers have a square root that lies between 5 and 6?",
+     "hint": "Between which two squares are these numbers?",
+     "check": "len([n for n in range(1, 100) if 25 < n < 36]) == 10",
+     "opts": [
+      [
+       "10, the numbers from 26 to 35",
+       null
+      ],
+      [
+       "1, as only the half of 11 lies between 5 and 6",
+       "NUM-ROOT8-ES-HALF"
+      ],
+      [
+       "None, as only perfect squares have square roots",
+       "NUM-ROOT8-ES-EXACT"
+      ],
+      [
+       "23, the numbers from 26 to 48",
+       "NUM-ROOT8-ES-WIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Mohan estimates √60 as 7, because 49 is the perfect square just below 60. What is the best reply?",
+     "hint": "Find the perfect square just above 60 too.",
+     "check": "64 - 60 < 60 - 49",
+     "opts": [
+      [
+       "It is nearer to 8, as 64 is nearer to 60",
+       null
+      ],
+      [
+       "It is 30, as 30 and 30 make 60",
+       "NUM-ROOT8-ES-HALF"
+      ],
+      [
+       "He is right, as we take the square below",
+       "NUM-ROOT8-ES-NEAR"
+      ],
+      [
+       "He is wrong, as √60 cannot be estimated at all",
+       "NUM-ROOT8-ES-EXACT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A square garden has an area of 120 sq. m. Take its side to the nearest metre. About how long is the fence around it?",
+     "hint": "Is 120 nearer to 100 or to 121?",
+     "check": "121 - 120 < 120 - 100 and 4*11 == 44",
+     "opts": [
+      [
+       "40 m",
+       "NUM-ROOT8-ES-NEAR"
+      ],
+      [
+       "240 m",
+       "NUM-ROOT8-ES-HALF"
+      ],
+      [
+       "44 m",
+       null
+      ],
+      [
+       "60 m",
+       "NUM-ROOT8-ES-WIDE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.10",
+   "seq": 10,
+   "facts_from": "pp. 142-145",
+   "name": "Cubic numbers and their patterns",
+   "mistakes": [
+    {
+     "code": "NUM-ROOT8-CU-TRIP",
+     "short": "CON",
+     "text": "Multiplies the number by 3 or uses 3 as the number to be multiplied, instead of finding x × x × x"
+    },
+    {
+     "code": "NUM-ROOT8-CU-SQ",
+     "short": "CON",
+     "text": "Mixes up the cube with the square: multiplies the number by itself only once, or counts the squares on the faces and not the small cubes inside"
+    },
+    {
+     "code": "NUM-ROOT8-CU-UNIT",
+     "short": "CON",
+     "text": "Goes wrong with the last digit, or with odd and even: thinks every cube ends like its number, or that an even number can have an odd cube"
+    },
+    {
+     "code": "NUM-ROOT8-CU-PAT",
+     "short": "CON",
+     "text": "Breaks a cube pattern: gives the sum of the numbers or the sum of their squares for the sum of their cubes, or leaves out the 1 in 1 + 10 × 9 × 3"
+    },
+    {
+     "code": "NUM-ROOT8-CU-ODD",
+     "short": "CE",
+     "text": "In 1, 3 + 5, 7 + 9 + 11 and so on, begins at the wrong odd number or adds one odd number too many or too few"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "How many unit cubes are needed to make a cube of side 4 units?",
+     "hint": "Count one layer. Then count the layers.",
+     "check": "4*4*4 == 64",
+     "opts": [
+      [
+       "12",
+       "NUM-ROOT8-CU-TRIP"
+      ],
+      [
+       "64",
+       null
+      ],
+      [
+       "16",
+       "NUM-ROOT8-CU-SQ"
+      ],
+      [
+       "96",
+       "NUM-ROOT8-CU-SQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What does 5^3 mean?",
+     "hint": "How many times is 5 used as a factor?",
+     "opts": [
+      [
+       "5 × 3",
+       "NUM-ROOT8-CU-TRIP"
+      ],
+      [
+       "5 × 5",
+       "NUM-ROOT8-CU-SQ"
+      ],
+      [
+       "3 × 3 × 3 × 3 × 3",
+       "NUM-ROOT8-CU-TRIP"
+      ],
+      [
+       "5 × 5 × 5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these is a perfect cube?",
+     "hint": "Try 7 × 7 × 7.",
+     "check": "7*7*7 == 343 and 3**3 < 49 < 4**3 and 4**3 < 81 < 5**3 and 2**3 < 21 < 3**3",
+     "opts": [
+      [
+       "343",
+       null
+      ],
+      [
+       "49",
+       "NUM-ROOT8-CU-SQ"
+      ],
+      [
+       "81",
+       "NUM-ROOT8-CU-SQ"
+      ],
+      [
+       "21",
+       "NUM-ROOT8-CU-TRIP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the last digit of the cube of 17?",
+     "hint": "Work with 7 only.",
+     "check": "17**3 % 10 == 3",
+     "opts": [
+      [
+       "7",
+       "NUM-ROOT8-CU-UNIT"
+      ],
+      [
+       "9",
+       "NUM-ROOT8-CU-SQ"
+      ],
+      [
+       "3",
+       null
+      ],
+      [
+       "1",
+       "NUM-ROOT8-CU-TRIP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What can you say about the cube of an even number?",
+     "hint": "Try 2, 4 and 6.",
+     "opts": [
+      [
+       "It is even only if the number ends in 0",
+       "NUM-ROOT8-CU-UNIT"
+      ],
+      [
+       "It is always odd",
+       "NUM-ROOT8-CU-UNIT"
+      ],
+      [
+       "It is odd, as we multiply by 3",
+       "NUM-ROOT8-CU-TRIP"
+      ],
+      [
+       "It is always even",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "1^3 + 2^3 + 3^3 = (1 + 2 + 3)^2. Use this pattern to find 1^3 + 2^3 + 3^3 + 4^3 + 5^3.",
+     "hint": "Add the numbers first.",
+     "check": "sum(n**3 for n in range(1, 6)) == 15**2 == 225",
+     "opts": [
+      [
+       "15",
+       "NUM-ROOT8-CU-PAT"
+      ],
+      [
+       "55",
+       "NUM-ROOT8-CU-PAT"
+      ],
+      [
+       "45",
+       "NUM-ROOT8-CU-TRIP"
+      ],
+      [
+       "225",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "1 = 1^3, 3 + 5 = 2^3 and 7 + 9 + 11 = 3^3. Which sum comes next, for 4^3?",
+     "hint": "How many odd numbers are needed, and where do they start?",
+     "check": "13 + 15 + 17 + 19 == 4**3",
+     "opts": [
+      [
+       "11 + 13 + 15 + 17",
+       "NUM-ROOT8-CU-ODD"
+      ],
+      [
+       "13 + 15 + 17",
+       "NUM-ROOT8-CU-ODD"
+      ],
+      [
+       "13 + 15 + 17 + 19 + 21",
+       "NUM-ROOT8-CU-ODD"
+      ],
+      [
+       "13 + 15 + 17 + 19",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "2^3 − 1^3 = 1 + 2 × 1 × 3 and 3^3 − 2^3 = 1 + 3 × 2 × 3. Use the pattern to find 10^3 − 9^3.",
+     "hint": "It begins 1 + 10 × ...",
+     "check": "10**3 - 9**3 == 1 + 10*9*3 == 271",
+     "opts": [
+      [
+       "270",
+       "NUM-ROOT8-CU-PAT"
+      ],
+      [
+       "3",
+       "NUM-ROOT8-CU-TRIP"
+      ],
+      [
+       "271",
+       null
+      ],
+      [
+       "19",
+       "NUM-ROOT8-CU-SQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "A number and its cube end in the same digit. Which digits can this be?",
+     "hint": "Cube each digit from 0 to 9.",
+     "check": "[d for d in range(10) if d**3 % 10 == d] == [0, 1, 4, 5, 6, 9]",
+     "opts": [
+      [
+       "0 and 5 only",
+       "NUM-ROOT8-CU-TRIP"
+      ],
+      [
+       "0, 1, 4, 5, 6 and 9 only",
+       null
+      ],
+      [
+       "All digits from 0 to 9",
+       "NUM-ROOT8-CU-UNIT"
+      ],
+      [
+       "0, 1, 5 and 6 only",
+       "NUM-ROOT8-CU-SQ"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Which of these two-digit numbers is a square number and also a cubic number?",
+     "hint": "List the cubes that have two digits.",
+     "check": "8*8 == 64 and 4*4*4 == 64 and 25 != 27 and 3**3 < 36 < 4**3 and 3**3 < 49 < 4**3",
+     "opts": [
+      [
+       "25",
+       "NUM-ROOT8-CU-SQ"
+      ],
+      [
+       "64",
+       null
+      ],
+      [
+       "49",
+       "NUM-ROOT8-CU-SQ"
+      ],
+      [
+       "36",
+       "NUM-ROOT8-CU-TRIP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "How much more is 1^3 + 2^3 + ... + 10^3 than 1^3 + 2^3 + ... + 9^3?",
+     "hint": "Which term is in the first sum but not in the second?",
+     "check": "sum(n**3 for n in range(1, 11)) - sum(n**3 for n in range(1, 10)) == 1000",
+     "opts": [
+      [
+       "10",
+       "NUM-ROOT8-CU-PAT"
+      ],
+      [
+       "100",
+       "NUM-ROOT8-CU-SQ"
+      ],
+      [
+       "30",
+       "NUM-ROOT8-CU-TRIP"
+      ],
+      [
+       "1,000",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ramu made a cube of side 3 units with unit cubes. He says, \"For a cube of side 6 units I need twice as many.\" What is the best reply?",
+     "hint": "Find 3^3 and 6^3.",
+     "check": "6**3 // 3**3 == 8 and 6**3 % 3**3 == 0",
+     "opts": [
+      [
+       "He needs 8 times as many, as 216 is 8 × 27",
+       null
+      ],
+      [
+       "He needs 4 times as many, as 36 is 4 × 9",
+       "NUM-ROOT8-CU-SQ"
+      ],
+      [
+       "He needs 6 times as many, as 6 is 2 × 3",
+       "NUM-ROOT8-CU-TRIP"
+      ],
+      [
+       "He is right, as 18 is 2 × 9",
+       "NUM-ROOT8-CU-TRIP"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.11",
+   "seq": 11,
+   "facts_from": "pp. 145-147",
+   "name": "Cubes and their prime factors",
+   "mistakes": [
+    {
+     "code": "NUM-ROOT8-CP-PAIR",
+     "short": "CON",
+     "text": "Groups the prime factors in pairs, as for a square, instead of in groups of three"
+    },
+    {
+     "code": "NUM-ROOT8-CP-ONE",
+     "short": "CON",
+     "text": "Judges by one prime or by a wrong count: calls a number a cube because one prime comes three times, or says a prime may not come six times"
+    },
+    {
+     "code": "NUM-ROOT8-CP-LEFT",
+     "short": "CON",
+     "text": "Mixes up multiplying and dividing: multiplies by the factors that are left over, or divides by the factors that are missing"
+    },
+    {
+     "code": "NUM-ROOT8-CP-PART",
+     "short": "STEP",
+     "text": "Completes the group of three for only one prime when two primes need it"
+    },
+    {
+     "code": "NUM-ROOT8-CP-ASKED",
+     "short": "STEP",
+     "text": "Gives the new cube or its cube root instead of the small number that was asked"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which product is a perfect cube?",
+     "hint": "Each prime must come in groups of three.",
+     "opts": [
+      [
+       "2 × 2 × 5 × 5",
+       "NUM-ROOT8-CP-PAIR"
+      ],
+      [
+       "2 × 2 × 2 × 5",
+       "NUM-ROOT8-CP-ONE"
+      ],
+      [
+       "2 × 2 × 5 × 5 × 5",
+       "NUM-ROOT8-CP-ONE"
+      ],
+      [
+       "2 × 2 × 2 × 5 × 5 × 5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "200 = 2 × 2 × 2 × 5 × 5. Is 200 a perfect cube?",
+     "hint": "Look at 2 and 5 separately.",
+     "opts": [
+      [
+       "Yes, as the 5s make a pair",
+       "NUM-ROOT8-CP-PAIR"
+      ],
+      [
+       "Yes, as 2 comes three times",
+       "NUM-ROOT8-CP-ONE"
+      ],
+      [
+       "No, as 5 comes only two times",
+       null
+      ],
+      [
+       "No, as one 2 is left without a partner",
+       "NUM-ROOT8-CP-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "200 = 2 × 2 × 2 × 5 × 5. What is the smallest number by which 200 must be multiplied to get a perfect cube?",
+     "hint": "How many more 5s are needed?",
+     "check": "200*5 == 10**3",
+     "opts": [
+      [
+       "25",
+       "NUM-ROOT8-CP-LEFT"
+      ],
+      [
+       "2",
+       "NUM-ROOT8-CP-PAIR"
+      ],
+      [
+       "5",
+       null
+      ],
+      [
+       "1,000",
+       "NUM-ROOT8-CP-ASKED"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "72 = 2 × 2 × 2 × 3 × 3. What is the smallest number by which 72 must be divided to get a perfect cube?",
+     "hint": "Remove the factors that do not make a group of three.",
+     "check": "72 // 9 == 2**3 and 72 % 9 == 0",
+     "opts": [
+      [
+       "3",
+       "NUM-ROOT8-CP-LEFT"
+      ],
+      [
+       "2",
+       "NUM-ROOT8-CP-PAIR"
+      ],
+      [
+       "8",
+       "NUM-ROOT8-CP-ASKED"
+      ],
+      [
+       "9",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these is a perfect cube?",
+     "hint": "Break each number into prime factors.",
+     "check": "729 == 9**3 and 500 == 2*2*5*5*5 and 400 == 20**2 and 40 == 2*2*2*5",
+     "opts": [
+      [
+       "40",
+       "NUM-ROOT8-CP-ONE"
+      ],
+      [
+       "400",
+       "NUM-ROOT8-CP-PAIR"
+      ],
+      [
+       "500",
+       "NUM-ROOT8-CP-ONE"
+      ],
+      [
+       "729",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "1,372 = 2 × 2 × 7 × 7 × 7. What is the smallest number by which 1,372 must be multiplied to get a perfect cube?",
+     "hint": "Which prime does not have a full group of three?",
+     "check": "1372*2 == 14**3 and 2*2*7*7*7 == 1372",
+     "opts": [
+      [
+       "4",
+       "NUM-ROOT8-CP-LEFT"
+      ],
+      [
+       "7",
+       "NUM-ROOT8-CP-PAIR"
+      ],
+      [
+       "14",
+       "NUM-ROOT8-CP-ASKED"
+      ],
+      [
+       "2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "360 = 2 × 2 × 2 × 3 × 3 × 5. What is the smallest number by which 360 must be multiplied to get a perfect cube?",
+     "hint": "Complete the groups of 3 and of 5.",
+     "check": "360*75 == 30**3 and 3*5*5 == 75",
+     "opts": [
+      [
+       "75",
+       null
+      ],
+      [
+       "3",
+       "NUM-ROOT8-CP-PART"
+      ],
+      [
+       "10",
+       "NUM-ROOT8-CP-PAIR"
+      ],
+      [
+       "45",
+       "NUM-ROOT8-CP-LEFT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "3,000 = 2 × 2 × 2 × 3 × 5 × 5 × 5. What is the smallest number by which 3,000 must be divided to get a perfect cube?",
+     "hint": "Which prime is not in a group of three?",
+     "check": "3000 // 3 == 10**3",
+     "opts": [
+      [
+       "9",
+       "NUM-ROOT8-CP-LEFT"
+      ],
+      [
+       "3",
+       null
+      ],
+      [
+       "30",
+       "NUM-ROOT8-CP-PAIR"
+      ],
+      [
+       "10",
+       "NUM-ROOT8-CP-ASKED"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A number is 2 × 2 × 2 × 2 × 2 × 2 × 3 × 3 × 3. Is it a perfect cube?",
+     "hint": "How many groups of three can you make?",
+     "check": "2**6 * 3**3 == 12**3",
+     "opts": [
+      [
+       "No, as 2 comes six times and not three times",
+       "NUM-ROOT8-CP-ONE"
+      ],
+      [
+       "Yes, as the factors make three groups of three",
+       null
+      ],
+      [
+       "No, as 2 and 3 do not come the same number of times",
+       "NUM-ROOT8-CP-ONE"
+      ],
+      [
+       "No, as one 3 is left when the factors are paired",
+       "NUM-ROOT8-CP-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A box holds 72 small cubes, all of the same size. What is the smallest number of full boxes whose cubes, all used together, make one big solid cube? (72 = 2 × 2 × 2 × 3 × 3)",
+     "hint": "72 × number of boxes must be a perfect cube.",
+     "check": "72*3 == 6**3 and 72*2 == 12**2",
+     "opts": [
+      [
+       "9",
+       "NUM-ROOT8-CP-LEFT"
+      ],
+      [
+       "3",
+       null
+      ],
+      [
+       "2",
+       "NUM-ROOT8-CP-PAIR"
+      ],
+      [
+       "216",
+       "NUM-ROOT8-CP-ASKED"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "100 = 2 × 2 × 5 × 5. Raju says, \"To get a perfect cube, the smallest number to multiply 100 by is 100.\" What is the best reply?",
+     "hint": "How many 2s and 5s are missing?",
+     "check": "100*10 == 10**3 and 2*5 == 10",
+     "opts": [
+      [
+       "It is 1, as 100 is already in pairs",
+       "NUM-ROOT8-CP-PAIR"
+      ],
+      [
+       "It is 10, as one 2 and one 5 are missing",
+       null
+      ],
+      [
+       "He is right, as 2, 2, 5 and 5 are left over",
+       "NUM-ROOT8-CP-LEFT"
+      ],
+      [
+       "It is 2, as one 2 is missing",
+       "NUM-ROOT8-CP-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "108 = 2 × 2 × 3 × 3 × 3. When 108 is multiplied by 2, we get a perfect cube. Which other number also gives a perfect cube when 108 is multiplied by it?",
+     "hint": "The 2s may make more than one group of three.",
+     "check": "108*16 == 12**3 and all(round((108*k)**(1/3))**3 != 108*k for k in (3, 4, 12))",
+     "opts": [
+      [
+       "4",
+       "NUM-ROOT8-CP-LEFT"
+      ],
+      [
+       "3",
+       "NUM-ROOT8-CP-PAIR"
+      ],
+      [
+       "16",
+       null
+      ],
+      [
+       "12",
+       "NUM-ROOT8-CP-PAIR"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.12",
+   "seq": 12,
+   "facts_from": "pp. 147-149",
+   "name": "Cube roots by prime factorisation",
+   "mistakes": [
+    {
+     "code": "NUM-ROOT8-CR-THIRD",
+     "short": "CON",
+     "text": "Divides the number by 3 instead of finding its cube root"
+    },
+    {
+     "code": "NUM-ROOT8-CR-SQRT",
+     "short": "CON",
+     "text": "Finds the square root instead: makes pairs of equal factors, or uses the factor two times and not three"
+    },
+    {
+     "code": "NUM-ROOT8-CR-ONCE",
+     "short": "STEP",
+     "text": "Takes the wrong number of factors from the groups of three: a prime only once when it makes two groups, or two factors from one group"
+    },
+    {
+     "code": "NUM-ROOT8-CR-ADD",
+     "short": "CON",
+     "text": "Adds the factors, or the sides, instead of multiplying the chosen factors"
+    },
+    {
+     "code": "NUM-ROOT8-CR-CUBE",
+     "short": "CON",
+     "text": "Reads the cube and the cube root the wrong way round: writes ∛8 = 512"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "64 unit cubes are joined to make one big cube. How long is its side?",
+     "hint": "Which number, used three times as a factor, gives 64?",
+     "check": "4*4*4 == 64",
+     "opts": [
+      [
+       "4 units",
+       null
+      ],
+      [
+       "8 units",
+       "NUM-ROOT8-CR-SQRT"
+      ],
+      [
+       "21 1/3 units",
+       "NUM-ROOT8-CR-THIRD"
+      ],
+      [
+       "2 units",
+       "NUM-ROOT8-CR-ONCE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "8^3 = 512. Which of these is also true?",
+     "hint": "The cube root undoes the cube.",
+     "opts": [
+      [
+       "∛8 = 512",
+       "NUM-ROOT8-CR-CUBE"
+      ],
+      [
+       "∛24 = 8",
+       "NUM-ROOT8-CR-THIRD"
+      ],
+      [
+       "∛512 = 8",
+       null
+      ],
+      [
+       "√512 = 8",
+       "NUM-ROOT8-CR-SQRT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "3375 = 3 × 3 × 3 × 5 × 5 × 5. What is ∛3375?",
+     "hint": "Take one factor from each group.",
+     "check": "3*3*3*5*5*5 == 3375 and 15**3 == 3375",
+     "opts": [
+      [
+       "8",
+       "NUM-ROOT8-CR-ADD"
+      ],
+      [
+       "45",
+       "NUM-ROOT8-CR-ONCE"
+      ],
+      [
+       "15",
+       null
+      ],
+      [
+       "1,125",
+       "NUM-ROOT8-CR-THIRD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "5832 = 2 × 2 × 2 × 3 × 3 × 3 × 3 × 3 × 3. What is ∛5832?",
+     "hint": "How many groups of three can you make?",
+     "check": "2**3 * 3**6 == 5832 and 18**3 == 5832",
+     "opts": [
+      [
+       "6",
+       "NUM-ROOT8-CR-ONCE"
+      ],
+      [
+       "8",
+       "NUM-ROOT8-CR-ADD"
+      ],
+      [
+       "18",
+       null
+      ],
+      [
+       "1,944",
+       "NUM-ROOT8-CR-THIRD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is ∛729? (729 = 3 × 3 × 3 × 3 × 3 × 3)",
+     "hint": "Make groups of three equal factors.",
+     "check": "9**3 == 729",
+     "opts": [
+      [
+       "9",
+       null
+      ],
+      [
+       "27",
+       "NUM-ROOT8-CR-SQRT"
+      ],
+      [
+       "3",
+       "NUM-ROOT8-CR-ONCE"
+      ],
+      [
+       "243",
+       "NUM-ROOT8-CR-THIRD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A solid cube has a volume of 729 cu cm. What is the area of one of its faces?",
+     "hint": "Find the length of an edge first.",
+     "check": "9**3 == 729 and 9*9 == 81",
+     "opts": [
+      [
+       "81 sq. cm",
+       null
+      ],
+      [
+       "729 sq. cm",
+       "NUM-ROOT8-CR-SQRT"
+      ],
+      [
+       "9 sq. cm",
+       "NUM-ROOT8-CR-ONCE"
+      ],
+      [
+       "59,049 sq. cm",
+       "NUM-ROOT8-CR-THIRD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "21952 = 2 × 2 × 2 × 2 × 2 × 2 × 7 × 7 × 7. What is ∛21952?",
+     "hint": "There are two groups of 2 and one group of 7.",
+     "check": "28**3 == 21952 and 2**6 * 7**3 == 21952",
+     "opts": [
+      [
+       "28",
+       null
+      ],
+      [
+       "14",
+       "NUM-ROOT8-CR-ONCE"
+      ],
+      [
+       "11",
+       "NUM-ROOT8-CR-ADD"
+      ],
+      [
+       "56",
+       "NUM-ROOT8-CR-ONCE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "1728 = 2 × 2 × 2 × 2 × 2 × 2 × 3 × 3 × 3. Which grouping helps us to find ∛1728?",
+     "hint": "From each group we take one factor.",
+     "opts": [
+      [
+       "(2 × 2) × (2 × 2) × (2 × 2) × (3 × 3) × 3",
+       "NUM-ROOT8-CR-SQRT"
+      ],
+      [
+       "(2 × 2 × 2 × 2 × 2 × 2) × (3 × 3 × 3)",
+       "NUM-ROOT8-CR-ONCE"
+      ],
+      [
+       "(2 × 2 × 2) × (2 × 2 × 2) × (3 × 3 × 3)",
+       null
+      ],
+      [
+       "(2 + 2 + 2) + (2 + 2 + 2) + (3 + 3 + 3)",
+       "NUM-ROOT8-CR-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the cube root of 27 × 64?",
+     "hint": "Find the cube root of each number first.",
+     "check": "12**3 == 27*64",
+     "opts": [
+      [
+       "12",
+       null
+      ],
+      [
+       "7",
+       "NUM-ROOT8-CR-ADD"
+      ],
+      [
+       "6",
+       "NUM-ROOT8-CR-ONCE"
+      ],
+      [
+       "576",
+       "NUM-ROOT8-CR-THIRD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "500 is multiplied by the smallest number that makes it a perfect cube. What is the cube root of the new number? (500 = 2 × 2 × 5 × 5 × 5)",
+     "hint": "Which prime needs one more factor?",
+     "check": "500*2 == 10**3",
+     "opts": [
+      [
+       "7",
+       "NUM-ROOT8-CR-ADD"
+      ],
+      [
+       "10",
+       null
+      ],
+      [
+       "20",
+       "NUM-ROOT8-CR-ONCE"
+      ],
+      [
+       "50",
+       "NUM-ROOT8-CR-ONCE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Anu writes 4096 as twelve 2s multiplied together. She makes four groups of three 2s and writes ∛4096 = 2 + 2 + 2 + 2 = 8. What is the best reply?",
+     "hint": "Check by finding 8^3.",
+     "check": "2**12 == 4096 and 16**3 == 4096 and 8**3 == 512",
+     "opts": [
+      [
+       "It is 16, as the four 2s must be multiplied",
+       null
+      ],
+      [
+       "It is 64, as the twelve 2s make six pairs",
+       "NUM-ROOT8-CR-SQRT"
+      ],
+      [
+       "It is 2, as all the groups have the same factor",
+       "NUM-ROOT8-CR-ONCE"
+      ],
+      [
+       "She is right, as one 2 comes from each group",
+       "NUM-ROOT8-CR-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Three clay cubes of sides 3 cm, 4 cm and 5 cm are pressed together into one big cube. No clay is lost. What is the side of the big cube?",
+     "hint": "Find the volumes and add them.",
+     "check": "3**3 + 4**3 + 5**3 == 6**3",
+     "opts": [
+      [
+       "About 14.7 cm",
+       "NUM-ROOT8-CR-SQRT"
+      ],
+      [
+       "6 cm",
+       null
+      ],
+      [
+       "12 cm",
+       "NUM-ROOT8-CR-ADD"
+      ],
+      [
+       "72 cm",
+       "NUM-ROOT8-CR-THIRD"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

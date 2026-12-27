@@ -88,3 +88,57 @@ Read 18 (caste discrimination), 20 and 21 (folk religion and devotion) and 22.5 
 - Ch 15: the defeat of the Arcot Nawab is dated 1764 (1746). Ch 16: the number of voters and constituencies is out of date.
 - Ch 19: a factory of 570 workers has groups that add up to 500. Ch 20: the Medaram Jatara's length is not asked.
 - Topic 22.3 is named after the Kakatiya period, but its section never mentions the Kakatiyas.
+
+
+# Class 8
+
+## Class 8 Mathematics
+- Ch 1: pp. 11, 14, 15 say a - b is never b - a, and the same for moving brackets; it is false when a = b, or when c = 0.
+- Ch 3: p. 83 says four sides and one angle always fix one quadrilateral; the arcs can meet at two points. Drawing itself is not tested.
+- Ch 4: p. 97 gives a red blood cell as 0.000007 mm (m); hair is given two different widths (p. 85, p. 96).
+- Ch 5: p. 108 has "discount on 240" (1000). GST and VAT rates are old, so every tax question gives its rate.
+- Ch 6: Ex 6.4 Q6 has two defensible answers. Section 6.15 (estimating cube roots) has no topic, so no question.
+- Ch 7: Ex 7.1 Q8 gives deviations from the mean that add up to 100; they always add up to 0.
+- Ch 8: similar figures are said to have a different size (p. 201), which shuts out congruent ones (p. 190).
+- Ch 9: Example 10 on p. 220 calls a hexagon regular, but its sizes are not.
+- Ch 11: p. 269 says an equation is not an identity; p. 262 calls an identity an equation. The questions follow p. 262.
+- Ch 13: p. 299 calls the five regular solids "complex" (convex).
+- Ch 15: p. 323's digit puzzle answer is wrong at 7; p. 336 swaps two remainders; p. 334 leaves out 25 and 75.
+
+## Class 8 Physical Science
+- Ch 1: p. 7 says muscles expand and pull the hand forward (muscles pull by contracting).
+- Ch 3: polyester is made from "di-methyl ether" and Bakelite from "carbonic acid" (carbolic acid). Not asked.
+- Ch 4: sulphur dioxide is printed as a solid.
+- Ch 5: sound above 80 dB is called physically painful; only harm to hearing is asked.
+- Ch 8: petrol is said to have a very low ignition temperature; the questions say it catches fire easily.
+- Ch 9: section 9.2 calls a cell that makes current an electrolytic cell. The potato test (9.1.2) has no topic.
+- Ch 10: the signs of charge on the balloon and the refill are doubtful. Ch 11: the phases of the Moon are blamed on its later rising;
+  numbers of satellites are old. Halley's comet is asked as "about 2062".
+
+## Class 8 Biological Science
+Read chapters 4 and 5 (reproduction, adolescence) and 11.7 (AIDS) first. They keep to the textbook's biology and health advice.
+- Ch 1: Aravind's soil is potting soil in one place and garden soil in another. Ch 2: the microscope has three different ages.
+- Ch 3: pasteurisation is given as 72 C for 15 to 30 minutes (15 seconds). That antibiotics do not act on viruses is only implied.
+- Ch 4: a goat gives birth to a "lamb" (kid). Ch 5: hydra and yeast, estrogen in milk and tobacco figures are not asked.
+- Ch 6: cheetahs are listed in Telangana; Project Tiger is dated 1972 (1973). Ch 7: the energy shares add up to 101.
+- Ch 8: jowar is a 180 day crop; Kharif and Rabi are explained wrongly. Ch 9: three buffalo breeds are listed as cows, and White Leghorn
+  as a meat breed.
+- Ch 10: the table of air adds up to more than 100; the fluoride limits disagree.
+
+## Class 8 Social Studies
+Read 11.9 and 11.13 (parties, partition), 12 (Hyderabad's freedom movement), 19 and 20 (reform, secularism) and 21.5 (devadasis) first.
+- Ch 2: p. 21 has the angle of incidence the wrong way round; the 57.8 C record at Al Azizia is no longer accepted.
+- Ch 4: the book's word "Eskimo" is kept, as in the topic names; some people find it offensive. Permafrost is used for the upper soil.
+- Ch 5: "7 per cent of our forest lands" are open; by the book's own figures it is 7 per cent of the state's land.
+- Ch 6: black lung is called a form of tuberculosis; Telangana is called the only southern state with much coal (Tamil Nadu has lignite).
+- Ch 7: IFSC is said to be needed for UPI on one line and not on the next; State Bank of Hyderabad has merged.
+- Ch 9: the 104 service, Aarogyasri and the vaccine schedule may have changed. Topic 9.4 (health insurance) has little text.
+- Ch 10: "eight palegars" (about 80) and the Deccan riots in the 1860s (1875) are doubtful. Ch 16: the first Bhoodan gift is not asked.
+- Ch 11: some dates of the INA, Kohima and Dandi are doubtful; the box on communal organisations (p. 128) has no topic.
+- Ch 13: constitutional amendments have no topic. Ch 14: the seat numbers do not add up (545 and 543); nominated members are out of date.
+- Ch 15: selling a plot twice is called only a civil offence; it can also be cheating. Child helpline 1098 has no topic.
+- Ch 17: ration cards and MNREGA follow the book; please check the present law. Ch 18: Rajasthan's information law is dated 1995.
+- Ch 21: "burra" is said to be the tambura. Ch 22: Maa Bhoomi's director and the first Telugu newspaper are doubtful.
+- Ch 24: tidal gauges are said to stop tsunamis; the Kumbakonam fire is dated 2003 (2004).
+- Ch 12: the State Congress is said to be banned after 1942 (the ban is usually dated 1938); ch 14: only elected MLAs and MPs elect
+  the President; ch 17: a newer law of December 2025 is said to give 125 days in place of MNREGA's 100. Please check before use.

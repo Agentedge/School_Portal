@@ -1,0 +1,1675 @@
+{
+ "class": 8,
+ "subject": "Mathematics",
+ "chapter_no": 11,
+ "chapter_name": "Algebraic Expressions",
+ "source": "SCERT Telangana, Mathematics Class VIII, English medium, 2025-26 edition, Chapter 11 Algebraic Expressions, pp. 251-262 (sections 11.0 to 11.6, Exercises 11.1 to 11.3) and the summary on p. 269",
+ "block": "A - like terms, adding, subtracting and multiplying expressions",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "11.1",
+   "seq": 1,
+   "facts_from": "pp. 251-252",
+   "name": "Like and unlike terms",
+   "mistakes": [
+    {
+     "code": "ALG-EXPR8-LIKE-POWER",
+     "short": "CON",
+     "text": "Calls terms like when they have the same letters but different powers, for example 8p and 8p^2, and may join them, instead of looking at the powers too"
+    },
+    {
+     "code": "ALG-EXPR8-LIKE-COEF",
+     "short": "CON",
+     "text": "Decides by the numbers in front: calls 8p and 8q like because both have 8, or calls 5x and 2x unlike because 5 and 2 differ, instead of looking at the letters and their powers"
+    },
+    {
+     "code": "ALG-EXPR8-LIKE-SHARE",
+     "short": "CON",
+     "text": "Calls two terms like because they share one letter, though one of them has another letter as well, for example 4x and 7xy, instead of checking that all the letters are the same"
+    },
+    {
+     "code": "ALG-EXPR8-LIKE-ORDER",
+     "short": "CON",
+     "text": "Calls terms unlike because their letters are written in a different order, for example xy and yx, instead of seeing that both are the same product"
+    },
+    {
+     "code": "ALG-EXPR8-LIKE-COUNT",
+     "short": "CE",
+     "text": "Counts the numbers and letters multiplied inside one term as separate terms, instead of separating terms only at + and - signs"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is a like term of 5x?",
+     "hint": "Look at the letter and its power, not at the number.",
+     "opts": [
+      [
+       "2x^2",
+       "ALG-EXPR8-LIKE-POWER"
+      ],
+      [
+       "-3x",
+       null
+      ],
+      [
+       "5y",
+       "ALG-EXPR8-LIKE-COEF"
+      ],
+      [
+       "4xy",
+       "ALG-EXPR8-LIKE-SHARE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which statement about 8p and 8p^2 is true?",
+     "hint": "What does the small 2 tell you?",
+     "opts": [
+      [
+       "They are like, because both have the number 8",
+       "ALG-EXPR8-LIKE-COEF"
+      ],
+      [
+       "They are like, because both have only the letter p",
+       "ALG-EXPR8-LIKE-POWER"
+      ],
+      [
+       "They are unlike, because 8p^2 has more terms than 8p",
+       "ALG-EXPR8-LIKE-COUNT"
+      ],
+      [
+       "They are unlike, because p has different powers",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "How many terms are there in 9x^2 + 2x + pq + r?",
+     "hint": "A new term begins only at a + or - sign.",
+     "opts": [
+      [
+       "3",
+       "ALG-EXPR8-LIKE-POWER"
+      ],
+      [
+       "5",
+       "ALG-EXPR8-LIKE-COUNT"
+      ],
+      [
+       "4",
+       null
+      ],
+      [
+       "7",
+       "ALG-EXPR8-LIKE-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which two terms are like terms?",
+     "hint": "Write the letters of each term in the same order.",
+     "opts": [
+      [
+       "4ab and -7ba",
+       null
+      ],
+      [
+       "4ab and 7a",
+       "ALG-EXPR8-LIKE-SHARE"
+      ],
+      [
+       "5a^2 and 3a",
+       "ALG-EXPR8-LIKE-POWER"
+      ],
+      [
+       "6a and 6b",
+       "ALG-EXPR8-LIKE-COEF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What must be the same in two like terms?",
+     "hint": "Think of 2x, 4x and -5x, which are like terms.",
+     "opts": [
+      [
+       "All the letters, but not their powers",
+       "ALG-EXPR8-LIKE-POWER"
+      ],
+      [
+       "All the letters and their powers",
+       null
+      ],
+      [
+       "The numbers in front of the letters",
+       "ALG-EXPR8-LIKE-COEF"
+      ],
+      [
+       "At least one of the letters",
+       "ALG-EXPR8-LIKE-SHARE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In which group are all three terms like terms?",
+     "hint": "Check every term of the group, one by one.",
+     "check": "len({(2*x*y)/(-5*y*x) for x in (1, 2, 3) for y in (1, 2, 5)}) == 1 and len({(2*x*x*y)/(-5*x*y*y) for x in (1, 2, 3) for y in (1, 2, 5)}) > 1",
+     "opts": [
+      [
+       "2x^2 y, -5xy^2, 9xy",
+       "ALG-EXPR8-LIKE-POWER"
+      ],
+      [
+       "2xy, -5yx, 9xy",
+       null
+      ],
+      [
+       "2xy, -5x, 9xz",
+       "ALG-EXPR8-LIKE-SHARE"
+      ],
+      [
+       "3x, 3y, 3z",
+       "ALG-EXPR8-LIKE-COEF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "How many terms in this list are like terms of 4x? 2x, 7xy, 3x^2, -6x, x, 4y, 5x^3",
+     "hint": "Cross out every term that has another letter or another power.",
+     "check": "sum(1 for e in [(1,0), (1,1), (2,0), (1,0), (1,0), (0,1), (3,0)] if e == (1,0)) == 3",
+     "opts": [
+      [
+       "1",
+       "ALG-EXPR8-LIKE-COEF"
+      ],
+      [
+       "4",
+       "ALG-EXPR8-LIKE-SHARE"
+      ],
+      [
+       "5",
+       "ALG-EXPR8-LIKE-POWER"
+      ],
+      [
+       "3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which of these is a like term of 5pq^2?",
+     "hint": "You need one p and two q's.",
+     "check": "len({(-q*q*p)/(5*p*q*q) for p in (1, 2, 3) for q in (1, 2, 5)}) == 1 and len({(3*p*p*q)/(5*p*q*q) for p in (1, 2, 3) for q in (1, 2, 5)}) > 1",
+     "opts": [
+      [
+       "-q^2 p",
+       null
+      ],
+      [
+       "3p^2 q",
+       "ALG-EXPR8-LIKE-POWER"
+      ],
+      [
+       "5ab^2",
+       "ALG-EXPR8-LIKE-COEF"
+      ],
+      [
+       "8q^2",
+       "ALG-EXPR8-LIKE-SHARE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "All the like terms in 4x + 3x^2 + 2xy + 5x + 7yx are joined. How many terms are left?",
+     "hint": "Which terms belong together?",
+     "check": "len({(1,0), (2,0), (1,1), (1,0), (1,1)}) == 3",
+     "opts": [
+      [
+       "3",
+       null
+      ],
+      [
+       "2",
+       "ALG-EXPR8-LIKE-POWER"
+      ],
+      [
+       "4",
+       "ALG-EXPR8-LIKE-ORDER"
+      ],
+      [
+       "5",
+       "ALG-EXPR8-LIKE-COEF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Anu says that 3a^2 b and 4ba^2 are unlike terms. What is the best reply?",
+     "hint": "Write out what is multiplied in each term.",
+     "check": "len({(3*a*a*b)/(4*b*a*a) for a in (1, 2, 3) for b in (1, 2, 5)}) == 1",
+     "opts": [
+      [
+       "She is right, because the letters are in a different order",
+       "ALG-EXPR8-LIKE-ORDER"
+      ],
+      [
+       "She is wrong, because the powers of the letters do not matter",
+       "ALG-EXPR8-LIKE-POWER"
+      ],
+      [
+       "She is right, because the numbers 3 and 4 are different",
+       "ALG-EXPR8-LIKE-COEF"
+      ],
+      [
+       "She is wrong, because both have a^2 and b",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "7x^n y and 2yx^3 are like terms. What can n be?",
+     "hint": "What must match, and what need not match?",
+     "check": "[n for n in range(1, 9) if len({(7*x**n*y)/(2*y*x**3) for x in (1, 2, 4) for y in (1, 2)}) == 1] == [3]",
+     "opts": [
+      [
+       "No number, because x and y change places",
+       "ALG-EXPR8-LIKE-ORDER"
+      ],
+      [
+       "Any number, because both have x and y",
+       "ALG-EXPR8-LIKE-POWER"
+      ],
+      [
+       "Only 3, because the powers of x must match",
+       null
+      ],
+      [
+       "No number, because 7 and 2 are different",
+       "ALG-EXPR8-LIKE-COEF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "How many pairs of like terms can you find in 3x^2, 3x, -x^2, 3xy, 8yx?",
+     "hint": "Compare each term with every term after it.",
+     "check": "sum(1 for i in range(5) for j in range(i+1, 5) if [(2,0), (1,0), (2,0), (1,1), (1,1)][i] == [(2,0), (1,0), (2,0), (1,1), (1,1)][j]) == 2",
+     "opts": [
+      [
+       "1",
+       "ALG-EXPR8-LIKE-ORDER"
+      ],
+      [
+       "2",
+       null
+      ],
+      [
+       "3",
+       "ALG-EXPR8-LIKE-COEF"
+      ],
+      [
+       "4",
+       "ALG-EXPR8-LIKE-POWER"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "11.2",
+   "seq": 2,
+   "facts_from": "pp. 252-253",
+   "name": "Adding and subtracting algebraic expressions",
+   "mistakes": [
+    {
+     "code": "ALG-EXPR8-ADD-MULTI",
+     "short": "CON",
+     "text": "Treats adding like multiplying: adds the powers of the letters or multiplies the numbers, so 2pq + 4pq becomes 6p^2 q^2, instead of keeping the letters and powers as they are"
+    },
+    {
+     "code": "ALG-EXPR8-ADD-UNLIKE",
+     "short": "CON",
+     "text": "Adds the numbers of unlike terms and makes one term of them, so 4x + 7y becomes 11xy, instead of leaving them as two terms"
+    },
+    {
+     "code": "ALG-EXPR8-ADD-SUBSIGN",
+     "short": "STEP",
+     "text": "When a whole expression is taken away, changes the sign of only one of its terms and leaves the others as they are, instead of changing the sign of every term"
+    },
+    {
+     "code": "ALG-EXPR8-ADD-ORDER",
+     "short": "STEP",
+     "text": "Subtracts the wrong way round: for \"subtract A from B\" finds A - B instead of B - A"
+    },
+    {
+     "code": "ALG-EXPR8-ADD-MINUS",
+     "short": "CE",
+     "text": "Overlooks a minus sign that a term already has in the question and uses the term as if it were plus, instead of carrying the sign along"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Rehman adds 4x and 7y. What is the sum?",
+     "hint": "Are 4x and 7y like terms?",
+     "opts": [
+      [
+       "11xy",
+       "ALG-EXPR8-ADD-UNLIKE"
+      ],
+      [
+       "11(x + y)",
+       "ALG-EXPR8-ADD-UNLIKE"
+      ],
+      [
+       "28xy",
+       "ALG-EXPR8-ADD-MULTI"
+      ],
+      [
+       "4x + 7y",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Add -2pq and 6pq.",
+     "hint": "Add the numbers -2 and 6. What happens to pq?",
+     "check": "all((-2*p*q + 6*p*q) == (4*p*q) for p in range(-3, 5) for q in range(-3, 5))",
+     "opts": [
+      [
+       "4pq",
+       null
+      ],
+      [
+       "8pq",
+       "ALG-EXPR8-ADD-MINUS"
+      ],
+      [
+       "4p^2 q^2",
+       "ALG-EXPR8-ADD-MULTI"
+      ],
+      [
+       "-12p^2 q^2",
+       "ALG-EXPR8-ADD-MULTI"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Subtract -3xy from 5xy.",
+     "hint": "Taking away -3 is the same as adding 3.",
+     "check": "all((5*x*y - (-3*x*y)) == (8*x*y) for x in range(-3, 5) for y in range(-3, 5))",
+     "opts": [
+      [
+       "2xy",
+       "ALG-EXPR8-ADD-MINUS"
+      ],
+      [
+       "-8xy",
+       "ALG-EXPR8-ADD-ORDER"
+      ],
+      [
+       "8xy",
+       null
+      ],
+      [
+       "-15x^2 y^2",
+       "ALG-EXPR8-ADD-MULTI"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Add 5x^2 + 3xy and 4x^2 - xy.",
+     "hint": "Put like terms under each other.",
+     "check": "all((5*x**2 + 3*x*y + 4*x**2 - x*y) == (9*x**2 + 2*x*y) for x in range(-3, 5) for y in range(-3, 5))",
+     "opts": [
+      [
+       "9x^2 + 2xy",
+       null
+      ],
+      [
+       "9x^2 + 4xy",
+       "ALG-EXPR8-ADD-MINUS"
+      ],
+      [
+       "9x^4 + 2x^2 y^2",
+       "ALG-EXPR8-ADD-MULTI"
+      ],
+      [
+       "11x^3 y",
+       "ALG-EXPR8-ADD-UNLIKE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is the same as 12x - (3x - 5)?",
+     "hint": "The minus sign acts on both terms in the bracket.",
+     "opts": [
+      [
+       "12x - 3x - 5",
+       "ALG-EXPR8-ADD-SUBSIGN"
+      ],
+      [
+       "12x + 3x + 5",
+       "ALG-EXPR8-ADD-SUBSIGN"
+      ],
+      [
+       "3x - 5 - 12x",
+       "ALG-EXPR8-ADD-ORDER"
+      ],
+      [
+       "12x - 3x + 5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Subtract 2ab + 5a^2 from 9ab + 3a^2 - b^2.",
+     "hint": "Which expression do you start with?",
+     "check": "all(((9*a*b + 3*a**2 - b**2) - (2*a*b + 5*a**2)) == (7*a*b - 2*a**2 - b**2) for a in range(-3, 5) for b in range(-3, 5))",
+     "opts": [
+      [
+       "7ab + 8a^2 - b^2",
+       "ALG-EXPR8-ADD-SUBSIGN"
+      ],
+      [
+       "7ab - 2a^2 - b^2",
+       null
+      ],
+      [
+       "-7ab + 2a^2 + b^2",
+       "ALG-EXPR8-ADD-ORDER"
+      ],
+      [
+       "7ab - 2a^2 + b^2",
+       "ALG-EXPR8-ADD-MINUS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A = 2y^2 + 3x - x^2 and B = 3x^2 - y^2. Find A + B.",
+     "hint": "Add the y^2 terms, and then the x^2 terms.",
+     "check": "all(((2*y**2 + 3*x - x**2) + (3*x**2 - y**2)) == (y**2 + 3*x + 2*x**2) for x in range(-3, 5) for y in range(-3, 5))",
+     "opts": [
+      [
+       "3y^2 + 3x + 4x^2",
+       "ALG-EXPR8-ADD-MINUS"
+      ],
+      [
+       "y^2 + 3x + 2x^2",
+       null
+      ],
+      [
+       "y^2 + 5x^3",
+       "ALG-EXPR8-ADD-UNLIKE"
+      ],
+      [
+       "y^4 + 3x + 2x^4",
+       "ALG-EXPR8-ADD-MULTI"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "What must be added to 3a + 2b to get 7a - b?",
+     "hint": "Which expression will you subtract from which?",
+     "check": "all(((3*a + 2*b) + (4*a - 3*b)) == (7*a - b) for a in range(-3, 5) for b in range(-3, 5))",
+     "opts": [
+      [
+       "4a - 3b",
+       null
+      ],
+      [
+       "-4a + 3b",
+       "ALG-EXPR8-ADD-ORDER"
+      ],
+      [
+       "4a + b",
+       "ALG-EXPR8-ADD-SUBSIGN"
+      ],
+      [
+       "4a - b",
+       "ALG-EXPR8-ADD-MINUS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Meena writes (5m + 4n) - (2m - 3n) = 3m + n. What is wrong?",
+     "hint": "Work out the n part again.",
+     "opts": [
+      [
+       "She should write 3m^2, because m comes twice",
+       "ALG-EXPR8-ADD-MULTI"
+      ],
+      [
+       "She did not change the sign of -3n",
+       null
+      ],
+      [
+       "She did not join 3m and n into 4mn",
+       "ALG-EXPR8-ADD-UNLIKE"
+      ],
+      [
+       "She should take 5m + 4n away from 2m - 3n",
+       "ALG-EXPR8-ADD-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "The perimeter of a triangle is 9x + 4y. Two of its sides are 2x + 3y and 4x - y. Find the third side.",
+     "hint": "Add the two sides first.",
+     "check": "all(((9*x + 4*y) - (2*x + 3*y) - (4*x - y)) == (3*x + 2*y) for x in range(-3, 5) for y in range(-3, 5))",
+     "opts": [
+      [
+       "3x",
+       "ALG-EXPR8-ADD-MINUS"
+      ],
+      [
+       "3x + 6y",
+       "ALG-EXPR8-ADD-SUBSIGN"
+      ],
+      [
+       "3x + 2y",
+       null
+      ],
+      [
+       "-3x - 2y",
+       "ALG-EXPR8-ADD-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A = 2x^2 + 3y, B = x^2 - y and C = x^2 - 4y. Find A + B - C.",
+     "hint": "What does -4y become when C is taken away?",
+     "check": "all(((2*x**2 + 3*y) + (x**2 - y) - (x**2 - 4*y)) == (2*x**2 + 6*y) for x in range(-3, 5) for y in range(-3, 5))",
+     "opts": [
+      [
+       "2x^2 - 2y",
+       "ALG-EXPR8-ADD-SUBSIGN"
+      ],
+      [
+       "8x^2 y",
+       "ALG-EXPR8-ADD-UNLIKE"
+      ],
+      [
+       "2x^2",
+       "ALG-EXPR8-ADD-MINUS"
+      ],
+      [
+       "2x^2 + 6y",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Anil says (6x + 2y) - (4x + 2y) is 2x. Bala says it is 2x + 4y. Who is right?",
+     "hint": "Put x = 1 and y = 1 and see.",
+     "check": "all(((6*x + 2*y) - (4*x + 2*y)) == (2*x) for x in range(-3, 5) for y in range(-3, 5))",
+     "opts": [
+      [
+       "Anil, because 2y is also taken away",
+       null
+      ],
+      [
+       "Neither, because 6x + 2y is 8xy and 4x + 2y is 6xy",
+       "ALG-EXPR8-ADD-UNLIKE"
+      ],
+      [
+       "Neither, because 4x take away 6x is -2x",
+       "ALG-EXPR8-ADD-ORDER"
+      ],
+      [
+       "Bala, because the minus sign acts on 4x only",
+       "ALG-EXPR8-ADD-SUBSIGN"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "11.3",
+   "seq": 3,
+   "facts_from": "pp. 255-257",
+   "name": "Multiplying monomials",
+   "mistakes": [
+    {
+     "code": "ALG-EXPR8-MONO-ADDNUM",
+     "short": "CON",
+     "text": "Adds the numbers in front instead of multiplying them, so 5x × 3y becomes 8xy"
+    },
+    {
+     "code": "ALG-EXPR8-MONO-MULPOW",
+     "short": "CON",
+     "text": "Multiplies the powers of the same letter instead of adding them, so x^2 × x^3 becomes x^6"
+    },
+    {
+     "code": "ALG-EXPR8-MONO-ONCE",
+     "short": "CE",
+     "text": "Writes a letter that comes in both monomials just once, or with only the bigger power, so x × x becomes x and x^2 × x^3 becomes x^3, instead of adding the powers"
+    },
+    {
+     "code": "ALG-EXPR8-MONO-SIGN",
+     "short": "CE",
+     "text": "Gives the product the wrong sign, for example takes minus times minus as minus, or loses a minus sign, instead of using the rule of signs"
+    },
+    {
+     "code": "ALG-EXPR8-MONO-DROP",
+     "short": "CE",
+     "text": "Leaves out a letter that comes in only one of the monomials, instead of keeping every letter"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Multiply 5x and -3y.",
+     "hint": "Multiply the numbers first, and then the letters.",
+     "check": "all((5*x*(-3*y)) == (-15*x*y) for x in range(-3, 5) for y in range(-3, 5))",
+     "opts": [
+      [
+       "15xy",
+       "ALG-EXPR8-MONO-SIGN"
+      ],
+      [
+       "-15xy",
+       null
+      ],
+      [
+       "2xy",
+       "ALG-EXPR8-MONO-ADDNUM"
+      ],
+      [
+       "-15x",
+       "ALG-EXPR8-MONO-DROP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Multiply 5x^2 and 4x^3.",
+     "hint": "How many x's are multiplied in all?",
+     "check": "all((5*x**2*4*x**3) == (20*x**5) for x in range(-3, 5))",
+     "opts": [
+      [
+       "20x^6",
+       "ALG-EXPR8-MONO-MULPOW"
+      ],
+      [
+       "20x^3",
+       "ALG-EXPR8-MONO-ONCE"
+      ],
+      [
+       "9x^5",
+       "ALG-EXPR8-MONO-ADDNUM"
+      ],
+      [
+       "20x^5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find (-4x) × (-6y).",
+     "hint": "What is minus times minus?",
+     "check": "all(((-4*x)*(-6*y)) == (24*x*y) for x in range(-3, 5) for y in range(-3, 5))",
+     "opts": [
+      [
+       "-24xy",
+       "ALG-EXPR8-MONO-SIGN"
+      ],
+      [
+       "-10xy",
+       "ALG-EXPR8-MONO-ADDNUM"
+      ],
+      [
+       "24y",
+       "ALG-EXPR8-MONO-DROP"
+      ],
+      [
+       "24xy",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A rectangle has length 7p and breadth 3pq. What is its area?",
+     "hint": "Area is length × breadth.",
+     "check": "all((7*p*3*p*q) == (21*p**2*q) for p in range(-3, 5) for q in range(-3, 5))",
+     "opts": [
+      [
+       "21pq",
+       "ALG-EXPR8-MONO-ONCE"
+      ],
+      [
+       "10p^2 q",
+       "ALG-EXPR8-MONO-ADDNUM"
+      ],
+      [
+       "21p^2 q",
+       null
+      ],
+      [
+       "21p^2",
+       "ALG-EXPR8-MONO-DROP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is x^4 × x^3?",
+     "hint": "Write out the x's and count them.",
+     "opts": [
+      [
+       "x^4",
+       "ALG-EXPR8-MONO-ONCE"
+      ],
+      [
+       "x^7",
+       null
+      ],
+      [
+       "2x^7",
+       "ALG-EXPR8-MONO-ADDNUM"
+      ],
+      [
+       "x^12",
+       "ALG-EXPR8-MONO-MULPOW"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the product of -2a^2, 3a^3 and -5b.",
+     "hint": "Count the minus signs.",
+     "check": "all(((-2*a**2)*(3*a**3)*(-5*b)) == (30*a**5*b) for a in range(-3, 5) for b in range(-3, 5))",
+     "opts": [
+      [
+       "30a^5 b",
+       null
+      ],
+      [
+       "-30a^5 b",
+       "ALG-EXPR8-MONO-SIGN"
+      ],
+      [
+       "30a^6 b",
+       "ALG-EXPR8-MONO-MULPOW"
+      ],
+      [
+       "30a^3 b",
+       "ALG-EXPR8-MONO-ONCE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A box has length 3a, breadth 4a and height 5c. What is its volume?",
+     "hint": "Volume is length × breadth × height.",
+     "check": "all((3*a*4*a*5*c) == (60*a**2*c) for a in range(-3, 5) for c in range(-3, 5))",
+     "opts": [
+      [
+       "60ac",
+       "ALG-EXPR8-MONO-ONCE"
+      ],
+      [
+       "12a^2 c",
+       "ALG-EXPR8-MONO-ADDNUM"
+      ],
+      [
+       "60a^2",
+       "ALG-EXPR8-MONO-DROP"
+      ],
+      [
+       "60a^2 c",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "4x^2 × ____ = 12x^6. What goes in the blank?",
+     "hint": "2 and what add up to 6?",
+     "check": "all((4*x**2*3*x**4) == (12*x**6) for x in range(-3, 5))",
+     "opts": [
+      [
+       "3x^4",
+       null
+      ],
+      [
+       "3x^3",
+       "ALG-EXPR8-MONO-MULPOW"
+      ],
+      [
+       "8x^4",
+       "ALG-EXPR8-MONO-ADDNUM"
+      ],
+      [
+       "3x^6",
+       "ALG-EXPR8-MONO-ONCE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Nisha writes (-3p^2) × (-5p^3 q) = -15p^5 q. What must she correct?",
+     "hint": "Check the sign, the number and the powers one by one.",
+     "check": "all(((-3*p**2)*(-5*p**3*q)) == (15*p**5*q) for p in range(-3, 5) for q in range(-3, 5))",
+     "opts": [
+      [
+       "The power of p, because 2 × 3 is 6",
+       "ALG-EXPR8-MONO-MULPOW"
+      ],
+      [
+       "The number, because -3 and -5 make -8",
+       "ALG-EXPR8-MONO-ADDNUM"
+      ],
+      [
+       "The sign, because the product is plus",
+       null
+      ],
+      [
+       "The power of p, because the bigger one is 3",
+       "ALG-EXPR8-MONO-ONCE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Find the value of (-2a^2) × (3a^3) when a = 2.",
+     "hint": "Multiply the monomials first, and then put a = 2.",
+     "check": "(-2*2**2)*(3*2**3) == -192 and -6*2**5 == -192",
+     "opts": [
+      [
+       "-384",
+       "ALG-EXPR8-MONO-MULPOW"
+      ],
+      [
+       "-48",
+       "ALG-EXPR8-MONO-ONCE"
+      ],
+      [
+       "192",
+       "ALG-EXPR8-MONO-SIGN"
+      ],
+      [
+       "-192",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi says 5x^2 × 2x^3 = 10x^6. He puts x = 1, gets 10 on both sides, and says he is right. What is the best reply?",
+     "hint": "1 to any power is 1. Try another number.",
+     "check": "5*2**2*2*2**3 == 320 and 10*2**6 == 640 and 5*1*2*1 == 10",
+     "opts": [
+      [
+       "He is wrong, because the bigger power is 3 and it stays",
+       "ALG-EXPR8-MONO-ONCE"
+      ],
+      [
+       "He is right, because 2 × 3 is 6",
+       "ALG-EXPR8-MONO-MULPOW"
+      ],
+      [
+       "He is wrong, because 5 and 2 make 7, not 10",
+       "ALG-EXPR8-MONO-ADDNUM"
+      ],
+      [
+       "He is wrong, because x = 2 gives 320 and 640",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Which two monomials have the product -12x^5 y?",
+     "hint": "Test the sign, the number and the power of x in each pair.",
+     "check": "all(((-2*x**2*y)*(6*x**3)) == (-12*x**5*y) for x in range(-3, 5) for y in range(-3, 5))",
+     "opts": [
+      [
+       "-15x^2 y and 3x^3",
+       "ALG-EXPR8-MONO-ADDNUM"
+      ],
+      [
+       "-4x^2 y and -3x^3",
+       "ALG-EXPR8-MONO-SIGN"
+      ],
+      [
+       "-2x^2 y and 6x^3",
+       null
+      ],
+      [
+       "-4x^5 y and 3x^2",
+       "ALG-EXPR8-MONO-ONCE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "11.4",
+   "seq": 4,
+   "facts_from": "pp. 258-259",
+   "name": "Multiplying a binomial or trinomial by a monomial",
+   "mistakes": [
+    {
+     "code": "ALG-EXPR8-DIST-FIRST",
+     "short": "CON",
+     "text": "Multiplies only the first term of the bracket, so 5x(6y + 3) becomes 30xy + 3, instead of multiplying every term"
+    },
+    {
+     "code": "ALG-EXPR8-DIST-SIGN",
+     "short": "CE",
+     "text": "Gives a term of the product the wrong sign, for example takes minus times minus as minus, instead of using the rule of signs for each term"
+    },
+    {
+     "code": "ALG-EXPR8-DIST-JOIN",
+     "short": "CON",
+     "text": "Joins the unlike terms of the answer into one term, so 6x^2 + 8x becomes 14x^3, instead of leaving them separate"
+    },
+    {
+     "code": "ALG-EXPR8-DIST-POWER",
+     "short": "CE",
+     "text": "Writes x × x as x, instead of x^2, when the outside term and a term in the bracket have the same letter"
+    },
+    {
+     "code": "ALG-EXPR8-DIST-PLUS",
+     "short": "CON",
+     "text": "Adds the outside term to the bracket, so 5x(6y + 3) becomes 5x + 6y + 3, instead of multiplying by it"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Multiply 5x and 6y + 3.",
+     "hint": "Multiply each term in the bracket by 5x.",
+     "check": "all((5*x*(6*y + 3)) == (30*x*y + 15*x) for x in range(-3, 5) for y in range(-3, 5))",
+     "opts": [
+      [
+       "30xy + 15x",
+       null
+      ],
+      [
+       "30xy + 3",
+       "ALG-EXPR8-DIST-FIRST"
+      ],
+      [
+       "45xy",
+       "ALG-EXPR8-DIST-JOIN"
+      ],
+      [
+       "5x + 6y + 3",
+       "ALG-EXPR8-DIST-PLUS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Simplify 4y(3y + 4).",
+     "hint": "What is 4y × 3y? What is 4y × 4?",
+     "check": "all((4*y*(3*y + 4)) == (12*y**2 + 16*y) for y in range(-3, 5))",
+     "opts": [
+      [
+       "12y + 16y",
+       "ALG-EXPR8-DIST-POWER"
+      ],
+      [
+       "12y^2 + 4",
+       "ALG-EXPR8-DIST-FIRST"
+      ],
+      [
+       "28y^3",
+       "ALG-EXPR8-DIST-JOIN"
+      ],
+      [
+       "12y^2 + 16y",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find -2a(a - 5).",
+     "hint": "Take care with minus times minus.",
+     "check": "all((-2*a*(a - 5)) == (-2*a**2 + 10*a) for a in range(-3, 5))",
+     "opts": [
+      [
+       "-2a^2 - 10a",
+       "ALG-EXPR8-DIST-SIGN"
+      ],
+      [
+       "-2a^2 - 5",
+       "ALG-EXPR8-DIST-FIRST"
+      ],
+      [
+       "-2a^2 + 10a",
+       null
+      ],
+      [
+       "-2a + 10a",
+       "ALG-EXPR8-DIST-POWER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which is the right first step for 3k(l + m - n)?",
+     "hint": "The outside term goes to every term in the bracket.",
+     "opts": [
+      [
+       "3k × l + m - n",
+       "ALG-EXPR8-DIST-FIRST"
+      ],
+      [
+       "3k × l + 3k × m + 3k × n",
+       "ALG-EXPR8-DIST-SIGN"
+      ],
+      [
+       "3k × l + 3k × m - 3k × n",
+       null
+      ],
+      [
+       "3k + l + m - n",
+       "ALG-EXPR8-DIST-PLUS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Multiply 2x and 3x + 4y - 6.",
+     "hint": "There will be three terms in the answer.",
+     "check": "all((2*x*(3*x + 4*y - 6)) == (6*x**2 + 8*x*y - 12*x) for x in range(-3, 5) for y in range(-3, 5))",
+     "opts": [
+      [
+       "6x^2 + 8xy - 12x",
+       null
+      ],
+      [
+       "6x^2 + 4y - 6",
+       "ALG-EXPR8-DIST-FIRST"
+      ],
+      [
+       "6x^2 + 8xy + 12x",
+       "ALG-EXPR8-DIST-SIGN"
+      ],
+      [
+       "6x + 8xy - 12x",
+       "ALG-EXPR8-DIST-POWER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the product of -4xy and 2x - y.",
+     "hint": "Do the sign, the number and the letters of each term in turn.",
+     "check": "all((-4*x*y*(2*x - y)) == (-8*x**2*y + 4*x*y**2) for x in range(-3, 5) for y in range(-3, 5))",
+     "opts": [
+      [
+       "-8x^2 y - 4xy^2",
+       "ALG-EXPR8-DIST-SIGN"
+      ],
+      [
+       "-8x^2 y - y",
+       "ALG-EXPR8-DIST-FIRST"
+      ],
+      [
+       "-8xy + 4xy",
+       "ALG-EXPR8-DIST-POWER"
+      ],
+      [
+       "-8x^2 y + 4xy^2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Multiply out x(2x^2 - 7x + 3). Then find its value for x = 2.",
+     "hint": "After multiplying out, the first term is 2x^3.",
+     "check": "2*2**3 - 7*2**2 + 3*2 == -6 and 2*(2*2**2 - 7*2 + 3) == -6",
+     "opts": [
+      [
+       "-6",
+       null
+      ],
+      [
+       "5",
+       "ALG-EXPR8-DIST-FIRST"
+      ],
+      [
+       "50",
+       "ALG-EXPR8-DIST-SIGN"
+      ],
+      [
+       "8",
+       "ALG-EXPR8-DIST-POWER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Simplify a(a - b) + b(a + b).",
+     "hint": "Multiply out both parts, and then look for like terms.",
+     "check": "all((a*(a - b) + b*(a + b)) == (a**2 + b**2) for a in range(-3, 5) for b in range(-3, 5))",
+     "opts": [
+      [
+       "a^2 b^2",
+       "ALG-EXPR8-DIST-JOIN"
+      ],
+      [
+       "a^2 + 2ab + b^2",
+       "ALG-EXPR8-DIST-SIGN"
+      ],
+      [
+       "a^2 + b^2",
+       null
+      ],
+      [
+       "a^2 + ab",
+       "ALG-EXPR8-DIST-FIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Meena writes 3p(2p - 5q) = 6p^2 - 5q. What should she correct?",
+     "hint": "Put p = 2 and q = 1 on both sides.",
+     "check": "all((3*p*(2*p - 5*q)) == (6*p**2 - 15*p*q) for p in range(-3, 5) for q in range(-3, 5))",
+     "opts": [
+      [
+       "6p^2 must be written as 6p",
+       "ALG-EXPR8-DIST-POWER"
+      ],
+      [
+       "3p must be added to 2p, to make 5p",
+       "ALG-EXPR8-DIST-PLUS"
+      ],
+      [
+       "5q must also be multiplied by 3p",
+       null
+      ],
+      [
+       "6p^2 and 5q must be made into one term",
+       "ALG-EXPR8-DIST-JOIN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Subtract 2x(5x - y) from 3x(x + 2y).",
+     "hint": "Multiply out both, and then change the signs of the one you take away.",
+     "check": "all((3*x*(x + 2*y) - 2*x*(5*x - y)) == (-7*x**2 + 8*x*y) for x in range(-3, 5) for y in range(-3, 5))",
+     "opts": [
+      [
+       "-7x^2 + 4xy",
+       "ALG-EXPR8-DIST-SIGN"
+      ],
+      [
+       "-7x^2 + 3y",
+       "ALG-EXPR8-DIST-FIRST"
+      ],
+      [
+       "-7x^2 + 8xy",
+       null
+      ],
+      [
+       "-7x + 8xy",
+       "ALG-EXPR8-DIST-POWER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A garden is x + 6 metres long and 4x metres broad. A square pond of side x metres is dug in it. How much area is left, in square metres?",
+     "hint": "Find the area of the garden, and take away the area of the pond.",
+     "check": "all((4*x*(x + 6) - x*x) == (3*x**2 + 24*x) for x in range(-3, 5))",
+     "opts": [
+      [
+       "3x^2 + 6",
+       "ALG-EXPR8-DIST-FIRST"
+      ],
+      [
+       "3x + 24x",
+       "ALG-EXPR8-DIST-POWER"
+      ],
+      [
+       "27x^3",
+       "ALG-EXPR8-DIST-JOIN"
+      ],
+      [
+       "3x^2 + 24x",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "-5x(2x + k) = -10x^2 + 15x for every value of x. What number is k?",
+     "hint": "Which term of the answer comes from k?",
+     "check": "[k for k in range(-30, 31) if all(-5*x*(2*x + k) == -10*x**2 + 15*x for x in range(-3, 5))] == [-3]",
+     "opts": [
+      [
+       "-3",
+       null
+      ],
+      [
+       "3",
+       "ALG-EXPR8-DIST-SIGN"
+      ],
+      [
+       "15",
+       "ALG-EXPR8-DIST-FIRST"
+      ],
+      [
+       "20",
+       "ALG-EXPR8-DIST-PLUS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "11.5",
+   "seq": 5,
+   "facts_from": "pp. 259-262",
+   "name": "Multiplying binomials and trinomials",
+   "mistakes": [
+    {
+     "code": "ALG-EXPR8-BIN-ENDS",
+     "short": "CON",
+     "text": "Multiplies only first term by first term and last term by last term, so (x + 3)(x + 5) becomes x^2 + 15, instead of multiplying every term by every term"
+    },
+    {
+     "code": "ALG-EXPR8-BIN-HALF",
+     "short": "STEP",
+     "text": "Multiplies the second bracket by only the first term of the first bracket, and then just writes the second term after it, so (x + 3)(x + 5) becomes x^2 + 5x + 3"
+    },
+    {
+     "code": "ALG-EXPR8-BIN-SIGN",
+     "short": "CE",
+     "text": "Gives one of the products the wrong sign, or takes a minus term as plus, instead of using the rule of signs for each product"
+    },
+    {
+     "code": "ALG-EXPR8-BIN-POWER",
+     "short": "CE",
+     "text": "Writes x × x as x or as 2x, instead of x^2"
+    },
+    {
+     "code": "ALG-EXPR8-BIN-JOIN",
+     "short": "CON",
+     "text": "Joins unlike terms such as 2k^2 and 7k into one term, instead of adding only like terms"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Multiply (x + 3)(x + 5).",
+     "hint": "There are four small products.",
+     "check": "all(((x + 3)*(x + 5)) == (x**2 + 8*x + 15) for x in range(-3, 5))",
+     "opts": [
+      [
+       "x^2 + 5x + 3",
+       "ALG-EXPR8-BIN-HALF"
+      ],
+      [
+       "x^2 + 8x + 15",
+       null
+      ],
+      [
+       "10x + 15",
+       "ALG-EXPR8-BIN-POWER"
+      ],
+      [
+       "x^2 + 15",
+       "ALG-EXPR8-BIN-ENDS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which is the right first step for (2x - 3)(x + 4)?",
+     "hint": "Both terms of the first bracket multiply the whole second bracket.",
+     "opts": [
+      [
+       "2x(x + 4) - 3(x + 4)",
+       null
+      ],
+      [
+       "2x × x - 3 × 4",
+       "ALG-EXPR8-BIN-ENDS"
+      ],
+      [
+       "2x(x + 4) - 3",
+       "ALG-EXPR8-BIN-HALF"
+      ],
+      [
+       "2x(x + 4) + 3(x + 4)",
+       "ALG-EXPR8-BIN-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find (a - b)(2a + 4b).",
+     "hint": "Multiply 2a + 4b by a, and then by -b.",
+     "check": "all(((a - b)*(2*a + 4*b)) == (2*a**2 + 2*a*b - 4*b**2) for a in range(-3, 5) for b in range(-3, 5))",
+     "opts": [
+      [
+       "2a^2 + 2ab - 4b^2",
+       null
+      ],
+      [
+       "2a^2 - 4b^2",
+       "ALG-EXPR8-BIN-ENDS"
+      ],
+      [
+       "2a^2 + 6ab - 4b^2",
+       "ALG-EXPR8-BIN-SIGN"
+      ],
+      [
+       "2a^2 + 4ab - b",
+       "ALG-EXPR8-BIN-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Multiply (x - 4)(x - 2).",
+     "hint": "What is (-4) × (-2)?",
+     "check": "all(((x - 4)*(x - 2)) == (x**2 - 6*x + 8) for x in range(-3, 5))",
+     "opts": [
+      [
+       "x^2 + 8",
+       "ALG-EXPR8-BIN-ENDS"
+      ],
+      [
+       "-4x + 8",
+       "ALG-EXPR8-BIN-POWER"
+      ],
+      [
+       "x^2 - 6x + 8",
+       null
+      ],
+      [
+       "x^2 - 6x - 8",
+       "ALG-EXPR8-BIN-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the product of k + 3 and 2k + 1.",
+     "hint": "Add only the like terms at the end.",
+     "check": "all(((k + 3)*(2*k + 1)) == (2*k**2 + 7*k + 3) for k in range(-3, 5))",
+     "opts": [
+      [
+       "9k^3 + 3",
+       "ALG-EXPR8-BIN-JOIN"
+      ],
+      [
+       "2k^2 + 7k + 3",
+       null
+      ],
+      [
+       "2k^2 + 3",
+       "ALG-EXPR8-BIN-ENDS"
+      ],
+      [
+       "2k^2 + k + 3",
+       "ALG-EXPR8-BIN-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Multiply 4x + 3y by 2x - 5y.",
+     "hint": "The two xy terms can be joined.",
+     "check": "all(((4*x + 3*y)*(2*x - 5*y)) == (8*x**2 - 14*x*y - 15*y**2) for x in range(-3, 5) for y in range(-3, 5))",
+     "opts": [
+      [
+       "8x^2 - 15y^2",
+       "ALG-EXPR8-BIN-ENDS"
+      ],
+      [
+       "8x^2 - 14xy - 15y^2",
+       null
+      ],
+      [
+       "8x^2 - 26xy - 15y^2",
+       "ALG-EXPR8-BIN-SIGN"
+      ],
+      [
+       "8x - 14xy - 15y",
+       "ALG-EXPR8-BIN-POWER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Multiply (x + 2)(x + 3y - 5).",
+     "hint": "Two terms times three terms gives six products.",
+     "check": "all(((x + 2)*(x + 3*y - 5)) == (x**2 + 3*x*y - 3*x + 6*y - 10) for x in range(-3, 5) for y in range(-3, 5))",
+     "opts": [
+      [
+       "x^2 - 10",
+       "ALG-EXPR8-BIN-ENDS"
+      ],
+      [
+       "x^2 + 3xy - 5x + 2",
+       "ALG-EXPR8-BIN-HALF"
+      ],
+      [
+       "x^2 + 3xy - 3x + 6y - 10",
+       null
+      ],
+      [
+       "x^2 + 3xy + 7x + 6y + 10",
+       "ALG-EXPR8-BIN-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A rectangle has length l and breadth b. The length is made 5 more and the breadth 3 less. What is the new area?",
+     "hint": "Multiply l + 5 by b - 3.",
+     "check": "all(((l + 5)*(b - 3)) == (l*b - 3*l + 5*b - 15) for l in range(-3, 5) for b in range(-3, 5))",
+     "opts": [
+      [
+       "lb + 3l + 5b + 15",
+       "ALG-EXPR8-BIN-SIGN"
+      ],
+      [
+       "lb - 3l + 5b - 15",
+       null
+      ],
+      [
+       "lb - 3l + 5",
+       "ALG-EXPR8-BIN-HALF"
+      ],
+      [
+       "lb - 15",
+       "ALG-EXPR8-BIN-ENDS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In the product (3x - 4)(2x + 7), what number stands in front of x?",
+     "hint": "Only two of the four small products give x.",
+     "check": "all(((3*x - 4)*(2*x + 7)) == (6*x**2 + 13*x - 28) for x in range(-3, 5))",
+     "opts": [
+      [
+       "29",
+       "ALG-EXPR8-BIN-SIGN"
+      ],
+      [
+       "21",
+       "ALG-EXPR8-BIN-HALF"
+      ],
+      [
+       "0",
+       "ALG-EXPR8-BIN-ENDS"
+      ],
+      [
+       "13",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Multiply (x + 2)(x^2 - 3x + 1).",
+     "hint": "Multiply by x, then by 2, and then join like terms.",
+     "check": "all(((x + 2)*(x**2 - 3*x + 1)) == (x**3 - x**2 - 5*x + 2) for x in range(-3, 5))",
+     "opts": [
+      [
+       "x^3 + 2",
+       "ALG-EXPR8-BIN-ENDS"
+      ],
+      [
+       "x^3 - x^2 + 7x + 2",
+       "ALG-EXPR8-BIN-SIGN"
+      ],
+      [
+       "x^3 - x^2 - 5x + 2",
+       null
+      ],
+      [
+       "x^3 - 3x^2 + x + 2",
+       "ALG-EXPR8-BIN-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "When (x + k)(x + 4) is multiplied out, there is no x term. What is k?",
+     "hint": "Find the two products that give x. They must add up to 0.",
+     "check": "[k for k in range(-9, 10) if k + 4 == 0] == [-4] and all((x - 4)*(x + 4) == x**2 - 16 for x in range(-3, 5))",
+     "opts": [
+      [
+       "Any number, as we get only x^2 and 4k",
+       "ALG-EXPR8-BIN-ENDS"
+      ],
+      [
+       "Only -4, because 4x and -4x cancel",
+       null
+      ],
+      [
+       "Only 4, because kx and 4x cancel",
+       "ALG-EXPR8-BIN-SIGN"
+      ],
+      [
+       "No number, as 4x is always left",
+       "ALG-EXPR8-BIN-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Simplify (x + 3)(x + 2) - x(x - 1).",
+     "hint": "Multiply out both parts before you subtract.",
+     "check": "all(((x + 3)*(x + 2) - x*(x - 1)) == (6*x + 6) for x in range(-3, 5))",
+     "opts": [
+      [
+       "4x + 6",
+       "ALG-EXPR8-BIN-SIGN"
+      ],
+      [
+       "6x + 6",
+       null
+      ],
+      [
+       "3x + 3",
+       "ALG-EXPR8-BIN-HALF"
+      ],
+      [
+       "x + 6",
+       "ALG-EXPR8-BIN-ENDS"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

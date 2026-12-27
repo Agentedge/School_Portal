@@ -1,0 +1,1340 @@
+{
+ "class": 8,
+ "subject": "Mathematics",
+ "chapter_no": 7,
+ "chapter_name": "Frequency Distribution Tables and Graphs",
+ "source": "SCERT Telangana, Mathematics Class VIII, English medium, 2025-26 edition, Chapter 7 Frequency Distribution Tables and Graphs, pp. 151-160 (section 7.1, Examples 1 to 10, Exercise 7.1) and the summary on p. 182",
+ "block": "A - mean, deviation method, median and mode",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "7.1",
+   "seq": 1,
+   "facts_from": "pp. 152-153, 159",
+   "name": "Arithmetic mean",
+   "mistakes": [
+    {
+     "code": "STA-DATA8-AVG-SUM",
+     "short": "STEP",
+     "text": "Mixes up the sum and the mean: gives the sum of the observations without dividing it, or takes the mean itself for the sum, instead of sum ÷ number of observations"
+    },
+    {
+     "code": "STA-DATA8-AVG-COUNT",
+     "short": "CE",
+     "text": "Divides by the wrong number: leaves out an observation of 0, counts a repeated observation only once, or keeps the old number after some observations join or leave, instead of counting every observation that is there now"
+    },
+    {
+     "code": "STA-DATA8-AVG-HALF",
+     "short": "CON",
+     "text": "Finds the average of two means, or of a mean and one new observation, by adding the two and halving, instead of going back to the sums because the two stand for different numbers of observations"
+    },
+    {
+     "code": "STA-DATA8-AVG-MIDDLE",
+     "short": "CON",
+     "text": "Takes the middle observation, or the number halfway between the smallest and the greatest, for the mean, instead of sum ÷ number of observations"
+    },
+    {
+     "code": "STA-DATA8-AVG-CHANGE",
+     "short": "CON",
+     "text": "Goes wrong when observations are changed or corrected: keeps the old mean, moves it the wrong way, or moves it by the whole change, instead of sharing the change in the sum among all the observations"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "How do we find the arithmetic mean of some observations?",
+     "hint": "Think of sharing the total equally.",
+     "opts": [
+      [
+       "Add all the observations, and stop there",
+       "STA-DATA8-AVG-SUM"
+      ],
+      [
+       "Divide the sum of all the observations by how many there are",
+       null
+      ],
+      [
+       "Arrange the observations and take the one in the middle",
+       "STA-DATA8-AVG-MIDDLE"
+      ],
+      [
+       "Divide the sum by how many different observations there are",
+       "STA-DATA8-AVG-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the arithmetic mean of 14, 9, 14, 22 and 26.",
+     "hint": "Add all five numbers first.",
+     "check": "(14 + 9 + 14 + 22 + 26)/5 == 17",
+     "opts": [
+      [
+       "85",
+       "STA-DATA8-AVG-SUM"
+      ],
+      [
+       "17.75",
+       "STA-DATA8-AVG-COUNT"
+      ],
+      [
+       "14",
+       "STA-DATA8-AVG-MIDDLE"
+      ],
+      [
+       "17",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The rain on five days was 2.5 cm, 4 cm, 0 cm, 3.5 cm and 5 cm. What was the mean rain per day, in cm?",
+     "hint": "How many days are there?",
+     "check": "(2.5 + 4 + 0 + 3.5 + 5)/5 == 3",
+     "opts": [
+      [
+       "3.75",
+       "STA-DATA8-AVG-COUNT"
+      ],
+      [
+       "15",
+       "STA-DATA8-AVG-SUM"
+      ],
+      [
+       "3",
+       null
+      ],
+      [
+       "3.5",
+       "STA-DATA8-AVG-MIDDLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Four friends have a mean of 32 marks. The teacher gives each of them 5 more marks. What is their new mean?",
+     "hint": "What happens to each friend's share?",
+     "check": "(32*4 + 5*4)/4 == 37",
+     "opts": [
+      [
+       "32",
+       "STA-DATA8-AVG-CHANGE"
+      ],
+      [
+       "52",
+       "STA-DATA8-AVG-CHANGE"
+      ],
+      [
+       "148",
+       "STA-DATA8-AVG-SUM"
+      ],
+      [
+       "37",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The mean of 4 observations is 10. Which statement must be true?",
+     "hint": "How was the 10 worked out?",
+     "opts": [
+      [
+       "Two observations are below 10 and two are above 10",
+       "STA-DATA8-AVG-MIDDLE"
+      ],
+      [
+       "The sum of the observations is 40",
+       null
+      ],
+      [
+       "The sum of the observations is 10",
+       "STA-DATA8-AVG-SUM"
+      ],
+      [
+       "The smallest and the greatest observation add up to 20",
+       "STA-DATA8-AVG-MIDDLE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The mean of 5 observations is 24. One more observation, 36, is added. What is the new mean?",
+     "hint": "Find the old sum first.",
+     "check": "(24*5 + 36)/6 == 26",
+     "opts": [
+      [
+       "26",
+       null
+      ],
+      [
+       "30",
+       "STA-DATA8-AVG-HALF"
+      ],
+      [
+       "31.2",
+       "STA-DATA8-AVG-COUNT"
+      ],
+      [
+       "156",
+       "STA-DATA8-AVG-SUM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The mean of 8 observations is 30. One observation, 16, is taken out. What is the mean of the rest?",
+     "hint": "How many observations are left?",
+     "check": "(30*8 - 16)/7 == 32",
+     "opts": [
+      [
+       "32",
+       null
+      ],
+      [
+       "28",
+       "STA-DATA8-AVG-COUNT"
+      ],
+      [
+       "23",
+       "STA-DATA8-AVG-HALF"
+      ],
+      [
+       "30",
+       "STA-DATA8-AVG-CHANGE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The mean of 9 marks was found to be 40. Later it was seen that a mark of 63 had been taken as 36 by mistake. What is the correct mean?",
+     "hint": "Is the correct sum more or less than the old sum?",
+     "check": "(40*9 - 36 + 63)/9 == 43",
+     "opts": [
+      [
+       "43",
+       null
+      ],
+      [
+       "37",
+       "STA-DATA8-AVG-CHANGE"
+      ],
+      [
+       "67",
+       "STA-DATA8-AVG-CHANGE"
+      ],
+      [
+       "387",
+       "STA-DATA8-AVG-SUM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In a test, 10 boys have a mean of 12 marks and 15 girls have a mean of 17 marks. What is the mean of all 25 children?",
+     "hint": "Find the total marks of each group.",
+     "check": "(10*12 + 15*17)/25 == 15",
+     "opts": [
+      [
+       "14.5",
+       "STA-DATA8-AVG-HALF"
+      ],
+      [
+       "25",
+       "STA-DATA8-AVG-COUNT"
+      ],
+      [
+       "15",
+       null
+      ],
+      [
+       "375",
+       "STA-DATA8-AVG-SUM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A club has 20 members with a mean age of 36 years. Four members, whose mean age is 44 years, leave the club. What is the mean age of the members who stay?",
+     "hint": "Work with total ages, not with means.",
+     "check": "(20*36 - 4*44)/16 == 34",
+     "opts": [
+      [
+       "40 years",
+       "STA-DATA8-AVG-HALF"
+      ],
+      [
+       "27.2 years",
+       "STA-DATA8-AVG-COUNT"
+      ],
+      [
+       "34 years",
+       null
+      ],
+      [
+       "36 years",
+       "STA-DATA8-AVG-CHANGE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Five years ago, the mean age of a family of 4 people was 25 years. Today a baby is born in the family. What is the mean age of the 5 people today?",
+     "hint": "Every one of the 4 people is 5 years older now.",
+     "check": "((25 + 5)*4 + 0)/5 == 24",
+     "opts": [
+      [
+       "30 years",
+       "STA-DATA8-AVG-COUNT"
+      ],
+      [
+       "20 years",
+       "STA-DATA8-AVG-CHANGE"
+      ],
+      [
+       "24 years",
+       null
+      ],
+      [
+       "15 years",
+       "STA-DATA8-AVG-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The mean of 6, 10, x, 14 and 20 is 13. What is x?",
+     "hint": "What must the sum of all five be?",
+     "check": "13*5 - (6 + 10 + 14 + 20) == 15",
+     "opts": [
+      [
+       "2",
+       "STA-DATA8-AVG-COUNT"
+      ],
+      [
+       "13",
+       "STA-DATA8-AVG-MIDDLE"
+      ],
+      [
+       "15",
+       null
+      ],
+      [
+       "13.5",
+       "STA-DATA8-AVG-HALF"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.2",
+   "seq": 2,
+   "facts_from": "pp. 153-156, 159",
+   "name": "Mean by the deviation method",
+   "mistakes": [
+    {
+     "code": "STA-DATA8-DEV-SIGN",
+     "short": "CE",
+     "text": "Gets the signs of the deviations wrong: takes assumed mean minus observation, or treats every deviation as positive, instead of observation minus assumed mean with its own sign"
+    },
+    {
+     "code": "STA-DATA8-DEV-NOADD",
+     "short": "STEP",
+     "text": "Stops at the average of the deviations and calls it the mean, instead of adding it to the assumed mean"
+    },
+    {
+     "code": "STA-DATA8-DEV-NODIV",
+     "short": "STEP",
+     "text": "Adds the whole sum of the deviations to the assumed mean, instead of first dividing it by the number of observations"
+    },
+    {
+     "code": "STA-DATA8-DEV-GUESS",
+     "short": "CON",
+     "text": "Thinks that the answer hangs on the assumed mean: that it must be one of the observations or a good guess, or that another assumed mean gives another answer, instead of that any assumed mean leads to the same mean"
+    },
+    {
+     "code": "STA-DATA8-DEV-ZERO",
+     "short": "CE",
+     "text": "Leaves out an observation whose deviation is 0, instead of writing the 0 and counting that observation too"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Deviation = observation - assumed mean. Which rule gives the arithmetic mean?",
+     "hint": "A guess is made first and then corrected.",
+     "opts": [
+      [
+       "Assumed mean + average of the deviations",
+       null
+      ],
+      [
+       "Assumed mean + sum of the deviations",
+       "STA-DATA8-DEV-NODIV"
+      ],
+      [
+       "Average of the deviations alone",
+       "STA-DATA8-DEV-NOADD"
+      ],
+      [
+       "Assumed mean - average of the deviations",
+       "STA-DATA8-DEV-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The assumed mean is 40. What are the deviations of 35, 40 and 48?",
+     "hint": "Observation minus assumed mean.",
+     "check": "[35 - 40, 40 - 40, 48 - 40] == [-5, 0, 8]",
+     "opts": [
+      [
+       "5, 0 and -8",
+       "STA-DATA8-DEV-SIGN"
+      ],
+      [
+       "-5, 0 and 8",
+       null
+      ],
+      [
+       "5, 0 and 8",
+       "STA-DATA8-DEV-SIGN"
+      ],
+      [
+       "-5 and 8 only",
+       "STA-DATA8-DEV-ZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The assumed mean of 5 observations is 20. The sum of their deviations is 15. What is the arithmetic mean?",
+     "hint": "Find the average deviation first.",
+     "check": "20 + 15/5 == 23",
+     "opts": [
+      [
+       "35",
+       "STA-DATA8-DEV-NODIV"
+      ],
+      [
+       "23",
+       null
+      ],
+      [
+       "3",
+       "STA-DATA8-DEV-NOADD"
+      ],
+      [
+       "17",
+       "STA-DATA8-DEV-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "For the data 7, 10, 15, 21, 27, Kamal takes 17 as the assumed mean and Neelima takes 15. Both work without a mistake. What will they find?",
+     "hint": "The deviations correct the guess.",
+     "opts": [
+      [
+       "Both get the same mean",
+       null
+      ],
+      [
+       "Kamal gets a greater mean than Neelima",
+       "STA-DATA8-DEV-GUESS"
+      ],
+      [
+       "Only Neelima gets the mean, as 15 is one of the observations",
+       "STA-DATA8-DEV-GUESS"
+      ],
+      [
+       "Only the one with the better guess gets the mean",
+       "STA-DATA8-DEV-GUESS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The deviations of some observations from an assumed mean add up to 0. What does this tell us?",
+     "hint": "What will you add to the assumed mean?",
+     "opts": [
+      [
+       "Every observation equals the assumed mean, as no deviation is below 0",
+       "STA-DATA8-DEV-SIGN"
+      ],
+      [
+       "The assumed mean was a bad guess, so take another one",
+       "STA-DATA8-DEV-GUESS"
+      ],
+      [
+       "The actual mean is 0",
+       "STA-DATA8-DEV-NOADD"
+      ],
+      [
+       "The assumed mean is the actual mean",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the mean of 52, 47, 60, 41 and 55, taking 50 as the assumed mean.",
+     "hint": "Some deviations are negative.",
+     "check": "50 + ((52-50) + (47-50) + (60-50) + (41-50) + (55-50))/5 == 51",
+     "opts": [
+      [
+       "49",
+       "STA-DATA8-DEV-SIGN"
+      ],
+      [
+       "55",
+       "STA-DATA8-DEV-NODIV"
+      ],
+      [
+       "1",
+       "STA-DATA8-DEV-NOADD"
+      ],
+      [
+       "51",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the mean of 64, 70, 78, 83 and 75, taking 70 as the assumed mean.",
+     "hint": "How many observations are there?",
+     "check": "70 + ((64-70) + (70-70) + (78-70) + (83-70) + (75-70))/5 == 74",
+     "opts": [
+      [
+       "75",
+       "STA-DATA8-DEV-ZERO"
+      ],
+      [
+       "90",
+       "STA-DATA8-DEV-NODIV"
+      ],
+      [
+       "74",
+       null
+      ],
+      [
+       "76.4",
+       "STA-DATA8-DEV-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The assumed mean of 8 observations is 60. The positive deviations add up to 26 and the negative deviations add up to -50. What is the mean?",
+     "hint": "Which are more, the positive or the negative ones?",
+     "check": "60 + (26 - 50)/8 == 57",
+     "opts": [
+      [
+       "63",
+       "STA-DATA8-DEV-SIGN"
+      ],
+      [
+       "57",
+       null
+      ],
+      [
+       "36",
+       "STA-DATA8-DEV-NODIV"
+      ],
+      [
+       "-3",
+       "STA-DATA8-DEV-NOADD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Rafi takes 50 as the assumed mean. His deviations are -4, 6, 0, 9 and -1. He writes: mean = 50 + 10/4 = 52.5. What is his mistake?",
+     "hint": "Count the observations.",
+     "check": "-4 + 6 + 0 + 9 - 1 == 10 and 50 + 10/5 == 52",
+     "opts": [
+      [
+       "He should divide by 5, so the mean is 52",
+       null
+      ],
+      [
+       "He should add 4 and 1 too, so the sum is 20",
+       "STA-DATA8-DEV-SIGN"
+      ],
+      [
+       "He should not divide at all, so the mean is 60",
+       "STA-DATA8-DEV-NODIV"
+      ],
+      [
+       "He made no mistake, as the 0 is not counted",
+       "STA-DATA8-DEV-ZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Six students have a mean of 15 marks. The deviations of the other five from Asha's marks are -4, -1, 2, 3 and 6. What are Asha's marks?",
+     "hint": "What is Asha's own deviation from her marks?",
+     "check": "14 + (-4 - 1 + 2 + 3 + 6 + 0)/6 == 15",
+     "opts": [
+      [
+       "13.8",
+       "STA-DATA8-DEV-ZERO"
+      ],
+      [
+       "16",
+       "STA-DATA8-DEV-SIGN"
+      ],
+      [
+       "9",
+       "STA-DATA8-DEV-NODIV"
+      ],
+      [
+       "14",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The deviations of some observations from 20 add up to 30. The deviations of the same observations from 30 add up to -20. What is their mean?",
+     "hint": "By how much does each deviation change when 20 becomes 30?",
+     "check": "(30 + 20)/(30 - 20) == 5 and 20 + 30/5 == 26 and 30 - 20/5 == 26",
+     "opts": [
+      [
+       "50",
+       "STA-DATA8-DEV-NODIV"
+      ],
+      [
+       "6",
+       "STA-DATA8-DEV-NOADD"
+      ],
+      [
+       "26",
+       null
+      ],
+      [
+       "14",
+       "STA-DATA8-DEV-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "The data are 96, 98, 104, 107 and 110. With assumed mean 100, Mani gets 15 as the sum of the deviations. With assumed mean 105, Devi gets -10. Mani says that Devi must be wrong. Which reply is correct?",
+     "hint": "Finish the work of both.",
+     "check": "sum(n - 100 for n in (96, 98, 104, 107, 110)) == 15 and sum(n - 105 for n in (96, 98, 104, 107, 110)) == -10 and 100 + 15/5 == 103 and 105 - 10/5 == 103",
+     "opts": [
+      [
+       "Both are wrong, as neither 100 nor 105 is one of the observations",
+       "STA-DATA8-DEV-GUESS"
+      ],
+      [
+       "Devi is wrong, as 100 + 15 is 115 but 105 - 10 is only 95",
+       "STA-DATA8-DEV-NODIV"
+      ],
+      [
+       "Devi is wrong, as a sum of deviations cannot be below 0",
+       "STA-DATA8-DEV-SIGN"
+      ],
+      [
+       "Both are right, as 100 + 3 and 105 - 2 are both 103",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.3",
+   "seq": 3,
+   "facts_from": "pp. 156-160",
+   "name": "Median",
+   "mistakes": [
+    {
+     "code": "STA-DATA8-MED-UNSORT",
+     "short": "STEP",
+     "text": "Takes the middle of the list just as it was given, instead of first arranging the observations in order"
+    },
+    {
+     "code": "STA-DATA8-MED-PAIR",
+     "short": "CE",
+     "text": "Mixes up the rules for odd and even numbers of observations: gives only one of the two middle observations when the number is even, or averages two observations when the number is odd"
+    },
+    {
+     "code": "STA-DATA8-MED-PLACE",
+     "short": "CE",
+     "text": "Gives the place number, such as (n + 1)/2, as if it were the median, or counts to a wrong place, instead of giving the observation that stands in the middle place"
+    },
+    {
+     "code": "STA-DATA8-MED-MEAN",
+     "short": "CON",
+     "text": "Mixes up the median with the mean, the mode or the halfway point of the smallest and the greatest observation, so that very big or very small observations change it"
+    },
+    {
+     "code": "STA-DATA8-MED-ONCE",
+     "short": "CE",
+     "text": "Writes a repeated observation only once when arranging the data, instead of as many times as it comes"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the median of some observations?",
+     "hint": "Think of children standing in order of height.",
+     "opts": [
+      [
+       "The sum of the observations divided by how many there are",
+       "STA-DATA8-MED-MEAN"
+      ],
+      [
+       "The observation that comes the most times",
+       "STA-DATA8-MED-MEAN"
+      ],
+      [
+       "The middle observation in the list as it was first written",
+       "STA-DATA8-MED-UNSORT"
+      ],
+      [
+       "The middle observation after arranging them in order",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the median of 31, 8, 47, 19, 52, 26 and 10.",
+     "hint": "Arrange the numbers in order first.",
+     "check": "8 < 10 < 19 < 26 < 31 < 47 < 52 and (7 + 1)/2 == 4",
+     "opts": [
+      [
+       "19",
+       "STA-DATA8-MED-UNSORT"
+      ],
+      [
+       "4",
+       "STA-DATA8-MED-PLACE"
+      ],
+      [
+       "30",
+       "STA-DATA8-MED-MEAN"
+      ],
+      [
+       "26",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the median of 8, 3, 15, 10, 6 and 20.",
+     "hint": "There are two middle observations.",
+     "check": "3 < 6 < 8 < 10 < 15 < 20 and (8 + 10)/2 == 9",
+     "opts": [
+      [
+       "8",
+       "STA-DATA8-MED-PAIR"
+      ],
+      [
+       "12.5",
+       "STA-DATA8-MED-UNSORT"
+      ],
+      [
+       "9",
+       null
+      ],
+      [
+       "11.5",
+       "STA-DATA8-MED-MEAN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The marks of 15 students are arranged in order. Which one is the median?",
+     "hint": "There must be as many marks before it as after it.",
+     "opts": [
+      [
+       "The average of the 1st and 15th marks",
+       "STA-DATA8-MED-MEAN"
+      ],
+      [
+       "The average of the 7th and 8th marks",
+       "STA-DATA8-MED-PAIR"
+      ],
+      [
+       "The 7th mark",
+       "STA-DATA8-MED-PLACE"
+      ],
+      [
+       "The 8th mark",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Seven children pick 2, 5, 2, 8, 16, 2 and 7 flowers. What is the median number of flowers?",
+     "hint": "Write 2 as many times as it comes.",
+     "check": "2 <= 2 <= 2 < 5 < 7 < 8 < 16 and [2, 2, 2, 5, 7, 8, 16][3] == 5",
+     "opts": [
+      [
+       "7",
+       "STA-DATA8-MED-ONCE"
+      ],
+      [
+       "5",
+       null
+      ],
+      [
+       "8",
+       "STA-DATA8-MED-UNSORT"
+      ],
+      [
+       "6",
+       "STA-DATA8-MED-MEAN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The median of 11, 15, 18, 22 and 30 is 18. One more observation, 40, is included. What is the median now?",
+     "hint": "Is the number of observations odd or even now?",
+     "check": "11 < 15 < 18 < 22 < 30 < 40 and (18 + 22)/2 == 20",
+     "opts": [
+      [
+       "20",
+       null
+      ],
+      [
+       "22",
+       "STA-DATA8-MED-PAIR"
+      ],
+      [
+       "25.5",
+       "STA-DATA8-MED-MEAN"
+      ],
+      [
+       "3.5",
+       "STA-DATA8-MED-PLACE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Five workers earn 12, 14, 15, 18 and 20 thousand rupees a month. The pay of the last worker goes up from 20 to 70 thousand. What is the new median pay, in thousand rupees?",
+     "hint": "Which worker is in the middle now?",
+     "check": "[12, 14, 15, 18, 70][2] == 15 and 12 < 14 < 15 < 18 < 70",
+     "opts": [
+      [
+       "25.8",
+       "STA-DATA8-MED-MEAN"
+      ],
+      [
+       "41",
+       "STA-DATA8-MED-MEAN"
+      ],
+      [
+       "16.5",
+       "STA-DATA8-MED-PAIR"
+      ],
+      [
+       "15",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The observations 8, 11, x - 2, x, 20 and 24 are in ascending order. Their median is 15. What is x?",
+     "hint": "Which two observations are in the middle?",
+     "check": "((16 - 2) + 16)/2 == 15 and 11 < 14 < 16 < 20",
+     "opts": [
+      [
+       "17",
+       "STA-DATA8-MED-PAIR"
+      ],
+      [
+       "15",
+       "STA-DATA8-MED-PAIR"
+      ],
+      [
+       "14.5",
+       "STA-DATA8-MED-MEAN"
+      ],
+      [
+       "16",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Ravi writes that the median of 9, 4, 12, 7 and 15 is 12. What went wrong?",
+     "hint": "How did he get 12?",
+     "check": "[4, 7, 9, 12, 15][2] == 9 and [9, 4, 12, 7, 15][2] == 12",
+     "opts": [
+      [
+       "He did not work out (5 + 1)/2; the median is 3",
+       "STA-DATA8-MED-PLACE"
+      ],
+      [
+       "He did not average two numbers; the median is 10.5",
+       "STA-DATA8-MED-PAIR"
+      ],
+      [
+       "He did not arrange the numbers; the median is 9",
+       null
+      ],
+      [
+       "He did not add and divide by 5; the median is 9.4",
+       "STA-DATA8-MED-MEAN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "The median of 6x, x and 2x is 10, and x is a positive number. What is their mean?",
+     "hint": "Arrange the three in order first.",
+     "check": "(6*5 + 5 + 2*5)/3 == 15 and 5 < 2*5 < 6*5 and 2*5 == 10",
+     "opts": [
+      [
+       "30",
+       "STA-DATA8-MED-UNSORT"
+      ],
+      [
+       "10",
+       "STA-DATA8-MED-MEAN"
+      ],
+      [
+       "15",
+       null
+      ],
+      [
+       "20",
+       "STA-DATA8-MED-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Nine different observations have the median 20. Each of the 4 greatest observations is increased by 2. What happens to the median?",
+     "hint": "At which place does the median stand?",
+     "check": "(9 + 1)//2 == 5 and 9 - 4 == 5",
+     "opts": [
+      [
+       "It stays 20, as the 5th observation has not changed",
+       null
+      ],
+      [
+       "It becomes 21, as we take the average of 20 and 22",
+       "STA-DATA8-MED-PAIR"
+      ],
+      [
+       "It becomes 22, as the median is one of the 4 greatest",
+       "STA-DATA8-MED-PLACE"
+      ],
+      [
+       "It goes up by 8/9, as the sum goes up by 8",
+       "STA-DATA8-MED-MEAN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Five of the seven whole numbers in a list are 4, 9, 6, 2 and 7. The other two are not known. What is the greatest value that the median of all seven can have?",
+     "hint": "Suppose that the two missing numbers are very big.",
+     "check": "[2, 4, 6, 7, 9, 100, 100][3] == 7",
+     "opts": [
+      [
+       "2",
+       "STA-DATA8-MED-UNSORT"
+      ],
+      [
+       "7",
+       null
+      ],
+      [
+       "4",
+       "STA-DATA8-MED-PLACE"
+      ],
+      [
+       "8",
+       "STA-DATA8-MED-PAIR"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.4",
+   "seq": 4,
+   "facts_from": "pp. 158-160",
+   "name": "Mode",
+   "mistakes": [
+    {
+     "code": "STA-DATA8-MODE-FREQ",
+     "short": "CON",
+     "text": "Gives the number of times that the observation comes, instead of the observation itself"
+    },
+    {
+     "code": "STA-DATA8-MODE-OTHER",
+     "short": "CON",
+     "text": "Mixes up the mode with another value of the data, such as the greatest observation, the mean or the median"
+    },
+    {
+     "code": "STA-DATA8-MODE-HOWMANY",
+     "short": "CON",
+     "text": "Goes wrong with the number of modes: when two observations tie, gives only one of them or their average, or gives two modes where one observation comes more often than all others"
+    },
+    {
+     "code": "STA-DATA8-MODE-WORDS",
+     "short": "CON",
+     "text": "Thinks that only numbers can have a mode, instead of that data in words, such as blood groups or colours, have one too"
+    },
+    {
+     "code": "STA-DATA8-MODE-CHANGE",
+     "short": "CON",
+     "text": "Goes wrong when the data are changed: thinks that the mode always changes, or that it never changes, instead of looking again for the most frequent observation"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the mode of some observations?",
+     "hint": "Which shoe size should a shop keep the most of?",
+     "opts": [
+      [
+       "The number of times the commonest observation comes",
+       "STA-DATA8-MODE-FREQ"
+      ],
+      [
+       "The middle observation when they are in order",
+       "STA-DATA8-MODE-OTHER"
+      ],
+      [
+       "The greatest of all the observations",
+       "STA-DATA8-MODE-OTHER"
+      ],
+      [
+       "The observation that comes most often",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A shop sells shoes of sizes 6, 9, 7, 8, 7, 10, 7 and 9. What is the mode of the sizes?",
+     "hint": "Count how often each size comes.",
+     "check": "sum(1 for n in (6, 9, 7, 8, 7, 10, 7, 9) if n == 7) == 3 and sum(1 for n in (6, 9, 7, 8, 7, 10, 7, 9) if n == 9) == 2",
+     "opts": [
+      [
+       "7",
+       null
+      ],
+      [
+       "3",
+       "STA-DATA8-MODE-FREQ"
+      ],
+      [
+       "10",
+       "STA-DATA8-MODE-OTHER"
+      ],
+      [
+       "7.5",
+       "STA-DATA8-MODE-OTHER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Of 20 blood donors, 6 have group A, 4 have group B, 3 have group AB and 7 have group O. What is the mode?",
+     "hint": "Which group comes most often?",
+     "opts": [
+      [
+       "Group O",
+       null
+      ],
+      [
+       "There is none, as groups are not numbers",
+       "STA-DATA8-MODE-WORDS"
+      ],
+      [
+       "7",
+       "STA-DATA8-MODE-FREQ"
+      ],
+      [
+       "Groups A and O",
+       "STA-DATA8-MODE-HOWMANY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the mode of 4, 6, 4, 8, 6 and 9.",
+     "hint": "There may be more than one mode.",
+     "check": "sum(1 for n in (4, 6, 4, 8, 6, 9) if n == 4) == 2 == sum(1 for n in (4, 6, 4, 8, 6, 9) if n == 6)",
+     "opts": [
+      [
+       "5, the average of 4 and 6",
+       "STA-DATA8-MODE-HOWMANY"
+      ],
+      [
+       "4 and 6",
+       null
+      ],
+      [
+       "2",
+       "STA-DATA8-MODE-FREQ"
+      ],
+      [
+       "Only 4, as it comes first",
+       "STA-DATA8-MODE-HOWMANY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which question is answered by finding a mode?",
+     "hint": "The mode tells us what is most common.",
+     "opts": [
+      [
+       "What is the greatest score in the match?",
+       "STA-DATA8-MODE-OTHER"
+      ],
+      [
+       "Which shirt size do most customers buy?",
+       null
+      ],
+      [
+       "What is the average height of the class?",
+       "STA-DATA8-MODE-OTHER"
+      ],
+      [
+       "How many customers buy the commonest size?",
+       "STA-DATA8-MODE-FREQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The mode of some scores is 12, and 12 comes 5 times. Every score is made 3 less. What is the new mode?",
+     "hint": "What does each 12 become?",
+     "check": "12 - 3 == 9",
+     "opts": [
+      [
+       "12",
+       "STA-DATA8-MODE-CHANGE"
+      ],
+      [
+       "9",
+       null
+      ],
+      [
+       "5",
+       "STA-DATA8-MODE-FREQ"
+      ],
+      [
+       "2",
+       "STA-DATA8-MODE-FREQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Write the numbers from 1 to 20. Look at all the digits you have used. Which digit is the mode?",
+     "hint": "Count the digits in 10 to 19 with care.",
+     "check": "sum((n%10 == 1) + (n//10 == 1) for n in range(1, 21)) == 12 and all(sum((n%10 == d) + (n//10 == d) for n in range(1, 21)) < 12 for d in range(2, 10))",
+     "opts": [
+      [
+       "12",
+       "STA-DATA8-MODE-FREQ"
+      ],
+      [
+       "1",
+       null
+      ],
+      [
+       "9",
+       "STA-DATA8-MODE-OTHER"
+      ],
+      [
+       "2",
+       "STA-DATA8-MODE-OTHER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "The mode of the marks of 12 students is 8. Two more students come, and both have 8 marks. What happens to the mode?",
+     "hint": "Which mark comes most often now?",
+     "opts": [
+      [
+       "It stays 8",
+       null
+      ],
+      [
+       "It goes up, as the sum of the marks goes up",
+       "STA-DATA8-MODE-OTHER"
+      ],
+      [
+       "It must change, as the data have changed",
+       "STA-DATA8-MODE-CHANGE"
+      ],
+      [
+       "It becomes 10, as 8 now comes 2 more times",
+       "STA-DATA8-MODE-FREQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The mode of 5, 8, 7, 8, x, 5 and 9 is 5, and there is no other mode. What is x?",
+     "hint": "Now 5 and 8 both come twice.",
+     "check": "sum(1 for n in (5, 8, 7, 8, 5, 5, 9) if n == 5) == 3 and sum(1 for n in (5, 8, 7, 8, 5, 5, 9) if n == 8) == 2",
+     "opts": [
+      [
+       "It can be any number",
+       "STA-DATA8-MODE-HOWMANY"
+      ],
+      [
+       "It must be 5",
+       null
+      ],
+      [
+       "There is no such number",
+       "STA-DATA8-MODE-CHANGE"
+      ],
+      [
+       "It must be 3",
+       "STA-DATA8-MODE-FREQ"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The data are 3, 3, 3, 5, 5 and 8. What is the smallest number of 8s you must add to make 8 the only mode?",
+     "hint": "How often must 8 come to beat 3?",
+     "check": "min(k for k in range(10) if 1 + k > 3) == 3",
+     "opts": [
+      [
+       "3",
+       null
+      ],
+      [
+       "2",
+       "STA-DATA8-MODE-HOWMANY"
+      ],
+      [
+       "4",
+       "STA-DATA8-MODE-FREQ"
+      ],
+      [
+       "0",
+       "STA-DATA8-MODE-OTHER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Five marks are 10, 12, 12, 14 and 17. The mark 17 is changed to 27. Which of the mean, median and mode change?",
+     "hint": "Work out all three before and after.",
+     "check": "(10 + 12 + 12 + 14 + 17)/5 == 13 and (10 + 12 + 12 + 14 + 27)/5 == 15 and [10, 12, 12, 14, 27][2] == 12",
+     "opts": [
+      [
+       "All three, as the mode changes whenever any mark is changed",
+       "STA-DATA8-MODE-CHANGE"
+      ],
+      [
+       "The mean and the mode, as both are worked out from the sum",
+       "STA-DATA8-MODE-OTHER"
+      ],
+      [
+       "Only the mean, as 12 is still in the middle and the most common",
+       null
+      ],
+      [
+       "Only the mode, as the greatest mark is now a new one",
+       "STA-DATA8-MODE-OTHER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Nine scores are 6, 6, 6, 6, 8, 8, 8, 5 and 3. One of the 6s was copied wrongly and is really an 8. What is the mode of the correct scores?",
+     "hint": "Count the 6s and 8s again.",
+     "check": "sum(1 for n in (6, 6, 6, 8, 8, 8, 8, 5, 3) if n == 8) == 4 and sum(1 for n in (6, 6, 6, 8, 8, 8, 8, 5, 3) if n == 6) == 3",
+     "opts": [
+      [
+       "6",
+       "STA-DATA8-MODE-CHANGE"
+      ],
+      [
+       "4",
+       "STA-DATA8-MODE-FREQ"
+      ],
+      [
+       "8",
+       null
+      ],
+      [
+       "7",
+       "STA-DATA8-MODE-HOWMANY"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

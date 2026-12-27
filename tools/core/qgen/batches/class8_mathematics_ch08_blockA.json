@@ -1,0 +1,1331 @@
+{
+ "class": 8,
+ "subject": "Mathematics",
+ "chapter_no": 8,
+ "chapter_name": "Exploring Geometrical Figures",
+ "source": "SCERT Telangana, Mathematics Class VIII, English medium, 2025-26 edition, Chapter 8 Exploring Geometrical Figures, pp. 184-196 (sections 8.1 and 8.2, Examples 1 to 4, Exercise 8.1) and the summary on p. 201",
+ "block": "A - congruent shapes, similar shapes, using similarity, dilations",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "8.1",
+   "seq": 1,
+   "facts_from": "pp. 185-189",
+   "name": "Congruency of shapes",
+   "mistakes": [
+    {
+     "code": "GEO-FIG8-CON-SHAPE",
+     "short": "CON",
+     "text": "Thinks figures of the same kind or the same shape are congruent (or may be) even when their sizes differ, instead of checking that the size is the same too"
+    },
+    {
+     "code": "GEO-FIG8-CON-PART",
+     "short": "CON",
+     "text": "Thinks one equal measure is enough, such as the same area, the same perimeter or one equal side, instead of checking that all matching sides and angles are equal"
+    },
+    {
+     "code": "GEO-FIG8-CON-MOVE",
+     "short": "CON",
+     "text": "Judges by position or name: thinks figures that are turned, flipped or named with other letters are not congruent, instead of knowing that moving or renaming changes neither shape nor size"
+    },
+    {
+     "code": "GEO-FIG8-CON-MATCH",
+     "short": "NOT",
+     "text": "Matches the wrong parts in a statement such as ΔABC ≅ ΔPQR, instead of matching the letters that stand in the same places"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "When are two figures called congruent?",
+     "hint": "Think of placing one figure on the other.",
+     "opts": [
+      [
+       "When they have the same shape and the same size",
+       null
+      ],
+      [
+       "When they have the same shape, whatever their sizes are",
+       "GEO-FIG8-CON-SHAPE"
+      ],
+      [
+       "When they have the same area, whatever their shapes are",
+       "GEO-FIG8-CON-PART"
+      ],
+      [
+       "When they have the same shape and size and also face the same way",
+       "GEO-FIG8-CON-MOVE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "ΔABC ≅ ΔPQR. AB = 4 cm, BC = 6 cm and CA = 5 cm. What is the length of QR?",
+     "hint": "Q and R stand in the second and third places.",
+     "check": "{\"AB\": 4, \"BC\": 6, \"CA\": 5}[\"ABC\"[\"PQR\".index(\"Q\")] + \"ABC\"[\"PQR\".index(\"R\")]] == 6",
+     "opts": [
+      [
+       "5 cm",
+       "GEO-FIG8-CON-MATCH"
+      ],
+      [
+       "It cannot be found, because the sizes may differ",
+       "GEO-FIG8-CON-SHAPE"
+      ],
+      [
+       "4 cm",
+       "GEO-FIG8-CON-MATCH"
+      ],
+      [
+       "6 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "When are two line segments congruent?",
+     "hint": "What must match if one is placed on the other?",
+     "opts": [
+      [
+       "When they have the same length",
+       null
+      ],
+      [
+       "Always, because all line segments have the same shape",
+       "GEO-FIG8-CON-SHAPE"
+      ],
+      [
+       "When they have the same length and are parallel",
+       "GEO-FIG8-CON-MOVE"
+      ],
+      [
+       "When they have the same length and the same letters",
+       "GEO-FIG8-CON-MOVE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Two squares have sides of 3 cm each. One of them is turned through 45°. Are they congruent?",
+     "hint": "Does turning a square change its sides or its angles?",
+     "opts": [
+      [
+       "Yes, because all squares are congruent to one another",
+       "GEO-FIG8-CON-SHAPE"
+      ],
+      [
+       "No, because one square is now tilted and the other is not",
+       "GEO-FIG8-CON-MOVE"
+      ],
+      [
+       "Yes, because turning does not change the shape or the size",
+       null
+      ],
+      [
+       "Yes, because any two figures with one equal side are congruent",
+       "GEO-FIG8-CON-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which pair has congruent faces?",
+     "hint": "One face must cover the other exactly.",
+     "opts": [
+      [
+       "A 4 cm by 9 cm card and a 6 cm by 6 cm card",
+       "GEO-FIG8-CON-PART"
+      ],
+      [
+       "A round dinner plate and a small round saucer",
+       "GEO-FIG8-CON-SHAPE"
+      ],
+      [
+       "Two new two-rupee coins of the same kind",
+       null
+      ],
+      [
+       "A small photo and a large print of the same photo",
+       "GEO-FIG8-CON-SHAPE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "ΔABC ≅ ΔNMO. ∠A = 50° and ∠C = 70°. What is ∠M?",
+     "hint": "Which angle of ΔABC matches ∠M? The three angles add up to 180°.",
+     "check": "180 - 50 - 70 == 60 and \"ABC\"[\"NMO\".index(\"M\")] == \"B\"",
+     "opts": [
+      [
+       "50°",
+       "GEO-FIG8-CON-MATCH"
+      ],
+      [
+       "70°",
+       "GEO-FIG8-CON-MATCH"
+      ],
+      [
+       "60°",
+       null
+      ],
+      [
+       "It cannot be found, because the letters are different",
+       "GEO-FIG8-CON-MOVE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Ravi draws two equilateral triangles with sides of 4 cm. He names one ABC and the other LHN. What is true?",
+     "hint": "Do names change the sides or the angles?",
+     "opts": [
+      [
+       "They are congruent, because all matching sides and angles are equal",
+       null
+      ],
+      [
+       "They are congruent, because one equal side is enough for any two triangles",
+       "GEO-FIG8-CON-PART"
+      ],
+      [
+       "They are not congruent, because their letters are different",
+       "GEO-FIG8-CON-MOVE"
+      ],
+      [
+       "They are congruent, because all equilateral triangles are congruent",
+       "GEO-FIG8-CON-SHAPE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which two figures must be congruent?",
+     "hint": "Try to draw two different figures for each option.",
+     "check": "3**2 + 4**2 == 5**2 and 1**2 + 24 == 5**2 and 4*6 == 3*8",
+     "opts": [
+      [
+       "Two right triangles with a hypotenuse of 5 cm",
+       "GEO-FIG8-CON-PART"
+      ],
+      [
+       "Two equilateral triangles of any size",
+       "GEO-FIG8-CON-SHAPE"
+      ],
+      [
+       "Two circles with a radius of 4 cm",
+       null
+      ],
+      [
+       "Two rectangles with an area of 24 sq cm",
+       "GEO-FIG8-CON-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "ΔABC ≅ ΔNMO. Which statement is correct?",
+     "hint": "Write the two names one below the other.",
+     "opts": [
+      [
+       "BC = MO",
+       null
+      ],
+      [
+       "∠A = ∠O",
+       "GEO-FIG8-CON-MATCH"
+      ],
+      [
+       "AC = MO",
+       "GEO-FIG8-CON-MATCH"
+      ],
+      [
+       "BC = NM",
+       "GEO-FIG8-CON-MATCH"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Meena says, \"A 6 cm by 2 cm rectangle and a 5 cm by 3 cm rectangle have the same perimeter, so they are congruent.\" What is the best reply?",
+     "hint": "Would one cover the other exactly?",
+     "check": "2*(6 + 2) == 2*(5 + 3) and 6 != 5 and 2 != 3",
+     "opts": [
+      [
+       "She is right, because any two rectangles are congruent",
+       "GEO-FIG8-CON-SHAPE"
+      ],
+      [
+       "She is right, because equal perimeters are enough",
+       "GEO-FIG8-CON-PART"
+      ],
+      [
+       "She is wrong, because congruent figures must have the same names",
+       "GEO-FIG8-CON-MOVE"
+      ],
+      [
+       "She is wrong, because the matching sides are not equal",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "ΔABC ≅ ΔPQR. AB = 5 cm, QR = 7 cm and the perimeter of ΔABC is 18 cm. What is the length of PR?",
+     "hint": "Which side of ΔABC is equal to QR?",
+     "check": "18 - 5 - 7 == 6",
+     "opts": [
+      [
+       "6 cm",
+       null
+      ],
+      [
+       "7 cm",
+       "GEO-FIG8-CON-MATCH"
+      ],
+      [
+       "It cannot be found, because the triangles may differ in size",
+       "GEO-FIG8-CON-SHAPE"
+      ],
+      [
+       "5 cm",
+       "GEO-FIG8-CON-MATCH"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Four students try to show that two triangles are congruent. Whose reason is enough?",
+     "hint": "A 3, 4, 5 triangle and a 6, 8, 10 triangle have the same angles.",
+     "check": "3**2 + 4**2 == 5**2 and 6**2 + 8**2 == 10**2 and 3 != 6 and 6/3 == 8/4 == 10/5",
+     "opts": [
+      [
+       "Asha: all matching sides and all matching angles are equal",
+       null
+      ],
+      [
+       "Charan: the two triangles have equal areas",
+       "GEO-FIG8-CON-PART"
+      ],
+      [
+       "Balu: all matching angles are equal, so the shape is the same",
+       "GEO-FIG8-CON-SHAPE"
+      ],
+      [
+       "Divya: both triangles stand the same way up",
+       "GEO-FIG8-CON-MOVE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.2",
+   "seq": 2,
+   "facts_from": "pp. 189-193, 201",
+   "name": "Similar shapes",
+   "mistakes": [
+    {
+     "code": "GEO-FIG8-SIM-ADD",
+     "short": "CON",
+     "text": "Thinks sides are in proportion when the same length is added to (or taken from) each side, instead of when each side is multiplied by the same number"
+    },
+    {
+     "code": "GEO-FIG8-SIM-HALF",
+     "short": "CON",
+     "text": "Checks only a part of the rule, such as only the angles or only one pair of sides, instead of both all the angles and the ratios of all the sides"
+    },
+    {
+     "code": "GEO-FIG8-SIM-SIZE",
+     "short": "CON",
+     "text": "Mixes up similar with congruent: thinks similar figures must have equal sides, or that congruent figures cannot be similar"
+    },
+    {
+     "code": "GEO-FIG8-SIM-PAIR",
+     "short": "STEP",
+     "text": "Pairs sides or angles that do not match, or turns the ratio upside down"
+    },
+    {
+     "code": "GEO-FIG8-SIM-ALL",
+     "short": "CON",
+     "text": "Uses the ratio of the sides for everything: changes the angles in the same ratio, or gives the areas the same ratio as the sides"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What does it mean to say that two polygons are similar?",
+     "hint": "There is one condition for angles and one for sides.",
+     "opts": [
+      [
+       "Matching angles are equal and matching sides are in the same ratio",
+       null
+      ],
+      [
+       "Matching angles are equal, and the sides can be anything",
+       "GEO-FIG8-SIM-HALF"
+      ],
+      [
+       "Matching angles are equal and matching sides are equal too",
+       "GEO-FIG8-SIM-SIZE"
+      ],
+      [
+       "Matching angles are equal and matching sides differ by the same length",
+       "GEO-FIG8-SIM-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A rectangle is 4 cm long and 3 cm broad. Which rectangle is similar to it?",
+     "hint": "Both sides must be multiplied by the same number.",
+     "check": "8/4 == 6/3 and 5/4 != 4/3 and 8/4 != 3/3 and 6/4 != 5/3",
+     "opts": [
+      [
+       "5 cm by 4 cm",
+       "GEO-FIG8-SIM-ADD"
+      ],
+      [
+       "8 cm by 6 cm",
+       null
+      ],
+      [
+       "8 cm by 3 cm",
+       "GEO-FIG8-SIM-HALF"
+      ],
+      [
+       "6 cm by 5 cm",
+       "GEO-FIG8-SIM-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "ΔABC ~ ΔPQR. AB = 6 cm, AC = 9 cm and PQ = 2 cm. What is the length of PR?",
+     "hint": "PQ matches AB, and PR matches AC.",
+     "check": "9*2/6 == 3",
+     "opts": [
+      [
+       "5 cm",
+       "GEO-FIG8-SIM-ADD"
+      ],
+      [
+       "3 cm",
+       null
+      ],
+      [
+       "9 cm",
+       "GEO-FIG8-SIM-SIZE"
+      ],
+      [
+       "27 cm",
+       "GEO-FIG8-SIM-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A drawing of a triangle is printed again so that every length is doubled. What happens to the triangle?",
+     "hint": "A right angle in the drawing still looks like a right angle.",
+     "opts": [
+      [
+       "The sides are doubled and the angles are doubled",
+       "GEO-FIG8-SIM-ALL"
+      ],
+      [
+       "The sides and the angles both stay the same",
+       "GEO-FIG8-SIM-SIZE"
+      ],
+      [
+       "Every side becomes 2 cm longer and the angles stay the same",
+       "GEO-FIG8-SIM-ADD"
+      ],
+      [
+       "The sides are doubled and the angles stay the same",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which statement is correct?",
+     "hint": "Test each one with two quick drawings.",
+     "opts": [
+      [
+       "Any two rectangles are similar",
+       "GEO-FIG8-SIM-HALF"
+      ],
+      [
+       "Any two rhombuses are similar",
+       "GEO-FIG8-SIM-HALF"
+      ],
+      [
+       "Two squares are similar only if their sides are equal",
+       "GEO-FIG8-SIM-SIZE"
+      ],
+      [
+       "Any two squares are similar",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A photo is 6 cm wide and 4 cm high. It is enlarged without changing its shape until it is 15 cm wide. How high is it now?",
+     "hint": "How many times 6 cm is 15 cm?",
+     "check": "4*15/6 == 10",
+     "opts": [
+      [
+       "13 cm",
+       "GEO-FIG8-SIM-ADD"
+      ],
+      [
+       "10 cm",
+       null
+      ],
+      [
+       "4 cm",
+       "GEO-FIG8-SIM-HALF"
+      ],
+      [
+       "22.5 cm",
+       "GEO-FIG8-SIM-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "One square has a side of 3 cm and another has a side of 6 cm. What is the ratio of the area of the small square to the area of the big square?",
+     "hint": "Find both areas first.",
+     "check": "(3*3)*4 == 6*6",
+     "opts": [
+      [
+       "1 : 2",
+       "GEO-FIG8-SIM-ALL"
+      ],
+      [
+       "1 : 1",
+       "GEO-FIG8-SIM-SIZE"
+      ],
+      [
+       "4 : 1",
+       "GEO-FIG8-SIM-PAIR"
+      ],
+      [
+       "1 : 4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "ΔABC ~ ΔDEF and DE is half of AB. ∠A = 65° and ∠C = 45°. What is ∠E?",
+     "hint": "Find ∠B first.",
+     "check": "180 - 65 - 45 == 70",
+     "opts": [
+      [
+       "35°",
+       "GEO-FIG8-SIM-ALL"
+      ],
+      [
+       "65°",
+       "GEO-FIG8-SIM-PAIR"
+      ],
+      [
+       "45°",
+       "GEO-FIG8-SIM-PAIR"
+      ],
+      [
+       "70°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Two polygons are similar if matching angles are equal and matching sides are in the same ratio. By this rule, is a pair of congruent polygons similar?",
+     "hint": "What is the ratio of two equal sides?",
+     "opts": [
+      [
+       "Yes, because equal angles alone make any two polygons similar",
+       "GEO-FIG8-SIM-HALF"
+      ],
+      [
+       "No, because a pair of figures is either congruent or similar, never both",
+       "GEO-FIG8-SIM-SIZE"
+      ],
+      [
+       "Yes, because the angles are equal and the sides are in the ratio 1 : 1",
+       null
+      ],
+      [
+       "No, because the same length has not been added to every side",
+       "GEO-FIG8-SIM-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A rectangle has sides of 4 cm and 6 cm. A similar rectangle has a longer side of 9 cm. What is the perimeter of the second rectangle?",
+     "hint": "Find its shorter side first.",
+     "check": "2*(9 + 4*9/6) == 30",
+     "opts": [
+      [
+       "30 cm",
+       null
+      ],
+      [
+       "32 cm",
+       "GEO-FIG8-SIM-ADD"
+      ],
+      [
+       "20 cm",
+       "GEO-FIG8-SIM-SIZE"
+      ],
+      [
+       "45 cm",
+       "GEO-FIG8-SIM-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Kiran says, \"A 6 cm by 4 cm rectangle and a 9 cm by 7 cm rectangle are similar.\" What is the best reply?",
+     "hint": "Compare 9/6 with 7/4.",
+     "check": "9/6 != 7/4 and 9 - 6 == 7 - 4",
+     "opts": [
+      [
+       "He is right, because both sides have grown by 3 cm",
+       "GEO-FIG8-SIM-ADD"
+      ],
+      [
+       "He is wrong, because the sides of similar rectangles are equal",
+       "GEO-FIG8-SIM-SIZE"
+      ],
+      [
+       "He is right, because all the angles are right angles",
+       "GEO-FIG8-SIM-HALF"
+      ],
+      [
+       "He is wrong, because 9/6 and 7/4 are not equal",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The areas of two squares are 25 sq cm and 100 sq cm. What is the ratio of the perimeter of the small square to that of the big square?",
+     "hint": "Go from each area back to the side.",
+     "check": "(4*5)*2 == 4*10 and 5*5 == 25 and 10*10 == 100",
+     "opts": [
+      [
+       "1 : 4",
+       "GEO-FIG8-SIM-ALL"
+      ],
+      [
+       "1 : 2",
+       null
+      ],
+      [
+       "1 : 1",
+       "GEO-FIG8-SIM-SIZE"
+      ],
+      [
+       "2 : 1",
+       "GEO-FIG8-SIM-PAIR"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.3",
+   "seq": 3,
+   "facts_from": "pp. 190-196",
+   "name": "Applications of similarity",
+   "mistakes": [
+    {
+     "code": "GEO-FIG8-APP-UNIT",
+     "short": "UNIT",
+     "text": "Mixes centimetres and metres in one working, so the number is right but it is given in the wrong unit"
+    },
+    {
+     "code": "GEO-FIG8-APP-PART",
+     "short": "STEP",
+     "text": "Uses only the distance between the two objects, instead of the full distance from the eye or from the starting point"
+    },
+    {
+     "code": "GEO-FIG8-APP-ADD",
+     "short": "CON",
+     "text": "Adds or subtracts lengths to go from one figure to the other, instead of multiplying by the same number"
+    },
+    {
+     "code": "GEO-FIG8-APP-FLIP",
+     "short": "STEP",
+     "text": "Turns one of the ratios upside down, so it divides where it should multiply"
+    },
+    {
+     "code": "GEO-FIG8-APP-REAL",
+     "short": "CON",
+     "text": "Takes the length on the scale, pencil or plan as the real length, instead of using the ratio"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Rani holds a pencil upright at arm's length, so that it just covers a far pillar. Which rule gives the height of the pillar?",
+     "hint": "The big triangle and the small triangle are similar.",
+     "opts": [
+      [
+       "pillar height ÷ pencil length = pillar distance ÷ arm length",
+       null
+      ],
+      [
+       "pillar height = pencil length, because the pencil covers the pillar",
+       "GEO-FIG8-APP-REAL"
+      ],
+      [
+       "pillar height − pencil length = pillar distance − arm length",
+       "GEO-FIG8-APP-ADD"
+      ],
+      [
+       "pillar height ÷ pencil length = arm length ÷ pillar distance",
+       "GEO-FIG8-APP-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A 15 cm pencil held 60 cm from the eye just covers a pillar that is 20 m away. How tall is the pillar?",
+     "hint": "How many times shorter than 60 cm is 15 cm?",
+     "check": "20*15/60 == 5",
+     "opts": [
+      [
+       "5 cm",
+       "GEO-FIG8-APP-UNIT"
+      ],
+      [
+       "5 m",
+       null
+      ],
+      [
+       "15 cm",
+       "GEO-FIG8-APP-REAL"
+      ],
+      [
+       "80 m",
+       "GEO-FIG8-APP-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "On a map, 1 cm stands for 5 km. Two towns are 6 cm apart on the map. How far apart are they really?",
+     "hint": "Each centimetre is worth 5 km.",
+     "check": "6*5 == 30",
+     "opts": [
+      [
+       "11 km",
+       "GEO-FIG8-APP-ADD"
+      ],
+      [
+       "30 km",
+       null
+      ],
+      [
+       "6 km",
+       "GEO-FIG8-APP-REAL"
+      ],
+      [
+       "1.2 km",
+       "GEO-FIG8-APP-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A photographer prints the same photo in a bigger size. What must be done so that the faces do not look stretched?",
+     "hint": "The new photo must be similar to the old one.",
+     "opts": [
+      [
+       "Multiply the length and divide the breadth by the same number",
+       "GEO-FIG8-APP-FLIP"
+      ],
+      [
+       "Divide the length and multiply the breadth by the same number",
+       "GEO-FIG8-APP-FLIP"
+      ],
+      [
+       "Multiply the length and the breadth by the same number",
+       null
+      ],
+      [
+       "Add the same number of centimetres to the length and the breadth",
+       "GEO-FIG8-APP-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A slanting iron beam starts at a point O on the ground. A pillar 2 m from O holds it up at a height of 3 m. How tall is the pillar that is 6 m from O?",
+     "hint": "How many times 2 m is 6 m?",
+     "check": "3*6/2 == 9",
+     "opts": [
+      [
+       "7 m",
+       "GEO-FIG8-APP-ADD"
+      ],
+      [
+       "6 m",
+       "GEO-FIG8-APP-PART"
+      ],
+      [
+       "1 m",
+       "GEO-FIG8-APP-FLIP"
+      ],
+      [
+       "9 m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Sudha lies on the ground, 4 m from a pole that is 2 m tall. She sees the top of the pole in line with the top of a building. The building is 16 m behind the pole. How tall is the building?",
+     "hint": "How far is the building from Sudha?",
+     "check": "2*(4 + 16)/4 == 10",
+     "opts": [
+      [
+       "8 m",
+       "GEO-FIG8-APP-PART"
+      ],
+      [
+       "18 m",
+       "GEO-FIG8-APP-ADD"
+      ],
+      [
+       "0.4 m",
+       "GEO-FIG8-APP-FLIP"
+      ],
+      [
+       "10 m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A tree is 12 m tall. A 20 cm length on a scale, held 50 cm from the eye, just covers it. How far away is the tree?",
+     "hint": "distance ÷ 50 cm = 12 m ÷ 20 cm",
+     "check": "12*50/20 == 30",
+     "opts": [
+      [
+       "30 cm",
+       "GEO-FIG8-APP-UNIT"
+      ],
+      [
+       "30 m",
+       null
+      ],
+      [
+       "4.8 m",
+       "GEO-FIG8-APP-FLIP"
+      ],
+      [
+       "12.3 m",
+       "GEO-FIG8-APP-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A 15 cm scale held 50 cm from Ravi's eye just covers a tree 20 m away. He works out 15 × 20 ÷ 50 = 6 and says, \"The tree is 6 cm tall.\" What should he correct?",
+     "hint": "Which of his lengths was in metres?",
+     "check": "15*20/50 == 6",
+     "opts": [
+      [
+       "The working, as 15 × 50 ÷ 20 gives 37.5 m",
+       "GEO-FIG8-APP-FLIP"
+      ],
+      [
+       "Only the unit, as the height is 6 m",
+       null
+      ],
+      [
+       "The number, as the tree is 15 cm tall like the scale",
+       "GEO-FIG8-APP-REAL"
+      ],
+      [
+       "Nothing, as the scale is marked in cm",
+       "GEO-FIG8-APP-UNIT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "On a building plan, 1 cm stands for 2 m. A hall is 5 cm long and 4 cm broad on the plan. What is the real area of its floor?",
+     "hint": "Find the real length and the real breadth first.",
+     "check": "(5*2)*(4*2) == 80",
+     "opts": [
+      [
+       "20 sq m",
+       "GEO-FIG8-APP-REAL"
+      ],
+      [
+       "42 sq m",
+       "GEO-FIG8-APP-ADD"
+      ],
+      [
+       "5 sq m",
+       "GEO-FIG8-APP-FLIP"
+      ],
+      [
+       "80 sq m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A slanting beam starts at a point O on the ground. Seven pillars hold it up. The first is 1 m from O and each next one is 1 m farther. The seventh pillar is 10.5 m tall. How tall is the third?",
+     "hint": "How far from O are the seventh and the third?",
+     "check": "10.5*3/7 == 4.5",
+     "opts": [
+      [
+       "4.5 m",
+       null
+      ],
+      [
+       "6 m",
+       "GEO-FIG8-APP-PART"
+      ],
+      [
+       "6.5 m",
+       "GEO-FIG8-APP-ADD"
+      ],
+      [
+       "24.5 m",
+       "GEO-FIG8-APP-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "From the ground, Sudha sees the tops of a 3 m pole and a building in one line. The pole is 5 m from her and the building is 10 m behind the pole. Asha finds 3 × 10 ÷ 5 = 6 m for the building. Bala finds 3 × 15 ÷ 5 = 9 m. Who is right?",
+     "hint": "Both triangles must start at Sudha's eye.",
+     "check": "3*(5 + 10)/5 == 9",
+     "opts": [
+      [
+       "Neither, because the height is 3 × 5 ÷ 15 = 1 m",
+       "GEO-FIG8-APP-FLIP"
+      ],
+      [
+       "Asha, because the building is 10 m from the pole",
+       "GEO-FIG8-APP-PART"
+      ],
+      [
+       "Bala, because the building is 15 m from Sudha",
+       null
+      ],
+      [
+       "Neither, because the height is 3 + 10 = 13 m",
+       "GEO-FIG8-APP-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A building 12 m tall is 36 m away from Leela. She wants a 10 cm pencil to just cover it. How far from her eye should she hold the pencil?",
+     "hint": "The building is 3 times as far away as it is tall.",
+     "check": "10*36/12 == 30",
+     "opts": [
+      [
+       "30 m",
+       "GEO-FIG8-APP-UNIT"
+      ],
+      [
+       "30 cm",
+       null
+      ],
+      [
+       "34 cm",
+       "GEO-FIG8-APP-ADD"
+      ],
+      [
+       "3 1/3 cm",
+       "GEO-FIG8-APP-FLIP"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "8.4",
+   "seq": 4,
+   "facts_from": "pp. 194-196",
+   "name": "Dilations and how to draw them",
+   "mistakes": [
+    {
+     "code": "GEO-FIG8-DIL-ADD",
+     "short": "CON",
+     "text": "Adds the scale factor to the lengths instead of multiplying by it"
+    },
+    {
+     "code": "GEO-FIG8-DIL-GAP",
+     "short": "STEP",
+     "text": "Measures the scale factor times the distance from the old vertex, instead of from the centre of dilation"
+    },
+    {
+     "code": "GEO-FIG8-DIL-SHAPE",
+     "short": "CON",
+     "text": "Thinks a dilation changes the angles or stretches the figure in one direction only, instead of giving a similar figure"
+    },
+    {
+     "code": "GEO-FIG8-DIL-AREA",
+     "short": "CON",
+     "text": "Thinks the area grows by the scale factor itself, instead of by the scale factor multiplied by itself"
+    },
+    {
+     "code": "GEO-FIG8-DIL-INV",
+     "short": "CON",
+     "text": "Reads the scale factor the wrong way round, as old length ÷ new length, so it divides where it should multiply"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is a dilation of a figure?",
+     "hint": "The new figure must have the same shape.",
+     "opts": [
+      [
+       "An enlarged figure whose angles are also bigger",
+       "GEO-FIG8-DIL-SHAPE"
+      ],
+      [
+       "A figure made by adding the same length to each side",
+       "GEO-FIG8-DIL-ADD"
+      ],
+      [
+       "A figure stretched in one direction only",
+       "GEO-FIG8-DIL-SHAPE"
+      ],
+      [
+       "An enlarged or reduced figure that is similar to it",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A 3 cm by 2 cm rectangle is dilated with scale factor 2. What are the sides of the new rectangle?",
+     "hint": "Every length is multiplied by 2.",
+     "check": "(3*2, 2*2) == (6, 4)",
+     "opts": [
+      [
+       "5 cm and 4 cm",
+       "GEO-FIG8-DIL-ADD"
+      ],
+      [
+       "6 cm and 4 cm",
+       null
+      ],
+      [
+       "1.5 cm and 1 cm",
+       "GEO-FIG8-DIL-INV"
+      ],
+      [
+       "6 cm and 2 cm",
+       "GEO-FIG8-DIL-SHAPE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "C is the centre of dilation and CP = 6 cm. The scale factor is 3. How far from C is the new point P1?",
+     "hint": "CP1 = 3 × CP",
+     "check": "3*6 == 18",
+     "opts": [
+      [
+       "9 cm",
+       "GEO-FIG8-DIL-ADD"
+      ],
+      [
+       "24 cm",
+       "GEO-FIG8-DIL-GAP"
+      ],
+      [
+       "18 cm",
+       null
+      ],
+      [
+       "2 cm",
+       "GEO-FIG8-DIL-INV"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "O is the centre of dilation. OA = 5 cm and OA1 = 20 cm, where A1 is the new position of A. What is the scale factor?",
+     "hint": "Compare OA1 with OA.",
+     "check": "20/5 == 4",
+     "opts": [
+      [
+       "3",
+       "GEO-FIG8-DIL-GAP"
+      ],
+      [
+       "4",
+       null
+      ],
+      [
+       "15",
+       "GEO-FIG8-DIL-ADD"
+      ],
+      [
+       "1/4",
+       "GEO-FIG8-DIL-INV"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A triangle is dilated with scale factor 3. Which statement about the new triangle is correct?",
+     "hint": "Think of the sides and the angles one after the other.",
+     "opts": [
+      [
+       "It is similar to the old one, and each side is 3 times as long",
+       null
+      ],
+      [
+       "It is not similar to the old one, as each angle is 3 times as big",
+       "GEO-FIG8-DIL-SHAPE"
+      ],
+      [
+       "It is similar to the old one, and each side is 3 cm longer",
+       "GEO-FIG8-DIL-ADD"
+      ],
+      [
+       "It is similar to the old one, and each side is one-third as long",
+       "GEO-FIG8-DIL-INV"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A square of side 4 cm is dilated with scale factor 3. What is the area of the new square?",
+     "hint": "Find the new side first.",
+     "check": "(4*3)**2 == 144",
+     "opts": [
+      [
+       "48 sq cm",
+       "GEO-FIG8-DIL-AREA"
+      ],
+      [
+       "49 sq cm",
+       "GEO-FIG8-DIL-ADD"
+      ],
+      [
+       "144 sq cm",
+       null
+      ],
+      [
+       "256 sq cm",
+       "GEO-FIG8-DIL-GAP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "C is the centre of dilation, CP = 6 cm and the scale factor is 3. How long is the piece from P to the new point P1?",
+     "hint": "Find CP1, and then see how much of it lies beyond P.",
+     "check": "3*6 - 6 == 12",
+     "opts": [
+      [
+       "18 cm",
+       "GEO-FIG8-DIL-GAP"
+      ],
+      [
+       "3 cm",
+       "GEO-FIG8-DIL-ADD"
+      ],
+      [
+       "4 cm",
+       "GEO-FIG8-DIL-INV"
+      ],
+      [
+       "12 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "On a graph sheet, the centre of dilation is (0, 0). The point (2, 1) is dilated with scale factor 3. Where does it go?",
+     "hint": "It is 2 steps along and 1 step up from the centre.",
+     "check": "(2*3, 1*3) == (6, 3)",
+     "opts": [
+      [
+       "(8, 4)",
+       "GEO-FIG8-DIL-GAP"
+      ],
+      [
+       "(6, 3)",
+       null
+      ],
+      [
+       "(6, 1)",
+       "GEO-FIG8-DIL-SHAPE"
+      ],
+      [
+       "(5, 4)",
+       "GEO-FIG8-DIL-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "You are drawing a dilation of ΔPQR with centre C and scale factor 2. How do you find the new point P1?",
+     "hint": "All the measuring starts at the centre.",
+     "opts": [
+      [
+       "Join CP, make it longer, and mark P1 so that CP1 = 2 × CP",
+       null
+      ],
+      [
+       "Join CP, and mark P1 on it so that CP = 2 × CP1",
+       "GEO-FIG8-DIL-INV"
+      ],
+      [
+       "Join CP, make it longer, and mark P1 so that PP1 = 2 × CP",
+       "GEO-FIG8-DIL-GAP"
+      ],
+      [
+       "Join CP, make it longer, and mark P1 so that PP1 = 2 cm",
+       "GEO-FIG8-DIL-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A 4 cm by 5 cm rectangle is dilated. The area of the new rectangle is 180 sq cm. What is the scale factor?",
+     "hint": "How many times the old area is the new area?",
+     "check": "(4*3)*(5*3) == 180",
+     "opts": [
+      [
+       "9",
+       "GEO-FIG8-DIL-AREA"
+      ],
+      [
+       "2",
+       "GEO-FIG8-DIL-GAP"
+      ],
+      [
+       "3",
+       null
+      ],
+      [
+       "1/3",
+       "GEO-FIG8-DIL-INV"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Latha wants a dilation of a triangle with scale factor 2. From each vertex P she measures PP1 = 2 × CP outwards along the line from the centre C. What does she get?",
+     "hint": "How long is CP1 in her drawing?",
+     "check": "1 + 2 == 3",
+     "opts": [
+      [
+       "A similar triangle with sides 2 cm longer",
+       "GEO-FIG8-DIL-ADD"
+      ],
+      [
+       "A triangle that is not similar to the first one",
+       "GEO-FIG8-DIL-SHAPE"
+      ],
+      [
+       "A similar triangle with sides 3 times as long",
+       null
+      ],
+      [
+       "A similar triangle with sides 2 times as long",
+       "GEO-FIG8-DIL-GAP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A triangle is dilated with scale factor 2. The new triangle is dilated again with scale factor 3. One side of the first triangle was 5 cm. How long is that side at the end?",
+     "hint": "Do one step at a time.",
+     "check": "5*2*3 == 30",
+     "opts": [
+      [
+       "10 cm",
+       "GEO-FIG8-DIL-ADD"
+      ],
+      [
+       "60 cm",
+       "GEO-FIG8-DIL-GAP"
+      ],
+      [
+       "30 cm",
+       null
+      ],
+      [
+       "5/6 cm",
+       "GEO-FIG8-DIL-INV"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

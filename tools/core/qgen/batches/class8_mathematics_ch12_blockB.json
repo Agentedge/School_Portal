@@ -1,0 +1,1681 @@
+{
+ "class": 8,
+ "subject": "Mathematics",
+ "chapter_no": 12,
+ "chapter_name": "Factorisation",
+ "source": "SCERT Telangana, Mathematics Class VIII, English medium, 2025-26 edition, Chapter 12 Factorisation, pp. 276-284 (sections 12.6 to 12.10, Exercises 12.2 to 12.4 and \"Think, Discuss and Write\") and the summary on p. 284",
+ "block": "B - the form (x + a)(x + b), division and finding errors",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "12.6",
+   "seq": 6,
+   "facts_from": "pp. 276-278",
+   "name": "Factors of the form (x + a)(x + b)",
+   "mistakes": [
+    {
+     "code": "ALG-FACT8-XAXB-SUMONLY",
+     "short": "CON",
+     "text": "Picks two numbers with the right sum and does not check that their product is the last number"
+    },
+    {
+     "code": "ALG-FACT8-XAXB-PRODONLY",
+     "short": "CON",
+     "text": "Picks a wrong pair whose product is the last number and does not check the sum, for example 2 and 9 for x^2 + 9x + 18"
+    },
+    {
+     "code": "ALG-FACT8-XAXB-SIGN",
+     "short": "CE",
+     "text": "Finds the right two numbers but gives one or both of them the wrong sign"
+    },
+    {
+     "code": "ALG-FACT8-XAXB-COPY",
+     "short": "CON",
+     "text": "Uses the numbers seen in the question themselves as a and b, so x^2 + 9x + 18 becomes (x + 9)(x + 18)"
+    },
+    {
+     "code": "ALG-FACT8-XAXB-LOST",
+     "short": "CE",
+     "text": "Takes a common number out of all the terms first and then leaves it out of the answer"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Factorise x^2 + 9x + 18.",
+     "hint": "Find two numbers with sum 9 and product 18.",
+     "check": "all((x**2 + 9*x + 18) == ((x + 3)*(x + 6)) for x in range(-3, 5))",
+     "opts": [
+      [
+       "(x + 4)(x + 5)",
+       "ALG-FACT8-XAXB-SUMONLY"
+      ],
+      [
+       "(x + 3)(x + 6)",
+       null
+      ],
+      [
+       "(x + 9)(x + 18)",
+       "ALG-FACT8-XAXB-COPY"
+      ],
+      [
+       "(x + 2)(x + 9)",
+       "ALG-FACT8-XAXB-PRODONLY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "To factorise x^2 + 11x + 24, which two numbers do we look for?",
+     "hint": "In x^2 + (a + b)x + ab, where are the sum and the product?",
+     "opts": [
+      [
+       "Two numbers with product 24 and any sum",
+       "ALG-FACT8-XAXB-PRODONLY"
+      ],
+      [
+       "Two numbers with sum 11 and product 24",
+       null
+      ],
+      [
+       "Two numbers with sum 11 and any product",
+       "ALG-FACT8-XAXB-SUMONLY"
+      ],
+      [
+       "The two numbers 11 and 24 themselves",
+       "ALG-FACT8-XAXB-COPY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Factorise p^2 - 10p + 21.",
+     "hint": "The product is plus, but the sum is minus.",
+     "check": "all((p**2 - 10*p + 21) == ((p - 3)*(p - 7)) for p in range(-3, 5))",
+     "opts": [
+      [
+       "(p - 1)(p - 21)",
+       "ALG-FACT8-XAXB-PRODONLY"
+      ],
+      [
+       "(p - 4)(p - 6)",
+       "ALG-FACT8-XAXB-SUMONLY"
+      ],
+      [
+       "(p + 3)(p + 7)",
+       "ALG-FACT8-XAXB-SIGN"
+      ],
+      [
+       "(p - 3)(p - 7)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "To factorise a^2 + 10a + 24, how should 10a be split?",
+     "hint": "The two numbers must also multiply to 24.",
+     "check": "4 + 6 == 10 and 4*6 == 24",
+     "opts": [
+      [
+       "5a + 5a",
+       "ALG-FACT8-XAXB-SUMONLY"
+      ],
+      [
+       "4a + 6a",
+       null
+      ],
+      [
+       "3a + 8a",
+       "ALG-FACT8-XAXB-PRODONLY"
+      ],
+      [
+       "2a + 12a",
+       "ALG-FACT8-XAXB-PRODONLY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Factorise x^2 - 3x - 28.",
+     "hint": "The product is -28, so one number is minus.",
+     "check": "all((x**2 - 3*x - 28) == ((x - 7)*(x + 4)) for x in range(-3, 5))",
+     "opts": [
+      [
+       "(x - 3)(x - 28)",
+       "ALG-FACT8-XAXB-COPY"
+      ],
+      [
+       "(x - 7)(x + 4)",
+       null
+      ],
+      [
+       "(x - 14)(x + 2)",
+       "ALG-FACT8-XAXB-PRODONLY"
+      ],
+      [
+       "(x + 7)(x - 4)",
+       "ALG-FACT8-XAXB-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Factorise x^2 + 6x - 27.",
+     "hint": "Which two numbers have product -27 and sum 6?",
+     "check": "all((x**2 + 6*x - 27) == ((x + 9)*(x - 3)) for x in range(-3, 5))",
+     "opts": [
+      [
+       "(x + 4)(x + 2)",
+       "ALG-FACT8-XAXB-SUMONLY"
+      ],
+      [
+       "(x + 9)(x - 3)",
+       null
+      ],
+      [
+       "(x + 27)(x - 1)",
+       "ALG-FACT8-XAXB-PRODONLY"
+      ],
+      [
+       "(x - 9)(x + 3)",
+       "ALG-FACT8-XAXB-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Factorise 2x^2 + 14x + 24 completely.",
+     "hint": "First take 2 out of every term.",
+     "check": "all((2*x**2 + 14*x + 24) == (2*(x + 3)*(x + 4)) for x in range(-3, 5))",
+     "opts": [
+      [
+       "(x + 3)(x + 4)",
+       "ALG-FACT8-XAXB-LOST"
+      ],
+      [
+       "2(x + 2)(x + 6)",
+       "ALG-FACT8-XAXB-PRODONLY"
+      ],
+      [
+       "2(x + 3)(x + 4)",
+       null
+      ],
+      [
+       "2(x + 7)(x + 12)",
+       "ALG-FACT8-XAXB-COPY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "(x - 4)(x + p) = x^2 + 3x - 28 for every x. What is p?",
+     "hint": "-4 × p must be -28.",
+     "check": "[p for p in range(-40, 41) if all((x - 4)*(x + p) == x**2 + 3*x - 28 for x in range(-3, 5))] == [7]",
+     "opts": [
+      [
+       "-7",
+       "ALG-FACT8-XAXB-SIGN"
+      ],
+      [
+       "3",
+       "ALG-FACT8-XAXB-COPY"
+      ],
+      [
+       "7",
+       null
+      ],
+      [
+       "-28",
+       "ALG-FACT8-XAXB-COPY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which of these expressions has x - 5 as a factor?",
+     "hint": "Such an expression becomes 0 when x = 5.",
+     "check": "25 - 10 - 15 == 0 and 25 + 10 - 15 != 0 and 25 - 80 + 15 != 0 and 25 - 40 + 12 != 0",
+     "opts": [
+      [
+       "x^2 - 8x + 12",
+       "ALG-FACT8-XAXB-SUMONLY"
+      ],
+      [
+       "x^2 - 16x + 15",
+       "ALG-FACT8-XAXB-PRODONLY"
+      ],
+      [
+       "x^2 + 2x - 15",
+       "ALG-FACT8-XAXB-SIGN"
+      ],
+      [
+       "x^2 - 2x - 15",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "The area of a rectangle is x^2 + 13x + 40. Its sides are x + a and x + b, where a and b are whole numbers. What is its perimeter?",
+     "hint": "Factorise to get the two sides.",
+     "check": "all(((x + 5)*(x + 8)) == (x**2 + 13*x + 40) for x in range(-3, 5)) and all((2*((x + 5) + (x + 8))) == (4*x + 26) for x in range(-3, 5))",
+     "opts": [
+      [
+       "4x + 28",
+       "ALG-FACT8-XAXB-PRODONLY"
+      ],
+      [
+       "4x + 26",
+       null
+      ],
+      [
+       "4x + 44",
+       "ALG-FACT8-XAXB-PRODONLY"
+      ],
+      [
+       "4x + 106",
+       "ALG-FACT8-XAXB-COPY"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "One factor of x^2 + kx - 12 is x + 6. What is k?",
+     "hint": "Find the other factor first.",
+     "check": "all(((x + 6)*(x - 2)) == (x**2 + 4*x - 12) for x in range(-3, 5))",
+     "opts": [
+      [
+       "4",
+       null
+      ],
+      [
+       "8",
+       "ALG-FACT8-XAXB-SIGN"
+      ],
+      [
+       "-4",
+       "ALG-FACT8-XAXB-SIGN"
+      ],
+      [
+       "6",
+       "ALG-FACT8-XAXB-COPY"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Four students factorise x^2 + 5x - 24. Who is right?",
+     "hint": "Check both the sum and the product.",
+     "check": "all(((x + 8)*(x - 3)) == (x**2 + 5*x - 24) for x in range(-3, 5)) and (-8)*3 == -24 and -8 + 3 == -5 and 6 - 1 == 5 and 6*(-1) != -24 and 6*(-4) == -24 and 6 - 4 != 5",
+     "opts": [
+      [
+       "Asha: (x + 8)(x - 3), because 8 - 3 = 5 and 8 × (-3) = -24",
+       null
+      ],
+      [
+       "Divya: (x + 6)(x - 4), because 6 × (-4) = -24",
+       "ALG-FACT8-XAXB-PRODONLY"
+      ],
+      [
+       "Bilal: (x - 8)(x + 3), because 8 and 3 are the right numbers",
+       "ALG-FACT8-XAXB-SIGN"
+      ],
+      [
+       "Charan: (x + 6)(x - 1), because 6 - 1 = 5",
+       "ALG-FACT8-XAXB-SUMONLY"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "12.7",
+   "seq": 7,
+   "facts_from": "pp. 278-279",
+   "name": "Dividing a monomial by a monomial",
+   "mistakes": [
+    {
+     "code": "ALG-FACT8-MONODIV-MINUS",
+     "short": "CON",
+     "text": "Subtracts the numbers in front instead of dividing them, so 24x^3 ÷ 3x becomes 21x^2"
+    },
+    {
+     "code": "ALG-FACT8-MONODIV-POWDIV",
+     "short": "CON",
+     "text": "Divides the powers instead of subtracting them, so x^6 ÷ x^2 becomes x^3"
+    },
+    {
+     "code": "ALG-FACT8-MONODIV-KEEP",
+     "short": "STEP",
+     "text": "Divides only the numbers and keeps the letters of the first monomial as they are, so 20x^6 ÷ 4x^2 becomes 5x^6"
+    },
+    {
+     "code": "ALG-FACT8-MONODIV-ZERO",
+     "short": "CON",
+     "text": "Thinks that a thing divided by itself gives 0, as everything is cut, instead of 1"
+    },
+    {
+     "code": "ALG-FACT8-MONODIV-FLIP",
+     "short": "CON",
+     "text": "Divides the wrong way round, the second by the first, often to avoid a fraction, so 14x^3 ÷ 42x^2 becomes 3/x or 3x"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Divide 20x^6 by 4x^2.",
+     "hint": "Divide the numbers. Then cut two x's from the top and the bottom.",
+     "check": "all((5*x**4*4*x**2) == (20*x**6) for x in range(-3, 5))",
+     "opts": [
+      [
+       "5x^4",
+       null
+      ],
+      [
+       "16x^4",
+       "ALG-FACT8-MONODIV-MINUS"
+      ],
+      [
+       "5x^3",
+       "ALG-FACT8-MONODIV-POWDIV"
+      ],
+      [
+       "5x^6",
+       "ALG-FACT8-MONODIV-KEEP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find 8x^3 ÷ 2x^3.",
+     "hint": "What is x^3 ÷ x^3?",
+     "check": "all((4*2*x**3) == (8*x**3) for x in range(-3, 5))",
+     "opts": [
+      [
+       "0",
+       "ALG-FACT8-MONODIV-ZERO"
+      ],
+      [
+       "6",
+       "ALG-FACT8-MONODIV-MINUS"
+      ],
+      [
+       "4",
+       null
+      ],
+      [
+       "4x^3",
+       "ALG-FACT8-MONODIV-KEEP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Divide 18a^3 b by 6b.",
+     "hint": "The b's cut away. The a's stay.",
+     "check": "all((3*a**3*6*b) == (18*a**3*b) for a in range(-3, 5) for b in range(-3, 5))",
+     "opts": [
+      [
+       "0",
+       "ALG-FACT8-MONODIV-ZERO"
+      ],
+      [
+       "12a^3",
+       "ALG-FACT8-MONODIV-MINUS"
+      ],
+      [
+       "3a^3 b",
+       "ALG-FACT8-MONODIV-KEEP"
+      ],
+      [
+       "3a^3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "We know that 3x × 5x^3 = 15x^4. So what is 15x^4 ÷ 5x^3?",
+     "hint": "Division undoes multiplication.",
+     "opts": [
+      [
+       "10x",
+       "ALG-FACT8-MONODIV-MINUS"
+      ],
+      [
+       "3x^4",
+       "ALG-FACT8-MONODIV-KEEP"
+      ],
+      [
+       "3x",
+       null
+      ],
+      [
+       "1/(3x)",
+       "ALG-FACT8-MONODIV-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Divide 14x^3 by 42x^2.",
+     "hint": "14/42 can be made simpler.",
+     "check": "all((x*42*x**2) == (3*14*x**3) for x in range(-3, 5))",
+     "opts": [
+      [
+       "x/3",
+       null
+      ],
+      [
+       "-28x",
+       "ALG-FACT8-MONODIV-MINUS"
+      ],
+      [
+       "x^3/3",
+       "ALG-FACT8-MONODIV-KEEP"
+      ],
+      [
+       "3x",
+       "ALG-FACT8-MONODIV-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Divide 60a^6 b^4 by 12a^2 b.",
+     "hint": "Do the numbers, the a's and the b's one after the other.",
+     "check": "all((5*a**4*b**3*12*a**2*b) == (60*a**6*b**4) for a in range(-3, 5) for b in range(-3, 5))",
+     "opts": [
+      [
+       "5a^4 b^3",
+       null
+      ],
+      [
+       "5a^3 b^4",
+       "ALG-FACT8-MONODIV-POWDIV"
+      ],
+      [
+       "5a^6 b^4",
+       "ALG-FACT8-MONODIV-KEEP"
+      ],
+      [
+       "48a^4 b^3",
+       "ALG-FACT8-MONODIV-MINUS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "36m^6 ÷ ____ = 4m^2. What goes in the blank?",
+     "hint": "The blank times 4m^2 must be 36m^6.",
+     "check": "all((9*m**4*4*m**2) == (36*m**6) for m in range(-3, 5))",
+     "opts": [
+      [
+       "9m^4",
+       null
+      ],
+      [
+       "9m^3",
+       "ALG-FACT8-MONODIV-POWDIV"
+      ],
+      [
+       "32m^4",
+       "ALG-FACT8-MONODIV-MINUS"
+      ],
+      [
+       "1/(9m^4)",
+       "ALG-FACT8-MONODIV-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Simplify 24x^6 ÷ 6x^2. Then find its value for x = 2.",
+     "hint": "Divide first, and then put x = 2.",
+     "check": "24*2**6 // (6*2**2) == 64 and 4*2**4 == 64",
+     "opts": [
+      [
+       "64",
+       null
+      ],
+      [
+       "32",
+       "ALG-FACT8-MONODIV-POWDIV"
+      ],
+      [
+       "288",
+       "ALG-FACT8-MONODIV-MINUS"
+      ],
+      [
+       "256",
+       "ALG-FACT8-MONODIV-KEEP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Dolly says 7x^3 ÷ 7x^3 = 0, because everything gets cut. What is the best reply? (x is not 0.)",
+     "hint": "How many times does a number go into itself?",
+     "check": "all((7*x**3)/(7*x**3) == 1 for x in range(1, 9))",
+     "opts": [
+      [
+       "It is 1, because a number goes into itself once",
+       null
+      ],
+      [
+       "It is x^3, because only the 7s are cut",
+       "ALG-FACT8-MONODIV-KEEP"
+      ],
+      [
+       "It is 0, because nothing is left after cutting",
+       "ALG-FACT8-MONODIV-ZERO"
+      ],
+      [
+       "It is x, because 7 ÷ 7 = 1 and 3 ÷ 3 = 1",
+       "ALG-FACT8-MONODIV-POWDIV"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "The volume of a box is 60a^3 b^2. Its length is 5a and its breadth is 4ab. What is its height?",
+     "hint": "First find length × breadth.",
+     "check": "all((5*a*4*a*b*3*a*b) == (60*a**3*b**2) for a in range(-3, 5) for b in range(-3, 5))",
+     "opts": [
+      [
+       "3ab",
+       null
+      ],
+      [
+       "40ab",
+       "ALG-FACT8-MONODIV-MINUS"
+      ],
+      [
+       "3a^3 b^2",
+       "ALG-FACT8-MONODIV-KEEP"
+      ],
+      [
+       "1/(3ab)",
+       "ALG-FACT8-MONODIV-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "12x^n ÷ 4x^2 = 3x^6 for every x except 0. What is n?",
+     "hint": "Work backwards. Multiply 3x^6 by 4x^2.",
+     "check": "[n for n in range(1, 20) if all(12*x**n == 3*x**6*4*x**2 for x in range(1, 5))] == [8]",
+     "opts": [
+      [
+       "12",
+       "ALG-FACT8-MONODIV-POWDIV"
+      ],
+      [
+       "8",
+       null
+      ],
+      [
+       "No number, as 12 and 4 give 8, not 3",
+       "ALG-FACT8-MONODIV-MINUS"
+      ],
+      [
+       "6",
+       "ALG-FACT8-MONODIV-KEEP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Mina says 30x^6 ÷ 5x^3 = 6x^2. Nila says it is 6x^3. Who is right?",
+     "hint": "Put x = 2 and see.",
+     "check": "all((6*x**3*5*x**3) == (30*x**6) for x in range(-3, 5))",
+     "opts": [
+      [
+       "Neither, because x^6 stays, giving 6x^6",
+       "ALG-FACT8-MONODIV-KEEP"
+      ],
+      [
+       "Neither, because 30 - 5 gives 25x^3",
+       "ALG-FACT8-MONODIV-MINUS"
+      ],
+      [
+       "Mina, because 6 ÷ 3 is 2",
+       "ALG-FACT8-MONODIV-POWDIV"
+      ],
+      [
+       "Nila, because 6 - 3 is 3",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "12.8",
+   "seq": 8,
+   "facts_from": "pp. 279-280",
+   "name": "Dividing an expression by a monomial",
+   "mistakes": [
+    {
+     "code": "ALG-FACT8-EXPRDIV-FIRST",
+     "short": "CON",
+     "text": "Divides only one of the terms and copies the others as they are, instead of dividing every term"
+    },
+    {
+     "code": "ALG-FACT8-EXPRDIV-ONE",
+     "short": "CE",
+     "text": "Leaves a term out, or writes 0, when it is equal to the divisor, instead of writing 1"
+    },
+    {
+     "code": "ALG-FACT8-EXPRDIV-SIGN",
+     "short": "CE",
+     "text": "Gives a term of the answer the wrong sign, for example after dividing by a negative monomial"
+    },
+    {
+     "code": "ALG-FACT8-EXPRDIV-JOIN",
+     "short": "CON",
+     "text": "Joins unlike terms into one, before or after dividing, for example takes 5x + 4 as 9x"
+    },
+    {
+     "code": "ALG-FACT8-EXPRDIV-POWDIV",
+     "short": "CON",
+     "text": "Divides the powers instead of subtracting them, so x^6 ÷ x^2 becomes x^3 and x^2 ÷ x stays x^2"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Divide 8x^2 - 6x by 2x.",
+     "hint": "Divide each of the two terms by 2x.",
+     "check": "all(((4*x - 3)*2*x) == (8*x**2 - 6*x) for x in range(-3, 5))",
+     "opts": [
+      [
+       "x",
+       "ALG-FACT8-EXPRDIV-JOIN"
+      ],
+      [
+       "4x - 6x",
+       "ALG-FACT8-EXPRDIV-FIRST"
+      ],
+      [
+       "4x - 3",
+       null
+      ],
+      [
+       "4x + 3",
+       "ALG-FACT8-EXPRDIV-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find (6a^2 + 30a) ÷ 6a.",
+     "hint": "Take 6a out of both terms first.",
+     "check": "all(((a + 5)*6*a) == (6*a**2 + 30*a) for a in range(-3, 5))",
+     "opts": [
+      [
+       "a + 5",
+       null
+      ],
+      [
+       "a^2 + 5",
+       "ALG-FACT8-EXPRDIV-POWDIV"
+      ],
+      [
+       "a + 30a",
+       "ALG-FACT8-EXPRDIV-FIRST"
+      ],
+      [
+       "6a",
+       "ALG-FACT8-EXPRDIV-JOIN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Divide 4y^3 + 4y by 4y.",
+     "hint": "What is 4y ÷ 4y?",
+     "check": "all(((y**2 + 1)*4*y) == (4*y**3 + 4*y) for y in range(-3, 5))",
+     "opts": [
+      [
+       "y^2",
+       "ALG-FACT8-EXPRDIV-ONE"
+      ],
+      [
+       "y^3 + 1",
+       "ALG-FACT8-EXPRDIV-POWDIV"
+      ],
+      [
+       "y^2 + 1",
+       null
+      ],
+      [
+       "y^2 + 4y",
+       "ALG-FACT8-EXPRDIV-FIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which is a right first step for (9p^2 + 6p) ÷ 3p?",
+     "hint": "Each term on the top is divided.",
+     "opts": [
+      [
+       "9p^2/3p + 6p",
+       "ALG-FACT8-EXPRDIV-FIRST"
+      ],
+      [
+       "15p^3/3p",
+       "ALG-FACT8-EXPRDIV-JOIN"
+      ],
+      [
+       "9p^2/3p + 6p/3p",
+       null
+      ],
+      [
+       "9p^2/3p - 6p/3p",
+       "ALG-FACT8-EXPRDIV-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find (35x - 42) ÷ 7.",
+     "hint": "Both 35 and 42 are in the table of 7.",
+     "check": "all(((5*x - 6)*7) == (35*x - 42) for x in range(-3, 5))",
+     "opts": [
+      [
+       "5x - 6",
+       null
+      ],
+      [
+       "5x - 42",
+       "ALG-FACT8-EXPRDIV-FIRST"
+      ],
+      [
+       "-x",
+       "ALG-FACT8-EXPRDIV-JOIN"
+      ],
+      [
+       "5x + 6",
+       "ALG-FACT8-EXPRDIV-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Divide 12x^6 + 8x^4 + 4x^2 by 4x^2.",
+     "hint": "There must be three terms in the answer.",
+     "check": "all(((3*x**4 + 2*x**2 + 1)*4*x**2) == (12*x**6 + 8*x**4 + 4*x**2) for x in range(-3, 5))",
+     "opts": [
+      [
+       "3x^4 + 2x^2",
+       "ALG-FACT8-EXPRDIV-ONE"
+      ],
+      [
+       "3x^3 + 2x^2 + x",
+       "ALG-FACT8-EXPRDIV-POWDIV"
+      ],
+      [
+       "3x^4 + 2x^2 + 1",
+       null
+      ],
+      [
+       "3x^4 + 8x^4 + 4x^2",
+       "ALG-FACT8-EXPRDIV-FIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Divide 4p^3 - 8p^2 q by -4p.",
+     "hint": "What is minus divided by minus?",
+     "check": "all(((-p**2 + 2*p*q)*(-4*p)) == (4*p**3 - 8*p**2*q) for p in range(-3, 5) for q in range(-3, 5))",
+     "opts": [
+      [
+       "-p^2 + 2pq",
+       null
+      ],
+      [
+       "-p^2 - 8p^2 q",
+       "ALG-FACT8-EXPRDIV-FIRST"
+      ],
+      [
+       "-p^3 + 2p^2 q",
+       "ALG-FACT8-EXPRDIV-POWDIV"
+      ],
+      [
+       "-p^2 - 2pq",
+       "ALG-FACT8-EXPRDIV-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find 24(x^2 y + xy^2 + xy) ÷ 6xy.",
+     "hint": "Take xy out of the bracket first.",
+     "check": "all((4*(x + y + 1)*6*x*y) == (24*(x**2*y + x*y**2 + x*y)) for x in range(-3, 5) for y in range(-3, 5))",
+     "opts": [
+      [
+       "4(x + y)",
+       "ALG-FACT8-EXPRDIV-ONE"
+      ],
+      [
+       "4(x + xy^2 + xy)",
+       "ALG-FACT8-EXPRDIV-FIRST"
+      ],
+      [
+       "12xy",
+       "ALG-FACT8-EXPRDIV-JOIN"
+      ],
+      [
+       "4(x + y + 1)",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "An expression divided by 5x gives 2x + 3. What is the expression?",
+     "hint": "Multiply back.",
+     "check": "all(((2*x + 3)*5*x) == (10*x**2 + 15*x) for x in range(-3, 5))",
+     "opts": [
+      [
+       "10x^2 + 3",
+       "ALG-FACT8-EXPRDIV-FIRST"
+      ],
+      [
+       "25x^3",
+       "ALG-FACT8-EXPRDIV-JOIN"
+      ],
+      [
+       "10x^2 + 15x",
+       null
+      ],
+      [
+       "10x + 15x",
+       "ALG-FACT8-EXPRDIV-POWDIV"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Four students find (x + 6) ÷ 2. Whose answer is right?",
+     "hint": "Put x = 4. The answer must be 5.",
+     "check": "all(((x/2 + 3)*2) == (x + 6) for x in range(-3, 5)) and (4 + 6)/2 == 5 and 4/2 + 3 == 5 and 4 + 3 != 5 and 4/2 + 6 != 5 and 3*4 != 5",
+     "opts": [
+      [
+       "Meera: 3x",
+       "ALG-FACT8-EXPRDIV-JOIN"
+      ],
+      [
+       "Rosy: x/2 + 6",
+       "ALG-FACT8-EXPRDIV-FIRST"
+      ],
+      [
+       "Srikar: x/2 + 3",
+       null
+      ],
+      [
+       "Harish: x + 3",
+       "ALG-FACT8-EXPRDIV-FIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "The area of a rectangle is 14x^2 + 21x and its breadth is 7x. What is its perimeter?",
+     "hint": "Find the length first.",
+     "check": "all(((2*x + 3)*7*x) == (14*x**2 + 21*x) for x in range(-3, 5)) and all((2*(2*x + 3 + 7*x)) == (18*x + 6) for x in range(-3, 5))",
+     "opts": [
+      [
+       "60x",
+       "ALG-FACT8-EXPRDIV-FIRST"
+      ],
+      [
+       "18x + 6",
+       null
+      ],
+      [
+       "4x^2 + 14x + 6",
+       "ALG-FACT8-EXPRDIV-POWDIV"
+      ],
+      [
+       "24x",
+       "ALG-FACT8-EXPRDIV-JOIN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Gopal writes (9m^3 - 6m^2 + 3m) ÷ 3m = 3m^2 - 2m. What must he correct?",
+     "hint": "How many terms should the answer have?",
+     "check": "all(((3*m**2 - 2*m + 1)*3*m) == (9*m**3 - 6*m**2 + 3*m) for m in range(-3, 5))",
+     "opts": [
+      [
+       "Nothing, as 3m ÷ 3m leaves 0",
+       "ALG-FACT8-EXPRDIV-ONE"
+      ],
+      [
+       "He must add 1 at the end, as 3m ÷ 3m = 1",
+       null
+      ],
+      [
+       "He must write + 2m in place of - 2m",
+       "ALG-FACT8-EXPRDIV-SIGN"
+      ],
+      [
+       "He must write 3m^3 in place of 3m^2",
+       "ALG-FACT8-EXPRDIV-POWDIV"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "12.9",
+   "seq": 9,
+   "facts_from": "pp. 280-282",
+   "name": "Dividing an expression by an expression",
+   "mistakes": [
+    {
+     "code": "ALG-FACT8-POLYDIV-TERMS",
+     "short": "CON",
+     "text": "Divides term by term, first by first and last by last, or cuts single terms, instead of factorising and cutting a common factor"
+    },
+    {
+     "code": "ALG-FACT8-POLYDIV-SIGN",
+     "short": "CE",
+     "text": "Takes the right numbers with a wrong sign when factorising, so the answer has a wrong sign"
+    },
+    {
+     "code": "ALG-FACT8-POLYDIV-CUTONE",
+     "short": "CON",
+     "text": "Gives the factor that was cut as the answer, or still writes it in the answer, instead of only what is left"
+    },
+    {
+     "code": "ALG-FACT8-POLYDIV-NUMBER",
+     "short": "CE",
+     "text": "Goes wrong with the number or single letters outside the brackets: leaves them out, or forgets to divide them"
+    },
+    {
+     "code": "ALG-FACT8-POLYDIV-ZERO",
+     "short": "CON",
+     "text": "Thinks that a bracket divided by the same bracket gives 0, so the whole answer is 0, instead of 1"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find (5a^2 + 15a) ÷ (a + 3).",
+     "hint": "Take 5a out of the first expression.",
+     "check": "all((5*a*(a + 3)) == (5*a**2 + 15*a) for a in range(-3, 5))",
+     "opts": [
+      [
+       "a + 3",
+       "ALG-FACT8-POLYDIV-CUTONE"
+      ],
+      [
+       "10a",
+       "ALG-FACT8-POLYDIV-TERMS"
+      ],
+      [
+       "a",
+       "ALG-FACT8-POLYDIV-NUMBER"
+      ],
+      [
+       "5a",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Divide x^2 + 7x + 12 by x + 3.",
+     "hint": "Find two numbers with sum 7 and product 12.",
+     "check": "all(((x + 4)*(x + 3)) == (x**2 + 7*x + 12) for x in range(-3, 5))",
+     "opts": [
+      [
+       "x + 3",
+       "ALG-FACT8-POLYDIV-CUTONE"
+      ],
+      [
+       "x + 4",
+       null
+      ],
+      [
+       "8x + 4",
+       "ALG-FACT8-POLYDIV-TERMS"
+      ],
+      [
+       "x - 4",
+       "ALG-FACT8-POLYDIV-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find 6x(x + 2) ÷ 2(x + 2).",
+     "hint": "The bracket x + 2 is on the top and at the bottom.",
+     "check": "all((3*x*2*(x + 2)) == (6*x*(x + 2)) for x in range(-3, 5))",
+     "opts": [
+      [
+       "6x",
+       "ALG-FACT8-POLYDIV-NUMBER"
+      ],
+      [
+       "3x(x + 2)",
+       "ALG-FACT8-POLYDIV-CUTONE"
+      ],
+      [
+       "0",
+       "ALG-FACT8-POLYDIV-ZERO"
+      ],
+      [
+       "3x",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is a good first step for (x^2 - 25) ÷ (x + 5)?",
+     "hint": "We can cut only a common factor.",
+     "opts": [
+      [
+       "Factorise x^2 - 25",
+       null
+      ],
+      [
+       "Write x + 5 as the answer",
+       "ALG-FACT8-POLYDIV-CUTONE"
+      ],
+      [
+       "Cut x + 5 and write 0",
+       "ALG-FACT8-POLYDIV-ZERO"
+      ],
+      [
+       "Divide x^2 by x, and 25 by 5",
+       "ALG-FACT8-POLYDIV-TERMS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find a(a + 1)(a + 2) ÷ a(a + 2).",
+     "hint": "Cut everything that is on both the top and the bottom.",
+     "check": "all(((a + 1)*a*(a + 2)) == (a*(a + 1)*(a + 2)) for a in range(-3, 5))",
+     "opts": [
+      [
+       "a + 2",
+       "ALG-FACT8-POLYDIV-CUTONE"
+      ],
+      [
+       "a + 1",
+       null
+      ],
+      [
+       "0",
+       "ALG-FACT8-POLYDIV-ZERO"
+      ],
+      [
+       "a(a + 1)",
+       "ALG-FACT8-POLYDIV-NUMBER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Divide x^2 - 8x + 12 by x - 6.",
+     "hint": "Find two numbers with sum -8 and product 12.",
+     "check": "all(((x - 2)*(x - 6)) == (x**2 - 8*x + 12) for x in range(-3, 5))",
+     "opts": [
+      [
+       "x - 6",
+       "ALG-FACT8-POLYDIV-CUTONE"
+      ],
+      [
+       "x + 2",
+       "ALG-FACT8-POLYDIV-SIGN"
+      ],
+      [
+       "x - 2",
+       null
+      ],
+      [
+       "-7x - 2",
+       "ALG-FACT8-POLYDIV-TERMS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find 36(x + 4)(x^2 + 7x + 10) ÷ 9(x + 4).",
+     "hint": "Divide the numbers, and cut the common bracket.",
+     "check": "all((4*(x**2 + 7*x + 10)*9*(x + 4)) == (36*(x + 4)*(x**2 + 7*x + 10)) for x in range(-3, 5))",
+     "opts": [
+      [
+       "36(x^2 + 7x + 10)",
+       "ALG-FACT8-POLYDIV-NUMBER"
+      ],
+      [
+       "4(x^2 + 7x + 10)",
+       null
+      ],
+      [
+       "4(x + 4)(x^2 + 7x + 10)",
+       "ALG-FACT8-POLYDIV-CUTONE"
+      ],
+      [
+       "0",
+       "ALG-FACT8-POLYDIV-ZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find 3y(2y^2 - 18) ÷ 6y(y - 3).",
+     "hint": "First write 2y^2 - 18 as 2(y^2 - 9).",
+     "check": "all(((y + 3)*6*y*(y - 3)) == (3*y*(2*y**2 - 18)) for y in range(-3, 5))",
+     "opts": [
+      [
+       "0",
+       "ALG-FACT8-POLYDIV-ZERO"
+      ],
+      [
+       "(y + 3)/2",
+       "ALG-FACT8-POLYDIV-NUMBER"
+      ],
+      [
+       "y + 3",
+       null
+      ],
+      [
+       "6y(y + 3)",
+       "ALG-FACT8-POLYDIV-NUMBER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "(x^2 + 3x - 10) ÷ ____ = x - 2. What goes in the blank?",
+     "hint": "Factorise x^2 + 3x - 10.",
+     "check": "all(((x + 5)*(x - 2)) == (x**2 + 3*x - 10) for x in range(-3, 5))",
+     "opts": [
+      [
+       "x - 2",
+       "ALG-FACT8-POLYDIV-CUTONE"
+      ],
+      [
+       "x + 5",
+       null
+      ],
+      [
+       "x - 5",
+       "ALG-FACT8-POLYDIV-SIGN"
+      ],
+      [
+       "4x + 5",
+       "ALG-FACT8-POLYDIV-TERMS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Find 6a^3(a^2 - a - 12) ÷ 2a^2(a - 4).",
+     "hint": "Factorise a^2 - a - 12 first.",
+     "check": "all((3*a*(a + 3)*2*a**2*(a - 4)) == (6*a**3*(a**2 - a - 12)) for a in range(-3, 5))",
+     "opts": [
+      [
+       "6a^3(a + 3)",
+       "ALG-FACT8-POLYDIV-NUMBER"
+      ],
+      [
+       "3a(a - 3)",
+       "ALG-FACT8-POLYDIV-SIGN"
+      ],
+      [
+       "3a(a + 3)",
+       null
+      ],
+      [
+       "3a(a - 4)",
+       "ALG-FACT8-POLYDIV-CUTONE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Farah writes (x^2 + 16) ÷ (x + 4) = x + 4. What is the best reply?",
+     "hint": "Put x = 1 on both sides.",
+     "check": "(1 + 16)/(1 + 4) != 1 + 4 and (1 + 4)*(1 + 4) == 25 and 1 + 16 == 17",
+     "opts": [
+      [
+       "She is wrong, because x^2 + 16 is (x + 4)(x - 4)",
+       "ALG-FACT8-POLYDIV-SIGN"
+      ],
+      [
+       "She is wrong, because x + 4 cuts away and leaves 0",
+       "ALG-FACT8-POLYDIV-ZERO"
+      ],
+      [
+       "She is right, because x^2 ÷ x is x and 16 ÷ 4 is 4",
+       "ALG-FACT8-POLYDIV-TERMS"
+      ],
+      [
+       "She is wrong, because (x + 4)(x + 4) is not x^2 + 16",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "x^2 + kx + 18 can be divided exactly by x + 6, that is, x + 6 is a factor of it. What is k?",
+     "hint": "Find the other factor first.",
+     "check": "all(((x + 6)*(x + 3)) == (x**2 + 9*x + 18) for x in range(-3, 5)) and [k for k in range(-30, 31) if (-6)**2 + k*(-6) + 18 == 0] == [9]",
+     "opts": [
+      [
+       "3",
+       "ALG-FACT8-POLYDIV-SIGN"
+      ],
+      [
+       "12",
+       "ALG-FACT8-POLYDIV-CUTONE"
+      ],
+      [
+       "0",
+       "ALG-FACT8-POLYDIV-TERMS"
+      ],
+      [
+       "9",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "12.10",
+   "seq": 10,
+   "facts_from": "pp. 282-284",
+   "name": "Finding the error",
+   "mistakes": [
+    {
+     "code": "ALG-FACT8-ERRFIND-BRACKET",
+     "short": "CON",
+     "text": "Leaves out some products when a bracket is opened, so 3(x - 9) becomes 3x - 9 and (x + 4)(x + 2) becomes x^2 + 8"
+    },
+    {
+     "code": "ALG-FACT8-ERRFIND-ADDING",
+     "short": "CON",
+     "text": "Adds the powers of like terms, so 2x + 3x becomes 5x^2, or joins unlike terms, so 3x + 2 becomes 5x"
+    },
+    {
+     "code": "ALG-FACT8-ERRFIND-LONEX",
+     "short": "CE",
+     "text": "Forgets that x means 1x: takes a lone x as 0 or as the number 1, so 3x + 4x + x + 2x becomes 9x or 9x + 1"
+    },
+    {
+     "code": "ALG-FACT8-ERRFIND-SQUARE",
+     "short": "CON",
+     "text": "Squares only one part: writes (3x)^2 as 3x^2 or 9x, or (2a + 3)^2 as 2a^2 + 12a + 9 or 4a^2 + 9"
+    },
+    {
+     "code": "ALG-FACT8-ERRFIND-PUTIN",
+     "short": "CE",
+     "text": "Puts a value in wrongly: reads 7x for x = -4 as 7 - 4, or loses a minus sign, or takes (-3)^2 as -9"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Simplify 3x + 4x + x + 2x.",
+     "hint": "How many x's does the third term have?",
+     "check": "all((3*x + 4*x + x + 2*x) == (10*x) for x in range(-3, 5))",
+     "opts": [
+      [
+       "9x",
+       "ALG-FACT8-ERRFIND-LONEX"
+      ],
+      [
+       "10x^4",
+       "ALG-FACT8-ERRFIND-ADDING"
+      ],
+      [
+       "9x + 1",
+       "ALG-FACT8-ERRFIND-LONEX"
+      ],
+      [
+       "10x",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the value of 7x + x for x = -4.",
+     "hint": "7x means 7 times x.",
+     "check": "7*(-4) + (-4) == -32",
+     "opts": [
+      [
+       "-28",
+       "ALG-FACT8-ERRFIND-LONEX"
+      ],
+      [
+       "32",
+       "ALG-FACT8-ERRFIND-PUTIN"
+      ],
+      [
+       "-32",
+       null
+      ],
+      [
+       "-1",
+       "ALG-FACT8-ERRFIND-PUTIN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Simplify (3x)^2 + 4x.",
+     "hint": "(3x)^2 is 3x × 3x.",
+     "check": "all(((3*x)**2 + 4*x) == (9*x**2 + 4*x) for x in range(-3, 5))",
+     "opts": [
+      [
+       "9x^2 + 4x",
+       null
+      ],
+      [
+       "3x^2 + 4x",
+       "ALG-FACT8-ERRFIND-SQUARE"
+      ],
+      [
+       "9x + 4x",
+       "ALG-FACT8-ERRFIND-SQUARE"
+      ],
+      [
+       "13x^3",
+       "ALG-FACT8-ERRFIND-ADDING"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Four students open the bracket in 3(x - 9). Which answer is right?",
+     "hint": "Both x and 9 are multiplied by 3.",
+     "check": "all((3*(x - 9)) == (3*x - 27) for x in range(-3, 5))",
+     "opts": [
+      [
+       "-24x",
+       "ALG-FACT8-ERRFIND-ADDING"
+      ],
+      [
+       "x - 27",
+       "ALG-FACT8-ERRFIND-BRACKET"
+      ],
+      [
+       "3x - 9",
+       "ALG-FACT8-ERRFIND-BRACKET"
+      ],
+      [
+       "3x - 27",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Only one of these is right. Which one?",
+     "hint": "Put x = 2 in each one.",
+     "opts": [
+      [
+       "3x + 2 = 5x",
+       "ALG-FACT8-ERRFIND-ADDING"
+      ],
+      [
+       "2x + x = 2x",
+       "ALG-FACT8-ERRFIND-LONEX"
+      ],
+      [
+       "x(3x + 2) = 3x^2 + 2",
+       "ALG-FACT8-ERRFIND-BRACKET"
+      ],
+      [
+       "2x + 3x = 5x",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the value of x^2 + 7x + 12 for x = -3.",
+     "hint": "Find (-3)^2 and 7 × (-3) first.",
+     "check": "(-3)**2 + 7*(-3) + 12 == 0",
+     "opts": [
+      [
+       "25",
+       "ALG-FACT8-ERRFIND-PUTIN"
+      ],
+      [
+       "0",
+       null
+      ],
+      [
+       "-18",
+       "ALG-FACT8-ERRFIND-PUTIN"
+      ],
+      [
+       "42",
+       "ALG-FACT8-ERRFIND-PUTIN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is (2a + 3)^2?",
+     "hint": "It has three terms.",
+     "check": "all(((2*a + 3)**2) == (4*a**2 + 12*a + 9) for a in range(-3, 5))",
+     "opts": [
+      [
+       "4a^2 + 9",
+       "ALG-FACT8-ERRFIND-SQUARE"
+      ],
+      [
+       "4a^2 + 12a + 9",
+       null
+      ],
+      [
+       "2a^2 + 12a + 9",
+       "ALG-FACT8-ERRFIND-SQUARE"
+      ],
+      [
+       "25a^2",
+       "ALG-FACT8-ERRFIND-ADDING"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A student writes 4p + 3p + 2p + p - 9p = 0. What is the right answer?",
+     "hint": "Count the lone p too.",
+     "check": "all((4*p + 3*p + 2*p + p - 9*p) == (p) for p in range(-3, 5))",
+     "opts": [
+      [
+       "p^5",
+       "ALG-FACT8-ERRFIND-ADDING"
+      ],
+      [
+       "0, as it is",
+       "ALG-FACT8-ERRFIND-LONEX"
+      ],
+      [
+       "10p^4 - 9p",
+       "ALG-FACT8-ERRFIND-ADDING"
+      ],
+      [
+       "p",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Line 1: 2(x + 5) + x. Line 2: 2x + 5 + x. Line 3: 3x + 5. Where is the mistake?",
+     "hint": "Put x = 1 in each line.",
+     "check": "2*(1 + 5) + 1 == 13 and 2*1 + 5 + 1 == 8 and 3*1 + 5 == 8",
+     "opts": [
+      [
+       "In line 3, because 3x + 5 must be joined as 8x",
+       "ALG-FACT8-ERRFIND-ADDING"
+      ],
+      [
+       "There is no mistake, because 2 goes only with x",
+       "ALG-FACT8-ERRFIND-BRACKET"
+      ],
+      [
+       "In line 2, because 5 must also be multiplied by 2",
+       null
+      ],
+      [
+       "In line 3, because 2x + x is 2x",
+       "ALG-FACT8-ERRFIND-LONEX"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "John says (2a - 3)(a + 2) = 2a^2 - 6. Reshma says it is 2a^2 + a - 6. Who is right?",
+     "hint": "Put a = 1. The left side is -3.",
+     "check": "all(((2*a - 3)*(a + 2)) == (2*a**2 + a - 6) for a in range(-3, 5))",
+     "opts": [
+      [
+       "John, because 2a × a is 2a^2 and -3 × 2 is -6",
+       "ALG-FACT8-ERRFIND-BRACKET"
+      ],
+      [
+       "John, because the a in 2a^2 + a has no number and is 0",
+       "ALG-FACT8-ERRFIND-LONEX"
+      ],
+      [
+       "Neither, because 2a^2 + a must be joined as 3a^3",
+       "ALG-FACT8-ERRFIND-ADDING"
+      ],
+      [
+       "Reshma, because 4a - 3a gives a",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Srilekha solves 5x + x + 2x = 56 and gets x = 8. What is right?",
+     "hint": "Put x = 8 in the equation and see.",
+     "check": "5*7 + 7 + 2*7 == 56 and 5*8 + 8 + 2*8 != 56",
+     "opts": [
+      [
+       "x = 8, because 5x + 2x is 7x and 7 × 8 = 56",
+       "ALG-FACT8-ERRFIND-LONEX"
+      ],
+      [
+       "x = 48, because 8x = 56 means 8 + x = 56",
+       "ALG-FACT8-ERRFIND-PUTIN"
+      ],
+      [
+       "x^3 = 7, because the sum is 8x^3",
+       "ALG-FACT8-ERRFIND-ADDING"
+      ],
+      [
+       "x = 7, because the lone x counts as 1x",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Find the value of (3x)^2 + 4x + 7 for x = -1.",
+     "hint": "Work out (3x)^2 with care for both the 3 and the minus.",
+     "check": "(3*(-1))**2 + 4*(-1) + 7 == 12",
+     "opts": [
+      [
+       "12",
+       null
+      ],
+      [
+       "6",
+       "ALG-FACT8-ERRFIND-SQUARE"
+      ],
+      [
+       "-6",
+       "ALG-FACT8-ERRFIND-PUTIN"
+      ],
+      [
+       "20",
+       "ALG-FACT8-ERRFIND-PUTIN"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

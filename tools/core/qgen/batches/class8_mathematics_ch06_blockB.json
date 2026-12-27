@@ -1,0 +1,1328 @@
+{
+ "class": 8,
+ "subject": "Mathematics",
+ "chapter_no": 6,
+ "chapter_name": "Square Roots and Cube Roots",
+ "source": "SCERT Telangana, Mathematics Class VIII, English medium, 2025-26 edition, Chapter 6 Square Roots and Cube Roots, pp. 134-141 (sections 6.5 to 6.8, Exercises 6.2 and 6.3)",
+ "block": "B - ways of finding a square root",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "6.5",
+   "seq": 5,
+   "facts_from": "p. 134",
+   "name": "Square root by subtracting odd numbers",
+   "mistakes": [
+    {
+     "code": "NUM-ROOT8-SO-LAST",
+     "short": "CON",
+     "text": "Takes the last odd number that was subtracted as the square root, instead of counting how many were subtracted"
+    },
+    {
+     "code": "NUM-ROOT8-SO-ONE",
+     "short": "CE",
+     "text": "Counts one step too many or too few, or stops one step early"
+    },
+    {
+     "code": "NUM-ROOT8-SO-NAT",
+     "short": "CON",
+     "text": "Subtracts the wrong numbers: 1, 2, 3, 4 in a row, the same number each time, or an odd number out of turn, instead of 1, 3, 5, 7 and so on"
+    },
+    {
+     "code": "NUM-ROOT8-SO-STOP",
+     "short": "CON",
+     "text": "Does not look at what is left: gives a square root even when 0 is not reached, or before all the steps are done"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Asha subtracts 1, 3, 5, 7 and 9 one after another from 25 and reaches 0. What is √25?",
+     "hint": "Count the odd numbers.",
+     "check": "25 - 1 - 3 - 5 - 7 - 9 == 0 and 5*5 == 25",
+     "opts": [
+      [
+       "9",
+       "NUM-ROOT8-SO-LAST"
+      ],
+      [
+       "4",
+       "NUM-ROOT8-SO-ONE"
+      ],
+      [
+       "6",
+       "NUM-ROOT8-SO-ONE"
+      ],
+      [
+       "5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "To find √36, you begin with 36 − 1 = 35. What is the next step?",
+     "hint": "Which odd number comes after 1?",
+     "check": "36 - 1 == 35 and 35 - 3 == 32",
+     "opts": [
+      [
+       "35 − 2 = 33",
+       "NUM-ROOT8-SO-NAT"
+      ],
+      [
+       "35 − 1 = 34",
+       "NUM-ROOT8-SO-NAT"
+      ],
+      [
+       "35 − 5 = 30",
+       "NUM-ROOT8-SO-NAT"
+      ],
+      [
+       "35 − 3 = 32",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "You subtract 1, 3, 5, 7 and so on from a number. When do you know that the number is a perfect square?",
+     "hint": "What was left at the end for 25?",
+     "opts": [
+      [
+       "When the last odd number taken away is a square",
+       "NUM-ROOT8-SO-LAST"
+      ],
+      [
+       "When the same amount goes away at each step",
+       "NUM-ROOT8-SO-NAT"
+      ],
+      [
+       "When you reach exactly 0",
+       null
+      ],
+      [
+       "When less is left than the next odd number",
+       "NUM-ROOT8-SO-STOP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "How many odd numbers, starting from 1, must be subtracted from 81 to reach 0?",
+     "hint": "The first n odd numbers add up to n^2.",
+     "check": "sum(range(1, 18, 2)) == 81 and len(range(1, 18, 2)) == 9",
+     "opts": [
+      [
+       "17",
+       "NUM-ROOT8-SO-LAST"
+      ],
+      [
+       "9",
+       null
+      ],
+      [
+       "8",
+       "NUM-ROOT8-SO-ONE"
+      ],
+      [
+       "10",
+       "NUM-ROOT8-SO-ONE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Odd numbers are subtracted in order, starting with 1. Which number is subtracted in the 6th step?",
+     "hint": "List the odd numbers from 1.",
+     "check": "[n for n in range(1, 20, 2)][5] == 11",
+     "opts": [
+      [
+       "11",
+       null
+      ],
+      [
+       "9",
+       "NUM-ROOT8-SO-ONE"
+      ],
+      [
+       "13",
+       "NUM-ROOT8-SO-ONE"
+      ],
+      [
+       "6",
+       "NUM-ROOT8-SO-NAT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "From 55, Rafi subtracts 1, 3, 5, 7, 9, 11 and 13. Now 6 is left. What does this show?",
+     "hint": "The next odd number is 15.",
+     "check": "55 - (1 + 3 + 5 + 7 + 9 + 11 + 13) == 6 and 7*7 < 55 < 8*8",
+     "opts": [
+      [
+       "55 is not a perfect square",
+       null
+      ],
+      [
+       "√55 = 13, as 13 is subtracted last",
+       "NUM-ROOT8-SO-LAST"
+      ],
+      [
+       "√55 = 8, as one more step will give 0",
+       "NUM-ROOT8-SO-ONE"
+      ],
+      [
+       "√55 = 7, as 7 numbers are subtracted",
+       "NUM-ROOT8-SO-STOP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Odd numbers from 1 to 23 are subtracted from a number in order, and 0 is reached. What is the number?",
+     "hint": "How many odd numbers are there from 1 to 23?",
+     "check": "sum(range(1, 24, 2)) == 144 and 12*12 == 144",
+     "opts": [
+      [
+       "144",
+       null
+      ],
+      [
+       "529",
+       "NUM-ROOT8-SO-LAST"
+      ],
+      [
+       "121",
+       "NUM-ROOT8-SO-ONE"
+      ],
+      [
+       "169",
+       "NUM-ROOT8-SO-ONE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "From 70, you subtract 1, 3, 5, 7 and so on for as long as you can. How much is left?",
+     "hint": "Which is the greatest square not more than 70?",
+     "check": "70 - sum(range(1, 16, 2)) == 6 and 6 < 17",
+     "opts": [
+      [
+       "21",
+       "NUM-ROOT8-SO-ONE"
+      ],
+      [
+       "15",
+       "NUM-ROOT8-SO-LAST"
+      ],
+      [
+       "4",
+       "NUM-ROOT8-SO-NAT"
+      ],
+      [
+       "6",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Why does the number of steps give the square root in this method?",
+     "hint": "Look at 1 + 3 = 4 and 1 + 3 + 5 = 9.",
+     "opts": [
+      [
+       "The first n odd numbers add up to (n + 1)^2",
+       "NUM-ROOT8-SO-ONE"
+      ],
+      [
+       "The first n odd numbers add up to n^2",
+       null
+      ],
+      [
+       "The nth odd number is equal to n^2",
+       "NUM-ROOT8-SO-LAST"
+      ],
+      [
+       "The first n numbers 1, 2, 3, ... add up to n^2",
+       "NUM-ROOT8-SO-NAT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The first 5 odd numbers are subtracted from a perfect square, and 75 is left. What is the square root of the number?",
+     "hint": "How much was taken away in the 5 steps?",
+     "check": "75 + (1 + 3 + 5 + 7 + 9) == 10**2",
+     "opts": [
+      [
+       "10",
+       null
+      ],
+      [
+       "5",
+       "NUM-ROOT8-SO-STOP"
+      ],
+      [
+       "19",
+       "NUM-ROOT8-SO-LAST"
+      ],
+      [
+       "9",
+       "NUM-ROOT8-SO-ONE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Raju works: 30 − 1 = 29, 29 − 3 = 26, 26 − 5 = 21, 21 − 7 = 14, 14 − 9 = 5. He writes √30 = 5. What is the best reply?",
+     "hint": "What should be left at the end?",
+     "check": "30 - 25 == 5 and 5*5 < 30 < 6*6",
+     "opts": [
+      [
+       "He is right, as he took away five odd numbers",
+       "NUM-ROOT8-SO-STOP"
+      ],
+      [
+       "He is wrong, as √30 is 6, with one step more",
+       "NUM-ROOT8-SO-ONE"
+      ],
+      [
+       "He is wrong, as 5 is left and not 0",
+       null
+      ],
+      [
+       "He is wrong, as √30 is 9, the last number taken away",
+       "NUM-ROOT8-SO-LAST"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "By subtracting odd numbers, find the least number that must be taken away from 130 to leave a perfect square.",
+     "hint": "Subtract as long as you can. What is left over?",
+     "check": "130 - sum(range(1, 22, 2)) == 9 and 130 - 9 == 11**2",
+     "opts": [
+      [
+       "30",
+       "NUM-ROOT8-SO-ONE"
+      ],
+      [
+       "21",
+       "NUM-ROOT8-SO-LAST"
+      ],
+      [
+       "9",
+       null
+      ],
+      [
+       "10",
+       "NUM-ROOT8-SO-NAT"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.6",
+   "seq": 6,
+   "facts_from": "pp. 135-137",
+   "name": "Square root by prime factorisation",
+   "mistakes": [
+    {
+     "code": "NUM-ROOT8-PF-BOTH",
+     "short": "STEP",
+     "text": "Takes the wrong number of factors from the pairs: both factors of a pair, or a prime only once when it makes two pairs, instead of one factor from every pair"
+    },
+    {
+     "code": "NUM-ROOT8-PF-ADD",
+     "short": "CON",
+     "text": "Adds the factors, or adds parts, where they must be multiplied"
+    },
+    {
+     "code": "NUM-ROOT8-PF-LEFT",
+     "short": "CON",
+     "text": "Goes wrong with a factor that has no partner: does not notice it, fixes only one of them, or multiplies or divides by a factor that already has a partner or by more than is needed"
+    },
+    {
+     "code": "NUM-ROOT8-PF-ASKED",
+     "short": "STEP",
+     "text": "Stops at another number of the problem than the one asked: gives a perfect square for its root, the root for the square, or either of them for the small number needed"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "196 = 2 × 2 × 7 × 7. What is √196?",
+     "hint": "Take one factor from each pair.",
+     "check": "2*2*7*7 == 196 and (2*7)**2 == 196",
+     "opts": [
+      [
+       "9",
+       "NUM-ROOT8-PF-ADD"
+      ],
+      [
+       "14",
+       null
+      ],
+      [
+       "28",
+       "NUM-ROOT8-PF-BOTH"
+      ],
+      [
+       "98",
+       "NUM-ROOT8-PF-BOTH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "324 = 2 × 2 × 3 × 3 × 3 × 3. What is √324?",
+     "hint": "How many pairs are there?",
+     "check": "2*2*3*3*3*3 == 324 and 18*18 == 324",
+     "opts": [
+      [
+       "6",
+       "NUM-ROOT8-PF-BOTH"
+      ],
+      [
+       "8",
+       "NUM-ROOT8-PF-ADD"
+      ],
+      [
+       "36",
+       "NUM-ROOT8-PF-BOTH"
+      ],
+      [
+       "18",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A number is 2 × 2 × 3 × 3 × 7. Is it a perfect square?",
+     "hint": "Put the equal factors in pairs.",
+     "opts": [
+      [
+       "No, as the factors add up to 17",
+       "NUM-ROOT8-PF-ADD"
+      ],
+      [
+       "No, as 7 has no partner",
+       null
+      ],
+      [
+       "Yes, as only one factor is left over",
+       "NUM-ROOT8-PF-LEFT"
+      ],
+      [
+       "Yes, as 2 and 3 have partners",
+       "NUM-ROOT8-PF-LEFT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "45 = 3 × 3 × 5. What is the smallest number by which 45 must be multiplied to get a perfect square?",
+     "hint": "Which factor has no partner?",
+     "check": "45*5 == 15**2 and all(round(sqrt(45*k))**2 != 45*k for k in range(1, 5))",
+     "opts": [
+      [
+       "3",
+       "NUM-ROOT8-PF-LEFT"
+      ],
+      [
+       "45",
+       "NUM-ROOT8-PF-LEFT"
+      ],
+      [
+       "225",
+       "NUM-ROOT8-PF-ASKED"
+      ],
+      [
+       "5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "441 trees are planted in rows. There are as many trees in each row as there are rows. How many rows are there? (441 = 3 × 3 × 7 × 7)",
+     "hint": "Rows × trees in a row = 441.",
+     "check": "21*21 == 441 and 3*3*7*7 == 441",
+     "opts": [
+      [
+       "10",
+       "NUM-ROOT8-PF-ADD"
+      ],
+      [
+       "63",
+       "NUM-ROOT8-PF-BOTH"
+      ],
+      [
+       "21",
+       null
+      ],
+      [
+       "147",
+       "NUM-ROOT8-PF-BOTH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the smallest number by which 1,350 must be divided to get a perfect square? (1,350 = 2 × 3 × 3 × 3 × 5 × 5)",
+     "hint": "Two different factors have no partner.",
+     "check": "1350 // 6 == 225 and 15*15 == 225 and 2*3*3*3*5*5 == 1350",
+     "opts": [
+      [
+       "2",
+       "NUM-ROOT8-PF-LEFT"
+      ],
+      [
+       "3",
+       "NUM-ROOT8-PF-LEFT"
+      ],
+      [
+       "225",
+       "NUM-ROOT8-PF-ASKED"
+      ],
+      [
+       "6",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "1,800 is multiplied by the smallest number that makes it a perfect square. What is the square root of the new number? (1,800 = 2 × 2 × 2 × 3 × 3 × 5 × 5)",
+     "hint": "Find the new number first.",
+     "check": "1800*2 == 3600 and 60*60 == 3600 and 2*2*2*3*3*5*5 == 1800",
+     "opts": [
+      [
+       "60",
+       null
+      ],
+      [
+       "2",
+       "NUM-ROOT8-PF-ASKED"
+      ],
+      [
+       "3,600",
+       "NUM-ROOT8-PF-ASKED"
+      ],
+      [
+       "30",
+       "NUM-ROOT8-PF-BOTH"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The product of two numbers is 900. One number is 4 times the other. What are the numbers?",
+     "hint": "If the smaller is x, then 4 × x × x = 900.",
+     "check": "15*60 == 900 and 15*4 == 60",
+     "opts": [
+      [
+       "15 and 60",
+       null
+      ],
+      [
+       "225 and 900",
+       "NUM-ROOT8-PF-ASKED"
+      ],
+      [
+       "180 and 720",
+       "NUM-ROOT8-PF-ADD"
+      ],
+      [
+       "30 and 30",
+       "NUM-ROOT8-PF-ASKED"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "3600 = 2 × 2 × 2 × 2 × 3 × 3 × 5 × 5. Leela writes √3600 = 2 × 3 × 5 = 30. What should she change?",
+     "hint": "Count the pairs of 2.",
+     "check": "2*2*3*5 == 60 and 60*60 == 3600 and 30*30 == 900",
+     "opts": [
+      [
+       "Take 2 two times, as it makes two pairs",
+       null
+      ],
+      [
+       "Take both factors from every pair",
+       "NUM-ROOT8-PF-BOTH"
+      ],
+      [
+       "Add 2, 3 and 5 in place of multiplying",
+       "NUM-ROOT8-PF-ADD"
+      ],
+      [
+       "Leave out the 5, as it has no partner",
+       "NUM-ROOT8-PF-LEFT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "What is the smallest perfect square that can be divided by both 8 and 12 with no remainder?",
+     "hint": "Start from the least common multiple of 8 and 12.",
+     "check": "[n for n in range(1, 600) if n % 8 == 0 and n % 12 == 0 and round(sqrt(n))**2 == n][0] == 144",
+     "opts": [
+      [
+       "144",
+       null
+      ],
+      [
+       "72",
+       "NUM-ROOT8-PF-LEFT"
+      ],
+      [
+       "576",
+       "NUM-ROOT8-PF-LEFT"
+      ],
+      [
+       "12",
+       "NUM-ROOT8-PF-ASKED"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "108 = 2 × 2 × 3 × 3 × 3. When 108 is multiplied by one of these numbers, the product is a perfect square. Which number is it?",
+     "hint": "The smallest such number is 3, but it is not the only one.",
+     "check": "108*12 == 36**2 and all(round(sqrt(108*k))**2 != 108*k for k in (6, 9, 13))",
+     "opts": [
+      [
+       "6",
+       "NUM-ROOT8-PF-LEFT"
+      ],
+      [
+       "9",
+       "NUM-ROOT8-PF-LEFT"
+      ],
+      [
+       "12",
+       null
+      ],
+      [
+       "13",
+       "NUM-ROOT8-PF-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A square field has an area of 1,296 sq. m. A rectangle has the same perimeter as the square, and its length is twice its breadth. What is the area of the rectangle? (1,296 = 2 × 2 × 2 × 2 × 3 × 3 × 3 × 3)",
+     "hint": "Find the side of the square, and then its perimeter.",
+     "check": "36*36 == 1296 and 2*(48 + 24) == 4*36 and 48*24 == 1152",
+     "opts": [
+      [
+       "32 sq. m",
+       "NUM-ROOT8-PF-BOTH"
+      ],
+      [
+       "144 sq. m",
+       "NUM-ROOT8-PF-ASKED"
+      ],
+      [
+       "1,296 sq. m",
+       "NUM-ROOT8-PF-ASKED"
+      ],
+      [
+       "1,152 sq. m",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.7",
+   "seq": 7,
+   "facts_from": "pp. 137-139, 141",
+   "name": "Square root by division",
+   "mistakes": [
+    {
+     "code": "NUM-ROOT8-DV-PAIR",
+     "short": "STEP",
+     "text": "Makes the groups wrongly: pairs the digits from the left, takes single digits, or brings down one digit, instead of pairing from the units place"
+    },
+    {
+     "code": "NUM-ROOT8-DV-DBL",
+     "short": "STEP",
+     "text": "Goes wrong with the next divisor: does not double the quotient, squares it, or uses the double as the next digit"
+    },
+    {
+     "code": "NUM-ROOT8-DV-BIG",
+     "short": "STEP",
+     "text": "Picks a wrong digit: one whose product is more than the number to be divided, or one that is smaller than it could be"
+    },
+    {
+     "code": "NUM-ROOT8-DV-REM",
+     "short": "CON",
+     "text": "Does not know what the remainder tells: gives the root, the square or the remainder in place of what is asked, or adds the remainder where it must be taken away"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "How are the digits of 784 grouped to find its square root by division?",
+     "hint": "Start from the units place.",
+     "opts": [
+      [
+       "78 and 4",
+       "NUM-ROOT8-DV-PAIR"
+      ],
+      [
+       "7, 8 and 4",
+       "NUM-ROOT8-DV-PAIR"
+      ],
+      [
+       "784, all in one group",
+       "NUM-ROOT8-DV-PAIR"
+      ],
+      [
+       "7 and 84",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "To find √784 by division, which digit comes first in the quotient?",
+     "hint": "Find the greatest square that is not more than 7.",
+     "check": "2*2 <= 7 < 3*3 and 28*28 == 784",
+     "opts": [
+      [
+       "3",
+       "NUM-ROOT8-DV-BIG"
+      ],
+      [
+       "2",
+       null
+      ],
+      [
+       "1",
+       "NUM-ROOT8-DV-BIG"
+      ],
+      [
+       "8",
+       "NUM-ROOT8-DV-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In √1296, the first digit is 3, and 12 − 9 = 3 is left. What are the new dividend and the start of the new divisor?",
+     "hint": "Bring down a pair, and double the quotient.",
+     "check": "300 + 96 == 396 and 3*2 == 6 and 66*6 == 396",
+     "opts": [
+      [
+       "396, and a divisor that starts with 3",
+       "NUM-ROOT8-DV-DBL"
+      ],
+      [
+       "396, and a divisor that starts with 9",
+       "NUM-ROOT8-DV-DBL"
+      ],
+      [
+       "396, and a divisor that starts with 6",
+       null
+      ],
+      [
+       "39, and a divisor that starts with 6",
+       "NUM-ROOT8-DV-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find √529 by the division method.",
+     "hint": "The first group is 5. The next divisor starts with 4.",
+     "check": "23*23 == 529",
+     "opts": [
+      [
+       "25",
+       "NUM-ROOT8-DV-DBL"
+      ],
+      [
+       "22",
+       "NUM-ROOT8-DV-BIG"
+      ],
+      [
+       "70",
+       "NUM-ROOT8-DV-PAIR"
+      ],
+      [
+       "23",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The area of a square is 2,304 sq. cm. Find its side by the division method.",
+     "hint": "The first group is 23. The next divisor starts with 8.",
+     "check": "48*48 == 2304",
+     "opts": [
+      [
+       "49 cm",
+       "NUM-ROOT8-DV-BIG"
+      ],
+      [
+       "47 cm",
+       "NUM-ROOT8-DV-BIG"
+      ],
+      [
+       "58 cm",
+       "NUM-ROOT8-DV-BIG"
+      ],
+      [
+       "48 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the least number that must be subtracted from 1,000 to get a perfect square?",
+     "hint": "Divide as for a square root, and look at the remainder.",
+     "check": "1000 - 31*31 == 39 and 32*32 > 1000",
+     "opts": [
+      [
+       "39",
+       null
+      ],
+      [
+       "961",
+       "NUM-ROOT8-DV-REM"
+      ],
+      [
+       "31",
+       "NUM-ROOT8-DV-REM"
+      ],
+      [
+       "100",
+       "NUM-ROOT8-DV-BIG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the least number that must be added to 500 to get a perfect square?",
+     "hint": "22^2 = 484 is less than 500. What is the next square?",
+     "check": "23*23 - 500 == 29 and 22*22 < 500",
+     "opts": [
+      [
+       "16",
+       "NUM-ROOT8-DV-REM"
+      ],
+      [
+       "529",
+       "NUM-ROOT8-DV-REM"
+      ],
+      [
+       "29",
+       null
+      ],
+      [
+       "23",
+       "NUM-ROOT8-DV-REM"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "While finding √784, the dividend is 384 and the divisor is 4_. The same digit goes in the blank and in the quotient. Which digit is right, and why?",
+     "hint": "The product must not be more than 384.",
+     "opts": [
+      [
+       "8, as 48 × 8 = 384",
+       null
+      ],
+      [
+       "9, as 49 × 9 = 441",
+       "NUM-ROOT8-DV-BIG"
+      ],
+      [
+       "7, as 47 × 7 = 329",
+       "NUM-ROOT8-DV-BIG"
+      ],
+      [
+       "4, as the double of 2 is 4",
+       "NUM-ROOT8-DV-DBL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A gardener has 1,300 plants. She plants them in a square, with as many rows as plants in each row, and 4 plants are left over. How many plants are in each row?",
+     "hint": "Take away the 4 plants first.",
+     "check": "36*36 == 1300 - 4",
+     "opts": [
+      [
+       "1,296",
+       "NUM-ROOT8-DV-REM"
+      ],
+      [
+       "35",
+       "NUM-ROOT8-DV-BIG"
+      ],
+      [
+       "36",
+       null
+      ],
+      [
+       "39",
+       "NUM-ROOT8-DV-DBL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "What is the greatest five-digit number that is a perfect square?",
+     "hint": "Divide 99,999 as for a square root, and use the remainder.",
+     "check": "316*316 == 99856 and 317*317 > 99999",
+     "opts": [
+      [
+       "99,856",
+       null
+      ],
+      [
+       "143",
+       "NUM-ROOT8-DV-REM"
+      ],
+      [
+       "316",
+       "NUM-ROOT8-DV-REM"
+      ],
+      [
+       "1,00,489",
+       "NUM-ROOT8-DV-BIG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "To find √14641 by division, Ravi makes the groups 14, 64 and 1, and writes 3 as the first digit. What is his mistake?",
+     "hint": "From which end do we start to pair the digits?",
+     "check": "121*121 == 14641 and 14641 // 10000 == 1",
+     "opts": [
+      [
+       "The first digit should be 6, the double of 3",
+       "NUM-ROOT8-DV-DBL"
+      ],
+      [
+       "The groups should be 1, 46 and 41",
+       null
+      ],
+      [
+       "He should use the groups 1, 4, 6, 4 and 1",
+       "NUM-ROOT8-DV-PAIR"
+      ],
+      [
+       "The first digit should be 4, as 16 is near 14",
+       "NUM-ROOT8-DV-BIG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "In finding √2000 by division, the quotient is 44 and the remainder is 64. Sana says, \"Subtract 64 from 2000 to get a perfect square.\" Tina says, \"Add 64 to 2000 to get a perfect square.\" Who is right?",
+     "hint": "What is 44^2? What is 45^2?",
+     "check": "2000 - 64 == 44**2 and 45**2 == 2025 and 2000 + 64 != 45**2",
+     "opts": [
+      [
+       "Both, as the remainder can be added or taken away",
+       "NUM-ROOT8-DV-REM"
+      ],
+      [
+       "Neither, as a remainder of 64 means that 44 is too small",
+       "NUM-ROOT8-DV-BIG"
+      ],
+      [
+       "Only Tina, as 2000 + 64 is 45^2",
+       "NUM-ROOT8-DV-REM"
+      ],
+      [
+       "Only Sana, as 2000 − 64 is 44^2",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "6.8",
+   "seq": 8,
+   "facts_from": "pp. 139-141",
+   "name": "Square roots of decimals",
+   "mistakes": [
+    {
+     "code": "NUM-ROOT8-DC-POINT",
+     "short": "CE",
+     "text": "Puts the decimal point in the wrong place in the root, for example keeps as many decimal places as the number has, or leaves the point out"
+    },
+    {
+     "code": "NUM-ROOT8-DC-PAIR",
+     "short": "CON",
+     "text": "Does not take the decimal digits in pairs starting from the point: groups them singly or from the wrong place, or thinks √0.9 is 0.3"
+    },
+    {
+     "code": "NUM-ROOT8-DC-HALF",
+     "short": "CON",
+     "text": "Takes half of the decimal number instead of its square root"
+    },
+    {
+     "code": "NUM-ROOT8-DC-DBL",
+     "short": "STEP",
+     "text": "Forgets to double the quotient for the next divisor in the division method"
+    },
+    {
+     "code": "NUM-ROOT8-DC-SIZE",
+     "short": "CON",
+     "text": "Thinks a square root is always smaller than the number, even for a number between 0 and 1"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the square root: √0.49 = ?",
+     "hint": "7 × 7 = 49. Now think about the point.",
+     "check": "isclose(0.7*0.7, 0.49)",
+     "opts": [
+      [
+       "0.07",
+       "NUM-ROOT8-DC-POINT"
+      ],
+      [
+       "0.7",
+       null
+      ],
+      [
+       "0.245",
+       "NUM-ROOT8-DC-HALF"
+      ],
+      [
+       "7",
+       "NUM-ROOT8-DC-POINT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the square root: √2.56 = ?",
+     "hint": "16 × 16 = 256.",
+     "check": "isclose(1.6*1.6, 2.56)",
+     "opts": [
+      [
+       "0.16",
+       "NUM-ROOT8-DC-POINT"
+      ],
+      [
+       "1.6",
+       null
+      ],
+      [
+       "1.28",
+       "NUM-ROOT8-DC-HALF"
+      ],
+      [
+       "16",
+       "NUM-ROOT8-DC-POINT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "How are the digits of 17.64 grouped to find its square root by division?",
+     "hint": "Start from the decimal point and go both ways.",
+     "opts": [
+      [
+       "1, 76 and 4",
+       "NUM-ROOT8-DC-PAIR"
+      ],
+      [
+       "17, 6 and 4",
+       "NUM-ROOT8-DC-PAIR"
+      ],
+      [
+       "17 and 64",
+       null
+      ],
+      [
+       "1, 7, 6 and 4",
+       "NUM-ROOT8-DC-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find √12.25 by the division method.",
+     "hint": "The first digit is 3. The next divisor starts with 6.",
+     "check": "isclose(3.5*3.5, 12.25)",
+     "opts": [
+      [
+       "3.8",
+       "NUM-ROOT8-DC-DBL"
+      ],
+      [
+       "6.125",
+       "NUM-ROOT8-DC-HALF"
+      ],
+      [
+       "3.5",
+       null
+      ],
+      [
+       "0.35",
+       "NUM-ROOT8-DC-POINT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In finding √42.25 by division, when do we put the decimal point in the quotient?",
+     "hint": "The digits 25 come after the point.",
+     "opts": [
+      [
+       "Before we use the pair 42",
+       "NUM-ROOT8-DC-POINT"
+      ],
+      [
+       "Before we use the pair 25",
+       null
+      ],
+      [
+       "Never, as the root of a decimal is a whole number",
+       "NUM-ROOT8-DC-POINT"
+      ],
+      [
+       "After we use the pair 25",
+       "NUM-ROOT8-DC-POINT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A square cloth has an area of 18.49 sq. m. How long is its side?",
+     "hint": "Look for a number a little more than 4.",
+     "check": "isclose(4.3*4.3, 18.49)",
+     "opts": [
+      [
+       "0.43 m",
+       "NUM-ROOT8-DC-POINT"
+      ],
+      [
+       "4.5 m",
+       "NUM-ROOT8-DC-DBL"
+      ],
+      [
+       "9.245 m",
+       "NUM-ROOT8-DC-HALF"
+      ],
+      [
+       "4.3 m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is √0.0081?",
+     "hint": "Pair the digits after the point: 00 and 81.",
+     "check": "isclose(0.09*0.09, 0.0081)",
+     "opts": [
+      [
+       "0.9",
+       "NUM-ROOT8-DC-POINT"
+      ],
+      [
+       "0.09",
+       null
+      ],
+      [
+       "0.0009",
+       "NUM-ROOT8-DC-POINT"
+      ],
+      [
+       "0.00405",
+       "NUM-ROOT8-DC-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which of these is equal to 0.3?",
+     "hint": "Multiply 0.3 by itself.",
+     "check": "isclose(0.3*0.3, 0.09)",
+     "opts": [
+      [
+       "√0.6",
+       "NUM-ROOT8-DC-HALF"
+      ],
+      [
+       "√0.09",
+       null
+      ],
+      [
+       "√0.9",
+       "NUM-ROOT8-DC-PAIR"
+      ],
+      [
+       "√0.009",
+       "NUM-ROOT8-DC-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Which is true about 0.64 and √0.64?",
+     "hint": "Find √0.64 first.",
+     "opts": [
+      [
+       "√0.64 is 0.32, which is less than 0.64",
+       "NUM-ROOT8-DC-HALF"
+      ],
+      [
+       "√0.64 must be less than 0.64, as a root is always smaller",
+       "NUM-ROOT8-DC-SIZE"
+      ],
+      [
+       "√0.64 is 0.8, which is more than 0.64",
+       null
+      ],
+      [
+       "√0.64 is 0.08, which is less than 0.64",
+       "NUM-ROOT8-DC-POINT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "83^2 = 6889. What is √68.89 + √0.6889?",
+     "hint": "Place the point in each root separately.",
+     "check": "isclose(8.3*8.3, 68.89) and isclose(0.83*0.83, 0.6889) and isclose(8.3 + 0.83, 9.13)",
+     "opts": [
+      [
+       "9.13",
+       null
+      ],
+      [
+       "0.913",
+       "NUM-ROOT8-DC-POINT"
+      ],
+      [
+       "16.6",
+       "NUM-ROOT8-DC-POINT"
+      ],
+      [
+       "34.78945",
+       "NUM-ROOT8-DC-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "√1.44 = 1.2. Ravi says, \"So √14.4 = 12.\" What is the best reply?",
+     "hint": "What is 12 × 12?",
+     "check": "isclose(1.2*1.2, 1.44) and 12*12 == 144 and 3.7*3.7 < 14.4 < 3.8*3.8",
+     "opts": [
+      [
+       "He is wrong, as √14.4 is 7.2",
+       "NUM-ROOT8-DC-HALF"
+      ],
+      [
+       "He is wrong, as √14.4 is between 3 and 4",
+       null
+      ],
+      [
+       "He is right, as the point moves one place in both",
+       "NUM-ROOT8-DC-POINT"
+      ],
+      [
+       "He is wrong, as √14.4 is 1.2 too",
+       "NUM-ROOT8-DC-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A square garden has an area of 30.25 sq. m. How long is the fence around it?",
+     "hint": "Find the side, and then the perimeter.",
+     "check": "isclose(5.5*5.5, 30.25) and 4*5.5 == 22",
+     "opts": [
+      [
+       "2.2 m",
+       "NUM-ROOT8-DC-POINT"
+      ],
+      [
+       "60.5 m",
+       "NUM-ROOT8-DC-HALF"
+      ],
+      [
+       "22 m",
+       null
+      ],
+      [
+       "23.2 m",
+       "NUM-ROOT8-DC-DBL"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

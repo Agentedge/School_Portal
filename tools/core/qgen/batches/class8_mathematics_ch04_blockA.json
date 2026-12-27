@@ -1,0 +1,1337 @@
+{
+ "class": 8,
+ "subject": "Mathematics",
+ "chapter_no": 4,
+ "chapter_name": "Exponents and Powers",
+ "source": "SCERT Telangana, Mathematics Class VIII, English medium, 2025-26 edition, Chapter 4 Exponents and Powers, pp. 84-98 (sections 4.0 to 4.4, Examples 1 to 11, Exercises 4.1 and 4.2 and the summary)",
+ "block": "A - negative exponents, laws of exponents, standard form and comparing numbers",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "4.1",
+   "seq": 1,
+   "facts_from": "pp. 85-87",
+   "name": "Powers with negative exponents",
+   "mistakes": [
+    {
+     "code": "NUM-POW8-NEG-MINUS",
+     "short": "CON",
+     "text": "Thinks the minus sign of the exponent makes the value negative (or changes its sign): 5^-2 = -25 instead of 1/25"
+    },
+    {
+     "code": "NUM-POW8-NEG-TIMES",
+     "short": "CON",
+     "text": "Multiplies the base by the exponent: 5^-2 = 5 × (-2) = -10 instead of 1/(5 × 5)"
+    },
+    {
+     "code": "NUM-POW8-NEG-FLIP",
+     "short": "CON",
+     "text": "Ignores the minus sign of the exponent, so 5^-2 is taken as 5^2 = 25, instead of taking the reciprocal"
+    },
+    {
+     "code": "NUM-POW8-NEG-ZERO",
+     "short": "CON",
+     "text": "Takes a number to the power 0 as 0, as the number itself or as having no value, instead of 1"
+    },
+    {
+     "code": "NUM-POW8-NEG-PLACE",
+     "short": "CE",
+     "text": "Is out by one or more steps in the pattern of powers of 10, for example takes 1/10 as 10^0 or 10^-2 instead of 10^-1"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the value of 5^-2?",
+     "hint": "Write it as 1 over a power of 5.",
+     "check": "isclose(5**-2, 1/25)",
+     "opts": [
+      [
+       "-25",
+       "NUM-POW8-NEG-MINUS"
+      ],
+      [
+       "-10",
+       "NUM-POW8-NEG-TIMES"
+      ],
+      [
+       "25",
+       "NUM-POW8-NEG-FLIP"
+      ],
+      [
+       "1/25",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The powers of 10 go down like this: 10^2 = 100, 10^1 = 10, 10^0 = 1. What is 10^-2?",
+     "hint": "Each step divides by 10.",
+     "opts": [
+      [
+       "-100",
+       "NUM-POW8-NEG-MINUS"
+      ],
+      [
+       "-20",
+       "NUM-POW8-NEG-TIMES"
+      ],
+      [
+       "1/100",
+       null
+      ],
+      [
+       "1/1000",
+       "NUM-POW8-NEG-PLACE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is the multiplicative inverse of 3^-5?",
+     "hint": "The product of a number and its inverse is 1.",
+     "opts": [
+      [
+       "1/3^5",
+       "NUM-POW8-NEG-FLIP"
+      ],
+      [
+       "-3^5",
+       "NUM-POW8-NEG-MINUS"
+      ],
+      [
+       "3^5",
+       null
+      ],
+      [
+       "-15",
+       "NUM-POW8-NEG-TIMES"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the value of 8^0?",
+     "hint": "Follow the pattern 8^2, 8^1, 8^0, dividing by 8 each time.",
+     "opts": [
+      [
+       "8",
+       "NUM-POW8-NEG-ZERO"
+      ],
+      [
+       "1",
+       null
+      ],
+      [
+       "0",
+       "NUM-POW8-NEG-ZERO"
+      ],
+      [
+       "It has no value",
+       "NUM-POW8-NEG-ZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In the expanded form of 326.57, by which power of 10 is the digit 5 multiplied?",
+     "hint": "The 5 is in the tenths place.",
+     "opts": [
+      [
+       "10^0",
+       "NUM-POW8-NEG-PLACE"
+      ],
+      [
+       "10^-1",
+       null
+      ],
+      [
+       "10^-2",
+       "NUM-POW8-NEG-PLACE"
+      ],
+      [
+       "10^1",
+       "NUM-POW8-NEG-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the value of 1/2^-5?",
+     "hint": "Find 2^-5 first, and then divide 1 by it.",
+     "check": "isclose(1/2**-5, 32)",
+     "opts": [
+      [
+       "32",
+       null
+      ],
+      [
+       "-1/32",
+       "NUM-POW8-NEG-MINUS"
+      ],
+      [
+       "-1/10",
+       "NUM-POW8-NEG-TIMES"
+      ],
+      [
+       "1/32",
+       "NUM-POW8-NEG-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which number is (7 × 10^2) + (4 × 10^0) + (6 × 10^-1) + (4 × 10^-3)?",
+     "hint": "Which places have no digit?",
+     "check": "isclose(7*100 + 4*1 + 6*0.1 + 4*0.001, 704.604)",
+     "opts": [
+      [
+       "704.64",
+       "NUM-POW8-NEG-PLACE"
+      ],
+      [
+       "704.604",
+       null
+      ],
+      [
+       "700.604",
+       "NUM-POW8-NEG-ZERO"
+      ],
+      [
+       "4764",
+       "NUM-POW8-NEG-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which is greater, 2^-3 or 2^-2, and why?",
+     "hint": "Write both as fractions.",
+     "check": "2**-2 > 2**-3 and 2**-2 == 1/4 and 2**-3 == 1/8",
+     "opts": [
+      [
+       "2^-2, because 1/4 is more than 1/8",
+       null
+      ],
+      [
+       "2^-2, because -4 is more than -8",
+       "NUM-POW8-NEG-MINUS"
+      ],
+      [
+       "2^-2, because -4 is more than -6",
+       "NUM-POW8-NEG-TIMES"
+      ],
+      [
+       "2^-3, because 8 is more than 4",
+       "NUM-POW8-NEG-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the value of (-2)^-3?",
+     "hint": "First find (-2) × (-2) × (-2).",
+     "check": "(-2)**-3 == -1/8",
+     "opts": [
+      [
+       "8",
+       "NUM-POW8-NEG-MINUS"
+      ],
+      [
+       "-1/8",
+       null
+      ],
+      [
+       "6",
+       "NUM-POW8-NEG-TIMES"
+      ],
+      [
+       "-8",
+       "NUM-POW8-NEG-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "What is the value of 5^0 + 3^-2?",
+     "hint": "Find each part first, and then add.",
+     "check": "isclose(5**0 + 3**-2, 10/9)",
+     "opts": [
+      [
+       "1/9",
+       "NUM-POW8-NEG-ZERO"
+      ],
+      [
+       "-8",
+       "NUM-POW8-NEG-MINUS"
+      ],
+      [
+       "10/9",
+       null
+      ],
+      [
+       "10",
+       "NUM-POW8-NEG-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For which value of x is 2^x = 1/16?",
+     "hint": "16 is 2 multiplied by itself four times.",
+     "check": "[x for x in range(-10, 11) if 2.0**x == 1/16] == [-4]",
+     "opts": [
+      [
+       "1/32",
+       "NUM-POW8-NEG-TIMES"
+      ],
+      [
+       "-4",
+       null
+      ],
+      [
+       "4",
+       "NUM-POW8-NEG-FLIP"
+      ],
+      [
+       "No value, as a negative exponent gives a negative number",
+       "NUM-POW8-NEG-MINUS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi says, \"4^-2 × 4^2 = 4^0, so the answer is 0.\" What is the best reply?",
+     "hint": "Write 4^-2 as a fraction and multiply.",
+     "check": "4**-2 * 4**2 == 1",
+     "opts": [
+      [
+       "He is wrong, as 16 × 16 is 256",
+       "NUM-POW8-NEG-FLIP"
+      ],
+      [
+       "He is wrong, as -16 × 16 is -256",
+       "NUM-POW8-NEG-MINUS"
+      ],
+      [
+       "He is wrong, as 4^0 is 1",
+       null
+      ],
+      [
+       "He is right, as 4^0 is 0",
+       "NUM-POW8-NEG-ZERO"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.2",
+   "seq": 2,
+   "facts_from": "pp. 87-95, 98",
+   "name": "Laws of exponents",
+   "mistakes": [
+    {
+     "code": "NUM-POW8-LAW-MUL",
+     "short": "CON",
+     "text": "Multiplies the exponents when two powers are multiplied: a^m × a^n = a^(mn), instead of adding them (or keeping the common one when only the bases differ)"
+    },
+    {
+     "code": "NUM-POW8-LAW-POW",
+     "short": "CON",
+     "text": "Adds the exponents of a power of a power, or raises one exponent to the other: (a^m)^n = a^(m+n), instead of multiplying them"
+    },
+    {
+     "code": "NUM-POW8-LAW-DIV",
+     "short": "CON",
+     "text": "Divides the exponents when powers of the same base are divided, or subtracts them in the wrong order, instead of taking the upper exponent minus the lower one"
+    },
+    {
+     "code": "NUM-POW8-LAW-BASE",
+     "short": "CON",
+     "text": "Works on the bases wrongly: multiplies, divides or adds equal bases, adds different bases, or changes the base without changing the exponent"
+    },
+    {
+     "code": "NUM-POW8-LAW-SIGN",
+     "short": "CE",
+     "text": "Goes wrong with the sign of an exponent: loses a minus sign, adds the exponents in a division, or forgets to change the sign when a fraction is turned over"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Write 3^4 × 3^-6 as a single power.",
+     "hint": "The base stays the same.",
+     "check": "isclose(3**4 * 3**-6, 3**-2)",
+     "opts": [
+      [
+       "3^-2",
+       null
+      ],
+      [
+       "3^-24",
+       "NUM-POW8-LAW-MUL"
+      ],
+      [
+       "9^-2",
+       "NUM-POW8-LAW-BASE"
+      ],
+      [
+       "3^10",
+       "NUM-POW8-LAW-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Write 4^8 ÷ 4^2 as a single power.",
+     "hint": "How many 4s are left after cancelling?",
+     "check": "4**8 // 4**2 == 4**6",
+     "opts": [
+      [
+       "4^4",
+       "NUM-POW8-LAW-DIV"
+      ],
+      [
+       "1^6",
+       "NUM-POW8-LAW-BASE"
+      ],
+      [
+       "4^10",
+       "NUM-POW8-LAW-SIGN"
+      ],
+      [
+       "4^6",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Write (2^3)^4 as a single power of 2.",
+     "hint": "2^3 is multiplied by itself four times.",
+     "check": "(2**3)**4 == 2**12",
+     "opts": [
+      [
+       "2^7",
+       "NUM-POW8-LAW-POW"
+      ],
+      [
+       "2^81",
+       "NUM-POW8-LAW-POW"
+      ],
+      [
+       "2^12",
+       null
+      ],
+      [
+       "2^64",
+       "NUM-POW8-LAW-POW"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Write 2^5 × 3^5 as a single power.",
+     "hint": "Pair each 2 with a 3.",
+     "check": "2**5 * 3**5 == 6**5",
+     "opts": [
+      [
+       "5^5",
+       "NUM-POW8-LAW-BASE"
+      ],
+      [
+       "6^25",
+       "NUM-POW8-LAW-MUL"
+      ],
+      [
+       "6^5",
+       null
+      ],
+      [
+       "5^10",
+       "NUM-POW8-LAW-BASE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which law of exponents is right for all bases that are not 0?",
+     "hint": "Test each one with small numbers.",
+     "opts": [
+      [
+       "(a^m)^n = a^(mn)",
+       null
+      ],
+      [
+       "a^m ÷ a^n = a^(m ÷ n)",
+       "NUM-POW8-LAW-DIV"
+      ],
+      [
+       "a^m × b^m = (a + b)^m",
+       "NUM-POW8-LAW-BASE"
+      ],
+      [
+       "a^m × a^n = a^(mn)",
+       "NUM-POW8-LAW-MUL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Write 7^-4 ÷ 7^-6 as a single power.",
+     "hint": "Be careful with the two minus signs.",
+     "check": "isclose(7**-4 / 7**-6, 7**2)",
+     "opts": [
+      [
+       "7^2",
+       null
+      ],
+      [
+       "7^-10",
+       "NUM-POW8-LAW-SIGN"
+      ],
+      [
+       "7^-2",
+       "NUM-POW8-LAW-DIV"
+      ],
+      [
+       "1^2",
+       "NUM-POW8-LAW-BASE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Simplify (3^5 ÷ 3^3)^5 × 3^-6.",
+     "hint": "Work out the bracket first.",
+     "check": "isclose((3**5 // 3**3)**5 * 3**-6, 3**4)",
+     "opts": [
+      [
+       "3^4",
+       null
+      ],
+      [
+       "3^1",
+       "NUM-POW8-LAW-POW"
+      ],
+      [
+       "3^16",
+       "NUM-POW8-LAW-SIGN"
+      ],
+      [
+       "3^-60",
+       "NUM-POW8-LAW-MUL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Write 27^-4 as a power with base 3.",
+     "hint": "27 is 3 × 3 × 3.",
+     "check": "isclose(27**-4, 3**-12)",
+     "opts": [
+      [
+       "3^-1",
+       "NUM-POW8-LAW-POW"
+      ],
+      [
+       "3^12",
+       "NUM-POW8-LAW-SIGN"
+      ],
+      [
+       "3^-4",
+       "NUM-POW8-LAW-BASE"
+      ],
+      [
+       "3^-12",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find x if 2^x × 2^-3 = 2^6.",
+     "hint": "The exponents on both sides must be equal.",
+     "check": "[x for x in range(-20, 21) if 2.0**x * 2.0**-3 == 2.0**6] == [9]",
+     "opts": [
+      [
+       "9",
+       null
+      ],
+      [
+       "-2",
+       "NUM-POW8-LAW-MUL"
+      ],
+      [
+       "3",
+       "NUM-POW8-LAW-SIGN"
+      ],
+      [
+       "6",
+       "NUM-POW8-LAW-BASE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Write 4^5 × 16^-2 as a single power of 4.",
+     "hint": "Write 16 as a power of 4.",
+     "check": "isclose(4**5 * 16**-2, 4**1)",
+     "opts": [
+      [
+       "4^5",
+       "NUM-POW8-LAW-POW"
+      ],
+      [
+       "4^9",
+       "NUM-POW8-LAW-SIGN"
+      ],
+      [
+       "4^3",
+       "NUM-POW8-LAW-BASE"
+      ],
+      [
+       "4^1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Rakesh writes (x^2)^3 = x^8, because 2^3 = 8. What is the best comment?",
+     "hint": "Write (x^2)^3 as a product of three x^2.",
+     "check": "[(x**2)**3 == x**6 for x in range(2, 6)] == [True]*4 and (2**2)**3 != 2**8 and (2**2)**3 != 2**5",
+     "opts": [
+      [
+       "It is wrong, as the answer is (3x)^2",
+       "NUM-POW8-LAW-BASE"
+      ],
+      [
+       "It is right, as 2^3 is 8",
+       "NUM-POW8-LAW-POW"
+      ],
+      [
+       "It is wrong, as the answer is x^6",
+       null
+      ],
+      [
+       "It is wrong, as the answer is x^5",
+       "NUM-POW8-LAW-POW"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "If x = (3/2)^2 × (2/3)^-4, which of these is equal to x?",
+     "hint": "Change (2/3)^-4 to a power of 3/2.",
+     "check": "isclose((3/2)**2 * (2/3)**-4, (3/2)**6)",
+     "opts": [
+      [
+       "1^-2",
+       "NUM-POW8-LAW-BASE"
+      ],
+      [
+       "(3/2)^-2",
+       "NUM-POW8-LAW-SIGN"
+      ],
+      [
+       "(3/2)^8",
+       "NUM-POW8-LAW-MUL"
+      ],
+      [
+       "(3/2)^6",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.3",
+   "seq": 3,
+   "facts_from": "pp. 84, 95-98",
+   "name": "Standard form of very large and very small numbers",
+   "mistakes": [
+    {
+     "code": "NUM-POW8-STD-DIR",
+     "short": "CON",
+     "text": "Gives the power of 10 the wrong sign: a positive exponent to a number smaller than 1, or a negative one to a large number"
+    },
+    {
+     "code": "NUM-POW8-STD-ZEROS",
+     "short": "CON",
+     "text": "Counts the wrong thing: takes the exponent as the number of zeros, or as all the digits after the first or after the point, instead of the places the decimal point moves"
+    },
+    {
+     "code": "NUM-POW8-STD-FIRST",
+     "short": "CON",
+     "text": "Lets the first number be 10 or more, or less than 1, instead of from 1 up to 10"
+    },
+    {
+     "code": "NUM-POW8-STD-SHIFT",
+     "short": "CE",
+     "text": "Changes the exponent the wrong way when the decimal point of the first number is moved: 32.5 × 10^-4 becomes 3.25 × 10^-5 instead of 3.25 × 10^-3"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A wire in a computer chip is 0.000003 m thick. Write this in standard form.",
+     "hint": "How many places does the decimal point move?",
+     "check": "isclose(3*10**-6, 0.000003)",
+     "opts": [
+      [
+       "3 × 10^-6 m",
+       null
+      ],
+      [
+       "3 × 10^6 m",
+       "NUM-POW8-STD-DIR"
+      ],
+      [
+       "3 × 10^-5 m",
+       "NUM-POW8-STD-ZEROS"
+      ],
+      [
+       "30 × 10^-7 m",
+       "NUM-POW8-STD-FIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Write 48300000 in standard form.",
+     "hint": "The decimal point must come just after the 4.",
+     "check": "483*10**5 == 48300000 and isclose(4.83*10**7, 48300000)",
+     "opts": [
+      [
+       "4.83 × 10^7",
+       null
+      ],
+      [
+       "4.83 × 10^5",
+       "NUM-POW8-STD-ZEROS"
+      ],
+      [
+       "48.3 × 10^6",
+       "NUM-POW8-STD-FIRST"
+      ],
+      [
+       "4.83 × 10^-7",
+       "NUM-POW8-STD-DIR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Write 4.37 × 10^5 in the usual form.",
+     "hint": "Multiply 4.37 by 100000.",
+     "check": "isclose(4.37*10**5, 437000)",
+     "opts": [
+      [
+       "437000",
+       null
+      ],
+      [
+       "43700000",
+       "NUM-POW8-STD-ZEROS"
+      ],
+      [
+       "4.3700000",
+       "NUM-POW8-STD-ZEROS"
+      ],
+      [
+       "0.0000437",
+       "NUM-POW8-STD-DIR"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "A number in standard form is a first number multiplied by a power of 10. What must the first number be?",
+     "hint": "Look at 5.97 × 10^24 and 1.4 × 10^9.",
+     "opts": [
+      [
+       "Any whole number without a decimal point",
+       "NUM-POW8-STD-FIRST"
+      ],
+      [
+       "10 or more, but less than 100",
+       "NUM-POW8-STD-FIRST"
+      ],
+      [
+       "More than 0, but less than 1",
+       "NUM-POW8-STD-FIRST"
+      ],
+      [
+       "1 or more, but less than 10",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Write 3.02 × 10^-6 in the usual form.",
+     "hint": "Divide 3.02 by 1000000.",
+     "check": "isclose(3.02/10**6, 0.00000302)",
+     "opts": [
+      [
+       "0.000000302",
+       "NUM-POW8-STD-ZEROS"
+      ],
+      [
+       "0.000302",
+       "NUM-POW8-STD-ZEROS"
+      ],
+      [
+       "0.00000302",
+       null
+      ],
+      [
+       "3020000",
+       "NUM-POW8-STD-DIR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A plant cell is 0.00001275 m long. Write this in standard form.",
+     "hint": "The decimal point must move to just after the 1.",
+     "check": "isclose(1.275*10**-5, 0.00001275)",
+     "opts": [
+      [
+       "1.275 × 10^-4 m",
+       "NUM-POW8-STD-ZEROS"
+      ],
+      [
+       "1.275 × 10^-8 m",
+       "NUM-POW8-STD-ZEROS"
+      ],
+      [
+       "1.275 × 10^5 m",
+       "NUM-POW8-STD-DIR"
+      ],
+      [
+       "1.275 × 10^-5 m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Write 32.5 × 10^-4 in standard form.",
+     "hint": "If the first number becomes smaller, the power must become bigger.",
+     "check": "isclose(32.5*10**-4, 3.25*10**-3)",
+     "opts": [
+      [
+       "3.25 × 10^-5",
+       "NUM-POW8-STD-SHIFT"
+      ],
+      [
+       "0.325 × 10^-2",
+       "NUM-POW8-STD-FIRST"
+      ],
+      [
+       "3.25 × 10^3",
+       "NUM-POW8-STD-DIR"
+      ],
+      [
+       "3.25 × 10^-3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A sheet of paper is 0.0016 cm thick. What is this in metres, in standard form?",
+     "hint": "1 cm is 10^-2 m.",
+     "check": "isclose(0.0016/100, 1.6*10**-5)",
+     "opts": [
+      [
+       "16 × 10^-6 m",
+       "NUM-POW8-STD-FIRST"
+      ],
+      [
+       "1.6 × 10^-4 m",
+       "NUM-POW8-STD-ZEROS"
+      ],
+      [
+       "1.6 × 10^5 m",
+       "NUM-POW8-STD-DIR"
+      ],
+      [
+       "1.6 × 10^-5 m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The average radius of the Sun is 695000 km. Ravi writes 69.5 × 10^4 km and Rani writes 6.95 × 10^5 km. Which statement is right?",
+     "hint": "Work out both numbers, and then look at the first number.",
+     "check": "isclose(69.5*10**4, 695000) and isclose(6.95*10**5, 695000) and 1 <= 6.95 < 10 and not 69.5 < 10",
+     "opts": [
+      [
+       "Both are equal to 695000, and both are in standard form",
+       "NUM-POW8-STD-FIRST"
+      ],
+      [
+       "Both are equal to 695000, but only Rani's is in standard form",
+       null
+      ],
+      [
+       "Only Ravi's is equal to 695000, and Rani should write 6.95 × 10^3",
+       "NUM-POW8-STD-SHIFT"
+      ],
+      [
+       "Both are wrong, as 695000 has three zeros and needs 10^3",
+       "NUM-POW8-STD-ZEROS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A pack has 5 books, each 20 mm thick, and 5 sheets of paper, each 0.016 mm thick. What is the total thickness in standard form?",
+     "hint": "Find the total in mm first.",
+     "check": "isclose(5*20 + 5*0.016, 1.0008*10**2)",
+     "opts": [
+      [
+       "10.008 × 10^1 mm",
+       "NUM-POW8-STD-FIRST"
+      ],
+      [
+       "1.0008 × 10^4 mm",
+       "NUM-POW8-STD-ZEROS"
+      ],
+      [
+       "1.0008 × 10^2 mm",
+       null
+      ],
+      [
+       "1.0008 × 10^-2 mm",
+       "NUM-POW8-STD-DIR"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Write 0.000437 × 10^4 in standard form.",
+     "hint": "Write 0.000437 in standard form first.",
+     "check": "isclose(0.000437*10**4, 4.37) and isclose(4.37*10**-4*10**4, 4.37)",
+     "opts": [
+      [
+       "4.37 × 10^8",
+       "NUM-POW8-STD-DIR"
+      ],
+      [
+       "4.37 × 10^1",
+       "NUM-POW8-STD-ZEROS"
+      ],
+      [
+       "4.37 × 10^0",
+       null
+      ],
+      [
+       "43.7 × 10^-1",
+       "NUM-POW8-STD-FIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Meena writes 0.0000529 = 5.29 × 10^-7, because there are 7 digits after the decimal point. What is the best comment?",
+     "hint": "Where does the decimal point stop?",
+     "check": "isclose(5.29*10**-5, 0.0000529) and not isclose(5.29*10**-7, 0.0000529)",
+     "opts": [
+      [
+       "She is wrong, as the point moves to the right, so it is 10^5",
+       "NUM-POW8-STD-DIR"
+      ],
+      [
+       "She is right, as all the digits after the point are counted",
+       "NUM-POW8-STD-ZEROS"
+      ],
+      [
+       "She is wrong, as the point moves 5 places, so it is 10^-5",
+       null
+      ],
+      [
+       "She is wrong, as 4 zeros come after the point, so it is 10^-4",
+       "NUM-POW8-STD-ZEROS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "4.4",
+   "seq": 4,
+   "facts_from": "pp. 96-98",
+   "name": "Comparing very large and very small numbers",
+   "mistakes": [
+    {
+     "code": "NUM-POW8-CMP-FRONT",
+     "short": "CON",
+     "text": "Looks only at the first numbers and forgets the powers of 10"
+    },
+    {
+     "code": "NUM-POW8-CMP-ORDER",
+     "short": "CON",
+     "text": "Takes the powers in the wrong order: thinks 10^-7 is larger than 10^-5, or that a smaller exponent means a larger number"
+    },
+    {
+     "code": "NUM-POW8-CMP-TIMES",
+     "short": "CON",
+     "text": "Reads the exponent as a plain multiplier: takes 10^24 as only 2 more or 2 times 10^22, or 10^8 as 10 × 8, instead of 10^2 = 100 times"
+    },
+    {
+     "code": "NUM-POW8-CMP-ADDPOW",
+     "short": "CON",
+     "text": "Adds or subtracts wrongly in standard form: adds or multiplies the exponents too, or joins the first numbers although the powers of 10 are different"
+    },
+    {
+     "code": "NUM-POW8-CMP-DIV",
+     "short": "CON",
+     "text": "Adds the exponents when dividing to find \"how many times\", instead of subtracting them"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The mass of the Earth is 5.97 × 10^24 kg, and the mass of the Moon is 7.35 × 10^22 kg. Which is heavier?",
+     "hint": "Compare the powers of 10 first.",
+     "opts": [
+      [
+       "The Moon, as 7.35 is more than 5.97",
+       "NUM-POW8-CMP-FRONT"
+      ],
+      [
+       "The Moon, as a smaller exponent means a larger number",
+       "NUM-POW8-CMP-ORDER"
+      ],
+      [
+       "They are almost the same, as 24 is only 2 more than 22",
+       "NUM-POW8-CMP-TIMES"
+      ],
+      [
+       "The Earth, as 10^24 is 100 times 10^22",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A bacterium is 4 × 10^-7 m long, and a plant cell is 1.275 × 10^-5 m long. Which is longer?",
+     "hint": "Which is larger, 1/10^7 or 1/10^5?",
+     "opts": [
+      [
+       "They are almost the same, as the exponents differ only by 2",
+       "NUM-POW8-CMP-TIMES"
+      ],
+      [
+       "The plant cell, as 10^-5 is more than 10^-7",
+       null
+      ],
+      [
+       "The bacterium, as 10^-7 is more than 10^-5",
+       "NUM-POW8-CMP-ORDER"
+      ],
+      [
+       "The bacterium, as 4 is more than 1.275",
+       "NUM-POW8-CMP-FRONT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "You have to add 5 × 10^8 and 3 × 10^7. What should you do first?",
+     "hint": "You can add only like things.",
+     "opts": [
+      [
+       "Add 5 and 3, and keep 10^8",
+       "NUM-POW8-CMP-ADDPOW"
+      ],
+      [
+       "Add 5 and 3, and leave out the powers of 10",
+       "NUM-POW8-CMP-FRONT"
+      ],
+      [
+       "Add 5 and 3, and also add 8 and 7",
+       "NUM-POW8-CMP-ADDPOW"
+      ],
+      [
+       "Write both with the same power of 10",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is 5 × 10^4 + 3 × 10^4?",
+     "hint": "Think of 5 ten-thousands and 3 ten-thousands.",
+     "check": "5*10**4 + 3*10**4 == 8*10**4",
+     "opts": [
+      [
+       "8 × 10^4",
+       null
+      ],
+      [
+       "8 × 10^8",
+       "NUM-POW8-CMP-ADDPOW"
+      ],
+      [
+       "8 × 10^16",
+       "NUM-POW8-CMP-ADDPOW"
+      ],
+      [
+       "8",
+       "NUM-POW8-CMP-FRONT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "How many times 6 × 10^10 is 6 × 10^12?",
+     "hint": "Divide the larger number by the smaller one.",
+     "check": "(6*10**12) // (6*10**10) == 100",
+     "opts": [
+      [
+       "2 times",
+       "NUM-POW8-CMP-TIMES"
+      ],
+      [
+       "1 time, as both begin with 6",
+       "NUM-POW8-CMP-FRONT"
+      ],
+      [
+       "10^22 times",
+       "NUM-POW8-CMP-DIV"
+      ],
+      [
+       "100 times",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The mass of the Earth is 5.97 × 10^24 kg, and the mass of the Moon is 7.35 × 10^22 kg. What is their total mass?",
+     "hint": "Write 5.97 × 10^24 with the power 10^22 first.",
+     "check": "597*10**22 + 735*10**20 == 60435*10**20",
+     "opts": [
+      [
+       "13.32 × 10^24 kg",
+       "NUM-POW8-CMP-ADDPOW"
+      ],
+      [
+       "6.0435 × 10^24 kg",
+       null
+      ],
+      [
+       "13.32 × 10^46 kg",
+       "NUM-POW8-CMP-ADDPOW"
+      ],
+      [
+       "19.29 × 10^22 kg",
+       "NUM-POW8-CMP-TIMES"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The Sun is about 1.5 × 10^11 m from the Earth. Light travels 3 × 10^8 m in one second. About how many seconds does sunlight take to reach us?",
+     "hint": "Time is distance divided by speed.",
+     "check": "15*10**10 // (3*10**8) == 500",
+     "opts": [
+      [
+       "0.5 seconds",
+       "NUM-POW8-CMP-FRONT"
+      ],
+      [
+       "500 seconds",
+       null
+      ],
+      [
+       "1.5 seconds",
+       "NUM-POW8-CMP-TIMES"
+      ],
+      [
+       "5 × 10^18 seconds",
+       "NUM-POW8-CMP-DIV"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which list goes from the smallest to the largest?",
+     "hint": "Compare the powers first.",
+     "check": "5*10**-7 < 8*10**-6 < 2*10**-5",
+     "opts": [
+      [
+       "2 × 10^-5, 5 × 10^-7, 8 × 10^-6",
+       "NUM-POW8-CMP-FRONT"
+      ],
+      [
+       "5 × 10^-7, 8 × 10^-6, 2 × 10^-5",
+       null
+      ],
+      [
+       "2 × 10^-5, 8 × 10^-6, 5 × 10^-7",
+       "NUM-POW8-CMP-ORDER"
+      ],
+      [
+       "8 × 10^-6, 5 × 10^-7, 2 × 10^-5",
+       "NUM-POW8-CMP-TIMES"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Compare 4.5 × 10^6 and 45 × 10^5. Which statement is right?",
+     "hint": "Write both in the usual form.",
+     "check": "45*10**5 == 4500000 and isclose(4.5*10**6, 4500000)",
+     "opts": [
+      [
+       "45 × 10^5 is greater, as 45 × 50 is more than 4.5 × 60",
+       "NUM-POW8-CMP-TIMES"
+      ],
+      [
+       "45 × 10^5 is greater, as 45 is more than 4.5",
+       "NUM-POW8-CMP-FRONT"
+      ],
+      [
+       "They are equal",
+       null
+      ],
+      [
+       "45 × 10^5 is greater, as it has the smaller exponent",
+       "NUM-POW8-CMP-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A bacterium is 4 × 10^-7 m long. How many of them, placed end to end, make a line 2 × 10^-2 m long?",
+     "hint": "Divide the length of the line by the length of one.",
+     "check": "isclose((2*10**-2)/(4*10**-7), 50000)",
+     "opts": [
+      [
+       "5 × 10^4",
+       null
+      ],
+      [
+       "0.5",
+       "NUM-POW8-CMP-FRONT"
+      ],
+      [
+       "2.5",
+       "NUM-POW8-CMP-TIMES"
+      ],
+      [
+       "5 × 10^-10",
+       "NUM-POW8-CMP-DIV"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Imran says, \"10^9 is only 3 more than 10^6, so the two numbers are nearly the same.\" What is the best reply?",
+     "hint": "Divide 10^9 by 10^6.",
+     "check": "10**9 // 10**6 == 1000 and 10**9 - 10**6 != 3",
+     "opts": [
+      [
+       "He is wrong, as 10^9 is 3 times 10^6",
+       "NUM-POW8-CMP-TIMES"
+      ],
+      [
+       "He is wrong, as 10^9 is 1000 times 10^6",
+       null
+      ],
+      [
+       "He is wrong, as 10^9 is 10^15 times 10^6",
+       "NUM-POW8-CMP-DIV"
+      ],
+      [
+       "He is right, as 9 - 6 is only 3",
+       "NUM-POW8-CMP-TIMES"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A blood cell is 7 × 10^-6 m wide, and a sheet of paper is 1.6 × 10^-5 m thick. Which measurement is larger, and by how much?",
+     "hint": "Write both with the power 10^-6.",
+     "check": "isclose(1.6*10**-5 - 7*10**-6, 9*10**-6) and 1.6*10**-5 > 7*10**-6",
+     "opts": [
+      [
+       "The blood cell, by 5.4 m",
+       "NUM-POW8-CMP-FRONT"
+      ],
+      [
+       "The paper, by 9 × 10^-6 m",
+       null
+      ],
+      [
+       "The paper, by 5.4 × 10^-5 m",
+       "NUM-POW8-CMP-ADDPOW"
+      ],
+      [
+       "The blood cell, by 9 × 10^-6 m",
+       "NUM-POW8-CMP-ORDER"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
