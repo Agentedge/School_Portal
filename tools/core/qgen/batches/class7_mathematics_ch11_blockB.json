@@ -1,0 +1,1342 @@
+{
+ "class": 7,
+ "subject": "Mathematics",
+ "chapter_no": 11,
+ "chapter_name": "Powers and Exponents",
+ "source": "SCERT Telangana, Mathematics Class VII, English medium, 2025-26 edition, Chapter 11 Powers and Exponents, pp. 218-227 (sections 11.3.3 to 11.3.6, the \"Do This\" boxes, Exercises 11.2 and 11.3) and the summary on p. 227",
+ "block": "B - products, division, negative bases and standard form",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "11.6",
+   "seq": 6,
+   "facts_from": "pp. 218-219",
+   "name": "Exponent of a product",
+   "mistakes": [
+    {
+     "code": "NUM-POW7-PRD-ADDEXP",
+     "short": "CON",
+     "text": "Adds the exponents as well when the bases are multiplied: writes 3^5 × 4^5 as 12^10"
+    },
+    {
+     "code": "NUM-POW7-PRD-ADDBASE",
+     "short": "CON",
+     "text": "Adds the bases instead of multiplying them: writes 3^5 × 4^5 as 7^5"
+    },
+    {
+     "code": "NUM-POW7-PRD-ONEONLY",
+     "short": "CON",
+     "text": "Gives the exponent to only one of the two factors: writes (2 × 3)^4 as 2 × 3^4"
+    },
+    {
+     "code": "NUM-POW7-PRD-DIFFEXP",
+     "short": "CON",
+     "text": "Multiplies the bases even when the exponents are different: writes 2^3 × 5^2 as 10^5"
+    },
+    {
+     "code": "NUM-POW7-PRD-PLUS",
+     "short": "CON",
+     "text": "Mixes up a product and a sum: writes (2 × 3)^4 as 2^4 + 3^4, or (3 + 4)^2 as 3^2 + 4^2"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Write 3^5 × 4^5 as a single power.",
+     "hint": "The exponents are the same.",
+     "check": "3**5 * 4**5 == 12**5",
+     "opts": [
+      [
+       "12^10",
+       "NUM-POW7-PRD-ADDEXP"
+      ],
+      [
+       "7^5",
+       "NUM-POW7-PRD-ADDBASE"
+      ],
+      [
+       "12^5",
+       null
+      ],
+      [
+       "3 × 4^5",
+       "NUM-POW7-PRD-ONEONLY"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which is equal to (2 × 3)^4?",
+     "hint": "Each factor is used 4 times.",
+     "check": "(2*3)**4 == 2**4 * 3**4",
+     "opts": [
+      [
+       "2^4 × 3^4",
+       null
+      ],
+      [
+       "2 × 3^4",
+       "NUM-POW7-PRD-ONEONLY"
+      ],
+      [
+       "2^4 + 3^4",
+       "NUM-POW7-PRD-PLUS"
+      ],
+      [
+       "6^8",
+       "NUM-POW7-PRD-ADDEXP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Simplify p^7 × q^7.",
+     "hint": "Make pairs of p and q.",
+     "check": "all(p**7 * q**7 == (p*q)**7 for p in range(1, 5) for q in range(1, 5))",
+     "opts": [
+      [
+       "(pq)^7",
+       null
+      ],
+      [
+       "(pq)^14",
+       "NUM-POW7-PRD-ADDEXP"
+      ],
+      [
+       "p × q^7",
+       "NUM-POW7-PRD-ONEONLY"
+      ],
+      [
+       "(p + q)^7",
+       "NUM-POW7-PRD-ADDBASE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the value of (2 × 5)^3?",
+     "hint": "Do the bracket first.",
+     "check": "(2*5)**3 == 1000",
+     "opts": [
+      [
+       "250",
+       "NUM-POW7-PRD-ONEONLY"
+      ],
+      [
+       "343",
+       "NUM-POW7-PRD-ADDBASE"
+      ],
+      [
+       "133",
+       "NUM-POW7-PRD-PLUS"
+      ],
+      [
+       "1000",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these can be written as a single power of 30?",
+     "hint": "The two exponents must be the same.",
+     "opts": [
+      [
+       "6^4 × 5^3",
+       "NUM-POW7-PRD-DIFFEXP"
+      ],
+      [
+       "6^2 × 5^7",
+       "NUM-POW7-PRD-DIFFEXP"
+      ],
+      [
+       "6^4 + 5^4",
+       "NUM-POW7-PRD-PLUS"
+      ],
+      [
+       "6^4 × 5^4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Simplify (3x)^2.",
+     "hint": "Both 3 and x are squared.",
+     "check": "all((3*x)**2 == 9*x**2 for x in range(-5, 6))",
+     "opts": [
+      [
+       "9x^2",
+       null
+      ],
+      [
+       "9 + x^2",
+       "NUM-POW7-PRD-PLUS"
+      ],
+      [
+       "(3 + x)^2",
+       "NUM-POW7-PRD-ADDBASE"
+      ],
+      [
+       "3x^2",
+       "NUM-POW7-PRD-ONEONLY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the value of 2^4 × 5^4.",
+     "hint": "Join the bases first.",
+     "check": "2**4 * 5**4 == 10000",
+     "opts": [
+      [
+       "10,000",
+       null
+      ],
+      [
+       "10,00,00,000",
+       "NUM-POW7-PRD-ADDEXP"
+      ],
+      [
+       "2,401",
+       "NUM-POW7-PRD-ADDBASE"
+      ],
+      [
+       "1,250",
+       "NUM-POW7-PRD-ONEONLY"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which of these is equal to 12^3?",
+     "hint": "Write 12 as a product.",
+     "check": "3**3 * 4**3 == 12**3 and 7**3 * 5**3 != 12**3 and 3*4**3 != 12**3 and 3**3 + 4**3 != 12**3",
+     "opts": [
+      [
+       "7^3 × 5^3",
+       "NUM-POW7-PRD-ADDBASE"
+      ],
+      [
+       "3 × 4^3",
+       "NUM-POW7-PRD-ONEONLY"
+      ],
+      [
+       "3^3 × 4^3",
+       null
+      ],
+      [
+       "3^3 + 4^3",
+       "NUM-POW7-PRD-PLUS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "2^□ × 7^5 = 14^5. Which number goes in the box?",
+     "hint": "14^5 is (2 × 7)^5.",
+     "check": "[n for n in range(20) if 2**n * 7**5 == 14**5] == [5]",
+     "opts": [
+      [
+       "5",
+       null
+      ],
+      [
+       "0",
+       "NUM-POW7-PRD-ADDEXP"
+      ],
+      [
+       "Any number, as 2 × 7 is always 14",
+       "NUM-POW7-PRD-DIFFEXP"
+      ],
+      [
+       "1",
+       "NUM-POW7-PRD-ONEONLY"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Mohan writes 2^3 × 5^2 = 10^5. What is the best reply?",
+     "hint": "Find the value of 2^3 × 5^2.",
+     "check": "2**3 * 5**2 == 200 and 10**5 == 100000",
+     "opts": [
+      [
+       "He is wrong, as 2 + 5 = 7, so it is 7^5",
+       "NUM-POW7-PRD-ADDBASE"
+      ],
+      [
+       "He is right, as 2 × 5 = 10 and 3 + 2 = 5",
+       "NUM-POW7-PRD-DIFFEXP"
+      ],
+      [
+       "He is wrong, as 8 × 25 is only 200",
+       null
+      ],
+      [
+       "He is wrong, as 3 × 2 = 6, so it is 10^6",
+       "NUM-POW7-PRD-DIFFEXP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "2^8 × 5^8 is worked out and written as an ordinary number. How many zeros does it have?",
+     "hint": "Join the bases first.",
+     "check": "2**8 * 5**8 == 10**8",
+     "opts": [
+      [
+       "16",
+       "NUM-POW7-PRD-ADDEXP"
+      ],
+      [
+       "0",
+       "NUM-POW7-PRD-ADDBASE"
+      ],
+      [
+       "8",
+       null
+      ],
+      [
+       "1",
+       "NUM-POW7-PRD-ONEONLY"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Sana says that (3 + 4)^2 = 3^2 + 4^2. Tina says that (3 × 4)^2 = 3^2 × 4^2. Who is right?",
+     "hint": "Find the values on both sides.",
+     "check": "(3+4)**2 == 49 and 3**2 + 4**2 == 25 and (3*4)**2 == 144 and 3**2 * 4**2 == 144",
+     "opts": [
+      [
+       "Neither, as (3 × 4)^2 is 3 × 4^2",
+       "NUM-POW7-PRD-ONEONLY"
+      ],
+      [
+       "Neither, as 3^2 × 4^2 is 12^4",
+       "NUM-POW7-PRD-ADDEXP"
+      ],
+      [
+       "Both, as the exponent goes to each number",
+       "NUM-POW7-PRD-PLUS"
+      ],
+      [
+       "Only Tina, as 49 is not 25, but 144 is 144",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "11.7",
+   "seq": 7,
+   "facts_from": "pp. 219-224",
+   "name": "Division of exponents",
+   "mistakes": [
+    {
+     "code": "NUM-POW7-DIV-OPER",
+     "short": "CON",
+     "text": "Does the wrong thing with the exponents in a division: divides them (6^12 ÷ 6^4 as 6^3) or adds them (as 6^16), instead of subtracting them"
+    },
+    {
+     "code": "NUM-POW7-DIV-NEG",
+     "short": "CON",
+     "text": "Thinks that a negative exponent makes the number negative: takes 2^-2 as -4 or -1/4, instead of 1/4"
+    },
+    {
+     "code": "NUM-POW7-DIV-ZERO",
+     "short": "CON",
+     "text": "Thinks that a number with the exponent 0 is 0, is the number itself, or has no value, instead of 1"
+    },
+    {
+     "code": "NUM-POW7-DIV-FLIP",
+     "short": "CON",
+     "text": "Gets the \"1 over\" wrong: leaves it out where it is needed (5^5 ÷ 5^8 as 5^3, or 2^-2 as 4), or puts it where it is not needed"
+    },
+    {
+     "code": "NUM-POW7-DIV-PART",
+     "short": "CON",
+     "text": "Goes wrong with the power of a fraction: gives the exponent only to the top or only to the bottom, or multiplies them by the exponent"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Write 6^12 ÷ 6^4 as a single power.",
+     "hint": "Four 6s are cancelled.",
+     "check": "6**12 // 6**4 == 6**8 and 6**12 % 6**4 == 0",
+     "opts": [
+      [
+       "6^3",
+       "NUM-POW7-DIV-OPER"
+      ],
+      [
+       "6^16",
+       "NUM-POW7-DIV-OPER"
+      ],
+      [
+       "1/6^8",
+       "NUM-POW7-DIV-FLIP"
+      ],
+      [
+       "6^8",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the value of 5^0?",
+     "hint": "Think of 5^3 ÷ 5^3.",
+     "opts": [
+      [
+       "0",
+       "NUM-POW7-DIV-ZERO"
+      ],
+      [
+       "5",
+       "NUM-POW7-DIV-ZERO"
+      ],
+      [
+       "It has no value",
+       "NUM-POW7-DIV-ZERO"
+      ],
+      [
+       "1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is the value of 2^-2?",
+     "hint": "Follow the pattern 4, 2, 1, 1/2 and so on.",
+     "opts": [
+      [
+       "-4",
+       "NUM-POW7-DIV-NEG"
+      ],
+      [
+       "-1/4",
+       "NUM-POW7-DIV-NEG"
+      ],
+      [
+       "1/4",
+       null
+      ],
+      [
+       "4",
+       "NUM-POW7-DIV-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Simplify a^2 ÷ a^7.",
+     "hint": "There are more a's below than above.",
+     "check": "all(isclose(a**2 / a**7, 1 / a**5) for a in range(1, 6))",
+     "opts": [
+      [
+       "a^9",
+       "NUM-POW7-DIV-OPER"
+      ],
+      [
+       "-a^5",
+       "NUM-POW7-DIV-NEG"
+      ],
+      [
+       "a^5",
+       "NUM-POW7-DIV-FLIP"
+      ],
+      [
+       "1/a^5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Write x^-7 with a positive exponent.",
+     "hint": "Use \"1 over\".",
+     "opts": [
+      [
+       "-x^7",
+       "NUM-POW7-DIV-NEG"
+      ],
+      [
+       "x^7",
+       "NUM-POW7-DIV-FLIP"
+      ],
+      [
+       "1/x^7",
+       null
+      ],
+      [
+       "-1/x^7",
+       "NUM-POW7-DIV-NEG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the value of (2/3)^3?",
+     "hint": "Multiply 2/3 three times.",
+     "check": "isclose((2/3)**3, 8/27) and 2**3 == 8 and 3**3 == 27",
+     "opts": [
+      [
+       "8/3",
+       "NUM-POW7-DIV-PART"
+      ],
+      [
+       "8/27",
+       null
+      ],
+      [
+       "2/27",
+       "NUM-POW7-DIV-PART"
+      ],
+      [
+       "6/9",
+       "NUM-POW7-DIV-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the value of 5^0 + 2^-1.",
+     "hint": "Find each part first.",
+     "check": "5**0 + 2**-1 == 3/2",
+     "opts": [
+      [
+       "1/2",
+       "NUM-POW7-DIV-ZERO"
+      ],
+      [
+       "3/2",
+       null
+      ],
+      [
+       "-1",
+       "NUM-POW7-DIV-NEG"
+      ],
+      [
+       "3",
+       "NUM-POW7-DIV-FLIP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the value of 6^4 ÷ 3^4?",
+     "hint": "It is the same as (6/3)^4.",
+     "check": "6**4 // 3**4 == 16 and 6**4 % 3**4 == 0",
+     "opts": [
+      [
+       "2",
+       "NUM-POW7-DIV-OPER"
+      ],
+      [
+       "256",
+       "NUM-POW7-DIV-OPER"
+      ],
+      [
+       "432",
+       "NUM-POW7-DIV-PART"
+      ],
+      [
+       "16",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "2^2 = 4, 2^1 = 2 and 2^0 = 1. What does this pattern tell you about 2^-1?",
+     "hint": "What happens to the value at each step?",
+     "check": "4/2 == 2 and 2/2 == 1 and 1/2 == 2**-1",
+     "opts": [
+      [
+       "It is 2, as the minus sign makes no difference",
+       "NUM-POW7-DIV-FLIP"
+      ],
+      [
+       "It is 1/2, as each value is half of the one before",
+       null
+      ],
+      [
+       "It is -1/2, as half of 1 gets a minus sign",
+       "NUM-POW7-DIV-NEG"
+      ],
+      [
+       "It is -2, as the exponent has a minus sign",
+       "NUM-POW7-DIV-NEG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Which order is from the smallest to the greatest: 4^0, 4^-1, 4^-2?",
+     "hint": "Write the three values as numbers.",
+     "check": "4**-2 < 4**-1 < 4**0",
+     "opts": [
+      [
+       "4^0, 4^-2, 4^-1",
+       "NUM-POW7-DIV-ZERO"
+      ],
+      [
+       "4^0, 4^-1, 4^-2",
+       "NUM-POW7-DIV-FLIP"
+      ],
+      [
+       "4^-1, 4^-2, 4^0",
+       "NUM-POW7-DIV-NEG"
+      ],
+      [
+       "4^-2, 4^-1, 4^0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ajay writes 10^9 ÷ 10^3 = 10^3, because 9 ÷ 3 = 3. What is the best reply?",
+     "hint": "Cancel the tens one by one.",
+     "check": "10**9 // 10**3 == 10**6",
+     "opts": [
+      [
+       "He is wrong, as three tens cancel, and 10^6 is left",
+       null
+      ],
+      [
+       "He is right, as the exponents are divided in a division",
+       "NUM-POW7-DIV-OPER"
+      ],
+      [
+       "He is wrong, as 9 - 3 = 6, so it is 1/10^6",
+       "NUM-POW7-DIV-FLIP"
+      ],
+      [
+       "He is wrong, as 9 + 3 = 12, so it is 10^12",
+       "NUM-POW7-DIV-OPER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Find the value of (2^3 × 2^4) ÷ 2^9.",
+     "hint": "Work out the bracket as one power first.",
+     "check": "(2**3 * 2**4) / 2**9 == 1/4",
+     "opts": [
+      [
+       "4",
+       "NUM-POW7-DIV-FLIP"
+      ],
+      [
+       "-4",
+       "NUM-POW7-DIV-NEG"
+      ],
+      [
+       "1/4",
+       null
+      ],
+      [
+       "2^16",
+       "NUM-POW7-DIV-OPER"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "11.8",
+   "seq": 8,
+   "facts_from": "pp. 224-226",
+   "name": "Terms with a negative base",
+   "mistakes": [
+    {
+     "code": "NUM-POW7-NGB-ALWAYS",
+     "short": "CON",
+     "text": "Thinks that every power of a negative number is negative: takes (-3)^4 as -81, instead of seeing that an even number of minus signs gives a positive number"
+    },
+    {
+     "code": "NUM-POW7-NGB-LOSE",
+     "short": "SE",
+     "text": "Forgets the minus sign of the base: takes (-2)^3 as 8"
+    },
+    {
+     "code": "NUM-POW7-NGB-MULT",
+     "short": "CON",
+     "text": "Multiplies the base by the exponent: takes (-3)^4 as -3 × 4 = -12"
+    },
+    {
+     "code": "NUM-POW7-NGB-COUNT",
+     "short": "CE",
+     "text": "Uses the base once too few or once too many times: takes (-2)^3 as (-2) × (-2) = 4"
+    },
+    {
+     "code": "NUM-POW7-NGB-CMP",
+     "short": "CON",
+     "text": "Compares negative numbers the wrong way: thinks -243 is greater than -32, because 243 is greater than 32"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the value of (-2)^3?",
+     "hint": "Multiply three times, with the sign.",
+     "check": "(-2)**3 == -8",
+     "opts": [
+      [
+       "8",
+       "NUM-POW7-NGB-LOSE"
+      ],
+      [
+       "-6",
+       "NUM-POW7-NGB-MULT"
+      ],
+      [
+       "4",
+       "NUM-POW7-NGB-COUNT"
+      ],
+      [
+       "-8",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the value of (-3)^4?",
+     "hint": "How many minus signs are there?",
+     "check": "(-3)**4 == 81",
+     "opts": [
+      [
+       "-81",
+       "NUM-POW7-NGB-ALWAYS"
+      ],
+      [
+       "-12",
+       "NUM-POW7-NGB-MULT"
+      ],
+      [
+       "81",
+       null
+      ],
+      [
+       "-27",
+       "NUM-POW7-NGB-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "For which whole numbers m is (-1)^m equal to 1?",
+     "hint": "Try m = 2, 3, 4 and 5.",
+     "opts": [
+      [
+       "When m is an odd number",
+       "NUM-POW7-NGB-COUNT"
+      ],
+      [
+       "When m is an even number",
+       null
+      ],
+      [
+       "For none, as it is always -1",
+       "NUM-POW7-NGB-ALWAYS"
+      ],
+      [
+       "For all, as any power of 1 is 1",
+       "NUM-POW7-NGB-LOSE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which is the exponential form of (-5) × (-5) × (-5)?",
+     "hint": "The base keeps its sign.",
+     "opts": [
+      [
+       "(-5)^2",
+       "NUM-POW7-NGB-COUNT"
+      ],
+      [
+       "5^3",
+       "NUM-POW7-NGB-LOSE"
+      ],
+      [
+       "-5 × 3",
+       "NUM-POW7-NGB-MULT"
+      ],
+      [
+       "(-5)^3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is a positive number?",
+     "hint": "Look at whether the exponent is odd or even.",
+     "opts": [
+      [
+       "(-1)^3",
+       "NUM-POW7-NGB-LOSE"
+      ],
+      [
+       "(-7)^5",
+       "NUM-POW7-NGB-LOSE"
+      ],
+      [
+       "(-7)^6",
+       null
+      ],
+      [
+       "(-2)^9",
+       "NUM-POW7-NGB-LOSE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the value of (-1)^5 + (-1)^8.",
+     "hint": "One exponent is odd, and the other is even.",
+     "check": "(-1)**5 + (-1)**8 == 0",
+     "opts": [
+      [
+       "-2",
+       "NUM-POW7-NGB-ALWAYS"
+      ],
+      [
+       "0",
+       null
+      ],
+      [
+       "2",
+       "NUM-POW7-NGB-LOSE"
+      ],
+      [
+       "-13",
+       "NUM-POW7-NGB-MULT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the value of (-4)^6 ÷ (-4)^3.",
+     "hint": "Subtract the exponents first.",
+     "check": "(-4)**6 // (-4)**3 == -64 and (-4)**6 % (-4)**3 == 0",
+     "opts": [
+      [
+       "64",
+       "NUM-POW7-NGB-LOSE"
+      ],
+      [
+       "-12",
+       "NUM-POW7-NGB-MULT"
+      ],
+      [
+       "16",
+       "NUM-POW7-NGB-COUNT"
+      ],
+      [
+       "-64",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which of these is equal to -125?",
+     "hint": "Find the sign and the size of each one.",
+     "check": "(-5)**3 == -125 and 5**3 == 125 and (-5)**4 == 625",
+     "opts": [
+      [
+       "(-5)^3",
+       null
+      ],
+      [
+       "(-25)^5",
+       "NUM-POW7-NGB-MULT"
+      ],
+      [
+       "5^3",
+       "NUM-POW7-NGB-LOSE"
+      ],
+      [
+       "(-5)^4",
+       "NUM-POW7-NGB-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which is greater, (-2)^5 or (-3)^5?",
+     "hint": "Think of the two values on a number line.",
+     "check": "(-2)**5 == -32 and (-3)**5 == -243 and (-2)**5 > (-3)**5",
+     "opts": [
+      [
+       "(-2)^5, as -32 is greater than -243",
+       null
+      ],
+      [
+       "(-3)^5, as its value is 243",
+       "NUM-POW7-NGB-LOSE"
+      ],
+      [
+       "(-3)^5, as -243 is greater than -32",
+       "NUM-POW7-NGB-CMP"
+      ],
+      [
+       "(-2)^5, as -10 is greater than -15",
+       "NUM-POW7-NGB-MULT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Farah says, \"(-2)^6 must be negative, because -2 is negative.\" What is the best reply?",
+     "hint": "Pair up the minus signs.",
+     "check": "(-2)**6 == 64",
+     "opts": [
+      [
+       "She is right, as -2 × 6 is -12",
+       "NUM-POW7-NGB-MULT"
+      ],
+      [
+       "She is right, as its value is -64",
+       "NUM-POW7-NGB-ALWAYS"
+      ],
+      [
+       "She is wrong, as six minus signs make it 64",
+       null
+      ],
+      [
+       "She is right, as the sixth power is -32",
+       "NUM-POW7-NGB-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "m is a whole number. What is the value of (-1)^m + (-1)^(m + 1)?",
+     "hint": "One of m and m + 1 is even, and the other is odd.",
+     "check": "all((-1)**m + (-1)**(m + 1) == 0 for m in range(1, 30))",
+     "opts": [
+      [
+       "Always 0",
+       null
+      ],
+      [
+       "Always -m - (m + 1)",
+       "NUM-POW7-NGB-MULT"
+      ],
+      [
+       "Always 2",
+       "NUM-POW7-NGB-LOSE"
+      ],
+      [
+       "Always -2",
+       "NUM-POW7-NGB-ALWAYS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Which order is from the smallest to the greatest: (-2)^6, (-3)^3, (-5)^2?",
+     "hint": "Find the three values with their signs.",
+     "check": "(-3)**3 < (-5)**2 < (-2)**6",
+     "opts": [
+      [
+       "(-5)^2, (-3)^3, (-2)^6",
+       "NUM-POW7-NGB-LOSE"
+      ],
+      [
+       "(-2)^6, (-3)^3, (-5)^2",
+       "NUM-POW7-NGB-ALWAYS"
+      ],
+      [
+       "(-3)^3, (-5)^2, (-2)^6",
+       null
+      ],
+      [
+       "(-2)^6, (-5)^2, (-3)^3",
+       "NUM-POW7-NGB-MULT"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "11.9",
+   "seq": 9,
+   "facts_from": "p. 227",
+   "name": "Large numbers in standard form",
+   "mistakes": [
+    {
+     "code": "NUM-POW7-STD-RANGE",
+     "short": "CON",
+     "text": "Uses a front number that is 10 or more, or less than 1: writes 38.4 × 10^7 or 0.384 × 10^9 as the standard form of 384,000,000"
+    },
+    {
+     "code": "NUM-POW7-STD-ZEROS",
+     "short": "CON",
+     "text": "Takes the exponent as the number of zeros at the end: writes 384,000,000 as 3.84 × 10^6"
+    },
+    {
+     "code": "NUM-POW7-STD-MOVE",
+     "short": "CE",
+     "text": "Is out by one place when counting how far the point moves: writes 384,000,000 as 3.84 × 10^9"
+    },
+    {
+     "code": "NUM-POW7-STD-ADJUST",
+     "short": "STEP",
+     "text": "Moves the point in the front number but leaves the exponent as it was, or changes it the wrong way: writes 946 × 10^15 as 9.46 × 10^15 or 9.46 × 10^13, instead of 9.46 × 10^17"
+    },
+    {
+     "code": "NUM-POW7-STD-FRONT",
+     "short": "CON",
+     "text": "Compares two numbers in standard form by the front numbers only, without looking at the powers of 10"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The moon is about 384,000,000 metres from the earth. Write this number in standard form.",
+     "hint": "How many places does the point move to reach 3.84?",
+     "check": "384000000 == 384 * 10**6 and 384 * 10**6 == 3.84 * 10**8",
+     "opts": [
+      [
+       "3.84 × 10^6",
+       "NUM-POW7-STD-ZEROS"
+      ],
+      [
+       "3.84 × 10^8",
+       null
+      ],
+      [
+       "3.84 × 10^9",
+       "NUM-POW7-STD-MOVE"
+      ],
+      [
+       "38.4 × 10^7",
+       "NUM-POW7-STD-RANGE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these numbers is in standard form?",
+     "hint": "Look at the number before the × sign.",
+     "opts": [
+      [
+       "52 × 10^8",
+       "NUM-POW7-STD-RANGE"
+      ],
+      [
+       "5.2 × 10^9",
+       null
+      ],
+      [
+       "0.52 × 10^10",
+       "NUM-POW7-STD-RANGE"
+      ],
+      [
+       "520 × 10^7",
+       "NUM-POW7-STD-RANGE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The universe is about 12,000,000,000 years old. Write this number in standard form.",
+     "hint": "The front number is 1.2.",
+     "check": "12 * 10**9 == 12000000000 and isclose(1.2 * 10**10, 12000000000)",
+     "opts": [
+      [
+       "1.2 × 10^10",
+       null
+      ],
+      [
+       "1.2 × 10^9",
+       "NUM-POW7-STD-ZEROS"
+      ],
+      [
+       "1.2 × 10^11",
+       "NUM-POW7-STD-MOVE"
+      ],
+      [
+       "12 × 10^9",
+       "NUM-POW7-STD-RANGE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Write 4.52 × 10^6 as an ordinary number.",
+     "hint": "Move the point 6 places to the right.",
+     "check": "isclose(4.52 * 10**6, 4520000)",
+     "opts": [
+      [
+       "452,000,000",
+       "NUM-POW7-STD-ZEROS"
+      ],
+      [
+       "452,000",
+       "NUM-POW7-STD-MOVE"
+      ],
+      [
+       "45,200,000",
+       "NUM-POW7-STD-MOVE"
+      ],
+      [
+       "4,520,000",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "In the standard form of a large number, what kind of number comes before the power of 10?",
+     "hint": "Think of 3.84 × 10^8.",
+     "opts": [
+      [
+       "A number from 10 up to, but not equal to, 100",
+       "NUM-POW7-STD-RANGE"
+      ],
+      [
+       "A number from 1 up to, but not equal to, 10",
+       null
+      ],
+      [
+       "Any whole number, whether it is small or large",
+       "NUM-POW7-STD-RANGE"
+      ],
+      [
+       "A number from 0 up to, but not equal to, 1",
+       "NUM-POW7-STD-RANGE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Write 946 × 10^15 in standard form.",
+     "hint": "946 is 9.46 × 100.",
+     "check": "946 * 10**15 == 9460 * 10**14 and isclose(9.46 * 10**17, 946 * 10**15)",
+     "opts": [
+      [
+       "9.46 × 10^15",
+       "NUM-POW7-STD-ADJUST"
+      ],
+      [
+       "9.46 × 10^17",
+       null
+      ],
+      [
+       "9.46 × 10^13",
+       "NUM-POW7-STD-ADJUST"
+      ],
+      [
+       "94.6 × 10^16",
+       "NUM-POW7-STD-RANGE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The earth has about 1,353,000,000 cubic km of sea water. Write this number in standard form.",
+     "hint": "Put the point just after the first digit.",
+     "check": "isclose(1.353 * 10**9, 1353000000)",
+     "opts": [
+      [
+       "1.353 × 10^6",
+       "NUM-POW7-STD-ZEROS"
+      ],
+      [
+       "1.353 × 10^10",
+       "NUM-POW7-STD-MOVE"
+      ],
+      [
+       "1.353 × 10^9",
+       null
+      ],
+      [
+       "13.53 × 10^8",
+       "NUM-POW7-STD-RANGE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which is greater, 2.5 × 10^9 or 9.1 × 10^7?",
+     "hint": "Which number has more digits when it is written in full?",
+     "check": "25 * 10**8 > 91 * 10**6",
+     "opts": [
+      [
+       "2.5 × 10^9, as it has the greater power of 10",
+       null
+      ],
+      [
+       "9.1 × 10^7, as 9.1 is greater than 2.5",
+       "NUM-POW7-STD-FRONT"
+      ],
+      [
+       "9.1 × 10^7, as 2.5 × 10^9 is only 0.025 × 10^7",
+       "NUM-POW7-STD-ADJUST"
+      ],
+      [
+       "9.1 × 10^7, as it is equal to 910 × 10^9",
+       "NUM-POW7-STD-ADJUST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A city has 25,00,000 (twenty-five lakh) people. Write this number in standard form.",
+     "hint": "Is 25 less than 10?",
+     "check": "isclose(2.5 * 10**6, 2500000)",
+     "opts": [
+      [
+       "2.5 × 10^6",
+       null
+      ],
+      [
+       "2.5 × 10^5",
+       "NUM-POW7-STD-ZEROS"
+      ],
+      [
+       "2.5 × 10^7",
+       "NUM-POW7-STD-MOVE"
+      ],
+      [
+       "25 × 10^5",
+       "NUM-POW7-STD-RANGE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Vivek writes 45.6 × 10^7 in standard form as 4.56 × 10^6. What is the best reply?",
+     "hint": "Is his number equal to 45.6 × 10^7?",
+     "check": "456 * 10**6 == 456000000 and isclose(4.56 * 10**8, 456000000)",
+     "opts": [
+      [
+       "The exponent should not change from 7",
+       "NUM-POW7-STD-ADJUST"
+      ],
+      [
+       "The exponent should go up by 1, to 8",
+       null
+      ],
+      [
+       "He is right, as both parts become smaller",
+       "NUM-POW7-STD-ADJUST"
+      ],
+      [
+       "45.6 × 10^7 is already in standard form",
+       "NUM-POW7-STD-RANGE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Write (3 × 10^4) × (5 × 10^6) in standard form.",
+     "hint": "Multiply 3 by 5, and add the exponents.",
+     "check": "3 * 10**4 * 5 * 10**6 == 15 * 10**10 and isclose(1.5 * 10**11, 15 * 10**10)",
+     "opts": [
+      [
+       "15 × 10^10",
+       "NUM-POW7-STD-RANGE"
+      ],
+      [
+       "1.5 × 10^11",
+       null
+      ],
+      [
+       "1.5 × 10^10",
+       "NUM-POW7-STD-ADJUST"
+      ],
+      [
+       "1.5 × 10^9",
+       "NUM-POW7-STD-ADJUST"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "72,000 × 10^4 = 7.2 × 10^□. Which number goes in the box?",
+     "hint": "Write 72,000 in standard form first.",
+     "check": "72000 * 10**4 == 72 * 10**7 and isclose(7.2 * 10**8, 72000 * 10**4)",
+     "opts": [
+      [
+       "4",
+       "NUM-POW7-STD-ADJUST"
+      ],
+      [
+       "8",
+       null
+      ],
+      [
+       "0",
+       "NUM-POW7-STD-ADJUST"
+      ],
+      [
+       "7",
+       "NUM-POW7-STD-ZEROS"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

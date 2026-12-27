@@ -1,0 +1,1679 @@
+{
+ "class": 7,
+ "subject": "Mathematics",
+ "chapter_no": 10,
+ "chapter_name": "Algebraic Expressions",
+ "source": "SCERT Telangana, Mathematics Class VII, English medium, 2025-26 edition, Chapter 10 Algebraic Expressions, pp. 200-211 (sections 10.5 to 10.9, the \"Do This\" and \"Try This\" boxes, Exercises 10.3 and 10.4) and the summary on p. 211",
+ "block": "B - adding, subtracting, simplifying and finding values",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "10.6",
+   "seq": 6,
+   "facts_from": "pp. 200-201",
+   "name": "Adding and subtracting like terms",
+   "mistakes": [
+    {
+     "code": "ALG-EXPR7-LKT-LETTER",
+     "short": "CON",
+     "text": "Changes the letter part: adds the exponents (4m^2 + 3m^2 as 7m^4), or drops the letter or its exponent (7y - 2y as 5), instead of keeping the letter part as it is"
+    },
+    {
+     "code": "ALG-EXPR7-LKT-ONE",
+     "short": "CON",
+     "text": "Counts a term with no number in front as nothing: works x + 4x as 4x, instead of 1x + 4x"
+    },
+    {
+     "code": "ALG-EXPR7-LKT-UNLIKE",
+     "short": "CON",
+     "text": "Joins unlike terms into one term: writes 3x + 4y as 7xy, instead of leaving them as they are"
+    },
+    {
+     "code": "ALG-EXPR7-LKT-REVERSE",
+     "short": "CON",
+     "text": "Takes away the wrong way round: for \"subtract 12y from 3y\" works 12y - 3y"
+    },
+    {
+     "code": "ALG-EXPR7-LKT-SIGN",
+     "short": "SE",
+     "text": "Loses a minus sign and adds where it should take away: works 7y - 2y as 9y, or 18pq + (-15pq) as 33pq"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the sum of 18pq and -15pq?",
+     "hint": "Add the coefficients 18 and -15.",
+     "check": "all(18*a + (-15*a) == 3*a for a in range(-5, 6))",
+     "opts": [
+      [
+       "33pq",
+       "ALG-EXPR7-LKT-SIGN"
+      ],
+      [
+       "3",
+       "ALG-EXPR7-LKT-LETTER"
+      ],
+      [
+       "3pq",
+       null
+      ],
+      [
+       "3p^2q^2",
+       "ALG-EXPR7-LKT-LETTER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Siddhu has x pencils. Vinay has 4 times as many. How many pencils do they have together?",
+     "hint": "x is the same as 1x.",
+     "check": "all(x + 4*x == 5*x for x in range(10))",
+     "opts": [
+      [
+       "4x",
+       "ALG-EXPR7-LKT-ONE"
+      ],
+      [
+       "5x^2",
+       "ALG-EXPR7-LKT-LETTER"
+      ],
+      [
+       "5x",
+       null
+      ],
+      [
+       "5",
+       "ALG-EXPR7-LKT-LETTER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Subtract 2y from 7y.",
+     "hint": "Start with 7y.",
+     "check": "all(7*y - 2*y == 5*y for y in range(-5, 6))",
+     "opts": [
+      [
+       "5",
+       "ALG-EXPR7-LKT-LETTER"
+      ],
+      [
+       "-5y",
+       "ALG-EXPR7-LKT-REVERSE"
+      ],
+      [
+       "9y",
+       "ALG-EXPR7-LKT-SIGN"
+      ],
+      [
+       "5y",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these can be written as a single term?",
+     "hint": "Only like terms can be joined.",
+     "opts": [
+      [
+       "3x + 4y",
+       "ALG-EXPR7-LKT-UNLIKE"
+      ],
+      [
+       "5a + 2",
+       "ALG-EXPR7-LKT-UNLIKE"
+      ],
+      [
+       "2x^2 + 6x",
+       "ALG-EXPR7-LKT-UNLIKE"
+      ],
+      [
+       "2m + 11m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Add 4m^2, 3m^2 and m^2.",
+     "hint": "How many m^2 are there in the last term?",
+     "check": "all(4*m**2 + 3*m**2 + m**2 == 8*m**2 for m in range(-5, 6))",
+     "opts": [
+      [
+       "8m^2",
+       null
+      ],
+      [
+       "7m^2",
+       "ALG-EXPR7-LKT-ONE"
+      ],
+      [
+       "8m^6",
+       "ALG-EXPR7-LKT-LETTER"
+      ],
+      [
+       "8",
+       "ALG-EXPR7-LKT-LETTER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the sum of 3x^2, -7x^2 and 8x^2.",
+     "hint": "Work with 3, -7 and 8.",
+     "check": "all(3*x**2 - 7*x**2 + 8*x**2 == 4*x**2 for x in range(-5, 6))",
+     "opts": [
+      [
+       "18x^2",
+       "ALG-EXPR7-LKT-SIGN"
+      ],
+      [
+       "4x^6",
+       "ALG-EXPR7-LKT-LETTER"
+      ],
+      [
+       "4x^2",
+       null
+      ],
+      [
+       "4",
+       "ALG-EXPR7-LKT-LETTER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Subtract 12y from 3y.",
+     "hint": "Which term do you start with?",
+     "check": "all(3*y - 12*y == -9*y for y in range(-5, 6))",
+     "opts": [
+      [
+       "9y",
+       "ALG-EXPR7-LKT-REVERSE"
+      ],
+      [
+       "-9y",
+       null
+      ],
+      [
+       "15y",
+       "ALG-EXPR7-LKT-SIGN"
+      ],
+      [
+       "-9",
+       "ALG-EXPR7-LKT-LETTER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is left when ab is taken away from 9ab?",
+     "hint": "ab means one ab.",
+     "check": "all(9*n - n == 8*n for n in range(-5, 6))",
+     "opts": [
+      [
+       "8ab",
+       null
+      ],
+      [
+       "9ab",
+       "ALG-EXPR7-LKT-ONE"
+      ],
+      [
+       "8",
+       "ALG-EXPR7-LKT-LETTER"
+      ],
+      [
+       "10ab",
+       "ALG-EXPR7-LKT-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which pair of terms has the sum 5xy?",
+     "hint": "Both terms must be like 5xy.",
+     "check": "all(8*n + (-3*n) == 5*n for n in range(-5, 6)) and 2*2 + 3*3 != 5*2*3",
+     "opts": [
+      [
+       "2x and 3y",
+       "ALG-EXPR7-LKT-UNLIKE"
+      ],
+      [
+       "xy and 5xy",
+       "ALG-EXPR7-LKT-ONE"
+      ],
+      [
+       "2xy and -3xy",
+       "ALG-EXPR7-LKT-SIGN"
+      ],
+      [
+       "8xy and -3xy",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Mina writes 5m^2 + 3m^2 = 8m^4. What is the best reply?",
+     "hint": "Put m = 2 on both sides.",
+     "check": "5*2**2 + 3*2**2 == 8*2**2 and 5*2**2 + 3*2**2 != 8*2**4",
+     "opts": [
+      [
+       "She is right, as 5 + 3 = 8 and 2 + 2 = 4",
+       "ALG-EXPR7-LKT-LETTER"
+      ],
+      [
+       "It is 8, as only the numbers are added",
+       "ALG-EXPR7-LKT-LETTER"
+      ],
+      [
+       "It is 8m^2, as the letter part does not change",
+       null
+      ],
+      [
+       "It is 8m, as the exponent is not written in a sum",
+       "ALG-EXPR7-LKT-LETTER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "What should be subtracted from 4p to get 9p?",
+     "hint": "The answer is more than 4p. What kind of number was taken away?",
+     "check": "all(4*p - (-5*p) == 9*p for p in range(-5, 6))",
+     "opts": [
+      [
+       "-5p",
+       null
+      ],
+      [
+       "5p",
+       "ALG-EXPR7-LKT-REVERSE"
+      ],
+      [
+       "13p",
+       "ALG-EXPR7-LKT-SIGN"
+      ],
+      [
+       "-5",
+       "ALG-EXPR7-LKT-LETTER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "From the sum of 6k and k, subtract 10k. What do you get?",
+     "hint": "Find the sum first, and start with it.",
+     "check": "all((6*k + k) - 10*k == -3*k for k in range(-5, 6))",
+     "opts": [
+      [
+       "-4k",
+       "ALG-EXPR7-LKT-ONE"
+      ],
+      [
+       "3k",
+       "ALG-EXPR7-LKT-REVERSE"
+      ],
+      [
+       "-3k",
+       null
+      ],
+      [
+       "17k",
+       "ALG-EXPR7-LKT-SIGN"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "10.7",
+   "seq": 7,
+   "facts_from": "pp. 202-203",
+   "name": "Simplification and standard form",
+   "mistakes": [
+    {
+     "code": "ALG-EXPR7-SMP-SIGN",
+     "short": "SE",
+     "text": "Leaves the sign behind when terms are grouped or moved: takes -2y as 2y, instead of moving each term together with the sign in front of it"
+    },
+    {
+     "code": "ALG-EXPR7-SMP-UNLIKE",
+     "short": "CON",
+     "text": "Joins unlike terms to make the answer shorter: joins x^2 with x, or a number with a letter term"
+    },
+    {
+     "code": "ALG-EXPR7-SMP-ORDER",
+     "short": "CON",
+     "text": "Puts the terms in a wrong order for the standard form: from the lowest degree up, by the size of the numbers, or by the largest exponent written, instead of from the highest degree down"
+    },
+    {
+     "code": "ALG-EXPR7-SMP-GAP",
+     "short": "CON",
+     "text": "Thinks every lower degree must be there in the standard form: says 9x^3 + 15x + 3 is not in standard form because there is no x^2 term"
+    },
+    {
+     "code": "ALG-EXPR7-SMP-STOP",
+     "short": "STEP",
+     "text": "Stops too early: calls an expression simplified while it still has like terms"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "When is an expression in its simplified form?",
+     "hint": "Think of what we do with like terms.",
+     "opts": [
+      [
+       "When no two of its terms are like terms",
+       null
+      ],
+      [
+       "When all its terms are joined into one term",
+       "ALG-EXPR7-SMP-UNLIKE"
+      ],
+      [
+       "When its largest number is written first",
+       "ALG-EXPR7-SMP-ORDER"
+      ],
+      [
+       "When its like terms are written side by side",
+       "ALG-EXPR7-SMP-STOP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Simplify 3m + 12m - 5m.",
+     "hint": "All three are like terms.",
+     "check": "all(3*m + 12*m - 5*m == 10*m for m in range(-5, 6))",
+     "opts": [
+      [
+       "20m",
+       "ALG-EXPR7-SMP-SIGN"
+      ],
+      [
+       "15m - 5m",
+       "ALG-EXPR7-SMP-STOP"
+      ],
+      [
+       "3m + 7m",
+       "ALG-EXPR7-SMP-STOP"
+      ],
+      [
+       "10m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is the standard form of 3x + 5x^2 - 9?",
+     "hint": "The degrees are 1, 2 and 0.",
+     "opts": [
+      [
+       "-9 + 3x + 5x^2",
+       "ALG-EXPR7-SMP-ORDER"
+      ],
+      [
+       "5x^2 + 3x + 9",
+       "ALG-EXPR7-SMP-SIGN"
+      ],
+      [
+       "8x^3 - 9",
+       "ALG-EXPR7-SMP-UNLIKE"
+      ],
+      [
+       "5x^2 + 3x - 9",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which expression is in standard form?",
+     "hint": "The degrees must go down from left to right.",
+     "opts": [
+      [
+       "8 + 6x + 9x^2",
+       "ALG-EXPR7-SMP-ORDER"
+      ],
+      [
+       "9x^2 + 8 + 6x",
+       "ALG-EXPR7-SMP-ORDER"
+      ],
+      [
+       "9x^2 + 6x + 8",
+       null
+      ],
+      [
+       "6x + 8 + 9x^2",
+       "ALG-EXPR7-SMP-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Simplify 4a + 3 - 2a.",
+     "hint": "Which two terms are like?",
+     "check": "all(4*a + 3 - 2*a == 2*a + 3 for a in range(-5, 6))",
+     "opts": [
+      [
+       "5a",
+       "ALG-EXPR7-SMP-UNLIKE"
+      ],
+      [
+       "6a + 3",
+       "ALG-EXPR7-SMP-SIGN"
+      ],
+      [
+       "2a + 3",
+       null
+      ],
+      [
+       "4a - 2a + 3",
+       "ALG-EXPR7-SMP-STOP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Simplify 8x^2 - 3xy + 5xy - 2x^2.",
+     "hint": "Move each term with its sign.",
+     "check": "all(8*x**2 - 3*x*y + 5*x*y - 2*x**2 == 6*x**2 + 2*x*y for x in range(-4, 5) for y in range(-4, 5))",
+     "opts": [
+      [
+       "10x^2 + 8xy",
+       "ALG-EXPR7-SMP-SIGN"
+      ],
+      [
+       "6x^2 + 2xy",
+       null
+      ],
+      [
+       "6x^2 + 8xy",
+       "ALG-EXPR7-SMP-SIGN"
+      ],
+      [
+       "8x^3y",
+       "ALG-EXPR7-SMP-UNLIKE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Simplify 7 + 2x^2 - 3x + x^2 - 2 and write it in standard form.",
+     "hint": "Join the like terms, and then arrange.",
+     "check": "all(7 + 2*x**2 - 3*x + x**2 - 2 == 3*x**2 - 3*x + 5 for x in range(-5, 6))",
+     "opts": [
+      [
+       "5 - 3x + 3x^2",
+       "ALG-EXPR7-SMP-ORDER"
+      ],
+      [
+       "3x^2 - 3x + 9",
+       "ALG-EXPR7-SMP-SIGN"
+      ],
+      [
+       "3x^2 - 3x + 5",
+       null
+      ],
+      [
+       "3x^2 + 2x",
+       "ALG-EXPR7-SMP-UNLIKE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Is 9x^3 + 15x + 3 in standard form?",
+     "hint": "Write the degree of each term.",
+     "check": "3 > 1 and 1 > 0",
+     "opts": [
+      [
+       "No, as the term with x^2 is missing",
+       "ALG-EXPR7-SMP-GAP"
+      ],
+      [
+       "Yes, as the degrees 3, 1 and 0 go down",
+       null
+      ],
+      [
+       "No, as 15 is greater than 9",
+       "ALG-EXPR7-SMP-ORDER"
+      ],
+      [
+       "No, as 9x^3 and 15x must still be joined",
+       "ALG-EXPR7-SMP-UNLIKE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which expression is in standard form?",
+     "hint": "Look at the degrees, not at the numbers.",
+     "check": "3 > 2 > 1 and not (2 > 1 > 3) and not (1 > 2 > 3)",
+     "opts": [
+      [
+       "None, as each of them has no number term",
+       "ALG-EXPR7-SMP-GAP"
+      ],
+      [
+       "3x + 15x^2 + x^3",
+       "ALG-EXPR7-SMP-ORDER"
+      ],
+      [
+       "15x^2 + 3x + x^3",
+       "ALG-EXPR7-SMP-ORDER"
+      ],
+      [
+       "x^3 + 15x^2 + 3x",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Step 1: 6y + 4 - 2y - 7. Step 2: (6y + 2y) + (4 - 7). Step 3: 8y - 3. Which statement about this work is correct?",
+     "hint": "Follow each term of Step 1 into Step 2.",
+     "check": "all(6*y + 4 - 2*y - 7 == (6*y - 2*y) + (4 - 7) for y in range(-5, 6)) and 6*1 + 4 - 2*1 - 7 != 8*1 - 3",
+     "opts": [
+      [
+       "All the steps are right",
+       "ALG-EXPR7-SMP-SIGN"
+      ],
+      [
+       "Steps 2 and 3 are not needed, as Step 1 is simplified",
+       "ALG-EXPR7-SMP-STOP"
+      ],
+      [
+       "Step 2 is wrong, as it should have 6y - 2y",
+       null
+      ],
+      [
+       "Step 3 is not finished, as 8y - 3 is 5y",
+       "ALG-EXPR7-SMP-UNLIKE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "7x^2 + □ - 2x^2 + 3 becomes 4x^2 + 3 when it is simplified. Which term goes in the box?",
+     "hint": "Join 7x^2 and -2x^2 first.",
+     "check": "all(7*x**2 + (-x**2) - 2*x**2 + 3 == 4*x**2 + 3 for x in range(-5, 6))",
+     "opts": [
+      [
+       "-1",
+       "ALG-EXPR7-SMP-UNLIKE"
+      ],
+      [
+       "-x^2",
+       null
+      ],
+      [
+       "x^2",
+       "ALG-EXPR7-SMP-SIGN"
+      ],
+      [
+       "-5x^2",
+       "ALG-EXPR7-SMP-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Which is the standard form of 4 + x^2y^2 + x^3 - 6xy?",
+     "hint": "For x^2y^2 and xy, add the exponents.",
+     "check": "(2 + 2 > 3 and 3 > 1 + 1 and 1 + 1 > 0)",
+     "opts": [
+      [
+       "x^2y^2 + x^3 - 6xy + 4",
+       null
+      ],
+      [
+       "4 - 6xy + x^3 + x^2y^2",
+       "ALG-EXPR7-SMP-ORDER"
+      ],
+      [
+       "x^2y^2 + x^3 + 6xy + 4",
+       "ALG-EXPR7-SMP-SIGN"
+      ],
+      [
+       "x^3 + x^2y^2 - 6xy + 4",
+       "ALG-EXPR7-SMP-ORDER"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "10.8",
+   "seq": 8,
+   "facts_from": "pp. 203-205",
+   "name": "Value of an expression",
+   "mistakes": [
+    {
+     "code": "ALG-EXPR7-VAL-MINUS",
+     "short": "SE",
+     "text": "Loses or keeps a minus sign wrongly: takes (-1)^2 as -1, -9 × (-3) as -27, or adds a term that should be taken away"
+    },
+    {
+     "code": "ALG-EXPR7-VAL-JOIN",
+     "short": "NOT",
+     "text": "Does not multiply the number by the value of the letter: for 4x with x = 3 writes 43 or adds 4 + 3, instead of 4 × 3"
+    },
+    {
+     "code": "ALG-EXPR7-VAL-ORDER",
+     "short": "STEP",
+     "text": "Works in the wrong order: multiplies before using the exponent (3x^2 as (3x)^2), or adds before multiplying (2x + 7 as 2(x + 7))"
+    },
+    {
+     "code": "ALG-EXPR7-VAL-TWICE",
+     "short": "CON",
+     "text": "Takes x^2 as 2 × x instead of x × x"
+    },
+    {
+     "code": "ALG-EXPR7-VAL-SWAP",
+     "short": "CE",
+     "text": "Puts the values in the wrong letters: uses the value of y for x and the value of x for y"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the value of 4x^2 when x = 3.",
+     "hint": "Find 3^2 first.",
+     "check": "4*3**2 == 36",
+     "opts": [
+      [
+       "36",
+       null
+      ],
+      [
+       "144",
+       "ALG-EXPR7-VAL-ORDER"
+      ],
+      [
+       "24",
+       "ALG-EXPR7-VAL-TWICE"
+      ],
+      [
+       "13",
+       "ALG-EXPR7-VAL-JOIN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the value of 2x + 7 when x = 5.",
+     "hint": "2x means 2 × x.",
+     "check": "2*5 + 7 == 17",
+     "opts": [
+      [
+       "17",
+       null
+      ],
+      [
+       "32",
+       "ALG-EXPR7-VAL-JOIN"
+      ],
+      [
+       "14",
+       "ALG-EXPR7-VAL-JOIN"
+      ],
+      [
+       "24",
+       "ALG-EXPR7-VAL-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the value of -9x when x = -3.",
+     "hint": "A negative number times a negative number is positive.",
+     "check": "-9*(-3) == 27",
+     "opts": [
+      [
+       "-27",
+       "ALG-EXPR7-VAL-MINUS"
+      ],
+      [
+       "27",
+       null
+      ],
+      [
+       "-12",
+       "ALG-EXPR7-VAL-JOIN"
+      ],
+      [
+       "-93",
+       "ALG-EXPR7-VAL-JOIN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the value of 3x^2 when x = -1.",
+     "hint": "What is (-1) × (-1)?",
+     "check": "3*(-1)**2 == 3",
+     "opts": [
+      [
+       "-3",
+       "ALG-EXPR7-VAL-MINUS"
+      ],
+      [
+       "9",
+       "ALG-EXPR7-VAL-ORDER"
+      ],
+      [
+       "-6",
+       "ALG-EXPR7-VAL-TWICE"
+      ],
+      [
+       "3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the value of 4x - 3y + 5 when x = 1 and y = 2.",
+     "hint": "Write 1 for x and 2 for y.",
+     "check": "4*1 - 3*2 + 5 == 3",
+     "opts": [
+      [
+       "10",
+       "ALG-EXPR7-VAL-SWAP"
+      ],
+      [
+       "14",
+       "ALG-EXPR7-VAL-JOIN"
+      ],
+      [
+       "15",
+       "ALG-EXPR7-VAL-MINUS"
+      ],
+      [
+       "3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the value of x^2 - 2y when x = 3 and y = 4.",
+     "hint": "x^2 is x × x.",
+     "check": "3**2 - 2*4 == 1",
+     "opts": [
+      [
+       "10",
+       "ALG-EXPR7-VAL-SWAP"
+      ],
+      [
+       "-2",
+       "ALG-EXPR7-VAL-TWICE"
+      ],
+      [
+       "1",
+       null
+      ],
+      [
+       "-15",
+       "ALG-EXPR7-VAL-JOIN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the value of 2x^2 + 6x - 4 when x = -2.",
+     "hint": "Work out the three parts one by one.",
+     "check": "2*(-2)**2 + 6*(-2) - 4 == -8",
+     "opts": [
+      [
+       "16",
+       "ALG-EXPR7-VAL-MINUS"
+      ],
+      [
+       "-8",
+       null
+      ],
+      [
+       "0",
+       "ALG-EXPR7-VAL-ORDER"
+      ],
+      [
+       "6",
+       "ALG-EXPR7-VAL-JOIN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A taxi ride of k kilometres costs 30 + 12k rupees. What is the cost of a ride of 5 kilometres?",
+     "hint": "Multiply before you add.",
+     "check": "30 + 12*5 == 90",
+     "opts": [
+      [
+       "Rs 90",
+       null
+      ],
+      [
+       "Rs 210",
+       "ALG-EXPR7-VAL-ORDER"
+      ],
+      [
+       "Rs 155",
+       "ALG-EXPR7-VAL-JOIN"
+      ],
+      [
+       "Rs 47",
+       "ALG-EXPR7-VAL-JOIN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which expression has the value -9 when x = -3?",
+     "hint": "Put -3 in each one, and watch the signs.",
+     "check": "3*(-3) == -9 and (-3)**2 == 9 and -3*(-3) == 9 and -6*(-3) == 18",
+     "opts": [
+      [
+       "-3x",
+       "ALG-EXPR7-VAL-MINUS"
+      ],
+      [
+       "x^2",
+       "ALG-EXPR7-VAL-MINUS"
+      ],
+      [
+       "3x",
+       null
+      ],
+      [
+       "-6x",
+       "ALG-EXPR7-VAL-JOIN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Raju finds the value of 2x^2 when x = -4. He writes 2 × (-4) = -8, and then (-8)^2 = 64. What is the best reply?",
+     "hint": "What does the small 2 belong to?",
+     "check": "2*(-4)**2 == 32",
+     "opts": [
+      [
+       "He should square first: 2 × 16 = 32",
+       null
+      ],
+      [
+       "He should square first: 2 × (-16) = -32",
+       "ALG-EXPR7-VAL-MINUS"
+      ],
+      [
+       "He should find (-4)^2 = -8 first, so it is -16",
+       "ALG-EXPR7-VAL-TWICE"
+      ],
+      [
+       "He is right, as he worked from left to right",
+       "ALG-EXPR7-VAL-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The value of 3x + k is 1 when x = -2. What is k?",
+     "hint": "Find 3x first.",
+     "check": "[k for k in range(-60, 60) if 3*(-2) + k == 1] == [7]",
+     "opts": [
+      [
+       "-5",
+       "ALG-EXPR7-VAL-MINUS"
+      ],
+      [
+       "7",
+       null
+      ],
+      [
+       "0",
+       "ALG-EXPR7-VAL-JOIN"
+      ],
+      [
+       "33",
+       "ALG-EXPR7-VAL-JOIN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "If a = 2 and b = -3, which of these has the greatest value?",
+     "hint": "Find all four values.",
+     "check": "max((2**2, \"a^2\"), ((-3)**2, \"b^2\"), (2*(-3), \"ab\"), (2 - (-3), \"a - b\")) == (9, \"b^2\")",
+     "opts": [
+      [
+       "a - b",
+       "ALG-EXPR7-VAL-TWICE"
+      ],
+      [
+       "a^2",
+       "ALG-EXPR7-VAL-SWAP"
+      ],
+      [
+       "b^2",
+       null
+      ],
+      [
+       "ab",
+       "ALG-EXPR7-VAL-MINUS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "10.9",
+   "seq": 9,
+   "facts_from": "pp. 205-207",
+   "name": "Addition of algebraic expressions",
+   "mistakes": [
+    {
+     "code": "ALG-EXPR7-ADD-COLUMN",
+     "short": "CON",
+     "text": "Adds unlike terms together: goes by the place of the terms, first with first and second with second, or joins all the numbers, instead of adding like terms only"
+    },
+    {
+     "code": "ALG-EXPR7-ADD-SIGN",
+     "short": "SE",
+     "text": "Loses the minus sign of a term when adding, or keeps the old sign where it should change"
+    },
+    {
+     "code": "ALG-EXPR7-ADD-MISS",
+     "short": "STEP",
+     "text": "Leaves a term out of the answer, mostly one that has no like term to go with it"
+    },
+    {
+     "code": "ALG-EXPR7-ADD-EXP",
+     "short": "CON",
+     "text": "Adds the exponents of like terms as well: x + x as x^2, or x^2 + 4x^2 as 5x^4"
+    },
+    {
+     "code": "ALG-EXPR7-ADD-WORDS",
+     "short": "CON",
+     "text": "Turns the words into a wrong sum: takes \"9 more\" as 9 times, \"4 less\" as 4 more, \"the sum is\" as something to add, or leaves out a part of the total that is asked"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Add 2x + 3 and 5x + 4.",
+     "hint": "Add the x terms, and then the numbers.",
+     "check": "all((2*x + 3) + (5*x + 4) == 7*x + 7 for x in range(-5, 6))",
+     "opts": [
+      [
+       "14x",
+       "ALG-EXPR7-ADD-COLUMN"
+      ],
+      [
+       "7x^2 + 7",
+       "ALG-EXPR7-ADD-EXP"
+      ],
+      [
+       "7x",
+       "ALG-EXPR7-ADD-MISS"
+      ],
+      [
+       "7x + 7",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Add 4x^2 + 3x - 5 and 2x^2 + 8.",
+     "hint": "Which term of the second expression goes with -5?",
+     "check": "all((4*x**2 + 3*x - 5) + (2*x**2 + 8) == 6*x**2 + 3*x + 3 for x in range(-5, 6))",
+     "opts": [
+      [
+       "6x^2 + 3x + 3",
+       null
+      ],
+      [
+       "6x^2 + 11x - 5",
+       "ALG-EXPR7-ADD-COLUMN"
+      ],
+      [
+       "6x^2 + 3",
+       "ALG-EXPR7-ADD-MISS"
+      ],
+      [
+       "6x^2 + 3x + 13",
+       "ALG-EXPR7-ADD-SIGN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "You add 5x^2 - 2x + 1 and x^2 + 7 in columns. Where should 7 be written?",
+     "hint": "Like terms come in the same column.",
+     "opts": [
+      [
+       "Below 5x^2, in the first column",
+       "ALG-EXPR7-ADD-COLUMN"
+      ],
+      [
+       "Nowhere, as it has no like term",
+       "ALG-EXPR7-ADD-MISS"
+      ],
+      [
+       "Below 1, as both are numbers",
+       null
+      ],
+      [
+       "Below -2x, as both are second terms",
+       "ALG-EXPR7-ADD-COLUMN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Add x + 2y and 3x + 4y.",
+     "hint": "x is 1x.",
+     "check": "all((x + 2*y) + (3*x + 4*y) == 4*x + 6*y for x in range(5) for y in range(5))",
+     "opts": [
+      [
+       "4x + 6y",
+       null
+      ],
+      [
+       "10xy",
+       "ALG-EXPR7-ADD-COLUMN"
+      ],
+      [
+       "4x^2 + 6y^2",
+       "ALG-EXPR7-ADD-EXP"
+      ],
+      [
+       "3x + 6y",
+       "ALG-EXPR7-ADD-MISS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Sameera has x mangoes. Padma has 9 more than Sameera. How many do they have together?",
+     "hint": "Write Padma's mangoes first.",
+     "check": "all(x + (x + 9) == 2*x + 9 for x in range(10))",
+     "opts": [
+      [
+       "x + 9",
+       "ALG-EXPR7-ADD-WORDS"
+      ],
+      [
+       "x^2 + 9",
+       "ALG-EXPR7-ADD-EXP"
+      ],
+      [
+       "10x",
+       "ALG-EXPR7-ADD-WORDS"
+      ],
+      [
+       "2x + 9",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Add 3a - 4b and 5c - 7a + 2b.",
+     "hint": "Put the a terms together, and then the b terms.",
+     "check": "all((3*a - 4*b) + (5*c - 7*a + 2*b) == -4*a - 2*b + 5*c for a in range(4) for b in range(4) for c in range(4))",
+     "opts": [
+      [
+       "10a + 6b + 5c",
+       "ALG-EXPR7-ADD-SIGN"
+      ],
+      [
+       "-4a - 2b + 5c",
+       null
+      ],
+      [
+       "-4a - 2b",
+       "ALG-EXPR7-ADD-MISS"
+      ],
+      [
+       "8ac - 11ab + 2b",
+       "ALG-EXPR7-ADD-COLUMN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Imran got x marks. Raju got 11 marks more than Imran. Rahul got 4 marks less than Raju and Imran got together. How many marks did Rahul get?",
+     "hint": "First add the marks of Raju and Imran.",
+     "check": "all(x + (x + 11) - 4 == 2*x + 7 for x in range(50))",
+     "opts": [
+      [
+       "2x + 15",
+       "ALG-EXPR7-ADD-WORDS"
+      ],
+      [
+       "x^2 + 7",
+       "ALG-EXPR7-ADD-EXP"
+      ],
+      [
+       "x + 7",
+       "ALG-EXPR7-ADD-WORDS"
+      ],
+      [
+       "2x + 7",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A rectangle is 6x + y long and 3x - 2y wide. What is its perimeter?",
+     "hint": "Add all four sides.",
+     "check": "all(2*((6*x + y) + (3*x - 2*y)) == 18*x - 2*y for x in range(5) for y in range(5))",
+     "opts": [
+      [
+       "18x + 6y",
+       "ALG-EXPR7-ADD-SIGN"
+      ],
+      [
+       "18x - 2y",
+       null
+      ],
+      [
+       "18x^4 - 2y^4",
+       "ALG-EXPR7-ADD-EXP"
+      ],
+      [
+       "9x - y",
+       "ALG-EXPR7-ADD-WORDS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Riya adds 5x^2 + 2x and x^2 - 6, and gets 6x^2 - 4x. What should she do?",
+     "hint": "How did she get -4x?",
+     "check": "all((5*x**2 + 2*x) + (x**2 - 6) == 6*x**2 + 2*x - 6 for x in range(-5, 6))",
+     "opts": [
+      [
+       "Use 6 in place of -6: 6x^2 + 2x + 6",
+       "ALG-EXPR7-ADD-SIGN"
+      ],
+      [
+       "Keep 2x and -6 apart: 6x^2 + 2x - 6",
+       null
+      ],
+      [
+       "Drop 2x and -6, as they have no partner: 6x^2",
+       "ALG-EXPR7-ADD-MISS"
+      ],
+      [
+       "Add the exponents too: 6x^4 + 2x - 6",
+       "ALG-EXPR7-ADD-EXP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The sum of two expressions is 7x^2 + 3x - 2. One of them is 4x^2 - x + 5. What is the other?",
+     "hint": "Other = sum - the one you know.",
+     "check": "all((3*x**2 + 4*x - 7) + (4*x**2 - x + 5) == 7*x**2 + 3*x - 2 for x in range(-5, 6))",
+     "opts": [
+      [
+       "3x^2 + 2x + 3",
+       "ALG-EXPR7-ADD-SIGN"
+      ],
+      [
+       "3x^2 + 4x",
+       "ALG-EXPR7-ADD-MISS"
+      ],
+      [
+       "3x^2 + 4x - 7",
+       null
+      ],
+      [
+       "11x^2 + 2x + 3",
+       "ALG-EXPR7-ADD-WORDS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Hari and Gita add 6 + x^2 and 4x^2 + 3x. Hari gets 5x^2 + 3x + 6. Gita says that 6 + 4x^2 is 10x^2 and x^2 + 3x is 4x^3. Whose way is right?",
+     "hint": "Put x = 1 and x = 2 to test.",
+     "check": "all((6 + x**2) + (4*x**2 + 3*x) == 5*x**2 + 3*x + 6 for x in range(-5, 6)) and (6 + 2**2) + (4*2**2 + 3*2) != 10*2**2 + 4*2**3",
+     "opts": [
+      [
+       "Gita's, as the first term goes with the first term",
+       "ALG-EXPR7-ADD-COLUMN"
+      ],
+      [
+       "No one's, as 3x and 6 have no partner and must go",
+       "ALG-EXPR7-ADD-MISS"
+      ],
+      [
+       "No one's, as x^2 + 4x^2 is 5x^4",
+       "ALG-EXPR7-ADD-EXP"
+      ],
+      [
+       "Hari's, as he added only like terms",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A notebook costs x + 4 rupees and a pen costs 2x - 3 rupees. What is the cost of 2 notebooks and 1 pen?",
+     "hint": "Take the notebook twice.",
+     "check": "all((x + 4) + (x + 4) + (2*x - 3) == 4*x + 5 for x in range(2, 40))",
+     "opts": [
+      [
+       "4x + 5",
+       null
+      ],
+      [
+       "4x + 11",
+       "ALG-EXPR7-ADD-SIGN"
+      ],
+      [
+       "3x + 1",
+       "ALG-EXPR7-ADD-WORDS"
+      ],
+      [
+       "4x^3 + 5",
+       "ALG-EXPR7-ADD-EXP"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "10.10",
+   "seq": 10,
+   "facts_from": "pp. 207-210",
+   "name": "Subtraction of algebraic expressions",
+   "mistakes": [
+    {
+     "code": "ALG-EXPR7-SUB-FIRST",
+     "short": "SE",
+     "text": "Changes the sign of only the first term of the expression that is taken away, instead of every term"
+    },
+    {
+     "code": "ALG-EXPR7-SUB-KEEP",
+     "short": "CON",
+     "text": "Changes no sign at all, and so adds the expression instead of taking it away"
+    },
+    {
+     "code": "ALG-EXPR7-SUB-ORDER",
+     "short": "CON",
+     "text": "Takes away the wrong way round: for \"subtract A from B\" works A - B, or thinks that A - B and B - A are the same"
+    },
+    {
+     "code": "ALG-EXPR7-SUB-MISS",
+     "short": "STEP",
+     "text": "Leaves out a term, mostly one that has no like term in the other expression"
+    },
+    {
+     "code": "ALG-EXPR7-SUB-UNLIKE",
+     "short": "CON",
+     "text": "Joins unlike terms, for example a letter term with a number, instead of keeping them apart"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is the additive inverse of 6x^2 - 4x + 5?",
+     "hint": "The two expressions must add up to 0.",
+     "opts": [
+      [
+       "-6x^2 - 4x + 5",
+       "ALG-EXPR7-SUB-FIRST"
+      ],
+      [
+       "5 - 4x + 6x^2",
+       "ALG-EXPR7-SUB-KEEP"
+      ],
+      [
+       "-6x^2 + 4x - 5",
+       null
+      ],
+      [
+       "-6x^2 + 4x",
+       "ALG-EXPR7-SUB-MISS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Subtract 2x + 3 from 7x + 8.",
+     "hint": "Start with 7x + 8, and take away both terms.",
+     "check": "all((7*x + 8) - (2*x + 3) == 5*x + 5 for x in range(-5, 6))",
+     "opts": [
+      [
+       "5x + 11",
+       "ALG-EXPR7-SUB-FIRST"
+      ],
+      [
+       "-5x - 5",
+       "ALG-EXPR7-SUB-ORDER"
+      ],
+      [
+       "9x + 11",
+       "ALG-EXPR7-SUB-KEEP"
+      ],
+      [
+       "5x + 5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is the same as 8a - (3a - 2b)?",
+     "hint": "Change the sign of every term in the bracket.",
+     "opts": [
+      [
+       "8a - 3a + 2b",
+       null
+      ],
+      [
+       "8a - 3a - 2b",
+       "ALG-EXPR7-SUB-FIRST"
+      ],
+      [
+       "8a + 3a - 2b",
+       "ALG-EXPR7-SUB-KEEP"
+      ],
+      [
+       "3a - 2b - 8a",
+       "ALG-EXPR7-SUB-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Subtract 4y - 1 from 6y + 2.",
+     "hint": "Taking away -1 is the same as adding 1.",
+     "check": "all((6*y + 2) - (4*y - 1) == 2*y + 3 for y in range(-5, 6))",
+     "opts": [
+      [
+       "2y + 1",
+       "ALG-EXPR7-SUB-FIRST"
+      ],
+      [
+       "2y + 3",
+       null
+      ],
+      [
+       "10y + 1",
+       "ALG-EXPR7-SUB-KEEP"
+      ],
+      [
+       "5y",
+       "ALG-EXPR7-SUB-UNLIKE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Take away 3a from 5a + 4b.",
+     "hint": "What happens to 4b?",
+     "check": "all((5*a + 4*b) - 3*a == 2*a + 4*b for a in range(5) for b in range(5))",
+     "opts": [
+      [
+       "2a",
+       "ALG-EXPR7-SUB-MISS"
+      ],
+      [
+       "6ab",
+       "ALG-EXPR7-SUB-UNLIKE"
+      ],
+      [
+       "8a + 4b",
+       "ALG-EXPR7-SUB-KEEP"
+      ],
+      [
+       "2a + 4b",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Subtract 3a + 4b - 2c from 6a - 2b + 3c.",
+     "hint": "Write the additive inverse of 3a + 4b - 2c first.",
+     "check": "all((6*a - 2*b + 3*c) - (3*a + 4*b - 2*c) == 3*a - 6*b + 5*c for a in range(4) for b in range(4) for c in range(4))",
+     "opts": [
+      [
+       "3a + 2b + c",
+       "ALG-EXPR7-SUB-FIRST"
+      ],
+      [
+       "3a - 6b + 5c",
+       null
+      ],
+      [
+       "-3a + 6b - 5c",
+       "ALG-EXPR7-SUB-ORDER"
+      ],
+      [
+       "9a + 2b + c",
+       "ALG-EXPR7-SUB-KEEP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Subtract 3m^2 + 4 from 4m^2 + 7m - 3.",
+     "hint": "Which term has no like term?",
+     "check": "all((4*m**2 + 7*m - 3) - (3*m**2 + 4) == m**2 + 7*m - 7 for m in range(-5, 6))",
+     "opts": [
+      [
+       "m^2 + 3m - 3",
+       "ALG-EXPR7-SUB-UNLIKE"
+      ],
+      [
+       "m^2 - 7",
+       "ALG-EXPR7-SUB-MISS"
+      ],
+      [
+       "m^2 + 7m + 1",
+       "ALG-EXPR7-SUB-FIRST"
+      ],
+      [
+       "m^2 + 7m - 7",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A rope is 9x + 5 metres long. A piece of 4x - 2 metres is cut off. How many metres are left?",
+     "hint": "Put the piece in a bracket, with a minus sign before it.",
+     "check": "all((9*x + 5) - (4*x - 2) == 5*x + 7 for x in range(1, 20))",
+     "opts": [
+      [
+       "5x + 3",
+       "ALG-EXPR7-SUB-FIRST"
+      ],
+      [
+       "5x + 7",
+       null
+      ],
+      [
+       "13x + 3",
+       "ALG-EXPR7-SUB-KEEP"
+      ],
+      [
+       "12x",
+       "ALG-EXPR7-SUB-UNLIKE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "To find (5x^2 - 3xy) - (3x^2 - xy), Tara gets 2x^2 - 4xy. What went wrong?",
+     "hint": "What should -(-xy) become?",
+     "check": "all((5*n - 3*k) - (3*n - k) == 2*n - 2*k for n in range(5) for k in range(5))",
+     "opts": [
+      [
+       "The sign of -xy was not changed",
+       null
+      ],
+      [
+       "She should take the first expression from the second",
+       "ALG-EXPR7-SUB-ORDER"
+      ],
+      [
+       "Nothing, as only the sign of 3x^2 changes",
+       "ALG-EXPR7-SUB-FIRST"
+      ],
+      [
+       "No sign should change, so it is 8x^2 - 4xy",
+       "ALG-EXPR7-SUB-KEEP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "What should be added to 1 + 2x - 3x^2 to get x^2 - x - 1?",
+     "hint": "Take the first expression away from the second.",
+     "check": "all((1 + 2*x - 3*x**2) + (4*x**2 - 3*x - 2) == x**2 - x - 1 for x in range(-5, 6))",
+     "opts": [
+      [
+       "-4x^2 + 3x + 2",
+       "ALG-EXPR7-SUB-ORDER"
+      ],
+      [
+       "4x^2 - 3x - 2",
+       null
+      ],
+      [
+       "-2x^2 + x",
+       "ALG-EXPR7-SUB-KEEP"
+      ],
+      [
+       "-2x^2 + x - 2",
+       "ALG-EXPR7-SUB-FIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "What should be taken away from 3x^2 + 5xy + 20 to get -x^2 + 6xy + 20?",
+     "hint": "First expression - what is left = what was taken away.",
+     "check": "all((3*x**2 + 5*x*y + 20) - (4*x**2 - x*y) == -x**2 + 6*x*y + 20 for x in range(-4, 5) for y in range(-4, 5))",
+     "opts": [
+      [
+       "4x^2 - xy",
+       null
+      ],
+      [
+       "-4x^2 + xy",
+       "ALG-EXPR7-SUB-ORDER"
+      ],
+      [
+       "4x^2 + 11xy + 40",
+       "ALG-EXPR7-SUB-FIRST"
+      ],
+      [
+       "2x^2 + 11xy + 40",
+       "ALG-EXPR7-SUB-KEEP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "For two expressions A and B, A - B = 4x - 9. What is B - A?",
+     "hint": "Try it with numbers: 7 - 4 and 4 - 7.",
+     "check": "all((b - a) == -4*x + 9 for x in range(-5, 6) for b in range(-3, 4) for a in [b + 4*x - 9])",
+     "opts": [
+      [
+       "4x - 9",
+       "ALG-EXPR7-SUB-ORDER"
+      ],
+      [
+       "-4x + 9",
+       null
+      ],
+      [
+       "-4x - 9",
+       "ALG-EXPR7-SUB-FIRST"
+      ],
+      [
+       "5x",
+       "ALG-EXPR7-SUB-UNLIKE"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

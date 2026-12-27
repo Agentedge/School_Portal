@@ -1,0 +1,1007 @@
+{
+ "class": 7,
+ "subject": "Mathematics",
+ "chapter_no": 5,
+ "chapter_name": "Triangle and Its Properties",
+ "source": "SCERT Telangana, Mathematics Class VII, English medium, 2025-26 edition, Chapter 5 Triangle and its Properties, pp. 95-110 (sections 5.4, 5.5.1 and 5.5.2, Exercises 5.2 to 5.4, Looking Back)",
+ "block": "B - medians, angle sum and exterior angle",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "5.4",
+   "seq": 4,
+   "facts_from": "pp. 95-96, 110",
+   "name": "Medians of a triangle",
+   "mistakes": [
+    {
+     "code": "GEO-TRI7-MED-PERP",
+     "short": "CON",
+     "text": "Mixes up median with altitude: thinks a median must be perpendicular to the side, or that medians meet where altitudes meet, instead of looking for the mid-point of the side"
+    },
+    {
+     "code": "GEO-TRI7-MED-ANGLE",
+     "short": "CON",
+     "text": "Thinks a median cuts the angle at the vertex into two equal angles, or makes two halves that match exactly, instead of only halving the opposite side"
+    },
+    {
+     "code": "GEO-TRI7-MED-OUTSIDE",
+     "short": "CON",
+     "text": "Thinks a median or the centroid can lie outside the triangle or along a side, as an altitude can, instead of always inside"
+    },
+    {
+     "code": "GEO-TRI7-MED-MIDS",
+     "short": "CON",
+     "text": "Uses only the mid-points: joins the mid-points of two sides, or takes a mid-point as the centroid, instead of joining a vertex to the mid-point of the opposite side"
+    },
+    {
+     "code": "GEO-TRI7-MED-HALF",
+     "short": "CE",
+     "text": "Goes wrong with the half: takes the whole side for the half, doubles in place of halving, halves in place of doubling, or halves once too often"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is a median of a triangle?",
+     "hint": "The word \"mid-point\" is important here.",
+     "opts": [
+      [
+       "A line segment from a vertex to the mid-point of the opposite side",
+       null
+      ],
+      [
+       "A line segment from a vertex that cuts the angle there into two equal parts",
+       "GEO-TRI7-MED-ANGLE"
+      ],
+      [
+       "A line segment that joins the mid-points of two sides",
+       "GEO-TRI7-MED-MIDS"
+      ],
+      [
+       "A line segment from a vertex that is perpendicular to the opposite side",
+       "GEO-TRI7-MED-PERP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "How many medians does an obtuse-angled triangle have?",
+     "hint": "How many vertices does it have?",
+     "opts": [
+      [
+       "3, one from each vertex",
+       null
+      ],
+      [
+       "1, as the other two would fall outside it",
+       "GEO-TRI7-MED-OUTSIDE"
+      ],
+      [
+       "1, the line that halves the obtuse angle",
+       "GEO-TRI7-MED-ANGLE"
+      ],
+      [
+       "3, each one joining two mid-points",
+       "GEO-TRI7-MED-MIDS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "AD is a median of triangle ABC, and D is on BC. BC is 14 cm. How long is BD?",
+     "hint": "D is the mid-point of BC.",
+     "check": "14/2 == 7",
+     "opts": [
+      [
+       "7 cm",
+       null
+      ],
+      [
+       "14 cm",
+       "GEO-TRI7-MED-HALF"
+      ],
+      [
+       "It cannot be found, as a median tells us only that angle ADB is 90°",
+       "GEO-TRI7-MED-PERP"
+      ],
+      [
+       "28 cm",
+       "GEO-TRI7-MED-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Where do the three medians of a right-angled triangle meet?",
+     "hint": "This point is called the centroid.",
+     "opts": [
+      [
+       "At one point outside the triangle",
+       "GEO-TRI7-MED-OUTSIDE"
+      ],
+      [
+       "At one point inside the triangle",
+       null
+      ],
+      [
+       "At the vertex with the right angle",
+       "GEO-TRI7-MED-PERP"
+      ],
+      [
+       "At the mid-point of the longest side",
+       "GEO-TRI7-MED-MIDS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In triangle ABC, D is the mid-point of BC. E is another point on BC, and AE is perpendicular to BC. Which line is a median?",
+     "hint": "Which line goes from a vertex to a mid-point?",
+     "opts": [
+      [
+       "Both AD and AE",
+       "GEO-TRI7-MED-PERP"
+      ],
+      [
+       "AE",
+       "GEO-TRI7-MED-PERP"
+      ],
+      [
+       "The line from D to the mid-point of AB",
+       "GEO-TRI7-MED-MIDS"
+      ],
+      [
+       "AD",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In triangle ABC, the medians are AD, BE and CF. BC is 10 cm, CA is 8 cm and AB is 12 cm. What is BD + CE + AF?",
+     "hint": "Each of the three is half of one side.",
+     "check": "10/2 + 8/2 + 12/2 == 15",
+     "opts": [
+      [
+       "7.5 cm",
+       "GEO-TRI7-MED-HALF"
+      ],
+      [
+       "30 cm",
+       "GEO-TRI7-MED-HALF"
+      ],
+      [
+       "15 cm",
+       null
+      ],
+      [
+       "60 cm",
+       "GEO-TRI7-MED-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "D is a point on side BC of triangle ABC. AD is perpendicular to BC, BD is 6 cm and DC is 4 cm. Is AD a median?",
+     "hint": "Where should D be on BC?",
+     "check": "6 != 4 and (6 + 4)/2 == 5",
+     "opts": [
+      [
+       "We must first check if AD halves the angle at A",
+       "GEO-TRI7-MED-ANGLE"
+      ],
+      [
+       "Yes, because AD is perpendicular to BC",
+       "GEO-TRI7-MED-PERP"
+      ],
+      [
+       "No, because D is not the mid-point of BC",
+       null
+      ],
+      [
+       "No, because a median must join two mid-points",
+       "GEO-TRI7-MED-MIDS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Does a median always lie inside the triangle?",
+     "hint": "The mid-point of a side is always between its two ends.",
+     "opts": [
+      [
+       "No, it can be a side of a right-angled triangle",
+       "GEO-TRI7-MED-OUTSIDE"
+      ],
+      [
+       "Yes, in every kind of triangle",
+       null
+      ],
+      [
+       "Yes, but only if it is perpendicular to the side",
+       "GEO-TRI7-MED-PERP"
+      ],
+      [
+       "No, it can fall outside an obtuse-angled triangle",
+       "GEO-TRI7-MED-OUTSIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "AD is a median of triangle ABC, and D is on BC. BC is 20 cm and BD is (x + 4) cm. What is the value of x?",
+     "hint": "Find BD in centimetres first.",
+     "check": "6 + 4 == 20/2",
+     "opts": [
+      [
+       "6",
+       null
+      ],
+      [
+       "1",
+       "GEO-TRI7-MED-HALF"
+      ],
+      [
+       "16",
+       "GEO-TRI7-MED-HALF"
+      ],
+      [
+       "36",
+       "GEO-TRI7-MED-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "In a paper triangle ABC, AB is 13 cm and AC is 15 cm. Rina folds it so that B falls on C. The crease meets BC at D. She says the crease itself is the median from A. Is she right?",
+     "hint": "Every point on the crease is equally far from B and C. Is A such a point?",
+     "check": "13 != 15",
+     "opts": [
+      [
+       "Yes, as the crease cuts the angle at A into two equal parts",
+       "GEO-TRI7-MED-ANGLE"
+      ],
+      [
+       "Yes, as the crease is perpendicular to BC, and so is a median",
+       "GEO-TRI7-MED-PERP"
+      ],
+      [
+       "No, D is the mid-point, but the crease does not pass through A",
+       null
+      ],
+      [
+       "No, the median joins D to the mid-point of another side",
+       "GEO-TRI7-MED-MIDS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "AD is a median of triangle ABC, and D is on BC. AB is 9 cm and AC is 7 cm. How much more is the perimeter of triangle ABD than the perimeter of triangle ADC?",
+     "hint": "Write both perimeters. Which parts are the same in both?",
+     "check": "all((9 + ad + bd) - (7 + ad + bd) == 2 for ad in (4, 5, 6) for bd in (3, 5, 7))",
+     "opts": [
+      [
+       "2 cm",
+       null
+      ],
+      [
+       "0 cm, as a median makes two halves that match exactly",
+       "GEO-TRI7-MED-ANGLE"
+      ],
+      [
+       "1 cm",
+       "GEO-TRI7-MED-HALF"
+      ],
+      [
+       "4 cm",
+       "GEO-TRI7-MED-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "AD and BE are medians of triangle ABC. D is on BC and E is on CA. BD is 4 cm, CE is 3 cm, and the perimeter of the triangle is 26 cm. How long is AB?",
+     "hint": "Find BC and CA first.",
+     "check": "26 - 2*4 - 2*3 == 12 and 8 + 6 > 12",
+     "opts": [
+      [
+       "6 cm",
+       "GEO-TRI7-MED-HALF"
+      ],
+      [
+       "12 cm",
+       null
+      ],
+      [
+       "15 cm",
+       "GEO-TRI7-MED-HALF"
+      ],
+      [
+       "19 cm",
+       "GEO-TRI7-MED-HALF"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.5",
+   "seq": 5,
+   "facts_from": "pp. 96-103, 110",
+   "name": "Angle sum property of a triangle",
+   "mistakes": [
+    {
+     "code": "GEO-TRI7-ASP-TOTAL",
+     "short": "CON",
+     "text": "Uses the wrong total for the three angles, 90° or 360°, or thinks the total changes with the size of the triangle, instead of 180° for every triangle"
+    },
+    {
+     "code": "GEO-TRI7-ASP-STOP",
+     "short": "STEP",
+     "text": "Stops too soon: gives a sum or an angle found on the way, such as the sum of the two known angles, instead of going on to the angle asked for"
+    },
+    {
+     "code": "GEO-TRI7-ASP-LEAVEOUT",
+     "short": "STEP",
+     "text": "Subtracts only one angle from 180° and leaves out another one that is known, such as the right angle in a right-angled triangle"
+    },
+    {
+     "code": "GEO-TRI7-ASP-SHARE",
+     "short": "STEP",
+     "text": "Shares the total wrongly among the angles: gives all of them the same size, or divides by the wrong number of parts, instead of using the ratio or the facts given"
+    },
+    {
+     "code": "GEO-TRI7-ASP-KIND",
+     "short": "CON",
+     "text": "Thinks a triangle can have two right angles, two obtuse angles or one of each, or three angles all less than 60°"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "One triangle is small and another is very large. What are the sums of the three angles in them?",
+     "hint": "Does the size of a triangle change this sum?",
+     "opts": [
+      [
+       "90° in both",
+       "GEO-TRI7-ASP-TOTAL"
+      ],
+      [
+       "180° in both",
+       null
+      ],
+      [
+       "360° in both",
+       "GEO-TRI7-ASP-TOTAL"
+      ],
+      [
+       "180° in the small one and more in the large one",
+       "GEO-TRI7-ASP-TOTAL"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Two angles of a triangle are 30° and 45°. What is the third angle?",
+     "hint": "All three add up to 180°.",
+     "check": "30 + 45 + 105 == 180",
+     "opts": [
+      [
+       "15°",
+       "GEO-TRI7-ASP-TOTAL"
+      ],
+      [
+       "75°",
+       "GEO-TRI7-ASP-STOP"
+      ],
+      [
+       "105°",
+       null
+      ],
+      [
+       "150°",
+       "GEO-TRI7-ASP-LEAVEOUT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "One acute angle of a right-angled triangle is 35°. What is the other acute angle?",
+     "hint": "Which angle do you know without being told?",
+     "check": "90 + 35 + 55 == 180",
+     "opts": [
+      [
+       "125°",
+       "GEO-TRI7-ASP-STOP"
+      ],
+      [
+       "145°",
+       "GEO-TRI7-ASP-LEAVEOUT"
+      ],
+      [
+       "235°",
+       "GEO-TRI7-ASP-TOTAL"
+      ],
+      [
+       "55°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these can be the three angles of a triangle?",
+     "hint": "Add the three angles in each.",
+     "check": "38 + 102 + 40 == 180 and 30 + 20 + 40 == 90 and 120 + 130 + 110 == 360 and 90 + 90 + 10 != 180",
+     "opts": [
+      [
+       "30°, 20°, 40°",
+       "GEO-TRI7-ASP-TOTAL"
+      ],
+      [
+       "120°, 130°, 110°",
+       "GEO-TRI7-ASP-TOTAL"
+      ],
+      [
+       "90°, 90°, 10°",
+       "GEO-TRI7-ASP-KIND"
+      ],
+      [
+       "38°, 102°, 40°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "One angle of a triangle is 40°, and the other two angles are equal. How big is each of the equal angles?",
+     "hint": "What is left for the two of them together?",
+     "check": "40 + 70 + 70 == 180",
+     "opts": [
+      [
+       "25°",
+       "GEO-TRI7-ASP-TOTAL"
+      ],
+      [
+       "60°",
+       "GEO-TRI7-ASP-SHARE"
+      ],
+      [
+       "70°",
+       null
+      ],
+      [
+       "140°",
+       "GEO-TRI7-ASP-STOP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The angles of a triangle are in the ratio 2 : 3 : 5. What is the largest angle?",
+     "hint": "How many equal parts are there in all?",
+     "check": "180*5/(2 + 3 + 5) == 90",
+     "opts": [
+      [
+       "36°",
+       "GEO-TRI7-ASP-SHARE"
+      ],
+      [
+       "90°",
+       null
+      ],
+      [
+       "45°",
+       "GEO-TRI7-ASP-TOTAL"
+      ],
+      [
+       "60°",
+       "GEO-TRI7-ASP-SHARE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In triangle ABC, angle A is 2 times angle B, and angle C is 6 times angle B. How big is angle C?",
+     "hint": "Write all three angles using angle B.",
+     "check": "20 + 2*20 + 6*20 == 180 and 6*20 == 120",
+     "opts": [
+      [
+       "20°",
+       "GEO-TRI7-ASP-STOP"
+      ],
+      [
+       "60°",
+       "GEO-TRI7-ASP-TOTAL"
+      ],
+      [
+       "135°",
+       "GEO-TRI7-ASP-SHARE"
+      ],
+      [
+       "120°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Which of these is possible in a triangle?",
+     "hint": "All three angles must add up to 180°.",
+     "opts": [
+      [
+       "Two of its angles are right angles",
+       "GEO-TRI7-ASP-KIND"
+      ],
+      [
+       "Two of its angles are obtuse",
+       "GEO-TRI7-ASP-KIND"
+      ],
+      [
+       "One angle is a right angle and another is obtuse",
+       "GEO-TRI7-ASP-KIND"
+      ],
+      [
+       "Two of its angles are acute",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In triangle ABC, angle A is 30° and angle B is 50°. D is on AB and E is on AC, with DE parallel to BC. How big is angle AED?",
+     "hint": "Angle AED and angle C are corresponding angles.",
+     "check": "180 - 30 - 50 == 100",
+     "opts": [
+      [
+       "10°",
+       "GEO-TRI7-ASP-TOTAL"
+      ],
+      [
+       "100°",
+       null
+      ],
+      [
+       "80°",
+       "GEO-TRI7-ASP-STOP"
+      ],
+      [
+       "130°",
+       "GEO-TRI7-ASP-LEAVEOUT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Triangle ABC has a right angle at C, and angle A is 55°. D is on AB, and CD is perpendicular to AB. How big is angle BCD?",
+     "hint": "Find angle DCA first, in triangle ACD.",
+     "check": "180 - 90 - 55 == 35 and 90 - 35 == 55",
+     "opts": [
+      [
+       "35°",
+       "GEO-TRI7-ASP-STOP"
+      ],
+      [
+       "45°",
+       "GEO-TRI7-ASP-SHARE"
+      ],
+      [
+       "55°",
+       null
+      ],
+      [
+       "125°",
+       "GEO-TRI7-ASP-LEAVEOUT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Asha says, \"All three angles of a triangle can be less than 60°.\" Is she right?",
+     "hint": "Take 59° for each of them and add.",
+     "check": "59*3 < 180",
+     "opts": [
+      [
+       "No, as all three angles are always exactly 60°",
+       "GEO-TRI7-ASP-SHARE"
+      ],
+      [
+       "No, as their sum would be less than 180°",
+       null
+      ],
+      [
+       "Yes, as 20°, 30° and 40° make a small triangle",
+       "GEO-TRI7-ASP-TOTAL"
+      ],
+      [
+       "Yes, as each of them can be as small as we like",
+       "GEO-TRI7-ASP-KIND"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In triangle ABC, angles A and B add up to 100°, and angles B and C add up to 125°. How big is angle B?",
+     "hint": "Find angle C first.",
+     "check": "(180 - 125) + 45 == 100 and 45 + (180 - 100) == 125 and 55 + 45 + 80 == 180",
+     "opts": [
+      [
+       "55°",
+       "GEO-TRI7-ASP-STOP"
+      ],
+      [
+       "60°",
+       "GEO-TRI7-ASP-SHARE"
+      ],
+      [
+       "45°",
+       null
+      ],
+      [
+       "80°",
+       "GEO-TRI7-ASP-STOP"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "5.6",
+   "seq": 6,
+   "facts_from": "pp. 103-110",
+   "name": "Exterior angle of a triangle",
+   "mistakes": [
+    {
+     "code": "GEO-TRI7-EXT-ONLYONE",
+     "short": "CON",
+     "text": "Uses only one of the two interior opposite angles: takes the exterior angle to be equal to one of them, instead of to the sum of both"
+    },
+    {
+     "code": "GEO-TRI7-EXT-NEXT",
+     "short": "CON",
+     "text": "Brings in the interior angle next to the exterior angle: takes it as an interior opposite angle or as equal to the exterior angle, instead of using the two angles away from it"
+    },
+    {
+     "code": "GEO-TRI7-EXT-INSIDE",
+     "short": "STEP",
+     "text": "Subtracts from 180° and gives an interior angle where another angle is asked, such as 180° minus the two opposite angles for the exterior angle"
+    },
+    {
+     "code": "GEO-TRI7-EXT-ADD",
+     "short": "STEP",
+     "text": "Adds where a known angle should be taken away: adds the exterior angle and the known interior opposite angle to find the other one, instead of subtracting"
+    },
+    {
+     "code": "GEO-TRI7-EXT-TOTAL",
+     "short": "CON",
+     "text": "Uses a wrong total: 90° or 360° for an exterior angle and the interior angle next to it, 180° for the two interior opposite angles, or 90° or 180° for the three exterior angles"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "An exterior angle of a triangle is equal to what?",
+     "hint": "Try it with a triangle whose angles you know.",
+     "opts": [
+      [
+       "180° minus the sum of the two interior opposite angles",
+       "GEO-TRI7-EXT-INSIDE"
+      ],
+      [
+       "Either one of the two interior opposite angles",
+       "GEO-TRI7-EXT-ONLYONE"
+      ],
+      [
+       "The sum of the two interior opposite angles",
+       null
+      ],
+      [
+       "The interior angle that is next to it",
+       "GEO-TRI7-EXT-NEXT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The two interior opposite angles of an exterior angle are 45° and 66°. How big is the exterior angle?",
+     "hint": "Use the exterior angle property.",
+     "check": "45 + 66 == 111",
+     "opts": [
+      [
+       "111°",
+       null
+      ],
+      [
+       "45°",
+       "GEO-TRI7-EXT-ONLYONE"
+      ],
+      [
+       "66°",
+       "GEO-TRI7-EXT-ONLYONE"
+      ],
+      [
+       "69°",
+       "GEO-TRI7-EXT-INSIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "An exterior angle of a triangle is 130°. One of its interior opposite angles is 60°. How big is the other interior opposite angle?",
+     "hint": "The two together make 130°.",
+     "check": "60 + 70 == 130",
+     "opts": [
+      [
+       "70°",
+       null
+      ],
+      [
+       "50°",
+       "GEO-TRI7-EXT-INSIDE"
+      ],
+      [
+       "130°",
+       "GEO-TRI7-EXT-ONLYONE"
+      ],
+      [
+       "190°",
+       "GEO-TRI7-EXT-ADD"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Side BC of triangle ABC is extended to D. Which are the interior opposite angles of the exterior angle ACD?",
+     "hint": "Leave out the angle that touches angle ACD.",
+     "opts": [
+      [
+       "Angles B and ACB",
+       "GEO-TRI7-EXT-NEXT"
+      ],
+      [
+       "Angle A only",
+       "GEO-TRI7-EXT-ONLYONE"
+      ],
+      [
+       "Angles A and ACB",
+       "GEO-TRI7-EXT-NEXT"
+      ],
+      [
+       "Angles A and B",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Side BC of triangle ABC is extended to D. Angle ACB is 75°. How big is the exterior angle ACD?",
+     "hint": "The two angles make a linear pair.",
+     "check": "75 + 105 == 180",
+     "opts": [
+      [
+       "15°",
+       "GEO-TRI7-EXT-TOTAL"
+      ],
+      [
+       "75°",
+       "GEO-TRI7-EXT-NEXT"
+      ],
+      [
+       "105°",
+       null
+      ],
+      [
+       "285°",
+       "GEO-TRI7-EXT-TOTAL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "An exterior angle of a triangle is 110°. Its two interior opposite angles are in the ratio 1 : 4. How big is the larger one of these two?",
+     "hint": "How many equal parts make 110°?",
+     "check": "110*4/(1 + 4) == 88 and 88 + 22 == 110",
+     "opts": [
+      [
+       "70°",
+       "GEO-TRI7-EXT-INSIDE"
+      ],
+      [
+       "110°",
+       "GEO-TRI7-EXT-ONLYONE"
+      ],
+      [
+       "144°",
+       "GEO-TRI7-EXT-TOTAL"
+      ],
+      [
+       "88°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "An exterior angle of a triangle is 110°. Its interior opposite angles are x° and (x + 20)°. What is the value of x?",
+     "hint": "Add the two angles and make an equation.",
+     "check": "45 + (45 + 20) == 110",
+     "opts": [
+      [
+       "25",
+       "GEO-TRI7-EXT-INSIDE"
+      ],
+      [
+       "80",
+       "GEO-TRI7-EXT-TOTAL"
+      ],
+      [
+       "90",
+       "GEO-TRI7-EXT-ONLYONE"
+      ],
+      [
+       "45",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Side QR of triangle PQR is extended to S. The exterior angle PRS is 105°, and angle Q is 70°. Which statement about angle P is true?",
+     "hint": "Find angle P, and then compare.",
+     "check": "105 - 70 == 35 and 105 > 35",
+     "opts": [
+      [
+       "Angle P is 175°, more than angle PRS",
+       "GEO-TRI7-EXT-ADD"
+      ],
+      [
+       "Angle P is 35°, less than angle PRS",
+       null
+      ],
+      [
+       "Angle P is 75°, less than angle PRS",
+       "GEO-TRI7-EXT-INSIDE"
+      ],
+      [
+       "Angle P is 105°, equal to angle PRS",
+       "GEO-TRI7-EXT-ONLYONE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "One exterior angle is drawn at each vertex of a triangle. The three interior angles are 50°, 60° and 70°. What is the sum of the three exterior angles?",
+     "hint": "Find each exterior angle first.",
+     "check": "(180 - 50) + (180 - 60) + (180 - 70) == 360",
+     "opts": [
+      [
+       "90°",
+       "GEO-TRI7-EXT-TOTAL"
+      ],
+      [
+       "360°",
+       null
+      ],
+      [
+       "180°",
+       "GEO-TRI7-EXT-TOTAL"
+      ],
+      [
+       "540°",
+       "GEO-TRI7-EXT-NEXT"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In triangle PQR, angle P is 40° and angle Q is 55°. QR is extended to S. T is a point on PR, and TS is joined. Angle RST is 35°. How big is angle PTS?",
+     "hint": "First find angle PRS. Then look at triangle RST.",
+     "check": "(40 + 55) + 35 == 130",
+     "opts": [
+      [
+       "50°",
+       "GEO-TRI7-EXT-INSIDE"
+      ],
+      [
+       "75°",
+       "GEO-TRI7-EXT-ONLYONE"
+      ],
+      [
+       "95°",
+       "GEO-TRI7-EXT-ONLYONE"
+      ],
+      [
+       "130°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "An exterior angle of a triangle is 90°. Ravi says that the triangle must be right-angled. Is he right, and why?",
+     "hint": "Look at the angle next to it.",
+     "check": "180 - 90 == 90",
+     "opts": [
+      [
+       "Yes, as the interior angle next to it is 180° - 90° = 90°",
+       null
+      ],
+      [
+       "Yes, as an exterior angle always equals the angle next to it",
+       "GEO-TRI7-EXT-NEXT"
+      ],
+      [
+       "Yes, as one of the two interior opposite angles must be 90°",
+       "GEO-TRI7-EXT-ONLYONE"
+      ],
+      [
+       "No, as the interior angle next to it is 360° - 90° = 270°",
+       "GEO-TRI7-EXT-TOTAL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Two exterior angles at two different vertices of a triangle are 110° and 130°. How big is an exterior angle at the third vertex?",
+     "hint": "Find the interior angles at the first two vertices.",
+     "check": "(180 - 110) + (180 - 130) == 120 and 110 + 130 + 120 == 360",
+     "opts": [
+      [
+       "120°",
+       null
+      ],
+      [
+       "60°",
+       "GEO-TRI7-EXT-INSIDE"
+      ],
+      [
+       "70°",
+       "GEO-TRI7-EXT-INSIDE"
+      ],
+      [
+       "240°",
+       "GEO-TRI7-EXT-ADD"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

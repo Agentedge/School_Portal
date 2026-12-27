@@ -1,0 +1,1007 @@
+{
+ "class": 7,
+ "subject": "Mathematics",
+ "chapter_no": 7,
+ "chapter_name": "Data Handling",
+ "source": "SCERT Telangana, Mathematics Class VII, English medium, 2025-26 edition, Chapter 7 Data Handling, pp. 143-154 (sections 7.0 to 7.4, Exercises 7.1 and 7.2) and the summary on p. 163",
+ "block": "A - organising data, arithmetic mean and mode",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "7.1",
+   "seq": 1,
+   "facts_from": "pp. 143-144",
+   "name": "Organisation of data",
+   "mistakes": [
+    {
+     "code": "STA-DATA7-ORG-DEF",
+     "short": "CON",
+     "text": "Thinks that only numbers, only words or only a finished table can be data, instead of any information in numbers or words that helps us decide something"
+    },
+    {
+     "code": "STA-DATA7-ORG-ORDER",
+     "short": "CON",
+     "text": "Reads ascending and descending, or greater and less, the wrong way round, or puts people in order by their names instead of by their values"
+    },
+    {
+     "code": "STA-DATA7-ORG-PLACE",
+     "short": "CON",
+     "text": "Goes by the place in a list as it was given: takes the first or last entry for the smallest or the greatest without arranging the values, or judges a whole list by its first entry"
+    },
+    {
+     "code": "STA-DATA7-ORG-EDGE",
+     "short": "CE",
+     "text": "Is out by one when counting or choosing: counts a value that is only equal to the limit, leaves out the end values, or goes one place too far"
+    },
+    {
+     "code": "STA-DATA7-ORG-SAME",
+     "short": "CE",
+     "text": "Writes or counts a repeated value only once, so that some observations are lost"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What do we mean by the word \"data\"?",
+     "hint": "Data can be about names as well as amounts.",
+     "opts": [
+      [
+       "Only numbers written from smallest to largest",
+       "STA-DATA7-ORG-DEF"
+      ],
+      [
+       "Only the numbers in a table, never any words",
+       "STA-DATA7-ORG-DEF"
+      ],
+      [
+       "Only names and words, never any numbers",
+       "STA-DATA7-ORG-DEF"
+      ],
+      [
+       "Information in numbers or words that helps us decide",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The heights of four students are: Lekhya 133 cm, Sudha 140 cm, Amala 125 cm and Vanaja 117 cm. Whose name comes first when the heights are in ascending order?",
+     "hint": "Ascending means going up.",
+     "opts": [
+      [
+       "Lekhya",
+       "STA-DATA7-ORG-PLACE"
+      ],
+      [
+       "Amala",
+       "STA-DATA7-ORG-ORDER"
+      ],
+      [
+       "Sudha",
+       "STA-DATA7-ORG-ORDER"
+      ],
+      [
+       "Vanaja",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Arrange the marks 23, 18, 21, 18 and 24 in ascending order.",
+     "hint": "Begin with the smallest, and write every mark.",
+     "check": "18 <= 18 < 21 < 23 < 24 and len([23, 18, 21, 18, 24]) == 5",
+     "opts": [
+      [
+       "24, 23, 21, 18, 18",
+       "STA-DATA7-ORG-ORDER"
+      ],
+      [
+       "18, 21, 23, 24",
+       "STA-DATA7-ORG-SAME"
+      ],
+      [
+       "23, 18, 21, 18, 24",
+       "STA-DATA7-ORG-PLACE"
+      ],
+      [
+       "18, 18, 21, 23, 24",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Amar's marks in six subjects are 23, 20, 21, 19, 24 and 23. In how many subjects did he get more than 20 marks?",
+     "hint": "20 is not more than 20.",
+     "check": "len([m for m in (23, 20, 21, 19, 24, 23) if m > 20]) == 4",
+     "opts": [
+      [
+       "5",
+       "STA-DATA7-ORG-EDGE"
+      ],
+      [
+       "3",
+       "STA-DATA7-ORG-SAME"
+      ],
+      [
+       "4",
+       null
+      ],
+      [
+       "1",
+       "STA-DATA7-ORG-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Krishna wrote a list of names and heights as he measured them. Kumar wrote the same list again in ascending order of height. What did Kumar change?",
+     "hint": "Did anyone grow taller?",
+     "opts": [
+      [
+       "He left out heights that came twice",
+       "STA-DATA7-ORG-SAME"
+      ],
+      [
+       "He turned it into data, as a list is not data",
+       "STA-DATA7-ORG-DEF"
+      ],
+      [
+       "Only the order, not the names or the heights",
+       null
+      ],
+      [
+       "He put the tallest student first",
+       "STA-DATA7-ORG-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The weights of seven students in kg are 28, 20, 25, 34, 22, 30 and 25. How many weigh more than 20 kg but less than 30 kg?",
+     "hint": "Leave out the two limits, 20 and 30.",
+     "check": "len([w for w in (28, 20, 25, 34, 22, 30, 25) if 20 < w < 30]) == 4",
+     "opts": [
+      [
+       "6",
+       "STA-DATA7-ORG-EDGE"
+      ],
+      [
+       "5",
+       "STA-DATA7-ORG-EDGE"
+      ],
+      [
+       "4",
+       null
+      ],
+      [
+       "3",
+       "STA-DATA7-ORG-SAME"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The heights of five students in cm are 132, 140, 121, 117 and 129. What is the difference between the tallest and the shortest, in cm?",
+     "hint": "Arrange the heights first.",
+     "check": "max(132, 140, 121, 117, 129) - min(132, 140, 121, 117, 129) == 23",
+     "opts": [
+      [
+       "3",
+       "STA-DATA7-ORG-PLACE"
+      ],
+      [
+       "23",
+       null
+      ],
+      [
+       "11",
+       "STA-DATA7-ORG-PLACE"
+      ],
+      [
+       "24",
+       "STA-DATA7-ORG-EDGE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Five players scored 45, 62, 45, 70 and 38 runs. The scores are written in descending order. What is the fourth score in this list?",
+     "hint": "Write 45 as many times as it comes.",
+     "check": "70 > 62 > 45 == 45 > 38 and [70, 62, 45, 45, 38][3] == 45",
+     "opts": [
+      [
+       "38",
+       "STA-DATA7-ORG-SAME"
+      ],
+      [
+       "62",
+       "STA-DATA7-ORG-ORDER"
+      ],
+      [
+       "70",
+       "STA-DATA7-ORG-PLACE"
+      ],
+      [
+       "45",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "A school wants to give a prize to its best bowler. Which data will help most?",
+     "hint": "What must the school know about each bowler?",
+     "opts": [
+      [
+       "The names of the bowlers alone, as numbers are not data",
+       "STA-DATA7-ORG-DEF"
+      ],
+      [
+       "The numbers of wickets alone, as names are not data",
+       "STA-DATA7-ORG-DEF"
+      ],
+      [
+       "The order in which the bowlers bowled, as the first is the best",
+       "STA-DATA7-ORG-PLACE"
+      ],
+      [
+       "The name of each bowler and the wickets each one took",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Krishna's list of heights in cm is 125, 133, 121, 140, 117. Kumar's list is 117, 121, 125, 133, 140. Krishna says, \"Both lists have the same heights, so both are equally quick to use.\" What is the best reply?",
+     "hint": "Try to find the shortest and the middle height in each list.",
+     "check": "min(125, 133, 121, 140, 117) == 117 and max(125, 133, 121, 140, 117) == 140 and 125 != 117",
+     "opts": [
+      [
+       "He is wrong, as Kumar's list is in descending order",
+       "STA-DATA7-ORG-ORDER"
+      ],
+      [
+       "The heights are the same, but only Kumar's list can be called data",
+       "STA-DATA7-ORG-DEF"
+      ],
+      [
+       "The heights are the same, but Kumar's order is quicker to read",
+       null
+      ],
+      [
+       "He is right, as the first height in any list is the smallest one",
+       "STA-DATA7-ORG-PLACE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Five marks are 8, 15, 11, 15 and one more. When the five marks are written in ascending order, the missing mark is second. Which of these can it be?",
+     "hint": "Between which two marks must it lie?",
+     "check": "8 < 10 < 11 and not 8 < 12 < 11 and not 8 < 7 < 11 and not 8 < 15 < 11",
+     "opts": [
+      [
+       "12",
+       "STA-DATA7-ORG-EDGE"
+      ],
+      [
+       "7",
+       "STA-DATA7-ORG-EDGE"
+      ],
+      [
+       "10",
+       null
+      ],
+      [
+       "15",
+       "STA-DATA7-ORG-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In the same six subjects, in the same order, Amar got 20, 18, 23, 21, 24 and 22 marks, and Peter got 23, 21, 20, 19, 24 and 17 marks. In how many subjects did Amar get more marks than Peter?",
+     "hint": "Compare the two marks subject by subject.",
+     "check": "len([1 for d in (20-23, 18-21, 23-20, 21-19, 24-24, 22-17) if d > 0]) == 3",
+     "opts": [
+      [
+       "4",
+       "STA-DATA7-ORG-EDGE"
+      ],
+      [
+       "2",
+       "STA-DATA7-ORG-ORDER"
+      ],
+      [
+       "0, as 20 is less than 23",
+       "STA-DATA7-ORG-PLACE"
+      ],
+      [
+       "3",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.2",
+   "seq": 2,
+   "facts_from": "pp. 145-149",
+   "name": "Arithmetic mean and its property",
+   "mistakes": [
+    {
+     "code": "STA-DATA7-AVG-SUM",
+     "short": "STEP",
+     "text": "Mixes up the sum and the mean: gives the sum without dividing, gives the mean where the sum is asked, or divides a mean once more"
+    },
+    {
+     "code": "STA-DATA7-AVG-COUNT",
+     "short": "CE",
+     "text": "Divides or multiplies by a wrong number of observations, for example leaves out a 0 or counts a test that was not written"
+    },
+    {
+     "code": "STA-DATA7-AVG-EACH",
+     "short": "CON",
+     "text": "Does not see what the mean stands for: thinks that every observation is equal to it, or that it can lie outside the least and the greatest value"
+    },
+    {
+     "code": "STA-DATA7-AVG-HALF",
+     "short": "CON",
+     "text": "Takes the number half way between two values, such as the least and the greatest, for the mean, instead of using all the observations"
+    },
+    {
+     "code": "STA-DATA7-AVG-SHIFT",
+     "short": "CON",
+     "text": "When all the observations change in the same way, leaves the mean or the total as it was or changes it by a wrong amount"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "The mean age of the children in a hostel is 13 years. What does this tell us?",
+     "hint": "The mean is a representative value.",
+     "opts": [
+      [
+       "That the ages of all the children add up to 13",
+       "STA-DATA7-AVG-SUM"
+      ],
+      [
+       "About how old they are, though some may be older or younger",
+       null
+      ],
+      [
+       "That every child in the hostel is exactly 13 years old",
+       "STA-DATA7-AVG-EACH"
+      ],
+      [
+       "That 13 is half way between the youngest and the oldest",
+       "STA-DATA7-AVG-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the mean of 4, 7, 15, 6 and 8.",
+     "hint": "Add all the numbers, and then divide.",
+     "check": "(4 + 7 + 15 + 6 + 8)/5 == 8",
+     "opts": [
+      [
+       "8",
+       null
+      ],
+      [
+       "40",
+       "STA-DATA7-AVG-SUM"
+      ],
+      [
+       "10",
+       "STA-DATA7-AVG-COUNT"
+      ],
+      [
+       "9.5",
+       "STA-DATA7-AVG-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Sunil practised for a mean time of 35 minutes a day for 7 days. How many minutes did he practise in all?",
+     "hint": "Mean = total ÷ number of days",
+     "check": "35*7 == 245",
+     "opts": [
+      [
+       "245",
+       null
+      ],
+      [
+       "35",
+       "STA-DATA7-AVG-SUM"
+      ],
+      [
+       "5",
+       "STA-DATA7-AVG-SUM"
+      ],
+      [
+       "210",
+       "STA-DATA7-AVG-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Ten observations have a least value of 15 and a greatest value of 25. Which of these can be their mean?",
+     "hint": "The mean lies between the least and the greatest value.",
+     "check": "15 < 21 < 25 and not 15 <= 12 <= 25 and not 15 <= 27 <= 25 and not 15 <= 210 <= 25",
+     "opts": [
+      [
+       "12",
+       "STA-DATA7-AVG-EACH"
+      ],
+      [
+       "21",
+       null
+      ],
+      [
+       "27",
+       "STA-DATA7-AVG-EACH"
+      ],
+      [
+       "210",
+       "STA-DATA7-AVG-SUM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "The mean age of a family of 4 is 28 years now. What was the mean age of the same 4 people 5 years ago?",
+     "hint": "Each of them was 5 years younger.",
+     "check": "(28*4 - 5*4)/4 == 23",
+     "opts": [
+      [
+       "28 years",
+       "STA-DATA7-AVG-SHIFT"
+      ],
+      [
+       "8 years",
+       "STA-DATA7-AVG-SHIFT"
+      ],
+      [
+       "92 years",
+       "STA-DATA7-AVG-SUM"
+      ],
+      [
+       "23 years",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Neelesh wrote all four tests. He got 0, 20, 22 and 24 marks. What are his mean marks?",
+     "hint": "He wrote the test in which he got 0.",
+     "check": "(0 + 20 + 22 + 24)/4 == 16.5",
+     "opts": [
+      [
+       "22",
+       "STA-DATA7-AVG-COUNT"
+      ],
+      [
+       "66",
+       "STA-DATA7-AVG-SUM"
+      ],
+      [
+       "16.5",
+       null
+      ],
+      [
+       "12",
+       "STA-DATA7-AVG-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Anju was absent for one of four tests. In the other three she got 18, 23 and 22 marks. What are her mean marks in the tests that she wrote?",
+     "hint": "How many tests did she write?",
+     "check": "(18 + 23 + 22)/3 == 21",
+     "opts": [
+      [
+       "15.75",
+       "STA-DATA7-AVG-COUNT"
+      ],
+      [
+       "21",
+       null
+      ],
+      [
+       "63",
+       "STA-DATA7-AVG-SUM"
+      ],
+      [
+       "20.5",
+       "STA-DATA7-AVG-HALF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Three friends spend Rs 16, Rs 17 and Rs 21 at a hotel. Then the hotel takes 50% off each bill. What is their mean expenditure now, in rupees?",
+     "hint": "What happens to the mean when every value is halved?",
+     "check": "(8 + 8.5 + 10.5)/3 == 9",
+     "opts": [
+      [
+       "18",
+       "STA-DATA7-AVG-SHIFT"
+      ],
+      [
+       "27",
+       "STA-DATA7-AVG-SUM"
+      ],
+      [
+       "9",
+       null
+      ],
+      [
+       "13.50",
+       "STA-DATA7-AVG-COUNT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The mean of four numbers is 12. Three of them are 10, 8 and 14. What is the fourth number?",
+     "hint": "Find the sum of all four numbers first.",
+     "check": "12*4 - (10 + 8 + 14) == 16",
+     "opts": [
+      [
+       "16",
+       null
+      ],
+      [
+       "12",
+       "STA-DATA7-AVG-EACH"
+      ],
+      [
+       "4",
+       "STA-DATA7-AVG-COUNT"
+      ],
+      [
+       "48",
+       "STA-DATA7-AVG-SUM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "10 boys have mean marks of 30, and 20 girls have mean marks of 36. Ravi says, \"The mean of all 30 students is 33.\" Is he right?",
+     "hint": "Find the total marks of the boys and of the girls.",
+     "check": "(10*30 + 20*36)/(10 + 20) == 34",
+     "opts": [
+      [
+       "No, it is 51, as the total must be divided by 20",
+       "STA-DATA7-AVG-COUNT"
+      ],
+      [
+       "No, it is 34, as there are more girls than boys",
+       null
+      ],
+      [
+       "Yes, as 33 is half way between 30 and 36",
+       "STA-DATA7-AVG-HALF"
+      ],
+      [
+       "No, it is 66, as 30 and 36 must be added",
+       "STA-DATA7-AVG-SUM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The mean of five numbers is 14. Then 4 is added to each of the five numbers. What is the sum of the new numbers?",
+     "hint": "Find the new mean first.",
+     "check": "5*14 + 5*4 == 90",
+     "opts": [
+      [
+       "74",
+       "STA-DATA7-AVG-SHIFT"
+      ],
+      [
+       "70",
+       "STA-DATA7-AVG-SHIFT"
+      ],
+      [
+       "18",
+       "STA-DATA7-AVG-SUM"
+      ],
+      [
+       "90",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Three different numbers have a mean of 103. A fourth number, greater than all of them, makes the mean of the four numbers 104. What is the fourth number?",
+     "hint": "Compare the sum of the three with the sum of the four.",
+     "check": "4*104 - 3*103 == 107",
+     "opts": [
+      [
+       "104",
+       "STA-DATA7-AVG-EACH"
+      ],
+      [
+       "105",
+       "STA-DATA7-AVG-HALF"
+      ],
+      [
+       "107",
+       null
+      ],
+      [
+       "416",
+       "STA-DATA7-AVG-SUM"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.3",
+   "seq": 3,
+   "facts_from": "pp. 150-154",
+   "name": "Mode",
+   "mistakes": [
+    {
+     "code": "STA-DATA7-MOD-FREQ",
+     "short": "CON",
+     "text": "Gives the number of times that a value comes, instead of the value itself"
+    },
+    {
+     "code": "STA-DATA7-MOD-BIG",
+     "short": "CON",
+     "text": "Takes the greatest value, instead of the value that comes most often, as the mode"
+    },
+    {
+     "code": "STA-DATA7-MOD-TIE",
+     "short": "CON",
+     "text": "Goes wrong when values come equally often: gives only one of two modes or the number between them, or finds a mode when every value comes equally often"
+    },
+    {
+     "code": "STA-DATA7-MOD-MEAN",
+     "short": "CON",
+     "text": "Uses the mean, or adds and divides, where the most frequent value is wanted"
+    },
+    {
+     "code": "STA-DATA7-MOD-FIRST",
+     "short": "CE",
+     "text": "Stops at the first value that is repeated, without counting how often the other values come"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the mode of a set of observations?",
+     "hint": "Think of the size of shirt that a shop sells most often.",
+     "opts": [
+      [
+       "The value that comes most often",
+       null
+      ],
+      [
+       "The greatest value among them",
+       "STA-DATA7-MOD-BIG"
+      ],
+      [
+       "The sum divided by how many there are",
+       "STA-DATA7-MOD-MEAN"
+      ],
+      [
+       "The number of times the commonest value comes",
+       "STA-DATA7-MOD-FREQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the mode of 5, 8, 12, 5, 8, 9 and 8.",
+     "hint": "Write the equal numbers together.",
+     "check": "len([n for n in (5, 8, 12, 5, 8, 9, 8) if n == 8]) == 3 and len([n for n in (5, 8, 12, 5, 8, 9, 8) if n == 5]) == 2",
+     "opts": [
+      [
+       "3",
+       "STA-DATA7-MOD-FREQ"
+      ],
+      [
+       "8",
+       null
+      ],
+      [
+       "12",
+       "STA-DATA7-MOD-BIG"
+      ],
+      [
+       "5",
+       "STA-DATA7-MOD-FIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the mode of 4, 7, 4, 10, 7, 4, 7 and 12?",
+     "hint": "Count the 4s, and then count the 7s.",
+     "check": "len([n for n in (4, 7, 4, 10, 7, 4, 7, 12) if n == 4]) == 3 and len([n for n in (4, 7, 4, 10, 7, 4, 7, 12) if n == 7]) == 3",
+     "opts": [
+      [
+       "4 and 7",
+       null
+      ],
+      [
+       "5.5",
+       "STA-DATA7-MOD-TIE"
+      ],
+      [
+       "12",
+       "STA-DATA7-MOD-BIG"
+      ],
+      [
+       "3",
+       "STA-DATA7-MOD-FREQ"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In a month a shop sold 12 shirts of size M, 18 of size L, 40 of size XL and 22 of size XXL. Which size should the shopkeeper order most, and why?",
+     "hint": "Which size do most customers want?",
+     "opts": [
+      [
+       "Size 40, because 40 is the greatest number sold",
+       "STA-DATA7-MOD-FREQ"
+      ],
+      [
+       "All sizes equally, 23 of each, because 23 is the mean",
+       "STA-DATA7-MOD-MEAN"
+      ],
+      [
+       "XL, because it is sold most often",
+       null
+      ],
+      [
+       "XXL, because it is the biggest size",
+       "STA-DATA7-MOD-BIG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In a test, 4 students got 5 marks, 10 got 6 marks, 15 got 7 marks, 9 got 8 marks and 1 got 10 marks. What is the mode of the marks?",
+     "hint": "Which mark did most students get?",
+     "check": "max(4, 10, 15, 9, 1) == 15 and {15: 7, 10: 6}[15] == 7",
+     "opts": [
+      [
+       "7",
+       null
+      ],
+      [
+       "15",
+       "STA-DATA7-MOD-FREQ"
+      ],
+      [
+       "10",
+       "STA-DATA7-MOD-BIG"
+      ],
+      [
+       "5",
+       "STA-DATA7-MOD-FIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the mode of 25, 14, 18, 15, 17 and 13?",
+     "hint": "How many times does each number come?",
+     "check": "len(set([25, 14, 18, 15, 17, 13])) == 6",
+     "opts": [
+      [
+       "There is no mode",
+       null
+      ],
+      [
+       "17",
+       "STA-DATA7-MOD-MEAN"
+      ],
+      [
+       "25",
+       "STA-DATA7-MOD-BIG"
+      ],
+      [
+       "1",
+       "STA-DATA7-MOD-FREQ"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "A bar graph shows the shoes sold in a week. The bar for size 5 reaches 8, size 6 reaches 14, size 7 reaches 11 and size 8 reaches 6. What is the mode of the sizes sold?",
+     "hint": "Look for the longest bar, and then read its name.",
+     "opts": [
+      [
+       "Size 6",
+       null
+      ],
+      [
+       "Size 14",
+       "STA-DATA7-MOD-FREQ"
+      ],
+      [
+       "Size 8",
+       "STA-DATA7-MOD-BIG"
+      ],
+      [
+       "Size 6.5",
+       "STA-DATA7-MOD-MEAN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "For which of these is the mode the best value to use?",
+     "hint": "Where do you need to know what is most common?",
+     "opts": [
+      [
+       "Finding the share of each friend when a bill is split equally",
+       "STA-DATA7-MOD-MEAN"
+      ],
+      [
+       "Choosing the size of toothpaste tube to order most",
+       null
+      ],
+      [
+       "Finding the average rice eaten by one child in a day",
+       "STA-DATA7-MOD-MEAN"
+      ],
+      [
+       "Choosing the height of a door so that the tallest can pass",
+       "STA-DATA7-MOD-BIG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The data 3, 5, 5, 8, 3 and 9 is given. One more 3 is added to it. What is the mode before and after this?",
+     "hint": "Count the 3s and the 5s each time.",
+     "check": "len([n for n in (3, 5, 5, 8, 3, 9) if n == 3]) == 2 == len([n for n in (3, 5, 5, 8, 3, 9) if n == 5]) and len([n for n in (3, 5, 5, 8, 3, 9, 3) if n == 3]) == 3",
+     "opts": [
+      [
+       "3 and 5 before, only 3 after",
+       null
+      ],
+      [
+       "9 before, 9 after",
+       "STA-DATA7-MOD-BIG"
+      ],
+      [
+       "2 before, 3 after",
+       "STA-DATA7-MOD-FREQ"
+      ],
+      [
+       "Only 5 before, only 3 after",
+       "STA-DATA7-MOD-TIE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The ages of players in a team are 25, 26, 25, 27, 28, 30, 31, 27, 33, 27 and 29. New players, all aged 25, join the team. What is the least number of them needed to make 25 the only mode?",
+     "hint": "How many times do 25 and 27 come now?",
+     "check": "len([a for a in (25, 26, 25, 27, 28, 30, 31, 27, 33, 27, 29) if a == 27]) == 3 and 2 + 1 == 3 and 2 + 2 > 3",
+     "opts": [
+      [
+       "1",
+       "STA-DATA7-MOD-TIE"
+      ],
+      [
+       "2",
+       null
+      ],
+      [
+       "4",
+       "STA-DATA7-MOD-FREQ"
+      ],
+      [
+       "0, as 25 is the mode already",
+       "STA-DATA7-MOD-FIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A shop sold five pairs of sandals of sizes 4, 4, 4, 8 and 10. The helper says, \"Order size 6 most, as the mean size is 6.\" What is the best reply?",
+     "hint": "Did anyone buy size 6?",
+     "check": "(4 + 4 + 4 + 8 + 10)/5 == 6 and len([s for s in (4, 4, 4, 8, 10) if s == 4]) == 3",
+     "opts": [
+      [
+       "Yes, as the mean size suits most buyers",
+       "STA-DATA7-MOD-MEAN"
+      ],
+      [
+       "No, order size 4 most, as it is the mode",
+       null
+      ],
+      [
+       "No, order size 3 most, as 3 pairs are alike",
+       "STA-DATA7-MOD-FREQ"
+      ],
+      [
+       "No, order size 10 most, as it is the greatest",
+       "STA-DATA7-MOD-BIG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "The mean of the five numbers 2, 6, 6, 9 and x is 5. What is the mode of the five numbers?",
+     "hint": "Find x first.",
+     "check": "5*5 - (2 + 6 + 6 + 9) == 2",
+     "opts": [
+      [
+       "Only 6",
+       "STA-DATA7-MOD-FIRST"
+      ],
+      [
+       "5",
+       "STA-DATA7-MOD-MEAN"
+      ],
+      [
+       "9",
+       "STA-DATA7-MOD-BIG"
+      ],
+      [
+       "2 and 6",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

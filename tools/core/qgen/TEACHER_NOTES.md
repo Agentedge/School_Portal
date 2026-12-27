@@ -46,3 +46,45 @@ Read chapter 18 (early devotional paths) and chapter 16 (gender) first: they tou
   no topic in the list, so it has no questions.
 - Ch 20: the Lothal dockyard is given as 37 m long; it is over 200 m. Not asked.
 - Ch 21: Vanajeevi Ramaiah is described as living; the questions use the past tense.
+
+# Class 7
+
+## Class 7 Mathematics
+- Ch 2: p. 47 gives 2.5 x 1.25 = 3.225 (it is 3.125); p. 45 swaps the tenths of two amounts; p. 60 gives the "shift the point" rule
+  for any multiple of 10, which fails for 20 or 30.
+- Ch 5: isosceles means "two" equal sides on p. 90 and "at least two" on p. 109. No question depends on it.
+- Ch 6: p. 114 prints 6 : 20 for 16 : 20; p. 115 Ex 6.2 Q6 gives 180 degrees as the smaller angle in the ratio 3 : 1; the
+  discount table on p. 136 does not fit a discount.
+- Ch 7: p. 150 gives the count, not the value, as the mode; the questions follow the note on p. 152.
+- Ch 9: the table on p. 192 has a triangle with angles 130 and 70 degrees; Ex 9.1 Q5 has sides 4, 7, 3 cm, which make no triangle.
+- Ch 11: p. 227 prints 9.46 x 10^117 for 10^17.
+- Ch 12: whether a parallelogram counts as a trapezium is unclear (p. 233 against Ex 12.2). Not asked.
+- Ch 15: the summary calls any line that makes two identical parts an axis of symmetry; the questions use the folding meaning.
+- Topic 4.5 places angles 1 to 8 in words. Please try these questions with a class first.
+
+## Class 7 General Science
+- Ch 2: Cavendish is called Italian (he was English); a wasp sting is basic, not acidic. The colour tables are blank in the book, so
+  the results asked for sugar water, copper sulphate, common salt and washing soda are ordinary chemistry.
+- Ch 3: Pochampally cloth is called Jamdani, which is another weave.
+- Ch 5: the clinical scale is given as 35-45 C and also 95-110 F; the two do not match.
+- Ch 6: humidity is said to be measured by a "hydrometer" (hygrometer); an anemometer is said to give the wind's direction too.
+- Ch 7: three bulbs in parallel are said to glow dimly (p. 76). The answer for cells in parallel, "about as bright as with one
+  cell", is not in the book.
+- Ch 9: a far object is said to have a smaller image in a plane mirror. Regular and irregular reflection has no topic, so no question.
+- Ch 10: mushrooms are called plants. Ch 12: yeast is called a plant. Not asked.
+- Ch 13: tridax seeds are said to have wings (they have hairs).
+- Ch 14: World Water Day is dated 2005 (it is 1993). Ch 16: chimpanzees are listed in Mahabubnagar. Not asked.
+- Ch 17: copper's green coat is called an oxide; a chromium coat is called galvanisation. Not asked.
+
+## Class 7 Social Studies
+Read 18 (caste discrimination), 20 and 21 (folk religion and devotion) and 22.5 (attacks on places of worship) first.
+- Ch 3: Kadapa limestone has no pores on p. 27 and is broken and holds water on p. 29.
+- Ch 5: "Mediterranean" is said to mean the middle of the world (it is the middle of the land).
+- Ch 6: enslaved people in America are said to be free in 1860 (1865).
+- Ch 7: the Pochampally saree is called patented; it has a protected place name.
+- Ch 8: "1750-1850 BCE" should be CE; McAdam's roads are dated after the railway.
+- Ch 12: Delhi is dated to about 1190, and Muhammad bin Tughluq is called Sultan in 1323.
+- Ch 13: the Mecca Masjid and the Hazara Rama temple are placed wrongly. Ch 14: jagir revenue and Papanna's dates do not agree.
+- Ch 15: the defeat of the Arcot Nawab is dated 1764 (1746). Ch 16: the number of voters and constituencies is out of date.
+- Ch 19: a factory of 570 workers has groups that add up to 500. Ch 20: the Medaram Jatara's length is not asked.
+- Topic 22.3 is named after the Kakatiya period, but its section never mentions the Kakatiyas.

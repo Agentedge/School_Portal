@@ -1,0 +1,1347 @@
+{
+ "class": 7,
+ "subject": "Mathematics",
+ "chapter_no": 2,
+ "chapter_name": "Fractions, Decimals and Rational Numbers",
+ "source": "SCERT Telangana, Mathematics Class VII, English medium, 2025-26 edition, Chapter 2 Fractions, Decimals and Rational Numbers, pp. 49-60 (sections 2.4.2 to 2.5.6, Exercises 2.6 and 2.7, Examples 11 and 12, and the summary)",
+ "block": "B - dividing decimals, and rational numbers",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "2.5",
+   "seq": 5,
+   "facts_from": "pp. 49-51",
+   "name": "Division of decimal numbers",
+   "mistakes": [
+    {
+     "code": "NUM-FRAC7-DDIV-SHIFT",
+     "short": "CON",
+     "text": "In dividing by 10, 100 or 1000 moves the point the wrong way (to the right) or by the wrong number of places, instead of to the left by as many places as there are zeros"
+    },
+    {
+     "code": "NUM-FRAC7-DDIV-POINT",
+     "short": "STEP",
+     "text": "In dividing by a whole number puts the point in the wrong place in the answer or leaves it out, so 12.96 ÷ 4 becomes 32.4 or 324 instead of 3.24"
+    },
+    {
+     "code": "NUM-FRAC7-DDIV-ONLYONE",
+     "short": "CON",
+     "text": "In dividing by a decimal moves the point in only one of the two numbers, or by different numbers of places, so 35.5 ÷ 0.5 is worked out as 35.5 ÷ 5 = 7.1, instead of moving it equally in both"
+    },
+    {
+     "code": "NUM-FRAC7-DDIV-SWAP",
+     "short": "CON",
+     "text": "Uses the wrong operation or order: multiplies the two numbers, or divides the second number by the first"
+    },
+    {
+     "code": "NUM-FRAC7-DDIV-SMALLER",
+     "short": "CON",
+     "text": "Thinks that the answer in a division is always less than the number divided, also when it is divided by a number less than 1"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the value of 31.5 ÷ 10?",
+     "hint": "How many zeros are there in 10, and which way does the point move?",
+     "check": "isclose(31.5 / 10, 3.15)",
+     "opts": [
+      [
+       "315",
+       "NUM-FRAC7-DDIV-SHIFT"
+      ],
+      [
+       "3.15",
+       null
+      ],
+      [
+       "0.315",
+       "NUM-FRAC7-DDIV-SHIFT"
+      ],
+      [
+       "0.0315",
+       "NUM-FRAC7-DDIV-SHIFT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the value of 12.96 ÷ 4?",
+     "hint": "4 times what is about 12?",
+     "check": "1296 == 324 * 4 and isclose(12.96 / 4, 3.24)",
+     "opts": [
+      [
+       "32.4",
+       "NUM-FRAC7-DDIV-POINT"
+      ],
+      [
+       "324",
+       "NUM-FRAC7-DDIV-POINT"
+      ],
+      [
+       "51.84",
+       "NUM-FRAC7-DDIV-SWAP"
+      ],
+      [
+       "3.24",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the value of 35.5 ÷ 0.5?",
+     "hint": "Make the number you divide by a whole number, and change the other number in the same way.",
+     "check": "isclose(35.5 / 0.5, 71)",
+     "opts": [
+      [
+       "7.1",
+       "NUM-FRAC7-DDIV-ONLYONE"
+      ],
+      [
+       "710",
+       "NUM-FRAC7-DDIV-ONLYONE"
+      ],
+      [
+       "71",
+       null
+      ],
+      [
+       "17.75",
+       "NUM-FRAC7-DDIV-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which division has the same answer as 7.2 ÷ 0.08?",
+     "hint": "The point must move the same number of places in both numbers.",
+     "check": "isclose(7.2 / 0.08, 720 / 8)",
+     "opts": [
+      [
+       "7.2 ÷ 8",
+       "NUM-FRAC7-DDIV-ONLYONE"
+      ],
+      [
+       "72 ÷ 8",
+       "NUM-FRAC7-DDIV-ONLYONE"
+      ],
+      [
+       "8 ÷ 720",
+       "NUM-FRAC7-DDIV-SWAP"
+      ],
+      [
+       "720 ÷ 8",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the value of 0.45 ÷ 5?",
+     "hint": "It is 45 hundredths shared into 5 equal parts.",
+     "check": "isclose(0.45 / 5, 0.09)",
+     "opts": [
+      [
+       "0.9",
+       "NUM-FRAC7-DDIV-POINT"
+      ],
+      [
+       "9",
+       "NUM-FRAC7-DDIV-POINT"
+      ],
+      [
+       "0.09",
+       null
+      ],
+      [
+       "2.25",
+       "NUM-FRAC7-DDIV-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A bus goes 92.5 km in 2.5 hours at the same speed all the way. How far does it go in 1 hour?",
+     "hint": "Divide the distance by the time.",
+     "check": "isclose(92.5 / 2.5, 37)",
+     "opts": [
+      [
+       "37 km",
+       null
+      ],
+      [
+       "3.7 km",
+       "NUM-FRAC7-DDIV-ONLYONE"
+      ],
+      [
+       "370 km",
+       "NUM-FRAC7-DDIV-ONLYONE"
+      ],
+      [
+       "231.25 km",
+       "NUM-FRAC7-DDIV-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In 7 hours 0.896 cm of rain fell. What was the average rainfall in one hour?",
+     "hint": "Share 896 thousandths into 7 equal parts.",
+     "check": "896 == 7 * 128 and isclose(0.896 / 7, 0.128)",
+     "opts": [
+      [
+       "1.28 cm",
+       "NUM-FRAC7-DDIV-POINT"
+      ],
+      [
+       "0.128 cm",
+       null
+      ],
+      [
+       "0.0128 cm",
+       "NUM-FRAC7-DDIV-POINT"
+      ],
+      [
+       "6.272 cm",
+       "NUM-FRAC7-DDIV-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which number goes in the blank? ___ ÷ 100 = 0.045",
+     "hint": "Which way does the point move when you divide by 100? Now go back.",
+     "check": "isclose(4.5 / 100, 0.045)",
+     "opts": [
+      [
+       "0.00045",
+       "NUM-FRAC7-DDIV-SHIFT"
+      ],
+      [
+       "0.45",
+       "NUM-FRAC7-DDIV-SHIFT"
+      ],
+      [
+       "45",
+       "NUM-FRAC7-DDIV-SHIFT"
+      ],
+      [
+       "4.5",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Is 7 ÷ 0.5 greater than 7 or less than 7?",
+     "hint": "How many halves are there in 7?",
+     "check": "7 / 0.5 == 14 and 14 > 7",
+     "opts": [
+      [
+       "Less, as an answer in division is always less than the number divided",
+       "NUM-FRAC7-DDIV-SMALLER"
+      ],
+      [
+       "Greater, as 0.5 goes into 7 fourteen times",
+       null
+      ],
+      [
+       "Less, as it is 7 ÷ 5, which is 1.4",
+       "NUM-FRAC7-DDIV-ONLYONE"
+      ],
+      [
+       "Less, as it is half of 7, which is 3.5",
+       "NUM-FRAC7-DDIV-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "To find 88.5 ÷ 0.15, Ravi works out 8850 ÷ 15 = 590. Sita works out 885 ÷ 15 = 59. Who is right, and why?",
+     "hint": "By how many places has each student moved the point in the two numbers?",
+     "check": "isclose(88.5 / 0.15, 590) and 8850 == 15 * 590 and 885 == 15 * 59",
+     "opts": [
+      [
+       "Sita, as the answer in a division must be less than 88.5",
+       "NUM-FRAC7-DDIV-SMALLER"
+      ],
+      [
+       "Neither, as a point must be put back in 590 to give 5.90",
+       "NUM-FRAC7-DDIV-POINT"
+      ],
+      [
+       "Ravi, as he has moved the point two places in both numbers",
+       null
+      ],
+      [
+       "Sita, as each point is moved just enough to give a whole number",
+       "NUM-FRAC7-DDIV-ONLYONE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A can holds 22.5 litres of oil. The oil is filled in bottles of 0.75 litre each, and each empty bottle costs Rs 12. How much do all the bottles cost?",
+     "hint": "First find how many bottles are needed.",
+     "check": "isclose(22.5 / 0.75, 30) and 30 * 12 == 360",
+     "opts": [
+      [
+       "Rs 202.50",
+       "NUM-FRAC7-DDIV-SWAP"
+      ],
+      [
+       "Rs 3600",
+       "NUM-FRAC7-DDIV-ONLYONE"
+      ],
+      [
+       "Rs 360",
+       null
+      ],
+      [
+       "Rs 36",
+       "NUM-FRAC7-DDIV-ONLYONE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "1296 ÷ 4 = 324. Which of these divisions has the answer 32.4?",
+     "hint": "Change each one so that you divide by 4.",
+     "check": "isclose(12.96 / 0.4, 32.4) and isclose(12.96 / 4, 3.24) and isclose(12.96 / 0.04, 324) and isclose(1.296 / 0.4, 3.24)",
+     "opts": [
+      [
+       "12.96 ÷ 4",
+       "NUM-FRAC7-DDIV-POINT"
+      ],
+      [
+       "12.96 ÷ 0.04",
+       "NUM-FRAC7-DDIV-ONLYONE"
+      ],
+      [
+       "1.296 ÷ 0.4",
+       "NUM-FRAC7-DDIV-ONLYONE"
+      ],
+      [
+       "12.96 ÷ 0.4",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "2.6",
+   "seq": 6,
+   "facts_from": "pp. 51-54",
+   "name": "Rational numbers: positive and negative",
+   "mistakes": [
+    {
+     "code": "NUM-FRAC7-RAT-SIDE",
+     "short": "CON",
+     "text": "Finds the whole part of a negative fraction wrongly, or goes to the wrong side of it, so puts -9/4 between -2 and -1 instead of between -3 and -2"
+    },
+    {
+     "code": "NUM-FRAC7-RAT-NOMINUS",
+     "short": "NOT",
+     "text": "Leaves the minus sign out of account: puts -1/2 at the place of 1/2, or thinks that rational numbers are only positive"
+    },
+    {
+     "code": "NUM-FRAC7-RAT-BAR",
+     "short": "CON",
+     "text": "Judges by the look: thinks that only a number written with a fraction line is rational, so 0, 7 and -6 are not, and that a number with a fraction line, like 8/2, is never an integer"
+    },
+    {
+     "code": "NUM-FRAC7-RAT-SAME",
+     "short": "CON",
+     "text": "Thinks that rational numbers and integers are the same collection, so that every rational number is an integer or only integers have a place on the number line"
+    },
+    {
+     "code": "NUM-FRAC7-RAT-ZERO",
+     "short": "CON",
+     "text": "Goes wrong with 0 in p/q: allows 0 as the denominator, or thinks that 0 is not allowed as the numerator"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Between which two integers does -9/4 lie on the number line?",
+     "hint": "Write 9/4 as a mixed number first.",
+     "check": "-3 < -9 / 4 < -2",
+     "opts": [
+      [
+       "-3 and -2",
+       null
+      ],
+      [
+       "-2 and -1",
+       "NUM-FRAC7-RAT-SIDE"
+      ],
+      [
+       "-4 and -3",
+       "NUM-FRAC7-RAT-SIDE"
+      ],
+      [
+       "2 and 3",
+       "NUM-FRAC7-RAT-NOMINUS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which of these is not a rational number?",
+     "hint": "Look at the denominator.",
+     "opts": [
+      [
+       "0/5",
+       "NUM-FRAC7-RAT-ZERO"
+      ],
+      [
+       "-6",
+       "NUM-FRAC7-RAT-BAR"
+      ],
+      [
+       "7",
+       "NUM-FRAC7-RAT-BAR"
+      ],
+      [
+       "5/0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "A rational number is written as p/q. What must be true of p and q?",
+     "hint": "Which number can never be a divisor?",
+     "opts": [
+      [
+       "Both are integers, and p is not 0",
+       "NUM-FRAC7-RAT-ZERO"
+      ],
+      [
+       "Both are integers, and q is not 0",
+       null
+      ],
+      [
+       "Both are positive integers, never negative ones",
+       "NUM-FRAC7-RAT-NOMINUS"
+      ],
+      [
+       "Both are integers, and either of them may be 0",
+       "NUM-FRAC7-RAT-ZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Where does -1/2 lie on the number line?",
+     "hint": "Is it more than 0 or less than 0?",
+     "check": "-1 < -1 / 2 < 0",
+     "opts": [
+      [
+       "Halfway between -1 and 0",
+       null
+      ],
+      [
+       "Halfway between 0 and 1",
+       "NUM-FRAC7-RAT-NOMINUS"
+      ],
+      [
+       "Halfway between -2 and -1",
+       "NUM-FRAC7-RAT-SIDE"
+      ],
+      [
+       "Nowhere, as only integers are on the line",
+       "NUM-FRAC7-RAT-SAME"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these statements is true?",
+     "hint": "Can you write 4 as a fraction? Can you write 1/2 as an integer?",
+     "opts": [
+      [
+       "No integer is a rational number",
+       "NUM-FRAC7-RAT-BAR"
+      ],
+      [
+       "Every rational number is greater than 0",
+       "NUM-FRAC7-RAT-NOMINUS"
+      ],
+      [
+       "Every rational number is an integer",
+       "NUM-FRAC7-RAT-SAME"
+      ],
+      [
+       "Every integer is a rational number",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Point B is exactly in the middle of -2 and -1 on the number line. Which number is at B?",
+     "hint": "It is one and a half steps from 0.",
+     "check": "(-2 + -1) / 2 == -3 / 2",
+     "opts": [
+      [
+       "3/2",
+       "NUM-FRAC7-RAT-NOMINUS"
+      ],
+      [
+       "-5/2",
+       "NUM-FRAC7-RAT-SIDE"
+      ],
+      [
+       "-3/2",
+       null
+      ],
+      [
+       "-1/2",
+       "NUM-FRAC7-RAT-SIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which of these numbers lies to the left of -2 on the number line?",
+     "hint": "Write each one as a mixed number.",
+     "check": "-5 / 2 < -2 and -3 / 2 > -2 and -7 / 4 > -2 and 5 / 2 > -2",
+     "opts": [
+      [
+       "5/2",
+       "NUM-FRAC7-RAT-NOMINUS"
+      ],
+      [
+       "-3/2",
+       "NUM-FRAC7-RAT-SIDE"
+      ],
+      [
+       "-5/2",
+       null
+      ],
+      [
+       "-7/4",
+       "NUM-FRAC7-RAT-SIDE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Is -6 a rational number?",
+     "hint": "Can you write -6 as p/q with integers p and q?",
+     "opts": [
+      [
+       "Yes, as it can be written as -6/0",
+       "NUM-FRAC7-RAT-ZERO"
+      ],
+      [
+       "No, as rational numbers are never negative",
+       "NUM-FRAC7-RAT-NOMINUS"
+      ],
+      [
+       "No, as it has no denominator",
+       "NUM-FRAC7-RAT-BAR"
+      ],
+      [
+       "Yes, as it can be written as -6/1",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In which list is every number a rational number, but none of them an integer?",
+     "hint": "Divide the numerator by the denominator wherever you can.",
+     "check": "7 % 3 != 0 and 1 % 2 != 0 and 5 % 4 != 0 and 8 % 2 == 0 and 6 % 3 == 0",
+     "opts": [
+      [
+       "1/2, -7/3, 5/4",
+       null
+      ],
+      [
+       "3/4, 8/2, -1/2",
+       "NUM-FRAC7-RAT-BAR"
+      ],
+      [
+       "-6/3, 1/2, 5/4",
+       "NUM-FRAC7-RAT-BAR"
+      ],
+      [
+       "1/2, 3/0, -5/4",
+       "NUM-FRAC7-RAT-ZERO"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Look at -1/4, 7/4, -3/2, -9/4 and -7/4. Which of them lie between -2 and 0?",
+     "hint": "Find the two integers on both sides of each number.",
+     "check": "[n for n in (-1 / 4, 7 / 4, -3 / 2, -9 / 4, -7 / 4) if -2 < n < 0] == [-1 / 4, -3 / 2, -7 / 4]",
+     "opts": [
+      [
+       "-1/4, -3/2, -7/4 and 7/4",
+       "NUM-FRAC7-RAT-NOMINUS"
+      ],
+      [
+       "-1/4, -3/2, -7/4 and -9/4",
+       "NUM-FRAC7-RAT-SIDE"
+      ],
+      [
+       "-1/4 and -3/2 only",
+       "NUM-FRAC7-RAT-SIDE"
+      ],
+      [
+       "-1/4, -3/2 and -7/4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Rani says, \"All integers are rational numbers, and so all rational numbers are integers.\" Which remark is correct?",
+     "hint": "Test each half of the sentence with 3 and with 1/2.",
+     "check": "3 / 1 == 3 and 1 % 2 != 0",
+     "opts": [
+      [
+       "Both halves are false; -3 is an integer but not rational",
+       "NUM-FRAC7-RAT-NOMINUS"
+      ],
+      [
+       "Both halves are false; 3 has no denominator",
+       "NUM-FRAC7-RAT-BAR"
+      ],
+      [
+       "Both halves are true; the two collections are the same",
+       "NUM-FRAC7-RAT-SAME"
+      ],
+      [
+       "Only the first half is true; 1/2 is not an integer",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Point A is halfway between -3 and -2. Point B is as far from 0 as A is, but on the other side of 0. Which number is at B?",
+     "hint": "First find the number at A.",
+     "check": "(-3 + -2) / 2 == -5 / 2 and -(-5 / 2) == 5 / 2",
+     "opts": [
+      [
+       "-5/2",
+       "NUM-FRAC7-RAT-NOMINUS"
+      ],
+      [
+       "5/2",
+       null
+      ],
+      [
+       "7/2",
+       "NUM-FRAC7-RAT-SIDE"
+      ],
+      [
+       "3/2",
+       "NUM-FRAC7-RAT-SIDE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "2.7",
+   "seq": 7,
+   "facts_from": "pp. 54-57",
+   "name": "Comparing rational numbers",
+   "mistakes": [
+    {
+     "code": "NUM-FRAC7-CMP-NEGBIG",
+     "short": "CON",
+     "text": "Compares two negative numbers by their size only, so takes -3/4 as greater than -1/4 because 3/4 is more than 1/4, instead of seeing which is farther to the right on the number line"
+    },
+    {
+     "code": "NUM-FRAC7-CMP-PARTS",
+     "short": "CON",
+     "text": "Compares the numerators and the denominators as separate whole numbers, so takes 2/5 as greater than 1/2, or thinks that fractions with different denominators cannot be compared"
+    },
+    {
+     "code": "NUM-FRAC7-CMP-ADDSAME",
+     "short": "CON",
+     "text": "Thinks that adding the same number to the numerator and the denominator, or taking it away from both, gives an equivalent number, so 2/3 = 4/5, instead of multiplying or dividing both"
+    },
+    {
+     "code": "NUM-FRAC7-CMP-ONEPART",
+     "short": "STEP",
+     "text": "Changes only the numerator or only the denominator when making an equivalent number, or changes them by different numbers, so 2/3 becomes 8/3 or 2/12"
+    },
+    {
+     "code": "NUM-FRAC7-CMP-NOMINUS",
+     "short": "NOT",
+     "text": "Leaves out the minus sign when a negative number is compared with a positive one or changed to an equivalent number, so takes -2/3 as equal to 2/3"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these is equivalent to 2/3?",
+     "hint": "Multiply the numerator and the denominator by the same number.",
+     "check": "2 * 12 == 8 * 3",
+     "opts": [
+      [
+       "8/12",
+       null
+      ],
+      [
+       "4/5",
+       "NUM-FRAC7-CMP-ADDSAME"
+      ],
+      [
+       "8/3",
+       "NUM-FRAC7-CMP-ONEPART"
+      ],
+      [
+       "2/12",
+       "NUM-FRAC7-CMP-ONEPART"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these is true?",
+     "hint": "Write the two fractions with the same denominator.",
+     "check": "3 * 6 < 5 * 4 and 2 * 2 < 1 * 5 and 2 * 7 != 6 * 7 and 3 * 6 != 5 * 4",
+     "opts": [
+      [
+       "3/4 is less than 5/6",
+       null
+      ],
+      [
+       "2/5 is greater than 1/2",
+       "NUM-FRAC7-CMP-PARTS"
+      ],
+      [
+       "3/4 is equal to 5/6",
+       "NUM-FRAC7-CMP-ADDSAME"
+      ],
+      [
+       "2/7 is equal to 6/7",
+       "NUM-FRAC7-CMP-ONEPART"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these is true?",
+     "hint": "Think of the places on the number line.",
+     "check": "-1 / 4 > -3 / 4 and -7 / 4 < -5 / 4 and -3 / 4 < 1 / 4 and -2 / 3 != 2 / 3",
+     "opts": [
+      [
+       "-1/4 is greater than -3/4",
+       null
+      ],
+      [
+       "-7/4 is greater than -5/4",
+       "NUM-FRAC7-CMP-NEGBIG"
+      ],
+      [
+       "-3/4 is greater than 1/4",
+       "NUM-FRAC7-CMP-NOMINUS"
+      ],
+      [
+       "-2/3 is equal to 2/3",
+       "NUM-FRAC7-CMP-NOMINUS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which number with denominator 12 is equivalent to 15/36?",
+     "hint": "By what do you divide 36 to get 12?",
+     "check": "15 * 12 == 5 * 36",
+     "opts": [
+      [
+       "15/12",
+       "NUM-FRAC7-CMP-ONEPART"
+      ],
+      [
+       "45/12",
+       "NUM-FRAC7-CMP-ONEPART"
+      ],
+      [
+       "5/12",
+       null
+      ],
+      [
+       "-9/12",
+       "NUM-FRAC7-CMP-ADDSAME"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which of these is equivalent to -2/5?",
+     "hint": "Multiply both parts by 3, and keep the sign.",
+     "check": "-2 * 15 == -6 * 5",
+     "opts": [
+      [
+       "6/15",
+       "NUM-FRAC7-CMP-NOMINUS"
+      ],
+      [
+       "-6/15",
+       null
+      ],
+      [
+       "-6/5",
+       "NUM-FRAC7-CMP-ONEPART"
+      ],
+      [
+       "1/8",
+       "NUM-FRAC7-CMP-ADDSAME"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which number goes in the blank? -3/8 = ___/40",
+     "hint": "By what is 8 multiplied to get 40?",
+     "check": "-3 * 40 == -15 * 8",
+     "opts": [
+      [
+       "15",
+       "NUM-FRAC7-CMP-NOMINUS"
+      ],
+      [
+       "29",
+       "NUM-FRAC7-CMP-ADDSAME"
+      ],
+      [
+       "-15",
+       null
+      ],
+      [
+       "-3",
+       "NUM-FRAC7-CMP-ONEPART"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which is greater, -3/4 or -5/7?",
+     "hint": "Write both with 28 as the denominator.",
+     "check": "-3 * 7 == -21 and -5 * 4 == -20 and -20 > -21",
+     "opts": [
+      [
+       "-5/7, as -20/28 is greater than -21/28",
+       null
+      ],
+      [
+       "-3/4, as 21/28 is more than 20/28",
+       "NUM-FRAC7-CMP-NEGBIG"
+      ],
+      [
+       "-3/4, as 5 and 7 are more than 3 and 4, which makes -5/7 less",
+       "NUM-FRAC7-CMP-PARTS"
+      ],
+      [
+       "-3/4, as -3/28 is greater than -5/28",
+       "NUM-FRAC7-CMP-ONEPART"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In which list are all three numbers equivalent?",
+     "hint": "Write each number in its simplest form.",
+     "check": "1 * 4 == 2 * 2 and 1 * 8 == 4 * 2 and 1 * 3 != 2 * 2",
+     "opts": [
+      [
+       "1/2, 2/3, 3/4",
+       "NUM-FRAC7-CMP-ADDSAME"
+      ],
+      [
+       "1/2, 2/4, 4/8",
+       null
+      ],
+      [
+       "1/2, 2/2, 4/2",
+       "NUM-FRAC7-CMP-ONEPART"
+      ],
+      [
+       "1/2, -1/2, 2/4",
+       "NUM-FRAC7-CMP-NOMINUS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Razia has done 2/3 of her homework and Rekha has done 5/8 of the same homework. Who has done more?",
+     "hint": "Write both with 24 as the denominator.",
+     "check": "2 * 8 == 16 and 5 * 3 == 15 and 16 > 15",
+     "opts": [
+      [
+       "Rekha, as 5 is more than 2 and 8 is more than 3",
+       "NUM-FRAC7-CMP-PARTS"
+      ],
+      [
+       "Razia, as 16/24 is more than 15/24",
+       null
+      ],
+      [
+       "No one can tell, as 3 and 8 are different",
+       "NUM-FRAC7-CMP-PARTS"
+      ],
+      [
+       "Rekha, as 5/24 is more than 2/24",
+       "NUM-FRAC7-CMP-ONEPART"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "x is an integer, and x/12 lies between -5/6 and -1/2. Which values can x have?",
+     "hint": "Write -5/6 and -1/2 with 12 as the denominator.",
+     "check": "[x for x in range(-20, 21) if -10 < x < -6] == [-9, -8, -7] and -5 * 12 == -10 * 6 and -1 * 12 == -6 * 2",
+     "opts": [
+      [
+       "7, 8 and 9",
+       "NUM-FRAC7-CMP-NOMINUS"
+      ],
+      [
+       "-4, -3 and -2",
+       "NUM-FRAC7-CMP-ONEPART"
+      ],
+      [
+       "-9, -8 and -7",
+       null
+      ],
+      [
+       "None, as -5/6 is greater than -1/2",
+       "NUM-FRAC7-CMP-NEGBIG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Kiran says, \"3/4 is greater than 2/3, so -3/4 is greater than -2/3.\" Which remark is correct?",
+     "hint": "Put all four numbers on the number line in your mind.",
+     "check": "3 * 3 > 2 * 4 and -3 * 3 < -2 * 4",
+     "opts": [
+      [
+       "He is wrong: -3/4 is farther to the left than -2/3",
+       null
+      ],
+      [
+       "He is wrong: 3/4 and 2/3 cannot be compared, as 4 and 3 differ",
+       "NUM-FRAC7-CMP-PARTS"
+      ],
+      [
+       "He is wrong: 2/3 is equal to 3/4, so all are equal in size",
+       "NUM-FRAC7-CMP-ADDSAME"
+      ],
+      [
+       "He is right: the minus sign does not change which one is greater",
+       "NUM-FRAC7-CMP-NEGBIG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Which list goes from the greatest to the smallest?",
+     "hint": "Separate the positive and the negative numbers first.",
+     "check": "1 * 8 > 3 * 2 and -2 * 4 > -3 * 3",
+     "opts": [
+      [
+       "1/2, 3/8, -3/4, -2/3",
+       "NUM-FRAC7-CMP-NEGBIG"
+      ],
+      [
+       "1/2, 3/8, -2/3, -3/4",
+       null
+      ],
+      [
+       "3/8, 1/2, -2/3, -3/4",
+       "NUM-FRAC7-CMP-PARTS"
+      ],
+      [
+       "-3/4, -2/3, 1/2, 3/8",
+       "NUM-FRAC7-CMP-NOMINUS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "2.8",
+   "seq": 8,
+   "facts_from": "pp. 57-59",
+   "name": "Adding and subtracting rational numbers",
+   "mistakes": [
+    {
+     "code": "NUM-FRAC7-RAS-SEPARATE",
+     "short": "CON",
+     "text": "Works on the numerators and the denominators separately, so 5/6 + 3/8 becomes 8/14, instead of first making the denominators the same"
+    },
+    {
+     "code": "NUM-FRAC7-RAS-OLDTOPS",
+     "short": "STEP",
+     "text": "Finds the common denominator but leaves the numerators as they were, so 5/6 + 3/8 becomes 8/24 instead of 29/24"
+    },
+    {
+     "code": "NUM-FRAC7-RAS-DOUBLENEG",
+     "short": "CON",
+     "text": "In subtracting a negative number, takes the number away instead of adding its opposite, so 5/6 - (-3/8) is worked out as 5/6 - 3/8"
+    },
+    {
+     "code": "NUM-FRAC7-RAS-LOSTMINUS",
+     "short": "NOT",
+     "text": "In an addition, drops the minus sign of a negative number and adds it as if it were positive, so 5/6 + (-3/8) becomes 5/6 + 3/8"
+    },
+    {
+     "code": "NUM-FRAC7-RAS-ORDER",
+     "short": "CON",
+     "text": "Subtracts in the wrong order, for example works out a - b when asked to subtract a from b"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the value of 5/6 + 3/8?",
+     "hint": "The LCM of 6 and 8 is 24.",
+     "check": "lcm(6, 8) == 24 and 5 * 4 + 3 * 3 == 29",
+     "opts": [
+      [
+       "8/14",
+       "NUM-FRAC7-RAS-SEPARATE"
+      ],
+      [
+       "8/24",
+       "NUM-FRAC7-RAS-OLDTOPS"
+      ],
+      [
+       "8/48",
+       "NUM-FRAC7-RAS-OLDTOPS"
+      ],
+      [
+       "29/24",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the value of 5/6 + (-3/8)?",
+     "hint": "Write both with 24 as the denominator.",
+     "check": "5 * 4 + (-3) * 3 == 11",
+     "opts": [
+      [
+       "29/24",
+       "NUM-FRAC7-RAS-LOSTMINUS"
+      ],
+      [
+       "2/24",
+       "NUM-FRAC7-RAS-OLDTOPS"
+      ],
+      [
+       "2/14",
+       "NUM-FRAC7-RAS-SEPARATE"
+      ],
+      [
+       "11/24",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the value of 2/7 - (-3/7)?",
+     "hint": "Subtracting a negative number is the same as adding its opposite.",
+     "check": "2 - (-3) == 5",
+     "opts": [
+      [
+       "5/7",
+       null
+      ],
+      [
+       "-1/7",
+       "NUM-FRAC7-RAS-DOUBLENEG"
+      ],
+      [
+       "-5/7",
+       "NUM-FRAC7-RAS-ORDER"
+      ],
+      [
+       "5/14",
+       "NUM-FRAC7-RAS-SEPARATE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is the same as 5/6 - (-3/8)?",
+     "hint": "What is the opposite of -3/8?",
+     "check": "isclose(5 / 6 - (-3 / 8), 5 / 6 + 3 / 8)",
+     "opts": [
+      [
+       "5/6 - 3/8",
+       "NUM-FRAC7-RAS-DOUBLENEG"
+      ],
+      [
+       "5/6 + (-3/8)",
+       "NUM-FRAC7-RAS-DOUBLENEG"
+      ],
+      [
+       "5/6 + 3/8",
+       null
+      ],
+      [
+       "-3/8 - 5/6",
+       "NUM-FRAC7-RAS-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the value of (-1/2) + (-1/3)?",
+     "hint": "Both numbers are negative. The LCM of 2 and 3 is 6.",
+     "check": "-1 * 3 + -1 * 2 == -5",
+     "opts": [
+      [
+       "5/6",
+       "NUM-FRAC7-RAS-LOSTMINUS"
+      ],
+      [
+       "-5/6",
+       null
+      ],
+      [
+       "-2/6",
+       "NUM-FRAC7-RAS-OLDTOPS"
+      ],
+      [
+       "-2/5",
+       "NUM-FRAC7-RAS-SEPARATE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Subtract 5/6 from 3/8.",
+     "hint": "Which number do you write first?",
+     "check": "3 * 3 - 5 * 4 == -11",
+     "opts": [
+      [
+       "-11/24",
+       null
+      ],
+      [
+       "11/24",
+       "NUM-FRAC7-RAS-ORDER"
+      ],
+      [
+       "-2/24",
+       "NUM-FRAC7-RAS-OLDTOPS"
+      ],
+      [
+       "-2/2",
+       "NUM-FRAC7-RAS-SEPARATE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A frog sits in a well at -5/2 m, where the ground is 0. It climbs up 3/4 m. Where is it now?",
+     "hint": "Climbing up means adding.",
+     "check": "-5 * 2 + 3 == -7",
+     "opts": [
+      [
+       "At 13/4 m",
+       "NUM-FRAC7-RAS-LOSTMINUS"
+      ],
+      [
+       "At -2/6 m",
+       "NUM-FRAC7-RAS-SEPARATE"
+      ],
+      [
+       "At -2/4 m",
+       "NUM-FRAC7-RAS-OLDTOPS"
+      ],
+      [
+       "At -7/4 m",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which number goes in the blank? ___ + 2/3 = 1/4",
+     "hint": "Undo the addition.",
+     "check": "1 * 3 - 2 * 4 == -5 and isclose(-5 / 12 + 2 / 3, 1 / 4)",
+     "opts": [
+      [
+       "5/12",
+       "NUM-FRAC7-RAS-ORDER"
+      ],
+      [
+       "-1/12",
+       "NUM-FRAC7-RAS-OLDTOPS"
+      ],
+      [
+       "-5/12",
+       null
+      ],
+      [
+       "-1/1",
+       "NUM-FRAC7-RAS-SEPARATE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Ravi writes 7/16 - 5/12 = 7/48 - 5/48 = 2/48. Which remark is correct?",
+     "hint": "16 is multiplied by 3 to get 48. What about 7?",
+     "check": "lcm(16, 12) == 48 and 7 * 3 - 5 * 4 == 1",
+     "opts": [
+      [
+       "The numerators must change too: 21/48 - 20/48 = 1/48",
+       null
+      ],
+      [
+       "No LCM is needed: (7 - 5)/(16 - 12) = 2/4",
+       "NUM-FRAC7-RAS-SEPARATE"
+      ],
+      [
+       "It is right: only the denominators must be made the same",
+       "NUM-FRAC7-RAS-OLDTOPS"
+      ],
+      [
+       "The second one comes first: 20/48 - 21/48 = -1/48",
+       "NUM-FRAC7-RAS-ORDER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Lata says, \"When I subtract any rational number from 1/2, the answer is less than 1/2.\" Which remark is correct?",
+     "hint": "Try subtracting a negative number.",
+     "check": "1 / 2 - (-1 / 4) == 3 / 4 and 3 / 4 > 1 / 2",
+     "opts": [
+      [
+       "She is wrong, as 1/2 - 5/4 = 3/4",
+       "NUM-FRAC7-RAS-ORDER"
+      ],
+      [
+       "She is wrong, as 1/2 - (-1/4) = 3/4",
+       null
+      ],
+      [
+       "She is right, as even 1/2 - (-1/4) = 1/4",
+       "NUM-FRAC7-RAS-DOUBLENEG"
+      ],
+      [
+       "She is right, as even 1/2 - (-1/4) = 2/6",
+       "NUM-FRAC7-RAS-SEPARATE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "What is the value of 2/3 - [1/4 + (-5/6)]? Do the part inside the brackets first.",
+     "hint": "The brackets give a negative number.",
+     "check": "1 * 3 + (-5) * 2 == -7 and 2 * 4 - (-7) == 15 and 15 * 4 == 5 * 12",
+     "opts": [
+      [
+       "1/12",
+       "NUM-FRAC7-RAS-DOUBLENEG"
+      ],
+      [
+       "-5/12",
+       "NUM-FRAC7-RAS-LOSTMINUS"
+      ],
+      [
+       "15/12",
+       null
+      ],
+      [
+       "6/12",
+       "NUM-FRAC7-RAS-OLDTOPS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The sum of three rational numbers is 1/2. Two of them are -7/10 and 2/5. What is the third number?",
+     "hint": "Add the two numbers you know first.",
+     "check": "-7 + 2 * 2 == -3 and 5 - (-3) == 8 and 8 * 5 == 4 * 10",
+     "opts": [
+      [
+       "-4/5",
+       "NUM-FRAC7-RAS-ORDER"
+      ],
+      [
+       "4/5",
+       null
+      ],
+      [
+       "6/10",
+       "NUM-FRAC7-RAS-OLDTOPS"
+      ],
+      [
+       "1/5",
+       "NUM-FRAC7-RAS-DOUBLENEG"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1665 @@
+{
+ "class": 7,
+ "subject": "Mathematics",
+ "chapter_no": 9,
+ "chapter_name": "Construction of Triangles",
+ "source": "SCERT Telangana, Mathematics Class VII, English medium, 2025-26 edition, Chapter 9 Construction of Triangles, pp. 183-192 (sections 9.0 to 9.5, Exercises 9.1 to 9.5 and Looking Back)",
+ "block": "A - constructing triangles from three given measurements",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "9.1",
+   "seq": 1,
+   "facts_from": "pp. 183-185",
+   "name": "Construction given three sides",
+   "mistakes": [
+    {
+     "code": "GEO-CONS7-SSS-ANYLEN",
+     "short": "CON",
+     "text": "Thinks any three lengths make a triangle, or compares the wrong sides, instead of checking that the two shorter sides together are longer than the longest side"
+    },
+    {
+     "code": "GEO-CONS7-SSS-JUSTEQ",
+     "short": "CON",
+     "text": "Thinks a triangle is formed when the two shorter sides add up to exactly the longest side, instead of more than it"
+    },
+    {
+     "code": "GEO-CONS7-SSS-CENTRE",
+     "short": "STEP",
+     "text": "Uses a wrong radius for an arc, such as the base, half the base or the side that belongs to the other end, instead of the side that starts from that end"
+    },
+    {
+     "code": "GEO-CONS7-SSS-CROSS",
+     "short": "CON",
+     "text": "Does not fix the third corner as the point where the two arcs cross, and thinks it can be another point on an arc, or that one arc is enough"
+    },
+    {
+     "code": "GEO-CONS7-SSS-KIND",
+     "short": "CON",
+     "text": "Mixes up the names equilateral (three equal sides), isosceles (two equal sides) and scalene (no equal sides)"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "To construct triangle PQR with PQ = 4 cm, QR = 5 cm and RP = 7 cm, QR is drawn first. What is the radius of the arc drawn from Q?",
+     "hint": "Which other side starts from Q?",
+     "check": "{\"PQ\": 4, \"QR\": 5, \"PR\": 7}[\"PQ\"] == 4",
+     "opts": [
+      [
+       "7 cm",
+       "GEO-CONS7-SSS-CENTRE"
+      ],
+      [
+       "5 cm",
+       "GEO-CONS7-SSS-CENTRE"
+      ],
+      [
+       "4 cm",
+       null
+      ],
+      [
+       "Any length, as one arc is enough",
+       "GEO-CONS7-SSS-CROSS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which three lengths can be the sides of a triangle?",
+     "hint": "Add the two shorter lengths and compare with the longest.",
+     "check": "4 + 5 > 7 and 3 + 4 == 7 and 2 + 4 < 8 and 3 + 5 < 10",
+     "opts": [
+      [
+       "3 cm, 4 cm, 7 cm",
+       "GEO-CONS7-SSS-JUSTEQ"
+      ],
+      [
+       "2 cm, 4 cm, 8 cm",
+       "GEO-CONS7-SSS-ANYLEN"
+      ],
+      [
+       "4 cm, 5 cm, 7 cm",
+       null
+      ],
+      [
+       "3 cm, 5 cm, 10 cm",
+       "GEO-CONS7-SSS-ANYLEN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "You have drawn the side QR, an arc from Q and an arc from R. Where is the third corner P?",
+     "hint": "P must be at the right distance from both Q and R.",
+     "opts": [
+      [
+       "Where the two arcs cross each other",
+       null
+      ],
+      [
+       "On either arc, straight above the middle of QR",
+       "GEO-CONS7-SSS-CROSS"
+      ],
+      [
+       "At the highest point of the arc drawn from R",
+       "GEO-CONS7-SSS-CROSS"
+      ],
+      [
+       "Anywhere on the arc drawn from Q",
+       "GEO-CONS7-SSS-CROSS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "A triangle is constructed with sides 5 cm, 6 cm and 6 cm. What kind of triangle is it?",
+     "hint": "Count the equal sides.",
+     "opts": [
+      [
+       "Scalene",
+       "GEO-CONS7-SSS-KIND"
+      ],
+      [
+       "Isosceles",
+       null
+      ],
+      [
+       "Equilateral",
+       "GEO-CONS7-SSS-KIND"
+      ],
+      [
+       "None, as these lengths do not make a triangle",
+       "GEO-CONS7-SSS-ANYLEN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "You want an equilateral triangle APE with side 6.5 cm. AP is drawn. What arcs should you draw next?",
+     "hint": "How long are AE and PE?",
+     "opts": [
+      [
+       "6.5 cm from A and 6.5 cm from P",
+       null
+      ],
+      [
+       "6.5 cm from A and 5 cm from P",
+       "GEO-CONS7-SSS-KIND"
+      ],
+      [
+       "3.25 cm from A and 3.25 cm from P",
+       "GEO-CONS7-SSS-CENTRE"
+      ],
+      [
+       "6.5 cm from A, and no arc from P",
+       "GEO-CONS7-SSS-CROSS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Sushanth wants to construct triangle XYZ with XY = 2 cm, YZ = 8 cm and XZ = 4 cm. Is it possible?",
+     "hint": "Draw YZ first. Can the other two sides meet?",
+     "check": "2 + 4 < 8",
+     "opts": [
+      [
+       "No, because 2 + 4 is less than 8",
+       null
+      ],
+      [
+       "Yes, because 8 + 2 is more than 4",
+       "GEO-CONS7-SSS-ANYLEN"
+      ],
+      [
+       "No, but it is possible if XY is made 4 cm",
+       "GEO-CONS7-SSS-JUSTEQ"
+      ],
+      [
+       "Yes, because three lengths are given",
+       "GEO-CONS7-SSS-ANYLEN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "AB = 4 cm, BC = 7 cm and CA = 3 cm. BC is drawn, and then the arcs from B and C. What happens?",
+     "hint": "Add 4 and 3.",
+     "check": "4 + 3 == 7",
+     "opts": [
+      [
+       "The arcs do not cross, but A can be taken anywhere on them",
+       "GEO-CONS7-SSS-CROSS"
+      ],
+      [
+       "The arcs meet only at a point on BC, so there is no triangle",
+       null
+      ],
+      [
+       "The arcs meet at A, and as 4 + 3 = 7 a triangle is formed",
+       "GEO-CONS7-SSS-JUSTEQ"
+      ],
+      [
+       "The arcs cross above BC, as any three sides make a triangle",
+       "GEO-CONS7-SSS-ANYLEN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Triangle PQR should have QR = 5 cm, PQ = 4 cm and RP = 7 cm. Anu draws QR, then an arc of 7 cm from Q and an arc of 4 cm from R. She names the crossing point P. What has she drawn?",
+     "hint": "How far is her P from Q?",
+     "check": "4 + 5 > 7 and {\"PQ\": 7, \"PR\": 4} != {\"PQ\": 4, \"PR\": 7}",
+     "opts": [
+      [
+       "No fixed triangle, as P can be anywhere on the arcs",
+       "GEO-CONS7-SSS-CROSS"
+      ],
+      [
+       "No triangle, as arcs of 7 cm and 4 cm cannot cross",
+       "GEO-CONS7-SSS-ANYLEN"
+      ],
+      [
+       "A triangle with PQ = 7 cm and RP = 4 cm",
+       null
+      ],
+      [
+       "A triangle with PQ = 4 cm and RP = 7 cm, as asked",
+       "GEO-CONS7-SSS-CENTRE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Two sides of a triangle are 4 cm and 6 cm. Which of these can be the third side?",
+     "hint": "Test each length with 4 and 6.",
+     "check": "4 + 6 > 7 and 4 + 7 > 6 and 4 + 6 == 10 and 4 + 2 == 6 and 4 + 6 < 12",
+     "opts": [
+      [
+       "10 cm",
+       "GEO-CONS7-SSS-JUSTEQ"
+      ],
+      [
+       "7 cm",
+       null
+      ],
+      [
+       "2 cm",
+       "GEO-CONS7-SSS-JUSTEQ"
+      ],
+      [
+       "12 cm",
+       "GEO-CONS7-SSS-ANYLEN"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Two sides of a triangle are 5 cm and 8 cm. The third side is a whole number of centimetres. What can its length be?",
+     "hint": "Find the shortest length that works, and then the longest.",
+     "check": "min(n for n in range(1, 30) if n + 5 > 8 and 5 + 8 > n) == 4 and max(n for n in range(1, 30) if n + 5 > 8 and 5 + 8 > n) == 12",
+     "opts": [
+      [
+       "From 1 cm to any length",
+       "GEO-CONS7-SSS-ANYLEN"
+      ],
+      [
+       "From 3 cm to 13 cm",
+       "GEO-CONS7-SSS-JUSTEQ"
+      ],
+      [
+       "From 1 cm to 12 cm",
+       "GEO-CONS7-SSS-ANYLEN"
+      ],
+      [
+       "From 4 cm to 12 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Priya has a wire 12 cm long. She wants to bend it into a triangle in which two sides are 3 cm each. Can she do it?",
+     "hint": "How long is the third side?",
+     "check": "12 - 3 - 3 == 6 and 3 + 3 == 6",
+     "opts": [
+      [
+       "Yes, as any three lengths can be joined to make a triangle",
+       "GEO-CONS7-SSS-ANYLEN"
+      ],
+      [
+       "No, as the third side is 6 cm and 3 + 3 is not more than 6",
+       null
+      ],
+      [
+       "Yes, as the third side is 6 cm and 3 + 3 is equal to 6",
+       "GEO-CONS7-SSS-JUSTEQ"
+      ],
+      [
+       "No, as a triangle with two equal sides must have all three equal",
+       "GEO-CONS7-SSS-KIND"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "EN = 5 cm is drawn. A full circle of radius 4 cm is drawn with centre E, and a full circle of radius 3 cm with centre N. The corner P is taken where the circles cross. What do you find?",
+     "hint": "One crossing point is above EN. Is there another?",
+     "check": "4 + 3 > 5 and 5 + 3 > 4 and 5 + 4 > 3",
+     "opts": [
+      [
+       "Two crossing points, which give one scalene and one isosceles triangle",
+       "GEO-CONS7-SSS-KIND"
+      ],
+      [
+       "Two crossing points, which give two congruent triangles",
+       null
+      ],
+      [
+       "No crossing point, as 5 cm is longer than both 4 cm and 3 cm",
+       "GEO-CONS7-SSS-ANYLEN"
+      ],
+      [
+       "Two circles, and P can be any point on either of them",
+       "GEO-CONS7-SSS-CROSS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "9.2",
+   "seq": 2,
+   "facts_from": "pp. 186-187",
+   "name": "Construction given two sides and the included angle",
+   "mistakes": [
+    {
+     "code": "GEO-CONS7-SAS-CORNER",
+     "short": "STEP",
+     "text": "Draws the given angle at the wrong corner, instead of at the corner where the two given sides meet"
+    },
+    {
+     "code": "GEO-CONS7-SAS-FROM",
+     "short": "STEP",
+     "text": "Marks the second side from the wrong point or on the wrong line, instead of from the corner of the given angle along the new ray"
+    },
+    {
+     "code": "GEO-CONS7-SAS-LEN",
+     "short": "CE",
+     "text": "Uses a wrong length for a side or an arc: the base again, or the sum or difference of the two given sides, instead of the length that belongs there"
+    },
+    {
+     "code": "GEO-CONS7-SAS-SCALE",
+     "short": "CE",
+     "text": "Reads the wrong scale of the protractor, or goes wrong in changing from one scale to the other (the two readings add up to 180°)"
+    },
+    {
+     "code": "GEO-CONS7-SAS-OTHER",
+     "short": "CON",
+     "text": "Goes wrong about the angles and the side that are not given: does not use the angle sum of 180° and the equal angles opposite equal sides"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Triangle ABC is to be drawn with AB = 4 cm, BC = 5 cm and angle B = 50°. AB is drawn first. Where should the angle of 50° be drawn?",
+     "hint": "Where do AB and BC meet?",
+     "opts": [
+      [
+       "At A",
+       "GEO-CONS7-SAS-CORNER"
+      ],
+      [
+       "At B",
+       null
+      ],
+      [
+       "At A or B, whichever is easier",
+       "GEO-CONS7-SAS-CORNER"
+      ],
+      [
+       "At the middle of AB",
+       "GEO-CONS7-SAS-CORNER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "AB = 4 cm is drawn, and a ray BX is drawn at 50° to AB. BC must be 5 cm. How do you find C?",
+     "hint": "C is on the ray, and its distance from B is known.",
+     "opts": [
+      [
+       "Draw an arc of 5 cm from A to cut BX",
+       "GEO-CONS7-SAS-FROM"
+      ],
+      [
+       "Draw an arc of 5 cm from B to cut AB",
+       "GEO-CONS7-SAS-FROM"
+      ],
+      [
+       "Draw an arc of 4 cm from B to cut BX",
+       "GEO-CONS7-SAS-LEN"
+      ],
+      [
+       "Draw an arc of 5 cm from B to cut BX",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A protractor has two scales. The mark for 50° on one scale is also the mark for which angle on the other scale?",
+     "hint": "The two readings make a straight angle.",
+     "check": "180 - 50 == 130",
+     "opts": [
+      [
+       "40°",
+       "GEO-CONS7-SAS-SCALE"
+      ],
+      [
+       "50°",
+       "GEO-CONS7-SAS-SCALE"
+      ],
+      [
+       "310°",
+       "GEO-CONS7-SAS-SCALE"
+      ],
+      [
+       "130°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Triangle DEF has DE = 7 cm, EF = 4 cm and angle E = 70°. DE is drawn, and then a ray at 70° from E. What is the radius of the arc drawn from E to mark F?",
+     "hint": "Which side goes from E to F?",
+     "check": "{\"DE\": 7, \"EF\": 4}[\"EF\"] == 4",
+     "opts": [
+      [
+       "7 cm",
+       "GEO-CONS7-SAS-LEN"
+      ],
+      [
+       "3 cm",
+       "GEO-CONS7-SAS-LEN"
+      ],
+      [
+       "4 cm",
+       null
+      ],
+      [
+       "11 cm",
+       "GEO-CONS7-SAS-LEN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Triangle TEN is constructed with TE = 3 cm, angle E = 90° and NE = 4 cm. Which statement is true?",
+     "hint": "Where is the 90° angle?",
+     "opts": [
+      [
+       "It is right-angled at E",
+       null
+      ],
+      [
+       "It is right-angled at T",
+       "GEO-CONS7-SAS-CORNER"
+      ],
+      [
+       "It has three angles of 90°",
+       "GEO-CONS7-SAS-OTHER"
+      ],
+      [
+       "It is right-angled at N",
+       "GEO-CONS7-SAS-CORNER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Triangle PQR is constructed with angle R = 100° and QR = RP = 5.4 cm. If you measure angle P, what should you get?",
+     "hint": "The angles opposite equal sides are equal.",
+     "check": "(180 - 100)/2 == 40",
+     "opts": [
+      [
+       "40°",
+       null
+      ],
+      [
+       "80°",
+       "GEO-CONS7-SAS-OTHER"
+      ],
+      [
+       "100°",
+       "GEO-CONS7-SAS-OTHER"
+      ],
+      [
+       "50°",
+       "GEO-CONS7-SAS-OTHER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Triangle CAR is constructed with CA = 8 cm, angle A = 60° and AR = 8 cm. What will you find when you measure the other parts?",
+     "hint": "Find the other two angles first.",
+     "check": "(180 - 60)/2 == 60",
+     "opts": [
+      [
+       "CR = 8 cm, and the angles at C and R are 60° each",
+       null
+      ],
+      [
+       "CR = 16 cm, and the angles at C and R are 60° each",
+       "GEO-CONS7-SAS-LEN"
+      ],
+      [
+       "CR = 8 cm, and the angles at C and R are 120° each",
+       "GEO-CONS7-SAS-OTHER"
+      ],
+      [
+       "CR = 8 cm, and the angles at C and R are 30° each",
+       "GEO-CONS7-SAS-OTHER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Ravi has to draw triangle ABC with AB = 4 cm, angle B = 50° and BC = 5 cm. He draws AB, makes the 50° angle at A by mistake, and marks C on that ray 5 cm from A. What has he drawn?",
+     "hint": "From which corner did he measure 5 cm?",
+     "opts": [
+      [
+       "A triangle with angle A = 130° and AC = 5 cm",
+       "GEO-CONS7-SAS-SCALE"
+      ],
+      [
+       "A triangle with angle A = 50° and BC = 5 cm",
+       "GEO-CONS7-SAS-FROM"
+      ],
+      [
+       "A triangle with angle A = 50° and AC = 5 cm",
+       null
+      ],
+      [
+       "A triangle with angle B = 50° and BC = 5 cm",
+       "GEO-CONS7-SAS-CORNER"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Asha wants an angle of 45° at B. Her friend measures the angle in her drawing and gets 135°. What is the most likely mistake?",
+     "hint": "Add 45 and 135.",
+     "check": "45 + 135 == 180",
+     "opts": [
+      [
+       "She drew the arc from A in place of B",
+       "GEO-CONS7-SAS-FROM"
+      ],
+      [
+       "She made the second side too long",
+       "GEO-CONS7-SAS-LEN"
+      ],
+      [
+       "She drew the angle at A in place of B",
+       "GEO-CONS7-SAS-CORNER"
+      ],
+      [
+       "She read the wrong scale of the protractor",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Both have to draw triangle ABC with AB = 4 cm, BC = 5 cm and angle B = 50°. Mani draws AB first. Kiran draws BC first. Both make 50° at B. Who gets the correct triangle?",
+     "hint": "Which measurements does each of them use?",
+     "check": "isclose(4**2 + 5**2 - 2*4*5*0.6428, 5**2 + 4**2 - 2*5*4*0.6428) and set(\"AB\") & set(\"BC\") == {\"B\"}",
+     "opts": [
+      [
+       "Only Kiran, as the angle must be at the left end of the base",
+       "GEO-CONS7-SAS-CORNER"
+      ],
+      [
+       "Neither, as the other two angles must be known before starting",
+       "GEO-CONS7-SAS-OTHER"
+      ],
+      [
+       "Neither, as the arc must be as long as the base that was drawn",
+       "GEO-CONS7-SAS-LEN"
+      ],
+      [
+       "Both, as each uses the same two sides with 50° between them",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Triangle LMN is constructed with LM = MN = 7 cm and angle M = 40°. What is the difference between its largest and its smallest angle?",
+     "hint": "Angles L and N are equal. Find them first.",
+     "check": "(180 - 40)/2 == 70 and 70 - 40 == 30 and 180 - 40 - 40 == 100 and 40 - 40/2 == 20",
+     "opts": [
+      [
+       "100°",
+       "GEO-CONS7-SAS-OTHER"
+      ],
+      [
+       "20°",
+       "GEO-CONS7-SAS-OTHER"
+      ],
+      [
+       "0°",
+       "GEO-CONS7-SAS-OTHER"
+      ],
+      [
+       "30°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A triangle with two sides of 5 cm and 60° between them has a third side of 5 cm. The angle between the two sides is now made 90°, and the sides stay 5 cm. What happens to the third side?",
+     "hint": "Open two sticks wider and watch their ends.",
+     "check": "(180 - 60)/2 == 60 and 5**2 + 5**2 > 5**2",
+     "opts": [
+      [
+       "It becomes longer than 5 cm",
+       null
+      ],
+      [
+       "It stays 5 cm, as two equal sides make all sides equal",
+       "GEO-CONS7-SAS-OTHER"
+      ],
+      [
+       "It becomes shorter than 5 cm",
+       "GEO-CONS7-SAS-OTHER"
+      ],
+      [
+       "It becomes 10 cm, the sum of the two sides",
+       "GEO-CONS7-SAS-LEN"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "9.3",
+   "seq": 3,
+   "facts_from": "pp. 187-188",
+   "name": "Construction given two angles and the side between them",
+   "mistakes": [
+    {
+     "code": "GEO-CONS7-ASA-SUM180",
+     "short": "CON",
+     "text": "Does not check that the two angles together are less than 180°: thinks any two angles, or two that make exactly 180°, give a triangle"
+    },
+    {
+     "code": "GEO-CONS7-ASA-ENDS",
+     "short": "STEP",
+     "text": "Draws the two angles at the wrong ends of the side, or thinks it does not matter at which end each one is drawn"
+    },
+    {
+     "code": "GEO-CONS7-ASA-THIRD",
+     "short": "CE",
+     "text": "Finds the third angle wrongly: gives the sum of the two given angles, takes away only one of them, or guesses it, instead of taking both away from 180°"
+    },
+    {
+     "code": "GEO-CONS7-ASA-NOTBET",
+     "short": "CON",
+     "text": "Uses a given angle at an end of the side where it does not belong, when the given side is not between the two given angles, instead of finding the third angle first"
+    },
+    {
+     "code": "GEO-CONS7-ASA-MEET",
+     "short": "CON",
+     "text": "Does not take the third corner as the point where the two rays meet: measures a length, joins the ends of the rays, or changes the side instead"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Triangle MAN has MA = 4 cm, angle M = 45° and angle A = 100°. MA is drawn. What angle should be drawn at M?",
+     "hint": "Read the angle that has the letter M.",
+     "opts": [
+      [
+       "100°",
+       "GEO-CONS7-ASA-ENDS"
+      ],
+      [
+       "45°",
+       null
+      ],
+      [
+       "145°",
+       "GEO-CONS7-ASA-THIRD"
+      ],
+      [
+       "45° or 100°, as the order does not matter",
+       "GEO-CONS7-ASA-ENDS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In the construction of triangle MAN, the side MA is drawn, with a ray from M and a ray from A at the given angles. Where is N?",
+     "hint": "N lies on both rays.",
+     "opts": [
+      [
+       "On the ray from M, at a distance equal to MA",
+       "GEO-CONS7-ASA-MEET"
+      ],
+      [
+       "Straight above the middle of MA",
+       "GEO-CONS7-ASA-MEET"
+      ],
+      [
+       "At the end of the longer ray",
+       "GEO-CONS7-ASA-MEET"
+      ],
+      [
+       "Where the two rays meet",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Triangle MAN is constructed with angle M = 45° and angle A = 100°. What will angle N measure?",
+     "hint": "The three angles add up to 180°.",
+     "check": "180 - 45 - 100 == 35",
+     "opts": [
+      [
+       "145°",
+       "GEO-CONS7-ASA-THIRD"
+      ],
+      [
+       "135°",
+       "GEO-CONS7-ASA-THIRD"
+      ],
+      [
+       "80°",
+       "GEO-CONS7-ASA-THIRD"
+      ],
+      [
+       "35°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which two angles can be drawn at the ends of a side to make a triangle?",
+     "hint": "Some room must be left for the third angle.",
+     "check": "100 + 60 < 180 and 105 + 95 > 180 and 90 + 90 == 180 and 120 + 70 > 180",
+     "opts": [
+      [
+       "100° and 60°",
+       null
+      ],
+      [
+       "105° and 95°",
+       "GEO-CONS7-ASA-SUM180"
+      ],
+      [
+       "90° and 90°",
+       "GEO-CONS7-ASA-SUM180"
+      ],
+      [
+       "120° and 70°",
+       "GEO-CONS7-ASA-SUM180"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Rita draws MA = 4 cm, with a ray at 45° from M and a ray at 100° from A. The rays are too short to meet. What should she do?",
+     "hint": "A ray can go on as far as you like.",
+     "opts": [
+      [
+       "Make MA shorter until the rays meet",
+       "GEO-CONS7-ASA-MEET"
+      ],
+      [
+       "Make the rays longer until they meet",
+       null
+      ],
+      [
+       "Join the ends of the two rays",
+       "GEO-CONS7-ASA-MEET"
+      ],
+      [
+       "Stop, as 45° and 100° cannot be in one triangle",
+       "GEO-CONS7-ASA-SUM180"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Triangle PQR is constructed with QR = 6 cm and angles Q and R equal to 60° each. What do you find when you measure the other parts?",
+     "hint": "Find angle P first.",
+     "check": "180 - 60 - 60 == 60",
+     "opts": [
+      [
+       "Angle P is 60°, and PQ and PR are 6 cm each",
+       null
+      ],
+      [
+       "Angle P is 60°, but PQ and PR can be of any length",
+       "GEO-CONS7-ASA-MEET"
+      ],
+      [
+       "Angle P is 120°, and PQ and PR are equal",
+       "GEO-CONS7-ASA-THIRD"
+      ],
+      [
+       "Angle P is 30°, and PQ and PR are equal",
+       "GEO-CONS7-ASA-THIRD"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Triangle RUN is constructed with RN = 5 cm and angles R and N equal to 45° each. What kind of triangle is it?",
+     "hint": "Find angle U.",
+     "check": "180 - 45 - 45 == 90",
+     "opts": [
+      [
+       "No triangle, as 45° and 45° do not make 180°",
+       "GEO-CONS7-ASA-SUM180"
+      ],
+      [
+       "Acute-angled, as angle U is 45°",
+       "GEO-CONS7-ASA-THIRD"
+      ],
+      [
+       "Obtuse-angled, as angle U is 135°",
+       "GEO-CONS7-ASA-THIRD"
+      ],
+      [
+       "Right-angled, as angle U is 90°",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Triangle ABC has BC = 6 cm, angle A = 50° and angle B = 60°. BC is drawn first. Which angles should be drawn at its two ends?",
+     "hint": "Angle A is not at an end of BC.",
+     "check": "180 - 50 - 60 == 70",
+     "opts": [
+      [
+       "60° at B and 50° at C",
+       "GEO-CONS7-ASA-NOTBET"
+      ],
+      [
+       "60° at B and 110° at C",
+       "GEO-CONS7-ASA-THIRD"
+      ],
+      [
+       "70° at B and 60° at C",
+       "GEO-CONS7-ASA-ENDS"
+      ],
+      [
+       "60° at B and 70° at C",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Triangle NET should have NE = 6 cm, angle N = 50° and angle E = 100°. Anu draws NE, but makes 100° at N and 50° at E. What does she get?",
+     "hint": "Compare the letters and angles in her drawing with the question.",
+     "opts": [
+      [
+       "A triangle in which the angles at N and E are interchanged",
+       null
+      ],
+      [
+       "A triangle in which angle T is not 30° any more",
+       "GEO-CONS7-ASA-THIRD"
+      ],
+      [
+       "A triangle in which angle T has become 150°",
+       "GEO-CONS7-ASA-THIRD"
+      ],
+      [
+       "The triangle that was asked, with nothing wrong in it",
+       "GEO-CONS7-ASA-ENDS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A side is drawn, and the angles at its two ends are x° and (2x + 30)°. For which value of x do you get a triangle?",
+     "hint": "The two angles together must be less than 180°.",
+     "check": "45 + 2*45 + 30 < 180 and 50 + 2*50 + 30 == 180 and 60 + 2*60 + 30 > 180 and 70 + 2*70 + 30 > 180",
+     "opts": [
+      [
+       "50",
+       "GEO-CONS7-ASA-SUM180"
+      ],
+      [
+       "60",
+       "GEO-CONS7-ASA-SUM180"
+      ],
+      [
+       "45",
+       null
+      ],
+      [
+       "70",
+       "GEO-CONS7-ASA-SUM180"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Two angles of 105° and 95° are drawn at the ends of a 7 cm side, and the rays do not meet. Latha says, \"Take a longer side, and then they will meet.\" What is the best reply?",
+     "hint": "Add the two angles.",
+     "check": "105 + 95 == 200 and 200 > 180",
+     "opts": [
+      [
+       "She is right, as any two angles fit in a triangle that is big enough",
+       "GEO-CONS7-ASA-SUM180"
+      ],
+      [
+       "She is wrong, as the angles make 200° and the rays move apart",
+       null
+      ],
+      [
+       "She is wrong, as the third angle of 200° is too big to draw",
+       "GEO-CONS7-ASA-THIRD"
+      ],
+      [
+       "She is right, as the length of the side decides where rays meet",
+       "GEO-CONS7-ASA-MEET"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "In triangle ABC, AB = 5 cm and angle A = 40°. Angle C is 20° more than angle A. AB is drawn first. Which angle must be drawn at B?",
+     "hint": "Find angle C, and then angle B.",
+     "check": "180 - 40 - (40 + 20) == 80",
+     "opts": [
+      [
+       "60°",
+       "GEO-CONS7-ASA-NOTBET"
+      ],
+      [
+       "100°",
+       "GEO-CONS7-ASA-THIRD"
+      ],
+      [
+       "80°",
+       null
+      ],
+      [
+       "40°",
+       "GEO-CONS7-ASA-ENDS"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "9.4",
+   "seq": 4,
+   "facts_from": "pp. 189-190",
+   "name": "Construction of a right triangle given a side and the hypotenuse",
+   "mistakes": [
+    {
+     "code": "GEO-CONS7-RHS-SWAP",
+     "short": "CON",
+     "text": "Takes a side next to the right angle, or the base, for the hypotenuse, and so uses the two given lengths the wrong way round"
+    },
+    {
+     "code": "GEO-CONS7-RHS-FROM",
+     "short": "STEP",
+     "text": "Draws the arc for the hypotenuse from the wrong point, instead of from the end of the drawn side that is away from the right angle"
+    },
+    {
+     "code": "GEO-CONS7-RHS-LONG",
+     "short": "CON",
+     "text": "Does not see that the hypotenuse must be longer than each of the other two sides"
+    },
+    {
+     "code": "GEO-CONS7-RHS-PERP",
+     "short": "STEP",
+     "text": "Draws the perpendicular at the wrong place, instead of at the corner that has the right angle"
+    },
+    {
+     "code": "GEO-CONS7-RHS-ACUTE",
+     "short": "CE",
+     "text": "Goes wrong with the two smaller angles, instead of using that together they make 90°, and that they are equal when the two sides at the right angle are equal"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Triangle ABC has a right angle at A, AB = 5 cm and BC = 6 cm. AB is drawn, and a ray is drawn perpendicular to it at A. From which point should the arc of 6 cm be drawn?",
+     "hint": "Which two corners are 6 cm apart?",
+     "opts": [
+      [
+       "From A",
+       "GEO-CONS7-RHS-FROM"
+      ],
+      [
+       "From B",
+       null
+      ],
+      [
+       "From the middle of AB",
+       "GEO-CONS7-RHS-FROM"
+      ],
+      [
+       "From any point on the ray",
+       "GEO-CONS7-RHS-FROM"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Which side of a right-angled triangle is the hypotenuse?",
+     "hint": "Look across from the right angle.",
+     "opts": [
+      [
+       "The side on which the triangle stands",
+       "GEO-CONS7-RHS-SWAP"
+      ],
+      [
+       "Either of the sides that make the right angle",
+       "GEO-CONS7-RHS-SWAP"
+      ],
+      [
+       "The side opposite the right angle",
+       null
+      ],
+      [
+       "The shortest side of the triangle",
+       "GEO-CONS7-RHS-LONG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Triangle ABC has angle B = 90°, AB = 8 cm and AC = 10 cm. AB is drawn, with a perpendicular at B. What is the radius of the arc drawn from A?",
+     "hint": "Which side goes from A to the perpendicular?",
+     "check": "{\"AB\": 8, \"AC\": 10}[\"AC\"] == 10 and 10 > 8",
+     "opts": [
+      [
+       "Any length less than 8 cm",
+       "GEO-CONS7-RHS-LONG"
+      ],
+      [
+       "10 cm",
+       null
+      ],
+      [
+       "8 cm",
+       "GEO-CONS7-RHS-SWAP"
+      ],
+      [
+       "Any length you like",
+       "GEO-CONS7-RHS-LONG"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Which measurements can belong to a right-angled triangle?",
+     "hint": "Compare the hypotenuse with the other side.",
+     "check": "7 > 5 and 5 < 7 and 6 == 6 and 4 < 9",
+     "opts": [
+      [
+       "Hypotenuse 6 cm and one side 6 cm",
+       "GEO-CONS7-RHS-LONG"
+      ],
+      [
+       "Hypotenuse 4 cm and one side 9 cm",
+       "GEO-CONS7-RHS-LONG"
+      ],
+      [
+       "Hypotenuse 5 cm and one side 7 cm",
+       "GEO-CONS7-RHS-LONG"
+      ],
+      [
+       "Hypotenuse 7 cm and one side 5 cm",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Triangle PQR is right-angled at R, with PR = 4 cm and hypotenuse 5 cm. PR is drawn first. Where should the perpendicular be drawn?",
+     "hint": "At which corner is the right angle?",
+     "opts": [
+      [
+       "At the middle of PR",
+       "GEO-CONS7-RHS-PERP"
+      ],
+      [
+       "At either end of PR",
+       "GEO-CONS7-RHS-PERP"
+      ],
+      [
+       "At P",
+       "GEO-CONS7-RHS-PERP"
+      ],
+      [
+       "At R",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Triangle ABC is constructed with angle A = 90°, AB = 5 cm and BC = 6 cm. Angle C measures about 56°. About how big is angle B?",
+     "hint": "The three angles add up to 180°.",
+     "check": "180 - 90 - 56 == 34",
+     "opts": [
+      [
+       "34°",
+       null
+      ],
+      [
+       "56°",
+       "GEO-CONS7-RHS-ACUTE"
+      ],
+      [
+       "124°",
+       "GEO-CONS7-RHS-ACUTE"
+      ],
+      [
+       "90°",
+       "GEO-CONS7-RHS-ACUTE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Triangle ABC should have a right angle at A and hypotenuse BC = 6 cm. Sunil draws BC = 6 cm and then a perpendicular to BC at B. What is wrong?",
+     "hint": "Which corner will have the right angle in his drawing?",
+     "opts": [
+      [
+       "He should draw the perpendicular at the middle of BC",
+       "GEO-CONS7-RHS-PERP"
+      ],
+      [
+       "The right angle must be at A, not at an end of BC",
+       null
+      ],
+      [
+       "Nothing, as the hypotenuse is always next to the right angle",
+       "GEO-CONS7-RHS-SWAP"
+      ],
+      [
+       "He should make BC shorter than the other two sides",
+       "GEO-CONS7-RHS-LONG"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Triangle XYZ is constructed with angle Y = 90° and XY = YZ = 5 cm. How big are the angles at X and Z?",
+     "hint": "The two equal sides have equal angles opposite them.",
+     "check": "(180 - 90)/2 == 45",
+     "opts": [
+      [
+       "45° each",
+       null
+      ],
+      [
+       "60° each",
+       "GEO-CONS7-RHS-ACUTE"
+      ],
+      [
+       "90° each",
+       "GEO-CONS7-RHS-ACUTE"
+      ],
+      [
+       "30° and 60°",
+       "GEO-CONS7-RHS-ACUTE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Gopi wants a right angle at A, AB = 8 cm and hypotenuse BC = 6 cm. He draws AB, a perpendicular at A, and an arc of 6 cm from B. What happens?",
+     "hint": "How far is B from the perpendicular?",
+     "check": "6 < 8",
+     "opts": [
+      [
+       "The arc cuts the perpendicular once, so there is one triangle",
+       "GEO-CONS7-RHS-LONG"
+      ],
+      [
+       "The arc misses, but he gets the triangle by drawing it from A",
+       "GEO-CONS7-RHS-FROM"
+      ],
+      [
+       "The arc does not reach the perpendicular, so there is no triangle",
+       null
+      ],
+      [
+       "The arc touches the perpendicular at A, so there is one triangle",
+       "GEO-CONS7-RHS-LONG"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Triangle ABC should have angle B = 90°, AB = 8 cm and AC = 10 cm. Sara draws AB = 8 cm and the perpendicular at B, but she marks C on the perpendicular with BC = 10 cm. What is true of her AC?",
+     "hint": "In her triangle, which side is opposite the right angle?",
+     "check": "8**2 + 10**2 > 10**2 and 8**2 + 6**2 == 10**2",
+     "opts": [
+      [
+       "It is shorter than 10 cm",
+       "GEO-CONS7-RHS-LONG"
+      ],
+      [
+       "It is 10 cm, as she has used 10 cm for the hypotenuse",
+       "GEO-CONS7-RHS-SWAP"
+      ],
+      [
+       "It is longer than 10 cm",
+       null
+      ],
+      [
+       "It is 10 cm, as an arc from A or from B gives the same point",
+       "GEO-CONS7-RHS-FROM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "Ajay constructs a triangle with angle B = 90°, AB = 8 cm and AC = 10 cm, and he finds that BC measures 6 cm. Banu constructs one with angle B = 90°, BC = 6 cm and AC = 10 cm. What will her AB measure?",
+     "hint": "Compare the hypotenuse and one side of the two triangles.",
+     "check": "6**2 + 8**2 == 10**2",
+     "opts": [
+      [
+       "10 cm",
+       "GEO-CONS7-RHS-SWAP"
+      ],
+      [
+       "More than 10 cm",
+       "GEO-CONS7-RHS-LONG"
+      ],
+      [
+       "8 cm",
+       null
+      ],
+      [
+       "Any length, as her arc can be drawn from B or from C",
+       "GEO-CONS7-RHS-FROM"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Naveen wants a right-angled triangle with hypotenuse 7 cm and another side also 7 cm. What is the best reply?",
+     "hint": "Where will the arc of 7 cm meet the perpendicular?",
+     "check": "7**2 - 7**2 == 0",
+     "opts": [
+      [
+       "It is possible, as one more angle of the triangle can also be 90°",
+       "GEO-CONS7-RHS-ACUTE"
+      ],
+      [
+       "It is impossible, as the hypotenuse must be longer than the other sides",
+       null
+      ],
+      [
+       "It is possible, if one 7 cm side is the base and so the hypotenuse",
+       "GEO-CONS7-RHS-SWAP"
+      ],
+      [
+       "It is possible, as the hypotenuse can be as long as another side",
+       "GEO-CONS7-RHS-LONG"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "9.5",
+   "seq": 5,
+   "facts_from": "pp. 190-192",
+   "name": "Construction given two sides and the non-included angle",
+   "mistakes": [
+    {
+     "code": "GEO-CONS7-SSA-ANGLE",
+     "short": "CON",
+     "text": "Treats the given angle as the one between the two given sides, and draws it at the corner where they meet, or takes some other wrong corner for it"
+    },
+    {
+     "code": "GEO-CONS7-SSA-ARC",
+     "short": "STEP",
+     "text": "Draws the arc for the second side from the wrong point, instead of from the corner where the two given sides meet"
+    },
+    {
+     "code": "GEO-CONS7-SSA-ONE",
+     "short": "CON",
+     "text": "Thinks these measurements always give exactly one triangle, and does not look for a second crossing point"
+    },
+    {
+     "code": "GEO-CONS7-SSA-TWO",
+     "short": "CON",
+     "text": "Thinks these measurements always give two (or more) triangles, also when only one can be drawn"
+    },
+    {
+     "code": "GEO-CONS7-SSA-REACH",
+     "short": "CON",
+     "text": "Judges wrongly whether the arc can reach the ray: accepts an arc that is too short, or says it is too short when it is not"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Triangle ABC is to be drawn with AB = 5 cm, AC = 4 cm and angle B = 40°. AB is drawn first. Where should the angle of 40° be drawn?",
+     "hint": "Read the letter of the angle.",
+     "opts": [
+      [
+       "At A",
+       "GEO-CONS7-SSA-ANGLE"
+      ],
+      [
+       "At C",
+       "GEO-CONS7-SSA-ANGLE"
+      ],
+      [
+       "At B",
+       null
+      ],
+      [
+       "At A or B, whichever is easier",
+       "GEO-CONS7-SSA-ANGLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "For triangle ABC with AB = 5 cm, AC = 4 cm and angle B = 40°, AB and a ray BX at 40° are drawn. From which point should the arc of 4 cm be drawn?",
+     "hint": "Which side is 4 cm long?",
+     "opts": [
+      [
+       "From A",
+       null
+      ],
+      [
+       "From B",
+       "GEO-CONS7-SSA-ARC"
+      ],
+      [
+       "From X",
+       "GEO-CONS7-SSA-ARC"
+      ],
+      [
+       "From the middle of AB",
+       "GEO-CONS7-SSA-ARC"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "Two sides PQ and PR of a triangle are given. Which angles are the non-included angles?",
+     "hint": "The included angle is where PQ and PR meet.",
+     "opts": [
+      [
+       "Angle P and angle R",
+       "GEO-CONS7-SSA-ANGLE"
+      ],
+      [
+       "Angle P and angle Q",
+       "GEO-CONS7-SSA-ANGLE"
+      ],
+      [
+       "Angle Q and angle R",
+       null
+      ],
+      [
+       "Angle P only",
+       "GEO-CONS7-SSA-ANGLE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In a construction with two sides and a non-included angle, the arc from A cuts the ray BX at two points C and D. What does this mean?",
+     "hint": "Join each point to A and see what you get.",
+     "opts": [
+      [
+       "Only the point nearer to B counts, so there is one triangle",
+       "GEO-CONS7-SSA-ONE"
+      ],
+      [
+       "The arc is too short, so there is no triangle",
+       "GEO-CONS7-SSA-REACH"
+      ],
+      [
+       "The arc is wrong, as there must be only one point",
+       "GEO-CONS7-SSA-ONE"
+      ],
+      [
+       "Two different triangles have the given measurements",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Triangle ANR is to be drawn with AN = 5 cm, AR = 6 cm and angle N = 100°. How many different triangles can you get?",
+     "hint": "The angle at N is obtuse, and AR is longer than AN.",
+     "opts": [
+      [
+       "More than two",
+       "GEO-CONS7-SSA-TWO"
+      ],
+      [
+       "Two",
+       "GEO-CONS7-SSA-TWO"
+      ],
+      [
+       "None",
+       "GEO-CONS7-SSA-REACH"
+      ],
+      [
+       "One",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "XY = 4.5 cm is drawn, and a ray from Y at 70°. The shortest distance from X to the ray is about 4.2 cm. An arc of 3.5 cm is drawn from X. What happens?",
+     "hint": "Compare 3.5 with 4.2.",
+     "check": "3.5 < 4.5*0.9397 and round(4.5*0.9397, 1) == 4.2",
+     "opts": [
+      [
+       "The arc misses, but it gives the triangle if it is drawn from Y",
+       "GEO-CONS7-SSA-ARC"
+      ],
+      [
+       "The arc does not meet the ray, so there is no triangle",
+       null
+      ],
+      [
+       "The arc cuts the ray at two points, so there are two triangles",
+       "GEO-CONS7-SSA-TWO"
+      ],
+      [
+       "The arc cuts the ray at one point, so there is one triangle",
+       "GEO-CONS7-SSA-ONE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "AB = 5 cm and angle B = 40° are drawn. The shortest distance from A to the ray BX is about 3.2 cm. For which length of AC do you get two triangles?",
+     "hint": "AC must be long enough to reach the ray, but shorter than AB.",
+     "check": "[c for c in (3, 4, 5, 6) if 5*0.6428 < c < 5] == [4]",
+     "opts": [
+      [
+       "3 cm",
+       "GEO-CONS7-SSA-REACH"
+      ],
+      [
+       "5 cm",
+       "GEO-CONS7-SSA-TWO"
+      ],
+      [
+       "4 cm",
+       null
+      ],
+      [
+       "6 cm",
+       "GEO-CONS7-SSA-TWO"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "For triangle ABC, AB = 4.5 cm, AC = 4.5 cm and angle B = 50°. An arc of 4.5 cm from A cuts the ray BX at B itself and at one more point. How many triangles do you get?",
+     "hint": "Can C be at the same place as B?",
+     "check": "4.5 == 4.5 and 2*4.5*0.6428 > 0",
+     "opts": [
+      [
+       "None, as the arc must be longer than AB to reach the ray",
+       "GEO-CONS7-SSA-REACH"
+      ],
+      [
+       "One, as 50° is between AB and AC",
+       "GEO-CONS7-SSA-ANGLE"
+      ],
+      [
+       "Two, as the arc has two points on the ray",
+       "GEO-CONS7-SSA-TWO"
+      ],
+      [
+       "One, as C cannot be at B",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Raju knows AB = 5 cm, AC = 4 cm and angle A = 40°. Rani knows AB = 5 cm, AC = 4 cm and angle B = 40°. Which statement is true?",
+     "hint": "For whom is the angle between the two sides?",
+     "opts": [
+      [
+       "Both have an angle between the two sides, so their drawings match",
+       "GEO-CONS7-SSA-ANGLE"
+      ],
+      [
+       "Raju can get only one triangle, but Rani can get two",
+       null
+      ],
+      [
+       "Each of them can get only one triangle",
+       "GEO-CONS7-SSA-ONE"
+      ],
+      [
+       "Each of them can get two triangles",
+       "GEO-CONS7-SSA-TWO"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "AB = 5 cm and angle B = 40° are drawn. The shortest distance from A to the ray BX is about 3.2 cm. How many triangles do you get when AC is 3 cm, when it is 4 cm and when it is 6 cm?",
+     "hint": "Take the three lengths one at a time.",
+     "check": "[0 if c < 5*0.6428 else 2 if c < 5 else 1 for c in (3, 4, 6)] == [0, 2, 1]",
+     "opts": [
+      [
+       "1, 1 and 1",
+       "GEO-CONS7-SSA-ONE"
+      ],
+      [
+       "2, 2 and 2",
+       "GEO-CONS7-SSA-TWO"
+      ],
+      [
+       "0, 2 and 1",
+       null
+      ],
+      [
+       "0, 0 and 1",
+       "GEO-CONS7-SSA-REACH"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Two triangles both have AB = 5 cm, AC = 4 cm and angle B = 40°. Geeta says that they must be congruent. What is the best reply?",
+     "hint": "Think of the two points where the arc cuts the ray.",
+     "check": "5*0.6428 < 4 < 5",
+     "opts": [
+      [
+       "She is wrong, as two different triangles can have these measurements",
+       null
+      ],
+      [
+       "She is right, as these measurements can give only one triangle",
+       "GEO-CONS7-SSA-ONE"
+      ],
+      [
+       "She is wrong, as no triangle can have these measurements",
+       "GEO-CONS7-SSA-REACH"
+      ],
+      [
+       "She is right, as the angle of 40° is between the two equal sides",
+       "GEO-CONS7-SSA-ANGLE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In triangle ABC, AB = 5 cm and angle B = 120°. Which statement about AC is true?",
+     "hint": "The side opposite an obtuse angle is the longest side.",
+     "check": "7**2 - 5**2 > 0 and 4**2 - 5**2 < 0 and 120 > 90",
+     "opts": [
+      [
+       "It must be longer than 5 cm, and then there is one triangle",
+       null
+      ],
+      [
+       "It can be shorter than 5 cm, and then there is one triangle",
+       "GEO-CONS7-SSA-REACH"
+      ],
+      [
+       "It must be longer than 5 cm, and then there are two triangles",
+       "GEO-CONS7-SSA-TWO"
+      ],
+      [
+       "It can be of any length, as 120° is between AB and AC",
+       "GEO-CONS7-SSA-ANGLE"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1659 @@
+{
+ "class": 7,
+ "subject": "Mathematics",
+ "chapter_no": 10,
+ "chapter_name": "Algebraic Expressions",
+ "source": "SCERT Telangana, Mathematics Class VII, English medium, 2025-26 edition, Chapter 10 Algebraic Expressions, pp. 193-200 (sections 10.1 to 10.4, the \"Do This\" and \"Try This\" boxes, Exercises 10.1 and 10.2) and the summary on p. 211",
+ "block": "A - terms, coefficients, kinds of expressions and degree",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "10.1",
+   "seq": 1,
+   "facts_from": "pp. 195-196",
+   "name": "Terms; like and unlike terms",
+   "mistakes": [
+    {
+     "code": "ALG-EXPR7-TRM-PRODUCT",
+     "short": "CON",
+     "text": "Breaks a product into separate terms: takes 2x as the two terms 2 and x, leaves the 2 out of the term, or counts 3xy as three terms, instead of knowing that only + and - signs separate terms"
+    },
+    {
+     "code": "ALG-EXPR7-TRM-VARONLY",
+     "short": "CON",
+     "text": "Calls terms like because they have the same letters, without checking that each letter also has the same exponent"
+    },
+    {
+     "code": "ALG-EXPR7-TRM-COEFF",
+     "short": "CON",
+     "text": "Goes by the numbers in front: thinks like terms must have the same coefficient, so 7x and 7y are like and 5x and 8x are unlike, instead of looking only at the letters and their exponents"
+    },
+    {
+     "code": "ALG-EXPR7-TRM-CONST",
+     "short": "CON",
+     "text": "Handles the numeric term wrongly: does not count a number standing alone as a term, or puts it in one group with terms that have a letter"
+    },
+    {
+     "code": "ALG-EXPR7-TRM-ORDER",
+     "short": "CON",
+     "text": "Thinks the order of the letters matters: calls 3ab and 8ba unlike, instead of knowing that ab and ba are the same product"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which are the terms of the expression 2x + 9?",
+     "hint": "Look for the + sign.",
+     "opts": [
+      [
+       "x and 9 only",
+       "ALG-EXPR7-TRM-PRODUCT"
+      ],
+      [
+       "2x and 9",
+       null
+      ],
+      [
+       "2x only",
+       "ALG-EXPR7-TRM-CONST"
+      ],
+      [
+       "2, x and 9",
+       "ALG-EXPR7-TRM-PRODUCT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "How many terms are there in 6x^2 + 5x - 4?",
+     "hint": "Only + and - separate terms.",
+     "opts": [
+      [
+       "3",
+       null
+      ],
+      [
+       "2",
+       "ALG-EXPR7-TRM-CONST"
+      ],
+      [
+       "5",
+       "ALG-EXPR7-TRM-PRODUCT"
+      ],
+      [
+       "6",
+       "ALG-EXPR7-TRM-PRODUCT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is a pair of like terms?",
+     "hint": "Compare the letters and their exponents.",
+     "opts": [
+      [
+       "3xy^2 and 4x^2y",
+       "ALG-EXPR7-TRM-VARONLY"
+      ],
+      [
+       "7x and 7y",
+       "ALG-EXPR7-TRM-COEFF"
+      ],
+      [
+       "4x and 9",
+       "ALG-EXPR7-TRM-CONST"
+      ],
+      [
+       "5x and 8x",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Are 7a^2 and 14a^2 like terms?",
+     "hint": "What has to be the same in like terms?",
+     "opts": [
+      [
+       "No, because 7, a and a are three separate terms",
+       "ALG-EXPR7-TRM-PRODUCT"
+      ],
+      [
+       "Yes, because both have a, and exponents do not matter",
+       "ALG-EXPR7-TRM-VARONLY"
+      ],
+      [
+       "Yes, because both have a with the exponent 2",
+       null
+      ],
+      [
+       "No, because 7 and 14 are different numbers",
+       "ALG-EXPR7-TRM-COEFF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is a like term of 4xy?",
+     "hint": "Does it matter whether x or y is written first?",
+     "opts": [
+      [
+       "4x",
+       "ALG-EXPR7-TRM-COEFF"
+      ],
+      [
+       "9x^2y",
+       "ALG-EXPR7-TRM-VARONLY"
+      ],
+      [
+       "9yx",
+       null
+      ],
+      [
+       "15",
+       "ALG-EXPR7-TRM-CONST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which list has only like terms?",
+     "hint": "Check the letters and the exponents of every term.",
+     "check": "all(5*y*x == 5*x*y for x in range(1, 6) for y in range(1, 6)) and 2**2*3 != 2*3**2",
+     "opts": [
+      [
+       "x, 3x, 12",
+       "ALG-EXPR7-TRM-CONST"
+      ],
+      [
+       "xy, -12x^2y, 5xy^2",
+       "ALG-EXPR7-TRM-VARONLY"
+      ],
+      [
+       "xy, -12xy, 5yx",
+       null
+      ],
+      [
+       "5x, 5y, 5z",
+       "ALG-EXPR7-TRM-COEFF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "How many algebraic terms are there in 5x^2 + 3y + 7 - 2xy?",
+     "hint": "An algebraic term has a letter in it.",
+     "check": "len([t for t in \"5x^2 + 3y + 7 - 2xy\".replace(\" - \", \" + \").split(\" + \") if not t.isdigit()]) == 3",
+     "opts": [
+      [
+       "3",
+       null
+      ],
+      [
+       "4",
+       "ALG-EXPR7-TRM-CONST"
+      ],
+      [
+       "7",
+       "ALG-EXPR7-TRM-PRODUCT"
+      ],
+      [
+       "8",
+       "ALG-EXPR7-TRM-PRODUCT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Ravi has the terms 12x, -x, 12y, 30 and 5x^2. Which of the other terms are like 12x?",
+     "hint": "The coefficient does not matter.",
+     "check": "all(12*x - x == 11*x for x in range(-5, 6)) and 5*2**2 != 5*2",
+     "opts": [
+      [
+       "-x and 30",
+       "ALG-EXPR7-TRM-CONST"
+      ],
+      [
+       "Only 12y",
+       "ALG-EXPR7-TRM-COEFF"
+      ],
+      [
+       "-x and 5x^2",
+       "ALG-EXPR7-TRM-VARONLY"
+      ],
+      [
+       "Only -x",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Sita says that 3ab and 8ba are unlike terms. Is she right?",
+     "hint": "Try a = 2 and b = 5 in ab and in ba.",
+     "check": "all(a*b == b*a for a in range(1, 8) for b in range(1, 8))",
+     "opts": [
+      [
+       "Yes, because ab and ba are written in different orders",
+       "ALG-EXPR7-TRM-ORDER"
+      ],
+      [
+       "No, because ab and ba are the same product",
+       null
+      ],
+      [
+       "No, because the same letters always make like terms, whatever the exponents",
+       "ALG-EXPR7-TRM-VARONLY"
+      ],
+      [
+       "Yes, because 3 and 8 are different numbers",
+       "ALG-EXPR7-TRM-COEFF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A term has the coefficient -2 and is a like term of 5x^2y. Which term is it?",
+     "hint": "Which letter has the exponent 2?",
+     "check": "all(-2*y*x**2 == -2*x**2*y for x in range(1, 6) for y in range(1, 6)) and 2*3**2 != 2**2*3",
+     "opts": [
+      [
+       "-2yx^2",
+       null
+      ],
+      [
+       "There is none, as its coefficient must be 5",
+       "ALG-EXPR7-TRM-COEFF"
+      ],
+      [
+       "-2xy^2",
+       "ALG-EXPR7-TRM-VARONLY"
+      ],
+      [
+       "-2xy",
+       "ALG-EXPR7-TRM-VARONLY"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Each student wrote three like terms, or tried to. Anil: 4x, 4y, 4z. Bina: 4x, 9x^2, x^3. Charan: 4xy, 9yx, -xy. Whose three terms are really like terms?",
+     "hint": "Test the letters first, and then their exponents.",
+     "check": "all(4*x*y + 9*y*x - x*y == 12*x*y for x in range(1, 6) for y in range(1, 6)) and 9*2**2 != 9*2",
+     "opts": [
+      [
+       "Anil's",
+       "ALG-EXPR7-TRM-COEFF"
+      ],
+      [
+       "Nobody's, as Charan changed the order of the letters",
+       "ALG-EXPR7-TRM-ORDER"
+      ],
+      [
+       "Bina's",
+       "ALG-EXPR7-TRM-VARONLY"
+      ],
+      [
+       "Charan's",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Which change makes all three terms of 6x^2 + 2x^2 + 9x like terms?",
+     "hint": "Which term is the odd one out, and why?",
+     "check": "all(6*x**2 + 2*x**2 + 9*x**2 == 17*x**2 for x in range(-5, 6))",
+     "opts": [
+      [
+       "No change is needed, as all have x",
+       "ALG-EXPR7-TRM-VARONLY"
+      ],
+      [
+       "Change 9x to 9",
+       "ALG-EXPR7-TRM-CONST"
+      ],
+      [
+       "Change 9x to 9x^2",
+       null
+      ],
+      [
+       "Change the numbers 2 and 9 to 6",
+       "ALG-EXPR7-TRM-COEFF"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "10.2",
+   "seq": 2,
+   "facts_from": "p. 196",
+   "name": "Coefficient",
+   "mistakes": [
+    {
+     "code": "ALG-EXPR7-COF-SIGN",
+     "short": "SE",
+     "text": "Leaves out the minus sign: says the numerical coefficient in -5x is 5 instead of -5"
+    },
+    {
+     "code": "ALG-EXPR7-COF-ONE",
+     "short": "CON",
+     "text": "Does not know that a coefficient of 1 is not written: says that x has the coefficient 0 or no coefficient, instead of 1"
+    },
+    {
+     "code": "ALG-EXPR7-COF-SWAP",
+     "short": "CON",
+     "text": "Mixes up the two kinds: gives the letters when the numerical coefficient is asked, or the number when the literal coefficient is asked"
+    },
+    {
+     "code": "ALG-EXPR7-COF-PART",
+     "short": "CON",
+     "text": "Takes too little or too much of the term as the coefficient: for y in 9xy says 9, x or 9xy, instead of everything else that multiplies y, which is 9x"
+    },
+    {
+     "code": "ALG-EXPR7-COF-EXP",
+     "short": "CON",
+     "text": "Brings the exponent into the coefficient: says the coefficient in 4x^3 is 3 or 12 instead of 4"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the numerical coefficient in the term -5x?",
+     "hint": "It is the number, with its sign.",
+     "opts": [
+      [
+       "5",
+       "ALG-EXPR7-COF-SIGN"
+      ],
+      [
+       "x",
+       "ALG-EXPR7-COF-SWAP"
+      ],
+      [
+       "-5",
+       null
+      ],
+      [
+       "-5x",
+       "ALG-EXPR7-COF-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is the numerical coefficient of the term x?",
+     "hint": "x is the same as how many times x?",
+     "opts": [
+      [
+       "0",
+       "ALG-EXPR7-COF-ONE"
+      ],
+      [
+       "1",
+       null
+      ],
+      [
+       "x",
+       "ALG-EXPR7-COF-SWAP"
+      ],
+      [
+       "There is no coefficient",
+       "ALG-EXPR7-COF-ONE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What is the literal coefficient in the term 8ab?",
+     "hint": "Literal means made of letters.",
+     "opts": [
+      [
+       "8ab",
+       "ALG-EXPR7-COF-PART"
+      ],
+      [
+       "a",
+       "ALG-EXPR7-COF-PART"
+      ],
+      [
+       "ab",
+       null
+      ],
+      [
+       "8",
+       "ALG-EXPR7-COF-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the coefficient of y in 9xy?",
+     "hint": "Cover y with your finger. What is left?",
+     "check": "all((9*x)*y == 9*x*y for x in range(1, 6) for y in range(1, 6))",
+     "opts": [
+      [
+       "9",
+       "ALG-EXPR7-COF-PART"
+      ],
+      [
+       "9x",
+       null
+      ],
+      [
+       "9xy",
+       "ALG-EXPR7-COF-PART"
+      ],
+      [
+       "x",
+       "ALG-EXPR7-COF-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the numerical coefficient in 4x^3?",
+     "hint": "Which number multiplies x^3?",
+     "check": "4*2**3 == 4*(2*2*2) and 4*2**3 != 12*2",
+     "opts": [
+      [
+       "12",
+       "ALG-EXPR7-COF-EXP"
+      ],
+      [
+       "x^3",
+       "ALG-EXPR7-COF-SWAP"
+      ],
+      [
+       "3",
+       "ALG-EXPR7-COF-EXP"
+      ],
+      [
+       "4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the coefficient of a in -7ab?",
+     "hint": "Everything except a, with the sign.",
+     "check": "all((-7*b)*a == -7*a*b for a in range(1, 6) for b in range(1, 6))",
+     "opts": [
+      [
+       "b",
+       "ALG-EXPR7-COF-PART"
+      ],
+      [
+       "7b",
+       "ALG-EXPR7-COF-SIGN"
+      ],
+      [
+       "-7",
+       "ALG-EXPR7-COF-PART"
+      ],
+      [
+       "-7b",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which term has the same numerical coefficient as -xy?",
+     "hint": "Which number is not written in -xy?",
+     "check": "-1*3*4 == -(3*4) and -1*5 == -5",
+     "opts": [
+      [
+       "4xy",
+       "ALG-EXPR7-COF-SWAP"
+      ],
+      [
+       "z",
+       "ALG-EXPR7-COF-SIGN"
+      ],
+      [
+       "None, as -xy has no numerical coefficient",
+       "ALG-EXPR7-COF-ONE"
+      ],
+      [
+       "-z",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Add the numerical coefficients of 6x^2, -4xy and y. What do you get?",
+     "hint": "Write the three numbers first.",
+     "check": "6 + (-4) + 1 == 3",
+     "opts": [
+      [
+       "11",
+       "ALG-EXPR7-COF-SIGN"
+      ],
+      [
+       "2",
+       "ALG-EXPR7-COF-ONE"
+      ],
+      [
+       "3",
+       null
+      ],
+      [
+       "9",
+       "ALG-EXPR7-COF-EXP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which statement about the term 5x^2y is correct?",
+     "hint": "Split the term into two parts that multiply.",
+     "check": "all((5*x**2)*y == 5*x**2*y for x in range(1, 6) for y in range(1, 6)) and 5*2**2*3 != 5*3",
+     "opts": [
+      [
+       "5 is the coefficient of y",
+       "ALG-EXPR7-COF-PART"
+      ],
+      [
+       "10 is the numerical coefficient",
+       "ALG-EXPR7-COF-EXP"
+      ],
+      [
+       "5x^2 is the coefficient of y",
+       null
+      ],
+      [
+       "5 is the literal coefficient",
+       "ALG-EXPR7-COF-SWAP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "A term has the numerical coefficient -8 and the literal coefficient pq. What is the coefficient of q in this term?",
+     "hint": "Write the whole term first.",
+     "check": "all((-8*p)*q == -8*(p*q) for p in range(1, 6) for q in range(1, 6))",
+     "opts": [
+      [
+       "8p",
+       "ALG-EXPR7-COF-SIGN"
+      ],
+      [
+       "-8p",
+       null
+      ],
+      [
+       "-8",
+       "ALG-EXPR7-COF-PART"
+      ],
+      [
+       "-8pq",
+       "ALG-EXPR7-COF-PART"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Four students wrote the numerical coefficients of -3a, b and 2c^4, in that order. Whose list is correct?",
+     "hint": "Check the sign, the unwritten number and the exponent.",
+     "check": "-3*2 == -6 and 1*7 == 7 and 2*3**4 == 162",
+     "opts": [
+      [
+       "Joel: 3, 1, 2",
+       "ALG-EXPR7-COF-SIGN"
+      ],
+      [
+       "Karan: -3, 0, 2",
+       "ALG-EXPR7-COF-ONE"
+      ],
+      [
+       "Isha: -3, 1, 2",
+       null
+      ],
+      [
+       "Lata: -3, 1, 8",
+       "ALG-EXPR7-COF-EXP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In a term, the coefficient of y is 3x^2. What is the coefficient of x^2 in the same term?",
+     "hint": "Build the whole term, then take out x^2.",
+     "check": "all((3*x**2)*y == (3*y)*x**2 for x in range(1, 6) for y in range(1, 6))",
+     "opts": [
+      [
+       "3",
+       "ALG-EXPR7-COF-PART"
+      ],
+      [
+       "y",
+       "ALG-EXPR7-COF-PART"
+      ],
+      [
+       "3y",
+       null
+      ],
+      [
+       "6y",
+       "ALG-EXPR7-COF-EXP"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "10.3",
+   "seq": 3,
+   "facts_from": "pp. 196-197",
+   "name": "Numerical and algebraic expressions",
+   "mistakes": [
+    {
+     "code": "ALG-EXPR7-NAE-NUMBER",
+     "short": "CON",
+     "text": "Calls an expression numerical because one or more of its terms are only numbers, instead of knowing that one term with a letter makes it algebraic"
+    },
+    {
+     "code": "ALG-EXPR7-NAE-SIGNS",
+     "short": "CON",
+     "text": "Goes by the signs: calls an expression algebraic because it has brackets or signs like +, -, × or ÷, or numerical because it has none, instead of looking for a letter"
+    },
+    {
+     "code": "ALG-EXPR7-NAE-OPER",
+     "short": "CON",
+     "text": "Counts × and ÷ as signs that separate terms: takes 3x × 4y as two terms instead of one"
+    },
+    {
+     "code": "ALG-EXPR7-NAE-ONE",
+     "short": "CON",
+     "text": "Goes by how many terms there are: thinks a single term is not an expression, or that several terms always make an algebraic expression"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Why is 3x + 5 an algebraic expression?",
+     "hint": "What does an algebraic term have in it?",
+     "opts": [
+      [
+       "It has more than one term",
+       "ALG-EXPR7-NAE-ONE"
+      ],
+      [
+       "It is not, as the term 5 is only a number",
+       "ALG-EXPR7-NAE-NUMBER"
+      ],
+      [
+       "It has a + sign in it",
+       "ALG-EXPR7-NAE-SIGNS"
+      ],
+      [
+       "At least one of its terms has a letter",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "When is an expression called a numerical expression?",
+     "hint": "Think of 17 - 5 + 4.",
+     "opts": [
+      [
+       "When it has two or more terms",
+       "ALG-EXPR7-NAE-ONE"
+      ],
+      [
+       "When at least one term is a number",
+       "ALG-EXPR7-NAE-NUMBER"
+      ],
+      [
+       "When every term is a number",
+       null
+      ],
+      [
+       "When it has no brackets and no minus sign",
+       "ALG-EXPR7-NAE-SIGNS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is an algebraic expression?",
+     "hint": "Look for a letter.",
+     "opts": [
+      [
+       "95 ÷ 5 × 2",
+       "ALG-EXPR7-NAE-SIGNS"
+      ],
+      [
+       "4y",
+       null
+      ],
+      [
+       "(-17) × 5",
+       "ALG-EXPR7-NAE-SIGNS"
+      ],
+      [
+       "-30 ÷ 6",
+       "ALG-EXPR7-NAE-SIGNS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is a numerical expression?",
+     "hint": "Every term must be a number.",
+     "opts": [
+      [
+       "2 + m + n",
+       "ALG-EXPR7-NAE-NUMBER"
+      ],
+      [
+       "3x + 5",
+       "ALG-EXPR7-NAE-NUMBER"
+      ],
+      [
+       "310 + 15 + 62",
+       null
+      ],
+      [
+       "11a^2 + 6b^2 - 5",
+       "ALG-EXPR7-NAE-NUMBER"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Is 9xy an expression?",
+     "hint": "Can an expression have just one term?",
+     "opts": [
+      [
+       "Yes, because it has three terms, 9, x and y",
+       "ALG-EXPR7-NAE-OPER"
+      ],
+      [
+       "Yes, but a numerical one, as it has no brackets or minus sign",
+       "ALG-EXPR7-NAE-SIGNS"
+      ],
+      [
+       "No, an expression needs at least two terms",
+       "ALG-EXPR7-NAE-ONE"
+      ],
+      [
+       "Yes, a single term is also an expression",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Which expression has exactly two terms?",
+     "hint": "× and ÷ do not separate terms.",
+     "check": "len(\"3x × y + 4\".replace(\" - \", \" + \").split(\" + \")) == 2 and all(len(e.replace(\" - \", \" + \").split(\" + \")) == 1 for e in (\"3x × 4y\", \"7x ÷ 2y\", \"5 × m\"))",
+     "opts": [
+      [
+       "3x × 4y",
+       "ALG-EXPR7-NAE-OPER"
+      ],
+      [
+       "7x ÷ 2y",
+       "ALG-EXPR7-NAE-OPER"
+      ],
+      [
+       "5 × m",
+       "ALG-EXPR7-NAE-OPER"
+      ],
+      [
+       "3x × y + 4",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "How many of these five expressions are algebraic: 4y, 3x + 5, 2m - 7, 2x - y, (-17) × 5?",
+     "hint": "One letter anywhere is enough.",
+     "check": "sum(1 for e in (\"4y\", \"3x + 5\", \"2m - 7\", \"2x - y\", \"(-17) × 5\") if any(c.isalpha() for c in e)) == 4",
+     "opts": [
+      [
+       "2",
+       "ALG-EXPR7-NAE-NUMBER"
+      ],
+      [
+       "3",
+       "ALG-EXPR7-NAE-ONE"
+      ],
+      [
+       "4",
+       null
+      ],
+      [
+       "5",
+       "ALG-EXPR7-NAE-SIGNS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Rohan makes one change in 9 + (6 - 5), and it becomes an algebraic expression. Which change can it be?",
+     "hint": "What does an algebraic expression need?",
+     "check": "len({9 + (n - 5) for n in range(5)}) == 5 and 9 + (6 - 5) == 10",
+     "opts": [
+      [
+       "He writes ÷ in place of +",
+       "ALG-EXPR7-NAE-SIGNS"
+      ],
+      [
+       "He writes n in place of 6",
+       null
+      ],
+      [
+       "None, as the other numbers keep it numerical",
+       "ALG-EXPR7-NAE-NUMBER"
+      ],
+      [
+       "He writes -9 in place of 9",
+       "ALG-EXPR7-NAE-SIGNS"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Which of these is found by an algebraic expression?",
+     "hint": "In which one is a letter needed?",
+     "opts": [
+      [
+       "The cost of 3 pens at Rs 10 and 2 books at Rs 40",
+       "ALG-EXPR7-NAE-ONE"
+      ],
+      [
+       "The money left when Rs 35 is spent out of Rs 100",
+       "ALG-EXPR7-NAE-SIGNS"
+      ],
+      [
+       "The share of each child when Rs 80 is divided among 4",
+       "ALG-EXPR7-NAE-SIGNS"
+      ],
+      [
+       "The cost of 3 pens at p rupees each",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Lata says, \"7 + 2 - k is a numerical expression, because two of its three terms are numbers.\" What is the best reply?",
+     "hint": "Does the value change when k changes?",
+     "check": "len({7 + 2 - k for k in range(5)}) == 5",
+     "opts": [
+      [
+       "She is right, because more of its terms are numbers than letters",
+       "ALG-EXPR7-NAE-NUMBER"
+      ],
+      [
+       "She is wrong, because one term with a letter is enough to make it algebraic",
+       null
+      ],
+      [
+       "She is wrong, because the minus sign makes it algebraic",
+       "ALG-EXPR7-NAE-SIGNS"
+      ],
+      [
+       "She is wrong, because an expression with three terms is always algebraic",
+       "ALG-EXPR7-NAE-ONE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Which expression has three terms, of which exactly two are algebraic?",
+     "hint": "Count the terms first, and then the ones with a letter.",
+     "check": "[len(e.replace(\" - \", \" + \").split(\" + \")) for e in (\"4x + 3 × y - 5\", \"4x + 3 × y\", \"5 × x + y\", \"2x ÷ 3 - y\")] == [3, 2, 2, 2]",
+     "opts": [
+      [
+       "4x + 3 × y - 5",
+       null
+      ],
+      [
+       "4x + 3 × y",
+       "ALG-EXPR7-NAE-OPER"
+      ],
+      [
+       "5 × x + y",
+       "ALG-EXPR7-NAE-OPER"
+      ],
+      [
+       "2x ÷ 3 - y",
+       "ALG-EXPR7-NAE-OPER"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Look at P: 96, Q: 3m^2, R: -30 + 16 and S: 4 - y. Which of them are algebraic expressions?",
+     "hint": "Test each one for a letter, and for nothing else.",
+     "check": "[k for k, e in ((\"P\", \"96\"), (\"Q\", \"3m^2\"), (\"R\", \"-30 + 16\"), (\"S\", \"4 - y\")) if any(c.isalpha() for c in e)] == [\"Q\", \"S\"]",
+     "opts": [
+      [
+       "Q, R and S",
+       "ALG-EXPR7-NAE-SIGNS"
+      ],
+      [
+       "Q only",
+       "ALG-EXPR7-NAE-NUMBER"
+      ],
+      [
+       "S only",
+       "ALG-EXPR7-NAE-ONE"
+      ],
+      [
+       "Q and S",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "10.4",
+   "seq": 4,
+   "facts_from": "p. 198",
+   "name": "Types of algebraic expressions",
+   "mistakes": [
+    {
+     "code": "ALG-EXPR7-TYP-PIECES",
+     "short": "CON",
+     "text": "Counts the numbers and letters that are multiplied together as separate terms: calls 7xyz a trinomial because it has three letters"
+    },
+    {
+     "code": "ALG-EXPR7-TYP-CONST",
+     "short": "CON",
+     "text": "Does not count the numeric term: calls 4y - 7 a monomial because only 4y has a letter"
+    },
+    {
+     "code": "ALG-EXPR7-TYP-LIKE",
+     "short": "STEP",
+     "text": "Counts like terms separately: calls 6a + 2a a binomial, instead of counting only unlike terms"
+    },
+    {
+     "code": "ALG-EXPR7-TYP-NAMES",
+     "short": "CON",
+     "text": "Mixes up the names, instead of remembering mono for one term, bi for two terms and tri for three terms"
+    },
+    {
+     "code": "ALG-EXPR7-TYP-MULTI",
+     "short": "CON",
+     "text": "Thinks that a multinomial must have four or more terms, instead of knowing that binomials and trinomials are multinomials too"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is a trinomial?",
+     "hint": "It must have three unlike terms.",
+     "opts": [
+      [
+       "1 + x + x^2",
+       null
+      ],
+      [
+       "7xyz",
+       "ALG-EXPR7-TYP-PIECES"
+      ],
+      [
+       "4y - 7z",
+       "ALG-EXPR7-TYP-NAMES"
+      ],
+      [
+       "a + b + c + 9",
+       "ALG-EXPR7-TYP-CONST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What type of expression is 7xyz?",
+     "hint": "Is there any + or - sign in it?",
+     "opts": [
+      [
+       "Monomial, as it has one term",
+       null
+      ],
+      [
+       "Trinomial, as it has three letters",
+       "ALG-EXPR7-TYP-PIECES"
+      ],
+      [
+       "Binomial, as it has one term",
+       "ALG-EXPR7-TYP-NAMES"
+      ],
+      [
+       "Multinomial, as 7, x, y and z are four terms",
+       "ALG-EXPR7-TYP-PIECES"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is a binomial?",
+     "hint": "Count the unlike terms.",
+     "opts": [
+      [
+       "ax + 9",
+       null
+      ],
+      [
+       "a + b + c",
+       "ALG-EXPR7-TYP-NAMES"
+      ],
+      [
+       "mn",
+       "ALG-EXPR7-TYP-PIECES"
+      ],
+      [
+       "4p + 3p",
+       "ALG-EXPR7-TYP-LIKE"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is an algebraic expression with only one term called?",
+     "hint": "Mono means one.",
+     "opts": [
+      [
+       "Monomial",
+       null
+      ],
+      [
+       "Trinomial",
+       "ALG-EXPR7-TYP-NAMES"
+      ],
+      [
+       "Multinomial",
+       "ALG-EXPR7-TYP-NAMES"
+      ],
+      [
+       "Binomial",
+       "ALG-EXPR7-TYP-NAMES"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "What type of expression is 4y - 7?",
+     "hint": "A number standing alone is also a term.",
+     "opts": [
+      [
+       "Trinomial, as it has two unlike terms",
+       "ALG-EXPR7-TYP-NAMES"
+      ],
+      [
+       "Trinomial, as 4, y and 7 are three terms",
+       "ALG-EXPR7-TYP-PIECES"
+      ],
+      [
+       "Binomial, as it has two unlike terms",
+       null
+      ],
+      [
+       "Monomial, as only 4y is a term",
+       "ALG-EXPR7-TYP-CONST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Join the like terms in 3x + 5x + 2. What type of expression do you get?",
+     "hint": "Add 3x and 5x first.",
+     "check": "all(3*x + 5*x + 2 == 8*x + 2 for x in range(-5, 6))",
+     "opts": [
+      [
+       "Monomial, as only 8x is counted",
+       "ALG-EXPR7-TYP-CONST"
+      ],
+      [
+       "Binomial, as 8x + 2 has 2 terms",
+       null
+      ],
+      [
+       "Trinomial, as there are 3 terms",
+       "ALG-EXPR7-TYP-LIKE"
+      ],
+      [
+       "Trinomial, as 8x + 2 has 2 terms",
+       "ALG-EXPR7-TYP-NAMES"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "Which statement is correct?",
+     "hint": "A multinomial has more than one unlike term.",
+     "opts": [
+      [
+       "A number standing alone is not counted as a term",
+       "ALG-EXPR7-TYP-CONST"
+      ],
+      [
+       "A trinomial has two unlike terms",
+       "ALG-EXPR7-TYP-NAMES"
+      ],
+      [
+       "Every trinomial is also a multinomial",
+       null
+      ],
+      [
+       "A multinomial must have four or more terms",
+       "ALG-EXPR7-TYP-MULTI"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Only one of these is a monomial. Which one?",
+     "hint": "Look for an expression with no + or - sign.",
+     "check": "[len(e.replace(\" - \", \" + \").split(\" + \")) for e in (\"5x^2y\", \"6x + 1\", \"y^2 - 4\", \"a + b\")] == [1, 2, 2, 2]",
+     "opts": [
+      [
+       "y^2 - 4",
+       "ALG-EXPR7-TYP-CONST"
+      ],
+      [
+       "6x + 1",
+       "ALG-EXPR7-TYP-CONST"
+      ],
+      [
+       "a + b",
+       "ALG-EXPR7-TYP-NAMES"
+      ],
+      [
+       "5x^2y",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "How many of these are binomials: 4y - 7z, a + b, ax + 9, 6a + 2a, 5b - b, p - q + r?",
+     "hint": "A binomial has two terms, and they must be unlike.",
+     "check": "all(6*a + 2*a == 8*a and 5*a - a == 4*a for a in range(1, 6)) and 6 - 2 - 1 == 3",
+     "opts": [
+      [
+       "3",
+       null
+      ],
+      [
+       "2",
+       "ALG-EXPR7-TYP-CONST"
+      ],
+      [
+       "5",
+       "ALG-EXPR7-TYP-LIKE"
+      ],
+      [
+       "1",
+       "ALG-EXPR7-TYP-NAMES"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Asha says, \"x^2 + 2x + 3x is a trinomial, because I can see three terms.\" What is the best reply?",
+     "hint": "Are the three terms all unlike?",
+     "check": "all(x**2 + 2*x + 3*x == x**2 + 5*x for x in range(-5, 6))",
+     "opts": [
+      [
+       "She is wrong, as x^2, 2, x, 3 and x make five terms",
+       "ALG-EXPR7-TYP-PIECES"
+      ],
+      [
+       "She is wrong, as 2x and 3x are like terms, so it is a binomial",
+       null
+      ],
+      [
+       "She is wrong, as three unlike terms make a binomial",
+       "ALG-EXPR7-TYP-NAMES"
+      ],
+      [
+       "She is right, as every term between + signs is counted",
+       "ALG-EXPR7-TYP-LIKE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Which of these can be added to 4x + 3y to make a trinomial?",
+     "hint": "The new term must be unlike both terms.",
+     "check": "all(4*x + 3*y + 2*x == 6*x + 3*y and 4*x + 3*y - 5*y == 4*x - 2*y for x in range(5) for y in range(5))",
+     "opts": [
+      [
+       "The term -5y",
+       "ALG-EXPR7-TYP-LIKE"
+      ],
+      [
+       "The number 7",
+       null
+      ],
+      [
+       "Any term with a letter, but no number",
+       "ALG-EXPR7-TYP-CONST"
+      ],
+      [
+       "The term 2x",
+       "ALG-EXPR7-TYP-LIKE"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "Ravi adds the terms 5a, 3b, -2a and 6, and joins the like terms. Which words describe his answer?",
+     "hint": "Write the answer first, and count its terms.",
+     "check": "all(5*a + 3*b - 2*a + 6 == 3*a + 3*b + 6 for a in range(5) for b in range(5))",
+     "opts": [
+      [
+       "A trinomial, which is also a multinomial",
+       null
+      ],
+      [
+       "A multinomial with four terms",
+       "ALG-EXPR7-TYP-LIKE"
+      ],
+      [
+       "A trinomial, which is not a multinomial",
+       "ALG-EXPR7-TYP-MULTI"
+      ],
+      [
+       "A binomial, which is also a multinomial",
+       "ALG-EXPR7-TYP-CONST"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "10.5",
+   "seq": 5,
+   "facts_from": "pp. 198-200",
+   "name": "Degree of expressions",
+   "mistakes": [
+    {
+     "code": "ALG-EXPR7-DEG-LARGEST",
+     "short": "CON",
+     "text": "In a term with two or more letters takes only the largest exponent, instead of adding the exponents: says the degree of 8y^2z^2 is 2"
+    },
+    {
+     "code": "ALG-EXPR7-DEG-UNWRIT",
+     "short": "CON",
+     "text": "Goes wrong where no exponent is written: counts 0 for a letter alone instead of 1, or says a number alone has degree 1 or no degree instead of 0"
+    },
+    {
+     "code": "ALG-EXPR7-DEG-ADDALL",
+     "short": "CON",
+     "text": "Adds the degrees of all the terms of an expression, instead of taking the highest one"
+    },
+    {
+     "code": "ALG-EXPR7-DEG-COEFF",
+     "short": "CON",
+     "text": "Brings the numbers into the degree: takes the coefficient or the constant as the degree, or adds it to the exponents"
+    },
+    {
+     "code": "ALG-EXPR7-DEG-FIRST",
+     "short": "CON",
+     "text": "Takes the degree of the first term as the degree of the whole expression, instead of looking for the highest"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the degree of the monomial 4xyz?",
+     "hint": "Each letter has the exponent 1.",
+     "check": "1 + 1 + 1 == 3",
+     "opts": [
+      [
+       "0",
+       "ALG-EXPR7-DEG-UNWRIT"
+      ],
+      [
+       "1",
+       "ALG-EXPR7-DEG-LARGEST"
+      ],
+      [
+       "7",
+       "ALG-EXPR7-DEG-COEFF"
+      ],
+      [
+       "3",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the degree of the constant term 5?",
+     "hint": "5 can be written as 5x^0.",
+     "opts": [
+      [
+       "5",
+       "ALG-EXPR7-DEG-COEFF"
+      ],
+      [
+       "It has no degree",
+       "ALG-EXPR7-DEG-UNWRIT"
+      ],
+      [
+       "1",
+       "ALG-EXPR7-DEG-UNWRIT"
+      ],
+      [
+       "0",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the degree of 8y^2z^2?",
+     "hint": "Use the exponents of both letters.",
+     "check": "2 + 2 == 4",
+     "opts": [
+      [
+       "4",
+       null
+      ],
+      [
+       "2",
+       "ALG-EXPR7-DEG-LARGEST"
+      ],
+      [
+       "8",
+       "ALG-EXPR7-DEG-COEFF"
+      ],
+      [
+       "12",
+       "ALG-EXPR7-DEG-COEFF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "How do we find the degree of an expression with many terms?",
+     "hint": "Find the degree of each term first.",
+     "opts": [
+      [
+       "Take the highest of the degrees of its terms",
+       null
+      ],
+      [
+       "Take the degree of its first term",
+       "ALG-EXPR7-DEG-FIRST"
+      ],
+      [
+       "Add the degrees of all its terms",
+       "ALG-EXPR7-DEG-ADDALL"
+      ],
+      [
+       "Take the largest coefficient in it",
+       "ALG-EXPR7-DEG-COEFF"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "What is the degree of y + 5x^2 + 6?",
+     "hint": "The degrees of the terms are 1, 2 and 0.",
+     "check": "max(1, 2, 0) == 2",
+     "opts": [
+      [
+       "1",
+       "ALG-EXPR7-DEG-FIRST"
+      ],
+      [
+       "3",
+       "ALG-EXPR7-DEG-ADDALL"
+      ],
+      [
+       "7",
+       "ALG-EXPR7-DEG-COEFF"
+      ],
+      [
+       "2",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the degree of the monomial 2x^2y^3z?",
+     "hint": "What is the exponent of z?",
+     "check": "2 + 3 + 1 == 6",
+     "opts": [
+      [
+       "6",
+       null
+      ],
+      [
+       "5",
+       "ALG-EXPR7-DEG-UNWRIT"
+      ],
+      [
+       "3",
+       "ALG-EXPR7-DEG-LARGEST"
+      ],
+      [
+       "8",
+       "ALG-EXPR7-DEG-COEFF"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "What is the degree of 3y - x^2y^2?",
+     "hint": "Find the degree of each term, and compare.",
+     "check": "max(1, 2 + 2) == 4",
+     "opts": [
+      [
+       "4",
+       null
+      ],
+      [
+       "1",
+       "ALG-EXPR7-DEG-FIRST"
+      ],
+      [
+       "5",
+       "ALG-EXPR7-DEG-ADDALL"
+      ],
+      [
+       "2",
+       "ALG-EXPR7-DEG-LARGEST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which of these has degree 3?",
+     "hint": "Work out the degree of each one.",
+     "check": "1 + 2 == 3 and max(1, 0) != 3 and 3 + 3 != 3 and max(2, 1) != 3",
+     "opts": [
+      [
+       "5xy^2",
+       null
+      ],
+      [
+       "3x",
+       "ALG-EXPR7-DEG-COEFF"
+      ],
+      [
+       "x^3y^3",
+       "ALG-EXPR7-DEG-LARGEST"
+      ],
+      [
+       "x^2 + y",
+       "ALG-EXPR7-DEG-ADDALL"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Which term decides the degree of w + 4x^3 + 3x^2y^2 + 9?",
+     "hint": "Which term has the highest degree?",
+     "check": "max((1, \"w\"), (3, \"4x^3\"), (2 + 2, \"3x^2y^2\"), (0, \"9\")) == (4, \"3x^2y^2\")",
+     "opts": [
+      [
+       "4x^3",
+       "ALG-EXPR7-DEG-LARGEST"
+      ],
+      [
+       "3x^2y^2",
+       null
+      ],
+      [
+       "w",
+       "ALG-EXPR7-DEG-FIRST"
+      ],
+      [
+       "9",
+       "ALG-EXPR7-DEG-COEFF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The degree of 3x^2y^□z is 8. Which number goes in the box?",
+     "hint": "Do not forget the exponent of z.",
+     "check": "[n for n in range(20) if 2 + n + 1 == 8] == [5]",
+     "opts": [
+      [
+       "8",
+       "ALG-EXPR7-DEG-LARGEST"
+      ],
+      [
+       "5",
+       null
+      ],
+      [
+       "6",
+       "ALG-EXPR7-DEG-UNWRIT"
+      ],
+      [
+       "2",
+       "ALG-EXPR7-DEG-COEFF"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Deepa says, \"The degree of pq + 6p^2q^2 + p^2q + 5 is 9, because 2 + 4 + 3 + 0 = 9.\" What is the best reply?",
+     "hint": "She found the four degrees correctly. What next?",
+     "check": "max(1 + 1, 2 + 2, 2 + 1, 0) == 4",
+     "opts": [
+      [
+       "She is right, as the degrees of the terms are added",
+       "ALG-EXPR7-DEG-ADDALL"
+      ],
+      [
+       "It is 4, the highest of the four degrees",
+       null
+      ],
+      [
+       "It is 2, the largest exponent written in it",
+       "ALG-EXPR7-DEG-LARGEST"
+      ],
+      [
+       "It is 2, the degree of the first term",
+       "ALG-EXPR7-DEG-FIRST"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "The degree of 2x^3 + 5x^2y^k is 7. What is k?",
+     "hint": "Which of the two terms must have degree 7?",
+     "check": "[k for k in range(20) if max(3, 2 + k) == 7] == [5]",
+     "opts": [
+      [
+       "7",
+       "ALG-EXPR7-DEG-LARGEST"
+      ],
+      [
+       "5",
+       null
+      ],
+      [
+       "2",
+       "ALG-EXPR7-DEG-ADDALL"
+      ],
+      [
+       "0",
+       "ALG-EXPR7-DEG-COEFF"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

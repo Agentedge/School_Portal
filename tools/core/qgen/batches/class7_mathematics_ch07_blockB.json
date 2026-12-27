@@ -1,0 +1,1008 @@
+{
+ "class": 7,
+ "subject": "Mathematics",
+ "chapter_no": 7,
+ "chapter_name": "Data Handling",
+ "source": "SCERT Telangana, Mathematics Class VII, English medium, 2025-26 edition, Chapter 7 Data Handling, pp. 154-162 (sections 7.5 and 7.6, Exercises 7.3 and 7.4) and the summary on p. 163; the graphs are described in words",
+ "block": "B - median, bar graphs, double bar graphs and pie charts",
+ "written_by": "Claude; not yet read by a teacher",
+ "topics": [
+  {
+   "code": "7.4",
+   "seq": 4,
+   "facts_from": "pp. 154-156",
+   "name": "Median",
+   "mistakes": [
+    {
+     "code": "STA-DATA7-MED-SORT",
+     "short": "STEP",
+     "text": "Takes the middle of the list as it is written, without first arranging the values in order"
+    },
+    {
+     "code": "STA-DATA7-MED-EVEN",
+     "short": "CON",
+     "text": "With an even number of values, takes only one of the two middle values, or thinks that the median must be one of the values, instead of finding the average of the two"
+    },
+    {
+     "code": "STA-DATA7-MED-MEAN",
+     "short": "CON",
+     "text": "Works with the sum of all the values, as for the mean, instead of with the middle value"
+    },
+    {
+     "code": "STA-DATA7-MED-DROP",
+     "short": "CE",
+     "text": "Leaves out a zero, a repeated value or a very big value before looking for the middle"
+    },
+    {
+     "code": "STA-DATA7-MED-POS",
+     "short": "CON",
+     "text": "Gives the place of the middle value (such as 3 for the third) instead of the value that stands there"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "What is the median of a set of numbers?",
+     "hint": "It divides the arranged data into two equal groups.",
+     "opts": [
+      [
+       "The place of the middle value, such as third or fourth",
+       "STA-DATA7-MED-POS"
+      ],
+      [
+       "The middle value of the list as it is written",
+       "STA-DATA7-MED-SORT"
+      ],
+      [
+       "The middle value after they are put in order",
+       null
+      ],
+      [
+       "The sum of the values divided by how many there are",
+       "STA-DATA7-MED-MEAN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the median of 7, 3, 9, 15 and 4.",
+     "hint": "Put them in ascending order first.",
+     "check": "len([n for n in (7, 3, 9, 15, 4) if n < 7]) == 2 == len([n for n in (7, 3, 9, 15, 4) if n > 7])",
+     "opts": [
+      [
+       "9",
+       "STA-DATA7-MED-SORT"
+      ],
+      [
+       "7",
+       null
+      ],
+      [
+       "3",
+       "STA-DATA7-MED-POS"
+      ],
+      [
+       "7.6",
+       "STA-DATA7-MED-MEAN"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the median of 3, 5, 8, 12, 14 and 20.",
+     "hint": "There are two middle values.",
+     "check": "(8 + 12)/2 == 10",
+     "opts": [
+      [
+       "8",
+       "STA-DATA7-MED-EVEN"
+      ],
+      [
+       "12",
+       "STA-DATA7-MED-EVEN"
+      ],
+      [
+       "10",
+       null
+      ],
+      [
+       "3.5",
+       "STA-DATA7-MED-POS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "You want the median of 16, 72, 0, 55 and 65. What should you do first?",
+     "hint": "Is the list ready to use?",
+     "opts": [
+      [
+       "Cross out the 0",
+       "STA-DATA7-MED-DROP"
+      ],
+      [
+       "Write the numbers in order",
+       null
+      ],
+      [
+       "Add all the numbers",
+       "STA-DATA7-MED-MEAN"
+      ],
+      [
+       "Take 0, as it is in the middle",
+       "STA-DATA7-MED-SORT"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "Find the median of 2, 5, 5, 5, 9, 10 and 13.",
+     "hint": "The numbers are in order already. Count all of them.",
+     "check": "[2, 5, 5, 5, 9, 10, 13][7//2] == 5",
+     "opts": [
+      [
+       "9",
+       "STA-DATA7-MED-DROP"
+      ],
+      [
+       "5",
+       null
+      ],
+      [
+       "4",
+       "STA-DATA7-MED-POS"
+      ],
+      [
+       "7",
+       "STA-DATA7-MED-MEAN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "The monthly incomes of 8 families in rupees are 1200, 1500, 1400, 1000, 1000, 1600, 10,000 and 1500. What is the median income in rupees?",
+     "hint": "Find the 4th and the 5th values after putting them in order.",
+     "check": "1000 <= 1000 < 1200 < 1400 < 1500 <= 1500 < 1600 < 10000 and (1400 + 1500)/2 == 1450",
+     "opts": [
+      [
+       "1450",
+       null
+      ],
+      [
+       "1400",
+       "STA-DATA7-MED-EVEN"
+      ],
+      [
+       "2400",
+       "STA-DATA7-MED-MEAN"
+      ],
+      [
+       "1000",
+       "STA-DATA7-MED-SORT"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "Find the median of 16, 72, 0, 55, 65, 10 and 41.",
+     "hint": "0 is an observation too.",
+     "check": "0 < 10 < 16 < 41 < 55 < 65 < 72 and [0, 10, 16, 41, 55, 65, 72][3] == 41",
+     "opts": [
+      [
+       "41",
+       null
+      ],
+      [
+       "48",
+       "STA-DATA7-MED-DROP"
+      ],
+      [
+       "55",
+       "STA-DATA7-MED-SORT"
+      ],
+      [
+       "37",
+       "STA-DATA7-MED-MEAN"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Understand",
+     "q": "In a workshop ten workers earn between Rs 3300 and Rs 5000 a month, and the manager earns Rs 40,000. Why does the median show a usual salary better than the mean?",
+     "hint": "What does the one very big salary do to the sum?",
+     "opts": [
+      [
+       "One very big salary pulls the mean far up, but not the median",
+       null
+      ],
+      [
+       "The median tells us the manager's place in the list",
+       "STA-DATA7-MED-POS"
+      ],
+      [
+       "The median can be read from the list without arranging it",
+       "STA-DATA7-MED-SORT"
+      ],
+      [
+       "The manager's salary is left out when we find the median",
+       "STA-DATA7-MED-DROP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The numbers 4, 7, x, 13, 15 and 20 are in ascending order. Their median is 11. What is x?",
+     "hint": "Which two numbers are in the middle?",
+     "check": "(9 + 13)/2 == 11 and 7 < 9 < 13",
+     "opts": [
+      [
+       "11",
+       "STA-DATA7-MED-EVEN"
+      ],
+      [
+       "7",
+       "STA-DATA7-MED-MEAN"
+      ],
+      [
+       "3",
+       "STA-DATA7-MED-POS"
+      ],
+      [
+       "9",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "Ravi says, \"The median is always one of the numbers in the data.\" Which data shows that he is wrong?",
+     "hint": "Find the median of each set.",
+     "check": "(4 + 6)/2 == 5 and 5 not in [2, 4, 6, 8] and [1, 2, 9][1] == 2 and [3, 3, 7][1] == 3 and [5, 6, 7][1] == 6",
+     "opts": [
+      [
+       "1, 2, 9",
+       "STA-DATA7-MED-MEAN"
+      ],
+      [
+       "3, 3, 7",
+       "STA-DATA7-MED-DROP"
+      ],
+      [
+       "2, 4, 6, 8",
+       null
+      ],
+      [
+       "5, 6, 7",
+       "STA-DATA7-MED-POS"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "The marks of seven students are 8, 12, 15, 20, 26, 31 and 42. The 42 was a mistake and is changed to 84. What happens to the median?",
+     "hint": "Which mark is in the middle before and after the change?",
+     "check": "[8, 12, 15, 20, 26, 31, 42][3] == [8, 12, 15, 20, 26, 31, 84][3] == 20",
+     "opts": [
+      [
+       "It becomes 17.5, as 84 is too big to be counted",
+       "STA-DATA7-MED-DROP"
+      ],
+      [
+       "It becomes 4, as it is the fourth mark",
+       "STA-DATA7-MED-POS"
+      ],
+      [
+       "It goes up by 6, as the sum goes up by 42",
+       "STA-DATA7-MED-MEAN"
+      ],
+      [
+       "It stays 20",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "The numbers 6, 9, 10, 14, 15 and 18 are given. Two more numbers, 3 and 12, are added. How does the median change?",
+     "hint": "Put all eight numbers in order again.",
+     "check": "(10 + 14)/2 == 12 and 3 < 6 < 9 < 10 < 12 < 14 < 15 < 18 and (10 + 12)/2 == 11",
+     "opts": [
+      [
+       "It stays the same, 10",
+       "STA-DATA7-MED-EVEN"
+      ],
+      [
+       "It goes up by 2.5",
+       "STA-DATA7-MED-SORT"
+      ],
+      [
+       "It goes down by 1.125",
+       "STA-DATA7-MED-MEAN"
+      ],
+      [
+       "It goes down by 1",
+       null
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.5",
+   "seq": 5,
+   "facts_from": "pp. 156-159",
+   "name": "Bar graph and double bar graph",
+   "mistakes": [
+    {
+     "code": "STA-DATA7-BAR-SCALE",
+     "short": "UNIT",
+     "text": "Does not use the scale correctly: takes the length in cm or the scale itself for the value, multiplies where it must divide, uses the scale for only one of two bars, uses a wrong scale for another graph or bar, or picks a scale that does not suit the values"
+    },
+    {
+     "code": "STA-DATA7-BAR-PAIR",
+     "short": "CON",
+     "text": "Does not use the two bars of a double bar graph correctly: reads the wrong bar, or uses only one where both are needed"
+    },
+    {
+     "code": "STA-DATA7-BAR-AXIS",
+     "short": "NOT",
+     "text": "Mixes up the two axes: takes the names of the items for the values, or the values for the names"
+    },
+    {
+     "code": "STA-DATA7-BAR-COMP",
+     "short": "CON",
+     "text": "Mixes up \"how many times\" with \"how much more\", or gives a ratio in the opposite order"
+    },
+    {
+     "code": "STA-DATA7-BAR-WIDTH",
+     "short": "CON",
+     "text": "Thinks that the width of a bar also shows its value, instead of only its length"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In a bar graph, what does the length of a bar tell us?",
+     "hint": "Think of what you read with the scale.",
+     "opts": [
+      [
+       "Nothing, as the width shows the value",
+       "STA-DATA7-BAR-WIDTH"
+      ],
+      [
+       "How many cm the value is, whatever the scale",
+       "STA-DATA7-BAR-SCALE"
+      ],
+      [
+       "How big the value of that item is",
+       null
+      ],
+      [
+       "What the name of that item is",
+       "STA-DATA7-BAR-AXIS"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In a bar graph 1 cm stands for 5 kg. The bar for wheat is 6 cm long. How many kilograms of wheat were sold?",
+     "hint": "Each cm of the bar is 5 kg.",
+     "check": "6*5 == 30",
+     "opts": [
+      [
+       "6",
+       "STA-DATA7-BAR-SCALE"
+      ],
+      [
+       "1.2",
+       "STA-DATA7-BAR-SCALE"
+      ],
+      [
+       "5",
+       "STA-DATA7-BAR-SCALE"
+      ],
+      [
+       "30",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which rule must you follow when you draw the bars of a bar graph?",
+     "hint": "Which part of a bar shows the value?",
+     "opts": [
+      [
+       "Each bar has a scale of its own",
+       "STA-DATA7-BAR-SCALE"
+      ],
+      [
+       "All bars have the same width",
+       null
+      ],
+      [
+       "All bars have the same length",
+       "STA-DATA7-BAR-WIDTH"
+      ],
+      [
+       "A bigger value needs a wider bar",
+       "STA-DATA7-BAR-WIDTH"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "Which of these is best shown by a double bar graph?",
+     "hint": "Each item needs two bars side by side.",
+     "opts": [
+      [
+       "The first names and family names of six students",
+       "STA-DATA7-BAR-AXIS"
+      ],
+      [
+       "The number of trees in each of two villages",
+       "STA-DATA7-BAR-PAIR"
+      ],
+      [
+       "The Maths marks of six students",
+       "STA-DATA7-BAR-PAIR"
+      ],
+      [
+       "The Maths and Science marks of six students",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "You draw a bar graph of marks with the scale 1 cm = 10 marks. How many centimetres long is the bar for 90 marks?",
+     "hint": "How many tens are there in 90?",
+     "check": "90 // 10 == 9",
+     "opts": [
+      [
+       "90",
+       "STA-DATA7-BAR-SCALE"
+      ],
+      [
+       "900",
+       "STA-DATA7-BAR-SCALE"
+      ],
+      [
+       "9",
+       null
+      ],
+      [
+       "80",
+       "STA-DATA7-BAR-COMP"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In a double bar graph 1 cm stands for 20 students. For one year the boys' bar is 7 cm long and the girls' bar is 6 cm long. How many students were there in that year?",
+     "hint": "Use both bars.",
+     "check": "(7 + 6)*20 == 260",
+     "opts": [
+      [
+       "13",
+       "STA-DATA7-BAR-SCALE"
+      ],
+      [
+       "260",
+       null
+      ],
+      [
+       "140",
+       "STA-DATA7-BAR-PAIR"
+      ],
+      [
+       "120",
+       "STA-DATA7-BAR-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In a bar graph 1 cm stands for 5 kg. The bar for jowar is 6 cm long and the bar for red gram is 2 cm long. What is the ratio of the sale of jowar to the sale of red gram?",
+     "hint": "Find both sales, and write the ratio in simplest form.",
+     "check": "(6*5) // (2*5) == 3 and (6*5) % (2*5) == 0",
+     "opts": [
+      [
+       "3 : 1",
+       null
+      ],
+      [
+       "1 : 3",
+       "STA-DATA7-BAR-COMP"
+      ],
+      [
+       "15 : 1",
+       "STA-DATA7-BAR-SCALE"
+      ],
+      [
+       "3 : 5",
+       "STA-DATA7-BAR-SCALE"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "In a double bar graph 1 cm stands for 10 marks. For Mani the Maths bar is 6.5 cm long and the Science bar is 7.5 cm long. What does this show?",
+     "hint": "Find the marks for each bar.",
+     "check": "7.5*10 - 6.5*10 == 10",
+     "opts": [
+      [
+       "Mani got 10 marks more in Science than in Maths",
+       null
+      ],
+      [
+       "Mani got 10 times as many marks in Science",
+       "STA-DATA7-BAR-COMP"
+      ],
+      [
+       "Mani got 1 mark more in Science than in Maths",
+       "STA-DATA7-BAR-SCALE"
+      ],
+      [
+       "Mani got 10 marks more in Maths than in Science",
+       "STA-DATA7-BAR-PAIR"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "The greatest value in some data is 1000, and the paper has space for bars up to 12 cm long. Which scale lets all the bars fit?",
+     "hint": "How long is the bar for 1000 with each scale?",
+     "check": "1000/100 <= 12 and 1000/50 > 12 and 1000/20 > 12 and 1000/10 > 12",
+     "opts": [
+      [
+       "1 cm = 50",
+       "STA-DATA7-BAR-SCALE"
+      ],
+      [
+       "1 cm = 20",
+       "STA-DATA7-BAR-SCALE"
+      ],
+      [
+       "1 cm = 10",
+       "STA-DATA7-BAR-SCALE"
+      ],
+      [
+       "1 cm = 100",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "For 10 kg Ravi draws a bar 2 cm long and 1 cm wide. For 20 kg he draws a bar 4 cm long and 2 cm wide. Is his bar graph right?",
+     "hint": "What must be the same for all the bars?",
+     "check": "4/2 == 20/10 and (4*2)/(2*1) != 20/10",
+     "opts": [
+      [
+       "Yes, a value twice as big needs a bar twice as wide",
+       "STA-DATA7-BAR-WIDTH"
+      ],
+      [
+       "No, both bars should have the same width",
+       null
+      ],
+      [
+       "No, the bars should be 10 cm and 20 cm long",
+       "STA-DATA7-BAR-SCALE"
+      ],
+      [
+       "No, the second bar should be 12 cm long, as 20 is 10 more",
+       "STA-DATA7-BAR-COMP"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "In a double bar graph the boys' bar is 8 cm long and the girls' bar is 6 cm long. There are 280 boys and girls in all. How many students does 1 cm stand for?",
+     "hint": "How long are the two bars together?",
+     "check": "280 // (8 + 6) == 20",
+     "opts": [
+      [
+       "35",
+       "STA-DATA7-BAR-PAIR"
+      ],
+      [
+       "140",
+       "STA-DATA7-BAR-PAIR"
+      ],
+      [
+       "3920",
+       "STA-DATA7-BAR-SCALE"
+      ],
+      [
+       "20",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In the graph of Shop A, 1 cm stands for 5 kg, and its rice bar is 6 cm long. In the graph of Shop B, 1 cm stands for 10 kg, and its rice bar is 4 cm long. Which shop sold more rice?",
+     "hint": "Use the scale of each graph.",
+     "check": "4*10 - 6*5 == 10",
+     "opts": [
+      [
+       "Shop B, 10 times as much",
+       "STA-DATA7-BAR-COMP"
+      ],
+      [
+       "Shop B, by 10 kg",
+       null
+      ],
+      [
+       "Shop A, by 2 kg",
+       "STA-DATA7-BAR-SCALE"
+      ],
+      [
+       "Shop A, by 20 kg",
+       "STA-DATA7-BAR-SCALE"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "7.6",
+   "seq": 6,
+   "facts_from": "pp. 159-162",
+   "name": "Pie charts",
+   "mistakes": [
+    {
+     "code": "STA-DATA7-PIE-FULL",
+     "short": "CON",
+     "text": "Takes 180 or 100 degrees, instead of 360 degrees, for the whole circle"
+    },
+    {
+     "code": "STA-DATA7-PIE-SAME",
+     "short": "CON",
+     "text": "Takes the number as it stands: the amount or the hours as the angle, or the angle as the amount"
+    },
+    {
+     "code": "STA-DATA7-PIE-BASE",
+     "short": "CON",
+     "text": "Compares with the wrong amount: with the other items or one item instead of the whole total, or matches an amount with the wrong angle"
+    },
+    {
+     "code": "STA-DATA7-PIE-REST",
+     "short": "STEP",
+     "text": "Gives the angle or the share of the rest of the circle, or of all the known sectors together, instead of the sector asked"
+    },
+    {
+     "code": "STA-DATA7-PIE-EQUAL",
+     "short": "CON",
+     "text": "Thinks that every item gets an equal sector, instead of a sector in proportion to its amount"
+    }
+   ],
+   "questions": [
+    {
+     "d": "Easy",
+     "b": "Remember",
+     "q": "How many degrees do all the angles at the centre of a pie chart add up to?",
+     "hint": "Think of one full turn.",
+     "opts": [
+      [
+       "360",
+       null
+      ],
+      [
+       "100",
+       "STA-DATA7-PIE-FULL"
+      ],
+      [
+       "180",
+       "STA-DATA7-PIE-FULL"
+      ],
+      [
+       "As many as the total amount",
+       "STA-DATA7-PIE-SAME"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Understand",
+     "q": "In a pie chart of a family's spending, the sector for food is the biggest. What does this tell us?",
+     "hint": "The angle of a sector goes with the amount.",
+     "opts": [
+      [
+       "Nothing, as all items have equal shares",
+       "STA-DATA7-PIE-EQUAL"
+      ],
+      [
+       "The family spends Rs 360 on food",
+       "STA-DATA7-PIE-SAME"
+      ],
+      [
+       "The family spends the most on food",
+       null
+      ],
+      [
+       "Food is what is left after all other spending",
+       "STA-DATA7-PIE-REST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A family's income is Rs 9000. It spends Rs 1500 on food. What is the angle of the sector for food in a pie chart of the income?",
+     "hint": "What part of 9000 is 1500?",
+     "check": "1500*360 // 9000 == 60",
+     "opts": [
+      [
+       "60 degrees",
+       null
+      ],
+      [
+       "30 degrees",
+       "STA-DATA7-PIE-FULL"
+      ],
+      [
+       "72 degrees",
+       "STA-DATA7-PIE-BASE"
+      ],
+      [
+       "300 degrees",
+       "STA-DATA7-PIE-REST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "In a pie chart of a family's income, the sector for savings has an angle of 90 degrees. What fraction of the income is saved?",
+     "hint": "What part of a full circle is 90 degrees?",
+     "check": "90/360 == 1/4",
+     "opts": [
+      [
+       "1/2",
+       "STA-DATA7-PIE-FULL"
+      ],
+      [
+       "9/10",
+       "STA-DATA7-PIE-FULL"
+      ],
+      [
+       "1/4",
+       null
+      ],
+      [
+       "3/4",
+       "STA-DATA7-PIE-REST"
+      ]
+     ]
+    },
+    {
+     "d": "Easy",
+     "b": "Apply",
+     "q": "A child sleeps for 8 hours of a 24-hour day. What is the angle of the sector for sleep in a pie chart of the day?",
+     "hint": "What part of the day is 8 hours?",
+     "check": "8*360 // 24 == 120",
+     "opts": [
+      [
+       "8 degrees",
+       "STA-DATA7-PIE-SAME"
+      ],
+      [
+       "180 degrees",
+       "STA-DATA7-PIE-BASE"
+      ],
+      [
+       "240 degrees",
+       "STA-DATA7-PIE-REST"
+      ],
+      [
+       "120 degrees",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "A family's monthly income is Rs 9000. In the pie chart of the income, the sector for rent has an angle of 60 degrees. How many rupees is the rent?",
+     "hint": "What part of the circle is 60 degrees?",
+     "check": "9000*60 // 360 == 1500",
+     "opts": [
+      [
+       "3000",
+       "STA-DATA7-PIE-FULL"
+      ],
+      [
+       "60",
+       "STA-DATA7-PIE-SAME"
+      ],
+      [
+       "1500",
+       null
+      ],
+      [
+       "7500",
+       "STA-DATA7-PIE-REST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Apply",
+     "q": "In a pie chart of a family's spending, food has an angle of 120 degrees and education has an angle of 90 degrees. The family spends Rs 4000 on food. How many rupees does it spend on education?",
+     "hint": "How many rupees does 30 degrees stand for?",
+     "check": "4000*90 // 120 == 3000",
+     "opts": [
+      [
+       "4000",
+       "STA-DATA7-PIE-EQUAL"
+      ],
+      [
+       "90",
+       "STA-DATA7-PIE-SAME"
+      ],
+      [
+       "1000",
+       "STA-DATA7-PIE-BASE"
+      ],
+      [
+       "3000",
+       null
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "A pie chart has four sectors. The angles of three of them are 100, 40 and 20 degrees. What is the angle of the fourth sector?",
+     "hint": "All four angles make a full circle.",
+     "check": "360 - (100 + 40 + 20) == 200",
+     "opts": [
+      [
+       "20 degrees",
+       "STA-DATA7-PIE-FULL"
+      ],
+      [
+       "200 degrees",
+       null
+      ],
+      [
+       "90 degrees",
+       "STA-DATA7-PIE-EQUAL"
+      ],
+      [
+       "160 degrees",
+       "STA-DATA7-PIE-REST"
+      ]
+     ]
+    },
+    {
+     "d": "Medium",
+     "b": "Analyze",
+     "q": "Asha's family has an income of Rs 8000, and its savings sector is 90 degrees. Banu's family has an income of Rs 15,000, and its savings sector is 60 degrees. Which family saves more money?",
+     "hint": "Find the savings of each family in rupees.",
+     "check": "15000*60//360 - 8000*90//360 == 500",
+     "opts": [
+      [
+       "Banu's family, by Rs 500",
+       null
+      ],
+      [
+       "Neither, as each has one savings sector",
+       "STA-DATA7-PIE-EQUAL"
+      ],
+      [
+       "Banu's family, by Rs 1000",
+       "STA-DATA7-PIE-FULL"
+      ],
+      [
+       "Asha's family, by Rs 30",
+       "STA-DATA7-PIE-SAME"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Evaluate",
+     "q": "A child spends 2, 3 and 5 hours on play, study and school. For a pie chart of these 10 hours, Ravi works out angles of 20, 30 and 50 degrees. What shows that he is wrong?",
+     "hint": "What should the three angles make together?",
+     "check": "20 + 30 + 50 != 360 and 2*36 + 3*36 + 5*36 == 360",
+     "opts": [
+      [
+       "The three angles are not equal to one another",
+       "STA-DATA7-PIE-EQUAL"
+      ],
+      [
+       "The three angles do not add up to 360 degrees",
+       null
+      ],
+      [
+       "The three angles are not 2, 3 and 5 degrees",
+       "STA-DATA7-PIE-SAME"
+      ],
+      [
+       "The three angles do not add up to 180 degrees",
+       "STA-DATA7-PIE-FULL"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Apply",
+     "q": "A family spends 1/3 of its income on food, 1/4 on rent and 1/12 on travel, and saves the rest. What is the angle of the sector for savings in a pie chart of the income?",
+     "hint": "Find the angles of the other three sectors first.",
+     "check": "360 - 360//3 - 360//4 - 360//12 == 120",
+     "opts": [
+      [
+       "60 degrees",
+       "STA-DATA7-PIE-FULL"
+      ],
+      [
+       "90 degrees",
+       "STA-DATA7-PIE-EQUAL"
+      ],
+      [
+       "120 degrees",
+       null
+      ],
+      [
+       "240 degrees",
+       "STA-DATA7-PIE-REST"
+      ]
+     ]
+    },
+    {
+     "d": "Hard",
+     "b": "Analyze",
+     "q": "In a pie chart of a family's spending, food has an angle of 90 degrees and education has an angle of 30 degrees. The family spends Rs 900 more on food than on education. How many rupees does it spend in all?",
+     "hint": "How many degrees does the Rs 900 stand for?",
+     "check": "5400*90//360 - 5400*30//360 == 900",
+     "opts": [
+      [
+       "5400",
+       null
+      ],
+      [
+       "2700",
+       "STA-DATA7-PIE-FULL"
+      ],
+      [
+       "3600",
+       "STA-DATA7-PIE-BASE"
+      ],
+      [
+       "10,800",
+       "STA-DATA7-PIE-BASE"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
