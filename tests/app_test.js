@@ -35,12 +35,12 @@ const period=(o)=>Object.assign({period:2,class:'9',section:'B',subject_id:'soc'
   // 1. A teacher lands on Today, not on the tools.
   let a=await boot('Teacher',{teacher_today:()=>({date:'2026-12-09',weekday:3,max_period:7,timetable_slots:3,to_review:0,periods:[period({})],classes:[{class:'9',section:'A',students:25,periods_marked:[]},{class:'9',section:'B',students:20,periods_marked:[]}]})});
   assert.deepEqual(a.crashed(),[]); let t=a.el.textContent;
-  assert.ok(t.includes('Today') && t.includes('Period 2') && t.includes('Class 9-B') && t.includes('Mark attendance') && !t.includes('your classes'),t.slice(0,400));
+  assert.ok(t.includes('Today') && t.includes('Period 2') && t.includes('Class 9-B') && t.includes('Mark attendance') && !a.el.querySelector('[role=tablist][aria-label=Tools]'),t.slice(0,400));
   assert.deepEqual(a.nav(),['Today','Classes','Ask','All tools','Analytics']);
   // Ask: a teacher types a question, the service is called once with her question and the last turns, the answer is shown.
   const asked=[], invoke0=a.db.functions.invoke; a.db.functions.invoke=(fn,o)=>{ asked.push([fn,o.body]); return Promise.resolve({data:asked.length===1?{heard:'How many are absent in 9 B today',language:'en',answer:'Two students are absent in 9 B today.'}:{error:'Ask is busy. Try again in a minute.'},error:null}); };
   await a.click('Ask',true); let at=a.el.textContent; assert.deepEqual(a.crashed(),[]);
-  assert.ok(at.includes('Speak in Telugu, Hindi or English') && at.includes('Use it where students cannot hear') && at.includes('Tap, ask, then tap again'),at.slice(0,300));
+  assert.ok(at.includes('Telugu, Hindi or English') && at.includes('Ask where students cannot hear') && at.includes('Tap, ask, then tap again'),at.slice(0,300));
   // this file loads the page tools before a browser window exists, so a typed key cannot be faked; the box's own change handler is called instead
   const askType=async(v)=>{ const i=a.el.querySelector('#ask-typed'); const k=Object.keys(i).find(x=>x.startsWith('__reactProps')); await act(async()=>{ i[k].onChange({ target:{ value:v } }); }); };
   const askSend=async()=>{ await act(async()=>{ a.el.querySelector('[data-ask="send"]').dispatchEvent(new a.dom.window.MouseEvent('click',{bubbles:true})); }); await act(async()=>{ await new Promise(r=>setTimeout(r,60)); }); };
@@ -55,14 +55,16 @@ const period=(o)=>Object.assign({period:2,class:'9',section:'B',subject_id:'soc'
   console.log('2b ok  teacher: Ask sends the typed question once, shows what was heard and the answer, and shows a refusal');
   // the homework shortcut opens the tools on Class 9-B with the Homework tab chosen
   await a.click('Homework',true); t=a.el.textContent; assert.deepEqual(a.crashed(),[]);
-  assert.ok(t.includes('your classes') && !t.includes('Mark attendance'));
+  assert.ok(t.includes('Homework') && t.includes('All tools') && !t.includes('Mark attendance'));
   const sel=[...a.el.querySelectorAll('select')].find(s=>[...s.options].some(o=>o.textContent.includes('Class 9-B'))); assert.equal(sel.value,'1','working on Class 9-B');
   const tab=(label)=>[...a.el.querySelectorAll('button')].find(b=>b.textContent.trim()===label);
-  assert.equal(tab('Homework').style.color,'white','Homework is the open tool'); assert.notEqual(tab('Marks').style.color,'white');
-  await a.click('Today',true); assert.ok(a.el.textContent.includes('Mark attendance') && !a.el.textContent.includes('your classes'));
+  const open=(n)=>a.el.querySelector('[data-tool='+n+'][aria-selected=true]'); assert.ok(open('homework') && !open('marks'),'Homework is the open tool');
+  await a.click('Today',true); assert.ok(a.el.textContent.includes('Mark attendance') && !a.el.querySelector('[aria-label=Tools]'));
   // the bottom bar opens the tools too, and Sakha from a card lands on Sakha
-  await a.click('Sakha',true); assert.equal(tab('Sakha').style.color,'white'); assert.deepEqual(a.crashed(),[]);
-  await a.click('Today',true); await a.click('All tools',true); assert.ok(a.el.textContent.includes('your classes'));
+  await a.click('Sakha',true); assert.ok(open('sakha')); assert.deepEqual(a.crashed(),[]);
+  await a.click('Today',true); await a.click('All tools',true);
+  assert.equal(a.el.querySelectorAll('[data-tool]').length,9,'All tools opens on nine tiles'); assert.ok(!a.el.querySelector('[data-tool][aria-selected=true]'),'no tool is open yet');
+  await a.click('Points',true); assert.ok(open('house')); await a.click('All tools',true); assert.ok(!open('house'),'All tools leads back to the tiles'); assert.deepEqual(a.crashed(),[]);
   // signing out removes the class lists kept on the phone, keeps unsent attendance
   a.dom.window.localStorage.setItem('pathshala.classLists.v1','{"u1|9|A":{"students":[]}}'); a.dom.window.localStorage.setItem('pathshala.attendanceQueue.v1','[{"id":"k@1","key":"k","uid":"u1","args":{}}]');
   await a.click('Logout'); assert.equal(a.dom.window.localStorage.getItem('pathshala.classLists.v1'),null); assert.ok(a.dom.window.localStorage.getItem('pathshala.attendanceQueue.v1'));

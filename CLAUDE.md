@@ -139,6 +139,12 @@ GTM constraint: Telugu AI tutor content tied to SCERT syllabus. School product i
   **Limits:** which class sits in which room is not known, so classes take the rooms in class order. The building follows pictures on Google Maps, not a plan. Teachers away are matched by name, because `principal_today` gives no id.
   **Checked:** all test files but the QR reading in `exam_test.js`, in Chrome with stand-ins for React and jsdom; 41 screens at 320, 360, 390, 768, 1024 and 1366 with invented people at the school's real class sizes. **NOT checked:** a real sign-in, a real phone, the Android app.
 
+- **Stage 30 (2026-12-27)**: **Open school, the teacher's login: the classroom.** Same frame and styles as Stage 29 (`OpenFrame` with `mine`), so a teacher never asks for the whole school. Nothing in the database changes.
+  **Pictures:** `img/open-room-l/p.webp`, a classroom from the back row with an empty board; the board's place is `OPEN_GEO["room-*"].board` and the page writes the class and period on it (`useRoomScene(name, line, onOpen)`). The desks from above (`open-class30/42`) stand over the class page, the student page, Gaps, attendance and Analytics > Students. `useScene({ keep:true })` leaves the picture as it is on a computer and off a phone.
+  **Today:** the day is a row of period tiles; the one that shows (the next period that is not marked, or the tapped one) has one card with attendance and three shortcuts. The guide card is gone. **Attendance:** tap a desk or a name (`QuickAttendance`); a tapped desk loses its chair. In All tools > Attendance the teacher first picks what to give (Absent, Late, Half Day, Leave), then taps; what is saved has not changed.
+  **All tools** opens on nine tiles; the nav button always leads back to them. Leaving with unsaved edits still asks first, now also from a desk.
+  **Checked:** test files changed for the new wording (`day_test.js`, `app_test.js`), every behaviour in them kept; 32 screens at 320, 390, 768, 1024 and 1366 with invented people, every kind of button pressed at 390, text contrast of at least 4 to 1; the two ways of saving attendance. **Fixed on the way:** House standings were white on white in the principal's House points. The class picture inside a mistake fix had no height on a computer; inside the frame the big classroom is now the one to tap (`TeacherFixes`). **NOT checked:** a real sign-in, a real phone, the Android app.
+
 ### Still on mock data
 - ClassOverview / Performance / Insights tabs (teacher view)
 - Study tab quizzes: empty ("coming soon")

@@ -34,16 +34,15 @@ const today=(o)=>Object.assign({date:'2026-12-09',weekday:3,max_period:7,timetab
     attendance_quick_mark:(a)=>{ saved=a; return {total:3,present:1,absent:1,late:1,other:0}; }});
   let v=await mount(db,'TeacherToday',{onOpenTool:()=>{}}); let t=v.el.textContent;
   assert.ok(/^\d{4}-\d\d-\d\d$/.test(last(db,'teacher_today').p_date),'asks for a local date');
-  for (const x of ['Today','Wednesday, 9 Dec','How this screen works','Set your timetable once','Your classes','Class 9-A · 3 students','Class 9-B · 20 students']) assert.ok(t.includes(x),'missing: '+x+'\n'+t);
-  assert.ok(v.el.querySelector('button[aria-label="Class 9-A period 1"]').textContent.includes('✓') && !v.el.querySelector('button[aria-label="Class 9-A period 2"]').textContent.includes('✓'));
-  await click(v.el,'Got it'); assert.ok(!v.el.textContent.includes('How this screen works') && dom.window.localStorage.getItem('pathshala.todayGuideSeen.v1')==='true');
+  for (const x of ['Today','Wednesday, 9 Dec','Set your timetable once','Your classes','Class 9-A','Class 9-B']) assert.ok(t.includes(x),'missing: '+x+'\n'+t);
+  assert.ok(v.el.querySelector('button[aria-label="Class 9-A period 1, marked"]') && v.el.querySelector('button[aria-label="Class 9-A period 2"]'));
   await clickLabel(v.el,'Class 9-A period 2'); t=v.el.textContent;
   assert.deepEqual({c:last(db,'attendance_period_sheet').p_class,s:last(db,'attendance_period_sheet').p_section,p:last(db,'attendance_period_sheet').p_period},{c:'9',s:'A',p:2});
-  for (const x of ['Class 9-A · Period 2','Everyone starts as present','1. Asha Rao','3 present · 0 absent · 3 in class']) assert.ok(t.includes(x),'missing: '+x+'\n'+t);
-  await click(v.el,'1. Asha Rao'); assert.ok(v.el.textContent.includes('2 present · 1 absent'));
-  await click(v.el,'2. Bala K'); await click(v.el,'2. Bala K'); assert.ok(v.el.textContent.includes('1 present · 1 absent · 1 late · 3 in class'));
-  await click(v.el,'3. Chitra M'); await click(v.el,'3. Chitra M'); await click(v.el,'3. Chitra M'); assert.ok(v.el.textContent.includes('1 present · 1 absent · 1 late'),'third tap returns to present');
-  await click(v.el,'←'); assert.ok(v.el.textContent.includes('This attendance is not saved yet')); await click(v.el,'Keep working');
+  for (const x of ['Class 9-A','Period 2, ','Everyone is present','1. Asha Rao','3 present, 0 absent']) assert.ok(t.includes(x),'missing: '+x+'\n'+t);
+  await click(v.el,'1. Asha Rao'); assert.ok(v.el.textContent.includes('2 present, 1 absent'));
+  await click(v.el,'2. Bala K'); await click(v.el,'2. Bala K'); assert.ok(v.el.textContent.includes('1 present, 1 absent, 1 late'));
+  await click(v.el,'3. Chitra M'); await click(v.el,'3. Chitra M'); await click(v.el,'3. Chitra M'); assert.ok(v.el.textContent.includes('1 present, 1 absent, 1 late'),'third tap returns to present');
+  await click(v.el,'← Today'); assert.ok(v.el.textContent.includes('This attendance is not saved yet')); await click(v.el,'Keep working');
   const before=db.calls.filter(c=>c[0]==='teacher_today').length;
   await click(v.el,'Save attendance');
   assert.equal(saved.p_class,'9'); assert.equal(saved.p_section,'A'); assert.equal(saved.p_period,2); assert.deepEqual(saved.p_marks,{s1:'Absent',s2:'Late'}); assert.equal(saved.p_date,last(db,'teacher_today').p_date);
@@ -60,17 +59,21 @@ const today=(o)=>Object.assign({date:'2026-12-09',weekday:3,max_period:7,timetab
     {period:5,class:'8',section:'A',subject_id:null,subject_name:null,students:30,marked:0,absent:0,late:0,homework_today:0,recording:'needs_review'}]}),
     attendance_period_sheet:()=>({students:kids().map((k,i)=>Object.assign(k,{status:i===0?'Leave':'Present'})),marked:3,can_save:true})});
   v=await mount(db,'TeacherToday',{onOpenTool:(a,b,c)=>jumps.push([a,b,c])}); t=v.el.textContent;
-  for (const x of ['Period 1','Class 9-A','Social Studies · 25 students','23 present · 2 absent','1 homework given today','Sakha: Confirmed','Attendance not marked','Subject not set · 30 students','Sakha: Needs your yes/no','2 recording(s) are waiting','Change my timetable'])
-    assert.ok(t.includes(x),'missing: '+x+'\n'+t);
-  assert.ok(!t.includes('Set your timetable once') && !t.includes('Your classes') && !t.includes('How this screen works'));
-  assert.equal((t.match(/Next/g)||[]).length,1,'exactly one period is Next'); assert.ok(t.indexOf('Next')>t.indexOf('Class 9-B') - 200 && t.indexOf('Next')<t.indexOf('Class 8-A'));
-  assert.equal([...v.el.querySelectorAll('button')].filter(b=>b.textContent==='Change attendance').length,1); assert.equal([...v.el.querySelectorAll('button')].filter(b=>b.textContent==='Mark attendance').length,2);
-  await click(v.el,'Sakha'); await click(v.el,'Open Sakha'); assert.deepEqual(jumps,[['sakha','9','B'],['sakha',null,null]]);  // the first Sakha button is on the Next period, which is now at the top
-  await click(v.el,'Another class or period'); assert.ok(v.el.textContent.includes('Class 9-B · 20 students'));
+  const tileOf=(n)=>v.el.querySelector('button[data-period="'+n+'"]'), openTile=async(n)=>{ await act(async()=>{ tileOf(n).dispatchEvent(new dom.window.MouseEvent('click',{bubbles:true})); }); await wait(); };
+  // the next period that is not marked shows first; the day is a row of tiles
+  for (const x of ['1 of 3 periods marked','Next, Class 9-B','Period 3, Social Studies, 20 students','Mark attendance','2 recordings to check','My timetable']) assert.ok(t.includes(x),'missing: '+x+'\n'+t);
+  assert.ok(!t.includes('Set your timetable once') && !t.includes('Your classes'));
+  assert.deepEqual([1,3,5].map(n=>tileOf(n).getAttribute('aria-label')),['Period 1, Class 9-A, marked','Period 3, Class 9-B, next','Period 5, Class 8-A, not marked']);
+  assert.equal((t.match(/Next/g)||[]).length,1,'exactly one period is Next'); assert.equal(tileOf(3).getAttribute('aria-pressed'),'true');
+  await click(v.el,'Sakha'); await click(v.el,'2 recordings to check'); assert.deepEqual(jumps,[['sakha','9','B'],['sakha',null,null]]);
+  await openTile(5); t=v.el.textContent; assert.ok(t.includes('Class 8-A') && t.includes('Period 5, Subject not set, 30 students') && t.includes('SakhaNeeds your yes/no') && !t.includes('Next,'),t);
+  await openTile(1); t=v.el.textContent; assert.ok(t.includes('23 present2 absent') && t.includes('Homework1 given') && t.includes('SakhaConfirmed') && t.includes('Change attendance') && !t.includes('Mark attendance'),t);
+  await click(v.el,'Marks'); assert.deepEqual(jumps[2],['marks','9','A'],'the shortcuts follow the period that shows');
+  await click(v.el,'Another class or period'); assert.ok(v.el.querySelector('button[aria-label="Class 9-B period 1"]'));
   await click(v.el,'Change attendance'); t=v.el.textContent;
-  assert.ok(t.includes('Already marked for this period') && t.includes('Social Studies') && t.includes('2 present · 0 absent · 1 on leave · 3 in class'),t);
-  assert.ok(!v.el.querySelector('button[aria-label^="Class"]'),'no period picker when opened from a period card'); assert.ok(!btn(v.el,'P2',true));
-  await click(v.el,'←'); assert.ok(v.el.textContent.includes('Period 5'),'back without a question when nothing changed');
+  assert.ok(t.includes('Already marked for this period') && t.includes('Social Studies') && t.includes('2 present, 0 absent, 1 on leave'),t);
+  assert.ok(!btn(v.el,'P2',true),'no period picker when opened from a period card');
+  await click(v.el,'← Today'); assert.ok(v.el.textContent.includes('Period 1, Social Studies'),'back without a question when nothing changed');
   console.log('2 ok  teacher with a timetable: period cards, next period, shortcuts');
 
   // 3. No internet: the class list comes from the phone, the save waits on the phone and is sent later.
@@ -87,7 +90,7 @@ const today=(o)=>Object.assign({date:'2026-12-09',weekday:3,max_period:7,timetab
   assert.equal(closed,true); assert.ok(said.includes('Kept on this phone')); assert.equal(sent.length,0,'nothing is sent while offline');
   let q=v.M.attQueueAll(); assert.equal(q.length,1); assert.deepEqual(q[0].args,{p_class:'9',p_section:'A',p_date:'2026-12-09',p_period:4,p_marks:{s2:'Absent'}}); assert.equal(q[0].uid,UID);
   v=await mount(db,'QuickAttendance',{cls:'9',section:'A',date:'2026-12-09',period:4,uid:UID,onClose:()=>{},showToast:()=>{}});
-  assert.ok(v.el.textContent.includes('has not been sent yet') && v.el.textContent.includes('2 present · 1 absent'),'reopening shows what is waiting');
+  assert.ok(v.el.textContent.includes('has not been sent yet') && v.el.textContent.includes('2 present, 1 absent'),'reopening shows what is waiting');
   v=await mount(db,'QuickAttendance',{cls:'7',section:'C',date:'2026-12-09',period:1,uid:UID,onClose:()=>{},showToast:()=>{}});
   assert.ok(v.el.textContent.includes('this class list is not on this phone yet'),'a class never opened cannot be taken offline');
   v=await mount(db,'QuickAttendance',{cls:'9',section:'A',date:'2026-12-09',period:4,uid:'someone-else',onClose:()=>{},showToast:()=>{}});
@@ -116,7 +119,7 @@ const today=(o)=>Object.assign({date:'2026-12-09',weekday:3,max_period:7,timetab
   // principal reads, cannot change
   db=mk({attendance_period_sheet:()=>({students:kids().map(k=>Object.assign(k,{status:'Present'})),marked:3,can_save:false})});
   v=await mount(db,'QuickAttendance',{cls:'9',section:'A',date:'2026-12-09',period:1,uid:'p',pickPeriod:true,onClose:()=>{},showToast:()=>{}});
-  await click(v.el,'1. Asha Rao'); assert.ok(v.el.textContent.includes('3 present · 0 absent') && v.el.textContent.includes('Only the class\'s teachers can change it') && !btn(v.el,'Save attendance'));
+  await click(v.el,'1. Asha Rao'); assert.ok(v.el.textContent.includes('3 present, 0 absent') && v.el.textContent.includes('Only the class\'s teachers can change it') && !btn(v.el,'Save attendance'));
   await click(v.el,'P3',true); assert.equal(last(db,'attendance_period_sheet').p_period,3,'period picker reloads the sheet');
   console.log('3 ok  no internet: list from the phone, save waits, sent later; refusals are reported');
 
@@ -126,11 +129,11 @@ const today=(o)=>Object.assign({date:'2026-12-09',weekday:3,max_period:7,timetab
   db=mk({timetable_my_week:()=>({slots:slots.slice(),teachables}), timetable_set_slot:(a)=>{ if(fail) return {__err:{message:'Class 9-B period 2 on Wednesday is already in the timetable of K Amarnath Reddy',code:'23505'}};
     slots=slots.filter(s=>!(s.weekday===a.p_weekday&&s.period===a.p_period)); if(a.p_class) slots.push({weekday:a.p_weekday,period:a.p_period,class:a.p_class,section:a.p_section,subject_id:a.p_subject_id,subject_name:a.p_subject_id?'Social Studies':null}); return null; }});
   let toasts=[]; v=await mount(db,'TimetableEditor',{onClose:()=>{},showToast:(m)=>toasts.push(m)});
-  await click(v.el,'Wed'); assert.ok(v.el.textContent.includes('1 period(s) set') && v.el.textContent.includes('Wednesday'));
+  await click(v.el,'Wed'); assert.ok(v.el.textContent.includes('1 period set') && v.el.textContent.includes('Wednesday'));
   let sels=[...v.el.querySelectorAll('select')]; assert.equal(sels.length,7); assert.equal(sels[0].value,'9|A|soc'); assert.equal(sels[1].value,'');
   assert.deepEqual([...sels[1].options].map(o=>o.textContent),['Free','Class 8-A','Class 9-A · Social Studies','Class 9-B · Social Studies']);
   await pick(sels[1],'8|A|'); assert.deepEqual(last(db,'timetable_set_slot'),{p_weekday:3,p_period:2,p_class:'8',p_section:'A',p_subject_id:null}); assert.equal(toasts[0],'Wednesday period 2 set');
-  assert.equal([...v.el.querySelectorAll('select')][1].value,'8|A|'); assert.ok(v.el.textContent.includes('2 period(s) set') && v.el.textContent.includes('Wed · 2'));
+  assert.equal([...v.el.querySelectorAll('select')][1].value,'8|A|'); assert.ok(v.el.textContent.includes('2 periods set') && v.el.textContent.includes('Wed · 2'));
   await pick([...v.el.querySelectorAll('select')][0],''); assert.deepEqual(last(db,'timetable_set_slot'),{p_weekday:3,p_period:1,p_class:null,p_section:null,p_subject_id:null}); assert.equal(toasts[1],'Wednesday period 1 is free');
   fail=true; console.error=()=>{}; await pick([...v.el.querySelectorAll('select')][2],'9|B|soc'); console.error=errs;
   assert.ok(v.el.textContent.includes('already in the timetable of K Amarnath Reddy (23505)')); assert.equal([...v.el.querySelectorAll('select')][2].value,'','a refused slot stays free');
@@ -174,7 +177,7 @@ const today=(o)=>Object.assign({date:'2026-12-09',weekday:3,max_period:7,timetab
   for (const x of ['Preview only. Nothing is sent to any parent yet','2 message(s) · 1 parent(s) have no phone number on record','To: Ravi Rao','Attendance: absent in period 3. Present in 6 of 7.','To: parent not recorded','No number'])
     assert.ok(t.includes(x),'missing: '+x+'\n'+t);
   await pick(v.el.querySelector('select'),'9|B'); assert.equal(last(db,'parent_messages_preview').p_section,'B');
-  await click(v.el,'←'); assert.ok(v.el.textContent.includes('Needs attention'));
+  await click(v.el,'← Back'); assert.ok(v.el.textContent.includes('Needs attention'));
   console.error=()=>{}; db=mk({principal_today:()=>({__err:{message:'Only the principal has this screen',code:'42501'}})});
   v=await mount(db,'PrincipalToday',{onOpenTool:()=>{}}); console.error=errs; assert.ok(v.el.textContent.includes('Only the principal has this screen (42501)') && btn(v.el,'Try again'));
   console.log('5 ok  principal: exceptions only, all-clear is honest, usage per teacher');
