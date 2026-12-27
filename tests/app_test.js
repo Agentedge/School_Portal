@@ -139,7 +139,7 @@ const period=(o)=>Object.assign({period:2,class:'9',section:'B',subject_id:'soc'
 
   // 4. The concept map: the file is whole, every arrow goes one way, and each login can walk it. Nothing is saved.
   const map=JSON.parse(MAP), T=map.topics; assert.equal(map.chapters.length,284); assert.equal(T.length,2491); assert.equal(T.reduce((n,x)=>n+x[2].length,0),2936);
-  T.forEach((x,i)=>{ assert.ok(map.chapters[x[0]] && x[1] && x[2].every(n=>T[n] && n!==i),'topic '+i); assert.ok(map.chapters[x[0]][0]>=Math.max(6,...x[2].map(n=>map.chapters[T[n][0]][0])),'a topic never needs one from a later class: '+x[1]); });
+  T.forEach((x,i)=>{ assert.ok(x[1].length<=72 && (!x[3] || x[3].length>x[1].length),'a title that fits: '+x[1]); assert.ok(map.chapters[x[0]] && x[1] && x[2].every(n=>T[n] && n!==i),'topic '+i); assert.ok(map.chapters[x[0]][0]>=Math.max(6,...x[2].map(n=>map.chapters[T[n][0]][0])),'a topic never needs one from a later class: '+x[1]); });
   const state=new Array(T.length).fill(0), loop=(i)=>{ if (state[i]===1) return true; if (state[i]===2) return false; state[i]=1; const hit=T[i][2].some(loop); state[i]=2; return hit; };
   assert.ok(!T.some((x,i)=>loop(i)),'no topic leads back to itself');
   const osm=T.findIndex(x=>x[1]==='Osmosis: endosmosis and exosmosis'), leads=T.map((x,i)=>x[2].includes(osm)?i:-1).filter(i=>i>=0); assert.ok(osm>0 && T[osm][2].length===2 && leads.length===8);
@@ -151,7 +151,7 @@ const period=(o)=>Object.assign({period:2,class:'9',section:'B',subject_id:'soc'
   await tap(a,'[data-chip="Biological Science"]'); await tap(a,'[data-chapter="4"]'); await tap(a,'[data-topic="'+osm+'"]'); assert.deepEqual(a.crashed(),[]);
   assert.equal(a.el.querySelector('[data-topic-now]').getAttribute('data-topic-now'),String(osm)); assert.deepEqual(side(a,'needs'),T[osm][2]); assert.deepEqual(side(a,'leads'),leads);
   assert.ok(a.el.textContent.includes('Class 10, chapter 3') && a.el.textContent.includes('No teacher has checked the links yet'));
-  await tap(a,'[data-side=leads] [data-topic="'+leads[7]+'"]'); assert.ok(side(a,'needs').includes(osm),'the next topic points back'); await a.click('Topic before'); assert.equal(a.el.querySelector('[data-topic-now]').getAttribute('data-topic-now'),String(osm));
+  await tap(a,'[data-side=leads] [data-topic="'+leads[7]+'"]'); assert.ok(side(a,'needs').includes(osm),'the next topic points back'); await a.click('Back to the last topic'); assert.equal(a.el.querySelector('[data-topic-now]').getAttribute('data-topic-now'),String(osm));
   await a.click('All the way back'); assert.ok(a.el.querySelectorAll('[data-fold=roots] .pg-row').length>2); await a.click('Chapter 4'); assert.ok(!a.el.querySelector('[data-topic-now]'));
   assert.ok(!a.db.calls.slice(writes).some(c=>/set|save|give|submit|decide/.test(c[0])),'reading the map saves nothing');
   const syl={get_syllabus:()=>[{chapter_id:'c4',class:9,subject:'Biological Science',chapter_no:4,chapter_name:map.chapters[T[osm][0]][3],parts:[]},{chapter_id:'e1',class:9,subject:'English',chapter_no:1,chapter_name:'A chapter',parts:[]}]};

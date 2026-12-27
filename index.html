@@ -8013,7 +8013,7 @@ function AdminPanel({ assignment, assignments=[], asgIdx=0, onPickAssignment, ro
         <div>
           <h1 style={{ fontFamily:fontHead, fontSize:"clamp(26px, 5vw, 34px)", fontWeight:700, letterSpacing:-0.5, lineHeight:1.1, color:UI.ink }}>{toolName(tab)}</h1>
         </div>
-        {assignments.length>1 && (
+        {assignments.length>1 && tab!=="concepts" && (
           <div style={{ display:"flex", flexDirection:"column", gap:6, flex:"1 1 100%", maxWidth:420 }}>
                         <select id="tools-class" aria-label="Class to work on" value={asgIdx} onChange={e=>requestAssignmentChange(Number(e.target.value))}
               style={{ width:"100%", minHeight:48, padding:"10px 12px", borderRadius:8, border:"1.5px solid " + UI.ink,
@@ -8026,7 +8026,7 @@ function AdminPanel({ assignment, assignments=[], asgIdx=0, onPickAssignment, ro
             </select>
           </div>
         )}
-        {assignments.length===1 && assignment && (
+        {assignments.length===1 && assignment && tab!=="concepts" && (
           <div style={{ fontSize:14, fontWeight:800, padding:"8px 14px", borderRadius:20, background:UI.pale, color:UI.navy, border:"1px solid " + UI.navy }}>Class {assignment.class}-{assignment.section}</div>
         )}
       </div>
@@ -10446,7 +10446,7 @@ const CONCEPT_FILE = "img/concept-map-1.json";
 let conceptWait = null;
 function readConcepts(d) {
   const chapters = d.chapters.map(c=>({ klass:String(c[0]), subject:d.subjects[c[1]], no:c[2], name:c[3], topics:[] }));
-  const topics = d.topics.map((t, i)=>{ const x = { id:i, ch:chapters[t[0]], name:t[1], needs:t[2], leads:[] }; x.ch.topics.push(x); return x; });
+  const topics = d.topics.map((t, i)=>{ const x = { id:i, ch:chapters[t[0]], name:t[1], needs:t[2], leads:[], full:t[3] || "" }; x.ch.topics.push(x); return x; });
   topics.forEach(x=>{ x.needs = x.needs.map(n=>topics[n]); });
   topics.forEach(x=>x.needs.forEach(n=>n.leads.push(x)));
   return { chapters, topics };
@@ -10455,8 +10455,6 @@ function loadConcepts() {
   if (!conceptWait) conceptWait = window.fetch(CONCEPT_FILE).then(r=>{ if (!r.ok) throw new Error("concept map " + r.status); return r.json(); }).then(readConcepts).catch(e=>{ conceptWait = null; throw e; });
   return conceptWait;
 }
-// The older Class 10 names end in a list of the book's examples and exercises; that part is left out here.
-function conceptName(t) { return String(t).replace(/\s*\((?:[^()]|\([^()]*\))*\b(?:Example|Exercise|Do This|Try This|section \d|Activity|Think and|items? \d)(?:[^()]|\([^()]*\))*\)\s*$/i, "") || String(t); }
 function conceptPlace(x, from) {
   const c = x.ch, f = from ? from.ch : null;
   return [!f || c.klass !== f.klass ? "Class " + c.klass : "", !f || c.subject !== f.subject ? c.subject : "", "chapter " + c.no].filter(Boolean).join(", ").replace(/^c/, "C");
@@ -10489,7 +10487,7 @@ function ConceptPicture({ x, onPick }) {
       <div className="cm-side" data-side={name}>
         <small>{title}</small>
         <div className="cm-list">
-          {list.map(t=><button key={t.id} data-topic={t.id} onClick={()=>onPick(t)}><b>{conceptName(t.name)}</b><small>{conceptPlace(t, x)}</small></button>)}
+          {list.map(t=><button key={t.id} data-topic={t.id} onClick={()=>onPick(t)}><b>{t.name}</b><small>{conceptPlace(t, x)}</small></button>)}
           {list.length === 0 && <div className="cm-none">{none}</div>}
         </div>
       </div>);
@@ -10498,11 +10496,11 @@ function ConceptPicture({ x, onPick }) {
     <div className="cm-box" data-draw="concepts">
       <div className="cm" ref={box}>
         <svg className="cm-wires" aria-hidden="true">{wires.map((d, i)=><path key={i} d={d} fill="none" stroke="currentColor" strokeWidth="2.5" />)}</svg>
-        {side(x.needs, "Learn first", "A starting topic. Nothing comes before it.", "needs")}
+        {side(x.needs, "Learn first", "No topic before this one.", "needs")}
         {arrow}
-        <div className="cm-now" data-topic-now={x.id} role="status"><b>{conceptName(x.name)}</b><small>{conceptPlace(x)}</small></div>
+        <div className="cm-now" data-topic-now={x.id} role="status"><b>{x.name}</b><small>{conceptPlace(x)}</small></div>
         {arrow}
-        {side(x.leads, "Leads to", "No later topic up to Class 10 builds on it.", "leads")}
+        {side(x.leads, "Leads to", "No later topic up to Class 10.", "leads")}
       </div>
     </div>);
 }
@@ -10527,7 +10525,8 @@ function ConceptMap({ klass, subject, no, title, pickClass=false }) {
   const x = trail[trail.length - 1] || null, beside = kid && wide;
   const pick = (t)=>setTrail(l=>l.concat([t]));
   useDraw(x && beside ? <ConceptPicture key={x.id} x={x} onPick={pick} /> : null, x && beside ? "concept " + x.id : "");
-  useEffect(()=>{ if (x && top.current && top.current.scrollIntoView) top.current.scrollIntoView({ block:"start" }); }, [x]);
+  const seen = useRef(false);                      // every step after the first starts at its own top
+  useEffect(()=>{ if (!data) return; if (seen.current && top.current && top.current.scrollIntoView) top.current.scrollIntoView({ block:"start" }); seen.current = true; }, [data, x, chNo]);
 
   if (err) return (
     <Card><div style={{ fontSize:14, color:"var(--text)", marginBottom:10 }}>The concept map could not be loaded. Check the internet connection.</div>
@@ -10539,22 +10538,23 @@ function ConceptMap({ klass, subject, no, title, pickClass=false }) {
   const chapter = (title && chapters.find(c=>c.name === title)) || chapters.find(c=>c.no === chNo) || null;
   const row = (t)=>(
     <div key={t.id} className="os-rowbox"><button className="os-row" data-topic={t.id} onClick={()=>setTrail([t])}>
-      <span className="os-tx"><b>{conceptName(t.name)}</b><small>{t.needs.length ? openCount(t.needs.length, "topic") + " before" : "A starting topic"}{t.leads.length ? ", leads to " + t.leads.length : ""}</small></span>
+      <span className="os-tx"><b>{t.name}</b><small>{t.needs.length ? openCount(t.needs.length, "topic") + " before" + (t.leads.length ? ", leads to " + t.leads.length : "") : t.leads.length ? "Leads to " + t.leads.length : "No links yet"}</small></span>
       <span className="os-chev"><Ic n="chev" s={18} w={2.4} /></span></button></div>);
-  const note = <div style={{ fontSize:13, color:"var(--sub)", lineHeight:1.5 }}>Made from the textbooks. No teacher has checked the links yet.</div>;
+  const note = <div style={{ fontSize:13, color:"var(--sub)", lineHeight:1.5, paddingBottom:kid && !beside ? 76 : 0 }}>Made from the textbooks. No teacher has checked the links yet.</div>;
 
   if (x) {
     const roots = conceptRoots(x);
     return (
       <div ref={top} data-concept={x.id} style={{ display:"flex", flexDirection:"column", gap:14 }}>
-        <PgBack onClick={()=>setTrail(l=>l.slice(0, -1))} label={trail.length > 1 ? "Topic before" : chapter ? "Chapter " + chapter.no : "Topics"} />
-        {beside ? <div><h2 style={{ marginTop:0 }}>{conceptName(x.name)}</h2><div className="os-sub">{conceptPlace(x)}. Tap a topic in the picture to go there.</div></div> : <ConceptPicture key={x.id} x={x} onPick={pick} />}
+        <PgBack onClick={()=>setTrail(l=>l.slice(0, -1))} label={trail.length > 1 ? "Back to the last topic" : chapter ? "Chapter " + chapter.no : "Topics"} />
+        {beside ? <div><h2 style={{ marginTop:0 }}>{x.name}</h2><div className="os-sub">{conceptPlace(x)}. Tap a topic in the picture to go there.</div></div> : <ConceptPicture key={x.id} x={x} onPick={pick} />}
+        {x.full && <div data-full="topic" style={{ fontSize:14, color:"var(--text)", lineHeight:1.5 }}><b>In this topic.</b> {x.full}</div>}
         {roots.n > x.needs.length && (
           <Card><Fold key={x.id} name="roots" title="All the way back" note={openCount(roots.n, "topic")}>
             {roots.by.map(g=>(
               <div key={g.klass} style={{ marginTop:8 }}>
                 <div style={{ fontSize:13, fontWeight:800, color:"var(--sub)" }}>Class {g.klass}</div>
-                {g.topics.map(t=><PgRow key={t.id} onClick={()=>pick(t)}><div style={{ fontSize:14, fontWeight:700, color:"var(--ink)", lineHeight:1.3 }}>{conceptName(t.name)}</div>{t.ch.subject !== x.ch.subject && <div style={{ fontSize:13, color:"var(--sub)" }}>{t.ch.subject}</div>}</PgRow>)}
+                {g.topics.map(t=><PgRow key={t.id} onClick={()=>pick(t)}><div style={{ fontSize:14, fontWeight:700, color:"var(--ink)", lineHeight:1.3 }}>{t.name}</div>{t.ch.subject !== x.ch.subject && <div style={{ fontSize:13, color:"var(--sub)" }}>{t.ch.subject}</div>}</PgRow>)}
               </div>))}
           </Fold></Card>)}
         {note}
@@ -10564,7 +10564,7 @@ function ConceptMap({ klass, subject, no, title, pickClass=false }) {
     <div ref={top} data-concept="pick" style={{ display:"flex", flexDirection:"column", gap:12 }}>
       {!subject && pickClass && <Sel label="Class" value={cls} onChange={e=>{ setCls(e.target.value); setChNo(0); }} options={SYLLABUS_CLASSES.map(c=>({ value:c, label:"Class " + c }))} />}
       {!subject && (
-        <div className="os-tabs" style={{ display:"flex" }}>
+        <div className="os-tabs" style={{ display:"flex", flexWrap:"wrap", overflow:"visible" }}>
           {subs.map(s=><button key={s} data-chip={s} aria-pressed={s === curSub} onClick={()=>{ setSub(s); setChNo(0); }}>{s}</button>)}
         </div>)}
       {chapter ? (
