@@ -5,6 +5,7 @@ const src=fs.readFileSync(path.join(__dirname,'..','index.html'),'utf8').match(/
 const code=babel.transformSync(src,{presets:[['@babel/preset-react',{runtime:'classic'}]]}).code;
 const say=console.error.bind(console);
 const React=require('react'), RDC=require('react-dom/client'), {act}=require('react-dom/test-utils');
+const MAP=fs.readFileSync(path.join(__dirname,'..','img','concept-map-1.json'),'utf8');
 function chain(result){ const p=new Proxy(function(){},{ get:(t,k)=> k==='then' ? (res,rej)=>Promise.resolve(result).then(res,rej)
   : (k==='single'||k==='maybeSingle') ? ()=>Promise.resolve({data:Array.isArray(result.data)?(result.data[0]||null):result.data,error:null}) : ()=>p }); return p; }
 async function boot(role, rpc){
@@ -20,6 +21,7 @@ async function boot(role, rpc){
     from:(tbl)=>chain({data:tbl==='teacher_assignments'?[{class:'9',section:'A',role:'Subject Teacher'},{class:'9',section:'B',role:'Subject Teacher'}]:[],error:null}),
     storage:{ from:()=>chain({data:[],error:null}) }, functions:{ invoke:()=>Promise.resolve({data:null,error:null}) } };
   dom.window.supabase={ createClient:()=>db };
+  dom.window.fetch=(u)=>{ calls.push(['fetch',u]); return boot.offline ? Promise.reject(new Error('offline')) : Promise.resolve({ok:true,json:()=>Promise.resolve(JSON.parse(MAP))}); };
   const errors=[]; const orig=console.error; console.error=(...a)=>{ errors.push(a.map(String).join(' ')); };
   await act(async()=>{ new Function('React','ReactDOM','window','document','navigator','localStorage',code)(React,RDC,dom.window,dom.window.document,dom.window.navigator,dom.window.localStorage); });
   const wait=()=>act(async()=>{ await new Promise(r=>setTimeout(r,60)); });
@@ -63,7 +65,7 @@ const period=(o)=>Object.assign({period:2,class:'9',section:'B',subject_id:'soc'
   // the bottom bar opens the tools too, and Sakha from a card lands on Sakha
   await a.click('Sakha',true); assert.ok(open('sakha')); assert.deepEqual(a.crashed(),[]);
   await a.click('Today',true); await a.click('All tools',true);
-  assert.equal(a.el.querySelectorAll('[data-tool]').length,9,'All tools opens on nine tiles'); assert.ok(!a.el.querySelector('[data-tool][aria-selected=true]'),'no tool is open yet');
+  assert.equal(a.el.querySelectorAll('[data-tool]').length,10,'All tools opens on ten tiles'); assert.ok(!a.el.querySelector('[data-tool][aria-selected=true]'),'no tool is open yet');
   await a.click('Points',true); assert.ok(open('house')); await a.click('All tools',true); assert.ok(!open('house'),'All tools leads back to the tiles'); assert.deepEqual(a.crashed(),[]);
   // signing out removes the class lists kept on the phone, keeps unsent attendance
   a.dom.window.localStorage.setItem('pathshala.classLists.v1','{"u1|9|A":{"students":[]}}'); a.dom.window.localStorage.setItem('pathshala.attendanceQueue.v1','[{"id":"k@1","key":"k","uid":"u1","args":{}}]');
@@ -134,5 +136,34 @@ const period=(o)=>Object.assign({period:2,class:'9',section:'B',subject_id:'soc'
   a=await boot('Admin_team',{});
   assert.deepEqual(a.crashed(),[]); assert.ok(a.el.textContent.includes('This login is for the school office'));
   console.log('3 ok  student, parent and office logins open as before');
+
+  // 4. The concept map: the file is whole, every arrow goes one way, and each login can walk it. Nothing is saved.
+  const map=JSON.parse(MAP), T=map.topics; assert.equal(map.chapters.length,284); assert.equal(T.length,2491); assert.equal(T.reduce((n,x)=>n+x[2].length,0),2936);
+  T.forEach((x,i)=>{ assert.ok(map.chapters[x[0]] && x[1] && x[2].every(n=>T[n] && n!==i),'topic '+i); assert.ok(map.chapters[x[0]][0]>=Math.max(6,...x[2].map(n=>map.chapters[T[n][0]][0])),'a topic never needs one from a later class: '+x[1]); });
+  const state=new Array(T.length).fill(0), loop=(i)=>{ if (state[i]===1) return true; if (state[i]===2) return false; state[i]=1; const hit=T[i][2].some(loop); state[i]=2; return hit; };
+  assert.ok(!T.some((x,i)=>loop(i)),'no topic leads back to itself');
+  const osm=T.findIndex(x=>x[1]==='Osmosis: endosmosis and exosmosis'), leads=T.map((x,i)=>x[2].includes(osm)?i:-1).filter(i=>i>=0); assert.ok(osm>0 && T[osm][2].length===2 && leads.length===8);
+  const tap=async(b,q)=>{ const n=b.el.querySelector(q); assert.ok(n,'nothing at '+q); await act(async()=>{ n.dispatchEvent(new b.dom.window.MouseEvent('click',{bubbles:true})); }); await act(async()=>{ await new Promise(r=>setTimeout(r,60)); }); };
+  const side=(b,n)=>[...b.el.querySelectorAll('[data-side='+n+'] [data-topic]')].map(x=>Number(x.getAttribute('data-topic'))).sort((x,y)=>x-y);
+  a=await boot('Teacher',{teacher_today:()=>({date:'2026-12-09',weekday:3,max_period:7,timetable_slots:0,to_review:0,periods:[],classes:[]})}); const writes=a.db.calls.length;
+  await a.click('All tools',true); await tap(a,'[data-tool=concepts]'); assert.deepEqual(a.crashed(),[]); t=a.el.textContent;
+  assert.ok(t.includes('Concept map') && t.includes('Real Numbers') && a.db.calls.filter(c=>c[0]==='fetch').length===1,t.slice(0,300));
+  await tap(a,'[data-chip="Biological Science"]'); await tap(a,'[data-chapter="4"]'); await tap(a,'[data-topic="'+osm+'"]'); assert.deepEqual(a.crashed(),[]);
+  assert.equal(a.el.querySelector('[data-now]').getAttribute('data-now'),String(osm)); assert.deepEqual(side(a,'needs'),T[osm][2]); assert.deepEqual(side(a,'leads'),leads);
+  assert.ok(a.el.textContent.includes('Class 10, chapter 3') && a.el.textContent.includes('No teacher has checked the links yet'));
+  await tap(a,'[data-side=leads] [data-topic="'+leads[7]+'"]'); assert.ok(side(a,'needs').includes(osm),'the next topic points back'); await a.click('Topic before'); assert.equal(a.el.querySelector('[data-now]').getAttribute('data-now'),String(osm));
+  await a.click('All the way back'); assert.ok(a.el.querySelectorAll('[data-fold=roots] .pg-row').length>2); await a.click('Chapter 4'); assert.ok(!a.el.querySelector('[data-now]'));
+  assert.ok(!a.db.calls.slice(writes).some(c=>/set|save|give|submit|decide/.test(c[0])),'reading the map saves nothing');
+  const syl={get_syllabus:()=>[{chapter_id:'c4',class:9,subject:'Biological Science',chapter_no:4,chapter_name:map.chapters[T[osm][0]][3],parts:[]},{chapter_id:'e1',class:9,subject:'English',chapter_no:1,chapter_name:'A chapter',parts:[]}]};
+  for (const role of ['Student','Parent']) {
+    a=await boot(role,Object.assign({family_overview:()=>({role,house_totals:[],children:[]})},syl)); await a.click('Study',true); assert.deepEqual(a.crashed(),[]);
+    await a.click('Concept map'); assert.ok(a.el.textContent.includes('Tap a topic') || a.el.querySelector('[data-chapter]')); await a.click('Back',true);
+    await tap(a,'.os-rows [data-need="English"] .os-row'); await tap(a,'.os-rows .os-row'); assert.ok(!a.el.textContent.includes('Concept map'),'no map for a language'); await a.click('Back',true); await a.click('Back',true);
+    await tap(a,'.os-rows [data-need="Biological Science"] .os-row'); await tap(a,'.os-rows .os-row'); await a.click('Concept map',true); await tap(a,'[data-topic="'+osm+'"]'); assert.deepEqual(a.crashed(),[]);
+    assert.deepEqual(side(a,'needs'),T[osm][2]); assert.deepEqual(side(a,'leads'),leads);
+  }
+  boot.offline=true; a=await boot('Student',Object.assign({family_overview:()=>({role:'Student',house_totals:[],children:[]})},syl)); await a.click('Study',true); await a.click('Concept map'); assert.ok(a.el.textContent.includes('could not be loaded') && a.el.textContent.includes('Try again'));
+  boot.offline=false; await a.click('Try again'); assert.ok(a.el.querySelector('[data-chapter]')); assert.deepEqual(a.crashed(),[]);
+  console.log('4 ok  concept map: 2,491 topics, 2,936 links, no loops; teacher, student and parent walk it both ways; no signal is said plainly');
   process.exit(0);
 })().catch(e=>{ say('FAILED',e); process.exit(1); });
