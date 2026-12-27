@@ -4,7 +4,7 @@
 -- It starts from the mistake, not from a lesson. Six to begin with, all Class 9: three in Mathematics, three in Hindi.
 --   1. The marks suggest which students need a fix.
 --   2. A teacher of that subject in that class-section reads it, ticks three things and gives it to the students they choose.
---      ASSUMPTION, not yet confirmed by the owner: each subject teacher approves for their own class.
+--      Each subject teacher approves for their own class (the owner's decision, 2026-12-27).
 --   3. Only then can those students see it. Passing the two check questions is recorded. It never closes a gap or a habit:
 --      the practice quizzes, the teacher's decision and the re-test stay exactly as they are.
 -- The portal does not store what a student wrote, so a fix shows a common wrong answer, never the student's own.
