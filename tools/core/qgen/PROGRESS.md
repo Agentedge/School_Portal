@@ -3,9 +3,579 @@
 One line per block. A run takes the FIRST line marked `to do`, does it, and changes the line in the same pull request.
 Statuses: `to do`, `drafted` (in `batches/`, checker PASS, not read by a teacher), `blocked` (say why).
 
-Decision (9 Dec 2026): Class 10 is written by Claude by hand. Classes 6 to 9 will use the generator (Claude briefs,
+Decision (9 Dec 2026, replaced on 27 Dec 2026 for Classes 6 to 9 and Social Studies, see the next section): Class 10 is written by Claude by hand. Classes 6 to 9 will use the generator (Claude briefs,
 Gemini questions). Class 10 order: Mathematics, then Physical Science, then Biological Science. Telugu, Hindi, English
 and Social Studies wait for the textbooks from the school.
+
+## Classes 6 to 10, from the 2025-26 textbooks (started 27 Dec 2026)
+
+Decision of the owner, 27 Dec 2026, which replaces the two lines at the top: these questions are written by Claude (Opus 5.6),
+12 for every topic, saved here only, in the order Class 6, 7, 8, 9, 10. Social Studies is included, because its textbooks are in.
+Languages wait. Topic codes and names are the ones in the database. Each block brings its named mistakes and its lines in
+`mistake_map/` (see the README there). One Class 9 block was finished before the order was settled.
+
+### Class 6 Mathematics
+
+| Chapter | Block | Topics | Status |
+|---|---|---|---|
+| 1 Knowing Our Numbers | A | 1.1, 1.2, 1.3 | to do |
+| 1 Knowing Our Numbers | B | 1.4, 1.5, 1.6 | to do |
+| 2 Whole Numbers | A | 2.1, 2.2, 2.3, 2.4 | to do |
+| 3 Playing with Numbers | A | 3.1, 3.2, 3.3, 3.4, 3.5 | to do |
+| 3 Playing with Numbers | B | 3.6, 3.7, 3.8, 3.9 | to do |
+| 4 Basic Geometrical Ideas | A | 4.1, 4.2, 4.3, 4.4 | to do |
+| 4 Basic Geometrical Ideas | B | 4.5, 4.6, 4.7 | to do |
+| 5 Measures of Lines and Angles | A | 5.1, 5.2, 5.3, 5.4, 5.5 | to do |
+| 6 Integers | A | 6.1, 6.2, 6.3, 6.4, 6.5 | to do |
+| 7 Fractions and Decimals | A | 7.1, 7.2, 7.3, 7.4 | to do |
+| 7 Fractions and Decimals | B | 7.5, 7.6, 7.7, 7.8 | to do |
+| 8 Data Handling | A | 8.1, 8.2, 8.3, 8.4 | to do |
+| 9 Introduction to Algebra | A | 9.1, 9.2, 9.3, 9.4 | to do |
+| 9 Introduction to Algebra | B | 9.5, 9.6, 9.7 | to do |
+| 10 Perimeter and Area | A | 10.1, 10.2, 10.3, 10.4 | to do |
+| 11 Ratio and Proportion | A | 11.1, 11.2, 11.3 | to do |
+| 11 Ratio and Proportion | B | 11.4, 11.5, 11.6 | to do |
+| 12 Symmetry | A | 12.1, 12.2 | to do |
+| 13 Practical Geometry | A | 13.1, 13.2, 13.3, 13.4 | to do |
+| 13 Practical Geometry | B | 13.5, 13.6, 13.7 | to do |
+| 14 Understanding 3D and 2D Shapes | A | 14.1, 14.2, 14.3, 14.4 | to do |
+
+### Class 6 General Science
+
+| Chapter | Block | Topics | Status |
+|---|---|---|---|
+| 1 Our Food | A | 1.1, 1.2, 1.3 | to do |
+| 1 Our Food | B | 1.4, 1.5, 1.6 | to do |
+| 2 Playing with Magnets | A | 2.1, 2.2, 2.3, 2.4, 2.5 | to do |
+| 3 Rain: Where Does It Come From? | A | 3.1, 3.2, 3.3 | to do |
+| 3 Rain: Where Does It Come From? | B | 3.4, 3.5, 3.6 | to do |
+| 4 What Do Animals Eat? | A | 4.1, 4.2, 4.3, 4.4 | to do |
+| 4 What Do Animals Eat? | B | 4.5, 4.6, 4.7 | to do |
+| 5 Materials - Objects | A | 5.1, 5.2, 5.3, 5.4 | to do |
+| 6 Habitat | A | 6.1, 6.2, 6.3, 6.4 | to do |
+| 6 Habitat | B | 6.5, 6.6, 6.7 | to do |
+| 7 Separation of Substances | A | 7.1, 7.2, 7.3, 7.4, 7.5 | to do |
+| 7 Separation of Substances | B | 7.6, 7.7, 7.8, 7.9, 7.10 | to do |
+| 8 Fibre to Fabric | A | 8.1, 8.2, 8.3 | to do |
+| 8 Fibre to Fabric | B | 8.4, 8.5, 8.6 | to do |
+| 9 Plants: Parts and Functions | A | 9.1, 9.2, 9.3, 9.4 | to do |
+| 9 Plants: Parts and Functions | B | 9.5, 9.6, 9.7 | to do |
+| 10 Changes Around Us | A | 10.1, 10.2, 10.3, 10.4, 10.5 | to do |
+| 11 Water in Our Life | A | 11.1, 11.2, 11.3, 11.4 | to do |
+| 11 Water in Our Life | B | 11.5, 11.6, 11.7 | to do |
+| 12 Simple Electric Circuits | A | 12.1, 12.2, 12.3 | to do |
+| 12 Simple Electric Circuits | B | 12.4, 12.5, 12.6 | to do |
+| 13 Learning How to Measure | A | 13.1, 13.2, 13.3 | to do |
+| 13 Learning How to Measure | B | 13.4, 13.5, 13.6 | to do |
+| 14 Movements in Animals | A | 14.1, 14.2, 14.3 | to do |
+| 14 Movements in Animals | B | 14.4, 14.5, 14.6 | to do |
+| 15 Light, Shadows and Images | A | 15.1, 15.2, 15.3, 15.4, 15.5 | to do |
+| 16 Living and Non Living | A | 16.1, 16.2, 16.3, 16.4 | to do |
+| 16 Living and Non Living | B | 16.5, 16.6, 16.7, 16.8 | to do |
+
+### Class 6 Social Studies
+
+| Chapter | Block | Topics | Status |
+|---|---|---|---|
+| 1 Reading and Making Maps | A | 1.1, 1.2, 1.3, 1.4, 1.5 | to do |
+| 2 Globe – A Model of the Earth | A | 2.1, 2.2, 2.3, 2.4 | to do |
+| 3 Land Forms / Penamakuru – A Village in the Krishna Delta | A | 3.1, 3.2, 3.3, 3.4 | to do |
+| 3 Land Forms / Penamakuru – A Village in the Krishna Delta | B | 3.5, 3.6, 3.7, 3.8 | to do |
+| 4 Dokur – A Village on the Plateau | A | 4.1, 4.2, 4.3, 4.4, 4.5 | to do |
+| 4 Dokur – A Village on the Plateau | B | 4.6, 4.7, 4.8, 4.9 | to do |
+| 5 Penugolu – A Village on the Hills | A | 5.1, 5.2, 5.3, 5.4 | to do |
+| 5 Penugolu – A Village on the Hills | B | 5.5, 5.6, 5.7, 5.8 | to do |
+| 6 From Gathering Food to Growing Food – The Earliest People | A | 6.1, 6.2, 6.3, 6.4 | to do |
+| 6 From Gathering Food to Growing Food – The Earliest People | B | 6.5, 6.6, 6.7, 6.8 | to do |
+| 7 Agriculture in Our Times | A | 7.1, 7.2, 7.3 | to do |
+| 7 Agriculture in Our Times | B | 7.4, 7.5, 7.6 | to do |
+| 8 Trade in Agricultural Produce | A | 8.1, 8.2, 8.3, 8.4 | to do |
+| 8 Trade in Agricultural Produce | B | 8.5, 8.6, 8.7 | to do |
+| 9 Community Decision Making in a Tribe | A | 9.1, 9.2, 9.3 | to do |
+| 10 Emergence of Kingdoms and Republics | A | 10.1, 10.2, 10.3, 10.4, 10.5 | to do |
+| 11 First Empires | A | 11.1, 11.2, 11.3, 11.4, 11.5 | to do |
+| 12 Democratic Government | A | 12.1, 12.2, 12.3, 12.4, 12.5 | to do |
+| 13 Village Panchayats | A | 13.1, 13.2, 13.3, 13.4 | to do |
+| 13 Village Panchayats | B | 13.5, 13.6, 13.7 | to do |
+| 14 Local Self-Government in Urban Areas | A | 14.1, 14.2, 14.3, 14.4, 14.5 | to do |
+| 15 Diversity in Our Society | A | 15.1, 15.2, 15.3 | to do |
+| 15 Diversity in Our Society | B | 15.4, 15.5, 15.6 | to do |
+| 16 Towards Gender Equality | A | 16.1, 16.2, 16.3 | to do |
+| 16 Towards Gender Equality | B | 16.4, 16.5, 16.6 | to do |
+| 17 Religion and Society in Early Times | A | 17.1, 17.2, 17.3 | to do |
+| 17 Religion and Society in Early Times | B | 17.4, 17.5, 17.6 | to do |
+| 18 Devotion and Love towards God | A | 18.1, 18.2, 18.3 | to do |
+| 18 Devotion and Love towards God | B | 18.4, 18.5, 18.6 | to do |
+| 19 Language, Writing and Great Books | A | 19.1, 19.2, 19.3, 19.4 | to do |
+| 19 Language, Writing and Great Books | B | 19.5, 19.6, 19.7 | to do |
+| 20 Sculptures and Buildings | A | 20.1, 20.2, 20.3, 20.4, 20.5 | to do |
+| 21 Greenery in Telangana | A | 21.1, 21.2, 21.3, 21.4 | to do |
+
+### Class 7 Mathematics
+
+| Chapter | Block | Topics | Status |
+|---|---|---|---|
+| 1 Integers | A | 1.1, 1.2, 1.3 | to do |
+| 1 Integers | B | 1.4, 1.5, 1.6 | to do |
+| 2 Fractions, Decimals and Rational Numbers | A | 2.1, 2.2, 2.3, 2.4 | to do |
+| 2 Fractions, Decimals and Rational Numbers | B | 2.5, 2.6, 2.7, 2.8 | to do |
+| 3 Simple Equations | A | 3.1, 3.2, 3.3 | to do |
+| 4 Lines and Angles | A | 4.1, 4.2, 4.3 | to do |
+| 4 Lines and Angles | B | 4.4, 4.5, 4.6 | to do |
+| 5 Triangle and Its Properties | A | 5.1, 5.2, 5.3 | to do |
+| 5 Triangle and Its Properties | B | 5.4, 5.5, 5.6 | to do |
+| 6 Ratio - Applications | A | 6.1, 6.2, 6.3, 6.4, 6.5 | to do |
+| 6 Ratio - Applications | B | 6.6, 6.7, 6.8, 6.9, 6.10 | to do |
+| 7 Data Handling | A | 7.1, 7.2, 7.3 | to do |
+| 7 Data Handling | B | 7.4, 7.5, 7.6 | to do |
+| 8 Congruency of Triangles | A | 8.1, 8.2, 8.3 | to do |
+| 8 Congruency of Triangles | B | 8.4, 8.5, 8.6 | to do |
+| 9 Construction of Triangles | A | 9.1, 9.2, 9.3, 9.4, 9.5 | to do |
+| 10 Algebraic Expressions | A | 10.1, 10.2, 10.3, 10.4, 10.5 | to do |
+| 10 Algebraic Expressions | B | 10.6, 10.7, 10.8, 10.9, 10.10 | to do |
+| 11 Powers and Exponents | A | 11.1, 11.2, 11.3, 11.4, 11.5 | to do |
+| 11 Powers and Exponents | B | 11.6, 11.7, 11.8, 11.9 | to do |
+| 12 Quadrilaterals | A | 12.1, 12.2, 12.3, 12.4 | to do |
+| 12 Quadrilaterals | B | 12.5, 12.6, 12.7, 12.8 | to do |
+| 13 Area and Perimeter | A | 13.1, 13.2, 13.3, 13.4, 13.5 | to do |
+| 14 Understanding 3D and 2D Shapes | A | 14.1, 14.2, 14.3 | to do |
+| 15 Symmetry | A | 15.1, 15.2, 15.3 | to do |
+
+### Class 7 General Science
+
+| Chapter | Block | Topics | Status |
+|---|---|---|---|
+| 1 Food Components | A | 1.1, 1.2, 1.3, 1.4, 1.5 | to do |
+| 2 Acids and Bases | A | 2.1, 2.2, 2.3, 2.4 | to do |
+| 2 Acids and Bases | B | 2.5, 2.6, 2.7 | to do |
+| 3 Silk - Wool | A | 3.1, 3.2, 3.3, 3.4, 3.5 | to do |
+| 4 Motion and Time | A | 4.1, 4.2, 4.3, 4.4, 4.5 | to do |
+| 5 Heat - Measurement | A | 5.1, 5.2, 5.3, 5.4, 5.5 | to do |
+| 6 Weather and Climate | A | 6.1, 6.2, 6.3 | to do |
+| 6 Weather and Climate | B | 6.4, 6.5, 6.6 | to do |
+| 7 Electricity | A | 7.1, 7.2, 7.3 | to do |
+| 7 Electricity | B | 7.4, 7.5, 7.6 | to do |
+| 8 Air, Winds and Cyclones | A | 8.1, 8.2, 8.3, 8.4, 8.5 | to do |
+| 9 Reflection of Light | A | 9.1, 9.2, 9.3, 9.4 | to do |
+| 9 Reflection of Light | B | 9.5, 9.6, 9.7, 9.8 | to do |
+| 10 Nutrition in Plants | A | 10.1, 10.2, 10.3, 10.4, 10.5 | to do |
+| 11 Respiration in Organisms | A | 11.1, 11.2, 11.3, 11.4 | to do |
+| 12 Reproduction in Plants | A | 12.1, 12.2, 12.3, 12.4 | to do |
+| 12 Reproduction in Plants | B | 12.5, 12.6, 12.7, 12.8 | to do |
+| 13 Seed Dispersal | A | 13.1, 13.2, 13.3, 13.4 | to do |
+| 14 Water | A | 14.1, 14.2, 14.3, 14.4 | to do |
+| 14 Water | B | 14.5, 14.6, 14.7 | to do |
+| 15 Soil : Our Life | A | 15.1, 15.2, 15.3, 15.4 | to do |
+| 15 Soil : Our Life | B | 15.5, 15.6, 15.7, 15.8 | to do |
+| 16 Forest : Our Life | A | 16.1, 16.2, 16.3, 16.4, 16.5 | to do |
+| 17 Changes Around Us | A | 17.1, 17.2, 17.3 | to do |
+| 17 Changes Around Us | B | 17.4, 17.5, 17.6 | to do |
+
+### Class 7 Social Studies
+
+| Chapter | Block | Topics | Status |
+|---|---|---|---|
+| 1 Reading Maps of Different kinds | A | 1.1, 1.2, 1.3, 1.4, 1.5 | to do |
+| 2 Rain and Rivers | A | 2.1, 2.2, 2.3, 2.4, 2.5 | to do |
+| 2 Rain and Rivers | B | 2.6, 2.7, 2.8, 2.9 | to do |
+| 3 Tanks and Ground Water | A | 3.1, 3.2, 3.3, 3.4 | to do |
+| 3 Tanks and Ground Water | B | 3.5, 3.6, 3.7 | to do |
+| 4 Oceans and Fishing | A | 4.1, 4.2, 4.3 | to do |
+| 4 Oceans and Fishing | B | 4.4, 4.5, 4.6 | to do |
+| 5 Europe | A | 5.1, 5.2, 5.3, 5.4 | to do |
+| 5 Europe | B | 5.5, 5.6, 5.7 | to do |
+| 6 Africa | A | 6.1, 6.2, 6.3 | to do |
+| 6 Africa | B | 6.4, 6.5, 6.6 | to do |
+| 7 Handicrafts and Handlooms | A | 7.1, 7.2, 7.3, 7.4, 7.5 | to do |
+| 8 Industrial Revolution | A | 8.1, 8.2, 8.3, 8.4 | to do |
+| 8 Industrial Revolution | B | 8.5, 8.6, 8.7, 8.8 | to do |
+| 9 Production in a Factory - A Paper Mill | A | 9.1, 9.2, 9.3 | to do |
+| 9 Production in a Factory - A Paper Mill | B | 9.4, 9.5, 9.6 | to do |
+| 10 Importance of Transport System | A | 10.1, 10.2, 10.3 | to do |
+| 10 Importance of Transport System | B | 10.4, 10.5, 10.6 | to do |
+| 11 New Kings and Kingdoms | A | 11.1, 11.2, 11.3 | to do |
+| 11 New Kings and Kingdoms | B | 11.4, 11.5, 11.6 | to do |
+| 12 The Kakatiyas - Emergence of a Regional Kingdom | A | 12.1, 12.2, 12.3 | to do |
+| 12 The Kakatiyas - Emergence of a Regional Kingdom | B | 12.4, 12.5, 12.6 | to do |
+| 13 The Kings of Vijayanagara | A | 13.1, 13.2, 13.3, 13.4, 13.5 | to do |
+| 14 Mughal Empire | A | 14.1, 14.2, 14.3 | to do |
+| 14 Mughal Empire | B | 14.4, 14.5, 14.6 | to do |
+| 15 Establishment of the British Empire in India | A | 15.1, 15.2, 15.3, 15.4 | to do |
+| 15 Establishment of the British Empire in India | B | 15.5, 15.6, 15.7 | to do |
+| 16 Making of Laws in the State Assembly | A | 16.1, 16.2, 16.3, 16.4 | to do |
+| 17 Implementation of Laws in the District | A | 17.1, 17.2, 17.3, 17.4 | to do |
+| 18 Caste Discrimination and the Struggle for Equalities | A | 18.1, 18.2, 18.3, 18.4 | to do |
+| 19 Livelihood and Struggles of Urban Workers | A | 19.1, 19.2, 19.3 | to do |
+| 19 Livelihood and Struggles of Urban Workers | B | 19.4, 19.5, 19.6 | to do |
+| 20 Folk - Religion | A | 20.1, 20.2, 20.3, 20.4, 20.5 | to do |
+| 21 Devotional Paths to the Divine | A | 21.1, 21.2, 21.3, 21.4 | to do |
+| 21 Devotional Paths to the Divine | B | 21.5, 21.6, 21.7, 21.8 | to do |
+| 22 Rulers and Buildings | A | 22.1, 22.2, 22.3, 22.4 | to do |
+| 22 Rulers and Buildings | B | 22.5, 22.6, 22.7 | to do |
+
+### Class 8 Mathematics
+
+| Chapter | Block | Topics | Status |
+|---|---|---|---|
+| 1 Rational Numbers | A | 1.1, 1.2, 1.3, 1.4 | to do |
+| 1 Rational Numbers | B | 1.5, 1.6, 1.7, 1.8 | to do |
+| 1 Rational Numbers | C | 1.9, 1.10, 1.11, 1.12 | to do |
+| 2 Linear Equations in One Variable | A | 2.1, 2.2, 2.3, 2.4 | to do |
+| 2 Linear Equations in One Variable | B | 2.5, 2.6, 2.7 | to do |
+| 3 Construction of Quadrilaterals | A | 3.1, 3.2, 3.3, 3.4 | to do |
+| 3 Construction of Quadrilaterals | B | 3.5, 3.6, 3.7 | to do |
+| 4 Exponents and Powers | A | 4.1, 4.2, 4.3, 4.4 | to do |
+| 5 Comparing Quantities using Proportion | A | 5.1, 5.2, 5.3, 5.4 | to do |
+| 5 Comparing Quantities using Proportion | B | 5.5, 5.6, 5.7, 5.8 | to do |
+| 5 Comparing Quantities using Proportion | C | 5.9, 5.10, 5.11 | to do |
+| 6 Square Roots and Cube Roots | A | 6.1, 6.2, 6.3, 6.4 | to do |
+| 6 Square Roots and Cube Roots | B | 6.5, 6.6, 6.7, 6.8 | to do |
+| 6 Square Roots and Cube Roots | C | 6.9, 6.10, 6.11, 6.12 | to do |
+| 7 Frequency Distribution Tables and Graphs | A | 7.1, 7.2, 7.3, 7.4 | to do |
+| 7 Frequency Distribution Tables and Graphs | B | 7.5, 7.6, 7.7 | to do |
+| 7 Frequency Distribution Tables and Graphs | C | 7.8, 7.9, 7.10 | to do |
+| 7 Frequency Distribution Tables and Graphs | D | 7.11, 7.12, 7.13 | to do |
+| 8 Exploring Geometrical Figures | A | 8.1, 8.2, 8.3, 8.4 | to do |
+| 8 Exploring Geometrical Figures | B | 8.5, 8.6, 8.7, 8.8 | to do |
+| 9 Area of Plane Figures | A | 9.1, 9.2, 9.3, 9.4, 9.5 | to do |
+| 9 Area of Plane Figures | B | 9.6, 9.7, 9.8, 9.9 | to do |
+| 10 Direct and Inverse Proportions | A | 10.1, 10.2, 10.3 | to do |
+| 11 Algebraic Expressions | A | 11.1, 11.2, 11.3, 11.4, 11.5 | to do |
+| 11 Algebraic Expressions | B | 11.6, 11.7, 11.8, 11.9 | to do |
+| 12 Factorisation | A | 12.1, 12.2, 12.3, 12.4, 12.5 | to do |
+| 12 Factorisation | B | 12.6, 12.7, 12.8, 12.9, 12.10 | to do |
+| 13 Visualising 3-D in 2-D | A | 13.1, 13.2, 13.3, 13.4 | to do |
+| 13 Visualising 3-D in 2-D | B | 13.5, 13.6, 13.7 | to do |
+| 14 Surface Areas and Volume (Cube and Cuboid) | A | 14.1, 14.2, 14.3, 14.4, 14.5 | to do |
+| 15 Playing with Numbers | A | 15.1, 15.2, 15.3, 15.4, 15.5 | to do |
+| 15 Playing with Numbers | B | 15.6, 15.7, 15.8, 15.9 | to do |
+
+### Class 8 Physical Science
+
+| Chapter | Block | Topics | Status |
+|---|---|---|---|
+| 1 Force | A | 1.1, 1.2, 1.3, 1.4 | to do |
+| 1 Force | B | 1.5, 1.6, 1.7, 1.8 | to do |
+| 2 Friction | A | 2.1, 2.2, 2.3 | to do |
+| 2 Friction | B | 2.4, 2.5, 2.6 | to do |
+| 3 Synthetic fibres and plastics | A | 3.1, 3.2, 3.3, 3.4 | to do |
+| 3 Synthetic fibres and plastics | B | 3.5, 3.6, 3.7, 3.8 | to do |
+| 4 Metals and non-metals | A | 4.1, 4.2, 4.3 | to do |
+| 4 Metals and non-metals | B | 4.4, 4.5, 4.6 | to do |
+| 5 Sound | A | 5.1, 5.2, 5.3, 5.4, 5.5 | to do |
+| 5 Sound | B | 5.6, 5.7, 5.8, 5.9 | to do |
+| 6 Reflection of light at plane surfaces | A | 6.1, 6.2, 6.3, 6.4, 6.5 | to do |
+| 7 Coal and petroleum | A | 7.1, 7.2, 7.3, 7.4 | to do |
+| 7 Coal and petroleum | B | 7.5, 7.6, 7.7 | to do |
+| 8 Combustion, fuels and flame | A | 8.1, 8.2, 8.3 | to do |
+| 8 Combustion, fuels and flame | B | 8.4, 8.5, 8.6 | to do |
+| 9 Electric conductivity of liquids | A | 9.1, 9.2, 9.3, 9.4 | to do |
+| 9 Electric conductivity of liquids | B | 9.5, 9.6, 9.7 | to do |
+| 10 Some natural phenomena | A | 10.1, 10.2, 10.3, 10.4, 10.5 | to do |
+| 10 Some natural phenomena | B | 10.6, 10.7, 10.8, 10.9 | to do |
+| 11 Stars and solar system | A | 11.1, 11.2, 11.3, 11.4, 11.5 | to do |
+| 11 Stars and solar system | B | 11.6, 11.7, 11.8, 11.9, 11.10 | to do |
+| 12 Graphs of motion | A | 12.1, 12.2, 12.3, 12.4, 12.5 | to do |
+
+### Class 8 Biological Science
+
+| Chapter | Block | Topics | Status |
+|---|---|---|---|
+| 1 What is Science? | A | 1.1, 1.2, 1.3, 1.4 | to do |
+| 1 What is Science? | B | 1.5, 1.6, 1.7, 1.8 | to do |
+| 2 Cell - The Basic Unit of Life | A | 2.1, 2.2, 2.3, 2.4 | to do |
+| 2 Cell - The Basic Unit of Life | B | 2.5, 2.6, 2.7 | to do |
+| 3 The World of Microorganisms Part 1 & 2 | A | 3.1, 3.2, 3.3, 3.4, 3.5 | to do |
+| 3 The World of Microorganisms Part 1 & 2 | B | 3.6, 3.7, 3.8, 3.9, 3.10 | to do |
+| 4 Reproduction in Animals | A | 4.1, 4.2, 4.3, 4.4 | to do |
+| 4 Reproduction in Animals | B | 4.5, 4.6, 4.7, 4.8 | to do |
+| 5 The Age of Adolescence | A | 5.1, 5.2, 5.3, 5.4 | to do |
+| 5 The Age of Adolescence | B | 5.5, 5.6, 5.7, 5.8 | to do |
+| 5 The Age of Adolescence | C | 5.9, 5.10, 5.11 | to do |
+| 6 Biodiversity - Conservation | A | 6.1, 6.2, 6.3, 6.4, 6.5 | to do |
+| 6 Biodiversity - Conservation | B | 6.6, 6.7, 6.8, 6.9 | to do |
+| 7 Different Ecosystems | A | 7.1, 7.2, 7.3, 7.4 | to do |
+| 7 Different Ecosystems | B | 7.5, 7.6, 7.7, 7.8 | to do |
+| 8 Production of Food from Plants | A | 8.1, 8.2, 8.3, 8.4, 8.5 | to do |
+| 8 Production of Food from Plants | B | 8.6, 8.7, 8.8, 8.9 | to do |
+| 9 Production of Food from Animals | A | 9.1, 9.2, 9.3, 9.4 | to do |
+| 9 Production of Food from Animals | B | 9.5, 9.6, 9.7 | to do |
+| 10 Not for Breathing Not for Drinking | A | 10.1, 10.2, 10.3, 10.4, 10.5 | to do |
+| 10 Not for Breathing Not for Drinking | B | 10.6, 10.7, 10.8, 10.9 | to do |
+| 11 Why do we fall ill? | A | 11.1, 11.2, 11.3, 11.4, 11.5 | to do |
+| 11 Why do we fall ill? | B | 11.6, 11.7, 11.8, 11.9, 11.10 | to do |
+
+### Class 8 Social Studies
+
+| Chapter | Block | Topics | Status |
+|---|---|---|---|
+| 1 Reading and Analysis of Maps | A | 1.1, 1.2, 1.3, 1.4, 1.5 | to do |
+| 1 Reading and Analysis of Maps | B | 1.6, 1.7, 1.8, 1.9 | to do |
+| 2 Energy from the Sun | A | 2.1, 2.2, 2.3, 2.4 | to do |
+| 2 Energy from the Sun | B | 2.5, 2.6, 2.7, 2.8 | to do |
+| 2 Energy from the Sun | C | 2.9, 2.10, 2.11 | to do |
+| 3 Earth Movements and Seasons | A | 3.1, 3.2, 3.3, 3.4, 3.5 | to do |
+| 4 The Polar Regions | A | 4.1, 4.2, 4.3, 4.4 | to do |
+| 4 The Polar Regions | B | 4.5, 4.6, 4.7 | to do |
+| 5 Forests: Using and Protecting | A | 5.1, 5.2, 5.3, 5.4 | to do |
+| 5 Forests: Using and Protecting | B | 5.5, 5.6, 5.7, 5.8 | to do |
+| 6 Minerals and Mining | A | 6.1, 6.2, 6.3, 6.4, 6.5 | to do |
+| 6 Minerals and Mining | B | 6.6, 6.7, 6.8, 6.9 | to do |
+| 7 Money and Banking | A | 7.1, 7.2, 7.3, 7.4 | to do |
+| 7 Money and Banking | B | 7.5, 7.6, 7.7, 7.8 | to do |
+| 7 Money and Banking | C | 7.9, 7.10, 7.11 | to do |
+| 8 Impact of Technology on Livelihoods | A | 8.1, 8.2, 8.3, 8.4 | to do |
+| 8 Impact of Technology on Livelihoods | B | 8.5, 8.6, 8.7 | to do |
+| 9 Public Health and the Government | A | 9.1, 9.2, 9.3, 9.4 | to do |
+| 9 Public Health and the Government | B | 9.5, 9.6, 9.7 | to do |
+| 10 Landlords and Tenants under the British and the Nizam | A | 10.1, 10.2, 10.3, 10.4 | to do |
+| 10 Landlords and Tenants under the British and the Nizam | B | 10.5, 10.6, 10.7, 10.8 | to do |
+| 11 National Movement - The Early Phase 1885-1919 / National Movement - The Last Phase 1919-1947 | A | 11.1, 11.2, 11.3, 11.4 | to do |
+| 11 National Movement - The Early Phase 1885-1919 / National Movement - The Last Phase 1919-1947 | B | 11.5, 11.6, 11.7 | to do |
+| 11 National Movement - The Early Phase 1885-1919 / National Movement - The Last Phase 1919-1947 | C | 11.8, 11.9, 11.10 | to do |
+| 11 National Movement - The Early Phase 1885-1919 / National Movement - The Last Phase 1919-1947 | D | 11.11, 11.12, 11.13 | to do |
+| 12 Freedom Movement in Hyderabad State | A | 12.1, 12.2, 12.3, 12.4, 12.5 | to do |
+| 12 Freedom Movement in Hyderabad State | B | 12.6, 12.7, 12.8, 12.9, 12.10 | to do |
+| 13 The Indian Constitution | A | 13.1, 13.2, 13.3 | to do |
+| 13 The Indian Constitution | B | 13.4, 13.5, 13.6 | to do |
+| 14 Parliament and Central Government | A | 14.1, 14.2, 14.3, 14.4 | to do |
+| 14 Parliament and Central Government | B | 14.5, 14.6, 14.7 | to do |
+| 15 Law and Justice - A Case Study | A | 15.1, 15.2, 15.3, 15.4 | to do |
+| 15 Law and Justice - A Case Study | B | 15.5, 15.6, 15.7, 15.8 | to do |
+| 16 Abolition of Zamindari System | A | 16.1, 16.2, 16.3, 16.4, 16.5 | to do |
+| 17 Understanding Poverty | A | 17.1, 17.2, 17.3, 17.4 | to do |
+| 17 Understanding Poverty | B | 17.5, 17.6, 17.7 | to do |
+| 18 Rights Approach to Development | A | 18.1, 18.2, 18.3 | to do |
+| 18 Rights Approach to Development | B | 18.4, 18.5, 18.6 | to do |
+| 19 Social and Religious Reform Movements | A | 19.1, 19.2, 19.3, 19.4 | to do |
+| 19 Social and Religious Reform Movements | B | 19.5, 19.6, 19.7, 19.8 | to do |
+| 19 Social and Religious Reform Movements | C | 19.9, 19.10, 19.11 | to do |
+| 20 Understanding Secularism | A | 20.1, 20.2, 20.3 | to do |
+| 21 Performing Arts and Artistes in Modern Times | A | 21.1, 21.2, 21.3, 21.4 | to do |
+| 21 Performing Arts and Artistes in Modern Times | B | 21.5, 21.6, 21.7 | to do |
+| 22 Film and Print Media | A | 22.1, 22.2, 22.3, 22.4 | to do |
+| 22 Film and Print Media | B | 22.5, 22.6, 22.7 | to do |
+| 23 Sports: Nationalism and Commerce | A | 23.1, 23.2, 23.3 | to do |
+| 23 Sports: Nationalism and Commerce | B | 23.4, 23.5, 23.6 | to do |
+| 24 Disaster Management | A | 24.1, 24.2, 24.3 | to do |
+| 24 Disaster Management | B | 24.4, 24.5, 24.6 | to do |
+
+### Class 9 Mathematics
+
+| Chapter | Block | Topics | Status |
+|---|---|---|---|
+| 1 Real Numbers | A | 1.1, 1.2, 1.3, 1.4, 1.5 | to do |
+| 1 Real Numbers | B | 1.6, 1.7, 1.8, 1.9 | to do |
+| 2 Polynomials and Factorisation | A | 2.1a, 2.1b, 2.1c, 2.2a | to do |
+| 2 Polynomials and Factorisation | B | 2.2b, 2.2c, 2.3a, 2.3b | to do |
+| 2 Polynomials and Factorisation | C | 2.3c, 2.4a, 2.4b, 2.5a | to do |
+| 2 Polynomials and Factorisation | D | 2.5b, 2.5c, 2.5d, 2.5e | to do |
+| 2 Polynomials and Factorisation | E | 2.6a, 2.6b, 2.6c, 2.6d | to do |
+| 3 The Elements of Geometry | A | 3.1, 3.2, 3.3 | to do |
+| 3 The Elements of Geometry | B | 3.4, 3.5, 3.6 | to do |
+| 4 Lines and Angles | A | 4.1, 4.2, 4.10, 4.3, 4.4 | to do |
+| 4 Lines and Angles | B | 4.5, 4.6, 4.7, 4.8, 4.9 | to do |
+| 5 Co-Ordinate Geometry | A | 5.1, 5.2, 5.3 | to do |
+| 5 Co-Ordinate Geometry | B | 5.4, 5.5, 5.6 | to do |
+| 6 Linear Equations in Two variables | A | 6.1, 6.2, 6.3, 6.4 | to do |
+| 6 Linear Equations in Two variables | B | 6.5, 6.6, 6.7 | to do |
+| 7 Triangles | A | 7.1, 7.2, 7.3, 7.4 | to do |
+| 7 Triangles | B | 7.5, 7.6, 7.7, 7.8 | to do |
+| 8 Quadrilaterals | A | 8.1, 8.2, 8.3, 8.4 | to do |
+| 8 Quadrilaterals | B | 8.5, 8.6, 8.7, 8.8 | to do |
+| 9 Statistics | A | 9.1, 9.2, 9.3, 9.4 | to do |
+| 9 Statistics | B | 9.5, 9.6, 9.7, 9.8 | to do |
+| 10 Surface areas and Volumes | A | 10.1, 10.2, 10.3, 10.4 | to do |
+| 10 Surface areas and Volumes | B | 10.5, 10.6, 10.7, 10.8 | to do |
+| 11 Areas | A | 11.1, 11.2, 11.3 | to do |
+| 11 Areas | B | 11.4, 11.5, 11.6 | to do |
+| 12 Circles | A | 12.1, 12.2, 12.3, 12.4 | to do |
+| 12 Circles | B | 12.5, 12.6, 12.7, 12.8 | to do |
+| 13 Geometrical Constructions | A | 13.1, 13.2, 13.3 | to do |
+| 13 Geometrical Constructions | B | 13.4, 13.5, 13.6 | to do |
+| 14 Probability | A | 14.1, 14.2, 14.3, 14.4 | to do |
+| 14 Probability | B | 14.5, 14.6, 14.7 | to do |
+| 15 Proofs in Mathematics | A | 15.1, 15.2, 15.3 | to do |
+| 15 Proofs in Mathematics | B | 15.4, 15.5, 15.6 | to do |
+
+### Class 9 Physical Science
+
+| Chapter | Block | Topics | Status |
+|---|---|---|---|
+| 1 Matter around us | A | 1.1, 1.2, 1.10, 1.3, 1.4 | to do |
+| 1 Matter around us | B | 1.6, 1.5, 1.7, 1.8, 1.9 | to do |
+| 2 Motion | A | 2.1, 2.2, 2.3, 2.4, 2.5 | to do |
+| 2 Motion | B | 2.6, 2.7, 2.8, 2.10, 2.9 | to do |
+| 3 Laws of motion | A | 3.1, 3.2, 3.3, 3.4, 3.5 | to do |
+| 3 Laws of motion | B | 3.6, 3.7, 3.8, 3.9, 3.10 | to do |
+| 4 Refraction of light at plane surfaces | A | 4.1, 4.2, 4.3, 4.4 | to do |
+| 4 Refraction of light at plane surfaces | B | 4.5, 4.6, 4.7 | to do |
+| 5 Gravitation | A | 5.1, 5.2, 5.3, 5.4 | to do |
+| 5 Gravitation | B | 5.5, 5.6, 5.7 | to do |
+| 6 Is matter pure? | A | 6.1, 6.2, 6.3, 6.4, 6.5 | to do |
+| 6 Is matter pure? | B | 6.6, 6.7, 6.8, 6.9 | to do |
+| 7 Atoms and molecules and chemical reactions | A | 7.1, 7.2, 7.3, 7.4, 7.6 | to do |
+| 7 Atoms and molecules and chemical reactions | B | 7.7, 7.5, 7.8, 7.9, 7.10 | to do |
+| 7 Atoms and molecules and chemical reactions | C | 7.11, 7.12, 7.13, 7.14 | to do |
+| 8 Floating bodies | A | 8.1, 8.2, 8.9, 8.3, 8.10 | to do |
+| 8 Floating bodies | B | 8.5, 8.4, 8.6, 8.7, 8.8 | to do |
+| 9 What is inside the atom | A | 9.1, 9.2, 9.3, 9.9, 9.4 | to do |
+| 9 What is inside the atom | B | 9.5, 9.6, 9.7, 9.8 | to do |
+| 10 Work and energy | A | 10.1, 10.2, 10.3, 10.4, 10.5 | to do |
+| 10 Work and energy | B | 10.6, 10.7, 10.8, 10.9, 10.10 | to do |
+| 11 Heat | A | 11.1, 11.2, 11.3, 11.4 | to do |
+| 11 Heat | B | 11.11, 11.5, 11.6, 11.7 | to do |
+| 11 Heat | C | 11.8, 11.9, 11.10 | to do |
+| 12 Sound | A | 12.1, 12.2, 12.3, 12.4, 12.5 | to do |
+| 12 Sound | B | 12.6, 12.7, 12.8, 12.9, 12.10 | to do |
+
+### Class 9 Biological Science
+
+| Chapter | Block | Topics | Status |
+|---|---|---|---|
+| 1 Cell - Structure and Functions | A | 1.10, 1.2, 1.3, 1.4 | drafted (48) |
+| 1 Cell - Structure and Functions | B | 1.9, 1.5, 1.6, 1.7 | to do |
+| 1 Cell - Structure and Functions | C | 1.11, 1.8, 1.12, 1.1 | to do |
+| 2 Plant Tissues | A | 2.7, 2.1, 2.2, 2.3 | to do |
+| 2 Plant Tissues | B | 2.4, 2.5, 2.6 | to do |
+| 3 Animal Tissues | A | 3.1, 3.2, 3.3, 3.4 | to do |
+| 3 Animal Tissues | B | 3.7, 3.5, 3.6 | to do |
+| 4 Transportation of materials through Plasma Membrane | A | 4.1, 4.9, 4.3, 4.11 | to do |
+| 4 Transportation of materials through Plasma Membrane | B | 4.10, 4.4, 4.8, 4.7 | to do |
+| 4 Transportation of materials through Plasma Membrane | C | 4.2, 4.12, 4.5, 4.6 | to do |
+| 5 Diversity in Living Organisms - Classification | A | 5.11, 5.12, 5.1, 5.13, 5.2 | to do |
+| 5 Diversity in Living Organisms - Classification | B | 5.3, 5.14, 5.4, 5.5, 5.6 | to do |
+| 5 Diversity in Living Organisms - Classification | C | 5.7, 5.8, 5.9, 5.10 | to do |
+| 6 Sense Organs | A | 6.1, 6.2, 6.3, 6.4 | to do |
+| 6 Sense Organs | B | 6.5, 6.6, 6.7 | to do |
+| 7 Animal Behaviour | A | 7.1, 7.2, 7.3, 7.4 | to do |
+| 7 Animal Behaviour | B | 7.5, 7.6, 7.8, 7.7 | to do |
+| 8 Challenges in Improving Agricultural Production | A | 8.1, 8.9, 8.2, 8.3 | to do |
+| 8 Challenges in Improving Agricultural Production | B | 8.5, 8.4, 8.10, 8.6 | to do |
+| 8 Challenges in Improving Agricultural Production | C | 8.11, 8.7, 8.8 | to do |
+| 9 Adaptations in Different Ecosystems | A | 9.1, 9.2, 9.3, 9.4, 9.7 | to do |
+| 9 Adaptations in Different Ecosystems | B | 9.6, 9.5, 9.8, 9.9 | to do |
+| 10 Soil Pollution | A | 10.1, 10.2, 10.9, 10.4 | to do |
+| 10 Soil Pollution | B | 10.3, 10.5, 10.10, 10.6 | to do |
+| 10 Soil Pollution | C | 10.7, 10.8, 10.11 | to do |
+| 11 Biogeochemical cycles | A | 11.1, 11.2, 11.3, 11.4 | to do |
+| 11 Biogeochemical cycles | B | 11.6, 11.5, 11.7 | to do |
+
+### Class 9 Social Studies
+
+| Chapter | Block | Topics | Status |
+|---|---|---|---|
+| 1 Our Earth | A | 1.1, 1.6, 1.2 | to do |
+| 1 Our Earth | B | 1.3, 1.4, 1.5 | to do |
+| 2 The Natural Realms of the Earth - Lithosphere | A | 2.1, 2.2, 2.3, 2.4 | to do |
+| 2 The Natural Realms of the Earth - Lithosphere | B | 2.5, 2.6, 2.7 | to do |
+| 3 Hydrosphere | A | 3.1, 3.2, 3.3, 3.4 | to do |
+| 3 Hydrosphere | B | 3.5, 3.6, 3.7 | to do |
+| 4 Atmosphere | A | 4.1, 4.2, 4.4, 4.5 | to do |
+| 4 Atmosphere | B | 4.7, 4.6, 4.3 | to do |
+| 5 Biosphere | A | 5.1, 5.2, 5.6 | to do |
+| 5 Biosphere | B | 5.3, 5.4, 5.5 | to do |
+| 6 Agriculture in India | A | 6.1, 6.2, 6.3, 6.7 | to do |
+| 6 Agriculture in India | B | 6.8, 6.4, 6.5, 6.9 | to do |
+| 6 Agriculture in India | C | 6.10, 6.11, 6.6 | to do |
+| 7 Industries in India | A | 7.1, 7.2, 7.3, 7.4, 7.7 | to do |
+| 7 Industries in India | B | 7.8, 7.9, 7.5, 7.6 | to do |
+| 8 Service Activities in India | A | 8.1, 8.2, 8.3, 8.4 | to do |
+| 8 Service Activities in India | B | 8.5, 8.6, 8.7, 8.8 | to do |
+| 9 Credit in the Financial System | A | 9.1, 9.2, 9.6, 9.4 | to do |
+| 9 Credit in the Financial System | B | 9.7, 9.3, 9.5 | to do |
+| 10 Prices and Cost of Living | A | 10.6, 10.1, 10.2, 10.7 | to do |
+| 10 Prices and Cost of Living | B | 10.3, 10.4, 10.5 | to do |
+| 11 The Government Budget and Taxation | A | 11.1, 11.2, 11.3 | to do |
+| 11 The Government Budget and Taxation | B | 11.4, 11.5, 11.6 | to do |
+| 12 Democratic and Nationalist Revolutions: 17th, 18th & 19th Centuries | A | 12.6, 12.1, 12.2 | to do |
+| 12 Democratic and Nationalist Revolutions: 17th, 18th & 19th Centuries | B | 12.3, 12.4, 12.5 | to do |
+| 13 Industrialisation and Social Change | A | 13.1, 13.2, 13.3, 13.7 | to do |
+| 13 Industrialisation and Social Change | B | 13.4, 13.5, 13.8, 13.6 | to do |
+| 14 Social Protest Movements | A | 14.1, 14.2, 14.3, 14.4, 14.5 | to do |
+| 15 Colonialism in Latin America, Asia and Africa | A | 15.1, 15.2, 15.3, 15.4, 15.5 | to do |
+| 16 Impact of Colonialism in India | A | 16.6, 16.1, 16.2, 16.4 | to do |
+| 16 Impact of Colonialism in India | B | 16.5, 16.7, 16.3 | to do |
+| 17 Expansion of Democracy | A | 17.2, 17.3, 17.6 | to do |
+| 17 Expansion of Democracy | B | 17.1, 17.4, 17.5 | to do |
+| 18 Democracy: An Evolving Idea | A | 18.1, 18.2, 18.3, 18.4 | to do |
+| 18 Democracy: An Evolving Idea | B | 18.5, 18.7, 18.8, 18.6 | to do |
+| 19 Human Rights and Fundamental Rights | A | 19.1, 19.2, 19.3 | to do |
+| 19 Human Rights and Fundamental Rights | B | 19.4, 19.6, 19.5 | to do |
+| 20 Women Protection Acts | A | 20.7, 20.1, 20.2, 20.3 | to do |
+| 20 Women Protection Acts | B | 20.8, 20.4, 20.5, 20.6 | to do |
+| 21 Disaster Management | A | 21.1, 21.2, 21.6, 21.7, 21.8 | to do |
+| 21 Disaster Management | B | 21.9, 21.10, 21.3, 21.4, 21.5 | to do |
+| 22 Traffic Education | A | 22.1, 22.6, 22.5, 22.7 | to do |
+| 22 Traffic Education | B | 22.2, 22.3, 22.4 | to do |
+
+### Class 10 Mathematics
+
+| Chapter | Block | Topics | Status |
+|---|---|---|---|
+| 14 Statistics | A | 14.1, 14.2, 14.3, 14.4 | to do |
+| 14 Statistics | B | 14.5, 14.6, 14.7 | to do |
+| 14 Statistics | C | 14.8, 14.9, 14.10 | to do |
+| 14 Statistics | D | 14.11, 14.12, 14.13 | to do |
+
+### Class 10 Physical Science
+
+| Chapter | Block | Topics | Status |
+|---|---|---|---|
+| 12 Carbon and its Compounds | A | 12.5, 12.6, 12.7, 12.8 | to do |
+| 12 Carbon and its Compounds | B | 12.9, 12.10, 12.11, 12.12 | to do |
+| 12 Carbon and its Compounds | C | 12.13, 12.14, 12.15, 12.16 | to do |
+| 12 Carbon and its Compounds | D | 12.17, 12.18, 12.19, 12.20 | to do |
+
+### Class 10 Social Studies
+
+| Chapter | Block | Topics | Status |
+|---|---|---|---|
+| 1 India: Relief Features | A | 1.1, 1.2, 1.3, 1.4, 1.5 | to do |
+| 1 India: Relief Features | B | 1.6, 1.7, 1.8, 1.9 | to do |
+| 2 Ideas of Development | A | 2.1, 2.2, 2.3 | to do |
+| 2 Ideas of Development | B | 2.4, 2.5, 2.6 | to do |
+| 3 Production and Employment | A | 3.1, 3.2, 3.3, 3.4 | to do |
+| 3 Production and Employment | B | 3.5, 3.6, 3.7 | to do |
+| 4 Climate of India | A | 4.1, 4.2, 4.3, 4.4 | to do |
+| 4 Climate of India | B | 4.5, 4.6, 4.7 | to do |
+| 5 Indian Rivers and Water Resources | A | 5.1, 5.2, 5.3 | to do |
+| 5 Indian Rivers and Water Resources | B | 5.4, 5.5, 5.6 | to do |
+| 6 The Population | A | 6.1, 6.2, 6.3, 6.4 | to do |
+| 6 The Population | B | 6.5, 6.6, 6.7 | to do |
+| 7 Settlements - Migrations | A | 7.1, 7.2, 7.3, 7.4 | to do |
+| 7 Settlements - Migrations | B | 7.5, 7.6, 7.7, 7.8 | to do |
+| 7 Settlements - Migrations | C | 7.9, 7.10, 7.11 | to do |
+| 8 Rampur : A Village Economy | A | 8.1, 8.2, 8.3, 8.4 | to do |
+| 8 Rampur : A Village Economy | B | 8.5, 8.6, 8.7, 8.8 | to do |
+| 9 Globalisation | A | 9.1, 9.2, 9.3, 9.4, 9.5 | to do |
+| 9 Globalisation | B | 9.6, 9.7, 9.8, 9.9, 9.10 | to do |
+| 10 Food Security | A | 10.1, 10.2, 10.3 | to do |
+| 10 Food Security | B | 10.4, 10.5, 10.6 | to do |
+| 11 Sustainable Development with Equity | A | 11.1, 11.2, 11.3, 11.4 | to do |
+| 11 Sustainable Development with Equity | B | 11.5, 11.6, 11.7 | to do |
+| 12 World Between the World Wars | A | 12.1, 12.2, 12.3, 12.4 | to do |
+| 12 World Between the World Wars | B | 12.5, 12.6, 12.7, 12.8 | to do |
+| 12 World Between the World Wars | C | 12.9, 12.10, 12.11, 12.12 | to do |
+| 13 National Liberation Movements in the Colonies | A | 13.1, 13.2, 13.3, 13.4 | to do |
+| 13 National Liberation Movements in the Colonies | B | 13.5, 13.6, 13.7, 13.8 | to do |
+| 14 National Movement in India–Partition & Independence : 1939-1947 | A | 14.1, 14.2, 14.3, 14.4 | to do |
+| 14 National Movement in India–Partition & Independence : 1939-1947 | B | 14.5, 14.6, 14.7 | to do |
+| 15 The Making of Independent India's Constitution | A | 15.1, 15.2, 15.3, 15.4 | to do |
+| 15 The Making of Independent India's Constitution | B | 15.5, 15.6, 15.7 | to do |
+| 16 Election Process in India | A | 16.1, 16.2, 16.3, 16.4, 16.5 | to do |
+| 17 Independent India (The First 30 years - 1947-77) | A | 17.1, 17.2, 17.3, 17.4 | to do |
+| 17 Independent India (The First 30 years - 1947-77) | B | 17.5, 17.6, 17.7, 17.8 | to do |
+| 17 Independent India (The First 30 years - 1947-77) | C | 17.9, 17.10, 17.11 | to do |
+| 18 Emerging Political Trends 1977 to 2000 | A | 18.1, 18.2, 18.3, 18.4, 18.5 | to do |
+| 18 Emerging Political Trends 1977 to 2000 | B | 18.6, 18.7, 18.8, 18.9, 18.10 | to do |
+| 19 Post - War World and India | A | 19.1, 19.2, 19.3, 19.4 | to do |
+| 19 Post - War World and India | B | 19.5, 19.6, 19.7, 19.8 | to do |
+| 19 Post - War World and India | C | 19.9, 19.10, 19.11, 19.12 | to do |
+| 20 Social Movements in Our Times | A | 20.1, 20.2, 20.3, 20.4, 20.5 | to do |
+| 20 Social Movements in Our Times | B | 20.6, 20.7, 20.8, 20.9, 20.10 | to do |
+| 21 The Movement for the Formation of Telangana State | A | 21.1, 21.2, 21.3, 21.4, 21.5 | to do |
+| 21 The Movement for the Formation of Telangana State | B | 21.6, 21.7, 21.8, 21.9 | to do |
 
 ## Class 10 Mathematics (textbook: https://scert.telangana.gov.in/pdf/publication/ebooks/10%20mathematics%20em%202024-25.pdf)
 
@@ -218,6 +788,7 @@ and Social Studies wait for the textbooks from the school.
 | 10 Natural resources | rest | the four R's (from p. 227), key words, what we have learnt, improve your learning | blocked: the reading tool returns only the first 500,000 characters of the textbook file, and those stop on p. 227 in the middle of the four R's; the rest of the chapter and all its exercises cannot be read, and no other copy of the Class 10 book was found on the SCERT site. A person must supply those pages (as a PDF or text file in the repo) or say which other copy to use |
 
 ## Run log (newest first; one line per run: date, block, questions, anything a person must look at)
+- 2026-12-27: Class 9 Biological Science Ch 1 Block A (the typical cell, cell membrane, cell wall, nucleus), 48 questions, 19 named mistakes, from the 2025-26 textbook pp. 1-4. Blind solve by a separate agent agreed 48 of 48; one question with a second defensible option and one unclear question were rewritten. Tag check 138 of 144; 3 of the 6 differences fixed by rewriting the option and 3 by sharpening the mistake (the rewritten options were not sent round again). Mistake map started: 11 links to Class 10 and 8 waiting. For a teacher: the book says the cell membrane defines the shape and size of an animal cell and that the wall gives a definite shape to a plant cell; both are used as printed.
 - 2026-12-13: Biological Science Ch 10 Block C (natural resources around us: renewable water and forest, non-renewable fossil fuels slow to form and used quickly, conservation, the harm of wasting resources, population and the farmer, timber company and mall on forest land, sustainable development; Forest: every continent but Antarctica, 36 million acres lost a year, erosion, greenhouse gases and 15 percent of emissions, sustainable forestry, Amrita Devi and the Bishnoi in Rajasthan with 29 rules, paper recycled in China and Mexico, bamboo, the Chenchu and Gondu; Soil and biodiversity: the same crop and ploughing up and down hills, contour strip cropping with corn, wheat and clover, selective harvesting, extinction 1000 times the natural rate, 200 to 100,000 species a year, 1200 beetle species on 19 trees in Panama, 50,000 to 70,000 medicinal plants, lawns, parks; fossil fuels and their alternatives, Fig-8 with coal 42 percent, Jatropha at Kakinada, aluminium and iron ores, mountaintop removal mining, one-third of US iron from recycled cars, three-quarters of people in countries using more than they replenish), 48 questions, 26 named mistakes, pp. 221-227 read twice; blind solve 48 of 48; tag check 140 of 144, all 4 worked out (3 replaced, 1 retagged); a fresh check of the 3 changed questions agreed 3 of 3 and 9 of 9. Chapter 10 is now drafted as far as the online text goes (120 questions); the end of the chapter stays blocked. For a teacher: Fig-8's percentages come from a chart (see the Block C review notes in `briefs/class10_biological_science_ch10.md`).
 - 2026-12-13: Biological Science Ch 10 Block B (Water for all: about 97 percent salt water, 2.5 to 2.75 percent fresh, most of it frozen, groundwater and soil moisture 0.7 to 0.8, surface water under 0.01 percent, renewable but limited, the watershed box, the 2004 survey with irrigation 2268 of 2300 TMC, Fig-6 with groundwater 43 percent, the UNDP 1700 cubic metres per person a year, the FAO 1.8 billion by 2025, the Australia cuts; Kothapally: the village before, ICRISAT, one earthen and 13 masonry dams of 300 to 2000 cubic metres, 60 mini-percolation pits, 38 hectares of bunding, 28 dry open wells recharged under users' groups, the Sri Rama Sagar Project held back upstream; broad bed furrows, contour planting, Gliricidia (Madri), 250 kg more pigeon pea and 50 kg more maize per hectare, drip saving 70 percent on 2 percent of the world's farmland, trenches 10 m apart with 0.3 m bunds), 36 questions, 19 named mistakes, pp. 217-222 read twice; blind solve 36 of 36; tag check 104 of 108, all 4 worked out (2 replaced, 2 kept with descriptions widened, 1 retagged then restored), and 1 option reworded from the solver's notes; a fresh check of the 5 changed questions agreed 5 of 5 and 14 of 15 (the one difference fits two mistakes and is kept). For a teacher: Fig-6's percentages come from a chart (see the Block B review notes in `briefs/class10_biological_science_ch10.md`).
 - 2026-12-13: Biological Science Ch 10 topic list (11 topics, 3 blocks to write + 1 blocked, section numbers ours: the book prints none) and Block A (Case I: Wanaparthy and Vaddicherla in Jangaon District, the census of wells and the sample of 25 well-owning households, alike in occupation, cropping pattern and services with small farmers the majority, Wanaparthy's tank turned into a percolation tank, Table 1, open wells turned into bore wells, 85 and 45 percent of wells dried; small farmers paying more per well, costs per acre highest in Vaddicherla, the over-exploitation box with a 3 metre fall in 1998-2002, Table 4; the percolation tank box and the Centre for World Solidarity project: water sharing, drip and sprinklers, soak pits, dykes to bedrock), 36 questions, 18 named mistakes, pp. 212-217 read three times; blind solve 36 of 36; tag check 102 of 108, all 6 worked out (4 retagged as the agent read them, 2 replaced), and 3 more options or questions changed from the solver's notes; a fresh check of the 5 changed questions agreed 5 of 5 and 15 of 15. For a teacher: Table 1's columns and Table 4's rows were matched from the order of the numbers online (see the review notes in `briefs/class10_biological_science_ch10.md`). The end of the chapter (from the four R's on p. 227, with all its exercises) is marked blocked: the online text stops there.

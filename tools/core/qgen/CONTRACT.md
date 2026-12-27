@@ -1,4 +1,4 @@
-# Question bank contract (v2, 2026-12-09)
+# Question bank contract (v3, 2026-12-27)
 
 One source of truth for writing, checking and loading questions. Rebuilt from the June 2026 build
 logs and the live `ae_curriculum` tables, because the June factory files were never committed.
@@ -44,6 +44,10 @@ Every run starts by reading this file. If a rule here and a chat disagree, this 
     is merged. `validate_batch.py` checks only that each wrong option has a tag, not that it is the right one.
     Neither check replaces rule 11.
 
+16. **Mistake map** (added 27 Dec 2026). A block of Classes 6 to 10 is finished only when its lines in `mistake_map/links/`
+    are written and `python3 mistake_map/check_map.py` prints PASS: which earlier mistakes lead to this block's mistakes,
+    and which later ones they lead to. Every link stays unverified until real exam results show it.
+
 ## Batch file shape (`batches/*.json`)
 
 ```
@@ -56,7 +60,14 @@ Every run starts by reading this file. If a rule here and a chat disagree, this 
 
 `opts` has exactly four entries in display order (A to D). `null` marks the correct one.
 
-## Who writes what (added 2026-12-09)
+## Who writes what (changed 2026-12-27)
+
+- **Classes 6 to 9, Class 10 Social Studies, and Class 10 chapters added from the 2025-26 books are written by Claude
+  (Opus 5.6)**, by decision of the owner on 27 Dec 2026, in the order Class 6, 7, 8, 9, 10. They follow `RUNBOOK.md`,
+  "Classes 6 to 10 from the 2025-26 books". Topic codes and names are the ones in the database (`1.10`, `4.3`, `2.4a`).
+  The Gemini generator below is no longer used for them.
+
+## Who writes what (2026-12-09, for the first Class 10 blocks)
 
 - **Class 10 is written by Claude by hand** (decided 9 Dec 2026, after the generator was built). The generator is for
   Classes 6 to 9. `RUNBOOK.md` is the procedure for a Class 10 run and `PROGRESS.md` is the list of what is left.
