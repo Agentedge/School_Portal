@@ -20,7 +20,8 @@ function makeDb(state){
     from:(t)=>{ const q={ select:()=>q, is:()=>q, eq:()=>q, limit:()=>ok(state.tables[t]||[]), maybeSingle:()=>ok((state.tables[t]||[])[0]||null) }; return q; },
     storage:{ from:()=>({ upload:(path)=>{ calls.push(['upload',path]); return Promise.resolve({error:null}); },
                           list:()=>ok([]), download:()=>ok(new Blob(['x'])) }) },
-    functions:{ invoke:(n,o)=>{ calls.push(['invoke',n,o.body]); return Promise.resolve({data:(state.invoke ? state.invoke(n,o.body) : {}),error:null}); } } };
+    functions:{ invoke:(n,o)=>{ calls.push(['invoke',n,o.body]); const bad=state.invokeErr ? state.invokeErr(n,o.body) : '';
+      return Promise.resolve(bad ? {data:null,error:{message:bad}} : {data:(state.invoke ? state.invoke(n,o.body) : {}),error:null}); } } };
   return db;
 }
 async function mount(db, props){
@@ -163,5 +164,69 @@ const sess=(o)=>Object.assign({id:'s1',class:'9',section:'A',subject_name:'Socia
   await click(v.el,'Confirm this period');
   assert.deepEqual(db.calls.find(c=>c[0]==='sakha_confirm_coverage')[1],{p_session_id:'s1',p_verdicts:[{id:'c1',covered:true}],p_added:['t2']});
   console.log('7 ok  planned versus covered in review');
+
+  // 8. After-school batch switched on, Android app: a finished recording is NOT sent on its own. It waits, and the worker is woken.
+  const held8=[{name:'chunk-0001.aac',bytes:3}];
+  dom.window.Capacitor={ isNativePlatform:()=>true, Plugins:{ SakhaRecorder:{
+    ensurePermission:async()=>({granted:true}), start:async()=>{}, getState:async()=>({recording:false}),
+    listChunks:async()=>({chunks:held8.slice()}), readChunk:async()=>({data:btoa('abc')}), deleteChunk:async(a)=>{ const i=held8.findIndex(h=>h.name===a.name); if(i>=0) held8.splice(i,1); },
+    stop:async()=>({durationSeconds:2400,interruptions:[]}), getMeta:async()=>({durationSeconds:0,interruptions:[]}), clearSession:async()=>{} } } };
+  db=makeDb({ rpc:{ sakha_my_sessions:()=>[], sakha_my_subjects:()=>[{subject_id:'sub1',subject_name:'Maths'}], sakha_start_session:()=>'s20', sakha_finish_session:()=>null,
+      sakha_batch_status:()=>({mode:'batch',sessions:{}}) }, tables:{ sakha_consents:[{id:'k1'}] } });
+  v=await mount(db,{assignment:{class:'9',section:'A'},role:'Teacher'});
+  await click(v.el,'Start recording');
+  await act(async()=>{ await new Promise(r=>setTimeout(r,60)); });
+  await click(v.el,'Stop and send to Sakha');
+  await act(async()=>{ await new Promise(r=>setTimeout(r,60)); });
+  assert.ok(db.calls.some(c=>c[0]==='sakha_finish_session'),'the recording is finished as before');
+  assert.ok(!db.calls.some(c=>c[0]==='invoke'&&c[1]==='sakha-process'),'batch mode must not send the recording on its own');
+  assert.deepEqual(db.calls.filter(c=>c[0]==='invoke').map(c=>c.slice(1)),[['sakha-batch',{action:'tick'}]],'the batch worker is woken once');
+  assert.ok(v.toasts.some(t=>t.includes('after the last period')),'the teacher is told it waits for the last period: '+v.toasts.join(' | '));
+  assert.ok(!v.el.textContent.includes('Could not'),'no error shown');
+  console.log('8 ok  batch mode: recording waits for the last period');
+
+  // 9. Batch mode, the list: waiting, sent, late and failed are each said plainly; only a failed one can be sent again.
+  dom.window.Capacitor=undefined;
+  db=makeDb({ rpc:{ sakha_my_subjects:()=>[{subject_id:'sub1',subject_name:'Maths'}], sakha_requeue:()=>null,
+      sakha_my_sessions:()=>[sess({id:'w1',status:'uploaded',subject_name:'Maths'}), sess({id:'w2',status:'processing',subject_name:'Science'}),
+        sess({id:'w3',status:'processing',subject_name:'English'}), sess({id:'w4',status:'failed',subject_name:'Hindi',failure_reason:'Google did not get to this batch within two days. Sakha tried 3 times.'}),
+        sess({id:'w5',status:'uploaded',subject_name:'Telugu'})],
+      sakha_batch_status:()=>({mode:'batch',sessions:{ w1:{state:'waiting',tries:0}, w2:{state:'sent',sent_at:'2026-12-28T10:12:00Z',tries:1},
+        w3:{state:'late',sent_at:'2026-12-27T10:12:00Z',tries:2}, w5:{state:'waiting',tries:1,again_at:'2026-12-28T11:00:00Z'} }}) }, tables:{ sakha_consents:[{id:'k1'}] } });
+  v=await mount(db,{assignment:{class:'9',section:'A'},role:'Teacher'});
+  let txt=v.el.textContent;
+  assert.ok(txt.includes('Waiting for the last period') && txt.includes("Saved. Sakha reads the day's recordings together after the last period."),'waiting is explained');
+  assert.ok(txt.includes('With Sakha') && txt.includes('The result usually comes the same day, at the latest within a day.'),'sent is explained');
+  assert.ok(txt.includes('Taking longer than usual') && txt.includes('still not back') && txt.includes('Try 2 of 3.'),'late is said plainly');
+  assert.ok(txt.includes('Could not process') && txt.includes('Google did not get to this batch within two days. Sakha tried 3 times.'),'a failed batch shows its reason');
+  assert.ok(txt.includes('The last try did not work. Sakha sends it again after') && txt.includes('(try 2 of 3)'),'a waiting retry says when it goes again');
+  assert.deepEqual([...v.el.querySelectorAll('[data-batch]')].map(e=>e.getAttribute('data-batch')),['waiting','sent','late','waiting']);
+  assert.equal([...v.el.querySelectorAll('button')].filter(b=>b.textContent==='Send to Sakha again').length,1,'only the failed recording can be sent again');
+  assert.ok(!txt.includes('Sakha is listening…'),'the few-seconds wording is not used for a batch');
+  await click(v.el,'Send to Sakha again');
+  assert.deepEqual(db.calls.find(c=>c[0]==='sakha_requeue')[1],{p_session_id:'w4'});
+  assert.ok(!db.calls.some(c=>c[0]==='invoke'&&c[1]==='sakha-process'),'a failed recording goes back to the queue, not to the one-by-one path');
+  assert.ok(v.toasts.some(t=>t.includes('Back in the queue')));
+  console.log('9 ok  batch mode: waiting, sent, late, failed; send again puts it back in the queue');
+
+  // 10. The school switches to the batch while a teacher's screen is open: the server's answer is taken as "it waits", not as an error.
+  db=makeDb({ rpc:{ sakha_my_sessions:()=>[sess({id:'f1',status:'failed',failure_reason:'The model did not answer in time. Try again.'})], sakha_my_subjects:()=>[{subject_id:'sub1',subject_name:'Maths'}], sakha_requeue:()=>null,
+      sakha_batch_status:()=>({mode:'instant',sessions:{}}) }, tables:{ sakha_consents:[{id:'k1'}] },
+      invokeErr:(n)=>n==='sakha-process' ? "Sakha now reads each day's recordings together after the last period. This one is saved and waiting for today's batch." : '' });
+  v=await mount(db,{assignment:{class:'9',section:'A'},role:'Teacher'});
+  await click(v.el,'Send to Sakha again');
+  assert.deepEqual(db.calls.filter(c=>c[0]==='invoke').map(c=>c[1]),['sakha-process','sakha-batch'],'the one-by-one path is tried first, then the worker is woken');
+  assert.deepEqual(db.calls.find(c=>c[0]==='sakha_requeue')[1],{p_session_id:'f1'},'the failed recording is put back in the queue');
+  assert.ok(v.toasts.some(t=>t.includes('Back in the queue')) && !v.toasts.some(t=>t.includes('Sakha is listening')),'toasts: '+v.toasts.join(' | '));
+  assert.ok(!v.el.textContent.includes('Sakha now reads each day'),'the switch-over answer is not shown as an error');
+  console.log('10 ok  switch-over while the screen is open: the recording joins the queue');
+
+  // 11. A database without the batch functions (not applied yet) behaves exactly as before.
+  db=makeDb({ rpc:{ sakha_my_sessions:()=>[sess({id:'u1',status:'uploaded',started_at:new Date().toISOString()})], sakha_my_subjects:()=>[{subject_id:'sub1',subject_name:'Maths'}] }, tables:{ sakha_consents:[{id:'k1'}] } });
+  v=await mount(db,{assignment:{class:'9',section:'A'},role:'Teacher'});
+  assert.ok(v.el.textContent.includes('Uploaded') && !v.el.textContent.includes('Waiting for the last period'));
+  assert.equal([...v.el.querySelectorAll('button')].filter(b=>b.textContent==='Send to Sakha again').length,1);
+  assert.equal(v.el.querySelectorAll('[data-batch]').length,0);
+  console.log('11 ok  without the batch functions nothing changes');
   process.exit(0);
 })().catch(e=>{ console.log('UI TEST FAILED:', e.message); process.exit(1); });

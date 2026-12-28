@@ -5638,6 +5638,41 @@ async function sakhaSendForProcessing(sessionId) {
   } catch(e) { console.error("[sakha process]", e); return "Could not reach the server. Try again."; }
 }
 
+// Stage 37: after-school batch. When the school has switched it on, a recording is not sent on its
+// own: Sakha reads a class's recordings of the day together after the last period (half the price).
+// The work is done by the Edge Function sakha-batch; the app only wakes it, at most once a minute.
+let sakhaNudgedAt = 0;
+function sakhaNudgeBatch() {
+  if (Date.now() - sakhaNudgedAt < 60 * 1000) return;
+  sakhaNudgedAt = Date.now();
+  try {
+    Promise.resolve(db.functions.invoke("sakha-batch", { body:{ action:"tick" } }))
+      .then(res=>{ if (res && res.error) console.error("[sakha batch nudge]", res.error); })
+      .catch(e=>console.error("[sakha batch nudge]", e));
+  } catch(e) { console.error("[sakha batch nudge]", e); }
+}
+const SAKHA_BATCH_STATE = {
+  waiting: { label:"Waiting for the last period", color:"var(--navy)", bg:"var(--pale)" },
+  due:     { label:"Going to Sakha now",          color:"var(--ink)",  bg:"#E9E9EC" },
+  sending: { label:"Going to Sakha now",          color:"var(--ink)",  bg:"#E9E9EC" },
+  sent:    { label:"With Sakha",                  color:"var(--ink)",  bg:"#E9E9EC" },
+  late:    { label:"Taking longer than usual",    color:"#FFFFFF",     bg:"var(--ink)" },
+};
+// One plain line under a recording that is waiting for, or out with, the day's batch.
+function sakhaBatchLine(info) {
+  if (!info) return "";
+  const tries = Number(info.tries) || 0;
+  if (info.state === "waiting") {
+    if (info.again_at) return "The last try did not work. Sakha sends it again after " + sakhaFmtWhen(info.again_at) + " (try " + (tries + 1) + " of 3).";
+    return "Saved. Sakha reads the day's recordings together after the last period.";
+  }
+  if (info.state === "due" || info.state === "sending") return "The day's recordings are on their way to Sakha.";
+  const again = tries > 1 ? " Try " + tries + " of 3." : "";
+  if (info.state === "sent") return "Sent " + sakhaFmtWhen(info.sent_at) + ". The result usually comes the same day, at the latest within a day." + again;
+  if (info.state === "late") return "Sent " + sakhaFmtWhen(info.sent_at) + " and still not back. Sakha keeps checking and sends it again by itself if it has to." + again;
+  return "";
+}
+
 function SakhaTab({ assignment, role, showToast }) {
   const isTeacher   = role === "Teacher";
   const isPrincipal = role === "Principal";
@@ -5661,13 +5696,15 @@ function SakhaTab({ assignment, role, showToast }) {
   const [briefs, setBriefs]     = useState({});       // topic id -> "loading" | { note } | brief
   const [openBrief, setOpenBrief] = useState("");
   const [chaptersEdit, setChaptersEdit] = useState(null);   // null = not editing, else chapter ids ticked
+  const [batch, setBatch]       = useState(null);     // { mode:"batch"|"instant", sessions:{ id:{ state, sent_at, tries, again_at } } }; null = not known
+  const batchOn = !!(batch && batch.mode === "batch");
   const fileRef = useRef(null);
   const liveRef = useRef(null);
   liveRef.current = live;
   // A recording that was uploaded but never sent for processing is sent again by itself, once.
   const retried = useRef({});
   useEffect(()=>{
-    if (!isTeacher || !sessions || live || busy) return;
+    if (!isTeacher || !sessions || live || busy || batchOn) return;
     const stuck = sessions.filter(x=>x.is_mine && x.status === "uploaded" && !retried.current[x.id]
       && Date.now() - new Date(x.started_at).getTime() > 5 * 60 * 1000);
     if (!stuck.length) return;
@@ -5679,7 +5716,7 @@ function SakhaTab({ assignment, role, showToast }) {
       }
       setTick(t=>t + 1);
     })();
-  }, [sessions, live, busy]);
+  }, [sessions, live, busy, batchOn]);
 
   const klass   = assignment ? String(assignment.class) : "";
   const section = assignment ? String(assignment.section) : "";
@@ -5708,6 +5745,16 @@ function SakhaTab({ assignment, role, showToast }) {
           setConsent((out[2].data && out[2].data[0]) || false);
         }
         if (isPrincipal) setRegister(out[out.length-1].data || []);
+        try {
+          const bs = await db.rpc("sakha_batch_status");
+          if (!alive) return;
+          if (bs.error || !bs.data) setBatch(null);
+          else {
+            setBatch(bs.data);
+            const moving = Object.keys(bs.data.sessions || {}).some(id=>bs.data.sessions[id].state !== "waiting" || bs.data.sessions[id].again_at);
+            if (moving) sakhaNudgeBatch();
+          }
+        } catch(e) { console.error("[sakha batch status]", e); if (alive) setBatch(null); }
       } catch(e) { console.error("[sakha load]", e); if (alive) setLoadErr("Could not load Sakha. Check your connection."); }
     })();
     return ()=>{ alive = false; };
@@ -5746,12 +5793,17 @@ function SakhaTab({ assignment, role, showToast }) {
     return ()=>{ alive = false; };
   }, [klass, section, subjectId, tick]);
 
-  // While Sakha is working on a recording, refresh the list every few seconds.
+  // While Sakha is working on a recording, refresh the list every few seconds. A recording that is
+  // waiting for, or out with, the day's batch takes hours, so there the list refreshes every two minutes.
   useEffect(()=>{
-    if (!sessions || !sessions.some(s=>s.status==="processing")) return;
-    const t = setTimeout(()=>setTick(x=>x+1), 8000);
+    if (!sessions) return;
+    const inBatch = (s)=>!!(batch && batch.sessions && batch.sessions[s.id]);
+    const fast = sessions.some(s=>s.status==="processing" && !inBatch(s));
+    const slow = sessions.some(s=>(s.status==="processing" || s.status==="uploaded") && inBatch(s));
+    if (!fast && !slow) return;
+    const t = setTimeout(()=>setTick(x=>x+1), fast ? 8000 : 120000);
     return ()=>clearTimeout(t);
-  }, [sessions]);
+  }, [sessions, batch]);
 
   // If the app was closed mid-recording, pick the recording back up.
   useEffect(()=>{
@@ -5785,6 +5837,22 @@ function SakhaTab({ assignment, role, showToast }) {
   }, [live && live.sessionId]);
 
   const fail = (msg) => { setBusy(""); setErr(msg); };
+  // After an upload. One-by-one: send it to Sakha now. Batch: it waits for the last period.
+  const sendOrQueue = async (sessionId)=>{
+    const queued = ()=>{
+      logEvent("ai", "sakha-process");
+      sakhaNudgeBatch();
+      setBusy(""); setTick(x=>x+1);
+      showToast("Saved. Sakha reads the day's recordings together after the last period.");
+    };
+    if (batchOn) return queued();
+    setBusy("Sending to Sakha…");
+    const why = await sakhaSendForProcessing(sessionId);
+    // The school switched to the batch while this screen was open: the server says so, and that is not an error.
+    if (why && /after the last period/.test(why)) { setBatch(b=>({ mode:"batch", sessions:(b && b.sessions) || {} })); sakhaNudgedAt = 0; return queued(); }
+    setBusy(""); setTick(x=>x+1);
+    if (why) setErr(why); else showToast("Uploaded. Sakha is listening.");
+  };
 
   // The plan is saved against the recording as soon as it starts. A failure here must not
   // stop the class from being recorded.
@@ -5888,10 +5956,7 @@ function SakhaTab({ assignment, role, showToast }) {
       if (done.error) { console.error("[sakha finish]", done.error); return fail(dbErrText(done.error)); }
       try { await plugin.clearSession({ sessionId }); } catch(e) { console.error("[sakha clear]", e); }
       sakhaClearTally(sessionId); setLive(null);
-      setBusy("Sending to Sakha…");
-      const why = await sakhaSendForProcessing(sessionId);
-      setBusy(""); setTick(x=>x+1);
-      if (why) setErr(why); else showToast("Uploaded. Sakha is listening.");
+      await sendOrQueue(sessionId);
     } catch(e) { console.error("[sakha finish]", e); fail("Could not finish. Your audio is safe on this phone. Try again."); }
   };
 
@@ -5918,17 +5983,35 @@ function SakhaTab({ assignment, role, showToast }) {
         p_session_id:sessionId, p_duration_seconds:0, p_audio_chunks:1, p_audio_bytes:file.size, p_interruptions:[],
       });
       if (done.error) { console.error("[sakha finish]", done.error); return fail(dbErrText(done.error)); }
-      setBusy("Sending to Sakha…");
-      const why = await sakhaSendForProcessing(sessionId);
-      setBusy(""); setTick(x=>x+1);
-      if (why) setErr(why); else showToast("Uploaded. Sakha is listening.");
+      await sendOrQueue(sessionId);
     } catch(e) { console.error("[sakha test upload]", e); fail("Could not upload. Check your connection."); }
   };
 
+  // Batch: a failed recording goes back into the queue and is read with the next batch.
+  const requeue = async (s)=>{
+    setErr(""); setBusy("Putting it back in the queue…");
+    try {
+      const res = await db.rpc("sakha_requeue", { p_session_id:s.id });
+      setBusy(""); setTick(x=>x+1);
+      if (res.error) { console.error("[sakha requeue]", res.error); setErr(dbErrText(res.error)); return; }
+      sakhaNudgedAt = 0; sakhaNudgeBatch();
+      showToast("Back in the queue. Sakha reads it with the next batch.");
+    } catch(e) { console.error("[sakha requeue]", e); fail("Could not reach the server. Try again."); }
+  };
   const retryProcessing = async (s)=>{
     if (busy) return;
+    if (batchOn) return requeue(s);
     setErr(""); setBusy("Sending to Sakha…");
     const why = await sakhaSendForProcessing(s.id);
+    // The school switched to the batch while this screen was open.
+    if (why && /after the last period/.test(why)) {
+      setBatch(b=>({ mode:"batch", sessions:(b && b.sessions) || {} }));
+      if (s.status === "failed") return requeue(s);
+      sakhaNudgedAt = 0; sakhaNudgeBatch();
+      setBusy(""); setTick(x=>x+1);
+      showToast("Saved. Sakha reads the day's recordings together after the last period.");
+      return;
+    }
     setBusy(""); setTick(x=>x+1);
     if (why) setErr(why); else showToast("Sakha is listening.");
   };
@@ -6026,8 +6109,9 @@ function SakhaTab({ assignment, role, showToast }) {
     } catch(e) { console.error("[sakha consent]", e); fail("Could not save. Try again."); }
   };
 
-  const chip = (status) => {
-    const st = SAKHA_STATUS[status] || { label:status, color:"var(--sub)", bg:"var(--pale)" };
+  const batchInfo = (s)=>((s.status==="uploaded" || s.status==="processing") && batch && batch.sessions && batch.sessions[s.id]) || null;
+  const chip = (status, info) => {
+    const st = (info && SAKHA_BATCH_STATE[info.state]) || SAKHA_STATUS[status] || { label:status, color:"var(--sub)", bg:"var(--pale)" };
     return <Badge text={st.label} color={st.color} bg={st.bg} />;
   };
   const smallBtn = (label, onClick, color) => (
@@ -6384,16 +6468,17 @@ function SakhaTab({ assignment, role, showToast }) {
             <div key={s.id} style={{ border:"1.5px solid var(--soft)", borderRadius:12, padding:"10px 12px" }}>
               <div style={{ display:"flex", justifyContent:"space-between", alignItems:"center", gap:8 }}>
                 <div style={{ fontSize:14, fontWeight:800, color:"var(--ink)" }}>{s.subject_name} · {s.class}-{s.section}</div>
-                {chip(s.status)}
+                {chip(s.status, batchInfo(s))}
               </div>
               <div style={{ fontSize:12, color:"var(--sub)", margin:"2px 0 8px" }}>
                 {sakhaFmtWhen(s.started_at)}{s.duration_seconds ? " · " + sakhaFmtDur(s.duration_seconds) + " min" : ""}
                 {isPrincipal ? " · " + s.teacher_name : ""}{s.status==="confirmed" ? " · " + s.topics_covered + " topic(s)" : ""}
               </div>
+              {batchInfo(s) && <div data-batch={batchInfo(s).state} style={{ fontSize:13, color:"var(--ink)", fontWeight:600, marginBottom:8 }}>{sakhaBatchLine(batchInfo(s))}</div>}
               {s.status==="failed" && s.failure_reason && <div style={{ marginBottom:8 }}>{note(s.failure_reason, "bad")}</div>}
               <div style={{ display:"flex", gap:8, flexWrap:"wrap" }}>
                 {(s.status==="needs_review" || s.status==="confirmed") && smallBtn(s.status==="needs_review" && s.is_mine ? "Review" : "Open", ()=>openSession(s))}
-                {s.is_mine && (s.status==="failed" || s.status==="uploaded") && smallBtn("Send to Sakha again", ()=>retryProcessing(s))}
+                {s.is_mine && (s.status==="failed" || (s.status==="uploaded" && !batchOn)) && smallBtn("Send to Sakha again", ()=>retryProcessing(s))}
                 {isPrincipal && !s.is_mine && (s.status==="failed" || s.status==="uploaded" || s.status==="processing") && smallBtn("Open", ()=>openSession(s))}
                 {s.is_mine && (s.status==="failed" || s.status==="uploaded" || s.status==="needs_review") && smallBtn("Discard", ()=>discard(s), "#B42318")}
               </div>

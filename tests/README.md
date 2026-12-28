@@ -13,3 +13,15 @@ These run the real screens from `index.html` against a pretend database and clic
   shortcuts from Today into the tools, sign-out.
 
 They do not touch the live database. Database rules are tested inside each migration run.
+
+## Sakha after-school batch
+
+    node tests/sakha_batch_test.mjs
+
+checks the worker's helpers. With a local Postgres it also runs the database rules and a whole
+school day against a pretend Google (nothing here ever calls Google or the live database):
+
+    export PSQL="psql -h /tmp/pgt -p 54329 -U postgres"        # any throwaway Postgres 16
+    tests/sakha_batch/db_setup.sh sakha_batch_test             # stand-ins + the real Sakha tables and functions + sql/069
+    $PSQL -d sakha_batch_test -v ON_ERROR_STOP=1 -f tests/sakha_batch/db_test.sql
+    SAKHA_BATCH_PSQL="$PSQL -d sakha_batch_test" node tests/sakha_batch_test.mjs
