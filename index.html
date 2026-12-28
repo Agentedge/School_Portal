@@ -10730,14 +10730,14 @@ function MistakeJourney({ now, place, order, onPick }) {
         {Object.keys(by).sort((a, b)=>a - b).map(k=>(
           <div key={k} style={{ marginTop:10 }}>
             <div style={{ fontSize:13, fontWeight:800, color:"var(--sub)" }}>Class {k}</div>
-            {by[k].map(m=><PgRow key={m.id} onClick={()=>onPick(m)}><div style={{ fontSize:14, fontWeight:700, color:"var(--ink)", lineHeight:1.35 }}>{m.text}</div><div style={{ marginTop:2, fontSize:13, color:"var(--sub)" }}>{topicTitle(m.topicName)}</div></PgRow>)}
+            {by[k].map(m=><PgRow key={m.id} onClick={()=>onPick(m)}><div style={{ fontSize:14, fontWeight:700, color:"var(--ink)", lineHeight:1.35 }}>{m.text}</div><div style={{ marginTop:2, fontSize:13, color:"var(--sub)" }}>{topicTitle(m.topicName) + ", chapter " + (place(m.chapter) || {}).no}</div></PgRow>)}
           </div>))}
       </div></Card>);
   };
   return (
     <React.Fragment>
-      {part("Where it can start", "No earlier mistake is linked to this one.", way[0], "from")}
-      {part("Where it can end up", "No later mistake is linked to this one.", way[1], "to")}
+      {part("All the earlier mistakes on the way", "No earlier mistake is linked to this one.", way[0], "from")}
+      {part("All the later mistakes on the way", "No later mistake is linked to this one.", way[1], "to")}
     </React.Fragment>);
 }
 function MistakeMap({ klass }) {
@@ -10790,10 +10790,10 @@ function MistakeMap({ klass }) {
   };
   // In the order they are taught.
   const bySchool = (a, b)=>{ const x = place(a.chapter) || {}, y = place(b.chapter) || {}; return x.klass - y.klass || String(x.subject).localeCompare(String(y.subject)) || x.no - y.no; };
-  const count = (m)=>[m.before ? "can come from " + m.before : "", m.after ? "can lead to " + m.after : ""].filter(Boolean).join(", ").replace(/^./, c=>c.toUpperCase());
+  const count = (m)=>[m.before ? "can come from " + openCount(m.before, "mistake") : "", m.after ? "can lead to " + openCount(m.after, "mistake") : ""].filter(Boolean).join(", ").replace(/^./, c=>c.toUpperCase());
   const side = (dir)=>(near || []).filter(l=>l[(dir === "to" ? "from" : "to") + "_mistake_id"] === now.id).map(l=>linkEnd(l, dir)).sort(bySchool);
   const wait = <BankNote>Loading…</BankNote>, none = (t)=><BankNote>{t}</BankNote>, inTopic = topic && links ? ofTopic(topic.id) : [];
-  const backLabel = !now ? (topic ? "Topics" : "Chapters") : trail.length > 1 ? "Back to the last mistake" : "Mistakes";
+  const backLabel = !now ? (topic ? "Topics" : "Chapters") : trail.length > 1 ? "Back to the previous mistake" : "Mistakes";
   return (
     <div ref={top} data-mistakes={now ? "mistake" : topic ? "list" : ch ? "topics" : "chapters"} style={{ display:"flex", flexDirection:"column", gap:12 }}>
       {!ch && <Sel label="Class" value={cls} onChange={e=>setCls(e.target.value)} options={SYLLABUS_CLASSES.map(c=>({ value:c, label:"Class " + c }))} />}
@@ -10801,7 +10801,7 @@ function MistakeMap({ klass }) {
       {ch && <PgBack onClick={goBack} label={backLabel} />}
       {ch && !now && <div><h2 style={{ marginTop:0 }}>{topic ? topicTitle(topic.name) : ch.chapter_name}</h2>
         <div className="os-sub">{"Class " + cls + ", " + ch.subject + ", chapter " + ch.chapter_no}</div></div>}
-      <div data-note="unchecked" style={{ fontSize:14, color:"var(--text)", lineHeight:1.5 }}><b>No teacher has checked these links yet.</b> {now ? "They say what is likely. Real exam results will show which ones hold." : topic ? "Tap a mistake to see where it can come from and what it can lead to. Mistakes with no link are not listed." : "See how a mistake in one topic can lead to a mistake in a later one."}</div>
+      <div data-note="unchecked" style={{ fontSize:14, color:"var(--text)", lineHeight:1.5 }}><b>No teacher has checked these links yet.</b> {now ? "They say what is likely. Real exam results will show which ones are right." : topic ? "Tap a mistake to see where it can come from and what it can lead to. Mistakes with no link are not listed." : "See how a mistake in one topic can lead to a mistake in a later one."}</div>
       {err ? <BankNote again={()=>setTick(n=>n + 1)}>{err}</BankNote>
         : !ch ? (!all ? wait : chapters.length === 0 ? none("No chapters for this class yet.")
             : <div className="os-rows">{chapters.map(r=><BankRow key={r.chapter_id} attr={{ "data-chapter":r.chapter_no }} onClick={()=>{ setTopic(null); setTrail([]); setTopics(null); setLinks(null); setCh(r); }} icon={r.chapter_no} title={r.chapter_name} sub={openCount(r.sub_concept_count || 0, "topic")} />)}</div>)
