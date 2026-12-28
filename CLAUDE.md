@@ -159,6 +159,9 @@ GTM constraint: Telugu AI tutor content tied to SCERT syllabus. School product i
 - **Stage 33 (2026-12-28)**: **Teachers read the questions.** The owner asked for it on 2026-12-28. **Where:** teacher All tools > Questions, principal School tools > Questions: class, subject, chapter, topic, then every question with its options, the right answer, the mistake each wrong answer shows, and the hint. **How:** `QuestionBank` and `QuestionCard`; one new function, `sql/067_question_bank_read.sql`, refuses every other role because the answers are in it. **Limits:** reading only. Nobody can approve, change or close a question here; who approves is still the owner's decision.
 - **Question bank, all of it live (2026-12-28).** On the owner's word all 29,892 questions for Classes 6 to 10 (no languages) were loaded with `qbank_pull` / `qbank_pull_finish` and set to `approved`, which only means that students are served them; `reviewer_note` says that no teacher has read them. `approved_chapters` was not changed. The mistake-to-mistake links stay in the repo.
 
+- **Stage 34 (2026-12-28)**: **The sign-in page: the school gate at sunrise.** `img/gate-l.webp` and `img/gate-p.webp` are our own render of the first view of the principal's opening, so the film starts where the page leaves off. The form stands over it as a card on a computer and as a sheet below it on a phone. `handleSignIn`, the login ID rule and the error texts have not changed.
+  **Checked:** a wrong and a right password against a pretend database, 320 to 1920 wide, a phone on its side. **NOT checked:** a real sign-in, a real phone, the Android app.
+
 ### Still on mock data
 - ClassOverview / Performance / Insights tabs (teacher view)
 - Study tab quizzes: empty ("coming soon")
