@@ -10727,7 +10727,7 @@ function MistakePicture({ now, place, from, to, onPick }) {
       </div>
     </div>);
 }
-function MistakeJourney({ now, place, onPick }) {
+function MistakeJourney({ now, place, order, onPick }) {
   const [way, setWay] = useState(null);
   const [state, setState] = useState("");
   const alive = useRef(true); useEffect(()=>{ alive.current = true; return ()=>{ alive.current = false; }; }, []);
@@ -10740,7 +10740,7 @@ function MistakeJourney({ now, place, onPick }) {
     <div><SoftBtn onClick={open}>{state === "wait" ? "Loading…" : "Show the whole journey"}</SoftBtn>
       {state === "err" && <div style={{ marginTop:8, fontSize:14, color:"var(--text)" }}>Could not load the journey. Check your connection and tap again.</div>}</div>);
   const part = (title, none, list, name)=>{
-    const by = {}; list.forEach(m=>{ const c = (place(m.chapter) || {}).klass || ""; (by[c] = by[c] || []).push(m); });
+    const by = {}; list.slice().sort(order).forEach(m=>{ const c = (place(m.chapter) || {}).klass || ""; (by[c] = by[c] || []).push(m); });
     return (
       <Card><div data-journey={name}>
         <h3 style={{ margin:0, fontSize:16 }}>{title}</h3>
@@ -10806,8 +10806,10 @@ function MistakeMap({ klass }) {
     (links || []).forEach(l=>{ put(linkEnd(l, "from"), "after"); put(linkEnd(l, "to"), "before"); });
     return Object.values(by).sort((a, b)=>(b.before + b.after) - (a.before + a.after) || a.text.localeCompare(b.text));
   };
+  // In the order they are taught.
+  const bySchool = (a, b)=>{ const x = place(a.chapter) || {}, y = place(b.chapter) || {}; return x.klass - y.klass || String(x.subject).localeCompare(String(y.subject)) || x.no - y.no; };
   const count = (m)=>[m.before ? "comes from " + m.before : "", m.after ? "leads to " + m.after : ""].filter(Boolean).join(", ").replace(/^./, c=>c.toUpperCase());
-  const side = (dir)=>(near || []).filter(l=>l[(dir === "to" ? "from" : "to") + "_mistake_id"] === now.id).map(l=>linkEnd(l, dir));
+  const side = (dir)=>(near || []).filter(l=>l[(dir === "to" ? "from" : "to") + "_mistake_id"] === now.id).map(l=>linkEnd(l, dir)).sort(bySchool);
   const wait = <BankNote>Loading…</BankNote>, none = (t)=><BankNote>{t}</BankNote>, inTopic = topic && links ? ofTopic(topic.id) : [];
   const backLabel = !now ? (topic ? "Topics" : "Chapters") : trail.length > 1 ? "Back to the last mistake" : "Mistakes";
   return (
@@ -10828,7 +10830,7 @@ function MistakeMap({ klass }) {
         : !near ? wait : (
           <React.Fragment>
             <MistakePicture now={now} place={where} from={side("from")} to={side("to")} onPick={pick} />
-            <MistakeJourney key={"j" + now.id} now={now} place={place} onPick={pick} />
+            <MistakeJourney key={"j" + now.id} now={now} place={place} order={bySchool} onPick={pick} />
           </React.Fragment>)}
     </div>);
 }
