@@ -8082,7 +8082,7 @@ function AdminPanel({ assignment, assignments=[], asgIdx=0, onPickAssignment, ro
         <SyllabusTab assignment={assignment} role={role} showToast={showToast} />
       )}
 
-      {/* CONCEPT MAP, QUESTIONS, MISTAKE MAP — Stages 32 to 34: any class, read only */}
+      {/* CONCEPT MAP, QUESTIONS, MISTAKE MAP — Stages 32, 33 and 35: any class, read only */}
       {tab==="mistakes" && <MistakeMap klass={assignment && SYLLABUS_CLASSES.includes(String(assignment.class)) ? String(assignment.class) : "9"} />}
       {tab==="questions" && <QuestionBank klass={assignment && SYLLABUS_CLASSES.includes(String(assignment.class)) ? String(assignment.class) : "9"} />}
       {tab==="concepts" && <ConceptMap klass={assignment && SYLLABUS_CLASSES.includes(String(assignment.class)) ? String(assignment.class) : "9"} pickClass />}
@@ -10700,7 +10700,7 @@ function QuestionBank({ klass }) {
     </div>);
 }
 
-// ─── Mistake map — Stage 34 ───────────────────────────────────────────────────
+// ─── Mistake map — Stage 35 ───────────────────────────────────────────────────
 // Which mistake in an earlier topic can lead to which mistake later, Classes 6 to 10, and why. Teachers and the principal only.
 // Read only: the links are rows of biz_001.mistake_links, whose row security refuses every other login.
 const LINK_COLS = "from_mistake_id,to_mistake_id,from_topic_id,to_topic_id,from_chapter_id,to_chapter_id,from_mistake,to_mistake,from_topic,to_topic,why";

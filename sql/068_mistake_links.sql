@@ -1,5 +1,5 @@
 -- 068_mistake_links.sql  (2026-12-28)
--- Stage 34. Which mistake in an earlier topic can lead to which mistake later, Classes 6 to 10. The owner's yes on 2026-12-28 covers this one new table.
+-- Stage 35. Which mistake in an earlier topic can lead to which mistake later, Classes 6 to 10. The owner's yes on 2026-12-28 covers this one new table.
 -- Nothing else changes: no older table, row, function or right.
 -- It stands in biz_001 because a signed-in user cannot read ae_curriculum, and it carries its own copy of the mistake wording and the topic name,
 -- so that the page needs no new right on ae_curriculum.misconceptions. When a mistake or a topic is reworded there, load the links again.
