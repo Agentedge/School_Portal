@@ -51,30 +51,42 @@ const today=(o)=>Object.assign({date:'2026-12-09',weekday:3,max_period:7,timetab
   assert.ok(dom.window.localStorage.getItem('pathshala.classLists.v1').includes('Asha Rao'),'class list kept for offline use');
   console.log('1 ok  teacher with no timetable: classes, tap-only-absentees attendance, save');
 
-  // 2. With a timetable: period cards in order, the next one marked, shortcuts open the right tool on the right class.
+  // 2. With a timetable: the next period first, then a card for each class of the day with its periods and what is open for it, then every tool.
   let jumps=[];
   db=mk({teacher_today:()=>today({timetable_slots:9,to_review:2,periods:[
     {period:1,class:'9',section:'A',subject_id:'soc',subject_name:'Social Studies',students:25,marked:25,absent:2,late:0,homework_today:1,recording:'confirmed'},
     {period:3,class:'9',section:'B',subject_id:'soc',subject_name:'Social Studies',students:20,marked:0,absent:0,late:0,homework_today:0,recording:null},
-    {period:5,class:'8',section:'A',subject_id:null,subject_name:null,students:30,marked:0,absent:0,late:0,homework_today:0,recording:'needs_review'}]}),
+    {period:5,class:'8',section:'A',subject_id:null,subject_name:null,students:30,marked:0,absent:0,late:0,homework_today:0,recording:'needs_review'},
+    {period:6,class:'9',section:'A',subject_id:'soc',subject_name:'Social Studies',students:25,marked:0,absent:0,late:0,homework_today:1,recording:null}]}),
+    school_classes:()=>[{class:'9',section:'A',students:25,gaps_live:12,gaps_ready:3},{class:'9',section:'B',students:20,gaps_live:0,gaps_ready:0}],
     attendance_period_sheet:()=>({students:kids().map((k,i)=>Object.assign(k,{status:i===0?'Leave':'Present'})),marked:3,can_save:true})});
   v=await mount(db,'TeacherToday',{onOpenTool:(a,b,c)=>jumps.push([a,b,c])}); t=v.el.textContent;
-  const tileOf=(n)=>v.el.querySelector('button[data-period="'+n+'"]'), openTile=async(n)=>{ await act(async()=>{ tileOf(n).dispatchEvent(new dom.window.MouseEvent('click',{bubbles:true})); }); await wait(); };
-  // the next period that is not marked shows first; the day is a row of tiles
-  for (const x of ['1 of 3 periods marked','Next, Class 9-B','Period 3, Social Studies, 20 students','Mark attendance','2 recordings to check','My timetable']) assert.ok(t.includes(x),'missing: '+x+'\n'+t);
-  assert.ok(!t.includes('Set your timetable once') && !t.includes('Your classes'));
-  assert.deepEqual([1,3,5].map(n=>tileOf(n).getAttribute('aria-label')),['Period 1, Class 9-A, marked','Period 3, Class 9-B, next','Period 5, Class 8-A, not marked']);
-  assert.equal((t.match(/Next/g)||[]).length,1,'exactly one period is Next'); assert.equal(tileOf(3).getAttribute('aria-pressed'),'true');
-  await click(v.el,'Sakha'); await click(v.el,'2 recordings to check'); assert.deepEqual(jumps,[['sakha','9','B'],['sakha',null,null]]);
-  await openTile(5); t=v.el.textContent; assert.ok(t.includes('Class 8-A') && t.includes('Period 5, Subject not set, 30 students') && t.includes('SakhaNeeds your yes/no') && !t.includes('Next,'),t);
-  await openTile(1); t=v.el.textContent; assert.ok(t.includes('23 present2 absent') && t.includes('Homework1 given') && t.includes('SakhaConfirmed') && t.includes('Change attendance') && !t.includes('Mark attendance'),t);
-  await click(v.el,'Marks'); assert.deepEqual(jumps[2],['marks','9','A'],'the shortcuts follow the period that shows');
+  const tileOf=(n)=>v.el.querySelector('.td-class button[data-period="'+n+'"]'), card=(k)=>v.el.querySelector('.td-class[data-class="'+k+'"]');
+  const press=async(b)=>{ assert.ok(b,'no such button'); await act(async()=>{ b.dispatchEvent(new dom.window.MouseEvent('click',{bubbles:true})); }); await wait(); };
+  for (const x of ['1 of 4 periods marked','Next, Class 9-B','Period 3, Social Studies, 20 students','Mark attendance','2 recordings to check','My timetable','Your classes today','All tools']) assert.ok(t.includes(x),'missing: '+x+'\n'+t);
+  assert.ok(!t.includes('Set your timetable once'));
+  // one card for each class, in the order of the day; a class with two periods today is one card
+  assert.deepEqual([...v.el.querySelectorAll('.td-class')].map(c=>c.getAttribute('data-class')),['9-A','9-B','8-A']);
+  assert.deepEqual([1,3,5,6].map(n=>tileOf(n).getAttribute('aria-label')),['Period 1, Class 9-A, marked','Period 3, Class 9-B, next','Period 5, Class 8-A, not marked','Period 6, Class 9-A, not marked']);
+  assert.equal((t.match(/Next/g)||[]).length,1,'exactly one period is Next'); assert.ok(card('9-B').className.includes('next') && !card('9-A').className.includes('next'));
+  // what is open for each class
+  let c=card('9-A').textContent; assert.ok(c.includes('Social Studies, 25 students') && c.includes('2 open') && c.includes('23 present, 2 absent') && c.includes('Period 6Mark attendance') && c.includes('Homework1 given today') && c.includes('RecordingsConfirmed') && c.includes('Learning gaps12 to fix, 3 ready to close'),c);
+  c=card('9-B').textContent; assert.ok(c.includes('1 open') && c.includes('HomeworkNone given today') && c.includes('RecordingsNone today') && c.includes('Learning gapsNone open'),c);
+  c=card('8-A').textContent; assert.ok(c.includes('Subject not set, 30 students') && c.includes('2 open') && c.includes('RecordingsNeeds your yes/no') && c.includes('Learning gapsMarks'),c);
+  // every tool is on the home screen, under one name each, and nothing is in a row to swipe
+  const menu=[...v.el.querySelectorAll('[role=tablist][aria-label="All tools"] [data-tool]')].map(b=>b.textContent);
+  assert.deepEqual(menu,['Attendance','Marks','Homework','Recordings','Exams','Learning gaps','Fixes','Syllabus','Concept map','Questions','Mistake map','House points','Events']);
+  assert.ok(!v.el.querySelector('.os-tabs'),'no row of tabs on Today');
+  // a line in a class card opens that tool on that class; the menu opens a tool on the class in hand
+  await press(card('9-B').querySelector('[data-tool=sakha]')); await click(v.el,'2 recordings to check'); await press(card('9-A').querySelector('[data-tool=marks]')); await press(card('8-A').querySelector('[data-tool=gaps]'));
+  await press(v.el.querySelector('[aria-label="All tools"] [data-tool=mistakes]')); await press(v.el.querySelector('[aria-label="All tools"] [data-tool=fixes]'));
+  assert.deepEqual(jumps,[['sakha','9','B'],['sakha',null,null],['marks','9','A'],['gaps','8','A'],['mistakes',null,null],['fixes',null,null]]);
   await click(v.el,'Another class or period'); assert.ok(v.el.querySelector('button[aria-label="Class 9-B period 1"]'));
-  await click(v.el,'Change attendance'); t=v.el.textContent;
+  await press(tileOf(1)); t=v.el.textContent;
   assert.ok(t.includes('Already marked for this period') && t.includes('Social Studies') && t.includes('2 present, 0 absent, 1 on leave'),t);
-  assert.ok(!btn(v.el,'P2',true),'no period picker when opened from a period card');
-  await click(v.el,'← Today'); assert.ok(v.el.textContent.includes('Period 1, Social Studies'),'back without a question when nothing changed');
-  console.log('2 ok  teacher with a timetable: period cards, next period, shortcuts');
+  assert.ok(!btn(v.el,'P2',true),'no period picker when opened from a period');
+  await click(v.el,'← Today'); assert.ok(v.el.textContent.includes('Your classes today'),'back without a question when nothing changed');
+  console.log('2 ok  teacher with a timetable: next period, a card for each class with what is open, every tool in view');
 
   // 3. No internet: the class list comes from the phone, the save waits on the phone and is sent later.
   dom.window.localStorage.removeItem('pathshala.attendanceQueue.v1');
@@ -159,7 +171,8 @@ const today=(o)=>Object.assign({date:'2026-12-09',weekday:3,max_period:7,timetab
       {student_id:'s2',student:'Bala K',parent:'',has_number:false,text:'x'}]})});
   v=await mount(db,'PrincipalToday',{onOpenTool:(a,b,c)=>jumps.push([a,b,c])}); t=v.el.textContent;
   for (const x of ['Needs attention','Wednesday, 9 Dec','Attendance not marked14 of 22','Absent 3 days or more1 student','Teachers away today1 teacher','Requests to approve3 requests','Recordings that did not go through2','Fees past the due date12 students',
-    '3 of 25','Teachers signed in','1 of 25','Timetables set','14','Absent today','A dark room has no attendance yet']) assert.ok(t.includes(x),'missing: '+x+'\n'+t);
+    '3 of 25','Teachers signed in','1 of 25','Timetables set','14','Absent today']) assert.ok(t.includes(x),'missing: '+x+'\n'+t);
+  assert.ok(!t.includes('A dark room'),'plain screens: no line about the picture');
   assert.ok(!t.includes('Nothing needs you') && !t.includes('1-A') && !t.includes('Asha Rao'),'the lists stay closed until asked');
   for (const x of ['Attendance not marked','Absent 3 days or more','Teachers away today','Requests to approve','Recordings that did not go through','Fees past the due date']) await click(v.el,x);
   t=v.el.textContent;

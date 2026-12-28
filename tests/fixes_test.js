@@ -73,7 +73,7 @@ const moves={
   db=makeDb({mistake_fixes_class:()=>cls(),mistake_fix_give:a=>{ gave.push(a); store[a.p_fix_id]=a.p_students; return {given:a.p_students.length}; }});
   v=await mount(db,'TeacherFixes',{cs:'9|X'}); assert.deepEqual(db.calls[0],['mistake_fixes_class',{p_class:'9',p_section:'X'}]); assert.equal(v.el.querySelectorAll('[data-fix-row]').length,6); has(v.el.textContent,['Waiting for your check','3 students']); save('teacher-list',v.el);
   await click(v.el,'Sign flipped'); const n=c=>v.el.querySelectorAll('.fx-seat.'+c).length, seat=i=>v.el.querySelector('[data-seat=s'+i+']'), last=()=>[...v.el.querySelectorAll('.fx-btn.main')].pop();
-  assert.equal(v.el.querySelectorAll('.fx-seat').length,32,'every student has a desk or a place below'); assert.equal(v.el.querySelectorAll('.fx-extra .fx-seat').length,2); assert.equal(n('hot'),3,'the topic chooses for the teacher');
+  assert.equal(v.el.querySelectorAll('.fx-seat').length,32,'every student has a place'); assert.equal(v.el.querySelectorAll('.fx-rolls .fx-seat').length,32,'plain screens: the class is a block of roll numbers'); assert.ok(!v.el.querySelector('.fx-room img'),'no classroom picture'); assert.equal(n('hot'),3,'the topic chooses for the teacher');
   assert.ok(last().disabled&&last().textContent==='Tick all three first'); save('teacher-open',v.el);
   await press(seat(2),'desk'); assert.equal(n('may'),1); has(v.el.textContent,['Student 2: suggested by the marks.']); await press(seat(9),'desk'); has(v.el.textContent,['Student 9: chosen.']);
   for(const b of v.el.querySelectorAll('.fx-tick input')) await press(b,'tick'); assert.equal(last().textContent,'Give it to 3 students'); save('teacher-ticked',v.el);

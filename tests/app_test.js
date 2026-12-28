@@ -58,18 +58,23 @@ const period=(o)=>Object.assign({period:2,class:'9',section:'B',subject_id:'soc'
   assert.ok(at.includes('Ask is busy. Try again in a minute.'),'a refusal from the service is shown as it is'); assert.deepEqual(a.crashed(),[]);
   a.db.functions.invoke=invoke0; await a.click('Today',true); assert.ok(a.el.textContent.includes('Mark attendance'));
   console.log('2b ok  teacher: Ask sends the typed question once, shows what was heard and the answer, and shows a refusal');
-  // the homework shortcut opens the tools on Class 9-B with the Homework tab chosen
-  await a.click('Homework',true); t=a.el.textContent; assert.deepEqual(a.crashed(),[]);
+  // Stage 36: Today carries every tool, under one name each, with no row to swipe
+  assert.equal(a.el.querySelectorAll('[role=tablist][aria-label="All tools"] [data-tool]').length,13,'thirteen tools on Today'); assert.ok(!a.el.querySelector('.os-tabs'));
+  const press=async(q)=>{ const b=a.el.querySelector(q); assert.ok(b,'no '+q); await act(async()=>{ b.dispatchEvent(new a.dom.window.MouseEvent('click',{bubbles:true})); }); await act(async()=>{ await new Promise(r=>setTimeout(r,60)); }); };
+  // the homework line of the Class 9-B card opens the tools on Class 9-B with Homework chosen
+  await press('.td-class[data-class="9-B"] [data-tool=homework]'); t=a.el.textContent; assert.deepEqual(a.crashed(),[]);
   assert.ok(t.includes('Homework') && t.includes('All tools') && !t.includes('Mark attendance'));
   const sel=[...a.el.querySelectorAll('select')].find(s=>[...s.options].some(o=>o.textContent.includes('Class 9-B'))); assert.equal(sel.value,'1','working on Class 9-B');
   const tab=(label)=>[...a.el.querySelectorAll('button')].find(b=>b.textContent.trim()===label);
   const open=(n)=>a.el.querySelector('[data-tool='+n+'][aria-selected=true]'); assert.ok(open('homework') && !open('marks'),'Homework is the open tool');
   await a.click('Today',true); assert.ok(a.el.textContent.includes('Mark attendance') && !a.el.querySelector('[aria-label=Tools]'));
-  // the bottom bar opens the tools too, and Sakha from a card lands on Sakha
-  await a.click('Sakha',true); assert.ok(open('sakha')); assert.deepEqual(a.crashed(),[]);
+  // an open tool keeps the whole menu on the page, and the recordings line of a card lands on Recordings
+  await press('.td-class[data-class="9-B"] [data-tool=sakha]'); assert.ok(open('sakha')); assert.deepEqual(a.crashed(),[]);
+  assert.equal(a.el.querySelectorAll('.tm-small [data-tool]').length,13,'the short menu shows every tool'); assert.ok(!a.el.querySelector('.os-tabs'),'no row of tabs above a tool');
+  await a.click('Fixes',true); assert.ok(open('fixes') && a.el.querySelector('h1').textContent==='Fixes'); assert.deepEqual(a.crashed(),[]);
   await a.click('Today',true); await a.click('All tools',true);
-  assert.equal(a.el.querySelectorAll('[data-tool]').length,12,'All tools opens on twelve tiles'); assert.ok(!a.el.querySelector('[data-tool][aria-selected=true]'),'no tool is open yet');
-  await a.click('Points',true); assert.ok(open('house')); await a.click('All tools',true); assert.ok(!open('house'),'All tools leads back to the tiles'); assert.deepEqual(a.crashed(),[]);
+  assert.equal(a.el.querySelectorAll('[data-tool]').length,13,'All tools opens on thirteen tiles'); assert.deepEqual([...a.el.querySelectorAll('.tm-group > small')].map(x=>x.textContent),['Every day','Exams and gaps','Syllabus and questions','School']); assert.ok(!a.el.querySelector('[data-tool][aria-selected=true]'),'no tool is open yet');
+  await a.click('House points',true); assert.ok(open('house')); await a.click('All tools',true); assert.ok(!open('house'),'All tools leads back to the tiles'); assert.deepEqual(a.crashed(),[]);
   // signing out removes the class lists kept on the phone, keeps unsent attendance
   a.dom.window.localStorage.setItem('pathshala.classLists.v1','{"u1|9|A":{"students":[]}}'); a.dom.window.localStorage.setItem('pathshala.attendanceQueue.v1','[{"id":"k@1","key":"k","uid":"u1","args":{}}]');
   await a.click('Logout'); assert.equal(a.dom.window.localStorage.getItem('pathshala.classLists.v1'),null); assert.ok(a.dom.window.localStorage.getItem('pathshala.attendanceQueue.v1'));
@@ -97,7 +102,7 @@ const period=(o)=>Object.assign({period:2,class:'9',section:'B',subject_id:'soc'
       months:[{month:'2026-12',opened:4,closed:0,quizzes:0}]})});
   assert.deepEqual(a.crashed(),[]); t=a.el.textContent;
   assert.ok(t.includes('Needs attention') && t.includes('Attendance not marked1 of 22') && t.includes('1 of 25'),t.slice(0,400));
-  assert.deepEqual(a.nav(),['Attention','School','Analytics','Staff']);
+  assert.deepEqual(a.nav(),['Attention','School','Staff','All tools','Analytics']);
   assert.ok(t.includes('AnalyticsTeachers, students and classes'));
   // School = the class pages, not the teacher's entry screens
   await a.click('School',true); t=a.el.textContent; assert.deepEqual(a.crashed(),[]);
@@ -121,10 +126,16 @@ const period=(o)=>Object.assign({period:2,class:'9',section:'B',subject_id:'soc'
   await a.click('Class',true); assert.ok(a.el.textContent.includes('Class teacher: Ms Rao'));
   await a.click('All classes',true); assert.ok(a.el.textContent.includes('2 classes, 30 students'));
   // school tools: the principal gets no Marks, Attendance or Homework entry tabs
-  await a.click('Exam papers'); t=a.el.textContent; assert.deepEqual(a.crashed(),[]);
+  await a.click('Exams',true); t=a.el.textContent; assert.deepEqual(a.crashed(),[]);
   assert.ok(t.includes('Exam papers') && a.el.querySelector('button[data-tool="exams"]').getAttribute('aria-pressed')==='true' && !a.el.querySelector('button[data-tool="marks"]') && !a.el.querySelector('button[data-tool="attend"]') && a.el.querySelector('button[data-tool="gaps"]'),t.slice(0,400));
-  assert.deepEqual(a.nav(),['Attention','School','Analytics','Staff']);
+  assert.deepEqual(a.nav(),['Attention','School','Staff','All tools','Analytics']);
   await a.click('School',true); assert.ok(a.el.textContent.includes('2 classes, 30 students'));
+  // Stage 36: the principal has All tools in the same place as a teacher, with the same names in the same order, less the three entry tools
+  await a.click('All tools',true); assert.deepEqual(a.crashed(),[]);
+  assert.deepEqual([...a.el.querySelectorAll('[data-tool]')].map(b=>b.textContent),['Recordings','Exams','Learning gaps','Syllabus','Concept map','Questions','Mistake map','House points','Events']);
+  assert.ok(!a.el.querySelector('[data-tool][aria-selected=true]') && a.el.querySelector('h1').textContent==='All tools');
+  await a.click('Mistake map',true); assert.ok(a.el.querySelector('[data-tool=mistakes][aria-selected=true]') && a.el.querySelector('h1').textContent==='Mistake map'); assert.deepEqual(a.crashed(),[]);
+  await a.click('All tools'); assert.ok(!a.el.querySelector('[data-tool][aria-selected=true]'),'back to the menu');
   // from Needs attention, a class chip opens that class
   await a.click('Attention',true); assert.ok(a.el.textContent.includes('Needs attention'));
   await a.click('Attendance not marked'); { const chip=a.el.querySelector('[data-need="missing"] .os-chips button'); assert.equal(chip.textContent,'9-A'); await act(async()=>{ chip.dispatchEvent(new a.dom.window.MouseEvent('click',{bubbles:true})); }); await act(async()=>{ await new Promise(r=>setTimeout(r,60)); }); }
