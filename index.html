@@ -240,7 +240,7 @@
     @container (min-width:600px) { .cm { grid-template-columns:minmax(0, 1fr) 40px minmax(0, 1.05fr) 40px minmax(0, 1fr); align-items:center; } .cm-link { height:0; overflow:hidden; } .cm-wires { display:block; } }
     .ps-open .os-tabs.cm-chips { flex-wrap:wrap !important; overflow:visible; margin:0; padding:0; }
     .mm { container-type:inline-size; } .mm small { font-size:13.5px; font-weight:600; line-height:1.35; } .mm .cm-now b { font-family:inherit; font-size:17px; font-weight:750; line-height:1.35; } .mm-ways { display:grid; gap:18px; margin-top:16px; align-items:start; } @container (min-width:600px) { .mm-ways { grid-template-columns:minmax(0, 1fr) minmax(0, 1fr); } }
-    .cm-side button .mm-why { margin-top:7px; padding-top:7px; border-top:1px solid var(--pale); color:var(--text); font-weight:500; } .mm .cm-side > small { display:flex; align-items:center; gap:6px; font-size:15px; color:var(--ink); }
+    .cm-side button .mm-why { margin-top:7px; padding-top:7px; border-top:1px solid var(--pale); color:var(--text); font-weight:500; } .mm .cm-side button b { display:block; } .mm .cm-side > small { display:flex; align-items:center; gap:6px; font-size:15px; color:var(--ink); }
     .cm-list { display:grid; gap:8px; } [data-fold=roots] > :first-child { border-top:none !important; }
     .os-stage .cm-side > small { font-size:16px; } .os-stage .cm-side button b { font-size:16px; } .os-stage .cm-now b { font-size:24px; }
     @media (max-width:419px) { .kd-shelf > div { gap:2px; } .ps-kid .kd-shelf button { min-width:0 !important; } }
@@ -10775,7 +10775,7 @@ function MistakeMap({ klass }) {
   useEffect(()=>{ setCls(klass); setCh(null); setTopic(null); setTrail([]); }, [klass]);
   useEffect(()=>{ if (!all) return load(()=>db.rpc("get_syllabus", {}), setAll); }, [tick]);
   useEffect(()=>{
-    if (!ch) return; setTopics(null);
+    if (!ch || links) return;                      // a chapter already held is not asked for again when a mistake is tried again
     return load(async ()=>{
       const r = await Promise.all([db.rpc("question_bank_read", { p_chapter:ch.chapter_id }), from().or("from_chapter_id.eq." + ch.chapter_id + ",to_chapter_id.eq." + ch.chapter_id)]);
       const bad = r.find(x=>x.error); return bad || { data:r.map(x=>x.data || []) };
@@ -10799,7 +10799,7 @@ function MistakeMap({ klass }) {
   const subs = sortSubjects([...new Set(mine.map(r=>r.subject))]), curSub = subs.includes(sub) ? sub : subs[0] || "";
   const chapters = mine.filter(r=>r.subject === curSub).sort((a, b)=>a.chapter_no - b.chapter_no);
   const place = (id)=>{ const c = has.find(r=>r.chapter_id === id); return c ? { klass:String(c.class), subject:c.subject, no:c.chapter_no } : null; };
-  const where = (m, rel)=>{ const c = place(m.chapter), f = rel ? place(rel.chapter) : null; return topicTitle(m.topicName) + (c ? ". " + conceptPlace({ ch:c }, f ? { ch:f } : null) : ""); };
+  const where = (m, rel)=>{ const c = place(m.chapter), f = rel ? place(rel.chapter) : null; const t = topicTitle(m.topicName); return t + (c ? (t.endsWith("…") ? " " : ". ") + conceptPlace({ ch:c }, f ? { ch:f } : null) : ""); };
   // The mistakes of a topic that have a link, each once, the most linked first.
   const ofTopic = (id)=>{
     const by = {}; const put = (m, k)=>{ if (m.topic !== id) return; const x = by[m.id] = by[m.id] || { ...m, before:0, after:0 }; x[k]++; };
@@ -10808,7 +10808,7 @@ function MistakeMap({ klass }) {
   };
   // In the order they are taught.
   const bySchool = (a, b)=>{ const x = place(a.chapter) || {}, y = place(b.chapter) || {}; return x.klass - y.klass || String(x.subject).localeCompare(String(y.subject)) || x.no - y.no; };
-  const count = (m)=>[m.before ? "comes from " + m.before : "", m.after ? "leads to " + m.after : ""].filter(Boolean).join(", ").replace(/^./, c=>c.toUpperCase());
+  const count = (m)=>[m.before ? "can come from " + m.before : "", m.after ? "can lead to " + m.after : ""].filter(Boolean).join(", ").replace(/^./, c=>c.toUpperCase());
   const side = (dir)=>(near || []).filter(l=>l[(dir === "to" ? "from" : "to") + "_mistake_id"] === now.id).map(l=>linkEnd(l, dir)).sort(bySchool);
   const wait = <BankNote>Loading…</BankNote>, none = (t)=><BankNote>{t}</BankNote>, inTopic = topic && links ? ofTopic(topic.id) : [];
   const backLabel = !now ? (topic ? "Topics" : "Chapters") : trail.length > 1 ? "Back to the last mistake" : "Mistakes";
@@ -10822,10 +10822,10 @@ function MistakeMap({ klass }) {
       <div data-note="unchecked" style={{ fontSize:14, color:"var(--text)", lineHeight:1.5 }}><b>No teacher has checked these links yet.</b> {now ? "They say what is likely. Real exam results will show which ones hold." : topic ? "Tap a mistake to see where it can come from and what it can lead to. Mistakes with no link are not listed." : "See how a mistake in one topic can lead to a mistake in a later one."}</div>
       {err ? <BankNote again={()=>setTick(n=>n + 1)}>{err}</BankNote>
         : !ch ? (!all ? wait : chapters.length === 0 ? none("No chapters for this class yet.")
-            : <div className="os-rows">{chapters.map(r=><BankRow key={r.chapter_id} attr={{ "data-chapter":r.chapter_no }} onClick={()=>{ setTopic(null); setTrail([]); setCh(r); }} icon={r.chapter_no} title={r.chapter_name} sub={openCount(r.sub_concept_count || 0, "topic")} />)}</div>)
+            : <div className="os-rows">{chapters.map(r=><BankRow key={r.chapter_id} attr={{ "data-chapter":r.chapter_no }} onClick={()=>{ setTopic(null); setTrail([]); setTopics(null); setLinks(null); setCh(r); }} icon={r.chapter_no} title={r.chapter_name} sub={openCount(r.sub_concept_count || 0, "topic")} />)}</div>)
         : !topic ? (!topics || !links ? wait : topics.length === 0 ? none("This chapter has no topics yet.")
             : <div className="os-rows">{topics.map(t=>{ const n = ofTopic(t.id).length; return <BankRow key={t.id} attr={{ "data-topic":t.id }} onClick={()=>setTopic(t)} title={topicTitle(t.name)} sub={n ? openCount(n, "linked mistake") : "No links yet"} />; })}</div>)
-        : !now ? (inTopic.length === 0 ? none("No mistake in this topic is linked to another one yet.")
+        : !now ? (!links ? wait : inTopic.length === 0 ? none("No mistake in this topic is linked to another one yet.")
             : <div className="os-rows">{inTopic.map(m=><BankRow key={m.id} attr={{ "data-mistake":m.id }} onClick={()=>pick(m)} title={m.text} sub={count(m)} />)}</div>)
         : !near ? wait : (
           <React.Fragment>
