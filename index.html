@@ -34,20 +34,25 @@
     @keyframes spin { to { transform:rotate(360deg); } }
     input::placeholder, textarea::placeholder { color:#5B6478; opacity:1; }
     :focus-visible { outline:3px solid var(--navy); outline-offset:2px; }
-    .ps-top :focus-visible, .ps-login-brand :focus-visible { outline-color:#FFFFFF; }
+    .ps-top :focus-visible { outline-color:#FFFFFF; }
     ::-webkit-scrollbar { width:6px; height:6px; }
     ::-webkit-scrollbar-thumb { background:#A9B4CC; border-radius:4px; }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration:0.01ms !important; transition-duration:0.01ms !important; } }
 
     /* ── Sign-in ── */
-    .ps-login { min-height:100vh; display:flex; flex-direction:column; background:#FFFFFF; color:var(--ink); font-family:var(--body); }
-    .ps-login-brand { background:var(--navy); color:#FFFFFF; padding:calc(44px + env(safe-area-inset-top)) 24px 36px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; text-align:center; }
-    .ps-login-form { flex:1; display:flex; flex-direction:column; align-items:center; padding:28px 24px 24px; }
-    .ps-login-inner { width:100%; max-width:400px; display:flex; flex-direction:column; gap:18px; }
+    /* the sign-in page: the school gate at first light, with the form as a sheet over it */
+    .ps-login { position:relative; min-height:100vh; min-height:100dvh; display:flex; flex-direction:column; background:#FFFFFF; color:var(--ink); font-family:var(--body); --navy:#1a5d94; --ink:#10283d; --sub:#526575; --pale:#e2eef8; }
+    .ps-login-pic { height:clamp(210px, 41vh, 390px); background:#d79a78; overflow:hidden; } .ps-login-pic img { display:block; width:100%; height:100%; object-fit:cover; object-position:50% 40%; }
+    .ps-login-form { flex:1; position:relative; display:flex; flex-direction:column; align-items:center; margin-top:-26px; padding:26px 22px calc(20px + env(safe-area-inset-bottom)); border-radius:26px 26px 0 0; background:#FFFFFF; }
+    .ps-login-inner { width:100%; max-width:400px; display:flex; flex-direction:column; gap:18px; } .ps-login h1 { font-family:var(--head); font-size:27px; font-weight:650; letter-spacing:-.02em; line-height:1.15; }
+    .ps-login .in { width:100%; min-width:0; min-height:54px; padding:0 15px; border:1.5px solid #a9c0d2; border-radius:14px; background:#FFFFFF; color:var(--ink); font-family:var(--body); font-size:16px; } .ps-login .in.bad { border-color:#B42318; }
+    .ps-login .go { display:flex; align-items:center; justify-content:center; gap:10px; min-height:56px; border:none; border-radius:16px; background:var(--navy); color:#FFFFFF; font-family:var(--body); font-size:17px; font-weight:700; box-shadow:0 3px 0 #0f3c60; cursor:pointer; } .ps-login .go:disabled { opacity:.7; cursor:not-allowed; }
+    .ps-login .eye { display:grid; place-items:center; flex:none; width:54px; min-height:54px; border:none; border-radius:14px; background:var(--pale); color:var(--navy); cursor:pointer; }
+    .ps-login .tip { display:flex; gap:10px; align-items:flex-start; color:var(--sub); font-size:14px; line-height:1.45; } .ps-login .tip svg { flex:none; margin-top:1px; color:var(--navy); }
+    @media (max-height:620px) and (max-width:899px) { .ps-login-pic { height:158px; } .ps-login-inner { gap:14px; } }
     @media (min-width:900px) {
-      .ps-login { flex-direction:row; }
-      .ps-login-brand { flex:1; padding:48px; }
-      .ps-login-form { flex:1; justify-content:center; padding:48px; }
+      .ps-login { min-height:100vh; flex-direction:row; align-items:center; padding:24px; } .ps-login-pic { position:absolute; inset:0; height:auto; } .ps-login-pic img { object-position:45% 60%; }
+      .ps-login-form { flex:none; width:442px; margin:0; padding:34px 30px 30px; border-radius:26px; box-shadow:0 2px 0 #cfdce6, 0 26px 60px -18px rgba(16,40,61,.55); } .ps-login h1 { font-size:33px; }
     }
 
     /* ── App shell: bottom tabs on a phone, a rail on a tablet, a sidebar on a computer ── */
@@ -1160,68 +1165,45 @@ function LoginScreen({ onLogin }) {
 
   return (
     <div className="ps-login">
-      <div className="ps-login-brand">
-        <div aria-hidden="true" style={{ width:76, height:76, borderRadius:"50%", background:"white", color:UI.navy, display:"flex", alignItems:"center",
-          justifyContent:"center", fontFamily:fontHead, fontSize:36, fontWeight:700 }}>S</div>
-        <div>
-          <h1 style={{ fontFamily:fontHead, fontSize:"clamp(28px, 5vw, 40px)", fontWeight:700, letterSpacing:-0.5, lineHeight:1.15 }}>St. Stephen's School</h1>
-          <div style={{ fontSize:14, fontWeight:700, letterSpacing:2.5, textTransform:"uppercase", color:UI.onNavy, marginTop:8 }}>Pathshala</div>
-        </div>
-      </div>
+      <picture className="ps-login-pic">
+        <source media="(min-width:900px)" srcSet="/img/gate-l.webp" />
+        <img src="/img/gate-p.webp" alt="" />
+      </picture>
 
-      <div className="ps-login-form">
+      <main className="ps-login-form">
         <form className="ps-login-inner" onSubmit={e=>{ e.preventDefault(); handleSignIn(); }} noValidate>
           <div>
-            <h2 style={{ fontFamily:fontHead, fontSize:26, fontWeight:700, letterSpacing:-0.3 }}>Sign in</h2>
-            <div style={{ fontSize:14, color:UI.sub, marginTop:4 }}>For teachers, parents and students</div>
+            <h1>St. Stephen's School</h1>
+            <div style={{ fontSize:15, color:UI.sub, marginTop:4 }}>Pathshala, for teachers, parents and students</div>
           </div>
 
           <div style={{ display:"flex", flexDirection:"column", gap:6 }}>
             <label htmlFor="login-id" style={{ fontSize:14, fontWeight:700 }}>Login ID</label>
-            <input id="login-id" type="text" value={loginId} onChange={e=>{ setLoginId(e.target.value); setError(""); }}
-              placeholder="For example GA1726" autoCapitalize="none" autoCorrect="off" autoComplete="username" spellCheck={false}
-              style={{ minHeight:52, padding:"0 14px", borderRadius:8, width:"100%", border:"1.5px solid " + (error ? UI.bad : UI.ink),
-                background:"white", color:UI.ink, fontSize:16, fontFamily:font }} />
+            <input id="login-id" className={error ? "in bad" : "in"} type="text" value={loginId} onChange={e=>{ setLoginId(e.target.value); setError(""); }}
+              placeholder="For example GA1726" autoCapitalize="none" autoCorrect="off" autoComplete="username" spellCheck={false} />
           </div>
 
           <div style={{ display:"flex", flexDirection:"column", gap:6 }}>
             <label htmlFor="login-pwd" style={{ fontSize:14, fontWeight:700 }}>Password</label>
             <div style={{ display:"flex", gap:8 }}>
-              <input id="login-pwd" type={showPwd?"text":"password"} value={pwd}
-                onChange={e=>{ setPwd(e.target.value); setError(""); }}
-                placeholder="Your password" autoComplete="current-password"
-                style={{ flex:1, minWidth:0, minHeight:52, padding:"0 14px", borderRadius:8, border:"1.5px solid " + (error ? UI.bad : UI.ink),
-                  background:"white", color:UI.ink, fontSize:16, fontFamily:font }} />
-              <button type="button" onClick={()=>setShowPwd(p=>!p)} aria-label={showPwd ? "Hide password" : "Show password"} aria-pressed={showPwd}
-                style={{ width:52, minHeight:52, borderRadius:8, background:UI.pale, color:UI.navy, border:"1px solid " + UI.navy,
-                  display:"flex", alignItems:"center", justifyContent:"center", cursor:"pointer" }}><Ic n={showPwd ? "eyeoff" : "eye"} /></button>
+              <input id="login-pwd" className={error ? "in bad" : "in"} type={showPwd?"text":"password"} value={pwd}
+                onChange={e=>{ setPwd(e.target.value); setError(""); }} placeholder="Your password" autoComplete="current-password" />
+              <button type="button" className="eye" onClick={()=>setShowPwd(p=>!p)} aria-label={showPwd ? "Hide password" : "Show password"} aria-pressed={showPwd}><Ic n={showPwd ? "eyeoff" : "eye"} /></button>
             </div>
           </div>
 
           {error && (
             <div role="alert" style={{ display:"flex", gap:10, alignItems:"flex-start", background:UI.badBg, border:"1.5px solid " + UI.bad,
-              borderRadius:8, padding:"10px 14px", color:UI.bad, fontSize:14, fontWeight:600, lineHeight:1.4 }}>
+              borderRadius:14, padding:"10px 14px", color:UI.bad, fontSize:14, fontWeight:600, lineHeight:1.4 }}>
               <span style={{ marginTop:1 }}><Ic n="warn" s={18} /></span><span>{error}</span>
             </div>
           )}
 
-          <button type="submit" disabled={loading}
-            style={{ minHeight:56, borderRadius:8, border:"none", cursor:loading?"not-allowed":"pointer",
-              background:UI.navy, color:"white", fontSize:17, fontWeight:800, fontFamily:font,
-              display:"flex", alignItems:"center", justifyContent:"center", gap:10, opacity:loading?0.7:1 }}>
-            {loading ? "Signing in…" : "Sign in"}{!loading && <Ic n="arrow" w={2.4} />}
-          </button>
+          <button type="submit" className="go" disabled={loading}>{loading ? "Signing in…" : "Sign in"}{!loading && <Ic n="arrow" w={2.4} />}</button>
 
-          <div style={{ display:"flex", alignItems:"flex-start", gap:10, padding:"12px 14px", borderRadius:8, background:UI.pale,
-            border:"1px solid " + UI.navy, fontSize:14, lineHeight:1.45 }}>
-            <span style={{ color:UI.navy, marginTop:1 }}><Ic n="key" s={18} /></span>
-            <span>Your login ID and first password come from the school.</span>
-          </div>
+          <div className="tip"><Ic n="key" s={18} /><span>Your login ID and first password come from the school.</span></div>
         </form>
-        <div style={{ marginTop:"auto", paddingTop:24, textAlign:"center", color:UI.sub, fontSize:13 }}>
-          St. Stephen's School · Pathshala
-        </div>
-      </div>
+      </main>
     </div>
   );
 }

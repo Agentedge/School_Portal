@@ -99,7 +99,8 @@ const period=(o)=>Object.assign({period:2,class:'9',section:'B',subject_id:'soc'
   // School = the class pages, not the teacher's entry screens
   await a.click('School',true); t=a.el.textContent; assert.deepEqual(a.crashed(),[]);
   assert.ok(t.includes('2 classes, 30 students') && t.includes('Learning gaps') && t.includes('9-T') && t.includes('No attendance yet') && t.includes('13 topics to fix') && !t.includes('Teacher Admin Panel'),t.slice(0,500));
-  await a.click('9-T5 students'); t=a.el.textContent; assert.deepEqual(a.crashed(),[]);
+  await a.click(new Date().getDay()===0 ? '9-T5 students' : '9-TNot marked today');   // nobody marks on a Sunday
+  t=a.el.textContent; assert.deepEqual(a.crashed(),[]);
   assert.ok(t.includes('Class 9-T') && t.includes('Class teacher: Ms Rao') && t.includes('1. TEST Student One') && t.includes('50% present') && t.includes('4 topic(s) to fix'),t.slice(0,600));
   await a.click('Teachers'); t=a.el.textContent; assert.ok(t.includes('Mathematics') && t.includes('No teacher') && t.includes('Change this in Staff'));
   await a.click('Exams'); t=a.el.textContent; assert.ok(t.includes('class average 69%') && t.includes('TEST paper') && t.includes('4 of 5 (80%) sheets marked'),t.slice(0,900));
