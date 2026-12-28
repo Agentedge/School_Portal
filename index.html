@@ -239,7 +239,8 @@
     .cm-link { height:34px; display:grid; place-items:center; color:var(--navy); } .cm-link span { transform:rotate(90deg); display:grid; }
     @container (min-width:600px) { .cm { grid-template-columns:minmax(0, 1fr) 40px minmax(0, 1.05fr) 40px minmax(0, 1fr); align-items:center; } .cm-link { height:0; overflow:hidden; } .cm-wires { display:block; } }
     .ps-open .os-tabs.cm-chips { flex-wrap:wrap !important; overflow:visible; margin:0; padding:0; }
-    .cm-side button .cm-why { margin-top:7px; padding-top:7px; border-top:1px solid var(--pale); color:var(--text); font-weight:500; } .cm-now.long b { font-family:inherit; font-size:17px; font-weight:750; line-height:1.35; }
+    .mm { container-type:inline-size; } .mm small { font-size:13.5px; font-weight:600; line-height:1.35; } .mm .cm-now b { font-family:inherit; font-size:17px; font-weight:750; line-height:1.35; } .mm-ways { display:grid; gap:18px; margin-top:16px; align-items:start; } @container (min-width:600px) { .mm-ways { grid-template-columns:minmax(0, 1fr) minmax(0, 1fr); } }
+    .cm-side button .mm-why { margin-top:7px; padding-top:7px; border-top:1px solid var(--pale); color:var(--text); font-weight:500; } .mm .cm-side > small { display:flex; align-items:center; gap:6px; font-size:15px; color:var(--ink); }
     .cm-list { display:grid; gap:8px; } [data-fold=roots] > :first-child { border-top:none !important; }
     .os-stage .cm-side > small { font-size:16px; } .os-stage .cm-side button b { font-size:16px; } .os-stage .cm-now b { font-size:24px; }
     @media (max-width:419px) { .kd-shelf > div { gap:2px; } .ps-kid .kd-shelf button { min-width:0 !important; } }
@@ -10478,50 +10479,43 @@ function conceptRoots(x) {
   [...seen].sort((a, b)=>a.id - b.id).forEach(t=>{ (by[t.ch.klass] = by[t.ch.klass] || []).push(t); });
   return { n:seen.size, by:Object.keys(by).sort((a, b)=>a - b).map(k=>({ klass:k, topics:by[k] })) };
 }
-// One thing in the middle, what comes before it and what comes after it, with lines between them. The concept map and the mistake map draw with it.
-// attr names the kind ("topic", "mistake"); before and after are { name, title, none, list:[{ id, text, place, why }] }.
-function LinkPicture({ draw, attr, now, before, after, long, onPick }) {
+function ConceptPicture({ x, onPick }) {
   const box = useRef(null);
   const [wires, setWires] = useState([]);
-  // The lines beside each other run from the middle of every box to the one in the middle, wherever the boxes stand.
+  // The lines beside each other run from the middle of every box to the topic, wherever the boxes stand.
   useEffect(()=>{
     const el = box.current; if (!el) return;
-    const line = ()=>{
-      const o = el.getBoundingClientRect(), mid = el.querySelector(".cm-now").getBoundingClientRect(), my = mid.top + mid.height / 2 - o.top, out = [];
-      el.querySelectorAll(".cm-side button").forEach(b=>{
-        const r = b.getBoundingClientRect(), y = r.top + r.height / 2 - o.top, left = r.left < mid.left, x1 = (left ? r.right : mid.right) - o.left, x2 = (left ? mid.left : r.left) - o.left, m = (x1 + x2) / 2;
+    const draw = ()=>{
+      const o = el.getBoundingClientRect(), now = el.querySelector(".cm-now").getBoundingClientRect(), my = now.top + now.height / 2 - o.top, out = [];
+      el.querySelectorAll("[data-topic]").forEach(b=>{
+        const r = b.getBoundingClientRect(), y = r.top + r.height / 2 - o.top, left = r.left < now.left, x1 = (left ? r.right : now.right) - o.left, x2 = (left ? now.left : r.left) - o.left, m = (x1 + x2) / 2;
         out.push("M" + x1 + " " + (left ? y : my) + "C" + m + " " + (left ? y : my) + " " + m + " " + (left ? my : y) + " " + x2 + " " + (left ? my : y));
       });
       setWires(w=>w.join() === out.join() ? w : out);
     };
-    line(); if (typeof ResizeObserver !== "function") return;
-    const ro = new ResizeObserver(line); ro.observe(el); el.querySelectorAll(".cm-side").forEach(n=>ro.observe(n)); return ()=>ro.disconnect();
-  }, [now.id, before.list.length, after.list.length]);
-  const side = (g)=>(
-      <div className="cm-side" data-side={g.name}>
-        <small>{g.title}</small>
+    draw(); if (typeof ResizeObserver !== "function") return;
+    const ro = new ResizeObserver(draw); ro.observe(el); el.querySelectorAll(".cm-side").forEach(n=>ro.observe(n)); return ()=>ro.disconnect();
+  }, [x]);
+  const side = (list, title, none, name)=>(
+      <div className="cm-side" data-side={name}>
+        <small>{title}</small>
         <div className="cm-list">
-          {g.list.map(t=><button key={t.id} {...{ ["data-" + attr]:t.id }} onClick={()=>onPick(t.id)}><b>{t.text}</b><small>{t.place}</small>{t.why && <small className="cm-why">{t.why}</small>}</button>)}
-          {g.list.length === 0 && <div className="cm-none">{g.none}</div>}
+          {list.map(t=><button key={t.id} data-topic={t.id} onClick={()=>onPick(t)}><b>{t.name}</b><small>{conceptPlace(t, x)}</small></button>)}
+          {list.length === 0 && <div className="cm-none">{none}</div>}
         </div>
       </div>);
   const arrow = <div className="cm-link" aria-hidden="true"><span><Ic n="arrow" s={24} w={2.4} /></span></div>;
   return (
-    <div className="cm-box" data-draw={draw}>
+    <div className="cm-box" data-draw="concepts">
       <div className="cm" ref={box}>
         <svg className="cm-wires" aria-hidden="true">{wires.map((d, i)=><path key={i} d={d} fill="none" stroke="currentColor" strokeWidth="2.5" />)}</svg>
-        {side(before)}
+        {side(x.needs, "Learn first", "No topic before this one.", "needs")}
         {arrow}
-        <div className={"cm-now" + (long ? " long" : "")} {...{ ["data-" + attr + "-now"]:now.id }} role="status"><b>{now.text}</b><small>{now.place}</small></div>
+        <div className="cm-now" data-topic-now={x.id} role="status"><b>{x.name}</b><small>{conceptPlace(x)}</small></div>
         {arrow}
-        {side(after)}
+        {side(x.leads, "Leads to", "No later topic up to Class 10.", "leads")}
       </div>
     </div>);
-}
-function ConceptPicture({ x, onPick }) {
-  const list = (l)=>l.map(t=>({ id:t.id, text:t.name, place:conceptPlace(t, x) }));
-  return <LinkPicture draw="concepts" attr="topic" now={{ id:x.id, text:x.name, place:conceptPlace(x) }} onPick={id=>onPick(x.needs.concat(x.leads).find(t=>t.id === id))}
-    before={{ name:"needs", title:"Learn first", none:"No topic before this one.", list:list(x.needs) }} after={{ name:"leads", title:"Leads to", none:"No later topic up to Class 10.", list:list(x.leads) }} />;
 }
 // klass, subject and no fix the chapter (Study); without them the page has its own pickers. pickClass lets the reader change the class.
 function ConceptMap({ klass, subject, no, title, pickClass=false }) {
@@ -10714,6 +10708,25 @@ async function walkMistakes(id, dir) {
   }
   return found;
 }
+// The mistake on top, then the two ways under it: side by side where there is room. The mistake stays in sight however long the lists are.
+function MistakePicture({ now, place, from, to, onPick }) {
+  const side = (name, title, none, list)=>(
+    <div className="cm-side" data-side={name}>
+      <small><span aria-hidden="true" style={{ display:"grid", color:"var(--navy)", transform:name === "from" ? "rotate(180deg)" : "none" }}><Ic n="arrow" s={18} w={2.4} /></span>{title}</small>
+      <div className="cm-list">
+        {list.map(m=><button key={m.id} data-mistake={m.id} onClick={()=>onPick(m)}><b>{m.text}</b><small>{place(m, now)}</small><small className="mm-why">{m.why}</small></button>)}
+        {list.length === 0 && <div className="cm-none">{none}</div>}
+      </div>
+    </div>);
+  return (
+    <div className="mm" data-draw="mistakes">
+      <div className="cm-now" data-mistake-now={now.id} role="status"><b>{now.text}</b><small>{place(now)}</small></div>
+      <div className="mm-ways">
+        {side("from", "Can come from", "No earlier mistake is linked to this one.", from)}
+        {side("to", "Can lead to", "No later mistake is linked to this one.", to)}
+      </div>
+    </div>);
+}
 function MistakeJourney({ now, place, onPick }) {
   const [way, setWay] = useState(null);
   const [state, setState] = useState("");
@@ -10795,7 +10808,6 @@ function MistakeMap({ klass }) {
   };
   const count = (m)=>[m.before ? "comes from " + m.before : "", m.after ? "leads to " + m.after : ""].filter(Boolean).join(", ").replace(/^./, c=>c.toUpperCase());
   const side = (dir)=>(near || []).filter(l=>l[(dir === "to" ? "from" : "to") + "_mistake_id"] === now.id).map(l=>linkEnd(l, dir));
-  const box = (l)=>l.map(m=>({ id:m.id, text:m.text, place:where(m, now), why:m.why }));
   const wait = <BankNote>Loading…</BankNote>, none = (t)=><BankNote>{t}</BankNote>, inTopic = topic && links ? ofTopic(topic.id) : [];
   const backLabel = !now ? (topic ? "Topics" : "Chapters") : trail.length > 1 ? "Back to the last mistake" : "Mistakes";
   return (
@@ -10815,9 +10827,7 @@ function MistakeMap({ klass }) {
             : <div className="os-rows">{inTopic.map(m=><BankRow key={m.id} attr={{ "data-mistake":m.id }} onClick={()=>pick(m)} title={m.text} sub={count(m)} />)}</div>)
         : !near ? wait : (
           <React.Fragment>
-            <LinkPicture key={now.id} draw="mistakes" attr="mistake" long now={{ id:now.id, text:now.text, place:where(now) }} onPick={id=>pick(side("from").concat(side("to")).find(m=>m.id === id))}
-              before={{ name:"from", title:"Can come from", none:"No earlier mistake is linked to this one.", list:box(side("from")) }}
-              after={{ name:"to", title:"Can lead to", none:"No later mistake is linked to this one.", list:box(side("to")) }} />
+            <MistakePicture now={now} place={where} from={side("from")} to={side("to")} onPick={pick} />
             <MistakeJourney key={"j" + now.id} now={now} place={place} onPick={pick} />
           </React.Fragment>)}
     </div>);
