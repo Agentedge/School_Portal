@@ -8,6 +8,9 @@ const React=require('react'), RDC=require('react-dom/client'), {act}=require('re
 const MAP=fs.readFileSync(path.join(__dirname,'..','img','concept-map-1.json'),'utf8');
 function chain(result){ const p=new Proxy(function(){},{ get:(t,k)=> k==='then' ? (res,rej)=>Promise.resolve(result).then(res,rej)
   : (k==='single'||k==='maybeSingle') ? ()=>Promise.resolve({data:Array.isArray(result.data)?(result.data[0]||null):result.data,error:null}) : ()=>p }); return p; }
+// biz_001.mistake_links as the page asks for it: .select(cols).or('a.eq.x,b.eq.x') or .in(col, ids)
+function linkRows(rows,calls){ let f=()=>true, cols=[]; const q={ select:(c)=>{ cols=c.split(','); return q; }, or:(s)=>{ const p=s.split(',').map(x=>x.split('.eq.')); f=r=>p.some(([k,v])=>r[k]===v); return q; }, in:(k,l)=>{ f=r=>l.includes(r[k]); return q; },
+  then:(res,rej)=>{ calls.push(['mistake_links read',cols]); return (boot.offline?Promise.reject(new Error('offline')):Promise.resolve({data:rows.filter(f).map(r=>Object.fromEntries(cols.map(c=>[c,r[c]]))),error:null})).then(res,rej); } }; return q; }
 async function boot(role, rpc){
   const dom=new JSDOM('<!doctype html><html><body><div id="loading"></div><div id="root"></div></body></html>',{url:'https://localhost/',pretendToBeVisual:true});
   global.window=dom.window; global.document=dom.window.document; global.IS_REACT_ACT_ENVIRONMENT=true;
@@ -18,7 +21,7 @@ async function boot(role, rpc){
       onAuthStateChange:()=>({data:{subscription:{unsubscribe(){}}}}), signOut:()=>{ signedOut=true; return Promise.resolve({error:null}); },
       signInWithPassword:()=>Promise.resolve({data:{session:{user:{id:'u1'}}},error:null}) },
     rpc:(n,a)=>{ calls.push([n,a]); const all=Object.assign({get_user_role:()=>role},rpc); return Promise.resolve({data:all[n]?all[n](a):null,error:null}); },
-    from:(tbl)=>chain({data:tbl==='teacher_assignments'?[{class:'9',section:'A',role:'Subject Teacher'},{class:'9',section:'B',role:'Subject Teacher'}]:tbl==='student_profiles'?[{class:'9'}]:[],error:null}),
+    from:(tbl)=>tbl==='mistake_links'?linkRows(rpc.mistake_links||[],calls):chain({data:tbl==='teacher_assignments'?[{class:'9',section:'A',role:'Subject Teacher'},{class:'9',section:'B',role:'Subject Teacher'}]:tbl==='student_profiles'?[{class:'9'}]:[],error:null}),
     storage:{ from:()=>chain({data:[],error:null}) }, functions:{ invoke:()=>Promise.resolve({data:null,error:null}) } };
   dom.window.supabase={ createClient:()=>db };
   dom.window.fetch=(u)=>{ calls.push(['fetch',u]); return boot.offline ? Promise.reject(new Error('offline')) : Promise.resolve({ok:true,json:()=>Promise.resolve(JSON.parse(MAP))}); };
@@ -65,7 +68,7 @@ const period=(o)=>Object.assign({period:2,class:'9',section:'B',subject_id:'soc'
   // the bottom bar opens the tools too, and Sakha from a card lands on Sakha
   await a.click('Sakha',true); assert.ok(open('sakha')); assert.deepEqual(a.crashed(),[]);
   await a.click('Today',true); await a.click('All tools',true);
-  assert.equal(a.el.querySelectorAll('[data-tool]').length,11,'All tools opens on eleven tiles'); assert.ok(!a.el.querySelector('[data-tool][aria-selected=true]'),'no tool is open yet');
+  assert.equal(a.el.querySelectorAll('[data-tool]').length,12,'All tools opens on twelve tiles'); assert.ok(!a.el.querySelector('[data-tool][aria-selected=true]'),'no tool is open yet');
   await a.click('Points',true); assert.ok(open('house')); await a.click('All tools',true); assert.ok(!open('house'),'All tools leads back to the tiles'); assert.deepEqual(a.crashed(),[]);
   // signing out removes the class lists kept on the phone, keeps unsent attendance
   a.dom.window.localStorage.setItem('pathshala.classLists.v1','{"u1|9|A":{"students":[]}}'); a.dom.window.localStorage.setItem('pathshala.attendanceQueue.v1','[{"id":"k@1","key":"k","uid":"u1","args":{}}]');
@@ -184,5 +187,33 @@ const period=(o)=>Object.assign({period:2,class:'9',section:'B',subject_id:'soc'
   a=await boot('Teacher',{teacher_today:()=>({date:'2026-12-09',weekday:3,max_period:7,timetable_slots:0,to_review:0,periods:[],classes:[]}),get_syllabus:()=>{ throw new Error('boom'); }}); await a.click('All tools',true); await tap(a,'[data-tool=questions]'); assert.ok(a.el.textContent.includes('Check your connection') && a.el.textContent.includes('Try again'));
   a=await boot('Student',{family_overview:()=>({role:'Student',house_totals:[],children:[]})}); await a.click('Study',true); assert.ok(!a.el.querySelector('[data-bank]') && !a.db.calls.some(c=>c[0]==='question_bank_read'));
   console.log('5 ok  question bank: right answer, mistakes grouped, hint, closed questions named; reading only; not in the student login');
+
+  // 6. The mistake map: the file is whole and goes one way; a teacher walks it both ways and sees the whole journey; reading only; not for students.
+  const QG=path.join(__dirname,'..','tools','core','qgen'), L=fs.readFileSync(path.join(QG,'mistake_map','all_links.tsv'),'utf8').trim().split('\n').map(x=>x.split('\t'));
+  assert.equal(L.length,5394); assert.equal(new Set(L.map(x=>x[0]+' '+x[1])).size,5394); assert.ok(L.every(x=>x.length===4 && /^[01]$/.test(x[2]) && x[3].length>14 && x[0]!==x[1]));
+  const cls={}; fs.readdirSync(path.join(QG,'batches')).filter(f=>f.endsWith('.json')).forEach(f=>{ const b=JSON.parse(fs.readFileSync(path.join(QG,'batches',f),'utf8')); b.topics.forEach(x=>x.mistakes.forEach(m=>{ cls[m.code]=b.class; })); });
+  assert.ok(L.every(x=>cls[x[0]] && cls[x[1]] && cls[x[0]]<=cls[x[1]]),'both mistakes exist and a link never goes back a class');
+  const nx={}, st={}; L.forEach(x=>{ (nx[x[0]]=nx[x[0]]||[]).push(x[1]); }); const round=(c)=>{ if (st[c]===1) return true; if (st[c]===2) return false; st[c]=1; const h=(nx[c]||[]).some(round); st[c]=2; return h; }; assert.ok(!Object.keys(nx).some(round),'no mistake leads back to itself');
+  const sql=fs.readFileSync(path.join(__dirname,'..','sql','068_mistake_links.sql'),'utf8'); assert.ok(/ENABLE ROW LEVEL SECURITY/.test(sql) && /REVOKE ALL ON biz_001\.mistake_links FROM PUBLIC, anon, authenticated;\s*GRANT SELECT ON biz_001\.mistake_links TO authenticated;/.test(sql));
+  const end={ a:['a','Takes 0 as a counting number','ta','Whole numbers','c6'], b:['b','Drops the sign of a negative number','t1','Integers on the number line','c7'], c:['c','Adds the powers of unlike bases','t2','Laws of exponents','c7'], d:['d','Loses a root of the equation','td','Quadratic equations','c10'] };
+  const lk=(f,g,why)=>{ const o={why}; [['from',end[f]],['to',end[g]]].forEach(([s,e])=>{ o[s+'_mistake_id']=e[0]; o[s+'_mistake']=e[1]; o[s+'_topic_id']=e[2]; o[s+'_topic']=e[3]; o[s+'_chapter_id']=e[4]; }); return o; };
+  const links=[lk('a','b','Why a to b'),lk('b','c','Why b to c'),lk('c','d','Why c to d')];
+  const chs6=(x)=>[{chapter_id:'c6',class:6,subject:'Mathematics',chapter_no:2,chapter_name:'Whole Numbers',sub_concept_count:1},{chapter_id:'c7',class:9,subject:'Mathematics',chapter_no:1,chapter_name:'Integers',sub_concept_count:3},{chapter_id:'c10',class:10,subject:'Mathematics',chapter_no:5,chapter_name:'Quadratic Equations',sub_concept_count:1},{chapter_id:'e1',class:9,subject:'English',chapter_no:1,chapter_name:'A lesson'}];
+  const mine6={teacher_today:()=>({date:'2026-12-09',weekday:3,max_period:7,timetable_slots:0,to_review:0,periods:[],classes:[]}),get_syllabus:chs6,question_bank_read:()=>[{id:'t1',name:'Integers on the number line',questions:12,open:12},{id:'t2',name:'Laws of exponents',questions:12,open:12},{id:'t3',name:'A quiet topic',questions:12,open:12}],mistake_links:links};
+  const ids=(b,n)=>[...b.el.querySelectorAll('[data-side='+n+'] [data-mistake]')].map(x=>x.getAttribute('data-mistake')).join();
+  a=await boot('Teacher',mine6); const w6=a.db.calls.length;
+  await a.click('All tools',true); await tap(a,'[data-tool=mistakes]'); t=a.el.textContent; assert.deepEqual(a.crashed(),[]); assert.ok(t.includes('Mistake map') && t.includes('Integers') && !t.includes('English') && t.includes('No teacher has checked these links yet'),t.slice(0,400));
+  await tap(a,'[data-chapter="1"]'); t=a.el.textContent; assert.ok(t.includes('1 linked mistake') && t.includes('A quiet topicNo links yet'),t.slice(0,400));
+  await tap(a,'[data-topic=t1]'); t=a.el.textContent; assert.ok(t.includes('Drops the sign of a negative numberCan come from 1 mistake, can lead to 1 mistake'),t.slice(0,400));
+  await tap(a,'[data-mistake=b]'); t=a.el.textContent; assert.deepEqual(a.crashed(),[]); assert.equal(a.el.querySelector('[data-mistake-now]').getAttribute('data-mistake-now'),'b'); assert.equal(ids(a,'from'),'a'); assert.equal(ids(a,'to'),'c');
+  assert.ok(t.includes('Why a to b') && t.includes('Why b to c') && t.includes('Whole numbers. Class 6, chapter 2') && t.includes('Integers on the number line. Class 9, Mathematics, chapter 1'),t.slice(0,700));
+  await a.click('Show the whole journey'); assert.equal([...a.el.querySelectorAll('[data-journey=from] .pg-row')].length,1); assert.equal([...a.el.querySelectorAll('[data-journey=to] .pg-row')].length,2); assert.ok(a.el.querySelector('[data-journey=to]').textContent.includes('Class 10Loses a root of the equation'));
+  await tap(a,'[data-side=to] [data-mistake=c]'); assert.equal(ids(a,'from'),'b'); assert.equal(ids(a,'to'),'d'); assert.ok(!a.el.querySelector('[data-journey]'),'the journey belongs to one mistake');
+  await tap(a,'[data-side=to] [data-mistake=d]'); assert.ok(a.el.textContent.includes('No later mistake is linked to this one')); await a.click('Back to the previous mistake'); await a.click('Back to the previous mistake'); assert.equal(a.el.querySelector('[data-mistake-now]').getAttribute('data-mistake-now'),'b');
+  boot.offline=true; await a.click('Show the whole journey'); assert.ok(a.el.textContent.includes('Could not load the journey')); await tap(a,'[data-side=to] [data-mistake=c]'); assert.ok(a.el.textContent.includes('Could not load the mistake map. Check your connection')); await a.click('Try again'); boot.offline=false; await a.click('Try again'); assert.equal(ids(a,'to'),'d');
+  boot.offline=true; await tap(a,'[data-side=to] [data-mistake=d]'); await a.click('Try again'); await a.click('Back to the previous mistake'); boot.offline=false; await a.click('Try again'); await a.click('Back to the previous mistake'); await a.click('Mistakes',true); assert.ok(a.el.querySelector('[data-mistakes=list] [data-mistake=b]') && !a.el.textContent.includes('No mistake in this topic'),'a failed try leaves the chapter as it was'); await a.click('Topics',true); await tap(a,'[data-topic=t3]'); assert.ok(a.el.textContent.includes('No mistake in this topic is linked')); await a.click('Topics',true); await a.click('Chapters',true); assert.ok(a.el.querySelector('[data-mistakes=chapters]')); assert.deepEqual(a.crashed(),[]);
+  assert.ok(a.db.calls.slice(w6).every(c=>/^(get_|question_bank_read|mistake_links read|teacher_today|class_page|fetch|activity_log)/.test(c[0])),'reads only: '+a.db.calls.slice(w6).map(c=>c[0]).join());
+  a=await boot('Student',{family_overview:()=>({role:'Student',house_totals:[],children:[]})}); await a.click('Study',true); assert.ok(!a.el.querySelector('[data-mistakes]') && !a.el.textContent.includes('Mistake map') && !a.db.calls.some(c=>c[0]==='mistake_links read'));
+  console.log('6 ok  mistake map: 5,394 links, no loops, never back a class; both ways, the whole journey, no signal; reading only; not in the student login');
   process.exit(0);
 })().catch(e=>{ say('FAILED',e); process.exit(1); });

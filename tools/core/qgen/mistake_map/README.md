@@ -25,4 +25,5 @@ waiting line that points at its topics. Links to Class 10 can be made at once wh
 - `python3 check_map.py after <class> "<subject>" <topic> ...` lists the later topics, up to four steps on, with their mistakes.
 - `python3 check_map.py waiting` lists the waiting lines and says which can now be filled in.
 
-Nothing here is in the database. Loading it needs a new table and the owner's yes.
+In the database since 28 Dec 2026, on the owner's yes: table `biz_001.mistake_links` (`sql/068_mistake_links.sql`), read by teachers and the principal on
+the Mistake map page. After a change here: `python3 check_map.py`, `python3 table.py` (writes `all_links.tsv`), then load that file again as the SQL file says.

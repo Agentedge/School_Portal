@@ -244,6 +244,8 @@
     .cm-link { height:34px; display:grid; place-items:center; color:var(--navy); } .cm-link span { transform:rotate(90deg); display:grid; }
     @container (min-width:600px) { .cm { grid-template-columns:minmax(0, 1fr) 40px minmax(0, 1.05fr) 40px minmax(0, 1fr); align-items:center; } .cm-link { height:0; overflow:hidden; } .cm-wires { display:block; } }
     .ps-open .os-tabs.cm-chips { flex-wrap:wrap !important; overflow:visible; margin:0; padding:0; }
+    .mm { container-type:inline-size; } .mm small { font-size:13.5px; font-weight:600; line-height:1.35; } .mm .cm-now b { font-family:inherit; font-size:17px; font-weight:750; line-height:1.35; } .mm-ways { display:grid; gap:18px; margin-top:16px; align-items:start; } @container (min-width:600px) { .mm-ways { grid-template-columns:minmax(0, 1fr) minmax(0, 1fr); } }
+    .cm-side button .mm-why { margin-top:7px; padding-top:7px; border-top:1px solid var(--pale); color:var(--text); font-weight:500; } .mm .cm-side button b { display:block; } .mm .cm-side > small { display:flex; align-items:center; gap:6px; font-size:15px; color:var(--ink); }
     .cm-list { display:grid; gap:8px; } [data-fold=roots] > :first-child { border-top:none !important; }
     .os-stage .cm-side > small { font-size:16px; } .os-stage .cm-side button b { font-size:16px; } .os-stage .cm-now b { font-size:24px; }
     @media (max-width:419px) { .kd-shelf > div { gap:2px; } .ps-kid .kd-shelf button { min-width:0 !important; } }
@@ -459,6 +461,7 @@ const ICONS = {
   eye:      <React.Fragment><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z" /><circle cx="12" cy="12" r="3" /></React.Fragment>,
   list:     <path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01" />,
   paper:    <React.Fragment><path d="M6 3h8l4 4v14H6z" /><path d="M14 3v4h4M9 12h6M9 16h6" /></React.Fragment>,
+  steps:    <React.Fragment><circle cx="5" cy="18" r="2.4" /><circle cx="12" cy="10" r="2.4" /><circle cx="19" cy="18" r="2.4" /><path d="M6.6 16.2 10.4 11.8M13.6 11.8l3.8 4.4M12 7.6V3.4" /></React.Fragment>,
   help:     <React.Fragment><circle cx="12" cy="12" r="9" /><path d="M9.4 9.4a2.7 2.7 0 1 1 3.9 2.4c-.9.5-1.3 1-1.3 1.9M12 17v.2" /></React.Fragment>,
   target:   <React.Fragment><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="5" /><circle cx="12" cy="12" r="1" /></React.Fragment>,
   flag:     <path d="M5 21V4M5 4h11l-2 4 2 4H5" />,
@@ -8003,7 +8006,7 @@ function AdminPanel({ assignment, assignments=[], asgIdx=0, onPickAssignment, ro
         <div>
           <h1 style={{ fontFamily:fontHead, fontSize:"clamp(26px, 5vw, 34px)", fontWeight:700, letterSpacing:-0.5, lineHeight:1.1, color:UI.ink }}>{toolName(tab)}</h1>
         </div>
-        {assignments.length>1 && !["concepts","questions"].includes(tab) && (
+        {assignments.length>1 && !["concepts","questions","mistakes"].includes(tab) && (
           <div style={{ display:"flex", flexDirection:"column", gap:6, flex:"1 1 100%", maxWidth:420 }}>
                         <select id="tools-class" aria-label="Class to work on" value={asgIdx} onChange={e=>requestAssignmentChange(Number(e.target.value))}
               style={{ width:"100%", minHeight:48, padding:"10px 12px", borderRadius:8, border:"1.5px solid " + UI.ink,
@@ -8016,7 +8019,7 @@ function AdminPanel({ assignment, assignments=[], asgIdx=0, onPickAssignment, ro
             </select>
           </div>
         )}
-        {assignments.length===1 && assignment && !["concepts","questions"].includes(tab) && (
+        {assignments.length===1 && assignment && !["concepts","questions","mistakes"].includes(tab) && (
           <div style={{ fontSize:14, fontWeight:800, padding:"8px 14px", borderRadius:20, background:UI.pale, color:UI.navy, border:"1px solid " + UI.navy }}>Class {assignment.class}-{assignment.section}</div>
         )}
       </div>
@@ -8062,7 +8065,8 @@ function AdminPanel({ assignment, assignments=[], asgIdx=0, onPickAssignment, ro
         <SyllabusTab assignment={assignment} role={role} showToast={showToast} />
       )}
 
-      {/* CONCEPT MAP — Stage 32: what each topic builds on, read only */}
+      {/* CONCEPT MAP, QUESTIONS, MISTAKE MAP — Stages 32, 33 and 35: any class, read only */}
+      {tab==="mistakes" && <MistakeMap klass={assignment && SYLLABUS_CLASSES.includes(String(assignment.class)) ? String(assignment.class) : "9"} />}
       {tab==="questions" && <QuestionBank klass={assignment && SYLLABUS_CLASSES.includes(String(assignment.class)) ? String(assignment.class) : "9"} />}
       {tab==="concepts" && <ConceptMap klass={assignment && SYLLABUS_CLASSES.includes(String(assignment.class)) ? String(assignment.class) : "9"} pickClass />}
 
@@ -9231,8 +9235,8 @@ function PgBack({ onClick, label }) {
   if (React.useContext(OpenCtx)) return <button className="os-back" onClick={onClick}><Ic n="back" s={18} w={2.2} />{label}</button>;
   return <button onClick={onClick} style={{ alignSelf:"flex-start", minHeight:44, padding:"6px 12px", borderRadius:20, border:"1.5px solid var(--soft)", background:"white", color:"var(--ink)", fontWeight:800, fontSize:13, cursor:"pointer", fontFamily:font }}>← {label}</button>;
 }
-const SCHOOL_TOOLS = [["exams","paper","Exam papers"],["gaps","target","Learning gaps"],["sakha","mic","Recordings"],["syllabus","list","Syllabus"],["concepts","map","Concept map"],["questions","help","Questions"],["house","trophy","House points"],["events","flag","Events"]];
-const TEACHER_TOOLS = [["marks","pen","Marks"],["attend","calendar","Attendance"],["homework","book","Homework"],["sakha","mic","Sakha"],["exams","paper","Exams"],["gaps","target","Gaps"],["syllabus","list","Syllabus"],["concepts","map","Concept map"],["questions","help","Questions"],["house","trophy","Points"],["events","flag","Events"]];
+const SCHOOL_TOOLS = [["exams","paper","Exam papers"],["gaps","target","Learning gaps"],["sakha","mic","Recordings"],["syllabus","list","Syllabus"],["concepts","map","Concept map"],["questions","help","Questions"],["mistakes","steps","Mistake map"],["house","trophy","House points"],["events","flag","Events"]];
+const TEACHER_TOOLS = [["marks","pen","Marks"],["attend","calendar","Attendance"],["homework","book","Homework"],["sakha","mic","Sakha"],["exams","paper","Exams"],["gaps","target","Gaps"],["syllabus","list","Syllabus"],["concepts","map","Concept map"],["questions","help","Questions"],["mistakes","steps","Mistake map"],["house","trophy","Points"],["events","flag","Events"]];
 
 // ─── Stage 23: Ask (the teacher's voice assistant) ───
 // Ask: the teacher speaks, the answer is read aloud. The phone records 16 kHz mono sound (the kind the
@@ -10602,6 +10606,32 @@ function QuestionCard({ q, no }) {
       {q.hint && <p className="qb-why"><b>Hint for the student.</b> {q.hint}</p>}
     </article>);
 }
+// One read at a time for the question and mistake pages: put(null) while it waits, then the rows, or a plain sentence on what went wrong.
+function useBankLoad(what) {
+  const [err, setErr] = useState("");
+  const lost = "Could not load the " + what + ". Check your connection.";
+  const load = (ask, put)=>{
+    let alive = true; setErr(""); put(null);
+    (async ()=>{
+      try {
+        const { data, error } = await ask();
+        if (!alive) return;
+        if (error) { console.error("[" + what + "]", error); setErr(/fetch|network/i.test(error.message || "") ? lost : dbErrText(error)); return; }
+        put(data || []);
+      } catch (e) { console.error("[" + what + "]", e); if (alive) setErr(lost); }
+    })();
+    return ()=>{ alive = false; };
+  };
+  return [err, setErr, load];
+}
+function BankRow({ attr, onClick, icon, title, sub }) {
+  return (
+    <div className="os-rowbox"><button className="os-row" {...attr} onClick={onClick}>
+      {icon != null && <span className="os-ic kd-no">{icon}</span>}
+      <span className="os-tx"><b>{title}</b><small>{sub}</small></span>
+      <span className="os-chev"><Ic n="chev" s={18} w={2.4} /></span></button></div>);
+}
+function BankNote({ children, again }) { return <Card><div style={{ fontSize:14, color:again ? "var(--text)" : "var(--sub)", marginBottom:again ? 10 : 0 }}>{children}</div>{again && <SoftBtn onClick={again}>Try again</SoftBtn>}</Card>; }
 function QuestionBank({ klass }) {
   const top = useRef(null), moved = useRef(false), back = useRef("");
   const [cls, setCls] = useState(klass);
@@ -10611,24 +10641,12 @@ function QuestionBank({ klass }) {
   const [topics, setTopics] = useState(null);
   const [topic, setTopic] = useState(null);
   const [list, setList] = useState(null);
-  const [err, setErr] = useState("");
+  const [err, setErr, load] = useBankLoad("questions");
   const [tick, setTick] = useState(0);
   useEffect(()=>{ setCls(klass); setCh(null); setTopic(null); }, [klass]);
-  const load = (what, args, put)=>{
-    let alive = true; setErr(""); put(null);
-    (async ()=>{
-      try {
-        const { data, error } = await db.rpc(what, args);
-        if (!alive) return;
-        if (error) { console.error("[questions]", error); setErr(/fetch|network/i.test(error.message || "") ? "Could not load the questions. Check your connection." : dbErrText(error)); return; }
-        put(data || []);
-      } catch (e) { console.error("[questions]", e); if (alive) setErr("Could not load the questions. Check your connection."); }
-    })();
-    return ()=>{ alive = false; };
-  };
-  useEffect(()=>load("get_syllabus", { p_class:Number(cls) }, setRows), [cls, tick]);
-  useEffect(()=>{ if (ch) return load("question_bank_read", { p_chapter:ch.chapter_id }, setTopics); }, [ch, tick]);
-  useEffect(()=>{ if (ch && topic) return load("question_bank_read", { p_chapter:ch.chapter_id, p_topic:topic.id }, setList); }, [topic, tick]);
+  useEffect(()=>load(()=>db.rpc("get_syllabus", { p_class:Number(cls) }), setRows), [cls, tick]);
+  useEffect(()=>{ if (ch) return load(()=>db.rpc("question_bank_read", { p_chapter:ch.chapter_id }), setTopics); }, [ch, tick]);
+  useEffect(()=>{ if (ch && topic) return load(()=>db.rpc("question_bank_read", { p_chapter:ch.chapter_id, p_topic:topic.id }), setList); }, [topic, tick]);
   // A step in opens at its top; a step back lands on the row it came from.
   useEffect(()=>{
     const el = top.current, from = back.current; back.current = ""; if (!moved.current) { moved.current = true; return; }
@@ -10638,13 +10656,8 @@ function QuestionBank({ klass }) {
 
   const has = (rows || []).filter(r=>CONCEPT_SUBJECTS.includes(r.subject)), subs = sortSubjects([...new Set(has.map(r=>r.subject))]), curSub = subs.includes(sub) ? sub : subs[0] || "";
   const chapters = has.filter(r=>r.subject === curSub).sort((a, b)=>a.chapter_no - b.chapter_no);
-  const wait = <Card><div style={{ fontSize:14, color:"var(--sub)" }}>Loading…</div></Card>;
-  const none = (t)=><Card><div style={{ fontSize:14, color:"var(--sub)" }}>{t}</div></Card>;
-  const row = (key, attr, onClick, icon, title, sub2, tag)=>(
-    <div key={key} className="os-rowbox"><button className="os-row" {...attr} onClick={onClick}>
-      {icon != null && <span className="os-ic kd-no">{icon}</span>}
-      <span className="os-tx"><b>{title}</b><small>{sub2}</small></span>{tag}
-      <span className="os-chev"><Ic n="chev" s={18} w={2.4} /></span></button></div>);
+  const wait = <BankNote>Loading…</BankNote>, none = (t)=><BankNote>{t}</BankNote>;
+  const row = (key, attr, onClick, icon, title, sub2)=><BankRow key={key} attr={attr} onClick={onClick} icon={icon} title={title} sub={sub2} />;
   return (
     <div ref={top} data-bank={topic ? "questions" : ch ? "topics" : "chapters"} style={{ display:"flex", flexDirection:"column", gap:12 }}>
       {!ch && <Sel label="Class" value={cls} onChange={e=>setCls(e.target.value)} options={SYLLABUS_CLASSES.map(c=>({ value:c, label:"Class " + c }))} />}
@@ -10654,12 +10667,153 @@ function QuestionBank({ klass }) {
         <div className="os-sub">{"Class " + cls + ", " + ch.subject + ", chapter " + ch.chapter_no}</div>
         {topic && topicTitle(topic.name) !== topic.name && <div style={{ marginTop:8, fontSize:14, lineHeight:1.5, color:"var(--text)" }}>{topic.name}</div>}</div>}
       {!err && !(topic && list && !list.length) && <div data-note="unchecked" style={{ fontSize:14, color:"var(--text)", lineHeight:1.5 }}><b>No teacher has checked these questions yet.</b> Students get them as practice when a marked exam shows a mistake on the topic.</div>}
-      {err ? <Card><div style={{ fontSize:14, color:"var(--text)", marginBottom:10 }}>{err}</div><SoftBtn onClick={()=>setTick(n=>n + 1)}>Try again</SoftBtn></Card>
+      {err ? <BankNote again={()=>setTick(n=>n + 1)}>{err}</BankNote>
         : !ch ? (!rows ? wait : chapters.length === 0 ? none("No chapters for this class yet.")
             : <div className="os-rows">{chapters.map(r=>row(r.chapter_id, { "data-chapter":r.chapter_no }, ()=>{ setTopic(null); setCh(r); }, r.chapter_no, r.chapter_name, openCount(r.sub_concept_count || 0, "topic")))}</div>)
         : !topic ? (!topics ? wait : topics.length === 0 ? none("This chapter has no topics yet.")
             : <div className="os-rows">{topics.map(t=>row(t.id, { "data-topic":t.id }, ()=>setTopic(t), null, topicTitle(t.name), t.questions ? openCount(t.questions, "question") + (t.open < t.questions ? ", " + (t.open ? t.open + " open to students" : "not open to students") : "") : "No questions yet"))}</div>)
         : (!list ? wait : list.length === 0 ? none("No questions on this topic yet.") : list.map((q, i)=><QuestionCard key={q.id} q={q} no={i + 1} />))}
+    </div>);
+}
+
+// ─── Mistake map — Stage 35 ───────────────────────────────────────────────────
+// Which mistake in an earlier topic can lead to which mistake later, Classes 6 to 10, and why. Teachers and the principal only.
+// Read only: the links are rows of biz_001.mistake_links, whose row security refuses every other login.
+const LINK_COLS = "from_mistake_id,to_mistake_id,from_topic_id,to_topic_id,from_chapter_id,to_chapter_id,from_mistake,to_mistake,from_topic,to_topic,why";
+function linkEnd(l, side) { return { id:l[side + "_mistake_id"], text:l[side + "_mistake"], topic:l[side + "_topic_id"], topicName:l[side + "_topic"], chapter:l[side + "_chapter_id"], why:l.why }; }
+// Every mistake reached from one mistake, step by step: dir "to" goes on to later ones, "from" goes back to earlier ones.
+async function walkMistakes(id, dir) {
+  const seen = new Set([id]), found = [], other = dir === "to" ? "from" : "to"; let line = [id];
+  while (line.length) {
+    const { data, error } = await db.from("mistake_links").select(LINK_COLS).in(other + "_mistake_id", line); if (error) throw error;
+    line = []; (data || []).forEach(l=>{ const m = linkEnd(l, dir); if (!seen.has(m.id)) { seen.add(m.id); found.push(m); line.push(m.id); } });
+  }
+  return found;
+}
+// The mistake on top, then the two ways under it: side by side where there is room. The mistake stays in sight however long the lists are.
+function MistakePicture({ now, place, from, to, onPick }) {
+  const side = (name, title, none, list)=>(
+    <div className="cm-side" data-side={name}>
+      <small><span aria-hidden="true" style={{ display:"grid", color:"var(--navy)", transform:name === "from" ? "rotate(180deg)" : "none" }}><Ic n="arrow" s={18} w={2.4} /></span>{title}</small>
+      <div className="cm-list">
+        {list.map(m=><button key={m.id} data-mistake={m.id} onClick={()=>onPick(m)}><b>{m.text}</b><small>{place(m, now)}</small><small className="mm-why">{m.why}</small></button>)}
+        {list.length === 0 && <div className="cm-none">{none}</div>}
+      </div>
+    </div>);
+  return (
+    <div className="mm" data-draw="mistakes">
+      <div className="cm-now" data-mistake-now={now.id} role="status"><b>{now.text}</b><small>{place(now)}</small></div>
+      <div className="mm-ways">
+        {side("from", "Can come from", "No earlier mistake is linked to this one.", from)}
+        {side("to", "Can lead to", "No later mistake is linked to this one.", to)}
+      </div>
+    </div>);
+}
+function MistakeJourney({ now, place, order, onPick }) {
+  const [way, setWay] = useState(null);
+  const [state, setState] = useState("");
+  const alive = useRef(true); useEffect(()=>{ alive.current = true; return ()=>{ alive.current = false; }; }, []);
+  const open = async ()=>{
+    setState("wait");
+    try { const w = await Promise.all([walkMistakes(now.id, "from"), walkMistakes(now.id, "to")]); if (alive.current) { setWay(w); setState(""); } }
+    catch (e) { console.error("[mistake map]", e); if (alive.current) setState("err"); }
+  };
+  if (!way) return (
+    <div><SoftBtn onClick={open}>{state === "wait" ? "Loading…" : "Show the whole journey"}</SoftBtn>
+      {state === "err" && <div style={{ marginTop:8, fontSize:14, color:"var(--text)" }}>Could not load the journey. Check your connection and tap again.</div>}</div>);
+  const part = (title, none, list, name)=>{
+    const by = {}; list.slice().sort(order).forEach(m=>{ const c = (place(m.chapter) || {}).klass || ""; (by[c] = by[c] || []).push(m); });
+    return (
+      <Card><div data-journey={name}>
+        <h3 style={{ margin:0, fontSize:16 }}>{title}</h3>
+        {list.length === 0 && <div style={{ marginTop:6, fontSize:14, color:"var(--sub)" }}>{none}</div>}
+        {Object.keys(by).sort((a, b)=>a - b).map(k=>(
+          <div key={k} style={{ marginTop:10 }}>
+            <div style={{ fontSize:13, fontWeight:800, color:"var(--sub)" }}>Class {k}</div>
+            {by[k].map(m=><PgRow key={m.id} onClick={()=>onPick(m)}><div style={{ fontSize:14, fontWeight:700, color:"var(--ink)", lineHeight:1.35 }}>{m.text}</div><div style={{ marginTop:2, fontSize:13, color:"var(--sub)" }}>{topicTitle(m.topicName) + ", chapter " + (place(m.chapter) || {}).no}</div></PgRow>)}
+          </div>))}
+      </div></Card>);
+  };
+  return (
+    <React.Fragment>
+      {part("All the earlier mistakes on the way", "No earlier mistake is linked to this one.", way[0], "from")}
+      {part("All the later mistakes on the way", "No later mistake is linked to this one.", way[1], "to")}
+    </React.Fragment>);
+}
+function MistakeMap({ klass }) {
+  const top = useRef(null), moved = useRef(false), back = useRef("");
+  const [cls, setCls] = useState(klass);
+  const [sub, setSub] = useState("");
+  const [all, setAll] = useState(null);            // the chapters of every class: a link can cross classes
+  const [ch, setCh] = useState(null);
+  const [topics, setTopics] = useState(null);
+  const [links, setLinks] = useState(null);        // the links of the chapter, both ways
+  const [topic, setTopic] = useState(null);
+  const [trail, setTrail] = useState([]);          // the mistakes opened so far, the last one is on the page
+  const [near, setNear] = useState(null);          // the links of that mistake
+  const [err, setErr, load] = useBankLoad("mistake map");
+  const [tick, setTick] = useState(0);
+  const now = trail[trail.length - 1] || null, from = ()=>db.from("mistake_links").select(LINK_COLS);
+  useEffect(()=>{ setCls(klass); setCh(null); setTopic(null); setTrail([]); }, [klass]);
+  useEffect(()=>{ if (!all) return load(()=>db.rpc("get_syllabus", {}), setAll); }, [tick]);
+  useEffect(()=>{
+    if (!ch || links) return;                      // a chapter already held is not asked for again when a mistake is tried again
+    return load(async ()=>{
+      const r = await Promise.all([db.rpc("question_bank_read", { p_chapter:ch.chapter_id }), from().or("from_chapter_id.eq." + ch.chapter_id + ",to_chapter_id.eq." + ch.chapter_id)]);
+      const bad = r.find(x=>x.error); return bad || { data:r.map(x=>x.data || []) };
+    }, d=>{ setTopics(d && d[0]); setLinks(d && d[1]); });
+  }, [ch, tick]);
+  useEffect(()=>{ if (now) return load(()=>from().or("from_mistake_id.eq." + now.id + ",to_mistake_id.eq." + now.id), setNear); }, [now, tick]);
+  // A step in opens at its top; a step back lands on the row it came from.
+  useEffect(()=>{
+    const el = top.current, was = back.current; back.current = ""; if (!moved.current) { moved.current = true; return; }
+    const to = (was && el && el.querySelector(was)) || el; if (to && to.scrollIntoView) to.scrollIntoView({ block:to === el ? "start" : "center" });
+  }, [ch, topic, now]);
+  const goBack = ()=>{
+    setErr("");
+    if (now) { if (trail.length === 1) back.current = "[data-mistake='" + now.id + "']"; setNear(null); setTrail(l=>l.slice(0, -1)); }
+    else if (topic) { back.current = "[data-topic='" + topic.id + "']"; setTopic(null); }
+    else { back.current = "[data-chapter='" + ch.chapter_no + "']"; setCh(null); }
+  };
+  const pick = (m)=>{ setNear(null); setTrail(l=>l.concat([m])); };
+
+  const has = (all || []).filter(r=>CONCEPT_SUBJECTS.includes(r.subject)), mine = has.filter(r=>String(r.class) === String(cls));
+  const subs = sortSubjects([...new Set(mine.map(r=>r.subject))]), curSub = subs.includes(sub) ? sub : subs[0] || "";
+  const chapters = mine.filter(r=>r.subject === curSub).sort((a, b)=>a.chapter_no - b.chapter_no);
+  const place = (id)=>{ const c = has.find(r=>r.chapter_id === id); return c ? { klass:String(c.class), subject:c.subject, no:c.chapter_no } : null; };
+  const where = (m, rel)=>{ const c = place(m.chapter), f = rel ? place(rel.chapter) : null; const t = topicTitle(m.topicName); return t + (c ? (t.endsWith("…") ? " " : ". ") + conceptPlace({ ch:c }, f ? { ch:f } : null) : ""); };
+  // The mistakes of a topic that have a link, each once, the most linked first.
+  const ofTopic = (id)=>{
+    const by = {}; const put = (m, k)=>{ if (m.topic !== id) return; const x = by[m.id] = by[m.id] || { ...m, before:0, after:0 }; x[k]++; };
+    (links || []).forEach(l=>{ put(linkEnd(l, "from"), "after"); put(linkEnd(l, "to"), "before"); });
+    return Object.values(by).sort((a, b)=>(b.before + b.after) - (a.before + a.after) || a.text.localeCompare(b.text));
+  };
+  // In the order they are taught.
+  const bySchool = (a, b)=>{ const x = place(a.chapter) || {}, y = place(b.chapter) || {}; return x.klass - y.klass || String(x.subject).localeCompare(String(y.subject)) || x.no - y.no; };
+  const count = (m)=>[m.before ? "can come from " + openCount(m.before, "mistake") : "", m.after ? "can lead to " + openCount(m.after, "mistake") : ""].filter(Boolean).join(", ").replace(/^./, c=>c.toUpperCase());
+  const side = (dir)=>(near || []).filter(l=>l[(dir === "to" ? "from" : "to") + "_mistake_id"] === now.id).map(l=>linkEnd(l, dir)).sort(bySchool);
+  const wait = <BankNote>Loading…</BankNote>, none = (t)=><BankNote>{t}</BankNote>, inTopic = topic && links ? ofTopic(topic.id) : [];
+  const backLabel = !now ? (topic ? "Topics" : "Chapters") : trail.length > 1 ? "Back to the previous mistake" : "Mistakes";
+  return (
+    <div ref={top} data-mistakes={now ? "mistake" : topic ? "list" : ch ? "topics" : "chapters"} style={{ display:"flex", flexDirection:"column", gap:12 }}>
+      {!ch && <Sel label="Class" value={cls} onChange={e=>setCls(e.target.value)} options={SYLLABUS_CLASSES.map(c=>({ value:c, label:"Class " + c }))} />}
+      {!ch && subs.length > 0 && <div className="os-tabs cm-chips" style={{ display:"flex" }}>{subs.map(s=><button key={s} data-chip={s} aria-pressed={s === curSub} onClick={()=>setSub(s)}>{s}</button>)}</div>}
+      {ch && <PgBack onClick={goBack} label={backLabel} />}
+      {ch && !now && <div><h2 style={{ marginTop:0 }}>{topic ? topicTitle(topic.name) : ch.chapter_name}</h2>
+        <div className="os-sub">{"Class " + cls + ", " + ch.subject + ", chapter " + ch.chapter_no}</div></div>}
+      <div data-note="unchecked" style={{ fontSize:14, color:"var(--text)", lineHeight:1.5 }}><b>No teacher has checked these links yet.</b> {now ? "They say what is likely. Real exam results will show which ones are right." : topic ? "Tap a mistake to see where it can come from and what it can lead to. Mistakes with no link are not listed." : "See how a mistake in one topic can lead to a mistake in a later one."}</div>
+      {err ? <BankNote again={()=>setTick(n=>n + 1)}>{err}</BankNote>
+        : !ch ? (!all ? wait : chapters.length === 0 ? none("No chapters for this class yet.")
+            : <div className="os-rows">{chapters.map(r=><BankRow key={r.chapter_id} attr={{ "data-chapter":r.chapter_no }} onClick={()=>{ setTopic(null); setTrail([]); setTopics(null); setLinks(null); setCh(r); }} icon={r.chapter_no} title={r.chapter_name} sub={openCount(r.sub_concept_count || 0, "topic")} />)}</div>)
+        : !topic ? (!topics || !links ? wait : topics.length === 0 ? none("This chapter has no topics yet.")
+            : <div className="os-rows">{topics.map(t=>{ const n = ofTopic(t.id).length; return <BankRow key={t.id} attr={{ "data-topic":t.id }} onClick={()=>setTopic(t)} title={topicTitle(t.name)} sub={n ? openCount(n, "linked mistake") : "No links yet"} />; })}</div>)
+        : !now ? (!links ? wait : inTopic.length === 0 ? none("No mistake in this topic is linked to another one yet.")
+            : <div className="os-rows">{inTopic.map(m=><BankRow key={m.id} attr={{ "data-mistake":m.id }} onClick={()=>pick(m)} title={m.text} sub={count(m)} />)}</div>)
+        : !near ? wait : (
+          <React.Fragment>
+            <MistakePicture now={now} place={where} from={side("from")} to={side("to")} onPick={pick} />
+            <MistakeJourney key={"j" + now.id} now={now} place={place} order={bySchool} onPick={pick} />
+          </React.Fragment>)}
     </div>);
 }
 
